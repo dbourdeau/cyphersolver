@@ -37,7 +37,7 @@
     "by": "llm from images",
     "source": "JACAR online viewer",
     "image_quality": "fair",
-    "notes": "One transcription by one Claude Opus agent. No second copy, and no person has checked it. Names in plain letters are counted."
+    "notes": "Two independent copies by two Claude Opus agents: 482 of 505 code words the same, 23 differences ruled on from the image. No person has checked them. Names in plain letters are counted."
    }
   },
   {
@@ -74,7 +74,7 @@
     "by": "llm from images",
     "source": "JACAR online viewer",
     "image_quality": "fair",
-    "notes": "One transcription by one Claude Opus agent. No second copy, and no person has checked it. Names in plain letters are counted."
+    "notes": "Two independent copies by two Claude Opus agents: 482 of 505 code words the same, 23 differences ruled on from the image. No person has checked them. Names in plain letters are counted."
    }
   },
   {
@@ -111,7 +111,7 @@
     "by": "llm from images",
     "source": "JACAR online viewer",
     "image_quality": "fair",
-    "notes": "One transcription by one Claude Opus agent. No second copy, and no person has checked it. Names in plain letters are counted."
+    "notes": "Two independent copies by two Claude Opus agents: 482 of 505 code words the same, 23 differences ruled on from the image. No person has checked them. Names in plain letters are counted."
    }
   },
   {
@@ -148,7 +148,7 @@
     "by": "llm from images",
     "source": "JACAR online viewer",
     "image_quality": "fair",
-    "notes": "One transcription by one Claude Opus agent. No second copy, and no person has checked it. Names in plain letters are counted."
+    "notes": "Two independent copies by two Claude Opus agents: 482 of 505 code words the same, 23 differences ruled on from the image. No person has checked them. Names in plain letters are counted."
    }
   }
  ],
@@ -225,7 +225,7 @@
    "technique": [
     "plaintext matching"
    ],
-   "what": "351 entries: 192 glossed in 1904, 129 aligned on the clear texts, 30 doubtful.",
+   "what": "351 entries: 195 glossed in 1904, 130 aligned on the clear texts, 26 doubtful (after the second copy).",
    "result": "partial"
   },
   {
@@ -234,7 +234,13 @@
    "technique": [
     "statistical test"
    ],
-   "what": "191 glossed entries: all pairs in iroha order (98.9% with five ji words filed the usual way); best of 200 shuffles 58%. The order was seen before the test and the kana readings are ours.",
+   "what": "194 glossed entries: all pairs in iroha order (98.9% with five ji words filed the usual way); best of 200 shuffles 57% and 58%. The order was seen before the test and the kana readings are ours.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Second independent copy of the code words and clear texts: 505 words compared, 482 the same, 23 different. No key entry added or removed; 6 respelled, 12 meanings corrected; 6 spellings stay open.",
    "result": "worked"
   }
  ],
@@ -253,11 +259,6 @@
   "provenance": "mixed",
   "first_break": false,
   "gaps": [
-   {
-    "item": "Second independent copy of the code words and clear texts",
-    "blocker": "not-attempted",
-    "detail": "To be made by another agent."
-   },
    {
     "item": "Telegrams signed Matsuo, in a second code book",
     "blocker": "not-attempted",

@@ -33,17 +33,16 @@ andeiro	ニ向ケ出発	A	ニ	PS14a PE19
 andjali	ニ至リ / ニ至	G	ニ	TK05
 anemio	ニ関シ	G	ニ	TK00
 anglify	二個	G	ニ	TK14
-angulo	兵員	G?	-	CO27d
 anguria	人夫	A	ニ	SG04
 anhum	人数	A	ニ	SG05c
 ankyra	入港	A	ニ	PS14b
 anputz	日本領事館	G	ニ	TK14
 anquiro	日本郵船会社	G	ニ	TK14
-aquulis	本日夕	G	ホ	PS14b SZ15
+aquulis	本日早朝 / 本日夕	G	ホ	PS14b SZ15
 ararat	本邦	G	ホ	LO14 TK29 SG05c
 arcivae	本艦	G	ホ	SZ15 PE19 CO27d
 areado	北端	A	ホ	SG05c
-arguier	員少	A?	-	PS14a
+arguier	人少	A?	-	PS14a
 arriere	保安	G	ホ	TK00
 arsacal	保証機関士	G	ホ	CO27d
 asidura	略	A	ホ	CO27c
@@ -53,6 +52,7 @@ atrabile	ポートサイド / ポートセード	G	ホ	PS14b SZ15 PE19
 atractes	香港	G?	ホ	TK14
 atrilera	ベキ	G	ヘ	TK29
 atteler	平	G	ヘ	TK29
+augulo	兵員	G	ヘ	CO27d
 avergot	便利ヲ得	A	ヘ	LO14
 avocare	偏	G	ヘ	TK29
 baciasse	トノ	G	ト	TK05
@@ -74,7 +74,7 @@ bijgewit	上申	A	チ	LO14
 bijou	上陸	A?	チ	CO27d
 bildnis	中	G	チ	TK29
 bisergot	地	G	チ	TK00
-bleierz	直航スベシ	G	チ	TK29
+bleierz	直航セシムベシ	G	チ	TK29
 bodalha	注意	G	チ	LO14 SZ15 TK00
 borlasie	時	G	チ	TK00 TK29
 brannte	従事中	A	チ	SG04
@@ -88,10 +88,10 @@ capture	領事	A	リ	GE07a
 central	ルスン	A	ル	SG05c
 ceraisto	ヲ受	G	ヲ	TK29
 cerapus	ヲ要ス	G	ヲ	TK00
-cerasta	ヲ点ス	G?	ヲ	TK14
+cerasta	ヲ上ゲ	G?	ヲ	TK14
 cereal	ヲ経	G	ヲ	TK00
 chaalit	及	G	オ	TK00 CO27c
-charfro	多	A	オ	PE19
+chanfro	多	A	オ	PE19
 chetero	居ル	A?	オ	CO27c
 cheval	居ラス	G	オ	CO27d
 chloe	赴	A	オ	PE19
@@ -119,10 +119,10 @@ dioptra	様	G	ヨ	TK29
 dirhage	予定	A	ヨ	PS14b
 dispesti	横須賀軍港	G	ヨ	CO27d SG05c
 disquiro	横須賀ヘ向ケ出港	A	ヨ	SG02
-disrupt	タリ	G?	タ	SZ15
-dissalo	タルガ	A?	タ	PE19
+disrupt	タリ	G	タ	SZ15
+dissalo	タリシガ	A	タ	PE19
 diutule	大軍医	A	タ	GE07b
-doloriche	多数	G?	タ	SZ15
+doliche	多数	G	タ	SZ15
 donuzzo	他所	A	タ	SG05c
 doopers	多少	A	タ	PE19
 dosage	但	G	タ	TK29
@@ -161,7 +161,7 @@ farcturi	併ニ	G	ナ	TK29
 fibrille	ラレタシ	G	ラ	CO27d
 fisgado	六ヶ敷	G	ム	SG04 TK05
 fishlike	向フ	G	ム	SZ15
-foredo	受渡	A?	ウ	CO27c
+foredo	受取	A?	ウ	CO27c
 fraiser	運送費	A	ウ	LO14
 frealty	為サシメ	A?	ナ	CO27d
 fulgoris	ノ	G	ノ	TK05
@@ -184,9 +184,9 @@ giunta	会合	A	ク	PE19
 glanum	会議	G	ク	SZ15
 gnawer	緩慢	G	ク	TK05
 goramy	駆逐艦	A	ク	PS14b
-grigeta	已ムヲ得ザレバ	A	ヤ	SG05c
 grilligst	ヤ	G	ヤ	TK00
-grimbe	ヤモ知レズ	A	ヤ	SG05a
+grimbe	ヤモ知ルベカラズ	A	ヤ	SG05a
+grizeta	已ムヲ得ザレバ	A	ヤ	SG05c
 gruidae	夜中	G	ヤ	TK14
 gualdo	約	A	ヤ	PE19 SG05a SG05c
 gulping	雇入	G	ヤ	SZ15
@@ -234,7 +234,7 @@ lutetia	飽マデ	G	ア	TK05
 luzidio	予メ	A	ア	LO14
 lycotas	朝	G	ア	TK05
 mazaca	在勤	G	サ	TK05
-melody	定メ	G	サ	CO27d
+melody	定	G	サ	CO27d
 memura	昨日	G	サ	TK05
 mestize	差支	G	サ	CO27d
 naively	局	G	キ	TK00 TK29
@@ -275,7 +275,7 @@ pecenos	出港	A	シ	SG04 SG05c
 pechait	出港ノ筈	A	シ	SG05b
 pechoso	出勤	G	シ	CO27d
 pectose	出艦	G	シ	SZ15
-peculiar	出艦スベシ	G	シ	TK05
+peculiar	出航スベシ	G	シ	TK05
 pegujon	至急	A	シ	PE19
 peignoir	至急回送セラレタシ	A	シ	GE07a
 peladon	至急電報セヨ	G	シ	TK29
@@ -284,7 +284,7 @@ phedres	施行	G	シ	LO14 CO27d
 pinazas	清	G	シ	TK29
 plaintif	就役	G	シ	CO27d
 planoir	資格	G	シ	TK29
-planxty	上申ズミ	A?	シ	PS14a
+planxty	照会	A?	シ	PS14a
 polque	諸	G	シ	CO27d
 pritiga	新嘉坡	G	シ	GE07a TK29
 privar	新嘉坡ヘ向ケ出港	A	シ	CO27a
@@ -318,18 +318,18 @@ rubrius	戦	G	セ	TK29
 rythme	スベク	G	ス	TK05
 sabazia	ベシ / スベシ	G	ス	CO27c TK29
 sabbire	スレバ	A	ス	LO14
-sabenca	ルノ	A?	ス	PE19
+sabenca	スルノ	A?	ス	PE19
 sablage	スルハ	G	ス	TK29
-sacello	スル	A	ス	SG05c
+sacello	スルヤ	A	ス	SG05c
 sackuhr	スルヲ得	A?	ス	LO14
 sacudo	スルヲ以テ	A	ス	LO14
 sadduc	スルヲ得	G	ス	CO27d
 saetabis	スル筈	A	ス	PE19
+salillis	水線上	A	ス	PE19
 sallustio	少クモ	A	ス	PE19
 samioli	即チ	G	ス	TK29
 sansal	速ニ / 速カニ	G	ス	CO27d TK05
 sargaco	進	A	ス	CO27c
-satillis	水線上	A	ス	PE19
 sauigel	数日	G	ス	TK29
 sauricis	数回	G	ス	TK00
 sbaiaffo	総テ / 凡テ	G	ス	CO27c SG04 TK05
@@ -344,7 +344,7 @@ sciolosa	六十八	A?	#	SZ15
 scodero	三百	A	#	SG05c
 scoerro	四百	A	#	SG05a
 scylleo	八万噸	A	#	LO14
-sectis	一ヶ月	A?	#	PE19
+sectism	一ヶ月	A?	#	PE19
 segosa	六日	G	#	SG04 TK05 SG05b
 sellolla	午前[...]時	A?	#	SG05b
 sfrangi	台湾島	A	#	GE07a
