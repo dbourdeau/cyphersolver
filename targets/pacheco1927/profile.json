@@ -1,0 +1,181 @@
+{
+ "schema_version": 1,
+ "target": "pacheco1927",
+ "title": "A letter ascribed to Enrique Pacheco Toledo, to Félix Díaz, 13 September 1927 (CEHM-Carso DCXXI.15.1480.2): a seven-place shift; decoded, not read",
+ "documents": [
+  {
+   "id": "DCXXI.15.1480.2",
+   "read": "not read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.15.1480.2",
+   "date": "13 September 1927",
+   "year": 1927,
+   "country": "Mexico",
+   "route": "[Enrique Pacheco Toledo] -> Félix Díaz",
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": true,
+    "source": "Pencil \"bien\" over the first four letters of p1.07: a wrong attempt. The CEHM record summarises the letter and names some of the people in square brackets."
+   },
+   "length": {
+    "tokens": 793,
+    "distinct": 31,
+    "unit": "letters",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/15/1480/2/DCXXI.15.1480.2.0001.jpg",
+    "image_quality": "good",
+    "notes": "Copied by an agent without the key, and by the main agent: 791 signs agree; 4 places differ and were settled on the scan."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "symbol_kind": "letters",
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "none",
+  "summary": "A shift of 1, 0, 5, 1, 9, 2, 0 places, repeated from the start of each run, over the 30-letter Spanish alphabet with CH, LL, Ñ and RR.",
+  "diacritics": {
+   "used": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "distinct_symbols": 31
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "found": "before attempt",
+   "used": true,
+   "where": "DCXXI.15.1480.2 has a period pencil attempt over four letters (\"bien\"), which is wrong. The CEHM records summarise the letters and name some of the people in square brackets. No published reading found on 23 Dec 2026; No record in the public DECODE list, nothing on the Cryptiana index and unsolved page. HCPortal and Narváez's book of 2019 were not checked."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Brice Dudout asked for the work. No person has checked the transcription or the reading.",
+  "tools": [
+   "Python scripts in this folder"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6), agents run by Brice Dudout"
+  ],
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "solver",
+   "technique": [
+    "hill climbing",
+    "language-model scoring"
+   ],
+   "what": "DCXXI.15.1480.2: shifts with a period of 1 to 10, restarted at each run or not. Period 7, restarted, stands out: -4.060 per letter triple against -5.075 for the next best.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "DCXXI.15.1480.2, after the fact: the seven shifts fitted on page 1 alone and on page 2 alone are the same. The key of page 1 scores -3.253 on page 2; the best of 1,000 random keys -5.105.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "not solved",
+  "method_basis": "Proposed key. No frozen test; the key comes out the same from either page.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "matched control"
+  ],
+  "validation": {
+   "date": "2026-12-23",
+   "verdict": "weak",
+   "notes": "Check made after the fact. See verification/README.md."
+  },
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "The shelfmarks are in research/latam_mexico/cehm_hits.json (commit bcb9a67c326): DCXXI.15.1480.2 l. 3225. Not in the catalogue (entry 1445 lists other letters of the fonds) nor in research/leads.json.",
+    "date": "2026-10-28"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "The cipher runs of the letter, with a proposed key that is not validated. With Claude agents (Opus 5.6).",
+    "date": "2026-12-23"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "End of p1.05",
+    "blocker": "workable",
+    "detail": "The typist seems to lose count of the shift; perhaps more kinds of weapons."
+   },
+   {
+    "item": "The other holes",
+    "blocker": "workable",
+    "detail": "Slips, places where the typist loses count, and doubtful words; {key output/reading} in the reading."
+   },
+   {
+    "item": "Who wrote the letter",
+    "blocker": "workable",
+    "detail": "The cipher ends with the name Rosendo Collada; the CEHM gives Pacheco Toledo."
+   }
+  ],
+  "fraction_read": 0.824,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "131 clean cipher words of 159 (scripts/decrypt.py)",
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "DCXXI.15.1480.2",
+    "label": "DCXXI.15.1480.2, 13 September 1927",
+    "transcription": "transcription.txt",
+    "decryption": "texts/DCXXI.15.1480.2_decryption.txt",
+    "reading": "texts/DCXXI.15.1480.2_reading.md",
+    "translation": "texts/DCXXI.15.1480.2_translation.md",
+    "language": "es",
+    "state": "decoded, not read",
+    "read_share": 0.824,
+    "cipher_words": 159,
+    "holes": 28,
+    "cipher_markup": "⟦⟧",
+    "summary": "A man from Oaxaca offers cylinders and men with few arms. American airmen fly over the Pacific coast, one lands on a hill near Puerto Escondido, and a submarine takes soundings in the port: a place to bring in munitions. The cipher names Rosendo Collada, \"the last of your old partisans\".",
+    "note": "No reading_review: it is for the reviewer."
+   }
+  ],
+  "notes": "No image in the repository. The scans are linked."
+ }
+}

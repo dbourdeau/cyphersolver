@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "target": "chicherin1920no563",
+  "title": "Georgy Chicherin to Maxim Litvinov in Copenhagen, 7 March 1920: Dispatch No. 563 on Farbman's Petrograd impressions, restraining anti-Polish chauvinism, the Finnish ministerial crisis, liquidating the Uhtua Karelian government, Krasin's transit via Sweden, and Estonian visa disputes over Gukovsky and Birk (CAW-WBH I.301.8.653/4 pp. 7–8, catalogue 10632)",
+  "documents": [
+    {
+      "id": "caw-653-4-p7-8-cat10632",
+      "read": "read in part",
+      "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.653, part 4, PDF pp. 7–8 (pencil folios 395–396, Station 9, PTG radio 389, dispatch no. 563)",
+      "date": "1920-03-07",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Petrograd / Moscow -> Copenhagen",
+      "places": {
+        "from": "Petrograd / Moscow",
+        "to": "Copenhagen"
+      },
+      "language": "Russian in Latin transliteration",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "Clear routing header ('nr 389 r 257 wds 8/3 6r 30 - russian repr. litvinoff') on p. 7 and spoken Russian indicator plus signed close ('deviat deviat vossem schesst 7 march 1920 number 563 tchitcherine') on p. 8 survive; no contemporary Polish decipherment accompanies the cipher body."
+      },
+      "length": {
+        "tokens": 198,
+        "distinct": 198,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703192750id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_4.pdf#page=7",
+        "image_quality": "good",
+        "notes": "Transcribed from 2.0x high-resolution archival PDF renders of CAW-WBH I.301.8.653 part 4, PDF pp. 7–8 (pencil folios 395–396, Polish Field Radiotelegraph Station No. 9, operator Kutenplan), preserving all 198 five-letter cipher cells across both sheets (986 grid cells matching closing indicator 9986 plus 4 trailing telegraph-group fill letters 'olwa'). Polish breve marks distinguishing 'u' from 'n' read as 'u'."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Soviet NKID single 29-column rectangular transposition over Latin-transliterated Russian (indicator 9986 = key 9 + 986 grid cells, 29 columns x 34 rows = 986 letters + 4 trailing telegraph-group padding nulls 'olwa' = 198 five-letter groups; wire_block_for_each_plain_column_zero_based = [12, 7, 10, 21, 28, 3, 6, 0, 13, 26, 16, 1, 25, 17, 2, 19, 8, 4, 14, 24, 9, 22, 27, 11, 20, 23, 5, 18, 15]).",
+    "symbol_kind": "letters",
+    "distinct_symbols": 26,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "partial",
+    "sibling_key": "Same NKID Petrograd/Moscow-to-Copenhagen single-columnar ROSSIA family as targets/rossia1920, under an independent unrecorded 29-column permutation recovered blind from ciphertext (indicator 9986)."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "where": "Checked catalogue.json, targets/rossia1920, all targets/*/profile.json, and repository PRs/Issues on 2026-12-23; printed DVP SSSR vol. II, AVP RF, and UK NA HW 12 were not searched page-by-page offline for catalogue #10632.",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 23 Dec 2026: transcribed 198 five-letter groups across 2 archival sheets, recovered the 29-column permutation from ciphertext alone without plaintext cribs, verified character-level replay, and ran two 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-23",
+    "last_date": "2026-12-23"
+  },
+  "solution": [
+    {
+      "date": "2026-12-23",
+      "kind": "transcription",
+      "what": "Transcribed all 198 five-letter cipher groups and clear headers/trailers across 2 sheets (Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.653, part 4, PDF pp. 7–8 (pencil folios 395–396, Station 9, PTG radio 389, dispatch no. 563)).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "solver",
+      "what": "Recovered the 29-column single columnar transposition permutation (29 x 34 = 986 cells, matching indicator 9986) blind from ciphertext via pairwise bigram adjacency and simulated annealing + Or-opt local search.",
+      "result": "worked",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "control",
+      "what": "Two 5,000-trial random permutation controls using lang/lexicons/en.json.gz and a disjoint historical Russian 3-gram corpus: 29-column order shuffle (z = 15.3, 0/5000 exceedances) and ciphertext stream letter shuffle (z = 17.72, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Recovered the 29-column single columnar transposition order blind from ciphertext without plaintext cribs (986 cells matching indicator 9986); 97 of 164 cipher words stand exact (59.15%, 898/974 exact scored letter cells = 92.2%, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "statistical test",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-23",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (97/164 exact words = 59.15%, 898/974 exact cells = 92.2%, 0.0% unmarked, reproduces), docs/_check_reading.py, and two 5,000-trial controls in control.py (z = 15.3 / 17.72, 0/5000 exceedances)."
+    },
+    "credits": [
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.653, part 4, PDF pp. 7–8 (pencil folios 395–396, Station 9, PTG radio 389, dispatch no. 563)"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #10632"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-23",
+        "note": "Transcribed all 198 cipher groups across 2 sheets from CAW-WBH I.301.8.653 part 4, recovered the 29-column transposition order from ciphertext alone (indicator 9986, 986 cells), established the historical reading, and built replay and 5,000-trial controls (with AI assistance (Gemini))"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "67 bracketed or unread word(s) affected by single-letter wireless reception slips, cursive confusions, or dropped cells",
+        "blocker": "needs-physical-access",
+        "detail": "Single-witness Polish Station 9 radio-intercept manuscript (Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.653, part 4, PDF pp. 7–8 (pencil folios 395–396, Station 9, PTG radio 389, dispatch no. 563)) without outgoing NKID file witness or TNA HW 12 comparison."
+      }
+    ],
+    "fraction_read": 0.591463,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against the recovered 29-column grid (986 cells): 97 of 164 cipher words exact (59.15%), 66 marked, 1 unread, 0 unmarked (898/974 exact scored cells = 92.2%).",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "texts": [
+      {
+        "doc": "caw-653-4-p7-8-cat10632",
+        "label": "Georgy Chicherin to Maxim Litvinov in Copenhagen, 7 March 1920: Dispatch No. 563 on Farbman's Petrograd impressions, restraining anti-Polish chauvinism, the Finnish ministerial crisis, liquidating the Uhtua Karelian government, Krasin's transit via Sweden, and Estonian visa disputes over Gukovsky and Birk (CAW-WBH I.301.8.653/4 pp. 7–8, catalogue 10632)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian",
+        "state": "read in part",
+        "read_share": 0.591463,
+        "reading_review": {"grade": "B", "by": "PR review of #3351 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Connected Russian: Farbman, Poland, Finland, Karelia, Krasin, Birk. 67 of 164 words are marked holes."},
+        "cipher_words": 164,
+        "holes": 67,
+        "summary": "Transmitted via Petrograd (PTG radio 389) from People's Commissar for Foreign Affairs Georgy Chicherin to Maxim Litvinov in Copenhagen on 7 March 1920 (dispatch no. 563): reports that foreign journalists such as Michael Farbman meeting various circles in Petrograd (especially the old intelligentsia) are struck by intense Russian nationalist feeling provoked by Polish projects, which surfaced even among Red cadets addressed by Grigory Zinoviev; emphasizes that Moscow alone is restraining an anti-Polish chauvinist wave and instructs Litvinov to warn the Poles through the press; discusses the Finnish ministerial crisis (Agrarians' walkout) and states Finland will obtain nothing from Soviet Russia unless it immediately enters negotiations without Poland; affirms preserving contact with Norway and reports liquidating the 'kulak' Uhtua Karelian government; asks whether Sweden will permit Leonid Krasin's transit; and details daily skirmishes with Estonia over refusing to deal through Isidor Gukovsky or recognize his visas, adding that Chicherin is not replying to Estonian Foreign Minister Ado Birk's radiograms without Gukovsky's visas ('continuation follows')."
+      }
+    ]
+  }
+}

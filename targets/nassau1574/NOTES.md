@@ -1,25 +1,26 @@
-# Louis of Nassau to William of Orange: three letters in number cipher, June 1573 to April 1574 (Koninklijk Huisarchief, The Hague, A 11/XIV D/13a)
+# Louis of Nassau to William of Orange: four letters in number cipher, June 1573 to April 1574 (Koninklijk Huisarchief, The Hague, A 11/XIV D/13a)
 
-Status: read in part: 548 of 570 cipher words (96.1%). The letter of 2 July 1573 is read (98.8%); the other two are read in part.
+Status: read in part: 823 of 850 cipher words (96.8%). The letters of 2 July 1573 (98.8%) and 6 March 1574 (98.2%) are read; the other two are read in part.
 Key state: a known key, rebuilt. This is not a break. The key comes from other letters of the two brothers that were deciphered at the time.
-Solution: Gustav Fagerlind, https://www.gc6.se/analys/ (issue #3100, 22 Dec 2026, catalogue 11562, all four letters). The texts in this folder are the independent second reading of three of them, by Andrew Beling with AI agents, made before we saw the issue. The two were then compared; see `## The two readings compared`.
+Solution: Gustav Fagerlind, https://www.gc6.se/analys/ (issue #3100, 22 Dec 2026, catalogue 11562, all four letters). The texts of 4610, 4611 and 4616 in this folder are the independent second reading of three of them, by Andrew Beling with AI agents, made before we saw the issue. The text of 4612 is Gustav Fagerlind's own. The two readings of the three were then compared; see `## The two readings compared`.
 
 | letter | cipher words | read with the key | holes | status |
 |---|---|---|---|---|
 | WVO 4610, 3 June 1573, duplicate | 265 | 250 (94.3%) | 15 | read in part |
 | WVO 4611, 2 July 1573 | 240 | 237 (98.8%) | 3 | read |
+| WVO 4612, camp at Meer, 6 March 1574 | 280 | 275 (98.2%) | 5 | read |
 | WVO 4616, camp at Weeze, 12 April 1574 | 65 | 61 (93.8%) | 4 | read in part |
-| all | 570 | 548 (96.1%) | 22 | |
+| all | 850 | 823 (96.8%) | 27 | |
 
-- **Orange's chancery read them first.** Orange answered all three: on 17 June 1573, 22 July 1573 and 15 April 1574 (Groen van Prinsterer, *Archives*, IV, nos. 427, 433, 484). In the letter of 2 July a small hand of the time has written "par" and "Helling." over the numbers.
-- **In print:** we did not find the text of any of the three. What we searched, and what we could not see, is under `## Who read it before`.
-- WVO = *De correspondentie van Willem van Oranje*, Huygens Institute, the database that has the scans. This is catalogue entry 11562. Its fourth letter, WVO 4612 (6 March 1574), was read by Gustav Fagerlind and is to be added here by him; the counts above are for the other three.
+- **Orange's chancery read them first.** Orange answered 4610, 4611 and 4616: on 17 June 1573, 22 July 1573 and 15 April 1574 (Groen van Prinsterer, *Archives*, IV, nos. 427, 433, 484). In the letter of 2 July a small hand of the time has written "par" and "Helling." over the numbers.
+- **In print:** we did not find the text of any of the four. What we searched, and what we could not see, is under `## Who read it before`.
+- WVO = *De correspondentie van Willem van Oranje*, Huygens Institute, the database that has the scans. This is catalogue entry 11562. WVO 4612 (6 March 1574) was read and added by Gustav Fagerlind; see `## WVO 4612`.
 
 ## How the cipher works
 A number stands for a letter, a name or nothing. Words in clear stand among the numbers.
 - **1 to 120 are letters**, five numbers each. The alphabet starts at n: 1-5 n, 6-10 o, 11-15 p, and so on to z at 56-60; then 61-65 a, 66-70 b, to m at 116-120. The writer changes freely among the five.
 - **121 to 150 mean nothing.** They stand mostly at the end of a run of cipher.
-- **In some letters a number from 1 to 95 can also be a syllable,** in alphabetical order: 1-5 ba be bi bo bu, 6-10 ca ce ci co cu, and so on. Gustav Fagerlind worked this out from WVO 4612 and tested it on ten passages of 5805. The three letters here do not use it.
+- **In some letters a number from 1 to 95 can also be a syllable,** in alphabetical order: 1-5 ba be bi bo bu, 6-10 ca ce ci co cu, and so on. Gustav Fagerlind worked this out from WVO 4612 and tested it on ten passages of 5805. Of the letters here only 4612 uses it; the table is `syllables.tsv`.
 - **From 151 on, a number is a name or a word:** 151 the Emperor, 192 the king of France, 221 Holland, 335 cavalry. A name brings its article with it: "du 192" is *du roi de France*.
 
 One line, letter of 12 April 1574, p. 1, line 8:
@@ -41,19 +42,22 @@ What the last letter adds: on the evening of the 12th the choice between Mook an
 
 Sources: G. Groen van Prinsterer, *Archives ou correspondance inédite de la maison d'Orange-Nassau*, 1st series, IV (1837) and *Supplément* (1847), text at dbnl.org. J. L. Meulleners, in *Publications de la Société historique et archéologique dans le duché de Limbourg* 25 (1888). B. de Mendoza, *Comentarios* (Madrid 1592). The rest is from the letters. "Muc" as Mook, "Asselt" as Over- and Nederasselt and "Wees" as Weeze are our identifications; WVO also gives Weeze.
 
+- **March 1574. Maastricht.** Between these two campaigns stands WVO 4612. On 6 March, from his camp at Meer (probably Mheer, south-east of Maastricht; our identification), Louis tells Orange why the attempt on Maastricht failed: he was at Cartils near Wittem on 21 February, but snow kept the forces from the meeting place. He has taken the castles of Wittem, Rimburg, Amstenrade and Valkenburg, has five thousand arquebusiers and two thousand reiters, and means to be at the gates of Maastricht next day. He is trying for Limbourg, from which he hopes to raise 150,000 or 200,000 florins, and has a promise of friendship from the bishop of [Liège]. The end, in clear, asks help for the widow and children of the late Monsieur de Maisonfleur.
+
 ## Documents
 Koninklijk Huisarchief, The Hague, A 11/XIV D/13a. WVO identifies the writer by the secretary's hand and the seal.
 | | record and scan | cipher |
 |---|---|---|
 | 4610 | https://resources.huygens.knaw.nl/wvo/app/brief?nr=4610 ; .../media/wvo/images/04000-04999/04610.pdf | pp. 1-3; the sentences run p. 1, p. 3, p. 2; address "Pour Holande" |
 | 4611 | ...brief?nr=4611 ; .../04611.pdf | pp. 1-3 |
+| 4612 | ...brief?nr=4612 ; .../04612.pdf | pp. 1-2; p. 3 has only the address |
 | 4616 | ...brief?nr=4616 ; .../04616.pdf | p. 1 |
 
 ## The key and its sources
 `key.tsv` is the one table for both readings. For each number it gives the value, the source (G a gloss, a decipherment of the time or a printed text; B the order of the block; P a parallel passage; C context), the evidence, whether the number occurs in these three letters, how certain the value is, and who supplied it. Only values marked `fixed` are used in the decryption and the counts. `probable` (170, 175, 184) and `open` (204, 205) are not: they stay holes.
 - **Letters (G).** Orange's letter to Louis of 17 June 1573 (WVO 4497) has the decipherment over the numbers. It and other letters with one (WVO 4499, 4503, 4615) show the blocks of five.
 - **Names (G).** WVO 5204, 5550, 5801 and 5805 have the decipherment over the numbers or on a separate sheet; see the next section.
-- **From the order of the block alone (B):** 41-45 w, 50 x, 95 g, and 106-108 and 110 k. Only 50 and 95 occur here, in "six", "chevaux", "excuse", "Polongne", "accompaigner" and "guerroiable".
+- **From the order of the block alone (B):** 41-45 w, 50 x, 95 g, and 106-108 and 110 k. Only 50 and 95 occur here as letters, in "six", "chevaux", "excuse", "Polongne", "accompaigner" and "guerroiable".
 - **313 = village (P).** Louis's letter WVO 4614, p. 3, has "ung grand 313 lequel on poulroit", and its decipherment on p. 6 "vng grand villaige lequel on pourroit retrancher" (printed by Groen, *Supplément*, no. 49, p. 156*).
 - The name values are written in modern spelling. A number does not show the plural: "les village".
 
@@ -96,6 +100,13 @@ One gloss disagrees: in WVO 5801 p. 5 the decipherer writes "le conte Louis" ove
 
 **Open:** 204, where new troops for Alba came from: "d'204" asks for a name that starts with a vowel, and Italy would fit. 205, where the Italians and Spaniards were to go: the Low Countries would fit, also in "E.G. und 205 sachen" (5797 p. 5). Neither has a gloss.
 
+## WVO 4612
+Read by Gustav Fagerlind with AI (Claude Opus 5.6). There is no second, independent transcription of this letter, unlike the other three.
+- **Letters and syllables.** The key is the same, but a number from 1 to 95 may also be a syllable: 1-5 ba be bi bo bu, 6-10 ca ce ci co cu, and so on in alphabetical order to xa xe xi xo xu (91-95), with 61-65 for qua, que, qui, quo. The page does not show which is meant. The choice is ours, by the sense, and stands number by number in `alignment_4612.tsv`. Of the 95 places, 60 occur here as a syllable; `syllables.tsv` marks which. The others follow from the order alone.
+- **How far that is checked.** `check_4612.py` rebuilds the raw output and the counts, and fails if any chosen value is not in the tables. All 873 numbers fit, in order. The syllables were also tried on ten passages of WVO 5805, whose text Groen prints (IV, no. 445), and fit all ten.
+- **Names without a gloss.** 279 is Liège from the sense: a close neighbour of Louis's camp, with a bishop. 314 is the chasteau of Limbourg, next to 312 ville and 313 village. Both are `open` in `key.tsv` and count as holes. In this letter "de" stands before 201 and 202, so 201 is entered as "Allemagne", without the article.
+- **Changed since issue #3100:** 63 is qui and 62 que ("le temps, qui tout a coup devint fascheux", "eust permis que les forces", "en payant, qui nous est ung bon moien"), and 54 is y in "y en arriveront". The first version had "a" and "n'en" there, and called the sentence about the snow broken. It is not.
+
 ## The two readings compared
 Gustav Fagerlind compared the two transcriptions number by number and found 3,308 of our 3,335 numbers the same; most of the others give the same letter or are damaged (issue #3100). We have not seen his files, only what the issue says. He took over our values listed above and several words. His points on ours, each looked at again on the scan by one AI agent on 23 December:
 | place | his reading | what the scan shows | now |
@@ -119,7 +130,7 @@ Not seen: Groen V; Gachard IV-VI; Demandt; van Herwerden, *Lodewijk van Nassau* 
 ## Conventions
 Clear words are in `{ }`. The spelling is what the key gives; u or v, i or j, capitals, apostrophes and punctuation are ours. `[ ]` marks a hole: a letter that is lost or that the key does not give, or a name that we infer; `[<205>]` is a number without a value. The English has the same holes. A number for a name counts as one word.
 
-**Slips left as written** are not counted as holes: *da* (du), *Turd* (Turc) in 4610; *craidre* (craindre), *necessiue* (necessite) in 4611; *nots* (nous), *depuir* (depuis) in 4616. If they were, the letters would stand at 93.6%, 97.9% and 90.8%: no status changes. A stray *u* after "noz princes" (4610 p. 1) is no word and is not counted. The "a" before "Ober" in 4616 is a plain letter a.
+**Slips left as written** are not counted as holes: *da* (du), *Turd* (Turc) in 4610; *craidre* (craindre), *necessiue* (necessite) in 4611; *paur* (pour), *no* (ne), *pa* (pas) in 4612; *nots* (nous), *depuir* (depuis) in 4616. If they were, the letters would stand at 93.6%, 97.9%, 97.1% and 90.8%: no status changes. A stray *u* after "noz princes" (4610 p. 1) is no word and is not counted. The "a" before "Ober" in 4616 is a plain letter a.
 
 ## Corrections in the reading, each counted as a hole
 | place | key gives | read as | what the page shows |
@@ -150,6 +161,9 @@ Two AI readers copied the lines (A, B in `readers/`), B blind to the text. A thi
 - 27 (4611 p. 2 l. 21) - read: s, hommes; checked: image, decode; the first figure is blotted.
 - 34 (4611 p. 2 l. 32) - read: t, iugement; checked: image, decode; the 4 is written over.
 - 61 (4611 p. 3 l. 5) - read: a, par; checked: image, decode; left out by the writer and added above with a caret. The gloss of the time over it says "par".
+- 28 (4612 p. 1 l. 9) - read: hole, ma[r]cher; checked: image, decode; the last figure has a closed upper loop, but not the flat top this hand gives its 8. 22 (r) makes the word, 28 is s or he. We do not decide it from the sense.
+- 102 (4612 p. 1 l. 7) - read: i, neiges; checked: image, decode; our first copy had 101, the same letter.
+- 77 (4612 p. 1 l. 15) - read: d, rendre; checked: image, decode; written over another number.
 - 26 (4616 l. 2, end) - read: s, logies; checked: image, decode; blotted, 22 possible ("logier").
 - 1? (4616 l. 8, end) - read: hole, Cle[.]ves; checked: image, decode; a smeared figure like a 2 at the torn edge. If it is 12 and a third figure, it is a null and the word is whole. That would bring the letter to 62 of 65 (95.4%). We do not decide it from the sense.
 - 27 (4616 l. 10) - read: s, advis; checked: image, decode; A had 21. The bar of the 7 is there.
@@ -162,6 +176,8 @@ In the clear words of 4610, "tout y a quoy" (p. 3) is not certain; the sense ask
 - 4610: eight words at a fold, a hole or under a paper flap. Blocker: needs-physical-access; the flap can be lifted at the Koninklijk Huisarchief, or a new scan made with it open. Ours is the duplicate, so the other copy would do too; WVO lists none.
 - 4610: four words with a slip of the writer. Blocker: needs-physical-access; only the other copy could show them right.
 - 4611: "guerr[o]iable", a blotted number. Blocker: needs-physical-access; the original, or a better scan.
+- 4612: 279 (three times) and 314, names without a decipherment. Blocker: no-key-material; the key sheet, or another letter with a decipherment, would settle them.
+- 4612: ma[r]cher, one doubtful figure. Blocker: needs-physical-access; the original, or a better scan.
 - 4616: three words at the torn right edge (Cle[.]ves, advert[i], poulrion[s]) and one slip of the writer (nou[s]), which only another copy could show right. Blocker: needs-physical-access; the original, or a better scan. One of the three would bring the letter over 95%.
 
 ## Escalation
@@ -178,6 +194,7 @@ In the clear words of 4610, "tout y a quoy" (p. 3) is not certain; the sense ask
 ## Tests
 - `docs/_validate.py`: pass. The text scores -2.040 per letter; 200 random keys average -5.753 (best -5.153); keys fitted to shuffled text reach -3.565 at best.
 - `docs/_replay.py --check`: every difference between key and reading is marked.
+- These three tests cover 4610, 4611 and 4616. For 4612, `check_4612.py --check` rebuilds the counts and the raw output.
 - `count_words.py --check` and `decrypt.py --check` rebuild the counts and the raw output.
 
 ## Tools and models
@@ -186,4 +203,5 @@ AI agents under Andrew Beling's direction (Claude Opus 5.6) transcribed, read, c
 ## Provenance and licence
 Originals: Koninklijk Huisarchief (Koninklijke Verzamelingen), The Hague. Scans: Huygens Institute, WVO, made from microfilm and photocopies. **No image is in this folder.** Terms for the scans: not established. WVO asks for this form of citation: "[Lodewijk van Nassau] aan [Willem van Oranje], 12-4-1574, De correspondentie van Willem van Oranje nr. 4616", with date and address.
 Solution: Gustav Fagerlind, https://www.gc6.se/analys/. Independent second reading (the transcriptions, readings, translations, key table and notes in this folder): Andrew Beling (ajbeling), with AI agents. The values and corrections marked as his are from issue #3100.
-Our text and notes are CC BY 4.0; the scripts are MIT, as in the repository. This does not cover the scans, or what Gustav Fagerlind adds for WVO 4612, which carries his own statement.
+Our text and notes are CC BY 4.0; the scripts are MIT, as in the repository. This does not cover the scans.
+WVO 4612 (its transcription, reading, translation, alignment, the syllable table, `check_4612.py` and the section above): Gustav Fagerlind, https://www.gc6.se/analys/, with AI (Claude Opus 5.6). Text CC BY 4.0, script MIT.

@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "fuentes1605",
- "title": "Philip III to the Count of Fuentes, governor of Milan, 1604-1607 (BNE Mss/8695, vol. 1): royal cipher, key proposed from the decipherments of the time, not validated",
+ "title": "Philip III and the Duke of Lerma to the Count of Fuentes, governor of Milan, 1604-1607 (BNE Mss/8695, vol. 1): royal cipher, key from the decipherments of the time; key v4 passes a fourth held-out test after three failures",
  "documents": [
   {
    "id": "N8",
@@ -342,6 +342,176 @@
     "image_quality": "good",
     "notes": "Use: held out in test 3 (failed), then learning for key v4. First transcription (transcriptions/) had known errors (DEVIATIONS-3.md); replaced by a second transcription by another AI agent (v4/retranscription/, converted in v4/transcriptions/). No person checked the signs."
    }
+  },
+  {
+   "id": "N15",
+   "read": "not read",
+   "shelfmark": "Biblioteca Nacional de España, Mss/8695, vol. 1, ff. 926-929 (PDF 877-878, 880)",
+   "date": "8 April 1604",
+   "year": 1604,
+   "country": "Spain",
+   "route": "Philip III (countersigned Pedro Franqueza) -> Count of Fuentes, governor of Milan",
+   "places": {
+    "from": "Valladolid",
+    "to": "Milan"
+   },
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear leaf headed \"Descifrado\", PDF 878-879"
+   },
+   "length": {
+    "tokens": 1298,
+    "unit": "symbols",
+    "measured": true,
+    "file": "v5/transcriptions/N15_cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BNE digital copy (PDF), downloaded by hand",
+    "image_quality": "good",
+    "notes": "Use: held out in test 4 (passed), then learning for key v5. Cipher copied twice (the author and a separate agent with no key), settled on the image before the clear was opened (v5/CIPHER-SETTLED.md). Clear leaf copied twice by two separate agents blind to cipher and key, settled by a third (v5/CLEAR-SETTLED-fr.md). No person checked the signs."
+   }
+  },
+  {
+   "id": "N10",
+   "read": "not read",
+   "shelfmark": "Biblioteca Nacional de España, Mss/8695, vol. 1, f. 907 (PDF 861-862)",
+   "date": "Madrid, 14 June 1606",
+   "year": 1606,
+   "country": "Spain",
+   "route": "Philip III (countersigned Pedro Franqueza) -> Count of Fuentes, governor of Milan",
+   "places": {
+    "from": "Madrid",
+    "to": "Milan"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "A few lines of clear on PDF 862 (f. 908)"
+   },
+   "length": {
+    "tokens": 59,
+    "unit": "symbols",
+    "measured": true,
+    "file": "v5/copies/N10_cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BNE digital copy (PDF), downloaded by hand",
+    "image_quality": "good",
+    "notes": "Learning (key v5), descriptive only. Letter mostly in clear; the clear leaf covers only the first two cipher lines. Cipher copied once; clear copied twice."
+   }
+  },
+  {
+   "id": "N21",
+   "read": "not read",
+   "shelfmark": "Biblioteca Nacional de España, Mss/8695, vol. 1, f. 958 (PDF 904-905)",
+   "date": "Balsaín, 14 October 1604",
+   "year": 1604,
+   "country": "Spain",
+   "route": "Philip III (countersigned Pedro Franqueza) -> Count of Fuentes, governor of Milan",
+   "places": {
+    "from": "Balsaín",
+    "to": "Milan"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear leaf, PDF 905 (f. 959)"
+   },
+   "length": {
+    "tokens": 106,
+    "unit": "symbols",
+    "measured": true,
+    "file": "v5/copies/N21_cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BNE digital copy (PDF), downloaded by hand",
+    "image_quality": "good",
+    "notes": "Learning (key v5), descriptive only. Letter partly in clear. Cipher copied once; clear copied twice."
+   }
+  },
+  {
+   "id": "N22",
+   "read": "not read",
+   "shelfmark": "Biblioteca Nacional de España, Mss/8695, vol. 1, f. 961 (PDF 907-908)",
+   "date": "enclosure: copy of a letter of Baltasar de Zúñiga to Philip III, Paris, 15 December 1604",
+   "year": 1604,
+   "country": "Spain",
+   "route": "Philip III (countersigned Pedro Franqueza) -> Count of Fuentes, governor of Milan",
+   "places": {
+    "from": "Paris (copy sent from the court)",
+    "to": "Milan"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear leaf \"Copia de carta de Don Baltasar de Zúñiga\", PDF 908-909"
+   },
+   "length": {
+    "tokens": 1441,
+    "unit": "symbols",
+    "measured": true,
+    "file": "v5/copies/N22_cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BNE digital copy (PDF), downloaded by hand",
+    "image_quality": "good",
+    "notes": "Learning (key v5), descriptive only. Cipher copied once (part of page 2 lost in the fold); clear copied twice."
+   }
+  },
+  {
+   "id": "N24",
+   "read": "not read",
+   "shelfmark": "Biblioteca Nacional de España, Mss/8695, vol. 1, f. 313 (PDF 300)",
+   "date": "Madrid, 19 April 1607",
+   "year": 1607,
+   "country": "Spain",
+   "route": "Duke of Lerma (signed \"El duque y marqués de Denia\") -> Count of Fuentes, governor of Milan",
+   "places": {
+    "from": "Madrid",
+    "to": "Milan"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear leaf, PDF 299 (f. 311)"
+   },
+   "length": {
+    "tokens": 331,
+    "unit": "symbols",
+    "measured": true,
+    "file": "v5/copies/N24_cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BNE digital copy (PDF), downloaded by hand",
+    "image_quality": "good",
+    "notes": "Learning (key v5), descriptive only. Cipher copied once; clear copied twice."
+   }
   }
  ],
  "system": {
@@ -370,7 +540,7 @@
    "present": true
   },
   "word_division": "none",
-  "distinct_symbols": 277,
+  "distinct_symbols": 346,
   "diacritics": {
    "used": true
   },
@@ -446,13 +616,28 @@
    "kind": "transcription",
    "what": "The other seven letters reread by another agent: clear leaves whole, five cipher lines each without seeing ours. N19 cipher and clear, N20 and N6 cipher, N8, N9 and N16 clear corrected in v4/transcriptions/ (ERRATA.md). Three values added to key v4 (277). No test run again.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Test 4 (fourth test, after three failures), key v4 unchanged on the letter of 8 April 1604 (N15), protocol hashed before the clear leaf was opened: coverage 0.948, similarity 0.834, best of 200 shuffled keys 0.298. Bars 0.90, 0.80 and +0.20. Passed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "key from source",
+   "what": "Key v5 (346 values): key v4 plus 69 values read after test 4 from N15, N21, N22 (copy of a letter of Baltasar de Zúñiga) and N24 (the Duke of Lerma). Not tested on a held-out letter.",
+   "result": "partial"
   }
  ],
  "outcome": {
   "class": "already solved",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Ten letters aligned with their decipherments of the time; three held-out tests of earlier keys failed (the third flawed); key v4 not tested.",
+  "method_basis": "Fourteen letters aligned with their decipherments of the time; three held-out tests of keys v1-v3 failed, a fourth of key v4 passed (v5/MEASURE-N15.txt); key v5 not tested.",
   "contribution": [
    "transcription"
   ],
@@ -461,9 +646,9 @@
   ],
   "validation": {
    "date": "2026-12-23",
-   "verdict": "fail",
-   "file": "MEASURE-N4.txt",
-   "notes": "Contributor's held-out tests (not docs/_validate.py). Test 1 (MEASURE-N6.txt), test 2 (MEASURE-N19.txt) and test 3 (MEASURE-N4.txt) all failed: similarity 0.796, 0.766 and 0.764 against a bar of 0.80; far above shuffled keys (about 0.30). Key proposed, not validated. Same agent transcribed and tested. Hashes kept on this machine only. Test 3 used a faulty reference transcription (DEVIATIONS-3.md); not scored again. Test 2 used a faulty transcription of the cipher and a reference with wrong words (ERRATA.md); not scored again. The reference of test 1 was sound."
+   "verdict": "pass",
+   "file": "v5/MEASURE-N15.txt",
+   "notes": "Contributor's held-out tests (not docs/_validate.py). Test 4 passed with key v4 (similarity 0.834, bar 0.80; shuffled keys 0.298); it is a fourth try after three failures of keys v1-v3 (0.796, 0.766, 0.764; tests 2 and 3 flawed, see ERRATA.md and DEVIATIONS-3.md). One pass, not a replication. Key v5 is proposed, not validated."
   },
   "provenance": "contributed",
   "credits": [
@@ -482,28 +667,23 @@
    {
     "who": "dudout",
     "role": "transcription",
-    "note": "cipher and clear leaves transcribed; key proposed, three held-out tests failed",
+    "note": "cipher and clear leaves transcribed; key v4 passed the fourth held-out test after three failures; key v5 proposed",
     "date": "2026-12-23"
    }
   ],
   "gaps": [
    {
-    "item": "key not validated",
+    "item": "key v5 not validated",
     "blocker": "workable",
-    "detail": "Three held-out tests of keys v1-v3 failed (0.796, 0.766, 0.764; bar 0.80); the second and third used faulty transcriptions. Key v4 has not been tested; a test needs a letter not yet opened and a protocol hashed first."
-   },
-   {
-    "item": "letters not transcribed",
-    "blocker": "workable",
-    "detail": "About six more letters of 1604-1607 in the volume look to be in this cipher (PDF 300, 861-862, 877-880, 904-905, 907-909), most with clear leaves."
+    "detail": "Key v4 passed one held-out test (N15) after three failures; the 69 values added in v5 were read after that test and have no held-out test. A further unopened letter in this cipher would be needed."
    },
    {
     "item": "second transcription",
     "blocker": "workable",
-    "detail": "Whole second transcription for N4, N7 and N23 only (another AI agent). For the other seven, clear leaves transcribed twice, cipher five lines each (ERRATA.md)."
+    "detail": "Cipher of N10, N21, N22, N24 copied once (one agent); their clear leaves twice, with the differences not settled (copy A used as reference). N15 copied twice on both sides."
    }
   ],
-  "notes": "No new reading: the text is the decipherment of the time. Decoded, not read; tests failed; key v4 proposed, not validated.",
-  "key_file": "v4/key_v4.tsv"
+  "notes": "No new reading: the text is the decipherment of the time. Key v4 passed one held-out test after three failures; key v5 proposed, not validated.",
+  "key_file": "v5/key_v5.tsv"
  }
 }

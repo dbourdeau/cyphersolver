@@ -1,0 +1,104 @@
+{
+ "schema_version": 1,
+ "target": "hop1692",
+ "title": "Jacob Hop to the Grand Pensionary of Holland, Copenhagen, November 1692 (Nationaal Archief 1.01.02 inv. 8636): key from the clear text of the draft",
+ "documents": [
+  {
+   "id": "1692-11-25",
+   "read": "read",
+   "shelfmark": "Nationaal Archief, The Hague, 1.01.02 (Staten-Generaal), inv. 8636, scans 31, 33, 35 and 36",
+   "date": "15/25 November 1692",
+   "year": 1692,
+   "country": "Netherlands",
+   "route": "Jacob Hop, Copenhagen -> Grand Pensionary of Holland (Anthonie Heinsius), The Hague; draft in Hop's register",
+   "places": {"from": "Copenhagen", "to": "The Hague"},
+   "language": "Dutch",
+   "pages": 5,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": ["interlinear"],
+    "source": "The draft is written in clear; the numbers stand above the words to be put in cipher.",
+    "partial": false
+   },
+   "length": {"tokens": 736, "distinct": 93, "unit": "code groups", "measured": true, "file": "transcription.tsv"},
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief images, 5000 pixels; not in this repository",
+    "image_quality": "good",
+    "notes": "Numbers: one reading, by an agent who knew the clear text and the key. Clear text: a second agent who saw only the images; four words changed at the image. No person has checked them."
+   }
+  }
+ ],
+ "system": {
+  "types": ["polyalphabetic", "homophonic"],
+  "summary": "Numbers 25-96 for 24 letters, three per letter, 24 apart; a number from 1 to 24 shifts the alphabet until the next one.",
+  "symbol_kind": "digits",
+  "digit_groups": {"width": "1-2", "separation": "dots"},
+  "distinct_symbols": 93,
+  "diacritics": {"used": false},
+  "homophones": {"used": true},
+  "nomenclator": {"present": false},
+  "nulls": {"present": "unknown"},
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "notes": "Indicators 13, 21 and 23 do not occur in the letter."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "where": "Clear text in the draft itself (no key found). Substance of the letter in N. J. den Tex, Jacob Hop (Amsterdam 1861), pp. 189-190.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": ["images", "known plaintext"],
+  "attack": "archive decipherment",
+  "human_role": "Brice Dudout directed the work. Claude Opus agents found the pages, transcribed them, took the key from the clear text and wrote the files. No person has checked the numbers or the text.",
+  "tools": ["Nationaal Archief images", "Open Archieven search", "verification/check_key.py"],
+  "models": ["claude-opus-5-6"],
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {"date": "2026-12-23", "kind": "key from source", "technique": ["plaintext matching"], "what": "Shifts of 21 indicators taken from the words written under the numbers.", "result": "worked"},
+  {"date": "2026-12-23", "kind": "transcription", "what": "Numbers of 121 words read again in full after a first copy proved to have gaps; the clear text transcribed by a second agent from the images alone.", "result": "worked"},
+  {"date": "2026-12-23", "kind": "verification", "technique": ["plaintext matching"], "what": "Key applied to all 121 words: 107 agree with the clear, 690 of 707 letters in order; 200 permuted keys give at most 261. Descriptive: same text as the key, no held-out part.", "result": "worked"},
+  {"date": "2026-12-23", "kind": "literature search", "what": "Den Tex 1861 gives the substance of the letter in print, found after the key was taken. Van der Heim: letter not there in the machine text. DECODE and this repository: nothing on it. Search not complete.", "result": "partial"}
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key taken from the clear words of the draft, which stand under their numbers.",
+  "first_break": false,
+  "contribution": ["transcription", "key recovered"],
+  "verification": ["contemporary decipherment"],
+  "provenance": "contributed",
+  "credits": [
+   {"who": "dudout", "role": "new cipher", "date": "2026-12-23", "note": "NL-HaNA 1.01.02 inv. 8636, found in our own search of the Nationaal Archief; not in the harvest of 11 Nov 2026. Not 'with solution': the text was known in clear."},
+   {"who": "contemporary", "role": "prior solution", "date": "1692", "note": "The writer's own clear text, in the draft.", "published": false},
+   {"who": "contemporary", "role": "key or decipherment used", "date": "1692", "note": "The same clear text, from which the key was taken.", "published": false},
+   {"who": "dudout", "role": "transcription", "date": "2026-12-23", "note": "Brice Dudout, with Claude Opus agents: transcription, and key taken from the draft."}
+  ],
+  "gaps": [
+   {"item": "Indicators 13, 21 and 23", "blocker": "no-key-material", "detail": "Not used in this letter. If each shift is used once, theirs are 1, 6 and 9 in an unknown order."},
+   {"item": "Seven letters", "blocker": "illegible", "detail": "Digits lost in the gutter or under a blot; the clear word supplies them."}
+  ],
+  "texts": [
+   {
+    "doc": "1692-11-25",
+    "transcription": "transcription.tsv",
+    "decryption": "decryption.txt",
+    "contemporary": "clear_text.txt",
+    "reading": "reading/clear_nl.md",
+    "reading_review": {"grade": "A", "by": "PR review of #3342 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read the Dutch as sentences with its English: connected, and the doubtful words are marked. The text is the writer's own clear draft, not a reading from the key; the key alone gives 107 of the 121 enciphered words letter for letter. The numbers on scan 33 (right) compared with the image: no difference."},
+    "translation": "reading/clear_en.md",
+    "language": "nl",
+    "state": "read",
+    "note": "The reading file gives the clear text of the draft: known then, not read here. decryption.txt is the unedited output of a key taken from the same text, enciphered words only.",
+    "summary": "Hop explains how the Danish ministers profit from France: gifts, passports for ships, free shares in them. To win them over, a yearly pension may do more than one present; he asks for wider powers."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No solution and no reading is claimed."
+ }
+}

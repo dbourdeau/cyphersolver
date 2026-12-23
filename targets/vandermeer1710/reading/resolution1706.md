@@ -1,0 +1,7 @@
+# States General, The Hague, 4 January 1706 (scans 16-18): Dutch text, passages in cipher in bold
+
+Text of the minute in clear (scan 16), abbreviations written out.
+
+Ontfangen een missive van den Heer Vander Meer, haer Ho: Mo: extraordinaris Envoyé aen het hof van den Heere Hertogh van Savoyen, gescreven tot Turin den 4 November lestleden, geaddresseert aen den Griffier Fagel, aen haer Ho: Mo: kennisse gevende, **dat de Colonel Cavalier, met goedvinden van sijn Coninglijke Hoogheid, door onbekende wegen sigh wederom na de Sevennes soude begeven, dat den Heer Hil en hij Heer Vander Meer hem credit gefurneert hadde voor drie hondert pistolen, om die te Geneve te kunnen trecken, versoeckende haer Ho: Mo: approbatie, en dat gelieven te ordonneren wat somme daer en boven sal mogen ordonneren aen de Sevennoisen of Cavalier te remitteren.**
+
+Waer op gedelibereert sijnde is goedgevonden en verstaen, dat aen gemelten Heer Vander Meer sal werden gerescribeert, dat haer Ho: Mo: haer laten welgevallen het geene by hem in desen albereyts is gedaen, en dat hij **boven de hondert pistolen voor dewelcke hy albereyts credit heeft gefurneert te Geneve, nogh voor drie of vier hondert pistolen by provisie credit sal mogen furneren, om aen de Sevennoisen ofte Cavallier geremitteert te werden, mits dat hij sal sorge dragen, dat altijt van wegen Engeland het dubbelt werd gefurneert tegen het enckelt van den Staet, soo dat Engeland 2/3 tegen den Staet een derde kome te dragen, sullende dese penningen aen hem Heere Vander Meer werden gerembourseert.**

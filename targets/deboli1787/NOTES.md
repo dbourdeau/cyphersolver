@@ -122,3 +122,12 @@ deboli1788-1791 work this builds on.
 ## 14 Nov 2026 full-texts audit
 
 The 14 entries of `outcome.texts` had no `summary`. Each now has one, condensed from the English summaries of `translation.md` (written 5-6 Nov 2026 from the readings); probable names are marked probable as there. No text file changed and nothing new was read.
+
+## Second transcription of the six pieces without a known clear (`dudout/second-transcription/`, 23 Dec 2026)
+
+Brice Dudout, with Claude Opus 5.6 agents. p13, p21, p28, p33, g1 and g3 were copied again from the images without the first copy or the key, the 101
+differences (of 2,708 groups) were settled on the image without knowing which copy was older, and the result was decoded with the unchanged key and read by two
+separate readers; a word is sure only where both agree. After the second transcription: **1,249 of 1,449 words sure = 86.2 %** on these six
+pieces (before: 1,232 of 1,577 = 78.1 %), 123 probable, 77 unresolved (before: 283). Sure words rise by only 17; most of the change is
+loose syllables that now join into words, which lowers the word count. No piece reaches 95 %: still read in part. The key test is still failed,
+the declared 78.1 % for the folder is not changed, and none of the files above is modified. Details and limits: the folder's README.

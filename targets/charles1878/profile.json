@@ -1,0 +1,256 @@
+{
+ "schema_version": 1,
+ "target": "charles1878",
+ "title": "General Hipólito Charles, Saltillo, to the Minister of War, 6 April 1878 (AHSEDENA XI/481.4/9923, p. 2-3): telegram in odd numbers, two copies, read in part",
+ "documents": [
+  {
+   "id": "f1",
+   "read": "read in part",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9923, PDF p. 2",
+   "date": "6 April 1878, received 9 April, 7.35 p.m.",
+   "year": 1878,
+   "country": "Mexico",
+   "route": "Gen. Hipólito Charles (Saltillo) -> Minister of War (Mexico City)",
+   "places": {
+    "from": "Saltillo",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment found in the neighbouring pages (p. 4 to 6)."
+   },
+   "length": {
+    "tokens": 210,
+    "distinct": 22,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_f1.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9923.pdf#page=2",
+    "image_quality": "good",
+    "notes": "Transcribed by a Claude agent (Opus 5.6), who already had the key, and hashed before decoding; a second Claude agent, given only the images, agrees on every number. No person has checked it."
+   }
+  },
+  {
+   "id": "f2",
+   "read": "read in part",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9923, PDF p. 3",
+   "date": "6 April 1878, received 9 April, 9.40 p.m.",
+   "year": 1878,
+   "country": "Mexico",
+   "route": "Gen. Hipólito Charles (Saltillo) -> Minister of War (Mexico City)",
+   "places": {
+    "from": "Saltillo",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment found in the neighbouring pages (p. 4 to 6)."
+   },
+   "length": {
+    "tokens": 210,
+    "distinct": 23,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_f2.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9923.pdf#page=3",
+    "image_quality": "good",
+    "notes": "Transcribed by a Claude agent (Opus 5.6), who already had the key, and hashed before decoding; a second Claude agent, given only the images, agrees on every number. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Simple substitution: the odd numbers from 11 to 59 stand for the alphabet in order (11 a, 13 b, 15 c ... 57 y, 59 z). 29, 37 and 55 (j, ñ and x by their place) are not attested in the pairs.",
+  "symbol_kind": "digits",
+  "word_division": "none",
+  "distinct_symbols": 22,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "Repository (main 205ce9305af), pull requests and issues on 23 Dec 2026: only the note in research/hunt_2026-12-21/digital/held.json, which gives the rule of the key and the first words. DECODE public search of the same day by name (Hipólito 0; Charles 254, not sifted) and by shelfmark (481.4: 29 records, none Mexican). Published folders and open pull requests on the same series: none covers file 9923. Cryptiana live, HCPortal, printed editions and biographies of Charles were not searched, so this is not conclusive."
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout asked for the work; Claude agents (Opus 5.6) transcribed, built the key, ran the test and wrote the reading. No person has checked the images or the reading.",
+  "tools": [
+   "verification/outils/measure_pair.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis"
+   ],
+   "what": "Daniel Bourdeau's sweep of 21 Dec 2026 had seen that odd numbers from 11 run through the alphabet.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Key written from the telegram of 4 May 1878 (f. 6) and the clear text the Ministry made of it (f. 5): 284 letters, 22 values.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Telegram of 5 July 1878 (f. 28), transcribed and hashed before its clear text (f. 27) was opened: 0.908 of the letters agree on 109 numbers, best of 200 shuffled keys 0.413. Bar fixed before: 0.85 and 0.25 above the best control.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Second transcription of both copies from the images alone, by another Claude agent: 420 of 420 numbers agree. A third agent divided the raw decodes into words without seeing our reading.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "Values taken from another telegram of the same file and its period clear text; the rule had been seen by Daniel Bourdeau.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.806,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "Strict count: words that the key gives with no wrong, missing or extra number, 79 of 98 over the two copies.",
+  "verification": [
+   "matched control",
+   "contemporary decipherment",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-23",
+   "verdict": "pass",
+   "notes": "Own test, not docs/_validate.py: verification/README.md."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Sweep of 21 Dec 2026 (research/hunt_2026-12-21/digital/held.json): the telegrams, the rule of the key and the first words.",
+    "date": "2026-12-21"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "Transcription, full key, test and reading, made with Claude agents (Opus 5.6).",
+    "date": "2026-12-23"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "*de se cree sin* and *manifestado*",
+    "blocker": "no-key-material",
+    "detail": "Both copies carry the same faulty numbers, underlined by a clerk on the first; the slip is in the text sent from Saltillo."
+   },
+   {
+    "item": "other words with one wrong or missing number",
+    "blocker": "no-key-material",
+    "detail": "In [?...] in the readings."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f1",
+    "label": "6 April 1878, first copy",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3328 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Connected Spanish; 40 of 49 cipher words from the key. The passage \"de se cree sin\" is not settled and is marked. Scan opened: the numbers compared agree, and the reply on the sheet (the means proposed is already being tried) fits."
+    },
+    "transcription": "transcription_f1.txt",
+    "decryption": "texts/decryption_f1.txt",
+    "reading": "texts/reading_f1.md",
+    "translation": "texts/translation_f1.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.816,
+    "cipher_words": 49,
+    "holes": 9,
+    "cipher_markup": "⟦⟧",
+    "summary": "Pedro Martínez is at his hacienda, feels unsafe and goes out every night; a political measure could calm the unrest in the sierra."
+   },
+   {
+    "doc": "f2",
+    "label": "6 April 1878, second copy",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3328 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "The same telegram as the first copy, 39 of 49; the same passage is not settled. Scan opened: the numbers agree."
+    },
+    "transcription": "transcription_f2.txt",
+    "decryption": "texts/decryption_f2.txt",
+    "reading": "texts/reading_f2.md",
+    "translation": "texts/translation_f2.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.796,
+    "cipher_words": 49,
+    "holes": 10,
+    "cipher_markup": "⟦⟧",
+    "summary": "Pedro Martínez is at his hacienda, feels unsafe and goes out every night; a political measure could calm the unrest in the sierra."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image in the repository; the scans are linked. No reading_review yet."
+ }
+}

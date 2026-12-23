@@ -1,0 +1,61 @@
+place	groups	tried	best candidate or none	alphabetical window
+p1.01 [?é]	-é	adds nothing after l'adresse	none	2887=Duc 2888=Duchesse < 3000=-é/S > 3003=-ée 3005=-ée
+p1.01 [?Votre_Excellence]	(Votre_Excellence)	T value	Votre_Excellence	1704=vont 1706=VMté < 1707=Votre_Excellence/T > 1708=Votre 1710=voudr-
+p1.01 [1261d]	1261d	N3 fallback with no value; window -sc-..scru	scr (manuscrit)	1260=scène 1260c=-sc- < 1261d=no line > 1263=séances 1264=second
+p1.02 [?concernant]	concerne -ant	values give concerneant; extra e	concernant	2431=con- 2432=concert < 2433=concerne/P > 2434=conç- 2436=conclue
+p1.02 [?prétentions]	prétexte -tion -s	prétexte is N3 fallback 847a	prétentions	846=préten- 846a=préten- < 847a=no line > 848=préven- 850=preuve
+p1.02 [ga]	Za- (end of Gonza)	name ends without its last syllable; supplied	ga (Gonzaga)	1778=Z- 1780=-z- < 1781=Za-/P > 1783=-ze- 1785=-zi
+p1.03 [?é]	-é	adds nothing after chargé; à la charge wanted	none	2887=Duc 2888=Duchesse < 3000=-é/S > 3003=-ée 3005=-ée
+p1.03 [?fe]	(fe-)	T value	fe- (fera)	3381=. 3382=	P
+3383	 < 3385=fe-/T > 3402=deux 3403=3
+p1.03 [?1055]	[?1055]	doubtful group; 1055 = -ra fits fera	-ra	1053=-r 1054=-r- < 1055=-ra/S > 1057=-re 1060=-ri-
+p1.05 [?mon]	mis	mis is N3 fallback 435b; no sense before dit	mon (mon dit rapport)	432a=-ministr- 433=que < 435b=no line > 436=mission 437=modér-
+p1.06 [?rapport]	rap- (port)	port is T	rapport	803=Polonois 804=-port- < 805a=port/T > 806=position 807=positive-
+p1.06 [3387]	3387	no key line; window after the punctuation codes	a punctuation sign	3381=. 3382=	P
+3383	 < 3387=?/N > 3402=deux 3403=3
+p1.06 [e]	os-	stem value; ending supplied	e (j'ose)	643=ordonn- 644=ordre < 653=os-/P > 658=outre 661=ouvert-
+p1.06 [?Votre_Excellence]	(Votre_Excellence)	T value	Votre_Excellence	1704=vont 1706=VMté < 1707=Votre_Excellence/T > 1708=Votre 1710=voudr-
+p1.06 [?vouloir]	voul- -ois	values give vouloïs; ois for oir	vouloir	625=officier 625b=offici- < 627=-ois/S > 628=ois 630=-oit
+p1.07 [?conférence]	confé- -ance	values give conféance; ren missing	conférence	2437=condition 2438=conduite < 2440=confé-/S > 2441=conféder- 2442=confi-
+p1.08 [?eu]	-eur	-eur is N3 fallback 3152a; r extra	eu	3150=évit- 3151=Europe < 3152a=no line > 3153=-euse 3154=eut
+p1.08 [?on]	(on)	T value; no sense before dernier	none (lundi?)	384=matin 385=mauvais < 387=on/T > 388=mécontente- 400=média-
+p1.08 [?dernier]	der- (-ir) -er	-ir is T, N3 fallback 521a	dernier	518=neutr- 520=-nie < 521a=no line > 523=Noblesse 525=noire
+p1.09 [?attribue]	-at- -tri- -bou- -é	values give attriboué; o extra	attribue	2236a=bou- 2242=bruit < 2245a=-bou-/P > 2247=Bavière 2250=Berlin
+p1.09 [?indisposition]	incident dis- position	incident is N3 fallback 84f; in wanted	indisposition	82e=impre 82f=im- < 84f=no line > 87h=indé- 88=indice-
+p1.10 [?fatigues]	(fa) -tis- (-gue) -s	two T values; -tis- is N3 fallback 1486a	fatigues	1484=-tion 1485=tir- < 1486a=no line > 1487=tombe 1488=-ton-
+p1.12 [?exigé]	/: -i- -ge	/: is N3 fallback 3374d	exigé	3362=guerre 3371=[¶] < 3374d=no line > 3375=:/_ 3377=:
+p1.13 [?déterminé]	déterminer -é	values give déterminere	déterminé	2816=détail 2817=dettes < 2818=déterminer/P > 2822=devant 2824=deven-
+p1.13 [le]	actuel- -ment	values give actuelment; le supplied	le	2041=acqui- 2042=actes < 2043=actuel-/S > 2044=adressé 2045=affaire
+p1.14 [?t]	-t-	adds nothing after veut	none	1433=-t- 1434=-t- < 1435=-t-/S > 1436=-t 1437=-ta-
+p1.14 [?doivent]	doit -vent	values give doitvent	doivent	2847=dit 2848=divers < 2852=doit/S > 2853=don 2854=donc
+p1.15 [?incessamment]	(mment)	T value	incessamment	82e=impre 82f=im- < 83=mment/T > 84=incident 87h=indé-
+p1.15 [1738]	1738	no key line; window W-..-wski	-wu- (Rzewuski)	1736=Wi- 1737=W- < 1738=?/N > 1755=-wski 1757=-x
+p1.15 [?ski]	(-ski)	T value	-ski	1424=Suède 1424a=Sved < 1432=-ski/T > 1433=-t- 1434=-t-
+p1.16 [?Dannemarc]	(Dannemarc)	T value	Dannemarc	2866=Duc_de 2871=dur- < 2873=Dannemarc/T > 2875=Dantzig 2880=Dimanche
+p1.18 [?passer]	passé -er	values give passeer	passer	740=par- 741=pas < 742=passé/S > 745=payé 746=peine
+p1.18 [2370]	2370	no key line; window changé..chargé	none	2346=Chancelier 2348=changé < 2370=?/N > 2371=chargé 2374=chasse
+p1.18 [?cha]	(cha-)	T value	cha- (Kochanowski)	2340=ceux 2344=chambre < 2345=cha-/T > 2346=Chancelier 2348=changé
+p1.18 [606]	606	no key line; window ou..obéi-	-now- or -ow- (Kochanowski)	603=ot 604=ou < 606=no line > 611=obéi- 613=objet
+p1.18 [?ski]	(-ski)	T value	-ski	1424=Suède 1424a=Sved < 1432=-ski/T > 1433=-t- 1434=-t-
+p1.19 [?Aloy]	a -lo- -y-	values give aloy, no word	none	1761=-xe 1762=-xi- < 1766=-y-/S > 1767=y 1771=-yé
+p1.20 [?1350]	[?1350]	doubtful group; 1350 = Her- gives Herherberg	-tz- (Hertzberg)	1346=souhaité 1348=Sour- < 1350=Her-/P > 1360=sous 1361=souten-
+p1.20 [a]	m'	a supplied (m'a dit)	a	1785=-zi 1804e=zw < 1806=a/S > 1808=ab- 1810=Ac-
+p1.20 [?mal]	mal	value gives a word with no sense here	none (même?)	362=maison 363=Maître < 365=mal/P > 366=malgré 368=mandé
+p2.01 [?al]	-al-	-al- N3 fallback 1818a; no sense after n'	none (avoit?)	1814=ag- 1816=ai < 1818a=no line > 2001=-am- 2002=an-
+p2.01 [?gagné]	gagné	value gives a word with no sense here	none (été?)	3324=-gri- 3328=est < 3334=gagné/S > 3336=garant- 3337=garni-
+p2.01 [?passer]	passé -er	values give passeer	passer	740=par- 741=pas < 742=passé/S > 745=payé 746=peine
+p2.01 [s]	jour	plural ending supplied	s	126=join- 127=-ion < 131=jour/S > 133=-ire 133a=ir
+p2.01 [?ici]	(ici)	T value	ici	32=hors 32b=ho- < 35=ici/T > 36c=hum- 40=-i-
+p2.02 [?s]	-s	adds nothing after circonstances	none	1221=rupture 1222=Russ- < 1230=-s/S > 1231=-s- 1232=s'
+p2.02 [?changer]	changé -er	values give changeer	changer	2344=chambre 2346=Chancelier < 2348=changé/P > 2371=chargé 2374=chasse
+p2.04 [?non]	(non)	T value; no place before signature	none	327=Majesté 328=main < 330=non/T > 360=mainten- 361=mais
+p2.04 [?Zablocki]	Za- -blo- (-cki)	-cki T; -blo- N3 fallback 2212d	Zablocki	2210=-ble 2211=-bli- < 2212d=no line > 2213=-blo- 2214=Bra-
+p2.05 [?post]	poste	poste is N3 fallback 812a	post (postscriptum)	810=possession 811=possible < 812a=no line > 813=posterieur 814=pour
+p2.05 [1261d]	1261d	N3 fallback with no value; window -sc-..scru	scr	1260=scène 1260c=-sc- < 1261d=no line > 1263=séances 1264=second
+p2.05 [1541]	1541	no key line; window trouve..Turc	tu (postscriptum)	1538=troupes 1540=trouve < 1541=no line > 1545=Turc 1550=-tz-
+p2.05 [?conférence]	confé- -ance	values give conféance	conférence	2437=condition 2438=conduite < 2440=confé-/S > 2441=conféder- 2442=confi-
+p2.06 [?Alopeus]	-al- -o- -pe- (usage)	usage T and N3 1562c; -al- N3 1818a	Alopeus	1557=un 1560=une < 1562c=no line > 1563=-us 1564=us
+p2.07 [s]	ministre	plural ending supplied	s	430=-miné 431=Ministère < 432=ministre/S > 433=que 435=mis
+p2.08 [?Alopeus]	(Alo) -pe- -us	Alo is T	Alopeus	2065=alli- 2066=alliance < 2068b=Alo/T > 2070=Ambassadeur 2071=ami-
+p2.08 [a]	-se -r-	values give ser; a supplied	a	1053=-r 1054=-r- < 1055=-ra/S > 1057=-re 1060=-ri-
+p2.08 [?requelle]	-re -quelle	values give requelle, no word	none	1033=-r 1034=quel < 1035=-quelle/P > 1036=quelqu' 1037=quelque
