@@ -1,0 +1,3 @@
+# Reading: 3 Jul 1908: a general's commission for Guillermo Espinosa (PDF p. 46-47)
+
+Por carta que {Gaudencio} {Maese} {escribió} de Clifton a Manuel Lucero y que administrador correos de esta ciudad remitió á la dirección general del ramo, diciendo haber visto nombramiento de general expedido [a] favor Guillermo Espinosa, quien andaba reclutando gente para atacar aquí con mil hombres. Esta noticia la dio jefe político en carta particular al Sr. Creel y á mí {verbalmente}, como se lo comuniqué a V. en mi telegrama de fecha 1º del actual. Hónrome comunicar á V. en contestación á su telegrafía relativa hoy.

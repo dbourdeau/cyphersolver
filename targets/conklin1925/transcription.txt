@@ -1,0 +1,93 @@
+# W. H. Conklin, 'C.C. characters' cryptogram of the Declaration of Independence (1925)
+# Catalogue 850 · NYPL Manuscripts and Archives Division, MssCol 176 (Bacon cipher collection, Riverbank Labs boxes)
+# Sources inspected:
+#   - Full sheet: scienceblogs.de/klausis-krypto-kolumne/files/2018/03/Declaration-of-Independence-encrypted.jpg (1010x1500)
+#   - High-res footer & row 39: Declaration-of-Independence-encrypted-Footer.jpg (2731x277)
+#   - High-res body close-up (rows 11-18, cols 12-28): Declaration-of-Independence-encrypted-bar.jpg (590x390)
+#
+# == VERBATIM FOOTER TEXT (read from 2731x277 high-resolution footer photo) ==
+# Line 1: DECLARATION OF INDEPENDENCE   1339 words with the names of its 56 signers  COPYRIGHT 1925
+# Line 2:                               (capitalization and punctuation indicated) keyed   William H. Conklin, M.D.
+# Line 3: with a study in high finance, a story of love and devotion, a history of successful effort ([3/8]000 words in all) in 1636 C.C. characters.
+# Note: The handwritten first digit of "[3/8]000" resembles 3 or 8 (Galland 1945 printed "8000"); the "3" in "1636" is overwritten by hand.
+# Sheet layout counted directly from the full photograph:
+#   - 3 centered title lines: 5 (large) + 5 (small) + 12 (medium) = 22 characters
+#   - 39 full body rows x 41 columns = 1,599 characters
+#   - Row 40 partial (left of footer) = 13 characters
+#   - Total in title + main grid = 1,634 characters (plus a separate 2-mark ink endorsement in the bottom margin)
+#
+# == FEATURE-CODED TRANSCRIPTION OF 56 UNCLIPPED HIGH-RESOLUTION C.C. CHARACTERS ==
+# Because the 1010x1500 full-sheet photograph (~21x29 px per body glyph) does not cleanly resolve fine ticks
+# across all 1,612 body glyphs, only unclipped, high-resolution glyphs are transcribed here:
+#   - All 22 title characters (T1.01-T1.05, T2.01-T2.05, T3.01-T3.12)
+#   - All 10 unclipped super-HD Row-39 footer characters (R39.C15-R39.C24 from Footer.jpg)
+#   - First 24 unclipped interior HD characters (B01.01-B02.12 from bar.jpg, sheet rows ~11-12)
+#
+# Quadrant feature code: UL.UR.LL.LR (Upper-Left, Upper-Right, Lower-Left, Lower-Right of vertical stem)
+#   0  = bare (no stroke in quadrant)
+#   H  = horizontal bar (2H = two parallel horizontal bars)
+#   U  = upward-away diagonal (\ on left, / on right; 2U = doubled)
+#   D  = downward-away diagonal (/ on left, \ on right; 2D = doubled)
+#   T  = closed triangle, flag, or loop against stem
+#   V  = chevron (< or > meeting at stem)
+#   X  = detached / floating mark beside stem
+#   +  = multiple distinct strokes in one quadrant (top to bottom)
+#   ?  = cramped or visually doubtful fine stroke
+#
+# Format: <label> <feature_code>
+T1.01 D.T.D.H
+T1.02 U+D.H.D.H
+T1.03 H+D.U.U.H
+T1.04 U.0.0.U+D
+T1.05 T+H.U.0.D
+T2.01 0.D?.H.U?
+T2.02 H.0.D.0
+T2.03 H.0.U.0
+T2.04 0.U+D?.H.H?
+T2.05 H.H?.0.0
+T3.01 U.U.D?.D?
+T3.02 U.D.U.D
+T3.03 0.0.2D.U
+T3.04 0.2H?.D.0
+T3.05 T.0.H.0
+T3.06 U.D.0.2H
+T3.07 U.D.0.D
+T3.08 H.U.H.D
+T3.09 H.U+H.0.D
+T3.10 U.U.H.H
+T3.11 0.T+H?.D.0
+T3.12 2H.0.D.0
+R39.C15 U.H.D.D+H
+R39.C16 T.U.D.H
+R39.C17 0.2D.0.H+D+H
+R39.C18 U+D+H.0.U+H.0
+R39.C19 0.U+2H.U.X+2D
+R39.C20 H+D+H.0.D.U
+R39.C21 H+D.0.T.H
+R39.C22 D.0.H.V+H
+R39.C23 0.D.2U+H.0
+R39.C24 0.U+H+U.H+D.D
+B01.01 U.0.0.T+H
+B01.02 T+H.0.0.D
+B01.03 0.2H+U.0.U
+B01.04 U+2H.U.0.2D
+B01.05 H+U.0.D.0
+B01.06 U+2H.0.0.U+2D
+B01.07 H.D.D.H
+B01.08 0.U+H.2U?.0
+B01.09 U+H.D.U+H.D
+B01.10 D.U.0.H+2D
+B01.11 0.2D.U.0
+B01.12 2U.D.U.H+H
+B02.01 0.U.U+H.D
+B02.02 H+D.H.D.0
+B02.03 0.U.0.T+D
+B02.04 T.0.H+U.D
+B02.05 U.U.D+H?.H
+B02.06 H+U.D.0.0
+B02.07 D.D.2U+H.0
+B02.08 2H?.2D.U.0
+B02.09 0.2D.H.U+H
+B02.10 D.0.T.H+T
+B02.11 T.0.D.T+H
+B02.12 U.U.H+U.H+D

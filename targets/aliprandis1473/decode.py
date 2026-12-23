@@ -5,6 +5,8 @@ and compares line for line with r5512_decryption.txt. No network access, no imag
 
     python decode.py            # print replay and verify against r5512_decryption.txt
     python decode.py --write    # write r5512_decryption.txt
+    python decode.py --v2       # verify r5512_signs_v2.txt against r5512_decryption_v2.txt
+    python decode.py --v2 --write  # write r5512_decryption_v2.txt
 """
 import csv
 import re
@@ -40,9 +42,11 @@ def decode_lines(signs_path=HERE / "r5512_signs.txt", key=None):
 
 
 def main():
-    lines, slots = decode_lines()
+    v2 = "--v2" in sys.argv
+    signs = HERE / ("r5512_signs_v2.txt" if v2 else "r5512_signs.txt")
+    dest = HERE / ("r5512_decryption_v2.txt" if v2 else "r5512_decryption.txt")
+    lines, slots = decode_lines(signs_path=signs)
     text = "\n".join(lines) + "\n"
-    dest = HERE / "r5512_decryption.txt"
     if "--write" in sys.argv:
         dest.write_text(text, encoding="utf-8", newline="\n")
         print(f"Wrote {dest.name}: {len(lines)} lines, {slots} slots")

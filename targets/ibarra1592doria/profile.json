@@ -1,0 +1,229 @@
+{
+ "schema_version": 1,
+ "target": "ibarra1592doria",
+ "title": "Diego de Ibarra to Prince Doria, Paris, 26 November 1592 (BnF fr. 3641 no. 47)",
+ "documents": [
+  {
+   "id": "no47",
+   "read": "read",
+   "shelfmark": "BnF fr. 3641 no. 47, f. 103r-v (Gallica btv1b52508089f, views 223-224)",
+   "date": "26 Nov 1592",
+   "year": 1592,
+   "country": "Spain",
+   "route": "Paris -> Prince Doria, Genoa",
+   "places": {
+    "from": "Paris",
+    "to": "Genoa"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "interlinear",
+     "separate collection"
+    ],
+    "source": "Decipherment of the time over every line (gloss_no47.txt); clear copy of the time, BnF fr. 3982 no. 84, ff. 175v-176r (../ibarra1592/clear_copy_fr3982.txt), made from the glosses over this letter."
+   },
+   "length": {
+    "tokens": 1311,
+    "distinct": 115,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_no47.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Gallica, views 223-224",
+    "image_quality": "fair",
+    "notes": "Not blind: the period gloss stands over every line. Frozen (hash) before decoding; seven places corrected on the image afterwards. A second AI reader transcribed 12 lines (460 groups) without sight of it: one real difference, corrected; 33 marks hidden by the gloss were not seen. Marked Dupp.da; the leaves do not name the addressee, who is given by the clear copy."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "A Spanish cipher of 1592 used with Prince Doria: a letter-for-letter substitution, two signs each for a and e, with marks that add the vowel, and a few codes.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 29,
+  "diacritics": {
+   "used": true,
+   "note": "Cross above a, cross at lower right e, ring i, two dots o, one dot u, line below ch, loop doubles; a cross on a double bar marks a null."
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 5,
+   "kinds": [
+    "titles",
+    "names"
+   ],
+   "unread_groups": 0
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "doubled_letters": "loop above the letter",
+  "sibling_key": "none; the same letter in another cipher is targets/ibarra1592",
+  "notes": "distinct_symbols counts the 24 letter signs and five codes of key.tsv, without the eight marks."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The text was known: a decipherment of the time over every line, and a clear copy made from it (BnF fr. 3982 no. 84). Tomokiyo published the key. Satorunet read most of the same text from no. 50 with the clear copy (satoru.net/crypt/ibarra1592, October 2026).",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "published key",
+   "known plaintext"
+  ],
+  "attack": "published key",
+  "human_role": "Andrew Beling set the task and the rules. AI agents transcribed, compared, decoded, read and wrote. No person has checked the transcriptions, key or readings.",
+  "tools": [
+   "decrypt.py",
+   "count_words.py",
+   "replay.py",
+   "../ibarra1592/check_no47.py"
+  ],
+  "models": [
+   "Claude Opus 5.6"
+  ],
+  "first_date": "2026-12-21",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-21",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "No. 47 transcribed from Gallica and decoded with Tomokiyo's table of its cipher: 1,247 of 1,311 groups. x, z, j, ch, the doubling mark and five codes added from the gloss and from nos. 48-50.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "what": "The clear copy compared with the glosses over no. 47: it repeats 27 of the 38 places where the gloss departs from its cipher, so it was copied from them.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "No. 47 by Tomokiyo's table alone against nos. 48, 49 and 50 without values from no. 47 or the clear copy: 89.5%, 90.1% and 89.6% of letters match; 200 shuffled keys of no. 48 give at most 34.0%, of no. 47 at most 24.2%.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "what": "A second AI reader transcribed 12 of the 36 lines (460 groups) without sight of the first transcription, with the period gloss in view: one real difference, corrected; 33 marks hidden by the gloss were not seen.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "reading",
+   "what": "Read and translated: 507 of 521 cipher words by the strict count, 503 without the clear copy.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Split under the one-key rule, as the maintainer asked in review of pull request 3033: no. 47, in another cipher, moved from ibarra1592 to ibarra1592doria with its key, gloss, reading and counts. No reading, value or sign changed; both folders recounted: 507 of 521 words here, 1,809 of 1,848 there.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "partial",
+  "method": "read with known key",
+  "method_basis": "Tomokiyo's table gives 451 of 521 words, the period gloss over the letter 40 more, spellings in nos. 48-50 (targets/ibarra1592) 12, the clear copy 4. Without nos. 48-50 and the clear copy 491 words (94.2%) are read.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "fraction_read": 0.973,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "507 of 521 cipher words by count_words.py (COUNTS.json), 4 of them only with the clear copy (503, or 96.5%, without it); clear words not counted; a word with any lost, slipped or unexplained sign is a hole.",
+  "verification": [
+   "contemporary decipherment",
+   "key confirms",
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "key_evidence": "../ibarra1592/check_no47.py: this letter by Tomokiyo's table alone agrees with nos. 48-50, in another cipher, in 89.5% or more of their letters, against at most 24.2% for 200 shuffled keys of this letter.",
+  "gaps": [
+   {
+    "item": "Signs lost or cut at the binding, in eight words",
+    "blocker": "needs-physical-access",
+    "detail": "The leaves, or photographs with the binding opened. The other copies supply the sense."
+   },
+   {
+    "item": "L14 'campana': two marks hidden by the gloss",
+    "blocker": "illegible",
+    "detail": "A photograph that separates the inks."
+   },
+   {
+    "item": "Five words with a slip of the writer or a doubtful sign",
+    "blocker": "no-key-material",
+    "detail": "The signs are plain; nothing outside can lift them."
+   }
+  ],
+  "credits": [
+   {
+    "who": "tomokiyo",
+    "role": "key or decipherment used",
+    "note": "published the table of this cipher, and first linked the clear copy in fr. 3982 to no. 48, the same letter in another cipher",
+    "source": "https://cryptiana.web.fc2.com/code/phelippes.htm"
+   },
+   {
+    "who": "satoru",
+    "role": "prior solution",
+    "note": "first read most of the same text, from no. 50 with the clear copy",
+    "date": "2026-10-03",
+    "source": "https://satoru.net/crypt/ibarra1592/"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "deciphered the letter over the lines; the clear copy fr. 3982 no. 84 was made from it"
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "Andrew Beling, with AI agents. The text was already known; this credit is for the cipher: transcription, further values, reading and translation",
+    "date": "2026-12-21"
+   }
+  ],
+  "texts": [
+   {
+    "reading_review": {"grade": "A", "by": "PR review of #3033 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read as sentences: coherent Spanish with scattered marked holes; the same text stands in the other copies and in the period clear copy."},
+    "doc": "no47",
+    "label": "No. 47, Ibarra to Prince Doria, 26 November 1592",
+    "transcription": "transcription_no47.txt",
+    "decryption": "decryption_no47.txt",
+    "reading": "reading_no47.md",
+    "translation": "translation_no47.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.973,
+    "cipher_words": 521,
+    "holes": 14,
+    "summary": "Ibarra reports that Paris is in danger until the enemy and the fort of Gournay are gone, that Parma's army is said to be on the march, and that Guise and Henri IV have each broken up some of the other's troops.",
+    "clear_markup": "{}"
+   }
+  ]
+ }
+}

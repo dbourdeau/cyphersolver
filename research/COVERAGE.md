@@ -548,3 +548,12 @@ ONB (leads 2832-2837), retry 15 Nov: api.onb.ac.at manifests 504 and the new vie
   archives by their finding aids; TsDAHOU Kyiv f. 1 op. 18; State Archives of Modena and Naples by their item databases; the Mexican army's telegram files; Kassel, Mainz, Munich and Augsburg manuscript catalogues.
 - **Closed to scripts:** IISG image server, FranceArchives search, DDB image host, Regesta Imperii, SBB, Heidelberg, Google Books; the Church History catalogue's terms bar automated reading.
 - **Not done:** Bullinger, Darwin and Napoleonica letter databases; the other coded telegrams in the Church History catalogue; scans of States General inv. 6896 (Haga, 1622); Edison Papers vol. 5.
+
+## Hunt of 22 Dec 2026 (`hunt_2026-12-22`)
+
+227 promoted (168 scan, 59 not online), one entry per key. Each lane's README lists what it searched, what refused it and what is left.
+
+- **Newly reached:** avr.org.ua (Ukrainian liberation movement archive), first pass; NARA T1022 by page OCR (six rolls have none); M316 rolls 40-48 message by message; about 3,100 archive.org
+  volumes of inventories, editions and journals by pattern search; CAW-WBH I.301.8.660 complete.
+- **Sampled, not closed:** BnF ambassadors' volumes and Riksarkivet diplomats' letters (many views not looked at).
+- **Not done:** about 40 CAW-WBH PDFs, 760 Lisbon records, 9,000 avr.org.ua records, 51 printed volumes; Dupuy 263, 264, 269 have no scan online.

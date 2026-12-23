@@ -13,7 +13,7 @@ Contributed by Brice Dudout, with Claude agents. No person has checked the trans
 | No 6, beginning (image 248-249) | all: minute, image 250 right | not counted: the minute had been read before |
 | No 6, end (image 249) | all: minute, image 251 left | 158 of 210 words (0.752) |
 | No 11, end (image 256) | all: between the lines | not attempted as a reading |
-| Nos 8, 9, 10, 12 and the rest of 11 | between the lines (some words of nos 9, 10, 12 illegible) | not attempted as a reading |
+| Nos 8, 9, 10, 12 and the rest of 11 | between the lines (one word of no 9 and two of no 12 not read) | not attempted as a reading |
 
 Key alone: **411 of 548 words (0.750)**, 10 restored from context and not counted, 127 open groups. An open group counts as one word. Without the 77 words marked probable it is 334 of 548 (0.610). This is the only share of text this work can claim to have deciphered, and it no longer adds anything to what the minutes say.
 
@@ -154,6 +154,7 @@ The agent who settled them knew the minutes by then, so this is not a blind deci
 
 - `reading/n05.md`, `reading/n06.md`: the text of the minutes, in full. English: `n05_en.md`, `n06_en.md`.
 - `reading/n05_key_only.md`, `reading/n06_key_only.md`: the ends as the key alone gave them, not corrected.
+- `reading/n08.md` to `n12.md`: the text of nos 8 to 12 **as the decipherment of the time gives it**, between the lines; not a decipherment of ours. English: `n08_en.md` to `n12_en.md`. One transcription of the clear text, by one AI reader, not checked by a person.
 - `transcription/nXX_contemporary_clear.txt`: the clear texts of the time, nos 8 to 12 included.
 - `decryption/`: the unedited output of the extended `key.tsv`. The key was fitted to these clear texts, so this is not a reading.
 
@@ -169,8 +170,6 @@ No 5: accept the Russian good offices through Razumovsky, avoid the immediate no
 
 ## Remaining gaps
 
-- Nos 8 to 12: their text is known from the clear texts of the time (`transcription/nXX_contemporary_clear.txt`), but no English translation is made; with one each they can be marked as read from the decipherment of the time - blocker: workable.
-- `verification/transcription_b/keyonly_check.py` reads two reading files from commit 54fddbfb452, and `compare.py` reads `../wien777-transcription-B/`; neither input is in this folder - blocker: workable (the contributor has them).
 - The 1805 table: compared from a small photograph only; a sharp image of it would settle the doubtful figures.
 - 680 grade B values, many cut at the wrong letter: to be confirmed on further text.
 - Other files of the same legation (Gesandtschaft Wien 778, apart from the page above and a first look at others, and after) and the 1805 file of catalogue 2007 may hold despatches in this code without a clear text: not examined. The extended key is ready for them.

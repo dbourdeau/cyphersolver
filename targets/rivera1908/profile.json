@@ -1,0 +1,307 @@
+{
+ "schema_version": 1,
+ "target": "rivera1908",
+ "title": "Colonel Miguel Rivera, Durango, to the commander of the 2nd Military Zone, Chihuahua: three cipher telegrams, 26 June 1908",
+ "documents": [
+  {
+   "id": "r1",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional, Operaciones Militares, exp. XI/481.4/14710, PDF p. 12",
+   "date": "26 June 1908, no. 1",
+   "year": 1908,
+   "country": "Mexico",
+   "route": "Durango -> Chihuahua",
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "places": {
+    "from": "Durango",
+    "to": "Chihuahua"
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment in the folder; ticks and four pencil letters on PDF 14 only."
+   },
+   "length": {
+    "tokens": 44,
+    "distinct": 28,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_14710.pdf (pages rendered at 170 dpi; Anthropic Claude, 22 Dec 2026)",
+    "corrections": 0,
+    "image_quality": "good",
+    "notes": "Signed Miguel Rivera, coronel. One reader; not blind."
+   },
+   "read": "read in part"
+  },
+  {
+   "id": "r15",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional, Operaciones Militares, exp. XI/481.4/14710, PDF p. 13",
+   "date": "26 June 1908, no. 15",
+   "year": 1908,
+   "country": "Mexico",
+   "route": "Durango -> Chihuahua",
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "places": {
+    "from": "Durango",
+    "to": "Chihuahua"
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment in the folder; ticks and four pencil letters on PDF 14 only."
+   },
+   "length": {
+    "tokens": 42,
+    "distinct": 29,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_14710.pdf (pages rendered at 170 dpi; Anthropic Claude, 22 Dec 2026)",
+    "corrections": 0,
+    "image_quality": "good",
+    "notes": "Signed Miguel Rivera, coronel. One reader; not blind."
+   },
+   "read": "read in part"
+  },
+  {
+   "id": "r13",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional, Operaciones Militares, exp. XI/481.4/14710, PDF p. 14-17",
+   "date": "26 June 1908, no. 13",
+   "year": 1908,
+   "country": "Mexico",
+   "route": "Durango -> Chihuahua",
+   "language": "Spanish",
+   "pages": 4,
+   "cleartext_in_document": "interspersed",
+   "places": {
+    "from": "Durango",
+    "to": "Chihuahua"
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment in the folder; ticks and four pencil letters on PDF 14 only."
+   },
+   "length": {
+    "tokens": 222,
+    "distinct": 52,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_14710.pdf (pages rendered at 170 dpi; Anthropic Claude, 22 Dec 2026)",
+    "corrections": 0,
+    "image_quality": "good",
+    "notes": "Signed Miguel Rivera, coronel. One reader; not blind."
+   },
+   "read": "read in part"
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two figures for a letter, each letter a short run of numbers; the alphabet runs f-a down from 1, l-g down from 19, m-z up from 32. Numbers above 63 stand for words. Clear words between.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2",
+   "separation": "dots"
+  },
+  "distinct_symbols": 56,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": false
+  },
+  "word_division": "partial",
+  "key_order": "unknown",
+  "notes": "ch has its own numbers (8, 9). Code numbers 73, 74, 91, 92 open."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No key sheet or decipherment of these telegrams found; four pencil letters on PDF 14.",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "William L. L. Williams V directed the work.",
+  "tools": [
+   "replay.py",
+   "control.py"
+  ],
+  "models": [
+   "claude-opus-5.5"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "The three telegrams transcribed from the PDF images.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "crib",
+   "technique": [
+    "crib testing"
+   ],
+   "what": "Clear words around the numbers gave cribs (revoltosos, Guadalupe y Cuencamé); the runs of numbers fill an ordered alphabet, which gave the rest.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "what": "control.py: key scores -2.683 against a mean of -4.704 and a best of -3.837 for 5,000 shuffles (z = 7.5); key from r13 alone on r1 and r15, z = 5.8 (split chosen after the reading).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "method": "key recovered from ciphertext-only",
+  "class": "read in part",
+  "key": "recovered",
+  "method_basis": "No plaintext of these telegrams was used: the key comes from cribs suggested by the clear words written between the numbers.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "key_evidence": "Cribs in the clear context; the key's letters fall in an ordered alphabet; the pencil letters p r e p on PDF 14 agree.",
+  "fraction_read": 0.83,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "Strict count: a corrected letter, an extra number or an open code is a hole. 44 of 53 word places. docs/_replay.py: 45 of 49 words exact, 4 corrected, 4 open code places; *noticia* in r1 has one number too many.",
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 11490: file, page and description.",
+    "date": "2026-12-21"
+   },
+   {
+    "who": "williamsv",
+    "role": "solution",
+    "note": "transcription, key, reading and translation, with Anthropic Claude",
+    "date": "2026-12-22"
+   }
+  ],
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "code numbers 73, 74, 91, 92",
+    "blocker": "no-key-material",
+    "detail": "Words of a code list that is not in the folder."
+   },
+   {
+    "item": "4 corrected words",
+    "blocker": "no-key-material",
+    "detail": "The numbers on the page are wrong; the draft is not in the folder."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "r1",
+    "label": "26 June 1908, no. 1",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## r1",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "es",
+    "cipher_markup": "**",
+    "cipher_words": 8,
+    "holes": 2,
+    "read_share": 0.75,
+    "summary": "Acknowledges the order about the rebels of Viesca; ready to move with the cadre.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3159 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Connected Spanish; the sense is clear; one code is open and one word has a doubled number."
+    }
+   },
+   {
+    "doc": "r15",
+    "label": "26 June 1908, no. 15",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## r15",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "es",
+    "cipher_markup": "**",
+    "cipher_words": 10,
+    "holes": 2,
+    "read_share": 0.8,
+    "summary": "Has 2,050 cartridges, enough for eighteen a man.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3159 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "One plain sentence; two words corrected by one letter."
+    }
+   },
+   {
+    "doc": "r13",
+    "label": "26 June 1908, no. 13",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## r13",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "es",
+    "cipher_markup": "**",
+    "cipher_words": 35,
+    "holes": 5,
+    "read_share": 0.857,
+    "summary": "Hornos besieged, fifty rebels toward Jimulco, a fight at Matamoros; Guadalupe and Cuencamé told to scout and arm.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3159 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Connected report with places that fit June 1908; three codes open and two words corrected."
+    }
+   }
+  ]
+ }
+}
