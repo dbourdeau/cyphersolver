@@ -13,8 +13,8 @@
 #   C  = open right (⊏)       D  = open left (⊐)       TL = top-left corner (┌)
 #   TR = top-right corner (┐) BL = bottom-left (└)     BR = bottom-right (┘)
 # Marks:
-#   dd = two stacked drop/dot/caret marks (:)    dot = single dot/drop (•)
-#   bigdot = large filled dot (●)                dots3 = three dots (∴)
+#   dd = two stacked drop/dot/caret marks (:)    dot = single drop or caret (•)
+#   bigdot = filled oval dot (●)                dots3 = three dots (∴)
 #   o = empty circle/oval                        odot = circle with center dot (⊙)
 #   c = small crescent/c curve                   dash = single horizontal bar (-)
 #   eq = double horizontal bar (=)               iii, ii = three, two vertical bars
@@ -40,22 +40,22 @@ L03: {escrites le 22 du mois dernier et ce qu'il m'a dit}
 L04: {de vostre part a esté bien conforme aux asseurances}
 L05: {que vous me donnez par cette lettre de vos sen=}
 L06: {timents sur ce qui me regarde} D_o PI_dd TL_3
-L07: TR_eqtick? PI_dd TL_dot U_c {que vous auriez souhaitté comme}
+L07: TR_eqtick? PI_dd TL_bigdot U_c {que vous auriez souhaitté comme}
 L08: {vous me l'escrivez de pouvoir me les faire}
 L09: {connoitre} U_crossR PI_dd SQ_2 [gap] U_invT D_dots3 C_dot U_dot TL_rail? PI_o
-L10: TR_crossL? PI_dd PI_T BL_dot {et comme je crois que vous desirez}
+L10: TR_crossL? PI_dd PI_T BL_bigdot {et comme je crois que vous desirez}
 L11: {efectiuement} U_c? SQ_hash {donner} U_hook? SQ_plus PI_dot TR_7 PI_dd U_crossR PI_dd SQ_3?
 L12: C_dd U_dot U_crossL PI_grid C_theta PI_dd [gap] TR_2 PI_xTR [gap] TR_hatch? PI_xTR TL_cross? PI_ii TL_dot
 L13: U_c PI_c SQ_plus D_dd PI_dd [gap] TL_odot TL_dd PI_dd [gap] C_eq U_c TL_2
 L14: TR_crossL? PI_dd {douter aussi que} D_o C_eq [gap] BL_dash PI_dd PI_T
-L15: U_invT C_dash D_dd TL_c {avec plaisir} SQ_dot BR_rail? BL_eq U_dot TL_plus C_theta
+L15: U_invT C_dash D_dd TL_cdot {avec plaisir} SQ_dot BR_rail? BL_eq U_dot TL_plus C_theta
 L16: TR_7 D_dd BR_star TR_c TL_dd PI_blank TL_odot TL_dd PI_dd PI_plus PI_dot U_dash
-L17: D_o [gap] TR_revc BL_bigdot [gap] U_cdot BL_dot TL_dd [gap] TR_2 SQ_dot TL_odot TL_dd
+L17: D_o [gap] TR_revc BL_bigdot [gap] U_cdot BL_bigdot TL_dd [gap] TR_2 SQ_dot TL_odot TL_dd
 L18: BR_star TL_dot [gap] SQ_odot U_plus TL_dd PI_invT BL_odot PI_triTop PI_triTop D_oBot TL_invT
 
 == Frame 1199 (verso, continuation + date + closing line) ==
-V01: BL_dot TL_dot U_cdot D_plus [gap] D_plusTop PI_dot U_c BL_dot U_oLeft TL_dot
-V02: BR_dot TL_curl? PI_triTR D_starBot SQ_3 SQ_eq {27°} BL_eq TL_dd PI_barTop BL_c {1698}
+V01: BL_bigdot TL_dot U_cdot D_plus [gap] D_plusTop PI_dot U_c BL_dot U_oLeft TL_dot
+V02: BR_bigdot TL_curl? PI_triTR D_starBot SQ_3 SQ_eq {27°} BL_eq TL_dd PI_barTop BL_c {1698}
 V03: SQ_dash TL_dd D_dd PI_dd
 V04: SQ_dash TL_dd D_dd PI_dd
 
