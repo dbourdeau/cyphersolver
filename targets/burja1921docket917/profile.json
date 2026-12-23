@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "target": "burja1921docket917",
+  "title": "Soviet Naval Command Order Nr 120 of December 1920 (Polish Station 11 Fragment for Sixth Army, Docket 917, 15 January 1921): Burja radiogram suspending discharge of fleet specialists and boatswains (CAW-WBH I.301.8.658/2 p. 3, catalogue 9605)",
+  "documents": [
+    {
+      "id": "cat9605",
+      "read": "read in part",
+      "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.658, part 2, PDF 3, Station 11 fragment for Sixth Army, docket 917",
+      "date": "1921-01-15",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "ALA -> BAK (Soviet Naval Command -> Baku Caspian Fleet)",
+      "places": {
+        "from": "Moscow",
+        "to": "Baku"
+      },
+      "language": "Russian",
+      "pages": 3,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 252,
+        "distinct": 214,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703143237id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_658_2.pdf#page=3",
+        "image_quality": "good",
+        "notes": "Transcribed from 2.0x high-resolution archival PDF renders of Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.658, part 2, PDF 3, Station 11 fragment for Sixth Army, docket 917."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "syllabic"
+    ],
+    "summary": "Burja 1921 2-digit Russian syllabic/letter cipher (targets/burja1921, grouped in 3-digit wireless blocks) over 252 code groups (378 decoded units).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Base repository key table and family specification in targets/burja1921/key.tsv"
+  },
+  "solution": [
+    {
+      "date": "2026-12-23",
+      "kind": "transcription",
+      "what": "Transcribed 252 code groups and clear headers from Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.658, part 2, PDF 3, Station 11 fragment for Sixth Army, docket 917.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "sibling key",
+      "what": "Deciphered 378 cipher units via Burja 1921 2-digit Russian syllabic/letter cipher (targets/burja1921, grouped in 3-digit wireless blocks), reproducing 35/79 exact words (44.30%).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "control",
+      "what": "Two 5,000-trial random permutation controls: key-table permutation (z = 5.11, 0/5000 exceedances) and digit-stream shuffle (z = 7.04, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "No contemporary decipherment on the Station 11 intercept sheet; solved via repository Burja 1921 key table (CAW I.301.8.631/4 p. 59)."
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 23 Dec 2026: transcribed 252 code groups from Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.658, part 2, PDF 3, Station 11 fragment for Sixth Army, docket 917, recovered/aligned 378 cipher units, verified historical context, and ran two 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-23",
+    "last_date": "2026-12-23"
+  },
+  "outcome": {
+    "class": "not read",
+    "key": "partial",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "method": "read with known key",
+    "method_basis": "Applied Burja 1921 2-digit Russian syllabic/letter cipher (targets/burja1921, grouped in 3-digit wireless blocks) to 252 groups (378 units), reproducing 35 of 79 cipher words literally (44.30%, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "sender or date identified"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-23",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (35/79 exact words = 44.3%, 0.0% unmarked, reproduces), docs/_check_reading.py, and two 5,000-trial controls in control.py (z = 5.11 / 7.04, 0/5000 exceedances)."
+    },
+    "fraction_read": 0.443038,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against key.tsv: 35 of 79 cipher words exact (44.30%), 43 marked, 1 unread, 0 unmarked.",
+    "texts": [
+      {
+        "doc": "cat9605",
+        "label": "Soviet Naval Command Order Nr 120 of December 1920 (Polish Station 11 Fragment for Sixth Army, Docket 917, 15 January 1921): Burja radiogram suspending discharge of fleet specialists and boatswains (CAW-WBH I.301.8.658/2 p. 3, catalogue 9605)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian",
+        "state": "decoded, not read",
+        "read_share": 0.443038,
+        "cipher_words": 79,
+        "holes": 44,
+        "summary": "Intercepted Burja naval order suspending demobilization of boatswains, senior sailors, topmen, and specialists, ordering personnel lists submitted to the Naval Forces Staff by 18 January 1921, and directing preparation of discharge papers and uniforms."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "43 bracketed words with wireless reception slips, garbled 3-digit groups, or unvalued Burja codes",
+        "blocker": "no-key-material",
+        "detail": "Single-witness Polish Station 11 intercept (CAW-WBH I.301.8.658/2 p. 3, docket 917) with heavy radio interference noted by the operator; a second reception copy or fuller Burja codebook witness would be needed to resolve garbled and unvalued groups."
+      },
+      {
+        "item": "Unread fragmentary closing span at end of intercept",
+        "blocker": "illegible",
+        "detail": "Operator noted interference and truncated reception on the sheet (I.301.8.658/2 p. 3)."
+      }
+    ],
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12",
+        "note": "Base repository key table and family specification in targets/burja1921/key.tsv"
+      },
+      {
+        "who": "polish-cipher-bureau-1920",
+        "role": "key or decipherment used",
+        "note": "Contemporary Polish Cipher Bureau archival intercepts and key material in CAW-WBH Division II NDWP"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.658, part 2, PDF 3, Station 11 fragment for Sixth Army, docket 917"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #9605"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-23",
+        "note": "Transcribed 252 groups from Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.658, part 2, PDF 3, Station 11 fragment for Sixth Army, docket 917, deciphered 378 symbol units (35/79 exact words), established Russian reading and English translation, and verified via replay.py and two 5,000-trial controls (with AI assistance (Gemini))"
+      }
+    ]
+  }
+}
