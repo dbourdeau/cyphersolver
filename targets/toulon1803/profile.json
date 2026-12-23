@@ -110,7 +110,7 @@
   ],
   "sessions": 5,
   "first_date": "2026-09-20",
-  "last_date": "2026-12-23"
+  "last_date": "2026-12-24"
  },
  "solution": [
   {
@@ -280,26 +280,35 @@
    ],
    "what": "Six more pairs of NA 2.01.08 inv. 318 (Hogendorp nos. 21, 27, 35, 39 of 1803, April and Sept 1804), read twice; 170 values from five of them tested once on no. 39 (23 of 27 right, permutations 1.46 on average, p = 0.001), then applied to R2034: 34 of 67 groups. Copies were made from 1,000-pixel images; the maintainers found 21 of 377 agreed groups different on the 5,000-pixel scans, and saw the seven values used for R2034 there. The other added values are not checked on the large scans.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The six dispatches copied again from 5,000-pixel scans by two agents without key or clear text, a third settling 11 groups. 132 of the 1,952 groups on which the first two copies agreed were wrong. Same rule and thresholds: 211 values (170 before); second run on no. 39, not blind, 35 of 39 right (permutations 2.17 on average, 7 at most, p = 0.001). R2034: 43~ = correspondentie added, 35 of 67 groups.",
+   "result": "partial"
   }
  ],
  "outcome": {
   "class": "not read",
   "key": "partial",
   "method": "key recovered based on plaintext from external sources",
-  "method_basis": "A conflict-free 457-entry HIGH lexical codebook for Croiset item 34313 was rebuilt from seven St Petersburg dispatches and their contemporary Foreign Ministry decipherments in Nationaal Archief 2.01.08 inv. 317-318 (1801-1803), validated cold on held-out dispatch 318:0063-0064 (LCS 60/89, z = +20.18, p = 0.0010), and applied mechanically to R2034 (27 of 67 active groups = 0.403 HIGH tokens; 24 of 63 whole-word slots = 0.381 under compound segmentation; recorded as decoded, not read because 30 active groups remain open). On 23 Dec 2026 six more pairs of inv. 318 added seven sure groups to R2034 (34 of 67), the added values having passed one held-out test on dispatch no. 39 (23 of 27, p = 0.001).",
+  "method_basis": "A conflict-free 457-entry HIGH lexical codebook for Croiset item 34313 was rebuilt from seven St Petersburg dispatches and their contemporary Foreign Ministry decipherments in Nationaal Archief 2.01.08 inv. 317-318 (1801-1803), validated cold on held-out dispatch 318:0063-0064 (LCS 60/89, z = +20.18, p = 0.0010), and applied mechanically to R2034 (27 of 67 active groups = 0.403 HIGH tokens; 24 of 63 whole-word slots = 0.381 under compound segmentation; recorded as decoded, not read because 30 active groups remain open). On 23 Dec 2026 six more pairs of inv. 318 added seven sure groups to R2034 (34 of 67), the added values having passed one held-out test on dispatch no. 39 (23 of 27, p = 0.001). On 24 Dec 2026 the six dispatches were copied again from 5,000-pixel scans and the same rule gave one more group (35 of 67); no. 39, run a second time and so not blind, gives 35 of 39.",
   "contribution": [
    "transcription",
    "key recovered",
    "catalogue correction"
   ],
-  "fraction_read": 0.507,
+  "fraction_read": 0.522,
   "fraction_read_unit": "tokens",
   "fraction_read_method": "measured",
-  "fraction_read_source": "decryption.txt & group_table.md: 34 of 67 active cipher groups (positions 2-68) are sure: 27 HIGH (29 Nov 2026) + 7 SURE of key_additions_2026-12-23.tsv; in reading.md 31 sure words of 63 slots = 0.492.",
+  "fraction_read_source": "decryption.txt & group_table.md: 35 of 67 active cipher groups (positions 2-68) are sure: 27 HIGH (29 Nov 2026) + 8 SURE of key_additions_2026-12-24.tsv; in reading.md 32 sure words of 63 slots = 0.508.",
   "codes_open": {
-   "open": 33,
+   "open": 32,
    "total": 65,
-   "tokens_open": 33
+   "tokens_open": 32
   },
   "verification": [
    "matched control",
@@ -356,17 +365,17 @@
     "translation": "translation.md",
     "language": "nl",
     "state": "decoded, not read",
-    "read_share": 0.492,
+    "read_share": 0.508,
     "cipher_words": 63,
-    "holes": 32,
+    "holes": 31,
     "clear_markup": "⟨⟩",
-    "summary": "Written on 30 July 1803—two days after Hogendorp's ciphered dispatch of 5 July 1803 (R1942, exhibited 28 July 1803) asked for a replacement cipher via a secure opportunity—cipher clerk Lodewijk van Toulon's partially decoded note names Russia ('Rusland'), a new cipher ('Nieuw Cijffer'), 'secuure ... te maaken', an opportunity ('gelegenheid'), and a cipher between certain recipients ('Cijffer tusschen eenige'); seven groups added on 23 Dec 2026 (Berlyn, eene, op, over, zo, geen, te) bring it to 34 of 67; 9 proposals are marked doubtful and 24 groups remain open, so the letter stays decoded, not read.",
-    "note": "Decoded, not read (CONTRIBUTING.md): 34 of 67 active cipher groups sure (0.507); in reading.md (clear_markup=⟨⟩), joining [?Staats] (51-52) and [?gebruiken] (56-59) leaves 31 sure words and 32 holes (8 doubtful + 24 open) = 31/63 (0.492)."
+    "summary": "Written on 30 July 1803—two days after Hogendorp's ciphered dispatch of 5 July 1803 (R1942, exhibited 28 July 1803) asked for a replacement cipher via a secure opportunity—cipher clerk Lodewijk van Toulon's partially decoded note names Russia ('Rusland'), a new cipher ('Nieuw Cijffer'), 'secuure ... te maaken', an opportunity ('gelegenheid'), and a cipher between certain recipients ('Cijffer tusschen eenige'); seven groups added on 23 Dec 2026 (Berlyn, eene, op, over, zo, geen, te) and one on 24 Dec (correspondentie) bring it to 35 of 67; 9 proposals are marked doubtful and 23 groups remain open, so the letter stays decoded, not read.",
+    "note": "Decoded, not read (CONTRIBUTING.md): 35 of 67 active cipher groups sure (0.522); in reading.md (clear_markup=⟨⟩), joining [?Staats] (51-52) and [?gebruiken] (56-59) leaves 32 sure words and 31 holes (8 doubtful + 23 open) = 32/63 (0.508)."
    }
   ],
   "gaps": [
    {
-    "item": "24 open active text groups",
+    "item": "23 open active text groups",
     "blocker": "needs-physical-access",
     "detail": "not fixed by the St Petersburg pairs read so far in NA 2.01.08 inv. 317-318; more pairs may give some, the physical booklet NA 2.21.045 inv. 34313 (or NA 2.21.227/335 / Museum voor Communicatie B1 392) all"
    },

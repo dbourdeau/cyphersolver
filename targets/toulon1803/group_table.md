@@ -2,9 +2,9 @@
 
 All `110` groups of `ciphertext.txt` matched against `key_item34313_stpetersburg.tsv` (reconstructed from the
 eight St Petersburg Legation dispatches in Nationaal Archief `2.01.08` inv. `317` and `318`, 1801–1803).
-Active text: groups `2–68` (`67` groups, `65` distinct): **`34` groups (`50.7%`) resolved as sure words** (`27` `HIGH` of 29 Nov 2026 and `7` `SURE` of 23 Dec 2026),
+Active text: groups `2–68` (`67` groups, `65` distinct): **`35` groups (`52.2%`) resolved as sure words** (`27` `HIGH` of 29 Nov 2026, `7` `SURE` of 23 Dec 2026 and `1` of 24 Dec 2026),
 `9` groups (`13.4%`) proposed as `[?...]`,
-and `24` groups (`35.8%`) open `[...]`. "The 8 St Petersburg dispatches" below means those aligned on 29 Nov 2026.
+and `23` groups (`34.3%`) open `[...]`. "The 8 St Petersburg dispatches" below means those aligned on 29 Nov 2026.
 
 | Pos | `ciphertext.txt` | Canonical | Decoded | Tier | St Petersburg archival witnesses (`NA 2.01.08`) |
 | ---: | :--- | :--- | :--- | :--- | :--- |
@@ -13,18 +13,18 @@ and `24` groups (`35.8%`) open `[...]`. "The 8 St Petersburg dispatches" below m
 | 3 | `501` | `501` | `[...]` | OPEN | not attested in the 8 St Petersburg dispatches |
 | 4 | `1+` | `1+` | `[...]` | OPEN | not attested in the 8 St Petersburg dispatches |
 | 5 | `410` | `410` | `Rusland` | HIGH | 318_Buys_Mar1802@123 (318_0176_R:r12c2: Rusland) |
-| 6 | `394` | `394` | `Berlyn` | SURE (23 Dec 2026) | pairs of 23 Dec 2026: n27@333 (key_additions_2026-12-23.tsv) |
+| 6 | `394` | `394` | `Berlyn` | SURE (23 Dec 2026) | pairs of 23 Dec 2026: n27@335 (key_additions_2026-12-24.tsv) |
 | 7 | `120^` | `120^` | `[...]` | OPEN | not attested in the 8 St Petersburg dispatches |
-| 8 | `526^` | `526^` | `eene` | SURE (23 Dec 2026) | pairs of 23 Dec 2026: n21@64 (key_additions_2026-12-23.tsv) |
+| 8 | `526^` | `526^` | `eene` | SURE (23 Dec 2026) | pairs of 23 Dec 2026: n21@64 (key_additions_2026-12-24.tsv) |
 | 9 | `307^` | `307^` | `Nieuw` | HIGH | 318_N43_Dec1803@33 (318_0478_R:L03: Nieuw) |
 | 10 | `51~` | `51~` | `Cyffer` | HIGH | 318_R1942@226 (318_0369_L:L08: Cyffer) |
 | 11 | `897"` | `897"` | `[...]` | OPEN | not attested in the 8 St Petersburg dispatches |
 | 12 | `406` | `406` | `[...]` | OPEN | not attested in the 8 St Petersburg dispatches |
-| 13 | `670` | `670` | `op` | SURE (23 Dec 2026) | pairs of 23 Dec 2026: n21@28, n21@664, n27@195 (key_additions_2026-12-23.tsv) |
+| 13 | `670` | `670` | `op` | SURE (23 Dec 2026) | pairs of 23 Dec 2026: n21@28, n21@664, n27@196, n39@103 (key_additions_2026-12-24.tsv) |
 | 14 | `739` | `739` | `[?eene]` | PROPOSED_CORRIDOR | 318_Buys_Mar1802@818 (318_0180_L:r19c9, LOW 8-group/5-word span 'om bij eene gepaste geleegenheid' right after 817:679"=by and before 822:756~=gelegenheid); also <pad> at 317_N30_Aug1801@631 |
 | 15 | `880^` | `880^` | `secuure` | HIGH | 318_R1942@261 (318_0369_L:L11: secuure) |
 | 16 | `37` | `37` | `[?wijze]` | PROPOSED_CORRIDOR | 317_N30_Aug1801@428 (317_0413_R_r07_c06, LOW unlocked span '... en opulente wijze van leeven ...' two positions before 430:615"=leeven) |
-| 17 | `194^` | `194^` | `over` | SURE (23 Dec 2026) | pairs of 23 Dec 2026: n21@276, n27@295, n35@39 (key_additions_2026-12-23.tsv) |
+| 17 | `194^` | `194^` | `over` | SURE (23 Dec 2026) | pairs of 23 Dec 2026: n21@276, n27@297, n35@39 (key_additions_2026-12-24.tsv) |
 | 18 | `230"` | `230"` | `te` | HIGH | 318_Buys_Jan1802@85 (318_0251_R_r06_g05: te); 318_Buys_Jan1802@771 (318_0255_L_r02_g01: te) |
 | 19 | `934"` | `934"` | `maaken` | HIGH | 318_R1942@62 (318_0368_R:L06: maaken); 318_Buys_Mar1802@119 (318_0176_R:r11c9: maaken); 318_Buys_Mar1802@815 (318_0180_L:r19c6: maaken) |
 | 20 | `274` | `274` | `[...]` | OPEN | open in body (attested only in sibling padding: 317_N30_Aug1801@647 (<pad>)) |
@@ -36,7 +36,7 @@ and `24` groups (`35.8%`) open `[...]`. "The 8 St Petersburg dispatches" below m
 | 26 | `756~` | `756~` | `gelegenheid` | HIGH | 318_R1942@262 (318_0369_L:L11: gelegenheid) |
 | 27 | `859~` | `859~` | `[...]` | OPEN | not attested in the 8 St Petersburg dispatches |
 | 28 | `263` | `263` | `wordt` | HIGH | 318_N33_Oct1803@11 (318_0447_R:L01: wordt) |
-| 29 | `58` | `58` | `zo` | SURE (23 Dec 2026) | pairs of 23 Dec 2026: n21@16, n21@37, n21@507 (key_additions_2026-12-23.tsv) |
+| 29 | `58` | `58` | `zo` | SURE (23 Dec 2026) | pairs of 23 Dec 2026: n21@16, n21@37, n21@507 (key_additions_2026-12-24.tsv) |
 | 30 | `153` | `153` | `zal` | HIGH | 318_R1942@202 (318_0369_L:L06: zal); 318_N43_Dec1803@202 (318_0478_R:L15: zal); 318_Buys_Mar1802@556 (318_0179_R:r19c11: zal) |
 | 31 | `89` | `89` | `wanneer` | HIGH | 318_N43_Dec1803@29 (318_0478_R:L02: wanneer) |
 | 32 | `528-` | `528=` | `er` | HIGH | 318_R1942@264 (318_0369_L:L11: er) |
@@ -47,11 +47,11 @@ and `24` groups (`35.8%`) open `[...]`. "The 8 St Petersburg dispatches" below m
 | 37 | `445-` | `445=` | `[...]` | OPEN | not attested in the 8 St Petersburg dispatches |
 | 38 | `326-` | `326=` | `[?tegenwoordige]` | PROBABLE (23 Dec 2026) | pairs of 23 Dec 2026: n21@223, "zulks in de tegenwoordige omstandigheden": place of the word not fixed by an equal span |
 | 39 | `51~` | `51~` | `Cyffer` | HIGH | 318_R1942@226 (318_0369_L:L08: Cyffer) |
-| 40 | `751~` | `751~` | `geen` | SURE (23 Dec 2026) | pairs of 23 Dec 2026: n21@615, n27@122, sep04@83, sep04@162 (key_additions_2026-12-23.tsv) |
+| 40 | `751~` | `751~` | `geen` | SURE (23 Dec 2026) | pairs of 23 Dec 2026: n21@241, n21@615, n27@123, n35@143, sep04@83, sep04@162 (key_additions_2026-12-24.tsv) |
 | 41 | `851~` | `851~` | `[...]` | OPEN | not attested in the 8 St Petersburg dispatches |
 | 42 | `44` | `44` | `[...]` | OPEN | not attested in the 8 St Petersburg dispatches |
 | 43 | `877-` | `877=` | `[...]` | OPEN | not attested in the 8 St Petersburg dispatches |
-| 44 | `324-` | `324=` | `te` | SURE (23 Dec 2026) | pairs of 23 Dec 2026: n21@601, n21@630 (key_additions_2026-12-23.tsv) |
+| 44 | `324-` | `324=` | `te` | SURE (23 Dec 2026) | pairs of 23 Dec 2026: n21@601, n21@630 (key_additions_2026-12-24.tsv) |
 | 45 | `461-` | `461=` | `[?stellen]` | PROBABLE (23 Dec 2026) | pairs of 23 Dec 2026: n21@180 and n21@660, right after 823= at the word "voorstellen" both times, so perhaps its second part |
 | 46 | `220-` | `220=` | `het` | HIGH | 318_Buys_Jan1802@523 (318_0254_R_r01_g07: het); 318_Buys_Jan1802@663 (318_0254_R_r14_g04: het); 318_Buys_Mar1802@258 (318_0177_L:r11c4: het); 318_Buys_Mar1802@590 (318_0180_L:r1c1: het) |
 | 47 | `518+` | `518+` | `[...]` | OPEN | not attested in the 8 St Petersburg dispatches |
@@ -60,7 +60,7 @@ and `24` groups (`35.8%`) open `[...]`. "The 8 St Petersburg dispatches" below m
 | 50 | `824-` | `824=` | `[?voor]` | PROPOSED_CORRIDOR | 317_N30_Aug1801@447 (317_0413_R_r09_c05, LOW span immediately after 446:309==sterk in 'werkt sterk voor de belangen'); 318_Buys_Jan1802@670 (LOW span 'gevaarlijk voor de voortduuring'); 318_Buys_Mar1802@758 (LOW span after 757:65=dat before 759..761=teekening, where 'vóór de' corresponds to 824=) |
 | 51 | `907^` | `907^` | `staat` | HIGH | 318_R1942@61 (318_0368_R:L06: staat) |
 | 52 | `222-` | `222=` | `[?-s]` | PROPOSED_SYLL | 317_N30_Aug1801@601 (317_0414_L_r03_c03, SYLL/LOW span immediately after 600:907^=staat in 'Staats Minister', matching consecutive pair 907^ 222- in R2034@51-52); 317_N24_Jul1801@63 (8-group French SYLL span 'l\'inscription'); 317_N30_Aug1801@321 (LOW span containing 'tevens') |
-| 53 | `43~` | `43~` | `[...]` | OPEN | two witnesses of 23 Dec 2026 disagree: avr04@90 falls on "correspondentie", n27@16 on "Courier" |
+| 53 | `43~` | `43~` | `correspondentie` | SURE (24 Dec 2026) | avr04@90 (key_additions_2026-12-24.tsv); the group at n27@16 ("Courier") is `45~` on the 5,000-pixel scan, not `43~` |
 | 54 | `411^` | `411^` | `[...]` | OPEN | not attested in the 8 St Petersburg dispatches |
 | 55 | `992"` | `992"` | `te` | HIGH | 318_Buys_Jan1802@103 (318_0251_R_r07_g07: te); 318_Buys_Jan1802@497 (318_0252_L_r21_g09: te) |
 | 56 | `519~` | `519~` | `[?ge-]` | PROPOSED_SYLL | 318_Buys_Jan1802@44 (318_0251_R_r03_g12, first group of consecutive triple 519~ 924+ 304~ in LOW span 'voorzichtigheid en bedaardheid gebruik gemaakt van'); 318_Buys_Jan1802@21 (LOW span 'groote Gebeurenis, in'); 318_R1942@158 (LOW span 'geheim gehouden'); 318_Buys_Mar1802@77 (LOW span 'gezegt'); 318_Buys_Sep1802@41 |
