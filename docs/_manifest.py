@@ -3099,7 +3099,7 @@ PAGES = [
          rights='Letters: Archives nationales d&rsquo;outre-mer, COL C8 A 77; reading by Brice Dudout, Europe chiffr&eacute;e'),
     dict(slug='deboli1786', footer_date='November 2026', label='Deboli 1786, table 3865', year='12 September 1786', y=1786.7, place='St Petersburg &rarr; Warsaw', st='partial', stt='read in part',
          title='Deboli to Stanis&#322;aw August, St Petersburg, 12 September 1786: a page in table 3865',
-         blurb='The first page of a despatch of Antoni Augustyn Deboli, Polish envoy at St Petersburg, to King Stanis&#322;aw August, in a numerical code (table 3865) for which no key of the time was found. Brice Dudout learnt a key from other despatches paired with the cabinet&rsquo;s clear texts, froze it, and read this page with it: 196 of 219 groups read by sense, on Deboli&rsquo;s observations on Prince Czartoryski&rsquo;s memorandum.',
+         blurb='The first page of a despatch of Antoni Augustyn Deboli, Polish envoy at St Petersburg, to King Stanis&#322;aw August, in a numerical code (table 3865) for which no key of the time was found. Brice Dudout learnt a key from other despatches paired with the cabinet&rsquo;s clear texts, froze it, and read this page with it: 206 of 219 groups read by sense, on Deboli&rsquo;s observations on Prince Czartoryski&rsquo;s memorandum.',
          quote='j&rsquo;ai suivi la dite resolution et l&rsquo;ai execut&eacute;e avant-hier',
          rights='Despatch: AGAD Warsaw, Zbi&oacute;r Popiel&oacute;w 2 scan 146; reading by Brice Dudout, Europe chiffr&eacute;e'),
     dict(slug='deboli1787', label='Deboli 1787, the older code', year='1786&ndash;87', y=1787.5, place='St Petersburg &rarr; Warsaw', st='partial', stt='read in part',
