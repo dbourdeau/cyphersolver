@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
  "target": "forli1492",
- "title": "The abbot of Forlì to Maffeo da Treviglio, Buda 1492 (ASMi Sforzesco 645): key rebuilt from contemporary clears, V2045 read",
+ "title": "The abbot of Forlì to Maffeo da Treviglio, Buda 1492 (ASMi Sforzesco 645): key rebuilt from contemporary clears, V2045 read (marked Decrypted in DECODE)",
  "documents": [
   {
    "id": "V2045",
    "read": "read in part",
-   "shelfmark": "ASMi Sforzesco 645 (Vestigia 2045)",
+   "shelfmark": "ASMi Sforzesco 645 (Vestigia 2045; DECODE R1150)",
    "date": "18 [May?] 1492",
    "year": 1492,
    "country": "Milan",
@@ -22,7 +22,7 @@
     "location": [
      "none"
     ],
-    "source": "No clear found in Vestigia",
+    "source": "No clear found in Vestigia; DECODE R1150 is marked \"Decrypted\" but shows no plaintext publicly",
     "partial": false
    },
    "length": {
@@ -41,7 +41,7 @@
   {
    "id": "V2044",
    "read": "read in part",
-   "shelfmark": "ASMi Sforzesco 645 (Vestigia 2044)",
+   "shelfmark": "ASMi Sforzesco 645 (Vestigia 2044; DECODE R1149)",
    "date": "15 Apr 1492",
    "year": 1492,
    "country": "Milan",
@@ -76,7 +76,7 @@
   {
    "id": "V2046",
    "read": "read in part",
-   "shelfmark": "ASMi Sforzesco 645 (Vestigia 2046)",
+   "shelfmark": "ASMi Sforzesco 645 (Vestigia 2046; DECODE R1151)",
    "date": "18 May [1492]",
    "year": 1492,
    "country": "Milan",
@@ -111,7 +111,7 @@
   {
    "id": "V2091",
    "read": "read in part",
-   "shelfmark": "ASMi Sforzesco 645 (Vestigia 2091)",
+   "shelfmark": "ASMi Sforzesco 645 (Vestigia 2091; DECODE R1153)",
    "date": "1492",
    "year": 1492,
    "country": "Milan",
@@ -178,7 +178,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "Contemporary clears of V2091 (V2092), V2044 (V2093), V2046 (V2925) and interlinear decipherment of V2222; none found for V2045.",
+   "where": "Contemporary clears of V2091 (V2092), V2044 (V2093), V2046 (V2925) and interlinear decipherment of V2222. DECODE marks R1149-R1151 and R1153 \"Decrypted\"; its documents need an account and were not seen.",
    "found": "before attempt",
    "used": true
   },
@@ -201,7 +201,7 @@
   {
    "date": "2026-12-23",
    "kind": "literature search",
-   "what": "Repository, Vestigia records, Labancz's thesis and the web searched; Berzeviczy 1914 and Horváth-Neumann 2012 not consulted; DECODE not queried live.",
+   "what": "Repository, Vestigia records, Labancz's thesis, the web and the public DECODE record pages searched; Berzeviczy 1914 and Horváth-Neumann 2012 not consulted.",
    "result": "partial"
   },
   {
@@ -237,6 +237,15 @@
    ],
    "what": "V2093 and V2925 identified as the clears of V2044 and V2046; opening lines collated, 0.9604 and 0.9421.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Key applied unchanged to R1146 and R1147 (rule fixed beforehand): agreement 0.7069 and 0.7557, threshold 0.85. Nine signs of 1491 are not in the key.",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -258,7 +267,7 @@
    "contemporary decipherment",
    "matched control"
   ],
-  "provenance": "contributed",
+  "provenance": "mixed",
   "credits": [
    {
     "who": "contemporary",
@@ -268,8 +277,8 @@
    },
    {
     "who": "dudout",
-    "role": "solution",
-    "note": "key rebuilt from the contemporary clears; V2045, for which no clear was found, read with it",
+    "role": "transcription",
+    "note": "key rebuilt from the contemporary clears; V2045 transcribed twice and read with it. DECODE marks R1150 (V2045) Decrypted, so no claim to a first solution",
     "covers": "V2045",
     "date": "2026-12-23"
    },
@@ -279,6 +288,11 @@
     "note": "V2044, V2046 and V2091 in part; V2093 and V2925 matched to their originals",
     "covers": "V2044, V2046, V2091",
     "date": "2026-12-23"
+   },
+   {
+    "who": "decode",
+    "role": "pointer",
+    "note": "R1149-R1151 and R1153 marked Decrypted; decrypter not named on the public pages"
    }
   ],
   "gaps": [
@@ -296,8 +310,13 @@
     "detail": "contemporary clears V2093 and V2925 exist"
    },
    {
-    "item": "key not tried on R1146/R1147",
+    "item": "nine signs of R1146/R1147 (1491) not tested on held-out lines",
     "blocker": "not-attempted"
+   },
+   {
+    "item": "documents attached to R1149-R1151 and R1153 in DECODE not seen",
+    "blocker": "not-attempted",
+    "detail": "account needed"
    }
   ],
   "texts": [
