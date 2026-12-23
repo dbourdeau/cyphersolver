@@ -60,7 +60,7 @@
     <dt>Correspondents</dt><dd>German office in New York (von Igel papers; K.N.St. on the companion messages); addressee not given on the frame</dd>
     <dt>Place</dt><dd>New York</dd>
     <dt>Language</dt><dd>German</dd>
-    <dt>Held at</dt><dd>NARA RG 65, Investigative Case Files of the Bureau of Investigation 1908-22, Old German Files (M1085 roll 260), frame 1023, von Igel papers J.Nr. 192/16 · Code message J.Nr. 192/16 in the papers seized from Wolf von Igel's office (April 1916), mixed with clear German; about 160 groups (copy in roll 671). Opens 12137 40549 91016 63125 36913. The last line of code before the clear closing paragraph ends 43324 36453 4229 77860 35732; below that paragraph stand 13238 and, as signature, 46729 44019. The film is weak and digits are provisional. A parallel message J.No. 245/16 (frames 1089-1090) has its translation and was excluded.</dd>
+    <dt>Held at</dt><dd>NARA RG 65, Investigative Case Files of the Bureau of Investigation 1908-22, Old German Files (M1085 roll 260), frame 1023, von Igel papers J.Nr. 192/16 · Code message J.Nr. 192/16 in the papers seized from Wolf von Igel's office (April 1916), mixed with clear German; about 160 groups (copy in roll 671). Opens 12137 40549 91016 63125 36913. The last line of code before the clear closing paragraph ends 33733; below that paragraph stand 13232 and, as signature, 46729 46819 (corrected 23 Dec 2026 from the copy used in PR #3354; the entry had 35732, 13238 and 44019). The film is weak and digits are provisional. A parallel message J.No. 245/16 (frames 1089-1090) has its translation and was excluded.</dd>
     <dt>Images</dt><dd><a href="https://catalog.archives.gov/medialz/dc-metro/rg-065/833664/M1085/M1085-260/M1085-260-1023.jpg" rel="noopener">M1085 roll 260, frame 1023</a> · <a href="https://catalog.archives.gov/medialz/dc-metro/rg-065/833664/M1085/M1085-260/M1085-260-1026.jpg" rel="noopener">Glossary, M1085 roll 260, frame 1026</a> · <a href="https://catalog.archives.gov/id/369364816" rel="noopener">File unit (naId 369364816)</a></dd>
   </dl>
 </section>
@@ -84,26 +84,27 @@ THE CIPHER
   Correspondents: German office in New York (von Igel papers; K.N.St. on the companion messages); addressee not given on the frame
   Place:          New York
   Language:       German (expected)
-  Held at:        NARA RG 65, Investigative Case Files of the Bureau of Investigation 1908-22, Old German Files (M1085 roll 260), frame 1023, von Igel papers J.Nr. 192/16; Code message J.Nr. 192/16 in the papers seized from Wolf von Igel's office (April 1916), mixed with clear German; about 160 groups (copy in roll 671). Opens 12137 40549 91016 63125 36913. The last line of code before the clear closing paragraph ends 43324 36453 4229 77860 35732; below that paragraph stand 13238 and, as signature, 46729 44019. The film is weak and digits are provisional. A parallel message J.No. 245/16 (frames 1089-1090) has its translation and was excluded.
+  Held at:        NARA RG 65, Investigative Case Files of the Bureau of Investigation 1908-22, Old German Files (M1085 roll 260), frame 1023, von Igel papers J.Nr. 192/16; Code message J.Nr. 192/16 in the papers seized from Wolf von Igel's office (April 1916), mixed with clear German; about 160 groups (copy in roll 671). Opens 12137 40549 91016 63125 36913. The last line of code before the clear closing paragraph ends 33733; below that paragraph stand 13232 and, as signature, 46729 46819 (corrected 23 Dec 2026 from the copy used in PR #3354; the entry had 35732, 13238 and 44019). The film is weak and digits are provisional. A parallel message J.No. 245/16 (frames 1089-1090) has its translation and was excluded.
   Images/records:
     - M1085 roll 260, frame 1023: https://catalog.archives.gov/medialz/dc-metro/rg-065/833664/M1085/M1085-260/M1085-260-1023.jpg
     - Glossary, M1085 roll 260, frame 1026: https://catalog.archives.gov/medialz/dc-metro/rg-065/833664/M1085/M1085-260/M1085-260-1026.jpg
     - File unit (naId 369364816): https://catalog.archives.gov/id/369364816
 
 WHAT IS KNOWN
-  Status: Open as far as checked. The Bureau glossary in the same roll gives part of the groups; no translation found in the roll.
+  Status: Open as far as checked. The Bureau glossary in the same roll gives part of the groups; no translation found in the roll. The first part of 192/16 has a clear text of the time (PDF p. 832), and so has 245/16. Decoded, not read, in targets/vonigel1916 (PR #3354), in progress.
   Outcome so far: not yet attempted by the project
   Check first: Check the von Igel grand-jury exhibits and the M1085 rolls 259-261 for a typed translation before claiming a reading.
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/vonigel1916/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/vonigel1916/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/vonigel1916/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -143,7 +144,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/vonigel1916/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+12075&amp;target=catalogue+12075
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -161,10 +162,10 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>What is known</h2>
 
 
-<p><b>Status and prior art.</b> Open as far as checked. The Bureau glossary in the same roll gives part of the groups; no translation found in the roll.</p>
+<p><b>Status and prior art.</b> Open as far as checked. The Bureau glossary in the same roll gives part of the groups; no translation found in the roll. The first part of 192/16 has a clear text of the time (PDF p. 832), and so has 245/16. Decoded, not read, in targets/vonigel1916 (PR #3354), in progress.</p>
 <p><b>Outcome so far.</b> Not yet attempted by the project.</p>
 <p><b>Check first.</b> Check the von Igel grand-jury exhibits and the M1085 rolls 259-261 for a typed translation before claiming a reading.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/vonigel1916/NOTES.md" rel="noopener">targets/vonigel1916/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/vonigel1916" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -187,7 +188,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=95170104"></script>
+<script src="catalogue-data.js?v=511c9cb9"></script>
 <script src="site.js?v=24d6371d"></script>
 </body>
 </html>
