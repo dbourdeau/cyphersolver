@@ -1,0 +1,3 @@
+# Translation: Gen. Rozwadowski (NDWP) to Military Attachés in Helsinki, Riga and Tallinn, 31 August 1920: 5-digit-packed Kod St I circular 39070 (Sz. No. 38938/II) on fighting Budyonny, Soviet mobilization to age 50, and isolation of the delegation (CAW-WBH I.301.8.640/6 p. 103, catalogue 6574)
+
+In the north [...]. In the centre [...], in the area of [...] Budyonny's [cavalry]. [Counterattac]k [...] in progress. The Soviets proclaimed [...] mobilization from [...] up to 50 years of age. The [...] delegation in [...] is interned because [...] beyond the [bounds] [...] and its radio communication with Warsaw [...]. Report on [internal] conditions in Bolshevik [Russia].

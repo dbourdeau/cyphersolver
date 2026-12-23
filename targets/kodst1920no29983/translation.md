@@ -1,0 +1,3 @@
+# Translation: Polish General Staff (NDWP Division II) to Military Attaché in Riga, 28 August 1920: 5-digit-packed Kod St I cipher telegram 29983 (Sz. No. 38268/II) on prisoner-of-war transports from Russia via Riga and Reval (CAW-WBH I.301.8.640/6 p. 73, catalogue 6565)
+
+An [exchange] of prisoners is currently taking place between [...] and Russia and Latvia under [agreements] concluded in [...]. Transports from Russia [pass] through [Riga] and Reval. [Report] [by telegraph] on [each] transport of [...], giving their numbers and state of [equipment], as well as [...] of the [trans]ports, [urging] the [local] government to [facilitate] the [trans]ports [...].

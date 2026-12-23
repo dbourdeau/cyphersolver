@@ -1,0 +1,34 @@
+{
+  "system": "Kod St I (Polish General Staff 4-digit code, 1919-1920, packed in 5-digit rzymdwa transmission groups after a leading 5-digit indicator group)",
+  "packing": "5digit",
+  "sibling_key": "targets/kodst1920/key.tsv",
+  "sibling_key_sha256": "45a8905d7fb41b89b697c3e6667f10fb93b88fbb03047122f1ad7696b71037e1",
+  "segments": [
+    {
+      "part": 1,
+      "indicator_or_switch": "indicator 56489",
+      "token_start": 1,
+      "token_end": 50,
+      "perm": "5730498612",
+      "n_units": 61,
+      "fit_score": 112.6,
+      "fit_margin": 107.03,
+      "fit_best_null": -92.38,
+      "vocab_hits": 56,
+      "vocab_pct": 91.8
+    },
+    {
+      "part": 2,
+      "indicator_or_switch": "switch 77777",
+      "token_start": 51,
+      "token_end": 113,
+      "perm": "1608742395",
+      "n_units": 77,
+      "fit_score": 141.73,
+      "fit_margin": 152.74,
+      "fit_best_null": -145.5,
+      "vocab_hits": 73,
+      "vocab_pct": 94.8
+    }
+  ]
+}

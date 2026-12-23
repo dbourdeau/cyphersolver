@@ -1,0 +1,5 @@
+# Reading: Gen. Rozwadowski (NDWP) to Military Attachés in Helsinki, Riga and Tallinn, 31 August 1920: 5-digit-packed Kod St I circular 39070 (Sz. No. 38938/II) on fighting Budyonny, Soviet mobilization to age 50, and isolation of the delegation (CAW-WBH I.301.8.640/6 p. 103, catalogue 6574)
+
+# @L01: Na północy [...] [...][...]my [...]. W centr[...] [...], w [...]jonie [...][ia] [...] Budiennego. [...]k [...] w toku. Sowiecy ogłosi[...]y mobilizacje [...]ą od [...] do 50 lat. [...] delegacja w [...]u jest internowana gdyż [...] [...]a[...]enia poza ob[...] [...]czy i [...] się [je]j porozumienie radjo z Warszaw[ą]. Donieść o [...]ych stosunk[...] w bolszewick[...]i.
+
+Na północy [...] [...][...]my [...]. W centr[...] [...], w [...]jonie [...][ia] [...] Budiennego. [...]k [...] w toku. Sowiecy ogłosi[...]y mobilizacje [...]ą od [...] do 50 lat. [...] delegacja w [...]u jest internowana gdyż [...] [...]a[...]enia poza ob[...] [...]czy i [...] się [je]j porozumienie radjo z Warszaw[ą]. Donieść o [...]ych stosunk[...] w bolszewick[...]i.

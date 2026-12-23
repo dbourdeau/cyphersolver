@@ -1,0 +1,5 @@
+# Reading: Polish General Staff (NDWP Division II) to Military Attaché in Riga, 28 August 1920: 5-digit-packed Kod St I cipher telegram 29983 (Sz. No. 38268/II) on prisoner-of-war transports from Russia via Riga and Reval (CAW-WBH I.301.8.640/6 p. 73, catalogue 6565)
+
+# @L01: Obecnie odbywa się [...]a jeńców [...] [...][ami] a Ro[s]ją i Łotwą w [...] [...] zawartych w [...] [...]. Transporty z Rosj [...] przez [Ryga] i Rewl. [...][ć] [telegraficznie] o [...][m] transport[...]cie [...]ów [...] ich poda[...] sił i stan ich u[...]owania oraz [...] [...] [port]ów, na[...] [...] rząd [tam]tej[szy] by [...]ł [...] [port]y [...] [...] [...].
+
+Obecnie odbywa się [...]a jeńców [...] [...][ami] a Ro[s]ją i Łotwą w [...] [...] zawartych w [...] [...]. Transporty z Rosj [...] przez [Ryga] i Rewl. [...][ć] [telegraficznie] o [...][m] transport[...]cie [...]ów [...] ich poda[...] sił i stan ich u[...]owania oraz [...] [...] [port]ów, na[...] [...] rząd [tam]tej[szy] by [...]ł [...] [port]y [...] [...] [...].
