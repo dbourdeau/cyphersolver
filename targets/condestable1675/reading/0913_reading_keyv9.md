@@ -9,7 +9,7 @@ in that script); every other word carries «...»[...] and counts as a hole, and
 removed. A few unread places that key v8 now reads were re-read by hand (listed in NOTES.md). Notes citing key v7 are from the
 21 Dec reading and give the key v8 value beside it where the two differ.
 
-Re-judged with key v7 (21 Dec 2026, sixth Villahermosa round, lead agent Claude Opus 5.5; PROTOCOL_C9.md). Key v7 passed held-out C9 (char 0.8910, best control 0.2245). Only the groups whose value differs between key v5 and key v7 were re-judged (`decryption/0913_keyv7.txt`): 69 = ul gives "ultima" (was unread); 63 = cho gives "despachos" (was a departure); 87 = hola gives "Holanda" by sense (still a departure); 28 = ui makes "una" a departure (it was plain with key v5). Net +1 word; the key v7 count replaces the key v5 count (it is not lower). Everything else is the key v5 reading below, including the third blind calls applied on 21 Dec 2026.
+Re-judged with key v7 (21 Dec 2026, sixth Villahermosa round, lead agent Claude Opus 5.5; PROTOCOL_C9.md). Key v7 passed held-out C9 (char 0.8910, best control 0.2245). Only the groups whose value differs between key v5 and key v7 were re-judged (that decode is removed; key v9's is `decryption/0913_keyv9.txt`): 69 = ul gives "ultima" (was unread); 63 = cho gives "despachos" (was a departure); 87 = hola gives "Holanda" by sense (still a departure); 28 = ui makes "una" a departure (it was plain with key v5). Net +1 word; the key v7 count replaces the key v5 count (it is not lower). Everything else is the key v5 reading below, including the third blind calls applied on 21 Dec 2026.
 
 The key v5 reading follows:
 

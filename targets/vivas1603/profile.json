@@ -1,0 +1,361 @@
+{
+ "schema_version": 1,
+ "target": "vivas1603",
+ "title": "The Spanish embassy in Genoa to Philip III in the cipher Cp.39: Juan Vivas, 8 November 1603 (AGS EST,LEG,1432,169), decipherment of the time found; the Count of Binasco, 11 February 1600 (EST,LEG,1430,169 and 170), read in part with the same table",
+ "documents": [
+  {
+   "id": "L169",
+   "read": "read",
+   "shelfmark": "Archivo General de Simancas, EST,LEG,1432,169 (PARES 3578468)",
+   "date": "8 November 1603",
+   "year": 1603,
+   "country": "Italy",
+   "route": "Juan Vivas, Spanish ambassador (Genoa) -> Philip III",
+   "places": {
+    "from": "Genoa",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 4,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "AGS EST,LEG,1432,61 (PARES 3576849), headed Descifrada"
+   },
+   "length": {
+    "tokens": 1069,
+    "unit": "symbols",
+    "measured": true,
+    "file": "cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "PARES viewer images, saved one by one",
+    "image_quality": "good",
+    "notes": "One transcription by an AI agent; no person checked the signs."
+   }
+  },
+  {
+   "id": "1430-169",
+   "read": "read in part",
+   "shelfmark": "Archivo General de Simancas, EST,LEG,1430,169 (PARES 3666187)",
+   "date": "11 February 1600",
+   "year": 1600,
+   "country": "Italy",
+   "route": "Pedro González de Mendoza, Count of Binasco, Spanish ambassador (Genoa) -> Philip III",
+   "places": {
+    "from": "Genoa",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment found; PARES record and docket do not mention one."
+   },
+   "length": {
+    "tokens": 658,
+    "unit": "symbols",
+    "measured": true,
+    "file": "binasco1600/cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "PARES viewer images, saved one by one",
+    "image_quality": "good",
+    "notes": "Two transcriptions by two AI agents, the second without key or text: 904 of 905 groups equal over both letters. No person checked the signs."
+   }
+  },
+  {
+   "id": "1430-170",
+   "read": "read in part",
+   "shelfmark": "Archivo General de Simancas, EST,LEG,1430,170 (PARES 3666190)",
+   "date": "11 February 1600",
+   "year": 1600,
+   "country": "Italy",
+   "route": "Pedro González de Mendoza, Count of Binasco, Spanish ambassador (Genoa) -> Philip III",
+   "places": {
+    "from": "Genoa",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment found; PARES record and docket do not mention one."
+   },
+   "length": {
+    "tokens": 247,
+    "unit": "symbols",
+    "measured": true,
+    "file": "binasco1600/cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "PARES viewer images, saved one by one",
+    "image_quality": "good",
+    "notes": "Two transcriptions by two AI agents, the second without key or text: 904 of 905 groups equal over both letters. No person checked the signs."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Cp.39 (1595): three-digit groups for syllables in roughly alphabetical order; with two dots above, words or word beginnings; a few signs for single letters.",
+  "symbol_kind": "digits and symbols",
+  "digit_groups": {
+   "width": "3",
+   "separation": "spaces"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "word_division": "none",
+  "distinct_symbols": 398,
+  "diacritics": {
+   "used": true
+  },
+  "key_order": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Vivas letter: AGS EST,LEG,1432,61, headed Descifrada; the PARES records do not link it to no. 169. Cipher Cp.39 partly published by S. Tomokiyo (Cryptiana) and G. Lasry (targets/sessa1597). Binasco letters: none found on 23 Dec 2026 (binasco1600/NOTES.md); most of legajo 1430 was not opened.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout set the rules (protocol before measurement, controls, no image republished) and lent the browser. AI agents found the letters and the clear copy, transcribed, aligned, measured, read and wrote. No person checked the transcriptions or the reading.",
+  "models": [
+   "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout"
+  ],
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Vivas: Cipher letter and its clear copy transcribed once.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "key from source",
+   "what": "Vivas: Cipher images 1-2 aligned with the clear; 232 values, frozen.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Vivas: One measurement on cipher images 3-4 against the clear: similarity 0.716, coverage 0.801, best of 200 shuffled keys 0.295. Bars 0.60, 0.70 and +0.20 set beforehand.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Binasco: Both letters transcribed, then again by a second agent without key or text; 904 of 905 groups equal.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "key from source",
+   "what": "Binasco: Table of vivas1603 (295 values, from a letter of 1603 and its decipherment of the time) applied unchanged.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Binasco: One measurement per letter, letter-trigram score of the decoded text against 200 shuffled keys: -2.958 against best -3.214 (no. 169), -2.908 against -3.280 (no. 170); coverage 0.853 and 0.822.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Vivas letter: Half the letter aligned with its decipherment of the time; tested once on the other half. The cipher is Cp.39, already partly reconstructed by Tomokiyo and Lasry. The Binasco letters: see parts.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "verification": [
+   "contemporary decipherment",
+   "matched control"
+  ],
+  "validation": {
+   "date": "2026-12-23",
+   "verdict": "pass",
+   "file": "MEASURE.txt",
+   "notes": "Vivas letter. Contributor's held-out test (not docs/_validate.py): 0.716 against 0.295 for the best of 200 shuffled keys; bars 0.60 and +0.20. Same agent transcribed and tested. Hashes kept on this machine only. Binasco letters: pass, binasco1600/MEASURE.txt; that test covers the 295 frozen values, not the 93 proposed ones."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "clear copy AGS EST,LEG,1432,61, from which the key was drawn; name unknown",
+    "date": "1603"
+   },
+   {
+    "who": "tomokiyo",
+    "role": "prior solution",
+    "note": "published part of the Cp.39 table before us, from BnF fr. 15972; compared after our key was drawn (92 of 103 shared values equal), and the source of the cipher's identification",
+    "source": "https://cryptiana.web.fc2.com/code/spanish3.htm"
+   },
+   {
+    "who": "lasry",
+    "role": "prior solution",
+    "note": "published part of the Cp.39 table before us, from BnF fr. 23054; compared after our key was drawn (68 of 76 shared values equal); two values marked \"added after test\" in key.tsv are his",
+    "date": "2026-10-10",
+    "source": "targets/sessa1597 (BnF cipher research report)"
+   },
+   {
+    "who": "lccompany",
+    "role": "new cipher",
+    "note": "listed AGS EST,LEG,1432,169 as \"Carta cifrada\": research/pares_ags/hits.jsonl line 1181 (commit 386724a15ff), then catalogue 754; the clear copy, 1432,61, is in no list",
+    "date": "2026-10-27",
+    "source": "research/pares_ags/hits.jsonl"
+   },
+   {
+    "who": "lccompany",
+    "role": "new cipher",
+    "note": "listed AGS EST,LEG,1430,169 and 1430,170: research/pares_ags/hits.jsonl lines 1208 and 1207 (commit 386724a15ff), then catalogue 754",
+    "date": "2026-10-27",
+    "source": "research/pares_ags/hits.jsonl"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "cipher and clear transcribed and paired; key table drawn from them and tested once",
+    "date": "2026-12-23"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "Binasco letters transcribed and read in part with the table of the Vivas letter; 93 further values proposed",
+    "date": "2026-12-23"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Vivas: second transcription",
+    "blocker": "workable",
+    "detail": "One AI transcription only."
+   },
+   {
+    "item": "Devos 1950, Cp.39",
+    "blocker": "workable",
+    "detail": "Not consulted; may give the full table and settle the conflicts listed in NOTES.md."
+   },
+   {
+    "item": "Binasco: codes 199:, 687, 331, 293:, 576:, 239:, small triangle",
+    "blocker": "open-codes",
+    "detail": "One occurrence each; no value fits well enough."
+   },
+   {
+    "item": "Binasco: 93 values proposed from context",
+    "blocker": "workable",
+    "detail": "Two tests (nos. 174; 183 and 193) not conclusive: 12 codes tested, 10 right, 337: in conflict, 189 withdrawn; 81 untested. See key.tsv and binasco1600/values_status.tsv."
+   },
+   {
+    "item": "Binasco: independent check of the reading",
+    "blocker": "workable",
+    "detail": "Read by one AI agent only."
+   }
+  ],
+  "notes": "Vivas letter: No new reading: the text is the decipherment of the time. Cp.39 values published before by S. Tomokiyo (Cryptiana) and G. Lasry (targets/sessa1597). Binasco letters: read in part, 395 of 523 words (75.5%) by the strict count; no decipherment of the time was found; one may survive in the unopened part of legajo 1430.",
+  "key_file": "key.tsv",
+  "parts": [
+   {
+    "label": "Vivas, 8 Nov 1603",
+    "records": "AGS EST,LEG,1432,169",
+    "method": "key recovered based on adjacent plaintext",
+    "extent": "complete",
+    "basis": "Text from the decipherment of the time, 1432,61."
+   },
+   {
+    "label": "Count of Binasco, 11 Feb 1600, two letters",
+    "records": "AGS EST,LEG,1430,169 and 170",
+    "method": "read with known key",
+    "extent": "partial",
+    "basis": "The 295 values drawn from the Vivas letter, frozen before these letters were transcribed. Words whose groups all come from the frozen key: 395 of 523 (words.py). With values proposed from context: 513 of 523; two tests on other letters not conclusive (too few codes testable: 6 and 8)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1430-169",
+    "label": "Binasco to Philip III, no. 169",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3297 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Read the Spanish with its English: the report on the French ambassador connects clause by clause, but about a quarter of the words rest on proposed values or open groups, and \"mo sennoraes\", \"avelesdado\" and \"destando\" do not read. Image not opened in this review."
+    },
+    "transcription": [
+     "binasco1600/cipher.txt"
+    ],
+    "language": "es",
+    "reading": "binasco1600/reading_es.md",
+    "translation": "binasco1600/reading_en.md",
+    "state": "read in part",
+    "read_share": 0.768,
+    "summary": "The French ambassador to Rome in Genoa: talk of Henri IV's marriage, Saluzzo, peace with England; the wish of some Genoese for a resident French ambassador; Finale.",
+    "decryption": "binasco1600/text_words.txt"
+   },
+   {
+    "doc": "1430-170",
+    "label": "Binasco to Philip III, no. 170",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3297 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Read the Spanish with its English: the main clauses connect; more than a quarter of the words rest on proposed values or open groups, and the sentence on Finale has three open groups. Image not opened in this review."
+    },
+    "transcription": [
+     "binasco1600/cipher.txt"
+    ],
+    "language": "es",
+    "reading": "binasco1600/reading_es.md",
+    "translation": "binasco1600/reading_en.md",
+    "state": "read in part",
+    "read_share": 0.722,
+    "summary": "Baron Becaria's entry into the fief of Campi, Finale, Juan Ambrosio Doria, and the ambassador's journey avoiding the Grand Duke.",
+    "decryption": "binasco1600/text_words.txt"
+   }
+  ]
+ }
+}

@@ -88,6 +88,93 @@
     "image_quality": "fair",
     "notes": "Only the code groups with their glosses, not the clear text of the pieces."
    }
+  },
+  {
+   "id": "clm10421-L1",
+   "read": "not read",
+   "shelfmark": "Munich, Bayerische Staatsbibliothek, Clm 10421, f. 36 (scans 73-74)",
+   "date": "26 June / 6 July 1622",
+   "year": 1622,
+   "country": "unknown",
+   "route": "writer not established (Johann Joachim von Rusdorf possible), probably Vienna -> the chancellor at Heidelberg",
+   "language": "Italian",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on these leaves."
+   },
+   "length": {
+    "tokens": 293,
+    "unit": "mixed",
+    "measured": true,
+    "file": "clm10421/first-decode/decryption.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "MDZ IIIF images of the microfilm bsb00116469 (Public Domain Mark 1.0), scans 73-74",
+    "image_quality": "fair",
+    "notes": "Two blind transcriptions by AI agents (800 px copies, then full size, 1251 px wide) agree on 385 of 440 positions over the three letters; a third blind reading of the disputed places (clm10421/D-departage/); 33 numbers changed on the image by the agent that decoded, listed with reasons in clm10421/redecode/corrections.tsv. No human reader."
+   }
+  },
+  {
+   "id": "clm10421-L2",
+   "read": "not read",
+   "shelfmark": "Munich, Bayerische Staatsbibliothek, Clm 10421, f. 37 (scans 75-76)",
+   "date": "5/15 June 1622",
+   "year": 1622,
+   "country": "unknown",
+   "route": "writer not established (Johann Joachim von Rusdorf possible), probably Vienna -> recipient not named",
+   "language": "Italian",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on these leaves."
+   },
+   "length": {
+    "tokens": 112,
+    "unit": "mixed",
+    "measured": true,
+    "file": "clm10421/first-decode/decryption.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "MDZ IIIF images of the microfilm bsb00116469 (Public Domain Mark 1.0), scans 75-76",
+    "image_quality": "fair",
+    "notes": "Two blind transcriptions by AI agents (800 px copies, then full size, 1251 px wide) agree on 385 of 440 positions over the three letters; a third blind reading of the disputed places (clm10421/D-departage/); 33 numbers changed on the image by the agent that decoded, listed with reasons in clm10421/redecode/corrections.tsv. No human reader."
+   }
+  },
+  {
+   "id": "clm10421-L3",
+   "read": "not read",
+   "shelfmark": "Munich, Bayerische Staatsbibliothek, Clm 10421, f. 38 (scan 77)",
+   "date": "8/18 May 1622",
+   "year": 1622,
+   "country": "unknown",
+   "route": "writer not established (Johann Joachim von Rusdorf possible), probably Vienna -> recipient not named",
+   "language": "Italian",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on these leaves."
+   },
+   "length": {
+    "tokens": 24,
+    "unit": "mixed",
+    "measured": true,
+    "file": "clm10421/first-decode/decryption.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "MDZ IIIF images of the microfilm bsb00116469 (Public Domain Mark 1.0), scans 77",
+    "image_quality": "fair",
+    "notes": "Two blind transcriptions by AI agents (800 px copies, then full size, 1251 px wide) agree on 385 of 440 positions over the three letters; a third blind reading of the disputed places (clm10421/D-departage/); 33 numbers changed on the image by the agent that decoded, listed with reasons in clm10421/redecode/corrections.tsv. No human reader."
+   }
   }
  ],
  "system": {
@@ -142,10 +229,11 @@
   ],
   "models": [
    "AI language-model agents (WAINUT), viewing the images",
-   "claude-opus-5-6 (n. 59-60, 22 Dec 2026)"
+   "claude-opus-5-6 (n. 59-60, 22 Dec 2026)",
+   "claude-opus-5-6 (Clm 10421, second decode, 23 Dec 2026); Claude agents for the first one, versions not all recorded"
   ],
   "first_date": "2026-11-02",
-  "last_date": "2026-11-03"
+  "last_date": "2026-12-23"
  },
  "solution": [
   {
@@ -239,6 +327,58 @@
    ],
    "what": "Letter table of n. 59 on the spelled words of n. 60, bar 0.85 set before: the 109 signs it covers (of 149) all agree; best of 200 permuted tables 0.229. Not blind: the glosses had been seen.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "Clm 10421 scans 73-77: two blind transcriptions (385 of 440 positions agree) and a third reading of the disputed numbers, by AI agents.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "solver",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Clm 10421: letter key from the glosses of scans 497-503 of the same volume, before it was known to be this one. Decode with it: 21 of 133 cipher words sure, every code a hole. Tests of 15 = a and of the language failed.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Clm 10421: this code list was refused as a source, 3 of 4 common codes agreeing against a bar of 0.80. The fourth, 1683, is a doubtful value (see 23 Dec).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The maintainer saw that the letter key of Clm 10421 is this one; checked by script, 36 numbers in both, 36 the same (clm10421/redecode/identity.txt).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "Clm 10421 decoded again with this key and the n. 59-60 signs, under a rule hashed and time-stamped before the script ran, but not blind: 64 of 130 cipher words sure, 53 probable (34 of them codes, mostly guessed), 13 open. Reading and English translation proposed, not reviewed.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "The 63 letters that two blind text readers had proposed for numbers without a value all agree with this key (best of 5,000 shuffled keys 0.889). Italian four-letter score above all 5,000 shuffled keys, z = 5.39 (bar 5). These test the letters, not the codes.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -289,6 +429,24 @@
     "role": "transcription",
     "date": "2026-12-22",
     "note": "glossed code groups of Clm 10416 n. 59-60 and the complement to the key taken from them; by a Claude agent run by Brice Dudout"
+   },
+   {
+    "who": "lccompany",
+    "role": "key or decipherment used",
+    "note": "the key of this target, used for the three letters of Clm 10421",
+    "date": "2026-12-23"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "three letters of Clm 10421 (scans 73-77) and the glossed words of scans 497-503, by Claude agents",
+    "date": "2026-12-22"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "the three letters of Clm 10421 decoded with the key of lccompany and the signs of n. 59-60; proposed reading and translation, not reviewed",
+    "date": "2026-12-23"
    }
   ],
   "texts": [
@@ -330,6 +488,51 @@
     "state": "not prose",
     "summary": "Two pieces on the succession in the Kingdom of Bohemia, deciphered at the time between the lines; used here for the key.",
     "note": "A list of signs and values, not a text."
+   },
+   {
+    "doc": "clm10421-L1",
+    "label": "Clm 10421, 26 June / 6 July 1622",
+    "transcription": [
+     "clm10421/A-v73-77-HD/transcription-B.txt",
+     "clm10421/A-v73-77/transcription.txt"
+    ],
+    "decryption": "clm10421/redecode/decryption.txt",
+    "reading": "clm10421/reading.md",
+    "translation": "clm10421/translation.md",
+    "language": "it",
+    "state": "decoded, not read",
+    "summary": "To the chancellor at Heidelberg. Decoded, not read: 43 of 80 cipher words sure, 35 probable, 2 open. The joy at court over Duke Christian's defeat, the Hungarian diet, news that the Margrave of Jaegerndorf is coming with many Hungarians, papers meant for the King of Bohemia.",
+    "note": "The reading and translation are proposals that nobody else has reviewed. Counts: clm10421/redecode/counts.tsv."
+   },
+   {
+    "doc": "clm10421-L2",
+    "label": "Clm 10421, 5/15 June 1622",
+    "transcription": [
+     "clm10421/A-v73-77-HD/transcription-B.txt",
+     "clm10421/A-v73-77/transcription.txt"
+    ],
+    "decryption": "clm10421/redecode/decryption.txt",
+    "reading": "clm10421/reading.md",
+    "translation": "clm10421/translation.md",
+    "language": "it",
+    "state": "decoded, not read",
+    "summary": "Decoded, not read: 17 of 40 cipher words sure, 12 probable, 11 open. The Danish ambassador's negotiation at Vienna, letters sent by Nuremberg to Bosch, Cossacks crossing Bohemia, a peasant rising in Moravia.",
+    "note": "The reading and translation are proposals that nobody else has reviewed. Counts: clm10421/redecode/counts.tsv."
+   },
+   {
+    "doc": "clm10421-L3",
+    "label": "Clm 10421, 8/18 May 1622",
+    "transcription": [
+     "clm10421/A-v73-77-HD/transcription-B.txt",
+     "clm10421/A-v73-77/transcription.txt"
+    ],
+    "decryption": "clm10421/redecode/decryption.txt",
+    "reading": "clm10421/reading.md",
+    "translation": "clm10421/translation.md",
+    "language": "it",
+    "state": "decoded, not read",
+    "summary": "Decoded, not read: 4 of 10 cipher words sure, 6 probable. The writer asks whether the roads are free after the King of Bohemia's victory and return, and hopes for a promotion or to be recalled.",
+    "note": "The reading and translation are proposals that nobody else has reviewed. Counts: clm10421/redecode/counts.tsv."
    }
   ],
   "key_file": "key.tsv",
@@ -378,6 +581,21 @@
     "item": "Clm 10416 n. 59-60, clear text",
     "blocker": "not-attempted",
     "detail": "Only the glossed groups were taken."
+   },
+   {
+    "item": "Clm 10421: 13 open words, 34 probable codes",
+    "blocker": "workable",
+    "detail": "The other glossed letters of Clm 10397 should give many of these codes."
+   },
+   {
+    "item": "Clm 10421: review of the reading",
+    "blocker": "not-attempted",
+    "detail": "No one but the agent that decoded has read it."
+   },
+   {
+    "item": "1683",
+    "blocker": "workable",
+    "detail": "King of Denmark in key.tsv; the letters of Clm 10421 and a gloss there need the King of Bohemia. The glosses on Clm 10397 scans 582 and 749 should be read again."
    }
   ]
  }

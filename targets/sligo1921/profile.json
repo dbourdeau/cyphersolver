@@ -1,0 +1,162 @@
+{
+ "schema_version": 1,
+ "target": "sligo1921",
+ "title": "R.I.C. figure wire, Athlone to Sligo, May 1921: already known in clear; partial figure table (31 pairs)",
+ "documents": [
+  {
+   "id": "ie-ma-cp-04-31-p16",
+   "read": "read in part",
+   "shelfmark": "Military Archives (Dublin), Collins Papers, IE-MA-CP-04-31, PDF p. 16 (archive no. XIV)",
+   "date": "14 May 1921 (\"Saturday\", copied 16 May)",
+   "year": 1921,
+   "country": "Ireland",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Pencil letters above the figure pairs; G.H.Q.'s letter of 19 May 1921 (p. 17) gives the sense."
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.militaryarchives.ie/uploads/MAC-002/IE_MA_CP_04_31.pdf#page=16",
+    "image_quality": "good"
+   },
+   "length": {
+    "tokens": 35,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Police figure cipher: each letter replaced by one of several two-figure numbers; on the wire, groups of five that are divided into pairs to read.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 32,
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "key_order": "unknown",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Pencil letters on the sheet and G.H.Q.'s letter of 19 May 1921 (same file, p. 17).",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "known plaintext"
+  ],
+  "attack": "archive decipherment",
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-23",
+  "human_role": "Brice Dudout set the task and the rules; AI agents searched the archive files and transcribed the sheet twice (once blind). No person has checked the transcription.",
+  "models": [
+   "Claude Sonnet (Anthropic), lead agent",
+   "Claude Opus (Anthropic), blind second transcription"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "Figure pairs and pencil letters read from the archive PDF, then a second blind transcription from crops: 34 of 35 pairs agree.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "literature search",
+   "technique": [
+    "other"
+   ],
+   "what": "File 04-31, file 05-02-12, the repository, its issues and two web searches: no other copy of the table or clear found; DECODE not searched.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "method": "read from existing decipherment",
+  "method_basis": "The letters are those pencilled on the sheet at the time; nothing was solved here.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.556,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md: 5 of 9 units sure.",
+  "verification": [
+   "contemporary decipherment",
+   "historical consistency"
+  ],
+  "gaps": [
+   {
+    "item": "four words or units of the wire",
+    "blocker": "no-key-material",
+    "detail": "the enclosed key is not in the file and the figures were copied with errors"
+   },
+   {
+    "item": "69 pairs of the table and 11 letters",
+    "blocker": "no-key-material",
+    "detail": "no other wire of this table found"
+   }
+  ],
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "solution",
+    "note": "the pencil letters and G.H.Q.'s gist, with the police key G.H.Q. held",
+    "date": "1921-05-19",
+    "source": "https://www.militaryarchives.ie/uploads/MAC-002/IE_MA_CP_04_31.pdf#page=17"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "with Claude agents: wire and partial table transcribed twice, once blind",
+    "date": "2026-12-23",
+    "source": "pull request (this folder)"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "ie-ma-cp-04-31-p16",
+    "label": "Wire D.C. Athlone to C.I. Sligo, 14 May 1921",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "language": "en",
+    "state": "read in part",
+    "cipher_words": 9,
+    "holes": 4,
+    "read_share": 0.556,
+    "reading_review": {"grade": "B", "by": "PR review of #3361 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Short police wire. YOUR ... THIRTY P.M. ... FOR SLIGO is sure; \"party\", \"left\" and \"four\" are probable, and the G.H.Q. letter of 19 May 1921 gives the same sense. 4 of 9 units are holes."},
+    "summary": "A party returning to Sligo, apparently by the 4.30 p.m. train.",
+    "note": "Already known in clear; the pencil reading of the time, not ours."
+   }
+  ],
+  "key_file": "key.tsv",
+  "provenance": "contributed"
+ }
+}

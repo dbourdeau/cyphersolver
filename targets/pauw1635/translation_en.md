@@ -1,0 +1,21 @@
+# English translation
+
+Words from signs and code numbers are in square brackets.
+
+[The King] shall send into the said Provinces an army of [25,000] foot and [5,000] horse, with the guns and train such a body needs, and the said [States] shall do the same with an army of [25,000] foot and [5,000] horse, also with the guns and train such a body needs. The two armies shall join at the outset at the places to be agreed, to act together or apart as is judged most fitting. This shall be done at the latest in the coming month of [March], unless some enterprise is agreed that can be carried out by common consent before then.
+
+On condition, however, that if the armies make two attacks, they shall make them so close to one another that they can help each other: if the Spaniards come to attack one of them, the other shall leave any enterprise to go to its aid, with no excuse on any pretext whatever, unless it is strong enough to send [10,000] foot and [2,000] horse to help the one attacked without giving up the design on which it is engaged. It is understood that the [10,000] foot and the [2,000] horse must be able to join the army they are to help; and if they cannot do so without evident danger, the said army shall march with all its forces.
+
+If the generals of the two armies judge by common consent that something else should be done, they may do it as the order of war requires, provided they have agreed on it beforehand in writing. It has also been agreed, to avoid the troubles that could arise if there were not full understanding between the armies of the [King] and of the said [States], that soldiers of one army may not be received in the other; and if any officers allow this article to be broken, they shall be severely punished.
+
+As for the quarters, when the armies are joined, those who command the [King's] shall choose for their camp or quarters one of two equal places. As for the command of the armies, each shall command his own. And as for the watchword, the one who holds the chief commission from the [King] to command his armies shall put [seven] of them each week in a note, which shall be used in both armies.
+
+If it should be fitting to draw from the joined armies some body of troops to relieve or guard the frontiers, it shall be ruled and commanded like the other, and likewise joined, as need arises: to oppose the help the enemy might draw from [Germany], to make some new attack as a diversion, as shall be agreed, or to relieve the places in the lands of the [King] or of the said [States] on the side of [Germany]. If [the King] and the said [States] find it useful to separate the said smaller army, this may be done with the advice and consent of the chiefs of the two armies, it being understood that there is no appearance of danger for the frontier of the said [States] on the side of [Germany].
+
+If, after this treaty of rupture is signed and ratified, it comes to making peace, truce or suspension of arms, it may be neither concluded nor discussed except jointly and by common consent of the [King] and the said [States], with the obligation also to break jointly and enter into war with the Spaniards and their adherents every time they come to violate or infringe any of the conditions granted by the treaty of peace or truce that is made; and no new treaty of peace or truce may ever be made afterwards except jointly and by common consent. On condition that, if it is violated again, [the King] and the said [States] shall jointly enter into war with those who broke it.
+
+It is understood that in all other places where war might be made without being bound to it by the present treaty, [the King] and the said [States] may afterwards make truce or suspension of arms only, as they think good, but not peace, which may never be made except jointly and by common consent.
+
+## Marginal note
+
+The Ambassadors have been asked to be content with the King's word for the tenor of what is signed below (*soubsigné*; inv. 3907 seems to have *soubsligné*, underlined), *touching the obligation not to be able to make peace in [Germany] without [the States],* or at most to be content with a secret article, known only to the Ambassadors and to the Prince of Orange, who shall be deputed for this purpose.

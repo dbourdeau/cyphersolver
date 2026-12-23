@@ -14,8 +14,8 @@ removed. A few unread places that key v8 now reads were re-read by hand (listed 
 Draft reading by an AI agent (Claude Opus 5.5, lead of the sixth Villahermosa round), 21 Dec 2026; no person has checked it.
 Input: the settled transcription of the fifth round (`0619_final.tsv`: blind readers R and P, third blind call by reader T,
 places named by the lead on a crop; the last leaf, image 307, transcribed by reader T and by the lead), decoded with key v7
-unchanged (`verification/key_v7.tsv`, passed held-out C9) into `decryption/0619_keyv7.txt`. No decipherment of the time is
-known (Inventario VII, Mss/2410 no. 90): every word rests on key v7. Conventions as in `0828_reading_keyv7.md`; † = a word
+unchanged (`verification/key_v7.tsv`, passed held-out C9) into a file since removed (key v9's decode is `decryption/0619_keyv9.txt`). No decipherment of the time is
+known (Inventario VII, Mss/2410 no. 90): every word rests on key v7. Conventions as in `0828_reading_keyv9.md`; † = a word
 resting on a place the lead named on a crop. The round brackets `(` `)` of the transcription are the writer's own
 parentheses, written in the cipher text: they are punctuation, not groups.
 

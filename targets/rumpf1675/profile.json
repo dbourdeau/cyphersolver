@@ -1,0 +1,225 @@
+{
+ "schema_version": 1,
+ "target": "rumpf1675",
+ "title": "Christiaan Constantijn Rumpf, Stockholm, 4 November 1675: key of the cipher passage, from the clear copy of the time (Nationaal Archief 1.01.02 inv. 11673)",
+ "documents": [
+  {
+   "id": "1675-11-04",
+   "read": "read",
+   "shelfmark": "Nationaal Archief (The Hague), States General, NL-HaNA 1.01.02 inv. 11673, scan 0475 (left page foot, right page top); clear copy at scan 0437, right page",
+   "date": "1675-11-04",
+   "year": 1675,
+   "country": "Netherlands",
+   "route": "Christiaan Constantijn Rumpf (Dutch resident, Stockholm) -> States General's office, The Hague; copy in the register of incoming letters, received 16 December 1675",
+   "places": {
+    "from": "Stockholm",
+    "to": "The Hague"
+   },
+   "language": "Dutch",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "The same letter in clear, scan 0437 of the same register, dated 26 October / 5 November 1675 and received 2 December.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 125,
+    "distinct": 52,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief image, crops enlarged",
+    "image_quality": "good",
+    "notes": "Counted by scripts/align.py: 125 groups with the one under a blot, after dividing four pairs the clerk ran together (121 as written). Numbers copied by two Claude Opus agents: one number differed, settled on the image. The clear lines of scan 0475 were copied by one agent. No person has checked them."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "One or more numbers per letter, 8 to 83, in alphabetical blocks; numbers over 100 are words and syllables.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "commas"
+  },
+  "distinct_symbols": 52,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "titles",
+    "syllables"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "notes": "The number 10 also stands once for the plain number ten."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The letter in clear in the same register, scan 0437. No earlier key found on 23 Dec 2026.",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout directed the work. Claude Opus agents found the pages, transcribed them, took the key from the clear copy and wrote the files. No person has checked the numbers or the text.",
+  "tools": [
+   "Nationaal Archief images",
+   "Open Archieven search",
+   "C and Python scripts"
+  ],
+  "models": [
+   "Claude Opus 5.6"
+  ],
+  "sessions": "unknown",
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Numbers copied from the image by two agents; one number differed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ],
+   "what": "Search on the numbers alone, assuming three shifted runs of 24 letters. The assumption was wrong.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "access",
+   "what": "Clear copy of the letter found in the same register, scan 0437.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "124 groups aligned with the clear text and the key read off. A fit to a known text: no held-out part, no control.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Clear copy transcribed again by an agent that saw only that image; 4 differences, none in a ciphered word.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "literature search",
+   "what": "Fryxell part 4 (1843), Van der Burgh 1886 and Wrangel searched by machine text: letter not printed there. Search not complete.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "Clear copy of the same letter elsewhere in the same register.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "independent clear copy"
+  ],
+  "provenance": "contributed",
+  "first_break": false,
+  "gaps": [
+   {
+    "item": "One group under a blot, scan 0475 right page, line 2",
+    "blocker": "illegible",
+    "detail": "The text needs no letter there; it may be struck out."
+   },
+   {
+    "item": "Letters l, q, w, x, z and other word codes",
+    "blocker": "no-key-material",
+    "detail": "Not used in this letter."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1675-11-04",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "contemporary": "clear_copy.txt",
+    "reading": "reading_nl.md",
+    "translation": "translation_en.md",
+    "language": "nl",
+    "state": "read",
+    "cipher_markup": "*",
+    "read_share": 0.933,
+    "cipher_words": 30,
+    "holes": 2,
+    "floor_used": true,
+    "reading_review": {"grade": "B", "by": "PR review of #3322 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read the Dutch with its English: connected sentences, and they agree with the clear copy of the time (scan 0437). Two words have a letter the key does not give (arriveer, bescheyt), now marked. All numbers compared with the image of scan 0475: no difference."},
+    "note": "The text was known in clear at the time; it is not a reading of ours. decryption.txt is the unedited output of a key taken from that clear copy.",
+    "summary": "The messenger has arrived with the secret resolution sent on 10 October; Rumpf will do his best to send him back soon with a satisfactory answer. Three senators have gone to inspect the Swedish fleet, which has come back."
+   }
+  ],
+  "key_file": "key.tsv",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-23",
+    "note": "NL-HaNA 1.01.02 inv. 11673 scan 0475, found in our own search of the Nationaal Archief; not in the catalogue, the leads or the harvest of 11 Nov 2026. Credit asked under the rule in issue #2630. Not 'with solution': the text was known in clear at the time."
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1675",
+    "note": "The same letter in clear, scan 0437 of the same register.",
+    "published": false
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1675",
+    "note": "The same clear copy, from which the key was taken.",
+    "published": false
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-23",
+    "note": "Brice Dudout, with Claude Opus agents: transcription, and key taken from the clear copy."
+   }
+  ],
+  "notes": "No solution is claimed."
+ }
+}

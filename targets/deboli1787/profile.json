@@ -528,11 +528,12 @@
   ],
   "attack": "key from archive",
   "first_date": "2026-11-05",
-  "last_date": "2026-12-03",
+  "last_date": "2026-12-23",
   "human_role": "Brice Dudout obtained the scans, set the rules (protocols hashed before each step, threshold fixed in advance, clears of the time kept unopened) and answered blind shape plates on single digits (shapes only). AI agents transcribed the key and the despatches, tested the key, read and summarised. No human palaeographer checked the transcription or the readings.",
   "models": [
    "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout",
-   "Fable (Anthropic API): independent key proposal and measuring tool for table 9933 (dudout/9933/, 11 Nov 2026), counted as probable beyond the measured key"
+   "Fable (Anthropic API): independent key proposal and measuring tool for table 9933 (dudout/9933/, 11 Nov 2026), counted as probable beyond the measured key",
+   "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout: second transcription, arbitration and two readings of six pieces (dudout/second-transcription/, 23 Dec 2026)"
   ]
  },
  "solution": [
@@ -600,6 +601,12 @@
     "plaintext matching"
    ],
    "what": "Reading v2 of Z3-48 and Z3-53 with Fable's extended key (247 more entries, given for reading, not measuring) folded in; words classed against the contemporary clear (sure = every letter under a key value identical to the clear): 2,183 words, 1,553 sure (0.711, the read share under the 19 Nov 2026 rule), 311 probable, 236 restored from the clear, 83 unresolved (README counts; the LECTURE-v2 outputs print 314 and 233). Five extended values that give a wrong letter (1241, 1671, 828, 2749, 483) and Fable's suggestion that tables 3865 and 9933 are one (0 of 263 shared groups agree with K3) were set aside. Read in part; the decryption reproduces from the key with tools/decode9933.py (checked in maintainer review, 3 Dec 2026).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Six pieces without a known clear (p13, p21, p28, p33, g1, g3) copied a second time from the images, blind to the first copy and the key; 101 differences of 2,708 groups settled on the image; unchanged key; two separate readings, sure only where both agree: 1,249 of 1,449 words sure (86.2%; before 1,232 of 1,577 = 78.1%), 123 probable, 77 unresolved. Read in part; key test still failed; fraction_read unchanged (dudout/second-transcription/).",
    "result": "partial"
   }
  ],

@@ -165,10 +165,11 @@
       "scripts/decrypt.py (standard library mechanical replay)"
     ],
     "models": [
-      "AI language-model agents viewing full-resolution IIIF scans"
+      "AI language-model agents viewing full-resolution IIIF scans",
+      "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout (order test, 22 Dec 2026)"
     ],
     "first_date": "2026-12-14",
-    "last_date": "2026-12-14"
+    "last_date": "2026-12-22"
   },
   "solution": [
     {
@@ -208,6 +209,24 @@
       "kind": "reading",
       "what": "Decoded 682/685 (99.56%) two-digit letter tokens and 692/851 (81.32%) total tokens across all three letters into continuous 1626 Latin; ~65 three-digit nomenclator codes remain unmapped without an archival key sheet.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "hypothesis",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Registered test that the three-digit codes follow the Latin alphabet: 70 masked codes, three blind AI readers, 63 agreed words; Spearman 0.410 against a bar of 0.5 (53 of 100,000 permutations as good).",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "After that failure, not registered: 41 of 70 codes fit one alphabetical run, best of 20,000 shuffles 30. Values proposed in nomenclator_proposed.tsv, not validated and not counted.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -236,6 +255,12 @@
         "role": "new cipher with solution",
         "note": "Archival discovery in R0002227, collation of 056R/057R, full period-24 homophonic Latin key recovery, dual blind AI transcription of 059R (99.51% agreement), DigiCert RFC 3161 blind holdout (z=+17.86, 0/200, VALIDATED), and Latin/English readings.",
         "date": "2026-12-14"
+      },
+      {
+        "who": "dudout",
+        "role": "historical research",
+        "note": "no new reading: proposed, not validated values for 54 three-digit codes (registered order test failed)",
+        "date": "2026-12-22"
       }
     ],
     "texts": [

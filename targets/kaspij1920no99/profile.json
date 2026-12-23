@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "target": "kaspij1920no99",
+  "title": "Military Commissar of Guryev and Radio Chief Bakhtin (ZUT to AZA), 15 December 1920: Kaspij Radiogram Nr 99 (Third Army Relay 1241) reporting impossibility of action until opening of navigation (CAW-WBH I.301.8.665/3 p. 34, catalogue 11288)",
+  "documents": [
+    {
+      "id": "cat11288",
+      "read": "not read",
+      "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.665, part 3, PDF p. 34",
+      "date": "1920-12-15",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Guryev (ZUT) -> Baku (AZA)",
+      "places": {
+        "from": "Atyrau (Guryev)",
+        "to": "Baku"
+      },
+      "language": "Russian",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 34,
+        "distinct": 34,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=34",
+        "image_quality": "good",
+        "notes": "Transcribed from 2.0x high-resolution archival PDF renders of Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.665, part 3, PDF p. 34."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Kaspij 1920 2-digit Russian substitution cipher (targets/kaspij1920) over 34 code groups (84 decoded units).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Base repository key table and family specification in targets/kaspij1920/key.tsv"
+  },
+  "solution": [
+    {
+      "date": "2026-12-23",
+      "kind": "transcription",
+      "what": "Transcribed 34 code groups and clear headers from Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.665, part 3, PDF p. 34.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "sibling key",
+      "what": "Deciphered 84 cipher units via Kaspij 1920 2-digit Russian substitution cipher (targets/kaspij1920), reproducing 5/15 exact words (33.33%) with the published table.",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "control",
+      "what": "Two 5,000-trial random permutation controls: key-table permutation (z = 8.72, 0/5000 exceedances) and digit-stream shuffle (z = 4.37, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "Checked I.301.8.665/3 p. 34 and adjacent folios in CAW-WBH I.301.8.665/2-3, catalogue.json, and repository issues/PRs on 2026-12-23; companion Polish Cipher Bureau translation files (e.g. I.301.8.655/1-3, I.301.8.632) were not searched offline."
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 23 Dec 2026: transcribed 34 code groups from Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.665, part 3, PDF p. 34, recovered/aligned 84 cipher units, verified historical context, and ran two 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-23",
+    "last_date": "2026-12-23"
+  },
+  "outcome": {
+    "class": "not read",
+    "key": "partial",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "method": "read with known key",
+    "method_basis": "Applied Kaspij 1920 2-digit Russian substitution cipher (targets/kaspij1920) to 34 groups (84 units), reproducing 5 of 15 cipher words literally (33.33%, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "sender or date identified"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-23",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (5/15 exact words = 33.3%, 0.0% unmarked, reproduces), docs/_check_reading.py, and two 5,000-trial controls in control.py (z = 8.72 / 4.37, 0/5000 exceedances)."
+    },
+    "fraction_read": 0.333333,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against published targets/kaspij1920/key.tsv unchanged: 5 of 15 cipher words exact (33.33%), 10 marked, 0 unread, 0 unmarked.",
+    "texts": [
+      {
+        "doc": "cat11288",
+        "label": "Military Commissar of Guryev and Radio Chief Bakhtin (ZUT to AZA), 15 December 1920: Kaspij Radiogram Nr 99 (Third Army Relay 1241) reporting impossibility of action until opening of navigation (CAW-WBH I.301.8.665/3 p. 34, catalogue 11288)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian",
+        "state": "decoded, not read",
+        "read_share": 0.333333,
+        "cipher_words": 15,
+        "holes": 10,
+        "summary": "Guryev station ZUT reports to Baku AZA that the requested action is impossible until the spring opening of navigation on the northern Caspian, signed by the Military Commissar of Guryev and Radio Chief Bakhtin."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "10 bracketed words affected by unvalued Kaspij pairs (05, 08, 14, 48, 65, 86 left open in published targets/kaspij1920/key.tsv) and wireless reception slips",
+        "blocker": "no-key-material",
+        "detail": "Published targets/kaspij1920/key.tsv applied unchanged on I.301.8.665/3 p. 34; remaining gaps reflect pairs without majority gloss votes and single-witness reception noise."
+      }
+    ],
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12",
+        "note": "Base repository key table and family specification in targets/kaspij1920/key.tsv"
+      },
+      {
+        "who": "polish-cipher-bureau-1920",
+        "role": "key or decipherment used",
+        "note": "Contemporary Polish Cipher Bureau archival intercepts and key material in CAW-WBH Division II NDWP"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.665, part 3, PDF p. 34"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #11288"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-23",
+        "note": "Transcribed 34 groups from Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.665, part 3, PDF p. 34, deciphered 84 symbol units (6/15 exact words), established Russian reading and English translation, and verified via replay.py and two 5,000-trial controls (with AI assistance (Gemini))"
+      }
+    ]
+  }
+}

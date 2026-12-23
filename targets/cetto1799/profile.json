@@ -1,0 +1,409 @@
+{
+ "schema_version": 1,
+ "target": "cetto1799",
+ "title": "Munich to Cetto in Paris, 1799 (BayHStA Gesandtschaft Paris 1447): Bavarian code rebuilt; four pages without clear text, on Düsseldorf, read in part",
+ "documents": [
+  {
+   "id": "annex a, end",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Paris 1447, images 136-137",
+   "date": "sent 17 Jun 1799",
+   "year": 1799,
+   "country": "Bavaria",
+   "route": "Munich -> Cetto, Paris",
+   "places": {
+    "from": "Munich",
+    "to": "Paris"
+   },
+   "language": "French",
+   "pages": 4,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None on these pages; the pages before them and the other despatches have clear text between the lines.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 565,
+    "distinct": 277,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/annex_a_end.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images, 2351 pixels; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, the second blind to the first; 563 of 565 groups agree. Strokes under figures are not transcribed."
+   }
+  },
+  {
+   "id": "no 28",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Paris 255, images 90-91",
+   "date": "14 Apr 1797",
+   "year": 1797,
+   "country": "Palatine Zweibrücken",
+   "route": "Cetto, Paris -> duke Max Joseph of Zweibrücken",
+   "places": {
+    "from": "Paris",
+    "to": "Rohrbach"
+   },
+   "language": "French",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None for the figures; the rest of the letter is in clear. The other enciphered letters of the volume have clear text between the lines.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 52,
+    "distinct": 47,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/no28.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images, 4703 pixels, saved from a browser; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other and to the keys; all 52 groups agree."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "nomenclator"
+  ],
+  "summary": "Four-figure groups (1001-3399) in no alphabetical order for French words, syllables, endings and a few phrases; some groups stand for a stop or nothing.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "4",
+   "separation": "dots"
+  },
+  "distinct_symbols": 1617,
+  "diacritics": {
+   "used": true,
+   "note": "one or more strokes under single figures; meaning not established, not transcribed"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 1588,
+   "kinds": [
+    "syllables",
+    "word parts",
+    "common words",
+    "names",
+    "places",
+    "phrases"
+   ],
+   "unread_groups": 12
+  },
+  "nulls": {
+   "present": true,
+   "count": "unknown"
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "sibling_key": "The Bavarian code of 1804 (targets/gravenreuth1804) is of the same kind but different.",
+  "notes": "distinct_symbols counts all pages used, misreadings included. entries counts 940 grade A and 648 grade B values of key_2.tsv; the tested key.tsv has 763 and 607."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Clear text of the time between the lines of the despatches and of the first part of the memoir (images 133-135); none on images 136-137. No edition found; the biography of Cetto (Neri-Ultsch 1993) searched, none noticed; BayHStA MA 2079, cited there for 17 Jun 1799, and Weis's Montgelas not opened.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout chose the archive and set the rules. No person has checked the transcriptions or the reading against the images.",
+  "tools": [
+   "verification/outils/apprendre.py (iterated Viterbi alignment)",
+   "verification/outils/mesure.py",
+   "verification/outils/lecture.py",
+   "verification/suite/outils/apprendre2.py",
+   "verification/suite/outils/lecture2.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "literature search",
+   "what": "Repository, pull requests, issues, DECODE public search (Cetto: 0 records) and four web queries: no edition, key or decipherment of images 136-137 found.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Images 136-137 copied twice, the second time blind: 563 of 565 groups agree. 48 images with clear text between the lines copied once, about 12,180 groups.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "crib",
+   "technique": [
+    "EM alignment"
+   ],
+   "what": "First alignment started from line positions alone and settled on poor values (170 grade A groups).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "crib",
+   "technique": [
+    "EM alignment",
+    "plaintext matching"
+   ],
+   "what": "Same alignment started from the strings that recur near each group: 763 grade A groups, 607 grade B.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Frozen key on despatch no 15, kept out: 81 of 84 grade A values found in place (0.964), best of 200 permuted keys 0.179; bar 0.80.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Images 136-137 with the frozen key: 326 of 447 words sure, 100 probable, 10 restored, 11 open.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Images 33-39 and 53-71 of the same volume, with clear text between the lines, copied once by four agents who saw neither the first key nor images 136-137: about 8,270 groups.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "crib",
+   "technique": [
+    "EM alignment",
+    "plaintext matching"
+   ],
+   "what": "Second key, made after the test: same program on 74 images, 940 grade A groups, 648 grade B. Not tested itself.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Images 136-137 again with the second key: 337 of 447 words sure (326 before), 97 probable, 7 restored, 6 open.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Two enciphered sheets with clear text of the time in BayHStA, NL Montgelas 74 (images 4 and 5), copied twice without the key: the figures agree on all 194 groups.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "key_2.tsv unchanged on sheet B: 63 of 80 grade A values found in place (0.787), best of 200 permuted keys 0.163; bar 0.80 set beforehand, missed. Sheet A: 2 of 24, not this key. Four values proposed, not merged.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Clear text of the two Montgelas sheets copied a second time by another agent; a third reader checked the disputed words on the image. 'leste' or 'liste' (sheet B, line 2) stays open; the declared result (0.787) is unchanged.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Gesandtschaft Paris 255 (1796-1797), three images copied by two blind readers at 900 pixels: 13 of 155, 71 of 236 and 81 of 309 groups agree. Not usable; no value taken.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Gesandtschaft Paris 255, 22 images at full size copied by two blind readers: 6,624 of 6,642 groups agree.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "key_2.tsv unchanged on six images of Paris 255 kept out: 0.786 of 1,720 grade A values found in place, best of 200 permuted keys 0.141; bar 0.80 set beforehand, missed.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "crib",
+   "technique": [
+    "EM alignment",
+    "plaintext matching"
+   ],
+   "what": "Key of 1797 learned from 14 other images of Paris 255: 991 groups, 397 grade A.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Frozen key of 1797 on the same six images: 0.884 and 0.885 of about 1,254 grade A values found in place (two readers), best of 200 permuted keys 0.143; bar 0.80.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Cetto's no 28 of 14 Apr 1797, 52 groups without clear text: 26 of 48 words sure with the tested key, 17 probable, 1 restored, 4 open. A second blind reader reached the same sentence.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Clear text of the 20 images of Paris 255 copied again by another agent, as clear text only: 31 places differ from reader A in about 5,870 words. A third reader checked the ones that could matter; two stay open. Declared scores unchanged.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Exploratory, after the fact: best overall match in order instead of first match, same six images: key_1797.tsv 0.940, key_2.tsv 0.927, best of 200 permuted keys 0.155. The declared results stand (0.884 passed, 0.786 failed).",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key learned from the clear text written between the lines of the other pages of the volume, tested on a despatch kept out, then applied to the four pages without clear text.",
+  "first_break": "unknown",
+  "key_evidence": "First key (key.tsv): held-out despatch no 15, 0.964 of 84 grade A values found in place, best of 200 permuted keys 0.179. Freeze local only. The second key (key_2.tsv), used for the reading, was made afterwards and has no test of its own. For the letters of 1797: key_1797.tsv, six images kept out, 0.884 and 0.885, best of 200 permuted keys 0.143.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.754,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "337 of 447 words with grade A values only in key_2.tsv (verification/suite/lecture-2.tsv); probable, restored and open words are not counted. With the tested key.tsv: 326 (0.729). No 28 of 1797 is counted apart: 26 of 48 words (0.542).",
+  "codes_open": {
+   "open": 12,
+   "total": 277,
+   "tokens_open": 12
+  },
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher with solution",
+    "date": "2026-12-23",
+    "note": "volume found and brought in; key, test and partial reading by Claude agents run by Brice Dudout"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1799",
+    "note": "clear text between the lines of the other pages; the key was learned from it"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "12 groups without a value and the grade B values",
+    "blocker": "workable",
+    "detail": "other images of the volume, and other volumes of the legation, were not searched for more pages in this code"
+   },
+   {
+    "item": "meaning of the strokes under figures",
+    "blocker": "not-attempted",
+    "detail": "not transcribed"
+   },
+   {
+    "item": "a clear copy of the memoir",
+    "blocker": "not-attempted",
+    "detail": "may survive in the papers of the duchy of Berg"
+   },
+   {
+    "item": "no 28 of 1797: groups 2128 (twice), 1668 and 1105, among them the name of the government",
+    "blocker": "workable",
+    "detail": "134 more images of Paris 255 have clear text between the lines and were not copied"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "annex a, end",
+    "label": "Annex a to no 13, sent 17 Jun 1799: end of the memoir on Düsseldorf",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3281 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Word count rerun: 337 sure, 97 probable, 7 restored, 6 open of 447. The four pages build connected French administrative prose with the holes marked; about a quarter of the words rest on B values or context. Figures not checked on the images."
+    },
+    "transcription": "transcription/annex_a_end.txt",
+    "decryption": "decryption/annex_a_end.txt",
+    "language": "fr",
+    "reading": "reading/annex_a_end.md",
+    "translation": "reading/annex_a_end_en.md",
+    "state": "read in part",
+    "read_share": 0.754,
+    "summary": "The people of Berg bear the war patiently, but the rebuilding of Düsseldorf's fortifications caused such discontent that the French general turned cannon on the town; the writer asks for Berg to be put inside the line of demarcation, or for the works to be demolished."
+   },
+   {
+    "doc": "no 28",
+    "label": "Cetto to the duke of Zweibrücken, no 28, Paris, 14 Apr 1797",
+    "transcription": "transcription/no28.txt",
+    "decryption": "decryption/no28.txt",
+    "language": "fr",
+    "reading": "reading/no28.md",
+    "translation": "reading/no28_en.md",
+    "state": "decoded, not read",
+    "read_share": 0.542,
+    "summary": "Cetto has just learned that the treaty was signed three days ago; it leaves the Directory still less able to grant advantages to Austria in Italy. Someone, probably General Moreau, seems to have complained of the treachery of a government whose name is not read."
+   }
+  ],
+  "key_file": "key_2.tsv"
+ }
+}

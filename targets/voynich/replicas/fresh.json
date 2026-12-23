@@ -1,0 +1,110 @@
+[
+ {
+  "check": "Words two apart nearly alike, above chance",
+  "low": 0.01,
+  "mean": 0.0164,
+  "high": 0.0244,
+  "replica": 0.0069,
+  "inside": false,
+  "already_fitted": false
+ },
+ {
+  "check": "Words two apart, similar length (correlation)",
+  "low": 0.0192,
+  "mean": 0.0538,
+  "high": 0.0824,
+  "replica": 0.0081,
+  "inside": false,
+  "already_fitted": false
+ },
+ {
+  "check": "Same word again within 20 words",
+  "low": 0.0798,
+  "mean": 0.1029,
+  "high": 0.1229,
+  "replica": 0.0897,
+  "inside": true,
+  "already_fitted": false
+ },
+ {
+  "check": "Word shared with the line above",
+  "low": 0.2933,
+  "mean": 0.3827,
+  "high": 0.4761,
+  "replica": 0.3985,
+  "inside": true,
+  "already_fitted": false
+ },
+ {
+  "check": "Vocabulary two pages share",
+  "low": 0.2507,
+  "mean": 0.2769,
+  "high": 0.3026,
+  "replica": 0.2735,
+  "inside": true,
+  "already_fitted": false
+ },
+ {
+  "check": "Words found on one page only",
+  "low": 0.7295,
+  "mean": 0.7507,
+  "high": 0.7699,
+  "replica": 0.7586,
+  "inside": true,
+  "already_fitted": false
+ },
+ {
+  "check": "Word pairs also found reversed",
+  "low": 0.0316,
+  "mean": 0.0476,
+  "high": 0.0648,
+  "replica": 0.0369,
+  "inside": true,
+  "already_fitted": false
+ },
+ {
+  "check": "First half and second half of a page: shared words",
+  "low": 0.1262,
+  "mean": 0.1468,
+  "high": 0.1667,
+  "replica": 0.1624,
+  "inside": true,
+  "already_fitted": false
+ },
+ {
+  "check": "Link between word endings and next beginnings, two letters (bits)",
+  "low": 0.6912,
+  "mean": 0.7532,
+  "high": 0.8252,
+  "replica": 0.739,
+  "inside": true,
+  "already_fitted": true
+ },
+ {
+  "check": "Length of the first word of a paragraph",
+  "low": 6.0918,
+  "mean": 6.5805,
+  "high": 7.1325,
+  "replica": 6.4,
+  "inside": true,
+  "already_fitted": false
+ },
+ {
+  "check": "Last lines of paragraphs: words ending in y",
+  "low": 0.3234,
+  "mean": 0.396,
+  "high": 0.4944,
+  "replica": 0.4314,
+  "inside": true,
+  "already_fitted": false
+ },
+ {
+  "check": "Page to page change in mean word length",
+  "low": 0.0948,
+  "mean": 0.1898,
+  "high": 0.3208,
+  "replica": 0.1751,
+  "inside": true,
+  "already_fitted": true
+ }
+]

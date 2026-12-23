@@ -1,0 +1,233 @@
+{
+ "schema_version": 1,
+ "target": "mullinahone1921",
+ "title": "A British Army Playfair telegram, Troops, Mullinahone (Co. Tipperary), 5 Feb 1921, keyword YAPOCK: read in part",
+ "documents": [
+  {
+   "id": "ie-ma-cp-05-02-12-p4-w2",
+   "read": "read in part",
+   "shelfmark": "Military Archives (Dublin), Collins Papers, IE-MA-CP-05-02-12, PDF p. 4 (archive no. IV), second message",
+   "date": "5 Feb 1921",
+   "year": 1921,
+   "country": "Ireland",
+   "route": "Mullinahone -> unknown",
+   "places": {
+    "from": "Mullinahone",
+    "to": "unknown"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Typed copy in the O/C East Waterford Brigade's letter to D/I Dublin of 7 Feb 1921; G.H.Q.'s note: \"Neither of above will work.\""
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.militaryarchives.ie/uploads/MAC-002/IE_MA_CP_05_02_12.pdf#page=4",
+    "image_quality": "good"
+   },
+   "length": {
+    "tokens": 82,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polygraphic"
+  ],
+  "summary": "Playfair, 5x5 square of the keyword YAPOCK (YAPOC KBDEF GHILM NQRST UVWXZ), I=J.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 25,
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "diacritics": {
+   "used": false
+  },
+  "key_order": "keyword-derived",
+  "word_division": "none",
+  "sibling_key": "None. oxfords1921 (HALCYON) and cahir1921 (PAKSTER) are Army Playfair messages in other squares."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No reading in IE-MA-CP-05-02-12 or elsewhere known (G.H.Q.'s note: \"Neither of above will work.\"); Mulcahy (BMH WS 1468 p. 8) calls military Playfair almost impossible without the key. Not part of Brice Dudout's waterford1921 (PR #3131), which treats the police message on the same sheet (22 Dec 2026).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "first_date": "2026-12-14",
+  "last_date": "2026-12-22",
+  "human_role": "Andrew Beling chose the lane (Irish Military Archives) and set the rules (frozen plan, controls, a blind reading check, a second look at tests filed as misses); AI agents searched, transcribed, solved, checked and wrote up. No person has checked the reading.",
+  "models": [
+   "Claude Opus 5.5 (Anthropic), agents run by Andrew Beling"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-14",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "Transcribed from 4x crops of PDF p. 4 by an AI agent: 82 letters and 'aaa' in lower case, with three short groups; machine reading agrees on the letters.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search"
+   ],
+   "what": "In the frozen plan of oxfords1921 (W2b: 'aaa' as three unknown letters, each typed gap one lost letter); the run stopped on a bug before it reached this message, so it was never run that day.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ],
+   "what": "Every keyword square of a 261,640-word list on the second part (YAPOK first but under 3 of 200 controls), then a two-stage search (the best four words and every string within two edits, 16 placements of the lost letters), designed after its decode was seen: YAPOCK -5.203; 400 shuffles through the same two stages, best -6.139, none at or above (work/).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "hypothesis",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The keyword checked: every word of the list and every ordered pair of 258 vocabulary words: none gives a better square; no single exchange of two cells improves it. Yapock is an English word.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Blind reading check: one fresh AI reader, told only that the 30 strings were decipherment outputs of early twentieth-century English telegrams, most of them on scrambled input, was given this decode, three other candidates (cahir1921, elphin1921, a Mitchelstown police message), two known-right decodes and 24 shuffled-search controls: it called this decode genuine (92), found both known decodes, called no control genuine and rejected Mitchelstown (work/blind_reader.md).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Checked again on the page image: all letters as transcribed; the first letter is a Y (the mark inside it is the opening quotation mark retyped); 'aaa' in lower case; the gaps in 'L LBH' and 'CQL T' as typed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "exhaustive search",
+    "statistical test"
+   ],
+   "what": "Held-out part (suggested by the cold check, rerun with our own code): on the last 30 letters alone YAPOCK scores -4.900, above all 229,520 word squares (best -5.515) and 200,000 random squares, and the unused first 58 letters read 'cave search ... watch private smith ... one coy' (work/run_halves.txt). The square was found on the whole text.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Independent cold check by an AI agent of ours that did not build the package: own transcription from the archive PDF (82 letters agree), own decoder and 4-gram table, 3,000 shuffles each of letters and of pairs (best -5.823 and -5.782 against -4.982); count confirmed.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-22",
+   "verdict": "not applicable",
+   "notes": "Playfair digraph cipher: the key is a 5x5 square, not a value per sign, so the per-sign statistical test does not apply; the two-stage search beat 400 shuffled controls by 0.94 per quadgram (work/run_w2_nulls_seeds*.txt)."
+  },
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "A two-stage search of keyword and near-keyword Playfair squares, beating 400 shuffles run through the same search.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.556,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "10/18 words come out of key.txt unchanged; docs/_replay.py: 29 of 44 digraphs exact, 1 marked, 9 unread, 5 without a value (a lost or unread letter in the pair).",
+  "first_break": true,
+  "verification": [
+   "matched control",
+   "key confirms"
+  ],
+  "gaps": [
+   {
+    "item": "first part after 'cave search'",
+    "blocker": "needs-physical-access",
+    "detail": "a letter lost in KUES at an unsettled place and three letters the typist could not read ('aaa')"
+   },
+   {
+    "item": "f after Smith, nu[mb]er, the pair after Coy, informat[io]n, closing letters",
+    "blocker": "needs-physical-access",
+    "detail": "lost or slipped letters in the copy (FF, the typed gaps); only the I.R.A. typed copy survives"
+   },
+   {
+    "item": "the keyword",
+    "blocker": "no-key-material",
+    "detail": "YAPOCK gives the square; no list of British Army keywords for February 1921 is known"
+   }
+  ],
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "note": "with AI agents: found in the Collins Papers, transcribed; planned but never run on 14 Dec 2026, keyword YAPOCK found 22 Dec 2026, read in part",
+    "date": "2026-12-22",
+    "source": "pull request (this folder)"
+   },
+   {
+    "who": "contemporary",
+    "role": "pointer",
+    "note": "the O/C East Waterford Brigade's typed copy of the intercepted message (7 Feb 1921, Collins Papers IE-MA-CP-05-02-12 p. 4)",
+    "date": "1921",
+    "source": "https://www.militaryarchives.ie/uploads/MAC-002/IE_MA_CP_05_02_12.pdf#page=4"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "ie-ma-cp-05-02-12-p4-w2",
+    "label": "W2, Troops, Mullinahone, 5 Feb 1921",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "language": "en",
+    "state": "read in part",
+    "read_share": 0.556,
+    "floor_used": false,
+    "cipher_words": 18,
+    "holes": 8,
+    "reading_review": {"grade": "B", "by": "PR review of #3223 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Low edge: a hole in each sentence, 10 of 18 words. The second part still reads as an order and a question (watch Private Smith; is he giving away information)."},
+    "summary": "Cave search [... 3]. Watch Private Smith [..], nu[mb]er one Company. [Is] he giving away informat[io]n? (Brackets: unread words, and letters from pairs that hold a lost or slipped letter; [Is] is a suggestion for an unread pair. 10 of 18 words, a hole in every sentence.)"
+   }
+  ],
+  "key_file": "key.txt",
+  "provenance": "project"
+ }
+}

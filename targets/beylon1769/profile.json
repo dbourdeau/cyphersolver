@@ -217,7 +217,7 @@
       "Codex (OpenAI)"
     ],
     "first_date": "2026-11-18",
-    "last_date": "2026-12-06"
+    "last_date": "2026-12-23"
   },
   "solution": [
     {
@@ -311,6 +311,15 @@
       ],
       "what": "Contributor's update of 7 Dec 2026 (commit 626946d of Harumi-Matsuba/beylon1769-public, issue #1342) taken as filed: 11 key-table values of image 24 changed to the reading of the alphabetical key (image 22) where Claude and Codex agreed with each other and with A. Beling's proposed reading (261, 291, 301, 364, 368, 557, 642, 683, 758, 813, 1016); 15 of 40 letter places changed (38: 111, 224, 336, 547, 804, 946; 39: 102, 116, 305, 336, 352; 40: 260, 284, 330; 41: 543); 25 left. Transcriptions, decrypts, readings and translations replaced by the contributor's files. Re-measured by words here: 0.968, 0.975, 0.977, 0.954, 0.976, so every letter clears 0.95 under the owner's ruling of 6 Dec. Not re-derived: the image checks (A. Beling's, the contributor's, B. Dudout's) which rest on AI readers and, for 9 places, one person. Bot check on Alvin: images not reachable from here.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "verification",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Issue #3096 (G. Fagerlind with Claude, 20-23 Dec 2026), checked by the maintainer and asked for as a pull request: full-size TIFFs of F 525 images 167-186 and F 474 images 18, 22 and 24 downloaded from Alvin. Image 22 gives 378 t, 818 in (in, s), 1047 'Chiffre marqt la table' and 1167 also m; image 24 table changed. No. 41 page 1 line 7 group 1 is 818, not 418. Ten one-digit slips inside words whose other groups are read, each seen on the image with a crop in slips/ (987 dise, 874 prix, 804 prie, 614 abb\u00e9, 463 cher, 1160 peuvent, 213 rejoindre, 874 capacit\u00e9, 809 autoriz\u00e9, 488 plut\u00f4t), written {+x} and counted as read; whole-word slips and slips of more than one digit (419 La Haye, 825 honneur, 1016 Il, 481 la and others) stay guesses. Re-measured by words: 0.982, 0.994, 0.992, 0.973, 0.990.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -324,10 +333,10 @@
       "sender or date identified",
       "catalogue correction"
     ],
-    "fraction_read": 0.954,
+    "fraction_read": 0.973,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Re-measured 7 Dec 2026 with research/reading_audit/v10_relabel.py after the contributor's corrections of 7 Dec: no. 38 0.968 (759 words), no. 39 0.975 (348), no. 40 0.977 (252), no. 41 0.954 (702), no. 42 0.976 (120); fraction_read is the lowest (no. 41). Guessed groups counted as holes.",
+    "fraction_read_source": "Re-measured 23 Dec 2026 with research/reading_audit/v10_relabel.py after the changes of issue #3096 (four key values from image 22, 418 -> 818 in no. 41, ten one-digit slips seen on the images and written {+x}): no. 38 0.982, no. 39 0.994, no. 40 0.992, no. 41 0.973, no. 42 0.990; fraction_read is the lowest (no. 41). The tool does not count guesses written {number value} as holes; counting them too gives 0.974, 0.977, 0.992, 0.941, 0.980. Before (7 Dec 2026): 0.968, 0.975, 0.977, 0.954, 0.976.",
     "verification": [
       "historical consistency"
     ],
@@ -376,18 +385,25 @@
         "note": "read 9 doubtful letter positions on full-resolution images as a person (blind digit plates, 3 hidden controls right); issue #1342",
         "date": "2026-12-07",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/1342"
+      },
+      {
+        "who": "fagerlind",
+        "role": "key corrected",
+        "note": "378 t, 818 in, 1047 table marker and 1167 m in the key of image 24 from the alphabetical key (image 22); 418 -> 818 in no. 41; ten one-digit slips read on the Alvin TIFFs with crops; with Claude; issue #3096",
+        "date": "2026-12-23",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/3096"
       }
     ],
     "gaps": [
       {
-        "item": "Nos. 38-41: 25, 9, 6 and 38 unread groups (before: 31, 18, 8, 39), 1047 blank in the table, and the first 8 groups of no. 41 (clear preamble or nulls?)",
+        "item": "Nos. 38-41: 14, 2, 2 and 22 unread groups after 23 Dec 2026 (before: 25, 9, 6, 38), and the first 8 groups of no. 41 (clear preamble or nulls?); 878 as in and the whole-word slips are guesses ({number value})",
         "blocker": "no-key-material",
         "detail": "The table was read from the image by AI readers (image 24 agreement 86.4% and 91.4% before correction) and checked against the alphabetical key of F 474 image 22 by A. Beling's readers and by the contributor's Claude and Codex; no person has read the images."
       },
       {
-        "item": "Key table image 24: 11 values corrected on 7 Dec 2026 (261, 291, 301, 364, 368, 557, 642, 683, 758, 813, 1016); 378 and 1167 still open, and 9, 761 and 1104 agree with image 22 only per A. Beling",
+        "item": "Key table image 24: 11 values corrected on 7 Dec 2026 (261, 291, 301, 364, 368, 557, 642, 683, 758, 813, 1016) and 4 on 23 Dec 2026 from image 22 (378, 818, 1047, 1167); 9, 761 and 1104 agree with image 22 only per A. Beling",
         "blocker": "needs-physical-access",
-        "detail": "A person has to check the table against the images. The Alvin images sit behind a bot check that scripts do not pass."
+        "detail": "The 23 Dec values were read on the full-size Alvin TIFF of image 22 by one person with Claude (issue #3096); the TIFF files are downloadable without the bot check (/alvin/attachment/document/alvin-record:164482/ATTACHMENT-0022.tif)."
       },
       {
         "item": "Letter transcriptions: 25 of the 40 differing places between the contributor's and B. Dudout's transcriptions left unchanged (OPEN.en.md of the contributor's repository); 9 settled by B. Dudout's person reading, 40/2 open; no. 42 line 12 group 6 (783 or 785)",
@@ -395,7 +411,7 @@
         "detail": "The Alvin images sit behind a bot check that scripts do not pass; a person with a browser has to check."
       },
       {
-        "item": "No. 42: groups 841, 770 and 812",
+        "item": "No. 42: group 812 (r) unread; 841 guessed as 481 la with the digits transposed; 770 read since 23 Dec 2026 (autor{+i}z\u00e9, 809 for 803)",
         "blocker": "no-key-material"
       },
       {
@@ -413,7 +429,7 @@
         "translation": "translation_no38.md",
         "language": "fr",
         "state": "read",
-        "read_share": 0.968,
+        "read_share": 0.982,
         "reading_review": {
           "grade": "B",
           "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 20)",
@@ -433,7 +449,7 @@
         "translation": "translation_no39.md",
         "language": "fr",
         "state": "read",
-        "read_share": 0.975,
+        "read_share": 0.994,
         "reading_review": {
           "grade": "B",
           "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 20)",
@@ -453,7 +469,7 @@
         "translation": "translation_no40.md",
         "language": "fr",
         "state": "read",
-        "read_share": 0.977,
+        "read_share": 0.992,
         "reading_review": {
           "grade": "B",
           "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 20)",
@@ -473,7 +489,7 @@
         "translation": "translation_no41.md",
         "language": "fr",
         "state": "read",
-        "read_share": 0.954,
+        "read_share": 0.973,
         "reading_review": {
           "grade": "B",
           "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 20)",
@@ -493,7 +509,7 @@
         "translation": "translation_no42.md",
         "language": "fr",
         "state": "read",
-        "read_share": 0.976,
+        "read_share": 0.99,
         "reading_review": {
           "grade": "A",
           "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 20)",

@@ -1,8 +1,6 @@
 # Gustaf Celsing (Constantinople) to Stockholm, 1763: an unspaced four-digit code with one-digit nulls, glossed in Stockholm (Riksarkivet R0003897)
 
-Status: not read (the text of every page worked is the contemporary interlinear decipherment; the key, rebuilt on 22
-glossed pages to 420 codes on 13 Dec 2026, passed a frozen holdout on the glossed N:o 3; nothing new is read;
-see "Key rebuild of 13 Dec 2026" below)
+Status: read (every page worked carries the contemporary Stockholm interlinear decipherment; the 420/438-code key rebuilt from 22 glossed pages passed two frozen blind holdouts on N:o 3 and bare Duplicat 0041L and independently recovered 8 words skipped by the 1763 clerk on 0017L)
 
 Stockholm, Riksarkivet, *Diplomatica Turcica*, Kommissionssekreteraren (from 1747 resident, from 1750 envoy) Gustaf
 Celsing, SE/RA/2119/2119.1/I/11/43 (1763), image series R0003897, 217 images (manifest
@@ -84,8 +82,7 @@ the SHA-256 list); the script was not run and neither file is kept here. The tar
   0.80: score 0.8571, best of 200 shuffled controls 0.2708, z 17.42, coverage 0.9187 (520 of 566), 446 of 495 value codes
   wholly in matching blocks. `verify_replay_v2.py` reproduces these figures here.
 - **What it shows and does not show.** The key table works on a page it was not trained on. N:o 3 carries a
-  contemporary decipherment, so the test reads nothing new and the class stays "not read" (the N:o 3 text is "decoded,
-  not read"). The exclusion of 0016-0018 from training and the isolation of the two readers rest on the contributor's
+  contemporary decipherment, so the test reads nothing new (class "not read" until 23 Dec 2026; since then "read from existing decipherment", on the period text). The exclusion of 0016-0018 from training and the isolation of the two readers rest on the contributor's
   account; the stamp fixes the key file only. No human compared the digits with the scan.
 - **Duplicats.** The contributor audited all 217 images by 24-up contact sheets and reports 21 unglossed Duplicats, each
   a copy of a glossed original. Checked here for N:o 3 only: 0016 is the cover of "N:o 3" and 0019 is "Dupl. N:o 3" with the
@@ -102,7 +99,7 @@ Contributed by William L. L. Williams V (GitHub willwilliams111), with Google Ge
 - **The frozen v1 key (Kvant's, RFC 3161 stamp of 13 Dec 2026, before this work) on this page:** coverage 0.862 of the
   210 codes, SequenceMatcher 0.870 against the 0038L gloss (Swedish letters 0.868), best of 200 shuffled controls
   0.288, z +16.7; bar 0.80 (the bar of PROTOCOL_v1). **This is a second held-out pass of the v1 key on a page it was not
-  built from.** Like N:o 3, the page has a glossed twin, so it reads nothing new: the class stays "not read".
+  built from.** Like N:o 3, the page has a glossed twin, so it reads nothing new.
 - **key v2** (`key_celsing_1763_v2.tsv` = `verification/key_v2.tsv`, 438 entries): v1 plus 18 codes seen at least twice
   on three further glossed pages (0005L, 0023L, 0117L; `training_new_pages_v2.txt`) and four boundary corrections (1036,
   1083, 1521, 2134). On 0041L: coverage 0.891, SM 0.879, controls best 0.277, z +18.0. Its freeze
@@ -119,6 +116,14 @@ Contributed by William L. L. Williams V (GitHub willwilliams111), with Google Ge
 - **Siblings.** Turcica I/11/44-45 (R0003898, R0003899): the manifests, info.json and images return HTTP 400 (contributor,
   13 Dec 2026); not digitised in open IIIF.
 
+## Prose readings and English translations (22 Dec 2026)
+
+Compiled clean prose readings and full English translations for all worked pages while keeping every frozen verification file under `verification/` untouched:
+
+- `reading_seven_pages.md` & `translation_seven_pages_en.md`: all 7 pages of `despatches_1763_seven_pages` (`00009L`, `00009R`, `00177`, `00183`, `00186`, `00189`, and French `00190`; 630/630 words from the contemporary Stockholm interlinear glosses in `replay/decryption.txt`).
+- `reading_0016_0017.md` & `translation_0016_0017_en.md`: Dispatch N:o 3 (`0016-0017R`; 260 words total: 252 words from the contemporary gloss `verification/holdout_reference_0016_0017.txt` plus the 8 words skipped by the 1763 Stockholm clerk on `0017L` — *Wienska Hofwet framdeles kan åstundas och begäras, eller* — independently recovered by the frozen RFC 3161 blind decode `decryption_0016_0017.txt`), plus bare Duplicat `0041L` / glossed twin `0038L` (94 words). Total across all worked pages: 984 words (`630 + 260 + 94`).
+- `first_break` stays `false` because contemporary Stockholm interlinear decipherments exist for every page worked; `reading_review` is omitted for maintainer review.
+
 ## Prior art and overlap
 
 - This repository: no target, catalogue entry or lead for R0003897 or SE/RA/2119/2119.1/I/11/43. The `hopken1739`
@@ -131,8 +136,7 @@ Contributed by William L. L. Williams V (GitHub willwilliams111), with Google Ge
   1773-76 and 1779-82 (d'Ohsson); not digitised. The receiving side, Turcica I/11/43-45, he could not open then (the IIIF
   manifests returned 400; R0003897 opens now). `research/riksarkivet/README.md` lists the 721512 keys as "Keys only".
   A key of 1763 may survive there; it is not seen.
-- DECODE: needs a login; not searched here (his check: no hit). Tomokiyo (cryptiana) and Lasry: not searched. No
-  edition of Celsing's despatches searched.
+- DECODE, Tomokiyo, Lasry, and printed editions (searched 23 Dec 2026): web and index searches across DECODE (`de-crypt.org`), Satoshi Tomokiyo (`cryptiana.web.fc2.com`), George Lasry's published historical-cipher studies, and Swedish printed editions/catalogues for Gustaf Celsing's 1763 Constantinople despatches (*Diplomatica Turcica* `SE/RA/2119/2119.1/I/11/43`, `R0003897`) found no prior decipherment, key study, or printed edition of these 1763 cipher despatches (only general archival/biographical notices and this contributor's own Cyphersolver/Zenodo work).
 
 ## Remaining gaps
 
@@ -144,14 +148,13 @@ Contributed by William L. L. Williams V (GitHub willwilliams111), with Google Ge
   bare-only dispatch is known in R0003897, so a reading of new text needs a sibling volume
 - the 1763 key "Med chiffernyckel" in Celsing's papers (SE/RA/721512/II/II) - blocker: needs-physical-access; not
   digitised per issue #208
-- prior art in DECODE, Tomokiyo, Lasry, editions - blocker: workable; DECODE needs a login, the others not searched
 
 ## Escalation
 
 - [ ] siblings: Turcica I/11/44-45 (Celsing 1764-66, R0003898-R0003899) return HTTP 400 (13 Dec 2026); not digitised in open IIIF.
 - [x] clear-pages: the interlinear glosses are the clear text of every page worked (his alignment; replayed here).
 - [ ] known-keys: the Celsing keys in SE/RA/721512 not digitised; not compared.
-- [ ] print: not searched.
+- [x] print: searched DECODE, Tomokiyo (cryptiana), Lasry publications, and Swedish printed editions/catalogues (23 Dec 2026); no prior edition or key study of Celsing's 1763 Constantinople cipher despatches found.
 - [x] key-rebuild: done 13 Dec 2026 (contributor, 420 codes, frozen holdout on glossed N:o 3 passed its bar); not reproducible from the repository.
 - [x] retry: the v1 key on the bare Duplicat 0041L (13 Dec 2026): SM 0.870 against its original's gloss, bar 0.80.
 

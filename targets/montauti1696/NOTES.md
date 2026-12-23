@@ -182,11 +182,11 @@ the figures that spell Gio. Gastone.
    - Where an adjudicator chose one copy, that copy's figures are used, and the adjudicator's own digits only where they add a
      dot seen on the image. A first application took the adjudicator's digits always; they sometimes repeat a neighbouring
      figure or leave one out, which doubled figures in letters 16, 17, 19 and 21. This was corrected on 22 Dec 2026
-     (`scripts/apply_rule2.py` in the working package); 10 more words of letter 16 are read as a result.
+     (by a script that is not here); 10 more words of letter 16 are read as a result.
    - After an independent check (22 Dec 2026), every dot and every doubtful single figure of letters 17-28 was looked at again
      on the images by readers who did not have the key, before any decoding. A change was made only where the reader called the
-     ink clear (40 changes, mostly groups left open that are plain figures); 117 doubtful or two-way cases were left as they were and are
-     listed in the working package (`recon_dots/`). No figure was changed toward the sense.
+     ink clear (40 changes, mostly groups left open that are plain figures); 117 doubtful or two-way cases were left as they
+     were; the list is not here. No figure was changed toward the sense.
    - Ten places where the independent checker and our readers disagreed were then read by a third reader who knew neither view
      nor the key, from enlarged crops; its answer decides, and where it could not say, the place is a hole. With it: 374r:20 and
      22 2 1^ 7 (spedir); 390v:3 36 (dove); 538v:10 75 (Corte); 443r:10 13, not 17 (so "implicito" rests on a supplied p).
@@ -211,7 +211,10 @@ the figures that spell Gio. Gastone.
      the image were its own misreads.
 2. **Division.** The figures run on. `scripts/divide.py` aligns the reading with the figures by dynamic programming over the
    numbers of the system only: the key's numbers, the ten open codes, and the nulls 500 and 600. A dotted figure may count
-   twice. It writes the one division used. A word is read when all its letters come from that division.
+   twice. It writes the one division used. `python3 scripts/divide.py --check` (about two minutes; Python alone, no other files)
+   makes the division again and compares it with `decryption/letter_NN_numbers.tsv`, the cipher passages of `reading/` and
+   `COUNTS.json`. It reads `transcriptions/`, `key/key_v5.json` and `scripts/input/reader_words.md`: the reader's words of the
+   cipher passages in ordinary spelling, 28 letters, without the clear text and the English. A word is read when all its letters come from that division.
    - A doubled letter at a word join is written once by the clerk ("diligenze e" is 30 13 20 10 12 15 23 12). The reading
      prints it once, as an elision (diligenz'e), and the elided pair is counted as one word.
    - Figures that the reading does not use are shown as `[..]` and are holes.
@@ -226,13 +229,14 @@ the figures that spell Gio. Gastone.
 The figures run on, so the division is the reader's, under fixed rules: every number must be a number of the system, and a dot
 may be read only in the ways the rules give. For letters 1-11:
 - 42 read words cross a space in the blind transcriptions. On the page this is often a single run of figures: of 11 checked on
-  the image by the independent check, 5 have no gap on the page. They are listed in `verification/sense_words_1_11.tsv`.
+  the image by the independent check, 5 have no gap on the page. They are listed in `verification/sense_words_1_11.tsv`
+  (made by `python3 scripts/sense_share.py 1 2 3 4 5 6 7 8 9 10 11`; the script gives the words, not the list of 14 dots at the end).
 - 14 dots have two readings. The independent check looked at all 14 on the image: the figures are as transcribed, and in each
   the reading is one the rules allow. Only 4 are real choices made for the sense (e at 361r:5, o at 434r:10 and 434r:11, e at
   434v:23), and each adds a one-letter word, so none can move the share across the bar.
 
-For letters 12-28 the transcriptions do not record the clerk's spaces, so this measure cannot be made. Every change from the first
-reading is logged with its figures (`letters_new/NN_changes.tsv` in the working package).
+For letters 12-28 the transcriptions do not record the clerk's spaces, so this measure cannot be made. The log of
+changes from the first reading is not here.
 
 ## Transcription doubts
 
@@ -247,12 +251,14 @@ reading is logged with its figures (`letters_new/NN_changes.tsv` in the working 
 - Ten code numbers, 63 holes - blocker: open-codes; no gloss for them in Codex 534. In Codex 531 (the same cipher, interlined) nine do not occur;
   158 has two glosses (ff. 20r and 24v), q.do or q.to, quando or quanto, so its value is still open. Stanford M0320 box 1
   folder 1 ("Ciphers", Montauti papers) and the cipher keys of 1689 and 1694 (Penn Ms. Coll. 180, folder 114) are not online.
+  A lead from the maintainer, not yet checked: a library description (SNAC resource 6901190) says that a copy of a key of the
+  time is kept with Codex 531.
 - 26 Dec 1696 (letter 10), 16 open groups and 50 holes beyond the codes - blocker: illegible; the image does not decide. A minute or
   register copy in Florence (Archivio di Stato, Mediceo del Principato) would settle them.
 - Letters 12-24 (Cosimo's letters of May 1696 - January 1699), 332 holes beyond the codes - blocker: illegible; they are 111 doubtful stretches
   whose letters make no sure word, 214 words resting on a supplied letter, and 7 words the figures give in another form: a slip
-  of the clerk or a figure every reader misread, often a 3 for a 7 or a 17 for a 13. The figures the readers suspect are listed
-  in the working package, not used. The figures are settled on the best images there are. A minute or register copy in
+  of the clerk or a figure every reader misread, often a 3 for a 7 or a 17 for a 13. The figures the readers
+  suspect were not used. The figures are settled on the best images there are. A minute or register copy in
   Florence (Archivio di Stato, Mediceo del Principato, correspondence with Vienna) would settle them; a duplicate may be among
   the Montauti papers at Stanford (M0320 box 1 folder 4).
 - Letters 25-28 (the Palatine copies), 89 holes beyond the codes - blocker: illegible; 31 doubtful stretches, 57 words resting on a supplied
@@ -280,7 +286,7 @@ reading is logged with its figures (`letters_new/NN_changes.tsv` in the working 
   45 Sua Eccellenza, 48 Ambasciatore, 64 Cardinale, 67 Cesareo, 120 Papa, 138 Roma. They carry 57 counted words (31 in letter 8, 26 in
   letters 9, 11, 12, 20, 24 and 26); without them the count would be 6,173 of 6,797 (90.8%). 159 and 160 also rest partly on glosses (159 on 284r, 287r and 325r; 160 on 334r and
   364r). No other gloss was used: the glosses of letters 16-28 were listed from the images after the readings were made, gloss
-  by gloss against the reading (`helper/GLOSSES_18_19_27.tsv` and `helper/GLOSSES_rest.tsv` in the working package). Of 148
+  by gloss against the reading (the full list is not here). Of 148
   glosses, 130 agree with the reading (several over letters the reading supplies, which still count as holes), 10 differ and
   8 are unclear or stand over a hole without settling it. Where a gloss differs, the reading keeps what the figures give:
   - 343r:4 gloss "dal" (or "del") over 30, read di; 325r:3 "questa" for questo; 325r:8 "impegnat armstat(t)" for

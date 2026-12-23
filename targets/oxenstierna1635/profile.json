@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "target": "oxenstierna1635",
+  "title": "Axel Oxenstierna to Queen Kristina and the Regency Council, Worms, 12 February 1635 (Riksarkivet SE/RA/1133/1133.08/~/13, R0001378)",
+  "documents": [
+    {
+      "id": "R0001378_fol57",
+      "read": "read",
+      "shelfmark": "Stockholm, Riksarkivet, Skrivelser till konungen, SE/RA/1133/1133.08/~/13 (R0001378, https://lbiiif.riksarkivet.se/arkis!R0001378/manifest), fols. 57r-57c (images 00133-00136)",
+      "date": "Worms, 12 February 1635",
+      "year": 1635,
+      "country": "Sweden",
+      "route": "Chancellor Axel Oxenstierna (Worms) -> Queen Kristina and the Swedish Regency Council (Stockholm)",
+      "places": {
+        "from": "Worms",
+        "to": "Stockholm"
+      },
+      "language": "Swedish",
+      "pages": 7,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Contemporary Stockholm chancellery decipherment (Translat) in the same volume R0001378, fols. 58r-60r (images 00137R-00141L), transcribed in contemporary_translat.txt.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 2572,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "good",
+        "notes": "AI vision transcription from Riksarkivet IIIF scans (00133-00136 for cipher, 00137R-00141L for contemporary Translat); no human palaeographic verification yet. Two scan-verified digit corrections (135L_L15 8292->3292, 135R_L32 2408->2468) and all uncertain glyphs are documented in NOTES.md."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "nomenclator",
+      "homophonic"
+    ],
+    "summary": "Large German-alphabetical Swedish chancellery nomenclator (1..5191+) with homophonic letter matrix (24..125), nulls (1..23), single/double-letter particles (a..z, aa..zz), and letter-dot-number particle cycles (a.1..u.44).",
+    "symbol_kind": "digits and letters",
+    "distinct_symbols": 655,
+    "diacritics": {
+      "used": true,
+      "note": "Superscript grammatical endings (^t, ^n, ^m, ^et) attached to numbered nomenclator codes."
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true,
+      "kinds": [
+        "syllables",
+        "common words",
+        "names",
+        "places"
+      ]
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "alphabetical",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "where": "Contemporary Stockholm chancellery decipherment (Translat) in the same volume R0001378, fols. 58r-60r (images 00137R-00141L); likely also printed in Rikskansleren Axel Oxenstiernas skrifter och brefvexling I:13 (ed. Tor Berg, 1949, letters Jan-Aug 1635; not available online and not consulted)",
+      "found": "during attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "tools": [
+      "verify_replay.py"
+    ],
+    "human_role": "Viktor Kvant (contributor) located R0001378 and directed AI agents for transcription, blind sibling-Rosetta key recovery, alignment against the 1635 Translat, reading, and English translation.",
+    "models": [
+      "Google Gemini (AI agents run by contributor)"
+    ],
+    "first_date": "2026-12-20",
+    "last_date": "2026-12-23"
+  },
+  "solution": [
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "what": "Transcribed all 7 cipher pages (fols. 57r-57c, images 00133-00136; 187 lines, 2,572 cipher groups) blind from Riksarkivet IIIF scans without consulting the separate Translat.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "sibling key",
+      "what": "Built frozen 663-entry Rosetta baseline (key_oxenstierna1635_rosetta.tsv) strictly from sibling glossed documents in R0001378 (00175-00178, 00191-00192, 00198-00199, 00214), decoding 2,039/2,572 cipher groups (79.28%) blind (independent out-of-sample test).",
+      "technique": [
+        "key matching"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "key from source",
+      "what": "Transcribed the contemporary Stockholm Translat (fols. 58r-60r, images 00137R-00141L; contemporary_translat.txt) and extended the key to 937 entries (key_oxenstierna1635.tsv: 250 translat_1635, 12 translat_1635_corrected, and 23 worms_contextual entries inferred from this letter itself; 2,523/2,572 = 98.09% mechanical replay coverage, not an independent test).",
+      "technique": [
+        "key matching"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "verification",
+      "what": "Verified deterministic replay of both Rosetta (79.28% independent blind coverage) and complete key (98.09% mechanical coverage) via verify_replay.py; restored dropped 134R_L07 line in reading.md (2,320/2,373 = 97.77% cipher words read, 53 bracketed tokens / 50 spans); checked online availability of AOSB I:13 (Tor Berg, 1949; not digitised in open access).",
+      "technique": [
+        "key matching"
+      ],
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "partial",
+    "method": "read from existing decipherment",
+    "method_basis": "The complete contemporary Stockholm chancellery decipherment (Translat) survives in the same volume (R0001378, fols. 58r-60r, images 00137R-00141L). Independently, a 663-entry Rosetta baseline (key_oxenstierna1635_rosetta.tsv) extracted strictly from sibling glossed documents in R0001378 (00175-00178, 00191-00192, 00198-00199, 00214) decodes 2,039/2,572 groups (79.28%) blind; extending it with the Translat and 23 letter-internal contextual entries (key_oxenstierna1635.tsv, 937 entries) mechanically covers 2,523/2,572 groups (98.09%, replay coverage rather than an independent test).",
+    "first_break": false,
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "verification": [
+      "contemporary decipherment",
+      "historical consistency"
+    ],
+    "provenance": "mixed",
+    "fraction_read": 0.978,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "reading.md: 2,320 read of 2,373 cipher-passage words (clear passages in ⟨...⟩ excluded); 53 bracketed uncertain/illegible cursive word tokens (50 spans) from the 1635 Translat counted as holes; 2,523/2,572 cipher groups (98.09%) mechanically decoded by key_oxenstierna1635.tsv.",
+    "codes_open": {
+      "open": 40,
+      "total": 655,
+      "tokens_open": 49
+    },
+    "credits": [
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "Contemporary Stockholm chancellery decipherment (Translat), Riksarkivet R0001378 fols. 58r-60r (images 00137R-00141L)",
+        "date": "1635",
+        "source": "https://lbiiif.riksarkivet.se/arkis!R0001378/manifest"
+      },
+      {
+        "who": "kvant",
+        "role": "new cipher with solution",
+        "note": "located R0001378 Worms dispatch and contemporary Translat, transcribed both from Riksarkivet IIIF scans, recovered blind sibling-Rosetta baseline (663 entries) and complete key (937 entries), reading and English translation, with AI agents",
+        "date": "2026-12-22"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "40 distinct unvalued cipher tokens (49 occurrences in 2,572 groups)",
+        "blocker": "open-codes",
+        "detail": "Tokens without an unambiguous one-to-one alignment against the paraphrased 1635 Translat or with uncertain glyph readings on 00133-00136."
+      },
+      {
+        "item": "53 bracketed uncertain cursive words (50 spans) in reading.md (out of 2,373 cipher-passage words)",
+        "blocker": "illegible",
+        "detail": "Dense 17th-century chancellery cursive in the Stockholm Translat (00137R-00141L) awaiting human palaeographic review or consultation of AOSB I:13 (1949)."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "R0001378_fol57",
+        "label": "Axel Oxenstierna (Worms, 12 Feb 1635) -> Queen Kristina & Regency Council",
+        "transcription": "transcription.txt",
+        "contemporary": "contemporary_translat.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation_en.md",
+        "language": "sv",
+        "state": "read",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3130 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-23",
+          "note": "Connected Swedish through the whole letter. The text is the period Translat; 53 of 2,373 words are bracketed as uncertain."
+        },
+        "clear_markup": "⟨⟩",
+        "read_share": 0.978,
+        "summary": "Following the defeat at Nördlingen, Chancellor Axel Oxenstierna warns Queen Kristina and the Stockholm Regency Council against French envoy Comte d'Avaux and French bribery pensions, assesses the collapse of German Protestant support (Electoral Saxony moving toward the Peace of Pirna, Brandenburg resentful over Pomerania), advises settling Bremen amicably with Denmark, reports his unilateral provisional Pomerania draft (Lit. O) with Chancellor Götze, and weighs the agonizing strategic choice of ceding Prussia to Poland in return for perpetual peace or a fifty-year truce securing Livonia."
+      }
+    ],
+    "key_file": "key_oxenstierna1635.tsv",
+    "notes": "Two key layers are preserved: key_oxenstierna1635_rosetta.tsv (663 entries strictly from sibling glossed documents in R0001378, zero peeking at Worms, 2,039/2,572 = 79.28% blind coverage) and key_oxenstierna1635.tsv (937 entries extending Rosetta with the separate contemporary 1635 Translat on fols. 58r-60r, 2,523/2,572 = 98.09% mechanical coverage). first_break is false because the contemporary 1635 Translat survives in the same archive volume."
+  }
+}

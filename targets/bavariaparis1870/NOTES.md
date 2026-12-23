@@ -3,6 +3,9 @@
 Status: **read** (27 of 28 words sure; short-text floor). Two telegrams without a clear text in the volume, images 298
 and 306, are decoded with a key rebuilt from drafts of the same volume that carry their clear text.
 
+Four drafts of the Bavarian legation in **Rome**, July 1870, which carry their clear text, follow the same table with one shift per
+sheet: see "The table in Rome". They are decoded, not read: no text without a clear text comes from them.
+
 Decoded by a model (Claude Opus 5.6, second reader Claude Sonnet). No person has checked the figures, the key or the texts.
 Contributed by Brice Dudout, with Claude agents.
 
@@ -97,6 +100,50 @@ To run again: `python -B scripts/decode.py`; in `verification/measure2/`: `cc -O
 `python -B mesure2.py v301.txt cle-gelee-59.tsv ./dp 2000` (run again on 22 Dec 2026, same output). The compiled `dp` named in `GEL2.sha256` is not
 included. `mesure.py` needs Project Gutenberg texts 5323 and 34811, not included.
 
+## The table in Rome
+
+Bayerisches Hauptstaatsarchiv, Gesandtschaft Päpstlicher Stuhl 816, political correspondence of 1870. Four undated sheets with the figures
+written over the clear text; image 016 also has a text dated Rome, 25 July 1870. They were first proposed as a target of their own,
+`bavariarome1870` (pull request #3168). No value of `key.tsv` comes from them.
+
+| Image | Clear text of the time, where it has figures | Groups | Shift |
+|---|---|---|---|
+| 016, lower part | napolitaine a Cav. Ruitz Feldaffing | 25 | 27 |
+| 017 | Preussen eröffnet Arnim Credit zu Rapatriirung hier dienender Unterthanen | 44 | 19 |
+| 019 | Zwei päpstliche Bataillone sollen morgen nach Viterbo und Civita marschiren (...) über Reclamationen | 62 | 22 |
+| 020 | Ostreichischer Geschäftsträger versichert mir bestimmt daß Banneville heute Abzug aller französischen Truppen aus Kirchenstaat angekündigt hat | 89 | 30 |
+
+Figures and clear text: `verification/rome1870/measure4/sheets.txt`. Output of the key, nothing corrected: `texts/decryption_rome_*.txt`
+(`python -B scripts/rome1870.py`). The upper part of 016 and image 188 are in another cipher and are not treated here.
+
+**First test, not met (22 Dec 2026, `measure3/`).** The 42-cell table with the shift +19 for all four sheets: 28 of 115 covered groups agree (24.3%, bar 70%),
+and 1388 of 2000 shuffled tables do as well. With a free shift per sheet: 77 of 133 (57.9%), above every control but below the bar. The +19 came from image 018,
+where 28 of 28 pairs chosen by hand fit (`exploratory_018/`, not planned).
+
+**Second test, met (23 Dec 2026, `measure4/`).** The 81-cell `key.tsv`, one shift per sheet. The first half of each sheet chooses the shift, the second half is
+measured. 200 shuffled tables choose their shifts by the same rule. Bar: 70% and above every shuffled table, in agreements and in share.
+
+| Image | Shift chosen, agreement on the first half | Second half: agree / covered | Share | Best shuffled table (agreements; share) |
+|---|---|---|---|---|
+| 016 | 27, 11 of 13 | 9 / 11 | 81.8% | 4; 36.4% |
+| 017 | 19, 22 of 22 | 19 / 20 | 95.0% | 8; 47.1% |
+| 019 | 22, 30 of 33 | 28 / 28 | 100% | 7; 30.4% |
+| 020 | 30, 41 of 45 | 39 / 43 | 90.7% | 11; 28.9% |
+| **four second halves together** | | **95 / 102** | **93.1%** | **23; 26.1%** |
+
+- **It is not a blind test.** The results of the first test, and the maintainer's trial of the 81-cell table with one shift per sheet on these sheets (020: 52 of 82
+  groups against 25 for the best of 40 shuffled tables; 016 and 019 also above theirs, 017 not), were known when the rule was written. The new transcription was
+  made by an agent who knew the table. `PREREG4.md` says so.
+- Protocol, table, figures and script were hashed before the run, and the hash list has an outside timestamp (RFC 3161, DigiCert, 23 Dec 2026, 05:23 UTC,
+  `GEL4.tsr`). One run.
+- **The figures changed.** The first transcription came from scans 900 pixels wide. The archive serves these images about 4700 pixels wide, and there the figures are
+  clear: of the 221 groups of the first reading only 84 stay as they were. Some words of the clear text changed as well (*Rapatriirung*, not *Reparirung*;
+  *Reclamationen*, not *Parlamentiren*; *Unterthanen* read). Two groups stay doubtful and were left out of the count. We think the poor figures explain why the free shift
+  missed the bar in the first test, and why 017 gave no sign of the table; that was not tested apart from the change of table and rule.
+- Seen after the fact: on all four sheets the 2nd group is the null (counting the blotted one of 016), so the shift can be read off it, as with the 7th group in Paris.
+
+To run again, in `verification/rome1870/measure4/`: `cc -O2 -o dp dp.c`, then `python -I -B mesure4.py ./dp`; in `measure3/`: `python -B mesure3.py ./dp 2000`.
+
 ## People
 
 Gideon Rudhart was posted to the Paris legation in February 1869 and appears as Bavarian representative in the lists for 1871-1877
@@ -117,6 +164,8 @@ Bray-Steinburg was the minister in Munich. We found no outside source that says 
 - **Bray-Steinburg, Denkwürdigkeiten (1901)**: the three machine texts on archive.org searched for Rudhart, Urlaub, Aufschluss, Namenslisten and
   Reisegelder, with near spellings: no telegram found. The pages on the debate of 18-19 July 1870 (126-132) were gone through in the machine text: none is
   printed there. The text is a poor reading of Fraktur, so this is weak evidence.
+- **Rome sheets** (Päpstlicher Stuhl 816): this repository and its pull requests searched for "Ballesteros", "Feldafing" and "Stuhl 816", and two web searches: nothing.
+  DECODE was not searched live for them, HCPortal gave an error, and the pages of Cryptiana behind crypto.htm were not opened.
 - **Lord, The Origins of the War of 1870 (1924)**, full text: neither Quadt nor Rudhart.
 
 **Not consulted:**
@@ -141,7 +190,8 @@ So we do not say that these texts are unpublished. References and corrections ar
 
 - "geben" in 298: blocker `workable` (the Munich draft of the telegram would settle it).
 - Nine cells without a value and eight with one use: blocker `workable` (more drafts of 1870-71).
-- An independent reader for 298 and 306.
+- An independent reader for 298 and 306, and a blind second reader for the four Rome sheets.
+- The other drafts of Gesandtschaft Päpstlicher Stuhl 816 have not been tried.
 
 ## Escalation
 

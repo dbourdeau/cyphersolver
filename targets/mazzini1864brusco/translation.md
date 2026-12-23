@@ -25,3 +25,15 @@ Have the note marked 32. delivered to **Zugni**, and the one marked 2. to **Bone
 ## 11063: to Vincenzo Brusco Onnis, [Lugano], 3 November [1868]
 
 Anyway, the operation I suggested on the **distr[icts]** seems important to me [..] If at least some of the **fifty** could get **uniform[s]** of **Bers[aglieri]**, which can be found at the second-hand dealers of Genoa and elsewhere, it would be an excellent thing. You understood that it would mean attacking by night, vanishing, and if possible attacking again the second night and vanishing again. [..] I am still waiting to know whether they managed to **pass**.
+
+## vmmcccxcv: to Ergisto Bezzi, [London], 10 June [1864] (decoded, not read)
+
+[..] For this purpose remind Ben[edetto] (Brusco's key) of **Bonnet**, and [#] and [#]. If I hear from you that at least part of 18 has been **brought in** (introd[otto]), **I will come** at once. Until then, what is the use? **Galic[ian]** affairs are going on very well. And it is likely that in [#] 30 can take place.
+
+## vmmdccxcix: to Vincenzo Brusco Onnis, [London], 10 May [1865]
+
+Have you, or can you get, a workman in the **arms factory** that is in **Val Trompia**, or in any other in the zone we want? We should need to know whether there is still a certain number of **carbin[es]**, where, of what **calibr[e]**, and every other possible detail. The same should be done about other depots; then prepare suitable **ammun[ition]**, and at a given moment surprise [#] [#]. There are, along the frontier, good heads of the **Nat[ional] Guard** who would give, or would let us take. Someone not under suspicion should make the round of them.
+
+## vmmmdcclxxx: to Vincenzo Brusco Onnis, [London], 24 August [1868]
+
+If the postponement takes any time at all, the thing would be imprudent. If it is a matter of a **movement** in a **city**, or a **general** one, the **seas[on]** matters little. But for **bands** in the **Alps** one has to think of **snows** and **provisions**. Let them reflect. And for heaven's sake, nothing from the side of 56 [Garibaldi] unless together with **Friu[li]**.

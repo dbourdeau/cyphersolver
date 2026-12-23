@@ -1,0 +1,44 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": true,
+ "protocol": "PROTOCOL_59.json",
+ "name": "zablocki1789 No 59",
+ "measured_at": "2026-12-23T13:23:08Z",
+ "manifest": "MANIFEST_59.sha256",
+ "manifest_sha256": "f9d9c3f2d46ab78bd5be314d381582e56974df5d31c2c393d4ad7705a67edcfb",
+ "frozen_files": {
+  "PROTOCOL_59.json": "e228305f5371e7c6467f0818fbdeb3426ea459e03420e143cf19a868112f0d2e",
+  "holdout_Z89_No59.txt": "010ef22e690e58110a5c5cfd51c9bdcc89a88f63653e30390ac0d338d4605194",
+  "../../zablocki1780/key/v8/key_v8_SP.tsv": "610fa367c99219578ab4c3977501157c434e4d347ec1f9e22f15287d94c08fcb",
+  "../verification/lexicon_1790-93.txt": "b777efe0ac178aa6af64528a16c098ef7a2f884ee2658e1b9e6cccac6205fb58",
+  "../transcription/record/CIPHER_No59.txt": "5a45ed5a0f4e23203c331058b63a5a607d9762144e6ba6c8c9d972294327319a"
+ },
+ "git": null,
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "e49f22a1e63b45781c49d618ff97f37084335996b84708879d14421a9d7088cf"
+ },
+ "python": "3.15.3",
+ "metric": "lex",
+ "groups": 746,
+ "coverage": 0.9437,
+ "score": 0.1978,
+ "controls": {
+  "n": 1000,
+  "seed": 20261223,
+  "best": 0.03,
+  "p95": 0.0131,
+  "mean": 0.0053,
+  "sd": 0.0044,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.001,
+ "z": 43.48,
+ "criterion": {
+  "threshold": 0.06,
+  "margin": 0.03,
+  "bar": 0.06
+ },
+ "verdict": "VALIDATED"
+}
