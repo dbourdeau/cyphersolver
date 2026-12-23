@@ -92,6 +92,6 @@ Nota auch wisse das das waser domit man den **eliksir abwaschenn** sol als vor g
 
 **Arbais**, **narb**, **dreu**, **zwai**, **fiere**, **morch**, **elchs**, **gabel**, **hak**, **ort[p]ant**, **palmitorium**, **ein q**.
 
-## f. 93r (as printed in the 2014 Heidelberg catalogue)
+## f. 93r (the opening as printed in the 2014 Heidelberg catalogue; the last three words with the set C key, 23 Dec 2026)
 
-Nota wir haben versucht das **in dem caichen** der **iuncfrawn**.
+Nota wir haben versucht das **in dem caichen** der **iuncfrawn** gut **zu taidingen ist**.
