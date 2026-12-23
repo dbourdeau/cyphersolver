@@ -169,10 +169,11 @@
   "models": [
    "ChatGPT/Codex (OpenAI), contributor's statement",
    "Claude Opus 5.5 (Anthropic), contributor Damien Bauchau, issue #2529: transcription from screenshots, a decoder (dec.py, not seen) and the readings",
-   "PR review of #2529 by an AI agent for the maintainers (17 Dec 2026)"
+   "PR review of #2529 by an AI agent for the maintainers (17 Dec 2026)",
+   "Claude Opus 5.6 (Anthropic), contributor Brice Dudout: transcription and matching of the two letters to Fuentes (23 Dec 2026)"
   ],
   "first_date": "2026-11-12",
-  "last_date": "2026-12-17"
+  "last_date": "2026-12-23"
  },
  "solution": [
   {
@@ -306,6 +307,15 @@
    ],
    "what": "PR review of #2529 and the integration (AI agent, for the maintainers): the 49 transcription lines pair token for token with their decryption lines (1,236 tokens; check_pairs.py); no sign takes two values; of the 54 signs also in the earlier 74 rows 53 agree letter for letter and one differs only in spelling (cel = efecto against effecto); 66 tokens (5.3%) have no value; I 242,59 and 242,60 decode to the same text, letter strings agree to 0.90 (difflib), one real difference (400 mil / 400 cientos). Word shares counted at the review: I 242,35 about 87% (298 words, 40 holes), I 242,59/60 about 95% (106 words, 5 holes). Not checked: the transcriptions against the manuscript (Memoria de Madrid answers curl with 403, Hispana 429).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "sibling key",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Two letters of Philip III to the Count of Fuentes in this cipher (BNE Mss/8695 vol. 1, f. 13, 21 Feb 1610, and f. 40, 5 Mar 1610) matched with their clear leaves of the time (contributor_dudout_bne8695/): the values already in key.tsv fall in place for 0.973 of the groups on each (best of 200 shuffled tables 0.379 and 0.374); 49 signs added to key.tsv. None of the open codes of I 242,29 occurs, so its count does not change; corrections to the readings of I 242,35, 59 and 60 are proposed in corrections.tsv.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -402,6 +412,13 @@
     "date": "2026-12-16",
     "note": "Transcriptions of I 242,35, 59 and 60 from Memoria de Madrid screenshots (by eye, with Claude Opus 5.5; not checked against the manuscript; I 242,60 merged from two crops).",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/2529"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "two letters to the Count of Fuentes in this cipher, cipher and clear leaf (BNE Mss/8695 vol. 1, ff. 13 and 40), and the 49 key values matched from them (with Claude Opus 5.6)",
+    "date": "2026-12-23",
+    "source": "targets/anover1610/contributor_dudout_bne8695/"
    }
   ],
   "fraction_read": 0.865,

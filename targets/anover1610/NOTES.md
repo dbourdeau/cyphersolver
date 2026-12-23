@@ -135,8 +135,21 @@ Three new comments after the project's reply of 13 Nov:
    another table) and reports that his preregistered test of a family table on held-out I 242,42 failed his bar (0.640
    against 0.252, bar 0.85); I 242,42 is a control here, so it cannot be a blind test any more.
 
+## Two letters to the Count of Fuentes with their clear leaves (Brice Dudout, 23 Dec 2026)
+
+BNE Mss/8695 vol. 1 has two letters of Philip III to Fuentes in this cipher, f. 13 (21 Feb 1610) and f. 40 (5 Mar 1610), each with a clear leaf of the time. Folder `contributor_dudout_bne8695/` (transcriptions, `score.py`, `corrections.tsv`); 49 rows added at the end of `key.tsv`, no row changed.
+
+- The key holds: 0.973 of the groups that had a value fall in place on each letter, against 0.379 and 0.374 for the best of 200 shuffled tables.
+- **I 242,29: unchanged, 77 of 89 words (86.5%).** None of U01, 101, 114, 241, e and fo, nor 28~ and 58~, occurs in either letter. `gelb` = mando is confirmed in the same phrase ("y os encargo y mando", f. 13), but the hole on line 6 is the reading of the sign, which needs the image.
+- **I 242,59 / 60: 5 holes become 4 (102 of 106 words, 96.2%), and one word is corrected.** `pun` is *Rey de Francia* (the *el* before it is written 35 26 or 30 26), not "el enemigo": the money is for the defence of "esos Estados" if the King of France attacks them. `156` is Francia, not "duplicado".
+- **I 242,35: 40 holes become 34 (264 of 298 words, 88.6%).** ninguna, paz, mucho, Francia (twice), Flandes. Four more proposals are not counted.
+- Rows 36, 42 and 77 look wrong (`corrections.tsv`).
+
+These counts start from the review's totals and are not in `profile.json`; the readings, translations and shares filed on 17 Dec are untouched.
+
 ## Credits
 
+Brice Dudout (23 Dec 2026, with Claude Opus 5.6) transcribed the two letters to Fuentes and matched them with their clear leaves.
 Damien Bauchau (issue #2529, 16 Dec 2026; transcriptions and readings made with Claude Opus 5.5, as he states) transcribed I 242,35, 59 and 60, extended the key to them and read them.
 Alberto Garvía García (issue #499; report with AI assistance, ChatGPT/Codex as he states) proposed the key and the reading. Brice Dudout (issue #499, 13 Nov 2026; AI agents) sent an independent transcription comparison of f. 53r and pointed to further letters of the family. The Biblioteca Histórica Municipal de Madrid (Ayuntamiento de Madrid) holds the originals; the images are on Memoria de Madrid.
 
@@ -155,6 +168,7 @@ Alberto Garvía García (issue #499; report with AI assistance, ChatGPT/Codex as
 | `contributor/controls.tsv` | his sibling control windows A01-D06 and E01-E04 (issue #499, 13 Nov 2026) |
 | `contributor/i243_18_dudout_alignment.txt` | Brice Dudout's token-by-gloss alignment of I 243,18 (issue #499, 14 Nov 2026) |
 | `contributor_bauchau_242_35_59_60/` | issue #2529 (17 Dec 2026): transcriptions, mechanical decryptions, readings and translations of I 242,35, 59 and 60, and `check_pairs.py`; the rows of `key.tsv` after the "Added 17 Dec 2026" comment come from it |
+| `contributor_dudout_bne8695/` | 23 Dec 2026: the letters to Fuentes of 21 Feb and 5 Mar 1610 (BNE Mss/8695), cipher and clear, `score.py`, `corrections.tsv`; the rows of `key.tsv` after the "Added 23 Dec 2026" comment come from it |
 | `SUPPORTING_EVIDENCE.md` | the contributor's own summary of the supporting material (PR #627, 14 Nov 2026): the related letters I 242,35, 59 and 60, Brice Dudout's alignment of I 243,18, the open groups, links. Checked here on 14 Nov 2026 against this file, `profile.json` and the page: it states no share and no class other than read in part, and changes no reading, key or count. Its list of open groups (U01, 101, 114, 241, e) is the contributor's and is not the whole list: `fo` = so, the signs 28~ and 58~, *otraas*, the clu/du sign of line 4 and `bo`/60 in line 5 are open too (Remaining gaps). The three PDFs it points to (issue #499) return 403 to this session and were not seen by the project; that he examined those letters is his statement. Catalogue 1988, which it gives as the number of this letter, now stands for the three other cipher-only leaves |
 
 
