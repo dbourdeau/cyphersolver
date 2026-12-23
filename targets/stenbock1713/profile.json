@@ -82,13 +82,13 @@
         "distinct": 295,
         "unit": "code groups",
         "measured": true,
-        "file": "petition_groups_v3.tsv"
+        "file": "petition_transcription_v3.txt"
       },
       "transcription": {
         "by": "mixed",
-        "source": "dudout/petition_transcription.txt audited against R0000422 images 305-309 in petition_groups_v3.tsv (verified by verify_replay.py)",
+        "source": "petition_transcription_v3.txt (audited from dudout/petition_transcription.txt against R0000422 images 305-309; token parity with petition_groups_v3.tsv verified by verify_replay.py)",
         "image_quality": "good",
-        "notes": "Brice Dudout (with Claude): Erlund's copy of Stenbock's seized draft, two passes with Brice Dudout's blind rereading; 15 disputed digit positions and 2 phantom tokens audited on R0000422 IIIF images 305-309 on 23 Dec 2026."
+        "notes": "Brice Dudout (with Claude): Erlund's copy of Stenbock's seized draft, two passes with Brice Dudout's blind rereading; 20 disputed digit/digraph positions (including 703.10 330->336 and 707.6 183->783) and 2 phantom tokens audited on R0000422 IIIF images 305-309 on 23 Dec 2026 in petition_transcription_v3.txt."
       }
     },
     {
@@ -291,20 +291,20 @@
         "key matching",
         "contextual inference"
       ],
-      "what": "Viktor Kvant: combined key_k255_v4.tsv, direct A0073659 corpus contexts, sibling keys K1710 (stade1710) and bender1712, and a high-resolution visual audit of R0000422 IIIF images 305-309 to audit all rows of the petition (petition_groups_v3.tsv, reading.md, translation_en.md, verify_replay.py). Strict sure groups rose from 712-720/1,192 (59.7-60.4%) to 1,131/1,190 (95.0%); sure + probable 1,170/1,190 (98.3%); held-out p. 705 sure rose from 33.1-37.6% to 164/178 (92.1%). Resolved 15 disputed digits and 2 phantom tokens directly on the scans and documented 40 explicit corrections against Dudout/Fable v2 (including 707=mera, 465=correspondence, 280=nad, 220=an -> ansättjes, 884 220 982=sak an tag-, 35 64 222=Czar, 384=barn, 921=skil, 928=slag, 803=penningar, 60 49 53 33 93 42=upsåth, 179 40 178 47=wefwan, and siälenes).",
+      "what": "Viktor Kvant: combined key_k255_v4.tsv, direct A0073659 corpus contexts, sibling keys K1710 (stade1710) and bender1712, and a high-resolution visual audit of R0000422 IIIF images 305-309 to audit all rows of the petition (petition_transcription_v3.txt, petition_groups_v3.tsv, reading.md, translation_en.md, verify_replay.py). Strict sure groups rose from 712-720/1,192 (59.7-60.4%) to 1,118/1,190 (93.9%); sure + probable 1,169/1,190 (98.2%); held-out p. 705 sure rose from 33.1-37.6% to 162/178 (91.0%); sure cipher words excluding clear words: 417/471 (88.5%), sure + probable 461/471 (97.9%). Resolved 20 disputed digits/digraphs (reconciling 183=et and 330=alfwar with bender1712, reading 703.10 as 336 and 707.6 as 783=öfwer on the scans) and 2 phantom tokens.",
       "result": "worked"
     }
   ],
   "outcome": {
-    "method": "read after matching with key from external sources",
-    "method_basis": "Petition ([1 May] 1714): Brice Dudout's v2 reading (59.7-60.4% sure from Erlund's partial glosses) upgraded to 95.0% strict sure (1,131/1,190 groups; 98.3% sure+probable; 92.1% sure on held-out p. 705) via the independently recovered K 255 key (Riksarkivet A0073659, blind cross-volume z = +24.76 overall, z = +15.17 on p. 705), sibling keys K1710 (stade1710) and bender1712, and a visual digit audit of R0000422 IIIF images 305-309. Lit. L: Erlund's period decipherment checked with Lit. F. E 4698 and Ericsberg 005/52 remain undigitised.",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "Petition ([1 May] 1714): Most sure groups rest on C. C. Erlund's 1732 interlinear partial glosses (Brice Dudout's PR #645 v2 reading: 59.7-60.4% sure), extended to 88.5% sure cipher words (417/471 excluding clear words; 1,118/1,190 = 93.9% sure groups, 98.2% sure+probable; 91.0% sure groups on held-out p. 705) via the independently recovered K 255 key (key_k255_v4.tsv, trained blind on 11,922 Swedish tokens of Riksarkivet A0073659 via Tydwerk v4 banded Semi-Markov EM; the external training script is not in this folder, while the blind cross-volume test z = +24.76 overall / z = +15.17 on p. 705 replays via verify_replay.py), sibling keys K1710 (stade1710) and bender1712, and a visual digit audit of R0000422 IIIF images 305-309 (petition_transcription_v3.txt). Lit. L: Erlund's period decipherment checked with Lit. F. E 4698 and Ericsberg 005/52 remain undigitised.",
     "contribution": [
       "catalogue correction",
       "key extended or corrected"
     ],
-    "class": "read",
+    "class": "read in part",
     "first_break": false,
-    "fraction_read": 0.95,
+    "fraction_read": 0.885,
     "key_file": "key_k255_v4.tsv",
     "verification": [
       "contemporary decipherment",
@@ -314,13 +314,13 @@
       {
         "doc": "Erlund1732-petition",
         "label": "Stenbock's petition to Charles XII ([1 May] 1714, Erlund pp. 698-707)",
-        "transcription": "dudout/petition_transcription.txt",
+        "transcription": "petition_transcription_v3.txt",
         "decryption": "petition_groups_v3.tsv",
         "reading": "reading.md",
         "translation": "translation_en.md",
         "language": "sv",
-        "state": "read",
-        "read_share": 0.95,
+        "state": "read in part",
+        "read_share": 0.885,
         "summary": "From Danish captivity in Copenhagen, Field Marshal Magnus Stenbock pleads his innocence to Charles XII, denounces Baron Görtz over the fall and razing of Tönning, reports French diplomatic support via Torcy and Danish designs on Wismar and Stettin (and the Tsar's financial backing), explains why he refrains from escaping lest it harm the king's rights, and begs royal grace for himself, his wife, and his children."
       },
       {
@@ -346,9 +346,9 @@
     ],
     "gaps": [
       {
-        "item": "20 unresolved groups (1.7%) and 39 probable copyist slips/rare word codes (3.3%) in Erlund1732-petition",
+        "item": "21 unresolved groups (1.8%) and 51 probable copyist slips/omitted-letter/rare word codes (4.3%) in Erlund1732-petition",
         "blocker": "no-key-material",
-        "detail": "Copyist corruptions in Erlund's 1732 transcript and rare unattested dictionary entries require either Stenbock's original draft or the contemporary Danish decipherment copy in Rigsarkivet Copenhagen."
+        "detail": "Copyist corruptions and omitted letters in Erlund's 1732 transcript and rare unattested dictionary entries require either Stenbock's original draft or the contemporary Danish decipherment copy in Rigsarkivet Copenhagen."
       },
       {
         "item": "Original Stenbock-Malmberg key (E 4698) and letters (Ericsberg 005/52, 005/50)",
@@ -356,7 +356,7 @@
         "detail": "Volumes are not digitised in Riksarkivet Stockholm."
       }
     ],
-    "notes": "Update 23 Dec 2026: Independent cross-volume K 255 key recovery (A0073659, key_k255_v4.tsv), sibling keys K1710 and bender1712, and a high-resolution visual audit of R0000422 images 305-309 raise Stenbock's [1 May] 1714 petition from 59.7-60.4% sure (decoded, not read) to 95.0% strict sure (1,131/1,190 groups; 98.3% sure+probable; 92.1% sure on held-out p. 705), classed read.",
+    "notes": "Update 23 Dec 2026: Independent cross-volume K 255 key recovery (A0073659, key_k255_v4.tsv; external training script not in folder), sibling keys K1710 and bender1712 (reconciling 183=et and 330=alfwar), and a high-resolution visual audit of R0000422 images 305-309 (petition_transcription_v3.txt) raise Stenbock's [1 May] 1714 petition from 59.7-60.4% sure groups (decoded, not read) to 88.5% sure cipher words excluding clear words (417/471; 97.9% sure+probable) and 93.9% strict sure groups (1,118/1,190; 98.2% sure+probable; 91.0% sure groups on held-out p. 705), classed read in part.",
     "credits": [
       {
         "who": "dudout",
@@ -383,16 +383,16 @@
         "who": "kvant",
         "role": "solution",
         "date": "2026-12-23",
-        "note": "Blind cross-volume recovery of the K 255 key (Riksarkivet A0073659, key_k255_v4.tsv; z = +24.76 on petition, z = +15.17 on held-out p. 705), sibling checks (K1710, bender1712), and R0000422 IIIF image audit upgrading Stenbock's petition to 1,131/1,190 strict sure (95.0%), 1,170/1,190 sure + probable (98.3%), with 40 explicit corrections, full v3 Swedish reading (reading.md) and English translation (translation_en.md)",
+        "note": "Blind cross-volume recovery of the K 255 key (Riksarkivet A0073659, key_k255_v4.tsv; z = +24.76 on petition, z = +15.17 on held-out p. 705), sibling checks (K1710, bender1712; 183=et, 330=alfwar), and R0000422 IIIF image audit (petition_transcription_v3.txt) upgrading Stenbock's petition to 417/471 sure cipher words (88.5%, excluding clear words) and 1,118/1,190 strict sure groups (93.9%; 1,169/1,190 = 98.2% sure + probable), with v3 Swedish reading (reading.md) and English translation (translation_en.md)",
         "source": "Tydwerk v4 / Riksarkivet A0073659 & R0000422"
       }
     ],
     "parts": [
       {
         "label": "Stenbock's petition to Charles XII, [1 May] 1714 (Erlund pp. 697-707)",
-        "method": "read after matching with key from external sources",
-        "extent": "complete",
-        "basis": "Brice Dudout (PR #645) transcription and v2 reading upgraded by Viktor Kvant via independent K 255 key (A0073659, z = +24.76 overall, z = +15.17 on p. 705), sibling keys K1710/bender1712, and R0000422 image audit: 1,131/1,190 strict sure (95.0%), 1,170/1,190 sure + probable (98.3%), read."
+        "method": "key recovered based on adjacent plaintext",
+        "extent": "partial",
+        "basis": "Brice Dudout (PR #645) transcription and v2 reading (Erlund's partial glosses) upgraded by Viktor Kvant via independent K 255 key (A0073659, key_k255_v4.tsv; external training script not in folder; z = +24.76 overall, z = +15.17 on p. 705), sibling keys K1710/bender1712, and R0000422 image audit (petition_transcription_v3.txt): 417/471 sure cipher words (88.5%, excluding clear words), 1,118/1,190 strict sure groups (93.9%), 1,169/1,190 sure + probable (98.2%), read in part."
       },
       {
         "label": "Lit. L letters, Stenbock to Malmberg, 1714",
@@ -401,8 +401,8 @@
         "basis": "Erlund's interlinear decipherment; Brice Dudout's key check on two lines (62/63) is a verification, not a reading."
       }
     ],
-    "fraction_read_unit": "tokens",
+    "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "petition_groups_v3.tsv (verified by verify_replay.py, strict ! -> P rule): 1,131 of 1,190 groups sure (95.04%; outside p. 705: 967/1,012 = 95.55%; held-out p. 705 alone: 164/178 = 92.13%). Sure + probable: 1,170 of 1,190 (98.32%). Two phantom non-cipher tokens from v2 (699.5 <x> and 701.11 <...>) removed after R0000422 image check. Lit. L not counted (existing decipherment)."
+    "fraction_read_source": "petition_groups_v3.tsv & petition_transcription_v3.txt (verified by verify_replay.py, strict ! -> P rule): 417 of 471 cipher-encoded words sure (88.5%, excluding ~540 interspersed clear words; 461/471 = 97.9% sure+probable; 44 probable/partial, 10 unresolved). Group counts: 1,118 of 1,190 groups sure (93.95%; outside p. 705: 956/1,012 = 94.47%; held-out p. 705 alone: 162/178 = 91.01%); sure + probable 1,169/1,190 (98.24%; 51 P, 0 R, 21 U). Two phantom non-cipher tokens from v2 (699.5 <x> and 701.11 <...>) removed after R0000422 image check. Lit. L not counted (existing decipherment)."
   }
 }
