@@ -1,0 +1,247 @@
+{
+ "schema_version": 1,
+ "target": "charisius1658",
+ "title": "Frederik III to his envoy at The Hague, \"Duplicat 2\", about 1-10 February 1658 (Rigsarkivet, TKUA Chiffer, unit 260610, images 129-130): decoded in part with the key of Charisius's despatches, not read",
+ "documents": [
+  {
+   "id": "tkua-260610-img129-130",
+   "read": "not read",
+   "shelfmark": "Rigsarkivet (Copenhagen), Tyske Kancelli, Udenrigske Afdeling (TKUA), Almindelig del 3 nr. 112 'Chiffer', Arkivalieronline unit 260610, images 129-130 (ids 48691604-48691605); second copy of the first page, image 238 (id 48691713)",
+   "date": "undated; about 1-10 February 1658 (old style) by the content",
+   "year": 1658,
+   "country": "Denmark",
+   "route": "Frederik III (Copenhagen) -> his envoy to the States General, probably Peder Charisius (The Hague)",
+   "places": {
+    "from": "Copenhagen",
+    "to": "The Hague"
+   },
+   "language": "Danish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "none on the pages; the chancery's registers were not checked"
+   },
+   "length": {
+    "tokens": 546,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Arkivalieronline scans (free access)",
+    "image_quality": "good",
+    "notes": "Three AI passes: images 129-130; image 238 with 130; images 129-130 again on neutral crops by an agent that knew neither key nor subject. They agree but for a few marked alternatives. No person has checked them."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic",
+   "nomenclator"
+  ],
+  "summary": "Numbers. An index number picks one of three rows of one 24-letter alphabet moved by one place (1-3, a = 5; 35-38, a = 4; 30-33 and 39, b = 4 and a = 34) and holds until the next; numbers from 57 to 1928 are a word list in rough alphabetical order. The letter o-slash has its own cell in each row.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-4",
+   "separation": "mixed"
+  },
+  "distinct_symbols": 104,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "names",
+    "places"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "No entry in the catalogue, leads, targets, pull requests or issues. Thurloe vol. 6 has letters on the same event, not this one. Becker's Samlinger, Aitzema and the chancery's registers were not checked.",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Brice Dudout set the task and the rules; no person has checked the transcription or the reading.",
+  "tools": [
+   "Python scripts in work/"
+  ],
+  "models": [
+   "Claude Opus 5.6"
+  ],
+  "sessions": 2,
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "Images 129-130 and 238 transcribed by two agents; compared.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Protocol hashed first: 15 letter tables of the register in unit 260610 and key K3 of krag1660 tried on the letter. Best -4.182; 984 of 5000 shuffled draws as good. No fit.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "solver",
+   "technique": [
+    "hill climbing"
+   ],
+   "what": "Exploration outside the protocol: the letters solved from the ciphertext alone as shifted alphabets chosen by index numbers, -2.274 against -3.363 for the best of 10 solves of shuffled numbers; 49 of 58 words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "sibling key",
+   "what": "Key v3 of Charisius's despatches of 1659-60 (research/dudout_leads_2026-12-04_charisius1659), built from the glosses of the time, found to be the same cipher; it gives the letters and 43 of the 123 codes.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Second protocol, hashed before a third transcription was read. Key v3 as filed: -2.371 against a best of -3.765 in 5000 shuffled alphabets. Search on one half scored on the other: -2.154 and -2.747 against -3.852 and -3.917 for the best of 200 shuffled texts. The letter had been decoded before; the key had not used it.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "o-slash cells found; 19 code values proposed from the sentence and the alphabetical order; date and van Beuningen identified. 98 of 181 cipher words sure, 42 probable, 41 open.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "The 19 context values, hashed first, against the period glosses of unit 261383 listed by an agent that did not know them. 3 codes occur: 1122 macht and 1892 wed confirmed, 522 er withdrawn (gloss read \"en\", probable); 16 not observed. 0.23 % of 10,000 shuffles do as well. Now 102 of 181 cipher words sure, 36 probable, 43 open.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The letters were first solved from the ciphertext alone; the key of the sister despatches of 1659-60, rebuilt earlier from glosses of the time, was then found to be the same and gives the letters and 43 codes. Two more code values proposed from context were then found in period glosses; 16 rest on context only.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected",
+   "sender or date identified"
+  ],
+  "fraction_read": 0.564,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "NOTES.md: 102 of 181 cipher words sure (55 of 58 in letters, 47 of 123 codes); 36 probable; 43 open.",
+  "verification": [
+   "statistical test",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-22",
+   "verdict": "pass",
+   "file": "work/second_test/RESULT-2.txt",
+   "notes": "Contributor's own test, letters only, hashed locally and run after the letter had been decoded; of the codes added here, 2 were found in period glosses, 1 was withdrawn and 16 have no test (work/gloss_check)."
+  },
+  "codes_open": {
+   "open": 36,
+   "total": 69,
+   "tokens_open": 41
+  },
+  "notes": "Decoded, not read. No reading_review.",
+  "gaps": [
+   {
+    "item": "41 code places with no value",
+    "blocker": "workable"
+   },
+   {
+    "item": "16 code values proposed from context only",
+    "blocker": "workable"
+   },
+   {
+    "item": "clear copy in the chancery's registers, not looked for",
+    "blocker": "needs-physical-access"
+   }
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-22",
+    "note": "With AI agents (Claude Opus 5.6): three transcription passes."
+   },
+   {
+    "who": "dudout",
+    "role": "identification",
+    "date": "2026-12-22",
+    "note": "With AI agents (Claude Opus 5.6): identification of the key (v3), date and addressee."
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "date": "2026-12-22",
+    "note": "Partial reading with the existing key v3; the letter is classed not read. No new cipher is claimed."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1659-1660",
+    "note": "The Danish chancery's interlinear glosses on Charisius's despatches (unit 261383), from which key v3 was built."
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "targets/biermann1675/keyhunt.md, the survey of unit 260610, had noted these pages."
+   }
+  ],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "tkua-260610-img129-130",
+    "label": "Frederik III to his envoy at The Hague, about 1-10 February 1658",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "da",
+    "state": "decoded, not read",
+    "cipher_words": 181,
+    "holes": 43,
+    "summary": "The enemy has crossed the ice and taken Funen. The envoy is to ask the States General for help without delay, for orders to their ambassador van Beuningen in Copenhagen to pay out money on the States' credit, and to press Amsterdam."
+   }
+  ]
+ }
+}
