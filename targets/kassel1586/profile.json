@@ -1,0 +1,170 @@
+{
+ "schema_version": 1,
+ "target": "kassel1586",
+ "title": "Greek-script alchemical cipher notes in Kassel, UB, 4° Ms. chem. 60[3,3, ff. *1r, 22r, 39v, 43r (c. 1586; catalogue 11861)",
+ "documents": [
+  {
+   "id": "notes_4ff",
+   "read": "read in part",
+   "shelfmark": "Universitätsbibliothek Kassel, 4° Ms. chem. 60[3,3, ff. *1r, 22r, 39v, 43r (ORKA images 3, 49, 84, 91)",
+   "year": 1586,
+   "date": "c. 1586",
+   "route": "Kassel workshop notebook",
+   "places": {
+    "from": "Kassel",
+    "to": "Kassel"
+   },
+   "country": "Holy Roman Empire",
+   "language": "German",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the four leaves or in Broszinski (2011). Clear German alchemical recipes on ff. 22r, 39v, and 43r treat the same subjects."
+   },
+   "length": {
+    "tokens": 138,
+    "distinct": 20,
+    "unit": "symbols",
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Transcribed directly from native-resolution ORKA Kassel IIIF crops of images 3 (*1r), 49 (22r), 84 (39v), and 91 (43r), with 2x micro-zoom inspection of f. 39v.",
+    "image_quality": "good",
+    "notes": "138 cipher letter signs across 19 distinct sign types (20 surface tokens counting alpha? alongside alpha), plus clear Arabic numerals (2, 3) and alchemical planet symbols (☿, ♃)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "polyphonic"
+  ],
+  "summary": "Greek-derived cursive substitution alphabet (19 sign types on 138 signs, IC 0.0747) with non-standard letter assignments (double-barred pi_dbl = m, single-bar pi = p, crescent c_hook = c, three-loop xi = z) and one positional polyphone (Greek chi = h in th/ch and initial f in flissen/feur/fleucht, while phi = medial/final f). Written with word spacing and alchemical symbols (☿, ♃).",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 19,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "where": "Checked Broszinski (2011) via Handschriftenportal, DDB, DECODE harvest, Cryptiana, Lasry GL.htm, Lang/Zotov/Piorko HistoCrypt survey, and dbourdeau/cyphersolver issues/PRs/targets on 23 Dec 2026: no prior reading found.",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Jakub Frąckiewicz (@KubaFracek) directed the search, cipher selection, and submission.",
+  "models": [
+   "Gemini (Google DeepMind), 23 Dec 2026: inspected native ORKA IIIF crops of all four folios, transcribed all 138 cipher signs, identified the Greek-derived substitution including pi_dbl = m and polyphonic chi = h/f, wrote decode.py and control_test.py, and drafted reading_de.md, translation_en.md, and NOTES.md."
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Located all four catalogued folios in ORKA manifest 1542707700419 (images 3, 49, 84, 91), fetched native-resolution IIIF crops and 2x micro-zooms of f. 39v, and transcribed all 138 cipher signs across 32 word groups.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "hypothesis",
+   "what": "Identified Greek-derived letter values across all four notes, distinguishing single-bar pi (p in kopfer) from double-barred pi_dbl (m in metalen, mach, nimer), left-facing c_hook (c in ch), three-loop xi (z in saltz, zu), and positional polyphone chi (h in th/ch, word-initial f in flissen, feur, fleucht).",
+   "result": "worked",
+   "technique": [
+    "manual reconstruction",
+    "repeat/pattern analysis"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "what": "Ran offline 2,000-permutation control (control_test.py) against lang/lexicons/de.json.gz on the 31 mapped words: strict 1:1 key (chi=h) achieves 23/31 hits (z = +11.61) and 4-gram LM z = +10.71 (0/2000 beats); with positional initial chi=f, 25/31 hits (z = +12.71) and 4-gram LM z = +11.18 (0/2000 beats, p < 0.0005).",
+   "result": "worked",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ]
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-23",
+   "verdict": "pass",
+   "notes": "Offline 2,000-permutation control against lang/lexicons/de.json.gz (control_test.py): strict 1:1 LM z = +10.71 / hits z = +11.61; positional chi->f(init) LM z = +11.18 / hits z = +12.71 (0/2000 beats, p < 0.0005)."
+  },
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The Greek-derived substitution alphabet (including non-standard pi_dbl = m, c_hook = c, xi = z, and polyphonic chi = h/f) was recovered directly from the four ciphered notes without any key sheet or decipherment.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "provenance": "contributed",
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "credits": [
+   {
+    "who": "kubafracek",
+    "role": "solution",
+    "note": "ciphertext-only break of all four Kassel 60[3,3 cipher notes, native IIIF transcription, offline permutation control, reading, and English translation (catalogue #11861, with Gemini)",
+    "date": "2026-12-23"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "f. 39v L2 last word (xi upsilon alpha? chi, raw zua?h)",
+    "blocker": "no-key-material",
+    "detail": "Reads zua?h / zuaf / zuoch in context ('das ander [?zuah] ... under ein ander'); uncertain dialectal spelling and polyphonic final chi."
+   },
+   {
+    "item": "f. 39v L3 first word (psi alpha sigma, raw [psi]as)",
+    "blocker": "too-short",
+    "detail": "Greek psi is a hapax across all four catalogued notes; unresolved without another occurrence in the volume."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "notes_4ff",
+    "language": "de",
+    "state": "read in part",
+    "summary": "Four alchemical cipher notes in the same Greek-derived hand across Kassel 4° Ms. chem. 60[3,3: proportion note on f. *1r (tincture 2 parts, copper 3 parts), marginal tag on f. 22r (salt upon metals), alloy/amalgam note on f. 39v (3 parts copper, 1 part mercury and tin, melt copper and combine together), and mercury-fixation tag on f. 43r (to make mercury never flee the fire).",
+    "read_share": 0.9375,
+    "cipher_words": 32,
+    "holes": 2,
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_de.md",
+    "translation": "translation_en.md"
+   }
+  ],
+  "key_file": [
+   "key.tsv"
+  ],
+  "fraction_read": 0.9375,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading_de.md",
+  "first_break": true
+ }
+}
