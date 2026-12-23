@@ -169,6 +169,43 @@
    "kind": "literature search",
    "what": "Vajda, de Slane, Holmyard 1926, Casanova 1921 (whole article), Brockelmann, Hajji Khalifa: no study of 2703. Ullmann, Sezgin, Canteins, Coulon not opened.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Princeton Garrett 598Y f. 171v and Garrett 52B f. 30r: the same alphabet 'of the Epistles of the Brethren of Purity'; 598Y names a treatise of Dhu'l-Nun al-Misri as the source. Six more 2703 keys matched to Garrett 52B.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "solver",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "116 alphabets (2703 and Garrett 52B ff. 26r-30v) tried by shape on BnF Arabe 6139, 2765 and Berlin or. oct. 3629 f. 1a: none better than random sign sets. Control weak.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "hypothesis",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "The Nabati line of f. 5v searched in 777,686 classical verses with tolerance for dots: nothing above shuffled lines; 8 of 8 planted damaged verses found.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "literature search",
+   "technique": [
+    "other"
+   ],
+   "what": "Passages in signs looked for in machine-read prints of the Epistles, the Jami'at al-jami'a and Casanova 1898: none found. Paris copies of the Epistles not opened (server quota).",
+   "result": "failed"
   }
  ],
  "outcome": {

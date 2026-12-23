@@ -38,7 +38,7 @@
   "types": [
    "undetermined"
   ],
-  "summary": "8 lines of angular signs in dash- and dot-divided groups, the lower lines inside a ruled frame; 36 shape classes on the second reading, dominated by upright stems with a foot to the left (J) or right (L), long headed bars, solid blobs, boxes and brackets; system, language and direction not established (right-to-left probable from margins and ink pooling).",
+  "summary": "Not a cipher: semi-square Hebrew letters seen turned top to bottom (23 Dec 2026). Before that: 8 lines of angular signs in dash- and dot-divided groups, the lower lines inside a ruled frame; 36 shape classes on the second reading, dominated by upright stems with a foot to the left (J) or right (L), long headed bars, solid blobs, boxes and brackets; system, language and direction not established (right-to-left probable from margins and ink pooling).",
   "symbol_kind": "symbols",
   "distinct_symbols": 36,
   "diacritics": {
@@ -78,11 +78,12 @@
    "lang/ n-gram models"
   ],
   "models": [
-   "claude-sonnet-5-5"
+   "claude-sonnet-5-5",
+   "claude-opus-5-6"
   ],
-  "sessions": 2,
+  "sessions": 3,
   "first_date": "2026-11-24",
-  "last_date": "2026-11-24"
+  "last_date": "2026-12-23"
  },
  "solution": [
   {
@@ -263,21 +264,39 @@
    ],
    "what": "Viewed nine neighbouring leaves (K5.7, K24.19, K24.23, K24.24, Misc.10.60, 11.91, 22.218, ENA 3207.17, CUL Or.1080 J277) and scanned PGP records 32670-32708: none shares the K24.37 sign set or carries a sign table; K24.19/23/24/37 are the only cipher or mystery leaves in box K24. Bohak 2010 and 2011 not accessed (proof-of-work check); no Syriac, Coptic, Samaritan or Ibn Wahshiyya tables found to test.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "hypothesis",
+   "technique": [
+    "other"
+   ],
+   "what": "Photograph flipped top to bottom (earlier flips were left to right only): the signs are semi-square Hebrew letters, read right to left from the ruled margin. Words seen: Israel, 'from their limbs', 'the plague of the Egyptians', 'their lips'.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Two separate model readers given the turned lines without our words: both call it Hebrew letters read right to left and both read 'Israel' at the same place; one also reads 'from their limbs' and, less surely, 'their lips' and 'the plague of the Egyptians'. No sentence.",
+   "result": "partial"
   }
  ],
  "outcome": {
-  "method": "not solved",
-  "method_basis": "No reading: the system is not identified; a sign-level transcription (36 shape classes, 209 signs) exists, but monoalphabetic language-model attacks on it score within the range of shuffled controls.",
+  "method": "not applicable",
+  "method_basis": "Not a cipher: plain Hebrew letters on a sheet that shows them turned top to bottom, as the Princeton Geniza Project had suspected (mirror-image Hebrew). Only single words are read.",
   "contribution": [
    "transcription"
   ],
-  "class": "not read",
+  "class": "not a cipher",
   "fraction_read": 0,
   "verification": [
-   "none"
+   "independent verification"
   ],
-  "key": "none",
-  "notes": "In progress. Sign-level transcription done twice (second attempt of 24 Nov 2026); doubtful signs listed in doubts.txt; the next test is a blind third reading and Hebrew-letter candidate sets per class.",
+  "key": "not applicable",
+  "notes": "The text itself is not read as sentences; needs a reader of Geniza Hebrew. Checked by two model readers only.",
   "gaps": []
  }
 }

@@ -91,7 +91,7 @@ Seen on the images, not transcribed in full. Credit: Princeton University Librar
   2703 has the same names in worse shape and turns Apollo into "Apollonius the sage".
 - **The headings speak in the first person** (ff. 26r-30v): "scripts with which *we solved* something of the science of al-talab / alchemy / perfumes / the Names / the spirits". 2703 mostly has "was broken". F. 40v closes: "finished are the scripts with which we solved all the books". So the row keys are presented as the results of someone's work on enciphered books.
 - **Some headings name books** (ff. 27r, 30r-30v): Jabir b. Hayyan; the Epistles of the Brethren of Purity (رسايل اخوان الصفا); al-Khwarizmi's secrets; the Banu Musa's Devices; al-Mas'udi's *Bada'i' al-asrar*; the *Jawahir al-ahjar* of Hermes; two more not read safely. 2703 does not have these names.
-- Two keys compared by eye are the same in both: 2703 f. 37r = Garrett f. 28v (perfumes), and 2703 f. 37v = Garrett f. 29r, which puts it under the Names. The others were not matched one by one.
+- Two keys compared by eye are the same in both: 2703 f. 37r = Garrett f. 28v (perfumes), and 2703 f. 37v = Garrett f. 29r, which puts it under the Names. Six more are in "Leads followed up" below.
 - It has 24 more alphabets (ff. 1v-21r) and about 20 "scripts of simiya" without letter values (ff. 41r-45v). It has the signs of the four secretarial pens but not the four verses.
 
 ## Literature
@@ -112,11 +112,45 @@ All 85 keys cut at that point (without ff. 8v-9v) were compared by shape, with s
 | BnF Arabe 2357, incense cipher (104 signs with values) | no key agrees, best z 2.4 of 85 |
 | Al-'Iraqi's own secret alphabet (Casanova's table, p. 55) and Hammer's David alphabet, looked for among the keys | not in the book, best z 2.0 and 2.1 |
 
-Still worth trying: the tablet of 6139 against the alphabets of 2340, 2726, 6805 and Garrett 52B ff. 1v-21r; Garrett's named keys (Brethren of Purity, Mas'udi, Hermes' Book of Stones) on copies of those books that have passages in signs; the three swap verses and the Enoch swap on any short Arabic text in plain letters that makes no sense; the f. 43v word signs on alchemical books with rows of signs.
+## Leads followed up, 23 Dec 2026 (second session)
+**The key "of the Epistles of the Brethren of Purity" is in two Princeton manuscripts, and one of them names the source.**
+- Garrett 52B f. 30r and Garrett 598Y f. 171v (the catalogue's "171b"; notebook of Abu'l-Tayyib al-Ghazzi, 1010 H / 1601-2) have the same alphabet, letter for letter by eye, apart from slips in a few signs (`images/princeton_ikhwan_key_two_copies.jpg`; Princeton University Library).
+  Princeton's catalogue already lists both; that they are the same key was not found stated anywhere.
+- Right under it 598Y has: "copied from the treatise of Dhu'l-Nun al-Misri al-Ikhmimi called *Bur' al-asqam* [the title is badly written] on the uncovering of the sciences of the scripts, and in it also ...". So the key seems to come from the book known as
+  *Hall al-rumuz wa-bur' al-asqam fi kashf usul al-lughat wa'l-aqlam*, ascribed to Dhu'l-Nun (d. 245 H), said to hold about 200 scripts; the Damascus academy got a copy on film in 1991 (secondary Arabic web sources; the book was not seen). **It is the best candidate for the source behind 2703 and Garrett 52B**, next to al-'Iraqi's lost book. Not shown.
+- No passage in this script was found in the Epistles: the Beirut print (four volumes, machine-read text), the *Jami'at al-jami'a* (ed. Tamir, same) and the English edition of the epistle on magic were searched for words about signs, scripts and ciphers. Poor machine text, so a weak test.
+  The Paris copies of the Epistles (Arabe 2303-2306, 2309, 6000, 6647-6648) were not opened: the BnF server was over its quota. Casanova's notice of 2309 (JA 1898) mentions no signs.
+- No copy with signs was found of the Banu Musa's *Devices*, al-Mas'udi's *Bada'i'* or Hermes' book of stones (three web searches).
+
+**Garrett's row keys cut and compared with 2703** (31 keys of ff. 26r-30v, by script; about one sign in ten is cut wrongly, so they are not published here). Same key in both, by shape and then by eye:
+| 2703 | Garrett 52B |
+|---|---|
+| f. 26r (alchemy) | ff. 27r-27v (alchemy) |
+| f. 27v (alchemy) | f. 27v (alchemy) |
+| f. 29r (al-talab) | ff. 26v-27r (alchemy) |
+| f. 29v ("by Jabir") | f. 27r ("for Jabir b. Hayyan") |
+| f. 37v (perfumes) | f. 29r (the Names) |
+| f. 38r (the Names) | f. 29r (the Names) |
+F. 37r = Garrett f. 28v was seen before. F. 52v of 2703, which has no name, shares about ten signs with the Brethren key; a relative at most.
+
+**Keys tried on unread sign texts**, now 116 alphabets, against random sets of 28 signs:
+| Text | Result |
+|---|---|
+| BnF Arabe 6139, tablet | best 0.688, chance reaches 0.704: no fit |
+| BnF Arabe 2765, view 112 | best 0.644, chance reaches 0.647: no fit |
+| Berlin or. oct. 3629 f. 1a (`targets/dani1217`) | best 0.702, chance reaches 0.706: no fit |
+| Control: the 598Y key against all 116 | the Garrett Brethren key comes first (0.662), but the next is 0.653, so the test is weak |
+| Cambridge T-S K24.24 | not a cipher: Coptic numerals, read by Alan Elbaum (`targets/tsk2424`) |
+| Cambridge T-S K24.37 | not a cipher: Hebrew turned top to bottom (`targets/tsk2437`) |
+| Aix, Roux 35c f. 26v | not tried: already judged ordinary letters (`targets/roux1478`), and Nakala is closed until 4 January 2027 |
+
+**The Nabati line again.** Both readings were searched in 777,686 classical verses (`ar-classical-poetry`), allowing for wrong dots. Best 18.1 and 16.0; shuffled lines reach 17.9 and 18.6. Eight planted verses with about 30% damage were all found. So the verse is not in that corpus, or our reading is worse than 30% wrong.
+
+Still worth trying: the Dhu'l-Nun book, if a copy can be read online; the Paris copies of the Epistles; the three swap verses and the Enoch swap on any short Arabic text in plain letters that makes no sense; the f. 43v word signs on alchemical books with rows of signs.
 
 ## Remaining gaps
-- f. 5v, the Nabati line (about 45 letters) - blocker: no-key-material; two independent readings agree on most big letters, but it matches no known verse, and Garrett 52B has the Nabati signs without the line
-- Garrett 52B, its other keys - blocker: not-attempted; outside this task (another manuscript); not cut or matched to 2703 one by one
+- f. 5v, the Nabati line (about 45 letters) - blocker: no-key-material; two independent readings agree on most big letters, but it matches no known verse and none of 777,686 classical verses, and Garrett 52B has the Nabati signs without the line
+- Garrett 52B, ff. 1v-21r and 41r-45v - blocker: not-attempted; outside this task (another manuscript); only ff. 26r-30v were cut and matched
 - f. 36v, four of the 14 pairs - blocker: illegible; the dots of the names are missing or contradict each other in both copies
 
 ## Escalation

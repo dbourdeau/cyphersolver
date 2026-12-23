@@ -2,6 +2,29 @@
 
 Status: in progress
 
+## 23 Dec 2026: it is Hebrew, turned top to bottom; not a cipher
+
+**Flip the photograph top to bottom (not left to right) and the signs stand as ordinary semi-square Hebrew letters**, read right to left from the
+ruled margin (`turn.py` fetches and turns the eight lines). The common "stem with a foot to the left" is resh / dalet / vav, the box is final mem, the bracket
+kaf or bet, the "K" shape alef. The earlier flip tests here were left to right only. The Princeton Geniza Project already said "might be mirror-image Hebrew script":
+that was right, and the sheet is the mirror image over the horizontal axis. An offset from a wet facing page would do this; that is a guess, not shown.
+
+Two fresh readers (model agents, separate folders, given only the turned lines, not told that they had been turned). One was told the writing "is thought to be Hebrew"
+but might make no sense; the other "called a cipher, an invented script, and Hebrew; decide". Both read Hebrew letters from right to left and both have ישראל at the same place.
+The second thought some letters might be altered on purpose, and asked whether the picture was flipped.
+Turned line 1 is the lowest line of the photograph.
+
+| Turned line | Words | How sure |
+|---|---|---|
+| 2 | ישראל, "Israel"; later perhaps אברהם | Israel: both readers and this session. Abraham: one reader; the resh is lost in the crease |
+| 3 | שפתיהם, "their lips"; ends מאבריהם, "from their limbs" | "limbs": one reader and this session, letters clear; "lips": the first letter is rubbed |
+| 4 | מכת המצרים, "the blow (plague) of the Egyptians"; the string (ח)י - מכת comes twice | this session; one reader, low to medium; the other read the same shapes without a word |
+| 5 | (י)שראל | both readers; the yod is not visible |
+| 1, 6, 7 | אלהים, הלילה, ירושלים | one reader only, medium at best; not relied on |
+
+No sentence is read and no source text is found. A prayer, a poem on the Exodus, or a curse or healing text would all fit these words; nothing decides it.
+The page needs a reader of Geniza Hebrew. No Hebraist has checked any of this. Everything below was written before this and treats the signs as an unknown script.
+
 Cambridge University Library, Taylor-Schechter K24.37 (Princeton Geniza Project id 32699). Undated paper leaf, eight lines of angular signs on the
 recto (CUDL image 1), the verso (image 2) blank except for a faint mirrored ink offset. PGP: "Fragment with mysterious writing on it. It might be
 mirror-image Hebrew script. Needs examination." No tags, no transcription, no bibliography, no related documents; entered by Alan Elbaum in 2021.
@@ -134,7 +157,8 @@ that the leaves were shelved together.)
 - lost zones: line 6 hole 2555-2830, lines 3 and 7 about 260 px each, line 8 left of x 2150, line 2 right of x 3900 - blocker: illegible, physically lost
 - the class inventory rests on one reader: pass 2 re-viewed lines 5-8 with memory of pass 1 - blocker: needs a second human or model reader working blind
 - any key or plaintext: none known - blocker: no-key-material; no matching published key
-- the script's identity (invented, or mirrored/stylised Hebrew) - blocker: no-key-material; needs a letter-by-letter comparison and, if possible, the editors' opinion
+- the script's identity: settled 23 Dec 2026 (Hebrew, turned top to bottom)
+- the running text: only single words are read - blocker: workable; a fresh letter-by-letter transcription of the turned lines, then a search in liturgical and magical texts, and a reader of Geniza Hebrew
 
 ## Escalation
 
