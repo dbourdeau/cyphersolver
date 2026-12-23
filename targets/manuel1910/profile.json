@@ -107,7 +107,7 @@
     "by": "llm from images",
     "source": "DigitArq images PT-TT-CAM-M13_m0021.jpg, _m0022.jpg (by hand, Modelo 72)",
     "corrections": 2,
-    "notes": "One reading from the image, not independently re-checked; the receiver's stroke through the third digit of each group makes some digits doubtful (marked ?). 54 items + 18 clear words = 72 = the form's word count. Against the first pass (15 groups of m0021 only): adds 4965? and 89864? at the start, reads 39644 (not 37644), and adds the 37 items of sheet 2 (m0022).",
+    "notes": "One reading from the image, not independently re-checked; the receiver's stroke through the third digit of each group makes some digits doubtful (marked ?). 54 items + 18 clear words = 72 = the form's word count. Against the first pass (15 groups of m0021 only): adds 49105 (first read as 4965) and 89864? at the start, reads 39644 (not 37644), and adds the 37 items of sheet 2 (m0022).",
     "image_quality": "fair"
    }
   }
@@ -207,9 +207,9 @@
  ],
  "outcome": {
   "class": "not read",
-  "key": "none",
+  "key": "partial",
   "method": "not solved",
-  "method_basis": "No decode of the time and no codebook; the groups are transcribed and the repeats listed.",
+  "method_basis": "No decode of these telegrams and no codebook; the groups are transcribed and the repeats listed. Nine values seen on glossed telegrams of May 1910 in the same code (PT/TT/CAM/M05).",
   "contribution": [
    "transcription",
    "sender or date identified",
@@ -217,7 +217,7 @@
   ],
   "fraction_read": 0.0,
   "fraction_read_method": "measured",
-  "fraction_read_source": "documents[].length: 0 of 93 items have a value.",
+  "fraction_read_source": "documents[].length: no word of the 93 items is counted as read; nine groups have a value from PT/TT/CAM/M05.",
   "verification": [
    "none"
   ],
@@ -245,8 +245,8 @@
   "gaps": [
    {
     "item": "all 93 items of the three telegrams",
-    "blocker": "no-key-material",
-    "detail": "no decode in M13 and no codebook found; the shared opening run is a possible crib only if a decode turns up"
+    "blocker": "workable",
+    "detail": "no decode in M13 and no codebook found; glossed telegrams of May 1910 in the same code (PT/TT/CAM/M05, issue #3316) give nine checked values; more are to be collected"
    }
   ],
   "notes": "Contributed by WAINUT (catalogue 408). The catalogue's 'some in cipher' concerns only the three telegrams; the letters of M13 are in clear."
