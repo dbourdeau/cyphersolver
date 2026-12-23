@@ -1,0 +1,405 @@
+{
+  "schema_version": 1,
+  "system": {
+    "types": [
+      "homophonic",
+      "nomenclator"
+    ],
+    "summary": "The key of fersen1677 (Viktor Kvant, issue #1566): two-digit homophonic letters, nulls (7, 8, 9 and groups ending in 0 or 1) and three-digit code words. Groups 392 and above fit no word and are read as nulls (probable).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 184,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true,
+      "kinds": [
+        "common words",
+        "names",
+        "places"
+      ]
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "unknown",
+    "word_division": "separator symbol",
+    "digit_groups": {
+      "width": "1-3",
+      "separation": "dots"
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "partial",
+      "where": "The letter of 13 July is deciphered between the lines, and the first words of 17 July. No printed edition found; older Scanian War editions were not searched.",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "transcription"
+    ],
+    "attack": "published key",
+    "tools": [
+      "replay.py with docs/_replay.py"
+    ],
+    "human_role": "Gustav Fagerlind (contributor) chose the letters and directed Claude (AI), which transcribed, applied the key, read and translated.",
+    "models": [
+      "Claude (Anthropic)"
+    ],
+    "first_date": "2026-12-22",
+    "last_date": "2026-12-23"
+  },
+  "target": "fersen1676",
+  "title": "Fabian von Fersen to Karl XI from Malmö, 10-19 July 1676: five letters in the key of fersen1677 (Riksarkivet R0003389)",
+  "documents": [
+    {
+      "id": "0710",
+      "read": "read in part",
+      "shelfmark": "Stockholm, Riksarkivet, SE/RA/1134/12/1/7 (image series R0003389), image 115R",
+      "date": "Malmö, 10 July 1676",
+      "year": 1676,
+      "country": "Sweden",
+      "route": "Fabian von Fersen (Malmö) -> Karl XI",
+      "places": {
+        "from": "Malmö",
+        "to": "unknown"
+      },
+      "language": "German",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "None: the cipher spans carry no decipherment; clear passages of the letter run between them.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 1221,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_0710.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "good",
+        "notes": "One reading, compared once line by line with the enlarged image. No second independent transcription."
+      }
+    },
+    {
+      "id": "0711",
+      "read": "read in part",
+      "shelfmark": "Stockholm, Riksarkivet, SE/RA/1134/12/1/7 (image series R0003389), image 116R",
+      "date": "Malmö, 11 July 1676",
+      "year": 1676,
+      "country": "Sweden",
+      "route": "Fabian von Fersen (Malmö) -> Karl XI",
+      "places": {
+        "from": "Malmö",
+        "to": "unknown"
+      },
+      "language": "German",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "None: the cipher spans carry no decipherment; clear passages of the letter run between them.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 637,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_0711.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "good",
+        "notes": "One reading, compared once line by line with the enlarged image. No second independent transcription."
+      }
+    },
+    {
+      "id": "0711dup",
+      "read": "read in part",
+      "shelfmark": "Stockholm, Riksarkivet, SE/RA/1134/12/1/7 (image series R0003389), image 117R",
+      "date": "Malmö, 11 July 1676",
+      "year": 1676,
+      "country": "Sweden",
+      "route": "Fabian von Fersen (Malmö) -> Karl XI",
+      "places": {
+        "from": "Malmö",
+        "to": "unknown"
+      },
+      "language": "German",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "None: the cipher spans carry no decipherment; clear passages of the letter run between them.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 602,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_0711dup.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "good",
+        "notes": "One reading, compared once line by line with the enlarged image. No second independent transcription."
+      }
+    },
+    {
+      "id": "0713",
+      "read": "read in part",
+      "shelfmark": "Stockholm, Riksarkivet, SE/RA/1134/12/1/7 (image series R0003389), image 118R, 119L",
+      "date": "Malmö, 13 July 1676",
+      "year": 1676,
+      "country": "Sweden",
+      "route": "Fabian von Fersen (Malmö) -> Karl XI",
+      "places": {
+        "from": "Malmö",
+        "to": "unknown"
+      },
+      "language": "German",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "Decipherment of the time between the lines, over almost all of the cipher; the leaf is damaged at the foot of 118R and the head of 119L.",
+        "partial": true
+      },
+      "length": {
+        "tokens": 1652,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_0713.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "notes": "Read once against the interlinear decipherment and once more line by line. No second independent transcription."
+      }
+    },
+    {
+      "id": "0717",
+      "read": "read in part",
+      "shelfmark": "Stockholm, Riksarkivet, SE/RA/1134/12/1/7 (image series R0003389), image 120L, 119R",
+      "date": "Malmö, 17 July 1676",
+      "year": 1676,
+      "country": "Sweden",
+      "route": "Fabian von Fersen (Malmö) -> Karl XI",
+      "places": {
+        "from": "Malmö",
+        "to": "unknown"
+      },
+      "language": "German",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "Decipherment of the time over the first eleven cipher words only (120L L02-L04).",
+        "partial": true
+      },
+      "length": {
+        "tokens": 1873,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_0717.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "good",
+        "notes": "One reading, compared once line by line with the enlarged image. No second independent transcription."
+      }
+    },
+    {
+      "id": "0719",
+      "read": "read in part",
+      "shelfmark": "Stockholm, Riksarkivet, SE/RA/1134/12/1/7 (image series R0003389), image 120R, 121L",
+      "date": "Malmö, 19 July 1676",
+      "year": 1676,
+      "country": "Sweden",
+      "route": "Fabian von Fersen (Malmö) -> Karl XI",
+      "places": {
+        "from": "Malmö",
+        "to": "unknown"
+      },
+      "language": "German",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "None: the cipher spans carry no decipherment; clear passages of the letter run between them.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 651,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_0719.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "good",
+        "notes": "One reading, compared once line by line with the enlarged image. No second independent transcription."
+      }
+    }
+  ],
+  "solution": [
+    {
+      "date": "2026-12-22",
+      "kind": "transcription",
+      "what": "Six leaves transcribed from the images by Claude (AI) and compared once line by line.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "reading",
+      "what": "Viktor Kvant's key of June 1677 (issue #1566) applied unchanged for letters and nulls; code words corrected and added from the decipherments of July 1676, from the two copies of 11 July, and, marked probable, from context.",
+      "technique": [
+        "key matching",
+        "contextual inference"
+      ],
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "not applicable",
+    "method": "read with known key",
+    "method_basis": "Kvant's key of 1677, with codes corrected and added from the decipherments of the time.",
+    "first_break": false,
+    "contribution": [
+      "transcription",
+      "key extended or corrected"
+    ],
+    "verification": [
+      "key confirms",
+      "contemporary decipherment"
+    ],
+    "provenance": "contributed",
+    "fraction_read": 0.894,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "credits": [
+      {
+        "who": "kvant",
+        "role": "key or decipherment used",
+        "note": "the key of June 1677",
+        "date": "2026-12-09",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/1566"
+      },
+      {
+        "who": "fagerlind",
+        "role": "solution",
+        "note": "transcription, code words, readings and translations, with Claude (AI)",
+        "date": "2026-12-22",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/3202"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "0710",
+        "label": "Malmö, 10 July 1676 (115R)",
+        "transcription": "transcription_0710.txt",
+        "decryption": "decryption_0710.txt",
+        "reading": "reading_0710.txt",
+        "translation": "translation_0710.txt",
+        "language": "de",
+        "state": "read in part",
+        "clear_markup": "⟨⟩",
+        "read_share": 0.896,
+        "cipher_words": 241,
+        "holes": 25,
+        "summary": "Reports that the peasants are hostile, that 600 horse and dragoons lie in Lund with the bishop and other Danish partisans, that the moats of Malmö are dry and over 300 men sick; asks that Holland or England be won by advantageous terms; the enemy, 4,000 strong at Ystad, is building bulwarks."
+      },
+      {
+        "doc": "0711",
+        "label": "Malmö, 11 July 1676 (116R)",
+        "transcription": "transcription_0711.txt",
+        "decryption": "decryption_0711.txt",
+        "reading": "reading_0711.txt",
+        "translation": "translation_0711.txt",
+        "language": "de",
+        "state": "read in part",
+        "clear_markup": "⟨⟩",
+        "read_share": 0.853,
+        "cipher_words": 143,
+        "holes": 21,
+        "summary": "Two students report that the town of Landskrona was taken the night before and that the garrison is in the castle; German (Brunswick) troops are to cross; the officers of Malmö are ill or unfit."
+      },
+      {
+        "doc": "0711dup",
+        "label": "Malmö, 11 July 1676 (duplicate) (117R)",
+        "transcription": "transcription_0711dup.txt",
+        "decryption": "decryption_0711dup.txt",
+        "reading": "reading_0711dup.txt",
+        "translation": "translation_0711dup.txt",
+        "language": "de",
+        "state": "read in part",
+        "clear_markup": "⟨⟩",
+        "read_share": 0.909,
+        "cipher_words": 143,
+        "holes": 13,
+        "summary": "Second copy of the letter of 11 July in other numbers. It spells out words that the first copy writes as codes, and the reverse, and so proves 112 auch, 118 uns, 128 wird and 367 Volck."
+      },
+      {
+        "doc": "0713",
+        "label": "Malmö, 13 July 1676 (118R, 119L)",
+        "transcription": "transcription_0713.txt",
+        "decryption": "decryption_0713.txt",
+        "reading": "reading_0713.txt",
+        "translation": "translation_0713.txt",
+        "language": "de",
+        "state": "read in part",
+        "clear_markup": "⟨⟩",
+        "read_share": 0.908,
+        "cipher_words": 348,
+        "holes": 32,
+        "summary": "The fall of Landskrona town, the commandant's talk with the Danish king, Bielke's fleet before Gothenburg; advice to satisfy Moscow, win Holland and oblige England, and to bring German, Polish and Lithuanian horse. Deciphered between the lines at the time."
+      },
+      {
+        "doc": "0717",
+        "label": "Malmö, 17 July 1676 (120L, 119R)",
+        "transcription": "transcription_0717.txt",
+        "decryption": "decryption_0717.txt",
+        "reading": "reading_0717.txt",
+        "translation": "translation_0717.txt",
+        "language": "de",
+        "state": "read in part",
+        "clear_markup": "⟨⟩",
+        "read_share": 0.905,
+        "cipher_words": 378,
+        "holes": 36,
+        "summary": "Landskrona shelled from the sea; Tromp has left Ystad; a new colonel there with twelve companies; the priests no longer pray for the king; the state of Malmö and its officers; rumours that the Danes will leave Landskrona."
+      },
+      {
+        "doc": "0719",
+        "label": "Malmö, 19 July 1676 (120R, 121L)",
+        "transcription": "transcription_0719.txt",
+        "decryption": "decryption_0719.txt",
+        "reading": "reading_0719.txt",
+        "translation": "translation_0719.txt",
+        "language": "de",
+        "state": "read in part",
+        "clear_markup": "⟨⟩",
+        "read_share": 0.854,
+        "cipher_words": 130,
+        "holes": 19,
+        "summary": "Rumour of the fall of Landskrona, about 800 shots in the night, sickness in the heat, the snapphanar; the letter is carried by a woman, who hopes for some dalers."
+      }
+    ],
+    "key_file": "key.tsv"
+  }
+}
