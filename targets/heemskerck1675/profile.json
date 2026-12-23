@@ -1,0 +1,267 @@
+{
+ "schema_version": 1,
+ "target": "heemskerck1675",
+ "title": "The Dutch envoys to the Emperor, 1673-1675: report of the Vienna conference of 15 February 1675 and Heemskerck's letter from Graz, 1673 (Nationaal Archief 3.01.18 inv. 279), key from deciphered letters of the same volume",
+ "documents": [
+  {
+   "id": "1675-02-17",
+   "read": "read",
+   "shelfmark": "Nationaal Archief (The Hague), Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 279, scans 0203-0205",
+   "date": "1675-02-17",
+   "year": 1675,
+   "country": "Netherlands",
+   "route": "Count Waldeck, Coenraad van Heemskerck and Hamel Bruyninx (Vienna) -> The Hague; copy in the papers of Gaspar Fagel",
+   "places": {
+    "from": "Vienna",
+    "to": "The Hague"
+   },
+   "language": "French",
+   "pages": 4,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the pages and no clear copy found on 23 Dec 2026.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 701,
+    "distinct": 75,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief IIIF image, 3600 px wide, crops enlarged",
+    "image_quality": "good",
+    "notes": "Two transcriptions by two Claude Opus agents, the second blind: all numbers the same. No person has checked them."
+   }
+  },
+  {
+   "id": "1673-11-02",
+   "read": "read in part",
+   "shelfmark": "Nationaal Archief (The Hague), Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 279, scans 0055-0057",
+   "date": "1673-11-02",
+   "year": 1673,
+   "country": "Netherlands",
+   "route": "Coenraad van Heemskerck (Dutch envoy to the Emperor, Graz) -> The Hague",
+   "places": {
+    "from": "Graz",
+    "to": "The Hague"
+   },
+   "language": "Dutch",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the pages and no clear copy found on 23 Dec 2026. Dated 2 October on the sheet; the parallel letter in 1.01.02 inv. 11671 scans 0581-0582 shows that it is 2 November.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 93,
+    "distinct": 43,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief IIIF image, 3600 px wide, crops enlarged",
+    "image_quality": "good",
+    "notes": "Two transcriptions by two Claude Opus agents, the second blind: all numbers the same. No person has checked them."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Numbers 1-81, one per letter, homophones in alphabetical blocks; larger numbers for names; a point after most words.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "mixed"
+  },
+  "distinct_symbols": 82,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "names"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "notes": "Not the cipher of heemskerck1676 (Madrid)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Other letters of inv. 279 have interlinear decipherments of the time, which give the key. No decipherment or clear copy of these two passages was found on 23 Dec 2026; the register NL-HaNA 1.01.02 inv. 11673 scan 0110 copies only the start of the report.",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Brice Dudout directed the work. Claude Opus agents found the pages, transcribed, rebuilt the key and wrote the files. No person has checked the numbers or the reading.",
+  "tools": [
+   "Nationaal Archief IIIF images",
+   "Open Archieven machine transcriptions of 1.01.02",
+   "Python scripts in this folder"
+  ],
+  "models": [
+   "Claude Opus 5.6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "sibling key",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Key from words deciphered at the time on scans 0127 and 0163; 13 numbers filled in from the alphabetical blocks. Hashed. A few words of the report had been recognised at reduced size before.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Both pieces copied and hashed before the key was applied.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "what": "Scans 0129-0130, held out: 95.6% of 388 numbers in line with the gloss (bar 95%); best of 200 shuffled keys 41.5%.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "what": "Frozen key applied unchanged: report 146 of 151 cipher words, Graz letter 14 of 21.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Blind second transcription by another Claude Opus agent: all numbers the same.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "literature search",
+   "what": "Repository, DECODE, web, machine transcriptions of 1.01.02. A parallel letter dates the Graz letter to 2 November 1673; no clear copy of the cipher passages found.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key rebuilt from interlinear decipherments of the time on scans 0127 and 0163 of the same volume, tested on scans 0129-0130, then applied unchanged.",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "sender or date identified"
+  ],
+  "verification": [
+   "matched control",
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "first_break": false,
+  "fraction_read": 0.93,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "NOTES.md: 160 of 172 cipher words over both pieces (146 of 151; 14 of 21).",
+  "codes_open": {
+   "open": 5,
+   "total": 5,
+   "tokens_open": 6
+  },
+  "gaps": [
+   {
+    "item": "Codes 82, 96, 108; 113 and 121 only probable",
+    "blocker": "open-codes",
+    "detail": "No gloss found on the pages used."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1675-02-17",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_1675_fr.md",
+    "translation": "translation_en.md",
+    "language": "fr",
+    "state": "read",
+    "read_share": 0.967,
+    "cipher_words": 151,
+    "holes": 5,
+    "cipher_markup": "*",
+    "note": "Cipher words are the groups of numbers between points. The five holes are clerk's slips. No person has read it against the image.",
+    "summary": "The allies need 155,000 men in five armies, three against France and two against Sweden. They can count on 114,000; neither the Emperor nor Spain can supply the missing 41,000."
+   },
+   {
+    "doc": "1673-11-02",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_1673_nl.md",
+    "translation": "translation_en.md",
+    "language": "nl",
+    "state": "read in part",
+    "read_share": 0.667,
+    "cipher_words": 21,
+    "holes": 7,
+    "cipher_markup": "*",
+    "note": "Six holes are name codes, one is a word with a blotted number.",
+    "summary": "Baron de Goes reports a good inclination in [121] to return to the side of [113]; the Spaniards are wanted to break in earnest."
+   }
+  ],
+  "key_file": "key.tsv",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-23",
+    "note": "NL-HaNA 3.01.18 inv. 279, scans 0055-0057 and 0203-0205, found in our own sweep of the Nationaal Archief; not in the catalogue, research/leads.json, a target or DECODE's public search on 23 Dec 2026."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1674",
+    "note": "Interlinear decipherments on scans 0127, 0129, 0130 and 0163 of inv. 279.",
+    "published": false
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-23",
+    "note": "Brice Dudout, with Claude Opus agents: transcription, key rebuilt from the deciphered letters, reading. No 'solution' credit is asked, since the key was already on the sheets of the time."
+   }
+  ],
+  "notes": "We found no clear copy of the two passages; that does not prove that this is the first reading."
+ }
+}
