@@ -272,7 +272,7 @@
     "by": "llm from images",
     "source": "BNE digital copy (PDF), downloaded by hand",
     "image_quality": "good",
-    "notes": "Use: learning. One transcription by an AI agent; no person checked the signs."
+    "notes": "Use: learning. One transcription by an AI agent; no person checked the signs. Known errors, see DEVIATIONS-3.md."
    }
   },
   {
@@ -306,7 +306,7 @@
     "by": "llm from images",
     "source": "BNE digital copy (PDF), downloaded by hand",
     "image_quality": "good",
-    "notes": "Use: learning. One transcription by an AI agent; no person checked the signs."
+    "notes": "Use: learning. One transcription by an AI agent; no person checked the signs. Known errors, see DEVIATIONS-3.md."
    }
   },
   {
@@ -340,7 +340,7 @@
     "by": "llm from images",
     "source": "BNE digital copy (PDF), downloaded by hand",
     "image_quality": "good",
-    "notes": "Use: held out in test 3 (failed). One transcription by an AI agent; no person checked the signs."
+    "notes": "Use: held out in test 3 (failed). One transcription by an AI agent; no person checked the signs. Known errors, see DEVIATIONS-3.md."
    }
   }
  ],
@@ -432,7 +432,7 @@
    "technique": [
     "statistical test"
    ],
-   "what": "Test 3 (third test, after two failures), key v3 on the letter of the 22nd, probably 1604 (ff. 31-32): coverage 0.957, similarity 0.764, best of 200 shuffled keys 0.295. Same bars. Failed. Part of the clear leaf was glimpsed before the cipher was transcribed (written in PROTOCOL-3.md).",
+   "what": "Test 3 (third test, after two failures), key v3 on the letter of the 22nd, probably 1604 (ff. 31-32): coverage 0.957, similarity 0.764, best of 200 shuffled keys 0.295. Same bars. Failed. Flawed test: parts of the clear leaf were seen before the cipher was transcribed, and the reference transcription has words not on the leaf (DEVIATIONS-3.md).",
    "result": "failed"
   }
  ],
@@ -451,7 +451,7 @@
    "date": "2026-12-23",
    "verdict": "fail",
    "file": "MEASURE-N4.txt",
-   "notes": "Contributor's held-out tests (not docs/_validate.py). Test 1 (MEASURE-N6.txt), test 2 (MEASURE-N19.txt) and test 3 (MEASURE-N4.txt) all failed: similarity 0.796, 0.766 and 0.764 against a bar of 0.80; far above shuffled keys (about 0.30). Key proposed, not validated. Same agent transcribed and tested. Hashes kept on this machine only."
+   "notes": "Contributor's held-out tests (not docs/_validate.py). Test 1 (MEASURE-N6.txt), test 2 (MEASURE-N19.txt) and test 3 (MEASURE-N4.txt) all failed: similarity 0.796, 0.766 and 0.764 against a bar of 0.80; far above shuffled keys (about 0.30). Key proposed, not validated. Same agent transcribed and tested. Hashes kept on this machine only. Test 3 used a faulty reference transcription (DEVIATIONS-3.md); not scored again."
   },
   "provenance": "mixed",
   "credits": [
@@ -472,7 +472,7 @@
    {
     "item": "key not validated",
     "blocker": "workable",
-    "detail": "All three held-out tests failed on similarity (0.796, 0.766, 0.764; bar 0.80). Letters added to learning also stay at 0.84-0.89. A second, independent transcription is the next step, not more values."
+    "detail": "All three held-out tests failed on similarity (0.796, 0.766, 0.764; bar 0.80); the third used a faulty reference. N4, N7 and N23 must be transcribed again from the images before any new test."
    },
    {
     "item": "letters not transcribed",
