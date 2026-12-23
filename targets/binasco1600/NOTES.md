@@ -68,6 +68,19 @@ The pieces marked "Descifrada" that we opened (171, 172, 175) are clear copies w
 
 **After both tests**: 12 different proposed codes have been tested, 10 right each time, 1 in conflict, 1 withdrawn, 81 never tested. Adding the two tests together was not planned, so this is a description and not a pass. `values_status.tsv` gives the status of each value; `key_proposed.tsv` is left as hashed. In the readings the places of 337: (A2.16, B1.2) and 189 (B1.19) are marked (?). 513 words remain readable with proposals instead of 516. The strict count, 395 of 523, uses no proposed value and is unchanged.
 
+## Third test, not run: the letters failed the check of the cipher (23 December 2026, 03:41, Paris time)
+
+After two tests that were not conclusive, a third and last one was planned on the 81 values never tested, with two letters of Juan Andrea Doria to the king that have a decipherment of the time: EST,LEG,1427,87 (PARES 3576114, 22 September 1595; deciphered original no. 85, PARES 3576089) and EST,LEG,1430,251 (PARES 3666780, 7 August 1600; decipherment in the margin). A check came first, its rule hashed before any group was typed (`check_doria/CHECK-0.md`): the frozen key alone had to cover 70% of the groups and beat the best of 200 shuffles.
+
+| letter | groups typed | covered | score | best shuffle |
+|---|---|---|---|---|
+| 1427,87 | 48 | 66.7% | -2.991 | -2.983 |
+| 1430,251, legible groups | 34 | 64.7% | -2.956 | -2.714 |
+
+Both fail, so neither letter was used: no protocol for the third test, no decipherment transcribed, no value tried, `values_status.tsv` unchanged. No other test is planned.
+
+Seen after the score: the first is a near miss, and its first groups give "escribir a los consules de". So this check does not show that the letters are in another cipher; it only fails to show that they are in Cp.39. The word "su", in clear in line F4, was typed as a group by mistake; without it the coverage is 32 of 47, 68.1%, still below the bar. One quick typing by one reader, no second reader. Both letters also carry marks that our notation does not have (small cross, v and three dots over a group); they were left out or typed as unknown.
+
 ## Prior art, 23 December 2026
 
 - **we found no earlier decipherment** of either letter. Search in the PARES records of legajo 1430, 23 December 2026, 02:46 (Paris time), after the test score was known:
@@ -82,6 +95,6 @@ The pieces marked "Descifrada" that we opened (171, 172, 175) are clear copies w
 
 ## Files
 
-`cipher.txt`, `transcription2.txt`: the two transcriptions. `key.tsv`: the frozen key. `key_proposed.tsv`: values proposed afterwards. `reading_es.md`, `reading_en.md`: text and translation. `words.txt`, `words.py`: word division and count. `decode.py`: group by group. `values_status.tsv`: status of each proposed value. `test183/`: the second test (`align3.py`, run beside copies of the two key files). `test174/`: the test on no. 174 (`python3 align2.py cipher174_final.txt gloss174.txt`, beside copies of the two key files). `lm.py`, `measure.py`: the measure, run as `python3 measure.py key.tsv ../../lang/lexicons/es.json.gz cipher.txt A`.
+`cipher.txt`, `transcription2.txt`: the two transcriptions. `key.tsv`: the frozen key. `key_proposed.tsv`: values proposed afterwards. `reading_es.md`, `reading_en.md`: text and translation. `words.txt`, `words.py`: word division and count. `decode.py`: group by group. `values_status.tsv`: status of each proposed value. `check_doria/`: the check before the third test (`check0_groups.txt` has one trailing space; it is hashed, so left as it is). `test183/`: the second test (`align3.py`, run beside copies of the two key files). `test174/`: the test on no. 174 (`python3 align2.py cipher174_final.txt gloss174.txt`, beside copies of the two key files). `lm.py`, `measure.py`: the measure, run as `python3 measure.py key.tsv ../../lang/lexicons/es.json.gz cipher.txt A`.
 
 Images: Origen de los datos: Ministerio de Cultura (España), Archivo General de Simancas, PARES. None is reproduced here.
