@@ -1,0 +1,202 @@
+{
+ "schema_version": 1,
+ "target": "arabe3048",
+ "title": "Paris, BnF Arabe 3048, ff. 63r and 64r: incense and other words in tree script in a book of recipes and charms, 1785; known rule applied, 14 of 43 trees give words, not read",
+ "documents": [
+  {
+   "id": "ff63r-64r",
+   "read": "not read",
+   "shelfmark": "Paris, Bibliotheque nationale de France, Arabe 3048, ff. 63r, 64r (Gallica btv1b108844973, views 66-67)",
+   "date": "1 July 1785 (23 Sha'ban 1199), Vajda's typed notice",
+   "year": 1785,
+   "country": "unknown",
+   "language": "Arabic",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 43,
+    "unit": "symbols",
+    "measured": false,
+    "file": "targets/arabe3048/trees.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Gallica IIIF via openapi.bnf.fr (from microfilm), rows of trees at full size",
+    "image_quality": "good",
+    "notes": "43 trees, one row of trees.tsv each. Branches counted twice at full size; crowded and blotted trees marked."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Each letter is a tree: branches on the left give the rank (units, tens, hundreds), branches on the right the digit, together the abjad value of the letter.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 27,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "partial",
+  "notes": "27 trees possible under the rule. A plain waw stands between items; two groups on f. 63r are underlined."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false
+  },
+  "attack": "published key",
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "human_role": "Asked for a sweep of the BnF Arabic manuscripts for ciphertext, for the trees to be deciphered and for this write-up; did not work on the signs. No person who reads Arabic has checked the reading.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "access",
+   "what": "Views 60-68 and the 18 most sign-heavy openings of the volume looked at on Gallica.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Branches of 43 trees counted, then recounted on enlarged rows.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "hypothesis",
+   "what": "Three rules tried: rank and digit of the abjad value (principle of the note in Arabe 2682 f. 120v), the rule of Penn LJS 51, and a grid in alphabetical order. Only the first gives words.",
+   "result": "worked",
+   "technique": [
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "what": "luban dhakar and azraq read on f. 63r; extended to hasaluban dhakar after a second look by another session of this project.",
+   "result": "partial",
+   "technique": [
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "what": "Incense terms only: the f. 63r cover of 11 letters is reached by 0 of 4,000 random keys and 0 of 4,000 shuffles. The term list was not blind.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "solver",
+   "what": "Unread trees run against a general word list and 17,201 drug and animal terms with slips allowed: nothing new.",
+   "result": "failed",
+   "technique": [
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "luban dhakar found in clear on f. 59v and muql azraq on ff. 60v and 61v; nearly the same nine letter groups with their numbers found on f. 86r. A second model recounted the 14 read trees blind: 13 agree.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "literature search",
+   "what": "Repository, two web searches, Vajda's notice, online notice: no cipher mentioned.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-23",
+   "verdict": "not applicable",
+   "notes": "43 trees, 14 read: too short for the letter model; decode.py tests the rule against incense terms instead (control.txt)"
+  },
+  "class": "not read",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The rule applied is the known one of nine letter groups and ranks, as in a note in BnF Arabe 2682 f. 120v; it was picked by trying it against two others. No key stands beside the trees.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.326,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "decoded.txt: 14 of 43 trees in words read, 10 of the 14 from a clear count",
+  "key_evidence": "Nearly the same letter groups with their numbers stand in a table on f. 86r of the volume; the two incenses occur in clear on ff. 59v-61v.",
+  "verification": [
+   "none"
+  ],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "ff63r-64r",
+    "label": "BnF Arabe 3048, ff. 63r and 64r: 43 trees",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "decoded, not read",
+    "language": "ar",
+    "summary": "The incense for a harmful charm: male frankincense and something blue, probably blue bdellium, among trees that are not read."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "f. 63r, trees 1-9",
+    "blocker": "too-short",
+    "detail": "Two underlined groups, two trees blotted; no word fits the counts."
+   },
+   {
+    "item": "f. 63r, trees 20-21",
+    "blocker": "too-short",
+    "detail": "Two letters where muql is expected."
+   },
+   {
+    "item": "f. 64r, trees 1-18",
+    "blocker": "too-short",
+    "detail": "Possible words only."
+   }
+  ],
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "The rule, from an anonymous note in BnF Arabe 2682 f. 120v; the letter groups also in Arabe 3048 f. 86r.",
+    "date": "2026-12-23",
+    "source": "targets/arabe3048/NOTES.md"
+   }
+  ]
+ }
+}
