@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "chateauneuf1699",
- "title": "Châteauneuf to Louis XIV, Adrianople, 15 March 1699 (CADN 166PO/A/6 f. 148v; catalogue 7127): the 38 groups whose period gloss ran ahead of the numbers",
+ "title": "Châteauneuf to Louis XIV, Adrianople: 15 March 1699 (CADN 166PO/A/6 f. 148v; catalogue 7127), and two intercepted letters of June 1693 in the same code (NA 1.01.02 inv. 11691)",
  "documents": [
   {
    "id": "7127",
@@ -36,6 +36,70 @@
     "source": "Youngwoo Yoon with OpenAI ChatGPT (GPT-6), from the Archives diplomatiques viewer (issue #1743); line 5 agrees 9 of 10 groups with the catalogue vetting's independent reading; not checked against the scan here (host refused by this session's network proxy)",
     "image_quality": "unknown"
    }
+  },
+  {
+   "id": "na11691-1693-06-03",
+   "read": "not read",
+   "shelfmark": "Nationaal Archief, The Hague, 1.01.02 (States General), inv. 11691, scans 0246 (right page) to 0249",
+   "date": "3 June 1693",
+   "year": 1693,
+   "country": "Ottoman Empire (Adrianople)",
+   "route": "Adrianople -> Louis XIV (intercepted copy)",
+   "places": {
+    "from": "Edirne",
+    "to": "Versailles"
+   },
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the scans seen; 133CP/24 (La Courneuve) not seen."
+   },
+   "length": {
+    "tokens": 776,
+    "unit": "code groups",
+    "measured": true,
+    "file": "na11691/groups_1693-06-03.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Two separate model readers per page from the Nationaal Archief scans (CC0), no key and no HTR text; they agree on every group. No person has checked them.",
+    "image_quality": "good"
+   }
+  },
+  {
+   "id": "na11691-1693-06-15",
+   "read": "not read",
+   "shelfmark": "Nationaal Archief, The Hague, 1.01.02 (States General), inv. 11691, scans 0244 to 0246 (left page)",
+   "date": "15 June 1693",
+   "year": 1693,
+   "country": "Ottoman Empire (Adrianople)",
+   "route": "Adrianople -> Louis XIV (intercepted copy)",
+   "places": {
+    "from": "Edirne",
+    "to": "Versailles"
+   },
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the scans seen; 133CP/24 (La Courneuve) not seen."
+   },
+   "length": {
+    "tokens": 602,
+    "unit": "code groups",
+    "measured": true,
+    "file": "na11691/groups_1693-06-15.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Two separate model readers per page from the Nationaal Archief scans (CC0), no key and no HTR text; they agree on every group. No person has checked them.",
+    "image_quality": "good"
+   }
   }
  ],
  "system": {
@@ -55,35 +119,39 @@
    "present": true
   },
   "nulls": {
-   "present": "unknown"
+   "present": true
   },
   "key_order": "unknown",
   "word_division": "none",
-  "notes": "Values attested in the glossed text quoted in issue #1743: 2 a, 14 e, 50 r, 53 s, 54 s, 59 u, 86 me, 98 re, 104 ga, 195 le, 198 se, 202 de, 232 du, 256 ne, 290 moufty, 347 qui."
+  "notes": "Values attested in the glossed text quoted in issue #1743: 2 a, 14 e, 50 r, 53 s, 54 s, 59 u, 86 me, 98 re, 104 ga, 195 le, 198 se, 202 de, 232 du, 256 ne, 290 moufty, 347 qui. The letters of June 1693 use the same code; extended values in na11691/frozen/cle-2.tsv."
  },
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "the period decipherment written on f. 148v itself, displaced above cipher lines 3-4",
+   "where": "the period decipherment written on f. 148v itself, displaced above cipher lines 3-4; for the letters of June 1693 none found (133CP/24 not seen)",
    "found": "before attempt",
    "used": true
   },
   "inputs": [
-   "images"
+   "images",
+   "sibling key"
   ],
   "attack": "archive decipherment",
-  "human_role": "Youngwoo Yoon chose catalogue 7127, directed ChatGPT on the scans and posted the transcription, the alignment and the cross-checks on ff. 139r-v (issue #1743). The review checked the alignment for consistency; it could not open the scans.",
+  "human_role": "Youngwoo Yoon chose catalogue 7127, directed ChatGPT on the scans and posted the transcription, the alignment and the cross-checks on ff. 139r-v (issue #1743). The review checked the alignment for consistency; it could not open the scans. Letters of June 1693: Brice Dudout directed the work; no person has checked the transcriptions or the reading.",
   "tools": [
    "image comparison and alignment (contributor)",
-   "consistency check of the aligned values (review)"
+   "consistency check of the aligned values (review)",
+   "permutation test on neighbouring values (na11691/frozen/mesure_v2.py, mesure2.py)"
   ],
   "models": [
    "OpenAI ChatGPT (GPT-6) (contributor)",
-   "claude-opus-5-5 (review)"
+   "claude-opus-5-5 (review)",
+   "claude-opus-5-6 (1693 letters: protocols, glosses, key extension, reading)",
+   "claude-sonnet-5-6 (1693 letters: blind transcriptions)"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-12-10",
-  "last_date": "2026-12-10"
+  "last_date": "2026-12-22"
  },
  "solution": [
   {
@@ -121,25 +189,68 @@
    "kind": "reading",
    "what": "'mes instances et gagner le temps de mettre ses desseins à exécution à l'égard du moufty qui n'[aura rien à dire]': 17 of 18 cipher words read, 1 hole (the supplied 20[2]).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "NA 1.01.02 inv. 11691, scans 0244-0248: two separate model readers per page, no disagreement on any group.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Scan 0247: the 38 values of the 1699 key join as French better than all 9,999 permutations (p 0.0001, criterion 0.005); the 1691 key does not meet the criterion (p 0.0246). The author had seen the image and both keys before writing the protocol.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching",
+    "contextual inference"
+   ],
+   "what": "Key extended from period glosses in CADN 166PO/A/6 and from context on scans 0244-0247; frozen as na11691/frozen/cle-2.tsv.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Held-out scan 0248, key hashed locally beforehand, one run: added values beat all 9,999 permutations (p 0.0001; sure additions alone p 0.0001).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "what": "Scan 0248 with the frozen key: 63 of 100 cipher words sure. After the measurement, with later values, both letters: 451 sure of 612, marks set by one model reader.",
+   "result": "partial"
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "read in part",
   "key": "partial",
   "method": "read from existing decipherment",
   "contribution": [
-   "none"
+   "transcription",
+   "key extended or corrected"
   ],
   "fraction_read": 0.944,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading.md: 18 cipher words in the 38 groups; 17 read; 1 hole (de, 20[2], cut at the binding); read under the short-text floor.",
+  "fraction_read_source": "reading.md: 18 cipher words in the 38 groups; 17 read; 1 hole (de, 20[2], cut at the binding); read under the short-text floor. This figure covers the 1699 passage only; for the 1693 letters see parts and notes.",
   "verification": [
    "contemporary decipherment",
-   "key confirms"
+   "key confirms",
+   "matched control"
   ],
-  "provenance": "contributed",
-  "notes": "Status in progress: the transcription and the place of the gloss are the contributor's (AI-assisted) and were not compared with the scan here (host refused by this session's network proxy).",
+  "provenance": "mixed",
+  "notes": "1699 passage (7127), read: Status in progress: the transcription and the place of the gloss are the contributor's (AI-assisted) and were not compared with the scan here (host refused by this session's network proxy). Letters of June 1693, decoded, not read: held-out scan 0248, 63 of 100 cipher words sure with the frozen key; both letters after the measurement, 451 sure of 612, marks set by one model reader; local freeze only; no person has checked them.",
   "gaps": [
    {
     "item": "the transcription and the position of the gloss against the scan (f. 148v, ff. 139r-v)",
@@ -155,6 +266,21 @@
     "item": "the clear original in the Turquie political correspondence",
     "blocker": "workable",
     "detail": "not searched"
+   },
+   {
+    "item": "1693 letters: codes without a value or a settled sense",
+    "blocker": "workable",
+    "detail": "further glosses in CADN 166PO/A/6 not examined (views 97-99, 163-355)"
+   },
+   {
+    "item": "1693 letters: a deciphered original in 133CP/24, La Courneuve",
+    "blocker": "needs-physical-access",
+    "detail": "notice without images; not seen"
+   },
+   {
+    "item": "1693 letters: the passages between 410 and 420",
+    "blocker": "workable",
+    "detail": "described by a memoir attributed to Beauquesne; not tested"
    }
   ],
   "credits": [
@@ -163,9 +289,34 @@
     "role": "solution",
     "date": "2026-12-10",
     "note": "issue #1743: transcription and alignment of the displaced period gloss, with OpenAI ChatGPT (GPT-6)"
+   },
+   {
+    "who": "yoon",
+    "role": "key or decipherment used",
+    "date": "2026-12-10",
+    "note": "issue #1743: the 1699 alignment, starting key for the letters of June 1693",
+    "covers": "the letters of June 1693"
+   },
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-22",
+    "note": "NA 1.01.02 inv. 11691, scans 0244-0249, found and brought in; absent from the catalogue, leads and targets, and not found in DECODE's record list (22 Dec 2026)",
+    "covers": "the letters of June 1693"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "date": "2026-12-22",
+    "note": "transcription, key extension and tests by Claude agents run by Brice Dudout; decoded, not read",
+    "covers": "the letters of June 1693"
    }
   ],
-  "key_file": "alignment.tsv",
+  "key_file": [
+   "alignment.tsv",
+   "na11691/frozen/cle-2.tsv",
+   "na11691/key_after_measurement.tsv"
+  ],
   "texts": [
    {
     "doc": "7127",
@@ -191,7 +342,57 @@
     "holes": 1,
     "floor_used": true,
     "state": "read"
+   },
+   {
+    "doc": "na11691-1693-06-03",
+    "label": "NA 1.01.02 inv. 11691, 3 June 1693",
+    "transcription": [
+     "na11691/groups_1693-06-03.txt"
+    ],
+    "decryption": [
+     "na11691/decryption_1693-06-03.txt"
+    ],
+    "reading": "na11691/reading_1693-06-03.md",
+    "translation": "na11691/reading_1693-06-03.md",
+    "summary": "Châteauneuf reports pressing the Kaimakam over the long stay of the English and Dutch ambassadors, whose presence could suggest better peace proposals than those made, and speaks of a death that would delay the separate peace.",
+    "language": "fr",
+    "state": "decoded, not read",
+    "note": "Held-out scan 0248 with the frozen key: 63 of 100 words sure (na11691/reading_0248_frozen_key.md). Probable words count as holes. Sure words, marked after the measurement by one model reader: 252 of 353."
+   },
+   {
+    "doc": "na11691-1693-06-15",
+    "label": "NA 1.01.02 inv. 11691, 15 June 1693",
+    "transcription": [
+     "na11691/groups_1693-06-15.txt"
+    ],
+    "decryption": [
+     "na11691/decryption_1693-06-15.txt"
+    ],
+    "reading": "na11691/reading_1693-06-15.md",
+    "translation": "na11691/reading_1693-06-15.md",
+    "summary": "Châteauneuf writes of a separate peace between the Ottoman Empire and Venice, of letters for the abbé de Polignac and the Sieur de Baluze in Poland, and of the Grand Chancellor's sentiments.",
+    "language": "fr",
+    "state": "decoded, not read",
+    "note": "Pages used to extend the key. Probable words count as holes. Sure words, marked after the measurement by one model reader: 199 of 259."
    }
-  ]
+  ],
+  "method_basis": "The 1699 passage is read from its own period gloss. The 1693 letters are decoded with its values, extended from other period glosses in CADN 166PO/A/6 and from context (see parts).",
+  "parts": [
+   {
+    "label": "15 March 1699, f. 148v (catalogue 7127)",
+    "records": "7127",
+    "method": "read from existing decipherment",
+    "extent": "complete",
+    "basis": "period gloss on the page, aligned in issue #1743"
+   },
+   {
+    "label": "3 and 15 June 1693 (NA 1.01.02 inv. 11691)",
+    "records": "na11691-1693-06-03, na11691-1693-06-15",
+    "method": "read after matching with key from external sources",
+    "extent": "partial",
+    "basis": "decoded, not read: the 1699 key extended from the glosses of 166PO/A/6 and from context; held-out page 0248: 63 of 100 cipher words sure with the key frozen beforehand"
+   }
+  ],
+  "key_evidence": "Held-out scan 0248, key frozen locally beforehand: added values beat 9,999 permutations (p 0.0001); period glosses of 1699 in CADN 166PO/A/6."
  }
 }
