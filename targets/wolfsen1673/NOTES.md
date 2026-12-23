@@ -15,20 +15,24 @@ One number per letter, 9 to 32. The first number of a passage names the table: *
 
 Table 44 runs up through the alphabet. Table 36 runs down from a to n, passing from 9 to 32, and up from o to y. Letters that do not occur (f, q, w, x, z, and the blanks) are left open in `key.tsv`; we did not fill them in from the pattern.
 
+The gloss often stands a line higher than its numbers: *Keyserlycke armee* is written above the line that ends in 10 15 29 24, and the word runs on at the start of the next line. Reader 2 noted no gloss there; the numbers spell it out.
+
 In table 36 the number 29 stands for both b (*Blom*, *Ratisbon*) and y (*keyserlycke*). It is written 29 all four times. 19 is not used and may have been meant for b; that is a guess.
 
 ## How well it fits
 
 179 numbers after the three indicators, 177 letters and 2 words. Each number keeps one value throughout, except 29. This is a fit to a known text: no part was held out. With the same letters in random order (2000 times), at least 68 of the 116 numbers of table 36, and 34 of the 63 of table 44, go against the main value of their number; in the true order it is 2 and 2, that is 29 and the pair u/v (`verification/align_output.txt`).
 
-## Two words the two decipherments give differently
+## Two words that are not settled
 
 | number | above the line, Fagel's copy | register, inv. 11671 |
 |---|---|---|
 | 401 | *armee* (army) | *neerlage* |
-| 366 | *faveur* (favour) | *clachten* |
+| 366 | *secours* (aid) or *faveurs* (favour) | *clachten* |
 
-"The march of the imperial army in favour of their High Mightinesses" makes sense. The register's "neerlage tot clachten" does not. `key.tsv` follows the page and says so in its notes; one letter cannot settle a code.
+"The march of the imperial army to the aid (or in favour) of their High Mightinesses" makes sense. The register's "neerlage tot clachten" does not. `key.tsv` follows the page and says so in its notes.
+
+The word above 366 is hard to read. Reader 1 had *faveur*, reader 2 *secours* with a doubt. A third reader, shown only the image and not told of either, first leaned to *secours* and then, on a sharper crop, called it undecidable between *secours* and *faveurs*. Both fit the sense. We leave it open.
 
 ## The other two cipher letters in inv. 365
 
@@ -55,8 +59,8 @@ What the register adds to the issue:
 
 ## Not checked
 
-- One reader made the transcription, the gloss and the clear copy, knowing the text. A blind second copy of the gloss and of inv. 11671 scan 0699 is still to be made.
-- No person has checked the numbers.
+- The numbers were copied by one reader, who knew the text. No second copy of them has been made, and no person has checked them.
+- The gloss and the register entry were copied twice, by two Claude agents. Reader 2 read the register before the gloss, so the second copy of the gloss is not blind to the text. The two differ on one word, the one above 366. All readers are Claude models.
 - The gloss is small, and some endings are supplied from the numbers (`gloss.txt`).
 
 ## Remaining gaps

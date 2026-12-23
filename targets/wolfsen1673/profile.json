@@ -37,7 +37,7 @@
     "by": "llm from images",
     "source": "Nationaal Archief IIIF image, 3600 px wide, crops enlarged",
     "image_quality": "good",
-    "notes": "One reader, a Claude Opus agent who had the decipherment in view. No blind second copy yet. No person has checked the numbers."
+    "notes": "Numbers copied by one reader, a Claude Opus agent who had the decipherment in view; no second copy of the numbers. Decipherment and register copied by two agents: one word differs. No person has checked them."
    }
   }
  ],
@@ -117,6 +117,12 @@
   },
   {
    "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Decipherment and register entry copied again by a second agent, who read the register first. One word differs, above 366; a third reader finds it undecidable.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
    "kind": "literature search",
    "what": "Clear copies of this letter and of the two others in cipher found in the registers 1.01.02 inv. 11671 and 11672. DECODE and printed editions not searched.",
    "result": "partial"
@@ -145,7 +151,7 @@
    {
     "item": "Codes 401 and 366",
     "blocker": "no-key-material",
-    "detail": "The page has armee and faveur, the register neerlage and clachten."
+    "detail": "401: armee on the page, neerlage in the register. 366: secours or faveurs on the page (three readers do not settle it), clachten in the register."
    }
   ],
   "texts": [

@@ -1,7 +1,7 @@
 """Align the numbers with the clear text, build key.tsv, report consistency. python3 -I -B align.py ../transcription.txt ../key.tsv"""
 import re, sys, random, collections
 TEXT = {36: 'denheereblomplenipotentiaris desecroontotratisbon eenseerscherpememorieovergevenhaddetegensdemarche '
-            'keyserlycke <armee> tot <faveur> van',
+            'keyserlycke <armee> tot <secours/faveurs> van',
         44: 'demediatievandesecroon suspecthouden voornaemheervandeseregeringe'}
 toks = lambda s: [t for w in s.split() for t in ([w] if w[0] == '<' else list(w))]
 nums, cur = collections.defaultdict(list), None
@@ -26,7 +26,7 @@ for t in (36, 44):
     for n in sorted(m):
         for i, (v, c) in enumerate(m[n].most_common()):
             v = v.strip('<>'); note = '-'
-            if n in (401, 366): note = 'word code; so in the gloss; the register has ' + {401: 'neerlage', 366: 'clachten'}[n]
+            if n in (401, 366): note = {401: 'word code; so in the gloss; the register has neerlage', 366: 'word code, not settled: the word in the gloss is secours or faveurs; the register has clachten'}[n]
             elif t == 36 and n == 29: note = 'stands for both b and y'
             out.append(f'{t}\t{n}\t{v}\t{c}\t{note}')
 print('groups in all, without the three indicators:', total)
