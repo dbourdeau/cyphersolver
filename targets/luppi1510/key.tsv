@@ -1,0 +1,163 @@
+# token	plain	source	note
+# Deterministic sign-to-plain key table strictly from BNCF VI/82 c.2r (8592.jpg) & c.3v (8595.jpg),
+# aligned with targets/machiavelli1510v134/key/KEY.tsv.
+# Ambiguous shapes list primary|secondary (decode.py outputs primary for deterministic output, and notes alternatives).
+
+# Alphabet (VI/82 c.2r "Roma & Francia da scrivere")
+p	a	KEY.tsv	alpha a row 2
+w	a|da	KEY.tsv	alpha a row 3-4 / syll da (VI/82 c.2r w=a, omega-w=da)
+r	a|g	KEY.tsv	alpha g row 2 / alpha a row 3 (r rotunda)
+y	b	VI/82	alpha b row 2 (plain curved y; c.3v i/y row: y=b)
+z	c	KEY.tsv	alpha c row 2
+D	d	KEY.tsv	alpha d row 2 (Delta)
+g	e	KEY.tsv	alpha e row 2
+u	e	KEY.tsv	alpha e row 3
+o	e	KEY.tsv	alpha e row 4
+b	f	KEY.tsv	alpha f row 2 (6/b shape)
+3	h	KEY.tsv	alpha h row 2
+dm	h	KEY.tsv	alpha h row 3 (m with dot)
+d	i	KEY.tsv	alpha i row 2 / c.3v d row (loop-stem)
+na	i|na	KEY.tsv	alpha i row 2 (H) / syll na (H) — same glyph on c.2r/c.3v
+e	l	KEY.tsv	alpha l row 2 (epsilon)
+h	m	KEY.tsv	alpha m row 2
+s	n	KEY.tsv	alpha n row 2
+q	o	KEY.tsv	alpha o row 2
+i	o	KEY.tsv	alpha o row 3
+t	o	KEY.tsv	alpha o row 4 (t with dot)
+t_til	o|ue	VI/82	t with tilde/dot (alpha o row 4 or r_ue confusion)
+yogh	p	KEY.tsv	alpha p row 2
+4	q	KEY.tsv	alpha q row 2
+lbar	q	KEY.tsv	alpha q row 3
+8	r|bene	KEY.tsv	alpha r row 2 / diction bene (c.2r/c.3v)
+al	r	KEY.tsv	alpha r row 3 (alpha)
+C_dot	s|to	KEY.tsv	alpha s row 2 (E/C with dot) / syll to (c.2r/c.3v)
+c	s	KEY.tsv	alpha s row 3
+n	t	KEY.tsv	alpha t row 2
+tau	t	KEY.tsv	alpha t row 3
+6	u	KEY.tsv	alpha u row 2
+u_cap	u	KEY.tsv	alpha u row 3 (cap/arch)
+oo2	u	KEY.tsv	alpha u row 4 (o over o)
+S	x	KEY.tsv	alpha x row 2 (long s)
+div	z	KEY.tsv	alpha z row 2 (division sign)
+
+# Nulls (VI/82 c.2r "Nulla")
+N1	-	KEY.tsv	reversed C
+N2	-	KEY.tsv	chi with hook
+N3	-	KEY.tsv	delta with stroke
+N4	-	KEY.tsv	x with two dots
+N5	-	KEY.tsv	8 with 3/d
+N6	-	KEY.tsv	beta
+N7	-	KEY.tsv	z with circle
+N8	-	KEY.tsv	sharp with circle
+N9	-	KEY.tsv	l with dot below
+
+# Syllables (VI/82 c.2r & c.3v)
+A	ba	KEY.tsv	capital A
+B	be	KEY.tsv	capital B
+b0	bi	KEY.tsv	6 with small loop (c.2r bi)
+c0	bo	KEY.tsv	c with circle above
+y0	bu	KEY.tsv	y/j with circle above (c.3v y0=bu)
+q0	ca	KEY.tsv	q with circle above
+sa	sa|ce	KEY.tsv	pi / double-tau (c.2r: ce=pi, sa=pi)
+K	ci	KEY.tsv	K-x
+20	co	KEY.tsv	2 with circle
+om	cu	KEY.tsv	omega upright
+con	con	KEY.tsv	crossed double stroke
+a0	de	KEY.tsv	a with circle
+aa	di	KEY.tsv	aa
+q0b	do	KEY.tsv	q with circle right (do)
+c_s	du	KEY.tsv	c with s above
+xd	fa	KEY.tsv	x with dot
+fe	fe	KEY.tsv	delta-i / delta-curl (c.3v d row: fe)
+ee	fi	KEY.tsv	ee
+cc	fo	KEY.tsv	cc
+fu	fu	KEY.tsv	b with bar
+p_bar	ga	VI/82	p with bar (c.2r g row, c.3v P row: p_bar=ga)
+f0	ge	KEY.tsv	f with circle
+r0	gi|ua	KEY.tsv	r with circle above (c.2r: gi and ua share shape)
+4g	go	KEY.tsv	4-like with bar
+gu	gu	KEY.tsv	m-like with tail
+O_dot	la	VI/82	O with dot (c.2r l row, c.3v O row: la)
+theta	ri|la	KEY.tsv	theta (c.2r r row: ri; KEY.tsv merges la|ri)
+le	le	KEY.tsv	alpha with long tail
+dol	li	KEY.tsv	dollar sign
+m0	lo	KEY.tsv	m with circle
+p_s	lu	KEY.tsv	p long with superscript s (c.2r l row, c.3v P row)
+ma	ma	KEY.tsv	y with horizontal bar/tail (c.3v i/y row: ma)
+me	me	KEY.tsv	x with dots
+oo	mi	KEY.tsv	oo
+mo	mo	KEY.tsv	y with tilde
+mu	mu	KEY.tsv	N/H with tail (c.3v N row: mu)
+phi	pi|ne	KEY.tsv	phi (c.2r/c.3v: pi; ne has diagonal slash)
+p0	ni	KEY.tsv	p with circle
+30	no	KEY.tsv	3 with circle
+ff	nu	KEY.tsv	ff
+f	pa	VI/82	long f (c.2r p row, c.3v f row: pa)
+pe	pe	KEY.tsv	4-like with cross
+po	po	KEY.tsv	crossed t/Z (c.2r p row, c.3v Z row)
+pu	pu	KEY.tsv	Z with tail
+9	qua	KEY.tsv	9
+i0	que	KEY.tsv	i with circle
+qui	qui	KEY.tsv	ab crossed
+quo	quo	KEY.tsv	pp crossed
+ss	ra	KEY.tsv	ss
+G	re	KEY.tsv	capital G
+tt	ro	KEY.tsv	tt
+pp	ru	KEY.tsv	pp
+se	se	KEY.tsv	q with bar
+amp	si	KEY.tsv	ampersand-like
+rr	so	KEY.tsv	rr
+bb	su|ta	KEY.tsv	bb/66 (c.2r/c.3v: su and ta look alike)
+gt	sul	KEY.tsv	gt
+sal	sal	KEY.tsv	f/b with curl
+sel	sel	KEY.tsv	circled cross
+te	te	KEY.tsv	b with circle
+ti	ti	KEY.tsv	M4 / Mt
+dd	tu	KEY.tsv	dd
+r_ue	ue	KEY.tsv	r with tilde
+p_ap	ui	KEY.tsv	p with apostrophe (c.3v P row: ui)
+uo	uo	KEY.tsv	o with 3
+
+# Doubles (VI/82 c.2r "Duple")
+d_bb	bb	KEY.tsv	8 with stroke
+d_cc	cc	KEY.tsv	Delta
+d_dd	dd	KEY.tsv	C circle
+d_ff	ff	KEY.tsv	G
+d_gg	gg	KEY.tsv	H with tilde
+d_mm	mm	KEY.tsv	ooo
+d_nn	nn	KEY.tsv	qq
+d_pp	pp	KEY.tsv	# (double stem, double bar)
+d_rr	rr	KEY.tsv	kk
+d_ss	ss	KEY.tsv	A4 / A+
+d_tt	tt	KEY.tsv	z-like 2
+
+# Dictions (VI/82 c.2r "Dictioni" & c.3v "Caratteri")
+che	che	KEY.tsv	plus/asterisk with 4 dots
+come	come	KEY.tsv	phi with loop
+quando	quando	KEY.tsv	capital R
+sempre	sempre	KEY.tsv	capital P
+et	et	KEY.tsv	square with dot
+non	non	KEY.tsv	ot
+bene	bene	KEY.tsv	8
+perche	perche	KEY.tsv	O with bar/cross (c.3v cutout: O)
+anchora	anchora	KEY.tsv	L+
+nostro	nostro	KEY.tsv	b/Delta with loop
+nondimeno	nondimeno	KEY.tsv	CR
+modo	modo	VI/82-extra	big O with horizontal bar (c.2r Dictioni, c.3v T row)
+piu	piu	VI/82-extra	m with tilde (c.2r Dictioni, c.3v m row)
+ogni	ogni	VI/82-extra	8 with bar above (c.2r Dictioni, c.3v Numeri)
+tanto	tanto	VI/82-extra	n with cross (c.2r Dictioni, c.3v N row)
+quanto	quanto	VI/82-extra	q with loop (c.2r Dictioni, c.3v Caratteri)
+assai	assai	VI/82-extra	long f with bar (c.2r, c.3v Numeri)
+amore	amore	VI/82-extra	looped am (c.2r Dictioni, c.3v Caratteri)
+scripto	scripto	VI/82-extra	single stem double crossbar (c.2r Dictioni, c.3v S row)
+parere	parere	VI/82-extra	2p0 (c.2r Dictioni, c.3v Numeri)
+tempo	tempo	VI/82-extra	fc (c.2r Dictioni, c.3v X row)
+fine	fine	VI/82-extra	v with dot/bar (c.2r Dictioni, c.3v V row)
+huomo	huomo	VI/82-extra	phi with dot (c.2r)
+effetto	effetto	VI/82-extra	c with cross/bar (c.2r Dictioni, c.3v c row)
+importanza	importanza	VI/82-extra	mmm (c.2r Dictioni)
+sapere	sapere	VI/82-extra	o/o (c.2r Dictioni, c.3v O row)
+siamo	siamo	VI/82-extra	gam-loop (c.2r Dictioni)
+vogliamo	vogliamo	VI/82-extra	oo with bar (c.2r Dictioni, c.3v O row)
+amico	amico	VI/82-extra	La box (c.3v Caratteri)

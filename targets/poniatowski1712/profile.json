@@ -1,0 +1,250 @@
+{
+ "schema_version": 1,
+ "target": "poniatowski1712",
+ "title": "Stanisław Poniatowski at the Porte, 1712 (Riksarkivet, Diplomatica Turcica I/5/8): key of the Bender chancery's number code in French, rebuilt from the glosses of the time",
+ "documents": [
+  {
+   "id": "v254-274-314",
+   "read": "read",
+   "shelfmark": "Stockholm, Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/5/8 (Generalmajoren Stanislaus Poniatowski, 1710-1714), image series 40006063, views 254, 274 and 314 (left)",
+   "date": "1712 (exact dates not fixed here)",
+   "year": 1712,
+   "country": "Sweden",
+   "route": "Stanisław Poniatowski (Ottoman Empire) -> the Swedish chancery at Bender",
+   "places": {
+    "from": "Ottoman Empire",
+    "to": "Bender"
+   },
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "A French decipherment of the time is written over the cipher runs."
+   },
+   "length": {
+    "tokens": 854,
+    "distinct": 109,
+    "unit": "code groups",
+    "measured": true,
+    "file": "frozen/train_pairs.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Riksarkivet public viewer, images consulted online, 22 Dec 2026",
+    "image_quality": "good",
+    "notes": "Training part of the key: 68 glossed runs. The clear French between the runs is not transcribed."
+   }
+  },
+  {
+   "id": "v310r",
+   "read": "read",
+   "shelfmark": "Stockholm, Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/5/8 (Generalmajoren Stanislaus Poniatowski, 1710-1714), image series 40006063, view 310, right page",
+   "date": "1712 (exact date not fixed here)",
+   "year": 1712,
+   "country": "Sweden",
+   "route": "Stanisław Poniatowski (Ottoman Empire) -> the Swedish chancery at Bender",
+   "places": {
+    "from": "Ottoman Empire",
+    "to": "Bender"
+   },
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "A French decipherment of the time is written over the cipher runs."
+   },
+   "length": {
+    "tokens": 360,
+    "distinct": 78,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_310.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Riksarkivet public viewer, images consulted online, 22 Dec 2026",
+    "image_quality": "good",
+    "notes": "Held-out part: cipher groups transcribed after the key was frozen, with the gloss in view."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "The Bender field chancery's code of targets/funck_perman1711, used for French: two or more figures for single letters (about 15-87), consonant-vowel syllables in alphabetical blocks (98-146 downwards from b to m/n, 147-181 upwards from p to v), numerals (185-187) and some words and names (249 ment, 279 ambassadeur, 432 envoye, 742 trouppes, 744 transport, 788 France, 867 Turcs, 891 grand vizir).",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2-3",
+   "separation": "dots"
+  },
+  "distinct_symbols": 109,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "French decipherment of the time written between the lines, complete on the views opened (253, 254, 266, 274, 306, 310 right, 314). The code itself is tabulated in targets/funck_perman1711 (Viktor Kvant, 13 Dec 2026). HCPortal register: nothing (22 Dec 2026); DECODE and Lasry: nothing in the sweep's vetting pass of 5 Nov 2026, not searched again; Cryptiana: one site search, nothing (22 Dec 2026).",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "The project's Riksarkivet Turcica sweep found and vetted the volume (lead 2256). Brice Dudout set the rules (key and protocol frozen before a single held-out measurement, thresholds fixed in advance) and approved the consultation of the images. An AI agent transcribed, built the key, measured and wrote up. No person checked the figures against the images.",
+  "models": [
+   "Claude Opus 5.6 (Anthropic), agent run by Brice Dudout"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "Views 254, 274 and 314 (left): 68 glossed runs, 854 cipher groups with the gloss over them.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "crib",
+   "what": "Key of 125 values from the glossed runs: codes aligned with the glosses by script, then the syllable grid completed by rule and the inferred cells marked. Hashed with the protocol before view 310 was opened at reading size.",
+   "technique": [
+    "crib testing"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "One measurement on view 310, right page (360 groups): 0.9093 of characters against 0.2325 for the best of 200 shuffled keys (mean 0.1807); thresholds >= 0.85 and margin >= 0.30, fixed in advance. Freeze by local SHA-256 only, not off-machine.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "The rows with no gloss above them on views 253, 254 and 266 decode to the end of the text already glossed: nothing unread on the views opened. Comparison with targets/funck_perman1711 after the measurement: 84 codes in both tables, 67 with the same value.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The key was learned from the contemporary interlinear decipherment of views 254, 274 and 314 and measured once on view 310. The content is that of the glosses; the contribution is the French-side key, 53 codes not in targets/funck_perman1711.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "contemporary decipherment",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-22",
+   "verdict": "pass",
+   "file": "validation.txt",
+   "notes": "Contributor's held-out test (not docs/_validate.py), hashed locally only: 0.9093 vs best of 200 shuffled keys 0.2325, margin 0.6768, on view 310 right page (360 groups). The gloss was in view during transcription. Values added after the measurement are marked in key.tsv and not tested."
+  },
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "the French decipherment written between the lines at the time; the key was learned from it",
+    "date": "1712"
+   },
+   {
+    "who": "kvant",
+    "role": "key or decipherment used",
+    "note": "targets/funck_perman1711 (PR #2204): first table of this code and its structure; 67 values shared with this key, compared after the measurement; a few later values (17, 35, 39, 47, 72) agree with his table",
+    "date": "2026-12-13"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "glossed runs of views 254, 274 and 314 and the held-out runs of view 310; French-side key rebuilt from them",
+    "date": "2026-12-22"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "the second cipher 'par le chiffre de Mr de Grothus' (views 261, 322), not opened",
+    "blocker": "workable"
+   },
+   {
+    "item": "the other glossed letters of views 253-335 and the left page of view 310, which would add vocabulary codes",
+    "blocker": "workable"
+   },
+   {
+    "item": "codes 92 (view 266) and 4 (view 274) without a value",
+    "blocker": "too-short"
+   },
+   {
+    "item": "the 8 syllable values inferred from the grid and never seen (98, 108, 110, 117, 118, 130, 142, 181)",
+    "blocker": "no-key-material"
+   }
+  ],
+  "texts": [
+   {
+    "doc": [
+     "v254-274-314"
+    ],
+    "label": "Views 254, 274 and 314: the glossed runs the key was learned from",
+    "transcription": "frozen/train_pairs.txt",
+    "decryption": "frozen/train_pairs.txt",
+    "language": "fr",
+    "state": "not prose",
+    "note": "Cipher groups and the gloss of the time side by side, one row per run; the gloss is the decipherment of the time.",
+    "summary": "Training pairs: 68 glossed runs of three views, broken by clear French that is not transcribed."
+   },
+   {
+    "doc": [
+     "v310r"
+    ],
+    "label": "View 310, right page: the held-out runs with the gloss of the time",
+    "transcription": "transcription_310.txt",
+    "decryption": "decryption_310.txt",
+    "language": "fr",
+    "state": "not prose",
+    "note": "Isolated cipher runs, broken by clear French that is not transcribed: decode with the frozen key beside the gloss of the time. No new reading is claimed.",
+    "summary": "Runs from a report on the Grand Vizier's change of tone towards the ambassador, the King's passage through Poland, and an embarkation at Salonica."
+   }
+  ],
+  "key_file": [
+   "key.tsv",
+   "frozen/key_v1.tsv"
+  ],
+  "notes": "Same code as targets/funck_perman1711, by another contributor; kept as a separate folder so that his is not changed."
+ }
+}

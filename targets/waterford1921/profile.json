@@ -1,0 +1,192 @@
+{
+ "schema_version": 1,
+ "target": "waterford1921",
+ "title": "Intercepted R.I.C. cipher telegram, East Waterford, early Feb 1921 (\"FROM D. I.\"), keyword ORANGES layout: decoded, not read",
+ "documents": [
+  {
+   "id": "ie-ma-cp-05-02-12-p4-a",
+   "read": "not read",
+   "shelfmark": "Military Archives (Dublin), Collins Papers, IE-MA-CP-05-02-12, PDF p. 4 (archive no. IV), first message",
+   "date": "before 7 Feb 1921",
+   "year": 1921,
+   "country": "Ireland",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Typed copy by the O/C East Waterford Brigade, I.R.A., letter to D/I Dublin of 7 Feb 1921; G.H.Q. noted on it \"Neither of above will work.\" No reading in the file."
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.militaryarchives.ie/uploads/MAC-002/IE_MA_CP_05_02_12.pdf#page=4",
+    "image_quality": "fair"
+   },
+   "length": {
+    "tokens": 106,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "R.I.C.-style letter cipher: reciprocal alphabet from a keyword in the period layout (ORANGESBCDFHI over ZYXWVUTQPMLK, I for itself, no J); first three and last three letters dummies; groups of five, no word division.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 22,
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true
+  },
+  "diacritics": {
+   "used": false
+  },
+  "key_order": "keyword-derived",
+  "word_division": "none",
+  "sibling_key": "Same system and layout as targets/nenagh1921 (PASTURE), aerial1921 (MICHAEL) and gowna1920 (INTERVAL)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unpublished",
+   "where": "No reading in the file (G.H.Q.: \"Neither of above will work.\"). Andrew Beling's aerial1921/work/wsolve.py is headed \"Tools for the Waterford test (14 Dec 2026)\"; that test had ORANGEROOT in the same layout as its best dictionary result, was filed as a miss and not published (Andrew Beling, comment on pull request 3131, 22 Dec 2026). Not in this repository by cipher groups (22 Dec 2026). HCPortal and the Cryptiana index: nothing; DECODE: keyword search for Waterford, Ireland, Irish, Dublin and Collins, nothing (22 Dec 2026).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22",
+  "human_role": "Brice Dudout set the lane and the rules (frozen plan, controls, blind checks); AI agents searched the archive, transcribed twice (once blind), ran the search and controls, and made the blind checks. No person has checked the decode.",
+  "models": [
+   "Claude Opus (Anthropic), lead agent",
+   "Claude Opus (Anthropic), blind second transcription",
+   "Claude Sonnet (Anthropic), blind reading checks"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "Two transcriptions from the archive PDF, the second blind by a fresh AI subagent given only page renders: identical, 106 positions including six typed '?'.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "key-structure hypothesis",
+    "language-model scoring"
+   ],
+   "what": "Frozen search (SHA-256 before decoding, no RFC 3161 stamp) of 243,852 keywords in four systems (police reciprocal alphabet in both G.H.Q. set-ups, Vigenere family, columnar transposition, Playfair), 2,000 shuffled-key controls each rerunning the search: police alphabet, ORANGEROOT (= ORANGES layout), -5.406 per quadgram, best control -5.506, 0/2000 at or above. Other systems under their controls.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Blind check: the decode mixed with four control decodes; an AI reader told only that they were attempts at short English telegrams picked it as the only genuine one (80%). A second blind reader given only the decode split it into words: 28 of 100 body positions in words (19 exact, 9 in one slip), 72 in holes.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Frozen dictionary search of keywords in the documented R.I.C. layout, above 2,000 shuffled-key controls; the margin is small (0.10 per quadgram) and the text is not read.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.357,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "Blind word split (reading.md): 5 of 14 words sure (and, no, members, or, ranks); managers has a slip and counts as a hole: 9 holes. By positions 28 of 100.",
+  "verification": [
+   "matched control"
+  ],
+  "gaps": [
+   {
+    "item": "most of the text",
+    "blocker": "workable",
+    "detail": "72 of 100 body positions in holes; the copy already has six illegible letters"
+   },
+   {
+    "item": "sender's station and addressee",
+    "blocker": "no-key-material",
+    "detail": "not in the copy"
+   }
+  ],
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "with Claude agents: first message of the page transcribed twice, once blind",
+    "date": "2026-12-22",
+    "source": "pull request (this folder)"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "key only, with Claude agents: alphabet found by a frozen dictionary search with 2,000 controls; the text is decoded, not read",
+    "date": "2026-12-22",
+    "source": "pull request (this folder)"
+   },
+   {
+    "who": "ajbeling",
+    "role": "key or decipherment used",
+    "note": "the R.I.C. letter cipher layouts, dummy rule and test design of nenagh1921 and aerial1921, used here; his Waterford test tool (aerial1921/work/wsolve.py) predates this work",
+    "date": "2026-12-14",
+    "source": "targets/nenagh1921, targets/aerial1921"
+   },
+   {
+    "who": "ajbeling",
+    "role": "pointer",
+    "note": "the page IE-MA-CP-05-02-12 p. 4: its second message is W2 in oxfords1921/work/transcription.txt, and aerial1921/work/wsolve.py is headed \"Tools for the Waterford test\"",
+    "date": "2026-12-14",
+    "source": "targets/oxfords1921/work/transcription.txt, targets/aerial1921/work/wsolve.py"
+   },
+   {
+    "who": "contemporary",
+    "role": "pointer",
+    "note": "the O/C East Waterford Brigade's typed copy of the intercepted telegram (letter of 7 Feb 1921, Collins Papers IE-MA-CP-05-02-12 p. 4)",
+    "date": "1921",
+    "source": "https://www.militaryarchives.ie/uploads/MAC-002/IE_MA_CP_05_02_12.pdf#page=4"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "ie-ma-cp-05-02-12-p4-a",
+    "label": "Intercepted telegram \"FROM D. I.\" (copy of 7 Feb 1921)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "language": "en",
+    "state": "decoded, not read",
+    "cipher_words": 14,
+    "holes": 9,
+    "read_share": 0.357,
+    "summary": "Seems to ask for lists of persons (managers, members, ranks, details); not read.",
+    "note": "Word count from a blind AI reader's split of the decode; the lead agent's fuller restitution in NOTES.md is a hypothesis and is not counted."
+   }
+  ],
+  "key_file": "key.tsv",
+  "provenance": "contributed"
+ }
+}

@@ -140,6 +140,10 @@ None of these was frozen in the registry (issue #1023) before it was run, so non
 - 981 or 931 (f. 52r l.7, group 7) - read: 981?; checked: image, decode; First digit is a heavily inked 9.
 - 1151 or 1158 (f. 52r l.8, group 10) - read: 1151?; checked: image, decode; Last digit is a single slanted stroke, thick at the top, with nearly parallel sides, no waist and no lower loop.
 
+## Second transcription, 22 December 2026
+
+Two separate runs of Anthropic Claude Opus, without the key or this transcription, read the numbers again from the full-size images ([README](second_transcription/README.md), [every number](second_transcription/readings.tsv)). Of the 1001 numbers without a doubt here they give the same number in 1000 and 996 cases, and no such number is read otherwise by both. They confirm 32 of the 48 doubtful numbers. If those are accepted, 394 of 811 coded words are sure (48.6%) in place of 381; the counts on this page are the published ones and are not changed. This is a check by the same model family and not a person's reading.
+
 ## Remaining gaps
 
 - 35 numbers with no value used - blocker: no-key-material. 1017 (f. 45v l.1); 18 (f. 45v l.10); 554 (f. 45v l.10); 1145 (f. 45v l.14); 17 (f. 46r l.1); 262 (f. 46r l.1); 1113 (f. 46r l.1); 1017 (f. 49r l.1); 437 (f. 49r l.3); 129 (f. 49r l.6); 844 (f. 49v l.7); 1152 (f. 49v l.8); 494 (f. 49v l.8); 958 (f. 49v l.8); 868 (f. 49v l.12); 481 (f. 50r l.2); 752 (f. 50r l.2); 625 (f. 50r l.11); 245 (f. 50v l.1); 193 (f. 50v l.1); 1032 (f. 50v l.1); 1167 (f. 50v l.1); 382 (f. 50v l.2); 587 (f. 50v l.2); 396 (f. 50v l.10); 903 (f. 51r l.6); 647 (f. 51r l.6); 697 (f. 51v l.12); 235 (f. 51v l.12); 697 (f. 52r l.3); 586 (f. 52r l.9); 17 (f. 52r l.9); 235 (f. 52r l.9); 771 (f. 52r l.9); 726 (f. 52r l.9). Each stands in a place where the sentence allows more than one word or none, and no deciphered letter has it. For 17, 235, 245, 437, 554, 587, 625, 697, 1017 the key has a possible value that is not used.

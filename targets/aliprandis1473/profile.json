@@ -23,16 +23,16 @@
    },
    "length": {
     "tokens": 391,
-    "distinct": 221,
+    "distinct": 219,
     "unit": "symbols",
     "measured": true,
-    "file": "r5512_signs.txt"
+    "file": "r5512_signs_v2.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "DECODE R5512 image I30581 P1 (Milan State Archives); working sign stream reconstructed by Jakub Frąckiewicz with local draft K1.letters (17 Dec 2026) in view (not a blind transcription). P2 clear address leaf transcribed separately.",
+    "source": "DECODE R5512 image I30581 P1 (Milan State Archives); original working sign stream (r5512_signs.txt, PR #2987) reconstructed with local draft K1.letters (17 Dec 2026) in view, audited on 22 Dec 2026 via a fresh blind sign-by-sign transcription (transcription_r5512_fresh_kuba.txt) and 5x native-JPEG crops (r5512_signs_v2.txt). P2 clear address leaf transcribed separately.",
     "image_quality": "fair",
-    "notes": "20 lines, 391 whitespace-separated word slots measured by docs/_check_profile.py --measure --drop-first (1,597 single-character working labels + 21 bracketed groups). Lines 1-3 and 19-20 checked on the DECODE image by the maintainer review of issue #2736 (20 Dec 2026)."
+    "notes": "20 lines, 391 whitespace-separated word slots (revised r5512_signs_v2.txt, 22 Dec 2026). Fresh blind sign-by-sign transcription saved as transcription_r5512_fresh_kuba.txt (LF SHA-256 6ec49f463f6578bda3e037883e3d4221ffe3494403dcffdcb74f590a289ccea3, made with targets/aliprandis1473 excluded from sparse checkout). Prior PR #2987 working sign stream (r5512_signs.txt) kept untouched."
    }
   }
  ],
@@ -58,7 +58,7 @@
     "places",
     "common words"
    ],
-   "unread_groups": 12
+   "unread_groups": 14
   },
   "nulls": {
    "present": false
@@ -67,7 +67,7 @@
   "word_division": "kept",
   "doubled_letters": "written twice",
   "sibling_key": "Family K (DECODE R5511 and R5513, ASMi cart. 1598 nos. 37 and 39), decoded from ciphertext-only by prabal-rje in PR #825 (targets/sforza1598/outside_prabal-rje_2026-11-19/).",
-  "notes": "21 bracketed groups in r5512_signs.txt: 14 Arabic numerals, 6 Roman numerals, and 1 [?]. Excluding [22] (plain date 'a li [22] del messe') leaves 12 certain unexpanded code-groups and 8 ?-marked uncertain groups."
+  "notes": "21 bracketed groups in r5512_signs_v2.txt: 14 Arabic numerals, 6 Roman numerals, and 1 [?]. Excluding [22] (plain date 'a li [22] del messe') leaves 14 certain unexpanded code-groups ([Lxxxx], [80] x 8, [20], [70] x 3, [90]) and 6 ?-marked uncertain groups ([M?], [Lxx?] x 2, [Lx?], [DC?], [?])."
  },
  "conditions": {
   "prior_solution": {
@@ -90,10 +90,11 @@
   ],
   "models": [
    "OpenAI Codex (GPT-6) (exp45/exp49 and issue #2736)",
-   "Gemini (PR assembly and CSP Milan collation, 2026-12-21)"
+   "Gemini (PR assembly and CSP Milan collation, 2026-12-21)",
+   "Gemini Helium High, orchestrated by Gemini Neon (blind R5512 re-transcription and 5x ink audit, 2026-12-22)"
   ],
   "first_date": "2026-12-17",
-  "last_date": "2026-12-21"
+  "last_date": "2026-12-22"
  },
  "solution": [
   {
@@ -135,6 +136,12 @@
    "kind": "verification",
    "what": "Review round 21 (PR #2987, AI agent review): decode.py replays 391 slots with 0 mismatches; differences from CSP Milan I no. 245 checked on British History Online; strict count set at 302 of 379 (79.7%), under the 80% tier, so the target stays in progress; Easterlings entered in the translation as a marked gloss.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "Blind sign-by-sign re-transcription of R5512 P1 (transcription_r5512_fresh_kuba.txt, LF SHA-256 6ec49f463f6578bda3e037883e3d4221ffe3494403dcffdcb74f590a289ccea3) made without targets/aliprandis1473 in sparse checkout, followed by 5x native-JPEG audit (r5512_signs_v2.txt, r5512_decryption_v2.txt via decode.py --v2). Settled 6 ?-marked cipher words, 2 ?-marked code-groups ([80], [70]), and 8 already-exact braced words; confirmed loop O = [b/h] shows no systematic rightward bar across 12 b vs 12 h sites. Strict read_share moves from 302/379 (79.7%) to 316/377 (83.8%), qualifying for read in part, open avenues.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -150,13 +157,45 @@
   ],
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read": 0.797,
-  "fraction_read_source": "Strict count (review of PR #2987): 302 of 379 non-code slots (79.7%) agree unmarked with the machine output; words in editorial braces count as holes. Contributor's count, braces included, from slots.tsv: 348 of 379 non-code slots (91.8%) with [22] treated as plain date; 348 of 391 total slots (89.0%) including 12 certain unexpanded code-groups.",
+  "fraction_read": 0.838,
+  "fraction_read_source": "Strict count (22 Dec 2026 blind R5512 sign audit): 316 of 377 non-code slots (83.8%) agree unmarked with the unedited mechanical output r5512_decryption_v2.txt; 61 holes remain (39 unresolved loop-O [b/h] words incl. L11.10 strac[b/h]e, 15 unclear/damaged/emended slots, 6 ?-marked bracketed groups, and plain date [22]). Prior PR #2987 strict baseline: 302 of 379 (79.7%).",
   "codes_open": {
-   "open": 12,
-   "total": 12,
-   "tokens_open": 12
+   "open": 14,
+   "total": 14,
+   "tokens_open": 14
   },
+  "gaps": [
+   {
+    "item": "39 words containing the homographic loop O = [b/h] (41 occurrences, incl. L11.10 hLRv1O5)",
+    "blocker": "no-key-material",
+    "detail": "5x native-JPEG comparison of 12 expected-b vs 12 expected-h sites found no systematic rightward bar separating b from h; kept unresolved pending sibling Family K check on R5511/R5513."
+   },
+   {
+    "item": "15 unclear/damaged/emended non-code slots (?Z9Z, KZh?75, h?v?Z, K?, v8v6v93?, vKR5Z3v, 3R:?58v, Z?93 L08.17, 1:?, 4?L3, 185:5?, KvR3?Lv, K?LR:6, h52:R5?v, 5hh?)",
+    "blocker": "illegible",
+    "detail": "Ink blots, rust stain, heavy overwrite, page edge, or faint/aberrant strokes on the single available DECODE scan."
+   },
+   {
+    "item": "6 uncertain/damaged bracketed groups ([M?], [Lxx?] x 2, [Lx?], [DC?], [?]) plus plain date [22] (kept bracketed as a hole)",
+    "blocker": "open-codes",
+    "detail": "No Family K nomenclator key sheet located; [22] and [DC?] stay bracketed conservatively in the strict count."
+   },
+   {
+    "item": "14 certain unexpanded nomenclator code-groups ([Lxxxx], [80] x 8, [20], [70] x 3, [90])",
+    "blocker": "open-codes",
+    "detail": "External calendar glosses exist in CSP Milan vol. 1 no. 245, but no Family K nomenclator key sheet has been located."
+   },
+   {
+    "item": "8 textual divergences against the ASMi, Potenze Estere, Borgogna copy behind CSP Milan no. 245 (incl. parlamento vs parentato and omitted L16-L20)",
+    "blocker": "needs-physical-access",
+    "detail": "The physical Borgogna manuscript copy is not online; collation rests on Hinds's printed summary."
+   },
+   {
+    "item": "Sibling Family K records R5511 and R5513 remain decoded, not read in targets/sforza1598/outside_prabal-rje_2026-11-19/",
+    "blocker": "workable",
+    "detail": "Left untouched out of scope for this R5512 sign audit."
+   }
+  ],
   "verification": [
    "key confirms",
    "historical consistency",
@@ -200,10 +239,10 @@
     "doc": "R5512",
     "label": "R5512, cart. 1598 no. 38: Pietro de Aliprandis from Ghent, 12 February [1473?]",
     "transcription": [
-     "r5512_signs.txt"
+     "r5512_signs_v2.txt"
     ],
     "decryption": [
-     "r5512_decryption.txt"
+     "r5512_decryption_v2.txt"
     ],
     "reading": [
      "reading.md"
@@ -214,18 +253,13 @@
     "language": "it",
     "state": "read in part",
     "summary": "From Ghent on 12 February [1473?], Pietro de Aliprandis reports that the Duke of Guelders's daughter's match with [Lxxxx] has stalled while [80] holds his son and seeks the duchy as a gateway into Germany, relays negotiations with the estates of Flanders and Brabant, an anti-conciliar dispute involving [M?] and [Lxx?], a maritime dispute over the astorlini, and an English ban on loading English goods onto galleys at Bruges, and adds a postscript on [80] summoning galleys to Silice.",
-    "cipher_words": 379,
-    "holes": 77,
-    "read_share": 0.797,
-    "note": "Strict count: 302 of 379 words unmarked (79.7%), 77 holes (46 slots with an editorial mark, among them the date [22], and 31 open slots). Contributor's count: of 391 total slots, 12 are certain unexpanded code-groups (leaving 379 non-code slots, with [22] reclassified as a plain date), 31 are open holes (23 unclear/non-word slots including apreoia and becho + 8 ?-marked groups), and 348 are read (348/379 = 91.8%, or 348/391 = 89.0% of all slots).",
-    "reading_review": {
-     "grade": "B",
-     "by": "PR review of #2987 (AI agent, for the maintainers); not a person",
-     "date": "2026-12-21",
-     "note": "Key replay exact (391 slots, 0 mismatches). Lines 1-3 and 19-20 were checked on the DECODE image in the review of #2736. The Italian reads in sentences and agrees with the printed summary, CSP Milan I no. 245. Not A: 348 of 379 slots are counted read but only 302 are unmarked, and the transcription is not blind."
-    }
+    "cipher_words": 377,
+    "holes": 61,
+    "read_share": 0.838,
+    "note": "Strict count (22 Dec 2026 blind R5512 sign audit): 316 of 377 non-code words unmarked (83.8%), 61 holes (39 loop-O [b/h] words incl. L11.10 hLRv1O5, 15 unclear/emended slots, 6 ?-marked bracketed groups, and [22]). Of 391 total slots, 14 are certain unexpanded code-groups ([Lxxxx], [80] x 8, [20], [70] x 3, [90]). Prior PR #2987 strict count was 302/379 (79.7%, 77 holes).",
+    "reading_review": {"grade": "B", "by": "PR review of #3190 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read reading.md against r5512_decryption_v2.txt: the Italian builds sentences from start to end (the Guelders match, the talks with the three estates, the galleys at Bruges, the ban on lading) and agrees with the printed summary, CSP Milan I no. 245. decode.py --v2 replays 391 slots with no mismatch. B, not A: 61 of 377 words are holes, 39 of them the b/h loop sign, and five or six settled words rest on worn or blotted signs."}
    }
   ],
-  "notes": "Follow-up to #2699 and #2736. Sibling Family K records R5511 and R5513 stay untouched in targets/sforza1598/outside_prabal-rje_2026-11-19/ as decoded, not read. No blind second transcription exists for R5512. No DECODE images included."
+  "notes": "Follow-up to #2699, #2736, and #2987. Sibling Family K records R5511 and R5513 stay untouched in targets/sforza1598/outside_prabal-rje_2026-11-19/ as decoded, not read. Blind sign-by-sign transcription of R5512 P1 completed 2026-12-22 (transcription_r5512_fresh_kuba.txt, LF SHA-256 6ec49f463f6578bda3e037883e3d4221ffe3494403dcffdcb74f590a289ccea3; blind order rests on our own record since first published here). No DECODE images included."
  }
 }

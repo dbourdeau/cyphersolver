@@ -273,5 +273,5 @@ the full-size scans (`00120R`, `00131R`, `00164R`, `00174R`, `00208L`): every gl
 are now attested and 14 remain without a gloss. In the strict gloss-only count this moves one word, *både* in 5974 (74 -> 75);
 5873 (245 of 257) is unchanged. No key value and no reading changes, and the frozen files in `verification/` are untouched.
 
-Still needed before the letters can be written up: the six corrected readings as files, one per letter, each with an English
-translation, listed in `outcome.texts` in `profile.json`. They exist now only as the fixes the replay script applies.
+The six corrected readings and their English translations are in `texts/`, one pair per letter, listed in `outcome.texts` in
+`profile.json` (PR #3067, 22 Dec 2026). Replayed again in that review: 1,434 groups, no difference from the key output.

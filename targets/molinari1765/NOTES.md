@@ -1,6 +1,6 @@
 # Consul J. A. Molinari's letters from Tunis, 1764-1770: a French 3-digit code run together with nulls 0 and 9 (Riksarkivet R0003585, lead 2260)
 
-Status: in progress (all glosses counted, awaiting review)
+Status: read (from the period decipherment)
 
 Stockholm, Riksarkivet, *Diplomatica Turcica, bihang Tunisica*, SE/RA/2119/2119.7/2 (image series R0003585, Public Domain
 Mark), letters of the Swedish consul Johan Adam Molinari at Tunis. Lead 2260 was closed by vetting on 6 Nov 2026 as read:
@@ -103,12 +103,12 @@ Contributed by William L. L. Williams V (GitHub willwilliams111), transcription 
 
 ## Next steps
 
-- Reviewer: grade the reading (all letters have a counted period decipherment) and set the class.
+- Compiled all 11 letters (38 glossed pages, 4,383/4,383 words) verbatim into flowing French prose (`reading/reading.md`, `_check_reading.py` clean share `0.886`, 310/350 sentences) and full English translation (`reading/translation_en.md`), 22 Dec 2026; `reading_review` left open for maintainer grading.
 - Optional: decode the cipher rows of the new pages with his key as a second check of the transcribed glosses.
 
 ## Remaining gaps
 
-- none blocking: every cipher letter has a glossed copy transcribed and counted (round 38)
+None. The digit row at the foot of 00132_R was listed here as unglossed. Its gloss is the line written above it, *Ce qui donne, Monseigneur, un peu plus à penser* (read on the image in the review of PR #3134, 22 Dec 2026; the key gives the same words). It opens Letter 6. With it: 4,392 gloss words, 5 of them doubtful in brackets. `reading/count_glosses.py` does not count these 9 words.
 
 ## Escalation
 

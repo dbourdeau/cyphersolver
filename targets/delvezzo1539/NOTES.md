@@ -25,7 +25,8 @@ names. The values come from decipherments of the time written between the lines 
 
 - **h = o is glossed.** The contributor counted it by use in L1 alone. The period hand glosses it in *risposi* and *milano* (342 c. 5r), *rospigliosi* (342 c. 1r; 344 c. 69r) and *milano* and *aviso* (349 c. 342r).
 - **t, a short crossed stroke, is i and sometimes e**: i in *dire* (342 c. 14r), e in *pace* (342 c. 1r). It is easily taken for f (= e).
-- 29 = nn has no gloss: it is inferred from *condennato* in L1.
+- 29 = mm (*condemmato*, L1) has no gloss in the letters. The value is from DECODE R6011, as the contributor reports it (issue #3013, 22 Dec 2026); the table was not seen here. It was filed as nn, from the sense. The word stays a hole.
+- R6011 is this key, by the same report. It also gives 55 = rr, 70 = zz, Kk = *Imperatore*, KK = *Francia*, mm = *Silvestro Aldobrandini*. It has no value for 51, 81, 82, 83, 94, 97, 98, 6g. and &p. R6012 is Campana's key; R6321 and R6712 are not del Vezzo's.
 - No gloss found for Mm, SS, 51, 81, 82, 83, 94, 97, 98, 6g., &p. on any of the ten letters.
 - KK is glossed *Cesare* or *l'Imperatore*, and also *francia* (342 cc. 1r, 8r; 354 c. 58r). In L1 and L4 a person other than the king is meant, so it is read *Cesare*.
 
@@ -42,7 +43,7 @@ or corrected, a value without a gloss, or an unglossed code is a hole.
 
 The total in L1 falls by one because two of the "unread groups" are one word, *pensione*. The 32 holes of L1: 16 codes without a gloss (51 four
 times, 81, 83 and SS twice, 82, 94, 97, 98, 6g., &p.); aA on the verso (glossed *Lucca*, but a person here); six groups not read (r01 two, r05 one,
-r06 two, r07 one); and *[essequir], [la], [governarmi], [risposi], [alcuna], [tenga], [condennato], [tacere], [sapir]*. The 2 holes of L4: *[morte]*, *Mm*.
+r06 two, r07 one); and *[essequir], [la], [governarmi], [risposi], [alcuna], [tenga], [condemmato], [tacere], [sapir]*. The 2 holes of L4: *[morte]*, *Mm*.
 
 For the whole issue (four letters) the submitted count is 92 of 138, or 91 without the values taken only from DECODE R6020; with the two words added
 here it is 94 of 137.
@@ -84,15 +85,15 @@ Catalogue vetting of 6 Nov 2026: DECODE, Tomokiyo's Cryptiana, Lasry's list, the
 
 ## Remaining gaps
 - L1 r01, r05, r06, r07: six groups under the show-through or smudged - blocker: workable; go on with the separated layers, starting from *parlato*, 6g. and *casi*
-- L1 codes 51, 81, 82, 83, 94, 97, 98, 6g., &p., SS, and L4 Mm - blocker: workable; filze 337-354 were not paged through for other glossed letters, and the contributor is still checking DECODE's photographs of further Medici keys (R6011-R6027, R6321, R6712)
+- L1 codes 51, 81, 82, 83, 94, 97, 98, 6g., &p., SS, and L4 Mm - blocker: workable; filze 337-354 were not paged through for other glossed letters; the key table DECODE R6011 has no value for the figures (contributor's report, 22 Dec 2026)
 - L1 aA (verso) as a person - blocker: too-short; once
-- L1 letters left out or wrong as written (*tac[e]re, sapi[r], teng[a]*) and 29 = nn - blocker: too-short; the sense fixes the words, no source confirms them
+- L1 letters left out or wrong as written (*tac[e]re, sapi[r], teng[a]*) and 29 = mm - blocker: too-short; the sense fixes the words, no source confirms them
 - L4 *[morte]* - blocker: illegible; stain after the 4
 
 ## Escalation
 - [ ] siblings: the ten glossed letters were used; the rest of the network's letters were not paged through
 - [x] clear-pages: neighbouring leaves are clear letters, none a decipherment (catalogue vetting, 6 Nov 2026)
-- [ ] known-keys: DECODE's Medici keys of 1539-1546 are being checked by the contributor
+- [x] known-keys: DECODE R6011 is this key; it gives no value for the open figures (contributor's report, 22 Dec 2026)
 - [x] print: inventory, Desjardins III, Tomokiyo, Lasry, HCPortal register: nothing
 - [ ] key-rebuild: 51, 81, 83 and SS recur and may yield to context
 - [ ] retry: read r01 and r05-r07 again on separated layers

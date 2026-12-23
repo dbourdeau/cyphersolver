@@ -24,7 +24,7 @@ deposit also covers three cipher systems of Göran Sperling (Malmö 1677-1679, c
   Every letter has three homophones (e.g. e = 26, 59, 84).
 - Nulls: 7, 8, 9 and every two-digit group ending in 0 or 1 (21 in all); they stand mostly between words.
 - Three-digit groups 100-389: a German word nomenclator, 47 codes used, 8 graded probable by him (all eight holes in the readings); homophones for
-  *undt* (115, 365), *uns* (112, 372), *zu* (108, 389).
+  *undt* (115, 365), *zu* (108, 389). Five codes were corrected on 22 Dec 2026 (section below).
 - `key.tsv` is his key in one file (letters, nulls, codes with his grade).
 
 ## Checked here (round 28, 9 Dec 2026)
@@ -39,7 +39,7 @@ deposit also covers three cipher systems of Göran Sperling (Malmö 1677-1679, c
 - **Image spot check**: lines 367R L01-L04 and 369R L01-L04 (first four cipher lines of each letter) against the IIIF
   images at full size: every group agrees (98.66.15.74.42.7.32 / 59.23.88.50.41.65.17.44.22.64.76.8.19.48.80.31 / ...).
 - **Recount by the read bar** (probable words, supplied and corrected letters are holes): 5786, 263 cipher words,
-  252 read, read share 0.958; 5787, 93 cipher words, 90 read, 0.968 (`research/reading_audit/v10_relabel.py`). His own counts were 257
+  253 read, read share 0.962; 5787, 93 cipher words, 89 read, 0.957 (22 Dec 2026, after the code corrections; before them 252 and 90, 0.958 and 0.968, `research/reading_audit/v10_relabel.py`). His own counts were 257
   sure + 7 probable of 264 and 92 + 1 of 93, with the supplied letters counted as read. Both letters stay above 95%.
 - **Held-out claim.** He built the key by annealing on 5786 alone and scored the frozen key on 5787 (z = +17.21 raw,
   +30.33 after regularising the grid). Nothing was frozen in this repository before the measurement, so the order
@@ -56,11 +56,19 @@ table for the incoming German letters. No printed edition of these two letters w
 correspondence in *Handlingar rörande Skandinaviens historia* or similar has not been checked). The key was recovered
 the day after the entries were published.
 
+## Codes corrected (22 Dec 2026, issue #3202, Gustav Fagerlind)
+
+Other Fersen letters of 1676-77 in the same key carry a decipherment of the time between the lines. They give 112 = auch (was uns),
+123 = durch (was ent, probable), 193 = Flotte (was ferner). Seen here by an AI agent on the images R0003389_00113, 00116 and 00118.
+Two more follow from the text of 5787: 118 = uns (was so), which the contributor also reports from the letter of 11 July (not checked here on the image),
+and 372 = Wasser (was uns), probable only: *uns zu Wasser einzusperren* fits, and 372 stands in the alphabetical order of the
+codes after 367 Volck and 370 Wacht. The rest of the key is Viktor Kvant's and unchanged.
+
 ## Remaining gaps
 
-- 8 probable nomenclator values (123 ent, 135 Braunschweig, 164 Dessein, 173 Express, 255 Lüneburg, 259 Major, 323
-  Resolution, 381 wohl), each seen once or twice; all eight are holes in the readings (seven in 5786, one in 5787) - blocker:
-  open-codes; no other letter in this key is known, context alone narrows them
+- 8 probable nomenclator values (372 Wasser, 135 Braunschweig, 164 Dessein, 173 Express, 255 Lüneburg, 259 Major, 323
+  Resolution, 381 wohl), each seen once or twice; all eight are holes in the readings (six in 5786, two in 5787) - blocker:
+  open-codes; the 1676-77 letters with interlinear decipherments (below) do not settle these eight so far
 - Six letters the writer left out or miswrote (s[o], h[o]ffen, [ge]fochten, abg[e]presset, [m]eine, woll[e]) - blocker:
   illegible; read as written on the manuscript, counted as holes
 
@@ -95,3 +103,12 @@ and English translations. Catalogue 5786 and 5787 were found and vetted by the p
 - Viktor Kvant, *Four Swedish Chancery Cipher Systems from Besieged Malmö during the Scanian War (1677-1679)*, Zenodo,
   9 Dec 2026, doi:10.5281/zenodo.25002800 (files in `contributor_kvant/`).
 - Issue #1566: https://github.com/dbourdeau/cyphersolver/issues/1566
+
+## Independent verification (22 Dec 2026, Jakub Frąckiewicz)
+
+AI-assisted blind verification from the raw Riksarkivet IIIF scans (`R0003389_00367`, `_00368`, `_00371`), using `Gemini Helium High` (orchestrated by `Gemini Neon`); no human palaeographer check. Frozen blind transcriptions and SHA-256 digests were recorded before opening any file in `targets/fersen1677/` (note: the hashes are first published with this PR, so the blind order rests on our own record). Full report and stdlib comparison script in [`verification_kubafracek/`](verification_kubafracek/report.md).
+
+- **5787 (full, 367R L01–368L L14):** 379 / 383 (98.96%) exact aligned match; all 4 mismatches (`367R L03` tok 5, `367R L06` tok 13, `367R L09` tok 17, `368L L13` tok 5) resolved unambiguously in favour of the existing transcription on 4×/8× raw-ink crops.
+- **5786 (folio 00371L, 371 L01–L09):** 182 / 183 (99.45%) exact aligned match; the single mismatch (`371 L05` tok 16: blind `98?` vs repo `48`) resolved unambiguously in favour of `48`.
+- **Combined:** **561 / 566 (99.12%)** exact aligned match; **0 errors found** in the checked repository transcriptions. Folios `00369R` and `00370` of `5786` were not transcribed in this pass.
+- **Doubts independently confirmed on raw 8× ink:** `367R L06` tok 13 genuinely reads **`35`** (writer's slip for *meine*, properly a hole); `368L L13` tok 5 (previously noted above as not re-checked here) genuinely reads **`75`** (*t* in *sturtze*); `367R L08` tok 4 (`84`) is heavily overwritten/blotted but confirms `84`. No existing transcription, key, reading, or score was altered.
