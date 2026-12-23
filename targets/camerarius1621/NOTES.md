@@ -176,3 +176,27 @@ transcribed in this folder. It is now listed as `not prose` with `transcription_
 out what is recorded about the series (the survey above and the `key.tsv` rows taken from n.129, n.133, n.149,
 n.152, n.172, n.193, n.196). Open, as before: the letters themselves are transcription jobs (images public; not
 undertaken). n.194 is unchanged.
+
+## 22 Dec 2026: complement to the key from Clm 10416 n. 59-60 (lead 2185)
+
+Contributed by Brice Dudout, with a Claude agent (claude-opus-5-6). No person has checked the values against the images. The key is WAINUT's;
+this adds to it. `key.tsv` and the files of n.194 are **not changed**.
+
+Two pieces on the succession in Bohemia (MDZ bsb00116464, scans 510-520) are in the same code and carry decipherments of the time. No passage in
+them was unread, so nothing is claimed as a new reading. `n59-60/key_extension.tsv` has 49 letter signs and 99 code groups, 9 of them
+already in `key.tsv`.
+
+**Test of the letter signs** (`n59-60/frozen/`, protocol in French): the table of n. 59 on the spelled words of n. 60. All 109 signs it covers, of
+149, agree; the best of 200 permuted tables reaches 0.229 (bar 0.85, set before). Limits: the glosses had been seen; the hashes were made locally;
+one spelling in `spelled60.tsv` was corrected after a first freeze, before any score (*sanctone*); one word was left out. The code groups were not tested.
+
+**Proposed for `key.tsv`, for its author to decide:**
+
+- **43**: *Achatius von Dohna*. The gloss in n.194 (scan 799) reads "Herr Ach. von Dona" to our agent, which fills the open first word. One reading.
+  It does not settle whether the group is 43 or 143; 43 is also *o* in n. 59-60.
+- **2714** *Spanische*: the gloss here gives the same value, so the doubt could go.
+- **2472** [Reichstag]: 2470 is *Reichsstände* here, which fits the slot.
+- 554, 1646, 1679, 1680, 2263 and 2368 agree; 1682 *König* is consistent.
+
+Prior art, 22 Dec 2026: nothing on Clm 10416 in the HCPortal AI register (2184 records) or in 33 of about 320 Cryptiana pages; in the repository, lead
+2185 and pull request #265 (leads). DECODE was not searched live: **inconclusive**. No edition of the two pieces found; Schubert (1955) not opened.
