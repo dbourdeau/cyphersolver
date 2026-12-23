@@ -272,6 +272,12 @@
    "kind": "transcription",
    "what": "Images 3-6 (78 cipher lines, 1,232 signs) transcribed twice, once blind (0.990 agreement), and decrypted with the frozen key unchanged. 516 words, 467 given by the key alone (90.5 %). Trigram measure -2.141 per letter against at most -3.028 for 200 permuted keys. Five sign rules proposed from this letter would bring 39 more words; they are not in the key or the count.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "what": "Sign rules proposed on images 3-6 tested on another letter with its period decipherment (1410,65-66), criterion hashed beforehand, two transcriptions blind to key, rules and clear text. Small 2 above = cancelled (5 of 6), tilde = r (3 of 3) and underline = l (3 of 3) pass; 2 + vowel mark = f, dot before 7 = ch and two dots above 15 = ll not testable (fewer than 3 occurrences). The count of images 3-6 is unchanged.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -360,7 +366,7 @@
     "state": "read in part",
     "read_share": 0.905,
     "summary": "The ambassadors asked the Signoria to look into any foreign dealings behind the conspiracy, and were thanked by two senators. They want to answer those who say the King knew of the plot, and suggest that a minister of weight speak to the Genoese or their ambassador. The absent have been condemned to death and loss of goods; two of three dismissed judges are held and tortured, the third has fled, and one is charged with writing to the bishop of Acqui.",
-    "note": "516 cipher words: 467 given by the frozen key (90.5 %), 39 more with five sign rules proposed from this letter, 8 probable, 2 holes. Two model transcriptions, one blind; not checked by a person."
+    "note": "516 cipher words: 467 given by the frozen key (90.5 %), 39 more need sign rules proposed from this letter (23 of them the three rules that passed on 1410,65-66), 8 probable, 2 holes. Two model transcriptions, one blind; not checked by a person."
    },
    {
     "doc": "ags_est_1410_135",
@@ -392,12 +398,12 @@
    {
     "item": "Images 3-6 of 1410,115: 39 words that need a sign rule, 8 probable, 2 holes (code group 80, a crossed 4)",
     "blocker": "workable",
-    "detail": "test the sign rules of dudout/images_3_6/README.md on the glossed pair 1410,65-66"
+    "detail": "three of the rules passed on 1410,65-66 (dudout/images_3_6/rule_test_1410_65/); the others need more glossed letters of 1577"
    },
    {
     "item": "Marks not in K_P2: tilde over 33, underline, small 2 above, dot after vowel 2, code 30. underlined",
     "blocker": "open-codes",
-    "detail": "Rules proposed from images 3-6 in dudout/images_3_6/README.md (small 2 = cancelled, 2 with a vowel mark = f, underline = l); not added to the key."
+    "detail": "Small 2 = cancelled, tilde = final r and underline = l passed a test on 1410,65-66 (dudout/images_3_6/rule_test_1410_65/); 2 with a vowel mark = f is still a proposal. None is added to the key."
    },
    {
     "item": "Guesses: Fiesco (signs fiesbo), acá llaman (signs a? quilaman), inferiores (signs jn?riores), mucho (signs meco)",

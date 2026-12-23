@@ -145,8 +145,8 @@ values cannot be rerun, because the 1410,77 transcription it used is not in the 
 
 ## Remaining gaps
 
-- Images 3-6: 39 words that need a proposed sign rule, 8 probable, 2 holes - blocker: workable; test the rules on the
-  glossed pair 1410,65-66 (`dudout/images_3_6/README.md`).
+- Images 3-6: 39 words that need a proposed sign rule, 8 probable, 2 holes - blocker: workable; three rules passed on the
+  glossed pair 1410,65-66, the other three need more glossed letters (`dudout/images_3_6/rule_test_1410_65/`).
 - Unidentified marks - blocker: open-codes; tilde over 33; underline (3 times); small 2 over 7+ (L08) and over
   6 + hook (L20); dot after vowel 2 (L13); code 30. underlined (L18). Proposals from sense only (underline r -> l).
 - Guesses - blocker: not-attempted; *Fiesco* (signs: *fiesbo*), *acá llaman* (signs: *a? quilaman*; the blind
@@ -230,3 +230,8 @@ Work by AI language-model agents for WAINUT (credit lccompany), from the images.
 467 words (90.5 %); its trigram score is above 200 permuted keys (-2.141 against at most -3.028 per letter). Over the whole
 cipher (104 lines, not about 130) this makes 640 of 703 words, 91.0 %, with the figure for images 1-2 left as it is on this page. Under
 95 %: read in part. Five sign rules proposed there may settle several marks left open on images 1-2; none is added to the key.
+
+**Rule test, 23 Dec 2026** (`dudout/images_3_6/rule_test_1410_65/`; criterion hashed before the pair was opened). On 1410,65 against its
+period decipherment 1410,66: small 2 above = sign cancelled (5 of 6), tilde = r (3 of 3, final *r* only) and underline = l (3 of 3) pass.
+2 with a vowel mark = f, dot before 7 = ch and two dots above 15 = ll had too few occurrences to be tested. The headline is unchanged (467 of
+516, 640 of 703), because the protocol of images 3-6 fixed that count. With the three rules, a second count that departs from it is 490 of 516.

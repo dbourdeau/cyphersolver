@@ -35,7 +35,12 @@ count treats u/v, i/j/y and doubled letters as equal.
 
 ## Sign rules seen on images 3-6
 
-Proposals, not added to the key.
+Proposals, not added to the key. Tested on another letter with its period decipherment, 1410,65-66 (`rule_test_1410_65/`):
+**small 2, tilde and underline pass; 2 = f, dot before 7 = ch and two dots above 15 = ll could not be tested** (too few occurrences).
+
+With the three rules that pass, 23 of the 39 words are read: 490 of 516 (95.0 %, 0.9496 unrounded, so still under the bar). Eight of the 23 rest on
+a form of the tilde that did not occur in the test (over 30, 33 or 35); without them the figure is 482 (93.4 %). This second count departs from
+the protocol of images 3-6, which makes a hole of every value not known beforehand. The headline stays 467 of 516.
 
 - **small 2 above a sign: the sign is cancelled** (*exhorta*, *lexos*, *rayz*);
 - **2 with a vowel mark: f** (*oficio*, *fue*, *confundir*, *defender*, *ofrescieron*); the key already has 26 = *fi*;
@@ -51,7 +56,7 @@ changed here.
 ## Limits
 
 - Both transcriptions and the reading are by AI agents of the same model; no person has checked them.
-- The sign rules have not been tested on another letter. The glossed pair 1410,65-66 would be a fair test.
+- Three of the sign rules are still untested on another letter (see above). More glossed letters of 1577 would be needed.
 - Images: PARES 3577720, used privately; no image, crop or derivative is included. Origen de los datos: Ministerio de Cultura.
 - DECODE public records searched on 23 Dec 2026 ("Idiaquez", "Idiáquez", "Simancas", "Genova 1577", "1410"): no record of leg. 1410.
   Of the 20 Simancas rows listed, the 12 displayed belong to other legajos.
