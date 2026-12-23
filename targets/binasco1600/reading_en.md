@@ -20,13 +20,13 @@ And for all that he exalts the [actions?], rents and forces of his king, he seem
 
 The day before he left he visited this Senate, by whom he was received with extraordinary courtesy. Those who attended him while he was here were the [...] lords Lomelin and Aderno, and the kinsmen, the [...] and the connections of the former.
 
-The common people of the place, though not all, were glad to see him; and among the great there is no lack of people who say how well it would suit the republic to receive in it an ambassador of France.
+The common people of the place(?), though not all, were glad to see him; and among the great there is no lack of people who say how well it would suit the republic to receive in it an ambassador of France.
 
 Which is to remind Your Majesty not to forget the matter of Finale, as I humbly beg, to fulfil the obligations of a faithful servant and vassal.
 
 **B. No. 170, same day**
 
-Baron Becaria, after entering the fief and place of Campi(?), has written to this Signoria that he did it so that no other prince should get in there, giving it to be understood that the state of Milan was keeping an eye on it, as if the post(?) deserved it.
+Baron Becaria, after entering the fief and place(?) of Campi(?), has written to this Signoria that he did it so that no other prince should get in there, giving it to be understood that the state of Milan was keeping an eye on it, as if the post(?) deserved it.
 
 The matter of Finale is passed over in silence [...]. The emperor returns to [...] and [...] this republic has entrusted its affairs to Juan Ambrosio Doria, who is there on his own business.
 

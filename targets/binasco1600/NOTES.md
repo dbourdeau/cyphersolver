@@ -40,11 +40,22 @@ Second transcription by another agent, without key or text: 904 of 905 groups eq
 | A | 379 | 291 (76.8%) | 84 | 4 |
 | B | 144 | 104 (72.2%) | 37 | 3 |
 
-- `key_proposed.tsv`: 93 values proposed from context, after the measure. Many occur once. They were not tested. Tomokiyo or Lasry had published 28 of these codes: 25 agree with at least one of them (500:, which Lasry gives as SB, counted as the same), and 417, 460 and 484 differ in one letter. We had seen their tables, so this is not an independent check.
+- `key_proposed.tsv`: 93 values proposed from context, after the measure. Many occur once. They have no conclusive test (see no. 174 below). Tomokiyo or Lasry had published 28 of these codes: 25 agree with at least one of them (500:, which Lasry gives as SB, counted as the same), and 417, 460 and 484 differ in one letter. We had seen their tables, so this is not an independent check.
 - Weakest proposals: 166: (account), 483: (Saluzzo), 887 (hablaria), 944: (Signoria, perhaps a slip for 494:).
 - Open: 199:, 687, 331, 293:, 576:, 239:, and the small triangle in A2.7. Also unclear although read: "mo sennoraes" (A2.14, 468 is damaged), "destando" (A1.18), "poesto" (B1.6).
 - "Campi" (174 553) is what the groups give; the fief has not been identified.
 - One AI agent built the key, transcribed first and read. No person has checked the signs or the reading.
+
+## Test of the proposed values on no. 174: not conclusive (23 December 2026, 02:58, Paris time)
+
+AGS EST,LEG,1430,174 (PARES 3666227), Binasco to Philip III, 20 March 1600, has cipher passages with a decipherment of the time in the margin. The rule was hashed before its groups were transcribed and before the margin was read (`test174/PROTOCOL-2.md`). The second transcriber worked from crops without the margin: 177 of 180 groups equal; the line C1.11 (4 groups) was missing from those crops. The frozen key alone placed the groups on the decipherment (89% of its values fit), then each proposed value was compared with the letters found at its place.
+
+- **The list does not pass.** Only 6 proposed codes stood in a testable place; the rule asked for 8. Five were right (484 ne, 492 nal, 811 ya, 907 cre, p a); the best of 200 shuffles had 2. No value changes status, and no. 168 was not read, as the rule said.
+- **One was wrong.** 337:, proposed as "lugar", stands for "licencia" in no. 174 (C1.14). The two places where we read "lugar" (A2.16, B1.2) are now marked (?); 514 words remain with proposals instead of 516. The strict count (395) does not use proposed values and is unchanged.
+- Six more proposed codes stand beside a group that has no frozen value, or that did not fit, and were not tested: 166, 185, 188, 481:, 573, 851. 427 in C2.2 was first typed 477, then corrected on the image before the margin was opened.
+- Seen too early: a few words of the last line of the decipherment, which runs under the cipher, were visible in the first transcriber's crop. The groups struck out in the original were not transcribed.
+
+`key_proposed.tsv` is left as hashed; it still shows "lugar".
 
 ## Prior art, 23 December 2026
 
@@ -60,6 +71,6 @@ Second transcription by another agent, without key or text: 904 of 905 groups eq
 
 ## Files
 
-`cipher.txt`, `transcription2.txt`: the two transcriptions. `key.tsv`: the frozen key. `key_proposed.tsv`: values proposed afterwards. `reading_es.md`, `reading_en.md`: text and translation. `words.txt`, `words.py`: word division and count. `decode.py`: group by group. `lm.py`, `measure.py`: the measure, run as `python3 measure.py key.tsv ../../lang/lexicons/es.json.gz cipher.txt A`.
+`cipher.txt`, `transcription2.txt`: the two transcriptions. `key.tsv`: the frozen key. `key_proposed.tsv`: values proposed afterwards. `reading_es.md`, `reading_en.md`: text and translation. `words.txt`, `words.py`: word division and count. `decode.py`: group by group. `test174/`: the test on no. 174 (`python3 align2.py cipher174_final.txt gloss174.txt`, beside copies of the two key files). `lm.py`, `measure.py`: the measure, run as `python3 measure.py key.tsv ../../lang/lexicons/es.json.gz cipher.txt A`.
 
 Images: Origen de los datos: Ministerio de Cultura (España), Archivo General de Simancas, PARES. None is reproduced here.
