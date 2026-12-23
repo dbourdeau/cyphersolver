@@ -29,7 +29,7 @@ On 27 June the ministry sends fifty men of the 18th to Casas Grandes "because a 
 
 ## The cipher
 
-Two figures for each letter, mixed with clear words, no word division inside the cipher. Each letter has a run of one to four numbers in a row, in a mixed order of letters:
+Two figures for each letter, mixed with clear words, no word division inside the cipher. Each letter has a run of one to three numbers in a row, in a mixed order of letters:
 
 | numbers | letter | numbers | letter | numbers | letter |
 |---|---|---|---|---|---|
@@ -52,6 +52,10 @@ Numbers above 61 stand for words: 79 is *Regimiento* (pencil over it on PDF 83, 
 4. Check from outside: PDF 83 (jl10) has a pencil decipherment of the time over every number, and PDF 85 a pencil clear copy of the same telegram. Read after the key was fixed, it gives the same letters on all 47 numbers (*no es conveniente que disponga Ud. que el primer cuadro Regimiento se mueva de Durango*) and supplies *Regimiento* for 79. PDF 51 (jl03) has faint pencil letters over the first eight numbers, *e m b a r c a n*, which also agree with the key.
 
 Transcription by Anthropic Claude from the PDF at 170 dpi; every misfit was looked at again on an enlarged crop (PDF 19, 40, 48, 51, 72, 101). One reader, not blind. No check by a person.
+
+## Statistical validation
+
+`docs/_validate.py` (22 Dec 2026), on `validation.tsv` (846 numbers with a letter value, 55 different numbers; the key's own output, corrections not used; written by `mk_validation.py`), model es-modern: **pass**. The key scores -2.243 per letter; 200 random keys of the same kind average -6.724 (z = 9.7); keys fitted to shuffled text reach -3.411 at best. The test was run after the reading and is not a held-out test. It supports the key, not the open code numbers or the corrected words.
 
 ## Transcription doubts
 

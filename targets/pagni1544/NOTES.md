@@ -42,7 +42,7 @@ del Vasto (Desjardins, no. XIV); the prince may be the prince of Salerno, but th
 
 - 8 of 78 (line 1) - read: 8; checked: image, decode; written over another figure
 - first 4 of the first 49 (line 4) - read: 4; checked: image, decode; written over another figure
-- na (line 4) - read: na; checked: image; two clear letters
+- na (line 4) - read: na; checked: image, decode; two clear letters
 
 ## Prior art
 

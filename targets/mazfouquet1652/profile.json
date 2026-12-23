@@ -152,6 +152,7 @@
   }
  ],
  "outcome": {
+  "validation": {"date": "2026-12-22", "model": "fr-grand-siecle", "file": "validation.tsv", "tokens": 128, "types": 60, "tokens_per_type": 2.13, "score": -2.218, "nulls": {"random keys": {"n": 200, "mean": -3.448, "sd": 0.174, "max": -2.989, "z": 7.1, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.053, "sd": 0.043, "max": -1.996, "z": -3.9, "p": 1.0}}, "power": -2.082, "verdict": "underdetermined", "notes": "docs/_validate.py on the bare runs of f. 23, run at the write-up: too few signs for a table of this size. The test on ff. 26-27 is the evidence."},
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
@@ -203,8 +204,18 @@
     "cipher_words": 52,
     "holes": 4,
     "reading_review": {"grade": "A", "by": "PR review of #3141 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Whole sentences in good French; the words read from the bare runs fit the clear text on both sides. f. 23v was opened (Gallica, canvas 41) and its bare runs agree with the transcription."}
+   },
+   {
+    "doc": "fr23202-f26",
+    "label": "The letter of Sedan, 26 December 1651: runs used to test the table",
+    "transcription": "measure/holdout_f26-27.tsv",
+    "decryption": "measure/holdout_f26-27.tsv",
+    "language": "fr",
+    "state": "not prose",
+    "summary": "Runs with their old decipherment, used only to test the table."
    }
   ],
+  "key_evidence": "Table fixed before ff. 26r-27r were measured against their old decipherment: 0.928 on 15 runs, best of 200 permuted tables 0.309; 142 of 148 signs agree with S. Tomokiyo's published table.",
   "key_file": "key.tsv",
   "provenance": "contributed"
  }

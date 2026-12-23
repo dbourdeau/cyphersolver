@@ -81,23 +81,24 @@ These are slips of the writer or his clerk. The rule for slips of one digit asks
 
 ## Transcription doubts
 Every letter was copied twice from the images by AI agents; the second did not see the first copy. `readers/` has both. Signs that agree: no. 307, 140 of 149 (a sign that one reader marked doubtful counts as different); no. 316, 466 of 468; no. 350, 1,087 of 1,087; no. 351, 984 of 984; no. 352, 340 of 341. Both used the same photographs, a black-and-white film, so a fault of the film can deceive both.
-- 32 or 72 (307, v689.04, *convenisse*) - open: the sign is blurred.
-- 32 or 52 (307, v689.09, *movere*) - open: on the fold.
-- 52 or 82 (307, v689.07, *penderentur*) - open: thin strokes; 82 would be right, 52 a slip.
-- 25 (three times), 33, 38, 58 and 80 (307, seven places marked ? in the transcription) - open: smeared.
-- 22[7] (307, v689.03) - open: a hole takes the last digit. 227 stands three more times in the letter for the Prince.
-- 35 (316, v721.20, *tyrannico*) and 48 (316, v722.03, *inculcatum*) - open: a digit torn away. The sense asks for these two.
-- 46 or 48 (352, v863.21, *sanguinosa*) - open: rings on the film cover the second digit; the readers differ.
-- 43 or 45 (350, v854.43, *fatto*) - open: squeezed into the fold.
-- 43 or 45 (350, v854.47, *christianita*) - open: the same.
-- 42 (350, v857.56, *rutheni*) - open: the second digit is blurred.
-- ʒ (350, v854.49, *imperio*) - read: o; checked: image; the tall loop is clear of the line above.
-- 57 (350, v854.50, *alli*) - read: l; checked: image. It runs into the fold and is little clearer than the two 43s above. The status "read" of no. 350 hangs on it: with this word as a hole it has 193 of 204 (94.6%).
-- 49 (350, v857.57, *dansica*) - read: i; checked: image.
-- 57, ρ, ρ (351, v859.12 *alli*, .19 *poteva*, .23 *la*) - read: l, a, a; checked: image; rings of the film lie over them, the shapes are whole.
-- 30 and 43 (351, v859.07 *quel*, .11 *state*) - read: q, t; checked: image. A ring covers the 0 of 30 and all but the top of the 4 of 43; both readers marked them doubtful. With both as holes no. 351 has 195 of 200, and all five letters 535 of 567.
-- 15 (316, end of v721.12) - open: cut off by the edge. A number that means nothing if it is 15; no word changes.
-- Groups that the writer struck out on views 854, 857 and 863 are left out of the transcription.
+- 32 or 72 (307, v689.04, *convenisse*) - read: open; checked: image, decode, transcription; the sign is blurred.
+- 32 or 52 (307, v689.09, *movere*) - read: open; checked: image, decode, transcription; on the fold.
+- 52 or 82 (307, v689.07, *penderentur*) - read: open; checked: image, decode, transcription; thin strokes; 82 would be right, 52 a slip.
+- 25 (three times), 33, 38, 58 and 80 (307, seven places marked ? in the transcription) - read: open; checked: image, decode, transcription; smeared.
+- 22[7] (307, v689.03) - read: open; checked: image, decode, transcription; a hole takes the last digit. 227 stands three more times in the letter for the Prince.
+- 35 (316, v721.20, *tyrannico*) and 48 (316, v722.03, *inculcatum*) - read: open; checked: image, decode, transcription; a digit torn away. The sense asks for these two.
+- 46 or 48 (352, v863.21, *sanguinosa*) - read: open; checked: image, decode, transcription; rings on the film cover the second digit; the readers differ.
+- 43 or 45 (350, v854.43, *fatto*) - read: open; checked: image, decode, transcription; squeezed into the fold.
+- 43 or 45 (350, v854.47, *christianita*) - read: open; checked: image, decode, transcription; the same.
+- 42 (350, v857.56, *rutheni*) - read: open; checked: image, decode, transcription; the second digit is blurred.
+- ʒ (350, v854.49, *imperio*) - read: o; checked: image, decode, transcription; the tall loop is clear of the line above.
+- 57 (350, v854.50, *alli*) - read: l; checked: image, decode, transcription; it runs into the fold and is little clearer than the two 43s above. The status "read" of no. 350 hangs on it: with this word as a hole it has 193 of 204 (94.6%).
+- 49 (350, v857.57, *dansica*) - read: i; checked: image, decode, transcription.
+- 57, ρ, ρ (351, v859.12 *alli*, .19 *poteva*, .23 *la*) - read: l, a, a; checked: image, decode, transcription; rings of the film lie over them, the shapes are whole.
+- 30 and 43 (351, v859.07 *quel*, .11 *state*) - read: q, t; checked: image, decode, transcription; a ring covers the 0 of 30 and all but the top of the 4 of 43; both readers marked them doubtful. With both as holes no. 351 has 195 of 200, and all five letters 535 of 567.
+- 15 (316, end of v721.12) - read: open; checked: image, decode, transcription; cut off by the edge. A number that means nothing if it is 15; no word changes.
+
+Groups that the writer struck out on views 854, 857 and 863 are left out of the transcription.
 
 ## Remaining gaps
 - No. 307: eight words with a doubtful sign or a torn code (the Prince, convenisse, mensibus, millia, penderentur, conscribere, movere, Austriacis). Blocker: needs-physical-access. A colour photograph of views 689-690, or the leaf itself, would settle most of them.

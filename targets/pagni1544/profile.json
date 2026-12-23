@@ -126,9 +126,10 @@
    "kind": "verification",
    "what": "Four lines read from the image before looking at the contributor's text: 155 of 155 figures agree. Key pages sampled.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 72 tokens, 30 types, it-cinquecento order 4: reading -1.933 per letter; Verdict: too short.", "result": "partial"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-22", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 72, "types": 30, "tokens_per_type": 2.4, "score": -1.933, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -1.933; polyphony 0.0; 9 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
   "class": "read",
   "key": "recovered",
   "method": "key recovered based on plaintext from external sources",
@@ -147,10 +148,7 @@
    "total": 8,
    "tokens_open": 0
   },
-  "verification": [
-   "key confirms",
-   "historical consistency"
-  ],
+  "verification": ["key confirms", "historical consistency"],
   "provenance": "contributed",
   "key_file": "key.tsv",
   "credits": [

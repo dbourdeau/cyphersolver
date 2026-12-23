@@ -1,6 +1,6 @@
 # rech1913: six cipher postcards to the musician Hermann Rech, 1913-1916 (catalogue 11875)
 
-Status: read in part. Key recovered from the ciphertext alone. 399 of 424 cipher words sure (94.1%). Three cards are read (02, 10, 12); three are read in part (04: 93 of 96; 08: 55 of 58; 06, damaged: 54 of 70).
+Status: read in part, open avenues. Key recovered from the ciphertext alone. 399 of 424 cipher words sure (94.1%). Three cards are read (02, 10, 12); three are read in part (04: 93 of 96; 08: 55 of 58; 06, damaged: 54 of 70).
 
 ## The documents
 
@@ -54,11 +54,37 @@ A second reader, given only the images and the frozen key, transcribed the six c
 
 Prior art, 22 Dec 2026: catalogue.json, targets/ and research/ of this repository (main af3a072de33), open pull requests by title and folder, issues by search; Cryptiana (unsolved.htm and the German page, live); Klaus Schmeh's blog, by its search box; one general web search. Not checked: the live DECODE site, and HCPortal (the page did not load for a script). No reading found. Schmeh and Schrödel have published on many encrypted postcards; these cards were not found there.
 
+## A seventh card, 8 December 1913 (found at the write-up, 22 Dec 2026)
+
+Image 144 of the 145 of diary inv. 1984-1049 (https://global.museum-digital.org/object/3114568, CC0). All 145 were looked at; it is the only cipher seen. Kusel, 8 December 1913, to Hermann Rech, 23rd Infantry Regiment, Landau. Read with the frozen key by one AI reader who had the key in hand; no second reading. 68 of 73 cipher words sure; not in the count above. Italics = in clear.
+
+> Mei[n] lieber Hermann. Habe deinen Brief erhalten, herzlichen Dank dafür. Du must aber morchen mit der Karte zufrieden sein. Den Brief schreibe ich dir morchen Abend, dass ich dir gleich alles schreiben kann, was die Etschberger Bursch ge[sp]rochen haben. Die Zeit rükt immer näher heran, wo wir uns bald wiedersehn, denn ich freue mich doch so sehr darauf. Den Mittwoch erhälst du meinen Brief. *Ich wünsche dir* [d]ein liebes Herz *gute Besserung zu deinem Unwohlsein, bei mir geht es noch gut. Es grüßt* und küst dich herzl[ich dein]e Luis.
+
 ## Remaining gaps
 
-- Card 06: words under the glue scars (blocker: illegible).
-- Margins of cards 02-12 in clear, not transcribed (blocker: not-attempted).
-- A further cipher card of 8 December 1913 is named in the records of the diaries 1984-1048 and 1984-1049. It is not among the 28 images of 1984-1048 (record 3114569, looked through at small size); the 145 images of 1984-1049 (record 3114568) were not opened (blocker: not-attempted).
+- Card 06, words under the glue scars - blocker: illegible
+- Card 08, probable words - blocker: workable; the two readers differ or see only a slip
+- Margins of cards 02-12 in clear, not transcribed - blocker: workable
+- Card of 8 December 1913 - blocker: workable; needs a second, blind reader
+
+## Transcription doubts
+
+- Card 06, K or W - read: as the shape allows, else a hole; checked: image, decode, transcription (second reader)
+- Card 04, "weih", "verhprochen", "mitnander" - read: as written, counted as holes; checked: image, decode, transcription
+- Cards 02, 08, 10, 12, words where the two readers differ - read: settled on the shape of the sign, else a hole (see Second reading); checked: image, decode, transcription
+
+## Escalation
+
+- [x] siblings: the card of 8 December 1913 found in diary 1984-1049; the 28 images of diary 1984-1048 looked through
+- [x] clear-pages: no decipherment on the cards or in the museum's record
+- [n/a] known-keys: a private alphabet; the museum has no key
+- [x] print: no reading found, see Prior work
+- [x] key-rebuild: 20 signs, complete for these cards
+- [x] retry: second reading
+
+## Statistical validation (22 Dec 2026, at the write-up)
+
+`docs/_validate.py` on the six cards (`validation.tsv`, 1,929 signs, German model): **pass**. Reading -1.824; best random key -5.848; best key fitted to shuffled text -5.025.
 
 ## Tools
 

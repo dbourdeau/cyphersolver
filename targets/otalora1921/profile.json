@@ -123,6 +123,7 @@
   }
  ],
  "outcome": {
+  "validation": {"date": "2026-12-22", "model": "es-modern", "file": "validation.tsv", "tokens": 161, "types": 70, "tokens_per_type": 2.3, "score": -2.317, "nulls": {"random keys": {"n": 200, "mean": -5.95, "sd": 0.378, "max": -5.024, "z": 9.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.561, "sd": 0.11, "max": -2.446, "z": 2.2, "p": 0.1429}}, "power": -2.184, "verdict": "underdetermined", "notes": "docs/_validate.py, run at the write-up: token = place in the key word and cipher letter. A key fitted to the real text scores higher than the reading, so the test neither confirms nor refutes it; the worksheet of f. 18 is the evidence."},
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",

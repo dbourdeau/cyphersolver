@@ -841,7 +841,8 @@
           "reader_kind": "model",
           "date": "2026-12-03",
           "note": "Read the translation of the time of the two cipher stretches (transcription/0424_translation_cipherparts.txt, settled from two readers) as Spanish sentences and translated it here (translation/0424.md): coherent throughout (the citadel of Liège, the orders sent to Villahermosa, the bills of exchange and the President of the Hacienda), gutter losses supplied in braces. The text is the translation of the time, not a reading made here."
-        }
+        },
+        "decryption": "decryption/0424_keyv5.txt"
       },
       {
         "doc": "0925",
@@ -860,7 +861,8 @@
           "reader_kind": "model",
           "date": "2026-12-03",
           "note": "Read the translation of the time (verification/reference_source_v1.txt, the M1 reference) as Spanish sentences and translated it here (translation/0925.md): four coherent stretches (nobody blames Villahermosa, the ministers cannot assist him, the loss of Augusta, Don Juan and the viceroyalty of Naples for los Vélez). The text is the translation of the time, not a reading made here; the translations were not settled on the image."
-        }
+        },
+        "decryption": "decryption/0925_keyv5.txt"
       },
       {
         "doc": "1120",
@@ -879,7 +881,8 @@
           "reader_kind": "model",
           "date": "2026-12-03",
           "note": "Read the translation of the time (verification/reference_source_v2.txt, the M2 reference) as Spanish sentences and translated it here (translation/1120.md): coherent throughout (Namur, peace and Mancera's mission, the court after the King's birthday, Valenzuela, Don Juan, the exile of Ramos del Manzano and the confessor). The text is the translation of the time, not a reading made here; reader A's text, not settled on the image."
-        }
+        },
+        "decryption": "decryption/1120_keyv5.txt"
       },
       {
         "doc": "0814",
@@ -972,12 +975,19 @@
           "date": "2026-12-05",
           "reader_kind": "model",
           "note": "Read the marginal clear of the time (verification/reference_source_v3.txt, reader C's text) and translation/0508.md as Spanish sentences: coherent throughout (the Germans withdrawing to Strasbourg, the Brunswick troops, the talk of the weather for the campaign, the full vessel that must spill over). The key decode (212 of 234 groups valued) is the evidence for the key and is scored by the frozen tests M3 and M4, not read here. Reader D's margin differences were not settled; no person has checked the transcriptions."
-        }
+        },
+        "decryption": "decryption/0508_keyv5.txt"
       },
       {
         "doc": "0731",
-    "reading_review": {"grade": "B", "by": "PR review of #3229 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "The text is the translation of the time, one reader; read in Spanish and put into English in this review: one long sentence is hard to follow, some words doubtful. It is the test text, not a reading by the key."},
-    "translation": "translation/0731.md",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3229 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-22",
+          "note": "The text is the translation of the time, one reader; read in Spanish and put into English in this review: one long sentence is hard to follow, some words doubtful. It is the test text, not a reading by the key."
+        },
+        "translation": "translation/0731.md",
         "label": "31 Jul 1675 (Mss/2410 ff. 69r-70r; held-out M5 and M6)",
         "transcription": "verification/heldout_settled_v5.tsv",
         "contemporary": "verification/reference_source_v5.txt",
@@ -985,11 +995,18 @@
         "state": "read",
         "read_share": 1.0,
         "summary": "Cipher parts of Monterrey's letter of 31 July 1675 (Limburg, the King's army, the preliminaries of peace, the plenipotentiaries), with their translation of the time on f. 67r-v; key v3 and key v4 passed held-out tests M5 and M6 on it.",
-        "note": "Text of the translation of the time (Duke of Villahermosa's secretariat). The cipher after \"a mi Hermano\" on f. 70r is struck through by the writer and left out; its gist is in a gutter note. One reader (X) of the translation."
+        "note": "Text of the translation of the time (Duke of Villahermosa's secretariat). The cipher after \"a mi Hermano\" on f. 70r is struck through by the writer and left out; its gist is in a gutter note. One reader (X) of the translation.",
+        "decryption": "decryption/0731_keyv5.txt"
       },
       {
         "doc": "0703",
-    "reading_review": {"grade": "B", "by": "PR review of #3229 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read in Spanish and English, line by line: connected on f. 235r, broken at the head of f. 236l. 210 of 255 words by key v5 (count rerun). Scan not compared."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3229 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-22",
+          "note": "Read in Spanish and English, line by line: connected on f. 235r, broken at the head of f. 236l. 210 of 255 words by key v5 (count rerun). Scan not compared."
+        },
         "label": "3 Jul 1675 (key v5)",
         "transcription": "transcription/0703_cipher_settled.tsv",
         "decryption": "decryption/0703_keyv5.txt",
@@ -1005,7 +1022,13 @@
       },
       {
         "doc": "0717",
-    "reading_review": {"grade": "B", "by": "PR review of #3229 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read in Spanish and English, line by line: a quarter of the words are holes; several sentences stay open. 187 of 246 words by key v5 (count rerun). Scan not compared."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3229 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-22",
+          "note": "Read in Spanish and English, line by line: a quarter of the words are holes; several sentences stay open. 187 of 246 words by key v5 (count rerun). Scan not compared."
+        },
         "label": "17 Jul 1675 (key v5)",
         "transcription": "transcription/0717_cipher_settled.tsv",
         "decryption": "decryption/0717_keyv5.txt",
@@ -1018,6 +1041,26 @@
         "holes": 59,
         "summary": "After the loss of Limburg (in clear), Monterrey has repeated his laments without hope of a change; these are the roses among the thorns on which Villahermosa must stumble; Villahermosa's resolve not to refuse battle; these gentlemen seem disposed to keep Monterrey from Madrid, and he will report it before the post leaves.",
         "note": "read_share = strict words 187 / 246 (59 holes), each word judged against key v5 by scripts/judge.py (python3 -I scripts/count_keyv5.py). No clear of the time is known; every counted word rests on our key."
+      },
+      {
+        "doc": "0410",
+        "label": "10 Apr 1675 (translated at the time; used to build or test the key)",
+        "transcription": "transcription/0410_cipher_settled.tsv",
+        "contemporary": "transcription/raw/0410_translation_RZ.tsv",
+        "decryption": "decryption/0410_keyv5.txt",
+        "language": "es",
+        "state": "decoded, not read",
+        "note": "Mechanical decode with key v5, for checking. The letter has a translation of the time; no reading of our own was made and it is not in the count."
+      },
+      {
+        "doc": "1023",
+        "label": "23 Oct 1675 (translated at the time; used to build or test the key)",
+        "transcription": "verification/heldout_settled_v9.tsv",
+        "contemporary": "verification/heldout9_readings/Z_1023_translation.tsv",
+        "decryption": "decryption/1023_keyv5.txt",
+        "language": "es",
+        "state": "decoded, not read",
+        "note": "Mechanical decode with key v5, for checking. The letter has a translation of the time; no reading of our own was made and it is not in the count."
       }
     ],
     "key_file": [

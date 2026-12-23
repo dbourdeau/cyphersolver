@@ -1,6 +1,6 @@
 # mazfouquet1652: Mazarin to the abbé Basile Fouquet, BnF Français 23202, f. 23 (leads 2745, 2915)
 
-Status: in progress (bundle prepared 22 Dec 2026; no write-up page yet)
+Status: read in part, open avenues (48 of 52 words of the runs left bare, 92.3%)
 
 One letter of two pages in clear French with cipher runs. An old hand deciphered nearly all of f. 23r and about a third
 of f. 23v between the lines. The runs left bare are read here, and the last of them gives the place and date:
@@ -58,18 +58,27 @@ two-day halt and a letter of the 5th; Novion and Bailleul are named with the pre
 Also read: f. 27r, "M. le mareschal de l'Hospital", bare on the leaf.
 
 ## Transcription doubts
-- f. 23v l. 11: third figure of 12[.] is in the gutter; 129 = su is supplied from "Méry su(r) Seine".
-- f. 23v l. 6: 40 grave (pe) where "s'emporter" needs 41 grave (po): taken as a slip.
-- 35 with a macron read as "me" twice (et me commande; amener); the usual sign is 35 grave.
-- The day: 5 is also the sign for i. Read as the figure, since Mazarin reached Epernay on 2 or 3 January.
-- "M. de Gouville": 80 = ga in "gardes", so Gauville is possible; the gloss has Gouville.
+- f. 23v l. 11, third figure of 12[.] in the gutter - read: 129 = su, supplied from "Méry su(r) Seine"; checked: image, decode, transcription (second reader)
+- f. 23v l. 6, 40 grave - read: 40 grave (pe) where "s'emporter" needs 41 grave (po), taken as a slip; checked: image, decode, transcription
+- 35 with a macron, twice - read: me (et me commande; amener), the usual sign is 35 grave; checked: image, decode, transcription
+- the day, 5 - read: the figure 5, though 5 is also the sign for i, since Mazarin reached Epernay on 2 or 3 January; checked: image, decode, transcription
+- "M. de Gouville" - read: gloss Gouville; 80 = ga in "gardes", so Gauville is possible; checked: image, decode
 
 ## Remaining gaps
-- Address leaf: `478 10 14 14 18 40 61 71 67 19 70 4 5` (48 struck), about 13 groups without accents, another system. No key found; too short alone.
-- The other ciphered leaves of the volume were not surveyed for bare runs.
+- Address leaf: `478 10 14 14 18 40 61 71 67 19 70 4 5` (48 struck), about 13 groups without accents, another system - blocker: no-key-material; too short alone
+- The other ciphered leaves of the volume, not surveyed for bare runs - blocker: workable
+- The copy at Aff. étr., France 887, f. 4 - blocker: needs-physical-access; not seen
 
 ## Escalation
-Key copy, glosses of the same letter, glosses of the sibling letter ff. 26-27: used. Address tried with this table: no sense.
+- [x] siblings: ff. 26-27 used for the test and further values; the rest of the volume not surveyed
+- [x] clear-pages: old decipherment on f. 23; the copy at Aff. étr., France 887, f. 4 not seen
+- [x] known-keys: copy of the key at ff. 1-2 and S. Tomokiyo's table
+- [x] print: Chéruel IV no. CCXL and V, table of 5 January 1652
+- [x] key-rebuild: `key.tsv`
+- [x] retry: second reading, 52 of 52 words the same. Address tried with this table: no sense
+
+## Statistical validation (22 Dec 2026, at the write-up)
+`docs/_validate.py` on the bare runs of f. 23 (`validation.tsv`, 128 signs of 60 types): **underdetermined**, the text is too short for a table of this size. The evidence is the test on ff. 26-27.
 
 Images: Gallica btv1b9063488m, canvases 3-6, 40-42, 47-49 (not committed). Worked by Claude Opus 5.6 run by Brice Dudout;
 second reading by another agent of the same model; no human check yet.

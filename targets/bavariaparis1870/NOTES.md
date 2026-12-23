@@ -182,6 +182,10 @@ Bray-Steinburg was the minister in Munich. We found no outside source that says 
 
 So we do not say that these texts are unpublished. References and corrections are welcome.
 
+## Transcription doubts
+
+- 298, group 36 - read: 69; checked: image, decode, transcription (second reader); the sense wants 97, taken as a slip and counted as a hole
+
 ## Remaining gaps
 
 - "geben" in 298: blocker `workable` (the Munich draft of the telegram would settle it).

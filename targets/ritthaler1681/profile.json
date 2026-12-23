@@ -190,6 +190,7 @@
   }
  ],
  "outcome": {
+  "validation": {"date": "2026-12-22", "model": "la-letters", "file": "validation.tsv", "tokens": 1121, "types": 25, "tokens_per_type": 44.84, "score": -2.227, "nulls": {"random keys": {"n": 200, "mean": -6.5, "sd": 0.736, "max": -4.064, "z": 5.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.482, "sd": 0.038, "max": -3.439, "z": 33.3, "p": 0.1429}}, "power": -2.22, "verdict": "pass", "notes": "docs/_validate.py on the four drafts, struck and clear passages left out, run at the write-up"},
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
@@ -226,8 +227,9 @@
   ],
   "gaps": [
    {
-    "item": "other drafts of ff. 103r-166r",
-    "blocker": "not-attempted"
+    "item": "drafts on ff. 119r-v, 123v, 142v and 147r-v, located 22 Dec 2026",
+    "blocker": "workable",
+    "detail": "the key is held; not transcribed"
    },
    {
     "item": "Z.T.E.G. (f. 120v) and a small sign on f. 154r",

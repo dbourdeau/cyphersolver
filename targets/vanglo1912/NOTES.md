@@ -23,10 +23,11 @@ Dictionary words of several languages stand for words, phrases, dates and names.
 The CEHM catalogue has 8 October 1912. The telegram begins JUEVES (Thursday). OrjanLax345 reads the Paris stamp on its envelope as 18 October 1912, 8:35, so it was sent on Thursday 17 October. The content agrees: Félix Díaz rose on 16 October. For no. 104, VIERNES (Friday) and the decode headed "Abril 18/913" give 18 April 1913; our catalogue had 19 April.
 
 ## Transcription doubts
-- TROWSERS (145) - read: "war" (firing), as in decode 150; the decode of 27.147 has "3 warships" for ABERMALS TROWSERS; checked: image of 150. Both values are in `key.tsv`.
-- ORTUEUD PULTIBUS (145) - read: "part of"; REPNCERS MINIMANT - read: "will keep you informed"; checked: image; the division between the two words of each pair is a guess.
-- VLASBOR (145) - read: VLASBOER, Veracruz; checked: image; a slip of the telegraph.
-- "of" before the first Veracruz of 145 stands in the decode and not in the telegram. The decode 107 has small typing slips (unfavoreble, thik, responsability, mantain).
+- TROWSERS (145) - read: "war" (firing), as in decode 150; the decode of 27.147 has "3 warships" for ABERMALS TROWSERS; checked: image, decode (the scan of 150). Both values are in `key.tsv`.
+- ORTUEUD PULTIBUS (145) - read: "part of"; REPNCERS MINIMANT - read: "will keep you informed"; checked: image, decode; the division between the two words of each pair is a guess.
+- VLASBOR (145) - read: VLASBOER, Veracruz; checked: image, decode; a slip of the telegraph.
+
+Not a doubtful sign: "of" before the first Veracruz of 145 stands in the decode and not in the telegram. The decode 107 has small typing slips (unfavoreble, thik, responsability, mantain).
 
 ## Who read it before
 Only the clerks of the time. The catalogue check of 13 December 2026 did not find the decodes. No edition is known.

@@ -20,8 +20,8 @@ The review by the maintainers' AI agent opened both scans (218 and 223) on the C
 Dictionary words stand for words, names and phrases: UNDERPROP is the National Railways of Mexico, WINGQUILL is Pierce himself, KOORDISH is "keep me advised regarding your movements". OrjanLax345 compared the 20 words with 20 printed code books: many occur in the Western Union code of 1901, but with other meanings. The review did not repeat this comparison.
 
 ## Transcription doubts
-- AVCID (line 3) - read: "I communicate"; checked: image, translation; the form has AVCID, probably a slip for AVOID.
-- BLINDFOLB (line 2) - read: BLINDFOLD, "appoint"; checked: image; the last letter is overtyped and a pencil d stands above it.
+- AVCID (line 3) - read: "I communicate"; checked: image, decode; the form has AVCID, probably a slip for AVOID.
+- BLINDFOLB (line 2) - read: BLINDFOLD, "appoint"; checked: image, decode; the last letter is overtyped and a pencil d stands above it.
 
 "I can" (line 2): the translation supplies "I"; the telegram has only CAN.
 

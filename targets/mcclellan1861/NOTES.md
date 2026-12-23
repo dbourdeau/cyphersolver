@@ -295,7 +295,7 @@ We did not search other archives.
 - *abandonement* (N), *abandone* (O) - read: abandonment, abandon; checked: image, decoded text; kept as written in the transcription.
 - *Five* (P) - read: Five; checked: image, decoded text; *Fire* by shape. Five lines fit.
 - *handy* and *hardy* (P) - read: handy in the middle, hardy at the end; checked: image, decoded text; two readers agree, and each could be the other by shape. Both are meaningless words.
-- *we* (Q, lines 7 and 10) - read: we; checked: image, before decoding; the first reader wrote *me*, as the two are alike in this hand; two later blind readers have *we* in line 10, and in line 7 one has *we* and one leans to it.
+- *we* (Q, lines 7 and 10) - read: we; checked: image (before decoding), decode; the first reader wrote *me*, as the two are alike in this hand; two later blind readers have *we* in line 10, and in line 7 one has *we* and one leans to it.
 - *owner*, *pack*, *print*, *obey* (Q) - read: so; checked: image, decoded text; struck through; *corner*, *park*, *point* and *they* are possible. They are meaningless words.
 - *official* (R) - read: official; checked: image, decoded text, back; the end is cancelled by strokes, perhaps *officially* corrected; the print has *official*.
 - *smear* (R) - read: smear; checked: image, decoded text, back; *sneer* (so the checker) or *swear* by shape. A meaningless word.
@@ -303,19 +303,19 @@ We did not search other archives.
 - *to* over a struck word (T, line 3) - read: so; checked: image, decoded text; the struck word may be *so* itself.
 - *a* and *to* (T, "What shall a to") - read: I do; checked: image, decoded text; the least sure words of T.
 - *five* (T) - read: fire; checked: image, decoded text; both copies had left it open by shape.
-- The blot after *kill* (T) - read: a cancelled word, not counted; checked: image; what is under it cannot be read.
-- Struck words in S to AD - read: as in the transcription; checked: image, enlarged; under the ink *denver*, *debar*, *demur*, *exalt*, *curse* and *damn* are the likeliest shapes and no more. They are meaningless words, and their places are fixed.
+- The blot after *kill* (T) - read: a cancelled word, not counted; checked: image, decode (the grid is full without it); what is under it cannot be read.
+- Struck words in S to AD - read: as in the transcription; checked: image, enlarged, decode (for their places only); under the ink *denver*, *debar*, *demur*, *exalt*, *curse* and *damn* are the likeliest shapes and no more. They are meaningless words, and their places are fixed.
 - *sixty*, *read*, *&*, *while*, *severe*, *their* (U) - read: sixth, road, to, White, seven, there; checked: image, decoded text; kept as written in the transcription. *Severe* stands at the edge of the sheet.
 - *Skykesville* (U) - read: Skykesville; checked: image, decoded text; written over, *Sykesville* by shape. Probably Sikeston, Missouri, where the railway from the Cairo side ended; that is ours.
 - *E I Allen* (U) - read: E. J. Allen; checked: image, decoded text; the small E is put in above the line at a caret and counts as a word.
 - *expect* (W) - read: expect; checked: image, decoded text; *effect* by shape.
 - *basts*, *but* (X) - read: beasts, put; checked: image, decoded text; both are written over; *but* is the likeliest shape, *front* and *fount* are possible, and *put* is ours.
-- The blot after *do* (X) - read: a cancelled word, not counted; checked: image.
+- The blot after *do* (X) - read: a cancelled word, not counted; checked: image, decode (the grid is full without it).
 - *minces*, *rifle*, *it*, *revolver*, *read horse*, *it three*, *discirplin*, *inpressed*, *confide*, *pounds*, *offices* (Y) - read: Minié, rifles, in, revolvers, Red House, A. Wise, discipline, impressed, confined, pounder, officers; checked: image, decoded text, worksheet; kept as written in the transcription. The worksheet has *refused* or the like for *inpressed* and a word like *binar* for *pounds*.
 - *mortally*, *command*, *on* before ammunition, *stores* (Y) - read: mostly, common, left out, store; checked: image, decoded text, worksheet; ours. The worksheet has *mortally* as well. The worksheet has *cannon* for *command*.
 - *flint* before *buffalo* (Y) - read: flint; checked: image, decoded text, worksheet; *an* and *flint* both stand under the ink.
-- The sign after *camel* (Y) - read: a cancelled sign, not counted; checked: image, worksheet; perhaps *&*.
-- *powder* (Y) - read: powder; checked: image, worksheet; the worksheet has *powder* or *poweler*. We know no Powder Pass there.
+- The sign after *camel* (Y) - read: a cancelled sign, not counted; checked: image, decode (the grid is full without it), worksheet; perhaps *&*.
+- *powder* (Y) - read: powder; checked: image, decode, worksheet; the worksheet has *powder* or *poweler*. We know no Powder Pass there.
 - *as*, *cannot*, the black word, *my own travelling*, *autions*, *delays* (Y, section 3) - read: an, cannot, one, own travelling of, anxious, details; checked: image, enlarged, decoded text; see "Loose places in Y". *As* is written over and could be *an* or *any*.
 - *possibly* (Z) - read: possibility; checked: image, decoded text; McClellan's clear sheet has *possibility*.
 - *managed* (AA) - read: managed; checked: image, decoded text; *manged* by shape; the worksheet has *managed*.
@@ -323,11 +323,11 @@ We did not search other archives.
 - *Lord* (AA, AB) - read: Lord, a name; checked: image, decoded text, worksheets, clear telegram of the same day (image 473).
 - *heralded*, *NYork* (AC) - read: Herald, New York; checked: image, decoded text; the middle of *heralded* and the *N* are written over.
 - *handy* (AC) - read: handy; checked: image, decoded text; struck through; the second reader had *hardy*. A meaningless word.
-- *are* and *more* (AD, lines 6 and 9) - read: are, more; checked: image, enlarged, after decoding; the first copy had *an* and *move*, our blind copy *an* and *more*, and so had the checker's. So *are* was settled after the sense was known; *an* is possible by shape. The last strokes are the same *-re* in both words. This is a correction made after the trial.
+- *are* and *more* (AD, lines 6 and 9) - read: are, more; checked: image, enlarged, after the decode; the first copy had *an* and *move*, our blind copy *an* and *more*, and so had the checker's. So *are* was settled after the sense was known; *an* is possible by shape. The last strokes are the same *-re* in both words. This is a correction made after the trial.
 - *Survidance*, *Gent*, *if*, *his*, *commadd*, *montain*, *I* (AD) - read: surveillance, get, it, has, command, mountains, J.; checked: image, decoded text; kept as written in the transcription. The blind copy has *Survilance*.
 - *me* and *be* (AD, lines 10 and 14) - read: me, be; checked: image, decoded text; the blind copy has *nee* or *me*, and *he* or *be*.
-- *bears* (AD) - read: bears; checked: image; struck through heavily; the blind copy has *crows*. A meaningless word.
-- *damn*, *curse* (AE) - read: damn, curse; checked: image; *dawn* and *nurse* are possible by shape. They are meaningless words, and not struck on this sheet.
+- *bears* (AD) - read: bears; checked: image, decode (for its place only); struck through heavily; the blind copy has *crows*. A meaningless word.
+- *damn*, *curse* (AE) - read: damn, curse; checked: image, decode (for their places only); *dawn* and *nurse* are possible by shape. They are meaningless words, and not struck on this sheet.
 - *holy* (M) - read: holy; checked: image, decoded text; struck through; *holey* by shape. It stands after the last word of the message.
 
 ## Remaining gaps
