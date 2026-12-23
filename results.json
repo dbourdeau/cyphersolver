@@ -14,6 +14,14 @@
    ],
    "rows": [
     {
+     "target": "**“Kiddo” Ged (Marion, Wisconsin) → Guinevere Laubenstein (Appleton, Wisconsin)**, postcard in figures and signs, HCPortal 1499 (catalogue 11654; contributed by Vincent Johansson (OrjanLax345), issue #3296)",
+     "date": "14 Nov 1908",
+     "landed": "23 Dec 2026",
+     "extent": "complete (37 of 37 words, 138 of 138 signs)",
+     "result": "**Key recovered from ciphertext-only**: 22 signs for 22 letters, A to I being the figures 1 to 9. “Dear Guin, I soppose that you were rather surprised to have me call you up. Was awfully sorry I didn’t see you, but never mind, I will some time. I hope you will ans this. ‘Kiddo’ Ged.” Statistical test: pass. An AI agent compared every sign with the scan and changed one (*was*, not *wan*); no person is recorded as having checked it. Open: who the writer was. Catalogue 11654 removed.",
+     "where": "[`targets/laubenstein1908/`](targets/laubenstein1908/) · [write-up](https://cyphersolver.com/laubenstein1908.html)"
+    },
+    {
      "target": "**General Cándido Aguilar (Veracruz) → General Agustín M. Galindo (Túxpam)**, cipher telegram, SEDENA, Operaciones Militares, XI/481.5/316, vol. I, PDF p. 68 (found and contributed by Bernardo Montalvo, issue #3265; not a catalogue entry)",
      "date": "30 January 1915",
      "landed": "23 Dec 2026",
@@ -2693,6 +2701,14 @@
    ],
    "rows": [
     {
+     "target": "**R. E. Enríquez (Tapachula) → General Plutarco Elías Calles**, cipher telegram, FAPECFT, Archivo Fernando Torreblanca, Fondo Plutarco Elías Calles, inv. 567 (5), fol. 555; UNM item 8189, PDF p. 75 (catalogue 11830, removed; contributed by Andrew Aymeloglu, PR #3400; no DECODE record found)",
+     "date": "30 December 1932",
+     "landed": "23 Dec 2026",
+     "extent": "partial (5 of 8 cipher words, 62.5%)",
+     "result": "**Key recovered based on plaintext from external sources**: the same sender’s telegram of 30 April 1932 survives in cipher (MX CM_CFCE_0020_0560_9, PDF p. 112) and in clear (MX CM_CFCE_0020_2298, PDF p. 43); the two line up 35 signs to 35 letters and give 16 signs. That key gives 37 of the 41 letters of December. Enríquez seems to leave the next day to greet Calles and receive his orders. Open: *salgo* (E does not fit, H is not in April), *y* and *recibir* (T and D are not in April) are probable only. Too short for a statistical test. All letters compared with the scans by an AI reviewer, not a person.",
+     "where": "[`targets/enriquez1932/`](targets/enriquez1932/) · [write-up](https://cyphersolver.com/enriquez1932.html)"
+    },
+    {
      "target": "Lope de Soria → Charles V (and Gattinara), Genoa, **key-B letters** (20 Jul – 13 Aug 1523: R9491, R9492 post data, R9494–R9498), RAH Salazar A-28 (9/28) (catalogue 149, class C)",
      "date": "1523",
      "landed": "19 Sept 2026",
@@ -5338,6 +5354,14 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**E. Tamez (Nogales) → General Plutarco Elías Calles**, partly ciphered telegram, El Colegio de México, MX CM_CFCE_0020_2821, PDF pp. 2–6 (catalogue 11472, removed; contributed by Andrew Aymeloglu, PR #3400; no DECODE record found)",
+     "date": "April [1920]",
+     "landed": "23 Dec 2026",
+     "extent": "partial (18 of 22 cipher words, 81.8%)",
+     "result": "**Read after matching with key from external sources**: a typed key sheet in another file of the same archive, headed “Sr. E. Tamez con el Sr. Gral Calles” (MX CM_CFCE_0020_1065, PDF p. 36), applied unchanged. The sender is E. Tamez, not Gámez as in the catalogue. The clear text warns of federal troops sent against General Ángel Flores; the cipher says that the news came from the head of the Intelligence Department in Nogales, who asked not to be named. Statistical test passed (−2.214 a letter, −3.306 for the best key fitted to shuffled text). Open: *inteligencia*, *señor*, *dijera* and *información* are probable only (faint pencil; J and Y look the same). The transcription was settled with the key at hand; an AI reviewer compared it with the scan, as far as the pencil can be read.",
+     "where": "[`targets/tamez1920/`](targets/tamez1920/) · [write-up](https://cyphersolver.com/tamez1920.html)"
+    },
     {
      "target": "**Filippo Maria Visconti, Duke of Milan → Francesco Sforza, the cipher slips of his last winter**, Milan, Abbiategrasso and Cusago, BnF italien 1583 ff. 110–158 (DECODE R7902, R7904, R7907, R7909, R7914, R7915) and italien 1584 ff. 5–102 (Gallica); Oct 2026 Venice/Milan sweep leads 1307 and 1312",
      "date": "1 Nov 1446 – 23 Mar 1447",

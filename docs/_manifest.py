@@ -2899,6 +2899,11 @@ PAGES = [
          blurb='Hungarian communists to go by sea, Kharkov for talks with Romania, foreign workers, and a message in English taken as John Reed&rsquo;s, in a radio telegram copied by Polish station 9. A columnar transposition of 25 columns, whose order was found from the ciphertext alone; 109 of 185 cipher words are exact. Contributed by Feng-Yi (Hamilton) Wang.',
          quote='&ldquo;For [negotiations] with Romania we propose [Kharkov].&rdquo;',
          rights='Text only: public PDF of the Central Military Archive, Warsaw (CAW-WBH), I.301.8.653, linked, not reproduced; transcription, column order and reading by Feng-Yi (Hamilton) Wang with AI tools (PR #3351)'),
+    dict(slug='tamez1920', footer_date='December 2026', label='Tamez to Calles 1920', year='April [1920]', y=1920.3, place='Nogales &rarr; General Calles', st='partial', stt='external key matched, in part',
+         title='E. Tamez to General Plutarco El&iacute;as Calles, Nogales, April [1920]',
+         blurb='A telegram in faint pencil, mostly in clear, warning of federal troops sent against General &Aacute;ngel Flores. Only the source of the news is in cipher: the head of a department in Nogales, probably Intelligence, who asked not to be named. Deciphered in part with the typed key sheet filed for the two men; 18 of 22 cipher words sure. Contributed by Andrew Aymeloglu.',
+         quote='&ldquo;me rog&oacute; que no se [?dijera] que &eacute;l daba esta [?informaci&oacute;n]&rdquo;',
+         rights='Text only: the scan of El Colegio de M&eacute;xico (MX CM_CFCE_0020_2821) is linked, not reproduced; transcription and reading by Andrew Aymeloglu with AI models (PR #3400)'),
     dict(slug='maiocotte1920', footer_date='December 2026', label='Maycotte to Obreg&oacute;n 1920', year='24 April 1920', y=1920.31, place='Iguala &rarr; Ciudad Bravos (Chilpancingo)', st='solved', stt='key from adjacent plaintext',
          title='Maycotte to Obreg&oacute;n: cipher telegram No. 12 from Iguala, 24 April 1920',
          blurb='General Fortunato Maycotte answers Obreg&oacute;n&rsquo;s cipher telegram No. 83 with five runs of two-digit figures among clear Spanish (FAPECFT, Fondo &Aacute;lvaro Obreg&oacute;n inv. 66(3) fols. 226&ndash;227, UNM item 5845; catalogue 5521). Feng-Yi (Hamilton) Wang rebuilt the table, whose decades repeat two rows of ten letters, from No. 83 and its clear text (a typed sheet on fol. 225; the alignment is his and was not checked here), and applied it unchanged. 26 of the 27 cipher words come out of it; the v of avanzar is a figure seen once. Maycotte insists that Obreg&oacute;n come in person and bring the funds to start an advance, and Obreg&oacute;n&rsquo;s clear reply of the next day says he is leaving.',
@@ -4404,6 +4409,11 @@ PAGES = [
          blurb='A Vienna picture postcard (P. Ledermann, Wien I, 20059) of 8 October 1908 to Anny Kurz at Bad Gastein, in a private Willhaben listing, whose message mixes clear German Kurrent with words in a hand-drawn symbol alphabet. The clear words beside the cipher gave cribs; a later ciphertext-only search is recorded in the notes as recovering substantially the same key (no file or score kept), which is partial. 17 of 21 cipher words read with nothing supplied; the opening sentence is doubtful. Hoping for an answer, and please do not be cross about this card. Contributed by Craig Vander Galien with AI tools.',
          quote='&ldquo;Bitte nicht b&ouml;se sein wegen dieser Karte.&rdquo;',
          rights='Private collection, Willhaben listing 1255220151 (photograph linked, not reproduced); transcription, key and reading by Craig Vander Galien with AI tools'),
+    dict(slug='laubenstein1908', footer_date='December 2026', label='Postcard to Guinevere Laubenstein 1908', year='14 November 1908', y=1908.87, place='Marion &rarr; Appleton, Wisconsin', st='solved', stt='key from the ciphertext',
+         title='A cipher postcard to Guinevere Laubenstein, Appleton, Wisconsin, 1908',
+         blurb='A postcard in figures and small signs from someone who signs as &ldquo;Kiddo&rdquo; Ged, sorry not to have seen Guin and hoping for an answer. A to I are simply 1 to 9. Key recovered from the cipher alone, all 138 signs and 37 words. Contributed by Vincent Johansson.',
+         quote='&ldquo;Was awfully sorry I didn&rsquo;t see you, but never mind, I will some time.&rdquo;',
+         rights='Text only: the picture of the card (HCPortal 1499) is linked, not reproduced; transcription, key and text by Vincent Johansson (OrjanLax345), MIT License (issue #3296)'),
     dict(slug='luzhengxiang1907', label='Lu Zhengxiang to the Foreign Ministry 1907&ndash;1910', year='1907&ndash;1910', footer_date='December 2026', y=1908.9, place='The Hague &rarr; Peking', st='partial', stt='read in part',
          title='Lu Zhengxiang at The Hague to the Qing Foreign Ministry, eight Hong code telegrams, 1907&ndash;1910',
          blurb='Eight numerical telegrams from China&rsquo;s minister at The Hague to the Waiwubu in Peking, on the Peace Conference of 1907 and on ratifying and acceding to its conventions, in the Ministry&rsquo;s Hong code book of 1902. The book&rsquo;s values rebuilt by others from parallel texts were tested on them before decoding (p = 0.001); six clear/numeric pairs in the same edition, found by Luxia and checked on the images, add 91 values. Telegram 8572 counts as read under the short-text rule (9 of 10 words), 8569 (a request for Shi Shaochang) and 8574 (thirteen conventions ratified) in part: 54 of 64 words; five more are decoded, not read.',
@@ -5231,6 +5241,11 @@ PAGES = [
          blurb='Sixteen Latin-letter strings stamped on seven bars said to certify $300,000,000. They contain almost exactly ten of every letter: chi-squared 1.25 against uniform where random sampling predicts 25, a flatness no encryption of a natural-language text can produce. Not a cipher: the letters were counted out by hand and there is no message.',
          quote='MQOLCSJTLGAJOKBSSBOMUPCE &middot; ZUQUPNZN &middot; FEWGDRHDDEEUMFFTEEMJXZR',
          rights='Bar photographs from the IACR'),
+    dict(slug='enriquez1932', footer_date='December 2026', label='Enr&iacute;quez to Calles 1932', year='30 December 1932', y=1932.99, place='Tapachula &rarr; General Calles', st='partial', stt='key from external plaintext, in part',
+         title='R. E. Enr&iacute;quez to General Plutarco El&iacute;as Calles, 30 December 1932',
+         blurb='One typed line of 41 cipher letters from Tapachula. The key comes from the same sender&rsquo;s telegram of April 1932, which survives in cipher and in clear. Enr&iacute;quez seems to be leaving the next day to greet Calles and receive his orders; 5 of 8 cipher words are sure. Contributed by Andrew Aymeloglu.',
+         quote='&ldquo;Ma&ntilde;ana [?salgo] &eacute;sa saludarlo [?y] [?recibir] sus &oacute;rdenes&rdquo;',
+         rights='Text only: the scan (FAPECFT, via the University of New Mexico) is linked, not reproduced; transcription, key and reading by Andrew Aymeloglu with AI models (PR #3400)'),
     dict(slug='wangqinquan1933', footer_date='December 2026', label='Wang Qinquan&rsquo;s wartime cipher methods 1933', year='30 November 1933', y=1933.92, place='Peiping &rarr; Chiang Kai-shek', st='found', stt='explained',
          title='Wang Qinquan&rsquo;s three wartime cipher-telegram methods, proposed to Chiang Kai-shek, 30 November 1933',
          blurb='An infantry colonel&rsquo;s proposal to Chiang Kai-shek (Academia Historica 002-080200-00357-004) gives three ways to encipher the standard Chinese telegraph code without a code book: a hundred-cell grid whose edge labels are the key, a digit substitution, and digit addition or subtraction without carry. Andrew Beling, with AI agents, transcribed the keys and the ten worked examples: the written keys give 8 of 10 exactly and 38 of 40 digits, and the other two differ by one digit each, apparently slips. No telegram in these systems is in the file.',
@@ -6697,6 +6712,7 @@ IMAGES['aliprandis1473'] = None
 IMAGES['barragan1920'] = None
 IMAGES['bavariaparis1870'] = None
 IMAGES['breen1907'] = None
+IMAGES['laubenstein1908'] = None
 IMAGES['cervantes1885'] = None
 IMAGES['chateauneuf1699'] = None
 IMAGES['condestable1675'] = None
@@ -6748,6 +6764,8 @@ IMAGES['mullinahone1921'] = None
 IMAGES['nassau1574'] = None
 IMAGES['torniello1526'] = None
 IMAGES['hm1648'] = None
+IMAGES['enriquez1932'] = None
+IMAGES['tamez1920'] = None
 IMAGES['aguilar1915b'] = None
 IMAGES['kassel1594'] = None
 IMAGES['figaro1893rmay'] = None
