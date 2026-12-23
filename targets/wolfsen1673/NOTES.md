@@ -4,6 +4,8 @@ Nationaal Archief, NL-HaNA 3.01.18 (Fagel) inv. 365, scan 0062 (right page) and 
 
 **Already known in clear; no solution is claimed.** The decipherment is on the page, and the whole letter also stands in clear in the States General's register of incoming secret letters, 1.01.02 inv. 11671 scan 0699. This folder adds the key and the transcription.
 
+**A third table, 43, from Van Haren (added 23 December 2026).** The ambassador Willem van Haren used the same system on 21/31 August 1672, also deciphered on the page at the time: see [haren1672/NOTES.md](haren1672/NOTES.md). Its values are the rows 43 of `key.tsv`. Everything below is about Wolfsen's letter.
+
 ## System
 
 One number per letter, 9 to 32. The first number of a passage names the table: **36** on scan 0062, line 5; **44** on scan 0062, line 19, and again on scan 0063, line 14. The table holds until the next indicator. Two three-digit numbers are words. Words are not divided.
@@ -36,7 +38,7 @@ The word above 366 is hard to read. Reader 1 had *faveur*, reader 2 *secours* wi
 
 ## The other two cipher letters in inv. 365
 
-Scans 0068 and 0080 use a third table, indicator 33, with no decipherment on the page. Gustav Fagerlind solved it from the numbers alone and published key and text in issue #3243 on 22 December 2026. That work is not copied here. We had read the issue before we worked on this letter, so nothing here is an independent test of it.
+Scans 0068 and 0080 use another table, indicator 33, with no decipherment on the page. Gustav Fagerlind solved it from the numbers alone and published key and text in issue #3243 on 22 December 2026. That work is not copied here. We had read the issue before we worked on this letter, so nothing here is an independent test of it.
 
 Both letters are also in clear in the register of 1674, inv. 11672:
 

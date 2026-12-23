@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "wolfsen1673",
- "title": "Johan Wolfsen, Stockholm, 6 December 1673: key of the cipher passages from the decipherment on the page (Nationaal Archief 3.01.18 inv. 365)",
+ "title": "Two letters from the Dutch embassy in Stockholm, Van Haren, 31 August 1672, and Johan Wolfsen, 6 December 1673: key of the cipher passages from the decipherments on the page (Nationaal Archief 3.01.18 inv. 364 and 365)",
  "documents": [
   {
    "id": "1673-12-06",
@@ -39,6 +39,43 @@
     "image_quality": "good",
     "notes": "Numbers copied by one reader, a Claude Opus agent who had the decipherment in view; no second copy of the numbers. Decipherment and register copied by two agents: one word differs. No person has checked them."
    }
+  },
+  {
+   "id": "1672-08-31",
+   "read": "read",
+   "shelfmark": "Nationaal Archief (The Hague), Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 364, view 0001 (end on view 0002)",
+   "date": "1672-08-31",
+   "year": 1672,
+   "country": "Netherlands",
+   "route": "Willem van Haren (Dutch ambassador, Stockholm) -> the Grand Pensionary or whoever holds his place (The Hague)",
+   "places": {
+    "from": "Stockholm",
+    "to": "The Hague"
+   },
+   "language": "Dutch",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "margin",
+     "interlinear"
+    ],
+    "source": "Decipherment of the time on the same page: first passage in the margin, second above the line.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 86,
+    "distinct": 20,
+    "unit": "code groups",
+    "measured": true,
+    "file": "haren1672/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief image, 3000 px wide",
+    "image_quality": "good",
+    "notes": "Numbers copied by a Claude Opus agent from crops without the decipherment; the directing agent, who had seen the whole page, read the same 86. Decipherment copied by a second agent. No person has checked them."
+   }
   }
  ],
  "system": {
@@ -46,7 +83,7 @@
    "polyalphabetic",
    "nomenclator"
   ],
-  "summary": "One number per letter, 9 to 32; the first number of a passage (36 or 44) names the table. Three-digit numbers are words.",
+  "summary": "One number per letter, 9 to 32; the first number of a passage (36 or 44; 43 in Van Haren's letter) names the table. Numbers above the letters are words.",
   "symbol_kind": "digits",
   "digit_groups": {
    "width": "1-3",
@@ -70,12 +107,12 @@
   },
   "key_order": "alphabetical",
   "word_division": "none",
-  "notes": "In table 36 the number 29 stands for b and for y. A third table, indicator 33, is in scans 0068 and 0080 (issue #3243)."
+  "notes": "In table 36 the number 29 stands for b and for y. A third table, indicator 33, is in scans 0068 and 0080 (issue #3243). Table 43 is from Van Haren's letter of 1672; that 43 is the indicator is inferred from the likeness with 36 and 44."
  },
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "On the page, above the numbers, and in clear in NL-HaNA 1.01.02 inv. 11671 scan 0699. No key for these two tables found in this repository or its issues on 23 Dec 2026; DECODE not searched.",
+   "where": "On the page, above the numbers, and in clear in NL-HaNA 1.01.02 inv. 11671 scan 0699. No key for these two tables found in this repository or its issues on 23 Dec 2026; DECODE not searched. Van Haren's letter: on the page, in the margin and above the line; its table not found in this repository or its issues.",
    "found": "before attempt",
    "used": true
   },
@@ -86,7 +123,7 @@
    "cleartext context"
   ],
   "attack": "known plaintext",
-  "human_role": "Brice Dudout directed the work. A Claude Opus agent transcribed the letter, took the key from the decipherment on the page and wrote the files. No person has checked the numbers or the text.",
+  "human_role": "Brice Dudout directed the work. A Claude Opus agent transcribed the letter, took the key from the decipherment on the page and wrote the files. No person has checked the numbers or the text. Van Haren's letter: numbers and decipherment copied by two separate Claude Opus agents, the rest by a third.",
   "tools": [
    "Nationaal Archief IIIF images",
    "Open Archieven machine transcriptions of 1.01.02",
@@ -126,6 +163,21 @@
    "kind": "literature search",
    "what": "Clear copies of this letter and of the two others in cipher found in the registers 1.01.02 inv. 11671 and 11672. DECODE and printed editions not searched.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Van Haren, 1672: table 43 read off the marginal decipherment (59 of 59 letters), then applied to the second passage of the same page.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Second passage: 22 of 25; best of 200 shuffled tables 9 of 25. Not blind: the clear text is on the same page and was seen before the rule was hashed.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -152,6 +204,11 @@
     "item": "Codes 401 and 366",
     "blocker": "no-key-material",
     "detail": "401: armee on the page, neerlage in the register. 366: secours or faveurs on the page (three readers do not settle it), clachten in the register."
+   },
+   {
+    "item": "Table 43: letters b, g, q, w, x, z; numbers 11, 18, 23, 29, 31, 32; other word codes",
+    "blocker": "no-key-material",
+    "detail": "Not used in Van Haren's letter."
    }
   ],
   "texts": [
@@ -172,6 +229,23 @@
     "reading_review": {"grade": "A", "by": "PR review of #3357 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read the Dutch as sentences with its English: connected, and it agrees with the decipherment on the page and with the register, but for the two word codes 366 and 401, now both marked as open. The cipher lines of scan 62 (right) compared with the image: no difference."},
     "note": "The text was known in clear at the time; it is not a reading of ours. decryption.txt is the unedited output of a key taken from the decipherment on the page.",
     "summary": "The Swedish envoy at Regensburg has handed in a sharp memorandum against the march of the imperial army. The imperial envoy is to ask the King of Sweden whether he ordered it; if so, Swedish mediation may be held suspect."
+   },
+   {
+    "doc": "1672-08-31",
+    "transcription": "haren1672/transcription.txt",
+    "decryption": "haren1672/decryption.txt",
+    "contemporary": "haren1672/gloss.txt",
+    "reading": "haren1672/reading_nl.md",
+    "translation": "haren1672/translation_en.md",
+    "language": "nl",
+    "state": "read",
+    "cipher_markup": "*",
+    "read_share": 0.933,
+    "cipher_words": 15,
+    "holes": 1,
+    "floor_used": true,
+    "note": "Read under the short-text floor. The text was known in clear at the time; it is not a reading of ours. The hole is fluctueert, written with two wrong numbers by the cipher clerk.",
+    "summary": "Van Haren reports that the Councillors of the Realm of Sweden are divided, so that the outcome of every important deliberation in Stockholm is uncertain."
    }
   ],
   "key_file": "key.tsv",
@@ -188,6 +262,13 @@
     "role": "key or decipherment used",
     "date": "1673",
     "note": "The decipherment above the numbers, from which the key was taken.",
+    "published": false
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1672",
+    "note": "Van Haren's letter: decipherment in the margin and above the line, from which table 43 was taken.",
     "published": false
    },
    {

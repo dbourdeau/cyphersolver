@@ -1,5 +1,6 @@
 """Apply key.tsv to transcription.txt, unedited: python3 -I -B decrypt.py ../transcription.txt ../key.tsv > ../decryption.txt
-Letters run on. (b|y): the number has two values. u and v share a number and are printed v. Word codes stand between < >, clear words between { }, indicators as [36] and [44]."""
+Letters run on. (b|y): the number has two values. u and v share a number and are printed v. Word codes stand between < >, clear words between { }, indicators as [36], [43] and [44].
+For the letter of Van Haren: decrypt.py ../haren1672/transcription.txt ../key.tsv > ../haren1672/decryption.txt"""
 import re, sys
 key = {}
 for l in open(sys.argv[2], encoding='utf-8'):
@@ -11,7 +12,7 @@ for l in open(sys.argv[1], encoding='utf-8'):
     lab, rest = l.rstrip('\n').split(' ', 1); out = ''
     for t in re.findall(r'\{[^}]*\}|\d+', rest):
         if t[0] == '{': out += f' {t} '
-        elif t in ('36', '44'): cur = t; out += f' [{t}] '
+        elif t in ('36', '43', '44'): cur = t; out += f' [{t}] '
         else:
             v = key[cur, t]
             out += '(' + '|'.join(v) + ')' if len(v) > 1 else v[0] if len(v[0]) == 1 else f' <{v[0]}> '
