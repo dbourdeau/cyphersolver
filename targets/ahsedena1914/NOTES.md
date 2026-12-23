@@ -1,10 +1,20 @@
-# dieguez1916: General M. M. Diéguez, Guadalajara, to General Enrique Estrada, Empalme, 22 June 1916
+# ahsedena1914: Mexican Army telegrams in four shifted alphabets, each key used by one telegram, 1914-1919
+
+Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, series XI/481.5.
+A shared folder for telegrams that use the same kind of table, each with starting letters found in no other telegram read so far.
+A key that reads several telegrams gets a folder of its own. File names begin with the volume and the PDF page. Scans are linked, not copied.
+
+| Telegram | Date | From, to | Starting letters | Groups | Cipher words | Sure | Texts |
+|---|---|---|---|---|---|---|---|
+| XI/481.5/73, PDF p. 47 | 22 June 1916 | Diéguez, Guadalajara, to Estrada, Empalme | V O E S | 84 | 20 | 20 | [reading](texts/73-p047_reading.md), [English](texts/73-p047_translation.md), [key](keys/73-p047.tsv) |
+
+# XI/481.5/73, PDF p. 47: General M. M. Diéguez, Guadalajara, to General Enrique Estrada, Empalme, 22 June 1916
 
 Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/73, PDF p. 47. Not a catalogue entry. The scan is linked, not copied.
 
 **Read.** 20 of 20 cipher words are sure (100 %).
 
-[Reading](texts/t1_reading.md) ([English](texts/t1_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_73.pdf#page=47))
+[Reading](texts/73-p047_reading.md) ([English](texts/73-p047_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_73.pdf#page=47))
 
 | Text | Groups | Cipher words | Sure | Restored | Not read |
 |---|---|---|---|---|---|
@@ -16,12 +26,12 @@ A word is *sure* when every letter comes from the key as typed.
 A typed copy with an initial, dated Guadalajara, 22 June 1916, addressed to "General Enrique Estrada, Jefe de las C. del Yaqui, Empalme, Son.", marked URGENTE. One run of 84 two-figure groups stands between clear text. **No letters or words are written over or under the numbers.** After the group 10 in the fifth line a group is struck out in ink (it looks like 24) and is not counted; a pencil stroke stands beside the 00 of the third line.
 
 ## Key
-Four runs of the alphabet a to z over the numbers 1-26, 27-52, 53-78 and 79-100 (00 = 100), starting at 1 = v, 27 = o, 53 = e, 79 = s. The last run has 22 numbers. Full list in [key.tsv](key.tsv). It is the same table as in carranza1915, aguilar1915, aguilar1915b and galindo1915, with other starting letters.
+Four runs of the alphabet a to z over the numbers 1-26, 27-52, 53-78 and 79-100 (00 = 100), starting at 1 = v, 27 = o, 53 = e, 79 = s. The last run has 22 numbers. Full list in [keys/73-p047.tsv](keys/73-p047.tsv). It is the same table as in carranza1915, aguilar1915, aguilar1915b and galindo1915, with other starting letters.
 
 Bernardo Montalvo found it with a search over the four starting letters, scored with Spanish letter sequences.
 
 ## Test
-Made by the contributor for this folder: an exhaustive search on the first 42 groups alone gives the same four letters. The other 42 groups, not used in the search, score -1.632 per letter; the best of 2000 keys with random starting letters scores -5.831 and the best of 2000 shuffled keys -6.399. Details in [verification/MEASURE.txt](verification/MEASURE.txt). The maintainers ran the key with their own script and compared the 84 groups with the scan in the review of issue #3298.
+Made by the contributor for this folder: an exhaustive search on the first 42 groups alone gives the same four letters. The other 42 groups, not used in the search, score -1.632 per letter; the best of 2000 keys with random starting letters scores -5.831 and the best of 2000 shuffled keys -6.399. Details in [verification/73-p047_MEASURE.txt](verification/73-p047_MEASURE.txt). The maintainers ran the key with their own script and compared the 84 groups with the scan in the review of issue #3298.
 
 ## Transcription doubts
 - 91 (line 5, the group before 00 10) - read: 91, the first figure badly printed, could be 21 or 81; checked: image, decode; 91 gives the e of *ese*
@@ -38,7 +48,7 @@ The telegram is of the day after the fight at Carrizal (21 June 1916) between Me
 - none
 
 ## Escalation
-- [x] siblings - no other cipher telegram of Diéguez with these starting letters in the volume
+- [x] siblings - no other telegram with these starting letters among the 159 documents of the Zenodo record
 - [x] clear-pages - the whole volume (66 pages) was looked through for a draft or translation; none found
 - [x] known-keys - same table as carranza1915 and aguilar1915, other starting letters
 - [x] print - no printed copy found in the works named under Prior work; Fabela's Documentos históricos, the most likely place for the telegrams of June 1916, was not consulted

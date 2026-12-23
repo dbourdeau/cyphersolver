@@ -1,10 +1,10 @@
 {
  "schema_version": 1,
- "target": "dieguez1916",
- "title": "General M. M. Diéguez, Guadalajara, to General Enrique Estrada, Empalme, 22 June 1916 (AHSEDENA, exp. XI/481.5/73, PDF p. 47): two-figure cipher, read",
+ "target": "ahsedena1914",
+ "title": "Mexican Army telegrams in four shifted alphabets, one telegram to a key, 1914-1919 (AHSEDENA, XI/481.5)",
  "documents": [
   {
-   "id": "t1",
+   "id": "73-p047",
    "read": "read",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/73, PDF p. 47",
    "date": "22 June 1916",
@@ -29,7 +29,7 @@
     "distinct": 38,
     "unit": "code groups",
     "measured": true,
-    "file": "transcription.txt"
+    "file": "transcriptions/73-p047.txt"
    },
    "transcription": {
     "by": "llm from images",
@@ -123,7 +123,7 @@
   "validation": {
    "date": "2026-12-23",
    "verdict": "pass",
-   "notes": "Contributor check, not docs/_validate.py: see verification/MEASURE.txt."
+   "notes": "Contributor check, not docs/_validate.py: see verification/73-p047_MEASURE.txt."
   },
   "provenance": "contributed",
   "credits": [
@@ -137,12 +137,12 @@
   "gaps": [],
   "texts": [
    {
-    "doc": "t1",
+    "doc": "73-p047",
     "label": "Telegram of 22 June 1916, PDF p. 47",
-    "transcription": "transcription.txt",
-    "decryption": "texts/t1_decryption.txt",
-    "reading": "texts/t1_reading.md",
-    "translation": "texts/t1_translation.md",
+    "transcription": "transcriptions/73-p047.txt",
+    "decryption": "texts/73-p047_decryption.txt",
+    "reading": "texts/73-p047_reading.md",
+    "translation": "texts/73-p047_translation.md",
     "language": "es",
     "state": "read",
     "read_share": 1,
@@ -150,10 +150,17 @@
     "holes": 0,
     "floor_used": false,
     "cipher_markup": "⟦⟧",
-    "summary": "Diéguez tells Estrada that the Ministry of War has informed him that, in case of war with the United States, he, Diéguez, will take command of the forces in that State (Sonora). Sent the day after the fight at Carrizal."
+    "summary": "Diéguez tells Estrada that the Ministry of War has informed him that, in case of war with the United States, he, Diéguez, will take command of the forces in that State (Sonora). Sent the day after the fight at Carrizal.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3438 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "One continuous Spanish sentence that follows from the committed key and groups with no letter changed, and joins the clear words before it (\"Me han comunicado de la Secretaría de Guerra y Marina que\"). The 84 groups were compared with the scan in the review of issue #3298."
+    }
    }
   ],
-  "key_file": "key.tsv",
+  "key_file": "keys/73-p047.tsv",
   "notes": "No image in the repository. The scan is linked."
  }
 }
