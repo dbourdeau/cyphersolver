@@ -1,0 +1,309 @@
+{
+ "schema_version": 1,
+ "target": "digby1645",
+ "title": "George Lord Digby to George Lord Goring (4 July 1645, cat. 4703) and to John Lord Culpeper (12 August 1645, cat. 4704), HMC Portland I pp. 231–232 and 245–246: combination-code nomenclator with Rothwell's 1894 partial key audited, 301/301 groups verified on scans, f1/f2→e1/e2 typo fixed, and Johansson's 1–89 nulls hypothesis tested and refuted (decoded, not read)",
+ "documents": [
+  {
+   "id": "4703",
+   "read": "not read",
+   "shelfmark": "Oxford, Bodleian Libraries, MS. Nalson 4, item 7 (HMC Portland I, 1891, pp. 231–232)",
+   "date": "4 July 1645",
+   "year": 1645,
+   "country": "England",
+   "route": "Raglan Castle -> George Lord Goring (in the West)",
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Partial decipherment and reconstructed partial key by Colonel J. S. Rothwell (1894), HMC 13th Report, Appendix I, Portland III, pp. xi–xiii.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 138,
+    "distinct": 94,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.tsv"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "HMC Portland I (1891) pp. 231–232, transcribed by Brice Dudout (issue #2671; 125/138 verified on p. 231) and remaining 13/138 verified on p. 232 (archive.org n263) on 2026-12-22.",
+    "image_quality": "good",
+    "notes": "Digit 1 and lowercase l share a typeface glyph; 0 and o are flagged doubtful in the HMC footnote on p. 246. Bodleian original not seen."
+   }
+  },
+  {
+   "id": "4704",
+   "read": "not read",
+   "shelfmark": "Oxford, Bodleian Libraries, MS. Nalson 4, item 34 (HMC Portland I, 1891, pp. 245–246)",
+   "date": "12 August 1645",
+   "year": 1645,
+   "country": "England",
+   "route": "King's army after Bridgnorth -> John Lord Culpeper (copy to Goring)",
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Partial decipherment and reconstructed partial key by Colonel J. S. Rothwell (1894), HMC 13th Report, Appendix I, Portland III, pp. xi–xiii.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 163,
+    "distinct": 91,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.tsv"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "HMC Portland I (1891) pp. 245–246, transcribed by Brice Dudout (issue #2671; 155/163 verified on p. 246) and remaining 8/163 verified on p. 245 (archive.org n276) on 2026-12-22.",
+    "image_quality": "good",
+    "notes": "Confirmed 442 (not 412) at 4704/52, '*0' with footnote asterisk at 4704/136, printed '4' at 4704/149 (dropped by Rothwell), spaced '1 8' at 4704/29 and '1 2' at 4704/91, and clear 'and' before 'c1' at 4704/45."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "nomenclator",
+   "code"
+  ],
+  "summary": "1645 Royalist combination-code nomenclator: three-digit word list (91–561, first-letter bucketed), letter-digit grid (a1–u10, first-letter bucketed), and low numbers 1–89 (contested: neither pure uniform nulls nor multiples-of-10-only nulls).",
+  "symbol_kind": "digits and letters",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 140,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 101,
+   "kinds": [
+    "common words",
+    "names",
+    "places"
+   ],
+   "unread_groups": 21
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "kept",
+  "notes": "First-letter monotonicity is 210/210 (1.000) for sure word-list entries, 990/990 (1.000) including guesses/prose glosses, 45/45 (1.000) for sure grid cells, and 552/561 (0.984) including guesses (sole violation: o9=would -> u8=supplies). Not monotonic by second letter. Synonyms/duplicates exist across tables (e.g. f6=for, e9/188=from, c1/93=and)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "where": "Colonel J. S. Rothwell (1894), 'Note on Volume I', HMC 13th Report, Appendix I, The Manuscripts of His Grace the Duke of Portland, vol. III, pp. xi–xiii; described by Satoshi Tomokiyo, 'Lord Digby's Ciphers, 1645' (Cryptiana); found by Andrew Aymeloglu (issue #2122).",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context",
+   "published key",
+   "published reading"
+  ],
+  "attack": "published key",
+  "human_role": "Prior key by Col. J. S. Rothwell (1894). Source pointer by Andrew Aymeloglu (#2122). Transcription of Rothwell's CSV and 301 groups (280/301 image-checked) by Brice Dudout (#2671). Nulls hypothesis by Vincent Johansson (#2637, #2663). No independent human check on this AI-assisted audit.",
+  "tools": [
+   "decode.py (deterministic decoder)",
+   "control_test.py (Monte Carlo, permutation, and monotonicity controls)",
+   "Pillow for page-image inspection"
+  ],
+  "models": [
+   "Gemini Helium High",
+   "Gemini Neon"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "access",
+   "what": "Loaded research/digby1645_rothwell_key/ (issue #2671) and downloaded HMC Portland I (pp. 231, 232, 245, 246) and Portland III (pp. xi–xiii) scans and OCR text from archive.org.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "Verified the remaining 21/301 printed groups on HMC Portland I scans (4703/126–138 on p. 232 = n263; 4704/1–8 on p. 245 = n276): 21/21 match Dudout's TSV. Confirmed 442 at 4704/52, '*0' at 4704/136, '4' at 4704/149, '1 8' at 4704/29, '1 2' at 4704/91, and 'and c1' at 4704/45.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "hypothesis",
+   "technique": [
+    "statistical test",
+    "repeat/pattern analysis",
+    "key-structure hypothesis"
+   ],
+   "what": "Tested Vincent Johansson's hypothesis (#2637: only multiples of 10 below 90 are nulls) and Rothwell's assertion (all 1–89 are uniform nulls) via control_test.py (20,000 seeded trials). Johansson's rule is refuted, and the numbers were not chosen evenly (nulls as such are not excluded): multiples of 10 occur 1/99 (p=0.00035; 20–89: 1/56, p=0.01970; 90+: 7/80 = 8.8%), 6 (x14) behaves as a favoured null; yet 20–89 IC=0.0416 (p<0.00005), 8/8 doubletons split (1,1) (p=0.00375), and 5 low-touch trigrams repeat vs 0.39 expected (p=0.00020).",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "key-structure hypothesis"
+   ],
+   "what": "Ran first-letter monotonicity controls (5,000 shuffles) on both tables: word list sure 210/210 (1.000, p<0.0002), sure+guessed+prose 990/990 (1.000, p<0.0002); grid sure 45/45 (1.000, p<0.0002), sure+guessed 552/561 (0.984, p<0.0002), sole violation o9=would -> u8=supplies.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "Audited Rothwell's p. xiii key table against both prints and his own pp. xi–xii prose: corrected f1/f2 typo to e1/e2 (Portland I pp. 232, 246 and Portland III pp. xi–xii); refuted l4=turn (fails 4/7 occurrences of 14); flagged k6 self-contradiction ('and' vs 'or') and absent blank entries 92, 401, 561.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "what": "Generated deterministic unedited decryption_4703.txt and decryption_4704.txt via decode.py and clear-marked English readings reading_4703.md and reading_4704.md. Single-occurrence and prose-gloss entries remain [?word] holes.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "read with known key",
+  "first_break": false,
+  "method_basis": "Applied Colonel J. S. Rothwell's 1894 partial key (HMC Portland III pp. xi–xiii) deterministically via decode.py after verifying 301/301 printed groups on Portland I scans, fixing the f1/f2->e1/e2 key-table typo, refuting l4=turn, and running statistical controls on 1–89.",
+  "key_evidence": "Rothwell's published 1894 key table (HMC Portland III p. xiii), verified internally by exact first-letter monotonicity across both tables (word list 210/210 sure, 990/990 incl. guesses/prose; grid 45/45 sure, 552/561 incl. guesses, p<0.0002) and cross-letter repeats (k8 k10 g2 x3, k4 79 h6 n10 x2, 9 73 11 x2, 69 83 x2).",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "fraction_read": 0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "Decoded, not read: the cipher passages do not build sentences without the guessed words. Decoded share, not a read share: decode.py on transcription.tsv + key.tsv, excluding contested low numbers 1–89 (113 tokens) and clear text: 90 sure of 188 non-(1–89) cipher groups (4703: 38/85 = 0.447; 4704: 52/103 = 0.505). Including multi-occurrence Rothwell guesses: 126/188 (0.670). Including all guesses/prose glosses: 161/188 (0.856).",
+  "codes_open": {
+   "open": 21,
+   "total": 101,
+   "tokens_open": 27
+  },
+  "verification": [
+   "key confirms",
+   "historical consistency",
+   "matched control"
+  ],
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "rothwell",
+    "role": "prior solution",
+    "date": "1894",
+    "note": "Printed the partial key and a partial reading of both letters in HMC Portland III, pp. xi-xiii"
+   },
+   {
+    "who": "aymeloglu",
+    "role": "pointer",
+    "date": "2026-12",
+    "note": "Located Col. J. S. Rothwell's printed 1894 partial key (HMC Portland III pp. xi–xiii) and ruled out BL Add MS 72438 nos. 131 and 105",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2122"
+   },
+   {
+    "who": "tomokiyo",
+    "role": "pointer",
+    "date": "2013",
+    "note": "Described Rothwell's 1894 key and combination-code parallels in 'Lord Digby's Ciphers, 1645' (Cryptiana)",
+    "source": "https://cryptiana.web.fc2.com/code/digby.htm"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-18",
+    "note": "Transcribed Rothwell's corrected key CSV and all 301 printed groups across #4703 and #4704 (280/301 checked on page images) in research/digby1645_rothwell_key/",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2671"
+   },
+   {
+    "who": "johansson",
+    "role": "pointer",
+    "date": "2026-12",
+    "note": "Proposed that only multiples of 10 below 90 are nulls (#2637, #2663); tested and refuted in control_test.py",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2637"
+   },
+   {
+    "who": "kubafracek",
+    "role": "key corrected",
+    "date": "2026-12-22",
+    "note": "Verified remaining 21/301 groups on HMC Portland I scans, corrected Rothwell's f1/f2->e1/e2 typo, refuted l4=turn and tested #2637 and Rothwell's statement that 1-89 are nulls, and built decode.py and control_test.py (with Gemini Helium High and Gemini Neon; no independent human check). Prior partial key and reading by Col. J. S. Rothwell (1894)."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Low numbers 1–89 (53 in #4703, 60 in #4704 excl. normalised l*)",
+    "blocker": "no-key-material",
+    "detail": "Statistically non-uniform and non-random (p=0.00020 on repeated trigrams, p=0.00375 on 8/8 doubleton splits), but 301 tokens are insufficient to assign individual values without a surviving key sheet."
+   },
+   {
+    "item": "Open word-list numbers (208, 209, 374, 405, 442, 501, 502) and single-occurrence/prose-gloss words",
+    "blocker": "open-codes",
+    "detail": "No surviving key fits; alphabetical buckets narrow 281/287 (L), 340 (M), 355 (N: Newark), 387 (R/S), 409 (S: Scots), 440 (S), 462 (Th-: this), 490 (W), but single-occurrence/unconfirmed values stay [?word] holes."
+   },
+   {
+    "item": "Open grid cells (d9, d10, e3, e4, h9, k1, k6, m3, q7, q8, y4) and refuted l4=turn",
+    "blocker": "open-codes",
+    "detail": "k6 is self-contradicted in Rothwell ('and' vs 'or'; position allows O/P/Q/R/S). l4=turn fails 4/7 occurrences of printed 14. u8=supplies is the sole monotonicity violation in the grid."
+   },
+   {
+    "item": "Isolated signs (o/0 x5, s x1, rr x1, lone 1/l x2) and MS Nalson 4 originals",
+    "blocker": "needs-physical-access",
+    "detail": "Bodleian MS Nalson 4 items 7 and 34 not seen; 1891 HMC print cannot distinguish 1 vs l or 0 vs o."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "4703",
+    "label": "Cat. 4703, Digby to Goring, 4 July 1645 (MS Nalson 4, item 7)",
+    "transcription": "transcription.tsv",
+    "decryption": "decryption_4703.txt",
+    "reading": "reading_4703.md",
+    "language": "en",
+    "state": "decoded, not read",
+    "cipher_words": 85,
+    "holes": 47,
+    "read_share": 0.447,
+    "clear_markup": "{}",
+    "summary": "From Raglan Castle after Naseby, Digby relays the King's approval of Goring's plans and Barnstaple resolutions while leaving operational direction to Goring and Prince Rupert; the ciphered passages concern orders to Hopton(?), supplies, horse and foot, forces going into Wales/West, and whether troops should go or stay."
+   },
+   {
+    "doc": "4704",
+    "label": "Cat. 4704, Digby to Culpeper (copy to Goring), 12 August 1645 (MS Nalson 4, item 34)",
+    "transcription": "transcription.tsv",
+    "decryption": "decryption_4704.txt",
+    "reading": "reading_4704.md",
+    "language": "en",
+    "state": "decoded, not read",
+    "cipher_words": 103,
+    "holes": 51,
+    "read_share": 0.505,
+    "clear_markup": "{}",
+    "summary": "After the King slipped past the Scots from Glamorganshire to Bridgnorth, Digby reports plans to join Newark forces, hopes of raising foot and drawing men into Wales/West, and two letters from Montrose (late June and 2 July 1645) announcing his victory over Baillie where the enemy foot fled."
+   }
+  ],
+  "key_file": [
+   "key.tsv"
+  ]
+ }
+}

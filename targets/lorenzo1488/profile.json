@@ -1,0 +1,192 @@
+{
+ "schema_version": 1,
+ "target": "lorenzo1488",
+ "title": "Lorenzo de' Medici to Giovanni Lanfredini in Rome, 18 November 1488 (ASF MAP CXXXVII, doc. 504): read with a key taken from a glossed Medici letter of 1490",
+ "documents": [
+  {
+   "id": "asf-map137-504",
+   "read": "read in part",
+   "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato CXXXVII, doc. 504 (formerly 509), cc. 509-509 bis",
+   "date": "18 November 1488",
+   "year": 1488,
+   "country": "Italy",
+   "route": "Lorenzo de' Medici -> Giovanni Lanfredini, Florentine orator in Rome",
+   "places": {
+    "from": "Florence",
+    "to": "Rome"
+   },
+   "language": "Italian",
+   "pages": 4,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the leaves; none found in print (NOTES.md lists what was not opened)."
+   },
+   "length": {
+    "tokens": 229,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "ASF online images (1,272 px, not reproduced)",
+    "image_quality": "fair",
+    "notes": "One pass by one AI reader who had seen the pages; not blind."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Letter-like signs and digits with homophones, signs for doubled letters (ll, rr, ss, zz), word signs (che, et, voi), nulls, and two-digit numbers for persons and places (12 the pope, 17 Milan).",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 48,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "names",
+    "places"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "Prior work in NOTES.md; Del Piazzo 1956 not consulted",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22",
+  "human_role": "Brice Dudout chose the lead list and set the rules (hashes before measuring, permuted controls). Claude Opus 5.6 transcribed, aligned, tested and read. No human checked the signs or the reading.",
+  "models": [
+   "Claude Opus 5.6 (Anthropic), agent run by Brice Dudout"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Key of 40 signs from the period gloss of BNCF Autografi Palatini VI/62 (1490), hashed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Frozen key on 214 unglossed signs: coverage 0.939; trigram score -2.284, best of 200 permuted keys -3.500, z 7.5.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Remaining signs from the glosses of VI/78 and VI/83; two readings, the second blind; 36 of 55 words sure for both.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The key comes from the period gloss of another letter in the same cipher; no gloss on this one.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.6545,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "36 of 55 cipher words sure for both readers, reading.md; 17 probable words counted as holes",
+  "verification": [
+   "statistical test",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-22",
+   "verdict": "pass",
+   "file": "frozen/mesure/RESULTAT.json",
+   "notes": "Local hashes only; pages seen before the freeze."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "period gloss of BNCF Autografi Palatini VI/62, 78 and 83",
+    "date": "1490"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "key from VI/62, transcription, reading",
+    "date": "2026-12-22"
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "leads 2379 and 1553"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "End of run R4 at the worn right edge of 509r",
+    "blocker": "illegible"
+   },
+   {
+    "item": "Number code 13",
+    "blocker": "open-codes"
+   },
+   {
+    "item": "17 probable words",
+    "blocker": "illegible"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "asf-map137-504",
+    "label": "Cipher runs of 509r-v in their clear setting",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "read in part",
+    "read_share": 0.6545,
+    "reading_review": {"grade": "B", "by": "PR review of #3156 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the Italian as sentences against the decryption and the English: the clear words and the cipher runs join into sense, with one run at the worn edge and the number code 13 not read. 36 of 55 cipher words sure; Baglioni needs one sign read as n where the row has c. Images not opened."},
+    "summary": "Lorenzo writes that no shelter should be given to the Perugian rebels, backs the Baglioni, wonders what troubles him, and asks how to satisfy the archbishop of Cosenza while the creation of cardinals is delayed.",
+    "cipher_markup": "⟦⟧"
+   }
+  ]
+ }
+}

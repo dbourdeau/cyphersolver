@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "juel1647",
- "title": "Peder Juel, Danish resident in Stockholm: register of outgoing letters 1647-48 (catalogue 2553): the 8-64 table rebuilt from Juel's glossed letters of 1648 and tested on a held-out glossed letter; the passages to the King and the chancellor of 20 Nov 1647 read in part; the passage to Hannibal Sehested not solved (the p. 115 entry to Peder Vibe is in another cipher, moved to vibejuel1649)",
+ "title": "Peder Juel, Danish resident in Stockholm: register of outgoing letters 1647-48 (catalogue 2553): the 8-64 table rebuilt from Juel's glossed letters of 1648 and tested on a held-out glossed letter; the passages to the King and the chancellor of 20 Nov 1647 read in part; the short passage to Hannibal Sehested deciphered in part with his key of the period, found in the Danish chancery's key register (the p. 115 entry to Peder Vibe is in another cipher, moved to vibejuel1649)",
  "documents": [
   {
    "id": "king",
@@ -75,7 +75,7 @@
   },
   {
    "id": "hsehested",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "Rigsarkivet (Copenhagen), TKUA, Speciel del, Sverige, Peder Juels og Mogens Høegs gesandtskabsarkiver, Ekstraktprotokol 1647-49 (C.195), Arkivalieronline unit 261585, image 6 (p. 6, entry No. 4)",
    "date": "20 Nov 1647",
    "year": 1647,
@@ -92,14 +92,14 @@
     "location": [
      "none"
     ],
-    "source": "No decipherment; no glossed sibling in the 3-32 set was found."
+    "source": "No decipherment. Hannibal Sehested's key is in the Danish chancery's key register, Rigsarkivet TKUA Almindelig del 3 nr. 112 'Chiffer', unit 260610, images 181 ff. (archival_key_260610/)."
    },
    "length": {
-    "tokens": 31,
-    "distinct": 20,
+    "tokens": 34,
+    "distinct": 24,
     "unit": "code groups",
     "measured": true,
-    "file": "transcription_hsehested.txt"
+    "file": "transcription_hsehested_v2.txt"
    },
    "transcription": {
     "by": "llm from images",
@@ -114,7 +114,7 @@
    "homophonic",
    "nomenclator"
   ],
-  "summary": "Danish. 8-64 set: a homophonic table in four runs (14-27 k..y up, 28-37 k..a down, 38-49 a..m up, 50-61 z..n down), so most letters have two numbers; 8, 9, 10, 62, 63, 64 are nulls, mostly between words (63 and 64 also inside words); three-digit numbers are a nomenclator. The p. 6 set (3-32, with 86 and 208) is unidentified. (The p. 115 entry is in another system, Peder Vibe's old cipher, and moved to vibejuel1649.)",
+  "summary": "Danish. 8-64 set: a homophonic table in four runs (14-27 k..y up, 28-37 k..a down, 38-49 a..m up, 50-61 z..n down), so most letters have two numbers; 8, 9, 10, 62, 63, 64 are nulls, mostly between words (63 and 64 also inside words); three-digit numbers are a nomenclator. The p. 6 set (3-32, with 86 and 208) is another cipher, Hannibal Sehested's own: three number alphabets 1-23, chosen by index numbers 24-32, and a list from 33 (archival key, unit 260610). (The p. 115 entry is in another system, Peder Vibe's old cipher, and moved to vibejuel1649.)",
   "symbol_kind": "digits",
   "digit_groups": {
    "width": "1-3",
@@ -140,26 +140,28 @@
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "Fryxell, Handlingar rörande Sverges historia 1 (1836) prints a Swedish abstract of this register without the cipher passages; DECODE, Tomokiyo and Lasry have nothing (catalogue vetting 11 Nov 2026); a web search of 12 Nov 2026 found nothing on these passages. Brice Dudout's PR #410 (vibejuel1651) publishes Vibe's old cipher and notes that p. 115 is in it, without reading it.",
+   "where": "Fryxell, Handlingar rörande Sverges historia 1 (1836) prints a Swedish abstract of this register without the cipher passages (its entries of November 1647 to the chancellor, p. 86, give the same news as p. 6: discontent with Wrangel, the wish to send Torstenson out again, and his condition of becoming Marshal of the Realm); DECODE, Tomokiyo and Lasry have nothing (catalogue vetting 11 Nov 2026); a web search of 12 Nov 2026 found nothing on these passages. Brice Dudout's PR #410 (vibejuel1651) publishes Vibe's old cipher and notes that p. 115 is in it, without reading it.",
    "found": "not found",
    "used": false
   },
   "inputs": [
    "images",
    "known plaintext",
-   "cleartext context"
+   "cleartext context",
+   "key from archive"
   ],
   "attack": "known plaintext",
-  "human_role": "WAINUT set the task (catalogue 2553) and the rules; AI language-model agents transcribed, built and froze the key, ran the held-out test, read and checked. No human palaeographer checked the text.",
+  "human_role": "WAINUT set the task (catalogue 2553) and the rules; AI language-model agents transcribed, built and froze the key, ran the held-out test, read and checked. No human palaeographer checked the text. p. 6 (22 Dec 2026): Brice Dudout set the task and the rules; Brice Dudout's AI agents did the work.",
   "tools": [
    "Arkivalieronline images",
    "scripts in this folder (fetch, crops, decryption, held-out test, system tests, mark check)"
   ],
   "models": [
-   "AI language-model agents (WAINUT), viewing the images"
+   "AI language-model agents (WAINUT), viewing the images",
+   "Claude Opus 5.6 and Claude Sonnet (Anthropic), agents run by Brice Dudout (p. 6: archival key of unit 260610, blind transcription, measurement, reading, 22 Dec 2026)"
   ],
   "first_date": "2026-11-12",
-  "last_date": "2026-11-12"
+  "last_date": "2026-12-22"
  },
  "solution": [
   {
@@ -238,6 +240,30 @@
    "kind": "verification",
    "what": "Integration check (12 Nov 2026): heldout.py reproduced (23 of 25; control mean 1.12, best 7); own decoder from key_frozen.tsv gives the same chancellor decryption; images 5 (all 13 rows of the chancellor entry and the top run) and 118 (gloss letters of the held-out set) fetched from api.rigsarkivet.dk and compared, no disagreement at that reading. p. 115 is Vibe's old cipher (own decoder from the published rule reproduces decryption_vibe.txt; nomenclator numbers 212, 351, 401 also occur in the 1649-51 letters of vibejuel1649): moved there (one key, one entry). Strict read share of p. 5: 17 of 37 (45.9%, codes as holes), 17 of 29 on words alone; the contributor's 0.6 covered p. 115 and was estimated. Held-out order rests on the contributor's record.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "p. 6: Hannibal Sehested's key located in the Danish chancery's key register (Rigsarkivet unit 260610, image 181 right, p. 41; list on image 182), transcribed by an AI agent that had not seen the target, hashed, then applied without change to the numbers already in this folder: 'general uranrel torstenson'; 86 = 'de Swendsche hafuer onde tidninger', 208 = 'Rigens march'.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "technique": [
+    "language-model scoring"
+   ],
+   "what": "p. 6: protocol hashed before the key was applied, one measurement: -2.316 per letter; 5000 tables with shuffled rows mean -4.372, best -3.125; one of 12,167 rotated tables scores higher. A blind AI reader picked the decode among six strings. 24 letters: too short for a held-out part. The hashes were not posted publicly.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "p. 6 looked at again on image 6 at full size, after the measurement, with a blind copy by a fresh AI agent: the second 12 is a 2, so 'urangel' needs no repair; 'bb' and 'bo' can be 66 and 60, which have fitting entries in the key; clear words completed. The key was not changed and the measurement not repeated.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -256,17 +282,18 @@
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Table rebuilt from the interlinear glosses of the time on Juel's own letters of 1648 (unit 261575, images 117, 121), frozen and tested on the glossed letter of image 118, then applied to the p. 5 passages of the 1647 register.",
+  "method_basis": "Table rebuilt from the interlinear glosses of the time on Juel's own letters of 1648 (unit 261575, images 117, 121), frozen and tested on the glossed letter of image 118, then applied to the p. 5 passages of the 1647 register. The p. 6 passage is in another cipher and was decoded with the addressee's key of the period, found in the archive (see parts).",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.459,
+  "fraction_read": 0.5,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Strict count by the README read bar (integration check, 12 Nov 2026), p. 5 only: 17 cipher words read verbatim (king 3, chancellor 14) of 29 words plus 8 nomenclator code tokens counted as holes = 17 of 37. On the 29 cipher words alone 0.586. The contributor's 0.6 ('estimated', all four passages including p. 115, codes not counted) is theirs.",
+  "fraction_read_source": "Strict count, 22 Dec 2026: p. 5 17 of 37 (12 Nov 2026, codes as holes) plus p. 6 5 of 7 (three words, and the codes 86 and 208 from the key's own list; 66 and 60 are probable and count as holes) = 22 of 44. Before: Strict count by the README read bar (integration check, 12 Nov 2026), p. 5 only: 17 cipher words read verbatim (king 3, chancellor 14) of 29 words plus 8 nomenclator code tokens counted as holes = 17 of 37. On the 29 cipher words alone 0.586. The contributor's 0.6 ('estimated', all four passages including p. 115, codes not counted) is theirs.",
   "verification": [
    "contemporary decipherment",
-   "matched control"
+   "matched control",
+   "key confirms"
   ],
   "provenance": "contributed",
   "credits": [
@@ -289,6 +316,18 @@
     "role": "transcription",
     "note": "register pp. 5 and 6 and the gloss pairs of images 117, 118, 121 (p. 115 moved to vibejuel1649)",
     "date": "2026-11-12"
+   },
+   {
+    "who": "dudout",
+    "role": "identification",
+    "note": "p. 6: located Hannibal Sehested's key in the chancery's key register (unit 260610, image 181) and applied it; the work was done by Brice Dudout's AI agents",
+    "date": "2026-12-22"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Hannibal Sehested's key in the Danish chancery's key register, Rigsarkivet unit 260610, images 181 ff. (p. 6 only)",
+    "date": "undated"
    }
   ],
   "texts": [
@@ -333,12 +372,18 @@
    {
     "doc": "hsehested",
     "label": "p. 6 entry No. 4, to Hannibal Sehested, 20 Nov 1647",
-    "transcription": "transcription_hsehested.txt",
-    "decryption": "decryption_hsehested_vibeold.txt",
+    "transcription": "transcription_hsehested_v2.txt",
+    "decryption": "decryption_hsehested.txt",
     "language": "da",
-    "state": "decoded, not read",
-    "summary": "Not solved: 30 numbers in a 3-32 set; no tested system gives Danish. The file shown is a failed trial, not a decryption.",
-    "note": "The decryption file is the trial with Vibe's old cipher, which gives no Danish; the other tests are in scripts/test_332.py and work/test_332.out."
+    "state": "read in part",
+    "summary": "The Swedes have bad tidings from General Wrangel; they would gladly have Torstenson, but he would not unless he became Marshal of the Realm; Oxenstierna's faction is against it.",
+    "note": "Three cipher words (general, urangel = Wrangel, torstenson), all without repair, and four codes from the key's list: 86 and 208 certain, 66 and 60 probable (the figures could be the letters bb and bo) and counted as holes. decryption_hsehested_vibeold.txt is the failed trial of 12 Nov 2026.",
+    "reading": "reading_hsehested.md",
+    "translation": "translation_hsehested.md",
+    "read_share": 0.714,
+    "cipher_words": 7,
+    "holes": 2,
+    "reading_review": {"grade": "B", "by": "PR review of #3063 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Three name words (general, Wrangel, Torstenson) and two codes are sure and fit the clear Danish around them; the sentence makes sense. Codes 66 and 60 are probable and count as holes. The image was not opened in this review (the archive server did not answer)."}
    }
   ],
   "key_file": [
@@ -372,9 +417,25 @@
     "detail": "No list of these signs found."
    },
    {
-    "item": "p. 6, to Hannibal Sehested (3-32 set)",
-    "blocker": "too-short",
-    "detail": "30 numbers, no glossed sibling; tests in scripts/test_332.py."
+    "item": "p. 6: 66 and 60",
+    "blocker": "illegible",
+    "detail": "The figures have the shape of the letters bb and bo; the key's entries for 66 and 60 fit the sense."
+   }
+  ],
+  "parts": [
+   {
+    "label": "p. 5, to the King and to the chancellor (8-64 table)",
+    "records": "king, chancellor",
+    "method": "key recovered based on adjacent plaintext",
+    "extent": "partial",
+    "basis": "Table rebuilt from the glosses of the time on Juel's letters of 1648 and tested on a held-out glossed letter."
+   },
+   {
+    "label": "p. 6, to Hannibal Sehested",
+    "records": "hsehested",
+    "method": "read after matching with key from external sources",
+    "extent": "partial",
+    "basis": "Hannibal Sehested's key of the period in the Danish chancery's key register (Rigsarkivet unit 260610, image 181), found here to fit; not cryptanalysis."
    }
   ]
  }

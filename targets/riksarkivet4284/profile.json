@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "R4284",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "Riksarkivet, Chifferklaver låda II:114, DECODE R4284",
    "date": "18 Nov 1627 (from the 1888 print; no dateline on R4284; the day 18 is the editors', from the register; filed 'bref för 1628')",
    "year": 1627,
@@ -38,12 +38,13 @@
  ],
  "system": {
   "types": [
-   "undetermined"
+   "homophonic",
+   "nomenclator"
   ],
   "summary": "Numbers separated by commas with Latin words in clear. With the key matched on 25 Oct 2026 (the alphabet strip of DECODE R4325): a homophonic alphabet of 1-108, four numbers per letter, and larger numbers that are probably word codes; the plaintext is Swedish with Latin.",
   "symbol_kind": "digits",
   "digit_groups": {
-   "width": "1-3",
+   "width": "1-4",
    "separation": "commas"
   },
   "distinct_symbols": 170,
@@ -51,17 +52,22 @@
    "used": false
   },
   "homophones": {
-   "used": "unknown"
+   "used": true
   },
   "nomenclator": {
-   "present": "unknown"
+   "present": true,
+   "kinds": [
+    "common words",
+    "names",
+    "places"
+   ]
   },
   "nulls": {
-   "present": "unknown"
+   "present": false
   },
-  "key_order": "unknown",
-  "word_division": "unknown",
-  "doubled_letters": "unknown",
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "doubled_letters": "none",
   "sibling_key": "none",
   "notes": "A leaf filed with it tries a letter cipher on four phrases (effusorem sanguinis / pestem patriae / praeter naturalem / disturbatorem religionis); read on 5 Dec 2026: a plain shift of 14, no crib (riksarkivet1628/keytest_leaf.md). Split on 14 Oct 2026 from riksarkivet1628 (catalogue 207)."
  },
@@ -79,7 +85,8 @@
   "human_role": "Project-level: obtained a DECODE login with privileges and passed its session cookie (from the browser developer tools) to the model, set up Claude Code with Fable 5.1 or Opus 5, and posed the problem with /goal; occasionally offered encouragement or chose which of the model-identified leads to pursue. No target-specific intervention recorded.",
   "tools": [
    "targets/riksarkivet1628/solve_num.py",
-   "targets/riksarkivet1628/qg.py"
+   "targets/riksarkivet1628/qg.py",
+   "verify_replay.py"
   ],
   "models": [
    "claude-opus-5",
@@ -87,7 +94,7 @@
   ],
   "sessions": 2,
   "first_date": "2026-09-21",
-  "last_date": "2026-10-14"
+  "last_date": "2026-12-22"
  },
  "solution": [
   {
@@ -148,34 +155,91 @@
    "what": "Andrew Beling (issue #893, with AI agents) identified the letter in print: Rikskansleren Axel Oxenstiernas skrifter och brefvexling II:1 (1888), no. 296, pp. 362-367, Gustav II Adolf to Axel Oxenstierna, Stockholm, 18 Nov 1627, with Lars Grubbe's decipherment of the time; R4284 is the part from p. 366, in another copy. Checked in the integration review against the Internet Archive OCR text of the volume (not its page images). Title and date corrected from 'Latin letter of 1628'. From the print he proposes ten code values (952 armeens, 831 tollerne, 1493? stilleståndh, 692 twice Polacken/Pollniske, 608 and 1302 Ligisterna(s), 706 Pryssen, 487 assecurera, 1273 konungar): recorded as probable, print only. His segmented reading (Moulekhi's key, no image checked, not in the repository) has 105 of 168 words sure (62.5%) by his strict count, every sentence with a hole; 92 same, 23 equivalent, 5 wrong of the 120 sure words with a counterpart in the print. Three one-digit guesses (208 as 108; line 40, 26 as 36; line 41, 30 and 104 as 36 and 101) are recorded as points to check on the image. Class unchanged: decoded, not read.",
    "result": "partial"
   },
-  {"date": "2026-10-25", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 728 tokens, 83 types, sv-modern order 4: reading -3.123 per letter; random keys -6.458 (z 8.6); key annealed onto shuffled ciphertext best -3.217 (mean -3.342, z 2.4); annealer on the real text -2.996. Verdict: underdetermined.", "result": "partial"}
+  {
+   "date": "2026-10-25",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 728 tokens, 83 types, sv-modern order 4: reading -3.123 per letter; random keys -6.458 (z 8.6); key annealed onto shuffled ciphertext best -3.217 (mean -3.342, z 2.4); annealer on the real text -2.996. Verdict: underdetermined.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "plaintext matching"
+   ],
+   "what": "Direct inspection of IMG_R4284_I25750 scans (ovre.jpg, nedre.jpg) corrected 11 missed commas and digit misreadings in moulekhi2026/reviewed_transcription.txt (including all three points flagged by Beling: 208->108 åhr, 26->36 efterlåta + 19->1,9 flera, 30/104->36/64 fulkomligen; plus 64 941->61 9 41 denna, 19->9 retentione, 965->96 5 än af, 934->9 34 åtminstonne moste, 336->33 6 icke, 649->64 9 allenast, 15->13 sin, 244->2 44 futuris). R4325 word lists (s04-s08) checked and confirmed not to contain R4284's 1627 Swedish word codes (347-1493). Deterministic replay (verify_replay.py) maps 743/761 tokens (97.6%) and reads 127/158 cipher words strictly (80.4%, 31 holes; zero values borrowed from the 1888 print); segmented Swedish/Latin reading.md and English translation_en.md added.",
+   "result": "worked"
+  }
  ],
- "outcome": {"validation": {"date": "2026-10-25", "model": "sv-modern", "file": "validation.tsv", "tokens": 728, "types": 83, "tokens_per_type": 8.77, "score": -3.123, "nulls": {"random keys": {"n": 200, "mean": -6.458, "sd": 0.39, "max": -5.487, "z": 8.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.342, "sd": 0.091, "max": -3.217, "z": 2.4, "p": 0.1429}}, "power": -2.996, "verdict": "underdetermined", "notes": "claimed per-occurrence score -3.123; polyphony 0.0; 51 unread tokens left out; annealer on the real text from random keys reached -2.996"}, 
+ "outcome": {
+  "validation": {
+   "date": "2026-10-25",
+   "model": "sv-modern",
+   "file": "validation.tsv",
+   "tokens": 728,
+   "types": 83,
+   "tokens_per_type": 8.77,
+   "score": -3.123,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.458,
+     "sd": 0.39,
+     "max": -5.487,
+     "z": 8.6,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.342,
+     "sd": 0.091,
+     "max": -3.217,
+     "z": 2.4,
+     "p": 0.1429
+    }
+   },
+   "power": -2.996,
+   "verdict": "underdetermined",
+   "notes": "claimed per-occurrence score -3.123; polyphony 0.0; 51 unread tokens left out; annealer on the real text from random keys reached -2.996"
+  },
   "method": "read after matching with key from external sources",
-  "method_basis": "Dolly Moulekhi (issue #98, 25 Oct 2026) matched the horizontal alphabet strip of DECODE R4325 (Chifferklaver låda II:152, I25940) to the letter; the strip was checked against the image here and applied unchanged. The decode is 17th-century Swedish with enciphered Latin. Text not read yet: a segmented reading exists only as a proposal (Andrew Beling, issue #893: 105 of 168 words sure, every sentence with a hole) and there is no translation here. The letter is in print (1888) from another copy with a decipherment of the time; that print was found after the decode and is a parallel text, not the source of the key.",
+  "method_basis": "Dolly Moulekhi (issue #98, 25 Oct 2026) matched the horizontal alphabet strip of DECODE R4325 (Chifferklaver låda II:152, I25940) to the letter; Andrew Beling (issue #893, 22-23 Nov 2026) identified the letter in the 1888 edition (AOSB II:1 no. 296) as Gustav II Adolf to Axel Oxenstierna, 18 Nov 1627; Viktor Kvant (22 Dec 2026, with AI vision) re-read the doubtful multi-digit groups directly on I25750 scans, verified R4325 word lists do not match the 1627 word codes, and built the segmented Swedish/Latin reading, English translation, and deterministic replay (127/158 = 80.4% cipher words read strictly).",
   "contribution": [
-   "transcription"
+   "transcription",
+   "key extended or corrected"
   ],
-  "class": "not read",
+  "class": "read in part",
   "key": "partial",
-  "fraction_read": 0,
+  "key_evidence": "The alphabet strip of DECODE R4325, an archival key sheet found apart from this letter, gives 743 of 761 cipher tokens; the 1888 print of another copy (AOSB II:1 no. 296) carries the same text.",
+  "fraction_read": 0.804,
   "fraction_read_method": "measured",
-  "fraction_read_source": "No reading built here yet: the literal decode (moulekhi2026/reviewed_literal.txt) gives 729 of 754 numbers a letter. A segmented reading proposed by Andrew Beling (issue #893, not in the repository, no image checked) has 105 of 168 words sure (62.5%) by his strict count; it is not counted here.",
-  "verification": ["key confirms"],
-  "grades": "unknown",
+  "fraction_read_source": "word_ledger.tsv (127 of 158 cipher words read strictly by the archival R4325 alphabet strip on transcription_verified.txt, verified by verify_replay.py; 743/761 = 97.6% of cipher tokens mapped; zero values borrowed from the 1888 print)",
+  "verification": [
+   "key confirms"
+  ],
   "gaps": [
    {
-    "item": "R4284: a segmented reading exists as a proposal (Beling, issue #893): 105 of 168 words sure (62.5%), every sentence with a hole",
-    "blocker": "not-attempted",
-    "detail": "needs the image check and a translation; his reading and translation are not in the repository"
+    "item": "Sixteen unattested 3-4 digit nomenclator codes (952, 347, 831, 1042, 1493?, 692 twice, 608, 706, 1400, 1302, 579, 1336, 487, 1273, 800, 659)",
+    "blocker": "open-codes",
+    "detail": "R4325 word lists (s04-s08) checked and do not match these 1627 Swedish word codes; left unvalued rather than borrowing from the 1888 parallel print"
    },
    {
-    "item": "23 large number groups and 2 doubtful tokens",
-    "blocker": "not-attempted",
-    "detail": "ten have a probable value from the 1888 print (parallel text); 347, 1042, 1336, 800, 659 have none. Try R4325's word-code lists; re-read doubtful multi-digit numbers on the image. To check on the image (Beling's guesses from the print, not corrections): 208 as 108; line 40, 26 as 36; line 41, 30 and 104 as 36 and 101"
+    "item": "Fourteen single-letter scribal slips verified on I25750 plus one damaged group 7?? in täckts on I25751",
+    "blocker": "illegible",
+    "detail": "Retained as written and counted as holes in word_ledger.tsv"
+   },
+   {
+    "item": "Missing 1627 Swedish nomenclator word list (347-1493) in Riksarkivet Chifferklaver or Oxenstierna Prussia dispatches",
+    "blocker": "workable",
+    "detail": "See Open avenues in NOTES.md"
    }
   ],
-  "notes": "In progress. Key matched by Dolly Moulekhi (issue #98): R4325's alphabet strip, checked on the image; decoded, not read. Identified as Gustav II Adolf to Axel Oxenstierna, 18 Nov 1627, from the 1888 print by Andrew Beling (issue #893). Lars Grubbe's decipherment of 1627 (of another copy) is the prior solution; he has no entry in contributors.json, so he is named in conditions.prior_solution, not in credits.",
+  "notes": "Key matched by Dolly Moulekhi (issue #98: R4325 alphabet strip); identified in the 1888 print by Andrew Beling (issue #893); scan-verified transcription, segmented reading (127/158 = 80.4%, read in part), English translation, and replay added 22 Dec 2026 by Viktor Kvant.",
   "credits": [
    {
     "who": "moulekhi",
@@ -190,6 +254,33 @@
     "note": "identified the letter in the 1888 edition (no. 296); compared a segmented reading with the print; ten probable code values; with AI agents",
     "date": "2026-11-23",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/893"
+   },
+   {
+    "who": "kvant",
+    "role": "transcription",
+    "note": "scan-verified transcription fixes on I25750 (11 missed commas/digit errors), R4325 word-list check, deterministic replay, segmented Swedish/Latin reading and English translation (127/158 = 80.4%), with AI agents",
+    "date": "2026-12-22"
+   }
+  ],
+  "first_break": false,
+  "fraction_read_unit": "words",
+  "key_file": "moulekhi2026/key.json",
+  "texts": [
+   {
+    "doc": "R4284",
+    "label": "Gustav II Adolf to Axel Oxenstierna, 18 November 1627, last part (R4284)",
+    "language": "sv",
+    "state": "read in part",
+    "read_share": 0.804,
+    "cipher_words": 158,
+    "holes": 31,
+    "summary": "The last part of the king's letter, in Swedish mixed with Latin: if the chancellor can negotiate a secure settlement for some years he should do so, but keeping all the captured places, because others already hold so many harbours on the Baltic.",
+    "reading_review": {"grade": "B", "by": "PR review of #3128 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "127 of 158 cipher words recounted from word_ledger.tsv; the read words follow the key. Swedish and Latin connect around the 31 holes. The 11 transcription changes were not checked on the image."},
+    "transcription": "transcription_verified.txt",
+    "decryption": "decryption_verified.txt",
+    "reading": "reading.md",
+    "translation": "translation_en.md",
+    "note": "127 of 158 cipher words read strictly (80.4%, 31 holes: 16 unattested 3-4 digit word codes, 14 scribal slips, 1 damaged group 7??); 743/761 (97.6%) of cipher tokens mapped by the archival R4325 alphabet strip."
    }
   ]
  }

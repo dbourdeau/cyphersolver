@@ -1,54 +1,32 @@
-# R5052 (The Hague, 17/27 March 1625): the enciphered words read in their sentences
+# R5052: Ludwig Camerarius to Axel Oxenstierna, The Hague, 17/27 March 1625
 
-Clear Latin of the copy around each run, with the run replaced by its reading in braces. `{word}` = the decode spells the word; `{word~}` = read with one or two numbers that do not give the expected letter (listed in runs.tsv, note column); `[x]` = letters lost at a cut edge or in the gutter, supplied from the sense; `{[...]}` = run not read. English for the enciphered words follows each line. Cipher runs: 25; strict (decode = reading): 8; read with corrections or gaps: 14; not read: 3.
+Runs of numbers: 26. Given by the key: 16, namely 11 on the copy's own numbers (no mark) and 5 with lost numbers taken from the print (⁺). Words taken from the print: 9 (°). Open: 1.
 
-- P1 run 01: S.P. Illustris ac Generose Domine, {Belinus~} 27 Februar. praeteriti scripsit Josepho  
-  English: Bellin
-- P2 run 02: communicatum fuit Dn. {Spensi[o]~} et tale esse  
-  English: Spens
-- P2 run 03: cum hoc et Dn. {Belinio~} acta et condicta sunt  
-  English: Bellin (dat./abl.)
-- P2 run 04: Si Dn. {Spens~} ad nos redierit  
-  English: Spens
-- P2 run 05: conventus etiam Ordinum in {Saxon[ia]~} quid pro reip. salute decreverit  
-  English: Saxony
-- P2 run 06: De conventu {Hagae} indicto  
-  English: at The Hague
-- P2 run 07: quomodo inter {reges~} conveniet  
-  English: kings
-- P2 run 08: unusquisque peculiarem habeat {exer[ci]tum~} et ut Ucalegon  
-  English: army
-- P2 run 09: ad Alexandrum, ut hunc adhortaretur, quo {[a]rma~} contra Severum resumeret  
-  English: arms
-- P2 run 10: Ut in commune {[f]oedus~} recipiatur  
-  English: alliance
-- P2 run 11: Ne se inscio {[...]} cum ullo  
-  English: (not read; decodes ?nax)
-- P2 run 12: cum ullo {hoste~} fiat  
-  English: enemy
-- P2 run 13: ad fines Antoniae, quo {Polonos~} a Castilia avertere queat  
-  English: the Poles
-- P2 run 14: Alterum contra Severum versus {Viennam}  
-  English: Vienna
-- P2 run 15: Tertium versus {Stiriam}  
-  English: Styria
-- P4 run 16: vel in {Moraviam~}. Hoc et Marcus  
-  English: Moravia
-- P4 run 17: quibuscunque modis fieri possit {pacem} a Spartaco et Gundelariis rediment  
-  English: peace
-- P4 run 18: Vereor enim, quae {Belinius} cum Ptolomaeo egit  
-  English: Bellin (Belinius)
-- P4 run 19: Nam et Scipionem Africanum {[...]} in mari  
-  English: (not read; decodes fim?tm)
-- P4 run 20: in {mari}  
-  English: sea (abl.)
-- P4 run 21: in mari {Balthico~} expectare  
-  English: Baltic
-- P4 run 22: mihi nunc certum, S. {[...]} ... prodidisse  
-  English: (not read; decodes husi?um)
-- P4 run 23: ex Consiliariis Principum {Inferioris}  
-  English: Lower
-- P4 run 24: Principum Inferioris {[Sa]xoniae~}. Quid etiam Ulysses  
-  English: of Saxony
-- P4 run 25: qui cuncta {Viennam} deferat  
-  English: Vienna
+The clear Latin is that of the printed edition, M. G. Schybergson, *Sveriges och Hollands diplomatiska förbindelser 1621-1630* (Helsingfors 1881), transcribed from its page images; it was not compared word for word with the Uppsala copy. The words in numbers were read on the copy and compared with the print.
+
+Two marks show what the edition gave:
+
+- ⟦word⟧, no mark: a word written in numbers; the key gives every letter from the copy's own numbers (u = v, i = j = y; capitals and word division ours).
+- ⟦word⟧⁺: the key gives every letter, but one or more numbers are lost on the photograph and were taken from the print (`runs.tsv` names them).
+- ⟦word⟧°: the key does not give this word, because a number gives another letter; the word is the one printed beside the numbers in 1881.
+- Where groups are joined in one pair of brackets, they take the weaker mark (° before ⁺ before none).
+- An open word is a hole in its place.
+- Round brackets after a cover name, e.g. Menelai (regis Angliae), are the editor's of 1881.
+- English: translation_R5052.md.
+
+## Letter of 17/27 March 1625 (Schybergson no. XIX, pp. 174-178)
+
+S. P. Illustris ac Generose Domine. ⟦Belinus⟧° 27 Februar. praeteriti scripsit Josepho (Camerario), se mox a Ptolomaeo (rege Galliae) discessurum cum bono responso, promissa in rem communem satis grandi pecuniae summa. Spero illum nunc iterum esse in Sicilia (Anglia). Quale vero responsum Menelaus (rex Angliae) ad Ulyssis (regis Daniae) oblationes dederit, nuper scripsi. Illud, ut hactenus ad nos scriptum, communicatum fuit Dn. ⟦Spensio⟧⁺ et tale esse, ut nullum praeiudicium afferat illis, quae ante cum hoc et Dn. ⟦Belinio⟧° acta et condicta sunt. Si Dn. ⟦Spens⟧° ad nos redierit, cuncta intelligemus accuratius.
+
+Interim variis ex locis confirmatur nobis, Lentulum (regem Daniae) satis magnas copias cogere, quod illum facere nondum percepta Menelai (regis Angliae) sententia nonnihil miror. Verum si bono fine hoc fit, et forte Gedeonis (regis Sueciae) atque Ulyssis (regis Daniae) congressus processit, conventus etiam Ordinum in ⟦Saxonia⟧° aliquid pro Reip. salute decrevit, erit, quod Deo agamus gratias. De Conventu ⟦Hagae⟧ indicto, de quo saepius scripsi, nihil amplius addere possum. Vereor ne terminus nimis angustus sit. Sed modo in re ipsa nihil negligatur, exigua temporis mora non adeo magnum afferre potest incommodum. Summa totius rei in eo sita est, quomodo inter ⟦reges⟧° conveniet. Nec salutarius remedium video, quam si ex Periclis (principis Auraici) et Venetorum (Ordinum belgicorum) consilio unusquisque peculiarem habeat ⟦exercitum⟧⁺ et ut Ucalegon (Rex Angliae) ex aequo utrique contribuat. Sic Scipio Africanus (rex Sueciae) forte ad priora illa sua heroica prorsus consilia rediturus est, ut expeditionem versus Sicambriam (Silesiam) suscipiat. Illa certe facilior futura esset, Lentulo (rege Daniae) rem gerente in Hispania (Germania).
+
+Utque eo cogitationes meas nunc iterum coniiciam me movent, quae mox subiiciam. Venit a Marco (rege Galliae) missus Nobilis quidam ad Alexandrum (Bethlen Gabor) ut hunc adhortaretur, quo ⟦arma⟧ contra Severum (Caesarem) resumeret. Is se facturum respondit, sed his conditionibus 1) Ut in commune ⟦foedus⟧⁺ recipiatur. 2) Ne se inscio ⟦pax⟧ cum ullo ⟦hoste⟧° fiat. 3) Ut in Sicambriam (Silesiam) aut Sueciam (Bohemiam) exercitus inducatur, constans 12:m peditum, et 4000 Equitum, cum quo Spartacus (Bethlen Gabor) ipse in persona se coniungere possit. 4) Ut Julio Vindici (Caesari) ab aliis quoque negotium exhibeatur. 5) Ut iuvetur aliqua nunc summa pecuniae. Tum se quatuor educturum exercitus. Unum ad fines Antoniae (Poloniae), quo ⟦[...]⟧ a Castilia (Hungaria?) avertere queat. Alterum contra Severum (Caesarem) versus ⟦Viennam⟧. Tertium versus ⟦Stiriam⟧. Quartum se ipsum ducturum vel in Sueciam (Bohemiam), vel in ⟦Moraviam⟧°. Hoc et Marco (regi Galliae) significavit, et simul Davidi (regi Bohemiae) per peculiarem hominem. Praefixit utrique ad certam declarationem totum Mensem Maium.
+
+Illum vero conditiones eiusmodi recepturum, mihi non fit verisimile. Aliquid fortassis faciet cum sociis quo ad pecuniam: In reliquis magnas causas habeo, cur dubitem. Ingens tamen momentum in accessione Alexandri situm. Nam si Severus (Caesar) ex illa parte omni metu liber est, totas suas vires alio convertere potest cum magno causae communis periculo. Sin vero circa Sueciam (Bohemiam) bellum gereretur, non tantum et ipse simul et Alcimus (rex Hispaniae) multis modis distraherentur, sed tota Suecia (Bohemia), Sicambria (Livonia), et vicinae provinciae ab ipso deficerent, quae ducem tantum et autorem quaerunt, qui eas ab intolerabili iugo liberent. Severus (Caesar) nihil tam metuit, quam eiusmodi conversionem. Suis itaque mandavit, ut quibuscunque modis fieri possit, ⟦pacem⟧ a Spartaco (Bethlen Gabor) et Gandelariis (Turcis) redimant.
+
+Certus sum, Gedeonem (regem Sueciae) in negotio tam arduo cunctas circumstantias pro summa sua prudentia accurate consideraturum, et quid tandem in Reip. salutem hic statuendum sit, fortiter decreturum esse. Magna etiam Andreae (regis Bohemiae) ratio habenda est, ne optimus Princeps ob bonitatem suam in discrimen veniat. Vereor enim, quae ⟦Belinius⟧ cum Ptolomaeo (rege Galliae) egit, ne Julio Vindici (Caesari) innotescant, quo facto, hic procul dubio etiam Sostenem (regem Poloniae) in illum concitaturus est. Nihil enim fere tam in arcano nunc geritur, quod non statim sive malitia, sive incogitantia hominum fiat publicum. Nam et Scipionem Africanum (regem Sueciae) ⟦portum⟧° in ⟦mari Balthico⟧ expetivisse, mihi nunc certum, D. ⟦Husanum⟧ Severo (Caesari) prodidisse. Nam et huius Consiliarius est, et peculiariter ei obstrictus, sicut et alii quidam ex Consiliariis Principum ⟦inferioris Saxoniae⟧⁺. Quid etiam Ulysses (rex Daniae) moliatur, iam ubique in vulgus sparsum, et quis scit (ego quidem suspicor de certo homine) an non in sua aula habeat, qui cuncta ⟦Viennam⟧ deferat. Tales homines procul arcendi sunt; hi enim effecerunt privati sui commodi causa, ut Resp. in tantum discrimen conjecta fuerit. Faxit Deus, ut concordia sincera Gedeonis (regis Sueciae) et Lentuli (regis Daniae) etiam huic malo remedium tempestivum inveniat. Utraque ⟦aula Megapolitana⟧° illi inprimis est obnoxia. Et haec occulta scribendi ratione hactenus. Venio nunc ad alia.
+
+Matrimonium Gallo-Britannicum iterum novas tricas habet ob dispensationem Pontificis. Huic enim insertum, ut clerici, qui cum Domina erunt, quidquid criminis, etiam laesa maiestate regia, commiserint, a Rege tamen aut alio magistratu politico puniri nequeant, deinde, ut liberi ex illo matrimonio nascituri Pontificio ritu instituantur, donec 13 aetatis annum compleverint. Videntur quasi leges quaedam praescriptae victo. Nam prius ne Gallus quidem in suo regno permittit. Puto Hispanicis artibus haec omnia fieri, si forte adhuc possit impediri illa cum Gallia affinitas et coniunctio. Nam Gundamarius ex Hispania Legatus brevi iterum in Angliam venturus esse dicitur. Parlamentum dilatum est in 20 Aprilis. Si procedit, non finiet nisi gravi mutatione multarum rerum, et quidem, ut spero, in melius. Illud enim eiusmodi cum Pontificiis tractatus vehementer improbat. Deus orandus est, ut ex labyrintho tam multiplici exitum tandem felicem ostendat.
+
+Hic priori loco fere sunt omnia. Principis valetudo in dies fit imbecillior, et nisi Deus hanc firmat, non videtur carere periculo. Accersitus est frater Principis Henricus, et cuncta praeparantur in omnes eventus humanos. Princeps etiam Henricus cum Comitissa Solmensi nuptias intra paucos dies hic celebraturus est. Bredam tolerare obsidionem posse usque in Mensem Augustum sperant. Obstinatio vero hostium tanta est, ut extrema malint pati, quam illam urbem deserere. Marchio Anolkbacensis (?) repentina morte extinctus est 25 Febr. stil. vet. Aperto cadavere viscera omnino corrupta apparuerunt, ut mirum sit, illum tamdiu potuisse vivere. Processit illum paucis diebus Berlinii Electoris frater Sigismundus. Ex Polonia nihil hac septimana accepi. Quae ex aliis locis habui, his adiunxi, ut etiam Dn. Belinii Epistolam. Quam optime vale Ill:ris domine, et quando fert occasio, Sereniss:o Regi, domino nostro clementissimo humilime me commenda. Raptim, loco consueto 17/27 Martii anno 1625.
+

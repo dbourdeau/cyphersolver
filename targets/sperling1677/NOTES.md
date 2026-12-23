@@ -187,12 +187,46 @@ gives), so the target is **read in part** and written up.
 - **Not done.** No second blind reading of his 17 doubtful signs (98, 125 or 128, 58, 37; none changes a word); the clear
   words at the line break (*och hålla-* / *db*) are not read; DECODE, Cryptiana and print not searched for this page.
 
+## Code 198 = Konungen i Dannemark, and a clear copy of 5665 (22 Dec 2026)
+
+Brice Dudout, with Claude agents; first reported on issue #1567 on 16 Dec 2026, after that issue was closed.
+
+**198.** Two places in the volume give it, and neither says Christianstad:
+
+- R0003390_00037 (Malmö, October 1677, a glossed leaf that round 37 listed among the passages without saying so): the
+  chancery writes "Ko. i Dan." over 198, in "som han 198 till".
+- R0003390_00010, right-hand leaf: a clear copy of 5665. Where the cipher has "för 198 (nulls) hwilke skall draga honom öfwer
+  watnet", the copy has "yppas för Konungen / j Dannem[ark]. Hwilken skall draga honom öfwer watnet".
+
+The rule was written and hashed before the reading (SHA-256 370d10e5...a96d13, local, not timestamped outside). Two fresh
+Claude Sonnet readers, without key, text or question, read enlarged crops: one the numbers (198 on 00007L L12), one the
+handwriting (the gloss, whose first word and ending it marks as uncertain, and the copy). On the five passages of 5665 the
+number reader agrees with the transcription on 134 of 142 groups; three of the eight differences are the figures below.
+
+**Count: 5665 195 -> 196 of 205 (95.6%); 5666 8 of 8; 5704 44 of 48 (91.7%); all 247 -> 248 of 261 = 95.02%.** 5704 is still
+under the bar, so the folder stays read in part.
+
+**Three altered figures, not counted.** The reader's best reading is each time the figure the sense wants, but each time it
+names the figure of the transcription as possible, and by the rule that leaves a hole: 00006R L01 `58` (or 88, 38),
+snapha[n]arne; L08 `30` (or 38), samman[k]omsten; L13 `72` (or 92), [h]wilke. `97` in Ho[l]sten and the blotted group of L22 stay
+as they were.
+
+**What the clear copy would change, for the maintainer to decide.** 00010 carries the whole letter, same date and same
+postscript, with small differences of wording (it ends "med en Express" where the cipher has "genom prästerne"). The
+handwriting reader, blind, reads in it nådeligen, Holsten, yppas, Snapphanerne, sammankomsten, "den 14.", hwilka,
+säkerheten and forderligast: every word that is a hole in 5665. If the README's "or the plain text beside it does" covers a
+clear copy filed a few images away, 5665 is 205 of 205 and the folder 257 of 261 (98.5%). It is not counted here. Whether
+the copy was made from the cipher by the chancery or from Sperling's draft is not known. Either way 5665 has a clear text of the
+time in the same volume, which the earlier rounds did not find.
+
+`validation.tsv` is the record of 9 Dec 2026 and keeps the old value of 198.
+
 ## Remaining gaps
 
 - Five words written with another figure, checked on the image (5665 `nåde{+l}igen` 97, `yp{+p}as` 105, `säkerhete{+n}` 51; 5704 `{+d}es` 97, `{+f}iendens` 94) and `giö{+r}a` (5704, the second 78 struck through, no r) - blocker: illegible; legible but written wrong; no second copy
 - Five words on altered or doubtful figures in 5665 (`Ho{+l}sten` 97 overwritten, `snapha{+n}arne` 88 overwritten, `{+h}wilke` 92 overwritten, `forde{+r}liga{+s}t` 100 blotted, `samman{+k}omsten` 38 or 30) - blocker: illegible; the figure under the alteration cannot be told on the scan
 - `h[i]t` (5704, 00362L L04, 81 206 51) - blocker: illegible; legible but written wrong: the writer put the null 206 where the i belongs, and there is no second copy of this page
-- Code 198 (5665, read [?Christianstad] from context) and the 14 read as [?datum] - blocker: open-codes; no gloss of either on any glossed leaf of R0003390 found in the round 37 paging (00028R, 00035R, 00059R, 00115R, 00316R, 00331R, 00336L, 00354L, 00359R, all read at full size); Christianstad is written in clear in two May 1678 letters. 195 is closed (glossed Landskrona on 00316R and 00059R, round 37).
+- The 14 in 5665, read as [?datum] - blocker: open-codes; the key has no value for it. The clear copy 00010 has "till den 14.", so it is the date in figures (22 Dec 2026). 195 and 198 are closed (Landskrona, round 37; Konungen i Dannemark, 22 Dec 2026).
 
 ## Escalation
 

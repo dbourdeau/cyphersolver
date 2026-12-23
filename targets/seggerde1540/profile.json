@@ -1,0 +1,184 @@
+{
+ "schema_version": 1,
+ "target": "seggerde1540",
+ "title": "Joachim von Seggerde and Balthasar von Stechau to Duke Heinrich the Younger of Brunswick, 15 July 1540: 19 cipher passages decoded with the archival key on f. 4 (HStAM 3 Nr. 774, ff. 22-27; catalogue 11646)",
+ "documents": [
+  {
+   "id": "hstam3-774-f22",
+   "read": "not read",
+   "shelfmark": "Hessisches Staatsarchiv Marburg, Best. 3 (Politisches Archiv Landgraf Philipps), Nr. 774, ff. 22-27 (Arcinsys images 41-50)",
+   "date": "15 July 1540 (pencil date on f. 22; dated 'Montag nach Margarethe' at the end)",
+   "year": 1540,
+   "country": "Germany",
+   "route": "Joachim von Seggerde and Balthasar von Stechau (Wolfenbüttel) -> Duke Heinrich the Younger of Brunswick-Wolfenbüttel; captured with the duke's papers by Hesse",
+   "language": "German",
+   "pages": 10,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "margin"
+    ],
+    "source": "Later marginal glosses on f. 25r name 'Gebhart Schenck' and 'von Mönnichhausen / Amelunxen' beside R17-R18; nothing else glossed.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 400,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Arcinsys Nutzungsdigitalisat hstam_3_nr_774_0041-0050.jpg (free access)",
+    "image_quality": "good",
+    "notes": "Signs read on crops at 2-3x and normalised to the signs of the key sheet before decoding; frozen 22 Dec 2026 04:56:59 GMT. One known misreading kept in the frozen file (R11, r r for g)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Monoalphabetic substitution of letters by digits, Greek letters and invented signs (a 4, b ɔ, c 7, d π, e looped cross, f σ, g z with tail, h θ, i 8-loop, k looped sign, l β, m φ, n reversed E, o loop+cross, r 2, s 5, t 9, u 3, v Δ, w ξ, z script H); p, q not on the key sheet, a flat Z sign read as p in two names. Short runs inside clear German; word division kept.",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 22,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "sibling_key": "in the same file",
+  "notes": "The key sheet (f. 4) and a reading of the sister letter of 4 April 1540 (f. 3) are in a later archival hand."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Archival key sheet f. 4 and reading f. 3 of the sister letter (April 1540); marginal name glosses on f. 25r of this letter. No printed text of the July letter found. Küch, Politisches Archiv I (1904), pp. 485-486, no. 774, summarises the July 1540 papers in a few lines (Bremen arming against Balthasar von Esens, Brunswick hostile, reports and news); it prints no text and mentions no decipherment of the July letter. The text of Lenz, Briefwechsel I-III, was searched for both writers: nothing on this letter.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "None for this target.",
+  "tools": [
+   "sips (crops)",
+   "measure.py in this folder"
+  ],
+  "models": [
+   "claude-opus-5.5",
+   "one blind AI helper (claude-sonnet, word division of the decoded letters)"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "19 cipher passages of ff. 22-27 transcribed on crops and normalised to the key signs; key sheet and passages 1-8 of the April letter transcribed; all frozen by SHA-256 before decoding.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "PREREG time-stamped (RFC 3161, freetsa.org, 04:48:48 GMT) before transcription. Test 1: the frozen key on April passages 1-8 against the independent f. 3 reading, letter agreement 0.966 vs 200 shuffled keys (best 0.322); pass mark 0.85 and best + 0.30: passed. Test 2: July passages, letter-bigram score -2.438 vs 2,000 shuffled keys (max -2.957, z 9.7): passed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Read as German: 60 cipher words, 49 sure, 10 probable, 1 unresolved; a blind helper's word division agrees, its stricter sense count is 45/14/3 of 62.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "method": "read with known key",
+  "method_basis": "The archival key on f. 4 was applied as found; its p was blank and a flat Z sign was read as p from two names.",
+  "contribution": [
+   "transcription"
+  ],
+  "class": "not read",
+  "fraction_read": 0.817,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "NOTES.md word ledger: 60 cipher words, 49 sure, 10 probable, 1 unresolved (bost).",
+  "key": "partial",
+  "key_evidence": "key table in the same file",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "notes": "Short text, decoded, not read; checked with shuffled keys and a blind second reader. The freeze was time-stamped, not pushed, before the measure.",
+  "gaps": [
+   {
+    "item": "R19 'bost'",
+    "blocker": "workable"
+   },
+   {
+    "item": "value of the flat Z sign (p?) in Rauenspurg and Plato",
+    "blocker": "workable"
+   },
+   {
+    "item": "R11 bür[g]er, r r in the transcription",
+    "blocker": "workable"
+   }
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "hstam",
+    "role": "key or decipherment used",
+    "note": "Archival key sheet 'Schlüssel' (f. 4) and reading of Schmidt's letter of 4 April 1540 (f. 3), later hand, HStAM 3 Nr. 774; marginal glosses of three names on f. 25r. Images from the Arcinsys digital copy.",
+    "source": "https://arcinsys.hessen.de/arcinsys/detailAction.action?detailid=v3200165"
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "Catalogue 11646 (hunt of 21 Dec 2026, Germany lane): pointed to the key on f. 4 and the reading on f. 3.",
+    "date": "2026-12-21",
+    "source": "catalogue.json"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "With AI agents (Claude Opus 5.5): transcription, frozen tests and reading of the 19 July passages, 22 Dec 2026.",
+    "date": "2026-12-22"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "hstam3-774-f22",
+    "label": "Cipher passages of Seggerde and Stechau, 15 July 1540 (HStAM 3 Nr. 774, ff. 22-27)",
+    "transcription": "transcription.txt",
+    "decryption": [
+     "decryption.txt"
+    ],
+    "summary": "Brunswick news of July 1540: reports of Georg von Rauenspurg and Dietrich von Bülow from Oldenburg; letters to Oldenburg and East Frisia held back; a counter-band not yet needed; nothing can be done without the captains knowing; Plato von Helversen's report; seizing burghers in reprisal; the enemy's men roam the country; spies on Gebhart Schenck; the brothers von Münchhausen and Amelunxen.",
+    "language": "de",
+    "state": "decoded, not read",
+    "cipher_words": 60,
+    "holes": 11,
+    "reading": "reading.txt",
+    "translation": "translation.md"
+   }
+  ]
+ }
+}

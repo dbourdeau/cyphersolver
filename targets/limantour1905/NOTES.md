@@ -111,6 +111,10 @@ telegrams of 1906 and salzhecht = Paris in the 1904 telegrams; stralings has a s
 four stay candidates. His transcriptions, lists and merged key table came in with PR #3036 (`speyer1905_06/`, 22 Dec 2026); the read share stays 45/53. Four rows of `key_frozen.tsv` are
 corrected there (subtenses, suedpoles, schrank, ravines) and a fifth is doubtful (pannicolo); the frozen file itself is not edited.
 
+Issue #3108 (`speyer1904_08/`, 22 Dec 2026) adds seven more telegrams with their decodes, of 1904, 1907 and 1908, and a supplement letter of 1 June 1907:
+41 code words that the tables of 1905-1906 do not have. *Alpentrift* is 50,000 (1904.11.102), so *antappen* is 6,200,000; both corrected in
+`speyer1905_06/key.tsv`. The reading of 12.31, 12.86 and 12.106 does not change.
+
 ## Transcription doubts
 
 - sardavit (12.106 L06), final -it - read: sardavit; checked: decode (= pence in 12.102); image not checked here.

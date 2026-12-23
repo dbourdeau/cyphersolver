@@ -121,7 +121,8 @@
     ],
     "human_role": "Viktor Kvant (contributor) chose the targets from the catalogue, wrote a locked plan and directed AI agents that transcribed and solved; the maintainer review (round 28) replayed the key on the transcription, spot-checked the transcription on the image and recounted the holes.",
     "models": [
-      "AI agents run by the contributor (models not named in his deposit); maintainer review by Claude (AI agent) for Daniel Bourdeau, round 28"
+      "AI agents run by the contributor (models not named in his deposit); maintainer review by Claude (AI agent) for Daniel Bourdeau, round 28",
+      "Independent blind verification (22 Dec 2026): Gemini Helium High (orchestrated by Gemini Neon) for Jakub Frąckiewicz"
     ],
     "first_date": "2026-12-09",
     "last_date": "2026-12-09"
@@ -181,6 +182,16 @@
       ],
       "what": "Statistical validation (docs/_validate.py): 1716 tokens, 134 types, de-modern order 4: reading -2.328 per letter; random keys -6.0 (z 14.9); key annealed onto shuffled ciphertext best -4.016 (mean -4.054, z 51.1); annealer on the real text -2.986. Verdict: pass.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "verification",
+      "technique": [
+        "key matching",
+        "manual reconstruction"
+      ],
+      "what": "Independent blind verification by Jakub Frąckiewicz (AI-assisted: Gemini Helium High, orchestrated by Gemini Neon; no human palaeographer check) from raw Riksarkivet IIIF scans (R0003389_00367, _00368, _00371): 100% of 5787 (379/383 = 98.96% exact blind match) and closing folio 00371L of 5786 (182/183 = 99.45%), combined 561/566 (99.12%). All 5 mismatches resolved unambiguously in favour of the repo on 4x/8x raw-ink crops, including confirming 35 at 367R L06 tok 13 (writer's slip for meine) and 75 at 368L L13 tok 5 (t in sturtze, previously unchecked here). No errors found; no existing files changed (blind-order caveat: SHA-256 hashes first published with this PR). See verification_kubafracek/report.md.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -226,7 +237,8 @@
     "verification": [
       "statistical test",
       "key confirms",
-      "historical consistency"
+      "historical consistency",
+      "independent verification"
     ],
     "provenance": "contributed",
     "fraction_read": 0.959,
@@ -244,13 +256,19 @@
         "note": "transcription, ciphertext-only key recovery, nomenclator, reading and translation of catalogue 5786 and 5787, with AI agents",
         "date": "2026-12-09",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/1566"
+      },
+      {
+        "who": "kubafracek",
+        "role": "verification",
+        "note": "independent blind AI-assisted verification of 5787 (383/383 tokens) and 5786 folio 00371L (183/183 tokens) from Riksarkivet IIIF scans (Gemini Helium High, orchestrated by Gemini Neon); 561/566 exact blind match, all 5 mismatches adjudicated to repo (no errors found)",
+        "date": "2026-12-22"
       }
     ],
     "gaps": [
       {
-        "item": "8 probable nomenclator values (123 ent, 135 Braunschweig, 164 Dessein, 173 Express, 255 Lüneburg, 259 Major, 323 Resolution, 381 wohl), each seen once or twice; all eight are holes in the readings (seven in 5786, one in 5787)",
+        "item": "8 probable nomenclator values (372 Wasser, 135 Braunschweig, 164 Dessein, 173 Express, 255 Lüneburg, 259 Major, 323 Resolution, 381 wohl), each seen once or twice; all eight are holes in the readings (six in 5786, two in 5787)",
         "blocker": "open-codes",
-        "detail": "no other letter in this key is known; context alone narrows them"
+        "detail": "the 1676-77 letters with interlinear decipherments (issue #3202) do not settle these eight so far"
       },
       {
         "item": "Six letters the writer left out or miswrote (s[o], h[o]ffen, [ge]fochten, abg[e]presset, [m]eine, woll[e])",
@@ -269,13 +287,13 @@
         "language": "de",
         "state": "read",
         "clear_markup": "⟨⟩",
-        "read_share": 0.958,
+        "read_share": 0.962,
         "summary": "Von Fersen, commanding Malmö, reports a raid on Ystad, the unmounted state of the newly arrived Ascheberg and Gyllenstierna cavalry (207 mounted, 94 dismounted), the loss at sea of the Kalmar Castle and the Havsfrun (the contributor places it at the battle off Møn, 1 June 1677), and Danish reinforcements from Hesse, Brunswick, Lüneburg and Münster with a design on Halmstad.",
         "reading_review": {
           "grade": "A",
           "by": "Claude (AI agent), maintainer review round 28",
           "date": "2026-12-09",
-          "note": "Read the reading against the replayed decryption: coherent German military prose; holes are seven probable words (mostly names and nomenclator codes) and four letters the writer left out or miswrote (s[o], h[o]ffen, [ge]fochten, abg[e]presset).",
+          "note": "Read the reading against the replayed decryption: coherent German military prose; holes are six probable words (mostly names and nomenclator codes) and four letters the writer left out or miswrote (s[o], h[o]ffen, [ge]fochten, abg[e]presset).",
           "reader_kind": "model",
           "independent": false
         }
@@ -290,13 +308,13 @@
         "language": "de",
         "state": "read",
         "clear_markup": "⟨⟩",
-        "read_share": 0.968,
+        "read_share": 0.957,
         "summary": "Five days later the Danish army stands from 'Ließberge' to Hyllie, strong in infantry; von Fersen expects an attack on the castle and the town together, commends his small garrison to God and notes two Danish warships blockading the roadstead.",
         "reading_review": {
           "grade": "A",
           "by": "Claude (AI agent), maintainer review round 28",
           "date": "2026-12-09",
-          "note": "Coherent German; holes: one probable code (Resolution) and two letters the writer left out.",
+          "note": "Coherent German; holes: two probable codes (Resolution, Wasser) and two letters the writer left out.",
           "reader_kind": "model",
           "independent": false
         }
@@ -304,6 +322,6 @@
     ],
     "key_file": "key.tsv",
     "notes": "Issue #1566 by Viktor Kvant (Precatio). The held-out test (key built on 5786, scored on 5787) was not frozen in this repository before it was measured, so the order rests on the contributor's record (README Conventions, 27 Nov 2026); the reading does not depend on it.",
-    "fraction_read_source": "reading_5786.txt and reading_5787.txt, cipher words outside ⟨⟩ (research/reading_audit/v10_relabel.py: 252 of 263 cipher words read, 0.958; 90 of 93, 0.968); every [?word] and every supplied or corrected letter a hole"
+    "fraction_read_source": "reading_5786.txt and reading_5787.txt, cipher words outside ⟨⟩ (research/reading_audit/v10_relabel.py: before the code corrections of 22 Dec 2026; after them 253 of 263 cipher words read, 0.962; 89 of 93, 0.957); every [?word] and every supplied or corrected letter a hole"
   }
 }
