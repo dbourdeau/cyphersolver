@@ -7,7 +7,7 @@ K = {r[0]: (r[1], r[2]) for r in (l.split('\t') for l in (D / 'key.tsv').read_te
 def val(n):
     if n not in K: return f'[{n}]'
     v, g = K[n]; return v if g == 'A' else f'{v}({g})'
-for name in ('minute-express', 'minute-29jan'):
+for name in ('minute-express', 'minute-29jan', 'minute-4jan1719'):
     out = [f'# transcription/{name}.txt read with key.tsv, nothing corrected; written by decryption/decode.py. Marks: see the script.']
     for l in (D / f'transcription/{name}.txt').read_text(encoding='utf-8').splitlines():
         m = re.match(r'(\d+[LR]\.\d+): (.*)', l)

@@ -1,6 +1,8 @@
-# Bavarian legation in Vienna, January 1718 (BayHStA, Gesandtschaft Wien 129): code rebuilt and tested; two minutes read in part
+# Bavarian legation in Vienna, 1718-1719 (BayHStA, Gesandtschaft Wien 129 and 131): code rebuilt and tested; three minutes read in part
 
 Status: in progress; two minutes **read in part**. Four letters from Munich carry their decipherment of the time between the lines; they gave the key. The key was **tested on pages kept out: 92 of 98**. It was then used on two minutes written in Vienna, on which we found no clear text: **331 of 442 enciphered words (0.749) come from glossed values, 100 more rest on a deduced value, 11 are not read**. Another 43 numbers stand for persons or places; with them counted as open, as the read share in `profile.json` does, it is **331 of 485 (0.682)**: 217 of 315 in the express minute, 114 of 170 in that of 29 January. This is below the 80% needed to close a partial reading, so the target stays open.
+
+**Added: a minute of 4 January 1719 from the next volume but one (Wien 131) uses the same code.** The first test of this, fixed in advance, **failed** (-2.008 against -1.977 for the best permuted key); a second test, designed after that failure and run once on five images nobody had opened, **passed** (-2.316 against -2.819). See "The minute of 1719". **168 of 209 enciphered words (0.804) come from glossed values, 40 more are probable, 1 is not read**; 77 code numbers of persons are not counted. With all 77 counted as open, as the review of #3380 did for the two minutes of 1718, it is 168 of 286 (0.587). With only the numbers that have no value from a gloss counted as open (723 the Emperor and 735 the Electoral Prince are glossed, 23 places), it is **191 of 286 (0.668)**, the figure in `profile.json`. The four names from the reply are not counted as read.
 
 Contributed by Brice Dudout, with Claude agents. No person has checked the copies against the images.
 
@@ -14,6 +16,14 @@ Bayerisches Hauptstaatsarchiv (BayHStA), München, **Gesandtschaft Wien 129**, 3
 | Minute to de Wilhelm, by express, undated | 040-044 | none found |
 | Minute to de Wilhelm, 29 January 1718 | 008-011 left | none found |
 
+**Gesandtschaft Wien 131** (January-April 1719), 258 images, digital object c9782529-5e33-4a23-b405-24d1f59ddb8d. 19 images were viewed at full size in a browser, one at a time.
+
+| Piece | Images | Clear text |
+|---|---|---|
+| Minute "A S. A. S. E., ce 4 Janvier 1719" | 004-012 left | none between the lines; **its answer, in clear, is in the same volume** |
+| Reply of the Elector Max Emanuel, Munich, 11 January 1719 | 014-017 | in clear, not enciphered |
+| Used for the tests only, no reading given | 154, 183; 054, 056, 077, 223, 243 | no gloss seen on these images |
+
 The envoy in Vienna is taken to be Count Törring: the volume is listed under that name in our survey, and the undated minute sends a letter to "Madame de Thering". The minutes are not signed. Image 018 right, another minute, was left aside, and so was the rest of the volume (about 60 more images with glosses or numbers).
 
 Terms of use: the Bavarian State Archives put their digitised items under CC0 or the Public Domain Mark and ask for archive and shelfmark (https://www.gda.bayern.de/en/footer/nutzungsbedingungen/, read 23 Dec 2026). They say nothing about AI analysis or text mining. No image is copied here.
@@ -22,11 +32,30 @@ Terms of use: the Bavarian State Archives put their digitised items under CC0 or
 
 See `reading/minutes_en.md`. The subject is the marriage of the Electoral Prince of Bavaria. In the express minute the envoy is relieved at a counter-order from Munich, reports that the Emperor "could not declare for" the Electoral Prince without declaring also about the Prince of Saxony, and passes on talk about Counts Sinzendorf and Flemming and the peace with the Turks. On 29 January he tells his correspondent not to take alarm, says the Saxons are as weary of the uncertainty as the Bavarians, and complains that at so haughty a court one must be feared, not loved.
 
+## The minute of 1719
+
+See `reading/minute-1719_en.md`. The envoy reports two talks on the marriage of the Electoral Prince with an archduchess: Prince Eugene thinks the Emperor must be pressed in the end, Count Starhemberg fears to press him; both speak of the rival Saxon match, and the envoy also asks for support at Münster, where the bishop has just died.
+
+**The answer confirms the sense.** The Elector's clear letter of 11 January answers "vôtre relation du 4 de ce mois" and repeats it almost word for word: "voyant, que l'on n'insiste point sur le temps, il ne s'imagine, qu'on n'est pas pressé, et qu'ainsy jl n'a que faire de se presser non plus pour donner sa resolution"; in the minute *temps*, *pressé*, *se presser*, *donner sa resolution* are in code. It also names the two speakers, Prince Eugene (761) and Count Starhemberg (764), and quotes the Emperor's German answer to the Empress Amalie (725). Prince Eugene (761) and Count Starhemberg (764) also stand in the express minute of 1718, where they were open numbers; `decryption/` shows them, the counts of 1718 are left as they were. These names, and 776 for the Elector as addressee, are given as probable. The reply was read by the coordinating agent before the words were divided, so it is a check of sense, not a blind test. The second reader did not see it.
+
+**Is it the same code? Two tests, in this order** (`verification/wien131-1719/`, protocol hashed locally before any image was opened by the coordinating agent; key of 1718 unchanged, grades A and B):
+
+| Test | Images | Result | Best of 5,000 permuted keys | |
+|---|---|---|---|---|
+| 1. All letter triples | 154, 183 | -2.008 | -1.977 | **failed** |
+| 3. Only triples that straddle two numbers | 054, 056, 077, 223, 243 | -2.316 (244 junctions, 60 required) | -2.819 | passed |
+
+After the failure we looked at the text, saw French, and supposed that test 1 is weak because triples inside long values (*prince*, *ministre*) stay good French when the key is shuffled. Test 3 leaves them out. It was tried on pages already seen (`CALIBRAGE.txt`), written down and hashed (`AMENDEMENT-2.md`), then run once on five images chosen by number. Test 2, on glossed letters of volumes 132 and 133, was planned and not done. 407 of the 533 numbers on which both copies agree have a value in the key of 1718; with the key of the Mörmann reports of 1730-35 (row 582), 45.
+
+**Second reader.** Another agent received the numbers and glossed values, not our reading nor the reply. It gave the same value for all 24 unknown numbers, 17 as sure and 7 as probable. We count them all as probable.
+
+**Doubtful places.** Slips of the writer, or so we think: 466.679 and 565.679 for 566.679 *Saxe*; 472 for 427 in Father Salerno's name (006 left), left as a gap. The gloss *gra* of 290 (one place, 1718) does not fit *gr-as* and *gr-o-s*: now *gr*, grade C. 757 (father of an only son, "of return to Saxony") should be the King of Poland, Elector of Saxony; 727 and 728 should be the two archduchesses; not put in the key. The German words on image 010 are not all legible. In seven places a number was settled from the second copy or the context; they are marked in the transcription.
+
 ## The code
 
 A **one-part code in French alphabetical order**: 23 *a*, 67 *au*, 119 *ce*, 177 *de*, 217 *en*, 354 *la*, 499 *pour*, 522 *que*, 565 *s*, 607 *te*, 649 *ve*, 692 *un*; then a few numerals, and persons and places from 723 on (723 the Emperor, 734 the Electress, 735 the Electoral Prince, 775 Munich; 765, 786 and others have worn glosses). The program that made the key knew nothing of the order: it is a check of its own.
 
-`key.tsv`, 309 lines: 120 of grade A (same gloss in both copies, two places at least), 103 of grade B, **81 of grade C** (deduced from the context and the alphabetical place, or read from a worn gloss) and 5 names from worn glosses (N). It is not the syllabary of 1723 used by the same court in Gesandtschaft Wien 144 (pull request 3366).
+`key.tsv`, 327 lines: 120 of grade A (same gloss in both copies, two places at least), 102 of grade B, **96 of grade C** (deduced from the context and the alphabetical place, or read from a worn gloss) and 9 names (N: 5 from worn glosses, 4 from the clear reply of 1719). It is not the syllabary of 1723 used by the same court in Gesandtschaft Wien 144 (pull request 3366).
 
 ## Test
 
@@ -60,8 +89,11 @@ Both copyists of the undated minute wrote 539, 469, 592 where the key has 538 *r
 
 No key and no edition found. Searched: this repository, its pull requests and issues (catalogue row 582 is another Bavarian envoy in Vienna, 1730-1735); DECODE's public search ("Törring", "Bayerisches Hauptstaatsarchiv": no record; "Gesandtschaft": Saxon ones only); two web searches. The life of Törring in the *Allgemeine Deutsche Biographie* tells of the mission of 1717 and the marriage talks but quotes no letter. **Not done:** Cryptiana and HCPortal page by page, printed studies of the marriage talks. We do not claim that these minutes are unknown.
 
+For 1719, searched the same day: this repository, pull requests and issues (only this folder); DECODE's public search ("Bayerisches Hauptstaatsarchiv": no record); one web search for an edition of Törring's reports (none found).
+
 ## Remaining gaps
 
+- Minute of 1719: 40 words that rest on a deduced value, one not read, persons 757, 727, 728, 733, 736 and 756 - blocker: workable; volume 131 holds many more minutes in this code, volumes 132, 133, 140 and 143 have glossed letters.
 - Persons and places from 723 on - blocker: workable; only a few carry a gloss, mostly worn; other letters of the volume may name them.
 - 11 words not read and 100 that rest on a deduced value - blocker: workable; about 60 more images of the volume carry glossed letters or minutes, not taken at full size.
 
@@ -75,6 +107,8 @@ No key and no edition found. Searched: this repository, its pull requests and is
 - [ ] retry: once more glossed letters are copied.
 
 ## Limits
+
+- Volume 131 holds many more enciphered minutes (our survey guessed 8,000 to 10,000 numbers). Only the minute of 4 January 1719 is read here. Neighbouring images 003-026 were looked at in small size and the images listed above at full size; we do not say that the volume has no clear text elsewhere.
 
 - All copyists and readers are Claude agents; blind copies are not fully independent.
 - Before the protocol was written, the coordinating agent had seen all images reduced to about 1,000 pixels, held-out pages included, to know the layout.
