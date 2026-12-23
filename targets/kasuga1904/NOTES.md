@@ -85,6 +85,27 @@ A second Claude agent copied the 64 added messages from the page list alone, wit
 - **Effect on the keys.** Eighteen entries are spelled differently, three turned out to be misspellings of another entry, three are new, and 22 have a changed wording or meaning. Two of the new spellings, `given` "company" (was `gwien`) and `ceeltjes` (was `cultjes`), and the meaning of `peilstift` "go at once" (was "special mission") also fall better into the order of the book, which the reader did not know. Among the frozen entries only `exscind` changed: it loses the second wording that the first copy had added.
 - "Mr Perrone" in TK09 was removed from the code text: it stands only in the clear text above it. We checked this on the image ourselves.
 
+## Second test, on telegrams of 1898-1904 (23 December 2026): inconclusive
+
+The rule, the two keys, the 57 proposals and the program were hashed at 15:10 CET, before any image was opened. Then three series, each run once:
+
+- **Destroyers** (C11081493000), key 2: 8 of 9 entries (88.9 %), but only 3 of 50 telegrams carry enough key words.
+- **Shikishima** (C11081497200), key 2: 23 of 33 (69.7 %).
+- **Chefoo and Shanghai 1904** (C09050512500), key 1:
+  - 11 of 19 for the entries never tested;
+  - 21 of 37 for all entries.
+
+All figures are far above the 400 controls (best 2 to 8). None meets the bar (30 entries and 75 %). No proposal was met.
+
+After the score, we found that the frozen `score.py` does not fold the old forms 收, 彈 and 轉, which cost four entries of the second series. Nothing is changed and no figure is re-declared. Details and limits are in `test-2/README.md`; the masking of the Japanese notes for the word copyist was partial.
+
+**Pages of the Kasuga volume that no file here cites.** These pages are marked in a survey of the volume as holding code words or work sheets:
+
+- C09020076100 p. 5 and 32-33 (code words) and p. 27-28 (work sheets);
+- C09020075600 p. 9 and 18-19, which are in a commercial code, not in these books.
+
+They were not opened for this check.
+
 ## Not settled
 
 - All copies and rulings were made by Claude agents. No person has checked them.
