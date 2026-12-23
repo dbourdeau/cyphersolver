@@ -319,3 +319,42 @@ answers came in one commit, so the order of rule and answers rests on his record
 - His prior-solution credit covers the fr. 3071 no. 4 letter only (his 21 Sept 2026 note on the four item-6 letters);
   no decipherment of his of the fr. 3053 records is known.
 - No Lasry credit on R4248 (now `r4248`).
+
+## 23 Dec 2026 - blind check of R4239 letter 1 and R4238; letter 1 first paragraph written out (KubaFracek)
+
+Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek). Files in `verification_kubafracek/`;
+nothing in `pass5/` or the main files is changed. Crops and page images stayed outside the repository.
+
+- **Blind step.** Sign-by-sign transcriptions made by shape from the Gallica images (fr. 3053 views 69-70 for R4239
+  f. 35r-v, views 63-64 for R4238), with only `macon_key.md`, `keyimg/` and the folio-to-view list read before:
+  `blind_transcription.txt` (R4239 f. 35r L01 - f. 35v L18, SHA-256 `b31d587e...56152`) and
+  `blind_transcription_R4238.txt` (SHA-256 `80c095b5...cf9f03d`), hashed before the existing transcriptions, readings
+  and translations were opened. For R4238 we had seen one line of `R4238.md` in a search listing (f. 33r line 1, 12
+  signs, "conte Guillaume") and the confusion list in `pass5/shapedec.py`; R4240 was dropped before transcribing
+  because a listing had shown us the head of `pass5/R4240_en.md`. The order rests on our own record.
+- **Comparison** (`blind_check.py compare R4239L1|R4238`, run twice, same output). R4239 letter 1: 1,648 of 1,701 signs
+  the same as `pass5/R4239_trans.txt` (96.9 %); of 56 difference rows, 30 go to the blind record on the image, 2 to pass
+  5, 5 follow the key table (the reversed-ϑ S, which pass 5 takes as a null), 4 are the 7-shaped B read by sense, 8
+  stay open, 7 differ in sign class only (`comparison_R4239_L1.md`). R4238: 708 of 808 the same (87.6 %); most
+  differences are errors of the blind record (bold saltire N read as L, the D/G pair, F/P, H/E), and 5 pass-5 signs are
+  corrected without change of sense (PP in *cappitaine(s)* twice, O in *vouloir*, A in *qu'il a eu*, ET before *Jehan*);
+  the pass-5 reading of R4238 stands (`comparison_R4238.md`).
+- **The gap "R4239 letter 1, f. 35r-v first paragraph, as a running text" is now attempted:**
+  `verification_kubafracek/R4239_L1_reading.md` (French, clear and cipher together) and `R4239_L1_en.md` (English). The
+  manuscript paragraph runs from f. 35r L01 to f. 35v L18 (the pass-5 summary splits it at *Le cardinal Ridolphi*).
+  435 cipher words, 19 marked doubtful (16 words with (?), the group 60 twice, one sign). New against the pass-5 summary:
+  *faisant l'ung et l'autre*, *en rien maculer sa neutralité* (a clear M, not *acculer*), *se vueille prevaloir*
+  (small square LL), *Pierre Lois*, *si le refus, pour prandre occasion* (the triangle-headed 4 is F in both *refus* and
+  in *affaires*), *pour ne s'obliger en riens, ne m'i feist response*, *venant de Boulongne en ceste ville*, *luy tirer
+  de dessoubs l'esle l'argent*.
+- **A number group 60**, written as a pair of digits like 20/30/40, occurs twice (f. 35r L12 *j'en ay conferé avec 60*,
+  L21 *seroit d'advis le dict 60 que le Roy ...*); both places need a person. Not in the tables, not identified;
+  proposed, not tested (two occurrences, no control possible).
+- **Hand-level point for later readers:** the G-shaped 5 (G) and the long 5 (D) are close in this hand. In R4239 pass 5
+  reads G as D at four places where the word needs G (*l'ung*, *s'obliger*, *Boulongne*, *largent*); in R4238 our blind
+  record confused the pair ten times (eight G for D, two D for G). The 7-shaped B cannot be told from N by shape here (*s'obliger*,
+  *Boulongne*, *dessoubs*, *bien que(?)*).
+- Not changed: the key, `fraction_read`, any `read_share`, the per-document reading reviews. Open after this check:
+  the clear words of f. 35r L12 after the group 60, *donnast* (signs d-e-n-n-c-s-t, contemporary gloss *dennast*),
+  *Albissis*/*Albizis* (SS or Z), the group 20 at f. 35v L05 where the sense needs the Pope, and the R4238 names on
+  f. 33r.
