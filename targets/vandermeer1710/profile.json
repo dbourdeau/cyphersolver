@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "vandermeer1710",
- "title": "Vander Meer, envoy in Savoy, 1708 and 1710 (Nationaal Archief 1.01.02, inv. 11715 and 11718): partial key rebuilt from the clear text of the time",
+ "title": "Vander Meer, envoy in Savoy, 1706, 1708 and 1710 (Nationaal Archief 1.01.02, inv. 4151, 11715 and 11718): partial key rebuilt from the clear text of the time",
  "documents": [
   {
    "id": "turin",
@@ -74,36 +74,72 @@
     "image_quality": "good",
     "notes": "One reading, by an agent who knew the clear text and the key of 1710."
    }
+  },
+  {
+   "id": "resolution1706",
+   "read": "read",
+   "shelfmark": "Nationaal Archief, The Hague, 1.01.02 (Staten-Generaal), inv. 4151, scans 17-18",
+   "date": "4 Jan 1706",
+   "year": 1706,
+   "country": "Netherlands",
+   "route": "States General, The Hague -> Vander Meer, Turin",
+   "places": {
+    "from": "The Hague",
+    "to": "Turin"
+   },
+   "language": "Dutch",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Minute of the same resolution in clear, on the page before (scan 16).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 418,
+    "distinct": 202,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/resolution1706.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief images, 5000 pixels; not in this repository",
+    "image_quality": "good",
+    "notes": "One reading of the figures, by an agent who knew the published key and had seen the clear minute. The clear minute was copied a second time by another agent that had not seen the cipher: three differences in 225 words, no effect on the key."
+   }
   }
  ],
  "system": {
   "types": [
    "nomenclator"
   ],
-  "summary": "Numbers 1-200 for single letters with homophones, in no order found; 218-499 for words in alphabetical order, carried on after niet by barred numbers (13^ om to 122^ wat); numbers with a circumflex for names.",
+  "summary": "Numbers 1-200 for single letters with homophones, in no order found; 205-499 for words in alphabetical order, carried on after niet by barred numbers (7^ of to 130^ werden); barred 142^-144^ and 168^ for numerals; numbers with a circumflex for names.",
   "symbol_kind": "digits",
   "digit_groups": {
    "width": "1-3",
    "separation": "spaces"
   },
-  "distinct_symbols": 222,
+  "distinct_symbols": 291,
   "homophones": {
    "used": true
   },
   "nomenclator": {
    "present": true,
-   "entries": 217,
+   "entries": 288,
    "kinds": [
     "common words",
     "syllables",
     "names"
    ],
-   "unread_groups": 5
+   "unread_groups": 3
   },
   "key_order": "partly alphabetical",
   "word_division": "none",
-  "sibling_key": "Both letters use the same table: the key of 1710 covers 157 of the 220 groups of 1708, 154 fit the clear text. DECODE record 2804 (key, van der Meer 1723) not compared.",
-  "notes": "entries counts 128 sure and 89 probable values, single letters included.",
+  "sibling_key": "All three documents use the same table: the key of 1710 covers 157 of the 220 groups of 1708, 154 fit the clear text; the key of 1708-1710 gives 356 of 387 letters in order in the clear text of 1706. DECODE record 2804 (key, van der Meer 1723) not compared.",
+  "notes": "entries counts 181 sure and 107 probable values, single letters included.",
   "diacritics": {
    "used": true
   },
@@ -114,7 +150,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "In the register itself: clear text of the time between the lines. No printed edition or key found; DECODE record 2804 (key, van der Meer 1723) not seen.",
+   "where": "In the archive itself: for 1708 and 1710 clear text of the time between the lines; for 1706 the minute in clear on the page before. No printed edition or key found; DECODE record 2804 (key, van der Meer 1723) not seen.",
    "found": "before attempt",
    "used": true
   },
@@ -123,16 +159,17 @@
    "known plaintext"
   ],
   "attack": "archive decipherment",
-  "human_role": "Brice Dudout chose the document, supplied the images and asked for the key to be published. No person has checked the transcription or the key against the images.",
+  "human_role": "Brice Dudout chose the documents, supplied the images of 1708 and 1710 (the agent downloaded those of 1706) and asked for the key to be published. No person has checked the transcription or the key against the images.",
   "tools": [
    "verification/align.cpp",
-   "verification/check_key.py"
+   "verification/check_key.py",
+   "verification/check_1706.py"
   ],
   "models": [
    "claude-opus-5-6"
   ],
   "first_date": "2026-12-22",
-  "last_date": "2026-12-22"
+  "last_date": "2026-12-23"
  },
  "solution": [
   {
@@ -183,15 +220,46 @@
    "kind": "literature search",
    "what": "This repository and the AI register of the HCPortal: nothing. DECODE record 2804 (key, 1723) needs a sign-in, not compared.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Resolution of the States General of 4 January 1706 (inv. 4151): two passages in cipher, 418 groups, and the minute in clear on the page before.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Key of 1708-1710, unchanged, on the resolution of 1706: 356 of 387 letters in order in the clear text (0.920), best of 200 permuted keys 0.499, mean 0.451. Not blind.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "All 418 groups of 1706 set against the clear minute: 69 new groups, 67^ and 72^ given a value, 165 and 188 corrected from d to t. The key now has 291 groups: 181 sure, 107 probable, 3 without a value.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "literature search",
+   "what": "DECODE public list (Meer, 4151, Savoy): only record 2804, already named; the search for 11711 gave an empty page. Hill, Diplomatic Correspondence (1845), machine text: no copy of the resolution found; the accounts name the credit at Geneva.",
+   "result": "partial"
   }
  ],
  "outcome": {
   "class": "already solved",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Key rebuilt from the clear text of the time between the lines of the same two letters; the text comes from there, not from the key.",
+  "method_basis": "Key rebuilt from the clear text of the time: between the lines for 1708 and 1710, in the minute on the page before for 1706; the texts come from there, not from the key.",
   "first_break": false,
-  "key_evidence": "Constant values under the clear text, against 200 shuffled controls; the key of the letter of 1710 fits the letter of 1708; alphabetical order of the words.",
+  "key_evidence": "Constant values under the clear text, against 200 shuffled controls; the key of 1710 fits the letter of 1708, and the key of both fits the resolution of 1706; alphabetical order of the words.",
   "contribution": [
    "transcription",
    "key recovered"
@@ -211,19 +279,25 @@
     "who": "contemporary",
     "role": "prior solution",
     "date": "1710",
-    "note": "clear text written between the lines of the registers; the key was taken from it"
+    "note": "clear text written between the lines of the registers (1708, 1710) and in the minute of the resolution (1706); the key was taken from it"
+   },
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-23",
+    "note": "resolution of 4 January 1706 found and brought in; transcription and extension of the key by a Claude agent run by Brice Dudout"
    }
   ],
   "gaps": [
    {
-    "item": "48, 67^, 72^, 170 and 179",
+    "item": "48, 170 and 179",
     "blocker": "no-key-material",
-    "detail": "value not settled by the clear text of these two letters; the letter of 1707 (inv. 11713) may give them"
+    "detail": "value not settled by the clear text of these three documents; the letter of 1707 (inv. 11713) may give them"
    },
    {
-    "item": "192 at T2.22, 119 at M4.24, 88 at M2.1",
+    "item": "157, 175 and 72^; 192 at T2.22, 119 at M4.20, 88 at M2.1; 3, 6, 7, 61, 102 once each in 1706",
     "blocker": "no-key-material",
-    "detail": "the clear does not fit the value found elsewhere; slips of the copyist or second values"
+    "detail": "the clear does not fit the value found elsewhere; slips of the clerk or second values"
    }
   ],
   "texts": [
@@ -254,6 +328,19 @@
     "translation": "reading/maurienne_en.md",
     "reading_review": {"grade": "A", "by": "PR review of #3129 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Continuous, sensible Dutch and a faithful English translation. The text is the clear text of the time, not a reading from the rebuilt key. The scan of this letter was not opened."},
     "note": "The reading file gives the clear text of the time: already solved then, not read here. The decryption file is the unedited output of a key taken from the same text."
+   },
+   {
+    "doc": "resolution1706",
+    "label": "The Hague, 4 January 1706",
+    "transcription": "transcription/resolution1706.txt",
+    "decryption": "decryption/resolution1706.txt",
+    "contemporary": "transcription/resolution1706_contemporary_clear.txt",
+    "language": "nl",
+    "state": "read",
+    "summary": "The States General answer Vander Meer on Colonel Cavalier's return to the Cévennes: he may furnish credit at Geneva for three or four hundred pistoles more, if England bears two thirds. Clear text of the time.",
+    "reading": "reading/resolution1706.md",
+    "translation": "reading/resolution1706_en.md",
+    "note": "The reading file gives the clear text of the time: already known in clear, not read here. The decryption file is the unedited output of a key taken in part from the same text."
    }
   ],
   "key_file": "key.tsv"
