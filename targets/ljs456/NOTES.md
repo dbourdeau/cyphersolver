@@ -98,6 +98,16 @@ result also says the cipher is breakable from the ciphertext alone — but that 
 
 Round-trip: `transcription.txt` decodes back to exactly the letters in `lines.txt`.
 
+Blind copy, 23 Dec 2026 (Brice Dudout, PR #3309): a separate AI agent copied the first eight lines of pp. 197, 200 and
+203 by shape, without the transcription, the key or the reading. 471 of 484 signs agree (97.3%); the differences are
+mostly on damaged or faint signs. He recomputed the counts (2,029 signs, 498 words, 13 of them with a lost sign), read
+pp. 197-198 in Arabic with Claude, and graded the reading B. No Arabist has read it.
+
+Our own reviewer's finding (AI agent, 23 Dec 2026, grade A; replaced in `profile.json` by Dudout's block): reads as
+continuous Arabic with a full English translation; sampled lines of pp. 197 and 203 agree with the OPenn images, and the
+alchemical chapter follows Gaster and Steele sentence by sentence. Holes: 13 words with lost signs and 5 with a scribe's
+slip or no sense as written (199.5, 198.11, 199.11, 203.12, 203.13). No Arabist has checked it.
+
 ## Orthography
 
 The copy is not in classical orthography, and the reading files keep what is written:
@@ -201,7 +211,8 @@ No reading of these pages has been found.
   was **not watched**. The Schoenberg Institute blog post of 9 Sept 2024 **could not be read** (private-site gate).
   Whether either mentions the enciphered pages is unknown. If a Penn curator described them first, the credit belongs there and this note should be
   corrected.
-- Searches for a published decipherment, a sign list, or a DECODE record for LJS 456 found nothing.
+- Searches for a published decipherment, a sign list, or a DECODE record for LJS 456 found nothing. Brice Dudout's web search of 23 Dec 2026
+  found no description of the cipher either; he did not see the video or the blog post.
 - Provenance and bibliography, taken from the Penn Libraries catalogue record (bibid 9958446673503681) and the
   OPenn record, not from any source seen here: "Sold at auction at Christie's, 14 Oct. 2003, lot 23, to Lawrence
   J. Schoenberg"; "Deposit by Lawrence J. Schoenberg and Barbara Brizdle, 2012"; and "Described in

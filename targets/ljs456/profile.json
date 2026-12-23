@@ -206,6 +206,12 @@
    "kind": "verification",
    "what": "PR review (AI agent, for the maintainers): sampled lines of pp. 197 and 203 agree with the images. Corrected after it: four clear lines at the top of p. 197; the chapter's Latin in print from 1500; two garbled terms, not three; both lost signs of 203.1 placed; five words with a scribe's slip or no sense counted as holes, 480 of 498 words (96.4%).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Review by Brice Dudout (PR #3309, with a separate AI agent): the first eight lines of pp. 197, 200 and 203 copied blind by shape, without the transcription, key or reading: 471 of 484 signs agree (97.3%), the differences mostly on damaged or faint signs. Counts recomputed; pp. 197-198 read in Arabic. No Arabist.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -273,15 +279,18 @@
     "read_share": 0.964,
     "cipher_words": 498,
     "holes": 18,
-    "reading_review": {
-     "grade": "A",
-     "by": "PR review of #3309 (AI agent, for the maintainers); not a person",
-     "date": "2026-12-23",
-     "note": "Reads as continuous Arabic with a full English translation; sampled lines of pp. 197 and 203 agree with the OPenn images, and the alchemical chapter follows Gaster and Steele sentence by sentence. Holes: 13 words with lost signs and 5 with a scribe's slip or no sense as written (199.5, 198.11, 199.11, 203.12, 203.13). No Arabist has checked it."
-    },
+    "reading_review": {"grade": "B", "by": "B. Dudout (review assisted by Claude, claude-sonnet-5-6)", "reader_kind": "model", "date": "2026-12-23", "note": "Sample review: counts recomputed; 24 lines copied blind by a second AI agent (97.3% agreement); pp. 197-198 read in Arabic. No Arabist."},
     "summary": "The chapter the Sirr al-asrar devotes to the making of silver and gold, three talismans, and the poison bish. It opens by saying the true nature of silver and gold cannot be grasped, since nothing in creation resembles the Creator's own work, and then gives a recipe with arsenic, vinegar and a mercury-silver amalgam. There follow the king's talisman (a gold ring with a red ruby, engraved with a proud woman riding a lion and six men before her), a talisman to empty a city, and a fourth to drive a named man from his town. The poison bish is described as never absent from the treasuries of kings, 'among the secrets and the hidden weapons to which your statecraft will one day call you'. The chapter ends by telling Alexander that the true alchemy is ploughing and sowing."
    }
   ],
-  "credits": []
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "verification",
+    "note": "Sample review with Claude: 24 lines copied blind by a second AI agent, 471 of 484 signs agree (97.3%); counts recomputed; pp. 197-198 read in Arabic. No Arabist.",
+    "date": "2026-12-23",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/3309"
+   }
+  ]
  }
 }
