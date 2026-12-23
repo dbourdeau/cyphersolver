@@ -41,7 +41,8 @@ numbers of image 134 (1653) that look like another cipher; they were left in, as
 author left out; 41 of 97 glosses differ, mostly in spelling or in letters marked unread. Test pages: 131 numbers, 3 differences, all a
 question mark. Files as frozen (in French): `protocol/`, `copies/`, `tools/`, `measure/`; hashes in `FROZEN.sha256`.
 
-**Not checked.** The printed editions of the Broemsebro talks; the DECODE database; the originals. None of the 15 key sheets of the Danish
+**Not checked.** The printed editions of the Broemsebro talks; the originals. DECODE was searched on 23 December 2026 (Juel, Ulfeldt, Sehested,
+Christian IV, Rigsarkivet: no record; Denmark, Danish, Copenhagen: none of 1645-1648). None of the 15 key sheets of the Danish
 register (unit 260610) copied so far has these index numbers.
 
 ## Register p. 5, to the chancellor: what changed against version 1 of the reading
