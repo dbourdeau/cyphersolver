@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "nassau1574",
- "title": "Louis of Nassau to William of Orange: three letters in number cipher, June 1573 to April 1574 (Koninklijk Huisarchief, The Hague, A 11/XIV D/13a)",
+ "title": "Louis of Nassau to William of Orange: four letters in number cipher, June 1573 to April 1574 (Koninklijk Huisarchief, The Hague, A 11/XIV D/13a)",
  "documents": [
   {
    "id": "4610",
@@ -74,6 +74,41 @@
    }
   },
   {
+   "id": "4612",
+   "read": "read",
+   "shelfmark": "The Hague, Koninklijk Huisarchief, A 11/XIV D/13a (WVO 4612)",
+   "date": "6 March 1574",
+   "year": 1574,
+   "country": "Netherlands",
+   "route": "Meer -> Holland",
+   "places": {
+    "from": "Meer",
+    "to": "Holland"
+   },
+   "language": "French",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the letter. Other letters of the same correspondence have one."
+   },
+   "length": {
+    "tokens": 873,
+    "distinct": 121,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription_4612.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "WVO scan (Huygens Institute), black and white, from microfilm or photocopy",
+    "image_quality": "fair",
+    "notes": "One AI transcription, compared again with the scan line by line; no independent second copy."
+   }
+  },
+  {
    "id": "4616",
    "read": "read in part",
    "shelfmark": "The Hague, Koninklijk Huisarchief, A 11/XIV D/13a (WVO 4616)",
@@ -114,13 +149,13 @@
    "homophonic",
    "nomenclator"
   ],
-  "summary": "1-120 are letters, five numbers each, in an alphabet that starts at n; 121-150 mean nothing; from 151 a number is a name or a word.",
+  "summary": "1-120 are letters, five numbers each, in an alphabet that starts at n; 121-150 mean nothing; from 151 a number is a name or a word. In WVO 4612 a number from 1 to 95 can also be a syllable, in alphabetical order (syllables.tsv).",
   "symbol_kind": "digits",
   "digit_groups": {
    "width": "1-3",
    "separation": "mixed"
   },
-  "distinct_symbols": 174,
+  "distinct_symbols": 187,
   "diacritics": {
    "used": false
   },
@@ -146,7 +181,7 @@
   "key_order": "partly alphabetical",
   "word_division": "none",
   "sibling_key": "Letters between Louis, John and William of Nassau-Orange, 1573-1574, with a decipherment of the time or a printed text: WVO 4496, 4497, 4499, 4613, 4614, 5204, 5797, 5801, 5805 and others",
-  "notes": "Clear words stand among the cipher. WVO 4612 and 5805 also use the numbers as syllables (Gustav Fagerlind, issue #3100); these three letters do not."
+  "notes": "Clear words stand among the cipher. WVO 4612 and 5805 also use the numbers as syllables (Gustav Fagerlind, issue #3100); 4610, 4611 and 4616 do not."
  },
  "conditions": {
   "prior_solution": {
@@ -161,13 +196,14 @@
    "cleartext context"
   ],
   "attack": "sibling key",
-  "human_role": "Andrew Beling set the task and its rules. AI agents transcribed, read, counted and wrote. No person on our side has checked the transcription, reading or translation.",
+  "human_role": "Andrew Beling set the task and its rules. AI agents transcribed, read, counted and wrote. No person on our side has checked the transcription, reading or translation. WVO 4612: Gustav Fagerlind set the task and decides what is published; AI transcribed, read, counted and wrote.",
   "tools": [
    "count_words.py",
    "decrypt.py",
    "replay.py",
    "docs/_replay.py",
-   "docs/_validate.py"
+   "docs/_validate.py",
+   "check_4612.py"
   ],
   "models": [
    "Claude Opus 5.6"
@@ -227,6 +263,15 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 3318 tokens, 162 types, fr-1600-letters: reading -2.040 per letter; random keys -5.753 (z 15.5); key annealed onto shuffled ciphertext best -3.565 (mean -3.579, z 82.1); annealer on the real text -2.961. Verdict: pass.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "WVO 4612 read with the same key and a syllable table worked out from the letter itself (Gustav Fagerlind, issue #3100); revised 2026-12-23. All 873 numbers fit in order; 275 of 280 words. The table fits ten passages of WVO 5805, which Groen prints.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -258,20 +303,20 @@
    },
    "power": -2.961,
    "verdict": "pass",
-   "notes": "claimed per-occurrence score -2.039; polyphony 0.001; 17 unread tokens left out"
+   "notes": "claimed per-occurrence score -2.039; polyphony 0.001; 17 unread tokens left out; covers 4610, 4611 and 4616, not 4612"
   },
   "class": "read in part",
   "key": "recovered",
   "method": "read with known key",
-  "method_basis": "A known key rebuilt from letters of the same brothers that were deciphered at the time; not a break. The solution is Gustav Fagerlind's (issue #3100); the texts here are an independent second reading. Every word counted comes from that key. The letter of 2 July 1573 is read (237 of 240 words); the other two are at 94.3% and 93.8%.",
+  "method_basis": "A known key rebuilt from letters of the same brothers that were deciphered at the time; not a break. The solution is Gustav Fagerlind's (issue #3100); the texts of 4610, 4611 and 4616 are an independent second reading, that of 4612 is his own. Every word counted comes from that key. The letters of 2 July 1573 (237 of 240 words) and 6 March 1574 (275 of 280) are read; the other two are at 94.3% and 93.8%.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.961,
+  "fraction_read": 0.968,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "548 of 570 cipher words by count_words.py (COUNTS.json); a word with a lost, wrong or inferred part is a hole.",
+  "fraction_read_source": "823 of 850 cipher words by count_words.py (COUNTS.json) and check_4612.py (COUNTS_4612.json); a word with a lost, wrong or inferred part is a hole.",
   "verification": [
    "key confirms",
    "statistical test",
@@ -305,6 +350,16 @@
     "item": "5 words with a slip of the writer: [p]rinces, [t]ravail[l]e, guerr[e], [r]eligion (4610), nou[s] (4616)",
     "blocker": "needs-physical-access",
     "detail": "Only another copy of the letter could show them right."
+   },
+   {
+    "item": "2 name numbers in 4612: 279 (three times), 314",
+    "blocker": "no-key-material",
+    "detail": "No decipherment seen. The sense gives Liege and chasteau; the key sheet or another deciphered letter would settle them."
+   },
+   {
+    "item": "4612: ma[r]cher, a doubtful figure",
+    "blocker": "needs-physical-access",
+    "detail": "The original or a better scan."
    }
   ],
   "credits": [
@@ -359,6 +414,21 @@
     "holes": 3,
     "reading_review": {"grade": "A", "by": "PR review of #3304 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read in full: connected French, 237 of 240 words by the count rerun. English follows. Scan not opened."},
     "summary": "Louis is ill and his brothers are away. News of offers: a surprise of Groningen by count van den Bergh, twenty companies for Friesland, 300 picked men. He sends Pierre Turqueau, a judge of fortifications, and will send Helling.",
+    "clear_markup": "{}"
+   },
+   {
+    "doc": "4612",
+    "label": "Louis of Nassau to William of Orange, camp at Meer, 6 March 1574",
+    "transcription": "transcription_4612.txt",
+    "decryption": "decryption_4612.txt",
+    "reading": "reading_4612.md",
+    "translation": "translation_4612.md",
+    "language": "fr",
+    "state": "read",
+    "read_share": 0.982,
+    "cipher_words": 280,
+    "holes": 5,
+    "summary": "Why the attempt on Maastricht failed: snow kept the forces from meeting. Louis has taken Wittem, Rimburg, Amstenrade and Valkenburg, will be before Maastricht next day, and is trying for Limbourg to raise money.",
     "clear_markup": "{}"
    },
    {
