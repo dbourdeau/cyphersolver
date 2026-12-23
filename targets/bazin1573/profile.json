@@ -125,7 +125,7 @@
         "places",
         "titles"
       ],
-      "unread_groups": 17
+      "unread_groups": 6
     },
     "nulls": {
       "present": true,
@@ -133,14 +133,14 @@
     },
     "key_order": "random",
     "word_division": "none",
-    "doubled_letters": "written twice",
+    "doubled_letters": "special sign",
     "sibling_key": "None known in repository or DECODE.",
-    "notes": "Standalone q (G37, G38) normally precedes an explicit u homophone (G45-G48). Single and double slashes (G01 /, G02 //) and 11 inline Latin chaff spellings (quintus, Quintus, subsistet, melius, donec, tutum, totum, sit, perfectum, Quod, nihil) act as nulls, while <fortitudo> (le Roy), <cur> (l'Empereur), <Nouus> (Pologne), 723+e (comme on p. 189), and 17 unglossed Document 2 spellings (<may>, <maie>, <maia>, <Januier>, <Juno>, <docetur>, <rhetor>, <atque>, <mars>, <vel>, <adhuc>, <Juillet>, <Juing>, <juing>, <nonne>, <steterit>, <nil>) act as nomenclator cover words."
+    "notes": "Standalone q (G37, G38) normally precedes an explicit u homophone (G45-G48). Single and double slashes (G01 /, G02 //) and 11 inline Latin chaff spellings (quintus, Quintus, subsistet, melius, donec, tutum, totum, sit, perfectum, Quod, nihil) act as nulls, while <fortitudo> (le Roy), <cur> (l'Empereur), <Nouus> (Pologne), 723+e (comme on p. 189), and 17 Document 2 spellings act as cover words: 11 have a value from the printed text (<may>, <maie>, <maia> Vostre; <Januier> Majeste; <Juno> vous; <docetur> le Docteur, the king of Denmark; <rhetor>, <steterit> le Protee, the duke of Prussia; <atque> palatin; <adhuc> Moscovie; <nonne> Poloigne), 6 are open (<mars>, <vel>, <Juillet>, <Juing>, <juing>, <nil>). G16 stands for ss, not g; the label G50 covers y and ll, G19 ff and mm (print_check/letter_signs.tsv)."
   },
   "conditions": {
     "prior_solution": {
-      "exists": "partial",
-      "where": "Contemporary 32-line French marginal decipherment in the inner-left gutter of BnF Cinq cents de Colbert 338, p. 189, and 17th-century clear copy in BnF Francais 5806, fols. 87r-89v (both cover Document 1 pp. 189-190 only; neither manuscript contains a decipherment or copy of Document 2 pp. 191-198).",
+      "exists": "in print",
+      "where": "Document 2 (pp. 191-198): printed in full, deciphered, in Marquis de Noailles, Henri de Valois et la Pologne en 1572, t. III (Paris, 1867), pp. 475-484, from this manuscript; missed when the key was found, noted here on 23 Dec 2026. Document 1 (pp. 189-190): contemporary 32-line French marginal decipherment in the inner-left gutter of BnF Cinq cents de Colbert 338, p. 189, and 17th-century clear copy in BnF Francais 5806, fols. 87r-89v (both cover Document 1 pp. 189-190 only; neither manuscript contains a decipherment or copy of Document 2).",
       "found": "after reading",
       "used": true
     },
@@ -227,7 +227,9 @@
       "what": "Statistical validation (docs/_validate.py): 15748 tokens, 51 types, fr-1600-letters order 4: reading -2.772 per letter; random keys -5.717 (z 6.8); key annealed onto shuffled ciphertext best -3.516 (mean -3.547, z 42.9); annealer on the real text -3.046. Verdict: pass.",
       "result": "worked"
     },
-    {"date": "2026-12-14", "kind": "verification", "what": "Independent AI blind transcription and decode of p189 ll. 15-31 (Document 1) from Gallica f111 (minimumnz with Gemini 4 Neon, issue 2422): agrees with the decryption and the contemporary marginal decipherment, G51 = f confirmed; one small tilde s (G43, aduancer, p189.31) missed on the first pass. verify_bazin1573.py reproduced here: 7/7 checks passed. Not a check of pp191-198. No person checked the scans.", "result": "worked", "technique": ["other"]}
+    {"date": "2026-12-14", "kind": "verification", "what": "Independent AI blind transcription and decode of p189 ll. 15-31 (Document 1) from Gallica f111 (minimumnz with Gemini 4 Neon, issue 2422): agrees with the decryption and the contemporary marginal decipherment, G51 = f confirmed; one small tilde s (G43, aduancer, p189.31) missed on the first pass. verify_bazin1573.py reproduced here: 7/7 checks passed. Not a check of pp191-198. No person checked the scans.", "result": "worked", "technique": ["other"]},
+    {"date": "2026-12-23", "kind": "literature search", "what": "Pp. 191-198 found printed in full, in clear, in Noailles, Henri de Valois et la Pologne en 1572, t. III (1867), pp. 475-484. The earlier search had missed it.", "result": "worked"},
+    {"date": "2026-12-23", "kind": "crib", "technique": ["plaintext matching"], "what": "Aligned the decode of pp. 191-198 with the printed text (print_check/, protocol hashed first): page order 191, 192, 195, 196, 193, 194, 197, 198; 11,344 of 14,626 letter signs agree; values for 11 of 17 open cover words (test half 42 of 54, against a mean of 0.191 and a best of 0.327 for 1,000 permutations); G16 = ss at 58 of 63 checked places. One copy of the print, not yet checked by a second reader; images not consulted.", "result": "worked"}
   ],
   "outcome": {
     "validation": {
@@ -263,22 +265,23 @@
     "class": "read in part",
     "key": "partial",
     "method": "key recovered from ciphertext-only",
-    "first_break": "unpublished prior",
+    "first_break": false,
     "method_basis": "Recovered the 50-sign homophonic key (verification/key_v1.tsv) from p. 191 by regularised 5-gram simulated annealing and p. 191 crib refinement (in contributor-reported sequence before downloading f111), validated it under a git- and FreeTSA-proven pre-measurement freeze on p. 197 L01-L15 (verification/RESULT_v2.json: lex = 0.5034 vs 0.2782 best control, z = +7.46), and confirmed all 45 occurring frozen assignments against the 32-line marginal decipherment on p. 189 and BnF Francais 5806, fols. 87r-89v while mechanically decoding all 16,015 cipher tokens of pp. 189-198.",
     "contribution": [
       "transcription",
       "key recovered",
+      "key extended or corrected",
       "sender or date identified",
       "catalogue correction"
     ],
     "fraction_read": 0.912,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Colbert338_pp189_190 (pp189_190_reading.md, state 'read in part'): 114 sure words and 11 holes across 125 cipher words = 0.912 via research/reading_audit/v10_relabel.py (clear_markup '⟨⟩', counting every omitted-letter/abbreviated or divergent word as an explicit hole). Companion eight-page dispatch Colbert338_pp191_198 (15,496 cipher tokens, state 'decoded, not read') has 15,251/15,496 glyph tokens (98.42%) assigned in key_bazin1573.tsv, 143 inline <...> tokens (128 open across 17 unglossed spellings plus 15 previously glossed/chaff occurrences), and 102 '?' tokens.",
+    "fraction_read_source": "Colbert338_pp189_190 (pp189_190_reading.md, state 'read in part'): 114 sure words and 11 holes across 125 cipher words = 0.912 via research/reading_audit/v10_relabel.py (clear_markup '⟨⟩', counting every omitted-letter/abbreviated or divergent word as an explicit hole). Companion eight-page dispatch Colbert338_pp191_198 (15,496 cipher tokens, state 'decoded, not read') has 15,251/15,496 glyph tokens (98.42%) assigned in key_bazin1573.tsv, 143 inline <...> tokens (8 open across 6 spellings since the comparison with the print of 23 Dec 2026), and 102 '?' tokens.",
     "codes_open": {
-      "open": 17,
+      "open": 6,
       "total": 21,
-      "tokens_open": 128
+      "tokens_open": 8
     },
     "verification": [
       "statistical test",
@@ -295,9 +298,9 @@
         "detail": "One blotted/cancelled sign ('?' on p189.23) and 10 cipher words with single-sign omissions, abbreviations, or garbles on f111 (signeurs, ddcea, flle, nu, cdnt, ft, cla, omitted seront) remain below 0.95 under the strict no-supplied-letter rule after collating both p. 189's margin and BnF Francais 5806, fols. 87r-89v."
       },
       {
-        "item": "Colbert338_pp191_198 unglossed inline cover words (128 tokens across 17 spellings: <may>, <maie>, <maia>, <Januier>, <Juno>, <docetur>, <rhetor>, <atque>, <mars>, <vel>, <adhuc>, <Juillet>, <Juing>, <juing>, <nonne>, <steterit>, <nil>)",
+        "item": "Colbert338_pp191_198 inline cover words without a value (8 tokens across 6 spellings: <mars>, <vel>, <Juillet>, <Juing>, <juing>, <nil>)",
         "blocker": "open-codes",
-        "detail": "Document 2 carries no contemporary decipherment on its inspected leaves, no copy in BnF Francais 5806, and no surviving nomenclator sheet, leaving 17/21 nomenclator entries open."
+        "detail": "The printed text (Noailles, 1867) gives values for 11 of the 17 spellings open before (print_check/cover_words.tsv), 6 of them on one or two places only; it gives nothing consistent for these six."
       },
       {
         "item": "Colbert338_pp191_198 unreadable signs (102 '?' tokens) and first-pass twin-glyph ambiguities across 15,496 tokens",
@@ -349,6 +352,22 @@
       }
     ],
     "credits": [
+      {
+        "who": "noailles-1867",
+        "role": "prior solution",
+        "covers": "Colbert338_pp191_198",
+        "note": "Henri de Valois et la Pologne en 1572, t. III (Paris, 1867), pp. 475-484: the whole letter in clear, from this manuscript.",
+        "date": "1867",
+        "source": "https://archive.org/details/henridevaloisetl03noaiuoft",
+        "published": true
+      },
+      {
+        "who": "dudout",
+        "role": "key corrected",
+        "covers": "Colbert338_pp191_198",
+        "note": "with Claude Opus 5.6 (AI): pointed out the 1867 edition; from its text, values for 11 of the 17 open cover words, G16 = ss, and the order of the pages (print_check/)",
+        "date": "2026-12-23"
+      },
       {
         "who": "contemporary",
         "role": "key or decipherment used",
