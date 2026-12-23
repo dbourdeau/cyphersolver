@@ -141,7 +141,7 @@ BNE Mss/8695 vol. 1 has two letters of Philip III to Fuentes in this cipher, f. 
 
 - The key holds: 0.973 of the groups that had a value fall in place on each letter, against 0.379 and 0.374 for the best of 200 shuffled tables.
 - **I 242,29: unchanged, 77 of 89 words (86.5%).** None of U01, 101, 114, 241, e and fo, nor 28~ and 58~, occurs in either letter. `gelb` = mando is confirmed in the same phrase ("y os encargo y mando", f. 13), but the hole on line 6 is the reading of the sign, which needs the image.
-- **I 242,59 / 60: 5 holes become 4 (102 of 106 words, 96.2%), and one word is corrected.** `pun` is *el Rey de Francia*, not "el enemigo": the money is for the defence of "esos Estados" if the King of France attacks them. `156` is Francia, not "duplicado".
+- **I 242,59 / 60: 5 holes become 4 (102 of 106 words, 96.2%), and one word is corrected.** `pun` is *Rey de Francia* (the *el* before it is written 35 26 or 30 26), not "el enemigo": the money is for the defence of "esos Estados" if the King of France attacks them. `156` is Francia, not "duplicado".
 - **I 242,35: 40 holes become 34 (264 of 298 words, 88.6%).** ninguna, paz, mucho, Francia (twice), Flandes. Four more proposals are not counted.
 - Rows 36, 42 and 77 look wrong (`corrections.tsv`).
 
