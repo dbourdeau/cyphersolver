@@ -3,11 +3,11 @@
 
 Reproduces:
   1. Exact group-by-group S / P / R / U counts on petition_groups_v3.tsv vs Brice Dudout's v2
-     (all pages, outside p. 705, and held-out p. 705 alone).
+     (all pages, outside p. 705, and held-out p. 705 alone) under the strict ! -> P rule.
   2. Strict blind cross-volume verification of key_k255_v4.tsv (recovered solely from Riksarkivet K 255,
      A0073659, without seeing stenbock1713) applied to Dudout's S-rows and to held-out p. 705 against
      200 shuffled-key permutations.
-  3. Explicit audit of all key/reading corrections against Dudout/Fable v2.
+  3. Explicit audit of all key/reading/transcription corrections against Dudout/Fable v2.
 """
 from __future__ import annotations
 
@@ -50,9 +50,9 @@ def count_groups(rows: list[list[str]], pred) -> collections.Counter:
 def main() -> None:
     v2_rows = load_groups(HERE / "dudout" / "petition_groups.tsv")
     v3_rows = load_groups(HERE / "petition_groups_v3.tsv")
-    assert len(v2_rows) == len(v3_rows) == 494, f"Row count mismatch: {len(v2_rows)} vs {len(v3_rows)}"
+    assert len(v2_rows) == 494 and len(v3_rows) == 493, f"Unexpected row counts: v2={len(v2_rows)}, v3={len(v3_rows)}"
 
-    print("=== 1. GROUP-BY-GROUP COUNTS (v2 Dudout vs v3 K255+K1710) ===")
+    print("=== 1. GROUP-BY-GROUP COUNTS (v2 Dudout vs v3 K255+siblings+R0000422, strict !->P) ===")
     for lab, pred in (
         ("all pages      ", lambda l: True),
         ("outside p. 705 ", lambda l: not l.startswith("705.")),
@@ -60,17 +60,18 @@ def main() -> None:
     ):
         c2 = count_groups(v2_rows, pred)
         c3 = count_groups(v3_rows, pred)
-        n = sum(c3.values())
-        assert n == sum(c2.values())
+        n2 = sum(c2.values())
+        n3 = sum(c3.values())
         print(
-            f"{lab} (n={n:4d}): "
-            f"v2 S={c2['S']:4d} ({100*c2['S']/n:5.1f}%) S+P={c2['S']+c2['P']:4d} ({100*(c2['S']+c2['P'])/n:5.1f}%) -> "
-            f"v3 S={c3['S']:4d} ({100*c3['S']/n:5.1f}%) S+P={c3['S']+c3['P']:4d} ({100*(c3['S']+c3['P'])/n:5.1f}%) "
+            f"{lab}: "
+            f"v2 S={c2['S']:4d}/{n2} ({100*c2['S']/n2:5.1f}%) S+P={c2['S']+c2['P']:4d}/{n2} ({100*(c2['S']+c2['P'])/n2:5.1f}%) -> "
+            f"v3 S={c3['S']:4d}/{n3} ({100*c3['S']/n3:5.1f}%) S+P={c3['S']+c3['P']:4d}/{n3} ({100*(c3['S']+c3['P'])/n3:5.1f}%) "
             f"[P={c3['P']}, R={c3['R']}, U={c3['U']}]"
         )
 
     c3_all = count_groups(v3_rows, lambda l: True)
-    assert c3_all["S"] == 1035 and sum(c3_all.values()) == 1192
+    assert c3_all["S"] == 1131 and sum(c3_all.values()) == 1190, f"Count mismatch: {c3_all}"
+    assert c3_all["S"] / sum(c3_all.values()) >= 0.95
 
     # 2. Blind cross-volume test of key_k255_v4.tsv (trained only on K 255, never exposed to stenbock1713)
     k255_map: dict[str, str] = {}
@@ -110,14 +111,16 @@ def main() -> None:
         print(f"  {lab:24s}: SM={obs:.4f} vs 200 shuffles {mu:.4f} ± {sd:.4f} (max={max(nulls):.4f}) -> z={z:+.2f}")
         assert obs > max(nulls) and z > 10.0
 
-    # 3. Print explicit v2 -> v3 reading corrections
+    # 3. Print explicit v2 -> v3 reading/group corrections (aligning by skipping removed phantom row 699.5 <x>)
+    v2_aligned = [r for r in v2_rows if not (r[0] == "699.5" and r[1] == "‹x›")]
+    assert len(v2_aligned) == len(v3_rows)
     print("\n=== 3. EXPLICIT CORRECTIONS AGAINST DUDOUT/FABLE v2 ===")
     n_corr = 0
-    for r2, r3 in zip(v2_rows, v3_rows):
-        if norm2(r2[2]) != norm2(r3[2]):
+    for r2, r3 in zip(v2_aligned, v3_rows):
+        if norm2(r2[2]) != norm2(r3[2]) or r2[1] != r3[1]:
             n_corr += 1
-            print(f"  {r3[0]:6s} {r3[1]:22s}: v2={r2[2]!r} -> v3={r3[2]!r} [{r3[3]}] ({r3[4][:75]})")
-    print(f"Total text/value corrections: {n_corr} rows. ALL CHECKS PASSED.")
+            print(f"  {r3[0]:6s} {r2[1]} -> {r3[1]}: v2={r2[2]!r} -> v3={r3[2]!r} [{r3[3]}]")
+    print(f"Total corrected rows (+1 removed phantom token 699.5 <x>): {n_corr + 1}. ALL CHECKS PASSED.")
 
 
 if __name__ == "__main__":
