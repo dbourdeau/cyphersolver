@@ -149,6 +149,18 @@
    "kind": "verification",
    "what": "Blind second reading of the bare runs with the frozen table only: 52 of 52 words the same, 43 sure for both readers. Table compared afterwards with Tomokiyo's: 142 of 148 shared signs agree.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Sign-by-sign transcription made from the images before the target's files were opened, except the sign column of the key (Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz, KubaFracek; not a human check): 127 of 129 signs of the bare runs of f. 23 and 351 of 363 signs of ff. 26r-27r the same; no word changes. The unchanged table on the glosses of ff. 27v-28r: 0.958 on 8 fully covered runs (68 letters), best of 1000 permuted tables 0.485; 0.582 on all 21 runs with missing signs as errors. One further bare run read, f. 28r: Madame la princesse palatine. Address leaf: ten groups fit 'abbe Fouquet' in alphabetical order, a proposal only. Uses Brice Dudout's table and S. Tomokiyo's.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Further test of the table on ff. 34v-35r, 50r-52r and 63r-v, which carry no old decipherment (Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz, KubaFracek; not a human check). 2139 signs transcribed and hashed, then read: 92.7% of the signs have a value in the unchanged table; 736 of 946 cipher words read without any guessed value, 124 more with values guessed from context in two or more places, 44 probable, 42 unread. All four letters proved to be in print (Chéruel, Lettres de Mazarin V, nos. XXVIII, XXXVII, XXXVIII, CLXXIV; Mémoires sur Fouquet I, p. 208-210), opened after the reading was hashed, except about forty single lines seen in a keyword search (two of them from the letter of ff. 50r-52r; see NOTES.md): of 971 words read, as the comparison divides them, 937 agree and the rest are differences of wording or division. No new letter text. Table -2.316 against best of 1000 permuted tables -2.519 (log-probability per letter).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -181,6 +193,12 @@
     "role": "prior solution",
     "note": "rebuilt and published the table of this cipher from the glosses of the same volume (Cryptiana, 2021); no reading of f. 23",
     "date": "2021-03-20"
+   },
+   {
+    "who": "kubafracek",
+    "role": "verification",
+    "note": "sign-by-sign transcription compared with the target's, second test of the table on ff. 27v-28r, one further bare run read; test on ff. 34v-35r, 50r-52r, 63r-v against Chéruel's print; AI-assisted, no human check of the signs",
+    "date": "2026-12-23"
    }
   ],
   "gaps": [
