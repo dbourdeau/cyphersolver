@@ -24,7 +24,7 @@ reading was reached, which sources the model saw, and what remains uncertain.
 |---|---:|---:|
 | [Key recovered from ciphertext-only](RESULTS.md#key-recovered-from-ciphertext-only) | 334 | 84 |
 | [Key recovered based on plaintext from external sources](RESULTS.md#key-recovered-based-on-plaintext-from-external-sources) | 66 | 22 |
-| [Key recovered based on adjacent plaintext](RESULTS.md#key-recovered-based-on-adjacent-plaintext) | 262 | 78 |
+| [Key recovered based on adjacent plaintext](RESULTS.md#key-recovered-based-on-adjacent-plaintext) | 262 | 79 |
 | [Read after matching with key from external sources](RESULTS.md#read-after-matching-with-key-from-external-sources) | 122 | 35 |
 | [Read with known key](RESULTS.md#read-with-known-key) | 220 | 93 |
 | [Read from existing decipherment](RESULTS.md#read-from-existing-decipherment) | 409 | 335 |
