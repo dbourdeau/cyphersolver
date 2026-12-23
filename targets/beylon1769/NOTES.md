@@ -1,11 +1,11 @@
 # Five number-cipher letters to J.-F. Beylon, 1769-71 (Uppsala UB, Gustavianska samlingen F 525, nos. 38-42)
 
-Status: read in part, open avenues: 2037 of 2104 words (96.8%), counted with every guess as a hole (23 Dec 2026). Nos. 38 (0.975), 39 (0.980), 40 (0.991) and 42 (0.975) are read; no. 41 is read in part, 641 of 678 words (0.945), by Daniel Bourdeau's decision of 23 Dec 2026 (section "Strict count and the class of no. 41"). From 7 to 23 Dec 2026 the target was classed read. Updated 23 Dec 2026 (issue #3096, G. Fagerlind): four key values from image 22, one transcription error, ten one-digit slips seen on the images. The key tables and the letter figures are checked by AI readers only and, for nine places, by one person. Lead 3997
+Status: read: 2042 of 2105 words (97.0%), counted with every guess as a hole (23 Dec 2026). All five letters are over 95%: nos. 38 (0.975), 39 (0.980), 40 (0.991), 41 (0.951, 646 of 679 words, the lowest) and 42 (0.975). Classed read from 7 Dec 2026; on 23 Dec 2026 read in part for some hours on a strict count of no. 41 (0.945), and read again the same day after Daniel Bourdeau looked at four places of no. 41 on enlarged crops (section "Strict count and the class of no. 41"). Updated 23 Dec 2026 (issue #3096, G. Fagerlind): four key values from image 22, one transcription error, ten one-digit slips seen on the images. The key tables and the letter figures are checked by AI readers only, apart from nine places read by B. Dudout and four by Daniel Bourdeau. Lead 3997
 (no catalogue number yet). Contributed by Harumi-Matsuba (issue #1342; vetting in PR #1333) with Claude and Codex; the
 transcriptions, key tables and readings come from the contributor's public repository
 `https://github.com/Harumi-Matsuba/beylon1769-public` (code MIT, data and documents CC BY 4.0), copied here as filed.
-No person has checked the transcriptions or the key tables against the images; agreement between AI readers is the
-only check.
+No person has checked the transcriptions (apart from those thirteen readings of single places) or the key tables against the images; for the rest,
+agreement between AI readers is the only check.
 
 ## The documents
 
@@ -75,7 +75,7 @@ A value taken from context where the table gives something else is written `{num
 A control that shuffles only those guessed values (11/1000 shuffles at least as high as the real text on the whole-text
 score, 7/1000 around the guesses) cannot rule out chance, so they stay suggestions: 878 and 818 as "in" (in-dividus,
 in-utile, in-fini, mo-in-s), 1167 as "M.", 488 as "lus" (au p-lus tot, no. 42), 704 as "peu", and the spelling of
-La Vrilliere in no. 41.
+La Vrilliere in no. 41 (since 23 Dec 2026 only the first of its two places).
 
 Since 23 Dec 2026: 818 is *in* and 1167 is also *m* in the alphabetical key (image 22), so those places are table values
 and no longer guesses; 488 in no. 42 is now a one-digit slip (485 *lu*, below). 878 as *in* (three places in no. 38, one
@@ -83,9 +83,10 @@ in no. 39) and 704 as *peu* stay guesses: 878 for 818 is one digit, but those pl
 New guesses, written `{number value}` and not counted as read because the group is a whole word or the correction is more
 than one digit: no. 38 and 39 `{410 La Haye}` (419; both letters open "1047 410 89 1121 1100", La Haye le quinze juillet,
 and no. 40 writes 419 La Haye in the same place), no. 38 `pro{107 po}se` (1007, a 0 left out), no. 39 `{346 vingt}` (348),
-`{410 Je}` (412), `{695 votre}` (697), no. 41 `l'{525 honneur}` twice (825), `{1006 Il}` (1016), `{350 croire}` (250),
-`{134 vous}` (1034), `{196 donne}nt` (1096), `{1026 second}` (1028), `{945 parce qu'}` (985), `{26 là}` (28), no. 42
-`{841 la} grément` (481 with its digits transposed; it explains the missing a of *l'agrément*).
+`{410 Je}` (412), `{695 votre}` (697), no. 41 `{1006 Il}` (1016), `{350 croire}` (250),
+`{134 vous}` (1034), `{196 donne}nt` (1096), `{1026 second}` (1028), `{26 là}` (28), no. 42
+`{841 la} grément` (481 with its digits transposed; it explains the missing a of *l'agrément*). 525 for *honneur* (twice) and 945 for *parce qu'* in no. 41
+were on this list too, until they were read 825 and 985 the same day (section "Strict count and the class of no. 41").
 
 ## Transcription doubts
 
@@ -96,6 +97,10 @@ The contributor's checks on the image are his (AI readings); the unchecked ones 
 - `1167` (key image 24, nos. 38 and 41 "M.") - read: `{1167 M.}` guess; checked: image, decode; the table gives "est,es", the writer seems to use it for M. (1166 is m). Image 22 has 1167 twice, under m (70, 295, 769, 1167) and under "est, es" (AI reading, 22 Dec 2026), so *M.* has support in the key. Since 23 Dec 2026 the key table gives `1167 est,es,m` and *M.* is read as a table value.
 - `488` (key image 18, no. 42 "au p[lus] tot") - read: `{+lu}` (since 23 Dec 2026, a one-digit slip for 485 lu); was a guess; checked: image, decode; the table gives "Louis", the context wants "plus".
 - `770` (key image 18, no. 42 "autori[770]") - read: zé (since 23 Dec 2026, with 809 a one-digit slip for 803 i); was unread; checked: image, decode; the key file marks 770 "zé?".
+- `985` (no. 41 page 3 line 8 group 5, running number 223) - read: 985 *parceque* (since 23 Dec 2026; was filed 945 *idée*); checked: image, decode; Daniel Bourdeau on an enlarged crop, A. Beling and B. Dudout's transcription the same on 7 Dec; crop `slips/no41_985_parceque.jpg`.
+- `287` (no. 41 page 5 line 10 group 2, running number 393) - read: 287 *li* (since 23 Dec 2026; was filed 267 *re*); checked: image, decode; Daniel Bourdeau on an enlarged crop, B. Dudout by eye and A. Beling the same on 7 Dec; crop `slips/no41_287_vrilliere.jpg`.
+- `825` (no. 41 page 7 line 8 group 6 and page 9 line 4 group 5, running numbers 545 and 674) - read: 825 *honneur* (since 23 Dec 2026; was filed 525 *es*); checked: image, decode; Daniel Bourdeau on enlarged crops, A. Beling and B. Dudout's transcription the same on 7 Dec; crops `slips/no41_825_honneur_p7.jpg` and `slips/no41_825_honneur_p9.jpg`.
+- `874` (no. 41 page 10 line 6 group 7, running number 773, *capacité*) - read: 874 as filed, one digit from 878 *ca*; checked: image, decode; compared on 23 Dec 2026 by Claude on the crop `slips/no41_874_capacite.jpg` with the 4 of 14 and the 8 of 818, 287 and 1028, the last figure has the form of the 8; B. Dudout's transcription also has 878 (by eye B. Dudout was asked only about the first figure). Not changed, because no new person's look was made; the word counts as read either way.
 
 ## A third, independent transcription compared (issue #1342, Brice Dudout, 7 Dec 2026)
 
@@ -163,7 +168,7 @@ holds as filed (key image 24, the five transcriptions, decrypts, readings and tr
 - Not re-derived here: the image checks, the shuffle control, and the contributor's repository state (fetched file by file from the
   commit). All checks of the images, the contributor's, A. Beling's and B. Dudout's apart from the nine places, were made with AI.
 
-(Superseded on 23 Dec 2026: no. 41 is read in part, see "Strict count and the class of no. 41".)
+(Counts superseded on 23 Dec 2026: no. 41 has 0.951 on the strict count, see "Strict count and the class of no. 41".)
 
 **What this changes:** the class. No. 39 (0.942 to 0.975) and no. 41 (0.934 to 0.954) now clear the owner's bar by words, so by the
 ruling of 6 Dec that every document must clear it, the target is read. No. 41 stands 0.004 over the bar; if B. Dudout's four
@@ -210,7 +215,7 @@ corrected groups spell the word, the slip seen on the image). Marked `{+x}` in t
 | 40 | page 2 line 1 (176 left) | 463 173 | 433 che + r | *cher* | 463, the middle figure is the writer's 6 | `slips/no40_463_173_cher.jpg` |
 | 40 | page 2 line 8 (176 left) | 1160 | 1180 peu (+ vent) | *peuvent* | 1160, a clear 6 | `slips/no40_1160_peuvent.jpg` |
 | 41 | page 1 lines 6-7 (178) | 213 818 | 913 jo + 818 in | *rejoindre* | 213 at the end of line 6, 818 at the start of line 7 | `slips/no41_213_818_rejoindre.jpg` |
-| 41 | page 10 line 6 (183 left) | 874 | 878 ca | *capacité* | 874 as filed and as read by G. Fagerlind, the first figure rewritten as 8; B. Dudout by eye and A. Beling read 878 (41/773, issue #1342), which would be a transcription error and no slip | `slips/no41_874_capacite.jpg` |
+| 41 | page 10 line 6 (183 left) | 874 | 878 ca | *capacité* | 874 as filed and as read by G. Fagerlind, the first figure rewritten as 8; B. Dudout's transcription and A. Beling have 878 (41/773, issue #1342; by eye B. Dudout was asked only about the first figure), which would be a transcription error and no slip | `slips/no41_874_capacite.jpg` |
 | 42 | page 1 line 7 (185) | 809 770 | 803 i + 770 zé | *autorizé* | 809, a clear 9 | `slips/no42_809_770_autorize.jpg` |
 | 42 | page 2 line 4 (186 left) | 810 488 714 814 | 810 p + 485 lu + to + t | *plutôt* | 488, two clear 8s | `slips/no42_810_488_plutot.jpg` |
 
@@ -231,31 +236,47 @@ The README bar takes a guess `{number value}` as a hole; `v10_relabel.py` does n
 | 38 | 752 of 771 | 0.975 |
 | 39 | 337 of 344 | 0.980 |
 | 40 | 228 of 230 | 0.991 |
-| 41 | 641 of 678 | 0.945 |
+| 41 | 646 of 679 (641 of 678 before the four places below) | 0.951 (0.945) |
 | 42 | 79 of 81 | 0.975 |
-| all | 2037 of 2104 | 0.968 |
+| all | 2042 of 2105 (2037 of 2104) | 0.970 (0.968) |
 
 Rules: words split at spaces and apostrophes; `{+x}` slips read; the nulls after the end mark, the notes
 and the "(chiffre marq. la table)" and "(nul)" marks left out; a group in brackets is one hole, whatever its value.
 
 No. 41: `{507 ae}quis` (*acquis*) and `{163 bo 758 v 50 des: boudez}` are read, because the table values spell them. Without the first
-eight groups, if they are nulls (not known), the letter would be 641 of 670 = 0.957.
+eight groups, if they are nulls (not known), the letter would be 646 of 671 = 0.963 (before the four places: 641 of 670 = 0.957).
 
-**Decision of 23 Dec 2026 (Daniel Bourdeau): no. 41 is read in part.** It was taken in two steps. The review of PR #3325 had counted 690 of
+**Decision of 23 Dec 2026 (Daniel Bourdeau): no. 41 is read.** It was taken in three steps. The review of PR #3325 had counted 690 of
 724 = 0.953, with `v10_relabel.py` and the guesses as holes, and on that figure no. 41 was first kept as read. That script takes a few names in
 unread groups as words ("Hollande" in the opening) and counts the nulls at the end. The count above, made at the write-up and confirmed
-by a second recount, gives 0.945, under the bar, and the decision was changed. So the target is read in part, and stays open.
+by a second recount, gives 0.945, under the bar, and the decision was changed to read in part.
 
-Not done: the 878-as-*in* places and the other whole-word guesses were not looked at on the images; the image checks
+Third step, the same day: Daniel Bourdeau looked at enlarged crops of four places of no. 41, cut from the full-size Alvin TIFFs (images 179, 180,
+181 and 182, right pages) and set next to clear figures 4, 5, 6 and 8 by the same writer, and read an 8 at all four:
+
+| running number | place | filed | read | value |
+|---|---|---|---|---|
+| 223 | page 3 line 8 group 5 (179) | 945 idée | 985 | *parceque* |
+| 393 | page 5 line 10 group 2 (180) | 267 re | 287 | *li*, in the second *Vrilliere* (287 263 74) |
+| 545 | page 7 line 8 group 6 (181) | 525 es | 825 | *honneur* |
+| 674 | page 9 line 4 group 5 (182) | 525 es | 825 | *honneur* |
+
+This was not a blind reading: Claude chose the crops and had said beforehand that it saw an 8. B. Dudout and A. Beling had the same four
+groups on 7 Dec (issue #1342; Dudout read 393 by eye, the other three stand in his transcription made with AI agents; Beling worked with AI agents). The four groups are changed
+in the transcription, and the words are table values now. Counted by the same script: 33 holes in 679 words, 646 read, 0.951 (one word more in all,
+because *parce qu'* splits in two where the guess was one hole). So no. 41 just clears the bar (645 words would be 0.9499), and all five letters are read.
+Groups, by the contributor's way of counting: (915 - 22 - 19) of 915 = 95.5% (was 95.0%).
+
+Not done: the 878-as-*in* places and most other whole-word guesses were not looked at on the images; the image checks
 above are by one person with an AI model (Claude), and the crops are given so that they can be checked.
 
 ## Remaining gaps
 
-- No. 41: 22 unread groups, and guesses, 29 holes among the 670 words after the opening; four more words would bring the letter over 95% if the eight opening groups count. First places to look at: 'Vrilliere' (twice), where 987 and 267 are each one digit from 287 li, and 975 one digit from 675 ri - blocker: workable; the second Vrilliere (267), 525 twice and 945 were read 287, 825 and 985 in issue #1342 but not applied, the first Vrilliere was not looked at; the full-size Alvin TIFFs of F 525 download without the bot check.
-- Nos. 38 and 39: 878 as in (three places in no. 38, one in no. 39), one digit from 818 in; and the other whole-word guesses (410, 346, 525, 350 and others) - blocker: workable; not looked at on the images; same files.
+- No. 41: 22 unread groups, and guesses, 25 holes among the 671 words after the opening. First places to look at: the first 'Vrilliere' (page 3 line 1), where 987 is one digit from 287 li and 975 one digit from 675 ri, and 1026 as second (page 3 line 8), one digit from 1028 - blocker: workable; an AI look on 23 Dec 2026 (image 179) sees 975 and 987 in the first Vrilliere as filed, and 1028, not 1026; no person has checked these, and nothing was changed; the full-size Alvin TIFFs of F 525 download without the bot check.
+- Nos. 38 and 39: 878 as in (three places in no. 38, one in no. 39), one digit from 818 in; and the other whole-word guesses of these letters (410, 346 and others) - blocker: workable; not looked at on the images; same files.
 - Nos. 38-40 and 42: 14, 2 and 2 unread groups in nos. 38, 39 and 40; in no. 42, 812 unread and 841 a guess (481 la with its digits transposed) - blocker: workable; the group on the page and its table entry have not both been checked on the images.
 - Key table image 24: read by AI readers only; 11 values corrected on 7 Dec 2026 and 4 on 23 Dec 2026 from image 22; 9, 761 and 1104 agree with image 22 only per A. Beling - blocker: workable; a person can check the table on the full-size TIFFs of F 474, images 22 and 24.
-- Letter transcriptions: 25 of the 40 places where the contributor's and B. Dudout's transcriptions differ left unchanged; four of B. Dudout's person readings not applied (38/654, 38/1016, 41/81, 41/773); 40/2 open; no. 42 line 12 group 6 (783 or 785) - blocker: workable; to be settled on the full-size TIFFs.
+- Letter transcriptions: 20 of the 40 places where the contributor's and B. Dudout's transcriptions differ left unchanged (25 until five in no. 41 were changed on 23 Dec 2026: 60, 223, 393, 545, 674); four of B. Dudout's person readings not applied (38/654, 38/1016, 41/81, 41/773); 40/2 open; no. 42 line 12 group 6 (783 or 785) - blocker: workable; to be settled on the full-size TIFFs.
 - DECODE records R5156-R5168 (F 474) not seen, and F 527 not checked for a further table - blocker: workable; records and volume to be opened.
 - No. 41, the first eight groups (1040, 73, 88, 143, 97, 1014, 37, 886): nulls or a preamble, with no mark to separate them - blocker: no-key-material; the table gives values that make no sentence, and nothing in the key says that a letter may open with nulls.
 - Correspondance politique, Suede, 1768-71 (foreign ministry, Paris): possible clear copies or code books, not seen - blocker: needs-physical-access; not found online.
@@ -264,11 +285,11 @@ above are by one person with an AI model (Claude), and the crops are given so th
 
 The full-size TIFF files of F 525 (images 167-186) and F 474 (images 18, 22, 24) download from Alvin without the bot check.
 
-1. No. 41, four words already read otherwise in issue #1342 (7 Dec 2026) and left unchanged: 393 filed 267, read 287 (*li*, second *Vrilliere*) by B. Dudout by eye and by A. Beling; 545 and 674 filed 525, 825 (*honneur*), and 223 filed 945, 985 (*parceque*), in B. Dudout's transcription and A. Beling's reading. If a person confirms them, no. 41 has 645 of 678, 0.951. Then the first *Vrilliere*: is 987 written 287, and 975 written 675 (*ri*)?
+1. The first *Vrilliere* of no. 41 (page 3 line 1, image 179): the page has 975 and 987 where the word needs 675 (*ri*) and 287 (*li*), as seen by Claude on
+   23 Dec 2026. Are they the writer's slips? And 1026 (page 3 line 8): Claude sees 1028 (*second*), the last figure like the 8 of 1018. A person should look at both.
 2. The 878 places in nos. 38 and 39: 878 or 818 (*in*)?
-3. The other unread groups and guesses of no. 41 on the images (images 178-184), then those of nos. 38-40 and 42. Four more words bring no. 41
-   to 645 of 678, 0.951.
-4. A person checks the table of image 24 against images 22 and 24, and settles the 25 differing letter places.
+3. The other unread groups and guesses of no. 41 on the images (images 178-184), 874 or 878 in *capacité* (image 183) among them, then those of nos. 38-40 and 42.
+4. A person checks the table of image 24 against images 22 and 24, and settles the 20 differing letter places still unchanged.
 5. DECODE R5156-R5168 and F 527.
 
 ## Escalation
@@ -278,7 +299,7 @@ The full-size TIFF files of F 525 (images 167-186) and F 474 (images 18, 22, 24)
 - [x] known-keys - no Choiseul-Beylon key in this repository, on DECODE (searched `Beylon`, `Gustavianska`) or in Lasry's list; the F 474 tables were found by the contributor.
 - [x] print - Geffroy, Gustave III et la cour de France (1867) searched: Beylon at I, 135-136 and 335, no printed text of these letters.
 - [x] key-rebuild - not applicable: the key was found whole in F 474 and matched, and the remaining unread groups are table values that the text does not fix; no annealing was run on the letters (the 18 Nov 2026 key-less attack failed its control).
-- [ ] retry - the F 474 key gives all five letters at 94.5% or more by words; the unread groups and guesses have not been tried again on the images (Open avenues, above).
+- [ ] retry - the F 474 key gives all five letters at 95.1% or more by words; four places of no. 41 were settled on the images on 23 Dec 2026, the other unread groups and guesses have not been tried again on the images (Open avenues, above).
 
 ## Files
 
@@ -289,7 +310,7 @@ The full-size TIFF files of F 525 (images 167-186) and F 474 (images 18, 22, 24)
 - `reading_no38.md` ... `reading_no42.md`, `translation_no38.md` ... `translation_no42.md`: the readings with their
   holes, and the English translations with the same holes.
 - `slips/`: crops of the letter images (Alvin 270080, Uppsala University Library; the manuscript is out of copyright, use of the images follows the terms on Alvin) at each one-digit slip
-  counted as read, 23 Dec 2026.
+  counted as read, and at the four places of no. 41 that Daniel Bourdeau checked (`no41_985_...`, `no41_287_...`, `no41_825_..._p7`, `..._p9`), 23 Dec 2026.
 
 ## Tools and limits
 

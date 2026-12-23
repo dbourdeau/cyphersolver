@@ -29,8 +29,8 @@ def mechanical():
         if l[:1] != 'L':
             continue
         for w in l.rstrip('\n').partition(' ')[2].split():
-            if w == 'V.E.':
-                words.append([(None, 'V.E.')]); continue
+            if w in ('V.E.', 'S.'):
+                words.append([(None, w)]); continue
             word = []
             for t in re.findall(r'\[[^\]]*\]|.', w):
                 if t.startswith('['):

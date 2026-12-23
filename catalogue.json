@@ -80063,18 +80063,18 @@
   },
   {
    "id": 2631,
-   "open": "A second reader on the DECODE images of the slips and f. 48r; measured word shares; the other two slips of R5498; the third word sign of the key.",
-   "known": "R5495 read in part (cotta1453, Beling, frozen test passed). R5496, R5497, R5498 upper slip, R5499 and R5507 read by Jakub Frąckiewicz (issue #2552, 16 Dec 2026) with the Cotta key of f. 48r and proposed key corrections; recorded in targets/cotta1453 as a proposal, not counted; one AI-assisted reader, images not checked.",
+   "open": "A second reader on the DECODE images of the five slips and f. 48r; measured word shares; the other two slips of R5498; the third word sign of the key.",
+   "known": "The family's key is Pietro Cotta's of 8 March 1453 (Cremona, Albertoni 97 f. 48r): R5495 (cart. 1598 no. 21), deciphered with it in part (57 of 62 words, frozen test passed), is written up at cotta1453 and removed from this entry on 19 Dec 2026. R5496, R5497, R5498 upper slip, R5499 and R5507 were read by Jakub Frąckiewicz (issue #2552, 16 Dec 2026) with the same key and proposed key corrections; recorded in targets/cotta1453 as a proposal, not counted; one AI-assisted reader, images not checked.",
    "counted": true,
    "year": 1450,
    "date": "15th century (DECODE placeholder 1450)",
-   "title": "Sforza chancery letters in cipher, ASMi Carteggio Sforzesco cart. 1598, sign family D (6 records)",
+   "title": "Sforza chancery letters in cipher, ASMi Carteggio Sforzesco cart. 1598, sign family D (5 records; R5495 read in part and removed)",
    "correspondents": "unknown",
    "place": "unknown",
    "language": "Italian",
    "region": "Italy",
    "period": "15th century",
-   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 (cart. 1591 where marked), nos. 21, 22, 23, 24, 25, 33 (DECODE R5495, R5496, R5497, R5498, R5499, R5507)",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 (cart. 1591 where marked), nos. 22, 23, 24, 25, 33 (DECODE R5496, R5497, R5498, R5499, R5507)",
    "folio_note": "Sign hand: lambda, 3, bz ligature, L with dot, triple circle ooo, pi, double-bar =, phi. Short letters and slips; R5498 is three slips.",
    "cls": "A",
    "status": "Split from catalogue 1311 on 14 Nov 2026 (targets/sforza1598/): the 110 cart. 1598/1591 cipher records are not one cipher. Grouped here by sign hand on 110-dpi text strips of the DECODE PDFs; R5481, R5483, R5494, R5525, R5552, R5557, R5566, R5569, R5578 are clear or nearly clear leaves and are left out; the groups are a proxy for keys, not proven keys, and may split further once a key sheet is matched. DECODE: status N/A, no metadata, no decipherment on the leaves.",
@@ -80086,10 +80086,6 @@
    "verify": "Pool and solve; frequent groups (22 ooo, 3 phi L) look like word signs.",
    "links": [
     {
-     "label": "DECODE R5495",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/5495"
-    },
-    {
      "label": "DECODE R5496",
      "href": "https://de-crypt.org/decrypt-web/RecordsView/5496"
     },
@@ -80100,13 +80096,20 @@
     {
      "label": "DECODE R5498",
      "href": "https://de-crypt.org/decrypt-web/RecordsView/5498"
+    },
+    {
+     "label": "DECODE R5499",
+     "href": "https://de-crypt.org/decrypt-web/RecordsView/5499"
+    },
+    {
+     "label": "DECODE R5507",
+     "href": "https://de-crypt.org/decrypt-web/RecordsView/5507"
     }
    ],
    "seen": "image",
    "source": "DECODE Venice/Milan sweep",
    "prior_art": "open (checked 28 Oct 2026: CATALOGUE.md cat. 292 note; no published readings found)",
    "decode_ids": [
-    5495,
     5496,
     5497,
     5498,
@@ -80140,7 +80143,9 @@
     "key_in_volume": "cart. 1598 key sheets (93 DECODE key records, list in targets/sforza1598/list1598.json); not yet matched to this family."
    },
    "repository": "asmi",
-   "scored": "vetted"
+   "scored": "vetted",
+   "outcome": "attempted, open",
+   "as_of": "2026-12-19"
   },
   {
    "id": 2632,
@@ -84509,74 +84514,6 @@
    "repository": "bnf"
   },
   {
-   "id": 2839,
-   "counted": true,
-   "year": 1584,
-   "period": "1560-1589",
-   "language": "French",
-   "region": "France",
-   "cls": "A",
-   "source": "Gallica SRU in Chrome (arks), openapi.bnf.fr IIIF images viewed, 15 Nov 2026 (research/sweep_2026-11-15_gallica_omont_wave6/)",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "access": "online",
-   "ark": "",
-   "prior_art": "Tomokiyo \"French ciphers during the Reigns of Charles IX and Henry III\" (henryiii.htm) names this folio under a reconstructed cipher but gives no reading of this text; not in GL.htm, the DECODE dumps or the repo (known.py)",
-   "score_note": "Scored on the Gallica images (openapi.bnf.fr IIIF), 15 Nov 2026",
-   "importance": 4,
-   "solvability": 4,
-   "difficulty": 2,
-   "date": "March 1584",
-   "title": "Hautefort to Villeroy (Grenoble, March 1584): cipher letters with a clear closing, BnF fr. 15567 ff. 158-164",
-   "correspondents": "Hautefort (per Omont and Tomokiyo, who identifies him with Jean de Bellievre) -> Nicolas de Neufville, seigneur de Villeroy (address on f. 159v, seen on the image 3 Dec 2026; was Pomponne de Bellievre)",
-   "place": "Grenoble",
-   "shelfmark": "BnF, Manuscrits, Francais 15567 ff. 158-164 (Gallica ark btv1b90639282, views 164-170)",
-   "folio_note": "ff. 158-161 are wholly or mostly cipher (full pages, two sign alphabets), with a clear closing \"de Grenoble ... mars 1584\"; ff. 162-164 mix clear text with cipher passages; about six pages of cipher in all",
-   "status": "Seen on the images: several pages of sign cipher; Tomokiyo reconstructs \"Hautefort's Cipher\" from f. 158, f. 160 (and f. 207 of fr. 15568) using partial interlined decipherment, no full reading.",
-   "why": "Six or more pages of cipher from one hand with a table reconstructed in print: the largest unread block of these volumes.",
-   "verify": "Check whether the interlined words on ff. 158 and 160 are more than a few; test Tomokiyo's Hautefort table on ff. 159-161.",
-   "links": [
-    {
-     "label": "Gallica fr. 15567",
-     "href": "https://gallica.bnf.fr/ark:/12148/btv1b90639282"
-    },
-    {
-     "label": "Tomokiyo, French ciphers (Henry III)",
-     "href": "https://cryptiana.web.fc2.com/code/henryiii.htm"
-    }
-   ],
-   "scored": "vetted",
-   "vetting": {
-    "date": "2026-11-15",
-    "by": "claude session 15 Nov 2026 (Claude Sonnet 5.5), Omont wave 6 Chrome/Gallica pass",
-    "seen": {
-     "kind": "scan",
-     "where": "Gallica fr. 15567, ark btv1b90639282, IIIF views 164-170 (f. 158-164), viewed 15 Nov 2026 (700-px sheets, view 165-168 and 170 and view 29 at 1400 px)",
-     "extent": "ff. 158-161: about six pages wholly or mostly cipher (two sign alphabets); ff. 162-164 cipher passages inside clear letters",
-     "cipher": "Sign cipher seen over several full pages; the letter closes in clear \"de Grenoble ... mars 1584\". No decipherment visible on or beside the cipher pages at 700 px; Tomokiyo reports partial interlined decipherment on ff. 158 and 160 (a few words, to reconstruct the table)."
-    },
-    "prior_art": {
-     "decode": "known.py plus the DECODE dumps (views.jsonl, views_b, views_c) and the Cryptoole snapshot, 15 Nov 2026: no record for fr. 15566-15572 outside the Matignon/Mayenne 1586 leaves of fr. 15571-15572 (other folios); the dumps are partial, so \"not on DECODE\" is as far as they go.",
-     "tomokiyo": "Tomokiyo, \"French ciphers during the Reigns of Charles IX and Henry III\" (cryptiana.web.fc2.com/code/henryiii.htm, fetched 15 Nov 2026): reconstructs the cipher tables named below from this volume but prints no reading of this text.",
-     "lasry": "Lasry's list GL.htm (cryptiana.web.fc2.com/code/GL.htm, fetched 15 Nov 2026, grepped for 15567, 15568, 15571, Bellievre, Hautefort): no entry. His one entry in this run of volumes is fr. 15566 f. 50, a different leaf.",
-     "edition": "No edition of the Bellievre papers for 1584-85 is known; Omont (Catalogue des manuscrits francais, Ancien Saint-Germain I, 1898) only lists the folios.",
-     "literature": "Web searches 15 Nov 2026 (Bellievre, Hautefort, Matignon cipher 1584, fr. 15567/15568): only Tomokiyo and the Lasry-Tomokiyo-Biermann Mary Stuart papers, unrelated."
-    },
-    "key_check": "Only the Tomokiyo table (key_held). Not tested. The interlined words on ff. 158/160 are the partial per-word reading he used for the table, not a full decipherment.",
-    "key_held": "Tomokiyo's reconstructed \"Hautefort's Cipher\" (from ff. 158, 160 of this volume and f. 207 of fr. 15568), an image on his page; not tested here.",
-    "duplicates": "known.py \"15566\", \"15567\", \"15568\", \"15571\", \"Bellievre\", \"Hautefort\" (15 Nov 2026): the folios are in no ledger; fr. 15571/15572 hits are other leaves (Matignon Cipher-3 f. 179, Mayenne-Forget, Camus etc., catalogue item 12), and the 1580 Bellievre items are fr. 15906. Same cipher as lead 2841 (fr. 15568 ff. 207-208) per Tomokiyo: kept separate (different volume and pages).",
-    "verdict": "open"
-   },
-   "repository": "bnf",
-   "as_of": "2026-12-03",
-   "reserved": {
-    "by": "minimumnz",
-    "since": "2026-12-11",
-    "until": "2026-12-25",
-    "kind": "claim"
-   }
-  },
-  {
    "id": 2840,
    "counted": true,
    "year": 1584,
@@ -84636,74 +84573,6 @@
     "verdict": "open"
    },
    "repository": "bnf"
-  },
-  {
-   "id": 2841,
-   "counted": true,
-   "year": 1584,
-   "period": "1560-1589",
-   "language": "French",
-   "region": "France",
-   "cls": "A",
-   "source": "Gallica SRU in Chrome (arks), openapi.bnf.fr IIIF images viewed, 15 Nov 2026 (research/sweep_2026-11-15_gallica_omont_wave6/)",
-   "seen": "image",
-   "as_of": "2026-12-03",
-   "needs_archive_scan": "no",
-   "access": "online",
-   "ark": "",
-   "prior_art": "Tomokiyo \"French ciphers during the Reigns of Charles IX and Henry III\" (henryiii.htm) names this folio under a reconstructed cipher but gives no reading of this text; not in GL.htm, the DECODE dumps or the repo (known.py)",
-   "score_note": "Scored on the Gallica images (openapi.bnf.fr IIIF), 15 Nov 2026",
-   "importance": 4,
-   "solvability": 4,
-   "difficulty": 2,
-   "date": "Apr-Dec 1584 (day not read)",
-   "title": "Letter in Hautefort's cipher (per Tomokiyo), six pages of cipher, BnF fr. 15568 ff. 207r-209v",
-   "correspondents": "Hautefort (per Omont and Tomokiyo) -> Nicolas de Neufville, seigneur de Villeroy (address on f. 210v, seen on the image 3 Dec 2026; was Pomponne de Bellievre)",
-   "place": "unknown",
-   "shelfmark": "BnF, Manuscrits, Francais 15568 ff. 207r-209v (Gallica ark btv1b9063927n, views 215-218; f. 210v, view 219, address)",
-   "folio_note": "ff. 207r-209r (views 215-217): five pages entirely in cipher, about 25 lines each (26, 26, 25 and 25 lines on ff. 207r, 208r, 208v and 209r in targets/hautefort1584/f207-209/), no clear text on the leaves; f. 209v (view 218 left): nine more cipher lines, the end of the letter (\"pl|us\" across the turn); f. 210r blank but for faint notes; f. 210v (view 219 left): the address, upside down, \"A Monsieur. / Monsieur de Villeroy Con[seill]er du Roy / en son Conseil d'Estat et premier / Secret[ai]re de ses comandements\", with seal marks (reported in issue #1162; seen on the IIIF image 3 Dec 2026). Corrected 2 Dec 2026 (was \"ff. 207-208, views 215-216, two full pages\"; targets/hautefort1584 NOTES, Catalogue corrections, 27 Nov 2026).",
-   "status": "Seen on the images: two full pages of sign cipher; Tomokiyo says f. 207 uses Hautefort's Cipher, no reading given. 2 Dec 2026: the letter runs to f. 209v (targets/hautefort1584, read in part, status in progress); issue #1162 reports a transcription and reading of f. 209v and an address on f. 210v to \"Monsieur de Villeroy ... premier Secretaire de ses comandemens\". 3 Dec 2026: the address on f. 210v was seen on the IIIF image (view 219) and reads to Villeroy; the recipient is corrected to Villeroy (decision by Daniel Bourdeau, issue #1162); the nine lines of f. 209v were seen and fit the reported reading line by line (targets/hautefort1584 NOTES).",
-   "why": "Two full pages in a cipher whose table is reconstructed on Tomokiyo's page: a direct test of that table.",
-   "verify": "Test the Hautefort table (fr. 15567 ff. 158, 160) on these pages.",
-   "links": [
-    {
-     "label": "Gallica fr. 15568",
-     "href": "https://gallica.bnf.fr/ark:/12148/btv1b9063927n"
-    },
-    {
-     "label": "Tomokiyo, French ciphers (Henry III)",
-     "href": "https://cryptiana.web.fc2.com/code/henryiii.htm"
-    }
-   ],
-   "scored": "vetted",
-   "vetting": {
-    "date": "2026-11-15",
-    "by": "claude session 15 Nov 2026 (Claude Sonnet 5.5), Omont wave 6 Chrome/Gallica pass",
-    "seen": {
-     "kind": "scan",
-     "where": "Gallica fr. 15568, ark btv1b9063927n, IIIF views 215-216 (f. 207-208), viewed 15 Nov 2026 (700-px sheet)",
-     "extent": "ff. 207-208: two full pages, about 36 lines each, entirely cipher",
-     "cipher": "Sign cipher seen over two full pages; no clear text on either leaf and no decipherment beside them (view 214 is a plain letter in another hand)."
-    },
-    "prior_art": {
-     "decode": "known.py plus the DECODE dumps (views.jsonl, views_b, views_c) and the Cryptoole snapshot, 15 Nov 2026: no record for fr. 15566-15572 outside the Matignon/Mayenne 1586 leaves of fr. 15571-15572 (other folios); the dumps are partial, so \"not on DECODE\" is as far as they go.",
-     "tomokiyo": "Tomokiyo, \"French ciphers during the Reigns of Charles IX and Henry III\" (cryptiana.web.fc2.com/code/henryiii.htm, fetched 15 Nov 2026): reconstructs the cipher tables named below from this volume but prints no reading of this text.",
-     "lasry": "Lasry's list GL.htm (cryptiana.web.fc2.com/code/GL.htm, fetched 15 Nov 2026, grepped for 15567, 15568, 15571, Bellievre, Hautefort): no entry. His one entry in this run of volumes is fr. 15566 f. 50, a different leaf.",
-     "edition": "No edition of the Bellievre papers for 1584-85 is known; Omont (Catalogue des manuscrits francais, Ancien Saint-Germain I, 1898) only lists the folios.",
-     "literature": "Web searches 15 Nov 2026 (Bellievre, Hautefort, Matignon cipher 1584, fr. 15567/15568): only Tomokiyo and the Lasry-Tomokiyo-Biermann Mary Stuart papers, unrelated."
-    },
-    "key_check": "Only the Tomokiyo table (key_held). Not tested.",
-    "key_held": "Tomokiyo's reconstructed \"Hautefort's Cipher\" (see lead 2839); not tested here.",
-    "duplicates": "known.py \"15566\", \"15567\", \"15568\", \"15571\", \"Bellievre\", \"Hautefort\" (15 Nov 2026): the folios are in no ledger; fr. 15571/15572 hits are other leaves (Matignon Cipher-3 f. 179, Mayenne-Forget, Camus etc., catalogue item 12), and the 1580 Bellievre items are fr. 15906. Same cipher as lead 2839 per Tomokiyo; different volume.",
-    "verdict": "open"
-   },
-   "repository": "bnf",
-   "reserved": {
-    "by": "minimumnz",
-    "since": "2026-12-11",
-    "until": "2026-12-25",
-    "kind": "claim"
-   }
   },
   {
    "id": 2843,
@@ -116440,7 +116309,7 @@
    "importance": 2,
    "solvability": 2,
    "difficulty": 4,
-   "folio_note": "Bischoff describes a cipher among later astronomical annotations at the end of the manuscript. He gives a tentative partial reading, including a possible date, and mentions an image of the second line only.",
+   "folio_note": "Bischoff describes a cipher among later astronomical annotations at the end of the manuscript. He gives a tentative partial reading, including a possible date, and reproduces the second line only (table, p. 25).",
    "why": "The date and astronomical context provide a way to check a reading of the remaining signs.",
    "status": "Only a tentative, partial reading is published. The remaining text is open and requires the complete manuscript image.",
    "verify": "Obtain the full annotation from Morbio 15 and compare it with the second-line illustration and tentative reading in Bischoff no. 74.",
@@ -116477,7 +116346,7 @@
      "decode": "The local DECODE metadata search for Morbio 15 and the Göttingen holding yielded no match for this entry.",
      "tomokiyo": "No Morbio 15 target in the local Cryptiana index or results for the exact shelfmark and Cryptiana.",
      "lasry": "The local Lasry index yields no match for the Morbio shelfmark or corresponding astronomical note.",
-     "edition": "Bischoff no. 74 prints a partial, uncertain reading and mentions a plate of the second line only. The readily available MGH offprint lacks that plate.",
+     "edition": "Bischoff no. 74 prints a partial, uncertain reading and mentions a plate of the second line only. The MGH PDF does include it: line 2 is at the bottom right of the table on p. 25 (PDF page 13), ten signs with the pattern 1231234 456 (corrected 22 Dec 2026).",
      "literature": "The modern collection catalogue and the inventory of Hoffmann’s working notes corroborate the collection and shelfmark context. No later transcription or sustained reading of the note was found."
     },
     "key_check": "No alphabet or key tied to Morbio 15 was located. The published fragments of the reading are possible cribs once the whole note can be inspected.",
@@ -411019,90 +410888,6 @@
    "scored": "vetted"
   },
   {
-   "id": 8703,
-   "counted": true,
-   "year": 1648,
-   "date": "22 January 1648",
-   "title": "Henrietta Maria’s enciphered letter in the Argyll papers, 22 January 1648",
-   "correspondents": "Queen Henrietta Maria to the marquess of Argyll (attributed from collection, address encrypted)",
-   "place": "Saint-Germain",
-   "language": "French",
-   "region": "France",
-   "period": "1611-1650",
-   "shelfmark": "Argyll papers, Inveraray, HMC VI, Argyll item 25, Maitland Club no. 34, pp. 41–42",
-   "folio_note": "Inspected both pages of the published facsimile, PDF pages 81–82. The first carries an encrypted address and mixed text. The second has the closing, place, date and signature.",
-   "cls": "B",
-   "status": "Page 41 shows groups of digits and single letters separated by colon-like marks, alternating with French words including “la verite”. Page 42 ends in clear French. No interlinear reading visible. No matching published reading located for HMC VI, Argyll item 25, Maitland Club no. 34, pp. 41–42 in web searches and checked Cryptologia and HistoCrypt metadata.",
-   "why": "The two inventories describe the same date and encoded address. Project #3994 concerns Newcastle and #1262 concerns letters from Argyll. The 1646 DECODE material in SP 106/10 has different dates.",
-   "importance": 2,
-   "solvability": 2,
-   "difficulty": 3,
-   "score_note": "A page of mixed cipher and clear text is available. The published facsimile needs a careful diplomatic transcription.",
-   "verify": "Consult HMC VI, Argyll item 25, Maitland Club no. 34, pp. 41–42. Check for attached readings. Transcribe the address and the mixed groups on p. 41, then compare symbol use with the 1646 household material.",
-   "source": "National Library of Scotland, Letters to the Argyll Family (Maitland Club, 1840), no. 34, pp. 41–42. HMC Sixth Report, Appendix, Argyll no. 25.",
-   "links": [
-    {
-     "label": "Maitland Club facsimile",
-     "href": "https://deriv.nls.uk/dcn23/8027/80270671.23.pdf#page=81"
-    },
-    {
-     "label": "HMC Sixth Report",
-     "href": "https://archive.org/details/reportofroyalcom06grea/page/612/mode/1up"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-12",
-    "by": "dbourdeau with Codex (GPT-6)",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://deriv.nls.uk/dcn23/8027/80270671.23.pdf#page=81",
-     "extent": "Inspected both pages of the published facsimile, PDF pages 81–82. The first carries an encrypted address and mixed text. The second has the closing, place, date and signature.",
-     "cipher": "Page 41 shows groups of digits and single letters separated by colon-like marks, alternating with French words including “la verite”. Page 42 ends in clear French. No interlinear reading visible."
-    },
-    "prior_art": {
-     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for HMC VI, Argyll item 25, Maitland Club no. 34, pp. 41–42.",
-     "tomokiyo": "No Cryptiana unsolved listing identified for HMC VI, Argyll item 25, Maitland Club no. 34, pp. 41–42.",
-     "lasry": "No Lasry key match identified for HMC VI, Argyll item 25, Maitland Club no. 34, pp. 41–42.",
-     "edition": "The Maitland Club reproduces the cipher on p. 41. The HMC prints an address ending 303, 13, 502. Neither notice supplies a reading of the message.",
-     "literature": "No matching published reading located for HMC VI, Argyll item 25, Maitland Club no. 34, pp. 41–42 in web searches and checked Cryptologia and HistoCrypt metadata."
-    },
-    "key_check": "The indexed 1646 household correspondence and Forster’s 1644 letter in Cryptiana do not establish a key for this 1648 letter. No key tested.",
-    "duplicates": "The two inventories describe the same date and encoded address. Project #3994 concerns Newcastle and #1262 concerns letters from Argyll. The 1646 DECODE material in SP 106/10 has different dates.",
-    "searches": [
-     {
-      "query": "National Library of Scotland, Letters to the Argyll Family (Maitland Club, 1840), no. 34, pp. 41–42. HMC Sixth Report, Appendix, Argyll no. 25.",
-      "result": "Page 41 shows groups of digits and single letters separated by colon-like marks, alternating with French words including “la verite”. Page 42 ends in clear French. No interlinear reading visible."
-     },
-     {
-      "query": "DECODE, HCPortal and Cryptoole | HMC VI, Argyll item 25, Maitland Club no. 34, pp. 41–42, Queen Henrietta Maria to the marquess of Argyll (attributed from collection, address encrypted), 22 January 1648",
-      "result": "No corresponding DECODE record found by reference and names in the list or saved views for HMC VI, Argyll item 25, Maitland Club no. 34, pp. 41–42. No matching portal record found."
-     },
-     {
-      "query": "Cryptiana and Lasry | HMC VI, Argyll item 25, Maitland Club no. 34, pp. 41–42, Queen Henrietta Maria to the marquess of Argyll (attributed from collection, address encrypted), 22 January 1648",
-      "result": "No Cryptiana unsolved listing identified for HMC VI, Argyll item 25, Maitland Club no. 34, pp. 41–42. No Lasry key match identified for HMC VI, Argyll item 25, Maitland Club no. 34, pp. 41–42."
-     },
-     {
-      "query": "HMC VI and related records | HMC VI, Argyll item 25, Maitland Club no. 34, pp. 41–42",
-      "result": "The Maitland Club reproduces the cipher on p. 41. The HMC prints an address ending 303, 13, 502. Neither notice supplies a reading of the message."
-     },
-     {
-      "query": "Argyll Henrietta Maria cipher 1648 deciphered 22 January letters Maitland decipherment",
-      "result": "No matching published reading located for HMC VI, Argyll item 25, Maitland Club no. 34, pp. 41–42 in web searches and checked Cryptologia and HistoCrypt metadata."
-     },
-     {
-      "query": "Project registers and issues | HMC VI, Argyll item 25, Maitland Club no. 34, pp. 41–42, Queen Henrietta Maria to the marquess of Argyll (attributed from collection, address encrypted), 22 January 1648",
-      "result": "The two inventories describe the same date and encoded address. Project #3994 concerns Newcastle and #1262 concerns letters from Argyll. The 1646 DECODE material in SP 106/10 has different dates."
-     }
-    ]
-   },
-   "repository": "unidentified",
-   "scored": "vetted"
-  },
-  {
    "id": 8704,
    "counted": true,
    "year": 1794,
@@ -546034,67 +545819,6 @@
    "repository": "polizeimuseum-dd"
   },
   {
-   "id": 11878,
-   "title": "Private cipher letter on a Dresden police teaching board of 1932, with the key but no decipherment",
-   "year": 1932,
-   "date": "1932",
-   "correspondents": "Not named (private persons)",
-   "place": "Unknown (board used by the Dresden police)",
-   "period": "1901-1950",
-   "shelfmark": "Dresden, Forum Polizeigeschichte Sachsen, inv. 14-20",
-   "folio_note": "Photograph or original of the letter beside the key; the writing is faint.",
-   "cls": "C",
-   "importance": 3,
-   "solvability": 4,
-   "difficulty": 2,
-   "status": "Ciphertext seen on the scan; key on the board, no decipherment there or in the record.",
-   "why": "A private message kept as a police teaching example; its text has never been given by the museum. Held: no reading is to be published without the maintainers' decision (PR #3177).",
-   "score_note": "Scored from the scan; a key application, limited by the faint writing.",
-   "verify": "Read from the full-size image (5956 x 4110) with the key; keep any living-person details out.",
-   "links": [
-    {
-     "label": "museum-digital record",
-     "href": "https://sachsen.museum-digital.de/object/10530"
-    }
-   ],
-   "access": "image",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "scored": "vetted",
-   "counted": true,
-   "language": "German",
-   "region": "Germany",
-   "source": "museum-digital search, 21 Dec 2026",
-   "vetting": {
-    "date": "2026-12-21",
-    "by": "Claude Opus 5.6 swarm, lane mss_museums",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "museum-digital Sachsen, record 10530, image opened 21 Dec 2026",
-     "extent": "One full page, about 35 short lines by eye.",
-     "cipher": "Small strokes, dots and hooks, one sign per letter with extra signs for ch, sch and st; pale on the photograph."
-    },
-    "prior_art": {
-     "decode": "DECODE harvest stored in the repository (list.json, 10,106 rows, and 2,444 detailed views) searched for Kriminal, Polizei, Dresden: 18 detailed views and 179 list rows for Dresden, those looked at being Saxon State Archive; none from this museum. The live DECODE site was not queried.",
-     "tomokiyo": "Cached copies of the Cryptiana unsolved pages searched for Kriminal, Polizei, Dresden: no entry. Other Cryptiana pages were not checked.",
-     "lasry": "Cached copy of GL.htm searched for Kriminal, Polizei, Dresden: no entry.",
-     "edition": "museum-digital record 10530 says the key is shown and the deciphered message is missing.",
-     "literature": "The same web search surfaced this record but no reading of the message."
-    },
-    "key_check": "Full sign alphabet on the board, established by Kriminalsekretär Karl Berger (55/32). Not applied here.",
-    "duplicates": "known.py on Forum Polizei and Kriminalmuseum found nothing.",
-    "searches": [
-     {
-      "query": "Kriminalistische Monatshefte November 1932 \"Geheimschrift\" nicht entziffert Seite 261 Dresden Kriminalmuseum Lehrtafel Lösung",
-      "result": "Returned the museum record for this board, without a reading."
-     }
-    ]
-   },
-   "hunt_lane": "mss_museums",
-   "repository": "polizeimuseum-dd"
-  },
-  {
    "id": 11879,
    "title": "Zacharitsas, deputy governor-general at Kozani, to the Ministry of Communications: telegram in the code \"Διοικητικόν 1922\"",
    "year": 1922,
@@ -561107,7 +560831,7 @@
    "importance": 3,
    "solvability": 3,
    "difficulty": 3,
-   "status": "Open as far as checked. The Bureau glossary in the same roll gives part of the groups; no translation found in the roll. The first part of 192/16 has a clear text of the time (PDF p. 832), and so has 245/16. Decoded, not read, in targets/vonigel1916 (PR #3354), in progress.",
+   "status": "Deciphered before this entry was made. The repository's copy of ww1ciphers.com had no match on 22 Dec 2026; the site itself was searched on 23 Dec 2026 with George Lasry's permission.",
    "why": "A German embassy-office code message of 1916 from the von Igel papers, part of whose code groups are identified in a Bureau of Investigation glossary in the same roll.",
    "score_note": "Partial key in the volume: the glossary (frames 1026-1030, copy 1336-1340) gives about 9 of 140 groups.",
    "verify": "Check the von Igel grand-jury exhibits and the M1085 rolls 259-261 for a typed translation before claiming a reading.",
@@ -561130,7 +560854,7 @@
    "seen": "image",
    "needs_archive_scan": "no",
    "scored": "vetted",
-   "counted": true,
+   "counted": false,
    "vetting": {
     "date": "2026-12-22",
     "by": "Claude Opus 5.6 swarm, lane nara_other",
@@ -561163,7 +560887,9 @@
     "key_in_volume": "Bureau of Investigation glossary of code groups, M1085 roll 260 frames 1026-1030 (copy 1336-1340): 38 of 156 groups"
    },
    "hunt_lane": "nara_other",
-   "repository": "nara"
+   "repository": "nara",
+   "outcome": "read elsewhere: deciphered by George Lasry in September 2026 and published in his WWI Cipher Repository (nara-rg65-m1085-r671-0028-unidentified); the first two thirds have a clear text of the time",
+   "known": "The code is the Satzbuch (SB2 page numbers). Read again without his work in targets/vonigel1916 (Brice Dudout, PR #3354, 23 Dec 2026); the readings agree in sense, with small differences."
   },
   {
    "id": 12076,
@@ -569266,6 +568992,62 @@
    },
    "hunt_lane": "wbh_d",
    "repository": "nara"
+  },
+  {
+   "id": 12180,
+   "counted": true,
+   "source": "Six medieval leads checked 22 Dec 2026 (research/sweep_2026-12-22_medieval_six)",
+   "seen": "catalogue",
+   "needs_archive_scan": "yes",
+   "prior_art": "open as far as checked (22 Dec 2026): known.py, Tomokiyo index and GL.htm (fetched 22 Dec 2026): no hit",
+   "cls": "C",
+   "importance": 2,
+   "solvability": 4,
+   "difficulty": 2,
+   "period": "unknown",
+   "correspondents": "none",
+   "title": "Italian medical recipes, partly in cipher (OeNB Cod. 3285, ff. 78v-81v)",
+   "year": 1634,
+   "date": "15th-17th century; probably after 1634",
+   "region": "Central Europe",
+   "place": "Vienna (repository)",
+   "language": "Italian",
+   "shelfmark": "OeNB, Sammlung von Handschriften und alten Drucken, Cod. 3285 (olim Rec. 1353), ff. 78v-81v",
+   "folio_note": "Paper, 81 leaves, 160 x 100 mm. Tabulae codicum II p. 253, item 5: '78b-81b. Formulæ medicinales, italicæ, partim cryptographice'. The item before it is a relation of the death of Wallenstein (1634).",
+   "status": "Not online. Catalogue: recipes partly in cipher; no key or decipherment noted.",
+   "why": "Clear Italian stands beside the cipher in short recipes, which gives strong cribs.",
+   "verify": "Wait for a digital copy; then date the hand and transcribe the cipher words with their clear context.",
+   "score_note": "Scored from the catalogue record only; the year is the earliest likely date, inferred from the item before",
+   "links": [
+    {
+     "label": "OeNB catalogue record AC13959812 (search)",
+     "href": "https://search.onb.ac.at/primo-explore/search?query=any,contains,AC13959812&tab=onb_hanna&search_scope=ONB_hanna&vid=ONB&lang=de_DE"
+    }
+   ],
+   "ark": "",
+   "access": "archive",
+   "scored": "vetted",
+   "vetting": {
+    "date": "2026-12-22",
+    "by": "claude session 22 Dec 2026 (Claude Opus 5.6), sweep_2026-12-22_medieval_six",
+    "seen": {
+     "kind": "not online",
+     "where": "ÖNB record AC13959812 (Primo and Alma SRU, 22 Dec 2026): no digital copy; Tabulae codicum II (1868), p. 253.",
+     "extent": "Up to four leaves, ff. 78v-81v (81 leaves, 160 x 100 mm); how much is in cipher is not stated.",
+     "cipher": "Catalogue text: '78b-81b. Formulæ medicinales, italicæ, partim cryptographice'. No key or decipherment is noted."
+    },
+    "prior_art": {
+     "decode": "known.py on the shelfmark and names, 22 Dec 2026 (local DECODE dumps, which are partial): not on DECODE as far as they go.",
+     "tomokiyo": "Tomokiyo's Cryptiana index (code/crypto.htm, fetched 22 Dec 2026): nothing on this item.",
+     "lasry": "Lasry's GL.htm list (fetched 22 Dec 2026, 184,922 bytes): nothing on this item.",
+     "edition": "No edition found; Tabulae codicum and the ÖNB record cite none.",
+     "literature": "Web search 22 Dec 2026 on the shelfmark and the recipes: nothing beyond the catalogue."
+    },
+    "key_check": "No key held or noted; not tested (not online).",
+    "duplicates": "known.py 'Cod. 3285' and 'Forteza' (22 Dec 2026): no hit.",
+    "verdict": "open"
+   },
+   "repository": "onb"
   }
  ]
 }

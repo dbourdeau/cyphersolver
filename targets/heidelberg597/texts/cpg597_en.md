@@ -1,17 +1,25 @@
-# Cod. Pal. germ. 597: the deciphered passages: English translation
+# Cod. Pal. germ. 597: the deciphered passages, English translation
 
-Translation (Claude Opus 5.5, 23 Oct 2026) of `texts/cpg597_decryption.md`, **excerpts only**: the passages whose
-plaintext the repository holds (Wattenbach 1869 for f. 1r and f. 6v; the 2014 Heidelberg catalogue for f. 93r; this
-project's check words). Wattenbach's plaintext of f. 5v is not in the repository; the recipe cipher, f. 9r ll. 7-12,
-the f. 6r glossary and f. 44v are unread. Words in [brackets] are as the catalogue brackets them. Early New High
-German.
+Translation (Claude Opus 5.6, 22 Dec 2026) of `cpg597_decryption.md`. The enciphered words of the other recipe leaves
+(`cpg597_recipe_cipher.md`) are single words and are not translated here.
 
-## Translation
-
-- f. 1r (Wattenbach): *This is an ABC, and we have made it new ourselves / abcdefghiklmnopqrſstuwschch and I / have
-  therefore set it all one after another, so that one should not understand that it is an alphabet.*
-- f. 6v (Wattenbach): *In the name of the Father and of the Son and of the Holy Ghost, I, a guilty man, thus begin
-  this book.*
-- f. 93r (catalogue 2014): *Note: we have tried that [in the sign] of the [Virgin]*
-- f. 11r line 4 and the 10v heading (key A): **niklas gank?icz** (a name; a modern pencil gloss on 11r reads
-  "= Niklas Gankwiz")
+- **f. 1r** (plaintext Wattenbach 1869): This is an ABC, and we have made it new ourselves, *abcdefghiklmnopqrsstuwschch*, and I have set it all together so that no one should understand that it is an alphabet.
+- **f. 2r** (struck): Note, thus I name and call each item and recipe as is now written below.
+- **f. 5v, preface**: Note, you should know that we have given cover names to all the items and recipes written below, as you will then find written below, so that I need not always write in hidden script.
+- **ff. 5v-6r, cover names**: Aqua fortis I call the sharp water. Sal ammoniac is called *sal*. The oil of sal ar[moniac] I call *nyczadar*. Common salt I call *sal aller*. Gold I call the yellow earth. Silver we call the white earth. Salt-stone is saltpetre. Green oil means vitriol. Verdigris means copper-green. Tartar means wine oil. Alkali means stone oil. Cinnabar means silver-red. Mountain green means green stone. Stone blue means azure. Glass-gall means glass stone. *Spisglas* (stibnite) means *monium*. Common sulphur is called mother of all, for it is a mother as ore is. The red mother is the red sulphur, and likewise any other by its colour.
+- **f. 6r, operations**: Dissolving means "carried over". Dissolved means that it melts away. Sublimed I call "lifted into the air". Coagulated means "dried". Congealed means "set". Fixed means "made eternal". *Wildhart* is mercury that is hard and has been sublimed dead.
+- **f. 6v** (plaintext Wattenbach 1869): In the name of the Father and of the Son and of the Holy Ghost, I, a guilty man, begin this book.
+- **f. 7r, box**: What is written hereafter, up to the stag, all that I found thus in the work, with the grace of the Holy Ghost, luckily and by grace.
+- **f. 7r, heading**: Note, a short record in memory of the work of Niklas Gankwicz.
+- **f. 9r**: The book was begun in Taurus, [14]26. Note, after the greyhound you will find all that can well be followed and worked. Now take the mercury that has risen dead three times and has also been sublimed with alum and with twice as much vitriol, and grind it with extracted glass-gall and also tartar, very often and very well, until you no longer hear it in the grinding, and let it dry again each time, as you will then know well how to do the same work.
+- **f. 9v**: ... ground and moistened it, then let it dry very well at the last. Note, and after that take lead.
+- **f. 10r**: If it is so that I follow it up with work, that it may turn out well, do this. Take the mercury that you have made into a calx, with no salt left in it, and dissolve it in aqua fortis. ... dissolve that silver (*luna*) a second time and then pour the two waters together into one vessel, and then pour in common water too ...
+- **f. 44v**: Note, after the stag you will find everything that is proved, lasting and good. Note, take saltpetre that is clear and clean and grind it very small, so that in the grinding you no longer feel or hear it.
+- **ff. 46v-47r**: Note, he also told and gave us this, and assured us solemnly that in all his days he had never before given it to any man nor taught it; and he says and holds that one should take good Venus (*venerem*, copper), as much as one can pour at one go, and that you should granulate it in the way you shall hear.
+- **f. 56r**: Note, as the masters say and write: what is not poured does not go in.
+- **f. 56v**: And one part then tinges three parts of quicksilver.
+- **f. 57r**: Note, know that you must have three receiving flasks, for there will be three waters that distil from it. The first water is white and is just like any other water; the second water, that comes after it, is yellow; and the third is red-brown. So remember to catch each one after the other in a separate flask. And know that the first water is called a water; the yellow is called the air; the third water, the red-brown, is called the fire; and the elixir stays lying at the bottom, and that is called the earth. So you have water, air and fire and earth, all four elements. Note, know also that the elixir should now have kept all the mercury with it, so that it should have lost no weight on account of the waters that have distilled from it.
+- **f. 57v**: ... that it will tinge to silver and to gold, and do it thus. Take the first two waters, that is the white and the yellow, which are air and water, put the two together in a flask; then take the elixir, which has now increased, take all of it and weigh it. If there was one mark of the elixir, it should now have become four marks in weight; divide these four marks with the balance and keep each two marks apart. ... And so it is ready, so that one part of the powder tinges sixteen parts of raw, living quicksilver to good fine silver. And when you want to tinge, put sixteen lot of mercury in a crucible, and when it grows hot and begins to smoke, pour one lot of the elixir into the crucible on the sixteen lot of mercury, and then blow on it, and thank God the Lord.
+- **f. 58r**: Note, know also that the water with which the elixir is to be washed, as is written above, should not be hot; it should be only as warm as a healthy person is in the body, and the master teaches this expressly; otherwise it would be spoiled. Know also that when with one part of the elixir you tinge sixteen parts to silver, that same tinged silver does not tinge any further; you must begin it afresh.
+- **f. 79ar**: Pea, *narb* (hasp or scar, meaning uncertain), three, two, four, morel, *elchs* (meaning unknown), fork, hook, *ortpant* (perhaps a scabbard chape), *palmitorium* (perhaps a schoolmaster's ferule), a q.
+- **f. 93r** (opening: 2014 catalogue): Note, we have tried it, that in the sign of the Virgin it is good to negotiate.

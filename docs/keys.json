@@ -1,5 +1,33 @@
 {
  "keys": [
+  {"id": "k-luo-g1556", "label": "Luo's cipher G (1556): syllabic cipher of Philip II and Juana of Austria's regency", "kind": "scholar's key", "by": "Wanruo Luo", "year": 1556, "found": 2025, "note": "Reconstructed table printed by Luo, Estudios Románicos 34 (2025), p. 112: a numeral base gives the vowel, a dot or stroke the consonant, with single-letter homophones, doubles, nulls and a nomenclator of Latin-looking words. The same system as Tomokiyo's Suárez de Figueroa cipher (1556) and Meister (1906) p. 217. Applied here with homophones from Tomokiyo, Meister and the panel (targets/philip1556/key_G.tsv)."},
+  {"id": "k-armylist-titlepage", "label": "Title page of the annual Army List (A List of the General and Field Officers, London, J. Millan), lines 1-29, as the Haldimand-Clinton spelling key (line, letter)", "kind": "contemporary key", "by": "Haldimand and the British commanders-in-chief at New York; page identified by Andrew Beling with AI agents, 12 Nov 2026", "year": 1782, "note": "Haldimand describes the line-letter rule in his key sheet (LAC MG21 B.147 pp. 402-405); the page is the 1778 edition's (Internet Archive listofgeneralfie00grea). Spells the 1779 and 1782 letters between New York and Quebec (targets/carleton1782/key/armylist_titlepage_1778.txt)."},
+  {"id": "k-carleton1782-codes", "label": "New York headquarters word codes of 1782, a code sheet in 24 letter columns (row-column, the column being the word's first letter), 174 codes rebuilt", "kind": "rebuilt here", "by": "cyphersolver (Andrew Beling, with AI agents)", "year": 1782, "note": "Rebuilt by aligning the ciphers of Clinton (22 Feb 1782) and Carleton (6 and 25 Sep 1782) with the clear copies kept at Quebec; frozen from the February letter, it predicted 55 of 58 codes of the 25 September letter. The sheet itself is not found (targets/carleton1782/key/word_codes.tsv)."},
+  {"id": "k-sanguszko1771", "label": "Key of Józef Sanguszko's sign cipher to his mother, 4 November [1768-1771]: about 30 signs for letters (targets/sanguszko1771/key/key_v2.json)", "kind": "rebuilt here", "by": "cyphersolver (AI agents)", "year": null, "note": "Rebuilt by aligning the signs of DECODE R7523 with the decipherment written above them at the time; built on lines C01-C07 and frozen, it reproduced lines C08-C13 (S 0.881, permuted keys at most 0.276; RFC 3161 stamp of 11 Dec 2026). v2 (19 Dec 2026, after the test) splits off g, a and ż signs on an image re-check. The catalogue 446 key (another Sanguszko letter) does not fit it."},
+  {
+   "id": "k-albertoni97-cotta1453",
+   "label": "Cipher key with Pietro Cotta, 8 March 1453, Cremona, ms. Albertoni 97 f. 48r (DECODE R2853, R9784)",
+   "kind": "archive key",
+   "by": "Milanese ducal chancery (register of keys, 1444-1466)",
+   "year": 1453,
+   "note": "Heading '1453 die 8 ... marcii / Zifra cum spect[abi]li petro cotta ducali consiliario' (new foliation f. 48r; the volume's index gives f. 47). Homophonic alphabet of two or three signs a letter, 11 word signs, a line of nulls, 60 vowel-consonant syllables and 28 names. Sign table read from the DECODE images here (targets/cotta1453/key_albertoni97_f48r.tsv); the header of word sign B03 is not legible at that resolution."
+  },
+  {
+   "id": "k-hm1648",
+   "label": "Henrietta Maria to Scotland, January 1648: syllables in order from 56, with letter numbers and signs",
+   "kind": "rebuilt here",
+   "by": "cyphersolver (OpenAI Codex, revised with Claude)",
+   "year": 1648,
+   "note": "63 signs with a value, one of them tentative; eight groups open. targets/hm1648/key.txt."
+  },
+  {
+   "id": "k-geheimschrift1932",
+   "label": "Secret signs of a private letter, Dresden police board, 1932",
+   "kind": "contemporary key",
+   "by": "Dresden police (the board); t supplied by Brice Dudout",
+   "year": 1932,
+   "note": "26 signs, one for each letter, single signs for ch, sch and st; i and j share a sign. targets/geheimschrift1932/key.tsv."
+  },
   {
    "id": "k-trevino1878",
    "label": "Monterrey telegraph cipher of Treviño and Naranjo, 1878",
@@ -8875,6 +8903,14 @@
    "note": "Heading: 'MccccLij die primo augusti prope Quinzanum / Zifra novissima cum Illustri domino Alexandro Sfortia' (PDF p. 55, right half). Homophonic alphabet of two or three signs a letter, 10 word signs, 6 nulls, 59 vowel-consonant syllables and 34 names. The sign values were read from the images here (targets/alessandrosforza1452/key_albertoni97_alessandro1452.tsv); the last three alphabet columns are doubtful. A second key with him of 26 Oct 1460 (PDF p. 127 right) was not tried."
   },
   {
+   "id": "k-hautefort1584",
+   "label": "Hautefort to Villeroy",
+   "kind": "scholar's key",
+   "by": "Satoshi Tomokiyo",
+   "year": 1584,
+   "note": "Partial reconstruction from the interlinear French in BnF Français 15567."
+  },
+  {
    "id": "k-morganpercy1577",
    "label": "Morgan–Percy alphabet",
    "kind": "rebuilt here",
@@ -9973,6 +10009,48 @@
    "note": "targets/dioikitikon1925/key/. 466 entries and 51 form signs of the Ministry's Ελληνικόν Κρυπτογραφικόν Λεξικόν, rebuilt from the clerks' pencil glosses on sixteen telegrams of 1928-1929, the office's decipherments and pages 1-35 of the 1937 printing. The key's year is in its name; the telegrams are of 1928-1929. The key of 1930 has the same dictionary and rows with new page labels (verification/key1930/)."
   },
   {
+   "id": "k-cpg597-abc",
+   "label": "The compiler's \"new abc\" of f. 1r, Heidelberg Cod. Pal. germ. 597 (24 signs)",
+   "kind": "contemporary key",
+   "by": "the compiler of the book; deciphered by Wilhelm Wattenbach, 1869",
+   "year": 1426,
+   "note": "Written out and struck through on the first leaf. targets/heidelberg597/texts/key.md."
+  },
+  {
+   "id": "k-cpg597-keyb",
+   "label": "Second sign alphabet (strokes and figures) of Heidelberg Cod. Pal. germ. 597, ff. 6v, 7r and 91v",
+   "kind": "rebuilt here",
+   "by": "cyphersolver, from Wattenbach's plaintext of f. 6v (1869)",
+   "year": 1426,
+   "note": "Written out and struck through on f. 91v. targets/heidelberg597/texts/key.md."
+  },
+  {
+   "id": "k-cpg597-setc",
+   "label": "Third sign set (boxes, stars, T) of Heidelberg Cod. Pal. germ. 597, ff. 5v-6r and 93r",
+   "kind": "rebuilt here",
+   "by": "cyphersolver, from plaintexts printed by Wattenbach (1869) and the Heidelberg catalogue (2014)",
+   "year": 1426,
+   "note": "targets/heidelberg597/texts/key.md. A similar table was posted online by \"Davidsch\" in 2018, not used."
+  },
+  {
+   "id": "k-ljs456",
+   "label": "The 29-sign alphabet of Penn LJS 456 (one sign per Arabic letter, plus lām-alif)",
+   "kind": "rebuilt here",
+   "by": "Daniel Bourdeau, with Claude",
+   "year": 1394,
+   "found": 2026,
+   "note": "Simple substitution: 29 invented shapes, one for each of the 28 Arabic letters and one for the lām-alif ligature. No homophones, nulls or code groups. Rebuilt by matching the ciphertext against the printed Hebrew and Latin versions of the Sirr al-asrār, starting from the red heading ‘ilm al-‘ulūm on p. 197. No key for the alphabet is known in the manuscript or elsewhere. targets/ljs456/key.json."
+  },
+  {
+   "id": "k-ljs441",
+   "label": "Al-Jildaki's digit code: Arabic letter values with loops for the power of ten (Penn LJS 441)",
+   "kind": "rebuilt here",
+   "by": "Daniel Bourdeau, with Claude",
+   "year": 1562,
+   "found": 2026,
+   "note": "The ordinary Arabic letter-number table (alif 1 to ghayn 1000). A digit gives the figure and the loops at its foot the power of ten: none, one, two or three. The letter values are common knowledge; the meaning of the loops was worked out here with an early reader's glosses in the manuscript in view, so the key counts as recovered from adjacent plaintext. The year is that of the copy. targets/ljs441/key.tsv."
+  },
+  {
    "id": "k-arabe2357",
    "label": "Key to the signs of the treasure tract in BnF Arabe 2357, ff. 12r-58v (key.tsv)",
    "kind": "rebuilt here",
@@ -9990,6 +10068,28 @@
   }
  ],
  "links": [
+  {"key": "k-luo-g1556", "target": "philip1556", "how": "adapted", "note": "90 of 96 cipher words of the 30 July 1556 panel; Luo's table with single-letter homophones added from Tomokiyo, Meister and the panel, controlled by Lobo Cabrera's printed quotation"},
+  {"key": "k-armylist-titlepage", "target": "carleton1782", "how": "read unchanged", "note": "the spelled words of all five letters (1779 with its own count of lines 1, 6 and 9)"},
+  {"key": "k-carleton1782-codes", "target": "carleton1782", "how": "rebuilt from", "note": "the word codes of the three 1782 headquarters letters, rebuilt from the clear copies and tested on the 25 Sep letter (55 of 58)"},
+  {"key": "k-sanguszko1771", "target": "sanguszko1771", "how": "rebuilt from", "note": "98 of 104 cipher words of R7523 letter for letter; key rebuilt from the decipherment of the time and tested on held-out lines"},
+  {
+   "key": "k-albertoni97-cotta1453",
+   "target": "cotta1453",
+   "how": "read unchanged",
+   "note": "cipher slip 'per zifra petri cotte' (DECODE R5495): 57 of 62 cipher words; frozen blind test passed; several values and two word signs settled after the test"
+  },
+  {
+   "key": "k-hm1648",
+   "target": "hm1648",
+   "how": "rebuilt from",
+   "note": "61 of 70 cipher words, from this one letter"
+  },
+  {
+   "key": "k-geheimschrift1932",
+   "target": "geheimschrift1932",
+   "how": "adapted",
+   "note": "The key written on the board, with t added and another shape for v; 308 of 317 words."
+  },
   {
    "key": "k-trevino1878",
    "target": "trevino1878",
@@ -12263,6 +12363,12 @@
    "target": "soria1523",
    "how": "rebuilt from",
    "note": "key B only"
+  },
+  {
+   "key": "k-soria-b",
+   "target": "soria1527",
+   "how": "adapted",
+   "note": "R9487 (13 Dec 1527): key B of 1523 applied to the cipher of B and C; sixteen code groups valued from the torn court decipherment (yal = exercito, where 1523 has ella), ync = ello from R9491 (targets/soria1527/keyB_R9487.md)"
   },
   {
    "key": "k-breves-fr3462",
@@ -15967,6 +16073,12 @@
    "note": "the letter signed 'Idem A. Sfortia' (ASMi cart. 1597 no. 140, DECODE R5447) read with it: 211 of 213 words are the key's output, 14 of them resting on two sign values fixed after the frozen test; frozen test passed in both blind arms"
   },
   {
+   "key": "k-hautefort1584",
+   "target": "hautefort1584",
+   "how": "adapted",
+   "note": "Corrected on the first hand and extended to the second in Français 15568."
+  },
+  {
    "key": "k-morganpercy1577",
    "target": "morganpercy1577",
    "how": "rebuilt from",
@@ -16777,6 +16889,36 @@
    "note": "from the contemporary plaintext of c. 64r and the glosses of c. 54r; made without sight of the ciphertext-only key, 27 of 33 values the same"
   },
   {
+   "key": "k-cpg597-abc",
+   "target": "heidelberg597",
+   "how": "read unchanged",
+   "note": "recipes ff. 7r-22r, 44v, 46r-61r, 79ar; values settled in running text"
+  },
+  {
+   "key": "k-cpg597-setc",
+   "target": "heidelberg597",
+   "how": "rebuilt from",
+   "note": "cover names and operations, ff. 5v-6r"
+  },
+  {
+   "key": "k-cpg597-keyb",
+   "target": "heidelberg597",
+   "how": "rebuilt from",
+   "note": "invocation f. 6v; then applied to the box on f. 7r"
+  },
+  {
+   "key": "k-ljs456",
+   "target": "ljs456",
+   "how": "rebuilt from",
+   "note": "Rebuilt from these seven pages against the printed editions; all 29 signs fixed, 480 of 498 words read."
+  },
+  {
+   "key": "k-ljs441",
+   "target": "ljs441",
+   "how": "rebuilt from",
+   "note": "93 of 99 coded words; the second alphabet of ff. 20r and 21r is a different key, not recovered."
+  },
+  {
    "key": "k-arabe2357",
    "target": "arabe2357",
    "how": "rebuilt from",
@@ -16820,6 +16962,21 @@
   }
  ],
  "source_links": [
+  {"source": "s-luo", "key": "k-luo-g1556"},
+  {"source": "s-cyphersolver", "key": "k-carleton1782-codes"},
+  {"source": "s-cyphersolver", "key": "k-sanguszko1771"},
+  {
+   "source": "s-decode",
+   "key": "k-albertoni97-cotta1453"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-hm1648"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-geheimschrift1932"
+  },
   {
    "source": "s-cyphersolver",
    "key": "k-trevino1878"
@@ -19938,6 +20095,22 @@
   },
   {
    "source": "s-cyphersolver",
+   "key": "k-cpg597-setc"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-cpg597-keyb"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-ljs456"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-ljs441"
+  },
+  {
+   "source": "s-cyphersolver",
    "key": "k-arabe2357"
   },
   {
@@ -19946,6 +20119,7 @@
   }
  ],
  "unlinked": {
+  "wissbier1405": "Not a cipher: the row is the solution of the Josephus problem for thirty men counted by tens; no key exists.",
   "ernestomadero1911": "Read from the contemporary decipherment filed with the tape (CEHM-Carso CDLIV.2a.1910.19.89); the code book is not held and the aligned code values are taken from that decipherment. Only the signature, a Caesar shift of ten, was decoded from the tape.",
   "oddfellows1908": "A first-letter code: each letter is the initial of a word of the Odd Fellows degree names; there is no key table beyond the words themselves.",
   "zhongxun1939": "Not a cipher: a training text whose keys and clear sentence are printed with its exercises; no real telegram to read.",
@@ -20062,6 +20236,17 @@
   "bourdeaux1806": "Read from the ministry's French clear copies, not by a key: no Berlin key of 1806-07 was recovered or rebuilt, and Dudout's St Petersburg table of 1808 (k-bourdeaux1808) reads isolated groups only (0.8302 and 0.8065, under 0.85)."
  },
  "tried": [
+  {"key": "k-entick1776", "target": "carleton1782", "note": "Entick's dictionary (as for the Lees and for haldimand1783) screened against the 1782 word codes: excluded, the first number is not alphabetical inside a letter and the second is the first letter (key/books_tried.tsv)"},
+  {
+   "key": "k-lasry-sp106-8",
+   "target": "hm1648",
+   "note": "Household key of January 1646, English word codes; compared, no values fit (NOTES, Escalation)."
+  },
+  {
+   "key": "k-lasry-sp106-5",
+   "target": "hm1648",
+   "note": "King-Queen key of January 1646, English word codes; compared, no values fit (NOTES, Escalation)."
+  },
   {
    "key": "k-duhart1921",
    "target": "duhart1926",

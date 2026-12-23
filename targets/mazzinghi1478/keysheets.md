@@ -8,8 +8,7 @@ word division kept: **a = +, e = χ (x/y), i = s/5, o = r, t = H (double cross),
 n = n, s = 4, m = 8, g = m, u = q, b = =, p = p / barred p**. A sheet is "this cipher" only if several of these agree;
 a = + and b = = alone are not enough (they recur in several unrelated Laurentian keys, see 115, 186, 188).
 
-Images: full server size from the ASF MAP viewer, in the session scratchpad
-`C:\Users\dbour\AppData\Local\Temp\claude\C--Users-dbour-cypher\018b508d-1df1-440f-b1ab-1675801c41a6\scratchpad\keys1478\`
+Images: full server size from the ASF MAP viewer, in a session scratch folder, not kept
 (file names `f<filza>_d<doc>[_c._<carta>]_<r|v>.jpg`; not committed). Rectos and versos of every document were viewed.
 For sheets judged "another", the sign values given are the first rows of the alphabet read at 1-2.6x: enough to
 exclude the sheet, not a transcription.

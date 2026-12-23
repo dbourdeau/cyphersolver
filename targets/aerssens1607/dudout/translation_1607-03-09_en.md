@@ -22,7 +22,7 @@ instead} of pressing this matter as the State needs, they go on {examining} the 
 I sent you the answer given to the sieur ‹Vandereorst?›, who has since wished to be able to return to these
 Provinces with a fuller commission; and before his letters came, the Archduke with Spinola had sent here in secret a
 merchant ‹…› bearing word, in keeping with {our} answer, that the Archduke was content to make a truce or a
-perpetual peace with {us}, as being in the state of, or as, sovereign States. He was {heard} ‹…› {Barnevelt} and
+perpetual peace with {us}, as being in the state of, or as, sovereign States. He was {heard} by the prince Maurice, {Barnevelt} and
 {my} father, {and} sent back at once with a passport to bring with {him} {the} commissary general of the Franciscans
 into these parts, provided that the Archduke signed the act renouncing his claims on this State, following and in
 keeping with the draft that was handed {to} {him}.

@@ -139,6 +139,8 @@ NEW_PLACES = {
     'Ciudad Juárez': [31.6904, -106.4245],  # calles1916, carranza1916, gonzalez1916: Obregón's headquarters in May 1916
     'Oaxaca': [17.0732, -96.7266],  # castro1916: Castro at Oaxaca
     'Durango': [24.0277, -104.6532],  # gonzalez1916: the governor's telegram No. 8 to Obregón, 8 May 1916
+    'Quebec': [46.81, -71.21],  # carleton1782
+    'Sorel': [46.04, -73.11],  # carleton1782 (Haldimand, 16 Mar 1782)
     'Deutschlandsberg': [46.8133, 15.2167],  # deutschlandsberg1901: postcard posted at Deutsch-Landsberg, 29 July 1901
 }
 # words in a route that stand for a gazetteer place

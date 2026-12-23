@@ -1,41 +1,46 @@
-LETTER 56: João IV to the marquês de Nisa, Lisbon, 20 November 1643
-SCANS: PT-TT-MSLIV-1017_m0085 (folio 81), top of the page: heading
-  "De ElRei de 20 de Nov.ro de 1643 / Carta" with the letter-number 56 written beside it,
-  body lines 1-9, ending "Escrita em Lx.a a 20 de Nov.ro de 1643. Rey."
-  (m0085 carries two further letters below it: one headed 12 Nov 1643 at mid-page and
-  one headed 20 Nov 1643 at the foot, the latter continuing on m0086. The letter headed
-  20 Nov 1643 at the foot of m0084 is a different letter, ending on m0084 itself.)
-CONTENT: this is the letter praising Nisa's service in the embassy, which matches the
-DigitArq description of 00056; the number 56 beside the heading confirms it.
+# LETTER 56 -- João IV to the marquês de Nisa, Lisbon, 20 November 1643; ANTT MSLIV 1017 f. 81, scan m0085 (ink number 56).
+# Transcribed in full 20 Dec 2026 (model transcription from autocontrast crops at 3-12x; replaces the 27 Oct file, which
+# took the passage for alphabet A and its first sign for the crossed circle). Alphabet B labels as in l153_cipher.txt.
+# The volume's list of deciphered passages (m0276) gives this passage in clear: 'Carta 54 Decifrada ... af. 81:
+# Of.al da Junta de Manster'.
 
-Clear text (my reading):
-  "C.e Almir.e Embaix.or Am.o Eu ElRei vos invio m.to saudar como aquelle q amo. Tenho
-   satisfeito em outras not.as aos [= ao que] contem a carta do 3[0] de Set.o acerca dos
-   bons ef.os da intelig.a con ⊕ [CIPHER] dos papeis tocantes a particulares [CIPHER]
-   [CIPHER]. Resta so dizervos q me será sempre em gr. opinião vossa prud.a e industria
-   de q por este, e mais serv.os q me fazeis f.o nesa Embaixada, tendo mui p.ar
-   satisfação dando lugar à carta q a vossa inst.a se pedio por S. M.de de ElRei
-   Chr.ist.mo à R.a de Suecia e Est.os unidos de Hol.da a favor da as[s]ist.a a meus
-   comiss.rios, cuja copia folguei m.to de ver. Escrita em Lx.a a 20 de Nov.ro de 1643.
-   Rey."
+=====================================================================================================
+3. LETTER 56 (m0085, f. 81, 20 Nov 1643) -- alphabet B (key.decode_b), not alphabet A
+=====================================================================================================
+Ink number beside "Carta" confirmed 56 (w8.png). The letter is lines 1-9 of the page; the only cipher is on L3.
+L1-L2, L4-L9 clear (as in transcription_l56.txt; "ElRei Chr.mo", "R.a de Suecia" written out in clear).
+There is NO ⊕ in this letter: the sign after "con" is the looped capital E that opens the first group (the system-B
+sign for o). No ft.
 
-Cipher in this letter — m0085, lines 3-4:
-l.3 (clear) ...da intelig.a con
-l.3 SYMBOL: ⊕            = Castela / ElRei de Castela
-l.3 CIPHER: E?zz?s?o?s?pu          [not read]
-l.3 (clear) dos papeis tocantes a particulares
-l.3 CIPHER: up?sreop?            [not read]
-l.3 CIPHER: ue?s                 [not read]
-l.3 CIPHER: bvenoxn?             [not read]
+L3: [intelig.a_con] Ezzfg?fpa? [dos_papeis_tocantes_a_particulares] up?freop uyx? brenoxm?
+DEC (alphabet B): official | daiunta | d?e | munster
+  (alphabet A, for comparison: f(m/v)(m/v)d(b/p)dlo | oldscal | o?y(u/v) | hscta(u/v)?m -- no Portuguese)
+UNITS: Ezzfgfpa=official R (last sign written like "ue"/"u", the system-B a = l, which elsewhere in the volume looks
+       like "oe"); upfreop=da_iunta R (run together; "iunta" = junta, old spelling); uyx=de H (one extra descending
+       sign between u and x); brenoxm=Munster R (final sign m or n, minim count)
 
-None of the three cipher words of letter 56 could be transcribed letter by letter with
-confidence: the words sit in a crowded, rubbed line and the 1060-px scan does not
-separate the strokes (the scribe's c/e, r/v and t/z are indistinguishable here). Applying
-the key to my best guesses produces no Portuguese, which is a transcription failure, not
-a key failure — the key reads the 1643 letters elsewhere (see transcription_l49.txt).
-NO CLEAR COPY of this passage was found in the letter-book.
+LETTER 56 TOTALS: units 4; R 3; H 1
 
-COUNTS (letter 56)
-  cipher words: 4 (one of them the symbol ⊕)
-  decoding to sense: 1 (⊕ = Castela)
-  left unread or doubtful: 3
+READING: (... a carta do 30 de Set.o acerca dos bons efeitos da inteligência con) official (dos papeis tocantes a
+  particulares) da junta <de> Munster.
+ENGLISH: (... the letter of 30 September about the good results of the understanding with) the official in charge of
+  the papers concerning private persons of the Münster junta.
+
+THE m0276 TEST: the volume's list of deciphered passages gives "Carta 54 Decifrada ... af. 81: Of.al da Junta de
+  Manster" (so spelt; the cipher gives munster). f. 81 is m0085, and letter 56's L3 cipher is exactly that phrase in the second (system-B, "Greek-shaped")
+  alphabet of key.py: Ezzfgfpa = official, up+freop = da junta, uyx = de, brenoxm = Munster, with the clear words
+  "dos papeis tocantes a particulares" put in by the scribe between "official" and "da junta". So the list's
+  "Carta 54" is this passage of the letter numbered 56 in ink (the list's number differs from the ink number by 2;
+  not checked whether the list numbers the letters another way). This also shows system B in use already in
+  Nov 1643, a year before the 1644-45 letters it was rebuilt from. The 27 Oct sweep (sysB_siblings.txt) listed this
+  run as system A; it is not.
+
+DOUBTFUL SIGNS (letter 56):
+- Ezzfgfpa (m0085 L3) - read: E z z f g? f p a?; checked: image (9-12x, w2/w7.png), decode_b "official"; the 4th-6th
+  signs are three tall long-s-like strokes (one with a bowl = g?, one crossed); last sign drawn like "ue"/"u" and
+  read as the B a-sign (= l). Previous sweep read "Ezzfgfpu" (decode_b "officiad").
+- upfreop (m0085 L3) - read: p? (2nd sign has a descender, could be taken for g = c); checked: image (9x, w4.png),
+  decode_b "daiunta".
+- uyx (m0085 L3) - read: u, a y-like descending sign, x; checked: image (12x, w6.png), decode_b "d?e"; extra sign, H.
+- brenoxm (m0085 L3) - read: final m or n; checked: image (9x, w5.png), decode_b "munster" (with n: "munstes").
+

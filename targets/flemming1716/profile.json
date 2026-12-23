@@ -689,6 +689,68 @@
     "statistical test"
    ],
    "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "sibling key",
+   "what": "DECODE records 7854 (Flemming with Daniel Ludolff, Copenhagen, 1715-16), 7855 (\"Chiffre banal\") and 7856 (Envoyé de Loos and Comte de Nostitz), Loc. 03233/02, opened through de-crypt.org and their seven images read: A 30/28, B 29/19 ... (7854); names 194 Loewenhaupt, 198 Stanislas, 254 Ilgen (7855); 11 a, 12 b, 13 a, 14 b ... with a German syllabary (7856). All three differ from key v1 (11-15 a, 198 Ilgen) and give no value for the open codes.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "access",
+   "what": "Tried to fetch the page images of Loc. 00695/03 (files 0146, 0148-0149 and the doubtful groups) from www.archiv.sachsen.de after the host was allowed on the session network: the TLS connection was reset every time (four attempts). No image could be checked or transcribed; the unread items stay workable.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "hypothesis",
+   "what": "Key structure from the distribution of the groups key v1 leaves out, over the 21 decrypted papers of the folder: 96-99 x (33 places), 100-102 y (53), 103-106 z (6), 128-130 x y z (16), the slip's \"x 97-100\" one place off; 92 occurrences of 60 groups of 500 and above stand inside words, at run starts or beside codes; read as nulls, they leave nothing missing in all but four places (d-911-fendre, la-802-es, conquea-814-tes, 543 before s Danois), where a letter is missing or wrong beside them. Contemporary clear copy of 25 Aug 1716 agrees for 96 (la Saxe), 100 (Dolgorucky) and 888 (conjonctures).",
+   "technique": [
+    "key-structure hypothesis",
+    "contextual inference"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "key from source",
+   "what": "Key v2 (key/key_v2.tsv): key v1 plus the letters above, the null rule for 500 and above, and seven codes from contemporary clear copies (279 le Czar, 288 Russiens, 131 le Roi m.m., 160 Courlande from the May dispatches; 195 la cour de Prusse, 203 Kniphausen, 137 V.E. from the 25 Aug 1716 clear copy). scripts/decode.py now uses v2 by default and reproduces the v1 decryptions with --v1. Built after every held-out test: not covered by them; no new held-out test (no unread transcription available, images blocked).",
+   "technique": [
+    "key-structure hypothesis",
+    "plaintext matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "transcription",
+   "what": "36 doubtful groups of the eight readings settled on the decode (no image could be opened): the 12 hook forms \"6r\" of 03-0139 that the round-3 rule had settled as 61 read as 67 (each of the 12 stands where o is wanted; with 61 none gives a word), and 24 {a|b} doubts where one alternative of the transcribers gives the letter the word wants and the others give none, or every alternative gives the same letter. A doubt where the blind image reading gave a third value was left. 9 doubtful groups remain.",
+   "technique": [
+    "contextual inference"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "reading",
+   "what": "The eight readings regraded with key v2 (scripts/decode.py --all; marks removed where the key now gives the letter or code; -ez spellings written as enciphered; German w enciphered as u/v stated as a convention): scripts/check_reading.py passes on all eight; strict word count 776 of 885 cipher words (0.877; before 555 of 769 by the same measure, 0.722; 769 of 983 by the older count, 0.782). Per document 0.795-0.927. Translations updated for the newly valued codes.",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "statistics",
+   "what": "docs/_validate.py on validation_v2.tsv (key v2 pairs) not run: the corpus of model fr-1600-letters is fetched from archive.org, which this session cannot reach.",
+   "technique": [
+    "statistical test"
+   ],
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -725,7 +787,7 @@
   "class": "read in part",
   "key": "partial",
   "method": "read with known key",
-  "method_basis": "Read with the key slip of 1925 in the volume (Dr. Feldman, Kraków), its second alphabet completed here from the training letter; one frozen, timestamped held-out test passed (0.915) and six more passages read with the key unchanged (one under its bar, 0.849). The May contribution compares two contemporary clear dispatches with their cipher duplicates after the frozen-key readings. See may/28/WITNESSES.md.",
+  "method_basis": "Read with the key slip of 1925 in the volume (Dr. Feldman, Kraków), its second alphabet completed here from the training letter; one frozen, timestamped held-out test passed (0.915) and six more passages read with the key unchanged (one under its bar, 0.849). The May contribution compares two contemporary clear dispatches with their cipher duplicates after the frozen-key readings. See may/28/WITNESSES.md. Key v2 (19 Dec 2026) adds x 96-99, y 100-102, z 103-106, 127-130 v x y z, nulls of 500 and above, and seven codes from the contemporary clear copies; it came after the tests and is not covered by them.",
   "contribution": [
    "transcription",
    "key extended or corrected"
@@ -733,12 +795,12 @@
   "first_break": false,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "scripts/count.py with research/reading_audit/v10_relabel.py over the eight readings (cipher words inside the ⟦⟧ marks): 769 of 983 cipher words read; every bracketed letter, guessed word, unvalued code and doubtful group a hole. Measured over the passages read only; about 60 cipher items of Loc. 00695/03-04 are not transcribed (gaps). The May and four July additions are exploratory partial readings outside this eight-reading measurement.",
-  "fraction_read": 0.782,
+  "fraction_read_source": "Every counted entry of outcome.texts with a word count: 1,064 of 1,260 cipher words (0.844), the eight readings of the held-out series 776 of 885 (0.877) and four Manteuffel papers of August 1716 (03-0321, 03-0356, 03-0363, 03-0368) 288 of 375 (0.768); 03-0377 is decoded, not read, and left out. The eight: scripts/count.py with research/reading_audit/v10_relabel.py over the eight readings (cipher words inside the ⟦⟧ marks), after key v2 and the doubt settlements of 19 Dec 2026: 776 of 885 cipher words read (109 holes); every bracketed letter, guessed word, unvalued code and doubtful group a hole. Before (11 Dec 2026): 769 of 983 by the older count, 555 of 769 by the same measure on the readings as they then stood. Measured over the passages read only; about 60 cipher items of Loc. 00695/03-04 are not transcribed (gaps). The May, July and September additions have no word count and are outside this measurement.",
+  "fraction_read": 0.844,
   "codes_open": {
-   "open": "unknown",
-   "total": "unknown",
-   "tokens_open": "unknown"
+   "open": 12,
+   "total": 21,
+   "tokens_open": 18
   },
   "verification": [
    "statistical test"
@@ -782,34 +844,39 @@
   ],
   "gaps": [
    {
-    "item": "Other cipher items of Loc. 00695/03–04, including 695/03 files 0356–0381 (29 Aug 1716) and 695/04 files 0103–0142 (Sept 1716)",
-    "blocker": "not-attempted",
-    "detail": "key v1 reads every item tried; transcription is the only cost"
+    "item": "Other cipher items of Loc. 00695/03-04 (695/04 files 0103-0142, Sept 1716; German papers of 695/03 files 0365-0367, 0370-0376, 0378R-0379)",
+    "blocker": "workable",
+    "detail": "key v1/v2 reads every item tried; transcription is the only cost; attempted 19 Dec 2026, the archive image server reset every connection from the session network"
    },
    {
-    "item": "the rest of the 7 June 1716 enclosures (files 0146 and 0148-0149) and files 0392-0396 after the 29 Aug 1716 Duplicat",
-    "blocker": "not-attempted",
-    "detail": "same key; the Duplicat files 0387-0389 hold the body of the 29 Aug letter read from the original (manteuffel-aug1716b/03-0356), not transcribed"
+    "item": "the rest of the 7 June 1716 enclosures (files 0146, 0148-0149) and files 0392-0396 after the 29 Aug 1716 Duplicat",
+    "blocker": "workable",
+    "detail": "same key, same image block (19 Dec 2026)"
    },
    {
-    "item": "Name codes still needing identification or a full expansion, including 135, 175, 176, 177, 207, 214, 215, 226, 280, 284, 287, 488, 543, 713, 719 and 722",
-    "blocker": "open-codes",
-    "detail": "177 the Emperor and 214 Sweden remain contextual. The contemporary May versions give 160 Courlande, 279 the tsar and 288 Russiens. They give abbreviated references for 131 and 284. The earlier numeric key is preserved for reproducible tests."
+    "item": "key v2 (x, y, z, null rule, seven codes) not covered by a held-out test",
+    "blocker": "workable",
+    "detail": "freeze v2 and measure it on a letter transcribed after the freeze (tools/holdout/); needs the images"
    },
    {
-    "item": "the letter values of 96, 101-106, 130 and the slip's 97-100 (read y everywhere)",
-    "blocker": "not-attempted",
-    "detail": "inferred after the tests (x, y, z); a new frozen test on an unread letter would settle them"
+    "item": "name codes without a value: 135, 159, 175, 176, 177, 207, 214, 215, 226, 280, 287, 488 in the eight readings (18 occurrences), and 18 more in the other papers",
+    "blocker": "no-key-material",
+    "detail": "the 1925 slip names five codes; DECODE 7854-7856 are other tables (compared 19 Dec 2026); no clear copy of these passages found; 177 the Emperor and 214 Sweden are contextual guesses"
    },
    {
-    "item": "2 doubtful groups of 04-0096, 3 of 04-0248 and 2 of 03-0147",
+    "item": "about 70 words where the key gives a wrong or missing letter for a group read with certainty",
+    "blocker": "workable",
+    "detail": "each group to be looked at again on the image (misreading here or clerk slip); the key is a 1925 reconstruction, so the one-digit rule does not apply"
+   },
+   {
+    "item": "9 doubtful groups of the eight readings left after the image checks and the decode",
     "blocker": "illegible",
-    "detail": "left unsettled after a blind image reading on 6 Dec 2026 (blots, overwriting, or the blind reader disagreed with both transcriptions)"
+    "detail": "blots or overwriting, or the blind reader disagreed with both transcriptions, and no alternative gives a word"
    },
    {
-    "item": "DECODE records 7854, 7855, 7856 (Flemming keys of Loc. 03233/02, among them one 'with Count of Loss')",
-    "blocker": "not-attempted",
-    "detail": "not compared with key v1: the images need a DECODE login (requested 6 Dec 2026) and Loc. 03233/02 is not online at the archive"
+    "item": "the readings of may/, july/, september/, loss-aug1716/, manteuffel-aug1716/, loss-25aug1716/ and manteuffel-aug1716b/ not re-read with key v2 (and, except manteuffel-aug1716b, not counted)",
+    "blocker": "workable",
+    "detail": "frozen decryptions kept; a v2 decryption beside each and a strict count are the next step"
    },
    {
     "item": "two groups of the 20 Aug Duplicat left open (manteuffel-aug1716b run 4 {107|102}, run 8 {87|82}) that the first copy (files 0295-0302) gives as 107 and 87",
@@ -834,9 +901,9 @@
     "translation": "translation/03-0390.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.848,
-    "cipher_words": 99,
-    "holes": 15,
+    "read_share": 0.906,
+    "cipher_words": 96,
+    "holes": 9,
     "cipher_markup": "⟦⟧",
     "summary": "Manteuffel reports a stormy interview at the Prussian court: the Prussian side has changed its old maxims since Frederick William came to the throne and has alienated the Poles; he kept his composure although the conversation left him 'as cold as ice and trembling hand and foot'.",
     "reading_review": {
@@ -858,9 +925,9 @@
     "translation": "translation/03-0313.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.796,
-    "cipher_words": 54,
-    "holes": 11,
+    "read_share": 0.922,
+    "cipher_words": 51,
+    "holes": 4,
     "cipher_markup": "⟦⟧",
     "summary": "Loss reports from Copenhagen that the Czar would not take up the proposal to engage the King of Prussia for the congress of Lublin, fearing Prussia would sell its help too dearly, at the price of a piece of Poland.",
     "reading_review": {
@@ -882,9 +949,9 @@
     "translation": "translation/03-0331.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.699,
-    "cipher_words": 93,
-    "holes": 28,
+    "read_share": 0.75,
+    "cipher_words": 72,
+    "holes": 18,
     "cipher_markup": "⟦⟧",
     "summary": "The same letter enciphered afresh; it continues: once in Poland with troops the King of Prussia might go too far and be hard to get out; the Czar has not declared himself.",
     "reading_review": {
@@ -906,9 +973,9 @@
     "translation": "translation/03-0137.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.905,
-    "cipher_words": 84,
-    "holes": 8,
+    "read_share": 0.909,
+    "cipher_words": 77,
+    "holes": 7,
     "cipher_markup": "⟦⟧",
     "summary": "On Ilgen's project and the conduct of the King of Prussia; the Queen of Prussia asked Manteuffel to find a way to bring the King back from his errors; talks with the Emperor's envoy Count Virmond.",
     "reading_review": {
@@ -930,9 +997,9 @@
     "translation": "translation/03-0139.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.819,
-    "cipher_words": 403,
-    "holes": 73,
+    "read_share": 0.915,
+    "cipher_words": 378,
+    "holes": 32,
     "cipher_markup": "⟦⟧",
     "summary": "Ilgen wants a private letter of exhortation from Augustus, drafted secretly in Berlin, to bring Frederick William round; Frederick William's answer to his council on the Römermonate, quoted in German ('Ich bin König und will mich von keinem [Kaiser] scheren lassen ... nicht einen Thaler'); Prussia has taken no measures; Ilgen's secret project would give Saxony peace with Sweden without making it.",
     "note": "Run 4 is German (the King of Prussia's words).",
@@ -955,9 +1022,9 @@
     "translation": "translation/03-0147.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.823,
-    "cipher_words": 79,
-    "holes": 14,
+    "read_share": 0.877,
+    "cipher_words": 73,
+    "holes": 9,
     "cipher_markup": "⟦⟧",
     "summary": "Whether the Danish-Russian landing in Scania succeeds or fails, Denmark and the Czar will make their own peace at the King of Prussia's expense, and the Russian army returning home may cross Prussian territory.",
     "reading_review": {
@@ -979,9 +1046,9 @@
     "translation": "translation/04-0096.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.642,
-    "cipher_words": 81,
-    "holes": 29,
+    "read_share": 0.742,
+    "cipher_words": 66,
+    "holes": 17,
     "cipher_markup": "⟦⟧",
     "summary": "The Czar approves all his ambassador has done to bring the confederates to peace, orders the general to follow the ambassador, and sends orders to Petersburg, Smolensk and Riga to send troops at the ambassador's first request.",
     "reading_review": {
@@ -1003,9 +1070,9 @@
     "translation": "translation/04-0248.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.6,
-    "cipher_words": 90,
-    "holes": 36,
+    "read_share": 0.819,
+    "cipher_words": 72,
+    "holes": 13,
     "cipher_markup": "⟦⟧",
     "summary": "Arguments that Rügen and Stralsund belong to the allies, that the Czar is as much Saxony's ally as Denmark's, and that the Danes, leaving the league, should lose its advantages; the Czar wants to keep an army corps in Germany, not all in Mecklenburg.",
     "reading_review": {
@@ -1554,7 +1621,9 @@
    }
   ],
   "key_file": [
-   "key/key_v1.tsv"
-  ]
+   "key/key_v1.tsv",
+   "key/key_v2.tsv"
+  ],
+  "key_evidence": "Frozen held-out test of key v1 (5 Dec 2026, FreeTSA-stamped) on Loss to Manteuffel 15 Aug 1716: strict word cover 0.915 against a bar of 0.85, shuffled maximum 0.733; two separately enciphered copies of that letter decode to the same French; contemporary clear copies (27 and 28 May 1716 dispatches; Loss to Manteuffel 25 Aug 1716 with its glosses) agree with the decryption and give the codes 131, 137, 160, 195, 203, 279, 288 and the letters of 96 and 100 used in key v2. Key v2 itself is not covered by a held-out test."
  }
 }

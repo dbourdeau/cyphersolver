@@ -296,7 +296,7 @@
    "exists": "in archive",
    "found": "before attempt",
    "used": true,
-   "where": "Drafts, clears at the foot and Bureau of Investigation interlinears in the same dossier (PDF p. 821, 826-828, 832, 834, 839, 843, 845); English of 335/16 and A 2565 in print in 1918 (Sperry; Jones and Hollister). For the last 46 groups of 192/16 and the 83 groups of 215/16 p. 823 none found, roll 260 frames 1016-1023, 1026-1030 and 1089-1090 included; the Bureau's glossary there (1026-1030) gives none of their proposed values."
+   "where": "George Lasry's WWI Cipher Repository (ww1ciphers.com, group Igel office, New York 1916) has all eight messages, the passages without a clear deciphered by him in September 2026; found on 23 Dec 2026 after the readings here were made, not used. Drafts, clears at the foot and Bureau of Investigation interlinears in the same dossier (PDF p. 821, 826-828, 832, 834, 839, 843, 845); English of 335/16 and A 2565 in print in 1918 (Sperry; Jones and Hollister). For the last 46 groups of 192/16 and the 83 groups of 215/16 p. 823 none found, roll 260 frames 1016-1023, 1026-1030 and 1089-1090 included; the Bureau's glossary there (1026-1030) gives none of their proposed values."
   },
   "inputs": [
    "images",
@@ -365,13 +365,19 @@
    "kind": "literature search",
    "what": "Sperry 1918 and Jones and Hollister 1918 print 335/16 and A 2565 in English. Trial exhibits, the press of 1917, the 1921 Sinn Fein documents not searched. Roll 260 (15 frames seen after the measure): no clear of the two passages; the Bureau's glossary confirms four proposed values and gives a fifth.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "literature search",
+   "what": "ww1ciphers.com searched with George Lasry's permission: all eight messages are there, the two passages without a clear deciphered by him in September 2026 with the Satzbuch (main and SB2). Our readings of the two passages agree in sense, with small differences listed in NOTES.md.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "not read",
-  "method": "key recovered based on adjacent plaintext",
+  "method": "read from existing decipherment",
   "key": "partial",
-  "method_basis": "Entries aligned from drafts, clears and interlinears of the time in the same dossier; the alphabetical order and the page rule hold them in place. For six messages and the first parts of 192/16 and 215/16 the text itself is the clear of the time.",
+  "method_basis": "All eight messages were deciphered before this work, at the time or by George Lasry (ww1ciphers.com, September 2026). Here the key was rebuilt again without his. Entries aligned from drafts, clears and interlinears of the time in the same dossier; the alphabetical order and the page rule hold them in place. For six messages and the first parts of 192/16 and 215/16 the text itself is the clear of the time.",
   "parts": [
    {
     "label": "192/16 to 'in Betracht'; 215/16 p. 822; 245/16; 335/16; A 2565; 292/16",
@@ -385,7 +391,7 @@
    },
    {
     "label": "192/16 from 'Unter den Umständen'; 215/16 p. 823 (no clear found)",
-    "method": "key recovered based on adjacent plaintext",
+    "method": "read from existing decipherment",
     "extent": "partial"
    }
   ],
@@ -405,6 +411,12 @@
   ],
   "provenance": "project",
   "credits": [
+   {
+    "who": "lasry",
+    "role": "prior solution",
+    "note": "WWI Cipher Repository: the book identified as the Satzbuch, and the passages without a clear deciphered, September 2026.",
+    "date": "2026-09"
+   },
    {
     "who": "bourdeau",
     "role": "new cipher",
