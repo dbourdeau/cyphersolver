@@ -8,6 +8,8 @@ has no meaning. This is not a decipherment, and not evidence about whether the r
 
 - `replica_text.json`: the generated text of the six text pages (EVA glyph units, one list per line).
 - `measures.json`: the 20 measures: 95% range and mean over 300 random groups of six real star pages, and the replica value.
+- `claims.json`: 21 further checks on language-like claims, run after the text was finished (95% range and mean over 200 random
+  groups of six real star pages, and the replica value).
 - `pieces_105v.json`: for text page 3 (modelled on f. 105v), each handwriting piece, the real page and text line it was cut from.
 - `detectors_heldout.txt`: detector output for the version tuned on half of the real pages.
 
@@ -37,6 +39,16 @@ The generator scripts and the Yale scans are not in the repository (local workin
 - 4 of 2,351 three-word runs also occur on a real star page.
 - Text page 3: 626 pieces from 22 real pages (105v itself not among them).
 - The final text was tuned on all 22 pages, so 19 of 20 is a fit, not a held-out score.
+
+## Further checks (23 December 2026, final text, not used in tuning)
+
+15 of 21 inside the 95% range. Misses: topic words (page-word mutual information for words seen 3+ times, minus the same after
+shuffling: 0.013 bits, real 0.136-0.280); recurring word pairs against shuffled text (1.43, real 1.60-2.42); long-range memory of
+word lengths (detrended fluctuation exponent 0.508, real 0.529-0.624); correlation of neighbouring word lengths (0.030, real
+0.129-0.216); first word of a line against the mean length (+0.045 letters, real +0.258 to +0.578); n or m before the last letter
+(0.0007 of words, real 0.0014-0.0061). Zipf slope (0.801, words seen twice or more) and straightness (R2 0.964) are inside; the
+slope is close to a measure that was tuned. Frequency and phrase checks use the first 2,600 words of each group; the others use all.
+The real pages compared are the 22 pages the text was tuned on.
 
 ## Held-out test (earlier version, tuned on half of the real pages, whole leaves kept together)
 
