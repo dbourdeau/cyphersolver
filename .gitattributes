@@ -9,6 +9,9 @@ targets/law-lauriston-c2-099-1767/verification/consolidation/em_runs/*.tsv white
 targets/holbeck1551/second-test-frozen/** -text
 targets/holbeck1551/second-test-frozen/lecteurs/*.txt whitespace=-trailing-space
 
+# kasuga1904: rule, key, words and score of the 23 December 2026 test stay byte for byte; words.tsv has rows ending in tabs
+targets/kasuga1904/test-frozen/** -text -whitespace
+
 # hashed:start (tools/frozen_attributes.py --write; do not edit by hand)
 lang/* -text
 lang/lexicons/* -text

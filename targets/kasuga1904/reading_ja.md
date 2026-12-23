@@ -1,6 +1,6 @@
 # The messages, code word by code word
 
-Made by verify.py from messages.txt: each code word is replaced by its meaning, in the order of the telegram. `[?]` marks a meaning that is doubtful. The clear texts of 1904 stand in the same volumes (pages in messages.txt); this is not a copy of them.
+Made by verify.py from messages.txt: each code word is replaced by its meaning, in the order of the telegram. `[?]` marks a meaning that is doubtful. The clear texts of 1904 stand in the same volumes (pages in the messages file); this is not a copy of them.
 
 ## GE07a: 1904-01-07, Genoa, Takenouchi -> Tokyo (Kantan) (C09020245700 p.18)
 
@@ -85,3 +85,175 @@ Made by verify.py from messages.txt: each code word is replaced by its meaning, 
 ## SG05c: 1904-02-05, Singapore, Takenouchi -> Tokyo (Hagoromo) (C09020076200 p.50)
 
 士官 二十七 其他ノ人々 約 三百 出港 ノ際 ナラデハ 人数 確定 シ難シ 航路(ハ) ルスン(ノ) 北端(ヨリ) 横須賀軍港 ニ向フ(筈) 已ムヲ得ザレバ 本邦(ノ) 他所(ニ) 寄港 スルヤ(モ) 計リ難シ 速力(ハ) 約 十二 竹内
+
+## TK1211: 1903-12-11, Tokyo, Vice-Minister -> Tamari, London (C09020075600 p.3)
+
+アルゼンチン 巡洋艦 購入 希望 ナシ
+
+## LO09: 1903-12-09, London, Tamari -> Tokyo (Kantan) (C09020075600 p.6)
+
+伊国 ニ於テ 製造 中 アルゼンチン 装甲 [?] [...] 巡洋艦 二隻 弾薬 トモ 百 五十三 万 磅 売却 スト [?] gibbs and sons ヨリ報告アリ 日本政府 購入 見込 ナキヤ 一応伺出 [...] 何分 御返電ヲ待ツ Tamari
+
+## TK1220: 1903-12-20?, Tokyo, Vice-Minister -> Tamari, London (C09020075600 p.22)
+
+アルゼンチン 軍艦 二隻 竣工 期日 取調べ 至急電報セヨ
+
+## LO21: 1903-12-21, London, Tamari -> Tokyo (Kantan) (C09020075600 p.27-28)
+
+アルゼンチン 軍艦 二隻 悉皆 竣工 公試運転結了 御 購入 希望 アラバ 即金 払 百 五十三 万 磅 標準額 トシテ 交渉 ナシ 速ニ 事 決 セザレバ 種々 障害 起ル ベシ 存ズ Tamari
+
+## TK22a: 1903-12-22?, Tokyo (Kantan) -> Tamari, London (C09020075600 p.31-32)
+
+アルゼンチン ノ 軍艦 猶 Gibbs ノ 手ニ於 交渉 出来得 ルヤ 又 製造者 アルゼンチン 政府 トノ 関係 及ビ 売買 ノタメ 中間 立入 モノ 関係 取調 至急電答セヨ
+
+## LO22a: 1903-12-22, London, Tamari -> Tokyo (Kantan) (C09020075600 p.35)
+
+gibbs ノ許ニ 南亜米利加 ヨリノ報告ニ依レバ 又タ 露国 アルゼンチン 軍艦 二艘 購入 セント シツツアリ トノコトナリ Tamari
+
+## PA23: 1903-12-23, Paris, Takenouchi -> Tokyo (Kantan) (C09020075600 p.36)
+
+伊国 行ク Takouchi
+
+## TK22b: 1903-12-22, Tokyo, Vice-Minister -> Takenouchi, Paris (C09020075600 p.39-41)
+
+貴官 内密 且 速カニ 伊国 ニ赴 Ansaldo 会社 製造 中 アルゼンチン 軍艦 二隻 現状ヲ知悉 特ニ 次ノ 諸件 ニ付 詳細 電答セヨ 右 軍艦 genoa 帝国 名誉領事 ヨリ 公使 ヲ経テ 吾政府 買入レ 申込 タルモノ ナリ 貴官 旅費 報知次第 送金 船体 機関 及ビ 兵装 現状 機関 及ビ 大砲 公試 成績 購入 コトハ 未済 ナレドモ 本邦 回航 スルニハ 如何ナル 程度 準備 要 スルヤ 又 出発シ得 ベキ 時日 如何
+
+## TK23: 1903-12-23, Tokyo, Vice-Minister -> Tamari, London (C09020075600 p.44-47)
+
+再考 スルニ 裏面 ヨリ 手続 成功 難シ 認 ルヲ 以テ 智利国軍艦 ニ関 昨日 電訓 取消 アルゼンチン 軍艦 購入 件 ニ関 シテハ 政府 ヨリ Hayashi 公使 電訓 セラレタリ 公使 協議 アラバ Matsuo Iwamotoni 訓令ヲ伝 伊国 臨時出張 [?] 軍艦 検査 セシメ 回航 kotowa 総 先例ニ依 取調ベ 費額 等 申出アレ 右 軍艦 Takenouchi 大佐 ヲシテ 伊国 出張 内密 取調 セシメ ツツアリ 回航 ニ関 シテハ Takenouchi Suzuki 中佐 ヲ 監督官 トシテ 乗組 シメントス 回航員 ニハ 英国人 雇入 コトト為 スベシ
+
+## LO22b: 1903-12-22, London, Tamari -> Tokyo (Kantan) (C09020075600 p.50-51)
+
+昨日 返電 アルゼンチン 政府 ヨリ 売却 委任 [...] 中間 立入 [...] gibbsni 限リ 其他 数名 アルナラン 存ズ 先刻 電報 [...] [...] 露国 手 出シ [...] 以上 果シテ 先ニ gibbs ヨリ 申出 タル 価額 購入 シ得ベキ 否 今 保証シ難シ 速カナル 御決定 仰ギ タル 後 出来得ル丈 購入 試ミ タシ [?] 存ズ 該艦 未ダ アルゼンチン 政府 モノ也 Tamari
+
+## TK24: 1903-12-24, Tokyo -> Tamari, London (C09020075700 p.8-11)
+
+アルゼンチン 軍艦 公使 電報 要領 ニ基 購入 ニ決定セリ 全 代價 一割 specie bank 支店 ヲシテ 公使 命令ニ依 二十八日 仕拂 シメ 残額 保証 仝 銀行 支店 ヲシテ 証書 提出 セシメ 万一 此 問題 不成立 tokiniwa 手付金 取戻 スルハ 勿論 日本政府 ニ於テ 何等 義務 負 zaru kotoni 注意 スベキ 訓令 外務大臣 発 セラル 筈 速ニ 公使 申込 ベシ
+
+## LO25: 1903-12-25, London, Tamari -> Tokyo (Hagoromo) (C09020075700 p.14-15)
+
+一昨日 電訓 対シ 購入 談判ノ結果 公使 外務大臣 ヲ経 詳細報告 [...] 公使 契約 調印 済 報告 アリ 次第 Takenouchi 大佐 Suzuki 中佐 速カニ 本職 免ゼラレ 乗組 命ゼラル コトヲ 希望 調印 済 ノ上ハ 四 週間 以内 期 出帆 回航 途 就カ [...] 見込 Tamari
+
+## TK26a: 1903-12-26, Tokyo -> Takenouchi, Paris (C09020075700 p.16-17)
+
+貴官 及ビ Suzuki 中佐 今回 購入 アルゼンチン 軍艦 監督 トシテ 該艦 乗組 帰朝 命セラル 筈 回航員 英国人 雇フ 筈 ニシテ Tamariye 訓令 セラレ arunitsuki 仝官 協議スベシ 必要 アレバ 英国 出張 スルモ 差支ナシ 内密 ニ 情報 時々 [?] Suzukini 伝ヘヨ
+
+## TK26b: 1903-12-26, Tokyo -> Takikawa, Berlin (C09020075700 p.20-21)
+
+政府 伊国 ニ於テ 製造 中 アルゼンチン 軍艦 購入 ニ付 Suzuki 中佐 該艦 監督 トシテ 乗組 帰朝 命セラル 筈 内密 伝達 セヨ Takenouchi ヨリノ通報 待テ 此事 機密
+
+## GE25: 1903-12-25, Genoa, Takenouchi -> Tokyo (Kantan) (C09020075700 p.25-28)
+
+名誉領事 軍艦 見 監督官 社長 会見 二隻 十五日 以内 出発シ得 回航準備 需品 石炭 コンパス 修正 スペシヤ 立寄 弾薬 積入 ノミ 船体及キカン 兵装 完備 前 日曜日 出渠 残工事 [?] [...] [...] 公試運転 強圧通風 14800 馬力 二十 節 19 自然通風 10/25 十八 72 公試発射 陸上 gohatsu 海上 sanhatsu 成績良好 水雷発射管 付属 スレドモ 水雷 fuzokusezu 監督官 社長 当地ニ於テ 直接談判 望 遅 スレバ 他 取 ラル 恐 吾政府 方針 至急電報セヨ 少クモ 何日 日 [?] [...] dakedemo 至急電報セヨ 電信 宛名 Luardus Genova 小官 嫌疑 避 kurutame 火曜日 帰任 [...] Takenouchi
+
+## TK26c: 1903-12-26, Tokyo -> Takenouchi, Genoa (C09020075700 p.30)
+
+在 英国 Hayashi 公使 ヲシテ 購入 契約 スベク 命令 セラレタリ Matsuo Iwamoto 二十六日 龍動 出発 其地ニ向フ 貴官 便宜 帰任 命ヲ待
+
+## TK27: 1903-12-27, Tokyo -> Tamari, London (C09020075700 p.33-34)
+
+二隻 十五日 以内 出発シ得 回航準備 需品 石炭 コンパス 修正 スペシヤ 立寄 弾薬 積入 ノミ 船体及キカン 兵装 完備 前 日曜日 出渠 公試運転 公試発射 成績良好 Genova 出張中 Takenouchi ヨリ報告
+
+## LO27: 1903-12-27, London, Tamari -> Tokyo (Kantan) (C09020075700 p.37-38)
+
+昨日 公使 伝ヘ ベキ 電報 対シ 返電 英国 銀行 保証 立 コトハ specie bankno 信用 未ダ 充分 ナラザル ニ依 gibbsga 請求 セズ [?] 故ニ 公使 外務大臣ヘ 電報 通 龍動 ニ在ル 日本銀行 預ケ金 暫時 利用 スル コト 至急 取計ハレタシ Tamari
+
+## TK28: 1903-12-28, Tokyo -> Tamari, London (C09020075700 p.39-40)
+
+高砂 回航員 準士官 以上 二十七 下士 三十六 卒 百 三十八 ニシテ 回航費 約 二十三 万 円 ナリシ 今回 回航員 之ニ準 可 ナラン 考フ 参考ノ外 [?] 申進ス 保険料 nokototo 共ニ 便宜 回電 アレ
+
+## LO29: 1903-12-29, London, Tamari -> Tokyo (Kantan) (C09020075700 p.43-44)
+
+回航員 アームストロング社 担任 命ズル筈 一艦 ニ付 回航費 [...] 保険料 トモ 五万 五千 磅 ナリ 之 ヨリ [?] 減 スルモ 増加 スルコト ナキ 旨 アームストロング社 申出 タリ 至急 此 金額 speciebank [...] 一月 十三日 頃 マデニ 出帆 セシムル 計画 中 但 戦時 保険料 附 セズ 明日 三十日 購入 契約書 調印 [?] ノ筈 Tamari
+
+## TK29a: 1903-12-29, Tokyo (Hagoromo) -> Takenouchi, Paris (C09020075800 p.4-5)
+
+genova ニ於テ 購入 軍艦 本邦 回航 中 監督官 トシテ 一艦 乗組 帰朝スベシ suzuki 中佐 貴官 区処 ナシ 他艦 乗組 命ズ ベシ 回航員 並ニ経費 ニ関 シテハ Tamarito 協議スベシ
+
+## TK29b: 1903-12-29, Tokyo (Kantan) -> Tamari, London (C09020075800 p.7-8)
+
+回航費 保険料 Takenouchi 大主計 電 送 公使 命令ニ依 仕拂方 訓令セリ Takenouchi 大佐 suzuki 中佐 監督官 トシテ 乗艦 命ゼラル 回航 件 ニ関 シテハ Takenouchi 大佐 詳細報告 セラレタシ 回航 契約 中 ニハ 監督官 一名 乗艦 セシムル コトヲ 記入 スベシ
+
+## TK29c: 1903-12-29, Tokyo (Hagoromo) -> Takikawa, Berlin (C09020075800 p.9-10)
+
+Suzuki 中佐 伝ヘヨ 貴官 genova ニ於テ 購入 軍艦 回航 中 監督官 トシテ 乗組 帰朝 命ゼラル Takenouchi 大佐 区処 受ケ 服務 スベシ
+
+## PA30: 1903-12-30, Paris, Takenouchi -> Tokyo (Kantan) (C09020075800 p.11)
+
+今夜 龍動 行ク Takoutchi
+
+## TK30b: 1903-12-30, Tokyo (Hagoromo) -> Tamari, London (C09020075800 p.14-15)
+
+Rivadavia Kasuga Moreno Nisshin ト 命名セラル 回航 先 横須賀鎮守府 トス 回航費 請求 ノ通 電 送リタリ 貴官 hayashi 公使 意見 確 両艦 航路 ニ於ケル 各 海鎮 [...] 注意ヲ得度 旨 admiralty ニ 依頼スベシ 又 公使 今回 尽力 ニ対 本官 謝意 伝ヘヨ
+
+## LO30a: 1903-12-30, London, Tamari -> Tokyo (Kantan) (C09020075800 p.17)
+
+両艦 回航 先 佐世保鎮守府 ニテ 宜シキヤ 回航費 五万 五千 磅 以内 ニテ [?] アームストロング社 契約 シテ 宜シキヤ 至急 手続 セザレバ 回航委員 召集 差支 アリ 電信ニテ御指令ヲ乞フ Tamari
+
+## LO30b: 1903-12-30, London, Tamari -> Tokyo (Kantan) (C09020075800 p.26)
+
+本日 購入 契約 調印 済 一月 七日 請取ルベシ 目下 [...] 出張中 matsuo iwamoto 両人 [...] 電報 シ置 タリ Tamari
+
+## PA02: 1904-01-02, Paris, Takenouchi -> Tokyo (Hagoromo) (C09020075800 p.35)
+
+Bucretet 無線電信機 futagirada 13240 フランク 間ニ合 買入スベキヤ 取付ケ 帰朝ノ上 Takouchi
+
+## LO01: 1904-01-01, London, Tamari -> Tokyo (Kantan) (C09020075800 p.39-40)
+
+アームストロング社 日本政府 ニ於テ アルゼンチン 政府 garibaldi general belgrano general mitra general roca ノ 四 艘 購入 セラルル 希望 アリト 伝聞 果シテ [...] ナラバ 仝 社 ニ於テ [?] 充分 安 売却 seshimuru コトヲ 計ル ベシ [...] 回答 都合 アリ 御 意向 電信ニテ 御明示アリタシ Tamari
+
+## TK03a: 1904-01-03, Tokyo (Hagoromo) -> Takenouchi, Paris (C09020075800 p.34)
+
+無線電信機 買入 ルニ 及ハズ
+
+## TK01a: 1904-01-01, Tokyo (Hagoromo) -> Tamari, London (C09020075900 p.6-7)
+
+Kamo 機関中監 帰朝 命ゼラル 購入 軍艦 回航 ノ為メ Takenouchi 大佐 行動 仝ジク セシムベシ 購入 軍艦 回航 船長 及ビ 機関長 日本 到着 直チニ 就役 得ル 様 万般 注意 得 タシトノコト 本職 希望 スル 旨 特ニ 訓示 スベシ
+
+## LO31a: 1903-12-31, London, Takenouchi -> Tokyo (Hagoromo) (C09020075900 p.11-12)
+
+回航中 艦内 構造 充分 研究 本邦 着港 ノ上ハ 直チニ 就役 シ得ベキ 用意 ナシ 不時 出来事 備フル ノ為メ kamo 機関中監 matsumura 少佐 maruyama 大尉 [...] 小官 付属 セシメラレタシ Tamari 異議ナシ 電信ニテ御指令ヲ乞フ 小官 今夜 龍動 発 帰任 Takenouchi heitaro
+
+## LO31b: 1903-12-31, London, Tamari -> Tokyo (Kantan) (C09020075900 p.15-16)
+
+回航 契約 調印 済 一 艘 ニ付 保険料 トモ 五万 磅 一月 九日 マデニ 出帆 シ得ルコト 準備中 回航 時日 十五 海里 以内 速力 ニテ 三十五 日 以内 寄港 ポートサイド 新嘉坡 予定 乗員 毎 一 艘 船長 以下 二百 十四 名 内 [?] 可成 [?] 予備 [?] ノ者 [?] 採 [?] シツツアリ 大臣 ヨリ 御指令 ノ件 委細承知 Tamari
+
+## TK01b: 1904-01-01, Tokyo (Kantan) -> Takenouchi, Paris (C09020075900 p.19)
+
+帰朝 ノ際 秘密電信暗号 ヲ 携帯 スベシ
+
+## TK01c: 1904-01-01, Tokyo (Hagoromo) -> Takikawa, Berlin (C09020075900 p.22)
+
+Tadokoro chikudo 帰朝 命セラル 購入 軍艦 回航 ノ為 Suzuki 中佐 行動 仝ジク セシムベシ 駐在官 帰朝 出来得ル ナラバ 秘密 スル様 希望
+
+## TK01d: 1904-01-01, Tokyo (Hagoromo) -> Takenouchi, Paris (C09020075900 p.27-28)
+
+Matsumura maruyama 帰朝 命ゼラル 貴官 区処 受 ベシ 伝達 セヨ Kamo Tadokoro Chikudo 仝様 命ゼラル Tamari Takikawa 大佐 訓令セリ 今後 電信 宛 名 変更 ノ際 予メ 至急電報セヨ
+
+## TK02: 1904-01-02, Tokyo (Hagoromo) -> Takenouchi, Paris (C09020075900 p.37-38)
+
+回航中 予定航路 変更 スルトキハ 予メ 電報 スルハ 勿論 寄港 地 常ニ 英国 領地 撰ム ベシ 途中 ニ於テ 危険 ナル 情況 陥 ルノ 虞 アラバ 最寄 英国 領 港湾 入 何分 指揮ヲ仰 ベシ bizertani 碇泊 露国軍艦 及ビ 地中海 ニ於ケル 露国水雷艇 行動 注意 怠 ベカラズ
+
+## TK04a: 1904-01-04, Tokyo (Kantan) -> Tamari, London (C09020075900 p.41)
+
+両艦 トモ 先ヅ以テ モルタ 入港 命ヲ待 シメラル コトトナリ タリ 本件 秘密 ヲ要ス
+
+## LO04: 1904-01-04, London, Tamari -> Tokyo (Kantan) (C09020075900 p.45-46)
+
+在 genoa matsuo 造船大監 意見ニ依レバ 露国 我 両艦 出艦 ニ対 妨害 運動 ノミナラズ 目下 同地 多数 同国 艦 [?] 追跡 虞 アルガ故ニ 南亜米利加 通過 得策 [...] [...] 三 四 週間 及 回航費 増加 ヲ要ス 時日 切迫 ニ付 genoa Takenouchi 大佐 直接 何分ノ伝達アリタシ 同時 小官 ニモ 通知アリタシ Tamari
+
+## GE07c: 1904-01-07, Genoa, Takenouchi -> Tokyo (Hagoromo) (C09020076000 p.7)
+
+二隻 共ニ 無事 領収 Takenouchi
+
+## TK08b: 1904-01-08, Tokyo (Kantan) -> Tamari, London (C09020076000 p.28-29)
+
+両艦 共 先ヅ以テ モルタ 入港 命ヲ待 ベシ トノ Takenouchi 大佐 ヘ ノ 電信ハ取消 サレタリ 而シテ スエズ運河 ヲ経 回航 スベシ 電訓 セラレタリ
+
+## TK07b: 1904-01-07, Tokyo (Kantan) -> Takenouchi, Genoa (C09020076000 p.37-38)
+
+マルタ ニ 立寄 ラズ ポートサイド ニ 急行 ノ件 matsuo ヲ経 貴官 電訓 済 伊国政府 通知 ノ件 承知 電気 機関士 乗組 旅費 手当 ノ件 承認 ス
+
+## GE07d: 1904-01-07, Genoa, Takenouchi -> Tokyo (Hagoromo) (C09020076000 p.41-43)
+
+二隻 共ニ 八日 出港ノ筈 マルタ ニ 立寄 ラズ 直チニ ポートサイド ニ 急行 セントス 是非 マルタ ニモ [?] 立寄 ベキヤ 長旒 ナシニ 軍艦旗 掲ゲ 出港 スルコトニ [?] [...] 軍艦 トシテ 交際 勿論 [...] 此旨 伊国政府 ニ 通知 スル様 取計ハレタシ 二隻 トモ 電気 装置 多数 保証機関士 仝様 電気 機関士 各 一名 乗組 最 必要ト認ム 其ガ為 旅費 及ビ 毎月 六百 フランク 手当 必要ト認ム 承認 アリタシ Takenouchi

@@ -1,12 +1,12 @@
 # kasuga1904: a Japanese navy code of 1904, telegrams about the cruisers Kasuga and Nisshin
 
-Twenty-one messages in code, 7 January to 5 February 1904, about bringing the cruisers Kasuga and Nisshin from Genoa to Japan on the eve of the Russo-Japanese War. They pass between the Navy Ministry in Tokyo (address "Hagoromo" or "Kantan"), Captain Takenouchi on the Nisshin, Captain Suzuki on the Kasuga and the naval attache Tamari in London.
+Eighty-five messages in code, 11 December 1903 to 5 February 1904, about bringing the cruisers Kasuga and Nisshin from Genoa to Japan on the eve of the Russo-Japanese War. Sixty-four are in a first code book, twenty-one in a second. The first book was rebuilt from 21 messages; the key was then frozen and tested on telegrams not opened before (`test-frozen/`), and only after that extended. They pass between the Navy Ministry in Tokyo (address "Hagoromo" or "Kantan"), Captain Takenouchi on the Nisshin, the constructors Matsuo and Iwamoto at Genoa, Captain Suzuki on the Kasuga and the naval attache Tamari in London.
 
-**The text was never lost.** The clear texts stand in the same files, on the leaves next to the telegrams, and on seven documents the meaning is written beside each code word. This folder adds the key and the transcription, not a first reading.
+**The text was never lost.** The clear texts stand in the same files, on the leaves next to the telegrams, and on many of the Tokyo sheets the meaning is written beside each code word. This folder adds the key and the transcription, not a first reading.
 
 ## Sources
 
-JACAR (Japan Center for Asian Historical Records), files of the Ministry of Defense: C09020076100, C09020076200, C09020076300, C09020245700. Pages, dates and word counts are in `messages.txt`. Page numbers are those of the online viewer. No image is copied here.
+JACAR (Japan Center for Asian Historical Records), files of the Ministry of Defense: C09020075600, C09020075700, C09020075800, C09020075900, C09020076000, C09020076100, C09020076200, C09020076300, C09020245700. C09020075500 (an index) and C09020076100 p. 42-51 hold no code words. Pages, dates and word counts are in `messages.txt` and `messages2.txt`. Page numbers are those of the online viewer. No image is copied here.
 
 ## Prior work
 
@@ -18,26 +18,48 @@ Nothing on these files was found on 23 December 2026 in this repository, its iss
 
 ## The key
 
-`key.tsv`, made by `verify.py` from `messages.txt`: 351 entries, 346 of them not in Tomokiyo's table.
+`key.tsv`, made by `verify.py` from `messages.txt`: 895 entries. The column `added` separates the 544 that came after the test; the other 351 are the frozen key.
 
-| class | meaning | entries |
-|---|---|---|
-| G | written beside the code word in 1904 | 195 |
-| A | aligned by us on the clear text of 1904 | 130 |
-| G? / A? | the same, doubtful | 4 / 22 |
+| class | meaning | entries | of these, frozen before the test |
+|---|---|---|---|
+| G | written beside the code word in 1903-1904 | 523 | 195 |
+| A | aligned by us on the clear text of the time | 330 | 130 |
+| G? / A? | the same, doubtful | 5 / 37 | 4 / 22 |
+
+A word that got a gloss after the test moves from A to G, so the two columns are not a plain sum. The new entries come from one copy only.
 
 One of the doubtful ones, `durelista`, has no meaning: the clear text of 1904 has a bracketed remark at that place, which both copies read, with doubt, as "characters unclear". Particles and endings are sent in plain letters and stuck to the code word (`wo`, `no`, `ni`, `wa`, `made`, `yori`, `chiu`); names and words not in the book are sent plain.
 
+## Test of the frozen key
+
+The 351 entries, the rule and the program were hashed on 23 December 2026 at 12:40 CET, before any image of C09020075500 to C09020076000 or C09020076100 p. 42-51 was opened. The copied words and clear texts were hashed at 13:00:46, then the program ran once (`test-frozen/result.txt`).
+
+- **77 of 83 entries (92.8%) have the frozen meaning** in telegrams that had no part in the key. The rule asked for 75% and at least 30 entries. By occurrence: 163 of 177.
+- **Controls.** Best of 200 keys with shuffled meanings: 3 of 83. Best of 200 keys shifted by one to three lines: 5 of 83.
+- **The six misses.** `chaalit` "and", `dotard` "at once" and `sbaiaffo` "all" are the same sense, spelled out more fully or shorter by the clerk. `diffusif` is glossed "need" against our "it is necessary to". `atrilera` and `panjiles` have no gloss, and the freely worded clear text lacks them. The score stays as it was.
+- **What it does not show.** The copyist had read the key, so the copy is not blind. The rule kept 23 telegrams; it left out all of the second book (no word in common) and also shorter or less covered telegrams of the first. The rows for G alone and A alone are separate runs and do not add up to the main row.
+- In `test-frozen/`, GE07b and GE07c are the telegrams called GE07c and GE07d here, and second-book ids start with `B2-`.
+
+## The second book
+
+`key2.tsv`, from `messages2.txt`: 419 entries (G 127, A 275, G? 1, A? 16) from 21 telegrams between Tokyo and Matsuo and Iwamoto at Genoa, 28 December 1903 to 18 January 1904. The words are mostly Portuguese. It shares no code word with the first book.
+
+- **Already known of it.** Tomokiyo (same page, note of June 2014) gives four words from 1899 (JACAR C11081493800): `equissimo` patient, `proscrever` already, `alcovitar` at/by, `acarreto` details by post; he takes that code for a stage between the older books and the one of 1904. We found no published key.
+- **Very probably the same book, still in use.** `alcovitar` and `proscrever` occur here with the same meanings, aligned on the clear texts. So the constructors at Genoa seem to have kept the book of 1899. The other two words do not occur, but their meanings fit the places the alphabet gives them.
+- **Its order** is iroha as well: 96.8% of pairs, best of 200 shuffles 55%.
+- **The 52-word telegram from Genoa, 9 January 1904** (C09020076100 p. 13-14) is in this book, and its clear text is on p. 11-12. In 1904 the decoding clerk already failed on one word, `desgrlar` ("one word unclear"), and put a question mark at another passage. We leave `desgrlar` unread, and `trapacear` (at "left for Port Said") unsettled.
+
 ## Checks (`python3 verify.py`)
 
-1. **Word counts.** The number of words written on the form equals the number copied (address and signature included) in all 17 telegrams, 4 to 65 words.
-2. **Repeats.** 65 entries occur in two messages or more; seven of them show a small change of wording and one a change of sense: `aquulis` is glossed "this evening" in SZ15, but the clear text of PS14b has a small insertion there, marked "?" at the time, that looks like "early this morning". Not a blind check: we knew the earlier meaning when we aligned the later message.
+1. **Word counts.** The number of words written on the form equals the number copied (address and signature included) in 48 of 49 telegrams, 4 to 121 words. GE25 has 85 for 86: one word is missing in our copy and we did not find which.
+2. **Repeats.** 303 entries of the first book occur in two messages or more. 29 of them vary, 28 only in wording and one in sense: `aquulis` is glossed "this evening" in SZ15, but the clear text of PS14b has a small insertion there, marked "?" at the time, that looks like "early this morning". In the second book 99 entries repeat, three with a change of wording. Not a blind check: we knew the earlier meaning when we aligned the later message.
 3. **The order test.** The code words in alphabetical order should give the meanings in iroha order.
-   - 194 entries glossed in 1904: every pair in order. Best of 200 shuffles: 57%.
+   - Entries added after the test: 94.1% of pairs in order (486 entries), best of 200 shuffles 54%. Their first kana were given by meaning from one table and not touched up afterwards, so some may be the wrong reading.
+   - In the frozen key (figures of the first version of this folder), 194 entries glossed in 1904: every pair in order. Best of 200 shuffles: 57%.
    - This figure flatters us. We had seen the order before testing it, and we chose the kana readings. Five words that begin with *ji* (`borlasie`, `bijgewit`, `bijou`, `brannte`, `bruellen`) are filed under *chi* because the book seems to put them there. Under *shi*, the usual place, 98.9% of pairs are in order (best of 200 shuffles: 58%).
    - The 117 entries aligned by us also come out in order, but that is no independent proof: the order helped us to align the London telegram.
 
-## Second copy
+## Second copy (the first 21 messages only)
 
 A second Claude agent copied the code words, glosses and clear texts from the same screenshots of the pages, without seeing the first copy (`verification/copy2_words.tsv`, `copy2_clear_texts.txt`, both unchanged; notes in French). It was given the page list only. The two copies were then compared (`compare_copies.py`) and each difference was ruled on from the image (`settled.tsv`) by the agent that made the first copy, not by a third reader.
 
@@ -49,10 +71,11 @@ A second Claude agent copied the code words, glosses and clear texts from the sa
 
 ## Not settled
 
-- Both copies were made by Claude agents. No person has checked them.
+- The 64 telegrams added after the first 21 have one copy only. A second copy and a third reader's ruling are still to be made.
+- Both copies of the first 21 were made by Claude agents. No person has checked them.
 - The London telegram (LO14) has no glosses. It was aligned on the running clear text, and it carries many of the entries of class A.
 - The six open spellings listed above. In SG05b the hour is blotted.
 - `frealty` ("make do", doubtful) falls out of order.
-- The clear texts are transcribed in full in the second copy only.
-- **A second book.** Telegrams signed Matsuo (C09020076100 p. 13-14 and 15; C09020076200 p. 25-28) use other, mostly Portuguese, words. `alcovitar`, which Tomokiyo quotes from 1899, is one of them. Their clear texts are in the same files. No key was made.
-- C09020075500 to C09020076000, and the end of C09020076100, were not opened. Our sweep of the archive notes many more coded telegrams and word-by-word sheets there.
+- For the first 21 messages the clear texts are transcribed in full in the second copy only; those of the test telegrams are in `test-frozen/clears.txt`.
+- Seven words are one letter off a frozen entry with the same meaning, or an ending apart (`ancalat`, `doriche`, `hantaffe`, `menura`, `pelador`, `rytme`, `sanaal`). They are filed under the frozen spelling (`VAR` in `verify.py`); `doriche` and `menura` may well be the true forms.
+- Words whose meaning we could not settle carry class U and are not in the keys. On LO04 p. 45 the glosses are too faint to copy.
