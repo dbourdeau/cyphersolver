@@ -1,0 +1,179 @@
+{
+ "schema_version": 1,
+ "target": "kyiv1922no157",
+ "title": "No. 157/ch: the cipher section of the Kyiv Military District asks for two telegrams again, 13 February 1922",
+ "documents": [
+  {
+   "id": "no157ch",
+   "read": "read in part",
+   "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.657, part 1, PDF p. 126, no. 157/ch",
+   "date": "13 February 1922 (sent 14 February)",
+   "year": 1922,
+   "country": "Ukraine",
+   "route": "Dalkovsky, cipher section, Kyiv Military District -> First Cavalry Corps",
+   "places": {
+    "from": "Kyiv",
+    "to": "unknown"
+   },
+   "language": "Russian",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No gloss found on this message."
+   },
+   "length": {
+    "tokens": 41,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "WBH scan (Wayback Machine copy)",
+    "image_quality": "good",
+    "notes": "Typescript; one pass."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "syllabic"
+  ],
+  "summary": "Each three-digit number 001-900 is a letter pair in a 30 by 30 alphabetical square (Series G); two numbers make a six-digit group. The address is in a separate four-digit code.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "separation": "spaces"
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "distinct_symbols": 10,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "Part 2 of the file searched at overview size only",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "published key",
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22",
+  "human_role": "Brice Dudout chose the lead list and set the rules (hashes before measuring, permuted controls). Claude Opus 5.6 transcribed, tested and read. No human checked the digits or the reading.",
+  "models": [
+   "Claude Opus 5.6 (Anthropic), agent run by Brice Dudout"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Table of 237 values from period glosses on sister radios, applied once: 40 of 53 codes covered, z 7.1 against 200 permuted tables.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Published Series G grid applied unchanged; 32 of 36 words sure.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "Series G grid published in seriesg1922 by Craig Vander Galien, applied without change; address words from the period gloss on no. 235/ch.",
+  "contribution": [
+   "transcription",
+   "catalogue correction"
+  ],
+  "fraction_read": 0.8889,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "32 of 36 words, reading.md; the 2 probable words count as holes",
+  "verification": [
+   "statistical test",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-22",
+   "verdict": "pass",
+   "file": "frozen/mesure/RESULTAT.json",
+   "notes": "Local hashes only; pages seen before the freeze."
+  },
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "key or decipherment used",
+    "note": "the Series G grid (seriesg1922)"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "gloss on no. 235/ch, for four groups of the address",
+    "date": "1922"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "no. 157/ch transcribed and divided into words",
+    "date": "2026-12-22"
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "lead 9598"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Address groups 7116 and 6116",
+    "blocker": "open-codes"
+   },
+   {
+    "item": "Two probable words (reception errors)",
+    "blocker": "illegible"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "no157ch",
+    "label": "No. 157/ch",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "ru",
+    "state": "read in part",
+    "read_share": 0.8889,
+    "summary": "The acting head of the district cipher section asks for two garbled telegrams to be repeated."
+   }
+  ]
+ }
+}
