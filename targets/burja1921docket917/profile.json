@@ -109,7 +109,7 @@
     "last_date": "2026-12-23"
   },
   "outcome": {
-    "class": "read in part",
+    "class": "not read",
     "key": "partial",
     "key_file": [
       "key.tsv",
@@ -148,7 +148,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "Russian",
-        "state": "read in part",
+        "state": "decoded, not read",
         "read_share": 0.443038,
         "cipher_words": 79,
         "holes": 44,
@@ -157,9 +157,14 @@
     ],
     "gaps": [
       {
-        "item": "44 bracketed word(s) containing single-digit wireless reception slips, phonetic spellings, single-context inferences, or damaged tape groups",
+        "item": "43 bracketed words with wireless reception slips, garbled 3-digit groups, or unvalued Burja codes",
+        "blocker": "no-key-material",
+        "detail": "Single-witness Polish Station 11 intercept (CAW-WBH I.301.8.658/2 p. 3, docket 917) with heavy radio interference noted by the operator; a second reception copy or fuller Burja codebook witness would be needed to resolve garbled and unvalued groups."
+      },
+      {
+        "item": "Unread fragmentary closing span at end of intercept",
         "blocker": "illegible",
-        "detail": "Wireless intercept copy in Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.658, part 2, PDF 3, Station 11 fragment for Sixth Army, docket 917."
+        "detail": "Operator noted interference and truncated reception on the sheet (I.301.8.658/2 p. 3)."
       }
     ],
     "credits": [

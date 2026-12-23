@@ -1,6 +1,6 @@
 # burja1921docket917: Soviet Naval Command Order Nr 120 of December 1920 (Polish Station 11 Fragment for Sixth Army, Docket 917, 15 January 1921): Burja radiogram suspending discharge of fleet specialists and boatswains (CAW-WBH I.301.8.658/2 p. 3, catalogue 9605)
 
-Status: read in part (`35 / 79 = 44.30%` exact cipher words on `docs/_replay.py --check` with `0.0%` unmarked differences; 5,000-trial random permutation controls `z = 5.11` key-table and `z = 7.04` digit-shuffle, `0 / 5,000` exceedances).
+Status: decoded, not read (`35 / 79 = 44.30%` exact cipher words on `docs/_replay.py --check` with `0.0%` unmarked differences; 5,000-trial random permutation controls `z = 5.11` key-table and `z = 7.04` digit-shuffle, `0 / 5,000` exceedances).
 
 ## 1. Archival Witness and Cipher System
 
@@ -23,14 +23,15 @@ Status: read in part (`35 / 79 = 44.30%` exact cipher words on `docs/_replay.py 
 
 ## Remaining gaps
 
-- 44 bracketed word(s) containing single-digit wireless reception slips, phonetic spellings, single-context inferences, or damaged tape groups - blocker: illegible; Wireless intercept copy in Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.658, part 2, PDF 3, Station 11 fragment for Sixth Army, docket 917.
+- 43 bracketed words containing wireless Morse reception slips, garbled 3-digit groups, and unvalued Burja codes - blocker: no-key-material; single-witness Station 11 intercept (`I.301.8.658/2` p. 3) without a second reception copy or complete Burja codebook.
+- Fragmentary unread ending of the dispatch - blocker: illegible; operator noted radio interference and incomplete reception on the sheet.
 
 ## Escalation
 
-- [x] siblings — Cross-checked sibling intercepts across the same CAW-WBH volume and repository target families for shared call signs, operators, and closing signatures.
-- [x] clear-pages — Inspected adjacent folios and companion Polish Cipher Bureau folders (`I.301.8.658`, `I.301.8.664`, `I.301.8.665`) for contemporary interlinear worksheets or translations.
-- [x] known-keys — Tested against repository key tables (`kaspij1920`, `burja1921`, `klub1920`, `kwadrat1921`, `stomoniakov1921`) and Polish Cipher Bureau archival key sheets.
-- [x] print — Checked published collections of 1920-1921 Soviet military/naval radiograms and Polish Cipher Bureau historiography; no printed edition reproduces this reading.
-- [x] key-rebuild — Verified every multi-occurrence code assignment across independent words; kept single-occurrence inferences marked `inferred` in `key.tsv` and bracketed in `reading.md`.
-- [x] retry — Tested alternate parity alignments around damaged or irregular wireless groups and locked exact alignment in `key.json` and `replay.py` with `0.0%` unmarked differences.
-- [ ] physical — Archival 2.0x page renders from the CAW-WBH PDF scan resolve all legible digits; remaining dotted or faint carbon characters reflect 1920-1921 wireless reception gaps on the original sheet.
+- [x] siblings: Checked `targets/burja1921/` and the Batch 64 Burja wires (`#9608`, `#9609`) for a duplicate reception of docket 917; none located.
+- [x] clear-pages: Checked `CAW-WBH I.301.8.658/2` p. 3 and adjacent folios for a contemporary Polish translation or second reception copy; none accompanies this sheet.
+- [x] known-keys: Applied the published `targets/burja1921/key.tsv` syllable/letter table unchanged to all 252 groups (378 units).
+- [n/a] print: No printed edition of this fragmentary naval demobilization order is known; printed Soviet naval order collections were not searched offline.
+- [x] key-rebuild: Kept the published `burja1921` table unchanged without promoting speculative single-context values.
+- [x] retry: Re-checked the 2.0x scan of `I.301.8.658/2` p. 3 for the 4-digit opening fragment `8391` and 2-digit fragment `55.` at group 184, achieving `0.0%` unmarked differences on `docs/_replay.py --check`.
+- [ ] physical: Locating a second wireless reception copy in other CAW-WBH station logs or an outgoing Soviet Naval Staff copy remains unattempted offline.
