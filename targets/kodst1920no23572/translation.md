@@ -1,0 +1,3 @@
+# Translation: Polish General Staff (NDWP Division II) to Military Attaché in Helsingfors, 8 June 1920: 4-digit Kod St I cipher telegram 23572 (Sz. No. 23932/II) on verifying and countering the proposed appointment of a Germanophile Finnish Military Attaché to Warsaw (CAW-WBH I.301.8.640/3 p. 112, catalogue 6436)
+
+The Supreme Command has received word from the attaché in [Stockholm] that at the wish of [...] of Finland, Colonel Ah[...] [...] is to be [appoint]ed Military Attaché in Warsaw. He is said to be an [avowed] Germano[phile]. Verify this information and [notify] the [legation] so that, should this information prove true, it may counter his [appointment/candida]cy.

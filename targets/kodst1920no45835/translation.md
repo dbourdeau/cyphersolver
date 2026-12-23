@@ -1,0 +1,3 @@
+# Translation: Polish General Staff (NDWP Division II) to Military Attaché in Brussels, 12 October 1920: 5-digit-packed Kod St I cipher telegram 45835 (Sz. No. 45896/II) on the Zbrucz front and operational demarcation with Gen. Pavlenko's Ukrainian forces (CAW-WBH I.301.8.640/3 p. 14, catalogue 6383)
+
+In reply to no. [...] of [...] [October]. [There is no fixed] demarcation line between Polish detachments and the detachments of General Pavlen[ko]. Ukrainian detachments are ahead of the line of [our] front along the Zbrucz. In [...] however [...] is [designated] [as] demarcating the zone of operations of the [6th] Army and [Pa]vlen[ko]'s detachments.

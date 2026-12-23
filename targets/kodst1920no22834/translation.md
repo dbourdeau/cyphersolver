@@ -1,0 +1,3 @@
+# Translation: Polish General Staff (NDWP Division II) to Military Attaché in Vienna, 4 June 1920: 4-digit Kod St I cipher telegram 22834 (Sz. No. 22660/II) refuting press stories of Polish defeats and ordering paraphrase of encrypted communiques to protect cipher security (CAW-WBH I.301.8.640/3 p. 100, catalogue 6430)
+
+In reply to [your] 138/[t] of 1 June. Reports in [local] newspapers of Polish defeats are un[true]; [...] encrypted communiques of the Supreme Command [may] be used for the purpose of informing local newspaper[s], [presenting them] in [paraphrased] wording [...] so as [not] to compromis[e] the cipher.

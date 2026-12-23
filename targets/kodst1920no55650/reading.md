@@ -1,0 +1,5 @@
+# Reading: Gen. Rozwadowski (NDWP) to Polish Military Mission in Paris, 11 December 1920: 5-digit-packed Kod St I cipher telegram 55650 (Sz. No. 57334/II) on demobilization rather than disarmament of Kaunas and Wilno forces (CAW-WBH I.301.8.640/2 p. 13, catalogue 6362)
+
+# @L01: Na tamt. nr 3 [...]/a z [...] listopada. Akcja prowadzona przez [...] co do [...]enia frontu [naszego] na Litwie i [co] do [...][en]ia w Warszaw[.] bazy dla [...] i [...]e Wiln [...] [...]a cał[...] [...]cjo[m] Naczdow[.]. Należ[y] [się] stara[ć] aby demobilizac[...] - a nie rozbro[...] - tak wojsk kowie[ńskich] [...] i wileń[...] została zarządz[on]ą dla [...] stron wojując[...] [...].
+
+Na tamt. nr 3 [...]/a z [...] listopada. Akcja prowadzona przez [...] co do [...]enia frontu [naszego] na Litwie i [co] do [...][en]ia w Warszaw[.] bazy dla [...] i [...]e Wiln [...] [...]a cał[...] [...]cjo[m] Naczdow[.]. Należ[y] [się] stara[ć] aby demobilizac[...] - a nie rozbro[...] - tak wojsk kowie[ńskich] [...] i wileń[...] została zarządz[on]ą dla [...] stron wojując[...] [...].

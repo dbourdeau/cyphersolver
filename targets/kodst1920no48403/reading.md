@@ -1,0 +1,5 @@
+# Reading: Gen. Kuliński (NDWP) to Polish Military Mission in Sevastopol, 23 October 1920: 5-digit-packed Kod St I cipher telegram 48403 (Sz. No. 46993/II) on Bolshevik radio claims of Gen. Wrangel's defeat at Nikopol-Kakhovka and casualties among Gens. Babiyev and Barbovich (CAW-WBH I.301.8.640/3 p. 6, catalogue 6379)
+
+# @L01: Bolszewicki radjo komunikat prasow[y] z 18/[...] [...]i o klęsk[ach] wojsk Wrangla w rejona[ch] Nikoppol - Marinskoje - Babino i Kachow[ki]. Miały [...] [...] [...]ciu [...] dywizje jazdy i 2 piechot Wrangla, zabity dowódca kubań[sk]j dywizji [generał] Barbijen i ciężko ranny dowódca korpusu jazdy [generał] Barbo[...] [...] zdobycz - [...] [...]ów. [...] [dokładnie] [...]y przebieg [...]y.
+
+Bolszewicki radjo komunikat prasow[y] z 18/[...] [...]i o klęsk[ach] wojsk Wrangla w rejona[ch] Nikoppol - Marinskoje - Babino i Kachow[ki]. Miały [...] [...] [...]ciu [...] dywizje jazdy i 2 piechot Wrangla, zabity dowódca kubań[sk]j dywizji [generał] Barbijen i ciężko ranny dowódca korpusu jazdy [generał] Barbo[...] [...] zdobycz - [...] [...]ów. [...] [dokładnie] [...]y przebieg [...]y.

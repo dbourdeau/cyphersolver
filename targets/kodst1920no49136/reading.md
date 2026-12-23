@@ -1,0 +1,5 @@
+# Reading: Polish General Staff (NDWP Division II) to Maj. Morstin in Paris, 26 October 1920: 5-digit-packed Kod St I cipher telegram 49136 (Sz. No. 49157/II) on reports of troop withdrawal from Gdańsk and Polish readiness to guarantee order in the city and port (CAW-WBH I.301.8.640/3 p. 73, catalogue 6440)
+
+# @L01: Należy [donieść] [...] [...]i i jakie ma podstawy wiadomość o [tem] że [...][om] [...]y na wycofaniu wojsk z Gdańska. Proszę potwierdzać [...] że możemy w każd[e]j chwili [...] do dyspozycji [...] [...]tów [...] [...]y do zapewnienia [zupełn]ego [...]ku w mie[...]e i [...]y Gdańska. [...] do [...] [...]enia powyższego [...] tem [...] [...] stosunki pod tym [...] są dla nas [...] [...] nie [...]e.
+
+Należy [donieść] [...] [...]i i jakie ma podstawy wiadomość o [tem] że [...][om] [...]y na wycofaniu wojsk z Gdańska. Proszę potwierdzać [...] że możemy w każd[e]j chwili [...] do dyspozycji [...] [...]tów [...] [...]y do zapewnienia [zupełn]ego [...]ku w mie[...]e i [...]y Gdańska. [...] do [...] [...]enia powyższego [...] tem [...] [...] stosunki pod tym [...] są dla nas [...] [...] nie [...]e.

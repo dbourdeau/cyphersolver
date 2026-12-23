@@ -1,0 +1,5 @@
+# Reading: Polish General Staff (NDWP Division II) to Military Attaché in Helsingfors, 8 June 1920: 4-digit Kod St I cipher telegram 23572 (Sz. No. 23932/II) on verifying and countering the proposed appointment of a Germanophile Finnish Military Attaché to Warsaw (CAW-WBH I.301.8.640/3 p. 112, catalogue 6436)
+
+# @L01: Naczdow otrzymał wiadomość od attaché ze [...]u że na życz[enie] [...]a Finland[.] ma zosta[ć] [...]any attaché wojskow[m] w Warszaw pułkownika H[...] [...]. Ma [jon] być [...]y[m] ger[m]no[...]em. Wiadomości te należy sprawdzić i [zawiadomi]ć [poselstwo], by mogło w razie sprawdzenia się tych wiadomości przeciwdziała[ć] je[go] [...] [...]ytywie.
+
+Naczdow otrzymał wiadomość od attaché ze [...]u że na życz[enie] [...]a Finland[.] ma zosta[ć] [...]any attaché wojskow[m] w Warszaw pułkownika H[...] [...]. Ma [jon] być [...]y[m] ger[m]no[...]em. Wiadomości te należy sprawdzić i [zawiadomi]ć [poselstwo], by mogło w razie sprawdzenia się tych wiadomości przeciwdziała[ć] je[go] [...] [...]ytywie.

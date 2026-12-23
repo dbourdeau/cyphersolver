@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "target": "kodst1920no47098",
+  "title": "Gen. Rozwadowski (NDWP) to Military Attachés in Riga, Reval and Helsingfors, 13 October 1920: 5-digit-packed Kod St I circular 47098 (Sz. No. 46914/II) requesting urgent reports on Baltic border guard organization and anti-Bolshevik propaganda controls for peacetime transition (CAW-WBH I.301.8.640/3 p. 27, catalogue 6392)",
+  "documents": [
+    {
+      "id": "cat6392",
+      "read": "read in part",
+      "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF p. 27 (Sz. No. 46914/II, disp. 47098)",
+      "date": "1920-10-13",
+      "year": 1920,
+      "country": "Poland",
+      "route": "Warsaw -> Riga, Tallinn and Helsinki",
+      "places": {
+        "from": "Warsaw",
+        "to": "Riga, Tallinn and Helsinki"
+      },
+      "language": "Polish",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 102,
+        "distinct": 102,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=27",
+        "image_quality": "good",
+        "notes": "Transcribed from high-resolution archival PDF renders of Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF p. 27 (Sz. No. 46914/II, disp. 47098), archived locally in crops/witness_p01.jpg. Lowercase typewriter o and l for digits 0 and 1 normalized to ASCII digits."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "code"
+    ],
+    "summary": "Polish General Staff Kod St I 4-digit syllabic/lexical code (targets/kodst1920) superenciphered by per-sheet 10-digit monoalphabetic substitution (Part 1 (indicator 50832): 0-9 -> 1583029764 (fit score 192.77, margin 247.81)) and packed in 5-digit rzymdwa transmission groups after a leading 5-digit indicator group (102 five-digit groups yielding 126 four-digit code units).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Base repository codebook table in targets/kodst1920/key.tsv"
+  },
+  "solution": [
+    {
+      "date": "2026-12-23",
+      "kind": "transcription",
+      "what": "Transcribed 102 five-digit rzymdwa groups and clear preamble/footer from Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF p. 27 (Sz. No. 46914/II, disp. 47098).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "solver",
+      "what": "Recovered per-segment 10! digit-layer substitution (Part 1 (indicator 50832): 0-9 -> 1583029764 (fit score 192.77, margin 247.81)) ciphertext-only over 126 unpacked 4-digit Kod St I frame units.",
+      "result": "worked",
+      "technique": [
+        "exhaustive search",
+        "statistical test"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "sibling key",
+      "what": "Decoded 126 four-digit frame units with confirmed Grade A/B entries of targets/kodst1920/key.tsv, reproducing 55 exact words (67.07% including all open-code and Grade-C holes; 55/60 = 91.7% on valued words, 0.0% unmarked).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "control",
+      "what": "Two 5,000-trial random permutation controls against disjoint Polish lexicon lang/lexicons/pl.json.gz: random 10-digit key permutation (z = 10.44, 0/5000 exceedances) and digit-stream shuffle (z = 10.69, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "No contemporary decipherment or outgoing draft found on or with the CAW-WBH cipher sheet; digit permutation recovered ciphertext-only and read via repository Kod St I table."
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 23 Dec 2026: transcribed 102 five-digit groups from Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF p. 27 (Sz. No. 46914/II, disp. 47098), recovered 10! digit substitution (Part 1 (indicator 50832): 0-9 -> 1583029764 (fit score 192.77, margin 247.81)), aligned 126 four-digit Kod St I units, established Polish reading and English translation, and verified with two 5,000-trial controls."
+    ],
+    "first_date": "2026-12-23",
+    "last_date": "2026-12-23"
+  },
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "method": "read with known key",
+    "method_basis": "Recovered per-sheet 10-digit substitution (Part 1 (indicator 50832): 0-9 -> 1583029764 (fit score 192.77, margin 247.81)) over 102 five-digit groups (126 four-digit code units) and applied confirmed Grade A/B entries of targets/kodst1920/key.tsv, yielding 55 exact words out of 82 total words including all open-code and Grade-C holes (67.07%; 55/60 = 91.7% on valued words, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-23",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (55/60 valued words exact = 91.7%, 27 total holes including 22 open-code spans, 0.0% unmarked, reproduces), docs/_check_reading.py, and two 5,000-trial disjoint Polish lexicon controls in control.py (z = 10.44 / 10.69, 0/5000 exceedances)."
+    },
+    "fraction_read": 0.670732,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured via docs/_replay.py over reading.md against confirmed Grade A/B units in key.tsv, honestly deducting both marked Grade-C/inflected words (5) and all unread/open-code [...] holes (22): 55 of 82 total cipher words exact (67.07%), 0 unmarked.",
+    "texts": [
+      {
+        "doc": "cat6392",
+        "label": "Gen. Rozwadowski (NDWP) to Military Attachés in Riga, Reval and Helsingfors, 13 October 1920: 5-digit-packed Kod St I circular 47098 (Sz. No. 46914/II) requesting urgent reports on Baltic border guard organization and anti-Bolshevik propaganda controls for peacetime transition (CAW-WBH I.301.8.640/3 p. 27, catalogue 6392)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Polish",
+        "state": "read in part",
+        "read_share": 0.670732,
+        "cipher_words": 82,
+        "holes": 27,
+        "summary": "Polish General Staff circular Kod St I dispatch 47098 (Sz. No. 46914/II, signed Lt. Gen. Tadeusz Rozwadowski on the day after the Riga armistice signing, packed in 5-digit groups) to the Polish Military Attachés in Riga, Reval (Tallinn), and Helsingfors (Helsinki) requesting rapid intelligence on host-country border service organization vis-à-vis the Bolsheviks, military line arrangements, countermeasures against Bolshevik propaganda, and border smuggling controls to guide Polish army regulations upon entry into peacetime."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "27 bracketed or open hole(s) (22 unvalued/Grade-C Kod St I code spans [...] and 5 inflectionally completed or Grade-C word forms)",
+        "blocker": "no-key-material",
+        "detail": "Original 1919-1920 Polish General Staff Kod St I codebook is not known to survive; unvalued 4-digit units and Grade-C/disputed entries from targets/kodst1920/key.tsv remain conservatively bracketed."
+      }
+    ],
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-11",
+        "note": "Base Kod St I 4-digit frame vocabulary and codebook reconstruction in targets/kodst1920/key.tsv"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "key or decipherment used",
+        "date": "1920",
+        "note": "Polish General Staff (Oddział II) Cipher Bureau archival scans and draft corpus (Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF p. 27 (Sz. No. 46914/II, disp. 47098))"
+      },
+      {
+        "who": "dokumenty-materialy-1964",
+        "role": "key or decipherment used",
+        "date": "1964",
+        "note": "Printed Polish text of telegram 6442 anchoring initial Kod St I table values"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #6392"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-23",
+        "note": "Transcribed 102 five-digit groups from Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF p. 27 (Sz. No. 46914/II, disp. 47098), recovered per-sheet 10! digit substitution (Part 1 (indicator 50832): 0-9 -> 1583029764 (fit score 192.77, margin 247.81)), decoded 126 Kod St I units (55/82 exact words = 67.07%), established Polish reading and English translation, and verified via replay.py and two 5,000-trial disjoint Polish lexicon controls (with AI assistance (Gemini))"
+      }
+    ]
+  }
+}

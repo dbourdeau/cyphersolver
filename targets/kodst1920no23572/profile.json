@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "target": "kodst1920no23572",
+  "title": "Polish General Staff (NDWP Division II) to Military Attaché in Helsingfors, 8 June 1920: 4-digit Kod St I cipher telegram 23572 (Sz. No. 23932/II) on verifying and countering the proposed appointment of a Germanophile Finnish Military Attaché to Warsaw (CAW-WBH I.301.8.640/3 p. 112, catalogue 6436)",
+  "documents": [
+    {
+      "id": "cat6436",
+      "read": "read in part",
+      "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF p. 112 (Sz. No. 23932/II, disp. 23572)",
+      "date": "1920-06-08",
+      "year": 1920,
+      "country": "Poland",
+      "route": "Warsaw -> Helsinki",
+      "places": {
+        "from": "Warsaw",
+        "to": "Helsinki"
+      },
+      "language": "Polish",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 79,
+        "distinct": 75,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=112",
+        "image_quality": "good",
+        "notes": "Transcribed from high-resolution archival PDF renders of Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF p. 112 (Sz. No. 23932/II, disp. 23572), archived locally in crops/witness_p01.jpg. Lowercase typewriter o and l for digits 0 and 1 normalized to ASCII digits."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "code"
+    ],
+    "summary": "Polish General Staff Kod St I 4-digit syllabic/lexical code (targets/kodst1920) superenciphered by per-sheet 10-digit monoalphabetic substitution (Part 1 (indicator 5843): 0-9 -> 5468097123 (fit score 147.93, margin 147.37)) and transmitted directly in 4-digit rzymdwa groups after a leading 4-digit indicator group (79 four-digit groups yielding 78 four-digit code units).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Base repository codebook table in targets/kodst1920/key.tsv"
+  },
+  "solution": [
+    {
+      "date": "2026-12-23",
+      "kind": "transcription",
+      "what": "Transcribed 79 four-digit rzymdwa groups and clear preamble/footer from Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF p. 112 (Sz. No. 23932/II, disp. 23572).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "solver",
+      "what": "Recovered per-segment 10! digit-layer substitution (Part 1 (indicator 5843): 0-9 -> 5468097123 (fit score 147.93, margin 147.37)) ciphertext-only over 78 unpacked 4-digit Kod St I frame units.",
+      "result": "worked",
+      "technique": [
+        "exhaustive search",
+        "statistical test"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "sibling key",
+      "what": "Decoded 78 four-digit frame units with confirmed Grade A/B entries of targets/kodst1920/key.tsv, reproducing 34 exact words (64.15% including all open-code and Grade-C holes; 34/44 = 77.3% on valued words, 0.0% unmarked).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "control",
+      "what": "Two 5,000-trial random permutation controls against disjoint Polish lexicon lang/lexicons/pl.json.gz: random 10-digit key permutation (z = 10.55, 0/5000 exceedances) and digit-stream shuffle (z = 11.45, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "No contemporary decipherment or outgoing draft found on or with the CAW-WBH cipher sheet; digit permutation recovered ciphertext-only and read via repository Kod St I table."
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 23 Dec 2026: transcribed 79 four-digit groups from Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF p. 112 (Sz. No. 23932/II, disp. 23572), recovered 10! digit substitution (Part 1 (indicator 5843): 0-9 -> 5468097123 (fit score 147.93, margin 147.37)), aligned 78 four-digit Kod St I units, established Polish reading and English translation, and verified with two 5,000-trial controls."
+    ],
+    "first_date": "2026-12-23",
+    "last_date": "2026-12-23"
+  },
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "method": "read with known key",
+    "method_basis": "Recovered per-sheet 10-digit substitution (Part 1 (indicator 5843): 0-9 -> 5468097123 (fit score 147.93, margin 147.37)) over 79 four-digit groups (78 four-digit code units) and applied confirmed Grade A/B entries of targets/kodst1920/key.tsv, yielding 34 exact words out of 53 total words including all open-code and Grade-C holes (64.15%; 34/44 = 77.3% on valued words, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-23",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (34/44 valued words exact = 77.3%, 19 total holes including 9 open-code spans, 0.0% unmarked, reproduces), docs/_check_reading.py, and two 5,000-trial disjoint Polish lexicon controls in control.py (z = 10.55 / 11.45, 0/5000 exceedances)."
+    },
+    "fraction_read": 0.641509,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured via docs/_replay.py over reading.md against confirmed Grade A/B units in key.tsv, honestly deducting both marked Grade-C/inflected words (10) and all unread/open-code [...] holes (9): 34 of 53 total cipher words exact (64.15%), 0 unmarked.",
+    "texts": [
+      {
+        "doc": "cat6436",
+        "label": "Polish General Staff (NDWP Division II) to Military Attaché in Helsingfors, 8 June 1920: 4-digit Kod St I cipher telegram 23572 (Sz. No. 23932/II) on verifying and countering the proposed appointment of a Germanophile Finnish Military Attaché to Warsaw (CAW-WBH I.301.8.640/3 p. 112, catalogue 6436)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Polish",
+        "state": "read in part",
+        "read_share": 0.641509,
+        "cipher_words": 53,
+        "holes": 19,
+        "summary": "Polish General Staff 4-digit Kod St I dispatch 23572 (Sz. No. 23932/II) to the Polish Military Attaché in Helsingfors (Helsinki) relaying intelligence from the attaché in Stockholm that Finland intends to appoint a Colonel Ah[...] — reported to be a committed Germanophile — as Finnish Military Attaché in Warsaw, and instructing him to verify the report and notify the Polish legation so it can counter the initiative if confirmed."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "19 bracketed or open hole(s) (9 unvalued/Grade-C Kod St I code spans [...] and 10 inflectionally completed or Grade-C word forms)",
+        "blocker": "no-key-material",
+        "detail": "Original 1919-1920 Polish General Staff Kod St I codebook is not known to survive; unvalued 4-digit units and Grade-C/disputed entries from targets/kodst1920/key.tsv remain conservatively bracketed."
+      }
+    ],
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-11",
+        "note": "Base Kod St I 4-digit frame vocabulary and codebook reconstruction in targets/kodst1920/key.tsv"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "key or decipherment used",
+        "date": "1920",
+        "note": "Polish General Staff (Oddział II) Cipher Bureau archival scans and draft corpus (Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF p. 112 (Sz. No. 23932/II, disp. 23572))"
+      },
+      {
+        "who": "dokumenty-materialy-1964",
+        "role": "key or decipherment used",
+        "date": "1964",
+        "note": "Printed Polish text of telegram 6442 anchoring initial Kod St I table values"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #6436"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-23",
+        "note": "Transcribed 79 four-digit groups from Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF p. 112 (Sz. No. 23932/II, disp. 23572), recovered per-sheet 10! digit substitution (Part 1 (indicator 5843): 0-9 -> 5468097123 (fit score 147.93, margin 147.37)), decoded 78 Kod St I units (34/53 exact words = 64.15%), established Polish reading and English translation, and verified via replay.py and two 5,000-trial disjoint Polish lexicon controls (with AI assistance (Gemini))"
+      }
+    ]
+  }
+}

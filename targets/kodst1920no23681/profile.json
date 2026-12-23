@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "target": "kodst1920no23681",
+  "title": "Polish General Staff (NDWP Division II) to Lt. Michalski in Sevastopol, 11 June 1920: three-key 4-digit Kod St I cipher telegram 23681 (Sz. No. 23980/II) urging an unofficial approach to Gen. Wrangel on launching a Crimean offensive during heavy Ukrainian-front fighting (CAW-WBH I.301.8.640/3 p. 124, catalogue 6438)",
+  "documents": [
+    {
+      "id": "cat6438",
+      "read": "read in part",
+      "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF p. 124 (Sz. No. 23980/II, disp. 23681)",
+      "date": "1920-06-11",
+      "year": 1920,
+      "country": "Poland",
+      "route": "Warsaw -> Sevastopol",
+      "places": {
+        "from": "Warsaw",
+        "to": "Sevastopol"
+      },
+      "language": "Polish",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 173,
+        "distinct": 166,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=124",
+        "image_quality": "good",
+        "notes": "Transcribed from high-resolution archival PDF renders of Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF p. 124 (Sz. No. 23980/II, disp. 23681), archived locally in crops/witness_p01.jpg. Lowercase typewriter o and l for digits 0 and 1 normalized to ASCII digits."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "code"
+    ],
+    "summary": "Polish General Staff Kod St I 4-digit syllabic/lexical code (targets/kodst1920) superenciphered by per-sheet 10-digit monoalphabetic substitution (Part 1 (indicator 3025): 0-9 -> 3102594768 (fit score 154.59, margin 152.42), Part 2 (switch 8888): 0-9 -> 3108295467 (fit score 47.58, margin 63.06), Part 3 (switch 2222): 0-9 -> 7693845201 (fit score 97.78, margin 77.21)) and transmitted directly in 4-digit rzymdwa groups after a leading 4-digit indicator group (173 four-digit groups yielding 170 four-digit code units).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Base repository codebook table in targets/kodst1920/key.tsv"
+  },
+  "solution": [
+    {
+      "date": "2026-12-23",
+      "kind": "transcription",
+      "what": "Transcribed 173 four-digit rzymdwa groups and clear preamble/footer from Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF p. 124 (Sz. No. 23980/II, disp. 23681).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "solver",
+      "what": "Recovered per-segment 10! digit-layer substitution (Part 1 (indicator 3025): 0-9 -> 3102594768 (fit score 154.59, margin 152.42), Part 2 (switch 8888): 0-9 -> 3108295467 (fit score 47.58, margin 63.06), Part 3 (switch 2222): 0-9 -> 7693845201 (fit score 97.78, margin 77.21)) ciphertext-only over 170 unpacked 4-digit Kod St I frame units.",
+      "result": "worked",
+      "technique": [
+        "exhaustive search",
+        "statistical test"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "sibling key",
+      "what": "Decoded 170 four-digit frame units with confirmed Grade A/B entries of targets/kodst1920/key.tsv, reproducing 73 exact words (65.77% including all open-code and Grade-C holes; 73/86 = 84.9% on valued words, 0.0% unmarked).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "control",
+      "what": "Two 5,000-trial random permutation controls against disjoint Polish lexicon lang/lexicons/pl.json.gz: random 10-digit key permutation (z = 12.80, 0/5000 exceedances) and digit-stream shuffle (z = 13.03, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "No contemporary decipherment or outgoing draft found on or with the CAW-WBH cipher sheet; digit permutation recovered ciphertext-only and read via repository Kod St I table."
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 23 Dec 2026: transcribed 173 four-digit groups from Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF p. 124 (Sz. No. 23980/II, disp. 23681), recovered 10! digit substitution (Part 1 (indicator 3025): 0-9 -> 3102594768 (fit score 154.59, margin 152.42), Part 2 (switch 8888): 0-9 -> 3108295467 (fit score 47.58, margin 63.06), Part 3 (switch 2222): 0-9 -> 7693845201 (fit score 97.78, margin 77.21)), aligned 170 four-digit Kod St I units, established Polish reading and English translation, and verified with two 5,000-trial controls."
+    ],
+    "first_date": "2026-12-23",
+    "last_date": "2026-12-23"
+  },
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "method": "read with known key",
+    "method_basis": "Recovered per-sheet 10-digit substitution (Part 1 (indicator 3025): 0-9 -> 3102594768 (fit score 154.59, margin 152.42), Part 2 (switch 8888): 0-9 -> 3108295467 (fit score 47.58, margin 63.06), Part 3 (switch 2222): 0-9 -> 7693845201 (fit score 97.78, margin 77.21)) over 173 four-digit groups (170 four-digit code units) and applied confirmed Grade A/B entries of targets/kodst1920/key.tsv, yielding 73 exact words out of 111 total words including all open-code and Grade-C holes (65.77%; 73/86 = 84.9% on valued words, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-23",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (73/86 valued words exact = 84.9%, 38 total holes including 25 open-code spans, 0.0% unmarked, reproduces), docs/_check_reading.py, and two 5,000-trial disjoint Polish lexicon controls in control.py (z = 12.80 / 13.03, 0/5000 exceedances)."
+    },
+    "fraction_read": 0.657658,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured via docs/_replay.py over reading.md against confirmed Grade A/B units in key.tsv, honestly deducting both marked Grade-C/inflected words (13) and all unread/open-code [...] holes (25): 73 of 111 total cipher words exact (65.77%), 0 unmarked.",
+    "texts": [
+      {
+        "doc": "cat6438",
+        "label": "Polish General Staff (NDWP Division II) to Lt. Michalski in Sevastopol, 11 June 1920: three-key 4-digit Kod St I cipher telegram 23681 (Sz. No. 23980/II) urging an unofficial approach to Gen. Wrangel on launching a Crimean offensive during heavy Ukrainian-front fighting (CAW-WBH I.301.8.640/3 p. 124, catalogue 6438)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Polish",
+        "state": "read in part",
+        "read_share": 0.657658,
+        "cipher_words": 111,
+        "holes": 38,
+        "summary": "Three-part 4-digit Kod St I strategic directive 23681 (Sz. No. 23980/II, 173 groups switching digit permutation at 8888 and 2222) to Lieutenant Michalski at the Polish Military Mission in Sevastopol reporting heavy Polish fighting on the Ukrainian front, instructing him to point out in talks with General Wrangel that the present moment is advantageous for launching a Crimean offensive without committing Poland officially, noting that such a Crimean offensive would influence Poland's attitude, and requesting reports on Wrangel's offensive and Bolshevik forces tied down."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "38 bracketed or open hole(s) (25 unvalued/Grade-C Kod St I code spans [...] and 13 inflectionally completed or Grade-C word forms)",
+        "blocker": "no-key-material",
+        "detail": "Original 1919-1920 Polish General Staff Kod St I codebook is not known to survive; unvalued 4-digit units and Grade-C/disputed entries from targets/kodst1920/key.tsv remain conservatively bracketed."
+      }
+    ],
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-11",
+        "note": "Base Kod St I 4-digit frame vocabulary and codebook reconstruction in targets/kodst1920/key.tsv"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "key or decipherment used",
+        "date": "1920",
+        "note": "Polish General Staff (Oddział II) Cipher Bureau archival scans and draft corpus (Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF p. 124 (Sz. No. 23980/II, disp. 23681))"
+      },
+      {
+        "who": "dokumenty-materialy-1964",
+        "role": "key or decipherment used",
+        "date": "1964",
+        "note": "Printed Polish text of telegram 6442 anchoring initial Kod St I table values"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #6438"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-23",
+        "note": "Transcribed 173 four-digit groups from Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF p. 124 (Sz. No. 23980/II, disp. 23681), recovered per-sheet 10! digit substitution (Part 1 (indicator 3025): 0-9 -> 3102594768 (fit score 154.59, margin 152.42), Part 2 (switch 8888): 0-9 -> 3108295467 (fit score 47.58, margin 63.06), Part 3 (switch 2222): 0-9 -> 7693845201 (fit score 97.78, margin 77.21)), decoded 170 Kod St I units (73/111 exact words = 65.77%), established Polish reading and English translation, and verified via replay.py and two 5,000-trial disjoint Polish lexicon controls (with AI assistance (Gemini))"
+      }
+    ]
+  }
+}
