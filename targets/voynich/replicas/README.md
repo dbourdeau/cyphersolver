@@ -81,6 +81,9 @@ the first, 2 of 7 in the second. Nobody has judged the final pages blind.
 
 ## Other modern imitations
 
+Two pictures are shown with credit. `docs/vreplicas/other_gaskell_bowern.png`: right half of figure 4 in Gaskell and Bowern 2022
+(CEUR-WS Vol-3313, paper 4), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). `docs/vreplicas/other_timm.png`: top of page 1
+of `generated_text.pdf`, https://github.com/TorstenTimm/SelfCitationTextgenerator, MIT licence, Copyright (c) 2019 Torsten Timm, cropped.
 The list on the page was compiled from web sources on 23 December 2026; the links are on the page. Papers by Rugg, Rugg and Taylor,
 Timm and Schinner, and Greshko were checked through abstracts, repositories or news reports, not read in full. Serafini's 2009
 statement is taken from Wikipedia. The Reconstructing Quire 15 entry rests on its maker's own account.
