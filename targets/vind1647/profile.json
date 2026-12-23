@@ -25,12 +25,12 @@
    },
    "transcription": {
     "by": "llm from images",
-    "source": "Arkivalieronline image 48691601 at full size; one frozen transcription before the solve, one blind transcription by a second AI agent, eight signs re-read after the solve (listed in transcription.txt)",
-    "corrections": 8,
+    "source": "Arkivalieronline image 48691601 at full size; one frozen transcription before the solve, one blind transcription by a second AI agent, eight signs re-read after the solve (listed in transcription.txt; two more signs changed on 23 Dec 2026 from two new blind copies)",
+    "corrections": 10,
     "image_quality": "good"
    },
    "length": {
-    "tokens": 343,
+    "tokens": 342,
     "unit": "letters",
     "measured": true,
     "file": "transcription.txt"
@@ -71,10 +71,11 @@
   ],
   "attack": "ciphertext-only",
   "first_date": "2026-11-26",
-  "last_date": "2026-11-27",
+  "last_date": "2026-12-23",
   "human_role": "Andrew Beling chose the Danish key file as a target, agreed on 25 Nov 2026 to the image use, in his recorded words \"I agree with your plans and the image use for item 2\" and set the rules (frozen plan, blind transcription, controls); AI agents transcribed, solved, checked and wrote up. No person has checked the reading.",
   "models": [
-   "Claude Opus 5.5 (Anthropic), agents run by Andrew Beling"
+   "Claude Opus 5.5 (Anthropic), agents run by Andrew Beling",
+   "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout (blind re-reading, 23 Dec 2026)"
   ]
  },
  "solution": [
@@ -179,6 +180,15 @@
    "kind": "verification",
    "what": "Reading review by Brice Dudout (review on PR #1036, 30 Nov 2026, assisted by Claude): own implementation of the twelve pairs gives decryption.txt on all 12 lines; transcription compared with the Rigsarkivet image on lines 1-4 and 9-12; read as sentences, 17th-century Danish; grade B. Recorded in profile.json at the integration (Claude, AI agent, for Daniel Bourdeau; decision by Daniel Bourdeau, 1 Dec 2026), with Daniel Bourdeau's credit as pointer accepted and no lead entry. Class unchanged: read in part, 65 of 74 (0.878).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "Two new blind copies of the twelve lines by model readers (Claude Opus 5.6, not told the document, language, key or reading), rule hashed before the strips were made: they agree with the folder on 325 and 324 of 326 signs not under review. Two signs changed: hmlu to hmu (dit) and eotpq to ootpq (bogstaffuer; the two readings of 26 Nov 2026 had e). Read words 65 to 67 of 74. broder and alle stay holes: the copies are divided. Run by Claude for Brice Dudout; no person has checked the signs.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -190,9 +200,9 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.878,
+  "fraction_read": 0.905,
   "fraction_read_method": "measured",
-  "fraction_read_source": "count_words.py over transcription.txt and key.tsv: 65 of 74 cipher words read, 9 holes (each needs a changed or supplied letter, rests on a sign re-read after the solve on the sense alone, or is not understood); 64 of 74 if the first sign of line 7 is l.",
+  "fraction_read_source": "count_words.py over transcription.txt and key.tsv: 67 of 74 cipher words read, 7 holes (each needs a changed or supplied letter, rests on a sign re-read after the solve on the sense alone, or is not understood); 66 of 74 if the first sign of line 12 is e, as in the two readings of 26 Nov 2026.",
   "verification": [
    "matched control"
   ],
@@ -200,12 +210,7 @@
    {
     "item": "line 01, yqfhpq ('broder'), and line 11, xkkp ('alle')",
     "blocker": "illegible",
-    "detail": "the second sign of each was re-read after the solve on the sense alone (frozen reading y and d, blind reading g and h); the image does not settle it"
-   },
-   {
-    "item": "line 06, hmlu ('dikt')",
-    "blocker": "illegible",
-    "detail": "third sign l or z on the microfilm image; neither gives a sure word ('dict' = dit is possible)"
+    "detail": "the second sign of each was re-read after the solve on the sense alone (frozen reading y and d, blind reading g and h); the two blind copies of 23 Dec 2026 are divided on both (g and q, k and h); the image does not settle it"
    },
    {
     "item": "line 12, mgofqh ('inford')",
@@ -213,9 +218,9 @@
     "detail": "fifth sign q or g; neither gives a sure word ('indført' is possible)"
    },
    {
-    "item": "lines 09-12, four writer's slips: grende (trende), ocd (och), staffueh (staffued), bogstapfuer (bogstaffuer)",
+    "item": "lines 09-11, three writer's slips: grende (trende), ocd (och), staffueh (staffued)",
     "blocker": "needs-physical-access",
-    "detail": "read from the sense and standing in both transcriptions; only the original or a colour image could show a correction the film loses"
+    "detail": "read from the sense and standing in all four transcriptions; only the original or a colour image could show a correction the film loses"
    },
    {
     "item": "line 04, exercer (exercere)",
@@ -237,6 +242,13 @@
     "note": "listed this leaf (image 126 of TKUA Alm. del 3 nr. 112, 'Mitto tibi navem sine prora puppique', with a letter cipher) in targets/biermann1675/keyhunt.md line 84; a mention, not a decipherment",
     "date": "2026-10-27",
     "source": "https://github.com/dbourdeau/cyphersolver/blob/bb3b611ca91f633878a58934ac77125205a7efc2/targets/biermann1675/keyhunt.md#L84"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "note": "with Claude (Anthropic): two blind copies of the twelve lines, two signs changed (dit, bogstaffuer), 65 to 67 of 74 words",
+    "date": "2026-12-23",
+    "source": "pull request (review/blind2/)"
    }
   ],
   "texts": [
@@ -249,7 +261,7 @@
     "translation": "translation.md",
     "language": "da",
     "state": "read in part",
-    "read_share": 0.878,
+    "read_share": 0.905,
     "reading_review": {
      "grade": "B",
      "by": "B. Dudout (review assisted by Claude, claude-opus-5-5)",
@@ -260,7 +272,7 @@
     },
     "floor_used": false,
     "cipher_words": 74,
-    "holes": 9,
+    "holes": 7,
     "summary": "Vind answers a cipher puzzle sent through his mother: it was too easy, though [three] chancery clerks had worked on it and had not [spelt] it right; the Latin close calls it the solution of the reader's Gordian knot. Words in square brackets rest on holes."
    }
   ],

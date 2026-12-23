@@ -7,16 +7,15 @@ usage: python3 -I targets/vind1647/count_words.py"""
 import random
 from pathlib import Path
 HERE = Path(__file__).resolve().parent
-HOLE = {37: 'hmlu -> dikt: third sign doubtful (l or z); "dict" (= dit, your)? not settled',
-        61: 'nqpghp -> grende: "trende" (three) wanted; the first sign is clearly n (= g)',
+HOLE = {61: 'nqpghp -> grende: "trende" (three) wanted; the first sign is clearly n (= g)',
         65: 'fzh -> ocd: "och" wanted; d and h are a cipher pair, so a slip h for d',
         68: 'Wuxootpd -> staffueh: "staffued" (stavet) wanted; the same d/h slip',
         74: 'mgofqh -> inford: "indført"? not settled',
         22: 'papqzpq -> exercer: "exercere" wants a supplied final e',
-        73: 'yfnWuxeotpq -> bogstapfuer: "bogstaffuer" wants f for the e-like sign (cipher e = p) that both readers saw',
         2: 'yqfhpq -> broder: the second sign was re-read y -> q after the solve, on the sense alone (frozen reader y, blind reader g or q)',
         72: 'xkkp -> alle: the second sign was re-read d -> k after the solve, on the sense alone (frozen reader d or k, blind reader h, k or d)'}
-DOUBT = {45: 'thm (udi): first sign t in the first transcription, l in the blind one (then "kdi", a hole); counted read'}
+DOUBT = {45: 'thm (udi): first sign t in the first transcription, l in the blind one (then "kdi", a hole); counted read; both copies of 23 Dec 2026 have t',
+         73: 'yfnWuxootpq (bogstaffuer): first sign of line 12 e in the two readings of 26 Nov 2026 (then "bogstapfuer", a hole), o in both copies of 23 Dec 2026; counted read'}
 
 def key():
     k = {}
