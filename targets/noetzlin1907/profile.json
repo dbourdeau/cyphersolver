@@ -17,7 +17,7 @@
     "location": [
      "separate collection"
     ],
-    "source": "Typed decode lists of 1907 in CDLIV.2a.1907.18.2 for six of the seven telegrams (not no. 204), found on 23 Dec 2026; transcribed once in telegrams_1904/lists_1907.txt.",
+    "source": "Typed decode lists of 1907 in CDLIV.2a.1907.18.2 for six of the seven telegrams (not no. 204), found on 23 Dec 2026; matched by date and words; two copies in telegrams_1904/.",
     "partial": true
    },
    "length": {
@@ -117,9 +117,9 @@
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
-     "none"
+     "separate collection"
     ],
-    "source": "No decode on the form; values from the 1908 decode lists (key_1908.tsv), applied by Vincent Johansson (telegrams_1900_1903/).",
+    "source": "Quoted in clear in Noetzlin's letter of 30 December 1903 (CDLIV.2a.1904.13.3, image 2); telegrams_1904/clears_in_letters.tsv.",
     "partial": false
    },
    "length": {
@@ -176,7 +176,7 @@
   {
    "id": "cdliv-2a-1904-13",
    "read": "not read",
-   "shelfmark": "Centro de Estudios de Historia de México (CEHM-Carso), Fondo CDLIV (Colección José Y. Limantour), CDLIV.2a.1904.13 (28 coded cables)",
+   "shelfmark": "Centro de Estudios de Historia de México (CEHM-Carso), Fondo CDLIV (Colección José Y. Limantour), CDLIV.2a.1904.13 (29 coded cables)",
    "date": "7 January - 25 September 1904",
    "year": 1904,
    "country": "Mexico",
@@ -188,20 +188,20 @@
      "interlinear",
      "separate folio"
     ],
-    "source": "Period clears and typed lists filed with 21 of the 28 cables; none for the seven cables sent by Limantour.",
+    "source": "Period clears and typed lists filed with 22 of the 29 cables, and the clear of 13.2 quoted in a letter (13.3); none for six cables sent by Limantour.",
     "partial": true
    },
    "length": {
-    "tokens": 950,
+    "tokens": 962,
     "unit": "code groups",
     "measured": true,
-    "file": "telegrams_1904/cipher_1904.txt"
+    "file": "telegrams_1904/second_copy/telegrams_1904.tsv"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "one AI reader on the public CEHM viewer images (private, not in git); no second copy yet",
+    "source": "two separate AI copies on the public CEHM viewer images (private, not in git), differences settled by a third blind AI reader",
     "image_quality": "good",
-    "notes": "Words passed in clear are counted."
+    "notes": "932 words in common for 940 and 941. Signatures not counted; words passed in clear are counted. 13.5 is in the second copy only."
    },
    "places": {
     "from": "Paris",
@@ -233,7 +233,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "Typed decode lists of the time in CDLIV.2a.1907.18.2 for six of the seven 1907 telegrams, and period clears with 21 of the 28 cables of 1904; the 1908 telegrams also have theirs (CDLIV.2a.1908.18.2).",
+   "where": "Typed decode lists of the time in CDLIV.2a.1907.18.2 for six of the seven 1907 telegrams, and period clears for 23 of the 29 cables of 1904; the 1908 telegrams also have theirs (CDLIV.2a.1908.18.2).",
    "found": "after reading",
    "used": true
   },
@@ -336,9 +336,9 @@
     "detail": "the 1907 decode lists (telegrams_1904/) give most of them; 32 of the 335 words still have no period value, 29 of them in telegram 204; files 1907.18.3-6 not read"
    },
    {
-    "item": "1904 cables and the 1904 and 1907 lists copied once only",
+    "item": "six cables of 1904 without a period clear; images 35-49 of 1907.18.2 copied once only",
     "blocker": "workable",
-    "detail": "a second blind copy is needed; images 35-49 of 1907.18.2 are not transcribed"
+    "detail": "12 of the 80 words of the six cables have no value"
    }
   ],
   "notes": "Decoded in part, not read: values from 1908 decodes carried back to 1907.",
@@ -407,13 +407,13 @@
     "doc": [
      "cdliv-2a-1904-13"
     ],
-    "label": "Noetzlin and Limantour, 28 code telegrams, Jan-Sept 1904 (CEHM CDLIV.2a.1904.13)",
+    "label": "Noetzlin and Limantour, 29 code telegrams, Jan-Sept 1904 (CEHM CDLIV.2a.1904.13)",
     "transcription": "telegrams_1904/cipher_1904.txt",
     "decryption": "telegrams_1904/key_1904.tsv",
     "reading": "telegrams_1904/README.md",
     "language": "fr",
     "state": "decoded, not read",
-    "summary": "Already known in clear at the time for 21 of 28: loan and monetary reform, Paris syndicate, small blue certificates, a candidate for the Banco Nacional. Seven cables of Limantour have no clear and are decoded in part."
+    "summary": "Already known in clear at the time for 23 of 29: loan and monetary reform, Paris syndicate, small blue certificates, a candidate for the Banco Nacional. Six cables of Limantour have no clear and are decoded in part."
    }
   ],
   "key_evidence": "Share of the 335 code words of 1907 found in the 1908 key frozen before the measure: 0.699 (0.594 excluding words the lists pass in clear), against 0.084 at best for 200 random French vocabularies of the same size. The pre-registered bar (0.85) is not met: same code, partial key."

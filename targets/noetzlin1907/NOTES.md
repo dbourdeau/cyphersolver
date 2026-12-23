@@ -46,16 +46,16 @@ Vincent Johansson (issue #2944, PR #2961) applied `key_1908.tsv` to four earlier
 
 ## 1904 telegrams and the 1907 decode lists (23 Dec 2026)
 
-`telegrams_1904/` holds 28 coded cables of 1904 (CDLIV.2a.1904.13), 21 of them with a period clear, and the typed lists of 1907 (CDLIV.2a.1907.18.2). Those lists decode six of the seven telegrams above (all but no. 204), so their text was already known at the time. The key, unchanged, agrees with the 1907 lists on 174 of 183 code words (0.951, bar 0.85 met) and with the 1904 clears on 396 of 473 (0.837, bar 0.85 not met); best shuffled key 0.082. 303 of the 335 words of 1907 now have a period value. Single copies, no second reader: still decoded, not read. Added after the freeze of this folder; the frozen files are unchanged.
+`telegrams_1904/` holds 29 coded cables of 1904 (CDLIV.2a.1904.13), 23 of them with a period clear, and the typed lists of 1907 (CDLIV.2a.1907.18.2). Those lists decode six of the seven telegrams above (all but no. 204), so their text was already known at the time. The telegram numbers are those of the telegraph company on the forms of 1907.18.7; the lists carry only dates, and the match is by date and words (table in telegrams_1904/README.md). "173" is sheets 5 and 6 of a longer cable, found in the list of 25 December. The key, unchanged, agrees with the 1907 lists on 174 of 183 code words (0.951, bar 0.85 met) and with the 1904 clears on 396 of 473 (0.837, bar 0.85 not met); best shuffled key 0.082. 303 of the 335 words of 1907 now have a period value. A second separate copy agrees (1907 lists: 1,433 of 1,433 codes) and a third reader settled the differences; no person has checked them, and the texts are period decipherments, so nothing is claimed as read here. A letter of 30 December 1903 (CDLIV.2a.1904.13.3) also gives the clear of catalogue 10774. Added after the freeze of this folder; the frozen files are unchanged.
 
 ## Remaining gaps
 
 - 101 of 335 code words have no value in the 1908 lists; the 1907 lists give most of them (telegrams_1904/), 32 words still have no period value, 29 of them in no. 204 - blocker: open-codes; the code book is not in the fund.
 - files 1907.18.3-6 (33 other telegrams of 1907) not read - blocker: workable; they may add values and a 1907 check. (The 1901 decoder is now done: see the 1900-1903 section; 10 of its 10 entries agree with the 1908 key.)
-- 11 of the 54 body words of the four 1900-1903 telegrams have no value (dynamite, Boulingrin, halali; accoler, beable; elevation, Clane, ours, ovine, empan; pekin; telegrams_1900_1903/README.md) - blocker: open-codes; the code book is not in the fund.
+- 6 of the 54 body words of the four 1900-1903 telegrams have no value (dynamite, Boulingrin, halali; accoler, beable; pekin); the five others are given by a letter of 30 Dec 1903 (telegrams_1904/clears_in_letters.tsv) - blocker: open-codes; the code book is not in the fund.
 - multi-word lines of the lists are misaligned in places - blocker: workable; a human re-reading of the list pages would fix the values.
 - telegram 204 (May 1907) has no decode list; the six others have one in CDLIV.2a.1907.18.2 (telegrams_1904/) - blocker: open-codes.
-- one single copy of the 1904 cables and of the 1904 and 1907 lists; images 35-49 of 1907.18.2 not transcribed - blocker: workable; a second blind copy is needed before any reading is claimed.
+- images 35-49 of 1907.18.2 copied once only, and six cables of 1904 without a period clear (12 of 80 words open) - blocker: workable.
 
 ## Escalation
 
