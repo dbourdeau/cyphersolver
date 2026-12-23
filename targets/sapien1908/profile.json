@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "target": "sapien1908",
+  "title": "Comandante Miguel Sapién to Gen. José María de la Vega, Palomas and La Ascensión, July 1908 (catalogue 11494)",
+  "documents": [
+    {
+      "id": "T1",
+      "read": "read",
+      "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.4/14710, f. 107 (PDF p. 109)",
+      "date": "16 Jul 1908",
+      "year": 1908,
+      "country": "Mexico",
+      "route": "Comandante Miguel Sapién (Palomas) to Gen. José María de la Vega (Chihuahua)",
+      "language": "Spanish",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 47,
+        "distinct": 30,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/T1_transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_14710.pdf#page=109",
+        "notes": "Transcribed by two independent AI vision passes and re-checked on 300 DPI crop; no human eye-check."
+      },
+      "places": {
+        "from": "Palomas",
+        "to": "Chihuahua"
+      }
+    },
+    {
+      "id": "T2",
+      "read": "read",
+      "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.4/14710, f. 111 (PDF p. 114)",
+      "date": "18 Jul 1908",
+      "year": 1908,
+      "country": "Mexico",
+      "route": "Comandante Miguel Sapién (La Ascensión) to Gen. José María de la Vega (Chihuahua)",
+      "language": "Spanish",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ]
+      },
+      "length": {
+        "tokens": 18,
+        "distinct": 15,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/T2_transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_14710.pdf#page=114",
+        "notes": "Both initial blind AI vision passes made the same three crossed-digit errors (24 for 27, 54 for 57, 57 for 51), corrected on 300 DPI re-inspection after PR #3112 review; faint 1908 interlinear pencil glosses ('lo de Palomas', 'no tiene') read from zoom."
+      },
+      "places": {
+        "from": "La Ascensión",
+        "to": "Chihuahua"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Spanish numeric homophonic substitution (codes 1..61) organized in step-2 arithmetic bands (q=1/3, r=6/8/10, e=7/9/11, t=13/15, o=16/18/20, u=17/19, s=22/24, a=27/29, d=31/33, c=45/47, n=51/53/55, m=57/61), distinct from ballesteros1908.",
+    "symbol_kind": "digits",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "none",
+    "distinct_symbols": 31
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "partial",
+      "found": "during attempt",
+      "used": true,
+      "where": "Two sibling telegrams by Miguel Sapién in exp. XI/481.4/14710 carry contemporary 1908 interlinear pencil glosses: p. 100 (f. 98, 13 Jul 1908, 'tardesal' and 'tresparti', 14 distinct codes) and T2 p. 114 (f. 111, 'lo de Palomas', 'no tiene', 15 distinct codes); T1 (p. 109, 47 tokens) has no glosses or plaintext."
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "known plaintext",
+    "human_role": "Viktor Kvant (kvant) directed the AHSEDENA target selection, transcription workflow, and packaging.",
+    "tools": [
+      "Python (decode.py)"
+    ],
+    "models": [
+      "Google Gemini (visual transcription, 300 DPI gloss verification on pp. 100/109/114, homophonic key reconstruction)"
+    ],
+    "first_date": "2026-12-22",
+    "last_date": "2026-12-23"
+  },
+  "solution": [
+    {
+      "date": "2026-12-22",
+      "kind": "transcription",
+      "what": "Two independent blind AI vision passes transcribed T1 (p. 109, 47 tokens) and T2 (p. 114, 18 tokens); both initial passes made the same three crossed-digit errors on p. 114 (24 for 27, 54 for 57, 57 for 51).",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "access",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "High-resolution zoom of T2 (p. 114) revealed faint 1908 interlinear pencil letters spelling 'lo de Palomas' and 'no tiene', seeding the homophonic key to read unglossed T1 (p. 109).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "verification",
+      "technique": [
+        "plaintext matching",
+        "key matching"
+      ],
+      "what": "Re-inspected 300 DPI renders of p. 114 and p. 100 (f. 98, 13 Jul 1908 Sapién telegram with 1908 pencil glosses 'tardesal' + 'tresparti'). Corrected p. 114 to 27/57 in Palomas and 51 in no (giving 57=m, 51=n, removing spurious 54, and showing T1 'tenemos' has zero slip). Added p. 100 as key evidence (adding 15=t and 24=s and independently confirming 12 existing codes including 6=r, 8=r, 31=d from unglossed T1). Verified deterministically via decode.py (64/65 exact Spanish letters on T1+T2 = 98.46%; 17/17 on p. 100).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "partial",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "20 codes directly attested by contemporary 1908 interlinear pencil glosses on Sapién's telegrams of 13 July (p. 100, key evidence) and 18-20 July (T2, p. 114), extended to 32 codes in step-2 homophonic bands to read unglossed T1 (p. 109) in full.",
+    "contribution": [
+      "transcription",
+      "key recovered",
+      "key extended or corrected"
+    ],
+    "verification": [
+      "contemporary decipherment",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "first_break": true,
+    "fraction_read": 0.9846,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "tokens",
+    "fraction_read_source": "decode.py on ciphertext.txt (T1+T2): 64/65 groups mapped and exact Spanish letters (98.46%; only merged telegraph group 125 for s+p in T1 'tenemos por' is unmapped; zero single-code slips).",
+    "key_file": "key.tsv",
+    "texts": [
+      {
+        "doc": "T1",
+        "state": "read",
+        "transcription": "texts/T1_transcription.txt",
+        "decryption": "texts/T1_decryption.txt",
+        "reading": "texts/T1_reading.md",
+        "translation": "texts/T1_translation.md",
+        "note": "Unglossed 47-group telegram from Palomas (16 Jul 1908); 46/47 mapped and exact Spanish letters (97.9%; 'tenemos' is written correctly with 57=m; only merged telegraph group 125 for s+p is unmapped)."
+      },
+      {
+        "doc": "T2",
+        "state": "read",
+        "transcription": "texts/T2_transcription.txt",
+        "decryption": "texts/T2_decryption.txt",
+        "reading": "texts/T2_reading.md",
+        "translation": "texts/T2_translation.md",
+        "note": "18/18 groups mapped and exact; confirmed by faint 1908 interlinear pencil glosses ('lo de Palomas', 'no tiene')."
+      }
+    ],
+    "credits": [
+      {
+        "who": "kvant",
+        "role": "solution",
+        "date": "2026-12-23",
+        "note": "Viktor Kvant (kvant) with AI assistance: transcription, discovery of faint 1908 pencil glosses on p. 114, verification of p. 100 key evidence, step-2 homophonic key recovery (32 codes), and full reading of T1 and T2."
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogued entry 11494 from AHSEDENA exp. XI/481.4/14710; maintainer review caught three crossed-digit misreadings on p. 114 and identified p. 100 as key evidence."
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "date": "1908",
+        "note": "Contemporary 1908 interlinear pencil glosses on PDF p. 100 (f. 98) and p. 114 (f. 111) in AHSEDENA exp. XI/481.4/14710."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Merged telegraph token 125 in T1 (p. 109, line 6)",
+        "blocker": "no-key-material",
+        "detail": "Represents run-together s+p between 'tenemo-' and '-or aqui' in the receiving copy."
+      },
+      {
+        "item": "Unattested letters (f, g, h, j, k, ll, ñ, v, w, x, y, z) in the 1908 Palomas key",
+        "blocker": "no-key-material",
+        "detail": "Absent from p. 100, T1, and T2."
+      }
+    ]
+  }
+}
