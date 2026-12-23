@@ -140,6 +140,15 @@
       "kind": "access",
       "what": "Write-up pass: fetched canvas 536 from the BnF IIIF service (openapi.bnf.fr) and cut the lower part of the recto, the cipher lines B05 to B11, as the page's cipher snip (docs/lacroix1607_cipher.jpg). No sign was re-transcribed. The NOTES sections Transcription doubts, Remaining gaps and Escalation were put into the checker's format without changing their content; no new escalation work was done.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "verification",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "Blind copy of both cipher pages by shape, compared with transcription.tsv (420 of 446 signs equal after mapping the labels; 24 places settled on the image or left open), and a new reading of the clerk's glosses for signs without a value. A clear copy of this passage was then found on f. 62 of the same volume (Gallica views 486 and 485). Of 170 groups, 150 are spelled by gloss values, 14 need a value from the clear slip and 6 are not read. Four of the 85 strict readings change (B02.08 and B11.08 forces, B08.04 frere, M02.05 pays). The blind order rests on the contributor's own record, and the slip is not a blind test of the gloss values. The main files and fraction_read are unchanged. By Jakub Frackiewicz (KubaFracek) with Claude (Anthropic) through Claude Code, on the work of Craig Vander Galien. See verification_kubafracek/ and the last section of NOTES.md.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -193,6 +202,13 @@
         "date": "2026-12-11",
         "source": "https://gallica.bnf.fr/ark:/12148/btv1b90573494/f536.item",
         "note": "Craig Vander Galien directed the work and is responsible for the submission."
+      },
+      {
+        "who": "kubafracek",
+        "role": "verification",
+        "date": "2026-12-23",
+        "source": "https://gallica.bnf.fr/ark:/12148/btv1b90573494/f486.item",
+        "note": "AI-assisted (Claude, Anthropic, through Claude Code): blind copy, new gloss values and the clear slip on f. 62. No palaeographer has checked it."
       }
     ],
     "key_file": "key.tsv",
