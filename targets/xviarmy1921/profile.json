@@ -534,7 +534,8 @@
     "human_role": "Craig Vander Galien reviewed this reading.",
     "models": [
       "OpenAI Codex",
-      "Google Gemini"
+      "Google Gemini",
+      "Gemini Helium High"
     ]
   },
   "solution": [
@@ -571,6 +572,12 @@
       "kind": "reading",
       "what": "Checked digit variants against enlarged images. The ledger charges every uncertain word as a hole.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "verification",
+      "what": "Independent blind re-transcription and replay check of four complete Part 3 dispatches (6196, 6197, 6204, 6198; 222 groups) by Jakub Frąckiewicz (kubafracek), AI-assisted with Gemini Helium High (orchestrated by Gemini Neon; no human palaeographer check). Combined 216/222 groups (97.30%) and 1321/1327 digits (99.55%) stripping '?'; 6198 88/88 (100.00%, replay identical). Flagged three genuine discrepancies in existing tape.txt files without modifying them: 6204 #22 (495967 vs 496967, changes 'своба' to 'скоба'), 6204 #20 (545987 vs 345987, null digit), and 6196 #30 (083341 vs 085341, skipped repeat run).",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -585,7 +592,8 @@
     ],
     "verification": [
       "matched control",
-      "statistical test"
+      "statistical test",
+      "independent verification"
     ],
     "provenance": "contributed",
     "credits": [
@@ -599,6 +607,12 @@
         "who": "bourdeau",
         "role": "identification",
         "note": "Catalogue entries and archive locators."
+      },
+      {
+        "who": "kubafracek",
+        "role": "verification",
+        "date": "2026-12-22",
+        "note": "Independent blind re-transcription, raw-ink adjudication, and replay check of four complete Part 3 dispatches (6196, 6197, 6204, 6198; 222 groups), AI-assisted with Gemini Helium High (orchestrated by Gemini Neon; no human palaeographer check). See verification_kubafracek/report.md."
       }
     ],
     "texts": [

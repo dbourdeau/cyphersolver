@@ -1,0 +1,134 @@
+# One line per cipher word. at = series:first-last number (1-based, after corrections). word = what is proposed; [..] = lost at the edge or written in clear; "-" = nothing proposed.
+# basis: for a spelled word "key"; for a code "key" (value of the key), "guess" (sentence and alphabetical place), "contradicted" (key value refused, guess given), "none".
+# The status is worked out by decode.py, not typed here.
+letter	at	kind	word	basis	note
+L1	S1:1-1	code	Nürnberg	key	via de Nürnberg; L2 sends the letters by the same way to Bosch
+L1	S2:1-3	word	noi	key	-
+L1	S3:1-5	word	siamo	key	-
+L1	S4:1-9	word	informati	key	-
+L1	S5:1-1	code	König in Böhmen	contradicted	key.tsv has Dennemarck; see NOTES
+L1	S6:1-5	word	fatti	key	fatti d'armi
+L1	S7:1-1	code	Wahrheit	guess	next to 3110 wahl; "conoscendo la ..., disnebbiare li bugiardi rapporti"
+L1	S8:1-3	word	far	key	-
+L1	S8:4-4	code	gut-	guess	key extension: güter; here an adjective, as the glosses guts / güter
+L1	S8:5-5	code	Officia	guess	between 2130 Oberpfalz and 2187 Österreich; "far buoni officii a sua Maestà"
+L1	S9:1-1	code	Majestät	key	"sua ..."
+L1	S10:1-8	word	bugiardi	key	-
+L1	S11:1-3	word	una	key	-
+L1	S12:1-5	word	altra	key	-
+L1	S13:1-2	word	la	key	-
+L1	S13:3-7	word	quale	key	68 not in the key
+L1	S13:8-8	code	Negotiation	guess	just before 2095 Niedersächsischer Creis; "la quale ... procede"
+L1	S14:1-3	word	non	key	-
+L1	S15:1-10	word	facilmente	key	-
+L1	S16:1-9	word	imaginati	key	-
+L1	S17:1-2	word	ma	key	two words, by the marginal note that goes on after them
+L1	S17:3-4	word	li	key	-
+L1	S18:1-1+S19:1-6	word	termine	key	in quel termine; over the line end
+L1	S20:1-1	code	Keiserin	guess	between 1646 Keiser and 1653 Keys.; "l'a ... sarà coronata fra pochi di"
+L1	S21:1-8	word	coronata	key	-
+L1	S22:1-3	word	far	key	-
+L1	S22:4-10	word	credere	key	-
+L1	S23:1-11	word	accommodato	key	last number 48, where 43 = o is expected
+L1	S24:1-1	code	Spanien	guess	Hispania; the glosses of scan 494 of this volume give Espagne, read with doubt
+L1	S25:1-7	word	gemuter	key	German Gemüter
+L1	S25:8-10	word	irr	key	-
+L1	S26:1-1	code	-	none	suspens or subiection, both fit
+L1	S27:1-4	word	quem	key	48 not in the key
+L1	S27:5-9	word	finem	key	-
+L1	S28:1-1	code	Ausschreiben	guess	between 211 Audienz and 234 Austriaci; "Das ... des Reichstags zu ... den 1 Septemb."
+L1	S29:1-1	code	Reichstag	guess	beside 2472, given with doubt as Reichstag
+L1	S30:1-1	code	Regensburg	guess	2453 is glossed Regenspurg on Clm 10397 scan 749
+L1	S32:1-1	code	tractirt	guess	between 2851 Translation and 2854 traitte
+L1	S33:1-9	word	negotiato	key	-
+L1	S34:1-5	word	dieta	key	18 overwritten
+L1	S35:1-1	code	Resident	guess	between 2486 Religionfriden and 2503 Resolution; L3 has "Il signor Residente" in clear in the same greeting as L2 with 2496
+L1	S36:1-1	code	geschickt	key	schick-
+L1	S37:1-8	word	netersol	key	Sir Francis Nethersole; in clear in L2
+L1	S38:1-1	code	König in Böhmen	contradicted	-
+L1	S38:2-3	word	io	key	-
+L1	S38:4-7	word	sono	key	-
+L1	S39:1-3	word	due	key	-
+L1	S40:1-8	word	edinburg	key	21 not in the key; Ödenburg
+L1	S41:1-2	word	ho	key	-
+L1	S42:1-4	word	ogni	key	-
+L1	S43:1-7	word	scripto	key	50 overwritten
+L1	S44:1-1	code	Markgraf von Jägerndorf	key	-
+L1	S45:1-5	word	molti	key	-
+L1	S45:6-6	code	Ungarn	key	-
+L1	S46:1-1	code	Gabor	guess	between 1113 Fürsten and 1160 Gefahr; the ally expected with Jägerndorf and the Hungarians
+L1	S46:2-8	word	aiutara	key	20 on the image, where 29 = i is expected
+L1	S47:1-10	word	indirectum	key	-
+L1	S48:1-1	code	-	none	a person ("signor")
+L1	S48:2-6	word	sotto	key	-
+L1	S49:1-1	code	Resident	guess	-
+L1	S50:1-7	word	mandara	key	-
+L1	S51:1-3	word	mie	key	-
+L1	S52:1-1	code	Briefe	guess	beside 422 lettres
+L1	S53:1-1	code	König in Böhmen	key	-
+L1	S54:1-1	code	Service	guess	between 2622 and 2712 Spanien; L3 "render a sua Maestà"
+L1	S55:1-2	word	io	key	-
+L1	S56:1-5	word	molto	key	-
+L1	S57:1-1	code	Majestät	key	-
+L1	S58:1-5	word	auisi	key	-
+L1	S59:1-1	code	gut-	guess	-
+L1	S59:2-2	code	Orten	guess	just before 2187 Österreich; "vengono sempre de guten Orten"
+L1	S60:1-3	word	non	key	-
+L1	S60:4-5	word	mi	key	-
+L1	S60:6-11+S61:1-4	word	auent[ur]arei	key	the middle is lost in the binding
+L1	S62:1-1	code	Gefahr	key	-
+L1	S63:1-3	word	noi	key	-
+L1	S63:4-8	word	altri	key	131 on the page
+L1	S64:1-2	word	[so]mo	key	"so" in clear at the line end; an odd form for siamo
+L1	S64:3-5	word	non	key	-
+L1	S65:1-7	word	piccolo	key	40 = l from the glosses of this volume
+L2	S66:1-1	code	-	none	-
+L2	S67:1-1	code	Stuttgart	guess	after 2748 Strassburg (gloss, Clm 10397 scan 749), before 2760 Succession; a place
+L2	S68:1-7	word	rusdorf	key	-
+L2	S69:1-9	word	edinbourg	key	Ödenburg
+L2	S70:1-1	code	-	none	-
+L2	S71:1-1	code	König in Böhmen	contradicted	-
+L2	S72:1-4	word	poco	key	-
+L2	S73:1-1	code	Nürnberg	key	-
+L2	S74:1-5	word	bosch	key	-
+L2	S75:1-1	code	Correspondentz	guess	between 651 consequentz and 672 Creistag
+L2	S76:1-1	code	Briefe	key	lettres
+L2	S77:1-1	code	-	none	-
+L2	S78:1-1	code	Gabor	guess	-
+L2	S79:1-1	code	Markgraf von Jägerndorf	key	-
+L2	S80:1-10	word	encaminate	key	-
+L2	S81:1-1	code	Gefahr	key	-
+L2	S82:1-1	code	-	none	-
+L2	S83:1-1	code	Gefahr	key	-
+L2	S83:2-3+S84:1-5	word	r[i]torno	key	cut at the edge
+L2	S85:1-7	word	budiani	key	Batthyány
+L2	S86:1-1	code	geschickt	key	-
+L2	S87:1-1	code	-	none	-
+L2	S88:1-1	code	-	none	-
+L2	S88:2-4	word	-	none	the key gives kol
+L2	S89:1-1	code	Namen	guess	between 1979 and 2095; "io nel ... del ..."
+L2	S90:1-1	code	-	none	-
+L2	S91:1-1	code	-	none	-
+L2	S92:1-7	word	sperari	key	-
+L2	S93:1-1	code	-	none	-
+L2	S94:1-5	word	poco	key	one 47 too many
+L2	S95:1-2	word	ho	key	-
+L2	S96:1-1	code	-	none	-
+L2	S97:1-1	code	Stuttgart	guess	-
+L2	S98:1-6	word	secura	key	-
+L2	S99:1-1	code	Correspondentz	guess	-
+L2	S100:1-6	word	scriua	key	-
+L2	S101:1-2	word	mi	key	-
+L2	S102:1-3	word	uia	key	-
+L2	S103:1-5	word	bosch	key	36 not in the key
+L2	S104:1-1	code	Resident	guess	-
+L3	S105:1-1	code	König in Böhmen	key	-
+L3	S106:1-1	code	Andreas Pawel	key	-
+L3	S107:1-1	code	König in Böhmen	contradicted	"il ritorno del detto 1683" = the 1684 of S105
+L3	S108:1-1	code	Vaterland	guess	before 2964 versicherung; "ritornar alla ..." (patria)
+L3	S109:1-3	word	qui	key	48 not in the key
+L3	S110:1-1	code	Service	guess	-
+L3	S111:1-1	code	Majestät	key	-
+L3	S112:1-1	code	Service	guess	-
+L3	S113:1-10	word	richiamato	key	-
+L3	S114:1-4	word	cose	key	-

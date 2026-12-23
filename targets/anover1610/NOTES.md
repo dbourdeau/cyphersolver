@@ -56,12 +56,12 @@ from two crops and not re-checked sign by sign.
   14 May 1610) proposes that the claims on Jülich and Cleves be brought to terms of justice and that arms be laid down together; the
   King answers by the channel proposed to him, and tells the Archduke to dismiss the troops raised most recently and send the rest back to
   their garrisons if the Queen dismisses hers, the matter to be decided by law. It fits the history (Lerma, five weeks after Henri IV's
-  assassination, the Jülich-Cleves crisis, "tío" = Albert, Philip III's maternal uncle). **Read in part: about 87% of the words**
-  (298 words, 40 holes, counted at the PR review; some words are filled from context without brackets, such as "Su Alteza" and "los pretensores").
+  assassination, the Jülich-Cleves crisis, "tío" = Albert, Philip III's maternal uncle). **Read in part: 88.6% of the words**
+  (264 of 298; 40 holes at the PR review of #2529, 34 since 23 Dec 2026, below; some words are filled from context without brackets, such as "Su Alteza" and "los pretensores").
 - **I 242,59 and I 242,60** (425639 and 425637): the same cédula, Lerma, 10 May 1610, the second marked "Triplicada" and in other
   homophones. On the reading: money is being provided and bills of exchange for 400,000 ducats sent "a mi tío"; the addressee is charged to see that it
-  is spent only on the defence of "esos Estados" if the enemy attacks them; the dispatch is also written in duplicate in other ciphers in case
-  it is intercepted. **Read: about 95% of the words** (106 words, 5 holes). The contributor used I 242,60 as a crib for I 242,59, so the
+  is spent only on the defence of "esos Estados" if the King of France attacks them; the dispatch is also written in others in case
+  it is taken in France (both corrected 23 Dec 2026, below). **Read: 96.2% of the words** (102 of 106). The contributor used I 242,60 as a crib for I 242,59, so the
   agreement is not a blind test.
 - **Key**: his table is this target's `key.tsv` extended, not a fresh fit. Rows added at the end of `key.tsv` (49 signs with a value, graded:
   8 C where the pair I 242,59 / 242,60 puts the sign against a C sign of the same value, 33 M occurring twice or more, 8 I once; none of them matched with a
@@ -135,8 +135,21 @@ Three new comments after the project's reply of 13 Nov:
    another table) and reports that his preregistered test of a family table on held-out I 242,42 failed his bar (0.640
    against 0.252, bar 0.85); I 242,42 is a control here, so it cannot be a blind test any more.
 
+## Two letters to the Count of Fuentes with their clear leaves (Brice Dudout, 23 Dec 2026)
+
+BNE Mss/8695 vol. 1 has two letters of Philip III to Fuentes in this cipher, f. 13 (21 Feb 1610) and f. 40 (5 Mar 1610), each with a clear leaf of the time. Folder `contributor_dudout_bne8695/` (transcriptions, `score.py`, `corrections.tsv`); 49 rows added at the end of `key.tsv`, no row changed.
+
+- The key holds: 0.973 of the groups that had a value fall in place on each letter, against 0.379 and 0.374 for the best of 200 shuffled tables.
+- **I 242,29: unchanged, 77 of 89 words (86.5%).** None of U01, 101, 114, 241, e and fo, nor 28~ and 58~, occurs in either letter. `gelb` = mando is confirmed in the same phrase ("y os encargo y mando", f. 13), but the hole on line 6 is the reading of the sign, which needs the image.
+- **I 242,59 / 60: 5 holes become 4 (102 of 106 words, 96.2%), and one word is corrected.** `pun` is *Rey de Francia* (the *el* before it is written 35 26 or 30 26), not "el enemigo": the money is for the defence of "esos Estados" if the King of France attacks them. `156` is Francia, not "duplicado".
+- **I 242,35: 40 holes become 34 (264 of 298 words, 88.6%).** ninguna, paz, mucho, Francia (twice), Flandes. Four more proposals are not counted.
+- Rows 36, 42 and 77 look wrong (`corrections.tsv`).
+
+These counts start from the review's totals. At the review of #3289 the counted corrections were put into the readings, the translations and `profile.json`.
+
 ## Credits
 
+Brice Dudout (23 Dec 2026, with Claude Opus 5.6) transcribed the two letters to Fuentes and matched them with their clear leaves.
 Damien Bauchau (issue #2529, 16 Dec 2026; transcriptions and readings made with Claude Opus 5.5, as he states) transcribed I 242,35, 59 and 60, extended the key to them and read them.
 Alberto Garvía García (issue #499; report with AI assistance, ChatGPT/Codex as he states) proposed the key and the reading. Brice Dudout (issue #499, 13 Nov 2026; AI agents) sent an independent transcription comparison of f. 53r and pointed to further letters of the family. The Biblioteca Histórica Municipal de Madrid (Ayuntamiento de Madrid) holds the originals; the images are on Memoria de Madrid.
 
@@ -155,6 +168,7 @@ Alberto Garvía García (issue #499; report with AI assistance, ChatGPT/Codex as
 | `contributor/controls.tsv` | his sibling control windows A01-D06 and E01-E04 (issue #499, 13 Nov 2026) |
 | `contributor/i243_18_dudout_alignment.txt` | Brice Dudout's token-by-gloss alignment of I 243,18 (issue #499, 14 Nov 2026) |
 | `contributor_bauchau_242_35_59_60/` | issue #2529 (17 Dec 2026): transcriptions, mechanical decryptions, readings and translations of I 242,35, 59 and 60, and `check_pairs.py`; the rows of `key.tsv` after the "Added 17 Dec 2026" comment come from it |
+| `contributor_dudout_bne8695/` | 23 Dec 2026: the letters to Fuentes of 21 Feb and 5 Mar 1610 (BNE Mss/8695), cipher and clear, `score.py`, `corrections.tsv`; the rows of `key.tsv` after the "Added 23 Dec 2026" comment come from it |
 | `SUPPORTING_EVIDENCE.md` | the contributor's own summary of the supporting material (PR #627, 14 Nov 2026): the related letters I 242,35, 59 and 60, Brice Dudout's alignment of I 243,18, the open groups, links. Checked here on 14 Nov 2026 against this file, `profile.json` and the page: it states no share and no class other than read in part, and changes no reading, key or count. Its list of open groups (U01, 101, 114, 241, e) is the contributor's and is not the whole list: `fo` = so, the signs 28~ and 58~, *otraas*, the clu/du sign of line 4 and `bo`/60 in line 5 are open too (Remaining gaps). The three PDFs it points to (issue #499) return 403 to this session and were not seen by the project; that he examined those letters is his statement. Catalogue 1988, which it gives as the number of this letter, now stands for the three other cipher-only leaves |
 
 

@@ -13,8 +13,12 @@ python3 -I scripts/compare.py transcription/raw/${TR}_cipher_RA.tsv transcriptio
 python3 -I scripts/settle.py transcription/raw/${TR}_cipher_RA.tsv transcription/${TR}_settle_decisions.tsv $W/s.tsv 2>/dev/null; cmp $W/s.tsv transcription/${TR}_cipher_settled.tsv; echo "   identical"
 echo "2. bare letter settled (pivot reader A) and decoded with key v2"
 python3 -I scripts/compare.py transcription/raw/${BARE}_cipher_RA.tsv transcription/raw/${BARE}_cipher_RB.tsv $W/bd.tsv >/dev/null; cmp $W/bd.tsv transcription/${BARE}_disputes.tsv
-printf '# no image decisions; pivot A\n' > $W/nodec.tsv; python3 -I scripts/settle.py transcription/raw/${BARE}_cipher_RA.tsv $W/nodec.tsv $W/bs.tsv 2>/dev/null; cmp $W/bs.tsv transcription/${BARE}_cipher_settled.tsv
-python3 -I scripts/decode.py verification/key_v2.tsv transcription/${BARE}_cipher_settled.tsv transcription/${BARE}_disputes.tsv | cmp - decryption/${BARE}.txt
+printf '# no image decisions; pivot A\n' > $W/nodec.tsv; python3 -I scripts/settle.py transcription/raw/${BARE}_cipher_RA.tsv $W/nodec.tsv $W/bs0.tsv 2>/dev/null
+# 22 Dec 2026: the five third calls the 13 Sep reading used were applied to the settled file (transcription/0913_decisions_2026-12-22.tsv)
+if [ -f transcription/${BARE}_decisions_2026-12-22.tsv ]; then python3 -I scripts/apply_decisions.py $W/bs0.tsv transcription/${BARE}_decisions_2026-12-22.tsv > $W/bs.tsv; else cp $W/bs0.tsv $W/bs.tsv; fi
+cmp $W/bs.tsv transcription/${BARE}_cipher_settled.tsv
+# the key v2 and key v3 decodes of 3 and 6 Dec were made from the settled file before those calls ($W/bs0.tsv)
+python3 -I scripts/decode.py verification/key_v2.tsv $W/bs0.tsv transcription/${BARE}_disputes.tsv | cmp - decryption/${BARE}.txt
 SYSTEM=$SYS python3 -I scripts/aligned.py verification/key_v2.tsv transcription/raw/${BARE}_cipher_RA.tsv transcription/raw/${BARE}_cipher_RB.tsv $W/al.tsv; cmp $W/al.tsv reading/${BARE}_aligned_keyv2.tsv; echo "   identical"
 cd verification
 echo "3. held-out v1 and v2 token and reference files (the v2 extent cut, heldout_settled_raw_v2.txt, was made by hand: see NOTES)"
@@ -30,7 +34,7 @@ echo "8. follow-up of 6 Dec 2026: key v3 rebuilt and decodes"
 sh scripts/build_key_v3.sh $W/v3 >/dev/null; cmp $W/v3/key_v3.tsv verification/key_v3.tsv; echo "   key v3 rebuilt: identical"
 case $T in
   condestable1675)
-    python3 -I scripts/decode.py verification/key_v3.tsv transcription/0913_cipher_settled.tsv transcription/0913_disputes.tsv | cmp - decryption/0913_keyv3.txt
+    python3 -I scripts/decode.py verification/key_v3.tsv $W/bs0.tsv transcription/0913_disputes.tsv | cmp - decryption/0913_keyv3.txt
     SYSTEM=C python3 -I scripts/aligned.py verification/key_v3.tsv transcription/raw/0913_cipher_RA.tsv transcription/raw/0913_cipher_RB.tsv $W/al3.tsv; cmp $W/al3.tsv reading/0913_aligned_keyv3.tsv
     python3 -I scripts/compare.py verification/heldout3_readings/reader_C_119r_cipher.tsv verification/heldout3_readings/reader_D_119r_cipher.tsv $W/d3.tsv >/dev/null; cmp $W/d3.tsv verification/heldout_disputes_v3.tsv
     python3 -I scripts/settle.py verification/heldout3_readings/reader_C_119r_cipher.tsv verification/heldout_decisions_v3.tsv $W/s3.tsv 2>/dev/null; cmp $W/s3.tsv verification/heldout_settled_v3.tsv

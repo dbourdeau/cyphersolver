@@ -188,6 +188,12 @@
       "what": "Strict count on the French files (v10_relabel, coded words only): 42 of 69 words sure in 6153, 339 of 742 in 6154. Both documents are marked decoded, not read.",
       "result": "partial",
       "date": "2026-12-21"
+    },
+    {
+      "kind": "control",
+      "what": "Two separate Claude Opus runs, without key or transcription, read all numbers again from full-size images: 1000 and 996 of the 1001 undoubted numbers agree, 32 of 48 doubtful ones are confirmed by both (second_transcription/). Reading and counts unchanged.",
+      "result": "worked",
+      "date": "2026-12-22"
     }
   ],
   "outcome": {
@@ -245,6 +251,13 @@
         "role": "key or decipherment used",
         "source": "https://archivesdiplomatiques.diplomatie.gouv.fr/ark:/14366/srmxzk3q8g9c",
         "note": "Unidentified decipherer of the March 1818 letter (f. 36r-v) and the hands of the pencil glosses and of f. 86."
+      },
+      {
+        "who": "dudout",
+        "role": "verification",
+        "date": "2026-12-22",
+        "note": "Second transcription of the numbers by two AI runs, in second_transcription/. No change to the key or the reading.",
+        "source": "targets/hyde1818b/second_transcription/README.md"
       }
     ],
     "key_file": "key.tsv",

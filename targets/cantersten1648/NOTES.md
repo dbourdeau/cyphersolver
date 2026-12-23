@@ -229,3 +229,31 @@ File: `contributor_kvant/r32_clear_text/clear_text_009L_012L_032R.md` (diplomati
 
 Viktor Kvant (Precatio), with AI agents: transcription of seven images, the letter table, the held-out test and the decode of the
 bare lines. The contemporary interlinear gloss in the volume is the plaintext used.
+
+## Independent verification (22 Dec 2026, Jakub Frąckiewicz)
+
+AI-assisted blind verification with `Gemini Helium High` (orchestrated by `Gemini Neon`); no human palaeographer check. Full
+report, frozen blind transcription, and replay script are in `verification_kubafracek/` (`report.md`, `blind_transcription.txt`,
+`.gitattributes`, `compare_blind_kubafracek.py`).
+
+- **Blind order caveat:** `targets/cantersten1648/` was kept excluded from sparse checkout until `blind_transcription.txt` was
+  written (strict Unix LF, 3,340 bytes, SHA-256 `7a8d231bbeaa3dfe939ba6f2e9f5fcc8faa0c0b9a1a8bcee24e7065db0ae5851`). Because the
+  digest is first published together with this report in the same PR, the blind order rests on our own record.
+- **Scans used:** Riksarkivet IIIF `R0003211_00032`, `R0003211_00009`, `R0003211_00010`, and `R0003211_00011` (`SE/RA/2115/I/5/17`,
+  Public Domain Mark / CC0; no images committed).
+- **Exact aligned agreement (`compare_blind_kubafracek.py`):** **602 / 648 = 92.90%** raw before adjudication, with **exact** token
+  counts on all three blind-transcribed pages: `00032R` (`299 / 330 = 90.61%`, 33 `?` doubts), `00011L` (`119 / 129 = 92.25%`,
+  7 `?` doubts), and `00009L` (`184 / 189 = 97.35%`, 11 `?` doubts).
+- **Zoomed-ink adjudication (3×–5× raw crops, no overlay):** Of the 46 mismatches, **22** clearly support the blind reading over
+  `contributor_kvant/D/*.tsv` (13 on `00032R`, 5 on `00011L`, 4 on `00009L`), **1** reads differently from both (`00032R L16b`:
+  `35` = `g` in *olägenheten*, vs repo `37` and blind `34?`), **13** are blind slips supporting the repo reading, and **10** are
+  genuinely ambiguous under crossing interlinear strokes or blots. Post-adjudication agreement on unambiguous tokens is
+  **615 / 638 = 96.39%**.
+- **Key discrepancies flagged for maintainers (existing files left untouched):** Correcting the 23 flagged digit misreadings
+  consistently improves the decoded Swedish plaintext under `nyckel_1648.tsv` (e.g., `00011L L05b` `74/94` → `77/97`, *förmodeligen*;
+  `00009L L06, L08` `73` → `33`, *blifva*, *uthlofvar*; `00009L L06` `59?` → `50`, removing a hapax from `nyckel_1648.tsv`;
+  `00009L L09b` `36?` → `35`, *svergie*; `00032R L11b` `76?/5/6` → `78/8/8`, *fördelachtige*; `00032R L03c` `16` → `18`, *tidsp-*;
+  `00032R L05d` `70` → `79`, *tillsamman*; `00032R L12a` `32` → `31`, *hoppas*; `00032R L13a` `19?` → `16`, *coniunctur*;
+  `00032R L16b` `37/13` → `35/73`, *olägenheten*; `00011L L03` `3710?` → `3716`; `00032R L18b` `5935?` → `3935`). The key, cipher
+  system, and `read` status of both letters are confirmed.
+

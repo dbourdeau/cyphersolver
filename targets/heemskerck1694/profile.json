@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "target": "heemskerck1694",
+ "title": "Coenraad van Heemskerck to Griffier Fagel, Adrianople, 16 February 1694: key of the ciphered end of the letter (Nationaal Archief 1.01.02 inv. 11692)",
+ "documents": [
+  {
+   "id": "1694-02-16",
+   "read": "read",
+   "shelfmark": "Nationaal Archief (The Hague), States General, NL-HaNA 1.01.02 inv. 11692, scan 0290 (left page cipher, right page decipherment)",
+   "date": "1694-02-16",
+   "year": 1694,
+   "country": "Netherlands",
+   "route": "Coenraad van Heemskerck (Dutch ambassador, Adrianople) -> Griffier Fagel, The Hague; copy in the register of secret letters",
+   "places": {
+    "from": "Adrianople",
+    "to": "The Hague"
+   },
+   "language": "Dutch",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "\"Ontcyffering\" of the time on the right-hand page of the same scan.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 197,
+    "distinct": 104,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief image, crops enlarged",
+    "image_quality": "good",
+    "notes": "Two transcriptions by two Claude Opus agents, the second blind: all numbers the same. No person has checked them."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic",
+   "nomenclator"
+  ],
+  "summary": "24-letter alphabet, three numbers per letter 24 apart (26-97), shifted by an indicator letter; numbers from 101 up are whole words.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2-4",
+   "separation": "mixed"
+  },
+  "distinct_symbols": 104,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "phrases",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "notes": "The indicator changes seven times in the passage."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The decipherment of the time on the same scan. No earlier key found on 23 Dec 2026; NL-HaNA 1.02.01 inv. 112 (a cipher key in Heemskerck's archive, not digitised) was not seen.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout directed the work. Claude Opus agents found the page, transcribed it, rebuilt the key and wrote the files. No person has checked the numbers or the reading.",
+  "tools": [
+   "Nationaal Archief images",
+   "Python scripts in this folder"
+  ],
+  "models": [
+   "Claude Opus 5.6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Cipher and period decipherment copied from the image.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Rule found by hand on lines 1-4 against the decipherment, then hashed locally.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "what": "120 held-out letters: true key 0.933, best of 200 shuffled alphabets 0.425.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Blind second transcription of both pages by another Claude Opus agent: all 204 groups the same.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Period decipherment on the facing page of the same scan.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "matched control",
+   "contemporary decipherment",
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "first_break": false,
+  "gaps": [
+   {
+    "item": "Code number 566",
+    "blocker": "too-short",
+    "detail": "Occurs once, after 'hoofde'; not identified."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1694-02-16",
+    "reading_review": {"grade": "A", "by": "PR review of #3313 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read the Dutch as sentences with its English: one connected paragraph. The text is the decipherment of the time on the facing page, not a reading with the key, and the file says so. The cipher page of scan 0290 compared with the transcription."},
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_nl.md",
+    "translation": "translation_en.md",
+    "language": "nl",
+    "state": "read",
+    "cipher_markup": "*",
+    "note": "The text is the decipherment of the time, not a reading of ours. decryption.txt is the unedited output of the rule: 23 of 25 words in letters complete; the 53 code numbers have values only from the decipherment.",
+    "summary": "The Grand Vizier tried to have the Kizlar Agha removed through a complaint in the name of the Janissary chiefs; the Sultan sent them away with indignation."
+   }
+  ],
+  "key_file": "key.tsv",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-23",
+    "note": "NL-HaNA 1.01.02 inv. 11692 scan 0290, found in our own sweep of the Nationaal Archief; not in the catalogue, leads or harvest of 11 Nov 2026. Credit asked under the rule in issue #2630. Not 'with solution': the text was read at the time."
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1694",
+    "note": "Decipherment on the facing page.",
+    "published": false
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1694",
+    "note": "The same decipherment, from which the key was taken.",
+    "published": false
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-23",
+    "note": "Brice Dudout, with Claude Opus agents: transcription and key rebuilt from the decipherment."
+   }
+  ],
+  "notes": "No first reading is claimed."
+ }
+}

@@ -1,0 +1,218 @@
+{
+ "schema_version": 1,
+ "target": "allspaugh1864",
+ "title": "Jacob H. Allspaugh's Civil War diary in cipher, 1864-65 (University of Iowa, MsC0008)",
+ "documents": [
+  {
+   "id": "1864-65",
+   "read": "read in part",
+   "shelfmark": "University of Iowa Libraries, Special Collections, MsC0008; Iowa Digital Library pages 258589, 190913, 606879, 623597, 243463, 596579, 414372, 783037, 105807, 768166",
+   "date": "January 1864 to July 1865",
+   "year": 1864,
+   "country": "United States",
+   "language": "English",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "for one sentence only: the writer's later note D in clear, back page 9 of the volume of January to July 1865"
+   },
+   "length": {
+    "tokens": 248,
+    "distinct": 23,
+    "unit": "symbols",
+    "measured": true,
+    "file": "ct/passages.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Iowa Digital Library, full-size pictures; 13-14 February 1864 on a screen-size picture",
+    "image_quality": "fair",
+    "corrections": 0,
+    "notes": "Ten passages, 68 words, 248 signs (decode.py). The whole cipher has 47 passages, 470 words, 1,827 signs; 37 passages are left out. Many signs carry added strokes. A helper's copy by shape is in second_reading/."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One invented sign for each letter, words parted by commas or full stops; many signs altered afterwards with added strokes.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 25,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "separator symbol",
+  "notes": "25 letters have a value; no Z was met. J, Q and X are circular (value taken from the words they are used to read) and are not counted. The drawing of T and G changes over time. A and G are both angles; G is told by a rule of shape."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "The University of Iowa's volunteers transcribed the clear text and marked the cipher as code or left it out. A web search of 21 December 2026 found no decipherment.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling directed the search and the checks and decided which passages are shown.",
+  "tools": [
+   "decode.py",
+   "second_reading/compare.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-12-21",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-21",
+   "kind": "transcription",
+   "what": "Signs copied from the pictures; a second copy by shape by a helper without key or reading.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "hypothesis",
+   "technique": [
+    "repeat/pattern analysis",
+    "contextual inference"
+   ],
+   "what": "Key worked out on five pages of February and March 1864 by guessing words from their pattern and place, then frozen.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Frozen key on the helper's copy of other pages: 76 of 168 complete groups of three signs or more are English words; 10,000 shuffled keys give 7.2 on average, 32 at best. The freeze was not published and the copies are not in this folder.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "The reading of 20 February 1865 was hashed before the writer's later note D in clear was opened; the note tells the same event in nearly the same words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Independent check: key right, first count too high because words from the sense had been added to words from the signs. Recounted word by word in classes.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Doubtful signs settled again on full-size pictures; an outside reader's answers on 35 changed words: 19 agree, 2 disagree, 14 stay open; the doubtful words returned to not read.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "literature search",
+   "what": "Volunteers' transcription and a web search: no decipherment found.",
+   "result": "worked"
+  },
+  {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 210 tokens, 22 types, en-modern order 4: reading -2.425 per letter; random keys -7.264 (z 7.8); key annealed onto shuffled ciphertext best -3.394 (mean -3.965, z 4.9); annealer on the real text -3.326. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-22", "model": "en-modern", "file": "validation.tsv", "tokens": 210, "types": 22, "tokens_per_type": 9.55, "score": -2.425, "nulls": {"random keys": {"n": 200, "mean": -7.264, "sd": 0.62, "max": -5.018, "z": 7.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.965, "sd": 0.316, "max": -3.394, "z": 4.9, "p": 0.1429}}, "power": -3.326, "verdict": "pass", "notes": "claimed per-occurrence score -2.425; polyphony 0.0; 38 unread tokens left out; annealer on the real text from random keys reached -3.326"}, 
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Words guessed from their pattern and place on five pages; no key sheet and no parallel text was used. The writer's later note in clear was opened afterwards and confirms one sentence.",
+  "key_evidence": "The writer's own later note in clear repeats the sentence of 20 February 1865 (nine of its ten words given by the signs or the A/G rule). The frozen key gives 76 English words in 168 groups on pages not used for it; 10,000 shuffled keys give 32 at best.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.574,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py: 39 of the 68 cipher words of the ten passages (37 by the signs, 2 by the A/G rule); 24 have a letter from the sense and 5 are not read, all counted as unread. The same count over the whole diary, the 37 passages that are not printed included: 226 by the signs, 13 by the A/G rule, 174 from the sense, 57 not read, of 470.",
+  "verification": ["historical consistency", "statistical test"],
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "note": "Key recovered from the ciphertext, ten passages deciphered in part; with AI agents",
+    "date": "2026-12-22"
+   }
+  ],
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "18 words with a letter supplied under an altered sign",
+    "blocker": "illegible",
+    "detail": "Added strokes or scribble cover the first layer even in the full-size pictures. Infrared or slanting light on the original might separate the layers."
+   },
+   {
+    "item": "5 words not read",
+    "blocker": "illegible",
+    "detail": "The same cause and the same remedy."
+   },
+   {
+    "item": "4 words whose plain signs do not make the word (night, begin, swearing, had)",
+    "blocker": "too-short",
+    "detail": "His own spelling or his A-like G."
+   },
+   {
+    "item": "2 words that rest on Q (quit, twice)",
+    "blocker": "too-short",
+    "detail": "Q occurs only in the few words it was used to read."
+   },
+   {
+    "item": "37 passages left out: 52 words not read, 150 with a letter from the sense",
+    "blocker": "illegible",
+    "detail": "Private persons, intimate matters, or too little read. Left out by choice."
+   },
+   {
+    "item": "Pages not looked at: March to July 1865 (about 103), five supplementary pages, untagged pages of July 1864 to January 1865",
+    "blocker": "needs-physical-access",
+    "detail": "Iowa's site stopped us with a human check; a person has to turn these pages, on screen or in the library."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1864-65",
+    "label": "Ten passages in cipher, February 1864 to July 1865",
+    "transcription": "ct/passages.txt",
+    "decryption": "decryption/passages.txt",
+    "reading": "reading/passages.md",
+    "reading_review": {"grade": "B", "by": "PR review of #3248 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "All ten passages read: short notes, most with a clear sense, spelling kept; 5 words unread and 24 with a letter supplied, all marked. decode.py rerun: 39 of 68. Page images not opened."},
+    "summary": "A soldier of the 31st Ohio notes in cipher that all believe a man, given by initials, to be a sham, that letters begin to come in, that he has quit chewing and is going to quit swearing, and, on 20 February 1865 in South Carolina, that a house was burned for a light to go to church by.",
+    "language": "en",
+    "state": "read in part",
+    "cipher_markup": "‹›",
+    "cipher_words": 68,
+    "holes": 29,
+    "read_share": 0.574,
+    "note": "Ten of 47 passages; 37 are left out. A word with any letter supplied from the sense counts as a hole."
+   }
+  ]
+ }
+}

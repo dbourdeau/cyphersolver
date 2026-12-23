@@ -102,7 +102,7 @@
     "key-structure hypothesis",
     "language-model scoring"
    ],
-   "what": "The capital that opens each passage, taken as the setting of a shifted 24-letter alphabet, is the best of 48 settings in 6 of 6 passages (chance about 8e-11); 1,000 shuffled number assignments score at best -3.453 per letter against -2.049 (contributor's test; script not filed; not rerun by the maintainers). Rule frozen before the clear copy was found.",
+   "what": "The capital that opens each passage, taken as the setting of a shifted 24-letter alphabet, is the best of 48 settings in 6 of 6 passages with a letter model of Dutch register text (63% of 1672 and 1675, the rest 1682 to the 1790s; settings_test/), and in 4 of 6 with a modern Dutch model (maintainers' quick test; second in P3 and P6). With the register model the rule scores -2.182 per letter, the best of 1,000 shuffled number assignments -3.406; with the pages of 1672 and 1675 alone, 6 of 6, -2.235 against -3.334. The figures first given, -2.049 and -3.453, came from a larger model that also held the letter's own clear copy. The rule was found on these same passages: a check of fit, not a held-out test. Rule frozen before the clear copy was found.",
    "result": "worked"
   },
   {
@@ -124,7 +124,7 @@
   {
    "date": "2026-12-22",
    "kind": "verification",
-   "what": "Review round 22 (PR #3045, AI agent review): counts, key replay and the comparison with the clear copy reproduce (52 of 54 words with the six code words from the clear copy, 43 of 54 by the key alone). The 48-settings test and its scores were not rerun: script, language model and rule file are not filed; a quick test with a modern Dutch model put the claimed setting first in 4 of 6 passages and second in the two short ones. Six passages seen on scan 0569. English of 'twee duysent ruiters off drie off meerder volck' corrected.",
+   "what": "Review round 22 (PR #3045, AI agent review): counts, key replay and the comparison with the clear copy reproduce (52 of 54 words with the six code words from the clear copy, 43 of 54 by the key alone). The 48-settings test could not be rerun then, because its files were not in the folder; they came with PR #3235 (settings_test/) and the rerun of 22 Dec 2026 gives the filed output exactly. In round 22 a quick test with a modern Dutch model put the claimed setting first in 4 of 6 passages and second in the two short ones. Six passages seen on scan 0569. English of 'twee duysent ruiters off drie off meerder volck' corrected.",
    "result": "partial"
   },
   {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 225 tokens, 114 types, nl-modern order 4: reading -3.264 per letter; random keys -5.722 (z 8.4); key annealed onto shuffled ciphertext best -2.156 (mean -2.22, z -16.7); annealer on the real text -2.304. Verdict: underdetermined.", "result": "partial"}
@@ -145,7 +145,7 @@
   "verification": ["independent clear copy"],
   "provenance": "contributed",
   "key_file": "key.tsv",
-  "key_evidence": "Capital = best setting in 6 of 6 passages (contributor's test; script not filed, not rerun); 0.899 letter agreement with the register's clear copy against at most 0.414 for 1,000 shuffled alphabets.",
+  "key_evidence": "Capital = best setting in 6 of 6 passages with a model of Dutch register text, 1672 to the 1790s (settings_test/), 4 of 6 with a modern Dutch model; 0.899 letter agreement with the register's clear copy against at most 0.414 for 1,000 shuffled alphabets.",
   "gaps": [
    {
     "item": "[o]f (P2) and r[e]nfort (P6): slips in the cipher",

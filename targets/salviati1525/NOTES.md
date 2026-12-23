@@ -1,6 +1,6 @@
 # Giovanni, cardinal Salviati → Not established, 16 October 1525, BnF Français 2933
 
-Status: no write-up of our own (result by George Lasry, presented on docs/salviati1525.html)
+Status: read in part, open avenues (22 Dec 2026: 874 of 956 cipher words sure, 91.4%, ff. 54r-57v, with George Lasry's key, extended by Brice Dudout; the added values await George Lasry's yes or no). Key and first reading by George Lasry, presented on docs/salviati1525.html.
 
 **24 Oct 2026, DECODE check** (Claude Opus 5.5): George Lasry's permission of 24 Oct 2026 covers his decryptions on DECODE. Searched the full DECODE record list (10,606 records, fetched 24 Oct 2026 with the project cookie) for this shelfmark (Français 2933): no record, so DECODE holds no decryption of it; his full text exists only in his BnF cipher research report files. The excerpt state is kept.
 
@@ -76,6 +76,9 @@ should suffice [?] especially with matters [?] of Modena [?] still as they now s
 
 The recipient is in the heading: the letter opens "Rdo Dno Lang. Ptri". The report says the recipient is not established.
 
+Correction, 23 Dec 2026: Brice Dudout's transcription has "R.de Dne tanq. Pater etc.", a form of address, not a name. The recipient is not
+established, as George Lasry's report says. The image was not opened again to compare the two readings.
+
 ## Verification v8, 23 Oct 2026
 
 The excerpt of f54r held here (`lasry_entry.md`) does not read on its own: `v2_score.py` 0.0 on explicit holes and plain
@@ -110,10 +113,53 @@ looked at here. Credit, if used: "blind shape check, Brice Dudout, plate salviat
 Effect if accepted: three [?] become words; the class stays read in part (ff. 55r-57r are not transcribed).
 Checked here against the repository: the three places are in `lasry/report/readable.md` as quoted.
 
+## Pages 55r-57r read in part with George Lasry's key, extended (22 Dec 2026)
+
+By Brice Dudout with Claude Opus 5.6. The key and the first pages are George Lasry's; ours are the transcription of all
+eight pages as shape labels and the extension of his key. His report (`lasry/`) is not edited.
+
+- **Key** (`key.tsv`). The cipher is a syllabary: the base sign gives the consonant, the mark above it the vowel. Each
+  value has a grade: L = his (46), L? = his with a question mark (30), G = filled by the regularity of the grid (20),
+  C = fixed by context (51, one of them, `mx` = bb, found after the measure). Null signs are listed with `-`. The
+  extensions await his yes or no.
+- **Held-out test.** f. 56r was set aside (`PREREG.md`), the key and scripts hashed (`FREEZE.txt`), and only then were the
+  detail images of f. 56r opened. One low-size view of the whole page had been seen before; nothing was decoded there.
+  One measure (`MEASURE.txt`), letter trigrams of 16th-century Italian: true key -2.0542, best of 2,000 keys with shuffled
+  values -2.4945 (mean -3.0538, sd 0.2316). Pass criterion, set beforehand: above all 2,000. Passed. To run it again with
+  the frozen key, drop the last line of `key.tsv`. The values are then those frozen; the SHA-256 differs from `FREEZE.txt`
+  only because empty note columns were trimmed here (the hashed file is kept with Brice Dudout). `score.py` names the corpus:
+  Gutenberg 56498, 61705 and 61706.
+- **Reading** (`reading_it.md`, English in `translation_en.md`; raw output in `decryption.txt`). Cipher words only, counted
+  by `count.py`; a probable word counts as a hole:
+
+| page | cipher words | sure | {probable} | [restored] | [?] | strict |
+|---|---|---|---|---|---|---|
+| f54r | 112 | 103 | 6 | 0 | 3 | 92.0 % |
+| f54v | 137 | 119 | 12 | 1 | 5 | 86.9 % |
+| f55r | 138 | 128 | 8 | 0 | 2 | 92.8 % |
+| f55v | 109 | 96 | 9 | 0 | 4 | 88.1 % |
+| f56r | 120 | 115 | 4 | 0 | 1 | 95.8 % |
+| f56v | 92 | 84 | 4 | 0 | 4 | 91.3 % |
+| f57r | 150 | 141 | 5 | 0 | 4 | 94.0 % |
+| f57v | 98 | 88 | 6 | 0 | 4 | 89.8 % |
+| all | 956 | 874 | 54 | 1 | 27 | 91.4 % |
+
+- **Second reading.** A blind second transcription of f. 56r (reader B, shape labels only, no key, no values; `transcription/f56r_B.txt`) agrees with the first on 338 of 348 signs: token agreement 0.971 (`compare_B.py`, `ACCORD-B-f56r.txt`). The ten differences are dots or crosses (ed.pd/ed.pdd, BL.ox/BL.oxd, en/en.d, gg.3dd/gg.3), two lost marks, one sign at a hole, and twice `mx`, which B saw as a sign not on the chart (m with a small cross). Other pages: one reader.
+- **What this does not show.** Below 95 % sure words, so no page is called read, f. 56r included.
+  The test covers the key as a whole, not each value; names given by code signs (Emperor, Pope, France, Naples, Milan)
+  rest on context. The words of ff. 54r-54v and 57v are in part George Lasry's reading, not an independent one, and his three
+  proposed corrections of 1 Dec 2026 were known when these pages were transcribed.
+- **Print.** Two web searches found no edition. Molini, Serassi, Desjardins, Hook, Sanuto and the Calendar of State Papers,
+  Spain, for October 1525 were not checked: inconclusive.
+- **Images.** Source gallica.bnf.fr / Bibliothèque nationale de France, Français 2933, ark:/12148/btv1b90600674, through the
+  BnF image API; none is copied here.
+
 ## Remaining gaps
 
-- f54r-f54v: unread groups between the deciphered runs - blocker: no-key-material; 838 elements, 704 identified in his key; no other key or plaintext known; his decipherment is the only one.
-- ff55r-57r: not transcribed or deciphered in his report - blocker: no-key-material; outside this project's work, his transcription is incomplete (2/8 pages).
+- Code signs KK.1, KK.6, PP.10, SS.2, SS.3, GG.3, VV.13 - blocker: open-codes; the context does not fix the name.
+- Signs without a value or unclear, and the {probable} words - blocker: workable; blind second transcription done for f. 56r only (0.971), the other pages next. `mx` (value bb by context) should be checked: reader B saw a distinct sign.
+- Paper lost or stained (among others f. 56r l. 10-12) - blocker: illegible.
+- Values by grid or by context, and the three sign corrections above - blocker: workable; await George Lasry's yes or no.
 
 ## Escalation
 
@@ -121,5 +167,5 @@ Checked here against the repository: the three places are in `lasry/report/reada
 - [x] clear-pages: f54r-f57v opened on Gallica 13 Oct 2026; no decipherment or gloss
 - [x] known-keys: Lasry's reconstructed key is the only key; shown on the page
 - [x] print: no edition of this letter found; DECODE has no record (24 Oct 2026)
-- [n/a] key-rebuild: the key reconstruction is George Lasry's, not this project's work
+- [x] key-rebuild: the key is George Lasry's; extended by grid and context on 22 Dec 2026 (`key.tsv`)
 - [x] retry: his full Readable text (24 Oct 2026) read and measured; holes left as he marks them

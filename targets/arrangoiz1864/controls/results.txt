@@ -1,0 +1,44 @@
+# Output of build_lex.py, solve.py 100000 and controls.py, 21 December 2026
+11 texts; 3743055 words; 28019 forms used 5 times or more
+without the neighbouring words: the reading is number [35] of 31446 fillings kept
+  -110.5 cruces nos las tratado desprecio emperador belga la dado tantas subditos solo una la de
+  -111.7 cruces nos las tratado desprecio emperador bella la dado tantas subditos solo una la de
+  -112.2 graves los las tratado desprecio emperador belga la dado faltas sagrados solo ala la de
+  -112.3 cruces nos las tratado desprecio emperador belga la dado tantas supremos solo una la de
+  -112.7 cruces nos las tratado desprecio emperador belga la dado tantas subditos solo una ha de
+  -112.7 cruces nos las tratado desprecio emperador belga la dano tantas subditos solo una la de
+  -113.0 cruces nos las tratado desprecio emperador belga la dado tantas sufridos solo una la de
+  -113.2 traves los las tratado desprecio emperador belga la dado faltas sagrados solo ala la de
+with the neighbouring words: the reading is number [1] of 65547 fillings kept
+  -103.4 cruces nos han tratado desprecio emperador belga ha dado tantas subditos solo una la de
+  -105.4 cruces nos han tratado desprecio emperador belga ha dado tantas subditos solo una ha de
+  -106.0 cruces nos han tratado desprecio emperador bella ha dado tantas subditos solo una la de
+  -106.5 cruces nos han tratado desprecio emperador belga ha dado tantas subditos solo una ya de
+  -106.7 cruces nos han tratado desprecio emperador belga ha dado tantas subditos solo una ma de
+  -107.1 cruces nos han tratado desprecio emperador belga ha dado tantas subditos solo una ra de
+  -107.1 cruces nos han tratado desprecio emperador belga ha dado tantas subditos solo una da de
+  -107.4 cruces nos han tratado desprecio emperador belga ha dado tantas subditos solo una ta de
+
+77 signs, 41 different, 37 with a value (l of la included), no conflict
+15 values stand in two or more words and cover 51 signs; 22 in one word
+
+each word on the key from the other fourteen
+  cruces    _ru_es       1 fit, share 1.00: cruces
+  nos       nos          1 fit, share 1.00: nos
+  han       ha_         16 fit, share 1.00: han hay has har haj haa
+  tratado   tra_ado      3 fit, share 1.00: tratado trazado traiado
+  desprecio _espr____    3 fit, share 0.99: desprecio desprende desprecia
+  emperador __perad__    2 fit, share 1.00: emperador imperador
+  belga     _el_a        4 fit, share 0.91: belga bella felia pelea
+  ha        ha           1 fit, share 1.00: ha
+  dado      da_o         5 fit, share 1.00: dado dano dato daro daso
+  tantas    _antas       3 fit, share 1.00: tantas santas mantas
+  subditos  su____os     3 fit, share 1.00: subditos supremos sufridos
+  solo      solo         1 fit, share 1.00: solo
+  una       una          1 fit, share 1.00: una
+  la        _a          26 fit, share 0.73: la ha ya ma ra da
+  de        de           1 fit, share 1.00: de
+
+reading, beam 20000 : -103.4
+signs shuffled 30 times: no filling 29 times; best scores of the others [-160.6]
+24 planted passages: 317 of 360 words right, 5 passages wholly right

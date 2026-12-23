@@ -1,27 +1,26 @@
 # AHN ESTADO,1153, image 075: Cardinal Gil de Albornoz, Rome, January-February 1646 (four cipher lines, no gloss)
 
-Notation: sure / {probable, or resting on a value inferred from its series} / [restored] / ‹unresolved›. Cipher-word count (maintainer review, 9 Dec 2026, round 32): 22 words, 11 sure (50.0%), 11 holes. The contributor's count was 14 sure (63.6%); see the note at the end.
-Key: key.tsv (K1/K3 family, variant with shifted number series; NOT validated). Cipher: ciphertext.txt. Unedited key output: decryption.txt.
+Notation: sure / {probable, or resting on a value inferred from its series} / ‹unresolved›. Cipher-word count (22 Dec 2026): 23 words, 18 sure (78.3%), 5 holes. The word cut changed with the new values; the earlier counts (22 words, 14 sure, then 11 sure at the maintainer review of 9 Dec 2026) are kept at the end.
+Key: key.tsv (K1/K3 family; no part of it held out here). Cipher: ciphertext.txt. Unedited key output: decryption.txt.
 
-Su Santidad lo ha sentido mu{cho} ‹m› {qui}era [Dios] no se re{bu}elbe ‹14› ta ‹ℓ› ‹ϖ› ro de mala manera, biendo ‹99› am{bo}s ‹∇› s ‹ϰ› n ‹167› ‹569+› ‹# w›
+Su Santidad lo ha sentido {mucho} y {quiera} Dios no se rebuelba el {tablero} de mala manera, biendo ‹99› ambos ‹∇ s› en Francia.
 
 Line by line (the end of each line is where the line of the page breaks, not a word break):
 
-1. `ꝑ 264 oc θ 15 ep 20 37 29÷` : (cross) Su Santidad lo ha sentido
-2. `34 ʟo? m 25+ y 55 121 43 ep 56 hu y e ha x` : mu{cho} ‹m› {qui}era [Dios] no se re{bu}elbe
-3. `14 35 ℓ ϖ? 58 29 30 ac 30 41 55 hi y 20 28÷ 99` : ‹14› ta ‹ℓ› ‹ϖ› ro | de mala manera, biendo ‹99›
-4. `15 u ho R ∇ R ϰ 20 167 569+ # w` : am{bo}s ‹∇› s ‹ϰ› n ‹167› ‹569+› ‹# w›
+1. `ꝑ 264 oc θ 15 ep 20 37 29÷` : (null) Su Santidad lo ha sentido
+2. `34 soz? m 25+ y 55 121 43 ep 56 hu y e ha x` : {mucho} y {quiera} Dios no se rebuelba e-
+3. `14 35 ℓ ec? 58 29 30 ac 30 41 55 hi y 20 28÷ 99` : -l {tablero} de mala manera, biendo ‹99›
+4. `15 u ho R ∇ R x 20 167 569 ꝑ # w` : ambos ‹∇ s› en Francia (569 ꝑ # w: closing group, no text)
 
-Counted words (contributor's count, superseded by the maintainer recount below). Sure (14): Su, Santidad, lo, ha, sentido, quiera, no, se, rebuelbe, de, mala, manera, biendo, ambos. Probable (1): mu{cho}
-(34 = mu is sure, the rest of the word is lost). Restored (1): [Dios] (121 is only a guess from its place in the nomenclator). Unresolved (6):
-‹m›, the broken word ‹14› ta ‹ℓ› ‹ϖ› ro, ‹99›, s with ‹∇› ‹ϰ›, n ‹167›, ‹569+› and ‹# w›.
-Caveat on "mala" (contributor): line 3 had "ae" in the transcription where K1 and K3 give ac = la.
+Holes (5):
+- {mucho}: the second sign is soz (cho) or saz (cha).
+- {quiera}: 25+ = qui rests on its series; still no witness.
+- {tablero}: ℓ = b has no witness and ec is under ink from the verso. "Rebolver el tablero", to upset the board, fits the sentence.
+- ‹99›: perhaps "qp". From the sense a name or title; the two men it speaks of are "both in France".
+- ‹∇ s›: a sign without a value, then s.
 
-Maintainer recount (9 Dec 2026, round 32). The PARES image (35020469, 1019 px) shows ac in line 3, so the transcription
-is corrected and "mala" is sure without any tolerance; 43 in line 2 is legible, so "no" is sure. Three words rest on
-values that no source observes and that are filled in from their series of five (K1 marks them S, structural fill):
-25+ = qui (by analogy with 28+ = di; the glosses of images 125 and 133 show 26+ for "aqui", not 25+), hu = bu and
-ho = bo. Under the 19 Nov 2026 rule (a value inferred from position is a hole, as 57 = ja in albornoz1648) {qui}era,
-re{bu}elbe and am{bo}s are holes. u = m is now witnessed in the gloss of image 133 (28 a 17 u ox 41 f = de componer).
-Sure (11): Su, Santidad, lo, ha, sentido, no, se, de, mala, manera, biendo. 11 of 22 = 50.0%.
-The sign m has two attested values (u in D.16, y in D.15); "mucho y quiera" would fit, but ʟo? = c does not give cho, so m stays open.
+569 is taken as a null because numbers above 309 have no value in Ronquillo's letters of the same year; it is not counted as a word. If it were one, the count would be 18 of 24 (75.0%).
+
+## Earlier counts
+
+Contributor, 9 Dec 2026: 22 words, 14 sure (63.6%). Maintainer review, 9 Dec 2026 (round 32): 11 of 22 (50.0%), because 25+ = qui, hu = bu and ho = bo were filled in from their series, 121 = [Dios] was a guess, and 167 had no value. Since then hu, ho and 121 have cipher+clear witnesses and 167 is known (`witnesses_ronquillo_1646.tsv`); 25+ has none and stays a hole.

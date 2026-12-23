@@ -1,0 +1,49 @@
+frozen files: SHA-256 match
+
+letters on the sheet: 23, same letters and order as key.tsv: True
+row [24, 27, 30]: k = 0, 23 of 23 cells agree
+row [25, 28, 31]: k = -1, 23 of 23 cells agree
+row [26, 29, 32]: k = -2, 23 of 23 cells agree
+cells: 69 of 69 agree; index numbers: 9 of 9 in the right row
+openers in key.tsv that are not index numbers on the sheet: [33, 34, 35, 36, 37, 38, 39]
+chance: the cells are not independent (each row is one cyclic shift). Over all 12167 triples of shifts: 69 agree: 1, 46 agree: 66, 23 agree: 1452, 0 agree: 10648; mean 3.0 of 69
+
+openers used in the ten letters: {24: 25, 25: 30, 26: 27, 27: 29, 28: 36, 29: 27, 30: 29, 31: 22, 32: 25}
+all of them index numbers on the sheet: True
+
+codes of the ten letters: 22 numbers, 68 tokens
+  35	2x	Helsingör (sure)
+  44	1x	Helsingborrig (sure)
+  46	1x	Fredrichsborrig (sure)
+  109	1x	Stavanger (sure)
+  211	16x	Konge (sure)
+  212	1x	Droning (sure)
+  228	8x	Rigenhoffmeister (sure)
+  233	1x	Rigens Admiral (sure)
+  235	1x	Stattholder j Norge (sure)
+  236	4x	Rigens Raad (sure)
+  257	7x	H. Corfitz Vlfeld (sure)
+  261	4x	Hanniball Sehested (sure)
+  301	1x	Suerig (sure)
+  351	1x	Dannemarck (sure)
+  354	1x	Seeland (sure)
+  363	2x	Norge (sure)
+  370	1x	Gref Magn[us] de Lagardie (sure)
+  401	2x	Peder Juel (sure)
+  402	1x	Gabriel Marselis (sure)
+  420	1x	Droningen (sure)
+  422	8x	Rigens Hoffmester (sure)
+  423	3x	Stattholder j Norge (sure)
+  with an entry: 22 of 22 numbers
+
+codes of register p. 115: 9 numbers, 15 tokens
+  212	1x	Droning (sure)
+  277	1x	Peder Wibe (sure)
+  339	2x	Portugall (sure)
+  351	1x	Dannemarck (sure)
+  401	1x	Peder Juel (sure)
+  412	4x	Resident (sure)
+  426	2x	Franckriig (sure)
+  442	2x	R. Canceler Axel Oxenstiern (sure)
+  446	1x	Gustaff Horn (sure)
+  with an entry: 9 of 9 numbers

@@ -19,9 +19,9 @@
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
-     "none"
+     "separate folio"
     ],
-    "source": "No decipherment on these leaves. The key comes from R0003390_00028R (21 Sept 1677) and R0003390_00354L (9 June 1678), chancery decipherments written over the numbers of other Sperling dispatches in the same volume."
+    "source": "No decipherment on these leaves. The key comes from R0003390_00028R (21 Sept 1677) and R0003390_00354L (9 June 1678), chancery decipherments written over the numbers of other Sperling dispatches in the same volume. A clear copy of this letter is on R0003390_00010, right-hand leaf (found 16 Dec 2026, after the reading; not used for the key)."
    },
    "length": {
     "tokens": 1030,
@@ -348,7 +348,7 @@
    "contemporary decipherment"
   ],
   "provenance": "contributed",
-  "fraction_read": 0.946,
+  "fraction_read": 0.95,
   "credits": [
    {
     "who": "kvant",
@@ -370,32 +370,39 @@
     "note": "found the second page of the 22 June 1678 letter (00362L, 74 groups) and decoded it with Kvant's key unchanged (issue #2518, with AI agents)",
     "date": "2026-12-16",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/2518"
+   },
+   {
+    "who": "dudout",
+    "role": "key corrected",
+    "note": "198 = Konungen i Dannemark (gloss on R0003390_00037) and the clear copy of 5665 on R0003390_00010, with AI agents",
+    "date": "2026-12-22",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1567"
    }
   ],
   "gaps": [
    {
     "item": "Five words written with another figure, checked on the image (5665 nåde{+l}igen 97, yp{+p}as 105, säkerhete{+n} 51; 5704 {+d}es 97, {+f}iendens 94) and giö{+r}a (5704, the second 78 struck through)",
     "blocker": "illegible",
-    "detail": "legible but written wrong; no second copy of 5665 or 5704 found"
+    "detail": "legible but written wrong; no second cipher copy found; the clear copy of 5665 (R0003390_00010) has nådeligen, yppas, säkerheten in full; nothing for 5704"
    },
    {
     "item": "Five words of 5665 on altered or doubtful figures (Ho{+l}sten 97, snapha{+n}arne 88, {+h}wilke 92 overwritten; forde{+r}liga{+s}t 100 blotted; samman{+k}omsten 38 or 30)",
     "blocker": "illegible",
-    "detail": "the figure under the alteration cannot be told on the scan; two settled in the sense would put 5665 over the bar"
+    "detail": "the figure under the alteration cannot be told on the scan (22 Dec 2026: a blind model reader prefers 58, 30, 72 but does not exclude 88, 38, 92); the clear copy R0003390_00010 has all five words"
    },
    {
-    "item": "Code 198 (5665, [?Christianstad]) and the 14 read as [?datum]",
+    "item": "The 14 of 5665, read as [?datum]",
     "blocker": "open-codes",
-    "detail": "no gloss of either on any glossed leaf of R0003390 found in the round 37 paging (00028R, 00035R, 00059R, 00115R, 00316R, 00331R, 00336L, 00354L, 00359R, read at full size); Christianstad is written in clear in two May 1678 letters. 195 closed: glossed Landskrona on 00316R (twice) and 00059R."
+    "detail": "no value in the key; the clear copy R0003390_00010 has \"till den 14.\", so it is the date in figures"
    }
   ],
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading_5665.txt, reading_5666.txt, reading_5704.txt, cipher words outside ⟨⟩, code 170 (Eders Kongl. Maj:t) counted as one word: 5665 195 of 205 (round 37: 195 glossed Landskrona on 00316R), 5666 8 of 8, 5704 44 of 48 (00361R 28 of 31, 00362L 16 of 17, issue #2518); every [?word] and every word with a supplied letter a hole",
+  "fraction_read_source": "reading_5665.txt, reading_5666.txt, reading_5704.txt, cipher words outside ⟨⟩, code 170 (Eders Kongl. Maj:t) counted as one word: 5665 196 of 205 (22 Dec 2026: 198 = Konungen i Dannemark, glossed on 00037 and in the clear copy 00010; 195 before), 5666 8 of 8, 5704 44 of 48 (00361R 28 of 31, 00362L 16 of 17, issue #2518); every [?word] and every word with a supplied letter a hole; 248 of 261 = 0.9502 in all. Not counted: with the words settled by the clear copy 00010, 5665 would be 205 of 205 (NOTES)",
   "codes_open": {
-   "open": 1,
+   "open": 0,
    "total": 6,
-   "tokens_open": 1
+   "tokens_open": 0
   },
   "key_file": "key.tsv",
   "texts": [
@@ -409,7 +416,7 @@
     "language": "sv",
     "state": "read",
     "clear_markup": "⟨⟩",
-    "read_share": 0.951,
+    "read_share": 0.956,
     "summary": "Sperling reports artillery, foot and horse ferried from Landskrona to Copenhagen, the snapphanar stopping supplies to Malmö and levying contributions, and an undated letter from the Scanian nobles Krabbe, both Tottes, Bille and Swabe excusing their absence from his summons; in the margin, that more than half the garrison is sick and the duplicate goes by the clergy.",
     "reading_review": {
      "grade": "A",
@@ -464,6 +471,6 @@
     }
    }
   ],
-  "notes": "Issue #1567 and PR #1610 by Viktor Kvant (Precatio). Round 31 (9 Dec 2026): all three transcriptions compared with the images, the key applied to the glossed leaves, every hole enlarged; written up as read in part (5666 read; 5665 and 5704 under the bar on writer's figures). Round 37 (10 Dec 2026): the volume paged; code 195 glossed Landskrona on 00316R, so 5665 reaches 195 of 205 (95.1%); 231 of 244 in all, 5704 still under the bar. Issue #2518 (17 Dec 2026): the letter's second page 00362L (74 groups, 17 words, 16 sure) added from Brice Dudout's report and re-read here: 5704 44 of 48, 247 of 261 in all."
+  "notes": "Issue #1567 and PR #1610 by Viktor Kvant (Precatio). Round 31 (9 Dec 2026): all three transcriptions compared with the images, the key applied to the glossed leaves, every hole enlarged; written up as read in part (5666 read; 5665 and 5704 under the bar on writer's figures). Round 37 (10 Dec 2026): the volume paged; code 195 glossed Landskrona on 00316R, so 5665 reaches 195 of 205 (95.1%); 231 of 244 in all, 5704 still under the bar. Issue #2518 (17 Dec 2026): the letter's second page 00362L (74 groups, 17 words, 16 sure) added from Brice Dudout's report and re-read here: 5704 44 of 48, 247 of 261 in all. 22 Dec 2026: 198 = Konungen i Dannemark and a clear copy of 5665 found on 00010 (Brice Dudout, with AI agents): 248 of 261, 5704 still under the bar."
  }
 }

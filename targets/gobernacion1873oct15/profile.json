@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "target": "gobernacion1873oct15",
+  "title": "Minister of the Interior (Gobernación), Madrid to Civil Governor Josep Anselm Clavé, Tarragona, 15 October 1873: Clave L. 13 cipher telegram on declaration of state of war (catalogue 2844)",
+  "documents": [
+    {
+      "id": "ANC1-700-T-420",
+      "read": "read",
+      "shelfmark": "Arxiu Nacional de Catalunya, ANC1-700 Josep Anselm Clavé, 700-T-420",
+      "date": "1873-10-15",
+      "year": 1873,
+      "country": "Spain",
+      "route": "Minister of the Interior (Gobernación), Madrid -> Civil Governor of Tarragona",
+      "places": {
+        "from": "Madrid",
+        "to": "Tarragona"
+      },
+      "language": "Spanish",
+      "pages": 1,
+      "cleartext_in_document": "mostly clear",
+      "length": {
+        "tokens": 29,
+        "distinct": 23,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://static.arxiusenlinia.cultura.gencat.cat/active/GANC/TEXTUAL/1/700/0/420/660721_194867,0001.jpg",
+        "image_quality": "good",
+        "notes": "Transcribed directly from the Arxiu Nacional de Catalunya scan (1208x1676 JPEG) retrieved via backend.arxiusenlinia.cultura.gencat.cat/unitat/objects; group count matches header annotation '84 grs 29'."
+      },
+      "plaintext": {
+        "location": [
+          "margin"
+        ],
+        "source": "Contemporary receiving-office marginal decipherment ('es doloroso que autoridad militar') written at the bottom of the original telegraph sheet ANC1-700-T-420 (missed during the 15 Nov 2026 catalogue vetting)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Spanish First Republic Ministry of the Interior (Gobernación) two-digit (00-99) undivided homophonic substitution cipher headed 'Clave L. 13'; 23 distinct two-digit codes encode 29 Spanish letters across 12 letter values with multiple homophones for high-frequency letters (o: 4, d: 3, a/i/l/r/t/u: 2 each).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 23,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "word_division": "none",
+    "key_order": "random"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "found": "during attempt",
+      "where": "Contemporary receiving-office marginal decipherment written at the bottom of the same telegraph sheet (ANC1-700-T-420); previously overlooked in catalogue entry #2844 ('No decipherment on or with the sheet').",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "known plaintext",
+      "cleartext context"
+    ],
+    "attack": "archive decipherment",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 22 Dec 2026: bypassed Arxius en línia Angular SPA via backend API to retrieve full scan, identified the uncatalogued bottom-margin contemporary decipherment, verified 29/29 conflict-free homophonic key alignment, tested cyclic shift independence against siblings #2843/#2845, and ran 5,000-trial unsegmented control."
+    ],
+    "first_date": "2026-12-22",
+    "last_date": "2026-12-22"
+  },
+  "solution": [
+    {
+      "date": "2026-12-22",
+      "kind": "access",
+      "what": "Resolved Arxius en línia backend REST endpoint (/unitat/objects?codiReferencia=ANC1-700-T-420) to download primary scan 660721_194867,0001.jpg and located the uncatalogued contemporary marginal decipherment at the foot of the sheet.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "key from source",
+      "what": "Aligned all 29 two-digit groups of Clave L. 13 1-to-1 against the 29-letter marginal decipherment ('es doloroso que autoridad militar') with zero conflicts across all 6 repeated homophones.",
+      "result": "worked",
+      "technique": [
+        "plaintext matching"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "control",
+      "what": "5,000-trial unsegmented random key permutation control against lang/lexicons/es.json.gz (z = 7.85, 0 exceedances, verdict: pass).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "partial",
+    "method": "read from existing decipherment",
+    "method_basis": "Read from the uncatalogued contemporary marginal decipherment at the bottom of ANC1-700-T-420 and verified by exact 29/29 letter-to-group homophonic alignment (0 conflicts across 6 repeated codes) and syntactic continuity into line 3 clear text.",
+    "contribution": [
+      "transcription",
+      "key recovered",
+      "catalogue correction"
+    ],
+    "provenance": "contributed",
+    "verification": [
+      "contemporary decipherment",
+      "key confirms",
+      "matched control",
+      "historical consistency"
+    ],
+    "credits": [
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "date": "1873",
+        "note": "Contemporary Tarragona civil government marginal decipherment written at the bottom of ANC1-700-T-420"
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogue entry #2844"
+      },
+      {
+        "who": "agp1p7",
+        "role": "transcription",
+        "date": "2026-12-22",
+        "note": "Retrieved primary ANC scan via backend API, discovered uncatalogued bottom-margin decipherment, reconstructed 23-symbol Clave L. 13 partial homophonic table, built replay and 5,000-trial unsegmented control (with AI assistance (Gemini))"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "ANC1-700-T-420",
+        "language": "es",
+        "state": "read",
+        "summary": "The Minister of the Interior regrets that the military authority declared a state of war without first consulting Civil Governor Clavé, commends Clavé's prudent conduct, and urges continued support for the military authority to restore order in the face of the Carlist enemy.",
+        "read_share": 1.0,
+        "reading_review": {"grade": "A", "by": "PR review of #3071 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "The decipherment of the time is at the foot of the sheet and was read on the scan; its 29 letters match the 29 cipher groups with no conflict (5 of 5 cipher words)."},
+        "cipher_words": 5,
+        "holes": 0,
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md"
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "tokens",
+    "fraction_read_source": "All 29 of 29 two-digit cipher tokens (5 cipher words) resolved with 0% unmarked differences.",
+    "first_break": false,
+    "validation": {
+      "date": "2026-12-22",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (29/29 exact, 0.0% unmarked, reproduces), docs/_check_reading.py, and 5,000-trial unsegmented control.py (z = 7.85, 0/5000 exceedances)."
+    }
+  }
+}

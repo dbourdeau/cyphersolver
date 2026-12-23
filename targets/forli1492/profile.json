@@ -1,0 +1,393 @@
+{
+ "schema_version": 1,
+ "target": "forli1492",
+ "title": "The abbot of Forlì to Maffeo da Treviglio, Buda 1492 (ASMi Sforzesco 645): key rebuilt from contemporary clears, V2045 read (marked Decrypted in DECODE)",
+ "documents": [
+  {
+   "id": "V2045",
+   "read": "read",
+   "shelfmark": "ASMi Sforzesco 645 (Vestigia 2045; DECODE R1150)",
+   "date": "18 [May?] 1492",
+   "year": 1492,
+   "country": "Milan",
+   "route": "Buda -> Maffeo da Treviglio",
+   "places": {
+    "from": "Buda",
+    "to": "unknown"
+   },
+   "language": "Italian",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear found in Vestigia; DECODE R1150 is marked \"Decrypted\" but shows no plaintext publicly",
+    "partial": false
+   },
+   "length": {
+    "tokens": 1060,
+    "unit": "symbols",
+    "measured": false,
+    "file": "trans/v2045_A.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Vestigia images",
+    "image_quality": "fair",
+    "notes": "27 lines, two transcriptions, the second blind; nulls left out of the count; faint signature line and address not transcribed"
+   }
+  },
+  {
+   "id": "V2044",
+   "read": "not read",
+   "shelfmark": "ASMi Sforzesco 645 (Vestigia 2044; DECODE R1149)",
+   "date": "15 Apr 1492",
+   "year": 1492,
+   "country": "Milan",
+   "route": "Buda -> Maffeo da Treviglio",
+   "places": {
+    "from": "Buda",
+    "to": "unknown"
+   },
+   "language": "Italian",
+   "pages": 3,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Vestigia 2093, contemporary clear, not linked by the database",
+    "partial": false
+   },
+   "length": {
+    "tokens": "unknown",
+    "unit": "symbols",
+    "measured": false,
+    "file": "trans/v2044_p1_l1-12.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Vestigia images",
+    "image_quality": "fair",
+    "notes": "p. 1 ll. 1-12 only"
+   }
+  },
+  {
+   "id": "V2046",
+   "read": "not read",
+   "shelfmark": "ASMi Sforzesco 645 (Vestigia 2046; DECODE R1151)",
+   "date": "18 May [1492]",
+   "year": 1492,
+   "country": "Milan",
+   "route": "Buda -> Maffeo da Treviglio",
+   "places": {
+    "from": "Buda",
+    "to": "unknown"
+   },
+   "language": "Italian",
+   "pages": 3,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Vestigia 2925, contemporary clear, not linked by the database",
+    "partial": false
+   },
+   "length": {
+    "tokens": "unknown",
+    "unit": "symbols",
+    "measured": false,
+    "file": "trans/v2046_p1_l1-6.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Vestigia images",
+    "image_quality": "fair",
+    "notes": "p. 1 ll. 1-6 only"
+   }
+  },
+  {
+   "id": "V2091",
+   "read": "not read",
+   "shelfmark": "ASMi Sforzesco 645 (Vestigia 2091; DECODE R1153)",
+   "date": "1492",
+   "year": 1492,
+   "country": "Milan",
+   "route": "Buda -> Maffeo da Treviglio",
+   "places": {
+    "from": "Buda",
+    "to": "unknown"
+   },
+   "language": "Italian",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Vestigia 2092, contemporary clear",
+    "partial": false
+   },
+   "length": {
+    "tokens": "unknown",
+    "unit": "symbols",
+    "measured": false,
+    "file": "trans/v2091_p2_l3-12.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Vestigia images",
+    "image_quality": "fair",
+    "notes": "p. 2 ll. 3-12 (530 signs), held-out portion"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Homophonic substitution of letter-like signs and figures, special signs for doubled letters, nulls and a few code signs for persons and titles.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": "unknown",
+  "diacritics": {
+   "used": true,
+   "note": "Bars on a stem or ascender change the value (loop on a stem: none f, one t, two r)."
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 7,
+   "kinds": [
+    "names",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "doubled_letters": "special signs for bb, ff, ii, ll, mm, rr, ss",
+  "sibling_key": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Contemporary clears of V2091 (V2092), V2044 (V2093), V2046 (V2925) and interlinear decipherment of V2222. DECODE marks R1149-R1151 and R1153 \"Decrypted\"; its documents need an account and were not seen.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout set the rules (protocol hashed before the test, held-out portion, blind second transcription). AI agents transcribed and read; no human palaeographer checked.",
+  "tools": [
+   "replay.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout"
+  ],
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "literature search",
+   "what": "Repository, Vestigia records, Labancz's thesis, the web and the public DECODE record pages searched; Berzeviczy 1914 and Horváth-Neumann 2012 not consulted.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "crib",
+   "technique": [
+    "manual reconstruction",
+    "plaintext matching"
+   ],
+   "what": "Key rebuilt from the glosses of V2222 and from V2091 p. 1 against V2092.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Held-out V2091 p. 2 ll. 3-12 against V2092: character agreement 0.9590, best of 200 shuffled keys 0.2398; criterion fixed beforehand.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "what": "V2045 transcribed twice (1052 of 1060 signs agree, second one blind) and read: 219 of 225 words sure, 6 probable.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "V2093 and V2925 identified as the clears of V2044 and V2046; opening lines collated, 0.9604 and 0.9421.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Key applied unchanged to R1146 and R1147 (rule fixed beforehand): agreement 0.7069 and 0.7557, threshold 0.85. Nine signs of 1491 are not in the key.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "validation": {
+   "date": "2026-12-23",
+   "verdict": "pass",
+   "notes": "Contributor's own protocol, hashed before the test, not docs/_validate.py. V2091 p. 2 ll. 3-12 (530 signs), held out of the key build, against the clear of the time V2092: agreement 0.9590, best of 200 shuffled keys 0.2398 (criterion 0.85). Re-run in the review of PR #3282 with the same result. The transcriber knew the key and Italian; ll. 1-2 were dropped because their clear had been seen."
+  },
+  "key": "recovered",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "Key rebuilt from contemporary clears of other letters in the same cipher, then applied to V2045.",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "sender or date identified",
+   "catalogue correction"
+  ],
+  "fraction_read": 0.973,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "V2045 only: 219 of 225 words sure, probable words counted as holes (replay.py). V2044 and V2046 are sampled.",
+  "verification": [
+   "contemporary decipherment",
+   "matched control"
+  ],
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Milanese decipherments of 1492: V2092 and the glosses of V2222 (source of the key), V2093 and V2925 (clears of V2044 and V2046)",
+    "date": "1492"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "key rebuilt from the contemporary clears; V2045 transcribed twice and read with it. DECODE marks R1150 (V2045) Decrypted, so no claim to a first solution",
+    "covers": "V2045",
+    "date": "2026-12-23"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "V2044, V2046 and V2091 in part; V2093 and V2925 matched to their originals",
+    "covers": "V2044, V2046, V2091",
+    "date": "2026-12-23"
+   },
+   {
+    "who": "decode",
+    "role": "pointer",
+    "note": "R1149-R1151 and R1153 marked Decrypted; decrypter not named on the public pages"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "V2045: six probable words",
+    "blocker": "workable",
+    "detail": "small signs above lines 2 and 26, benefio in line 25, the signature"
+   },
+   {
+    "item": "V2045: start of the faint signature line",
+    "blocker": "illegible"
+   },
+   {
+    "item": "V2045: address not transcribed",
+    "blocker": "workable"
+   },
+   {
+    "item": "V2044 after p. 1 l. 12 and V2046 after p. 1 l. 6",
+    "blocker": "workable",
+    "detail": "contemporary clears V2093 and V2925 exist"
+   },
+   {
+    "item": "nine signs of R1146/R1147 (1491) not tested on held-out lines",
+    "blocker": "workable"
+   },
+   {
+    "item": "documents attached to R1149-R1151 and R1153 in DECODE not seen",
+    "blocker": "workable",
+    "detail": "account needed"
+   },
+   {
+    "item": "V2045: month and year",
+    "blocker": "too-short",
+    "detail": "the letter says only \"die 18\"; 18 May 1492 is likely"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "V2045",
+    "label": "The abbot of Forlì to Maffeo da Treviglio, Buda, 18 [May?] 1492",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3282 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "replay.py rerun: V2091 0.9590 against best shuffled key 0.2398; V2045 219 of 225 words sure. The 27 lines read as one connected Italian and Latin letter. First cipher line compared with the Vestigia photograph: it agrees."
+    },
+    "transcription": "trans/v2045_A.txt",
+    "reading": "v2045_reading.txt",
+    "decryption": "v2045_decryption.txt",
+    "translation": "v2045_en.md",
+    "language": "it",
+    "state": "read",
+    "read_share": 0.973,
+    "cipher_words": 225,
+    "holes": 6,
+    "summary": "The abbot recalls his service in the marriage alliance and at the abbey of Pécsvárad, and asks Maffeo to get him a benefice from Ludovico il Moro."
+   },
+   {
+    "doc": "V2044",
+    "label": "The abbot of Forlì to Maffeo da Treviglio, 15 Apr 1492: p. 1 ll. 1-12 only",
+    "transcription": "trans/v2044_p1_l1-12.txt",
+    "decryption": "samples_decryption.txt",
+    "contemporary": "clear/v2093_opening.txt",
+    "language": "it",
+    "state": "decoded, not read",
+    "summary": "Sampled lines, collated with the clear of the time (V2093): agreement 0.9604."
+   },
+   {
+    "doc": "V2046",
+    "label": "The abbot of Forlì to Maffeo da Treviglio, Buda, 18 May [1492]: p. 1 ll. 1-6 only",
+    "transcription": "trans/v2046_p1_l1-6.txt",
+    "decryption": "samples_decryption.txt",
+    "contemporary": "clear/v2925_opening.txt",
+    "language": "it",
+    "state": "decoded, not read",
+    "summary": "Sampled lines, collated with the clear of the time (V2925): agreement 0.9421."
+   },
+   {
+    "doc": "V2091",
+    "label": "The abbot of Forlì to Maffeo da Treviglio, 1492: p. 2 ll. 3-12 only",
+    "transcription": "trans/v2091_p2_l3-12.txt",
+    "decryption": "samples_decryption.txt",
+    "contemporary": "clear/v2092_p2.txt",
+    "language": "it",
+    "state": "decoded, not read",
+    "summary": "The lines of the held-out test of the key, against the clear of the time (V2092): agreement 0.9590."
+   }
+  ],
+  "key_file": "key.tsv",
+  "key_evidence": "Key rebuilt from decipherments of the time of other letters (V2222, V2091 p. 1 against V2092), not from V2045. Held-out test on V2091 p. 2 ll. 3-12: 0.9590 agreement with the clear V2092, best of 200 shuffled keys 0.2398."
+ }
+}

@@ -69,7 +69,8 @@
     "human_role": "George Lasry ran the work with ChatGPT Astra 6 and Anthropic Opus 5.5; this repository only spot-checked one sample against the Gallica image",
     "models": [
       "chatgpt-astra-6",
-      "claude-opus-5-5"
+      "claude-opus-5-5",
+      "gemini-helium-high"
     ],
     "first_date": "2026-10-10",
     "last_date": "2026-10-13"
@@ -92,7 +93,8 @@
     },
     {"date": "2026-10-22", "kind": "verification", "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): decryption = lasry_entry.md (excerpts and translation from George Lasry's BnF cipher research report); his full transcription and decryption are not in the repository (needs contributor: George Lasry).", "result": "partial"},
     {"date": "2026-10-24", "kind": "literature search", "what": "George Lasry's permission of 24 Oct 2026 covers his decryptions on DECODE. Searched the full DECODE record list (10,606 records, fetched 24 Oct 2026 with the project cookie) for this shelfmark (Français 4700 — Gondi symbol cipher, ff9r–10r): no record, so DECODE holds no decryption of it; his full text exists only in his BnF cipher research report files. The excerpt state is kept.", "result": "failed"},
-    {"date": "2026-10-24", "kind": "reading", "what": "George Lasry's report PDF (24 Oct 2026) received and extracted to lasry/report/ (summary, key image, excerpt and translation, full Readable text by folio); outcome.texts now points at his full text. Read share 0.987 (whole), 1.0 (deciphered passages); state read in part.", "result": "partial"}
+    {"date": "2026-10-24", "kind": "reading", "what": "George Lasry's report PDF (24 Oct 2026) received and extracted to lasry/report/ (summary, key image, excerpt and translation, full Readable text by folio); outcome.texts now points at his full text. Read share 0.987 (whole), 1.0 (deciphered passages); state read in part.", "result": "partial"},
+    {"date": "2026-12-22", "kind": "verification", "what": "Independent blind verification by Jakub Frackiewicz (kubafracek, AI-assisted with Gemini Helium High, orchestrated by Gemini Neon; no human palaeographer check) covering all 9 cipher lines on ff. 9r-10r (369 blind glyph tokens, 15 marked ?, LF SHA-256 c373735c3e60d846319b0f072046979fc6042c7e5564f9b9e5838e1afdbb9d37). Strict 1-to-1 primary crosswalk to key_1.png vs readable.md: f. 9r 177/215 (82.33%), f. 10r 160/182 (87.91%), overall 337/397 (84.89%). Agrees with Lasry's key and reading in substance on these two pages; f. 9v not checked; flags minor discrepancies (dilla vs probable della, plain-text formatting of cipher words expeditione/medesimi/ascoltando on f. 9r, prolongare vs prolungare on f. 10r, and two f. 10r glyph variants absent from key_1.png). See verification_kubafracek/report.md.", "result": "worked"}
   ],
   "outcome": {
     "class": "read in part",
@@ -114,7 +116,8 @@
     "fraction_read_method": "measured",
     "fraction_read_source": "24 Oct 2026, deciphered passages of George Lasry's full Readable text (lasry/report/readable.md, report PDF of 24 Oct 2026): 1.0; whole text 0.987 (v10_relabel.measure).",
     "verification": [
-      "contemporary decipherment"
+      "contemporary decipherment",
+      "independent verification"
     ],
     "provenance": "contributed",
     "credits": [
@@ -124,6 +127,13 @@
         "note": "with ChatGPT Astra 6 and Anthropic Opus 5.5; BnF cipher research",
         "date": "2026-10-10",
         "source": "BnF cipher research (report sent to Daniel Bourdeau, 13 Oct 2026)"
+      },
+      {
+        "who": "kubafracek",
+        "role": "verification",
+        "note": "independent blind verification of ff. 9r and 10r (9 cipher lines, 369 tokens; f. 9v, 20 cipher lines, not checked); AI-assisted with Gemini Helium High (orchestrated by Gemini Neon); no human palaeographer check",
+        "date": "2026-12-22",
+        "source": "targets/gondi1594/verification_kubafracek/report.md"
       }
     ],
     "notes": "Result by George Lasry, not by this project. Spot-check 13 Oct 2026 (batch B): confirmed. Only 3/6 pages deciphered though 98.6% of transcribed elements identified. f9r opens in clear to Nevers; Italian.",

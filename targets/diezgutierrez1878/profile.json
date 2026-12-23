@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "target": "diezgutierrez1878",
+  "title": "Carlos Díez Gutiérrez to Secretary of War, San Luis Potosí, 12–13 July 1878 (catalogue 11479)",
+  "documents": [
+    {
+      "id": "T1",
+      "read": "read",
+      "shelfmark": "AHSEDENA, exp. XI/481.4/9920, ff. 44r-v (PDF pp. 56-57)",
+      "date": "13 Jul 1878",
+      "year": 1878,
+      "country": "Mexico",
+      "route": "Carlos Díez Gutiérrez (San Luis Potosí) to Secretario de Guerra (Mexico City)",
+      "language": "Spanish",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 279,
+        "distinct": 35,
+        "unit": "code groups",
+        "measured": false,
+        "file": "texts/T1_transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://www.gob.mx/cms/uploads/attachment/file/435721/9920.pdf",
+        "notes": "Two independent blind AI vision passes on 200 DPI renders of PDF pp. 56-57, then adjudicated against the scans."
+      },
+      "places": {
+        "from": "San Luis Potosí",
+        "to": "Mexico City"
+      }
+    },
+    {
+      "id": "T2",
+      "read": "read in part",
+      "shelfmark": "AHSEDENA, exp. XI/481.4/9920, f. 45r (PDF p. 58)",
+      "date": "12 Jul 1878",
+      "year": 1878,
+      "country": "Mexico",
+      "route": "Carlos Díez Gutiérrez (San Luis Potosí) to Secretario de Guerra (Mexico City)",
+      "language": "Spanish",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 82,
+        "distinct": 29,
+        "unit": "code groups",
+        "measured": false,
+        "file": "texts/T2_transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://www.gob.mx/cms/uploads/attachment/file/435721/9920.pdf",
+        "notes": "Two independent blind AI vision passes on 200 DPI render of PDF p. 58 (82/82 = 100.0% blind agreement)."
+      },
+      "places": {
+        "from": "San Luis Potosí",
+        "to": "Mexico City"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Structured Spanish numeric homophonic substitution (codes 5..54, including digraph 28=ll), with arithmetic vowel bands (a=22/32/42, e=14/16/24/34, i=5/7/9, o=8/10/12, u=33/35) and descending/ascending consonant bands.",
+    "symbol_kind": "digits",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "none",
+    "distinct_symbols": 35
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "No ministerial translation on pp. 56-58 (catalogue 11479); key seeded from J. Altamirano's translated sibling telegram from San Luis Potosí in the same volume (pp. 68-69, 8 Aug 1878)."
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "known plaintext",
+    "human_role": "Viktor Kvant (kvant) directed the AHSEDENA volume sweep, blind transcription workflow, holdout verification, and packaging.",
+    "tools": [
+      "Python (decode.py, tools/holdout/measure.py)"
+    ],
+    "models": [
+      "Google Gemini (dual independent blind visual transcription, witness alignment, key reconstruction)"
+    ],
+    "first_date": "2026-12-22",
+    "last_date": "2026-12-22"
+  },
+  "solution": [
+    {
+      "date": "2026-12-22",
+      "kind": "access",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "Swept AHSEDENA exp. XI/481.4/9920 (76 pages) and identified a translated San Luis Potosí witness pair by J. Altamirano (pp. 68-69, 8 Aug 1878), yielding 19 primary single-letter codes.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "transcription",
+      "what": "Two independent blind AI vision passes transcribed T1 (pp. 56-57) and T2 (p. 58) before decoding T1 (100% blind agreement on T2: 82/82).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "reading",
+      "technique": [
+        "plaintext matching",
+        "contextual inference",
+        "manual reconstruction"
+      ],
+      "what": "Decoded T2 (p. 58) with the 19 Altamirano witness codes to recover 10 additional homophones (29 codes total), froze key_v1.tsv and blind T1 holdout_v1.txt, then extended the key to 35 codes across T1 (adding 7=i, 9=i, 18=c, 20=j, 28=ll, 32=a) and read all 361 groups.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "verification",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Pre-registered strictly blind holdout test (verification/RESULT_v1.json) of the 29-code training key on unseen T1 (279 groups): lex = 0.4247 vs 200 shuffled controls (best = 0.1544, mean = 0.0492, z = 12.78, 0/200, p = 0.005); below pre-registered bar 0.55 (NOT VALIDATED) due to 4 unattested homophones and proper nouns. Deterministic replay verified with decode.py (361/361 groups).",
+      "result": "partial"
+    },
+    {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 361 tokens, 35 types, es-modern order 4: reading -2.462 per letter; random keys -6.281 (z 7.7); key annealed onto shuffled ciphertext best -3.601 (mean -3.713, z 16.6); annealer on the real text -2.733. Verdict: pass.", "result": "worked"}
+   ],
+  "outcome": {"validation": {"date": "2026-12-22", "model": "es-modern", "file": "validation.tsv", "tokens": 361, "types": 35, "tokens_per_type": 10.31, "score": -2.462, "nulls": {"random keys": {"n": 200, "mean": -6.281, "sd": 0.498, "max": -5.227, "z": 7.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.713, "sd": 0.075, "max": -3.601, "z": 16.6, "p": 0.1429}}, "power": -2.733, "verdict": "pass", "notes": "claimed per-occurrence score -2.462; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.733"}, 
+    "class": "read in part",
+    "key": "partial",
+    "method": "key recovered based on plaintext from external sources",
+    "method_basis": "19 primary codes recovered from the translated San Luis Potosí witness telegram of J. Altamirano (pp. 68-69), extended to 35 codes across T2 and T1 (361/361 groups mapped).",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "verification": ["historical consistency", "statistical test"],
+    "provenance": "contributed",
+    "first_break": true,
+    "fraction_read": 0.9834,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "tokens",
+    "fraction_read_source": "decode.py on ciphertext.txt: 361/361 groups mapped; 355/361 (98.34%) decode exact Spanish letters (1 extra u in T1 'unuion', 1 slip u/p in T1 'cauturo' for capturo, 1 slip i/o in T2 'Zaragiza', 3 corrupted trailing groups in T2 'rutdj').",
+    "key_file": "key.tsv",
+    "texts": [
+      {
+        "doc": "T1",
+        "state": "read",
+        "transcription": "texts/T1_transcription.txt",
+        "decryption": "texts/T1_decryption.txt",
+        "reading": "texts/T1_reading.md",
+        "translation": "texts/T1_translation.md",
+        "note": "279/279 groups mapped; 49/51 cipher words exact (96.1%; 1 extra u in 'unuion', u for p in 'cauturo').",
+        "reading_review": {"grade": "A", "by": "PR review of #3105 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Decoded text compared with the scan of pp. 56-57 at sampled lines; 49 of 51 cipher words sure (96.1%); the two others are one-letter slips (union, capturo)."}
+      },
+      {
+        "doc": "T2",
+        "state": "read in part",
+        "transcription": "texts/T2_transcription.txt",
+        "decryption": "texts/T2_decryption.txt",
+        "reading": "texts/T2_reading.md",
+        "translation": "texts/T2_translation.md",
+        "note": "82/82 groups mapped; 14/16 cipher words exact, 87.5% (1 slip 'Zaragiza' for Zaragoza and 1 five-group trailing telegraph corruption 'rutdj', probably rumbo).",
+        "reading_review": {"grade": "B", "by": "PR review of #3105 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "14 of 16 cipher words sure; Zaragoza has a one-letter slip and the last word (rutdj) is not read. The sense is clear without it."}
+      }
+    ],
+    "credits": [
+      {
+        "who": "kvant",
+        "role": "solution",
+        "date": "2026-12-22",
+        "note": "Viktor Kvant (kvant) with AI assistance: volume witness discovery (Altamirano pp. 68-69), dual blind transcription, blind holdout test, complete key recovery (35 codes), and readings of T1 and T2."
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogued entry 11479 from AHSEDENA exp. XI/481.4/9920."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Trailing 5-group word 27 35 31 17 20 ('rutdj') in T2 (p. 58, line 6)",
+        "blocker": "no-key-material",
+        "detail": "Digits are crisp in the scan and decode 'rutdj' after 'sobre aquel'; likely a telegraph corruption of 'rumbo', unrecoverable without the Potosí sending draft."
+      },
+      {
+        "item": "Unattested rare letters (k, ñ, rr, w, x) in the 1878 San Luis Potosí key",
+        "blocker": "no-key-material",
+        "detail": "Absent from T1, T2, and witness W1."
+      }
+    ]
+  }
+}

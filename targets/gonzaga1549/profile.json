@@ -331,14 +331,16 @@
     "partial": true
    },
    "length": {
-    "tokens": "unknown",
-    "unit": "symbols"
+    "tokens": 768,
+    "unit": "symbols",
+    "measured": true,
+    "file": "dudout_philip1552_1553/oct1552/signs_checked.txt"
    },
    "transcription": {
     "by": "llm from images",
     "source": "Biblioteca Estense Universitaria, digital IIIF images",
     "image_quality": "good",
-    "notes": "Cipher not transcribed in full. Two independent readers transcribed c. 33r–v. Samples from the cipher on 32v and 34r have separate sign readings."
+    "notes": "Cipher transcribed in full by one reader (Claude Opus 5.6 for Brice Dudout, 22 Dec 2026; cancelled signs not counted), then checked sign by sign on screenshots taken by hand by Brice Dudout (dudout_philip1552_1553/oct1552/captures_check). Two independent readers transcribed c. 33r–v. Earlier samples from the cipher on 32v and 34r have separate sign readings."
    }
   },
   {
@@ -373,7 +375,7 @@
     "by": "llm from images",
     "source": "Lodovico Media Library IIIF images",
     "image_quality": "good",
-    "notes": "Transcribed by WAINUT (folded in from targets/ferrante1549 on 14 Nov 2026). One rough blind pass (group B of the file)."
+    "notes": "Transcribed by WAINUT (folded in from targets/ferrante1549 on 14 Nov 2026). One rough blind pass (group B of the file). Second transcription in WAINUT's sign names by one reader (Claude Opus 5.6 for Brice Dudout, 22 Dec 2026): 1,338 signs without the cancelled ones, dudout_philip1552_1553/mar1553/signs_checked.txt, checked sign by sign on screenshots taken by hand by Brice Dudout (mar1553/captures_check)."
    }
   },
   {
@@ -442,6 +444,40 @@
     "source": "Lodovico Media Library IIIF images",
     "image_quality": "good",
     "notes": "Transcribed by WAINUT (folded in from targets/ferrante1549 on 14 Nov 2026). Two dependent passes."
+   }
+  },
+  {
+   "id": "ph1549mar",
+   "read": "not applicable",
+   "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera F, Felipe II, rey de España, sfasc. I, cc. 15-17",
+   "date": "18 Mar 1549",
+   "year": 1549,
+   "country": "Spain",
+   "route": "Germany (place uncertain) -> Milan",
+   "places": {
+    "from": "Germany (place uncertain)",
+    "to": "Milan"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear slip of the time on c. 17r."
+   },
+   "length": {
+    "tokens": 241,
+    "unit": "symbols",
+    "measured": true,
+    "file": "dudout_philip1549mar/A_signs_reader1.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Estense Digital Library IIIF, native tiles",
+    "image_quality": "good",
+    "notes": "One reader (Claude Opus 5.6 for Brice Dudout, 22 Dec 2026). 241 signs and 2 sentence strokes, checked sign by sign on screenshots taken by hand by Brice Dudout (dudout_philip1549mar/captures_check). Place of writing uncertain in the library's record; the letter has \"De Serprug an Alemania\", probably Saarbruecken."
    }
   },
   {
@@ -1171,9 +1207,9 @@
     "blocker": "not-attempted"
    },
    {
-    "item": "Philip 14 Mar 1553: decoded from one rough blind pass, not read here (25 Jun 1546 is now read in part, see the next gap)",
+    "item": "Philip 14 Mar 1553: decoded, not read (25 Jun 1546 is now read in part, see the next gap); transcribed again and tested on the Spanish sheet on 22 Dec 2026, second blind reading owed",
     "blocker": "not-attempted",
-    "detail": "need a pass in a named sign set; the 14 March 1553 Spanish sheet on cc. 37r–38r supplies six reference passages for a sign-by-sign check"
+    "detail": "dudout_philip1552_1553 has all cipher lines in WAINUT's sign names (one reader; signs checked by shape on screenshots taken by hand); owed: a second blind reading of the words, or a sign-by-sign comparison with the double-blind transcription of closed PR #1012"
    },
    {
     "item": "Philip 25 Jun 1546: 29 of 185 words not sure (26 probable, 1 restored, 2 unresolved) after the review of 4 Dec 2026; 20 more sure words would pass 95%",
@@ -1181,9 +1217,9 @@
     "detail": "16 words moved from sure to probable in review round 9 (signs settled by an AI reader between look-alike shapes, owner rule of #917; a blind plate on them is not done); the rest are key values, not shapes (the plate of 3 Dec 2026 settled the shapes): code ceet = reyno (twice, by sense), 7 used for y (l. 11, b in the key), g-o = ho (hechos, ro in the key), small dotted e in infantes (ha in the key, against the sense), the crossed double stem (sabe) and b with a circumflex (havria), shapes of their own without a key value; to be looked for in another letter in the same hand"
    },
    {
-    "item": "Philip, sfasc. I cc. 15-17 (cipher c. 15r, clear slip c. 17r) and cc. 32-34 (Monzon, 6 Oct 1552): full cipher transcriptions open",
+    "item": "Philip, sfasc. I cc. 15-17 (18 Mar 1549) and cc. 32-34 (Monzon, 6 Oct 1552): both transcribed and tested on their clear texts, second blind reading of the cipher owed for each",
     "blocker": "not-attempted",
-    "detail": "pointed out by Brice Dudout (issue #615); the first is a third pair for the key or a second held-out test. The October clear sheet on c. 33 and sampled cipher signs are in beling_october1552."
+    "detail": "pointed out by Brice Dudout (issue #615). c. 15r is in dudout_philip1549mar, 6 Oct 1552 in dudout_philip1552_1553 (both 22 Dec 2026). The October clear sheet on c. 33 and sampled cipher signs are in beling_october1552."
    },
    {
     "item": "Prior art: Bertomeu Masia 2009, Corpus documental de Carlos V vol. III, Druffel, the Simancas minutes (Estado 1196)",
@@ -1299,6 +1335,18 @@
     "role": "solution",
     "note": "25 Jun 1546 (ph1546) read in part, 156 of 185 words sure (84.3% after the maintainer's review of 4 Dec 2026; the author counted 172, 93.0%, after Brice Dudout's blind plate), from two independent readings with WAINUT's key: Fable (Anthropic API) and Claude Opus 5.5 written blind and hashed; sign corrections at the image (dudout_philip1546)",
     "date": "2026-12-03"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "18 Mar 1549 (ph1549mar), c. 15r and the clear slip c. 17r, with a held-out test of WAINUT's key (dudout_philip1549mar)",
+    "date": "2026-12-22"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "6 Oct 1552 (ph1552oct) and 14 Mar 1553 (ph1553), all cipher lines, with a test of WAINUT's key on the Spanish sheets transcribed by Andrew Beling (dudout_philip1552_1553)",
+    "date": "2026-12-22"
    },
    {
     "who": "yoon",
@@ -1562,6 +1610,18 @@
     "summary": "Transcription job, not a break: the key was built on it. The Emperor orders Philip to write to Figueroa on Genoa."
    },
    {
+    "doc": "ph1549mar",
+    "label": "Philip to Ferrante Gonzaga, 18 Mar 1549, c. 15r: covered by the clear slip c. 17r",
+    "transcription": "dudout_philip1549mar/A_signs_reader1.txt",
+    "decryption": "dudout_philip1549mar/18mar1549_decryption.txt",
+    "reading": "dudout_philip1549mar/18mar1549_reading.txt",
+    "contemporary": "dudout_philip1549mar/A_clear_c17r.txt",
+    "translation": "dudout_philip1549mar/18mar1549_en.md",
+    "language": "es",
+    "state": "decoded, not read",
+    "summary": "Held-out test of WAINUT's key: 0.928 of the letters of the clear slip (best of 2,000 permuted keys 0.259). A courier from the Emperor brings dispatches on the enterprise against Dragut Reis; Figueroa is to tell the Prince. One reading of the cipher; no second blind one."
+   },
+   {
     "doc": "ph1547-c09",
     "label": "WAINUT's reading: Philip, 23 May 1547, cc. 9r-9v: covered by c. 11",
     "transcription": "wainut/transcription_1547_c09.txt",
@@ -1609,6 +1669,30 @@
     "language": "es",
     "state": "decoded, not read",
     "summary": "Philip asks about Siena, the duke’s negotiations and the relief the prince could provide. The accompanying Spanish sheet survives on c. 33. The cipher sample covers only two lines on c. 34r. It is decoded with Brice Dudout’s composite key K4 (../figueroa1534/validation/K4.tsv) through beling_october1552/shape_index.tsv and the aliases of continuation34, not with the 1549 tables of this entry. The Spanish sheet is shown as the text of the time; whether it is a draft, a decipherment or a copy is open."
+   },
+   {
+    "doc": "ph1552oct",
+    "label": "Philip to Ferrante Gonzaga, 6 Oct 1552, cc. 32r-32v, 34r: all cipher passages",
+    "transcription": "dudout_philip1552_1553/oct1552/signs_checked.txt",
+    "decryption": "dudout_philip1552_1553/oct1552/6oct1552_decryption.txt",
+    "reading": "dudout_philip1552_1553/oct1552/6oct1552_reading.txt",
+    "contemporary": "beling_october1552/consensus.txt",
+    "translation": "dudout_philip1552_1553/oct1552/6oct1552_en.md",
+    "language": "es",
+    "state": "decoded, not read",
+    "summary": "WAINUT's key gives 0.898 of the letters against the clear sheet c. 33 (best of 2,000 permuted keys 0.321). Philip on the Turkish fleet, 20,000 escudos sent to Mendoza for the castle of Siena, and the loss of Siena. One reading of the cipher; no second blind one."
+   },
+   {
+    "doc": "ph1553",
+    "label": "Philip to Ferrante Gonzaga, 14 Mar 1553, cc. 35r-35v, 40r-40v: all cipher passages",
+    "transcription": "dudout_philip1552_1553/mar1553/signs_checked.txt",
+    "decryption": "dudout_philip1552_1553/mar1553/14mar1553_decryption.txt",
+    "reading": "dudout_philip1552_1553/mar1553/14mar1553_reading.txt",
+    "contemporary": "beling_march1553/spanish_enclosure.txt",
+    "translation": "dudout_philip1552_1553/mar1553/14mar1553_en.md",
+    "language": "es",
+    "state": "decoded, not read",
+    "summary": "WAINUT's key gives 0.926 of the letters against the Spanish sheets cc. 37r-38r (best of 500 permuted keys 0.312). Philip on the pay in Piedmont, the light horse, the expenses charged on Spain, Siena, six thousand Spanish infantry, pikes and powder. One reading of the cipher; no second blind one."
    }
   ],
   "parts": [

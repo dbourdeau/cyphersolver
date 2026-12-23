@@ -1,0 +1,411 @@
+{
+ "schema_version": 1,
+ "target": "vincelles1719",
+ "title": "Dubois and Vincelles 1719: the abbé Dubois (Paris) and the chevalier de Vincelles (Naples), July-October 1719 (Bibliothèque municipale de Dijon, Ms 717): key rebuilt from the recipient's gloss, unglossed passages decoded, not read, Vincelles's own cipher tables",
+ "documents": [
+  {
+   "id": "1719-08-08",
+   "read": "not read",
+   "shelfmark": "Bibliothèque municipale de Dijon, Ms 717, ff. 215v-218r",
+   "date": "8 August 1719",
+   "year": 1719,
+   "country": "France",
+   "route": "Paris -> Vincelles, Naples",
+   "language": "French",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Contemporary interlinear gloss by the recipient, f. 216v (last two lines) to f. 217v only.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 759,
+    "unit": "code groups",
+    "measured": true,
+    "file": "1719-08-08_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "photographs sent by the Bibliothèque municipale de Dijon (not published here)",
+    "image_quality": "good",
+    "notes": "unglossed passages read a second time, blind; doubts in NOTES.md"
+   }
+  },
+  {
+   "id": "1719-08-15",
+   "read": "not read",
+   "shelfmark": "Bibliothèque municipale de Dijon, Ms 717, ff. 219r-220r",
+   "date": "15 August 1719",
+   "year": 1719,
+   "country": "France",
+   "route": "Paris -> Vincelles, Naples",
+   "language": "French",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Contemporary interlinear gloss by the recipient, throughout.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 247,
+    "unit": "code groups",
+    "measured": true,
+    "file": "1719-08-15_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "photographs sent by the Bibliothèque municipale de Dijon (not published here)",
+    "image_quality": "good",
+    "notes": "one reader; the glossed letter was not read a second time"
+   }
+  },
+  {
+   "id": "1719-10-03",
+   "read": "not read",
+   "shelfmark": "Bibliothèque municipale de Dijon, Ms 717, f. 229r",
+   "date": "3 October 1719",
+   "year": 1719,
+   "country": "France",
+   "route": "Paris -> Vincelles, Naples",
+   "language": "French",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 48,
+    "unit": "code groups",
+    "measured": true,
+    "file": "1719-10-03_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "photographs sent by the Bibliothèque municipale de Dijon (not published here)",
+    "image_quality": "good",
+    "notes": "unglossed passages read a second time, blind; doubts in NOTES.md"
+   }
+  },
+  {
+   "id": "1719-07-01",
+   "read": "not read",
+   "shelfmark": "Bibliothèque municipale de Dijon, Ms 717, ff. 29r-29v",
+   "date": "1 July 1719",
+   "year": 1719,
+   "country": "France",
+   "route": "Milan (draft by Vincelles)",
+   "language": "French",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 132,
+    "unit": "code groups",
+    "measured": true,
+    "file": "1719-07-01_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "photographs sent by the Bibliothèque municipale de Dijon (not published here)",
+    "image_quality": "good",
+    "notes": "unglossed passages read a second time, blind; doubts in NOTES.md"
+   }
+  },
+  {
+   "id": "1719-10-04",
+   "read": "not read",
+   "shelfmark": "Bibliothèque municipale de Dijon, Ms 717, f. 111r",
+   "date": "4-5 October 1719",
+   "year": 1719,
+   "country": "France",
+   "route": "Naples -> Dubois, Paris (draft by Vincelles)",
+   "language": "French",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 65,
+    "unit": "code groups",
+    "measured": true,
+    "file": "1719-10-04_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "photographs sent by the Bibliothèque municipale de Dijon (not published here)",
+    "image_quality": "good",
+    "notes": "unglossed passages read a second time, blind; doubts in NOTES.md"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "nomenclator",
+   "syllabic",
+   "homophonic"
+  ],
+  "summary": "French numerical nomenclator, numbers 1 to 861 seen, for syllables, words and names, with homophones; a mark after a group cuts the end of the word.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 372,
+  "diacritics": {
+   "used": true,
+   "note": "a semicolon after a group, or a line under it, cuts the end of the word (417; = men)"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names",
+    "places"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Contemporary interlinear gloss on the letters of 8 August (in part) and 15 August 1719 (throughout). Novelty not established: AAE Naples correspondence and editions not consulted.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout obtained the photographs and chose the target. AI agents transcribed, built the key from the gloss, read and wrote up; the second reader was also an AI agent.",
+  "models": [
+   "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "Cipher of ff. 29r-v, 111r, 215v-220r and 229r transcribed from the photographs (1,251 groups), with the contemporary gloss where there is one.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching",
+    "manual reconstruction"
+   ],
+   "what": "200 values taken from the gloss.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Key from the letter of 15 August alone scored once on the glossed part of the letter of 8 August: character agreement 0.982 on 109 covered groups, best of 200 shuffled keys 0.232. Hashes local only.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Unglossed passages decoded; 64 values inferred from context (24 from two or more contexts, 40 probable), then frozen.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Blind second reading from the crops and the frozen key: 792 of 809 groups the same (97.9%); 290 of 605 words sure for both readers (47.9%).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "After the comparison, 29 values added and 11 changed in value or grade (765 com, 554 leur among them); not measured.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "hypothesis",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Vincelles's own tables (ff. 12v-17v) tested as the key of the letters: none of 42 and 56 comparable values agrees.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "literature search",
+   "what": "This repository, open pull requests, DECODE, the HCPortal AI register and about twenty Cryptiana pages: nothing on this volume. AAE Naples correspondence and editions not consulted.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "key_evidence": "The key taken from the glossed letter of 15 August predicts the glossed part of the letter of 8 August (character agreement 0.982 on 109 covered groups, best shuffled key 0.232).",
+  "method_basis": "The key comes from the contemporary gloss on two of the letters and was applied to the passages with no gloss. The glossed content is an existing decipherment and is not counted.",
+  "parts": [
+   {
+    "label": "glossed passages, 8 and 15 August 1719",
+    "method": "read from existing decipherment",
+    "extent": "complete"
+   },
+   {
+    "label": "unglossed passages, 8 August 1719",
+    "method": "key recovered based on adjacent plaintext",
+    "extent": "partial"
+   },
+   {
+    "label": "3 October 1719 and the two drafts",
+    "method": "key recovered based on adjacent plaintext",
+    "extent": "partial"
+   }
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "first_break": false,
+  "fraction_read": 0.479,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "verification": [
+   "matched control",
+   "contemporary decipherment"
+  ],
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "the recipient's interlinear gloss, from which the key was rebuilt",
+    "date": "1719"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "cipher and gloss transcribed, key rebuilt from the gloss; Vincelles's own cipher tables transcribed. No solution is claimed for the glossed passages.",
+    "date": "2026-12-22"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "315 of 605 unglossed words, mostly groups seen once or twice",
+    "blocker": "no-key-material"
+   },
+   {
+    "item": "93 inferred values, 46 of them probable only",
+    "blocker": "workable"
+   },
+   {
+    "item": "figures under blots, pen strokes or the fold",
+    "blocker": "illegible"
+   },
+   {
+    "item": "clear parts of the letters, marginal notes and comments on the tables not transcribed in full",
+    "blocker": "not-attempted"
+   },
+   {
+    "item": "other folios of Ms 717 not seen",
+    "blocker": "needs-physical-access"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1719-08-08",
+    "label": "ff. 215v-218r, 8 August 1719",
+    "transcription": "1719-08-08_transcription.txt",
+    "decryption": "1719-08-08_decryption.txt",
+    "reading": "1719-08-08_reading.md",
+    "translation": "1719-08-08_translation.md",
+    "language": "fr",
+    "state": "decoded, not read",
+    "summary": "Dubois to Vincelles: consent to the preference given to Sicily over Sardinia, without proposing it first (glossed). Unglossed: the state of affairs in Sicily; the postscript asks Vincelles to be careful in what he says of the action of [?Francavilla].",
+    "cipher_words": 410,
+    "holes": 192,
+    "read_share": 0.5317
+   },
+   {
+    "doc": "1719-08-15",
+    "label": "ff. 219r-220r, 15 August 1719",
+    "transcription": "1719-08-15_transcription.txt",
+    "decryption": "1719-08-15_decryption.txt",
+    "reading": "1719-08-15_reading.md",
+    "translation": "1719-08-15_translation.md",
+    "language": "fr",
+    "state": "decoded, not read",
+    "summary": "Dubois asks what the marquis de Breil has said on reinforcing the Imperial army in Sicily, and repeats that Vincelles must not seem to propose the change of plan. Contemporary decipherment, aligned on the groups; not counted."
+   },
+   {
+    "doc": "1719-10-03",
+    "label": "f. 229r, 3 October 1719",
+    "transcription": "1719-10-03_transcription.txt",
+    "decryption": "1719-10-03_decryption.txt",
+    "reading": "1719-10-03_reading.md",
+    "translation": "1719-10-03_translation.md",
+    "language": "fr",
+    "state": "decoded, not read",
+    "summary": "Dubois asks to be told whether something is true; the matter is not read.",
+    "cipher_words": 40,
+    "holes": 20,
+    "read_share": 0.5
+   },
+   {
+    "doc": "1719-07-01",
+    "label": "ff. 29r-29v, 1 July 1719",
+    "transcription": "1719-07-01_transcription.txt",
+    "decryption": "1719-07-01_decryption.txt",
+    "reading": "1719-07-01_reading.md",
+    "translation": "1719-07-01_translation.md",
+    "language": "fr",
+    "state": "decoded, not read",
+    "summary": "Fragments: a marquis, Sardinia, a trusted man.",
+    "cipher_words": 116,
+    "holes": 78,
+    "read_share": 0.3276
+   },
+   {
+    "doc": "1719-10-04",
+    "label": "f. 111r, 4-5 October 1719",
+    "transcription": "1719-10-04_transcription.txt",
+    "decryption": "1719-10-04_decryption.txt",
+    "reading": "1719-10-04_reading.md",
+    "translation": "1719-10-04_translation.md",
+    "language": "fr",
+    "state": "decoded, not read",
+    "summary": "Fragments: a presumptuous man; provisions meant for an army.",
+    "cipher_words": 39,
+    "holes": 25,
+    "read_share": 0.359
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image in the repository. Bibliothèque municipale de Dijon, Ms 717. Novelty not established: AAE Naples correspondence and editions not consulted."
+ }
+}

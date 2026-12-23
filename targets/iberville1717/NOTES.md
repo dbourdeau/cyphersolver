@@ -1,9 +1,10 @@
 # Louis XV to d'Iberville, Paris, April 1717 (BL Add MS 61574, DECODE R8071-R8073): a partial table of the King's cipher
 
-Status: no write-up. **Key only: decoded, not read.** A partial table of 63 values for the cipher of the King's letters to
-d'Iberville in April 1717, rebuilt from the contemporary decipherment written between the lines of the same letters. No
-despatch that lacks a decipherment has been read with it. We claim no reading of these three letters: their
-text was deciphered at the time.
+Status: **already solved at the time** (the letters carry their decipherment between the lines); **key partial**; no write-up.
+A partial table of 63 values for the cipher of the King's letters to d'Iberville in April 1717 was rebuilt from that
+decipherment. No despatch that lacks a decipherment has been read with it, and the table by itself does not read these
+three letters. `reading/R8071.md`, `R8072.md`, `R8073.md` give the French of the decipherment of 1717, and `*_en.md`
+English translations: not a decipherment of ours.
 
 Contributed by Brice Dudout (Europe chiffrée, https://bdudout.github.io/europe-chiffree/), with Claude agents.
 Catalogue lead 11327 (the Add MS 61574 group): Daniel Bourdeau, DECODE residue sweep of 18 Dec 2026.
@@ -17,10 +18,11 @@ French envoy in London. DECODE records **R8071**, **R8072** and **R8073**. The i
 |---|---|---|---|---|
 | R8071 | Paris, **9 April 1717** (answers d'Iberville's letters of 18, 22, 25 and 29 March) | 20 (19 of letter, 1 docket) | 2553 | "Signé Louis, et plus bas Pecquet" (name read "Pecquet?") |
 | R8072 | Paris, **23 April 1717** | 19 (18 of letter, 1 docket) | 2348 | "Louis", countersigned "Pecquet" |
-| R8073 | Paris, **23 April 1717**, another letter (on a convention with Great Britain and the States General) | 6 (3 of cipher, 2 of clear copy, 1 endorsement) | 388 | "Louis"; the transcription says "Phélypeaux", the signature looks like "Pecquet" |
+| R8073 | Paris, **23 April 1717**, another letter (on a convention with Great Britain and the States General) | 6 (3 with cipher, 2 wholly in clear, 1 endorsement) | 388 | "Louis"; the transcription says "Phélypeaux", the signature looks like "Pecquet" |
 
-These are copyists' copies, not autographs. R8071 and R8072 are docketed "all Cypher ... Decyphered". R8073 also
-carries a clear copy of the letter on two of its pages. An earlier local note dated R8072 to 23 August; the heading and
+These are copyists' copies, not autographs. R8071 and R8072 are docketed "all Cypher ... Decyphered". R8073 begins in clear (images P4, P5 and
+the top of P1) before the cipher starts; an earlier version of these notes called P4-P5 a clear copy of the letter, which
+they are not. An earlier local note dated R8072 to 23 August; the heading and
 docket read April. Pages are numbered in image order, which is not always the order of the leaves.
 
 ## Method
@@ -91,13 +93,14 @@ transcriptions here, the table and the measurement are those from **before** the
 - About 70% of the groups of R8071 and R8072 have no value: most numbers occur on too few lines.
 - R8073: not supported (above). Blocker: workable.
 - The 116 unresolved positions. Blocker: workable (a person at the images).
-- Class: the texts are known from the decipherment of 1717; reading files and English translations not made; class to change
-  to already solved when they are. Blocker: workable.
+- Reading files: AI readings of the decipherment of 1717, not checked by a person. The interlinear words of R8073 and of the
+  blurred page R8071 P10 were read a second time at the images on 22 Dec (not blind). Doubtful words are counted as not
+  read: R8071 11 of 1776, R8072 11 of 1626, R8073 0 of 267. The pages in clear are not transcribed (R8073 P4-P5). Blocker: workable.
 - The King's letters of other dates: not examined. Nothing shows the table holds outside April 1717.
 
 ## Escalation
 - siblings: only R8071-R8073 of this sender seen; further records of the volume not all opened (workable)
-- clear pages: the interlinear decipherment used; the clear copy on R8073 not used to build the table (workable)
+- clear pages: the interlinear decipherment used; the clear beginning of R8073 (P4-P5) not used to build the table (workable)
 - known keys: none found; Châteauneuf's table from the same volume does not match (above)
 - print: not searched beyond the sources under Prior work (workable)
 - key rebuild: done, this table
@@ -113,9 +116,10 @@ whether this cipher applies is unknown; a separate test would be needed.
   R8071-R8073 or for the King's letters to d'Iberville. Lead **11327** covers the 36 glossed records of Add MS 61574,
   these included (vetted partly read; it records DECODE status "N/A" for them). We did not reopen the DECODE Status
   field ourselves.
-- The plaintext is contemporary: written between the lines at the time, and for R8073 also copied out in clear.
+- The plaintext is contemporary: written between the lines at the time.
 - A web search (17 Dec) found the British Library catalogue entries and no edition or study of this cipher; it was not
   exhaustive.
 
 ## Files
-See `dudout/README.md`.
+- `reading/`: French of the decipherment of 1717 and English translations. Page order rebuilt from the sentences and catchwords.
+- Key, transcriptions, measurement: see `dudout/README.md`.

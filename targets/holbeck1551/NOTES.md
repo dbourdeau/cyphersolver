@@ -1,5 +1,35 @@
 # H. Holbeck to Rowland Browne, 10 March 1550/51 (Hatfield House, Cecil Papers CP 150/143)
 
+## Update, 22 December 2026: decoded, not read; two new tests failed (0.7465 and 0.839, bar 0.85)
+
+**M = 0.7465 and L = 0.839, both under the bar of 0.85.** The text is not read. A continuous rendering is given in
+[reading.md](reading.md), marked as unvalidated. Outcome class stays "not read", key "partial"; no reading review.
+
+Files are in `second-test-frozen/` (protocol in French). Page 3 was already spent by the November test, so this is a
+**second measure**; it does not erase the first failure (0.684). Hashes are local (no outside timestamp).
+
+- **Before page 3:** protocol (`PROTOCOLE.md`), then key, lexicon, measure and the reading of pages 1-2 hashed
+  (`GEL-AVANT-P3.sha256`). The key is the November key, unchanged. The lexicon is new: period English (the notes of
+  the run name Ascham 1570 and Machyn 1550-63) plus the system word list; the exact input files and their editions
+  were not recorded, only the resulting list of 240,785 normalised forms. It is kept compressed: run `gunzip -k lexique-epoque.txt.gz` in
+  `second-test-frozen/` to get the hashed file `lexique-epoque.txt` (SHA-256 d8c52714...1879ab) before a replay.
+- **M** (`MESURE-M.txt`): page 3, pass 1: **0.7465**, best of 200 shuffled keys 0.5023, mean 0.185. Fail (under 0.85,
+  and +0.244 under the required +0.30). Development pages with the same lexicon: 0.861 and 0.879.
+- **L** (`MESURE-L.txt`, `accord.py`, `lecteurs/`): two model readers without images, one on each transcription pass,
+  each given the decode and a shuffled-key decode without labels. Agreement **0.839** (219 of 261 words). Fail.
+- **Limit of the L control.** It is invalid for one of the two readers. In `lecteurs/B.txt`, text 1 is the
+  shuffled-key decode (gibberish), yet reader B returned under it the reading of the true text instead of "?". Only
+  reader A treated the control correctly (257 "?" of 257). The reported control agreement of 0.000 therefore rests on
+  A alone. L was not redone: the protocol allowed one reading.
+- **Reading by sense** (`LECTURE-P1-P2.md`, `LECTURE-P3.md`, `COMPTE.txt`): the protocol announced one only if both
+  tests passed. It is published here as an unvalidated aid, not as a result. The model's own marking (93% of words
+  sure on the three pages) is a self-assessment and is not counted in `fraction_read`.
+- **What it says, with its limits.** The letter speaks of "a ship of Hull" and, separately, of the *Hound* (a probable
+  reading): nothing says the *Hound* was of Hull. "Bluemantle", "Hooper" and the number 3 of the pipes of oil are also
+  probable readings, not sure ones. The other names (Worland, Goodwin, James Lowrie) rest on the same unvalidated reading.
+
+The sections below are the record of 16 and 29 November and are unchanged.
+
 Status: attempted, 16 Nov 2026. Key proposed on pages 1-2; the one pre-registered measure on held-out page 3 failed
 (0.684 against a bar of 0.85 and best shuffled key + 0.30, best shuffled key 0.501). Not read. Catalogue entry 1015.
 
