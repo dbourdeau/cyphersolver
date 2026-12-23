@@ -1,0 +1,35 @@
+# Key of the Canterac - Sánchez letter, 12 Sept 1824 (cipher letter -> plain letter): a keyword alphabet, MERITOS.
+# The cipher alphabet as the print uses it (a b c d e f g h i k l ll m n ñ o p q r s t u v x y z: no j, with ll) is
+# written backwards and set against the keyword MERITOS followed by the unused plain letters in order:
+#   cipher  z y x v u t s | r q p o ñ n m ll l k i h g f e d c b a
+#   plain   m e r i t o s | a b c d f g h j  k l n ñ p q u v x y z
+# Found here by search from the ciphertext alone (22 Dec 2026: 20 of these 22 occurring units); the keyword was then
+# recognised by an independent checker of this package. Units marked "not in text" do not occur in the print.
+# x has one value, r. Where the sense wants a at a printed x, the reading marks [a]: a correction, a hole.
+cipher	plain	status
+a	z	keyword (2 places)
+b	y	keyword, search
+c	x	keyword (not in text)
+d	v	keyword, search
+e	u	keyword, search
+f	q	keyword, search
+g	p	keyword, search
+h	ñ	keyword (not in text)
+i	n	keyword, search
+k	l	keyword, search
+l	k	keyword (not in text alone)
+ll	j	keyword (2 places)
+m	h	keyword, search
+n	g	keyword, search
+ñ	f	keyword, search
+o	d	keyword, search
+p	c	keyword, search
+q	b	keyword, search
+r	a	keyword, search
+s	s	keyword, search
+t	o	keyword, search
+u	t	keyword, search
+v	i	keyword, search
+x	r	keyword, search (search allowed a or r)
+y	e	keyword, search
+z	m	keyword, search

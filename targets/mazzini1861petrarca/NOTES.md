@@ -175,7 +175,7 @@ others, so a misprint or a slip by Mazzini can only be tested on the autograph (
 
 ## Escalation
 
-- [x] siblings: the same key reads Mazzini's letters to Rosolino Pilo of Dec 1859 - Mar 1860 (vols. LXV, LXVII), whose meanings T. Palamenghi-Crispi printed in brackets; found after this reading, they confirm the key and are not part of this entry. A letter of 1863 on vol. LXXVI pp. 210-211 uses lines up to X and is another key.
+- [x] siblings: the same key reads Mazzini's letters to Rosolino Pilo of Dec 1859 - Mar 1860 (vols. LXV, LXVII), whose meanings T. Palamenghi-Crispi printed in brackets; found after this reading, they confirm the key and are not part of this entry. A letter of 1863 on vol. LXXVI pp. 210-211 uses lines up to X and is another key: Inferno XX, the key of mazzini1864brusco (issue #3051).
 - [x] clear-pages: the clear text around each group fits the decoded words (place names on the Alpine front, Milan contacts, the Lakes).
 - [x] print: the key is printed by Sinagra; no decipherment of these nineteen letters was found in print. The Edizione Nazionale's notes give none except the four autograph glosses in VMMDXCIII (PRIOR_ART.md).
 - [x] known-keys: both of Sinagra's Petrarch line IVs are applied (key A, key T); Dante (Inferno I, XX; Purgatorio XXIV), Byron, Foscolo, Manzoni, Berchet do not read these groups.

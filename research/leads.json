@@ -15375,8 +15375,8 @@
    "language": "English",
    "region": "Americas",
    "period": "1701-1800",
-   "shelfmark": "Harvard University Archives, Diary of Elias Mann 1796-1800",
-   "folio_note": "a single recurring name",
+   "shelfmark": "Harvard University Archives, HUD 800.5",
+   "folio_note": "one name in five signs, eleven times, 30 September to 18 November 1798, images 10-14 and 16 of 64",
    "cls": "C",
    "status": "Description: 'Mann loved a woman whose name is always written in code'. A tiny cipher; online images. Not on DECODE.",
    "why": "Short repeated cipher word in an American college diary.",
@@ -15387,8 +15387,8 @@
    "verify": "View the diary; read the repeated word.",
    "links": [
     {
-     "label": "Harvard Curiosity",
-     "href": "https://id.lib.harvard.edu/curiosity/worlds-of-change/149-990075728710203941_HUL.ARCH:10870313"
+     "label": "Harvard, 64 images",
+     "href": "https://nrs.harvard.edu/urn-3:HUL.ARCH:10870313"
     }
    ],
    "seen": "catalogue",
@@ -15398,7 +15398,13 @@
    "scored": "sweep",
    "access": "online",
    "access_note": "online (backfilled 28 Oct 2026 from the entry: ...woman whose name is always written in code'. A tiny cipher; online images. Not on DECODE. View the diary; read the repeated word. op...)",
-   "vetting_note": "Harvard, 19 Dec 2026: the manifest (nrs.harvard.edu/urn-3:HUL.ARCH:10870313:MANIFEST, 64 canvases, 2,030 x 2,415 px, images at mps.lib.harvard.edu/assets/images/drs:<id>/full/<w>,/0/default.jpg) opens in Chrome and is legible. I looked at 7 of 64 views (Aug 1796, Aug-Sep 1796, 14 Nov 1797, 31 May 1798, Nov 1798, 7 Feb 1799, Mar 1799): the woman is not in a cipher script there but written as a short nickname-like word that reads like 'Regea' or 'Regia' ('a letter from my Regea', 'found my Regea in bed') and as 'Miss S--' with a dash, plus initials; so it looks like a pseudonym or abbreviation, not a cipher, but my reading of the hand is uncertain and 57 views were not seen. Needs the remaining views looked at before a verdict (not_cipher is the likely one). (research/vetting_2026-12-19_wave5/vetting_I.json)"
+   "vetting_note": "Harvard, 19 Dec 2026: the manifest (nrs.harvard.edu/urn-3:HUL.ARCH:10870313:MANIFEST, 64 canvases, 2,030 x 2,415 px, images at mps.lib.harvard.edu/assets/images/drs:<id>/full/<w>,/0/default.jpg) opens in Chrome and is legible. I looked at 7 of 64 views (Aug 1796, Aug-Sep 1796, 14 Nov 1797, 31 May 1798, Nov 1798, 7 Feb 1799, Mar 1799): the woman is not in a cipher script there but written as a short nickname-like word that reads like 'Regea' or 'Regia' ('a letter from my Regea', 'found my Regea in bed') and as 'Miss S--' with a dash, plus initials; so it looks like a pseudonym or abbreviation, not a cipher, but my reading of the hand is uncertain and 57 views were not seen. Needs the remaining views looked at before a verdict (not_cipher is the likely one). (research/vetting_2026-12-19_wave5/vetting_I.json)",
+   "vetting": {
+    "date": "2026-12-22",
+    "by": "write-up of PR #3228 (AI agent, for the maintainers)",
+    "verdict": "read",
+    "closed": "Read in targets/mann1798 (Andrew Beling, PR #3228): the name in five signs is Kezia (Harding), key recovered based on adjacent plaintext, 11 of 11 places. The vetting note of 19 Dec 2026 read the clear name as 'Regea' or 'Regia'; it is Kezia."
+   }
   },
   {
    "id": 1442,
@@ -17040,7 +17046,7 @@
    "shelfmark": "BNCF, Autografi Palatini VI/62",
    "folio_note": "3 ff.; c. 3 (185x205 mm) is a ciphered postscript; 'in interlinea sono decifrate solo alcune parole'",
    "cls": "B",
-   "status": "BNCF catalogue (2010): postscript in cipher, only a few words deciphered interlinear (= partial). Bibliography given: only Ricci, Censimento (1964) p. 155, so not yet in the Lettere edition when catalogued; the Lettere (Rubinstein/Kent) volumes for 1490 should be checked. Not on DECODE (known.py (your repo + DECODE + Cryptoole list) 'Pandolfini': no hits). Overlap risk: Marco Vito (Vienna) works on the encrypted Medici documents of 1486-1491 (letters to Lorenzo, MAP).",
+   "status": "Correction, 22 Dec 2026 (PR #3156): the cipher slip is scan 'c. 1r', not c. 3, and is glossed word for word at the time, so it is an existing decipherment; its 40 signs are the key of targets/lorenzo1488. BNCF catalogue (2010): postscript in cipher, only a few words deciphered interlinear (= partial). Bibliography given: only Ricci, Censimento (1964) p. 155, so not yet in the Lettere edition when catalogued; the Lettere (Rubinstein/Kent) volumes for 1490 should be checked. Not on DECODE (known.py (your repo + DECODE + Cryptoole list) 'Pandolfini': no hits). Overlap risk: Marco Vito (Vienna) works on the encrypted Medici documents of 1486-1491 (letters to Lorenzo, MAP).",
    "why": "Lorenzo il Magnifico's own cipher to his Milan orator in 1490 (Ludovico il Moro, Ascanio Sforza named in the letter); the interlinear words give a crib for a short partial reading.",
    "importance": 4,
    "solvability": 4,
@@ -17195,7 +17201,7 @@
    "shelfmark": "BNCF, Autografi Palatini IV/77",
    "folio_note": "1 leaf (264x198 mm); 'La lettera è quasi interamente cifrata'; mentions Vittorio Siri's Il Mercurio (1644)",
    "cls": "B",
-   "status": "BNCF catalogue (2010): almost entirely in cipher; no decipherment mentioned. Not on DECODE / not in the repo (known.py (your repo + DECODE + Cryptoole list) 'Minerbetti': no hits). The ASF grand-ducal key volumes on DECODE (Governo Mediceo, cifre, R5687-R7459) are the first keys to try.",
+   "status": "BNCF catalogue (2010): almost entirely in cipher; no decipherment mentioned. Not on DECODE / not in the repo (known.py (your repo + DECODE + Cryptoole list) 'Minerbetti': no hits). The ASF grand-ducal key volumes on DECODE (Governo Mediceo, cifre, R5687-R7459) are the first keys to try. Corrected 22 Dec 2026 (PR #3157, targets/gondi1644): the sender is Giovanni Battista Gondi, not Cosimo Minerbetti; the addressee is Leopoldo de' Medici; two leaves, four written pages; glossed throughout, so an existing decipherment. The folder adds the key.",
    "why": "A Florentine report from Venice in 1644 (War of Castro, Venetian-Tuscan league against the Barberini), the year Siri's Mercurio caused a stir.",
    "importance": 3,
    "solvability": 4,
@@ -29734,7 +29740,7 @@
    "shelfmark": "portal repository NL-MdbZA (Middelburg), 202.90, no. 4, source given as family archive J. van den Warck inv. 9",
    "folio_note": "the letters in cipher were folded small and smuggled out during the siege",
    "cls": "C",
-   "status": "Description: \"De brieven in cijferschrift zijn in opgevouwen vorm tijdens de belegering uit Antwerpen gesmokkeld.\"",
+   "status": "Description: \"De brieven in cijferschrift zijn in opgevouwen vorm tijdens de belegering uit Antwerpen gesmokkeld.\" Worked 22 Dec 2026 (PR #3162): targets/warck1585, partial key from the glosses, decoded, not read (leaf 6: 38 of 50 words sure; leaf 8: 90 of 121). By the contributor's record, leaves 3 and 8 are from the deputies of the States of Brabant, and leaves 3 and 11 are printed in RGP GS 196 (1986). Next step: transcribe the glossed leaves 2 and 5.",
    "why": "Siege of Antwerp by Parma, 1584-85; cipher letters of the besieged.",
    "importance": 3,
    "solvability": 2,
@@ -34588,7 +34594,7 @@
    "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera L, Lodron Laterano, Sigismondo, cc. 1-3 and cc. 4-6",
    "folio_note": "Cipher runs inside the clear text on 1r (one run, glossed 'Ferrara'), 1v (about 6 lines), 4r (4-5 runs), 4v (6-7 runs) and 6r (2-3 runs): about 15 runs, roughly 200-250 signs. Most runs carry a contemporary decipherment written above them; several on 1v, 4r, 4v and 6r have none.",
    "cls": "A",
-   "status": "Records: 'Lettera parzialmente cifrata (ma decifrata in interlinea).' Not in Dan's data. Manifest uuid(s): 56f7c9f3-6083-4ee1-bd3b-4628f3e25569, 767e3b8d-82f8-4aeb-b4bf-0c869a06f627. Worked by WAINUT on 3 Nov 2026, not solved: pairs located, key started. Signs look like Latin letters (a d e g l m o p x y z), a long s, a double-crossed sign and an E-like sign, not at face value. Two pairs seen by eye ('Don Diego' over 8 signs, 'In Conclavi' over 12 signs) do not fit one simple substitution, so the system is probably homophonic with syllable or null signs. Glossed runs name Salviati, the conclave, 'Don Diego' (presumably Hurtado de Mendoza), Duke Ottavio and the bishop of Pola, which fits Dec 1549. Two machine transcription passes could not be blinded (the gloss sits in the ascender zone of the cipher) and disagree widely; neither is usable. Not the ercole1544 half-shift; the ferrante1549 table does not give 'Don Diego'. A transcription job, not a break.",
+   "status": "Records: 'Lettera parzialmente cifrata (ma decifrata in interlinea).' Not in Dan's data. Manifest uuid(s): 56f7c9f3-6083-4ee1-bd3b-4628f3e25569, 767e3b8d-82f8-4aeb-b4bf-0c869a06f627. Worked by WAINUT on 3 Nov 2026, not solved: pairs located, key started. Signs look like Latin letters (a d e g l m o p x y z), a long s, a double-crossed sign and an E-like sign, not at face value. Two pairs seen by eye ('Don Diego' over 8 signs, 'In Conclavi' over 12 signs) do not fit one simple substitution, so the system is probably homophonic with syllable or null signs. Glossed runs name Salviati, the conclave, 'Don Diego' (presumably Hurtado de Mendoza), Duke Ottavio and the bishop of Pola, which fits Dec 1549. Two machine transcription passes could not be blinded (the gloss sits in the ascender zone of the cipher) and disagree widely; neither is usable. Not the ercole1544 half-shift; the ferrante1549 table does not give 'Don Diego'. A transcription job, not a break. Worked 22 Dec 2026 (PR #3166): targets/lodron1549 has a corrected transcription of the 22 runs and a key made from the glosses. Deciphered at the time; no new reading claimed.",
    "why": "Two letters in one key with interlinear clear; small but complete.",
    "importance": 2,
    "solvability": 4,
@@ -35736,7 +35742,7 @@
    "shelfmark": "Munich, Bayerische Staatsbibliothek, Clm 10416 (Collectio Camerariana vol. 66), n. 59-60",
    "folio_note": "n. 59 = MDZ scans 512-516; n. 60 = scan 518. Halm's running head Cam. 66 is right. n. 58 (scans 504-511) is Latin with no cipher seen.",
    "cls": "C",
-   "status": "Confirmed in Clm 10416, n. 59-60 (issue #254). The old index of Clm 10416 (scans 2-5) gives n. 58 = 'Consilium pro Duce W. W. Palatino-Neoburgico' and n. 59-60 = 'Von der Succession im Königreich Böhmen', so Halm's running head Cam. 66 is right and this is not Clm 10417. Earlier note: Halm, Verzeichniss der handschriftlichen Sammlung der Camerarii (1874), p. 171: \"n. 58 Consilium pro duce Wolfgango Wilhelmo Palatino Neoburgico (de iure successionis in Palatinatu rhenano). n. 59. 60 Von der Succession im Königreich Böhmen (beide Schriften z. Th. in Chiffern)\". The running head says Cam. 66, but piece numbering restarts (another n. 58 on p. 164), so this may be vol. 67 (Clm 10417, bsb00116465); check. Not on DECODE (repo dumps have no BSB Clm 103xx). Image: https://www.digitale-sammlungen.de/en/view/bsb00116464?page=1 (IIIF https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00116464/manifest).",
+   "status": "Confirmed in Clm 10416, n. 59-60 (issue #254). The old index of Clm 10416 (scans 2-5) gives n. 58 = 'Consilium pro Duce W. W. Palatino-Neoburgico' and n. 59-60 = 'Von der Succession im Königreich Böhmen', so Halm's running head Cam. 66 is right and this is not Clm 10417. Earlier note: Halm, Verzeichniss der handschriftlichen Sammlung der Camerarii (1874), p. 171: \"n. 58 Consilium pro duce Wolfgango Wilhelmo Palatino Neoburgico (de iure successionis in Palatinatu rhenano). n. 59. 60 Von der Succession im Königreich Böhmen (beide Schriften z. Th. in Chiffern)\". The running head says Cam. 66, but piece numbering restarts (another n. 58 on p. 164), so this may be vol. 67 (Clm 10417, bsb00116465); check. Not on DECODE (repo dumps have no BSB Clm 103xx). Image: https://www.digitale-sammlungen.de/en/view/bsb00116464?page=1 (IIIF https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00116464/manifest). Closed 22 Dec 2026: used in targets/camerarius1621 (PR #3161).",
    "why": "Policy papers on the Bohemian and Palatine successions, partly enciphered.",
    "importance": 3,
    "solvability": 2,
@@ -37720,7 +37726,7 @@
     "key_check": "No key in the volume seen; none on DECODE. Keys could be rebuilt from the clear copies (Monterrey 30 Mar 1674 has two ciphered copies plus the Duke's decipherment)",
     "duplicates": "known.py on Villahermosa, 2408, Monterrey: no catalogue entry or target holds MSS/2408-2409; lead 2252 was a duplicate of aragon1676, a different manuscript",
     "verdict": "partly_read",
-    "closed": "Period decipherments sit in the volume: f. 192r of MSS/2408 is the Duke's clear copy of Monterrey's 30 Mar 1674 cipher letter (seen, BNE Digital vol. 1 image 196), and the 4 Nov pass found clears for Monterrey 8 and 14 Apr 1674 and 8 May 1675, the Constable 11 Sep 1675 and part of Borja 1679. By the one-key rule the rest should go back as four leads, one per system, carrying only the letters with no clear: Monterrey Brussels 1674, Constable 1673-75, Monterrey Madrid/Aranjuez 1675 (ff. 147-149), Borja 1673/1679. Vols. 3-8 (MSS/2410-2415) are unchecked and may hold more of these ciphers or their translations"
+    "closed": "Period decipherments sit in the volume: f. 192r of MSS/2408 is the Duke's clear copy of Monterrey's 30 Mar 1674 cipher letter (seen, BNE Digital vol. 1 image 196), and the 4 Nov pass found clears for Monterrey 8 and 14 Apr 1674 and 8 May 1675, the Constable 11 Sep 1675 and part of Borja 1679. By the one-key rule the rest should go back as four leads, one per system, carrying only the letters with no clear: Monterrey Brussels 1674, Constable 1673-75, Monterrey Madrid/Aranjuez 1675 (ff. 147-149), Borja 1673/1679. Vols. 3-8 (MSS/2410-2415) are unchecked and may hold more of these ciphers or their translations 22 Dec 2026: the systems of the Constable and of Monterrey in 1674 are written up on https://cyphersolver.com/condestable1675.html (targets/condestable1675, monterrey1674). Monterrey’s system of 1675 is in progress in targets/monterrey1675. The Borja system stays with this lead."
    }
   },
   {
@@ -37897,8 +37903,8 @@
    "vetting": {
     "date": "2026-11-05",
     "by": "Claude Opus 5.5, Riksarkivet Turcica vetting pass",
-    "verdict": "partly_read",
-    "closed": "Glossed throughout (sheets of about 72 images over 1-437 plus every 2-3 images over 245-337; images 86, 125, 253, 254, 261, 266, 271, 295, 306, 308, 311, 314, 322, 327, 332, 335 at 900 px). All cipher sits in images about 253-335, some 12-15 letters of May-Oct 1712, in a 2-3 digit number code and, on 261 and 322, a letter cipher \"par le chiffre de Mr de Grothus\"; the French is written over every cipher line except short tails (last lines of 253 and 254, one line of 266, parts of 306 and 314, about 10-15 lines), which a key rebuilt from the glosses would fill. No key sheet in the volume. Agent-assisted check, 5 Nov 2026."
+    "verdict": "read",
+    "closed": "Glossed throughout (sheets of about 72 images over 1-437 plus every 2-3 images over 245-337; images 86, 125, 253, 254, 261, 266, 271, 295, 306, 308, 311, 314, 322, 327, 332, 335 at 900 px). All cipher sits in images about 253-335, some 12-15 letters of May-Oct 1712, in a 2-3 digit number code and, on 261 and 322, a letter cipher \"par le chiffre de Mr de Grothus\"; the French is written over the cipher throughout. Corrected 22 Dec 2026 (issue 3140): the rows without words above them on 253, 254 and 266 are the end of the text glossed just above, because the gloss is written more compactly than the cipher; 306 and 314 are glossed throughout. Key: targets/poniatowski1712. No key sheet in the volume. Agent-assisted check, 5 Nov 2026."
    }
   },
   {
@@ -38975,8 +38981,8 @@
    "vetting": {
     "date": "2026-11-06",
     "by": "claude leads review batch n09",
-    "verdict": "partly_read",
-    "closed": "The plaintext is in the volume for the cipher seen, though one link is inferred, not decoded. (1) The digit runs inside the letters on 14, 18 and 22 have their plaintext in the clear line written beneath or between the digit lines. The run 447.168.374.(268|507).380.(336|622).384(.325) comes with the word 'fredspresenter(ne)' in that clear line in four places: 14 left (cipher '447168374268380336384406...' over 'fredspresenter som af fregatten Hercules lossade', then '439757217...' over 'blefwit, som war under den 15 April'); 14 right ('...157447168374' over 'resterande fredspresenterne och om Doniers foervaerfvande'); 18 ('4471683745073806223843...' over 'presenterne, nu mer aen en maanads'); 22 left ('168,374,507,380,622,...' with 'hu dess de ... freds presenter und hwad' between the digit lines). So these lines are the plaintext of the digits, not separate text, and the lead's 'crib' is a decipherment. (2) The long cipher letter on 11-13 opens in clear ('Till underdaanigst efterlefnad af Edr Exc:s Herr Rikst. etc.'), then has about 75 rows of run-together digits, received 'ank. d. 8 augusti'. Images 7-10 are a clear letter that opens with the same words ('Till underdaanigst efterlefnad af Eders Excellences ...'), has the same receipt note 'ank. d. 8 Aug.', is about as long, and ends 'Ed. Ex:s tit. / Salee den 21 April 1764' with no signature, the form of a copy. So 7-10 is very probably the plaintext of 11-13, but no line of 11-13 has been decoded against it. What is left: decode a row of 11 against 7 using the pairs from 14, 18 and 22; if it fits, the volume is read in full.",
+    "verdict": "read",
+    "closed": "Read in part in targets/wulf1765 (Viktor Kvant, issue #1559, PR #3133, 22 Dec 2026): 823 of 847 cipher words of the letter of 21 April 1764; short passages 33 of about 54. https://cyphersolver.com/wulf1765.html. Earlier note: The plaintext is in the volume for the cipher seen, though one link is inferred, not decoded. (1) The digit runs inside the letters on 14, 18 and 22 have their plaintext in the clear line written beneath or between the digit lines. The run 447.168.374.(268|507).380.(336|622).384(.325) comes with the word 'fredspresenter(ne)' in that clear line in four places: 14 left (cipher '447168374268380336384406...' over 'fredspresenter som af fregatten Hercules lossade', then '439757217...' over 'blefwit, som war under den 15 April'); 14 right ('...157447168374' over 'resterande fredspresenterne och om Doniers foervaerfvande'); 18 ('4471683745073806223843...' over 'presenterne, nu mer aen en maanads'); 22 left ('168,374,507,380,622,...' with 'hu dess de ... freds presenter und hwad' between the digit lines). So these lines are the plaintext of the digits, not separate text, and the lead's 'crib' is a decipherment. (2) The long cipher letter on 11-13 opens in clear ('Till underdaanigst efterlefnad af Edr Exc:s Herr Rikst. etc.'), then has about 75 rows of run-together digits, received 'ank. d. 8 augusti'. Images 7-10 are a clear letter that opens with the same words ('Till underdaanigst efterlefnad af Eders Excellences ...'), has the same receipt note 'ank. d. 8 Aug.', is about as long, and ends 'Ed. Ex:s tit. / Salee den 21 April 1764' with no signature, the form of a copy. So 7-10 is very probably the plaintext of 11-13, but no line of 11-13 has been decoded against it. What is left: decode a row of 11 against 7 using the pairs from 14, 18 and 22; if it fits, the volume is read in full.",
     "seen": {
      "kind": "scan",
      "where": "Riksarkivet IIIF series R0003632 (Diplomatica Maroccana SE/RA/2112/II/I), Referer route, 6 Nov 2026: contact sheets of images 2-49 at 450 px; 7, 10, 11, 12, 13, 14, 18, 22, 32 at 1600-2400 px; crops of 11, 12, 14 and 22 at 3600-5000 px",
@@ -39191,8 +39197,8 @@
    "vetting": {
     "date": "2026-11-06",
     "by": "claude leads review batch n09",
-    "verdict": "partly_read",
-    "closed": "Most of the cipher carries a contemporary decipherment, written in darker ink over each line: 76 left (13 lines, e.g. 'Riksets Pass-toppar', 'Consulatet'), 77 right ('Desse jemte vaellindande discourser under audiencen'), 78 (both pages fully glossed), and on 76 right the runs glossed 'bemaelte Pass-Toppars' and 'utloeper paa'. Bare, set off by wavy rules: the six lines on 79 left (letter of Mequinez 18 July 1775, about 115 groups; the faint writing between them is the verso showing through, it reads only in mirror image), and on 76 right the two ruled lines at the head of the page plus the runs '229.298.352.199.187', '207.218.565...627' and the last two lines ('391.340...546', '537.247.508.452.300.567.422'), about 90 groups. A key rebuilt from the glossed pairs on 76-78 (3-digit groups 180-599 for syllables, with homophones) would fill these lines.",
+    "verdict": "read",
+    "closed": "Read in targets/stauden1775 (Viktor Kvant, PR #3137, 22 Dec 2026): the decipherment covers all the cipher of images 76-79, also the rows that seemed bare, because the clerk wrote more tightly than the numbers. https://cyphersolver.com/stauden1775.html. Earlier note: Most of the cipher carries a contemporary decipherment, written in darker ink over each line: 76 left (13 lines, e.g. 'Riksets Pass-toppar', 'Consulatet'), 77 right ('Desse jemte vaellindande discourser under audiencen'), 78 (both pages fully glossed), and on 76 right the runs glossed 'bemaelte Pass-Toppars' and 'utloeper paa'. Bare, set off by wavy rules: the six lines on 79 left (letter of Mequinez 18 July 1775, about 115 groups; the faint writing between them is the verso showing through, it reads only in mirror image), and on 76 right the two ruled lines at the head of the page plus the runs '229.298.352.199.187', '207.218.565...627' and the last two lines ('391.340...546', '537.247.508.452.300.567.422'), about 90 groups. A key rebuilt from the glossed pairs on 76-78 (3-digit groups 180-599 for syllables, with homophones) would fill these lines.",
     "seen": {
      "kind": "scan",
      "where": "Riksarkivet IIIF series R0003619 (Diplomatica Maroccana I/I), Referer route, 6 Nov 2026: contact sheets of images 2-103 at 450 px; 76 (both pages), 77, 78, 79 at 2400 px; 79 between-line space at 4000 px, mirrored",
@@ -39554,7 +39560,7 @@
    "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 398, cc. 191-192; 399, cc. 639-644",
    "folio_note": "398: c. 191r clear text under one line of figures, c. 192r a full page of figures with reader's dots under the groups; inventory vol. IV p. 160 \"*** a Cosimo I, Firenze 1550 luglio 18, In cifra\". 399: cc. 639-643 clear, c. 644r about 12 lines of figures; inventory p. 198 \"*** a Cosimo I, s.l. s.d., cc. 639-644, In cifra\".",
    "cls": "B",
-   "status": "Bare for 398 cc. 191-192 (dots under figure groups on c. 192, no letters written; whether c. 191 is a decipherment of c. 192 was not checked; a separate untested pair). Corrected 12 Dec 2026 (PR 2087, targets/pavia1548/LEADS.md) for 399: MdP 399 c. 642r-v alone supplies the decipherment of 643r-644r, from the account of rivals at court to the words about execution and trial; cc. 639-641 are not included. On 643r row 2 the foreground ends at 20; the apparent 66 is on a projecting sheet in cursive writing; the genuine code on 643v row 22 is separate. The earlier vetting noted 'V.o di Pavia ??' and 'Cifra n. 58'; the latter matches ASF SIVol3 no. 58 (DECODE R6053). The overwritten digit also admits 3. The common table links the unsigned report to the Pavia correspondence; personal authorship and the date remain open.",
+   "status": "Bare for 398 cc. 191-192 (dots under figure groups on c. 192, no letters written; whether c. 191 is a decipherment of c. 192 was not checked; a separate untested pair). Corrected 12 Dec 2026 (PR 2087, targets/pavia1548/LEADS.md) for 399: MdP 399 c. 642r-v alone supplies the decipherment of 643r-644r, from the account of rivals at court to the words about execution and trial; cc. 639-641 are not included. On 643r row 2 the foreground ends at 20; the apparent 66 is on a projecting sheet in cursive writing; the genuine code on 643v row 22 is separate. The earlier vetting noted 'V.o di Pavia ??' and 'Cifra n. 58'; the latter matches ASF SIVol3 no. 58 (DECODE R6053). The overwritten digit also admits 3. The common table links the unsigned report to the Pavia correspondence; personal authorship and the date remain open. Settled 22 Dec 2026 for 398 (PR #3165, targets/cosimo1550): c. 191r is the decipherment of the time for c. 192r, so that part is already solved. The 399 part (cc. 643r-644r) stays as it is.",
    "why": "Unattributed cipher pieces in the 1550 run; low value until the sender is known.",
    "importance": 2,
    "solvability": 3,
@@ -41051,7 +41057,7 @@
    "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza CXXXVII, doc. 504 (formerly 509); two leaves, numbered 509 and 509 bis",
    "folio_note": "c. 509r: a full page of clear text with cipher runs on about nine lines of its lower half; c. 509v: further runs (sweep count about 6; not re-examined); c. 509 bis r: close 'Tenuta insino a questo dì 18' and the name Lorenzo de' Medici; c. 509 bis v: address to Lanfredini at Rome and endorsement 1488.",
    "cls": "A",
-   "status": "Bare at the archive's 1,272 px (no gloss seen on c. 509r); not transcribed. The cipher runs are written inline in a letter that Del Piazzo assigns to Piero Dovizi's hand.",
+   "status": "Deciphered in part, 22 Dec 2026 (targets/lorenzo1488, PR #3156, Brice Dudout): 36 of 55 cipher words sure with the key of BNCF Autografi Palatini VI/62 (lead 1553). 15 runs on c. 509r-v; code 13 and 17 probable words open. No contemporary decipherment on the leaf.",
    "why": "An outgoing cipher letter of Lorenzo il Magnifico to his key ambassador in Rome in the years of the Innocent VIII alliance; Lanfredini's incoming cipher letters (and the Laurentian key sheets) are the obvious route to the key.",
    "importance": 4,
    "solvability": 4,
@@ -51118,7 +51124,7 @@
     "key_check": "All keys are held or published. Cg.13 is partly rebuilt in targets/mendoza1589/key_cg13_partial.tsv. Cp.30 and the Nevers collection's cipher no. 54 are in Tomokiyo, and he rebuilt the 1592 syllabic key used by Satoru for nos. 50 and 58. The CATALOGUE.md row names these keys for nos. 27 and 48.",
     "key_held": "Cp.30 (no. 27) and the Nevers collection cipher no. 54 as reconstructed by Tomokiyo (nos. 48, 50, 58); Cg.13 partial table in targets/mendoza1589. Applied by others to nos. 50 and 58; not applied here to nos. 27 and 48.",
     "duplicates": "Duplicate of the CATALOGUE.md key-lookup row for fr. 3641 nos. 27, 48, 50, 58 (former catalogue 319) and of SOLVED_CATALOGUE item 13 (mendoza1589, fr. 3641 ff. 10/14, 12/76).",
-    "closed": "Every piece in the lead is either read (nos. 3, 5, 6, 28, 43 through period decipherments; nos. 50 and 58 by Satoru with Tomokiyo's key) or is already on the key-lookup list with a held key (nos. 27, 48), so the lead adds no new cryptanalysis target.",
+    "closed": "Every piece in the lead is either read (nos. 3, 5, 6, 28, 43 through period decipherments; nos. 50 and 58 by Satoru with Tomokiyo's key) or is already on the key-lookup list with a held key (nos. 27, 48), so the lead adds no new cryptanalysis target. Update 22 Dec 2026: nos. 48 and 50, with no. 49, are read with known key in targets/ibarra1592 (Andrew Beling, PR #3033), and no. 47, the same letter in another cipher, in targets/ibarra1592doria.",
     "date": "2026-11-16",
     "by": "claude session 16 Nov 2026 (Claude Opus 5.5), wave 20 vetting",
     "verdict": "key_lookup"
@@ -51845,7 +51851,7 @@
    "place": "France (court on campaign)",
    "shelfmark": "BnF, Manuscrits, Francais 23202",
    "folio_note": "Omont: 'Originaux chiffres ou autographes; on y a ajoute (fol. 1-2) une copie du chiffre'; letters from other writers at ff. 217, 289-298, 381-388. DECODE already holds four records from this volume (R7894 f.67, R7895 f.279, R7896 f.306, R7897 f.350, all marked solved on Cryptoole); the rest of the ciphered originals is the lead.",
-   "status": "Printed catalogue says the originals are in cipher with the key copied at ff. 1-2; four letters have DECODE records marked solved, the remainder of the volume's ciphered letters not located as read.",
+   "status": "Printed catalogue says the originals are in cipher with the key copied at ff. 1-2; four letters have DECODE records marked solved; f. 23 is in targets/mazfouquet1652 (22 Dec 2026, lead 2915); the other ciphered leaves of the volume have not been surveyed for passages without an old decipherment.",
    "why": "A whole run of one minister's ciphered letters to one correspondent, with the key in the same volume and four solved letters as a check; one key per entry.",
    "importance": 3,
    "solvability": 4,
@@ -56392,7 +56398,7 @@
    "shelfmark": "BnF, manuscrits (fonds given in OCR as 'f. ... t. 23, 202, f. 23 r.', probably Baluze or fr.; reading to be checked); printed Lettres du cardinal Mazarin IV, letter CCXL, p. 591",
    "folio_note": "Editor: 'Lettre originale, en partie chiffrée, sans traduction.' The extract printed is the clear part.",
    "cls": "B",
-   "status": "Checked 16 Nov 2026: known.py ('abbé Fouquet'): no hit. Not checked: DECODE, other editions of the Mazarin-Fouquet letters of the Fronde.",
+   "status": "Deciphered in part, 22 Dec 2026 (targets/mazfouquet1652, PR #3141, Brice Dudout): the passages without an old decipherment, 48 of 52 words sure; the letter is of Epernay, 5 January 1652. Chéruel V (table, 5 Jan 1652, about p. 740) lists a copy at Aff. étr., France 887, f. 4, not seen; S. Tomokiyo's table of the cipher is on Cryptiana (mazarin.htm).",
    "why": "Mazarin's secret correspondence with his agent in Paris during the Fronde, cipher part never deciphered in print.",
    "importance": 3,
    "solvability": 3,
@@ -60679,7 +60685,7 @@
    "shelfmark": "Rigsarkivet, TKUA Almindelig del 3 nr. 112, \"Chiffer\" 1670-1709 (unit 260610), images 131-132 (ids 48691606-48691607)",
    "folio_note": "Two images: a despatch with P.S., partly in a 2-4 digit nomenclator plus a lowercase letter substitution and a few sign groups, with contemporary interlinear decipherment (keyhunt row '131/132' in targets/biermann1675/keyhunt.md).",
    "cls": "A",
-   "status": "Reported by Brice Dudout with Claude (issue #1129, 1 Dec 2026): the contemporary interlinear decipherment is existing; from the glosses he recovered about 90 code values (e.g. 572 Grand Duke, 1153 Poland, 870 King, 236 Cromwell, 1801 Czarniecki, 1676 Vitebsk, 1393 Smolensk, 910 Livonia, 82 army, 75 alliance) and 12 letters of the substitution. Not read: about 10 unglossed lowercase words and 4 sign groups. Below the 300-character threshold for a new reading; no claim beyond the glosses. Flagged in the biermann1675 key-volume sweep (26 Oct 2026) as a glossed 1650s letter, not tested. Filed as a lead by decision of Daniel Bourdeau, 1 Dec 2026. Not seen by the project; not vetted.",
+   "status": "Reported by Brice Dudout with Claude (issue #1129, 1 Dec 2026): the contemporary interlinear decipherment is existing; from the glosses he recovered about 90 code values (e.g. 572 Grand Duke, 1153 Poland, 870 King, 236 Cromwell, 1801 Czarniecki, 1676 Vitebsk, 1393 Smolensk, 910 Livonia, 82 army, 75 alliance) and 12 letters of the substitution. Not read: about 10 unglossed lowercase words and 4 sign groups. Below the 300-character threshold for a new reading; no claim beyond the glosses. Flagged in the biermann1675 key-volume sweep (26 Oct 2026) as a glossed 1650s letter, not tested. Filed as a lead by decision of Daniel Bourdeau, 1 Dec 2026. Not seen by the project; not vetted. Key folder added 22 Dec 2026 (PR #3152): targets/moscow1658. Already solved at the time.",
    "why": "A glossed Danish nomenclator of the Northern War (Moscow 1658): the rebuilt values can read unglossed letters in the same key, and the unglossed words and sign groups are a small open piece.",
    "importance": 2,
    "solvability": 4,
@@ -61983,7 +61989,7 @@
     "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch spanish)",
     "verdict": "duplicate",
     "duplicates": "targets/condestable1675/NOTES.md, title line: 'the Constable of Castile to the Duke of Villahermosa, Madrid 1673-1675 (BNE Mss/2408-2410, lead 3981)'.",
-    "closed": "Same letters as targets/condestable1675 (Status: in progress), which was opened on this lead: key recovered from the 11 Sep 1675 translation (vol. 1 f. 118), held-out tests on 9 Oct 1675 (passed) and 25 Oct 1673 (missed), the bare 13 Sep 1673 letter read in draft. The vetting of the remaining letters goes with that target."
+    "closed": "Same letters as targets/condestable1675 (Status: in progress), which was opened on this lead: key recovered from the 11 Sep 1675 translation (vol. 1 f. 118), held-out tests on 9 Oct 1675 (passed) and 25 Oct 1673 (missed), the bare 13 Sep 1673 letter read in draft. The vetting of the remaining letters goes with that target. 22 Dec 2026: read in part, 5,027 of 5,728 words by key v9; written up on https://cyphersolver.com/condestable1675.html."
    }
   },
   {
@@ -71806,7 +71812,7 @@
     "seen": {
      "kind": "scan",
      "where": "BnF Français 15954, Gallica ark:/12148/btv1b90612214 (digitised microfilm), fetched through https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90612214/f<view>/full/2000,/0/default.jpg (the server returns 1500 px across, about 1,000 px for the leaf itself). All 31 views of the lead downloaded. Read at 1500 px: views 64, 65, 66, 68, 69, 70, 71, 73, 74, 75, 89, 91, 92, 648, 657; the rest (62-63, 67, 72, 76-77, 87-88, 90, 93-95, 647, 649-650, 656) on sheets at 560-800 px a page.",
-     "extent": "Russy to the King, The Hague, November 1609 (ff. 28-36, views 62-77; dated on f. 36r): cipher on ff. 29v-35r (views 64-66, 68-71, 73-75), about 110 cipher lines in passages between clear text. Russy to the King, 5 Dec 1609 (ff. 41-45, views 87-95): cipher on views 88-91, 93 and 95, about 80 lines. Du Maurier to Puysieulx, The Hague, 3 April 1623 (ff. 316-317, views 647-649), a second letter of the same day (view 650) and ff. 320v-321r (views 656-657): cipher groups run through nearly every line of six pages.",
+     "extent": "Russy to the King, The Hague, November 1609 (ff. 28-36, views 62-77; dated on f. 36r): cipher on ff. 29v-35r (views 64-66, 68-71, 73-75), about 110 cipher lines in passages between clear text. Russy to the King, 5 Dec 1609 (ff. 41-45, views 87-95): cipher on views 88-91, 93 and 95, about 80 lines. Du Maurier to Puysieulx, The Hague, 3 April 1623 (ff. 316-317, views 647-649), a second letter of the same day (view 650) and ff. 320v-321r (views 656-657): cipher groups run through nearly every line of six pages. Corrected 22 Dec 2026 (issue #3150): ff. 29v, 42r and 43r are glossed (43r seen again here on view 91: four gloss lines cover its seven cipher lines; the other two as reported). Key and tests: targets/russy1609.",
      "cipher": "1609: signs, single digits and numbers to about 60, groups separated by commas, slashes and '='; the same sign set as the Jeannin-Russy dispatches of 1609 in fr. 15952. 1623: a different system, letter-like signs and two-digit numbers to 97, many under a bar. A hand of the time wrote the plaintext above the cipher. In 1623 the gloss covers every cipher group on the two pages read at full size (f. 316v view 648: 'par la main de son ambassadeur', 'la province de Hollande'; f. 321r view 657). In 1609 it does not: on f. 29v (view 64) two cipher lines beginning '4 47,' and 'd n' stand with nothing above them between 'de quicter leurs possessions' and 'se degouttent de la grande despence'; likewise the last line of f. 30r (view 65), two lines on f. 30v (view 66), lines on ff. 32r, 32v, 33r, 34r, 34v, 35r (views 69-75) and on ff. 42r and 43r (views 89, 91: six lines). No key and no separate decipherment sheet in the views downloaded."
     },
     "prior_art": {
@@ -71936,7 +71942,7 @@
     "seen": {
      "kind": "scan",
      "where": "BnF Français 15952, Gallica ark:/12148/btv1b90609143 (digitised microfilm), fetched through https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90609143/f<view>/full/2000,/0/default.jpg (the server returns 1500 px across; views 92 and 94 also as region crops at the 1984 px page scale). All 125 views of the lead's ranges downloaded (48-124, 396-398, 432-438, 475-476, 527-543, 575-589, 625-627). Read at 1500 px or more: views 48, 92, 94, 95, 124, 432. The other views were read on six-page sheets at 780 px a page, which shows where cipher and gloss lines lie but is not a line-by-line reading.",
-     "extent": "Cipher on about 60 of the 125 views. Buzanval to Villeroy, The Hague: 9 April 1603 (ff. 22-23, views 48-49), 16 April 1603 (ff. 24-26, views 52-57), 26 Aug 1603 (ff. 28-30, views 60-65), 6 April 1606 (ff. 32-33, views 68-71), 27 July 1606 (f. 40, view 84, two lines), 29 Sept 1606 (ff. 43-44, views 90-92), 11 Oct 1606 (ff. 45-47, views 94-99, six full pages). Franchemont to Villeroy, 9 April 1607 (f. 60, view 124). Jeannin and Russy to the King and Jeannin to Villeroy: 30 Nov 1608 (ff. 196-197, views 396-398), 20 Jan 1609 (ff. 214-217, views 432-438), 2 Feb 1609 (f. 236, views 475-476), 21 March 1609 (ff. 261-269, views 527-543, short passages), 8 May 1609 (ff. 286-292, views 575-589), 9 June 1609 (ff. 310-311, views 625-627). Views 76-83, 85-87 and 100-111 carry no cipher (clear letters and a draft). Without a gloss, seen at full size: f. 44r (view 92) six consecutive full cipher lines; f. 45r (view 94) the last four cipher lines; f. 45v (view 95) the last line; f. 60r (view 124) the last line and parts of others.",
+     "extent": "Cipher on about 60 of the 125 views. Buzanval to Villeroy, The Hague: 9 April 1603 (ff. 22-23, views 48-49), 16 April 1603 (ff. 24-26, views 52-57), 26 Aug 1603 (ff. 28-30, views 60-65), 6 April 1606 (ff. 32-33, views 68-71), 27 July 1606 (f. 40, view 84, two lines), 29 Sept 1606 (ff. 43-44, views 90-92), 11 Oct 1606 (ff. 45-47, views 94-99, six full pages). Franchemont to Villeroy, 9 April 1607 (f. 60, view 124). Jeannin and Russy to the King and Jeannin to Villeroy: 30 Nov 1608 (ff. 196-197, views 396-398), 20 Jan 1609 (ff. 214-217, views 432-438), 2 Feb 1609 (f. 236, views 475-476), 21 March 1609 (ff. 261-269, views 527-543, short passages), 8 May 1609 (ff. 286-292, views 575-589), 9 June 1609 (ff. 310-311, views 625-627). Views 76-83, 85-87 and 100-111 carry no cipher (clear letters and a draft). Without a gloss, seen at full size: f. 44r (view 92) six consecutive full cipher lines; f. 45r (view 94) the last four cipher lines; f. 45v (view 95) the last line; f. 60r (view 124) the last line and parts of others. Corrected 22 Dec 2026 (issue #3150): on f. 44r (view 92) only the last three of the six cipher lines are reported without a gloss; the bare lines were seen here, the count of six was not checked. Key and tests: targets/buzanval1606.",
      "cipher": "Three systems. 1603 (Buzanval): arbitrary signs with a few numbers (31, 55, 858), no separators. 1606-1607 (Buzanval, Franchemont): letter-like signs mixed with two-digit numbers 70-98. 1608-1609 (Jeannin, Russy): signs, digits and numbers to about 60, with commas, slashes and '=' between groups. A hand of the time wrote the plaintext between the lines of nearly every cipher passage (f. 22r, view 48: 'la paix d'Angleterre', 'du Conseil d'Angleterre' over the signs). The gloss is not complete: on f. 44r six cipher lines in the middle of the page, with rules drawn between them, have nothing written above them, and the gloss resumes at 'celle de Dieg, l'arrivée de la flotte des Indes en Espagne'. No separate decipherment sheet and no key is in the views downloaded."
     },
     "prior_art": {
@@ -72391,14 +72397,14 @@
    "vetting": {
     "date": "2026-12-12",
     "by": "dbourdeau with Codex (GPT-6)",
-    "verdict": "partly_read",
+    "verdict": "read",
     "seen": {
      "kind": "scan",
      "where": "https://web.archive.org/web/20200704052004id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_2.pdf#page=68",
      "extent": "WBH I.301.8.665 part 2 p. 68",
      "cipher": "Part 2 p. 68, field station 24, receipt 1746. The alternative copy of 110 contains interlinear Cyrillic below the initial rows. Compare 82293 71993 14093 and 99506 57785 with part 4 p. 42. The first group varies between the two forms."
     },
-    "closed": "Part 2 p. 68, field station 24, receipt 1746. The alternative copy of 110 contains interlinear Cyrillic below the initial rows. Compare 82293 71993 14093 and 99506 57785 with part 4 p. 42. The first group varies between the two forms."
+    "closed": "Read by the Polish Cipher Bureau: Russian pencil to the signature on 665/3 PDF p. 90, Polish translation signed Wołyniec on p. 89 (issue #3136, Brice Dudout). Part 2 p. 68, field station 24, receipt 1746. The alternative copy of 110 contains interlinear Cyrillic below the initial rows. Compare 82293 71993 14093 and 99506 57785 with part 4 p. 42. The first group varies between the two forms."
    }
   },
   {
@@ -72463,7 +72469,7 @@
    "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.646, part 1, PDF page 92, pencil folio 90",
    "folio_note": "Complete form viewed at 1510 pixels across. Header 0518 2357, forwarding note 19/V. Year inferred from the file’s May 1920 traffic. The footer records reception and notation details. No running interlinear reading seen. I.301.8.646 part 2, PDF pp. 3 and 6, preserves interlinear Cyrillic readings of the letter groups. Both copies match no. 3, 49 groups, 0518 at 2357 and 2396 4536 7157 4760 6880 on part 1 p. 92. The sequence orbipa sotapo chasipo confirms the match despite copying variants.",
    "cls": "B",
-   "status": "I.301.8.646 part 2, PDF pp. 3 and 6, preserves interlinear Cyrillic readings of the letter groups. Both copies match no. 3, 49 groups, 0518 at 2357 and 2396 4536 7157 4760 6880 on part 1 p. 92. The sequence orbipa sotapo chasipo confirms the match despite copying variants.",
+   "status": "I.301.8.646 part 2, PDF pp. 3 and 6, preserves interlinear Cyrillic readings of the letter groups. Both copies match no. 3, 49 groups, 0518 at 2357 and 2396 4536 7157 4760 6880 on part 1 p. 92. The sequence orbipa sotapo chasipo confirms the match despite copying variants. Worked 22 Dec 2026 (PR #3154): targets/station22no3. The letter groups were deciphered at the time by Polish radio intelligence; the folder adds part of the key.",
    "why": "Closed on comparison with two parallel copies.",
    "importance": 2,
    "solvability": 2,
@@ -72525,7 +72531,7 @@
    "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.667, part 1, PDF pages 105–106, folios 103–104, ink 804–805",
    "folio_note": "Both sheets inspected at 1510 pixels across. Received 1/VII at 12:32. Year supplied by the campaign and dated neighbouring traffic. The second sheet has a blank header, closing signal and signatures. A red underline on the first sheet, no running plaintext on either.",
    "cls": "B",
-   "status": "Four-digit groups begin 1070 7167 8687 9956 9687 2474. After 241256 and tretij, the five-digit text opens 43298 17747 75130 79135. Page 106 begins 33578 14995 and the final line includes 41135 70000. No reading found from the shelfmark, date, route and body sequences in web results or in the checked HistoCrypt and Cryptologia metadata. Short call signs alone give unrelated matches.",
+   "status": "Four-digit groups begin 1070 7167 8687 9956 9687 2474. After 241256 and tretij, the five-digit text opens 43298 17747 75130 79135. Page 106 begins 33578 14995 and the final line includes 41135 70000. No reading found from the shelfmark, date, route and body sequences in web results or in the checked HistoCrypt and Cryptologia metadata. Short call signs alone give unrelated matches. Deciphered in part 22 Dec 2026 with a known key (PR #3145): targets/trud1920no39, 15 of 26 words (57.7%). Whether it was printed before is not known.",
    "why": "One dispatch across two sheets. Former 6957 (p. 122) goes in the opposite direction to several recipients. Former 6965 also says tretij but is no. 90 on another route beginning 50265 82546. No matching groups in project target transcriptions.",
    "importance": 2,
    "solvability": 2,
@@ -72621,7 +72627,7 @@
    "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.665, part 2, PDF 93, no. 3",
    "folio_note": "PDF 93 inspected at 1500 pixels across. No interlinear or accompanying plaintext identified. Numeric groups, first visible run 85938 53293 03911. Folio 232 gives 4/1 at 17:10, no. 3 and 133 groups. The clear address includes 1921. The final five-digit line includes 02259 78655 09214 before the zero group. Station 14 reports 5/1 at 03:35.",
    "cls": "C",
-   "status": "Numeric groups, first visible run 85938 53293 03911. Folio 232 gives 4/1 at 17:10, no. 3 and 133 groups. The clear address includes 1921. The final five-digit line includes 02259 78655 09214 before the zero group. Station 14 reports 5/1 at 03:35. No decipherment of Kaspij radio for Baku, Station 14 no. 3 located by series, station pair or groups in the project, HistoCrypt, Cryptologia or web searches.",
+   "status": "Numeric groups, first visible run 85938 53293 03911. Folio 232 gives 4/1 at 17:10, no. 3 and 133 groups. The clear address includes 1921. The final five-digit line includes 02259 78655 09214 before the zero group. Station 14 reports 5/1 at 03:35. No decipherment of Kaspij radio for Baku, Station 14 no. 3 located by series, station pair or groups in the project, HistoCrypt, Cryptologia or web searches. Worked 22 Dec 2026 (PR #3142): targets/baku1921no3, decoded, not read. Stays a lead.",
    "why": "Checked catalogue, leads, issues and target notes by call signs, word variants and groups. No separate catalogue record found for Kaspij radio for Baku, Station 14. The Baku message on folio 229 has serial 4 and 65 groups. ID 8530 shares the first group but continues 27899 and dates from December.",
    "importance": 2,
    "solvability": 2,
@@ -72670,7 +72676,7 @@
    "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.657, part 1, PDF 124,125,126, Radio 235/ch, Lwów intercept 689",
    "folio_note": "PDF 124,125,126, checked by overview, 1500-pixel details and line spacing. No interlinear or accompanying reading identified for this block. Typewritten groups include 121533 300486 356486 356136. Heading number and tally missing. Ends with 296401 153172 279270 above the 10:35 receipt. The header gives 11:00, later than the recorded reception. Clock basis unknown. Year inferred from the February relays on pp. 89 and 106.",
    "cls": "C",
-   "status": "Part 2, p. 38 repeats 309519 390395 853270 120036 494523 270031 106253 393657 from part 1, p. 125 with interlinear Cyrillic. Prior reading established for at least this section.",
+   "status": "Part 2, p. 38 repeats 309519 390395 853270 120036 494523 270031 106253 393657 from part 1, p. 125 with interlinear Cyrillic. Prior reading established for at least this section. Corrected 22 Dec 2026 (PR #3160, contributor's notes; pages not opened here): already deciphered at the time. Part 2, PDF p. 21 has a second reception with a full Russian gloss and a Polish translation. PDF p. 125 of part 1 belongs to no. 88/ch, not to this message.",
    "why": "Part 2, p. 38 repeats 309519 390395 853270 120036 494523 270031 106253 393657 from part 1, p. 125 with interlinear Cyrillic. Prior reading established for at least this section.",
    "importance": 2,
    "solvability": 2,
@@ -75009,7 +75015,7 @@
    "shelfmark": "British Library, Add MS 61574 ff. 11-190 (approx.)",
    "folio_note": "36 DECODE records, 1-9 images each, viewed R8053, 8065, 8071, 8076, 8080, 8084, 8086, 8087.",
    "cls": "C",
-   "status": "Mostly glossed: on R8053, 8065, 8071, 8076 and 8084 the numbers are interlined with the contemporary French plaintext (copies made at the Foreign Ministry, partly deciphered, blanks where the clerk lacked the value). R8086 (du Bourg, Vienna 2 Feb 1718, \"part Cypher\") shows pages of bare numbers. Several keys (one per correspondent) are in play, so no open row is claimed. R8086 (du Bourg, Vienna, 2 Feb 1718, bare) split out as its own lead on 18 Dec 2026 (vetting_2026-12-18_wave3).",
+   "status": "Mostly glossed: on R8053, 8065, 8071, 8076 and 8084 the numbers are interlined with the contemporary French plaintext (copies made at the Foreign Ministry, partly deciphered, blanks where the clerk lacked the value). R8086 (du Bourg, Vienna 2 Feb 1718, \"part Cypher\") shows pages of bare numbers. Several keys (one per correspondent) are in play, so no open row is claimed. R8086 (du Bourg, Vienna, 2 Feb 1718, bare) split out as its own lead on 18 Dec 2026 (vetting_2026-12-18_wave3). 22 Dec 2026 (PR #3120, targets/iberville1717): R8071, R8072 and R8073 transcribed, with French text and English translation; already deciphered in 1717, key partial. The rest of the lead stands.",
    "why": "Anglo-French diplomacy in the Northern War, 1717-18.",
    "importance": 2,
    "solvability": 2,
@@ -78844,12 +78850,12 @@
    "seen": "image",
    "needs_archive_scan": "no",
    "access": "online",
-   "date": "about 26 Feb 1584",
+   "date": "23 Feb 1584",
    "title": "Letter from Bordeaux, about 3 lines of stroke-and-dot sign cipher, BnF fr. 15567 f. 100",
-   "correspondents": "unknown (Bordeaux) -> unknown",
+   "correspondents": "Camus (Bordeaux) -> unknown",
    "place": "Bordeaux",
    "shelfmark": "BnF, Manuscrits, Francais 15567 f. 100 (Gallica ark btv1b90639282, view 106)",
-   "status": "Seen on the image: short bare block, short but over 12 symbols. 20 Dec check at 1400 px (openapi crop pct:5,10,45,30): a five-line note in another hand in the left margin, beside the three cipher lines, looks like their decipherment ('Mais le roy ...'). Not open.",
+   "status": "Seen on the image: short bare block, short but over 12 symbols. 20 Dec check at 1400 px (openapi crop pct:5,10,45,30): a five-line note in another hand in the left margin, beside the three cipher lines, looks like their decipherment ('Mais ie croy ...'). Not open.",
    "repository": "bnf",
    "vetting": {
     "date": "2026-12-20",
@@ -78857,7 +78863,7 @@
     "seen": {
      "kind": "scan",
      "where": "Gallica fr. 15567, view 106, viewed at 1400 px and a 1800-px crop, 20 Dec 2026",
-     "extent": "about 3 lines (about 80 signs) in a clear letter; the marginal note is a clear annotation, not a decipherment",
+     "extent": "about 3 lines (about 80 signs) in a clear letter; the marginal note is the decipherment of the three lines (view 106 opened again 22 Dec 2026; issue #3155; targets/camus1584)",
      "cipher": "Stroke-and-dot signs, about 80 in all, no interlinear glosses."
     },
     "prior_art": {
@@ -78885,8 +78891,8 @@
     "key_held": "No key tied to this letter; the Matignon Cipher-1 and Aubeterre tables on Tomokiyo's page are the nearest candidates, not compared.",
     "key_in_volume": "Interlinear plain words on f. 71-72 and f. 113 of fr. 15567 are the only key evidence in the volume; not tested here.",
     "duplicates": "known.py and catalogue.json grep 15567: only 2838 (f. 24) and 2839 (views 164-170); f. 100 not listed anywhere.",
-    "verdict": "partly_read",
-    "notes": "20 Dec check at 1400 px (openapi crop pct:5,10,45,30): a five-line note in another hand in the left margin, beside the three cipher lines, looks like their decipherment ('Mais le roy ...'). Not open."
+    "verdict": "read",
+    "notes": "20 Dec check at 1400 px (openapi crop pct:5,10,45,30): a five-line note in another hand in the left margin, beside the three cipher lines, looks like their decipherment ('Mais ie croy ...'). Not open."
    },
    "folio_note": "View 106 left page: three lines of stroke-and-dot cipher at the head of the letter, a five-line marginal note beside them in another hand (likely their decipherment).",
    "why": "Bordeaux letter of 1584 with a short cipher passage and a probable marginal decipherment.",
@@ -79893,6 +79899,964 @@
    ],
    "seen": "no",
    "source": "Brice Dudout, PR #2960 (21 Dec 2026)",
+   "ark": "",
+   "scored": "sweep"
+  },
+  {
+   "id": 11664,
+   "title": "Cape Verde to the Minister of the Colonies, coded telegram no. 99 of 7 July 1916",
+   "year": 1916,
+   "date": "7 July 1916",
+   "correspondents": "Abel Fontoura da Costa, governor of Cape Verde → António José de Almeida, prime minister and Minister of the Colonies",
+   "place": "São Vicente, Cape Verde",
+   "language": "Portuguese with numeric code groups",
+   "region": "Africa",
+   "period": "1901-1950",
+   "shelfmark": "Museu da Presidência da República, PT/MPR/AAJA/CX232/0077",
+   "folio_note": "2 sheets, viewed.",
+   "cls": "B",
+   "importance": 3,
+   "solvability": 4,
+   "difficulty": 3,
+   "status": "No reading is written on the sheet, and no archive description near its date names one. The archive description does not mention code.",
+   "why": "Describes very difficult food supply in the islands and ships that call without berths; the governor asks for urgent orders.",
+   "score_note": "19 code groups, 16 different, among about 63 words read; it can be attacked together with the other telegrams in the same code.",
+   "verify": "Check the transcription against the scan; some digits in the pencil copies are doubtful.",
+   "source": "Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX232/0077",
+   "links": [
+    {
+     "label": "Scan, record 168666",
+     "href": "https://www.arquivo.museu.presidencia.pt/viewer?id=168666&recordType=Description"
+    },
+    {
+     "label": "Museum archive record",
+     "href": "https://www.arquivo.museu.presidencia.pt/details?id=168666"
+    }
+   ],
+   "access": "image",
+   "seen": "image",
+   "needs_archive_scan": "no",
+   "scored": "vetted",
+   "counted": false,
+   "vetting": {
+    "date": "2026-12-22",
+    "by": "Claude Opus 5.6 swarm, lane iberia_latam",
+    "verdict": "read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://www.arquivo.museu.presidencia.pt/viewer?id=168666&recordType=Description",
+     "extent": "2 sheets, all viewed",
+     "cipher": "\"8534 784 em 10 abril telegrafei Vexa 10699\""
+    },
+    "prior_art": {
+     "decode": "Local DECODE dump: no Portuguese colonial record of 1916-1917.",
+     "tomokiyo": "No page on Portuguese colonial codes found.",
+     "lasry": "No work on this code found.",
+     "edition": "No edition of these telegrams found.",
+     "literature": "Web search of 21 Dec 2026 on the ministry code returned no study or edition. The telegram of 7 July 1916 (cable 299) was not searched for on its own."
+    },
+    "key_check": "Glossed or deciphered telegrams in the same archive (records 127857, 168327, 168639, 168273, 168258, 168289, and 57311 against 168108) give 90 values of the colonial code. Tested here: they read 2 of 16 different groups (15635 concordar, 1050 alemão). The message stays unread.",
+    "duplicates": "known.py for PT/MPR/AAJA/CX232/0077: no hits.",
+    "searches": [
+     {
+      "query": "known.py \"AAJA/CX232/0077\"",
+      "result": "no hits"
+     },
+     {
+      "query": "Web, 21 Dec 2026: código telegráfico Ministério das Colónias, cifra governadores ultramar 1916, telegramas cifrados",
+      "result": "No study, codebook or edition found."
+     }
+    ]
+   },
+   "hunt_lane": "iberia_latam",
+   "repository": "mpr",
+   "closed": "Withdrawn from the catalogue on 22 Dec 2026 (approved by Daniel Bourdeau). Read: a clear copy of this telegram is in record 168141. Images compared. no. 99 of 7 July 1916, Praia: number and date agree; matches throughout. 15 of 18 groups (83%) are among the 414 known values (displaced control 0.28); 4 of 15 different groups stand in another of the 91 (control 0.72)."
+  },
+  {
+   "id": 11665,
+   "title": "Cape Verde to the Minister of the Colonies, coded telegram no. 181 of 24 December 1916",
+   "year": 1916,
+   "date": "24 December 1916",
+   "correspondents": "Abel Fontoura da Costa, governor of Cape Verde → António José de Almeida, prime minister and Minister of the Colonies",
+   "place": "São Vicente, Cape Verde",
+   "language": "Portuguese with numeric code groups",
+   "region": "Africa",
+   "period": "1901-1950",
+   "shelfmark": "Museu da Presidência da República, PT/MPR/AAJA/CX231/0014",
+   "folio_note": "1 sheet, viewed.",
+   "cls": "B",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "status": "No reading is written on the sheet, and no archive description near its date names one. The archive description does not mention code.",
+   "why": "Passes on a rumour about part of the archipelago and presses for ships.",
+   "score_note": "6 code groups, 6 different, among about 18 words read; it can be attacked together with the other telegrams in the same code.",
+   "verify": "Read the groups again from the full-size scan before indexing them with the rest of the series.",
+   "source": "Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX231/0014",
+   "links": [
+    {
+     "label": "Scan, record 168481",
+     "href": "https://www.arquivo.museu.presidencia.pt/viewer?id=168481&recordType=Description"
+    },
+    {
+     "label": "Museum archive record",
+     "href": "https://www.arquivo.museu.presidencia.pt/details?id=168481"
+    }
+   ],
+   "access": "image",
+   "seen": "image",
+   "needs_archive_scan": "no",
+   "scored": "vetted",
+   "counted": false,
+   "vetting": {
+    "date": "2026-12-22",
+    "by": "Claude Opus 5.6 swarm, lane iberia_latam",
+    "verdict": "read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://www.arquivo.museu.presidencia.pt/viewer?id=168481&recordType=Description",
+     "extent": "1 sheet, all viewed",
+     "cipher": "\"14091 consta 3518 7680 arquipelago insisto navios 7030\""
+    },
+    "prior_art": {
+     "decode": "Local DECODE dump: no Portuguese colonial record of 1916-1917.",
+     "tomokiyo": "No page on Portuguese colonial codes found.",
+     "lasry": "No work on this code found.",
+     "edition": "No edition of these telegrams found.",
+     "literature": "Web search of 21 Dec 2026 on the ministry code returned no study or edition. The telegram of 24 December 1916 (cable 134) was not searched for on its own."
+    },
+    "key_check": "Glossed or deciphered telegrams in the same archive (records 127857, 168327, 168639, 168273, 168258, 168289, and 57311 against 168108) give 90 values of the colonial code. Tested here: they read 1 of 6 different groups (3518 parte). The message stays unread.",
+    "duplicates": "known.py for PT/MPR/AAJA/CX231/0014: no hits.",
+    "searches": [
+     {
+      "query": "known.py \"AAJA/CX231/0014\"",
+      "result": "no hits"
+     },
+     {
+      "query": "Web, 21 Dec 2026: código telegráfico Ministério das Colónias, cifra governadores ultramar 1916, telegramas cifrados",
+      "result": "No study, codebook or edition found."
+     }
+    ]
+   },
+   "hunt_lane": "iberia_latam",
+   "repository": "mpr",
+   "closed": "Withdrawn from the catalogue on 22 Dec 2026 (approved by Daniel Bourdeau). Read: a clear copy of this telegram is in record 168178. Images compared. no. 181 of 24 December 1916: matches group by group. The catalogue quotes \"insisto navios\"; the sheet has \"insisto pedidos\". 6 of 6 groups (100%) are among the 414 known values (displaced control 0.05); 5 of 6 different groups stand in another of the 91 (control 0.18)."
+  },
+  {
+   "id": 11667,
+   "title": "Cape Verde to the Minister of the Colonies, coded telegram no. 74 of 22 February 1917",
+   "year": 1917,
+   "date": "22 February 1917",
+   "correspondents": "Abel Fontoura da Costa, governor of Cape Verde → António José de Almeida, prime minister and Minister of the Colonies",
+   "place": "São Vicente, Cape Verde",
+   "language": "Portuguese with numeric code groups",
+   "region": "Africa",
+   "period": "1901-1950",
+   "shelfmark": "Museu da Presidência da República, PT/MPR/AAJA/CX236/0035",
+   "folio_note": "1 sheet, viewed. Second copy: PT/MPR/AAJA/CX230/0049.",
+   "cls": "B",
+   "importance": 2,
+   "solvability": 3,
+   "difficulty": 3,
+   "status": "No reading is written on the sheet, and no archive description near its date names one. The archive description does not mention code.",
+   "why": "Complains that a purchase asked of Transpomar two weeks before is still held up after the price rose by 500 pounds.",
+   "score_note": "13 code groups, 11 different, among about 46 words read; it can be attacked together with the other telegrams in the same code.",
+   "verify": "Read the groups again from the full-size scan before indexing them with the rest of the series.",
+   "source": "Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX236/0035",
+   "links": [
+    {
+     "label": "Scan, record 169106",
+     "href": "https://www.arquivo.museu.presidencia.pt/viewer?id=169106&recordType=Description"
+    },
+    {
+     "label": "Museum archive record",
+     "href": "https://www.arquivo.museu.presidencia.pt/details?id=169106"
+    },
+    {
+     "label": "Second copy, record 168401",
+     "href": "https://www.arquivo.museu.presidencia.pt/viewer?id=168401&recordType=Description"
+    }
+   ],
+   "access": "image",
+   "seen": "image",
+   "needs_archive_scan": "no",
+   "scored": "vetted",
+   "counted": false,
+   "vetting": {
+    "date": "2026-12-22",
+    "by": "Claude Opus 5.6 swarm, lane iberia_latam",
+    "verdict": "read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://www.arquivo.museu.presidencia.pt/viewer?id=169106&recordType=Description",
+     "extent": "1 sheet, all viewed",
+     "cipher": "\"25479 pediu transpomar 9565 25471 8301 61932 posteriormente\""
+    },
+    "prior_art": {
+     "decode": "Local DECODE dump: no Portuguese colonial record of 1916-1917.",
+     "tomokiyo": "No page on Portuguese colonial codes found.",
+     "lasry": "No work on this code found.",
+     "edition": "No edition of these telegrams found.",
+     "literature": "Web search of 21 Dec 2026 on the ministry code returned no study or edition. The telegram of 22 February 1917 (cable 88) was not searched for on its own."
+    },
+    "key_check": "Glossed or deciphered telegrams in the same archive (records 127857, 168327, 168639, 168273, 168258, 168289, and 57311 against 168108) give 90 values of the colonial code. Tested here: none of the 11 different groups is among them.",
+    "duplicates": "known.py for PT/MPR/AAJA/CX236/0035: no hits. The second copy PT/MPR/AAJA/CX230/0049 is not counted.",
+    "searches": [
+     {
+      "query": "known.py \"AAJA/CX236/0035\"",
+      "result": "no hits"
+     },
+     {
+      "query": "Web, 21 Dec 2026: código telegráfico Ministério das Colónias, cifra governadores ultramar 1916, telegramas cifrados",
+      "result": "No study, codebook or edition found."
+     }
+    ]
+   },
+   "hunt_lane": "iberia_latam",
+   "repository": "mpr",
+   "closed": "Withdrawn from the catalogue on 22 Dec 2026 (approved by Daniel Bourdeau). Read: a clear copy of this telegram is in record 168156. Images compared. no. 74 of 22 February 1917: number, date and addressee agree; every group in order. 13 of 13 groups (100%) are among the 414 known values (displaced control 0.39); 7 of 11 different groups stand in another of the 91 (control 0.93)."
+  },
+  {
+   "id": 11669,
+   "title": "Cape Verde to the Minister of the Colonies, coded telegram no. 33 of 18 January 1917",
+   "year": 1917,
+   "date": "18 January 1917",
+   "correspondents": "Abel Fontoura da Costa, governor of Cape Verde → António José de Almeida, prime minister and Minister of the Colonies",
+   "place": "São Vicente, Cape Verde",
+   "language": "Portuguese with numeric code groups",
+   "region": "Africa",
+   "period": "1901-1950",
+   "shelfmark": "Museu da Presidência da República, PT/MPR/AAJA/CX234/0045",
+   "folio_note": "1 sheet, viewed.",
+   "cls": "B",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "status": "No reading is written on the sheet, and no archive description near its date names one. The archive description does not mention code.",
+   "why": "Cancels the governor's telegram 23 about a ship's voyage, so the two can be read together.",
+   "score_note": "7 code groups, 7 different, among about 22 words read; it can be attacked together with the other telegrams in the same code.",
+   "verify": "Read the groups again from the full-size scan before indexing them with the rest of the series.",
+   "source": "Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX234/0045",
+   "links": [
+    {
+     "label": "Scan, record 168870",
+     "href": "https://www.arquivo.museu.presidencia.pt/viewer?id=168870&recordType=Description"
+    },
+    {
+     "label": "Museum archive record",
+     "href": "https://www.arquivo.museu.presidencia.pt/details?id=168870"
+    }
+   ],
+   "access": "image",
+   "seen": "image",
+   "needs_archive_scan": "no",
+   "scored": "vetted",
+   "counted": false,
+   "vetting": {
+    "date": "2026-12-22",
+    "by": "Claude Opus 5.6 swarm, lane iberia_latam",
+    "verdict": "read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://www.arquivo.museu.presidencia.pt/viewer?id=168870&recordType=Description",
+     "extent": "1 sheet, all viewed",
+     "cipher": "\"9456 1698 por telegrama 36533 8301 5337 seu\""
+    },
+    "prior_art": {
+     "decode": "Local DECODE dump: no Portuguese colonial record of 1916-1917.",
+     "tomokiyo": "No page on Portuguese colonial codes found.",
+     "lasry": "No work on this code found.",
+     "edition": "No edition of these telegrams found.",
+     "literature": "Web search of 21 Dec 2026 on the ministry code returned no study or edition. The telegram of 18 January 1917 (cable 98) was not searched for on its own."
+    },
+    "key_check": "Glossed or deciphered telegrams in the same archive (records 127857, 168327, 168639, 168273, 168258, 168289, and 57311 against 168108) give 90 values of the colonial code. Tested here: they read 1 of 7 different groups (1698 posso). The message stays unread.",
+    "duplicates": "known.py for PT/MPR/AAJA/CX234/0045: no hits.",
+    "searches": [
+     {
+      "query": "known.py \"AAJA/CX234/0045\"",
+      "result": "no hits"
+     },
+     {
+      "query": "Web, 21 Dec 2026: código telegráfico Ministério das Colónias, cifra governadores ultramar 1916, telegramas cifrados",
+      "result": "No study, codebook or edition found."
+     }
+    ]
+   },
+   "hunt_lane": "iberia_latam",
+   "repository": "mpr",
+   "closed": "Withdrawn from the catalogue on 22 Dec 2026 (approved by Daniel Bourdeau). Can be read with the known values, but for one group. No clear copy. All but 43597 can be followed with the known values: a Greek steamer, and a request to cancel no. 23. 1698 is the number of a telegram here, not \"posso\". 5 of 6 groups (83%) are among the 414 known values (displaced control 0.17); 6 of 6 different groups stand in another of the 91 (control 0.48)."
+  },
+  {
+   "id": 11670,
+   "title": "Cape Verde to the Minister of the Colonies, coded telegram no. 107 of 14 July 1916",
+   "year": 1916,
+   "date": "14 July 1916",
+   "correspondents": "Abel Fontoura da Costa, governor of Cape Verde → António José de Almeida, prime minister and Minister of the Colonies",
+   "place": "São Vicente, Cape Verde",
+   "language": "Portuguese with numeric code groups",
+   "region": "Africa",
+   "period": "1901-1950",
+   "shelfmark": "Museu da Presidência da República, PT/MPR/AAJA/CX232/0063",
+   "folio_note": "1 sheet, viewed.",
+   "cls": "B",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "status": "No reading is written on the sheet, and no archive description near its date names one. The archive description does not mention code.",
+   "why": "Refers to the minister's telegram of the day before; almost all code.",
+   "score_note": "9 code groups, 8 different, among about 14 words read; it can be attacked together with the other telegrams in the same code.",
+   "verify": "Read the groups again from the full-size scan before indexing them with the rest of the series.",
+   "source": "Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX232/0063",
+   "links": [
+    {
+     "label": "Scan, record 168652",
+     "href": "https://www.arquivo.museu.presidencia.pt/viewer?id=168652&recordType=Description"
+    },
+    {
+     "label": "Museum archive record",
+     "href": "https://www.arquivo.museu.presidencia.pt/details?id=168652"
+    }
+   ],
+   "access": "image",
+   "seen": "image",
+   "needs_archive_scan": "no",
+   "scored": "vetted",
+   "counted": false,
+   "vetting": {
+    "date": "2026-12-22",
+    "by": "Claude Opus 5.6 swarm, lane iberia_latam",
+    "verdict": "read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://www.arquivo.museu.presidencia.pt/viewer?id=168652&recordType=Description",
+     "extent": "1 sheet, all viewed",
+     "cipher": "\"7544 60100 telegrama Vexa hontem 1220 60100 39641\""
+    },
+    "prior_art": {
+     "decode": "Local DECODE dump: no Portuguese colonial record of 1916-1917.",
+     "tomokiyo": "No page on Portuguese colonial codes found.",
+     "lasry": "No work on this code found.",
+     "edition": "No edition of these telegrams found.",
+     "literature": "Web search of 21 Dec 2026 on the ministry code returned no study or edition. The telegram of 14 July 1916 (cable 167) was not searched for on its own."
+    },
+    "key_check": "Glossed or deciphered telegrams in the same archive (records 127857, 168327, 168639, 168273, 168258, 168289, and 57311 against 168108) give 90 values of the colonial code. Tested here: none of the 8 different groups is among them.",
+    "duplicates": "known.py for PT/MPR/AAJA/CX232/0063: no hits.",
+    "searches": [
+     {
+      "query": "known.py \"AAJA/CX232/0063\"",
+      "result": "no hits"
+     },
+     {
+      "query": "Web, 21 Dec 2026: código telegráfico Ministério das Colónias, cifra governadores ultramar 1916, telegramas cifrados",
+      "result": "No study, codebook or edition found."
+     }
+    ]
+   },
+   "hunt_lane": "iberia_latam",
+   "repository": "mpr",
+   "closed": "Withdrawn from the catalogue on 22 Dec 2026 (approved by Daniel Bourdeau). Read: a clear copy of this telegram is in record 168204. Images compared. no. 107 of 14 July 1916: the copy is of the corrected and longer re-sending, no. 109 of 15 July, not of no. 107 itself. Its first sentence covers all of no. 107. 6 of 9 groups (67%) are among the 414 known values (displaced control 0.15); 1 of 8 different groups stand in another of the 91 (control 0.29)."
+  },
+  {
+   "id": 11674,
+   "title": "Cape Verde to the Minister of the Colonies, coded telegram no. 176 of 20 December 1916",
+   "year": 1916,
+   "date": "20 December 1916",
+   "correspondents": "Abel Fontoura da Costa, governor of Cape Verde → António José de Almeida, prime minister and Minister of the Colonies",
+   "place": "São Vicente, Cape Verde",
+   "language": "Portuguese with numeric code groups",
+   "region": "Africa",
+   "period": "1901-1950",
+   "shelfmark": "Museu da Presidência da República, PT/MPR/AAJA/CX233/0124",
+   "folio_note": "3 sheets, viewed.",
+   "cls": "B",
+   "importance": 3,
+   "solvability": 4,
+   "difficulty": 3,
+   "status": "No reading is written on the sheet, and no archive description near its date names one. The archive description does not mention code.",
+   "why": "The longest Cape Verde telegram found, 139 words over three sheets, pleading for shipping \"in the interest of Cape Verde and the fatherland\".",
+   "score_note": "74 code groups, 63 different, among about 130 words read; it can be attacked together with the other telegrams in the same code.",
+   "verify": "Check the transcription against the scan; some digits in the pencil copies are doubtful.",
+   "source": "Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX233/0124",
+   "links": [
+    {
+     "label": "Scan, record 168821",
+     "href": "https://www.arquivo.museu.presidencia.pt/viewer?id=168821&recordType=Description"
+    },
+    {
+     "label": "Museum archive record",
+     "href": "https://www.arquivo.museu.presidencia.pt/details?id=168821"
+    }
+   ],
+   "access": "image",
+   "seen": "image",
+   "needs_archive_scan": "no",
+   "scored": "vetted",
+   "counted": false,
+   "vetting": {
+    "date": "2026-12-22",
+    "by": "Claude Opus 5.6 swarm, lane iberia_latam",
+    "verdict": "read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://www.arquivo.museu.presidencia.pt/viewer?id=168821&recordType=Description",
+     "extent": "3 sheets, all viewed",
+     "cipher": "\"14091 um 36517 regeitou 3782 bom 25375 72465\""
+    },
+    "prior_art": {
+     "decode": "Local DECODE dump: no Portuguese colonial record of 1916-1917.",
+     "tomokiyo": "No page on Portuguese colonial codes found.",
+     "lasry": "No work on this code found.",
+     "edition": "No edition of these telegrams found.",
+     "literature": "Web search of 21 Dec 2026 on the ministry code returned no study or edition. The telegram of 20 December 1916 (cable 98) was not searched for on its own."
+    },
+    "key_check": "Glossed or deciphered telegrams in the same archive (records 127857, 168327, 168639, 168273, 168258, 168289, and 57311 against 168108) give 90 values of the colonial code. Tested here: none of the 63 different groups is among them.",
+    "duplicates": "known.py for PT/MPR/AAJA/CX233/0124: no hits.",
+    "searches": [
+     {
+      "query": "known.py \"AAJA/CX233/0124\"",
+      "result": "no hits"
+     },
+     {
+      "query": "Web, 21 Dec 2026: código telegráfico Ministério das Colónias, cifra governadores ultramar 1916, telegramas cifrados",
+      "result": "No study, codebook or edition found."
+     }
+    ]
+   },
+   "hunt_lane": "iberia_latam",
+   "repository": "mpr",
+   "closed": "Withdrawn from the catalogue on 22 Dec 2026 (approved by Daniel Bourdeau). Read: a clear copy of this telegram is in record 168180. Images compared. no. 176 of 20 December 1916: the copy has no telegram number, but the date, the opening and the whole text agree. 62 of 73 groups (85%) are among the 414 known values (displaced control 1.4); 29 of 61 different groups stand in another of the 91 (control 3.76)."
+  },
+  {
+   "id": 11677,
+   "title": "Cape Verde to the Minister of the Colonies, coded telegram no. 177 of 21 December 1916",
+   "year": 1916,
+   "date": "21 December 1916",
+   "correspondents": "Abel Fontoura da Costa, governor of Cape Verde → António José de Almeida, prime minister and Minister of the Colonies",
+   "place": "São Vicente, Cape Verde",
+   "language": "Portuguese with numeric code groups",
+   "region": "Africa",
+   "period": "1901-1950",
+   "shelfmark": "Museu da Presidência da República, PT/MPR/AAJA/CX230/0068",
+   "folio_note": "1 sheet, viewed.",
+   "cls": "B",
+   "importance": 3,
+   "solvability": 4,
+   "difficulty": 3,
+   "status": "No reading is written on the sheet, and no archive description near its date names one. The archive description does not mention code.",
+   "why": "Follows no. 176 a day later on the supply situation, for \"the trade and the people\" of the islands.",
+   "score_note": "26 code groups, 25 different, among about 47 words read; it can be attacked together with the other telegrams in the same code.",
+   "verify": "Read the groups again from the full-size scan before indexing them with the rest of the series.",
+   "source": "Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX230/0068",
+   "links": [
+    {
+     "label": "Scan, record 168420",
+     "href": "https://www.arquivo.museu.presidencia.pt/viewer?id=168420&recordType=Description"
+    },
+    {
+     "label": "Museum archive record",
+     "href": "https://www.arquivo.museu.presidencia.pt/details?id=168420"
+    }
+   ],
+   "access": "image",
+   "seen": "image",
+   "needs_archive_scan": "no",
+   "scored": "vetted",
+   "counted": false,
+   "vetting": {
+    "date": "2026-12-22",
+    "by": "Claude Opus 5.6 swarm, lane iberia_latam",
+    "verdict": "read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://www.arquivo.museu.presidencia.pt/viewer?id=168420&recordType=Description",
+     "extent": "1 sheet, all viewed",
+     "cipher": "\"9456 1579 preciso tambem 45640 ponto situação 6900\""
+    },
+    "prior_art": {
+     "decode": "Local DECODE dump: no Portuguese colonial record of 1916-1917.",
+     "tomokiyo": "No page on Portuguese colonial codes found.",
+     "lasry": "No work on this code found.",
+     "edition": "No edition of these telegrams found.",
+     "literature": "Web search of 21 Dec 2026 on the ministry code returned no study or edition. The telegram of 21 December 1916 (cable 168) was not searched for on its own."
+    },
+    "key_check": "Glossed or deciphered telegrams in the same archive (records 127857, 168327, 168639, 168273, 168258, 168289, and 57311 against 168108) give 90 values of the colonial code. Tested here: none of the 25 different groups is among them.",
+    "duplicates": "known.py for PT/MPR/AAJA/CX230/0068: no hits.",
+    "searches": [
+     {
+      "query": "known.py \"AAJA/CX230/0068\"",
+      "result": "no hits"
+     },
+     {
+      "query": "Web, 21 Dec 2026: código telegráfico Ministério das Colónias, cifra governadores ultramar 1916, telegramas cifrados",
+      "result": "No study, codebook or edition found."
+     }
+    ]
+   },
+   "hunt_lane": "iberia_latam",
+   "repository": "mpr",
+   "closed": "Withdrawn from the catalogue on 22 Dec 2026 (approved by Daniel Bourdeau). Read: a clear copy of this telegram is in record 168179. Images compared. no. 177 of 21 December 1916: matches group by group. 24 of 25 groups (96%) are among the 414 known values (displaced control 0.36); 19 of 24 different groups stand in another of the 91 (control 1.35)."
+  },
+  {
+   "id": 11678,
+   "title": "Cape Verde to the Minister of the Colonies, coded telegram no. 77 of 26 February 1917",
+   "year": 1917,
+   "date": "26 February 1917",
+   "correspondents": "Abel Fontoura da Costa, governor of Cape Verde → António José de Almeida, prime minister and Minister of the Colonies",
+   "place": "São Vicente, Cape Verde",
+   "language": "Portuguese with numeric code groups",
+   "region": "Africa",
+   "period": "1901-1950",
+   "shelfmark": "Museu da Presidência da República, PT/MPR/AAJA/CX236/0104",
+   "folio_note": "1 sheet, viewed.",
+   "cls": "B",
+   "importance": 2,
+   "solvability": 3,
+   "difficulty": 3,
+   "status": "No reading is written on the sheet, and no archive description near its date names one. The archive description does not mention code.",
+   "why": "Fourteen groups and hardly a clear word, on a ship at São Vicente.",
+   "score_note": "14 code groups, 14 different, among about 18 words read; it can be attacked together with the other telegrams in the same code.",
+   "verify": "Check the transcription against the scan; some digits in the pencil copies are doubtful.",
+   "source": "Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX236/0104",
+   "links": [
+    {
+     "label": "Scan, record 169175",
+     "href": "https://www.arquivo.museu.presidencia.pt/viewer?id=169175&recordType=Description"
+    },
+    {
+     "label": "Museum archive record",
+     "href": "https://www.arquivo.museu.presidencia.pt/details?id=169175"
+    }
+   ],
+   "access": "image",
+   "seen": "image",
+   "needs_archive_scan": "no",
+   "scored": "vetted",
+   "counted": false,
+   "vetting": {
+    "date": "2026-12-22",
+    "by": "Claude Opus 5.6 swarm, lane iberia_latam",
+    "verdict": "read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://www.arquivo.museu.presidencia.pt/viewer?id=169175&recordType=Description",
+     "extent": "1 sheet, all viewed",
+     "cipher": "\"31705 60139 8301 5337 18993 18284 1872 21??\""
+    },
+    "prior_art": {
+     "decode": "Local DECODE dump: no Portuguese colonial record of 1916-1917.",
+     "tomokiyo": "No page on Portuguese colonial codes found.",
+     "lasry": "No work on this code found.",
+     "edition": "No edition of these telegrams found.",
+     "literature": "Web search of 21 Dec 2026 on the ministry code returned no study or edition. The telegram of 26 February 1917 (cable 132) was not searched for on its own."
+    },
+    "key_check": "Glossed or deciphered telegrams in the same archive (records 127857, 168327, 168639, 168273, 168258, 168289, and 57311 against 168108) give 90 values of the colonial code. Tested here: none of the 14 different groups is among them.",
+    "duplicates": "known.py for PT/MPR/AAJA/CX236/0104: no hits.",
+    "searches": [
+     {
+      "query": "known.py \"AAJA/CX236/0104\"",
+      "result": "no hits"
+     },
+     {
+      "query": "Web, 21 Dec 2026: código telegráfico Ministério das Colónias, cifra governadores ultramar 1916, telegramas cifrados",
+      "result": "No study, codebook or edition found."
+     }
+    ]
+   },
+   "hunt_lane": "iberia_latam",
+   "repository": "mpr",
+   "closed": "Withdrawn from the catalogue on 22 Dec 2026 (approved by Daniel Bourdeau). Read: a clear copy of this telegram is in record 168153 and 168154. Images compared. no. 77 of 26 February 1917: matches; the ship's name is spelled by about six groups. 8 of 13 groups (62%) are among the 414 known values (displaced control 0.33); 8 of 13 different groups stand in another of the 91 (control 0.8)."
+  },
+  {
+   "id": 11679,
+   "title": "Cape Verde to the Minister of the Colonies, coded telegram no. 71 of 19 February 1917",
+   "year": 1917,
+   "date": "19 February 1917",
+   "correspondents": "Abel Fontoura da Costa, governor of Cape Verde → António José de Almeida, prime minister and Minister of the Colonies",
+   "place": "São Vicente, Cape Verde",
+   "language": "Portuguese with numeric code groups",
+   "region": "Africa",
+   "period": "1901-1950",
+   "shelfmark": "Museu da Presidência da República, PT/MPR/AAJA/CX234/0003",
+   "folio_note": "1 sheet, viewed.",
+   "cls": "B",
+   "importance": 2,
+   "solvability": 3,
+   "difficulty": 3,
+   "status": "No reading is written on the sheet, and no archive description near its date names one. The archive description does not mention code.",
+   "why": "Concerns the ship Andromachis, held at São Vicente, and the firm Dreyfus.",
+   "score_note": "14 code groups, 14 different, among about 23 words read; it can be attacked together with the other telegrams in the same code.",
+   "verify": "Read the groups again from the full-size scan before indexing them with the rest of the series.",
+   "source": "Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX234/0003",
+   "links": [
+    {
+     "label": "Scan, record 168828",
+     "href": "https://www.arquivo.museu.presidencia.pt/viewer?id=168828&recordType=Description"
+    },
+    {
+     "label": "Museum archive record",
+     "href": "https://www.arquivo.museu.presidencia.pt/details?id=168828"
+    }
+   ],
+   "access": "image",
+   "seen": "image",
+   "needs_archive_scan": "no",
+   "scored": "vetted",
+   "counted": false,
+   "vetting": {
+    "date": "2026-12-22",
+    "by": "Claude Opus 5.6 swarm, lane iberia_latam",
+    "verdict": "read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://www.arquivo.museu.presidencia.pt/viewer?id=168828&recordType=Description",
+     "extent": "1 sheet, all viewed",
+     "cipher": "\"9466 66 8301 5337 andromachis 38137 13722 retido\""
+    },
+    "prior_art": {
+     "decode": "Local DECODE dump: no Portuguese colonial record of 1916-1917.",
+     "tomokiyo": "No page on Portuguese colonial codes found.",
+     "lasry": "No work on this code found.",
+     "edition": "No edition of these telegrams found.",
+     "literature": "Web search of 21 Dec 2026 on the ministry code returned no study or edition. The telegram of 19 February 1917 (cable 230) was not searched for on its own."
+    },
+    "key_check": "Glossed or deciphered telegrams in the same archive (records 127857, 168327, 168639, 168273, 168258, 168289, and 57311 against 168108) give 90 values of the colonial code. Tested here: they read 1 of 14 different groups (2553 facto). The message stays unread.",
+    "duplicates": "known.py for PT/MPR/AAJA/CX234/0003: no hits.",
+    "searches": [
+     {
+      "query": "known.py \"AAJA/CX234/0003\"",
+      "result": "no hits"
+     },
+     {
+      "query": "Web, 21 Dec 2026: código telegráfico Ministério das Colónias, cifra governadores ultramar 1916, telegramas cifrados",
+      "result": "No study, codebook or edition found."
+     }
+    ]
+   },
+   "hunt_lane": "iberia_latam",
+   "repository": "mpr",
+   "closed": "Withdrawn from the catalogue on 22 Dec 2026 (approved by Daniel Bourdeau). Read: a clear copy of this telegram is in record 168161 and 168162. Images compared. no. 71 of 19 February 1917: matches throughout; 2553 is \"ministro\". 14 of 14 groups (100%) are among the 414 known values (displaced control 0.41); 9 of 14 different groups stand in another of the 91 (control 1.02)."
+  },
+  {
+   "id": 11682,
+   "title": "Cape Verde to the Minister of the Colonies, coded telegram no. 174 of 17 December 1916",
+   "year": 1916,
+   "date": "17 December 1916",
+   "correspondents": "Abel Fontoura da Costa, governor of Cape Verde → António José de Almeida, prime minister and Minister of the Colonies",
+   "place": "São Vicente, Cape Verde",
+   "language": "Portuguese with numeric code groups",
+   "region": "Africa",
+   "period": "1901-1950",
+   "shelfmark": "Museu da Presidência da República, PT/MPR/AAJA/CX233/0043",
+   "folio_note": "1 sheet, viewed.",
+   "cls": "B",
+   "importance": 2,
+   "solvability": 3,
+   "difficulty": 3,
+   "status": "No reading is written on the sheet, and no archive description near its date names one. The archive description does not mention code.",
+   "why": "Gives the minister notice of a step the governor will take from the 19th unless told otherwise.",
+   "score_note": "11 code groups, 11 different, among about 24 words read; it can be attacked together with the other telegrams in the same code.",
+   "verify": "Check the transcription against the scan; some digits in the pencil copies are doubtful.",
+   "source": "Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX233/0043",
+   "links": [
+    {
+     "label": "Scan, record 168739",
+     "href": "https://www.arquivo.museu.presidencia.pt/viewer?id=168739&recordType=Description"
+    },
+    {
+     "label": "Museum archive record",
+     "href": "https://www.arquivo.museu.presidencia.pt/details?id=168739"
+    }
+   ],
+   "access": "image",
+   "seen": "image",
+   "needs_archive_scan": "no",
+   "scored": "vetted",
+   "counted": false,
+   "vetting": {
+    "date": "2026-12-22",
+    "by": "Claude Opus 5.6 swarm, lane iberia_latam",
+    "verdict": "read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://www.arquivo.museu.presidencia.pt/viewer?id=168739&recordType=Description",
+     "extent": "1 sheet, all viewed",
+     "cipher": "\"8284 26007 fun 2191? 4176 5188 36534 sou\""
+    },
+    "prior_art": {
+     "decode": "Local DECODE dump: no Portuguese colonial record of 1916-1917.",
+     "tomokiyo": "No page on Portuguese colonial codes found.",
+     "lasry": "No work on this code found.",
+     "edition": "No edition of these telegrams found.",
+     "literature": "Web search of 21 Dec 2026 on the ministry code returned no study or edition. The telegram of 17 December 1916 (cable 77) was not searched for on its own."
+    },
+    "key_check": "Glossed or deciphered telegrams in the same archive (records 127857, 168327, 168639, 168273, 168258, 168289, and 57311 against 168108) give 90 values of the colonial code. Tested here: they read 1 of 11 different groups (9593 exoneração). The message stays unread.",
+    "duplicates": "known.py for PT/MPR/AAJA/CX233/0043: no hits.",
+    "searches": [
+     {
+      "query": "known.py \"AAJA/CX233/0043\"",
+      "result": "no hits"
+     },
+     {
+      "query": "Web, 21 Dec 2026: código telegráfico Ministério das Colónias, cifra governadores ultramar 1916, telegramas cifrados",
+      "result": "No study, codebook or edition found."
+     }
+    ]
+   },
+   "hunt_lane": "iberia_latam",
+   "repository": "mpr",
+   "closed": "Withdrawn from the catalogue on 22 Dec 2026 (approved by Daniel Bourdeau). Read: a clear copy of this telegram is in record 168181. Images compared. no. 174 of 17 December 1916: number and date agree; all groups in order. 9593 is \"direitos\" here. 10 of 10 groups (100%) are among the 414 known values (displaced control 0.26); 4 of 10 different groups stand in another of the 91 (control 0.64)."
+  },
+  {
+   "id": 11720,
+   "title": "Mozambique to the Minister of the Colonies, coded telegram no. 285 of 22 February 1917",
+   "year": 1917,
+   "date": "22 February 1917",
+   "correspondents": "the acting governor or governor-general of Mozambique → António José de Almeida, prime minister and Minister of the Colonies",
+   "place": "Mozambique",
+   "language": "Portuguese with numeric code groups",
+   "region": "Africa",
+   "period": "1901-1950",
+   "shelfmark": "Museu da Presidência da República, PT/MPR/AAJA/CX234/0070",
+   "folio_note": "1 sheet, viewed. Second copy: PT/MPR/AAJA/CX234/0071.",
+   "cls": "B",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "status": "No reading is written on the sheet, and no archive description near its date names one. The archive description does not mention code.",
+   "why": "Answers telegrams 1859 and 1846, with three numbered items 414, 413 and 225.",
+   "score_note": "10 code groups, 8 different, among about 29 words read; it can be attacked together with the other telegrams in the same code.",
+   "verify": "Check the transcription against the scan; some digits in the pencil copies are doubtful.",
+   "source": "Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX234/0070",
+   "links": [
+    {
+     "label": "Scan, record 168895",
+     "href": "https://www.arquivo.museu.presidencia.pt/viewer?id=168895&recordType=Description"
+    },
+    {
+     "label": "Museum archive record",
+     "href": "https://www.arquivo.museu.presidencia.pt/details?id=168895"
+    },
+    {
+     "label": "Second copy, record 168896",
+     "href": "https://www.arquivo.museu.presidencia.pt/viewer?id=168896&recordType=Description"
+    }
+   ],
+   "access": "image",
+   "seen": "image",
+   "needs_archive_scan": "no",
+   "scored": "vetted",
+   "counted": false,
+   "vetting": {
+    "date": "2026-12-22",
+    "by": "Claude Opus 5.6 swarm, lane iberia_latam",
+    "verdict": "read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://www.arquivo.museu.presidencia.pt/viewer?id=168895&recordType=Description",
+     "extent": "1 sheet, all viewed",
+     "cipher": "\"1859 17083 3797 414 20753 8696 413 20753\""
+    },
+    "prior_art": {
+     "decode": "Local DECODE dump: no Portuguese colonial record of 1916-1917.",
+     "tomokiyo": "No page on Portuguese colonial codes found.",
+     "lasry": "No work on this code found.",
+     "edition": "No edition of these telegrams found.",
+     "literature": "Web search of 21 Dec 2026 on the ministry code returned no study or edition. The telegram of 22 February 1917 (cable 78) was not searched for on its own."
+    },
+    "key_check": "Glossed or deciphered telegrams in the same archive (records 127857, 168327, 168639, 168273, 168258, 168289, and 57311 against 168108) give 90 values of the colonial code. Tested here: none of the 8 different groups is among them.",
+    "duplicates": "known.py for PT/MPR/AAJA/CX234/0070: no hits. The second copy PT/MPR/AAJA/CX234/0071 is not counted.",
+    "searches": [
+     {
+      "query": "known.py \"AAJA/CX234/0070\"",
+      "result": "no hits"
+     },
+     {
+      "query": "Web, 21 Dec 2026: código telegráfico Ministério das Colónias, cifra governadores ultramar 1916, telegramas cifrados",
+      "result": "No study, codebook or edition found."
+     }
+    ]
+   },
+   "hunt_lane": "iberia_latam",
+   "repository": "mpr",
+   "closed": "Withdrawn from the catalogue on 22 Dec 2026 (approved by Daniel Bourdeau). Read: a summary by the ministry is in record 168104, found by the second reader. Handwritten note: telegram from Lourenço Marques of 22 February; 414 tonnes of maize are on the way by the África, 413 by the Minho and 225 by the Portugal. The numbers and the order agree. 4 of 8 groups (50%) are among the 414 known values (displaced control 0.12); 5 of 6 different groups stand in another of the 91 (control 0.31)."
+  },
+  {
+   "id": 11721,
+   "title": "Mozambique finance department to the colonial treasury in Lisbon, coded telegram no. 192 of 8 April 1916",
+   "year": 1916,
+   "date": "8 April 1916",
+   "correspondents": "the finance governor or inspector at Lourenço Marques → Fazenda Colónias, Lisbon",
+   "place": "Mozambique",
+   "language": "Portuguese with numeric code groups",
+   "region": "Africa",
+   "period": "1901-1950",
+   "shelfmark": "Museu da Presidência da República, PT/MPR/AAJA/CX243/0029",
+   "folio_note": "1 sheet, viewed.",
+   "cls": "B",
+   "importance": 3,
+   "solvability": 4,
+   "difficulty": 3,
+   "status": "No reading is written on the sheet, and no archive description near its date names one. The archive describes it as in cipher.",
+   "why": "The finance governor on expenses and freight rates. Its numbers stay below 25,000, so it may be a separate finance code.",
+   "score_note": "37 code groups, 35 different, among about 64 words read; it can be attacked together with the other telegrams in the same code.",
+   "verify": "Read the groups again from the full-size scan before indexing them with the rest of the series.",
+   "source": "Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX243/0029",
+   "links": [
+    {
+     "label": "Scan, record 128279",
+     "href": "https://www.arquivo.museu.presidencia.pt/viewer?id=128279&recordType=Description"
+    },
+    {
+     "label": "Museum archive record",
+     "href": "https://www.arquivo.museu.presidencia.pt/details?id=128279"
+    }
+   ],
+   "access": "image",
+   "seen": "image",
+   "needs_archive_scan": "no",
+   "scored": "vetted",
+   "counted": false,
+   "vetting": {
+    "date": "2026-12-22",
+    "by": "Claude Opus 5.6 swarm, lane iberia_latam",
+    "verdict": "read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://www.arquivo.museu.presidencia.pt/viewer?id=128279&recordType=Description",
+     "extent": "1 sheet, all viewed",
+     "cipher": "\"15599 14487 11180 24867 18497 não 10484 10190\""
+    },
+    "prior_art": {
+     "decode": "Local DECODE dump: no Portuguese colonial record of 1916-1917.",
+     "tomokiyo": "No page on Portuguese colonial codes found.",
+     "lasry": "No work on this code found.",
+     "edition": "No edition of these telegrams found.",
+     "literature": "Web search of 21 Dec 2026 on the ministry code returned no study or edition. The telegram of 8 April 1916 (cable 181) was not searched for on its own."
+    },
+    "key_check": "Glossed or deciphered telegrams in the same archive (records 127857, 168327, 168639, 168273, 168258, 168289, and 57311 against 168108) give 90 values of the colonial code. Tested here: none of the 35 different groups is among them.",
+    "duplicates": "known.py for PT/MPR/AAJA/CX243/0029: no hits.",
+    "searches": [
+     {
+      "query": "known.py \"AAJA/CX243/0029\"",
+      "result": "no hits"
+     },
+     {
+      "query": "Web, 21 Dec 2026: código telegráfico Ministério das Colónias, cifra governadores ultramar 1916, telegramas cifrados",
+      "result": "No study, codebook or edition found."
+     }
+    ]
+   },
+   "hunt_lane": "iberia_latam",
+   "repository": "mpr",
+   "closed": "Withdrawn from the catalogue on 22 Dec 2026 (approved by Daniel Bourdeau). Read: record 168260 is the same telegram, glossed word by word; 168261 is a third copy without glosses. Images compared: Lourenço Marques, treasury no. 192 of 8 April 1916, the same groups in the same order. It is in the treasury's code, not the ministry's."
+  },
+  {
+   "id": 11727,
+   "title": "Mozambique to the Minister of the Colonies, coded telegram no. 561 of 11 April 1917",
+   "year": 1917,
+   "date": "11 April 1917",
+   "correspondents": "the acting governor or governor-general of Mozambique → António José de Almeida, prime minister and Minister of the Colonies",
+   "place": "Mozambique",
+   "language": "Portuguese with numeric code groups",
+   "region": "Africa",
+   "period": "1901-1950",
+   "shelfmark": "Museu da Presidência da República, PT/MPR/AAJA/CX234/0112",
+   "folio_note": "1 sheet, viewed.",
+   "cls": "B",
+   "importance": 2,
+   "solvability": 3,
+   "difficulty": 3,
+   "status": "No reading is written on the sheet, and no archive description near its date names one. The archive description does not mention code.",
+   "why": "Third money request of April 1917; suppliers are waiting to be paid.",
+   "score_note": "11 code groups, 11 different, among about 27 words read; it can be attacked together with the other telegrams in the same code.",
+   "verify": "Read the groups again from the full-size scan before indexing them with the rest of the series.",
+   "source": "Museu da Presidência da República, Lisbon, Arquivo António José de Almeida, PT/MPR/AAJA/CX234/0112",
+   "links": [
+    {
+     "label": "Scan, record 168936",
+     "href": "https://www.arquivo.museu.presidencia.pt/viewer?id=168936&recordType=Description"
+    },
+    {
+     "label": "Museum archive record",
+     "href": "https://www.arquivo.museu.presidencia.pt/details?id=168936"
+    }
+   ],
+   "access": "image",
+   "seen": "image",
+   "needs_archive_scan": "no",
+   "scored": "vetted",
+   "counted": false,
+   "vetting": {
+    "date": "2026-12-22",
+    "by": "Claude Opus 5.6 swarm, lane iberia_latam",
+    "verdict": "read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://www.arquivo.museu.presidencia.pt/viewer?id=168936&recordType=Description",
+     "extent": "1 sheet, all viewed",
+     "cipher": "\"31337 in 1355 31071 42698 ponto 7496 18593\""
+    },
+    "prior_art": {
+     "decode": "Local DECODE dump: no Portuguese colonial record of 1916-1917.",
+     "tomokiyo": "No page on Portuguese colonial codes found.",
+     "lasry": "No work on this code found.",
+     "edition": "No edition of these telegrams found.",
+     "literature": "Web search of 21 Dec 2026 on the ministry code returned no study or edition. The telegram of 11 April 1917 (cable 206) was not searched for on its own."
+    },
+    "key_check": "Glossed or deciphered telegrams in the same archive (records 127857, 168327, 168639, 168273, 168258, 168289, and 57311 against 168108) give 90 values of the colonial code. Tested here: none of the 11 different groups is among them.",
+    "duplicates": "known.py for PT/MPR/AAJA/CX234/0112: no hits.",
+    "searches": [
+     {
+      "query": "known.py \"AAJA/CX234/0112\"",
+      "result": "no hits"
+     },
+     {
+      "query": "Web, 21 Dec 2026: código telegráfico Ministério das Colónias, cifra governadores ultramar 1916, telegramas cifrados",
+      "result": "No study, codebook or edition found."
+     }
+    ]
+   },
+   "hunt_lane": "iberia_latam",
+   "repository": "mpr",
+   "closed": "Withdrawn from the catalogue on 22 Dec 2026 (approved by Daniel Bourdeau). Read: a clear copy of this telegram is in record 134796. Images compared. no. 561 of 11 April 1917: matches throughout. 10 of 11 groups (91%) are among the 414 known values (displaced control 0.15); 7 of 11 different groups stand in another of the 91 (control 0.44)."
+  },
+  {
+   "id": 12179,
+   "counted": true,
+   "year": 1625,
+   "date": "September 1625 (day read as 26)",
+   "title": "Peder Wibe, Paris, September 1625: two lines of a sign-and-letter cipher in a Danish letter, no decipherment",
+   "correspondents": "Peder Wibe → to be identified (Denmark)",
+   "place": "Paris",
+   "language": "Danish",
+   "region": "Scandinavia",
+   "period": "1611-1650",
+   "shelfmark": "Rigsarkivet (Copenhagen), Tyske Kancelli, Udenrigske Afdeling (TKUA), Speciel del, Frankrig: B.30 (1625-61)",
+   "folio_note": "Arkivalieronline unit 261291, image 6, left page; the letter seems to begin on image 4 (right page).",
+   "cls": "C",
+   "status": "Two lines, 39 signs, no gloss, not read (issue #3050). One model transcription, no second pass; the maintainers have not seen the image (server timeout, 22 Dec 2026). One period key with a partly compatible alphabet was tried by the finder, without result. The king's letters, Kancelliets Brevbøger and Danske Magasin were not opened.",
+   "why": "The only cipher reported in this unit, from a Danish agent in Paris in the first months of the Danish war.",
+   "importance": 2,
+   "solvability": 1,
+   "difficulty": 5,
+   "score_note": "Scored from the finder's report; 39 signs are probably too few to solve without a key.",
+   "verify": "See the image; transcribe again; identify the addressee; look for a key in TKUA Chiffer.",
+   "links": [
+    {
+     "label": "Issue #3050 (finder's report)",
+     "href": "https://github.com/dbourdeau/cyphersolver/issues/3050"
+    }
+   ],
+   "seen": "image",
+   "needs_archive_scan": "no",
+   "source": "Brice Dudout (with AI agents), issue #3050, 22 Dec 2026",
+   "credit": [
+    {
+     "who": "dudout",
+     "role": "new cipher",
+     "date": "2026-12-22"
+    }
+   ],
    "ark": "",
    "scored": "sweep"
   }

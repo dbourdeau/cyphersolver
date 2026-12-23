@@ -1,0 +1,2 @@
+# Brasser to De Witt, Bruckhuijsen, 7/17 May 1672 (scan 110): English of the passage in cipher. [ ] = rests on a word with a slip or a doubtful letter; [..] = not read. The whole letter is in letter_may1672.md.
+... what His Highness [confided] to me as a secret: that as soon as there was [any] [prospect] of [himself] allying with [..] [..], he would [send] an [extraordinary] embassy to Spain without [..], [in order] to help persuade that crown [to] (be able to) come to an [absolute] break with France.

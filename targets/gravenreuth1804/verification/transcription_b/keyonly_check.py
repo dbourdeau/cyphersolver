@@ -1,5 +1,7 @@
 # which words read with the key alone (part B, made before images 247/251 were seen) does the minute confirm?
-import re,sys,unicodedata,difflib,subprocess
+# run from verification/: python transcription_b/keyonly_check.py
+# transcription_b/nNN_reading_54fddbfb452.md = reading/nNN.md as of commit 54fddbfb452, before images 247/251 were seen
+import re,unicodedata,difflib
 def n(s):
     s=unicodedata.normalize('NFD',s.lower());return re.sub('[^a-z]','',''.join(c for c in s if not unicodedata.combining(c)))
 def ex(s):
@@ -17,7 +19,7 @@ def toks(B):
             for w in re.findall(r"[^\W\d_]+",m[3]):r.append((n(w),'plain'))
     return r
 for d in ('05','06'):
-    s=subprocess.run(['git','-C',sys.argv[1],'show','54fddbfb452:targets/gravenreuth1804/reading/n%s.md'%d],capture_output=True,text=True).stdout
+    s=open('transcription_b/n%s_reading_54fddbfb452.md'%d,encoding='utf-8').read()
     t=toks(s.split('## B.')[1].split('\n',1)[1])
     M=[n(w) for l in open('data/n%sc.txt'%d) if l[0]=='P' for w in re.findall(r"[^\W\d_]+",ex(l[2:]))]
     a=[x[0] for x in t];N,K=len(a),len(M)

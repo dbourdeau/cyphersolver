@@ -93,7 +93,7 @@ Two readers: the Gemini agent's transcription and Claude's from the page images 
 
 ## Escalation
 
-- [x] siblings: every letter with cipher groups in vols. LXXVI-XCI (archive OCR, then the page image) decoded with this key, including the 1864-1868 letters to Brusco and Quadrio outside the catalogue: only VMMDLXXVII (2 Nov 1864) was found to read, and it was added. That sweep missed three letters, added on 22 Dec 2026 (VMMCCCXCV, VMMDCCXCIX, VMMMDCCLXXX), and the two of issue #3051, so more may remain. 11051-11057 (Zugni 1863) and 11065-11067 do not read with it.
+- [x] siblings: every letter with cipher groups in vols. LXXVI-XCI (archive OCR, then the page image) decoded with this key, including the 1864-1868 letters to Brusco and Quadrio outside the catalogue: only VMMDLXXVII (2 Nov 1864) was found to read, and it was added. That was incomplete. Warrofua showed in issue #3051 (Dec 2026) that VMMCLXXV (to Brusco, 23 Nov 1863, vol. LXXVI pp. 209-210) and VMMCCLXXVII (to Ergisto Bezzi, 1 Feb 1864, vol. LXXVI pp. 332-333) also read with it, with line 12 added; they are not filed here yet. The sweep also missed three letters, added on 22 Dec 2026 (VMMCCCXCV, VMMDCCXCIX, VMMMDCCLXXX), so more may remain. 11051-11057 (Zugni 1863) and 11065-11067 do not read with it.
 - [x] clear-pages: the clear text of p. 229 (letter before 11061) names Ravenna, Ancona, Brindisi and a steamer, as 11061 decodes.
 - [x] print: the edition's notes print no decipherment of these groups; Sinagra's pamphlet on Mazzini's ciphers does not print Inferno XX; no other printing found (PRIOR_ART.md).
 - [x] key-rebuild: not needed; the key is a complete printed text, so every (line, position) value is known.

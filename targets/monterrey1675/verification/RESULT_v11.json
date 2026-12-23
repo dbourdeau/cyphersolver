@@ -1,0 +1,53 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v11.json",
+ "name": "monterrey1675 M11: key_v5.tsv on the 31 Jul 1675 passage (M7 files); a re-use of a seen passage, informative only, not a held-out test",
+ "measured_at": "2026-12-20T23:15:32Z",
+ "manifest": "MANIFEST_v11.sha256",
+ "manifest_sha256": "ce0632a2867c603ff37336ebdd9e706ced8ba3f80fa5c77175a7312243087ae3",
+ "frozen_files": {
+  "PROTOCOL_v11.json": "8cef19c3db01ed07daee0d72d009ba8e3ad4c58f9655ee1bb676ff36f7e123f1",
+  "PROTOCOL_v11.md": "a9eafff0ba74e45baff2dcb722338d68ccfcbdebb7a95f3a5b09bac1aefb5eee",
+  "key_v5.tsv": "fdf488744da541c251adae6f5fb52fa688d415120bbbd8a3a52ff1a5084bf878",
+  "holdout_v7.txt": "588179b0dc1e511d074524f43819d502c4cb86042f69c01a198efaec24f11eed",
+  "reference_v7.txt": "f000aae3975c778c6a8c5b65bc1eab4b50d6cac37303a616dcb129ba1653e520"
+ },
+ "git": {
+  "manifest_commit": "06fbd0c2c1fcf0cfb10ce48611108a33cf9933e9",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v11.sha256.tsr",
+   "time": "2026-12-20T23:15:28Z"
+  },
+  "head_at_measure": "06fbd0c2c1fcf0cfb10ce48611108a33cf9933e9"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "e49f22a1e63b45781c49d618ff97f37084335996b84708879d14421a9d7088cf"
+ },
+ "python": "3.9.6",
+ "metric": "char",
+ "groups": 467,
+ "coverage": 0.9572,
+ "score": 0.8047,
+ "controls": {
+  "n": 200,
+  "seed": 16750734,
+  "best": 0.2368,
+  "p95": 0.2088,
+  "mean": 0.1497,
+  "sd": 0.0381,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 17.21,
+ "criterion": {
+  "threshold": 0.7,
+  "margin": 0.3,
+  "bar": 0.7
+ },
+ "verdict": "VALIDATED"
+}

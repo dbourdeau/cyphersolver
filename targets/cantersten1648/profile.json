@@ -122,7 +122,8 @@
   ],
   "human_role": "Viktor Kvant (contributor) set the task, a locked plan and a held-out letter and filed the result with a Zenodo deposit; AI agents transcribed, built the key and ran the tests. The maintainer review (round 18) re-counted the line types, the table coverage and the row strides, and compared one line with the image. Round 33: the reading of both letters built into running text with the contributor's clear-text transcription, eleven gloss words checked on the images, and the English translations made, by the maintainer review.",
   "models": [
-   "Google Gemini through Google Antigravity (transcription and text analysis), with the contributor's own Python scripts (his statement, issue #1562, 9 Dec 2026); maintainer review and replays by Claude (AI agent) for Daniel Bourdeau, round 18"
+   "Google Gemini through Google Antigravity (transcription and text analysis), with the contributor's own Python scripts (his statement, issue #1562, 9 Dec 2026); maintainer review and replays by Claude (AI agent) for Daniel Bourdeau, round 18",
+   "Gemini Helium High (orchestrated by Gemini Neon; independent blind verification of 00032R, 00011L, and 00009L for Jakub Frąckiewicz, 22 Dec 2026)"
   ],
   "first_date": "2026-12-06",
   "last_date": "2026-12-10"
@@ -257,6 +258,16 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 2163 tokens, 115 types, sv-modern order 4: reading -3.099 per letter; random keys -5.992 (z 10.9); key annealed onto shuffled ciphertext best -3.776 (mean -3.826, z 26.4); annealer on the real text -3.141. Verdict: pass.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "key matching",
+    "plaintext matching"
+   ],
+   "what": "Independent AI-assisted blind verification by Jakub Frąckiewicz (Gemini Helium High, orchestrated by Gemini Neon; no human palaeographer check) of Riksarkivet IIIF scans 00032R (330/330 tokens), 00011L (129/129), and 00009L (189/189) in verification_kubafracek/. Frozen blind_transcription.txt LF SHA-256 7a8d231bbeaa3dfe939ba6f2e9f5fcc8faa0c0b9a1a8bcee24e7065db0ae5851 (blind-order caveat: digest first published in the same PR). Raw exact agreement 602/648 (92.90%); after 3x-5x raw crop adjudication of 46 mismatches: 22 genuine repo discrepancies, 1 both wrong (00032R L16b ink 35), 13 blind slips, 10 ambiguous (615/638 = 96.39% unambiguous). Correcting the 23 flagged digit errors improves Swedish plaintext under nyckel_1648.tsv (incl. förmodeligen, blifva, uthlofvar, svergie, fördelachtige, and hapax 59 -> 50); key and read status confirmed.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -301,7 +312,8 @@
   ],
   "verification": [
    "contemporary decipherment",
-   "statistical test"
+   "statistical test",
+   "independent verification"
   ],
   "provenance": "contributed",
   "credits": [
@@ -324,6 +336,12 @@
     "role": "key or decipherment used",
     "note": "the chancery's interlinear decipherment written over the cipher lines in the volume",
     "date": "1648"
+   },
+   {
+    "who": "kubafracek",
+    "role": "verification",
+    "note": "independent AI-assisted blind transcription and key replay of 00032R, 00011L, and 00009L (602/648 raw, 23 digit discrepancies flagged; Gemini Helium High, no human palaeographer check)",
+    "date": "2026-12-22"
    }
   ],
   "gaps": [

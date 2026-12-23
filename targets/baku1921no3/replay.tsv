@@ -1,0 +1,61 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+s14.1	85 93 85 32 93 0 39	sos{32}o{0}c	[sostoqknie]	marked
+s14.2	?1 99 31 40 93 85 74 47 23 40	{?1}adioswqkzi	[radioswqkzi]	marked
+s14.3	83	{83}	#####	no-value
+s14.4	51 59 66 99 11 79 ?7	{51}ekab{79}{?7}	[dekabrqk]	marked
+s14.6	66	k	##	unread
+s14.7	?3 7? 74 99 71 47	{?3}{7?}warqk	[qknwarqk]	marked
+s14.8	66 33 66	kqak	#####	unread
+s14.9	82 13 31 99	g{13}da	[goda]	marked
+s14.10	31	d	#########	unread
+s14.11	?4 93 78 93 82 32 99	{?4}olog{32}a	[wologda]	marked
+s14.12	64 47 92 66 99	{64}qkaka	[wqktka]	marked
+s14.13	95 93 85 66 74 99	{95}oskwa	[moskwa]	marked
+s14.15	66 99 23 99 56 65	kaza{56}{65}	[kazanqr]	marked
+s14.19	93 22 78 40 08 50 93	otli{08}no	[otliqcno]	marked
+s14.21	19 59 22 81 91 82 71 79 31	pet{81}{91}gr{79}d	[petrograd]	marked
+s14.22	99 71 20 99 50 82 59 78 65 85 66	arhangel{65}sk	[arhangelqrsk]	marked
+s14.24	08 59 78 47 91 40 50 85 66	{08}elqk{91}insk	[qcelqkbinsk]	marked
+s14.25	77 14 99	u{14}a	[ufa]	marked
+s14.26	99 85 22 71 99 20 19 56 6?	astrahp{56}{6?}	[astrahanqr]	marked
+s14.27	9? ?? 71 22	{9?}{??}rt	[fort]	marked
+s14.28	99 88 59 66 85 99 50 31 71 93 74 85 66 40 40	a{88}eksandrowskii	[aleksandrowskiqi]	marked
+s14.29	11 99 66 88	bak{88}	[baku]	marked
+s14.30	91 91 23 17 95	{91}{91}z{17}{95}	[batum]	marked
+s14.31	52 ?3 74 93 71 93 85 85 40 40 85 66	{52}{?3}worossiisk	[noworossiqisk]	marked
+s14.33	85 15 93 78 69 50 95 66	smol{69}n{95}k	[smolensk]	marked
+s14.36	20 43 71 93 48 93	h{43}ro{48}o	[horoqso]	marked
+s14.38	93 71 57 50 19 71 71 82	or{57}nprrg	[orenburg]	marked
+s14.39	4? 40 66 93 78 19 59 74	{4?}ikolpew	[nikolaew]	marked
+s14.41	85 69 74 99 85 22 93 19 93 78 65	s{69}wastopol{65}	[sewastopolqr]	marked
+s14.42	79 41 93 74 78 59 22 74 93 71 40 22 59 78 65 50 92	{79}{41}owletworitel{65}na	[udowletworitelqrno]	marked
+s11.1	85 93 82	sog	###	unread
+s11.2	85 93 85 21 93 47 50 40 58	sos{21}oqkni{58}	[sostoqknie]	marked
+s11.3	71 98 31 40 93 85 74 47 23 40	r{98}dioswqkzi	[radioswqkzi]	marked
+s11.4	85 66	sk	#####	unread
+s11.5	31 59 66 91 11 79 47	dek{91}b{79}qk	[dekabrqk]	marked
+s11.7	66	k	##	unread
+s11.8	47 50 74 89 71 47	qknw{89}rqk	[qknwarqk]	marked
+s11.9	66 33 66	kqak	#####	unread
+s11.11	39 74 93 59 22 93	cwoeto	#########	unread
+s11.12	74 93 79 38 22 31 99	wo{79}{38}tda	[wologda]	marked
+s11.13	64 47 22 66 99	{64}qktka	[wqktka]	marked
+s11.16	66 99 23 99 50 6 58	kazan{6}{58}	[kazanqr]	marked
+s11.17	05 40 15 19 40 71 85 66	{05}impirsk	[simbirsk]	marked
+s11.19	85 99 71 79 22 83 84	sar{79}t{83}s	[saratow]	marked
+s11.20	93 22 78 40 08 50 93	otli{08}no	[otliqcno]	marked
+s11.23	99 71 20 99 50 12 59 78 65 85 66	arhan{12}el{65}sk	[arhangelqrsk]	marked
+s11.24	93 11 31 83 71 85 66	obd{83}rsk	[obdorsk]	marked
+s11.25	08 ? ?4 78 47 11 50 50 85 66	{08}{?}{?4}lqkbnnsk	[qcelqkbinsk]	marked
+s11.26	77 14	u{14}	[ufa]	marked
+s11.27	99 85 81 71 99 20 99 50 65	as{81}rahan{65}	[astrahanqr]	marked
+s11.28	14 93 71 21	{14}or{21}	[fort]	marked
+s11.29	?9 78 59 66 85 99 50 31 71 93 74 85 66 40 40	{?9}leksandrowskii	[aleksandrowskiqi]	marked
+s11.30	21 99 66 77	{21}aku	[baku]	marked
+s11.32	50 93 74 93 71 93 85 85 40 40 85 66	noworossiisk	[noworossiqisk]	marked
+s11.34	8 59 59 38 59 50 85 66	{8}ee{38}ensk	[smolensk]	marked
+s11.35	71 93 85 22 83 74	rost{83}w	[rostow]	marked
+s11.37	20 93 71 93 48 83	horo{48}{83}	[horoqso]	marked
+s11.42	85 57 74 99 85 22 93 99 93 78 65	s{57}wastoaol{65}	[sewastopolqr]	marked
+s11.43	77 31 93 74 78 59 21 74 93 71 40 22 59 78 65 50 93	udowle{21}woritel{65}no	[udowletworitelqrno]	marked

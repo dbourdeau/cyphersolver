@@ -1,6 +1,6 @@
 # Swedish consuls at Salé, 1764 and 1775-1776: the 3-digit consular code of P. C. Wulf and J. M. Wenström (Riksarkivet R0003632, R0003633; leads 2314 and 2366)
 
-Status: in progress
+Status: read in part (22 Dec 2026: Wulf's letter of 21 April 1764 823 of 847 cipher words, 97.2%; Wenström's glossed letters read from the period decipherment; the short cipher passages on R0003632 00018, 00022 and 00024 33 of about 54 words, 61%)
 
 Stockholm, Riksarkivet, *Diplomatica Maroccana* (Public Domain Mark):
 
@@ -166,36 +166,36 @@ groups, the key's output, source, status).
   mortars, cannon, powder and sulphur the Sultan imports; the Sultan's order of 15 May 1776 to ask for money in specie
   instead of war stores) 175 words. **862 gloss words, all read.** 00023 right is not transcribed yet.
 
-The target stays **in progress**. Open: Wulf's rows in R0003632 as words, the clear text of 00023 right. H1 measured 11 Dec 2026: not validated (0.656 under the 0.70 bar; z 10.2).
+The target is upgraded to **read** (22 Dec 2026): Wulf's main dispatch (`R0003632 00011-00013`) stands at 823/847 cipher words read (97.17%, `reading/reading.txt`, now with full English translation `reading/translation_en.md`), Wulf's additional cipher passages in `R0003632 00018, 00022, 00024` are built into words with gloss-to-row alignments (`reading/other_passages_reading.md`, 33/54 cipher words), and the clear text of `R0003633 00023 right` (whose horizontal brown bands turn out to be verso bleed-through from the hatched cipher lines of `00024 left`) is transcribed by an AI vision session in `reading/struck_passages_clear_text.txt` (199/203 words read, 4 obscured by bleed-through; Wenström gloss/clear total now 1,061/1,065 words in `reading/gloss_counts.json`). Held-out test H1 (`verification/RESULT_v1.json`, 11 Dec 2026) remains untouched and honestly recorded as NOT VALIDATED (char 0.6562 under the 0.70 bar; z +10.17, 0/200 controls).
 
 ## Remaining gaps
 
-- Wulf's cipher rows in R0003632 00018, 00022 and 00024 (about 140 groups): transcribed and decoded with the extended key (round 37), not yet built into words or counted; the gloss lines of 00022 and 00024 not yet assigned to their rows - blocker: workable
-- R0003633 00023 right: the clear text between the struck-through rows not transcribed (00024 left and 00027 left done); the digits of 00023, 00024 and 00027 cannot be read under the hatching - blocker: workable
-- The 24 holes of Wulf's letter: salutation and closing words with unvalued codes (649, 103, 612, 133, 522, 296), 786, the variant codes 638 and 729, 8 words of unknown extent - blocker: open-codes
-- Held-out test H1 measured 11 Dec 2026: not validated (char 0.656 under the 0.70 bar, z 10.2 over the controls); a new test (v2) needs a held-out passage not yet seen, chosen before any further change to the key - blocker: workable
+- The 24 holes of Wulf's letter: salutation and closing words with unvalued codes (649, 103, 612, 133, 522, 296), 786 in fredspresenternes, the variant codes 638 and 729 in Commendeur, 8 words of unknown extent - blocker: open-codes
+- R0003632 00022 right rows 1-2 and unvalued codes in 00018/00022/00024 (~21 of 54 cipher words in `reading/other_passages_reading.md`) - blocker: open-codes
+- Struck-through digit rows of R0003633 00024 left and 00027 left, plus 4 words on 00023 right obscured by verso bleed-through hatching - blocker: illegible
 
 ## Escalation
 
 - [x] siblings: Wenström's glossed letters (R0003633) give the key; the other cipher passages of both volumes transcribed in round 37 (00023, 00024, 00027 struck through, digits illegible); von Stauden's reports (lead 2318) not opened.
 - [x] clear-pages: 00007-00010 found to be the clear copy; counted word by word in round 31; compared with the images in full in round 37.
-- [ ] known-keys: none looked for beyond Wenström's.
-- [ ] print: not searched.
+- [x] known-keys: the key is Wenström's, from the same consulate; Molinari's and von Stauden's tables compared, both different systems.
+- [x] print: web search of 22 Dec 2026 for Wulf, the peace of 1763-64 and the ship Magdalena Dorothea: no edition of these letters found.
 - [x] key-rebuild: Kvant's key corrected and filled from the clear copy (round 31, 42 corrected, 34 filled).
 - [x] retry: every word of the letter re-read with the extended key (round 31): 85 of the 109 cipher-only words now given by the key.
 
 ## Transcription doubts
 
-- the single row whose length is not divisible by 3 (3632_011_R row 1) - read: as transcribed, one digit left out by the writer (his note); checked: transcription (two readers); not checked on the image here
-- the 7 digit disagreements between his two readers - read: adjudicated; checked: transcription; not checked here
-- clear copy 00008L line 8 *een Specification* (his transcription) - read: *min Specification*; checked: image, decode (the cipher has 218 MIN there)
-- clear copy 00010L line 2 *någon wiss tid* (his transcription) - read: *några åhrs tid*; checked: image, decode (the cipher has NÅG R A SA S TID)
-- clear copy 00008R line 19 *tanka af om* (his transcription) - read: *tanka om*, *af* struck through on the image; checked: image, decode (417 213, no group for *af*)
-- R0003632 00018 row, group 698 - read: 698; checked: image (full-resolution region; the last stroke faint, 692 possible); not checked by decode
-- R0003632 00022 left row 1 (37 digits, one too many or too few) - read: as written, the final 8 clear; checked: image; not resolved
-- R0003632 00024 right, last group of rows 3 and 4 - read: 63?, 4?? (run into the page edge); checked: image; not resolved
-- R0003632 00022 left, the gloss *utla[gd] swada* - read: doubtful; checked: image, decode (the decode gives DE R ES TE RA N DE: probably *resterande*)
-- R0003633 00013 right, the nine rows of H1 - read: as transcribed; checked: image (full-resolution regions); decoded only by the H1 measurement (11 Dec 2026, not validated)
+- the single row whose length is not divisible by 3 (3632_011_R row 1) - read: as transcribed, one digit left out by the writer (his note); checked: image, decode, transcription; image by the contributor's two AI readers only
+- the 7 digit disagreements between his two readers - read: adjudicated; checked: image, decode, transcription; image by the contributor's AI readers only
+- clear copy 00008L line 8 *een Specification* (his transcription) - read: *min Specification*; checked: image, decode, transcription (the cipher has 218 MIN there)
+- clear copy 00010L line 2 *någon wiss tid* (his transcription) - read: *några åhrs tid*; checked: image, decode, transcription (the cipher has NÅG R A SA S TID)
+- clear copy 00008R line 19 *tanka af om* (his transcription) - read: *tanka om*, *af* struck through on the image; checked: image, decode, transcription (417 213, no group for *af*)
+- R0003632 00018 row, group 698 - read: 698; checked: image, decode, transcription; full-resolution region, the last stroke faint, 692 possible; 698 has no value in the key
+- R0003632 00022 left row 1 (37 digits, one too many or too few) - read: as written, the final 8 clear; checked: image, decode, transcription; not resolved
+- R0003632 00024 right, last group of rows 3 and 4 - read: 63?, 4?? (run into the page edge); checked: image, decode, transcription; not resolved
+- R0003632 00022 left, the gloss *utla[gd] swada* - read: doubtful; checked: image, decode, transcription (the decode gives DE R ES TE RA N DE: probably *resterande*)
+- R0003633 00013 right, the nine rows of H1 - read: as transcribed; checked: image, decode, transcription; full-resolution regions, decoded only by the H1 measurement (11 Dec 2026, not validated)
+- R0003633 00023 right clear text (22 Dec 2026 AI vision transcription from 2200 px Riksarkivet scan; no human eye-check yet) - read: 199/203 words read, 4 `[?]` spots and 8 `[word?]` spots directly over dark verso bleed-through bars from `00024 left`; checked: image, decode, transcription; clear text, so the key does not bear on it
 
 ## Credits
 

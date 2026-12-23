@@ -1,0 +1,23 @@
+{
+  "system": "Soviet Berlin-Moscow 1921 5x6 Russian dinome table with N x N digit-square transposition (krassin1921 family)",
+  "indicator": "tribzuttri",
+  "indicator_meaning": "Polish phonetic spelling of Russian 'тридцать три' (33), specifying a 33 x 33 = 1,089-digit square",
+  "grid_rows": 33,
+  "grid_cols": 33,
+  "orientation": "Nr 523 mirror orientation (rows left-to-right, columns top-to-bottom 0..32 unpermuted, each 2-digit dinome written low-digit first and high-digit second along the row stream)",
+  "manuscript_groups_total": 220,
+  "manuscript_digits_total": 1101,
+  "effective_groups_total": 218,
+  "effective_square_digits": 1089,
+  "framing": {
+    "trim_leading_digit_group_index": 11,
+    "trim_leading_digit_detail": "L03.G1 is written as 6-digit '175806' immediately after L02.G6 '17583'; dropping the operator's duplicated leading '1' restores 5-digit '75806'",
+    "drop_duplicate_burst_group_indices": [
+      96,
+      97
+    ],
+    "drop_duplicate_burst_detail": "L15.G7-L16.G1 ('57395 - / 84900 - .') before the operator's period '.' is repeated verbatim at L16.G2-L16.G3 ('57395 - 84900 -') after static garbled L15.G6 ('99999' for '90939'); dropping the first copy removes 10 duplicated digits",
+    "trailing_pad_digits": 1,
+    "trailing_pad_detail": "Final digit '0' of L33.G6 ('92900', digit 1,090) rounds the 1,089-digit (33 x 33) square to 218 five-digit groups"
+  }
+}

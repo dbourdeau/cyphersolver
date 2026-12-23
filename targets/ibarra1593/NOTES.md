@@ -98,7 +98,7 @@ transcription `ct68.txt`; sense count `sense68.tsv` (the no. 68 rows of sessa159
 
 ## Remaining gaps
 - no. 68 as a whole, decoded, not read (a third of the sentences build after b28) - blocker: no-key-material; the three-letter word codes have no table (see next line)
-- no. 68, f. 145: 374 of 598 groups unread - blocker: no-key-material; the three-letter nomenclature (pra, dur, hes, gar, pun, rom, mon, xen, vul, cil, var, vis, tor ...) is published nowhere, fr. 3995 f. 101 is Italian and the f. 130/131 crib fixes only xen, mon, pun, tel, fon and 64, 31, 81 (b28); the contemporary decipherer left the rest blank; 95, 200T, 800T and the groups pra, xur, gar, dur, var, tor, vis ... stay open; 77 = pi from f. 143 (13 Nov 2026) gives no sense at its two places in no. 68
+- no. 68, f. 145: 374 of 598 groups unread - blocker: no-key-material; the three-letter nomenclature (pra, dur, hes, gar, pun, rom, mon, xen, vul, cil, var, vis, tor ...) is published nowhere, fr. 3995 f. 101 is Italian and the f. 130/131 crib fixes only xen, mon, pun, tel, fon and 64, 31, 81 (b28); the contemporary decipherer left the rest blank; 95, 200T, 800T and the groups pra, xur, gar, dur, var, tor, vis ... stay open; 77 = pi from f. 143 (13 Nov 2026) gives no sense at its one place in no. 68 (l. 17)
 - ner = necesidad, gur = -mente (f. 143, 13 Nov 2026): placed by context only, holes by the read bar - blocker: no-key-material (no further occurrence with a period decipherment)
 
 ## Escalation
@@ -137,3 +137,21 @@ fraction 0); the contributor's "about 0.266" with gur = -mente is an estimate, n
 re-opened (its text is the b28 transcription `texts/f131_decipherment.txt`). In no. 68, 77 = pi gives no sense at
 l. 14 (`vis 77 11 cle`) or l. 17 (`43 11 77 90 8`): left open.
 
+
+## 22 Dec 2026: no. 68 transcribed again with the clerk's marks (contributed by bdudout)
+
+`ct68.txt` had dropped the marks. `texts/ct68_marks.txt` restores them (finals, inserted r and l, doubling, the v-mark)
+from the Gallica image, and corrects a few groups. Two values are held by the f. 131 decipherment: 13 + v-mark = ze
+("para haser"), 12 + v-mark = zi ("servicio", "negocio"); 67 is qui, not quo ("de aqui", "quales quiera"). pra = V.S.a by
+the sense at all six places of no. 68 and in f. 143. Whole clauses now build: don Alonso de Idiaquez's cavalry, a man
+back from the king of Navarre's side with 800 English, the truce, "ad judicium boni viri". Reading, English and value
+table: `texts/no68_reading_marks.md`.
+
+**The measure failed**: 0.212 clean sentences (b17_score, 7/33) against 0.258 before and a bar of 0.358 hashed
+beforehand. The control (`marks68.py`) gives 0.633 of the letters in Spanish words with the marks, 0.501 without, at most
+0.327 for 200 shuffled keys. Class unchanged (not read). About 45 word-code groups stay holes.
+
+**After review of PR #3029 (22 Dec 2026).** The protocol and its hash are now in `protocol_marks/` (dating by local file
+times only, committed after the measure; one departure, 95 = ru and 30 = ju, stated in the reading file). 13 + v-mark is
+not always ze: on f. 130 L07 and L21 it is don ("a donde V.E.", "ira donde V.E."; review of PR #3029), and the image does
+not separate the two signs reliably. 77 occurs once in no. 68 (l. 17), not twice: the sign once read 77 in l. 14 is II.
