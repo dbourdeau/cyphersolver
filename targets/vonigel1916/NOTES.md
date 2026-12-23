@@ -1,0 +1,112 @@
+# vonigel1916: code messages from the von Igel papers, New York and Washington, March-April 1916 (catalogue 12075)
+
+Status: in progress. Decoded, not read: no reader has graded the texts yet.
+
+Eight messages between the German military office in New York (Kriegsnachrichtenstelle, K.N.St.; papers seized from Wolf von Igel in April 1916)
+and the German Embassy in Washington use one code book, written in two ways. **For most of the text the clear of the time survives in the same
+dossier, as drafts, notes at the foot or interlinears of the Bureau of Investigation. That includes the first two thirds of 192/16, the message of catalogue 12075: its
+clear is found, not deciphered by us.** The key comes from these clears. Read with the rebuilt key, without any clear found, are only the end of 192/16
+(46 groups) and p. 823 of 215/16 (83 groups).
+
+## The documents
+
+National Archives (US), RG 65, Investigative Case Files of the Bureau of Investigation, Old German Files, M1085, roll 671, dossier OG 257187, pages 821-847 of the
+dossier's PDF. The images were downloaded by hand by Brice Dudout; the film is a weak negative. `inventory.tsv` lists every page. No image is in this folder.
+
+| id | page | date | writing | groups | clear of the time |
+|---|---|---|---|---|---|
+| 192-16 | 831 | 3 Mar 1916 | A | 110 + 46 | draft p. 832 for the first 110; none found for the last 46 |
+| 215-16 | 822-823 | 10 Mar 1916 | A | 97 + 83 | draft p. 821 for p. 822; none found for p. 823 (draft p. 2 is not in the dossier) |
+| 245-16 | 833 | 21 Mar 1916 | A | 127 | draft p. 834, faint |
+| 335-16 | 840 | 17 Apr 1916 | B | 91 | Bureau interlinear p. 826 |
+| A2565 | 843 | rec. 12 Apr 1916 | B | 77 | at the foot; Bureau copy p. 827 |
+| 292-16 | 842 | 7 Apr 1916 | B | 53 | draft p. 828 |
+| 194-16 | 846 | 4 Mar 1916 | B | 44 | draft p. 845, left half gone |
+| A2493 | 839 | 6 Apr 1916 | B | 42 | at the foot, half gone |
+
+The same papers hold a telegram in ten-letter words (15 April 1916, p. 841 and 844), with its clear. Pencilled B groups stand above the clear, so the words may be
+a further coding of the B groups. Not worked on.
+
+## Prior art
+
+- Printed in English in 1918: Earle E. Sperry, *German Plots and Intrigues in the United States* (Committee on Public Information,
+  [archive.org](https://archive.org/details/germanplotsintri00sper)), p. 53-54: 335/16 whole, with its signature left in figures ("5132 8167 0230"), the Irish telegram of
+  p. 841, and the note on Devoy's 500 dollars (p. 825), dated there 10 April 1916. John Price Jones and Hollister, *The German Secret Service in America* (1918,
+  [Gutenberg 58652](https://www.gutenberg.org/ebooks/58652)): 335/16, the report on Chakravarty and Euphrat (p. 838) and A 2565.
+- We found no print of 192/16, 215/16, 245/16, 292/16, 194/16 or A 2493. The catalogue entry (22 Dec 2026) says that a translation of 245/16 is on roll 260, frames
+  1089-1090, and lists other frames there with translations (0946, 0950-0951, 0988, 0992, 1016-1022, 1035, 1313-1314, 1348, 1367, 1372-1376, 1574). We have not seen roll 260: **a clear of our
+  two passages may be there.**
+- FRUS 1916 Supplement prints the exchange on the seizure only. DECODE: no record for "Igel" or "Papen"; the seven for "Bernstorff" are of the 18th century.
+- Repository (main 6680fe97, 23 Dec 2026): no target, PR or issue on these papers. The book is not the one of `bernstorff1917` (code 75): the values differ.
+- Not searched: the trial exhibits, the New York press of September 1917, *Documents Relative to the Sinn Féin Movement* (1921), Mendelsohn's studies. Cryptiana's page on this
+  period did not open. ww1ciphers.com was not consulted.
+
+## The code
+
+One alphabetical book of about 11,000 numbered entries, 200 to a page, the text beginning on page 7. A group names the entry in one of two ways:
+
+- **B**: the number in four figures; from 9000 on, 90000 is added to the part above 9000 (1906 *der*, 90309 = 9309 *und*).
+- **A**: the last three figures of the number, then the page (90616 = 906, page 16 = 1906 *der*; 30953 = 309, page 53 = 9309 *und*). Page = number / 200, rounded up, + 6.
+
+So the page checks the first of the three figures, and a misread figure often shows. Places (92000-97999) and numbers (98000 and up) follow at the end; there the page can be off
+by one. Hence the two "codes" of this dossier are one: 44 entries occur with a clear in both writings and mean the same in both. Of the 334 word entries with a clear, 333 stand in alphabetical
+order (after a few faint figures were settled by the page rule and the alphabet, see the gaps; participles under their verb: *gebeten* 1369 beside *Bitte* 1367; the exception is *seinerzeit*, 8037). We have not identified the book.
+
+`key.tsv` has 419 entries: 308 sure (a legible clear), 45 probable (faint clear, or a word split between groups), 66 proposed (no clear: our reading from the context, held in place by the alphabet).
+70 of the word entries occur in two or more messages.
+
+## Test (verification/)
+
+The passages without clear had been read by sight before any protocol was written, so **this is not a blind test of the reading**. It tests the key and the common book. Files were hashed and
+timestamped (RFC 3161, DigiCert, 23 Dec 2026, 09:03:38 GMT), seed 192, 1,000 witnesses each.
+
+| | bar | result | best witness |
+|---|---|---|---|
+| C1: each message held out in turn, key from the others: covered groups that give the held-out clear | 0.95 | 293 of 293 (covering 293 of 613) | 0.058 |
+| M1: groups of the two passages that obey the page rule | 0.95 | 129 of 129 | 0.326 |
+| M2: groups of the two passages whose entry has a clear elsewhere | 0.50 | 67 of 129 = 0.519 | 0.124 |
+
+All three bars were met, M2 only just. The first run stopped on a programming error after C1; one line was corrected, the files were hashed again (09:03:56 GMT), and M1 and M2 were seen only then
+(`verification/protocole/ADDENDUM.md`). Two pairs lost by an editing slip were put back after the run; M2 is then 69 of 129 (0.535). `verification/` holds the frozen files of the second run and `run1/` those of the
+first; `scripts/` has the data as corrected afterwards. M1 is partly circular: three of the 129 groups (63545, 33423, 70820) had been settled by the page rule itself, so 126 obey it as typed or plainly legible. C1 is weaker than it looks: the same agent aligned groups and clears and had seen all the messages.
+
+## What the two passages say
+
+- **192/16, end**: if the assumption is right that making shells to our specifications {appears undesirable}, it may be best to stop production and {close} the factory, on {condition} that it can
+  {work for us} again at any time. *Which* factory is not said; the Bridgeport Projectile Company is an obvious thought, but nothing in the text names it.
+- **215/16, p. 823**: the Department of Justice declared the employment bureau {a fully} legal {charity}; the {trade expert} of the {New York} Consulate {General}, {Waetzoldt}, has {established} the shells
+  accepted by the English and {French} commissions in 1915 (table by month, 170,000 to 2,736,000); {for lack of shipping space} two to {two and a half months} must be reckoned until arrival.
+
+Of the 129 groups of the two passages 69 have a value from a clear of the time (64 sure, 5 probable), 59 have a proposed one, 1 is open. One proposal has outside support: *Wa-tz-ol-dt* was read before we found
+that Jones and Hollister name G. D. Waetzoldt, trade investigator at the New York Consulate. The signature of 335/16, printed in figures in 1918, is *K.N.St.* + {Sk-al}: the clear of the Irish telegram also ends "skal".
+
+## Second copy of the clears
+
+Another agent copied the clears again without seeing ours; ours was hashed first (SHA-256 44c0fa96...). On the twelve pages compared 707 words agree and 48 stretches differ, nearly all where the second copy marks a word as
+doubtful or illegible. Pages 821, 826, 827, 841 and 847 are solid in both; 828, 832, 834, 838 and 845 in part; 825 and 839 are too weak to carry a value alone. Pages 843 and 845 are not independent of 827 and 846, and
+the groups stood on the same images: the copyist was told not to use them, which is not the same as not having seen them.
+The choices on the image: p. 832 *bisher* (not *vorher*), *Fabrikation* (not *Zwecke*), *wertlos* (not *nutzlos*); p. 834 *Veranlassung*; p. 827 *Oktober*, *Jahres*; p. 838 *nicht identifizieren*. For p. 832 and 834 the groups were used
+to decide, so these words are not independent evidence for the key.
+
+## Transcription doubts
+
+- p. 831: 63545 (typed 63545 or 63546; only page 45 is possible), 76745 (or 75745; both obey the page rule, 7767 *schliessen* stands beside 7766 *schliess-*), 04517, 16457, 63130: clear on the enlarged image.
+- p. 823: 33423 (typed 3423) and 70820 (typed 20820): a figure missing or wrong in the typing; both values are proposals.
+- p. 833: the figures marked ? are faint; the draft p. 834 has most of them.
+- p. 846: 8604, 6287, 95012: faint, no second copy.
+- p. 823, table: March 178,000 + 207,000 is not 285,000; every other month with three figures adds up.
+
+## Remaining gaps
+
+- 4631 (63130, p. 831 line 2), 2045 (04517, p. 831), 9560 and "9877" (p. 839), 3141 and 0616 (p. 846): no value. "9877" is not a regular B group.
+- 9370 10164 (p. 831, second last line): {unserer} {Wahl} fits the alphabet, but the grammar is rough.
+- Slips of the typist, kept as typed: 76915 for 79615 *dass*, 56515 for 56514 *Büro* (p. 822), the second 1109 on p. 842 (draft: *öffentliche*).
+- Figures supplied by the page rule where the type is blotted: 38838, 63545 (p. 831), 33423, 70820 (p. 823; typed 3423 and 20820), 61255, 28918, 63355, 28553, 44354, 20458 (p. 833).
+- Three groups on p. 846 (*[Seat]tle*, *New Orleans*) are too faint.
+- To see: roll 260, frames 1016-1023, 1026-1030, 1089-1090 (the Bureau's glossary and translations).
+- Drafts p. 825 and 838, the pencilled groups of p. 841 and the names on p. 829-830 are not in the key.
+
+## Files
+
+`transcription.txt` · `key.tsv` · `word_table.tsv` (every group with its value and level) · `inventory.tsv` · `texts/` (decryption = output of the key; reading; translation; `contemporary.md` = the clears of the
+time) · `scripts/` (`python scripts/build.py scripts .` writes the tables, `python scripts/check.py scripts` checks them) · `verification/`
