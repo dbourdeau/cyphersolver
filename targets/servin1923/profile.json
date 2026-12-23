@@ -94,8 +94,8 @@
     "location": [
      "separate paragraph"
     ],
-    "partial": false,
-    "source": "The whole letter typed in clear on the same sheet. Key source."
+    "partial": true,
+    "source": "The letter typed in clear on the same sheet, some words corrected or shortened. Key source."
    },
    "length": {
     "tokens": 492,
@@ -108,7 +108,7 @@
     "by": "llm from images",
     "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/8/743/1/DCXXI.8.743.1.0001.jpg",
     "image_quality": "good",
-    "notes": "One copy; 492 groups pair with the period clear without a conflict."
+    "notes": "Two copies; 484 of 492 groups agree, seven typed-over figures are left open by the second and one handwritten insertion is not read by it."
    }
   }
  ],
@@ -147,7 +147,7 @@
    "exists": "in archive",
    "found": "before attempt",
    "used": true,
-   "where": "DCXXI.8.743.1 has its whole text typed in clear on the same sheet. DCXXI.2.175.1 has its cipher words in pencil at the foot. The CEHM records summarise the letters and name some of the people in square brackets. No published reading found on 23 Dec 2026; DECODE, HCPortal, Cryptiana and Narváez's book of 2019 were not checked."
+   "where": "DCXXI.8.743.1 has its text typed in clear on the same sheet, with some words changed. DCXXI.2.175.1 has its cipher words in pencil at the foot. The CEHM records summarise the letters and name some of the people in square brackets. No published reading found on 23 Dec 2026; No record in the public DECODE list, nothing on the Cryptiana index and unsolved page. HCPortal and Narváez's book of 2019 were not checked."
   },
   "inputs": [
    "images",
@@ -172,7 +172,7 @@
    "technique": [
     "plaintext matching"
    ],
-   "what": "The 492 groups of DCXXI.8.743.1 paired with the clear text typed on the same sheet: 56 numbers, no conflict.",
+   "what": "The 492 groups of DCXXI.8.743.1 set against the clear text typed on the same sheet: 56 numbers. 451 groups agree with the clear; the other 41 stand where it differs in wording. Each number agrees at least once.",
    "result": "worked"
   },
   {
@@ -215,6 +215,12 @@
   },
   "provenance": "contributed",
   "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "The shelfmarks are in research/latam_mexico/cehm_hits.json (commit bcb9a67c326): DCXXI.2.175.1 l. 2454, 8.743.1 l. 3009, 10.954.1 l. 3075. Not in the catalogue (entry 1445 lists other letters of the fonds) nor in research/leads.json.",
+    "date": "2026-10-28"
+   },
    {
     "who": "contemporary",
     "role": "key or decipherment used",
