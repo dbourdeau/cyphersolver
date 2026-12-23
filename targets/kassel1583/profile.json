@@ -1,0 +1,252 @@
+{
+ "schema_version": 1,
+ "target": "kassel1583",
+ "title": "Where and when to pick the herb Lunaria, in a number cipher, Kassel, 4° Ms. chem. 84, 1583",
+ "documents": [
+  {
+   "id": "f34v",
+   "read": "read",
+   "shelfmark": "Universitätsbibliothek Kassel, 4° Ms. chem. 84, f. 34v (ORKA image 74)",
+   "year": 1583,
+   "date": "1583 (the volume)",
+   "country": "Holy Roman Empire",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None for the cipher words."
+   },
+   "length": {
+    "tokens": 21,
+    "distinct": 13,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_f34v.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "ORKA scan (Universitätsbibliothek Kassel), read by the contributor's model",
+    "image_quality": "good"
+   }
+  },
+  {
+   "id": "f35v",
+   "read": "read",
+   "shelfmark": "Universitätsbibliothek Kassel, 4° Ms. chem. 84, f. 35v (ORKA image 76)",
+   "year": 1583,
+   "date": "1583 (the volume)",
+   "country": "Holy Roman Empire",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None for the cipher words."
+   },
+   "length": {
+    "tokens": 134,
+    "distinct": 17,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_f35v.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "ORKA scan (Universitätsbibliothek Kassel), read by the contributor's model",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Each letter is written as its place in the Latin alphabet of 23 letters (a = 1 to z = 23), in stretches between clear words.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 19,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "where": "Not in Broszinski's catalogue (Manuscripta chemica in quarto, 2011) beyond the word Geheimschrift, the AI Decipherment Register (HCPortal copy of 23 Dec 2026), the HistoCrypt survey of alchemical ciphers (Lang, Zotov, Piorko 2024), or a web search. Kennedy's preprint (Zenodo, 26 Nov 2026) covers other Kassel volumes. The live DECODE list has two records that name Kassel, neither this manuscript (Tarruck Wheeler, 23 Dec 2026). Not seen: Schmitz and Winkelmann, Pharmazeutische Zeitung 106 (1961), which prints Kassel cipher alphabets A to H.",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Jacob Houtrouw directed the work and sent it (issue #3428); no person compared the signs with the images.",
+  "models": [
+   "Claude Opus 5.5 (claude-opus-5-5), Dec 2026: transcription, key, reading and translation; one number corrected by Claude Opus 5.6 (claude-opus-5-6); both for Jacob Houtrouw"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Jacob Houtrouw: 155 numbers on two pages.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "what": "Letters numbered by their place in the alphabet give wecset in hohem gepirgen; the rest follows.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "solver",
+   "what": "Contributor's solver on the 134 numbers of f. 35v, renamed at random: 123 as in the alphabet rule; 18 of 19 on f. 34v (as reported).",
+   "result": "worked",
+   "technique": [
+    "simulated annealing"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Maintainers' review: both pages compared with the ORKA scans; numbers agree, one clear word changed (volgett).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): pass. The key scores -2.338 a letter; 200 random keys average -6.192, and the best key fitted to shuffled signs reaches -3.341.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-23",
+   "model": "de-1500s",
+   "file": "validation.tsv",
+   "tokens": 155,
+   "types": 19,
+   "tokens_per_type": 8.16,
+   "score": -2.338,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.192,
+     "sd": 0.672,
+     "max": -4.535,
+     "z": 5.7,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.524,
+     "sd": 0.172,
+     "max": -3.341,
+     "z": 6.9,
+     "p": 0.1429
+    }
+   },
+   "power": -3.26,
+   "verdict": "pass"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "No key was seen; the numbers follow the alphabet.",
+  "key_evidence": "155 numbers; the key is the alphabet in order, with nothing to choose; 31 of 31 words are German and fit the clear text.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "historical consistency",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "first_break": true,
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 31 cipher words, all read",
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "new cipher with solution",
+    "note": "Found the text; transcription, key, reading and translation, with Claude Opus 5.5 and 5.6 (issue #3428)",
+    "date": "2026-12-23"
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "f34v",
+    "label": "F. 34v",
+    "transcription": "transcription_f34v.txt",
+    "decryption": "decryption_f34v.txt",
+    "reading": "reading_f34v.md",
+    "translation": "translation_f34v.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 4,
+    "holes": 0,
+    "summary": "The herb Lunaria grows in high mountains.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3428 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "The numbers complete the clear German sentences; the key is the order of the alphabet. Compared with the scan."
+    }
+   },
+   {
+    "doc": "f35v",
+    "label": "F. 35v",
+    "transcription": "transcription_f35v.txt",
+    "decryption": "decryption_f35v.txt",
+    "reading": "reading_f35v.md",
+    "translation": "translation_f35v.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 27,
+    "holes": 0,
+    "summary": "Where the herb grows, how it follows the moon, and when to pick it: at sunrise under a full moon.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3428 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "The numbers complete the clear German sentences; the key is the order of the alphabet. Compared with the scan."
+    }
+   }
+  ]
+ }
+}

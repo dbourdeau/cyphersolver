@@ -3803,7 +3803,7 @@ PAGES = [
          rights='Manuscript images: British Library, via DECODE'),
     dict(slug='kassel1594', footer_date='December 2026', label='Kassel alchemical heading', year='Late 16th century', y=1594.0, place='Universit&auml;tsbibliothek Kassel', st='solved', stt='key recovered from the ciphertext alone',
          title='A cipher heading in a Kassel alchemical notebook, late 16th century',
-         blurb='Six lines in invented signs open a notebook of alchemical recipes (4&deg; Ms. chem. 60[5,2, f. 1r; catalogue 11858). They tell how to cast the philosophers&rsquo; stone on metal. A simple substitution, recovered from the ciphertext alone; all 26 words read. Contributed by Jakub Fr&#261;ckiewicz.',
+         blurb='Six lines in invented signs open a notebook of alchemical recipes (4&deg; Ms. chem. 60[5,2, f. 1r; catalogue 11858). They tell how to cast the philosophers&rsquo; stone on metal. A simple substitution, recovered from the ciphertext alone; 25 of 26 words read. Contributed by Jakub Fr&#261;ckiewicz.',
          quote='&ldquo;ein theil 1000 theilen gut golt gibt&rdquo;',
          rights='Text only: the scan of the Universit&auml;tsbibliothek Kassel (ORKA) is linked, not reproduced; transcription, key, reading and translation by Jakub Fr&#261;ckiewicz with Gemini (PR #3390)'),
     dict(slug='edmondes1594', label='Edmondes from Laon 1594', year='1594', y=1594.52, place='camp before Laon &rarr; an unnamed lord', st='partial', stt='read in part',
