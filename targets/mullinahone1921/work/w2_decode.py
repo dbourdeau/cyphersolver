@@ -1,5 +1,5 @@
 """Independent rebuild (this session) of the W2 (Mullinahone, 5 Feb 1921) Playfair decode. Text from
-output/irish_ciphers_2026-12-14/waterford1921/transcription.txt; split at the typed 'aaa'; a typed gap may hide a lost letter."""
+transcription_w2_2026-12-14.txt; split at the typed 'aaa'; a typed gap may hide a lost letter."""
 import sys,os
 A25='ABCDEFGHIKLMNOPQRSTUVWXYZ'
 def square(w):

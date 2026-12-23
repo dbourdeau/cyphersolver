@@ -1,7 +1,7 @@
 """Independent rebuild (this session) of the Elphin decode: keyword ATHLONE in the G.H.Q. 9 Mar 1921 layout
 (keyword then unused letters to 13, J omitted; the other 12 reversed beneath; 13th letter stands for itself).
-Cipher text from output/irish_ciphers_2026-12-14/elphin1921/transcription.txt; first and last three letters are dummies."""
-import re,sys
+Cipher text from ../transcription.txt; first and last three letters are dummies."""
+import os,sys
 A25='ABCDEFGHIKLMNOPQRSTUVWXYZ'
 def layout(w):
     top=[]
@@ -15,8 +15,8 @@ def layout(w):
     for t,b in zip(top[:12],bot): k[t]=b;k[b]=t
     return k,top,bot
 T={}
-for l in open('../../../irish_ciphers_2026-12-14/elphin1921/transcription.txt'):
-    if l.startswith('E'): a,b=l.split('\t');T[a]=b.replace(' ','').strip()
+for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','transcription.txt'),encoding='utf-8'):
+    if l[:2] in ('E1','E2'): a,b=l.split('\t');T[a]=b.replace(' ','').strip()
 w=sys.argv[1] if len(sys.argv)>1 else 'ATHLONE'
 k,top,bot=layout(w);print(w,' '.join(top),'/',' '.join(bot))
 for n,c in T.items():

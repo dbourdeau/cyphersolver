@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "oxfords1921",
- "title": "Four British Army Playfair telegrams, Co. Tipperary, Feb and Dec 1921 (Oxfordshires to Killenaule, keyword HALCYON; Brig. Tipp to Cahir, square PAKSTER; Troops, Mullinahone, keyword YAPOCK): read in part",
+ "title": "Two British Army Playfair telegrams, Co. Tipperary, 11 and 14 Dec 1921 (Oxfordshires to Killenaule), keyword HALCYON: read in part",
  "documents": [
   {
    "id": "ie-ma-cp-05-02-01-p104-o1",
@@ -68,79 +68,13 @@
     "measured": true,
     "file": "transcription.txt"
    }
-  },
-  {
-   "id": "ie-ma-cp-05-02-01-p104-o4",
-   "read": "read in part",
-   "shelfmark": "Military Archives (Dublin), Collins Papers, IE-MA-CP-05-02-01, PDF p. 104, para. 5(4)",
-   "date": "Dec 1921",
-   "year": 1921,
-   "country": "Ireland",
-   "route": "Tipperary -> Cahir",
-   "places": {
-    "from": "Tipperary",
-    "to": "Cahir"
-   },
-   "language": "English",
-   "pages": 1,
-   "cleartext_in_document": "separate passages",
-   "plaintext": {
-    "location": [
-     "none"
-    ],
-    "source": "As O1."
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "https://www.militaryarchives.ie/uploads/MAC-002/IE_MA_CP_05_02_01.pdf#page=104",
-    "image_quality": "fair"
-   },
-   "length": {
-    "tokens": 54,
-    "unit": "letters",
-    "measured": true,
-    "file": "transcription.txt"
-   }
-  },
-  {
-   "id": "ie-ma-cp-05-02-12-p4-w2",
-   "read": "read in part",
-   "shelfmark": "Military Archives (Dublin), Collins Papers, IE-MA-CP-05-02-12, PDF p. 4 (archive no. IV), second message",
-   "date": "5 Feb 1921",
-   "year": 1921,
-   "country": "Ireland",
-   "route": "Mullinahone -> unknown",
-   "places": {
-    "from": "Mullinahone",
-    "to": "unknown"
-   },
-   "language": "English",
-   "pages": 1,
-   "cleartext_in_document": "separate passages",
-   "plaintext": {
-    "location": [
-     "none"
-    ],
-    "source": "Typed copy in the O/C East Waterford Brigade's letter to D/I Dublin of 7 Feb 1921; G.H.Q.'s note: \"Neither of above will work.\""
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "https://www.militaryarchives.ie/uploads/MAC-002/IE_MA_CP_05_02_12.pdf#page=4",
-    "image_quality": "good"
-   },
-   "length": {
-    "tokens": 82,
-    "unit": "letters",
-    "measured": true,
-    "file": "transcription.txt"
-   }
   }
  ],
  "system": {
   "types": [
    "polygraphic"
   ],
-  "summary": "Playfair, 5x5 squares, I=J: O1 and O2 from the keyword HALCYON (HALCY ONBDE FGIKM PQRST UVWXZ); O4 the square of PAKSTER (PAKST ERBCD FGHIL MNOQU VWXYZ, PALSTER's square with K and L exchanged); W2 from the keyword YAPOCK (YAPOC KBDEF GHILM NQRST UVWXZ).",
+  "summary": "Playfair, 5x5 square from the keyword HALCYON (HALCY ONBDE FGIKM PQRST UVWXZ), I=J; one key for both messages.",
   "symbol_kind": "letters",
   "distinct_symbols": 24,
   "homophones": {
@@ -161,7 +95,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "No reading in IE-MA-CP-05-02-01 or elsewhere known; Mulcahy (BMH WS 1468 p. 8) calls military Playfair almost impossible without the key. Not in the repository (14 Dec 2026). O4 and W2: no reading in the files or elsewhere known; W2 is not part of Brice Dudout's waterford1921 (PR #3131), which treats the police message on the same sheet (22 Dec 2026).",
+   "where": "No reading in IE-MA-CP-05-02-01 or elsewhere known; Mulcahy (BMH WS 1468 p. 8) calls military Playfair almost impossible without the key. Not in the repository (14 Dec 2026).",
    "found": "not found",
    "used": false
   },
@@ -170,7 +104,7 @@
   ],
   "attack": "ciphertext-only",
   "first_date": "2026-12-14",
-  "last_date": "2026-12-22",
+  "last_date": "2026-12-14",
   "human_role": "Andrew Beling chose the lane (Irish Military Archives) and set the rules (frozen plan, blind second transcription, controls, independent reading check); AI agents searched, transcribed, solved, checked and wrote up. No person has checked the reading.",
   "models": [
    "Claude Opus 5.5 (Anthropic), agents run by Andrew Beling"
@@ -224,110 +158,20 @@
    ],
    "what": "Each of the four garbled cipher pairs tried against every pair under the HALCYON square: for each exactly one pair gives the letters the sense needs (DO, UL, MD, VF), one letter from the copy (PO, HL, MP, YF).",
    "result": "partial"
-  },
-  {
-   "date": "2026-12-14",
-   "kind": "solver",
-   "technique": [
-    "exhaustive search",
-    "language-model scoring"
-   ],
-   "what": "O4 and W2 in the frozen plan (W2b: 'aaa' as three unknown letters, each typed gap one lost letter); the run stopped on the J bug at O4 before W2, so W2 was never run on 14 Dec. O4 with the fixed code: PALSTER, 0.33 above its best control: fragments (work/run_keyword_O4.txt).",
-   "result": "partial"
-  },
-  {
-   "date": "2026-12-14",
-   "kind": "solver",
-   "technique": [
-    "exhaustive search",
-    "language-model scoring"
-   ],
-   "what": "O4, two further frozen rounds (DigiCert stamps): PAKSTER best of 3,459,914 squares within three edits and two-word phrases, -4.963 vs best of 5 controls -5.914; filed as a miss, about 70% of letters in words against an 80% mark (work/o4/dec14_round4, dec14_round5).",
-   "result": "failed"
-  },
-  {
-   "date": "2026-12-22",
-   "kind": "verification",
-   "technique": [
-    "statistical test"
-   ],
-   "what": "Second look (not blind): O4 with one letter lost after BWNG through the same 3.46M-square family, 200 shuffles: PAKSTER -4.729, best shuffle -5.549, none at or above (work/o4/run_brigtipp_family.txt). Only a T after the G gives a word (work/o4/run_lost_letter_scan.txt).",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-22",
-   "kind": "solver",
-   "technique": [
-    "exhaustive search",
-    "language-model scoring"
-   ],
-   "what": "W2: every keyword square of a 261,640-word list on the second part (YAPOK first but under 3 of 200 controls), then a two-stage search (the best four words and every string within two edits, 16 placements of the lost letters): YAPOCK -5.203; 400 shuffles through the same two stages, best -6.139, none at or above (work/w2/).",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-22",
-   "kind": "verification",
-   "technique": [
-    "other"
-   ],
-   "what": "Blind reading check: one fresh AI reader, told only that the 30 strings were decipherment outputs of early twentieth-century English telegrams, most of them on scrambled input, was given O4, W2 and two other candidates (elphin1921, a Mitchelstown police message), two known-right decodes (O1 and Brice Dudout's waterford1921 W1) and 24 shuffled-search controls: O4 (95), W2 (92) and O1 (97) called genuine, no control; Mitchelstown rejected (work/blind_reader.md).",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-22",
-   "kind": "hypothesis",
-   "technique": [
-    "key matching"
-   ],
-   "what": "True keywords sought for O4 and W2: every word of the list and every ordered pair of 258 vocabulary words (places, regiments, military terms, our other Irish keywords): none gives a better square; no single exchange of two cells improves either square. PAKSTER is PALSTER's square with K and L exchanged; YAPOCK is an English word.",
-   "result": "partial"
-  },
-  {
-   "date": "2026-12-22",
-   "kind": "verification",
-   "technique": [
-    "other"
-   ],
-   "what": "O4 and W2 checked again on the page images: all letters as transcribed; W2's first letter is a Y (the mark inside it is the opening quotation mark retyped); 'aaa' in lower case; the gaps in 'L LBH' and 'CQL T' as typed.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-22",
-   "kind": "verification",
-   "technique": [
-    "exhaustive search",
-    "statistical test"
-   ],
-   "what": "Held-out parts (suggested by the independent cold check, rerun with our own code): on O4's first 28 letters alone PAKSTER scores -4.607, above all 229,520 word squares (best PALSTER -5.365) and all 200,000 random squares, and the unused rest reads 'hrs notice to move to eng..nd'; on W2's last 30 letters alone YAPOCK scores -4.900, above all word squares (best -5.515) and all 200,000 random squares, and the unused first 58 letters read 'cave search ... watch private smith ... one coy' (work/run_halves.txt). The squares were found on the whole texts.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-22",
-   "kind": "verification",
-   "technique": [
-    "other"
-   ],
-   "what": "Independent cold check by an AI agent of ours that did not build the package: own transcriptions from the archive PDFs (O4 54 and W2 82 letters agree), own decoder and 4-gram table, 3,000 shuffles each of letters and of pairs (O4 best -5.078 and -4.983 against -4.699; W2 -5.823 and -5.782 against -4.982); counts confirmed.",
-   "result": "worked"
   }
  ],
- "outcome": {
-  "validation": {
-   "date": "2026-12-15",
-   "verdict": "not applicable",
-   "notes": "Playfair digraph cipher: the key is a 5x5 square, not a value per sign, so the per-sign statistical test does not apply; the frozen keyword test beat 20 shuffled controls by 1.57 per quadgram (work/run_kcontrols_O1O2.txt)."
-  },
+ "outcome": {"validation": {"date": "2026-12-15", "verdict": "not applicable", "notes": "Playfair digraph cipher: the key is a 5x5 square, not a value per sign, so the per-sign statistical test does not apply; the frozen keyword test beat 20 shuffled controls by 1.57 per quadgram (work/run_kcontrols_O1O2.txt)."}, 
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "O1/O2: frozen dictionary search of Playfair keyword squares, beating 20 shuffled controls, and keyword-free annealing reaching the same square. O4: a search of 3.46 million squares near PALSTER (14 Dec), beating 200 shuffles through the same search (22 Dec). W2: a two-stage keyword and near-keyword search, beating 400 shuffles through the same search (22 Dec).",
+  "method_basis": "Frozen dictionary search of Playfair keyword squares, beating 20 shuffled controls, and keyword-free Playfair annealing on both messages together reaching the same square.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.717,
+  "fraction_read": 0.821,
   "fraction_read_method": "measured",
-  "fraction_read_source": "43/60 words come out of the keys unchanged (O1 15/18 with the place-name decrypting as Kilenfaule; O2 8/10; O4 10/14; W2 10/18); docs/_replay.py: 107/127 digraphs exact, 5 marked, 15 unread, 8 open units.",
+  "fraction_read_source": "23/28 words come out of key.txt unchanged (O1 15/18 with the place-name decrypting as Kilenfaule, the encipherer's spelling of Killenaule; holes rebels, who, likely; O2 8/10: 'you get' share one restored pair); docs/_replay.py: 58/62 digraphs exact, 4 marked, 1 open unit.",
   "first_break": true,
   "verification": [
    "matched control",
@@ -344,33 +188,13 @@
     "item": "O2 yo[ug]et",
     "blocker": "needs-physical-access",
     "detail": "one pair restored from the sense (YF in the copy for VF); same limitation"
-   },
-   {
-    "item": "O4 two words after 'all' (ramrunist), Eng[la]nd, closing letters",
-    "blocker": "needs-physical-access",
-    "detail": "a lost letter in BWNG (a T, placed by the decryption) and an unread stretch; only the I.R.A. typed copy survives"
-   },
-   {
-    "item": "W2 first part after 'cave search'",
-    "blocker": "needs-physical-access",
-    "detail": "a letter lost in KUES at an unsettled place and three letters the typist could not read ('aaa')"
-   },
-   {
-    "item": "W2 f after Smith, nu[mb]er, the pair after Coy, informat[io]n, closing letters",
-    "blocker": "needs-physical-access",
-    "detail": "lost or slipped letters in the copy (FF, the typed gaps)"
-   },
-   {
-    "item": "O4 and W2 keywords",
-    "blocker": "no-key-material",
-    "detail": "PAKSTER (PALSTER's square with K and L exchanged) and YAPOCK give the squares; no list of British Army keywords for 1921 is known"
    }
   ],
   "credits": [
    {
     "who": "ajbeling",
     "role": "new cipher with solution",
-    "note": "with AI agents: found in the Collins Papers, transcribed twice (once blind), Playfair key HALCYON recovered by a frozen dictionary search and by keyword-free annealing, read in part; O4: PAKSTER square found 14 Dec 2026 and set aside under the 80% rule, tested again 22 Dec 2026; W2: never run on 14 Dec, keyword YAPOCK found 22 Dec 2026",
+    "note": "with AI agents: found in the Collins Papers, transcribed twice (once blind), Playfair key HALCYON recovered by a frozen dictionary search and by keyword-free annealing, read in part",
     "date": "2026-12-14",
     "source": "pull request (this folder)"
    },
@@ -426,41 +250,9 @@
      "independent": true,
      "note": "PR review of #2296 (an AI agent for the maintainers, 14 Dec 2026): Re-applied key.txt (HALCYON) by playfair.py: decryption.txt is literal; replay 58/62 digraphs, 23/27 words exact, 4 marked restorations (PO/HL/MP/YF, one letter off each). Read as English sentences (Irish papers, rebels, de Valera; leave to manoeuvre over fields). Ciphertext compared with the Collins Papers PDF p. 104 figure for figure: identical; the 4 odd pairs are as typed. Re-read as sentences for the write-up (15 Dec 2026); replay rerun, four marked pairs."
     }
-   },
-   {
-    "doc": "ie-ma-cp-05-02-01-p104-o4",
-    "label": "O4, Brig. Tipp to Troops, Cahir, Dec 1921",
-    "transcription": "transcription.txt",
-    "decryption": "decryption.txt",
-    "reading": "reading.md",
-    "language": "en",
-    "state": "read in part",
-    "read_share": 0.714,
-    "floor_used": false,
-    "cipher_words": 14,
-    "holes": 4,
-    "summary": "All [... 2] held at seventy-two hours' notice to move to Eng[la]nd. (Brackets: two unread words, and two letters whose pair holds a letter lost in the copy.)"
-   },
-   {
-    "doc": "ie-ma-cp-05-02-12-p4-w2",
-    "label": "W2, Troops, Mullinahone, 5 Feb 1921",
-    "transcription": "transcription.txt",
-    "decryption": "decryption.txt",
-    "reading": "reading.md",
-    "language": "en",
-    "state": "read in part",
-    "read_share": 0.556,
-    "floor_used": false,
-    "cipher_words": 18,
-    "holes": 8,
-    "summary": "Cave search [... 3]. Watch Private Smith [..], nu[mb]er one Company. [Is] he giving away informat[io]n? (Brackets: unread words, and letters from pairs that hold a lost or slipped letter; [Is] is a suggestion for an unread pair. 10 of 18 words, a hole in every sentence.)"
    }
   ],
-  "key_file": [
-   "key.txt",
-   "key_O4.txt",
-   "key_W2.txt"
-  ],
+  "key_file": "key.txt",
   "provenance": "project"
  }
 }

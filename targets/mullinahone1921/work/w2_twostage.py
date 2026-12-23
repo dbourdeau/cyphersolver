@@ -1,4 +1,6 @@
-"""Two-stage W2 search on target and shuffles. usage: w2_twostage.py START N OUT"""
+"""Two-stage W2 search on target and shuffles. usage: python3 w2_twostage.py START N OUT
+(START -1 and N 1: the message itself; START 0 or more: shuffles with those seeds). Run in this folder; reads quad.bin and
+keys_pf.tsv (build_squares.py) and pf.py, which reads quadgrams.json."""
 import sys,random,itertools,numpy as np,pf
 A='ABCDEFGHIJKLMNOPQRSTUVWXYZ';T=np.fromfile('quad.bin',dtype=np.float32)
 parts=["YPXBXLPQAMLSOBPKUES","ZYFUZ","VPZFIAWRABSFTLMRMBUYFFDSYSFOCAL","LBHLWHUNPVPAGRECTICQL","TUZSTX"]
