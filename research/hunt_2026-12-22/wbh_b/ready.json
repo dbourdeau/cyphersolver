@@ -1,0 +1,1404 @@
+[
+ {
+  "counted": true,
+  "year": 1920,
+  "date": "24 April 1920 (received 6 May 1920 02:00)",
+  "title": "Chicherin to Litvinov in Copenhagen, cipher dispatch no. 1196, 24 April 1920",
+  "correspondents": "Georgy Chicherin to Maxim Litvinov",
+  "place": "Moscow → Copenhagen (radio, received by Polish stations)",
+  "language": "Russian probable, in Latin letters (inferred from the correspondents and from other dispatches of this family; this text not read)",
+  "region": "Scandinavia",
+  "period": "1901-1950",
+  "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.653, part 1, PDF 101,102, dispatch 1196, radio 893 w130, indicator 10525, station 10 log 659",
+  "folio_note": "Station 10 log 659, received 6/5-20 at 02:00; radio 893 w130, a Copenhagen series 'five hundred twenty…', indicator 10525 (so 525 letters, about 105 groups). Opens ugtn ahtnr tyard iufao lexst; ends ioiil stell rffeis oyalx.",
+  "cls": "C",
+  "status": "Open as far as checked. No reading in the volume, the project or print found.",
+  "why": "A complete Chicherin dispatch with its indicator, not deciphered in the volume or the project.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 3,
+  "score_note": "Complete text with letter count known.",
+  "verify": "Check for a second reception, then search the order with the 525-letter grid.",
+  "source": "Polish Military Historical Bureau (WBH), Central Military Archive, scans archived by the Wayback Machine",
+  "links": [
+   {
+    "label": "WBH I.301.8.653, part 1, PDF page 101",
+    "href": "https://web.archive.org/web/20200703161835id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_1.pdf#page=101"
+   },
+   {
+    "label": "WBH I.301.8.653, part 1, PDF page 102",
+    "href": "https://web.archive.org/web/20200703161835id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_1.pdf#page=102"
+   },
+   {
+    "label": "Documents of Soviet foreign policy, vol. II (entries for 1919-1920)",
+    "href": "https://docs.historyrussia.org/ru/nodes/283279-dokumenty?page=3"
+   },
+   {
+    "label": "Project ROSSIA column orders (targets/rossia1920/keys.json)",
+    "href": "https://github.com/dbourdeau/cyphersolver/blob/5149bdb2528/targets/rossia1920/keys.json"
+   },
+   {
+    "label": "Grajek, HistoCrypt 2021, Polish interception of Soviet radio",
+    "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=3"
+   }
+  ],
+  "seen": "image",
+  "access": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane wbh_b",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200703161835id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_1.pdf#page=101",
+    "extent": "PDF 101-102 viewed at 1,000 px and transcribed in full (about 100 groups); groups provisional.",
+    "cipher": "Opens ugtn(ñ) ahtnr tyard iufao lexst nadab. Ends sdevv eiyho ioiil stell rffeis oyalx."
+   },
+   "prior_art": {
+    "decode": "Series check: the local DECODE harvest has no record for I.301.8 (CAW), nor for the correspondents named.",
+    "tomokiyo": "Not checked for this message; the project's PRIOR_ART notes for this collection (targets/rossia1920, targets/kodst1920) record no Cryptiana item for it.",
+    "lasry": "Not checked for this message; no Lasry key for this collection is recorded in the project.",
+    "edition": "Soviet foreign policy documents II not checked text by text for this dispatch.",
+    "literature": "Web searches of 22 December 2026 on the Copenhagen radio traffic found no reading of this message; Grajek 2021 describes the interception in general terms."
+   },
+   "key_check": "Second reader, 22 December 2026: retested with a drift-fitting bigram scorer (order_test/second_reader/run2.py, 3 restarts each) against all 86 distinct column orders, with their inverses, held in any targets/*/key*.json (rossia1920, chicherin*, karakhan*, kopp*, violet*, lezhava*, moscow1920no356, kun1919, perekop1921 and others), compared with 170 shuffled-order controls; the control dispatch 87810 (radio 113) reads at 124 against a control maximum of 34. No order scores above the control maximum with Russian text for this message (best scores in order_test/second_reader/run_all.txt). The lane's earlier claim that its 20-order test would 'probably have shown' a held order is withdrawn: that test missed two dispatches of this file that the wider test reads (nos. 146 and 6060, now held). Transposition with an order not yet recovered.",
+   "duplicates": "Indicator 10525, radio 893 and dispatch 1196 searched in the catalogue, leads, lanes and targets: not found.",
+   "searches": [
+    {
+     "query": "known.py and catalogue/leads string search: I.301.8.640, 652, 653; Litvinov, Aralov, Frumkin, Karakhan; indicators and opening groups of each message",
+     "result": "Only this project's own entries for other messages of the same parts; the opening groups and indicator of this message not found."
+    },
+    {
+     "query": "Local DECODE harvest (research/catalogue_harvest/decode): I.301.8, CAW, Litvinov/Litwinow, Aralov",
+     "result": "No record."
+    }
+   ]
+  }
+ },
+ {
+  "counted": true,
+  "year": 1920,
+  "date": "24 January 1920 (received 26 January 03:20)",
+  "title": "Chicherin to Litvinov in Copenhagen, cipher dispatch no. 540, 24 January 1920, part 27710, beginning missing",
+  "correspondents": "Georgy Chicherin to Maxim Litvinov",
+  "place": "Moscow → Copenhagen (radio, received by Polish stations)",
+  "language": "Russian probable, in Latin letters (inferred from the correspondents and from other dispatches of this family; this text not read)",
+  "region": "Scandinavia",
+  "period": "1901-1950",
+  "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.653, part 1, PDF 123, dispatch 540, part 27710, station 11",
+  "folio_note": "Station 11, 26/I 03:20, one sheet, 'beginning missing'. 44 groups survive: ettis vniex sceuo dsoei zotvt … rreep oassi dovik 27710, 'twenty fourth january 1920 nr 540'. Distinct from the 75810 chain on pp. 122, 124-126 (no. 53).",
+  "cls": "C",
+  "status": "Open as far as checked. No reading in the volume, the project or print found.",
+  "why": "End part of a Chicherin dispatch, with its indicator, not deciphered anywhere in the project.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 3,
+  "score_note": "Indicator gives 710 letters; only about 220 letters survive here.",
+  "verify": "Look for the first part of no. 540 in parts 3, 4 and 6 of the file.",
+  "source": "Polish Military Historical Bureau (WBH), Central Military Archive, scans archived by the Wayback Machine",
+  "links": [
+   {
+    "label": "WBH I.301.8.653, part 1, PDF page 123",
+    "href": "https://web.archive.org/web/20200703161835id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_1.pdf#page=123"
+   },
+   {
+    "label": "Documents of Soviet foreign policy, vol. II (entries for 1919-1920)",
+    "href": "https://docs.historyrussia.org/ru/nodes/283279-dokumenty?page=3"
+   },
+   {
+    "label": "Project ROSSIA column orders (targets/rossia1920/keys.json)",
+    "href": "https://github.com/dbourdeau/cyphersolver/blob/5149bdb2528/targets/rossia1920/keys.json"
+   },
+   {
+    "label": "Grajek, HistoCrypt 2021, Polish interception of Soviet radio",
+    "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=3"
+   }
+  ],
+  "seen": "image",
+  "access": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane wbh_b",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200703161835id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_1.pdf#page=123",
+    "extent": "PDF 123 viewed at 1,000 px; transcribed in full.",
+    "cipher": "Opens ettis vniex sceuo dsoei zotvt mklrx. Ends ktsrk … etsar rreep oassi dovik 27710."
+   },
+   "prior_art": {
+    "decode": "Series check: the local DECODE harvest has no record for I.301.8 (CAW), nor for the correspondents named.",
+    "tomokiyo": "Not checked for this message; the project's PRIOR_ART notes for this collection (targets/rossia1920, targets/kodst1920) record no Cryptiana item for it.",
+    "lasry": "Not checked for this message; no Lasry key for this collection is recorded in the project.",
+    "edition": "Soviet foreign policy documents II not checked text by text for this dispatch.",
+    "literature": "Not searched for this message beyond the series check of 22 December 2026 (Chicherin-Litvinov radio and its interception), which found no published text."
+   },
+   "key_check": "Second reader, 22 December 2026: retested with a drift-fitting bigram scorer (order_test/second_reader/run2.py, 3 restarts each) against all 86 distinct column orders, with their inverses, held in any targets/*/key*.json (rossia1920, chicherin*, karakhan*, kopp*, violet*, lezhava*, moscow1920no356, kun1919, perekop1921 and others), compared with 170 shuffled-order controls; the control dispatch 87810 (radio 113) reads at 124 against a control maximum of 34. No order scores above the control maximum with Russian text for this message (best scores in order_test/second_reader/run_all.txt). The lane's earlier claim that its 20-order test would 'probably have shown' a held order is withdrawn: that test missed two dispatches of this file that the wider test reads (nos. 146 and 6060, now held). Transposition with an order not yet recovered.",
+   "duplicates": "Indicator 27710 and dispatch 540 searched in the catalogue, leads, lanes and targets: not found.",
+   "searches": [
+    {
+     "query": "known.py and catalogue/leads string search: I.301.8.640, 652, 653; Litvinov, Aralov, Frumkin, Karakhan; indicators and opening groups of each message",
+     "result": "Only this project's own entries for other messages of the same parts; the opening groups and indicator of this message not found."
+    },
+    {
+     "query": "Local DECODE harvest (research/catalogue_harvest/decode): I.301.8, CAW, Litvinov/Litwinow, Aralov",
+     "result": "No record."
+    }
+   ]
+  }
+ },
+ {
+  "counted": true,
+  "year": 1920,
+  "date": "9 February 1920 (received 10 February 03:30)",
+  "title": "Chicherin to Litvinov in Copenhagen, radio no. 152, series 190, 9 February 1920",
+  "correspondents": "Georgy Chicherin to Maxim Litvinov",
+  "place": "Moscow → Copenhagen (radio, received by Polish stations)",
+  "language": "Russian probable, in Latin letters (inferred from the correspondents and from other dispatches of this family; this text not read)",
+  "region": "Scandinavia",
+  "period": "1901-1950",
+  "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.653, part 2, PDF 18, radio 152, gr 212, series 190, station 9",
+  "folio_note": "Station 9, received 10/2 at 03:30; 'nr 152 w 7?21 (unclear) 9/2 gr 212', 'number one hundred ninety …'. One sheet of 63 groups; the end was not found in parts 1, 2 and 5 (p. 31 is a station 11 sheet dated 18/II, so not this radio). The header announces 212 groups, so about 149 are missing.",
+  "cls": "C",
+  "status": "Open as far as checked. No reading in the volume, the project or print found.",
+  "why": "A Chicherin-Litvinov transposition dispatch intercepted by the Polish radio stations, with no decipherment on the sheet, in the volume or in the project.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 3,
+  "score_note": "Same family as the ROSSIA dispatches the project has read with recovered orders.",
+  "verify": "Search other copies in parts 3, 4 and 6 of I.301.8.653 (not available to this lane), then recover the order.",
+  "source": "Polish Military Historical Bureau (WBH), Central Military Archive, scans archived by the Wayback Machine",
+  "links": [
+   {
+    "label": "WBH I.301.8.653, part 2, PDF page 18",
+    "href": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=18"
+   },
+   {
+    "label": "Documents of Soviet foreign policy, vol. II (entries for 1919-1920)",
+    "href": "https://docs.historyrussia.org/ru/nodes/283279-dokumenty?page=3"
+   },
+   {
+    "label": "Project ROSSIA column orders (targets/rossia1920/keys.json)",
+    "href": "https://github.com/dbourdeau/cyphersolver/blob/5149bdb2528/targets/rossia1920/keys.json"
+   },
+   {
+    "label": "Grajek, HistoCrypt 2021, Polish interception of Soviet radio",
+    "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=3"
+   }
+  ],
+  "seen": "image",
+  "access": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane wbh_b",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=18",
+    "extent": "PDF 18 viewed at 1,000 px; transcribed in full.",
+    "cipher": "Opens ingyt ipytd evnis atian nnolh ervsi. Ends amani apsad oniaa kigie nrfme iinoa khohn sgese kdiaa."
+   },
+   "prior_art": {
+    "decode": "Series check: the local DECODE harvest has no record for I.301.8 (CAW), nor for the correspondents named.",
+    "tomokiyo": "Not checked for this message; the project's PRIOR_ART notes for this collection (targets/rossia1920, targets/kodst1920) record no Cryptiana item for it.",
+    "lasry": "Not checked for this message; no Lasry key for this collection is recorded in the project.",
+    "edition": "Soviet foreign policy documents II not checked text by text for this dispatch.",
+    "literature": "Searched as a series on 22 December 2026 (Chicherin-Litvinov radio, Polish interception): background only, and no deciphered text of this message was found."
+   },
+   "key_check": "Second reader, 22 December 2026: retested with a drift-fitting bigram scorer (order_test/second_reader/run2.py, 3 restarts each) against all 86 distinct column orders, with their inverses, held in any targets/*/key*.json (rossia1920, chicherin*, karakhan*, kopp*, violet*, lezhava*, moscow1920no356, kun1919, perekop1921 and others), compared with 170 shuffled-order controls; the control dispatch 87810 (radio 113) reads at 124 against a control maximum of 34. No order scores above the control maximum with Russian text for this message (best scores in order_test/second_reader/run_all.txt). The lane's earlier claim that its 20-order test would 'probably have shown' a held order is withdrawn: that test missed two dispatches of this file that the wider test reads (nos. 146 and 6060, now held). Transposition with an order not yet recovered.",
+   "duplicates": "Indicator, dispatch number and opening groups searched in the catalogue, leads, other lanes and target notes: not found.",
+   "searches": [
+    {
+     "query": "known.py and catalogue/leads string search: I.301.8.640, 652, 653; Litvinov, Aralov, Frumkin, Karakhan; indicators and opening groups of each message",
+     "result": "Only this project's own entries for other messages of the same parts; the opening groups and indicator of this message not found."
+    },
+    {
+     "query": "Local DECODE harvest (research/catalogue_harvest/decode): I.301.8, CAW, Litvinov/Litwinow, Aralov",
+     "result": "No record."
+    }
+   ]
+  }
+ },
+ {
+  "counted": true,
+  "year": 1920,
+  "date": "20 February 1920 (received 22 February)",
+  "title": "Chicherin to Litvinov in Copenhagen, cipher dispatch no. 369, 20 February 1920, end",
+  "correspondents": "Georgy Chicherin to Maxim Litvinov",
+  "place": "Moscow → Copenhagen (radio, received by Polish stations)",
+  "language": "Russian probable, in Latin letters (inferred from the correspondents and from other dispatches of this family; this text not read)",
+  "region": "Scandinavia",
+  "period": "1901-1950",
+  "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.653, part 2, PDF 33, dispatch 369, station 10 log 50/V",
+  "folio_note": "Station 10, 22.2.20. The top of p. 33 holds the last five lines of a first reception (its beginning is not in part 2: p. 32 is a blank sheet with the NDWP stamp 20650); then Ldz 49/V, a clear German service message from msk; then Ldz 50/V, 'powtarzam końce telegr. nr 369', the repeated end: 56 groups, exobo lokha vgsoa baltc epgei … duvex semai eraem ravne, followed by the indicator words 'dvatz dewiat piat nol' and 'stop februari twenti 1920 nr 369 tchitcherin'.",
+  "cls": "C",
+  "status": "Open as far as checked. No reading in the volume, the project or print found.",
+  "why": "A Chicherin-Litvinov transposition dispatch intercepted by the Polish radio stations, with no decipherment on the sheet, in the volume or in the project.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 3,
+  "score_note": "Same family as the ROSSIA dispatches the project has read with recovered orders.",
+  "verify": "Search other copies in parts 3, 4 and 6 of I.301.8.653 (not available to this lane), then recover the order.",
+  "source": "Polish Military Historical Bureau (WBH), Central Military Archive, scans archived by the Wayback Machine",
+  "links": [
+   {
+    "label": "WBH I.301.8.653, part 2, PDF page 33",
+    "href": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=33"
+   },
+   {
+    "label": "Documents of Soviet foreign policy, vol. II (entries for 1919-1920)",
+    "href": "https://docs.historyrussia.org/ru/nodes/283279-dokumenty?page=3"
+   },
+   {
+    "label": "Project ROSSIA column orders (targets/rossia1920/keys.json)",
+    "href": "https://github.com/dbourdeau/cyphersolver/blob/5149bdb2528/targets/rossia1920/keys.json"
+   },
+   {
+    "label": "Grajek, HistoCrypt 2021, Polish interception of Soviet radio",
+    "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=3"
+   }
+  ],
+  "seen": "image",
+  "access": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane wbh_b",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=33",
+    "extent": "PDF 33 viewed at 1,000 px; repeated end transcribed.",
+    "cipher": "Opens exobo lokha vgsoa baltc epgei vooyd. Ends gectd rgama duvex semai eraem ravne (indicator words 'dewiat piat nol', 950)."
+   },
+   "prior_art": {
+    "decode": "Series check: the local DECODE harvest has no record for I.301.8 (CAW), nor for the correspondents named.",
+    "tomokiyo": "Not checked for this message; the project's PRIOR_ART notes for this collection (targets/rossia1920, targets/kodst1920) record no Cryptiana item for it.",
+    "lasry": "Not checked for this message; no Lasry key for this collection is recorded in the project.",
+    "edition": "Soviet foreign policy documents II not checked text by text for this dispatch.",
+    "literature": "Web searches of 22 December 2026 on the Copenhagen radio traffic found no reading of this message; Grajek 2021 describes the interception in general terms."
+   },
+   "key_check": "Second reader, 22 December 2026: retested with a drift-fitting bigram scorer (order_test/second_reader/run2.py, 3 restarts each) against all 86 distinct column orders, with their inverses, held in any targets/*/key*.json (rossia1920, chicherin*, karakhan*, kopp*, violet*, lezhava*, moscow1920no356, kun1919, perekop1921 and others), compared with 170 shuffled-order controls; the control dispatch 87810 (radio 113) reads at 124 against a control maximum of 34. No order scores above the control maximum with Russian text for this message (best scores in order_test/second_reader/run_all.txt). The lane's earlier claim that its 20-order test would 'probably have shown' a held order is withdrawn: that test missed two dispatches of this file that the wider test reads (nos. 146 and 6060, now held). Transposition with an order not yet recovered.",
+   "duplicates": "Indicator, dispatch number and opening groups searched in the catalogue, leads, other lanes and target notes: not found.",
+   "searches": [
+    {
+     "query": "known.py and catalogue/leads string search: I.301.8.640, 652, 653; Litvinov, Aralov, Frumkin, Karakhan; indicators and opening groups of each message",
+     "result": "Only this project's own entries for other messages of the same parts; the opening groups and indicator of this message not found."
+    },
+    {
+     "query": "Local DECODE harvest (research/catalogue_harvest/decode): I.301.8, CAW, Litvinov/Litwinow, Aralov",
+     "result": "No record."
+    }
+   ]
+  }
+ },
+ {
+  "counted": true,
+  "year": 1920,
+  "date": "17 January 1920 (received 18 January)",
+  "title": "Chicherin to Litvinov in Copenhagen, cipher dispatch no. 1090, 17 January 1920, part 81810",
+  "correspondents": "Georgy Chicherin to Maxim Litvinov",
+  "place": "Moscow → Copenhagen (radio, received by Polish stations)",
+  "language": "Russian probable, in Latin letters (inferred from the correspondents and from other dispatches of this family; this text not read)",
+  "region": "Scandinavia",
+  "period": "1901-1950",
+  "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.653, part 2, PDF 45,46, dispatch 1090, part 81810, station 11",
+  "folio_note": "Station 11, 18/I, two sheets; 'rd ok = 81810'. About 180 groups, several dotted gaps: odozu voamx roavu ibasv akpda … hsaar izuru osani olgpl 1891, 'seventeenth january 1920 stop nr 1090 chitcherin'.",
+  "cls": "C",
+  "status": "Open as far as checked. No reading in the volume, the project or print found.",
+  "why": "A Chicherin-Litvinov transposition dispatch intercepted by the Polish radio stations, with no decipherment on the sheet, in the volume or in the project.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 3,
+  "score_note": "Same family as the ROSSIA dispatches the project has read with recovered orders.",
+  "verify": "Search other copies in parts 3, 4 and 6 of I.301.8.653 (not available to this lane), then recover the order.",
+  "source": "Polish Military Historical Bureau (WBH), Central Military Archive, scans archived by the Wayback Machine",
+  "links": [
+   {
+    "label": "WBH I.301.8.653, part 2, PDF page 45",
+    "href": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=45"
+   },
+   {
+    "label": "WBH I.301.8.653, part 2, PDF page 46",
+    "href": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=46"
+   },
+   {
+    "label": "Documents of Soviet foreign policy, vol. II (entries for 1919-1920)",
+    "href": "https://docs.historyrussia.org/ru/nodes/283279-dokumenty?page=3"
+   },
+   {
+    "label": "Project ROSSIA column orders (targets/rossia1920/keys.json)",
+    "href": "https://github.com/dbourdeau/cyphersolver/blob/5149bdb2528/targets/rossia1920/keys.json"
+   },
+   {
+    "label": "Grajek, HistoCrypt 2021, Polish interception of Soviet radio",
+    "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=3"
+   }
+  ],
+  "seen": "image",
+  "access": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane wbh_b",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=45",
+    "extent": "PDF 45-46 viewed at 1,000 px; transcribed with gaps.",
+    "cipher": "Opens odozu voamx roavu ibasv akpda hekzz. Ends scivv adtia viute hsaar izuru osani olgpl 1891."
+   },
+   "prior_art": {
+    "decode": "Series check: the local DECODE harvest has no record for I.301.8 (CAW), nor for the correspondents named.",
+    "tomokiyo": "Not checked for this message; the project's PRIOR_ART notes for this collection (targets/rossia1920, targets/kodst1920) record no Cryptiana item for it.",
+    "lasry": "Not checked for this message; no Lasry key for this collection is recorded in the project.",
+    "edition": "Soviet foreign policy documents II not checked text by text for this dispatch.",
+    "literature": "Series check, not per message: web searches on 22 December 2026 for Chicherin's radio to Litvinov in Copenhagen in 1919-1920 and its Polish interception gave Grajek (HistoCrypt 2021) and background studies, no published text of this dispatch."
+   },
+   "key_check": "Second reader, 22 December 2026: retested with a drift-fitting bigram scorer (order_test/second_reader/run2.py, 3 restarts each) against all 86 distinct column orders, with their inverses, held in any targets/*/key*.json (rossia1920, chicherin*, karakhan*, kopp*, violet*, lezhava*, moscow1920no356, kun1919, perekop1921 and others), compared with 170 shuffled-order controls; the control dispatch 87810 (radio 113) reads at 124 against a control maximum of 34. No order scores above the control maximum with Russian text for this message (best scores in order_test/second_reader/run_all.txt). The lane's earlier claim that its 20-order test would 'probably have shown' a held order is withdrawn: that test missed two dispatches of this file that the wider test reads (nos. 146 and 6060, now held). Transposition with an order not yet recovered.",
+   "duplicates": "Indicator, dispatch number and opening groups searched in the catalogue, leads, other lanes and target notes: not found.",
+   "searches": [
+    {
+     "query": "known.py and catalogue/leads string search: I.301.8.640, 652, 653; Litvinov, Aralov, Frumkin, Karakhan; indicators and opening groups of each message",
+     "result": "Only this project's own entries for other messages of the same parts; the opening groups and indicator of this message not found."
+    },
+    {
+     "query": "Local DECODE harvest (research/catalogue_harvest/decode): I.301.8, CAW, Litvinov/Litwinow, Aralov",
+     "result": "No record."
+    }
+   ]
+  }
+ },
+ {
+  "counted": true,
+  "year": 1919,
+  "date": "9 December 1919 (received 06:45)",
+  "title": "Chicherin to Litvinov in Copenhagen, series 43, part 20368, 9 December 1919, broken off",
+  "correspondents": "Georgy Chicherin to Maxim Litvinov",
+  "place": "Moscow → Copenhagen (radio, received by Polish stations)",
+  "language": "Russian probable, in Latin letters (inferred from the correspondents and from other dispatches of this family; this text not read)",
+  "region": "Scandinavia",
+  "period": "1901-1950",
+  "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.653, part 2, PDF 65,66, series 43, part 20368, station 1 log 896",
+  "folio_note": "Station 1 log 896, 9/12 06:45; 'number forty three stop = 20368'. 68 groups, then 'st. ptg kept breaking off transmission'. Opens wmlek ppaem ieotu tolpx; ends ruweo iotma doxnp.",
+  "cls": "C",
+  "status": "Open as far as checked. No reading in the volume, the project or print found.",
+  "why": "A Chicherin-Litvinov transposition dispatch intercepted by the Polish radio stations, with no decipherment on the sheet, in the volume or in the project.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 3,
+  "score_note": "Same family as the ROSSIA dispatches the project has read with recovered orders.",
+  "verify": "Search other copies in parts 3, 4 and 6 of I.301.8.653 (not available to this lane), then recover the order.",
+  "source": "Polish Military Historical Bureau (WBH), Central Military Archive, scans archived by the Wayback Machine",
+  "links": [
+   {
+    "label": "WBH I.301.8.653, part 2, PDF page 65",
+    "href": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=65"
+   },
+   {
+    "label": "WBH I.301.8.653, part 2, PDF page 66",
+    "href": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=66"
+   },
+   {
+    "label": "Documents of Soviet foreign policy, vol. II (entries for 1919-1920)",
+    "href": "https://docs.historyrussia.org/ru/nodes/283279-dokumenty?page=3"
+   },
+   {
+    "label": "Project ROSSIA column orders (targets/rossia1920/keys.json)",
+    "href": "https://github.com/dbourdeau/cyphersolver/blob/5149bdb2528/targets/rossia1920/keys.json"
+   },
+   {
+    "label": "Grajek, HistoCrypt 2021, Polish interception of Soviet radio",
+    "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=3"
+   }
+  ],
+  "seen": "image",
+  "access": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane wbh_b",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=65",
+    "extent": "PDF 65-66 viewed at 1,000 px; transcribed in full.",
+    "cipher": "Opens wmlek ppaem ieotu tolpx ktatd usllx. Ends wekal omuie ruweo iotma doxnp."
+   },
+   "prior_art": {
+    "decode": "Series check: the local DECODE harvest has no record for I.301.8 (CAW), nor for the correspondents named.",
+    "tomokiyo": "Not checked for this message; the project's PRIOR_ART notes for this collection (targets/rossia1920, targets/kodst1920) record no Cryptiana item for it.",
+    "lasry": "Not checked for this message; no Lasry key for this collection is recorded in the project.",
+    "edition": "Soviet foreign policy documents II not checked text by text for this dispatch.",
+    "literature": "Searched as a series on 22 December 2026 (Chicherin-Litvinov radio, Polish interception): background only, and no deciphered text of this message was found."
+   },
+   "key_check": "Second reader, 22 December 2026: retested with a drift-fitting bigram scorer (order_test/second_reader/run2.py, 3 restarts each) against all 86 distinct column orders, with their inverses, held in any targets/*/key*.json (rossia1920, chicherin*, karakhan*, kopp*, violet*, lezhava*, moscow1920no356, kun1919, perekop1921 and others), compared with 170 shuffled-order controls; the control dispatch 87810 (radio 113) reads at 124 against a control maximum of 34. No order scores above the control maximum with Russian text for this message (best scores in order_test/second_reader/run_all.txt). The lane's earlier claim that its 20-order test would 'probably have shown' a held order is withdrawn: that test missed two dispatches of this file that the wider test reads (nos. 146 and 6060, now held). Transposition with an order not yet recovered.",
+   "duplicates": "Indicator, dispatch number and opening groups searched in the catalogue, leads, other lanes and target notes: not found.",
+   "searches": [
+    {
+     "query": "known.py and catalogue/leads string search: I.301.8.640, 652, 653; Litvinov, Aralov, Frumkin, Karakhan; indicators and opening groups of each message",
+     "result": "Only this project's own entries for other messages of the same parts; the opening groups and indicator of this message not found."
+    },
+    {
+     "query": "Local DECODE harvest (research/catalogue_harvest/decode): I.301.8, CAW, Litvinov/Litwinow, Aralov",
+     "result": "No record."
+    }
+   ]
+  }
+ },
+ {
+  "counted": true,
+  "year": 1920,
+  "date": "10 March 1920 (received 28 March 15:10)",
+  "title": "Chicherin to Litvinov in Copenhagen, cipher dispatch no. 746, 10 March 1920, part 19710",
+  "correspondents": "Georgy Chicherin to Maxim Litvinov",
+  "place": "Moscow → Copenhagen (radio, received by Polish stations)",
+  "language": "Russian probable, in Latin letters (inferred from the correspondents and from other dispatches of this family; this text not read)",
+  "region": "Scandinavia",
+  "period": "1901-1950",
+  "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.653, part 2, PDF 81,82, dispatch 746, part 19710, station 10 log 356",
+  "folio_note": "Station 10 log 356, 28/3-20 15:10. Indicator 19710 gives 710 letters, but only 91 groups are on the two sheets, so about 51 groups are missing. Opens reydl ouiia dasok ttozs tnbve; ends emusn edirj mdhxe opuat. Service header '= hr rd rp all i hr tree allagn ='.",
+  "cls": "C",
+  "status": "Open as far as checked. No reading in the volume, the project or print found.",
+  "why": "A Chicherin-Litvinov transposition dispatch intercepted by the Polish radio stations, with no decipherment on the sheet, in the volume or in the project.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 3,
+  "score_note": "Same family as the ROSSIA dispatches the project has read with recovered orders.",
+  "verify": "Search other copies in parts 3, 4 and 6 of I.301.8.653 (not available to this lane), then recover the order.",
+  "source": "Polish Military Historical Bureau (WBH), Central Military Archive, scans archived by the Wayback Machine",
+  "links": [
+   {
+    "label": "WBH I.301.8.653, part 2, PDF page 81",
+    "href": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=81"
+   },
+   {
+    "label": "WBH I.301.8.653, part 2, PDF page 82",
+    "href": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=82"
+   },
+   {
+    "label": "Documents of Soviet foreign policy, vol. II (entries for 1919-1920)",
+    "href": "https://docs.historyrussia.org/ru/nodes/283279-dokumenty?page=3"
+   },
+   {
+    "label": "Project ROSSIA column orders (targets/rossia1920/keys.json)",
+    "href": "https://github.com/dbourdeau/cyphersolver/blob/5149bdb2528/targets/rossia1920/keys.json"
+   },
+   {
+    "label": "Grajek, HistoCrypt 2021, Polish interception of Soviet radio",
+    "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=3"
+   }
+  ],
+  "seen": "image",
+  "access": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane wbh_b",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=81",
+    "extent": "PDF 81-82 viewed at 1,000 px; transcribed in full.",
+    "cipher": "Opens reydl ouiia dasok ttozs tnbve diooe. Ends ibute emusn edirj mdhxe opuat."
+   },
+   "prior_art": {
+    "decode": "Series check: the local DECODE harvest has no record for I.301.8 (CAW), nor for the correspondents named.",
+    "tomokiyo": "Not checked for this message; the project's PRIOR_ART notes for this collection (targets/rossia1920, targets/kodst1920) record no Cryptiana item for it.",
+    "lasry": "Not checked for this message; no Lasry key for this collection is recorded in the project.",
+    "edition": "Soviet foreign policy documents II not checked text by text for this dispatch.",
+    "literature": "Web searches of 22 December 2026 on the Copenhagen radio traffic found no reading of this message; Grajek 2021 describes the interception in general terms."
+   },
+   "key_check": "Second reader, 22 December 2026: retested with a drift-fitting bigram scorer (order_test/second_reader/run2.py, 3 restarts each) against all 86 distinct column orders, with their inverses, held in any targets/*/key*.json (rossia1920, chicherin*, karakhan*, kopp*, violet*, lezhava*, moscow1920no356, kun1919, perekop1921 and others), compared with 170 shuffled-order controls; the control dispatch 87810 (radio 113) reads at 124 against a control maximum of 34. No order scores above the control maximum with Russian text for this message (best scores in order_test/second_reader/run_all.txt). The lane's earlier claim that its 20-order test would 'probably have shown' a held order is withdrawn: that test missed two dispatches of this file that the wider test reads (nos. 146 and 6060, now held). Transposition with an order not yet recovered.",
+   "duplicates": "Indicator, dispatch number and opening groups searched in the catalogue, leads, other lanes and target notes: not found.",
+   "searches": [
+    {
+     "query": "known.py and catalogue/leads string search: I.301.8.640, 652, 653; Litvinov, Aralov, Frumkin, Karakhan; indicators and opening groups of each message",
+     "result": "Only this project's own entries for other messages of the same parts; the opening groups and indicator of this message not found."
+    },
+    {
+     "query": "Local DECODE harvest (research/catalogue_harvest/decode): I.301.8, CAW, Litvinov/Litwinow, Aralov",
+     "result": "No record."
+    }
+   ]
+  }
+ },
+ {
+  "counted": true,
+  "year": 1920,
+  "date": "July 1920 (radio of 11 July, received 12 July)",
+  "title": "Chicherin to Litvinov in Copenhagen, cipher dispatch no. 374, July 1920, part 73823",
+  "correspondents": "Georgy Chicherin to Maxim Litvinov",
+  "place": "Moscow → Copenhagen (radio, received by Polish stations)",
+  "language": "Russian probable, in Latin letters (inferred from the correspondents and from other dispatches of this family; this text not read)",
+  "region": "Scandinavia",
+  "period": "1901-1950",
+  "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.653, part 2, PDF 87,88, dispatch 374, radio 86 w189, series 998, station 10 log 986",
+  "folio_note": "Station 10 log 986, 12/7; 'radio 86 w189 11/7', series 998, indicator 73823 (823 letters). About 165 groups: zitco (or nitco) yotgd erete niorz sstna … tntts znrai opadl xti (read 'tnts zwai' on the sheet), 'tents july 1920 nr 374'.",
+  "cls": "C",
+  "status": "Open as far as checked. No reading in the volume, the project or print found.",
+  "why": "A Chicherin-Litvinov transposition dispatch intercepted by the Polish radio stations, with no decipherment on the sheet, in the volume or in the project.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 3,
+  "score_note": "Same family as the ROSSIA dispatches the project has read with recovered orders.",
+  "verify": "Search other copies in parts 3, 4 and 6 of I.301.8.653 (not available to this lane), then recover the order.",
+  "source": "Polish Military Historical Bureau (WBH), Central Military Archive, scans archived by the Wayback Machine",
+  "links": [
+   {
+    "label": "WBH I.301.8.653, part 2, PDF page 87",
+    "href": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=87"
+   },
+   {
+    "label": "WBH I.301.8.653, part 2, PDF page 88",
+    "href": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=88"
+   },
+   {
+    "label": "Documents of Soviet foreign policy, vol. II (entries for 1919-1920)",
+    "href": "https://docs.historyrussia.org/ru/nodes/283279-dokumenty?page=3"
+   },
+   {
+    "label": "Project ROSSIA column orders (targets/rossia1920/keys.json)",
+    "href": "https://github.com/dbourdeau/cyphersolver/blob/5149bdb2528/targets/rossia1920/keys.json"
+   },
+   {
+    "label": "Grajek, HistoCrypt 2021, Polish interception of Soviet radio",
+    "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=3"
+   }
+  ],
+  "seen": "image",
+  "access": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane wbh_b",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=87",
+    "extent": "PDF 87-88 viewed at 1,000 px; transcribed in full.",
+    "cipher": "Opens zitco yotgd erete niorz sstna onoin. Ends aosgo elksa tntts znrai opadl xti."
+   },
+   "prior_art": {
+    "decode": "Series check: the local DECODE harvest has no record for I.301.8 (CAW), nor for the correspondents named.",
+    "tomokiyo": "Not checked for this message; the project's PRIOR_ART notes for this collection (targets/rossia1920, targets/kodst1920) record no Cryptiana item for it.",
+    "lasry": "Not checked for this message; no Lasry key for this collection is recorded in the project.",
+    "edition": "Soviet foreign policy documents II not checked text by text for this dispatch.",
+    "literature": "Series check, not per message: web searches on 22 December 2026 for Chicherin's radio to Litvinov in Copenhagen in 1919-1920 and its Polish interception gave Grajek (HistoCrypt 2021) and background studies, no published text of this dispatch."
+   },
+   "key_check": "Second reader, 22 December 2026: retested with a drift-fitting bigram scorer (order_test/second_reader/run2.py, 3 restarts each) against all 86 distinct column orders, with their inverses, held in any targets/*/key*.json (rossia1920, chicherin*, karakhan*, kopp*, violet*, lezhava*, moscow1920no356, kun1919, perekop1921 and others), compared with 170 shuffled-order controls; the control dispatch 87810 (radio 113) reads at 124 against a control maximum of 34. No order scores above the control maximum with Russian text for this message (best scores in order_test/second_reader/run_all.txt). The lane's earlier claim that its 20-order test would 'probably have shown' a held order is withdrawn: that test missed two dispatches of this file that the wider test reads (nos. 146 and 6060, now held). Transposition with an order not yet recovered.",
+   "duplicates": "Indicator, dispatch number and opening groups searched in the catalogue, leads, other lanes and target notes: not found.",
+   "searches": [
+    {
+     "query": "known.py and catalogue/leads string search: I.301.8.640, 652, 653; Litvinov, Aralov, Frumkin, Karakhan; indicators and opening groups of each message",
+     "result": "Only this project's own entries for other messages of the same parts; the opening groups and indicator of this message not found."
+    },
+    {
+     "query": "Local DECODE harvest (research/catalogue_harvest/decode): I.301.8, CAW, Litvinov/Litwinow, Aralov",
+     "result": "No record."
+    }
+   ]
+  }
+ },
+ {
+  "counted": true,
+  "year": 1920,
+  "date": "18 April 1920 (radio)",
+  "title": "Chicherin to Litvinov in Copenhagen, ROSSIA series 543, part 26945, 18 April 1920, end missing",
+  "correspondents": "Georgy Chicherin to Maxim Litvinov",
+  "place": "Moscow → Copenhagen (radio, received by Polish stations)",
+  "language": "Russian probable, in Latin letters (inferred from the correspondents and from other dispatches of this family; this text not read)",
+  "region": "Scandinavia",
+  "period": "1901-1950",
+  "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.653, part 2, PDF 103,104,27, ROSSIA series 543, part 26945, radio 841 w215, Lwów log 356",
+  "folio_note": "Lwów log 356; 'radio 841 w215 18/4', ROSSIA, series 543, indicator 26945 (945 letters). About 76 groups on pp. 103-104, several dotted gaps; p. 27 is another copy of the same sheet. End missing. Opens lnion iovri ntylp vvtrr okogi; last groups seen yhuki cande koego vmmen.",
+  "cls": "C",
+  "status": "Open as far as checked. No reading in the volume, the project or print found.",
+  "why": "A Chicherin-Litvinov transposition dispatch intercepted by the Polish radio stations, with no decipherment on the sheet, in the volume or in the project.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 3,
+  "score_note": "Same family as the ROSSIA dispatches the project has read with recovered orders.",
+  "verify": "Search other copies in parts 3, 4 and 6 of I.301.8.653 (not available to this lane), then recover the order.",
+  "source": "Polish Military Historical Bureau (WBH), Central Military Archive, scans archived by the Wayback Machine",
+  "links": [
+   {
+    "label": "WBH I.301.8.653, part 2, PDF page 103",
+    "href": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=103"
+   },
+   {
+    "label": "WBH I.301.8.653, part 2, PDF page 104",
+    "href": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=104"
+   },
+   {
+    "label": "WBH I.301.8.653, part 2, PDF page 27",
+    "href": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=27"
+   },
+   {
+    "label": "Documents of Soviet foreign policy, vol. II (entries for 1919-1920)",
+    "href": "https://docs.historyrussia.org/ru/nodes/283279-dokumenty?page=3"
+   },
+   {
+    "label": "Project ROSSIA column orders (targets/rossia1920/keys.json)",
+    "href": "https://github.com/dbourdeau/cyphersolver/blob/5149bdb2528/targets/rossia1920/keys.json"
+   },
+   {
+    "label": "Grajek, HistoCrypt 2021, Polish interception of Soviet radio",
+    "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=3"
+   }
+  ],
+  "seen": "image",
+  "access": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane wbh_b",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=103",
+    "extent": "PDF 103-104 and 27 viewed at 1,000 px; transcribed with gaps.",
+    "cipher": "Opens lnion iovri ntylp vvtrr okogi lsenf. Last groups seen seorc yhuki cande koego vmmen."
+   },
+   "prior_art": {
+    "decode": "Series check: the local DECODE harvest has no record for I.301.8 (CAW), nor for the correspondents named.",
+    "tomokiyo": "Not checked for this message; the project's PRIOR_ART notes for this collection (targets/rossia1920, targets/kodst1920) record no Cryptiana item for it.",
+    "lasry": "Not checked for this message; no Lasry key for this collection is recorded in the project.",
+    "edition": "Soviet foreign policy documents II not checked text by text for this dispatch.",
+    "literature": "Searched as a series on 22 December 2026 (Chicherin-Litvinov radio, Polish interception): background only, and no deciphered text of this message was found."
+   },
+   "key_check": "Second reader, 22 December 2026: retested with a drift-fitting bigram scorer (order_test/second_reader/run2.py, 3 restarts each) against all 86 distinct column orders, with their inverses, held in any targets/*/key*.json (rossia1920, chicherin*, karakhan*, kopp*, violet*, lezhava*, moscow1920no356, kun1919, perekop1921 and others), compared with 170 shuffled-order controls; the control dispatch 87810 (radio 113) reads at 124 against a control maximum of 34. No order scores above the control maximum with Russian text for this message (best scores in order_test/second_reader/run_all.txt). The lane's earlier claim that its 20-order test would 'probably have shown' a held order is withdrawn: that test missed two dispatches of this file that the wider test reads (nos. 146 and 6060, now held). Transposition with an order not yet recovered.",
+   "duplicates": "Indicator, dispatch number and opening groups searched in the catalogue, leads, other lanes and target notes: not found.",
+   "searches": [
+    {
+     "query": "known.py and catalogue/leads string search: I.301.8.640, 652, 653; Litvinov, Aralov, Frumkin, Karakhan; indicators and opening groups of each message",
+     "result": "Only this project's own entries for other messages of the same parts; the opening groups and indicator of this message not found."
+    },
+    {
+     "query": "Local DECODE harvest (research/catalogue_harvest/decode): I.301.8, CAW, Litvinov/Litwinow, Aralov",
+     "result": "No record."
+    }
+   ]
+  }
+ },
+ {
+  "counted": true,
+  "year": 1920,
+  "date": "19 April 1920",
+  "title": "Chicherin to Litvinov in Copenhagen, dispatch no. 132 (or 1132), 19 April 1920, last part",
+  "correspondents": "Georgy Chicherin to Maxim Litvinov",
+  "place": "Moscow → Copenhagen (radio, received by Polish stations)",
+  "language": "Russian probable, in Latin letters (inferred from the correspondents and from other dispatches of this family; this text not read)",
+  "region": "Scandinavia",
+  "period": "1901-1950",
+  "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.653, part 2, PDF 98, dispatch 132 or 1132, indicator 21856",
+  "folio_note": "One ruled sheet, the last part of a dispatch: 94 groups, then '21856 19 april 1920 # 132 = tchitcherin'. The beginning is not on pp. 96-97, which hold ROSSIA 08967 (catalogue 10618). The sheet reads 'N 132'; 1132 is an inference from the neighbouring nos. 1123-1141 of 19 April.",
+  "cls": "C",
+  "status": "Open as far as checked. No reading in the volume, the project or print found.",
+  "why": "A Chicherin-Litvinov transposition dispatch intercepted by the Polish radio stations, with no decipherment on the sheet, in the volume or in the project.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 3,
+  "score_note": "Same family as the ROSSIA dispatches the project has read with recovered orders.",
+  "verify": "Search other copies in parts 3, 4 and 6 of I.301.8.653 (not available to this lane), then recover the order.",
+  "source": "Polish Military Historical Bureau (WBH), Central Military Archive, scans archived by the Wayback Machine",
+  "links": [
+   {
+    "label": "WBH I.301.8.653, part 2, PDF page 98",
+    "href": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=98"
+   },
+   {
+    "label": "Documents of Soviet foreign policy, vol. II (entries for 1919-1920)",
+    "href": "https://docs.historyrussia.org/ru/nodes/283279-dokumenty?page=3"
+   },
+   {
+    "label": "Project ROSSIA column orders (targets/rossia1920/keys.json)",
+    "href": "https://github.com/dbourdeau/cyphersolver/blob/5149bdb2528/targets/rossia1920/keys.json"
+   },
+   {
+    "label": "Grajek, HistoCrypt 2021, Polish interception of Soviet radio",
+    "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=3"
+   }
+  ],
+  "seen": "image",
+  "access": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane wbh_b",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=98",
+    "extent": "PDF 98 viewed at 1,000 px; transcribed in full.",
+    "cipher": "Opens vvokv iante thimi aeksi jectm. Ends dyysz yeslah hksvs kaerg iauso 21856."
+   },
+   "prior_art": {
+    "decode": "Series check: the local DECODE harvest has no record for I.301.8 (CAW), nor for the correspondents named.",
+    "tomokiyo": "Not checked for this message; the project's PRIOR_ART notes for this collection (targets/rossia1920, targets/kodst1920) record no Cryptiana item for it.",
+    "lasry": "Not checked for this message; no Lasry key for this collection is recorded in the project.",
+    "edition": "Soviet foreign policy documents II not checked text by text for this dispatch.",
+    "literature": "Web searches of 22 December 2026 on the Copenhagen radio traffic found no reading of this message; Grajek 2021 describes the interception in general terms."
+   },
+   "key_check": "Second reader, 22 December 2026: retested with a drift-fitting bigram scorer (order_test/second_reader/run2.py, 3 restarts each) against all 86 distinct column orders, with their inverses, held in any targets/*/key*.json (rossia1920, chicherin*, karakhan*, kopp*, violet*, lezhava*, moscow1920no356, kun1919, perekop1921 and others), compared with 170 shuffled-order controls; the control dispatch 87810 (radio 113) reads at 124 against a control maximum of 34. No order scores above the control maximum with Russian text for this message (best scores in order_test/second_reader/run_all.txt). The lane's earlier claim that its 20-order test would 'probably have shown' a held order is withdrawn: that test missed two dispatches of this file that the wider test reads (nos. 146 and 6060, now held). Transposition with an order not yet recovered.",
+   "duplicates": "Indicator, dispatch number and opening groups searched in the catalogue, leads, other lanes and target notes: not found.",
+   "searches": [
+    {
+     "query": "known.py and catalogue/leads string search: I.301.8.640, 652, 653; Litvinov, Aralov, Frumkin, Karakhan; indicators and opening groups of each message",
+     "result": "Only this project's own entries for other messages of the same parts; the opening groups and indicator of this message not found."
+    },
+    {
+     "query": "Local DECODE harvest (research/catalogue_harvest/decode): I.301.8, CAW, Litvinov/Litwinow, Aralov",
+     "result": "No record."
+    }
+   ]
+  }
+ },
+ {
+  "counted": true,
+  "year": 1921,
+  "date": "6 April, year not stated (1921 or 1922; received 10 April 12:05)",
+  "title": "Odessa to Chicherin in Moscow, copy to Rakovsky in Kharkov, radio no. 275, 'MINERVA', 6 April",
+  "correspondents": "Odessa (signature read 'Auskij'?) to Georgy Chicherin (NKID), copy to Khristian Rakovsky",
+  "place": "Odessa → Moscow and Kharkov",
+  "language": "Russian probable (inferred from the correspondents; not tested); a letter substitution, not the transposition of the Copenhagen traffic",
+  "region": "Other",
+  "period": "1901-1950",
+  "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.653, part 1, PDF 62,63,64, radio 275, MSK de SEW, station 21 log 827",
+  "folio_note": "Station 21 log 827, received 10/4 12:05 by kpr Różanowski; 'Msk de Sew - dobryj den - SS msk de Odessy 0730 / nr 275 le 6/4 15.55 Moskwa narod. kom. inostr. del. Čičerinu kopiq Harkow pred. sovet nar. koma. Rakowskomu minerva'. Three sheets, about 230 groups; p. 63 notes some groups lost when the accumulator was changed. Opens nlopt naschv ktvke bblxf tietr; ends … maung bcrphb olott, 'nr le 17 Auskij'. The stamp '827 – 10/IV 21' may give the year 1921; not established.",
+  "cls": "C",
+  "status": "Open as far as checked. No reading in the volume, the project or print found.",
+  "why": "A Soviet letter-cipher telegram from Odessa to the foreign commissariat with a named system (MINERVA), not catalogued and not deciphered.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 3,
+  "score_note": "System word given; other MINERVA traffic, if any, could be compared.",
+  "verify": "Search the project and the file for other MINERVA messages before claiming a system.",
+  "source": "Polish Military Historical Bureau (WBH), Central Military Archive, scans archived by the Wayback Machine",
+  "links": [
+   {
+    "label": "WBH I.301.8.653, part 1, PDF page 62",
+    "href": "https://web.archive.org/web/20200703161835id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_1.pdf#page=62"
+   },
+   {
+    "label": "WBH I.301.8.653, part 1, PDF page 63",
+    "href": "https://web.archive.org/web/20200703161835id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_1.pdf#page=63"
+   },
+   {
+    "label": "WBH I.301.8.653, part 1, PDF page 64",
+    "href": "https://web.archive.org/web/20200703161835id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_1.pdf#page=64"
+   },
+   {
+    "label": "Grajek, HistoCrypt 2021, Polish interception of Soviet radio",
+    "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=3"
+   }
+  ],
+  "seen": "image",
+  "access": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane wbh_b",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200703161835id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_1.pdf#page=62",
+    "extent": "PDF 62-64 viewed on page images at 520 px; groups provisional.",
+    "cipher": "Opens nlopt (nlgpt?) naschv ktvke bblxf tietr umvuk. Ends … otakl gdeiv … maung bcrphb olott."
+   },
+   "prior_art": {
+    "decode": "Series check: the local DECODE harvest has no record for I.301.8 (CAW), nor for the correspondents named.",
+    "tomokiyo": "Not checked for this message; the project's PRIOR_ART notes for this collection (targets/rossia1920, targets/kodst1920) record no Cryptiana item for it.",
+    "lasry": "Not checked for this message; no Lasry key for this collection is recorded in the project.",
+    "edition": "Not searched in DVP IV/V.",
+    "literature": "Not searched for this message beyond the series check of 22 December 2026 (Grajek 2021 and background studies of Polish interception)."
+   },
+   "key_check": "No key for a MINERVA system is held in the project; none tried.",
+   "duplicates": "Radio 275, MINERVA and the opening groups searched in the catalogue, leads, lanes and targets: not found.",
+   "searches": [
+    {
+     "query": "known.py and catalogue/leads string search: I.301.8.640, 652, 653; Litvinov, Aralov, Frumkin, Karakhan; indicators and opening groups of each message",
+     "result": "Only this project's own entries for other messages of the same parts; the opening groups and indicator of this message not found."
+    },
+    {
+     "query": "Local DECODE harvest (research/catalogue_harvest/decode): I.301.8, CAW, Litvinov/Litwinow, Aralov",
+     "result": "No record."
+    }
+   ]
+  }
+ },
+ {
+  "counted": true,
+  "year": 1921,
+  "date": "22 June (year inferred 1921)",
+  "title": "Kozlowski to Karakhan in Moscow, radio no. 398, 22 June (1921), five-figure cipher",
+  "correspondents": "Kozlowski (Soviet representative abroad) to Lev Karakhan",
+  "place": "Not established → Moscow (call sign 'ar ss')",
+  "language": "Russian probable (inferred from the correspondents; not tested)",
+  "region": "Other",
+  "period": "1901-1950",
+  "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.653, part 1, PDF 105, radio 398 w46, signed Kozlowski",
+  "folio_note": "Above the groups, the end of a clear Russian message in Latin letters (an American journalist, 21 June, 7546, signed Koslowski). Then 'ar ss nr 398 w 46 le 22 a 11 = karachan moskau ='; 41 five-figure groups: 12072 80957 02718 12817 04254 … 30020 08167 98765 04074 92738, then '21/6 r 100 = Koslowski'. Year inferred 1921 from the file.",
+  "cls": "C",
+  "status": "Open as far as checked. No reading in the volume, the project or print found.",
+  "why": "A five-figure Soviet diplomatic telegram to the deputy commissar, not catalogued and with no decipherment found.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 4,
+  "score_note": "Short, five-figure; reading needs the system.",
+  "verify": "Identify Kozlowski's post and compare with other five-figure Soviet traffic of 1921 in the file.",
+  "source": "Polish Military Historical Bureau (WBH), Central Military Archive, scans archived by the Wayback Machine",
+  "links": [
+   {
+    "label": "WBH I.301.8.653, part 1, PDF page 105",
+    "href": "https://web.archive.org/web/20200703161835id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_1.pdf#page=105"
+   },
+   {
+    "label": "Grajek, HistoCrypt 2021, Polish interception of Soviet radio",
+    "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=3"
+   }
+  ],
+  "seen": "image",
+  "access": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane wbh_b",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200703161835id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_1.pdf#page=105",
+    "extent": "PDF 105 viewed at 520 px; groups provisional.",
+    "cipher": "Opens 12072 80957 02718 12817 04254. Ends 30020 08167 98765 04074 92738."
+   },
+   "prior_art": {
+    "decode": "Series check: the local DECODE harvest has no record for I.301.8 (CAW), nor for the correspondents named.",
+    "tomokiyo": "Not checked for this message; the project's PRIOR_ART notes for this collection (targets/rossia1920, targets/kodst1920) record no Cryptiana item for it.",
+    "lasry": "Not checked for this message; no Lasry key for this collection is recorded in the project.",
+    "edition": "Not searched in DVP IV.",
+    "literature": "One web search of 22 December 2026 ('Kozlowski Karakhan radiogram cipher June 1921 intercepted Polish radio') found nothing on this telegram."
+   },
+   "key_check": "No key held for this five-figure system; none tried.",
+   "duplicates": "Radio 398, 'nr 100' and the opening groups searched in the catalogue, leads, lanes and targets: not found.",
+   "searches": [
+    {
+     "query": "known.py and catalogue/leads string search: I.301.8.640, 652, 653; Litvinov, Aralov, Frumkin, Karakhan; indicators and opening groups of each message",
+     "result": "Only this project's own entries for other messages of the same parts; the opening groups and indicator of this message not found."
+    },
+    {
+     "query": "Local DECODE harvest (research/catalogue_harvest/decode): I.301.8, CAW, Litvinov/Litwinow, Aralov",
+     "result": "No record."
+    },
+    {
+     "query": "Kozlowski Karakhan radiogram cipher June 1921 intercepted Polish radio",
+     "result": "Background on Polish radio intelligence only."
+    }
+   ]
+  }
+ },
+ {
+  "counted": true,
+  "year": 1921,
+  "date": "6 May, year not stated (1921 probable)",
+  "title": "Pera (Constantinople) to Frumkin at the trade commissariat, Moscow, cipher telegram no. 5, 6 May",
+  "correspondents": "Soviet trade mission at Pera to Moisei Frumkin, People's Commissariat of Foreign Trade",
+  "place": "Constantinople (Pera) → Moscow",
+  "language": "Russian probable (inferred from the correspondents; not tested)",
+  "region": "Other",
+  "period": "1901-1950",
+  "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 1, PDF 12, Pera 679, telegram no. 5 to Narkomvneshtorg (Frumkin)",
+  "folio_note": "Typed telegram, Pera 679, 6/5, to Narkomvneshtorg Frumkin, Moscow, no. 5; about 78 five-figure groups; closing words 'shestoe maia nomer 2634/3' and a cipher signature. Opens 54130 20810 (or 20840) 31812 91223 61233; ends 90734 98453 27416 98506.",
+  "cls": "C",
+  "status": "Open as far as checked. No reading in the volume, the project or print found.",
+  "why": "A Soviet trade telegram from Constantinople in five-figure groups, filed among the Polish General Staff telegrams, not catalogued and not deciphered.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 4,
+  "score_note": "Year not stated; the Constantinople trade of May 1921 (Lenin's letters to Frumkin, June 1921) is the context.",
+  "verify": "Fix the year from the file order and look for other Pera telegrams.",
+  "source": "Polish Military Historical Bureau (WBH), Central Military Archive, scans archived by the Wayback Machine",
+  "links": [
+   {
+    "label": "WBH I.301.8.640, part 1, PDF page 12",
+    "href": "https://web.archive.org/web/20200703142354id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_1.pdf#page=12"
+   }
+  ],
+  "seen": "image",
+  "access": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane wbh_b",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200703142354id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_1.pdf#page=12",
+    "extent": "PDF 12 viewed at 520 px and 1,000 px; groups provisional.",
+    "cipher": "Opens 54130 20810? 31812 91223 61233. Ends … 90734 98453 27416 98506."
+   },
+   "prior_art": {
+    "decode": "Series check: the local DECODE harvest has no record for I.301.8 (CAW), nor for the correspondents named.",
+    "tomokiyo": "Not checked for this message; the project's PRIOR_ART notes for this collection (targets/rossia1920, targets/kodst1920) record no Cryptiana item for it.",
+    "lasry": "Not checked for this message; no Lasry key for this collection is recorded in the project.",
+    "edition": "Not searched.",
+    "literature": "A web search of 22 December 2026 (Frumkin, Narkomvneshtorg, Constantinople cipher telegram 1921) found only Lenin's letters to Frumkin of June 1921, no text of this telegram."
+   },
+   "key_check": "No key held for this system; none tried.",
+   "duplicates": "'Pera 679', 'nr 5' and the opening groups searched in the catalogue, leads, lanes and targets: not found.",
+   "searches": [
+    {
+     "query": "known.py and catalogue/leads string search: I.301.8.640, 652, 653; Litvinov, Aralov, Frumkin, Karakhan; indicators and opening groups of each message",
+     "result": "Only this project's own entries for other messages of the same parts; the opening groups and indicator of this message not found."
+    },
+    {
+     "query": "Local DECODE harvest (research/catalogue_harvest/decode): I.301.8, CAW, Litvinov/Litwinow, Aralov",
+     "result": "No record."
+    },
+    {
+     "query": "Фрумкин Наркомвнешторг шифротелеграмма Константинополь Пера 1921 перехват",
+     "result": "Lenin's letters to Frumkin, June 1921; nothing on this telegram."
+    }
+   ]
+  }
+ },
+ {
+  "counted": true,
+  "year": 1922,
+  "date": "25 September (1922)",
+  "title": "Kremenitskii to Aralov at Angora, cipher dispatch no. 1593, 25 September (1922)",
+  "correspondents": "Kremenitskii to Semyon Aralov",
+  "place": "Moscow ↔ Angora (radio, received by Polish stations)",
+  "language": "Russian probable (inferred from the correspondents; not tested); marked REBUS on the sheet",
+  "region": "Other",
+  "period": "1901-1950",
+  "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.653, part 5, PDF 4, radio 827 w36, dispatch 1593, REBUS",
+  "folio_note": "Typed Lwów copy: 'öfr de rct No.827 w 36 25/9 22.25 srocno wnetwsiakoj oczeredi Angora Aralow razchifrowat nemendlenno -rebus' (RCT to ÖFR, i.e. to Aralov at Angora); 22 groups 13265 29320 45821 28430 74961 … 74595 68366 48203, 'wsego 22 grupy 25/9 22 g no.1593 kreminskij', Lwów no. 1799, 26/9 06:43. Year inferred 1922 (cf. catalogue 6617, 10 September 1922).",
+  "cls": "C",
+  "status": "Open as far as checked. No reading in the volume, the project or print found.",
+  "why": "A Soviet REBUS telegram of the Moscow-Angora link intercepted by Polish stations, of the kind already catalogued from this file (6232-6237), not catalogued itself and not deciphered.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 4,
+  "score_note": "Same system and correspondents as catalogue 6232-6237 and 6349, so depths and repeated headings may help.",
+  "verify": "Compare with the REBUS entries of parts 1, 4 and 5 and look for the second station copy.",
+  "source": "Polish Military Historical Bureau (WBH), Central Military Archive, scans archived by the Wayback Machine",
+  "links": [
+   {
+    "label": "WBH I.301.8.653, part 5, PDF page 4",
+    "href": "https://web.archive.org/web/20200703161714id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_5.pdf#page=4"
+   },
+   {
+    "label": "Grajek, HistoCrypt 2021, Polish interception of Soviet radio",
+    "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=3"
+   },
+   {
+    "label": "Documents of Soviet foreign policy, vol. VI (1922-1923)",
+    "href": "https://dvp.sssr.su/VI.pdf"
+   }
+  ],
+  "seen": "image",
+  "access": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane wbh_b",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200703161714id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_5.pdf#page=4",
+    "extent": "653_5 PDF 4 viewed at 520 px; about 22 groups.",
+    "cipher": "REBUS 13265 29320 45821 28430 74961 … 23498 ?2828 48521 74595 68366 48203."
+   },
+   "prior_art": {
+    "decode": "Series check: the local DECODE harvest has no record for I.301.8 (CAW), nor for the correspondents named.",
+    "tomokiyo": "Not checked for this message; the project's PRIOR_ART notes for this collection (targets/rossia1920, targets/kodst1920) record no Cryptiana item for it.",
+    "lasry": "Not checked for this message; no Lasry key for this collection is recorded in the project.",
+    "edition": "Documents of Soviet foreign policy VI not checked text by text.",
+    "literature": "Series check, not per message: a web search on 22 December 2026 for Kremenitskii's and Aralov's cipher telegrams between Moscow and Angora found nothing on these telegrams; Grajek 2021 covers REBUS in general."
+   },
+   "key_check": "REBUS: no REBUS key or reading is held anywhere in the project (grep -ril rebus targets research: only sweep candidates and vetting notes, and unrelated targets/indus and marinus1641); nothing to test.",
+   "duplicates": "Dispatch number, radio number and opening groups compared with catalogue 6232-6237, 6349, 6352, 6524-6599, 9509-9573, 10636 and the other lanes: not found.",
+   "searches": [
+    {
+     "query": "known.py and catalogue/leads string search: I.301.8.640, 652, 653; Litvinov, Aralov, Frumkin, Karakhan; indicators and opening groups of each message",
+     "result": "Only this project's own entries for other messages of the same parts; the opening groups and indicator of this message not found."
+    },
+    {
+     "query": "Local DECODE harvest (research/catalogue_harvest/decode): I.301.8, CAW, Litvinov/Litwinow, Aralov",
+     "result": "No record."
+    }
+   ]
+  }
+ },
+ {
+  "counted": true,
+  "year": 1923,
+  "date": "1 April (1923)",
+  "title": "Aralov at Angora to Kremenitskii at Sevastopol, cipher dispatch no. 422/0(3 or 9), 1 April (1923)",
+  "correspondents": "Semyon Aralov to Kremenitskii",
+  "place": "Angora → Sevastopol (radio, received by Polish stations)",
+  "language": "Russian probable (inferred from the correspondents; not tested); marked REBUS on the sheet",
+  "region": "Other",
+  "period": "1901-1950",
+  "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.653, part 5, PDF 60, radio 271 w48, dispatch 422/03, REBUS",
+  "folio_note": "'rct de öfr = nr 271 w 48 le 1/4 07.30 = ne poradio srocno sewastopol Kremenskomu - rebus'; 40 groups 91206 62703 54737 74162 26084 … 25347 14686 62040 90000 31036; 'nr 422/09 (or /03) angora aralow'; Stanisławów station 5P no. 1346, 1 April 07:17. Year inferred (1923). Distinct from catalogue 9566 (Kremenitskii's 422/9, 28 February, opening 10723 54657).",
+  "cls": "C",
+  "status": "Open as far as checked. No reading in the volume, the project or print found.",
+  "why": "A Soviet REBUS telegram of the Moscow-Angora link intercepted by Polish stations, of the kind already catalogued from this file (6232-6237), not catalogued itself and not deciphered.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 4,
+  "score_note": "Same system and correspondents as catalogue 6232-6237 and 6349, so depths and repeated headings may help.",
+  "verify": "Compare with the REBUS entries of parts 1, 4 and 5 and look for the second station copy.",
+  "source": "Polish Military Historical Bureau (WBH), Central Military Archive, scans archived by the Wayback Machine",
+  "links": [
+   {
+    "label": "WBH I.301.8.653, part 5, PDF page 60",
+    "href": "https://web.archive.org/web/20200703161714id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_5.pdf#page=60"
+   },
+   {
+    "label": "Grajek, HistoCrypt 2021, Polish interception of Soviet radio",
+    "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=3"
+   },
+   {
+    "label": "Documents of Soviet foreign policy, vol. VI (1922-1923)",
+    "href": "https://dvp.sssr.su/VI.pdf"
+   }
+  ],
+  "seen": "image",
+  "access": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane wbh_b",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200703161714id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_5.pdf#page=60",
+    "extent": "653_5 PDF 60 viewed at 520 px; about 40 groups.",
+    "cipher": "REBUS 91206 62703 54737 74162 26084 … 25347 14686 62040 90000 31036."
+   },
+   "prior_art": {
+    "decode": "Series check: the local DECODE harvest has no record for I.301.8 (CAW), nor for the correspondents named.",
+    "tomokiyo": "Not checked for this message; the project's PRIOR_ART notes for this collection (targets/rossia1920, targets/kodst1920) record no Cryptiana item for it.",
+    "lasry": "Not checked for this message; no Lasry key for this collection is recorded in the project.",
+    "edition": "Documents of Soviet foreign policy VI not checked text by text.",
+    "literature": "Searched as a series on 22 December 2026 (Kremenitskii, Aralov, Angora, REBUS): no published reading of this telegram found."
+   },
+   "key_check": "REBUS: no REBUS key or reading is held anywhere in the project (grep -ril rebus targets research: only sweep candidates and vetting notes, and unrelated targets/indus and marinus1641); nothing to test.",
+   "duplicates": "Dispatch number, radio number and opening groups compared with catalogue 6232-6237, 6349, 6352, 6524-6599, 9509-9573, 10636 and the other lanes: not found.",
+   "searches": [
+    {
+     "query": "known.py and catalogue/leads string search: I.301.8.640, 652, 653; Litvinov, Aralov, Frumkin, Karakhan; indicators and opening groups of each message",
+     "result": "Only this project's own entries for other messages of the same parts; the opening groups and indicator of this message not found."
+    },
+    {
+     "query": "Local DECODE harvest (research/catalogue_harvest/decode): I.301.8, CAW, Litvinov/Litwinow, Aralov",
+     "result": "No record."
+    }
+   ]
+  }
+ },
+ {
+  "counted": true,
+  "year": 1923,
+  "date": "11 or 12 March (1923)",
+  "title": "Aralov at Angora to Moscow, REBUS radio 233, March (1923), 68 groups",
+  "correspondents": "Semyon Aralov at Angora to Moscow (no named addressee)",
+  "place": "Angora → Moscow (radio, received by Polish stations)",
+  "language": "Russian probable (inferred from the correspondents; not tested); marked REBUS on the sheet",
+  "region": "Other",
+  "period": "1901-1950",
+  "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.653, part 5, PDF 130, radio 233 w80, REBUS, Stanisławów station",
+  "folio_note": "'rct de öfr = nr 233 w 80 le 1?/3 0740 = poradio moskwa = rebus'; 68 groups 20787 72664 09063 19596 60688 … 72801 68275 1101?; 'angora aralow stop Nr 985 stop grip 68', Stanisławów station 5P, 12/III 07:26. Pencil circles on 00025 and 00050 and brackets in the body are working marks; no reading. Year inferred (1923).",
+  "cls": "C",
+  "status": "Open as far as checked. No reading in the volume, the project or print found.",
+  "why": "A Soviet REBUS telegram of the Moscow-Angora link intercepted by Polish stations, of the kind already catalogued from this file (6232-6237), not catalogued itself and not deciphered.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 4,
+  "score_note": "Same system and correspondents as catalogue 6232-6237 and 6349, so depths and repeated headings may help.",
+  "verify": "Compare with the REBUS entries of parts 1, 4 and 5 and look for the second station copy.",
+  "source": "Polish Military Historical Bureau (WBH), Central Military Archive, scans archived by the Wayback Machine",
+  "links": [
+   {
+    "label": "WBH I.301.8.653, part 5, PDF page 130",
+    "href": "https://web.archive.org/web/20200703161714id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_5.pdf#page=130"
+   },
+   {
+    "label": "Grajek, HistoCrypt 2021, Polish interception of Soviet radio",
+    "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=3"
+   },
+   {
+    "label": "Documents of Soviet foreign policy, vol. VI (1922-1923)",
+    "href": "https://dvp.sssr.su/VI.pdf"
+   }
+  ],
+  "seen": "image",
+  "access": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane wbh_b",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200703161714id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_5.pdf#page=130",
+    "extent": "653_5 PDF 130 viewed at 520 px; about 68 groups.",
+    "cipher": "REBUS 20787 72664 09063 19596 60688 … 72801 68275 1101?."
+   },
+   "prior_art": {
+    "decode": "Series check: the local DECODE harvest has no record for I.301.8 (CAW), nor for the correspondents named.",
+    "tomokiyo": "Not checked for this message; the project's PRIOR_ART notes for this collection (targets/rossia1920, targets/kodst1920) record no Cryptiana item for it.",
+    "lasry": "Not checked for this message; no Lasry key for this collection is recorded in the project.",
+    "edition": "Documents of Soviet foreign policy VI not checked text by text.",
+    "literature": "Searched as a series on 22 December 2026 (Kremenitskii, Aralov, Angora, REBUS): no published reading of this telegram found."
+   },
+   "key_check": "REBUS: no REBUS key or reading is held anywhere in the project (grep -ril rebus targets research: only sweep candidates and vetting notes, and unrelated targets/indus and marinus1641); nothing to test.",
+   "duplicates": "Dispatch number, radio number and opening groups compared with catalogue 6232-6237, 6349, 6352, 6524-6599, 9509-9573, 10636 and the other lanes: not found.",
+   "searches": [
+    {
+     "query": "known.py and catalogue/leads string search: I.301.8.640, 652, 653; Litvinov, Aralov, Frumkin, Karakhan; indicators and opening groups of each message",
+     "result": "Only this project's own entries for other messages of the same parts; the opening groups and indicator of this message not found."
+    },
+    {
+     "query": "Local DECODE harvest (research/catalogue_harvest/decode): I.301.8, CAW, Litvinov/Litwinow, Aralov",
+     "result": "No record."
+    }
+   ]
+  }
+ },
+ {
+  "counted": true,
+  "year": 1923,
+  "date": "2 February (1923)",
+  "title": "Aralov at Angora, cipher dispatch no. 171, received 2 February (1923), tail",
+  "correspondents": "Semyon Aralov at Angora; addressee not on the sheet",
+  "place": "Angora → unknown (radio, received by Polish stations)",
+  "language": "Not established; five-figure groups, no system word on the sheet",
+  "region": "Other",
+  "period": "1901-1950",
+  "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.653, part 5, PDF 119, Lwów log 123, dispatch 171",
+  "folio_note": "Lwów log 123, 2/2; 44 groups 07782 41049 35800 29951 … 70085 41490 2011 2011 01024, 'nr 171 = angora aralow'. No heading and no REBUS word on this sheet; p. 118 is a different message (nr 101, REBUS 90547 26424 …). Distinct from catalogue 6234 (Kremenitskii's no. 171, 90547 …) and 9509 (closes 44711 01024, other groups).",
+  "cls": "C",
+  "status": "Open as far as checked. No reading in the volume, the project or print found.",
+  "why": "An Aralov telegram tail of the Angora traffic intercepted by Polish stations, not catalogued and not deciphered.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 4,
+  "score_note": "Five-figure groups; system not marked on the sheet; 6285 (Aralov no. 172, 2 February 1923) is a neighbour.",
+  "verify": "Compare with the REBUS entries of parts 1, 4 and 5 and look for the second station copy.",
+  "source": "Polish Military Historical Bureau (WBH), Central Military Archive, scans archived by the Wayback Machine",
+  "links": [
+   {
+    "label": "WBH I.301.8.653, part 5, PDF page 119",
+    "href": "https://web.archive.org/web/20200703161714id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_5.pdf#page=119"
+   },
+   {
+    "label": "Grajek, HistoCrypt 2021, Polish interception of Soviet radio",
+    "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=3"
+   },
+   {
+    "label": "Documents of Soviet foreign policy, vol. VI (1922-1923)",
+    "href": "https://dvp.sssr.su/VI.pdf"
+   }
+  ],
+  "seen": "image",
+  "access": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane wbh_b",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200703161714id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_5.pdf#page=119",
+    "extent": "653_5 PDF 119 viewed at 520 px; about 44 groups.",
+    "cipher": "07782 41049 35800 29951 12674 … 75622 70085 41490 2011 2011 01024."
+   },
+   "prior_art": {
+    "decode": "Series check: the local DECODE harvest has no record for I.301.8 (CAW), nor for the correspondents named.",
+    "tomokiyo": "Not checked for this message; the project's PRIOR_ART notes for this collection (targets/rossia1920, targets/kodst1920) record no Cryptiana item for it.",
+    "lasry": "Not checked for this message; no Lasry key for this collection is recorded in the project.",
+    "edition": "Documents of Soviet foreign policy VI not checked text by text.",
+    "literature": "Series check, not per message: a web search on 22 December 2026 for Kremenitskii's and Aralov's cipher telegrams between Moscow and Angora found nothing on these telegrams; Grajek 2021 covers REBUS in general."
+   },
+   "key_check": "REBUS: no REBUS key or reading is held anywhere in the project (grep -ril rebus targets research: only sweep candidates and vetting notes, and unrelated targets/indus and marinus1641); nothing to test.",
+   "duplicates": "Dispatch number, radio number and opening groups compared with catalogue 6232-6237, 6349, 6352, 6524-6599, 9509-9573, 10636 and the other lanes: not found.",
+   "searches": [
+    {
+     "query": "known.py and catalogue/leads string search: I.301.8.640, 652, 653; Litvinov, Aralov, Frumkin, Karakhan; indicators and opening groups of each message",
+     "result": "Only this project's own entries for other messages of the same parts; the opening groups and indicator of this message not found."
+    },
+    {
+     "query": "Local DECODE harvest (research/catalogue_harvest/decode): I.301.8, CAW, Litvinov/Litwinow, Aralov",
+     "result": "No record."
+    }
+   ]
+  }
+ },
+ {
+  "counted": true,
+  "year": 1923,
+  "date": "18-19 February (1923)",
+  "title": "RAZ to RCF via Odessa cable, Constantinople or Tiflis, radio 312/2, 18 February",
+  "correspondents": "Soviet station RAZ to RCF, signed 'deserff belles ango..'",
+  "place": "RAZ → RCF, for Constantinople and Tiflis via the Odessa cable",
+  "language": "Not established (five-figure groups; no system word on the sheet)",
+  "region": "Other",
+  "period": "1901-1950",
+  "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.653, part 5, PDF 98,99, radio 312/2 w84, Lwów logs 1453-1454",
+  "folio_note": "Lwów 1453-1454, 19/II: 'rcf de raz … raz a rcf = sledite prodolvaü nr 312/2 w 84 18/2 21 10 = constantinople tiflis = via Odessa cabel = constantinople argensse ='; about 81 groups, highly repetitive (68234, 68934, 78234 recur): 89341 68234 389.4 09341 68234 … 68348 .3456 78893 38247, then '= deserff belles ango..'. No REBUS word. Year inferred (1923).",
+  "cls": "C",
+  "status": "Open as far as checked. No reading in the volume, the project or print found.",
+  "why": "A five-figure Soviet radio intercept received at Lwów, not catalogued and not deciphered.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 4,
+  "score_note": "System not identified; the sheet does not mark it REBUS.",
+  "verify": "Compare with the REBUS entries of parts 1, 4 and 5 and look for the second station copy.",
+  "source": "Polish Military Historical Bureau (WBH), Central Military Archive, scans archived by the Wayback Machine",
+  "links": [
+   {
+    "label": "WBH I.301.8.653, part 5, PDF page 98",
+    "href": "https://web.archive.org/web/20200703161714id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_5.pdf#page=98"
+   },
+   {
+    "label": "WBH I.301.8.653, part 5, PDF page 99",
+    "href": "https://web.archive.org/web/20200703161714id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_5.pdf#page=99"
+   },
+   {
+    "label": "Grajek, HistoCrypt 2021, Polish interception of Soviet radio",
+    "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=3"
+   },
+   {
+    "label": "Documents of Soviet foreign policy, vol. VI (1922-1923)",
+    "href": "https://dvp.sssr.su/VI.pdf"
+   }
+  ],
+  "seen": "image",
+  "access": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane wbh_b",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200703161714id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_5.pdf#page=98",
+    "extent": "653_5 PDF 98,99 viewed at 520 px; about 60 groups.",
+    "cipher": "89341 68234 389?4 09341 68234 … 23466 68001 82791 68348 ?3456 78893 38247."
+   },
+   "prior_art": {
+    "decode": "Series check: the local DECODE harvest has no record for I.301.8 (CAW), nor for the correspondents named.",
+    "tomokiyo": "Not checked for this message; the project's PRIOR_ART notes for this collection (targets/rossia1920, targets/kodst1920) record no Cryptiana item for it.",
+    "lasry": "Not checked for this message; no Lasry key for this collection is recorded in the project.",
+    "edition": "Documents of Soviet foreign policy VI not checked text by text.",
+    "literature": "Searched as a series on 22 December 2026 (Kremenitskii, Aralov, Angora, REBUS): no published reading of this telegram found."
+   },
+   "key_check": "No key held for this system; none tried. REBUS: no REBUS key or reading is held anywhere in the project (grep -ril rebus targets research: only sweep candidates and vetting notes, and unrelated targets/indus and marinus1641); nothing to test.",
+   "duplicates": "Dispatch number, radio number and opening groups compared with catalogue 6232-6237, 6349, 6352, 6524-6599, 9509-9573, 10636 and the other lanes: not found.",
+   "searches": [
+    {
+     "query": "known.py and catalogue/leads string search: I.301.8.640, 652, 653; Litvinov, Aralov, Frumkin, Karakhan; indicators and opening groups of each message",
+     "result": "Only this project's own entries for other messages of the same parts; the opening groups and indicator of this message not found."
+    },
+    {
+     "query": "Local DECODE harvest (research/catalogue_harvest/decode): I.301.8, CAW, Litvinov/Litwinow, Aralov",
+     "result": "No record."
+    }
+   ]
+  }
+ },
+ {
+  "counted": true,
+  "year": 1923,
+  "date": "17-19 February (1923)",
+  "title": "Soviet cipher telegram enciphered 17 February, no. 31/ch, by the cipher bureau (Krichtafovich), tail",
+  "correspondents": "Soviet cipher bureau, signed Krichtafovich; addressee not read",
+  "place": "Not established (radio, received at Lwów)",
+  "language": "Not established (five-figure groups; no system word on the sheet)",
+  "region": "Other",
+  "period": "1901-1950",
+  "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.653, part 5, PDF 100, Lwów log 1506, no. 31/ch",
+  "folio_note": "Lwów 1506, 19/II: 14 groups 75868 05390 59966 42242 … 73046 29685 43900 43534, then 'zachifrowano 17 fewrala nr 31/ch zawchifrbüro krichtafowič - gsl'. A separate log sheet, not the end of 312/2 (which closes on p. 99). Heading not on the sheet.",
+  "cls": "C",
+  "status": "Open as far as checked. No reading in the volume, the project or print found.",
+  "why": "A five-figure Soviet radio intercept received at Lwów, not catalogued and not deciphered.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 4,
+  "score_note": "System not identified; the sheet does not mark it REBUS.",
+  "verify": "Compare with the REBUS entries of parts 1, 4 and 5 and look for the second station copy.",
+  "source": "Polish Military Historical Bureau (WBH), Central Military Archive, scans archived by the Wayback Machine",
+  "links": [
+   {
+    "label": "WBH I.301.8.653, part 5, PDF page 100",
+    "href": "https://web.archive.org/web/20200703161714id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_5.pdf#page=100"
+   },
+   {
+    "label": "Grajek, HistoCrypt 2021, Polish interception of Soviet radio",
+    "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=3"
+   },
+   {
+    "label": "Documents of Soviet foreign policy, vol. VI (1922-1923)",
+    "href": "https://dvp.sssr.su/VI.pdf"
+   }
+  ],
+  "seen": "image",
+  "access": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane wbh_b",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200703161714id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_5.pdf#page=100",
+    "extent": "653_5 PDF 100 viewed at 520 px; about 14 groups.",
+    "cipher": "75868 05390 59966 42242 25687 … 31377 73046 29685 43900 43534."
+   },
+   "prior_art": {
+    "decode": "Series check: the local DECODE harvest has no record for I.301.8 (CAW), nor for the correspondents named.",
+    "tomokiyo": "Not checked for this message; the project's PRIOR_ART notes for this collection (targets/rossia1920, targets/kodst1920) record no Cryptiana item for it.",
+    "lasry": "Not checked for this message; no Lasry key for this collection is recorded in the project.",
+    "edition": "Documents of Soviet foreign policy VI not checked text by text.",
+    "literature": "Series check, not per message: a web search on 22 December 2026 for Kremenitskii's and Aralov's cipher telegrams between Moscow and Angora found nothing on these telegrams; Grajek 2021 covers REBUS in general."
+   },
+   "key_check": "No key held for this system; none tried. REBUS: no REBUS key or reading is held anywhere in the project (grep -ril rebus targets research: only sweep candidates and vetting notes, and unrelated targets/indus and marinus1641); nothing to test.",
+   "duplicates": "Dispatch number, radio number and opening groups compared with catalogue 6232-6237, 6349, 6352, 6524-6599, 9509-9573, 10636 and the other lanes: not found.",
+   "searches": [
+    {
+     "query": "known.py and catalogue/leads string search: I.301.8.640, 652, 653; Litvinov, Aralov, Frumkin, Karakhan; indicators and opening groups of each message",
+     "result": "Only this project's own entries for other messages of the same parts; the opening groups and indicator of this message not found."
+    },
+    {
+     "query": "Local DECODE harvest (research/catalogue_harvest/decode): I.301.8, CAW, Litvinov/Litwinow, Aralov",
+     "result": "No record."
+    }
+   ]
+  }
+ }
+]

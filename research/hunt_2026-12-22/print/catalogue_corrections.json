@@ -1,0 +1,48 @@
+[
+ {
+  "id": null,
+  "title": "Gustav II Adolf to Axel Oxenstierna, Nuremberg, 23 July 1632 (AOSB II:1 no. 602)",
+  "action": "No catalogue change. Do not open it as a new target: read in print in 1888.",
+  "promoted": "No: not in catalogue.json or leads.json. Held in hunt_2026-12-21 lanes print and letter_dbs as readable with the project's 1633 key; MERGE_NOTES.md there says to work it as a target, which should be withdrawn.",
+  "evidence": {
+   "source": "R. Torpadie, 'Några ord om chifferskrift', Historisk tidskrift 8 (1888), pp. 376-383",
+   "link": "https://archive.org/details/historisktidskriftsv8",
+   "p376": "'... under N:o 602 ett chifferbref, hvilket på grund af felande nyckel, när bandet trycktes, måst lemnas olöst'",
+   "p382": "'Vi meddela härefter brefvet N:o 602 dechiffreradt, med bibehållande af de flersiffriga tal, hvilka det ännu ej lyckats lösa'",
+   "text": "Clear text on pp. 382-383, key table in a note on p. 382 (three consecutive numbers per letter: 72 = a, 26 = e, 80 = n). Some larger code numbers are left open."
+  },
+  "credit": "The decipherment is Torpadie's (1888). The key agrees with DECODE R4126 and targets/oxenstierna1633.",
+  "checked": "Pages 381-383 opened as scans, p. 376 read in OCR, 22 Dec 2026"
+ },
+ {
+  "id": null,
+  "title": "AOSB II:1 nos. 342 and 344, ciphered postscript of January 1629 (held in hunt_2026-12-21/letter_dbs)",
+  "action": "Note on the held item: Torpadie p. 381 says the postscript noted at no. 342 is the one printed at no. 344, in the same cipher.",
+  "evidence": "Torpadie 1888, p. 381",
+  "checked": "Scan, 22 Dec 2026"
+ },
+ {
+  "id": 11844,
+  "title": "Lars Nilsson to Oxenstierna, 17 August 1633",
+  "action": "Add a key lead to key_check: Torpadie's key, the same as targets/oxenstierna1633. Not tested, as the cipher is not printed.",
+  "evidence": "Torpadie 1888, p. 381: the cipher served from the late 1620s between the king and the chancellor, the regency and the chancery officials, with letters from Lars Nilsson to Sadler as an example.",
+  "checked": "Scan, 22 Dec 2026"
+ },
+ {
+  "id": 1144,
+  "title": "SP 77/32/289, 6/16 August 1659",
+  "action": "Writer: probably Nicholas Bodkin, not Sir Edward Nicholas. Add ff. 291-292 (same date) and perhaps f. 284 as siblings in the same script.",
+  "evidence": "F. J. Routledge, England and the Treaty of the Pyrenees (1953), footnote: 'ff. 284, 289, 291-2. They are largely in undeciphered cipher in Irish script.' TNA C7970625: 'John Blake to Mr. Nicholas, bodkin merchant.'",
+  "checked": "Full-text excerpt and TNA API only, 22 Dec 2026; book page and letters not seen"
+ },
+ {
+  "id": [
+   11562,
+   11563
+  ],
+  "title": "William of Orange to Jan of Nassau, 21 and 24 September 1572",
+  "action": "Lane's statement that both were solved in 1842: check before changing the entries.",
+  "evidence": "Nepveu tot Ameyde, Algemeene Konst- en Letterbode 1842, pp. 18-22, as given in the lane README",
+  "checked": "Not re-checked by the second reader"
+ }
+]

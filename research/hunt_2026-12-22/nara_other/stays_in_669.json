@@ -1,0 +1,222 @@
+[
+ {
+  "title": "German Foreign Office radiograms, codebook not determined: 77 intercepted radiograms, 30 March 1921 to 29 November 1921 (NARA M316)",
+  "year": 1921,
+  "date": "30 March 1921 to 29 November 1921",
+  "correspondents": "Rauscher, German envoy, Tiflis to Auswärtiges Amt; Wiedenfeld, German representative to Auswärtiges Amt; Hilger, German representative, Moscow to Auswärtiges Amt; and others (77 messages)",
+  "place": "Berlin to Moscow; Berlin to Tiflis; Bucharest to Berlin; Moscow to Berlin; Tiflis to Berlin (via Moscow); Tiflis? to Berlin (via Moscow)",
+  "language": "German probable",
+  "region": "Germany",
+  "period": "1901-1950",
+  "shelfmark": "NARA RG 59, Central Decimal File 1910-29, 861.00, microfilm M316 rolls 041, 042, 043, 044, 045, 046, 047 (RG 64 digital copy); German Foreign Office radiograms, codebook not determined, 77 messages listed in messages.json group GER_UNDET",
+  "folio_note": "77 typed US copies of radio intercepts made for the High Commission at Constantinople, rolls 041, 042, 043, 044, 045, 046, 047. The full message list (frame, date, number, route, correspondents, opening and closing groups) is in research/hunt_2026-12-22/nara_other/messages.json under group \"GER_UNDET\". First: 041-0548c | 30 March 1921 | no. 091 | Berlin to Moscow | Behrendt (Auswärtiges Amt) to Hilger, German representative, Moscow | opens 44561 14621? 54749 83923 82377 | closes 44325 73380 93701 88466 46957. Last: 047-0407a | 29 November 1921 | no number | Moscow to Berlin | Wiedenfeld, German representative to Auswärtiges Amt | opens 42704 57520 88400 10430 19988 | closes 35267 10457 36176 82288 81145.",
+  "cls": "C",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "Open as far as checked. No decipherment on or near the frames.",
+  "why": "77 intercepted radiograms in one system (German five-figure traffic (many headed by a German place-name codeword with a three-figure number and the group count, or by five-letter indicator words)), 30 March 1921 to 29 November 1921. No reading is filed with them or on the neighbouring frames, none is in the project, and the one series search found none in print.",
+  "score_note": "Grouped by the evidence stated in group_evidence.",
+  "verify": "Open each frame listed (images at the links and in messages.json); compare with any Polish copy in CAW-WBH I.301.8.660/663 before claiming a new reading.",
+  "source": "US National Archives, catalog.archives.gov (RG 64 digital copy of M316)",
+  "links": [
+   {
+    "label": "M316 roll 41, frame 0548 (RG 59 861.00/8493-8622)",
+    "href": "https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-041/M316-041-0548.jpg"
+   },
+   {
+    "label": "M316 roll 47, frame 0407 (RG 59 861.00/9160-9240)",
+    "href": "https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-047/M316-047-0407.jpg"
+   },
+   {
+    "label": "File unit 861.00/8493-8622 (naId 604701877)",
+    "href": "https://catalog.archives.gov/id/604701877"
+   },
+   {
+    "label": "File unit 861.00/8623-8773 (naId 604703234)",
+    "href": "https://catalog.archives.gov/id/604703234"
+   },
+   {
+    "label": "File unit 861.00/8774-8910 (naId 604704577)",
+    "href": "https://catalog.archives.gov/id/604704577"
+   },
+   {
+    "label": "File unit 861.00/8911-9012 (naId 604705830)",
+    "href": "https://catalog.archives.gov/id/604705830"
+   },
+   {
+    "label": "File unit 861.00/9013-9064 (naId 604707113)",
+    "href": "https://catalog.archives.gov/id/604707113"
+   },
+   {
+    "label": "File unit 861.00/9065-9159 (naId 604708415)",
+    "href": "https://catalog.archives.gov/id/604708415"
+   },
+   {
+    "label": "File unit 861.00/9160-9240 (naId 604709981)",
+    "href": "https://catalog.archives.gov/id/604709981"
+   }
+  ],
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "part_of_entry": 669,
+  "message_count": 77,
+  "messages_file": "research/hunt_2026-12-22/nara_other/messages.json",
+  "group_evidence": {
+   "system": "German five-figure traffic (many headed by a German place-name codeword with a three-figure number and the group count, or by five-letter indicator words)",
+   "evidence": "Not one key shown. These messages share fewer groups than the rule needs with either vocabulary. The 69 headed by a place-name codeword are flat among themselves (25 shared pairs against 29 shuffled) and have only 7 repeats inside messages, which fits a reciphered or one-time system. They are kept together only as the German remainder. Second reader, 22 Dec 2026 (200 copies with the digits shuffled within each position, seed 20261222): 40 shared pairs against 46 (maximum 64): at chance. 041-0781a came in; 041-1067a and 046-0257c went to the two vocabularies.",
+   "strength": "none (remainder)"
+  },
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane nara_other",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-041/M316-041-0548.jpg",
+    "extent": "All 77 messages viewed (contact sheets, single frames where needed); groups transcribed from the image, OCR used as a check. Digits provisional.",
+    "cipher": "First message 041-0548c: opens 44561 14621? 54749 83923 82377; closes 44325 73380 93701 88466 46957. Every message's opening and closing groups are in messages.json."
+   },
+   "prior_art": {
+    "decode": "Series check, made once for M316: the local DECODE harvest has no NARA M316 record and no Soviet, German or Austrian radiogram of 1921-22.",
+    "tomokiyo": "Not checked for these messages; the cached cryptiana links in the repo carry no 1921 radiogram.",
+    "lasry": "Not checked for these messages.",
+    "edition": "Not compared message by message with DVP SSSR III-IV or the Akten zur deutschen auswärtigen Politik.",
+    "literature": "Series search only (one web search for the M316 intercepts of 1921, 22 Dec 2026, and one for the Hilger/Rauscher radiograms): no published reading. Not searched for the 77 German Foreign Office radiograms, codebook not determined messages one by one."
+   },
+   "key_check": "No key, codebook or table for the German Foreign Office codes of 1921 is held in the project; nothing was tested on these messages.",
+   "duplicates": "Each of the 77 messages: first and last five groups and the OCR body compared by adjacent pairs with the catalogue, the leads, the solved 1921 targets and the other hunt lanes; messages matching a target or a catalogue entry were left out (146, listed in the lane README). Numbers and correspondents matched against catalogue titles; none is entered under its own number. Catalogue 669 is the parent entry for the whole M316 file; this record is one key or system of it.",
+   "searches": [
+    {
+     "query": "adjacent-group index of catalogue, leads, targets, other lanes: the 77 openings of group GER_UNDET",
+     "result": "No message of this group matched; per-message notes in messages.json."
+    },
+    {
+     "query": "known.py M316-041-0548 \"44561 14621?\"",
+     "result": "No hit outside this lane (see messages.json for each message)."
+    },
+    {
+     "query": "1921 Soviet radiograms intercepted Constantinople Bristol Kopp Chicherin decipherment (web)",
+     "result": "No published reading; series search made once."
+    }
+   ]
+  },
+  "parallel_in_wbh_a": "German-addressed wires, system not determined, between Berlin, Moscow and Tiflis, February to August 1921",
+  "stays_in": 669
+ },
+ {
+  "title": "Soviet cipher radiograms, system not determined: 63 intercepted radiograms, 31 March 1921 to 7 January 1922 (sent 4 Jan) (NARA M316)",
+  "year": 1921,
+  "date": "31 March 1921 to 7 January 1922 (sent 4 Jan)",
+  "correspondents": "Kopp to Chicherin; Krestinsky to Chicherin; Litvinov to recipient not named on the sheet (Berlin mission inferred from the route Moscow to Berlin); and others (63 messages)",
+  "place": "Baku to Astrakhan; Batum to Moscow via Nikolaev; Berlin to Moscow; Kharkov to Prague; Kharkov to Prague via Nikolaev; Moscow to Berlin; Moscow to Carnarvon (radio station for London); Moscow to Christiania; Moscow to Prague; Moscow to Tashkent for Khiva; Moscow to Vienna; Nikolaev to Mosco ...",
+  "language": "Russian (expected)",
+  "region": "Russia",
+  "period": "1901-1950",
+  "shelfmark": "NARA RG 59, Central Decimal File 1910-29, 861.00, microfilm M316 rolls 041, 042, 043, 044, 045, 046, 047, 048 (RG 64 digital copy); Soviet cipher radiograms, system not determined, 63 messages listed in messages.json group UNDET",
+  "folio_note": "63 typed US copies of radio intercepts made for the High Commission at Constantinople, rolls 041, 042, 043, 044, 045, 046, 047, 048. The full message list (frame, date, number, route, correspondents, opening and closing groups) is in research/hunt_2026-12-22/nara_other/messages.json under group \"UNDET\". First: 041-0552 | 31 March 1921 | no. 272/W/SBG/761 | Saratov to Tsaritsyn | Gorskov, chief of the cipher department of a Red Army staff to Tsaritsyn | opens 478626 273668 236626 196836 476137 | closes 446054 328332 135073 307954 154863. Last: 048-0766a | 7 January 1922 (sent 4 Jan) | no. 19 (245) | Moscow to Berlin | Lezhava to recipient not named on the sheet (Berlin inferred from the route Moscow to Berlin) | opens 13493 35360 28995 89235 56836 | closes 85027 80656 91877.",
+  "cls": "C",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "Open as far as checked. No decipherment on or near the frames.",
+  "why": "63 intercepted radiograms in one system (five-figure (a few four- and six-figure) Soviet traffic with no system name on the sheet), 31 March 1921 to 7 January 1922 (sent 4 Jan). No reading is filed with them or on the neighbouring frames, none is in the project, and the one series search found none in print.",
+  "score_note": "Grouped by the evidence stated in group_evidence.",
+  "verify": "Open each frame listed (images at the links and in messages.json); compare with any Polish copy in CAW-WBH I.301.8.660/663 before claiming a new reading.",
+  "source": "US National Archives, catalog.archives.gov (RG 64 digital copy of M316)",
+  "links": [
+   {
+    "label": "M316 roll 41, frame 0552 (RG 59 861.00/8493-8622)",
+    "href": "https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-041/M316-041-0552.jpg"
+   },
+   {
+    "label": "M316 roll 48, frame 0766 (RG 59 861.00/9241-9329)",
+    "href": "https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-048/M316-048-0766.jpg"
+   },
+   {
+    "label": "File unit 861.00/8493-8622 (naId 604701877)",
+    "href": "https://catalog.archives.gov/id/604701877"
+   },
+   {
+    "label": "File unit 861.00/8623-8773 (naId 604703234)",
+    "href": "https://catalog.archives.gov/id/604703234"
+   },
+   {
+    "label": "File unit 861.00/8774-8910 (naId 604704577)",
+    "href": "https://catalog.archives.gov/id/604704577"
+   },
+   {
+    "label": "File unit 861.00/8911-9012 (naId 604705830)",
+    "href": "https://catalog.archives.gov/id/604705830"
+   },
+   {
+    "label": "File unit 861.00/9013-9064 (naId 604707113)",
+    "href": "https://catalog.archives.gov/id/604707113"
+   },
+   {
+    "label": "File unit 861.00/9065-9159 (naId 604708415)",
+    "href": "https://catalog.archives.gov/id/604708415"
+   },
+   {
+    "label": "File unit 861.00/9160-9240 (naId 604709981)",
+    "href": "https://catalog.archives.gov/id/604709981"
+   },
+   {
+    "label": "File unit 861.00/9241-9329 (naId 604711297)",
+    "href": "https://catalog.archives.gov/id/604711297"
+   }
+  ],
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "part_of_entry": 669,
+  "message_count": 63,
+  "messages_file": "research/hunt_2026-12-22/nara_other/messages.json",
+  "group_evidence": {
+   "system": "five-figure (a few four- and six-figure) Soviet traffic with no system name on the sheet",
+   "evidence": "Not one key shown. These carry no system name, and their shared groups with each named group were tested message by message (at least 3 shared groups and at least twice the best of 30 digit-shuffled copies were required to join a group); none passed except 047-1066b, which went to FORUM. Kept together only as the remainder under catalogue 669. Second reader, 22 Dec 2026 (200 copies with the digits shuffled within each position, seed 20261222): 144 against 118.6 (maximum 157): at chance. 041-0786 was taken out as catalogue 9220. The wires signed Radchenko share nothing with LIVEN; they may be LIVEN, which is not shown.",
+   "strength": "none (remainder)"
+  },
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane nara_other",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-041/M316-041-0552.jpg",
+    "extent": "All 63 messages viewed (contact sheets, single frames where needed); groups transcribed from the image, OCR used as a check. Digits provisional.",
+    "cipher": "First message 041-0552: opens 478626 273668 236626 196836 476137; closes 446054 328332 135073 307954 154863. Every message's opening and closing groups are in messages.json."
+   },
+   "prior_art": {
+    "decode": "Series check, made once for M316: the local DECODE harvest has no NARA M316 record and no Soviet, German or Austrian radiogram of 1921-22.",
+    "tomokiyo": "Not checked for these messages; the cached cryptiana links in the repo carry no 1921 radiogram.",
+    "lasry": "Not checked for these messages.",
+    "edition": "Not compared message by message with DVP SSSR III-IV or the Akten zur deutschen auswärtigen Politik.",
+    "literature": "Series search only (one web search for the M316 intercepts of 1921, 22 Dec 2026): no published reading. Not searched for the 63 Soviet cipher radiograms, system not determined messages one by one."
+   },
+   "key_check": "Where a held key could apply it was tried: the SWET bank on the messages whose indicator maps to a bank code and the SOLNZE four-figure tables on the four-figure ones (per-message results in messages.json). Five four-figure messages that had been here were read that way and moved to held.json. The rest: no held key reads them.",
+   "duplicates": "Each of the 63 messages: first and last five groups and the OCR body compared by adjacent pairs with the catalogue, the leads, the solved 1921 targets and the other hunt lanes; messages matching a target or a catalogue entry were left out (146, listed in the lane README). Numbers and correspondents matched against catalogue titles; none is entered under its own number. Catalogue 669 is the parent entry for the whole M316 file; this record is one key or system of it.",
+   "searches": [
+    {
+     "query": "adjacent-group index of catalogue, leads, targets, other lanes: the 63 openings of group UNDET",
+     "result": "No message of this group matched; per-message notes in messages.json."
+    },
+    {
+     "query": "known.py M316-041-0552 \"478626 273668\"",
+     "result": "No hit outside this lane (see messages.json for each message)."
+    },
+    {
+     "query": "1921 Soviet radiograms intercepted Constantinople Bristol Kopp Chicherin decipherment (web)",
+     "result": "No published reading; series search made once."
+    }
+   ]
+  },
+  "parallel_in_wbh_a": "Soviet mission wires in five-figure groups, system not determined, March to July 1921",
+  "stays_in": 669
+ }
+]
