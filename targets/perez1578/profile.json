@@ -138,7 +138,24 @@
    "what": "Read share recounted over cipher words only (README Conventions, 16 Nov 2026), sure words only, by hand from reading.md: 70 cipher words (18 + 35 + 17); 60 certain, 9 probable and 1 unresolved are holes: 60 of 70 = 0.857, under the 95% bar, so the letter is read in part (was 0.986 with the probable words counted as read). The plain Spanish marked <...> is outside the count. v10_relabel.py with clear_markup <> cannot reproduce it (it does not treat {x} as a hole).",
    "result": "partial"
   },
-  {"date": "2026-11-16", "kind": "verification", "technique": ["other"], "what": "Retry of the probable words on the RAH images attempted: curl to bibliotecadigital.rah.es (catalogo_imagenes/grupo.do?path=1000503) answered HTTP 403 (bot check); no browser tool was available in the session, so no image was opened and no word was retried. The gaps for {ir}, {esso}, {manera}, {pueda}, {estragar} and ningun are recorded as not-attempted (workable).", "result": "failed"}
+  {
+   "date": "2026-11-16",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Retry of the probable words on the RAH images attempted: curl to bibliotecadigital.rah.es (catalogo_imagenes/grupo.do?path=1000503) answered HTTP 403 (bot check); no browser tool was available in the session, so no image was opened and no word was retried. The gaps for {ir}, {esso}, {manera}, {pueda}, {estragar} and ningun are recorded as not-attempted (workable).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Blind second reading of the four passages by two AI readers (Claude Opus 5.6, for Brice Dudout) on full-resolution copies of RAH images 2-3, rule hashed before the readers were started, key unchanged: ningun (17:6^ 11:1^) and manera (X:+) now follow the key; 60 -> 62 of 70. No certain word lost.",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "class": "read in part",
@@ -149,9 +166,9 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.857,
+  "fraction_read": 0.886,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Cipher words only, sure words only (16 Nov 2026): 60 of 70 cipher words certain; the 9 probable {x} and the 1 unresolved word are holes. Before: 0.986 (69/70), probable words counted as read.",
+  "fraction_read_source": "Cipher words only, sure words only (22 Dec 2026, after the blind second reading, second_reading_2212/): 62 of 70 cipher words certain; 8 probable are holes. Before: 0.857 (60 of 70).",
   "first_break": true,
   "verification": [
    "contemporary decipherment",
@@ -181,20 +198,20 @@
      "grade": "A",
      "by": "Claude Sonnet 5.5",
      "date": "2026-10-30",
-     "note": "Read as sentences from Brice Dudout's reading.md and translation.md (not re-deciphered, not re-checked against the images): three of the four passages build Spanish sentences once Perez's clear text is added; one word (ningun) is left unresolved and one verb (estragar) is uncertain in sense."
+     "note": "Read as sentences from Brice Dudout's reading.md and translation.md (not re-deciphered, not re-checked against the images): three of the four passages build Spanish sentences once Perez's clear text is added; one word (ningun) is left unresolved and one verb (estragar) is uncertain in sense. Since 22 Dec 2026 ningun is read from the signs."
     },
-    "read_share": 0.857,
+    "read_share": 0.886,
     "clear_markup": "<>",
-    "note": "16 Nov 2026, cipher words only: 60 of 70 cipher words sure (85.7%); 9 probable and 1 unresolved are holes (before 0.986, probable counted as read). Pérez's own plain text is marked <...> in reading.md and is not counted. v10_relabel.py with clear_markup <> counts 70 words and no holes (it does not read {x} or ‹x› as holes), so it does not reproduce 0.857."
+    "note": "22 Dec 2026, cipher words only: 62 of 70 cipher words sure (88.6%) after a blind second reading; 8 probable are holes (60 of 70 before). Pérez's own plain text is marked <...> in reading.md and is not counted."
    }
   ],
   "key_file": "key.tsv",
   "provenance": "contributed",
   "gaps": [
    {
-    "item": "{ir}, {esso}, {manera}, {pueda}, {estragar}: five probable words (passages A and b)",
-    "blocker": "not-attempted",
-    "detail": "RAH images are online but curl got HTTP 403 (bot check) on 16 Nov 2026 and no browser tool was available; not re-opened, not retried; {ir} sits on a blotted sign"
+    "item": "{ir}, {esso}, {pueda}, {estragar}: four probable words (passages A and b)",
+    "blocker": "illegible",
+    "detail": "read again blind on 22 Dec 2026: the first sign of {ir} is blotted and the two readers disagree; the key gives eso and pudi for {esso} and {pueda}; the doubt on {estragar} is its sense"
    },
    {
     "item": "{estrecho}, {dicho}: barred 7 + hook read as cho",
@@ -205,11 +222,6 @@
     "item": "{imposible} (sign 14 read as i) and {cunplira} (oblique stroke read as n)",
     "blocker": "too-short",
     "detail": "one occurrence each in 153 symbols"
-   },
-   {
-    "item": "‹ningun›",
-    "blocker": "not-attempted",
-    "detail": "signs give u-cin-gan, which contradicts the expected word; not looked at again on the images (HTTP 403, 16 Nov 2026)"
    }
   ]
  }
