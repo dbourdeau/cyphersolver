@@ -40,7 +40,7 @@ A second hand added pale superscript letters over some digits:
 - 03r lines 13 and 16: further letters;
 - 09r: k, r, n, l, c, e, t, v, and '9^c 5 8^l 7' twice.
 
-This is a partial period gloss, but it cannot be aligned: 8 carries i on 03r and l on 09r, and no word can be read from it. No crib was drawn from it. X has about 1,400 digits, too short to break alone, and was not attacked.
+This is a partial period gloss, but it cannot be aligned: 8 carries i on 03r and l on 09r, and no word can be read from it. No crib was drawn from it. X has about 1,400 digits, too short to break alone, and was not attacked. (Update, 23 Dec 2026: on the new transcription both readers see i over the 8 on both pages, and X was attacked; see the last section.)
 
 **Y (the other folios).** A cursive hand with no overlines. The decisive transcription point: the hand has two signs shaped like 7, a short 7 with a flat bar (= 7) and a long descending hook like ')' (= 9). A loop on a stem is 4. Without this distinction the text cannot be used.
 
@@ -211,7 +211,7 @@ is made.
 
 Status stays "in progress": no write-up page. Gaps marked workable are not blocked from outside.
 
-- **System X (03r, 09r)** - blocker: too-short. About 1,400 digits in another system; the glosses are partial and not alignable. A table or a clear copy would open it.
+- **System X (03r, 09r)** - blocker: too-short. About 1,400 digits. A key was proposed on 23 Dec 2026 but failed its single test on 09r (last section). Both pages are now used, so a new test needs another text in this system (none is known), a table or a clear copy.
 - **02r, 4 probable words ({non}, {che}, {V. Ecel.}, {la}) and 2 unresolved (‹ao›, ‹as›)** - blocker: workable. 02r is over the bar in sure words (122/128 = 95.3 %) but stays read in part: the gains come from sign checks, which do not change a class. Not blocked from outside; no second look at the image was made in the escalation round of 14 Dec 2026.
 - **05r under the bar (93.9 %), 8 restored words to check on the image** - blocker: workable. The Estense images are online; no better image is needed, only the check.
 - **The key on capilupi1545 c. 48 and c. 49r** - blocker: workable. A quick test at integration shows the key gives Italian runs on their first-pass digits (see Integration check), but they were part of the build set and the transcription is a first pass. To be read properly, on a re-transcription; Matthew Kennedy's edition (DOI 10.5281/zenodo.24473020, Part III, 660 digits of c. 48 and cc. 49-50) is a second transcription to compare with, not seen here.
@@ -261,6 +261,7 @@ Brice Dudout's project, with Claude agents directed by Brice Dudout.
 | `merchant_2188/` | catalogue 2188 (issue #1650, Jason Alan Merchant): his notes, two transcription passes, decodes, reading, measures, Gemini's clear text, decoder, addenda; our measure inputs and English translation |
 | `merchant_2188/blind2/` | catalogue 2188: Jason Alan Merchant's blind second digit transcription of 44r-46v (Claude Opus 5.5, issue #1650, 10 Dec 2026), its comparisons with Pass 1 and 2, his report and the IIIF image ids |
 | `dudout/HASHES-1555.md` | hashes and the re-run command, PR #521 |
+| `system_x_2312/` | system X, 23 Dec 2026: two blind readings, joint transcription, protocol, proposed key (not validated), measure (failed), scripts |
 | `profile.json` | the target profile |
 
 ## Contributor's note (dudout, 12 Nov 2026)
@@ -353,4 +354,4 @@ All seven folios of system Y were read again by digit shape from screenshots tak
 
 ## System X, 23 Dec 2026: new transcription, attack, test failed
 
-See `system_x_2312/README.md`. Two blind readers, 1,400 of 1,408 signs the same, with the short 7, the long hook 9 and the closed 4 now kept apart. Under a preregistered protocol (03r built, 09r held out), a 1-2 digit substitution with 2 and 3 as nulls gives a key that agrees with 7 of the small letters it did not use, but the single measure on 09r fails (M 0.563 against bar 0.60; controls max 0.232). Decoded, not read; key proposed, not validated. Jason Alan Merchant's negative attack of 10 Dec 2026 used the old transcription.
+See `system_x_2312/README.md`. Two blind readers, 1,400 of 1,408 signs the same, with the short 7, the long hook 9 and the closed 4 now kept apart. Under a preregistered protocol (03r built, 09r held out), a 1-2 digit substitution with 2 and 3 as nulls gives a key that agrees with 14 of the 17 clearly read small letters of 03r, which it did not use, but the single measure on 09r fails (M 0.563 against bar 0.60; controls max 0.232). Decoded, not read; key proposed, not validated. Jason Alan Merchant's negative attack of 10 Dec 2026 used the old transcription.
