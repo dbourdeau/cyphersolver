@@ -105,61 +105,20 @@
    "what": "Grid offset test on synthetic and actual messages, plus 2000 shuffled grids.",
    "result": "worked"
   },
-  {
-   "date": "2026-12-15",
-   "kind": "verification",
-   "technique": [
-    "statistical test",
-    "language-model scoring"
-   ],
-   "what": "Statistical validation (docs/_validate.py): 206 tokens, 59 types, fr-grand-siecle order 4: reading -2.014 per letter; random keys -4.008 (z 7.2); key annealed onto shuffled ciphertext best -2.238 (mean -2.314, z 6.3); annealer on the real text -2.183. Verdict: pass.",
-   "result": "worked"
-  }
+  {"date": "2026-12-23", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 208 tokens, 59 types, fr-grand-siecle order 4: reading -2.045 per letter; random keys -3.998 (z 7.2); key annealed onto shuffled ciphertext best -2.316 (mean -2.323, z 42.5); annealer on the real text -2.211. Verdict: pass.", "result": "worked"}
  ],
  "outcome": {
-  "validation": {
-   "date": "2026-12-15",
-   "model": "fr-grand-siecle",
-   "file": "validation.tsv",
-   "tokens": 206,
-   "types": 59,
-   "tokens_per_type": 3.49,
-   "score": -2.014,
-   "nulls": {
-    "random keys": {
-     "n": 200,
-     "mean": -4.008,
-     "sd": 0.278,
-     "max": -3.422,
-     "z": 7.2,
-     "p": 0.005
-    },
-    "shuffled refit": {
-     "n": 6,
-     "mean": -2.314,
-     "sd": 0.048,
-     "max": -2.238,
-     "z": 6.3,
-     "p": 0.1429
-    }
-   },
-   "power": -2.183,
-   "verdict": "pass",
-   "notes": "claimed per-occurrence score -2.014; polyphony 0.0; 17 unread tokens left out; annealer on the real text from random keys reached -2.183"
-  },
+  "validation": {"date": "2026-12-23", "model": "fr-grand-siecle", "file": "validation.tsv", "tokens": 208, "types": 59, "tokens_per_type": 3.53, "score": -2.045, "nulls": {"random keys": {"n": 200, "mean": -3.998, "sd": 0.271, "max": -3.415, "z": 7.2, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.323, "sd": 0.007, "max": -2.316, "z": 42.5, "p": 0.1429}}, "power": -2.211, "verdict": "pass", "notes": "claimed per-occurrence score -2.045; polyphony 0.0; 15 unread tokens left out; annealer on the real text from random keys reached -2.211"},
   "class": "read in part",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Repeated spellings and ordered syllables, with clear phrases as context.",
   "contribution": [
    "key recovered"
   ],
-  "verification": [
-   "matched control",
-   "statistical test"
-  ],
-  "fraction_read": 0.923767,
+  "verification": ["matched control", "statistical test"],
+  "fraction_read": 0.932735,
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading.txt, excluding 9 doubtful and 8 unresolved groups from the numerator.",
+  "fraction_read_source": "reading.txt, excluding 7 doubtful and 8 unresolved groups from the numerator.",
   "fraction_read_unit": "tokens",
   "texts": [
    {
@@ -170,17 +129,35 @@
     "reading": "french.txt",
     "translation": "english.txt",
     "language": "fr",
-    "summary": "The Queen asks her correspondent to use his influence for the King and promises to show her gratitude."
+    "summary": "The Queen asks her correspondent to use his influence for the King and promises to show her gratitude.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2500 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-23",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read the decryption as French sentences and compared all sixteen cipher lines with the Maitland Club facsimile. A coherent letter from the salutation to the clear ending. Settled 117 (esperer) and q (j'auray) and corrected 20 to 26 with two strokes. Seven signs remain tentative, the isolated o on line 11 does not fit the sentence, and eight code groups are open."
+    }
+   }
+  ],
+  "key": "partial",
+  "provenance": "project",
+  "credits": [
+   {
+    "who": "tomokiyo",
+    "role": "pointer",
+    "date": "2026-03-17",
+    "note": "Pointed to the HMC VI entry as a possibly undeciphered letter (cryptiana.blogspot.com)."
    }
   ],
   "key_file": "key.txt",
   "gaps": [
    {
     "item": "Address and isolated groups 402, 330, 51, 302, 304",
-    "blocker": "open-codes"
+    "blocker": "no-key-material"
    },
    {
-    "item": "Nine doubtful readings detailed in NOTES.md",
+    "item": "Seven doubtful readings detailed in NOTES.md",
     "blocker": "too-short"
    }
   ]

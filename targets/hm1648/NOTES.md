@@ -1,6 +1,9 @@
 # Henrietta Maria at Saint-Germain, 22 January 1648
 
 [Catalogue 8703](https://cyphersolver.com/solve/8703.html) · **Ciphertext-only break, partial**.
+
+Status: read in part (208 of 223 cipher tokens, 93.3%)
+
 The main text is intelligible. The encrypted address still does not prove who received it.
 The attribution to the marquess of Argyll comes from the collection.
 
@@ -24,12 +27,12 @@ The apparent extra letter before *la vérité* remains visible. The line-by-line
 >
 > <402> Mon cousin <330> ayant apris que le committé des estas en [?] Escosse
 > ont aprouvé les déclarations des <51> à Londres, il me semble que je dois
-> espérer [?] de ce commencement des advantages bien plus considérables pour
+> espérer de ce commencement des advantages bien plus considérables pour
 > les affaires du Roy mon seigneur. Ce que vous y pouvés contribuer m'estant
 > si bien connu, j'y manquerois fort si je ne vous en [?] demandois par [?]
 > vos offices et [o ?] la vérité des reconnoissances que j'en <302> auray
 > si je [?] ne vous asseurois pas qu'elles [?] seront à <304> l'estendue des
-> moyens que j'auray [?] de vous les [?] faire paroistre. Ce sont les subiects de
+> moyens que j'auray de vous les [?] faire paroistre. Ce sont les subiects de
 > cellecy, à quoy je n'ay rien à adiouster, que de vous prier de m'en croire,
 > et que je suis véritablement, mon cousin,
 >
@@ -49,6 +52,9 @@ if she did not assure him of it. The isolated o is unexplained.
   repeats the address and quotes the subscription. Its O resembles the looped P
   here. Neither the searches by date and collection nor the local Cryptiana and
   DECODE project notes yielded a previous reading. No exhaustive priority claim.
+  Satoshi Tomokiyo had drawn attention to the HMC entry as a possibly undeciphered letter on
+  [17 March 2026](https://cryptiana.blogspot.com/2026/03/an-undeciphered-letter-from-henrietta.html),
+  with no reading; the post had no comments when checked on 23 December 2026.
 * The household comparisons [R924](../sp106r924/NOTES.md) and
   [R929](../sp106r929/NOTES.md) use English word codes. The more productive
   analogy was the [Brienne office material](../bordeaux/NOTES.md), with runs
@@ -77,7 +83,7 @@ if she did not assure him of it. The isolated o is unexplained.
 
 Run `python targets/hm1648/decode.py` to regenerate the alignment from
 [key.txt](key.txt). Of **223 cipher tokens** (71 types, address included,
-clear words excluded), **206 are read** (92.4%), nine tentative and eight
+clear words excluded), **208 are read** (93.3%), seven tentative and eight
 open. Including every tentative token would give 215/223 (96.4%).
 The stricter count falls short of the project's 95% threshold.
 
@@ -92,28 +98,32 @@ reconstruct the whole key blindly.
 
 ## Remaining gaps
 
-* 303, 13, 502 occur only in the address. A title and name would suit the
-  position, but no assignment is unique. The larger numbers 402, 330, 302,
-  304 sit at natural breaks or interrupt words and may be padding. They
-  cannot safely be discarded. The number 51 between DES and A LONDRES
-  could denote commissioners but has no second occurrence to check it.
+- The address groups 303, 13 and 502 - blocker: no-key-material; each occurs only once, in the address. A title and name would suit the position, but no assignment is unique.
+- The groups 402, 330, 302, 304 and 51 - blocker: no-key-material; each occurs once. The four larger numbers sit at natural breaks or interrupt words and may be padding. 51 stands between *des* and *à Londres* and could denote commissioners.
+- Seven tentative readings (Transcription doubts) - blocker: too-short; each sign or value has a single example in this letter. A second letter in the same key could settle them.
+
+## Escalation
+
+- [x] siblings: the letters next to no. 34 in the Maitland volume were compared and give no parallel text. No other letter in the key is known here.
+- [x] clear-pages: page 42 is the clear ending of the same letter. No decipherment is printed with it.
+- [x] known-keys: the household word lists R924 and R929 and the Brienne syllabary were compared; no values fit.
+- [x] print: the Maitland Club volume (1840), HMC VI and Cryptiana give the address or a notice only, no reading.
+- [x] key-rebuild: the syllable grid was rebuilt from repeated spellings and its offset tested (Checks).
+- [x] retry: every doubtful sign was compared again with the facsimile in the review of 23 December 2026, which settled 117 on line 5 and q on line 15.
 
 ## Transcription doubts
 
-* Line 2 gives ESTAS, retained as written. The following g is less distinct
-  than in BU E R on line 9. On line 5 the second 107 looks like a repeat.
-  The grid gives ESPEPER. Substituting 117, independently RE on lines 4
-  and 12, gives ESPERER. Line 10 ends in a cramped h with a trailing stroke.
-* Line 11 plain 47 as R gives PAR. The last sign looks like a = O but does
-  not scan. Line 13 plain 9 as E would give SI IE NE, distinct from marked
-  9' B. Line 14 needs EL before LE S. On line 15 the second y-like sign
-  looks like q in the enlargement. Line 16 needs LES, possibly written LEZ.
-  A sharper original and another letter in the same key could settle these.
+- `g` (line 2, before h) - read: e, giving *en*; checked: image, decode; less distinct than the g of BU E R on line 9. ESTAS before it is retained as written.
+- `10` (line 2, first instance) - read: 10' = e, giving *des*; checked: image, decode; the facsimile shows no stroke over this one, and the transcription supplies it.
+- `h` (line 10, last sign) - read: n, giving *en*; checked: image, decode; a cramped h with a trailing stroke.
+- `47` (line 11) - read: r, giving *par*; checked: image, decode; the only plain 47.
+- `a` (line 11, last sign) - read: o; checked: image, decode; clear as a sign but does not scan in the sentence.
+- `9` (line 13) - read: e, giving *si je ne*; checked: image, decode; the only plain 9, distinct from marked 9' = b.
+- `26"` (line 14) - read: el, giving *qu'elles*; checked: image, decode; the only example. An earlier version read it 20".
+- `47'` (line 16) - read: s, giving *les*, possibly written *lez*; checked: image, decode; the only 47 with a single stroke.
 
-* I compared enlarged, unobstructed page images with the decode. There is no
-  independent body transcription known to me. HMC independently records the
-  address. The reading of 51 as figures is clear, its meaning is open.
-  The plain 47 in PAR and single-mark 47 in LES have only one example each.
+There is no independent transcription of the body known to me. HMC independently records the
+address. The reading of 51 as figures is clear, its meaning is open.
 
 ## Tools and files
 
@@ -123,7 +133,7 @@ were exploratory. The final key was reconstructed by hand from repeated
 spellings and the ordered grid. See [French](french.txt), [English](english.txt)
 and [work log](WORKLOG.md). No archive images are included.
 
-The repository validator also passed on the 206 secure tokens alone.
+The repository validator also passed on the 208 secure tokens alone.
 Run `python docs/_validate.py hm1648` after decode.py writes validation.tsv.
 The automated reading check rates the French marginal (7/15 clean segments).
 The line alignment contains cipher figures and is separate from the French prose.
