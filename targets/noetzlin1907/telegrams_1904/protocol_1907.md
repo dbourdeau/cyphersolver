@@ -1,0 +1,6 @@
+# Test 3 : la cle de 1908 contre les listes d'epoque de 1907
+Ecrit le 23/12/2026 13:54:16 CET, avant tout calcul. Deja vu : les pages 1 a 25 de CDLIV.2a.1907.18.2 (listes de 1907) et le resultat du test 1 (0,837, sous la barre). Aucun score de 1907 calcule. A l'oeil, les valeurs concordent souvent : ce n'est donc pas un test aveugle.
+Donnees : key_1908.tsv et transcription_1907.txt du depot (lecteur B), inchangees. Pieces : tous les cables de 1907.18.7 dont la liste d'epoque est dans 1907.18.2, le cable etant reconnu par ses mots-codes.
+Regle : celle du test 1, memes fonctions (outils/lib.py), appliquee ligne a ligne puisque la liste est mot a mot. Un mot est compte s'il est dans la cle, non « plain », et si la liste lui donne une valeur ; accord si la valeur de la cle est contenue dans celle de la liste ou l'inverse. Principal : premiere valeur ; secondaire : une valeur quelconque.
+Temoins : 2 000 cles melangees, graine 1907. Barre : principal >= 0,85 et >= meilleur temoin + 0,30. Une seule mesure.
+Descriptif : combien des 101 mots ouverts de 1907 recoivent une valeur de la liste de leur propre cable, et combien des 335 mots ont une valeur d'epoque. Ces textes sont dechiffres a l'epoque : c'est une transcription, pas un dechiffrement nouveau.
