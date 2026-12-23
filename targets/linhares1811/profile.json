@@ -1,0 +1,195 @@
+{
+ "schema_version": 1,
+ "target": "linhares1811",
+ "title": "A slip in dictionary code and its key, papers of the Counts of Linhares, c. 1811 (ANTT, PT/TT/CLNH/0086/11): dictionary identified, read in part",
+ "documents": [
+  {
+   "id": "slip",
+   "read": "read in part",
+   "shelfmark": "Arquivo Nacional da Torre do Tombo, PT/TT/CLNH/0086/11 (Condes de Linhares, mç. 86, no. 11), view 2; key on views 3-4",
+   "date": "undated; 1809 or later (date of the dictionary), c. 1811-1812 from the example in the key (inference)",
+   "year": 1811,
+   "country": "Portugal",
+   "route": "unknown",
+   "language": "Portuguese",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear text of the slip in the file. The key sheet has a worked example in clear, used only to identify the dictionary."
+   },
+   "length": {
+    "tokens": 26,
+    "distinct": 26,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://digitarq.arquivos.pt/documentDetails/a03cef08d3c04758aa148f5be56d3401 (1182 x 774 pixels; CC BY-SA 4.0 stated by the viewer)",
+    "image_quality": "fair",
+    "notes": "Two transcriptions by two Claude Opus agents, the second blind: 26 of 26 groups the same. One group struck out by the writer is not counted. No person has checked the figures."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Book code on a printed dictionary: number of figures of the page, page, column (1-3), rank of the word in the column; a figure under the group gives the letters to drop from either end. Dictionary: A New Pocket Dictionary of the Portuguese and English Languages, abridged from Vieyra, London, Wingrave, 1809, Part I.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "variable",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": true,
+   "note": "Small figure under a stroke below the group: letters to drop."
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "notes": "By the key sheet, groups that start with 4 to 9 are nulls; none in the slip."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found on 22 Dec 2026: this repository; DECODE public search; HCPortal cryptograms, keys and register; Cryptiana index and six pages; machine-read text of Funchal, O conde de Linhares (1908); three web searches. Other printed letters of the Sousa Coutinho family not consulted.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "Brice Dudout directed the work. Claude Opus agents transcribed, identified the dictionary, looked up the words and wrote the files. No person has checked the figures or the reading.",
+  "tools": [
+   "Digitarq images",
+   "Internet Archive scan and machine-read text of the dictionary",
+   "curl, poppler, sips"
+  ],
+  "models": [
+   "Claude Opus 5.6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "26 legible groups of the slip and the 12 groups of the worked example copied and hashed before any dictionary was opened.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The key sheet gives the rule but not the dictionary. Machine-read text of five Vieyra editions screened for the words of the worked example; the 1809 pocket dictionary has guerra on p. 222 and inevitavel on p. 234.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Worked example looked up on the page images: 11 of 12 groups exact as frozen (bar 9 of 12); the twelfth held a copying slip of ours, corrected on the image afterwards (321118, Franco).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "what": "Shifted pages, -5 to +5: not run in full. Seven of the twelve words have one alphabetical place, so a shifted page can match five at most, below the bar.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "what": "All 26 groups looked up by page, column and rank; two sentences, 21 of 23 words sure, two probable (mano, the name after D.).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Blind second transcription and look-up by another Claude Opus agent: 26 of 26 groups and headwords the same, same text, same doubt on the name.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "literature search",
+   "what": "None found on 22 Dec 2026: this repository; DECODE public search; HCPortal cryptograms, keys and register; Cryptiana index and six pages; machine-read text of Funchal, O conde de Linhares (1908); three web searches. Other printed letters of the Sousa Coutinho family not consulted.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The rule of the code is on the key sheet kept with the slip; the printed dictionary was identified from the worked example.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "key confirms",
+   "independent verification"
+  ],
+  "provenance": "contributed",
+  "fraction_read": 0.913,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading_pt.md: 23 words, 2 probable words counted as not read",
+  "gaps": [
+   {
+    "item": "The name after 'D.' (groups 3241315 and 322332/4) and the word mano before it",
+    "blocker": "too-short",
+    "detail": "Jus + He, taken as José spelled by sound; one occurrence. A second message in this code or a dated family letter could settle it."
+   },
+   {
+    "item": "Part 1 of the message",
+    "blocker": "needs-physical-access",
+    "detail": "The slip starts at '2'; no part 1 among the six images."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "slip",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.tsv",
+    "reading": "reading_pt.md",
+    "translation": "translation_en.md",
+    "language": "pt",
+    "state": "read in part",
+    "note": "21 of 23 words sure. No person has read it against the image.",
+    "summary": "The writer speaks of filling someone's place together with a person who may be 'brother Dom José', asks that it stay secret even from the Ministry, and begs the reader, by the memory of the friend, to come soon."
+   }
+  ],
+  "key_file": "key.tsv",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "solution",
+    "date": "2026-12-22",
+    "note": "Brice Dudout, with Claude Opus agents: dictionary identified, transcription and reading."
+   }
+  ],
+  "notes": "The shelfmark was in the raw harvest research/torre_do_tombo/hits.jsonl of this repository, without a lead or catalogue entry."
+ }
+}
