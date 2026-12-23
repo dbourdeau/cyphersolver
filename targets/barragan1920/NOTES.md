@@ -1,0 +1,42 @@
+# barragan1920: General Juan Barragán, Mexico City, to General Fortunato Maycotte, 15 April 1920, "clave uno veinte"
+
+FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, movimiento revolucionario de 1920, fols. 15-17 (UNM fapecft item 5841) (catalogue 11825). The scans are linked, not copied.
+
+**Read in part.** 58 of 72 cipher words are sure (81 %).
+
+[First two forms, PDF p. 15-16](texts/t1_reading.md) ([English](texts/t1_translation.md), [scan](https://econtent.unm.edu/digital/api/collection/fapecft/id/5841/download#page=15)) · [Third form, PDF p. 17 (held out)](texts/t2_reading.md) ([English](texts/t2_translation.md), [scan](https://econtent.unm.edu/digital/api/collection/fapecft/id/5841/download#page=17))
+
+| Text | Groups | Cipher words | Sure | Restored | Not read |
+|---|---|---|---|---|---|
+| First two forms, PDF p. 15-16 | 334 | 64 | 51 | 13 | 0 |
+| Third form, PDF p. 17 (held out) | 38 | 8 | 7 | 1 | 0 |
+
+A word is *sure* when every letter comes from the key as written. A word with a slip, a number missing from the key or a letter restored by sense is not counted.
+
+## Key
+Four bands of 26 numbers (1-26, 27-52, 53-78, 79-99), each the alphabet a to z in order, starting at 1 = m, 27 = c, 53 = i, 79 = e. Full list in [key.tsv](key.tsv).
+
+Found by machine on the first two forms: search over the starting letter of each band, for several alphabets and band lengths, scored with Spanish five-letter sequences. The heading *clave uno veinte* may name the key (20 = f, no simple link was found).
+
+## Test
+| Held-out passage | |
+|---|---|
+| Groups (in the key) | 38 (38) |
+| Score with the frozen key | -1.967 |
+| Best of 2000 shuffled keys | -4.955 |
+| Shuffled keys at or above | 0 |
+| Words read strictly | 7 of 8 (bar 60 %) |
+
+The test passed. Details in [verification/README.md](verification/README.md).
+
+## Context
+Obregón had fled Mexico City a few days before and reached Guerrero. Maycotte, to whom this warning is addressed, went over to him.
+
+## Limits
+- No person has checked the transcription or the readings. Both readers are the same model.
+- A word seems to be missing near the start (*informes ... tomada por Obregón*). *Route* in the translation is a guess.
+- *estos* runs across the second and third forms and is counted once, in the first.
+- The two readers differ on 3 of 372 groups. A third look at the scan, with the text known, took the figures of the second reader: 51, 02 and 28 (first reading 59, 03 and 38). The key and the held-out form are not affected.
+
+## Prior work
+None found on 22 Dec 2026: catalogue 11825 (its check of 21 Dec found no DECODE record and nothing in the Cryptiana pages unsolved.htm and GL.htm), targets/, open pull requests with their files, issues, HCPortal cryptogram names, three web searches, and the text of Roberto Narváez, 'Sobre algunos sistemas criptográficos mexicanos de principios del siglo XX' (Documenta & Instrumenta 2015), searched for the names. The key was compared with those of the other Mexican folders in open pull requests: #3112 (sapien1908), #3084 (ballesteros1908), #3105 (diezgutierrez1878), #3107 (escobedo1876), #3116 (corona1871), #3082 (canales1878) and #3059 (mierteran1879). No key is the same. Not checked: DECODE and Cryptiana live, Narváez's articles in Historia Mexicana (the site excludes our crawler) and his book of 2019. No claim of priority.
