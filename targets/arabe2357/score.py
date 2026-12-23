@@ -1,4 +1,4 @@
-"""Word cover and trigram score shared by control.py here and in targets/arabe1224 (tables cached in the temp folder)."""
+"""Word cover and trigram score used by control.py (tables cached in the temp folder)."""
 import csv,sys,gzip,json,re,random,math,os,pickle,tempfile
 from collections import Counter,defaultdict
 sys.stdout.reconfigure(encoding='utf8')

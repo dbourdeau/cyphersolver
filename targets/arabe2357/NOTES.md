@@ -136,7 +136,7 @@ the text is lists of drug names, with kundur and sandarus together in 47 of the 
 - view 57 (y 430): ordinary letters written apart - blocker: too-short; not this alphabet, not counted
 
 ## Escalation
-- [x] siblings: whole tract, views 28-128, opened; Arabe 1224 (`targets/arabe1224`) has a different alphabet
+- [x] siblings: whole tract, views 28-128, opened; Arabe 1224 (own write-up, split off) has a different alphabet
 - [x] siblings: f. 1v (view 10) copied from both scans and decoded, 23 Dec: six words, four read, one corrected, one not understood
 - [x] siblings: Arabe 2764 compared, all openings, 23 Dec: shares many sections, bears out four restored words, explains none of the unread ones
 - [ ] siblings: Arabe 2765 (btv1b11002293d), lists in clear: views 8, 14-16 only; one word borne out; compare the rest. Then Gotha A 1299
