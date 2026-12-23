@@ -29,6 +29,6 @@ for t in (36, 44):
             if n in (401, 366): note = {401: 'word code; so in the gloss; the register has neerlage', 366: 'word code, not settled: the word in the gloss is secours or faveurs; the register has clachten'}[n]
             elif t == 36 and n == 29: note = 'stands for both b and y'
             out.append(f'{t}\t{n}\t{v}\t{c}\t{note}')
-out += [l for l in open(sys.argv[2], encoding='utf-8').read().splitlines() if l.startswith(('43\t', '76\t'))]  # tables 43 and 76 come from haren1672/ and conference1673/, keep them
+out += [l for l in open(sys.argv[2], encoding='utf-8').read().splitlines() if l.startswith(('43\t', '76\t'))]  # tables 43 and 76 come from haren1672/, conference1673/ and bruyninx1675/, keep them
 print('groups in all, without the three indicators:', total)
 open(sys.argv[2], 'w').write('\n'.join(out) + '\n')

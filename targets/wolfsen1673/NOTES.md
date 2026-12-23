@@ -8,6 +8,8 @@ Nationaal Archief, NL-HaNA 3.01.18 (Fagel) inv. 365, scan 0062 (right page) and 
 
 **Table 44 again, from Vienna (added 23 December 2026).** The envoys Heemskerck and Hamel Bruyninx used table 44, with another number for *a* and under the number 76, in their report of the conference of 23 September 1673, also deciphered on the page at the time: see [conference1673/NOTES.md](conference1673/NOTES.md). It gives b, f, k, l, w and y, which Wolfsen's letter lacks, and five word codes: the rows 76 of `key.tsv`.
 
+**Table 76 again, two years later (added 24 December 2026).** Hamel Bruyninx still used it on 7 April 1675, in a letter also deciphered on the page at the time: see [bruyninx1675/NOTES.md](bruyninx1675/NOTES.md). The table of 1673, unchanged, gives 209 of 212 letters; the letter adds three word codes.
+
 Everything below is about Wolfsen's letter.
 
 ## System
