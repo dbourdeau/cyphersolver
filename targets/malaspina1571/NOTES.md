@@ -1,7 +1,8 @@
 # malaspina1571: the cipher of Guglielmo Malaspina, Prague to Mantua, 30 May 1571
 
 Status: **decoded, not read** here; **already known in clear** (two slips of the time lie on the letter). New here: the key, rebuilt from the
-first slip and tested on the second passage. Test passed (0.949), under a rule amended after the cipher had been seen: see "Test".
+first slip and tested on the second passage. Test passed (0.949) only under a rule amended
+after the cipher had been seen; the rule first fixed would have failed. Key proposed, not validated: see "Test".
 
 Archivio di Stato di Mantova, Archivio Gonzaga, b. 452, ff. 117-118 and 121-122 (Vestigia 6488), with the slips numbered 116 and 118.
 Photographs: vestigia.hu, used for reading only, none reproduced here.
