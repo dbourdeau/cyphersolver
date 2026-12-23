@@ -14,6 +14,14 @@
    ],
    "rows": [
     {
+     "target": "**Unknown writer, western Arabic book of prayers and magic**, ingredients, sura names, places and numbers in a sign alphabet, Bibliothèque nationale de France, Arabe 1224, ff. 142r–241v (not a catalogue entry; not on DECODE)",
+     "date": "undated; paper compared with late 16th century",
+     "landed": "23 Dec 2026",
+     "extent": "partial (109 of 145 cipher words, 75.2%)",
+     "result": "**Key recovered from ciphertext-only**: runs after the clear word “sura” taken as names of suras, which fall in the order of the Quran; an incense list gave most of the rest. A curse, incense, animals to slaughter, treasure places, spirits, days and repetitions. 21 of the 109 words are single letters used as numbers. Values from the sura and incense pages beat all 2,000 shuffled keys on the other 139 runs, not a blind test; the general test is underdetermined. Open: 25 words with corrected spelling, 11 not understood. AI reading, not checked by a person who reads Arabic.",
+     "where": "[`targets/arabe1224/`](targets/arabe1224/) · [write-up](https://cyphersolver.com/arabe1224.html)"
+    },
+    {
      "target": "**Benito Pérez and Pascual Juárez (Mexico City, Orizaba) → Félix Díaz**, two letters, CEHM-Carso, Fondo DCXXI, DCXXI.8.824.2 and 9.919.1 (not a catalogue entry; contributed by Brice Dudout, PR #3299; not on DECODE)",
      "date": "21 Apr and 31 Aug 1923",
      "landed": "23 Dec 2026",
@@ -3187,6 +3195,14 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**Unknown writer, Arabic treasure-hunting tract**, ingredients of the incense in a sign alphabet, Bibliothèque nationale de France, Arabe 2357, ff. 12r–58v (not a catalogue entry; not on DECODE)",
+     "date": "undated; volume 16th–17th century",
+     "landed": "23 Dec 2026",
+     "extent": "partial (359 of 483 cipher words, 74.3%)",
+     "result": "**Key recovered from adjacent plaintext**: the clear incense lists of the same tract gave twelve values; letters written over the signs on f. 32r by an early hand agree with the ten that occur there and value 19 signs. Kundur and sandarac, blue bdellium, storax, church incense, animal hair and feathers, and a few directions. Open: 97 words with copying slips restored by sense, 18 that need the second value of a sign, 9 not understood, five runs in other signs. Statistical tests weak or underdetermined; the key rests on the gloss. AI reading, not checked by a person who reads Arabic.",
+     "where": "[`targets/arabe2357/`](targets/arabe2357/) · [write-up](https://cyphersolver.com/arabe2357.html)"
+    },
     {
      "target": "**Generals Gerónimo Treviño and Francisco Naranjo (Monterrey) → Minister of War, Mexico City**, four part-cipher telegrams, SEDENA XI/481.4/9919, pp. 6–7 and 24–26; 9920, pp. 50–51; 9922, p. 21 (cat. 11481 and three more; contributed by Brice Dudout, PRs #3213 and #3327)",
      "date": "5 Apr – 10 Jun 1878",

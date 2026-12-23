@@ -9971,6 +9971,22 @@
    "by": "Andrew Beling with AI agents",
    "year": 1928,
    "note": "targets/dioikitikon1925/key/. 466 entries and 51 form signs of the Ministry's Ελληνικόν Κρυπτογραφικόν Λεξικόν, rebuilt from the clerks' pencil glosses on sixteen telegrams of 1928-1929, the office's decipherments and pages 1-35 of the 1937 printing. The key's year is in its name; the telegrams are of 1928-1929. The key of 1930 has the same dictionary and rows with new page labels (verification/key1930/)."
+  },
+  {
+   "id": "k-arabe2357",
+   "label": "Key to the signs of the treasure tract in BnF Arabe 2357, ff. 12r-58v (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Claude (AI model) for Daniel Bourdeau",
+   "year": null,
+   "note": "41 signs; 19 values from letters written over the signs on f. 32r by an early hand, the rest from repeated words; three signs have a second or third letter. targets/arabe2357/key.tsv."
+  },
+  {
+   "id": "k-arabe1224",
+   "label": "Key to the signs of BnF Arabe 1224, ff. 142r-241v (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Claude (AI model) for Daniel Bourdeau",
+   "year": null,
+   "note": "31 signs, one letter each, a few letters with two shapes. targets/arabe1224/key.tsv."
   }
  ],
  "links": [
@@ -16759,6 +16775,18 @@
    "target": "martelli1496",
    "how": "rebuilt from",
    "note": "from the contemporary plaintext of c. 64r and the glosses of c. 54r; made without sight of the ciphertext-only key, 27 of 33 values the same"
+  },
+  {
+   "key": "k-arabe2357",
+   "target": "arabe2357",
+   "how": "rebuilt from",
+   "note": "rebuilt from the clear lists of the tract and the letters over the signs on f. 32r"
+  },
+  {
+   "key": "k-arabe1224",
+   "target": "arabe1224",
+   "how": "rebuilt from",
+   "note": "rebuilt from the names of suras on ff. 240v-241v and the incense list of f. 215v"
   }
  ],
  "sources": [
@@ -19907,6 +19935,14 @@
   {
    "source": "s-cyphersolver",
    "key": "k-dioikitikon1925"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-arabe2357"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-arabe1224"
   }
  ],
  "unlinked": {
