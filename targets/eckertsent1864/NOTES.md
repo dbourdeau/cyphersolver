@@ -240,7 +240,7 @@ Not searched:
 
 ## Images checked
 
-Every telegram was read on the image, 50 ledger pages in all, and the volunteers' text corrected. Images are linked, not copied. Telegrams cited from the volunteers' text only are marked so.
+Every telegram was read on the image, 50 ledger pages in all, and the volunteers' text corrected. Images are linked, not copied. One crop (p. 353) is on the page docs/eckertsent1864.html, with the Library's credit; its terms are in targets/eckert1862/NOTES.md, Source and terms. Telegrams cited from the volunteers' text only are marked so.
 
 A second AI agent, which built neither group, copied telegrams from the images without seeing our text:
 

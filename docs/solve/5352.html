@@ -52,7 +52,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 5352 · class B · priority 5.0 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 5352 · class B · priority 5.0 · attempted, open</p>
   <h1>Leopoldo O’Donnell cipher letter to Espartero, 22 October 1839, reply on enemy movements from Camarillas</h1>
   <p class="sub">The compact folded dispatch preserves field cipher use during the last year of the First Carlist War.</p>
   <dl class="facts">
@@ -90,19 +90,22 @@ THE CIPHER
     - Official archive description: https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4180419
 
 WHAT IS KNOWN
-  Status: Original images inspected. No matching decipherment was located.
-  Outcome so far: not yet attempted by the project
+  Known so far (checked 21 Oct 2026): 11 of 21 cipher words sure with one key for the three letters (Brice Dudout, PR #3268, 23 Dec 2026). Mark Vladimir Prizmic had the system, three words and 19 values first (Zenodo, 13 Dec 2026).
+  Still open: Other letters of O'Donnell or Espartero of autumn 1839; the search in DECODE, Cryptiana, HCPortal and print.
+  History and prior art: Original images inspected. A partial decipherment by Mark Vladimir Prizmic is on Zenodo (13 Dec 2026).
+  Outcome so far: attempted, open: deciphered in part (targets/odonnell1839, in progress)
   Check first: Review the enlarged gallery images 14–15 and compare the code groups with the other signed letters of 21–22 October.
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/odonnell1839/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/odonnell1839/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/odonnell1839/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -142,7 +145,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/odonnell1839/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+5352&amp;target=catalogue+5352
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -158,12 +161,12 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> The small stamped document contains a numeric run opening 12 10 7 8 24 11 40. See also the signed end on image 15. (https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4180419; checked 2026-12-08 by dbourdeau with Codex) <a href="https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4180419" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 21 Oct 2026</span> 11 of 21 cipher words sure with one key for the three letters (Brice Dudout, PR #3268, 23 Dec 2026). Mark Vladimir Prizmic had the system, three words and 19 values first (Zenodo, 13 Dec 2026).</p><p class="ko"><i class="o">open</i> Other letters of O'Donnell or Espartero of autumn 1839; the search in DECODE, Cryptiana, HCPortal and print.</p>
 
-
-<p><b>Status and prior art.</b> Original images inspected. No matching decipherment was located.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project.</p>
+<p><b>History and prior art.</b> Original images inspected. A partial decipherment by Mark Vladimir Prizmic is on Zenodo (13 Dec 2026).</p>
+<p><b>Outcome so far.</b> attempted, open: deciphered in part (targets/odonnell1839, in progress)</p>
 <p><b>Check first.</b> Review the enlarged gallery images 14–15 and compare the code groups with the other signed letters of 21–22 October.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/odonnell1839/NOTES.md" rel="noopener">targets/odonnell1839/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/odonnell1839" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -186,7 +189,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=ef920a92"></script>
+<script src="catalogue-data.js?v=a82e807c"></script>
 <script src="site.js?v=24d6371d"></script>
 </body>
 </html>

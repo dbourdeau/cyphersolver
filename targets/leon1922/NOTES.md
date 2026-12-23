@@ -39,7 +39,18 @@ Not clean:
 - L7 *Zaragoza*: the third number is cut off.
 - L8 *Nicolas*: typed *Nicolos*. The slip has Nicolas.
 
+## Transcription doubts
+- `?7` (L2.01, *Lic*) - read: ?7; checked: image, decode, transcription; the typist typed 10 :7 43, so a figure is missing on the page itself; the sense wants an i (17, 27 or 37); left open
+- `1?` (L7.09, *Zaragoza*, third number) - read: 1?; checked: image, decode, transcription; cut off at the right edge, and the one difference between the two blind copies; the maintainers' review of PR #3276 saw the same on the scan; the sense wants an r (18); left open
+
+The copies do not differ anywhere else: 351 numbers of the held-out letters and 268 of the glossed letters (verification/README.md)
+
+## Remaining gaps
+- Lic and Gral (L2), Sierra (L4), Nicolas (L8) - blocker: no-key-material; the typist left out or mistyped a figure in the cipher itself
+- Zaragoza (L7), third number - blocker: illegible; cut off on the right
+
 ## Limits
+- The letters give the place of the addressee as "N.O."; New Orleans is our expansion.
 - In L7 the names of the four officers (Enrique Martínez Castro, José Contreras, Fernando Soto, P. Castillo) rest on the key alone. We have not found these men elsewhere.
 - L3: the third name at the foot is "de la Hoz"; the cipher gives *Ariza*.
 - L6: the gloss reads "la división"; the cipher goes on, *la Div Arenas*.

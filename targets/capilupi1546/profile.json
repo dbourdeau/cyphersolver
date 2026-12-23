@@ -7,7 +7,7 @@
    "id": "img-02r",
    "read": "read in part",
    "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera C, Capilupi Ippolito, sfasc. I, cc. 80a-80h; image 02r (labels follow the order of the Lodovico images of cc. 80a-80h; the folio number of this page has not been seen)",
-   "date": "17 May, year not on the docket ('Capilupo da Civitavecchia 17 mayo'); 1546 by the catalogue, 1545 by the content (to check)",
+   "date": "'Capilupo da Civitavecchia', 27 (or 17) May, with 46 above it on the docket; 1545 has been proposed from the content",
    "year": 1546,
    "country": "Italy",
    "route": "Ippolito Capilupi (Civitavecchia) -> Ferrante Gonzaga",
@@ -506,7 +506,7 @@
   ],
   "method": "key recovered from ciphertext-only",
   "key": "partial",
-  "method_basis": "The key of system Y was proposed by Claude Fable 5.2 from the ciphertext alone (no crib, no period table), frozen, gated on the training folios and passed one preregistered measure on the held-out folio 05r. It is partial for the target: code 11 is doubtful, and system X (03r, 09r) has only a proposed key that failed its test on 23 Dec 2026.",
+  "method_basis": "The key of system Y was proposed by Claude Fable 5.2 from the ciphertext alone (no crib, no period table), frozen, gated on the training folios and passed one preregistered measure on the held-out folio 05r. It is partial for the target: one compound sign (three places) is not in it, and system X (03r, 09r) has only a proposed key that failed its test on 23 Dec 2026.",
   "contribution": [
    "transcription",
    "key recovered"
@@ -552,8 +552,18 @@
    },
    {
     "item": "05r under the read bar (135 of 148 sure, 91.2 %)",
-    "blocker": "illegible",
-    "detail": "read again blind on 22 Dec and on screenshots on 23 Dec 2026; 7 probable, 5 restored and 1 unresolved words left. On fece and più three blind readers see a 9, the sign sheets of 18 Nov a 7, the arbiter was unsure"
+    "blocker": "workable",
+    "detail": "7 probable, 5 restored and 1 unresolved words left. On fece and più (and che on 07r) three blind AI readers see a 9, the sign sheets of 18 Nov a 7; one look by a person at the full-size Estense image would settle them"
+   },
+   {
+    "item": "05v, 06r, 06v, 07r and 04r: 15 probable, 5 restored and 1 unresolved words",
+    "blocker": "workable",
+    "detail": "the same look at the full-size images"
+   },
+   {
+    "item": "compound sign (02r line 8, 05r lines 11 and 16)",
+    "blocker": "workable",
+    "detail": "may be che; not in the key; compare the ch' in clear on 03r"
    },
    {
     "item": "the key on capilupi1545 c. 48 and c. 49r",
@@ -562,16 +572,16 @@
    },
    {
     "item": "date of the letters",
-    "blocker": "needs-physical-access",
-    "detail": "the docket of the second letter reads received 7 June 1546, but the content (Orleans marriage still pending; Charles of Orleans died 9 Sept 1545) points to 1545. Docket reading and year to check"
-   },
-   {
-    "item": "pencil carta letters 80a, 80c, 80e-80h",
     "blocker": "workable",
-    "detail": "folio numbers seen on 23 Dec 2026: 03r 107, 04r 108, 05r 109, 06r 110, 07r 111, 09r 112; in pencil 80b on 03r, 80d on 05r"
+    "detail": "both dockets have 46 (looked at on 23 Dec 2026); the Orleans marriage of 06v fits better before Charles of Orleans died on 9 Sept 1545. The clear page of the first letter has a dateline to read"
    },
    {
-    "item": "catalogue 2188 (cc. 44-47): 8 unsettled cells, 14 restored words, a human check",
+    "item": "pencil carta letters 80a, 80e-80h",
+    "blocker": "workable",
+    "detail": "folio numbers seen on 23 Dec 2026: 03r 107, 04r 108, 05r 109, 06r 110, 07r 111, 09r 112; in pencil 80b on 03r, 80d on 05r, 80c on 04r"
+   },
+   {
+    "item": "catalogue 2188 (cc. 44-47): 8 unsettled cells, 16 restored and 1 probable words, a human check",
     "blocker": "workable",
     "detail": "194 of 211 cipher words sure (91.9 %); Estense images online"
    }
@@ -579,7 +589,7 @@
   "notes": "Two letters of Ippolito Capilupi in two cipher systems. System Y (02r, 04r, 05r, 05v, 06r, 06v, 07r) read with a key proposed by Claude Fable 5.2 and measured on the held-out folio 05r. 652 of 692 words sure (94.2 %) since the check on screenshots of 23 Dec 2026; 650 after the blind second reading of 22 Dec, 635 (91.8 %) before. System X (03r, 09r, about 1,400 of 5,773 transcribed digits) decoded, not read: the key proposed on 23 Dec 2026 failed its test (M 0.563, bar 0.60). Same system as Camillo Capilupi's c. 48 and c. 49r (capilupi1545); not the homophonic alphabet of Camillo's 8 May 1545 letter there.",
   "fraction_read": 0.942,
   "fraction_read_method": "measured",
-  "fraction_read_source": "23 Dec 2026, after the check on screenshots (captures_check/): dudout/reading.md, system Y folios only, 692 words, 652 sure = 94.2 % strict; 26 probable, 10 restored and 4 unresolved are holes. Before: 650 = 93.9 % (blind second reading of 22 Dec), 635 = 91.8 %. System X (03r, 09r) decoded, not read, and not counted.",
+  "fraction_read_source": "23 Dec 2026, after the check on screenshots (captures_check/): dudout/reading.md, system Y folios only, 692 words, 652 sure = 94.2 % strict; 26 probable, 10 restored and 4 unresolved are holes. Before: 650 = 93.9 % (blind second reading of 22 Dec), 635 = 91.8 %. System X (03r, 09r) decoded, not read, and not counted. With catalogue 2188 in the same key (194 of 211): 846 of 903 = 93.7 %.",
   "key_file": "dudout/key.txt",
   "texts": [
    {
@@ -598,15 +608,21 @@
      "by": "Claude Opus 5.5 (API), for Brice Dudout",
      "date": "2026-11-12",
      "note": "read as sentences by Claude Opus 5.5 (API), 12 Nov 2026; no human review Integration check 13 Nov 2026: strict share (sure only) 118/128 = 92.2 %; the contributor's sure + probable figure was 96.9 %. Since the patch of PR #984 (sheets C and R, plates 2511 and 2511c, the interlinear rule): 122/128 = 95.3 % sure, 4 probable, 2 unresolved; the class stays read in part, because a sign check does not change a class."
-    }
+    },
+    "cipher_words": 128,
+    "holes": 6
    },
    {
-    "doc": "img-03r",
-    "label": "Image 03r, system X (decoded, not read)",
+    "doc": [
+     "img-03r",
+     "img-09r"
+    ],
+    "label": "Images 03r and 09r, system X (decoded, not read)",
     "transcription": "system_x_2312/transcription_X.txt",
     "language": "it",
     "state": "decoded, not read",
-    "summary": "Second cipher system with clear Italian between cipher passages and partial second-hand glosses. A proposed key failed its test on 23 Dec 2026; no reading is given."
+    "summary": "A second cipher system, with clear Italian between the cipher passages on 03r and small letters above some figures. The key proposed on 23 Dec 2026 failed its test. The file is the printed output of that test: the mechanical decode of 09r only, not a reading.",
+    "decryption": "system_x_2312/MEASURE-09r.txt"
    },
    {
     "doc": "img-04r",
@@ -624,7 +640,9 @@
      "by": "Claude Opus 5.5 (API), for Brice Dudout",
      "date": "2026-11-12",
      "note": "read as sentences by Claude Opus 5.5 (API), 12 Nov 2026; no human review Integration check 13 Nov 2026: strict share (sure only) 114/118 = 96.6 %; the contributor's sure + probable figure was 99.2 %. Since the blind second reading of 22 Dec 2026: 116/118 sure."
-    }
+    },
+    "cipher_words": 118,
+    "holes": 2
    },
    {
     "doc": "img-05r-05v",
@@ -642,7 +660,9 @@
      "by": "Claude Opus 5.5 (API), for Brice Dudout",
      "date": "2026-11-12",
      "note": "read as sentences by Claude Opus 5.5 (API), 12 Nov 2026; no human review. 05r alone 93.9 %, with 05v 94.3 %: under the 95 % bar, read in part Integration check 13 Nov 2026: strict share (sure only) 138/158 = 87.3 %; the contributor's sure + probable figure was 94.3 %. Since the blind second reading of 22 Dec 2026: 142/158 sure. Since the check on screenshots of 23 Dec 2026: 144/158 sure."
-    }
+    },
+    "cipher_words": 158,
+    "holes": 14
    },
    {
     "doc": "img-06r-07r",
@@ -660,18 +680,15 @@
      "by": "Claude Opus 5.5 (API), for Brice Dudout",
      "date": "2026-11-12",
      "note": "read as sentences by Claude Opus 5.5 (API), 12 Nov 2026; no human review Integration check 13 Nov 2026: strict share (sure only) 261/288 = 90.6 %; the contributor's sure + probable figure was 96.5 %. Since the blind second reading of 22 Dec 2026: 270/288 sure."
-    }
+    },
+    "cipher_words": 288,
+    "holes": 18
    },
    {
-    "doc": "img-09r",
-    "label": "Image 09r, system X (decoded, not read)",
-    "transcription": "system_x_2312/transcription_X.txt",
-    "language": "it",
-    "state": "decoded, not read",
-    "summary": "Second cipher system with partial second-hand glosses. A proposed key failed its test on 23 Dec 2026; no reading is given."
-   },
-   {
-    "doc": "c2188-46r-46v",
+    "doc": [
+     "c2188-44r-44v",
+     "c2188-46r-46v"
+    ],
     "label": "Camillo Capilupi, Bolduch ('s-Hertogenbosch), 11 Dec 1545, to Ferrante Gonzaga (catalogue 2188, cc. 44r-46v)",
     "transcription": "merchant_2188/transcription_pass1.txt",
     "decryption": "merchant_2188/decryption_pass1.txt",
@@ -686,7 +703,9 @@
      "by": "maintainer review, round 34 (Claude Opus 5.5)",
      "date": "2026-12-10",
      "note": "Jason Alan Merchant's reading (issue #1650). The decode was reproduced with the frozen key and measure, and the 16 holes were recounted. Strict share: 194 of 211 cipher words sure (91.9%, Pass-1 digits; corrected 11 Dec 2026 after issue #1650 comments: cotzichi = comunichi and gra[n] [m]ale = gran male, 3 more sure words; the post-decode corrections count as holes). 44r-44v were in the key's build set. The digits and the clear text are one machine transcription, not checked on the image. The English translation was made in this review."
-    }
+    },
+    "cipher_words": 211,
+    "holes": 17
    }
   ],
   "parts": [
@@ -694,21 +713,28 @@
     "label": "system Y: images 02r, 04r, 05r, 05v, 06r, 06v, 07r",
     "records": "img-02r, img-04r, img-05r-05v, img-06r-07r",
     "method": "key recovered from ciphertext-only",
-    "extent": "complete",
-    "basis": "1-2 digit substitution proposed by Claude Fable 5.2, frozen (SHA-256 76ab7684...955e), PASS on held-out 05r (M 0.7962 vs controls max 0.175; MESURE-1555-H.txt); 96.5 % of words sure or probable; code 11 doubtful"
+    "extent": "partial",
+    "basis": "1-2 digit substitution proposed by Claude Fable 5.2, frozen (SHA-256 76ab7684...955e), PASS on held-out 05r (M 0.7962 vs controls max 0.175; MESURE-1555-H.txt); 652 of 692 words sure (94.2 %) on 23 Dec 2026"
+   },
+   {
+    "label": "catalogue 2188: Camillo Capilupi, 11 Dec 1545 (cc. 44r-46v)",
+    "records": "c2188-44r-44v, c2188-46r-46v",
+    "method": "key recovered from ciphertext-only",
+    "extent": "partial",
+    "basis": "decoded by Jason Alan Merchant with this target's key, unchanged; 44r-44v were in the key build, 46r-46v were not; 194 of 211 words sure (91.9 %)"
    },
    {
     "label": "system X: images 03r, 09r",
     "records": "img-03r, img-09r",
     "method": "not solved",
     "extent": "none",
-    "basis": "transcribed only; partial glosses recorded, not alignable"
+    "basis": "two blind readings; the key proposed on 23 Dec 2026 failed its single test on 09r (M 0.563, bar 0.60)"
    }
   ],
   "codes_open": {
    "open": 1,
    "total": 24,
-   "tokens_open": 7
+   "tokens_open": 3
   },
   "sign_check": [
    {
@@ -755,6 +781,7 @@
     "sheet_faults": "none found",
     "note": "Sheet R (follow-up), system Y; no digit of sheet C, two new controls. The checker is the contributor of the reading. Answers: sign_check/sheet-R-answers.json (exported 2026-11-18T16:51:36Z); results: sign_check/sheet-R-results.tsv. The committed transcriptions are not yet recoded (NOTES)."
    }
-  ]
+  ],
+  "key_evidence": "Held-out test: folio 05r was kept out of the key build; the frozen key gives M 0.7962 there against 0.175 for the best of 200 permuted keys (dudout/MESURE-1555-H.txt, re-run on 13 Nov 2026). The same key, unchanged, decodes cc. 46r-46v of Camillo Capilupi's letter of 11 Dec 1545, also outside the build (M 0.821 against 0.152)."
  }
 }

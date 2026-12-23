@@ -5167,7 +5167,7 @@
    "shelfmark": "Nationaal Archief, The Hague, 1.01.02 (Staten-Generaal), inv. 12586.93, 12586.94",
    "folio_note": "12586.69 (1660) is Vogelsang/Le Maire and shows no cipher note: dropped; Slingelandt not confirmed",
    "cls": "C",
-   "status": "NA catalogue: partly in cipher. PHYSICAL only (checked 23 Oct 2026). Not on DECODE. 27 Oct 2026: still not digitised; the Nationaal Archief has been asked whether a digital copy exists that is not online (reply awaited).",
+   "status": "NA catalogue: partly in cipher. PHYSICAL only (checked 23 Oct 2026). Not on DECODE. 27 Oct 2026: still not digitised; the Nationaal Archief has been asked whether a digital copy exists that is not online (reply awaited). A key to try: the 1673-74 key of targets/wijngaerden1673 (PR #3307, 23 Dec 2026).",
    "why": "Dutch diplomacy in Denmark after the Peace of Copenhagen and before the 1672 war.",
    "importance": 2,
    "solvability": 1,
@@ -20722,7 +20722,7 @@
    },
    "repository": "ags",
    "known": "Tomokiyo gives keys for 18 of the 20 records, and his Philip II articles cover the other two: 1386,92 (Cg.1 letter to Juana, 26 Mar 1557) and 1386,1 (15 Mar 1577, Idiaquez and Gonzalez de Mendoza to Philip II, deciphered by Carlos Köpte; PARES gives 1557). Partial work reported by shimakaze-maker (issue #2194, with Codex, v3 bundle of 135 files, not downloaded or checked here): 1,102 of 1,130 cipher words of 6 Sep 1534 'strictly read' and five other documents, the 1543 postscript and one other as a collation against contemporary decipherments; the counts are the contributor's and not independently verified. targets/figueroa1534 holds the 1553 letters decoded with the Imperial-cipher key, with holes (Craig Vander Galien's 1548 letter is in targets/eraso1552).",
-   "open": "The bundle's transcriptions, key tables and scripts (waiting for a maintainer's approval to download, or a pull request); a second reader for any of the reported readings; the 1534, 1536, 1543 and 1557 letters are not yet read here.",
+   "open": "The bundle's transcriptions, key tables and scripts (waiting for a maintainer's approval to download, or a pull request); a second reader for any of the reported readings; EST,LEG,1367,56-57 (2 July 1534) is read here (targets/figueroa1534, PR #3267); the letters of 6 September 1534, 1536, 1543 and 1557 are not.",
    "as_of": "2026-12-15"
   },
   {
@@ -20907,50 +20907,6 @@
    "repository": "ags"
   },
   {
-   "id": 748,
-   "counted": true,
-   "year": 1646,
-   "date": "1646",
-   "title": "Antonio Ronquillo → duque de Arcos (viceroy of Naples) on a secret meeting in Italy, 1646",
-   "correspondents": "Antonio Ronquillo → Rodrigo Ponce de León, IV duque de Arcos",
-   "place": "Italy",
-   "language": "Spanish",
-   "region": "Italy",
-   "period": "1611-1650",
-   "shelfmark": "AHNOB, OSUNA,C.3456,D.102-103; OSUNA,C.3456,D.104-106",
-   "folio_note": "2 items; images online",
-   "cls": "C",
-   "status": "PARES hits (27 Oct 2026, \"carta cifrada\"/\"cifrada\"). PARES full-text search matches words, not the phrase, so a term hit is a pointer; the hit-list title says the letter is in cipher, not whether a decipherment is filed with it. Not in the repo (known.py: no hits for C.3456 or \"duque de Arcos\"). Narrowed 11 Nov 2026 to the two Ronquillo items: the third item, D.107 (Ludovico Ridolfi, Rome 8 May 1646), was deciphered in part by Brice Dudout (PR #403, targets/ridolfi1646/). His notes on the rest, not checked here: D.102-106 are Spanish letters of Ronquillo in other systems than D.107; D.104 has its decipherment of the time in D.105; D.106 is a cipher table, which does not fit D.107; the 1645 Frías key does not read D.104.",
-   "why": "Cipher intelligence to the viceroy of Naples the year before the Masaniello revolt.",
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Scored from the PARES hit list (title, dates, signatura only) during the 27 Oct 2026 PARES batch (research/pares_ags/, screen.py + reading of the top of screen_ranked.tsv); full description and images not viewed",
-   "verify": "Open both descriptions and images.",
-   "links": [
-    {
-     "label": "PARES 6449321 (OSUNA,C.3456,D.102-103)",
-     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/6449321"
-    },
-    {
-     "label": "PARES 6449341 (OSUNA,C.3456,D.104-106)",
-     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/6449341"
-    }
-   ],
-   "seen": "catalogue",
-   "source": "PARES sweep (AHNOB)",
-   "prior_art": "not searched (importance 2)",
-   "ark": "",
-   "scored": "sweep",
-   "access": "online",
-   "access_note": "online (backfilled 28 Oct 2026 from the entry: 3 items; images online PARES hits (27 Oct 2026, \"carta cifrada\"/\"cifrada\"). PARES...)",
-   "repository": "ahnob",
-   "outcome": "attempted, open",
-   "known": "D.107 (Ludovico Ridolfi, Rome 8 May 1646) is deciphered in part with a key recovered from the ciphertext by Brice Dudout (targets/ridolfi1646, ridolfi1646.html; 396 of 431 words, 91.9% by the read bar; 5 nomenclator codes open) and has left this entry. Brice Dudout's notes on the Ronquillo items, not checked here: D.102-106 are Spanish letters of Ronquillo in other systems than D.107; D.104 has its decipherment of the time in D.105; D.106 is a cipher table that does not fit D.107; the 1645 Frías key does not read D.104.",
-   "open": "The two Ronquillo items (AHNOB OSUNA C.3456, D.102-106), not worked here: test D.106 as the key of the Ronquillo letters and read D.104 against its decipherment of the time in D.105.",
-   "as_of": "2026-11-27"
-  },
-  {
    "id": 749,
    "counted": true,
    "year": 1626,
@@ -21066,10 +21022,10 @@
    "language": "Spanish",
    "region": "Italy",
    "period": "1560-1589",
-   "shelfmark": "AGS, EST,LEG,1401-1432 (Génova): EST,LEG,1401,41; EST,LEG,1401,53; EST,LEG,1401,54; EST,LEG,1401,225; EST,LEG,1405,119; EST,LEG,1408,159; EST,LEG,1410,115; EST,LEG,1413,172; EST,LEG,1413,173; EST,LEG,1413,235; EST,LEG,1413,239; EST,LEG,1414,4; EST,LEG,1414,8; EST,LEG,1414,15; EST,LEG,1414,16; EST,LEG,1414,22; EST,LEG,1414,26; EST,LEG,1414,32; EST,LEG,1414,38; EST,LEG,1414,39; EST,LEG,1414,40; EST,LEG,1414,46; EST,LEG,1414,49; EST,LEG,1414,54; EST,LEG,1414,67; EST,LEG,1414,85; EST,LEG,1414,93; EST,LEG,1414,98; EST,LEG,1414,99; EST,LEG,1414,100; EST,LEG,1414,107; EST,LEG,1414,153; EST,LEG,1414,161; EST,LEG,1414,163; EST,LEG,1414,242; EST,LEG,1416,11; EST,LEG,1416,17; EST,LEG,1416,18; EST,LEG,1416,20; EST,LEG,1416,22; EST,LEG,1416,58; EST,LEG,1416,62; EST,LEG,1416,79; EST,LEG,1416,80; EST,LEG,1416,81; EST,LEG,1416,171; EST,LEG,1416,172; EST,LEG,1418,2; EST,LEG,1418,6; EST,LEG,1418,9; EST,LEG,1418,10; EST,LEG,1418,124; EST,LEG,1418,125; EST,LEG,1419,5; EST,LEG,1419,7; EST,LEG,1430,169; EST,LEG,1430,170; EST,LEG,1432,169",
+   "shelfmark": "AGS, EST,LEG,1401-1432 (Génova): EST,LEG,1401,41; EST,LEG,1401,53; EST,LEG,1401,54; EST,LEG,1401,225; EST,LEG,1405,119; EST,LEG,1408,159; EST,LEG,1410,115; EST,LEG,1413,172; EST,LEG,1413,173; EST,LEG,1413,235; EST,LEG,1413,239; EST,LEG,1414,4; EST,LEG,1414,8; EST,LEG,1414,15; EST,LEG,1414,16; EST,LEG,1414,22; EST,LEG,1414,26; EST,LEG,1414,32; EST,LEG,1414,38; EST,LEG,1414,39; EST,LEG,1414,40; EST,LEG,1414,46; EST,LEG,1414,49; EST,LEG,1414,54; EST,LEG,1414,67; EST,LEG,1414,85; EST,LEG,1414,93; EST,LEG,1414,98; EST,LEG,1414,99; EST,LEG,1414,100; EST,LEG,1414,107; EST,LEG,1414,153; EST,LEG,1414,161; EST,LEG,1414,163; EST,LEG,1414,242; EST,LEG,1416,11; EST,LEG,1416,17; EST,LEG,1416,18; EST,LEG,1416,20; EST,LEG,1416,22; EST,LEG,1416,58; EST,LEG,1416,62; EST,LEG,1416,79; EST,LEG,1416,80; EST,LEG,1416,81; EST,LEG,1416,171; EST,LEG,1416,172; EST,LEG,1418,2; EST,LEG,1418,6; EST,LEG,1418,9; EST,LEG,1418,10; EST,LEG,1418,124; EST,LEG,1418,125; EST,LEG,1419,5; EST,LEG,1419,7; EST,LEG,1430,169; EST,LEG,1430,170",
    "folio_note": "58 items; images online",
    "cls": "C",
-   "status": "PARES hits (27 Oct 2026, \"carta cifrada\"/\"cifrada\"; EST,LEG,1401,54, 1416,11 and 1416,79 also \"no descifrada\"). Pairs of \"Carta cifrada\" and \"Duplicado de carta cifrada\" of the same letter are common (e.g. 1414, 1416). PARES full-text search matches words, not the phrase, so a term hit is a pointer; the hit-list title says the letter is in cipher, not whether a decipherment is filed with it. Sibling of the Binasco 1592 row already here (EST,LEG,1424,79). EST,LEG,1394,247 (PARES 3576569, García de Toledo to Philip II, 16 July 1565), found in the sweep, is targets/toledo1565/, already solved, and was taken out of this row at the merge review (27 Oct 2026); its key (two-digit homophonic, 12-43) is the first to try on the García de Toledo items here. known.py missed it because the repo writes \"AGS Estado leg. 1394 no. 247\", not \"EST,LEG,1394,247\"; re-run with \"leg. 1401/1405/1408/1410/1413/1414/1416/1418/1419/1430/1432\": no other hits for the remaining legajos (checked 27 Oct 2026).",
+   "status": "PARES hits (27 Oct 2026, \"carta cifrada\"/\"cifrada\"; EST,LEG,1401,54, 1416,11 and 1416,79 also \"no descifrada\"). Pairs of \"Carta cifrada\" and \"Duplicado de carta cifrada\" of the same letter are common (e.g. 1414, 1416). PARES full-text search matches words, not the phrase, so a term hit is a pointer; the hit-list title says the letter is in cipher, not whether a decipherment is filed with it. Sibling of the Binasco 1592 row already here (EST,LEG,1424,79). EST,LEG,1394,247 (PARES 3576569, García de Toledo to Philip II, 16 July 1565), found in the sweep, is targets/toledo1565/, already solved, and was taken out of this row at the merge review (27 Oct 2026); its key (two-digit homophonic, 12-43) is the first to try on the García de Toledo items here. known.py missed it because the repo writes \"AGS Estado leg. 1394 no. 247\", not \"EST,LEG,1394,247\"; re-run with \"leg. 1401/1405/1408/1410/1413/1414/1416/1418/1419/1430/1432\": no other hits for the remaining legajos (checked 27 Oct 2026). EST,LEG,1410,115 (Idiáquez and Mendoza, 24 Nov 1577) is deciphered in part: 640 of 703 words, 91.0%, with the 1577 Genoa key (targets/idiaquez1577/, 23 Dec 2026); the other items stay open. EST,LEG,1432,169 (Vivas, 8 November 1603) was taken out on 23 Dec 2026: its clear copy of the time is EST,LEG,1432,61 (targets/vivas1603). That table (Tomokiyo's Cp.39) is a held key to try on the Genoa items of about 1595 to 1604; it also fits 1430,169 and 1430,170 (PR #3297, in review).",
    "why": "The densest cipher run in the sweep (about 80 items, 1571-1587 mostly): duplicates of the same letter give depth, and the series spans the 1570s-80s Italian cipher changes (see the key leads).",
    "importance": 3,
    "solvability": 3,
@@ -47400,24 +47356,24 @@
   {
    "id": 1555,
    "counted": true,
-   "year": 1544,
-   "date": "undated (1539-1557)",
-   "title": "Ippolito Capilupi → Ferrante Gonzaga, letter with cipher inserts and no decipherment",
+   "year": 1546,
+   "date": "10 May 1546 (docket; the content suggests 1545)",
+   "title": "Ippolito Capilupi → Ferrante Gonzaga, Rome, 10 May 1546: two pages in a second cipher (images 03r and 09r)",
    "correspondents": "Ippolito Capilupi (Gonzaga agent in Rome, later bishop of Fano) → Ferrante I Gonzaga",
-   "place": "Rome (probably)",
+   "place": "Rome",
    "language": "Italian",
    "region": "Italy",
    "period": "1497-1559",
    "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera C, Capilupi, Ippolito, sfasc. I, cc. 80a-80h",
-   "folio_note": "8 leaves (cc. 80a-80h); 'Inserti in cifra privi di decifrato'",
+   "folio_note": "Images 03r (c. 80b, f. 107) and 09r (f. 112) of cc. 80a-80h; about 1,400 figures, with clear Italian and small letters above some figures",
    "cls": "A",
-   "status": "Estense catalogue: cipher inserts WITHOUT decipherment. Not on DECODE or in the repo. A sibling, Capilupi to Ercole Gonzaga, Rome 18 June 1544, enclosed 'in cifra e decifrata' in Ercole's letter to Ferrante of 28 June 1544 (Lettera G, sfasc. III cc. 88-92), gives a likely key source.",
+   "status": "Narrowed on 23 Dec 2026 to the pages still unread. The other pages of cc. 80a-80h are in another cipher and are read in part (targets/capilupi1546, 652 of 692 cipher words, Brice Dudout). For 03r and 09r a key was proposed on 23 Dec 2026 and failed its single held-out test (0.563 against a bar of 0.60): decoded, not read. Estense catalogue: cipher inserts WITHOUT decipherment. Not on DECODE or in the repo. A sibling, Capilupi to Ercole Gonzaga, Rome 18 June 1544, enclosed 'in cifra e decifrata' in Ercole's letter to Ferrante of 28 June 1544 (Lettera G, sfasc. III cc. 88-92), gives a likely key source.",
    "why": "Rome news for Ferrante Gonzaga from the family's agent at the Curia (Paul III, Farnese-Gonzaga rivalry, the Piacenza affair of 1547 are all in range).",
    "importance": 4,
    "solvability": 4,
    "difficulty": 3,
    "score_note": "Scored from the archive description during the Oct 2026 Italy sweep; not viewed",
-   "verify": "View scans; rebuild the Capilupi key from the deciphered 18 June 1544 letter (sfasc. III cc. 88-92) and apply",
+   "verify": "Compare with the deciphered letter of 18 June 1544 (Lettera G, sfasc. III cc. 88-92); look for another text in this system. Both pages are used up as test pages. Transcription: targets/capilupi1546/system_x_2312/transcription_X.txt",
    "links": [
     {
      "label": "Lodovico record",
@@ -47472,7 +47428,7 @@
    "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori: Lettera F, Felipe II, rey de España, sfasc. II, cc. 5-6; Lettera F, Felipe II, rey de España, sfasc. I, cc. 35-40; Lettera F, Felipe II, rey de España, sfasc. II, cc. 24-25",
    "folio_note": "25-06-1546: Lettera F, Felipe II, rey de España, sfasc. II, cc. 5-6 (In spagnolo. Lettera parzialmente cifrata.); 14-03-1553: Lettera F, Felipe II, rey de España, sfasc. I, cc. 35-40 (In spagnolo. Lettera parzialmente cifrata.); 16-06-1563: Lettera F, Felipe II, rey de España, sfasc. II, cc. 24-25 (In spagnolo. Lettera parzialmente cifrata. Luogo di incerta lettura.)",
    "cls": "A",
-   "status": "Estense catalogue (Lodovico Media Library / Estense Digital Library): In spagnolo. Lettera parzialmente cifrata, decifrata alla c. 11. | In spagnolo. Lettera parzialmente cifrata, decifrata alla c. 14r. | In spagnolo. Lettera parzialmente cifrata. | In spagnolo. Lettera parzialmente cifrata. Luogo di incerta lettura. No decipherment mentioned in the record. Not on DECODE, not in the repo (known.py (your repo + DECODE + Cryptoole list) on the names: no hits). Undeciphered (as catalogued): 25 Jun 1546, 4 Aug 1548, 24 Nov 1551 (two letters), 14 Mar 1553, 16 Jun 1563 (Ferrante I died 1557: recipient to be checked). Deciphered: 23 May 1547 (clear at c. 11), 8 Mar 1549 (clear at c. 14r). Narrowed 14 Nov 2026: the letters of 4 Aug 1548 and 24 Nov 1551 (two) are read in part, and those of 23 May 1547 and 8 Mar 1549 are covered by their contemporary decipherments, in targets/gonzaga1549 (WAINUT's work, folder wainut/, formerly targets/gonzaga1549/wainut; Imperial Cipher of 1544-1554, the same key as Charles V's letters to Ferrante). The three letters left here were decoded there from one rough blind pass and are not read. The letter catalogued 16 Jun 1563 opens 'El Principe' and is addressed to Ferrante, who died in 1557, so it is earlier than January 1556 (WAINUT). Two more Philip letters in the same cipher, not transcribed: sfasc. I cc. 15-17 (cipher with a clear slip) and cc. 32-34 (Monzón, 6 Oct 1552, cipher only), pointed out by Brice Dudout (issue #615).",
+   "status": "Estense catalogue (Lodovico Media Library / Estense Digital Library): In spagnolo. Lettera parzialmente cifrata, decifrata alla c. 11. | In spagnolo. Lettera parzialmente cifrata, decifrata alla c. 14r. | In spagnolo. Lettera parzialmente cifrata. | In spagnolo. Lettera parzialmente cifrata. Luogo di incerta lettura. No decipherment mentioned in the record. Not on DECODE, not in the repo (known.py (your repo + DECODE + Cryptoole list) on the names: no hits). Undeciphered (as catalogued): 25 Jun 1546, 4 Aug 1548, 24 Nov 1551 (two letters), 14 Mar 1553, 16 Jun 1563 (Ferrante I died 1557: recipient to be checked). Deciphered: 23 May 1547 (clear at c. 11), 8 Mar 1549 (clear at c. 14r). Narrowed 14 Nov 2026: the letters of 4 Aug 1548 and 24 Nov 1551 (two) are read in part, and those of 23 May 1547 and 8 Mar 1549 are covered by their contemporary decipherments, in targets/gonzaga1549 (WAINUT's work, folder wainut/, formerly targets/gonzaga1549/wainut; Imperial Cipher of 1544-1554, the same key as Charles V's letters to Ferrante). Of the three letters left here, 25 June 1546 is deciphered in part (156 of 185 words), 16 June 1553 in part (287 of 328), and 14 March 1553 is transcribed and decoded, not read. The letter catalogued 16 Jun 1563 opens 'El Principe' and is addressed to Ferrante, who died in 1557, so it is earlier than January 1556 (WAINUT). Two more Philip letters in the same cipher, sfasc. I cc. 15-17 (18 Mar 1549, with a clear slip) and cc. 32-34 (Monzón, 6 Oct 1552, with a clear sheet), pointed out by Brice Dudout (issue #615). Since 22 Dec 2026 the cipher of cc. 15r, 32r-32v, 34r, 35r-35v and 40r-40v (18 Mar 1549, 6 Oct 1552, 14 Mar 1553) is transcribed there and decoded with WAINUT's key (Brice Dudout, PR #3270); decoded, not read.",
    "why": "Philip's own ciphered correspondence with the governor of Milan during his regency and the 1548-51 'felicísimo viaje'; deciphered siblings in the same file.",
    "importance": 4,
    "solvability": 5,
@@ -47523,7 +47479,7 @@
    },
    "repository": "estense",
    "outcome": "attempted, open",
-   "known": "Narrowed 14 Nov 2026: the letters of 4 Aug 1548 and 24 Nov 1551 (two) are read in part in targets/gonzaga1549 (gonzaga1549.html, read in part; WAINUT's table for the Imperial Cipher of 1544-1554, recovered from the contemporary decipherments and frozen: c. 10r 75 of 80 words, c. 26r 75 of 91, c. 28r D-E 56 of 66), and those of 23 May 1547 and 8 Mar 1549 are covered by their contemporary decipherments (c. 11, c. 14r). The three letters left here (25 Jun 1546, 14 Mar 1553, the one catalogued 16 Jun 1563) were decoded there from one rough blind pass and are not read. The 1563 letter opens 'El Principe' and is addressed to Ferrante, who died in 1557, so it is earlier than January 1556 (WAINUT). targets/philip1546 (Status: in progress, 8 Nov 2026, no profile) holds the image access route and early notes only. The letter catalogued 16 Jun 1563 (cc. 24-25) is dated 16 Jun 1553: the ink date on c. 24v reads \"a xvj de junio 1553\" and the \"1563(?)\" is a separate grey pencil note (checked on the Estense scans by minimumnz with Gemini 4 Neon, AI only, no person, 14 Dec 2026, issue #2299). Youngwoo Yoon read it in part (287 of 328 words, issue #1752, 10 Dec 2026; targets/gonzaga1549).",
+   "known": "Narrowed 14 Nov 2026: the letters of 4 Aug 1548 and 24 Nov 1551 (two) are read in part in targets/gonzaga1549 (gonzaga1549.html, read in part; WAINUT's table for the Imperial Cipher of 1544-1554, recovered from the contemporary decipherments and frozen: c. 10r 75 of 80 words, c. 26r 75 of 91, c. 28r D-E 56 of 66), and those of 23 May 1547 and 8 Mar 1549 are covered by their contemporary decipherments (c. 11, c. 14r). The three letters left here (25 Jun 1546, 14 Mar 1553, the one catalogued 16 Jun 1563) were decoded there from one rough blind pass and are not read. The 1563 letter opens 'El Principe' and is addressed to Ferrante, who died in 1557, so it is earlier than January 1556 (WAINUT). targets/philip1546 (Status: in progress, 8 Nov 2026, no profile) holds the image access route and early notes only. The letter catalogued 16 Jun 1563 (cc. 24-25) is dated 16 Jun 1553: the ink date on c. 24v reads \"a xvj de junio 1553\" and the \"1563(?)\" is a separate grey pencil note (checked on the Estense scans by minimumnz with Gemini 4 Neon, AI only, no person, 14 Dec 2026, issue #2299). Youngwoo Yoon read it in part (287 of 328 words, issue #1752, 10 Dec 2026; targets/gonzaga1549). The cipher of sfasc. I cc. 15r, 32r-32v, 34r, 35r-35v and 40r-40v is transcribed and decoded with WAINUT's key (Brice Dudout, PR #3270, 22 Dec 2026): 0.898 to 0.928 of the letters agree with the sheets of the time.",
    "open": "25 Jun 1546 (sfasc. II cc. 5-6), 14 Mar 1553 (sfasc. I cc. 35-40) and the letter dated 16 Jun 1553 (catalogued 1563; sfasc. II cc. 24-25, read in part by Youngwoo Yoon: 41 holes, 37 cancellations and 52 tentative tokens not checked on the images): decoded, not read (the first two), read in part (the third); each needs a sign-by-sign pass in a named sign set; no outside blocker (Estense images open). For 14 Mar 1553 the Spanish sheet on cc. 37r-38r and the Italian summary on c. 36 serve as cribs. Also in the same cipher and not transcribed: sfasc. I cc. 15-17 (cipher with a clear slip) and cc. 32-34 (Monzón, 6 Oct 1552) (Brice Dudout, issue #615).",
    "as_of": "2026-12-14",
    "reserved": {
@@ -64389,74 +64345,6 @@
    },
    "vetting_note": "Hold, session review 4 Nov 2026: batch said open from the catalogue title alone, 'Prøver paa en dansk Chiffer-Skrift med Nøgle'. Samples with their key may stand beside their plaintext, and no leaf is online. Needs a KB scan of Additamenta 163 kvart.",
    "repository": "kb-dk"
-  },
-  {
-   "id": 2188,
-   "counted": true,
-   "year": 1545,
-   "date": "10 Dec 1545",
-   "title": "Camillo Capilupi → Ferrante Gonzaga, 'Bolduch' ('s-Hertogenbosch), 10 Dec 1545, partly in cipher (digits)",
-   "correspondents": "Camillo Capilupi → Ferrante Gonzaga",
-   "place": "'Bolduch' ('s-Hertogenbosch)",
-   "language": "Italian",
-   "region": "Italy",
-   "period": "1497-1559",
-   "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera C, Capilupi, Camillo, cc. 44-47",
-   "folio_note": "8 canvases. Digit runs on 44r (6 lines), 44v (about 20), 46r (4), 46v (4); 45r-45v clear; 47 address and docket.",
-   "cls": "B",
-   "status": "Split on 4 Nov 2026 from lead 2163, which keeps cc. 17-19. Record: 'Lettera parzialmente cifrata. Data topica specifica: Bolduch'. Manifest uuid e801746d-f7c5-47e0-aa2d-5ab1c0ac30df. Review batch b68 saw continuous digits with vertical strokes and no decipherment on 44v and 46v (enlarged crops) or on the leaf views of 44r and 46r.",
-   "why": "A Gonzaga agent at Charles V's court in 1545; a sister letter to catalogue 1565 (targets/capilupi1545), with no decipherment on the leaf.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Scored from the Lodovico record and the review of lead 2163 (batch b68, 4 Nov 2026)",
-   "verify": "Run a third prior-art search and open Chiesi's essay on the Capilupi-Gonzaga letters. Compare the digits with the unread digits of c. 48 and c. 49r (catalogue 1565) and the Ercole fonds cc. 88-92.",
-   "links": [
-    {
-     "label": "Capilupi 10 Dec 1545 record",
-     "href": "https://lodovico.medialibrary.it/media/schedadl.aspx?id=e801746d-f7c5-47e0-aa2d-5ab1c0ac30df"
-    },
-    {
-     "label": "Capilupi 10 Dec 1545 IIIF manifest",
-     "href": "https://edl-jarvis.cultura.gov.it/meta/iiif/e801746d-f7c5-47e0-aa2d-5ab1c0ac30df/manifest"
-    }
-   ],
-   "seen": "image",
-   "source": "Split from lead 2163 in the Nov 2026 leads review",
-   "prior_art": "open as far as checked (4 Nov 2026, batch b68): known.py on Capilupi and Bolduch; two web searches found nothing on the December letter; no cryptiana or Lasry entry found",
-   "needs_archive_scan": "no",
-   "access_note": "IIIF scans online on Lodovico / Estense Digital Library, CC BY-NC-SA, no login",
-   "vetting_note": "Not yet vetted as its own lead. Cipher seen with no decipherment on the leaf (batch b68), but only two searches were run and Chiesi's essay on the Capilupi-Gonzaga letters was not seen. Needs that essay and a third search before it can be promoted.",
-   "ark": "",
-   "scored": "vetted",
-   "vetting": {
-    "date": "2026-11-04",
-    "by": "Claude Sonnet 5.5 vetting agent",
-    "seen": {
-     "kind": "scan",
-     "where": "Estense Digital Library / Lodovico IIIF manifest https://edl-jarvis.cultura.gov.it/meta/iiif/e801746d-f7c5-47e0-aa2d-5ab1c0ac30df/manifest (8 canvases, cc. 44r-47v); canvases 44r, 44v, 45r, 45v, 46r and 46v downloaded at 1000-1300 px and viewed whole on 4 Nov 2026 (47r-47v, address and docket, not re-viewed).",
-     "extent": "Digit runs inside a clear Italian letter: 44r about 7 lines at the foot, 44v about 20 lines mixed with short clear stretches, 46r 4 lines mid-page, 46v 3 lines at the foot above the dateline 'Da Bolduch alli xi di decemb. 1545' and the signature 'Camillo Capilupo'; roughly 1,200 digits by eye, not counted by machine. 45r-45v are clear Italian prose. After the 46r run the clear text goes on with news (Queen Maria at Utrecht, English ambassadors, the Turk before Buda), so the digits are inserts in the letter.",
-     "cipher": "Continuous strings of digits with no word division, vertical strokes marking some breaks, a few clear words intercalated on 44v (e.g. 'allhora fu forza che', 'della qual cosa resagli la causa', 'onde con questo adito', 'Appresso gli ricordai la importanza ch'era alle cose di parma et di piacenza'); one underlined run on 44v. Digit groups run on, so the unit size is not visible. The clear Italian before and after each run is the covering letter and is not a decipherment of the digits: it differs from them in length and sense, and no interlinear or marginal plaintext is written over, under or beside any run on cc. 44r, 44v, 45r, 45v, 46r or 46v. No key table on the leaves."
-    },
-    "prior_art": {
-     "decode": "known.py 'Capilupi', 'Bolduch', 'Campori': hits only catalogue 1564 and 1565 (other shelfmarks), leads 2163 and this lead, the repo target targets/capilupi1545; no DECODE record in the harvested dump for this letter.",
-     "tomokiyo": "known.py found no cryptiana row for Capilupi; web search 'Capilupi cipher 1545 Ferrante Gonzaga ... cryptiana OR DECODE OR Lasry' returned only unrelated Venice, papal and Brno Gonzaga-1400 items; no Tomokiyo page on Camillo Capilupi.",
-     "lasry": "The same web search returned Lasry/Simonetta/Biermann on the Antonio Elio papal cipher (1530s-40s) and nothing on Capilupi or Ferrante Gonzaga's agents; no GL.htm entry for Capilupi.",
-     "edition": "Web search for Chiesi's essay found it to be L. Chiesi, 'Papa Giulio III e la guerra di Parma e della Mirandola secondo il carteggio di Ippolito Capilupi con Ferrante Gonzaga', Atti e memorie Deput. storia patria prov. modenesi s. IV (1893) 215-230: it is on Ippolito, 1550-51, so it does not cover Camillo's Dec 1545 letter; the essay itself was not opened. No other edition of Camillo Capilupi's letters found; a May 1545 Camillo letter to Ercole Gonzaga with a contemporary decipher exists in a calendar, a sibling and not this letter.",
-     "literature": "Three web searches (Italian and English; Camillo Capilupi, Bolduch/'s-Hertogenbosch, Capilupi cifra Ferrante Gonzaga Carlo V) found no study of this letter or its cipher; the Accademia Virgiliana volume on the Capilupi family of Mantua was not opened."
-    },
-    "key_check": "No key tested here on these digits. Catalogue 1565 (targets/capilupi1545/key.tsv) is a different system, a signs-and-digit-marks homophonic alphabet for 8 May 1545; the digit runs of cc. 48 and 49r of the same target are unread, and its own tests found no fixed pair grid. The Ercole fonds cc. 88-92 hold deciphered 1544 digit-cipher Capilupi material that has not been compared with these runs.",
-    "key_held": "targets/capilupi1545/key.tsv (signs, 8 May 1545) is held; it was not applied to these digits and is not shown to be the same system. Not blocking.",
-    "duplicates": "known.py on 'Capilupi', 'Bolduch', 'e801746d', 'Campori': lead 2163 (cc. 17-19, closed read: postscript written out on c. 18r), catalogue 1564 and 1565 and this lead; cc. 44-47 appear only here and in the split note of 4 Nov 2026. DECODE: none. No duplicate.",
-    "verdict": "open"
-   },
-   "repository": "estense",
-   "reserved": {
-    "by": "Jason Alan Merchant",
-    "since": "2026-12-10",
-    "until": "2026-12-24",
-    "kind": "claim"
-   }
   },
   {
    "id": 2192,
@@ -84881,70 +84769,6 @@
    "repository": "unidentified"
   },
   {
-   "id": 2845,
-   "counted": true,
-   "language": "Spanish",
-   "region": "Spain",
-   "cls": "B",
-   "score_note": "Scored from the Arxius en linia record (15 Nov 2026, wave 7); the vetting block says what was viewed",
-   "links": [
-    {
-     "href": "https://arxiusenlinia.cultura.gencat.cat/#/cercabasica/detallunitat/ANC1-700-T-429",
-     "label": "Arxius en linia record ANC1-700-T-429"
-    }
-   ],
-   "source": "Arxius en linia (arxiusenlinia.cultura.gencat.cat) JSON backend in Chrome, wave 7, 15 Nov 2026",
-   "ark": "",
-   "needs_archive_scan": "no",
-   "year": 1873,
-   "date": "10 Dec 1873",
-   "period": "1801-1900",
-   "title": "Telegram in number cipher, Head of the Political Section of Gobernacion, Madrid to the Governor of Tarragona, 10 Dec 1873 (Josep Anselm Clave papers)",
-   "correspondents": "Head of the Political Section of Gobernacion, Madrid -> the Governor of Tarragona",
-   "place": "Madrid / Zaragoza -> Tarragona",
-   "shelfmark": "Arxiu Nacional de Catalunya, ANC1-700 Josep Anselm Clave, 700-T-429",
-   "folio_note": "1 unit, 1 leaf, 1 image (printed Despacho telegrafico form, manuscript); digitised on Arxius en linia",
-   "status": "Online (1 image). Spanish telegraph cipher of the First Republic, 1873: sheet marked 'Clave N. 34': about 190 two-digit groups with a few clear words. No decipherment on or with the sheet (viewed 15 Nov 2026). Catalogue: 'el contingut del telegrama esta xifrat'.",
-   "why": "Short numeric telegrams of the Spanish Interior Ministry in 1873, with named keys (Clave 13, Clave 34) and clear word fragments inside the groups: a small code family for a rebuild by crib and frequency.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "verify": "Check the other Clave telegrams of the same fonds and Spanish telegraph-code literature for a 1873 table.",
-   "seen": "image",
-   "scored": "vetted",
-   "vetting": {
-    "date": "2026-11-15",
-    "by": "claude session 15 Nov 2026 (Claude Sonnet 5.5), Chrome wave 7 vetting",
-    "seen": {
-     "kind": "scan",
-     "where": "Arxius en linia, ANC1-700-T-429: image at static.arxiusenlinia.cultura.gencat.cat/active/GANC/TEXTUAL/1/700/0/429/, opened in Chrome 15 Nov 2026.",
-     "extent": "one leaf, one image, about 190 groups",
-     "cipher": "Viewed on the image 15 Nov 2026: Madrid to Tarragona 10 Dec 1873, Jefe Seccion politica Gobernacion, headed 'Clave N. 34'; about 190 two-digit groups with a few clear words ('de gobernador desde', 'de V.L. hasta'). No decipherment on or with the sheet; 1 image."
-    },
-    "prior_art": {
-     "decode": "known.py plus the DECODE dumps (research/catalogue_harvest/decode views.jsonl, views_b, views_c: about 2,450 records) and the Cryptoole snapshot, 15 Nov 2026: no record for this shelfmark, writer, fonds or correspondent (the dumps are partial, so 'not on DECODE' is as far as they go).",
-     "tomokiyo": "Tomokiyo's Cryptiana: a web search for the names and the archive returned nothing (15 Nov 2026), and the live code/GL.htm (Lasry's AI-assisted list) was searched for the shelfmark and names: no entry; no page on this item in the repo holdings (known.py).",
-     "lasry": "GL.htm (Lasry's list, 15 Nov 2026): searched for this shelfmark, fonds and the names, no entry. Lasry's papers: nothing found.",
-     "edition": "None known: the Josep Anselm Clave papers (ANC1-700) have no published edition of the telegrams that this pass found; the Gaceta de Madrid (BOE) prints the clear telegram traffic of 1873 and not these cipher sheets (web search 15 Nov 2026).",
-     "literature": "Web search 15 Nov 2026 (telegrama cifrado 1873 Gobernacion clave gobernador): nothing on a cipher of the Ministry of the Interior of the First Republic or on these telegrams."
-    },
-    "searches": [
-     {
-      "query": "known.py 'ANC1-700', 'Clave', 'Zaragoza 1873' and the Arxius en linia cipher terms (xifrat, xifrada, cifrado, 38 terms)",
-      "result": "only the sweep rows and the three Clave telegrams"
-     },
-     {
-      "query": "web: telegrama cifrado 1873 Ministro de la Gobernacion clave gobernador civil Tarragona",
-      "result": "BOE Gaceta pages of plain telegram traffic; no cipher"
-     }
-    ],
-    "key_check": "No key held. The two later sheets name their key ('Clave L. 13', 'Clave N. 34'), which implies a numbered family of keys at the Interior Ministry; no table is known. The clear fragments inside the groups ('tambien', 'de gobernador desde') are cribs.",
-    "duplicates": "known.py 'ANC1-700', 'Clave', 'Anselm' (15 Nov 2026): no hit in the ledgers; the other Clave telegrams are the siblings 2843-2845 of this wave. One cipher per sheet is possible; they may share a family.",
-    "verdict": "open"
-   },
-   "repository": "unidentified"
-  },
-  {
    "id": 2846,
    "counted": true,
    "language": "Spanish",
@@ -85514,7 +85338,7 @@
    "place": "unknown",
    "shelfmark": "Fundacion Hospital de Benasque, Fundacion Alcort, ES/FHB - CD/ALCORT/D/0086 ('Documentos cifrados')",
    "folio_note": "1 leaf, folio, paper",
-   "status": "Online on DARA (images, CC BY-NC-SA 4.0). DARA: 'Documento cifrado', 1 hoja, language/script 'Escritura cifrada', subject 'Encriptacion'. The thumbnail shows about 28 lines of cipher signs edge to edge (viewed 15 Nov 2026); no clear text on the leaf and none filed beside it in the series.",
+   "status": "Online on DARA (images, CC BY-NC-SA 4.0). DARA: 'Documento cifrado', 1 hoja, language/script 'Escritura cifrada', subject 'Encriptacion'. The thumbnail shows about 28 lines of cipher signs edge to edge (viewed 15 Nov 2026); no clear text on the leaf and none filed beside it in the series. The letter and syllable table of issue #2953 (Lance Skarada) agrees with D/0040-0041 and D/0043-0045 of the same papers, which were deciphered at the time (targets/guastalla1683, PR #3266).",
    "why": "A full page of a single cipher in the same 'Documentos cifrados' series as D/0055 (6 leaves, wave 8), uncatalogued as to writer or date; found by the retry of the DARA 'cifrado' search.",
    "importance": 2,
    "solvability": 3,
@@ -180157,7 +179981,10 @@
     "since": "2026-12-09",
     "until": "2026-12-23",
     "kind": "claim"
-   }
+   },
+   "outcome": "attempted, open: deciphered in part (targets/wessel1771, in progress)",
+   "known": "195 of 252 words certain (77.4%) with a key recovered from adjacent plaintext (Brice Dudout, PR #3287, 23 Dec 2026); the word korczyńskiemi in article 6 is Jakub Frąckiewicz's (issue #2693) and is marked restored.",
+   "open": "47 probable and 10 restored words."
   },
   {
    "id": 4982,
@@ -202979,7 +202806,7 @@
    "shelfmark": "AHN DIVERSOS-COLECCIONES,195,N.51, PARES 4180419 images 8–9",
    "folio_note": "Gallery images 8–9. The second leaf is signed at headquarters in Camarillas on 21 October and addressed to the Duke of la Victoria. Long runs of two-digit groups follow a header about an earlier courier. Its continuous text and numbered groups differ from the other signed letter of 21 October.",
    "cls": "B",
-   "status": "Original images inspected. No matching decipherment was located.",
+   "status": "Original images inspected. A partial decipherment by Mark Vladimir Prizmic is on Zenodo (13 Dec 2026).",
    "why": "The compact folded dispatch preserves field cipher use during the last year of the First Carlist War.",
    "importance": 3,
    "solvability": 3,
@@ -203028,7 +202855,10 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahn"
+   "repository": "ahn",
+   "outcome": "attempted, open: deciphered in part (targets/odonnell1839, in progress)",
+   "known": "48 of 53 cipher words sure with one key for the three letters (Brice Dudout, PR #3268, 23 Dec 2026). Mark Vladimir Prizmic had the system, three words and 19 values first (Zenodo, 13 Dec 2026).",
+   "open": "Other letters of O'Donnell or Espartero of autumn 1839; the search in DECODE, Cryptiana, HCPortal and print."
   },
   {
    "id": 5351,
@@ -203044,7 +202874,7 @@
    "shelfmark": "AHN DIVERSOS-COLECCIONES,195,N.51, PARES 4180419 images 12–13",
    "folio_note": "Gallery images 12–13. The writer reports receiving Alcalá’s news at ten in the morning and plans to proceed to Camarillas. The second leaf signs off on 21 October and addresses the Duke of la Victoria. A separate clear letter to Alcalá on images 10–11 reports related movements, with a different addressee and document text.",
    "cls": "B",
-   "status": "Original images inspected. No matching decipherment was located.",
+   "status": "Original images inspected. A partial decipherment by Mark Vladimir Prizmic is on Zenodo (13 Dec 2026).",
    "why": "The compact folded dispatch preserves field cipher use during the last year of the First Carlist War.",
    "importance": 3,
    "solvability": 3,
@@ -203093,7 +202923,10 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahn"
+   "repository": "ahn",
+   "outcome": "attempted, open: deciphered in part (targets/odonnell1839, in progress)",
+   "known": "2 of 4 cipher words sure as written, 2 corrected (counts as read under the short-text floor) with one key for the three letters (Brice Dudout, PR #3268, 23 Dec 2026). Mark Vladimir Prizmic had the system, three words and 19 values first (Zenodo, 13 Dec 2026).",
+   "open": "Other letters of O'Donnell or Espartero of autumn 1839; the search in DECODE, Cryptiana, HCPortal and print."
   },
   {
    "id": 5352,
@@ -203109,7 +202942,7 @@
    "shelfmark": "AHN DIVERSOS-COLECCIONES,195,N.51, PARES 4180419 images 14–15",
    "folio_note": "Gallery images 14–15. The first image acknowledges the recipient’s dispatch from Villarluengo and has substantial numeric spans. The final image is signed at headquarters in Camarillas on 22 October and addressed to the Duke of la Victoria.",
    "cls": "B",
-   "status": "Original images inspected. No matching decipherment was located.",
+   "status": "Original images inspected. A partial decipherment by Mark Vladimir Prizmic is on Zenodo (13 Dec 2026).",
    "why": "The compact folded dispatch preserves field cipher use during the last year of the First Carlist War.",
    "importance": 3,
    "solvability": 3,
@@ -203158,7 +202991,10 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahn"
+   "repository": "ahn",
+   "outcome": "attempted, open: deciphered in part (targets/odonnell1839, in progress)",
+   "known": "11 of 21 cipher words sure with one key for the three letters (Brice Dudout, PR #3268, 23 Dec 2026). Mark Vladimir Prizmic had the system, three words and 19 values first (Zenodo, 13 Dec 2026).",
+   "open": "Other letters of O'Donnell or Espartero of autumn 1839; the search in DECODE, Cryptiana, HCPortal and print."
   },
   {
    "id": 5353,
@@ -271435,7 +271271,10 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "outcome": "attempted, open: deciphered in part (targets/kopp1920no792)",
+   "known": "118 of 177 words with SALAMBO key 89 (agp1p7, PR #3206).",
+   "open": "Letters lost in reception."
   },
   {
    "id": 6694,
@@ -283060,7 +282899,10 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "outcome": "attempted, open: decoded in part, not read (targets/karakhan1920no340)",
+   "known": "50 of 142 words; the text is consistent with SALAMBO key 05 (agp1p7, PR #3206).",
+   "open": "A new reading of the handwriting (b/h, u/n, g/q)."
   },
   {
    "id": 6865,
@@ -397230,7 +397072,10 @@
     ]
    },
    "repository": "print",
-   "scored": "vetted"
+   "scored": "vetted",
+   "outcome": "attempted, open: decoded in part, not read (targets/kwadrat1921rowne257)",
+   "known": "33 of 86 words with the published kwadrat1921 table (agp1p7, PR #3172).",
+   "open": "Values missing from the table."
   },
   {
    "id": 8527,
@@ -437585,7 +437430,9 @@
     ]
    },
    "repository": "print",
-   "scored": "vetted"
+   "scored": "vetted",
+   "outcome": "read elsewhere: published by David Oranchak on 21 December 2026",
+   "known": "Also deciphered in part here with the published SWET table: 48 of 61 words (agp1p7, PR #3092; targets/litvinov1921no273)."
   },
   {
    "id": 9032,
@@ -467331,7 +467178,10 @@
     ]
    },
    "repository": "print",
-   "scored": "vetted"
+   "scored": "vetted",
+   "outcome": "attempted, open: decoded in part, not read (targets/kaspij1920no161)",
+   "known": "6 of 11 words with the published kaspij1920 table (agp1p7, PR #3187).",
+   "open": "Values the table does not have."
   },
   {
    "id": 9581,
@@ -469539,7 +469389,10 @@
     ]
    },
    "repository": "unidentified",
-   "scored": "vetted"
+   "scored": "vetted",
+   "outcome": "attempted, open: decoded in part, not read (targets/burja1921docket917)",
+   "known": "35 of 79 words with the published burja1921 table (agp1p7, PR #3186).",
+   "open": "A second reception of the message; the unread end."
   },
   {
    "id": 9607,
@@ -514797,7 +514650,10 @@
     ],
     "verdict": "open"
    },
-   "needs_archive_scan": "no"
+   "needs_archive_scan": "no",
+   "outcome": "attempted, open: decoded in part, not read (targets/kopp1920no737)",
+   "known": "35 of 87 words; the text is consistent with SALAMBO key 75 (agp1p7, PR #3206).",
+   "open": "A new reading of the handwriting (b/h, u/n, g/q)."
   },
   {
    "id": 11235,
@@ -519016,77 +518872,6 @@
    "seen": "image"
   },
   {
-   "id": 11280,
-   "counted": true,
-   "year": 1920,
-   "date": "9 December 1920 (year probable)",
-   "title": "Station 6 intercept 1539, Third Army relay 842, 9 December 1920 (year probable)",
-   "correspondents": "Unidentified stations, received by Andrzejewski at Station 6",
-   "place": "Polish Station 6",
-   "language": "Polish reception record, underlying language unconfirmed",
-   "region": "Central Europe",
-   "period": "1901-1950",
-   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.665, part 4, PDF p. 61",
-   "folio_note": "WBH part 4, PDF 61, folio 481. The tape gives 9/12 at 20:20 and a forwarding reference 842 dated 11/12. The year appears to be 20 in the crossed pencil receipt after printed 19. The signature reads Andrzejewski.",
-   "cls": "C",
-   "status": "No interlinear decipherment or associated plaintext identified for 1539 among the copies checked. Other analytical files may survive.",
-   "why": "Four lines of four-digit groups. Two question marks precede 1711 3231 4228. The reported 42 groups end 2528 1622 2513 above the Polish reception note. No interlinear gloss or linked decipherment located.",
-   "importance": 2,
-   "solvability": 2,
-   "difficulty": 4,
-   "score_note": "Identifiable reception with numerical groups including 1711 3231 4228. Original correspondents uncertain.",
-   "verify": "Open part 4, page 61, and compare the sequence 1711 3231 4228 with the handling record. WBH part 4, PDF 61, folio 481. The tape gives 9/12 at 20:20 and a forwarding reference 842 dated 11/12. The year appears to be 20 in the crossed pencil receipt after printed 19. The signature reads Andrzejewski.",
-   "source": "Wojskowe Biuro Historyczne, I.301.8.665, part 4",
-   "links": [
-    {
-     "label": "WBH part 4, p. 61 (archived)",
-     "href": "https://web.archive.org/web/20200703133211id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_4.pdf#page=61"
-    },
-    {
-     "label": "Soviet Foreign Policy III, chronological index",
-     "href": "https://docs.historyrussia.org/ru/nodes/278588-dokumenty?page=3"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "scored": "vetted",
-   "vetting": {
-    "date": "2026-12-16",
-    "by": "Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://web.archive.org/web/20200703133211id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_4.pdf#page=61",
-     "extent": "WBH part 4, PDF 61, folio 481. The tape gives 9/12 at 20:20 and a forwarding reference 842 dated 11/12. The year appears to be 20 in the crossed pencil receipt after printed 19. The signature reads Andrzejewski.",
-     "cipher": "Four lines of four-digit groups. Two question marks precede 1711 3231 4228. The reported 42 groups end 2528 1622 2513 above the Polish reception note. No interlinear gloss or linked decipherment located."
-    },
-    "prior_art": {
-     "decode": "Local DECODE record index returned no witness under I.301.8.665 or 1711 3231 4228. Metadata only.",
-     "tomokiyo": "No 1711 3231 4228 sequence found in the cached Cryptiana index.",
-     "lasry": "No record matching 1711 3231 4228 in the GL key index.",
-     "edition": "No edition of the Station 6 tapes identified. The 9 December 1920 item in the Soviet Foreign Policy III index is no. 210, a diplomatic note to Turkey. No source identified it with 1539.",
-     "literature": "No matching reading for Andrzejewski Stacja 6 (1539, 9 grudnia 1920) identified in web results. The cached HistoCrypt and Cryptologia metadata did not identify 1711 3231 4228."
-    },
-    "key_check": "The narrow range of four-digit values warrants comparison with contemporary tables. The writing on the adjacent tape concerns a different five-digit message. No matching table identified or tested.",
-    "duplicates": "The group sequence returned only p. 61 on a three-group overlap check of OCR across 490 leaves. Neither register had the opening. Folio 482, also signed Andrzejewski, carries different five-place Kaspij traffic with decipherment.",
-    "searches": [
-     {
-      "query": "\"I.301.8.665\" \"1539\" decipher radiogram",
-      "result": "No reading tied to 1539 and 1711 3231 4228 located."
-     },
-     {
-      "query": "\"1539\" Andrzejewski Stacja 6 9 grudnia 1920 radiowywiad szyfr",
-      "result": "No reading tied to 1539 and 1711 3231 4228 located."
-     },
-     {
-      "query": "\"1711 3231 4228\" \"1539\" Документы радиограмма 9 grudnia 1920",
-      "result": "No reading tied to 1539 and 1711 3231 4228 located."
-     }
-    ]
-   }
-  },
-  {
    "id": 11281,
    "counted": true,
    "year": 1921,
@@ -519446,7 +519231,10 @@
      }
     ],
     "key_held": "Compared a sample with the archival table transcribed at https://github.com/dbourdeau/cyphersolver/blob/main/targets/kaspij1921/key.tsv. See key_check for the coverage result."
-   }
+   },
+   "outcome": "attempted, open: decoded in part, not read (targets/kaspij1920no087)",
+   "known": "10 of 31 words with the published kaspij1920 table (agp1p7, PR #3187).",
+   "open": "Values the table does not have."
   },
   {
    "id": 11286,
@@ -519518,7 +519306,10 @@
      }
     ],
     "key_held": "Compared a sample with the archival table transcribed at https://github.com/dbourdeau/cyphersolver/blob/main/targets/kaspij1921/key.tsv. See key_check for the coverage result."
-   }
+   },
+   "outcome": "attempted, open: deciphered in part (targets/kaspij1920no126)",
+   "known": "8 of 13 words with the published kaspij1920 table (agp1p7, PR #3187).",
+   "open": "Values the table does not have."
   },
   {
    "id": 11287,
@@ -519590,7 +519381,10 @@
      }
     ],
     "key_held": "Compared a sample with the archival table transcribed at https://github.com/dbourdeau/cyphersolver/blob/main/targets/kaspij1921/key.tsv. See key_check for the coverage result."
-   }
+   },
+   "outcome": "attempted, open: decoded in part, not read (targets/kaspij1920no1066)",
+   "known": "10 of 22 words with the published kaspij1920 table (agp1p7, PR #3187).",
+   "open": "Values the table does not have."
   },
   {
    "id": 11288,
@@ -519662,7 +519456,10 @@
      }
     ],
     "key_held": "Compared a sample with the archival table transcribed at https://github.com/dbourdeau/cyphersolver/blob/main/targets/kaspij1921/key.tsv. See key_check for the coverage result."
-   }
+   },
+   "outcome": "attempted, open: decoded in part, not read (targets/kaspij1920no99)",
+   "known": "5 of 15 words with the published kaspij1920 table (agp1p7, PR #3187).",
+   "open": "Values the table does not have."
   },
   {
    "id": 11289,
@@ -520155,7 +519952,7 @@
    },
    "repository": "bncf",
    "outcome": "attempted, open: no key (Dudout, issue #2801; targets/dacolle1491)",
-   "known": "targets/dacolle1491 (Brice Dudout with Claude agents, issue #2801, 19 Dec 2026): pass A transcriptions of 11298 c. 40r (152 tokens, 28 types), 11348 c. 41r (63 / 24) and 11294 29.137 c. 16r (50 / 22); 14 period tables measured and rejected under a hashed protocol (Ginori Conti 29.114.a cc. 1r, 3r, 5r, 7r, 12r and reversed, 14r, 15r, 16r, 17r, 19r; ASF MAP LXXII 185; the michelozzi1483 castellani table; Machiavelli VI/82), best S 0.086 against 0.236.",
+   "known": "targets/dacolle1491 (Brice Dudout with Claude agents, issue #2801, 19 Dec 2026): pass A transcriptions of 11298 c. 40r (152 tokens, 28 types), 11348 c. 41r (63 / 24) and 11294 29.137 c. 16r (50 / 22); 14 period tables measured and rejected under a hashed protocol (Ginori Conti 29.114.a cc. 1r, 3r, 5r, 7r, 12r and reversed, 14r, 15r, 16r, 17r, 19r; ASF MAP LXXII 185; the michelozzi1483 castellani table; Machiavelli VI/82), best S 0.086 against 0.236. The key of targets/michelozzi1490 is proposed for these letters; it failed its fixed test on them (PR #3261, 22 Dec 2026).",
    "open": "All of it; untested Ginori Conti 29.114.a cc. 8r, 10v-11r, 18r; a crib on the repeated group e r q π ÷ 6 (probably a name) under a fresh protocol; the sister letter c. 44r (catalogue 11349) not transcribed; the other da Colle letters of 29.91 cc. 27-46.",
    "as_of": "2026-12-20"
   },
@@ -520237,7 +520034,7 @@
    },
    "repository": "bncf",
    "outcome": "attempted, open: no key (Dudout, issue #2801; targets/dacolle1491)",
-   "known": "targets/dacolle1491 (Brice Dudout with Claude agents, issue #2801, 19 Dec 2026): pass A transcriptions of 11298 c. 40r (152 tokens, 28 types), 11348 c. 41r (63 / 24) and 11294 29.137 c. 16r (50 / 22); 14 period tables measured and rejected under a hashed protocol (Ginori Conti 29.114.a cc. 1r, 3r, 5r, 7r, 12r and reversed, 14r, 15r, 16r, 17r, 19r; ASF MAP LXXII 185; the michelozzi1483 castellani table; Machiavelli VI/82), best S 0.086 against 0.236.",
+   "known": "targets/dacolle1491 (Brice Dudout with Claude agents, issue #2801, 19 Dec 2026): pass A transcriptions of 11298 c. 40r (152 tokens, 28 types), 11348 c. 41r (63 / 24) and 11294 29.137 c. 16r (50 / 22); 14 period tables measured and rejected under a hashed protocol (Ginori Conti 29.114.a cc. 1r, 3r, 5r, 7r, 12r and reversed, 14r, 15r, 16r, 17r, 19r; ASF MAP LXXII 185; the michelozzi1483 castellani table; Machiavelli VI/82), best S 0.086 against 0.236. The key of targets/michelozzi1490 is proposed for these letters; it failed its fixed test on them (PR #3261, 22 Dec 2026).",
    "open": "All of it; untested Ginori Conti 29.114.a cc. 8r, 10v-11r, 18r; a crib on the repeated group e r q π ÷ 6 (probably a name) under a fresh protocol; the sister letter c. 44r (catalogue 11349) not transcribed; the other da Colle letters of 29.91 cc. 27-46.",
    "as_of": "2026-12-20"
   },
@@ -520318,89 +520115,6 @@
     "by": "dbourdeau with Claude (Ginori Conti vetting)"
    },
    "repository": "bncf"
-  },
-  {
-   "id": 11320,
-   "counted": true,
-   "year": 1662,
-   "date": "undated (c. 1660s-1680s by hand)",
-   "title": "Hungarian letter wholly in a number cipher of compound figures, one full leaf of about 40 lines plus a closing block (Benigni 02, nr. 118)",
-   "correspondents": "unknown",
-   "place": "Transylvania",
-   "language": "Hungarian (cipher plus clear address)",
-   "region": "Central Europe",
-   "period": "1651-1700",
-   "shelfmark": "Romanian National Archives, Sibiu, J. Benigni von Mindenberg collection, Benigni_02 and Benigni_2.cs nr. 118-119 (DECODE R4943, R4818)",
-   "folio_note": "R4943 P3: a full leaf numbered 118 in pencil, about 40 lines of figures (multiples of 100 and 500 with 2-digit numbers) with no clear text; P1: the closing block of about 6 lines, the leaf folded; P2: the cover 'Tekintetes Nemzetes Biro ... Pal uramnak ... adassek' with a red seal. R4818 P2-P4 show the same leaf and cover in other photographs (P2 is byte-identical in size to R4943 P1) and one blank folded sheet",
-   "cls": "B",
-   "status": "R4818 and R4943 are the same photographs (the DECODE files are byte-identical in size), so they are one text. Not read as far as checked; first page only.",
-   "why": "R4818 and R4943 are the same photographs (the DECODE files are byte-identical in size), so they are one text. Not read as far as checked; first page only.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "About 100 figures on the page seen; the hundreds look like a doubling or a nomenclator layer.",
-   "verify": "Transcribe the 6 lines; test a two-layer number key.",
-   "links": [
-    {
-     "label": "DECODE R4943",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/4943"
-    },
-    {
-     "label": "DECODE R4818",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/4818"
-    }
-   ],
-   "seen": "image",
-   "source": "DECODE residue sweep, 18 Dec 2026",
-   "prior_art": "unvetted (edition not opened)",
-   "needs_archive_scan": "no",
-   "access_note": "DECODE JPGs via cookie",
-   "access": "online",
-   "decode_ids": [
-    4943,
-    4818
-   ],
-   "vetting": {
-    "date": "2026-12-18",
-    "by": "dbourdeau with Claude (wave 3 vetting)",
-    "seen": {
-     "kind": "scan",
-     "where": "DECODE R4943 P1-P3 (1,944 x 2,592 px) and R4818 P2-P4 (same size) downloaded and viewed on 18 Dec 2026 at about 1,100 px high; R4818 P2 is the same photograph as R4943 P1, P3 and P4 views of the same leaf and a blank folded sheet",
-     "extent": "One letter: a full leaf of about 40 lines of figures (R4943 P3, pencil number 118) and a closing block of about 6 lines (P1), with a clear Hungarian cover address",
-     "cipher": "Figures run together without separators in groups of 1 to 3 digits, with 100, 200, 400, 500 as very frequent units (they look like a second layer or nulls), a few clear letters among them; no letters or words written above the figures, no key sheet in the photographs."
-    },
-    "prior_art": {
-     "decode": "decode_search.py 'Benigni' (18 Dec 2026): 5 rows R4953-R4957, none for R4943 or R4818; no record under the cover address.",
-     "tomokiyo": "For DECODE R4943/R4818 (compound-figure letter), one search run for the whole Benigni group: cryptiana.web.fc2.com code/habsburg.htm fetched 18 Dec 2026 (earlier sweep): only Dudith as a Hungarian cipher; nothing for Apafi, Teleki, Ebeni, Sibiu or Benigni.",
-     "lasry": "For DECODE R4943/R4818 (compound-figure letter), one search run for the whole Benigni group: Lasry's key list code/GL.htm fetched 18 Dec 2026 and grepped for Benigni, Ebeni, Sibiu, Transylvania: no hit.",
-     "edition": "For DECODE R4943/R4818 (compound-figure letter), one search run for the whole Benigni group: Benedek Lang, Real Life Cryptology (AUP 2018), searched in Google Books full-text snippet view (id lMaLEQAAQBAJ) on 18 Dec 2026 because OAPEN answers with an Anubis bot check and then an Anubis server error (not bypassed): 'Benigni' and 'Mindenberg' 0 hits, 'Ebeni' 0, 'Sibiu/Hermannstadt/Nagyszeben' 0; 'Teleki' 8 pages and 'Apafi' 8 pages, which discuss the keys printed in Teleki's published letters (nomenclators, homophonic systems) and none of these Sibiu letters. The book does not mention the letters.",
-     "literature": "For DECODE R4943/R4818 (compound-figure letter), one search run for the whole Benigni group: Lang's monograph is the standard study of Hungarian ciphers of the period; with no mention of the Benigni collection in it, no other reading of these letters was found (web searches of 18 Dec 2026 in the earlier sweep also found none)."
-    },
-    "key_check": "No key found in the volume or in print and none tested; the figure set is unlike the Teleki 1678 number keys K1-K4 of targets/teleki1678 (2-digit homophones), so they were not applied.",
-    "duplicates": "R4818 and R4943 are the same letter in different photographs (shown above); no catalogue entry, lead or target for Benigni 02 nr. 118 (searched 18 Dec 2026).",
-    "searches": [
-     {
-      "query": "Lang, Real Life Cryptology, in-book search 'Sibiu OR Hermannstadt OR Nagyszeben' and 'Mindenberg'",
-      "result": "No result: the monograph names neither the Sibiu archive nor the Benigni von Mindenberg collection, so it holds no reading of this leaf."
-     },
-     {
-      "query": "Lang, Real Life Cryptology, in-book search 'Apafi'",
-      "result": "8 pages on Apafi's keys and nomenclators (e.g. 'frontier militia' in the keys); no figures of this type quoted."
-     },
-     {
-      "query": "decode_search.py 'Benigni' and the address words 'Biro', 'Pal'",
-      "result": "Only R4953-R4957 (key records and N/A letters); no decipherment of R4943 or R4818."
-     },
-     {
-      "query": "Photographs R4943 P1-P3, R4818 P2-P4 searched for interlinear or marginal plaintext",
-      "result": "None: figures only, with the clear address, a pencil number 118 and a red seal."
-     }
-    ],
-    "verdict": "open"
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "anr-cluj"
   },
   {
    "id": 11344,
@@ -520568,7 +520282,7 @@
     "by": "dbourdeau with Claude (Ginori Conti paging)"
    },
    "outcome": "attempted, open: no key (Dudout, issue #2801; targets/dacolle1491)",
-   "known": "targets/dacolle1491 (Brice Dudout with Claude agents, issue #2801, 19 Dec 2026): pass A transcriptions of 11298 c. 40r (152 tokens, 28 types), 11348 c. 41r (63 / 24) and 11294 29.137 c. 16r (50 / 22); 14 period tables measured and rejected under a hashed protocol (Ginori Conti 29.114.a cc. 1r, 3r, 5r, 7r, 12r and reversed, 14r, 15r, 16r, 17r, 19r; ASF MAP LXXII 185; the michelozzi1483 castellani table; Machiavelli VI/82), best S 0.086 against 0.236.",
+   "known": "targets/dacolle1491 (Brice Dudout with Claude agents, issue #2801, 19 Dec 2026): pass A transcriptions of 11298 c. 40r (152 tokens, 28 types), 11348 c. 41r (63 / 24) and 11294 29.137 c. 16r (50 / 22); 14 period tables measured and rejected under a hashed protocol (Ginori Conti 29.114.a cc. 1r, 3r, 5r, 7r, 12r and reversed, 14r, 15r, 16r, 17r, 19r; ASF MAP LXXII 185; the michelozzi1483 castellani table; Machiavelli VI/82), best S 0.086 against 0.236. The key of targets/michelozzi1490 is proposed for these letters; it failed its fixed test on them (PR #3261, 22 Dec 2026).",
    "open": "All of it; untested Ginori Conti 29.114.a cc. 8r, 10v-11r, 18r; a crib on the repeated group e r q π ÷ 6 (probably a name) under a fresh protocol; the sister letter c. 44r (catalogue 11349) not transcribed; the other da Colle letters of 29.91 cc. 27-46.",
    "as_of": "2026-12-20"
   },
@@ -520652,7 +520366,10 @@
     "verdict": "open",
     "date": "2026-12-19",
     "by": "dbourdeau with Claude (Ginori Conti paging)"
-   }
+   },
+   "outcome": "attempted, open: decoded, not read (targets/dacolle1491, PR #3261)",
+   "known": "c. 44r is transcribed. A key proposed from the glossed letters of Lorenzo de' Medici (targets/michelozzi1490) failed its fixed test (coverage 0.742 against a bar of 0.80).",
+   "open": "Another letter of da Colle in this cipher, decoded once with the proposed key unchanged."
   },
   {
    "id": 11350,
@@ -520985,7 +520702,7 @@
    "ark": "",
    "scored": "vetted",
    "outcome": "contemporary translation found: deciphered at the time on f. 69r of the same volume (the secretary's decipherment of ff. 68v and 70r); our decode is decoded, not read (Brice Dudout, PR #2925; targets/aubeterre1584)",
-   "known": "f. 69r of fr. 15568 is the decipherment of the time of the cipher of f. 68v and f. 70r, in a secretary hand (found 21 Dec 2026; the first version of targets/aubeterre1584 had taken it for clear text). Brice Dudout with Claude agents (PR #2925) decoded ff. 68v and 70r with Tomokiyo's table, the period glosses of f. 68v ll. 15-17 and the sister letter fr. 15566 f. 74v; two pre-registered held-out tests, neither validated (v2: 0.612 against best shuffled key 0.330). The decode follows f. 69r word for word on f. 68v ll. 4-12 and f. 70r, apart from single signs; ll. 13-18 diverge. Second blind transcription by Claude Fable 5.2 (texts/transcription_fable.tsv).",
+   "known": "f. 69r of fr. 15568 is the decipherment of the time of the cipher of f. 68v and f. 70r, in a secretary hand (found 21 Dec 2026; the first version of targets/aubeterre1584 had taken it for clear text). Brice Dudout with Claude agents (PR #2925) decoded ff. 68v and 70r with Tomokiyo's table, the period glosses of f. 68v ll. 15-17 and the sister letter fr. 15566 f. 74v; two pre-registered held-out tests, neither validated (v2: 0.612 against best shuffled key 0.330). The decode follows f. 69r word for word on f. 68v ll. 4-12 and f. 70r, apart from single signs; ll. 13-18 diverge. Second blind transcription by Claude Fable 5.2 (texts/transcription_fable.tsv). Key of shimakaze-maker (#3056) checked on the images by Brice Dudout (PR #3284, 23 Dec 2026): 74 of 76 words of the decode; sign 7z is a null.",
    "open": "f. 68v ll. 13-18 (l. 18 and the glossed/struck lines differ between the two transcriptions); signs B8, 7zE, EQ, a, the 4 for \"Mais\", f; f. 70r l. 3; Tomokiyo's source letter fr. 15567 ff. 71-72 not re-read; a reader other than the author.",
    "as_of": "2026-12-21"
   },
@@ -524774,7 +524491,10 @@
      }
     ]
    },
-   "hunt_lane": "cehm"
+   "hunt_lane": "cehm",
+   "outcome": "attempted, open: decoded, not read (targets/ibarra1922, PR #3239)",
+   "known": "All 37 numbers transcribed and compared with the scan; a proposed table gives 3 of 6 words sure (Brice Dudout, 22 Dec 2026). Not the key of leon1922, felicista1922, servin1923 or mina1922.",
+   "open": "A second text in the same key; the table has more values than the text can prove."
   },
   {
    "id": 11451,
@@ -524925,7 +524645,7 @@
   {
    "id": 11453,
    "year": 1864,
-   "date": "undated, about 1864-1865",
+   "date": "undated, after 18 August 1864",
    "title": "Ignacio Aguilar y Marocho to José Manuel Hidalgo, number groups, undated (IX-1.1-8.26.1-2)",
    "correspondents": "Ignacio Aguilar y Marocho to José Manuel Hidalgo",
    "place": "Rome (card: Paris) to Paris",
@@ -524933,13 +524653,13 @@
    "region": "Americas",
    "period": "1801-1900",
    "shelfmark": "CEHM-Carso, IX-1.1-8.26.1-2",
-   "folio_note": "2 images, all viewed",
+   "folio_note": "3 images, all viewed (the third blank)",
    "cls": "B",
    "importance": 3,
    "solvability": 2,
    "difficulty": 4,
-   "status": "Unread as far as checked. No decipherment on the scan of IX-1.1-8.26.1-2.",
-   "why": "Second Empire diplomacy; a possible sibling of the Hidalgo code of 1864.",
+   "status": "No decipherment on the scan of IX-1.1-8.26.1-2. Decoded in part by Roberto Narváez (2019, pp. 158-163); three name codes (360, 355, 289) open; see targets/aguilar1864. The key comes from the values written over Hidalgo's letter of 18 August 1864 (IX-1.2-8.164.1); Andrew Beling (PR #3232) corrects boceto to obgeto.",
+   "why": "Second Empire diplomacy; in the code of Hidalgo's letter of 18 August 1864.",
    "score_note": "Coded text seen on the scan: “Diga Usted al 360 de 355 que el cuaderno”.",
    "verify": "Transcription made from the scan by one reader; check doubtful letters or digits at full size.",
    "source": "Centro de Estudios de Historia de México Carso, Segundo Imperio. Manuscritos de Ignacio Aguilar y Marocho, IX-1.1-8.26.1-2, record 21348",
@@ -524974,9 +524694,9 @@
      "tomokiyo": "Not checked page by page for IX-1.1-8.26.1-2; no Mexican item in the one cached Cryptiana text searched.",
      "lasry": "No Limantour, Carranza, Zamacona or other Mexican entry in the cached GL.htm.",
      "edition": "No printed edition of IX-1.1-8.26.1-2 found; the CEHM catalogue card gives no reading.",
-     "literature": "Returned a UNAM thesis on Aguilar y Marocho and Narváez on other ciphers; no reading of this note."
+     "literature": "Roberto Narváez, Criptografía diplomática, política y militar en México (1813-1926) (2019), pp. 158-163, prints the note, a table of its code and a partial reading (added 23 Dec 2026, PR #3232)."
     },
-    "key_check": "Hidalgo's letter of 18 August 1864 (IX-1.2-8.164.1) has 14 glossed groups, possibly in the same code; only 47, 51 and 34 recur and they do not settle a word. No key sheet held.",
+    "key_check": "Hidalgo's letter of 18 August 1864 (IX-1.2-8.164.1) has 14 glossed groups in the same code. With their regular order they give a value to 12 of the note's 15 groups (targets/aguilar1864); 360, 355 and 289 have none. No key sheet held.",
     "duplicates": "Named, unviewed, inside lead 1456; that lead was closed for another letter only. known.py finds the shelfmark only in lead 1456 and its sweep file.",
     "searches": [
      {
@@ -524993,7 +524713,8 @@
      }
     ]
    },
-   "hunt_lane": "cehm"
+   "hunt_lane": "cehm",
+   "outcome": "attempted, open: decoded, not read, 3 of 6 cipher words (targets/aguilar1864, PR #3232)"
   },
   {
    "id": 11454,
@@ -527193,7 +526914,10 @@
     ]
    },
    "hunt_lane": "digital",
-   "repository": "ahsedena"
+   "repository": "ahsedena",
+   "outcome": "attempted, open: deciphered in part (targets/canales1878, in progress)",
+   "known": "187 of 215 cipher words in six telegrams (Brice Dudout, PR #3082). The file holds the plaintext of two of them (pp. 27 and 45, for pp. 29 and 46) and two more plain and cipher pairs (pp. 33/34 and 48/49).",
+   "open": "The Canales telegrams of exp. 9925, not yet tried with this key."
   },
   {
    "id": 11486,
@@ -531561,7 +531285,7 @@
    "importance": 3,
    "solvability": 5,
    "difficulty": 1,
-   "status": "The printed catalogue records the cipher and names no decipherment. No reading was found in the sources checked.",
+   "status": "The printed catalogue records the cipher and names no decipherment. No reading was found in the sources checked. A key to try: the table published by Pierrot, Desenclos, Gaudry and Zimmermann (2023), used on the 1550 letters to Renard in targets/marie1550.",
    "why": "Spain's secretary to the ambassador in France while the Crépy marriage was still open.",
    "score_note": "Judged from the catalogue wording only.",
    "verify": "Apply the known key to f. 74.",
@@ -531608,140 +531332,6 @@
      {
       "query": "known.py \"Ms Granvelle\"",
       "result": "No entry at this folio."
-     }
-    ]
-   },
-   "hunt_lane": "fr_nl_de",
-   "repository": "besancon"
-  },
-  {
-   "id": 11558,
-   "title": "Mary of Hungary to Simon Renard, cipher passages, 22 April 1550",
-   "year": 1550,
-   "date": "22 April 1550",
-   "correspondents": "Mary of Hungary → Simon Renard",
-   "place": "Brussels",
-   "language": "French",
-   "region": "Low Countries",
-   "period": "1497-1559",
-   "shelfmark": "Bibliothèque municipale de Besançon, Ms Granvelle 71, f. 101",
-   "folio_note": "f. 101, cipher passages in a letter of the Granvelle papers.",
-   "cls": "B",
-   "importance": 3,
-   "solvability": 5,
-   "difficulty": 1,
-   "status": "The printed catalogue records the cipher and names no decipherment. No reading was found in the sources checked.",
-   "why": "The regent to the ambassador in France. Her letters of March 1550 beside it have marginal decipherments; this one is listed without.",
-   "score_note": "Judged from the catalogue wording only.",
-   "verify": "Take the key from ff. 93-97 and apply it to f. 101.",
-   "source": "Castan, CGM XXXIII, Besançon (1900), Granvelle 71",
-   "links": [
-    {
-     "label": "Printed catalogue (archive.org)",
-     "href": "https://archive.org/details/cataloguegnr33011900fran"
-    }
-   ],
-   "access": "archive",
-   "seen": "catalogue",
-   "needs_archive_scan": "yes",
-   "scored": "vetted",
-   "counted": true,
-   "vetting": {
-    "date": "2026-12-21",
-    "by": "Claude Opus 5.6 swarm, lane fr_nl_de",
-    "verdict": "open",
-    "seen": {
-     "kind": "not online",
-     "where": "Castan, CGM XXXIII, Besançon (1900), Granvelle 71; manuscript not seen",
-     "extent": "f. 101, cipher passages in a letter of the Granvelle papers.",
-     "cipher": "Castan catalogue: \"Marie, reine de Hongrie, à Simon Renard. Bruxelles, 22 avril 1550. Copie signée, parties chiffrées, grosse tache d'encre au verso du feuillet 102.\""
-    },
-    "prior_art": {
-     "decode": "known.py on the DECODE dumps for Mary of Hungary and the shelfmark: no record of this item. Live site not queried.",
-     "tomokiyo": "No Cryptiana page in the cache treats this manuscript.",
-     "lasry": "Not in the cached Lasry list.",
-     "edition": "Weiss III has her letters to Renard of December 1549 and February-March 1550 and goes on with the bishop of Arras in April: not this one. Druffel I and Lanz III: not there.",
-     "literature": "Pich-Ponce 2023 (Thélème), read in full text, says Mary used the 1549-54 cipher with Renard; it does not cite this letter."
-    },
-    "key_check": "Key very likely available: the letters of 18 and 30 March 1550 at ff. 93-97 carry decipherments. Not tested.",
-    "duplicates": "Catalogue has other Renard letters of 1556 only (1129, 1130, 4276, 4277).",
-    "searches": [
-     {
-      "query": "Marie de Hongrie à Simon Renard 22 avril 1550 lettre chiffrée ambassadeur France Granvelle Besançon Pich-Ponce",
-      "result": "Her letters of February-March, August 1550 and August 1551 are listed; none of 22 April."
-     },
-     {
-      "query": "known.py \"Ms Granvelle\"",
-      "result": "No entry for MS 71."
-     },
-     {
-      "query": "Cryptiana, \"Three ciphers used in correspondence between Granvelle ...\" (March 2026), read",
-      "result": "This letter is not mentioned."
-     }
-    ]
-   },
-   "hunt_lane": "fr_nl_de",
-   "repository": "besancon"
-  },
-  {
-   "id": 11559,
-   "title": "Archduke Maximilian and Maria, regents of Spain, to Simon Renard, cipher passages, 4 August 1550",
-   "year": 1550,
-   "date": "4 August 1550",
-   "correspondents": "Maximilian of Austria and Maria → Simon Renard (presumed)",
-   "place": "Valladolid",
-   "language": "Spanish",
-   "region": "Spain",
-   "period": "1497-1559",
-   "shelfmark": "Bibliothèque municipale de Besançon, Ms Granvelle 71, f. 124",
-   "folio_note": "f. 124, cipher passages in a letter of the Granvelle papers.",
-   "cls": "B",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "status": "The printed catalogue records the cipher and names no decipherment. No reading was found in the sources checked.",
-   "why": "The Spanish regency to, presumably, the ambassador in France: the notice names no addressee, but the letter sits in his embassy papers.",
-   "score_note": "Judged from the catalogue wording only.",
-   "verify": "Compare with the deciphered letters around f. 124 before trying Spanish keys.",
-   "source": "Castan, CGM XXXIII, Besançon (1900), Granvelle 71",
-   "links": [
-    {
-     "label": "Printed catalogue (archive.org)",
-     "href": "https://archive.org/details/cataloguegnr33011900fran"
-    }
-   ],
-   "access": "archive",
-   "seen": "catalogue",
-   "needs_archive_scan": "yes",
-   "scored": "vetted",
-   "counted": true,
-   "vetting": {
-    "date": "2026-12-21",
-    "by": "Claude Opus 5.6 swarm, lane fr_nl_de",
-    "verdict": "open",
-    "seen": {
-     "kind": "not online",
-     "where": "Castan, CGM XXXIII, Besançon (1900), Granvelle 71; manuscript not seen",
-     "extent": "f. 124, cipher passages in a letter of the Granvelle papers.",
-     "cipher": "Castan catalogue: \"L'archiduc Maximilien et la reine, vice-rois d'Espagne. Valladolid, 4 août 1550. Copie signée, quelques passages chiffrés. Esp.\""
-    },
-    "prior_art": {
-     "decode": "known.py on the DECODE dumps for Maximilian of Austria and Maria and the shelfmark: no record of this item. Live site not queried.",
-     "tomokiyo": "No Cryptiana page in the cache treats this manuscript.",
-     "lasry": "Not in the cached Lasry list.",
-     "edition": "Weiss III prints the regents' letter to Renard of 1 October 1549 (no. XCVIII) and none of August 1550. Druffel I and Lanz III: not there. Corpus documental de Carlos V III not openable.",
-     "literature": "Álvarez Juarranz describes a clear letter of Gámiz from Valladolid of the same day, another writer. No study of the regents' cipher found."
-    },
-    "key_check": "The regents' letter to Renard of 1 October 1549 in the same papers has its decipherment in the margin (CCFr) and is printed in Weiss III: the first key to try. Not tested.",
-    "duplicates": "No Maximilian-Renard item in the catalogue (known.py).",
-    "searches": [
-     {
-      "query": "Maximiliano y María gobernadores de España carta a Simon Renard embajador en Francia 4 agosto 1550 Valladolid cifra",
-      "result": "Not found. CCFr describes the letter of 1 October 1549 as ciphered with decipherment in the margin."
-     },
-     {
-      "query": "known.py \"Ms Granvelle\"",
-      "result": "No entry for MS 71 f. 124."
      }
     ]
    },
@@ -531872,24 +531462,24 @@
   },
   {
    "id": 11562,
-   "title": "Louis of Nassau to William of Orange, four letters mainly in number cipher, 1573-1574",
-   "year": 1573,
-   "date": "3 June and 2 July 1573; 6 March and 12 April 1574",
+   "title": "Louis of Nassau to William of Orange, letter mainly in number cipher, 6 March 1574",
+   "year": 1574,
+   "date": "6 March 1574",
    "correspondents": "Louis of Nassau → William of Orange",
-   "place": "Meer; Weeze; others not stated",
+   "place": "not checked",
    "language": "French",
    "region": "Netherlands",
    "period": "1560-1589",
-   "shelfmark": "Koninklijk Huisarchief, The Hague, A 11/XIV D/13a (WVO nrs. 4610, 4611, 4612, 4616)",
-   "folio_note": "Four originals: 4610 (duplicate, 4 pp.), 4611 (4 pp.), 4612, 4616.",
+   "shelfmark": "Koninklijk Huisarchief, The Hague, A 11/XIV D/13a (WVO nr. 4612)",
+   "folio_note": "One original, WVO 4612. Its three companions, 4610, 4611 and 4616, are in targets/nassau1574.",
    "cls": "A",
    "importance": 4,
    "solvability": 4,
    "difficulty": 3,
-   "status": "Unread as far as found. The scans show long runs of numbers with no gloss, and the WVO record names no edition or solution for these four.",
-   "why": "The last letters of Louis of Nassau before his death at Mookerheyde (14 April 1574): the 12 April letter was written two days before the battle.",
-   "score_note": "Long text and clear scans. Sibling letters in the same database are marked as solved, so cribs and perhaps keys exist.",
-   "verify": "Transcribe 4611 first; compare number values with letters 4613-4615 and 4495-4502, whose solutions are filed; test whether 4612 uses another key.",
+   "status": "Narrowed 23 Dec 2026 to WVO 4612. Three of the four letters (4610, 4611, 4616) are deciphered in targets/nassau1574 (548 of 570 words, known key). For 4612 Gustav Fagerlind reports a solution in issue #3100 (22 Dec 2026), with the same key and the numbers also used for syllables; its text is not in the repository yet and was not checked here. The WVO record names no edition or solution.",
+   "why": "One of the last letters of Louis of Nassau before his death at Mookerheyde (14 April 1574).",
+   "score_note": "The key is known (targets/nassau1574/key.tsv); the syllable values are described in issue #3100.",
+   "verify": "Take in the transcription, decryption, reading and translation of 4612 from Gustav Fagerlind (invited in issue #3100 and PR #3304), then check it with targets/nassau1574/key.tsv and the syllable table.",
    "source": "WVO, Correspondentie van Willem van Oranje (Huygens Institute)",
    "links": [
     {
@@ -544271,7 +543861,10 @@
     ]
    },
    "hunt_lane": "letter_dbs",
-   "repository": "riksarkivet"
+   "repository": "riksarkivet",
+   "outcome": "attempted, open: decoded, not read (targets/oxenstierna1644, PR #3251)",
+   "known": "The letter table is that of targets/spens1626 and rusdorff1625 with every number lowered by 5 (Brice Dudout, 22 Dec 2026). The second run ends \"cuius ingenium mihi est notum\". 6 of 13 cipher words are sure.",
+   "open": "The numbers 1152, 169, 203, 3540, 24, 84 and 85; the manuscript and Gjörwell's edition were not compared."
   },
   {
    "id": 11834,

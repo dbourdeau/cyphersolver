@@ -40,7 +40,7 @@
   },
   {
    "id": "V2044",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "ASMi Sforzesco 645 (Vestigia 2044; DECODE R1149)",
    "date": "15 Apr 1492",
    "year": 1492,
@@ -75,7 +75,7 @@
   },
   {
    "id": "V2046",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "ASMi Sforzesco 645 (Vestigia 2046; DECODE R1151)",
    "date": "18 May [1492]",
    "year": 1492,
@@ -110,7 +110,7 @@
   },
   {
    "id": "V2091",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "ASMi Sforzesco 645 (Vestigia 2091; DECODE R1153)",
    "date": "1492",
    "year": 1492,
@@ -250,6 +250,11 @@
  ],
  "outcome": {
   "class": "read in part",
+  "validation": {
+   "date": "2026-12-23",
+   "verdict": "pass",
+   "notes": "Contributor's own protocol, hashed before the test, not docs/_validate.py. V2091 p. 2 ll. 3-12 (530 signs), held out of the key build, against the clear of the time V2092: agreement 0.9590, best of 200 shuffled keys 0.2398 (criterion 0.85). Re-run in the review of PR #3282 with the same result. The transcriber knew the key and Italian; ll. 1-2 were dropped because their clear had been seen."
+  },
   "key": "recovered",
   "method": "key recovered based on plaintext from external sources",
   "method_basis": "Key rebuilt from contemporary clears of other letters in the same cipher, then applied to V2045.",
@@ -297,26 +302,36 @@
   ],
   "gaps": [
    {
+    "item": "V2045: six probable words",
+    "blocker": "workable",
+    "detail": "small signs above lines 2 and 26, benefio in line 25, the signature"
+   },
+   {
     "item": "V2045: start of the faint signature line",
     "blocker": "illegible"
    },
    {
     "item": "V2045: address not transcribed",
-    "blocker": "not-attempted"
+    "blocker": "workable"
    },
    {
     "item": "V2044 after p. 1 l. 12 and V2046 after p. 1 l. 6",
-    "blocker": "not-attempted",
+    "blocker": "workable",
     "detail": "contemporary clears V2093 and V2925 exist"
    },
    {
     "item": "nine signs of R1146/R1147 (1491) not tested on held-out lines",
-    "blocker": "not-attempted"
+    "blocker": "workable"
    },
    {
     "item": "documents attached to R1149-R1151 and R1153 in DECODE not seen",
-    "blocker": "not-attempted",
+    "blocker": "workable",
     "detail": "account needed"
+   },
+   {
+    "item": "V2045: month and year",
+    "blocker": "too-short",
+    "detail": "the letter says only \"die 18\"; 18 May 1492 is likely"
    }
   ],
   "texts": [
@@ -340,8 +355,39 @@
     "cipher_words": 225,
     "holes": 6,
     "summary": "The abbot recalls his service in the marriage alliance and at the abbey of Pécsvárad, and asks Maffeo to get him a benefice from Ludovico il Moro."
+   },
+   {
+    "doc": "V2044",
+    "label": "The abbot of Forlì to Maffeo da Treviglio, 15 Apr 1492: p. 1 ll. 1-12 only",
+    "transcription": "trans/v2044_p1_l1-12.txt",
+    "decryption": "samples_decryption.txt",
+    "contemporary": "clear/v2093_opening.txt",
+    "language": "it",
+    "state": "decoded, not read",
+    "summary": "Sampled lines, collated with the clear of the time (V2093): agreement 0.9604."
+   },
+   {
+    "doc": "V2046",
+    "label": "The abbot of Forlì to Maffeo da Treviglio, Buda, 18 May [1492]: p. 1 ll. 1-6 only",
+    "transcription": "trans/v2046_p1_l1-6.txt",
+    "decryption": "samples_decryption.txt",
+    "contemporary": "clear/v2925_opening.txt",
+    "language": "it",
+    "state": "decoded, not read",
+    "summary": "Sampled lines, collated with the clear of the time (V2925): agreement 0.9421."
+   },
+   {
+    "doc": "V2091",
+    "label": "The abbot of Forlì to Maffeo da Treviglio, 1492: p. 2 ll. 3-12 only",
+    "transcription": "trans/v2091_p2_l3-12.txt",
+    "decryption": "samples_decryption.txt",
+    "contemporary": "clear/v2092_p2.txt",
+    "language": "it",
+    "state": "decoded, not read",
+    "summary": "The lines of the held-out test of the key, against the clear of the time (V2092): agreement 0.9590."
    }
   ],
-  "key_file": "key.tsv"
+  "key_file": "key.tsv",
+  "key_evidence": "Key rebuilt from decipherments of the time of other letters (V2222, V2091 p. 1 against V2092), not from V2045. Held-out test on V2091 p. 2 ll. 3-12: 0.9590 agreement with the clear V2092, best of 200 shuffled keys 0.2398."
  }
 }
