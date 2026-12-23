@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "target": "trud1920no88",
+  "title": "Field Staff of the 1st Cavalry Army (PRIMA, Novograd-Volynsky) to South-Western Front Staff (KWINTA), 2 July 1920: TRUD Radiogram Nr 88 acknowledging receipt of secret directive (CAW-WBH I.301.8.667/2 pp. 35-36; catalogue 6964)",
+  "documents": [
+    {
+      "id": "cat6964",
+      "read": "not read",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.667 part 2, PDF pp. 35-36 (ff. 173-174, ink 874-875, L.dz. 2515)",
+      "date": "1920-07-02",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Field Staff of the 1st Cavalry Army, Novograd-Volynsky (PRIMA) -> South-Western Front Staff (KWINTA)",
+      "places": {
+        "from": "Novograd-Volynsky",
+        "to": "South-Western Front Staff"
+      },
+      "language": "Russian",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "Interleaved clear service words, dates, map reference, and cipher indicator 'kawycki trud kawycki'; no parallel plaintext on the sheets."
+      },
+      "length": {
+        "tokens": 62,
+        "distinct": 62,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703191912id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_667_2.pdf#page=35",
+        "image_quality": "good",
+        "notes": "Transcribed from 2.0x high-resolution archival PDF renders of CAW-WBH I.301.8.667 part 2, PDF pp. 35-36 (radio operator Fabia, Station No. 7, L.dz. 2515), verifying row 3 group 4 on p. 36 as 50202."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Soviet South-Western Front TRUD 2-digit Russian homophonic letter substitution table (reconstructed from Polish Cipher Bureau pencil gloss on CAW I.301.8.671/1 pp. 45, 47 [catalogue 6986] and targets/trud1920) applied at shift 99 ((pair + 99) mod 100) across 62 five-digit cipher groups (4 cipher segments separated by clear words/figures, 153 pairs).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Applies confirmed TRUD 2-digit letter table (CAW I.301.8.671/1 pp. 45, 47; targets/trud1920) at shift 99, restarting pair boundaries after clear words/figures and zero padding."
+  },
+  "solution": [
+    {
+      "date": "2026-12-23",
+      "kind": "transcription",
+      "what": "Transcribed 62 five-digit cipher groups (plus 2 six-digit clear reference groups = 64 header groups) and interleaved clear markers from CAW-WBH I.301.8.667/2 pp. 35-36, resolving p. 36 row 3 group 4 as 50202.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "sibling key",
+      "what": "Reconstructed the 35 confirmed odd-numbered pairs of the TRUD table from CAW I.301.8.671/1 pp. 45, 47 (catalogue 6986) and targets/trud1920 and applied shift 99 across the 4 clear-separated runs, reproducing 12/29 exact cipher words (41.4%).",
+      "result": "worked",
+      "technique": [
+        "key matching"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "control",
+      "what": "Two 5,000-trial random permutation controls and 100-shift sweep: key-table permutation (z = 10.57, 0/5000 exceedances), valued-pair shuffle (z = 8.98, 0/5000 exceedances), and shift 99 (-3.0065) vs best other shift 39 (-4.1247).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "found": "before attempt",
+      "where": "Polish Cipher Bureau pencilled decipherment on catalogue 6986 (CAW I.301.8.671/1 pp. 45, 47) supplies the TRUD table; targets/trud1920/NOTES.md noted that 6964 reads at shift 99 but left it unedited outside that package.",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key",
+      "key from archive"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 23 Dec 2026: transcribed 62 cipher groups from CAW-WBH I.301.8.667/2 pp. 35-36, verified confirmed TRUD pairs on CAW I.301.8.671/1 pp. 45, 47, decoded 4 clear-delimited cipher segments at shift 99, identified 1st Cavalry Army Field Staff signatories, and ran two 5,000-trial controls."
+    ],
+    "first_date": "2026-12-23",
+    "last_date": "2026-12-23"
+  },
+  "outcome": {
+    "class": "not read",
+    "key": "partial",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "method": "read with known key",
+    "method_basis": "Applied confirmed 35-pair TRUD table (CAW I.301.8.671/1 pp. 45, 47; targets/trud1920) at shift 99 across 4 clear-separated runs (153 pairs, 140 valued), reproducing 12 of 29 cipher words literally (41.4%, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "sender or date identified"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-23",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (12/29 exact words = 41.4%, 0.0% unmarked, reproduces), docs/_check_reading.py, and two 5,000-trial controls plus 100-shift sweep in control.py (z = 10.57 key permutation, z = 8.98 pair shuffle, 0/5000 exceedances)."
+    },
+    "fraction_read": 0.413793,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against key.tsv: 12 of 29 cipher words exact (41.4%), 17 marked, 0 unread, 0 unmarked.",
+    "texts": [
+      {
+        "doc": "cat6964",
+        "label": "Field Staff of the 1st Cavalry Army (PRIMA, Novograd-Volynsky) to South-Western Front Staff (KWINTA), 2 July 1920: TRUD Radiogram Nr 88 (CAW-WBH I.301.8.667/2 pp. 35-36; catalogue 6964)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian",
+        "state": "decoded, not read",
+        "read_share": 0.413793,
+        "cipher_words": 29,
+        "holes": 17,
+        "summary": "Receipt dispatch No. 1886 (radio No. 88) sent on 2 July 1920 at 23:00 from Novograd-Volynsky by the Field Staff of the 1st Cavalry Army (PRIMA) to the Chief of Staff of the South-Western Front (KWINTA) under the explicit clear indicator 'kawycki trud kawycki', acknowledging receipt of Front secret directive (...7/[4]96/sek получил) and signed by Chief of Field Staff of the 1st Cavalry Army Z[o]to[v], Military Commissar Ponukovsk[y], and for Chief of Army Operations Directorate Shapoval[ov]."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Directive digits across runs 2-3 and single-pair slips in Z[o]to[v], voen[k]om, Ponukovsk[y], op[er], and Shapoval[ov]",
+        "blocker": "illegible",
+        "detail": "Single Polish listening copy by operator Fabia (Station No. 7, L.dz. 2515) contains several odd-numbered pairs where shift-99 encoding requires even pairs, reflecting ±1 wireless reception errors and unvalued TRUD pair 19 ([к] in воен[к]ом)."
+      }
+    ],
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-12",
+        "note": "TRUD table reconstruction, shift-99 mechanism, and pointer noting 6964 reads at shift 99 in targets/trud1920/NOTES.md"
+      },
+      {
+        "who": "polish-cipher-bureau-1920",
+        "role": "key or decipherment used",
+        "source": "https://web.archive.org/web/20200705123018id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_671_1.pdf#page=45",
+        "note": "Contemporary Polish Cipher Bureau interlinear Russian decipherment on catalogue 6986 (CAW I.301.8.671/1 pp. 45, 47)"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.667 part 2, PDF pp. 35-36"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #6964"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-23",
+        "note": "Transcribed 62 cipher groups from CAW-WBH I.301.8.667/2 pp. 35-36, prepared standalone edition and alignment at shift 99 (12/29 exact words), identified 1st Cavalry Army Field Staff signatories, and verified via replay.py and two 5,000-trial controls (with AI assistance (Gemini))"
+      }
+    ]
+  }
+}
