@@ -113,7 +113,7 @@
 <tr><td>1.42.1</td><td>W</td><td>G</td><td>E</td><td>M</td></tr>
 </tbody>
 </table>
-<p><b>Letter telegrams.</b> Thirteen pairs of letters swap. The clear word &ldquo;lunes&rdquo; or &ldquo;mi&eacute;rcoles&rdquo; stands before the coded text; these are the true weekdays of 17 May and 9 June 1915, so the contributor takes the word to name the day&rsquo;s table. That is his inference. The pairs for each table are in <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/carranza1915/key.tsv">key.tsv</a>; the table of 1.32.1 is partial.</p>
+<p><b>Letter telegrams.</b> Thirteen pairs of letters swap. The clear word &ldquo;lunes&rdquo; or &ldquo;mi&eacute;rcoles&rdquo; stands before the coded text; these are the true weekdays of 17 May and 9 June 1915, so the contributor takes the word to name the day&rsquo;s table. That is his inference. A telegram outside these ten supports it: on 10 May 1915, also a Monday, &ldquo;lunes&rdquo; stands before <i>ochenta mil uniformes</i> in the same table (PDF p. 159, pointed out by Bernardo Montalvo). The pairs for each table are in <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/carranza1915/key.tsv">key.tsv</a>; the table of 1.32.1 is partial.</p>
 <p>The contributor reports that he found the keys from the ciphertext alone, with no key sheet and no sibling decipherment. A count-matching algorithm on Spanish next-letter counts opened the number telegrams (65% to 77% of tokens right on his largest set of 758 tokens, over six runs; 35% on the 199-token Obregón set), and the readable fragments gave the plan of the key; the letter telegrams came from a one-to-one solve on Spanish. His own tests, which the project did not repeat: a key fitted on 1.17.1 alone reads 1.22.1 and 1.23.1, and one fitted on 1.24.1 alone reads 1.33.1; a blind reader named two shuffled strings as noise and four others as Spanish.</p>
 <p>Checked here, with own scripts: decrypting the six number telegrams again with his start letters gives 1,056 letters, and a sequence match against the letters of his decryption file gives 98.2% (this shows that the file follows the key, not that the key is right). A word-list test (about 130 common Spanish words) puts 62.8% of the letters of the number telegrams (1,001 letters, the second page of 1.22.1 left out) in listed words, against a mean of 4.2% and a best of 22.5% for 300 random sets of start letters; the word list partly overlaps the vocabulary of the reading, so this shows that the keys make Spanish, not how right each letter is. For the letter telegrams the coded tokens of 1.29.1, 1.39.1 and 1.40.1 swapped with his tables agree with his decryption file on all 244 coded letters, which shows that the file follows the tables; for example &ldquo;qarnp nxnan&rdquo; gives ENLAH ABANA, &ldquo;en la Habana&rdquo;.</p>
 
@@ -469,13 +469,13 @@ Square brackets mark my additions. A question mark marks an unsure reading.
 <p class="muted">The documentation, the keys, the transcription, the reading and the check are in <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/carranza1915">targets/carranza1915</a>.</p>
 <!-- cite:start -->
 <details class="cite" id="cite"><summary>Cite this page</summary>
-<p class="citetext">Prabal Gupta and Craig Vander Galien, “Carranza’s coded telegrams from Veracruz, May and June 1915”, Cyphersolver, posted 8 November 2026, updated 23 December 2026, repository commit 8bfc49baee, https://cyphersolver.com/carranza1915.html.</p>
-<p class="citebtns"><button type="button" data-copy="Prabal Gupta and Craig Vander Galien, “Carranza’s coded telegrams from Veracruz, May and June 1915”, Cyphersolver, posted 8 November 2026, updated 23 December 2026, repository commit 8bfc49baee, https://cyphersolver.com/carranza1915.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-carranza1915,
+<p class="citetext">Prabal Gupta and Craig Vander Galien, “Carranza’s coded telegrams from Veracruz, May and June 1915”, Cyphersolver, posted 8 November 2026, updated 23 December 2026, repository commit 096a085bea, https://cyphersolver.com/carranza1915.html.</p>
+<p class="citebtns"><button type="button" data-copy="Prabal Gupta and Craig Vander Galien, “Carranza’s coded telegrams from Veracruz, May and June 1915”, Cyphersolver, posted 8 November 2026, updated 23 December 2026, repository commit 096a085bea, https://cyphersolver.com/carranza1915.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-carranza1915,
   author = {Prabal Gupta and Craig Vander Galien},
   title = {Carranza’s coded telegrams from Veracruz, May and June 1915},
   year = {2026},
   howpublished = {Cyphersolver},
-  note = {posted 8 November 2026, updated 23 December 2026, repository commit 8bfc49baee},
+  note = {posted 8 November 2026, updated 23 December 2026, repository commit 096a085bea},
   url = {https://cyphersolver.com/carranza1915.html}
 }">Copy BibTeX</button></p>
 </details>

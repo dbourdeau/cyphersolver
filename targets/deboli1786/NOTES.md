@@ -11,7 +11,7 @@ Popielów sygn. 2). Related: `targets/deboli1787` (our #293, the pieces of 1787 
 A **partial reading explained**, at Brice Dudout's request. The key (K3) is **ours**, learnt on pairs of cipher despatches and
 the cabinet's clear texts of the time; it is **not validated**: on a held-out page it reads 0.645 of the words, far above chance
 (margin 0.625) but under the 0.85 we set. The **content is existing**: the cabinet's clear of this despatch is in AGAD,
-Archiwum Królestwa Polskiego 269 (scans 253 right - 254). What is new is the system (table 3865, used by Deboli in 1786-87,
+Archiwum Królestwa Polskiego 269 (scans 253 right - 254). What is new is the system (table 3865, used by Deboli in 1783-87,
 with no key of the time found), the key as a reusable table, and the check of the reading against the clear.
 
 ## Document
@@ -27,7 +27,7 @@ szukajwarchiwach, **not reproduced here** (private research only). Clear of the 
 Table 3865: a one-part code of 1-4 digit groups for letters, syllables, endings, words and names, with nulls (3865 and 9 as
 openers, 7, 12 ...) and suffixed variants (a, b, x, z: 1504z differs from 1504). Its alphabet has no j, v or y (i = j = y,
 u = v). No key of the time was found (AGAD ZbPop 453/454 checked). K3 (1,287 entries, SHA-256 bcb2bfc2...) was learnt by script
-on 16 pieces paired with their clears in AKP 269 (listed in the key's header), with variants "v1|v2" and nulls learnt without
+on 16 pieces paired with their clears, 13 in AKP 269 and three of 1783 in ZbPop 402 (listed in the key's header and in `evidence/pairs_3865.tsv`), with variants "v1|v2" and nulls learnt without
 feedback; predicted coverage 0.918 (cross-validation). It was frozen and hashed before the page was transcribed.
 
 ## Tests of the key (`validation.txt`)
