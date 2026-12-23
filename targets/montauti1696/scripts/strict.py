@@ -1,16 +1,16 @@
 """strict.py: strict and loose word counts per letter.
-Strict: a cipher word of LETTERS (inside angle quotes) is read only if every letter of it is given by the key (key_v5 + decode5
-rules) from the numbers as transcribed (blind transcription + corrections seen on the image; no 'parse', 'context' or 'clerk'
+Strict: a cipher word of LETTERS (inside angle quotes) is read only if every letter of it is given by the key (key/key_v5.json and
+its rules) from the numbers as transcribed (blind transcription + corrections seen on the image; no 'parse', 'context' or 'clerk'
 overrides). Doubled letters are collapsed on both sides (the cipher often writes a double letter once); word codes may take the
 inflected forms listed in key_v5 _rules['inflection'] and the key's recorded variants. Alignment: minimum-cost dynamic
 programming between the decoded units and the clean letters.
 Loose: the package's rule (all cipher words minus {code} words and words marked with a dagger).
-usage: strict.py [--trans DIR] [--letters LETTERS.md] [--out strict_words.tsv]"""
+usage: strict.py [--trans transcriptions] [--letters scripts/input/reader_words.md] [--out strict_words.tsv]"""
 import re, sys, json, unicodedata, os, argparse
 sys.path.insert(0, os.path.dirname(__file__))
-import decode5 as D
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-KJ = json.load(open(os.path.join(HERE, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'key', 'key_v5.json'))))
+KJ = json.load(open(os.path.join(HERE, 'key', 'key_v5.json')))
+TRANS, LETTERS = os.path.join(HERE, 'transcriptions'), os.path.join(HERE, 'scripts', 'input', 'reader_words.md')
 K = {int(a): v['value'] for a, v in KJ.items() if not a.startswith('_')}
 OTHERS = {int(a): list(v.get('others', {})) for a, v in KJ.items() if not a.startswith('_')}
 INFL = {30: 'di de del dell della delle dello degli dei d', 31: 'da dal dall dalla dalle dallo dai dagli', 33: 'in nel nella nelle nello negli nei',
@@ -230,7 +230,7 @@ def count(no, files, letters_md):
     return res
 
 if __name__ == '__main__':
-    ap = argparse.ArgumentParser(); ap.add_argument('--trans', default='strict_trans'); ap.add_argument('--letters', default='LETTERS.md')
+    ap = argparse.ArgumentParser(); ap.add_argument('--trans', default=TRANS); ap.add_argument('--letters', default=LETTERS)
     ap.add_argument('--out', default='strict_words.tsv'); ap.add_argument('--only', type=int, default=0)
     a = ap.parse_args()
     tot = {'words': 0, 'loose': 0, 'strict': 0}

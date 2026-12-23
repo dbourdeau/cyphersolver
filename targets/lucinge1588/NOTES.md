@@ -161,10 +161,45 @@ Not counted: L43 "Macesté?", whose third sign "⊢o" matches the overlined "sa 
 *dire*); no change. The same x/λ and box confusions may occur on ff. 122v-132v (not checked).
 Checked here: every word above is in `lasry/report/readable.md` with its question mark.
 
+## ff. 126r-139v: transcribed and decoded with George Lasry's key, not read (22 Dec 2026)
+
+**Decoded, not read.** The held-out test passed, but the blind second transcription agrees with the first on 0.929-0.946
+of signs, below the 0.95 set beforehand, so no page here is called read and no word count is given.
+
+- **What.** Twenty pages George Lasry did not transcribe: ff. 126r-130r (letter of Paris, 22 June 1588, written from 11 June;
+  the margin of f. 126r says "escrit despuis le 17"), 134r (Paris, 16 August 1588), 135r-136v (Blois, 2 December 1588),
+  137r-138v (ending at Blois, December 1588, endorsed "part ... le 23e decembre a cinq heures du matin"), 139r-139v (after the death of
+  the Duke of Guise, 23 December 1588). Dates are from the clear text on the pages.
+- **How.** The pages were transcribed as neutral shape labels (`rest/transcription/`, transcriber brief in
+  `rest/frozen/BRIEF-TRANSCRIPTION.md`), by Claude Opus agents that had no key and no clear text, from the BnF image API.
+  George Lasry's key, from his key table (`lasry/report/images/key_1.png`), was written into these labels without change
+  (`rest/key.tsv`) and applied mechanically (`rest/decode.py`): `rest/decryption.txt` (all 20 pages), `rest/decryption_B.txt`
+  (the second transcription). Clear text is in < >, numbers in [ ] (no value: 25, 42, 93 and others), `·` = sign not on the
+  chart or unread. The letters are run together: no word division, no correction.
+- **Held-out test.** Protocol written before any transcription (`rest/frozen/PREREG.fr.md`, in French, sha256 4d667b5e...),
+  transcriptions hashed before decoding (`rest/frozen/GEL-TRANSCRIPTIONS.sha256`). One measure (`rest/mesure.py`,
+  `rest/frozen/MESURE.txt`) on ff. 128r, 136v and 138v (5,888 signs): letter trigram model learned on George Lasry's Readable
+  text, -2.2996 per letter with his key, best of 2,000 keys with the 41 values shuffled -3.7526 (criterion: beat it by 0.30);
+  his own pages, leave one page out, -2.1609 (criterion: within 0.30). Both pass.
+- **Second transcription.** A fifth agent transcribed ff. 128r, 136v and 138v blind (`rest/transcription/B/`). Sign agreement
+  (edit distance): 128r 0.9286, 136v 0.9317, 138v 0.9456. B is cleaner: A wrote the numbers 25 and 93 on ff. 137v-139v as
+  signs not on the chart (`*s`, `*g`), mixed up m and n on ff. 126r-128r, and is weak on f. 135r.
+- **Declared deviations.** The first cipher line of f. 126r was decoded by eye before the protocol, to see that the key fits;
+  126r is outside the measure. `decode.py` and `mesure.py` were written after the protocol and after the transcriptions were
+  hashed; the decoded text of f. 128r (a measured page) was looked at once before the measure was run, to check the script. No
+  setting was changed after that.
+- **Print.** Not checked, so inconclusive: Lucinge's letters of 1588 are edited by James J. Supple, *Lettres de 1588. Un monde
+  renversé* (Droz, 2006), from the deciphered copies or not; these passages may be in print. Alain Dufour's edition of the
+  earlier letters (1964-) is noted above. No DECODE record (24 Oct 2026 check above).
+- **Images.** gallica.bnf.fr / Bibliothèque nationale de France, Italien 2242, ark:/12148/btv1b100387843, views 116-130, through
+  the BnF image API; none is copied here.
+
 ## Remaining gaps
 
 - ff122r-132v: unread groups between the deciphered runs - blocker: no-key-material; left as George Lasry marks them; no other key or plaintext known; his decipherment is the only one
-- the other 22 of 30 pages: not transcribed or deciphered in full in Lasry's report - blocker: no-key-material; his report status says so; outside this project's work, no other key or plaintext known
+- ff. 126r-139v (20 pages): transcribed and decoded, not read - blocker: workable; second transcription of the other 17 pages, word division and reading; agreement 0.93-0.95 on the three pages read twice
+- numbers 25, 42, 93 and others on ff. 126r-139v - blocker: open-codes; names, the context may fix some
+- the other pages of the volume not in Lasry's report nor here - blocker: workable; not looked at
 
 ## Escalation
 

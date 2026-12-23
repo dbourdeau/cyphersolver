@@ -1,0 +1,11 @@
+# D/0043, 28 July 1683: the text (Italian)
+
+Text of the key, checked against the decipherment of the time (D/0045). Word division, capitals, accents and stops are ours; the spelling is the writer's. `{ }` = a word written with one code number or with the capital C; `[ ]` = supplied or corrected by us.
+
+Sono stato in continui tormenti con {S.A.S.} a causa di alcuni {Ministri} maligni {et} in forma {che} stetti sul punto di apartarmi di qui, come sarebbe seguito se esso {S.A.S.} non havesse procurato per mezzo del {Ministro} della corona {che} assiste in {Mantoa} di tratenermi; {et} ancora le cose non sono totalmente sopite.
+
+Svanì poi la voce del presidio Veneciano in {Mantoa}, fomentata dal essersi dichiarata {S.A.S.} {con} il {Ministro} della {Republica} {che} voleva vivere sotto la sua protettione e gvidarsi in conformità de' detami di essa; e si avanzò tanto su questo suposto, {che} dispose di costituire detto presidio per il primo di gennaro passato. Ma portatosi {S.A.S.} a Venezia, e ritirata seco la nipote del senatore Bernardi, {che} di ordine della medema {Republica} stava custodita dentro un monastero, si sono bene accorti quei {S.ri} {che} il {Duca} tirava a deluderli; {et} hora, per havere fatta questa bandire con ignominiosa grida, al giongere {che} fece ultimamente {S.A.S.} in Venezia un mese fa, sono non solo in poco buona legema, si partì {S.A.S.} di notte doppo essersi fermato soli due giorni.
+
+[Io] mi liberai da' medemi Veneziani col farle dire {che} bisognava ricavare l'assenso del {S.r} {Duca} per quello mi offerivano, {et} doppo questa risposta non ho sentit'altro.
+
+Hora ven'è una più bella, {et} la dubito acertata, {che} il {Duca} si è lasciato intendere con più di uno volere il {Re} di {Francia} in ogni conto, si dichiari apertamente per il sui partito, e Dio sa con che impegni; laonde si sta in continui consegli dalli tre {Ministri} destinati alle cose di {Francia}; {et} il {Marchese} Ferdinando Cauriani, {che} è il capo di essi, e {che} fu qui da me ultimamente, mi disse tanto {che} bene potevo comprendere {che} la riluzione è come stabilita; stando il {che}, cresce a me col imbarazzo la necessità di essere assistito da' benigni pareri di {V.E.} per sapermi regolare {quando} il {Duca} pensasse a precipitare ancora me.

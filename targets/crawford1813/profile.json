@@ -207,6 +207,15 @@
    ],
    "what": "Integration check of PR #704 (AI agent, for the maintainers; not a person): both scores reproduced with score.py, interlinear_pairs.tsv hash as stated, block map checked by hand; NARA frame 0035 compared with about 100 interlinear units, agree (one group read 2?8 where 218 = before would fit, already named by the contributor).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Four-way collation (Brice Dudout): WAINUT's transcription, Dudout's, and two new blind full readings of frames 0027R-0029 by AI readers (Claude Opus 5.6), rule hashed before the readers were started. A group is settled by three of four: 1,335 of 1,368 settled, 54 against WAINUT's transcription and 18 against Dudout's, 33 open. Neither transcription changed; read_share not recomputed.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -287,6 +296,12 @@
     "role": "pointer",
     "note": "suggested in peer review that Crawford's other 1813 code be tested against WE025, the code of his 1814 letter (crawford1814)",
     "date": "2026-11-16"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "note": "full second reading of the groups by two blind AI readers and group-by-group comparison with both transcriptions (dudout/second_reading_2212/)",
+    "date": "2026-12-22"
    }
   ],
   "gaps": [
@@ -296,9 +311,9 @@
     "detail": "most occur once here; Crawford's other coded despatches in the same volume (frames 0031-0033, 0047-0049, 0065-0067, 0072, 0086-0090, 0199-0201, 0213-0214) are workable siblings and the next source of occurrences (retry not done)"
    },
    {
-    "item": "second reading of the groups (about 89% were read once only)",
-    "blocker": "not-attempted",
-    "detail": "a second full reading against the frames is workable and still to do"
+    "item": "33 groups not settled by four readings (dudout/second_reading_2212/collation.tsv)",
+    "blocker": "illegible",
+    "detail": "the full second reading and the group-by-group comparison were done on 22 Dec 2026: 1,335 of 1,368 groups settled, 54 of them against the committed transcription (not applied here); at 26 of the 33 open places the two older transcriptions stand against the two new readers, mostly 8/0 and 3/5"
    }
   ],
   "texts": [
@@ -311,7 +326,12 @@
     "language": "en",
     "state": "read in part",
     "read_share": 0.915,
-    "reading_review": {"grade": "A", "by": "Claude Sonnet 5.5", "date": "2026-11-05", "note": "crawford1813_reading.md read in full as sentences 5 Nov 2026: coherent despatch prose throughout (why official talks with Bassano are deferred, a minister need not follow the court to Dresden, the plan of indemnities and the licences, the Adams cipher letter in the legation papers), with scattered holes marked [n] and [?word]; _check_reading scores it marginal (68 of 98 sentences clean, holes 0.102). Not checked against the images."},
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Sonnet 5.5",
+     "date": "2026-11-05",
+     "note": "crawford1813_reading.md read in full as sentences 5 Nov 2026: coherent despatch prose throughout (why official talks with Bassano are deferred, a minister need not follow the court to Dresden, the plan of indemnities and the licences, the Adams cipher letter in the legation papers), with scattered holes marked [n] and [?word]; _check_reading scores it marginal (68 of 98 sentences clean, holes 0.102). Not checked against the images."
+    },
     "summary": "The new US minister in Paris explains why he has not opened official talks with Napoleon's foreign minister Bassano, who is with the Emperor at Dresden: Mr. Warden acts as the channel at Paris, a minister need not follow a court abroad, and Crawford has been painted as impetuous; the Russian mediation is unwelcome to Napoleon. He then judges Joel Barlow's secret plan to fund indemnities from trade licences useless, since licensed imports have glutted the American market.",
     "note": "read_share = 1 - hole rate of research/reading_audit/v2_score.py (0.085)."
    },
@@ -324,11 +344,16 @@
     "language": "en",
     "state": "read in part",
     "read_share": 0.879,
-    "reading_review": {"grade": "A", "by": "Claude Opus 5.5 (for Brice Dudout)", "date": "2026-11-05", "note": "dudout/reading.md read as sentences 5 Nov 2026: coherent despatch prose throughout (Bassano's letter from Dresden, why official talks are deferred, the plan of indemnities, the licences, the Adams cipher letter among the legation papers); unread groups ‹n› and words restored from the sense [x] are scattered and none stops a sentence. Read in part under the strict 95% rule (87.9%)."},
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Opus 5.5 (for Brice Dudout)",
+     "date": "2026-11-05",
+     "note": "dudout/reading.md read as sentences 5 Nov 2026: coherent despatch prose throughout (Bassano's letter from Dresden, why official talks are deferred, the plan of indemnities, the licences, the Adams cipher letter among the legation papers); unread groups ‹n› and words restored from the sense [x] are scattered and none stops a sentence. Read in part under the strict 95% rule (87.9%)."
+    },
     "summary": "In Paris since July 1813, the new United States minister waits for Napoleon, who stays at Dresden during the armistice. On Napoleon’s feast day he writes to the Secretary of State entirely in code: why he is not yet opening the negotiation, what he thinks of Bassano and of the Russian mediation, and above all the “plan of indemnities” he has just obtained privately from the foreign ministry — and the secret arrangement of his predecessor Joel Barlow with capitalists, which he decides to keep “entirely out of view”."
    }
   ],
   "key_file": "../jqa/code_table.tsv",
-  "notes": "Contributed by WAINUT (catalogue 652). Same code as ../jqa; nothing there is changed. About 89% of the groups were read once only; a second full reading against the frames is still to do. Proposed table changes (not applied) are in NOTES.md."
+  "notes": "Contributed by WAINUT (catalogue 652). Same code as ../jqa; nothing there is changed. All groups had a second full reading on 22 Dec 2026 (dudout/second_reading_2212/); its corrections are listed, not applied. Proposed table changes (not applied) are in NOTES.md."
  }
 }

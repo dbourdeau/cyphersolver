@@ -1,6 +1,6 @@
-# idiaquez1577: Juan de Idiáquez and Pedro de Mendoza to Philip II, Genoa, 24 November 1577 (catalogue 754, AGS Estado 1410,115), cipher of images 1-2 read in part
+# idiaquez1577: Juan de Idiáquez and Pedro de Mendoza to Philip II, Genoa, 24 November 1577 (catalogue 754, AGS Estado 1410,115), cipher read in part
 
-Status: in progress. Folder integrated 13 Nov 2026 without a page: images 3-6 (about 105 cipher lines) are not transcribed (workable gap); the contributor's state for images 1-2 is read in part.
+Status: read in part, open avenues. Folder integrated 13 Nov 2026; page written 23 Dec 2026. Images 3-6 (78 cipher lines) were transcribed on 23 Dec 2026 (`dudout/images_3_6/`); the whole cipher is read in part (640 of 703 words given by the frozen key, 91.0 %).
 
 ## Document
 
@@ -11,7 +11,7 @@ Status: in progress. Folder integrated 13 Nov 2026 without a page: images 3-6 (a
   `catalogo/show/3577720`). Not copied into the repo.
 - Image 1: address and two paragraphs in clear (the King's letters of 16 and 21 October; troops leaving Flanders; Lope
   de Figueroa's tercio in Lombardy; the troops of Naples to embark on the 15th), then 4 lines of cipher. Images 2-6:
-  cipher, about 130 lines in all, with the clear close and signatures on image 6. Images 7-8: address leaf and docket.
+  cipher, 104 lines in all, with the clear close and signatures on image 6. Images 7-8: address leaf and docket.
   No decipherment is filed with the letter (none on the images; the PARES description has no note of one).
 
 ## System and key
@@ -42,7 +42,7 @@ other letters gives coherent Spanish on 26 lines it never saw, with 173 of 187 w
 
 ## Reading
 
-`reading_1410_115.md` (running text in Spanish), `marked_1410_115.md` (line by line against the signs, every departure marked), `translation_1410_115.md`. Cipher of images 1-2 only (26 of about 130
+`reading_1410_115.md` (running text in Spanish), `marked_1410_115.md` (line by line against the signs, every departure marked), `translation_1410_115.md`. Cipher of images 1-2 only (26 of 104
 cipher lines). Words: 187 cipher words; 173 verbatim from the signs (92.5%; 169/183 = 92.3% without the 4 code-group
 occurrences, which are 3 distinct groups: V.Md. twice, Señoria and republica once each), 3 with a marked repair,
 3 guesses, 8 holes; none from a gloss. `scripts/check_marks.py` rebuilds the decryption from
@@ -56,8 +56,8 @@ request of the "new" nobles, whose leading men now make one body with the "old" 
 ever be kept out, it is now, though Genoa is so changeable that nothing can be promised. On the conspiracy, they have
 given the Signoria the King's letter on investigating it and punishing the guilty exemplarily.
 
-State: **read in part** (coherent sentences, 92.5% verbatim, a few holes in some sentences; four fifths of the cipher
-not yet transcribed). An independent blind review (13 Nov 2026) confirmed the state, grade B; see below.
+State: **read in part** (coherent sentences, 92.5% verbatim, a few holes in some sentences; images 3-6 were added
+on 23 Dec 2026, see the end of this page). An independent blind review (13 Nov 2026) confirmed the state, grade B; see below.
 
 ## Notes on the marked places
 
@@ -77,7 +77,7 @@ not yet transcribed). An independent blind review (13 Nov 2026) confirmed the st
   four words, an upright 1 followed by a stroke with a crossbar. It is transcribed 11 in all four (11e = *go*,
   11| = *gu*, straight from the key). The first reconciliation had read it as 14 (the crossed 4 of this hand) in
   *agora* and *negocio*, which needed a repair *guo* -> *go*; the blind reviewer saw the same shape in all four places
-  at 5-6x zoom, and the transcription now follows that. The shape is close to this hand's 4 (see Remaining gaps).
+  at 5-6x zoom, and the transcription now follows that. The shape is close to this hand's 4 (see Transcription doubts).
 - L13 *inferiores*: the signs give 13^ (*jn*), then the vowel 2 with a dot (not in the key), then *rio res*. Guess.
 - L17 *excluydo*: 31 with stroke, underlined. 31 is *cr* in the key; the underline is not in the key. *excluydo* by
   sense; the underline may turn *r* into *l* (see L25). Guess.
@@ -145,27 +145,36 @@ values cannot be rerun, because the 1410,77 transcription it used is not in the 
 
 ## Remaining gaps
 
-- Images 3-6 (about 105 cipher lines) - blocker: not-attempted; not transcribed in this round. The same key should
-  apply.
+- Images 3-6: 39 words that need a proposed sign rule, 8 probable, 2 holes - blocker: workable; three rules passed on the
+  glossed pair 1410,65-66, the other three need more glossed letters (`dudout/images_3_6/rule_test_1410_65/`).
 - Unidentified marks - blocker: open-codes; tilde over 33; underline (3 times); small 2 over 7+ (L08) and over
-  6 + hook (L20); dot after vowel 2 (L13); code 30. underlined (L18). Proposals from sense only (underline r -> l).
-- Guesses - blocker: not-attempted; *Fiesco* (signs: *fiesbo*), *acá llaman* (signs: *a? quilaman*; the blind
-  reviewer calls it the weakest guess), *inferiores* (signs: *jn?riores*), *mucho* (signs: *meco*). To be retried on
-  the image and against images 3-6.
-- The shape "upright 1 + crossed stroke" (L12, L15, L21, L24) - blocker: not-attempted; read 11 in all four places
-  after the blind review; it is close to the crossed 4 of this hand. Read as 14, *agora* and *negocio* would need the
-  repair *guo* -> *go*, and *algun* and *averiguacion* a repair *guu* -> *gu*. Other words with this shape on
-  images 3-6 should settle it.
-- Small marks the blind reviewer saw differently - blocker: not-attempted; on L22 a small o-like hook after 8 under
+  6 + hook (L20); dot after vowel 2 (L13); code 30. underlined (L18). None is in the key.
+- Guesses on images 1-2 - blocker: workable; *Fiesco* (signs: *fiesbo*), *acá llaman* (signs: *a? quilaman*; the blind
+  reviewer calls it the weakest guess), *inferiores* (signs: *jn?riores*), *mucho* (signs: *meco*). Next step: apply the
+  rules that passed on 1410,65-66 and decide on the shape-plate proposal in `dudout/PROPOSAL.md` (7, not 8, in *Fiesco*).
+- Small marks the blind reviewer saw differently - blocker: workable; on L22 a small o-like hook after 8 under
   the cross-bar of the code group `8e†` (same sign class); on L24 the last mark over 18 is a caret with a tail, or a
-  bar (RECONCILE.md). Neither changes a word.
-- Blind check - blocker: not-attempted; the only blind check is the reviewer's 4 lines (68 signs); no full
-  independent blind transcription; no human palaeographer.
-- Don John's letters (`donjuan/`), 1410,77 and 1410,111 - blocker: not-attempted; neither is transcribed in the
+  bar (RECONCILE.md). Neither changes a word. Next step: the image at 5x.
+- Blind check of images 1-2 - blocker: workable; only the reviewer's 4 lines (68 signs) and the 10 places of the shape plate
+  were checked; images 3-6 have a full blind transcription. No human palaeographer read the whole.
+- Don John's letters (`donjuan/`), 1410,77 and 1410,111 - blocker: workable; neither is transcribed in the
   folder, the letter is read from 1410,111 on the contributor's word; the transcription of 1410,135 and the two
   pairings have not been compared with the images by a second reader (PARES 429 on 14 Nov 2026).
 - Don John's copyist, signs not in the key - blocker: open-codes; 3 with a loop above (*tres*), small 2 above 8,
   underlines.
+
+## Transcription doubts
+
+From RECONCILE.md, the blind review, `dudout/PROPOSAL.md` and `dudout/images_3_6/README.md`. The images were seen by the
+contributors only (PARES answered 429 to the checking sessions).
+
+- 1 or crossed 4 (L12, L15, L21, L24) - read: 11; checked: image, decode, transcription; the blind reviewer saw one shape in all four places, the values of 11 give *agora*, *algun*, *negocio*, *averiguacion* without repair, and the shape plate of 25 Nov 2026 (Brice Dudout, no values shown) says 1.
+- numeral in *Fiesco* (L04) - read: 8, counted as a guess; checked: image, decode, transcription; the shape plate says 7, which gives *fiesco*; proposal not applied, open.
+- mark over 18 in *ordinario* (L02) - read: caret, counted as a repair; checked: image, decode, transcription; the shape plate says check (r), which gives the word; proposal not applied, open.
+- mark over 33 in *frances(es)* (L01, L16) - read: tilde, counted as a hole; checked: image, decode, transcription; the shape plate says check, which gives one r too many; open.
+- 14 differences between the two passes of images 1-2 - read: as listed in RECONCILE.md; checked: image, decode, transcription; settled at 3x-4x, two of them (11 or 14) changed after the blind review.
+- 12 differences between the two transcriptions of images 3-6 - read: transcription A after comparison; checked: image, decode, transcription; settled by shape on the image (0.990 agreement on 1,232 signs).
+- mark after 24 in *pertenesce*, *parte*, *ausentes* (images 3-6) - read: stroke (u), words counted as probable; checked: image, decode, transcription; the sense needs e; open.
 
 ## Escalation
 
@@ -179,7 +188,7 @@ values cannot be rerun, because the 1410,77 transcription it used is not in the 
 - [x] print: two web searches (12 Nov 2026), no edition found; CODOIN and Memorie digitali liguri not searched in full.
 - [ ] key-rebuild: not done; the key was kept frozen for the held-out test, and the proposed values (35 + hook pri,
   underline r -> l) are marked in the reading, not added.
-- [ ] retry: not done; the guesses and holes wait for images 3-6.
+- [ ] retry: not done; images 3-6 are now transcribed, and the guesses and holes of images 1-2 can be tried again with them.
 
 ## Other items of catalogue 754 (not worked in this round)
 
@@ -223,3 +232,15 @@ Work by AI language-model agents for WAINUT (credit lccompany), from the images.
   decipherment 1410,111 are not in the folder, and PARES (records 3576845 and 3577649) answered HTTP 429 three times
   in this session, so neither could be fetched or transcribed here. Blocker: the PARES images (rate limit on this
   session), or the contributor's transcription files of 1410,77 and 1410,111.
+
+## 23 Dec 2026: images 3-6 transcribed (Brice Dudout, `dudout/images_3_6/`)
+
+78 cipher lines, 1,232 signs, 516 words. Two model transcriptions, one of them blind, agree on 0.990 of the signs. The frozen key, unchanged, gives
+467 words (90.5 %); its trigram score is above 200 permuted keys (-2.141 against at most -3.028 per letter). Over the whole
+cipher (104 lines, not about 130) this makes 640 of 703 words, 91.0 %, with the figure for images 1-2 left as it is on this page. Under
+95 %: read in part. Five sign rules proposed there may settle several marks left open on images 1-2; none is added to the key.
+
+**Rule test, 23 Dec 2026** (`dudout/images_3_6/rule_test_1410_65/`; criterion hashed before the pair was opened). On 1410,65 against its
+period decipherment 1410,66: small 2 above = sign cancelled (5 of 6), tilde = r (3 of 3, final *r* only) and underline = l (3 of 3) pass.
+2 with a vowel mark = f, dot before 7 = ch and two dots above 15 = ll had too few occurrences to be tested. The headline is unchanged (467 of
+516, 640 of 703), because the protocol of images 3-6 fixed that count. With the three rules, a second count that departs from it is 490 of 516.

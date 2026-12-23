@@ -33,7 +33,7 @@ See "Doubtful places" in `sforza_bonus.md`: R5516 *[concetto?]*, *quessto mod[o]
 No person has checked the images. The reading stays Jakub Frąckiewicz's, unchanged: **we propose no correction.**
 - **Worked from:** the DECODE images of R5516, R5519 and R5522 (every cipher line, copied blind as sign shapes) and the
   whole key page, read blind from a scan the Biblioteca Statale di Cremona sent on 16 Dec 2026, for private study and research.
-  Neither the scan nor a transcription of the page is in this repository.
+  The scan is not in this repository; our transcription of the page is in `beling2026/tests/test3_R5519/`.
 - **Agrees:** 439 of 467, 867 of 894 and 541 of 581 of his signs. A second reader's blind copy of 218 signs gives 214 of
   his. That reader also told his f from his a on shuffled crops, 55 of 55.
 - **Differs:** in 114 places. In 113 his sign stands. One is open: in R5519 row 11 the first sign of *gli* looks like the
@@ -42,8 +42,8 @@ No person has checked the images. The reading stays Jakub Frąckiewicz's, unchan
   ring with a bar on its right (both e) are not.
 - **His doubts settled his way:** *Bressa*, not Roma; *Sigismondo Pandolfo*; *concetto*, written with the 9-shaped sign for *con*.
 - **Suggestion on word division:** *colui* for *co lui* in R5522 row 10.
-- **Limits:** two frozen decoding tests of the page missed their bars (0.130 against 0.20; 0.084 against 0.25; from our
-  working files), and the figures above come after them. His reader and ours are models of one family. R5445 was not checked.
+- **Limits:** two frozen decoding tests of the page missed their bars (0.130 against 0.20; 0.084 against 0.25;
+  `beling2026/tests/`), and the figures above come after them. His reader and ours are models of one family. R5445 was not checked.
 
 ## Remaining gaps
 - the identification of f. 47r as the key is not confirmed: Beling's frozen tests missed, on the small image and again on the library's scan (0.130 against 0.20; 0.084 against 0.25), although a blind reading of the page gives the contributor's values except both e - blocker: workable (a passed frozen test)

@@ -1,6 +1,6 @@
 # delcarretto1576: Alfonso II del Carretto, marquis of Finale, to his agents in Milan, Regensburg, 2 Sep 1576 (catalogue 2164)
 
-Status: read in part (18 Nov 2026, recounted over cipher words, sure words only: 149 of 182, 81.9%). Was read (Brice Dudout, 6 Nov 2026; 174 of 182 cipher words read by sense = 95.6% without restorations, 96.7% with them; the 6 unresolved words are in the torn margin; key validated by our pre-registered test, 0.961 vs 0.263).
+Status: read in part (22 Dec 2026: 168 of 184 cipher words certain, 91.3%, after a check on the page; 165 of 182 after the blind second reading, 149 of 182 before it; Brice Dudout).
 
 Contributed by Brice Dudout (Europe chiffrée), with Claude Opus 5.5 agents. Catalogue entry **2164** ("Lettera parzialmente
 cifrata", no decipherment noted). No decipherment of the time on the leaf; no edition found (see profile.json).
@@ -82,8 +82,8 @@ them).
 
 ## Remaining gaps
 
-- 6 margin words lost or cut by the tear (M1, M2, M4, M5) - blocker: needs-physical-access; the left edge of c. 10r is torn and only the line ends survive
-- 25 probable words that depart from the key by one sign (D/G, ʒ/ɔ, e/c, ρo/u) - blocker: illegible; a blind second reading of the doubtful signs on the full-resolution tiles would settle whether they are our slips or the encipherer's
+- 4 words lost or cut by the tear (M1, M2, M3, and one at the end of L08) - blocker: needs-physical-access; the left edge of c. 10r is torn and only the line ends survive
+- 12 probable words: cut at an edge (maiest[à], giudic[io], manca[to], fe[de], minis[tri], [ri]spetto, passerano, bene), and può, nostro, dalli, S.ri - blocker: illegible; the edge is torn, or the sign or word gap is doubtful; a person's reading would settle the last four
 
 Not gaps of this reading (scope): the clear part of the letter is not transcribed here; the persons named in the cipher
 (Beccaria, Spinola, Signor Pietro) are not identified.
@@ -126,3 +126,13 @@ sign departing from the frozen key and settled by the sense; the decrypt audit (
 the marks themselves stand. No image re-read. `research/reading_audit/v10_relabel.py` (PR #728 branch) does not reproduce this count: it does not treat {x} or ‹x› as holes, and this reading declares no cipher or clear markup.
 
 Floor for short texts (README, 19 Nov 2026): does not apply, 182 cipher words (the floor is for fewer than 40).
+
+## Blind second reading (22 Dec 2026)
+
+Two blind readers read L01-L11 from the images by sign shape only (`second_reading_2212/`). With the key unchanged, 149 -> **165 of 182** certain words. 19 holes closed, 3 certain words reopened. Eight of the nine words named by minimumnz in issue #2421 are confirmed. The sections above keep the counts of their dates.
+
+## Check on the page (22 Dec 2026)
+
+A third blind reading, by shapes, from two screenshots of c. 10r taken by hand by Brice Dudout, then compared with `transcription.txt`
+(`captures_check/`). In L01-L11 it differs at one read sign, one unread edge sign and one figure whose class stays as it was. The margin changed more: M2, M4 and M5
+now give *…spetto*, *passerano*, *bene*. Key unchanged. 165 of 182 -> **168 of 184** certain words. The sections above keep the counts of their dates.

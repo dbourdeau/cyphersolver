@@ -240,10 +240,10 @@
    "transcription",
    "key extended or corrected"
   ],
-  "fraction_read": 0.915,
+  "fraction_read": 0.914,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "520 of 568 cipher words. 1699 passage (reading.md): 17 of 18, one hole (de, 20[2], cut at the binding), read under the short-text floor. 3 June 1693: 279 of 318; 15 June 1693: 224 of 232 (beling/counts.tsv, decode.py --check).",
+  "fraction_read_source": "519 of 568 cipher words. 1699 passage (reading.md): 17 of 18, one hole (de, 20[2], cut at the binding), read under the short-text floor. 3 June 1693: 279 of 318; 15 June 1693: 223 of 232 (beling/counts.tsv, decode.py --check).",
   "verification": [
    "contemporary decipherment",
    "key confirms",
@@ -315,7 +315,7 @@
     "who": "ajbeling",
     "role": "solution",
     "date": "2026-12-22",
-    "note": "Andrew Beling, with AI agents: second, separate reading (PR #3238), 503 of 550 words; the signs 405-407 that cancel the group before them; full texts and translations",
+    "note": "Andrew Beling, with AI agents: second, separate reading (PR #3238), 502 of 550 words; the signs 405-407 that cancel the group before them; full texts and translations",
     "covers": "the letters of June 1693"
    },
    {
@@ -405,15 +405,15 @@
     "summary": "Louis XIV's ambassador at Venice will work for a separate peace between the Turks and Venice; how letters for Poland travel; why Heemskerck should be sent to Constantinople and not back to Vienna.",
     "language": "fr",
     "state": "read",
-    "read_share": 0.966,
+    "read_share": 0.961,
     "cipher_words": 232,
-    "holes": 8,
+    "holes": 9,
     "reading_review": {
      "grade": "A",
      "by": "PR review of #3238 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-22",
-     "note": "French and English read: connected sentences. 224 of 232 words by the key (decode.py --check rerun). Without the cancelling signs 405-407 the count would be 214 (92.2%). Cipher lines of scan 0245, left page, compared: agree."
+     "note": "French and English read: connected sentences. 223 of 232 words by the key (decode.py --check rerun; *republique* counted as a hole since 23 Dec 2026). Without the cancelling signs 405-407 the count would be 213 (91.8%). Cipher lines of scan 0245, left page, compared: agree."
     },
     "note": "Brice Dudout's first reading, made and filed earlier the same day: na11691/reading_1693-06-15.md, 199 of 259 words sure by his own word division. The extract printed in 1886 from the office's decipherment covers 118 of the 232 words."
    }

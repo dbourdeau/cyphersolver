@@ -1,0 +1,4 @@
+# Protocol 3 (third held-out measure), system N. Written after two failed tests (MEASURE-N6.txt 0.796, MEASURE-N19.txt 0.766; both kept as is).
+Learning letters added since protocol 2: N19 (the failed test 2 letter), N20 (PDF 901/902, 18 April 1607), N23 (PDF 910-911/911-912, 20 March 1605), N7 (PDF 850-851/851-852, Bouillon's demands, copy joined to N6). Key v3 = 252 values (`build_key.py`); 20 values added by hand from `v2/align_v3.txt`.
+Test letter, never opened by this agent before this protocol: no. 4 of the survey, PDF 33-34 (ff. 31-32), Valladolid, the 22nd (month and year to be read), clear leaf "Descifrado" PDF 34-35.
+Same steps and bars: cipher transcribed first from crops that do not show the clear, hashed; then the clear, hashed; `score.py N4` once. PASS if coverage >= 0.90 AND similarity >= 0.80 AND similarity >= best of 200 shuffled keys + 0.20. Otherwise FAIL. No further test after this one.

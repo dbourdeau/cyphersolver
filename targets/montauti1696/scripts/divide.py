@@ -1,7 +1,7 @@
 """divide.py: the division of the run-on figures that the strict count finds, written out number by number, and the reading
 printed in the cipher's own spelling.
 
-For each letter: the digit stream of strict_trans/ (strict2.stream) is aligned with the cipher words of LETTERS_v5.md
+For each letter: the digit stream of transcriptions/ (strict2.stream) is aligned with the cipher words of scripts/input/reader_words.md
 (strict2.align's dynamic programme, here with its whole path kept). Every step of the path is one of:
   m     a number of the system whose key value gives the next letters of the reading
   dbl   a number repeating the letter just given (a doubled letter written twice)
@@ -11,12 +11,13 @@ For each letter: the digit stream of strict_trans/ (strict2.stream) is aligned w
 Output: decryption/letter_NN_numbers.tsv (one row per number: number, key value, step, word number, word) and, per word,
 the published form: the key's letters where the count reads the word (so the reading is in the cipher's spelling),
 the reader's word in [ ] where it does not, [n] for an open code.
-usage: python3 scripts/divide.py [outdir]"""
+usage: python3 scripts/divide.py [outdir]    (about two minutes; reads transcriptions/, key/key_v5.json and scripts/input/reader_words.md)
+       python3 scripts/divide.py --check     writes nothing here; compares with decryption/, reading/ and COUNTS.json"""
 import re, os, sys, csv, unicodedata, collections
 sys.path.insert(0, os.path.dirname(__file__))
 import strict as S, strict2 as T
 
-LETTERS = 'LETTERS_v5.md'
+LETTERS = S.LETTERS
 LETTER_RE = re.compile(r"[^\W\d_]", re.U)
 
 
@@ -140,7 +141,6 @@ def letter(no, files):
             y = x + 1
             while y < len(ops) and ops[y][0] == 'free': y += 1
             if y >= len(ops) or ops[y][0] != 'm': ops[x] = ('dd', i0, i1, '11')
-    status = {int(r['word_no']): r['status'] for r in csv.DictReader(open('strict_union.tsv'), delimiter='\t') if int(r['letter']) == no}
     units = []                                   # (number or stray digit, value, step, word index)
     perword = collections.defaultdict(list)
     last_w = 0
@@ -259,12 +259,11 @@ def letter(no, files):
 
 
 def published_text(no, pub):
-    """the letter's Italian from LETTERS_v5.md with each cipher span rewritten word by word"""
+    """the letter's cipher passages, each rewritten word by word in the spelling the key gives"""
     txt = open(LETTERS).read()
     sec = [s for s in re.split(r'\n## ', txt) if s.startswith(f'{no}. ')][0]
-    it, _, en = sec.partition('*Translation.*')
-    it = it.replace('⸢', '').replace('⸣', '')
-    it_ = [it]; k = [0]
+    it = sec.replace('⸢', '').replace('⸣', '')
+    k = [0]
     def rep(m):
         sp = re.sub(r'\{(\d+):[^}]*\}', r' {\1} ', m[1].replace('⸢', '').replace('⸣', ''))
         toks = sp.split(); out = []
@@ -275,23 +274,39 @@ def published_text(no, pub):
         return '‹' + out + '›'
     it = re.sub(r'‹(.*?)›', rep, it, flags=re.S)
     assert k[0] == len(pub), (no, k[0], len(pub))
-    return it, en
+    return it
+
+
+def check(out, rows):
+    """compare a run with the folder: the divided numbers, the cipher passages of the readings and the counts"""
+    import json, filecmp
+    counts = json.load(open(os.path.join(S.HERE, 'COUNTS.json'))); bad = []
+    spans = lambda f: re.findall(r'‹(.*?)›', re.sub(r'^#.*\n', '', open(f).read(), flags=re.M), re.S)
+    for no, W, loose, read, *_ in rows:
+        name = f'letter_{no:02d}'
+        if not filecmp.cmp(f'{out}/{name}_numbers.tsv', os.path.join(S.HERE, 'decryption', f'{name}_numbers.tsv'), shallow=False): bad.append(f'{name} numbers')
+        if [' '.join(x.split()) for x in spans(f'{out}/{name}_it.txt')] != [' '.join(x.split()) for x in spans(os.path.join(S.HERE, 'reading', f'{name}.md'))]: bad.append(f'{name} reading')
+        if (counts[name]['cipher_words'], counts[name]['read']) != (W, read): bad.append(f'{name} counts')
+    print(f'{len(rows)} letters, {sum(r[3] for r in rows)} of {sum(r[1] for r in rows)} words read;', 'differs: ' + ', '.join(bad) if bad else 'numbers, readings and counts as filed')
+    return bool(bad)
 
 
 if __name__ == '__main__':
-    out = sys.argv[1] if len(sys.argv) > 1 else 'target_build'
+    import tempfile
+    chk = '--check' in sys.argv
+    if len(sys.argv) < 2: sys.exit(__doc__)
+    out = tempfile.mkdtemp() if chk else sys.argv[1]
     os.makedirs(out, exist_ok=True)
     txt = open(LETTERS).read(); rows = []
     for no, fol in S.LETTER_FOLIOS.items():
-        files = [f'strict_trans/{f}.txt' for f in fol]
+        files = [os.path.join(S.TRANS, f + '.txt') for f in fol]
         if not all(os.path.exists(x) for x in files) or f'\n## {no}. ' not in txt: continue
         units, pub, ws, status = letter(no, files)
         with open(f'{out}/letter_{no:02d}_numbers.tsv', 'w') as fo:
             fo.write('# number (a figure the division leaves over ends in ?)\tkey value\tstep\tword_no\tword\n')
             for u, v, op, wi in units: fo.write(f'{u}\t{"" if v is None else v}\t{op}\t{wi}\t{ws[wi]}\n')
-        it, en = published_text(no, pub)
+        it = published_text(no, pub)
         open(f'{out}/letter_{no:02d}_it.txt', 'w').write(it.strip() + '\n')
-        open(f'{out}/letter_{no:02d}_en.txt', 'w').write(en.strip() + '\n')
         c = collections.Counter(status.values()); W = len(ws)
         loose = W - c['code'] - c['dagger']
         rows.append((no, W, loose, c['read'], c['code'], c['dagger'], c['supplied'], c['not_given']))
@@ -303,3 +318,4 @@ if __name__ == '__main__':
             fo.write(f'{r[0]}\t{r[1]}\t{r[2]}\t{100*r[2]/r[1]:.1f}\t{r[3]}\t{100*r[3]/r[1]:.1f}\t' + '\t'.join(map(str, r[4:])) + '\n')
             T = [a + b for a, b in zip(T, r[1:])]
         fo.write(f'all\t{T[0]}\t{T[1]}\t{100*T[1]/T[0]:.1f}\t{T[2]}\t{100*T[2]/T[0]:.1f}\t' + '\t'.join(map(str, T[3:])) + '\n')
+    if chk: sys.exit(check(out, rows))

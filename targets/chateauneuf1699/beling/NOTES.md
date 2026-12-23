@@ -4,23 +4,23 @@
 
 **What it adds to #3091:** the numbers 405, 406 and 407 cancel the group before them. The key of #3091 has them as mute. See "The cancelling signs" below.
 
-Status: read in part (15 June read, 224 of 232 cipher words; 3 June 279 of 318)
+Status: read in part (15 June read, 223 of 232 cipher words; 3 June 279 of 318)
 
 Pierre-Antoine de Castagnères, marquis de Châteauneuf, was the French ambassador to the Ottoman court. In June 1693 he was at Adrianople (Edirne) working against a peace between the Turks and the Emperor. These two despatches to Louis XIV were caught on the way, and copies went from Vienna to the States General at The Hague. The passages that mattered most are in a numeric code. The Dutch register has the numbers, but no decipherment.
 
-**What is new.** We read 503 of the 550 cipher words (91.5%). The King's office in Paris read both originals in 1693. An extract of 15 June was printed from that decipherment in 1886; it covers 118 of our cipher words. We found the other 432 printed nowhere, and we read 387 of them.
+**What is new.** We read 502 of the 550 cipher words (91.3%). The King's office in Paris read both originals in 1693. An extract of 15 June was printed from that decipherment in 1886; it covers 118 of our cipher words. We found the other 432 printed nowhere, and we read 386 of them.
 
 | | Cipher words | Read | Holes | Share |
 |---|---|---|---|---|
 | 3 June 1693 | 318 | 279 | 39 | 87.7% |
-| 15 June 1693 | 232 | 224 | 8 | 96.6% |
-| both | 550 | 503 | 47 | 91.5% |
+| 15 June 1693 | 232 | 223 | 9 | 96.1% |
+| both | 550 | 502 | 48 | 91.3% |
 | of these, in the extract printed in 1886 | 118 | 116 | 2 | 98.3% |
-| of these, printed nowhere that we found | 432 | 387 | 45 | 89.6% |
+| of these, printed nowhere that we found | 432 | 386 | 46 | 89.4% |
 
 3 June stays under the 95% bar. More code values could not lift it over: in 24 of its 39 holes the copy itself has a wrong, missing or extra group.
 
-**What the 96.6% of 15 June rests on.** 221 words are needed for 95%, so three may fail before the letter drops under the bar. Without the cancelling rule (below) it would be 214 of 232 (92.2%). With values from outside and from the print only, it is 218 (94.0%). The weakest word is *arrivé*: its 180, *ri*, stands once and comes from the print, and may be the copyist's 108 turned round.
+**What the 96.1% of 15 June rests on.** 221 words are needed for 95%, so two may fail before the letter drops under the bar. Without the cancelling rule (below) it would be 213 of 232 (91.8%). With values from outside and from the print only, it is 217 (93.5%). The weakest word is *arrivé*: its 180, *ri*, stands once and comes from the print, and may be the copyist's 108 turned round.
 
 ## What the letters say
 
@@ -68,9 +68,9 @@ The rule also explains why "Transylvanie" (388) seemed to stand after "au contra
 
 | Values used | Words read of 550 |
 |---|---|
-| Only from outside these letters: the letters of 1690, the glosses of 1699 | 453 |
-| and from the extract of 15 June printed in 1886 (12 values) | 481 |
-| and from two or more separate contexts (6) or from the layout of the table (5) | 503 |
+| Only from outside these letters: the letters of 1690, the glosses of 1699 | 452 |
+| and from the extract of 15 June printed in 1886 (12 values) | 480 |
+| and from two or more separate contexts (6) or from the layout of the table (5) | 502 |
 
 - **1690.** S. Tomokiyo published values in 2015, from John Wallis's decipherment of a royal despatch of 1693. In 2026 Daniel Glenn Walker completed the two letters of 1690 that Rycaut had printed in cipher (both on Cryptiana). We took nine more values from those letters after we had seen the 1693 text: 36 m, 77 nt, 79 il, 121 ambassade, 159 votre, 207 pu, 260 grand seigneur, 266 ni, 323 fait. Each is fixed by its place in the letters of 1690.
 - **Two or more contexts.** 107 oient, 126 majesté, 143 empire, 156 ministre, 364 informe, 384 jour. Each stands at least twice in different sentences and fits every time. *Votre 126* stands three times.
@@ -83,7 +83,7 @@ A word counts as read only if the key spells it in full. Accents, capitals, apos
 
 The rule was written down first (`control/heldout/PLAN.txt`). The key was built from outside sources and frozen before the print was fetched. Of 229 groups with a value, 211 (92.1%) give exactly the letters that Hurmuzaki prints. With the values shuffled among the groups, 50 runs give 6.5% on average and 10.5% at best. Most of the 18 misses are places where copy and print differ in wording (*fort avancé*, *feu monsieur d'Esneval*). The test used the first form of the key, before the cancelling rule and the later values.
 
-The repository's own test (`docs/_validate.py`) gives **pass**: the reading scores -2.211 a letter, the best of 200 random keys -3.428, the best key fitted to the shuffled text -2.559.
+The repository's own test (`docs/_validate.py`) gives **pass**: the reading scores -2.213 a letter, the best of 200 random keys -3.422, the best key fitted to the shuffled text -2.533 (run again on 22 Dec 2026, after one sign was marked doubtful).
 
 ## What was happening
 
@@ -117,6 +117,7 @@ Two agents transcribed the 1,378 groups from the scans, the second without seein
 - 256 (3 June, 0248 left) - read: 256 or 296; checked: image, decode, transcription; in *on ne doive*, a hole.
 - 35 (3 June, 0248 left) - read: 35, at the edge of the page; checked: image, decode, transcription; in *femme*, a hole.
 - 317 (3 June, 0248 right) - read: 317, 337 or 357; checked: image, decode, transcription; a stroke from the line above crosses it. *Pologne* is a hole.
+- 6 (15 June, 0244 right, line 7, after 185 98 207) - read: 6 or 60; checked: image, decode, transcription; the 6 is clear. After it stands a solid blot, raised above the line, where the other groups have a small point. It is about four times as large as a usual point here and smaller than an open 0. It may be a 0 filled with ink, or one struck out. Our two readers wrote 6, both readers of #3091 wrote 60. *Republique* needs 6; we decided on the sign alone, so the word is a hole (22 Dec 2026; it was counted before).
 - 317 (15 June, 0245 left) - read: 317 or 307; checked: image, decode, transcription; cancelled by 405, no matter.
 - 147 and 213 in *dispositions* (15 June, 0244 right) - read: as written; checked: image, decode, transcription; the copyist's slips for 197 and 212, a hole.
 - 169 in *par*, twice (3 June, 0248 left) - read: as written; checked: image, decode, transcription; the copyist's slip for 167, both holes.
@@ -130,12 +131,13 @@ Two agents transcribed the 1,378 groups from the scans, the second without seein
 
 ## Remaining gaps
 
-All 47 holes are listed one by one, with the reason, in `words.tsv`.
+All 48 holes are listed one by one, with the reason, in `words.tsv`.
 
 - 3 June: words in which the copy has a wrong, missing or extra group (24) - blocker: needs-physical-access; the key is not in doubt here, the copyist's numbers are. The received original with its decipherment (Affaires étrangères, Correspondance politique, Turquie 24) would settle them.
 - 3 June: words resting on a group without a proved value (9) - blocker: no-key-material; 123, 153, 297, 300, 304, 371 and 409 stand once or have no value. More glossed despatches in this code (CADN 166PO/A/6, 1699) or the original would settle them.
 - 3 June: doubtful signs 278, 256, 35 and 317 (4 words) - blocker: illegible; blots and a crossing stroke on the only copy we know. The original would settle them.
 - 3 June: 14 and 30 in the two dates (2 words) - blocker: no-key-material; no document says how this code wrote numbers. The original would settle them.
+- 15 June: *republique*, one doubtful sign, 6 or 60 (1 word) - blocker: illegible; a blot after the 6 on the only copy we know. The original would settle it.
 - 15 June: eight words - blocker: needs-physical-access; six have the copyist's slips or left-out groups, and 244 and 75 have no proved value. *Moldavie* and *envoyé* stand in the print of 1886. The original would settle the rest.
 
 ## Escalation

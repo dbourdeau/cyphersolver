@@ -1,0 +1,98 @@
+{
+  "family": "swet1921",
+  "order_label": "091",
+  "width": 22,
+  "wire_block_to_grid_col_zero_based": [
+    4,
+    10,
+    14,
+    2,
+    11,
+    1,
+    18,
+    16,
+    3,
+    0,
+    7,
+    9,
+    17,
+    8,
+    13,
+    15,
+    21,
+    5,
+    6,
+    12,
+    20,
+    19
+  ],
+  "grid_col_to_wire_block_zero_based": [
+    9,
+    5,
+    3,
+    8,
+    0,
+    17,
+    18,
+    10,
+    13,
+    11,
+    1,
+    4,
+    19,
+    14,
+    2,
+    15,
+    7,
+    12,
+    6,
+    21,
+    20,
+    16
+  ],
+  "framing": {
+    "opener_group_index": 0,
+    "opener_value": "24680",
+    "counter_group_indices": [
+      25,
+      51,
+      78,
+      104
+    ],
+    "counter_values": [
+      "00025",
+      "00050",
+      "00075",
+      "00100"
+    ],
+    "drop_duplicate_group_indices": [
+      66
+    ],
+    "duplicate_note": "09598 written twice across line break L11.G6 -> L12.G1 on p. 58 (confirmed by exact 25-group counter spacing between 00050 and 00075)",
+    "early_indicator_body_groups_zero_based": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "early_indicator_digit_index": 2,
+    "early_indicator_digits": "1908102162",
+    "late_indicator_body_groups_zero_based": [
+      98,
+      99
+    ],
+    "late_indicator_digits": "5747162452",
+    "indicator_decoded": {
+      "order": "091",
+      "payload_digits": 482
+    },
+    "terminal_zero_fill": 3,
+    "closing_group": "11000"
+  }
+}

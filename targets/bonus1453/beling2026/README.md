@@ -24,7 +24,8 @@ has checked the images. The reading is Jakub Frąckiewicz's (`../outside_KubaFra
 - **Letters:** every cipher line of the three, from the DECODE images. Clear text was not collated. R5445 (no image
   held) and the lower slip of R5516 (another cipher) were not checked.
 - **Key page:** a scan the Biblioteca Statale di Cremona sent free of charge on 16 Dec 2026, asked for and used
-  for private study and research. Neither the scan nor our transcription of the page is here.
+  for private study and research. The scan is not here; our transcription of the page is in
+  `tests/test3_R5519/` (`key_K_blind_reading.tsv`).
 
 ## His open points
 - **o as an upright with one bar:** it is on the page. He had it by sense.
@@ -62,7 +63,8 @@ Biografico*: `sforza_bonus.md`). The letters carry no date; about April 1453 for
   calls that reader had seen his sign lists; only the order of the cut-outs was hidden.
 - His reader and ours are models of one family (Claude), on the same images. A shared error could go unseen.
 - Two decoding tests of the key page, frozen before decoding, missed their bars: R5519 0.130 against 0.20, R5522 0.084
-  against 0.25 (share of letters in Italian words). They came before the figures above. *From the working files.*
+  against 0.25 (share of letters in Italian words). They came before the figures above. Protocols, inputs,
+  scripts and results are in `tests/`.
 
 ## Remaining gaps
 - Plain p and the ring with a bar on its right (both e): not on the key page. Needs another copy of the key, a period
@@ -73,7 +75,7 @@ Biografico*: `sforza_bonus.md`). The letters carry no date; about April 1453 for
 ## Files
 `letter_R*.txt` our transcriptions; `sign_values.tsv` shape labels and values; `differences.tsv`; `blind_copy.txt` and
 `x_signs.tsv` the second reader. `python3 compare.py > results.txt; python3 second_reader.py >> results.txt` gives every
-other figure above. The working files (tests, notes, earlier tables) are available on request from Andrew Beling.
+other figure above. `tests/` holds the two frozen decoding tests that missed.
 
 ## Credits
 Jakub Frąckiewicz: the reading, sign lists, key table and translations. prabal-rje: first keys and decodes from the

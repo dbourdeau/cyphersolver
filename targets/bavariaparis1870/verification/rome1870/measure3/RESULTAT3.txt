@@ -1,0 +1,20 @@
+v016.txt groups 25 letters 30 unreadable 2
+v017.txt groups 40 letters 52 unreadable 12
+v019.txt groups 65 letters 79 unreadable 2
+v020.txt groups 91 letters 130 unreadable 5
+  v016.txt k=19: 3 of 15 covered, share 0.200; controls max 8 and 0.533; at least as good: agreements 1312, share 1312 of 2000
+  v017.txt k=19: 7 of 18 covered, share 0.389; controls max 10 and 0.556; at least as good: agreements 157, share 175 of 2000
+  v019.txt k=19: 8 of 36 covered, share 0.222; controls max 15 and 0.429; at least as good: agreements 1634, share 1641 of 2000
+  v020.txt k=19: 10 of 46 covered, share 0.217; controls max 22 and 0.489; at least as good: agreements 1868, share 1875 of 2000
+pooled k=19: 28 of 115 covered, share 0.243; controls max 42 and 0.389; at least as good: agreements 1345, share 1388 of 2000
+PRIMARY NOT MET
+  v016.txt free k: 8 of 13 covered, share 0.615; controls max 8 and 0.833; at least as good: agreements 4, share 101 of 2000
+    best (agreements, covered, k): [(8, 13, 27), (5, 9, 4), (5, 15, 36), (4, 7, 51)]
+  v017.txt free k: 9 of 14 covered, share 0.643; controls max 11 and 1.000; at least as good: agreements 364, share 100 of 2000
+    best (agreements, covered, k): [(9, 14, 30), (8, 15, 84), (8, 21, 11), (7, 16, 40)]
+  v019.txt free k: 19 of 43 covered, share 0.442; controls max 18 and 0.600; at least as good: agreements 0, share 269 of 2000
+    best (agreements, covered, k): [(19, 43, 22), (12, 28, 23), (12, 31, 76), (12, 34, 5)]
+  v020.txt free k: 41 of 63 covered, share 0.651; controls max 25 and 0.645; at least as good: agreements 0, share 0 of 2000
+    best (agreements, covered, k): [(41, 63, 30), (19, 49, 84), (18, 50, 53), (17, 38, 22)]
+pooled free k: 77 of 133 covered, share 0.579; controls max 53 and 0.557; at least as good: agreements 0, share 0 of 2000
+SECONDARY NOT MET

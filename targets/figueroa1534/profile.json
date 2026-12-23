@@ -27,7 +27,36 @@
    "transcription": {
     "by": "unknown",
     "image_quality": "fair",
-    "notes": "One entry for the items not yet transcribed (all except 1379,14-18 and the five 1553 letters 1383,242, 296, 312, 351-353, 364)."
+    "notes": "One entry for the items not yet transcribed (all except 1367,56-57, 1379,14-18 and the five 1553 letters 1383,242, 296, 312, 351-353, 364)."
+   }
+  },
+  {
+   "id": "1367_56-57",
+   "read": "read",
+   "shelfmark": "AGS, Estado, legajo 1367, docs. 56-57 (PARES 3548085)",
+   "date": "1534-07-02",
+   "year": 1534,
+   "country": "Italy",
+   "route": "Gómez Suárez de Figueroa, Genoa -> Charles V",
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment seen. The cancelling stroke across the cipher lines suggests one was made. The end of the letter is in clear."
+   },
+   "length": {
+    "tokens": 183,
+    "distinct": 28,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcriptions/1367_56-57.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "fair",
+    "notes": "Two blind shape transcriptions by separate Claude agents, 182 of 183 signs alike; PARES image about 970 px wide. In the simple cipher of 1529-1538, not the Imperial Cipher of 1544-1554."
    }
   },
   {
@@ -247,11 +276,12 @@
   "attack": "published key",
   "human_role": "Set the task; Brice Dudout's agents fetched the PARES images on his machine and ran the work; no human transcription.",
   "models": [
-   "claude-opus-5-5"
+   "claude-opus-5-5",
+   "claude-opus-5-6"
   ],
-  "sessions": 3,
+  "sessions": 4,
   "first_date": "2026-11-11",
-  "last_date": "2026-12-07"
+  "last_date": "2026-12-22"
  },
  "solution": [
   {
@@ -337,6 +367,18 @@
    "kind": "literature search",
    "what": "Issue #2194 (shimakaze-maker): records 1386,1 and 1386,92 checked on Tomokiyo's spanish3.htm and spanish3Idiaquez.htm. 1386,92 is the Cg.1 letter of Figueroa to Juana of 26 March 1557; 1386,1 is Idiaquez and Gonzalez de Mendoza to Philip II of 15 March 1577 (PARES says 1557), deciphered by Carlos Köpte. NOTES, prior_art.tsv and catalogue 744 corrected. The contributor's readings (counts of strictly read words, 135-file bundle) were not taken: bundle not downloaded, no transcription or key seen, counts not entered anywhere.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "what": "1367,56-57 (2 July 1534, 183 signs, simple cipher of 1529-1538): transcribed from the PARES image and read; transcription, key and protocol frozen by SHA-256 before Tomokiyo's key image or issue #2194 was opened. 45 cipher words, 44 sure and 1 probable (Milan, one sign under the cancelling stroke). Issue #2194 had already reported 39 of 45 words for this letter; its text was not seen.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "what": "1367,56-57: blind second transcription agrees on 182 of 183 signs; 23 of 25 letter signs have the same value in Tomokiyo's published key (made in part from this letter) and in shimakaze-maker's key for the letter of 6 September 1534, the other two are in neither; 0 of 5,000 shuffled keys reach the key's word cover (validation/letter1534/). Too short for a held-out portion.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -356,7 +398,7 @@
    {
     "who": "tomokiyo",
     "role": "key or decipherment used",
-    "note": "Key of the Imperial Cipher of 1544-1554 (after Bertomeu Masiá) and the pointer to the 1545 AGS table; his draft decipherments in the HTML comments of spanish2.htm agree with our openings of 242, 296, 312, 351-353 and 364.",
+    "note": "Key of the Imperial Cipher of 1544-1554 (after Bertomeu Masiá) and the pointer to the 1545 AGS table; his draft decipherments in the HTML comments of spanish2.htm agree with our openings of 242, 296, 312, 351-353 and 364. Also the key of the simple cipher of 1529-1538 (CharlesV1534.jpg), reconstructed in part from 1367,56-57.",
     "source": "http://cryptiana.web.fc2.com/code/spanish2.htm",
     "published": true
    },
@@ -375,7 +417,7 @@
    {
     "who": "dudout",
     "role": "transcription",
-    "note": "Pull request: validation and transcriptions made with Claude agents.",
+    "note": "Pull request: validation and transcriptions made with Claude agents. 1367,56-57 (22 Dec 2026): transcription and reading, key already published by Tomokiyo.",
     "published": false
    },
    {
@@ -388,7 +430,7 @@
    {
     "who": "shimakaze-maker",
     "role": "pointer",
-    "note": "Issue #2194: caught that records 1386,1 and 1386,92 are in Tomokiyo's articles (1386,1 dated 1577 and deciphered by Carlos Köpte; 1386,92 the Cg.1 letter). His readings and bundle are held and not credited as a result.",
+    "note": "Issue #2194: caught that records 1386,1 and 1386,92 are in Tomokiyo's articles (1386,1 dated 1577 and deciphered by Carlos Köpte; 1386,92 the Cg.1 letter). His readings and bundle are held and not credited as a result. The issue reported 39 of 45 words of 1367,56-57 before the reading filed here.",
     "date": "2026-12-13",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/2194"
    }
@@ -410,8 +452,23 @@
     "detail": "Cipher not identified (Imperial Cipher of 1555, Meister no. 76, or Cg.1 of 1556)."
    }
   ],
-  "notes": "Status: in progress. Key validated; five 1553 letters transcribed and decoded, not read (holes in most sentences).",
+  "notes": "Status: in progress. Imperial Cipher key validated; five 1553 letters transcribed and decoded, not read (holes in most sentences). One short letter of 1534 (1367,56-57), in the earlier simple cipher, reads with the key Tomokiyo published.",
   "texts": [
+   {
+    "doc": "1367_56-57",
+    "transcription": "transcriptions/1367_56-57.txt",
+    "decryption": "readings/1367_56-57_decode.txt",
+    "reading": "readings/1367_56-57_reading.txt",
+    "translation": "readings/1367_56-57_translation.txt",
+    "state": "read",
+    "cipher_words": 45,
+    "holes": 1,
+    "read_share": 0.978,
+    "reading_review": {"grade": "A", "by": "PR review of #3267 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read the Spanish with its English: two connected sentences that run on into the clear part of the letter. 44 of 45 cipher words sure; Milan has one sign under the cancelling stroke. Decoded again from the transcription with the key: the same text. The PARES image was not opened (403)."},
+    "language": "es",
+    "summary": "The equerry Andalot has reached Genoa with the Emperor's letter of 13 June; after talking with the prince he has left for Milan (probable), and Figueroa leaves that afternoon by the post.",
+    "note": "44 of 45 cipher words sure, 1 probable (0.978). Too short for a held-out test; the key agrees with the one Tomokiyo published. No person has reviewed it."
+   },
    {
     "doc": "1383_242",
     "label": "AGS Estado 242, 1553-05-28",

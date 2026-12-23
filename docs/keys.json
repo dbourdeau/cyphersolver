@@ -1,6 +1,94 @@
 {
  "keys": [
   {
+   "id": "k-novoselov1920dec09",
+   "label": "Russian table of nine columns, 9 December 1920: 11-19, 21-29, 31-39 in alphabetical order",
+   "kind": "rebuilt here",
+   "by": "Feng-Yi (Hamilton) Wang (with Gemini)",
+   "year": 1920,
+   "note": "00 is the soft sign; 41 and 42 are inferred. targets/novoselov1920dec09/key.tsv."
+  },
+  {
+   "id": "k-nassau1573",
+   "label": "Louis, John and William of Nassau-Orange, number key of 1573–74",
+   "kind": "rebuilt here",
+   "by": "Gustav Fagerlind; Andrew Beling (with AI agents)",
+   "year": 1573,
+   "note": "Five numbers for each letter, the alphabet starting at n; 121–150 without meaning; names and words from 151. Rebuilt from letters deciphered at the time (WVO 4497 and others). WVO 4612 and 5805 also use the numbers for syllables. targets/nassau1574/key.tsv."
+  },
+  {
+   "id": "k-linhares-vieyra1809",
+   "label": "Linhares papers, dictionary code on Vieyra’s pocket dictionary (London, 1809)",
+   "kind": "archive key",
+   "by": "Not named; dictionary identified by Brice Dudout (with Claude agents)",
+   "year": 1811,
+   "note": "Number of figures of the page, page, column, place of the word; a small figure gives the letters to drop. Key sheet in PT/TT/CLNH/0086/11; the year is an inference. targets/linhares1811/key.tsv lists the words looked up."
+  },
+  {
+   "id": "k-leon1922",
+   "label": "León to Félix Díaz, 1922: two-figure numbers, three for each letter",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout (with Claude Opus 5.6 agents)",
+   "year": 1922,
+   "note": "The unit and the band of tens (1-3, 4-6, 7-9) give the letter. targets/leon1922/key.tsv."
+  },
+  {
+   "id": "k-gobernacion1873dec10",
+   "label": "Spanish Ministry of the Interior, key no. 37, December 1873: 48 two-figure numbers",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout (with Claude Opus 5.6 agents)",
+   "year": 1873,
+   "note": "One letter for each number, up to five numbers for a letter, no order found. targets/gobernacion1873dec10/key.tsv."
+  },
+  {
+   "id": "k-forli1492",
+   "label": "The abbot of Forlì's cipher, 1492: homophonic, with signs for doubled letters and seven code signs",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout (with Claude Opus 5.6 agents)",
+   "year": 1492,
+   "note": "Rebuilt from decipherments of the time (Vestigia 2222, and 2091 against 2092). The letters of 1491 use other signs for some letters. targets/forli1492/key.tsv."
+  },
+  {
+   "id": "k-eckert-book9",
+   "label": "War Department Cipher Book No. 9 (Huntington Library, mssEC 67)",
+   "kind": "archive key",
+   "by": "US War Department telegraph office",
+   "year": 1864,
+   "note": "Printed list of code words with the meanings written in by hand. Ten words used in targets/eckertsent1864/work/key.tsv: eight from the book, two (Snow, Virtue) from the list Plum printed in 1882."
+  },
+  {
+   "id": "k-eckert-book5",
+   "label": "War Department Cipher Book No. 5 (George C. Marshall Foundation, Friedman papers, item 187)",
+   "kind": "archive key",
+   "by": "US War Department telegraph office",
+   "year": 1865,
+   "note": "Printed list of code words with the meanings written in by hand. 43 words used in targets/eckertsent1864/work/key.tsv; a second copy, mssEC 51, is transcribed in targets/eckert1862/addition_2026-12-23."
+  },
+  {
+   "id": "k-capilupi1546",
+   "label": "Capilupi figure cipher, 1545-46 (system Y): one or two figures a letter, even figures are vowels",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout (key proposed by Claude Fable 5.2)",
+   "year": 1546,
+   "note": "8 and 9 alone and 31 are nulls; one compound sign is not in it. Also the cipher of Camillo Capilupi's letter of 11 Dec 1545 and of his c. 48 and c. 49r (capilupi1545). targets/capilupi1546/dudout/key.txt."
+  },
+  {
+   "id": "k-beldi1674",
+   "label": "To Pál Béldi, 1674 (probable): 1-29 consonants, hundreds vowels, 30 and up code words",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout (with Claude Opus 5.6 agents)",
+   "year": 1674,
+   "note": "33 letter and word values; 36 code words open. The year is inferred. targets/beldi1674/key.tsv."
+  },
+  {
+   "id": "k-allspaugh1864",
+   "label": "Jacob H. Allspaugh’s diary signs, 1864–65",
+   "kind": "rebuilt here",
+   "by": "Andrew Beling (with AI agents)",
+   "year": 1864,
+   "note": "One invented sign for each letter; 22 letters with a counted value (P from few examples); Q, J and X only from the words they are used to read, no Z met. targets/allspaugh1864/key.tsv."
+  },
+  {
    "id": "k-wulf1765",
    "label": "Swedish consular code at Salé, 1764–1776",
    "kind": "rebuilt here",
@@ -6108,7 +6196,7 @@
    "by": "Malcolm McBratney, with Claude (annealer with Italian quadgrams, key completed by reading)",
    "year": 1537,
    "found": 2026,
-   "note": "Recovered from the ciphertext alone on a transcription frozen before decoding; the rare letters were completed by reading. The sign P stands for both d and t, told apart from context (a blind shape test agrees with a second look on 82.8%). Three signs have no value. targets/rossi1537/key.tsv."
+   "note": "Recovered from the ciphertext alone on a transcription frozen before decoding; the rare letters were completed by reading. The sign P stands for both d and t, told apart from context (a blind shape test agrees with a second look on 82.8%). One mark has no value. targets/rossi1537/key.tsv."
   },
   {
    "id": "k-gonzaga1537",
@@ -8997,6 +9085,46 @@
    "note": "Recovered from the ciphertext alone (40 of 40 restarts); the keyword PASTURE in the period layout PASTUREBCDFGH over ZYXWVQONMLKI, H for itself. targets/nenagh1921/key.tsv."
   },
   {
+   "id": "k-arrangoiz1864",
+   "label": "Arrangoiz to Aguilar y Marocho, 26 July 1864: book cipher, page over line, 36 of 41 signs",
+   "kind": "rebuilt here",
+   "by": "Andrew Beling with AI agents (Claude Opus 5.6)",
+   "year": 1864,
+   "note": "Letter values recovered from the ciphertext, its repeats and the clear words; the book is not known. targets/arrangoiz1864/key.tsv."
+  },
+  {
+   "id": "k-cahir1921",
+   "label": "Brig. Tipp to Cahir, December 1921: Playfair square of PAKSTER",
+   "kind": "rebuilt here",
+   "by": "Andrew Beling with AI agents (Claude Opus 5.5)",
+   "year": 1921,
+   "note": "PAKST ERBCD FGHIL MNOQU VWXYZ, I=J; the square of PALSTER with K and L exchanged, the keyword not established. targets/cahir1921/key.txt."
+  },
+  {
+   "id": "k-elphin1921",
+   "label": "Strokestown and Elphin police telegrams, 11 Aug 1921: reciprocal alphabet from the keyword ATHLONE",
+   "kind": "rebuilt here",
+   "by": "Andrew Beling with AI agents (Claude Opus 5.5)",
+   "year": 1921,
+   "note": "ATHLONEBCDFGI over ZYXWVUSRQPMK, I for itself, no J; found by a keyword search with 1,000 shuffled controls. targets/elphin1921/key.tsv."
+  },
+  {
+   "id": "k-lizaso1937",
+   "label": "Basque delegation in London, 1937: Spanish-English pocket dictionary with renumbered pages, grammar sheet 685 and letter strip",
+   "kind": "contemporary key",
+   "by": "Basque Government, delegation in London",
+   "year": 1937,
+   "note": "Archivo Histórico de Euskadi, legajo 271-03 (Badator 001_01059). Five figures: page and entry. The numbered list of names is not in the file; part of it was rebuilt by Andrew Beling with AI agents. targets/lizaso1937/key_values_used.tsv."
+  },
+  {
+   "id": "k-mullinahone1921",
+   "label": "Troops, Mullinahone, 5 Feb 1921: Playfair square, keyword YAPOCK",
+   "kind": "rebuilt here",
+   "by": "Andrew Beling with AI agents (Claude Opus 5.5)",
+   "year": 1921,
+   "note": "YAPOC KBDEF GHILM NQRST UVWXZ, I=J; found by a two-stage keyword search with 400 shuffled controls. targets/mullinahone1921/key.txt."
+  },
+  {
    "id": "k-oxfords1921",
    "label": "Oxfordshires to Killenaule, December 1921: Playfair square, keyword HALCYON",
    "kind": "rebuilt here",
@@ -9759,6 +9887,90 @@
   }
  ],
  "links": [
+  {
+   "key": "k-novoselov1920dec09",
+   "target": "novoselov1920dec09",
+   "how": "rebuilt from",
+   "note": "Table recovered from the ciphertext alone; 10 of 16 words as it gives them."
+  },
+  {
+   "key": "k-nassau1573",
+   "target": "nassau1574",
+   "how": "read unchanged",
+   "note": "The key of WVO 4497 and other letters deciphered at the time; 548 of 570 words in three letters."
+  },
+  {
+   "key": "k-linhares-vieyra1809",
+   "target": "linhares1811",
+   "how": "read unchanged",
+   "note": "Dictionary found from the worked example, 12 of 12 groups; 21 of 23 words of the slip sure."
+  },
+  {
+   "key": "k-leon1922",
+   "target": "leon1922",
+   "how": "rebuilt from",
+   "note": "From 254 glossed pairs in three of the letters; tested on two others."
+  },
+  {
+   "key": "k-dudout-perez1578-kp2",
+   "target": "idiaquez1577",
+   "how": "read unchanged",
+   "note": "The values of the Genoa letters (8 = b, without the values found only in the hand of Pérez), fixed before this letter was deciphered; 640 of 703 words."
+  },
+  {
+   "key": "k-gobernacion1873dec10",
+   "target": "gobernacion1873dec10",
+   "how": "rebuilt from",
+   "note": "Key recovered from the ciphertext, with the guessed phrase correo envío; test on the last 20 numbers passed."
+  },
+  {
+   "key": "k-forli1492",
+   "target": "forli1492",
+   "how": "rebuilt from",
+   "note": "Key rebuilt from the clears of other letters, tested on held-out lines of Vestigia 2091."
+  },
+  {
+   "key": "k-eckert-book9",
+   "target": "eckertsent1864",
+   "how": "read unchanged",
+   "note": "1 telegram, 10 of 10 code words."
+  },
+  {
+   "key": "k-eckert-book5",
+   "target": "eckertsent1864",
+   "how": "read unchanged",
+   "note": "2 telegrams, 71 of 71 code words."
+  },
+  {
+   "key": "k-eckert-book2",
+   "target": "eckertsent1864",
+   "how": "read unchanged",
+   "note": "17 telegrams, 326 of 326 code words."
+  },
+  {
+   "key": "k-eckert-book1",
+   "target": "eckertsent1864",
+   "how": "read unchanged",
+   "note": "38 telegrams, 553 of 556 code words."
+  },
+  {
+   "key": "k-capilupi1546",
+   "target": "capilupi1546",
+   "how": "rebuilt from",
+   "note": "Key recovered from the ciphertext alone, tested on the held-out page 05r; it deciphers cc. 44r-46v of Camillo Capilupi unchanged."
+  },
+  {
+   "key": "k-beldi1674",
+   "target": "beldi1674",
+   "how": "rebuilt from",
+   "note": "Letter values recovered from the ciphertext alone on lines 1-25; tried once on the rest."
+  },
+  {
+   "key": "k-allspaugh1864",
+   "target": "allspaugh1864",
+   "how": "rebuilt from",
+   "note": "Recovered from the ciphertext alone; 39 of 68 words in ten passages."
+  },
   {
    "key": "k-wulf1765",
    "target": "wulf1765",
@@ -12931,7 +13143,7 @@
    "key": "k-salviati1525-lasry",
    "target": "salviati1525",
    "how": "read unchanged",
-   "note": "Lasry's key as given in his BnF review; the write-up follows it."
+   "note": "Lasry's key as given in his BnF review. Since 22 Dec 2026 ff. 54r-57v are read in part with his key, unchanged where he gives a value and extended by 71 proposed entries (Brice Dudout, targets/salviati1525/key.tsv), which wait for his yes or no."
   },
   {
    "key": "k-scipion1585-lasry",
@@ -15796,6 +16008,36 @@
    "note": "24 of 24 words from the key (replay)"
   },
   {
+   "key": "k-arrangoiz1864",
+   "target": "arrangoiz1864",
+   "how": "rebuilt from",
+   "note": "14 of 17 cipher words"
+  },
+  {
+   "key": "k-cahir1921",
+   "target": "cahir1921",
+   "how": "rebuilt from",
+   "note": "10 of 14 words from the key"
+  },
+  {
+   "key": "k-elphin1921",
+   "target": "elphin1921",
+   "how": "rebuilt from",
+   "note": "14 of 20 words exact, 6 marked (replay)"
+  },
+  {
+   "key": "k-lizaso1937",
+   "target": "lizaso1937",
+   "how": "adapted",
+   "note": "14,056 of 14,706 code groups; 340 of them by added values that passed a frozen test"
+  },
+  {
+   "key": "k-mullinahone1921",
+   "target": "mullinahone1921",
+   "how": "rebuilt from",
+   "note": "10 of 18 words from the key"
+  },
+  {
    "key": "k-oxfords1921",
    "target": "oxfords1921",
    "how": "rebuilt from",
@@ -16327,7 +16569,7 @@
    "key": "k-mazzini-inferno20",
    "target": "mazzini1864brusco",
    "how": "rebuilt from",
-   "note": "found by crib on 11060, applied unchanged to six letters: 45 of 52 cipher words"
+   "note": "found by crib on 11060, applied unchanged to nine letters: 64 of 79 cipher words"
   },
   {
    "key": "k-mazzini-adelchi3",
@@ -16391,6 +16633,38 @@
   }
  ],
  "source_links": [
+  {
+   "source": "s-cyphersolver",
+   "key": "k-novoselov1920dec09"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-nassau1573"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-leon1922"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-gobernacion1873dec10"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-forli1492"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-capilupi1546"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-beldi1674"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-allspaugh1864"
+  },
   {
    "source": "s-cyphersolver",
    "key": "k-wulf1765"
@@ -19165,6 +19439,22 @@
   },
   {
    "source": "s-cyphersolver",
+   "key": "k-arrangoiz1864"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-cahir1921"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-elphin1921"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-mullinahone1921"
+  },
+  {
+   "source": "s-cyphersolver",
    "key": "k-oxfords1921"
   },
   {
@@ -19533,6 +19823,41 @@
   "bourdeaux1806": "Read from the ministry's French clear copies, not by a key: no Berlin key of 1806-07 was recovered or rebuilt, and Dudout's St Petersburg table of 1808 (k-bourdeaux1808) reads isolated groups only (0.8302 and 0.8065, under 0.85)."
  },
  "tried": [
+  {
+   "key": "k-mullinahone1921",
+   "target": "oxfords1921",
+   "note": "YAPOCK reads neither message (mullinahone1921 NOTES, Escalation)"
+  },
+  {
+   "key": "k-mullinahone1921",
+   "target": "cahir1921",
+   "note": "does not read it (NOTES, Escalation)"
+  },
+  {
+   "key": "k-cahir1921",
+   "target": "oxfords1921",
+   "note": "PAKSTER reads neither message (cahir1921 NOTES, Escalation)"
+  },
+  {
+   "key": "k-cahir1921",
+   "target": "mullinahone1921",
+   "note": "does not read it (NOTES, Escalation)"
+  },
+  {
+   "key": "k-oxfords1921",
+   "target": "cahir1921",
+   "note": "HALCYON does not read it (NOTES, Escalation)"
+  },
+  {
+   "key": "k-oxfords1921",
+   "target": "mullinahone1921",
+   "note": "HALCYON does not read it (NOTES, Escalation)"
+  },
+  {
+   "key": "k-felicista1922",
+   "target": "leon1922",
+   "note": "Same design, other letters; does not fit (NOTES, Key)."
+  },
   {
    "key": "k-ascheberg1677",
    "target": "ericsberg289-1674",

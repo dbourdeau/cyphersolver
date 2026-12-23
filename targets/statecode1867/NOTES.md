@@ -165,7 +165,7 @@ Five of the seven words are wrong in the Department's own copy. That copy was wr
 
 **Johnson, 1868-1869.**
 - *20 October 1868, first cable:* the Department and FRUS leave out "eighth"; the treaty is of 8 February 1853.
-- *9 November:* every group is right; the first letters of two are cut on the sheet and stand in the Department's copy of the message as received (No. 37). From the sheet alone it is 13 of 15, still read. What is missing was left out before the cable.
+- *9 November:* every group is right; the first letters of two are cut on the sheet and stand in the Department's copy of the message as received (No. 37). From the sheet alone it is 13 of 15, still read. Looked at again group by group on 22 Dec 2026, before the sense: no group is miscopied here. The I of IY is written over another stroke on the sheet and plain in No. 37. *"Will To-morrow and in Wednesday next"* is how it arrived, both times: the Department had it repeated from Heart's Content and "it came again in the same form". What is missing was left out before Heart's Content; London's own copy, not seen, would show whether Johnson's office left it out.
 - *12 November:* "Will try Washington. [London] best [for] Alabama [claims]. All proof here. If umpire [European], Washington would [much] delay [settlement]."
 - *18 December:* the Department has "In place" and "Will the one above"; the sheet shows no group for "In" or "the".
 - *12 January 1869:* FRUS marks an extract and leaves out the last sentence, "Paris conference it is [thought] will be a [failure]."
