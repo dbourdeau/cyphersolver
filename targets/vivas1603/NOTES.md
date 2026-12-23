@@ -8,7 +8,7 @@ Status: in progress (23 December 2026). One letter is already solved, two are re
 | Binasco, 1430,169 | read in part | 291 of 379 words (76.8%) |
 | Binasco, 1430,170 | read in part | 104 of 144 words (72.2%) |
 
-The two Binasco letters together: 395 of 523 words (75.5%), under the 80% floor for a finished partial reading. 93 values proposed from context are marked as such in `key.tsv` and do not enter this count; two tests of them were not conclusive, and 81 have never been tested. Everything on these two letters is in `binasco1600/` (`binasco1600/NOTES.md`). The rest of this file is about the Vivas letter and the key.
+The two Binasco letters together: 395 of 523 words (75.5%), under the 80% floor for a finished partial reading. 93 values proposed from context are marked as such in `key.tsv` and do not enter this count; two tests of them were not conclusive, and 81 have never been tested. Everything on these two letters is in `binasco1600/` (`binasco1600/NOTES.md`). Two letters of Philip III to the Count of Fuentes, October 1602, in the same cipher and solved at the time, are in `fuentes1602/`: they test the key again (pass) and check 20 of the proposed values, 15 of them for the first time. The rest of this file is about the Vivas letter and the key.
 
 ## The Vivas letter
 
@@ -35,11 +35,12 @@ These are Standen's claims as Vivas reports them.
 
 Three-digit groups. Without dots: syllables, roughly in alphabetical order by hundreds (183 con, 246 en, 412 le, 589 que, 941 tra). With two dots: words or word beginnings (300: *Inglaterra*, 473: *rey*, 553: *V. Md.*, 579: *pro*). Signs: r-like sign a, K s, barred 7 e, f o, ff n, barred 4 i. An underlined group seems to double its first consonant (409 la, 409_ lla; 412_ lle; 650_ *ssa* in Lasry's table): seen after the test, not used in it.
 
-`key.tsv` is the one key of this folder, 388 values. Its status column says where each comes from:
+`key.tsv` is the one key of this folder, 467 values. Its status column says where each comes from:
 
 - `once`, `attested`: 232 values learned on cipher images 1-2 and frozen before the test (`key_src.txt`).
 - `added after test`: 63 more, from the held-out part or, for three, from the published tables.
 - `proposed`: 93 from the context of the Binasco letters, not validated; two of them are out of use, one `proposed, in conflict` (337:) and one `proposed, withdrawn` (189).
+- `1602, ...`: 79 from the two letters to Fuentes (`fuentes1602/NOTES.md`), 34 of them also in the published tables. The scripts of `binasco1600/` skip them.
 
 `COMPARE-CP39.txt`: of the learned values, 92 of 103 shared with Tomokiyo's table are equal, 68 of 76 shared with Lasry's; most of the others differ by one letter. 141 values are in neither table.
 
