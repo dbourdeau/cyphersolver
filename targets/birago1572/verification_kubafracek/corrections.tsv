@@ -1,0 +1,46 @@
+# Sign corrections found by comparing the blind transcription with texts/*_signs.txt and looking again at the image.
+# op: sub = sign replaced; del = sign removed; ins = sign(s) added after that position. New codes: see key_additions.tsv.
+# The e/n split of the double cross ('#?' -> H or #) is not listed here: build_v2.py takes it from the form files.
+# doc	line	pos	op	old	new	what the image shows
+no71	l2	10	sub	n9	g9t	ring with s-shaped tail, the sign of tt, not 9
+no71	l2	27	sub	n9	qe	q with a foot
+no71	l4	3	sub	g9	g9t	the same ring with s-shaped tail
+no71	l5	14	sub	r8	8l	two small rings, one above the other: the sign of cc in acordarl, acio (no. 90), ocasione (no. 77)
+no71	l5	15	sub	Ph	D	D form; no stem below
+no77	f152r:l2	14	sub	N-cup	z0	open cup, the sign of z in anzi, Costanzo (no. 86)
+no77	f152r:l2	23	sub	r8	8l	two small rings, as in no. 90
+no85	f168r:l1	13	sub	?	z0	cup under the blot
+no85	f168v:l3	7	sub	Wc	w	plain omega (second pass, not blind)
+no86	f174v:V3	27	sub	#?	HH	two uprights with outer stubs and a gap, no bar across
+no86	f174v:V4	22	sub	t3	n9	9 with one plain tail
+no86	f174v:V11	15	sub	Q	Ph	ring with inner upright and stem
+no86	f174v:V12	23	sub	Lk	Pk	p with ONE bar on the stem
+no86	f174v:V13	11	sub	A	Ad	theta crossed by two bars
+no86	f174v:V13	14	del	#?	-	one double cross stands here, not two
+no86	f174v:V16	10	sub	DI	BOX	box with two bars on each side
+no86	f174v:V22	22	sub	DI	BOX	box with two bars on each side
+no86	f174v:V22	23	sub	8	N8	figure 8, as in no. 90 B4 after the same sign
+no86	f175r:W1	5	sub	Wc	w	plain omega
+no86	f175r:W1	6	sub	w	oo	infinity
+no86	f175v:X1	1	sub	V+	N-A	turned barred A with a long slash, the opening mark of nos. 77, 82, 90
+no87	f178r:l3	31	sub	n9	qe	q with a foot
+no87	f178v:l12	13	ins	-	H	a third cross, one bar, after the two in the file
+no87	f178v:l19	16	sub	T4	4	the same 4 with a slanted foot as in nos. 71, 85, 86, 90
+no87	f178v:l20	15	sub	n9	qe	q with a foot
+no90	f184r.s1:L1	7	sub	n9	g9t	ring with s-shaped tail
+no90	f184r.s1:L3	22	sub	?	g9t	ring with s-shaped tail (tail runs into the line below)
+no90	f184r.s2:L1	2	sub	Wc	w	plain omega
+no90	f185r.s5:A2	23	sub	A	Ad	theta crossed by two bars
+no90	f185r.s5:A5	17	del	F	-	no such sign
+no90	f185r.s5:A7	17	ins	-	#	two double crosses stand here (two bars, then one bar), the file has one
+no90	f185r.s5:A9	27	sub	Wc	w	plain omega
+no90	f185r.s5:A11	23	sub	z3	g9t	ring with s-shaped tail
+no90	f185r.s5:A11	24	ins	-	BOX N15	box sign and the figures 15, left out of the file; four edge marks follow
+no90	f185r.s6:B0	19	ins	-	XX	crossed hatch, the sign of bb in sarebbe
+no90	f185r.s6:B1	6	ins	-	ae D Qt + L #	smudged but legible continuation of the added line
+no90	f185r.s6:B6	8	sub	A	Ad	theta crossed by two bars
+no90	f185r.s6:B7	5	sub	Pk	Lk	p with TWO bars on the stem
+no90	f185r.s6:B7	7	sub	N8	N89	figures 8 and 9 stand together: code 89
+no90	f185r.s6:B7	8	del	n9	-	the 9 of 89
+f166	f166r:l1	12	sub	Bf	NON	t joined to 3, not the barred b
+f166	f166r:l1	15	sub	Sp	Lk	p with TWO bars on the stem
