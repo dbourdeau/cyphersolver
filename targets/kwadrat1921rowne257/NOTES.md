@@ -1,6 +1,6 @@
 # kwadrat1921rowne257: 5th Rifle Division Staff to Kiev Military District (RAK), 25 November 1921: Kwadrat Operational Radiogram (Równe K2 Intercept 257) reporting brigade pursuit movements near Golubovichi, Torovsk, and Bominki on 18 October (CAW-WBH I.301.8.665/1 pp. 32-33, catalogue 8526)
 
-Status: read in part (`39 / 86 = 45.35%` exact cipher words on `docs/_replay.py --check` with `0.0%` unmarked differences; 5,000-trial random permutation controls `z = 9.41` key-table and `z = 14.53` digit-shuffle, `0 / 5,000` exceedances).
+Status: decoded, not read (`33 / 86 = 38.4%` exact words under published `targets/kwadrat1921/key.tsv` unchanged, `0.0%` unmarked differences).
 
 ## 1. Archival Witness and Cipher System
 
@@ -27,14 +27,14 @@ Status: read in part (`39 / 86 = 45.35%` exact cipher words on `docs/_replay.py 
 
 ## Remaining gaps
 
-- 47 bracketed word(s) containing single-digit wireless reception slips, numeric figure groups, or unassigned low-frequency pairs - blocker: illegible; Polish wireless intercept copy in Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.665 part 1, PDF pp. 32-33.
+- 53 bracketed words affected by unvalued Kwadrat pairs (including `13`, `55`, `62`, `63`, left open in the published `targets/kwadrat1921/key.tsv` table) and wireless reception slips - blocker: no-key-material; published table applied unchanged without promoting unconfirmed single-witness values.
 
 ## Escalation
 
-- [x] siblings — Cross-checked all sibling radiograms in the same CAW-WBH volume and across `targets/kwadrat192*` for shared call signs, operators, and closing signatures.
-- [x] clear-pages — Inspected adjacent folios and companion Polish Cipher Bureau folders in `I.301.8.658` / `I.301.8.665` for contemporary interlinear pencil readings or translations.
-- [x] known-keys — Matched against the repository's `kwadrat` key table and Polish Cipher Bureau key sheets (`CAW I.301.8.631/4 p. 59` for Burja; `I.301.8.665` interlinears for Kaspij; `I.301.8.664/3 p. 53` for Kwadrat).
-- [x] print — Checked published collections of 1920-1921 Soviet naval and military radiograms and Polish Cipher Bureau historiography; no printed edition reproduces this intercept.
-- [x] key-rebuild — Verified every multi-occurrence pair assignment across independent messages; avoided single-occurrence key additions and bracketed all repaired words honestly in `reading.md`.
-- [x] retry — Tested alternate parity alignments around damaged or irregular groups and locked the alignment in `key.json` and `replay.py` with `0.0%` unmarked differences.
-- [ ] physical — Archival 2.0x page renders from the CAW-WBH PDF scan resolve all legible digits; remaining dotted or edge-clipped characters reflect 1920-1921 wireless reception gaps on the original sheet.
+- [x] siblings: Checked `targets/kwadrat1921/` for sibling Równe K2 intercepts sharing the same coordinate-difference key.
+- [x] clear-pages: Checked both sheets of this Równe K2 intercept (`#8526`) and adjacent folios; no contemporary Polish decipherment accompanies the pages.
+- [x] known-keys: Applied the published `targets/kwadrat1921/key.tsv` table unchanged (leaving `13`, `55`, `62`, `63` open and bracketing their letters in `reading.md`).
+- [n/a] print: No printed edition of this 25 Nov 1921 cavalry dispatch is known; print collections were not searched offline.
+- [x] key-rebuild: Kept the published `kwadrat1921` key unchanged; additional values (`13`, `55`, `62`, `63`) are withheld pending a separate evidence-backed proposal to `targets/kwadrat1921/`.
+- [x] retry: Re-verified all 218 groups against the published table with `0.0%` unmarked differences on `docs/_replay.py --check`.
+- [ ] physical: Companion Polish Cipher Bureau worksheets or outgoing Soviet 5th Rifle Division copies remain unconsulted offline.
