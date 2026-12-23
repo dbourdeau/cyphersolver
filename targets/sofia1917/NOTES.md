@@ -2,6 +2,8 @@
 
 Catalogue entry 12024. NARA RG 242, T1022, roll 278 (PG/63034), NAID 336084781.
 
+**Key: proposed, not validated.** The order test planned beforehand was not run and one predicted rule was wrong (see Limits).
+
 The Minensonderkommando Bulgarien laid mines off Kavalla in May 1917 and reported to the naval attaché at Sofia in a code whose groups all
 lie between 52000 and 59999. Nine telegrams are here: the three of the entry (nos. 595, 572, 559), four held back because of their length or a
 known parallel (nos. 526, 553, 560, 565), and two incoming ones half in clear (no. 543 and T. 1859).
@@ -26,7 +28,13 @@ values. **No. 572, the longest, is not read.** Counts by level are in verificati
 - Predictions were frozen before any image was seen. They held for 56456, *legen*, *Mai* and 40; the rule given for the days was wrong. The
   order test planned there needed eight new words with a clear and had six, so it was not run.
 - In no. 595 the participle sign stands before 55560, read *liegen*; *gelegt* would be expected.
+- The clears were copied twice: no word differs in the 14 passages used, one mine type mark does (texts/contemporary.md).
 - No person has read the texts.
+
+## Earlier work
+
+Searched: this repository (targets, PRs, issues), DECODE (Sofia, Kavalla, Bulgarien, T1022: no record), two web searches. No earlier
+decipherment found. Not searched: the deciphered lists of ww1ciphers.com, Cryptiana page by page, printed literature.
 
 ## Related
 

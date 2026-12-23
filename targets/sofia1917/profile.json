@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "sofia1917",
- "title": "Code of the naval attaché at Sofia, groups 52000 to 59999, used with the Minensonderkommando Bulgarien at Kavalla, May 1917: nine telegrams, partial key, most of five texts (catalogue 12024)",
+ "title": "Code of the naval attaché at Sofia, groups 52000 to 59999, used with the Minensonderkommando Bulgarien at Kavalla, May 1917: nine telegrams, partial key (proposed, not validated), most of five texts (catalogue 12024)",
  "documents": [
   {
    "id": "526",
@@ -325,7 +325,7 @@
    "exists": "in archive",
    "found": "before attempt",
    "used": true,
-   "where": "Same roll: the diary of the detachment (f. 214-217) and the index of its telegram file (f. 267-268) give the sense or the subject of most telegrams. No earlier decipherment found; the lists of ww1ciphers.com were not consulted."
+   "where": "Same roll: the diary of the detachment (f. 214-217) and the index of its telegram file (f. 267-268) give the sense or the subject of most telegrams. Searched without finding an earlier decipherment: this repository (targets, PRs, issues), DECODE (Sofia, Kavalla, Bulgarien, T1022), two web searches. Not searched: the deciphered lists of ww1ciphers.com, Cryptiana page by page, printed literature."
   },
   "inputs": [
    "images",
@@ -348,6 +348,12 @@
    "date": "2026-12-23",
    "kind": "transcription",
    "what": "Seven telegrams, 121 groups, read on the images without the earlier transcription and then compared with it: 121 of 121 agree. Two incoming telegrams with 19 groups added.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Clears of the time copied a second time by another agent, without the first copy: 62 words in 14 passages, no word differs; one sign (a mine type mark) differs, put to a third agent, who settles its lower part only. The mask over the code groups failed on one image.",
    "result": "worked"
   },
   {
@@ -377,13 +383,19 @@
    ],
    "what": "Predictions frozen before any image was seen. Held: 56456 is not 'ausgelegt' and stands between Minen and Quadrat; legen, Mai, 40 = 59840. Wrong in the form given: days of the month are 59930 + n, not 59900 + n. The planned order test needed eight new words with a clear; there are six, so it was not run. As a description only: the ten words now given by a clear stand in alphabetical order without exception (0 of 20,000 random orders do).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "literature search",
+   "what": "This repository, DECODE (Sofia, Kavalla, Bulgarien, T1022) and two web searches: nothing. The lists of ww1ciphers.com, Cryptiana page by page and printed literature were not searched.",
+   "result": "partial"
   }
  ],
  "outcome": {
   "class": "not read",
   "method": "key recovered based on adjacent plaintext",
   "key": "partial",
-  "method_basis": "Values fixed by the diary, the file index and two telegrams half in clear; the alphabetical order holds them in place.",
+  "method_basis": "Key proposed, not validated. Values fixed by the diary, the file index and two telegrams half in clear; the alphabetical order holds them in place.",
   "verification": [
    "contemporary decipherment",
    "key confirms"
@@ -391,7 +403,7 @@
   "validation": {
    "date": "2026-12-23",
    "verdict": "weak",
-   "notes": "The words given by a clear are safe. Probable and proposed values rest on context and alphabetical place; most occur once or twice."
+   "notes": "Key proposed, not validated: the order test planned beforehand was not run, and the rule predicted for the days of the month was wrong. Values given by a clear of the time rest on that clear; probable and proposed values rest on context and alphabetical place, and most occur once or twice."
   },
   "contribution": [
    "transcription",
@@ -412,8 +424,8 @@
    },
    {
     "who": "dudout",
-    "role": "solution",
-    "note": "Direction; transcription, key and readings made with a Claude agent (Opus 5.6).",
+    "role": "transcription",
+    "note": "Direction; transcription and proposed key made with a Claude agent (Opus 5.6).",
     "date": "2026-12-23"
    }
   ],
