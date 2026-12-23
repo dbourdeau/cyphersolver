@@ -8,6 +8,9 @@ text to confirm them. Lines 1-4 follow `../main_decrypt.txt` pass 2; lines 5-15 
 image) and its code list, which the September passes had not used (*have*, *had*, *as*, *so*, *whom*, *upon*, *at*,
 *all*, *this*, *in*, *be*, *your Majesty*).
 
+Update 22 Dec 2026: 20 sign labels in `R2988_signs.tsv` were corrected (`../NOTES.md`). No word changes; look-alike
+choices are now 10 of 496 (2.02%, contributor's measure), and the 6% above is the earlier figure.
+
 Conventions: plain = carried by the figures and the key; `[?word]` = a code read from sense only, or a word with a
 sign not matched; `[word]` supplied; `[…]` unread; `[k̲]` = an unidentified code sign. Spelling as the figures give it.
 

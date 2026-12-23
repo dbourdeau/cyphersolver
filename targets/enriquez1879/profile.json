@@ -1,0 +1,249 @@
+{
+ "schema_version": 1,
+ "target": "enriquez1879",
+ "title": "General J. Enríquez, Puebla, to the Minister of War, 22 and 23 April 1879 (Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9925): two-figure cipher, read in part",
+ "documents": [
+  {
+   "id": "t1",
+   "read": "read in part",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9925, PDF p. 24",
+   "date": "22 April 1879, 7.13 p.m.",
+   "year": 1879,
+   "country": "Mexico",
+   "route": "Puebla -> Mexico City",
+   "places": {
+    "from": "Puebla",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 52,
+    "distinct": 35,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9925.pdf#page=24",
+    "image_quality": "good",
+    "notes": "Read twice by the same model; the second reader had only the images, without key or first reading. See verification/second-reading.txt."
+   }
+  },
+  {
+   "id": "t2",
+   "read": "read in part",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9925, PDF p. 25",
+   "date": "23 April 1879, 9.15 a.m.",
+   "year": 1879,
+   "country": "Mexico",
+   "route": "Puebla -> Mexico City",
+   "places": {
+    "from": "Puebla",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 103,
+    "distinct": 46,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9925.pdf#page=25",
+    "image_quality": "good",
+    "notes": "Read twice by the same model; the second reader had only the images, without key or first reading. See verification/second-reading.txt."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Units 2, 4, 6, 8, 1, 3, 5, 7, 9, 0 stand for a to j when the tens figure is 2, 3 or 4, for k, l, ll, m, n, ñ, o, p, q, r when it is 1, 5 or 7, and for s, t, u, v, x, y, z when it is 6, 8 or 9.",
+  "symbol_kind": "digits",
+  "word_division": "none",
+  "distinct_symbols": 50,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found on 22 Dec 2026: catalogue 11487 (its check of 21 Dec found no DECODE record and nothing in the Cryptiana pages unsolved.htm and GL.htm), targets/, open pull requests with their files, issues, HCPortal cryptogram names, three web searches, and the text of Roberto Narváez, 'Sobre algunos sistemas criptográficos mexicanos de principios del siglo XX' (Documenta & Instrumenta 2015), searched for the names. The key was compared with those of the other Mexican folders in open pull requests: #3112 (sapien1908), #3084 (ballesteros1908), #3105 (diezgutierrez1878), #3107 (escobedo1876), #3116 (corona1871), #3082 (canales1878) and #3059 (mierteran1879). No key is the same. Not checked: DECODE and Cryptiana live, Narváez's articles in Historia Mexicana (the site excludes our crawler) and his book of 2019.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Brice Dudout asked for the work. No person has checked the transcription or the reading.",
+  "tools": [
+   "simulated annealing and band search in C (not included)",
+   "Python scoring script"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6), agent run by Brice Dudout"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "key-structure hypothesis",
+    "language-model scoring"
+   ],
+   "what": "Found by machine on the telegram of 23 April alone: annealing over a table of three alphabetical rows (order of the units, row of each tens figure), scored with Spanish five-letter sequences. The model came from the 1908 key of Zenón Noriega (catalogue 11493).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Held-out passage, frozen key, one run: 52 groups, 50 in the key, score -2.804, best of 2000 shuffled keys -5.417, 0 at or above. Strict words 8 of 10, bar 60 %.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Second transcription from the scans alone by the same model: 155 of 155 groups agree.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Found by machine on the telegram of 23 April alone: annealing over a table of three alphabetical rows (order of the units, row of each tens figure), scored with Spanish five-letter sequences. The model came from the 1908 key of Zenón Noriega (catalogue 11493).",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.903,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-22",
+   "verdict": "pass",
+   "notes": "Own test, not docs/_validate.py: see verification/README.md. The test passed."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 11487: file, page and description.",
+    "date": "2026-12-21"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "Transcription, key, test and readings, made with a Claude agent (Opus 5.6).",
+    "date": "2026-12-22"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "2 words carry a slip or a letter restored by sense (in braces in the readings)",
+    "blocker": "no-key-material",
+    "detail": "the figures on the form do not give the letter; the sender's draft is not in the file"
+   },
+   {
+    "item": "1 word not read",
+    "blocker": "no-key-material",
+    "detail": "the figures on the form do not give the letter; the sender's draft is not in the file"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "t1",
+    "label": "22 April, PDF p. 24 (held out)",
+    "transcription": "transcription.txt",
+    "decryption": "texts/t1_decryption.txt",
+    "reading": "texts/t1_reading.md",
+    "translation": "texts/t1_translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.8,
+    "cipher_words": 10,
+    "holes": 2,
+    "cipher_markup": "⟦⟧",
+    "summary": "The force is ready to leave but there is no money for the next day's pay.",
+    "note": "Second transcription blind, by the same model.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3207 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "The sense is clear and the minister's draft answer on the same page agrees; one word is not read and one is restored."
+    }
+   },
+   {
+    "doc": "t2",
+    "label": "23 April, PDF p. 25 (used to build the key)",
+    "transcription": "transcription.txt",
+    "decryption": "texts/t2_decryption.txt",
+    "reading": "texts/t2_reading.md",
+    "translation": "texts/t2_translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.952,
+    "cipher_words": 21,
+    "holes": 1,
+    "cipher_markup": "⟦⟧",
+    "summary": "Three hundred men ready since the night before have not left for want of money.",
+    "note": "Second transcription blind, by the same model.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3207 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Plain connected Spanish; 20 of 21 cipher words from the key as written."
+    }
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image in the repository. The scans are linked."
+ }
+}

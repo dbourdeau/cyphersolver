@@ -1,0 +1,202 @@
+# 1120: the Constable to Villahermosa, Madrid, 20 November 1675 (Mss/2410 ff. 78r-80r, images 78 right to 80 right), read with key v7
+
+Draft reading by an AI agent (Claude Opus 5.5, lead of the sixth Villahermosa round), 21 Dec 2026; no person has checked it.
+Input: the settled transcription of the fifth round (`1120_final.tsv`: blind readers P and Q, third blind call by reader T;
+the last leaf, image 80, transcribed by reader T and by the lead, places where they differ named by the lead on a crop),
+decoded with key v7 unchanged (`verification/key_v7.tsv`, passed held-out C9: 0.8910 against a best control of 0.2245) into
+`decryption/1120_keyv7.txt`. No decipherment of the time is known (Inventario VII, Mss/2410 no. 24): every word rests on key v7.
+Conventions as in `0828_reading_keyv7.md`; † = a word resting on a place the lead named on a crop.
+
+## Text
+
+{clear, 78R l1-2}
+
+**78R l3** [?: 52 l on 5 = ui e ro n, after the opening signs] se en el «Consejo»[supplied: tres = seio in key v7]† los «despa-»[emend: nen = acho in key v7, the code stands for "despacho" (training: desp-acho, -achos)]
+
+**78R l4** -chos de V.E. y en «ellos»[supplied: e3 not in key v7; ll by sense] y por lo que con-
+
+**78R l5** -tiene la «carta»[emend: dun = arta in key v7; c by sense] de [?: 30 = fa, a date] de el pasado que
+
+**78R l6** he reciuido en este «correo»[emend: van = rreo in key v7; co by sense] ueo cuan
+
+**78R l7** justamente deuo con padecer
+
+**78R l8** a V.E. en el «cuidado»[emend: tros = dado in key v7; cui by sense] que le asiste de el
+
+**78R l9** mal estado en que se «halla»[emend: uy = por in key v7; lla, its other value in training] eso de-
+
+**78R l10** -uiendo asegurar que los mas de
+
+**78R l11** estos senores lo consideran
+
+**78R l12** aun mucho peor de lo que V.E. lo po-
+
+**78R l13** -ndera y aunque [?: 3 = l] se a deseado
+
+**78R l14** esforzar la «puntualidad»[emend: p = a in key v7 stands between "puntuali" and "dad"; null by sense]†
+
+**78R l15** de esas «asistencias»[emend: bon = cias in key v7; asisten- by sense] no se a podido mas
+
+**78R l16** porque como tengo repetido a V.E. el
+
+**78R l17** «cuidado»[emend: tros = dado in key v7] de las cosas de Mecina lo en-
+
+**78R l18** -uaraza y consume todo [?: on o, 78R l18 end]
+
+**78R l19** [?: 18 f 75 5 76 = b que ta n te; perhaps "obstante"] se esta solicitando el
+
+**78R l20** que se asegure la segunda de el
+
+**78R l21** «tabaco»[?: ta ua co, each group marked above, perhaps cancelled] paga de el tabaco para los
+
+**78R l22** nauios de Ruyter y que uaya con es-
+
+**78R l23** -te «correo»[emend: van = rreo in key v7]
+
+**79L l1** la tercera que toca a [?: pi s no ti and a group lost at the gutter]
+
+**79L l2** para mas seguridad de esta se han
+
+**79L l3** aplicado [?: o y u] mil reales
+
+**79L l4** de a ocho y estando esperando
+
+**79L l5** por imstantes a que «llegen»[supplied: e3 not in key v7; ll as at 78R l4] gale-
+
+**79L l6** -ones sera lo primero la «satis-»[emend: 7 = p in key v7; ti by sense]
+
+**79L l7** -facion de esto y procurar [?: 4 18 in 9 = m b ri r]
+
+**79L l8** a los enteramente a los
+
+**79L l9** [?: 90 not in key v7, then 10 = s] de negocios y asi V.E. [?: 4 5 51 5 20 an = m n ue n d ra]
+
+**79L l10** que V.E. ponga su «ma-»[emend: o = y in key v7; yo by sense]
+
+**79L l11** -r «cuidado»[emend: tros = dado in key v7] y «actiuidad»[emend: m = ehau in key v7, an alignment artefact; c by sense] en mantene-
+
+**79L l12** -r al [?: ~z mi ra n ta r z go = r mi ra n ta r r go; perhaps "almiranta"]† de Anster-
+
+**79L l13** -dan por cuantos medios se pu-
+
+**79L l14** -diere aunque se a enpenando V.E. [?: u = e]
+
+**79L l15** persona y cuanto ay para que «sub-»[supplied: i not in key v7; si by sense]
+
+**79L l16** -stan aquellos nauios todo el «tie-»[emend: 7 = p in key v7; ti by sense]
+
+**79L l17** -mpo que fuere menester uien a-
+
+**79L l18** -sistidos de uastimentos
+
+**79L l19** y lo demas nesesario porque en
+
+**79L l20** el estado presente «conozco»[emend: r = c in key v7; z by sense] [?: e = l]
+
+**79L l21** «que»[?: a struck 7 before it] [?: 78 = to] lo mas principal a que se de-
+
+**79L l22** -ue atender pudiendose rece-
+
+**79L l23** -lar enuien «orden»[emend: 100 = rden in key v7; o by sense] a Ruyter para que se
+
+**79L l24** retire
+
+**79R l1** y si esto precediese seria la
+
+**79R l2** mayor «fatalidad»[emend: 19 = c in key v7; null by sense] «y»[emend: y = s in key v7; the conjunction by sense] nos «po-»[emend: am = pa in key v7; po by sense]
+
+**79R l3** -dia suceder y todo el tien-
+
+**79R l4** -po que se detuuieren estos na-
+
+**79R l5** -uios conforme a lo ajustado
+
+**79R l6** por D.† Manuel de «Lira»[emend: am = pa in key v7; ra by sense] sera puntu-
+
+**79R l7** -al la satisfacion de los† pa-†
+
+**79R l8** -gamentos que inportaren y yo
+
+**79R l9** doy a V.E. mi palabra de toma-
+
+**79R l10** -r tan a mi «cuidado»[emend: tros = dado in key v7] esta satisfaci-
+
+**79R l11** -on que se logre el desempeno
+
+**79R l12** de V.E. en esta parte
+
+**79R l13** Ha se hecho el reparo que se
+
+**79R l14** preuendra a V.E. por Estado
+
+**79R l15** y es que en un despacho de V.E. ui-
+
+**79R l16** «-enen»[emend: z = r in key v7; en by sense] «comprehendidos»[emend: 25 = ta in key v7; m by sense] muchos
+
+**79R l17** negocios «y»[emend: y = s in key v7; the conjunction by sense] sirue de confusi-
+
+**79R l18** -on al Consejo y por la con-
+
+**79R l19** -fianca que V.E. hace de mi he que-
+
+**79R l20** -rido auisarlo para que mande V.E.
+
+**79R l21** que cada negocio uenga en «carta»[emend: dun = arta in key v7]
+
+**79R l22** separada para que tenga mas faci-
+
+**79R l23** -l «comprehension»[emend: 2 = r in key v7; m by sense] la uarie-
+
+**79R l24** -dad
+
+**80L l1** de tan diuersas materias y
+
+**80L l2** no se confundan «unas»[emend: 28 = ui in key v7; u by sense] con o-
+
+**80L l3** -tras ya lo hacia en mi «tiempo»[?: ti en mo, then po on the next line]
+
+**80L l4** asi y procuraua en la rep-
+
+**80L l5** -resentacion de mis «amigos»[?: a o go s; 58 = o in key v7]
+
+**80L l6** no [?: co n go ga lo s] corazones
+
+**80L l7** demasiado y fue la «forma-»[?: ma ni]
+
+**80L l8** -lidad que mas aprouacion
+
+**80L l9** y credito dio a mis «despachos»[emend: nen = acho in key v7] y
+
+**80L l10** la que yo deseo tengan siempre
+
+**80L l11** los de V.E.
+
+{clear, 80L l12 to 80R l9}
+
+**80R l10** me afir-
+
+**80R l11** -mo hiran las «ordenes»[emend: 100 = rden in key v7; o, e by sense] para los pagame-
+
+**80R l12** -ntos que refiero y que serian segu-
+
+**80R l13** -ras las pagas
+
+## Words resting on the lead's naming (†)
+1120-02 (78R l3, `tris or`): "Consejo" (a departure) and "los"; 1120-10 (78R l14, `ix \#cbar/`): "puntualidad" (a departure);
+1120-30 (79L l12, `z \#cbar/`): inside an unread stretch; 1120-40 (79R l6, `20`): "D."; 1120-41 (79R l7, `y am`): "los", "pa-".
+The interlinear marks of image 80 (080L2, 080L6) and 080R10 touch no word.
+
+## Sense (draft)
+The despatches of Villahermosa were seen in the Council. From his letter of [...] last, received by this post, the Constable
+sees how rightly he must share Villahermosa's anxiety at the bad state things are in; most of these lords think it even
+worse than Villahermosa says, and although punctuality was wanted, no more could be done about the remittances because, as
+he has often said, the affairs of Messina tie up and consume everything. The second payment from the tobacco [farm] is being
+secured for Ruyter's ships and goes by this post; for the third, 80,000 (?) reales de a ocho have been assigned, and while the
+galleons are awaited from moment to moment, that will come first. Villahermosa should keep the [Admiral?] of Amsterdam by all
+means, even pledging himself in person, so that those ships stay all the time needed, well supplied with victuals, because
+at present the principal thing is to fear that orders may be sent to Ruyter to withdraw; if that came first it would be the
+greatest misfortune. While the ships stay, Don Manuel de Lira will be punctual in the payments, and the Constable gives his
+word to take that satisfaction on himself. A point has been noted that Villahermosa will be told of through the Secretariat
+of State: one of his despatches bundled many matters and confused the Council, so he asks that each matter come in a
+separate letter; he did so himself in his time, and it was that formality that won his despatches most approval and credit.
+In clear: he is assured that the orders for the payments will go and that they will be secure.

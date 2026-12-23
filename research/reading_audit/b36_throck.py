@@ -7,7 +7,7 @@ b36, and count the letters that rest on a look-alike choice (label:value).
 import pathlib, re
 T = pathlib.Path(__file__).resolve().parents[2] / 'targets' / 'throck1559' / 'texts' / 'R2988_signs.tsv'
 # letters: Tomokiyo's table, with the project's corrections (x, υ = i; y = f/h; z = m; ρ = d/t; ſt = w; б = a)
-L = {'H': 'a', '6': 'a', 'б': 'a', '┘': 'a', '⊔': 'b', 'M': 'b', 'L': 'c', 'ε': 'c', '⊐': 'd', '℘': 'd', 'v': 'e', '□': 'e',
+L = {'H': 'a', '6': 'a', 'б': 'a', '┘': 'a', '⊔': 'b', 'M': 'b', 'L': 'c', 'ε': 'c', '⊐': 'd', '℘': 'd', 'α': 'd', 'v': 'e', '□': 'e',
      'a': 'e', 'V': 'e', '⊏': 'f', 'y': 'f', '¬': 'g', 'ω': 'g', '⊓': 'h', 'μ': 'h', 'υ': 'i', 'x': 'i', 'θ': 'i', 'π': 'k',
      'b': 'l', '1': 'l', 'd': 'm', 'z': 'm', 'e': 'n', '3': 'n', '4': 'o', '⊥': 'o', 'ϱ': 'p', '5': 'p', 'k': 'r', '7': 'r',
      'l': 's', '8': 's', 'ρ': 't', '9': 't', 'q': 'u', 'λ': 'u', 'εt': 'w', 'ſt': 'w', 'T': 'x', ';': 'p', 's': 'p'}

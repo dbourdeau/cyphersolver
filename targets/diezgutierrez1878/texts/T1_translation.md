@@ -1,0 +1,3 @@
+# English translation of T1 (13 July 1878, folio 44)
+
+They report to me from Matehuala as follows: "Ildefonso Camero [is] safe in Doctor Arroyo. Francisco Palacios occupied Zaragoza jointly with Estanislao Octaviano Martínez and Ríos. They looted the town and executed Francisco Pedraza by firing squad, and Isidro Camero was captured. P. Martínez must have pronounced [risen in rebellion] today in Galeana. From Zaragoza they carried off seven merchants. On Palacios's side, Hipólito Contreras and other unidentified men were killed—report submitted by Colonel González of Doctor Arroyo. General Cuéllar bivouacked on the 7th at Maguelles; his vanguard engaged a rebel party and captured Gaspar Garza and a brother of Amador at El Naranjito."

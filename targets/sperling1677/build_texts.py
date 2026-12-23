@@ -45,7 +45,10 @@ def key():
         conf = d['conf']
         if c == '195':
             conf = 'sure'   # round 37 (10 Dec 2026): glossed Landskrona twice by the chancery on R0003390 00316R (14 May 1678)
-        rows.append((int(c), d['val'], 'word', conf))
+        val = d['val']
+        if c == '198':
+            val, conf = 'Konungen i Dannemark', 'sure'   # 22 Dec 2026: glossed "Ko. i Dan." on R0003390 00037, clear copy 00010
+        rows.append((int(c), val, 'word', conf))
     letters = {r[0] for r in rows}
     for a, b in ((10, 26), (133, 169), (200, 305)):
         for c in range(a, b + 1):
@@ -138,6 +141,8 @@ def main():
                     w = w.replace('Maj:tz', 'Maj:t')
                     if w == '[?Landskrona]' and g == ['195']:
                         w = 'Landskrona'           # round 37: 195 glossed Landskrona twice on 00316R (14 May 1678)
+                    if w == '[?Christianstad]' and g[0] == '198':
+                        w = 'Konungen i Dannemark'   # 22 Dec 2026: gloss on 00037 and clear copy 00010
                     # forde[r]liga[s]t: one r left out, 100 (blotted) written for s; one word, counted as one hole
                     if doc == '5665' and w == 'winna' and len(g) == 10:
                         w = 'winne winna'          # the writer repeated (uinne uinna); his file gives one word for both

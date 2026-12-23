@@ -1,0 +1,207 @@
+{
+ "schema_version": 1,
+ "target": "hess1861",
+ "title": "Charles Hess to Abraham Lincoln, Cincinnati, February 1861: a cipher in violin music, with its telegraph form; key recovered from the sender's own solution",
+ "documents": [
+  {
+   "id": "hess1861",
+   "read": "read in part",
+   "shelfmark": "Library of Congress, Manuscript Division, Abraham Lincoln Papers, Series 1, General Correspondence, mal0748200 (images 1-4, stamped 7482-7484)",
+   "date": "February 1861, day left blank (25 February in the Library's title)",
+   "year": 1861,
+   "country": "United States",
+   "route": "Cincinnati -> Washington",
+   "language": "English",
+   "pages": 4,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Hess's own solution on a slip enclosed with the letter (image 1); printed in the Knox College transcription on the Library of Congress site",
+    "partial": false
+   },
+   "length": {
+    "tokens": 77,
+    "distinct": 19,
+    "unit": "symbols",
+    "measured": true,
+    "file": "music_hess1861.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.loc.gov/item/mal0748200/",
+    "image_quality": "good",
+    "notes": "length.tokens counts the letter notes (C5 to G5) of the music; fillers and rests are in the file but not counted. The same message stands in the letter as 163 telegraph letters. Copied by three AI readers, one of them without the key; differences settled on enlarged images."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One note for one letter: five pitches (C to G) by five note lengths. Eighth notes are the vowels in order; consonants run alphabetically four to a pitch. By telegraph each note is two letters, pitch and length.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 25,
+  "diacritics": {
+   "used": false,
+   "note": "Dots lengthen a note and do not change its letter."
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "none occur in the message",
+  "notes": "distinct_symbols is the 25 cells of the table: 18 recovered, 7 predicted (b j k q w x y); z has no cell. Fillers: rests, notes below C5, and C6. Each word fills one bar; by telegraph a doubled last letter marks 14 of 18 word ends. t is a quarter note where the order gives a half."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The clear text is Hess's own, enclosed with the letter and printed in the Knox College transcription. No earlier explanation of the key was found (NOTES.md, Search for an earlier explanation).",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Andrew Beling set the search of Lincoln's private papers for ciphers and directed the work. AI agents found the letter, copied it, recovered the key and checked it. No person has checked the readings.",
+  "tools": [
+   "Python (scripts/decode.py, scripts/check.py)"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-21",
+  "last_date": "2026-12-21"
+ },
+ "solution": [
+  {
+   "date": "2026-12-21",
+   "kind": "access",
+   "what": "Found among the Lincoln Papers through the Library's note 'Suggests telegraphic cipher'; the four images read online.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "transcription",
+   "what": "Telegraph lines and music copied by the agent that found the letter and by a second AI reader without the key; one more copy by an agent who had not built the work. 76 of 77 letter notes agree in the last comparison; the odd one was settled on the image.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching",
+    "manual reconstruction"
+   ],
+   "what": "Hess's own solution set against his notes, one word to a bar: 18 letters get a cell of pitch and length; 69 of 76 letters and 13 of 18 words come out exactly.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis"
+   ],
+   "what": "The table follows an order: vowels are the eighth notes; consonants alphabetical, four to a pitch, lengths quarter, sixteenth, thirty-second, half. 13 of 13 consonants on the right pitch, 12 of 13 at the right length (not t). It predicts seven cells.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "scripts/check.py: best score of any key 70 of 76; with the plain letters shuffled 20,000 times the best key reaches 28 on average, 37 at most; each word read from the others, 59 of 73 letters; telegraph lines 163 of the 172 letters the music predicts, 9 missing, none wrong; 20 of 21 bars add up to common time (in bars 12, 18, 19 and 20 a doubtful dot, rest or note size was read so as to fill the bar).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "literature search",
+   "what": "Holzer's two collections of letters to Lincoln, HathiTrust and Google Books full text, and the web: no earlier explanation found. The musician Charles Hess followed through Dutch registers, the 1860 census and directories: born at Ghent in 1817, in Tennessee by about 1851, in Cincinnati by 1862.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {"validation": {"date": "2026-12-21", "verdict": "not applicable", "notes": "too short for the letter-model test: 77 notes, one letter each, where the test needs 80 letters. The key was made from the sender's own solution; scripts/check.py has the tests that suit it (room to fit by chance, each word read from the others, order of the table)."}, 
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The key was made by matching the notes with the solution that Hess himself enclosed on a slip (image 1). He supplied the text; the key is what is new. By the key alone 13 of 18 words are exact; the letters that differ are his slips.",
+  "key_evidence": "The same message stands twice, as music and as telegraph letters, and differs only by omissions; the table follows an alphabetical order that was not assumed when it was made.",
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read_method": "measured",
+  "fraction_read_source": "scripts/decode.py: words of the music that the key gives exactly, 13 of 18",
+  "fraction_read_unit": "words",
+  "fraction_read": 0.722,
+  "verification": [
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "note": "Andrew Beling, with AI agents: Hess's letter brought in, and the key recovered from his own solution",
+    "date": "2026-12-21"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "five words where the notes give something else than Hess's solution: forts, close, leave, the (before rest), God",
+    "blocker": "no-key-material",
+    "detail": "His slips, the same in both forms. Only his key or a second copy of the specimen could show more."
+   },
+   {
+    "item": "cells for b, j, k, q, w, x, y",
+    "blocker": "too-short",
+    "detail": "None of these letters is in the message. A second message or his key would settle them."
+   },
+   {
+    "item": "how z was to be written",
+    "blocker": "too-short",
+    "detail": "No cell is left for it."
+   },
+   {
+    "item": "whether the letter-writer is the musician Charles Hess of Nashville and Cincinnati",
+    "blocker": "needs-physical-access",
+    "detail": "A post office box list, a naturalization record or a signed manuscript would settle it."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "hess1861",
+    "reading_review": {"grade": "A", "by": "PR review of #3058 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the decoded words with the clear words of the letter: they join into the sentence of the sender's own solution slip. check.py rerun: 13 of 18 words exact, 69 of 76 letters. One of the page images (image 2) was compared; the five holes stay open."},
+    "label": "Specimen message, music and telegraph form",
+    "transcription": [
+     "music_hess1861.tsv",
+     "telegraph_hess1861.txt"
+    ],
+    "decryption": "decryption_hess1861.txt",
+    "reading": "reading_hess1861.txt",
+    "contemporary": "solution_hess1861.txt",
+    "language": "en",
+    "state": "read in part",
+    "read_share": 0.722,
+    "cipher_words": 18,
+    "holes": 5,
+    "summary": "Hess's specimen dispatch for Lincoln: defend the forts, close the ports, stop the mail, and leave the rest to God and the constitution.",
+    "note": "Holes are the five words where the notes as written do not give his word. The whole text is known from his own solution."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No person has checked the readings. The Library of Congress images are linked, not copied."
+ }
+}

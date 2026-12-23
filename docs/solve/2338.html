@@ -102,6 +102,7 @@ WHAT IS KNOWN
   Prior-art check: open as far as checked (6 Nov 2026): known.py finds nothing on the filza, the carta or the correspondent; the inventory notes no decipherment and none is written on or beside the page (neighbouring carte checked); ASF holds the chancery keys (Cifrari II serie, "Chiavi delle cifre del Carteggio di Cosimo I dal 1536 al 1573", 3 filze). DECODE has key tables from that volume (ASFi_SIVol3, among R5687-R7459; some for 1539-1546 are being checked in issue #3013), not compared for this entry; Tomokiyo and Lasry not searched in this run.
   Check first: Transcribe; compare with the figure systems of the 1540s rows here.
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/pagni1544/NOTES.md
   Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/genes1643/NOTES.md
   Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/esp318/NOTES.md
 
@@ -109,9 +110,9 @@ STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); targets/genes1643/NOTES.md (everything
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/pagni1544/NOTES.md (everything
    already tried on this cipher, with the files it used); and lang/README.md (shared language models).
-   Put all your work in targets/genes1643/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   Put all your work in targets/pagni1544/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
    under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
@@ -152,7 +153,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/genes1643/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/pagni1544/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+2338&amp;target=catalogue+2338
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -173,7 +174,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 <p><b>Status and prior art.</b> Bare (900 px). Short.</p>
 <p><b>Outcome so far.</b> Not yet attempted by the project. Prior-art check: open as far as checked (6 Nov 2026): known.py finds nothing on the filza, the carta or the correspondent; the inventory notes no decipherment and none is written on or beside the page (neighbouring carte checked); ASF holds the chancery keys (Cifrari II serie, "Chiavi delle cifre del Carteggio di Cosimo I dal 1536 al 1573", 3 filze). DECODE has key tables from that volume (ASFi_SIVol3, among R5687-R7459; some for 1539-1546 are being checked in issue #3013), not compared for this entry; Tomokiyo and Lasry not searched in this run..</p>
 <p><b>Check first.</b> Transcribe; compare with the figure systems of the 1540s rows here.</p>
-<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/genes1643/NOTES.md" rel="noopener">targets/genes1643/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/genes1643" rel="noopener">the folder</a>)</li><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/esp318/NOTES.md" rel="noopener">targets/esp318/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/esp318" rel="noopener">the folder</a>)</li></ul>
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/pagni1544/NOTES.md" rel="noopener">targets/pagni1544/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/pagni1544" rel="noopener">the folder</a>)</li><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/genes1643/NOTES.md" rel="noopener">targets/genes1643/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/genes1643" rel="noopener">the folder</a>)</li><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/esp318/NOTES.md" rel="noopener">targets/esp318/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/esp318" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -196,7 +197,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=fcb2cee9"></script>
+<script src="catalogue-data.js?v=1887d37f"></script>
 <script src="site.js?v=24d6371d"></script>
 </body>
 </html>

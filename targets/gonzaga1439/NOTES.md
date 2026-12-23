@@ -11,6 +11,12 @@ Status: read (key rebuilt from the contemporary interlinear decipherment of the 
 - Earlier attempt: Jacob Houtrouw (issue #542, Nov 2026), sealed-plan letter-key rebuild from 691-694 applied to 432,
   failed the Italian score; he could count only 185 of 1,005 places at 1,272 px. Brice Dudout's claim (1-15 Dec 2026)
   has lapsed; nothing from him seen in the repo.
+- Earlier decipherment, found after this work (PR #2612, 22 Dec 2026): Jonathan Shobrook, working paper with transcription,
+  key, raw decode and controls, Zenodo, 21 Nov 2026, CC BY 4.0 (doi 10.5281/zenodo.24426552). It rebuilds the key from the
+  same glossed letter of 31 Dec 1439 and reads about four fifths of c. 215, one word in eight doubtful, seven groups
+  unread. It is the first decipherment of this letter; the key and reading here were made without it. Brice Dudout
+  compared it with his own key from the glosses: no conflict on a well-attested sign over 42 cipher words. The
+  paper reads code 66 as men-at-arms; not checked here against the glosses.
 - Prior art: web search 18 Dec 2026 found no edition or study of either letter; the catalogue vetting (15 Nov 2026)
   found nothing in DECODE, Tomokiyo, Lasry, the MAP inventory.
 
@@ -146,7 +152,7 @@ second transcription of c. 215 apart from the two Sonnet passes (`transcription.
 - [x] siblings: MAP XI 691-694 (the 31 Dec 1439 letter, same sign set) transcribed with its glosses (242 gloss pairs); neighbours 431 and 433 of c. 215 fetched, no decipherment slip
 - [x] clear-pages: c. 215 has no gloss; 433 is the address side; no clear copy in filza XI
 - [x] known-keys: Jacob Houtrouw's one-sign-one-letter rebuild from 691-694 (issue #542) failed the Italian score; the rebuilt key here supersedes it; Gabbrielli's Dieci di Balia alphabets (DECODE R5691-R5698) are private and not seen
-- [x] print: catalogue vetting (15 Nov 2026: DECODE, Tomokiyo, Lasry GL.htm, MAP inventory) and web search 18 Dec 2026: no edition or study of either letter
+- [x] print: catalogue vetting (15 Nov 2026: DECODE, Tomokiyo, Lasry GL.htm, MAP inventory) and web search 18 Dec 2026 found nothing; they missed J. Shobrook's working paper on c. 215 (Zenodo, 21 Nov 2026), reported in PR #2612
 - [x] key-rebuild: key extended from the glosses (letter-by-letter "obstantone" 691.42, comunita, conte, and 242 word glosses) and anchored annealing (work/solve.py, solve2.py)
 - [x] retry: every cipher line of c. 215 re-read at 3-4x with the full key (fourth pass); the ten doubtful words re-read at 3-8x with contrast and against the sibling (fifth pass): seven settled, three left (Transcription doubts)
 - [ ] not tried: Archivio Gonzaga (Mantua), copialettere of January 1439, for a register copy (would settle the three doubtful words and code 66); web search 18 Dec 2026 found no digitized copy (ASMn inventories on inventari-san.cultura.gov.it, ASMn list of holdings 2023), so it needs the reading room

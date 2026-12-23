@@ -1,0 +1,26 @@
+# Diplomatic Transcription - Catalogue #5300 (amade136)
+# Archive: Slovensky narodny archiv (SNA), Bratislava, fond Amade-Uchtritz, box 136, unique ciphertext-only letter (1814-1834)
+# Source PDF: Eugen Antal, Pavol Marak, Pavol Zajac, Tunde Lengyelova, and Diana Duchonova,
+#   "Encrypted Documents and Cipher Keys From the 18th and 19th Century in the Archives of Aristocratic Families in Slovakia,"
+#   HistoCrypt 2023, pp. 3-4, fig. 7
+#   URL: https://ecp.ep.liu.se/index.php/histocrypt/article/download/689/595#page=4
+#   PDF SHA-256: 5ff4e099e901681686e71ac20ff9b60c6677b015d15326d1d5e7d4a1a782f91a
+# Native Frame: Figure 7 (embedded JPEG XObject, 1662x1484 px, SHA-256: e5e75e73e70249f5e6e1b6f4a47a6c8de4ff92f6bfbdea737cdab58906af3b63)
+# Clear heading above line 1: Monsieur
+# Layout: 5 widely spaced lines of continuous handwritten digits (269 digits total: 52, 54, 56, 53, 54).
+#   Left and right margins are intact; no interlinear plaintext is written on this face.
+#   Contemporary under-baseline pencil/ink segmentation ticks divide the continuous digit runs into 101 code groups
+#   (66 distinct, IC = 0.0111) obeying a strict prefix-free 1/2/3/4-digit grammar:
+#     - '9' -> 1-digit (3 tokens; '9' never occurs inside any multi-digit group)
+#     - '1x', '2x', '5x', '6x', '7x', '8x' -> 2-digit (37 tokens, 19 distinct; leading '0' never occurs)
+#     - '3xx', '4xx' (excluding '35x', '45x') -> 3-digit (52 tokens, 38 distinct)
+#     - '35xx', '45xx' -> 4-digit (9 tokens, 8 distinct)
+# Recto underlining: Line 2 tokens 412 and 377 (continuous span 412377) are underlined together.
+# Allographs: Digit '5' appears in two forms in the same hand: a flat-topped '5' and a rapid hookless S-curve '5'
+#   (in L1:4545, L2:3560, L3:3535, L3:53, L4:3560, L5:3502), matching the sole '5' form in box 139 (HistoCrypt 2023 fig. 8).
+# Raw continuous lines (without tick spacing) are recorded in transcription_raw.txt.
+4545 9 25 325 16 402 16 62 413 312 367 62 332 3542 404 57 361 68 11 412
+18 416 344 20 477 417 438 446 461 366 402 15 336 23 3560 412 377 332 466
+10 374 18 58 332 434 462 3535 9 3585 374 311 476 53 434 20 402 21 475 62 417
+428 61 464 366 16 387 20 57 347 306 28 346 378 471 3560 20 70 15 388 15 9
+3511 467 3554 417 88 28 386 61 432 374 27 68 428 16 62 402 68 28 3502 417

@@ -5,8 +5,8 @@
  "documents": [
   {
    "id": "R0003585",
-   "read": "not read",
-   "shelfmark": "Stockholm, Riksarkivet, Diplomatica Turcica, bihang Tunisica, SE/RA/2119/2119.7/2 (image series R0003585), 19 cipher pages between images 00062 and 00366",
+   "read": "read",
+   "shelfmark": "Stockholm, Riksarkivet, Diplomatica Turcica, bihang Tunisica, SE/RA/2119/2119.7/2 (image series R0003585), 11 letters (38 glossed pages) between images 00011 and 00366",
    "date": "Tunis, 1764-1765 and July 1770",
    "year": 1765,
    "country": "Tunisia",
@@ -88,7 +88,7 @@
    "AI agents run by the contributor (models not named in his deposit); maintainer review by Claude (AI agent) for Daniel Bourdeau, round 28"
   ],
   "first_date": "2026-12-09",
-  "last_date": "2026-12-09"
+  "last_date": "2026-12-22"
  },
  "solution": [
   {
@@ -142,13 +142,25 @@
    "kind": "transcription",
    "what": "Round 37 (N13, part): the interlinear gloss of 00011 left foot, 00011 right and 00012 left transcribed from the images (reading/glosses_00011_00012.txt, 28 gloss lines, 317 words, none unread; two doubtful words on 00012L line 5). reading/count_glosses.py counts the glosses as the reading by words: with Kvant's 15 glossed pages (his klartext column) 2,009 gloss words, all read. The other glossed pages (64, 70-71, 107, 109-110, 116-119, 132, 139-141; 111-114 are the glossed duplicate of 107-110) not transcribed.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "transcription",
+   "what": "PR #2246 (willwilliams111): transcribed all remaining glossed pages (00070-00071, 00107/109-110, 00116-00119, 00139-00141, 00363R foot line) and duplicate 00064R, grouped into 11 letters (38 glossed pages, 4,383 of 4,383 words read in reading/gloss_counts.json).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "what": "Compiled all 11 letters (38 glossed pages, 4,383 words) into flowing French prose reading (reading/reading.md) and complete English translation (reading/translation_en.md), preserving Kvant's key-verified correction on 00364R/00366R ('a toute l'autorité' vs clerk's gloss 'manque d'autorité').",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "not read",
+  "class": "read",
   "key": "partial",
   "method": "read from existing decipherment",
-  "method_basis": "Every letter has an interlinear decipherment of the time on one of its two copies; the key rebuilt from them adds a correction to one gloss.",
+  "method_basis": "Every letter has an interlinear French decipherment of the time on one of its copies (11 letters, 38 glossed pages, 4,383/4,383 words read); the key rebuilt from them (289 codes + 0/9 nulls) decodes held-out 00172 at SM 0.917-0.928 and corrects the Stockholm clerk's gloss on 7 July 1770.",
   "first_break": false,
   "contribution": [
    "transcription",
@@ -158,35 +170,44 @@
    "contemporary decipherment"
   ],
   "provenance": "contributed",
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading/gloss_counts.json (reading/count_glosses.py): 4,383 read of 4,383 gloss words across all 11 letters (38 glossed pages), compiled in reading/reading.md.",
   "credits": [
    {
     "who": "kvant",
     "role": "solution",
-    "note": "transcription of 19 pages, key rebuilt from the glosses, the 0/9 nulls, the correction of the gloss of 7 July 1770, with AI agents",
-    "date": "2026-12-09",
+    "note": "transcription of 19 pages, key rebuilt from the glosses, the 0/9 nulls, the correction of the gloss of 7 July 1770, compiled 11-letter reading and English translation, with AI agents",
+    "date": "2026-12-22",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1560"
    },
-    {
-      "who": "williamsv",
-      "role": "transcription",
-      "note": "the remaining glosses (round 38), the 00363R foot line, the 00064R duplicate, grouping into 11 letters and the count, with Google Gemini and Claude",
-      "date": "2026-12-13",
-      "source": "https://github.com/dbourdeau/cyphersolver/pull/2246"
-    }
+   {
+    "who": "williamsv",
+    "role": "transcription",
+    "note": "the remaining glosses (round 38), the 00363R foot line, the 00064R duplicate, grouping into 11 letters and the count, with Google Gemini and Claude",
+    "date": "2026-12-13",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2246"
+   }
   ],
   "gaps": [],
   "texts": [
    {
     "doc": "R0003585",
-    "label": "The 19 transcribed pages (gloss and digits per line, his files)",
+    "label": "Consul J. A. Molinari in Tunis (11 letters, 1764-1770, R0003585; 38 glossed pages)",
     "transcription": "contributor_kvant/D/R0003585_00364_R.tsv",
+    "contemporary": "reading/reading.md",
+    "reading": "reading/reading.md",
+    "translation": "reading/translation_en.md",
     "language": "fr",
-    "state": "not prose",
-    "note": "Each file of contributor_kvant/D holds per line the interlinear French gloss and the digits; only 00364R is named here. Not yet a counted reading.",
-    "summary": "Molinari reports on Tunis during the French blockade and bombardment of July 1770: the public and the Divan complain that the Divan was not consulted, the clerk's gloss saying the Bey lacks authority where the codes say he holds it all."
+    "state": "read",
+    "read_share": 1.0,
+    "note": "All 11 letters (4,383/4,383 words in reading/gloss_counts.json) compiled verbatim from contributor_kvant/D/*.tsv and reading/glosses_*.txt. On 00364R/00366R (7 July 1770), the key replay shows 'et que le Bey a toute l'autorité' where the clerk's gloss wrote 'manque d'autorité'.",
+    "reading_review": {"grade": "B", "by": "PR review of #3134 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Connected French in all 11 letters, compiled from the period glosses; 5 words of 4,392 are doubtful in brackets. The row at the foot of 00132_R was read on the image: its gloss stands above it and the key gives the same words."},
+    "summary": "Eleven enciphered diplomatic dispatches from Swedish Consul Johan Adam Molinari in Tunis (Sept 1764 to July 1770) covering the Ottoman-mediated restoration of Swedish-Tunisian peace, the Bey's avarice and Algerian gold tributes, consular flag fees, the lost Swedish and French treaties, Salé corsair disputes, the fall of the Dey of Algiers' brother and secret executions at the Bardo, and the French naval blockade and bombardment of Tunis in July 1770."
    }
   ],
   "key_file": "contributor_kvant/nyckel_tunis_1765.tsv",
-  "notes": "Issue #1560 by Viktor Kvant (Precatio), on lead 2260 (closed by vetting on 6 Nov 2026 as read: a glossed copy of each letter)."
+  "notes": "Issue #1560 by Viktor Kvant (Precatio), on lead 2260, completed by PR #2246 (willwilliams111, 13 Dec 2026) and prose compilation + English translation (22 Dec 2026)."
  }
 }

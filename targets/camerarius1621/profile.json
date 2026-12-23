@@ -61,6 +61,33 @@
     "image_quality": "poor",
     "notes": "Not transcribed. A machine count by an AI language-model agent gave about 4,500 code groups in about 75 pieces; approximate."
    }
+  },
+  {
+   "id": "n59-60",
+   "read": "not read",
+   "shelfmark": "Munich, Bayerische Staatsbibliothek, Clm 10416, n. 59 and n. 60",
+   "date": "unknown",
+   "year": "unknown",
+   "country": "Germany",
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Interlinear decipherments of the time over the code groups."
+   },
+   "length": {
+    "tokens": "unknown",
+    "unit": "mixed",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "MDZ IIIF images (bsb00116464 scans 510-520); not in this repository",
+    "image_quality": "fair",
+    "notes": "Only the code groups with their glosses, not the clear text of the pieces."
+   }
   }
  ],
  "system": {
@@ -114,7 +141,8 @@
    "scripts in this folder (mark check and rebuild, held-out test, alphabetical-order test, crops)"
   ],
   "models": [
-   "AI language-model agents (WAINUT), viewing the images"
+   "AI language-model agents (WAINUT), viewing the images",
+   "claude-opus-5-6 (n. 59-60, 22 Dec 2026)"
   ],
   "first_date": "2026-11-02",
   "last_date": "2026-11-03"
@@ -193,6 +221,24 @@
    "kind": "verification",
    "what": "Full-texts pass: the document 'series' (n.129-210 other than n.194) had no outcome.texts entry. No text of those letters is in the folder; listed as 'not prose' with transcription_missing, pointing at series_survey.md, which sets out what NOTES.md and key.tsv record about the series. No letter was transcribed.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Values from the glosses of Clm 10416 n. 59-60: 49 letter signs and 99 code groups, 9 of them already in key.tsv. In n59-60/key_extension.tsv; key.tsv is not changed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Letter table of n. 59 on the spelled words of n. 60, bar 0.85 set before: the 109 signs it covers (of 149) all agree; best of 200 permuted tables 0.229. Not blind: the glosses had been seen.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -237,6 +283,12 @@
     "role": "verification",
     "note": "separate lookup of the 60 code groups of n.194 and recount of the read share by the README rule (0.921)",
     "date": "2026-11-14"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-22",
+    "note": "glossed code groups of Clm 10416 n. 59-60 and the complement to the key taken from them; by a Claude agent run by Brice Dudout"
    }
   ],
   "texts": [
@@ -268,6 +320,16 @@
     "state": "not prose",
     "summary": "The rest of the Camerarius-Solms series of 1621-22 in the same code: surveyed for letters without a decipherment of the time (none found among those checked), not transcribed.",
     "note": "series_survey.md is the record of the survey (scans checked by eye for glosses, the approximate count, the key rows that come from other letters of the series), not a text of any letter."
+   },
+   {
+    "doc": "n59-60",
+    "label": "Clm 10416 n. 59-60 (glossed groups only)",
+    "transcription_missing": "Only the code groups with their glosses were taken; the clear text of the two pieces was not transcribed (images public).",
+    "decryption": "n59-60/key_extension.tsv",
+    "language": "de",
+    "state": "not prose",
+    "summary": "Two pieces on the succession in the Kingdom of Bohemia, deciphered at the time between the lines; used here for the key.",
+    "note": "A list of signs and values, not a text."
    }
   ],
   "key_file": "key.tsv",
@@ -311,6 +373,11 @@
     "item": "Prior art",
     "blocker": "not-attempted",
     "detail": "Schubert, Ludwig Camerarius (1955; 2013) and the Briefe und Akten series not opened."
+   },
+   {
+    "item": "Clm 10416 n. 59-60, clear text",
+    "blocker": "not-attempted",
+    "detail": "Only the glossed groups were taken."
    }
   ]
  }

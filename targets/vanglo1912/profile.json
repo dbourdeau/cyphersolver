@@ -1,0 +1,216 @@
+{
+ "schema_version": 1,
+ "target": "vanglo1912",
+ "title": "Two cables in the VANGLO code, Mexico to Paris, 17 October 1912 and 18 April 1913, read from the decodes of the time",
+ "documents": [
+  {
+   "id": "10756",
+   "read": "read",
+   "shelfmark": "CEHM-Carso, Fondo CDLIV (Colección José Y. Limantour), CDLIV.2a.1910.18.104",
+   "date": "18 April 1913",
+   "year": 1913,
+   "country": "Mexico",
+   "route": "DOCEMA, Mexico City -> 'Justitia', Paris (papers of J. Y. Limantour)",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Typed decode of 18 April 1913, CDLIV.2a.1910.18.107",
+    "partial": false
+   },
+   "length": {
+    "tokens": 35,
+    "distinct": 34,
+    "unit": "code groups",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "CEHM viewer JPEG",
+    "image_quality": "good",
+    "notes": "Compared with the scan in the maintainers' review."
+   }
+  },
+  {
+   "id": "10758",
+   "read": "read",
+   "shelfmark": "CEHM-Carso, Fondo CDLIV (Colección José Y. Limantour), CDLIV.2a.1910.27.145",
+   "date": "17 October 1912 (CEHM catalogue: 8 October)",
+   "year": 1912,
+   "country": "Mexico",
+   "route": "unsigned, Mexico City -> Paris (papers of J. Y. Limantour)",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Handwritten decode, CDLIV.2a.1910.27.150",
+    "partial": false
+   },
+   "length": {
+    "tokens": 32,
+    "distinct": 27,
+    "unit": "code groups",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "CEHM viewer JPEG",
+    "image_quality": "good",
+    "notes": "Compared with the scan in the maintainers' review."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Private cable code: dictionary words of several languages for words, phrases, dates and names, mixed with clear English, Spanish and French.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 127,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 127,
+   "kinds": [
+    "common words",
+    "names",
+    "places",
+    "phrases"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "CEHM-Carso, CDLIV.2a.1910.18.107 (decode of 104) and CDLIV.2a.1910.27.150 (decode of 145)",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Contributor (OrjanLax345) directed AI-assisted work; details not stated.",
+  "models": [
+   "unknown"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "literature search",
+   "what": "OrjanLax345: neighbouring records opened; decodes 18.107 and 27.150, the sheet 18.108 and five more decoded telegrams found.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "what": "OrjanLax345: both telegrams aligned with their decodes; 127 code words from the eight items.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Maintainers' review: scans 18.104, 18.107, 27.145 and 27.150 opened and compared; key.tsv applied by decode.py gives the text of the decodes. The six other items not opened.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "partial",
+  "method": "read from existing decipherment",
+  "method_basis": "Each telegram has a complete decode of the time in the same folder (18.107 and 27.150).",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: all 67 words with code (35 + 32) have a value from the decodes; 31 further words are clear.",
+  "credits": [
+   {
+    "who": "johansson",
+    "role": "solution",
+    "note": "OrjanLax345: the decodes located, transcriptions, key table and the date of no. 145 (issue #3110)",
+    "date": "2026-12-22"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "decodes CDLIV.2a.1910.18.107 and 1910.27.150, sheet 1910.18.108",
+    "date": "1912-1913"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "10756",
+    "label": "DOCEMA to Paris, 18 April 1913 (18.104)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 35,
+    "holes": 0,
+    "summary": "The gold duty, freer drawing for the banks and a new loan: Noetzlin's group should work with Speyer Brothers.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3110 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Read as sentences: coherent telegraphic English, word by word the decode of the time."
+    }
+   },
+   {
+    "doc": "10758",
+    "label": "Mexico to Paris, 17 October 1912 (27.145)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 32,
+    "holes": 0,
+    "summary": "Veracruz is in the hands of the nephew (Félix Díaz), the federal army has been sent to retake it, and similar risings are expected.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3110 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Read as sentences: coherent telegraphic English, word by word the decode of the time; 'slightest war firing' is the decoder's wording."
+    }
+   }
+  ]
+ }
+}

@@ -149,19 +149,18 @@ No inscription, seal, stamp or spine label in any of them.
 5. **f. 105v (image 215) l.5**: «وكتب عبد القادر بن حج[ي/جي؟] الموصلي التاجر» ("and 'Abd al-Qadir b. [?] al-Mawsili, the merchant,
    wrote ..."). A merchant correspondent with the nisba **al-Mawsili**; the compiler solved it «في الحال بحضوره». A third party,
    not the compiler (compare 105r bottom, image 214: «وكتب لي الشيخ شمس الدين ابن الشيخ علاء الدين بن لقمان»).
-6. **f. 106v (image 217) right margin, a four-line note in a different, later hand (Persianate cursive), written aslant**: the
-   only clear reader or owner note in the volume. Read from de-skewed crops (rotation 12-33 degrees, 2x-3x), right to left, top to
-   bottom: L1 «... [اشترى؟] الشيخ محمد [النقي/الفقي؟]»; L2 «فيما قرا[ت؟] ... العلائي؟ ...»; L3 «... سنة [numeral ending ١٧: ٧١٧?
-   ٩١٧? ١٠١٧?] ثم ...»; L4 «اطلع علي بعض ... هذا الكتاب». Legible words: الشيخ محمد, سنة, a year numeral, اطلع على بعض, الكتاب. The
-   numeral is not legible enough to give a hijri year (it ends in "17"; the glyph before it is K-shaped). Image 217 also carries
-   the blue-pencil Penn numbers "No 19 / No 18" at the top and a pencil "10" near the note. Needs a specialist and a better scan
-   before any claim.
+6. **f. 106v (image 217) right margin, a three-line note in a different, later hand, written aslant**: corrected 22 Dec 2026 (one
+   reader, awaiting an Arabist's check). It reads «حينما أقرأني العلامة الشيخ عبد الغني / السعيدي فن الفرائض سنة [٣]١٧ ثم / اطلع على بعض نظمي فوهبني هذا الكتاب»:
+   an owner's gift note naming Shaykh 'Abd al-Ghani al-Sa'idi, year [1]317[?] AH (1899/1900; first digit blotted). It replaces
+   the fragmentary reading given here before (a Shaykh Muhammad, 717/917/1017). See `provenance_2026-12-22.md`. Image 217 also
+   carries "No 19", and "No 18" struck out, at the top in a Western hand; origin unknown.
 7. **No** main-hand colophon, no seal impression, no ابن الدريهم, no تاج الدين علي, no hijri date in the main hand on any of
-   ff. 1-4, 105-106, or the endleaves. The blue-pencil numbers, the pencil numerals and the modern bookplate are Penn's.
+   ff. 1-4, 105-106, or the endleaves. The bookplate is
+   Schoenberg's. The "No 18 / No 19" numbers were called Penn's here before; nothing in Penn's record supports that.
 
-Certainty: high for 1 and 5; moderate for 2-4 as noted; low for 6 (fragments only).
-Bearing: **neutral** on the compiler; item 1 gives the patron's title (al-'Ala'i); item 6 is the only potential external
-statement about the book and cannot be used yet.
+Certainty: high for 1 and 5; moderate for 2-4 as noted; item 6 awaits an Arabist's check.
+Bearing: **neutral** on the compiler; item 1 gives the patron's title (al-'Ala'i); item 6 is the only external
+statement about the book: it concerns a later owner and is not to be cited before that check.
 
 ## Item 5. f. 65v l.11-12 and 87r-87v: "the verses of al-Miftah"
 
@@ -208,7 +207,7 @@ patron). Neutral on whose book al-Miftah is.
 | 1. 80r-80v | كتاب الاجوبة الشامية, no كتابي, no possessive; the compiler is recipient of the Damascus pieces (Shams al-Din, khatib of al-Salihiyya; Nasir al-Din b. Sallar), the patron solves and answers | neutral to weakly for |
 | 2. 49v-50r | 50r l.6-9 confirmed: «لقب الجد الاعلى الدريهم مصغرا ... حذفت منه الالف واللام»; 49v l.12 ends دريهم (not ذكرهم): «وان/وابن دريهم» | for (strong) |
 | 3. 62r-62v | l.6 confirmed; the verse-writer is the patron (61v «ثم كتب للمملوك»); no name or title of the patron on 61v-62v | neutral; indirect (patron's date) |
-| 4. covers, ff. 1-4, 105-106 | no main-hand colophon, owner note, seal, date or name; patron called al-Makhdum / al-Maqarr al-'Ala'i (1v, 4r, 4v, 87v); a different al-Mawsili (merchant 'Abd al-Qadir, 105v); a later-hand reader note on 106v (الشيخ محمد, a year numeral, الكتاب) | neutral; the 106v note unread |
+| 4. covers, ff. 1-4, 105-106 | no main-hand colophon, owner note, seal, date or name; patron called al-Makhdum / al-Maqarr al-'Ala'i (1v, 4r, 4v, 87v); a different al-Mawsili (merchant 'Abd al-Qadir, 105v); a later owner's gift note on 106v (Shaykh 'Abd al-Ghani al-Sa'idi, year [1]317[?]) | neutral; the 106v reading awaits an Arabist's check |
 | 5. 87v / 65v | 87v pair «كم عاقل عاقل ...» cited «في المفتاح», then «فنظمت وكتبتها للمقر العلائي»; the 65v pair is in cipher, answered on 66r | neutral / weakly for |
 
 ## Bearing on the identification
@@ -226,5 +225,5 @@ ff. 1v, 4v, 87v and probably 4r (the 1v mention says "mentioned above", so an ea
 f. 1r), which fits an 'Ala' al-Din and supports, without proving, the Ibn Fadl Allah reading of the patron; 87v has the compiler
 say «فنظمت وكتبتها للمقر العلائي», confirming him as a verse-maker writing to the patron; and there is no colophon, seal, owner
 note or date in the main hand anywhere in the volume, so the identification still rests on internal evidence alone. The one
-external-looking item is a four-line note in a later Persianate hand on f. 106v (image 217) naming a Shaykh Muhammad and a year;
-it is only partly legible and needs a specialist reading and a better image before anyone cites it.
+external-looking item is a three-line note in a later hand on f. 106v (image 217), an owner's gift note naming Shaykh 'Abd al-Ghani
+al-Sa'idi and the year [1]317[?] AH (corrected 22 Dec 2026); it needs an Arabist's check before anyone cites it.

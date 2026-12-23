@@ -21,7 +21,7 @@
       },
       "length": {
         "tokens": 1363,
-        "distinct": 624,
+        "distinct": 622,
         "unit": "code groups",
         "measured": true,
         "file": "transcription_4980.txt"
@@ -51,7 +51,7 @@
       },
       "length": {
         "tokens": 565,
-        "distinct": 329,
+        "distinct": 330,
         "unit": "code groups",
         "measured": true,
         "file": "transcription_4938.txt"
@@ -233,7 +233,7 @@
       "OpenAI Codex"
     ],
     "first_date": "2026-12-10",
-    "last_date": "2026-12-15"
+    "last_date": "2026-12-21"
   },
   "solution": [
     {
@@ -341,13 +341,23 @@
       "kind": "verification",
       "what": "Internal second transcription of the Piasecki pair and samples of the other two letters. Rechecked disputed cells against the scans and historical parallels. Restorations and unparsed runs are masked. All four remain decoded, not read.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Independent paleographic audit of #4938 and #4980 (claim #2712, KubaFracek) on 3x-5x Lanczos crops of the AP Lodz scans plus reproducible C4_CCW grille verification (verify_grille.py, pl-modern o4 ns, N=500: v16=-2.71885, v26d=-2.54266, v27=-2.54958, blind4=-2.79973; random_C4_CCW z=+14.18 v16 / +16.93 blind4, within_row_perm z=+14.70 / +18.02, 0/300 single-orbit perturbations improve both). Logged 19 cell departures from restored transcription_v26d.txt in cell_changes_v26d_to_v27.tsv and saved the corrected text in transcription_v27.txt (replay.py and decodes point at v27): #4938 [?] spans 16->9 (self-decode replay 286/310=92.26% -> 298/315=94.60%, incl. reverting post-fit 4938_p1_R14_c12 tys.->zJW), #4980 [?] spans 86->76 (561/661=84.87% -> 572/662=86.40%), and confirmed 4980_p3 R04 ink (senatorskiey, konfidencya,). Kept honest decoded, not read status.",
+      "result": "partial"
     }
   ],
   "outcome": {
     "class": "not read",
     "key": "partial",
     "method": "key recovered from ciphertext-only",
-    "method_basis": "Pre-registered #4980-only holdout confirmed shared 20x20 Cardan grille geometry across #4980 and #4938; the active post-holdout 41-orbit-pinned C4_CCW turning grille (key.tsv, whose 41 pinned orbits use rows inspected across all six pages #4980 p1-p4 and #4938 p1-p2, and whose 59 interior orbits converge 100/100 identically across Fit A and Fit B) scores #4980 o5=-2.8548, #4938 o5=-2.7575 on unedited transcription_v16.txt vs #4980 o5=-2.4921, #4938 o5=-2.4387 on transcription_v26d.txt (364/1,960 = 18.6% cells edited after v16, 326 after key.tsv was locked; most of the LM gain comes from those post-fit edits, and docs/_replay.py 87.2% is a self-decode alignment of reading_*.md against its own key.tsv + transcription_v26d.txt decode). Both texts remain decoded, not read. This method refers to the original pair. The four later applications use the exact published key with no fitting. See individual text notes.",
+    "method_basis": "Pre-registered #4980-only holdout confirmed shared 20x20 Cardan grille geometry across #4980 and #4938; the active post-holdout 41-orbit-pinned C4_CCW turning grille (key.tsv, whose 41 pinned orbits use rows inspected across all six pages #4980 p1-p4 and #4938 p1-p2, and whose 59 interior orbits converge 100/100 identically across Fit A and Fit B) scores #4980 o5=-2.8548, #4938 o5=-2.7575 on unedited transcription_v16.txt vs #4980 o5=-2.4921, #4938 o5=-2.4387 on transcription_v26d.txt (364/1,960 = 18.6% cells edited after v16, 326 after key.tsv was locked; most of the LM gain comes from those post-fit edits, and docs/_replay.py 87.2% is a self-decode alignment of reading_*.md against its own key.tsv + transcription_v26d.txt decode). The 2026-12-21 audit saved 19 further ink-verified cell corrections in transcription_v27.txt (cell_changes_v26d_to_v27.tsv; replay.py 870/977 = 89.05% self-decode alignment), leaving transcription_v26d.txt unchanged. Both texts remain decoded, not read. This method refers to the original pair. The four later applications use the exact published key with no fitting. See individual text notes.",
     "key_evidence": "Three layers: (1) Pre-registered v1 #4980->#4938 holdout (verification/RESULT_v1.json, 9,999 controls, p=0.00010, z=+5.76; the only test independent of post-v16 cell edits) plus shared physical Row-9 cutouts [c01, c03, c08, c10, c12]. (2) Strictly #4980-only unpinned shuffled-refit controls (0 border pins, 0 Row-9 hints): Stage 22 single-restart control (Suite 1 P=3 o5 p=0.00990/0.02970; Suite 2 single-restart C4 o5 p=0.099/0.119 not significant, m5_spaced p=0.0396 borderline) and Stage 23 converged unpinned C4 control (verification/stage23_converged_c4_control.py, 15x20,000 steps/dir: blind #4938 o5=-2.7952, Regime A z=+10.02 p=0.00990, Regime B z=+10.42 p=0.00990, R09_max=5/5 in 0/200 controls). (3) Active post-holdout 41-orbit-pinned C4_CCW key.tsv (41 pinned orbits use rows inspected across all six pages #4980 p1-p4 and #4938 p1-p2; 59 interior orbits converge 100/100 identically in verification/stage24_c4_turning_grille.py: unedited v16 #4980 o5=-2.8548, #4938 o5=-2.7575 vs audited v26d #4980 o5=-2.4921, #4938 o5=-2.4387; 364/1,960 cells edited in cell_changes_v16_to_v26d.tsv, 38 pre-fit + 326 post-fit).",
     "contribution": [
       "transcription",
@@ -356,7 +366,7 @@
     "fraction_read": 0.0,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "docs/_check_reading.py piasecki1771 (not a reading on both letters: reading_4980.md 1/68=0.015, reading_4938.md 3/27=0.111; replay.json self-decode alignment of reading_*.md against key.tsv + transcription_v26d.txt: #4980 561/661=0.8487, #4938 286/310=0.9226); labeled not read pending maintainer reading_review. The original replay counts refer only to those two letters. All six documents are excluded from the read total. The new word counts are conditional on the divisions and gap sizes, with unknown extents recorded in wessel_gaps.tsv.",
+    "fraction_read_source": "docs/_check_reading.py piasecki1771 (not a reading on both letters; v26d: reading_4980.md 1/68=0.015, reading_4938.md 3/27=0.111, replay #4980 561/661=0.8487, #4938 286/310=0.9226; v27 2026-12-21 audit on transcription_v27.txt: reading_4980.md 1/69=0.014, reading_4938.md 3/28=0.107, replay.json self-decode alignment #4980 572/662=0.8640, #4938 298/315=0.9460); labeled not read pending maintainer reading_review. The original replay counts refer only to those two letters. All six documents are excluded from the read total. The new word counts are conditional on the divisions and gap sizes, with unknown extents recorded in wessel_gaps.tsv.",
     "verification": [
       "matched control",
       "statistical test"
@@ -397,6 +407,12 @@
         "role": "transcription",
         "date": "2026-12-15",
         "note": "AI-assisted transcription, collation, fixed-key tests, Polish excerpts and English translations for #4937, #4939, #4679 and #4681."
+      },
+      {
+        "who": "kubafracek",
+        "role": "verification",
+        "date": "2026-12-21",
+        "note": "Independent 3x-5x Lanczos paleographic audit of #4938 (16->9 [?] spans, 9 cell departures from transcription_v26d.txt into transcription_v27.txt) and #4980 (86->76 [?] spans, 10 cell departures, R04 check) plus reproducible C4_CCW grille verification (verify_grille.py), claim #2712."
       }
     ],
     "gaps": [
@@ -436,11 +452,11 @@
         "translation": "translation.md",
         "language": "pl",
         "state": "decoded, not read",
-        "cipher_words": 661,
+        "cipher_words": 662,
         "holes": 100,
         "cipher_markup": "⟦⟧",
         "summary": "Antoni Piasecki (Pierzchała) reports to Grand Crown Treasurer Teodor Wessel on Bar Confederation affairs, Bełz voivodeship, French officers/subsidies, Dresden, Hungary, 2,000, 500, and 700 ducats, porcelain, and dispatches to the Ottoman Porte.",
-        "note": "Decoded with locked post-holdout 41-orbit-pinned Stage 24 C4_CCW turning grille (key.tsv; 41 pinned orbits from rows across all 6 pages) on transcription_v26d.txt (unedited v16 o5=-2.8548 vs v26d o5=-2.4921; 253 cells edited in cell_changes_v16_to_v26d.tsv); replay.json self-decode alignment 561/661 (0.8487), 0 unmarked; docs/_check_reading.py: not a reading (1/68 sentences)."
+        "note": "Decoded with locked post-holdout 41-orbit-pinned Stage 24 C4_CCW turning grille (key.tsv; 41 pinned orbits from rows across all 6 pages) on transcription_v27.txt (from transcription_v26d.txt: unedited v16 o5=-2.8548 vs v26d o5=-2.4921, 253 cells edited in cell_changes_v16_to_v26d.tsv, v26d replay 561/661 (0.8487), 0 unmarked, docs/_check_reading.py: not a reading (1/68 sentences); v27 adds 10 2026-12-21 ink-verified edits in cell_changes_v26d_to_v27.tsv, replay.json self-decode alignment 572/662 (86.40%), 14 marked, 76 unread, 0 unmarked, 0 dropped, docs/_check_reading.py: not a reading (1/69 sentences), pl-1790 lexicon gap documented in NOTES.md)."
       },
       {
         "doc": "aplodz-4938",
@@ -451,11 +467,11 @@
         "translation": "translation.md",
         "language": "pl",
         "state": "decoded, not read",
-        "cipher_words": 310,
-        "holes": 24,
+        "cipher_words": 315,
+        "holes": 22,
         "cipher_markup": "⟦⟧",
         "summary": "Antoni Piasecki writes from Prešov to Teodor Wessel regarding a project submitted in the Chamber, Wieluński, a secret matter of honor, French funds (4,000), Dresden, and the Commander of the Legion.",
-        "note": "Decoded with locked post-holdout 41-orbit-pinned Stage 24 C4_CCW turning grille (key.tsv; 41 pinned orbits from rows across all 6 pages) on transcription_v26d.txt (unedited v16 o5=-2.7575 vs v26d o5=-2.4387; 111 cells edited in cell_changes_v16_to_v26d.tsv); replay.json self-decode alignment 286/310 (0.9226), 0 unmarked; docs/_check_reading.py: not a reading (3/27 sentences)."
+        "note": "Decoded with locked post-holdout 41-orbit-pinned Stage 24 C4_CCW turning grille (key.tsv; 41 pinned orbits from rows across all 6 pages) on transcription_v27.txt (from transcription_v26d.txt: unedited v16 o5=-2.7575 vs v26d o5=-2.4387, 111 cells edited in cell_changes_v16_to_v26d.tsv, v26d replay 286/310 (0.9226), 0 unmarked, docs/_check_reading.py: not a reading (3/27 sentences); v27 adds 9 2026-12-21 ink-verified edits in cell_changes_v26d_to_v27.tsv, replay.json self-decode alignment 298/315 (94.60%), 8 marked, 9 unread, 0 unmarked, 0 dropped, docs/_check_reading.py: not a reading (3/28 sentences), pl-1790 lexicon gap documented in NOTES.md)."
       },
       {
         "doc": "aplodz-4937",
