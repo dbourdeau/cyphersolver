@@ -38,7 +38,7 @@
     },
     {
       "id": "T2",
-      "read": "read",
+      "read": "read in part",
       "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.4/10846, f. 26 (PDF p. 36)",
       "date": "28 Dec 1871",
       "year": 1871,
@@ -62,7 +62,7 @@
       "transcription": {
         "by": "llm from images",
         "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10846.pdf#page=36",
-        "notes": "Transcribed from 180 DPI render and high-resolution zoom crop of exp. 10846 p. 36 (AI vision only)."
+        "notes": "Transcribed from 180 DPI render and high-resolution zoom crop of exp. 10846 p. 36 (AI vision only). Sheet writes '28 - y - 10 - 7 - 41 - 2 - 36' (restored in T2_transcription.txt); overwritten sign after 'S.' in 'S. - 8 - 36' may be clear 'E' ('se')."
       },
       "places": {
         "from": "Guadalajara",
@@ -145,7 +145,7 @@
       "Google Gemini (blind visual transcription, lexical crib matching, key reconstruction)"
     ],
     "first_date": "2026-12-22",
-    "last_date": "2026-12-22"
+    "last_date": "2026-12-23"
   },
   "solution": [
     {
@@ -171,7 +171,13 @@
       "technique": [
         "statistical test"
       ],
-      "what": "Pre-registered strictly blind holdout test (verification/RESULT_v1.json) of the 31-code training key on unseen T3 (76 tokens): lex = 0.5972 vs 200 shuffled controls (best = 0.3380, mean = 0.1155, z = 6.8, 0/200, p = 0.005, bar = 0.588) -> VALIDATED. Unblinding T3 confirmed 21=g, 22=h, 33=q, 5=u in their predicted alphabetical slots.",
+      "what": "Pre-registered strictly blind holdout test (verification/RESULT_v1.json, kept untouched) of the 31-code training key on unseen T3 (76 groups): lex = 0.5972 vs 200 shuffled controls (best = 0.3380, mean = 0.1155, z = 6.8, 0/200, p = 0.005, bar = 0.588) -> VALIDATED (passes by 0.009; with 30 other random seeds the test passes in 17). Unblinding T3 confirmed 21=g, 22=h, 33=q, 5=u in their predicted alphabetical slots.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "verification",
+      "what": "Restored written 'y' in T2 R04 (28 - y - 10 - 7 - 41 - 2 - 36), noted overwritten 'S. - E/8 - 36', set T2 to read in part, recounted strictly in cipher words (28/48 = 58.3% exact unbracketed: T1 12/22 [13/22 incl. ausiliar], T2 5/8, T3 11/18), bracketed corrected letters in all three readings, and tested Corona's key on D. Corella (exp. 10846 pp. 25-26, 5 Jan 1872), confirming Corella uses a different key (1..29).",
       "result": "worked"
     }
   ],
@@ -179,7 +185,7 @@
     "class": "read in part",
     "key": "partial",
     "method": "key recovered from ciphertext-only",
-    "method_basis": "Complete alphabetical letter key (34 attested codes in 1..41: mod-5 vowels + alphabetical consonants) recovered from T1+T2 via Spanish lexical constraints and strictly blind VALIDATED on T3 (z = 6.8, 0/200); 7 nomenclator codewords (62..193, 12 tokens) remain open.",
+    "method_basis": "Complete alphabetical letter key (34 attested codes in 1..41: mod-5 vowels + alphabetical consonants) recovered from T1+T2 via Spanish lexical constraints and strictly blind VALIDATED on T3 (76 groups, passes by 0.009, 17/30 other random seeds pass); 7 nomenclator codewords (62..193, 12 tokens) remain open.",
     "contribution": [
       "transcription",
       "key recovered"
@@ -190,10 +196,10 @@
     ],
     "provenance": "contributed",
     "first_break": true,
-    "fraction_read": 0.9213,
+    "fraction_read": 0.583,
     "fraction_read_method": "measured",
-    "fraction_read_unit": "tokens",
-    "fraction_read_source": "decode.py on ciphertext.txt: 204/216 tokens (94.44%) mapped by letter key; 199/216 (92.13%) decode exact Spanish letters (12 tokens are 7 open nomenclator codewords; 5 letter tokens have minor receiving slips).",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "Strictly exact unbracketed cipher words across T1+T2+T3: 28/48 (58.3%; 29/48 = 60.4% counting 19th-century 'ausiliar' on T1 p. 32 as exact; 35/48 = 72.9% understood with bracketed single-letter slips): T1 12/22 (13/22 incl. ausiliar; 8 open nomenclator words), T2 5/8 (3 bracketed slips), T3 11/18 (4 open nomenclator words, 1 unread [eo], 2 bracketed slips).",
     "key_file": "key.tsv",
     "texts": [
       {
@@ -203,16 +209,16 @@
         "decryption": "texts/T1_decryption.txt",
         "reading": "texts/T1_reading.md",
         "translation": "texts/T1_translation.md",
-        "note": "83/91 letter tokens mapped and read (91.2%); 8 tokens are 6 open nomenclator codewords (80, 142, 143, 173, 184, 193)."
+        "note": "12/22 strictly exact unbracketed cipher words (54.5%; 13/22 = 59.1% counting 19th-century 'ausiliar' on p. 32), 2 bracketed ('a[ux]iliar', 'au[x]iliar'), and 8 open nomenclator codewords (80x2, 142, 143x2, 173, 184, 193)."
       },
       {
         "doc": "T2",
-        "state": "read",
+        "state": "read in part",
         "transcription": "texts/T2_transcription.txt",
         "decryption": "texts/T2_decryption.txt",
         "reading": "texts/T2_reading.md",
         "translation": "texts/T2_translation.md",
-        "note": "49/49 letter tokens mapped and read (100% letter cipher, zero nomenclator codewords)."
+        "note": "5/8 strictly exact cipher words (62.5%) and 3 with slips ('m[ue][ll]es' from 28-y-10-7-41-2-36, 'c[o]bre', 'sa[l]ta'; overwritten sign after 'S.' likely clear 'E' for 'se')."
       },
       {
         "doc": "T3",
@@ -221,15 +227,15 @@
         "decryption": "texts/T3_decryption.txt",
         "reading": "texts/T3_reading.md",
         "translation": "texts/T3_translation.md",
-        "note": "Strictly blind VALIDATED holdout (z = 6.8, 0/200); 72/76 letter tokens mapped and read (94.7%), 4 tokens are 3 open nomenclator codewords (62, 80, 184)."
+        "note": "Strictly blind VALIDATED holdout (76 groups, passes by 0.009, 17/30 other random seeds pass); 11/18 strictly exact cipher words (61.1%), 2 bracketed slips ('contrama[r]cha', 'dispersi[ó]n'), 4 open nomenclator codewords (62, 80, 184x2), and 1 unread opening fragment [eo]."
       }
     ],
     "credits": [
       {
         "who": "kvant",
         "role": "solution",
-        "date": "2026-12-22",
-        "note": "Viktor Kvant (kvant) with AI assistance: transcription, alphabetical mod-5 homophonic key recovery, strictly blind holdout validation (VALIDATED on T3), and readings of T1–T3."
+        "date": "2026-12-23",
+        "note": "Viktor Kvant (kvant) with AI assistance: transcription, alphabetical mod-5 homophonic key recovery, strictly blind holdout validation (VALIDATED on T3), and readings of T1-T3."
       },
       {
         "who": "bourdeau",

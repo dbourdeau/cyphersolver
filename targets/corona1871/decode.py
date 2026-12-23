@@ -25,7 +25,7 @@ EXPECTED = [
     'rifles',
     'adarmes',
     'templar',
-    'mueyes',
+    'myueyes',
     'soldar',
     'cibre',
     'disparar',
@@ -45,34 +45,37 @@ def load_key():
 
 
 def extract_runs(path):
-    txt = path.read_text(encoding='utf-8')
-    return [m.group(1).split() for m in re.finditer(r'\[([0-9\s]+)\]', txt)]
+    lines = [ln for ln in path.read_text(encoding='utf-8').splitlines() if not ln.lstrip().startswith('#')]
+    txt = '\n'.join(lines)
+    return [m.group(1).split() for m in re.finditer(r'\[([0-9a-zA-Z\s]+)\]', txt)]
 
 
 def main():
     key = load_key()
     all_runs = []
+    num_runs = []
     tags = []
     for tname in ('T1', 'T2', 'T3'):
         rs = extract_runs(HERE / 'texts' / f'{tname}_transcription.txt')
         for j, r in enumerate(rs, 1):
             all_runs.append(r)
+            num_runs.append([t for t in r if t.isdigit()])
             tags.append(f'{tname} R{j:02d}')
     ct_runs = [ln.split() for ln in (HERE / 'ciphertext.txt').read_text(encoding='utf-8').splitlines() if ln.strip()]
-    assert all_runs == ct_runs, f"ciphertext.txt ({len(ct_runs)}) != transcriptions ({len(all_runs)})"
+    assert num_runs == ct_runs, f"ciphertext.txt ({len(ct_runs)}) != numeric transcriptions ({len(num_runs)})"
 
-    total = sum(len(r) for r in all_runs)
-    mapped = sum(1 for r in all_runs for t in r if t in key)
-    distinct = len({t for r in all_runs for t in r})
+    total = sum(len(r) for r in num_runs)
+    mapped = sum(1 for r in num_runs for t in r if t in key)
+    distinct = len({t for r in num_runs for t in r})
     decoded = []
     for tag, r in zip(tags, all_runs):
-        dec = ''.join(key.get(t, f'[{t}]') for t in r)
+        dec = ''.join(key.get(t, f'[{t}]') if t.isdigit() else t for t in r)
         decoded.append(dec)
         print(f"{tag} ({len(r):2d}): {dec}")
 
-    print(f"\nTotal: {len(all_runs)} runs, {total} groups, {distinct} distinct; letter-key mapped {mapped}/{total} ({mapped/total*100:.2f}%)")
+    print(f"\nTotal: {len(all_runs)} runs, {total} numeric groups, {distinct} distinct; letter-key mapped {mapped}/{total} ({mapped/total*100:.2f}%)")
     assert decoded == EXPECTED, f"Decoded mismatch:\n got: {decoded}\n exp: {EXPECTED}"
-    print("CHECK OK: all 22 runs (204/216 letter groups mapped; 12 tokens are 7 open nomenclator codewords).")
+    print("CHECK OK: all 22 runs (204/216 letter groups mapped; 12 tokens are 7 open nomenclator codewords; written 'y' in T2 R04 preserved).")
 
 
 if __name__ == '__main__':
