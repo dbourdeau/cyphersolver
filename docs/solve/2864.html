@@ -89,19 +89,20 @@ THE CIPHER
     - DARA record ES/FHB - CD/ALCORT/D/0086: https://dara.aragon.es/opac/app/item?i=764907
 
 WHAT IS KNOWN
-  Status: Online on DARA (images, CC BY-NC-SA 4.0). DARA: 'Documento cifrado', 1 hoja, language/script 'Escritura cifrada', subject 'Encriptacion'. The thumbnail shows about 28 lines of cipher signs edge to edge (viewed 15 Nov 2026); no clear text on the leaf and none filed beside it in the series.
+  Status: Online on DARA (images, CC BY-NC-SA 4.0). DARA: 'Documento cifrado', 1 hoja, language/script 'Escritura cifrada', subject 'Encriptacion'. The thumbnail shows about 28 lines of cipher signs edge to edge (viewed 15 Nov 2026); no clear text on the leaf and none filed beside it in the series. The letter and syllable table of issue #2953 (Lance Skarada) agrees with D/0040-0041 and D/0043-0045 of the same papers, which were deciphered at the time (targets/guastalla1683, PR #3266).
   Outcome so far: not yet attempted by the project
   Check first: Open the record's PDF on DARA; compare with the other 'Documentos cifrados' sheets (D/0042 is a key sheet of another system, mid-16th century, and is not the key to this sheet: checked by sign overlap on 18 Nov 2026, issue #779).
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/guastalla1683/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/guastalla1683/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/guastalla1683/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -141,7 +142,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/guastalla1683/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+2864&amp;target=catalogue+2864
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -159,10 +160,10 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>What is known</h2>
 
 
-<p><b>Status and prior art.</b> Online on DARA (images, CC BY-NC-SA 4.0). DARA: 'Documento cifrado', 1 hoja, language/script 'Escritura cifrada', subject 'Encriptacion'. The thumbnail shows about 28 lines of cipher signs edge to edge (viewed 15 Nov 2026); no clear text on the leaf and none filed beside it in the series.</p>
+<p><b>Status and prior art.</b> Online on DARA (images, CC BY-NC-SA 4.0). DARA: 'Documento cifrado', 1 hoja, language/script 'Escritura cifrada', subject 'Encriptacion'. The thumbnail shows about 28 lines of cipher signs edge to edge (viewed 15 Nov 2026); no clear text on the leaf and none filed beside it in the series. The letter and syllable table of issue #2953 (Lance Skarada) agrees with D/0040-0041 and D/0043-0045 of the same papers, which were deciphered at the time (targets/guastalla1683, PR #3266).</p>
 <p><b>Outcome so far.</b> Not yet attempted by the project.</p>
 <p><b>Check first.</b> Open the record's PDF on DARA; compare with the other 'Documentos cifrados' sheets (D/0042 is a key sheet of another system, mid-16th century, and is not the key to this sheet: checked by sign overlap on 18 Nov 2026, issue #779).</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/guastalla1683/NOTES.md" rel="noopener">targets/guastalla1683/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/guastalla1683" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -185,7 +186,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=d793d8d3"></script>
+<script src="catalogue-data.js?v=a82e807c"></script>
 <script src="site.js?v=24d6371d"></script>
 </body>
 </html>
