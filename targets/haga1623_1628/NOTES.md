@@ -87,6 +87,7 @@ a safe conduct through Buda, can now be identified from the contemporary Austria
   because of hindrances in France and England; the Caimacam gives (62) the conduct of the whole Hungarian border.
 - **3 Oct 1626 (4524)**: (62) sent 3,000 horse to Silesia to relieve Mansfeld; asks that the Turkish army winter on
   (43)'s soil and that (19) stop any imperial peace embassy.
+- **4544, clear copy:** neighbouring views opened on 23 December 2026 (6899_0026, 0027, 0032, 0033), none found. 0027 right is the clear beginning of the same dispatch; 0032-0033 are another letter, of 28 November 1627, and its duplicate.
 - **16 Nov 1627 (4544)**: Haga and the English ambassador (52) work to delay the ratification of the imperial peace;
   the emperor’s deputy István Balogh has had an audience with the sultan (1).
 - **27 Nov 1627 (below 4544)**: the British ambassador and Haga seek time for news from the grand vizier. Hussain Afendi attributes the need for peace on the Hungarian frontier to disorder and war in Asia. The king of Denmark has suspended the order to pay the prince of Transylvania until further notice.

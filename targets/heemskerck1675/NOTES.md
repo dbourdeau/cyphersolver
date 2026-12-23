@@ -10,7 +10,7 @@ The report sets out the allies' war plan for 1675: 155,000 men in five armies, t
 
 The Emperor's letter orders de Souches to send 8,000 men, mostly infantry, to Bournonville's weak corps on the Rhine, and to stay with the allies with the rest.
 
-Only the Graz letter has no known clear text; we found none, which does not prove that none exists. The key is not ours either: it comes from decipherments of the time in the same volume.
+Only the Graz letter has no known clear text; we found none, which does not prove that none exists. Neighbouring views opened on 23 December 2026: 0053, 0054, 0058 and 0059; none found. The key is not ours either: it comes from decipherments of the time in the same volume.
 
 ## The printed report
 
@@ -76,6 +76,8 @@ So the Graz letter speaks of the Elector of Brandenburg coming back to the side 
 The sheet says "2 october 1673". It must be 2 November. Heemskerck's letter to the Griffier, in clear in NL-HaNA 1.01.02 inv. 11671 (scans 0581-0582), is dated Graz, 2 November 1673, and tells the same things: the letters of Baron de Goes, the Rhine bridge near Bingen by letters of 25 October, the departure for Vienna.
 
 That letter is not a clear copy, but it covers the same ground: Goes, the Emperor's minister at the court of Brandenburg, hopes that the Elector will come back to the Emperor's side if subsidies can be found. This agrees with the glosses of inv. 275: 113 the Emperor, 121 the Elector of Brandenburg. Both codes stay holes in the count, which was made before.
+
+One detail does not fit well, and we leave it open: the neighbouring scans 0058-0059 hold the back of a letter endorsed at the time "uyt Graets, 2. October 1673", and a small note in clear signed by Heemskerck, dated Graz, 5 October 1673. If those dates are right, he was in Graz in early October too.
 
 ## Prior art, 23 December 2026
 
