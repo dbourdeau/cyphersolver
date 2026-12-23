@@ -16,7 +16,7 @@ Part of this code was already in print. Chiharu Inaba (2011, "Nichiro senso-chu 
 
 Five entries are in both sets, with the same meaning each time: `abubus` now, `andjali` reaching, `anglify` two, `ankyra` entering port, `halosel` also. This is the same book, and the structure is Tomokiyo's finding.
 
-Nothing on these files was found on 23 December 2026 in this repository, its issues and pull requests, or DECODE's public search. The HCPortal AI register has no record of it (searched in the review of #3350). It is not a commercial code: the entries are Japanese verb endings and particles in iroha order. No printed code book was opened to look for the source of the word list.
+Nothing on these files was found on 23 December 2026 in this repository, its issues and pull requests, or DECODE's public search. The HCPortal AI register has no record of it (searched in the review of #3350). It is not a commercial code: the entries are Japanese verb endings and particles in iroha order. To look for the source of the code words, both word lists were later compared with the machine-read text (OCR, Internet Archive) of six printed commercial codes, among them Lieber (1896), and of four Portuguese dictionaries (one volume only for two of them); the Berne Official Vocabulary itself was not found (`word-lists/NOTES.md`).
 
 ## The key
 
@@ -84,6 +84,38 @@ A second Claude agent copied the 64 added messages from the page list alone, wit
 - **How sure.** 94 of the 139 rulings are marked sure, 45 doubtful, mostly in the cursive Japanese.
 - **Effect on the keys.** Eighteen entries are spelled differently, three turned out to be misspellings of another entry, three are new, and 22 have a changed wording or meaning. Two of the new spellings, `given` "company" (was `gwien`) and `ceeltjes` (was `cultjes`), and the meaning of `peilstift` "go at once" (was "special mission") also fall better into the order of the book, which the reader did not know. Among the frozen entries only `exscind` changed: it loses the second wording that the first copy had added.
 - "Mr Perrone" in TK09 was removed from the code text: it stands only in the clear text above it. We checked this on the image ourselves.
+
+## Second test, on telegrams of 1898-1904 (23 December 2026): inconclusive
+
+The rule, the two keys, the 57 proposals and the program were hashed at 15:10 CET, before any image was opened. Then three series, each run once:
+
+- **Destroyers** (C11081493000), key 2: 8 of 9 entries (88.9 %), but only 3 of 50 telegrams carry enough key words.
+- **Shikishima** (C11081497200), key 2: 23 of 33 (69.7 %).
+- **Chefoo and Shanghai 1904** (C09050512500), key 1:
+  - 11 of 19 for the entries never tested;
+  - 21 of 37 for all entries.
+
+All figures are far above the 400 controls (best 2 to 8). None meets the bar (30 entries and 75 %). No proposal occurs in a telegram that the rule keeps; `trapacear` occurs in two that it leaves out, and both agree with its proposal ("for Port Said"). Nothing is added to the key.
+
+After the score, we found that the frozen `score.py` does not fold the old forms 收, 彈 and 轉, which touch four of the ten misses of the second series. Nothing is changed and no figure is re-declared. Details and limits are in `test-2/README.md`; the masking of the Japanese notes for the word copyist was partial.
+
+**Pages of the Kasuga volume that no file here cites.** These pages are marked in a survey of the volume as holding code words or work sheets:
+
+- C09020076100 p. 5 and 32-33 (code words) and p. 27-28 (work sheets);
+- C09020075600 p. 9 and 18-19, which are in a commercial code, not in these books.
+
+They were not opened for this check.
+
+## Third test, on longer telegrams of 1900 (23 December 2026): the second key is confirmed
+
+The second key was tried once more, on telegrams of the battleships Asahi and Shikishima chosen because they are longer (C11081497300, C11081503900, C11081504000, C11081504100). The rule was hashed before the images were opened, and the program ran once.
+
+- **41 of 45 entries (91.1 %) have the frozen meaning.** The bar was 30 entries and 75 %. Best of 200 shuffled keys: 6; best of 200 shifted keys: 4. Each of the two clear copies alone gives 41 of 45 as well.
+- **It is the third try for this key.** The first had nothing to count, and the second was inconclusive; those verdicts stand.
+- **Scope.** 45 of the 421 entries are tested here, 31 for the first time. Only 26 % of the words in these telegrams are in the key, so it does not read them. The first key was not tested again.
+- **Proposals.** Four were met: `apara` "almost" and `infortuna` サル stand at their place, `trapacear` differs by one particle, `desvao` does not fit. None is added to the key.
+
+This time the Japanese was covered and the covering checked before anyone copied the words, and the words were copied twice, blind. Details and limits: `test-3/README.md`.
 
 ## Not settled
 

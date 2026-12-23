@@ -1,0 +1,36 @@
+# coverage, order and spacing (spacing.py)
+book1 code lists united: 41.0% decoy 1.2% (185123 strings)
+book1 Portuguese dictionaries united: 17.1% decoy 3.4% (716160 strings)
+book1 all: 48.9% decoy 4.1% (874414 strings)
+book2 code lists united: 24.0% decoy 1.7% (185123 strings)
+book2 Portuguese dictionaries united: 86.7% decoy 9.0% (716160 strings)
+book2 all: 87.4% decoy 9.7% (874414 strings)
+
+book1 in liebersstandard00liebgoog: 260 of 893 found; list 75581 strings
+ coverage by initial (n words, share found): a:128:77% b:71:75% c:61:72% d:61:67% e:53:23% f:48:0% g:44:2% h:23:0% i:34:0% j:11:9% k:19:0% l:46:0% m:19:0% n:16:12% o:36:3% p:81:2% r:60:8% s:80:0%
+ gaps <=3: observed 0.050 ; random draws median 0.012, range 0.000-0.031
+ gaps <=10: observed 0.124 ; random draws median 0.039, range 0.012-0.062
+ median gap: observed 108.000 ; random draws median 194.000, range 159.000-234.000
+
+book2 in novodiccionariod00michuoft: 274 of 421 found; list 274198 strings
+ coverage by initial (n words, share found): a:77:60% b:19:68% c:62:68% d:31:81% e:43:70% f:18:61% i:30:70% m:30:57% o:15:67% p:31:68% r:22:59%
+ gaps <=3: observed 0.022 ; random draws median 0.004, range 0.000-0.022
+ gaps <=10: observed 0.066 ; random draws median 0.015, range 0.000-0.044
+ median gap: observed 242.000 ; random draws median 459.000, range 387.000-548.000
+
+# book 1 split a-d / e-t (ad.py)
+book1 a-d (321) in Lieber: 236 = 73.5%, decoy 0.6%
+book1 a-d (321) in all code lists: 255 = 79.4%, decoy 1.6%
+book1 a-d (321) in all Portuguese dict.: 56 = 17.4%, decoy 3.4%
+book1 a-d (321) in everything: 261 = 81.3%, decoy 4.4%
+book1 e-t (572) in Lieber: 24 = 4.2%, decoy 0.0%
+book1 e-t (572) in all code lists: 111 = 19.4%, decoy 1.2%
+book1 e-t (572) in all Portuguese dict.: 97 = 17.0%, decoy 3.1%
+book1 e-t (572) in everything: 176 = 30.8%, decoy 4.0%
+book2 (421) in Lieber: 38 = 9.0%, decoy 0.0%
+book2 (421) in all code lists: 101 = 24.0%, decoy 1.7%
+book2 (421) in all Portuguese dict.: 365 = 86.7%, decoy 9.0%
+book2 (421) in everything: 368 = 87.4%, decoy 9.7%
+
+# kana check (control.py)
+kana check: 43 of 48 fit; shuffled kana: median 3, max 10
