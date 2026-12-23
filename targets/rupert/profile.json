@@ -469,7 +469,8 @@
   {"date": "2026-12-15", "kind": "transcription", "what": "Checked both 1644 texts and all 33 printed groups against Warburton II 471 and III 29–30.", "result": "worked"},
   {"date": "2026-12-15", "kind": "sibling key", "what": "Applied the existing R8655 letter table and nulls, with a1 from Carte and Tomokiyo. Carte I 91, 94–95 gives 15 exact selected glosses in 18 after u/v folding.", "result": "worked"},
   {"date": "2026-12-15", "kind": "reading", "what": "Charles has AND GENERALL GORING. Digby has SIX DAYES, with the earlier cipher missing. Newby’s OR for k4 is marked as a possible transfer from X.c.125.", "result": "partial"},
-  {"date": "2026-12-15", "kind": "control", "what": "Whole homophone classes relabelled on the two printed runs separately. No refitting. The shared validator finds even the combined material too short.", "result": "partial"}
+  {"date": "2026-12-15", "kind": "control", "what": "Whole homophone classes relabelled on the two printed runs separately. No refitting. The shared validator finds even the combined material too short.", "result": "partial"},
+  {"date": "2026-12-23", "kind": "sibling key", "what": "MS. Carte 194 ff. 12v-13r, transcribed by Michael Webb (Bodleian Libraries): 80 of 80 letters and 10 of 10 nulls equal to key 118, with 206 words. Tried unchanged on the unread texts of 1643-1645 and three of 1646: no English. The registered test is void, one positive control missed its threshold. See carte194/README.md.", "result": "partial"}
  ],
  "outcome": {
   "method": "read with known key",
@@ -573,12 +574,12 @@
    {
     "item": "Charles I, 11 July 1644, group 422",
     "blocker": "open-codes",
-    "detail": "The W range ends here. No transcription of the entry or parallel gloss located."
+    "detail": "Not in MS. Carte 194, which has 421 Wilmot, Lord and next 425 your. Wilmot by a slip of one is a conjecture (carte194/README.md)."
    },
    {
     "item": "Digby, 27 October 1644, k4 and isolated e",
     "blocker": "open-codes",
-    "detail": "Newby gives k4 = or in X.c.125. The value on R8655 and the broken word before it are unverified."
+    "detail": "k4 = or in MS. Carte 194 and in Newby's table for X.c.125. The word before it is broken in the print."
    },
    {
     "item": "Digby, 27 October 1644, missing passages",
@@ -604,7 +605,8 @@
    {"who": "tomokiyo", "role": "key or decipherment used", "covers": "1644 letters", "note": "Identified the key family, a1 and the Carte parallel.", "source": "https://cryptiana.web.fc2.com/code/charlesi.htm"},
    {"who": "carte", "role": "key or decipherment used", "note": "Interlinear decipherment of Digby to Ormonde, including a1 = and.", "covers": "Key 118"},
    {"who": "warburton", "role": "transcription", "note": "Printed the cipher groups in the 1849 edition.", "covers": "1644 letters"},
-   {"who": "lois-newby", "role": "key or decipherment used", "note": "Published k4 = or for X.c.125. Marked as tentative here.", "covers": "Digby, 27 October 1644", "source": "https://www.folger.edu/blogs/collation/reconstructing-a-royalist-cipher-key/"}
+   {"who": "lois-newby", "role": "key or decipherment used", "note": "Published k4 = or for X.c.125. Marked as tentative here.", "covers": "Digby, 27 October 1644", "source": "https://www.folger.edu/blogs/collation/reconstructing-a-royalist-cipher-key/"},
+   {"who": "michael-webb", "role": "key or decipherment used", "note": "Transcribed the King's Cipher, MS. Carte 194 ff. 12v-13r, the same cipher as key 118 with its word list, and pointed out the Carte letters that go with it.", "covers": "Key 118, word list", "date": "2026-12-23"}
   ],
   "texts": [
    {

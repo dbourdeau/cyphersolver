@@ -340,3 +340,17 @@ uses `keys.py`, `test_letters.py`, `aaymeloglu_f10/key129.txt`) now writes:
 
 The f. 10 entry's note and summary, which still said "no key fits", now give the 14 Nov identification. No state,
 class or figure changed; Remaining gaps and Escalation stand as written.
+
+## 23 Dec 2026 - the word list of key 118, from MS. Carte 194
+
+Michael Webb (Bodleian Libraries) transcribed the "King's Cipher" of MS. Carte 194 ff. 12v-13r. It is key 118: 80 of 80 letters and 10 of 10
+nulls agree with `keys.py`, and it brings a word list of 206 entries, where this folder had only a1 and a proposal for k4. See [carte194/](carte194/README.md).
+
+- 421 = Wilmot, Lord. In the King's letter of 25 June 1644 (HMC, First Report, 1870, pp. 5-6) `k2 421` is therefore "on Wilmot", where the print has
+  "in l: will".
+- 422 (Charles I, 11 July 1644) is not in the table. Wilmot is a conjecture by a slip of one. Still a hole.
+- k4 = or (Digby, 27 October 1644) is now in a key of the time. The word before it is still broken.
+- Trevor, Maurice, 4703, 4704, R931 and Add MS 72438 ff. 9, 10, 104: no English with letters or words. The registered test is void because one
+  positive control missed its threshold, so the figures are descriptive.
+
+No reading, state or fraction in `profile.json` changes.
