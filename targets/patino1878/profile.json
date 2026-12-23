@@ -1,0 +1,234 @@
+{
+ "schema_version": 1,
+ "target": "patino1878",
+ "title": "Bruno Patiño, Morelia, to the Secretary of War, 9 and 10 April 1878: two code telegrams; 105 values of the code from his telegram of 11 April and its decipherment (catalogue 11483) [decoded, not read; no held-out test, key proposed, not validated]",
+ "documents": [
+  {
+   "id": "9920-5",
+   "read": "not read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9920, PDF p. 5-6",
+   "date": "10 Apr 1878",
+   "year": 1878,
+   "country": "Mexico",
+   "route": "Bruno Patiño (Morelia) -> Secretary of War (Mexico City)",
+   "places": {
+    "from": "Morelia",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment filed. The key comes from the telegram of 11 April 1878 (PDF p. 4) and its decipherment of the time (PDF p. 2)."
+   },
+   "length": {
+    "tokens": 71,
+    "distinct": 55,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_9920-5.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9920.pdf#page=5",
+    "image_quality": "good",
+    "notes": "Transcribed by a Claude agent (Opus 5.6) from the PDF images, then by another agent, blind; compared. No person has checked it."
+   }
+  },
+  {
+   "id": "9920-9",
+   "read": "not read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9920, PDF p. 9",
+   "date": "9 Apr 1878",
+   "year": 1878,
+   "country": "Mexico",
+   "route": "Bruno Patiño (Morelia) -> Secretary of War (Mexico City)",
+   "places": {
+    "from": "Morelia",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment filed. The key comes from the telegram of 11 April 1878 (PDF p. 4) and its decipherment of the time (PDF p. 2)."
+   },
+   "length": {
+    "tokens": 24,
+    "distinct": 21,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_9920-9.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9920.pdf#page=9",
+    "image_quality": "good",
+    "notes": "Transcribed by a Claude agent (Opus 5.6) from the PDF images, then by another agent, blind; compared. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "syllabic"
+  ],
+  "summary": "Numerical code: about 1-319 letters and syllables in alphabetical order, about 400-6700 words in alphabetical order, 7000s places and persons, 8300s numbers (8337 = 100, 8338 = 200, 8339 = 300), 8400s days. A small number with \"cs\" after a word gives the verb ending, \"qs qs\" the plural.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 159,
+  "diacritics": {
+   "used": true,
+   "note": "Small c^s after a number from 1 to 85: verb ending; q^s q^s: plural."
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 105,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names",
+    "places"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "before attempt",
+   "used": true,
+   "where": "The decipherment of the time of the telegram of 11 April 1878 is on PDF p. 2 of the same file (noted in the catalogue entry); it gave the key. None filed for 9 and 10 April. Repository (main c2583d09dda, open pull requests, issues, contributor branches, 22 Dec 2026): nothing on Patiño 1878. Live DECODE, HCPortal and the thematic pages of Cryptiana not searched."
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout directed the work; Claude agents (Opus 5.6) transcribed, aligned and wrote it up. No person has read the images or the texts.",
+  "tools": [
+   "scripts/build.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching",
+    "manual reconstruction"
+   ],
+   "what": "The 178 numbers of 11 April aligned word by word with the decipherment of the time (pair_alignment.tsv): 105 values, none in conflict.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "In numerical order, the 57 word values between 400 and 6400 are in perfect alphabetical order (every pair; best of 5,000 random orders 0.689), and the 38 syllable values between 30 and 319 in 99.9% of the pairs (best 0.705). Not pre-registered.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "what": "Applied to the two telegrams without a decipherment: 29 of 71 numbers (10 April) and 8 of 24 (9 April) have a value. Not enough for sentences.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "validation": {
+   "date": "2026-12-22",
+   "verdict": "underdetermined",
+   "notes": "No held-out measurement: only one pair, and the two other telegrams have too few known values. In numerical order, the 57 word values between 400 and 6400 are in perfect alphabetical order (every pair; best of 5,000 random orders 0.689), and the 38 syllable values between 30 and 319 in 99.9% of the pairs (best 0.705)."
+  },
+  "verification": [
+   "contemporary decipherment",
+   "statistical test"
+  ],
+  "method": "key recovered based on adjacent plaintext",
+  "key": "partial",
+  "method_basis": "Alignment of the telegram of 11 April 1878 with its decipherment of the time in the same file.",
+  "contribution": [
+   "transcription"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 11483 (vetting of 21 Dec 2026), which also names the pair on PDF p. 2 and 4.",
+    "date": "2026-12-21"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Decipherment of the time of the telegram of 11 April 1878 (PDF p. 2). Image not reproduced.",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9920.pdf#page=2"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "Transcription, and code values (proposed, not validated) taken from the pair, with Claude agents (Opus 5.6).",
+    "date": "2026-12-22"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "42 of 71 numbers of 10 April and 16 of 24 of 9 April",
+    "blocker": "open-codes",
+    "detail": "Words that do not occur in the telegram of 11 April. Deciphered Patiño telegrams of September 1878 (exp. 11958, named in the catalogue entry) should give more; not used here."
+   },
+   {
+    "item": "7901, 6631, 5599, 83 in the telegram of 11 April",
+    "blocker": "workable",
+    "detail": "Underlined in pencil in 1878; slips of the sender or numbers the clerk could not read."
+   }
+  ],
+  "notes": "No held-out test. Key proposed, not validated. Key only: decoded, not read. 37 of 95 numbers of the two telegrams have a value.",
+  "fraction_read": 0.389,
+  "fraction_read_unit": "tokens",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "Numbers with a value in key.tsv, both telegrams.",
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "9920-5",
+    "label": "10 April 1878: General Franco and an officer (partial decode)",
+    "transcription": "transcription_9920-5.txt",
+    "decryption": "texts/decryption_9920-5.txt",
+    "language": "es",
+    "summary": "Partial decode: names a prefect, General Franco and an officer. 29 of 71 numbers have a value.",
+    "state": "decoded, not read"
+   },
+   {
+    "doc": "9920-9",
+    "label": "9 April 1878: a prefect, Franco (partial decode)",
+    "transcription": "transcription_9920-9.txt",
+    "decryption": "texts/decryption_9920-9.txt",
+    "language": "es",
+    "summary": "Partial decode: names a prefect and Franco. 8 of 24 numbers have a value.",
+    "state": "decoded, not read"
+   }
+  ]
+ }
+}
