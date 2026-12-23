@@ -10003,6 +10003,15 @@
    "by": "cyphersolver, from plaintexts printed by Wattenbach (1869) and the Heidelberg catalogue (2014)",
    "year": 1426,
    "note": "targets/heidelberg597/texts/key.md. A similar table was posted online by \"Davidsch\" in 2018, not used."
+  },
+  {
+   "id": "k-ljs456",
+   "label": "The 29-sign alphabet of Penn LJS 456 (one sign per Arabic letter, plus lām-alif)",
+   "kind": "rebuilt here",
+   "by": "Daniel Bourdeau, with Claude",
+   "year": 1394,
+   "found": 2026,
+   "note": "Simple substitution: 29 invented shapes, one for each of the 28 Arabic letters and one for the lām-alif ligature. No homophones, nulls or code groups. Rebuilt by matching the ciphertext against the printed Hebrew and Latin versions of the Sirr al-asrār, starting from the red heading ‘ilm al-‘ulūm on p. 197. No key for the alphabet survives in the manuscript or anywhere else. targets/ljs456/key.json."
   }
  ],
  "links": [
@@ -16815,6 +16824,12 @@
    "target": "heidelberg597",
    "how": "rebuilt from",
    "note": "invocation f. 6v; then applied to the box on f. 7r"
+  },
+  {
+   "key": "k-ljs456",
+   "target": "ljs456",
+   "how": "rebuilt from",
+   "note": "Rebuilt from these seven pages against the printed editions; all 29 signs fixed, 485 of 498 words read."
   }
  ],
  "sources": [
@@ -19975,6 +19990,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-cpg597-keyb"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-ljs456"
   }
  ],
  "unlinked": {
