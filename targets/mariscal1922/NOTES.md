@@ -26,18 +26,31 @@ The keys were frozen before the later pages were downloaded. DCXXI.10.962.1 and 
 - No person has checked the transcription or the reading. All readers are the same model.
 - Hashes were made on our own machine; there is no outside timestamp.
 
+## Period decipherments found at the write-up (23 Dec 2026)
+Two of the letters have a third image in the viewer, a sheet of the time with the cipher runs in clear. The first version of these notes had missed both.
+- DCXXI.10.1020.2, [image 3](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/10/1020/2/DCXXI.10.1020.2.0003.jpg): a typed slip that gives the runs in order, from *Sanchez*, *Orizaba*, *Felipe*, *Willie*, *Del cambio de Gobierno en Oaxaca* to *amigos*, *nombramiento*. It agrees with the key A = 9 run by run, writes out what the cipher shortens (*sec*, *gral*, *don vic*), and confirms *Orizaba*, *Willy*, *Oaxaca*, *nombrado Vasconcelos Gobernador*, *consejero* and *Estado*, which are holes in our count.
+- DCXXI.10.962.1, [image 3](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/10/962/1/DCXXI.10.962.1.0003.jpg): a handwritten list of the runs. It agrees with the key A = 17 and confirms *Gálvez*, *principios*, *mover* and *cabezas*.
+
+So these two letters were deciphered at the time. The keys were found from the numbers, without the sheets. The counts and the states above are left as they were reviewed: a hole confirmed by a sheet still counts as a hole.
+
+## Transcription doubts
+- `5` (DCXXI.10.1020.2, p1.01, last sign) - read: 5 = z, *Sánchez*; checked: image, decode, transcription; inked over by hand, the typed slip of the time has *Sanchez*
+- `22` (DCXXI.10.1020.2, p1.15, fourth sign) - read: 22 = o, *nombramiento*; checked: image, decode, transcription; second figure almost gone, the typed slip has *el nombramiento*
+- `16` (DCXXI.10.962.1, p2.04, seventh sign) - read: 16 = z, *infeliz*; checked: image, decode; the torn edge cuts the last figure, the sheet of the time has *infeliz*
+- `23` (DCXXI.5.502.2, p2.05, first sign) - read: 23 = v, *VV* for W; checked: image, decode; second figure overtyped, the pencil note beside it has *W y L*
+
 ## Remaining gaps
-- DCXXI.10.1020.2 and 10.1026.1 - blocker: too-short; 18 signs, or none, left to test the key
+- DCXXI.10.1020.2 and 10.1026.1 - blocker: too-short; 18 signs, or none, left to test the key. DCXXI.10.1020.2 now has the typed slip of the time, which agrees; its state is for the reviewers
 - principior, galve, ton, move, cbezas (DCXXI.10.962.1), coronl piniro (5.502.2) - blocker: no-key-material; the typist's slips, a sign missing or wrong in the cipher itself
 - DVF (DCXXI.5.502.2, p1.05) - blocker: no-key-material; initials, not resolved
 
 ## Escalation
-- [ ] siblings: DCXXI.4.430.1, Mariscal, 29 March 1922, "en clave" in its CEHM record, not opened
-- [x] clear-pages: all pages of the four letters opened; no clear copy, only the pencil notes on DCXXI.5.502.2 and faint pencil letters over the first run of 10.1026.1
+- [x] siblings: DCXXI.4.430.1, Mariscal, 29 March 1922, opened at the write-up: three pages, about 35 short runs of the same design. By eye they give words with A = 11 (*Juchitán*, *Guatemala*, *Aquileo Juárez*). Not transcribed and not tested, so not counted here: a lead for a fifth letter
+- [x] clear-pages: all images of the four letters opened. DCXXI.10.1020.2 and 10.962.1 each have a period decipherment as third image (see above); DCXXI.5.502.2 has pencil notes, 10.1026.1 faint pencil letters over the first run
 - [x] known-keys: every starting number of the 24-, 25- and 27-letter alphabets, and every other key of this pull request, was tried on each letter: the key given scores best each time (made after the fact).
 - [x] print: this repository, its pull requests and issues, the DECODE list, two pages of Cryptiana and two web searches: nothing. HCPortal and Narváez's book of 2019 were not checked
 - [n/a] key-rebuild: every number that occurs has a value
-- [ ] retry: the holes were not looked at again on the scans in this round
+- [x] retry: the holes of DCXXI.10.962.1 and 5.502.2 looked at again on the scans at the write-up: the numbers are as transcribed, the slips are the typist's. DVF stays open; a pencil note beside it has the same three letters
 - [n/a] physical: the public scans are legible throughout
 
 ## Prior work

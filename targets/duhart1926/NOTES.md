@@ -1,6 +1,6 @@
 # duhart1926: Pedro Duhart to the Félix Díaz circle, two letters, 1926 and 1927
 
-Status: read in part. 145 of 164 cipher words are clean. **There was no frozen held-out test**; the key of one letter reads the other, checked after the fact.
+Status: read in part, open avenues. 145 of 164 cipher words are clean. **There was no frozen held-out test**; the key of one letter reads the other, checked after the fact.
 
 CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz). Typed letters from Brooklyn, with long runs of cipher letters between clear words.
 
@@ -23,17 +23,26 @@ The key of the letter of 1927, applied unchanged to the 549 signs of the letter 
 - No person has checked the transcription or the reading. All readers are the same model.
 - Hashes were made on our own machine; there is no outside timestamp.
 
+## Write-up check (23 Dec 2026)
+Page 1 of both letters was opened again and the holes compared with the scan: the cipher letters are as transcribed. Three holes of the letter of 1926 are no slips. A *y* that the transcription leaves out as a clear word belongs to the cipher: "gurplixr y" is *grupos muy*, and "xt y al ubzt" is *Maytorena*. They are not added to the count.
+
+## Transcription doubts
+- `j` (DCXXI.13.1259.2, p1.02, gurploji) - read: hole, *las*; checked: image, decode; j and t typed one over the other, t gives *las*
+- `e` (DCXXI.13.1259.2, p1.05, qrbbebz) - read: e = b, *que encabece* with a slip; checked: image, decode; half in red ribbon and smudged
+- `e` (DCXXI.13.1259.2, p1.07, itebuis) - read: e = b, *saber*; checked: image, decode; c is not excluded by the shape, the word decides
+- `T` (DCXXI.14.1412.2, p1.01, STZT) - read: T = a, *García Naranjo*; checked: image, decode; overtyped, the same name is typed clean in the letter of 1926
+
 ## Remaining gaps
-- frozen held-out test - blocker: workable; another Duhart letter of 1926-27 with cipher would do
+- frozen held-out test - blocker: workable; another Duhart letter of 1926-27 with cipher would do; none is known so far
 - 19 words (14 in the letter of 1926, 5 in that of 1927) - blocker: no-key-material; the typist's slips
 
 ## Escalation
-- [ ] siblings: DCXXI.15.1489.1, by Félix Díaz, names Duhart in its CEHM record, "en clave"; not opened
+- [x] siblings: DCXXI.15.1489.1, by Félix Díaz, 29 September 1927, opened at the write-up: a list of cover names in clear, no cipher. `cehm_hits.json` has no other letter by Duhart than DCXXI.3.231.1 (duhart1921) and these two
 - [x] clear-pages: all pages opened; page 2 of DCXXI.14.1412.2 is in clear and is not a decipherment
 - [x] known-keys: the pairs of duhart1921 and pacheco1926 do not fit
 - [x] print: this repository, its pull requests and issues, the DECODE list, two pages of Cryptiana and two web searches: nothing. HCPortal and Narváez's book of 2019 were not checked
 - [n/a] key-rebuild: every letter that occurs has a value
-- [ ] retry: not done
+- [x] retry: done on the scans at the write-up, see above
 - [n/a] physical: the public scans are legible throughout
 
 ## Prior work

@@ -49,7 +49,7 @@ Two independent blind AI vision passes transcribed `p. 109` and `p. 114`, and **
 - `p. 114` (`27`, `57`, `51` in *Palomas* and *no*) - read: `27` (`a`), `57` (`m`), `51` (`n`); checked: image (300 DPI `p. 114`), decode, transcription; the telegraphist crosses every `7` (`7.`, `27.`, `57.`), clearly distinguishing crossed `27` and `57` from uncrossed `51` (which matches `41` and `21`), eliminating spurious code `54` and proving `tenemos` on `p. 109` has no slip.
 - `p. 100` (`el` after `41.` in `hoy [13 29 6 31 7 22 27 41] el [15 8 9 24 25 27 8 13 21] das`) - read: ink looks like `el` (likely cursive `en` for *tarde sal-en tres parti-das*); checked: image (300 DPI `p. 100`), decode; all 17 cipher groups and their pencil glosses (`t a r d e s a l` and `t r e s p a r t i`) are unambiguous.
 - `125` (`p. 109`, line 6, right margin after `20-`) - read: 125 (unmapped merged telegraph group for `s`+`p` in *tenemos por*); checked: image, decode, transcription; ink clearly shows `20-125.` with no separator inside `125`, matching `25=p` of *por* merged with a corrupted/truncated `s` token.
-- `18`/`20` (`p. 114`, header day `el __ de Julio`) - read: 18 or 20; checked: image, transcription; heavily inked over the printed form line (`JUL 21 1908` reception stamp at bottom).
+- `18`/`20` (`p. 114`, header day `el __ de Julio`) - read: 18 or 20; checked: image, decode (not a cipher group: the day is part of the printed form, so the key says nothing), transcription; heavily inked over the printed form line (`JUL 21 1908` reception stamp at bottom).
 
 ## Remaining gaps
 

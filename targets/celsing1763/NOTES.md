@@ -1,6 +1,6 @@
 # Gustaf Celsing (Constantinople) to Stockholm, 1763: an unspaced four-digit code with one-digit nulls, glossed in Stockholm (Riksarkivet R0003897)
 
-Status: read (every page worked carries the contemporary Stockholm interlinear decipherment; the 420/438-code key rebuilt from 22 glossed pages passed two frozen blind holdouts on N:o 3 and bare Duplicat 0041L and independently recovered 8 words skipped by the 1763 clerk on 0017L)
+Status: read (every page worked carries the contemporary Stockholm interlinear decipherment; the 420/438-code key rebuilt from 22 glossed pages passed two frozen blind holdouts on N:o 3 and bare Duplicat 0041L)
 
 Stockholm, Riksarkivet, *Diplomatica Turcica*, Kommissionssekreteraren (from 1747 resident, from 1750 envoy) Gustaf
 Celsing, SE/RA/2119/2119.1/I/11/43 (1763), image series R0003897, 217 images (manifest
@@ -120,8 +120,8 @@ Contributed by William L. L. Williams V (GitHub willwilliams111), with Google Ge
 
 Compiled clean prose readings and full English translations for all worked pages while keeping every frozen verification file under `verification/` untouched:
 
-- `reading_seven_pages.md` & `translation_seven_pages_en.md`: all 7 pages of `despatches_1763_seven_pages` (`00009L`, `00009R`, `00177`, `00183`, `00186`, `00189`, and French `00190`; 630/630 words from the contemporary Stockholm interlinear glosses in `replay/decryption.txt`).
-- `reading_0016_0017.md` & `translation_0016_0017_en.md`: Dispatch N:o 3 (`0016-0017R`; 260 words total: 252 words from the contemporary gloss `verification/holdout_reference_0016_0017.txt` plus the 8 words skipped by the 1763 Stockholm clerk on `0017L` — *Wienska Hofwet framdeles kan åstundas och begäras, eller* — independently recovered by the frozen RFC 3161 blind decode `decryption_0016_0017.txt`), plus bare Duplicat `0041L` / glossed twin `0038L` (94 words). Total across all worked pages: 984 words (`630 + 260 + 94`).
+- `reading_seven_pages.md` & `translation_seven_pages_en.md`: all 7 pages of `despatches_1763_seven_pages` (`00009L`, `00009R`, `00177`, `00183`, `00186`, `00189`, and French `00190`; 613/613 words from the contemporary Stockholm interlinear glosses in `replay/decryption.txt`).
+- `reading_0016_0017.md` & `translation_0016_0017_en.md`: Dispatch N:o 3 (`0016-0017R`; 260 words total: 252 words from the contemporary gloss `verification/holdout_reference_0016_0017.txt` plus 8 words that this file leaves out, *Wienska Hofwet framdeles kan åstundas och begäras, eller*. Corrected 23 Dec 2026: the clerk did not skip them. They stand at the top of `0017R` on the scan and in both blind readers' files, and belong to the last two digit rows of `0017L`; the frozen decode has them too), plus bare Duplicat `0041L` / glossed twin `0038L` (94 words). Total across all worked pages: 967 words (`613 + 260 + 94`; corrected at the write-up, 23 Dec 2026: the earlier 630 and 984 counted words cut at a line end twice).
 - `first_break` stays `false` because contemporary Stockholm interlinear decipherments exist for every page worked; `reading_review` is omitted for maintainer review.
 
 ## Prior art and overlap
@@ -160,11 +160,11 @@ Compiled clean prose readings and full English translations for all worked pages
 
 ## Transcription doubts
 
-- the two digits where his readers disagreed (00009 left and right; resolved by him at 6x zoom) - read: as in corpus D;
-  checked: not checked here
-- 00177 rows 1-2, 00189 rows 2-3 - read: as in corpus D; checked: image (11 Dec 2026), agree digit for digit
-- 0041L rows 1-3 and 9-12 - read: as in blind_bare_0041L.txt; checked: image (13 Dec 2026), agree digit for digit
-- the other rows - not checked here
+- the two digits where his readers disagreed (00009 left and right; resolved by him at 6x zoom) - read: as in corpus D; checked: image (contributor, 6x zoom), decode (both are training pages, aligned with their gloss); not looked at again here
+- 00177 rows 1-2, 00189 rows 2-3 - read: as in corpus D; checked: image (11 Dec 2026, 00177 rows 1-3 again on 23 Dec 2026), decode (key v2 gives the words of the gloss), agree digit for digit
+- 0041L rows 1-3 and 9-12 - read: as in blind_bare_0041L.txt; checked: image (13 Dec 2026), decode (`verify_replay_v3.py`), agree digit for digit
+
+The other rows were not checked here.
 
 ## Credits
 

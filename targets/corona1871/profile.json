@@ -20,10 +20,10 @@
         ]
       },
       "length": {
-        "tokens": 91,
-        "distinct": 33,
+        "tokens": 89,
+        "distinct": 30,
         "unit": "code groups",
-        "measured": false,
+        "measured": true,
         "file": "texts/T1_transcription.txt"
       },
       "transcription": {
@@ -53,10 +53,10 @@
         ]
       },
       "length": {
-        "tokens": 49,
-        "distinct": 25,
+        "tokens": 51,
+        "distinct": 23,
         "unit": "code groups",
-        "measured": false,
+        "measured": true,
         "file": "texts/T2_transcription.txt"
       },
       "transcription": {
@@ -87,9 +87,9 @@
       },
       "length": {
         "tokens": 76,
-        "distinct": 31,
+        "distinct": 34,
         "unit": "code groups",
-        "measured": false,
+        "measured": true,
         "file": "texts/T3_transcription.txt"
       },
       "transcription": {
@@ -179,9 +179,10 @@
       "kind": "verification",
       "what": "Restored written 'y' in T2 R04 (28 - y - 10 - 7 - 41 - 2 - 36), noted overwritten 'S. - E/8 - 36', set T2 to read in part, recounted strictly in cipher words (28/48 = 58.3% exact unbracketed: T1 12/22 [13/22 incl. ausiliar], T2 5/8, T3 11/18), bracketed corrected letters in all three readings, and tested Corona's key on D. Corella (exp. 10846 pp. 25-26, 5 Jan 1872), confirming Corella uses a different key (1..29).",
       "result": "worked"
-    }
-  ],
-  "outcome": {
+    },
+    {"date": "2026-12-23", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 204 tokens, 34 types, es-modern order 4: reading -2.189 per letter; random keys -5.82 (z 7.0); key annealed onto shuffled ciphertext best -2.88 (mean -3.058, z 6.3); annealer on the real text -2.97. Verdict: pass.", "result": "worked"}
+   ],
+  "outcome": {"validation": {"date": "2026-12-23", "model": "es-modern", "file": "validation.tsv", "tokens": 204, "types": 34, "tokens_per_type": 6.0, "score": -2.189, "nulls": {"random keys": {"n": 200, "mean": -5.82, "sd": 0.517, "max": -4.638, "z": 7.0, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.058, "sd": 0.138, "max": -2.88, "z": 6.3, "p": 0.1429}}, "power": -2.97, "verdict": "pass", "notes": "claimed per-occurrence score -2.189; polyphony 0.0; 12 unread tokens left out; annealer on the real text from random keys reached -2.97"}, 
     "class": "read in part",
     "key": "partial",
     "method": "key recovered from ciphertext-only",
@@ -190,10 +191,7 @@
       "transcription",
       "key recovered"
     ],
-    "verification": [
-      "matched control",
-      "historical consistency"
-    ],
+    "verification": ["matched control", "historical consistency", "statistical test"],
     "provenance": "contributed",
     "first_break": true,
     "fraction_read": 0.583,
@@ -204,6 +202,7 @@
     "texts": [
       {
         "doc": "T1",
+        "summary": "Corona can help [80] at once with six hundred [143], but their officer could not make good use of the resources of [184] and [193]. If he marches himself he can, and he would then have to fortify [173]. He asks for corps three and eleven of [142]. 12 of 22 cipher words.",
         "state": "read in part",
         "transcription": "texts/T1_transcription.txt",
         "decryption": "texts/T1_decryption.txt",
@@ -220,6 +219,7 @@
       },
       {
         "doc": "T2",
+        "summary": "To make the fifteen-adarme rifles serviceable, the springs must be tempered and the muzzle ferrule soldered with copper, because it comes off when they are fired. 5 of 8 cipher words; the other three have a slip.",
         "state": "read in part",
         "transcription": "texts/T2_transcription.txt",
         "decryption": "texts/T2_decryption.txt",
@@ -236,6 +236,7 @@
       },
       {
         "doc": "T3",
+        "summary": "From [184] Corona hears that scattered men are coming in, that Ochoa is marching back to [184], and that Guerra's force has been badly dispersed. 11 of 18 cipher words.",
         "state": "read in part",
         "transcription": "texts/T3_transcription.txt",
         "decryption": "texts/T3_decryption.txt",

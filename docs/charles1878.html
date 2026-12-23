@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>General Hipólito Charles to the Minister of War, Saltillo, 6 April 1878</title>
+<meta name="description" content="One telegram in two copies, in odd numbers for letters: Pedro Martínez seems to feel unsafe at his hacienda. 79 of 98 cipher words over the two copies, with a key taken from another telegram and its clear text.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+<div class="cipherstrip" translate="no">11.15.11.13.39 &middot; 17.19 &middot; 47.11.13.19.45 &middot; 41.39.45<br>acabo de saber por<br>11 = a &middot; 13 = b &middot; 15 = c &middot; 17 = d &middot; 19 = e</div>
+<p class="kicker">Saltillo &rarr; Mexico City &middot; odd numbers for letters &middot; 6 April 1878</p>
+<h1>General Charles to the Minister of War, 6 April 1878</h1>
+<p class="sub">A general reports that Pedro Mart&iacute;nez seems to feel unsafe on his own estate, and suggests a political remedy for the unrest in the sierra.</p>
+<p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key from external plaintext &middot; partial &middot; 79 of 98 cipher words</span></p>
+<dl>
+<dt>The telegram</dt><dd>One telegram from General Hip&oacute;lito Charles, Saltillo, to the Minister of War in Mexico City, 6 April 1878. It is filed in two copies, received on 9 April at 7.35 and 9.40 in the evening.</dd>
+<dt>Where</dt><dd>Archive of the Secretar&iacute;a de la Defensa Nacional, Mexico City, Operaciones Militares, XI/481.4/9923, <a href="https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9923.pdf#page=2" rel="noopener">p. 2</a> and <a href="https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9923.pdf#page=3" rel="noopener">p. 3</a> of the scan at Mem&oacute;rica. No DECODE record was found.</dd>
+<dt>The cipher</dt><dd>The odd numbers from 11 to 59 are the alphabet in order: 11 <i>a</i>, 13 <i>b</i>, 15 <i>c</i>, up to 59 <i>z</i>. 210 numbers in each copy.</dd>
+<dt>How it was deciphered</dt><dd>From a telegram of 4 May 1878 in the same file, which the Ministry wrote out in clear. The rule had been noticed two days before.</dd>
+<dt>What it says</dt><dd>Pedro Mart&iacute;nez is at his hacienda and goes out every night. A political measure could calm the sierra.</dd>
+<dt>Still open</dt><dd>The words after &ldquo;an escort&rdquo;, and some words with one wrong number.</dd>
+<dt>Credit</dt><dd>Brice Dudout, with Claude agents: transcription, full key, test and reading (<a href="https://github.com/dbourdeau/cyphersolver/pull/3328" rel="noopener">pull request #3328</a>). Daniel Bourdeau: the telegrams, the rule and the first words.</dd>
+</dl>
+</div>
+
+<h2 id="telegram"><span class="num">01</span> What it says</h2>
+<figure class="creveal" data-src="reveal/charles1878.json"></figure>
+<p>The first copy; [?word] is a word that is not sure. Only <i>persona fidedigna que</i> is in clear.</p>
+<blockquote lang="es" translate="no"><p>Acabo de saber por persona fidedigna que Pedro Mart&iacute;nez est&aacute; en su hacienda, y aunque tiene mozos, una [?escolta] [?de se cree sin] garant&iacute;as, y sale todas las noches al [?campo]. [?Manifestado] que se le oprime. Si se dicta una medida pol&iacute;tica podr&aacute; remediarse el [?malestar] que se siente en la [?sierra].</p></blockquote>
+<blockquote><p>I have just learned from a trustworthy person that Pedro Mart&iacute;nez is at his hacienda, and although he has servants, an [?escort] [?of believes himself without] guarantees, and he goes out every night to the [?country]. [?Declared] that he is being oppressed. If a political measure is taken, the [?unrest] that is felt in the [?sierra] can be remedied.</p></blockquote>
+<p>The Ministry answered on 10 April, on the same sheet, that the means he proposes is already being tried.</p>
+<p>A printed letter seems to concern the same man. On 11 April 1878 General Francisco Naranjo wrote to Porfirio D&iacute;az from Monterrey that General Pedro Mart&iacute;nez had been given every guarantee, yet was conspiring. He also advised against changing the <i>jefe pol&iacute;tico</i>, the district head, of the sierra. Charles&rsquo;s own telegram of 4 May, in the clear text made by the Ministry, speaks again of countering Pedro Mart&iacute;nez in the sierra &ldquo;by political means&rdquo;. Naranjo&rsquo;s own <a href="trevino1878.html">cipher telegrams of that spring</a> are in a different cipher.</p>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<p>Daniel Bourdeau&rsquo;s search of the file on 21 December 2026 had noticed the rule and the opening words. The full list was then written out from the telegram of 4 May and its clear text. That gave 22 letters. The numbers 29, 37 and 55 did not occur there, and have no value in the key.</p>
+
+<h2 id="checks"><span class="num">03</span> How sure it is</h2>
+<table>
+<tr><th>Copy</th><th>Numbers</th><th>Cipher words</th><th>Sure</th></tr>
+<tr><td>First, p. 2</td><td>210</td><td>49</td><td>40</td></tr>
+<tr><td>Second, p. 3</td><td>210</td><td>49</td><td>39</td></tr>
+</table>
+<ul>
+<li>The two rows are the same message, so 98 counts every word twice.</li>
+<li>The key was tried on a telegram of 5 July 1878 whose clear text had not been opened. It gave 90.8% of the letters on 109 numbers; the best of 200 shuffled keys gave 41.3%, and the bar was 85%. The order of the steps rests on the contributor&rsquo;s own files. The rule was already known, so the test confirms it.</li>
+<li>Two AI readers agree on all 420 numbers, and in the project&rsquo;s review an AI agent compared both sheets with the scan. No person has checked them.</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> What remains open</h2>
+<ul>
+<li><i>de se cree sin</i>: the numbers give <i>de secresn</i>. Both copies have the same numbers, and a clerk underlined them on the first. The mistake was in the text as sent from Saltillo.</li>
+<li><i>manifestado</i>: the numbers give <i>hanifestado</i>, also underlined. It may be <i>ha manifestado</i>.</li>
+<li><i>escolta</i> and <i>campo</i> have 29 where the sense wants <i>o</i>, and <i>sierra</i> has one letter too few.</li>
+</ul>
+<p>Where the two copies differ, in three numbers, each has the right one where the other slips. The scan is linked and not shown: the file is marked for non-commercial educational use.</p>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>SEDENA, Archivo Hist&oacute;rico, Operaciones Militares, XI/481.4/9923, PDF <a href="https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9923.pdf#page=2" rel="noopener">p. 2</a> and <a href="https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9923.pdf#page=3" rel="noopener">p. 3</a>, Mem&oacute;rica M&eacute;xico.</li>
+<li>Naranjo to D&iacute;az, 11 April 1878: <i>Archivo del General Porfirio D&iacute;az</i>, vol. XXIX, pp. 33&ndash;34 (<a href="https://historicas.unam.mx/publicaciones/publicadigital/libros/archivo/diaz29.html" rel="noopener">UNAM</a>).</li>
+<li>Transcription, key, test and reading: Brice Dudout, with Claude Opus 5.6 agents, <a href="https://github.com/dbourdeau/cyphersolver/pull/3328" rel="noopener">pull request #3328</a>.</li>
+</ul>
+<p class="muted">The transcriptions, the key, the readings and the notes are in <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/charles1878">targets/charles1878</a>.</p>
+</main>
+<!-- site:footer -->
+</body></html>

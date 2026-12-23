@@ -22,12 +22,20 @@ The key of DCXXI.8.824.2 was frozen before its page 2 was downloaded, and passed
 - No person has checked the transcription or the reading. All readers are the same model.
 - Hashes were made on our own machine; there is no outside timestamp.
 
+## Write-up check (23 Dec 2026)
+The scans of DCXXI.8.824.2 were opened again for the write-up. The viewer has a third image: page 2 once more, turned on its side, not another page. The letter is handwritten. It was written in Mexico City ("me encuentro aqui en México", "esta capital"), two days before the return to Orizaba. The signs of DCXXI.9.919.1 were not compared again.
+
+## Transcription doubts
+- `20` (DCXXI.8.824.2, p1.06, first sign) - read: 20 = z, *Zacatecas*; checked: image, decode, transcription; the 0 is blotted, the second copy agrees
+- `24` (DCXXI.8.824.2, p2.02, first sign) - read: 24 = d, *Doctor*; checked: image, decode, transcription; written over a capital D
+- `10` (DCXXI.8.824.2, p2.02, last sign) - read: 10 = o, *Castillo*; checked: image, decode, transcription; the 0 is written over another figure
+
 ## Remaining gaps
 - none: every cipher word is read
 
 ## Escalation
 - [x] siblings: no other letter by the two writers in `research/latam_mexico/cehm_hits.json`
-- [x] clear-pages: all pages opened; no clear copy, only the pencil notes on DCXXI.9.919.1
+- [x] clear-pages: all pages opened, the third image of DCXXI.8.824.2 (page 2 again) included; no clear copy, only the pencil notes on DCXXI.9.919.1
 - [x] known-keys: every starting number of the 24-, 25- and 27-letter alphabets, and every other key of this pull request, was tried on each letter: the key given scores best each time (made after the fact).
 - [x] print: this repository, its pull requests and issues, the DECODE list, two pages of Cryptiana and two web searches: nothing. HCPortal and Narváez's book of 2019 were not checked
 - [n/a] key-rebuild: every number that occurs has a value

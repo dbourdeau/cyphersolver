@@ -75,7 +75,7 @@ Blind shape plates answered by Brice Dudout (shape only, no value shown) settled
 
 - 1,281 unresolved words over the 14 pieces (isolated syllables that do not construe) - blocker: open-codes; partly misread digits of the despatches, partly values of 444 that do not fit, and four places where the key itself is torn or rubbed out (1215, 1216, 1398, 1405)
 - the key fails our 0.90 test (0.837 on the held-out pair) - blocker: no-key-material; a new test on three 1786 despatches with clears in AKP 269 is pre-registered and not yet run
-- digits of the despatches read once, on the scans - blocker: illegible; blind plates were used only where one digit changes the reading
+- digits of eight of the fourteen pieces read once, on the scans (p13, p21, p28, p33, g1 and g3 were copied a second time on 23 Dec 2026) - blocker: illegible; blind plates were used only where one digit changes the reading
 - the 9933, 3865, 12282 and 4000 pieces - blocker: no-key-material; no key of the time found (AGAD 453/454 checked). For table 9933 only Fable's partial key exists (`dudout/9933/`, 0.711 on its one measure); it has read Z3-48 and Z3-53 in part and has not been applied to the other 17 pieces, which need a validated key first (a new test on other held-out 9933 despatches with clears in AKP 269)
 - Z3-48 and Z3-53: 630 of 2,183 words not sure (probable, restored from the clear, unresolved) - blocker: no-key-material; the key is PARTIAL (0.711 on its one measure) and the two pieces are spent for testing
 

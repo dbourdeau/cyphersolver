@@ -55,7 +55,7 @@ The sweep note says that no decipherment is filed for this telegram of 5 July. T
 - [x] siblings: the telegrams of 4 May and 5 July 1878 in the same file, both with a period clear text, gave the key and the test; the two copies were compared
 - [x] clear-pages: the Ministry's answer is on the sheet; no clear text of this telegram was found
 - [x] known-keys: the key passed the held-out test on the telegram of 5 July
-- [x] print: DECODE and HCPortal's register, no record; one web search in the review, nothing. The volume of the Archivo del General Porfirio Díaz for April 1878 was not searched
+- [x] print: DECODE and HCPortal's register, no record; one web search in the review, nothing. Archivo del General Porfirio Díaz, vol. XXIX (UNAM online), 1-29 April 1878, searched by word on 23 Dec 2026: this telegram is not there. Francisco Naranjo's letter to Porfirio Díaz, Monterrey, 11 April 1878 (pp. 33-34), seems to deal with the same matter (our inference; it does not mention Charles or this telegram): General Pedro Martínez, given every guarantee, was conspiring, and Naranjo advises against the change of jefe político in the sierra that Díaz had raised. Díaz answered on 21 April
 - [n/a] key-rebuild: every number of the row has a value but 29 and 55
 - [x] retry: both copies read against each other; the underlined passages have the same numbers in both
 
@@ -64,7 +64,7 @@ The sweep note says that no decipherment is filed for this telegram of 5 July. T
 Searched on 23 December 2026: this repository (main 205ce9305af), pull requests and issues; DECODE public search by name (Hipólito: 0 records; Charles: 254, not
 sifted) and by shelfmark (481.4: 29 records, none Mexican). Compared on 23 December with what is published on the same series: diezgutierrez1878 (#3105, Precatio), canales1878 (#3082), diezgutierrez1878b (#3212), trevino1878
 (#3213), patino1878 (#3215), the open pull requests of Precatio (#3084, #3107, #3112, #3116) and the issues of 0xmontalvo (#3246, #3263, #3264, #3265, #3298). None of them covers file 9923. The
-keys of trevino1878, canales1878, diezgutierrez1878, diezgutierrez1878b, patino1878 and corona1871 (#3116) were compared and are different; the others were not. **Not searched:** Cryptiana live, printed editions, biographies of Charles. No claim of priority.
+keys of trevino1878, canales1878, diezgutierrez1878, diezgutierrez1878b, patino1878 and corona1871 (#3116) were compared and are different; the others were not. **Not searched:** Cryptiana live, printed editions other than the April 1878 pages named under Escalation, biographies of Charles. No claim of priority.
 
 ## Deviations
 

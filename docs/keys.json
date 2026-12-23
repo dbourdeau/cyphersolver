@@ -1,6 +1,102 @@
 {
  "keys": [
   {
+   "id": "k-trevino1878",
+   "label": "Monterrey telegraph cipher of Treviño and Naranjo, 1878",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout, with Claude agents",
+   "year": 1878,
+   "note": "Numbers 1–89, one letter each; vowels in 1–19, no order found for the consonants. 61 values: 43 from the telegram of 10 June 1878, 18 from telegrams with a clear text by the Ministry. targets/trevino1878/key.tsv."
+  },
+  {
+   "id": "k-servin1923",
+   "label": "Clave E of the Félix Díaz papers, 1917–1923: two-figure numbers for letters, syllables and words",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout (with Claude Opus 5.6 agents)",
+   "year": 1923,
+   "note": "Most letters have two or three numbers; 10 to 19 are small words, 81 = jefe, 82 = movimiento, 87 = armas y municiones. targets/servin1923/key.tsv."
+  },
+  {
+   "id": "k-sapien1908",
+   "label": "Palomas–Chihuahua telegraph cipher, 1908",
+   "kind": "rebuilt here",
+   "by": "Viktor Kvant, with AI agents",
+   "year": 1908,
+   "note": "Numbers 1–61 for single letters, homophones two apart (e 7/9/11, o 16/18/20). 32 values, 20 from pencil letters of 1908. targets/sapien1908/key.tsv."
+  },
+  {
+   "id": "k-perez1923",
+   "label": "Pérez and Juárez to Félix Díaz, 1923: numbered alphabet of 25 letters, a new start in each letter",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout (with Claude Opus 5.6 agents)",
+   "year": 1923,
+   "note": "With Ñ, without K and W; a = 21 (21 April) and a = 4 (31 August). targets/perez1923/key.tsv."
+  },
+  {
+   "id": "k-oxenstierna1635",
+   "label": "Axel Oxenstierna’s Swedish number code, 1635",
+   "kind": "rebuilt here",
+   "by": "Viktor Kvant, with AI agents",
+   "year": 1635,
+   "note": "Numbers to at least 5191 for words and names, 24 to 125 for letters, marks for small words; 937 values, rebuilt from the chancery’s copy of the text in the same volume. The letter of Salvius of 1/11 February 1635 uses the same code. targets/oxenstierna1635/."
+  },
+  {
+   "id": "k-mariscal1922",
+   "label": "Mariscal to Félix Díaz, 1922–1924: numbered alphabet of 24 letters, a new start in each letter",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout (with Claude Opus 5.6 agents)",
+   "year": 1922,
+   "note": "Without K, Ñ and W; a = 9 (27 April 1922), 3 (3 June 1922), 17 (17 November 1923), 4 (31 May 1924). targets/mariscal1922/key.tsv."
+  },
+  {
+   "id": "k-duhart1926",
+   "label": "Duhart, Brooklyn, 1926–1927: letters swapped in six pairs",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout (with Claude Opus 5.6 agents)",
+   "year": 1926,
+   "note": "A-T, B-E, I-S, L-O, N-Z, R-U; the letter of 1926 also M-X. targets/duhart1926/key.tsv."
+  },
+  {
+   "id": "k-corona1871",
+   "label": "General Corona’s telegraph cipher, 1871–72",
+   "kind": "rebuilt here",
+   "by": "Viktor Kvant, with AI agents",
+   "year": 1871,
+   "note": "Vowels in steps of five (a 1/6/11 to u 5/10/15), consonants in alphabetical order 16–41 with ch 18; code words from 62 to 193 not known. 34 letter values. targets/corona1871/key.tsv."
+  },
+  {
+   "id": "k-chicherin1920no576",
+   "label": "Chicherin to Litvinov no. 576, key 43: column order (25 columns)",
+   "kind": "rebuilt here",
+   "by": "Feng-Yi (Hamilton) Wang (with Gemini)",
+   "year": 1920,
+   "note": "Recovered from the ciphertext, no crib. targets/chicherin1920no576/key.json."
+  },
+  {
+   "id": "k-chicherin1920no563",
+   "label": "Chicherin to Litvinov no. 563, key 9: column order (29 columns)",
+   "kind": "rebuilt here",
+   "by": "Feng-Yi (Hamilton) Wang (with Gemini)",
+   "year": 1920,
+   "note": "Recovered from the ciphertext, no crib. targets/chicherin1920no563/key.json."
+  },
+  {
+   "id": "k-charles1878",
+   "label": "General Charles’s telegraph cipher, Saltillo 1878",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout, with Claude agents; rule noticed by Daniel Bourdeau",
+   "year": 1878,
+   "note": "Odd numbers 11–59 for the alphabet in order (11 a, 13 b ... 59 z). 22 values from the telegram of 4 May 1878 and its clear text. targets/charles1878/key.tsv."
+  },
+  {
+   "id": "k-celsing1763",
+   "label": "Gustaf Celsing’s Swedish code at Constantinople, 1763",
+   "kind": "rebuilt here",
+   "by": "Viktor Kvant and William L. L. Williams V, with AI agents",
+   "year": 1763,
+   "note": "Rows of digits without breaks: four figures starting with 1 or 2 are a letter, syllable or word; a single 0 or 3 to 9 between them means nothing. Kvant’s table of 420 codes comes from decipherments on 22 pages; Williams added 18 and corrected four. targets/celsing1763/."
+  },
+  {
    "id": "k-novoselov1920dec09",
    "label": "Russian table of nine columns, 9 December 1920: 11-19, 21-29, 31-39 in alphabetical order",
    "kind": "rebuilt here",
@@ -7306,7 +7402,7 @@
    "kind": "archive key",
    "by": "",
    "year": 1770,
-   "note": "Table in the portfolio \"Gron portfolj med chiffre-klaver\" (Alvin alvin-record:164482, 38 images, 1767-1770), the same collection as F 525. Words, syllables, letters, names and phrases, with alternative endings after commas. Found and read from the image by Harumi-Matsuba with AI readers (two independent readings agree with it on 86.4% and 91.4% of the 596 numbers used); no person has checked it against the image. targets/beylon1769/key_f474_image24.tsv."
+   "note": "Table in the portfolio \"Gron portfolj med chiffre-klaver\" (Alvin alvin-record:164482, 38 images, 1767-1770), the same collection as F 525. Words, syllables, letters, names and phrases, with alternative endings after commas. Found and read from the image by Harumi-Matsuba with AI readers (two independent readings agree with it on 86.4% and 91.4% of the 596 numbers used); no person has checked it against the image. Corrected on 7 December 2026 (11 values) and 23 December 2026 (378, 818, 1047 and 1167, Gustav Fagerlind) from the alphabetical key, image 22. targets/beylon1769/key_f474_image24.tsv."
   },
   {
    "id": "k-beylon1769-f474-18",
@@ -7330,7 +7426,7 @@
    "kind": "rebuilt here",
    "by": "tttzqw with Gemini 4 Carbon",
    "year": 1573,
-   "note": "Recovered by regularised 5-gram annealing on p. 191 of Colbert 338 and frozen, then tested on p. 189 (0.3824 against a best control of 0.1928, below its bar of 0.4500) and on p. 197 lines 1-15 (0.5034 against 0.2782, passed); all 45 signs occurring on pp. 189-190 confirmed afterwards by the contemporary 32-line margin decipherment of p. 189 and by BnF Francais 5806 item 28. Four nomenclator entries glossed, 17 open. targets/bazin1573/key_bazin1573.tsv."
+   "note": "Recovered by regularised 5-gram annealing on p. 191 of Colbert 338 and frozen, then tested on p. 189 (0.3824 against a best control of 0.1928, below its bar of 0.4500) and on p. 197 lines 1-15 (0.5034 against 0.2782, passed); all 45 signs occurring on pp. 189-190 confirmed afterwards by the contemporary 32-line margin decipherment of p. 189 and by BnF Francais 5806 item 28. Four nomenclator entries glossed, 11 more taken from the edition of 1867 (Noailles, t. III), 6 open. targets/bazin1573/key_bazin1573.tsv."
   },
   {
    "id": "k-ruggieri1543-rome",
@@ -7717,7 +7813,7 @@
    "kind": "rebuilt here",
    "by": "Viktor Kvant, with AI agents",
    "year": 1677,
-   "note": "Recovered from the bare cipher of the letter of 4 June 1677 by annealing with a 17th-century German language model and regularised to the shifted grid the annealer's output showed; applied unchanged to the letter of 9 June. Replayed by the project on all 1,716 groups; statistical test on a modern German model: pass."
+   "note": "Recovered from the bare cipher of the letter of 4 June 1677 by annealing with a 17th-century German language model and regularised to the shifted grid the annealer's output showed; applied unchanged to the letter of 9 June. Six codes corrected and 323 confirmed by Gustav Fagerlind (December 2026) from letters of 1676-77 with a decipherment of the time. Replayed by the project on all 1,716 groups; statistical test on a modern German model: pass."
   },
   {
    "id": "k-sperling1677",
@@ -9202,7 +9298,7 @@
    "kind": "rebuilt here",
    "by": "Feng-Yi (Hamilton) Wang, with Google Gemini",
    "year": 1922,
-   "note": "Recovered from the 15 runs of José Mina's letter of 16 January 1922 to R. W. Greer (CEHM-Carso DCXXI.3.328.1), using words guessed from the clear sentences around them (la Junta, jefe de aviación, movimiento armado, felicistas); 31 signs, b, h, k, w, x, y unattested (PR #2860)."
+   "note": "Recovered from the 15 runs of José Mina's letter of 16 January 1922 to R. W. Greer (CEHM-Carso DCXXI.3.328.1), using words guessed from the clear sentences around them (la Junta, jefe de aviación, movimiento armado, felicistas); 31 signs, b, h, k, w, x, y unattested (PR #2860). Six later letters add B = d, D = b, C = c (Brice Dudout, PR #3299)."
   },
   {
    "id": "k-felicista1922",
@@ -9879,6 +9975,84 @@
  ],
  "links": [
   {
+   "key": "k-trevino1878",
+   "target": "trevino1878",
+   "how": "rebuilt from",
+   "note": "667 numbers, 111 of 134 cipher words in four telegrams."
+  },
+  {
+   "key": "k-servin1923",
+   "target": "servin1923",
+   "how": "rebuilt from",
+   "note": "rebuilt from DCXXI.8.743.1, whose text is typed in clear on the same sheet; 351 of 373 cipher words in eight letters"
+  },
+  {
+   "key": "k-sapien1908",
+   "target": "sapien1908",
+   "how": "rebuilt from",
+   "note": "65 numbers, 14 of 16 cipher words in two telegrams."
+  },
+  {
+   "key": "k-perez1923",
+   "target": "perez1923",
+   "how": "rebuilt from",
+   "note": "31 of 31 cipher words; the April key tested on a page kept apart"
+  },
+  {
+   "key": "k-oxenstierna1635",
+   "target": "oxenstierna1635",
+   "how": "rebuilt from",
+   "note": "With the period copy: 2,523 of 2,572 groups have a value."
+  },
+  {
+   "key": "k-oxenstierna1635",
+   "target": "salvius1635",
+   "how": "partial",
+   "note": "Same code: 23 of that letter’s 34 glossed codes are in this key, 22 with the same meaning (compared 23 Dec 2026). The letter was read from its own glosses."
+  },
+  {
+   "key": "k-mariscal1922",
+   "target": "mariscal1922",
+   "how": "rebuilt from",
+   "note": "74 of 82 cipher words in the two letters tested on pages kept apart"
+  },
+  {
+   "key": "k-duhart1926",
+   "target": "duhart1926",
+   "how": "rebuilt from",
+   "note": "found in the letter of 1927; 145 of 164 words over both letters, no held-out test"
+  },
+  {
+   "key": "k-corona1871",
+   "target": "corona1871",
+   "how": "rebuilt from",
+   "note": "216 numbers, 28 of 48 cipher words in three telegrams."
+  },
+  {
+   "key": "k-chicherin1920no576",
+   "target": "chicherin1920no576",
+   "how": "rebuilt from",
+   "note": "109 of 185 cipher words exact."
+  },
+  {
+   "key": "k-chicherin1920no563",
+   "target": "chicherin1920no563",
+   "how": "rebuilt from",
+   "note": "97 of 164 cipher words exact; the same order deciphers no. 364 (catalogue 6279)."
+  },
+  {
+   "key": "k-charles1878",
+   "target": "charles1878",
+   "how": "rebuilt from",
+   "note": "420 numbers in two copies of one telegram, 79 of 98 cipher words."
+  },
+  {
+   "key": "k-celsing1763",
+   "target": "celsing1763",
+   "how": "rebuilt from",
+   "note": "Fixed before it was tried on letter no. 3, where it gives a value to 520 of 566 codes."
+  },
+  {
    "key": "k-novoselov1920dec09",
    "target": "novoselov1920dec09",
    "how": "rebuilt from",
@@ -9888,7 +10062,7 @@
    "key": "k-nassau1573",
    "target": "nassau1574",
    "how": "read unchanged",
-   "note": "The key of WVO 4497 and other letters deciphered at the time; 548 of 570 words in three letters."
+   "note": "The key of WVO 4497 and other letters deciphered at the time; 823 of 850 words in four letters; in WVO 4612 the numbers 1 to 95 are also syllables."
   },
   {
    "key": "k-linhares-vieyra1809",
@@ -14688,13 +14862,13 @@
    "key": "k-beylon1769-f474-24",
    "target": "beylon1769",
    "how": "read unchanged",
-   "note": "the F 474 image-24 table, as the contributor read it from the image, looked up for nos. 38-41; 96 groups of those letters whose value does not fit the text stay unread, and values taken from context are marked as guesses"
+   "note": "the F 474 image-24 table, as the contributor read it from the image, looked up for nos. 38-41; 40 groups of those letters whose value does not fit the text stay unread, and values taken from context are marked as guesses"
   },
   {
    "key": "k-beylon1769-f474-18",
    "target": "beylon1769",
    "how": "read unchanged",
-   "note": "the F 474 image-18 table, inverted, looked up for no. 42; 3 of 201 groups unread"
+   "note": "the F 474 image-18 table, inverted, looked up for no. 42; one of 201 groups unread, one a guess"
   },
   {
    "key": "k-borromeo1573-signs",
@@ -14994,7 +15168,7 @@
    "key": "k-fersen1677",
    "target": "fersen1677",
    "how": "rebuilt from",
-   "note": "recovered from the ciphertext of both letters (4 June the training text, 9 June read with the frozen key); 8 nomenclator values probable"
+   "note": "recovered from the ciphertext of both letters (4 June the training text, 9 June read with the frozen key); 7 nomenclator values probable"
   },
   {
    "key": "k-sperling1678",
@@ -16086,7 +16260,7 @@
    "key": "k-mina1922",
    "target": "mina1922",
    "how": "rebuilt from",
-   "note": "recovered from the letter's own 15 runs; 32 of 34 cipher words, replay 180 of 182 signs; statistical test pass"
+   "note": "recovered from the first letter's own 15 runs (32 of 34 cipher words, replay 180 of 182 signs); fits six later letters with three values added, 199 of 208 words in all, held-out test passed"
   },
   {
    "key": "k-reyes-border1890",
@@ -16618,6 +16792,54 @@
   }
  ],
  "source_links": [
+  {
+   "source": "s-cyphersolver",
+   "key": "k-trevino1878"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-servin1923"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-sapien1908"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-perez1923"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-oxenstierna1635"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-mariscal1922"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-duhart1926"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-corona1871"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-chicherin1920no576"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-chicherin1920no563"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-charles1878"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-celsing1763"
+  },
   {
    "source": "s-cyphersolver",
    "key": "k-novoselov1920dec09"
@@ -19804,6 +20026,11 @@
   "bourdeaux1806": "Read from the ministry's French clear copies, not by a key: no Berlin key of 1806-07 was recovered or rebuilt, and Dudout's St Petersburg table of 1808 (k-bourdeaux1808) reads isolated groups only (0.8302 and 0.8065, under 0.85)."
  },
  "tried": [
+  {
+   "key": "k-duhart1921",
+   "target": "duhart1926",
+   "note": "Same writer, other pairs (A-G, E-R, I-S, L-O, P-U); does not fit (NOTES, Key)."
+  },
   {
    "key": "k-mullinahone1921",
    "target": "oxfords1921",

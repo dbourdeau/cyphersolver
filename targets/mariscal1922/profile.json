@@ -16,14 +16,14 @@
     "to": "unknown"
    },
    "language": "Spanish",
-   "pages": 2,
+   "pages": 3,
    "cleartext_in_document": "mostly clear",
    "plaintext": {
     "location": [
-     "none"
+     "separate folio"
     ],
-    "partial": true,
-    "source": "The CEHM record summarises the letter and names some of the people in square brackets."
+    "partial": false,
+    "source": "Third image of the document: a typed slip of the time with the cipher runs in clear, in order. Found at the write-up, after the key."
    },
    "length": {
     "tokens": 233,
@@ -88,14 +88,14 @@
     "to": "unknown"
    },
    "language": "Spanish",
-   "pages": 2,
+   "pages": 3,
    "cleartext_in_document": "mostly clear",
    "plaintext": {
     "location": [
-     "none"
+     "separate folio"
     ],
-    "partial": true,
-    "source": "The CEHM record summarises the letter and names some of the people in square brackets."
+    "partial": false,
+    "source": "Third image of the document: a handwritten sheet of the time with the cipher runs in clear. Found at the write-up, after the key."
    },
    "length": {
     "tokens": 322,
@@ -175,10 +175,10 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "partial",
-   "found": "before attempt",
-   "used": true,
-   "where": "DCXXI.5.502.2 has faint pencil notes beside most runs. The CEHM records summarise the letters and name some of the people in square brackets. No published reading found on 23 Dec 2026; no record in the public DECODE list, nothing on the Cryptiana index and unsolved page. HCPortal and Narváez's book of 2019 were not checked."
+   "exists": "in archive",
+   "found": "after reading",
+   "used": false,
+   "where": "DCXXI.10.1020.2 and 10.962.1 each have a sheet of the time with the runs in clear as third image, found at the write-up. DCXXI.5.502.2 has faint pencil notes beside most runs. The CEHM records summarise the letters and name some of the people in square brackets. No published reading found on 23 Dec 2026; no record in the public DECODE list, nothing on the Cryptiana index and unsolved page. HCPortal and Narváez's book of 2019 were not checked."
   },
   "inputs": [
    "images",
@@ -231,6 +231,12 @@
    "kind": "control",
    "what": "Every starting number of the 24-, 25- and 27-letter alphabets, and every other key of this pull request, tried on each letter, after the fact: the key given scores best each time.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "what": "At the write-up: the third images of DCXXI.10.1020.2 and 10.962.1 are period decipherments. Both agree with the keys, which had been found without them.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -276,6 +282,12 @@
     "role": "solution",
     "note": "Keys and cipher words of DCXXI.5.502.2 and 10.962.1. With Claude agents (Opus 5.6).",
     "date": "2026-12-23"
+   },
+   {
+    "who": "contemporary",
+    "role": "verification",
+    "note": "The unknown hands of the two decipherment sheets (DCXXI.10.1020.2 and 10.962.1, third image); found after the key, used as a check.",
+    "date": "1922-1923"
    }
   ],
   "gaps": [

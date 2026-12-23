@@ -95,7 +95,7 @@
     },
     {
       "id": "F525_no41",
-      "read": "read",
+      "read": "read in part",
       "shelfmark": "Uppsala universitetsbibliotek, Gustavianska samlingen F 525, no. 41 (Alvin alvin-record:270080, images 178-184)",
       "date": "spring 1771 (inferred)",
       "year": 1771,
@@ -320,10 +320,19 @@
       ],
       "what": "Issue #3096 (G. Fagerlind with Claude, 20-23 Dec 2026), checked by the maintainer and asked for as a pull request: full-size TIFFs of F 525 images 167-186 and F 474 images 18, 22 and 24 downloaded from Alvin. Image 22 gives 378 t, 818 in (in, s), 1047 'Chiffre marqt la table' and 1167 also m; image 24 table changed. No. 41 page 1 line 7 group 1 is 818, not 418. Ten one-digit slips inside words whose other groups are read, each seen on the image with a crop in slips/ (987 dise, 874 prix, 804 prie, 614 abb\u00e9, 463 cher, 1160 peuvent, 213 rejoindre, 874 capacit\u00e9, 809 autoriz\u00e9, 488 plut\u00f4t), written {+x} and counted as read; whole-word slips and slips of more than one digit (419 La Haye, 825 honneur, 1016 Il, 481 la and others) stay guesses. Re-measured by words: 0.982, 0.994, 0.992, 0.973, 0.990.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "verification",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Strict recount of all five readings at the write-up, every guess {number value} a hole: 752 of 771, 337 of 344, 228 of 230, 641 of 678 and 79 of 81 words (0.975, 0.980, 0.991, 0.945, 0.975). The review of PR #3325 had counted 690 of 724 (0.953) for no. 41 with a script that takes some unread names as words and counts the end nulls. Daniel Bourdeau first kept no. 41 as read on 0.953, then, shown 0.945 (confirmed by a second recount), classed it read in part.",
+      "result": "worked"
     }
   ],
   "outcome": {
-    "class": "read",
+    "class": "read in part",
     "key": "partial",
     "method": "read after matching with key from external sources",
     "method_basis": "Tables read from F 474 images 24 and 18, in the same collection as F 525, and matched to the letters; no key rebuilt from the ciphertext.",
@@ -333,10 +342,10 @@
       "sender or date identified",
       "catalogue correction"
     ],
-    "fraction_read": 0.973,
+    "fraction_read": 0.968,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Re-measured 23 Dec 2026 with research/reading_audit/v10_relabel.py after the changes of issue #3096 (four key values from image 22, 418 -> 818 in no. 41, ten one-digit slips seen on the images and written {+x}): no. 38 0.982, no. 39 0.994, no. 40 0.992, no. 41 0.973, no. 42 0.990; fraction_read is the lowest (no. 41). The tool does not count guesses written {number value} as holes; counting them too gives 0.974, 0.977, 0.992, 0.941, 0.980. Before (7 Dec 2026): 0.968, 0.975, 0.977, 0.954, 0.976.",
+    "fraction_read_source": "Strict count of the README read bar, 23 Dec 2026, recounted by the coordinating review: every [..] and every {number value} guess a hole, {+x} one-digit slips read, acquis and boudez (no. 41) read because the table spells them, end nulls and editorial marks left out: 2037 of 2104 words (no. 38 752 of 771, no. 39 337 of 344, no. 40 228 of 230, no. 41 641 of 678, no. 42 79 of 81). Without the first eight groups of no. 41, if they are nulls (not known), that letter is 641 of 670, 0.957. research/reading_audit/v10_relabel.py does not take the guesses as holes and gives 0.982, 0.994, 0.992, 0.973, 0.990. Earlier published shares: 0.968, 0.975, 0.977, 0.954, 0.976 (7 Dec 2026, by that script).",
     "verification": [
       "historical consistency"
     ],
@@ -396,27 +405,44 @@
     ],
     "gaps": [
       {
-        "item": "Nos. 38-41: 14, 2, 2 and 22 unread groups after 23 Dec 2026 (before: 25, 9, 6, 38), and the first 8 groups of no. 41 (clear preamble or nulls?); 878 as in and the whole-word slips are guesses ({number value})",
+        "item": "No. 41: 22 unread groups, and guesses, 29 holes among the 670 words after the opening; four more words would bring the letter over 95% if the eight opening groups count. First places to look at: 'Vrilliere' (twice), where 987 and 267 are each one digit from 287 li, and 975 one digit from 675 ri",
+        "blocker": "workable",
+        "detail": "the second Vrilliere (267), 525 twice and 945 were read 287, 825 and 985 in issue #1342 but not applied, the first Vrilliere was not looked at; the full-size Alvin TIFFs of F 525 download without the bot check"
+      },
+      {
+        "item": "Nos. 38 and 39: 878 as in (three places in no. 38, one in no. 39), one digit from 818 in; and the other whole-word guesses (410, 346, 525, 350 and others)",
+        "blocker": "workable",
+        "detail": "not looked at on the images; same files"
+      },
+      {
+        "item": "Nos. 38-40 and 42: 14, 2 and 2 unread groups in nos. 38, 39 and 40; in no. 42, 812 unread and 841 a guess (481 la with its digits transposed)",
+        "blocker": "workable",
+        "detail": "the group on the page and its table entry have not both been checked on the images"
+      },
+      {
+        "item": "Key table image 24: read by AI readers only; 11 values corrected on 7 Dec 2026 and 4 on 23 Dec 2026 from image 22; 9, 761 and 1104 agree with image 22 only per A. Beling",
+        "blocker": "workable",
+        "detail": "a person can check the table on the full-size TIFFs of F 474, images 22 and 24"
+      },
+      {
+        "item": "Letter transcriptions: 25 of the 40 places where the contributor's and B. Dudout's transcriptions differ left unchanged; four of B. Dudout's person readings not applied (38/654, 38/1016, 41/81, 41/773); 40/2 open; no. 42 line 12 group 6 (783 or 785)",
+        "blocker": "workable",
+        "detail": "to be settled on the full-size TIFFs"
+      },
+      {
+        "item": "DECODE records R5156-R5168 (F 474) not seen, and F 527 not checked for a further table",
+        "blocker": "workable",
+        "detail": "records and volume to be opened"
+      },
+      {
+        "item": "No. 41, the first eight groups (1040, 73, 88, 143, 97, 1014, 37, 886): nulls or a preamble, with no mark to separate them",
         "blocker": "no-key-material",
-        "detail": "The table was read from the image by AI readers (image 24 agreement 86.4% and 91.4% before correction) and checked against the alphabetical key of F 474 image 22 by A. Beling's readers and by the contributor's Claude and Codex; no person has read the images."
+        "detail": "the table gives values that make no sentence, and nothing in the key says that a letter may open with nulls"
       },
       {
-        "item": "Key table image 24: 11 values corrected on 7 Dec 2026 (261, 291, 301, 364, 368, 557, 642, 683, 758, 813, 1016) and 4 on 23 Dec 2026 from image 22 (378, 818, 1047, 1167); 9, 761 and 1104 agree with image 22 only per A. Beling",
+        "item": "Correspondance politique, Suede, 1768-71 (foreign ministry, Paris): possible clear copies or code books, not seen",
         "blocker": "needs-physical-access",
-        "detail": "The 23 Dec values were read on the full-size Alvin TIFF of image 22 by one person with Claude (issue #3096); the TIFF files are downloadable without the bot check (/alvin/attachment/document/alvin-record:164482/ATTACHMENT-0022.tif)."
-      },
-      {
-        "item": "Letter transcriptions: 25 of the 40 differing places between the contributor's and B. Dudout's transcriptions left unchanged (OPEN.en.md of the contributor's repository); 9 settled by B. Dudout's person reading, 40/2 open; no. 42 line 12 group 6 (783 or 785)",
-        "blocker": "needs-physical-access",
-        "detail": "The Alvin images sit behind a bot check that scripts do not pass; a person with a browser has to check."
-      },
-      {
-        "item": "No. 42: group 812 (r) unread; 841 guessed as 481 la with the digits transposed; 770 read since 23 Dec 2026 (autor{+i}z\u00e9, 809 for 803)",
-        "blocker": "no-key-material"
-      },
-      {
-        "item": "DECODE R5156-R5168 (F 474) and Correspondance politique, Suede 1768-71 not seen",
-        "blocker": "needs-physical-access"
+        "detail": "not found online"
       }
     ],
     "texts": [
@@ -429,7 +455,9 @@
         "translation": "translation_no38.md",
         "language": "fr",
         "state": "read",
-        "read_share": 0.982,
+        "read_share": 0.975,
+        "cipher_words": 771,
+        "holes": 19,
         "reading_review": {
           "grade": "B",
           "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 20)",
@@ -449,7 +477,9 @@
         "translation": "translation_no39.md",
         "language": "fr",
         "state": "read",
-        "read_share": 0.994,
+        "read_share": 0.98,
+        "cipher_words": 344,
+        "holes": 7,
         "reading_review": {
           "grade": "B",
           "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 20)",
@@ -458,7 +488,7 @@
           "independent": false,
           "note": "Read the reading file as French sentences against its translation. Coherent French: Breteuil's courteous letter on the Diet and M. de Modene. 18 unread groups and 3 guessed. Not checked against the images; the values taken from the key tables are the contributor's. Re-read on 7 Dec 2026 after the contributor's 15 letter-group and 11 key-table corrections (issue #1342); word share re-measured 0.975 (was 0.942). Still not checked against the images by a person."
         },
-        "summary": "Breteuil thanks Beylon for the promise of news of the Diet, tells him not to meddle in M. de Modene's business and not to take the Queen's or the Crown Prince's orders on what he writes."
+        "summary": "Breteuil thanks Beylon for the promise of news of the Diet, says that he himself must not meddle in M. de Modene's business, and asks Beylon not to take the Queen's or the Crown Prince's orders on what he writes."
       },
       {
         "doc": "F525_no40",
@@ -469,7 +499,9 @@
         "translation": "translation_no40.md",
         "language": "fr",
         "state": "read",
-        "read_share": 0.992,
+        "read_share": 0.991,
+        "cipher_words": 230,
+        "holes": 2,
         "reading_review": {
           "grade": "B",
           "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 20)",
@@ -488,15 +520,17 @@
         "reading": "reading_no41.md",
         "translation": "translation_no41.md",
         "language": "fr",
-        "state": "read",
-        "read_share": 0.973,
+        "state": "read in part",
+        "read_share": 0.945,
+        "cipher_words": 678,
+        "holes": 37,
         "reading_review": {
           "grade": "B",
           "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 20)",
           "date": "2026-12-07",
           "reader_kind": "model",
           "independent": false,
-          "note": "Read the reading file as French sentences against its translation. Coherent French but the most holey: 39 unread groups, 18 guessed, and a doubtful 8-group opening that may be nulls. Not checked against the images; the values taken from the key tables are the contributor's. Re-read on 7 Dec 2026 after the contributor's 15 letter-group and 11 key-table corrections (issue #1342); word share re-measured 0.954 (was 0.934). Still not checked against the images by a person."
+          "note": "Read the reading file as French sentences against its translation. Coherent French but the most holey: 39 unread groups, 18 guessed, and a doubtful 8-group opening that may be nulls. Not checked against the images; the values taken from the key tables are the contributor's. Re-read on 7 Dec 2026 after the contributor's 15 letter-group and 11 key-table corrections (issue #1342); word share re-measured 0.954 (was 0.934). Still not checked against the images by a person. On 23 Dec 2026, by the strict count, 641 of 678 words (0.945): read in part, by the maintainer's decision."
         },
         "summary": "Du Prat explains that Breteuil left him the cipher on leaving The Hague, proposes to have La Vrilliere read the dispatch through the writer's own cipher, or to send him the double of Beylon's cipher by express, and reports Breteuil in the King's favour after Choiseul's fall, the unforeseen events in Sweden, the new minister d'Usson and the secretary Barthelemy."
       },
@@ -509,7 +543,9 @@
         "translation": "translation_no42.md",
         "language": "fr",
         "state": "read",
-        "read_share": 0.99,
+        "read_share": 0.975,
+        "cipher_words": 81,
+        "holes": 2,
         "reading_review": {
           "grade": "A",
           "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 20)",
@@ -518,9 +554,10 @@
           "independent": false,
           "note": "Read the reading file as French sentences against its translation. Coherent short letter with three unread groups (841, 770, 812) and one guessed (488). Not checked against the images; the values taken from the key tables are the contributor's. Re-read on 7 Dec 2026 after the contributor's 15 letter-group and 11 key-table corrections (issue #1342); word share re-measured 0.976 (was 0.963). Still not checked against the images by a person."
         },
-        "summary": "Beylon is told that the Duc de Choiseul agrees to his coming to Paris at the court's expense, with the baths for his arm as pretext."
+        "summary": "Beylon is told that the Duc de Choiseul agrees to his coming here (\"ici\") and that his journey will be paid, with the baths for his arm as pretext."
       }
     ],
-    "notes": "Lead 3997 (no catalogue number yet). The cover of the bundle says '36-42 Lettres du Duc de Choiseul' but nos. 38-41 are letters of du Prat and Breteuil; only no. 42 is plausibly Choiseul's office. See NOTES.md."
+    "notes": "Lead 3997 (no catalogue number yet). The cover of the bundle says '36-42 Lettres du Duc de Choiseul' but nos. 38-41 are letters of du Prat and Breteuil; only no. 42 is plausibly Choiseul's office. See NOTES.md.",
+    "key_evidence": "Two key tables of the time found outside the letters, in F 474 of the same collection (images 24 and 18), looked up unchanged; the alphabetical key of the same volume (image 22) supports the corrected values. The contributor's 1,000 shuffles of the table values per letter never reached the real score."
   }
 }

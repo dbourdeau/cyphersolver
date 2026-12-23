@@ -474,6 +474,15 @@
    ],
    "what": "DCXXI.1.73.2, twelve lines of cipher words with their clear in ink, opened at the maintainers' request. It gives 20 = W, 25 = Q and 96 = TRA, once each, and confirms 21 = X, 62 = F and 67 = CH. It has neither 98 nor 99.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "At the write-up: DCXXI.10.961.2, in the same key with pencil values, and its typed clear text 10.962.2 give 99 = USTED, 52 = Ñ and 95 = MENTE. Not yet applied.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -529,9 +538,19 @@
   ],
   "gaps": [
    {
-    "item": "98 (once) and 99 (twice) in DCXXI.1.115.2",
+    "item": "98 (once) in DCXXI.1.115.2",
     "blocker": "no-key-material",
-    "detail": "Neither occurs in DCXXI.8.743.1 or 1.73.2, the two sheets with clear text. 99 may be USTED."
+    "detail": "In none of the documents with clear text."
+   },
+   {
+    "item": "99 (twice) in DCXXI.1.115.2",
+    "blocker": "workable",
+    "detail": "USTED by DCXXI.10.961.2 (pencil \"Ud.\" over 99) and its clear text 10.962.2, opened at the write-up. Not yet in the key or the counts."
+   },
+   {
+    "item": "DCXXI.2.175.2, 10.961.2 and 10.980.1",
+    "blocker": "workable",
+    "detail": "Letters of Escobar in the same key, opened at the write-up, not transcribed."
    },
    {
     "item": "MI-59-O-C-E-39-O-S in DCXXI.10.954.1 (millions?)",
@@ -745,6 +764,27 @@
     "cipher_markup": "⟦⟧",
     "summary": "He encloses the key of Major Manuel Jiménez Labora, commander of the 47th regiment at Tuxtla Gutiérrez.",
     "note": "No reading_review: it is for the reviewer."
+   },
+   {
+    "doc": "DCXXI.8.743.1",
+    "label": "DCXXI.8.743.1, 18 January [1923] (key source)",
+    "transcription": "transcription.txt",
+    "decryption": "texts/DCXXI.8.743.1_decryption.txt",
+    "contemporary": "verification/period_clear/clear_8.743.1_A.txt",
+    "language": "es",
+    "state": "not prose",
+    "summary": "The key source: a letter in cipher with its text typed in clear on the same sheet. Not counted: it was read from that clear text.",
+    "note": "Listed at the write-up so that the texts are complete."
+   },
+   {
+    "doc": "DCXXI.1.73.2",
+    "label": "DCXXI.1.73.2 (key source)",
+    "transcription": "transcription.txt",
+    "decryption": "texts/DCXXI.1.73.2_decryption.txt",
+    "language": "es",
+    "state": "not prose",
+    "summary": "Twelve lines of cipher words, each with its clear in ink; \"Clave E.\" in pencil at the foot. Not counted.",
+    "note": "Listed at the write-up so that the texts are complete."
    }
   ],
   "notes": "No image in the repository. The scans are linked.",

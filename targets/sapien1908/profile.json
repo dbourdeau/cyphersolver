@@ -138,9 +138,10 @@
       ],
       "what": "Re-inspected 300 DPI renders of p. 114 and p. 100 (f. 98, 13 Jul 1908 Sapién telegram with 1908 pencil glosses 'tardesal' + 'tresparti'). Corrected p. 114 to 27/57 in Palomas and 51 in no (giving 57=m, 51=n, removing spurious 54, and showing T1 'tenemos' has zero slip). Added p. 100 as key evidence (adding 15=t and 24=s and independently confirming 12 existing codes including 6=r, 8=r, 31=d from unglossed T1). Verified deterministically via decode.py (64/65 exact Spanish letters on T1+T2 = 98.46%; 17/17 on p. 100).",
       "result": "worked"
-    }
-  ],
-  "outcome": {
+    },
+    {"date": "2026-12-23", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 64 tokens, 30 types, es-modern order 4: reading -1.84 per letter; Verdict: too short.", "result": "partial"}
+   ],
+  "outcome": {"validation": {"date": "2026-12-23", "model": "es-modern", "file": "validation.tsv", "tokens": 64, "types": 30, "tokens_per_type": 2.13, "score": -1.84, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -1.84; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
     "class": "read",
     "key": "partial",
     "method": "key recovered based on adjacent plaintext",
@@ -150,10 +151,7 @@
       "key recovered",
       "key extended or corrected"
     ],
-    "verification": [
-      "contemporary decipherment",
-      "historical consistency"
-    ],
+    "verification": ["contemporary decipherment", "historical consistency"],
     "provenance": "contributed",
     "first_break": true,
     "fraction_read": 0.9846,
@@ -164,6 +162,7 @@
     "texts": [
       {
         "doc": "T1",
+        "summary": "Sapién answers a message from headquarters: he believes no arms smuggling has passed through, because the customs guards watch closely and Casas Grandes is the only town in the area. 9 of 11 cipher words, read under the floor for short texts.",
         "state": "read",
         "transcription": "texts/T1_transcription.txt",
         "decryption": "texts/T1_decryption.txt",
@@ -183,6 +182,7 @@
       },
       {
         "doc": "T2",
+        "summary": "Sapién reports that he is back without incident. He thinks the affair at Palomas has no importance and will send a report by post. 5 of 5 cipher words.",
         "state": "read",
         "transcription": "texts/T2_transcription.txt",
         "decryption": "texts/T2_decryption.txt",

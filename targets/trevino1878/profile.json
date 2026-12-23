@@ -171,7 +171,7 @@
    "exists": "no",
    "found": "not found",
    "used": false,
-   "where": "No decipherment found for the three telegrams added on 23 Dec 2026: repository (main 205ce9305af, pull requests, issues), DECODE public search of the same day by name (Treviño 0 records, Naranjo 0) and by shelfmark (481.4: 29 records, none Mexican). For 9920-50 see NOTES.md; 0xmontalvo read it independently after us (issue #3246). Cryptiana live, HCPortal, printed editions and biographies of the signatories were not searched, so this is not conclusive."
+   "where": "No decipherment found for the three telegrams added on 23 Dec 2026: repository (main 205ce9305af, pull requests, issues), DECODE public search of the same day by name (Treviño 0 records, Naranjo 0) and by shelfmark (481.4: 29 records, none Mexican). For 9920-50 see NOTES.md; 0xmontalvo read it independently after us (issue #3246). The review of #3327 found no record in HCPortal's register and none of these telegrams in Archivo del General Porfirio Díaz, vol. XXIX, May and 1-13 June 1878. Cryptiana live, the other volumes and biographies of the signatories were not searched, so this is not conclusive."
   },
   "inputs": [
    "images",
@@ -273,6 +273,12 @@
     "role": "solution",
     "note": "Transcriptions, key, test and readings made with Claude agents (Opus 5.6).",
     "date": "2026-12-23"
+   },
+   {
+    "who": "montalvo",
+    "role": "verification",
+    "note": "Read the telegram of 10 June 1878 independently with the same key (issue #3246).",
+    "date": "2026-12-22"
    }
   ],
   "gaps": [
@@ -282,7 +288,7 @@
     "detail": "The slips are on the forms and the senders' drafts are not in the files. The words are in [?...] in the readings."
    }
   ],
-  "notes": "No image in the repository; the scans are linked. No reading_review yet.",
+  "notes": "No image in the repository; the scans are linked.",
   "fraction_read": 0.828,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",

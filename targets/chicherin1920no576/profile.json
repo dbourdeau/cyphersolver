@@ -12,7 +12,7 @@
       "country": "Soviet Russia",
       "route": "Petrograd / Moscow -> Copenhagen",
       "places": {
-        "from": "Petrograd / Moscow",
+        "from": "Petrograd",
         "to": "Copenhagen"
       },
       "language": "Russian in Latin transliteration with embedded English dispatch",
@@ -67,7 +67,7 @@
     "prior_solution": {
       "exists": "unknown",
       "found": "not found",
-      "where": "Checked catalogue.json, targets/rossia1920, all targets/*/profile.json, and repository PRs/Issues on 2026-12-23; printed DVP SSSR vol. II, AVP RF, and UK NA HW 12 were not searched page-by-page offline for catalogue #10633.",
+      "where": "Checked catalogue.json, targets/rossia1920, all targets/*/profile.json, and repository PRs/Issues on 2026-12-23; printed DVP SSSR vol. II was opened at pp. 400-405 only (not there); the rest of it, AVP RF and UK NA HW 12 were not searched for catalogue #10633.",
       "used": false
     },
     "inputs": [
@@ -107,7 +107,8 @@
       "technique": [
         "statistical test"
       ]
-    }
+    },
+    {"date": "2026-12-23", "kind": "literature search", "what": "Dokumenty vneshnei politiki SSSR vol. II, documents 262-267 (6-9 March 1920, pp. 400-405), opened by the maintainers' AI agent: the telegram is not printed there. Document 264 (p. 402), Chicherin's note no. 582 of 8 March to Romania, proposes Kharkov for the talks with Ukraine taking part, as the reading does.", "result": "worked"}
   ],
   "outcome": {
     "class": "read in part",

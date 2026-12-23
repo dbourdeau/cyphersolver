@@ -21,6 +21,7 @@ NEW_PLACES = {
     'Kusel': [49.539, 7.404],  # rech1913
     'Breda': [51.589, 4.776],  # oransaxony1561oct
     'La Ascensión': [31.093, -107.996],  # noriega1908
+    'Palomas': [31.78, -107.62],  # sapien1908 (Puerto Palomas, Chihuahua)
     'Epernay': [49.04, 3.96],  # mazfouquet1652
     'Ottawa': [45.421, -75.697],  # knutsford1890
     'Sicily': [37.5, 14.0],  # ibarra1592

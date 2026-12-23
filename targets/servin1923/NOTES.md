@@ -1,6 +1,6 @@
 # servin1923: the "Clave E" table of the Félix Díaz papers, and eight letters read with it
 
-Status: read in part. 351 of 373 cipher words are clean. Five of the eight letters are read, three in part.
+Status: read in part, open avenues. 351 of 373 cipher words are clean. Five of the eight letters are read, three in part.
 
 CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz). Typed and handwritten letters, partly in two-figure groups.
 
@@ -40,15 +40,32 @@ The same key, frozen again, was then applied once to the six other letters. Each
 - No person has checked the transcription or the reading. All readers are the same model.
 - Hashes were made on our own machine; there is no outside timestamp.
 
+## Write-up check (23 Dec 2026)
+Six more documents of Escobar were opened. Nothing below is in the key file or in the counts.
+- **99 = USTED.** DCXXI.10.961.2 (17 November [1923]) is in the same key, with the values in pencil over the groups; "Ud." stands over 99 twice. DCXXI.10.962.2 is its typed clear text. The two 99 of DCXXI.1.115.2 are then *usted*. The same pair gives 52 = Ñ (*acompañar*) and 95 = MENTE (*incondicionalmente*), once each. It has no 98.
+- DCXXI.2.175.2 (22 June [1920]) and 10.980.1 (23 December) have runs in the same key; 10.980.1 has a pencil slip with part of the clear. DCXXI.9.919.2 has one short run, *para el jefe*. DCXXI.15.1523.2 is in clear.
+- The odd word of DCXXI.10.954.1, p1.07, may be *milloncejos*, with an N left out and 39 for 36. A suggestion only.
+
+## Transcription doubts
+- `33` (DCXXI.10.954.1, p1.08, fifth sign) - read: 33 = o, *prócer*; checked: image, decode, transcription; damaged at the edge, 35 not excluded by the figure
+- `4?` (DCXXI.2.144.1, p2.07) - read: hole, *Caraveo*; checked: image, decode, transcription; the paper is torn after the 4
+- `2?` (DCXXI.2.144.1, p2.10) - read: hole, *Mixtecas*; checked: image, decode, transcription; the 1 of 21 is at the tear
+- `?1`, `3?`, `?3` (DCXXI.2.213.1, p1.08) - read: hole, *enemiga*; checked: image, decode, transcription; under the ink note, which has *enemiga*
+- `??` (DCXXI.5.489.1, p1.01) - read: hole, *Jiménez*; checked: image, decode, transcription; under the library's mark, the ink note has *Jimenez*
+- `4?` (DCXXI.5.489.1, p1.02) - read: hole, *regimiento*; checked: image, decode, transcription; under the ink note, which has *regimiento*
+- `?2` (DCXXI.5.489.1, p1.05) - read: hole, *el mayor*; checked: image, decode, transcription; blotted, the ink note has *el Mayor*
+
 ## Remaining gaps
-- 98 (once) and 99 (twice), DCXXI.1.115.2 - blocker: no-key-material; neither occurs on the two sheets with clear text. 99 stands where *usted* would fit
+- 98 (once), DCXXI.1.115.2 - blocker: no-key-material; in none of the documents with clear text
+- 99 (twice), DCXXI.1.115.2 - blocker: workable; it is *usted* by DCXXI.10.961.2 and 10.962.2, to be added to the key and the counts
+- DCXXI.2.175.2, 10.961.2 and 10.980.1, same key - blocker: workable; not transcribed
 - MI-59-O-C-E-39-O-S (DCXXI.10.954.1, p1.07) - blocker: no-key-material; every group has a value, but the word is not a form we know. It must mean millions
 - DCXXI.2.144.1, page 2, torn edge - blocker: illegible; the end of one name is lost
 - damaged or doubtful figures in DCXXI.2.144.1, 2.213.1 and 5.489.1 - blocker: illegible
 - the other holes - blocker: no-key-material; the typist's slips, such as *inecsorable*, *entrelvista*, *rorres*
 
 ## Escalation
-- [ ] siblings: DCXXI.1.73.2 and the six "Clave E" letters of `held.json` are done. DCXXI.2.175.2, 9.919.2, 10.961.2, 10.962.2, 10.980.1 and 15.1523.2, also by Escobar and noted as cipher or deciphered in the CEHM records, were not opened
+- [x] siblings: DCXXI.1.73.2 and the six "Clave E" letters of `held.json` are done. DCXXI.2.175.2, 9.919.2, 10.961.2, 10.962.2, 10.980.1 and 15.1523.2, also by Escobar, were opened at the write-up (see above); three of them are still to be transcribed
 - [x] clear-pages: DCXXI.8.743.1 and 1.73.2 carry the clear text and give the key
 - [x] known-keys: the key is the one named "Clave E" on DCXXI.1.73.2
 - [x] print: this repository, its pull requests and issues, the DECODE list, two pages of Cryptiana and two web searches: nothing. HCPortal and Narváez's book of 2019 were not checked

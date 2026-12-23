@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chicherin to Litvinov, no. 563 (7 March 1920)</title>
+<meta name="description" content="A Soviet cipher telegram from Chicherin to Litvinov in Copenhagen, 7 March 1920, copied by a Polish radio station. The column order of the transposition was recovered from the ciphertext alone; 97 of 164 cipher words come out exactly.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+<div class="cipherstrip" translate="no"><span>SVA?C VMION OUZAI ORPAE ENNSN DORRT</span><br><span>judnalistykakfarbmanvstrechav</span></div>
+<p class="kicker">Petrograd &rarr; Copenhagen &middot; columnar transposition, width 29 &middot; 7 March 1920 &middot; key recovered from the ciphertext alone, partly deciphered</p>
+<h1>Chicherin to Litvinov, telegram no. 563, 7 March 1920</h1>
+<p class="sub">The Soviet foreign commissar tells his man in Copenhagen what to say to the Poles and the Finns, in a radio telegram that a Polish station copied down.</p>
+<p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; partial (97 of 164 cipher words exact)</span></p>
+<dl>
+  <dt>The telegram</dt><dd>Georgy Chicherin to Maxim Litvinov in Copenhagen, no. 563, dated 7 March 1920 and sent by way of Petrograd (radio 389).</dd>
+  <dt>Where</dt><dd>Central Military Archive (CAW-WBH), Warsaw, I.301.8.653, part 4, PDF pages 7 and 8. Catalogue number 10632.</dd>
+  <dt>The cipher</dt><dd>Russian in Latin letters, written in a grid of 29 columns and 34 rows and sent column by column in a mixed order.</dd>
+  <dt>How it was deciphered</dt><dd>The order of the columns was found by computer search on the ciphertext alone. It scores far above 5,000 random orders, and it also deciphers another telegram that names the same key.</dd>
+  <dt>What it says</dt><dd>Moscow alone holds back an anti-Polish wave; Finland gets nothing unless it negotiates without Poland; the Karelian government at Uhtua is &ldquo;liquidated&rdquo;; daily quarrels with Estonia.</dd>
+  <dt>Still open</dt><dd>67 of the 164 words have a wrong, missing or doubtful letter. Only one copy is known.</dd>
+  <dt>Credit</dt><dd>Feng-Yi (Hamilton) Wang (pull request #3351), with Gemini: transcription, column order, reading and translation. The telegram was listed in this project&rsquo;s catalogue.</dd>
+</dl>
+</div>
+
+<h2 id="the-telegram"><span class="num">01</span> The telegram</h2>
+<p>Polish radio station 9 copied the telegram on two sheets, and the copy was filed with the papers of Division II of the Polish Supreme Command. The address to Litvinov, the date, the number 563 and Chicherin&rsquo;s name are in clear. The text between them is in 198 groups of five letters. It ends with the words &ldquo;continuation follows&rdquo;.</p>
+<p>The next telegram in the same file, <a href="chicherin1920no576.html">no. 576 of 8 March</a>, is in the same kind of cipher with another key, and has its own page. So has <a href="chicherin1920no53.html">no. 53 of January</a>, in a third.</p>
+
+<h2 id="the-key"><span class="num">02</span> The cipher and the key</h2>
+<p>The closing figures, 9986, name the key and the length: key 9, and 986 letters, which is 29 columns of 34 rows. Four letters at the end only fill the last group. The columns were sent in this order, counted from zero:</p>
+<p><code translate="no">12 7 10 21 28 3 6 0 13 26 16 1 25 17 2 19 8 4 14 24 9 22 27 11 20 23 5 18 15</code></p>
+<p>By the contributor&rsquo;s account the search used no guessed words, only how well the letter sequences fit Russian; the search program is not in the folder. Two controls were scored with a small letter model built from a list of English words and from Russian text outside this group of telegrams. The order found scores &minus;2.99; the best of 5,000 random orders scores &minus;3.73, and the best of 5,000 shuffled ciphertexts &minus;3.87.</p>
+<p>A second check came in the project&rsquo;s review. Telegram no. 364 of 20 February 1920 (catalogue 6279), from Moscow to Litvinov, has the figures 9870: key 9 again, with the same width. The order found here gives connected Russian there too, and more of it than the order first fitted to that telegram on its own (632 against 602 of 863 letters). That telegram is still being worked on in pull request #3334 and is not read yet.</p>
+
+<h2 id="what-it-says"><span class="num">03</span> What it says</h2>
+<p>Words in square brackets have at least one letter that the ciphertext does not give.</p>
+<p><strong>Poland.</strong> Journalists such as Farbman are struck by the national feeling that the Polish plans have stirred up in Petrograd, even among the Red cadets when Zinoviev spoke to them.</p>
+<blockquote><p>&laquo;Нам было бы [легко] [вызвать] [громадную] [всенародную] антипольскую [кампанию], но мы сами не [хотим] разжигать [шовинизм]&raquo;</p>
+<p>&ldquo;It would be [easy] for us to [arouse] an [enormous] [nationwide] anti-Polish [campaign], yet we ourselves do not [wish] to inflame [chauvinism].&rdquo;</p></blockquote>
+<p>Litvinov is to warn the Poles through the press.</p>
+<p><strong>Finland, Norway and Karelia.</strong> Little is known in Moscow of the Finnish ministerial crisis. Finland will get something only if it starts to negotiate at once, without Poland. Moscow does not mean to lose its contact with Norway. It calls the Karelian movement a movement of rich peasants, and the government at Uhtua has been &ldquo;liquidated&rdquo;.</p>
+<p><strong>Sweden and Estonia.</strong> Krasin wants to travel through Sweden: will he be allowed to? With the Estonians there are daily quarrels, because they will not deal through Gukovsky or accept his visas. The last lines, on the radio messages of Birk, are damaged.</p>
+<p>The names are as the contributor identified them; this page has not checked them against other sources.</p>
+
+<h2 id="how-sure"><span class="num">04</span> How sure, and what is open</h2>
+<ul>
+<li>A word counts as exact only when the received letters give it with nothing changed: 97 of 164 (59.1%). Letter by letter, 898 of 974 (92.2%) agree with the reading (i and y counted as one letter). The other 67 words mostly have one or two wrong letters, from the radio reception or the copying.</li>
+<li>Two groups on page 7 were misread in the transcription. The sheet has <code translate="no">hrrhd</code> and <code translate="no">aitpr</code>, which give &ldquo;Agrarians&rdquo; and &ldquo;I do not answer&rdquo; (Birk&rsquo;s messages). The files and the counts here do not have this correction yet.</li>
+<li>The project&rsquo;s review, made by an AI agent, compared page 7 with the transcription; it opened page 8 but does not record a comparison of its groups. No person has checked the reading.</li>
+<li>No earlier reading was found. The telegram is not among the documents of 6 to 9 March 1920 in the printed Soviet diplomatic documents, volume II (<a href="https://dvp.sssr.su/II.pdf#page=400">pages 400&ndash;405</a>). The rest of that volume, the Soviet file copy and the British decrypts (HW 12) were not searched. Only another copy could mend the damaged words.</li>
+</ul>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>Central Military Archive of the Military Historical Bureau (CAW-WBH), Warsaw, Division II, I.301.8.653, part 4, <a href="https://web.archive.org/web/20200703192750id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_4.pdf#page=7">PDF pages 7&ndash;8</a>, public PDF archived by the Internet Archive on 3 July 2020. No image is shown here, because its terms of reuse are not known.</li>
+<li><em>Dokumenty vneshnei politiki SSSR</em>, vol. II (Moscow, 1958), documents 262&ndash;267, <a href="https://dvp.sssr.su/II.pdf#page=400">pp. 400&ndash;405</a>.</li>
+<li>Notes on earlier work: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/chicherin1920no563/PRIOR_ART.md">PRIOR_ART.md</a>.</li>
+</ul>
+<p class="muted">Working files, transcription, column order and reading: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/chicherin1920no563">targets/chicherin1920no563/</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

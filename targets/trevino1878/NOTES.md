@@ -60,11 +60,13 @@ cipher words; with these corrected no key value changes and Naranjo's score is 0
 - `59` or `57`, line 12 (9922-16) - read: 59; checked: image, decode, transcription; gives *deben*
 - `63` or `6 3` (9919-18, passage 2) - read: 63; checked: image, decode, transcription; gives the *d* of *datos*
 - `32` or `37` in *no [?se]* (9919-04) - read: 32, underlined on the sheet; checked: image, decode, transcription
-- 9920-50: *conducta* is written with 26 for 36; *pronto* with 50 for 5; a paper hole before the first number of *fondos*
+- `26` in the second *conducta* (9920-50) - read: 26, where the sense wants 36; checked: image, decode, transcription; gives *conducla*
+- `50` in *pronto* (9920-50) - read: 50, the 0 a filled blot; checked: image, decode, transcription; gives *prpnto*; the blind second transcription gives 5 (*o*) as the alternative
+- `1` in *fondos* (9920-50) - read: 1; checked: image, decode, transcription; the second transcription notes a paper hole before it that may hide a figure
 
 ## Remaining gaps
 
-- 23 words with a slip - blocker: no-key-material; the numbers on the forms do not give the word and the senders' drafts are not in the files
+- 23 words, 22 with a slip and one (que, 16 May) resting on a value learned later - blocker: no-key-material; the numbers on the forms do not give the word and the senders' drafts are not in the files
 
 ## Escalation
 

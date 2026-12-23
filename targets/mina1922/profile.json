@@ -83,14 +83,14 @@
         "to": "unknown"
       },
       "language": "Spanish",
-      "pages": 2,
+      "pages": 3,
       "cleartext_in_document": "mostly clear",
       "plaintext": {
         "location": [
-          "none"
+          "separate folio"
         ],
-        "partial": true,
-        "source": "The CEHM record summarises the letter and names some of the people in square brackets."
+        "partial": false,
+        "source": "Third image of the document: a handwritten sheet of the time with the nine cipher runs in clear. Found at the write-up, after the key."
       },
       "length": {
         "tokens": 101,
@@ -274,9 +274,9 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
-      "found": "not found",
-      "where": "No prior decipherment in CEHM catalogue, Narváez (2015), DECODE, HCPortal, Cryptiana, or cyphersolver. For the six letters of 1922 to 1924: DCXXI.10.1026.2 has a pencil gloss beside every run. The CEHM records summarise the letters and name some of the people in square brackets. No published reading found on 23 Dec 2026; No record in the public DECODE list, nothing on the Cryptiana index and unsolved page. HCPortal and Narváez's book of 2019 were not checked.",
+      "exists": "partial",
+      "found": "after reading",
+      "where": "No prior decipherment in CEHM catalogue, Narváez (2015), DECODE, HCPortal, Cryptiana, or cyphersolver. For the six letters of 1922 to 1924: DCXXI.10.1026.2 has a pencil gloss beside every run. DCXXI.8.760.2 has a sheet of the time with its nine runs in clear, found at the write-up. The CEHM records summarise the letters and name some of the people in square brackets. No published reading found on 23 Dec 2026; No record in the public DECODE list, nothing on the Cryptiana index and unsolved page. HCPortal and Narváez's book of 2019 were not checked.",
       "used": false
     },
     "inputs": [

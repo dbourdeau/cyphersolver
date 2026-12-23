@@ -12,7 +12,7 @@ Translated from `reading_seven_pages.md` (contemporary Stockholm interlinear dec
 
 ## `00177` (17 Dec 1763)
 
-... and following the example of the Prussian Envoy Rexin could have left me alone in the front line and sheltered himself behind the pretext that the matter concerned only me as the senior in precedence. Your Excellency will also not find it inappropriate to show the Danish Court some gratitude for such conduct on his part, which in future could have a useful effect for His Royal Majesty's high service. The Prussian Envoy's conduct throughout all this has been quite peculiar. Out of high regard for his Court and since he was considered ...
+... following the example of the Prussian Envoy Rexin, could have left me alone in the front line and sheltered himself behind the pretext that the matter concerned only me as the senior in precedence. Your Excellency will also not find it inappropriate to show the Danish Court some gratitude for such conduct on his part, which in future could have a useful effect for His Royal Majesty's high service. The Prussian Envoy's conduct throughout all this has been quite peculiar. Out of high regard for his Court and since he was considered ...
 
 ## `00183`
 
