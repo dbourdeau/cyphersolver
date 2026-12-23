@@ -63,13 +63,14 @@ The clear pages were transcribed twice. Reader A had read the machine transcript
 
 ## Prior art, 23 December 2026
 
-- This repository, its issues and pull requests: nothing on these letters. A note in `research/leads.json` says that inv. 346-370 (Wijngaerden and others) are "partly in cipher", with no scan and no key. Catalogue 377 is another cipher (Wijngaerden 1671-72, 1.01.02 inv. 12586). Issue #3244 (Rumpf, inv. 367) describes a system of the same family; it is not ours and is not used here.
+- This repository, its issues and pull requests: nothing on these letters. The harvest of 11 November 2026 has the inventory line of inv. 346 as a raw hit (`research/sweep_2026-11-11_dutch_oai/na_hits.jsonl`, line 4081), never made a lead. The `new cipher` credit is asked under the rule in issue #2630. A note in `research/leads.json` says that inv. 346-370 (Wijngaerden and others) are "partly in cipher", with no scan and no key. Catalogue 377 is another cipher (Wijngaerden 1671-72, 1.01.02 inv. 12586). Issue #3244 (Rumpf, inv. 367) describes a system of the same family; it is not ours and is not used here.
 - DECODE, public search: no record for Wijngaerden; the "Fagel" records are the 18th-century keys of 1.10.29 inv. 5345 and States General letters of other years.
 - Printed editions: two web searches found nothing; no edition was opened.
 
 ## Remaining gaps
 
 - Only the passages on the seven scans are done. The rest of inv. 346 was looked at in reduced images only.
+- Looked at in reduced images, for more letters in this key: inv. 345 (Wijngaerden to the States of Holland, 66 scans) and inv. 352 (le Maire, Copenhagen, 1672-79, 198 scans). No cipher seen. In inv. 346, the letter of Beaumont of 2 May 1673 (scans 0104-0107) is in another cipher and has a decipherment of the time. Inv. 347 was not looked at.
 - The small gloss on scan 0019 is hard to read in places (`verification/gloss_0019_second_reader.txt`).
 
 No image is copied here.
