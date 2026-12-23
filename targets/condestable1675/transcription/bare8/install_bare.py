@@ -1,5 +1,6 @@
 """Copy the nine bare letters' settled files, decodes, readings and translations into the target folder.
-Usage (from bare/): python3 -I install_bare.py TARGETDIR"""
+Usage (from bare/): python3 -I install_bare.py TARGETDIR
+A record of how the files were made (22 Dec 2026); its key v8 readings and decodes have since been replaced by those of key v9."""
 import re, shutil, sys
 T = sys.argv[1]
 M = {'B001': ('2411f001', 'Mss/2411 f. 1r-v (vol. 4 images 3 R, 4 L)', 'undated, 1676 (bound at the head of Mss/2411)'),

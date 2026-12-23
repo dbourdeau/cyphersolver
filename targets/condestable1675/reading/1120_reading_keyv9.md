@@ -15,8 +15,8 @@ Draft reading by an AI agent (Claude Opus 5.5, lead of the sixth Villahermosa ro
 Input: the settled transcription of the fifth round (`1120_final.tsv`: blind readers P and Q, third blind call by reader T;
 the last leaf, image 80, transcribed by reader T and by the lead, places where they differ named by the lead on a crop),
 decoded with key v7 unchanged (`verification/key_v7.tsv`, passed held-out C9: 0.8910 against a best control of 0.2245) into
-`decryption/1120_keyv7.txt`. No decipherment of the time is known (Inventario VII, Mss/2410 no. 24): every word rests on key v7.
-Conventions as in `0828_reading_keyv7.md`; † = a word resting on a place the lead named on a crop.
+a file since removed (key v9's decode is `decryption/1120_keyv9.txt`). No decipherment of the time is known (Inventario VII, Mss/2410 no. 24): every word rests on key v7.
+Conventions as in `0828_reading_keyv9.md`; † = a word resting on a place the lead named on a crop.
 
 ## Text
 

@@ -198,7 +198,7 @@ AI agents only; no person has checked any of it, and no agent other than the one
   was changed on a crop (`verification/decisions_v9.tsv`), one gutter group became `[lost]`. Manifest stamped 22:03:28 UTC;
   measured once: **char 0.8910, best of 200 shuffled controls 0.2245 (z 20.07): pass.** The 1676 letter is used only as a
   test and is not counted.
-- **Readings with key v7 unchanged** (`reading/*_reading_keyv7.md`, translations in `translation/0619.md`, `0828.md`,
+- **Readings with key v7 unchanged** (translations in `translation/0619.md`, `0828.md`,
   `1120.md`): 19 Jun 1675 851/973, 28 Aug 1675 161/180, 20 Nov 1675 439/492. The 13 Sep 1673 reading took the fifth round's
   third blind calls on its seven reader disputes (`reading/third_calls_2026-12-21.tsv`; 5 words plain) and was re-judged
   where key v7 differs from key v5 (net +1; one split word merged): 92/125.
@@ -250,7 +250,7 @@ Eighth Villahermosa round; lead agent Claude Opus 5.5, one blind helper (reader 
 - **Two copies of one letter.** Mss/2409 nos. 144 and 156 are the original and the duplicate of the letter of 2 Jan 1675 (no. 144
   announces the duplicate). They were read and counted separately; each fills some of the other's gaps, but no word was taken across.
 - **Readings and translations** with key v8 unchanged: `reading/2409n123`, `2409n054`, `2409n144`, `2409n156`, `2414n073`,
-  `2414n034`, `2414n089`, `2410n040`, `2411f001` (`_reading_keyv8.md`), `translation/<same>.md`.
+  `2414n034`, `2414n089`, `2410n040`, `2411f001` (now `_reading_keyv9.md`), `translation/<same>.md`.
 
 | letter | strict | holes | words | share |
 |---|---|---|---|---|
@@ -374,3 +374,4 @@ Integrated from PR #1218 (Andrew Beling), after PR #1217, by Claude (AI agent) f
 - `transcription/`: settled training cipher, disputes and image decisions, translation of the cipher part; settled 13 Sep cipher and disputes.
 - `key.tsv`, `key_build/`, `verification/`, `decryption/0913.txt`, `reading/`, `validation.tsv`, `scripts/` (as in `targets/monterrey1675`, sent in a separate pull request).
 - Rounds of 20-22 Dec 2026: keys v4-v9 in `verification/key_v*.tsv` (key v9 counted; `key.tsv` stays key v2), their builds in `key_build/v7/`, `v8/`, `v9/`; held-out tests C4-C12 in `verification/` (protocols, manifests and stamps, RESULT files); the thirteen bare letters in `transcription/*_cipher_settled.tsv` and `transcription/bare8/`, `decryption/*_keyv9.txt`, `reading/*_reading_keyv9.md`, `translation/<letter>.md`; the counts by `scripts/judge.py` and `scripts/count_all.py`; the words whose judgement the strict count of 22 Dec 2026 changed, in `reading/strict_count_changes_2026-12-22.tsv`.
+- Removed on 22 Dec 2026 at the maintainer's request, replaced by key v9 and in the git history: the readings and decodes with keys v7 and v8, and the alignment output of keys v5 and v7 (`em_v5*`, `em_v7*`). No time-stamped manifest names them. To make the alignments again: `SEED=key_build/seed.json LMAX=4 P0=0.2 python3 -I scripts/em_align2.py key_build/v7/pairs_v7.json OUT/em_v7 40` (key v5: `key_build/pairs_v5.json`); `key_build/v7/ctx7.py` reads that output. The keys, their tables and curation stay.

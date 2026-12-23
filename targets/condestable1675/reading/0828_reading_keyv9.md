@@ -14,7 +14,7 @@ removed. A few unread places that key v8 now reads were re-read by hand (listed 
 Draft reading by an AI agent (Claude Opus 5.5, lead of the sixth Villahermosa round), 21 Dec 2026; no person has checked it.
 Input: the settled transcription of the fifth round (`0828_final.tsv`: blind readers P and Q, third blind call by reader T,
 two places named by the lead on a crop, 0828-19 and 0828-25), decoded with key v7 unchanged (`verification/key_v7.tsv`,
-passed held-out C9: char 0.8910 against a best control of 0.2245) into `decryption/0828_keyv7.txt`. No decipherment of the
+passed held-out C9: char 0.8910 against a best control of 0.2245) into a file since removed (key v9's decode is `decryption/0828_keyv9.txt`). No decipherment of the
 time is known for this letter (Inventario VII, Mss/2410 no. 50, "en cifra en su mayor parte"): every word rests on key v7.
 
 Conventions as in `0913_reading_keyv5.md`: plain words = settled groups with key values unchanged, joined into words by the
