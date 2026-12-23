@@ -1,0 +1,66 @@
+# Stage 2. plain = sure; {word} = probable; [...] = unread; <...> = clear text. u stands for u/v, i for i/j/y.
+# Counted unit = one word in cipher. Line numbers as in stage 1.
+## LEAF 6
+02 <daer by vuegende dat> ouermits onse wtersten noot die dagelicx meer
+03 ende meer wascht wii <uwer L.> seer instantelic uersuecken egheen [384] te
+04 willen {sparen} dan wii {noch} {gesecoureert} moghen worden waer met die
+05 handelinge in ons <voors. schryven> {uermelt} {uerhindert}
+06 sal worden [485] het is {hoochtit} dat {men} {ons} secourere
+07 ende onse {behoudenisse} is in [341] gelegen <Ende desen aengaende(?) ...>
+## LEAF 8
+01 <... uwe Ex.tie ende E.> doer <de leste>
+02 {gedeputeerde} <van weghen den leden deser Stadt uwe Ex.tie ende E. zullen underricht wesen> uan sobre
+03 [311] ende grooten noot uan alle saecke insonderheit uan coren daer in die stadt haer beuindt <ende>
+04 <kunnen uwe Ex.tie ende E. wel oordeelen hoe vele den selven> noot {tsedert} <toeghenomen> {moet} siin <ende>
+05 {ommogeli} <zal> die saecke langer te moghen {houden} staende [300] het secours
+06 <ende> {ontset} op {tspoedichste} <nyet> en {wordt} te weghe {gebrocht} <dat>
+07 <den> noot die {wete} <sal> stellen <weer(?) van noode zal wesen tot> die gemeinte {uersekerinhe}
+08 <sonder> die het alderuuterste uerwachtende <te laeten> uallen
+09 in de genade ende ongenade <vanden> uianden <doch alsoo men van> particuliere
+10 tractaten egeen ander(e) {urucht} en can uerwachten <dan dat>
+14 <ende by alle ... weghen te betrachten> het accort generael <ende dat>
+15 <met aller vlyt yl ende spoet, want het> secours ende tractaet generael <beyde>
+16 {faillerende} <zien wy de zaecke zoo gedisponeert dat de> [171] sullen {genootsaect}
+17 wesen {te} resolueren <nyet tghene dwelck> zii wel {wouden} wenschen
+18 ende begeren <maer wat hen den> uuitersten noot ende <gheleghentheyt>
+19 uan {henne} saecke sal {beuelen} <Tzedert dat ...>
+23 <licht noch met> [491] [137.en] tot {Dambrugge} ende {houden} oick het {welfsel}
+24 uan {Sinte} {Bernaets} <dan den> uiant daer op enich gewelt doende
+25 is {ommogelick} die {plaetse} te {houden} <Ons voorts ghedraeghende ...>
+
+## COUNTS (cipher words only)
+LEAF 6: sure 38, probable 9, unread 3, total 50
+LEAF 8: sure 90, probable 26, unread 5, total 121
+
+## WHY PROBABLE
+L6.04 sparen: gt not in key (=sp). noch: sign read "mu?" corrected to sw=no (key mu=mo gives "moch", no sense). gesecoureert: 64p not in key (=re); b taken as e/co: ge.se.co.ur.[re].er.t.
+L6.05 uermelt: 55p?/51p, me preferred. uerhindert: ck.49.v.40.48p.bs.ch; key v=po(/we) gives "uerpoindert", nonsense; needs h.
+L6.06 hoochtit: sign a?/ci corrected to ci=t. men: 361 not in key, context only (key neighbours 360 mael, 362 middel). ons: bz?/bq.
+L6.07 behoudenisse: "z" corrected to 3=ho; 17 not in key (=ud); b=e.
+L8.02 gedeputeerde: 12_ not in key (=pu).
+L8.04 tsedert: dc gives i ("tiedert"); s wanted. moet: lambda not in key (=mo).
+L8.05 ommogeli: literal om.[mo].ge.li, no final c(k); sense onmogelyck. houden: "z" corrected to 3=ho.
+L8.06 ontset: the key gives "onsedt", all signs in key; a t is missing after on. tspoedichste: caret group 35^?/33^, 35^=di. wordt: 463 not in key, context (464=worden). gebrocht: X not in key (=bro).
+L8.07 wete: we.t.u; u=h normally ("weth"), e twice in the key. Neither is certain: "die wet sal stellen". uersekerinhe: 51^ not in key (=ri); literal -inhe, g missing.
+L8.10 urucht: 65_ not in key (=uru); the b before it is taken as e ending "andere".
+L8.16 faillerende: 30 not in key (=il). genootsaect: "mu" corrected to sw=no; ax=o (minority value).
+L8.17 te: written te, not in key, taken as plain syllable. wouden: v.ck.47p.ar; key v=po(/we) does not give a word; "souden" equally possible.
+L8.19 henne: ck?/ek, ek=nn. beuelen: 58p not in key (=le or el).
+L8.23 Dambrugge: 22_ not in key (=bru), eq corrected to eg=gg (eq=bl gives nonsense), b=e; place name by context. houden: 3=ho. welfsel: s has f only as a minority value (uo usual); an odd word in place.
+L8.24 Sinte: 52^ not in key (=si/sin). Bernaets: by?; literal be.r.na.et.s, i.e. St Bernaerts by context.
+L8.25 ommogelick: lambda. plaetse: 16p not in key (=pla). houden: 3=ho.
+
+## DOES NOT RUN SMOOTHLY
+L8.03 "saecke" singular after "alle". L8.05-06 "staende [300] het secours <ende> ontset ... nyet en wordt": 300 should be a conjunction; if it were 388 the key gives "noot".
+L8.07 "tot die gemeinte uersekerinhe". L8.19 "sal beuelen" has no clear object. L8.23 "het welfsel".
+L6.06 "secourere" has no final n in the cipher.
+
+## GROUPS NOT IN THE KEY
+L6: 384 (alt. 364), gt, 64p, 485, 361, 17, 341 (and "z", "cs" as written in stage 1)
+L8: 12_, 311, lambda (x3), 300, 463, X, 51^, 65_, 30, 171, te, 58p, 491, 137, 22_, 52^, 16p (and "z" as written; 33^ as rejected alternative)
+
+## STAGE 1 GROUPS I WOULD NOW CORRECT (stage 1 left unchanged)
+z -> 3 (L6.07; L8.05, 23, 25). mu -> sw (L6.04; L8.16). lambda is probably the key's mu=mo (L8.04, 05, 25).
+L6.06 a?/ci -> ci. L6.06 bz? -> bz. L6.06 ch?/cs -> ch. L6.05 55p?/51p -> 55p.
+L8.04 dc?/de -> dc (s expected). L8.05 388?/300 -> 300. L8.06 35^?/33^ -> 35^. L8.19 ck?/ek -> ek. L8.23 eq -> eg. L8.24 by? -> by.
+These corrections, except where the shape is stated in stage 1 as an alternative, were suggested by the key and the sense, so they are not blind evidence.
