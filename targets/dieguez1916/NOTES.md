@@ -1,0 +1,52 @@
+# dieguez1916: General M. M. Diéguez, Guadalajara, to General Enrique Estrada, Empalme, 22 June 1916
+
+Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/73, PDF p. 47. Not a catalogue entry. The scan is linked, not copied.
+
+**Read.** 20 of 20 cipher words are sure (100 %).
+
+[Reading](texts/t1_reading.md) ([English](texts/t1_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_73.pdf#page=47))
+
+| Text | Groups | Cipher words | Sure | Restored | Not read |
+|---|---|---|---|---|---|
+| Telegram, PDF p. 47 | 84 and one struck out | 20 | 20 | 0 | 0 |
+
+A word is *sure* when every letter comes from the key as typed.
+
+## The sheet
+A typed copy with an initial, dated Guadalajara, 22 June 1916, addressed to "General Enrique Estrada, Jefe de las C. del Yaqui, Empalme, Son.", marked URGENTE. One run of 84 two-figure groups stands between clear text. **No letters or words are written over or under the numbers.** After the group 10 in the fifth line a group is struck out in ink (it looks like 24) and is not counted; a pencil stroke stands beside the 00 of the third line.
+
+## Key
+Four runs of the alphabet a to z over the numbers 1-26, 27-52, 53-78 and 79-100 (00 = 100), starting at 1 = v, 27 = o, 53 = e, 79 = s. The last run has 22 numbers. Full list in [key.tsv](key.tsv). It is the same table as in carranza1915, aguilar1915, aguilar1915b and galindo1915, with other starting letters.
+
+Bernardo Montalvo found it with a search over the four starting letters, scored with Spanish letter sequences.
+
+## Test
+Made by the contributor for this folder: an exhaustive search on the first 42 groups alone gives the same four letters. The other 42 groups, not used in the search, score -1.632 per letter; the best of 2000 keys with random starting letters scores -5.831 and the best of 2000 shuffled keys -6.399. Details in [verification/MEASURE.txt](verification/MEASURE.txt). The maintainers ran the key with their own script and compared the 84 groups with the scan in the review of issue #3298.
+
+## Transcription doubts
+- 91 (line 5, the group before 00 10) - read: 91, the first figure badly printed, could be 21 or 81; checked: image, decode; 91 gives the e of *ese*
+- 00 (line 3) - read: 00, clear, with a pencil stroke beside it; checked: image, decode; it gives the n of *mando*
+
+## Context
+The telegram is of the day after the fight at Carrizal (21 June 1916) between Mexican troops and a column of the Punitive Expedition. Sonora was under General P. Elías Calles; Diéguez commanded the Western Division from Guadalajara. PDF p. 50 of the same volume is a reserved circular of the Minister of War, General Obregón, of the same day, in clear, on the arrest of priests and former "científicos" if war came; it is another text, not a translation of this telegram.
+
+## Limits
+- The groups were read from the scan and compared with it by AI models. No person has checked the transcription or the reading.
+- "Su mensaje": the message of Estrada that this answers was not found in the volume (66 pages, all looked through).
+
+## Remaining gaps
+- none
+
+## Escalation
+- [x] siblings - no other cipher telegram of Diéguez with these starting letters in the volume
+- [x] clear-pages - the whole volume (66 pages) was looked through for a draft or translation; none found
+- [x] known-keys - same table as carranza1915 and aguilar1915, other starting letters
+- [x] print - no printed copy found in the works named under Prior work; Fabela's Documentos históricos, the most likely place for the telegrams of June 1916, was not consulted
+- [x] key-rebuild - the table is regular and complete
+- [n/a] retry - nothing is open
+
+## Prior work
+Not found on 23 Dec 2026 in this repository as cloned that day (every targets/*/profile.json and catalogue.json searched for the shelfmark) or in its issues and pull requests through #3261 (copy of 22 Dec), in the online catalogue records of CEHM-Carso, or by keyword in the OCR text of a short list of printed works (the Libro Rojo on Columbus, Barragán's Historia del Ejército y de la Revolución Constitucionalista, Matute, Ulloa). Not checked: DECODE and Cryptiana live, HCPortal, Isidro Fabela's Documentos históricos de la Revolución Mexicana, R. Narváez's articles and book on Mexican keys. No claim of a first reading.
+
+## Credit
+Bernardo Montalvo (0xmontalvo), issue #3298: found the telegram, transcription, key and reading, made with Claude (Anthropic). Zenodo, https://doi.org/10.5281/zenodo.25549248, CC BY 4.0.
