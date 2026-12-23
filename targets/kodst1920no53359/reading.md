@@ -1,0 +1,5 @@
+# Reading: Deputy Chief of General Staff Kuliński to Polish Military Representative in Gdańsk, 19 November 1920: Kod St I Hughes cipher telegram 53359 (Sz. No. 53379/II) ordering urgent verification of reported Russian-German activity by Bermondt-Avalov and von der Goltz in Gdańsk (CAW-WBH I.301.8.640/1 p. 88, catalogue 6301)
+
+# @L01: [...] w [...]ie [...]je dnia 15 listopada : [...] [bm] a [...] o [...] rosyjsko-niemieck[ich] [...]ów w Gdańsku. Przybędą Awałow, [...]ski i [Go]ltz. [...]em ma być akcja na [...] w [...]enia wojsk polsk[ich] do G[...]. Plan[ują] [...]owców dla [...]nia [...] [sze]k w [...]ich. Niezwłocznie powyższą wiadomość sprawdzić i zbadać czy ostatnie [...]ie [...]ów nie [...] [je] w [...] z [...]any[m] [...]em.
+
+[...] w [...]ie [...]je dnia 15 listopada : [...] [bm] a [...] o [...] rosyjsko-niemieck[ich] [...]ów w Gdańsku. Przybędą Awałow, [...]ski i [Go]ltz. [...]em ma być akcja na [...] w [...]enia wojsk polsk[ich] do G[...]. Plan[ują] [...]owców dla [...]nia [...] [sze]k w [...]ich. Niezwłocznie powyższą wiadomość sprawdzić i zbadać czy ostatnie [...]ie [...]ów nie [...] [je] w [...] z [...]any[m] [...]em.
