@@ -4,4 +4,4 @@
 
 **Deciphered Russian cipher passages (in English translation):**
 
-> Novograd-[Volynsky] *(2 July 1920, 10-verst map, ref. 412621)*: Your d[i]rective u[nder] no. [3]4 ... *(140 ...)* [of July?], 7/[4]96/sec, received. *(period, no. 1886)* Chief of Field Army Staff of the 1[st] Cav[alry Army] Z[o]to[v], Military [C]ommissar Ponukovsk[y], for Chief of [Operations] Directorate of the Army Shapoval[ov].
+> Novograd-[Volynsky] *(2 July 1920, 10-verst map, ref. 412621)*: Your d[i]rective u[nder] no. [3]4 ... *(140 ...)* [of July?], 7/[4]96/sec, received. *(period, no. 1886)* Chief of Field Army Staff of the 1[st] Cav[alry Army] Z[o]to[v], Military [C]ommissar Pon[u]kovsk[y], for Chief of [Operations] Directorate of the Army Shapoval[ov].
