@@ -1,0 +1,3 @@
+# Translation: NDWP Division II to Capt. Myszkowski in Riga, 17 January 1920: two-part 4-digit Kod St I cipher telegram Ew. No. 69/II reporting Polish-Latvian capture of prisoners and rolling stock, Latvian advance via Wielony and Nowy Ryków, and temporary capture of Owrucz (CAW-WBH I.301.8.652/1 p. 24, catalogue 6728)
+
+After the capture of [...], [...] reached the [...] [...]. [...] prisoners, numerous railway rolling stock, and stores of war materiel were [...]. The fighting was [...] fierce. [...]. The Latvians, [...] in [...] toward [...], occupied [...], Wielony (Viļāni), Nowy Ryków (Jaunrikava), and [...] the [...] - Pskov [...] in the [...] [...]sów[...] (Kārsava). [...] action is in progress. We temporarily occupied Owrucz, [...] large booty. In Podolia [...].

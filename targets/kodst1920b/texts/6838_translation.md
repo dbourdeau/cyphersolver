@@ -1,0 +1,3 @@
+# Translation: NDWP Division II to Polish Military Attaché in Belgrade, 24 March 1920: 4-digit Kod St I Hughes telegram Ew/5 No. 11200/II on internment of Gen. Bredov's White Russian group in Poland pending return to Denikin and transit to Yugoslavia (CAW-WBH I.301.8.652/2 pp. 123-124, catalogue 6838)
+
+In reply to your No. [...] stop. General Bredov's group [...] onto our territory in the Now[...] area and will remain in [...] [...] the possibility of [...] with arms to Denikin. An appropriate [...] regarding [...] on the territory of Poland was [...] by General B[...] and a [...] of the Supreme Command. Russian [...] [...] [...] to come to Poland. The eventual departure of General [...]ski's [...] to [...] will meet with no obstacles.
