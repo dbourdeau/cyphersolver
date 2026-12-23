@@ -1,6 +1,6 @@
 # Damas 1787: the governor of the Windward Islands to the minister of the Navy, Martinique, 2 Nov 1787
 
-Status: read in part (Brice Dudout; recounted 3 Dec 2026 under the rule of 19 Nov 2026, sure words only: 285 of 302 cipher words = 94.4%, two words short of the bar; 3 probable, 10 restored, 4 unresolved. Was 281 sure / 286 with probables = 94.7% on 5 Nov 2026; three numbers now come from cipher/clear pairs of the time, see "Three values from pairs of the time").
+Status: read in part, on the 95% bar since 22 Dec 2026, class left to the maintainer (Brice Dudout; sure words only: 287 of 302 cipher words = 95.03%; 3 probable, 8 restored, 4 unresolved. Was 285 = 94.4% on 3 Dec 2026. Was 281 sure / 286 with probables = 94.7% on 5 Nov 2026; three numbers now come from cipher/clear pairs of the time, see "Three values from pairs of the time").
 
 Contributed by Brice Dudout (Europe chiffrée), 28 Oct 2026. Not in the catalogue. Published write-up:
 https://bdudout.github.io/europe-chiffree/en/documents.html#damas-1787
@@ -24,7 +24,7 @@ K6 frozen, then tested on a held-out letter of the same cipher (Bouillé no. 415
 
 ## Reading
 
-First published decipherment, to our knowledge. Count of 3 Dec 2026 under the rule of 19 Nov 2026 (README Conventions: only sure words count as read): cipher part (463 numbers, 302 words), 285 sure (94.4%), 3 probable {x}, 10 restored from the sense [x], 4 unresolved ‹…› (‹269›, ‹464›, ‹686›, ‹190›): read in part, two words short of the 95% bar (287). The three numbers 208 = j'ai, 762 = tant and 493 = chacun now come from cipher/clear pairs of the time (key.tsv), so J’ai (2 words), tant and chacune are sure; before: 281 sure, 5 probable, 12 restored.
+First published decipherment, to our knowledge. Count of 22 Dec 2026 under the rule of 19 Nov 2026 (README Conventions: only sure words count as read): cipher part (463 numbers, 302 words), 287 sure (95.03%), 3 probable {x}, 8 restored from the sense [x], 4 unresolved ‹…› (‹269›, ‹464›, ‹686›, ‹190›): exactly on the 95% bar (287), with no margin. Tabago (831, twice) is now attested by two cipher/clear pairs of the time; before: 285 sure (94.4%). The three numbers 208 = j'ai, 762 = tant and 493 = chacun now come from cipher/clear pairs of the time (key.tsv), so J’ai (2 words), tant and chacune are sure; before: 281 sure, 5 probable, 12 restored.
 
 Files: `transcription.txt`, `decryption.txt`, `reading.md`, `translation.md`, `key.tsv`.
 
@@ -32,14 +32,14 @@ Files: `transcription.txt`, `decryption.txt`, `reading.md`, `translation.md`, `k
 
 - Context. In September–October 1787 the Prussian intervention in Holland, backed by Britain, raised fears of an Anglo-French war; France backed down at the end of October. Damas does not know it yet: he plans the defence of the islands France held after 1783 (St Lucia, Tobago) and thinks of retaking Dominica, returned to Britain at the peace of 1783 after Bouillé took it in 1778. The artillery he lacks had left with de Grasse’s squadron in 1781–1782; the rest of the name (Saint‹…›) is not written: the encipherer put only the number for “saint”.
 - Probable words {x}, with justification. {entièrement}: ent.788.e.ment, 788 = ièr not attested. {affûts}: af.90.s; 241 = af is glossed; 90 not attested. {attendant}: at.te.n.620, 620 = dant not attested.
-- Words restored [x], with justification. [guerre]: 300 (“si la 300 avec l’741 avoit lieu”); 710 = guerre is glossed, 300 would be a homophone; the same phrase recurs below with 710 (“si la guerre survient”). [Angleterre]: 741, the only possible country in 1787 against the “isles angloises”. [d’]: 808 (“je n’ai pas reçu 808 ordres”). [lieu]: 644 (“qu’il y ait 644 à craindre”). [et] (×4): 244, always between two coordinated terms (“munitions 244 artillerie”, “sa garnison 244 celle de la Martinique”, “deux cent trente 244 celle de…”). [Tabago] (×2): 831, paired with St Lucia as in the clear part (“Sainte-Lucie et Tabago”).
+- Words restored [x], with justification. [guerre]: 300 (“si la 300 avec l’741 avoit lieu”); 710 = guerre is glossed, 300 would be a homophone; the same phrase recurs below with 710 (“si la guerre survient”). [Angleterre]: 741, the only possible country in 1787 against the “isles angloises”. [d’]: 808 (“je n’ai pas reçu 808 ordres”). [lieu]: 644 (“qu’il y ait 644 à craindre”). [et] (×4): 244, always between two coordinated terms (“munitions 244 artillerie”, “sa garnison 244 celle de la Martinique”, “deux cent trente 244 celle de…”). (Tabago, 831, twice, was restored here until 22 Dec 2026; see the pairs below.)
 - Unresolved. ‹269›s (“vous verrez par les 269.s que l’on prend dans cette isle”: “measures”, “dispositions”?); ‹464› (“il faut en 464 un approvisionnement”; 464 = “ar” in a 1779 gloss, which gives no sense here); ‹686› (“un approvisionnement de 686 et de boulets”: powder?); ‹190› (“à l’190 de la marine”: arsenal?).
 - Prior work. The inventory marks the piece “ciphered” without summarising the cipher; no decipherment on the images or the neighbouring leaves (store return of 1 November and Foulquier’s letter of 12 November, both in clear); nothing in Daniel Bourdeau’s repository (28 October 2026).
 
 ## Remaining gaps
 
 - Codes 269, 464, 686 and 190 (4 words, each once) - blocker: no-key-material; not glossed in the K6 key (464 = "ar" in a 1779 gloss gives no sense here)
-- The 10 words restored from the sense (guerre 300, Angleterre 741, d' 808, lieu 644, et 244 four times, Tabago 831 twice) - blocker: no-key-material; the numbers are not attested in K6 nor in the pairs of the time and are forced by the syntax
+- The 8 words restored from the sense (guerre 300, Angleterre 741, d' 808, lieu 644, et 244 four times) - blocker: no-key-material; the numbers are not attested in K6 nor in the pairs of the time and are forced by the syntax
 - The 3 probable words ({entièrement} 788, {affûts} 90, {attendant} 620) - blocker: no-key-material; one number in each word has no attested value (90 checked on the image, 18 Nov 2026: a clear 90, not 99); 90 = fût is a proposed value from isologue evidence (issue #2507, Brice Dudout: row T10 of the same table in another cipher, grassebouille1779 code M, gives af.fu at the place of af.90.s), not counted until a clear text or gloss confirms it (round 12 review, 17 Dec 2026), so {affûts} stays probable
 
 ## Escalation
@@ -76,6 +76,36 @@ remains unresolved in martinique1778 f. 19 in that target's own files; this note
 Count, sure words only (README Conventions, 19 Nov 2026): 285 sure of 302 cipher words = 0.944 (was 281 = 0.930 sure
 only); 3 probable, 10 restored, 4 unresolved. The class stays read in part: the bar needs 287. The images (ANOM IREL)
 carry no licence and are not included.
+
+## 831 = Tabago from two pairs of the time (22 Dec 2026)
+
+Brice Dudout, with Claude agents. Two letters of 1782 in the same code survive in ANOM COL C8 A 81 with their clear
+text beside them:
+
+| cipher | clear of the time |
+|---|---|
+| f. 105 (image FRANOM23_C8A_081_0180, l. 2-3): `...332.482.56.45.822. / 266.831.` | f. 106-107 (images 0183-0184): "alors il n'y aura plus a craindre que pour S.t Vincent / et Tabago." |
+| f. 97 ff. (image 0168): `369.397.817.417.786.266.831.45.439. / 719.607.817...` | f. 99 v. (image 0171), headed "déchiffrement" on f. 99: "S.t Eustache et tabago pour sauver les autres" |
+
+The neighbours are values the key already had: 56 que, 45 pour, 822 Saint-Vincent, 266 et; 369 saint, 397 eu, 817 s,
+417 ta, 786 che, 719 ver. (439 has the value nu in the key; here the clear wants *sau*, which is left open.) So 831 = Tabago stands on two independent uses, not on the sense of Damas's letter.
+
+How it was read: rule and counting written and hashed first (SHA-256 370d10e5...a96d13, local, not timestamped outside).
+Two fresh Claude Sonnet readers, each blind to the other, to the key and to the question, transcribed the crops: one the
+numbers, one the French. The first read 831 in both pairs and at both places in Damas (images FRANOM23_C8B_16_0261,
+l. 10 and l. 17 of the page's cipher); all 51 of its groups on Damas's leaves agree with `transcription.txt`. The second read
+"Tabago" at both aligned places. Model readings, not a person's.
+
+Count: 285 -> **287 of 302 = 95.03%**, the smallest number that reaches 95%. One word lost puts it under the bar.
+
+Not counted, for a later check:
+- *{entièrement}* (226.788.17.245): the first pair of f. 97 has `226.788.361.380` = "entiers de terre", so 788 is *iers*
+  there, a plural. A use for *-ier-* without s is still wanted; the word stays probable.
+- 269 (*précautions*), 741 (*Angleterre*) and 808 (*vos*, which would make it "vos ordres", not "[d']ordres"): each is
+  attested once, by a modern transcription or translation filed with the letters (C8 A 81 f. 114; C8 B 15 no. 61 bis), read
+  by one model reader that knew the question. They stay as they were.
+
+The images (ANOM IREL) carry no licence and are not included.
 
 ### Integration check (3 Dec 2026, maintainer review round 5, PR #1211)
 
