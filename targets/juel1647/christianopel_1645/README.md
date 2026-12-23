@@ -1,7 +1,18 @@
 # The same cipher in 1645, and how it works: three tables
 
 23 December 2026, Brice Dudout, with Claude Opus 5.6 agents. No person has checked the signs. The texts of 1645 were **already read at the
-time**: the clear is written over the numbers. What is added here is the key, its test, and what it gives on the register of 1647.
+time**: the clear is written over the numbers. **The key is not new either**; see the next section. What is added here is that the
+commissioners of 1645 and Peder Juel used it, a test of that, and what it gives on the register of 1647.
+
+**The alphabets and index numbers were already in this repository, in [`../../pentz1636/`](../../pentz1636/).** The three alphabets and the nine
+index numbers are on the chancery sheet that Malcolm McBratney found, transcribed and linked to that cipher (Rigsarkivet unit 260610, image 150;
+PR #974, 25 November 2026: [`keysheet_260610_150/`](../../pentz1636/keysheet_260610_150/)). His `COMPARISON.md` also describes the sister sheet,
+image 149, which gives the index numbers to the rows in the way found here for 1645: 8-10 to a = 37, 11-13 to the mirror row, 62-64 to a = 38.
+Image 150 places them otherwise (62-64 to a = 37, 11-13 to a = 38, 8-10 to the mirror row) and has e = 33, g = 35 in the mirror row. The 73
+letter values below are also the same, one by one, as key v3 of that target (`dudout/key.tsv`, our own PR #545 of 13 November, made in part from
+a gloss of 1644), which places the index numbers as image 150 does. An earlier version of this page said that none of the key sheets of unit
+260610 copied so far has these index numbers. That was wrong: we wrote it before looking at `pentz1636`. The key below was rebuilt from the
+glosses of 1645, not copied from a sheet.
 
 **Documents.** Letters of the Danish commissioners at Christianopel (Corfitz Ulfeldt, Christen Thomesen Sehested and others) to King
 Christian IV, March-April 1645, during the peace talks with Sweden. Rigsarkivet (Copenhagen), TKUA, Sverige, Arkivalieronline unit 261575,
@@ -15,13 +26,35 @@ images 7, 8, 11-14, 22, 26, 28. No image is in this folder.
 | 11, 12, 13 | II (14-39) | 14 z, 15 y, 16 x, 17 w, 18 u, 19 t, 20 s, 21 r, 22 q, 23 p, 24 o, 25 n, 26 m, 27 l, 28 k, 29 a, 30 b, 31 c, 32 d, 33 g, 34 f, 35 e, 36 h, 37 i, 38 open, 39 r |
 | 62, 63, 64 | III (38-61) | 38 a, 39 b, 40 c, 41 d, 42 e, 43 f, 44 g, 45 h, 46 i, 47 k, 48 l, 49 m, 50 z, 51 y, 52 x, 53 w, 54 u, 55 t, 56 s, 57 r, 58 q, 59 p, 60 o, 61 n |
 
-60 values come from glosses; 13 are filled from the regular run (`s` in `key_1645_frozen.tsv`); one is open. Example: 37 is a in "landen"
+60 values come from glosses; 13 are filled from the regular run (`s` in `key_1645_frozen.tsv`); one is open. Sheet 149 has 12 of the 13; it has
+no 21 and no 38 in table II, so 21 = r there is only our guess (the file is left as frozen). Example: 37 is a in "landen"
 (8.15.37.17.34.33.17) and i in "restitution" (11.39.35.20.19.37.19.18.19.37.24.25). This accounts for the odd values of the single table in
 `../key_frozen.tsv` (19 t, 20 s, 24 o, 25 n, 27 l, 35 e): those are table II.
 
-Codes glossed in 1645: 6 and 159 Denmark, 120 Wrangel, 125 Koenigsmarck (123 or 125: the second copy doubts the last figure), 126 French,
-127 the States, 128 Swedish, 138 Glueckstadt, 164 Sweden (or 184), 168 Holland, 169 Livonia, 173 Funen, 178 the peace talks. 167 and 170 are not fully legible.
-Juel's letters of 1648 use other code numbers (372 Sweden, 396 Denmark), so the code list is not the same.
+Codes glossed in 1645: 6 and 159 Denmark, 120 Wrangel, 125 Koenigsmarck (123 or 125: the second copy doubts the last figure), 126 French, 127 the
+States, 128 Swedish, 138 Glueckstadt, 164 Sweden (or 184), 168 Holland, 169 Livonia, 173 Funen, 178 the peace talks. 167 and 170 are not fully
+legible. Juel's letters of 1648 use other code numbers (372 Sweden, 396 Denmark), so the code list is not the same.
+
+**Check against the chancery sheet, image 149** (`sheet149/`). The rule was written and hashed first (`PROTOCOLE-FEUILLE149.md`, in French), by
+an author who knew the key and McBratney's note, so the result was expected: this checks which sheet it is and is not a discovery. An AI agent
+that was given only the image copied the sheet. The comparison script was hashed after that copy was made and before anyone here opened it. One
+comparison:
+
+| | result |
+|---|---|
+| index numbers given to the same table as in 1645 | 9 of 9 |
+| letter values on both sides, read without doubt | 72 of 72 equal (60 glossed, 12 filled from the run) |
+| 5,000 shuffles inside each row | mean 0.0415, best 0.1389 |
+| only in our key | II 21 (filled), II 38 (open) |
+
+It passes the rule (9 of 9; at least 95% on at least 60 values). It compares keys. It validates no reading and does not show that Juel or the
+commissioners had this very sheet.
+
+*Seen afterwards, outside the rule:* the sheet's name list has the meaning of all 13 codes of 1645 whose gloss is fully legible (6, 120, 125-128,
+138, 159, 164, 168, 169, 173, 178; for 120 the first name is struck out and the new one, by another hand, is hard to read: "Vran..gell"). Image
+150 has other names at these numbers. The list also has the codes of register p. 5: 83 Queen in Sweden, 84 Government in Sweden, 123 Gustaf Horn,
+124 Torstensson, 129 Chancellor Oxenstierna, 158 Germany. They fit the clear words around them, but they rest on one copy by an AI agent, and
+Juel's letters of 1648 use another list. **They are not applied to any reading, translation or count here.**
 
 **Tests.** The key was built on images 7-22 and frozen before its author opened the test pages. Test pages were chosen by image number before
 any image was opened and copied by agents without the key. Controls: 5,000 shuffles inside each table. Pass: at least 0.85 and 0.30 above the
@@ -41,9 +74,8 @@ numbers of image 134 (1653) that look like another cipher; they were left in, as
 author left out; 41 of 97 glosses differ, mostly in spelling or in letters marked unread. Test pages: 131 numbers, 3 differences, all a
 question mark. Files as frozen (in French): `protocol/`, `copies/`, `tools/`, `measure/`; hashes in `FROZEN.sha256`.
 
-**Not checked.** The printed editions of the Broemsebro talks; the originals. DECODE was searched on 23 December 2026 (Juel, Ulfeldt, Sehested,
-Christian IV, Rigsarkivet: no record; Denmark, Danish, Copenhagen: none of 1645-1648). None of the 15 key sheets of the Danish
-register (unit 260610) copied so far has these index numbers.
+**Not checked.** The printed editions of the Broemsebro talks; the originals; the copy of sheet 149, by a person or a second reader. DECODE was
+searched on 23 December 2026 (Juel, Ulfeldt, Sehested, Christian IV, Rigsarkivet: no record; Denmark, Danish, Copenhagen: none of 1645-1648).
 
 ## Register p. 5, to the chancellor: what changed against version 1 of the reading
 
@@ -53,5 +85,5 @@ register (unit 260610) copied so far has these index numbers.
   and "holsten" rest on the second one and are no longer counted as verbatim.
 - Count of the 26 cipher words: 18 verbatim (holdis, krigsrad, ok, wilde, de, gierne, hafue, til, general, i, tilsagn, at, bliwe, rigens,
   felther, tage, som, wilde), 4 with a marked repair (sterk, quarter, i, holsten), 1 guess (fylge), 3 holes. Version 1: 14, 4, 3, 5.
-- The codes 124 and 158 stay open. Hypothesis, not counted: 124 = Torstensson. The p. 6 entry of the same day says the Swedes would gladly have
+- The codes 124 and 158 stay open in the reading. Hypothesis, not counted: 124 = Torstensson, which is also what sheet 149 has (see above). The p. 6 entry of the same day says the Swedes would gladly have
   him and that he wants to be Marshal of the Realm; in the letters of 1645 the codes 120 and 125 are the generals Wrangel and Koenigsmarck.

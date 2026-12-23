@@ -135,12 +135,12 @@
   },
   "key_order": "partly alphabetical",
   "word_division": "separator symbol",
-  "notes": "Tables from glossed letters of 1645 (christianopel_1645/): 60 values glossed, 13 filled from the regular run, 38 in table II open. distinct_symbols counts the 59 different numbers of the king and chancellor transcriptions of 12 Nov 2026 (53 of them 8-64, 6 three-digit codes), not the six unidentified signs."
+  "notes": "Tables rebuilt from glossed letters of 1645 (christianopel_1645/); the same alphabets and index numbers were already in targets/pentz1636 (chancery sheet, unit 260610 image 150; key v3), with the index numbers placed otherwise; the sister sheet, image 149, has them placed as here: 60 values glossed, 13 filled from the regular run, 38 in table II open. distinct_symbols counts the 59 different numbers of the king and chancellor transcriptions of 12 Nov 2026 (53 of them 8-64, 6 three-digit codes), not the six unidentified signs."
  },
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "Fryxell, Handlingar rörande Sverges historia 1 (1836) prints a Swedish abstract of this register without the cipher passages (its entries of November 1647 to the chancellor, p. 86, give the same news as p. 6: discontent with Wrangel, the wish to send Torstenson out again, and his condition of becoming Marshal of the Realm); DECODE, Tomokiyo and Lasry have nothing (catalogue vetting 11 Nov 2026); a web search of 12 Nov 2026 found nothing on these passages. Brice Dudout's PR #410 (vibejuel1651) publishes Vibe's old cipher and notes that p. 115 is in it, without reading it.",
+   "where": "Fryxell, Handlingar rörande Sverges historia 1 (1836) prints a Swedish abstract of this register without the cipher passages (its entries of November 1647 to the chancellor, p. 86, give the same news as p. 6: discontent with Wrangel, the wish to send Torstenson out again, and his condition of becoming Marshal of the Realm); DECODE, Tomokiyo and Lasry have nothing (catalogue vetting 11 Nov 2026); a web search of 12 Nov 2026 found nothing on these passages. Brice Dudout's PR #410 (vibejuel1651) publishes Vibe's old cipher and notes that p. 115 is in it, without reading it. The three alphabets and nine index numbers were already published in targets/pentz1636 before 23 Dec 2026: chancery sheet found by Malcolm McBratney (PR #974, with a note on the sister sheet, image 149, whose index numbers are placed as here) and key v3 (PR #545); not used to rebuild it here.",
    "found": "not found",
    "used": false
   },
@@ -269,7 +269,7 @@
   {
    "date": "2026-12-23",
    "kind": "key from source",
-   "what": "Glossed letters of the Danish commissioners at Christianopel, March-April 1645 (unit 261575, images 7-22): same cipher; 8-13 and 62-64 are index numbers that choose one of three alphabets. Key frozen (christianopel_1645/key_1645_frozen.tsv).",
+   "what": "Glossed letters of the Danish commissioners at Christianopel, March-April 1645 (unit 261575, images 7-22): same cipher; 8-13 and 62-64 are index numbers that choose one of three alphabets. Key frozen (christianopel_1645/key_1645_frozen.tsv). Not a new key: the alphabets and index numbers were in targets/pentz1636 (chancery sheet, unit 260610 image 150, identified by Malcolm McBratney; key v3), and its note on the sister sheet, image 149, places the index numbers as here; seen only after this step.",
    "result": "worked"
   },
   {
@@ -295,6 +295,15 @@
    "kind": "reading",
    "what": "p. 5 to the chancellor read again with the three tables: 18 of 26 cipher words verbatim (was 14). One figure and one clear word corrected on image 5 with the key known.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Key of 1645 against the chancery sheet of unit 260610, image 149 (the sister of the sheet in targets/pentz1636), copied by an AI agent without the key, rule hashed first by an author who expected agreement: 9 of 9 index numbers and 72 of 72 letter values equal; best of 5000 shuffles 0.1389. Our filled value II 21 = r is not on the sheet. The sheet's name list has the codes of p. 5; not applied.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -313,7 +322,7 @@
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Three tables rebuilt from the interlinear glosses of the time on letters of the Danish commissioners at Christianopel, 1645 (unit 261575), frozen, and tested on Juel's glossed letters of 1648-53, then applied to the p. 5 passages of the 1647 register. A first single table (12 Nov 2026) came from Juel's letters of 1648. The p. 6 passage is in another cipher and was decoded with the addressee's key of the period, found in the archive (see parts).",
+  "method_basis": "Three tables rebuilt from the interlinear glosses of the time on letters of the Danish commissioners at Christianopel, 1645 (unit 261575), frozen, and tested on Juel's glossed letters of 1648-53, then applied to the p. 5 passages of the 1647 register. The key was not taken from a key sheet, but it is not new: targets/pentz1636 already had the alphabets and index numbers (chancery sheet, unit 260610 image 150, identified by Malcolm McBratney; key v3), and the sister sheet described there, image 149, agrees with it in full where both have a value. A first single table (12 Nov 2026) came from Juel's letters of 1648. The p. 6 passage is in another cipher and was decoded with the addressee's key of the period, found in the archive (see parts).",
   "contribution": [
    "transcription",
    "key recovered"
@@ -363,8 +372,15 @@
    {
     "who": "dudout",
     "role": "transcription",
-    "note": "glossed letters of 1645 (unit 261575, images 7-28): three-table key and its tests; p. 5 read again; the work was done by Brice Dudout's AI agents",
+    "note": "glossed letters of 1645 (unit 261575, images 7-28): use of this key family (targets/pentz1636) by the commissioners and by Juel, with tests; p. 5 read again; the work was done by Brice Dudout's AI agents",
     "date": "2026-12-23"
+   },
+   {
+    "who": "mcbratney",
+    "role": "identification",
+    "note": "found, transcribed and identified the chancery key sheet with the three alphabets and nine index numbers (Rigsarkivet unit 260610, image 150), and described its sister sheet, image 149, whose index numbers are placed as in the letters of 1645; in targets/pentz1636, with Claude",
+    "date": "2026-11-25",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/974"
    }
   ],
   "texts": [
@@ -447,8 +463,8 @@
    },
    {
     "item": "Nomenclator codes (83, 84, 123, 124, 129, 158)",
-    "blocker": "open-codes",
-    "detail": "No code list found; none identified."
+    "blocker": "workable",
+    "detail": "Open in the reading. The chancery sheet of unit 260610, image 149, lists all six numbers (christianopel_1645/sheet149/); not applied yet: one copy by an AI agent, not tested on p. 5."
    },
    {
     "item": "Signs TT, Θ, ∞, Ψ, Δ, Ш on p. 5",
@@ -467,7 +483,7 @@
     "records": "king, chancellor",
     "method": "key recovered based on adjacent plaintext",
     "extent": "partial",
-    "basis": "Three tables rebuilt from the glosses of the time on letters of 1645 and tested on Juel's glossed letters of 1648-53."
+    "basis": "Three tables rebuilt from the glosses of the time on letters of 1645 and tested on Juel's glossed letters of 1648-53. The alphabets and index numbers were already in targets/pentz1636."
    },
    {
     "label": "p. 6, to Hannibal Sehested",
