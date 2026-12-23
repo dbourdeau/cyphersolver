@@ -1,4 +1,4 @@
-# python3 compter-0007.py, then python3 build.py (from this folder): writes ../key.tsv, ../transcription.txt, ../decryption.txt, ../decryption.tsv
+# python3 etape2.py, compter3.py, compter-0007.py, then python3 build.py (from this folder): writes ../key.tsv, ../transcription.txt, ../decryption.txt, ../decryption.tsv
 import re,contextlib,io,collections
 buf=io.StringIO()
 with contextlib.redirect_stdout(buf): exec(open('compter.py',encoding='utf8').read())
@@ -20,7 +20,7 @@ def strip(s):
     s=re.sub(r'\[(?!\.\.\.|\d{3}\])[^\]]*\]','',s); s=re.sub(r'\((?:ligne coup|ligne|surch|soul|signe|\d+=|179|4 de|tache|dernier|milieu)[^)]*\)','',s)
     return s.replace('<<','[').replace('>>',']')
 words={}
-for l in open('lecture-suite.tsv',encoding='utf8'):
+for l in open('lecture-suite-3.tsv',encoding='utf8'):
     a=l.rstrip('\n').split('\t')
     if a[0]!='piece': words.setdefault(a[0],[]).append(a)
 raw=collections.OrderedDict()
@@ -29,8 +29,23 @@ for f in sorted(glob.glob('suite-A-L?.txt')):
         m=re.match(r'\s*(00\d\d[a-z]?)\s+(L\d+[a-z]?)\s?(.*)',l)
         if m: raw.setdefault(m[1],[]).append([m[2],strip(m[3])])
 NUM=re.compile(r'(?<!\d)(\d{3})(\?\[[^\]]*\]|\?)?(?!\d)')
+# doubt marks after the third copy and the fourth reader (nombres-fixes.tsv): a fixed number loses its mark, an open one shows every other reading
+FX={}
+for l in list(open('nombres-fixes.tsv',encoding='utf8'))[1:]:
+    a=l.rstrip('\n').split('\t'); FX.setdefault(a[0],[]).append(a)
+for pc in raw:
+    k=0
+    for x in raw[pc]:
+        def sub(m):
+            global k
+            if pc not in FX or m[1] in('100','308') or (pc=='0075g' and x[0]=='L00'): return m[0]
+            r=FX[pc][k]; k+=1; assert r[3][:3]==m[1],(pc,x,r)
+            if r[7]=='oui': return r[8]
+            o=sorted(({re.sub(r'\D','',y) for y in r[4:7]}|set(re.findall(r'\d{3}',m[2] or '')))-{m[1],''}); return m[1]+'?'+('['+'/'.join(o)+']' if o else '')
+        x[1]=NUM.sub(sub,x[1])
+    assert pc not in FX or k==len(FX[pc]),pc
 tr=open('../transcription.txt','w',encoding='utf8'); de=open('../decryption.txt','w',encoding='utf8')
-tr.write('# NL-HaNA 3.01.18 inv. 417. Copied from the images by Claude Opus agents (copy A), 23 December 2026; not checked by a person.\n# ?[ ] doubtful number and other reading; [...] lost or not read; struck groups left out. Words in clear were copied once per copyist and are not proofread.\n')
+tr.write('# NL-HaNA 3.01.18 inv. 417. Copied from the images by Claude Opus agents (copy A, with two more blind copies and a fourth reader for the later letters), 23 December 2026; not checked by a person.\n# ?[ ] number still open and the other readings; [...] lost or not read; struck groups left out. Words in clear were copied once per copyist and are not proofread.\n')
 de.write('# *word* = from cipher; *word(?)* = probable (see decryption.tsv); [...] lost or not read. The rest is in clear in the original. u stands for u and v, i for i and j.\n')
 six=[l.rstrip('\n') for l in open('0006-copie-A.txt',encoding='utf8')]
 tr.write('\n## scan 0006, slip\n# 4 and 9 not separated by this copyist: see NOTES.md\n'+'\n'.join(six)+'\n')
@@ -68,7 +83,7 @@ for l in open('lecture-0007.tsv',encoding='utf8'):
 dec('0007',[list(x) for x in seven],w7,None)
 tsv=open('../decryption.tsv','w',encoding='utf8'); tsv.write('scan\tline\tnumbers\tletters_from_key\tword\tstatus\treason\n')
 FR={'sur':'certain','probable':'probable','trou':'not read','code':'code known from the clear text','sur (table gelee 0006)':'certain, frozen table alone','sur (table etendue)':'certain, table extended after the test'}
-RS={'copies en desaccord':'copies differ','groupe douteux':'doubtful number','valeur rare ou absente':'value seen in one or two words, or none','ecart de lettre':'a letter differs'}
+RS={'copies en desaccord':'copies differ','groupe douteux':'doubtful number','nombre non fixé':'number still open','valeur rare ou absente':'value seen in one or two words, or none','ecart de lettre':'a letter differs'}
 rs=lambda s:'; '.join(RS[x] for x in s.split('; ') if x) or '-'
 for l in open('lecture-0007.tsv',encoding='utf8'):
     a=l.rstrip('\n').split('\t')

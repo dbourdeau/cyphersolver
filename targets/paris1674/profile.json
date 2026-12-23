@@ -69,7 +69,7 @@
     "by": "llm from images",
     "source": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/417/file/NL-HaNA_3.01.18_417_0014",
     "image_quality": "good",
-    "notes": "Two Claude Opus agents, without key; copy A is given. No person has checked them."
+    "notes": "Three full copies by Claude Opus agents without key, and a fourth reading of some lines; copy A is given. No person has checked them."
    }
   },
   {
@@ -103,7 +103,7 @@
     "by": "llm from images",
     "source": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/417/file/NL-HaNA_3.01.18_417_0017",
     "image_quality": "good",
-    "notes": "Two Claude Opus agents, without key; copy A is given. No person has checked them."
+    "notes": "Three full copies by Claude Opus agents without key, and a fourth reading of some lines; copy A is given. No person has checked them."
    }
   },
   {
@@ -137,12 +137,12 @@
     "by": "llm from images",
     "source": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/417/file/NL-HaNA_3.01.18_417_0030",
     "image_quality": "good",
-    "notes": "Two Claude Opus agents, without key; copy A is given. No person has checked them."
+    "notes": "Three full copies by Claude Opus agents without key, and a fourth reading of some lines; copy A is given. No person has checked them."
    }
   },
   {
    "id": "slip-0052",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "Nationaal Archief (The Hague), Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 417, scans 0052-0053, slip (undated; year estimated)",
    "year": 1674,
    "country": "Netherlands",
@@ -170,7 +170,7 @@
     "by": "llm from images",
     "source": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/417/file/NL-HaNA_3.01.18_417_0052",
     "image_quality": "good",
-    "notes": "Two Claude Opus agents, without key; copy A is given. No person has checked them."
+    "notes": "Three full copies by Claude Opus agents without key, and a fourth reading of some lines; copy A is given. No person has checked them."
    }
   },
   {
@@ -203,7 +203,7 @@
     "by": "llm from images",
     "source": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/417/file/NL-HaNA_3.01.18_417_0074",
     "image_quality": "good",
-    "notes": "Two Claude Opus agents, without key; copy A is given. No person has checked them."
+    "notes": "Three full copies by Claude Opus agents without key, and a fourth reading of some lines; copy A is given. No person has checked them."
    }
   },
   {
@@ -236,7 +236,7 @@
     "by": "llm from images",
     "source": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/417/file/NL-HaNA_3.01.18_417_0076",
     "image_quality": "good",
-    "notes": "Two Claude Opus agents, without key; copy A is given. No person has checked them."
+    "notes": "Three full copies by Claude Opus agents without key, and a fourth reading of some lines; copy A is given. No person has checked them."
    }
   }
  ],
@@ -333,7 +333,13 @@
    "technique": [
     "contextual inference"
    ],
-   "what": "Table extended from scan 0007, then from context, and used on the later letters: 186 of 257 cipher words certain. Three of the six pieces stay below 60%.",
+   "what": "Table extended from scan 0007, then from context, and used on the later letters: 186 of 257 cipher words certain. Three of the six pieces stayed below 60%.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Third full blind copy of the later letters and a fourth blind reading of 85 lines, under a rule hashed first: 1,221 of 1,257 numbers fixed, 36 open. Certain words from 186 to 197 of 257 (12 gained, 1 lost).",
    "result": "partial"
   },
   {
@@ -351,10 +357,10 @@
  ],
  "outcome": {
   "class": "read in part",
-  "fraction_read": 0.724,
+  "fraction_read": 0.767,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "verification/lecture-suite.tsv: 186 of 257 cipher words certain in the pieces with no clear text seen; probable words count as unread. The letter of scan 0007, known in clear, is left out (51 of 87).",
+  "fraction_read_source": "verification/compter3.py (REGLE-3.md): 197 of 257 cipher words certain in the pieces with no clear text seen; probable words count as unread. The letter of scan 0007, known in clear, is left out (51 of 87).",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Slip on scan 0006 and its clear text of the time.",
@@ -370,9 +376,9 @@
   "first_break": false,
   "gaps": [
    {
-    "item": "70 probable words and 1 not read in the pieces without clear text",
+    "item": "59 probable words and 1 not read in the pieces without clear text",
     "blocker": "workable",
-    "detail": "Doubtful numbers, mostly 5 or 8, and slips of the writer; a person could compare them with the images."
+    "detail": "36 open numbers, mostly 5 or 8, and slips of the writer; a person could compare them with the images."
    },
    {
     "item": "Rest of inv. 417",
@@ -454,12 +460,12 @@
     "reading": "reading_fr.md",
     "translation": "translation_en.md",
     "language": "fr",
-    "state": "decoded, not read",
+    "state": "read in part",
     "cipher_markup": "*",
-    "read_share": 0.577,
+    "read_share": 0.667,
     "cipher_words": 78,
-    "holes": 33,
-    "note": "45 of 78 cipher words certain.",
+    "holes": 26,
+    "note": "52 of 78 cipher words certain. No second reading.",
     "summary": "News on money for Ath, on England, Bavaria and the Countess of Soissons, and on a call to bring accounts of the battle of Seneffe."
    },
    {
@@ -471,10 +477,10 @@
     "language": "fr",
     "state": "read in part",
     "cipher_markup": "*",
-    "read_share": 0.811,
+    "read_share": 0.844,
     "cipher_words": 90,
-    "holes": 17,
-    "note": "73 of 90 cipher words certain. No second reading.",
+    "holes": 14,
+    "note": "76 of 90 cipher words certain. No second reading.",
     "summary": "The garrisons of Sedan, Mézières, Charleville, Metz, Nancy and other towns; Cardinal de Retz has spoken again to the writer."
    },
    {
@@ -486,10 +492,10 @@
     "language": "fr",
     "state": "read in part",
     "cipher_markup": "*",
-    "read_share": 0.735,
+    "read_share": 0.755,
     "cipher_words": 49,
-    "holes": 13,
-    "note": "36 of 49 cipher words certain. No second reading.",
+    "holes": 12,
+    "note": "37 of 49 cipher words certain. No second reading.",
     "summary": "A million sent to Sweden, the Swedish resident often at court, and a letter to be forwarded by a friend in England."
    }
   ],
@@ -530,6 +536,6 @@
     "note": "Brice Dudout, with Claude Opus agents: transcription, key taken from the clear text, and partial reading of the later letters."
    }
   ],
-  "notes": "No solution is claimed for the pieces known in clear. Scans 0007, 0014, 0016-0017 and 0052-0053 are decoded, not read: fewer than 60% of their cipher words are certain."
+  "notes": "No solution is claimed for the pieces known in clear. Scans 0007, 0014 and 0016-0017 are decoded, not read: fewer than 60% of their cipher words are certain."
  }
 }

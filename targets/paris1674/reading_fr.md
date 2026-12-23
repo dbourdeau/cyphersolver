@@ -24,19 +24,19 @@ Il y a 3 jours que j'ay eu l'honneur de vous ecrire par la voye de *la Haye* [..
 
 Je [vou]drois fort aussi d'avoir quelque adresse pour *la Haye*, pour n'estre pas obligé d'ecrire toujours *par une mesme voye*. [...] l'argent ne me doit estre envoié que par Mr *Nihof*.
 
-## Vues 0052-0053, billet sans date, après la bataille de Seneffe (11 août 1674) : déchiffré, non lu (45 mots sûrs sur 78)
+## Vues 0052-0053, billet sans date, après la bataille de Seneffe (11 août 1674) : lu en partie (52 mots sûrs sur 78)
 
 Il *part jeudi* un *convoi(?)* de 24 *hommes(?) avec(?)* de *l'argent* pour *Ath*.
-Il y a *quinse cent(?) livres(?) tous(?) prest* pour le *roi(?) d'Angleterre(?)*, s'il congedie *le parlement*.
+Il y a *quinse cent(?) livres tous(?) prest* pour le *roi d'Angleterre(?)*, s'il congedie *le parlement*.
 La *mort(?)* de Mr *Furstenberg(?)*, qui est *a la cour* de *Baviere*, y causera sans doute quelque *changement dans les(?) affaires(?)*, fait naistre *icy(?) bien* du *deplaisir(?)*, car le premier *ministre Prisink* is geen *fransman(?)*. Daar worden veel *remisen* naar[toe?] gesonden par *un expres*.
 De *gravinne* van *Soissons* wort mede *verdagt(?)* ge[h]ouden(?) in de *conspirati* bewust zynde.
-Le[g]i(?) literas *an* den *Sweetsen resident(?)* gesonden, *waarin* dat haar *affaires(?)* niet toelieten om ietz dit[en] *winter* te *ondernemen(?)*, qu'on attendroit *l'issue(?)* de l'*hyver(?)* et ce que *la Hollande(?) feroit(?)*.
+Le[g]i(?) literas *an* den *Sweetsen resident(?)* gesonden, *waarin* dat haar *affaires(?)* niet toelieten om ietz dit[en] *winter* te *ondernemen(?)*, qu'on attendroit *l'issue(?)* de l'*hyver(?)* et ce que *la Hollande feroit*.
 On cherche un *expedient(?)* pour mettre *plus(?) de monde* sur *pied*, mais le dessein et le projet qu'*on en a donne de la peine(?)*. *Animadvertam(?)* qu[e/o] tibi.
-On m'a *fait dire* qu'aussitost que *je pourrois* sou tot *Versailles(?)* koomen, et que j'apporterois de certaines relations, dont on *m'avont* entendu *parler(?)*, angaande den *slagh* van *Senef*, in *Hollant(?)*, als ik aldaar sal geweest hebben, 't geen haast sal konnen geschieden, sal ik daar van *schriven*. Howel an dese *nouvelles(?)* niet angelegen is, nollem tamen dat enig *Hollander(?)* deselve quam te sien, want ik hoe langer hoe meerder soude *verdagt(?)* worden, 't geen ik [niet?] wensche.
+On m'a *fait dire* qu'aussitost que *je pourrois* sou tot *Versailles* koomen, et que j'apporterois de certaines relations, dont on *m'avont* entendu *parler(?)*, angaande den *slagh* van *Senef*, in *Hollant*, als ik aldaar sal geweest hebben, 't geen haast sal konnen geschieden, sal ik daar van *schriven*. Howel an dese *nouvelles* niet angelegen is, nollem tamen dat enig *Hollander(?)* deselve quam te sien, want ik hoe langer hoe meerder soude *verdagt(?)* worden, 't geen ik [niet?] wensche.
 
-## Vues 0074-0075, billet sans date : 73 mots sûrs sur 90
+## Vues 0074-0075, billet sans date : 76 mots sûrs sur 90
 
-On est dans une tres grande consternation aux environs de *Sedan* (glosé à l'époque). [...] Si on *attaquoit(?) Mesieres* on en pourroit *venir a bout* ; *la ville n'etant par fort, ny le chatteau, de* [...] *la defence* du tems, *il n'y a que trois cens hommes dedens*. La mesme chose se doit dire *de la ville de Mets*, outre des *lettres(?)* qui *en(?) parlent(?)*, je *connois* qui *en assurez(?)*. *Les(?) garnisons des villes d'el entour sont* :
+On est dans une tres grande consternation aux environs de *Sedan* (glosé à l'époque). [...] Si on *attaquoit(?) Mesieres* on en pourroit *venir a bout* ; *la ville n'etant par fort, ny le chatteau, de* [...] *la defence* du tems, *il n'y a que trois cens hommes dedens*. La mesme chose se doit dire *de la ville de Mets*, outre des *lettres(?)* qui *en parlent(?)*, je *connois* qui *en assurez(?)*. *Les garnisons des villes d'el entour sont* :
 
 | ville | hommes (« tue, twe » = deux, « drie » = trois, « vier » = quatre) |
 |---|---|
@@ -57,8 +57,8 @@ On est dans une tres grande consternation aux environs de *Sedan* (glosé à l'�
 | *Mezieres* | als booven |
 | *Toul(?)* | 0 |
 
-Le *cardinal de Retz* m'a derechef *parlé* de certaines *affaires*, comme quelqu'un *de la part de Mr(?) Pompone*. Aussi tost que j'y *verray* plus *clair*, je ne manqueray pas *d'en advertir V. A. S.*
+Le *cardinal de Retz* m'a derechef *parlé* de certaines *affaires*, comme quelqu'un *de la part de Mr Pompone*. Aussi tost que j'y *verray* plus *clair*, je ne manqueray pas *d'en advertir V. A. S.*
 
-## Vue 0076, billet sans date adressé à Fagel : 36 mots sûrs sur 49
+## Vue 0076, billet sans date adressé à Fagel : 37 mots sûrs sur 49
 
-*M[onsieur] Somberg* voudroit bien estre *licentié(?)*. On a *envoié un million en Suede(?)* et une bonne *somme(?) au conn[estable](?) Vrangel*. Le *resident(?) de Suede(?)* est fort souvent *a la cour* et il se *negotie* quelque chose *entre* les deux *roiaumes*. Je feray *mon possible(?)* pour en *scavoir le secret(?)*. On m'a *demandé* des certaines *choses a St Germain*, dont je n'*ose(?) rien(?) ecrire par cette(?) voye(?)*. Je me serviray de *celle d'Angleterre*. Nostre *ami* qui est *la* vous *envoiera la lettre*. Dans quelques jours *qand* on m'aura encor *parlé*. On dit de certaines choses de sur le *prince(?) d'Orange* et *de Wit*, & cert[...]
+*M[onsieur] Somberg* voudroit bien estre *licentié*. On a *envoié un million(?) en Suede(?)* et une bonne *somme(?) au conn[estable](?) Vrangel*. Le *resident(?) de Suede* est fort souvent *a la cour* et il se *negotie* quelque chose *entre* les deux *roiaumes*. Je feray *mon possible(?)* pour en *scavoir le secret(?)*. On m'a *demandé* des certaines *choses a St Germain*, dont je n'*ose(?) rien(?) ecrire par cette(?) voye(?)*. Je me serviray de *celle d'Angleterre*. Nostre *ami* qui est *la* vous *envoiera la lettre*. Dans quelques jours *qand* on m'aura encor *parlé*. On dit de certaines choses de sur le *prince(?) d'Orange* et *de Wit*, & cert[...]

@@ -8,8 +8,8 @@ Nationaal Archief, The Hague, archive of the Grand Pensionary Gaspar Fagel, NL-H
 - **"New cipher" here means only this:** absent from the DECODE public list and from the catalogue of this repository on 23 December 2026. It does not mean an unknown document.
 - **Already known in clear:** scan 0006 (slip), scan 0007 (letter, about 4 May 1674) and four cipher lines on scan 0004 left. The clear text of the time is on scans 0004 right, 0005 and 0006. No solution is claimed for them.
 - **The key** is taken from the slip and its clear text. We did not find it published.
-- **Read with that key:** scans 0014, 0016-0017, 0029-0030, 0052-0053, 0074-0076. We saw no clear text for them, but **most of the volume was not opened**, so one may exist. Of 257 cipher words, 186 are certain (72%), 70 probable, 1 not read.
-- **0014, 0016-0017 and 0052-0053 are "decoded, not read":** fewer than 60% of their cipher words are certain.
+- **Read with that key:** scans 0014, 0016-0017, 0029-0030, 0052-0053, 0074-0076. We saw no clear text for them, but **most of the volume was not opened**, so one may exist. Of 257 cipher words, 197 are certain (77%), 59 probable, 1 not read.
+- **0014 and 0016-0017 are "decoded, not read":** fewer than 60% of their cipher words are certain.
 
 ## The cipher
 
@@ -43,15 +43,23 @@ Limits: an earlier survey had shown scans 0004-0007 at small size, and hypothese
 
 Rule in `verification/REGLE-COMPTE.md`, written after decoding and before counting. A word is **certain** only if both blind copies give the same numbers, none marked doubtful, every value is known from 0006-0007 or stands in three words or more, and the letters give the word with no change.
 
+**Third copy and fourth reader (23 December 2026, evening; the first count was known).** New rule, hashed before the third copy: `verification/REGLE-3.md`, with an addition (`REGLE-3-annexe.md`) hashed before the fourth reader. Three new agents copied all the later letters again, without key, reading or earlier copies, from the same photographs cut otherwise and enlarged. A fourth reader, equally blind, then copied 85 lines: every line with an open number or a wrong letter, and 28 others drawn at random. It was not told which was which. A number is fixed when A, B and C agree (at most one doubt, none in C), or when the fourth reader is sure and two earlier copies give the same number. A firm number that it read otherwise is open again.
+
+- Of 1,257 numbers, 1,221 are fixed and 36 stay open. The key and the list of words did not change.
+- **Certain words went from 186 to 197:** 12 gained, 1 lost (*million*, scan 0076).
+- 20 of the 59 probable words have every number fixed and still differ by a letter: slips of the writer, or a wrong value. They stay probable.
+- On scan 0014 the fourth reader has a firm 8 for seven middle or last figures where A, B and C have a 5 (an open S). With 8 the letters are those of the proposed words (*de, rets, altesse, etat*). The rule leaves them open: three readers of the same photograph say 5.
+- Limits: all four read the same photographs, and all are Claude Opus agents. One technical repair was made after the first run of the script: numbers thrown to the end of another line were put back at their place. No reading was changed. The count did not move.
+
 | scans | date | cipher words | certain | |
 |---|---|---|---|---|
 | 0007 | about 4 May 1674 | 87 | 51 | decoded, not read; known in clear at the time; 27 probable, 9 codes known from the clear text |
 | 0014 | 28 May 1674 | 11 | 6 (55%) | decoded, not read |
 | 0016-0017 | 25 May | 2 | 1 (50%) | decoded, not read; plus the glossed code 308 |
 | 0029-0030 | 9 July 1674 | 27 | 25 (93%) | |
-| 0052-0053 | undated, after 11 August 1674 | 78 | 45 (58%) | decoded, not read |
-| 0074-0075 | undated | 90 | 73 (81%) | |
-| 0076 | undated | 49 | 36 (73%) | |
+| 0052-0053 | undated, after 11 August 1674 | 78 | 52 (67%) | read in part |
+| 0074-0075 | undated | 90 | 76 (84%) | |
+| 0076 | undated | 49 | 37 (76%) | |
 
 Most of the values marked "context" in `key.tsv` come from these same letters. The count is therefore not a test. No second reader has gone over the sense. `_check_reading.py` gives 0.42 clean sentences for the whole file and calls it "not a reading". The text mixes French and Dutch with old spelling, and has probable words in many sentences.
 
@@ -59,7 +67,7 @@ One gloss of the time supports the key: "Sedan" stands in brown ink over 182 140
 
 ## Doubts
 
-- 5 and 8, and 6 and 0, look alike. Most doubtful numbers are of that kind; in 0014 the letters come out only with the second reading of the copyists.
+- 5 and 8, and 6 and 0, look alike. Most doubtful numbers are of that kind; in 0014 the letters come out only with the second reading of the first copyist, which is also the fourth reader's.
 - The writer slips: *price* for prince, *frasman* for fransman, *roul* for Toul, *tresueu* for Treves.
 - 0052 lines 21-26: the word copied "gesonden" in clear may be "gehouden"; his h is close to an s.
 - "Prisink", "Sterreberg", "Nihof" and "Danis" are given as spelled. We did not identify them.
@@ -85,7 +93,7 @@ Done on 23 December 2026, after `decryption.tsv`, `decryption.txt`, `key.tsv` an
 
 ## Transcription
 
-Claude Opus agents, from images about 4,400 pixels wide, two blind copies of every cipher piece and of the clear text. `transcription.txt` is copy A. The two copies are in `verification/`. **No person has checked them.** Words in clear were not proofread.
+Claude Opus agents, from images about 4,400 pixels wide, two blind copies of every cipher piece and of the clear text. For the later letters there are a third full copy and a fourth reading of 85 lines. `transcription.txt` is copy A, with a mark on the 36 numbers still open. All copies are in `verification/`. **No person has checked them.** Words in clear were not proofread.
 
 ## Prior art, 23 December 2026
 
@@ -101,10 +109,10 @@ Photographs: Nationaal Archief. No image is copied here.
 
 ## Remaining gaps
 
-- 70 probable words and 1 not read - blocker: workable; a person could compare the doubtful numbers with the images.
+- 59 probable words and 1 not read - blocker: workable; a person could compare the 36 open numbers with the images.
 - The rest of the volume - blocker: not-attempted.
 - The writer's name - not identified after a partial search of the literature; Levillain 2012 leaves him anonymous. Blocker: workable; compare the hands and look for a signature or receipts in the unopened scans.
 
 ## Files
 
-`verification/` keeps the French working names, because the files are hashed. `python3 compter-0007.py`, then `python3 build.py`, rebuild `key.tsv`, `transcription.txt`, `decryption.txt` and `decryption.tsv`; `mesure.py cle-gelee-0006.tsv paires-0007.tsv` repeats the test; `compter.py` and `compter-0007.py` repeat the counts.
+`verification/` keeps the French working names, because the files are hashed. `python3 etape2.py`, `compter3.py`, `compter-0007.py`, then `python3 build.py`, rebuild `key.tsv`, `transcription.txt`, `decryption.txt` and `decryption.tsv`; `mesure.py cle-gelee-0006.tsv paires-0007.tsv` repeats the test; `compter.py` repeats the first count, `compter3.py` and `compter-0007.py` the present ones. `lecture-suite-AVANT.tsv` is the reading before the third copy.
