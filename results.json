@@ -3045,14 +3045,6 @@
      "where": "[`targets/r1862/`](targets/r1862/) · [write-up](https://cyphersolver.com/r1862.html)"
     },
     {
-     "target": "*Alchymey teuczsch*, Heidelberg Cod. Pal. germ. 597, **set C**, boxes, stars and T (f. 1r ll. 1–2, ff. 5v–6r, 44v, 93r) (DECODE R2876; oldest-cipher candidate A4)",
-     "date": "1426",
-     "landed": "18 Sept 2026",
-     "extent": "partial",
-     "result": "**Split entry, part 3 of 3** (keys A and B, read by Wattenbach in 1869, are under Read from existing decipherment). Values fixed here from the 2014 Heidelberg catalogue's reading of f. 93r (Kalning, Miller, Zimmermann: *Nota wir haben versucht das [in dem caichen] der [iuncfrawn]*) and Wattenbach's *Das ist ein abc* for f. 1r l. 1: i, n, e, d, m, c, a, h, and s, t at grade C; it shares a, b, c, d, e with key A. Open: f. 44v and the f. 6r glossary (dotted-box variants not assigned)",
-     "where": "[`targets/heidelberg597/`](targets/heidelberg597/) · [write-up](https://cyphersolver.com/heidelberg597.html)"
-    },
-    {
      "target": "**Speculum cipher flyleaf**, anonymous alchemical note in Zentralbibliothek Zürich SCH R 201 (DECODE R4817; catalogue 271, class C)",
      "date": "Undated; volume 1618",
      "landed": "23 Sept 2026",
@@ -8009,6 +8001,14 @@
    ],
    "rows": [
     {
+     "target": "*Alchymey teuczsch*, Heidelberg Cod. Pal. germ. 597, **key B**, stroke and figure signs (f. 6v invocation; f. 91v in abc order; the box on f. 7r) (DECODE R2876)",
+     "date": "1426",
+     "landed": "18 Sept 2026",
+     "extent": "complete",
+     "result": "**Split entry, part 2 of 3.** Solved earlier by **Wattenbach (1869), plaintext of f. 6v**: *In dem namen des faters vnd des suns vnd des heiligen geistes so fach ich schuldiger man dises buch an*. Aligned here sign by sign, 19 values; f. 91v, the same set struck in abc order, agrees on its first signs (a, d, e, g, h, i, l). The box on f. 7r, in the same set, deciphered here with these values (22 Dec 2026); no printed plaintext of it was found.",
+     "where": "[`targets/heidelberg597/`](targets/heidelberg597/) · [write-up](https://cyphersolver.com/heidelberg597.html)"
+    },
+    {
      "target": "**Axel Oxenstierna (Worms) → Queen Kristina, Stockholm**, letter in number code, Riksarkivet, Skrivelser till konungen, SE/RA/1133/1133.08/~/13 (R0001378), fols. 57r–57c (contributed by Viktor Kvant, PR #3130)",
      "date": "12 Feb 1635",
      "landed": "23 Dec 2026",
@@ -11015,22 +11015,6 @@
      "extent": "complete",
      "result": "Solved earlier by **Read in full by Xavier de Salas, *Estudis Universitaris Catalans* 16 (1931), pp. 374–377, with facsimile**; the DECODE record cites the article and keeps the status. Not a substitution: the slash-cut word chunks are read down the lines of each block (blocks marked by marginal dots), a columnar transposition. Rule checked on the image, block 1 reads *Senyor, jo us auie quezacom escrit de so que asi s'és feit…* Salas dates the content to Ferdinand I (late 1413 – Apr 1416); a royal financial officer in Barcelona with Roger de Pallars. Article PDF from ARCA in the folder.",
      "where": "[`research/oldest/`](research/oldest/) · [write-up](https://cyphersolver.com/reserva12.html)"
-    },
-    {
-     "target": "*Alchymey teuczsch*, alchemical recipe book of a circle near Passau, East Bavaria, 1426, Heidelberg Cod. Pal. germ. 597, **key A**, the compiler's 24-sign \"new abc\" (f. 1r; recipe names ff. 7r–22r, 46r–v, 54r–61r) (DECODE R2876, \"non-decrypted\"; oldest-cipher candidate A4)",
-     "date": "1426",
-     "landed": "18 Sept 2026",
-     "extent": "partial",
-     "result": "**Split entry, part 1 of 3** (one row per sign alphabet; key B is the next row, set C is under Key recovered based on plaintext from external sources). Solved earlier by **Read by Wilhelm Wattenbach, *Anzeiger für Kunde der deutschen Vorzeit* NF 16 (1869), cols. 264–268, with facsimiles and plaintexts of ff. 1r, 5v, 6v**; extracts in Eis 1957/1982; the 2014 Heidelberg catalogue gives its cipher quotations resolved. The \"ff. 70–71\" in the candidate list were Bischoff's 1954 item numbers, not folios. Recovered here from the images: the compiler's struck 24-sign alphabet on f. 1r (a–l clear; m–ch grade C), checked on *hab es* and the heading *niklas gank?icz* (f. 11r, pencil gloss \"Niklas Gankwiz\"). Open: no continuous transcription of the recipe cipher has been made or printed.",
-     "where": "[`targets/heidelberg597/`](targets/heidelberg597/) · [write-up](https://cyphersolver.com/heidelberg597.html)"
-    },
-    {
-     "target": "*Alchymey teuczsch*, Heidelberg Cod. Pal. germ. 597, **key B**, stroke and figure signs (f. 6v invocation; f. 91v in abc order) (DECODE R2876)",
-     "date": "1426",
-     "landed": "18 Sept 2026",
-     "extent": "complete",
-     "result": "**Split entry, part 2 of 3.** Solved earlier by **Wattenbach (1869), plaintext of f. 6v**: *In dem namen des faters vnd des suns vnd des heiligen geistes so fach ich schuldiger man dises buch an*. Aligned here sign by sign, 19 values; f. 91v, the same set struck in abc order, agrees on its first signs (a, d, e, g, h, i, l).",
-     "where": "[`targets/heidelberg597/`](targets/heidelberg597/) · [write-up](https://cyphersolver.com/heidelberg597.html)"
     },
     {
      "target": "Anonymous figure cipher → a League leader, 28 Oct 1586, BnF Clairambault 357 ff. 167–168 (catalogue item 14)",

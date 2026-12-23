@@ -9979,6 +9979,30 @@
    "by": "Andrew Beling with AI agents",
    "year": 1928,
    "note": "targets/dioikitikon1925/key/. 466 entries and 51 form signs of the Ministry's Ελληνικόν Κρυπτογραφικόν Λεξικόν, rebuilt from the clerks' pencil glosses on sixteen telegrams of 1928-1929, the office's decipherments and pages 1-35 of the 1937 printing. The key's year is in its name; the telegrams are of 1928-1929. The key of 1930 has the same dictionary and rows with new page labels (verification/key1930/)."
+  },
+  {
+   "id": "k-cpg597-abc",
+   "label": "The compiler's \"new abc\" of f. 1r, Heidelberg Cod. Pal. germ. 597 (24 signs)",
+   "kind": "contemporary key",
+   "by": "the compiler of the book; deciphered by Wilhelm Wattenbach, 1869",
+   "year": 1426,
+   "note": "Written out and struck through on the first leaf. targets/heidelberg597/texts/key.md."
+  },
+  {
+   "id": "k-cpg597-keyb",
+   "label": "Second sign alphabet (strokes and figures) of Heidelberg Cod. Pal. germ. 597, ff. 6v, 7r and 91v",
+   "kind": "rebuilt here",
+   "by": "cyphersolver, from Wattenbach's plaintext of f. 6v (1869)",
+   "year": 1426,
+   "note": "Written out and struck through on f. 91v. targets/heidelberg597/texts/key.md."
+  },
+  {
+   "id": "k-cpg597-setc",
+   "label": "Third sign set (boxes, stars, T) of Heidelberg Cod. Pal. germ. 597, ff. 5v-6r and 93r",
+   "kind": "rebuilt here",
+   "by": "cyphersolver, from plaintexts printed by Wattenbach (1869) and the Heidelberg catalogue (2014)",
+   "year": 1426,
+   "note": "targets/heidelberg597/texts/key.md. A similar table was posted online by \"Davidsch\" in 2018, not used."
   }
  ],
  "links": [
@@ -16773,6 +16797,24 @@
    "target": "martelli1496",
    "how": "rebuilt from",
    "note": "from the contemporary plaintext of c. 64r and the glosses of c. 54r; made without sight of the ciphertext-only key, 27 of 33 values the same"
+  },
+  {
+   "key": "k-cpg597-abc",
+   "target": "heidelberg597",
+   "how": "read unchanged",
+   "note": "recipes ff. 7r-22r, 44v, 46r-61r, 79ar; values settled in running text"
+  },
+  {
+   "key": "k-cpg597-setc",
+   "target": "heidelberg597",
+   "how": "rebuilt from",
+   "note": "cover names and operations, ff. 5v-6r"
+  },
+  {
+   "key": "k-cpg597-keyb",
+   "target": "heidelberg597",
+   "how": "rebuilt from",
+   "note": "invocation f. 6v; then applied to the box on f. 7r"
   }
  ],
  "sources": [
@@ -19925,6 +19967,14 @@
   {
    "source": "s-cyphersolver",
    "key": "k-dioikitikon1925"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-cpg597-setc"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-cpg597-keyb"
   }
  ],
  "unlinked": {
