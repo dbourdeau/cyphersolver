@@ -25,7 +25,7 @@ Three-digit groups. Without dots: syllables, roughly in alphabetical order by hu
 
 `key.tsv`: 232 values from cipher images 1-2, frozen before the test. `key_added_after_test.tsv`: 63 more, from the held-out part or, for three, from the published tables. `COMPARE-CP39.txt`: of the learned values, 92 of 103 shared with Tomokiyo's table are equal, 68 of 76 shared with Lasry's; most of the others differ by one letter. 141 values are in neither table.
 
-The same cipher is behind the short passage of the count of Binasco, Genoa, 10 April 1597 (BnF es. 336 no. 52) on Tomokiyo's page: 29 of 33 shared values are equal. So it served the Genoa embassy from 1597 at the latest to the end of 1603. In April 1604 Vivas writes about two new ciphers (AGS EST,LEG,1432,148, PARES title; not opened).
+The same cipher is behind the short passage of the count of Binasco, Genoa, 10 April 1597 (BnF es. 336 no. 52) on Tomokiyo's page: 29 of 33 shared values are equal. So it served the Genoa embassy from 1597 at the latest to the end of 1603. On 4 April 1604 Vivas acknowledges two new ciphers, sent with a royal letter of 14 February and received in Genoa on 19 March 1604, and says he will use them as ordered (AGS EST,LEG,1432,148, PARES 3578169; read on screen on 23 December 2026, no second reader). So this table should not be assumed to hold for his letters after March 1604.
 
 It is not the cipher Vivas used from Turin in 1610 (`vivas1610`).
 
