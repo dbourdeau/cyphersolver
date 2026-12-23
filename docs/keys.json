@@ -6847,6 +6847,14 @@
    "note": "Each tree is one letter: branches on the viewer's right count the abjad word (1 abjd ... 8), branches on the left the letter's place in it; 78 of 79 trees fit. Decoded from the couplet in the margin and the red letters; the same rule is in Ibn al-Durayhim's Miftah al-kunuz (Mrayati et al. 1987, p. 335)."
   },
   {
+   "id": "k-tree-groups",
+   "label": "Tree script by nine letter groups, BnF Arabe 2682 f. 120v",
+   "kind": "contemporary key",
+   "by": "anonymous note",
+   "year": null,
+   "note": "Branches give the digit of the letter's abjad value; bars at the foot give units, tens or hundreds."
+  },
+  {
    "id": "k-ljs51-tashifi",
    "label": "Tashifi alphabet of Penn LJS 51 ff. 14v-16v",
    "kind": "rebuilt here",
@@ -10073,6 +10081,12 @@
   }
  ],
  "links": [
+  {
+   "key": "k-tree-groups",
+   "target": "arabe3048",
+   "how": "adapted",
+   "note": "same letter groups; here branches on the left give the rank instead of bars at the foot"
+  },
   {"key": "k-enriquez1932", "target": "enriquez1932", "how": "partial", "note": "37 of 41 letters, 5 of 8 cipher words; H, T and D are not in the April telegram and E does not fit in one word."},
   {"key": "k-tamez-calles", "target": "tamez1920", "how": "read unchanged", "note": "18 of 22 cipher words; the first letter of inteligencia departs from the key (Q for K)."},
   {"key": "k-laubenstein1908", "target": "laubenstein1908", "how": "rebuilt from", "note": "Recovered from the ciphertext alone; 37 of 37 words."},
@@ -20250,6 +20264,7 @@
   "bourdeaux1806": "Read from the ministry's French clear copies, not by a key: no Berlin key of 1806-07 was recovered or rebuilt, and Dudout's St Petersburg table of 1808 (k-bourdeaux1808) reads isolated groups only (0.8302 and 0.8065, under 0.85)."
  },
  "tried": [
+  {"key": "k-ljs51-trees", "target": "arabe3048", "note": "The tree rule of LJS 51 applied to the 43 trees: no words."},
   {"key": "k-entick1776", "target": "carleton1782", "note": "Entick's dictionary (as for the Lees and for haldimand1783) screened against the 1782 word codes: excluded, the first number is not alphabetical inside a letter and the second is the first letter (key/books_tried.tsv)"},
   {
    "key": "k-lasry-sp106-8",
