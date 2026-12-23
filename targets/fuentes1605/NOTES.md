@@ -2,9 +2,11 @@
 
 **Decoded, not read. Test failed: all three held-out tests failed.** Each letter has a clear leaf of the time beside it in the volume (Fuentes's chancery decipherment, it seems). The text is theirs; no new reading is claimed. This folder gives a proposed key of the cipher and ten transcriptions. The key fell short of the similarity bar on each of the three letters it had not seen (0.796, 0.766, 0.764; bar 0.80), and the third test was flawed. **Current state: key v4 and a second, independent transcription of N4, N7 and N23 are in `v4/` (see `v4/NOTE.md`), and they replace the first transcriptions of those letters. Key v4 is proposed, not validated; it was not tested.**
 
+**Corrected on 23 December 2026, after the tests:** the other seven letters were reread against the images (`ERRATA.md`). The cipher of N19 (test 2) had its first lines out of order and its clear text had wrong words; N20 and N6 had wrong signs; N8, N9 and N16 had words in the clear text that are not on the leaf. Use `v4/transcriptions/` where a file exists there. Three values were added to key v4. No test was run again.
+
 ## Documents
 
-Biblioteca Nacional de España, Mss/8695, vol. 1 (papers of the Count of Fuentes). "PDF" is the page of the library's file; folios are the modern pencil numbers. All letters are from Philip III, countersigned by Pedro Franqueza.
+Biblioteca Nacional de España, Mss/8695, vol. 1 (papers of the Count of Fuentes). "PDF" is the page of the library's file; folios are the modern pencil numbers. All letters are from Philip III. They are countersigned by Pedro Franqueza, except N20 (Andrés de Prada) and N16 (a copy without signature).
 
 | here | date | cipher | clear leaf | groups | use |
 |---|---|---|---|---|---|
@@ -12,16 +14,16 @@ Biblioteca Nacional de España, Mss/8695, vol. 1 (papers of the Count of Fuentes
 | N9 | Valladolid, 2 June 1605 | PDF 858 (f. 903) | PDF 859 (f. 904) | 509 | learning |
 | N16 | El Pardo, 30 Nov. 1606, copy of the letter to the Count of Benavente | PDF 881 (f. 930) | PDF 882 (f. 931) | 348 | learning |
 | N17 | El Pardo, 30 Nov. 1606 | PDF 884 (f. 934) | PDF 885 (f. 935) | 327 | learning |
-| N6 | Valladolid, 20 Jan. 1605 | PDF 848 (f. 891) | PDF 849 (f. 892) | 250 | test 1, then learning |
-| N19 | Valladolid, 6 Jan. 1605 | PDF 898 (f. 950) | PDF 899 (f. 951) | 273 | test 2, then learning |
-| N20 | 18 April 1607 | PDF 901 | PDF 902 (f. 955) | 222 | learning (round 3) |
+| N6 | Valladolid, 20 Jan. 1605 | PDF 848 (f. 891) | PDF 849 (f. 892) | 249 | test 1, then learning |
+| N19 | Valladolid, 6 Jan. 1605 | PDF 898 (f. 950) | PDF 899 (f. 951) | 266 | test 2, then learning |
+| N20 | Madrid, 18 April 1607 | PDF 901 (f. 954) | PDF 902 (f. 955) | 222 | learning (round 3) |
 | N23 | Valladolid, 20 March 1605 | PDF 910-911 | PDF 911-912 | 759 | learning (round 3) |
 | N7 | undated copy: the Duke of Bouillon's offers, sent with N6 | PDF 850-851 | PDF 851-852 | 619 | learning (round 3) |
 | N4 | Valladolid, the 22nd (month not read; probably 1604, as the siege of Sluis is current) | PDF 33-34 (ff. 31-32) | PDF 34-35 (ff. 32-33) | 862 | test 3 |
 
 Subjects: Dutch settlements planned with French leave and the galleys of Genoa (N16, N17); the Duke of Lorraine's heir and the Mantua match (N9); the King of France and the English Catholics (N8); a paper sent by Archduke Albert (N6); the Duke of Bouillon and a letter of Baltasar de Zúñiga (N19); the Pope and Venice (N20); French designs on Italy and the Grisons (N23); the Duke of Bouillon's offers (N7); Carlos Henart, once secretary of Biron, and the Duke of Bouillon at Sedan (N4).
 
-The clear leaves are transcribed as running text, without the crossings-out. In N8 the clear leaf starts after the clear part of the letter. In N9 a few words of the clear leaf could not be read and are left out.
+The clear leaves are transcribed as running text, without the crossings-out, and without the words that are already in clear in the letter. In N8 the clear leaf starts after the clear part of the letter. In N9 a few words of the clear leaf could not be read and are left out.
 
 Images: the PDF was downloaded by hand from bnedigital.bne.es on 23 December 2026. Its pages carry "© Biblioteca Nacional de España" and the file states no licence; the reuse terms were not established. No image is in this folder.
 
@@ -40,7 +42,7 @@ Syllabic and homophonic, with a nomenclator (`key.tsv`, 252 values):
 1. N8, N9, N16 and N17 were transcribed with their clear leaves; `learn.py` aligns them (hand seeds, then repeated best alignment); the table was set by hand in `build_key.py`.
 2. **Test 1** (`PROTOCOL.md`, `MEASURE-N6.txt`). Key v1 (213 values, kept as `v2/key_v1.tsv`), scorer and protocol hashed before PDF 848-849 were opened by this agent; the cipher of N6 was transcribed and hashed before its clear leaf. Coverage 0.844 (bar 0.90), similarity 0.796 (bar 0.80), best of 200 shuffled keys 0.309. **Failed.** Most of the groups without value belong to a run of 300-series numbers (302-310) that the learning letters did not have.
 3. N6 then became a learning letter (`v2/align_N6.txt`): 22 values added (key v2).
-4. **Test 2** (`PROTOCOL-2.md`, `MEASURE-N19.txt`). Key v2 hashed before PDF 898-899 were opened. Coverage 0.908, similarity 0.766, best of 200 shuffled keys 0.306. **Failed** on similarity. The decode follows the clear leaf closely in its second half; in its first lines the cipher order and the clear leaf differ in places (the transcription of those lines may be at fault; it was not corrected after the test).
+4. **Test 2** (`PROTOCOL-2.md`, `MEASURE-N19.txt`). Key v2 hashed before PDF 898-899 were opened. Coverage 0.908, similarity 0.766, best of 200 shuffled keys 0.306. **Failed** on similarity. The decode follows the clear leaf closely in its second half; in its first lines the cipher order and the clear leaf differ in places (the later rereading showed that our transcription of those lines was at fault, and that the reference had wrong words: `ERRATA.md`).
 
 5. N19 then became a learning letter, with three more letters and their clear leaves (N20, N23, N7; `v2/align_v3.txt`): 20 values added by hand (key v3, 252 values; key v2 kept as `v2/key_v2.tsv`, its build script as `v2/build_key_v2.py`).
 6. **Test 3** (`PROTOCOL-3.md`, `MEASURE-N4.txt`), the last one. Key v3, scorer and protocol hashed before PDF 33-35 were opened. Coverage 0.957, similarity 0.764, best of 200 shuffled keys 0.295. **Failed** on similarity. 37 groups had no value (marked signs, rare words). **The test was also flawed** (`DEVIATIONS-3.md`, written after the measure): parts of the clear leaf were seen before the cipher was transcribed, and our transcription of the clear leaf, the reference of the test, has words that are not on the leaf. The figure says little about the key; the test stays a fail and was not scored again.
@@ -51,7 +53,7 @@ With key v3 the first five learning letters score 0.98-1.00, but the four added 
 
 ## Limits
 
-- AI agents did the transcriptions, the key and the tests. N4, N7 and N23 have a second transcription by another agent (`v4/`); the other seven letters have one only. No person has checked the signs.
+- AI agents did the transcriptions, the key and the tests. N4, N7 and N23 have a second transcription by another agent (`v4/`). For the other seven, another agent transcribed the clear leaves again and five cipher lines each without seeing ours; the other cipher lines were only compared with ours in view (`ERRATA.md`). No person has checked the signs.
 - Hashes stayed on our machine.
 - Some signs are uncertain: the long curl (null), the "L" sign (a), the hooked 4.
 
