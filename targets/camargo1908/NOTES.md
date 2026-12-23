@@ -48,7 +48,8 @@ willwilliams111 in PR #3158) are in the same file and use **other keys**: 1 equa
 - Repository, 22 Dec 2026 (main c2583d09dda, open pull requests with their files, issues, contributor branches): nothing on this telegram.
 - Catalogue vetting of 21 Dec 2026 (entry 11491): no decipherment filed, no record in the DECODE dump, nothing in local copies of
   Cryptiana's unsolved.htm and GL.htm; Narváez 2015 reads other telegrams.
-- **Not searched:** live DECODE, HCPortal, Cryptiana's thematic pages, the UNAM edition of the Archivo del General Porfirio Díaz.
+- DECODE's public list, searched on 23 Dec 2026 for "Camargo" and "14710": no record.
+- **Not searched:** HCPortal, Cryptiana's thematic pages, the UNAM edition of the Archivo del General Porfirio Díaz.
   We therefore make no claim of priority.
 
 ## Deviations
@@ -70,4 +71,4 @@ willwilliams111 in PR #3158) are in the same file and use **other keys**: 1 equa
 
 ## Credit
 
-Catalogue entry by Daniel Bourdeau's vetting pass. Transcription, key, test and reading: dudout (Brice Dudout, with Claude agents).
+Catalogue entry by Daniel Bourdeau's vetting pass. Transcription, with a key and a reading that are proposed, not validated: dudout (Brice Dudout, with Claude agents).

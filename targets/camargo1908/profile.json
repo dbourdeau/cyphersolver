@@ -136,10 +136,9 @@
   "key": "recovered",
   "method_basis": "1. The other keys of the file score at the level of shuffled keys (0.10-0.22). 2. Homophonic annealing on pages 1 and 2 with the clear words as context (verification/scripts/solve2.c), then correction by hand. 3. The key was frozen, then page 3 was decoded and measured once. The absolute bar is met; the margin over the best shuffled key is +0.275, short of the +0.30 we had set. We count it as not met. 4. The three-row table shows in the key found; it was not imposed. 5. After the measurement: 33 = l (*general*), 30 = q (*que*), 24 = y (*y en caso dado*).",
   "contribution": [
-   "transcription",
-   "key recovered"
+   "transcription"
   ],
-  "provenance": "project",
+  "provenance": "contributed",
   "credits": [
    {
     "who": "bourdeau",
@@ -149,8 +148,8 @@
    },
    {
     "who": "dudout",
-    "role": "solution",
-    "note": "Transcription, key, test and reading made with Claude agents (Opus 5.6).",
+    "role": "transcription",
+    "note": "Transcription, with a key and a reading that are proposed, not validated (held-out test not met), made with Claude agents (Opus 5.6).",
     "date": "2026-12-22"
    }
   ],
