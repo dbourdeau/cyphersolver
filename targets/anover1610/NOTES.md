@@ -210,3 +210,12 @@ Written up as read in part by the owner's decision, after the reply of 14 Nov th
 - Open question, put to both: whether Dudout's sign `du` (glossed *conde* in I 243,18) is the sign the contributor reads `clu` = tu at the end of line 4 of I 242,29. Answered by the contributor on 14 Nov (two signs, see the section below); Dudout's answer is awaited.
 - The checker's test for "read in part" asks that every gap be blocked from outside. Here one gap (the open codes) is workable from letters of the series of which the project has no transcription; the page says so under "What remains uncertain".
 
+## Six more letters of BNE Mss/8695 with their clear leaves (Brice Dudout, 23 Dec 2026)
+
+Nos. 11, 13 and 14 (Philip III to Fuentes) and three letters of Don Juan Vivas from Turin (V1-V3), all already known in clear. Folder `contributor_dudout_bne8695/no13_test/`; 80 rows added at the end of `key.tsv`, no row changed.
+
+- **Held-out test, bars set beforehand: pass.** The 172 rows as they stood, on no. 13: 365 of 390 valued groups in place (0.936; best of 200 shuffled keys 0.309), coverage 0.889, similarity 0.784 (0.316).
+- **Open codes of I 242,29.** 101 = aviso and 114 = bien now have grade C, 28~ is null. The loop marks a null in all 17 cases in the king's letters, which clears 58~ if the mark is what counts. Proposed count: **82 of 89 words (92.1%)**, or 80 without the two words with 58~. It stays read in part. `reading.md` and `fraction_read` are not changed here.
+- Seven words stay open: *trato* (241 seen once, beside a grade M sign), *disimulación*, *buena*, *persona*, *mando* and *porque*, which need the image, and *otras*. For *buena* there is a lead: 115ꞩ = buena in the same phrase, "de buena parte", so 5411ꞩ may be 54 115ꞩ.
+- **I 242,35.** Twelve of the 34 holes can be filled (guerra, también, mandado, como, zelo, como dice, assí, manda, exército, mandar también, buelva, como). One word counted sure is wrong: 230 is *Su Magestad*, not "la Reina". Details in `corrections.tsv`; the reading is left as filed.
+- Rows 16, 17, 230 and xe look wrong too, and g is probably *che*.
