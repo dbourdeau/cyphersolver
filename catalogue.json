@@ -80063,18 +80063,18 @@
   },
   {
    "id": 2631,
-   "open": "A second reader on the DECODE images of the slips and f. 48r; measured word shares; the other two slips of R5498; the third word sign of the key.",
-   "known": "R5495 read in part (cotta1453, Beling, frozen test passed). R5496, R5497, R5498 upper slip, R5499 and R5507 read by Jakub Frąckiewicz (issue #2552, 16 Dec 2026) with the Cotta key of f. 48r and proposed key corrections; recorded in targets/cotta1453 as a proposal, not counted; one AI-assisted reader, images not checked.",
+   "open": "A second reader on the DECODE images of the five slips and f. 48r; measured word shares; the other two slips of R5498; the third word sign of the key.",
+   "known": "The family's key is Pietro Cotta's of 8 March 1453 (Cremona, Albertoni 97 f. 48r): R5495 (cart. 1598 no. 21), deciphered with it in part (57 of 62 words, frozen test passed), is written up at cotta1453 and removed from this entry on 19 Dec 2026. R5496, R5497, R5498 upper slip, R5499 and R5507 were read by Jakub Frąckiewicz (issue #2552, 16 Dec 2026) with the same key and proposed key corrections; recorded in targets/cotta1453 as a proposal, not counted; one AI-assisted reader, images not checked.",
    "counted": true,
    "year": 1450,
    "date": "15th century (DECODE placeholder 1450)",
-   "title": "Sforza chancery letters in cipher, ASMi Carteggio Sforzesco cart. 1598, sign family D (6 records)",
+   "title": "Sforza chancery letters in cipher, ASMi Carteggio Sforzesco cart. 1598, sign family D (5 records; R5495 read in part and removed)",
    "correspondents": "unknown",
    "place": "unknown",
    "language": "Italian",
    "region": "Italy",
    "period": "15th century",
-   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 (cart. 1591 where marked), nos. 21, 22, 23, 24, 25, 33 (DECODE R5495, R5496, R5497, R5498, R5499, R5507)",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 (cart. 1591 where marked), nos. 22, 23, 24, 25, 33 (DECODE R5496, R5497, R5498, R5499, R5507)",
    "folio_note": "Sign hand: lambda, 3, bz ligature, L with dot, triple circle ooo, pi, double-bar =, phi. Short letters and slips; R5498 is three slips.",
    "cls": "A",
    "status": "Split from catalogue 1311 on 14 Nov 2026 (targets/sforza1598/): the 110 cart. 1598/1591 cipher records are not one cipher. Grouped here by sign hand on 110-dpi text strips of the DECODE PDFs; R5481, R5483, R5494, R5525, R5552, R5557, R5566, R5569, R5578 are clear or nearly clear leaves and are left out; the groups are a proxy for keys, not proven keys, and may split further once a key sheet is matched. DECODE: status N/A, no metadata, no decipherment on the leaves.",
@@ -80086,10 +80086,6 @@
    "verify": "Pool and solve; frequent groups (22 ooo, 3 phi L) look like word signs.",
    "links": [
     {
-     "label": "DECODE R5495",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/5495"
-    },
-    {
      "label": "DECODE R5496",
      "href": "https://de-crypt.org/decrypt-web/RecordsView/5496"
     },
@@ -80100,13 +80096,20 @@
     {
      "label": "DECODE R5498",
      "href": "https://de-crypt.org/decrypt-web/RecordsView/5498"
+    },
+    {
+     "label": "DECODE R5499",
+     "href": "https://de-crypt.org/decrypt-web/RecordsView/5499"
+    },
+    {
+     "label": "DECODE R5507",
+     "href": "https://de-crypt.org/decrypt-web/RecordsView/5507"
     }
    ],
    "seen": "image",
    "source": "DECODE Venice/Milan sweep",
    "prior_art": "open (checked 28 Oct 2026: CATALOGUE.md cat. 292 note; no published readings found)",
    "decode_ids": [
-    5495,
     5496,
     5497,
     5498,
@@ -80140,7 +80143,9 @@
     "key_in_volume": "cart. 1598 key sheets (93 DECODE key records, list in targets/sforza1598/list1598.json); not yet matched to this family."
    },
    "repository": "asmi",
-   "scored": "vetted"
+   "scored": "vetted",
+   "outcome": "attempted, open",
+   "as_of": "2026-12-19"
   },
   {
    "id": 2632,

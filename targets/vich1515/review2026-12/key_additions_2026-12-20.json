@@ -1,0 +1,16 @@
+{
+ "_note": "Values added on 20 Dec 2026 to Brackx's key (../brackx2026/key_groups.json, key_signs.json). Per-token values where the label also carries other values elsewhere; basis in crib_terrateig_snippets.tsv. Tentative values are listed but count as holes.",
+ "signs": {
+  "SUPNO": {"value": "abbreviation mark: PHI + SUPNO = Sᵈ (Santidad)", "status": "firm", "tokens": ["50.26", "56.17", "63.20", "66.2", "73.21"], "basis": "always after bac (su) + PHI; Terrateig's paraphrase has S. S. at 50-51 and 63; Brackx's codebook already glosses su s[antida]d"}
+ },
+ "groups_per_token": {
+  "35.13": {"label": "xom", "value": "mayor", "status": "firm", "basis": "quoted: con mayor esfuerço y animo"},
+  "45.20": {"label": "sif", "value": "firme", "status": "tentative", "basis": "paraphrase only (con la firmeza y constancia); made tentative on 20 Dec 2026 by the NOTES rule: paraphrase may decide a look-alike (X 45.21 = z) or confirm a tentative value, not value a group"},
+  "57.14": {"label": "xeo", "value": "me", "status": "firm", "basis": "paraphrase repeating 6 words: hacer mejor lo que quisiere en Italia"},
+  "35.9-10": {"label": "pin pud", "value": "antes", "status": "tentative", "basis": "paraphrase only"},
+  "63.17": {"label": "xeo", "value": "manera", "status": "tentative", "basis": "paraphrase only (en ninguna manera su Sd)"},
+  "65.7": {"label": "xeo", "value": "manera", "status": "tentative", "basis": "paraphrase only (desta manera ... segura)"},
+  "65.15": {"label": "ril", "value": "cierta", "status": "tentative", "basis": "paraphrase only (segura y muy cierta)"}
+ },
+ "look_alikes": "n73_sin_x_tokens_2026-12-20.tsv: 10 tokens decided by the snippets (basis 'crib (Terrateig snippet, 20 Dec 2026)'), 37 sin tokens image-checked on blind crops (image_check_sin_2026-12-20.tsv)"
+}

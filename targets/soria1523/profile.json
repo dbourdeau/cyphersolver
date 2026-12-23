@@ -370,9 +370,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "DECODE Non-decrypted; CSP Spain vol. 2 no. 586 calendars f. 577 from clear parts only",
-   "found": "not found",
+   "exists": "partial",
+   "where": "No reading of these letters found: DECODE Non-decrypted; CSP Spain vol. 2 no. 586 calendars f. 577 from clear parts only. Both keys are in print: J. C. Galende Díaz, 'La correspondencia cifrada del embajador Lope de Soria', Hispania 52/181 (1992), pp. 493-520, prints Soria's Cipher 1 with the Emperor (pp. 497-499) and a similar Cipher 2 (pp. 499-504); S. Tomokiyo (Cryptiana spanish2.htm) assigns R9488-R9490, R9492-R9493 to Cipher 1 (key A here) and R9491, R9494-R9498 to Cipher 2 (key B); he notes symbols in these letters that are not in Galende Díaz's table, so that which cipher each used was not at once clear, and was made sure of Cipher 2 by comparing R9497 with R9498. O. Kolosova's doctoral thesis (2017, TESEO 34168) prints Soria-Charles V keys as Ko.6 and Ko.16 (by the 6 December 2026 sweep, after Cryptiana); Ko.6 is probably key B (the master's thesis of 2016 prints Soria's de = z-o-g; the Ko numbering is the doctoral thesis's, per Cryptiana spanish2C.htm via the 6 Dec sweep). Galende Díaz's keys were found through Tomokiyo on 6 Nov 2026 (lannoy1527) and Kolosova's Ko.16/Ko.6 on 6 Dec 2026 (RAH sweep), both after the keys were rebuilt here (19 Sept 2026); neither print was seen or used: both keys are independent re-solutions.",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -389,7 +389,7 @@
   ],
   "sessions": "unknown",
   "first_date": "2026-09-19",
-  "last_date": "2026-09-19"
+  "last_date": "2026-12-20"
  },
  "solution": [
   {
@@ -581,11 +581,12 @@
   {"date": "2026-11-06", "kind": "transcription", "what": "R9498 block 2 (f. 583v, five lines under block 1; img P2 left) transcribed sign by sign from the full-size image. It carries all of R9497's block 2 and f. 579r cipher; R9498 has no other cipher (ff. 581r-582v, 584r clear).", "result": "worked"},
   {"date": "2026-11-06", "kind": "reading", "technique": ["plaintext matching", "manual reconstruction"], "what": "R9498 block 2 collated with R9497 block 2 and f. 579r: every spelled word agrees (apretado, Antonioto Adorno, pague, republica, deven, capitulacion, Leon, acometido, Martin Centurion, palar, nada). New: pac = sobre (R9497 spells it), tec = me, z = m (me, acometido in both copies), R9498 homophones n+ = p, two-ring sign = i; yic = -do confirmed. paf, sud, sab, xag, xob, tin, xa, pes are the same groups in both copies: no new evidence, so paf [tiempo] and sud [respuesta] stay context-only.", "result": "worked"},
   {"date": "2026-11-06", "kind": "hypothesis", "technique": ["manual reconstruction", "key-structure hypothesis"], "what": "Block 1 l. 9: R9497 'xip 4qbz z7a yeb' against R9498 'xip 4qbzr tec a yeb'. With z = m established, z7a is m-e-a: 'y lo mismo me a dicho de parte del principe de Salerno', with yeb the participle; the context guess '[hara] el dicho' (z7a as a code group) withdrawn. The two signs read [y] [o] after Salerno are R9497's closer (long-tailed p flourish + gto; R9498 has only g+o and closer signs there).", "result": "worked"},
-  {"date": "2026-11-06", "kind": "verification", "technique": ["language-model scoring"], "what": "Re-measured (measure/measure.py): 13 Aug 1523 404/408 units = 99.0% (was 401/410 = 97.8%); overall 3,415/3,531 = 96.7%; fraction_read with R9494-96 counted unread 3,087/3,531 = 0.874 (was 0.873). The R9498 gap is closed; every remaining gap now has an outside blocker.", "result": "worked"}
+  {"date": "2026-11-06", "kind": "verification", "technique": ["language-model scoring"], "what": "Re-measured (measure/measure.py): 13 Aug 1523 404/408 units = 99.0% (was 401/410 = 97.8%); overall 3,415/3,531 = 96.7%; fraction_read with R9494-96 counted unread 3,087/3,531 = 0.874 (was 0.873). The R9498 gap is closed; every remaining gap now has an outside blocker.", "result": "worked"},
+  {"date": "2026-12-20", "kind": "literature search", "result": "partial", "technique": ["other"], "what": "Prior art recorded (second claims review of soria1527): Tomokiyo's Cryptiana spanish2.htm (fetched 6 Nov 2026 in lannoy1527) reports that Galende Díaz, Hispania 52/181 (1992), prints Soria's two ciphers with the Emperor (Cipher 1 pp. 497-499, Cipher 2 pp. 499-504) and assigns R9488-R9490, R9492-R9493 to Cipher 1 and R9491, R9494-R9498 to Cipher 2, i.e. keys A and B here; Kolosova's doctoral thesis (TESEO 34168) Ko.6 and Ko.16 per the 6 Dec 2026 RAH sweep. Neither seen; not used. Both keys were rebuilt here before this was known (19 Sept 2026): independent re-solutions. Methods unchanged (definitions in docs/_methods.py)."}
  ],
  "outcome": {"validation": {"date": "2026-10-11", "model": "es-golden-age", "file": "validation.tsv", "tokens": 1804, "types": 39, "tokens_per_type": 46.26, "score": -2.005, "nulls": {"random keys": {"n": 200, "mean": -5.453, "sd": 0.384, "max": -4.552, "z": 9.0, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.472, "sd": 0.011, "max": -3.459, "z": 137.0, "p": 0.1429}}, "power": -1.999, "verdict": "pass", "notes": "claimed per-occurrence score -1.896; polyphony 0.023; 159 unread tokens left out; annealer on the real text from random keys reached -1.999"}, 
   "method": "key recovered from ciphertext-only",
-  "method_basis": "Split entry (Lasry, 25 Sept 2026: classify by the primary achievement, split mixed cases). Primary: key A, which carries the June letter and the body of the July letter (R9488-R9490, R9492-R9493), was broken from the ciphertext alone by simulated annealing with a Castilian 4-gram model plus hand fixes, with no key or crib. Second part: key B (from late July: R9491, the R9492 post data, R9494-R9498) was rebuilt from an external plaintext, the court's decipherment of Soria's 30 Dec 1523 letter R9844 (Salazar 9/30).",
+  "method_basis": "Split entry (Lasry, 25 Sept 2026: classify by the primary achievement, split mixed cases). Primary: key A, which carries the June letter and the body of the July letter (R9488-R9490, R9492-R9493), was broken from the ciphertext alone by simulated annealing with a Castilian 4-gram model plus hand fixes, with no key or crib. Second part: key B (from late July: R9491, the R9492 post data, R9494-R9498) was rebuilt from an external plaintext, the court's decipherment of Soria's 30 Dec 1523 letter R9844 (Salazar 9/30). Prior art (20 Dec 2026): both keys are printed in Galende Díaz, Hispania 1992 (Cipher 1 pp. 497-499 = key A, Cipher 2 pp. 499-504 = key B, per Tomokiyo's Cryptiana; not seen here) and probably in Kolosova's doctoral thesis (2017, Ko.6 and Ko.16). Galende Díaz's print was found on 6 Nov 2026 and Kolosova's on 6 Dec 2026, after both keys had been rebuilt (19 Sept 2026), and neither print was used, so the methods stand: key A is an independent ciphertext-only re-solution of a printed key, key B an independent rebuild from external plaintext.",
   "contribution": [
    "transcription",
    "key recovered",
@@ -636,14 +637,14 @@
     "records": "R9488-R9490, R9492-R9493 (body)",
     "method": "key recovered from ciphertext-only",
     "extent": "complete",
-    "basis": "annealing with a Castilian 4-gram model, no key or crib; read nearly throughout, code words rip, pur, qed open (mul = porque in key A); measured 5 Oct 2026: June 99.5%, July body 98.0%"
+    "basis": "annealing with a Castilian 4-gram model, no key or crib; read nearly throughout, code words rip, pur, qed, dus and cop open (mul = porque in key A); measured 5 Oct 2026: June 99.5%, July body 98.0%; the key is printed as Soria's Cipher 1 (Galende Díaz 1992, pp. 497-499, per Tomokiyo), found after the break and not used: an independent re-solution"
    },
    {
     "label": "key B (from late July)",
     "records": "R9491, R9492-R9493 (post data), R9494-R9498",
     "method": "key recovered based on plaintext from external sources",
     "extent": "partial",
-    "basis": "key rebuilt by aligning R9844 with the court's decipherment; read in substance, about a dozen groups open; measured 5 Oct 2026: post data 98.9%, 20 July 90.0%, 26 July 91.9%, 13 Aug 97.8% (94.0% over the key-B letters) 23 Oct 2026, verify v8: 26 July (R9494-96) decoded, not read (0.583 on explicit holes)."
+    "basis": "key rebuilt by aligning R9844 with the court's decipherment; read in substance, about a dozen groups open; measured 5 Oct 2026: post data 98.9%, 20 July 90.0%, 26 July 91.9%, 13 Aug 97.8% (94.0% over the key-B letters) 23 Oct 2026, verify v8: 26 July (R9494-96) decoded, not read (0.583 on explicit holes). The key is printed as Soria's Cipher 2 (Galende Díaz 1992, pp. 499-504, per Tomokiyo; probably Kolosova 2017 Ko.6), found after the rebuild and not used."
    }
   ],
   "credits": [

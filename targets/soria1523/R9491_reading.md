@@ -1,6 +1,6 @@
 <!-- Reading of R9491 (Claude Opus 5.5, 23 Oct 2026), from measure/kb_r9491.txt (the 5 Oct 2026 re-read of R9491, key B, one word per unit), joined into words and sentences. Letters as the decode gives them (u for v, no accents); word division across line ends, capitals and punctuation added. An unread group of signs is […]; a nomenclature group with no value is kept as written ([dus], [cop], [qed], [rip], [pur], [taf] ...); a word that the 5 Oct re-read gives only from context is [?word]. Openers, closers and nulls ({x}) are left out, as there. Cipher throughout. -->
 
-# Alonso Sánchez [de Soria] to Gattinara, Genoa, 20 July 1523 (R9491, key B): reading
+# Lope de Soria to Gattinara, Genoa, 20 July 1523 (R9491, key B): reading
 
 ## Reading
 
