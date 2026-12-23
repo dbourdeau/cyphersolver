@@ -275,3 +275,13 @@ are now attested and 14 remain without a gloss. In the strict gloss-only count t
 
 Still needed before the letters can be written up: the six corrected readings as files, one per letter, each with an English
 translation, listed in `outcome.texts` in `profile.json`. They exist now only as the fixes the replay script applies.
+
+## 23 Dec 2026: four more images (134, 142, 152, 157), key v4 unchanged
+
+Images taken by hand by Brice Dudout; work by Claude agents (Opus 5.6). Files, reading and translation: `hand_images_2312/`.
+
+- **Test on new pages.** Protocol, key and transcription hashed first (local freeze). 00142R, 00152R and 00157L, 427 groups: `lex` 0.5108, best of 200 shuffled keys 0.1877, z 15.88; bar 0.35 and +0.20: passed. With the word list of PR #3011: 0.4030, passed. The run as frozen also had 00134 and 00152L (0.5212); both repeat glossed letters (00136L-R very probably, 00150R) and were taken out afterwards, as the protocol asks.
+- **Sure words, key unchanged:** 00134 207 of 221 (93.7%), 00142R 29 of 30, 00152R 19 of 20 (one page each of longer letters), 00157L 90 of 97 (92.8%). Read in part.
+- **Proposed, not applied** (`hand_images_2312/key_proposals.tsv`): 291 = *sl* (not *sk*), 132 = *få* (not *fu*), 215 = *mb* (not *må*), each from a gloss already filed; eight new values from context, of which 124 = *fl* stands in three places. 291 = *sl* would also close `s{+l}ike` in 5873.
+- **Two more glossed leaves:** 00142L (gives 116 = *ex* its first gloss, *at expediera*) and 00157R (*anslag*, 291 = *sl*).
+- 347 (a place), 367 and 368 (troops) stay open. The counts of the six catalogued letters and `profile.json` are not changed here.
