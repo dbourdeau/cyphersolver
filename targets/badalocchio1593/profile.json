@@ -29,7 +29,7 @@
    "transcription": {
     "by": "llm from images",
     "source": "https://gallica.bnf.fr/ark:/12148/btv1b90075058/f98.item",
-    "notes": "Full 11-line visual sign transcription (453 active base+diacritic tokens, 67 distinct, plus 1 struck-out mark on L02) verified on 2026-12-21 and rechecked line-by-line on zoomed Gallica f97/f98 crops on 2026-12-22 (fixes on L04, L09, L11b); corrects earlier 0-7 note to full 0-9 (double-loop w=8, g-shaped 9, tall long-s S distinct from 5)."
+    "notes": "Full 11-line visual sign transcription (453 active base+diacritic tokens, 67 distinct, plus 1 struck-out mark on L02) of 2026-12-21, partly corrected 2026-12-22, and read again sign by sign, all 11 lines, on enlargements of Gallica f98 on 2026-12-23 (changes on L01-L06, L11a, L12); corrects earlier 0-7 note to full 0-9 (double-loop w=8, g-shaped 9, tall long-s S distinct from 5)."
    }
   }
  ],
@@ -70,13 +70,14 @@
   "human_role": "Jakub Frąckiewicz directed the investigation, visual verification, and PR review fixes.",
   "models": [
    "Gemini Helium High (transcription, key-book inspection, cryptanalysis)",
-   "Gemini Neon (orchestration and packaging)"
+   "Gemini Neon (orchestration and packaging)",
+   "Claude (Anthropic; second recheck of the transcription and rerun, 2026-12-23)"
   ],
   "tools": [
    "Python (analyze_and_control.py — structural stats, B->25..32 test, 4-language equal-budget SA controls; test_pangoleen_key.py — test of Pangoleen's fr. 4700 keys)"
   ],
   "first_date": "2026-12-21",
-  "last_date": "2026-12-22"
+  "last_date": "2026-12-23"
  },
  "solution": [
   {
@@ -123,13 +124,28 @@
    ],
    "what": "Equal-budget homophonic SA on parsed NO_C stream (256 tokens, 69 distinct types, 5 matched shuffled controls per language in analyze_and_control.py): Italian 1.4596 vs 1.4504+/-0.0863 (z=+0.11), Latin 1.5712 vs 1.5341+/-0.0191 (z=+1.94), French 1.5551 vs 1.5223+/-0.0493 (z=+0.66), Spanish 1.4687 vs 1.4099+/-0.0346 (z=+1.70). No coherent plaintext; earlier exploratory monoalphabetic/bigram/Caesar/Vigenere/transposition sweeps are not reproducible from the repository.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "After the second review of PR #3000, read all 11 lines again sign by sign on Gallica f98 (every 9 against 5, every 1 against 2): 453 active tokens, 67 distinct. The figures in the steps of 2026-12-22 belong to the earlier transcription.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Both scripts run again: caret 33/33 on even digits and 32/33 at even run positions; 164 pairs in 12..55, MI=0.4772 bits; B followed by 25..32 in 8/10 (p=0.00010, post-hoc window); trigram repeats 3 with and without the caret; Pangoleen key z=-0.15 to +0.53, Nevers key z=+0.73. SA: Italian z=+4.27 with 5 controls but +1.77 with 100 (3 of 100 reach it); Spanish +2.12 and +1.43 (9 of 100); Latin +0.46, French +0.85. No reading.",
+   "result": "failed"
   }
  ],
  "outcome": {
   "class": "not read",
   "key": "none",
   "method": "not solved",
-  "method_basis": "Below ciphertext-only unicity (256 parsed NO_C tokens over 69 distinct types); neither BnF fr. 3995 no. 56 nor Pangoleen's fr. 4700 keys fit f. 89r, and equal-budget homophonic SA across Italian, Latin, French, and Spanish yields no coherent plaintext (z=+0.11 to +1.94).",
+  "method_basis": "Below ciphertext-only unicity (255 parsed NO_C tokens over 69 distinct types); neither BnF fr. 3995 no. 56 nor Pangoleen's fr. 4700 keys fit f. 89r, and equal-budget homophonic SA across Italian, Latin, French, and Spanish yields no coherent plaintext (Italian z=+1.77 and Spanish z=+1.43 against 100 controls each; Latin z=+0.46 and French z=+0.85 against 5).",
   "contribution": [
    "transcription",
    "catalogue correction"
@@ -170,7 +186,7 @@
    {
     "item": "ciphertext-only unicity",
     "blocker": "too-short",
-    "detail": "256 parsed NO_C tokens across 69 distinct types yield no coherent plaintext under equal-budget SA controls (Italian z=+0.11, Latin z=+1.94, French z=+0.66, Spanish z=+1.70)"
+    "detail": "255 parsed NO_C tokens across 69 distinct types yield no coherent plaintext under equal-budget SA controls"
    }
   ]
  }

@@ -13,3 +13,7 @@
   - Added and credited earlier work: Pangoleen (`rosson`, `badalocchio-1593.html` and `nevers-1593.html`), Gennaro Cassiani (2014, *Rivista di storia della Chiesa in Italia* 68, pp. 387–409, pp. 393–395 & n. 40), Brice Dudout's lead (`dudout`, `new cipher`), and Satoshi Tomokiyo (`tomokiyo`, `pointer`).
   - Committed `test_pangoleen_key.py` (testing Pangoleen's rebuilt 1592–93 Badalocchio key across four stream variants and Nevers's 1 May 1593 minute key against 200 digit shuffles; no Italian reading, `z = -0.02` to `+1.06`).
   - Extended `analyze_and_control.py` with reproducible raw counts, `B -> 25..32` and all-capital follower tests (`9/10`, `p = 0.00001` uncorrected post-hoc window), and 4-language (Italian, Latin, French, Spanish) equal-budget homophonic SA matched controls (`z = +0.11, +1.94, +0.66, +1.70`). Marked earlier exploratory Caesar/Vigenère/transposition/bigram sweeps as not reproducible from the repository.
+
+- **2026-12-23** (second review of PR #3000; Claude, run by `KubaFracek`):
+  - Read all 11 lines again sign by sign on enlargements of Gallica `f98`; changes on `L01`–`L06`, `L11a` and `L12` are listed in `NOTES.md`. "Confirmed" is gone from the notes.
+  - Ran both scripts again. Five controls gave Italian `z = +4.27`, so Italian and Spanish were repeated with 100 controls each (`--controls`): `z = +1.77` and `+1.43`. Still `not read`.

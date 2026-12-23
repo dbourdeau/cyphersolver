@@ -8,9 +8,11 @@ Reproduces every statistical and cryptanalytic figure cited in NOTES.md, profile
 1b. Strict 2-digit pair block 12..55 mutual information MI(d1, d2).
 1c. Capital-prefix clustering test (including B -> 25..32 and all other capitals A,C,D,G,L,Lo,M,R,S).
 2. Shuffled-sequence repeat statistics (2,000 permutations) for NO_C vs. WITH_C.
-   Note: removing ^c gives trigram_pairs z=+6.69 vs. +6.94 with ^c (does not raise trigram repeats).
+   Note: the observed trigram_pairs count is the same (3) with and without ^c.
 3. Equal-budget simulated-annealing homophonic substitution tests on NO_C vs. 5 matched shuffled
    controls across four Renaissance language models: Italian, Latin, French, and Spanish.
+   `--controls LANG N FIRST` runs only LANG with N controls numbered from FIRST (a larger control set
+   can be split over several processes), and skips the other tests.
 """
 
 from __future__ import annotations
@@ -18,6 +20,7 @@ from __future__ import annotations
 import math
 import pathlib
 import random
+import sys
 from collections import Counter
 
 HERE = pathlib.Path(__file__).resolve().parent
@@ -352,7 +355,26 @@ def run_sa(seq: list[str], alph: str, bigrams: dict[str, float],
     return best_all
 
 
+def extra_controls(lang: str, n: int, first: int) -> None:
+    """Score LANG on the real stream and on n shuffles, seeded by control number."""
+    seq = parse_tokens(load_lines(TX_PATH), keep_c=False)
+    pos = [i for i, t in enumerate(seq) if t != "|"]
+    alph, bigrams = LANG_MODELS[lang]
+    seed = 700 + list(LANG_MODELS).index(lang) * 10
+    print("real", round(run_sa(seq, alph, bigrams, seed=seed), 4))
+    for k in range(first, first + n):
+        vals = [seq[i] for i in pos]
+        random.Random(90000 + k).shuffle(vals)
+        shuf = list(seq)
+        for p, v in zip(pos, vals):
+            shuf[p] = v
+        print("control", k, round(run_sa(shuf, alph, bigrams, seed=80000 + k), 4), flush=True)
+
+
 def main() -> None:
+    if len(sys.argv) == 5 and sys.argv[1] == "--controls":
+        extra_controls(sys.argv[2], int(sys.argv[3]), int(sys.argv[4]))
+        return
     lines = load_lines(TX_PATH)
     all_raw = [t for _, toks in lines for t in toks]
     print(f"[0] Loaded {len(lines)} lines, {len(all_raw)} active sign tokens, "
@@ -375,7 +397,7 @@ def main() -> None:
     z2_n, z3_n, z4_n = check_repeats(toks_noc, "NO_C (caret nulls removed)", n_shuf=2000, seed=42)
     z2_c, z3_c, z4_c = check_repeats(toks_c, "WITH_C (caret tokens retained)", n_shuf=2000, seed=43)
     print(f"     Comparison (NO_C vs WITH_C): bigram z {z2_n:+.2f} vs {z2_c:+.2f} | "
-          f"trigram z {z3_n:+.2f} vs {z3_c:+.2f} (does NOT raise trigram repeats) | "
+          f"trigram z {z3_n:+.2f} vs {z3_c:+.2f} | "
           f"4gram z {z4_n:+.2f} vs {z4_c:+.2f}")
 
     # Equal-budget matched shuffled controls across Italian, Latin, French, and Spanish
@@ -398,7 +420,7 @@ def main() -> None:
         z_sa = (real_sc - mu_c) / (sd_c + 1e-9)
         print(f"    {lang:8s}: real={real_sc:.4f} vs controls={[round(x, 4) for x in ctrl_scores]} "
               f"(mean {mu_c:.4f} +/- {sd_c:.4f} | z={z_sa:+.2f})")
-    print("    Note: with only 5 controls per language and 69 distinct types over 256 tokens,")
+    print("    Note: with only 5 controls per language and 69 distinct types over 255 tokens,")
     print("    repeated bigrams/trigrams (e.g., 31 R 26 S) inflate SA scores slightly without yielding coherent plaintext.")
 
 
