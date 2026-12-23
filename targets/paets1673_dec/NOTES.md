@@ -45,7 +45,7 @@ Three plain numerals inside the cipher (900, 49, 20) are not counted.
 - **Readers.** A new Claude Opus agent, who saw only the 24 cropped images, and one person, Brice Dudout, who read the same 24 numbers on the images. 16 were the doubtful numbers and 8 were easy controls.
 - **Result.** 9 words are confirmed and 5 stay holes: *int*, *dispenseren*, *maeccen*, *uan* (0144 left, line 21) and *fransche* (0145 right, line 12). All answers are in `verification/reread/`. On the first list of 12 words alone, 7 are confirmed, which gives the same 550.
 - **Controls.** The person has 8 of 8. The agent has 7 of 8: it read 94 for an 84.
-- **Limits.** The person's sheet showed the whole manuscript line, clear words included, and offered four or five numbers, always with the transcribed one among them. Whether Brice Dudout had seen the reading before answering is not known. The author of the rule knew the count and the clear text. The rule file says 17 doubtful numbers; its own table has 16.
+- **Limits.** The person's sheet showed the whole manuscript line, clear words included, and offered four or five numbers, always with the transcribed one among them. Brice Dudout says the reading had not been seen before answering. The author of the rule knew the count and the clear text. The rule file says 17 doubtful numbers; its own table has 16.
 
 ## Transcription
 
