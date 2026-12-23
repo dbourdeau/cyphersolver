@@ -51,7 +51,7 @@
    "width": "4",
    "separation": "dots"
   },
-  "distinct_symbols": 1399,
+  "distinct_symbols": 1617,
   "diacritics": {
    "used": true,
    "note": "one or more strokes under single figures; meaning not established, not transcribed"
@@ -61,7 +61,7 @@
   },
   "nomenclator": {
    "present": true,
-   "entries": 1370,
+   "entries": 1588,
    "kinds": [
     "syllables",
     "word parts",
@@ -70,7 +70,7 @@
     "places",
     "phrases"
    ],
-   "unread_groups": 19
+   "unread_groups": 12
   },
   "nulls": {
    "present": true,
@@ -79,7 +79,7 @@
   "key_order": "random",
   "word_division": "none",
   "sibling_key": "The Bavarian code of 1804 (targets/gravenreuth1804) is of the same kind but different.",
-  "notes": "distinct_symbols counts all pages used, misreadings included. entries counts 763 grade A and 607 grade B values."
+  "notes": "distinct_symbols counts all pages used, misreadings included. entries counts 940 grade A and 648 grade B values of key_2.tsv; the tested key.tsv has 763 and 607."
  },
  "conditions": {
   "prior_solution": {
@@ -97,7 +97,9 @@
   "tools": [
    "verification/outils/apprendre.py (iterated Viterbi alignment)",
    "verification/outils/mesure.py",
-   "verification/outils/lecture.py"
+   "verification/outils/lecture.py",
+   "verification/suite/outils/apprendre2.py",
+   "verification/suite/outils/lecture2.py"
   ],
   "models": [
    "claude-opus-5-6"
@@ -156,6 +158,31 @@
    ],
    "what": "Images 136-137 with the frozen key: 326 of 447 words sure, 100 probable, 10 restored, 11 open.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Images 33-39 and 53-71 of the same volume, with clear text between the lines, copied once by four agents who saw neither the first key nor images 136-137: about 8,270 groups.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "crib",
+   "technique": [
+    "EM alignment",
+    "plaintext matching"
+   ],
+   "what": "Second key, made after the test: same program on 74 images, 940 grade A groups, 648 grade B. Not tested itself.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Images 136-137 again with the second key: 337 of 447 words sure (326 before), 97 probable, 7 restored, 6 open.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -164,19 +191,19 @@
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Key learned from the clear text written between the lines of the other pages of the volume, tested on a despatch kept out, then applied to the four pages without clear text.",
   "first_break": "unknown",
-  "key_evidence": "Held-out despatch no 15: 0.964 of 84 grade A values found in place, best of 200 permuted keys 0.179. Freeze local only.",
+  "key_evidence": "First key (key.tsv): held-out despatch no 15, 0.964 of 84 grade A values found in place, best of 200 permuted keys 0.179. Freeze local only. The second key (key_2.tsv), used for the reading, was made afterwards and has no test of its own.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.729,
+  "fraction_read": 0.754,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "326 of 447 words with grade A values only (verification/lecture.tsv); probable, restored and open words are not counted.",
+  "fraction_read_source": "337 of 447 words with grade A values only in key_2.tsv (verification/suite/lecture-2.tsv); probable, restored and open words are not counted. With the tested key.tsv: 326 (0.729).",
   "codes_open": {
-   "open": 19,
+   "open": 12,
    "total": 277,
-   "tokens_open": 20
+   "tokens_open": 12
   },
   "verification": [
    "matched control",
@@ -199,9 +226,9 @@
   ],
   "gaps": [
    {
-    "item": "19 groups without a value and the grade B values",
+    "item": "12 groups without a value and the grade B values",
     "blocker": "workable",
-    "detail": "images 33-39 and 53-71 of the same volume, with clear text, were not used"
+    "detail": "other images of the volume, and other volumes of the legation, were not searched for more pages in this code"
    },
    {
     "item": "meaning of the strokes under figures",
@@ -224,10 +251,10 @@
     "reading": "reading/annex_a_end.md",
     "translation": "reading/annex_a_end_en.md",
     "state": "read in part",
-    "read_share": 0.729,
+    "read_share": 0.754,
     "summary": "The people of Berg bear the war patiently, but the rebuilding of Düsseldorf's fortifications caused such discontent that the French general turned cannon on the town; the writer asks for Berg to be put inside the line of demarcation, or for the works to be demolished."
    }
   ],
-  "key_file": "key.tsv"
+  "key_file": "key_2.tsv"
  }
 }

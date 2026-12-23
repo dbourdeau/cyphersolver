@@ -1,6 +1,6 @@
 # Munich to Cetto in Paris, 1799 (BayHStA, Gesandtschaft Paris 1447): a Bavarian code rebuilt, and four pages without clear text read in part
 
-Status: **read in part**. The despatches of this volume were deciphered between the lines at the time. Four pages were not: the end of a memoir on Düsseldorf, 565 groups. The key was learned from the deciphered pages, tested on a despatch kept out, then used on those four pages. **326 of 447 words are sure (0.729)**, 100 probable, 10 restored, 11 open; only the sure ones are counted. No write-up.
+Status: **read in part**. The despatches of this volume were deciphered between the lines at the time. Four pages were not: the end of a memoir on Düsseldorf, 565 groups. A key was learned from 48 deciphered images and tested on a despatch kept out; with it 326 of 447 words were sure (0.729). A second key, made **after** the test from 26 more images and not tested itself, gives **337 of 447 (0.754)**, 97 probable, 7 restored, 6 open; only the sure ones are counted. No write-up.
 
 Contributed by Brice Dudout, with Claude agents. No person has checked the transcriptions or the reading against the images.
 
@@ -10,6 +10,7 @@ Bayerisches Hauptstaatsarchiv (BayHStA), München, **Gesandtschaft Paris 1447**,
 
 | Piece | Date (1799) | Images | Use |
 |---|---|---|---|
+| despatches | 24 Mar; 26-30 Mar; 6 Apr (no 4); 5 or 15 Apr (no 5) | 33-39, 53-71 | second key only |
 | no 6 | 21 Apr | 84-90 | key |
 | no 7 and annex | 27 Apr | 91-97 | key |
 | no 8 | 3 May | 112-115 | key |
@@ -21,7 +22,7 @@ Bayerisches Hauptstaatsarchiv (BayHStA), München, **Gesandtschaft Paris 1447**,
 | nos 13, 14 | 17 and 25 Jun | 154-161 | key |
 | no 15 | 4 Jul | 162 | kept out, test |
 
-The despatches are signed "Max. Jos. Electeur" and by Montgelas. Images 33-39 and 53-71 (nos of March and April) are also enciphered with clear text and were not used.
+The despatches are signed "Max. Jos. Electeur" and by Montgelas.
 
 **What the memoir is.** Image 133 has "cotte a:" in its margin, that is, annex a. No 13 has the same "cotte a." beside the sentence "Je Vous envoye à cet effet copie d'un memoire qu'à envoyé mon Conseiller intime de ce pays" (image 155), about the wish of the people of Düsseldorf to see their fortifications demolished like those of Mannheim. So the memoir was sent with no 13; its author is that privy councillor, not named. The link rests on this mark and on the subject.
 
@@ -44,14 +45,23 @@ Protocol, target figures and key were hashed before the measure (local hashes on
 
 Bar set beforehand: 0.80, 0.30 above the control, 60 groups. The program that measures was hashed with the key, before the clear text of no 15 was typed. Limits: whoever copied the figures of no 15 saw its clear text on the same image; the key was made by the program without it.
 
+## Second key, after the test
+
+`key_2.tsv` is a separate file, made after the measure above, which was not repeated: **no test score is claimed for it**. `key.tsv`, the test and its hashed files are unchanged. The rules were written before the new images were copied (`verification/suite/PROTOCOLE-2.md`): same program, same grades, same status rule.
+
+- Images 33-39 and 53-71, about 8,270 groups, were copied once by four agents who saw neither the first key nor the four pages.
+- 1,588 groups: 940 grade A, 648 grade B (first key: 763 and 607). 215 values rose from B to A, 87 fell from A to B.
+- On the four pages 22 probable words and one open word became sure, and 12 sure words fell to probable, among them *tout* (three times: the group also stands for *toute*), *grand* and *situation*. All changes: `verification/suite/changes.tsv`.
+- Seven groups of the four pages that had no value now have one. Two of them fit three words restored before: 3278 (*euple*, in *peuple*) and 3326 (*bras*, in *braconniers* and *braquer*). Five words open before are now filled: 3159 *connoître* (A, two places); 2367 *adopte*, so *adoptoit* (A, two places; the ending is B); 2525 *éclat*, so *a éclaté*; 3174 *non seulement*, which the *mais encore* two lines below calls for; 2608 *liens*, so *liés*, the weakest. The last three rest on one place each and stay probable.
+
 ## The four pages
 
 Two readers copied the figures; the second did not see the first copy, the key or the clear text. They agree on 563 of 565 groups; the two differences (2673 or 2672, 3312 or 3342) are on corrected figures and the words there are counted as probable. Both readers are Claude agents.
 
-- Reading: `reading/annex_a_end.md`; working translation: `reading/annex_a_end_en.md`; every word with its groups and key values: `verification/lecture.tsv`.
-- A word is sure only if all its groups have a grade A value that fits it. Elided words (l', d') count as words. The division into words and the probable words were made by one reader who knew the context; nobody has repeated that step.
-- 19 groups (20 places) are not in the key. Ten words were restored around some of them (Windeck, braconniers, spéculation, lucrative, ouvriers, braquer, indignation, peuple, écoutent, humanité). 3326 gives *bra* in two places, in *braconniers* and *braquer*.
-- Open: 1189, 1967, 1762, 3159, 1424, 2525, 2261 (a country beside Berg), 2608, 2367, 3174. In "cesser la [2310]e des contributions" 2310 is *vous* everywhere else, which does not fit.
+- Reading, with the second key: `reading/annex_a_end.md`; working translation: `reading/annex_a_end_en.md`; every word with its groups and key values: `verification/suite/lecture-2.tsv`. The first reading, with the tested key: `verification/lecture_1.md` and `verification/lecture.tsv`.
+- A word is sure only if all its groups have a grade A value that fits it. Elided words (l', d') count as words; *non seulement*, one group, counts as one. The division into words and the probable words were made by one reader who knew the context; nobody has repeated that step, and whoever filled the open words had seen the first reading.
+- 12 groups (12 places) are in neither key. Seven words are restored around them (Windeck, spéculation, lucrative, ouvriers, indignation, écoutent, humanité).
+- Open: 1189, 1967, 1762, 1424, 2261 (a country beside Berg). In "cesser la [2310]e des contributions" 2310 is *vous* everywhere else, which does not fit.
 
 **What it says.** The people of Berg have been patient; soldiers sent to enforce payment in Windeck were met with respect. The rebuilding of the fortifications of Düsseldorf is another matter: the workmen's discontent broke out so seriously that the French general there turned cannon on the town. The writer asks for Berg to be brought inside the line of demarcation, or else for the works to be demolished and the requisitions ended. No 9 of 14 May (images 125-126) has the same two requests in clear text of the time, which fits.
 
@@ -61,4 +71,4 @@ No edition, key or decipherment of these four pages was found. Searched: this re
 
 ## Files
 
-`verification/PROTOCOLE.md` (protocol, French), `verification/paires/` (figures and clear text line by line; one reading, not repeated), `verification/outils/` (`apprendre.py` makes the key, `mesure.py` the test, `lecture.py` the word count). All three replay from the folder.
+`verification/PROTOCOLE.md` (protocol, French), `verification/paires/` (figures and clear text line by line; one reading, not repeated), `verification/outils/` (`apprendre.py` makes the key, `mesure.py` the test, `lecture.py` the word count). All three replay from the folder. `verification/suite/` has the same for the second key (`apprendre2.py`, `lecture2.py`, which call the first programs).
