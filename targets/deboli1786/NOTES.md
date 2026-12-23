@@ -76,8 +76,9 @@ with bounds taken from the alphabetical order of the code, and it is read with a
   opened: the decoding beats all 200 shuffled keys in language-model likelihood on all three. This shows running French; it does
   not measure accuracy. The decodings (`k4/decodage/*.dec`, unknown values in brackets) are **decoded, not read**. Their content
   is **existing**: the cabinet's clears of 1783 are very probably in AKP 265, which we kept unopened as a blind control. The
-  date read on the first piece (12 Aug) is not checked, and its decoding mentions the Grand Duchess's confinement, which took
-  place on 9/20 Aug 1783. That is one more reason to read these decodings with care.
+  date of the first piece (12 Aug) is read on its closing formula only. Its decoding announces the Grand Duchess's confinement, which
+  fits: Alexandra Pavlovna was born on 29 July 1783 Old Style, 9 August New Style. This agreement was noticed after the decoding and
+  is not a test.
 
 ## Remaining gaps
 
