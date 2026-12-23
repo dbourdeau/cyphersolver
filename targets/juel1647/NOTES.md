@@ -16,8 +16,8 @@ letters. Its name list was copied blind twice; it fits 13 of 13 legible glossed 
 sheet; not proven for 1647, since Juel's letters of 1648 use another list. See
 `christianopel_1645/README.md` for the key, the tests (first one inconclusive, second one passed: 0.9158 against 0.2551) and the limits.
 Applied to p. 5, it reads "krigsrad", "gierne", "til" and "tilsagn", which were open (`reading_chancellor_v2.md`). Count of p. 5: 21 of 37 (king 3 of 7,
-chancellor 18 of 26 words, 4 codes as holes), was 17 of 37; with p. 6 (5 of 7) the target stood at 26 of 44 = 59.1%.
-**With the six codes read with the list of sheet 149: 34 of 44 = 77.3%** (king 7 of 7, chancellor 22 of 30, p. 6 5 of 7), still read in part.
+chancellor 18 of 26 words, 4 codes as holes), was 17 of 37; with p. 6 (5 of 7) the target stands at **26 of 44 = 59.1%**, the figure of record, still read in part.
+With the six codes read with the list of sheet 149 it would be 34 of 44 = 77.3% (king 7 of 7, chancellor 22 of 30, p. 6 5 of 7); they count as holes until the list is proven for 1647.
 The entries under "Remaining gaps" that call these codes and 11, 12, 13 open are of 12 November.
 The "System" section below, `key.tsv`, `key_frozen.tsv` and `validation.tsv` describe the single table of 12 November and are kept as they were.
 
