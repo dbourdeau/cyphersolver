@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "deboli1786",
- "title": "Deboli to King Stanisław August, St Petersburg, 12 Sep 1786 (AGAD Zbiór Popielów 2, scan 146): first page in table 3865 read in part with our key K3 (partial; partial reading explained); key K4 (partial, 0.751 on a second held-out despatch) and three despatches of 1783 decoded, not read",
+ "title": "Deboli to King Stanisław August, St Petersburg, 12 Sep 1786 (AGAD Zbiór Popielów 2, scan 146): first page in table 3865 read in part with our key K3 (partial; partial reading explained); key K4 (partial, 0.751 on a second held-out despatch) and three despatches of 1783 tested against the cabinet's clear (two read in part, one decoded, not read)",
  "documents": [
   {
    "id": "zbpop2-146",
@@ -75,9 +75,9 @@
   },
   {
    "id": "zbpop9-1783-08-12",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "AGAD Warsaw, Zbiór Popielów (zesp. 12), sygn. 9, scans 203 right - 204 left",
-   "date": "12 Aug 1783 (date read on the closing formula, not checked)",
+   "date": "12 Aug 1783",
    "year": 1783,
    "country": "Russia",
    "route": "Antoni Augustyn Deboli, Polish envoy in St Petersburg -> King Stanisław August",
@@ -92,7 +92,7 @@
     "location": [
      "separate collection"
     ],
-    "source": "Very probably AGAD AKP 265 (the cabinet's clears of 1783): not opened, kept as a blind control for a later check by someone else. Unprinted (the IH PAN edition stops at 1782).",
+    "source": "AGAD AKP 1/11/0/-/265, scans 660 right - 661 left (one copy): the cabinet's clear, opened only after the decoding and the reading were hashed; used for one measurement, not published here. Transcribed twice, the second time blind and after the measurement.",
     "partial": false
    },
    "length": {
@@ -110,9 +110,9 @@
   },
   {
    "id": "zbpop9-1783-08-19",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "AGAD Warsaw, Zbiór Popielów (zesp. 12), sygn. 9, scans 209 right - 210 left",
-   "date": "19 Aug 1783 (date read on the closing formula, not checked)",
+   "date": "19 Aug 1783",
    "year": 1783,
    "country": "Russia",
    "route": "Antoni Augustyn Deboli, Polish envoy in St Petersburg -> King Stanisław August",
@@ -127,7 +127,7 @@
     "location": [
      "separate collection"
     ],
-    "source": "Very probably AGAD AKP 265 (the cabinet's clears of 1783): not opened, kept as a blind control for a later check by someone else. Unprinted (the IH PAN edition stops at 1782).",
+    "source": "AGAD AKP 1/11/0/-/265, scans 670 right - 671 right (two copies, the complete one used): the cabinet's clear, opened only after the decoding and the reading were hashed; used for one measurement, not published here. Transcribed twice, the second time blind and after the measurement.",
     "partial": false
    },
    "length": {
@@ -147,7 +147,7 @@
    "id": "zbpop9-1783-10-10",
    "read": "not read",
    "shelfmark": "AGAD Warsaw, Zbiór Popielów (zesp. 12), sygn. 9, scans 240 right - 241 left",
-   "date": "10 Oct 1783 (date read on the closing formula, not checked)",
+   "date": "10 Oct 1783",
    "year": 1783,
    "country": "Russia",
    "route": "Antoni Augustyn Deboli, Polish envoy in St Petersburg -> King Stanisław August",
@@ -162,7 +162,7 @@
     "location": [
      "separate collection"
     ],
-    "source": "Very probably AGAD AKP 265 (the cabinet's clears of 1783): not opened, kept as a blind control for a later check by someone else. Unprinted (the IH PAN edition stops at 1782).",
+    "source": "AGAD AKP 1/11/0/-/265, scans 740 right - 741 right (lower leaves) (two copies; the ink text before the pencil corrections used): the cabinet's clear, opened only after the decoding and the reading were hashed; used for one measurement, not published here. Transcribed twice, the second time blind and after the measurement.",
     "partial": false
    },
    "length": {
@@ -217,7 +217,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "The cabinet's clear texts of 1786-87 are in AGAD AKP 1/11/0/-/269 (scans 253-254 for this despatch). Unprinted: the IH PAN edition of Deboli's correspondence stops at 1782. No key of 3865 in this repository or elsewhere; catalogue 415 open, no target for it on origin/main (GitHub API, 10 Nov 2026). 1783 (ZbPop 9): the cabinet's clears are very probably in AKP 265 (not opened; unprinted). The three despatches of 1783 that served for learning (24 Jun, 4 Jul, 22 Jul) have their clears in ZbPop 402. DECODE searched on 23 Dec 2026 (Deboli, Popiel, AGAD, 3865): nothing on this series.",
+   "where": "The cabinet's clear texts of 1786-87 are in AGAD AKP 1/11/0/-/269 (scans 253-254 for this despatch). Unprinted: the IH PAN edition of Deboli's correspondence stops at 1782. No key of 3865 in this repository or elsewhere; catalogue 415 open, no target for it on origin/main (GitHub API, 10 Nov 2026). 1783 (ZbPop 9): the cabinet's clears are in AKP 265 (scans 660-661, 670-671, 740-741; unprinted). The three despatches of 1783 that served for learning (24 Jun, 4 Jul, 22 Jul) have their clears in ZbPop 402. DECODE searched on 23 Dec 2026 (Deboli, Popiel, AGAD, 3865): nothing on this series.",
    "found": "before attempt",
    "used": true
   },
@@ -300,6 +300,21 @@
    ],
    "what": "Test B on three despatches of 1783 (ZbPop 9) with no clear opened: log-likelihood per letter of the K4 decoding above the best of 200 shuffled keys on all three (margins 0.303, 0.345, 0.213). It shows that K4 gives running French on 1783; it does not measure word accuracy. Decodings hashed for a later check against AKP 265.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "what": "Reading by sense of the three 1783 despatches from the K4 decodings alone, group by group, hashed before AKP 265 was opened: 1037 certain, 164 probable, 71 restored, 149 unresolved of 1421 groups.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "One word-by-word measurement against the cabinet's clear in AKP 265, rule and reading hashed beforehand: K4 decoding 764/1227 = 0.623, best of 200 shuffled keys 0.017 (partial; 0.85 needed). Reading, certain + probable words only: 0.859 (12 Aug), 0.800 (19 Aug), 0.683 (10 Oct).",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -319,7 +334,7 @@
    "date": "2026-11-10",
    "verdict": "weak",
    "file": "validation.txt",
-   "notes": "Contributor's pre-registered held-out test (not docs/_validate.py): 0.645 of words vs at most 0.020 for 200 shuffled keys (margin 0.625), under the 0.85 set in advance: partial. Earlier rounds 0.591, 0.598 and 0.519 failed; on clean copies K3 levels off at 0.63-0.65 (truncated values). K4 (23 Dec 2026): 0.751 vs at most 0.016 on held-out Z2-183, partial; see k4/VERDICT-K4.md."
+   "notes": "Contributor's pre-registered held-out test (not docs/_validate.py): 0.645 of words vs at most 0.020 for 200 shuffled keys (margin 0.625), under the 0.85 set in advance: partial. Earlier rounds 0.591, 0.598 and 0.519 failed; on clean copies K3 levels off at 0.63-0.65 (truncated values). K4 (23 Dec 2026): 0.751 vs at most 0.016 on held-out Z2-183, partial; see k4/VERDICT-K4.md. K4 on the three 1783 despatches: 0.623 vs at most 0.017, partial; see k4/VERDICT-265.md."
   },
   "fraction_read": 0.9406,
   "fraction_read_method": "measured",
@@ -329,13 +344,13 @@
    {
     "who": "contemporary",
     "role": "prior solution",
-    "note": "the King's cabinet: clear texts of 1786-87 in AGAD AKP 269 (this despatch: scans 253-254), from which K3 was learnt and against which it was measured",
+    "note": "the King's cabinet: clear texts of 1786-87 in AGAD AKP 269 (this despatch: scans 253-254), from which K3 was learnt and against which it was measured; clears of 1783 in AKP 265",
     "date": "1786"
    },
    {
     "who": "dudout",
     "role": "transcription",
-    "note": "table 3865 identified; Z2-146 and the learning pieces transcribed; key K3 learnt on pairs (partial, 0.645 vs 0.020 held out); page read in part with a strict group-by-group review (89.5% on 10 Nov, 94.1% on 18 Dec with the K3 addendum of eight values read on other pairs); key K4 learnt and tested on 23 Dec 2026 (0.751 vs 0.016 held out, partial) and three 1783 despatches decoded, not read",
+    "note": "table 3865 identified; Z2-146 and the learning pieces transcribed; key K3 learnt on pairs (partial, 0.645 vs 0.020 held out); page read in part with a strict group-by-group review (89.5% on 10 Nov, 94.1% on 18 Dec with the K3 addendum of eight values read on other pairs); key K4 learnt and tested on 23 Dec 2026 (0.751 vs 0.016 held out, partial) and measured on three 1783 despatches (0.623 vs 0.017, partial): two read in part, one decoded, not read",
     "date": "2026-11-10"
    },
    {
@@ -378,9 +393,9 @@
     "detail": "residual misses: rare groups filled from the lexicon, split words, truncated values; a K5 needs new pairs (14 Oct 1785 in ZbPop 402 not used) and a new held-out piece"
    },
    {
-    "item": "the three 1783 despatches decoded, not read",
+    "item": "the 1783 despatches: two read in part, one decoded, not read",
     "blocker": "open-codes",
-    "detail": "no reading by sense and no second reader; their clears are very probably in AKP 265, kept unopened as a blind control; the hashed decodings can be measured against it later"
+    "detail": "149 of 1421 groups unresolved; none reaches 0.95. The clear is known (AKP 265), so they can teach a next key but no longer test one."
    }
   ],
   "texts": [
@@ -401,8 +416,53 @@
      "date": "2026-12-18",
      "note": "Read reading/z2_146.md as French sentences: Deboli's observations on Czartoryski's memorandum, the passage for Stackelberg and Sedler's Sunday presentation construe throughout. 169 certain, 37 probable, 8 restored, 5 unresolved of 219 groups (206/219 = 94.1%), read in part. The ten groups added on 18 Dec were recounted from evidence/k3_addendum_occurrences.txt (1647 51/75 exact in 15 pieces; 3778 next span starts with i in 45/54; 682 2/8; 1411 4/18; 631 0/2, both spans end in dimanche; 429 1/5; 2174 1/9; 3527 2/6); the aligner cannot be rerun from the repository because the clears are not republished. Earlier review: Claude Opus 5.5 for Brice Dudout, 10 Nov 2026, grade B, 196/219."
     }
+   },
+   {
+    "doc": "zbpop9-1783-08-12",
+    "label": "Deboli, 12 Aug 1783",
+    "transcription": "k4/transcription/B1_1783-08-12.txt",
+    "decryption": "k4/decodage/B1_1783-08-12.dec",
+    "reading": "reading/zbpop9_1783-08-12.md",
+    "translation": "translation_1783.md",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.8593,
+    "summary": "The Grand Duke's message on the Grand Duchess's delivery; no overture to the Turks on the Crimea; the Emperor asks for nothing this time; Cobenzl evasive about the French offer of mediation.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.6, the agent that made the reading; not a second reader",
+     "date": "2026-12-23",
+     "note": "The sentences construe, with scattered holes; 281/327 words right against the clear, certain and probable only."
+    }
+   },
+   {
+    "doc": "zbpop9-1783-08-19",
+    "label": "Deboli, 19 Aug 1783",
+    "transcription": "k4/transcription/B2_1783-08-19.txt",
+    "decryption": "k4/decodage/B2_1783-08-19.dec",
+    "reading": "reading/zbpop9_1783-08-19.md",
+    "translation": "translation_1783.md",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.8,
+    "summary": "Deboli protests to Ostermann about a Russian detachment sent into Poland; Harris is to meet Fitzherbert in Warsaw and speaks of proposals made to the King of Prussia.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.6, the agent that made the reading; not a second reader",
+     "date": "2026-12-23",
+     "note": "Construes except for one passage on the detachment; 360/450 words right against the clear, certain and probable only."
+    }
+   },
+   {
+    "doc": "zbpop9-1783-10-10",
+    "label": "Deboli, 10 Oct 1783",
+    "transcription": "k4/transcription/B3_1783-10-10.txt",
+    "decryption": "k4/decodage/B3_1783-10-10.dec",
+    "language": "fr",
+    "state": "decoded, not read",
+    "read_share": 0.6825
    }
   ],
-  "notes": "Partial reading explained. Content existing (the cabinet's clear in AKP 269); no images (AGAD: private research only); the clear of the time is not reproduced, only the reading made with the key. K4 and the 1783 decodings: k4/ (protocol, hashes, measurements); decodings marked decoded, not read."
+  "notes": "Partial reading explained. Content existing (the cabinet's clear in AKP 269); no images (AGAD: private research only); the clear of the time is not reproduced, only the reading made with the key. K4, the 1783 decodings, the reading and the test against AKP 265: k4/ (protocols, hashes, measurements)."
  }
 }

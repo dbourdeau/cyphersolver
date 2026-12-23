@@ -74,17 +74,28 @@ with bounds taken from the alphabetical order of the code, and it is read with a
   689 words agree.
 - **Test B**, three despatches of 1783 in AGAD Zbiór Popielów 9 (12 Aug, 19 Aug, 10 Oct 1783; 389, 533 and 542 groups) with no clear
   opened: the decoding beats all 200 shuffled keys in language-model likelihood on all three. This shows running French; it does
-  not measure accuracy. The decodings (`k4/decodage/*.dec`, unknown values in brackets) are **decoded, not read**. Their content
-  is **existing**: the cabinet's clears of 1783 are very probably in AKP 265, which we kept unopened as a blind control. The
-  date of the first piece (12 Aug) is read on its closing formula only. Its decoding announces the Grand Duchess's confinement, which
-  fits: Alexandra Pavlovna was born on 29 July 1783 Old Style, 9 August New Style. This agreement was noticed after the decoding and
-  is not a test.
+  not measure accuracy. The decodings are in
+  `k4/decodage/*.dec` (unknown values in brackets).
+- **Test against the clear** (`k4/PREREG-265.md`, `k4/VERDICT-265.md`). A reading by sense of the three despatches was written from the
+  decodings alone and hashed; only then was the cabinet's clear in AKP 265 opened, and transcribed by an agent that had seen neither.
+  One measurement: K4 reads **0.623** of the words (764/1227), best of 200 shuffled keys 0.017: **partial, not validated**. The reading,
+  counting only certain and probable words, gets **0.859** (12 Aug), **0.800** (19 Aug) and **0.683** (10 Oct). The first two are **read in
+  part**; the third has holes in most sentences and stays **decoded, not read**. Certain groups were right 952 times out of 1037, probable
+  130/164, restored 54/71 (counted afterwards). No value was corrected after the clear was seen.
+
+The content is **already known in clear**: AKP 265 (scans 660-661, 670-671, 740-741) holds the cabinet's text of all three. Its headings
+confirm the dates. What is added here is the key and the check. The clear is not reproduced. For 10 Oct the register has a copy with
+pencil corrections and a fair copy that follows them; the cipher follows the ink text before the corrections. The birth announced on 12 Aug
+is that of Alexandra Pavlovna (29 July 1783 Old Style, 9 August New Style).
+
+Values the clear suggests for a next key, **not** in K4 and not tested: 390 difficile (we restored "circonspect"), 3110 Suede, 3180 chargé,
+387 dict-, 2008 precaution.
 
 ## Remaining gaps
 
 - 5 unresolved groups (774, 77x, 1039, 2036a, 279) and 8 restored (1602, 1165, 2255, 3551a, 1162, 1593b, 106, 2064) - blocker: open-codes; no usable attestation in the 18 other pairs; three possible digit misreadings (974, 1059, 2084) need a second reader of the scan
 - K3 not validated (0.645 against 0.85); K4 not validated either (0.751 on Z2-183, 23 Dec 2026) - blocker: open-codes; a K5 needs new pairs and a new held-out piece
-- the three 1783 despatches in k4/ decoded, not read - blocker: open-codes; reading by sense and a second reader to do; clears very probably in AKP 265 (kept unopened)
+- the three 1783 despatches: two read in part (0.859, 0.800), one decoded, not read (0.683) - blocker: open-codes; a K5 may learn from them, but they can no longer serve as a test; no second reader of the cipher transcriptions
 - the rest of the despatch (scan 147) and the other 3865 pieces of ZbPop 2 and 3 - blocker: open-codes; K3 is partial, and unread pieces are kept unopened as held-out material for the next key
 
 ## Escalation
