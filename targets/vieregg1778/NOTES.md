@@ -50,7 +50,12 @@ Some fit without help from the clear words: *au-tri-che* (923-867-674), *du-ché
 ## Prior art (23 Dec 2026)
 
 - **This repository**, its pull requests and issues: nothing on this correspondence. `vieregg1798` (PR #3366) is another piece in another cipher.
-- **DECODE**, public search: nothing for "Vieregg" or "Bayerisches"; "Ritter" gives only an American postcard; "Gesandtschaft" only Saxon records. A search for "1778" gives three keys we have **not compared**, because their correspondents are not named or not ours: R9035 and R9036 (British Library, Add MS 32257, ff. 24-27) and R2345 (Dresden-Munich, 1764-78, a Saxon key).
+- **DECODE**, public search: nothing for "Vieregg" or "Bayerisches"; "Ritter" gives only an American postcard; "Gesandtschaft" only Saxon records. None of the period keys we checked is ours:
+  - **R9035 and R9036** (British Library, Add MS 32257, ff. 24-27, 1778, correspondents not named): tables for the numbers 6001 to 9999. Ours stop at 1335, so **no number is shared**. Leaving out the thousands, in case they had been dropped, gives **0 equal values** in each of the four series (8 to 24 filled entries each).
+  - **R9037** (same volume, ff. 28-29, 1779), found while looking at its neighbours: numbers 1 to 1999, so directly comparable. Of the 36 numbers glossed in our letters 28 have an entry there; **2 agree** (*a*, and *qu'un* for *un*), and shuffled entries give up to 2. Of our context values, 0 of 14.
+  - The entries were copied by a Claude agent who had not seen our values; about ten are doubtful. For half of the series the first copy had tied words to the wrong column and was done again. The images are not public domain and nothing of the tables is reproduced here.
+  - **R2345** (Dresden-Munich, 1764-78, for the Saxon resident Unger): set aside on its size. DECODE gives 51 to 100 entries; our letters alone use 130 different numbers, up to 1335. **We did not see the image.**
+  - The other records of Add MS 32257 were not gone through.
 - **Cryptiana**: the index and the page on German ciphers have nothing on Vieregg, Ritter or 1778-1779; the rest of the site was not read page by page.
 - **Web**: five queries, no edition and no decipherment found. HCPortal was reached only through a web search, not searched itself.
 - **To be read first by anyone who goes on**: F. Kramer, "Zur Konzeption mittelstaatlicher Außenpolitik in den 70er Jahren des 18. Jahrhunderts", *Zeitschrift für Bayerische Landesgeschichte* 60 (1997), pp. 705-736. By a search summary it draws on Ritter's papers of 1778. We did not get to the text, so we cannot say whether it quotes these letters.

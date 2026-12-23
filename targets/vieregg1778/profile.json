@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "PS before 11 Dec",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "BayHStA, Gesandtschaft Wien 713, image 66 left",
    "date": "before 11 Dec 1778",
    "year": 1778,
@@ -41,7 +41,7 @@
   },
   {
    "id": "PS undated",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "BayHStA, Gesandtschaft Wien 713, images 72 right and 73",
    "date": "undated, 1778-1779",
    "year": 1778,
@@ -77,7 +77,7 @@
   },
   {
    "id": "18 Mar",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "BayHStA, Gesandtschaft Wien 713, image 123 right",
    "date": "18 Mar 1778",
    "year": 1778,
@@ -152,7 +152,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "Clear text of the time above 42 groups of images 72 and 73. None found in DECODE (R9035, R9036 and R2345 not compared), on Cryptiana (index and German page) or by web search; Kramer 1997 (ZBLG 60) not read.",
+   "where": "Clear text of the time above 42 groups of images 72 and 73. None found in DECODE (keys R9035, R9036 and R9037 compared: different; R2345 set aside on its size, image not seen), on Cryptiana (index and German page) or by web search; Kramer 1997 (ZBLG 60) not read.",
    "found": "before attempt",
    "used": true
   },
@@ -177,7 +177,7 @@
   {
    "date": "2026-12-23",
    "kind": "literature search",
-   "what": "This repository at 88ac0da64ed, pull requests, issues, DECODE public search, two Cryptiana pages, five web queries: nothing on this correspondence. Three DECODE keys (R9035, R9036, R2345) not compared; HCPortal not searched itself; Kramer 1997 not read.",
+   "what": "This repository at 88ac0da64ed, pull requests, issues, DECODE public search, two Cryptiana pages, five web queries: nothing on this correspondence. DECODE keys R9035-R9037 (British Library, Add MS 32257, ff. 24-29) compared: R9035 and R9036 hold numbers 6001-9999, none of ours; R9037 (1-1999) has 2 equal values of 28, shuffled at most 2. R2345 set aside on its size, image not seen. HCPortal not searched itself; Kramer 1997 not read.",
    "result": "partial"
   },
   {
@@ -225,10 +225,10 @@
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "not read",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Values from the clear text of the time above 42 groups, extended by context.",
+  "method_basis": "Values from the clear text of the time above 42 groups, extended by context. The key is partial and proposed only; with it the text does not read: decoded, not read.",
   "first_break": "unknown",
   "key_evidence": "Proposed, not validated: no part kept out could be tested. Two blind solvers agree on 45 of 55 context values (verification/CONTROLE5.txt). Freeze local only.",
   "contribution": [
