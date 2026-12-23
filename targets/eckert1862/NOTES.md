@@ -41,7 +41,7 @@ printed words were refilled with new meanings for each issue. What the papers ho
 | mssEC 46 (Book #1, 6th copy) | a different 1864 filling (Atlanta campaign places, Rebel generals), pages glued over | Sherman's 1864 traffic (not checked) |
 | mssEC 38 (Generals and Places, S. B. Fairchild, New Orleans) | Banks's Department of the Gulf, 1863 (Port Hudson, Brashear, Opelousas) | Gulf 1863 (not checked) |
 | mssEC 47-48 (Book #2) | selected 112-entry extraction; two copies checked for Java = Johnston | selected Feb 1864 telegrams U1 and pp9-10 (see 12 Nov addition); catalogue dates alone do not date every entry |
-| mssEC 49-66 (Book #5, 16 copies) | not transcribed here | not assessed |
+| mssEC 49-66 (Book #5, 16 copies) | copy mssEC 51 transcribed (`addition_2026-12-23/`) | most of mssEC 20 and 21, Dec 1865 - Jul 1867 |
 | mssEC 67 (Book #9) | existing verified extraction | T1-T11 of mssEC19 pp1-7 |
 | mssEC 37, 39, 40 (handwritten) | post-1866 codes ("Act of Congress of July 1866") | 1866-67 |
 | mssEC 36 | Stager's memoranda: who held which key where | index to the keys |
@@ -65,6 +65,7 @@ checked against a second copy line by line.
 a measure of the reading: it includes false hits on clear words (place names in the headings, ordinary words
 that are also code words), and it does not count the code words the book lacks (Harrow, plague, Rowley, Knocks in
 the telegrams above). Book #1 also fits mssEC 20 (Sent, Dec 1865-Jul 1867: Galway = Richmond, Frog = New York).
+(23 Dec 2026: only a few telegrams of mssEC 20 are in Book #1 or #2; most are in Book #5, see below.)
 No telegram has yet been measured against the read bar.
 
 ## The 1862 telegrams: the key is not in the papers
@@ -106,7 +107,7 @@ carry no hole, so they would not change the figure either way.
 - 1864-65 coded ledgers (mssEC 25, 20, 23): Book #1 applies (mssEC 35, the "Dana" ledger, is in `targets/eckertdana1864`:
   twelve telegrams in Book #2, four in Book #1, four in a book not held); code words missing from the book, header and
   signature false hits, and a per-telegram reading measure are still to do. Blocker: none.
-- Books #2, #5, #9 and mssEC 46/38 fillings not transcribed. Blocker: none.
+- mssEC 46/38 fillings not transcribed (Book #2 is whole in `targets/eckertdana1864`, Book #5 in `addition_2026-12-23/`). Blocker: none.
 
 ## Escalation
 
@@ -459,6 +460,18 @@ Folder [`addition_2026-12-22/`](addition_2026-12-22/README.md); its README has t
   Lincoln Papers near item 20219, and the telegram of 31 May 1865 in the Andrew Johnson Papers (Library of Congress).
   Blocker: the site asks for a check that a person has to pass.
 
+## 23 Dec 2026: Cipher Book No. 5 (Brice Dudout, with Claude agents)
+
+Folder `addition_2026-12-23/`; its README has the test, the two readers and the limits. Book No. 5 (copy mssEC 51) is
+transcribed and opens 133 telegrams of mssEC 21 and mssEC 20. On held-out pages its day and month words agree with the
+clear heading date in 117 of 120 places (random reassignments: at most 17). 2,736 code words, 2 holes.
+
+Claude agents compared 72 telegrams (the 47 that the sampling rule took as signed by or addressed to Grant, and 25 others drawn at
+random) with congressional documents of 1866-1868 and a few memoirs: 16 are in print there, all from the group of 47. Six more,
+outside the sample, are printed in whole or in part.
+The other 56 were not found in the texts listed in `SOURCES.tsv`, which does not mean unpublished. *The Papers of Ulysses S. Grant* could
+not be checked, so no telegram is called new. References: `addition_2026-12-23/COLLATION.md`. The telegrams to Baldwin (Dec 1865) and Dealy (Fort Monroe) need another key.
+
 ## Transcription doubts
 
 - whole (mssEC 01 p. 83, 23 Feb 1862; also mssEC 01 pp. 117-118 and its copy mssEC 02 p. 17, 21 Mar) - read: Whole [?Whale]; checked: image (p. 83 only), decode, print; the image has a capitalised pencil word W-h-?-l-e, third letter o or a, in "one Company of Whole & two companies of sixteenth United States Infty", where "whole" makes no sense; the Official Records have "cavalry" at all three places and Whale = cavalry in 7 telegrams. Stays doubtful. (6 Dec 2026)
@@ -472,3 +485,8 @@ Folder [`addition_2026-12-22/`](addition_2026-12-22/README.md); its README has t
 - Advent (mssEC 22 p. 267, 11 Nov 1862) - read: Advent; checked: image, print, copy in mssEC 16 p. 88 (Adverb); the ending is poor. Stays doubtful. (22 Dec 2026)
 - wently (mssEC 22 p. 295, 21 Jan 1863, Sigel to Parke) - read: wently P O, a post office in clear; checked: image; the place was not identified. (22 Dec 2026)
 - ans (mssEC 16 p. 188, 23 May 1863, Butterfield to Ingalls) - read: ans (answer), where the volunteers have "and"; checked: image. (22 Dec 2026)
+- gander (mssEC 21 p. [31], 17 May 1867) - read: Gender; checked: image, decode. (23 Dec 2026)
+- Foster (mssEC 20 p. [10], "act of Wagner Foster", 17 May 1866) - read: Fowler; checked: image, decode. (23 Dec 2026)
+- Mar 30 1866 (mssEC 21 p. [24], heading of 21-56) - read: Nov 30 1866; checked: image, print; the month is a hasty pencil word that can be read Nov, the entry stands between 20 Oct and 17 Dec 1866, and H. Ex. Doc. 39-8 p. 3 prints the telegram under 30 Nov 1866, 4 p.m. The image was read knowing the print. (23 Dec 2026)
+- 2 grieve (mssEC 21 p. [40], 13 Jul 1867) - read: V grieve; checked: image, decode. (23 Dec 2026)
+- visions (mssEC 21 p. [31], 15 May 1867) - read: views; checked: image, sense. (23 Dec 2026)
