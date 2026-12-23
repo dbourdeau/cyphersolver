@@ -132,6 +132,7 @@ targets/becker1865/dudout/sign_check_0112/* -text
 targets/becker1865/dudout/sign_check_0112/reponses/* -text
 targets/becker1865/dudout/sign_check_0112/scripts/* -text
 targets/becker1865/verification/* -text
+targets/beldi1674/second_reading/* -text
 targets/benaki1825/validation/v3/* -text
 targets/benaki1825/validation/validation/* -text
 targets/benaki1825/validation/validation2/* -text
@@ -1021,3 +1022,8 @@ targets/camerarius1621/clm10421/redecode/*.tsq binary
 
 # sobieski1675: protocol, data and scripts kept as hashed
 targets/sobieski1675/verification/frozen/** -text -whitespace
+||||||| 78750f71fa0
+
+# beldi1674: frozen scripts whose hashes were taken with a trailing space on one line
+targets/beldi1674/frozen/solve.py -whitespace
+targets/beldi1674/frozen/solve2.py -whitespace
