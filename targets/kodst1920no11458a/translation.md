@@ -1,0 +1,3 @@
+# Translation: NDWP Division II to Polish Military Attaché in Budapest, 19 March 1920: 4-digit Kod St I Hughes telegram Ew/3 No. 11458a/II requesting urgent verification of Vienna reports on István Friedrich, a 17 March coup plot, and Col. Lehár's two Hungarian divisions (CAW-WBH I.301.8.652/2 p. 136, catalogue 6840)
+
+According to a telegram from [our representative] in [Vienna], [Minister] Friedrich [conferred] on 13 March (Friedrich 13 March) in [...] with [...] in order to carry out a [restoration/action] in [...]. A [coup] d'état planned for 17 March; [under the command of] [Le]ha[r], 2 Hungarian divisions are reportedly ready to [march] into [Austria]. In [...] [disturbances/strikes] [against] the Czech[s] are to take place. Verify and report immediately.

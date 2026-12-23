@@ -1,0 +1,5 @@
+# Reading: NDWP Division II to Polish Military Attaché in Budapest, 27 February 1920: 4-digit Kod St I cipher telegram Szyfr. No. 8562/II on recall arrangements, cipher handling, portfolio purchase, and expenses (CAW-WBH I.301.8.652/2 pp. 62-63, catalogue 6805)
+
+# @L01: [...] zamiar odwołania: [...][...]u [...] 2 [...][...]. Szczegóły [...][...][...][...][...]: [...]ć ważnośc[...] - [...] jeszcze nie [...] - jeżeli życzysz [...] [...][...]ę. Nie [...][...] - energiczn[...][...] protest będzie [...] - w razie brak teki według życzen[...] proszę [...] odpowiednią. [...][...]sk w k[...]ty [...][...] [...] na [...]ę podwójną [...]ą, koszta [...][...] według potrzeby.
+
+[...] zamiar odwołania: [...][...]u [...] 2 [...][...]. Szczegóły [...][...][...][...][...]: [...]ć ważnośc[...] - [...] jeszcze nie [...] - jeżeli życzysz [...] [...][...]ę. Nie [...][...] - energiczn[...][...] protest będzie [...] - w razie brak teki według życzen[...] proszę [...] odpowiednią. [...][...]sk w k[...]ty [...][...] [...] na [...]ę podwójną [...]ą, koszta [...][...] według potrzeby.

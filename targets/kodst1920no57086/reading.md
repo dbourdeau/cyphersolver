@@ -1,0 +1,5 @@
+# Reading: Gen. Kuliński (NDWP) to Col. Matuszewski in Riga, 21 December 1920: 5-digit-packed Kod St I cipher telegram 57086 (Sz. No. 58932/II) approving his stance on replying to Joffe and reporting disarmament of Yakovlev's division (CAW-WBH I.301.8.640/2 p. 53, catalogue 6416)
+
+# @L01: Na tam, nr [...] [...] [...]38. Naczdow [...]uje stanowisko zajęte przez [...]na pułkownika wewnątrz [...]i w sprawie odpowiedzi na [...] Joff[...]. Wiln zosta[...] [...]ty. [...] 5840[...] [...] 2 podaje się że dywizja [...]w[...] w skład[z]ie 13[...] oficerów i 19[...] żołnierzy została rozbrojona, internowana i ma być [...] [...] [...] w [...] [...]. [...] część [...] [...] [...]ono, część [...][...] się jeszcze w [...] [...].
+
+Na tam, nr [...] [...] [...]38. Naczdow [...]uje stanowisko zajęte przez [...]na pułkownika wewnątrz [...]i w sprawie odpowiedzi na [...] Joff[...]. Wiln zosta[...] [...]ty. [...] 5840[...] [...] 2 podaje się że dywizja [...]w[...] w skład[z]ie 13[...] oficerów i 19[...] żołnierzy została rozbrojona, internowana i ma być [...] [...] [...] w [...] [...]. [...] część [...] [...] [...]ono, część [...][...] się jeszcze w [...] [...].

@@ -1,0 +1,3 @@
+# Translation: Gen. Rozwadowski (NDWP) to Col. Matuszewski in Riga, 10 December 1920: 5-digit-packed Kod St I cipher telegram 56015 (Sz. No. 57311/II) relaying a 4th Army report on a local protest handed to a Bolshevik liaison officer against Soviet occupation (CAW-WBH I.301.8.640/2 p. 61, catalogue 6422)
+
+[Communicated] for information is an [extract] of the press [bulletin] of Division II of [4th] Army HQ No. [...][/]2 of [...] [instant]: "The [population] of [...] [district] [handed] to the Bolshevik liaison officer [upon the withdrawal of] Polish troops a protest [against] the occupation of [...] [district] by Soviet troops. In [the protest] it is [stated] [that] the [population] is [determined] [...] even to armed [resistance] and that [...]."

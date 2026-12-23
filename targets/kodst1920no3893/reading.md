@@ -1,0 +1,5 @@
+# Reading: NDWP Division II to Polish Military Attaché in Budapest, 12 February 1920: 4-digit Kod St I cipher telegram Ew/4 No. 3893/II authorizing participation of the Polish envoy and military attaché provided no political demonstration occurs (CAW-WBH I.301.8.652/2 pp. 5-6, catalogue 6790)
+
+# @L01: Na tam[t.] depeszę nr [...] [...] z [10]/2. [O ile] poseł i attaché zostaną zaproszę[n]i, o ile poseł [...] to za odpowiednie, należy [...] udział. MS[...] [...][...]ło [6]/2 do [...]a w Budapeszt[u] depesz[ę] następujące[...]: "[...]am [...][...] udział w [wyc]u[...]u, [o ile] nie będzie [...][...][ne]go [...][...]u [...] [...][...] demo[...]." [...] w [...][...] życz[eń] odpowiedź nastąpi.
+
+Na tam[t.] depeszę nr [...] [...] z [10]/2. [O ile] poseł i attaché zostaną zaproszę[n]i, o ile poseł [...] to za odpowiednie, należy [...] udział. MS[...] [...][...]ło [6]/2 do [...]a w Budapeszt[u] depesz[ę] następujące[...]: "[...]am [...][...] udział w [wyc]u[...]u, [o ile] nie będzie [...][...][ne]go [...][...]u [...] [...][...] demo[...]." [...] w [...][...] życz[eń] odpowiedź nastąpi.

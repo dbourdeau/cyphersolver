@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "target": "kodst1920no55171",
+  "title": "Gen. Kuliński (NDWP) to Col. Matuszewski in Riga, 6 December 1920: 5-digit-packed Kod St I cipher telegram 55171 (Sz. No. 55180/II) on 6th Army withdrawal from the neutral zone, division liaison officers, and Minsk commission staffing (CAW-WBH I.301.8.640/2 p. 63, catalogue 6424)",
+  "documents": [
+    {
+      "id": "cat6424",
+      "read": "read in part",
+      "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 2, PDF p. 63 (Sz. No. 55180/II, disp. 55171)",
+      "date": "1920-12-06",
+      "year": 1920,
+      "country": "Poland",
+      "route": "Warsaw -> Riga",
+      "places": {
+        "from": "Warsaw",
+        "to": "Riga"
+      },
+      "language": "Polish",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 123,
+        "distinct": 123,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703132857id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_2.pdf#page=63",
+        "image_quality": "good",
+        "notes": "Transcribed from high-resolution archival PDF renders of Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 2, PDF p. 63 (Sz. No. 55180/II, disp. 55171), archived locally in crops/witness_p01.jpg."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "code"
+    ],
+    "summary": "Polish General Staff Kod St I 4-digit syllabic/lexical code (targets/kodst1920) superenciphered by per-sheet 10-digit monoalphabetic substitution (Part 1 (indicator 69422): 0-9 -> 2876139540 (fit score 646.73, margin 356.94)) and packed in 5-digit rzymdwa transmission groups after a leading 5-digit indicator group (123 five-digit groups yielding 152 four-digit code units).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Base repository codebook table in targets/kodst1920/key.tsv"
+  },
+  "solution": [
+    {
+      "date": "2026-12-23",
+      "kind": "transcription",
+      "what": "Transcribed 123 five-digit code groups and clear header/preamble from Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 2, PDF p. 63 (Sz. No. 55180/II, disp. 55171).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "solver",
+      "what": "Recovered per-segment 10! digit-layer substitution (Part 1 (indicator 69422): 0-9 -> 2876139540 (fit score 646.73, margin 356.94)) ciphertext-only over 152 four-digit Kod St I frame units.",
+      "result": "worked",
+      "technique": [
+        "exhaustive search",
+        "statistical test"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "sibling key",
+      "what": "Decoded 152 four-digit frame units with confirmed Grade A/B entries of targets/kodst1920/key.tsv, reproducing 60 exact words (56.07% including all open-code and Grade-C holes; 60/69 = 87.0% on valued words, 0.0% unmarked).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "control",
+      "what": "Two 5,000-trial random permutation controls against disjoint Polish lexicon lang/lexicons/pl.json.gz: random 10-digit key permutation (z = 10.64, 0/5000 exceedances) and digit-stream shuffle (z = 11.28, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "No contemporary decipherment or outgoing draft found on or with the CAW-WBH cipher sheet; digit permutation recovered ciphertext-only and read via repository Kod St I table."
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 23 Dec 2026: transcribed 123 five-digit groups from Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 2, PDF p. 63 (Sz. No. 55180/II, disp. 55171), recovered 10! digit substitution (Part 1 (indicator 69422): 0-9 -> 2876139540 (fit score 646.73, margin 356.94)), aligned 152 four-digit Kod St I units, established Polish reading and English translation, and verified with two 5,000-trial controls."
+    ],
+    "first_date": "2026-12-23",
+    "last_date": "2026-12-23"
+  },
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "method": "read with known key",
+    "method_basis": "Recovered per-sheet 10-digit substitution (Part 1 (indicator 69422): 0-9 -> 2876139540 (fit score 646.73, margin 356.94)) over 123 five-digit groups (152 four-digit code units) and applied confirmed Grade A/B entries of targets/kodst1920/key.tsv, yielding 60 exact words out of 107 total words including all open-code and Grade-C holes (56.07%; 60/69 = 87.0% on valued words, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-23",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (60/69 valued words exact = 87.0%, 47 total holes including 38 open-code spans, 0.0% unmarked, reproduces), docs/_check_reading.py, and two 5,000-trial disjoint Polish lexicon controls in control.py (z = 10.64 / 11.28, 0/5000 exceedances)."
+    },
+    "fraction_read": 0.560748,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured via docs/_replay.py over reading.md against confirmed Grade A/B units in key.tsv, honestly deducting both marked Grade-C/inflected words (9) and all unread/open-code [...] holes (38): 60 of 107 total cipher words exact (56.07%), 0 unmarked.",
+    "texts": [
+      {
+        "doc": "cat6424",
+        "label": "Gen. Kuliński (NDWP) to Col. Matuszewski in Riga, 6 December 1920: 5-digit-packed Kod St I cipher telegram 55171 (Sz. No. 55180/II) on 6th Army withdrawal from the neutral zone, division liaison officers, and Minsk commission staffing (CAW-WBH I.301.8.640/2 p. 63, catalogue 6424)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Polish",
+        "state": "read in part",
+        "read_share": 0.560748,
+        "cipher_words": 107,
+        "holes": 47,
+        "summary": "Polish General Staff Kod St I dispatch 55171 (Sz. No. 55180/II, signed Maj. Gen. Stanisław Kuliński, packed in 5-digit groups) to Col. Matuszewski in Riga confirming that 6th Army troops withdrew from the neutral strip on 3 December at midnight, instructing him to concede after initial resistance to retaining division-level liaison officers, and explaining institutional and financial reasons regarding the Minsk conciliation commission's composition."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "47 bracketed or open hole(s) (38 unvalued/Grade-C Kod St I code spans [...] and 9 inflectionally completed or Grade-C word forms)",
+        "blocker": "no-key-material",
+        "detail": "Original 1919-1920 Polish General Staff Kod St I codebook is not known to survive; unvalued 4-digit units and Grade-C/disputed entries from targets/kodst1920/key.tsv remain conservatively bracketed."
+      }
+    ],
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-11",
+        "note": "Base Kod St I 4-digit frame vocabulary and codebook reconstruction in targets/kodst1920/key.tsv"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "key or decipherment used",
+        "date": "1920",
+        "note": "Polish General Staff (Oddział II) Cipher Bureau archival scans and draft corpus (Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 2, PDF p. 63 (Sz. No. 55180/II, disp. 55171))"
+      },
+      {
+        "who": "dokumenty-materialy-1964",
+        "role": "key or decipherment used",
+        "date": "1964",
+        "note": "Printed Polish text of telegram 6442 anchoring initial Kod St I table values"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #6424"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-23",
+        "note": "Transcribed 123 five-digit groups from Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 2, PDF p. 63 (Sz. No. 55180/II, disp. 55171), recovered per-sheet 10! digit substitution (Part 1 (indicator 69422): 0-9 -> 2876139540 (fit score 646.73, margin 356.94)), decoded 152 Kod St I units (60/107 exact words = 56.07%), established Polish reading and English translation, and verified via replay.py and two 5,000-trial disjoint Polish lexicon controls (with AI assistance (Gemini))"
+      }
+    ]
+  }
+}

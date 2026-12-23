@@ -1,0 +1,5 @@
+# Reading: NDWP Division II to Polish Military Attaché in Bucharest, 28 January 1920: 4-digit Kod St I cipher telegram Ew/4 No. 4321a/II denying reports of Polish retreat, confirming northern capture, and authorizing requested visas (CAW-WBH I.301.8.652/2 p. 10, catalogue 6791)
+
+# @L01: Na [...] [...] nr [...] [...] z [...] stycznia. Wiadomości o cofaniu się [...] wojsk [...] nie[...]e, należy [...] de[...][...]. Sto[...] na linji [...] - [...]. Na północ od [...] akcja nasza doprowadz[...]a do zajęcia [...] [...]. [...][...] [...] [...]ia wobec bolszewików [...] nie [...]y[...]ia nie, powrócie [...]tka poda się now[...]y [...]. Na tamt. nr [...][...] z [...] stycz należy wy[...] żądane wizy.
+
+Na [...] [...] nr [...] [...] z [...] stycznia. Wiadomości o cofaniu się [...] wojsk [...] nie[...]e, należy [...] de[...][...]. Sto[...] na linji [...] - [...]. Na północ od [...] akcja nasza doprowadz[...]a do zajęcia [...] [...]. [...][...] [...] [...]ia wobec bolszewików [...] nie [...]y[...]ia nie, powrócie [...]tka poda się now[...]y [...]. Na tamt. nr [...][...] z [...] stycz należy wy[...] żądane wizy.

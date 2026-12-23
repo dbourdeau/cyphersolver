@@ -1,0 +1,5 @@
+# Reading: Gen. Stanisław Haller (NDWP) to Capt. Myszkowski in Riga, 14 February 1920: 4-digit Kod St I radio-telegram Ew/6 No. 5343/II consenting to passage of Gen. Bułak-Bałachowicz's detachment and avoiding friction with Latvia and Estonia (CAW-WBH I.301.8.652/2 p. 12, catalogue 6792)
+
+# @L01: W odpowiedzi na nr 3[...] i nr [4]25. Naczdow zgadza się na przej[...] Bałachow[...] z oddziałem, [...] pod warunkiem [...]cia [go] na [...][...][im] [jako] oddział ukraiń[ski]. [...][ć] dokład[ne] wiadomości o [...][...] i skład[z]ie oddziału. [...][...]anie na tą sprawę Ło[t]wy i Estonji. Nieporozumieni[...] z temi państwami [...][...], w razie zgo[d]y Ba[.] nastąpią dalsze zarządzenia.
+
+W odpowiedzi na nr 3[...] i nr [4]25. Naczdow zgadza się na przej[...] Bałachow[...] z oddziałem, [...] pod warunkiem [...]cia [go] na [...][...][im] [jako] oddział ukraiń[ski]. [...][ć] dokład[ne] wiadomości o [...][...] i skład[z]ie oddziału. [...][...]anie na tą sprawę Ło[t]wy i Estonji. Nieporozumieni[...] z temi państwami [...][...], w razie zgo[d]y Ba[.] nastąpią dalsze zarządzenia.

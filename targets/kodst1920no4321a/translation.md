@@ -1,0 +1,3 @@
+# Translation: NDWP Division II to Polish Military Attaché in Bucharest, 28 January 1920: 4-digit Kod St I cipher telegram Ew/4 No. 4321a/II denying reports of Polish retreat, confirming northern capture, and authorizing requested visas (CAW-WBH I.301.8.652/2 p. 10, catalogue 6791)
+
+In reply to [your] [...] No. [...] of [...] January. Reports of a retreat of [our] troops [are] un[true]; [they] must be de[nied]. We stand on the line [...] - [...]. North of [the Dvina/Polotsk] our operation led to the capture of [Dźwińsk]. The [general line] of [our] [policy] toward the Bolsheviks [undergoes] no [change]; upon the return of [Pa]tek new [details] will be communicated. In reply to your No. [7][...] of [...] January, the requested visas should be [issued].
