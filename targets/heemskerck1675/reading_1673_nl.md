@@ -1,6 +1,6 @@
 # Reading, Dutch: Heemskerck, Graz, "2 october" [2 November] 1673
 
-Cipher words between asterisks; the rest is in clear on the sheet. Numbers in square brackets are open codes. [121] is probably the Elector of Brandenburg and [113] the Emperor (see NOTES.md). (?) = a doubtful number.
+Cipher words between asterisks; the rest is in clear on the sheet. Numbers in square brackets are open codes. [113] is the Emperor and [121] the Elector of Brandenburg, by glosses of the time (see NOTES.md). (?) = a doubtful number.
 
 T'geen de *Baron de Goes* hier ten hove van gelycke heeft geadverteert, aengaende de goede inclinatie die deselve was bespeurende *in de* [121], om *wederom in de partye*(?) *van* [113] te komen.
 

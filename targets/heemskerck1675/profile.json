@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "heemskerck1675",
- "title": "The Dutch envoys to the Emperor, 1673-1675: report of the Vienna conference of 15 February 1675 and Heemskerck's letter from Graz, 1673 (Nationaal Archief 3.01.18 inv. 279), key from deciphered letters of the same volume",
+ "title": "The Dutch envoys to the Emperor, 1673-1675: report of the Vienna conference of 15 February 1675, the Emperor's letter to de Souches of 20 July 1674, and Heemskerck's letter from Graz, 1673 (Nationaal Archief 3.01.18 inv. 279), key from deciphered letters of the same volume",
  "documents": [
   {
    "id": "1675-02-17",
@@ -20,9 +20,9 @@
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
-     "none"
+     "printed edition"
     ],
-    "source": "No decipherment on the pages and no clear copy found on 23 Dec 2026.",
+    "source": "J. G. von Rauchbar, Leben und Thaten des Fürsten Georg Friedrich von Waldeck, vol. I (Arolsen, 1867), pp. 380-383; found after the reading was finished.",
     "partial": false
    },
    "length": {
@@ -37,6 +37,42 @@
     "source": "Nationaal Archief IIIF image, 3600 px wide, crops enlarged",
     "image_quality": "good",
     "notes": "Two transcriptions by two Claude Opus agents, the second blind: all numbers the same. No person has checked them."
+   }
+  },
+  {
+   "id": "1674-07-20",
+   "read": "read in part",
+   "shelfmark": "Nationaal Archief (The Hague), Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 279, scans 0132-0135",
+   "date": "1674-07-20",
+   "year": 1674,
+   "country": "Holy Roman Empire",
+   "route": "Emperor Leopold I (Vienna) -> Count de Souches; extract sent by the Dutch envoys to Gaspar Fagel",
+   "places": {
+    "from": "Vienna",
+    "to": "army of Count de Souches"
+   },
+   "language": "German",
+   "pages": 6,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Dutch translation of the time, scans 0131 right and 0132 left; it stops before the end of the German text.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 748,
+    "distinct": 31,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief IIIF image, 3600 px wide, crops enlarged",
+    "image_quality": "good",
+    "notes": "Two transcriptions by two Claude Opus agents, the second blind: all 748 numbers the same; the second reader also kept one deleted number. The first reader knew the key. No person has checked them."
    }
   },
   {
@@ -109,10 +145,10 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "partial",
-   "where": "Other letters of inv. 279 have interlinear decipherments of the time, which give the key. No decipherment or clear copy of these two passages was found on 23 Dec 2026; the register NL-HaNA 1.01.02 inv. 11673 scan 0110 copies only the start of the report.",
-   "found": "during attempt",
-   "used": true
+   "exists": "in print",
+   "where": "Report of 1675: Rauchbar, Leben und Thaten des Fürsten Georg Friedrich von Waldeck, I (Arolsen, 1867), pp. 380-383, in clear. Letter of 20 July 1674: Dutch translation of the time in the same volume, scans 0131-0132. Graz letter: nothing found. Other letters of inv. 279 have interlinear decipherments, which give the key.",
+   "found": "after reading",
+   "used": false
   },
   "inputs": [
    "images",
@@ -173,10 +209,28 @@
    "kind": "literature search",
    "what": "Repository, DECODE, web, machine transcriptions of 1.01.02. A parallel letter dates the Graz letter to 2 November 1673; no clear copy of the cipher passages found.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "what": "Same key, unchanged, on the German extract of 20 July 1674: 127 of 145 cipher words. The contemporary Dutch translation had been read before; it confirms the reading and gives codes 112, 121, 129 and 201.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "literature search",
+   "what": "Report of 1675 found in print (Rauchbar 1867). All its figures agree with the reading. Müller 1873 only sums up the mission.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Four letters of Hamel Bruyninx in the same key found in inv. 275 (1675-76), all deciphered at the time. They give 81 = z, 113 the Emperor, 121 the Elector of Brandenburg and ten more names. Counts not changed.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "already solved",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Key rebuilt from interlinear decipherments of the time on scans 0127 and 0163 of the same volume, tested on scans 0129-0130, then applied unchanged.",
@@ -187,25 +241,26 @@
   ],
   "verification": [
    "matched control",
+   "independent clear copy",
    "key confirms",
    "historical consistency"
   ],
   "provenance": "contributed",
   "first_break": false,
-  "fraction_read": 0.93,
+  "fraction_read": 0.91,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "NOTES.md: 160 of 172 cipher words over both pieces (146 of 151; 14 of 21).",
+  "fraction_read_source": "NOTES.md: 287 of 317 cipher words over the three pieces (146 of 151; 127 of 145; 14 of 21).",
   "codes_open": {
-   "open": 5,
-   "total": 5,
-   "tokens_open": 6
+   "open": 4,
+   "total": 9,
+   "tokens_open": 4
   },
   "gaps": [
    {
-    "item": "Codes 82, 96, 108; 113 and 121 only probable",
+    "item": "Codes 82, 96, 108, 120",
     "blocker": "open-codes",
-    "detail": "No gloss found on the pages used."
+    "detail": "No gloss found in inv. 279 or 275. 113 and 121 are glossed in inv. 275 (the Emperor, the Elector of Brandenburg), found after the count; the Dutch translation of 1674 has Lüneburg for 121."
    }
   ],
   "texts": [
@@ -221,8 +276,23 @@
     "cipher_words": 151,
     "holes": 5,
     "cipher_markup": "*",
-    "note": "Cipher words are the groups of numbers between points. The five holes are clerk's slips. No person has read it against the image.",
+    "note": "Cipher words are the groups of numbers between points. The five holes are clerk's slips. No person has read it against the image. The edition of 1867 confirms the figures and settles four of the slips.",
     "summary": "The allies need 155,000 men in five armies, three against France and two against Sweden. They can count on 114,000; neither the Emperor nor Spain can supply the missing 41,000."
+   },
+   {
+    "doc": "1674-07-20",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_1674_de.md",
+    "translation": "translation_en.md",
+    "language": "de",
+    "state": "read in part",
+    "read_share": 0.876,
+    "cipher_words": 145,
+    "holes": 18,
+    "cipher_markup": "*",
+    "note": "Holes: 6 name codes, 4 words where 81 is z and not x, 6 clerk's slips, 2 doubtful words. The clear text is copied in part. No person has read it against the image.",
+    "summary": "The Emperor orders de Souches to send 8,000 men, mostly infantry, to Bournonville's weak corps on the Rhine, and to stay with the allies with the rest."
    },
    {
     "doc": "1673-11-02",
@@ -237,7 +307,7 @@
     "holes": 7,
     "cipher_markup": "*",
     "note": "Six holes are name codes, one is a word with a blotted number.",
-    "summary": "Baron de Goes reports a good inclination in [121] to return to the side of [113]; the Spaniards are wanted to break in earnest."
+    "summary": "Baron de Goes reports that the Elector of Brandenburg is inclined to return to the side of the Emperor; the Spaniards are wanted to break in earnest."
    }
   ],
   "key_file": "key.tsv",
@@ -246,22 +316,36 @@
     "who": "dudout",
     "role": "new cipher",
     "date": "2026-12-23",
-    "note": "NL-HaNA 3.01.18 inv. 279, scans 0055-0057 and 0203-0205, found in our own sweep of the Nationaal Archief; not in the catalogue, research/leads.json, a target or DECODE's public search on 23 Dec 2026."
+    "note": "NL-HaNA 3.01.18 inv. 279, scans 0055-0057, 0132-0134 and 0203-0205, found in our own sweep of the Nationaal Archief. The inventory line of inv. 279 is a raw hit in the harvest of 11 Nov 2026 (research/sweep_2026-11-11_dutch_oai/na_hits.jsonl, line 4067), never made a lead; credit asked under the rule in issue #2630. Not 'with solution': two of the three texts were already known."
+   },
+   {
+    "who": "rauchbar-1867",
+    "role": "prior solution",
+    "date": "1867",
+    "note": "Prints the report of 1675 in clear, Leben und Thaten des Fürsten Georg Friedrich von Waldeck, I, pp. 380-383; found after our reading.",
+    "published": true
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1674",
+    "note": "Dutch translation of the Emperor's letter of 20 July 1674, inv. 279 scans 0131-0132.",
+    "published": false
    },
    {
     "who": "contemporary",
     "role": "key or decipherment used",
     "date": "1674",
-    "note": "Interlinear decipherments on scans 0127, 0129, 0130 and 0163 of inv. 279.",
+    "note": "Interlinear decipherments on scans 0127, 0129, 0130 and 0163 of inv. 279; names from those of inv. 275, scans 0011-0013 and 0102-0103.",
     "published": false
    },
    {
     "who": "dudout",
     "role": "transcription",
     "date": "2026-12-23",
-    "note": "Brice Dudout, with Claude Opus agents: transcription, key rebuilt from the deciphered letters, reading. No 'solution' credit is asked, since the key was already on the sheets of the time."
+    "note": "Brice Dudout, with Claude Opus agents: transcription, key rebuilt from the deciphered letters, reading. No 'solution' credit is asked: the key was on the sheets of the time and two of the texts were known."
    }
   ],
-  "notes": "We found no clear copy of the two passages; that does not prove that this is the first reading."
+  "notes": "No first reading is claimed. Only the Graz letter (21 cipher words) has no known clear text."
  }
 }
