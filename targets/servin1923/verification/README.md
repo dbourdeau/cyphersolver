@@ -16,3 +16,5 @@
 39, 43, 59, 62 and 67 got their values after the test. They are marked in `../key.tsv`.
 
 **Second copy.** A second agent of the same model copied the two letters without the key. DCXXI.2.175.1: 75 of 75 groups agree. DCXXI.10.954.1: 405 of 406; the one difference is 35 against 55, both I. The paper has 55.
+
+**Later.** Six more letters were tested on the same day: [six_letters](six_letters/README.md). That round changed 92 to MI and 21 to X in `../key.tsv`. The figures above are those of the key as first frozen.
