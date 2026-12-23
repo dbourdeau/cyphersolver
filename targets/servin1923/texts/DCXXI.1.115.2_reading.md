@@ -7,7 +7,7 @@
 | p1.01 | Muy querido | ⟦jefe⟧ |  |
 | p1.02 | mis pequeños esfuerzos, sean | ⟦un grano de arena en la⟧ | termina- |
 | p1.03 | termina- | ⟦cion de la magna obra emprendida⟧ | por 99 |
-| p1.04 | emprendida por | ⟦{·/?}⟧ | Desde luego |
+| p1.04 | emprendida por | ⟦usted⟧ | Desde luego |
 | p1.05 | ocurrí al Despacho | ⟦de pearson⟧ | donde me recibió |
 | p1.06 | hice entrega de | ⟦la carta para⟧ | él |
 | p1.07 | en momentos de salir | ⟦para puebla⟧ | al desempeño |
@@ -18,7 +18,7 @@
 | p1.12 | que no es indispensable | ⟦la carta de⟧ | presenta- |
 | p1.13 | presenta- | ⟦cion dados los⟧ | antecedentes |
 | p1.14 | y que la | ⟦identificacion de⟧ | W. 99 |
-| p1.15 | W. | ⟦{·/?}⟧ | puede con toda claridad |
+| p1.15 | W. | ⟦usted⟧ | puede con toda claridad |
 | p1.16 | no sería nada difícil, que | ⟦el sobrino temiera⟧ | entregarme esa |
 | p1.17 | entregarme esa | ⟦carta⟧ | en prevision |
 | p1.18 | en prevision | ⟦de una violacion⟧ | de |
