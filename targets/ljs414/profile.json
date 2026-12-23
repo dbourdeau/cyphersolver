@@ -1,0 +1,204 @@
+{
+ "schema_version": 1,
+ "target": "ljs414",
+ "title": "Words written in digits in the recipes of a Persian miscellany (Penn LJS 414, 1670)",
+ "documents": [
+  {
+   "id": "digit groups",
+   "read": "not read",
+   "shelfmark": "University of Pennsylvania, LJS 414, archive.org views n283, 284, 285, 288 and 292 (ff. 141-145)",
+   "date": "copied 1670 (Penn record)",
+   "year": 1670,
+   "country": "Iran",
+   "language": "Persian",
+   "pages": 5,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "margin",
+     "interlinear"
+    ],
+    "partial": true,
+    "source": "Short notes beside or under some of the groups; their reading is uncertain"
+   },
+   "length": {
+    "tokens": 31,
+    "distinct": 7,
+    "unit": "symbols",
+    "measured": false,
+    "file": "transcription.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "archive.org page images, Public Domain Mark 1.0; not in this repository",
+    "image_quality": "good",
+    "notes": "Two blind copies by AI agents agree on 7 of 8 groups. No person has checked them."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyphonic"
+  ],
+  "summary": "Each letter is written as one digit, its ordinary letter value with the zeros dropped; read right to left.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 9,
+  "diacritics": {
+   "used": "unknown",
+   "note": "Stems that cross the underline may mark hundreds; seen after the tests, not tested"
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "sibling_key": "targets/ljs441 has the same letter values, with loops for the power of ten; found only after the tests"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Short notes in the manuscript beside some groups. The letter values are those of targets/ljs441 (Daniel Bourdeau), found after the tests.",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout set the rules. AI agents transcribed, tested and wrote; no person checked.",
+  "tools": [
+   "verification/essai.py"
+  ],
+  "models": [
+   "claude-opus-5-6",
+   "claude-sonnet-5-6"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "plaintext matching"
+   ],
+   "what": "On views 288 and 292 the digits match the notes beside them if each letter is its ordinary value without zeros",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "Two blind copies of all groups on views 283-292: 7 of 8 the same. Two blind readings of the notes: none fully the same",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "T1, digits against the notes as each blind reader read them, 10,000 shuffled keys: p = 0.0005 and 0.005",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "T2, held-out groups of views 284 and 285 against a word list fixed in advance: one match in three, p = 0.16, and not the word proposed",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis"
+   ],
+   "what": "Stems crossing the underline as a mark of hundreds: fits three words, borderline on a fourth; seen after the tests, on some of the same groups",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "literature search",
+   "what": "Repository, issues, pull requests, Penn's record, a few web searches: nothing on LJS 414; ljs441 has the same letter values. DECODE's own search not consulted",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The letter values are the ordinary abjad table without zeros, recognised from notes beside two groups. The key is probable; the text does not read.",
+  "contribution": [
+   "transcription",
+   "decipherment with ambiguous key"
+  ],
+  "key_evidence": "Test on the glosses passed; held-out test failed. The key is probable, not validated.",
+  "fraction_read": "unknown",
+  "verification": [
+   "none"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "note": "Groups of digits found in a sweep of Penn's LJS manuscripts, copied and decoded in part with Claude agents",
+    "date": "2026-12-24"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "note": "Same letter values worked out earlier for Penn LJS 441 (targets/ljs441), a sister system with loops for the power of ten",
+    "date": "2026-12-22"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "285 line 9, middle sign",
+    "blocker": "illegible"
+   },
+   {
+    "item": "288 line 2, digits clear but no word that fits",
+    "blocker": "too-short"
+   },
+   {
+    "item": "Notes beside the groups, for a reader of Persian",
+    "blocker": "workable"
+   },
+   {
+    "item": "Groups elsewhere in the volume, for a new held-out test",
+    "blocker": "not-attempted"
+   }
+  ],
+  "notes": "One word sure and three probable out of eight, by the model's own grades. No Persian reader has checked them.",
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "digit groups",
+    "label": "Penn LJS 414, views 283-292: eight words in digits",
+    "transcription": "transcription.tsv",
+    "decryption": "decryption.tsv",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "fa",
+    "state": "decoded, not read",
+    "summary": "Substances in recipes for treating metals. Sal ammoniac is the firmest; potash, an alkali and vinegar are probable; the other four groups are open."
+   }
+  ]
+ }
+}
