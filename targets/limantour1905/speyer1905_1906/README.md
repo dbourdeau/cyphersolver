@@ -1,8 +1,8 @@
 # Speyer & Co. code, 1905-1906: glossed telegrams and supplement lists reported in issues #2985, #2998 and #3001
 
 From Vincent Johansson, three issues of 21 December 2026, checked in review round 21 (AI agent). **No new reading of 12.31, 12.86 or 12.106
-is counted here**, and `key_frozen.tsv` (hashed before the held-out test) and `key.tsv` are unchanged. The key tables, transcriptions and
-replay scripts are in the contributor's own repository and have not been taken in; they were asked for as one pull request.
+is counted here**, and `key_frozen.tsv` (hashed before the held-out test) and `key.tsv` are unchanged. The merged key table (558 rows), the
+18 transcriptions, the seven lists and a replay script came in with PR #3036 and are in [`../speyer1905_06/`](../speyer1905_06/README.md).
 
 ## What the issues report
 
@@ -20,7 +20,8 @@ cited in #2998, were already used in this folder.
 - All 80 image hashes that #2975 and these three issues list are those of the public files (72 of them for these three).
 - The seven lists have the number of entries stated: 21, 7, 16, 47, 28, 46 and 60 lines. They are typed sheets, not printed ones.
 - Opened with their decodes and in step with them: 12.23/12.24, 12.26 p. 1, 12.74, 12.76 (both telegrams), 9.12 p. 2, 9.13 pp. 6, 11 and 14,
-  9.15, 9.51 and 9.59. Not read in the review: 12.26 pp. 2-5, 9.12 pp. 6-10, 9.13 pp. 1-2, 9.50, 9.54 and 9.58.
+  9.15, 9.51 and 9.59. Opened in review round 22 (PR #3036) and in step with the transcriptions, one word apart (pachtkorn in 9.13 p. 1): 12.26
+  pp. 2 and 6, 9.13 p. 1, 9.50 p. 1, 9.54 pp. 1-3 and 9.58 pp. 1-2. Not opened: 12.26 pp. 3-5, 9.12 pp. 6-10, 9.13 p. 2, 9.50 p. 2 and its decode.
 - `values_checked.tsv` has the values that were seen.
 
 ## The seven code words of 12.31

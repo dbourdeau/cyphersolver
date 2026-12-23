@@ -42,7 +42,8 @@ the middle gap in the reading. There is a separate *qu’elle* before *tiendra*.
 
 **Key recovered based on adjacent plaintext.** The numerical two-part code covers letters, syllables
 and words. One working key serves 6155 and the related 1817–19 documents. Only 6155 is submitted.
-6153 and 6154 remain unread as texts. Other rows of the key are comparison material. C denotes
+6153 and 6154 remain unread as texts; a later folder, [hyde1818b](../hyde1818b/NOTES.md) (fauxnatty,
+21 Dec 2026), has a transcription, a longer key and a proposed text for both, decoded, not read. Other rows of the key are comparison material. C denotes
 support from a clear parallel or gloss, M uncertainty and I inference. In the comparison sources, W1 and E refer to the first and second visual readings by Claude, Cb to Gemini Carbon and S to GPT-6.2 Sol. Grades in the alignment
 refer to wording in context, those in the key to transferable values. No original codebook was found.
 The stem *donn-* recurs with different endings. The entry 721 rests on *Europe* in March and

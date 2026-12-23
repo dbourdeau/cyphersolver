@@ -1,0 +1,258 @@
+{
+ "schema_version": 1,
+ "target": "thokoly1682",
+ "title": "Imre Thököly to István Szirmay and Zsigmond Jánoky, Dobronyva, 12 October 1682 (HHStA Ungarische Akten, Fasc. 327 Konv. C, fol. 41-42; part of catalogue 1230)",
+ "documents": [
+  {
+   "id": "konvC-f41-42",
+   "read": "read in part",
+   "shelfmark": "HHStA Wien, Ungarische Akten, Specialia, Verschwörerakten VII, Fasc. 327, Konv. C, fol. 41-42 (MNL OL microfilm W 271, roll 55844, frames 602-603)",
+   "date": "12 October 1682",
+   "year": 1682,
+   "country": "Hungary",
+   "route": "Imre Thököly, Dobronyva -> István Szirmay and Zsigmond Jánoky, envoys to the imperial court",
+   "language": "Hungarian",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment known; the archive calendar says 'feloldás nélkül'. Thököly's clear letter of the same day (fol. 37) is another text."
+   },
+   "length": {
+    "tokens": 556,
+    "distinct": 49,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Attila Kormos with Claude Code, from the MNL OL microfilm images on eleveltar.hu (issue #3035); images not in the repository",
+    "image_quality": "unknown",
+    "notes": "Not compared with the images by the maintainers (eleveltar.hu refused every request); no independent human transcription."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Homophonic number substitution with two alphabetical series (10-90 by tens and 11-26; 39-62) over 24 letters, two code numbers for names and titles",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "variable",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 49,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true,
+   "max_per_vowel": 2,
+   "max_per_consonant": 2
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 2,
+   "kinds": [
+    "names",
+    "titles"
+   ],
+   "unread_groups": 1
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "separator symbol",
+  "notes": "40, 50 and 60 belong to both series; the sense decides."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found (NOTES.md, Prior art). Vámos and Vadai 2013 and Szirmay 2018 were not seen, so a printed decipherment cannot be ruled out.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Attila Kormos chose the letter, directed the work, ran searches in Arcanum and MAMUL and approved the result; no other human reader checked the interpretation.",
+  "tools": [
+   "decrypt.py (here)",
+   "code/decipher.py and code/language_test.py (contributor, Zenodo; not run here)"
+  ],
+  "models": [
+   "Claude Opus 5.5 (Anthropic)"
+  ],
+  "first_date": "2026-12-19",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-21",
+   "kind": "transcription",
+   "what": "556 groups in 31 lines transcribed from two microfilm frames by the contributor's AI assistant, doubtful places checked on enlarged crops.",
+   "result": "worked"
+  },
+  {
+   "kind": "statistics",
+   "technique": [
+    "frequency analysis"
+   ],
+   "what": "43 occurs 76 times, 10 42 times, 14 33 times, 39 28 times: 43 taken for e, 10 and 39 for a, so letters have more than one sign.",
+   "result": "worked"
+  },
+  {
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference",
+    "key-structure hypothesis"
+   ],
+   "what": "First key from short words between the word points (az, ha, hogy, meg, nem); in order, the values formed two alphabetical series. t = 20 was tried first and failed ('tetegsesere'); 20 = b and t = 21 fits.",
+   "result": "worked"
+  },
+  {
+   "kind": "prediction",
+   "technique": [
+    "key-structure hypothesis"
+   ],
+   "what": "The two-series rule gave values to signs not yet known (20 b, 41 c, 44 f, 45 g, 48 k), and each made a word.",
+   "result": "worked"
+  },
+  {
+   "kind": "crib",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Signs outside the series set from context; 3000 (the vizier of Buda) and 400 (Érsek-) from the clear letter of the same day, fol. 37. 36 not read.",
+   "result": "partial"
+  },
+  {
+   "kind": "control",
+   "technique": [
+    "language-model scoring"
+   ],
+   "what": "Contributor's test over the 576 keys of the same form: -2.12 per letter against -4.34 for the best other key. Reported by the contributor, not rerun by the maintainers.",
+   "result": "worked"
+  },
+  {
+   "kind": "reading",
+   "what": "Hungarian reading and English translation: 84 of 102 cipher words as the key gives them, 18 marked (8 inferred, 10 with a letter supplied or corrected).",
+   "result": "partial"
+  },
+  {
+   "kind": "literature search",
+   "what": "No earlier decipherment found in DECODE, Cryptiana, Lasry's list, Láng and the editions named in NOTES.md. Vámos and Vadai 2013 and Szirmay 2018 not seen.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Review round 22 (issue #3035, AI agent review): the key rebuilt from the rule decodes all 31 lines to the contributor's output with no difference (521 single, 18 double, 17 special groups); the word count of 84 of 102 was confirmed. The images could not be opened.",
+   "result": "worked"
+  },
+  {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 550 tokens, 46 types, hu-modern order 4: reading -2.709 per letter; random keys -6.605 (z 8.1); key annealed onto shuffled ciphertext best -3.789 (mean -3.956, z 11.2); annealer on the real text -2.886. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-22", "model": "hu-modern", "file": "validation.tsv", "tokens": 550, "types": 46, "tokens_per_type": 11.96, "score": -2.709, "nulls": {"random keys": {"n": 200, "mean": -6.605, "sd": 0.48, "max": -5.486, "z": 8.1, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.956, "sd": 0.112, "max": -3.789, "z": 11.2, "p": 0.1429}}, "power": -2.886, "verdict": "pass", "notes": "claimed per-occurrence score -2.625; polyphony 0.011; 6 unread tokens left out; annealer on the real text from random keys reached -2.886"}, 
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The letter values come from the ciphertext alone (frequencies, short words, then the two-series rule). The two code words 3000 and 400 are inferred from Thököly's clear letter of the same day (fol. 37).",
+  "key_evidence": "Outside the ciphertext: the clear letter of the same day (fol. 37) is dated from Dobronyva, the place the key spells as dobronva (41v07), and reports the march of the vizier of Buda that the ciphered letter also speaks of. Inside it: the rule fixes 48 values with two alphabetical series; it predicted values that then made words. 555 of 556 groups have a value.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.824,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "84 of 102 cipher words read exactly as the key gives them; 18 carry a mark (8 inferred, 10 with a letter supplied or corrected). Contributor's count, confirmed at the review.",
+  "verification": ["key confirms", "historical consistency", "statistical test"],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "credits": [
+   {
+    "who": "kormos",
+    "role": "solution",
+    "note": "key, reading and translation, with Claude Code; credited as asked: Attila Kormos (aiasz), https://aiasz.hu/thokoly-1682/",
+    "date": "2026-12-22",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3035"
+   },
+   {
+    "who": "kormos",
+    "role": "transcription",
+    "note": "both pages, from the MNL OL microfilm images",
+    "date": "2026-12-22",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3035"
+   },
+   {
+    "who": "kormos",
+    "role": "identification",
+    "note": "located the images of the letter (roll 55844, frames 602-603), which the catalogue had as not online",
+    "date": "2026-12-22",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3035"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "36 (once, 41r09)",
+    "blocker": "too-short",
+    "detail": "perhaps an article or a null"
+   },
+   {
+    "item": "{tért meg} (41r15, written 'tet mee')",
+    "blocker": "illegible",
+    "detail": "garbled by the writer; read from the sense"
+   },
+   {
+    "item": "va[la]míg obtineál[j]a a földet (41r18-19)",
+    "blocker": "workable",
+    "detail": "the subject and exact sense of the clause are uncertain"
+   },
+   {
+    "item": "3000 and 400",
+    "blocker": "no-key-material",
+    "detail": "inferred from the clear letter of the same day; no key sheet is known"
+   },
+   {
+    "item": "Vámos and Vadai 2013 and Szirmay 2018 not seen",
+    "blocker": "workable"
+   },
+   {
+    "item": "transcription not compared with the images by the maintainers",
+    "blocker": "workable",
+    "detail": "eleveltar.hu refused every request from here"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "konvC-f41-42",
+    "label": "Thököly to Szirmay and Jánoky, 12 Oct 1682",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "Text",
+    "translation": "translation.md",
+    "language": "hu",
+    "state": "read in part",
+    "read_share": 0.824,
+    "cipher_words": 102,
+    "holes": 18,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3035 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-22",
+     "note": "Decode reproduced from the key rule, 31 of 31 lines; 84 of 102 cipher words clean (82.4%). Connected Hungarian letter, translation agrees. 3000 and 400 inferred from the clear letter of the same day; one sign (36) and one clause open. Scan not seen by the review."
+    },
+    "summary": "The vizier of Buda is about to move to Érsekújvár and Thököly will march to Léva; he may have to hurry back to his dying wife and leave the troops to Petrőczi. The envoys are to press for the return of Árva and Likava and not to cede the mining towns outright."
+   }
+  ]
+ }
+}

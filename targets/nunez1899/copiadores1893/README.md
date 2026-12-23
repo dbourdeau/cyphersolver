@@ -17,10 +17,10 @@ is left of the letters. The images are not kept here (no licence).
 | 10824 | 15 Aug 1893 | tornaguia | situacion | key.tsv |
 | 10825 | 19 Nov 1895 | baba | a | key.tsv, key_frozen.tsv |
 
-By stem only: impulsar (1899 impulsa: hacer; impulsarlo: hacerlo), emaneme (emanarle: decirle), divaga (divagaria: convendria), cocen
+By stem only: impulsar (1899 impulsa: hacer; impulsarlo: hacerlo; exact in the 1900 table, see below), emaneme (emanarle: decirle), divaga (divagaria: convendria), cocen
 (cocer: aludir). Note that 10824 also has a clear "Ud.", which abrego stands for in 10820.
-The issue also matches imprima and imprimale with imprimen = hable, and impulsar exactly, in the 1900 table of issue #2942, which is not in
-this repository yet.
+In the 1900 table (`../camacho1900/clave_hacienda_1899_1900.tsv`, PR #3041) impulsar = hacer matches 10823 exactly, and imprima and
+imprimale have the stem of imprimen = hablan (seen on 17333: "Casas Italianas hablan dos meses").
 
 ## What this shows
 
@@ -31,7 +31,7 @@ this repository yet.
 - November 1895: not shown. Its one match is the four-letter word baba. Harvest also occurs in the telegram of 14 December 1900
   (catalogue 10763, "harvest colonial" = 5% anual).
 - The span from August 1893 to December 1900 is a little over seven years. The issue says eight.
-- Six of about 65 words that are not function words have a value, so the messages cannot be followed.
+- Seven of about 65 words that are not function words have a value, impulsar included, so the messages cannot be followed.
 
 ## Not checked
 

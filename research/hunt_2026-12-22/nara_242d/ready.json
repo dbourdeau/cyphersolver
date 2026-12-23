@@ -1,0 +1,319 @@
+[
+ {
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "cls": "A",
+  "title": "Two British naval messages in four-letter groups captured at St Nazaire, 28 March 1942, with the papers of a motor launch",
+  "year": 1942,
+  "date": "before 28 March 1942",
+  "correspondents": "British naval forms (S. 1320b); the second from the C.O. of a motor launch (read M.L. 245?) to all commanding officers and first lieutenants of a motor launch flotilla (read 20 M.L.F.?); captured by the Germans in the St Nazaire raid",
+  "place": "St Nazaire (capture); Weymouth/Portland (the launch's log)",
+  "language": "English (presumed)",
+  "region": "Britain",
+  "period": "1901-1950",
+  "shelfmark": "NARA, RG 242, T1022, roll 1782, frames 579-580 (Seekriegsleitung Handakte 'englische Landung St. Nazaire am 28. März 1942', PG 32550; f. 574 'Lose Zettel mit Kursangaben aus Beutematerial')",
+  "folio_note": "ff. 574-582: loose papers from the captured material: a launch's log at Weymouth and Portland of 19-21 Feb 1942 (MLs 192, 262, 268 named), these two message forms, and the attack courses. ff. 583-591: Skl's covering letter of 4/8 April 1942 and German translations of the captured recognition signals, v/s methods and phrases; no decipherment of the two messages among them. Texts in messages.json (nara242d-001, 002). Second reader: the captured Operation Chariot orders on the same roll (f. 742, repeated f. 795) say escort destroyers carry 'Submarine recoding tables for naval code' and the motor launches 'small Ships Signal Code and 14 days SYKO Cards'; the two forms (S. 1320b, printed 3/40) leave the 'System' and 'P/L Code or Cypher' boxes blank. No SYKO cards or recoding tables are on the film (roll 1782 OCR grepped). f. 583: the Beutematerial was distributed to Chef MND, 3. Skl and 1. Skl (4 Apr 1942); no decipherment filed.",
+  "importance": 3,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "No decipherment on the film; the German translations filed with them cover the plain-language papers only.",
+  "why": "British coastal-forces traffic in a naval cypher or code, captured on a launch lost in the St Nazaire raid.",
+  "score_note": "Two messages, 23 and 63 groups, handwritten.",
+  "verify": "Identify the launch and flotilla from the log (ff. 575-578) and look in the raid's literature and TNA ADM files for the signals; identify the table (low-grade coastal code or Naval Cypher; not checked).",
+  "source": "US National Archives, RG 242, microfilm T1022, roll 1782, NAID 337400354.",
+  "links": [
+   {
+    "label": "National Archives Catalog, T1022 roll 1782, frame 579",
+    "href": "https://catalog.archives.gov/id/337400354?objectPage=579"
+   },
+   {
+    "label": "frame 580",
+    "href": "https://catalog.archives.gov/id/337400354?objectPage=580"
+   }
+  ],
+  "record": "stnazaire_ml_1942",
+  "messages": [
+   "nara242d-001",
+   "nara242d-002"
+  ],
+  "message_count": 2,
+  "system": "British naval four-letter groups (by form); table not identified. The raid orders on the same roll (f. 742) name SYKO cards and the Small Ships Signal Code for the MLs: a likely but unproven system",
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane nara_242d",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://catalog.archives.gov/id/337400354?objectPage=580",
+    "extent": "ff. 540-620 read in OCR by the lane; ff. 579 and 580 viewed as images by the lane and the second reader (all 86 groups checked); roll 1782 OCR grepped for cypher/SYKO/recoding/Beute (second reader)",
+    "cipher": "OHZM WDFF ALIM AUNN FKPB ... LUVA OWWP ZOKC (23 groups); SAUN CFIR KKMS VTUB KJBI ... IHIX LKVE DINV (63)"
+   },
+   "prior_art": {
+    "decode": "DECODE dump files searched by script for every adjacent pair (second reader, pairs_d.py): no hit. DECODE's images not searched.",
+    "tomokiyo": "Not checked: Tomokiyo's site was not searched for these messages.",
+    "lasry": "Not checked: no list of Lasry's was searched for these messages.",
+    "edition": "Not checked: Ryder's account and the raid's official narratives were not searched for these signals.",
+    "literature": "One web search (below): nothing on these messages."
+   },
+   "key_check": "No key held.",
+   "duplicates": "Same pairs searched in catalogue.json, leads.json and all JSON files of the two December hunt folders: no hit.",
+   "searches": [
+    {
+     "query": "known.py, one call each: T1022 roll 1782; St. Nazaire; Chariot; Weymouth; Naval Message",
+     "result": "no hits, except Chariot (Indus, Linear A notes), Weymouth (18th-century entries) and Naval Message (nara_242 README, WWI logs): unrelated"
+    },
+    {
+     "query": "web: St Nazaire raid 1942 captured documents motor launch signal \"naval message\" cypher Germans captured ML 20th flotilla Weymouth February 1942",
+     "result": "general accounts of the raid only; nothing on these messages"
+    },
+    {
+     "query": "second reader: pairs_d.py; known.py 'St Nazaire', 'Chariot', 'SYKO'; web (second reader): 'St Nazaire raid captured ML signals SYKO motor launch cypher captured Germans 1942'",
+     "result": "no hit for the groups; known.py: only this lane's README and an unrelated NARA triage note on SYKO; web: general raid accounts, nothing on these messages"
+    }
+   ]
+  },
+  "duplicates": "pairs_d.py (second reader): all 161 adjacent group pairs of nara242d-001..005 searched in catalogue.json, research/leads.json, research/catalogue_harvest/decode/* and every research/**/*.json outside this lane (3,805 files): no hit. wbh_d/lookup.py on the opening groups: no hit."
+ },
+ {
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "cls": "A",
+  "title": "British Admiralty broadcast to all British merchant ships (GBMS) of 24 Feb 1940, 36 four-letter groups; B-Dienst: system known, not solved",
+  "year": 1940,
+  "date": "24 February 1940",
+  "correspondents": "British Admiralty to all British merchant ships (call GBMS); intercepted by 1. Minensuchflottille, assessed by 3. Abt. Skl. B (B-Leitstelle), 11 March 1940",
+  "place": "North Sea (intercept)",
+  "language": "English (presumed)",
+  "region": "Britain",
+  "period": "1901-1950",
+  "shelfmark": "NARA, RG 242, T1022, roll 1817 (PG 32414 B, Gruppe West, instructions and reports 1939-40), frames 64-66",
+  "folio_note": "f. 64: B-Leitstelle's opinion of 11 March 1940: an English message from an unknown coast station to 'gbms', probably from the Admiralty; 'Da das Schlüsselverfahren zwar bekannt, jedoch noch nicht gelöst ist, kann der Spruch nicht entziffert werden.' f. 65: the groups (Anlage II). f. 66: the operator's report (Anlage I). ff. 61-63: the minesweepers' report on sinking four Danish fishing cutters, 23-24 Feb 1940. Text in messages.json (nara242d-003). The heading reads 'gs / from, adnr, alty, cde ..?' with 'miralty' written above (f. 65, image viewed by the second reader; ff. 64 and 66 read in OCR).",
+  "importance": 3,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "Not deciphered by the Germans (stated on f. 64); no decipherment on the film.",
+  "why": "An early-war Admiralty merchant-ship broadcast in four-letter groups that B-Dienst said it could not yet read.",
+  "score_note": "One message, 36 groups, typed copy of a radio intercept (copying errors likely).",
+  "verify": "Identify the table in use for GBMS in Feb 1940 (Merchant Navy Code with long subtractor tables is the likely system; not checked) and whether its additive is recoverable. No printed edition of the 1940 merchant-ship tables is known to the second reader; none is on roll 1817 (OCR grepped).",
+  "source": "US National Archives, RG 242, microfilm T1022, roll 1817, NAID 337429521.",
+  "links": [
+   {
+    "label": "National Archives Catalog, T1022 roll 1817, frame 65",
+    "href": "https://catalog.archives.gov/id/337429521?objectPage=65"
+   },
+   {
+    "label": "frame 64 (Skl opinion)",
+    "href": "https://catalog.archives.gov/id/337429521?objectPage=64"
+   },
+   {
+    "label": "T1022 roll 2391, frame 80 (Ida's radio journal)",
+    "href": "https://catalog.archives.gov/id/338047747?objectPage=80"
+   }
+  ],
+  "record": "gbms_1940",
+  "messages": [
+   "nara242d-003"
+  ],
+  "message_count": 1,
+  "system": "British four-letter groups in the Admiralty's merchant-ship broadcast (table not identified; B-Dienst: 'Schlüsselverfahren zwar bekannt, jedoch noch nicht gelöst')",
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane nara_242d",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://catalog.archives.gov/id/337429521?objectPage=65",
+    "extent": "ff. 60-66 read in OCR; f. 65 viewed as an image by the lane and the second reader (36 groups agree)",
+    "cipher": "UOTO MAKH DDZY NJJF DFON ... AVPB GEIV UVXJ (36 groups)"
+   },
+   "prior_art": {
+    "decode": "Adjacent pairs of the first 10 groups searched in the three DECODE views files (metadata): no hit. DECODE itself not searched.",
+    "tomokiyo": "Not checked: Tomokiyo's site was not searched for this message.",
+    "lasry": "Not checked: no list of Lasry's was searched for this message.",
+    "edition": "Not checked: the printed Skl war diary for February-March 1940 was not searched for it.",
+    "literature": "One web search (below): background on GBMS and B-Dienst only."
+   },
+   "key_check": "No key held.",
+   "duplicates": "Same pairs searched in catalogue.json, leads.json and all JSON files of the two December hunt folders: no hit.",
+   "searches": [
+    {
+     "query": "known.py, one call each: T1022 roll 1817; gbms; B-Leitstelle; 24 February 1940",
+     "result": "no hits"
+    },
+    {
+     "query": "web: \"GBMS\" broadcast British merchant ships Admiralty February 1940 cypher B-Dienst intercepted four-letter groups",
+     "result": "general pages on GBMS/BAMS and B-Dienst; nothing on this message"
+    },
+    {
+     "query": "second reader: roll 1782/1817/2391/1298 OCR grep for Merchant Navy Code, Interdepartmental, BAMS, recyph, subtractor, naval cypher/code, Admiralty table; pairs_d.py; known.py gbms; web (second reader): 'GBMS broadcast 1940 merchant ships four-letter groups \"Merchant Navy Code\" B-Dienst read 1940 Balingkar'",
+     "result": "no captured or printed British table on these rolls (only the Chariot orders' mention of naval-code recoding tables and SYKO cards, roll 1782 f. 742, and a meaningless OCR 'Bams' on roll 2391 f. 265); no hit for the groups; web: B-Dienst/BAMS background, nothing on this message"
+    }
+   ]
+  },
+  "duplicates": "pairs_d.py (second reader): all 161 adjacent group pairs of nara242d-001..005 searched in catalogue.json, research/leads.json, research/catalogue_harvest/decode/* and every research/**/*.json outside this lane (3,805 files): no hit. wbh_d/lookup.py on the opening groups: no hit."
+ },
+ {
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "cls": "A",
+  "title": "Ship-to-shore message addressed ADMIRALTY, sent to Land's End radio on 11 June 1941 by an unknown station ('certamente s/s Balingkar'), 11 four-letter groups, taken down by the Italian blockade runner Ida",
+  "year": 1941,
+  "date": "11 June 1941, 13.32 GMT",
+  "correspondents": "unknown station (the Italian operator's guess: s/s Balingkar) to Land's End radio, for the Admiralty; taken down by the Italian steamer Ida",
+  "place": "Atlantic (intercept)",
+  "language": "English (presumed)",
+  "region": "Britain",
+  "period": "1901-1950",
+  "shelfmark": "NARA, RG 242, T1022, roll 2391 (Gruppe West file PG 37696, report of the Italian steamer Ida, 1941), frames 80 and 811",
+  "folio_note": "ff. 76-82: Ida's radio journal of 29 May - 17 June 1941, filed by the liaison officer Bordeaux on 10 July 1941; f. 80, 11.6, 13.32 t.m.g.: 'Ignota staz. (certamente s/s Balingkar) trasmette a Landsend seguente messaggio: ADMIRALTY; ZRFG ... WFLY.' f. 811 is a second typed copy (OCR agrees). Text in messages.json (nara242d-004). Split from gbms_1940 by the second reader: different direction (ship to shore, not the Admiralty broadcast), year and form, and no evidence of a common table.",
+  "importance": 3,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "No decipherment on the film.",
+  "why": "A short British merchant-ship report to the Admiralty of June 1941, with a probable sender named by the interceptor.",
+  "score_note": "One message, 11 groups, typed copy of an intercept.",
+  "verify": "Identify the ship (Balingkar, a British India ship, is the operator's guess; not checked) and the table (merchant-ship reporting code, not identified).",
+  "source": "US National Archives, RG 242, microfilm T1022, roll 2391, NAID 338047747.",
+  "links": [
+   {
+    "label": "National Archives Catalog, T1022 roll 2391, frame 80",
+    "href": "https://catalog.archives.gov/id/338047747?objectPage=80"
+   },
+   {
+    "label": "frame 811",
+    "href": "https://catalog.archives.gov/id/338047747?objectPage=811"
+   }
+  ],
+  "record": "balingkar_admiralty_1941",
+  "messages": [
+   "nara242d-004"
+  ],
+  "message_count": 1,
+  "system": "British four-letter groups, merchant ship to Admiralty (table not identified)",
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane nara_242d",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://catalog.archives.gov/id/338047747?objectPage=80",
+    "extent": "roll 2391 ff. 74-82 and 811 read in OCR by the lane; f. 80 viewed as an image by the second reader (11 groups agree)",
+    "cipher": "ZRFG MVMF SEKP UNZS QVNV ... SDPA DKXO WFLY (11 groups)"
+   },
+   "prior_art": {
+    "decode": "Adjacent pairs of the first 10 groups searched in the three DECODE views files (metadata): no hit. DECODE itself not searched.",
+    "tomokiyo": "Not checked: Tomokiyo's site was not searched for this message.",
+    "lasry": "Not checked: no list of Lasry's was searched for this message.",
+    "edition": "Not checked: no printed edition of the Ida report was searched.",
+    "literature": "Web search (second reader, the GBMS query with Balingkar): nothing on this message."
+   },
+   "key_check": "No key held.",
+   "duplicates": "Same pairs searched in catalogue.json, leads.json and all JSON files of the two December hunt folders: no hit.",
+   "searches": [
+    {
+     "query": "known.py, one call each: Balingkar; T1022 roll 2391; Ida 1941; pair-grep of ZRFG ... DKXO over the same files",
+     "result": "no hits"
+    },
+    {
+     "query": "second reader: roll 1782/1817/2391/1298 OCR grep for Merchant Navy Code, Interdepartmental, BAMS, recyph, subtractor, naval cypher/code, Admiralty table; pairs_d.py; known.py gbms; web (second reader): 'GBMS broadcast 1940 merchant ships four-letter groups \"Merchant Navy Code\" B-Dienst read 1940 Balingkar'",
+     "result": "no captured or printed British table on these rolls (only the Chariot orders' mention of naval-code recoding tables and SYKO cards, roll 1782 f. 742, and a meaningless OCR 'Bams' on roll 2391 f. 265); no hit for the groups; web: B-Dienst/BAMS background, nothing on this message"
+    }
+   ]
+  },
+  "duplicates": "pairs_d.py (second reader): all 161 adjacent group pairs of nara242d-001..005 searched in catalogue.json, research/leads.json, research/catalogue_harvest/decode/* and every research/**/*.json outside this lane (3,805 files): no hit. wbh_d/lookup.py on the opening groups: no hit."
+ },
+ {
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "cls": "A",
+  "title": "'Englischer F.T. Auszug': a British wireless message of 27 April 1918 in four-letter groups, taken down in the German Bight and reported by SMS Niobe",
+  "year": 1918,
+  "date": "27-28 April 1918",
+  "correspondents": "British naval station (not identified); intercepted by German escort forces (5. Geleithalbflottille) in the German Bight; reported by SMS Niobe to the Kommando der Hochseestreitkräfte, copy to the Befehlshaber der Aufklärungsschiffe",
+  "place": "German Bight (intercept)",
+  "language": "English (presumed)",
+  "region": "Britain",
+  "period": "1901-1950",
+  "shelfmark": "NARA, RG 242, T1022, roll 1298 (PG 77542, Befehlshaber der Aufklärungsschiffe, April-May 1918), frame 867",
+  "folio_note": "ff. 857-864: B.d.A. 223/O of 27 April 1918 and the Arkona/List radio messages: the 5. Geleithalbflottille broke off its sweep on 26 April after seeing a four-funnel ship and 'sehr starken feindlichen F.T.-Verkehr'; f. 862 'Englischer F.T. Auszug folgt'. f. 867: Niobe's telegram 'im Anschluß an B.d.A. 223/O vom 27.4.: englischer F.T. Auszug: ...', closing 'Neumünster hat Kenntnis'. No decipherment on ff. 857-868; on f. 197 (Jan 1918) Neumünster reports an English press service 'nur teilweise gelöst', a different item. Text in messages.json (nara242d-005).",
+  "importance": 3,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "No decipherment on the film; Neumünster was informed, its answer is not in ff. 857-890.",
+  "why": "A British naval message of April 1918 in four-letter groups, filed by the German command with the incident it belongs to.",
+  "score_note": "One message, 14 groups, typed telegram copy of an intercept.",
+  "verify": "Identify the British table (four-letter groups, 1918: e.g. a recyphered naval code; not checked) and look for a Neumünster report of late April 1918 in the K.d.H. files.",
+  "source": "US National Archives, RG 242, microfilm T1022, roll 1298, NAID 337027894.",
+  "links": [
+   {
+    "label": "National Archives Catalog, T1022 roll 1298, frame 867",
+    "href": "https://catalog.archives.gov/id/337027894?objectPage=867"
+   },
+   {
+    "label": "frame 864 (B.d.A. 223/O)",
+    "href": "https://catalog.archives.gov/id/337027894?objectPage=864"
+   }
+  ],
+  "record": "engl_ft_bda_1918",
+  "messages": [
+   "nara242d-005"
+  ],
+  "message_count": 1,
+  "system": "British four-letter groups, naval wireless 1918 (table not identified)",
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane nara_242d",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://catalog.archives.gov/id/337027894?objectPage=867",
+    "extent": "ff. 857-868 read in OCR, roll 1298 searched for Neumünster and the extract; f. 867 viewed as an image; f. 867 viewed again by the second reader (14 groups agree)",
+    "cipher": "GZUD PNOR ESAQ OXWR RXAO ... FHAM NROR ORKY TMIQ (14 groups)"
+   },
+   "prior_art": {
+    "decode": "Adjacent pairs of the first 10 groups searched in the three DECODE views files (metadata): no hit. DECODE itself not searched.",
+    "tomokiyo": "Not checked: Tomokiyo's site was not searched for this message.",
+    "lasry": "Not checked: no list of Lasry's was searched for this message.",
+    "edition": "Not checked: no printed edition of the B.d.A. files was searched.",
+    "literature": "One general web search on German naval decipherment of British traffic in April 1918 returned Room 40 and Neumünster background only. ww1ciphers.com: the stored copies of its undeciphered/unidentified lists (research/vetting_2026-12-12_dbourdeau/ww1.json, 185 entries) were grepped by the second reader for lolava, gzud, Niobe, 'April 1918' and 1298: no hit; one web search limited to the domain ww1ciphers.com (roll, Niobe, Neumünster, April 1918, German Bight) returned the site's home page and a chapter on U-boat call signs, nothing on this message; the site's deciphered lists were not consulted."
+   },
+   "key_check": "No key held.",
+   "duplicates": "Same pairs searched in catalogue.json, leads.json and all JSON files of the two December hunt folders: no hit.",
+   "searches": [
+    {
+     "query": "known.py, one call each: T1022 roll 1298; Niobe; lolava; Aufklärungsschiffe",
+     "result": "no hits except Aufklärungsschiffe (targets/dresden1913, a 1913 item): unrelated"
+    },
+    {
+     "query": "web, domain ww1ciphers.com: intercepted British wireless message April 1918 Neumünster Niobe Helgoland Bight minesweeping escort half-flotilla T1022 roll 1298",
+     "result": "home page and the U-boat call-sign chapter; nothing on this message"
+    },
+    {
+     "query": "web: German Neumünster decipherment British naval wireless April 1918 four-letter groups \"Niobe\" Bight intercept",
+     "result": "Room 40 / German naval sigint background only"
+    },
+    {
+     "query": "second reader: grep of research/vetting_2026-12-12_dbourdeau/ww1.json (185 stored entries of the undeciphered/unidentified lists) for lolava, gzud, pnor, tmiq, niobe, 'april 1918', 1298, neumünster, bight",
+     "result": "no hit (the lane's 'ww1s.py' is not in the repository; rerun as a plain grep)"
+    },
+    {
+     "query": "second reader, web limited to ww1ciphers.com: 'Niobe 27 April 1918 English wireless intercept German Bight Geleithalbflottille'",
+     "result": "the site's home page and the U-boat call-sign chapter; nothing on this message; the site's deciphered lists were not consulted"
+    }
+   ]
+  },
+  "duplicates": "pairs_d.py (second reader): all 161 adjacent group pairs of nara242d-001..005 searched in catalogue.json, research/leads.json, research/catalogue_harvest/decode/* and every research/**/*.json outside this lane (3,805 files): no hit. wbh_d/lookup.py on the opening groups: no hit."
+ }
+]

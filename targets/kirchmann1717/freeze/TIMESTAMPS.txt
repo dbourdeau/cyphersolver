@@ -13,3 +13,13 @@ The manifests list some files by their path in the working folder, including the
 (licensed). A stamp shows that a file existed by that time. That each test was run after its stamp rests on local file
 times only. The test of 0060L-0062R was run at 10:58 by local file times; its readings and settled files are covered
 only by the 11:33:04 stamp.
+settle_rule_c.tsr  Dec 20 22:30:45.655 2026 GMT  SETTLE_RULE_2026-12-20c.md (rule c, before any settler saw a place)
+fix_settled.tsr  Dec 20 23:20:43.466 2026 GMT  MANIFEST_fix.sha256 (rule-c settlements, place lists, calls, base, scripts, key; paths of output/kirchmann_fix_2026-12-20/)
+tests.tsr  Dec 21 00:18:06.613 2026 GMT  MANIFEST_tests.sha256 in transcriptions/settle_2026-12-21/ (protocol, place list, tile key, blind tiles and exemplar sheet [images held locally, not included], scripts, rule c; paths of output/kirchmann_final_2026-12-20/), before any blind call
+calls.tsr  Dec 21 00:25:52.917 2026 GMT  CALLS.sha256 in transcriptions/settle_2026-12-21/ (the two blind call files as written: pop/blind/CALLS.tsv = POP_CALLS.tsv, p067/CALL_P067.tsv), before comparison
+final.tsr  Dec 21 00:28:39.240 2026 GMT  MANIFEST_final.sha256 (current count script, key, every transcription, run file, check, count, decode and marked ledger), after the recount; MANIFEST_fix.sha256 is kept unchanged
+n1rule.tsr  Dec 21 00:35:31.079 2026 GMT  transcriptions/n1_clear/MANIFEST_n1rule.sha256 (rule for the N1 clear text, collation script, reader B's brief), before either reading
+n1readings.tsr  Dec 21 00:43:21.882 2026 GMT  transcriptions/n1_clear/MANIFEST_n1readings.sha256 (readings A and B of the N1 clear text), before collation
+n1calls.tsr  Dec 21 00:47:23.610 2026 GMT  transcriptions/n1_clear/MANIFEST_n1calls.sha256 (collation and the settler's calls), before they were applied
+final2.tsr  Dec 21 00:52:03.353 2026 GMT  MANIFEST_final2.sha256 (current count script, key, every transcription, the N1 clear text, run files, checks, counts, decodes, ledgers and the whole letter); P067 reverted
+papers.tsr  Dec 21 23:06:32.692 2026 GMT  MANIFEST_papers.sha256 (the nine papers of 21 Dec 2026, after the third blind reading: run files, checks, ledgers, letters in French and English, counts, decodes, the count and letter scripts; paths from this folder's parent), after the count; the stamps of the steps before it are in transcriptions/papers_clear/freeze/

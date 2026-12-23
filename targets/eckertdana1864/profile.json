@@ -1,0 +1,323 @@
+{
+ "schema_version": 1,
+ "target": "eckertdana1864",
+ "title": "Charles A. Dana's telegram ledger, War Department, 1863-1864 (Eckert Papers, mssEC 35)",
+ "documents": [
+  {
+   "id": "mssEC35-read",
+   "read": "read",
+   "shelfmark": "Huntington Library, Thomas T. Eckert Papers, mssEC 35 (\"Dana\" ledger), telegrams D04-D20, pp. 52, 80-95",
+   "date": "27 Nov 1863 - 2 Aug 1864",
+   "year": 1864,
+   "country": "United States",
+   "route": "Washington -> Grant, Rosecrans, Rawlins, Dunn, Dix; Watson -> Dana",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition",
+     "separate collection"
+    ],
+    "source": "Official Records I/31/3 p. 256, I/32/2 p. 115, I/37/2 pp. 192-510, I/40/3 pp. 408, 423 print fourteen of the seventeen; the clear drafts of D14, D18 and D20 are National Archives, RG 107, M473 roll 86, frames 451-452, 531-532 and 557",
+    "partial": false
+   },
+   "length": {
+    "tokens": 779,
+    "distinct": 299,
+    "unit": "code groups",
+    "measured": true,
+    "file": "work/transcription_read.txt"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "Decoding the Civil War volunteers (Zooniverse, 2016-17), transc field of the Huntington page records, corrected on the page images",
+    "image_quality": "good",
+    "notes": "Tokens are the code words; the ordinary words between them are clear in the ledger and not counted."
+   }
+  },
+  {
+   "id": "mssEC35-19nov1863",
+   "read": "read in part",
+   "shelfmark": "Huntington Library, Thomas T. Eckert Papers, mssEC 35 (\"Dana\" ledger), telegrams D01-D03, pp. 16, 20",
+   "date": "19 Nov 1863",
+   "year": 1863,
+   "country": "United States",
+   "route": "Washington (Stanton) -> Chattanooga (Dana)",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition",
+     "separate collection"
+    ],
+    "source": "Official Records I/52/1 p. 495 prints D01 and D02; Stanton's clear draft of D03 is National Archives, RG 107, M473 roll 84, frame 189",
+    "partial": false
+   },
+   "length": {
+    "tokens": 22,
+    "distinct": 19,
+    "unit": "code groups",
+    "measured": true,
+    "file": "work/transcription_19nov1863.txt"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "Decoding the Civil War volunteers (Zooniverse, 2016-17), transc field of the Huntington page records, corrected on the page images",
+    "image_quality": "good",
+    "notes": "Tokens are the code words; the ordinary words between them are clear in the ledger and not counted."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Union telegraph code: printed code words, two to a meaning, with the meanings written into the book by hand for each issue, for names, places, times, numbers, punctuation and common words. The words of the ledger are in reading order, the route transposition already undone.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 312,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 1189,
+   "kinds": [
+    "names",
+    "places",
+    "titles",
+    "common words",
+    "phrases"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "not applicable",
+  "word_division": "kept",
+  "notes": "Entries counts Book No. 2 (mssEC 47, whole): 1,189 entries for 1,187 different words. distinct_symbols counts the code words that occur in this ledger. Blind words stand after the signature."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "where": "Official Records, series I vols. 31/3, 32/2, 37/2, 40/3 and 52/1, print sixteen of the twenty coded telegrams in clear; the senders' clear drafts of the other four (D03, D14, D18, D20) are in the National Archives, RG 107, M473 rolls 84 and 86 (print_status.tsv)",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "transcription",
+   "images",
+   "key from archive",
+   "published reading",
+   "cleartext context"
+  ],
+  "attack": "key from archive",
+  "human_role": "Andrew Beling directed the research; AI agents read the books and pages, decoded and checked. No person has checked the readings.",
+  "tools": [
+   "scripts/decode.py",
+   "scripts/make_reading.py",
+   "scripts/test_print.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-21",
+  "last_date": "2026-12-21"
+ },
+ "solution": [
+  {
+   "date": "2026-12-21",
+   "kind": "literature search",
+   "what": "Looked for an earlier target or reading of mssEC 35: none in this repository; the volunteers' transcription leaves the code words in.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "key from source",
+   "what": "Cipher Book No. 2 (mssEC 47) transcribed whole from the images in two independent readings, doubtful places settled on the second copy (mssEC 48); Book No. 1 values used checked on mssEC 43.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "what": "Key, transcription and reading frozen and time-stamped, then scored against the Official Records: 0.881 of 512 places, under the pass mark of 0.90. A scorer corrected afterwards gives 0.969; best of 100 shuffled books 0.051.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "key from source",
+   "what": "Books Nos. 1, 2 and 9 and sample pages of No. 5 tried on the telegrams of November 1863: none fits.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "key from source",
+   "what": "Values of the November 1863 book matched from print: D04 (OR I/31/3 p. 256), D01 and D02 (OR I/52/1 p. 495, found by a second agent); confirmed and extended from the volunteers' text of telegrams in the same book in mssEC 16. Four words of D03 stayed open.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "key from source",
+   "what": "Stanton's own clear draft of D03 found in the National Archives (RG 107, M473 roll 84, frame 189) and laid beside the ledger: Asia = General Grant (also OR I/52/1 p. 490 against mssEC 34), Spring = railroad, Dawn = Chattanooga, Silver Raymond = Quartermaster General; Imogene = 8.30 p.m. from the hour pencilled on it.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "what": "Dana's clear drafts of D14, D18 and D20 (M473 roll 86), found after the readings were frozen, compared with the readings from Book No. 1: the 32 code words that stand for something in the drafts all agree.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Review round 22 (PR #3030, AI agent review): every file rebuilt by the scripts; counts, hashes and time stamp of the frozen test hold (scorer not rerun); ledger pp. 20 and 95 and Book No. 2 p. 28 compared with the images, no difference. D01-D04 recorded apart as read from existing clear texts; the three inferred words of D01-D03 now count as holes (19 of 22; 798 of 801 overall).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "Cipher Books Nos. 2 and 1 in the same papers, the book fixed for each telegram by its time and day words and its names (D05-D20, 776 code words). Of the 25 code words of D01-D04, whose book is not held, 22 were matched word for word from clear texts of the same telegrams (16 from the Official Records, 6 from Stanton's draft of D03); John (twice) and Judah = Washington are inferred from their place in the heading and counted as holes.",
+  "parts": [
+   {
+    "label": "D05-D20, sixteen telegrams of 1864 (776 code words)",
+    "method": "read with known key",
+    "extent": "complete",
+    "basis": "Cipher Books Nos. 2 (twelve telegrams) and 1 (four telegrams), held in the same papers"
+   },
+   {
+    "label": "D01-D04, four telegrams of November 1863 (25 code words)",
+    "method": "read from existing decipherment",
+    "extent": "partial",
+    "basis": "clear texts of the time laid beside the ledger (Official Records for 16 code words, Stanton's draft for 6); the code book is not held; three words inferred from their place in the heading are holes"
+   }
+  ],
+  "key_evidence": "The books themselves (mssEC 43, 47, 48), the Official Records print of sixteen telegrams and the senders' clear drafts of the other four. 22 of the 801 values rest on a clear text by matching (D01-D04), which is a period text and not a decoding; three are inferred. Asia and Dawn have a second clear text in mssEC 34. Every code word that occurs has a value; the book of D01-D04 itself is not found.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "fraction_read": 0.996,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "work/counts.tsv: code words read, of all code words (798 of 801; the three inferred from their place in the heading, all in D01-D03, are counted as holes; 776 without any value of D01-D04; 712 without those and without near spellings)",
+  "fraction_read_unit": "words",
+  "codes_open": {
+   "open": 2,
+   "total": 312,
+   "tokens_open": 3
+  },
+  "verification": [
+   "independent clear copy",
+   "key confirms",
+   "matched control"
+  ],
+  "validation": {
+   "date": "2026-12-21",
+   "verdict": "not applicable",
+   "notes": "No key was fitted to the text: the values come from the period books, three printed telegrams, one clear draft and the same book in other ledgers. Control: test/test_run1.txt and test_run2_after.txt."
+  },
+  "gaps": [
+   {
+    "item": "D01-D03: John (twice) and Judah, 3 of 22 code words",
+    "blocker": "no-key-material",
+    "detail": "Washington by their place in the heading, not word for word; the code book of November 1863 has not been found."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "mssEC35-read",
+    "label": "D04-D20, seventeen telegrams, 27 Nov 1863 - 2 Aug 1864",
+    "transcription": "work/transcription_read.txt",
+    "decryption": "work/decode_read.txt",
+    "reading": "reading/telegrams_read.md",
+    "language": "en",
+    "state": "read",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3030 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-22",
+     "note": "D04-D20 read as sentences: coherent English throughout; two words left out by the clerk are marked."
+    },
+    "read_share": 1.0,
+    "cipher_words": 779,
+    "holes": 0,
+    "summary": "Dana reports to Grant on Early's raid on Washington in July 1864, and sends orders on secret service money, a trial at Louisville and the arrest of George Lamar.",
+    "note": "Counts code words only. 64 of the 779 are near spellings of the printed word, listed in work/words_marked.tsv. The three values of D04 are from print."
+   },
+   {
+    "doc": "mssEC35-19nov1863",
+    "label": "D01-D03, Stanton to Dana, 19 Nov 1863",
+    "transcription": "work/transcription_19nov1863.txt",
+    "decryption": "work/decode_19nov1863.txt",
+    "reading": "reading/telegrams_19nov1863.md",
+    "language": "en",
+    "state": "read in part",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3030 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-22",
+     "note": "D01-D03 read as sentences: coherent English; the code words are valued from clear texts of the same telegrams, not from a code book."
+    },
+    "read_share": 0.864,
+    "cipher_words": 22,
+    "holes": 3,
+    "summary": "Stanton asks Dana to keep pending plans out of his dispatches and answers his complaints about the railroad superintendent Anderson.",
+    "note": "Most words are clear in the ledger. 19 of the 22 values are matched word for word from a clear text of the same telegram: 13 from print and 6 from Stanton's draft of D03. The other three (John twice, Judah = Washington) are inferred from their place in the heading and counted as holes: 19 of 22 (0.864)."
+   }
+  ],
+  "key_file": [
+   "work/key_book2_mssEC47.tsv",
+   "work/key_book1_used.tsv",
+   "work/key_nov1863.tsv"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-21",
+    "note": "Andrew Beling with AI agents: Book No. 2 whole, the book of each telegram, the readings and the search in print"
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "date": "2026-12-21",
+    "note": "The coded pages corrected on the images"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "source": "https://hdl.huntington.org/digital/collection/p16003coll11/id/596",
+    "note": "Cipher Books No. 2 (mssEC 47, 48) and No. 1 (mssEC 43), meanings written in by hand"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "published": true,
+    "note": "Sixteen of the twenty coded telegrams printed in clear in the Official Records; the senders' clear drafts of the other four in the National Archives (RG 107, M473 rolls 84 and 86)"
+   },
+   {
+    "who": "decodingcivilwar",
+    "role": "transcription",
+    "note": "Volunteer transcription of the ledger and of mssEC 16, 17 and 34 (2016-2017)"
+   },
+   {
+    "who": "lccompany",
+    "role": "pointer",
+    "date": "2026-10-27",
+    "note": "First matched a cipher book of these papers to a ledger of this series (eckert1862)"
+   },
+   {
+    "who": "echols",
+    "role": "pointer",
+    "date": "2026-11-09",
+    "note": "Showed that the Official Records print the ledgers' telegrams and give code values (issue #352)"
+   }
+  ],
+  "notes": "One folder for three code books, an exception approved for this ledger on 22 Dec 2026, as in eckert1862. D01-D04 could be read only because their clear texts survive. John (twice) and Judah = Washington are a match by place in the heading, not word for word; without them 798 of 801, and 19 of 22 in D01-D03."
+ }
+}

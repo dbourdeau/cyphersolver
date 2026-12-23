@@ -77,14 +77,16 @@
   "human_role": "Brice Dudout asked Hatfield House for copies and chose the target; the rules were set before the key work (page 3 held out, HOLDOUT-DEF.md frozen; key, measure, lexicon and threshold frozen in PREREG.md; one measure). Claude Opus 5.5 agents transcribed, built the key on pages 1-2, measured once and wrote up. No human has read the decode.",
   "tools": [
    "Python (frozen/cle/mesure.py, decode_first.py)",
-   "macOS web2 word list (/usr/share/dict/words)"
+   "macOS web2 word list (/usr/share/dict/words)",
+   "second-test-frozen/mesure_v2.py with lexique-epoque.txt (kept as lexique-epoque.txt.gz)"
   ],
   "models": [
-   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout (transcription, key, measure, write-up)"
+   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout (transcription, key, measure, write-up)",
+   "Claude Opus 5.6 as declared (the harness later reported Claude Opus 5.5) and two Claude Opus 5.5 readers, agents run by Brice Dudout (second test, unvalidated reading, 22 Dec 2026)"
   ],
   "sessions": "unknown",
   "first_date": "2026-11-16",
-  "last_date": "2026-11-16"
+  "last_date": "2026-12-22"
  },
  "solution": [
   {
@@ -142,11 +144,26 @@
    "kind": "control",
    "what": "Matched 1,081-letter 1549 English sample using the frozen key design and the same 200 shuffled keys: 0.8631 versus best 0.4107, passing the control. Holbeck page 3 remains at 0.6836 versus 0.5014 and fails. See matched-control/README.md.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "result": "failed",
+   "what": "Second measure M on the already spent page 3 (pass 1), November key unchanged, new period lexicon frozen beforehand: 0.7465 against a bar of 0.85 (best of 200 shuffled keys 0.5023; margin under +0.30)."
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "result": "failed",
+   "what": "Test L: two blind model readers of page 3, one per transcription pass, agreed on 0.839 of the words, under 0.85. The control is invalid for one reader, who returned the true text's reading under the shuffled-key text; the control figure 0.000 rests on the other alone."
   }
  ],
  "outcome": {
   "method": "key recovered from ciphertext-only",
-  "method_basis": "Key built from the ciphertext of pages 1-2 (the HMC summary gave the subject, not a parallel text) and frozen; the one pre-registered measure on held-out page 3 failed (0.684 against 0.85 and best shuffled key + 0.30), so the key is partial and the text is not read.",
+  "method_basis": "Key built from the ciphertext of pages 1-2 (the HMC summary gave the subject, not a parallel text) and frozen. Decoded, not read: all pre-set tests failed (16 Nov: 0.684; 22 Dec, second measure on the same page: 0.7465, and reader agreement 0.839; bar 0.85), so the key is partial and the text is not read.",
   "contribution": [
    "transcription",
    "key recovered"
@@ -156,7 +173,7 @@
   "key_file": "frozen/cle/key-FROZEN.json",
   "fraction_read": 0,
   "fraction_read_method": "measured",
-  "fraction_read_source": "transcription.txt: no reading file; the decode in decode_after_measure.txt is mechanical and not counted",
+  "fraction_read_source": "No validated reading. reading.md is an unvalidated rendering made after both tests of 22 Dec failed; its self-assessed marks are not counted.",
   "verification": [
    "matched control"
   ],
@@ -194,10 +211,29 @@
     "detail": "to be done on the Hatfield PDF, which stays private"
    },
    {
-    "item": "a reading in sentences, checked against the images",
-    "blocker": "not-attempted"
+    "item": "a validated reading, checked against the images",
+    "blocker": "not-attempted",
+    "detail": "reading.md is unvalidated: both tests of 22 Dec failed and it was made without the images"
    }
   ],
-  "notes": "Hatfield House archives (credited as hatfield) supplied the images and the shelfmark (issue #712), with thanks to the staff; credit outside contributors.json: the HMC editor (Calendar of the Cecil Papers, Part I, 1883, p. 85, no. 349) summarised the cipher part first. Images are not to be republished."
+  "notes": "Decoded, not read; no reading_review. Hatfield House archives (credited as hatfield) supplied the images and the shelfmark (issue #712), with thanks to the staff; credit outside contributors.json: the HMC editor (Calendar of the Cecil Papers, Part I, 1883, p. 85, no. 349) summarised the cipher part first. Images are not to be republished.",
+  "validation": {
+   "date": "2026-12-22",
+   "verdict": "fail",
+   "file": "second-test-frozen/MESURE-M.txt",
+   "notes": "Contributor's own tests, hashed locally: M 0.7465 and reader agreement 0.839, both under 0.85 (second-test-frozen/MESURE-L.txt). Control of the reader test half invalid."
+  },
+  "texts": [
+   {
+    "doc": "cp150-143",
+    "transcription": "transcription.txt",
+    "decryption": "decode_after_measure.txt",
+    "reading": "reading.md",
+    "language": "en",
+    "state": "decoded, not read",
+    "summary": "Unvalidated: a merchant's letter about proceedings brought by Edinburgh merchants over pipes of oil, the witnesses and documents needed against them, the sale of fish, a sermon before the King, ships stayed in Zealand with money aboard, and the exchange rate.",
+    "note": "Both tests of 22 December failed (0.7465 and 0.839; bar 0.85). Rendering in modern English by a model, without the images; no person has checked it; no reading_review."
+   }
+  ]
  }
 }

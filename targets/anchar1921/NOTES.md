@@ -141,3 +141,13 @@ Credit Craig Vander Galien for the solution. Daniel Bourdeau and the Cyphersolve
 OpenAI Codex recovered the key and orders, read the messages and prepared the edition and translations. Google Gemini reviewed the scans, decoded the dispatches again, tested the results and corrected the order of 1141. Gemini also recovered the additional orders. Codex checked the figures, controls and wording and prepared the extension. All model reviews were internal.
 
 For the original ten messages only, Craig Vander Galien reviewed the reading. The extension awaits human review.
+
+## Independent verification (22 Dec 2026, Jakub Frąckiewicz)
+
+AI-assisted blind verification (`Gemini Helium High`, orchestrated by `Gemini Neon`; no human palaeographer check) of the Polish telegraph-tape witness of `ARAP177` at CAW-WBH (`I.301.8.660/1`, PDF pp. 44–45, pencil folios 43–44; PDF SHA-256 `87ed29dbf29a091e645394badfb0035d36b8a59b0e70c9891cb725a9b66faa20`). The blind transcription was written and LF-hashed (`6647c8de05132c7c765060f66ff7496ce793526c4ae64d39da185d3533bbff16`) before opening any file in `targets/anchar1921/`, though the blind order rests on our own record since the digest is first published with the result.
+
+- **Agreement with `texts/ARAP177/witness.txt`:** 76/84 groups exact (90.48%; 73/84 with `?` doubts masked), **379/382 mutually known digits exact (99.21%)**, and **198/205 decoded pairs identical** (width 22, `key.tsv` extended 96-entry table). Against NARA primary `collated.txt`: 142/205 exact numeric pairs (vs 140/205 for `witness.txt`).
+- **One probable error found in `witness.txt`:** `g47` probably reads **`03313`**, not `03318`. The top is that of a `3`, but there is extra ink at the left of the lower bowl, so `witness.txt` is left as it is (maintainers' AI review, 22 December 2026). `03313` matches NARA `03313` and restores pair 141 `32 = и` (`италии`) in place of `82 = ть`.
+- **Masked slots read on the native scan:** `g22` d4 overstruck `7` (restoring pair 193 `57 = бо`, `больше`), `g27` d1 faint `5` (restoring pair 23 `95 = "`, opening quote), `g05` d1 `1` (reception error vs NARA `4`), `g08` d3 `3` (indicator), and `g85` d5 `1:` (indicator).
+- **Blind slips resolved by zoom:** `g58` d2 is `9` (paper crease mimicked `4`), and `g13` d3 is likely stained `6` matching `witness.txt` and NARA.
+- **Files:** `verification_kubafracek/blind_transcription.txt`, `compare_blind_kubafracek.py`, `report.md`. Existing edition files, `key.tsv`, readings, translations, and replay files were left unchanged. In `SHA256SUMS.txt` only the `NOTES.md` line was updated.

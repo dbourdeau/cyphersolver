@@ -146,6 +146,12 @@
    ],
    "what": "Issue #2976 (Vincent Johansson): the 1899 tables tested on four press copies of Aug 1893 and Nov 1895 (catalogue 10820, 10823-10825). Review round 21 compared the texts with the CEHM images and recounted: 5 word types, 6 occurrences, match exactly. Same code probable for 1893, not shown for 1895; decoded in part, not read. Data in copiadores1893/.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Review round 22 (PR #3041, AI agent review): the 185-entry table of 1899-1900 taken in as camacho1900/, 183 entries with a definite value, 16 of the 54 words of key.tsv in it; imprimen = hablan seen on 17333. The five transcriptions of issue #2942 and their replay copied from the contributor's commit 834a21c (MIT): 119 of 119 coded units, 26 of 26 occurrences of 1899 words, 117 of 120 coded units with a definite value. The table was made from the same alignments, so the replay tests consistency only. 17334: the open word is cassowary, probably Desde entonces (put to the contributor). Copiadores 1893: seven of about 65 words with a value. The 1900 telegrams are not counted in this profile.",
+   "result": "partial"
   }
  ],
  "outcome": {

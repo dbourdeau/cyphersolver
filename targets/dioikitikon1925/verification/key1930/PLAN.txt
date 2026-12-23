@@ -1,0 +1,18 @@
+Test: is "Διοικητικόν 1930" the same dictionary as "Διοικητικόν 1925", with the same rows and other page labels?
+Written before the digits and glosses of the 1930 telegrams were copied out. At first sight, earlier today, these had been noticed and gave the idea; they are NOT scored:
+words ἀναφέρω, προκαλῶ, ἐπειδή, ταύτην (οὗτος), παρακαλῶ; signs 8554 8555 8553 8516 8505 8606 8607.
+
+Material. Main: the two glossed telegrams that are on disk whole, 173.112.046 (Ioannina, 22 Sept 1932) and 173.113.080 (Nauplion, 23 Feb 1933).
+Second, reported apart: the first pages of 173.113.149, .074 and .091 (the rest is not on disk).
+Steps: (1) copy all groups and the clerk's gloss at each, before any lookup; freeze by hash. A gloss that cannot be read is marked ?, and is not scored.
+(2) Scorable = a four- or five-digit group whose gloss is a word (or syllable) that has an entry in the frozen 1925 key (entries.tsv, sha256 7b10a46c...). Match the gloss to the
+entry by the word, accents and ending ignored, by hand, written into the frozen list before the rows are compared. Each different word counts once per telegram set.
+(3) Score A (rows): the last two digits of the base are the same in both keys. Score B (labels): one 1930 label stands for one 1925 label and the reverse; measured as the share of
+scorable words whose label pair is the commonest pair for that 1930 label, only labels with two or more different scored words.
+Control: the 1925 bases are shuffled among the scored words 100,000 times (seed 1930); this keeps the labels and rows and breaks the link. Also the labels alone are shuffled for B.
+
+Pass mark, main material: at least 8 scored words; score A at least 80%; and no more than 1 in 10,000 shuffles reaching the observed A.
+Second material: the same marks, with at least 15 scored words. The claim "same rows, other labels" holds if the main material passes and the second does not fall under 80%.
+If fewer than 8 words can be scored in the main material, the main result is "not decided" and the second material is reported as a weaker test.
+Use for the gaps only if it holds: a word is carried over to a 1925 group when the 1930 label is tied to the 1925 label by at least two other scored words, and the row is the same.
+Such words are counted apart ("from the later key"). A word that is only next to the row is no evidence.

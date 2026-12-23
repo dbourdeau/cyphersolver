@@ -3,6 +3,7 @@
 Status: read in part (17 Dec 2026: 87 of 94, 92.6%, sure words only, on the corrections of sign check G; the committed files still
 give 89 of 94 until they are recoded. A contemporary plain copy of this letter, 3594,153, was reported on 16 Dec 2026: see the last section).
 Before: read in part (18 Nov 2026, recounted over cipher words, sure words only: 89 of 94, 94.7%; 87 of 94, 92.6%, on the corrected files). Was read (Brice Dudout, 28 Oct 2026; 93 of 94 words read in their sense, 89 certain, 3 probable, 1 restored, 1 unresolved; Daniel Bourdeau's 95% rule).
+The sign sheet of 18 Dec 2026 (section "Human comparison of five signs") is not applied: its reader is the contributor, not independent.
 
 Contributed by Brice Dudout (Europe chiffrée), 28 Oct 2026. Published write-up:
 https://bdudout.github.io/europe-chiffree/en/documents.html#genes-1638
@@ -72,6 +73,26 @@ Files: `transcription.txt`, `decryption.txt` (each line and its token values), `
 - [haciendo]. After “que le estoy”, code sign 205, followed by a stroke like other code signs, occurs nowhere else; “haciendo” is restored from the sense (“las instancias que le estoy haciendo”).
 - ‹197›. A code sign not attested elsewhere; it names the person in whose absence Pallavicino was to advance the money (probably the governor of Milan, the Marquis of Leganés, or another minister); we leave it unresolved.
 - Spellings. “fuse” (for fuese), “miniciones” (for municiones) and “necezario” are enciphered as such; we normalise them in the established text.
+
+## Human comparison of five signs (planche of 18 Dec 2026): not applied
+
+Not applied: contributor, not independent (review of PR #2742, 20 and 21 Dec 2026). The answers below are recorded; no count, transcription, reading or class is changed by them.
+
+Fact observed. A sign sheet whose rule was written and hashed before the sheet was built (SHA-256 49ffe7b0...0402d; answer key kept outside the sheet, checked after the answers) was put to one human reader, Brice Dudout, who declared that they had not seen the expected reading. The sheet had four witnesses of known answer across all its questions (not only this letter's), all four answered correctly. Answers for this letter, by the rule fixed beforehand:
+
+| Sign | Place | Answer | Effect |
+|---|---|---|---|
+| A | L06, second 86 of `86 17 86 36` | 86 (hooked drawing) | {aquí} no longer depends on a hooked/plain distinction: sure |
+| B | L11, first 86 | 86 (hooked drawing) | {quien} likewise: sure |
+| C | L08, `32 17/12 m` | 17 | {instancias} sure (the filed 17) |
+| D | L04, e/o of {me} | e ("et") | me sure; L04 recoded ot -> et |
+| E | 32/37 | 32 | no change |
+
+On A and B the reader remarked that the hooked 86 and the plain 86 are the same sign 86 (their words: "tes 2 signes sont 86"); that is their observation, not a measurement. The sign check G of 18 Nov 2026 and the sheet of 16 Dec 2026 had given them contradictory answers on A and B (plain 86, then hooked 86); A, B, C and D had been shown to them before (sheet G of 18 Nov 2026, sheet of 16 Dec 2026). They declared the expected reading not seen and all witnesses were correct; this does not make them independent, so the answers are not counted. The two AI model readings of 17 Dec 2026 (#2624) that gave hooked 86 are not counted either way.
+
+Effect the answers would have had, sure words only (not applied). Before the sheet (corrections of sheet G): 87 of 94 = 92.6%; filed files: 89 of 94 = 94.7%. With the sheet: 90 of 94 = 95.7%. The counts stay at the filed level and {me} stays probable.
+
+Limits (analysis, not fact). One human reader, who is the contributor of the reading and who has seen the earlier sheets of these signs: not an independent reader. The sheet has fewer than 8 questions on this letter, so it is not a `sign_check` and none is added. The sheet's crops are not republished. The sheet-G corrections (et, ut, the sign missing at the end of L04) are not recoded in `transcription.txt`.
 
 ## Remaining gaps
 
@@ -181,3 +202,11 @@ counted either way; with 153 those words no longer depend on the sign. Two AI mo
 Contamination: the letter has a plain copy of its time in the same bundle (`conditions.prior_solution`: in archive, found
 after reading). The key was recovered here from other pairs and is unaffected; whether the reading still counts as a first
 break is for the maintainer (`outcome.first_break`).
+
+## Clear copy 3594,153
+
+AGS Estado leg. 3594 no. 153 (PARES 3586887) is a letter entirely in plain Spanish, signed (Count of Siruela, "Genova y Mayo 19 de 1638"), with the same text as the cipher 156: the same two plain passages and, between them, the 94 cipher words in the same order. It is a parallel plain text of the same dispatch, not a desk decipherment of 156 (nothing on the sheet ties it to one). It is transcribed in `validation/153_plain.txt` (Opus reading, not blind; second reading by Fable, blind to the cipher; uncertain readings listed in its header) and aligned word by word in `validation/153_alignment.tsv`.
+
+Result of the alignment: 92 of the 94 cipher words are confirmed by 153; 1 differs (no. 40, cipher "provisiones", plain "provision"; kept sure under answer 2 above); 1 stays unsettled (no. 29, code 197, "Don Fran[cis]co[?] de M[e]lo[?]", abbreviated under blotted ink). The six words the plain copy would settle (marqués, aquí, instancias, haciendo, faltando, quien) are read the same way by both readers. Method category of those six words: "read from existing decipherment"; no key value is taken from 153.
+
+The recount to 93 of 94 (0.989) is reported but NOT applied. Under answer 1 above it applies only when the #710 and sheet G corrections are also committed to `transcription.txt`, `decryption.txt` and `reading.md` (condition (b)); this change does not do that. The figures stay as above and the class is unchanged.

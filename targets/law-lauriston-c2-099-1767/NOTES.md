@@ -62,6 +62,14 @@ Searched on 21 Dec 2026 for « Lauriston », « Law de Lauriston », « Praslin 
 - One transcriber for portion A; view 088 has two readings. The gloss uncertain words ({…}) are kept as such.
 - The agent that prepared the Fable batch saw the start of the first reader's file of 088 (no value reached Fable); the agent that wrote the comparison read it after Fable's outputs.
 
+## Reading labels in the C2 95 source table (22 Dec 2026)
+
+`verification/keys/V5_source_848681edd84.tsv` is kept byte for byte: it is the frozen copy of `targets/pondichery1759/K_glosses_partial.tsv` at 848681edd84, and its hash is in `GEL-CLES.sha256` and `SHA256SUMS`. Where its remark column calls the answers on planches 203b and 203c (and likewise 203d) an independent human reading or reader, read instead: **one reading by the contributor (B. Dudout), who had not been shown the expected value; not an independent reader**. Where it counts "independent readers" in the arbitration of the 203c disagreements, one of the three is the contributor and the other two are AI readers.
+
+What is known about these passes (19 Dec 2026): the question sheets did not show the expected values and the contributor declared not having seen the expected reading. They were not all first passes. 17 of the 19 pairs under test on 203b had already been put to the same reader on planche 203 (judged invalid), and four transcription values had been corrected from those earlier answers (test-retest). On 203c, one pair (093:10, "de") had been on 203b, and its 95/96 outcome had been told to the contributor before 203c; some other pairs had appeared there as neighbouring words. On 203d, seven places had already been shown on 203c.
+
+Effect here: none on any count or class of this folder. `K_V5.tsv` takes values only, and `make_v5.py` gives the same entries when every `human-confirmed` grade of the source is lowered to `probable` (checked 22 Dec 2026). The grades and counts of `pondichery1759` itself are outside this folder.
+
 ## Prior art (checked 21 Dec 2026)
 - This repository, origin/main 9c2d6ec7495: no hit for « C2 99 », « C2-099 », Law de Lauriston as a target, « missions-f5a45 », « Inde 1766 »; « Lauriston » only in unrelated entries. 58 open pull requests listed (titles, branches, files): none on this letter, Law de Lauriston, C2 99 or the 1766 code. `targets/mercier1761/NOTES.md` records as a lead (not online) Archives nationales MAR/G/178 « Chiffres employés dans les dépêches aux diverses colonies, 1741-1776 », with a key for Law de Lauriston (1766): it would be the key to this letter. `pondichery1759` (C2 95) is a different code.
 - Printed editions of Law de Lauriston's correspondence: not searched, apart from the web searches listed under `## Prior art (DECODE, Lasry's list, Cryptiana)`.

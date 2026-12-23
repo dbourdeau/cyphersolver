@@ -18,7 +18,7 @@ six of the values below are corrected from the Swedish glosses, applied to the 2
 | Enclosure to the despatch of 2/13 Dec. 1739: a conversation, speakers A [1440] and B [1529] | 255-257 (left) | 234 | **Read in part**, through the contemporary gloss. Confirmed key values give 143 words (61%), single/mixed values 41 (18%); 50 (21%) rest on the gloss alone |
 | Second enclosure, same date ("N 2") | 257 (right, top) | 14 | Read in part; 4 runs only. Confirmed 5 (36%), single/mixed 2 (14%), gloss alone 7 (50%) |
 | Conversation report, 1740 (the **held-out** passage) | 260 (left) | 68 | Read in part. Held-out result (frozen key): 111 of 164 groups match the gloss; shuffled maximum 36. Word counts with the final key, which was trained on this page too (so NOT held-out): confirmed 38 (56%), single/mixed 6 (9%), gloss alone 24 (35%) |
-| Cipher postscript "P.S. 4 Dec." to a Swedish despatch received 20 Feb. 1740 | 263 | 55 groups | **Decoded, not read** (15 groups not in the key) |
+| Cipher postscript "P.S. 4 Dec." to a Swedish despatch received 20 Feb. 1740 | 263 | 55 groups | **Decoded, not read** (15 groups not in the key). Not a postscript: see the addendum of 21 Dec 2026 at the end |
 
 All glossed runs together: 316 words; 186 (58.9%) from confirmed key values, 49 (15.5%) on single or mixed values, 81
 (25.6%) on the gloss alone (counts after the clean-up of 3 Nov, see the last section). Volume status: **read in part**. Nothing here is a break of a bare despatch: the readable text is what the chancery
@@ -109,7 +109,8 @@ two folders stay separate. Revisit if a revised key shows the disagreements are 
   is a draft, not adopted; 259 has had one pass only - blocker: not-attempted
 - The bare cipher pages in this code (264-266, about 115-196, 389-470; not sorted from those in the hopken1740 code) are untouched apart from a trial on 264 - blocker: not-attempted. With 85 confirmed values and a syllabary of
   probably about 750 elements, expect partial readings at best until more glossed pages are added.
-- Postscript 263: decoded (with the final key.tsv), not read. 15 of 55 groups are unknown; the language is unsettled
+- "Postscript" 263 (the opening of Relation No. 30, Swedish, with a glossed twin on 248R: addendum of 21 Dec 2026): decoded with this folder's
+  final key.tsv, not read. 15 of 55 groups are unknown there; the language was unsettled at the time
   (the clear Swedish word "angående" stands in the postscript). A small superscript "o" over the second digit of 1363
   (p02) is recorded in bare_263.tsv; its meaning is unknown.
 - 255 r05: the gloss leaves a blank after "une" ("une [ ] à la fois"). 256 r13 and r16: the gloss has blots. 256 r22,
@@ -307,3 +308,19 @@ Files in `addendum_2026-12-17_johansson/`: `proposal_263_264L.tsv` (his value ag
   `heldout.tsv` (the last only after its held-out test is closed) to the key build and recount. His five fillers
   (1621 ho, 1106 pe, 1507 pu, 1415 me, 1481 st) agree with the guesses already noted in `key.tsv` but rest on his
   unglossed Swedish only; they stay open.
+
+## Addendum: Relation No. 30 of 2/13 Dec 1739, images 263-269, and its glossed copy 248R-253R (21 Dec 2026)
+
+William L. L. Williams V, worked with Claude (Anthropic). Files, method, limits and credit in
+[addendum_2026-12-21_williams](addendum_2026-12-21_williams/README.md). `key.tsv`, its statuses and the counts above are not changed.
+
+- Image 263 is not a postscript. It opens Relation No. 30 (images 263-269, bare), and images 248R-253R are the same
+  relation with the decipherment of the time between the lines. All 55 groups of 263 stand on 248R in the same order.
+- The published Swedish and French values (WAINUT, Prabal Gupta, Viktor Kvant) were pooled and frozen, 333 groups, before images
+  264-269 were decoded: 589 of 814 cipher words exact against the gloss (72.4%). With values corrected from the gloss,
+  so not held out: 729 of 814 (89.6%). A word is exact when its own groups spell it (corrected at integration from 607 and 743).
+- The last paragraph (268R line 18 to 269 line 5, 48 groups) stands only in the bare copy. It reads from the frozen key's groups:
+  the Turkish version of the defensive alliance was finished the evening before, the Grand Vizier is to go through it that day,
+  and no answer has come from Russia.
+- 133 of the 141 values in Johansson's proposal are the values this gloss gives; see the README there for the rest.
+- [Swedish](addendum_2026-12-21_williams/reading_sv.md) · [English](addendum_2026-12-21_williams/translation_en.md) · [Key changes with places](addendum_2026-12-21_williams/key_changes.tsv)

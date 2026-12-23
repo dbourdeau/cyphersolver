@@ -1,0 +1,3 @@
+# Leaf 6, English (prepared by a model, not reviewed; same holes)
+
+... adding that, because of our utmost need, which grows more and more every day, we very urgently beg you to [?spare] no [...], so that we may [?still] be [?relieved], by which the dealings [?mentioned] in our aforesaid letter will be [?hindered] [...]. It is [?high time] that [?they] relieve [?us], and our [?preservation] lies in [...]. And trusting you in everything in this matter, and referring to our aforesaid letter, we close with our hearty greetings, praying the Almighty to take you into His holy keeping. From Antwerp, 13(?) June 1585.

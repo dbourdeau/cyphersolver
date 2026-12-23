@@ -11,7 +11,7 @@
    "country": "Italy",
    "route": "Florence -> French court (Machiavelli)",
    "language": "Italian",
-   "cleartext_in_document": "none",
+   "cleartext_in_document": "separate passages",
    "plaintext": {
     "location": [
      "printed edition"
@@ -19,43 +19,46 @@
     "source": "Fachard (ed.), Legazioni. Commissarie. Scritti di governo, VI (Rome 2011), doc. 269, pp. 490-492"
    },
    "length": {
-    "tokens": "unknown",
-    "distinct": "unknown",
+    "tokens": 1769,
+    "distinct": 101,
     "unit": "symbols",
-    "measured": false
+    "measured": true,
+    "file": "transcription_blind.txt"
    },
    "transcription": {
-    "by": "unknown",
-    "source": "none",
+    "by": "llm from images",
+    "source": "BNCF Internet Culturale scans 4400.jpg (c. 1r, 937x1232 px) and 4401.jpg (c. 1v, 895x1221 px). Su concessione del Ministero della Cultura / Biblioteca Nazionale Centrale di Firenze — vietata l'ulteriore riproduzione a scopo di lucro. No BNCF images committed.",
     "image_quality": "fair",
-    "notes": "Not transcribed. BNCF images (Internet Culturale, about 900 px) seen: about 26 lines of cipher on c. 1r, 6 on c. 1v."
+    "notes": "32 cipher lines on c. 1r (1r.01-1r.32) and 8 cipher lines on c. 1v (1v.01-1v.08), plus clear salutation ('Car.me'), clear date line ('valete Ex florentie die xiiij 1510', 1v.date), and 8-sign cipher signature (1v.sig); corrects earlier estimate of about 26 and 6 lines. Measured IC = 0.0228. Frozen before decoding: transcription_blind.txt SHA-256 014f9a5ccca8d0533478e50e999568f8a3548823f348e61d5cd0f09273f219cb. Transcribed without consulting the print, on the contributor's own record, after earlier work with the print on 131 groups in issue #2520 (1r.31-1r.32, 1v.01, signature; 147 tokens under this segmentation); the remaining 1,622 tokens (1r.01-1r.30, 1v.02-1v.08) were transcribed without consulting Fachard."
    }
   }
  ],
  "system": {
   "types": [
-   "unknown"
+   "homophonic",
+   "nomenclator",
+   "syllabic"
   ],
-  "summary": "Symbol substitution, written without word division, in the repertoire of the 1510 Dieci letters; not analysed here.",
-  "symbol_kind": "unknown",
-  "distinct_symbols": "unknown",
+  "summary": "Florentine chancery homophonic, syllabic, and diction substitution cipher with nulls and double-letter signs, written without word division, matching BNCF VI/82 c. 2r ('Roma & Francia da scrivere') and c. 3v ('Da decifrare').",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 101,
   "diacritics": {
-   "used": "unknown"
+   "used": true
   },
   "homophones": {
-   "used": "unknown"
+   "used": true
   },
   "nomenclator": {
-   "present": "unknown"
+   "present": true
   },
   "nulls": {
-   "present": "unknown"
+   "present": true
   },
-  "key_order": "unknown",
+  "key_order": "alphabetical",
   "word_division": "none",
-  "doubled_letters": "unknown",
-  "sibling_key": "unknown",
-  "notes": "Glossed siblings of 1510 in the same collection (IV/111, V/61, V/67, V/123, I/81); key sheets VI/82 viewed, not applied."
+  "doubled_letters": "dedicated signs",
+  "sibling_key": "BNCF VI/82 c. 2r (8592) and c. 3v (8595); aligned with targets/machiavelli1510v134/key/KEY.tsv",
+  "notes": "Key sheets VI/82 c. 2r, c. 3r, and c. 3v were applied deterministically via key.tsv and decode.py. VI/82 c. 2r/3v include additional dictions beyond abbreviated KEY.tsv (tagged VI/82-extra in key.tsv; 36 occurrences in I/3)."
  },
  "conditions": {
   "prior_solution": {
@@ -65,20 +68,26 @@
    "used": false
   },
   "inputs": [
-   "published reading"
+   "images",
+   "sibling key",
+   "key from archive"
   ],
-  "attack": "none",
-  "human_role": "Andrew Aymeloglu identified the chancery connection (issue #590). AI agents located Fachard's printed text (PR #804) and checked Simonetta's published attribution for Andrew Beling (PR #842). The maintainers' review of PR #842 (21 Nov 2026, an AI agent) read the printed pages, Fachard VI pp. 490-493 and Lettere (2022) II pp. 815, 834-836, 848, and found them as cited. No person has checked this comparison.",
+  "attack": "key from archive",
+  "human_role": "Andrew Aymeloglu identified the chancery connection (issue #590). AI agents located Fachard's printed text (PR #804) and checked Simonetta's published attribution for Andrew Beling (PR #842). The maintainers' review of PR #842 (21 Nov 2026, an AI agent) read the printed pages, Fachard VI pp. 490-493 and Lettere (2022) II pp. 815, 834-836, 848, and found them as cited. No person has checked this comparison. Jakub Frąckiewicz (KubaFracek) performed the partial check in issue #2520 (print known) and the full-letter transcription and deterministic VI/82 decode in PR #2990 (transcribed without consulting the print, on his own record, after earlier work with the print on 131 groups; AI-assisted, no human maintainer review yet).",
   "tools": [
    "web search",
-   "Internet Culturale image viewer"
+   "Internet Culturale image viewer",
+   "Pillow line-strip slicer",
+   "decode.py (deterministic VI/82 table lookup)"
   ],
   "models": [
-   "unknown"
+   "Grok Build (Cursor agent, contributor's 21 Dec 2026 full-letter transcription and decode, PR #2990)",
+   "OpenAI Codex (contributor's 16 Dec 2026 partial check of 131 groups, issue #2520)",
+   "unnamed AI agents (PR #804, PR #842, and maintainers' review of PR #842)"
   ],
   "sessions": "unknown",
   "first_date": "2026-10-29",
-  "last_date": "2026-11-20"
+  "last_date": "2026-12-21"
  },
  "solution": [
   {
@@ -111,29 +120,83 @@
    "date": "2026-12-16",
    "what": "Issue #2520 (KubaFracek, with OpenAI Codex): partial image check of 131 groups on BNCF Carte Machiavelli I/3 (last two cipher lines of 1r, opening of 1v, signature), made with the printed text known, not blind, no person checked it. The eight signature signs give Luppius tuus, with the L-sign distinct from the P-sign; Fachard par. 19 poterlo / poter più stays open (two image methods disagree); raw 1v ending -bbono against printed -bbeno (provisional). Not checked here against the images.",
    "result": "partial"
+  },
+  {
+   "kind": "transcription",
+   "date": "2026-12-21",
+   "what": "Full-letter transcription of all 32 cipher lines on 1r (1r.01-1r.32) and 8 cipher lines on 1v (1v.01-1v.08), clear date line (valete Ex florentie die xiiij 1510), and 8-sign cipher signature from BNCF 4400.jpg/4401.jpg. Transcribed without consulting the print, on our own record, after earlier work with the print on 131 groups (issue #2520). Frozen before decoding: transcription_blind.txt SHA-256 014f9a5ccca8d0533478e50e999568f8a3548823f348e61d5cd0f09273f219cb (1,769 tokens: 1,622 outside the earlier #2520 segment + 147 inside it).",
+   "result": "worked"
+  },
+  {
+   "kind": "key from source",
+   "date": "2026-12-21",
+   "what": "Applied BNCF VI/82 c. 2r (8592) and c. 3v (8595) aligned with targets/machiavelli1510v134/key/KEY.tsv (key.tsv, tagging VI/82-extra dictions) deterministically via decode.py to frozen transcription_blind.txt. Share of signs that have a key value (not the share read): 1,757/1,769 tokens (0.993; 14 nulls, 36 VI/82-extra dictions, 3 ambiguous {a/b}, 9 unmapped). Signature decodes mechanically to 'luppius tuus'.",
+   "result": "partial"
+  },
+  {
+   "kind": "reading",
+   "date": "2026-12-21",
+   "what": "Unedited decryption_blind.txt yields Italian phrases across the letter (primary-only Italian DP character coverage: lines outside #2520 60.7% vs #2520-prior 55.6%; KEY.tsv 2-way homophones: outside #2520 75.4% vs prior 72.2%; docs/_check_reading.py on unspaced decode: it, 84/95 = 0.884 clean sentences, hole rate 0.065), too noisy to read without the print. Conservative reading.md and translation_en.md written with remaining gaps marked honestly; transcription_blind.txt untouched. Awaiting independent maintainer reading_review and higher-resolution scans.",
+   "result": "partial"
+  },
+  {
+   "kind": "verification",
+   "date": "2026-12-22",
+   "what": "Maintainers' review of PR #2990: counts and SHA-256 hash reproduce; comparing decryption_blind.txt with Fachard's printed text (doc. 269), 49% of its letters fall in matching runs of four or more, against 6% at most for other passages of the same volume. Confirms that the signs and the VI/82 key decode this letter, although too noisily to read without the print.",
+   "result": "partial"
   }
  ],
  "outcome": {
-  "method": "not solved",
-  "method_basis": "No reading was made here; the letter is already printed deciphered (Fachard 2011), so the entry was closed from the evidence without a transcription or key of ours.",
+  "method": "read after matching with key from external sources",
+  "method_basis": "BNCF VI/82 c. 2r/c. 3v (aligned with targets/machiavelli1510v134/key/KEY.tsv) applied deterministically to the frozen transcription (transcription_blind.txt, SHA-256 014f9a5ccca8d0533478e50e999568f8a3548823f348e61d5cd0f09273f219cb); 0.993 of tokens have a key value (not the share read), and the maintainers' comparison with Fachard doc. 269 matches 49% of letters in runs of 4+ (vs <=6% for other passages of the same volume), but noise at ~937 px and absence of a reading_review keep the entry at class 'not read' ('decoded, not read').",
+  "key_file": "key.tsv",
+  "first_break": false,
+  "provenance": "mixed",
   "contribution": [
+   "transcription",
+   "decipherment with ambiguous key",
+   "key extended or corrected",
    "sender or date identified",
    "catalogue correction"
   ],
   "class": "not read",
-  "key": "none",
+  "key": "partial",
   "fraction_read": 0,
   "fraction_read_method": "estimated",
-  "fraction_read_source": "No sign was given a value here.",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "Set to 0 because the letter is not read. 0.993 (1,757/1,769 tokens mapped by decode.py with key.tsv, including 14 nulls, 36 VI/82-extra dictions, 3 ambiguous {a/b}, 9 unmapped) is the share of signs that have a key value, not the share read. Primary-only Italian DP character coverage on lines outside #2520 is 0.607 (1,657/2,729 chars); docs/_check_reading.py scores unspaced decryption_blind.txt at 0.884 clean share (84/95 sentences). Maintainers' review of PR #2990: 49% of letters in decryption_blind.txt fall in matching runs of 4+ with Fachard doc. 269 (against <=6% for other passages of the same volume), too noisy to read without the print.",
   "verification": [
-   "none"
+   "key confirms"
   ],
   "grades": "unknown",
+  "texts": [
+   {
+    "doc": "I-3",
+    "label": "BNCF Carte Machiavelli I/3 (transcription + VI/82 decode)",
+    "language": "it",
+    "transcription": "transcription_blind.txt",
+    "decryption": "decryption_blind.txt",
+    "reading": "reading.md",
+    "translation": "translation_en.md",
+    "state": "decoded, not read",
+    "note": "Frozen transcription (SHA-256 014f9a5ccca8d0533478e50e999568f8a3548823f348e61d5cd0f09273f219cb) decoded deterministically with key.tsv (VI/82 c. 2r/3v). Share of signs with a key value (not share read): 0.993 (1,757/1,769). No reading_review recorded; pending independent review and higher-resolution scans. Transcribed without consulting the print, on the contributor's own record, after earlier work with the print on 131 groups in issue #2520 (147 tokens here: 1r.31-32, 1v.01, sig; 1,622 tokens outside that segment)."
+   }
+  ],
   "gaps": [
    {
-    "item": "alignment of the print with the signs of I/3",
-    "blocker": "no-key-material",
-    "detail": "not attempted; the print is the only plaintext and no key was rebuilt"
+    "item": "full clean sentence-level reading of the first-pass decode",
+    "blocker": "illegible",
+    "detail": "~937 px Internet Culturale JPEG resolution blurs glyph distinctions (notably ‡ scripto vs ŧ po, # d_pp vs ⫽ con, 3 {a/b} doubts, and 9 unmapped rare strokes) alongside VI/82 2-way homophone collisions"
+   },
+   {
+    "item": "independent maintainer reading_review",
+    "blocker": "not-attempted",
+    "detail": "omitted deliberately so the contributor does not self-certify the reading"
+   },
+   {
+    "item": "higher-resolution BNCF scans and attached copy cited by Fachard",
+    "blocker": "needs-physical-access",
+    "detail": "only ~900 px Internet Culturale JPEGs were accessible online"
    }
   ],
   "credits": [
@@ -162,14 +225,29 @@
     "published": true
    },
    {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "BNCF VI/82 c. 2r ('Roma & Francia da scrivere', 8592) and c. 3v ('Da decifrare', 8595), aligned with targets/machiavelli1510v134/key/KEY.tsv (with VI/82-extra dictions tagged in key.tsv).",
+    "date": "1510",
+    "published": true
+   },
+   {
     "who": "kubafracek",
     "role": "verification",
     "note": "Partial image check of 131 groups of I/3 with OpenAI Codex, print known, no person checked: signature signs give Luppius tuus (L distinct from P); par. 19 poterlo / poter più left open; no key value changed.",
     "date": "2026-12-16",
     "source": "issue #2520",
     "published": true
+   },
+   {
+    "who": "kubafracek",
+    "role": "transcription",
+    "note": "Full-letter transcription of I/3 (32+8 cipher lines + clear date + 8-sign signature, frozen SHA-256 014f9a5ccca8d0533478e50e999568f8a3548823f348e61d5cd0f09273f219cb) and deterministic VI/82 decode (AI-assisted with Grok Build; transcribed without consulting the print, on his own record, after earlier work with the print on 131 groups in #2520; 1,622 tokens outside that segment, 147 inside it; no person checked).",
+    "date": "2026-12-21",
+    "source": "PR #2990",
+    "published": true
    }
   ],
-  "notes": "Fachard prints the decipherment. August is editorial. Simonetta attributes I/3 to Giovanni da Poppi and suggests that the cipher signature was written in error."
+  "notes": "Su concessione del Ministero della Cultura / Biblioteca Nazionale Centrale di Firenze — vietata l'ulteriore riproduzione a scopo di lucro. No BNCF images committed. Fachard prints the decipherment; August is editorial; Simonetta attributes I/3 to Giovanni da Poppi and suggests the cipher signature was written in error. PR #2990 supplies a full-letter transcription (frozen before decoding, transcribed without consulting the print on the contributor's own record after earlier work with the print on 131 groups in issue #2520) and an unedited deterministic VI/82 decode (0.993 is the share of signs with a key value, not the share read). Maintainers' review of PR #2990: 49% of letters in decryption_blind.txt match Fachard doc. 269 in runs of 4+ (vs <=6% for other passages of the same volume), too noisy to read without the print."
  }
 }

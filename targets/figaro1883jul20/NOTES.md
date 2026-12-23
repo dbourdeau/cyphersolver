@@ -1,6 +1,6 @@
 # Notes on figaro1883jul20 (Le Figaro, 1883-07-20, Catalogue #5799)
 
-Status: read in part (fraction_read=0.8667; verified against Didier Müller Gallica crop).
+Status: no write-up (read in part from existing decipherment; 13 of 15 cipher words = 86.7%, the printed numbers 30 and 5 open; checked against Müller's crop).
 
 ## Summary
 

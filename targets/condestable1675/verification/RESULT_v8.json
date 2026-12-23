@@ -1,0 +1,64 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v8.json",
+ "name": "condestable1675 C8: key_v4.tsv on the Constable's letter of 27 Mar 1675 (Mss/2414 ff. 135r-136v) against its translation of the time (ff. 137r-138r); PROTOCOL_C7.md",
+ "measured_at": "2026-12-21T00:34:28Z",
+ "manifest": "MANIFEST_v7.sha256",
+ "manifest_sha256": "6059d12101ed4192c92f0304287b80dcb7cee5b295acf4182ffc45fbe9755878",
+ "frozen_files": {
+  "PROTOCOL_v7.json": "1f7f5e91c7ca7b6af17a266839c147eb28a2688e207540b98f2d0cabf19565a6",
+  "PROTOCOL_v8.json": "13de957253d2ee928ea76166ae3fc145957deec3e439bd3e7a4b7f07e8c05116",
+  "PROTOCOL_C7.md": "3d6f1f5ee2b38328dd5c922f5774dbf0098c34004707e80f110bccb752519fd2",
+  "key_v4.tsv": "3b13c48be17207585842fc13b466dff3904b4a1af8cf20f55581aff00332cec8",
+  "key_v5.tsv": "49d85270b9494575eb53a3f3ff5a451d0e48832336b13c7e877fad0719126409",
+  "holdout_v7.txt": "bb5e31b4579a377e83e6414aacba390983fbf9f96d3950ce171cd106cb7712af",
+  "reference_v7.txt": "4a802f86e6ea4a3204c6fe97eb75b2197262a468da438c28aa413ad92c6287d7",
+  "reference_source_v7.txt": "e053bef7dd47d345495c7efa588115c43fe43d6ed2fe4fe83d68b12603e4e714",
+  "heldout_settled_v7.tsv": "fdbc667d83a81bf951fc38b7bcd77763c8907d1c1bafe71e36db6f5f3774b6cb",
+  "decisions_v7.tsv": "fdea6dd5635f9e18dbecd05fb10cb337e72ed1c082e7d149afbf06fa4c14d778",
+  "SETTLE_RULE_0327.md": "2c1eafd6461757f06cda48d286fffbd987ae5f4f2e7f42d5f6cde384fba28168",
+  "NAMING_C7.md": "dd2a18b6afe63cdb938cc687ae3e413dec1e9ec1b0c632f795c283d45e1c4895",
+  "naming/NAMING_RULE_jf.md": "a9634cef7040308010e0d55e8214f40bbfb87b113790525a3e436e0e932843f6",
+  "heldout7_readings/Z_0327_cipher.tsv": "ae58d9572a8a31d031e968605b0e5f4b2e5d7048f07ca9a0d0e6f0bc134f3632",
+  "heldout7_readings/Z_0327_translation.tsv": "d83d9fc31b00de2a89fe61fed9bc817cfa2c175f5bcdf74671bd03b0793fcf88",
+  "heldout7_readings/L_0327_cipher.tsv": "f1a84500c79934c4abfc194a8a1b9ccb65ee0aebc938bf2ef2adf0fc7e38123a"
+ },
+ "git": {
+  "manifest_commit": "d1b0aae294e671f4c03e9bf1e06dc04be8128c74",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v7.sha256.tsr",
+   "time": "2026-12-21T00:34:09Z"
+  },
+  "head_at_measure": "d1b0aae294e671f4c03e9bf1e06dc04be8128c74"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "e49f22a1e63b45781c49d618ff97f37084335996b84708879d14421a9d7088cf"
+ },
+ "python": "3.9.6",
+ "metric": "char",
+ "groups": 1003,
+ "coverage": 0.9212,
+ "score": 0.8123,
+ "controls": {
+  "n": 200,
+  "seed": 16750328,
+  "best": 0.2063,
+  "p95": 0.1724,
+  "mean": 0.1185,
+  "sd": 0.0353,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 19.68,
+ "criterion": {
+  "threshold": 0.7,
+  "margin": 0.3,
+  "bar": 0.7
+ },
+ "verdict": "VALIDATED"
+}

@@ -95,15 +95,16 @@ WHAT IS KNOWN
   Prior-art check: plaintext stated by the author; system unexplained (checked 28 Oct 2026: Cipherbrain post and comments, web search 'Conklin cryptogram')
   Check first: Transcribe the symbols from Schmeh's 1010x1500 photo (or order a scan of the NYPL sheet), align with the Declaration text word by word and check whether symbols are words, abbreviations or a shorthand; if it is a shorthand, drop it (brief excludes shorthand).
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/conklin1925/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/conklin1925/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/conklin1925/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -143,7 +144,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/conklin1925/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+850&amp;target=catalogue+850
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -164,7 +165,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 <p><b>Status and prior art.</b> Plaintext stated by the author (the Declaration of Independence, 1,339 words plus the 56 signers' names) but the system was never explained: 1,636 symbols for about 1,400 words means a word/abbreviation code, not a letter cipher. Schmeh (Cipherbrain, 25 Mar 2018) printed the sheet; the 15 comments identify the author (Conklin) but nobody mapped the symbols. Not on DECODE; not in the repo (known.py: Conklin, Vosiklin, Declaration of Independence).</p>
 <p><b>Outcome so far.</b> Not yet attempted by the project. Prior-art check: plaintext stated by the author; system unexplained (checked 28 Oct 2026: Cipherbrain post and comments, web search 'Conklin cryptogram').</p>
 <p><b>Check first.</b> Transcribe the symbols from Schmeh's 1010x1500 photo (or order a scan of the NYPL sheet), align with the Declaration text word by word and check whether symbols are words, abbreviations or a shorthand; if it is a shorthand, drop it (brief excludes shorthand).</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/conklin1925/NOTES.md" rel="noopener">targets/conklin1925/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/conklin1925" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -187,7 +188,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=8b73d2ac"></script>
+<script src="catalogue-data.js?v=1887d37f"></script>
 <script src="site.js?v=24d6371d"></script>
 </body>
 </html>

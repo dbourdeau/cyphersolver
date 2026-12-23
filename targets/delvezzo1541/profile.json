@@ -1,0 +1,212 @@
+{
+ "schema_version": 1,
+ "target": "delvezzo1541",
+ "title": "Gerolamo del Vezzo to Niccolò Campana, Piacenza, 4 February 1541 (ASF, Mediceo del Principato 349, c. 42r; part of catalogue 2337)",
+ "documents": [
+  {
+   "id": "L3",
+   "read": "read in part",
+   "shelfmark": "ASF, Mediceo del Principato 349, c. 42r",
+   "date": "1541-02-04",
+   "year": 1541,
+   "country": "Italy",
+   "route": "Gerolamo del Vezzo, Piacenza -> Niccolò Campana",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment with the letter."
+   },
+   "length": {
+    "tokens": 84,
+    "distinct": 29,
+    "unit": "code groups",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mdp_carteggio_universale/349/0096_C_042_R.ptif/full/2000,/0/default.jpg",
+    "image_quality": "good",
+    "notes": "All 84 figures compared with the image, 22 Dec 2026 (AI agent, image read first): no difference. Length: cipher signs only, counted by script over transcription.txt, which also holds clear text."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Homophonic number substitution, one or two digits per letter",
+  "symbol_kind": "digits",
+  "distinct_symbols": 29,
+  "digit_groups": {
+   "width": "variable",
+   "separation": "spaces"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true,
+   "max_per_vowel": 4,
+   "max_per_consonant": 1
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "None found (NOTES.md, Prior art). Sibling letters carry decipherments of the time; these letters do not."
+  },
+  "inputs": [
+   "images",
+   "sibling key",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Yassin En Naimi directed the work (issue #3013). No person among the maintainers has checked it.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Google Gemini, Anthropic Claude and OpenAI Codex (the contributor's AI agents)",
+   "Claude Opus 5.6 (Anthropic): image check and this folder"
+  ],
+  "first_date": "2026-12-21",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-11-06",
+   "kind": "literature search",
+   "what": "Catalogue vetting: DECODE, Tomokiyo, Lasry, inventory, Desjardins III and web searched for a decipherment.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "transcription",
+   "what": "The contributor transcribed the cipher from the archive's 2000 px images.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "27 values taken by the contributor from the decipherment of the time between the lines of MdP 358 c. 319r; 75 of 84 figures decode.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "DECODE R6020, seen by the contributor by permission, has the same series and adds 11, 15, 16 and 24.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Shuffle test rerun in the review with another word list: 12 words against at most 8 in 1,000 shuffles.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "reading",
+   "what": "9 of 17 cipher words as the key gives them (8 without R6020).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "All 84 figures read from the image before looking at the contributor's text: no difference. The values of 358 c. 319r seen in place (26 ticked off; the key has 27).",
+   "result": "worked"
+  },
+  {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 81 tokens, 27 types, it-cinquecento order 4: reading -2.238 per letter; Verdict: too short.", "result": "partial"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-22", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 81, "types": 27, "tokens_per_type": 3.0, "score": -2.238, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -2.238; polyphony 0.0; 3 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "27 values come from the decipherment of the time on another letter to the same person (358 c. 319r); four more from a key table (DECODE R6020).",
+  "key_evidence": "No value is taken from this letter; 75 of 84 figures decode with the values of 358 c. 319r alone.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.529,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "9 of 17 cipher words, counted from reading.md; bracketed words are holes. 8 of 17 without the values from R6020 alone.",
+  "verification": ["key confirms", "historical consistency"],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "credits": [
+   {
+    "who": "ennaimi",
+    "date": "2026-12-21",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3013",
+    "role": "solution",
+    "note": "key, reading and translation, with AI agents (Gemini, Claude, Codex); credited as in issue #2706: Yassin En Naimi"
+   },
+   {
+    "who": "ennaimi",
+    "date": "2026-12-21",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3013",
+    "role": "transcription",
+    "note": "from the archive's online images"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "13 and 19 (once each)",
+    "blocker": "workable",
+    "detail": "other letters in this cipher not searched"
+   },
+   {
+    "item": "w06 and w07",
+    "blocker": "workable"
+   },
+   {
+    "item": "frument[o], fan[n]o, fort[e]zza, Mon[s]ignor",
+    "blocker": "too-short",
+    "detail": "letters left out or wrong as written"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "L3",
+    "label": "Del Vezzo to Campana, 4 Feb 1541",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "Text",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "decoded, not read",
+    "read_share": 0.529,
+    "cipher_words": 17,
+    "holes": 8,
+    "cipher_markup": "*",
+    "summary": "About a gathering, probably of grain, at Mirandola, and the model of a new fortress there. Eight of the 17 cipher words are open or corrected."
+   }
+  ]
+ }
+}

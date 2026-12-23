@@ -269,9 +269,10 @@ outreach stays unsent until Daniel gives a direct OK.
   scribe or hand field. The Christie's 1996 catalogue gives "Syria, c. 1450" (via `prior_art_2.md`). Internal dates run
   from the 730s AH to after Safar 760. So Ibn al-Durayhim can be the compiler of the text while this is a later copy.
   The write-up should say "compiler of the text" unless a palaeographic report shows otherwise.
-- **No self-naming, colophon, seal or owner note** in the master set (ff. 1r-106v), flyleaves or covers. One later
-  Persianate note in the right margin of f. 106v (words الشيخ محمد, سنة, a numeral ending 17, اطلع على بعض, الكتاب) is too
-  fragmentary to use and needs a specialist and a better scan.
+- **No self-naming, colophon, seal or early owner note** in the master set (ff. 1r-106v), flyleaves or covers. The later note in
+  the right margin of f. 106v (re-read 22 Dec 2026, awaiting an Arabist's check) is a gift note: a student of Shaykh 'Abd al-Ghani
+  al-Sa'idi received the book from him, year [1]317[?] AH. It says nothing about the compiler
+  (`dossier_checks/provenance_2026-12-22.md`).
 - **The refused vizierate cannot be dated.** The Damascus post is *nazar al-nuzzar* (Safadi also says *wazir al-Sham*).
   No source records anyone offered it and declining it, 740-762; Ibn al-Durayhim is absent from Maqrizi, Ibn Taghribirdi
   and Ibn Kathir. The best-attested abolition of mukus in Damascus is Rabi' II 742 (Ibn Kathir), before his years there.
@@ -345,8 +346,8 @@ moves the estimate (about 91%). Several earlier statements are corrected here.
   was written. Folio order is consistent with time order of composition; the book contains retrospective passages (70r, 86r).
 - **First mention of Amin al-Din** is a bare «امين الدين» on f. 31r l.1; he is «القاضي امين الدين» by f. 37v; Hama appears first
   on 71r. Nothing there dates his appointment.
-- **f. 106v margin note:** a later reader's note naming «الشيخ محمد الحنفي» with a hijri year ending in 17 (hundreds digit
-  unreadable; 1017/1117/1217 look likelier than 717/917, an impression only). Neutral.
+- **f. 106v margin note:** corrected 22 Dec 2026, awaiting an Arabist's check. A gift note by an unnamed student of Shaykh
+  'Abd al-Ghani al-Sa'idi, probably the Homs jurist of that name; year [1]317[?] AH (1899/1900), first digit blotted. Neutral.
 - **Safadi's circle:** the epigram on 100r.8 and 105r.1 appears in Safadi's own *Lawat al-shaki*; his *Alhan al-sawaji'* confirms
   Shihab al-Din al-Mutarjim al-Baghdadi as a member of Safadi's circle and dates Ibn Fadl Allah's return from Syria to Cairo
   to 753 AH. The 39r.10 verse is an old verse to the caliph al-Wathiq with Ibn Fadl Allah's name put in. No LJS 51 verse was
@@ -449,5 +450,5 @@ was started and stopped at Daniel's request before it reported; those leads are 
 Identify Jamal al-Din and his son Sadr al-Din (Durar, Ibn Taghribirdi, Ibn Habib); re-read 60r l.2-4; read 77v and the end of
 84r; the verb before «المترجم» on 5v; whether the Miftah contains the 6r oath; «ناصر الدين سلار» as a personal name; Ibn Habib's
 nisba on the page image; the Escorial 432 page image; *Najm al-dayaji*; images of Istanbul Es'ad Efendi 3558 or the edition's
-plates for a sign-shape comparison; the English vol. 3; a palaeographic opinion on the hand and date of the copy; a specialist
-reading of the f. 106v note. Contact with Yildirim and Aydin stays on hold until Daniel gives a direct OK.
+plates for a sign-shape comparison; the English vol. 3; a palaeographic opinion on the hand and date of the copy; an Arabist's
+check of the f. 106v gift note as re-read on 22 Dec 2026. Contact with Yildirim and Aydin stays on hold until Daniel gives a direct OK.

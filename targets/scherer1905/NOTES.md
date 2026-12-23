@@ -1,6 +1,6 @@
 # "Ring" to Hugo Scherer Jr., 1905: two telegrams in the private code of Hugo Scherer Junior y Cia. (catalogue 10826, 10827)
 
-Status: in progress (review round 21, 21 Dec 2026: taken in from issue #2975; the site page is still to be written)
+Status: read in part (22 Dec 2026: 10827 read from existing decipherment, complete; 10826 decoded, not read, its nine open code words blocked by missing key material)
 
 10827 is read through the contemporary "Translation of Telegrams" filed in another volume of the same fund. 10826 is decoded in
 part, not read: 6 of its 15 code words have a value.
@@ -34,7 +34,10 @@ A private code of the Scherer firm: dictionary words of several languages (Germa
 phrases, names, sums and rates, mixed with clear English, German and Spanish. `key.tsv` has the 42 code words of the two sheets.
 Neighbouring code words have neighbouring values in places (treibjagd "there", treibstock "there are"; raubstaat 4%, raubwolf 5%).
 It is not the Speyer code (`limantour1905`) and not the Hacienda code (`nunez1899`). The issue says the code words come from the Berne
-official vocabulary of 1894; that was not checked here.
+official vocabulary of 1894; that was not checked here, and it would not help: that vocabulary is a list of words allowed in
+telegrams, without meanings, so it could fix spellings but give no value. McNeill's printed code of 1895 (the word index in
+`targets/bunkerhill1899/verification/key_v3.tsv`) uses four of the same words with other meanings: terrontera "In the year 1896",
+kopfputz "Picked up by", singleness "Up again", tarambana "Only worked at the surface". So Scherer's code is not McNeill's.
 
 ## Counts (`scripts/replay.py`)
 
@@ -55,8 +58,8 @@ and are not counted.
 
 ## Remaining gaps
 
-- 10826, nine code words (terrontera, staalboek, stutzbart, spraak, sitzgeld, trucidando, spottname, osteocolla, subumbonal) - blocker:
-  no-key-material; none is on the two sheets, and no decode of 10826 was found. osteocolla stands before "fine" and is probably a
+- 10826, nine code words (terrontera, staalboek, stutzbart, spraak, sitzgeld, trucidando, spottname, osteocolla, subumbonal) - blocker: no-key-material;
+  none is on the two sheets, and no decode of 10826 was found. osteocolla stands before "fine" and is probably a
   fineness, but nothing fixes the figure.
 
 ## Escalation
@@ -64,7 +67,20 @@ and are not counted.
 - [x] siblings: records 1905.9.42, 43, 45 (images 1-3) and 46 and 1906.8.147, 148, 151 and 152 (images 1-3) opened on 21 Dec 2026:
   no decode of 10826.
 - [x] clear-pages: 1906.8.150 is the clear page of 10827; none found for 10826.
-- [x] known-keys: the Speyer tables and the Núñez tables have none of the nine open words.
+- [x] known-keys: the Speyer tables and the Núñez tables have none of the nine open words. Searched again on 22 Dec 2026 in every
+  file of `limantour1905`, `limantour1909`, `nunez1899`, `delallave1911` and `ernestomadero1911` (including the merged Speyer table
+  of 558 words): none. In the rest of the repository only terrontera turns up as a code word, in McNeill's code, with a meaning that does not belong here.
 - [x] print: web search on 21 Dec 2026 (Limantour, Scherer, Speyer, 1905, code): no edition or earlier reading found.
 - [n/a] key-rebuild: nine code words, each occurring once, cannot be fixed from one text.
 - [x] retry: 10826 run again with the full key of 42 words: 6 of 15.
+
+## Transcription doubts
+
+- none: both telegrams are typed and clear. 10826 was compared again with the two CEHM images on 22 Dec 2026 (AI agent): no
+  difference. The struck-out word after TERRONTERA, two or three letters, is overtyped and cannot be read; it is not counted. The
+  three spellings that differ between the form of 10827 and its decode sheet are listed in `key.tsv`.
+
+## Write-up
+
+22 Dec 2026: page `docs/scherer1905.html`. No image is shown: CEHM gives no licence. `scripts/decrypt.py` writes the two decryption
+files.

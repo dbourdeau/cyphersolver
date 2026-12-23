@@ -49,7 +49,7 @@ cipher was then viewed again as a half-frame at 500 px a page (`halves.py`).
 | 261381 | Nederlandene B.44, 1646-59 | 633 | 1-633; every image 400-480 | **row (441)**, key lead (442-444); 444 right deciphered |
 | 261385 | Nederlandene B.46, 1661-63 | 424 | 1-421 | none seen |
 | 261377 | Nederlandene B.41, 1608-34 | 475 | 1-473; every image 425-475 | **row (426-475)**; 181 is clear Dutch |
-| 261291 | Frankrig B.30, 1625-61 | 365 | 1-365 | none seen |
+| 261291 | Frankrig B.30, 1625-61 | 365 | 1-365 | two lines of a sign-and-letter cipher on image 6, left page (Peder Wibe, Paris, Sept 1625), missed in this pass, reported in issue #3050; none other seen |
 | 261292 | Frankrig B.31, Zobel 1627-31 | 366 | every image 1-81, 162-294; 82-161 and 295-365 by 4 | **row (241-242)**, the only cipher seen |
 | 260649 | Kejseren 1551-1625 | 637 | 1-637 | none seen |
 | 260651 | Kejseren 1630-58 | 534 | 1-533; every image 30-44 | **row (36-38)**; Frankfurt relations 1657-58 (357, 381 at full size) deciphered between the lines |

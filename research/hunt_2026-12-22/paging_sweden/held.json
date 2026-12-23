@@ -1,0 +1,41 @@
+[
+ {
+  "title": "Apostilles N:o 30 and 31 to Axel von Fersen, January 1792",
+  "shelfmark": "SE/RA/720807/02/6/V/17 b (AID R0003552), images 9-42",
+  "link": "https://sok.riksarkivet.se/bildvisning/R0003552_00009",
+  "reason": "Each cipher text is followed by its French decipherment; read at the time."
+ },
+ {
+  "title": "Slip '49. reçu le 23 Janv.' on the baron de Breteuil's money",
+  "shelfmark": "SE/RA/720807/02/6/V/17 a (AID R0003551), image 119",
+  "link": "https://sok.riksarkivet.se/bildvisning/R0003551_00119",
+  "reason": "Key word 'adroit' and the reading are written under the cipher."
+ },
+ {
+  "title": "Magnus Stenbock to Princess Ulrika Eleonora, Copenhagen, January-July 1714",
+  "shelfmark": "SE/RA/710003/02/007/d/2/K 255 (AID A0073659), images 168-209",
+  "link": "https://sok.riksarkivet.se/bildvisning/A0073659_00168",
+  "reason": "Interlinear decipherment; already in the project as targets/stenbock1714."
+ },
+ {
+  "title": "Count Claes Julius Ekeblad to Duke Karl of Södermanland, 1767-1768: French letters with passages in a sign cipher",
+  "shelfmark": "SE/RA/710003/03/010/K 367 (AID A0073762; K number inferred from neighbouring volumes), images 223, 226-228, 230, 233-235, 237-238, 245-246, 250, 253, 256, 268-269",
+  "link": "https://sok.riksarkivet.se/bildvisning/A0073762_00228",
+  "reason": "The key in the volume reads it. Image 256 (Strasbourg, December 1767) has the reading written under the signs: 'je suis sur des epines touchant ce que j[...]heur de vous ecrire monseigneur [...] je crains que vous n'interpretiés mal mon hardi[...]'. One sign for one letter. A slip on image 195 says the cipher is solved in the duke's letters to Ekeblad in Kungliga biblioteket.",
+  "reading": "Apostille of 16 March 1767 (image 228), lines 1-4, read here with values from image 256, spelling as written and doubtful places in brackets: 'comme on ni[g]nor point que c'est par Lin[ck] que votre altesse resoit mes letres puis que la premiere qui a ete perdu[...] crois qu'il seroit prudant de l'en [avertir]'. Opening of image 250: 'pour vous mais plus je song[e] plus je sent la nessesite que vous av[...]'. The other passages are bare and were not read here; no decipherment stands beside them. No edition or literature search was made."
+ },
+ {
+  "title": "Fersen papers: 'N° 6. - 1', extracts of the dispatches of the Swedish envoy at Berlin (Carisien) of 21, 24 and 28 January 1792, in a French digit code",
+  "shelfmark": "SE/RA/720807/02/6/V/17 a (AID R0003551), images 301-304; clear copy in SE/RA/720807/02/6/V/17 b (AID R0003552), images 42-46",
+  "link": "https://sok.riksarkivet.se/bildvisning/R0003551_00301",
+  "link_clear_text": "https://sok.riksarkivet.se/bildvisning/R0003552_00042",
+  "reason": "Read at the time: the full clear text of these sheets is in the next volume under the same number. Moved from ready.json by the second reader, 22 Dec 2026.",
+  "key": "Mostly four-figure groups for words, syllables and letters, with homophones. Partial key rebuilt by alignment: n6_key_partial.tsv (34 firm groups of 553 aligned). Examples: 1478 les, 2230 que, 2508 par, 5968 une, 5988 ce, 8266 et, 2314 ici, 4368 se, 9172 l, 9174 qui, 4319 votre, 2383 prussienne.",
+  "reading": "n6_clear_text.txt. Opens (sheet 2/): '... un Courier pour Paris avec le resultat de ses conferences, il a rendu compte egalement du mauvais accueil qu'on lui fait ici à la Cour'; ends: 'qu'il a reçu ordre de faire part ici du decret du 14, mais discoursivement, et non pas d'une maniere officielle.' Ségur's mission in Berlin, talks with Schulenburg and Prince Reuss, the emissary Jarri.",
+  "gaps": "The cipher of the opening of 21 January (sheet 1/) is not on images 301-304; its clear text is in the copy. The decipherer left two blanks in the clear copy. The transcription was read once. Single-occurrence values in the alignment are not reliable and are left out of the key file.",
+  "evidence": "Clear copy found by the second reader in the next volume, SE/RA/720807/02/6/V/17 b (R0003552), images 42 right to 46, headed 'N° 6. 1' in the same blue hand: extracts of dispatches of 21, 24 and 28 January 1792. Tests on the full transcription (8,182 digits, 2,056 segments, nearly all of four figures): (1) the three paragraphs of the cipher match the end of 21 January and the whole of 24 and 28 January; words and groups that recur at the same relative place score 168.6 on paragraphs 2 and 3, against 53.9-70.2 for the text rotated and 62.1 for the two texts exchanged. (2) A key aligned on paragraphs 2 and 3 only was applied to paragraph 1, which had not been used: 443 of its 533 four-figure groups (83%) occur in paragraphs 2-3; 81 of the 533 (15%) have a firm value, 75 of these of two letters or more, and 65 of the 75 fall within 2% of the place of that word in the clear text, against a mean of 12.2 and a maximum of 28 in 2,000 shuffled assignments.",
+  "date": "21, 24 and 28 January 1792 (not December 1791)",
+  "print": "Klinckowström II, no. CXLII, pp. 163-165, prints a paragraph of the 24 January extract ('Le comte de Schoulembourg, avec lequel j'eus l'occasion de m'entretenir hier ...') as an apostille of 6 February 1792 from Gustav III to Fersen, headed as a dispatch of Carisien from Berlin. Carisien's name and the sender of the sheets rest on this. Keyword searches of that volume's OCR found no more of it. Söderhjelm, Farnsworth and Evelyn were not checked.",
+  "related": "Apostille N:o 31 uses the same code: in its opening groups (4589 7843 5767 2130 5633 1200 2508 2572 2257) the key gives 1200 fait, 2508 par, 2257 empereur, and its clear text opens 'Apperçu, relatif à l'Office fait par l'Empereur'. Apostilles 30 and 31 were not transcribed in full. Catalogue 1128 (Gustav III to Fersen, 28 Feb 1792, original not located) may be in this code; untested."
+ }
+]

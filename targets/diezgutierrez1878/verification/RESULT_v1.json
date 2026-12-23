@@ -1,0 +1,51 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "diezgutierrez1878 T1 (p-56..57, 13 July 1878, folio 44)",
+ "measured_at": "2026-12-22T13:47:46Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "7d9516d8b87114da2d4031cf3a514d366cfe026649313c634d504419a71f8197",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "7595e43355f18b5b259ff242a3f26f82586211c2ea1d763cc8b0337b2d95f9b4",
+  "key_v1.tsv": "b14edf9da73924c1e614b648724a2cae2060a46d8a53f208379889b63b9bb81c",
+  "holdout_v1.txt": "770dc17f79fa2b9e5ed582a7817d91cc640d492a25459ec2df1aaa15b8992ce0",
+  "lexicon_es_v1.txt": "669fd25b7ba42abfd863e0c424f935c6e6ddd7d4d86ea07cca90ca0c11f8dd5a"
+ },
+ "git": {
+  "manifest_commit": "da0e0885befc98fe79499a120be632f648bcc3a9",
+  "manifest_commit_on_remote": [
+   "fork/diezgutierrez1878"
+  ],
+  "issue_comment": null,
+  "rfc3161": null,
+  "head_at_measure": "da0e0885befc98fe79499a120be632f648bcc3a9"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "e49f22a1e63b45781c49d618ff97f37084335996b84708879d14421a9d7088cf"
+ },
+ "python": "3.15.2",
+ "metric": "lex",
+ "groups": 279,
+ "coverage": 0.9283,
+ "score": 0.4247,
+ "controls": {
+  "n": 200,
+  "seed": 18780713,
+  "best": 0.1544,
+  "p95": 0.1042,
+  "mean": 0.0492,
+  "sd": 0.0294,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 12.78,
+ "criterion": {
+  "threshold": 0.55,
+  "margin": 0.25,
+  "bar": 0.55
+ },
+ "verdict": "NOT VALIDATED"
+}
