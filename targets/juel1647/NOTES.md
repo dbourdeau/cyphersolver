@@ -5,6 +5,13 @@ signs or the readings. An independent AI language-model agent that took no part 
 (it copied the cipher signs of pp. 5 and 115 from its own crops before opening the transcriptions); the changes made
 after that review are listed under "Changes after the independent review".
 
+**23 Dec 2026: the 8-64 cipher has three tables, and 8-13 and 62-64 are index numbers, not nulls** (Brice Dudout, with Claude Opus 5.6 agents).
+Found on glossed letters of the Danish commissioners at Christianopel, March-April 1645, already read at the time, in the same cipher; see
+`christianopel_1645/README.md` for the key, the tests (first one inconclusive, second one passed: 0.9158 against 0.2551) and the limits.
+Applied to p. 5, it reads "krigsrad", "gierne", "til" and "tilsagn", which were open (`reading_chancellor_v2.md`). Count of p. 5: 21 of 37 (king 3 of 7,
+chancellor 18 of 26 words, 4 codes as holes), was 17 of 37; with p. 6 (5 of 7) the target stands at **26 of 44 = 59.1%**, still read in part.
+The "System" section below, `key.tsv`, `key_frozen.tsv` and `validation.tsv` describe the single table of 12 November and are kept as they were.
+
 Read in part, 12 Nov 2026 (PR #457, integrated the same day; written up on the site as juel1647.html): the chancellor
 entry (p. 5) and the short run to the King above it are read in part with the 8-64 table; the p. 6 entry to Hannibal
 Sehested was deciphered in part on 22 Dec 2026 with his own key, found in the archive (see "p. 6"). **The p. 115 entry to Peder Vibe is not in this key**: it is in Peder Vibe's old cipher and was

@@ -114,7 +114,7 @@
    "homophonic",
    "nomenclator"
   ],
-  "summary": "Danish. 8-64 set: a homophonic table in four runs (14-27 k..y up, 28-37 k..a down, 38-49 a..m up, 50-61 z..n down), so most letters have two numbers; 8, 9, 10, 62, 63, 64 are nulls, mostly between words (63 and 64 also inside words); three-digit numbers are a nomenclator. The p. 6 set (3-32, with 86 and 208) is another cipher, Hannibal Sehested's own: three number alphabets 1-23, chosen by index numbers 24-32, and a list from 33 (archival key, unit 260610). (The p. 115 entry is in another system, Peder Vibe's old cipher, and moved to vibejuel1649.)",
+  "summary": "Danish. 8-64 set: three alphabets of numbers, chosen by index numbers: 8, 9, 10 table I (14-37), 11, 12, 13 table II (14-39), 62, 63, 64 table III (38-61); the index numbers were taken for nulls until 23 Dec 2026. Numbers above 64 are a nomenclator. The p. 6 set (3-32, with 86 and 208) is another cipher, Hannibal Sehested's own: three number alphabets 1-23, chosen by index numbers 24-32, and a list from 33 (archival key, unit 260610). (The p. 115 entry is in another system, Peder Vibe's old cipher, and moved to vibejuel1649.)",
   "symbol_kind": "digits",
   "digit_groups": {
    "width": "1-3",
@@ -131,11 +131,11 @@
    "present": true
   },
   "nulls": {
-   "present": true
+   "present": false
   },
   "key_order": "partly alphabetical",
   "word_division": "separator symbol",
-  "notes": "Open in the 8-64 table: 11, 12, 13 (no gloss); 50 stands where s is needed once, in a doubtful group (50|56) where the run gives z; in the build glosses 19 = t, 20 = s, 24 = o where the run would give p, q, u. The four runs are alphabetical, two upward and two downward. distinct_symbols counts the 59 different numbers of the king and chancellor transcriptions (53 of them 8-64, 6 three-digit codes), not the six unidentified signs."
+  "notes": "Tables from glossed letters of 1645 (christianopel_1645/): 60 values glossed, 13 filled from the regular run, 38 in table II open. distinct_symbols counts the 59 different numbers of the king and chancellor transcriptions of 12 Nov 2026 (53 of them 8-64, 6 three-digit codes), not the six unidentified signs."
  },
  "conditions": {
   "prior_solution": {
@@ -158,10 +158,11 @@
   ],
   "models": [
    "AI language-model agents (WAINUT), viewing the images",
-   "Claude Opus 5.6 and Claude Sonnet (Anthropic), agents run by Brice Dudout (p. 6: archival key of unit 260610, blind transcription, measurement, reading, 22 Dec 2026)"
+   "Claude Opus 5.6 and Claude Sonnet (Anthropic), agents run by Brice Dudout (p. 6: archival key of unit 260610, blind transcription, measurement, reading, 22 Dec 2026)",
+   "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout (three-table key from the letters of 1645, blind copies, tests, second reading of p. 5, 23 Dec 2026)"
   ],
   "first_date": "2026-11-12",
-  "last_date": "2026-12-22"
+  "last_date": "2026-12-23"
  },
  "solution": [
   {
@@ -264,6 +265,36 @@
    "kind": "transcription",
    "what": "p. 6 looked at again on image 6 at full size, after the measurement, with a blind copy by a fresh AI agent: the second 12 is a 2, so 'urangel' needs no repair; 'bb' and 'bo' can be 66 and 60, which have fitting entries in the key; clear words completed. The key was not changed and the measurement not repeated.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "key from source",
+   "what": "Glossed letters of the Danish commissioners at Christianopel, March-April 1645 (unit 261575, images 7-22): same cipher; 8-13 and 62-64 are index numbers that choose one of three alphabets. Key frozen (christianopel_1645/key_1645_frozen.tsv).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Images 26 and 28, held out by image number and copied blind: 0.9375 against 0.2917 for the best of 5000 shuffled keys, but on 48 letters, under the 60 fixed in advance: inconclusive.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Second test, rule hashed after the first and before the copy, key unchanged: Juel's glossed letters of 1648-53 (images 117-119, 121, 134), copied blind: 0.9158 on 99 letters against 0.2551 for the best of 5000 shuffled keys. The single table of 12 Nov gives 0.8469.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "what": "p. 5 to the chancellor read again with the three tables: 18 of 26 cipher words verbatim (was 14). One figure and one clear word corrected on image 5 with the key known.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -282,14 +313,14 @@
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Table rebuilt from the interlinear glosses of the time on Juel's own letters of 1648 (unit 261575, images 117, 121), frozen and tested on the glossed letter of image 118, then applied to the p. 5 passages of the 1647 register. The p. 6 passage is in another cipher and was decoded with the addressee's key of the period, found in the archive (see parts).",
+  "method_basis": "Three tables rebuilt from the interlinear glosses of the time on letters of the Danish commissioners at Christianopel, 1645 (unit 261575), frozen, and tested on Juel's glossed letters of 1648-53, then applied to the p. 5 passages of the 1647 register. A first single table (12 Nov 2026) came from Juel's letters of 1648. The p. 6 passage is in another cipher and was decoded with the addressee's key of the period, found in the archive (see parts).",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.5,
+  "fraction_read": 0.591,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Strict count, 22 Dec 2026: p. 5 17 of 37 (12 Nov 2026, codes as holes) plus p. 6 5 of 7 (three words, and the codes 86 and 208 from the key's own list; 66 and 60 are probable and count as holes) = 22 of 44. Before: Strict count by the README read bar (integration check, 12 Nov 2026), p. 5 only: 17 cipher words read verbatim (king 3, chancellor 14) of 29 words plus 8 nomenclator code tokens counted as holes = 17 of 37. On the 29 cipher words alone 0.586. The contributor's 0.6 ('estimated', all four passages including p. 115, codes not counted) is theirs.",
+  "fraction_read_source": "Strict count, 23 Dec 2026: p. 5 21 of 37 (king 3 of 7; chancellor 18 of 26 words, 4 codes as holes) plus p. 6 5 of 7 = 26 of 44. Before (22 Dec 2026): 22 of 44. Strict count, 22 Dec 2026: p. 5 17 of 37 (12 Nov 2026, codes as holes) plus p. 6 5 of 7 (three words, and the codes 86 and 208 from the key's own list; 66 and 60 are probable and count as holes) = 22 of 44. Before: Strict count by the README read bar (integration check, 12 Nov 2026), p. 5 only: 17 cipher words read verbatim (king 3, chancellor 14) of 29 words plus 8 nomenclator code tokens counted as holes = 17 of 37. On the 29 cipher words alone 0.586. The contributor's 0.6 ('estimated', all four passages including p. 115, codes not counted) is theirs.",
   "verification": [
    "contemporary decipherment",
    "matched control",
@@ -328,6 +359,12 @@
     "role": "key or decipherment used",
     "note": "Hannibal Sehested's key in the Danish chancery's key register, Rigsarkivet unit 260610, images 181 ff. (p. 6 only)",
     "date": "undated"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "glossed letters of 1645 (unit 261575, images 7-28): three-table key and its tests; p. 5 read again; the work was done by Brice Dudout's AI agents",
+    "date": "2026-12-23"
    }
   ],
   "texts": [
@@ -353,21 +390,21 @@
    {
     "doc": "chancellor",
     "label": "p. 5 entry No. 4, to the chancellor, 20 Nov 1647",
-    "transcription": "transcription_chancellor.txt",
-    "decryption": "decryption_chancellor.txt",
-    "reading": "reading_chancellor.md",
-    "translation": "translation_chancellor.md",
+    "transcription": "transcription_chancellor_v2.txt",
+    "decryption": "decryption_chancellor_three_tables.txt",
+    "reading": "reading_chancellor_v2.md",
+    "translation": "translation_chancellor_v2.md",
     "language": "da",
     "state": "read in part",
-    "summary": "A strong [war] council is held; they would gladly have 124 as general in 158; he could [...] become General of the Realm (Rigens Feltherre); something with Sparre and [quarters] in Holstein.",
-    "note": "26 cipher words: 14 verbatim (53.8%), 4 with a marked repair, 3 guesses, 5 holes; four codes (123, 124, 129, 158) and six signs open. The first two sentences hold; the last two are mostly holes. Checker clean share 0.571 on the plain reading, 0.308 on the reading file (below its 0.45 line).",
+    "summary": "A strong council of war is held; they would gladly have 124 as general in 158; if he could get a promise to become Marshal of the Realm (Rigens Feltherre), it would happen; something with Sparre and quarters in Holstein.",
+    "note": "26 cipher words: 18 verbatim (69.2%), 4 with a marked repair, 1 guess, 3 holes; four codes (123, 124, 129, 158) and six signs open. The first two sentences hold; the last two do not.",
     "reading_review": {
      "grade": "B",
      "by": "independent AI language-model agent (blind review)",
      "date": "2026-11-12",
-     "note": "Two of the four sentences hold as Danish (a strong war council is held and they would gladly have 124 as general in 158; he could become Rigens Feltherre); the last two cipher stretches are holes. Read in part is defensible here, not more."
+     "note": "Review of version 1 (12 Nov 2026); version 2 has not been reviewed. Two of the four sentences hold as Danish (a strong war council is held and they would gladly have 124 as general in 158; he could become Rigens Feltherre); the last two cipher stretches are holes. Read in part is defensible here, not more."
     },
-    "read_share": 0.538
+    "read_share": 0.692
    },
    {
     "doc": "hsehested",
@@ -383,26 +420,28 @@
     "read_share": 0.714,
     "cipher_words": 7,
     "holes": 2,
-    "reading_review": {"grade": "B", "by": "PR review of #3063 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Three name words (general, Wrangel, Torstenson) and two codes are sure and fit the clear Danish around them; the sentence makes sense. Codes 66 and 60 are probable and count as holes. The image was not opened in this review (the archive server did not answer)."}
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3063 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Three name words (general, Wrangel, Torstenson) and two codes are sure and fit the clear Danish around them; the sentence makes sense. Codes 66 and 60 are probable and count as holes. The image was not opened in this review (the archive server did not answer)."
+    }
    }
   ],
   "key_file": [
+   "christianopel_1645/key_1645_frozen.tsv",
    "key.tsv",
    "key_frozen.tsv"
   ],
   "gaps": [
-   {
-    "item": "11, 12, 13 in the 8-64 table",
-    "blocker": "no-key-material",
-    "detail": "No gloss in images 117-121; they stand in two p. 5 runs that do not read and in the repair giern{[11]c/e}."
-   },
    {
     "item": "50 in 'sterk' (p. 5, line 2, 50|56)",
     "blocker": "illegible",
     "detail": "A flourish crosses the digit; read as 56 the word is verbatim, as 50 it decodes z."
    },
    {
-    "item": "The last two sentences of the chancellor entry ('trgese', 'quartg[11]bb', 'fyle', 'forlagrdit aggrop')",
+    "item": "The last two sentences of the chancellor entry ('qe', 'fyle', 'forlagrdit aggrop')",
     "blocker": "illegible",
     "detail": "Copyist errors or unclear figures; the original letter of 20 Nov 1647 is not among images 115-135 of unit 261575."
    },
@@ -428,7 +467,7 @@
     "records": "king, chancellor",
     "method": "key recovered based on adjacent plaintext",
     "extent": "partial",
-    "basis": "Table rebuilt from the glosses of the time on Juel's letters of 1648 and tested on a held-out glossed letter."
+    "basis": "Three tables rebuilt from the glosses of the time on letters of 1645 and tested on Juel's glossed letters of 1648-53."
    },
    {
     "label": "p. 6, to Hannibal Sehested",

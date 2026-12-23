@@ -14,6 +14,9 @@ targets/kasuga1904/test-frozen/** -text -whitespace
 targets/kasuga1904/test-1899/** -text -whitespace
 targets/kasuga1904/verification/added/*.t* -whitespace
 
+# juel1647: hashed blind copies and measurements of the 1645 letters have rows ending in a tab or a space
+targets/juel1647/christianopel_1645/** -whitespace
+
 # hashed:start (tools/frozen_attributes.py --write; do not edit by hand)
 lang/* -text
 lang/lexicons/* -text
@@ -583,6 +586,11 @@ targets/juanmanuel1521/records/round2/* -text
 targets/juanmanuel1521/records/round2/tests/* -text
 targets/juanmanuel1521/records/verification/* -text
 targets/juanmanuel1521/records/verification/tests/* -text
+targets/juel1647/christianopel_1645/* -text
+targets/juel1647/christianopel_1645/copies/* -text
+targets/juel1647/christianopel_1645/measure/* -text
+targets/juel1647/christianopel_1645/protocol/* -text
+targets/juel1647/christianopel_1645/tools/* -text
 targets/kain1915/verification/* -text
 targets/kain1915/verification/earlier_plan/* -text
 targets/kaliningrad/contributor_craigvg/heldout/* -text
