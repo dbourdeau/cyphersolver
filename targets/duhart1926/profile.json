@@ -103,7 +103,7 @@
    "exists": "partial",
    "found": "before attempt",
    "used": true,
-   "where": "The CEHM records summarise the letters and name some of the people in square brackets. No published reading found on 23 Dec 2026; DECODE, HCPortal, Cryptiana and Narváez's book of 2019 were not checked."
+   "where": "The CEHM records summarise the letters and name some of the people in square brackets. No published reading found on 23 Dec 2026; No record in the public DECODE list, nothing on the Cryptiana index and unsolved page. HCPortal and Narváez's book of 2019 were not checked."
   },
   "inputs": [
    "images",
@@ -156,6 +156,12 @@
   },
   "provenance": "mixed",
   "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "The shelfmarks are in research/latam_mexico/cehm_hits.json (commit bcb9a67c326): DCXXI.13.1259.2 l. 3189, 14.1412.2 l. 3219. Not in the catalogue (entry 1445 lists other letters of the fonds) nor in research/leads.json.",
+    "date": "2026-10-28"
+   },
    {
     "who": "dudout",
     "role": "transcription",
