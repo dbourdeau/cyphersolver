@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "cat11288",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.665, part 3, PDF p. 34",
       "date": "1920-12-15",
       "year": 1920,
@@ -74,7 +74,7 @@
     {
       "date": "2026-12-23",
       "kind": "sibling key",
-      "what": "Deciphered 84 cipher units via Kaspij 1920 2-digit Russian substitution cipher (targets/kaspij1920), reproducing 6/15 exact words (40.00%).",
+      "what": "Deciphered 84 cipher units via Kaspij 1920 2-digit Russian substitution cipher (targets/kaspij1920), reproducing 5/15 exact words (33.33%) with the published table.",
       "result": "worked",
       "technique": [
         "key-structure hypothesis"
@@ -118,7 +118,7 @@
       "key.json"
     ],
     "method": "read with known key",
-    "method_basis": "Applied Kaspij 1920 2-digit Russian substitution cipher (targets/kaspij1920) to 34 groups (84 units), reproducing 6 of 15 cipher words literally (40.00%, 0.0% unmarked differences).",
+    "method_basis": "Applied Kaspij 1920 2-digit Russian substitution cipher (targets/kaspij1920) to 34 groups (84 units), reproducing 5 of 15 cipher words literally (33.33%, 0.0% unmarked differences).",
     "contribution": [
       "transcription",
       "sender or date identified"
@@ -133,7 +133,7 @@
     "validation": {
       "date": "2026-12-23",
       "verdict": "pass",
-      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (6/15 exact words = 40.0%, 0.0% unmarked, reproduces), docs/_check_reading.py, and two 5,000-trial controls in control.py (z = 8.72 / 4.37, 0/5000 exceedances)."
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (5/15 exact words = 33.3%, 0.0% unmarked, reproduces), docs/_check_reading.py, and two 5,000-trial controls in control.py (z = 8.72 / 4.37, 0/5000 exceedances)."
     },
     "fraction_read": 0.333333,
     "fraction_read_unit": "words",

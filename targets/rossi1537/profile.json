@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "target": "rossi1537",
-  "title": "Pier Maria Rossi di San Secondo to Ferrante Gonzaga, San Secondo, 4 and 8 Nov 1537 (Biblioteca Estense, Campori R cc. 31-34; catalogue 1564, the Rossi letters): read in part",
+  "title": "Pier Maria Rossi di San Secondo to Ferrante Gonzaga, San Secondo, 4 and 8 Nov 1537 (Biblioteca Estense, Campori R cc. 31-34; catalogue 1564, the Rossi letters): read",
   "documents": [
     {
       "id": "A",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera R, Rossi (conte di San Secondo), cc. 31-32",
       "date": "4 Nov 1537",
       "year": 1537,
@@ -40,7 +40,7 @@
     },
     {
       "id": "B",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera R, Rossi (conte di San Secondo), cc. 33-34",
       "date": "8 Nov 1537",
       "year": 1537,
@@ -347,7 +347,7 @@
       "verdict": "underdetermined",
       "notes": "claimed per-occurrence score -2.147; polyphony 0.058; 73 unread tokens left out; annealer on the real text from random keys reached -2.323"
     },
-    "class": "read in part",
+    "class": "read",
     "key": "partial",
     "method": "key recovered from ciphertext-only",
     "method_basis": "An annealer with Italian quadgrams on the frozen first transcription gave continuous Italian without any crib; the leaves carry no decipherment. The key was then completed by reading.",
@@ -457,15 +457,12 @@
         "reading": "reading_A.md",
         "translation": "translation_A.md",
         "language": "it",
-        "state": "read in part",
+        "state": "read",
+        "cipher_words": 364,
+        "holes": 12,
         "read_share": 0.967,
         "summary": "Written after supper and, the count says, a good deal of wine. He mocks an Imperial commander he calls Astolfo, who had announced all over Italy that he would fight the French and has instead retreated twenty miles, with forty to follow. Cesare Pallavicino has ridden to the Marquis to see the retreat. He recalls a departure from Genoa the December before, and excuses his free speech by the wine and by not having to deal with Covos.",
-        "reading_review": {
-          "grade": "B",
-          "by": "the integration reader (a Claude model, 12 Nov 2026): a model reading, not a person; it replaces the contributor's own entry and is not independent of the model-assisted work",
-          "date": "2026-11-12",
-          "note": "Read as sentences against the translation. The letter runs as connected, jocular Italian in the writer's north-Italian spelling; the verso is close to clean. The recto has the holes: two unread groups in one sentence (L08), an unread name (L17), an unread phrase (L21), and several words whose letters are read but whose sense is doubtful ('verna fra', 'com a vano', 'tale voche')."
-        },
+        "reading_review": {"grade": "A", "by": "PR review of #3275 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read reading_A.md as Italian sentences against translation_A.md after the check of 23 Dec 2026: connected, jocular Italian on both pages; the retreat of twenty miles, the forty to come and the excuse of the wine all follow. The holes are twelve words in 364: one sentence of L08 has an unread group, com'a vano (L06) has clear letters but doubtful sense, and a name in V03 is open. The class rests on readings of the image by AI models; no person has read the whole letter on the image."},
         "note": "read_share 0.967 is the count of the README word rule on reading_A.md after the check on screenshots of 23 Dec 2026: 352 words read and 12 holes, 364 in all. Before it: 0.954, our count after the 14 Dec 2026 sign corrections of PR #2318 (349 words read and 17 holes, 366 in all; 0.937 = 344 of 367 before; the five closed words vernaza, voce, capi, campo and Vicencio rest on one blind reader, the submitter, so this is not a confirmed pass of the 95% bar); before the corrections the count was 344 words read and 23 holes, 367 in all, and holes are counted so: unread groups, doubtful words and every word with a supplied letter count as holes. By cipher units letter A is 92.19% (blind d/t) to 94.42% (non-blind d/t). transcription_blind.txt is the blind second transcription of both letters, in its own sign names (transcription_blind_signs.tsv)."
       },
       {
@@ -479,21 +476,17 @@
         "reading": "reading_B.md",
         "translation": "translation_B.md",
         "language": "it",
-        "state": "read in part",
+        "state": "read",
+        "cipher_words": 164,
+        "holes": 6,
         "read_share": 0.963,
         "summary": "Four days later. The second retreat of 'this coward Astolfo' was forty miles as foretold, with twelve guns lost; Pinerolo and Turin are relieved; there is no money. Men from Mirandola have raided the Cremonese and sacked Piadena and another place. He breaks off to keep company with 'your prince of Luzara', who must be put to bed after supper.",
-        "reading_review": {
-          "grade": "A",
-          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
-          "reader_kind": "model",
-          "date": "2026-12-03",
-          "note": "Re-read reading_B.md as Italian sentences after the plate a edits of PR #995, against translation_B.md: coherent throughout (Astolfo's second retreat of forty miles, the twelve guns lost, Pinerolo and Turin relieved, no money, the Mirandola raid on the Cremonese, the evening with the prince of Luzara); 'non mi lassa viver di com[...]gie' now reads up to the lost sign. Holes: '[?uarli] [?meglio] la [?comodità]' (valli, contradicted by the plate's z, withdrawn; the clause is not understood), the place after 'Castel', [?vedeti], one unread sign after 'aciò' and three supplied letters. Replaces the integration reader's review of 12 Nov 2026 (grade A). Images not seen by the reviewer."
-        },
+        "reading_review": {"grade": "A", "by": "PR review of #3275 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read reading_B.md as Italian sentences against translation_B.md after the check of 23 Dec 2026: coherent throughout; 'per levarli [?meglio] la comodità' and 'vedeti che principii' now give sense. The struck-out P after aciò (B07) was seen on the Estense image. Six holes in 164 words, among them the place after Castel. No person has read the whole letter on the image."},
         "note": "read_share 0.963 is the count of the README word rule on reading_B.md after the check on screenshots of 23 Dec 2026: 158 words read and 6 holes, 164 in all. Before it: 0.945, 156 words read and 9 holes, 165 in all, after levarli (22 Dec 2026, one blind model reader); 156 of 166 = 0.940 after the plate of 25 Nov 2026, 154 of 166 = 0.928 before. By cipher units letter B is 94.97% (blind d/t) to 95.89% (non-blind d/t)."
       }
     ],
     "key_file": "key.tsv",
-    "notes": "Filed as read in part: 0.966 of the two letters by the README word rule (510 of 528: A 0.967, B 0.963, after the check on screenshots of 23 Dec 2026). Both are over the 95% bar, but on blind readings by a model, not by a person, so the class is left as it was, for the maintainers to judge; by cipher units 93.07% with d and t from the blind shape test and 94.89% with the non-blind look (the contributor's). The d/t point is the main limit: one code for two shapes, the blind test tells them apart about four times in five, so the reading chooses d or t from context. The statistical test (docs/_validate.py) is 'underdetermined': an annealer started from a random key on the real ciphertext reaches -2.323 per letter against -2.330 for the reading, so the letter model cannot tell the reading from a fitted key; shuffled-key and null controls are the contributor's own. Order of events (first transcription frozen before decoding) is by the contributor's record; the RFC 3161 imprints and stamped files agree with it. The repository's checker scripts were not run by the contributor.",
+    "notes": "Read (since the review of PR #3275, 23 Dec 2026): 0.966 of the two letters by the README word rule (510 of 528: A 0.967, B 0.963, after the check on screenshots of 23 Dec 2026). Both are over the 95% bar, on blind readings by AI models, not by a person. By cipher units 93.07% with d and t from the blind shape test and 94.89% with the non-blind look (the contributor's). The d/t point is the main limit: one code for two shapes, the blind test tells them apart about four times in five, so the reading chooses d or t from context. The statistical test (docs/_validate.py) is 'underdetermined': an annealer started from a random key on the real ciphertext reaches -2.323 per letter against -2.330 for the reading, so the letter model cannot tell the reading from a fitted key; shuffled-key and null controls are the contributor's own. Order of events (first transcription frozen before decoding) is by the contributor's record; the RFC 3161 imprints and stamped files agree with it. The repository's checker scripts were not run by the contributor.",
     "sign_check": [
       {
         "date": "2026-11-25",

@@ -1,9 +1,12 @@
 # canales1878: Servando Canales to the Ministry of War, Camargo and Matamoros, April-July 1878 (catalogue 11485)
 
-**State: decoded, not read (no reading_review yet).** Six cipher telegrams of General Servando Canales are decoded with
-every slip marked: 177 of 215 cipher words sure (82.3%), 34 probable, 4 holes. Two of the six have a decipherment of the
+Status: in progress. Read in part: 187 of 215 cipher words (87.0%). The Canales telegrams of exp. 9925 are still to be tried with this key.
+
+Six cipher telegrams of General Servando Canales are decoded with
+every slip marked: by the key alone 177 of 215 cipher words sure (82.3%), 34 probable, 4 holes. Two of the six have a decipherment of the
 time in the same file (14 June and 21 June). The pre-registered held-out test **failed its absolute bar** (0.811 < 0.85)
-while clearing the margin over shuffled keys (+0.39). No person has read the texts.
+while clearing the margin over shuffled keys (+0.39). The readings were graded in the review of PR 3082 by an AI model
+(`reading_review` in profile.json); no person has read the texts.
 
 ## The documents
 
@@ -146,7 +149,9 @@ Sure + probable 98.1%. The counts before 23 December were 163, 44 and 6 of 213, 
 two of them apart from the figures. In S14 we had counted two sure words too many (one is the supplied *a* before *su
 convinaciones*), and *darte* there reads with no change. In S46 we had counted one sure word as probable. On p. 42 a person
 had compared doubtful figures with samples of the same hand, no values shown (`review_sheet.tsv`, 22 Dec 2026): 47 twice,
-and 98, 68 and 64 confirmed as written. All texts stay *decoded, not read* until another reader records a reading_review.
+and 98, 68 and 64 confirmed as written. The review of PR 3082 (23 Dec 2026, an AI model) graded
+the six readings. The telegrams of 14 and 21 June count as read, because the decipherment of the time gives their words (38 of 39 and 26 of 26); the other
+four are read in part (123 of 150).
 
 ## Content
 
@@ -156,8 +161,24 @@ Reynosa), Canales's lack of money to pay his troops (fiscal year, inspector Cort
 formal attack, but no post will be lost without bloodshed; he has told the consul at Brownsville to inform Zamacona in
 Washington.
 
-## Still open
+## Remaining gaps
 
-- Four runs not read: "edocoaoln" (A), "oti" and "64 5 7" (S14), "uae" (S29). The figures are as written on the scan, so
+- Four runs, "edocoaoln" (A), "oti" and "64 5 7" (S14), "uae" (S29) - blocker: workable; the figures are as written on the scan, so
   they are slips of the clerk; a second reader may see the word.
-- Other Canales telegrams in exp. 9925 (PDF p. 2-4, 15-16, 25, 33-34, 40, 47), not yet tried with this key.
+- 24 probable words in A, S14, S42 and H - blocker: workable; slips of the clerk that the key alone does not settle.
+- Other Canales telegrams in exp. 9925 (PDF p. 2-4, 15-16, 25, 33-34, 40, 47) - blocker: workable; not yet tried with this key.
+
+## Escalation
+
+- [ ] siblings: the telegrams of 7 June and 5 July in the same file are used; those of exp. 9925 are not tried yet.
+- [x] clear-pages: all 49 pages looked at; five decipherments of the time found.
+- [x] known-keys: the key of `mierteran1879` (exp. 9925) is a different system.
+- [ ] print: no edition searched.
+- [x] key-rebuild: 59 values, 47 of them borne out by four more pairs.
+- [x] retry: every figure checked again on the scan on 23 December 2026.
+
+## Transcription doubts
+
+- 401 (p. 29, *fuerzas*) - read: 401; checked: image, decode, clear text of the time; a slip for 41.
+- 64 (p. 14) - read: 64; checked: image, decode; confirmed as written, outside the table.
+- 98 (p. 13) and 68 (p. 42) - read: 98 and 68; checked: image, decode; confirmed by a person on the review sheet.

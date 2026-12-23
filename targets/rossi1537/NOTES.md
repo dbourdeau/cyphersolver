@@ -1,6 +1,6 @@
 # Pier Maria Rossi di San Secondo to Ferrante Gonzaga, San Secondo, 4 and 8 Nov 1537 (Biblioteca Estense, Autografoteca Campori, Rossi cc. 31-34)
 
-Status: read in part (contributed, PR #451, issue #428). Key recovered from the ciphertext alone. By the README word rule 510 of 528 words of the two letters are read, 0.966 (letter A 352 of 364, letter B 158 of 164, after the check on screenshots of 23 Dec 2026; holes marked in the readings); by cipher units 93.07% with d and t taken from a blind shape test, 94.89% with a second look that was not blind.
+Status: read (contributed, PR #451, issue #428; over the 95% bar since PR #3275, on readings of the image by AI models). Key recovered from the ciphertext alone. By the README word rule 510 of 528 words of the two letters are read, 0.966 (letter A 352 of 364, letter B 158 of 164, after the check on screenshots of 23 Dec 2026; holes marked in the readings); by cipher units 93.07% with d and t taken from a blind shape test, 94.89% with a second look that was not blind.
 
 Contributed by Malcolm McBratney (Brisbane), working with Claude (Anthropic). Sent as issue #428; checked by Daniel Bourdeau on 11-12 Nov 2026, who asked for these files and raised the points answered under "Answers to the check on issue #428". Integrated on 12 Nov 2026 (see "Integration check").
 
@@ -158,8 +158,8 @@ Busta corrected from 1911 to 1906 by Andrew Beling with AI agents (issue #896); 
 ## Remaining gaps
 
 - d and t: one transcription code (P) for two shapes, 256 units; the blind shape test agrees with the second look on 82.8% - blocker: illegible; the shapes are not reliably told apart on the image, so d or t is chosen from context; a person reading the heads on the original or a blind re-transcription that splits them would settle it
-- the unread places L05, L08, L17 (a name), L21, V02-V03, B12 (a place near Piadena), B16-B17 (73 units in all) - blocker: illegible; looked at again on the image on 12 Nov 2026 and left unread
-- the three signs without a value (A, the apostrophe mark, the bare tick) - blocker: too-short; two occurrences each
+- the unread or doubtful places in A L06, L08, L17, L20, V03 (a name) and V14, and in B B03-B04, B10, B12 (a place near Piadena) and B16-B17 - blocker: illegible; looked at again on the image on 12 Nov and 23 Dec 2026
+- the apostrophe mark (A L04) has no value - blocker: too-short; perhaps only a serif. The sign A is o and the bare ticks are P since 23 Dec 2026
 - the l shape (sign D) has no blind confirmation, and the second look was not blind - blocker: illegible; the blind classifier put most l signs in the d class
 - prior art in the Archivio Gonzaga (Mantua, Ercole Gonzaga correspondence, b. 1906 for 1537 by Luzio's 1922 numbering; whether Rossi's letters to Ferrante are filed there is not known), the Archivio di Stato di Parma (Famiglia Rossi bb. 8-12), the Rossi di San Secondo archive and the printed Gonzaga correspondence - blocker: needs-physical-access; not online as far as searched
 
@@ -255,5 +255,6 @@ Brice Dudout, with Claude agents (claude-opus-5-6). Files: `captures_check/`.
 
 ### Both letters
 
-- 505 of 531 -> **510 of 528** (0.951 -> 0.966), with the close views below. Each letter is now over 95% by the word rule, on model readings only. The state is left as it was, read in part, for the maintainers to judge.
+- 505 of 531 -> **510 of 528** (0.951 -> 0.966), with the close views below. Each letter is now over 95% by the word rule, on model readings only. The review of #3275 set the state to read: the note of 14 Dec 2026 asked for a second reader or a hashed
+  plate on A3 to A7, and this check gives both. If those five words fell, letter A would still have 347 of 364 (0.953).
 - **Not redone:** `decryption_A.txt`, `decryption_B.txt`, `units.tsv`, `dt_ledger.tsv`, `counts.txt` and `validation.tsv` still follow the earlier transcription.

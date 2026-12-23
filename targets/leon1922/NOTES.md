@@ -1,6 +1,6 @@
 # leon1922: José G. León to "P. H. Rodríguez" (Félix Díaz), eight letters, January to October 1922
 
-Status: read in part. 140 of 145 cipher words are clean.
+Status: read. 140 of 145 cipher words are clean (96.6 %). Each letter reaches the read bar; L2, L4 and L7 by the floor for short texts (2, 1 and 1 holes).
 
 CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz). The letters are typed in clear; names, places and a few words are in two-figure numbers.
 

@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "cat8526",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.665 part 1, PDF pp. 32-33",
       "date": "1921-11-25",
       "year": 1921,
@@ -77,7 +77,7 @@
     {
       "date": "2026-12-23",
       "kind": "sibling key",
-      "what": "Aligned 436 digit pairs and deciphered with Kwadrat 1921 6-digit coordinate-difference homophonic cipher (targets/kwadrat1921), reproducing 39/86 exact words (45.35%).",
+      "what": "Aligned 436 digit pairs and deciphered with Kwadrat 1921 6-digit coordinate-difference homophonic cipher (targets/kwadrat1921), reproducing 33/86 exact words (38.37%) with the published table.",
       "result": "worked",
       "technique": [
         "key-structure hypothesis"
@@ -121,7 +121,7 @@
       "key.json"
     ],
     "method": "read with known key",
-    "method_basis": "Applied Kwadrat 1921 6-digit coordinate-difference homophonic cipher (targets/kwadrat1921) to 220 groups (436 pairs), reproducing 39 of 86 cipher words literally (45.35%, 0.0% unmarked differences).",
+    "method_basis": "Applied Kwadrat 1921 6-digit coordinate-difference homophonic cipher (targets/kwadrat1921) to 220 groups (436 pairs), reproducing 33 of 86 cipher words literally (38.37%, 0.0% unmarked differences).",
     "contribution": [
       "transcription",
       "sender or date identified"
@@ -136,7 +136,7 @@
     "validation": {
       "date": "2026-12-23",
       "verdict": "pass",
-      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (39/86 exact words = 45.3%, 0.0% unmarked, reproduces), docs/_check_reading.py, and two 5,000-trial controls in control.py (z = 9.41 / 14.53, 0/5000 exceedances)."
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (33/86 exact words = 38.4%, 0.0% unmarked, reproduces), docs/_check_reading.py, and two 5,000-trial controls in control.py (z = 9.41 / 14.53, 0/5000 exceedances)."
     },
     "fraction_read": 0.383721,
     "fraction_read_unit": "words",

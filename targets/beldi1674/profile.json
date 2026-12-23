@@ -254,11 +254,12 @@
     "state": "read in part",
     "read_share": 0.625,
     "cipher_words": 264,
+    "reading_review": {"grade": "B", "by": "PR review of #3241 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read as sentences: the letter-spelt passages build real Hungarian clauses and fit the English (halting the matter till after the diet, six hundred horse, setting out on 14 November, how to guard the man). 62.5% of the words are sure; names and many nouns stay as code words. First nine lines compared with the DECODE photograph."},
     "holes": 99,
     "summary": "Instructions to Béldi Pál for seizing a man called a bad tyrant, before the diet: who is to be where, six hundred horse, departure on 14 November, and how to guard him if he is caught. The names are mostly hidden under code words."
    }
   ],
-  "notes": "No reading_review: left to the reviewer. docs/_check_reading.py scores reading.md 'not a reading' (clean share 0.219) because code words stand in most sentences.",
+  "notes": "docs/_check_reading.py scores reading.md 'not a reading' (clean share 0.219) because code words stand in most sentences.",
   "validation": {
    "date": "2026-12-22",
    "verdict": "pass",

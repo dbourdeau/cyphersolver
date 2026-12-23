@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "target": "linhares1811",
- "title": "A slip in dictionary code and its key, papers of the Counts of Linhares, c. 1811 (ANTT, PT/TT/CLNH/0086/11): dictionary identified, read in part",
+ "title": "A slip in dictionary code and its key, papers of the Counts of Linhares, c. 1811 (ANTT, PT/TT/CLNH/0086/11): dictionary identified, 21 of 23 words sure",
  "documents": [
   {
    "id": "slip",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Arquivo Nacional da Torre do Tombo, PT/TT/CLNH/0086/11 (Condes de Linhares, mç. 86, no. 11), view 2; key on views 3-4",
    "date": "undated; 1809 or later (date of the dictionary), c. 1811-1812 from the example in the key (inference)",
    "year": 1811,
@@ -139,7 +139,7 @@
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read after matching with key from external sources",
   "method_basis": "The rule of the code is on the key sheet kept with the slip; the printed dictionary was identified from the worked example.",
@@ -176,8 +176,13 @@
     "reading": "reading_pt.md",
     "translation": "translation_en.md",
     "language": "pt",
-    "state": "read in part",
-    "note": "21 of 23 words sure. No person has read it against the image.",
+    "state": "read",
+    "floor_used": true,
+    "cipher_words": 23,
+    "holes": 2,
+    "read_share": 0.913,
+    "reading_review": {"grade": "A", "by": "PR review of #3271 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read the Portuguese with its English: two short connected sentences. Two of 23 words are open (mano, and the name after D.), so the slip is read under the floor for texts under 40 words. Jus was found at p. 241, column 3, rank 15 of the 1809 dictionary, as stated. The slip itself was not opened."},
+    "note": "21 of 23 words sure, 2 holes: read under the floor for short texts. No person has read it against the image.",
     "summary": "The writer speaks of filling someone's place together with a person who may be 'brother Dom José', asks that it stay secret even from the Ministry, and begs the reader, by the memory of the friend, to come soon."
    }
   ],

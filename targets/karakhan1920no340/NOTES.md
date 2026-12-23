@@ -12,7 +12,7 @@ Status: decoded, not read (`50 / 142` exact words = `35.21%`, `553 / 779` exact 
 
 ## Historical Summary
 
-Transmitted by Lev Karakhan in Moscow to Viktor Kopp in Berlin (14 November 1920, radio 340, Toruń docket 2720, SALAMBO indicator 05780, width 25, providing the first independent cross-dispatch confirmation of targets/chicherin1920no7808/key.json): urgent directive from Karl Radek as Deputy Chairman of Tsentroevak for Alexander Eiduk concerning 300 Russian POWs stranded in Northern Schleswig after its 1920 transfer to Denmark, detailing the 50,000 Danish kroner steamer charter (23,000 kroner raised by the POWs themselves, 30,000 kroner requested after Kopp's refusal and Vneshtorg's currency shortage) and instructing repatriation via Germany.
+Transmitted by Lev Karakhan in Moscow to Viktor Kopp in Berlin (14 November 1920, radio 340, Toruń docket 2720, SALAMBO indicator 05780, width 25, consistent with targets/chicherin1920no7808/key.json): urgent directive from Karl Radek as Deputy Chairman of Tsentroevak for Alexander Eiduk concerning 300 Russian POWs stranded in Northern Schleswig after its 1920 transfer to Denmark, detailing the 50,000 Danish kroner steamer charter (23,000 kroner raised by the POWs themselves, 30,000 kroner requested after Kopp's refusal and Vneshtorg's currency shortage) and instructing repatriation via Germany.
 
 ## Verification and Statistical Controls
 

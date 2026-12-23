@@ -215,5 +215,8 @@ probable and 13 open; 34 of the probable ones are code values, mostly guessed fr
 
 - **1683** is *König in Dennemarck* here, from scans 582 and 749. The new letters need the *King of Bohemia*: they call the same person 1684 and then
   "il detto 1683". A faint gloss in Clm 10421 (scan 493) reads "Roy de Bo[..]". On scan 749 the glosses over 1683 and 1684 look the same to our agent.
+  The review of #3066 opened scans 582 and 749 and agrees: the gloss over 1683 on scan 582 is "Kö. in Bemen", the same word as "Bemen" over 304 lower on
+  that page, and unlike "König in Dennemarck" over 1687. So 1683 should become *König in Böhmen*. `key.tsv` is not changed yet, because the decode and the
+  counts of `clm10421/` have to be made again with it.
 - **2453** *Regenspurg* and **2748** *Straßb[urg]* are glossed on scan 749 and are not in the list.
 - **501**: a "signor" in the new letters, so [?Cardinal ...] does not fit well.

@@ -228,15 +228,14 @@
         "decryption": "rest/decryption.txt",
         "reading": "rest/reading.txt",
         "language": "fr",
-        "read_share": 0.967,
-        "state": "read in part",
+        "state": "decoded, not read",
         "summary": "Villeroy asks what the States will do with the cautionary towns, Prince Maurice and their government if there is peace, and says that France will not go beyond 375,000 livres nor enter open war with Spain. Henri IV doubts that Spain will accept the terms, prefers a long truce to nothing, distrusts the king of England, will not carry the cost of the war alone, and proposes a defensive league with the States and a second, secret and offensive one.",
-        "note": "Already deciphered at the time and in print (1656, 1819, 1875). 1,855 cipher words: 1,793 given whole by the key, 26 worded from the gloss, 11 with letters supplied, 25 slips of the cipher clerk. One reader, no second blind reading, so the 95 % bar is not claimed. No translation yet. In reading.txt <a:b> = the sign gives a, the gloss has b; ~a:b~ = slip of the clerk."
+        "note": "Already deciphered at the time and in print (1656, 1819, 1875). 1,855 cipher words: 1,793 given whole by the key, 26 worded from the gloss, 11 with letters supplied, 25 slips of the cipher clerk. By the word rule 1,793 of 1,855 = 0.967. Filed as decoded, not read, only because no English translation is here yet. One is announced as a separate pull request (thread of PR #3255); the state is set again when it is in. In reading.txt <a:b> = the sign gives a, the gloss has b; ~a:b~ = slip of the clerk."
       }
     ],
-    "fraction_read": 0.967,
+    "fraction_read": 0.968,
     "fraction_read_method": "measured",
-    "fraction_read_source": "22 Dec 2026: 394 words of George Lasry's deciphered passages at 0.968 (24 Oct 2026) and 1,855 words of ff. 87v-88r, 112v-116v at 0.967 (rest/check_reading.py).",
+    "fraction_read_source": "394 words of George Lasry's deciphered passages at 0.968 (24 Oct 2026). The 1,855 words of ff. 87v-88r, 112v-116v, at 0.967 (rest/check_reading.py, 22 Dec 2026), are not counted until their translation is in.",
     "gaps": [
       {
         "item": "ff86r-87r, f112r: 10 unread groups, 3 doubtful words (1,099 of 1,145 elements identified)",

@@ -208,6 +208,7 @@
   "verification": [
    "independent verification"
   ],
+  "key_evidence": "Held-out f. 56r: the extended key scores -2.0542 per letter on an Italian model, the best of 2,000 shuffled keys -2.4945 (contributor's test, not rerun in review).",
   "provenance": "mixed",
   "credits": [
    {
@@ -270,6 +271,9 @@
     "language": "it",
     "state": "read in part",
     "read_share": 0.914,
+    "cipher_words": 956,
+    "holes": 82,
+    "reading_review": {"grade": "B", "by": "PR review of #3256 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read as sentences in Italian and against the English: continuous diplomatic prose on the accord between the Pope and Charles V (Reggio and Modena, Milan, the marriages, the league). 874 of 956 cipher words sure, 54 probable, 1 restored, 27 unread; the holes break some clauses but not the argument. Signs not compared with the images by this reviewer."},
     "summary": "Salviati, legate in Spain, reports, to a recipient not established, on the terms of an accord between the Pope and Charles V: Reggio and Modena, Milan, marriages with the Pope's family, a defensive league, the archbishop of Toledo's cardinalate, and the breakdown of the French talks.",
     "note": "George Lasry's key, extended; every value graded in key.tsv. {word} = probable, [?] = not read. Blind second transcription of f. 56r: 0.971 sign agreement."
    }

@@ -271,7 +271,7 @@ convenía, se partió para {Milán}, y yo me partiré esta tarde por la posta.* 
 A blind second transcription agrees on 182 of 183 signs. Of 25 letter signs, 23 have the same value in Tomokiyo's key and in
 shimakaze-maker's key for the letter of 6 September 1534; `HB` = t (*escripta*) and `F-` = o (*hablado*) are in neither and occur once.
 The three dotted signs are nulls in Tomokiyo's chart too. No shuffled key of 5,000 comes near, a weak control because the key was made on this
-text. The letter is too short for a held-out portion and nobody has reviewed the reading, so it is filed as read in part.
+text. The letter is too short for a held-out portion. It is filed as read (44 of 45 words, 97.8%) since the review of PR #3267, by an AI model.
 
 **Not opened for this letter:** its companion ("la que va con esta") and the Emperor's letter of 13 June 1534.
 

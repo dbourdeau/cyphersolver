@@ -58,7 +58,7 @@
    "present": false
   },
   "key_order": "random",
-  "summary": "Two-figure groups 00-96, 50 of them in use, one letter each and up to five groups for a letter (e: 05, 28, 48, 59, 82; o: 29, 49, 67, 96; a: 02, 34, 63, 91). No order was found in the table.",
+  "summary": "Two-figure groups 00-96, 48 of them in use, one letter each and up to five groups for a letter (e: 05, 28, 48, 59, 82; o: 29, 49, 67, 96; a: 02, 34, 63, 91). No order was found in the table.",
   "distinct_symbols": 50
  },
  "conditions": {
@@ -135,6 +135,17 @@
   "provenance": "contributed",
   "credits": [
    {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "catalogue 2845",
+    "date": "2026-11-15"
+   },
+   {
+    "who": "agp1p7",
+    "role": "pointer",
+    "note": "PR #3071: count of 147 groups, and the key of 15 October 1873 shown not to fit"
+   },
+   {
     "who": "dudout",
     "role": "solution",
     "note": "Key, transcriptions and reading, made with Claude agents (Opus 5.6).",
@@ -160,10 +171,11 @@
     "state": "read in part",
     "read_share": 0.885,
     "cipher_words": 26,
-    "holes": 0,
+    "reading_review": {"grade": "B", "by": "PR review of #3260 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read as sentences: the ministry sends a bill for 377 escudos 700 milésimas, the Governor's salary up to 30 November; the cipher runs join the clear words into one coherent Spanish sentence. 23 of 26 words sure; 12 of the 26 hold a group used only once, whose value rests on the sense. All 147 groups compared with the archive's scan: they agree."},
+    "holes": 3,
     "cipher_markup": "⟦⟧",
     "summary": "The ministry sends a bill of exchange for 377 escudos 700 milésimas, the Governor's salary up to 30 November.",
-    "note": "No reading_review: it is for the reviewer."
+    "note": "Holes: setecientas, posesión and noviembre, each with a letter supplied."
    }
   ],
   "key_file": "key.tsv",

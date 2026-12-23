@@ -1,7 +1,7 @@
 # chateauneuf1699 — Châteauneuf to Louis XIV, Adrianople, 15 March 1699: the 38 "unglossed" groups on f. 148v (catalogue 7127)
 
-Status: read in part, open avenues (520 of 568 cipher words, 91.5%: 1699 passage 17 of 18; 3 June 1693 279 of 318; 15 June
-1693 224 of 232). Written up 22 Dec 2026.
+Status: read in part, open avenues (519 of 568 cipher words, 91.4%: 1699 passage 17 of 18; 3 June 1693 279 of 318; 15 June
+1693 223 of 232). Written up 22 Dec 2026.
 
 Youngwoo Yoon (GitHub yyw0220-rgb, with OpenAI ChatGPT (GPT-6)), issue #1743, shows that the 38 groups the catalogue lists as
 unglossed do carry the period decipherment: the decipherer's small hand ran ahead of the numbers and wrote the words for

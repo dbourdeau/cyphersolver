@@ -1,6 +1,6 @@
 # caracena1664: Philip IV to the marqués de Caracena on the Diet of Regensburg, Madrid, 17 January 1664 (AHNOB FRIAS,C.81,D.23-49; lead 3989): key rebuilt from the decipherments of the time
 
-Status: solved at the time. Both cipher letters have the decipherment of the time in the same item (81/35 and 81/37). The text is the clerk's. New here: the key, which was not published, rebuilt from 81/34 and 81/35. A held-out test on the short letter 81/36 **failed**: 0.624 of the letters, against a bar of 0.85. The best of 200 shuffled keys scored 0.256. The key is proposed, not validated.
+Status: no write-up. Solved at the time. Both cipher letters have the decipherment of the time in the same item (81/35 and 81/37). The text is the clerk's. New here: the key, which was not published, rebuilt from 81/34 and 81/35. A held-out test on the short letter 81/36 **failed**: 0.624 of the letters, against a bar of 0.85. The best of 200 shuffled keys scored 0.256. The key is proposed, not validated.
 
 Contributed by Brice Dudout (L'Europe chiffrée), 22 Dec 2026, with Claude agents. Lead 3989 was filed by us as a pointer on 4 Dec 2026 (#1251). Images: PARES 3965987, Ministerio de Cultura, Archivo Histórico de la Nobleza, FRIAS,C.81,D.23-49. None is included.
 

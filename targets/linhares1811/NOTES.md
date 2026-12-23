@@ -1,6 +1,6 @@
 # linhares1811: a book-code slip and its key in the papers of the Counts of Linhares (ANTT, PT/TT/CLNH/0086/11)
 
-Status: **read in part**. The dictionary behind the key is identified, and the 26 legible groups of the slip give two short Portuguese sentences. Two of the 23 words are probable only. The slip starts at a part "2"; no part 1 is in the file.
+Status: **read** (21 of 23 words sure, 2 holes; the README floor for texts under 40 words is used). The dictionary behind the key is identified, and the 26 legible groups of the slip give two short Portuguese sentences. Two of the 23 words are probable only. The slip starts at a part "2"; no part 1 is in the file.
 
 Contributed by Brice Dudout, with Claude agents. No person has checked the transcription or the reading.
 
@@ -67,9 +67,18 @@ A blind second reading by another agent agrees on all 26 groups (`verification/s
 
 ## Remaining gaps
 
-- The name after "D.": rests on a spelling by sound. A second message in this code, or a dated family letter, could settle it.
-- Part 1 of the message, if there was one, is not in the file.
-- One group struck out by the writer, illegible, not counted.
+- The name after "D." and the word *mano* before it - blocker: too-short; the name rests on a spelling by sound. A second message in this code, or a dated family letter, could settle it.
+- Part 1 of the message, if there was one - blocker: needs-physical-access; it is not in the file.
+- One group struck out by the writer, not counted - blocker: illegible.
+
+## Escalation
+
+- [x] siblings: two more items called "Chave de uma cifra" in the same fonds have no images online (below).
+- [x] clear-pages: the six images of the file looked at; no decipherment.
+- [x] known-keys: the key sheet is kept with the slip.
+- [x] print: *O conde de Linhares* (1908) searched by word; other printed family letters not consulted (Prior art).
+- [x] key-rebuild: the dictionary identified from the worked example, 12 of 12 groups.
+- [x] retry: a blind second reader gives the same 26 groups and the same doubt on the name.
 
 ## Where the key could serve
 

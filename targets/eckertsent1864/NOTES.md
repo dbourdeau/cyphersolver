@@ -167,7 +167,7 @@ because the clerks changed book from one telegram to the next.
 | No. 5 (Marshall Foundation) | | T16, T17: Whitney or Sherman is October, Gilbert 10th, Susan 2.30, the date and hour in the heading |
 
 Nos. 1 and 2 come from the key files of `eckert1862` and `eckertdana1864`. For No. 9, five words were read on the images of the book, three come from the key file of `eckert1862`, and Snow and Virtue rest on the list that Plum
-printed in 1882. For No. 5, 43 words were read from a filled-in copy among William F. Friedman's papers (George C. Marshall Foundation, item 187, section 4). The whole book was transcribed by Brice Dudout from another copy, mssEC 51 (#3253, open on 22 December 2026, seen after our reading was done); all 43 meanings agree with that key. `work/key.tsv` gives each word with its source.
+printed in 1882. For No. 5, 43 words were read from a filled-in copy among William F. Friedman's papers (George C. Marshall Foundation, item 187, section 4). The whole book was transcribed by Brice Dudout from another copy, mssEC 51 (`../eckert1862/addition_2026-12-23/`, #3253, seen after our reading was done); all 43 meanings agree with that key. `work/key.tsv` gives each word with its source.
 
 Five values of No. 1 do not come straight from its key file:
 

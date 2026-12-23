@@ -7,7 +7,7 @@ Arxiu Nacional de Catalunya, fonds Josep Anselm Clavé, ANC1-700-T-429 (catalogu
 The ministry sends a bill of exchange for 377 escudos 700 milésimas, the Governor's salary up to 30 November.
 
 ## Key
-Two-figure groups 00-96, 50 of them in use, one letter each and up to five groups for a letter (e: 05, 28, 48, 59, 82; o: 29, 49, 67, 96; a: 02, 34, 63, 91). No order was found in the table.
+Two-figure groups 00-96, 48 of them in use, one letter each and up to five groups for a letter (e: 05, 28, 48, 59, 82; o: 29, 49, 67, 96; a: 02, 34, 63, 91). No order was found in the table.
 
 Simulated annealing with a Spanish five-letter model on the first 127 groups. Without a crib the solver found several fluent but false texts, the best at -321.4. With the guess *correo envio* for the 11 letters between *Por el* and *á V.S. una*, at least 12 of 220 starts gave one same text at -330.7, readable at once; *correo mando* gave -355.9 and no sense. With the same guess and the groups shuffled, the best of 40 runs is -369.8.
 

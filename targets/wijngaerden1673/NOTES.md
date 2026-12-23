@@ -69,6 +69,7 @@ The clear pages were transcribed twice. Reader A had read the machine transcript
 
 ## Remaining gaps
 
+- Scan 0194 has nine more name codes inside the clear text between the two passages copied here, in this order: 182, 204, 264, 204, 265, 181, 204, 264, 112 (seen on the image in the review of #3307). They are not in `transcription.txt` or in the counts above. The frozen key knew five of them (204 three times, 264 twice). With them the frozen key gives 103 of 121 words (85.1%), and 20 of 25 (80%) for this letter.
 - Only the passages on the seven scans are done. The rest of inv. 346 was looked at in reduced images only.
 - Looked at in reduced images, for more letters in this key: inv. 345 (Wijngaerden to the States of Holland, 66 scans) and inv. 352 (le Maire, Copenhagen, 1672-79, 198 scans). No cipher seen. In inv. 346, the letter of Beaumont of 2 May 1673 (scans 0104-0107) is in another cipher and has a decipherment of the time. Inv. 347 was not looked at.
 - The small gloss on scan 0019 is hard to read in places (`verification/gloss_0019_second_reader.txt`).

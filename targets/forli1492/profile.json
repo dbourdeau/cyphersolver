@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "V2045",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "ASMi Sforzesco 645 (Vestigia 2045; DECODE R1150)",
    "date": "18 [May?] 1492",
    "year": 1492,
@@ -323,12 +323,19 @@
    {
     "doc": "V2045",
     "label": "The abbot of Forlì to Maffeo da Treviglio, Buda, 18 [May?] 1492",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3282 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "replay.py rerun: V2091 0.9590 against best shuffled key 0.2398; V2045 219 of 225 words sure. The 27 lines read as one connected Italian and Latin letter. First cipher line compared with the Vestigia photograph: it agrees."
+    },
     "transcription": "trans/v2045_A.txt",
     "reading": "v2045_reading.txt",
-    "decryption": "v2045_reading.txt",
+    "decryption": "v2045_decryption.txt",
     "translation": "v2045_en.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.973,
     "cipher_words": 225,
     "holes": 6,

@@ -74,7 +74,7 @@
     {
       "date": "2026-12-23",
       "kind": "sibling key",
-      "what": "Deciphered 79 cipher units via Kaspij 1920 2-digit Russian substitution cipher (targets/kaspij1920), reproducing 10/13 exact words (76.92%).",
+      "what": "Deciphered 79 cipher units via Kaspij 1920 2-digit Russian substitution cipher (targets/kaspij1920), reproducing 8/13 exact words (61.54%) with the published table.",
       "result": "worked",
       "technique": [
         "key-structure hypothesis"
@@ -118,7 +118,7 @@
       "key.json"
     ],
     "method": "read with known key",
-    "method_basis": "Applied Kaspij 1920 2-digit Russian substitution cipher (targets/kaspij1920) to 32 groups (79 units), reproducing 10 of 13 cipher words literally (76.92%, 0.0% unmarked differences).",
+    "method_basis": "Applied Kaspij 1920 2-digit Russian substitution cipher (targets/kaspij1920) to 32 groups (79 units), reproducing 8 of 13 cipher words literally (61.54%, 0.0% unmarked differences).",
     "contribution": [
       "transcription",
       "sender or date identified"
@@ -133,7 +133,7 @@
     "validation": {
       "date": "2026-12-23",
       "verdict": "pass",
-      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (10/13 exact words = 76.9%, 0.0% unmarked, reproduces), docs/_check_reading.py, and two 5,000-trial controls in control.py (z = 9.23 / 4.62, 0/5000 exceedances)."
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (8/13 exact words = 61.5%, 0.0% unmarked, reproduces), docs/_check_reading.py, and two 5,000-trial controls in control.py (z = 9.23 / 4.62, 0/5000 exceedances)."
     },
     "fraction_read": 0.615385,
     "fraction_read_unit": "words",
@@ -154,6 +154,7 @@
         "read_share": 0.615385,
         "cipher_words": 13,
         "holes": 5,
+        "reading_review": {"grade": "B", "by": "PR review of #3187 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "One coherent service message: comrade Vanushi removed from the post of military commissar of the Baryatinsky by order to the fleet, signed Usupov. 8 of 13 words literal with the published table; the rest are one-letter repairs in brackets."},
         "summary": "Commissar Usupov notifies Caspian Fleet addressees that Comrade Vanushi[...] has been removed from the post of Military Commissar of the vessel Baryatinsky by fleet order."
       }
     ],

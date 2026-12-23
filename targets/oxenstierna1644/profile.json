@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "apw-iic1-182",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Stockholm, Riksarkivet, Oxenstiernska samlingen, A. Ox. Slg. B II; printed in Acta Pacis Westphalicae II C 1, no. 182, p. 251; catalogue 11833",
    "date": "1644-06-17",
    "year": 1644,
@@ -125,7 +125,7 @@
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "not read",
   "key": "partial",
   "method": "read after matching with key from external sources",
   "method_basis": "The letter table published for spens1626 and rusdorff1625 fits after a constant shift of 5.",
@@ -162,8 +162,14 @@
     "source": "https://github.com/dbourdeau/cyphersolver/pull/72"
    },
    {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "catalogue 11833, found and vetted by the maintainers' sweep",
+    "date": "2026-12-21"
+   },
+   {
     "who": "dudout",
-    "role": "solution",
+    "role": "key corrected",
     "note": "shift of 5 found, control run, 6 of 13 words read",
     "date": "2026-12-22"
    }
@@ -192,7 +198,7 @@
     "reading": "reading.md",
     "translation": "reading.md",
     "language": "sv",
-    "state": "read in part",
+    "state": "decoded, not read",
     "read_share": 0.462,
     "cipher_words": 13,
     "holes": 7,

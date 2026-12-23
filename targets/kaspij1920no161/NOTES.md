@@ -11,7 +11,7 @@ Status: decoded, not read (`6 / 11 = 54.5%` exact words under published `targets
 
 ### Edited Reading (`reading.md`)
 
-> [Имею] [прочную] и [хорошую] радиосвязь с Новороссииском [которым] связался [кжкг] декабря
+> [Имею] [прочную] и [хорошую] радиосвяз[ь] с Новороссииском [которым] связался [кжкг] декабря
 
 ### English Translation (`translation.md`)
 

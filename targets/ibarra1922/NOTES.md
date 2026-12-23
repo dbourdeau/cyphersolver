@@ -1,5 +1,7 @@
 # ibarra1922: [Jesús D.] Ibarra to "Javier", Pénjamo, 23 December 1922: decoded, not read
 
+Status: attempted, open. Decoded, not read.
+
 CEHM-Carso, DCXXI.7.703.2 (catalogue 11450). [Scan](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/7/703/2/DCXXI.7.703.2.0001.jpg); it is linked, not copied.
 
 **Decoded, not read; no held-out test.** 3 of 6 cipher words are sure under the proposed key.
@@ -12,6 +14,7 @@ Tens 2, 4, 5 stand for the row a to i or j, tens 1, 3, 9 for the row l to q, ten
 Every triple of Spanish words of 7, 8 and 7 letters (4,027 and 240 words from period books, with Obregón added by hand) was tried on the first, third and fourth runs. 320 triples agree with the repeated numbers; one also fits a three-row alphabetical table: *levantó*, *acabaron*, *Obregón*. With the numbers shuffled, 20 times, none fits. The key from these three words then gave *mur* and *dolres* in the other runs. Annealing on the same table model did not find the key: shuffled texts score as well.
 
 ## Limits
+- The table is not exact: 79 as *u* (from *mur*) and 77 as *v* (from *levantó*) leave the column between them, units 5, with no letter. 75 falls there and has no value.
 - No test on held-out text was possible: 37 numbers. The plan asked for 60.
 - *Obregón* was not in the word list; it was added by hand.
 - *Mur* may be short for Murguía. That is a guess and is not counted.

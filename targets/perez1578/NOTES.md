@@ -58,7 +58,8 @@ hand count above and is not reproduced by the tool.
 - {ir}, {esso}, {pueda}, {estragar}: four probable words of passages A and b; the signs were read again blind on 22 Dec 2026 and do not give these letters, or the doubt is the sense - blocker: illegible for {ir} (blotted first sign), too-short for the others
 - {estrecho}, {dicho}: a barred 7 followed by a hook, read as *cho* both times; the sign is attested nowhere else - blocker: no-key-material; no second occurrence and no key value for it
 - {imposible}: sign 14 read as *i* where the Genoa table has *gu*, one occurrence; {cunplira}: an oblique stroke read as n - blocker: too-short; each occurs once in 153 symbols
-- ningun: closed 22 Dec 2026; the signs are `17:6^ 11:1^`, nin-gun
+
+Closed on 22 Dec 2026: *ningun*; the signs are `17:6^ 11:1^`, nin-gun.
 
 ## Escalation
 

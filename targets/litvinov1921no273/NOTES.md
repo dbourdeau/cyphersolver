@@ -11,7 +11,7 @@ In Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), file `I.
 
 Dispatched by Deputy People's Commissar for Foreign Affairs **Maxim Maximovich Litvinov** (`litwinov`, secret reference `nr 3598-s`) to acting Soviet Plenipotentiary Representative in Berlin **Yuri Khrisanfovich Lutovinov** (`polpred lutovinovu` — the very day before Lutovinov and Stomonyakov dispatched their protest Nr 541 of 18 June 1921 against Viktor Kopp's return), the deciphered text comprises three distinct paragraphs separated by the literal spelled divider `абзац`:
 
-1. **NKID monthly remittance to Leipzig (`Нр один четыре девять семь` = Nr 1497):** Instructs Berlin to remit monthly from extraordinary expenses `[д]ве тысячи пять[со]т` (`2,500`) German marks to **Simon Yakubovich** (`Симон Якубович`) at Leipzig, `Ранштеттер Хеинвег три три` (*Hainweg 33*).
+1. **NKID monthly remittance to Leipzig (`Нр один четыре девять семь` = Nr 1497):** Instructs Berlin to remit monthly from extraordinary expenses `[д]ве тысячи пять[со]т` (`2,500`) German marks to **Simon Yakubovich** (`Симон Якубович`) at Leipzig, `Ранштеттер Хеинвег три три` (*Ranstädter Steinweg 33*, a street in Leipzig; the wire has `Хеинвег`).
 2. **Comintern Balkans/Berlin funding and intelligence directive (`Нр два пять два` = Nr 252):** Addressed `Для Томаса от Коларова и Кобецкого` — for **Comrade Thomas** (*Jacob Reich*, head of the Comintern's West European Secretariat in Berlin) from Bulgarian Communist Party General Secretary **Vasil Kolarov** (`Коларова`, then in Moscow on the eve of the Third Congress of the Comintern, 22 June – 12 July 1921) and Comintern/NKID official **Mikhail Veniaminovich Kobetsky** (`Кобецкого`). It directs Thomas to inform **Alkalai** (`Алкалаю`) to hand over `5,000` marks to **Lyuba Dimitrova** (`Любе Димитровои`, *Lyubov / Ljubica Ivošević-Dimitrova*, wife of Bulgarian Communist leader Georgi Dimitrov) and `"immediately report to Moscow"` (`"ч[то]бы немедленно сообщ[и]л бы в [Мо]скву"`) what is known to him regarding events in Bulgaria (`о событи[я]х Болгарии`).
 3. **Internal relay instruction:** `Наш од[ин] девять два пере[д]аите Орлову` — instructs Berlin to pass Soviet message `192` to **Orlov** (`Орлову`).
 
@@ -48,8 +48,7 @@ The manuscript contains `107` five-digit groups (`535` digits):
 
 ## Remaining gaps
 
-- Twelve single-digit wireless Morse reception slips across 12 words (`[д]ве`, `пять[со]т`, `[Сообщите]`, `п[я]ть`, `тыся[ч]`, `ч[то]бы`, `сообщ[и]л`, `[Мо]скву`, `ч[то]`, `из[ве]стно`, `событи[я]х`, `од[ин]`, `пере[д]аите`) - blocker: illegible; single-witness handwritten Polish radio-intercept log.
-- Leipzig address modifier `Ранштеттер` before `Хеинвег три три` (*Hainweg 33*) - blocker: needs-physical-access; literal pairs `76-23-74-06-14-06-03` read `юнштеттер`, conservatively bracketed pending a 1921 Leipzig *Adreßbuch* check for Simon Yakubovich.
+- Thirteen single-digit wireless Morse reception slips across 13 words (`[д]ве`, `пять[со]т`, `[Сообщите]`, `п[я]ть`, `тыся[ч]`, `ч[то]бы`, `сообщ[и]л`, `[Мо]скву`, `ч[то]`, `из[ве]стно`, `событи[я]х`, `од[ин]`, `пере[д]аите`) - blocker: illegible; single-witness handwritten Polish radio-intercept log.
 
 ## Escalation
 
@@ -59,4 +58,4 @@ The manuscript contains `107` five-digit groups (`535` digits):
 - [x] print: Checked *Dokumenty vneshnei politiki SSSR* vol. IV (1921) references; covert Comintern/NKID remittance wires (`Nr 3598-s`) were excluded from published diplomatic volumes.
 - [x] key-rebuild: Complete 22-column permutation and indicator parameters are archived in `key.json` and reproduced mechanically by `replay.py`.
 - [x] retry: Audited `L06.G5 = 22911` at 300 DPI and verified three 5,000-trial random permutation controls (`z = 5.00 / 7.01 / 6.87`, `0/5000` exceedances).
-- [ ] physical: Inspect Leipzig 1921 *Adreßbuch* (Hainweg 33) and RGASPI Comintern Fonds (`f. 495` / `f. 499`) or NARA M316 for a second reception witness to resolve `Ранштеттер` and the 12 wireless slips.
+- [ ] physical: Inspect Leipzig 1921 *Adreßbuch* (Ranstädter Steinweg 33) and RGASPI Comintern Fonds (`f. 495` / `f. 499`) or NARA M316 for a second reception witness to resolve the wireless slips.

@@ -2,7 +2,7 @@
 
 AHN, DIVERSOS-COLECCIONES,195,N.51, PARES 4180419 (catalogue 5350, 5351, 5352). Origen de los datos: Ministerio de Cultura. The scans are [linked](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4180419), not copied.
 
-**Read in part.** 61 of 78 cipher words are sure (78 %), 16 carry a corrected or supplied sign, 1 is not read. Mark Vladimir Prizmic worked on these letters before us: see [Prior work](#prior-work).
+Status: read in part. 61 of 78 cipher words are sure (78 %), 16 carry a corrected or supplied sign, 1 is not read. By letter: 5350 48 of 53, 5351 2 of 4 (read under the floor for short texts, 2 holes), 5352 11 of 21. Mark Vladimir Prizmic worked on these letters before us: see [Prior work](#prior-work).
 
 | Letter | Images | Groups | Cipher words | Sure | Restored | Not read | |
 |---|---|---|---|---|---|---|---|
@@ -49,6 +49,19 @@ What we took from him, after our own readings: the numbers that the watermark hi
 When we saw it: the Zenodo page after the key was frozen and the second strip measured, but before 5351 and 5352 were transcribed; the paper and data file after all three tests. The transcribers and the second readers never saw it.
 
 Nothing else found on 22 December 2026 in the catalogue, targets/, issues and pull requests, or one web search. Not checked: DECODE, Cryptiana and HCPortal live.
+
+## Remaining gaps
+
+- 16 words with a corrected or supplied number, and one run not read (97 13 65 97 in 5350) - blocker: illegible; most hang on 3 or 9 in images of about 1050 x 185 pixels.
+
+## Escalation
+
+- [ ] siblings: other O'Donnell or Espartero letters of October 1839 in the same collection were not looked for.
+- [x] clear-pages: the clear text of the three letters read; no decipherment on them.
+- [x] known-keys: Prizmic's 19 values compared (above).
+- [ ] print: DECODE, Cryptiana and HCPortal not checked live; no edition of the two generals' letters searched.
+- [x] key-rebuild: the rule gives every number.
+- [x] retry: a blind second transcription and a second reading of each letter.
 
 ## Limits
 - Restored words in 5350: *reconocimiento* (last number 29, e, for o), *propósito* (37 for 39, 65 for 63), *Alfambra* (29, perhaps 23), *dominan*. Not read: 97 13 65 97 before *recibir*, where the sense wants *hasta*.

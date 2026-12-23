@@ -1,6 +1,6 @@
 # michelozzi1490: the cipher of Lorenzo de' Medici's letters to Niccolò Michelozzi in Rome, 1489-90
 
-Status: key taken from the glosses of the time; already deciphered in the period.
+Status: no write-up. Key taken from the glosses of the time; already deciphered in the period.
 
 ## Documents
 Florence, Biblioteca nazionale centrale, Ginori Conti 29.132 (Teca idr BNCF0003827727): cc. 2r (7 December 1489, lead 2212), 16r (25 December 1489, lead 11360), 25r (end of December 1489, lead 11361), 31r (11 January 1490, lead 11362), 39r (February 1490, lead 11364). The cipher runs carry an interlinear decipherment of the time. *Lettere* XVI (ed. Böninger, 2011) covers these months and probably prints them; the volume was not consulted. Nothing here is a new text.

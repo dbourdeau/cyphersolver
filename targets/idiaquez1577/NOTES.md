@@ -56,8 +56,8 @@ request of the "new" nobles, whose leading men now make one body with the "old" 
 ever be kept out, it is now, though Genoa is so changeable that nothing can be promised. On the conspiracy, they have
 given the Signoria the King's letter on investigating it and punishing the guilty exemplarily.
 
-State: **read in part** (coherent sentences, 92.5% verbatim, a few holes in some sentences; four fifths of the cipher
-not yet transcribed). An independent blind review (13 Nov 2026) confirmed the state, grade B; see below.
+State: **read in part** (coherent sentences, 92.5% verbatim, a few holes in some sentences; images 3-6 were added
+on 23 Dec 2026, see the end of this page). An independent blind review (13 Nov 2026) confirmed the state, grade B; see below.
 
 ## Notes on the marked places
 

@@ -51,7 +51,7 @@ Two transcriptions, the second blind (a separate Claude Opus agent given the ima
 *cognoscere*, *goverati*, *Gregorio*, *magnifico*.
 
 `v2045_reading.txt`: 225 words, 6 probable and counted as holes, 219 sure (97.3%). "Sure" is our own grade; no
-palaeographer has checked it. `replay.py` prints the raw decode line by line.
+palaeographer has checked it. `replay.py` prints the raw decode line by line (`v2045_decryption.txt`).
 
 Probable: *iandiu*, *vos* and *unice* (small signs added above the line), *beneficio* (the cipher has *benefio*), *lo*
 after it, and the end of the signature. After "18" a faint line at the torn edge begins illegibly, then gives *abbas*
@@ -65,7 +65,7 @@ the bishop of Győr (Bakócz) in the third person, and its writer calls himself 
 
 **Date.** Vestigia dates V2045 and V2046 18 March 1492. The clear of V2046 is dated 18 May. V2925 itself has no year in
 its date; it answers letters "of the 2nd of April", which fits V722 (2 Apr 1492), against Vestigia's 1491 for V2925.
-V2045 says only "die 18": 18 May 1492 is likely, by its company with V2046, but not proved.
+A later pencil note at the head of V2045 reads "1492 Marzo 18 Buda", probably the source of that date. V2045 says only "die 18": 18 May 1492 is likely, by its company with V2046, but not proved.
 
 ## The 1492 key on R1146 and R1147 (1491): failed as it stands
 

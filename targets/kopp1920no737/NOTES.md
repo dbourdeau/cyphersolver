@@ -12,7 +12,7 @@ Status: decoded, not read (`35 / 87` exact words = `40.23%`, `393 / 524` exact s
 
 ## Historical Summary
 
-Transmitted by Viktor Kopp in Berlin to Georgy Chicherin in Moscow (14 December 1920, Radiogram No. 737, Toruń docket 5182, SALAMBO indicator 75533, width 15, providing the first independent cross-dispatch confirmation of targets/lezhava1920no7796/key.json): two-part dispatch relaying (1) Paweł Łapiński's intelligence warning that the Polish government allegedly decided to intern Polish nationals serving on the staff of the future Soviet embassy in Warsaw, and (2) a foreign-trade postscript from Rubinstein to Andrey Lezhava reporting a supplier's three-day ultimatum threatening public resale of defective goods at Soviet expense, recording Kopp's opposition to acceptance even if forfeiting the deposit, and requesting Moscow's final decision.
+Transmitted by Viktor Kopp in Berlin to Georgy Chicherin in Moscow (14 December 1920, Radiogram No. 737, Toruń docket 5182, SALAMBO indicator 75533, width 15, consistent with targets/lezhava1920no7796/key.json): two-part dispatch relaying (1) Paweł Łapiński's intelligence warning that the Polish government allegedly decided to intern Polish nationals serving on the staff of the future Soviet embassy in Warsaw, and (2) a foreign-trade postscript from Rubinstein to Andrey Lezhava reporting a supplier's three-day ultimatum threatening public resale of defective goods at Soviet expense, recording Kopp's opposition to acceptance even if forfeiting the deposit, and requesting Moscow's final decision.
 
 ## Verification and Statistical Controls
 

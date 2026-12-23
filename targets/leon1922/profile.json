@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "L1",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.4.341.2",
    "date": "25 January 1922",
    "year": 1922,
@@ -41,7 +41,7 @@
   },
   {
    "id": "L2",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.4.353.1",
    "date": "1 February 1922",
    "year": 1922,
@@ -77,7 +77,7 @@
   },
   {
    "id": "L3",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.4.358.2",
    "date": "4 February 1922",
    "year": 1922,
@@ -113,7 +113,7 @@
   },
   {
    "id": "L4",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.4.362.1",
    "date": "6 February 1922",
    "year": 1922,
@@ -149,7 +149,7 @@
   },
   {
    "id": "L5",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.4.373.1",
    "date": "20 February 1922",
    "year": 1922,
@@ -185,7 +185,7 @@
   },
   {
    "id": "L6",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.4.419.1",
    "date": "21 March 1922",
    "year": 1922,
@@ -221,7 +221,7 @@
   },
   {
    "id": "L7",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.5.475.2",
    "date": "11 May 1922",
    "year": 1922,
@@ -256,7 +256,7 @@
   },
   {
    "id": "L8",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.7.649.1",
    "date": "31 October 1922",
    "year": 1922,
@@ -371,7 +371,7 @@
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Key rebuilt from the period glosses of three letters and tested, frozen, on letters held out. Not an independent break.",
@@ -440,13 +440,20 @@
   "texts": [
    {
     "doc": "L1",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3276 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "All 18 cipher words are names or ranks and fit the typed sentences; the slip of the time names the same men."
+    },
     "label": "DCXXI.4.341.2, 25 January 1922",
     "transcription": "transcription.txt",
     "decryption": "texts/L1_decryption.txt",
     "reading": "texts/L1_reading.md",
     "translation": "texts/L1_translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 1.0,
     "cipher_words": 18,
     "holes": 0,
@@ -456,13 +463,21 @@
    },
    {
     "doc": "L2",
+    "floor_used": true,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3276 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Seven of nine words come from the key; Lic and Gral are the typist's slips and are counted as holes (short-text floor). The period glosses gave the key."
+    },
     "label": "DCXXI.4.353.1, 1 February 1922",
     "transcription": "transcription.txt",
     "decryption": "texts/L2_decryption.txt",
     "reading": "texts/L2_reading.md",
     "translation": "texts/L2_translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.778,
     "cipher_words": 9,
     "holes": 2,
@@ -472,13 +487,20 @@
    },
    {
     "doc": "L3",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3276 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "General Pérez, Lucas and Ariza: all four words from the key, each fits its sentence."
+    },
     "label": "DCXXI.4.358.2, 4 February 1922",
     "transcription": "transcription.txt",
     "decryption": "texts/L3_decryption.txt",
     "reading": "texts/L3_reading.md",
     "translation": "texts/L3_translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 1.0,
     "cipher_words": 4,
     "holes": 0,
@@ -488,13 +510,21 @@
    },
    {
     "doc": "L4",
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3276 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Names and \"la Sierra\" fit the sentences; Sierra lacks a figure and is counted as a hole."
+    },
     "label": "DCXXI.4.362.1, 6 February 1922",
     "transcription": "transcription.txt",
     "decryption": "texts/L4_decryption.txt",
     "reading": "texts/L4_reading.md",
     "translation": "texts/L4_translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.9,
     "cipher_words": 10,
     "holes": 1,
@@ -504,13 +534,20 @@
    },
    {
     "doc": "L5",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3276 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Connected Spanish on the brigades of Puebla; all 26 words from the key. Glossed at the time; this letter is a key source."
+    },
     "label": "DCXXI.4.373.1, 20 February 1922",
     "transcription": "transcription.txt",
     "decryption": "texts/L5_decryption.txt",
     "reading": "texts/L5_reading.md",
     "translation": "texts/L5_translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 1.0,
     "cipher_words": 26,
     "holes": 0,
@@ -520,13 +557,20 @@
    },
    {
     "doc": "L6",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3276 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Connected Spanish on the men of the former Arenas Division; all 30 words from the key. Glossed at the time; this letter is a key source."
+    },
     "label": "DCXXI.4.419.1, 21 March 1922",
     "transcription": "transcription.txt",
     "decryption": "texts/L6_decryption.txt",
     "reading": "texts/L6_reading.md",
     "translation": "texts/L6_translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 1.0,
     "cipher_words": 30,
     "holes": 0,
@@ -536,13 +580,21 @@
    },
    {
     "doc": "L7",
+    "floor_used": true,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3276 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Held-out letter without a period clear. The place names (Cuetzalan, Zacapoaxtla, Tlatlauqui, Jalacingo) are real towns close to each other in and beside the Sierra de Puebla; the officers' names rest on the key. Zaragoza is counted as a hole."
+    },
     "label": "DCXXI.5.475.2, 11 May 1922",
     "transcription": "transcription.txt",
     "decryption": "texts/L7_decryption.txt",
     "reading": "texts/L7_reading.md",
     "translation": "texts/L7_translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.941,
     "cipher_words": 17,
     "holes": 1,
@@ -552,13 +604,20 @@
    },
    {
     "doc": "L8",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3276 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Held-out letter; 30 of 31 words from the key and the cover address is a full phrase. Nicolas is typed Nicolos and counted as a hole. J and Y were added from the slip of this letter."
+    },
     "label": "DCXXI.7.649.1, 31 October 1922",
     "transcription": "transcription.txt",
     "decryption": "texts/L8_decryption.txt",
     "reading": "texts/L8_reading.md",
     "translation": "texts/L8_translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.968,
     "cipher_words": 31,
     "holes": 1,

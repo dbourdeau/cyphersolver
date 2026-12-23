@@ -40,7 +40,7 @@
   },
   {
    "id": "t2",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "AHN, DIVERSOS-COLECCIONES,195,N.51, PARES 4180419, images 12-13",
    "date": "21 October 1839",
    "year": 1839,
@@ -260,7 +260,8 @@
     "state": "read in part",
     "read_share": 0.906,
     "cipher_words": 53,
-    "holes": 1,
+    "holes": 5,
+    "reading_review": {"grade": "A", "by": "PR review of #3268 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read the Spanish with its English: a connected military report. Four words carry a corrected sign that the context settles; one run before recibir is open. Decoded again from the numbers with key.tsv: the same letters."},
     "cipher_markup": "⟦⟧",
     "summary": "O'Donnell reports that the village is not fit to be fortified, places it in relation to the line Espartero wants to hold, and says he will stay there for orders.",
     "note": "Second transcription and second reading by the same model. No reading_review: it is for the reviewer."
@@ -273,10 +274,12 @@
     "reading": "texts/5351_reading.md",
     "translation": "texts/5351_translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.5,
+    "floor_used": true,
     "cipher_words": 4,
-    "holes": 0,
+    "holes": 2,
+    "reading_review": {"grade": "A", "by": "PR review of #3268 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "One clear sentence. Camarillas stands in clear in the same letter, and fortificarlo needs two corrected numbers; both are counted as holes, within the floor for short texts."},
     "cipher_markup": "⟦⟧",
     "summary": "O'Donnell will reconnoitre Camarillas the next day and say whether it should be fortified.",
     "note": "Second transcription and second reading by the same model. No reading_review: it is for the reviewer."
@@ -292,7 +295,8 @@
     "state": "read in part",
     "read_share": 0.524,
     "cipher_words": 21,
-    "holes": 0,
+    "holes": 10,
+    "reading_review": {"grade": "B", "by": "PR review of #3268 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "The Spanish makes connected sense around the clear text, but ten of 21 words need a corrected number, nine numbers on the sense alone, so the wording is not secure in Fortanete, avanzando, viveres and Villafranca."},
     "cipher_markup": "⟦⟧",
     "summary": "O'Donnell advises against the movement on Fortanete unless Espartero's troops cross the Guadalope, for want of provisions and a cart road.",
     "note": "Second transcription and second reading by the same model. No reading_review: it is for the reviewer."

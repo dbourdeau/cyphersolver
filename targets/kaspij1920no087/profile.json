@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "cat11285",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.665, part 3, PDF p. 26",
       "date": "1920-12-03",
       "year": 1920,
@@ -74,7 +74,7 @@
     {
       "date": "2026-12-23",
       "kind": "sibling key",
-      "what": "Deciphered 211 cipher units via Kaspij 1920 2-digit Russian substitution cipher (targets/kaspij1920), reproducing 13/31 exact words (41.94%).",
+      "what": "Deciphered 211 cipher units via Kaspij 1920 2-digit Russian substitution cipher (targets/kaspij1920), reproducing 10/31 exact words (32.26%) with the published table.",
       "result": "worked",
       "technique": [
         "key-structure hypothesis"
@@ -118,7 +118,7 @@
       "key.json"
     ],
     "method": "read with known key",
-    "method_basis": "Applied Kaspij 1920 2-digit Russian substitution cipher (targets/kaspij1920) to 85 groups (211 units), reproducing 13 of 31 cipher words literally (41.94%, 0.0% unmarked differences).",
+    "method_basis": "Applied Kaspij 1920 2-digit Russian substitution cipher (targets/kaspij1920) to 85 groups (211 units), reproducing 10 of 31 cipher words literally (32.26%, 0.0% unmarked differences).",
     "contribution": [
       "transcription",
       "sender or date identified"
@@ -133,7 +133,7 @@
     "validation": {
       "date": "2026-12-23",
       "verdict": "pass",
-      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (13/31 exact words = 41.9%, 0.0% unmarked, reproduces), docs/_check_reading.py, and two 5,000-trial controls in control.py (z = 10.59 / 6.86, 0/5000 exceedances)."
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (10/31 exact words = 32.3%, 0.0% unmarked, reproduces), docs/_check_reading.py, and two 5,000-trial controls in control.py (z = 10.59 / 6.86, 0/5000 exceedances)."
     },
     "fraction_read": 0.322581,
     "fraction_read_unit": "words",

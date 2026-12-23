@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "9921-A",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9921, PDF p. 13",
    "date": "27 Apr 1878",
    "year": 1878,
@@ -41,7 +41,7 @@
   },
   {
    "id": "9921-S14",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9921, PDF p. 14",
    "date": "27 Apr 1878",
    "year": 1878,
@@ -77,7 +77,7 @@
   },
   {
    "id": "9921-S29",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9921, PDF p. 29",
    "date": "14 Jun 1878",
    "year": 1878,
@@ -113,7 +113,7 @@
   },
   {
    "id": "9921-S42",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9921, PDF p. 42-43",
    "date": "19 Jun 1878",
    "year": 1878,
@@ -149,7 +149,7 @@
   },
   {
    "id": "9921-S46",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9921, PDF p. 46",
    "date": "21 Jun 1878",
    "year": 1878,
@@ -185,7 +185,7 @@
   },
   {
    "id": "9921-H",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9921, PDF p. 40-41",
    "date": "13 Jul 1878",
    "year": 1878,
@@ -341,7 +341,7 @@
    "verdict": "fail",
    "notes": "Pre-registered held-out test (verification/): lexical coverage 0.811 against a bar of 0.85; best of 200 shuffled keys 0.421. The held-out telegram is one the ministry itself could not understand in 1878 (note on p. 41): the cipher clerk's slips (wrong homophones, dropped letters, garbled runs) break the word segmentation. Decoded after the measurement, it reads as plain Spanish (reading_H.md). Recorded as a failure, not re-run. Transcriptions by a model; no second reader."
   },
-  "class": "not read",
+  "class": "read in part",
   "verification": [
    "statistical test",
    "contemporary decipherment"
@@ -392,11 +392,11 @@
     "detail": "Not yet tried with this key."
    }
   ],
-  "notes": "Decoded, not read: no reading_review yet. On our own count 82.3% of the cipher words are sure and 98.1% sure or probable (word_table.tsv); the pre-registered test failed its absolute bar (0.811 < 0.85) and is reported as such.",
-  "fraction_read": 0.823,
+  "notes": "Read in part: 187 of 215 cipher words (87.0%), counting the decipherments of the time beside the telegrams of 14 and 21 June. By the key alone 82.3% of the cipher words are sure and 98.1% sure or probable (word_table.tsv); the pre-registered test failed its absolute bar (0.811 < 0.85) and is reported as such.",
+  "fraction_read": 0.87,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "word_table.tsv (scripts/c_words.py): 177 of 215 cipher words sure in the six readings; with probable words 0.981.",
+  "fraction_read_source": "187 of 215 cipher words: 123 of 150 sure in the four telegrams without a decipherment, 64 of 65 in the two that have one of the time. By the key alone 177 of 215 (0.823), word_table.tsv, scripts/c_words.py.",
   "key_file": "key.tsv",
   "texts": [
    {
@@ -408,7 +408,11 @@
     "language": "es",
     "summary": "Canales reports that the men hired in Texas crossed from the other side, that an attack on Reynosa is expected, and that he is sending fifty dragoons. 31 of 39 cipher words sure, 7 probable.",
     "translation": "texts/translation_A.md",
-    "state": "decoded, not read"
+    "state": "read in part",
+    "cipher_words": 39,
+    "holes": 8,
+    "read_share": 0.795,
+    "reading_review": {"grade": "B", "by": "PR review of #3082 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read the Spanish as sentences with its English. The message follows (men crossing, Reynosa threatened, fifty dragoons sent); one run has no reading and seven words are probable."}
    },
    {
     "doc": "9921-S14",
@@ -419,7 +423,11 @@
     "language": "es",
     "summary": "Quotes General Cuéllar: the Lerdists left Brownsville and will cross to strike, with Salinas and a party from Davis to Menchaca; Canales has given orders. 27 of 32 cipher words sure, 3 probable.",
     "translation": "texts/translation_S14.md",
-    "state": "decoded, not read"
+    "state": "read in part",
+    "cipher_words": 32,
+    "holes": 5,
+    "read_share": 0.844,
+    "reading_review": {"grade": "B", "by": "PR review of #3082 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read the Spanish as sentences with its English. The warning follows; two runs have no reading, and the sentence with \"su convinaciones, darte un golpe\" stays rough."}
    },
    {
     "doc": "9921-S29",
@@ -430,7 +438,11 @@
     "language": "es",
     "summary": "To General Manuel González: the fiscal year and the fear of inspector Cortez leave Canales unable to cover his budget; he asks for help. 29 of 39 cipher words sure, 9 probable.",
     "translation": "texts/translation_S29.md",
-    "state": "decoded, not read",
+    "state": "read",
+    "cipher_words": 39,
+    "holes": 1,
+    "read_share": 0.974,
+    "reading_review": {"grade": "A", "by": "PR review of #3082 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read the Spanish with its English against the decipherment of the time on PDF p. 27: one connected request for money. Counted with that decipherment beside the cipher; only the run \"uae\" has no counterpart in it. By the key alone 29 of 39 words are sure."},
     "contemporary": "texts/contemporary_S29.txt"
    },
    {
@@ -442,7 +454,11 @@
     "language": "es",
     "summary": "He has asked several times for funds to pay his force and had no answer; matters of the stomach cannot wait. 21 of 24 cipher words sure, 3 probable.",
     "translation": "texts/translation_S42.md",
-    "state": "decoded, not read"
+    "state": "read in part",
+    "cipher_words": 24,
+    "holes": 3,
+    "read_share": 0.875,
+    "reading_review": {"grade": "A", "by": "PR review of #3082 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read the Spanish as sentences with its English: connected, three probable words that fit the clear text around them."}
    },
    {
     "doc": "9921-S46",
@@ -453,7 +469,11 @@
     "language": "es",
     "summary": "General Soto, sent back to Mier, asks for three thousand pesos to move; Canales has not a peso to send. 25 of 26 cipher words sure, 1 probable.",
     "translation": "texts/translation_S46.md",
-    "state": "decoded, not read",
+    "state": "read",
+    "cipher_words": 26,
+    "holes": 0,
+    "read_share": 1.0,
+    "reading_review": {"grade": "A", "by": "PR review of #3082 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read the Spanish with its English against the decipherment of the time on PDF p. 45: connected throughout. By the key alone 25 of 26 words are sure."},
     "contemporary": "texts/contemporary_S46.txt"
    },
    {
@@ -465,7 +485,11 @@
     "language": "es",
     "summary": "Naranjo reports American forces about to invade by Piedras Negras; Canales cannot resist a formal attack but no post will be lost without bloodshed. The ministry noted it could not understand the cipher. 44 of 55 cipher words sure, 11 probable.",
     "translation": "texts/translation_H.md",
-    "state": "decoded, not read"
+    "state": "read in part",
+    "cipher_words": 55,
+    "holes": 11,
+    "read_share": 0.8,
+    "reading_review": {"grade": "B", "by": "PR review of #3082 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read the Spanish as sentences with its English: connected and clear in sense, but eleven words rest on corrected slips of the cipher clerk."}
    }
   ],
   "parts": [
@@ -480,8 +504,8 @@
     "label": "Telegrams of 14 and 21 June 1878",
     "records": "PDF p. 29 (decipherment p. 27), PDF p. 46 (decipherment p. 45)",
     "method": "read from existing decipherment",
-    "extent": "partial",
-    "basis": "The ministry's decipherments cover both telegrams; transcribed here and checked word by word against the cipher (54 of 65 cipher words sure through the key alone). Partial until a reader records a reading_review."
+    "extent": "complete",
+    "basis": "The ministry's decipherments cover both telegrams; transcribed here and checked word by word against the cipher (54 of 65 cipher words sure through the key alone)."
    }
   ],
   "key_evidence": "Four more telegrams of the file with their decipherments of the time, not used to build the key: PDF p. 27 for p. 29, p. 45 for p. 46, p. 33 for p. 34, p. 48 for p. 49 (key_evidence_pairs.tsv, scripts/c_pairs.py). 68 of 91 cipher words agree letter for letter; the others are named slips or paraphrases. They bear out 47 of the 59 values and contradict none."

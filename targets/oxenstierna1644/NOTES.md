@@ -1,6 +1,6 @@
 # oxenstierna1644: Axel Oxenstierna to his son Johan, Stockholm, 7/17 June 1644 (APW II C 1 no. 182; catalogue 11833)
 
-Status: read in part (6 of 13 cipher words, 46.2%). The two cipher runs that the editors of the Acta Pacis Westphalicae left unread, noting that the Stockholm keys fail, are in the letter table of `spens1626` and `rusdorff1625` with every number lowered by 5. The second run ends in plain Latin: *cuius ingenium mihi est notum*, "whose nature is known to me".
+Status: decoded, not read (6 of 13 cipher words sure, 46.2%; the manuscript and Gjörwell's edition are still to be compared). The two cipher runs that the editors of the Acta Pacis Westphalicae left unread, noting that the Stockholm keys fail, are in the letter table of `spens1626` and `rusdorff1625` with every number lowered by 5. The second run ends in plain Latin: *cuius ingenium mihi est notum*, "whose nature is known to me".
 
 Contributed by Brice Dudout (L'Europe chiffrée), 22 Dec 2026, with Claude Opus 5.6 agents. The letter table is Viktor Kvant's (`spens1626`) and George Lasry's (`rusdorff1625`); only the shift and its use here are new.
 

@@ -128,7 +128,7 @@
     "class": "read in part",
     "key": "recovered",
     "method": "read with known key",
-    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged (zero cells altered) together with the 22-column Order 091 permutation recovered from the 482-digit payload; classified 'read in part' under the strict 95% literal-word rule because single-digit wireless slips affect 12 words and one Leipzig suburb/street modifier ([Юнштеттер]) is conservatively bracketed (48/61 exact words = 78.69%, 228/241 exact pairs = 94.61%, 0.0% unmarked differences).",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged (zero cells altered) together with the 22-column Order 091 permutation recovered from the 482-digit payload; classified 'read in part' under the strict 95% literal-word rule because single-digit wireless slips affect 13 words (48/61 exact words = 78.69%, 228/241 exact pairs = 94.61%, 0.0% unmarked differences).",
     "contribution": [
       "transcription",
       "key recovered",
@@ -178,14 +178,9 @@
     ],
     "gaps": [
       {
-        "item": "Twelve single-digit wireless reception slips ([д]ве, пять[со]т, [Сообщите], п[я]ть, тыся[ч], ч[то]бы, сообщ[и]л, [Мо]скву, ч[то], из[ве]стно, событи[я]х, од[ин], пере[д]аите)",
+        "item": "Thirteen single-digit wireless reception slips ([д]ве, пять[со]т, [Сообщите], п[я]ть, тыся[ч], ч[то]бы, сообщ[и]л, [Мо]скву, ч[то], из[ве]стно, событи[я]х, од[ин], пере[д]аите)",
         "blocker": "illegible",
         "detail": "Single-witness handwritten Polish wireless intercept log with no parallel NARA M316 or Moscow archive copy staged"
-      },
-      {
-        "item": "Leipzig address modifier [Юнштеттер] before Хеинвег три три (Hainweg 33)",
-        "blocker": "needs-physical-access",
-        "detail": "Literal pairs 76-23-74-06-14-06-03 read юнштеттер; conservatively bracketed as a hole pending a Leipzig directory check for Simon Yakubovich at Hainweg 33"
       }
     ],
     "fraction_read": 0.786885,
@@ -211,7 +206,8 @@
         "read_share": 0.786885,
         "cipher_words": 61,
         "holes": 13,
-        "summary": "Maxim Litvinov instructs Polpred Yuri Lutovinov in Berlin (1) to remit 2,500 German marks monthly from extraordinary expenses to Simon Yakubovich at Hainweg 33 in Leipzig (Nr 1497); (2) to deliver a message for Comrade Thomas (Jacob Reich) from Vasil Kolarov and Mikhail Kobetsky asking Alkalai to hand 5,000 marks to Lyuba Dimitrova and report immediately to Moscow what he knows of events in Bulgaria (Nr 252); and (3) to pass Soviet message Nr 192 to Orlov."
+        "reading_review": {"grade": "B", "by": "PR review of #3092 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Connected Russian in three numbered paragraphs (monthly 2,500 marks to a Leipzig address; Alkalai, Lyuba Dimitrova and Bulgaria; a message for Orlov). Decode rebuilt from the committed groups with the corrected group 51982; 48 of 61 words literal, 13 one-digit slips in brackets."},
+        "summary": "Maxim Litvinov instructs Polpred Yuri Lutovinov in Berlin (1) to remit 2,500 German marks monthly from extraordinary expenses to Simon Yakubovich at Ranstädter Steinweg 33 in Leipzig (Nr 1497); (2) to deliver a message for Comrade Thomas (Jacob Reich) from Vasil Kolarov and Mikhail Kobetsky asking Alkalai to hand 5,000 marks to Lyuba Dimitrova and report immediately to Moscow what he knows of events in Bulgaria (Nr 252); and (3) to pass Soviet message Nr 192 to Orlov."
       }
     ]
   }

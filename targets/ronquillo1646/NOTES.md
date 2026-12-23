@@ -1,6 +1,6 @@
 # ronquillo1646: Antonio Ronquillo to the Duke of Arcos, Rome, April 1646 (AHNOB OSUNA,C.3456, D.102 and D.104): the royal cipher K1 extended from two decipherments of the time
 
-Status: solved at the time (the decipherments D.103 and D.105 lie in the same bundle; the text is theirs). New here: the match with the K1 key, about 90 sign values that the 1645 key does not have, and one held-out test (0.857 of the letters of D.102, best of 200 shuffled keys 0.286; the 1645 key alone 0.745).
+Status: no write-up. Solved at the time (the decipherments D.103 and D.105 lie in the same bundle; the text is theirs). New here: the match with the K1 key, about 90 sign values that the 1645 key does not have, and one held-out test (0.857 of the letters of D.102, best of 200 shuffled keys 0.286; the 1645 key alone 0.745).
 
 Contributed by Brice Dudout (L'Europe chiffrée), 22 Dec 2026, with Claude Opus 5.6 agents. Images: PARES 6449321 (D.102-103) and 6449341 (D.104-106), Ministerio de Cultura, Archivo Histórico de la Nobleza, downloaded 28 Oct 2026. None is included.
 

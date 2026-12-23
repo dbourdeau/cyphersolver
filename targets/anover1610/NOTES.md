@@ -56,12 +56,12 @@ from two crops and not re-checked sign by sign.
   14 May 1610) proposes that the claims on Jülich and Cleves be brought to terms of justice and that arms be laid down together; the
   King answers by the channel proposed to him, and tells the Archduke to dismiss the troops raised most recently and send the rest back to
   their garrisons if the Queen dismisses hers, the matter to be decided by law. It fits the history (Lerma, five weeks after Henri IV's
-  assassination, the Jülich-Cleves crisis, "tío" = Albert, Philip III's maternal uncle). **Read in part: about 87% of the words**
-  (298 words, 40 holes, counted at the PR review; some words are filled from context without brackets, such as "Su Alteza" and "los pretensores").
+  assassination, the Jülich-Cleves crisis, "tío" = Albert, Philip III's maternal uncle). **Read in part: 88.6% of the words**
+  (264 of 298; 40 holes at the PR review of #2529, 34 since 23 Dec 2026, below; some words are filled from context without brackets, such as "Su Alteza" and "los pretensores").
 - **I 242,59 and I 242,60** (425639 and 425637): the same cédula, Lerma, 10 May 1610, the second marked "Triplicada" and in other
   homophones. On the reading: money is being provided and bills of exchange for 400,000 ducats sent "a mi tío"; the addressee is charged to see that it
-  is spent only on the defence of "esos Estados" if the enemy attacks them; the dispatch is also written in duplicate in other ciphers in case
-  it is intercepted. **Read: about 95% of the words** (106 words, 5 holes). The contributor used I 242,60 as a crib for I 242,59, so the
+  is spent only on the defence of "esos Estados" if the King of France attacks them; the dispatch is also written in others in case
+  it is taken in France (both corrected 23 Dec 2026, below). **Read: 96.2% of the words** (102 of 106). The contributor used I 242,60 as a crib for I 242,59, so the
   agreement is not a blind test.
 - **Key**: his table is this target's `key.tsv` extended, not a fresh fit. Rows added at the end of `key.tsv` (49 signs with a value, graded:
   8 C where the pair I 242,59 / 242,60 puts the sign against a C sign of the same value, 33 M occurring twice or more, 8 I once; none of them matched with a
@@ -145,7 +145,7 @@ BNE Mss/8695 vol. 1 has two letters of Philip III to Fuentes in this cipher, f. 
 - **I 242,35: 40 holes become 34 (264 of 298 words, 88.6%).** ninguna, paz, mucho, Francia (twice), Flandes. Four more proposals are not counted.
 - Rows 36, 42 and 77 look wrong (`corrections.tsv`).
 
-These counts start from the review's totals and are not in `profile.json`; the readings, translations and shares filed on 17 Dec are untouched.
+These counts start from the review's totals. At the review of #3289 the counted corrections were put into the readings, the translations and `profile.json`.
 
 ## Credits
 

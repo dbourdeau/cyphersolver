@@ -11,7 +11,7 @@ Status: read in part (`8 / 13 = 61.5%` exact words under published `targets/kasp
 
 ### Edited Reading (`reading.md`)
 
-> На нр кцкх. [Тов] [Вануши] [отстранен] от [должности] [военкома] Барятинскии приказом флоту. Усупов
+> На нр кцкх. [Тов] [Вануши] [отстранен] от [должности] [военкома] Барятинскии приказом [ф]лоту. Усупов
 
 ### English Translation (`translation.md`)
 
