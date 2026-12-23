@@ -1,0 +1,259 @@
+{
+ "schema_version": 1,
+ "target": "ronquillo1646",
+ "title": "Antonio Ronquillo to the Duke of Arcos, Rome, April 1646 (AHNOB OSUNA,C.3456, D.102 and D.104; catalogue 748): royal cipher K1 extended from the decipherments of the time",
+ "documents": [
+  {
+   "id": "d102",
+   "read": "read",
+   "shelfmark": "AHNOB (Toledo), OSUNA,C.3456,D.102 (PARES 6449321, images 1-2); decipherment D.103 (images 4-5)",
+   "date": "25-27 Apr 1646",
+   "year": 1646,
+   "country": "Spain",
+   "route": "Antonio Ronquillo (Rome) -> Rodrigo Ponce de León, Duke of Arcos, viceroy (Naples)",
+   "places": {
+    "from": "Rome",
+    "to": "Naples"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "D.103, a clerk's clear copy of the whole letter, in the same item."
+   },
+   "length": {
+    "tokens": 606,
+    "distinct": 134,
+    "unit": "symbols",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "PARES 6449321, 1008 x 1340 px",
+    "image_quality": "good",
+    "notes": "Two blind transcriptions by AI agents; no person checked the signs."
+   }
+  },
+  {
+   "id": "d104",
+   "read": "read",
+   "shelfmark": "AHNOB (Toledo), OSUNA,C.3456,D.104 (PARES 6449341, images 1-4); decipherment D.105 (images 5-12)",
+   "date": "1646",
+   "year": 1646,
+   "country": "Spain",
+   "route": "Antonio Ronquillo (Rome) -> Rodrigo Ponce de León, Duke of Arcos, viceroy (Naples)",
+   "places": {
+    "from": "Rome",
+    "to": "Naples"
+   },
+   "language": "Spanish",
+   "pages": 4,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "D.105, a clerk's clear copy, in the same item; it goes on after the cipher pages that are imaged."
+   },
+   "length": {
+    "tokens": 1389,
+    "distinct": 192,
+    "unit": "symbols",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "PARES 6449341, 1022 x 1332 px",
+    "image_quality": "good",
+    "notes": "Two blind transcriptions by AI agents; no person checked the signs."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Philip IV's royal cipher K1, 1645-46 variant: numbers in series of five for syllables, two-letter groups for syllables, single letters, three-letter groups and numbers from 100 for words, underlined letters for words mostly in c, marks that change the vowel, nulls.",
+  "symbol_kind": "digits and symbols",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "dots"
+  },
+  "diacritics": {
+   "used": true,
+   "note": "cross, double bar and ÷ change the value; a small crossed mark above a sign cancels it"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names",
+    "places",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "sibling_key": "targets/ronquillo1645/key.tsv",
+  "distinct_symbols": 219
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "D.103 and D.105, decipherments by a clerk of the time, in the same two PARES items. No published key for these letters found; the 1645 K1 keys are in this repository.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "sibling key"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout set the rules (protocol before measurement, controls, no image republished). AI agents transcribed, aligned, measured and wrote. No person checked the transcription.",
+  "models": [
+   "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "Six cipher pages transcribed twice, blind to the clear pages: 1,874 of 1,995 signs agree (93.9%).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "what": "D.104 aligned with its decipherment D.105 by dynamic programming, starting from the 1645 key; about 70 values added or confirmed, then frozen.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "One measurement on D.102 against D.103: 0.857 of the letters, best of 200 shuffled keys 0.286; the 1645 key alone 0.745. Bars 0.85 and +0.30 set beforehand.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "what": "After the test, 24 more values read from D.102 against D.103, marked as such.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The 1645 K1 key (matched from ronquillo1645) was extended by aligning D.104 with its decipherment of the time and tested once on D.102.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "verification": [
+   "statistical test",
+   "contemporary decipherment"
+  ],
+  "validation": {
+   "date": "2026-12-22",
+   "verdict": "pass",
+   "file": "verification/RESULT-D102.txt",
+   "notes": "Contributor's held-out test (not docs/_validate.py): 0.857 against 0.286 for the best of 200 shuffled keys. Hashes kept on this machine only."
+  },
+  "fraction_read": 0.997,
+  "fraction_read_unit": "tokens",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "cipher signs with a value in key.tsv: 1,990 of 1,995; the sense comes from the decipherments of the time",
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "D.103 and D.105, the clerk's decipherments the values were drawn from",
+    "date": "1646"
+   },
+   {
+    "who": "impossiblebearclaw",
+    "role": "key or decipherment used",
+    "note": "ronquillo1645/key.tsv, the starting key; PR #3099 also has 7 = h, soz = cho and san = auisa",
+    "date": "2026-12-21",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2981"
+   },
+   {
+    "who": "kvant",
+    "role": "key or decipherment used",
+    "note": "K1 values from OSUNA,CT.2 and AGS EST,LEG,3600 taken up in the 1645 key",
+    "date": "2026-12-09",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1651"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "cipher and clear pages transcribed; K1 extended and tested on a held-out letter",
+    "date": "2026-12-22"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "five signs without a value (S, 54, q, ha+, 50+)",
+    "blocker": "workable",
+    "detail": "one case each"
+   },
+   {
+    "item": "values with one witness only",
+    "blocker": "workable",
+    "detail": "other K1 letters of 1645-46 may confirm them"
+   },
+   {
+    "item": "no person has checked the signs",
+    "blocker": "not-attempted"
+   }
+  ],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "d102",
+    "label": "Ronquillo to Arcos, Rome, 25-27 April 1646 (D.102)",
+    "transcription": "transcription_D102.txt",
+    "decryption": "decryption_D102.txt",
+    "contemporary": "contemporary_D103.txt",
+    "reading": "reading_D102.txt",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "summary": "An informer tells Ronquillo of a secret meeting at a Rome inn and of French plans against Naples: Capua to be seized, Taranto to shelter the fleet. He asks that, if he is caught, he not be freed at once, so that the French do not suspect him.",
+    "note": "The reading is the decipherment of the time, not ours."
+   },
+   {
+    "doc": "d104",
+    "label": "Ronquillo to Arcos, Rome, 1646 (D.104)",
+    "transcription": "transcription_D104.txt",
+    "decryption": "decryption_D104.txt",
+    "contemporary": "contemporary_D105.txt",
+    "reading": "reading_D104.txt",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "summary": "The Pope complains that Spanish cavalry entered his state, then, in tears, all but declares himself for a league with Spain; Ronquillo hopes the Count of Oñate can conclude it and reports Pamphili's and Panciroli's good will.",
+    "note": "The reading is the decipherment of the time, not ours."
+   }
+  ]
+ }
+}
