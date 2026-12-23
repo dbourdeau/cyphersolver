@@ -21,8 +21,19 @@ GPT-6.3 Astra (high) ran the ciphertext-only width screen and 39 selected-width 
 
 Polish intercept staff preserved the ciphertext. Daniel Bourdeau’s catalogue survey identified the dispatch and its continuation. G. A. Belov and the editorial board published the circular in 1959, and G. A. Galoyan cited their edition in 1977. The Stomoniakov solver and frozen language corpus by tttzqw with Gemini 4 Carbon and earlier Berlin and Kopp work by Craig Vander Galien and collaborators supplied method and training precedent. This contribution adds the full Warsaw transcription, its independently fitted provisional order and the link to the previously published circular. [Attribution and scope](PRIOR_ART.md)
 
+## Word count
+
+**99 of 129 words read (0.767), 30 holes**, against the complete circular printed in 1959. Counted on 18 December 2026 by an AI agent. A second agent went through the key output word by word on 23 December 2026 and found the same 30 holes. No person has checked it. [Word table](words.tsv) · [Holes against the print](evidence/print-word-match.tsv) · run `python3 -I count_words.py`
+
+- **Rule.** A word is read only when every letter stands in the key output as [decryption.txt](decryption.txt) has it and the word is in the form its sentence needs. Allowed: the transliteration of this traffic (Q for the soft sign, W or IU for ю, IA for я, SC or SCH for щ, J for ж, H for х, E for е, ё and э, I for и and й) and compounds usual in it (GERMAROK). A repaired, supplied, masked, wrong or doubtful letter makes the word a hole, and so does a guess. The separator X and punctuation spelled out (STOP, TOCHKA, DVOETOCHIE, KAVYCHKI) are left out. Initials and surname are one word. Letters that cannot be divided into words count as one word for every six letters, rounded up, which is an estimate. Here the print also decides the word division and the spelling.
+- **Holes.** 27 words have a corrupted letter (ULOMSNISU for Ульманису, PREDSAAOITELITM for представителям, KIR for мир). One has the masked slot 773 (FIKCII?). Two are spellings that differ from the print (OFFICIALQNAIA, MEEROVICHU for Мееровицу). With those two the figure is 101 of 129 (0.783).
+- **What the exact words say.** Notes are to be sent by radio. Wrangel, Savinkov and the Entente are named. In the Berdichev armistice commission the Poles refused responsibility for someone (the damaged name is Petliura in the print) and refused to say where his troops were.
+- **What is uncertain.** The print supplies the full text, which is the work of the 1959 editors. The printed text is not copied here; [measure_print.py](measure_print.py) repeats the alignment for anyone who has the volume (no. 150, pp. 295–296).
+- **Class.** The text stays *decoded, not read*. It is under 80%. Whether it may be called read in part, now that each gap is blocked from outside, is left to the maintainers.
+
 ## Remaining gaps
 
-- The original type at wire slot 773 remains uncertain. The 1959 edition supplies an editorial value for the corresponding output position.
-- The drafting, dispatch and radio dates are distinct. The archive copy or transmission register behind the edition is still needed to establish the full sequence and its relation to other copies.
-- The selected-width controls reuse the same message. A period key sheet or reuse on a separately identified cable has yet to establish the scope of the fitted order. Allegations in the message remain attributed to their sources. [Context summary](CONTEXT.md)
+- 27 words with a corrupted letter - blocker: needs-physical-access; the faults are in the Polish intercept copy, the only one known. A cleaner copy would have to come from the Soviet outgoing file or another intercept.
+- The original type at wire slot 773 remains uncertain - blocker: illegible; it was inspected on the only known copy. The 1959 edition supplies an editorial value for the corresponding output position.
+- The drafting, dispatch and radio dates are distinct - blocker: needs-physical-access. The archive copy or transmission register behind the edition is still needed to establish the full sequence and its relation to other copies.
+- The selected-width controls reuse the same message - blocker: no-key-material. A period key sheet or reuse on a separately identified cable has yet to establish the scope of the fitted order. Allegations in the message remain attributed to their sources. [Context summary](CONTEXT.md)

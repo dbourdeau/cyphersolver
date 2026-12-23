@@ -2,7 +2,7 @@
  "slug": "beylon1769",
  "anchor": "no42",
  "title": "No. 42: the whole letter, group by group",
- "caption": "All 201 groups of no. 42 looked up in the plaintext-to-number table of F 474 image 18, inverted (the table as the contributor read it from the image, not checked by a person). Table values are shown as the table gives them, so a few differ from the modern spelling of the reading (for example recevrez, icy, letré); 841, 770 and 812 are not read and the guess lus for 488 (the table gives Louis) is marked.",
+ "caption": "All 201 groups of no. 42 looked up in the plaintext-to-number table of F 474 image 18, inverted (the table as the contributor read it from the image, not checked by a person). Table values are shown as the table gives them, so a few differ from the modern spelling of the reading (for example recevrez, icy, letré); 812 is not read. Three places are marked as doubtful: 841 taken as 481 la (a guess), and 809 and 488, slips for 803 i and 485 lu, seen on the images.",
  "unit": "code groups",
  "key_note": "Table of F 474 image 18, inverted: single letters are 783-819, syllables and words between, and l'Abbe Duprat 214, Baron de Breteuil 239, Beylon 251. The values of 326 and 239 are names.",
  "tokens": [
@@ -38,9 +38,9 @@
   },
   {
    "g": "841",
-   "p": "?",
+   "p": "la",
    "w": 1,
-   "cls": "unk"
+   "cls": "unc"
   },
   {
    "g": "801",
@@ -246,12 +246,13 @@
   },
   {
    "g": "809",
-   "p": "o"
+   "p": "i",
+   "cls": "unc"
   },
   {
    "g": "770",
-   "p": "?",
-   "cls": "unk"
+   "p": "zé",
+   "cls": ""
   },
   {
    "g": "784",
@@ -739,7 +740,7 @@
   },
   {
    "g": "488",
-   "p": "lus",
+   "p": "lu",
    "cls": "unc"
   },
   {

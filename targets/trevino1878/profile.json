@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "target": "trevino1878",
- "title": "Gen. Gerónimo Treviño, Monterrey, to the Minister of War, 10 June 1878: part-cipher telegram on Naranjo and the lack of money (catalogue 11481) [decoded, not read; no held-out test, key proposed, not validated]",
+ "title": "Generals Gerónimo Treviño and Francisco Naranjo, Monterrey, to the Minister of War, April to June 1878: four part-cipher telegrams in one homophonic key (catalogue 11481 and siblings) [read in part]",
  "documents": [
   {
    "id": "9920-50",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9920, PDF p. 50-51",
    "date": "10 Jun 1878",
    "year": 1878,
@@ -37,15 +37,120 @@
     "image_quality": "good",
     "notes": "Transcribed by a Claude agent (Opus 5.6) from the Memórica PDF (150 dpi images); then a second, blind transcription by another Claude agent that saw only the images. The two agree except where NOTES.md says so. No person has checked it."
    }
+  },
+  {
+   "id": "9922-16",
+   "read": "read in part",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9922, PDF p. 21",
+   "date": "16 May 1878",
+   "year": 1878,
+   "country": "Mexico",
+   "route": "Gen. Gerónimo Treviño (Monterrey) -> Minister of War (Mexico City)",
+   "places": {
+    "from": "Monterrey",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of the cipher passages was found in the neighbouring pages of the file."
+   },
+   "length": {
+    "tokens": 227,
+    "distinct": 44,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_9922-16.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9922.pdf#page=21",
+    "image_quality": "good",
+    "notes": "Transcribed by a Claude agent (Opus 5.6), who already had the key, and hashed before decoding; a second Claude agent, given only the images, agrees on every number. No person has checked it."
+   }
+  },
+  {
+   "id": "9919-04",
+   "read": "read in part",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9919, PDF p. 6-7",
+   "date": "5 April 1878",
+   "year": 1878,
+   "country": "Mexico",
+   "route": "Gen. Francisco Naranjo (Monterrey) -> Minister of War (Mexico City)",
+   "places": {
+    "from": "Monterrey",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of the cipher passages was found in the neighbouring pages of the file."
+   },
+   "length": {
+    "tokens": 91,
+    "distinct": 34,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_9919-04.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9919.pdf#page=6",
+    "image_quality": "good",
+    "notes": "Transcribed by a Claude agent (Opus 5.6), who already had the key, and hashed before decoding; a second Claude agent, given only the images, agrees on every number. No person has checked it."
+   }
+  },
+  {
+   "id": "9919-18",
+   "read": "read in part",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9919, PDF p. 24-26",
+   "date": "7 May 1878",
+   "year": 1878,
+   "country": "Mexico",
+   "route": "Gen. Francisco Naranjo (Monterrey) -> Minister of War (Mexico City)",
+   "places": {
+    "from": "Monterrey",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of the cipher passages was found in the neighbouring pages of the file."
+   },
+   "length": {
+    "tokens": 151,
+    "distinct": 39,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_9919-18.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9919.pdf#page=24",
+    "image_quality": "good",
+    "notes": "Transcribed by a Claude agent (Opus 5.6), who already had the key, and hashed before decoding; a second Claude agent, given only the images, agrees on every number. No person has checked it."
+   }
   }
  ],
  "system": {
   "types": [
    "homophonic"
   ],
-  "summary": "Homophonic substitution, numbers 1-75: vowels in 1-19 (three numbers each: a 3 6 9, e 10 12 19, i 2 4 8, o 1 5 7, u 11 13 16), consonants 18-75 in an order not recovered.",
+  "summary": "Homophonic substitution, numbers 1-89, one letter per number. Vowels in 1-19 (a 3 6 9, e 10 12 19, i 2 4 8, o 1 5 7, u 11 13 16); consonants from 15 up in an order not recovered. Used by Treviño and Naranjo alike.",
   "symbol_kind": "digits",
-  "distinct_symbols": 43,
+  "distinct_symbols": 62,
   "diacritics": {
    "used": false
   },
@@ -66,22 +171,24 @@
    "exists": "no",
    "found": "not found",
    "used": false,
-   "where": "No decipherment found: repository (main c2583d09dda, open pull requests, issues and contributor branches, 22 Dec 2026); catalogue vetting of 21 Dec 2026 (DECODE dump, local copies of Cryptiana unsolved.htm and GL.htm, Narváez 2015). The live DECODE, HCPortal and the thematic pages of Cryptiana were not searched, so this is not conclusive."
+   "where": "No decipherment found for the three telegrams added on 23 Dec 2026: repository (main 205ce9305af, pull requests, issues), DECODE public search of the same day by name (Treviño 0 records, Naranjo 0) and by shelfmark (481.4: 29 records, none Mexican). For 9920-50 see NOTES.md; 0xmontalvo read it independently after us (issue #3246). The review of #3327 found no record in HCPortal's register and none of these telegrams in Archivo del General Porfirio Díaz, vol. XXIX, May and 1-13 June 1878. Cryptiana live, the other volumes and biographies of the signatories were not searched, so this is not conclusive."
   },
   "inputs": [
    "images",
-   "cleartext context"
+   "cleartext context",
+   "known plaintext"
   ],
   "attack": "crib",
   "human_role": "Brice Dudout directed the work; Claude agents (Opus 5.6) transcribed, recovered the key, ran the test and wrote the reading. No person has read the images or the reading.",
   "tools": [
-   "verification/scripts/measure.py"
+   "verification/scripts/measure.py",
+   "verification/heldout/outils/measure_pair.py"
   ],
   "models": [
    "claude-opus-5-6"
   ],
   "first_date": "2026-12-22",
-  "last_date": "2026-12-22"
+  "last_date": "2026-12-23"
  },
  "solution": [
   {
@@ -109,23 +216,49 @@
    ],
    "what": "Reading made by the working agent; a second Claude agent, given only the raw decodes, divided and graded the words without seeing the first reading: 38 of 38 cipher words sure, 0 probable, 0 open.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Files 9922 and 9919 hold telegrams in this key together with the clear text written out by the Ministry. The key (published table plus values learned from other pairs) was hashed first; the cipher of the held-out telegrams was transcribed and hashed before their clear text was opened. Letters aligned: 0.910 on 747 numbers of Treviño (best of 200 shuffled keys 0.360), 0.937 on 237 numbers of Naranjo (best 0.353). Bar fixed before: 0.85 and 0.25 above the best control.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "sibling key",
+   "what": "The table of 9920-50 opened the three added telegrams. Values 15 17 20 21 23 24 28 32 48 51 55 59 62 68 69 76 80 89 come from the pairs.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Second transcription of the three added telegrams from the images alone, by another Claude agent: 469 of 469 numbers agree. A third agent divided the raw decodes into words without seeing our reading; where the two word counts differed the lower was kept.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "not read",
+  "class": "read in part",
   "validation": {
-   "date": "2026-12-22",
-   "verdict": "underdetermined",
-   "notes": "No held-out measurement: the whole telegram was needed to find the key. Descriptive only: lexical coverage 0.773 on the text the key was made from, best of 2,000 shuffled keys 0.525."
+   "date": "2026-12-23",
+   "verdict": "pass",
+   "notes": "Own test, not docs/_validate.py: verification/heldout/README.md. Held-out telegrams with period clear text: 0.910 and 0.937 of the letters, best shuffled key 0.360. The table first published here, alone, scores 0.842 on the first set (not a preregistered test)."
   },
   "verification": [
+   "matched control",
+   "contemporary decipherment",
    "historical consistency"
   ],
   "method": "key recovered based on adjacent plaintext",
-  "key": "partial",
-  "method_basis": "Solved by hand from the clear words written between the cipher runs (*De hoy a mañana espero noticias de* … *Naranjo*, *persecución*; *llegada de* … *por lo que*).",
+  "key": "recovered",
+  "method_basis": "Solved by hand from the clear words written between the cipher runs (*De hoy a mañana espero noticias de* … *Naranjo*, *persecución*; *llegada de* … *por lo que*). Extended and tested on 23 Dec 2026 with period clear texts of other telegrams in files 9922 and 9919.",
   "contribution": [
-   "transcription"
+   "transcription",
+   "key recovered",
+   "key extended or corrected"
   ],
   "provenance": "contributed",
   "credits": [
@@ -137,35 +270,117 @@
    },
    {
     "who": "dudout",
-    "role": "transcription",
-    "note": "Transcription, proposed (not validated) key, test and reading made with Claude agents (Opus 5.6).",
+    "role": "solution",
+    "note": "Transcriptions, key, test and readings made with Claude agents (Opus 5.6).",
+    "date": "2026-12-23"
+   },
+   {
+    "who": "montalvo",
+    "role": "verification",
+    "note": "Read the telegram of 10 June 1878 independently with the same key (issue #3246).",
     "date": "2026-12-22"
    }
   ],
   "gaps": [
    {
-    "item": "validation",
+    "item": "23 words of 134 rest on a wrong, missing or extra number",
     "blocker": "no-key-material",
-    "detail": "No second telegram of Treviño in this key was found in the pages opened; without one the key cannot be tested on unseen text."
+    "detail": "The slips are on the forms and the senders' drafts are not in the files. The words are in [?...] in the readings."
    }
   ],
-  "notes": "No held-out test. Key proposed, not validated. Decoded, not read: no reading_review. Our count: 36 of 38 cipher words without a slip (38 of 38 when words with one wrong number are counted), 0 probable, 0 open.",
-  "fraction_read": 0.947,
+  "notes": "No image in the repository; the scans are linked.",
+  "fraction_read": 0.828,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "Strict count of the PR review: words that the key gives with no wrong number, 36 of 38.",
+  "fraction_read_source": "Strict count: words that the key gives with no wrong, missing or extra number, 111 of 134 over four telegrams.",
   "key_file": "key.tsv",
   "texts": [
    {
     "doc": "9920-50",
     "label": "10 June 1878: the officers ask for money every day",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3327 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Connected Spanish; the cipher runs complete the clear sentences around them. 36 of 38 cipher words, the two holes are one-number slips."
+    },
     "transcription": "transcription.txt",
     "decryption": "texts/decryption_9920-50.txt",
     "reading": "texts/reading_9920-50.md",
     "language": "es",
     "summary": "Treviño waits for news of Naranjo and the filibusters, and has no money: the officers ask every day, and the pay of May will come in July. 36 of 38 cipher words without a slip.",
     "translation": "texts/translation_9920-50.md",
-    "state": "decoded, not read"
+    "state": "read in part",
+    "read_share": 0.947,
+    "cipher_words": 38,
+    "holes": 2
+   },
+   {
+    "doc": "9922-16",
+    "label": "16 May 1878: Mier, Cuéllar and Rodríguez against the rebels",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3327 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Long connected cipher text, 40 of 45. It answers the order sent in cipher to Treviño on 15 May 1878, printed in Archivo del General Porfirio Díaz, vol. XXIX, p. 74 (forces from Linares and Galeana). Scan opened: the numbers compared agree."
+    },
+    "transcription": "transcription_9922-16.txt",
+    "decryption": "texts/decryption_9922-16.txt",
+    "reading": "texts/reading_9922-16.md",
+    "translation": "texts/translation_9922-16.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.889,
+    "cipher_words": 45,
+    "holes": 5,
+    "cipher_markup": "⟦⟧",
+    "summary": "Treviño had already given the order the Ministry sends him: Colonel Mier at Linares with a column, together with General Cuéllar, and Colonel Rodríguez with cavalry, are to act against the rebels."
+   },
+   {
+    "doc": "9919-04",
+    "label": "5 April 1878: the pay will not arrive before the middle of May",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3327 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "The sentence follows from the clear text before it, but 5 of 18 cipher words rest on a slip or on the sense. Scan of the cipher page opened: the numbers agree."
+    },
+    "transcription": "transcription_9919-04.txt",
+    "decryption": "texts/decryption_9919-04.txt",
+    "reading": "texts/reading_9919-04.md",
+    "translation": "texts/translation_9919-04.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.722,
+    "cipher_words": 18,
+    "holes": 5,
+    "cipher_markup": "⟦⟧",
+    "summary": "Naranjo explains why the pay is always a month late; in cipher he adds that the April budget will not reach Monterrey before the middle of May."
+   },
+   {
+    "doc": "9919-18",
+    "label": "7 May 1878: credit is gone and the convoy may be attacked",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3327 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "The sense is clear in the clear text around it, but 11 of 33 cipher words rest on a wrong or missing number."
+    },
+    "transcription": "transcription_9919-18.txt",
+    "decryption": "texts/decryption_9919-18.txt",
+    "reading": "texts/reading_9919-18.md",
+    "translation": "texts/translation_9919-18.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.667,
+    "cipher_words": 33,
+    "holes": 11,
+    "cipher_markup": "⟦⟧",
+    "summary": "Naranjo reports that promised funds were withdrawn. In cipher: rumours of the revolt, growing want of money, a convoy that may be attacked on the road, and towns that must not be occupied."
    }
   ]
  }

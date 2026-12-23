@@ -1,0 +1,80 @@
+{
+ "schema_version": 1,
+ "target": "gatico1582",
+ "title": "Camillo Gatico to Aurelio [Pomponazzi], Pressburg, 30 January and 13 February 1582: key recovered from the ciphertext, read in part",
+ "documents": [
+  {"id": "V5786", "read": "read in part",
+   "shelfmark": "Archivio di Stato di Mantova, Archivio Gonzaga, b. 533, no. 26 (Vestigia 5786)",
+   "date": "30 January 1582", "year": 1582, "country": "Italy", "route": "Camillo Gatico, Pressburg -> Aurelio [Pomponazzi], Mantua", "language": "Italian", "pages": 5,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {"location": ["none"], "source": "No decipherment seen in the images of the record.", "partial": false},
+   "length": {"tokens": 157, "distinct": 43, "unit": "mixed", "measured": true, "file": "transcription_0130.txt"},
+   "transcription": {"by": "llm from images", "source": "Vestigia photographs, 1200 x 1600; not in this repository", "image_quality": "good", "notes": "Two readings by two agents, the second blind; identical for this letter."}},
+  {"id": "V5787", "read": "read in part",
+   "shelfmark": "Archivio di Stato di Mantova, Archivio Gonzaga, b. 533, no. 26 (Vestigia 5787)",
+   "date": "13 February 1582", "year": 1582, "country": "Italy", "route": "Camillo Gatico, Pressburg -> Aurelio [Pomponazzi], Mantua", "language": "Italian", "pages": 7,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {"location": ["none"], "source": "No decipherment seen in the images of the record.", "partial": false},
+   "length": {"tokens": 72, "distinct": 28, "unit": "mixed", "measured": true, "file": "transcription_0213.txt"},
+   "transcription": {"by": "llm from images", "source": "Vestigia photographs, 1200 x 1600; not in this repository", "image_quality": "good", "notes": "Two readings by two agents, the second blind; two digits differed and were settled on the enlarged image."}}
+ ],
+ "system": {
+  "types": ["homophonic", "nomenclator"],
+  "summary": "Two-digit numbers for letters, one to three per letter; a few numbers for short words; persons as numbers, up to three digits.",
+  "symbol_kind": "digits",
+  "digit_groups": {"width": "2-3", "separation": "contiguous"},
+  "distinct_symbols": 44,
+  "diacritics": {"used": false},
+  "homophones": {"used": true},
+  "nomenclator": {"present": true, "kinds": ["common words", "names"]},
+  "nulls": {"present": false},
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {"exists": "no", "where": "Repository, issues, pull requests, DECODE public search and Tomokiyo's page on Mantua searched on 23 December 2026. Printed editions and studies not searched.", "found": "not found", "used": false},
+  "inputs": ["images", "cleartext context"],
+  "attack": "ciphertext-only",
+  "human_role": "Brice Dudout set the search of the Vestigia photographs and its rules. No person has checked the transcription, the key or the reading.",
+  "tools": ["verification/frozen/solve2.c", "build.py"],
+  "models": ["claude-opus-5-6"],
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {"date": "2026-12-23", "kind": "transcription", "what": "Cipher passages of both letters, 229 numbers (461 digits); second transcription by another agent, blind.", "result": "worked"},
+  {"date": "2026-12-23", "kind": "sibling key", "technique": ["key matching"], "what": "Mantuan table Vestigia 5691, Malaspina 1571, Iberti 1595, Tomokiyo's Mantua page: compared by eye, none fits.", "result": "failed"},
+  {"date": "2026-12-23", "kind": "control", "technique": ["simulated annealing"], "what": "First solver on six made-up ciphers of the same size: 0-30 % of letters right. Replaced before the real text was tried.", "result": "failed"},
+  {"date": "2026-12-23", "kind": "control", "technique": ["simulated annealing"], "what": "Second solver, with a term for the use of homophones, on ten made-up ciphers: 85-99 % right on six, 11-34 % on four.", "result": "partial"},
+  {"date": "2026-12-23", "kind": "solver", "technique": ["simulated annealing", "language-model scoring"], "what": "Fit on the letter of 30 January only: same solution from three seeds, score -698.3; best of 20 shuffles -747.8.", "result": "worked"},
+  {"date": "2026-12-23", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Frozen key applied once to the letter of 13 February: -239.4; best of 200 permuted keys -322.0. Protocol hashed before; local hashes only.", "result": "worked"},
+  {"date": "2026-12-23", "kind": "reading", "technique": ["contextual inference"], "what": "18 of 42 values changed from context after the test (short words, rare letters); a second agent reached the same values without seeing them.", "result": "partial"},
+  {"date": "2026-12-23", "kind": "literature search", "what": "Repository, issues, pull requests, DECODE public search, Tomokiyo's Mantua page, two web searches: nothing on these letters. Editions not searched.", "result": "partial"}
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Solver on the numbers of one letter with the clear words around them; tested on the other letter; rare values completed from context.",
+  "key_evidence": "Frozen key beats 200 permuted keys on the held-out letter (-239.4 against -322.0 at best) and 20 shuffles on the fitted one.",
+  "contribution": ["transcription", "key recovered", "catalogue correction"],
+  "verification": ["matched control"],
+  "provenance": "contributed",
+  "credits": [
+   {"who": "dudout", "role": "new cipher with solution", "date": "2026-12-23", "note": "found in the Vestigia photographs, transcribed, key recovered and read in part; by Claude agents run by Brice Dudout"}
+  ],
+  "gaps": [
+   {"item": "30, 38, 53, 77, 100: persons and rare numbers", "blocker": "open-codes", "detail": "the 26 records of Mantua b. 423 on DECODE (R7858-7873, R7878-7887) were looked at, first image each: none is this key"},
+   {"item": "clear text of the two letters", "blocker": "not-attempted"}
+  ],
+  "texts": [
+   {"doc": "V5786", "label": "30 January 1582, cipher passage", "transcription": "transcription_0130.txt", "decryption": "decryption_0130.txt", "reading": "reading_0130.md", "translation": "translation_0130.md", "language": "it", "state": "read in part", "read_share": 0.851, "cipher_words": 47, "holes": 7,
+    "reading_review": {"grade": "B", "by": "PR review of #3360 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read the Italian as sentences with its English: connected, and the clear words around the cipher fit. Three persons and two numbers stay open. Five of the words counted as read hold a letter whose number occurs only once (questi, Alemagna, inteligenza, favorirlo, cardinal). Image not opened in this review."},
+    "summary": "How a great man, father of a cardinal, is seen at the imperial court: stubborn, little loved, on poor terms with another great person who opposed the protectorship for his son.", "note": "Bold is deciphered, the rest is clear in the letter. 38, 30, 53 and 77 are open."},
+   {"doc": "V5787", "label": "13 February 1582, cipher passage", "transcription": "transcription_0213.txt", "decryption": "decryption_0213.txt", "reading": "reading_0213.md", "translation": "translation_0213.md", "language": "it", "state": "read in part", "read_share": 0.842, "cipher_words": 19, "holes": 3,
+    "reading_review": {"grade": "B", "by": "PR review of #3360 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read the Italian as sentences with its English: connected; two slips are marked and the informant (100) stays open. Image not opened in this review."},
+    "summary": "The Spinola case: settled by the Aulic Council, but held up by the Privy Council, which claims to oversee everything and knows nothing.", "note": "Bold is deciphered. 100, the informant, is open; two slips of the writer are marked."}
+  ],
+  "key_file": "key.tsv"
+ }
+}

@@ -23,8 +23,8 @@ deposit also covers three cipher systems of Göran Sperling (Malmö 1677-1679, c
   (triplets QRS GHI XYZ NOP DEF TUW KLM ABC by column), the same grid in every block shifted cyclically by five columns.
   Every letter has three homophones (e.g. e = 26, 59, 84).
 - Nulls: 7, 8, 9 and every two-digit group ending in 0 or 1 (21 in all); they stand mostly between words.
-- Three-digit groups 100-389: a German word nomenclator, 47 codes used, 8 graded probable by him (all eight holes in the readings); homophones for
-  *undt* (115, 365), *zu* (108, 389). Five codes were corrected on 22 Dec 2026 (section below).
+- Three-digit groups 100-389: a German word nomenclator, 47 codes used, 8 graded probable by him; 323 is sure since 23 Dec 2026, and the other seven are holes in the readings; homophones for
+  *undt* (115, 365), *zu* (108, 389). Six codes were corrected on 22-23 Dec 2026 (sections below).
 - `key.tsv` is his key in one file (letters, nulls, codes with his grade).
 
 ## Checked here (round 28, 9 Dec 2026)
@@ -39,14 +39,14 @@ deposit also covers three cipher systems of Göran Sperling (Malmö 1677-1679, c
 - **Image spot check**: lines 367R L01-L04 and 369R L01-L04 (first four cipher lines of each letter) against the IIIF
   images at full size: every group agrees (98.66.15.74.42.7.32 / 59.23.88.50.41.65.17.44.22.64.76.8.19.48.80.31 / ...).
 - **Recount by the read bar** (probable words, supplied and corrected letters are holes): 5786, 263 cipher words,
-  253 read, read share 0.962; 5787, 93 cipher words, 89 read, 0.957 (22 Dec 2026, after the code corrections; before them 252 and 90, 0.958 and 0.968, `research/reading_audit/v10_relabel.py`). His own counts were 257
+  253 read, read share 0.962; 5787, 93 cipher words, 90 read, 0.968 (23 Dec 2026, with 323 sure; 22 Dec 2026, after the first code corrections, 89 read, 0.957; before them 252 and 90, 0.958 and 0.968, `research/reading_audit/v10_relabel.py`). His own counts were 257
   sure + 7 probable of 264 and 92 + 1 of 93, with the supplied letters counted as read. Both letters stay above 95%.
 - **Held-out claim.** He built the key by annealing on 5786 alone and scored the frozen key on 5787 (z = +17.21 raw,
   +30.33 after regularising the grid). Nothing was frozen in this repository before the measurement, so the order
   rests on his record (README Conventions, 27 Nov 2026); the reading does not depend on it. The regular grid structure
   that came out of the annealer, and the German prose on both letters, are the evidence.
 
-Outcome: **key recovered from ciphertext-only**, class read (both letters), key recovered, codes open 0 (8 probable).
+Outcome: **key recovered from ciphertext-only**, class read (both letters), key recovered, codes open 0 (7 probable).
 
 ## Prior art
 
@@ -64,11 +64,19 @@ Two more follow from the text of 5787: 118 = uns (was so), which the contributor
 and 372 = Wasser (was uns), probable only: *uns zu Wasser einzusperren* fits, and 372 stands in the alphabetical order of the
 codes after 367 Volck and 370 Wacht. The rest of the key is Viktor Kvant's and unchanged.
 
+**23 Dec 2026 (PR #3324, Gustav Fagerlind, five letters of July 1676 in `targets/fersen1676/`).** The letter of 13 July 1676 has a
+decipherment of the time that settles two more codes:
+- **323 = Resolution**, now sure: the decipherment has "resolution" there (118R L10-L11). One hole less in 5787.
+- **105 = den** (also for *denn*), was dann: "bey den trouppen" (119L L17) and "in den brunnen" (119L L24). The second place was also seen by an AI
+  agent for the project on image 00119. In 5786 it stands twice: 370 L14 *als den nicht wurden montiret seyn* (alsdann) and
+  371 L02 *als dieser es machet, den mann hatt* (denn). Both were words read before, so no count changes. The statistical test was run again
+  with the new values: -2.321 per letter, random keys -5.934, shuffled refit -4.073: pass, as before (the page keeps the figures of 9 December).
+
 ## Remaining gaps
 
-- 8 probable nomenclator values (372 Wasser, 135 Braunschweig, 164 Dessein, 173 Express, 255 Lüneburg, 259 Major, 323
-  Resolution, 381 wohl), each seen once or twice; all eight are holes in the readings (six in 5786, two in 5787) - blocker:
-  open-codes; the 1676-77 letters with interlinear decipherments (below) do not settle these eight so far
+- 7 probable nomenclator values (372 Wasser, 135 Braunschweig, 164 Dessein, 173 Express, 255 Lüneburg, 259 Major,
+  381 wohl), each seen once or twice; all seven are holes in the readings (six in 5786, one in 5787) - blocker:
+  open-codes; the 1676-77 letters with interlinear decipherments (below) do not settle these seven so far
 - Six letters the writer left out or miswrote (s[o], h[o]ffen, [ge]fochten, abg[e]presset, [m]eine, woll[e]) - blocker:
   illegible; read as written on the manuscript, counted as holes
 
