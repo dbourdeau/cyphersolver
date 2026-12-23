@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Al-Jildak&#299;&rsquo;s Book of the Lamp: words in numerals (Penn LJS 441, 1562) — cipher, external key matched, partial</title><!-- title: Al-Jildak&#299;&rsquo;s Book of the Lamp: words in numerals (Penn LJS 441, 1562) #008ebc -->
+<meta name="description" content="An Arabic book of alchemy copied in Aleppo in 1562 writes the names of its substances in digits. The digits are ordinary letter values, with small loops for tens, hundreds and a thousand." data-full="An Arabic book of alchemy copied in Aleppo in 1562 writes the names of its substances in digits. The digits are ordinary letter values, with small loops for tens, hundreds and a thousand. 93 of 99 coded words are deciphered; two lines in a second alphabet are not.">
+<link rel="stylesheet" href="style.css?v=24d6371d">
+<meta name="date" content="2026-12-23">
+<meta name="last-modified" content="2026-12-23">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<!-- social:start -->
+<link rel="canonical" href="https://cyphersolver.com/ljs441.html">
+<link rel="alternate" type="application/atom+xml" title="Cyphersolver: new write-ups" href="https://cyphersolver.com/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Cyphersolver">
+<meta property="og:url" content="https://cyphersolver.com/ljs441.html">
+<meta property="og:title" content="Al-Jildak&#299;&rsquo;s Book of the Lamp: words in numerals (Penn LJS 441, 1562) — cipher, external key matched, partial">
+<meta property="og:description" content="An Arabic book of alchemy copied in Aleppo in 1562 writes the names of its substances in digits. The digits are ordinary letter values, with small loops for tens, hundreds and a thousand.">
+<meta property="og:image" content="https://cyphersolver.com/ljs441_lead.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Al-Jildakī’s Book of the Lamp: words written in numerals (Penn LJS 441, 1562)","description":"An Arabic book of alchemy copied in Aleppo in 1562 writes the names of its substances in digits. The digits are ordinary letter values, with small loops for tens, hundreds and a thousand.","url":"https://cyphersolver.com/ljs441.html","mainEntityOfPage":"https://cyphersolver.com/ljs441.html","inLanguage":"en","image":["https://cyphersolver.com/ljs441_lead.jpg"],"isPartOf":{"@type":"WebSite","name":"Cyphersolver","url":"https://cyphersolver.com/"},"author":[{"@type":"Person","name":"Daniel Bourdeau"}],"datePublished":"2026-12-23T07:03:00Z","dateModified":"2026-12-23"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"Write-ups","item":"https://cyphersolver.com/writeups.html"},{"@type":"ListItem","position":3,"name":"Al-Jildakī, words in numerals 1562","item":"https://cyphersolver.com/ljs441.html"}]}</script>
+<!-- social:end -->
+</head>
+<body id="top">
+<header class="nav"><a class="skip" href="#content">Skip to content</a><div class="in">
+  <a class="brand" href="index.html"><span class="glyph">972</span><span>Cyphersolver</span></a>
+  <button class="navtoggle" type="button" aria-expanded="false" aria-controls="sitemenu"><span></span><span></span><span></span><i>Menu</i></button>
+  <nav id="sitemenu" class="links" aria-label="Site">
+    <details class="menu"><summary class="active">Write-ups <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
+      <div class="panel wp"><div class="foot"><a class="all" href="writeups.html">All write-ups, with filters &rarr;</a><a href="findings.html">All findings, newest first</a><a href="writeups.html#src=notes">Results only in the notes</a></div></div></details>
+    <details class="menu"><summary>Explore <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
+      <div class="panel ex"><div class="grp"><h4>Start here</h4><ul><li><a href="highlights.html"><b>Highlights</b><span class="d">Twenty favourites: the funny, the historic, the ingenious, the hardest</span></a></li><li><a href="top25.html"><b>Top 25 unsolved ciphers</b><span class="d">Twenty-five ciphers with no accepted reading, ranked</span></a></li><li><a href="iceberg.html"><b>The cipher iceberg</b><span class="d">From Caesar at the tip to the letters no one has read, in 3D</span></a></li></ul></div><div class="grp"><h4>Maps and patterns</h4><ul><li><a href="atlas.html"><b>Atlas</b><span class="d">Every letter drawn on the map, five centuries of it</span></a></li><li><a href="key-evolution.html"><b>How keys changed</b><span class="d">Six centuries of keys in charts, from an Arabic casebook to code books</span></a></li><li><a href="coverage.html"><b>Sweep coverage</b><span class="d">Which archive volumes hold cipher, and which nobody has searched</span></a></li><li><a href="keys.html"><b>Key web</b><span class="d">Which key opened which letter</span></a></li></ul></div><div class="grp"><h4>Try and take part</h4><ul><li><a href="secret.html"><b>Write a secret letter</b><span class="d">Seal a message in a real historical cipher</span></a></li><li><a href="historians.html"><b>For historians</b><span class="d">Study a document and publish with us</span></a></li><li><a href="contribute.html"><b>Contribute</b><span class="d">Send a solution, a new cipher or a check of a reading</span></a></li><li><a href="support.html"><b>Support</b><span class="d">Keep the ledger free: any amount, or your logo on the site from $100</span></a></li></ul></div><div class="grp"><h4>Reference</h4><ul><li><a href="glossary.html"><b>Glossary</b><span class="d">How each cipher was solved, and the terms used</span></a></li><li><a href="credits.html"><b>Credits ledger</b><span class="d">Every result: how it was obtained, who solved and checked it</span></a></li><li><a href="corrections.html"><b>Corrections</b><span class="d">What was published and then corrected or withdrawn</span></a></li><li><a href="method.html"><b>Method and review</b><span class="d">How a reading is made, checked and graded, and by whom</span></a></li></ul></div><div class="foot"><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">The code and the working notes on GitHub &#8599;</a></div></div></details>
+    <span class="navlab">Help</span>
+    <a class="navcat" href="catalogue.html"><span class="ncpre">Unsolved </span>catalogue<span class="sticker" aria-hidden="true"><span><b>Help<br>Solve!</b></span></span></a>
+    <a class="navcat" href="further.html">Read further<span class="sticker alt" aria-hidden="true"><span><b>Finish<br>It!</b></span></span></a>
+    <a class="navcat" href="archives.html">To the archive<span class="sticker arc" aria-hidden="true"><span><b>Go<br>Look!</b></span></span></a>
+    <a href="contributors.html">Contributors</a>
+    <a class="navsupport" href="support.html">Support</a>
+    <button class="searchbtn" type="button" aria-label="Search the site" aria-keyshortcuts="/ Control+K"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></button>
+    <button class="theme" type="button" aria-label="Switch between dark and light" title="Dark / light"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg></button>
+  </nav>
+</div><span id="content" tabindex="-1"></span></header>
+<div class="search" id="search" hidden>
+  <div class="sbox" role="dialog" aria-modal="true" aria-label="Search the site">
+    <form class="sform" role="search" onsubmit="return false">
+      <svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <input type="search" id="sq" placeholder="Search names, places, shelfmarks, words of the cipher&hellip;" autocomplete="off" spellcheck="false" aria-label="Search" aria-controls="sres">
+      <button type="button" class="sclose" aria-label="Close search">Esc</button>
+    </form>
+    <div class="sres" id="sres" role="listbox" aria-label="Results"></div>
+    <div class="shint"><span><kbd>&uarr;</kbd><kbd>&darr;</kbd> move</span><span><kbd>&crarr;</kbd> open</span><span><kbd>Esc</kbd> close</span><span class="sn" id="sn"></span></div>
+  </div>
+</div>
+
+<section class="hero op op-side"><!-- op --><div class="op-lead"><!-- /op -->
+  <div class="cipherstrip" translate="no">1 &nbsp; 3&prime; &nbsp; 4 &nbsp; 4&prime;<br>a &nbsp; l &nbsp; d &nbsp; m<br>al-dam, &ldquo;blood&rdquo; &middot; one loop (&prime;) = tens</div>
+  <p class="kicker">Penn LJS 441 &middot; letters written as numbers &middot; copied in Aleppo, 1562 &middot; known letter values applied, partial</p>
+  <h1>Al-Jildak&#299;&rsquo;s substances in numerals</h1><!-- op --><blockquote class="op-quote mid" dir="auto" translate="no"><p>This symbol fits only two kinds of the salts found in the land of Egypt, and they are natron and sal&hellip;</p></blockquote><!-- /op -->
+<p class="readjump"><a href="#texts">Go to the full text &darr;</a></p><!-- /readjump -->
+  <p class="sub">An Arabic book of alchemy hides the names of its ingredients in digits. Small loops under the digits turn units into tens, hundreds and a thousand, and the names come out.</p>
+  <!-- op --><p class="op-verdict v-part"><b>Deciphered in part: 94% of the cipher words are sure.</b> <a href="glossary.html#extkey">An existing key was matched to it</a>.</p></div><figure class="op-fig"><img class="op-side-img" src="ljs441_lead.jpg" width="1100" height="563" decoding="async" alt="F. 33r: the second and third animal keys, &ldquo;horns and hooves&rdquo; and &ldquo;galls&rdquo;, written in digits" fetchpriority="high"><figcaption><span class="credit">Image: University of Pennsylvania, Kislak Center, LJS 441, f. 33r, via OPenn.</span></figcaption></figure><div class="op-record"><!-- /op --><p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-12-23">23 December 2026</time></p>
+<p class="outcome">Method: <a href="glossary.html#extkey" title="read after matching with key from external sources">external key matched</a> &middot; Extent: partial (94% of cipher words sure, not the sign count)</p><!-- /outcome -->
+<p class="credits">Credits &middot; <a href="contributors.html#contemporary">Contemporary key or decipherment</a> (earlier solution)</p><!-- /credits -->
+<!-- op --></div><!-- /op --></section>
+
+<main>
+<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#book">Ingredients in red digits</a><a href="#code">The code</a><a href="#keys">Nine animal keys</a><a href="#hidden">What else is hidden</a><a href="#checks">How sure it is</a><a href="#open">Two lines still unread</a><a href="#prior">Was it already known?</a><a href="#texts">Full texts</a><a href="#sources">Sources</a></nav>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">External key matched &middot; partial (94% of cipher words sure, not the sign count)</span></p>
+<dl>
+  <dt>The book</dt><dd><i>Kit&#257;b al-Mi&#7779;b&#257;&#7717;</i>, &ldquo;the Book of the Lamp&rdquo;, a 14th-century work on alchemy by Aydamir al-Jildak&#299;, in a copy finished in Aleppo in A.H. 970 (1562).</dd>
+  <dt>Where</dt><dd>University of Pennsylvania, Kislak Center, LJS 441. The coded words stand on 27 pages between ff. 17v and 86v. Penn&rsquo;s record does not mention them.</dd>
+  <dt>The cipher</dt><dd>Each letter is written as the digit of its ordinary Arabic number value. Loops at the foot of the digit give the power of ten. Two short lines use a different alphabet.</dd>
+  <dt>How it was read</dt><dd>Most coded words open with 1 and a looped 3: the values of <i>alif</i> and <i>l&#257;m</i>, the article <i>al-</i>. The rest of the letter values then gave a list of animal substances on f. 33r. An early reader&rsquo;s notes in the margins agree.</dd>
+  <dt>What it says</dt><dd>Hair, horns, blood, milk and eggs; lead, tin, copper, iron, silver, gold and mercury; natron, sal ammoniac and alum. One coded word is a person: the philosopher Ibn Sab&lsquo;&#299;n.</dd>
+  <dt>Still open</dt><dd>Two lines in the second alphabet (ff. 20r and 21r, five groups, 21 signs) and one coded word in a faded margin note (f. 18r). No reader of Arabic has checked the readings.</dd>
+</dl>
+</div>
+
+<h2 id="book"><span class="num">01</span> Ingredients in red digits</h2>
+
+<p>LJS 441 is written in clear Arabic, in black ink with red headings. At certain words the script stops and a short run of digits takes over, mostly in red. The sentence around it goes on as if nothing had happened: &ldquo;as for the third animal key, it is the one taken from &hellip;&rdquo;, then six digits, then &ldquo;it is Mars&rdquo;.</p>
+
+<figure data-credit="University of Pennsylvania, Kislak Center, LJS 441, f. 33r, via OPenn">
+<img src="ljs441_lead.jpg" width="1100" height="563" decoding="async" alt="Seven lines of black Arabic script with red headings; the first and fifth lines hold runs of digits, mostly red, some with small loops at the foot." loading="lazy">
+<figcaption>F. 33r. The first line ends with the second animal key, &ldquo;horns and hooves&rdquo;. In the fifth line the third key is &ldquo;galls&rdquo;. The digits are read from right to left, like the text. <span class="credit">Image: University of Pennsylvania, Kislak Center, LJS 441, f. 33r, via OPenn.</span></figcaption>
+</figure>
+
+<p>All 261 page images were screened for such runs. Ninety-three coded words were found in the digit code, 525 digits in all.</p>
+
+<h2 id="code"><span class="num">02</span> The code</h2>
+<figure class="creveal" data-src="reveal/ljs441.json"></figure>
+
+<p>Arabic letters have long doubled as numbers: <i>alif</i> is 1, <i>b&#257;&rsquo;</i> 2, and so on through the tens and hundreds to <i>ghayn</i>, 1000. The code writes that number, but instead of adding zeros it hangs loops on the digit. No loop means units, one loop tens, two loops hundreds, three loops a thousand.</p>
+
+<table>
+<thead><tr><th>Digit</th><th>no loop</th><th>one loop</th><th>two loops</th><th>three loops</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>&#1575; 1</td><td>&#1610; 10</td><td>&#1602; 100</td><td>&#1594; 1000</td></tr>
+<tr><td>2</td><td>&#1576; 2</td><td>&#1603; 20</td><td>&#1585; 200</td><td></td></tr>
+<tr><td>3</td><td>&#1580; 3</td><td>&#1604; 30</td><td>&#1588; 300</td><td></td></tr>
+<tr><td>4</td><td>&#1583; 4</td><td>&#1605; 40</td><td>&#1578; 400</td><td></td></tr>
+<tr><td>5</td><td>&#1607; 5</td><td>&#1606; 50</td><td>&#1579; 500</td><td></td></tr>
+<tr><td>6</td><td>&#1608; 6</td><td>&#1587; 60</td><td>&#1582; 600</td><td></td></tr>
+<tr><td>7</td><td>&#1586; 7</td><td>&#1593; 70</td><td>&#1584; 700</td><td></td></tr>
+<tr><td>8</td><td>&#1581; 8</td><td>&#1601; 80</td><td>&#1590; 800</td><td></td></tr>
+<tr><td>9</td><td>&#1591; 9</td><td>&#1589; 90</td><td>&#1592; 900</td><td></td></tr>
+</tbody>
+</table>
+
+<p>So 1, 3 with a loop, 4, 4 with a loop is <span lang="ar" dir="rtl" translate="no">الدم</span>, <i>al-dam</i>, &ldquo;blood&rdquo;. The figure 5 needs care: in the code it is drawn like a B, and its body is not a loop.</p>
+
+<h2 id="keys"><span class="num">03</span> Nine animal keys</h2>
+
+<p>The book calls its preparations &ldquo;keys&rdquo;. Ff. 32v&ndash;33r list nine from animals and assign each to a planet. Every substance is in digits; every planet is in clear.</p>
+
+<table>
+<thead><tr><th>Key</th><th>In digits</th><th>Assigned to</th></tr></thead>
+<tbody>
+<tr><td>1</td><td><span lang="ar" dir="rtl" translate="no">الشعر</span> hair</td><td>Saturn</td></tr>
+<tr><td>2</td><td><span lang="ar" dir="rtl" translate="no">القرون والحوافر</span> horns and hooves</td><td>Jupiter</td></tr>
+<tr><td>3</td><td><span lang="ar" dir="rtl" translate="no">المرار</span> galls</td><td>Mars</td></tr>
+<tr><td>4</td><td><span lang="ar" dir="rtl" translate="no">الريش</span> feathers</td><td>the Sun</td></tr>
+<tr><td>5</td><td><span lang="ar" dir="rtl" translate="no">الدم</span> blood</td><td>Venus</td></tr>
+<tr><td>6</td><td><span lang="ar" dir="rtl" translate="no">اللبن</span> milk</td><td>Mercury</td></tr>
+<tr><td>7</td><td><span lang="ar" dir="rtl" translate="no">الدماغ</span> brain</td><td>the Moon</td></tr>
+<tr><td>8</td><td><span lang="ar" dir="rtl" translate="no">البيوض</span> eggs</td><td>Mercury</td></tr>
+<tr><td>9</td><td><span lang="ar" dir="rtl" translate="no">البول</span> urine</td><td>the Moon</td></tr>
+</tbody>
+</table>
+
+<p>Earlier pages (ff. 17v&ndash;21r) describe the waters distilled from the same things. The water of horns, hooves and cloven hooves is said on f. 17v to temper glass &ldquo;until it makes of it a malleable body that stretches and folds&rdquo;. &ldquo;Glass&rdquo; is in digits.</p>
+
+<h2 id="hidden"><span class="num">04</span> What else is hidden</h2>
+
+<ul>
+<li><b>Metals.</b> Whoever manages the first key well, says f. 32v, can turn &ldquo;lead&rdquo; into perfect gold. Tin, copper, iron, silver and gold are coded elsewhere.</li>
+<li><b>Salts.</b> F. 35r explains a riddle: &ldquo;This symbol fits only two kinds of the salts found in the land of Egypt, and they are natron and sal ammoniac.&rdquo; Both names are in digits.</li>
+<li><b>Names under the code.</b> Some words are still cover names once decoded: the slave, the runaway, the eagle, the scorpion. In Arabic alchemy these usually stand for mercury (the first two), sal ammoniac and sulphur; the book does not say so in these lines. One of them, <i>al-&lsquo;alam</i> (ff. 65r and 86v), is not identified.</li>
+<li><b>A person.</b> F. 33v hides the name of Ibn Sab&lsquo;&#299;n, &ldquo;he said in his book&rdquo;, before quoting him.</li>
+<li><b>Whole phrases.</b> On f. 75v the juice of the white bryony, from its roots, fruit and leaves, &ldquo;congeals the runaway, hardens the two leads and cleans them both&rdquo;: the verbs are coded too.</li>
+</ul>
+
+<h2 id="checks"><span class="num">05</span> How sure it is</h2>
+
+<ul>
+<li><b>The manuscript agrees.</b> An early reader wrote the plain word beside or above many groups on ff. 17v&ndash;21r, 75v and 85r. Wherever these notes are legible they give the same word; in two of them the prefix of the verb differs or is unclear.</li>
+<li><b>The sentences hold.</b> All 93 words fit the clear Arabic around them. One needs a correction: on f. 33v a digit in &ldquo;hair&rdquo; has one loop where it needs two.</li>
+<li><b>Two copies of the digits.</b> A second model session copied the coded lines without seeing the first copy. The two agree on 515 of the 519 digits visible to both, once the B-shaped body of the 5 is not counted as a loop. In ten of the image strips the early reader&rsquo;s letters could be seen, so the second copy was not fully blind. Checking them against the scans also corrected three groups in the first copy. Neither copyist was a person.</li>
+<li><b>The printed book has the same digits.</b> The lithograph of A.H. 1302 (1884&ndash;85) writes &ldquo;squirting cucumber&rdquo; (f. 61r) with the same nine digits and loops. Only this one group of words was compared.</li>
+<li><b>Against chance.</b> Of 60 different groups, 52 are in a word list built from Mamluk-period texts and a large collection of classical verse. Five hundred random keys average 3.8, and the best reaches 20.</li>
+<li><b>A weaker test.</b> The project&rsquo;s letter-sequence test gives the verdict &ldquo;weak&rdquo;: 4.9 standard deviations above random keys, where a pass needs 5. It is built for running text, and this is a list of often repeated words.</li>
+</ul>
+
+<figure data-credit="University of Pennsylvania, Kislak Center, LJS 441, f. 17v, via OPenn">
+<img src="ljs441_gloss17v.jpg" width="1100" height="232" decoding="async" alt="Three lines of Arabic script with red digit groups; small separate black letters stand above some digits, and pencil-grey notes in the right margin." loading="lazy">
+<figcaption>F. 17v. The early reader&rsquo;s small black letters spell out &ldquo;hooves&rdquo; and &ldquo;cloven hooves&rdquo; above the middle line and &ldquo;glass&rdquo; above the last. The two rows of plain digits in the right margin belong to a reader&rsquo;s note and are not explained. <span class="credit">Image: University of Pennsylvania, Kislak Center, LJS 441, f. 17v, via OPenn.</span></figcaption>
+</figure>
+
+<h2 id="open"><span class="num">06</span> Two lines still unread</h2>
+
+<p>Two passages switch to other signs in the middle of a sentence. On f. 21r the signs stand for an added ingredient; on f. 20r the clear text before them reads &ldquo;its key is added to it, and it is for every &hellip;&rdquo;. There are 21 signs in all, too few to rebuild an alphabet from.</p>
+
+<figure data-credit="University of Pennsylvania, Kislak Center, LJS 441, f. 20r, via OPenn">
+<img src="ljs441_second20r.jpg" width="1100" height="173" decoding="async" alt="A line of Arabic followed by seventeen red signs, among them a repeated X, with small black letters written above them." loading="lazy">
+<figcaption>F. 20r, line 14: fourteen signs in four groups, divided by X, with an early reader&rsquo;s letters above. <span class="credit">Image: University of Pennsylvania, Kislak Center, LJS 441, f. 20r, via OPenn.</span></figcaption>
+</figure>
+
+<p><b>F. 20r.</b> The reader&rsquo;s letters give &ldquo;calcined&rdquo;, &ldquo;shell&rdquo;, &ldquo;urine&rdquo; and perhaps &ldquo;sparrows&rdquo;. They cannot be a simple key, because one sign would then stand for four different letters. If &ldquo;urine&rdquo; (<i>bwl</i>) is a mistake for &ldquo;eggs&rdquo; (<i>by&#7693;</i>), the phrase would be &ldquo;calcined shell of sparrows&rsquo; eggs&rdquo;. Verses quoted on f. 21r do name eggs and &ldquo;the calx of our shell&rdquo; together.</p>
+
+<figure data-credit="University of Pennsylvania, Kislak Center, LJS 441, f. 21r, via OPenn">
+<img src="ljs441_second21r.jpg" width="1100" height="183" decoding="async" alt="Two lines of black Arabic script; the first ends with seven red signs running into the left margin." loading="lazy">
+<figcaption>F. 21r, line 20: seven signs at the end of the line, after &ldquo;the addition of a tenth of&rdquo;. <span class="credit">Image: University of Pennsylvania, Kislak Center, LJS 441, f. 21r, via OPenn.</span></figcaption>
+</figure>
+
+<p><b>F. 21r.</b> Every key also needs a tenth of this ingredient &ldquo;for correction and balancing, suited to correcting the odours&rdquo;. <i>Al-k&#257;f&#363;r</i>, camphor, suits the sense and the repeated sign. But 515 words with the article in the lists searched have the same pattern of repeats, so this is a guess, not a reading. Neither proposal is counted in the 93.</p>
+
+<h2 id="prior"><span class="num">07</span> Was it already known?</h2>
+
+<p>The early reader in the margins had worked out part of it; the date of that hand is not established. No published account of the code was found. Penn&rsquo;s description does not mention it. A 2025 study of the book by Shabaan HamadnAllah, which draws on 37 manuscripts, says nothing of numerals or cipher, and neither does Yusuf Tayara&rsquo;s 2025 article on al-Jildak&#299;&rsquo;s symbols.</p>
+
+<p><b>Not checked.</b> Nicholas G. Harris&rsquo;s article (<i>Arabica</i>, 2017), which cites this manuscript, and his dissertation could not be opened. Nor were the 2006 catalogue of the Schoenberg collection and Moureau and de Callata&yuml;&rsquo;s &ldquo;In Code We Trust&rdquo; (2021) seen. If the code is described there, the credit belongs there.</p>
+
+<!-- texts:start -->
+<h2 id="texts">Full texts</h2>
+<p>The transcription and the decryption of every document on this page, so that the reading can be used and checked. Short files are shown here; all are in the repository.</p>
+<h3>Penn LJS 441, ff. 17v-86v: the 93 words in digits, in their sentences</h3>
+<p>The coded words are the substances of the work, not whole sentences. Ff. 17v-21r and 32v-33r go through nine &#x27;animal keys&#x27;, hair, horns and hooves, galls, feathers, blood, milk, brain, eggs and urine, each assigned to a planet; later pages hide metals, salts and spirits (lead, tin, copper, iron, silver, gold, mercury, natron, sal ammoniac, alum), often behind a second cover name such as &#x27;the slave&#x27; or &#x27;the runaway&#x27; for mercury. F. 33v hides the name of the philosopher Ibn Sab&#x27;in.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs441/groups.tsv">groups.tsv</a></p><pre translate="no"># folio	y (fraction of page height)	digits in reading order (&#x27; = one loop, &quot; = two loops, &#x27;&quot; = three; the code&#x27;s 5 is itself drawn like a B, its body is not counted as a loop)	gloss or context	meaning as understood
+17v	.17	13&#x27;3&quot;7&#x27;2&quot;	the human water	hair
+17v	.67	13&#x27;3&quot;7&#x27;2&quot;		hair
+17v	.775	13&#x27;1&quot;2&quot;65&#x27;	gloss qrwn	horns
+17v	.81	613&#x27;861 8&#x27;2&quot;	gloss, margin hwafr	and the hooves
+17v	.81	13&#x27;8&quot;3&#x27;18&#x27;	gloss	the cloven hooves
+17v	.845	13&#x27;7313	gloss zjaj	glass
+18r	.33	13&#x27;4&#x27;2&quot;12&quot;		galls
+18r	.33	13&#x27;3&quot;7&#x27;2&quot;		hair
+18r	.365	3&quot;7&#x27;2&quot;		hair (of)
+18r	.365	13&#x27;6&quot;1&#x27;3&#x27;	gloss khyl	horses
+18r	.40	13&#x27;1&quot;2&quot;65&#x27;	margin qrwn	horns
+18r	.55	13&#x27;2&quot;1&#x27;3&quot;	margin	feathers
+18r	.64	13&#x27;44&#x27;	gloss dm	blood
+18v	.13	13&#x27;3&#x27;25&#x27;	top margin	milk
+18v	.275	13&#x27;44&#x27;11&quot;&#x27;	gloss	brain
+18v	.61	13&#x27;263&#x27;	margin	urine
+20r	.82	13&#x27;3&quot;7&#x27;2&quot;	margin al-shaʿr	hair
+20v	.24	13&#x27;4&#x27;2&quot;12&quot;		galls
+20v	.32	13&#x27;3&quot;7&#x27;2&quot;		hair
+20v	.535	44&#x27;11&quot;&#x27;	margin	brain
+20v	.535	13&#x27;8&quot;15&#x27;	margin	the sheep
+20v	.68	13&#x27;21&#x27;68&quot;	margin	eggs
+21r	.145	263&#x27;	top margin	urine
+21r	.145	13&#x27;3&quot;212	top margin	the youth
+32v	.645	13&#x27;3&quot;7&#x27;2&quot;		hair
+32v	.715	13&#x27;16&#x27;2&quot;2	&quot;first of the seven metals&quot;	lead
+32v	.75	13&#x27;16&#x27;2&quot;2		lead
+33r	.13	13&#x27;1&quot;2&quot;65&#x27;		horns
+33r	.13	613&#x27;861 8&#x27;2&quot;		and the hooves
+33r	.28	13&#x27;4&#x27;2&quot;12&quot;		galls
+33r	.425	13&#x27;2&quot;1&#x27;3&quot;		feathers
+33r	.49	13&#x27;44&#x27;		blood
+33r	.605	13&#x27;3&#x27;25&#x27;		milk
+33r	.68	13&#x27;44&#x27;11&quot;&#x27;		brain
+33r	.75	13&#x27;21&#x27;68&quot;		eggs
+33r	.82	13&#x27;263&#x27;		urine
+33v	.205	125&#x27;6&#x27;27&#x27;1&#x27;5&#x27;	book title follows	Ibn Sabʿin
+33v	.28	13&#x27;3&#x27;7&#x27;2&quot;	third digit has one loop on the page, two needed	hair
+33v	.28	13&#x27;263&#x27;		urine
+34r	.245	13&#x27;71&#x27;21&quot;		mercury
+35r	.425	13&#x27;5&#x27;92&quot;65&#x27;		natron
+35r	.425	613&#x27;5&#x27;63&quot;142&quot;		and sal ammoniac
+35r	.83	13&#x27;3&quot;2		alum
+40v	.575	13&#x27;16&#x27;2&quot;2		lead
+51v	.285	13&#x27;1&quot;3&#x27;7&#x27;1&#x27;		tin
+51v	.355	13&#x27;7&#x27;1&quot;12		the eagle (sal ammoniac)
+60v	.315	4&quot;21&#x27;1&#x27;8&quot;		whitening
+60v	.315	13&#x27;3652&quot;1&#x27;5&#x27;		the two substances
+60v	.315	13&#x27;1&quot;11&#x27;4&#x27;1&#x27;5&#x27;		the two subsisting
+60v	.315	213&#x27;5&#x27;8&#x27;6&#x27;		in themselves
+61r	.54	1&quot;5&quot;1		cucumber
+61r	.54	13&#x27;84&#x27;12&quot;		of the ass (squirting cucumber)
+63v	.495	13&#x27;752&quot;5		Venus (copper)
+64v	.275	13&#x27;7&#x27;1&quot;12		the eagle
+65r	.495	13&#x27;7&#x27;1&quot;12		the eagle
+65r	.53	13&#x27;7&#x27;24		the slave (mercury)
+65r	.53	13&#x27;4&#x27;9&#x27;7&#x27;4		the sublimed
+65r	.57	13&#x27;7&#x27;3&#x27;4&#x27;		&quot;the ʿalam&quot; (cover name?)
+65v	.57	13&#x27;7&#x27;1&quot;2&quot;2		the scorpion (sulphur)
+66r	.58	13&#x27;7&#x27;24		the slave
+66r	.58	13&#x27;1&quot;3&#x27;7&#x27;1&#x27;		tin
+66r	.58	13&#x27;5&#x27;816&#x27;		copper
+66r	.615	8&#x27;7&#x27;3&#x27;1		an action
+66r	.615	86&#x27;5&#x27;1		good
+66v	.275	13&#x27;121&quot;		the runaway (mercury)
+66v	.275	13&#x27;7&#x27;1&quot;12		the eagle
+74v	.39	3&#x27;783&#x27;		to Saturn
+74v	.39	752&quot;5		a Venus / bloom
+75v	.635	4&quot;7&#x27;1&quot;4	margin &quot;... yaʿqid (or taʿqid) al-abiq&quot;	fixes
+75v	.635	13&#x27;121&quot;	margin	the runaway
+75v	.635	64&quot;3&quot;4		and hardens
+75v	.635	13&#x27;2&quot;9&#x27;19&#x27;1&#x27;5&#x27;		the two leads
+75v	.635	64&quot;5&#x27;1&quot;1&#x27;54&#x27;1		and cleans them both
+85r	.51	13&#x27;2&quot;9&#x27;19&#x27;		tin/lead
+85r	.51	13&#x27;1&quot;3&#x27;7&#x27;1&#x27;		tin
+85r	.585	13&#x27;841&#x27;4		iron
+85r	.655	4&quot;37&#x27;3&#x27;	margin wa-yajʿal	makes
+85r	.655	13&#x27;7&quot;52	margin	gold
+85r	.69	2&#x27;13&#x27;3&quot;4&#x27;7&#x27;		like wax
+85r	.69	13&#x27;12&#x27;6&#x27;1&#x27;2&quot;		the elixir
+85r	.83	13&#x27;6&quot;12&quot;9&#x27;1&#x27;5&#x27;1&#x27;		kharsini
+85r	.83	13&#x27;4&#x27;1&quot;&#x27;5&#x27;1&#x27;6&#x27;1&#x27;1		magnesia
+85r	.865	13&#x27;71&#x27;21&quot;		mercury
+85v	.185	13&#x27;8&#x27;8&quot;5		silver
+86r	.83	13&#x27;7&#x27;24		the slave
+86r	.83	13&#x27;4&#x27;9&#x27;7&#x27;4		the sublimed
+86r	.865	13&#x27;2&quot;53		realgar
+86r	.865	13&#x27;72&quot;5&#x27;1&#x27;6&quot;		orpiment
+86r	.865	13&#x27;7&#x27;1&quot;12		the eagle
+86r	.865	13&#x27;4&#x27;422&quot;		the treated one
+86v	.285	13&#x27;7&#x27;3&#x27;4&#x27;		&quot;the ʿalam&quot;
+86v	.645	13&#x27;121&quot;		the runaway
+86v	.645	13&#x27;4&#x27;9&#x27;7&#x27;4		the sublimed</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs441/reading.tsv">reading.tsv</a></p><pre translate="no">17v	13&#x27;3&quot;7&#x27;2&quot;	الشعر	hair	the human water
+17v	13&#x27;3&quot;7&#x27;2&quot;	الشعر	hair	
+17v	13&#x27;1&quot;2&quot;65&#x27;	القرون	horns	gloss qrwn
+17v	613&#x27;861 8&#x27;2&quot;	والحوافر	and the hooves	gloss, margin hwafr
+17v	13&#x27;8&quot;3&#x27;18&#x27;	الضلاف	the cloven hooves	gloss
+17v	13&#x27;7313	الزجاج	glass	gloss zjaj
+18r	13&#x27;4&#x27;2&quot;12&quot;	المرار	galls	
+18r	13&#x27;3&quot;7&#x27;2&quot;	الشعر	hair	
+18r	3&quot;7&#x27;2&quot;	شعر	hair (of)	
+18r	13&#x27;6&quot;1&#x27;3&#x27;	الخيل	horses	gloss khyl
+18r	13&#x27;1&quot;2&quot;65&#x27;	القرون	horns	margin qrwn
+18r	13&#x27;2&quot;1&#x27;3&quot;	الريش	feathers	margin
+18r	13&#x27;44&#x27;	الدم	blood	gloss dm
+18v	13&#x27;3&#x27;25&#x27;	اللبن	milk	top margin
+18v	13&#x27;44&#x27;11&quot;&#x27;	الدماغ	brain	gloss
+18v	13&#x27;263&#x27;	البول	urine	margin
+20r	13&#x27;3&quot;7&#x27;2&quot;	الشعر	hair	margin al-shaʿr
+20v	13&#x27;4&#x27;2&quot;12&quot;	المرار	galls	
+20v	13&#x27;3&quot;7&#x27;2&quot;	الشعر	hair	
+20v	44&#x27;11&quot;&#x27;	دماغ	brain	margin
+20v	13&#x27;8&quot;15&#x27;	الضان	the sheep	margin
+20v	13&#x27;21&#x27;68&quot;	البيوض	eggs	margin
+21r	263&#x27;	بول	urine	top margin
+21r	13&#x27;3&quot;212	الشباب	the youth	top margin
+32v	13&#x27;3&quot;7&#x27;2&quot;	الشعر	hair	
+32v	13&#x27;16&#x27;2&quot;2	الاسرب	lead	&quot;first of the seven metals&quot;
+32v	13&#x27;16&#x27;2&quot;2	الاسرب	lead	
+33r	13&#x27;1&quot;2&quot;65&#x27;	القرون	horns	
+33r	613&#x27;861 8&#x27;2&quot;	والحوافر	and the hooves	
+33r	13&#x27;4&#x27;2&quot;12&quot;	المرار	galls	
+33r	13&#x27;2&quot;1&#x27;3&quot;	الريش	feathers	
+33r	13&#x27;44&#x27;	الدم	blood	
+33r	13&#x27;3&#x27;25&#x27;	اللبن	milk	
+33r	13&#x27;44&#x27;11&quot;&#x27;	الدماغ	brain	
+33r	13&#x27;21&#x27;68&quot;	البيوض	eggs	
+33r	13&#x27;263&#x27;	البول	urine	
+33v	125&#x27;6&#x27;27&#x27;1&#x27;5&#x27;	ابنسبعين	Ibn Sabʿin	book title follows
+33v	13&#x27;3&#x27;7&#x27;2&quot;	ال[ش]عر	hair	third digit has one loop on the page, two needed
+33v	13&#x27;263&#x27;	البول	urine	
+34r	13&#x27;71&#x27;21&quot;	الزيبق	mercury	
+35r	13&#x27;5&#x27;92&quot;65&#x27;	النطرون	natron	
+35r	613&#x27;5&#x27;63&quot;142&quot;	والنوشادر	and sal ammoniac	
+35r	13&#x27;3&quot;2	الشب	alum	
+40v	13&#x27;16&#x27;2&quot;2	الاسرب	lead	
+51v	13&#x27;1&quot;3&#x27;7&#x27;1&#x27;	القلعي	tin	
+51v	13&#x27;7&#x27;1&quot;12	العقاب	the eagle (sal ammoniac)	
+60v	4&quot;21&#x27;1&#x27;8&quot;	تبييض	whitening	
+60v	13&#x27;3652&quot;1&#x27;5&#x27;	الجوهرين	the two substances	
+60v	13&#x27;1&quot;11&#x27;4&#x27;1&#x27;5&#x27;	القايمين	the two subsisting	
+60v	213&#x27;5&#x27;8&#x27;6&#x27;	بالنفس	in themselves	
+61r	1&quot;5&quot;1	قثا	cucumber	
+61r	13&#x27;84&#x27;12&quot;	الحمار	of the ass (squirting cucumber)	
+63v	13&#x27;752&quot;5	الزهره	Venus (copper)	
+64v	13&#x27;7&#x27;1&quot;12	العقاب	the eagle	
+65r	13&#x27;7&#x27;1&quot;12	العقاب	the eagle	
+65r	13&#x27;7&#x27;24	العبد	the slave (mercury)	
+65r	13&#x27;4&#x27;9&#x27;7&#x27;4	المصعد	the sublimed	
+65r	13&#x27;7&#x27;3&#x27;4&#x27;	العلم	&quot;the ʿalam&quot; (cover name?)	
+65v	13&#x27;7&#x27;1&quot;2&quot;2	العقرب	the scorpion (sulphur)	
+66r	13&#x27;7&#x27;24	العبد	the slave	
+66r	13&#x27;1&quot;3&#x27;7&#x27;1&#x27;	القلعي	tin	
+66r	13&#x27;5&#x27;816&#x27;	النحاس	copper	
+66r	8&#x27;7&#x27;3&#x27;1	فعلا	an action	
+66r	86&#x27;5&#x27;1	حسنا	good	
+66v	13&#x27;121&quot;	الابق	the runaway (mercury)	
+66v	13&#x27;7&#x27;1&quot;12	العقاب	the eagle	
+74v	3&#x27;783&#x27;	لزحل	to Saturn	
+74v	752&quot;5	زهره	a Venus / bloom	
+75v	4&quot;7&#x27;1&quot;4	تعقد	fixes	margin &quot;... yaʿqid (or taʿqid) al-abiq&quot;
+75v	13&#x27;121&quot;	الابق	the runaway	margin
+75v	64&quot;3&quot;4	وتشد	and hardens	
+75v	13&#x27;2&quot;9&#x27;19&#x27;1&#x27;5&#x27;	الرصاصين	the two leads	
+75v	64&quot;5&#x27;1&quot;1&#x27;54&#x27;1	وتنقيهما	and cleans them both	
+85r	13&#x27;2&quot;9&#x27;19&#x27;	الرصاص	tin/lead	
+85r	13&#x27;1&quot;3&#x27;7&#x27;1&#x27;	القلعي	tin	
+85r	13&#x27;841&#x27;4	الحديد	iron	
+85r	4&quot;37&#x27;3&#x27;	تجعل	makes	margin wa-yajʿal
+85r	13&#x27;7&quot;52	الذهب	gold	margin
+85r	2&#x27;13&#x27;3&quot;4&#x27;7&#x27;	كالشمع	like wax	
+85r	13&#x27;12&#x27;6&#x27;1&#x27;2&quot;	الاكسير	the elixir	
+85r	13&#x27;6&quot;12&quot;9&#x27;1&#x27;5&#x27;1&#x27;	الخارصيني	kharsini	
+85r	13&#x27;4&#x27;1&quot;&#x27;5&#x27;1&#x27;6&#x27;1&#x27;1	المغنيسيا	magnesia	
+85r	13&#x27;71&#x27;21&quot;	الزيبق	mercury	
+85v	13&#x27;8&#x27;8&quot;5	الفضه	silver	
+86r	13&#x27;7&#x27;24	العبد	the slave	
+86r	13&#x27;4&#x27;9&#x27;7&#x27;4	المصعد	the sublimed	
+86r	13&#x27;2&quot;53	الرهج	realgar	
+86r	13&#x27;72&quot;5&#x27;1&#x27;6&quot;	الزرنيخ	orpiment	
+86r	13&#x27;7&#x27;1&quot;12	العقاب	the eagle	
+86r	13&#x27;4&#x27;422&quot;	المدبر	the treated one	
+86v	13&#x27;7&#x27;3&#x27;4&#x27;	العلم	&quot;the ʿalam&quot;	
+86v	13&#x27;121&quot;	الابق	the runaway	
+86v	13&#x27;4&#x27;9&#x27;7&#x27;4	المصعد	the sublimed</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs441/reading.md">reading.md</a></p><pre translate="no"># Penn LJS 441: the coded words in their sentences
+
+The words between « » are written in digits in the manuscript; the rest is in clear and is copied from the lines around them, without vowel signs, by the same model that read the digits. &quot;...&quot; marks clear text not copied. Letters in [ ] correct the scribe. Text in ( ) is supplied from the line before. No reader of Arabic has checked this copy.
+
+## F. 17v
+
+- ونقول ان اجل المياه المعتصر من جبلة الانسان هو ماء «الشعر»
+- اشرف المياه المستنبطة من الحيوان هو ماء «الشعر» فاعتمده فانه مفتاح كبير
+- ونقول ان الماء الرابع هو ماء «القرون»
+- «والحوافر» و«الضلاف» وفي هذا الماء خواص عجيبة في تليين الصلابات كلها
+- وفي تنقية الاجساد الوسخة وفي تعديل «الزجاج» حتى يقيمه جسدا منطرقا يمتد وينطوي
+
+## F. 18r
+
+- من «المرار» ونقول ان ماء «الشعر» من الانسان اعدل من كل حيوان
+- المستقطر من «شعر» «الخيل» التي هي الخير وفي نواصيها الخير الى يوم القيامة
+- المستقطر من حوافرها واما «القرون» والاظلاف فمن البقر والغنم والمعز والجواميس ايضا
+- من الماء النفيس المستقطر من انواع «الريش» من كل طائر
+- وهو الماء المستقطر من «الدم» وفيه اسرار
+
+## F. 18v
+
+- من ماء «اللبن» واقول ان لبن الانسان هو اعدل الالبان ثم لبن الضان ثم لبن البقر
+- التاسع انه يكون من «الدماغ» وهو من الضان انسب واوفق لانه الاقرب الى نوع الانسان
+- وهو الماء المستقطر من «البول» الخارق القاطع
+
+## F. 20r
+
+- التدبير في اجزاء المفتاح الذي يلي «الشعر» وهو الرابع
+
+## F. 20v
+
+- (واما تدبير المفتاح الخامس وهو تدبير) «المرار» فالعمل فيه قريب بالسحق بمفتاحه
+- «الشعر» بمفتاح وميزان على السبيل المعروف والوصف الموصوف
+- التاسع فيوخذ من «دماغ» «الضان» ما امكن ويخلط ويضرب بمفتاحه
+- العاشر فيوخذ من «البيوض» ما امكن ويضرب البياض والصفرة بقدر العشر
+
+## F. 21r
+
+- من «بول» «الشباب» ما امكن فتضربه بقدر العشر من وزنه من المفتاح المقدم ذكره
+
+## F. 32v
+
+- ان المفتاح الاول الحيواني الماخوذ من «الشعر» منسوب لزحل
+- وحيث صحت نسبته لزحل فلزم ان تكون له مناسبة «الاسرب» الذي هو اول الاجساد السبعة
+- ومن احسن تدبير هذا المفتاح فانه يتوصل به الى احالة «الاسرب» ذهبا كاملا
+
+## F. 33r
+
+- واما المفتاح الثاني الحيواني فهو المفتاح الماخوذ من «القرون» «والحوافر» وهو منسوب للمشتري
+- واما المفتاح الثالث الحيواني فهو الماخوذ من «المرار» فهو المريخ
+- واما المفتاح الرابع الحيواني فهو الماخوذ من «الريش» المنسوب للشمس وفيه اسرار علية
+- واما المفتاح الخامس الحيواني فهو الماخوذ من «الدم» وهو منسوب للزهرة
+- السادس فهو الماخوذ من «اللبن» ومنسوب الى عطارد
+- السابع فهو الماخوذ من «الدماغ» المنسوب للقمر
+- الثامن فهو ماخوذ من «البيوض» وهو مناسب لعطارد
+- التاسع فهو ماخوذ من «البول» وهو منسوب الى القمر
+
+## F. 33v
+
+- اهل العرفان وهو «ابن سبعين» قال في كتابه البدؤ الاصغر والبدؤ الاكبر
+- راسه وهو «ال[ش]عر» ومن تحت رجليه وهو «البول» فيجمع بينهما بالحكمة
+
+## F. 34r
+
+- فالدخان الذي يعقد هنا انما يراد به «الزيبق» لانه بعد ان كان ماء
+
+## F. 35r
+
+- فلا ينطبق هذا الرمز الا على نوعين من الاملاح الموجودة في ارض مصر وهما «النطرون» «والنوشادر»
+- المنسوبة لعطارد وهو «الشب» ثم قال الشيخ
+
+## F. 40v
+
+- منه يقيم ٣٦٥ جزءا من «الاسرب» الغبيط فيجعله على المكان ذهبا ابريزا محكما
+
+## F. 51v
+
+- واذا اتقنت تدبيره واخذت «القلعي» وهرجته
+- وطاعمته من ملح الآس المدبر المشمع قليلا قليلا مع «العقاب» المدبر المشمع
+
+## F. 60v
+
+- بالماء المدبر الى «تبييض» «الجوهرين» «القايمين» «بالنفس»
+
+## F. 61r
+
+- في النبات القائم بساق وهو «قثا» «الحمار» وهو احد اليتوعات
+
+## F. 63v
+
+- فانك تحمي صفيحة من «الزهره» وتطفيها في يسير من الماء
+
+## F. 64v
+
+- فاقتدرنا على ثبوت «العقاب» بالسحق والشي والتشميع
+
+## F. 65r
+
+- ومن اسراره انه يثبت «العقاب» حتى لا يفر من النار
+- بصناعة التشميع ويثبت «العبد» «المصعد» ايضا ويوقفه للنار
+- فيلقى على «العلم» على نار لطيفة فيذيبه
+
+## F. 65v
+
+- ويثبت «العقرب» ويزيل الاحتراق عن الاشياء المحترقة
+
+## F. 66r
+
+- وهو يعقد «العبد» في مغرفة مجلية بالطبخ ويشد «القلعي» وينقيه للميزان ويفعل في «النحاس»
+- «فعلا» «حسنا» ويثبت الارواح
+
+## F. 66v
+
+- فاعقد الآن به «الابق» وثبت به «العقاب» ونق به الاجساد والارواح
+
+## F. 74v
+
+- احالة الجسد المنسوب «لزحل» فصيره بالتهريج «زهره» حمراء لا علة فيها
+
+## F. 75v
+
+- واما الكرمة البيضاء فهي الفاشرا ... فان عصارته بجملته من الاصول والثمر والورق «تعقد» «الابق» «وتشد» «الرصاصين» «وتنقيهما» واما تاثيره من بعد التدبير
+
+## F. 85r
+
+- في الاجسام المعدنية المنسوبة للمشتري لا سيما في «الرصاص» «القلعي»
+- بالسرعة والقوة لا سيما في «الحديد» فتكون مدبراته كالصواعق والبرق
+- الذهب المنير كثير الضياء قوي النورانية والشعاع و«تجعل» «الذهب»
+- «كالشمع» الذي يذوب بايسر الحمى من غير امتناع وينتقل بحمد الله الى طبيعة «الاكسير»
+- وكذلك تفعل في «الخارصيني» وفي المغنيطس وفي «المغنيسيا»
+- وفي «الزيبق» وفي سائر الارواح من حل وعقد وتمكين واصلاح
+
+## F. 85v
+
+- وتهيئ جسد القمر الذي هو «الفضه» لقبول المزاج من علم الميزان
+
+## F. 86r
+
+- ونخدمه به «العبد» «المصعد» بالسقي والسحق والتشميع الى ان يتقرر ثبوته
+- خدمت به «الرهج» او «الزرنيخ» المبيض او «العقاب» «المدبر» سبكه واقامه
+
+## F. 86v
+
+- ثم تعمد الى «العلم» فتسحقه بمثل وزنه من ملح القلي وتسحقه بالخل يوما وليلة
+- وبالتعفين ويخدم به «الابق» «المصعد» عن يقين الى ان يغوص ويثبت</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs441/translation_en.md">translation_en.md</a></p><pre translate="no"># Penn LJS 441: the sentences with coded words, in English
+
+Working translation, not checked by an Arabist. The words between « » are in digits in the manuscript. Notes in ( ) are ours. The equations of the cover names (slave and runaway = mercury, eagle = sal ammoniac, scorpion = sulphur) are the usual ones of Arabic alchemy and are not stated in these lines.
+
+## F. 17v
+
+- And we say that the most excellent of the waters pressed from the make-up of man is the water of «hair».
+- The noblest of the waters drawn from animals is the water of «hair»; rely on it, for it is a great key.
+- And we say that the fourth water is the water of «horns»
+- «and hooves» and «cloven hooves»; in this water are wonderful properties for softening all hard things,
+- for cleaning dirty bodies, and for tempering «glass» until it makes of it a malleable body that stretches and folds.
+
+## F. 18r
+
+- from «galls»; and we say that the water of «hair» from man is more balanced than from any animal.
+- distilled from the «hair» of «horses», which are good itself, and in whose forelocks is good until the Day of Resurrection.
+- distilled from their hooves; as for «horns» and cloven hooves, they are from cattle, sheep, goats and buffaloes too.
+- of the precious water distilled from the kinds of «feathers» of every bird.
+- and it is the water distilled from «blood», and in it are secrets.
+
+## F. 18v
+
+- of the water of «milk»; and I say that human milk is the most balanced of milks, then sheep&#x27;s milk, then cow&#x27;s milk.
+- the ninth, that it be from «brain»; from sheep it is more fitting and suitable, being nearest to the human kind.
+- and it is the water distilled from «urine», the piercing, the cutting.
+
+## F. 20r
+
+- The procedure for the parts of the key that follows «hair», which is the fourth.
+
+## F. 20v
+
+- (As for the procedure of the fifth key, that is, of) «galls», the work in it is easy, by grinding with its key.
+- «hair», with a key and a balance, in the known way and as described.
+- the ninth: as much «brain» of «sheep» as possible is taken, mixed, and beaten with its key.
+- the tenth: as many «eggs» as possible are taken, and the white and the yolk are beaten with a tenth
+
+## F. 21r
+
+- of the «urine» of «youths» as much as possible; you beat it with a tenth of its weight of the key mentioned before.
+
+## F. 32v
+
+- that the first animal key, taken from «hair», is assigned to Saturn.
+- and since its assignment to Saturn is sound, it must have an affinity with «lead», which is the first of the seven bodies.
+- Whoever manages this key well attains by it the turning of «lead» into perfect gold.
+
+## F. 33r
+
+- As for the second animal key, it is the key taken from «horns» «and hooves», and it is assigned to Jupiter.
+- As for the third animal key, it is the one taken from «galls»; it is Mars.
+- As for the fourth animal key, it is the one taken from «feathers», assigned to the Sun, and in it are lofty secrets.
+- As for the fifth animal key, it is the one taken from «blood», and it is assigned to Venus.
+- The sixth is the one taken from «milk», and is assigned to Mercury.
+- The seventh is the one taken from «brain», assigned to the Moon.
+- The eighth is taken from «eggs», and is akin to Mercury.
+- The ninth is taken from «urine», and is assigned to the Moon.
+
+## F. 33v
+
+- ... the people of gnosis, and he is «Ibn Sabʿin»; he said in his book, the lesser Budd and the greater Budd
+- his head, which is «hair», and from beneath his feet, which is «urine», and joins the two with wisdom
+
+## F. 34r
+
+- The smoke that is congealed here means only «mercury», because after it was water
+
+## F. 35r
+
+- This symbol fits only two kinds of the salts found in the land of Egypt, and they are «natron» «and sal ammoniac».
+- (the salt) assigned to Mercury, which is «alum». Then the shaykh said
+
+## F. 40v
+
+- (one part) of it raises 365 parts of [raw?] «lead» and makes it on the spot pure, sound gold.
+
+## F. 51v
+
+- When you have mastered its procedure and taken «tin» and worked it
+- and fed it little by little with the treated, waxed salt of myrtle, together with the treated, waxed «eagle» (sal ammoniac)
+
+## F. 60v
+
+- with the treated water, until the «whitening» of the «two» «self-subsisting» «substances»
+
+## F. 61r
+
+- on the plant that stands on a stem, which is the «squirting» «cucumber» (literally: cucumber of the ass), one of the plants with milky sap
+
+## F. 63v
+
+- you heat a plate of «Venus» (copper) and quench it in a little of the water
+
+## F. 64v
+
+- and so we were able to fix the «eagle» (sal ammoniac) by grinding, roasting and waxing.
+
+## F. 65r
+
+- Among its secrets is that it fixes the «eagle» so that it does not flee from the fire
+- by the craft of waxing; and it fixes the «sublimed» «slave» (mercury) too, and makes it stand up to the fire.
+- it is thrown on the «ʿalam» (a cover name, not identified) over a gentle fire, and melts it
+
+## F. 65v
+
+- It fixes the «scorpion» (sulphur) and takes the burning from things that burn.
+
+## F. 66r
+
+- it congeals the «slave» (mercury) in a polished ladle by cooking, hardens «tin» and cleans it for the balance, and acts on «copper»
+- with a «good» «effect», and fixes the spirits.
+
+## F. 66v
+
+- Now congeal with it the «runaway» (mercury), fix with it the «eagle» (sal ammoniac), and clean with it the bodies and the spirits
+
+## F. 74v
+
+- the turning of the body assigned «to Saturn» (lead); by working it he made it a red «Venus» (copper) with no flaw in it.
+
+## F. 75v
+
+- As for the white bryony, it is the *fāshirā* ... its juice, all of it, from the roots, the fruit and the leaves, «congeals» the «runaway» (mercury), «and hardens» the «two leads» «and cleans them both». As for its effect after treatment
+
+## F. 85r
+
+- on the metallic bodies assigned to Jupiter, above all on «tin» («qalʿi lead»)
+- with speed and strength, above all on «iron», so that what is treated with it is like thunderbolts and lightning
+- the shining gold, full of light, strong in radiance and rays; and it «makes» «gold»
+- «like wax», which melts at the gentlest heat without resisting, and passes, praise be to God, to the nature of the «elixir».
+- And so it does with «kharsini» and with the magnet and with «magnesia»
+- and with «mercury» and with the other spirits: dissolving, congealing, making firm and setting right.
+
+## F. 85v
+
+- and prepares the body of the Moon, which is «silver», to accept the mixture by the science of the balance.
+
+## F. 86r
+
+- and with it we work the «sublimed» «slave» (mercury) by watering, grinding and waxing until its fixing is settled.
+- if you work with it «realgar» or whitened «orpiment», or the «treated» «eagle» (sal ammoniac), it casts it and makes it stand.
+
+## F. 86v
+
+- Then you take the «ʿalam» and grind it with its own weight of alkali salt, and grind it with vinegar for a day and a night.
+- and by putrefaction; and with it the «sublimed» «runaway» (mercury) is worked, with certainty, until it sinks in and is fixed.</pre></details>
+<h3>Penn LJS 441, f. 20r line 14 and f. 21r line 20: 21 signs in a second alphabet <span class="st stuck">decoded, not read</span></h3>
+<p class="muted">A mechanical decode with holes in most sentences: shown so that the transcription and the key can be checked and improved, not as a reading.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs441/second_alphabet.txt">second_alphabet.txt</a></p><pre translate="no"># The two runs in the second alphabet, right to left, signs named by shape (X = divider, not counted).
+# 2&#x27; = a 2 with one loop; T^ = upright on a bar (inverted T); bar, bars = one or more cross strokes on the sign.
+f. 20r line 14	4+bars  I+bars  2&#x27;  X  8  2&#x27;  T^  X  2  8  2&#x27;  X  3  4  ص+bars  T^  2&#x27;
+letters above	k  l  s  -  q  sh  r  -  b  w  l  -  ʿ  ṣ  a  f  r
+f. 21r line 20	T^  2  3+long-tail  T^  3+bars  hook  2&#x27;</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs441/second_alphabet.md">second_alphabet.md</a></p><pre translate="no"># The second alphabet: what can be said (not deciphered)
+
+Signs: `second_alphabet.txt`. 21 signs in five groups. Nothing here is counted as read.
+
+- **F. 20r line 14** (three groups of three signs and one of five). An early reader wrote letters above them: k l s / q sh r / b w l / ʿ ṣ a f r. Read as words: &quot;calcined substance&quot;, &quot;shell&quot;, &quot;urine&quot;, and perhaps &quot;sparrows&quot; (ʿaṣāfīr, written short). As a key they contradict themselves: one sign (the 2 with a loop) would be s, sh, l and r.
+- Conjecture: *kils qishr bayḍ ʿaṣāfīr*, &quot;calcined shell of sparrows&#x27; eggs&quot;, if b-w-l stands for b-y-ḍ, &quot;eggs&quot;. The verses on f. 21r name eggs and &quot;the calx of our shell&quot; together. This corrects the reader&#x27;s letters, so it is only a conjecture.
+- **F. 21r line 20** (seven signs). The sentence is &quot;every key also needs the addition of a tenth of [seven signs] for correction and balancing, suited to correcting the odours&quot;.
+- Conjecture: *al-kāfūr*, &quot;camphor&quot;. It has the repeat pattern (first and fourth sign the same) and the sense, and ends in r, the letter written over the same last sign on f. 20r. But 515 words with the article in the word lists used have that pattern too.</pre></details>
+<p class="ftext">Key: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ljs441/key.tsv">key.tsv</a></p>
+<!-- texts:end -->
+<!-- replay:start -->
+<figure class="sreplay" data-src="steps/ljs441.json"></figure>
+<!-- replay:end -->
+<h2 id="sources"><span class="num">08</span> Sources</h2>
+
+<ul>
+<li><b>The manuscript.</b> University of Pennsylvania, Kislak Center for Special Collections, LJS 441; images (public domain) and description from <a href="https://openn.library.upenn.edu/Data/0001/html/ljs441.html">OPenn</a>. Title, author, date, place and scribe are from that description.</li>
+<li><b>The printed book.</b> The lithograph of A.H. 1302 (<a href="https://archive.org/details/AAlexandrina-141956">Internet Archive</a>) keeps the digit code but lacks the chapter with the two unread lines. Only the words of f. 61r (its p. 40) were compared.</li>
+<li><b>A commentary.</b> <i>Khul&#257;&#7779;at al-Mi&#7779;b&#257;&#7717;</i> (<a href="https://archive.org/details/20230727_20230727">Internet Archive</a>) quotes the book in clear. In the first 16 of its 131 openings, the only ones checked, it leaves the ingredient of f. 21r out.</li>
+<li><b>Studies.</b> S. HamadnAllah, &ldquo;The 14th-century alchemist al-Jildak&#299; and his book <i>al-Mi&#7779;b&#257;&#7717; f&#299; asr&#257;r &lsquo;ilm al-mift&#257;&#7717;</i>&rdquo;, <i>Journal of Arabic and Islamic Studies</i> 25.1 (2025), 109&ndash;131, <a href="https://doi.org/10.5617/jais.12444">doi 10.5617/jais.12444</a>; Y. Tayara, &ldquo;Solving the <i>rum&#363;z</i>&rdquo;, <i>BJHS Themes</i> 10 (2025), 149&ndash;169, <a href="https://doi.org/10.1017/bjt.2025.10028">doi 10.1017/bjt.2025.10028</a>.</li>
+<li><b>Other copies.</b> Tayara cites BnF Arabe 2615 (A.H. 973, 1565&ndash;66) and 2616, among others. Not seen: Gallica refused access. A copy with the chapter of ff. 20&ndash;21 is the best hope for the two unread lines.</li>
+</ul>
+
+<p class="muted">Digits, key, readings, translation and working notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/ljs441">targets/ljs441/</a> in the repository.</p>
+
+<!-- cite:start -->
+<details class="cite" id="cite"><summary>Cite this page</summary>
+<p class="citetext">Daniel Bourdeau, “Al-Jildakī’s Book of the Lamp: words written in numerals (Penn LJS 441, 1562)”, Cyphersolver, posted 23 December 2026, repository commit 5a0717ea3f, https://cyphersolver.com/ljs441.html.</p>
+<p class="citebtns"><button type="button" data-copy="Daniel Bourdeau, “Al-Jildakī’s Book of the Lamp: words written in numerals (Penn LJS 441, 1562)”, Cyphersolver, posted 23 December 2026, repository commit 5a0717ea3f, https://cyphersolver.com/ljs441.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-ljs441,
+  author = {Daniel Bourdeau},
+  title = {Al-Jildakī’s Book of the Lamp: words written in numerals (Penn LJS 441, 1562)},
+  year = {2026},
+  howpublished = {Cyphersolver},
+  note = {posted 23 December 2026, repository commit 5a0717ea3f},
+  url = {https://cyphersolver.com/ljs441.html}
+}">Copy BibTeX</button></p>
+</details>
+<!-- cite:end -->
+</main>
+<footer><div class="in">
+  <span>Daniel Bourdeau, September 2026 &middot; Text released under CC BY 4.0 &middot; Images: University of Pennsylvania Libraries, LJS 441, public domain, via OPenn</span>
+  <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="paleologue1562.html" rel="prev">&larr; Marguerite Paléologue 1562</a><a href="rennes1563.html" rel="next">Rennes 1562&ndash;64 1562&ndash;64 &rarr;</a><a href="https://github.com/dbourdeau/cyphersolver/issues/new?template=verification.yml&amp;title=Verification%3A+ljs441&amp;page=https%3A%2F%2Fcyphersolver.com%2Fljs441.html" rel="noopener">Contest or verify this reading &#8599;</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="support.html">Support &hearts;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
+</div></footer>
+<script src="cipher-reveal.js?v=2ca93935" defer></script>
+<script src="solve-replay.js?v=24d6371d" defer></script>
+<script src="zoom.js?v=24d6371d" defer></script>
+<script src="site.js?v=24d6371d"></script>
+</body>
+</html>
