@@ -36,6 +36,8 @@ Question: do the three-digit codes follow the alphabet of their Latin words? The
 
 The protocol's author had seen the codes and Kvant's notes before writing it; the readers had not, but the masked text carries the Latin that Kvant had read. The hashes stayed on our machine.
 
+`mask.py` was edited after the freeze, apparently only in the path to `reading.md`; the frozen version was not kept, so its hash does not match. Run on `reading.md`, the committed script gives the frozen label list exactly. It does not give the frozen masked text exactly: `masked.txt` was tidied before the freeze (an editor's remark, a bracketed letter, a heading and a repeated phrase removed, double spaces closed). The readers saw the tidied text.
+
 ## Transcription doubts
 All transcriptions were made by AI vision agents viewing full-resolution Riksarkivet IIIF scans (`1.7–2.1 MB` per spread); **no human palaeographer has checked the signs**.
 - `S59R_L30` #6 (`82` vs `62` in `inferiori`) - read: `82`; checked: image, decode, transcription; the sole disagreement between blind readers A (`82`) and B (`62?`) out of `206` tokens on `059R`; `82 = r` decodes `inferiori saxonia`.

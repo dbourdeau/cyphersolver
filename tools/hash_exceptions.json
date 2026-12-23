@@ -936,6 +936,14 @@
    "kind": "edited-after-hashing",
    "matches_commit": null,
    "reason": "paths changed for the repository after the run; declared by the contributor"
+  },
+  {
+   "manifest": "targets/spens1626/verification/order_test_2212/FREEZE.sha256",
+   "file": "targets/spens1626/verification/order_test_2212/mask.py",
+   "sha256": "d580c96f78e85ee5a56227153af47911a70dace6b4b634522abaff08f70c683e",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "edited after the freeze (apparently only the path to reading.md); the frozen version was not kept. The committed script gives the frozen label list; see NOTES.md"
   }
  ]
 }
