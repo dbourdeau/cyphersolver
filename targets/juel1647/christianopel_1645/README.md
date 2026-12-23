@@ -6,7 +6,7 @@ commissioners of 1645 and Peder Juel used it, a test of that, and what it gives 
 
 **The alphabets and index numbers were already in this repository, in [`../../pentz1636/`](../../pentz1636/).** The three alphabets and the nine
 index numbers are on the chancery sheet that Malcolm McBratney found, transcribed and linked to that cipher (Rigsarkivet unit 260610, image 150;
-PR #974, 25 November 2026: [`keysheet_260610_150/`](../../pentz1636/keysheet_260610_150/)). His `COMPARISON.md` also describes the sister sheet,
+PR #974, 25 November 2026: [`keysheet_260610_150/`](../../pentz1636/keysheet_260610_150/)). The `COMPARISON.md` there also describes the sister sheet,
 image 149, which gives the index numbers to the rows in the way found here for 1645: 8-10 to a = 37, 11-13 to the mirror row, 62-64 to a = 38.
 Image 150 places them otherwise (62-64 to a = 37, 11-13 to a = 38, 8-10 to the mirror row) and has e = 33, g = 35 in the mirror row. The 73
 letter values below are also the same, one by one, as key v3 of that target (`dudout/key.tsv`, our own PR #545 of 13 November, made in part from
