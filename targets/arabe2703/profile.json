@@ -1,0 +1,213 @@
+{
+ "schema_version": 1,
+ "target": "arabe2703",
+ "title": "Paris, BnF Arabe 2703, Hall al-rumuz wa-fakk al-aqlam wa'l-tilasmat: a handbook of secret alphabets, 16th c.; keys only, no enciphered text",
+ "documents": [
+  {
+   "id": "codex",
+   "read": "not applicable",
+   "shelfmark": "Paris, Bibliotheque nationale de France, Arabe 2703 (Gallica btv1b10884388r)",
+   "date": "undated; 16th c. (Vajda)",
+   "year": 1550,
+   "country": "unknown",
+   "language": "Arabic",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 0,
+    "unit": "symbols",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Gallica IIIF via openapi.bnf.fr, every page at full size",
+    "image_quality": "good",
+    "notes": "No enciphered text. 2,546 signs of 89 alphabets and 810 signs of the 28 letter lists cut as boxes (keys.json, letter_lists.json). Year is the middle of the catalogue's century."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "not a cipher"
+  ],
+  "summary": "A collection of keys: 89 sign alphabets, 28 lists of homophones, 3 tree scripts, 98 word signs, 4 key-verse lines of letter-swap ciphers (one unread) and one table of letter names that hides a letter swap.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 0,
+  "diacritics": {
+   "used": "unknown"
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "not applicable",
+  "sibling_key": "Princeton, Garrett 52B: second copy of the same material, compared.",
+  "notes": "distinct_symbols is 0 because there is no ciphertext. The fields for homophones and word signs describe a ciphertext, so they are left unknown."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Three of the four key verses are printed in the Arabic cipher literature (Ibn al-Durayhim, Ibn 'Adlan, al-Qalqashandi; Mrayati et al.). No study of this manuscript found.",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "published key"
+  ],
+  "attack": "none",
+  "human_role": "Asked for a study of the whole book; did not work on the signs. No person who reads Arabic has checked it.",
+  "tools": [
+   "check_lines.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "access",
+   "what": "All 61 leaves opened at full size on Gallica, both sides of every opening.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Running text read and translated; signs of 89 alphabets and 28 letter lists cut from the images by script and corrected by eye.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "hypothesis",
+   "what": "First idea, that the Fahlawi line gives the swap hidden in the Enoch table of f. 36v.",
+   "result": "ruled out",
+   "technique": [
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "key from source",
+   "what": "The Qummi, Fahlawi and Tini lines of ff. 5r-5v recognised as three key verses printed from Ibn al-Durayhim's Miftah and others.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "what": "Each line aligned with each verse and 1,000 shuffles: z 9.6, 10.2, 10.9 on the right verse, others under 2.3. A second blind reading gives 3.4 (weak), 8.8, 7.7.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "key from source",
+   "what": "Nabati line tried against eight known key verses, abjad and alphabet order.",
+   "result": "failed",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "hypothesis",
+   "what": "The letter names on f. 36v read as a two-way letter swap: 10 of 14 pairs hold both ways.",
+   "result": "partial",
+   "technique": [
+    "manual reconstruction"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Blind second copy by two separate agents: 278 of 289 signs of ten keys matched to the right letter; tree of f. 47v 26 of 28. The misses in the keys were wrong cuts, since corrected.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "statistics",
+   "what": "Letter lists compared with the book's keys: nearest sign has the right letter in 4.8% of cases, chance 3.6% (maximum 5.8%). Not shown to be compiled from them; weak test.",
+   "result": "failed",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "solver",
+   "what": "85 of the keys compared by shape with the unread signs of BnF Arabe 6139, 2765 and the valued signs of 2357, with shuffled controls: no fit.",
+   "result": "failed",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "sibling key",
+   "what": "Princeton Garrett 52B compared: better attribution, Greek planet gods over the seven musnads, headings naming books; the Nabati line is not in it.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "literature search",
+   "what": "Vajda, de Slane, Holmyard 1926, Casanova 1921 (whole article), Brockelmann, Hajji Khalifa: no study of 2703. Ullmann, Sezgin, Canteins, Coulon not opened.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not a cipher",
+  "key": "not applicable",
+  "method": "not applicable",
+  "method_basis": "The volume is a handbook of keys. No enciphered passage was found on any page.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "none"
+  ],
+  "notes": "Attribution, title and readings are model work. One line of f. 5v, probably a fourth key verse, is unread.",
+  "gaps": [
+   {
+    "item": "f. 5v, the Nabati line",
+    "blocker": "no-key-material",
+    "detail": "About 45 letters; matches no known key verse; absent from the Princeton copy."
+   },
+   {
+    "item": "f. 36v, four of the 14 pairs",
+    "blocker": "illegible",
+    "detail": "Dots missing or contradictory in both copies."
+   },
+   {
+    "item": "Garrett 52B, its other keys",
+    "blocker": "not-attempted",
+    "detail": "Another manuscript; seen, not cut or matched one by one."
+   }
+  ],
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Key verses in Ibn al-Durayhim, Ibn 'Adlan and al-Qalqashandi, as printed by Mrayati et al.",
+    "date": "2026-12-23",
+    "source": "targets/arabe2703/NOTES.md"
+   }
+  ]
+ }
+}
