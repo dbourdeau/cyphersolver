@@ -38,6 +38,42 @@
     "image_quality": "good",
     "notes": "Two Claude agents, the second blind to the first; 563 of 565 groups agree. Strokes under figures are not transcribed."
    }
+  },
+  {
+   "id": "no 28",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Paris 255, images 90-91",
+   "date": "14 Apr 1797",
+   "year": 1797,
+   "country": "Palatine Zweibrücken",
+   "route": "Cetto, Paris -> duke Max Joseph of Zweibrücken",
+   "places": {
+    "from": "Paris",
+    "to": "Rohrbach"
+   },
+   "language": "French",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None for the figures; the rest of the letter is in clear. The other enciphered letters of the volume have clear text between the lines.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 52,
+    "distinct": 47,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/no28.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images, 4703 pixels, saved from a browser; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other and to the keys; all 52 groups agree."
+   }
   }
  ],
  "system": {
@@ -211,6 +247,51 @@
    "kind": "transcription",
    "what": "Gesandtschaft Paris 255 (1796-1797), three images copied by two blind readers at 900 pixels: 13 of 155, 71 of 236 and 81 of 309 groups agree. Not usable; no value taken.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Gesandtschaft Paris 255, 22 images at full size copied by two blind readers: 6,624 of 6,642 groups agree.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "key_2.tsv unchanged on six images of Paris 255 kept out: 0.786 of 1,720 grade A values found in place, best of 200 permuted keys 0.141; bar 0.80 set beforehand, missed.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "crib",
+   "technique": [
+    "EM alignment",
+    "plaintext matching"
+   ],
+   "what": "Key of 1797 learned from 14 other images of Paris 255: 991 groups, 397 grade A.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Frozen key of 1797 on the same six images: 0.884 and 0.885 of about 1,254 grade A values found in place (two readers), best of 200 permuted keys 0.143; bar 0.80.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Cetto's no 28 of 14 Apr 1797, 52 groups without clear text: 26 of 48 words sure with the tested key, 17 probable, 1 restored, 4 open. A second blind reader reached the same sentence.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -219,7 +300,7 @@
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Key learned from the clear text written between the lines of the other pages of the volume, tested on a despatch kept out, then applied to the four pages without clear text.",
   "first_break": "unknown",
-  "key_evidence": "First key (key.tsv): held-out despatch no 15, 0.964 of 84 grade A values found in place, best of 200 permuted keys 0.179. Freeze local only. The second key (key_2.tsv), used for the reading, was made afterwards and has no test of its own.",
+  "key_evidence": "First key (key.tsv): held-out despatch no 15, 0.964 of 84 grade A values found in place, best of 200 permuted keys 0.179. Freeze local only. The second key (key_2.tsv), used for the reading, was made afterwards and has no test of its own. For the letters of 1797: key_1797.tsv, six images kept out, 0.884 and 0.885, best of 200 permuted keys 0.143.",
   "contribution": [
    "transcription",
    "key recovered"
@@ -227,7 +308,7 @@
   "fraction_read": 0.754,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "337 of 447 words with grade A values only in key_2.tsv (verification/suite/lecture-2.tsv); probable, restored and open words are not counted. With the tested key.tsv: 326 (0.729).",
+  "fraction_read_source": "337 of 447 words with grade A values only in key_2.tsv (verification/suite/lecture-2.tsv); probable, restored and open words are not counted. With the tested key.tsv: 326 (0.729). No 28 of 1797 is counted apart: 26 of 48 words (0.542).",
   "codes_open": {
    "open": 12,
    "total": 277,
@@ -269,9 +350,14 @@
     "detail": "may survive in the papers of the duchy of Berg"
    },
    {
-    "item": "Gesandtschaft Paris 255, images 90-91: Cetto's no 28 to the duke of Zweibrücken, about 52 groups without clear text",
+    "item": "no 28 of 1797: groups 2128 (twice), 1668 and 1105, among them the name of the government",
     "blocker": "workable",
-    "detail": "needs images larger than 900 pixels; 154 other images of the volume have clear text between the lines and could widen the key"
+    "detail": "134 more images of Paris 255 have clear text between the lines and were not copied"
+   },
+   {
+    "item": "a copy of the clear text of the 20 images of Paris 255 made without looking at the figures",
+    "blocker": "not-attempted",
+    "detail": "both readers copied clear text and figures together"
    }
   ],
   "texts": [
@@ -293,6 +379,18 @@
     "state": "read in part",
     "read_share": 0.754,
     "summary": "The people of Berg bear the war patiently, but the rebuilding of Düsseldorf's fortifications caused such discontent that the French general turned cannon on the town; the writer asks for Berg to be put inside the line of demarcation, or for the works to be demolished."
+   },
+   {
+    "doc": "no 28",
+    "label": "Cetto to the duke of Zweibrücken, no 28, Paris, 14 Apr 1797",
+    "transcription": "transcription/no28.txt",
+    "decryption": "decryption/no28.txt",
+    "language": "fr",
+    "reading": "reading/no28.md",
+    "translation": "reading/no28_en.md",
+    "state": "read in part",
+    "read_share": 0.542,
+    "summary": "Cetto has just learned that the treaty was signed three days ago; it leaves the Directory still less able to grant advantages to Austria in Italy. Someone, probably General Moreau, seems to have complained of the treachery of a government whose name is not read."
    }
   ],
   "key_file": "key_2.tsv"

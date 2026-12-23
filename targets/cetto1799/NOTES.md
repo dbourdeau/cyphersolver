@@ -4,6 +4,8 @@ Status: **read in part**. The despatches of this volume were deciphered between 
 
 Contributed by Brice Dudout, with Claude agents. No person has checked the transcriptions or the reading against the images.
 
+Added later the same day: a key for the letters of 1797 in Gesandtschaft Paris 255, learned from 14 images and tested on six kept out (**0.884**, best of 200 permuted keys 0.143), and Cetto's no 28 of 14 April 1797, bare figures, **read in part: 26 of 48 words sure**. See "Paris 255 at full size".
+
 Added later the same day: `key_2.tsv` tried on two older files. The one test possible **failed** by a little (0.787, bar 0.80); four values are proposed, not validated. See "The same code in 1795-1797?".
 
 ## Documents
@@ -71,7 +73,34 @@ Sheet B is far above chance, so the same code, or a close relative, is likely, b
 
 **The clear text, copied again.** Another agent made a second copy of the clear text of both sheets (`copies/clear_2/`); a third reader then looked at the disputed words on strips of the image, without being told what the copies say (`copies/clear_3/`), though the list of places showed where to look. All differences: `clear_text_disagreements.tsv`. Sheet A: one, *dela* written as one word. Sheet B: "leste" or "liste" stays open (the second copy has *liste*; the third reader finds *e* probable, no dot, *i* not excluded), as does the name *John* (second copy *Gohr*); the endings of *conseillerois* and *voudrois* are probably *-ois*, not *-ais*. The measure was not run again on these copies.
 
-**Gesandtschaft Paris 255 (Dec 1796 - Dec 1797, 280 images).** Letters of Duke Max Joseph of Zweibrücken to Cetto. Counted on 900-pixel images, one pass: 154 images have figures with clear text between the lines, 1 more has a short line without it (image 261, 6 groups), 121 are all in clear, 2 are blank, and 2 have bare figures only: images 90-91, Cetto's no 28 to the duke, about 52 groups. No clear copy of no 28 was noticed in the volume. At 900 pixels the figures cannot be copied: two blind readers agreed on 13 of 155, 71 of 236 and 81 of 309 groups. So no value was taken from this volume and no 28 was not tried. Larger images are needed.
+**Gesandtschaft Paris 255 (Dec 1796 - Dec 1797, 280 images).** Letters of Duke Max Joseph of Zweibrücken to Cetto. Counted on 900-pixel images, one pass: 154 images have figures with clear text between the lines, 1 more has a short line without it (image 261, 6 groups), 121 are all in clear, 2 are blank, and 2 have bare figures only: images 90-91, Cetto's no 28 to the duke, about 52 groups. No clear copy of no 28 was noticed in the volume. At 900 pixels the figures cannot be copied: two blind readers agreed on 13 of 155, 71 of 236 and 81 of 309 groups. No value was taken at that size; the next section uses full-size images.
+
+## Paris 255 at full size: the key of 1797, and no 28 (added 23 Dec 2026)
+
+BayHStA, Gesandtschaft Paris 255, https://www.gda.bayern.de/mets/426fc551-3763-4e64-9eca-6c22a062d1cb . 22 images opened one by one in a browser at full size (4703 pixels wide) and saved from the screen as new JPEG files, so their bytes are not the archive's. The terms of use were read again that day on the live English page: CC0 or Public Domain Mark, archive and shelfmark to be cited, nothing on AI or text mining. No image is included.
+
+**Rule.** The images, the six kept out, the bar (0.80, 0.30 above the control, 60 groups) and the order of the tests were hashed before any full-size image was seen (`verification/paris255/PROTOCOLE.md`, `FREEZE.txt`; local hashes only). Scores of the 900-pixel trial were known then.
+
+**Copies.** Two readers, blind to every key and to each other, agree on 6,624 of 6,642 groups (0.997; the lowest image 0.988). The clear text between the lines agrees on 0.979 of about 5,940 words, but each reader copied it together with the figures: a copy of the clear text made without looking at the figures **is still to do**.
+
+| Key | Groups with an A value | Found in place (reader A / B) | Best of 200 permuted keys | Result |
+|---|---|---|---|---|
+| `key_2.tsv` of 1799, unchanged | 1,720 of 2,424 | 0.786 / 0.786 | 0.141 | **failed**, just under the bar |
+| `key_1797.tsv`, from images 76, 77, 81, 82, 87, 88, 92, 100-102, 106, 107, 121, 125 | 1,255 of 2,424 | **0.884 / 0.885** | 0.143 | passed |
+
+Kept out: images 42, 70, 71, 138, 154, 211, from letters not used for the key; one of them, image 70, is at 0.783 alone. `key_1797.tsv` has 991 groups, 397 grade A.
+
+**Same code?** Compared afterwards, not a test: 287 groups have grade A in both keys; 209 have the same value and in 63 more one value contains the other (*mesure*, *mesures*). So it is the same code, or nearly, although the 1799 key misses the bar here as it did on the Montgelas sheet. That is why this is in the same folder. The keys are not merged. `key_1797_2.tsv` (1,196 groups, 559 grade A) was made after the test from all 20 images and has no test of its own.
+
+**No 28, Cetto to the duke, Paris, 14 April 1797, 3 p.m. (images 90-91).** 52 groups in two passages with nothing written above them; both copies agree on all 52. Reading: `reading/no28.md`, English: `reading/no28_en.md`.
+
+> Je viens d'apprendre que [le] traité a été signé il y a trois jours [2128]. On m'a dit qu'il est tel que le Directoire se trouve encore moins en mesure de faire des avantages à l'Autriche en Italie. [...] Il s'est plaint au contraire de la perfidie du gouvernement [1668] [2128] [1105].
+
+- 48 words. **26 sure** (0.542): A value in the tested key. 17 probable; seven of these have an A value only in a key that was not tested or failed here. 1 restored (*plaint*, 2476; "nouvelles plaintes" is 1633 2476 in a letter of 1799). 4 open: 2128 twice, 1668 and 1105 are in no key, so **whose government is not known**.
+- A second reader, given the key values and examples but not the first reading, reached the same sentence. The first reading was made in the coordinating session and not saved as a separate file. Both are Claude agents. The word statuses are the second reader's, made stricter: only the tested key counts for "sure".
+- 2684 *traité* rests on one place in 1797; in 1799 the same group is under "traité d'alliance". The cipher does not name the parties. The duke's answer, no 25 of 23 April (images 91-92, clear text of the time), acknowledges no 28 and speaks of "le traité avec la Sardaigne", which fits; this was not used to fill any group.
+- Weak: *contraire* (2647, one place, "contra-"), *moins* (1951, one place), *perfidie* (1427 is *per* or *perd*).
+- No clear copy of no 28 was noticed in the volume. Not searched: the duke's papers in Munich, where the clear text made on arrival may survive.
 
 ## The four pages
 
@@ -88,8 +117,10 @@ Two readers copied the figures; the second did not see the first copy, the key o
 
 No edition, key or decipherment of these four pages was found. Searched: this repository (catalogue, targets, pull requests and issues; nothing on Paris 1447; 584 and 2007 are other Bavarian files); DECODE, public search, "Cetto", 0 records; the web, four queries. D. Neri-Ultsch, *Anton Freiherr von Cetto (1756-1847)* (1993), was searched later the same day in the machine-read text of the Bavarian State Library's copy (bsb00026808), with no key or decipherment noticed; it cites a letter of Max IV Joseph to Cetto of 17 June 1799, the day annex a was sent, under **BayHStA, MA 2079**, on negotiating the freeing of Düsseldorf. **Not opened:** MA 2079, E. Weis's *Montgelas*, and the archives of the duchy of Berg; the memoir may survive in clear there. So no claim is made that the text is unknown.
 
-For the two files of 1795-1797: this repository, pull requests and issues have only the catalogue entry 584. DECODE, public search without login (23 Dec 2026): "Montgelas", "Cetto", "Zweibr" and "Bayerisches" gave 0 records each; it was not searched by shelfmark. In open access, Neri-Ultsch's biography of Cetto (above; its list of sources has Nachlass Montgelas 39, 61, 62, 79 and 131, not 74) was searched and read in part; no edition of these sheets or of Cetto's letters of 1795-1797, and no key, was noticed. P. Bailleu, *Preußen und Frankreich*, vol. 1, and the *Politische Correspondenz Karl Friedrichs von Baden*, vols 1-2, were searched by word only ("Cetto", "Forbach"): a passing mention or an extract, nothing on these sheets. **Not read:** E. Weis, *Montgelas* (no open copy found); H. Ammerich, "Anton Freiherr von Cetto", *Pfälzer Lebensbilder* 3 (1977); Adalbert Prinz von Bayern, *Der Herzog und die Tänzerin* (1966), on the Forbach family; the perspectivia.net copy of Neri-Ultsch (the site did not answer). So no claim is made that these texts are unpublished.
+For the two files of 1795-1797: this repository, pull requests and issues have only the catalogue entry 584. DECODE, public search without login (23 Dec 2026): "Montgelas", "Cetto", "Zweibr" and "Bayerisches" gave 0 records each; "Gesandtschaft" gave seven Saxon records only; it was not searched by shelfmark. In open access, Neri-Ultsch's biography of Cetto (above; its list of sources has Nachlass Montgelas 39, 61, 62, 79 and 131, not 74) was searched and read in part; no edition of these sheets or of Cetto's letters of 1795-1797, and no key, was noticed. P. Bailleu, *Preußen und Frankreich*, vol. 1, and the *Politische Correspondenz Karl Friedrichs von Baden*, vols 1-2, were searched by word only ("Cetto", "Forbach"): a passing mention or an extract, nothing on these sheets. **Not read:** E. Weis, *Montgelas* (no open copy found); H. Ammerich, "Anton Freiherr von Cetto", *Pfälzer Lebensbilder* 3 (1977); Adalbert Prinz von Bayern, *Der Herzog und die Tänzerin* (1966), on the Forbach family; the perspectivia.net copy of Neri-Ultsch (the site did not answer). So no claim is made that these texts are unpublished.
 
 ## Files
 
 `verification/PROTOCOLE.md` (protocol, French), `verification/paires/` (figures and clear text line by line; one reading, not repeated), `verification/outils/` (`apprendre.py` makes the key, `mesure.py` the test, `lecture.py` the word count). All three replay from the folder. `verification/suite/` has the same for the second key (`apprendre2.py`, `lecture2.py`, which call the first programs).
+
+`verification/paris255/` has the protocol, both copies, the line pairs (`pairs/` for the tested key, `pairs_2/` for the later one), the two keys, the measure and the programs. The programs were changed after the hashes only in their file paths; both keys and both scores replay from the folder (`programs/apprendre.py pairs out.tsv`, `programs/mesure.py key_1797.tsv 042 070 071 138 154 211`).
