@@ -1,5 +1,7 @@
 # Checks
 
+These checks cover three keys: Zúñiga (this folder), Pineda ([torres1900](../../torres1900/NOTES.md)) and García ([garcia1900](../../garcia1900/NOTES.md)). They were frozen and measured together, in one folder then named `limantour1900`.
+
 All times are local (CET), 23 December 2026. Files in `frozen/` are as they were when hashed; notes in them are in French.
 
 **Copies.** Cipher and period clear were each copied twice from the images by agents that did not see each other's copy. The second copyist of the cipher could see the period glosses on the sheets, but no key and no reading. Cipher: about 3,000 groups, about 20 disagreements, all seen again on the image. Period clear: about 1,490 words, two disagreements of substance (*tomaron* or *tornaron* in 15107, *Momet* or *Monet* in 15119). `frozen/copieA`, `frozen/copieB`, `frozen/final/chiffre.txt`.

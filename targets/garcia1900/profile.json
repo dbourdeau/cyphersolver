@@ -1,0 +1,217 @@
+{
+ "schema_version": 1,
+ "target": "garcia1900",
+ "title": "Genaro G. García, Zacatecas, and Limantour, July 1900 (CEHM-Carso CDLIV.2a.1900.4.15709 and 1900.8.17420): homophonic key rebuilt from the clear texts of the time",
+ "documents": [
+  {
+   "id": "15709",
+   "read": "read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo CDLIV (Colección José Y. Limantour), CDLIV.2a.1900.4.15709",
+   "date": "26 July 1900",
+   "year": 1900,
+   "country": "Mexico",
+   "route": "Genaro G. García -> José Y. Limantour",
+   "places": {
+    "from": "Zacatecas",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Manuscript, page 2."
+   },
+   "length": {
+    "tokens": 73,
+    "distinct": 38,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1900/4/15709/CDLIV.2a.1900.4.15709.0001.jpg",
+    "image_quality": "good",
+    "notes": "Two separate copies by agents of the same model; see ../zuniga1900/verification/README.md."
+   }
+  },
+  {
+   "id": "17420",
+   "read": "read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo CDLIV (Colección José Y. Limantour), CDLIV.2a.1900.8.17420",
+   "date": "28 July 1900",
+   "year": 1900,
+   "country": "Mexico",
+   "route": "José Y. Limantour -> Genaro G. García",
+   "places": {
+    "from": "Mexico City",
+    "to": "Zacatecas"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear of the reply, typed on page 2 of 15709."
+   },
+   "length": {
+    "tokens": 93,
+    "distinct": 38,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1900/8/17420/CDLIV.2a.1900.8.17420.0001.jpg",
+    "image_quality": "good",
+    "notes": "Two separate copies by agents of the same model; see ../zuniga1900/verification/README.md."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "separation": "mixed"
+  },
+  "word_division": "none",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "random",
+  "distinct_symbols": 47,
+  "summary": "One letter per two-figure number, with several numbers for most common letters. 38 values, from 17420 alone."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The clear of both telegrams is on page 2 of 15709. No key table and no edition found on 23 Dec 2026.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout asked for the work. No person has checked the transcription or the readings.",
+  "tools": [
+   "Python scripts in this folder"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6), agents run by Brice Dudout"
+  ],
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Cipher and period clear each copied twice from the images by separate agents, together with the other two folders of this set: about 20 disagreements in about 3,000 groups, two of substance in the clear; all seen again on the image.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "17420 aligned with its clear, typed on page 2 of 15709: 38 values.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Key made from 17420 and applied once to 15709: 56 of 57 covered groups right (0.982); best of 2,000 shuffled keys 0.474.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Dates checked again on the images for all pieces of the folder: 15709 is of 26 July 1900 on the telegraph form (the profile had 25 July).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key rebuilt from the clear of 17420 filed with 15709. Not an independent break: both texts were known at the time.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "matched control",
+   "contemporary decipherment"
+  ],
+  "validation": {
+   "date": "2026-12-23",
+   "verdict": "pass",
+   "notes": "Key made from 17420 passes on 15709. See ../zuniga1900/verification/README.md. docs/_validate.py was not run."
+  },
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1900",
+    "note": "The unknown clerks who wrote the clear texts filed with 15709 in 1900."
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "The cipher groups and period decipherments, and the key rebuilt from them, with Claude agents (Opus 5.6).",
+    "date": "2026-12-23"
+   }
+  ],
+  "key_file": "key_garcia.tsv",
+  "gaps": [
+   {
+    "item": "Numbers of 15709 without a value: 18, 20, 25, 31, 46, 64, 67, 72, 76",
+    "blocker": "workable",
+    "detail": "They do not occur in 17420, from which the key was made. The clear of 15709 can give them; they are not added, so that the key stays the one that was tested."
+   }
+  ],
+  "texts": [
+   {
+    "doc": [
+     "15709",
+     "17420"
+    ],
+    "label": "The two telegrams with a clear text of the time",
+    "transcription": "transcription.txt",
+    "decryption": "texts/decryption_garcia.txt",
+    "contemporary": "period_clear.txt",
+    "language": "es",
+    "state": "not prose",
+    "summary": "García asks Limantour to tell the President of unrest at Zacatecas; Limantour answers that the friendly press should moderate its attacks.",
+    "note": "Working material for the key: the unedited output of the rebuilt key beside the decipherment of the time. The text is the period decipherment, not a reading made here."
+   }
+  ],
+  "notes": "No image in the repository. The scans are linked."
+ }
+}
