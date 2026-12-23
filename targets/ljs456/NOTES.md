@@ -168,6 +168,24 @@ The copy is not in classical orthography, and the reading files keep what is wri
 - [n/a] key-rebuild: the key is complete; all 29 signs are fixed and every sign in the text is read.
 - [n/a] retry: no unread group remains to retry.
 
+## Review
+
+Brice Dudout reviewed the reading on 23 Dec 2026 (pull request 3309, on head 8a545d75a34) and graded it **B**,
+replacing the write-up session's own grade A. What he checked:
+
+- **Blind copy.** A second AI agent copied the first eight lines of pp. 197, 200 and 203 by shape, without this
+  folder's transcription, key or reading: 471 of 484 signs agree (97.3%), the differences falling on damaged or
+  faint signs.
+- **Counts.** The 2,029 signs, the 498 cipher words and the 13 words with a lost sign (485 whole) were
+  recomputed from `transcription.txt` and agree.
+- **Method.** He confirms `key recovered based on plaintext from external sources`: the key was built from the
+  printed chapter and the annealer is only a check.
+- **first_break.** His own search on 23 Dec 2026 found no description of the cipher in this copy. He did not
+  read the SIMS video or the 2024 blog post either (see `## Prior art`), and would keep the claim with the
+  caveat the page carries.
+
+His review was assisted by a model (claude-sonnet-5-6). **No Arabist has read the text**, by his record or ours.
+
 ## Prior art
 
 No reading of these pages has been found.
