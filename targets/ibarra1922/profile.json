@@ -1,0 +1,165 @@
+{
+ "schema_version": 1,
+ "target": "ibarra1922",
+ "title": "[Jesús D.] Ibarra to \"Javier\", Pénjamo, 23 December 1922 (catalogue 11450; CEHM-Carso DCXXI.7.703.2): two-figure cipher words, decoded, not read",
+ "documents": [
+  {
+   "id": "t1",
+   "read": "not read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI, DCXXI.7.703.2",
+   "date": "23 December 1922",
+   "year": 1922,
+   "country": "Mexico",
+   "route": "[Jesús D.] Ibarra -> \"Javier\"",
+   "places": {
+    "from": "Pénjamo, Guanajuato",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 37,
+    "distinct": 23,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/7/703/2/DCXXI.7.703.2.0001.jpg",
+    "image_quality": "good",
+    "notes": "Read twice by the same model; the second reader had only the images, without key or first reading. See verification/second-reading.txt."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "symbol_kind": "digits",
+  "word_division": "none",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "summary": "Tens 2, 4, 5 stand for the row a to i or j, tens 1, 3, 9 for the row l to q, tens 6, 7, 8 for the row r to z. The units give the column, in the order 6, 8, 3, 9, 5, 7, 2; 0, 1 and 4 do not occur.",
+  "distinct_symbols": 23
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found on 22 Dec 2026: catalogue 11450, targets/, open pull requests with their files and issues, searched for the shelfmark, the entry number and the names. targets/felicista1922 (Craig Vander Galien) holds letters of the same network in a table of the same design with other digits; its key does not fit here. Not checked: DECODE, Cryptiana and HCPortal live, and Roberto Narváez's book of 2019.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Brice Dudout asked for the work. No person has checked the transcription or the reading.",
+  "tools": [
+   "Python word enumeration under a table constraint",
+   "simulated annealing in C (no result)"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6), agent run by Brice Dudout"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "solver",
+   "technique": [
+    "key-structure hypothesis",
+    "contextual inference"
+   ],
+   "what": "Every triple of Spanish words of 7, 8 and 7 letters (4,027 and 240 words from period books, with Obregón added by hand) was tried on the first, third and fourth runs. 320 triples agree with the repeated numbers; one also fits a three-row alphabetical table: levantó, acabaron, Obregón. With the numbers shuffled, 20 times, none fits.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Second transcription from the scan alone by the same model: 37 of 37 groups agree.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "not solved",
+  "method_basis": "Proposed key, not validated: too short for a held-out test. Every triple of Spanish words of 7, 8 and 7 letters (4,027 and 240 words from period books, with Obregón added by hand) was tried on the first, third and fourth runs. 320 triples agree with the repeated numbers; one also fits a three-row alphabetical table: levantó, acabaron, Obregón. With the numbers shuffled, 20 times, none fits.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.5,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "verification": [
+   "matched control"
+  ],
+  "validation": {
+   "date": "2026-12-22",
+   "verdict": "weak",
+   "notes": "No held-out test: 37 groups. One word triple fits the table, none in 20 shuffles. See verification/README.md."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 11450: shelfmark and description.",
+    "date": "2026-12-21"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "Transcription, with a proposed key that is not validated, made with a Claude agent (Opus 5.6).",
+    "date": "2026-12-22"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "3 of 6 cipher words are not sure (mur, dolres, a san·a)",
+    "blocker": "too-short"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "t1",
+    "label": "Pénjamo, 23 December 1922",
+    "transcription": "transcription.txt",
+    "decryption": "texts/t1_decryption.txt",
+    "reading": "texts/t1_reading.md",
+    "translation": "texts/t1_translation.md",
+    "language": "es",
+    "state": "decoded, not read",
+    "read_share": 0.5,
+    "cipher_words": 6,
+    "holes": 1,
+    "cipher_markup": "⟦⟧",
+    "summary": "A rising near Guadalajara was put down; Obregón is expected at a fiesta on 10 January.",
+    "note": "Second transcription blind, by the same model. No reading_review: it is for the reviewer."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image in the repository. The scans are linked."
+ }
+}
