@@ -36,7 +36,7 @@
     },
     {
       "id": "second alphabet",
-      "read": "not read",
+      "read": "read",
       "shelfmark": "University of Pennsylvania, LJS 441, f. 20r line 14 and f. 21r line 20",
       "date": "copied AH 970 (1562), Aleppo",
       "year": 1562,
@@ -49,17 +49,18 @@
           "interlinear"
         ],
         "partial": true,
-        "source": "Letters over f. 20r line 14, not consistent with one another"
+        "source": "An early reader's letters over f. 20r line 14: a wrong guess, not the plaintext"
       },
       "length": {
-        "tokens": 21,
+        "tokens": 24,
         "unit": "symbols",
-        "file": "second_alphabet.txt"
+        "file": "second_alphabet.txt",
+        "distinct": 12
       },
       "transcription": {
         "by": "llm from images",
         "image_quality": "good",
-        "notes": "X taken as a word divider and not counted"
+        "notes": "17 and 7 signs. The X, first taken as a word divider and not counted, is the letter h. Compared on the OPenn masters and with BnF Arabe 2615 and 2616."
       }
     }
   ],
@@ -80,7 +81,7 @@
     "types": [
       "monoalphabetic"
     ],
-    "summary": "Arabic letters written as digits by their ordinary number values, with loops under the digit for the power of ten; two short runs use other signs.",
+    "summary": "Arabic letters written as digits by their ordinary number values, with loops under the digit for the power of ten; two short runs, five words, use a second alphabet of invented signs, one sign to a letter.",
     "symbol_kind": "digits",
     "digit_groups": {
       "width": "1",
@@ -247,6 +248,46 @@
       ],
       "what": "Second alphabet looked for in other copies: BnF Arabe 2615 has both lines with the same signs in the same order, without a gloss; Arabe 2616 has them with some shapes changed; still unread",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "hypothesis",
+      "technique": [
+        "crib testing",
+        "repeat/pattern analysis"
+      ],
+      "what": "Second alphabet, f. 20r: the sentence 'its key is, for every ...' wants a quantity. With X as the letter h and not a divider, the 17 signs give 'ashara darahim dirham 'aqqar, 'ten dirhams, one dirham of drug'; all eight repeats hold (m written once 2, once 3). Found on BnF Arabe 2615 during the sweep of the BnF Arabic manuscripts, then checked on LJS 441",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Second alphabet, f. 20r: none of 31,870,423 stretches of 17 letters in six Arabic texts (mostly verse) has the same repeats (second_alphabet_test.py)",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "hypothesis",
+      "technique": [
+        "crib testing"
+      ],
+      "what": "Second alphabet, f. 21r: with alif and r from f. 20r, 19 al- words of the texts fit; al-kafur, camphor, is the commonest and the only substance recognised; it needs l for a sign that is m on f. 20r, so it stays a hole",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "verification",
+      "what": "Both second-alphabet lines, in LJS 441 and BnF Arabe 2615, copied from crops by a separate model agent without key or reading: the same 17 and 7 signs with the same repeats",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "verification",
+      "what": "Page and files checked by a separate model reviewer: counts, key and decryption recomputed and right; wording of the control, the two single letters and the dose corrected",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -280,13 +321,14 @@
       "verdict": "weak",
       "notes": "claimed per-occurrence score -2.534; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.656"
     },
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "method": "key recovered based on adjacent plaintext",
-    "method_basis": "What had to be recovered was the rule that the loops mark the power of ten; the letter values themselves are the ordinary Arabic letter-number table. The rule came from the word opening 1, 3-with-a-loop (the article al-) and the list on f. 33r, with an early reader's glosses beside part of the groups in view. Because that plaintext was seen while the rule was being worked out, the method is adjacent plaintext (changed 23 Dec 2026 from 'read after matching with key from external sources', on Brice Dudout's review of PR #3326), and the glosses are not a separate test.",
+    "method_basis": "What had to be recovered was the rule that the loops mark the power of ten; the letter values themselves are the ordinary Arabic letter-number table. The rule came from the word opening 1, 3-with-a-loop (the article al-) and the list on f. 33r, with an early reader's glosses beside part of the groups in view. Because that plaintext was seen while the rule was being worked out, the method is adjacent plaintext (changed 23 Dec 2026 from 'read after matching with key from external sources', on Brice Dudout's review of PR #3326), and the glosses are not a separate test. The second alphabet (4 of the 97 words) is different: its key was recovered on 23 Dec 2026 from the one line and the clear sentence around it, and the early reader's letters there are wrong. The primary achievement, 93 words, sets the method.",
     "key_evidence": "Separate-letter glosses in the margins of ff. 17v-21r, 75v and 85r, seen while the key was being worked out and so not a separate test; the same words in BnF Arabe 2615, copied without the key, 86 of 93 with every letter the same (paris2615.tsv)",
     "contribution": [
-      "transcription"
+      "transcription",
+      "key recovered"
     ],
     "verification": [
       "key confirms",
@@ -294,7 +336,7 @@
     ],
     "gaps": [
       {
-        "item": "Second alphabet, f. 20r line 14 and f. 21r line 20",
+        "item": "Second alphabet, f. 21r line 20, one word, probably 'camphor'",
         "blocker": "too-short"
       },
       {
@@ -317,11 +359,14 @@
         "source": "https://github.com/dbourdeau/cyphersolver/pull/3326"
       }
     ],
-    "key_file": "key.tsv",
-    "fraction_read": 0.939,
+    "key_file": [
+      "key.tsv",
+      "second_key.tsv"
+    ],
+    "fraction_read": 0.98,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "93 of 99 coded words: 93 in groups.tsv; unread are the five groups in the second alphabet (four on f. 20r, one on f. 21r) and one coded word in a faded margin note on f. 18r.",
+    "fraction_read_source": "97 of 99 coded words: 93 in groups.tsv and four in the second alphabet on f. 20r. Holes: the probable word in the second alphabet on f. 21r and one coded word in a faded margin note on f. 18r.",
     "texts": [
       {
         "doc": "digit groups",
@@ -335,17 +380,37 @@
         "read_share": 0.989,
         "cipher_words": 94,
         "holes": 1,
-        "reading_review": {"grade": "B", "by": "B. Dudout (review assisted by Claude, claude-sonnet-5-6)", "reader_kind": "model", "date": "2026-12-23", "note": "Sample review: counts recomputed; digits of five pages copied blind by a second AI agent (figures agree, loop counts not all confirmable at 1500 px). No Arabist."},
+        "reading_review": {
+          "grade": "B",
+          "by": "B. Dudout (review assisted by Claude, claude-sonnet-5-6)",
+          "reader_kind": "model",
+          "date": "2026-12-23",
+          "note": "Sample review: counts recomputed; digits of five pages copied blind by a second AI agent (figures agree, loop counts not all confirmable at 1500 px). No Arabist."
+        },
         "summary": "The coded words are the substances of the work, not whole sentences. Ff. 17v-21r and 32v-33r go through nine 'animal keys', hair, horns and hooves, galls, feathers, blood, milk, brain, eggs and urine, each assigned to a planet; later pages hide metals, salts and spirits (lead, tin, copper, iron, silver, gold, mercury, natron, sal ammoniac, alum), often behind a second cover name such as 'the slave' or 'the runaway' for mercury. F. 33v hides the name of the philosopher Ibn Sab'in."
       },
       {
         "doc": "second alphabet",
-        "label": "Penn LJS 441, f. 20r line 14 and f. 21r line 20: 21 signs in a second alphabet",
+        "label": "Penn LJS 441, f. 20r line 14 and f. 21r line 20: five words in a second alphabet",
         "transcription": "second_alphabet.txt",
-        "decryption": "second_alphabet.md",
-        "state": "decoded, not read",
+        "decryption": "second_decryption.tsv",
+        "state": "read",
         "language": "ar",
-        "note": "Not deciphered. The file gives the early reader's letters and two conjectures, which are not counted as read."
+        "note": "Read by the short-text floor: 4 of 5 words, one hole ('camphor' is probable only). Key in second_key.tsv, account in second_alphabet.md.",
+        "reading": "second_reading.md",
+        "translation": "second_translation_en.md",
+        "read_share": 0.8,
+        "cipher_words": 5,
+        "holes": 1,
+        "floor_used": true,
+        "summary": "How much of the 'key' to add to the hair before distilling it: for every ten dirhams, one dirham of drug. The other line hides an ingredient, a tenth of which goes into every key; it is probably camphor.",
+        "reading_review": {
+          "grade": "A",
+          "by": "separate review agent (Claude Opus 5.6)",
+          "reader_kind": "model",
+          "date": "2026-12-23",
+          "note": "F. 20r is a complete dosing sentence that joins the clear Arabic on both sides and agrees with the one-in-ten dose given in clear on f. 21r; 'aqqar a little less firm because its q occurs once. F. 21r is a sound clear sentence with one marked hole. No Arabist."
+        }
       }
     ]
   }
