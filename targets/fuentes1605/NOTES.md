@@ -1,6 +1,6 @@
 # fuentes1605: Philip III to the Count of Fuentes, governor of Milan, 1604-1607 (BNE Mss/8695, vol. 1): royal cipher, key proposed, not validated
 
-**Decoded, not read. Test failed: all three held-out tests failed.** Each letter has a clear leaf of the time beside it in the volume (Fuentes's chancery decipherment, it seems). The text is theirs; no new reading is claimed. This folder gives a proposed key of the cipher and ten transcriptions. The key falls short of the similarity bar on each of the three letters it had not seen (0.796, 0.766, 0.764; bar 0.80).
+**Decoded, not read. Test failed: all three held-out tests failed.** Each letter has a clear leaf of the time beside it in the volume (Fuentes's chancery decipherment, it seems). The text is theirs; no new reading is claimed. This folder gives a proposed key of the cipher and ten transcriptions. The key fell short of the similarity bar on each of the three letters it had not seen (0.796, 0.766, 0.764; bar 0.80), and the third test was flawed. **Current state: key v4 and a second, independent transcription of N4, N7 and N23 are in `v4/` (see `v4/NOTE.md`), and they replace the first transcriptions of those letters. Key v4 is proposed, not validated; it was not tested.**
 
 ## Documents
 
@@ -51,7 +51,7 @@ With key v3 the first five learning letters score 0.98-1.00, but the four added 
 
 ## Limits
 
-- One AI agent did the transcriptions, the key and the tests. No second transcription; no person has checked the signs.
+- AI agents did the transcriptions, the key and the tests. N4, N7 and N23 have a second transcription by another agent (`v4/`); the other seven letters have one only. No person has checked the signs.
 - Hashes stayed on our machine.
 - Some signs are uncertain: the long curl (null), the "L" sign (a), the hooked 4.
 

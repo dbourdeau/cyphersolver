@@ -263,16 +263,16 @@
     "source": "Clear leaf, PDF 911-912"
    },
    "length": {
-    "tokens": 759,
+    "tokens": 780,
     "unit": "symbols",
     "measured": true,
-    "file": "transcriptions/N23_cipher.txt"
+    "file": "v4/transcriptions/N23_cipher.txt"
    },
    "transcription": {
     "by": "llm from images",
     "source": "BNE digital copy (PDF), downloaded by hand",
     "image_quality": "good",
-    "notes": "Use: learning. One transcription by an AI agent; no person checked the signs. Known errors, see DEVIATIONS-3.md."
+    "notes": "Use: learning. First transcription (transcriptions/) had known errors (DEVIATIONS-3.md); replaced by a second transcription by another AI agent (v4/retranscription/, converted in v4/transcriptions/). No person checked the signs."
    }
   },
   {
@@ -297,16 +297,16 @@
     "source": "Clear leaf, PDF 851-852"
    },
    "length": {
-    "tokens": 619,
+    "tokens": 614,
     "unit": "symbols",
     "measured": true,
-    "file": "transcriptions/N7_cipher.txt"
+    "file": "v4/transcriptions/N7_cipher.txt"
    },
    "transcription": {
     "by": "llm from images",
     "source": "BNE digital copy (PDF), downloaded by hand",
     "image_quality": "good",
-    "notes": "Use: learning. One transcription by an AI agent; no person checked the signs. Known errors, see DEVIATIONS-3.md."
+    "notes": "Use: learning. First transcription (transcriptions/) had known errors (DEVIATIONS-3.md); replaced by a second transcription by another AI agent (v4/retranscription/, converted in v4/transcriptions/). No person checked the signs."
    }
   },
   {
@@ -331,16 +331,16 @@
     "source": "Clear leaf, ff. 32-33 (PDF 34-35)"
    },
    "length": {
-    "tokens": 862,
+    "tokens": 849,
     "unit": "symbols",
     "measured": true,
-    "file": "transcriptions/N4_cipher.txt"
+    "file": "v4/transcriptions/N4_cipher.txt"
    },
    "transcription": {
     "by": "llm from images",
     "source": "BNE digital copy (PDF), downloaded by hand",
     "image_quality": "good",
-    "notes": "Use: held out in test 3 (failed). One transcription by an AI agent; no person checked the signs. Known errors, see DEVIATIONS-3.md."
+    "notes": "Use: held out in test 3 (failed), then learning for key v4. First transcription (transcriptions/) had known errors (DEVIATIONS-3.md); replaced by a second transcription by another AI agent (v4/retranscription/, converted in v4/transcriptions/). No person checked the signs."
    }
   }
  ],
@@ -370,7 +370,7 @@
    "present": true
   },
   "word_division": "none",
-  "distinct_symbols": 252,
+  "distinct_symbols": 274,
   "diacritics": {
    "used": true
   },
@@ -399,7 +399,7 @@
   {
    "date": "2026-12-23",
    "kind": "transcription",
-   "what": "Ten cipher letters and their clear leaves transcribed once.",
+   "what": "Ten cipher letters and their clear leaves transcribed once; N4, N7 and N23 transcribed a second time by another agent.",
    "result": "worked"
   },
   {
@@ -434,13 +434,19 @@
    ],
    "what": "Test 3 (third test, after two failures), key v3 on the letter of the 22nd, probably 1604 (ff. 31-32): coverage 0.957, similarity 0.764, best of 200 shuffled keys 0.295. Same bars. Failed. Flawed test: parts of the clear leaf were seen before the cipher was transcribed, and the reference transcription has words not on the leaf (DEVIATIONS-3.md).",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "key from source",
+   "what": "Key v4 (274 values) built from all ten letters with the second transcription of N4, N7 and N23. Not tested: no letter held out. Fit on its own learning letters 0.62-1.00 (v4/DESCRIPTIVE.txt).",
+   "result": "partial"
   }
  ],
  "outcome": {
   "class": "already solved",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Nine letters aligned with their decipherments of the time; three held-out tests failed on the similarity bar.",
+  "method_basis": "Ten letters aligned with their decipherments of the time; three held-out tests of earlier keys failed (the third flawed); key v4 not tested.",
   "contribution": [
    "transcription"
   ],
@@ -472,7 +478,7 @@
    {
     "item": "key not validated",
     "blocker": "workable",
-    "detail": "All three held-out tests failed on similarity (0.796, 0.766, 0.764; bar 0.80); the third used a faulty reference. N4, N7 and N23 must be transcribed again from the images before any new test."
+    "detail": "Three held-out tests of keys v1-v3 failed (0.796, 0.766, 0.764; bar 0.80); the third used a faulty reference. Key v4 has not been tested; a test needs a letter not yet opened and a protocol hashed first."
    },
    {
     "item": "letters not transcribed",
@@ -482,10 +488,10 @@
    {
     "item": "second transcription",
     "blocker": "workable",
-    "detail": "One AI transcription only."
+    "detail": "Second transcription for N4, N7 and N23 only (another AI agent); one AI transcription for the other seven letters."
    }
   ],
-  "notes": "No new reading: the text is the decipherment of the time. Decoded, not read; test failed.",
-  "key_file": "key.tsv"
+  "notes": "No new reading: the text is the decipherment of the time. Decoded, not read; tests failed; key v4 proposed, not validated.",
+  "key_file": "v4/key_v4.tsv"
  }
 }
