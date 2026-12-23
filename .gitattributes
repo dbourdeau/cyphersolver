@@ -187,6 +187,12 @@ targets/cabrera1916/* -text
 targets/cabrera1916/telegrams/5754/* -text
 targets/cabrera1916/telegrams/5765/* -text
 targets/calles1916/* -text
+targets/camerarius1621/clm10421/A-v73-77/* -text
+targets/camerarius1621/clm10421/A-v73-77-HD/* -text
+targets/camerarius1621/clm10421/B-mesure-cle/* -text
+targets/camerarius1621/clm10421/C-lecture/* -text
+targets/camerarius1621/clm10421/D-departage/* -text
+targets/camerarius1621/clm10421/redecode/* -text
 targets/camerarius1625/verification/* -text
 targets/camerarius1625/verification/print_2026-12-22/* -text
 targets/campos1897/verification/* -text
@@ -981,3 +987,11 @@ targets/cosimo1550/verification/frozen/** -text -whitespace
 
 # lodron1549: protocol, data and scripts kept as hashed
 targets/lodron1549/verification/frozen/** -text -whitespace
+
+# camerarius1621/clm10421: working files kept as hashed
+targets/camerarius1621/clm10421/A-*/* whitespace=-blank-at-eol,-blank-at-eof
+targets/camerarius1621/clm10421/B-mesure-cle/* whitespace=-blank-at-eol,-blank-at-eof
+targets/camerarius1621/clm10421/C-lecture/* whitespace=-blank-at-eol,-blank-at-eof
+targets/camerarius1621/clm10421/D-departage/* whitespace=-blank-at-eol,-blank-at-eof
+targets/camerarius1621/clm10421/redecode/*.tsr binary
+targets/camerarius1621/clm10421/redecode/*.tsq binary
