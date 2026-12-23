@@ -23,6 +23,21 @@
 - **Two-digit letter tokens:** `445/447` (`99.55%`) on `054R–055L`, `87/87` (`100.00%`) on `056R`, `150/151` (`99.34%`) on untouched holdout `059R` = **`682/685` (`99.56%`)** overall.
 - **All numeric tokens (including 3-digit nomenclators):** `692/851` (`81.32%`) mapped (`156` unmapped 3-digit nomenclator occurrences + `3` scribal/unmapped two-digit slips). Classified honestly as **`decoded, not read`** (115 of 273 cipher words read as sense, 42.1%; holes in most sentences) because the ~65 three-digit nomenclator codes remain unmapped without an archival key sheet.
 
+## Proposed nomenclator, 22 December 2026 (test failed; proposed, not validated)
+
+Added by Brice Dudout with Claude Opus 5.6 agents. The letter key, the transcription and the notes on the sense of many codes are Viktor Kvant's; George Lasry's `rusdorff1625` has the same letter table. Nothing here changes the count above: the letters stay **decoded, not read** (115 of 273 words).
+
+Question: do the three-digit codes follow the alphabet of their Latin words? The 70 codes without a value were replaced by random labels, and three AI readers, who saw neither the numbers nor each other's work, gave a Latin word for each from the sense (`verification/order_test_2212/`).
+
+- **Registered test: failed.** Spearman correlation between code number and alphabetical rank of the agreed words (63 labels): 0.410. The bar was 0.5 with p < 0.001. Only 53 of 100,000 permutations do as well (p = 0.0005), so there is some order, but less than we had asked for.
+- After the test, not registered: the longest run of codes in alphabetical order, taking any of the words the readers gave for each code, has 41 of 70. With the numbers shuffled and the same freedom, the mean is 22 and the best of 20,000 is 30. This points to an alphabetical list, with readers often finding the sense but not the exact word. It was run after the failure and does not replace the test.
+
+`nomenclator_proposed.tsv` lists the codes: 41 words that fit the run (193 Buckinghamius, 293 Dania, 333 dux, 520 imperator, 734 parlamentum, 772 Polonia, 840 rex), 13 chosen from the order (442 Gabor, 923 Suecia), and 16 without a proposal. One known value goes against the order: 687 = pecunia, which stands between legio and Palatinatus; the headword may be *nummi*. None of the proposed values is attested by a page of the time.
+
+The protocol's author had seen the codes and Kvant's notes before writing it; the readers had not, but the masked text carries the Latin that Kvant had read. The hashes stayed on our machine.
+
+`mask.py` was edited after the freeze, apparently only in the path to `reading.md`; the frozen version was not kept, so its hash does not match. Run on `reading.md`, the committed script gives the frozen label list exactly. It does not give the frozen masked text exactly: `masked.txt` was tidied before the freeze (an editor's remark, a bracketed letter, a heading and a repeated phrase removed, double spaces closed). The readers saw the tidied text.
+
 ## Transcription doubts
 All transcriptions were made by AI vision agents viewing full-resolution Riksarkivet IIIF scans (`1.7–2.1 MB` per spread); **no human palaeographer has checked the signs**.
 - `S59R_L30` #6 (`82` vs `62` in `inferiori`) - read: `82`; checked: image, decode, transcription; the sole disagreement between blind readers A (`82`) and B (`62?`) out of `206` tokens on `059R`; `82 = r` decodes `inferiori saxonia`.
