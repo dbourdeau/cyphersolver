@@ -117,6 +117,30 @@
    "kind": "verification",
    "what": "Decision by Daniel Bourdeau, 1 Dec 2026 (issue #1122), recorded by Claude (AI agent) for him: Brice Dudout's blind shape checks (lucinge1588-2911 (plate 119) and lucinge1588-3011 (plate 152); 3 of 3 hidden controls passed) propose sign corrections to George Lasry's reading; logged in NOTES.md ('Proposed sign corrections from blind shape checks'), awaiting George Lasry's yes or no. lasry/report/readable.md not edited; no reading, key, count or class changed.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "ff. 126r-130r, 134r, 135r-139v (20 pages not in George Lasry's report) transcribed as neutral shape labels by Claude Opus agents without key or clear text (rest/transcription/); ff. 128r, 136v, 138v transcribed a second time blind (rest/transcription/B/): sign agreement 0.9286, 0.9317, 0.9456.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "what": "Held-out test set before transcription (rest/frozen/PREREG.fr.md): George Lasry's key applied to ff. 128r+136v+138v (5,888 signs), letter trigram score -2.2996 per letter against best of 2,000 shuffled keys -3.7526 and his own pages -2.1609 (leave one page out): pass (rest/frozen/MESURE.txt).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "what": "Key applied mechanically to the 20 pages (rest/decryption.txt, about 37,400 letters): decoded, not read. Below the 0.95 transcription agreement set beforehand; no word division, no reading, numbers 25, 42, 93 and others without value.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "literature search",
+   "what": "Not done for ff. 126r-139v: James J. Supple's edition of Lucinge's letters of 1588 (Droz, 2006) was not opened; these passages may be in print. Inconclusive.",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -146,9 +170,16 @@
     "note": "with ChatGPT Astra 6 and Anthropic Opus 5.5; BnF cipher research",
     "date": "2026-10-10",
     "source": "BnF cipher research (report sent to Daniel Bourdeau, 13 Oct 2026)"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "with Claude Opus agents: shape transcription of ff. 126r-139v, blind second transcription of three pages, held-out test; George Lasry's key used unchanged",
+    "date": "2026-12-22",
+    "source": "targets/lucinge1588/NOTES.md"
    }
   ],
-  "notes": "Result by George Lasry, not by this project. Spot-check 13 Oct 2026 (batch A): partly confirmed. Only 7/30 cipher pages deciphered (+1 in part); 19 numerical codes unidentified. Lucinge-Savoy dispatches 1588 are partly printed (Lucinge, Lettres sur la cour d Henri III, ed. Dufour 1964-) - worth checking for overlap.",
+  "notes": "Result by George Lasry, not by this project. Spot-check 13 Oct 2026 (batch A): partly confirmed. Only 7/30 cipher pages deciphered (+1 in part); 19 numerical codes unidentified. Lucinge-Savoy dispatches 1588 are partly printed (Lucinge, Lettres sur la cour d Henri III, ed. Dufour 1964-) - worth checking for overlap. 22 Dec 2026: ff. 126r-139v transcribed and decoded with his key (held-out test passed), not read: blind second transcription below 0.95 agreement.",
   "first_break": true,
   "texts": [
    {
@@ -168,6 +199,14 @@
      "date": "2026-10-24",
      "note": "George Lasry's report PDF (24 Oct 2026): full Readable text by folio (bold = deciphered), read against his excerpt, his summary and the key image; whole text 0.923, deciphered passages 0.93. Not re-deciphered here."
     }
+   },
+   {
+    "doc": "lucinge1588",
+    "label": "ff. 126r-139v, George Lasry's key applied to our transcription (22 Dec 2026)",
+    "decryption": "rest/decryption.txt",
+    "language": "fr",
+    "state": "decoded, not read",
+    "note": "Held-out test passed on ff. 128r, 136v, 138v; blind second transcription agrees on 0.929-0.946 of signs, below the 0.95 set beforehand. Letters run together, no word division; [n] = number without value; clear text in < >. Second transcription decoded: rest/decryption_B.txt."
    }
   ],
   "fraction_read": 0.93,
@@ -180,9 +219,19 @@
     "detail": "left as George Lasry marks them; no other key or plaintext known; his decipherment is the only one"
    },
    {
-    "item": "the other 22 of 30 pages: not transcribed or deciphered in full in Lasry's report",
-    "blocker": "no-key-material",
-    "detail": "his report status says so; outside this project's work, no other key or plaintext known"
+    "item": "ff. 126r-139v (20 pages): transcribed and decoded, not read",
+    "blocker": "workable",
+    "detail": "second transcription of the other 17 pages, word division and reading; agreement 0.93-0.95 on the three pages read twice"
+   },
+   {
+    "item": "numbers 25, 42, 93 and others on ff. 126r-139v",
+    "blocker": "open-codes",
+    "detail": "names; the context may fix some"
+   },
+   {
+    "item": "the other pages of the volume not in Lasry's report nor here",
+    "blocker": "workable",
+    "detail": "not looked at"
    }
   ]
  }
