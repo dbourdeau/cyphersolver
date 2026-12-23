@@ -1,0 +1,182 @@
+{
+ "schema_version": 1,
+ "target": "otalora1921",
+ "title": "Consul Manuel Otálora, Barcelona, to President Álvaro Obregón, 29 July 1921 (FAPECFT, Fondo Álvaro Obregón, inv. 71, f. 20): cable in the clave Relaciones, key word LUCIR, read in part",
+ "documents": [
+  {
+   "id": "unm-5852-p20",
+   "read": "read in part",
+   "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inv. 71, f. 20 (UNM fapecft item 5852, PDF p. 20)",
+   "date": "29 July 1921",
+   "year": 1921,
+   "country": "Mexico",
+   "route": "Barcelona -> Mexico City",
+   "places": {
+    "from": "Barcelona",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 161,
+    "distinct": 26,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "University of New Mexico scan, https://econtent.unm.edu/digital/api/collection/fapecft/id/5852/download#page=20 (not in this repository)",
+    "image_quality": "good",
+    "notes": "Two readings by the same model; the 161 letters agree. In group KLHXM the first reader found the second letter overstruck (L, first read I); the second reader found the third (H) typed over another letter."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "summary": "Keyword cipher on a square built from the mixed alphabet FABULIVEROSCDGHJKMNPQTWXYZ: positions of key letter and clear letter, counted from F = 0, are added modulo 26",
+  "symbol_kind": "letters",
+  "word_division": "none",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "keyword-derived",
+  "sibling_key": "Square rebuilt from the worksheet of Obregón's cable of 26 July 1921 (f. 18, key word BURLA)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found on 22 Dec 2026: catalogue 11828 and its search of the DECODE list, targets/, open pull requests and issues, HCPortal cryptogram names, the Cryptiana index and GL pages, one web search (a five-page Colegio de México file, nv9354614, has letters of 1921 about Otálora but, by a word search of its text layer, not this cable). The article of Roberto Narváez on Mexican telegram ciphers in Historia Mexicana could not be opened when the catalogue entry was made and was not checked here.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Brice Dudout asked for the work. No person has checked the transcription or the reading.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6), agent run by Brice Dudout"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching",
+    "manual reconstruction"
+   ],
+   "what": "The worksheet on f. 18 gives key word, clear text and cipher for 141 letters. The square is symmetric and all 141 letters fit one alphabet, FABULIVEROSCDGHJKMNPQTWXYZ, with positions added modulo 26.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "frequency analysis"
+   ],
+   "what": "Best key letter per column by letter frequency, periods 1 to 12, on the cable of f. 20: period 5 gives LUCIR and running Spanish.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Period 5 score 1.847; best of 2000 shuffles of the cable, each refitted, 1.415. Made after the reading, not a pre-registered test.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "what": "Second reading from the scan and the frozen table by the same model, which had seen the formulas in decode.py; rule hashed first. LUCIR found again; 161 of 161 letters agree; strict agreement 30 of 32 words (one probable, one repaired).",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The square comes from the clerk's worksheet of the outgoing cable two folios earlier; the key word of this cable, LUCIR, comes from its own ciphertext.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "first_break": true,
+  "fraction_read": 0.938,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "square rebuilt from the worksheet of f. 18, key word LUCIR, reading of the cable",
+    "date": "2026-12-22"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "*uno* in 'cada uno': cipher letter H typed over another letter (group KLHXM)",
+    "blocker": "workable"
+   },
+   {
+    "item": "last word: the cable gives 'caaino', repaired to 'camino'",
+    "blocker": "workable"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "unm-5852-p20",
+    "label": "Otálora to Obregón, Barcelona, 29 July 1921",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.938,
+    "cipher_words": 32,
+    "holes": 2,
+    "cipher_markup": "⟦⟧",
+    "summary": "The consul answers Obregón's question: the review will first appear on 20 August; the aid is 5,000 pesetas and a thousand copies a month for a year.",
+    "note": "Second reader is the same model. No protocol before the first reading. No reading_review yet: it is for the reviewer."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image in the repository. Rights in the scans remain with FAPECFT."
+ }
+}
