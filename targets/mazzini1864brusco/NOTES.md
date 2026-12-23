@@ -104,7 +104,8 @@ Two readers: the Gemini agent's transcription and Claude's from the page images 
 ## Checks
 
 - `python3 replay.py --write`; `python3 docs/_replay.py mazzini1864brusco --check`: reproduces (every difference marked).
-- `python3 control.py`: CONTROLLINE
+- `python3 control.py` (23 Dec 2026, all nine letters): 64 of 64 checkable words come out exactly with the real key; 2000 line-wise
+  shuffles give mean 0.04, max 2, none as good. Holes and marked words are left out, so this tests the key, not the reading.
 - Added letters, protocol frozen before decoding (22 Dec 2026), run together with VMMMCCXIII (mazzini1861petrarca). Score:
   outputs that are words of the Italian lexicon in targets/medici1460_2353/verification (for "etc." groups, prefixes).
   7 of 29 groups had been seen in an earlier probe and were left out. Held out: 8 of 22; 2000 line-wise shuffles give
