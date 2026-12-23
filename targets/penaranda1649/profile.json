@@ -167,6 +167,15 @@
    ],
    "what": "Letter E read again: values K2d aligned on the decipherment of the letter of 5 April 1650, whole key tested on the letter of 8 May 1650 (0.8685, best of 200 controls 0.454; K2c alone 0.8589), second blind transcription. Per-sign criterion failed as first written, amended afterwards.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Not fully blind (thumbnails of the letter had been seen before the values were frozen): K2d tested once on the letter of 30 April 1650 under PREREG-VALIDATION-3004.md, by another agent with two new readers. F 0.8722, K2c alone 0.8600, best of 200 controls with the K2d signs permuted 0.8710 (three seeds). By the rule 4 signs validated (8x, looped 3, tall v, pu), 2 not (pa, Y4), 15 not tested.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -227,7 +236,7 @@
    {
     "item": "letter E (PARES 3939339, images 63-69): 47 of 897 words not sure",
     "blocker": "workable",
-    "detail": "letter_E2/reading_E2.md: values 5, 8xo, 8xu, pu and ul lack two glossed words; the letter of 16 April 1650 did not settle them. The letter of 30 April 1650 is reserved for a validation of K2d (PREREG-VALIDATION-3004.md, not run)."
+    "detail": "letter_E2/reading_E2.md: values 5, 8xo, 8xu, pu and ul lack two glossed words; the letter of 16 April 1650 did not settle them. The letter of 30 April 1650 has been used to test K2d (not fully blind) and does not change the count. Lead: Simancas, Estado, leg. 2073, from which CODOIN 84 prints Peñaranda's letters; not seen, nothing requested."
    }
   ],
   "notes": "Key extension, not read, for the letters that carry a decipherment of the time. Letter E, which has none, is read in part (850 of 897 sure words, 94.76 %, under the 95 % bar) in letter_E2/; the first reading is in letter_E/. The measure passed for the key as a whole (0.881 against 0.487); what K2c alone adds is not isolated.",
@@ -260,6 +269,6 @@
     "translation": "letter_E2/reading_E2.md"
    }
   ],
-  "key_evidence": "K2c applied once to the 2080 tokens of the letter of 5 April 1650 (PARES 3939349): score 0.881, best of 200 controls 0.487, PREREG timestamped by DigiCert on 8 Dec 2026 at 21:50:43 GMT before 3939349 was opened. The K2d values added on 23 Dec 2026 for letter E are proposed, not validated: the per-sign test failed as first written and was amended after the result was seen."
+  "key_evidence": "K2c applied once to the 2080 tokens of the letter of 5 April 1650 (PARES 3939349): score 0.881, best of 200 controls 0.487, PREREG timestamped by DigiCert on 8 Dec 2026 at 21:50:43 GMT before 3939349 was opened. The K2d values added on 23 Dec 2026 for letter E passed one pre-registered test as a whole on the letter of 30 April 1650, not fully blind (F 0.8722, K2c alone 0.8600, best of 200 controls 0.8710); 4 of 21 signs are validated by the rule, the other 17 stay proposed. An earlier per-sign test failed as first written and was amended after the result was seen."
  }
 }

@@ -1,6 +1,6 @@
 # penaranda1649: extension K2c of the Albornoz embassy cipher, from the Count of Peñaranda's letters of 1649-1650 (AHNOB Osuna)
 
-Status: in progress. **Key extension, frozen and measured once, not read: every letter used in the measure already carries its decipherment of the time.** One letter that has none, letter E of PARES 3939339, is **read in part** (850 of 897 sure words, 94.76 %, on 23 Dec 2026; 76.0 % on 9 Dec; under the 95 % bar; `letter_E2/`). A passage of it was printed in 1885. The sign values added for it (K2d) are **proposed, not validated**: their test failed as first written and was amended after the result was seen. Class: not read (decoded, not read) for the key and the measured letter. Method: key recovered based on adjacent plaintext. No `reading_review` is recorded and none is claimed.
+Status: in progress. **Key extension, frozen and measured once, not read: every letter used in the measure already carries its decipherment of the time.** One letter that has none, letter E of PARES 3939339, is **read in part** (850 of 897 sure words, 94.76 %, on 23 Dec 2026; 76.0 % on 9 Dec; under the 95 % bar; `letter_E2/`). A passage of it was printed in 1885. The sign values added for it (K2d) passed one pre-registered test as a whole on the letter of 30 April 1650, **not fully blind** (thumbnails had been seen before they were frozen); 4 of the 21 signs are validated by the rule, the other 17 stay **proposed, not validated**. An earlier per-sign test failed as first written and was amended after the result was seen. Class: not read (decoded, not read) for the key and the measured letter. Method: key recovered based on adjacent plaintext. No `reading_review` is recorded and none is claimed.
 
 Credit: Archivo Histórico de la Nobleza (Toledo), fondo Osuna, via PARES (« Origen de los datos: Ministerio de Cultura »; images consulted, **none in this folder**; text transcriptions with unit and image numbers only). The decipherments of the time that accompany each letter are the reference. The base cipher K2 is `targets/albornoz1648` (Brice Dudout, merged); this folder only extends it. Transcriptions, K2c and measure: Brice Dudout with Claude agents.
 
@@ -29,7 +29,25 @@ K2c is the K2 table (cipher of the Albornoz embassy, 1648-49) plus the K2b addit
 
 Values K2d, read off the letter of 5 April 1650 and frozen before the letter of 8 May 1650 was opened, plus a second blind transcription of letter E. On the letter of 8 May (transcribed blind) K2c+K2d scores 0.8685, best of 200 permuted keys 0.454, K2c alone 0.8589. The per-sign criterion failed as first written (a recall score favours long values); an amended one, written after that result, is met in sample. Details, corrections (*Su Magestad* had been read *Francia* twice) and the doubt on author and addressee: `letter_E2/reading_E2.md`. K2c and its measure are unchanged.
 
-**Third step, same day.** Five values still lacked two glossed words. The glossed letter of 16 April 1650 was read for them under a rule hashed before: none is attested, and the count does not move. The letter of 30 April 1650 is kept unread for a validation of K2d by an agent who has not seen it (`letter_E2/PREREG-VALIDATION-3004.md`, not run). CODOIN 84 names the author (Schwarzenberg), the addressee (the Archduke) and the date (24 Nov 1649).
+**Third step, same day.** Five values still lacked two glossed words. The glossed letter of 16 April 1650 was read for them under a rule hashed before: none is attested, and the count does not move. The letter of 30 April 1650 was kept for a test of K2d by another agent (next section). CODOIN 84 names the author (Schwarzenberg), the addressee (the Archduke) and the date (24 Nov 1649).
+
+## Test of K2d on the letter of 30 April 1650 (23 Dec 2026, evening)
+
+**Not fully blind:** the agent that proposed K2d had seen thumbnails of this letter before the values were frozen. The rule (`letter_E2/PREREG-VALIDATION-3004.md`) was run once, by another agent that had not seen the letter, with two new model readers: one copied the cipher by shape (images 25, 26 and top of 29; 45 lines, 722 tokens), the other the decipherment of the time (images 27-28). Neither saw the other's part, and both files were hashed before the measure. Hashes are local, with no outside timestamp.
+
+| key | precision | recall | F |
+|---|---|---|---|
+| K2c alone | 0.9421 | 0.7911 | 0.8600 |
+| K2c + K2d | 0.9412 | 0.8126 | **0.8722** |
+
+- **K2d as a whole: passes.** 200 keys with the K2d signs permuted among themselves, best F 0.8705, 0.8710 and 0.8702 (seeds 20261224, 1, 2); with the codes permuted too, 0.8693, 0.8646 and 0.8676. The margin over the best control is small (0.0012 at the least), because only 8 of the 21 signs occur in the letter.
+- **Validated by the rule (4):** figure-eight 8x = e (7 occurrences), looped 3 = p (12), tall v = b (3), pu = yu (2).
+- **Not validated (2):** pa = ya (2 occurrences, rank 2), and Y4 = punctuation (14), which decodes to nothing and so cannot beat its own mask.
+- **Not tested (15):** 8xa and 8xu occur once; 8xe, 8xi, 8xo, cg, 11, 7, "(", ")", 5, 32, fi, dal and fol do not occur. They stay proposed.
+- **Seen after the score, nothing recomputed.** pu = yu rests on one real word, *ayudarse*: its other occurrence is a doubtful token (pu or pa) before the closing words in clear, and it matches the gloss by chance. pa is right once (*ya estan*) and is a paragraph sign the other time. The one 8xu, marked doubtful, stands where the gloss has *haçer*, so it does not support hu.
+- **Fixed before the images were opened, in `measure_3004.py`:** no trimming of the gloss, whose closing lines are in clear in the letter (this lowers the recall of every key); and two sets of controls, because the protocol and the header of `K2d_FROZEN.tsv` differ on whether codes are permuted. The script was tried first on the letter of 8 May, already measured: there K2d does not pass this rule (F 0.9014 against 0.9024 for K2c alone).
+
+The count of letter E is unchanged (850 of 897): the rule that fixes it does not use this letter. The portion is now used up. Output: `letter_E2/MESURE-3004.txt`.
 
 ## Declared deviations
 
@@ -52,7 +70,7 @@ Values K2d, read off the letter of 5 April 1650 and frozen before the letter of 
 
 - K2c values that disagree with `albornoz1648` (74, 57, 58, 59, 26) - blocker: workable; a gloss in another letter would decide whether they are another hand or errors.
 - signs left open in `albornoz1648` (underlined A, 124, the cross-11) are not in these letters - blocker: no-key-material.
-- letter E of PARES 3939339 (images 63-69) has no decipherment of the time in its file - blocker: workable; read in part at 94.76 % sure words (`letter_E2/reading_E2.md`). The earlier statement that no glossed piece shares its sign forms was wrong: the letter of 5 April 1650 does. Five values remain without two glossed words (5, 8xo, 8xu, pu, ul); the letter of 16 April 1650 did not settle them. Two ways on: the letter of 30 April 1650, reserved for a validation, or a copy enclosed in Peñaranda's letters (printed in CODOIN 84 from Simancas, Estado, leg. 2073).
+- letter E of PARES 3939339 (images 63-69) has no decipherment of the time in its file - blocker: workable; read in part at 94.76 % sure words (`letter_E2/reading_E2.md`). The earlier statement that no glossed piece shares its sign forms was wrong: the letter of 5 April 1650 does. Five values remain without two glossed words (5, 8xo, 8xu, pu, ul); the letter of 16 April 1650 did not settle them. The letter of 30 April 1650 is now used (see its section). Lead: a copy enclosed in Peñaranda's letters, which CODOIN 84 prints from Simancas, Estado, leg. 2073; not seen, and nothing has been requested.
 - what K2c alone adds over K2 + K2b on the held-out letter is not isolated, and no second reader has checked the transcriptions - blocker: workable; a K2 + K2b baseline on the same letter, or a fresh letter under a new PREREG.
 
 ## Escalation
