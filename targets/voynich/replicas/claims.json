@@ -4,7 +4,7 @@
   "low": 0.7425,
   "mean": 0.793,
   "high": 0.8586,
-  "replica": 0.8012,
+  "replica": 0.7999,
   "inside": true
  },
  {
@@ -12,7 +12,7 @@
   "low": 0.9551,
   "mean": 0.9644,
   "high": 0.9721,
-  "replica": 0.9643,
+  "replica": 0.9673,
   "inside": true
  },
  {
@@ -20,7 +20,7 @@
   "low": -0.3321,
   "mean": -0.2907,
   "high": -0.2548,
-  "replica": -0.2929,
+  "replica": -0.285,
   "inside": true
  },
  {
@@ -28,7 +28,7 @@
   "low": 0.752,
   "mean": 0.8037,
   "high": 0.8725,
-  "replica": 0.7928,
+  "replica": 0.8125,
   "inside": true
  },
  {
@@ -36,7 +36,7 @@
   "low": 5.7994,
   "mean": 5.9177,
   "high": 6.0348,
-  "replica": 5.9006,
+  "replica": 5.8977,
   "inside": true
  },
  {
@@ -44,7 +44,7 @@
   "low": 1.7273,
   "mean": 1.7954,
   "high": 1.8749,
-  "replica": 1.8001,
+  "replica": 1.8022,
   "inside": true
  },
  {
@@ -52,7 +52,7 @@
   "low": -0.042,
   "mean": 0.1023,
   "high": 0.2395,
-  "replica": 0.1357,
+  "replica": 0.1218,
   "inside": true
  },
  {
@@ -60,15 +60,15 @@
   "low": 1.5998,
   "mean": 2.0018,
   "high": 2.4228,
-  "replica": 1.4313,
-  "inside": false
+  "replica": 1.8947,
+  "inside": true
  },
  {
   "check": "Repeated three-word phrases (share)",
   "low": 0.0,
   "mean": 0.0016,
   "high": 0.0046,
-  "replica": 0.0,
+  "replica": 0.0015,
   "inside": true
  },
  {
@@ -76,39 +76,39 @@
   "low": 0.1355,
   "mean": 0.2133,
   "high": 0.2804,
-  "replica": 0.0132,
-  "inside": false
+  "replica": 0.2067,
+  "inside": true
  },
  {
   "check": "Long-range memory: word lengths (DFA)",
   "low": 0.5287,
   "mean": 0.5799,
   "high": 0.624,
-  "replica": 0.508,
-  "inside": false
+  "replica": 0.546,
+  "inside": true
  },
  {
   "check": "Word length alternation (lag-1 corr.)",
   "low": 0.1295,
   "mean": 0.1788,
   "high": 0.2161,
-  "replica": 0.0296,
-  "inside": false
+  "replica": 0.1988,
+  "inside": true
  },
  {
   "check": "Line: 1st word length v mean",
   "low": 0.2579,
   "mean": 0.4208,
   "high": 0.5784,
-  "replica": 0.045,
-  "inside": false
+  "replica": 0.4306,
+  "inside": true
  },
  {
   "check": "Line: 2nd word length v mean",
   "low": -0.3137,
   "mean": -0.0598,
   "high": 0.189,
-  "replica": -0.0181,
+  "replica": -0.0601,
   "inside": true
  },
  {
@@ -116,7 +116,7 @@
   "low": -0.5149,
   "mean": -0.3361,
   "high": -0.1453,
-  "replica": -0.1631,
+  "replica": -0.1679,
   "inside": true
  },
  {
@@ -124,7 +124,7 @@
   "low": 0.0079,
   "mean": 0.0123,
   "high": 0.0168,
-  "replica": 0.0166,
+  "replica": 0.0122,
   "inside": true
  },
  {
@@ -132,7 +132,7 @@
   "low": 0.4219,
   "mean": 0.4561,
   "high": 0.4947,
-  "replica": 0.456,
+  "replica": 0.4548,
   "inside": true
  },
  {
@@ -140,7 +140,7 @@
   "low": 0.0,
   "mean": 0.0728,
   "high": 0.1502,
-  "replica": 0.0691,
+  "replica": 0.0695,
   "inside": true
  },
  {
@@ -148,15 +148,15 @@
   "low": 0.0014,
   "mean": 0.0036,
   "high": 0.0061,
-  "replica": 0.0007,
-  "inside": false
+  "replica": 0.0024,
+  "inside": true
  },
  {
   "check": "aiin-type endings",
   "low": 0.1636,
   "mean": 0.1923,
   "high": 0.2233,
-  "replica": 0.1945,
+  "replica": 0.1926,
   "inside": true
  },
  {
@@ -164,7 +164,7 @@
   "low": 0.1137,
   "mean": 0.1443,
   "high": 0.1795,
-  "replica": 0.1444,
+  "replica": 0.1471,
   "inside": true
  }
 ]
