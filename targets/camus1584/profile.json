@@ -1,0 +1,182 @@
+{
+ "schema_version": 1,
+ "target": "camus1584",
+ "title": "Letter signed Camus, Bordeaux, February 1584 (BnF fr. 15567, Gallica view 106): the key of its three cipher lines, taken from the decipherment in the margin",
+ "documents": [
+  {
+   "id": "15567-v106",
+   "read": "read",
+   "shelfmark": "BnF, Manuscrits, Français 15567, Gallica btv1b90639282, view 106 (verso facing f. 100)",
+   "date": "Feb 1584 (day read as 23, doubtful; the lead says about 26)",
+   "year": 1584,
+   "country": "France",
+   "route": "Camus (signature), Bordeaux -> addressee not established",
+   "places": {
+    "from": "Bordeaux",
+    "to": "unknown"
+   },
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "margin"
+    ],
+    "source": "Note of the time in the left margin beside the cipher lines.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 68,
+    "distinct": 17,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/btv1b90639282/f106.item",
+    "image_quality": "good",
+    "notes": "One pass by Claude Opus 5.6; no person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Drawn signs for letters, with one sign for que and two signs each for n and c.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 17,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 1,
+   "kinds": [
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "random",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The margin of the same leaf.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Brice Dudout set the task and the rules; no person has checked the transcription.",
+  "tools": [
+   "replay.py",
+   "work/mesure.py"
+  ],
+  "models": [
+   "Claude Opus 5.6"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "The margin note matched to the three cipher lines, sign by sign: 17 forms.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Tomokiyo's table for Matignon's Cipher-1 applied by shape: 0.740 against the margin, best of 5,000 shuffles 0.411, preset bar 0.85. Not blind.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "literature search",
+   "what": "DECODE, Cryptiana, HCPortal register and leads.json: no key or reading of this leaf.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "key_file": "key.tsv",
+  "key_evidence": "The key is taken from the pair itself: 20 of 21 words agree with the margin. No text outside the pair has been tried.",
+  "method": "read from existing decipherment",
+  "method_basis": "The margin note gives the text; the key was read off it.",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "catalogue correction"
+  ],
+  "first_break": false,
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "provenance": "mixed",
+  "gaps": [
+   {
+    "item": "third word: the signs give crons, the margin croy",
+    "blocker": "workable"
+   },
+   {
+    "item": "letters of the alphabet that do not occur in 68 signs",
+    "blocker": "too-short"
+   }
+  ],
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-22",
+    "note": "Transcription, and the key read off the decipherment of the time, with AI agents (Claude Opus 5.6)."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1584",
+    "note": "The decipherment in the margin."
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "Lead 11374, from the project's sweep of 20 December 2026."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "15567-v106",
+    "state": "read",
+    "language": "fr",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "contemporary": "margin.txt",
+    "translation": "translation.md",
+    "cipher_words": 21,
+    "holes": 1,
+    "read_share": 0.952,
+    "reading_review": {"grade": "A", "by": "PR review of #3154 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "One French sentence, given by the decipherment of the time in the margin; the image (fr. 15567, view 106) agrees with the transcription of the three cipher lines and with the margin text. 20 of 21 words agree sign by sign; crons for croy is the one hole."},
+    "summary": "Camus doubts that this is their intention and fears it is worse than people think."
+   }
+  ]
+ }
+}

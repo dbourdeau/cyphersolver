@@ -53,6 +53,8 @@ Across the 55 rune-bearing pages of open `LP2` (`12,956` runes, index-stream SHA
 
 Scope of exclusions: these statistical tests and matched controls exclude the specific classical cipher families tested above (monoalphabetic substitution, periodic Vigenere with literal-`F` passthrough, natural-English additive running key without doublet filtering, and plain ciphertext autokey); they are exclusions of those families, not a proof that the open `LP2` pages cannot be read.
 
+**Skip-on-double rule (issue #3028, PR #3103, 22 Dec 2026).** Genex22 noted that the doublet deficit is consistent with an encryptor who takes the next key value when a rune would repeat. `skip_rule_tests.py` re-tests key families under that rule, each with a positive and a negative control; all come out at chance (`SKIP_RULE.md`). This describes how a key may have been applied, not what the key is.
+
 ## 4. Non-runic structures on `LP2 p15` and `LP2 pp. 49-51`
 
 - **`LP2 15.jpg` (scan `32.jpg`) `4 x 4` Fibonacci-prime spiral**: Embedded below 159 runes is the decimal matrix `[[3258, 3222, 3152, 3038], [3278, 3299, 3298, 2838], [3288, 3294, 3296, 2472], [4516, 1206, 708, 1820]]`, with `3299` printed in red at `(1, 1)`. All 16 cells satisfy `|3301 - prime(F + 1)|` (`prime(1) = 2`) for the first 16 distinct Fibonacci numbers `F in {0, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987}` walking outward in a clockwise square spiral from `(1, 1)`, with `prime(F + 1) > 3301` at `F = 610` (`1206`) and `F = 987` (`4516`) (njloof, `Dukotah/cicada3301#14`, verified in `verify_lp.py`).

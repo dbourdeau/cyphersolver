@@ -215,6 +215,12 @@
    "kind": "verification",
    "what": "The contributor's scripts, run in a scratch copy of his layout, reproduce each edition from its sign list and key with no departure; the review's own re-decode matched his decodes at 0.998 to 1.000. The sign lists and key values were not compared with the DECODE images; Beling's frozen tests were not rerun; the identification is recorded as probable, not confirmed.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Independent check (beling2026/), 18 and 22 Dec 2026. R5516, R5519 and R5522 copied blind from the DECODE images and Albertoni 97 c. 47r read blind from the library's scan (dated 6 February 1453): 439 of 467, 867 of 894 and 541 of 581 of his signs agree. Of 114 differences his sign stands in 113; one is open (R5519 row 11, dot or bar in a ring). A second reader's blind copy of 218 signs gives 214 of his, and tells his f from his a on 55 of 55 shuffled crops. No correction proposed. Two frozen decoding tests missed their bars; the agreement figures come after them. R5445 not checked.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -227,12 +233,13 @@
   "class": "read in part",
   "fraction_read": 0.99,
   "fraction_read_method": "estimated",
-  "fraction_read_source": "Share of words with no marked gap in the contributor's reading texts (R5516 242 of 243, the others none marked); not measured by docs/_replay.py and not a read-bar claim: key identification unconfirmed, three values by sense, signs unchecked against the images.",
+  "fraction_read_source": "Share of words with no marked gap in the contributor's reading texts (R5516 242 of 243, the others none marked); not measured by docs/_replay.py and not a read-bar claim: key identification not confirmed by a passed test; two values (both e) by sense; signs of R5516, R5519 and R5522 checked against the images by AI readers, 93 to 97% agree (beling2026/), R5445 not checked.",
   "key": "partial",
   "verification": [
-   "historical consistency"
+   "historical consistency",
+   "independent verification"
   ],
-  "notes": "Contributed. Read in part: connected Italian with English, but the identification of the key page is not confirmed (Beling's two frozen tests missed on the small image), three letter values rest on sense, the signs are one reader's and unchecked against the images, and the year is open (1453 by his reading, 1462/63 by three blind readers).",
+  "notes": "Contributed. Read in part: connected Italian with English, but the identification of the key page is not confirmed (Beling's two frozen tests missed), two letter values (both e) rest on sense, and the letters carry no year. The key page is dated 6 February 1453 on the library's scan. The signs of R5516, R5519 and R5522 were checked against the images by AI readers (beling2026/); those of R5445 were not.",
   "provenance": "contributed",
   "gaps": [
    {
@@ -240,15 +247,15 @@
     "blocker": "workable"
    },
    {
-    "item": "sign lists and key values (z, x, con, nn, ss, names and words) not compared with the DECODE images",
+    "item": "sign list of R5445 not compared with the DECODE image (the other three letters and the key page: done, beling2026/)",
     "blocker": "workable"
    },
    {
-    "item": "plain p, ring with a tail (e), upright with one bar (o): values by sense",
+    "item": "plain p and ring with a tail (both e): values by sense, not on the key page",
     "blocker": "workable"
    },
    {
-    "item": "year of the key and the letters (1453 or 1462/63)",
+    "item": "year of the letters: undated (the key page is dated 6 February 1453)",
     "blocker": "workable"
    },
    {
@@ -294,6 +301,13 @@
     "note": "enlarged reading of f. 47r, new sign lists, word division, readings and translations of R5516, R5519, R5522 and R5445, with Claude; one AI-assisted reader, images not checked here",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/2556",
     "published": true
+   },
+   {
+    "who": "ajbeling",
+    "role": "verification",
+    "date": "2026-12-22",
+    "covers": "R5516, R5519 and R5522",
+    "note": "signs and key page read again from the images by AI agents, no person; 93 to 97% of the signs agree, no correction proposed (beling2026/)"
    }
   ],
   "texts": [

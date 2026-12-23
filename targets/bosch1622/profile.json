@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "target": "bosch1622",
+  "title": "Letter of 26 June / 6 July 1622 with \"Bosch.\" at its foot (BSB Clm 10421, scans 89-90): letter key from the glosses of another letter in the volume; decoded, not read",
+  "documents": [
+    {
+      "id": "B1",
+      "read": "not read",
+      "shelfmark": "Munich, Bayerische Staatsbibliothek, Clm 10421, f. 44 (scans 89-90)",
+      "date": "26 June / 6 July 1622",
+      "year": 1622,
+      "country": "unknown",
+      "route": "writer not named, probably Johann Joachim von Rusdorf (place not established) -> perhaps Bosch (hypothesis)",
+      "language": "German and Latin",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment on these leaves. The key comes from the interlinear glosses of the time on another letter of the same volume (scans 111-112)."
+      },
+      "length": {
+        "tokens": 276,
+        "distinct": 40,
+        "unit": "mixed",
+        "measured": true,
+        "file": "decryption.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "MDZ IIIF images of the microfilm bsb00116469 (Public Domain Mark 1.0), scans 89-90",
+        "image_quality": "fair",
+        "notes": "Two blind transcriptions by AI agents from the largest images served (1251 px wide) agree on 245 of 276 positions. No human reader."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "nomenclator"
+    ],
+    "summary": "Numbers up to about 30 stand for single letters in short alphabetical runs; larger numbers stand for names and titles, and nine more numbers between 30 and 70 look like second values for letters (proposed, not in the key). Cipher is mixed with clear text.",
+    "symbol_kind": "digits",
+    "homophones": {
+      "used": "unknown"
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "key_order": "unknown",
+    "distinct_symbols": 40,
+    "diacritics": {
+      "used": false
+    },
+    "nulls": {
+      "present": "unknown"
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "No earlier publication found. Searched by OCR: Loen 1725, Cuhn 1789 vols. I-II; the pamphlet Nachtrab Anhaltischer Cantzley (1624) prints two Rusdorf letters of September 1621, not this one. DECODE by keyword, Cryptiana, the catalogue, the leads and the targets: no entry for this letter (22 Dec 2026). Not opened: VD17, Tuebingen Fo XII a 413, Halle, the 1727 issue of Loen.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "known plaintext"
+    ],
+    "attack": "known plaintext",
+    "human_role": "Brice Dudout directed the work; Claude agents transcribed, built the key, ran the tests and counted. No human read the manuscript.",
+    "models": [
+      "Claude agents (Anthropic) run by Brice Dudout: Sonnet for the transcriptions, Sonnet and Opus for the two text readers; exact versions not recorded in the working files",
+      "Claude Opus 5.6 (extension protocol, export, NOTES and profile)"
+    ],
+    "first_date": "2026-12-22",
+    "last_date": "2026-12-22"
+  },
+  "solution": [
+    {
+      "date": "2026-12-22",
+      "kind": "transcription",
+      "what": "Interlinear glosses of scans 111-112 transcribed; protocol hashed first.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "solver",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "Letter key from the glosses, by script. On 13 glossed groups kept aside 79 of 89 covered letters were right (0.888, 0.80 required); 2,000 shuffled keys: mean 0.117, best 0.483. The operator had seen an older transcription of these glosses. Key then frozen with all glosses, before scans 89-90 were opened.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "transcription",
+      "what": "Two blind transcriptions of scans 89-90; 245 of 276 positions agree (88.8%).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Language test, applied once: above all 5,000 shuffled keys, z = 5.40 (German) and 5.33 (Latin); 4 required.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "reading",
+      "technique": [
+        "contextual inference"
+      ],
+      "what": "Two AI text readers worked separately from the key output alone: 6 words sure, 16 probable, 31 open, and 2 codes; strict 6/55 (10.9%).",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "hypothesis",
+      "technique": [
+        "crib testing"
+      ],
+      "what": "Values proposed from context: nine numbers with no letter gloss (30 a, 34 n, 40 e, 44 l, 50 i, 55 r, 59 s, 60 o, 70 u), and 20 f for e. The test needed 10 positions and 5 of the numbers. Scans 121-122 hold one position (20 = f in Frankendal); scans 113-114, glossed and of the same date as this letter, hold too few. Not measurable, not applied, count unchanged.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "solver",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "Key v2, kept apart in key-v2.tsv: 9 = h (three glosses on scan 114) and 20 = f (glosses on scans 122, 114 and 112, against one struck-out gloss for e). The frozen key and its score of 79/89 are unchanged. The hashed counting rule admits no other key, so the count stays 6/55; the sure word 'eilen' needs 20 = e and is in doubt under v2.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "literature search",
+      "what": "Loen 1725 and Cuhn I-II searched by OCR; DECODE, Cryptiana and this repository by keyword. No earlier publication found; VD17, Tuebingen and Halle not opened.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "partial",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "The 22 letters and 10 names of the key come from the interlinear glosses of the time on another letter of the same volume (scans 111-112). Applied to scans 89-90 they do not give a text that reads.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 0.1091,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "counts.tsv: 6 sure words of 55 (53 spelled words and 2 codes, every code a hole). With 16 probable words: 22/55 = 40.0%. With the codes left out as well: 22/53 = 41.5%. The sure word 'eilen' needs 20 = e, which key v2 replaces by f.",
+    "codes_open": {
+      "open": 2,
+      "total": 2,
+      "tokens_open": 2
+    },
+    "verification": [
+      "statistical test"
+    ],
+    "provenance": "project",
+    "credits": [
+      {
+        "who": "dudout",
+        "role": "transcription",
+        "note": "scans 89-90 and the glossed words of scans 111-112, by Claude agents",
+        "date": "2026-12-22"
+      },
+      {
+        "who": "dudout",
+        "role": "solution",
+        "note": "letter key from the glosses; decoded, not read",
+        "date": "2026-12-22"
+      },
+      {
+        "who": "dudout",
+        "role": "new cipher",
+        "date": "2026-12-22",
+        "note": "This letter had no entry in DECODE (keyword search), Cryptiana, catalogue.json, research/leads.json or targets; Clm 10421 has only a passing mention in the check of lead 3980."
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "interlinear glosses of the time on scans 111-112 of the same volume"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "nine proposed letter values (numbers with no letter gloss)",
+        "blocker": "workable",
+        "detail": "a glossed passage in the same cipher that contains them would settle them; scans 113-114 and 121-122 do not. The rest of the volume was seen mostly as thumbnails, which is not conclusive"
+      },
+      {
+        "item": "31 open and 16 probable spelled words",
+        "blocker": "workable",
+        "detail": "most wait on the proposed values"
+      },
+      {
+        "item": "2 codes (82, 35)",
+        "blocker": "open-codes",
+        "detail": "their glosses from scans 111-112 do not clearly fit here"
+      },
+      {
+        "item": "line ends lost in the binding on scan 90",
+        "blocker": "illegible",
+        "detail": "not visible on the microfilm"
+      },
+      {
+        "item": "human reading of the manuscript",
+        "blocker": "not-attempted",
+        "detail": "all readers were AI agents"
+      },
+      {
+        "item": "prior print",
+        "blocker": "not-attempted",
+        "detail": "VD17, Tuebingen Fo XII a 413 and Halle not opened; the 1727 issue of Loen not searched"
+      }
+    ],
+    "key_file": "key.tsv",
+    "key_evidence": "Glosses of the time on another letter of the volume: 79 of 89 covered letters right on glossed groups kept aside, best of 2,000 shuffled keys 0.483.",
+    "texts": [
+      {
+        "doc": "B1",
+        "label": "Letter of 26 June / 6 July 1622",
+        "transcription": [
+          "H-bosch/transcription-B.txt",
+          "H-bosch/transcription-A.txt"
+        ],
+        "decryption": "decryption.txt",
+        "language": "de",
+        "state": "decoded, not read",
+        "summary": "Decoded, not read: 6 of 55 cipher items sure, 16 probable, 2 codes. The clear text speaks of the Hungarian diet at Ödenburg, the defeat of Duke Christian, the diet called to Regensburg and the electoral dignity for Bavaria."
+      }
+    ],
+    "validation": {
+      "date": "2026-12-22",
+      "verdict": "weak",
+      "notes": "Key: 79 of 89 on glossed groups kept aside. Letter: language test passed (z = 5.40, 4 required, a lower bar than the 5 used for rusdorf1622), but only 6 of 55 cipher items are sure. Hashes made on one machine only."
+    }
+  }
+}

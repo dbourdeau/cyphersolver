@@ -1,0 +1,8 @@
+# Prior art: gonzalezcosio1908
+
+Searched 22 December 2026.
+
+- **On the pages and in the folder.** The fifteen pages of the entry (PDF 19-20, 22, 40-42, 48, 51-52, 58-59, 72, 83, 101-102 of exp. XI/481.4/14710) were read at 170 dpi. Two carry marks of the receiving office: PDF 83 (jl10) has a pencil letter over every number, a complete decipherment of the time, and PDF 85 is a loose pencil copy of the same text (*no es conveniente que disponga Ud. que el primer cuadro se mueva de Du[rango]*); PDF 72 (jl09) has a few pencil letters (mostly *s*) and ticks; PDF 101 has ticks through the figures but no letters. No key sheet in the folder. These marks were not used to make the key; PDF 83 was compared with it afterwards (see NOTES.md).
+- **This repository.** Catalogue 11488. No target for this entry on main (fetched 22 December 2026, 17:00 UTC). Open pull requests #2950-#3154 fetched and searched: #3084 (ballesteros1908) and #3112 (sapien1908) mention #11488 only as a sibling "with a distinct key" and do not read it. Other senders in the same folder are in #3083/#3084 (Ballesteros, catalogue 11489) and #3112 (Sapién, 11494).
+- **Roberto Narváez**, "Algunos ejemplos de criptografía militar mexicana (1860-1879)", *Historia Mexicana* 65:2 (2015), [open access](https://historiamexicana.colmex.mx/index.php/RHM/article/download/3164/2569): ends in 1879, nothing of 1908.
+- **Roberto Narváez**, *Criptografía diplomática, política y militar en México (1813-1926)* (Mexico, SRE, 2019): book not seen; by its reviews ([Historia Mexicana 72:2](https://www.scielo.org.mx/scielo.php?script=sci_arttext&pid=S2448-65312022000400963)) it treats military ciphers for 1860-1879 only.

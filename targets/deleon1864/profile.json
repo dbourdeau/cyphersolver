@@ -1,0 +1,262 @@
+{
+ "schema_version": 1,
+ "target": "deleon1864",
+ "title": "Edwin De Leon to Judah P. Benjamin, 1863-64: two despatches from Paris with words in a sign cipher",
+ "documents": [
+  {
+   "id": "deleon_13",
+   "read": "read",
+   "shelfmark": "Library of Congress, Manuscript Division, Confederate States of America records (MSS16550), microfilm reel 9, images 87-97 (cipher on 97)",
+   "date": "23 December 1863",
+   "year": 1863,
+   "country": "Confederate States of America",
+   "route": "Paris -> Richmond",
+   "language": "English",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "translation by T. C. De Leon, Richmond, 12 or 13 February 1864 (image 87), free in its first words",
+    "partial": false
+   },
+   "length": {
+    "tokens": 64,
+    "distinct": 17,
+    "unit": "symbols",
+    "measured": true,
+    "file": "ct/deleon_13.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Library of Congress film images at full size",
+    "image_quality": "good",
+    "notes": "All signs clear."
+   },
+   "places": {
+    "from": "Paris",
+    "to": "Richmond"
+   }
+  },
+  {
+   "id": "deleon_14",
+   "read": "read in part",
+   "shelfmark": "Library of Congress, Manuscript Division, Confederate States of America records (MSS16550), microfilm reel 9, images 100-104 (cipher on 102)",
+   "date": "20 January 1864",
+   "year": 1864,
+   "country": "Confederate States of America",
+   "route": "Paris -> Richmond",
+   "language": "English",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "eleven of the 32 words repeat No. 13, whose translation is on image 87; none for the rest",
+    "partial": true
+   },
+   "length": {
+    "tokens": 143,
+    "distinct": 21,
+    "unit": "symbols",
+    "measured": true,
+    "file": "ct/deleon_14.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Library of Congress film images at full size",
+    "image_quality": "fair",
+    "notes": "Holes where the ink has eaten the paper; eight signs lost."
+   },
+   "places": {
+    "from": "Paris",
+    "to": "Richmond"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One sign for each letter, words kept apart, short spelling.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 21,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept",
+  "doubled_letters": "written once or twice as the word is spelt",
+  "sibling_key": "none known",
+  "notes": "Twenty signs have a letter; one more (a v with a dot) stands once and is open."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "No. 13 was translated in Richmond on 12 or 13 February 1864 by T. C. De Leon; the slip is filed with the letter (reel 9, image 87). No earlier reading of the new words of No. 14 found; Cullop 1962, Owsley and the De Leon papers in South Carolina not checked.",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Andrew Beling directed the search and the checks.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-12-21",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-21",
+   "kind": "access",
+   "what": "Reel 9 looked at image by image; cipher found only on images 97 and 102.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "transcription",
+   "what": "Both passages transcribed twice, the second time blind and from cut-outs; every sign both could place is the same.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "17 sign values from T. C. De Leon's translation of No. 13.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "No. 14: h, u and w added; 26 of 32 words read.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "The 17 values against 100,000 random deals of the same letters on the new words of No. 14, rule fixed first: none as good on either measure.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "The dotted v as i or as u, and the third word of the last line: no reading that the signs support.",
+   "result": "failed"
+  },
+  {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 198 tokens, 20 types, en-modern order 4: reading -2.95 per letter; random keys -6.886 (z 6.3); key annealed onto shuffled ciphertext best -3.79 (mean -3.938, z 9.8); annealer on the real text -3.04. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-22", "model": "en-modern", "file": "validation.tsv", "tokens": 198, "types": 20, "tokens_per_type": 9.9, "score": -2.95, "nulls": {"random keys": {"n": 200, "mean": -6.886, "sd": 0.628, "max": -4.89, "z": 6.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.938, "sd": 0.101, "max": -3.79, "z": 9.8, "p": 0.1429}}, "power": -3.04, "verdict": "pass", "notes": "claimed per-occurrence score -2.95; polyphony 0.0; 9 unread tokens left out; annealer on the real text from random keys reached -3.04"}, 
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "first_break": false,
+  "method_basis": "The period translation of No. 13 gives 17 of 20 values; three were added from the words of No. 14.",
+  "key_evidence": "The 17 values give 12 new words in No. 14; none of 100,000 random deals of the same letters does as well (control/).",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "fraction_read_method": "measured",
+  "fraction_read_source": "counts.tsv: 37 of 43 cipher words (11 of 11 in No. 13, 26 of 32 in No. 14)",
+  "fraction_read": 0.86,
+  "codes_open": {
+   "open": 1,
+   "total": 21,
+   "tokens_open": 1
+  },
+  "verification": ["contemporary decipherment", "historical consistency", "statistical test"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "note": "No. 14 read as far as the holes allow, with AI agents; No. 13 was read by T. C. De Leon in 1864",
+    "date": "2026-12-22"
+   }
+  ],
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "[?intercepted°] and [?opinion°], lines 1-3 of No. 14",
+    "blocker": "illegible",
+    "detail": "Signs lost in holes; both words stand whole in No. 13."
+   },
+   {
+    "item": "[?this], line 5 of No. 14",
+    "blocker": "no-key-material",
+    "detail": "The sign stands once. Another letter in this cipher would settle it."
+   },
+   {
+    "item": "[?to] (line 8) and the first word of line 9",
+    "blocker": "illegible",
+    "detail": "The ink has eaten the paper. Another copy or a draft would be needed; none is on reel 9."
+   },
+   {
+    "item": "third word of line 9 (inm or onm)",
+    "blocker": "illegible",
+    "detail": "The first sign is clogged with ink. The manuscript itself or another copy would settle it."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "deleon_13",
+    "reading_review": {"grade": "A", "by": "PR review of #3060 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read against the period translation: 11 of 11 words, coherent English. decode.py --check rerun. No page image opened."},
+    "label": "De Leon to Benjamin, No. 13, Paris, 23 December 1863",
+    "transcription": "ct/deleon_13.txt",
+    "decryption": "decryption/deleon_13.txt",
+    "reading": "reading/deleon_13.md",
+    "summary": "De Leon says in cipher that the capture of his letter was a good advertisement, and that he has since bought the Opinion Nationale and other hostile papers.",
+    "language": "en",
+    "state": "read",
+    "cipher_markup": "‹›",
+    "read_share": 1.0,
+    "cipher_words": 11,
+    "holes": 0
+   },
+   {
+    "doc": "deleon_14",
+    "reading_review": {"grade": "B", "by": "PR review of #3060 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read with the clear words around it: the marked passages make English sentences; six of 32 words are holes, and spelling is modernised in the reading. decode.py --check and the wrong-key test rerun (0 of 100,000). No page image opened."},
+    "label": "De Leon to Benjamin, No. 14, Paris, 20 January 1864",
+    "transcription": "ct/deleon_14.txt",
+    "decryption": "decryption/deleon_14.txt",
+    "reading": "reading/deleon_14.md",
+    "summary": "He repeats the item of No. 13, asks whether more money should be spent this way, and says that a sum, or some money, is needed to carry out pledges and prevent a reaction.",
+    "language": "en",
+    "state": "read in part",
+    "cipher_markup": "‹›",
+    "read_share": 0.813,
+    "cipher_words": 32,
+    "holes": 6
+   }
+  ],
+  "notes": "New only in the 21 words of No. 14 that No. 13 does not have; 17 of them are read."
+ }
+}

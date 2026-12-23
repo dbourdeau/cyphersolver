@@ -1,0 +1,5 @@
+# Clear text of c. 191r (the decipherment of the time), as running text
+
+Not a reading of ours: it is the text the key was taken from.
+
+Questo giorno è tornato qui quello Marcant.o Spinula s. del Re di Boemia al quale il Duca ha fatto grand.mi carezze, et se fussi per conto di denari, non credo che lo vedessi cosi volentieri come fa, sono molti che credeno che mariti una delle figliuole al secondo genito del Re de Romani con una dote di trecento milia scudi, però non lo credo, che in questi tempi ne mai costui facessi uno sborso tale; di poi so che hoggi ha più respetto che mai al Re di Francia, se V. Ex.a farà diligentia di vedere le lettere che si scriveranno il Duca et il Car.le credo che vedrà di gran disegni et troverrà che non si camina a quello segno che il Car.le Farnese quello di Ferrara et franzesi si sforzano di persuadere a V. Ex.a, et che lei mostra di credere, in mano della quale tutto il mondo giudica che sia il potersi impadronire di Siena alla giornata s'ella vorrà pigliare l'occasioni et non havere tanti respetti a franzesi quanto la mostra di havere, senza che mai gliene habbino data causa anzi fattoli sempre il peggio che hanno potuto.

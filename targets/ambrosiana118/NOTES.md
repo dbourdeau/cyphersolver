@@ -132,3 +132,14 @@ nine-letter *imperator* and replaces the fifth by *z*. Both keys
 recover *imperator* as the only Latin match and one of seven Italian
 matches. This checks the search mechanics. Neither word list can
 exclude an unlisted personal name or a phrase.
+
+## Independent verification (22 Dec 2026, Jakub Frąckiewicz)
+
+AI-assisted blind verification (`Gemini Helium High`, orchestrated by `Gemini Neon`; no human palaeographer check). Before checking out or reading any file in `targets/ambrosiana118/`, the heading of `f. 154r` was transcribed blindly from lossless IIIF TIFF crops of canvas 319 (`Veneranda Biblioteca Ambrosiana`, `A 118 inf., unit 1, n. 6, f. 154r`, `1513 × 2000 px`), saved with Unix LF endings to `verification_kubafracek/blind_transcription_f154r.txt` (LF SHA-256 `1a4011243ef12f277519a5cda3f5cf395dd8720b809f448747d4c9bcf6750fe2`), and frozen before comparison. Blind-order caveat: the SHA-256 digest is first published alongside the result in this PR, so the blind order rests on our own record.
+
+- Blind reading: `Carmiā edita p̲ a?ɔ?fnpflt?fp.` (cipher token alone: `a?ɔ?fnpflt?fp.`).
+- Comparison (`verification_kubafracek/compare_blind_kubafracek.py`): **7/9** exact match across repo positions (`7/7`, 100%, on all unambiguous blind slots: `f, n, p, f, l, f, p`); final punctus `.` kept blindly and omitted in `heading_cipher.txt`. The only two differences are the exact two positions flagged `?` blindly and already listed under *Transcription doubts*:
+  - Position 1 (`m` in repo/OPAC; blind `a?ɔ?`): genuinely ambiguous from the ink alone. Its closed left-pointed bowl differs from this scribe's three-minim `m` (*Carmina*, *formidine*, *male*, *armari*, *fames*), while its sweeping right descending hook closely matches both the `con-` mark (`ɔ`, L11/L16) and the descending tail of this scribe's **final `-m` in *talem* (L16)** and *regem* (L6) — an unremarked parallel supporting a looped final `-m` reading without fully removing the palaeographic doubt.
+  - Position 7 (`r` in repo; blind `t?`, alternatives `r/c/x`): side-by-side 6×/8× comparison against *credit* (L1) and *formidine* (L3) favours `r` (identical left-protruding headbar/serif and curved foot; *credit*'s `t` stem rises above its crossbar and *felix*'s `x` has a full lower-left diagonal), though `t` and `x` remain minority possibilities at this resolution.
+- Cipher replay: `perleonem[::-1].translate(str.maketrans("aeiou","bfkpx")) == "mfnpflrfp"` (and likewise for `i>l`) holds; all 6 distinct cipher letters are covered by `key.tsv`. Full details in `verification_kubafracek/report.md`.
+- Note on the top-right corner group above folio number `154`: it appears dark and crisp rather than faint on canvas 319 (`x=1060..1480, y=50..260`), but was not analysed here; the existing gap entry and all prior text/scores/readings remain unchanged.

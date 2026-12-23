@@ -1,0 +1,27 @@
+# Held-out test of the frozen outside key on the 15 June 1693 passage (written 2026-12-21 16:58 EST, before running)
+
+Question: does the key built only from sources outside the 1693 letters (key_v1: Tomokiyo's 1690 values, the 1690 plaintexts of
+D. G. Walker, the 1699 glosses quoted by Yoon) decode the 15 June 1693 copy into the text that Hurmuzaki prints from the
+original received in Paris?
+
+Frozen inputs (sha256):
+- key_v1.tsv            7d084883117ab25ab6ca1434898f33a0625f17e68f42df08ce2d41e710470485 (frozen by the stopped job 16:35 EST, unchanged)
+- tx_june15.txt         946cb28037af3e06776db617aa3bb67e0a2fd1e5dad8bf6d2b822be16eb26f3e (the stopped job's transcription with its 2 noted corrections)
+- hurmuzaki_15june1693.txt 8668e523dc9a41ba3d7ccc67038327c46671916cb2743da941c8fa691632a99a
+The key_v1 builder never saw Hurmuzaki's 1693 text (its sources are listed in build_key.py; the PDF was first downloaded by this session at 16:55 EST).
+Key_v2 (values the stopped job inferred from the 1693 letters' own context) is NOT tested here.
+
+Passage: the cipher groups of tx_june15.txt from "327 76 2 185" (after the blank) to "... 14 98 402" before the clear "L'aga",
+in six segments split at the clear chunks that the copy and the print share. Plaintext = Hurmuzaki's words for each segment.
+
+Method: monotone alignment (dynamic programming) of each segment's groups to its plaintext letters (accents dropped,
+i/j/y and u/v merged). A group with a key_v1 value takes a stretch of 0-12 letters at cost = edit distance to its value;
+a group with no key_v1 value takes 0-12 letters at a flat cost of 1.2; nulls 401-407 take 0 letters (cost 2 for any letters);
+410...420 brackets and their contents are nulls. Measure M = share of groups with a non-null key_v1 value whose stretch
+equals that value exactly. Also W = share of Hurmuzaki's words in the passage whose letters are all covered by
+exact-matching key_v1 groups.
+
+Control: the same alignment with the key_v1 values randomly permuted among the same groups (50 permutations, seed 1).
+
+Pass mark (fixed now): M >= 0.80, and the control's mean M <= 0.30 and its maximum below the real M.
+A miss is reported as a miss.

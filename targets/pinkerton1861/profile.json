@@ -1,0 +1,262 @@
+{
+ "schema_version": 1,
+ "target": "pinkerton1861",
+ "title": "Allan Pinkerton's telegraph code, sent to Abraham Lincoln on 21 April 1861: the full list, and six telegrams of 22-23 February 1861 that use it (Library of Congress, mal0930700)",
+ "documents": [
+  {
+   "id": "list",
+   "read": "not applicable",
+   "shelfmark": "Library of Congress, Manuscript Division, Abraham Lincoln Papers, Series 1, General Correspondence, item mal0930700, images 3-6",
+   "date": "1861-04-21",
+   "year": 1861,
+   "country": "United States",
+   "route": "Chicago -> Washington (Allan Pinkerton to Abraham Lincoln, by bearer)",
+   "language": "English",
+   "pages": 4,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "The list gives each meaning beside its code word; 29 code words have none.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 226,
+    "unit": "code groups",
+    "measured": true,
+    "file": "code_list.tsv"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "Typed from Mearns, The Lincoln Papers (1948), II, 577-580, then corrected on the Library of Congress images; a second AI reader copied all four pages from the images without the list or the print, and all 226 entries agree",
+    "image_quality": "good",
+    "notes": "tokens = code words in the list, not the length of a message"
+   }
+  },
+  {
+   "id": "telegrams",
+   "read": "not applicable",
+   "shelfmark": "Six telegrams in Allan Pinkerton's record of February 1861, as printed in Wilson and Davis, Herndon's Informants (1998), pp. 285, 288, 289, 291, 292",
+   "date": "1861-02-22/23",
+   "year": 1861,
+   "country": "United States",
+   "route": "Boston, Philadelphia, Harrisburg and Washington -> Philadelphia, New York, Harrisburg and Chicago (see telegrams.tsv)",
+   "language": "English",
+   "pages": 5,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "The code list sent to Lincoln.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 16,
+    "unit": "code groups",
+    "measured": true,
+    "file": "telegrams.tsv"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "Wilson and Davis 1998, page images seen in a preview; code phrases only",
+    "image_quality": "no images",
+    "notes": "tokens = words that are in the list, counted by decode.py. One more word, Ten, looks like code and is not in the list. The original record (Huntington Library) was not seen."
+   }
+  }
+ ],
+ "system": {
+  "symbol_kind": "letters",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 226,
+   "unread_groups": 29,
+   "kinds": [
+    "common words",
+    "names",
+    "places",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "kept",
+  "types": [
+   "code"
+  ],
+  "summary": "A one-word code: 226 names of railway stores, timber, metals, crops, meats, poultry, fruits and nuts, 197 of them with the word, place or person they stand for. Words not in the list stay in clear.",
+  "distinct_symbols": 226,
+  "notes": "Train and Trains have two code words each; no other meaning has more than one. The meanings are grouped by subject, and most groups have their own kind of goods."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "where": "The list: Mearns, The Lincoln Papers (1948), II, 577-580. The telegrams: explained with the list in Cuthbert, Lincoln and the Baltimore Plot (1949), known here from search extracts, and again in the notes of Wilson and Davis (1998).",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "key from archive",
+   "published key",
+   "published reading"
+  ],
+  "attack": "key from archive",
+  "tools": [
+   "decode.py"
+  ],
+  "human_role": "Andrew Beling set the search of Lincoln's private papers for ciphers and asked for a message in this code. AI agents copied the list, found the telegrams in print and checked both. No person has checked the list.",
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-12-21",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-21",
+   "kind": "access",
+   "what": "Letter and first page of the list seen on the item page, which shows three images; the back of the leaf read through the paper.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "access",
+   "what": "Images 4-6, not shown on the item page, found on the Library's image server: the back of the leaf and a second leaf.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "literature search",
+   "what": "The whole list found in Mearns 1948; Stewart 2019 and Recko 2013 use parts of it.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "List typed from Mearns and corrected on the images: three meanings and three missing code words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "literature search",
+   "what": "Six telegrams of 22-23 February 1861 found in Wilson and Davis 1998; their notes cite Cuthbert 1949. Later search extracts show that Cuthbert had the April list and applied it to them.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "what": "The list set against the code phrases by decode.py: 14 of 16 words have a meaning, 13 give plain sense. Lemons is blank, Cotton obscure, Ten not listed.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "literature search",
+   "what": "919 images of the McClellan Papers, April to July 1861 (reels 5, 6 and 63), looked through on contact sheets, not line by line, without a find; 71,019 transcribed pages of the Lincoln and Holt papers searched for further messages. The script needs three different code words on a page and would miss four of the six known telegrams.",
+   "technique": [
+    "automated search (unspecified)"
+   ],
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "A second AI reader copied the list from the images alone: 226 of 226 entries agree, 12 with small differences of spelling or stops.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not a cipher",
+  "key": "not applicable",
+  "method": "not applicable",
+  "method_basis": "The manuscript is a code list with the meanings written beside the code words. Nothing is deciphered; the list is copied, corrected against the print and set beside six telegrams already in print.",
+  "first_break": false,
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "key confirms",
+   "independent verification"
+  ],
+  "validation": {
+   "date": "2026-12-22",
+   "verdict": "not applicable",
+   "notes": "no key was recovered; the list is given in the document"
+  },
+  "gaps": [
+   {
+    "item": "29 code words without a meaning, among them Lemons",
+    "blocker": "no-key-material",
+    "detail": "Blank in the only copy known. Another copy may be in the Pinkerton records, Library of Congress MSS36301, box 23."
+   },
+   {
+    "item": "Ten, and the sentence with Cotton (telegram T2)",
+    "blocker": "no-key-material",
+    "detail": "Ten is not in the list. Another version of the list could settle them; Cuthbert had only the April list."
+   },
+   {
+    "item": "the telegrams against the original record",
+    "blocker": "needs-physical-access",
+    "detail": "Huntington Library; not found in its digital library."
+   },
+   {
+    "item": "Cuthbert 1949 not opened",
+    "blocker": "needs-physical-access",
+    "detail": "Pages 20, 73-76, 84 and 143 are to be looked up on paper. Search extracts show that Cuthbert had the April list and applied it to the telegrams. Acorns, Pecans, Hazel, Malt, Currants and Spade are not found in the searchable extracts of Cuthbert's book; the book itself has not been seen."
+   },
+   {
+    "item": "initials A. C., C. W., Stans., and the identity of W. S. (William Stearns, W. S. Wood or William H. Scott), G. S., G. H. B.",
+    "blocker": "needs-physical-access",
+    "detail": "Agency records of 1861."
+   }
+  ],
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Allan Pinkerton's own code list, sent to Lincoln on 21 April 1861",
+    "date": "1861"
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "note": "Andrew Beling, with AI agents: the list from the images, with the corrections to the print, and the telegrams set beside it",
+    "date": "2026-12-22"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "list",
+    "label": "The code list, 21 April 1861",
+    "transcription": "code_list.tsv",
+    "language": "en",
+    "state": "not prose",
+    "note": "A code list, not a message.",
+    "summary": "226 code words from railway stores and groceries; 197 have the word, place or person they stand for, 29 are blank."
+   },
+   {
+    "doc": "telegrams",
+    "label": "Code phrases of six telegrams, 22-23 February 1861",
+    "transcription": "telegrams.tsv",
+    "decryption": "decoded_phrases.txt",
+    "language": "en",
+    "state": "not prose",
+    "note": "Phrases with code words only, from the print of 1998; not whole texts.",
+    "summary": "Pinkerton and his helpers report by wire on Lincoln's secret night journey from Harrisburg through Baltimore to Washington."
+   }
+  ],
+  "key_file": "code_list.tsv"
+ }
+}

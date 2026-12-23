@@ -1,0 +1,163 @@
+# Test 6 misses (221 interline letters not matched, global alignment of scripts/heldout7.py), classed after the score. Written 22 Dec 2026.
+# stretch = missed interline letters (normalised); reader = the reading letters the alignment set against them; letters = count
+folio:line	stretch	reader	letters	cause	kind	note
+34r:2	u		1	division	split	page/copy "1 36": 1 | 36 gives u; reader took 136 (not in key) as a code
+34r:2	e	c	1	transcription	dot	page has a dot over the 1 of 21 (masked crop lost it): 21' 6 = 21 16 "se" by rule (d), as the interline writes
+34r:2	el	at	2	division	inflection	33 = nel by the inflection rule; reader chose "in"
+34r:2	t	qual	1	division	inflection	alignment shift: 30 13 4 = "della" (inflection); reader read di + lone 1 (quale) + la, which pushed the alignment off the t of "atto"
+34r:2	r	qual	1	interline	copy	interline copy: decipherer wrote "atto" (tt), helper copied "atro"
+34r:2	o	qual	1	transcription	dot	page "22. 8" with dots over both 2s = 22 22 28 "tto" (dots_both); reader copied 22 8 without dots
+34r:2	d	qual	1	division	inflection	same alignment shift as t: 30 = della by inflection; reader gave "di quale la"
+34r:3	ing	el	3	unsettled		interline abbreviation "l'Ing^e" (superscript e) over 1 1 3 1 0/6; the figures do not spell the word (no code for it in the key); the reader's "quale le" covers l and e only
+34r:3	l	i	1	interline	copy	interline copy: decipherer's i over 20 copied as l ("s l era" for "si era")
+34r:3	e	c	1	transcription	dot	page "21' 6" (dot over the 1 of 21, black dot by the 6): 21 16 "se"; decipherer writes "se"; reader copied 21 6 = sc
+34r:3	a		1	interline	copy	interline writer/copy: extra a in "se?o a perta"; figures 28 17 = op give no a
+34r:5	l	p	1	interline	copy	interline copy: looped p of "portasse" copied as l
+34r:5	b	t	1	interline	copy	interline copy: helper I read the decipherer's looped t as b
+34r:5	e	c	1	transcription	dot	page 21 with a dot over the 1 (and a dot by the 6): 21' 6 = 21 16 "se"; reader put the dot on the next 3
+34r:5	al		2	division	inflection	31 = dalla by inflection; reader chose "da"
+34r:5	m	e	1	division	code	31 43 = "dalla [Sua Maestà]": code 43 is in the key; reader divided 31 4 | 39; the interline writes M^tà
+34r:5	al	rq	2	division	inflection	31 = dal by inflection ("e dal Imp^re"); reader gave "da"
+34r:5	s	rq	1	interline	copy	interline copy: "Imp^re" (Imperatore) copied as "Sup^re"
+34r:5	pr	al	2	division	code	"Imp^re" = code 101 Imperatore: page 3 1 0 1, the reader's own alternative 0 for the oval gives 31 | 101; reader kept [..]
+34r:5	con		3	interline	writer	interline writer slip: "con" written over 25 (per); the sentence needs "per ringraziar"; 25 = per elsewhere (10x). Checked as a key-value candidate and rejected
+34r:6	i		1	interline	copy	interline copy: helper read a stroke before "le" as I ("Il e")
+34r:6	a		1	transcription	dot	page has a dot over 14: 14' = 14 4 "ma" (dot_last_nojoin); reader's copy has no dot, so it wrote M[a]
+34r:6	i	ot	1	unsettled		decipherer writes s (long s, copied as i) over a figure the reader copied as 28; its shape is between 21 and 28 ("2u"); clerk or transcription
+34r:6	b	ot	1	interline	copy	interline copy: helper I read the decipherer's looped t as b
+34r:7	a	o	1	interline	writer	interline writer: "valer" over 36 28 13 16 19 (voler); figures give o; helper settled a
+34r:7	t		1	transcription	dot	decipherer's f (copied as t): page has a dot over the 9 of 19 (19' 8); decipherer reads 19 9 8 = r f a ("favorire"). NB the written rule order (dot_last_nojoin: double a consonant before a vowel) would give "rra", not "rfa"
+34r:7	d	r	1	interline	copy	interline copy: r of "favorire" copied as d
+34r:7	el	ip	2	interline	abbreviation	interline abbreviation Pr^pe (principe) copied by helper as "Re^le"
+34r:7	l	g	1	interline	copy	interline copy: G of "Ga" copied as l ("Giola")
+34r:8	b	ta	1	interline	copy	interline copy: helper I read the decipherer's looped t as b
+34r:8	o	ta	1	transcription	dot	page "22' 8" with dot over the 2nd 2 = 22 28 "to" (Gastone); reader copied 22 8 = ta
+34r:8	b	f	1	interline	copy	interline copy: f of "figlio" copied as b
+34r:9	a		1	transcription	dot	page has a dot over 14: 14' = 14 4 "ma" (dot_last_nojoin); reader's copy has no dot, so it wrote M[a]
+34r:9	r	t	1	interline	copy	interline copy: "sta" (long s + t) copied as "ra"
+34r:10	a	p	1	division	inflection	34 = la by inflection ("la Pr^pa"); reader chose "il"
+34r:10	oya	inc	3	interline	abbreviation	interline abbreviation Pr^pa copied by helper as "Roya"
+34r:11	do	ea	2	transcription	figure	page "7 28" (d o, interline "do") at line start; reader copied "1 1 8" (h a)
+34r:11	z	q	1	interline	copy	interline copy: sign over 20 (i) copied as z; the word is "vantaggi"
+34r:11	b	t	1	interline	copy	interline copy: helper I read the decipherer's looped t as b
+34r:11	fl	gi	2	interline	copy	interline copy: "ggi" of vantaggi copied as "ff l"
+34r:12	p	s	1	interline	abbreviation	interline abbreviation Ser^ma (serenissima) copied as "pera"
+34r:12	oya	pes	3	interline	abbreviation	interline abbreviation Pr^pa copied as "Roya"
+34r:12	u	n	1	interline	copy	interline copy: "sina" copied as "i i i u a"
+34r:12	l	s	1	interline	copy	interline copy: long s of "sua" copied as l
+34r:12	t	f	1	interline	copy	interline copy: f of "figlia" copied as t
+34r:12	ec	li	2	interline	copy	interline copy: "glia" of figlia copied as "e c a"
+34r:14	a		1	transcription	dot	page has a dot over 14: 14' = 14 4 "ma" (dot_last_nojoin); reader's copy has no dot, so it wrote M[a] (dot seen above the 4)
+34r:14	l	t	1	interline	copy	interline copy: long s of "Maestà" copied as l (the page has 12' 1 = 12 21 "es" with a dot over 12)
+34r:14	b	t	1	interline	copy	interline copy: helper I read the decipherer's looped t as b
+34r:14	o		1	clerk		"loro" enciphered 13 2 19 28 on the page (13 28 19 32 elsewhere); 2 gives no o
+34r:15	u	i	1	interline	copy	interline copy: "linco" (incolato) copied as "lungo"
+34r:15	g	c	1	interline	copy	interline copy: c of incolato copied as g
+34r:15	b	t	1	interline	copy	interline copy: helper I read the decipherer's looped t as b
+34r:16	m	o	1	interline	copy	interline writes "non" abbreviated (n with stroke) copied as "m n"; figures 26 = non
+34r:16	s	l	1	interline	copy	interline copy: "il" copied as "is"
+34r:17	e	cg	1	transcription	dot	page dot sits over the 1 of 21 (reader put it over 10): 21' 6 = 21 16 "se" (conseguimento)
+34r:17	o	cg	1	interline	copy	interline copy: g copied as o
+34r:17	b	t	1	interline	copy	interline copy: helper I read the decipherer's looped t as b
+34r:17	g	c	1	interline	copy	interline copy: c of incolato copied as g
+34r:17	b	a	1	interline	copy	interline copy: helper I read the decipherer's looped t as b (page also has 22' 8 = to, which the reader copied 22 8 = ta)
+34r:18	b	t	1	interline	copy	interline copy: helper I read the decipherer's looped t as b
+34r:18	u	r	1	interline	copy	interline copy: r of "promessa" copied as u (v-form r)
+34r:18	t		1	interline	copy	interline copy: second long s of "promessa" copied as t
+34r:18	e	g	1	transcription	dot	same dot pattern as 34r:17: dot over the 1 of 21 (reader put it on the next 1): 21' 6 = 21 16 "se" (conseguirlo)
+34r:19	eb	t	2	interline	copy	interline copy: t of "sostanza" copied as "e b"
+34r:19	y	n	1	interline	copy	interline copy: n of "sostanza" copied as y
+34r:20	r		1	interline	abbreviation	interline abbreviation/copy: "q.sto" (questo, code 2) copied as "estro"
+34r:21	er	ci	2	interline	copy	interline copy: "ci" of cimentar copied as "e r"
+34r:21	b	t	1	interline	copy	interline copy: helper I read the decipherer's looped t as b
+34r:21	ut	n	2	interline	copy	interline copy: the sign over 15 8 (na) copied as "u t a"
+34r:21	stu	pr	3	interline	copy	interline copy: "pri" of prima (looped p) copied as "s t u"
+34r:21	a	e	1	transcription	dot	page has a dot over 14: 14' = 14 4 "ma" (dot_last_nojoin); reader's copy has no dot, so it wrote M[a] (dot seen above the 4 at the end of line 21: "prima")
+34r:22	u	r	1	interline	copy	interline copy: v-form r of "pratica" copied as u
+34r:22	i		1	transcription	dot	page "22' 0" (dot by the 22): 22 20 "ti" by rule (d); reader copied 22 0 and left the 0 without value
+34r:23	st	er	2	interline	abbreviation	interline abbreviation: p with stroke (per) copied as "st"
+34r:23	i	s	1	interline	copy	interline copy: long s of "stabilimento" copied as i
+34r:23	u	i	1	interline	copy	interline copy: incolato copied "lungo"
+34r:23	g	c	1	interline	copy	interline copy: c copied as g
+34r:23	b	t	1	interline	copy	interline copy: helper I read the decipherer's looped t as b
+34r:24	st	ri	2	interline	abbreviation	interline abbreviation: p with stroke (per) copied as "st"
+34r:24	a		1	division	inflection	34 = la by inflection ("per la sicurezza"); reader chose "il"
+34r:24	u	c	1	transcription	figure	page 6 36 (sicurezza); reader copied 6 13 6 (lead-in stroke read as 1, 3 6 split)
+34r:24	z	l	1	transcription	figure	page 23 8 (zza); reader copied 12 13 8 (lead-in strokes read as 1)
+34r:25	lb	te	2	interline	copy	interline copy: "st" of "stare" copied as "l b"
+34r:25	con	d	3	division	split	27 = con: reader's figures 19 1 1 2 7 divide 19 | 1 | 1 | 27; reader chose 12 7 ("ed")
+34r:25	e	i	1	interline	copy	interline copy/writer: "animo" written/copied "anemo"; figures 20 = i
+34r:25	a		1	interline	copy	interline copy: "qu" of "quieto" copied as "d a" (page 18 36 20 12 ...; reader also copied 36 as 30)
+34r:25	bo	lc	2	transcription	dot	page "12 1 22' 8" = e t o (quieto), dot over 22; reader copied 12 12 8 13 0 (no 22) ; the b is also a copy of t
+34r:26	u	o	1	interline	copy	interline writer/copy: "nun" for "non" (26)
+34v:1	d	s	1	interline	copy	interline copy: long s of "si" copied as d
+34v:1	a	u	1	interline	copy	interline copy: u of "procuri" copied as a
+34v:1	e	i	1	interline	writer	interline writer: "procure" over 19 20 (figures give procuri)
+34v:1	n	u	1	interline	copy	interline copy: "me" copied as "ne"
+34v:2	gl	st	2	interline	abbreviation	interline abbreviation "q^ta" (questa, code 2) copied as "g la"
+34v:2	non	eri	3	transcription	figure	page 26 (non) clearly before "vedersi"; reader copied 20 (i) without doubt mark
+34v:2	aib	ost	3	interline	copy	interline copy: "o s t" of "posta" copied as "a i b"
+34v:2	mal	in	3	interline	copy	interline copy: "in n" (in necessità) copied as "m a l"
+34v:3	a	n	1	interline	copy	interline copy: n of "vendere" copied as a
+34v:3	d	r	1	interline	copy	interline copy: r of "propri" copied as d
+34v:3	st	f	2	interline	copy	interline copy: "ff" of "effetti" copied as "s t"
+34v:3	l	t	1	interline	copy	interline copy: tt of "effetti" copied as ll (reader's figures 16 9 12 20 also lack the t)
+34v:5	u	i	1	transcription	dot	page 7 36 (dotted 6); reader copied 7 3 0 (di)
+34v:5	s	i	1	unsettled		decipherer writes a long s after "ridu" that no figure gives (36' 24' under the rules = uu ia)
+34v:5	l	i	1	interline	copy	interline copy: decipherer's i copied as l
+34v:5	a	i	1	transcription	dot	page has a dot over 24: 24' = 24 4 "ia" (dot_last_nojoin); reader copied 24 undotted
+34v:5	a	q	1	division	split	page 21' 1 8 40: reader's figures 21 1 8 40 divide 21 | 1 | 8 | 40 = s [quale] a u (decipherer "possa u"); reader chose 18 (q)
+34v:6	z	i	1	interline	copy	interline copy: "di" copied as "d z"
+34v:7	b	p	1	interline	copy	interline copy: looped p of "parli" copied as b
+34v:7	b	l	1	interline	copy	interline copy: l of "parli" copied as b
+34v:7	on		2	transcription	figure	page 26 (non) after 28 (o): "o non parli"; reader copied 20
+34v:7	n	ip	1	transcription	figure	same 26 = non (reader 20)
+34v:7	b	ip	1	interline	copy	interline copy: looped p of "parli" copied as b
+34v:7	b		1	interline	copy	interline copy: l of "parli" copied as b
+34v:7	a		1	transcription	dot	page has a dot over 14: 14' = 14 4 "ma" (dot_last_nojoin); reader's copy has no dot, so it wrote M[a] (same Maestà pattern as 34r:6, 9, 14)
+34v:7	lb	st	2	interline	copy	interline copy: "st" of Maestà copied as "l b"
+34v:8	d	i	1	interline	copy	interline copy: "si" copied as d
+34v:15	z		1	unsettled		interline over 20 15 28 19 15 8 (after "La quale") unreadable even on the image; helper's "z n a r z b o r z o" fits no word
+34v:15	a	o	1	unsettled		as above
+34v:15	zborzo	adequ	6	unsettled		as above; reader's "inor [..] adee" does not match either
+34v:16	d	l	1	unsettled		alignment: the reader gives "a d" from 8 7 here but its letters were taken up by the unsettled 34v:15 stretch
+34v:16	l		1	interline	copy	interline copy: long ss of "adessi" copied as "ll"
+34v:16	m	u	1	transcription	figure	page 8 13 14 15 7 8 19 13 20 = "al mandarli" (interline "al m^a ndarli"); reader copied 8 11 3 14 15 10 11 9 11 3 20 (113 matrimonio)
+34v:16	n	e	1	transcription	figure	as above (page 15 = n)
+34v:16	rli	ngc	3	transcription	figure	as above (page 19 13 20 = rli)
+34v:16	i	o	1	interline	copy	interline copy: "sos" of "sospenderli" copied as i
+34v:16	a	n	1	interline	copy	interline copy: n of "sospenderli" copied as a
+34v:17	p	n	1	interline	copy	interline writer/copy: p written/copied over 7 (d) of "dovrà"
+34v:17	u	n	1	transcription	figure	page 36 (dovrà = 7 28 36 19 8); reader copied 26 (non)
+34v:17	b	t	1	interline	copy	interline copy: helper I read the decipherer's looped t as b
+34v:17	a	ng	1	interline	copy	interline copy: n of "contenersi" copied as a
+34v:17	e	ng	1	transcription	figure	page 16 (e) in 15 16 19; reader copied 10 (g)
+34v:17	st	q	2	interline	copy	interline copy: looped pp of "appunto" (page 17 with dot) copied as "st"; reader also copied 1 1 for 17
+34v:17	nto	lei	3	transcription	dot	page 15 22' 8 = "nto" (dot over 22); reader copied 1 5?(3) 2 2 8 and read 13 22 8
+34v:17	e		1	division	inflection	33 = nella by inflection; reader chose "in"
+34v:17	form	cequ	4	transcription	figure	page 9 28 19 14 (f o r m) after 33 13 8; reader copied 4?(9) 28 11 19?(2), choosing 4 over its own alternative 9
+34v:18	ce		2	transcription	alignment	alignment: reader's "che" (29) was taken up by the mis-copied "forma" stretch before it
+34v:18	ue	da	2	transcription	figure	page 29 13 12 36 12 15 16 31 14 16 = "che le uene da me"; reader copied 29 13 11 23 0 11 21 31 0 31 4 10
+34v:18	m	da	1	interline	copy	interline copy: n of "uene" copied as m^e
+34v:18	m	l	1	transcription	figure	as above: page 14 (me); reader copied 31 0 31 4 10
+34v:18	ne	da	2	transcription	alignment	as above (alignment over the mis-copied figures)
+34v:18	t	q	1	unsettled		interline over 21 (13 6) in "s?ude" unclear (helper t); figures 8 21 13 6 7' 1 12 1 2 4 not settled
+34v:18	la	t	2	unsettled		interline "lla" over the end of the line (1 2 4 / 12 4); figures and interline both unclear
+34v:19	b	t	1	interline	copy	interline copy: helper I read the decipherer's looped t as b
+35r:4	na	rm	2	interline	copy	interline copy: "r m" of "pigliar motivo" copied as "n n a"
+35r:4	b	t	1	interline	copy	interline copy: helper I read the decipherer's looped t as b
+35r:5	a		1	transcription	dot	page has a dot over 14: 14' = 14 4 "ma" (dot_last_nojoin); reader's copy has no dot, so it wrote M[a] (dot seen above 14)
+35r:5	lb	t	2	interline	copy	interline copy: "st" copied as "l b" (page has 12' 1 = 12 21 "es")
+35r:5	s		1	transcription	dot	page "6 12' 1" (dot over 12): 12 21 = "es" by rule (d), "Cesaree"; reader copied undotted 12 1
+35r:5	tau	orm	3	interline	copy	interline copy: "forma" copied as "t a a u a"
+35r:5	p	q	1	interline	copy	interline copy: "sopra" copied as "r a p u a"
+35r:6	i		1	transcription	figure	page 33 (in) after 36 28; reader copied 2 6?(0) 8 1 3 7 (non, a l d)
+35r:6	in	cl	2	transcription	figure	page 21 20 15 (s i n of insinuando); reader copied 21 12 6 1 7?(3)
+35r:6	o	a	1	transcription	figure	page 7 28 (do of insinuando); reader copied 7 11 8 (d h a)
+35r:7	b	f	1	interline	copy	interline copy: f of "far" copied as b
+35r:7	l		1	interline	copy	interline copy: "ap" of "apparire" copied as l
+35r:7	ue	ig	2	transcription	figure	page 30 8 36 16 19 = "di a u e r" (averli); reader copied 30 8 30 10 19
+35r:7	l	e	1	unsettled		decipherer writes l (averli) over a figure that looks like 2/12 before 20; reader copied 12 1 20; could be clerk
+35r:8	t	s	1	interline	copy	interline copy: long s of "solo" with a crossing stroke copied as t
+35r:8	b	f	1	interline	copy	interline copy: f of "far" copied as b
+35r:8	ab	t	2	interline	copy	interline copy: t of "parte" copied as "a b"

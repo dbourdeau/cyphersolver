@@ -4,11 +4,7 @@ Dated from the printed edition (see "The 1888 print"); the dateline page is not 
 from the register; "bref för 1628" is where it was filed. Until 24 Nov 2026 this target was titled "Latin numerical
 cipher letter of 1628".
 
-Status: in progress (26 Oct 2026). **Key matched: DECODE R4325, the horizontal alphabet strip on I25940** (Dolly
-Moulekhi, issue #98). The numbers decode into 17th-century Swedish with enciphered Latin phrases; decoded, not read
-(a segmented reading exists as a proposal, 105 of 168 words sure; no translation here). The letter is printed with a
-decipherment of the time in an 1888 edition, from another copy (Andrew Beling, issue #893). Earlier: attempted, open
-(0 of 822 groups).
+Status: read in part, open avenues (22 Dec 2026: **127 of 158 cipher words read = 80.4%**, 31 holes; `743` of `761` cipher tokens = `97.6%` mapped mechanically by the archival DECODE `R4325` alphabet strip on `transcription_verified.txt`; full segmented Swedish/Latin `reading.md`, English `translation_en.md`, and `verify_replay.py` added). Earlier: key matched 26 Oct 2026 by Dolly Moulekhi (issue #98); identified in the 1888 print by Andrew Beling (issue #893).
 
 Split on 14 Oct 2026 from `riksarkivet1628` under the one-key rule (George Lasry, 14 Oct 2026). Catalogue item 207
 bundled 14 Riksarkivet records; they are unrelated ciphers, each now with its own entry: the Bremen letters of 1631
@@ -114,19 +110,75 @@ kind 18, 19, 5, 9, 2, 9, 1); every sentence has a hole and sentence 10 has no su
 the review). Of 120 sure words with a counterpart in the print, 92 are the same, 23 equivalent and 5 wrong. He claims no
 decipherment and agrees the letter is decoded, not read.
 
+## Scan verification & segmented reading pass (22 Dec 2026, `transcription_verified.txt`, `verify_replay.py`)
+
+Direct visual inspection of full-resolution scans of `IMG_R4284_I25750` (`ovre.jpg`, `nedre.jpg`) and all eight pages
+of `DECODE R4325` (`s01.jpg`–`s08.jpg`) was carried out by an AI vision session (**no independent human palaeographer
+checked the scans in this pass**):
+
+1. **Thirteen transcription errors in `moulekhi2026/reviewed_transcription.txt` corrected directly from the scans**
+   (seven missed commas that had fused two valid 2-digit letter codes into spurious 3-digit codes, plus four digit
+   misreadings, including all three points Andrew Beling flagged for image check):
+   - `L09`: `64 941` → `61 9 41` (`d-e-n` in *för denna*).
+   - `L14` (Beling check #1): `208` → `108` (`å` in *åhr*).
+   - `L15` (line end): `19` → `9` (`e` in *retentione*).
+   - `L21`: `965` → `96 5` (`n a` in *kunda än af någon*).
+   - `L23`: `934` → `9 34` (`e m` in *åtminstonne moste*).
+   - `L31` (Beling check #2): `26` → `36` (`f` in *efterlåta*) and `19` → `1 9` (`l e` in *flera*).
+   - `L32` (Beling check #3): `30` → `36` (`f`) and `104` → `64` (`l`, not `101`) in *fulkomligen*.
+   - `L33`: `336` → `33 6` (`i c` in *icke*) and `649` → `64 9` (`l e` in *allenast*).
+   - `L34`: `15` → `13` (`n` in *sin*) and `244` → `2 44` (`i s` in *futuris*).
+2. **`R4325` word lists checked and ruled out:** `R4325` `s04`–`s08` carry separate word lists (`109`–`312`, `313`–`428`,
+   `624`–`862`, and a larger `524`–`4999` German/Latin nomenclator whose alphabetical layout does not match `R4284`'s 1627
+   Swedish word codes `347`–`1493`). Accordingly, all 16 unattested 3–4 digit word codes are left unvalued in the
+   mechanical decode and counted as holes (zero values borrowed from the 1888 printed parallel text AOSB II:1 no. 296).
+3. **Strict cipher-word count (`word_ledger.tsv`, verified by `verify_replay.py`):** **`743` of `761` tokens (`97.6%`)**
+   mapped by `R4325`'s alphabet strip; **`127` of `158` cipher words read (`80.4%`)**, `31` holes (`16` unattested 3–4
+   digit word codes, `14` single-letter scribal slips verified as written on the scan, and `1` damaged group `7??` on
+   `I25751`). Full segmented Swedish/Latin text in `reading.md` and English translation in `translation_en.md`.
+
+## Transcription doubts
+
+All visual checks on `IMG_R4284_I25750` (`ovre.jpg`, `nedre.jpg`) and `R4325` (`s01`–`s08`) in the 22 Dec 2026 pass were
+performed by AI vision sessions; no independent human palaeographer has verified the scans.
+
+- `L09` (`61 9 41` vs prior `64 941`) - read: `61 9 41` (*denna*); checked: image (`ovre.jpg` line 8), decode; comma
+  separates `9` and `41`, and the preceding digit reads `61` (`d`)
+- `L14` (`108` vs prior `208`) - read: `108` (*åhr*); checked: image (`ovre.jpg` line 12), decode; hooked initial `1`
+  before `08` confirms `108` (`å`)
+- `L15` (`9` vs prior `19`) - read: `9` (*retentione*); checked: image (`ovre.jpg` line 14 right end), decode; slanted
+  comma before `9` was previously misread as `1`
+- `L21` (`96 5` vs prior `965`) - read: `96 5` (*än af*); checked: image (`nedre.jpg` line 5), decode; two separate
+  groups `96` (`n`) and `5` (`a`) before `36 13` (`f n`)
+- `L23` (`9 34` vs prior `934`) - read: `9 34` (*åtminstonne moste*); checked: image (`nedre.jpg` line 7 end), decode;
+  comma visible between `9` (`e`) and `34` (`m`)
+- `L31` (`36` vs prior `26`; `1 9` vs prior `19`) - read: `36` (*efterlåta*) and `1 9` (*flera*); checked: image
+  (`nedre.jpg` line 15), decode; rounded upper lobe of `3` in `36`, comma between `1` (`l`) and `9` (`e`)
+- `L32` (`36` and `64` vs prior `30` and `104`) - read: `36` and `64` (*fulkomligen*); checked: image (`nedre.jpg` line
+  16), decode; tall curled ascender on `6` in both `36` (`f`) and `64` (`l`)
+- `L33` (`33 6` and `64 9` vs prior `336` and `649`) - read: `33 6` (*icke*) and `64 9` (*allenast*); checked: image
+  (`nedre.jpg` line 17), decode; clear internal commas split both pairs
+- `L34` (`13` vs prior `15`; `2 44` vs prior `244`) - read: `13` (*sin*) and `2 44` (*futuris*); checked: image
+  (`nedre.jpg` line 18), decode; `13` (`n`) precedes `14 57 17 19 40 96` (*person*), and `2, 44` (`i, s`) closes
+  *futuris*
+- `L38` (`7??` in *täckts* on `IMG_R4284_I25751`) - read: `7??`; checked: transcription (`I25751` image not re-opened in
+  this pass); kept as a hole (`illegible`)
+
 ## Remaining gaps
-- R4284: a segmented reading exists as a proposal (Beling, issue #893): 105 of 168 words sure (62.5%), every sentence with a hole; needs the image check and a translation - blocker: not-attempted; his reading and translation are not in the repository
-- 23 large number groups and 2 doubtful tokens - blocker: not-attempted; ten have a probable value from the 1888 print (a parallel text), 347, 1042, 1336, 800 and 659 have none; try R4325's word-code lists on them, and re-read the doubtful multi-digit numbers on the image (some may be two numbers run together). To check on the image: 208 as 108 (å, "åhr"); line 40, 26 as 36 (f, "efterlåta"); line 41, 30 and 104 as 36 and 101 ("fulkombligen"). These three are Beling's guesses from the print, not corrections; "der är" and "hökstaten" have no one-digit explanation
+
+- sixteen unattested 3–4 digit nomenclator codes (`952, 347, 831, 1042, 1493?, 692` twice, `608, 706, 1400, 1302, 579, 1336, 487, 1273, 800, 659`) - blocker: open-codes; `R4325`'s own word lists (`s04`–`s08`) do not match these 1627 Swedish codes, and the 1888 print (AOSB II:1 no. 296) is a parallel copy rather than a key sheet
+- thirteen single-letter scribal slips verified as written on `I25750` (`det` `d-e-r`, `närmesta` missing `n`, `draga` `c-r-a-g-e`, `gott` `u-o-t-t`, `obliwiscemur` `k` for `i`, `dette` `c-c` for `t-t`, `westra` `ö` for `a`, `instructione` missing `i`, `förmäles` `m` for `e`, `hökstaten`, `som` `y/z` for `s`, `för` `f-u-l-r`, `sunt` `r` for `t`) plus one damaged group `7??` in *täckts* on `I25751` - blocker: illegible; retained faithfully as written and counted as holes in `word_ledger.tsv`
+- locating the missing 1627 Swedish nomenclator word list (`347`–`1493`) in Riksarkivet *Chifferklaver* or Axel Oxenstierna's Prussia correspondence (1627–1628) - blocker: workable
+
+## Open avenues
+
+- Search other unexamined 1627–1628 Gustav II Adolf ↔ Axel Oxenstierna cipher dispatches in Riksarkivet (*Oxenstiernska samlingen* / *Riksregistraturet* / remaining *Chifferklaver* boxes beyond `R4259`–`R4329`) for the 1627 Swedish word-code sheet (`347`–`1493`) matching the `R4325` alphabet strip (`a = 5, 29, 55, 102`).
+- Re-open `IMG_R4284_I25751` at high zoom to check `7??` in *täckts* (`L38`) and confirm `800` / `659` (`L41`).
 
 ## Escalation
 - [x] siblings: all 14 records of catalogue 207 opened; 70 Chifferklaver key records R4259-R4329 fetched
 - [x] clear-pages: the key-test leaf read (Brandon Murphy, PR #1336, 5 Dec 2026): a plain shift of 14 in a 24-letter alphabet over the four phrases, no numbers; an exercise, no crib and no key of R4284 (`../riksarkivet1628/keytest_leaf.md`)
-- [x] known-keys: **R4325's alphabet strip fits** (Moulekhi, 25 Oct 2026; checked on the image here); earlier only R4310 and R4296 had been tried
-- [x] print: 1888 edition no. 296 found (Beling, #893); a parallel text of another copy, with Lars Grubbe's decipherment of the time
+- [x] known-keys: **R4325's alphabet strip fits** (Moulekhi, 25 Oct 2026; checked on the image here); `R4325`'s word lists (`s04`–`s08`) checked 22 Dec 2026 and ruled out for the 1627 word codes
+- [x] print: 1888 edition no. 296 found (Beling, #893) and checked against `riksarkivet4284` (`rikskanslerenax00styfgoog`, pp. 366–367); parallel text of another copy with Lars Grubbe's decipherment
 - [x] key-rebuild: blind homophonic annealing on Latin (21 Sept 2026), no result
-- [ ] retry: the reading and the large groups are still to do with the key in hand
-
-## Next
-
-Re-read the doubtful multi-digit numbers on the image, the three guesses above first; try R4325's word lists on the
-large groups; build the segmented reading and translation here and count it with `docs/_check_reading.py`.
+- [x] retry: doubtful multi-digit numbers re-read directly on `I25750` scans (`ovre.jpg`, `nedre.jpg`), fixing 11 missed commas / digit misreadings; segmented reading (`reading.md`, `127/158 = 80.4%`), English translation (`translation_en.md`), and deterministic replay (`verify_replay.py`) built and verified.

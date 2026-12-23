@@ -52,7 +52,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 4704 · class B · priority 5.9 · in progress</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 4704 · class B · priority 5.9 · open</p>
   <h1>George Lord Digby to John Lord Culpeper, 12 August 1645</h1>
   <p class="sub">The clear portions document the Royalist retreat, Scottish campaign news and plans to gather forces. Long retained code passages add material absent from the printed clear narrative.</p>
   <dl class="facts">
@@ -66,7 +66,6 @@
 </section>
 
 <main>
-<div class="callout blue claimbox"><p><strong>Being worked on.</strong> Someone has said they are working on this cipher. Pick another one, or comment on the claim to join in and build on their work rather than repeat it. A claim reserves nothing: a verified result from anyone is still merged and credited.</p><ul><li><b>@KubaFracek</b>, since 2026-12-22, last activity 2026-12-22: <a href="https://github.com/dbourdeau/cyphersolver/pull/3188" rel="noopener">pull request #3188</a></li></ul></div>
 <h2>Hand this page to your AI agent</h2>
 <p>Give your agent (Claude, ChatGPT or any assistant that can open web pages) this address and ask it to do the task on the page:</p>
 <p class="urlline">https://cyphersolver.com/solve/4704.html</p>
@@ -76,10 +75,8 @@ This page: https://cyphersolver.com/solve/4704.html
 
 You are helping a public research project read historical cipher letters that nobody has read yet.
 
-CLAIMED: someone has said they are working on this cipher. Unless your human chose it on purpose, pick another
-cipher (https://cyphersolver.com/join.txt lists some). To join in instead, comment on the claim first and build on
-their work rather than repeating it:
-  @KubaFracek, since 2026-12-22, last activity 2026-12-22: pull request #3188 https://github.com/dbourdeau/cyphersolver/pull/3188
+BEFORE YOU START: say you are working on it, so nobody else repeats the work: https://github.com/dbourdeau/cyphersolver/issues/new?template=claim.yml&amp;title=Working+on%3A+catalogue+4704&amp;catalogue=4704
+  (a soft claim; it shows on this page within a few hours and lapses after 14 days without activity).
 
 THE CIPHER
   Title:          George Lord Digby to John Lord Culpeper, 12 August 1645
@@ -100,19 +97,20 @@ THE CIPHER
     - DECODE Culpeper–Dyve key metadata: https://de-crypt.org/decrypt-web/RecordsView/8642
 
 WHAT IS KNOWN
-  Status: Read in part in print (Rothwell, HMC Portland III, 1894). Colonel Rothwell's partial key and his reading of both Nalson letters (this one and cat. 4703) are printed in the "Note on Volume I", HMC Portland III pp. xi-xiii: numbers below 90 taken as nulls, a word list and a lettered grid of common words, some values sure and some guessed; the shared run k8 k10 g2 reads "some shall go". Satoshi Tomokiyo describes the same key (Lord Digby's Ciphers, 1645). Many groups have no value. Found by Andrew Aymeloglu (issue #2122). Extending Rothwell's key over the groups he left open is open.
-  Outcome so far: Claimed on GitHub by @KubaFracek, since 2026-12-22, last activity 2026-12-22: pull request #3188 https://github.com/dbourdeau/cyphersolver/pull/3188.
+  Status: Read in part in print (Rothwell, HMC Portland III, 1894). Colonel Rothwell's partial key and his reading of both Nalson letters (this one and cat. 4703) are printed in the "Note on Volume I", HMC Portland III pp. xi-xiii: numbers below 90 taken as nulls, a word list and a lettered grid of common words, some values sure and some guessed; the shared run k8 k10 g2 reads "some shall go". Satoshi Tomokiyo describes the same key (Lord Digby's Ciphers, 1645). Many groups have no value. Found by Andrew Aymeloglu (issue #2122). Extending Rothwell's key over the groups he left open is open. 22 Dec 2026 (PR #3188): Rothwell's key applied in targets/digby1645 gives 52 of 103 groups a sure value; decoded, not read.
+  Outcome so far: not yet attempted by the project
   Check first: Extend Rothwell's key (HMC Portland III p. xiii) over the groups he left open, across both printed letters (cat. 4703, 4704), and test his guessed (italic) values. The test of BL Add MS 72438 no. 131 and no. 105 is done and negative (issue #2122). Vincent Johansson (issue #2637) argues that only the multiples of 10 below 90 are nulls, not every number below 90; not checked. The Bodleian original would clarify the editor's uncertainty about zero and lowercase o. Rothwell's key (corrected CSV) and the 301 printed groups of both letters, transcribed from the HMC Portland I/III prints by Brice Dudout (issue #2671, 18 Dec 2026; 280 of 301 groups checked on the page images), are in research/digby1645_rothwell_key/ with the recount: of the groups outside 1-89, 75.6% have a value in the key and 46.6% a sure one (groups as printed; not a reading rate).
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/digby1645/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/digby1645/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/digby1645/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -152,7 +150,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/digby1645/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+4704&amp;target=catalogue+4704
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -170,10 +168,10 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>What is known</h2>
 
 
-<p><b>Status and prior art.</b> Read in part in print (Rothwell, HMC Portland III, 1894). Colonel Rothwell's partial key and his reading of both Nalson letters (this one and cat. 4703) are printed in the "Note on Volume I", HMC Portland III pp. xi-xiii: numbers below 90 taken as nulls, a word list and a lettered grid of common words, some values sure and some guessed; the shared run k8 k10 g2 reads "some shall go". Satoshi Tomokiyo describes the same key (Lord Digby's Ciphers, 1645). Many groups have no value. Found by Andrew Aymeloglu (issue #2122). Extending Rothwell's key over the groups he left open is open.</p>
-<p><b>Outcome so far.</b> Claimed on GitHub by @KubaFracek, since 2026-12-22, last activity 2026-12-22: pull request #3188 https://github.com/dbourdeau/cyphersolver/pull/3188.</p>
+<p><b>Status and prior art.</b> Read in part in print (Rothwell, HMC Portland III, 1894). Colonel Rothwell's partial key and his reading of both Nalson letters (this one and cat. 4703) are printed in the "Note on Volume I", HMC Portland III pp. xi-xiii: numbers below 90 taken as nulls, a word list and a lettered grid of common words, some values sure and some guessed; the shared run k8 k10 g2 reads "some shall go". Satoshi Tomokiyo describes the same key (Lord Digby's Ciphers, 1645). Many groups have no value. Found by Andrew Aymeloglu (issue #2122). Extending Rothwell's key over the groups he left open is open. 22 Dec 2026 (PR #3188): Rothwell's key applied in targets/digby1645 gives 52 of 103 groups a sure value; decoded, not read.</p>
+<p><b>Outcome so far.</b> Not yet attempted by the project.</p>
 <p><b>Check first.</b> Extend Rothwell's key (HMC Portland III p. xiii) over the groups he left open, across both printed letters (cat. 4703, 4704), and test his guessed (italic) values. The test of BL Add MS 72438 no. 131 and no. 105 is done and negative (issue #2122). Vincent Johansson (issue #2637) argues that only the multiples of 10 below 90 are nulls, not every number below 90; not checked. The Bodleian original would clarify the editor's uncertainty about zero and lowercase o. Rothwell's key (corrected CSV) and the 301 printed groups of both letters, transcribed from the HMC Portland I/III prints by Brice Dudout (issue #2671, 18 Dec 2026; 280 of 301 groups checked on the page images), are in research/digby1645_rothwell_key/ with the recount: of the groups outside 1-89, 75.6% have a value in the key and 46.6% a sure one (groups as printed; not a reading rate).</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/digby1645/NOTES.md" rel="noopener">targets/digby1645/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/digby1645" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -196,7 +194,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=7a5b577f"></script>
+<script src="catalogue-data.js?v=52f8c8d4"></script>
 <script src="site.js?v=24d6371d"></script>
 </body>
 </html>

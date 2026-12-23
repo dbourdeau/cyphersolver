@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "seure1559",
- "title": "Michel de Seure to Henri II, Lisbon, early 1559 (BnF NAF 6638, nos. 4-5): seure1558 key family; one block deciphered in the volume, letter no. 5 transcribed but not read",
+ "title": "Michel de Seure to Henri II, Lisbon, early 1559 (BnF NAF 6638, nos. 4-5): seure1558 key family; one block deciphered in the volume, letter no. 5 transcribed but not read; 21 Dec 2026: key extended from fr. 3151, no. 5 decoded, not read",
  "documents": [
   {
    "id": "naf6638-no4-f041",
@@ -75,7 +75,7 @@
    "homophonic",
    "nomenclator"
   ],
-  "summary": "The seure1558 cipher (Angus Robinson's key, fr. 3151) as redrawn by a 19th-century copyist: homophonic letters, syllable signs (mw au, s ce, beta si, P que, N qui, R de), word signs (D vostre, B vous), numeral and other nulls (7, 12, 13, 14, 30, 40, 100, M), cancellation triangle. 221 distinct copy codes for Robinson's 118 signs.",
+  "summary": "The seure1558 cipher (Angus Robinson's key, fr. 3151) as redrawn by a 19th-century copyist: homophonic letters, syllable signs (mw au, s ce, beta si, P que, N qui, R de), word signs (D vostre, B vous), numeral and other nulls (7, 12, 13, 14, 30, 40, 100, M), cancellation triangle. 221 distinct copy codes for Robinson's 118 signs. (21 Dec 2026 key.tsv: 234 rows, 226 mapped including L_tas/tae=nauires, 8 unassigned '?'.)",
   "symbol_kind": "letters and symbols",
   "distinct_symbols": 221,
   "homophones": {
@@ -113,10 +113,11 @@
   ],
   "attack": "sibling key",
   "first_date": "2026-12-09",
-  "last_date": "2026-12-09",
-  "human_role": "Brice Dudout found the volume in the TAMIS visual sweep and set the rules (blind held-out transcription frozen and timestamped before any decoding; one measurement only). AI agents transcribed, fitted the working table and wrote up.",
+  "last_date": "2026-12-21",
+  "human_role": "Brice Dudout found the volume in the TAMIS visual sweep and set the rules (blind held-out transcription frozen and timestamped before any decoding; one measurement only). AI agents transcribed, fitted the working table and wrote up. On 21 Dec 2026, KubaFracek directed the visual comparison against BnF fr. 3151, committed the frozen key (key_frozen_v1.tsv) and reproducible control script (control_test.py), documented all 20 post-test key changes in key.tsv, and drafted partial notes for No. 5 (decoded, not read).",
   "models": [
-   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
+   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout",
+   "Gemini Helium High orchestrated by Gemini Neon, run with KubaFracek (2026-12-21)"
   ]
  },
  "solution": [
@@ -164,34 +165,100 @@
    ],
    "what": "Held-out images 53-55 transcribed blind and DigiCert-timestamped (2026-12-09 07:45:30 GMT); power check on training pages: coverage 0.87-0.92 vs best control 0.75-0.80, so the +0.30 bar is out of reach; measurement not run.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Visual comparison of NAF 6638 (f041, f047-f055) against original BnF fr. 3151 (f072, f074) resolved copyist redrawings: S027=s, S001=par, L_tas=nauires (tae misread), plus major S*/C_* mappings; spotted f041 eye-skip duplication.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Frozen table key_frozen_v1.tsv (222 entries; LF SHA-256 57636fc7..., original CRLF SHA-256 654a95fd...) tested on unmodified f053-f055 TSV (LF SHA-256 b3a33806..., 1,394 signs) with deterministic control_test.py (200 matched permuted controls): LM avg logP/char -2.5913 vs ctrl mean -3.0587 / max -2.6767 (z=+2.78, 200/200); word>=4 DP coverage 0.5580 vs mean 0.3770 / max 0.5204 (z=+2.98, 200/200).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "20 documented post-test changes produced key.tsv (234 rows: 226 mapped, 8 unassigned '?'); f053-f055 are now decoded and spent as a held-out test. Deterministic decode.py reproduces decryption.txt (4,531 tokens, 11 '?'). Draft reading.md shows clear French phrases but most lines still contain [...] gaps, so No. 5 is graded 'decoded, not read'.",
+   "result": "partial"
   }
  ],
  "outcome": {
   "class": "not read",
   "key": "partial",
   "method": "not solved",
-  "method_basis": "The seure1558 key applies; the no. 4 block is read from the decipherment copied in the volume; no. 5 is transcribed but not read, the working table is not validated.",
+  "method_basis": "The seure1558 key applies; the no. 4 block is read from the decipherment copied in the volume; no. 5 is transcribed but not read, the working table is not validated. 21 Dec 2026 (kubafracek): key extended from BnF fr. 3151 (key.tsv, 234 rows); the earlier frozen key (key_frozen_v1.tsv) beat 200/200 matched permuted controls on f053-f055 (control_test.py), then 20 post-test edits produced key.tsv (so f053-f055 are now spent and cannot be reused as an unseen test). No. 5 remains 'decoded, not read' because most lines in reading.md still contain [...] gaps.",
   "parts": [
    {
     "label": "No. 4 block, image 41",
     "method": "read from existing decipherment",
     "extent": "complete",
-    "basis": "clear text copied after the cipher in NAF 6638; our decode agrees at 0.78 (crib, post hoc)"
+    "basis": "clear text copied after the cipher in NAF 6638; our decode agrees at 0.78 (crib, post hoc); 21 Dec 2026 (kubafracek): copyist eye-skip duplication on f041.09-11 confirmed on scan"
    },
    {
     "label": "No. 5, images 47-55",
     "method": "not solved",
     "extent": "none",
-    "basis": "transcribed (4,269 signs); working decode unvalidated"
+    "basis": "transcribed (4,269 signs); working decode unvalidated; 21 Dec 2026 (kubafracek): decoded, not read via key.tsv (fr. 3151 sign matches + 20 post-test edits after key_frozen_v1.tsv control test on f053-f055). Clear French phrases and names appear (Caribbean, Amazon, La Goulette/Dragut, Genoese sums), but most lines remain incomplete ([...])."
    }
   ],
   "contribution": [
-   "transcription"
+   "transcription",
+   "key extended or corrected"
   ],
   "first_break": false,
+  "fraction_read": 0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md: No. 5 is 'decoded, not read' (most sentences contain [...] gaps); 0.6152 (0.615) is DP dictionary letter coverage over lang/lexicons/fr.json.gz on raw unedited decryption.txt, not a share of words read.",
   "verification": [
-   "key confirms"
+   "key confirms",
+   "historical consistency",
+   "contemporary decipherment"
   ],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "naf6638-no4-f041",
+    "label": "No. 4 cipher block (f041)",
+    "language": "fr",
+    "state": "read",
+    "read_share": 1.0,
+    "transcription": "transcription_f041_f047-f052.tsv",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation_en.md",
+    "summary": "Michel de Seure tells Henri II that the opportunity has passed with the fleet's arrival, though Spain's hope rests on the outgoing fleet carrying 3-4 million in gold."
+   },
+   {
+    "doc": "naf6638-no5",
+    "label": "No. 5 cipher letter (f047-f055)",
+    "language": "fr",
+    "state": "decoded, not read",
+    "transcription": [
+     "transcription_f041_f047-f052.tsv",
+     "transcription_f053-f055_heldout.tsv"
+    ],
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation_en.md",
+    "summary": "Mechanical decode of No. 5 showing clear French phrases and proper names on Spanish treasure-fleet movements (Puerto Rico, Santo Domingo, Panama, Honduras, Vera Cruz), Don Alvaro de Bazan, Dragut at La Goulette/Tunis, and Genoese financial sums, with most lines still containing [...] gaps.",
+    "note": "Graded 'decoded, not read': most sentences in reading.md still contain [...] gaps. The 0.6152 (0.615) figure reported on 21 Dec 2026 is DP dictionary letter coverage (words >= 4 letters over lang/lexicons/fr.json.gz on raw unedited decryption.txt; calibration on seure1558 gold: 0.7720), NOT a share of words read."
+   }
+  ],
+  "key_evidence": "Committed key_frozen_v1.tsv (222 entries; LF SHA-256 57636fc7296e3e5a40843b37c5f8d15ee921911ac1a1e3727a120c08fbfd9377; original CRLF SHA-256 654a95fd800e824e3f5227a0cb0254162a562c230b72bb183f516ac7c7a00e7d) tested via deterministic control_test.py on unmodified DigiCert-timestamped f053-f055 TSV (LF SHA-256 b3a33806b6e54f3e9bed7072df3cf50d486a52fbdc96dc1b5af9e606a68632bc, 1,394 signs, 200 matched permuted controls): LM avg logP/char -2.5913 vs mean -3.0587 / max -2.6767 (z=+2.78, 200/200); word>=4 DP coverage 0.5580 vs mean 0.3770 / max 0.5204 (z=+2.98, 200/200). 20 documented post-test edits produced key.tsv (see validation.txt); key.tsv itself is therefore an in-sample refinement on f041 + f047-f055 and f053-f055 can no longer serve as an unseen held-out test. Confirmed by sibling key seure1558 (BnF fr. 3151) and adjacent clear text on f041.",
+  "notes": "DP dictionary letter coverage (words >= 4 letters over lang/lexicons/fr.json.gz on raw decryption.txt) is 0.6152 for No. 5 (0.6273 on f047-f052, 0.5874 on f053-f055), compared to 0.7720 on seure1558 gold; this measures dictionary letter coverage, not share of words read.",
   "credits": [
    {
     "who": "dudout",
@@ -209,6 +276,12 @@
     "role": "key or decipherment used",
     "note": "seure1558 key and sign shapes (fr. 3151), applied to the copy",
     "source": "targets/seure1558 (PR #40)"
+   },
+   {
+    "who": "kubafracek",
+    "role": "key corrected",
+    "note": "visual match against BnF fr. 3151 scans resolved copyist redrawings (S027=s, S001=par, L_tas=nauires, and major S*/C_* mappings); committed key_frozen_v1.tsv, deterministic control_test.py, and all 20 post-test edits to key.tsv; draft notes for No. 5 (decoded, not read)",
+    "date": "2026-12-21"
    }
   ]
  }

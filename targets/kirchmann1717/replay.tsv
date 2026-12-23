@@ -1,0 +1,482 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+0059R.4.1	192	{192}	#	no-value
+0059R.9.1	x217 24 67 x217 99 36	seussi	[r]eussi	marked
+0059R.9.5	54 x210 60	plr	p[a]r	marked
+0059R.14	139	{139}	#	no-value
+0060L.2.3	49 50 x216 19	oord	[n]ord	marked
+0060L.4.2	69 x213 101 42 x243 90 59	uoul{x243}ir	[vouloir]	marked
+0060L.5.2	85 50 x212 55 101 x204 100 24 x217	donquetes	[c]onquetes	marked
+0060L.6.2	10 x210 92 36 {?|x?} 79	alli{{?|x?}}z	[alliez]	marked
+0060L.16.2	x213 62 24 x210	osel	ose[r]	marked
+0060L.18.2	x205 49 94 x212 23 59 x213 x208 66	fonneroit	[d]onneroit	marked
+0060R.7	96 x200 36 90	paii	pai[s]	marked
+0060R.10.2	14 50 100 22	bote	[c]ote	marked
+0060R.13.2	41 50 93 44 23 62	lommes	[h]ommes	marked
+0060R.14.1	61 101 x211 99 x208 6 10 x212 17 22	sumsistance	[subsistance]	marked
+0060R.18.2	x203 22 x211 84 x204 47 100 22	demcente	de[s]cente	marked
+0060R.22.2	27 49 216 84 24 61	fo{216}ces	[forces]	marked
+0060R.26	x204 49 94 x212 86 59 49	eonnero	[d]onnero-	marked
+0061L.1.2	55 x216 24 x211 90 x204 59	qremier	[p]remier	marked
+0061L.8.2	44 x208 82 36	miai	[l]iai-	marked
+0061L.17.3	61 95 94 x266 22 98	son{x266}er	son[g]er	marked
+0061L.19.2	84 95 47 x202 68 x210 59 x200 94 84 24	conculrance	concu[r]rance	marked
+0061L.19.2	56	q	[qu]	marked
+0061L.20.2	96 x212 99 x217 24 61 62 x208 51 94	pnssession	p[o]ssession	marked
+0061R.4.2	41 206 68 24	lMr de Kniphausenue	[ligue]	marked
+0061R.11.2	81 64	zt	[e]t	marked
+0061R.13.2	x11	{x11}	#	no-value
+0061R.14.2	96 x204 93 70 x204 58	pemwer	[premier]	marked
+0061R.16.2	99 22 x212 100 36 x211 24 94 {64|61}	sentimen{{64|61}}	[sentimens]	marked
+0061R.16.4	99 {x211|x214|x219} 58	s{{x211|x214|x219}}r	[sur]	marked
+0061R.16.6	82 98 x208 84 40 86	aricle	[article]	marked
+0062L.9.1	69 x222 86	uye	u[n]e	marked
+0062L.18.2	47 x203 x218 58 24	ndtre	n[o]tre	marked
+0062R.8.2	x246 24	le B. Goertz de Suedee	[p?eeque]	marked
+0062R.9.2	{x200|x210|x260} 23 61	{{x200|x210|x260}}es	[les]	marked
+0062R.15.2	255	{255}	#	no-value
+0053L.3.2	45 x204 65 200	metla Reine [de Prusse	[mettre]	marked
+0053L.3.2	200 13 51 98 x205	la Reine [de Prusseborf	[dabord]	marked
+0053L.4.2	54 95 x219 60 96 10 {x21|x211} 23 x216	pourpa{{x21|x211}}er	[pourparler]	marked
+0053L.6.2	99 93 69 33 82 x208 100 49 36 64	smuhaitoit	s[o]uhaitoit	marked
+0053L.6.4	60 82 x202 18 50 45 93 {x203|x207|x209} 85 24 98	raccomm{{x203|x207|x209}}der	[raccommoder]	marked
+0053L.6.6	215 101	{215}u	[qu]	marked
+0053L.6.10	9 11 216 88 22 82 64	cha{216}geat	[chargeat]	marked
+0053L.6.12	20 x304	dpaix	[de]	marked
+0056R.1.2	{25|28} 50 60 100	{{25|28}}ort	[fort]	marked
+0056R.1.2	30 x219 65 23 86	gutee	[goutee]	marked
+0056R.4.2	x204 49	eo	e[n]	marked
+0056R.5.2	x216 82	ra	[l]a	marked
+0056R.5.4	46 50 100 61	nots	[nous]	marked
+0056R.6.2	53 69	pu	[q]u	marked
+0056R.6.4	48 49 x219 x213	nouo	nou[s]	marked
+0056R.6.6	96 x219 90 63 54 69	puispu	puis[q]u	marked
+0056R.6.8	22	e	[a]	marked
+0058L.1.1	x214 x212 85 60 23	pndre	[-pendre]	marked
+0058L.1.3	19 49 48 94 82	donna	donn[e]	marked
+0058L.1.5	x206 58 10 x212 20 94	grandn	grand[s]	marked
+0058L.1.5	45 95 x219 24 x211 86 47 x218 62	mouements	[mouuements]	marked
+0058L.1.7	97 69 x204 42 x215 101 22 x214	quelquep	[quelques]	marked
+0058L.6.1	85 x204 66 82 9 {24|84|~24} x216	detach{{24|84|~24}}r	[detacher]	marked
+0058L.6.3	x203	d	[du]	marked
+0058L.6.3	x218	t	[le_Czaar]	marked
+0058L.8.2	90 48 {31|34|?} x208 94 101 10 x218 90 49 46 99	in{{31|34|?}}inuations	[insinuations]	marked
+0068R.1.2	x200 86 18	aec	[avec]	marked
+0068R.2.2	86 66 216 24	et{216}e	[etre]	marked
+0068R.4.1	94 218 x216 86	nle Czaarre	[notre]	marked
+0068R.4.1	35 x212 100 24 x216 86 68	intereu	[interes]	marked
+0068R.4.3	94 95 x210 62	nols	no[u]s	marked
+0068R.4.3	51 x204 42 34 x206 22 58 10	oeligera	o[b]ligera	marked
+0068R.5.2	82 x224 24 68 x205 98	acheufr	acheu[e]r	marked
+0068R.5.6	210 12	{210}a	[la]	marked
+0068R.6.1	94 213 68 217	n{213}ula Moscovie	[nous]	marked
+0068R.6.3	62 50 x211 90 x204 99	somies	som[m]es	marked
+0068R.7.2	62 x208	si	[sil]	marked
+0068R.8.3	215 69 24	{215}ue	[que]	marked
+0068R.9.1	x217 82 17 202 49 44 x211 95 21 86 98	sacMr d'Ilgenommoder	[saccommoder]	marked
+0068R.9.3	{x211|x212|x214} 49 101 61	{{x211|x212|x214}}ous	[nous]	marked
+0068R.11.2	86 x218 x100	et{x100}	[etat]	marked
+0069L.1.2	x208 92 x210 36 x204 80	illiez	[alliez]	marked
+0069L.1.4	43 11 x212 {92|97} 67 204 59	man{{92|97}}ude Creutzr	[manquer]	marked
+0069L.1.6	98 86 x218 12 201 42 36 60	retales Ministres Pruss.lir	[retablir]	marked
+0069L.2.2	53 x216 22 62 x204 47 100 23 211 23 94 65	presente{211}ent	[presentement]	marked
+0069L.5.1	10 x208 12 212 100	aia{212}t	[aiant]	marked
+0069L.5.1	212 95 101 219 11 69	{212}oul'armee du Czaarau	[nouueau]	marked
+0069L.5.3	16 x213 59 98 {x204|x209} 61 53 95 x212 19 12 46 84 x204	corr{{x204|x209}}spondance	[correspondance]	marked
+0069L.5.5	23 x212 100 x216 86 x218 94 101	entretnu	[entretenu]	marked
+0069L.8.1	211 24	{211}e	[me]	marked
+0069L.8.1	101 36 212 100	ui{212}t	[uint]	marked
+0069L.8.3	64 17 213 x219	tc{213}u	[tout]	marked
+0069L.8.3	214 49 101 59	{214}our	[pour]	marked
+0069R.1.3	x210 82 x67 217 23 101 59 x213 90 100	la{x67}la Moscovieeuroit	[lasseuroit]	marked
+0069R.1.3	x219 94	un	[en]	marked
+0069R.1.5	218	le Czaar	[et]	marked
+0081L.1.2	x212 10 x208 66 58 86	naitre	[m]aitre	marked
+0081L.2.2	52 x216 22 x212 36 60	prenir	[prevenir]	marked
+0081L.7.1	x207 x213 44 93 x204 99	hommes	[s]ommes	marked
+0081L.7.3	10 40 36 x204 105	aliez	[alliez]	marked
+0081L.7.5	x215 22	qe	[de]	marked
+0081L.8.2	45 11 x208 58	mair	[mais]	marked
+0081R.1.2	44 464 x223	mArmisticez	[mal]	marked
+0081R.1.4	48 95 101 60 23	noure	no[t]re	marked
+0081R.1.6	86 x217 12 47 66	esant	e[t]ant	marked
+0081R.2.1	x200 40 92 x208 23 104	alliey	allie[z]	marked
+0081R.2.3	86 101	eu	[d]u	marked
+0083R.1.2	x211	m	[me]	marked
+0083R.2.4	96 60 49 x214 23	prope	[propre]	marked
+0083R.3.2	53 x204 59 x216 {50|58|x50} x212 48 23 61	perr{{50|58|x50}}nnes	[personnes]	marked
+0084L.1.1	46 22	ne	-[m]e	marked
+0084L.1.1	97 x219 96	qup	qu[i]	marked
+0084L.5.1	66 x204 94 36 59	tenir	[u]enir	marked
+0084L.5.3	85 x204 17 34	deci	d[i]ci	marked
+0084L.5.5	x217 49 x210 24 46 94 36 x218 x200 100 x208 x204 67 62	solennitatieus	solennitati[b]us	marked
+0084L.6.2	x216 23 6 x204 58 95 {x212|x202} 65	restero{{x212|x202}}t	[resteroient]	marked
+0084L.7.2	x214 29 92 x213 48 95 x208 61	pglonois	p[o]lonois	marked
+0084R.1.1	36 x216	ir	-[e]r	marked
+0084R.2.2	10 x212 84 x45 24 x212 94 86 99	anc{x45}ennes	[anciennes]	marked
+0084R.2.2	18 x213 69 100 x219 46 23 62	coutunes	coutu[m]es	marked
+0084R.4.2	x200 67 77	auy	au[x]	marked
+0084R.5.2	85 90 99 65 34 19 86 x212 100 62	distidents	dis[s]idents	marked
+0085L.1.2	96 92 100 x217	plts	pl[u]s	marked
+0085L.2.2	82 x216 42 x204 61	arles	ar[m]es	marked
+0085R.4.2	{x204|x214|~214} x204 94 x217 35 51 48	{{x204|x214|~214}}ension	[pension]	marked
+0085R.9.2	82 83 x217 50 40 30	absolg	[absolu-]	marked
+0086L.1.5	54 92 23 x212 x208 96 50 65 23 47 x218 90 x200 90 60 86 65	plenipotentiairet	plenipotentiaire[s]	marked
+0086L.3.4	86 x200 66 89 49 x210 x208 x215 101 24 62	eatholiques	[c]atholiques	marked
+0086R.1.2	x216 86 61	res	[l]es	marked
+0086R.1.2	x203 34 99 x217 90 83 24 x212 100 62	dissibents	dissi[d]ents	marked
+0086R.1.4	46 69 77	nuy	[l]uy	marked
+0086R.2.1	x5	S.E. le Feldm. Flemming	[V.E.]	marked
+0087L.1.2	85 36 x217 99 90 20 22 47 65 64	dissidentt	dissident[s]	marked
+0087L.4.2	85 {x204|x404}	d{{x204|x404}}	[de]	marked
+0087L.4.4	x218 22 85 x213 47 20 86 98	tedonder	[seconder]	marked
+0088R.2.1	40	l	[loelhoefel]	marked
+0088R.2.3	63 24 42 x200 x218 35 51 94	selation	[r]elation	marked
+0088R.3.2	17 86 60 x218 82 90 98	certair	[certain]	marked
+0091R.1.2	10 x205 26 12 x204 60 22	affaere	affa[i]re	marked
+0091R.2.2	30 86 47 x214	genp	gen[s]	marked
+0091R.2.4	46 10	na	[en]	marked
+0091R.2.6	75 68 90 x210 61	xuils	[q]uils	marked
+0091R.2.8	x402 95 x212 x205 24 19 86 x216 23 58	{x402}onfederer	[c]onfederer	marked
+0091R.3.2	46 {x213|x203} 62	n{{x213|x203}}s	[nos]	marked
+0092L.4.2	52 69	pu	[q]u-	marked
+0092R.2.2	87 x210 44 x211 86	flmme	[comme]	marked
+0092R.5.2	{x208|x218|~218} 49 x219 100	{{x208|x218|~218}}out	[tout]	marked
+0092R.6.1	68 x214 x219 99	upus	u[o]us	marked
+0094L.1.2	100 95 x218	tot	[tout]	marked
+0094L.1.4	60 22 60 x218 24	rerte	re[s]te	marked
+0094L.2.4	x205 82 x208 67	faiu	fai[t]	marked
+0094R.1.2	05 44 x211 24 59 17 x204	S.E. le Feldmarechal C. de Flemmingmmerce	[commerce]	marked
+0095L.3.2	82 x219 100 68 x216 61	auturs	[f]uturs	marked
+0096R.3.2	56 x200 84 90 x210 86 x211 86 47 100	qacilement	[f]acilement	marked
+0107R.1	70 36 66 x50 x31	wit{x50}{x31}	[withwort]	marked
+0109R.1	x227	S.E. le Feldm. Flemming	#	unread
+0110R.3.2	106	le Roy	[et]	marked
+0110R.3.4	x216 24 x202 20 x216 22	recdre	re[n]dre	marked
+0110R.3.4	x211 50 42	mol	mo[n]	marked
+0110R.4.1	47 x210 24	nle	[elle]	marked
+0110R.4.3	10 x214 84 69 94 22	apcune	a[u]cune	marked
+M1.1.2	86 {218|x218}	e{{218|x218}}	[et]	marked
+M1.1.4	{218|x218}	{{218|x218}}	[le_Czaar]	marked
+M1.2	{167|163|162}	{{167|163|162}}	[la_Cour_d'Hannovre]	marked
+M1.3	{9|x9}	{{9|x9}}	[le_Roy_d'Angleterre]	marked
+M1.4	{242|x242|x212}	{{242|x242|x212}}	[le_Czaar]	marked
+M1.5.2	68 {46|76}	u{{46|76}}	[un]	marked
+M1.5.2	94 x213 101 x219 82 69	nouuau	[nouueau]	marked
+M1.5.2	96 {216|x216} x204 64 23 103 {218|x218} 86	p{{216|x216}}etex{{218|x218}}e	[pretexte]	marked
+M1.5.2	85 {200|x200} 92 42 {37|32} 48 88 24 60	d{{200|x200}}ll{{37|32}}nger	[d'allonger]	marked
+M1.5.2	{217|x217}	{{217|x217}}	#	no-value
+M1.5.2	{x210|210} 22	{{x210|210}}e	[le]	marked
+M1.5.2	62 86 34 51 101 {x217|217}	seiou{{x217|217}}	[seiour]	marked
+M1.5.4	100 {216|x216} 49 68 54 22 61	t{{216|x216}}oupes	[troupes]	marked
+M1.5.6	82 42 {x210|210|218} 23 44 10 {206|x206} 47 24	al{{x210|210|218}}ema{{206|x206}}ne	[allemagne]	marked
+M1.7	{202|x202}	{{202|x202}}	[Mr_d'Ilgen]	marked
+M1.8.2	40 49 23 92 33 x213 86 25 23 {x210|210}	loelhoefe{{x210|210}}	[loelhoefel]	marked
+M1.10.2	101 36 86 47 21 {216|x216} 82	uiend{{216|x216}}a	[uiendra]	marked
+M1.11	x208 82 {x201|x204} 41 x213 47 62 91 35	ia{{x201|x204}}lonski	[iablonski]	marked
+M1.12	{227|x227}	{{227|x227}}	[S.E._le_Feldm._Flemming]	marked
+M1.14.2	84 {x219|219} 36 {200|x200} 69 x208 23	c{{x219|219}}i{{200|x200}}uie	[cuiauie]	marked
+M1.14.2	82 68 {221|x221}	au{{221|x221}}	[aux]	marked
+M1.14.2	21 86 53 x204 48 92	depenl	[depens]	marked
+M1.14.4	x214 82 {219|x219} 101 58 24 63	pa{{219|x219}}ures	[pauures]	marked
+M1.14.4	85 34 x217 61 {208|x208} 20 x204 x212 100 62	diss{{208|x208}}dents	[dissidents]	marked
+M1.14.6	22 67 {x204|204} 97 101 24	eu{{x204|204}}que	[eueque]	marked
+M1.15	8 10 52 82 {219|x219}	chapa{{219|x219}}	[chapau]	marked
+M1.15	59 {213|x213} 68 {x206|206} 23	r{{213|x213}}u{{x206|206}}e	[rouge]	marked
+M1.17	101 x213 36 {200|x200} 30 86 60	uoi{{200|x200}}ger	[uoiager]	marked
+M1.18.1	98 {204|x204} 68 23 47 {x208|208} 59	r{{204|x204}}uen{{x208|208}}r	[reuenir]	marked
+M1.18.1	{47|17} 82 {x210|x218} x207 {213|x213} 42 34 55 101 23	{{47|17}}a{{x210|x218}}h{{213|x213}}lique	[catholique]	marked
+M1.19	61 49 101 x219 86 58 10 {208|x208} 47 92 x218 24	souuera{{208|x208}}nlte	[souuerainete]	marked
+M1.26	44 82 36 86 {57|59}	maie{{57|59}}	[maier]	marked
+M1.29.2	x200 45 91 62	amks	[amis]	marked
+M1.30.2	{x203|x202} 86	{{x203|x202}}e	[de]	marked
+M1.32.2	x200 45 91 62	amks	[amis]	marked
+M2.1	{40|46} {x200|200} 30 {x212|212} 82 {61|62|67} 17	{{40|46}}{{x200|200}}g{{x212|212}}a{{61|62|67}}c	[lagnasc]	marked
+M2.2	99 8 101 92 86 47 13 {x219|219} 60 29	schulenb{{x219|219}}rg	[schulenburg]	marked
+M2.3	41 {x200|200} 30 46	l{{x200|200}}gn	[lagn]	marked
+M2.4.1	{212|x212} 86 47	{{212|x212}}en	[n'en]	marked
+M2.4.3	{217|x217} 50 68 99	{{217|x217}}ous	[sous]	marked
+M2.4.3	{210|x210} {x200|200}	{{210|x210}}{{x200|200}}	[la]	marked
+M2.4.3	17 95 44 93 x208 {61|62} {x217|217} 90 49 94	commi{{61|62}}{{x217|217}}ion	[commission]	marked
+M2.5	{26|86} 82 36 {216|x216} 22	{{26|86}}ai{{216|x216}}e	[faire]	marked
+M2.5	{217|x217} 9 {219|x219} {91|41} 24 {212|x212} 83 101 {216|x216} 29	{{217|x217}}ch{{219|x219}}{{91|41}}e{{212|x212}}bu{{216|x216}}g	[schulenburg]	marked
+M2.5	{x209|203|x203|209} 12 47 63	{{x209|203|x203|209}}ans	[dans]	marked
+M2.5	94 95 {218|x218} 98 22	no{{218|x218}}re	[notre]	marked
+M2.5	62 86 60 101 {x208|x218} {82|84|87|83} 23	seru{{x208|x218}}{{82|84|87|83}}e	[seruice]	marked
+M2.6.1	10	a	#	unread
+M2.6.3	67 24 101 {218|x218}	ueu{{218|x218}}	[ueut]	marked
+M2.6.3	67 86	ue	[se]	marked
+M2.6.3	19 {x204|204} x211 86 100 64 {56|58} 22	d{{x204|204}}mett{{56|58}}e	[demettre]	marked
+M2.6.3	99 24 {217|x217}	se{{217|x217}}	[ses]	marked
+M2.7	{212|x212} 51 67 62	{{212|x212}}ous	[nous]	marked
+M2.7	{216|x216} x204 100 {x203|203} 44 {x201|204|x204|201} 23 60 x208 95 {47|417} 99	{{216|x216}}et{{x203|203}}m{{x201|204|x204|201}}erio{{47|417}}s	[retomberions]	marked
+M2.8.2	48 x213 68 101 {x204|204} 41 {x210|210} 86 99	nouu{{x204|204}}l{{x210|210}}es	[nouuelles]	marked
+M2.8.2	13 {216|x216} 50 69 x208 x210 40 x204 58 36 22 62	b{{216|x216}}ouilleries	[brouilleries]	marked
+M2.9	25 x200 67 {218|x218} 24 {61|62}	fau{{218|x218}}e{{61|62}}	[fautes]	marked
+M2.10.1	x212 51 101 {217|x217}	nou{{217|x217}}	[nous]	marked
+M2.11	83 {x200|200} 66 82 34 41 x210 50 94 {61|62}	b{{x200|200}}taillon{{61|62}}	[bataillons]	marked
+M2.11	55 x219 11 59 {216|x216} 86 81	quar{{216|x216}}ez	[quarrez]	marked
+M3.1	{202|x202}	{{202|x202}}	[Mr_d'Ilgen]	marked
+M3.2	78 44 52 86 60 36 10 x210 34 7 22	ymperialiste	[imperialiste]	i/y
+M3.3	174	{174}	[la_Cour_de_Vienne]	marked
+M4.2	{223|x223}	{{223|x223}}	[le_Vice_Chancelier_Schaphiroff]	marked
+M4.6	{223|x223}	{{223|x223}}	[le_Vice_Chancelier_Schaphiroff]	marked
+M4.7	{223|x223}	{{223|x223}}	[le_Vice_Chancelier_Schaphiroff]	marked
+M4.9.1	55 {219|x219} 34	q{{219|x219}}i	[qui]	marked
+M4.9.1	64 x208 22 46 {203|x203} {216|x216} 49 35 24 48 100	tien{{203|x203}}{{216|x216}}oient	[tiendroient]	marked
+M4.9.3	{216|x216|x218} 101 76	{{216|x216|x218}}uy	[luy]	marked
+M4.10	{223|x223}	{{223|x223}}	[le_Vice_Chancelier_Schaphiroff]	marked
+M4.12	{220|x229}	{{220|x229}}	[Tolstoy]	marked
+M4.14	{9|x4}	{{9|x4}}	[le_Roy_d'Angleterre]	marked
+M4.15.2	9 10 98 36 {23|73}	chari{{23|73}}	[charie]	marked
+M4.15.2	53 82 {217|x217}	pa{{217|x217}}	[pas]	marked
+M4.16.1	313 {238|x238}	{313}{{238|x238}}	[le_Czaar]	marked
+M4.16.3	36 {200|x200} 61 61 90	i{{200|x200}}ssi	[aussi]	marked
+M4.16.3	{217|x217} 23 99	{{217|x217}}es	[ses]	marked
+M4.16.3	45 x204 61 {67|61} 59 86 63	mes{{67|61}}res	[mesures]	marked
+M4.17	{74|24} 82	{{74|24}}a	[m'a]	marked
+M4.17	{203|x203} 35 100	{{203|x203}}it	[dit]	marked
+M4.19.1	217 52 60 95 {201|x201|x204} 82 65 34 {10|50} 94	la Moscoviepro{{201|x201|x204}}ati{{10|50}}n	[l'aprobation]	marked
+M4.19.3	85	d	[de]	marked
+M4.19.3	24 20 {7|x7}	ed{{7|x7}}	[le_Baron_de_Manteuffel]	marked
+M4.20.1	311 90 {216|x216} 86 98	le Roi de Portugali{{216|x216}}er	[tirer]	marked
+M4.22	{223|x223}	{{223|x223}}	[le_Vice_Chancelier_Schaphiroff]	marked
+M4.23	42 82 88 {212|x212} 10 61 84	lag{{212|x212}}asc	[lagnasc]	marked
+M4.24	99 224 {101|107} 98 {210|x210} 22 94 13 x219 98 88	sle Pr. Mencikow{{101|107}}r{{210|x210}}enburg	[schulenburg]	marked
+M4.25.1	53 82 x203 36 25 90 22 98	padifier	[pacifier]	marked
+M4.25.1	40 x204 {61|67}	le{{61|67}}	[les]	marked
+M4.25.1	{218|x218} 98 {213|x213} 67 83 42 22 61	{{218|x218}}r{{213|x213}}ubles	[troubles]	marked
+M4.25.1	19 {x200|200} x212 99	d{{x200|200}}ns	[dans]	marked
+M4.25.3	47 50 {216|x216} 20	no{{216|x216}}d	[nord]	marked
+M4.26	{9|x4}	{{9|x4}}	[le_Roy_d'Angleterre]	marked
+M4.27.1	84 {216|x216} 23 {x203|x205} 90 100	c{{216|x216}}e{{x203|x205}}it	[credit]	marked
+M4.27.3	174	{174}	[la_Cour_de_Vienne]	marked
+M4.28	{302|x302|x362}	{{302|x302|x362}}	[Alliance]	marked
+M4.29.1	{61|67} 82 100 {218|x218} 10 8 x204 60	{{61|67}}at{{218|x218}}acher	[s'attacher]	marked
+M4.29.1	{82|87} 95 {216|x216} 65 23 44 86 47 {218|x218}	{{82|87}}o{{216|x216}}temen{{218|x218}}	[fortement]	marked
+M4.29.3	19 {4|11} 48 100 60 24 98	d{{4|11}}ntrer	[d'entrer]	marked
+M4.29.3	{217|x217} 86 99	{{217|x217}}es	[ses]	marked
+M4.29.3	68 {219|x219} 22 62	u{{219|x219}}es	[uues]	marked
+M4.31	{97|92} 68 77	{{97|92}}uy	[luy]	marked
+M4.31	96 x216 51 84 x219 86 58	procuer	[procurer]	marked
+M4.32.1	611 {x200|200} 106 {202|212|242|x202}	{611}{{x200|200}}le Roy{{202|212|242|x202}}	[auec]	marked
+M4.33.1	366	Marggr. d'Anspach	[uues]	marked
+M4.33.1	366	Marggr. d'Anspach	[de]	marked
+M4.33.1	366 {217|x217} 67 101 23	Marggr. d'Anspach{{217|x217}}uue	[la_France]	marked
+M4.33.3	86 30 {x200|x260} 98 20	eg{{x200|x260}}rd	[egard]	marked
+M4.34	{445|x445}	{{445|x445}}	[Breme_et_Verde]	marked
+M4.35	{280|x280}	{{280|x280}}	[la_Hollande]	marked
+M4.36.2	{x204|x304}	{{x204|x304}}	[paix]	marked
+M4.36.4	x212 49 {216|x216} 19	no{{216|x216}}d	[nord]	marked
+M4.37	{263|x263}	{{263|x263}}	[le_Roi_de_Danemarc]	marked
+M4.38	{9|x4}	{{9|x4}}	[le_Roy_d'Angleterre]	marked
+M4.39.1	{x204|204} 48	{{x204|204}}n	[en]	marked
+M4.39.1	82 98 {x201|x204} x208 100 60 24 99	ar{{x201|x204}}itres	[arbitres]	marked
+M4.39.1	82 {x219|219} 103	a{{x219|219}}x	[aux]	marked
+M4.39.3	10 {65|68} {x216|x218|x818} 59 22 62	a{{65|68}}{{x216|x218|x818}}res	[autres]	marked
+M4.39.3	{x200|200} 40 92 36 x204 81	{{x200|200}}lliez	[alliez]	marked
+M4.40	{218|x218} 10	{{218|x218}}a	[le_Czaar]	marked
+M4.40			[le_Roy]	added
+M4.40			[et]	added
+M4.40	{4|~4} 23 11 {218|x218} {199|194}	{{4|~4}}ea{{218|x218}}{{199|194}}	[le_Roi_de_Prusse]	marked
+M4.41.2	{263|x263}	{{263|x263}}	[le_Roi_de_Danemarc]	marked
+M4.41.2	x205 86 58 {x213|x212|x219} 48 66	fer{{x213|x212|x219}}nt	[feront]	marked
+M4.42.1	{469|x469}	{{469|x469}}	[Paix_particuliere]	marked
+M4.42.3	{238|x238}	{{238|x238}}	[la_Suede]	marked
+M4.43	82 13 10 {212|x212} 20 51 {42|47} 94 x204 98 95 48 64	aba{{212|x212}}do{{42|47}}neront	[abandonneront]	marked
+M4.44	x214 41 {x200|200} 46	pl{{x200|200}}n	[plan]	marked
+M4.45.1	95 {83|93} 41 {34|39} 88 23 60	o{{83|93}}l{{34|39}}ger	[obliger]	marked
+M4.45.1			[la_Suede]	added
+M4.45.1	50 {238|x238}	o{{238|x238}}	[et]	marked
+M4.45.1	106 {x208|208} {x204|204} {66|68} 31 {241|x241|x291}	le Roy{{x208|208}}{{x204|204}}{{66|68}}h{{241|x241|x291}}	[le_Roy_de_Prusse]	marked
+M4.46.1	{467|x467}	{{467|x467}}	[Paix]	marked
+M4.46.3	17 50 94 84 36 x218 90 49 x217 61	concitioss	[conditions]	marked
+M4.47	{217|x217} 23	{{217|x217}}e	[se]	marked
+M4.47	19 86 18 92 82 {216|x216} 10 48 100	decla{{216|x216}}ant	[declarant]	marked
+M4.47	50 68 101 x204 {90|98} 66 22 45 86 94 64	ouue{{90|98}}tement	[ouuertement]	marked
+M4.47	84 51 46	con	[contre]	marked
+M4.47			[le_Czaar]	added
+M4.47	28 {218|x218} 58 22	g{{218|x218}}re	[le_Roi_de_Prusse]	marked
+M4.47	31 {242|x242}	h{{242|x242}}	[et]	marked
+M4.47	{199|149} 86 {65|61} 20 {4|x4}	{{199|149}}e{{65|61}}d{{4|x4}}	[le_Roy_de_Pologne]	marked
+M4.48.1	25 50 x219 59 47 x208 61 99 82 {x212|x211} 100	fournissa{{x212|x211}}t	[fournissant]	marked
+M4.48.3	41 {x200|x260} {x206|x216|x2?6} 29 24 46 65	l{{x200|x260}}{{x206|x216|x2?6}}gent	[l'argent]	marked
+M4.48.3	68 {245|x245}	u{{245|x245}}	[le_Roy_de_Suede]	marked
+M4.48.5	21 {x204|204} 61	d{{x204|204}}s	[des]	marked
+M4.50.1	{199|149}	{{199|149}}	[le_Roi_de_Prusse]	marked
+M4.50.3	96 {216|x216} 36 94 17 23	p{{216|x216}}ince	[prince]	marked
+M4.51.2	{x208|208|268} 48 x202 50 {212|x212} 7 12 94 {218|x218} 86	{{x208|208|268}}nco{{212|x212}}stan{{218|x218}}e	[inconstante]	marked
+M4.52.1	{218|x218}	{{218|x218}}	[le_Czaar]	marked
+M4.53	{x200|200} 83 10 {x212|212} 19 x213 47 {212|112|122|x212} 86 81	{{x200|200}}ba{{x212|212}}don{{212|112|122|x212}}ez	[abandonnez]	marked
+M4.53	{x203|x263} 23	{{x203|x263}}e	[de]	marked
+M4.53	{210|216|x210} x204 101 98 62	{{210|216|x210}}eurs	[leurs]	marked
+M4.53	12 42 92 35 {22|24|27} 105	alli{{22|24|27}}z	[alliez]	marked
+M4.54.1	{54|51} 95 {216|x216} 64 86 58	{{54|51}}o{{216|x216}}ter	[porter]	marked
+M4.54.1	{94|99} x204 101 40	{{94|99}}eul	[seul]	marked
+M4.54.3	27 10 98 20 x200 67	fardau	[fardeau]	marked
+M4.54.5	{238|x238}	{{238|x238}}	[la_Suede]	marked
+M4.55.1	{301|x301} {242|x242} {106|206}	{{301|x301}}{{242|x242}}{{106|206}}	[le_Roy]	marked
+M4.55.3	{199|194} 96 99	{{199|194}}ps	[le_Roi_de_Prusse]	marked
+M4.55.3	{216|x216} 90 {67|69|62} x217 86 47 100	{{216|x216}}i{{67|69|62}}sent	[prissent]	marked
+M4.55.5	93 22 {x217|217} 68 60 86 x217	me{{x217|217}}ures	[mesures]	marked
+M4.55.5	x204 46 63 24 44 {x201|201|204} {40|46} 22	ensem{{x201|201|204}}{{40|46}}e	[ensemble]	marked
+M4.56.2	58 23 {x212|212} 21 {216|x216} 86	re{{x212|212}}d{{216|x216}}e	[rendre]	marked
+M4.56.2	{x211|24} {x200|200} 90 100 59 23	{{x211|24}}{{x200|200}}itre	[maitre]	marked
+M4.56.2	x203	d	[de]	marked
+M4.56.2			[la]	added
+M4.56.2	x204 88 {210|x210} 82 {483|x483}	eg{{210|x210}}a{{483|x483}}	[Negotiation]	marked
+M4.57.1	86 {x212|212} 66 x204 46 20 {x219|219}	e{{x212|212}}tend{{x219|219}}	[entendu]	marked
+M4.57.1	86 94 {218|x218} {x216|x218} 24	en{{218|x218}}{{x216|x218}}e	[entre]	marked
+M4.58.1	{218|x218} {x200|200}	{{218|x218}}{{x200|200}}	[la]	marked
+M4.58.1	{x200|200} {x219|219} 24 x202	{{x200|200}}{{x219|219}}ec	[auec]	marked
+M4.59	x214 69 36 99 {x217|217} x208 47 84 x204 63	puis{{x217|217}}inces	[puissances]	marked
+M4.60.2	{x210|x216|210|216} 12	{{x210|x216|210|216}}a	[la]	marked
+M4.60.2	19 x204 {217|x217} 61 101 63	de{{217|x217}}sus	[dessus]	marked
+0046R.1.2	82 {61|67} x208 {67|61}	a{{61|67}}i{{67|61}}	[auis]	marked
+0046R.2.1	{96|99} {x268|x208} 23 44 86	{{96|99}}{{x268|x208}}eme	[-sieme]	marked
+0046R.4.2	{47|42} {81|8|86}	{{47|42}}{{81|8|86}}	[le]	marked
+0046R.6.2	{61|67} 35 x217	{{61|67}}is	[uis]	marked
+0046R.6.4	{x216|x218} 90 23 98 61	{{x216|x218}}iers	[tiers]	marked
+0046R.7.1	{x203|x208|x209} 10 48 99	{{x203|x208|x209}}ans	[dans]	marked
+0046R.8	{?|~2?6}	{{?|~2?6}}	[le_B._de_Gortz]	marked
+0046R.9	{?|~339}	{{?|~339}}	[le_B._de_Gortz]	marked
+0046R.13.1	{210|218}	{{210|218}}	[le_Czaar]	marked
+0046R.14.2	19 90 99 52 {x213|x214}	disp{{x213|x214}}	[dispo-]	marked
+0046R.15.2	{57|87} 12 34 58 x204	{{57|87}}aire	[faire]	marked
+0046R.15.4	82 17 84 22 96 {x216|x218} 10 83 41 23 99	accep{{x216|x218}}ables	[acceptables]	marked
+0046R.17.2	21 50 {x211|x212} 46 x204 58	do{{x211|x212}}ner	[donner]	marked
+0046R.21	{x238|238}	{{x238|238}}	[le_Czaar]	marked
+0047L.1	37	k	#	unread
+0047L.2.2	67 22 {x219|x269} 34 {x200|x208} 40 22	ue{{x219|x269}}i{{x200|x208}}le	[ueuille]	marked
+0047L.6.1	x212 68 {82|87} x218 x208 {57|51} 94 61	nu{{82|87}}ti{{57|51}}ns	[-nuations]	marked
+0047L.6.1	9 {5|x5}	ch{{5|x5}}	[S.E._le_Feldm._Flemming]	marked
+0047L.6.1	96 10 {x210|x216}	pa{{x210|x216}}	[par]	marked
+0047L.6.3	x219 95	uo	[ou]	marked
+0047L.7.2	{90|98} 24 52 95 47 19 101	{{90|98}}epondu	[repondu]	marked
+0047L.8.1	{x211|x214} 12 59	{{x211|x214}}ar	[par]	marked
+0047L.10.2	19 {x204|x207} 60 x212 36 22 98 x204	d{{x204|x207}}rniere	[derniere]	marked
+0047L.10.4	{x245|x275}	{{x245|x275}}	[le_Roy_de_Suede]	marked
+0047L.11.2	19 {66|86} 18 41 82 58 12 64 35	d{{66|86}}clarati	[declarati-]	marked
+0047L.13.2	x214 60 51 44 {22|23} 66 100 {x219|x213} 90 64	prom{{22|23}}tt{{x219|x213}}it	[promettoit]	marked
+0047L.15.2	{?|~?} {x34|x311}	{{?|~?}}{{x34|x311}}	[Congres]	marked
+0047L.16.2	{468|460}	{{468|460}}	[Paix_generale]	marked
+0047L.17.2	17 59 x213 {36|38} 100	cro{{36|38}}t	[croit]	marked
+0047L.17.4	63 {?|x208}	s{{?|x208}}	[si]	marked
+0047L.18.1	{x303|x363} 98	{{x303|x363}}r	[Traitter]	marked
+0047L.18.3	82 27 87 12 34 59 {23|33}	affair{{23|33}}	[affaire]	marked
+0047L.19	{x214|x217} 68 84 x202 23 99	{{x214|x217}}ucces	[succes]	marked
+0047L.19	86 {65|68}	e{{65|68}}	[et]	marked
+0047L.24.2	{x211|x214} 40 101 {x214|x217}	{{x211|x214}}lu{{x214|x217}}	[plus]	marked
+0047L.25.2	{x200|x260}	{{x200|x260}}	[a]	marked
+0050R.0	{252|~xx}	{{252|~xx}}	[Goertz]	marked
+0050R.3.1	85 23 52 24 48 19 61 86	dependse	[dependre]	marked
+0050R.3.3	{x214|x213} x216 19 98 x204 63	{{x214|x213}}rdres	[ordres]	marked
+0050R.3.5	{x240|x246}	{{x240|x246}}	[le_B._Goertz_de_Suede]	marked
+0050R.6	{x101|x131}	{{x101|x131}}	#	no-value
+0050R.7	{x212|x252|~252}	{{x212|x252|~252}}	[Goertz]	marked
+0050R.9	{~?|~???}	{{~?|~???}}	[le_Roi_de_Suede]	marked
+0050R.10.1	x204 {x211|x217|x212}	e{{x211|x217|x212}}	[en]	marked
+0050R.11.2	41 {x254|x204} 61 52 98 36 66	l{{x254|x204}}sprit	[lesprit]	marked
+0050R.12.1	{279|239}	{{279|239}}	[le_Roi_de_Suede]	marked
+0050R.13.2	42 10 48 {19|4} 22 61 32 51 25 21 34 47 30	lan{{19|4}}eshofding	[landeshofding]	marked
+0050R.14.2	14 {63|67} 59 24 47 62 18 33 90 40 20	b{{63|67}}renschild	[burenschild]	marked
+0050R.14.4	{84|85} 23	{{84|85}}e	[de]	marked
+0050R.17	{x309|x339|x399|~339}	{{x309|x339|x399|~339}}	[Goertz]	marked
+0050R.18.1	{49|48} x213 69 x217	{{49|48}}ous	[nous]	marked
+0050R.18.1	x211 22 94 x200 29 86 50 x212 {61|67|69|6?}	menageon{{61|67|69|6?}}	[menageons]	marked
+0050R.18.1	46 95 {x216|x218} 98 x204	no{{x216|x218}}re	[notre]	marked
+0050R.19.1	{36|85|86|35} x204	{{36|85|86|35}}e	[ie]	marked
+0050R.19.3	67 {x212|x213} 90 61	u{{x212|x213}}is	[uois]	marked
+0050R.19.5	x212 34 x202 95 19 {x204|x207|x20?} 44 22	nicod{{x204|x207|x20?}}me	[nicodeme]	marked
+0050R.19.7	86 {x211|x212} 85 60 50 34 65	e{{x211|x212}}droit	[endroit]	marked
+0050R.20.1	82 {61|67}	a{{61|67}}	[au]	marked
+0051L.3	x204 48 x218 98 86 {66|96} x208 86 x212 100	entre{{66|96}}ient	[entretient]	marked
+0051L.3	{93|98} x200 30 94 34 25 90	{{93|98}}agnifi	[magnifi-]	marked
+0051L.4.1	43 23 46 {61|65}	men{{61|65}}	[-ment]	marked
+0051L.7.2	44 90 x204 68 {74|73|77}	mieu{{74|73|77}}	[mieux]	marked
+0051L.9	{92|97} 10 28 47 11 61 16	{{92|97}}agnasc	[lagnasc]	marked
+0051L.17	x252	{x252}	#	no-value
+0051R.1	40 82 29 46 x68 16	lagn{x68}c	[lagnasc]	marked
+0051R.2	{208|308|x308|x?|~???}	{{208|308|x308|x?|~???}}	#	no-value
+0051R.5.2	62 100 59	str	[sur]	marked
+0051R.6.2	{148|198}	{{148|198}}	[la_Cour_de_Prusse]	marked
+0051R.8	{252|x202|x252|x282}	{{252|x202|x252|x282}}	#	no-value
+0051R.9	92	l	[la_Suede]	marked
+0051R.9	24 {61|x68|62|60}	e{{61|x68|62|60}}	[et]	marked
+0051R.9	{248|?|x218|x248|298|x298} {501|51|x31|x?|321|301|x321} {104|x204|204} {66|x66} {85|88} {68|x60} {218|x218}	{{248|?|x218|x248|298|x298}}{{501|51|x31|x?|321|301|x321}}{{104|x204|204}}{{66|x66}}{{85|88}}{{68|x60}}{{218|x218}}	[le_Czaar]	marked
+0052R.1.2	{x214|x218} 82 99	{{x214|x218}}as	[pas]	marked
+0052R.1.4	x212 49 x216 58 86	norre	[notre]	marked
+0052R.1.6	{x214|x218} 95 68 100	{{x214|x218}}out	[tout]	marked
+0052R.1.8	82 69 23 86	auee	[auez]	marked
+0052R.1.8	26 10 x206 66	fagt	[fait]	marked
+0052R.2.2	56 {?|x376|x276} 22 37	q{{?|x376|x276}}ek	[secrete]	marked
+0052R.2.2	{204|x204} 48 64 x216 24	{{204|x204}}ntre	[entre]	marked
+0052R.2.4	x204 x216	er	[et]	marked
+0052R.3.2	{33|37} x200 101 86 46 83 24 x216 30	{{33|37}}auenberg	[hauenberg]	marked
+0052R.4.2	{x212|x412|x414|x214} 95 67 101 11 x219	{{x212|x412|x414|x214}}ouuau	[nouueau]	marked
+0052R.4.4	53 60 x204 44 90 {204|x204|264} 58	premi{{204|x204|264}}r	[premier]	marked
+0052R.4.6	x200 36 87 x214 100	aifpt	[aiant]	marked
+0052R.4.8	22	e	[ete]	marked
+0052R.4.8	x216 23	re	[de]	marked
+0052R.5.2	x214 49 101 59 216 95 35 64	pour{216}oit	[pourroit]	marked
+0052R.5.2	83 x208 23 {x202|x212}	bie{{x202|x212}}	[bien]	marked
+0052R.5.4	61 90	si	[s'il]	marked
+0052R.5.6	203 22 {56|86} 20 38	de Grumckaue{{56|86}}dk	[credit]	marked
+0063R.3.2	x218 68 24	tue	[que]	marked
+0063R.3.4	{186|86} x218	{{186|86}}t	[et]	marked
+0063R.3.4	{x211|x241}	{{x211|x241}}	[le_Roy_de_Prusse]	marked
+0063R.3.6	214 82 61	{214}as	[pas]	marked
+0063R.3.8	{28|25} x200 61 99 x204 47 100	{{28|25}}assent	[fassent]	marked
+0063R.4.2	96 213 68 x217 99 24 x216	p{213}usser	[pousser]	marked
+0063R.4.4	58 x204 7 22 66	restet	[rester]	marked
+0063R.4.4	x218 98 82 x212 {35|55|85} 69 x208 41 24 62	tran{{35|55|85}}uiles	[tranquiles]	marked
+0063R.5.2	53 {x204|x200} 62	p{{x204|x200}}s	[pas]	marked
+0063R.5.4	x204 103 84 210 68 62 x208 95 47	exc{210}usion	[exclusion]	marked
+0063R.5.6	99 34	si	[s'il]	marked
+0063R.5.8	{53|55} 101 12	{{53|55}}ua	[qu'a]	marked
+0063R.5.10	86 68 96 22 58	euper	[duper]	marked
+0063R.6.2	{x203|x200} 24 61 x202 86 x212 100 22 x217	{{x203|x200}}escentes	[descentes]	marked
+0063R.6.4	86 {x211|x212}	e{{x211|x212}}	[en]	marked
+0063R.6.6	55 68 22 40 210 23 62	quel{210}es	[qu'elles]	marked
+0063R.7.1	85 50 34 x219 24	doiue	[doiuent]	marked
+0063R.7.5	83 11 x206 12 66 x204 92 x210 22	bagatelle	[bagatelles]	marked
+0064L.2.2	{197|97} 68 x208 42	{{197|97}}uil	[qu'il]	marked
+0064L.2.2	10 100 x218 {83|82} {218|215} 69 {x207|x204} 60 82	att{{83|82}}{{218|215}}u{{x207|x204}}ra	[attaquera]	marked
+0064L.3.2	{x218|x215} 69 86 x210 18 x219 47	{{x218|x215}}uelcun	[quelcun]	marked
+0064L.4.1	217 200 213 94 100	la Moscoviela Reine [de Prusse{213}nt	[seront]	marked
+0064L.4.1	210 24 62	{210}es	[les]	marked
+0064L.4.1	214 58 x204 44 90 86 x216 62	{214}remiers	[premiers]	marked
+0064L.5.1	99 86 x216 51 {26|46} 65	sero{{26|46}}t	[seront]	marked
+0064L.5.1	203 86 13 200 58 55 x219 24 {29|79}	de Grumckauebla Reine [de Prusserque{{29|79}}	[debarquez]	marked
+0064L.5.3	41 x200 68 100 {x216|x226} 23	laut{{x216|x226}}e	[l'autre]	marked
+0064L.5.3	83 x213 66 22	bote	[cote]	marked
+0064L.5.5	52 95	po	[port]	marked
+0064L.5.5			[et]	added
+0064L.5.5	x216 86 66 59 x200 46 9 x204 58	retrancher	[retranchez]	marked
+0064L.5.5	82 x219 10 94 x218 12 88 x204 102 99 204 44 22 x212 66	auantagewsde Creutzment	[auantageusement]	marked
+0064L.6.2	x201 50 98 {x200|x203}	bor{{x200|x203}}	[bord]	marked
+0064L.6.4	x217 86 73 214 49 63 x204 98	sex{214}oser	[s'exposer]	marked
+0064L.6.6	16 95 211 14 10 {x211|x214|x219|x218}	co{211}ba{{x211|x214|x219|x218}}	[combat]	marked
+0064L.7.2	x217 67 83 99 36 {x215|x225} x212 18 22	subsi{{x215|x225}}nce	[subsistance]	marked
+0064L.7.4	x205 92 {x210|x213|x218} 100 64 22 61	fl{{x210|x213|x218}}ttes	[flottes]	marked
+0064L.7.4	x215 67	qu	[qui]	marked
+0064L.7.6	19 50	do	[dos]	marked
+0064L.7.8	22 x204 69 x208 {?|x?|x217|217} 86	eeui{{?|x?|x217|217}}e	[epuise]	marked
+0064L.8.1	26 82 x208 58	fair	[faire]	marked
+0064L.8.3	{65|85} 24	{{65|85}}e	[de]	marked
+0064L.8.3	x202 50 47 x217 86 56 x219 86 47 x202	consequenc	[consequence]	marked
+0064L.8.3	x82 101	{x82}u	[au]	marked
+0064L.9.1	48 50 100 216 24	not{216}e	[notre]	marked
+0064L.9.3	{x207|x204} 66	{{x207|x204}}t	[et]	marked
+0064L.9.5	x219 {58|59|?|57|51} 100 x216 23	u{{58|59|?|57|51}}tre	[uotre]	marked
+0080R.3.2	x216 82 96 {x214|x219} 49 98 64	rap{{x214|x219}}ort	[rapport]	marked
+0080R.3.4	{x210|x218} 11	{{x210|x218}}a	[la]	marked
+0080R.3.6	{x214|x219} 22	{{x214|x219}}e	[ne]	marked
+0080R.3.8	48 49 {101|1?1} 61	no{{101|1?1}}s	[nous]	marked
+0080R.8	66 {x208|x218} 58 24 98	t{{x208|x218}}rer	[tirer]	marked
+0080R.8	85 x212	dn	[du]	marked
+0080R.9.2	55 101 23 92 {x210|x216|x218} 86 99	quel{{x210|x216|x218}}es	[quelles]	marked
+0080R.9.2	17 x213 94 {x202|x203|x207} 36 66 {x208|x204|x202} 51 x212 61	con{{x202|x203|x207}}it{{x208|x204|x202}}ons	[conditions]	marked
+0080R.10.2	{x364|x304}	{{x364|x304}}	[paix]	marked
+0080R.13	{4|x4|x9}	{{4|x4|x9}}	[le_Roy_d'Angleterre]	marked
+0080R.14	x217 86 98 66	sert	#	unread

@@ -1,0 +1,192 @@
+{
+ "schema_version": 1,
+ "target": "corella1872",
+ "title": "D. Corella, San Luis Potosí, to the Minister of War: cipher telegram of 5 January 1872",
+ "documents": [
+  {
+   "id": "c",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional, Operaciones Militares, exp. XI/481.4/10846, PDF p. 25-26",
+   "date": "5 January 1872",
+   "year": 1872,
+   "country": "Mexico",
+   "route": "San Luis Potosí -> Mexico City",
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "places": {
+    "from": "San Luis Potosí",
+    "to": "Mexico City"
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of this telegram in the folder."
+   },
+   "length": {
+    "tokens": 307,
+    "distinct": 38,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10846.pdf (pages rendered at 150 dpi; Anthropic Claude, 22 Dec 2026)",
+    "corrections": 0,
+    "image_quality": "good",
+    "notes": "Signed D. Corella. One reader; not blind."
+   },
+   "read": "read in part"
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Numbers 1-29 for letters, consonants in reverse alphabetical order from 3, vowels placed apart (a twice); numbers above 29 for words or syllables. Clear words between.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "mixed",
+   "separation": "mixed"
+  },
+  "distinct_symbols": 38,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": false
+  },
+  "word_division": "partial",
+  "key_order": "unknown",
+  "notes": "Consonants z y x v t s r q p n m ll l h g f d c b at 3-26; vowels o 1, u 2, i 23, e 27, a 28 and 29. Code numbers 58-215 open."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No key, decipherment or edition of this telegram found.",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "William L. L. Williams V directed the work.",
+  "tools": [
+   "replay.py",
+   "control.py"
+  ],
+  "models": [
+   "claude-opus-5.5"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "The telegram transcribed from the PDF images.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "crib",
+   "technique": [
+    "crib testing"
+   ],
+   "what": "Between 'Ayer por la tarde y' and 'en la misma noche' twelve numbers fit contramarchó; the consonants then ran backwards in order, which gave the table.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "what": "control.py: key scores -2.631 against a mean of -4.999 and a best of -3.615 for 5,000 shuffles (z = 5.5).",
+   "result": "worked"
+  },
+  {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 283 tokens, 25 types, es-modern order 4: reading -2.159 per letter; random keys -7.269 (z 6.4); key annealed onto shuffled ciphertext best -3.567 (mean -3.744, z 16.3); annealer on the real text -3.011. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-22", "model": "es-modern", "file": "validation.tsv", "tokens": 283, "types": 25, "tokens_per_type": 11.32, "score": -2.159, "nulls": {"random keys": {"n": 200, "mean": -7.269, "sd": 0.795, "max": -5.338, "z": 6.4, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.744, "sd": 0.098, "max": -3.567, "z": 16.3, "p": 0.1429}}, "power": -3.011, "verdict": "pass", "notes": "claimed per-occurrence score -2.159; polyphony 0.0; 33 unread tokens left out; annealer on the real text from random keys reached -3.011"}, 
+  "method": "key recovered from ciphertext-only",
+  "class": "read in part",
+  "key": "recovered",
+  "method_basis": "No plaintext of this telegram was used: the key comes from a crib suggested by the clear words around the numbers and the order of the consonants.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "key_evidence": "Crib contramarchó; the letters fall in reverse alphabetical order; control z = 5.5.",
+  "fraction_read": 0.653,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "Strict count: a corrected letter, an extra number or an open code is a hole. 49 of 75 word places. docs/_replay.py: 49 of 52 words spelt in letters exact, 3 corrected; 23 code places (13 numbers) open.",
+  "verification": ["matched control", "historical consistency", "statistical test"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 11476: file, page and description.",
+    "date": "2026-12-21"
+   },
+   {
+    "who": "williamsv",
+    "role": "solution",
+    "note": "transcription, key, reading and translation, with Anthropic Claude",
+    "date": "2026-12-22"
+   }
+  ],
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "code numbers 58-215",
+    "blocker": "no-key-material",
+    "detail": "23 places, 13 numbers; the code list is not in the folder."
+   },
+   {
+    "item": "Gucione",
+    "blocker": "no-key-material",
+    "detail": "Probably a name; not identified."
+   },
+   {
+    "item": "corrected words",
+    "blocker": "no-key-material",
+    "detail": "The numbers on the page are wrong; the draft is not in the folder."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "c",
+    "label": "5 January 1872",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## c",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "es",
+    "cipher_markup": "**",
+    "cipher_words": 75,
+    "holes": 26,
+    "read_share": 0.653,
+    "summary": "A column sent toward Venado against the bands marches back at night; the infantry scouts lose their way, fire is exchanged, and 130 men run off in the confusion.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3163 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Connected Spanish report where the letter words follow from the key; 23 code places are open, so the links between some phrases are not certain."
+    }
+   }
+  ]
+ }
+}

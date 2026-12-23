@@ -1,0 +1,1 @@
+lead agent (reader L, Claude Opus 5.5), 20 Dec 2026 ~20:40 UTC; knows key v4 (built it); shapes only, no decode before the freeze. Gutter ends of 71L lines marked [lost] where a partial group shows. The cipher after 'a mi Hermano' on f. 70r (3 lines) is struck through by the writer and largely illegible; with its gutter-margin translation it is left out (cancelled).
