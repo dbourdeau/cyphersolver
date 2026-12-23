@@ -1,6 +1,6 @@
-# Notes on mina1922 (CEHM-Carso DCXXI.3.328.1, Catalogue #10742)
+# Notes on mina1922 (CEHM-Carso DCXXI.3.328.1, Catalogue #10742, and six later letters)
 
-Status: read (32 of 34 cipher words exact, `0.9412`, short-text floor `floor_used: true`; 180 of 182 signs exact, 2 marked slips).
+Status: read (199 of 208 cipher words over seven letters; six letters of 1922 to 1924 were added on 23 Dec 2026, see [ariza_letters](ariza_letters/NOTES.md)). For DCXXI.3.328.1: 32 of 34 cipher words exact (`0.9412`, short-text floor `floor_used: true`; 180 of 182 signs exact, 2 marked slips).
 
 ## Overview and cipher structure
 Two-page typewritten report in Spanish from José Mina (alias of Pablo Ariza) in Mexico City to R. W. Greer (alias of General Félix Díaz) in New Orleans, dated 16 January 1922. Fifteen hyphenated homophonic cipher spans (182 cipher tokens, 31 distinct symbols) conceal personal names, ranks, organizations, and operational details of the planned Felicista uprising.
@@ -23,15 +23,25 @@ The recovered key follows a zero-free-parameter algebraic construction:
 - **Crisóforo Ocampo** (`L13`): prominent Felicista general active in Guerrero.
 - **Enríquez de Rivera** (`L15`): collaborator commended for his work.
 
+## Six more letters of the same writer (added 23 Dec 2026)
+Pablo Ariza, as "Juan Espinosa", to Félix Díaz, 16 November 1922 to 2 June 1924: 167 of 174 cipher words clean. Transcription, key, readings, English and checks are in [ariza_letters/](ariza_letters/NOTES.md). They use the key above, found by agp1p7, and add B=D, D=B and C=C. Contributed by Brice Dudout with Claude agents (#3299).
+
 ## Transcription doubts
+- `B` (DCXXI.8.781.1, p1.09, before E-2-33-15) - read: `damas`, counted as a hole; checked: image, decode, transcription; overtyped, one copy has B, the other D
+- `D` (DCXXI.10.1026.2, p1.05, third sign) - read: `gobierno`; checked: image, decode, transcription; two letters typed one over the other, outline D; open in the second copy; the period note in the margin has only "G de Sinaloa". Counted as read. If it is a hole, that letter has 3 holes in 24 words and is read in part
 - `1` (`L13`, between `Crisoforo` and `Ocampo`, yielding `crisoforonocampo`) - read: `Crisóforo [O]campo` (extra `1` = `n` may be a middle initial `N.` rather than a slip); checked: image (`p2_spans_L11_L15.jpg`), decode.
 - `...-18-A-8-E-y` (L01 end, zoomed crop p1_spans_L01_L03.jpg (removed 21 Dec 2026: CEHM reserves all rights; reopen the scan)) - read: `Manuel Ferrer Vega` + clear `y`; checked: image, decode; trailing lowercase `y` is the Spanish conjunction *y* ('and'), confirmed by `L08` repeating the identical 16-token name without `-y`.
 - `3-33-05-17-I-16-33` (L05, zoomed crop p1_spans_L04_L05.jpg (removed 21 Dec 2026: CEHM reserves all rights; reopen the scan)) - read: `la Junta`; checked: image, decode; fifth token uses typewriter uppercase `I` for digit `1` (vs. `L04` `3-33-05-17-1-16-33`), recorded in `key.tsv` as `I -> n`.
 - `ca[t]olicos` (L12, zoomed crop p2_spans_L11_L15.jpg (removed 21 Dec 2026: CEHM reserves all rights; reopen the scan)) - read: `ca[t]olicos`; checked: image, decode; mechanical output is `cauolicos` (`17 = u` for adjacent `16 = t`), marked explicitly as a 1-digit enciphering slip.
 - `Crisoforo [O]campo` (L13, zoomed crop p2_spans_L11_L15.jpg (removed 21 Dec 2026: CEHM reserves all rights; reopen the scan)) - read: `Crisoforo [O]campo`; checked: image, decode; mechanical output is `crisoforonocampo` with one stray `1` (`n`) token before `Ocampo`, marked explicitly.
 
+## Remaining gaps
+- L12 ca[t]olicos and L13 Crisoforo [O]campo (DCXXI.3.328.1) - blocker: illegible; one enciphering slip each
+- Silva, Antonio, Panuncio, Agustín, Gral twice (six letters) - blocker: no-key-material; the typist's slips, a sign missing or wrong in the cipher itself
+- damas (DCXXI.8.781.1, p1.09) - blocker: illegible; the first sign is overtyped
+
 ## Escalation
-- [ ] siblings: other Mina/Ariza letters in DCXXI not yet searched; DCXXI.3.244.1 and 3.250.2 are Argumedo's letters, read with Narváez's table in targets/argumedo1921.
+- [ ] siblings: six letters added on 23 Dec 2026. Nine more in the same alphabet, named in `research/hunt_2026-12-21/cehm/held.json`, are not read here: DCXXI.3.256.2, 3.298.1, 4.360.2, 4.376.2, 4.420.2, 5.431.2, 5.439.2, 5.470.2, 5.481.1; DCXXI.3.244.1 and 3.250.2 are Argumedo's letters, read with Narváez's table in targets/argumedo1921.
 - [x] clear-pages: inspected both full high-resolution CEHM-Carso pages (`DCXXI.3.328.1.0001.jpg` and `.0002.jpg`); clear Spanish text frames all 15 embedded cipher spans, with no archival decipherment on either page
 - [x] known-keys: checked all Mexican Revolutionary numeric/alphanumeric keys in `targets/` and Narváez (2015); confirmed this 1922 four-block algebraic homophonic table (`33..37`, `9..1`, `11..22`, `04..09`, plus `E/A/Z/W/V`) is a new key (`first_break: true`)
 - [x] print: checked CEHM catalogue metadata, Narváez (2015), DECODE, HCPortal, Cryptiana, and `cyphersolver` history; no prior decipherment of `DCXXI.3.328.1` exists

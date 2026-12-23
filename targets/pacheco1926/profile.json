@@ -1,0 +1,177 @@
+{
+ "schema_version": 1,
+ "target": "pacheco1926",
+ "title": "A letter ascribed to Enrique Pacheco Toledo, to Félix Díaz, 14 November 1926 (CEHM-Carso DCXXI.13.1296.2): letters exchanged in pairs; decoded, not read",
+ "documents": [
+  {
+   "id": "DCXXI.13.1296.2",
+   "read": "not read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.13.1296.2",
+   "date": "14 November 1926",
+   "year": 1926,
+   "country": "Mexico",
+   "route": "[Enrique Pacheco Toledo] -> Félix Díaz",
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": true,
+    "source": "The CEHM record summarises the letter and names some of the people in square brackets."
+   },
+   "length": {
+    "tokens": 283,
+    "distinct": 20,
+    "unit": "letters",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/13/1296/2/DCXXI.13.1296.2.0001.jpg",
+    "image_quality": "good",
+    "notes": "Copied by an agent without the key, and page 3 also by the main agent: 78 of 78 signs agree."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "symbol_kind": "letters",
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "none",
+  "summary": "Letters exchanged in pairs: A-R, B-U, C-X, E-M, G-Z, I-T, L-W, O-S; the others stay.",
+  "diacritics": {
+   "used": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "distinct_symbols": 20
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "found": "before attempt",
+   "used": true,
+   "where": "The CEHM records summarise the letters and name some of the people in square brackets. No published reading found on 23 Dec 2026; no record in the public DECODE list, nothing on the Cryptiana index and unsolved page. HCPortal and Narváez's book of 2019 were not checked."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Brice Dudout asked for the work. No person has checked the transcription or the reading.",
+  "tools": [
+   "Python scripts in this folder"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6), agents run by Brice Dudout"
+  ],
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference",
+    "repeat/pattern analysis"
+   ],
+   "what": "DCXXI.13.1296.2: eight pairs of letters found from pages 1 and 2.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "prediction",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "DCXXI.13.1296.2: key hashed before page 3 was downloaded, then applied once to 78 signs: -3.297 per letter triple against -4.160 for the best of 1,000 shuffled keys, but only 9 of 13 words clean, under the bar of 0.80. Test failed.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "not solved",
+  "method_basis": "Proposed key. The held-out test failed on the word count.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "matched control"
+  ],
+  "validation": {
+   "date": "2026-12-23",
+   "verdict": "weak",
+   "notes": "Above the controls, under the word bar. See verification/README.md."
+  },
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "The shelfmarks are in research/latam_mexico/cehm_hits.json (commit bcb9a67c326): DCXXI.13.1296.2 l. 3195. Not in the catalogue (entry 1445 lists other letters of the fonds) nor in research/leads.json.",
+    "date": "2026-10-28"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "The cipher runs of the letter, with a proposed key that is not validated. With Claude agents (Opus 5.6).",
+    "date": "2026-12-23"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Last word of p2.10",
+    "blocker": "workable",
+    "detail": "Key output eotaohefftel."
+   },
+   {
+    "item": "11 other words",
+    "blocker": "no-key-material",
+    "detail": "They look like the typist's slips (gonzaleg, robleo, caoa, proclaea, hberta)."
+   }
+  ],
+  "fraction_read": 0.778,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "42 clean cipher words of 54 (scripts/decrypt.py)",
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "DCXXI.13.1296.2",
+    "label": "DCXXI.13.1296.2, 14 November 1926",
+    "transcription": "transcription.txt",
+    "decryption": "texts/DCXXI.13.1296.2_decryption.txt",
+    "reading": "texts/DCXXI.13.1296.2_reading.md",
+    "translation": "texts/DCXXI.13.1296.2_translation.md",
+    "language": "es",
+    "state": "decoded, not read",
+    "read_share": 0.778,
+    "cipher_words": 54,
+    "holes": 12,
+    "cipher_markup": "⟦⟧",
+    "summary": "Almazán, a secret society, Maytorena, General Díaz, Estrada, General F. González, Robles Domínguez, a proclamation, the White House, an alliance with De la Huerta.",
+    "note": "No reading_review: it is for the reviewer."
+   }
+  ],
+  "notes": "No image in the repository. The scans are linked."
+ }
+}
