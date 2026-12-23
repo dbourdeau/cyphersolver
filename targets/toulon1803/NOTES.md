@@ -237,7 +237,18 @@ On code-group tokens (`decryption.txt`, `validation.tsv`), **`27` of `67` active
 
 **State: still decoded, not read.** Sure groups go from 27 to **34 of 67** (31 of 63 word slots, 0.492); 9 probable, 24 open. The counts above this section describe 29 Nov 2026 and are left as they were; `decode_r2034.py` and `verify_item34313.py` reproduce that earlier stage.
 
-Material: six dispatches of Hogendorp's legation in NA 2.01.08 inv. 318 that `stpetersburg_alignments.tsv` does not use, each followed by the Ministry's decipherment: nos. 21, 27, 35 and 39 (1803), April 1804, September 1804. Viewer numbers: cipher 0413-0416, 0429-0430, 0453-0454, 0465-0466, 0528, 0594; clear 0414-0416, 0430-0431, 0454-0455, 0466-0467, 0529-0530, 0595. Files in `pairs_2026-12-23/` (notes there in French). The key is Croiset's item 34313 as rebuilt on 29 Nov 2026 (work brought by @tttzqw); it is unchanged, and the new values are in `key_additions_2026-12-23.tsv`.
+Material: six dispatches of Hogendorp's legation in NA 2.01.08 inv. 318 that `stpetersburg_alignments.tsv` does not use, each followed by the Ministry's decipherment: nos. 21, 27, 35 and 39 (1803), April 1804, September 1804. Scan numbers: see the table below. Files in `pairs_2026-12-23/` (notes there in French). The key is Croiset's item 34313 as rebuilt on 29 Nov 2026 (work brought by @tttzqw); it is unchanged, and the new values are in `key_additions_2026-12-23.tsv`.
+
+Scans of inv. 318 (viewer number; L and R are the left and right halves of the double page):
+
+| Dispatch | Cipher | Clear |
+| --- | --- | --- |
+| no. 21, 19 Aug 1803 | 0413 R, 0414 L, 0416 R | 0414 R, 0415, 0416 L |
+| no. 27, 27 Sept 1803 | 0429 R, 0430 L | 0430 R, 0431 L |
+| no. 35, 25 Oct 1803 | 0453 R, 0454 L | 0454 R, 0455 L |
+| no. 39, 15 Nov 1803 | 0465 R, 0466 L | 0466 R, 0467 L |
+| April 1804 | 0528 R | 0529, 0530 |
+| no. 81, Sept 1804 | 0594 R | 0595 |
 
 1. **Two readers.** Cipher and clear were each transcribed twice from the images, the second time by an agent that had not seen the first. The two cipher readings agree on 83 to 96% of groups; a group counts only where both agree. The two clear readings differ in 23 places, nearly all spelling (`clairs/` and `clairsB_*.txt`).
 2. **Same code?** The published key alone, in word order, against 1,000 shuffled keys: z = 33.9 (no. 21), 17.2 (27), 23.8 (35), 29.8 (39), 20.7 (April 1804), 17.3 (Sept 1804), p = 0.001 each. The 1804 dispatches still use this code.
@@ -247,7 +258,16 @@ Material: six dispatches of Hogendorp's legation in NA 2.01.08 inv. 318 that `st
 
 After the test no. 39 joined the other pairs and gave the untested STAGE2 values. Eight earlier values were not confirmed at that point and are marked CONFLICT.
 
-Not done: the images are 1,000 pixels wide per double page, no larger ones were used; W. Buys's dispatch of April 1803 (clear text in French) was not read; inv. 318 was not searched in full for other cipher pages; no edition was searched for these six dispatches, and nothing is claimed about their being known.
+**Correction after review (23 Dec 2026, PR #3399).** Our two copies of the cipher were both made from images 1,000 pixels wide per double page. The archive gives these scans at 5,000 pixels. The maintainers compared parts of nos. 21 and 27 with the large scans (0413, 0416, 0430): **where our two copies agree, 21 of 377 groups are different on the image** (5.6%). Agreement between the two copies is therefore not enough: both can make the same mistake.
+
+- The seven values used for R2034 (`394`, `526^`, `670`, `194^`, `58`, `751~`, `324=`) were each seen by the maintainers on the large scans and are right. They are the only ones still marked SURE in `key_additions_2026-12-23.tsv`. All the others are marked "not checked on the large scans"; the tier they had before is kept in the column `tier_first_test`.
+- Three codes are corrected in that file from the maintainers' reading: `808^` (nog) is `308^` on scan 0430, which the key of 29 Nov 2026 already has as *noch*; `836=` (heb) is `836~` and `85` (nota) is `85^`, both on scan 0413. We looked again at our own 1,000-pixel images: the first figure of `308^` can be read as a 3 there; the marks over `836` and `85` are too small to decide. We have not seen the large scans ourselves.
+- The files in `pairs_2026-12-23/` are unchanged and still hold the uncorrected codes: they are the record of the first test. The 170 values and the score of 23 of 27 on no. 39 belong to that record. The test was not run again.
+- The maintainers did not check nos. 35 and 39 or the two dispatches of 1804 on the images. The six dispatches have not been copied again from the large scans.
+
+R2034 stays at 34 of 67 groups.
+
+Not done: the cipher was not copied from the large scans (see the correction above); W. Buys's dispatch of April 1803 (clear text in French) was not read; inv. 318 was not searched in full for other cipher pages; no edition was searched for these six dispatches, and nothing is claimed about their being known.
 
 Prior art checked 23 Dec 2026: DECODE's public list (search "Hogendorp") shows R2034 and R1942 as non-decrypted; no open pull request touches this folder; `na_hits.jsonl` has no line for 2.01.08 inv. 318 or 1.02.13 inv. 208 (line 4108 is 1.02.13 inv. 226).
 
