@@ -1,0 +1,3 @@
+# Translation: Polish General Staff (NDWP Division II) to Lt. Michalski at Polish Military Mission in Sevastopol, 24 June 1920: Kod St I cipher telegram 26473 (Sz. No. 26306/II) on liaison channels and Bolshevik troop transfers to the Crimean and Polish fronts (CAW-WBH I.301.8.640/4 p. 47, catalogue 7027)
+
+[Reply to] 19 June no. [...]. Sending a [...] to [...] is inadvisable. [Liaison] via [...] is sufficient. Intelligence [regarding] the transfer of Bolshevik forces to the Crimean front [is being] provided. In view of [...] urgent Bolshevik [...] operations on the Polish front, transfers from here are not [...].

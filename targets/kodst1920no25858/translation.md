@@ -1,0 +1,3 @@
+# Translation: Polish General Staff (NDWP Division II) to Lt. Michalski at Polish Military Mission in Sevastopol, 24 June 1920: Kod St I cipher telegram 25858 (Sz. No. 26305/II) urging Gen. Wrangel's government to seek Romanian transit permission for Gen. Bredow's troops (CAW-WBH I.301.8.640/4 p. 46, catalogue 7026)
+
+In view of the [initiation] by the Supreme Command of representations with the Romanian government aimed at [obtain]ing [permiss]ion for the transit across Romanian territory of General Bredow's detachments to Crimea, you are instructed to [induce] Wrangel's government to initiate on its own part corresponding representations with the Romanian government.

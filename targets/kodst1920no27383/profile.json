@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "target": "kodst1920no27383",
+  "title": "Polish General Staff (NDWP Division II) to Military Attaché in Riga, 3 July 1920: three-key Kod St I cipher telegram 27383 (Sz. No. 27745/II) on Col. Hartman's inquiry into Latvian military action in case of a Bolshevik offensive (CAW-WBH I.301.8.640/4 p. 73, catalogue 7059)",
+  "documents": [
+    {
+      "id": "cat7059",
+      "read": "read in part",
+      "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 4, PDF p. 73 (Sz. No. 27745/II, disp. 27383)",
+      "date": "1920-07-03",
+      "year": 1920,
+      "country": "Poland",
+      "route": "Warsaw -> Riga",
+      "places": {
+        "from": "Warsaw",
+        "to": "Riga"
+      },
+      "language": "Polish",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 180,
+        "distinct": 172,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703135132id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_4.pdf#page=73",
+        "image_quality": "good",
+        "notes": "Transcribed from high-resolution archival PDF renders of Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 4, PDF p. 73 (Sz. No. 27745/II, disp. 27383), archived locally in crops/witness_p01.jpg. Lowercase typewriter o and l for digits 0 and 1 normalized to ASCII digits."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "code"
+    ],
+    "summary": "Polish General Staff Kod St I 4-digit syllabic/lexical code (targets/kodst1920) superenciphered by per-sheet 10-digit monoalphabetic substitution (Part 1 (indicator 6147): 0-9 -> 9871524360 (fit score 87.01, margin 85.99), Part 2 (switch 2222): 0-9 -> 3895172604 (fit score 105.81, margin 115.01), Part 3 (switch 5555): 0-9 -> 1429375680 (fit score 69.27, margin 91.12)) and transmitted directly in 180 four-digit rzymdwa groups (177 four-digit code units after indicator/switch groups).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Base repository codebook table in targets/kodst1920/key.tsv"
+  },
+  "solution": [
+    {
+      "date": "2026-12-23",
+      "kind": "transcription",
+      "what": "Transcribed 180 four-digit rzymdwa groups and clear preamble/footer from Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 4, PDF p. 73 (Sz. No. 27745/II, disp. 27383).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "solver",
+      "what": "Recovered per-segment 10! digit-layer substitution (Part 1 (indicator 6147): 0-9 -> 9871524360 (fit score 87.01, margin 85.99), Part 2 (switch 2222): 0-9 -> 3895172604 (fit score 105.81, margin 115.01), Part 3 (switch 5555): 0-9 -> 1429375680 (fit score 69.27, margin 91.12)) ciphertext-only against Kod St I frame vocabulary.",
+      "result": "worked",
+      "technique": [
+        "exhaustive search",
+        "statistical test"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "sibling key",
+      "what": "Decoded 177 four-digit frame units with confirmed Grade A/B entries of targets/kodst1920/key.tsv, reproducing 78 exact words (60.94% including all open-code and Grade-C holes; 78/90 = 86.7% on valued words, 0.0% unmarked).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "control",
+      "what": "Two 5,000-trial random permutation controls against disjoint Polish lexicon lang/lexicons/pl.json.gz: random 10-digit key permutation (z = 12.42, 0/5000 exceedances) and digit-stream shuffle (z = 12.90, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "No contemporary decipherment or outgoing draft found on or with the CAW-WBH cipher sheet; digit permutation recovered ciphertext-only and read via repository Kod St I table."
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 23 Dec 2026: transcribed 180 four-digit groups from Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 4, PDF p. 73 (Sz. No. 27745/II, disp. 27383), recovered 10! digit substitution (Part 1 (indicator 6147): 0-9 -> 9871524360 (fit score 87.01, margin 85.99), Part 2 (switch 2222): 0-9 -> 3895172604 (fit score 105.81, margin 115.01), Part 3 (switch 5555): 0-9 -> 1429375680 (fit score 69.27, margin 91.12)), aligned 177 four-digit Kod St I units, established Polish reading and English translation, and verified with two 5,000-trial controls."
+    ],
+    "first_date": "2026-12-23",
+    "last_date": "2026-12-23"
+  },
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "method": "read with known key",
+    "method_basis": "Recovered per-sheet 10-digit substitution (Part 1 (indicator 6147): 0-9 -> 9871524360 (fit score 87.01, margin 85.99), Part 2 (switch 2222): 0-9 -> 3895172604 (fit score 105.81, margin 115.01), Part 3 (switch 5555): 0-9 -> 1429375680 (fit score 69.27, margin 91.12)) over 180 four-digit groups (177 four-digit code units) and applied confirmed Grade A/B entries of targets/kodst1920/key.tsv, yielding 78 exact words out of 128 total words including all open-code and Grade-C holes (60.94%; 78/90 = 86.7% on valued words, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-23",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (78/90 valued words exact = 86.7%, 50 total holes including 38 open-code spans, 0.0% unmarked, reproduces), docs/_check_reading.py, and two 5,000-trial disjoint Polish lexicon controls in control.py (z = 12.42 / 12.90, 0/5000 exceedances)."
+    },
+    "fraction_read": 0.609375,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured via docs/_replay.py over reading.md against confirmed Grade A/B units in key.tsv, honestly deducting both marked Grade-C/inflected words (12) and all unread/open-code [...] holes (38): 78 of 128 total cipher words exact (60.94%), 0 unmarked.",
+    "texts": [
+      {
+        "doc": "cat7059",
+        "label": "Polish General Staff (NDWP Division II) to Military Attaché in Riga, 3 July 1920: three-key Kod St I cipher telegram 27383 (Sz. No. 27745/II) on Col. Hartman's inquiry into Latvian military action in case of a Bolshevik offensive (CAW-WBH I.301.8.640/4 p. 73, catalogue 7059)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Polish",
+        "state": "read in part",
+        "read_share": 0.609375,
+        "cipher_words": 128,
+        "holes": 50,
+        "summary": "Three-part Kod St I dispatch 27383 (Sz. No. 27745/II, switching digit permutation at markers 2222 and 5555) to the Polish Military Attaché in Riga reporting that Col. Hartman is sending a courier to ascertain the Latvian military stance in the event of a Bolshevik offensive, outlining Warsaw staff talks should Latvia agree to joint action, and emphasizing the shared danger to Poland and Latvia from the Bolshevik concentration on the eve of the July offensive."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "50 bracketed or open hole(s) (38 unvalued/Grade-C Kod St I code spans [...] and 12 inflectionally completed or Grade-C word forms)",
+        "blocker": "no-key-material",
+        "detail": "Original 1919-1920 Polish General Staff Kod St I codebook is not known to survive; unvalued 4-digit units and Grade-C/disputed entries from targets/kodst1920/key.tsv remain conservatively bracketed."
+      }
+    ],
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-11",
+        "note": "Base Kod St I 4-digit frame vocabulary and codebook reconstruction in targets/kodst1920/key.tsv"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "key or decipherment used",
+        "date": "1920",
+        "note": "Polish General Staff (Oddział II) Cipher Bureau archival scans and draft corpus (Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 4, PDF p. 73 (Sz. No. 27745/II, disp. 27383))"
+      },
+      {
+        "who": "dokumenty-materialy-1964",
+        "role": "key or decipherment used",
+        "date": "1964",
+        "note": "Printed Polish text of telegram 6442 anchoring initial Kod St I table values"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #7059"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-23",
+        "note": "Transcribed 180 four-digit groups from Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 4, PDF p. 73 (Sz. No. 27745/II, disp. 27383), recovered per-sheet 10! digit substitution (Part 1 (indicator 6147): 0-9 -> 9871524360 (fit score 87.01, margin 85.99), Part 2 (switch 2222): 0-9 -> 3895172604 (fit score 105.81, margin 115.01), Part 3 (switch 5555): 0-9 -> 1429375680 (fit score 69.27, margin 91.12)), decoded 177 Kod St I units (78/128 exact words = 60.94%), established Polish reading and English translation, and verified via replay.py and two 5,000-trial disjoint Polish lexicon controls (with AI assistance (Gemini))"
+      }
+    ]
+  }
+}
