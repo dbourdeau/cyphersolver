@@ -1,8 +1,8 @@
 # Word-by-word count of the cipher words in Karl XII to Magnus Stenbock, Bender 18 June 1712 (237 + 238V + 239H + P.S. 241)
-# Checked against Riksregistraturet SE/RA/1112.1/B/657 (IIIF A0039152, images 341-342) using key_bender1712.tsv (zero circularity).
-# Clear words of the letter omitted. R = read from non-circular key; H = hole (unvalued code or clerk slip on Copy 1).
-# Update 22 Dec 2026: 19 holes resolved from direct Riksarkivet scan inspection of 1712/1714 period glosses, register readings (hafwa, Wåhras, lända, således), and sibling key stenbock1713 (221, 456, 493); 531+183 merged into fallet, 890+272 merged into således, and closing nulls 2031-14-27 after Pommern excluded as non-word.
-# Total (Copy 1 strictly): 207 read of 217 cipher words (95.4%), 10 holes. Copy 2 (246) supplies omitted 99 (bä) in bäst (208/217 = 95.9%).
+# Checked against Riksregistraturet SE/RA/1112.1/B/657 (IIIF A0039152, images 341-342) using key_bender1712.tsv.
+# Clear words of the letter omitted. R = read from key_bender1712.tsv; H = hole (unvalued code or clerk slip on Copy 1).
+# Update 23 Dec 2026: 2031 (unvalued group after Pommern on both copies) included in the count (218 units); 239H row 7 nådige (47 32 111 120 = n-ä-di-ge) counted as H consistently with 239H row 12 nåd (47 32 38 = n-ä-d); shortening 493 from stenbock1713's probable "dragit" to stem "drag" noted as resting on this letter's register.
+# Total (Copy 1 strictly): 206 read of 218 units (94.5%), 12 holes (203/218 = 93.1% excluding the 3 words that use 493=drag). Copy 2 (246) supplies omitted 99 (bä) in bäst (207/218 = 95.0%).
 237	det	R	
 237	är	R	
 237	Oss	R	48 no value; sibling: 48 o (K1710, 1714)
@@ -44,11 +44,11 @@
 238V	mycket	R	732 59 = mycke-t; period gloss "mÿck" verified on A0040373 224H, 225H, 226, 227, 250
 238V	kommer	R	652 = rom; sibling: 652 kom (K1710, 1714)
 238V	att	R	
-238V	utdragas	R	1024 493 53 = ut-drag-s; sibling 493=dragit (stenbock1713/dudout train_pairs.tsv & KEY-PROPOSAL.tsv)
+238V	utdragas	R	1024 493 53 = ut-drag-s; 493 is "dragit" (probable) in stenbock1713 KEY-PROPOSAL.tsv, shortened to stem "drag" from this letter's register
 238V	hwarutinnan	R	615 = furage; sibling: 615 hwar (K1710, 1714)
 238V	Wij	R	
 238V	månde	R	
-238V	uppdraga	R	60 49 493 = u-p-drag; sibling 493=dragit (stenbock1713/dudout)
+238V	uppdraga	R	60 49 493 = u-p-drag; 493 is "dragit" (probable) in stenbock1713 KEY-PROPOSAL.tsv, shortened to stem "drag" from this letter's register
 238V	eder	R	
 238V	befählet	R	115 no value; sibling: 115 fe (K1710): be-fe-h-le-t
 238V	öfwer	R	
@@ -138,9 +138,9 @@
 239H	Wij	R	
 239H	till	R	997 = hie; sibling: 997 till (K1710)
 239H	eder	R	
-239H	draga	R	493 = drag; sibling 493=dragit (stenbock1713/dudout)
+239H	draga	R	493 = drag; 493 is "dragit" (probable) in stenbock1713 KEY-PROPOSAL.tsv, shortened to stem "drag" from this letter's register
 239H	det	R	
-239H	nödiga	R	
+239H	nådige	H	47 32 111 120 = n-ä-di-ge; clerk wrote 32 (ä) for 33 (å), counted as hole consistently with 239H row 12 nåd
 239H	förtroende	R	1008 = ho; sibling: 1008 tro (K1710, 1714)
 239H	att	R	
 239H	I	R	
@@ -220,3 +220,4 @@
 241	stå	R	
 241	i	R	
 241	Pommern	R	
+241	[2031]	H	unvalued cipher group 2031 after GG (Pommern) on both copies 241 and 246 (followed by nihil nulls 14, 27)

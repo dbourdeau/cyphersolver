@@ -1,7 +1,8 @@
 """Deterministic verification and mechanical decryption for targets/bender1712.
 
-Applies key_bender1712.tsv (strictly non-circular: period glosses on A0040373 and
-A0073659 plus sibling keys stade1710, stenbock1714, and stenbock1713) to
+Applies key_bender1712.tsv (period glosses on A0040373 and A0073659 plus
+sibling keys stade1710, stenbock1714, and stenbock1713; code 493 shortened from
+stenbock1713's probable "dragit" to stem "drag" using this letter's register) to
 transcription_letter.txt (237 + 238V + 239H + P.S. 241), verifies byte-for-byte
 agreement with decryption_letter.txt, and tallies count_letter.tsv.
 
@@ -109,7 +110,7 @@ def main() -> int:
         print(f"  {part}: {rc}/{rc+hc} cipher words read ({hc} holes)")
     print(f"Total cipher words read (Copy 1 strictly): {r_tot}/{n_tot} ({100*r_tot/n_tot:.2f}%), {n_tot - r_tot} holes")
     assert (tot_g, map_g) == (478, 471), f"Unexpected group tally: {map_g}/{tot_g}"
-    assert (r_tot, n_tot) == (207, 217), f"Unexpected word tally: {r_tot}/{n_tot}"
+    assert (r_tot, n_tot) == (206, 218), f"Unexpected word tally: {r_tot}/{n_tot}"
     print("OK: mechanical decryption and word ledger verified.")
     return 0
 
