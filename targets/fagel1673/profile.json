@@ -1,0 +1,262 @@
+{
+ "schema_version": 1,
+ "target": "fagel1673",
+ "title": "Gaspar Fagel to Amerongen, 1 April 1673, and the truce resolution of Holland of 29 March: key of the States General's cipher from the clear copies in the same volume (Nationaal Archief 1.01.02 inv. 8564)",
+ "documents": [
+  {
+   "id": "1673-04-01",
+   "read": "read in part",
+   "shelfmark": "Nationaal Archief (The Hague), States General, NL-HaNA 1.01.02 inv. 8564, scans 0809 right to 0810 right",
+   "date": "1673-04-01",
+   "year": 1673,
+   "country": "Netherlands",
+   "route": "Gaspar Fagel (Grand Pensionary, The Hague) -> Amerongen (Dutch envoy to Brandenburg, at Hamburg)",
+   "places": {
+    "from": "The Hague",
+    "to": "Hamburg"
+   },
+   "language": "Dutch",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "partial": false,
+    "source": "Clear extract of the cipher passages, scan 0811 right."
+   },
+   "length": {
+    "tokens": 545,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/8564/file/NL-HaNA_1.01.02_8564_0810",
+    "image_quality": "good",
+    "notes": "Two Claude Opus agents, without key or clear text: 6 of the 1,027 numbers of both pieces differ. No person has checked them."
+   }
+  },
+  {
+   "id": "1673-03-29",
+   "read": "read in part",
+   "shelfmark": "Nationaal Archief (The Hague), States General, NL-HaNA 1.01.02 inv. 8564, scans 0812 right to 0814 left",
+   "date": "1673-03-29",
+   "year": 1673,
+   "country": "Netherlands",
+   "route": "States of Holland (The Hague) -> Amerongen (Dutch envoy to Brandenburg, at Hamburg)",
+   "places": {
+    "from": "The Hague",
+    "to": "Hamburg"
+   },
+   "language": "Dutch",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "partial": false,
+    "source": "Clear copy of the cipher passages, scan 0814 right."
+   },
+   "length": {
+    "tokens": 482,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/8564/file/NL-HaNA_1.01.02_8564_0813",
+    "image_quality": "good",
+    "notes": "Two Claude Opus agents, without key or clear text: 6 of the 1,027 numbers of both pieces differ. No person has checked them."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic",
+   "nomenclator"
+  ],
+  "summary": "One number per letter. 33, 37, 38, 39 or 43 names one of five tables, which holds until the next of these numbers; each table runs up or down through the alphabet. Three-digit numbers, and 82, are words. A semicolon ends a word.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "commas"
+  },
+  "distinct_symbols": 42,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "names",
+    "places",
+    "titles",
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "kept",
+  "notes": "Same kind of cipher as wolfsen1673 and issue #3243, with other tables."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Clear copies of the cipher passages in the same volume, scans 0811 right and 0814 right. No key found published on 23 December 2026.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout directed the work. Claude Opus agents found the clear copies, transcribed, took the key from them and wrote the files. No person has checked the numbers or the text.",
+  "tools": [
+   "Nationaal Archief images",
+   "Python scripts in this folder"
+  ],
+  "models": [
+   "Claude Opus 5.6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "access",
+   "what": "Clear copies of both cipher texts found on the leaves that follow them.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Cipher and clear text each copied by two separate agents.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Five tables read off the letter of 1 April and its clear extract; missing letters filled in from the order.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Frozen key on the resolution, held out: 50 of 62 cipher words of three or more letters found in order in its clear copy; 400 shuffled keys find 2 at most. The resolution had been seen at reduced size before the rule was written.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "literature search",
+   "what": "Repository, DECODE public search and web search: nothing. Cryptiana, HCPortal and printed editions not searched.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Clear copies of the time in the same volume.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "matched control",
+   "independent clear copy"
+  ],
+  "provenance": "mixed",
+  "first_break": false,
+  "gaps": [
+   {
+    "item": "6 slips of the clerk",
+    "blocker": "needs-physical-access",
+    "detail": "The clear copy shows what was meant."
+   },
+   {
+    "item": "8 words with a doubtful number",
+    "blocker": "workable",
+    "detail": "Marked by one reader, or copied differently by the two; a person could compare them with the images."
+   },
+   {
+    "item": "Letters w, x, z in table 38 and z in tables 33 and 43",
+    "blocker": "no-key-material",
+    "detail": "Not used in these pieces."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1673-04-01",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "contemporary": "verification/copies/clear_letter_C.txt",
+    "reading": "reading_nl.md",
+    "translation": "translation_en.md",
+    "language": "nl",
+    "state": "read in part",
+    "cipher_markup": "*",
+    "read_share": 0.881,
+    "cipher_words": 101,
+    "holes": 12,
+    "note": "Known in clear at the time; not a reading of ours. 89 of 101 cipher words come from the numbers and the key; the 12 others are 4 word codes, 4 slips and 4 doubtful numbers.",
+    "summary": "Fagel says that money is so short that the charges can hardly be met, that peace seems far off, and that he does not yet know what to expect from Denmark and the Duke of Brunswick at Celle."
+   },
+   {
+    "doc": "1673-03-29",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "contemporary": "verification/copies/clear_resolution_C.txt",
+    "reading": "reading_nl.md",
+    "translation": "translation_en.md",
+    "language": "nl",
+    "state": "read in part",
+    "cipher_markup": "*",
+    "read_share": 0.652,
+    "cipher_words": 89,
+    "holes": 31,
+    "note": "Known in clear at the time; not a reading of ours. 58 of 89 cipher words come from the numbers and the key frozen on the letter; the 31 others are 19 word codes, 2 slips, 4 doubtful numbers and 6 words that need a letter found after the test.",
+    "summary": "Holland would agree to a truce with France and England by land and water until 1 June, covering the North Sea and the Channel and including its allies."
+   }
+  ],
+  "key_file": "key.tsv",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1673",
+    "note": "Clear copies of the cipher passages, scans 0811 and 0814.",
+    "published": false
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1673",
+    "note": "The clear copies, from which the key was taken.",
+    "published": false
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-23",
+    "note": "Brice Dudout, with Claude Opus agents: transcription, and key taken from the clear copies."
+   }
+  ],
+  "notes": "No solution is claimed."
+ }
+}

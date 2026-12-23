@@ -62,5 +62,8 @@ The clear words at the edges of the passages differ slightly between them and ar
 - [x] check: `docs/_validate.py` (22 Dec 2026, letters of the key only, 114 types for 225 tokens): underdetermined. The key beats every random key (z 8.4), but a free key fitted to shuffled text scores higher, so on this short text the letter model alone does not decide; the evidence is the register's clear copy.
 - [x] check: the clear copy's lines that cover the passages were read on the archive's full image (scan 0549 right).
 
+## The same rule in another letter
+Amerongen to the Prince of Orange, 13 October 1672 (inv. 8564, scan 0226): the rule reads its 19 letter words unchanged, against the draft in clear on the facing scan. 20 new word codes. See `addition_2026-12-23/NOTES.md` (Brice Dudout, 23 Dec 2026).
+
 ## Provenance and licence
 Images: Nationaal Archief, The Hague, open viewing, not included. Machine-read text of the clear copy: the archive's handwriting-recognition transcription, as published at openarchieven.nl. The register pages behind the letter model are the same archive's transcriptions; `settings_test/` holds their page numbers, checksums and 4-letter counts, not their text, and a script that rebuilds the counts. Reading, key and notes: Andrew Beling (ajbeling), with AI agents.
