@@ -1,0 +1,222 @@
+{
+ "schema_version": 1,
+ "target": "mazfouquet1652",
+ "title": "Mazarin to the abbé Fouquet, Epernay, 5 January 1652 (leads 2745 and 2915): the runs left without decipherment on f. 23v",
+ "documents": [
+  {
+   "id": "fr23202-f23",
+   "read": "read in part",
+   "shelfmark": "BnF, Français 23202, f. 23r-v",
+   "date": "5 January 1652",
+   "year": 1652,
+   "country": "France",
+   "route": "Epernay -> Paris",
+   "places": {
+    "from": "Epernay",
+    "to": "Paris"
+   },
+   "language": "French",
+   "cleartext_in_document": "separate passages",
+   "length": {
+    "tokens": 128,
+    "unit": "symbols",
+    "measured": true,
+    "file": "f23_bare_runs.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Gallica btv1b9063488m",
+    "image_quality": "good"
+   },
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "old decipherment over nearly all runs of f. 23r and about a third of f. 23v"
+   }
+  },
+  {
+   "id": "fr23202-f26",
+   "read": "not applicable",
+   "shelfmark": "BnF, Français 23202, ff. 26r-27r",
+   "date": "26 December 1651",
+   "year": 1651,
+   "country": "France",
+   "route": "Sedan -> Paris",
+   "places": {
+    "from": "Sedan",
+    "to": "Paris"
+   },
+   "language": "French",
+   "cleartext_in_document": "separate passages",
+   "length": {
+    "tokens": 363,
+    "unit": "symbols",
+    "measured": true,
+    "file": "measure/holdout_f26-27.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Gallica btv1b9063488m",
+    "image_quality": "good"
+   },
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "old decipherment over the runs; used only to test the table"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "letters, one- to three-figure numbers and accents (grave, acute, macron, circumflex); the accent changes the value of a number and each accented series is alphabetical; numbers also stand for names",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 160,
+  "diacritics": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "homophones": {
+   "used": true
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "where": "Partial: old interlinear decipherment on the leaf; extract of the first half in Chéruel, Lettres du cardinal Mazarin IV, no. CCXL, p. 591-592. Chéruel, vol. V (table of analysed letters, 5 January 1652, about p. 740), lists a letter \"A l'abbé Fouquet\", dated Epernay, from Aff. étr., France, t. 887, f. 4. His summary matches this letter: someone at court for important business, a halt at Epernay to wait for the cannon, men wanted for the guards. He did not connect it with no. CCXL. That text was not seen. No print of the bare runs of f. 23 found. Key: S. Tomokiyo published a table of this cipher from the same volume (Cryptiana, mazarin.htm, 2021) and names f. 23 as using it, without a reading; DECODE R7893 has it as a linked key.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22",
+  "human_role": "Brice Dudout set the target and the rules; the AI agent transcribed, rebuilt the table, tested it and read the bare runs. A second agent of the same model reread the bare runs blind. No human check yet.",
+  "models": [
+   "Claude Opus 5.6 (Anthropic), agent run by Brice Dudout"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching",
+    "manual reconstruction"
+   ],
+   "what": "Table built from the interlinear glosses of f. 23 and the partial copy of the key at ff. 1-2.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Frozen table on ff. 26r-27r against the old glosses: 0.928 on 15 fully covered runs (149 letters), best of 200 permuted tables 0.309; 0.712 on all 50 runs with missing signs as errors.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "The bare runs of f. 23 read; the last gives the place and date.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Blind second reading of the bare runs with the frozen table only: 52 of 52 words the same, 43 sure for both readers. Table compared afterwards with Tomokiyo's: 142 of 148 shared signs agree.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {"date": "2026-12-22", "model": "fr-grand-siecle", "file": "validation.tsv", "tokens": 128, "types": 60, "tokens_per_type": 2.13, "score": -2.218, "nulls": {"random keys": {"n": 200, "mean": -3.448, "sd": 0.174, "max": -2.989, "z": 7.1, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.053, "sd": 0.043, "max": -1.996, "z": -3.9, "p": 1.0}}, "power": -2.082, "verdict": "underdetermined", "notes": "docs/_validate.py on the bare runs of f. 23, run at the write-up: too few signs for a table of this size. The test on ff. 26-27 is the evidence."},
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Values from the interlinear decipherment on the leaf and its later copy at ff. 1-2, extended by context. Tomokiyo's published table of the same cipher was found only afterwards and confirms it.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.923,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "Words of the runs left bare on f. 23, sure words only: 48 of 52; 3 probable (emporter, me, the day 5) and 1 supplied (sur). Address leaf not counted.",
+  "first_break": false,
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "table rebuilt from the glosses and tested; bare runs of f. 23 read; letter dated",
+    "date": "2026-12-22"
+   },
+   {
+    "who": "tomokiyo",
+    "role": "prior solution",
+    "note": "rebuilt and published the table of this cipher from the glosses of the same volume (Cryptiana, 2021); no reading of f. 23",
+    "date": "2021-03-20"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "address leaf, about 13 groups in another system",
+    "blocker": "no-key-material"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "fr23202-f23",
+    "label": "Mazarin to the abbé Fouquet, Epernay, 5 January 1652 (BnF Français 23202, f. 23)",
+    "transcription": "f23_bare_runs.tsv",
+    "decryption": "f23_bare_runs.tsv",
+    "reading": "f23_reading.txt",
+    "translation": "f23_translation.md",
+    "language": "fr",
+    "state": "read in part",
+    "summary": "On his way back into France with troops, Mazarin waits two days at Epernay for his cannon. Most of the troops have marched so as to be at Méry-sur-Seine in two days, where he means to cross. He asks the abbé Fouquet for five or six trusted men for his guards.",
+    "read_share": 0.923,
+    "cipher_words": 52,
+    "holes": 4,
+    "reading_review": {"grade": "A", "by": "PR review of #3141 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Whole sentences in good French; the words read from the bare runs fit the clear text on both sides. f. 23v was opened (Gallica, canvas 41) and its bare runs agree with the transcription."}
+   },
+   {
+    "doc": "fr23202-f26",
+    "label": "The letter of Sedan, 26 December 1651: runs used to test the table",
+    "transcription": "measure/holdout_f26-27.tsv",
+    "decryption": "measure/holdout_f26-27.tsv",
+    "language": "fr",
+    "state": "not prose",
+    "summary": "Runs with their old decipherment, used only to test the table."
+   }
+  ],
+  "key_evidence": "Table fixed before ff. 26r-27r were measured against their old decipherment: 0.928 on 15 runs, best of 200 permuted tables 0.309; 142 of 148 signs agree with S. Tomokiyo's published table.",
+  "key_file": "key.tsv",
+  "provenance": "contributed"
+ }
+}

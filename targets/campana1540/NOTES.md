@@ -18,7 +18,7 @@ One catalogue entry, three ciphers. Issue #3013 covers four letters in three key
 
 ## Key
 
-`key.tsv`: letters with one to five signs (vowels most), 6q = *che*, a cursive a = *zz*. It is not taken from this letter. It comes from
+`key.tsv`: letters with one to four signs (vowels most), 6q = *che*, a cursive a = *zz*. It is not taken from this letter. It comes from
 - MdP 341 c. 21r, Campana's letter of 14 November 1539 in the same cipher, against c. 22r, the same letter written out in clear at the time;
 - MdP 351 c. 201v, Campana, Bologna, 16 May, with the decipherment written between the lines.
 
@@ -35,7 +35,7 @@ Unit: one Italian word written in cipher. 20 words: *alla Mirandola, è per sape
 An AI agent read the cipher signs from the image first and compared them with the contributor's text afterwards. All agree except two extra
 figures in the contributor's text, corrected in `transcription.txt`; neither changes a word:
 
-- recto, *farà*: 18 3 38 mp/, not 18 33 38 mp/ (33 is also a);
+- recto, *farà*: 18 3 38 mp/, not 18 33 38 mp/;
 - verso, *legato*: 20 3 30 u, not 20 33 30 u.
 
 The key was checked on the images of 341 cc. 21r and 22r and 351 c. 201v: 30 values were seen in place, including all the letters used here.

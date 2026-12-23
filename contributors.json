@@ -2,6 +2,22 @@
  "_about": "Everyone credited on a target (profile.json outcome.credits[].who is an id here). kind: project = this project; lead = the person who runs it (shown first on the Contributors page and the landing strip, not counted from credits); person = a living or modern contributor, scholar or organisation (ranked on the Contributors page); historical = earlier scholarship whose keys or editions are used (listed, not ranked); archive = contemporary keys and decipherments, chanceries, deciphering offices; database = DECODE and similar. github: logins, for matching pull requests and issues. aliases: other spellings found in the notes. Add a contributor here before crediting them; docs/_check_profile.py rejects an unknown id. bio: one sentence of at most 200 characters, shown on the contributor's page and card in place of the note; note is the full credit log, kept and shown folded on the person page. Write a bio whenever a note grows past 200 characters.",
  "contributors": [
   {
+   "id": "fagerlind",
+   "name": "Gustav Fagerlind",
+   "kind": "person",
+   "github": [
+    "gustavfagerlind-bump"
+   ],
+   "note": "Corrected five codes of the Fersen key of 1677 from other letters of 1676-77 with a decipherment of the time (fersen1677, issue #3202, 22 Dec 2026)."
+  },
+  {
+   "id": "shobrook",
+   "name": "Jonathan Shobrook",
+   "kind": "person",
+   "url": "https://doi.org/10.5281/zenodo.24426552",
+   "note": "Published a partial decipherment of Gianfrancesco Gonzaga's cipher letter of 24 January 1439 (catalogue 2946) with transcription, key and controls, Zenodo, 21 Nov 2026, before the work in targets/gonzaga1439."
+  },
+  {
    "id": "benhammersley",
    "name": "Ben Hammersley",
    "kind": "person",
@@ -585,6 +601,15 @@
     "M. L. Doglio"
    ],
    "note": "Editor of Fulvio Testi, Lettere, 3 vols (Bari, Laterza 1967, Scrittori d'Italia 236-238)."
+  },
+  {
+   "id": "schybergson",
+   "name": "M. G. Schybergson",
+   "kind": "historical",
+   "aliases": [
+    "Schybergson"
+   ],
+   "note": "Editor of Sveriges och Hollands diplomatiska förbindelser 1621-1630 (Helsingfors 1881), which prints Camerarius's letters to Oxenstierna with the cipher numbers and their meaning; copies and key from Prof. S. F. Hammarstrand (camerarius1625)."
   },
   {
    "id": "meister",
@@ -2714,6 +2739,12 @@
    "note": "Published the cipher key and identified the ophthalmia heading and urgency formulas."
   },
   {
+   "id": "hstam",
+   "name": "Hessisches Staatsarchiv Marburg (HStAM)",
+   "kind": "archive",
+   "note": "Archival key sheets and readings filed with the captured Brunswick papers (Best. 3); images from the Arcinsys digital copy (arcinsys.hessen.de)."
+  },
+  {
    "id": "anom",
    "name": "Archives nationales d'outre-mer (ANOM), Aix-en-Provence",
    "kind": "archive",
@@ -3607,6 +3638,26 @@
   "note": "Printed the interlinear decipherment of Digby to Ormonde, 26 September 1645, in A Collection of Original Letters and Papers I (1739), pp. 91–95."
  },
  {
+  "id": "simson",
+  "name": "Bernhard Eduard Simson",
+  "kind": "historical",
+  "url": "https://archive.org/details/urkundenundacten02berluoft",
+  "aliases": [
+   "B. E. Simson"
+  ],
+  "note": "Editor of Urkunden und Actenstücke zur Geschichte des Kurfürsten Friedrich Wilhelm von Brandenburg II (1865), which prints Croissy's despatches from Cleves of 1666 from the French archive."
+ },
+ {
+  "id": "pages-g",
+  "name": "Georges Pagès",
+  "kind": "historical",
+  "url": "https://archive.org/details/legrandlecteur00pag",
+  "aliases": [
+   "G. Pagès"
+  ],
+  "note": "Historian; Le Grand Électeur et Louis XIV (1905) prints passages of Croissy's despatches from Cleves of 1666."
+ },
+ {
   "id": "warburton",
   "name": "Eliot Warburton",
   "kind": "historical",
@@ -3741,13 +3792,20 @@
   "note": "Commenter on Klaus Schmeh's Cipherbrain blog, post of 19 May 2022 (comment 4): viele Bussis and Mein Verl on the postcard of 9 June 1914 (munichpostcard1914)."
  },
  {
+  "id": "rothwell",
+  "name": "Colonel J. S. Rothwell",
+  "bio": "Worked out part of the key to Lord Digby's two cipher letters of 1645 and printed it in 1894.",
+  "kind": "historical",
+  "note": "HMC Portland III (1894), pp. xi-xiii: partial key and partial reading of the letters of 4 July and 12 August 1645 (digby1645)."
+ },
+ {
   "id": "johansson",
   "github": ["OrjanLax345"],
   "name": "Vincent Johansson",
   "bio": "Published modern decryptions of WWI field messages on ww1ciphers.com, among them the 1915 Western Front transposition 3131 and the Ubchi-type messages 3135, 3136 and 3138.",
   "kind": "person",
   "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19150305-ma-v-pa-1500-double-transposition",
-  "note": "Prior solution on ww1ciphers.com (December 2026): the modern decryption of 3131 (eiserneskreuz1915) and of 3135, 3136 and 3138 (ubchi1915), found here on 16 December 2026 after the independent readings; priority unknown. Also the modern decryption of 3643 (oddfellows1908, Odd Fellows code booklet), seen here on 18 December 2026, after PR #2591 (17 December) had published the same reading; order of the work unknown. Issue #2944 and PR #2961 (21 Dec 2026): decoded in part the Noetzlin-Limantour telegrams of 1900 and 1903 (catalogue 10764, 10773-10775) and the 1901 CLAVE sheet with the 1908 decode lists of noetzlin1907 (folded into targets/noetzlin1907/telegrams_1900_1903/). Issues #2975, #2976, #2985, #2998 and #3001 (21 Dec 2026): the Scherer telegram of October 1905 read from its decode sheet (scherer1905), the 1899 Hacienda code traced to 1893 (nunez1899), and 18 glossed Speyer telegrams with seven supplement lists (limantour1905). Issue #2942 and PRs #3036 and #3041 (20-22 Dec 2026): contemporary translations found for five Camacho telegrams of 1900 (catalogue 10759-10763), their transcriptions and the 185-entry Hacienda table (nunez1899/camacho1900), and the merged Speyer key table of 558 code words with 18 transcriptions (limantour1905/speyer1905_06)."
+  "note": "Prior solution on ww1ciphers.com (December 2026): the modern decryption of 3131 (eiserneskreuz1915) and of 3135, 3136 and 3138 (ubchi1915), found here on 16 December 2026 after the independent readings; priority unknown. Also the modern decryption of 3643 (oddfellows1908, Odd Fellows code booklet), seen here on 18 December 2026, after PR #2591 (17 December) had published the same reading; order of the work unknown. Issue #2944 and PR #2961 (21 Dec 2026): decoded in part the Noetzlin-Limantour telegrams of 1900 and 1903 (catalogue 10764, 10773-10775) and the 1901 CLAVE sheet with the 1908 decode lists of noetzlin1907 (folded into targets/noetzlin1907/telegrams_1900_1903/). Issues #2975, #2976, #2985, #2998 and #3001 (21 Dec 2026): the Scherer telegram of October 1905 read from its decode sheet (scherer1905), the 1899 Hacienda code traced to 1893 (nunez1899), and 18 glossed Speyer telegrams with seven supplement lists (limantour1905). Issue #2942 and PRs #3036 and #3041 (20-22 Dec 2026): contemporary translations found for five Camacho telegrams of 1900 (catalogue 10759-10763), their transcriptions and the 185-entry Hacienda table (nunez1899/camacho1900), and the merged Speyer key table of 558 code words with 18 transcriptions (limantour1905/speyer1905_06). Issue #3179 (22 Dec 2026): transcription, key and reading of General Barragán’s cipher telegram to General Maycotte of 15 April 1920 (barragan1920, catalogue 11825), posted about two and a half hours before the separate solution in PR #3209 by Brice Dudout."
  },
  {
   "id": "markallan",
@@ -3861,6 +3919,25 @@
    "HDecode"
   ],
   "note": "Issue #2902 and PR #2947 (16-21 Dec 2026), working as HDecode with AI models (Claude Opus 5.5, OpenAI GPT-6.3 Astra and Codex, DeepSeek V4.1 and GLM 5.3 in GitHub Copilot): new transcriptions, new sign values and a fuller reading of Pandolfini's cipher letters MAP LXXII 307, 309, 310, 311 and 322 (pandolfini1514, key v7), with hand drawings of disputed signs. Issue #3035 (22 Dec 2026): key recovered from the ciphertext, transcription, reading and translation of Thököly's letter of 12 October 1682 (thokoly1682, part of catalogue 1230), with Claude Code. Credited as asked: Attila Kormos (aiasz), https://aiasz.hu/history/ and, for thokoly1682, https://aiasz.hu/thokoly-1682/. Texts CC BY 4.0."
+ },
+ {
+  "id": "gustavfagerlind",
+  "name": "gustavfagerlind-bump",
+  "kind": "person",
+  "url": "https://github.com/gustavfagerlind-bump",
+  "github": [
+   "gustavfagerlind-bump"
+  ],
+  "aliases": [
+   "gustavfagerlind-bump"
+  ],
+  "note": "Issue #3181 (22 Dec 2026): read the scan of William of Orange's cipher postscript of 16 Sept 1564 (WVO 126, oransaxony1564) before seeing the published solution, same text, and gave three corrections to the sign table; works with Claude."
+ },
+ {
+  "id": "neidhardt",
+  "name": "Werner Neidhardt (HfV)",
+  "kind": "person",
+  "note": "Hessische familiengeschichtliche Vereinigung, Darmstadt; volunteer photographs of Stadtarchiv Darmstadt, 45/57 (Landsberg) Nr. 23 (Nov 2026), used for becker1865."
  }
 ]
 }

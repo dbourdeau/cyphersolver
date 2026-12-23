@@ -1,0 +1,261 @@
+{
+ "schema_version": 1,
+ "target": "vandermeer1710",
+ "title": "Vander Meer, envoy in Savoy, 1708 and 1710 (Nationaal Archief 1.01.02, inv. 11715 and 11718): partial key rebuilt from the clear text of the time",
+ "documents": [
+  {
+   "id": "turin",
+   "read": "read",
+   "shelfmark": "Nationaal Archief, The Hague, 1.01.02 (Staten-Generaal), inv. 11718, scans 403-404",
+   "date": "24 May 1710",
+   "year": 1710,
+   "country": "Netherlands",
+   "route": "Vander Meer, Turin -> States General, The Hague",
+   "places": {
+    "from": "Turin",
+    "to": "The Hague"
+   },
+   "language": "Dutch",
+   "pages": 4,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Clear text of the time between the lines of the register; it runs ahead of the figures.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 306,
+    "distinct": 169,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/turin.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief images, 2000 pixels; not in this repository",
+    "image_quality": "good",
+    "notes": "One reading, by an agent who knew the clear text. Scans 402 and 405 of the same letter not included."
+   }
+  },
+  {
+   "id": "maurienne",
+   "read": "read",
+   "shelfmark": "Nationaal Archief, The Hague, 1.01.02 (Staten-Generaal), inv. 11715, scans 510-511",
+   "date": "28 Jul 1708",
+   "year": 1708,
+   "country": "Netherlands",
+   "route": "Vander Meer, St-Jean-de-Maurienne -> States General, The Hague",
+   "places": {
+    "from": "Saint-Jean-de-Maurienne",
+    "to": "The Hague"
+   },
+   "language": "Dutch",
+   "pages": 3,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Clear text of the time between the lines of the register; it runs ahead of the figures.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 220,
+    "distinct": 147,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/maurienne.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief images, 5000 pixels; not in this repository",
+    "image_quality": "good",
+    "notes": "One reading, by an agent who knew the clear text and the key of 1710."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "nomenclator"
+  ],
+  "summary": "Numbers 1-200 for single letters with homophones, in no order found; 218-499 for words in alphabetical order, carried on after niet by barred numbers (13^ om to 122^ wat); numbers with a circumflex for names.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 222,
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 217,
+   "kinds": [
+    "common words",
+    "syllables",
+    "names"
+   ],
+   "unread_groups": 5
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "sibling_key": "Both letters use the same table: the key of 1710 covers 157 of the 220 groups of 1708, 154 fit the clear text. DECODE record 2804 (key, van der Meer 1723) not compared.",
+  "notes": "entries counts 128 sure and 89 probable values, single letters included.",
+  "diacritics": {
+   "used": true
+  },
+  "nulls": {
+   "present": "unknown"
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "In the register itself: clear text of the time between the lines. No printed edition or key found; DECODE record 2804 (key, van der Meer 1723) not seen.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Brice Dudout chose the document, supplied the images and asked for the key to be published. No person has checked the transcription or the key against the images.",
+  "tools": [
+   "verification/align.cpp",
+   "verification/check_key.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "Fifteen passages in cipher in the two letters, 526 groups, and the clear text between the lines.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Letter of 1710: program that cuts the clear text into one piece per group with constant values, eight starts; 200 shuffled copies as controls. Real score -1347.3, best control -1593.3; 46 stable groups against at most 7. One numerical fault corrected after 66 first control runs, everything run again.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Letter of 1710 settled by hand from that cutting, 169 groups; extended with the letter of 1708: 222 groups, 128 sure, 89 probable, 5 without a value.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "statistics",
+   "technique": [
+    "key-structure hypothesis"
+   ],
+   "what": "Order seen after the values of 1710 were set: words from 218, 1202 pairs in alphabetical order and 2 against; barred words 382 and 1; letters 4038 and 4406.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Key of 1710 on the letter of 1708. Machine transcription, bar set before: 151 of 168 letters in order in the clear text (0.899), best of 200 permuted keys 0.583. Image, afterwards: 154 of 157 covered groups fit. Not blind.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "literature search",
+   "what": "This repository and the AI register of the HCPortal: nothing. DECODE record 2804 (key, 1723) needs a sign-in, not compared.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key rebuilt from the clear text of the time between the lines of the same two letters; the text comes from there, not from the key.",
+  "first_break": false,
+  "key_evidence": "Constant values under the clear text, against 200 shuffled controls; the key of the letter of 1710 fits the letter of 1708; alphabetical order of the words.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-22",
+    "note": "documents found and brought in; transcription and key by a Claude agent run by Brice Dudout"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1710",
+    "note": "clear text written between the lines of the registers; the key was taken from it"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "48, 67^, 72^, 170 and 179",
+    "blocker": "no-key-material",
+    "detail": "value not settled by the clear text of these two letters; the letter of 1707 (inv. 11713) may give them"
+   },
+   {
+    "item": "192 at T2.22, 119 at M4.24, 88 at M2.1",
+    "blocker": "no-key-material",
+    "detail": "the clear does not fit the value found elsewhere; slips of the copyist or second values"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "turin",
+    "label": "Turin, 24 May 1710",
+    "transcription": "transcription/turin.txt",
+    "decryption": "decryption/turin.txt",
+    "contemporary": "transcription/turin_contemporary_clear.txt",
+    "language": "nl",
+    "state": "read",
+    "summary": "Vander Meer reports on a plan for a rising in Dauphiné: an agent to go back to Geneva, money for arms and powder, and how long the people there could hold out. Clear text of the time.",
+    "reading": "reading/turin.md",
+    "translation": "reading/turin_en.md",
+    "reading_review": {"grade": "A", "by": "PR review of #3129 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Continuous, sensible Dutch and a faithful English translation. The text is the clear text of the time, not a reading from the rebuilt key. Turin letter: register scan 403 opened; the groups and clear words of the passages on it agree with the transcription."},
+    "note": "The reading file gives the clear text of the time: already solved then, not read here. The decryption file is the unedited output of a key taken from the same text."
+   },
+   {
+    "doc": "maurienne",
+    "label": "St-Jean-de-Maurienne, 28 July 1708",
+    "transcription": "transcription/maurienne.txt",
+    "decryption": "decryption/maurienne.txt",
+    "contemporary": "transcription/maurienne_contemporary_clear.txt",
+    "language": "nl",
+    "state": "read",
+    "summary": "Vander Meer gives the plan of the next days: Rhebinder to win Mont Genèvre and invest Exilles, the Duke to follow with the army, artillery ready at Turin. Clear text of the time.",
+    "reading": "reading/maurienne.md",
+    "translation": "reading/maurienne_en.md",
+    "reading_review": {"grade": "A", "by": "PR review of #3129 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Continuous, sensible Dutch and a faithful English translation. The text is the clear text of the time, not a reading from the rebuilt key. The scan of this letter was not opened."},
+    "note": "The reading file gives the clear text of the time: already solved then, not read here. The decryption file is the unedited output of a key taken from the same text."
+   }
+  ],
+  "key_file": "key.tsv"
+ }
+}

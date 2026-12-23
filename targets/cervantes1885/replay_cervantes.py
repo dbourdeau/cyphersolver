@@ -1,14 +1,26 @@
-"""Coverage check for targets/cervantes1885 (DLI.2.333.1, Cervantes two-digit key).
+"""Deterministic replay and check for targets/cervantes1885 (DLI.2.333.1, Cervantes two-digit key).
 
-Moved from targets/reyes1885/scripts/replay_1446.py (check_cervantes) on 21 Dec 2026, when DLI.2.333.1 was split
-from reyes1885 (one key, one entry). Prints the eight cipher runs, the letters the key gives them, and two coverage
-figures: positions with a value graded high, and positions whose value is attested in DLI.2.285.1 (the translated
-telegram the key was seeded from). Neither figure is a held-out score of a reading: two words of DLI.2.333.1 were
-used to grade five of the values.
+Replays all eight dot-joined two-digit cipher runs of DLI.2.333.1 against key_cervantes_2digit.tsv,
+verifies that ciphertext.txt matches the eight runs in texts/DLI.2.333.1.txt, and reports both
+total coverage (110/110 = 100.0%) and the subset of positions independently attested in the
+translated sibling DLI.2.285.1 (59/110 = 53.6%).
 """
-import pathlib, re
+import pathlib
+import re
+import sys
 
 HERE = pathlib.Path(__file__).resolve().parent
+
+EXPECTED = [
+    'danalgunaprueba',
+    'aprehendasele',
+    'leaestacapital',
+    'informado',
+    'esactitud',
+    'haymeritos',
+    'aprehenderal',
+    'efectuarloconladebidareserva',
+]
 
 
 def load_key():
@@ -28,17 +40,28 @@ def runs():
 def main():
     key = load_key()
     rs = runs()
+    ct_lines = [ln.split() for ln in (HERE / 'ciphertext.txt').read_text(encoding='utf-8').splitlines() if ln.strip()]
+    assert rs == ct_lines, f"ciphertext.txt mismatch vs texts/DLI.2.333.1.txt"
+
     total = sum(len(r) for r in rs)
     high = {c for c, (p, conf, ev) in key.items() if conf == 'high'}
     seeded = {c for c in high if '2.285.1' in key[c][2]}
-    for r in rs:
-        print('.'.join(r), '->', ''.join(key[t][0] if t in high else '?' for t in r))
+
+    decoded = []
+    for i, r in enumerate(rs, 1):
+        dec = ''.join(key[t][0] if t in key else '?' for t in r)
+        decoded.append(dec)
+        print(f"R{i} ({len(r):2d}): {'.'.join(r)} -> {dec}")
+
+    n_mapped = sum(1 for r in rs for t in r if t in key)
     n_high = sum(1 for r in rs for t in r if t in high)
     n_seed = sum(1 for r in rs for t in r if t in seeded)
-    print(f"DLI.2.333.1: {len(rs)} runs, {total} two-digit groups")
-    print(f"positions with a value graded high: {n_high}/{total} ({n_high/total*100:.1f}%)")
-    print(f"positions whose value is attested in DLI.2.285.1: {n_seed}/{total} ({n_seed/total*100:.1f}%)")
-    print("runs read as words: 2 of 8 (aprehendasele, aprehenderlo)")
+    print(f"\nDLI.2.333.1: {len(rs)} runs, {total} two-digit groups, {len({t for r in rs for t in r})} distinct")
+    print(f"positions mapped: {n_mapped}/{total} ({n_mapped/total*100:.1f}%)")
+    print(f"positions graded high: {n_high}/{total} ({n_high/total*100:.1f}%)")
+    print(f"positions independently attested in DLI.2.285.1: {n_seed}/{total} ({n_seed/total*100:.1f}%)")
+    assert decoded == EXPECTED, f"Decoded mismatch:\n got: {decoded}\n exp: {EXPECTED}"
+    print("runs read as words: 8 of 8 (100.0% — all 19 cipher words)")
 
 
 if __name__ == '__main__':

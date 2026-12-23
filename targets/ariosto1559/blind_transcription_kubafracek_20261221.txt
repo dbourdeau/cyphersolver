@@ -1,0 +1,42 @@
+# Independent Blind Transcription — Modena, Biblioteca Estense Universitaria, Autografoteca Campori, Lettera A, Ariosto, Claudio, c. 1r (15 July 1559)
+# IIIF Manifest: https://edl-jarvis.cultura.gov.it/meta/iiif/f3fe3e9c-fffd-4baf-87d9-d5e2d4160635/manifest
+# Canvas 1 (c. 1r): https://edl-jarvis.cultura.gov.it/images/iiif/db/107b5235-ccea-418a-80ab-53b137e56a9d (2590x3683 native)
+# Transcribed strictly blind from native 1:1 IIIF region crops (2x/3x/4x zoom) BEFORE opening key.tsv, july_transcription.txt, july_decryption.txt, july_reading.md, july_translation.md, NOTES.md, or any other reading/key file in targets/ariosto1559/.
+# Transcriber: Gemini Helium High (under Gemini Neon / KubaFracek)
+# Date: 2026-12-21
+# Notation: ^X denotes a raised/superscript sign placed above (or slightly right of) the preceding baseline sign. Uncertainties are marked with ?.
+# Counts (baseline + raised, excluding cancelled glyph): L1 = 8 baseline + 4 raised (incl. trailing ^/) [or 7 if oε is 1 ligature]; L2 = 28 baseline + 17 raised; L3 = 2 baseline + 1 raised; total = 38 baseline + 22 raised = 60 marks (58 excluding o/ε split & trailing /).
+
+# Clear text context immediately before cipher:
+# "...come a cavallo sotto tratingono, et quanto "
+
+L1: τ ^6 θ ^4? ν ^0 o ε γ? δ ι ^/
+
+# Notes L1:
+#   ^4? over θ: closed loop with horizontal cross-bar extending right across vertical stem; resembles ^4 on L2 (over δ), possibly ^9?
+#   o ε: small hollow oval touching lowercase Greek ε; possibly two separate signs (o + ε) or one ligated glyph (œ/x-like)
+#   γ?: chalice/ram-horn Y with straight vertical stem (resembles γ/ψ/open-φ)
+#   ι: slanted stroke with tiny bottom foot, resembling 1 in L2's "13"
+#   ^/: raised diagonal slash after ι (possible raised 1, acute/abbreviation stroke, or line-end mark)
+
+L2: [cancelled] y δ ^4 λ ^5? α θ σ ^9 φ ^2 α □ ^6 φ ^5? y δ ^0 1 3 π κ ^6 λ ^0 y ν ^9 σ ^3 θ ^6? π α ^9 ν υ ^5? π ^5? θ ^3 ω ^7
+
+# Notes L2:
+#   [cancelled]: glyph at left margin crossed out with diagonal stroke bottom-left to top-right
+#   ^5? (over λ, φ, υ, π): recurring flat/slanted wavy S-like cursive hook (possibly Arabic 5, s, or abbreviation/modifier stroke ~)
+#   σ (pos 6 and pos 20): flat horizontal top bar closing into triangular/looped left body
+#   □ (pos 9): distinct hollow square/trapezoid box
+#   1 3 (pos 13-14): slanted stroke identical to L1 ι, followed by clear 3
+#   ^6? (over θ, pos 21): open-top curved 6 with bottom loop (vertical paper crease passes to the right through π)
+#   ^9 (over α, pos 23): closed oval top with long slanted descender curving down-left toward ν (NOT a separate superscript on ν)
+#   ν (pos 24) vs υ (pos 25): pos 24 is noticeably pointed V-shape (ν); pos 25 is noticeably rounded U-shape (υ)
+#   ^5? over υ (pos 25) is a slightly flatter U-shaped hook compared with the slanted S-waves over λ, φ, π
+
+L3: ω τ ^7
+
+# Clear text context immediately after cipher:
+# " la cap.ni della pace né si intende haver luogo col Re futuro il che no voglia iddio."
+
+# Notes L3:
+#   ω: rounded lowercase omega, no superscript
+#   τ ^7: tau with footed/dotted bottom and unmistakable raised 7

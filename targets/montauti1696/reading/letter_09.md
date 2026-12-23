@@ -1,0 +1,14 @@
+# Letter 9: Florence, 17 December 1696 (f. 446r-v). Reading in the spelling of the cipher.
+# ‹ › = in cipher (all else is written in clear in the letter and not counted). Inside ‹ ›: the letters are those the key
+# gives for the numbers as transcribed and divided in decryption/letter_09_numbers.tsv, so the spelling is the clerk's
+# (double letters often single, u for v). [x] = a letter or word the numbers do not give (supplied, or the numbers there give
+# something else); [..] = figures that no reading uses; [65] = a code number with no known value; † = the numbers give these
+# letters but they make no sure word. Where a figure that is a word code in the key (2 questo, 3 quello) falls inside a word,
+# the key's output is printed with that code's value set off by middle dots and the word marked †: ga·questo·one† stands for
+# Gastone, where the clerk wrote 2 for s and t (the English gives the word, marked). Every word with [ ], a code without value
+# or † is counted as a hole; a word all of whose letters the key gives still counts when a figure left over ([..]) stands
+# next to it.
+
+No gloss seen.
+
+Signor Abate. Viene costì, ‹anzi [..] sarà comparso alariuo di questa in le mani di› V.S., ‹[monsignore] vescovo di Solsona per riseder› com'ella sa ‹in cotesta corte Ambasciatore di [132]›; et io che ‹tengo a di lunga mano non solo› stima specialissima ‹di questo prelato, ma che godo la sua stret'amicizia e confidenza, bramerei sì a titolo come di dar› principalmente ‹gusto al Papa, che› distingue il suggetto con tutte le marche di affetto, e di credito, ‹che V.S. gli usase› alle occorrenze ‹non tanto le più fine› dimostrazioni, ‹[ma]› che avesse una particolar mira a ‹dargli confidentisimamente tuti quelli lumi e› notizie ‹più intime dele cose e con e† [116] di cotesta corte, come se ela› dovesse farlo ‹con me medesimo›, avvertendo‹lo di ciò che posa sì giovargli, come› esser di pregiudizio ‹a ben condure il suo ministero; chi siano i [116] da› poterne far conto, ‹e chi non; e quali siano le persone che› possano riescire poco ‹sue amorevoli e sbenafete†›; onde non ‹gli posa mancare una piena› informazione ‹a miglior dirigimento di suo contegno›. In questo V.S. mi farà piacere molto accetto a impiegare il suo grande spirito, candidezza, e zelo, premendomi che ‹eso monsignor vescovo sia coredato di tuto che ela› potrà anche fare ‹valere seco tal mia› attenzione, e premura per un riscontro del vero desiderio, e della viva cognizione dell'obligo ‹che mi stringe a servirlo›. Vedrà di rendere a Monsignor di Solsona nuovo Ambasciatore Cattolico l'annessa mia, e di accompagnarla con tutte le maggiori espressioni di obligo, e di stima, che le sembreranno più proprie, e che più mi convengano; mentre tutto parzialità per la persona di V.S. resto nell'augurarle dal Cielo vere felicità.

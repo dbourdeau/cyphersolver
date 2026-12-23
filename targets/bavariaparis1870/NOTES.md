@@ -1,0 +1,151 @@
+# Bavarian legation in Paris, July 1870: two-figure code with a sliding table (BayHStA, Gesandtschaft Paris 1534)
+
+Status: **read** (27 of 28 words sure; short-text floor). Two telegrams without a clear text in the volume, images 298
+and 306, are decoded with a key rebuilt from drafts of the same volume that carry their clear text.
+
+Decoded by a model (Claude Opus 5.6, second reader Claude Sonnet). No person has checked the figures, the key or the texts.
+Contributed by Brice Dudout, with Claude agents.
+
+**The first criterion failed.** Fixed and hashed before any calculation, it asked a letter-model score to put the key above 2000
+shuffled keys on images 298 and 306. It did not: 179 of 2000 shuffled keys did as well on 298, 1576 of 2000 on 306.
+A second test, on another piece (image 301) and with another statistic, was then fixed before that piece was opened, and was met:
+**125 of 140 covered groups agree with the clear text (89.3%); best of 2000 shuffled keys 43.8%.** It does not cancel the first.
+
+## Documents
+
+Bayerisches Hauptstaatsarchiv, München (BayHStA), Gesandtschaft Paris 1534, political correspondence of the legation. The scans are
+on the site of the Bavarian State Archives (gda.bayern.de). **No image or crop is in this folder**: use the shelfmark and the image
+numbers.
+
+| Image | Folio | Date | From, to | Groups | Clear text in the volume |
+|---|---|---|---|---|---|
+| 298 | 270 | Munich, 16 July 1870, 2.05 pm, signed Bray | Foreign Ministry to the legation in Paris | 80 | none found |
+| 306 | 277 | Munich, 18 July 1870, 7.45 pm, no. 22446, by order, signature read "Pistel" (doubtful) | the same | 52 | none found |
+| 301 (measured piece) | 272 | draft of the legation, about 16-17 July 1870 | Paris to Munich | 150 | yes, above the figures |
+
+All images of volume 1534 (1-321) and images 1-62 of volume 1535 were looked through on reduced sheets for a decipherment of 298 and
+306; none was seen. The reports in clear were not compared with them line by line.
+
+## Texts
+
+**298**: Benützen Sie Ihren Urlaub, um hier mündlich Aufschluss zu ge[be]n. Geschäfte sind Rudhart zu übertragen. Wichtigere
+Papiere mitzunehmen.
+
+> Use your leave to give explanations here in person. Business is to be handed over to Rudhart. The more important papers are to be
+> brought along.
+
+18 words: 17 sure, 1 probable. **"geben" is probable, not sure**: its middle group, the 36th, is clearly 69 on the sheet, which is
+"für" in this key; the sense wants 97, "be". We take it as a slip in enciphering or transmission.
+
+**306**: Die verlangten Reisegelder für Militärs bewilligt unter Führung genauer Namenslisten.
+
+> The travel money requested for military men is granted, on condition that exact lists of names are kept.
+
+10 words, all sure. **"für" is sure**: the value 69 was first a guess from this telegram, and then turned up with its clear text in
+images 269, 270, 285 and 290.
+
+Capitals and punctuation are ours. `texts/decryption_*.txt` is the unedited output of the key.
+
+**Interpretation, not fact:** 298 can be understood as the recall of the envoy under cover of a leave. The telegram only says to use
+the leave to report in person, and to hand over the business. The draft of image 301 says an order has been carried out and announces
+a departure "morgen Abend"; that fits 298 but does not prove that it answers it.
+
+## System
+
+- Two-figure groups, 90 cells (10-99): letters, syllables, short words and one null (16), in alphabetical order running down the numbers.
+- The whole table slides by a constant k from one dispatch to the next: base = (code - 10 + k) mod 90 + 10. k = 0 for 298, 88 for 306.
+- **Rule of the shift, noticed after the fact:** the 7th group is the null, so k = 16 - (7th group), modulo 90. It holds in 19 of the 22
+  pieces checked, 298 and 306 among them, and in a 20th (277) once a struck-out group is left out: these are all 20 dispatches of July 1870
+  in that list. The two others are 288 right, a sheet without a null, and a draft of 1871 (Paris 1535, image 21), with the null at the end.
+  Images 288 left, 321 and 287 are not in the list. We see no rule for how the sender chose k.
+- `key.tsv`: 81 of 90 cells, 73 sure and 8 probable (one use each). Missing: 22, 41, 42, 49, 56, 63, 64, 83, 86.
+
+The four-figure Bavarian codes of the legations in Vienna and London (targets in PRs #3053 and #3078) do not apply: cut in fours, 31 of
+40 groups of 298 and 22 of 26 of 306 fall outside the range of the first, 25 and 17 outside the second.
+
+### Where the key comes from
+
+1. 42 cells from images 288 left, 321 and 287, compared by hand with their clear text (`verification/measure1/cle-base.tsv`). Their
+   figures were not kept in a file.
+2. 17 cells added **after** the first test (`cle-extension.tsv`), 13 of them from the sense of 298 and 306 themselves. Later each of these 13
+   was met again with a clear text beside it: "unter" in 288 right, the other twelve in the drafts.
+3. 22 cells added, and "end" corrected to "ent", after the second measurement, from 17 other images with clear text
+   (`drafts_with_cleartext.txt`; one reader, who knew the key).
+
+Every cell used in 298 and 306 is met in at least one piece that has its clear text.
+
+## Tests
+
+The protocols and result files in `verification/` are in French, kept as frozen. The hashes were made locally: **no outside timestamp.**
+
+1. **First criterion, not met** (`measure1/PREREG.md`, `RESULTAT.txt`). 298: the right shift is first of 90 (score 96.4), but 179 of 2000
+   shuffled keys score as well or better. 306: the right shift is not among the first three. The positive control, 288 right, failed too. The score is
+   a sum that rewards repeated long syllables; we think it was badly chosen, but that is said afterwards.
+2. **Image 288 right, after the fact** (`RESULTAT-288D.txt`). Its clear text (Dreissigtausend Mann eingeschifft Ostsee ...) is on the sheet. At
+   k = 16 the 42-cell key agrees on 56 of 56 covered groups (72 in all); best of 2000 shuffled keys at the same shift: 14. The shift was found
+   with the extended key. This is not a planned test.
+3. **Second criterion, met** (`measure2/PREREG2.md`, `RESULTAT2.txt`). Piece, 59-cell key, statistic, shift rule, bar (80% and above every
+   control) and controls were hashed before the image was opened by the agent who wrote the protocol; another agent had seen it reduced when
+   sorting the volume. Two readers without the key: 300 of 300 figures the same. 125 of 140 covered groups in agreement (89.3%), 10 groups not covered.
+   Next best shift: 31. 2000 shuffled keys, each free to choose its shift: at most 43 groups and 43.8%.
+   Limits: the clear text is that of one reader; its bracketed doubtful words were left out before the calculation by the agent who knew the key;
+   "Aber von" for "Dabei von" was left as read.
+
+Figures of 298 and 306: two readers, 264 of 264 the same. All other pieces but 301: one reader.
+
+To run again: `python -B scripts/decode.py`; in `verification/measure2/`: `cc -O2 -o dp dp.c`, then
+`python -B mesure2.py v301.txt cle-gelee-59.tsv ./dp 2000` (run again on 22 Dec 2026, same output). The compiled `dp` named in `GEL2.sha256` is not
+included. `mesure.py` needs Project Gutenberg texts 5323 and 34811, not included.
+
+## People
+
+Gideon Rudhart was posted to the Paris legation in February 1869 and appears as Bavarian representative in the lists for 1871-1877
+(Gesandtendatenbank, bavarikon; German Wikipedia). The envoy was Count Friedrich von Quadt-Wykradt-Isny (1868-1871 in the lists). Count
+Bray-Steinburg was the minister in Munich. We found no outside source that says who ran the legation after Quadt left in July 1870.
+
+## Prior art (22 Dec 2026)
+
+- **Repository** (main 69c4edb7): `catalogue.json`, `research/leads.json`, `unsolved.htm`, all `targets/` (NOTES and keyhunt files) and
+  `research/` searched for "Paris 1534", "Gesandtschaft Paris", "Quadt", "Rudhart", "22446", "Bray-Steinburg", and the catalogue and leads for Bavarian or
+  Munich entries dated 1860-1879: nothing on this volume or on images 298 and 306. Pull requests and issues searched for "Paris 1534" and
+  "Quadt", and the 94 open ones filtered by title and branch for Bavaria, Bray, Quadt, 1870 and 1534: only #3037, #3053 and
+  #3078, other Bavarian codes (1804 and the 1860s).
+- **DECODE** (public search): "Quadt", "Hohenzollern", "Paris 1534", "Bayerisches Hauptstaatsarchiv": no record. "Bray", "Gramont", "1870",
+  "Munich", "Gesandtschaft": nothing on this affair. "Bavaria": only the first lines of the results were looked at.
+- **Cryptiana** (S. Tomokiyo): the index page and the page crypto.htm searched for "Bavaria", "1870" and "Franco-Prussian": nothing. The other pages were
+  not searched.
+- **Bray-Steinburg, Denkwürdigkeiten (1901)**: the three machine texts on archive.org searched for Rudhart, Urlaub, Aufschluss, Namenslisten and
+  Reisegelder, with near spellings: no telegram found. The pages on the debate of 18-19 July 1870 (126-132) were gone through in the machine text: none is
+  printed there. The text is a poor reading of Fraktur, so this is weak evidence.
+- **Lord, The Origins of the War of 1870 (1924)**, full text: neither Quadt nor Rudhart.
+
+**Not consulted:**
+
+- R. Fester, *Briefe, Aktenstücke und Regesten zur Geschichte der Hohenzollernschen Thronkandidatur in Spanien* (1913): no text on archive.org, no pages
+  shown on Google Books, HathiTrust refused our script;
+- H. Oncken, *Die Rheinpolitik Kaiser Napoleons III.* (1926);
+- M. Doeberl, *Bayern und die Bismarckische Reichsgründung* (1925) and his other works;
+- K. Rack, on the German diplomats in Paris (2017), known only from a search-engine extract;
+- the page images of Bray-Steinburg's memoirs;
+- the Bavarian Hof- und Staatshandbuch for 1870;
+- the Munich side of the correspondence and the cipher files of the Foreign Ministry in the BayHStA;
+- the DECODE records of Bavarian archives beyond the first lines.
+
+So we do not say that these texts are unpublished. References and corrections are welcome.
+
+## Transcription doubts
+
+- 298, group 36 - read: 69; checked: image, decode, transcription (second reader); the sense wants 97, taken as a slip and counted as a hole
+
+## Remaining gaps
+
+- "geben" in 298: blocker `workable` (the Munich draft of the telegram would settle it).
+- Nine cells without a value and eight with one use: blocker `workable` (more drafts of 1870-71).
+- An independent reader for 298 and 306.
+
+## Escalation
+
+- siblings: done (17 images with clear text, volumes 1534 and 1535).
+- clear-pages: looked through on reduced sheets, no decipherment seen.
+- known-keys: Vienna and London codes of the 1860s, not applicable.
+- print: open, see "Not consulted".

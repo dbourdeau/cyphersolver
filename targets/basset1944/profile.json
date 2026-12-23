@@ -1,0 +1,209 @@
+{
+ "schema_version": 1,
+ "target": "basset1944",
+ "title": "Raymond Basset (Gourmette) to the BCRA via St George Violet, 1 August 1944 (catalogue 6106)",
+ "documents": [
+  {
+   "id": "A2398_77",
+   "read": "not read",
+   "shelfmark": "Service historique de la Défense, exhibit credits GR 28 P 11 75 and GR 28 P 11 77 jointly; dispatch serial A 2398/77 (Musée de la Résistance en ligne media 9312 verso)",
+   "date": "1 August 1944",
+   "year": 1944,
+   "country": "France",
+   "route": "Raymond Basset (Gourmette, France) -> BCRA (London), via St George Violet",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 290,
+    "distinct": 24,
+    "unit": "letters",
+    "measured": true,
+    "file": "A2398_77.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://museedelaresistanceenligne.org/musee/doc/image/verso/grande/9312.jpg",
+    "corrections": 0,
+    "image_quality": "good",
+    "notes": "Blue-purple teleprinter slip on pink paper, 58 five-letter groups (290 base letters) plus trailing 290 and header GR: 59. Independently transcribed from full and 3x zoomed crops by Jakub Frackiewicz with Gemini Neon High (22 Dec 2026; no independent human palaeographer check). Agrees 58/58 base groups with ShadowWolf (4 Dec 2021) and additionally records three parenthetical Morse alternates printed on the slip: NEEV(U)N, T(E)JELR, FRPES(D)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "transposition"
+  ],
+  "summary": "Probable SOE/BCRA A-Z (worked-out key) double columnar transposition of French plaintext in 58 five-letter groups (repeated ERMAS indicator, probable XERRB agent group, 275-letter inner body); silk key sheet absent and London marked the slip indecipherable.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 24,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "notes": "Sibling Gourmette telegram of 15 August 1944 (SHD GR 28 P 5 49, media 9317) carries header 'A Z D 1', directly confirming Gourmette's use of the A-Z worked-out-key double-transposition system in August 1944."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "Cipherbrain discussion (Klaus Schmeh and 14 comments, 3-4 Dec 2021), Musee de la Resistance en ligne (media 9312 and 9317), and archive/web searches for A 2398/77, ERMAS, and Gourmette provide a transcription and A-Z/WOK system identification, with no reading or key."
+  },
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Jakub Frackiewicz (kubafracek) directed the investigation with Gemini Neon High; no independent human palaeographer checked the transcription.",
+  "tools": [
+   "Python (targets/basset1944/solve_and_control.py)",
+   "lang/lm.py (fr-modern order-4 character LM)"
+  ],
+  "models": [
+   "Gemini Neon High"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "access",
+   "what": "Downloaded and inspected Musee de la Resistance en ligne media 9312 verso (1 Aug 1944), media 9312 recto (unrelated 18 Sep 1942 Reseau Johnny slip), sibling media 9317 (15 Aug 1944 Gourmette slip, SHD GR 28 P 5 49, confirming header 'A Z D 1'), neighbouring media 9308-9321, and Klaus Schmeh's 3 Dec 2021 Cipherbrain post with all 14 comments.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "Independently transcribed all headers, marginalia, footer, and 58 five-letter groups (290 letters) from full and 3x zoomed crops of 9312 verso into A2398_77.txt; verified 58/58 agreement with ShadowWolf (2021) and documented three printed Morse alternates (NEEV(U)N, T(E)JELR, FRPES(D)) plus the GR: 59 vs 58 groups + 290 discrepancy.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "statistics",
+   "technique": [
+    "frequency analysis",
+    "statistical test",
+    "repeat/pattern analysis"
+   ],
+   "what": "Measured inner 275-letter body (excluding ERMAS, XERRB, ERMAS): IC=0.07339 (290 letters: 0.07360), 24 distinct letters, 42.55% vowels, chi2 vs uniform = 273.84 (df=25), flat periodic IC 0.0666-0.0794 over periods 2-25, Pearson r=0.9185 and cosine=0.9600 against French unigrams (ahead of German, English, Spanish, Italian). Ruled out OTP and polyalphabetic substitution; confirmed transposition of French plaintext.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Tested Affine/Caesar/Atbash (312 keys), Vigenere and Beaufort (periods 1-25), and MASC simulated annealing (fr-modern order 4) against a planted 275-letter control from Gourmette's 15 Aug 1944 telegram (media 9317 raw) and 10 equal-budget shuffled controls. Planted MASC recovers French plaintext (-3.0230); real A 2398/77 (-4.0711) sits inside the shuffled controls (-4.1726 +/- 0.1221, max -4.0277, z=+0.83).",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "simulated annealing",
+    "language-model scoring",
+    "key-structure hypothesis"
+   ],
+   "what": "Tested Rail Fence (rails 2-20), Route/Scytale (widths 2-40), periodic block permutations (periods 3-7), 19 contextual keywords (single and double columnar), the 1942 recto 22-column key, and single columnar transposition SA (widths 2-30, both decryption and encryption directions, lengths 275/280/290) against planted 9317 controls and matched shuffled controls. Planted single columnar comes back fully at W=7 (-2.6567), in part at W=12 and 17 (-3.4456, -3.3163) and not at W=22 and 27, so single columnar is excluded only at small widths; real A 2398/77 (-4.0110 best at W=27) matches shuffled controls (-4.0487 at W=25).",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "key-structure hypothesis"
+   ],
+   "what": "Tested same-key double columnar transposition SA (W=7, 10, 13 in solve_and_control.py; exploratory sweep W=5..24 and small-width two-key probes) against planted 9317 controls and matched shuffled controls. Same-key SA recovers W=7 (-2.6567) on the planted control while real A 2398/77 (-4.8140) matches shuffled noise (-4.8049); at W>=10 and on general two-key WOK widths, ciphertext-only SA loses power even on planted controls without the silk key sheet or depth.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "none",
+  "method": "not solved",
+  "method_basis": "Unigram correlation, IC=0.0734, repeated ERMAS indicator, and sibling telegram media 9317 ('A Z D 1') identify an SOE/BCRA A-Z worked-out-key double columnar transposition of French plaintext; classical substitution and single-transposition families fail against planted and shuffled controls, while the A-Z silk key sheet is absent and London itself marked the slip indecipherable.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "schmeh",
+    "role": "new cipher",
+    "date": "2021-12-03",
+    "source": "https://scienceblogs.de/klausis-krypto-kolumne/2021/12/03/zwei-verschluesselte-nachrichten-der-resistance-aus-dem-zweiten-weltkrieg/",
+    "note": "Published the 1 August 1944 BCRA message on Cipherbrain."
+   },
+   {
+    "who": "shadowwolf",
+    "role": "transcription",
+    "date": "2021-12-04",
+    "source": "https://scienceblogs.de/klausis-krypto-kolumne/2021/12/03/zwei-verschluesselte-nachrichten-der-resistance-aus-dem-zweiten-weltkrieg/",
+    "note": "Cipherbrain comment #10 transcription of the 58 base five-letter groups."
+   },
+   {
+    "who": "brown",
+    "role": "pointer",
+    "date": "2021-12-04",
+    "source": "https://scienceblogs.de/klausis-krypto-kolumne/2021/12/03/zwei-verschluesselte-nachrichten-der-resistance-aus-dem-zweiten-weltkrieg/",
+    "note": "Cipherbrain comment #14 identification of the A-Z/WOK repeated indicator and 275-letter body."
+   },
+   {
+    "who": "shd",
+    "role": "pointer",
+    "source": "https://www.museedelaresistanceenligne.org/media.php?expo=&media=9312&sens=verso",
+    "note": "Archive holding GR 28 P 11 75 / GR 28 P 11 77 and sibling GR 28 P 5 49 (reproduced by Musee de la Resistance en ligne)."
+   },
+   {
+    "who": "kubafracek",
+    "role": "transcription",
+    "date": "2026-12-22",
+    "note": "Independent image verification of 9312 recto/verso (with Morse alternates and marginalia) and sibling 9317, plus controlled cryptanalytic tests with Gemini Neon High."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "A-Z worked-out-key silk sheet for indicator ERMAS",
+    "blocker": "no-key-material",
+    "detail": "No A-Z key sheet for Gourmette or second message in depth under indicator ERMAS has been located online; ciphertext-only SA cannot solve WOK-scale double columnar transposition."
+   },
+   {
+    "item": "Contemporary indecipherability and GR: 59 vs 58-group count",
+    "blocker": "no-key-material",
+    "detail": "London BCRA/SOE marked the slip THIS IS INDECIPHERABLE- despite holding Gourmette's A-Z keys (proved by 9317 two weeks later), indicating a field encryption error or dropped group."
+   },
+   {
+    "item": "Three Morse-uncertain letters",
+    "blocker": "illegible",
+    "detail": "Slip prints explicit operator alternatives NEEV(U)N, T(E)JELR, and FRPES(D)."
+   }
+  ]
+ }
+}

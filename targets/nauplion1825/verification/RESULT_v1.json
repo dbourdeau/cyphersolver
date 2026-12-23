@@ -1,0 +1,52 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "nauplion1825 (cat. 11882) H1 - Pre-registered Line-Split Holdout (L05-L06, 57 tokens) with Training-only key_v1",
+ "measured_at": "2026-12-22T07:49:36Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "e3d486e58031da9f0a83fb8d137c97572dc139be33bb504a76ae21591f15a744",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "f98b3abb4bb040d6ac08860906dd53204c2595ac2d30676bd956589b7a6b5e3d",
+  "key_v1.tsv": "eba6b430758cd83616faa0ce6e0505d0239fbedce90de6897e999f2f4445fa17",
+  "holdout_v1.txt": "ee01767a637a4a4ee1179fe1feaf1ffe2a73e125b65f792ab02e04f6e798ff5a",
+  "lexicon_v1.txt": "40e42ad0feaf55fefdfd47be94c619205e4c5ca2b1ad26229c0de5be3fb731f4"
+ },
+ "git": {
+  "manifest_commit": "8ab053a8a05a10ce750d46e18d3ad0cf2e2df342",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v1.sha256.tsr",
+   "time": "2026-12-22T07:49:33Z"
+  },
+  "head_at_measure": "8ab053a8a05a10ce750d46e18d3ad0cf2e2df342"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.12.10",
+ "metric": "lex",
+ "groups": 66,
+ "coverage": 0.8182,
+ "score": 0.2593,
+ "controls": {
+  "n": 9999,
+  "seed": 11882,
+  "best": 0.3333,
+  "p95": 0.1296,
+  "mean": 0.0478,
+  "sd": 0.0508,
+  "at_or_above_real": 7
+ },
+ "p_empirical": 0.0008,
+ "z": 4.16,
+ "criterion": {
+  "threshold": 0.4,
+  "margin": 0.2,
+  "bar": 0.5333
+ },
+ "verdict": "NOT VALIDATED"
+}

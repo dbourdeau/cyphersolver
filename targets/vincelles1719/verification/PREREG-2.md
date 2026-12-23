@@ -1,0 +1,6 @@
+# PREREG 2 — deuxième lecture aveugle (écrit avant de la lancer)
+- Lecteur 2 : sous-agent Opus, contexte neuf. Reçoit seulement les vignettes des passages NON glosés et la clé gelée (code, valeur, grade S/C/P). Ne voit ni transcription, ni lecture, ni HANDOFF du lecteur 1. Même famille de modèle et même clé : indépendance de l'oeil et de la phrase, pas de la clé.
+- Groupes : alignement global (distance d'édition) des suites de codes par page. Accord = groupes identiques / longueur de l'alignement. Transcription jugée fiable si >= 0,95 au total. Chaque désaccord est revu sur l'image ; non tranché = trou.
+- Mots : découpage du lecteur 1 = mots-lecteur1.txt (haché ici). Un mot est LU au compte strict seulement si : (1) tous ses groupes sont de grade S ou C, (2) le lecteur 2 a les mêmes groupes dans un même mot, noté S, (3) même texte après normalisation (accents, j=i=y, v=u, s/x/z final, élision ignorés). Une lettre isolée autre que a, y, l, d, s, n suivie d'un mot lu ne compte pas. Tout le reste (P compris) = trou.
+- Dénominateur : le plus grand des deux nombres de mots. Seuils : >= 95 % = lu ; sinon « lu en partie » si des phrases tiennent, sinon « décodé, non lu ». Compte en groupes donné à part.
+- Une seule comparaison ; aucune valeur de clé changée entre-temps.

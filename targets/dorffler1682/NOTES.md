@@ -405,8 +405,10 @@ written instead of a one-digit slip (count unchanged); on 18 June 1683 (p386) *w
 - [p418] two groups clipped at the binding (`10~` in *[le]ydet*, `9~` in *Span[he]im*) - blocker: needs-physical-access; the digits run into the fold of images 418-419; the gloss has *leydet* and *Spanheim*
 - [p418] the opening `35.8.18.2.3` before *hiesigen* - blocker: illegible; the division of the small digits at the line turn is doubtful (Mike German reads `18.23`) and no division gives the gloss's *allhiesigen*
 - [p418] a person's check of the 134 groups against images 418 and 419 - blocker: needs-physical-access for a person's check; the transcription is by AI sessions
+- [p301] 52 words at the binding of images 301 right, 302 left, 303 left and 304 left - blocker: needs-physical-access; five more words that the digits do not give (*ambassadus*, *sclussen*, *reli*, *woden*, *sarnowki*) - blocker: no-key-material
+- [p327] 20 words at the binding of images 326 left and 327 left - blocker: needs-physical-access; seven more words listed in `p327/README.md` - blocker: no-key-material
 
-Outside the documents counted here (no bar on the class): the left pages of images 303 and 304 (the rest of the despatch of 6 Dec 1682; open under catalogue 1772, the line ends run into the binding); the earlier pages of the despatch of 18 June 1683 (before image 386 right; open under catalogue 1772); the clear closing paragraph of 6 Dec 1682 (image 304 bottom, 305), not transcribed here; the other coded pages of 19/101 (1684-1685) and of 19/103 (images 33 to 36 and later), neither volume with a catalogue entry; the other cipher runs of 19/100 and 19/102 (catalogue 1772 and 1773).
+Outside the documents counted here (no bar on the class): the left pages of images 303 and 304 with images 301 right and 302 (the rest of the despatch of 6 Dec 1682; since 22 Dec 2026 read in part in `p301/`, not in the count above); the earlier pages of the despatch of 18 June 1683 (before image 386 right; open under catalogue 1772); the clear closing paragraph of 6 Dec 1682 (image 304 bottom, 305), not transcribed here; the other coded pages of 19/101 (1684-1685) and of 19/103 (images 33 to 36 and later), neither volume with a catalogue entry; the other cipher runs of 19/100 and 19/102 (catalogue 1772 and 1773).
 
 ## Escalation
 
@@ -494,13 +496,29 @@ Key: Mike German (Steps Ventures), transcription of the original key, CC BY 4.0.
 - **Credit & Image Conditions:** Transcribed, decoded, read, and translated by [minimumnz](https://github.com/minimumnz) with Gemini 4 Neon (Medium). No person checked the scans. Public Riksarkivet IIIF views only (`R0003596_00510`–`00511`, Public Domain Mark 1.0); no scans committed.
 
 
+## 6 December 1682, images 301 right, 302 left and right, 303 left, 304 left (`p301/`, added 22 Dec 2026)
+
+- **Archive:** Riksarkivet, *Diplomatica Polonica*, `SE/RA/2115/I/19/100` (`R0003594`, catalogue 1772): 99 cipher lines, 1119 code groups. With image 304 right and `p303/` this is all the cipher of the despatch.
+- **Count:** 373 cipher words: 307 as the key gives them, 9 with one digit changed inside a word, 57 holes, 52 of them at the binding. **307 of 373 (0.823), slips counted as holes: read in part.** With the slips 316 of 373 (0.847). Image 302 right alone, clear of the binding: 110 of 114 (0.965).
+- **What it says:** the Imperial resident Zierowski urges a secret alliance of the Emperor, Sweden and Poland and, in a letter of 24 November that Dörffler copies, wants no Swedish ambassador sent, so as not to alarm the French and Brandenburg. Dörffler thinks the reports of the alliance are spread on purpose from the court and from Danzig.
+- **Credit & Image Conditions:** Brice Dudout with Claude agents; key transcribed by Mike German. The Stockholm clerk's decipherment is on the page and the readers saw it. No person compared the transcription with the images. Public Riksarkivet IIIF views only (Public Domain Mark); no scans committed. Details in `p301/README.md`.
+
+
 ## 5 March 1683, image 326 right (`p326/`, added 18 Dec 2026)
 
-- **Archive:** Riksarkivet, *Diplomatica Polonica*, `SE/RA/2115/I/19/100` (`R0003594`, catalogue 1772), image `00326` right (27 cipher lines, 616 code groups). The despatch opens in clear on `00325` right and ends on `00327` right with the place, the date and the signature. Cipher stands on three of its pages; this is the second. `00326` left and `00327` left are not read.
+- **Archive:** Riksarkivet, *Diplomatica Polonica*, `SE/RA/2115/I/19/100` (`R0003594`, catalogue 1772), image `00326` right (27 cipher lines, 616 code groups). The despatch opens in clear on `00325` right and ends on `00327` right with the place, the date and the signature. Cipher stands on three of its pages; this is the second. `00326` left and `00327` are in `p327/` (22 Dec 2026).
 - **Files:** `p326/transcription_1683-03-05.txt`, `p326/decryption_1683-03-05.txt`, `p326/reading_1683-03-05.md`, `p326/translation_1683-03-05.md`, `p326/decode.py`, `p326/README.md` (the contributor's notes, with the transcription doubts, remaining gaps and escalation for this page), `p326/VERIFY.md`, and the blind passes, edits and counts in `p326/work/`; `key.tsv` and `key_corrections.tsv` identical to the parent folder.
 - **Count:** 202 cipher words (clear bridges excluded): 193 as the key gives them, 4 one-digit slips inside multi-group words (`102` for `112` in [daneben], `18` for `19` in [dürffen], `29` for `28` in [seyn], `181` for `101` in [ablauffe]), 5 holes (*use*, *gechrieben*, *rar*, *partisant*, *tausend*). Under the README one-digit-slip rule: **197 of 202 (0.975)**. Two words are left to the reviewer: the closing word *ablauffe[n]* takes its last letter from the first group of the next page, and *weil* is a whole-word group taken from a reader's second reading (229 *zwar* first). With either as a hole 196 of 202 (0.970), with both 195 of 202 (0.965). `p326/work/variants.py` prints the other variants; the page stays at or above 0.95 with any one of them refused; it goes under if all six second readings are refused (191 of 202, 0.946), if the five spellings and either flagged word are refused (191 or 190), or if the spellings and the slips are both refused (188, 0.931).
 - **What it says:** the affair of the burned cipher. The man sent to fetch a cipher has given himself out as ill; the Crown Treasurer's wife told the Grand Chancellor she had burned it three weeks before, though the letter in question was only fourteen days old. The Treasurer is said to have written that the King would hardly live two years and that France should think in good time of a successor who would depend on it. Dörffler concludes that he must have a bad conscience, and reports the alarm of the Brandenburgers.
 - **Credit & Image Conditions:** Transcribed, decoded, read and translated by Andrew Aymeloglu (<https://github.com/aaymeloglu>) with Claude; one independent read-only AI review against the image (Gemini 4 Neon through Antigravity). No person compared the transcription with the image. The Stockholm clerk's decipherment is on the page and two readings lean on it (*weil*, *vierzehen*). Public Riksarkivet IIIF views only (`R0003594_00325`-`00327`, Public Domain Mark); no scans committed.
+
+
+## 5 March 1683, images 326 left, 327 left and 327 right (`p327/`, added 22 Dec 2026)
+
+- **Archive:** Riksarkivet, *Diplomatica Polonica*, `SE/RA/2115/I/19/100` (`R0003594`, catalogue 1772): 35 cipher lines, 751 code groups. With `p326/` this is all the cipher of the despatch.
+- **Count:** 224 cipher words: 193 as the key gives them, 4 with one digit changed inside a word, 27 holes, 20 of them at the binding. **193 of 224 (0.862), slips counted as holes: read in part.** With the slips 197 of 224 (0.879).
+- **What it says:** the King had the Königsberg mail searched and found a letter to France by the Crown Treasurer Morstin, mostly in cipher; the Treasurer read it out as far as the cipher and said he would send home for the key. The last page has the Brandenburgers' complaint about the searching of their mail.
+- **Credit & Image Conditions:** Brice Dudout with Claude agents; key transcribed by Mike German. The Stockholm clerk's decipherment is on the page and both readers saw it. No person compared the transcription with the images. Public Riksarkivet IIIF views only (Public Domain Mark); no scans committed. Details in `p327/README.md`.
 
 
 ## 19/101 image 277 right, the despatch of 9 March 1685 (`v101p277/`, added 18 Dec 2026)

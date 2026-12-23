@@ -1,0 +1,35 @@
+# Sibling Comparison Specimen - SNA Amade-Uchtritz, box 136 (TMMP 2022, p. 9, fig. 8)
+# Source PDF: Eugen Antal and Pavol Marak, "Automated transcription of historical encrypted manuscripts,"
+#   Tatra Mountains Mathematical Publications 82 (2022), pp. 65-86, p. 73 (PDF p. 9), fig. 8
+#   URL: https://www.sav.sk/journals/uploads/0210163306_10-2478-tmmp-2022-0019_Opt.pdf#page=9
+#   PDF SHA-256: 0f6a04876aec353346466fbba5f4c5b78b4707465e4a10faac0c036ec0f586e1
+# Native Frame: Figure 8 (embedded CMYK JPEG XObject, 997x628 px, SHA-256: e602b162fd6694b693038a069859f577a316004a1cfc9d17e542d9612d07547c)
+# Context: Separate German dispatch from box 136 (Congress of Vienna era, c. 1814-1815) with contemporary
+#   German plaintext written directly below the continuous numerical cipher lines.
+#   Leading six digits of L1 (297640) are underlined with blank plaintext space below.
+#
+# Line 1 plaintext: [blank/underlined] Bei abgang meiner letzten briefe aus Wien
+297 640 21 62 520 502 70 38 16 33 63 97 71 37 76 88 70 66 31 25 19 65 28 77 25 415
+# Line 2 plaintext: vom siebenten dieses war [d]ie uebereinigung uber
+16 582 25 366 08 870 558 25 505 475 921 797 25 62 20 98 97 25 30 62 38 16 38 23 21
+# Line 3 plaintext: die polnischen und saechsischen angelegenheiten
+97 558 25 59 19 370 545 583 60 16 87 560 28 96 510 70 552 27 71 38 60 510 62 88 70 23
+# Line 4 plaintext: noch nicht zu Stande gekommen inzwischen
+521 583 70 62 96 993 776 23 95 17 70 10 27 529 18 35 70 46 57 130 76 59 25 15 583 25
+# Line 5 plaintext: aeusserte sich die allgemeine Stimmung immer
+70 17 25 23 33 97 88 582 583 558 25 809 32 73 56 22 095 30 67 16 38 62 67 35 97 35
+# Line 6 plaintext: mehr zu unserem Vortheil und man glaubte versi[chert]
+999 776 23 16 33 63 67 51 69 73 75 10 62 93 47 16 87 22 70 51 96 53 68 89 897 582
+#
+# Unambiguous partial key values witnessed by aligned repeats in TMMP 2022 fig. 8:
+#   558 25 = die (L2 dieses, L3 die, L5 die)
+#   582    = si  (L2 siebenten, L5 sich, L6 versi[chert])
+#   583    = ch / sch (L3 polnischen, L4 noch, L4 inzwischen, L5 sich)
+#   776    = zu  (L4 zu, L6 zu)
+#   999    = mehr (L6 mehr)
+#   16 87  = und (L3 und, L6 und)
+#   25     = e / ie (multiple)
+# Key-system contrast with #5300 (HistoCrypt 2023 fig. 7):
+#   - Digit '9' occurs 29/347 times (8.4%) inside 2- and 3-digit groups here vs 0/266 inside multi-digit groups in #5300.
+#   - Uses 2-digit '3x' (30, 31, 32, 33, 35, 37, 38) and 3-digit '2xx/5xx/6xx/7xx/8xx/9xx' groups; no '35xx/45xx' 4-digit groups.
+#   - Zero of the diagnostic 3-digit values (558, 582, 583, 776, 999, 510, 520, 521, 809, 870, 993) appear in #5300.

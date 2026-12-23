@@ -1,0 +1,243 @@
+[
+ {
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "region": "Germany",
+  "period": "1901-1950",
+  "language": "German",
+  "cls": "B",
+  "title": "Funkspruch 1942/97 not deciphered at Bergen and Stavanger, Küstenkurzwelle Westnorwegen, 23 March 1941 (Enigma, key day 23 March 1941)",
+  "year": 1941,
+  "date": "23 March 1941",
+  "correspondents": "Unidentified naval station (possibly a boat of the Hafenschutzflottille) to the coastal stations of western Norway; report Marine-Nachrichtenoffizier Bergen to Admiral der norwegischen Westküste",
+  "place": "Western Norway (Bergen, Stavanger)",
+  "shelfmark": "NARA, RG 242, T1022, roll 2706, frames 616-626 (Admiral der norwegischen Westküste, Funküberwachung file, B.Nr. G 2137, 2409, 2484)",
+  "folio_note": "49 four-letter groups (FT 1942/97: time group 1942 and serial 97, cf. 'Uhrzeitgruppe 2048/98' on f. 616; '802' written in the call column, meaning not stated), logged on f. 617 (Funktagebuch Nr. 50, M.N.O. Bergen, pp. 173-175): cmcv qypj qdxw ciqp aphv ... fmpr kamx psyo cmcv qypj. f. 616: the message 'konnte hier trotz Anwendung verschiedener Verfahren und Arbeitsgänge nicht entschlüsselt werden'; wrong message key assumed. f. 620 (Stavanger): 'nicht entziffert werden'. Repeat asked with FT 2048/98 ('Funkspruch 1942/97 unklar, neu, in anderer Form hergeben'); no answer. Full text in messages.json (nara242b-001).",
+  "importance": 2,
+  "solvability": 3,
+  "difficulty": 4,
+  "status": "Not deciphered by the receiving stations (f. 616: Bergen; Kristiansand and Lister also asked for groups); sender never identified; no later reading found.",
+  "why": "A Kriegsmarine Enigma message that the German stations themselves could not decipher, with the whole ciphertext and the indicator groups logged.",
+  "score_note": "One message, 49 groups, typed log copy, plus repeat-request variants on f. 618.",
+  "verify": "Check whether British intercepts (HW 18 / ADM 223) hold the message; try Schlüssel M Heimische Gewässer settings of 23 March 1941 if a key list survives.",
+  "source": "US National Archives, RG 242, microfilm T1022, roll 2706, NAID 338404991, file PG/47316 (Admiral der norwegischen Westküste, 1940-41).",
+  "links": [
+   {
+    "label": "National Archives Catalog, T1022 roll 2706, frame 617",
+    "href": "https://catalog.archives.gov/id/338404991?objectPage=617"
+   },
+   {
+    "label": "frame 616 (report)",
+    "href": "https://catalog.archives.gov/id/338404991?objectPage=616"
+   }
+  ],
+  "record": "bergen_19410323",
+  "messages": [
+   "nara242b-001"
+  ],
+  "message_count": 1,
+  "system": "Enigma (Schlüssel M assumed; the file says Kr.-F.T. and Spruchschlüssel)",
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane nara_242b",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://catalog.archives.gov/id/338404991?objectPage=617",
+    "extent": "ff. 616 and 617 viewed whole by the independent second reader (all 49 groups agree); ff. 614-627 read in OCR by the lane",
+    "cipher": "cmcv qypj qdxw ciqp aphv ... kamx psyo cmcv qypj (49 groups)"
+   },
+   "prior_art": {
+    "decode": "DECODE dump files (research/catalogue_harvest/decode/, views*.jsonl and batches) searched by script for every adjacent group pair, 22 Dec 2026: nothing (dump text only, not DECODE's images).",
+    "tomokiyo": "Not checked as such; the repository-wide group-pair search found nothing.",
+    "lasry": "Not checked beyond the repository-wide group-pair search: nothing.",
+    "edition": "No printed edition found; the film is the only source seen.",
+    "literature": "The lane's web search for the groups left no trace (not checked); no published reading of this message found. Published-break search (22 Dec 2026, second reader): Erskine, 'Captured Kriegsmarine Enigma Documents at Bletchley Park', Cryptologia 32:3 (2008), p. 201: the February 1941 keylist taken from Krebs (4 March 1941) let Hut 8 read individual February and March 1941 messages by 'Einsing' and rebuild the bigram tables; so a Bletchley decrypt of this traffic may exist in TNA (class not checked; 'HW 18 / DEFE 3' is from memory). No published Heimische Gewässer daily settings or bigram tables for February or March 1941 were found (web searches; the cryptocellar.org BGAC index, as summarised by one fetch, lists Army 1941 messages and later naval material, none of February-March 1941; Schmeh's list of unsolved WWII cryptograms, scienceblogs 12 Feb 2021, does not include it). The corrected indicator groups could therefore not be tried with a published key."
+   },
+   "key_check": "No key list for 23 March 1941 held. The file supplies the Kenngruppen and the stations' failure note only.",
+   "duplicates": "Groups searched in catalogue.json, leads.json and other lanes' ready.json: no match.",
+   "searches": [
+    {
+     "query": "\"cmcv qypj\" OR \"agwz fmpz\" OR \"ojtj srdv\" Enigma (web)",
+     "result": "nothing relevant"
+    },
+    {
+     "query": "known.py \"T1022 roll 2706\" \"Bergen\" \"March 1941\"",
+     "result": "no hits for the roll; 'Bergen' only unrelated entries"
+    },
+    {
+     "query": "pairs.py (independent second reader, 22 Dec 2026): every adjacent group pair of the four messages in catalogue.json, leads.json, research/catalogue_harvest/decode/* and every other research/**/*.json",
+     "result": "no hit"
+    }
+   ]
+  }
+ },
+ {
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "region": "Germany",
+  "period": "1901-1950",
+  "language": "German",
+  "cls": "B",
+  "title": "U-Jäger 171, two Enigma messages of 16 February 1941, the first sent with the book instead of the enciphered indicator groups, Küstenkurzwelle Westnorwegen (key day 16 February 1941, 2 messages)",
+  "year": 1941,
+  "date": "16 February 1941",
+  "correspondents": "U-Jäger 171 (17. U-Jagdflottille) to the coastal stations of western Norway; report M.N.O. Bergen to OKM (2. Skl.), Gruppe Nord, Admiral Norwegen",
+  "place": "Western Norway",
+  "shelfmark": "NARA, RG 242, T1022, roll 2706, frames 666-675 (Funkverstoß U-Jäger 171, B.Nr. G 213, G 967)",
+  "folio_note": "FT 1328/51 (31 groups, f. 667): agwz fmpz htze rayk qexq ... kpoz jxcv vrzg agwz fmpz. FT 1340/54 (24 groups, f. 668): ojtj srdv vsfk srtw ocnf ... fvoj jjck qfgo ojtj srdv. Report f. 666 (M.N.O. Bergen G 213, 17 Feb 1941): FT 1328 'war nicht zu lösen'; it had been sent with the book Kenngruppen agwz/fmpz; when asked, the station gave groups 1 and 31 as zchl and tolt (the enciphered Funkkenngruppen). FT 1340 was sent at 1425 by the same station (recognised by tone and keying); no error is reported for it. f. 672: 'der verschlüsselte Klartext richtig diktiert wurde'. The log heading reads '16.11.' (for 16.II.). Key slips 720851 and 720857 (the second for OKM only) were enclosed but are not on the film. Full texts in messages.json. On f. 668 Bergen also asked for group 18 of FT 1340 and was given cdbz (logged 'w 18 cdbc..... cdbz w 18 cdbz'); the first copy reads trdp(z).",
+  "importance": 2,
+  "solvability": 3,
+  "difficulty": 4,
+  "status": "FT 1328 could not be read on receipt (wrong indicator groups); whether it was read after the correction is not stated (inference only); FT 1340 shows no failure but had group 18 repeated as cdbz. No clear text of either is filed: the key slips 720851/720857 went to OKM and are not on the film. Unread here.",
+  "why": "Two complete Kriegsmarine Enigma messages of one day, one with a documented indicator error and its corrected indicator groups.",
+  "score_note": "Two messages, 55 groups; typed log copies.",
+  "verify": "Look for the key slips 720851 and 720857 and the clear texts in OKM 2. Skl. files; check British intercepts for 16 Feb 1941.",
+  "source": "US National Archives, RG 242, microfilm T1022, roll 2706, NAID 338404991, file PG/47316.",
+  "links": [
+   {
+    "label": "National Archives Catalog, T1022 roll 2706, frame 667",
+    "href": "https://catalog.archives.gov/id/338404991?objectPage=667"
+   },
+   {
+    "label": "frame 668",
+    "href": "https://catalog.archives.gov/id/338404991?objectPage=668"
+   },
+   {
+    "label": "frame 666 (report)",
+    "href": "https://catalog.archives.gov/id/338404991?objectPage=666"
+   }
+  ],
+  "record": "ujaeger171_19410216",
+  "messages": [
+   "nara242b-002",
+   "nara242b-003"
+  ],
+  "message_count": 2,
+  "system": "Enigma (Schlüssel M, Kenngruppen procedure)",
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane nara_242b",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://catalog.archives.gov/id/338404991?objectPage=667",
+    "extent": "ff. 667 and 668 viewed whole by the independent second reader (all 31 and 24 groups agree; group 18 correction found); f. 666 and 709 not re-viewed by this reader; ff. 662-712 read in OCR by the lane",
+    "cipher": "agwz fmpz htze rayk qexq ... jxcv vrzg agwz fmpz; ojtj srdv vsfk ... qfgo ojtj srdv"
+   },
+   "prior_art": {
+    "decode": "DECODE dump files (research/catalogue_harvest/decode/, views*.jsonl and batches) searched by script for every adjacent group pair, 22 Dec 2026: nothing (dump text only, not DECODE's images).",
+    "tomokiyo": "Not checked as such; the repository-wide group-pair search found nothing.",
+    "lasry": "Not checked beyond the repository-wide group-pair search: nothing.",
+    "edition": "No printed edition found; the film is the only source seen.",
+    "literature": "The lane's web search for the groups left no trace (not checked). The report of 11 Jan 1941 on f. 709 gives clear texts of two other U-Jäger 171 messages, not these. Published-break search (22 Dec 2026, second reader): Erskine, 'Captured Kriegsmarine Enigma Documents at Bletchley Park', Cryptologia 32:3 (2008), p. 201: the February 1941 keylist taken from Krebs (4 March 1941) let Hut 8 read individual February and March 1941 messages by 'Einsing' and rebuild the bigram tables; so a Bletchley decrypt of this traffic may exist in TNA (class not checked). No published Heimische Gewässer daily settings or bigram tables for February or March 1941 were found (web searches; the cryptocellar.org BGAC index, as summarised by one fetch, lists Army 1941 messages and later naval material, none of February-March 1941; Schmeh's list of unsolved WWII cryptograms, scienceblogs 12 Feb 2021, does not include it). The corrected indicator groups could therefore not be tried with a published key."
+   },
+   "key_check": "No key list held. The file gives the corrected Kenngruppen zchl/tolt for FT 1328 (book groups agwz/fmpz). No published key settings for 16 February 1941 found, so not tested.",
+   "duplicates": "No match in catalogue.json, leads.json or other lanes.",
+   "searches": [
+    {
+     "query": "OCR of roll 2706 searched for 1328 and 1340 and for clear versions",
+     "result": "Only the log, the reports and the procedure orders (ff. 675-686)."
+    },
+    {
+     "query": "known.py \"U-Jäger 171\" \"Bergen\" \"February 1941\"",
+     "result": "only lane nara_242b's README"
+    },
+    {
+     "query": "pairs.py (independent second reader, 22 Dec 2026): every adjacent group pair of the four messages in catalogue.json, leads.json, research/catalogue_harvest/decode/* and every other research/**/*.json",
+     "result": "no hit"
+    }
+   ]
+  }
+ },
+ {
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "region": "Germany",
+  "period": "1901-1950",
+  "language": "German",
+  "cls": "B",
+  "title": "Chef des Admiralstabs to General Ludendorff, partly coded telegram on the eastern armistice terms, 17 December 1917",
+  "year": 1917,
+  "date": "17 December 1917",
+  "correspondents": "Chef des Admiralstabs der Marine (Holtzendorff) to the Vertreter des Admiralstabes im Großen Hauptquartier, for General Ludendorff",
+  "place": "Berlin → Großes Hauptquartier",
+  "shelfmark": "NARA, RG 242, T1022, roll 948, frames 787-789 (file 'V 1a Waffenstillstand Osten', K.Z. 75811, B 43721 B IV)",
+  "folio_note": "German clear text with about 100 five-figure code groups for the key words: '1.) 32146 08629 als 43606 75318 ist durch 74472 noch so guten 07648 ...', '3.) 19436 des 46419: 64544 54495 von 01159 22436 bis zu 41567 ...', last group 12362 ('meine 12362 B 36232 vom 28.X.1917 an den Reichskanzler'). Answers Fernspruch 2072 of 17.XII. Draft on the printed form 'Noch heute! Telegramm an:' with 'V.A. Ch. zum Numerieren und Chiffrieren' (f. 788; f. 787 is the same page with a clear telegram of 8.12.17, Haas, K.Z. 73390, laid over it). No clear copy found on ff. 770-800 or by number in rolls 660-1033. Groups in messages.json (nara242b-004).",
+  "importance": 3,
+  "solvability": 4,
+  "difficulty": 2,
+  "status": "Code words unread; no clear copy found on ff. 780-795 (second reader) or in the earlier OCR search.",
+  "why": "The naval chief's position on the Brest-Litovsk armistice (Baltic, islands, demarcation line), with clear context around every code group.",
+  "score_note": "One message, about 100 code groups in running German text, typed.",
+  "verify": "Compare with the deciphered lists of the WWI Cipher Repository, which were not consulted; look for B 36232 (28 Oct 1917) and the Reichskanzler letter in PAAA or BA-MA RM 5.",
+  "source": "US National Archives, RG 242, microfilm T1022, roll 948, NAID 336699062.",
+  "links": [
+   {
+    "label": "National Archives Catalog, T1022 roll 948, frame 787",
+    "href": "https://catalog.archives.gov/id/336699062?objectPage=787"
+   }
+  ],
+  "record": "admstab_ludendorff_19171217",
+  "messages": [
+   "nara242b-004"
+  ],
+  "message_count": 1,
+  "system": "Five-figure code of the Admiralstab (not identified)",
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane nara_242b",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://catalog.archives.gov/id/336699062?objectPage=787",
+    "extent": "ff. 788 and 789 viewed whole by the independent second reader: all groups of the stored sequence agree in order; f. 787 not re-viewed; ff. 770-800 read in OCR by the lane (ff. 770-779, 796-800 by neither second reader)",
+    "cipher": "32146 08629 43606 75318 74472 ... 05553 19436 01159 ... 54351 12362"
+   },
+   "prior_art": {
+    "decode": "Neighbouring group pairs searched by script in the cached DECODE dumps: no match (record text only, not the images).",
+    "tomokiyo": "known.py, which searches the repository notes, has no entry for roll 948. The Cryptiana site itself was not checked.",
+    "lasry": "The repository-wide search for group pairs gave no match. Lasry's own work was not checked.",
+    "edition": "Not checked in printed document editions on Brest-Litovsk.",
+    "literature": "One general web search for the telegram returned only general pages on the armistice, no text or reading of it. The stored undeciphered and unidentified lists of ww1ciphers.com have no T1022 item, and one web search limited to that domain returned only general pages; the site's deciphered lists were not consulted."
+   },
+   "key_check": "No codebook held; the clear context gives grammatical slots for every group.",
+   "duplicates": "Groups searched in catalogue.json, leads.json and other lanes: no match.",
+   "searches": [
+    {
+     "query": "OCR of T1022 rolls 660-1033 for 2072, 43721, 75811, B 36232",
+     "result": "B 36232 cited on 948.534, 948.861, 1017.5-6; text not found"
+    },
+    {
+     "query": "known.py \"T1022 roll 948\" \"Ludendorff\" \"December 1917\"",
+     "result": "no hits for the roll; 'Ludendorff' only the 1918 Stockholm entries"
+    },
+    {
+     "query": "pairs.py (independent second reader, 22 Dec 2026): every adjacent group pair of the four messages in catalogue.json, leads.json, research/catalogue_harvest/decode/* and every other research/**/*.json",
+     "result": "no hit"
+    },
+    {
+     "query": "research/vetting_2026-12-12_dbourdeau/ww1.json: stored copies of the undeciphered and unidentified lists of ww1ciphers.com, compared by roll and archive reference",
+     "result": "No T1022 item among the 185 listed, so no match. The site's deciphered lists were not consulted."
+    },
+    {
+     "query": "T1022 roll 948 Chef des Admiralstabs to Ludendorff 17 December 1917 armistice telegram code (web search limited to the domain ww1ciphers.com, 22 Dec 2026)",
+     "result": "Only general pages of the site came back (home page, the chapter on U-boat call signs). None names the roll, the ship or office, or the message. The search engine indexes few of its pages, and the site's deciphered lists were not consulted."
+    },
+    {
+     "query": "Holtzendorff Ludendorff 17 December 1917 telegram armistice Brest-Litovsk Baltic Sea islands demarcation line navy naval terms Admiralstab (general web search)",
+     "result": "General pages on the armistice and on Holtzendorff. The telegram is not named."
+    }
+   ]
+  }
+ }
+]

@@ -1,0 +1,59 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v6.json",
+ "name": "condestable1675 C6: key v4 (key v3 pairs + C3 + 9 May 1674; frozen 20 Dec 2026) on the Constable's letter of 10 April 1675 (Mss/2414 ff. 183r-184r) against its translation of the time (ff. 181r-v)",
+ "measured_at": "2026-12-20T22:19:14Z",
+ "manifest": "MANIFEST_v5.sha256",
+ "manifest_sha256": "a7ca016fad9916cc1a016efcab70340276482ea1ab5e534516c9b848cf50859c",
+ "frozen_files": {
+  "PROTOCOL_v5.json": "514087e438eb787a451fa2f893a871ee0f811c6d7a13fef5930e85e7fa2aad7c",
+  "PROTOCOL_v6.json": "12917a7486b263d785695d250d0a04c42d4790c4a79923b25a6d252b8918dd92",
+  "PROTOCOL_C5.md": "d0bc00f136a52cc66fdd679bc7081c9dab57cb3ac6d7ad15360a747c5d8172dc",
+  "key_v3.tsv": "fd332f2aea32b7179f7b3232ad50dec48a4d6fec552b162b67483cc0f030d92a",
+  "key_v4.tsv": "3b13c48be17207585842fc13b466dff3904b4a1af8cf20f55581aff00332cec8",
+  "holdout_v5.txt": "ce8d1a5f30924b875243e44bfdc2f5c631c46538687151a414245fd50482d0de",
+  "reference_v5.txt": "2c0d020f6512c55d7aaf44063a6bcfe5b9cb3a3902f24a39ebcb697b5b84e5bc",
+  "../transcription/C0410_cipher_settled.tsv": "da29ed332d8a70742e0dd68cc66a9886625840499a3cc0fcd405315e2927ee5f",
+  "../transcription/C0410_decisions.tsv": "3e7681f53230059fc3d8018c376f12a1d02005e64024e52d3c7c90c55e87d0df",
+  "../transcription/raw/C0410_translation_RY.tsv": "05ad7760bfc9a445c91fa7f719b24002bfafcb02ec356ab839f86007738bff0b",
+  "../scripts/build_holdout_C5.py": "12547dc416c46b00074fb38b6bd7737dd8143b7659547ce26463d28e3f85da90"
+ },
+ "git": {
+  "manifest_commit": "7c6faae2cd5b44a8b4d6beb4f7f82d800be16919",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v5.sha256.tsr",
+   "time": "2026-12-20T22:19:09Z"
+  },
+  "head_at_measure": "7c6faae2cd5b44a8b4d6beb4f7f82d800be16919"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "e49f22a1e63b45781c49d618ff97f37084335996b84708879d14421a9d7088cf"
+ },
+ "python": "3.9.6",
+ "metric": "char",
+ "groups": 353,
+ "coverage": 0.915,
+ "score": 0.6683,
+ "controls": {
+  "n": 200,
+  "seed": 16750411,
+  "best": 0.2203,
+  "p95": 0.1865,
+  "mean": 0.128,
+  "sd": 0.0365,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 14.8,
+ "criterion": {
+  "threshold": 0.7,
+  "margin": 0.3,
+  "bar": 0.7
+ },
+ "verdict": "NOT VALIDATED"
+}
