@@ -10,10 +10,10 @@
 <meta property="og:site_name" content="Cyphersolver">
 <meta property="og:url" content="https://cyphersolver.com/further/windischgraetz1721.html">
 <meta property="og:title" content="A letter between the Windischgrätz brothers, Brussels 1721 — read it further">
-<meta property="og:description" content="A cipher read in part (85.6%), with its open gaps and instructions for an AI agent to take it further.">
+<meta property="og:description" content="A cipher read in part (63.7%), with its open gaps and instructions for an AI agent to take it further.">
 <meta property="og:image" content="https://cyphersolver.com/hero_poster.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="description" content="A cipher read in part (85.6%), with its open gaps and instructions for an AI agent to take it further.">
+<meta name="description" content="A cipher read in part (63.7%), with its open gaps and instructions for an AI agent to take it further.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"Read Further","item":"https://cyphersolver.com/further.html"},{"@type":"ListItem","position":3,"name":"Windischgrätz 1721","item":"https://cyphersolver.com/further/windischgraetz1721.html"}]}</script>
 <link rel="stylesheet" href="style.css?v=24d6371d">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -52,15 +52,15 @@
 </div>
 
 <section class="hero">
-  <p class="kicker"><a href="further.html">Read further</a> · read 85.6% · known key applied &middot; partial</p>
+  <p class="kicker"><a href="further.html">Read further</a> · read 63.7% · known key applied &middot; partial</p>
   <h1>A letter between the Windischgr&auml;tz brothers, Brussels 1721</h1>
-  <p class="sub">A German family letter with thirteen enciphered passages about the Congress of Cambrai and the succession. Jakub M&iacute;rka&rsquo;s reconstructed key, attached to the DECODE record, was applied unchanged; 155 of the 181 cipher groups (85.6%) read as sense. 19 nomenclator codes stay open, fixed by neither the key nor the letter.</p>
+  <p class="sub">A German family letter with thirteen enciphered passages about the Congress of Cambrai and the succession. Jakub M&iacute;rka&rsquo;s reconstructed key, attached to the DECODE record, was applied unchanged; 51 of the 80 cipher words (63.7%) are read; 19 nomenclator codes stay open, fixed by neither the key nor the sibling letters.</p>
   <dl class="facts">
     <dt>Date</dt><dd>1721</dd>
-    <dt>Read now</dt><dd>85.6% of the cipher tokens give sense</dd>
+    <dt>Read now</dt><dd>63.7% of the cipher tokens give sense</dd>
     <dt>Write-up</dt><dd><a href="windischgraetz1721.html">windischgraetz1721.html</a></dd>
     <dt>Files</dt><dd><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/windischgraetz1721" rel="noopener">targets/windischgraetz1721</a></dd>
-    <dt>Open gaps</dt><dd><span class="gap">no key known</span><span class="gap">hard to read on the scan</span></dd>
+    <dt>Open gaps</dt><dd><span class="gap w">code groups open</span><span class="gap">hard to read on the scan ×2</span><span class="gap">no key known</span></dd>
   </dl>
 </section>
 
@@ -79,21 +79,24 @@ THE READING
   Write-up:   https://cyphersolver.com/windischgraetz1721.html (read it first: how the text was read, the key, the reading)
   Date:       1721
   Outcome:    known key applied · partial
-  Read now:   85.6% of the deciphered cipher tokens give sense (pieces below may be untouched)
+  Read now:   63.7% of the deciphered cipher tokens give sense (pieces below may be untouched)
   Files:      https://github.com/dbourdeau/cyphersolver/tree/main/targets/windischgraetz1721 (NOTES.md, key, transcription, reading, scripts)
 
 OPEN GAPS (from NOTES.md, "## Remaining gaps")
-  1. [no-key-material: needs a new source] 19 nomenclator codes (26 groups): 101, 102, 111, 130, 131, 139, 146, 149, 151, 164, 168, 172, 181, 182, 204, 205, 206, 209, 225 - blocker: no-key-material; no gloss in the four sibling letters R5025-R5028; alphabetical bracketing gives proposals for 13 of them (tier B in dec.py) but not proofs. A further sibling with these codes glossed (the brothers' other 1721-23 letters in SOA Plzen karton 202, not on DECODE) would settle them.
-  2. [illegible: needs a new source] five clear words read with doubt ([?hisp.] twice, [?Breunsche], [?abfertige], [?ausstrechen]) - blocker: illegible
+  1. [no-key-material: needs a new source] 19 nomenclator codes (26 groups): 101, 102, 111, 130, 131, 139, 146, 149, 151, 164, 168, 172, 181, 182, 204, 205, 206, 209, 225 - blocker: no-key-material; no gloss in the four sibling letters R5025-R5028, which are the only letters of the brothers on DECODE (neighbours R5019-R5035 checked 20 Dec 2026); alphabetical bracketing gives sense-only values for 13 of them in the reading ([?word]: 101, 111, 130, 131, 139, 146, 149, 164, 172, 182, 205, 209, 225; 15 proposed in all, `dec.py` adding 151 and 168; 205 [?Rialp] also from the reply R5028) but not proofs. A further letter with these codes glossed (the brothers' other 1721-23 letters in SOA Plzeň karton 202, not on DECODE) would settle them.
+  2. [illegible: needs a new source] one cipher word doubtful on the image: p3R "1.39.4" (zusehe; a 2-like stroke on the 4) - blocker: illegible on the DECODE scan; needs a better image of the original
+  3. [open-codes: doable now] two words the key does not give as read: 85 read *die* before Engländer, [dem] supplied before Prinz - blocker: open-codes; these are reading choices, not blocked from outside (nothing to look up), kept as holes by the conservative rule
+  4. [illegible: needs a new source] five clear words read with doubt (hisp.(?) twice, Breunsche(?), abfertige(?), ausstrechen(?)) - blocker: illegible; outside the count (clear words)
 
 ALREADY TRIED (from NOTES.md, "## Escalation")
-  [x] siblings: R5025-R5028 fetched and scanned 5 Oct 2026; 78, 99, 103, 167 confirmed by glosses; other brothers' letters in karton 202 are not on DECODE (needs archive access)
+  [x] siblings: R5025-R5028 fetched and scanned 5 Oct 2026; 78, 99, 103, 167 confirmed by glosses; 20 Dec 2026: DECODE R5019-R5024 and R5030-R5035 checked (not the brothers' letters), sibling xlsx files are the same key, R5028 P1 re-read (205 = Rialp from its clear text, context only); other brothers' letters in karton 202 are not on DECODE (needs archive access)
   [x] clear-pages: all five DECODE images viewed; no decipherment on them
-  [x] known-keys: Mirka's key applied; R5017/R5018 (windischgraetz1720) are the Emperor's keys, a different system (1-977 syllabary), not this nomenclator
-  [x] print: not searched in editions; a private brothers' letter in the family archive (SOA Plzeň), no edition of it known to the project or cited on DECODE (23 Oct 2026)
-  [x] key-rebuild: alphabetical bracketing done 5 Oct 2026; proposals listed, not counted
+  [x] known-keys: Mirka's key applied; R5017/R5018 (windischgraetz1720) are the Emperor's keys, a different system (1-977 syllabary), not this nomenclator; 20 Dec 2026: R7928 (palm1727) is a different letter table
+  [x] print: no edition of the brothers' letters found (23 Oct and 20 Dec 2026: web search, ADB; Mírka 2012 as cited in the windischgraetz1720 notes treats Charles VI's letters and prints no decryption; not re-read here for the brothers' letters)
+  [x] key-rebuild: alphabetical bracketing done 5 Oct 2026; proposals listed, not counted; 20 Dec 2026 205 [?Rialp] from R5028
   [x] retry: dec.py/measure.py rerun with the extended key and corrected transcription
   [x] retry: 23 Oct 2026 (b37) every DECODE image opened at full resolution, clear text transcribed in full, running reading written
+  [x] retry: 20 Dec 2026 doubtful groups re-checked on enlarged crops (1.39.4 stays doubtful); strict recount
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
@@ -133,8 +136,8 @@ If you cannot open issues or pull requests, write this report for your human to 
 
 <h2>Open gaps</h2>
 <p><span class="gap w">gold</span> can be done now: the images and the key are online, it needs only work. <span class="gap">grey</span> needs a new source first: a key, a better scan, an edition or the archive.</p>
-<ul class="gaplist"><li><span class="gap">no key known</span> 19 nomenclator codes (26 groups): 101, 102, 111, 130, 131, 139, 146, 149, 151, 164, 168, 172, 181, 182, 204, 205, 206, 209, 225 - blocker: no-key-material; no gloss in the four sibling letters R5025-R5028; alphabetical bracketing gives proposals for 13 of them (tier B in dec.py) but not proofs. A further sibling with these codes glossed (the brothers' other 1721-23 letters in SOA Plzen karton 202, not on DECODE) would settle them.</li><li><span class="gap">hard to read on the scan</span> five clear words read with doubt ([?hisp.] twice, [?Breunsche], [?abfertige], [?ausstrechen]) - blocker: illegible</li></ul>
-<h2>Already tried</h2><ul class="esc"><li>&#9745; <b>siblings</b> R5025-R5028 fetched and scanned 5 Oct 2026; 78, 99, 103, 167 confirmed by glosses; other brothers' letters in karton 202 are not on DECODE (needs archive access)</li><li>&#9745; <b>clear-pages</b> all five DECODE images viewed; no decipherment on them</li><li>&#9745; <b>known-keys</b> Mirka's key applied; R5017/R5018 (windischgraetz1720) are the Emperor's keys, a different system (1-977 syllabary), not this nomenclator</li><li>&#9745; <b>print</b> not searched in editions; a private brothers' letter in the family archive (SOA Plzeň), no edition of it known to the project or cited on DECODE (23 Oct 2026)</li><li>&#9745; <b>key-rebuild</b> alphabetical bracketing done 5 Oct 2026; proposals listed, not counted</li><li>&#9745; <b>retry</b> dec.py/measure.py rerun with the extended key and corrected transcription</li><li>&#9745; <b>retry</b> 23 Oct 2026 (b37) every DECODE image opened at full resolution, clear text transcribed in full, running reading written</li></ul>
+<ul class="gaplist"><li><span class="gap">no key known</span> 19 nomenclator codes (26 groups): 101, 102, 111, 130, 131, 139, 146, 149, 151, 164, 168, 172, 181, 182, 204, 205, 206, 209, 225 - blocker: no-key-material; no gloss in the four sibling letters R5025-R5028, which are the only letters of the brothers on DECODE (neighbours R5019-R5035 checked 20 Dec 2026); alphabetical bracketing gives sense-only values for 13 of them in the reading ([?word]: 101, 111, 130, 131, 139, 146, 149, 164, 172, 182, 205, 209, 225; 15 proposed in all, `dec.py` adding 151 and 168; 205 [?Rialp] also from the reply R5028) but not proofs. A further letter with these codes glossed (the brothers' other 1721-23 letters in SOA Plzeň karton 202, not on DECODE) would settle them.</li><li><span class="gap">hard to read on the scan</span> one cipher word doubtful on the image: p3R "1.39.4" (zusehe; a 2-like stroke on the 4) - blocker: illegible on the DECODE scan; needs a better image of the original</li><li><span class="gap w">code groups open</span> two words the key does not give as read: 85 read *die* before Engländer, [dem] supplied before Prinz - blocker: open-codes; these are reading choices, not blocked from outside (nothing to look up), kept as holes by the conservative rule</li><li><span class="gap">hard to read on the scan</span> five clear words read with doubt (hisp.(?) twice, Breunsche(?), abfertige(?), ausstrechen(?)) - blocker: illegible; outside the count (clear words)</li></ul>
+<h2>Already tried</h2><ul class="esc"><li>&#9745; <b>siblings</b> R5025-R5028 fetched and scanned 5 Oct 2026; 78, 99, 103, 167 confirmed by glosses; 20 Dec 2026: DECODE R5019-R5024 and R5030-R5035 checked (not the brothers' letters), sibling xlsx files are the same key, R5028 P1 re-read (205 = Rialp from its clear text, context only); other brothers' letters in karton 202 are not on DECODE (needs archive access)</li><li>&#9745; <b>clear-pages</b> all five DECODE images viewed; no decipherment on them</li><li>&#9745; <b>known-keys</b> Mirka's key applied; R5017/R5018 (windischgraetz1720) are the Emperor's keys, a different system (1-977 syllabary), not this nomenclator; 20 Dec 2026: R7928 (palm1727) is a different letter table</li><li>&#9745; <b>print</b> no edition of the brothers' letters found (23 Oct and 20 Dec 2026: web search, ADB; Mírka 2012 as cited in the windischgraetz1720 notes treats Charles VI's letters and prints no decryption; not re-read here for the brothers' letters)</li><li>&#9745; <b>key-rebuild</b> alphabetical bracketing done 5 Oct 2026; proposals listed, not counted; 20 Dec 2026 205 [?Rialp] from R5028</li><li>&#9745; <b>retry</b> dec.py/measure.py rerun with the extended key and corrected transcription</li><li>&#9745; <b>retry</b> 23 Oct 2026 (b37) every DECODE image opened at full resolution, clear text transcribed in full, running reading written</li><li>&#9745; <b>retry</b> 20 Dec 2026 doubtful groups re-checked on enlarged crops (1.39.4 stays doubtful); strict recount</li></ul>
 
 
 <h2>Send a result</h2>
