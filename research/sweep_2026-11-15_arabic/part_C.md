@@ -156,7 +156,7 @@ hand, and the language is as likely Persian as Arabic.
   convention"). Seen on views 22 and 25: the sign lines are introduced by "this is what is written on the potsherd",
   i.e. talismans to copy; a few incense quantities are in signs too.
   **Corrected 23 Dec 2026:** the potsherd lines are talismans, but the incense lists after "wa-l-bakhur" (62 views) are a letter cipher,
-  with an early gloss on f. 32r. Key recovered, deciphered in part: `targets/arabe2357/`.
+  with a gloss on f. 32r. Key recovered, deciphered in part: `targets/arabe2357/`.
 - **BnF Arabe 1220, 1222** (talisman collections with "passages écrits en chiffres"): magical, not opened.
 - **Vat. ar. 13** (9th-c. Gospels): the scribe's name is added in a Greek letter cipher and was interpreted in Greek
   minuscule in about the 13th century (BAV record 115495). Greek, glossed.
