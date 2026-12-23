@@ -167,10 +167,10 @@ halves, and it is good.
 > eo peres, quod vocatur achav in Arabico, quousque convertetur viride: et misce secum sciavzag, (et) cera, et
 > omnia cum oleo ovorum.*
 >
-> **Three recoveries.** The Arabic behind the corrupt names is legible here: `الروسختج` *rūsakhtaj*, burnt
-> copper ("Hadwn Ktag" / *ros chasag*); `العقاب` *al-ʿuqāb*, the eagle ("Paras"/"Akab" / *peres*/*achavo*); and
-> `شبّاً وزاجاً` *shabb wa-zāj*, alum and vitriol — two ordinary words that both versions ran together into one
-> unreadable name, "Shsbuzag" / *sciavzag*.
+> **Two recoveries.** The Arabic behind two corrupt names is legible here: `الروسختج` *rūsakhtaj*, burnt copper
+> ("Hadwn Ktag" / *ros chasag*); and `شبّاً وزاجاً` *shabb wa-zāj*, alum and vitriol — two ordinary words that both
+> versions ran together into one unreadable name, "Shsbuzag" / *sciavzag*. The eagle, `العقاب` *al-ʿuqāb*, was not
+> lost: both versions give the Arabic name ('Akab, *achav*), and Steele explains Achab as a sea-eagle.
 
 ---
 

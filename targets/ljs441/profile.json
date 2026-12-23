@@ -139,7 +139,7 @@
     {
       "date": "2026-12-22",
       "kind": "control",
-      "what": "51 of 58 different groups in a word list of Mamluk-period texts and classical verse; 500 random keys give a mean of 3.3 and a maximum of 17 (recount after the corrections of 23 Dec: 52 of 60 different groups; random keys mean 3.8, maximum 20)",
+      "what": "51 of 58 different groups in a word list of Mamluk-period texts and classical verse; 500 random keys give a mean of 3.3 and a maximum of 17 (recount after the corrections of 23 Dec: 52 of 60 different groups; random keys mean 3.8, maximum 20; on the four Mamluk-period texts alone, without the verse corpus, 32 of 60, mean 1.5, maximum 11; no corpus file is in git, lang/corpora.py and lang/build_ar_poetry.py fetch them)",
       "result": "worked"
     },
     {
@@ -220,6 +220,12 @@
       "kind": "verification",
       "what": "Page and files checked by a separate model reviewer; corrections made to the translation of ff. 40v, 60v, 75v, 85r and 86r after a second look at the images of ff. 40v and 75v",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "verification",
+      "what": "PR review (AI agent, for the maintainers): three groups of f. 33r compared with the image, they agree. The word-list count was rerun: 52 of 60 with the verse corpus, 32 of 60 without it. It is now stated that the early reader's glosses were seen while the key was being worked out.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -256,8 +262,8 @@
     "class": "read in part",
     "key": "recovered",
     "method": "read after matching with key from external sources",
-    "method_basis": "The key is the ordinary Arabic letter-number table, which nobody had to rebuild; what had to be worked out was that the loops mark the power of ten. That came from the word opening 1, 3-with-a-loop (the article al-) and the list on f. 33r, and the glosses in the manuscript, seen during the work, agree with it.",
-    "key_evidence": "Separate-letter glosses in the margins of ff. 17v-21r, 75v and 85r",
+    "method_basis": "The key is the ordinary Arabic letter-number table, which nobody had to rebuild; what had to be worked out was that the loops mark the power of ten. That came from the word opening 1, 3-with-a-loop (the article al-) and the list on f. 33r, and the glosses in the manuscript agree with it; they were seen while the key was being worked out, so they are not a separate test.",
+    "key_evidence": "Separate-letter glosses in the margins of ff. 17v-21r, 75v and 85r, seen while the key was being worked out and so not a separate test",
     "contribution": [
       "transcription"
     ],
@@ -303,10 +309,9 @@
         "holes": 1,
         "reading_review": {
           "grade": "A",
-          "by": "Claude (write-up session, a model's review, not a person's)",
-          "reader_kind": "model",
+          "by": "PR review of #3326 (AI agent, for the maintainers); not a person",
           "date": "2026-12-23",
-          "note": "Each coded word was read in the clear sentence around it and translated; all 93 fit in grammar and sense, one after a one-loop correction (f. 33v). The hole is the coded word in the faded margin note of f. 18r. Two words stay without an identification though their letters are sure: al-'alam (ff. 65r, 86v), a cover name. No Arabist has checked the reading."
+          "note": "The coded words are single words inside clear Arabic sentences; each fits its sentence in grammar and sense, and the English follows. Three groups on f. 33r compared with the image: they agree. One word needs a one-loop correction (f. 33v), one in a faded note is unread. The two lines in the second alphabet are not read and not counted. No Arabist has checked it."
         },
         "summary": "The coded words are the substances of the work, not whole sentences. Ff. 17v-21r and 32v-33r go through nine 'animal keys', hair, horns and hooves, galls, feathers, blood, milk, brain, eggs and urine, each assigned to a planet; later pages hide metals, salts and spirits (lead, tin, copper, iron, silver, gold, mercury, natron, sal ammoniac, alum), often behind a second cover name such as 'the slave' or 'the runaway' for mercury. F. 33v hides the name of the philosopher Ibn Sab'in."
       },

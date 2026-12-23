@@ -2669,6 +2669,22 @@
    ],
    "rows": [
     {
+     "target": "*Alchymey teuczsch*, Heidelberg Cod. Pal. germ. 597, **set C**, boxes, stars and T (f. 1r ll. 1–2, ff. 5v–6r, 93r) (DECODE R2876; oldest-cipher candidate A4)",
+     "date": "1426",
+     "landed": "18 Sept 2026; extended 22 Dec 2026",
+     "extent": "complete",
+     "result": "**Split entry, part 3 of 3.** Values fixed here from the 2014 Heidelberg catalogue's reading of f. 93r (Kalning, Miller, Zimmermann) and Wattenbach's *Das ist ein abc* (f. 1r) and nine cover names (f. 5v), then completed in running text. The later cover names and the words for the operations (ff. 5v–6r), for which no printed plaintext was found, are deciphered: about 584 of 587 signs explained; *wildhart* is hard, sublimed mercury. F. 44v, listed here before, is in set A/D.",
+     "where": "[`targets/heidelberg597/`](targets/heidelberg597/) · [write-up](https://cyphersolver.com/heidelberg597.html)"
+    },
+    {
+     "target": "Pseudo-Aristotle, *Sirr al-asrār* (*Kitāb al-Siyāsah fī tadbīr al-riyāsah*), the enciphered chapter — University of Pennsylvania, Kislak Center, LJS 456, pp. 197–203 (OPenn images 0346_0033–0039); Maghribī copy, perhaps Andalusia; monoalphabetic substitution, 29 invented signs",
+     "date": "copy completed A.H. 797 (1394)",
+     "landed": "22 Dec 2026",
+     "extent": "complete",
+     "result": "All 2,029 signs read; 480 of 498 words (96.4%); 13 words have letters lost to damage and supplied, and 5 hold a scribe's slip or give no sense as written. The 29-sign alphabet rebuilt by matching the ciphertext against the printed Hebrew (Gaster) and Latin (Steele) versions, starting from the red heading *ʿilm al-ʿulūm*. The pages carry the chapter on making silver and gold, three talismans and the poison *bīsh* — apart from two of the talismans, text in print in Latin (from 1500) and in Hebrew; no Arabic edition was checked for it. New: the sign list and transcription; the disturbed order, which the scribe flags in cipher (\"the completion of this discourse comes after this\"); and two technical terms the Hebrew and Latin versions garbled into nonsense, legible here as *rūsakhtaj* and *shabb wa-zāj*. No key for the alphabet is known.",
+     "where": "[`targets/ljs456/`](targets/ljs456/) · [write-up](https://cyphersolver.com/ljs456.html)"
+    },
+    {
      "target": "**Gen. Hipólito Charles (Saltillo) → Minister of War, Mexico City**, one part-cipher telegram in two copies, SEDENA XI/481.4/9923, pp. 2–3 (not in the catalogue; contributed by Brice Dudout, PR #3328)",
      "date": "6 Apr 1878",
      "landed": "23 Dec 2026",
@@ -5283,6 +5299,14 @@
    ],
    "rows": [
     {
+     "target": "Al-Jildakī, *Kitāb al-Miṣbāḥ*, words written in numerals — University of Pennsylvania, Kislak Center, LJS 441, 27 pages between ff. 17v and 86v; copied in Aleppo; Arabic letters as digits by their number values, loops for the power of ten",
+     "date": "copied A.H. 970 (1562)",
+     "landed": "23 Dec 2026",
+     "extent": "partial",
+     "result": "93 of 99 coded words deciphered (525 digits). The ordinary Arabic letter values fit once the loops under the digits are taken as tens, hundreds and a thousand. An early reader's glosses in the manuscript give the same words; they were seen while the key was worked out, so they are not a separate test. The words are substances (nine animal keys, metals, salts, cover names) and the name of Ibn Sabʿīn. Open: five groups (21 signs) in a second alphabet on ff. 20r and 21r, and one illegible coded word on f. 18r. Not yet checked by a reader of Arabic.",
+     "where": "[`targets/ljs441/`](targets/ljs441/) · [write-up](https://cyphersolver.com/ljs441.html)"
+    },
+    {
      "target": "**Abbé du Prat and the baron de Breteuil → Jean-François Beylon**, five letters in number cipher (bound as Choiseul's), Uppsala universitetsbibliotek, Gustavianska samlingen F 525 nos. 38-42, Alvin alvin-record:270080 (lead 3997; transcribed by Brice Dudout, read by Harumi-Matsuba, issue #1342)",
      "date": "9 June 1769 to spring 1771 (writers and dates partly inferred)",
      "landed": "6 Dec 2026",
@@ -6249,6 +6273,14 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "*Alchymey teuczsch*, alchemical recipe book of a circle near Passau, East Bavaria, 1426, Heidelberg Cod. Pal. germ. 597, **set A/D**, the compiler's \"new abc\" (f. 1r) as used in the recipes (ff. 7r–22r, 44v, 46r–61r, 79ar) (DECODE R2876, \"non-decrypted\"; oldest-cipher candidate A4)",
+     "date": "1426",
+     "landed": "18 Sept 2026; extended 22 Dec 2026",
+     "extent": "complete",
+     "result": "**Split entry, part 1 of 3** (one row per sign alphabet; key B is under Read from existing decipherment, set C under Key recovered based on plaintext from external sources). The system was broken by **Wilhelm Wattenbach, *Anzeiger für Kunde der deutschen Vorzeit* NF 16 (1869), cols. 264–268**, who printed f. 1r; partial keys were posted online by Tony Gaffney (2009) and \"Davidsch\" (2018). On 22 Dec 2026 the recipe cipher was transcribed and deciphered with the f. 1r alphabet: 701 words on ff. 7r–22r and 46r–61r, 2 open; two readers agree on 3,525 of 3,573 signs (98.7%), not blind. No printed plaintext of these passages was found; Horchler 2005 pp. 146–150 was not seen. New in it: the elixir passages of ff. 57r–58r, the Niklas note (ff. 46v–47r), the table naming the signs (f. 79ar). Counted strictly over the whole book, 1,000 of 1,010 enciphered words are sure: 2 are open and 8 have one letter supplied or doubtful.",
+     "where": "[`targets/heidelberg597/`](targets/heidelberg597/) · [write-up](https://cyphersolver.com/heidelberg597.html)"
+    },
     {
      "target": "**Hautefort to Villeroy**, BnF Français 15567 ff. 158–161 and 15568 ff. 207–209 (catalogue 2839 and 2841, class A)",
      "date": "1584",

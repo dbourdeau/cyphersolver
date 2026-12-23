@@ -9,8 +9,10 @@ every enciphered word of the recipe leaves ff. 7r-22r and 46r-61r. **The system 
 break.** For most of these passages no printed reading was found, but Horchler 2005, pp. 146-150, which discusses
 this book, could not be seen, so they are called "apparently unpublished", never "first read".
 
-Result: 1,010 enciphered words counted (`texts/cpg597_decryption.md`, `texts/cpg597_recipe_cipher.md`), 2 of them open
-(99.8% read). Struck-out words are not counted.
+Result: 1,010 enciphered words counted (`texts/cpg597_decryption.md`, `texts/cpg597_recipe_cipher.md`), 2 of them open.
+Eight more have one letter supplied or doubtful, marked [ ] in the text: *nen[n]* (f. 2r), *bed[ü]rf* (f. 5v), *salcst[a]in* (f. 5v),
+*[p]is* (f. 7r), *hör[?]st* (ff. 9r and 44v), *se[ch]zehenn* (f. 57v) and *ort[p]ant* (f. 79ar). Counted strictly these are holes
+too: 10 holes, 1,000 of 1,010 words sure (99.0%). Struck-out words are not counted.
 
 Two independent readers transcribed the recipe leaves (`recipe_signs.txt`, `recipe_signs_reader2.txt`): 3,525 of 3,573
 signs agree, 98.7% (`compare_readers.py`). Limits: both readers are models of the same family; both knew the sign

@@ -31,8 +31,8 @@ legible, 15 signs lost. 2,074 Arabic characters in `lines.txt` (the extra are th
 ## What the pages say
 
 The enciphered text is not a secret of the scribe's own. It is a stretch of the *Sirr al-asrār* itself — the
-chapter on the making of silver and gold, three talismans, and the poison *bīsh* — material that the printed
-editions carry in clear. Nothing in it needed a cipher to be learned. The encipherment marks the status of the
+chapter on the making of silver and gold, three talismans, and the poison *bīsh*. Apart from two of the talismans it is
+in print in Latin (from Achillini's edition of 1500) and in Hebrew; no Arabic edition was checked for it. The encipherment marks the status of the
 content (alchemy, talismans, poison) rather than concealing it.
 
 Against Gaster's chapter numbers the pages run:
@@ -58,25 +58,32 @@ followed by `الطلسم الرابع`, with no third, and the second talisman 
 "a burnt mouse"), its opening missing. The enciphered pages are an excerpted and reordered selection, not a
 continuous run.
 
-**Three corrupt words in the Hebrew and Latin versions are recovered.** Gaster's Hebrew text and Steele's Latin
+**Two corrupt terms in the Hebrew and Latin versions are recovered.** Gaster's Hebrew text and Steele's Latin
 both transliterate Arabic technical terms they no longer understood. The enciphered Arabic gives them plainly:
 
 | Gaster (Hebrew) | Steele (Latin) | LJS 456 | |
 |---|---|---|---|
 | "Hadwn Ktag" / "Harus Katag" | `ros chasag` | `الروسختج` | *rūsakhtaj*, burnt copper |
-| "Paras" / "Akab" | `peres` / `achavo` | `العقاب` | *al-ʿuqāb*, "the eagle" |
 | "Shsbuzag" | `sciavzag` | `شبا وزاجا` | *shabb wa-zāj*, alum and vitriol |
 
 The last is the clearest: two ordinary Arabic words, "alum and vitriol", were run together into one unreadable
-name in both the Hebrew and the Latin. The enciphered copy separates them.
+name in both the Hebrew and the Latin. The enciphered copy separates them. A third term, `العقاب` (*al-ʿuqāb*, "the
+eagle"), was counted here at first and was not lost: Gaster prints "the Paras, which is called in Arabic 'Akab",
+Steele's Latin has *peres, quod vocatur achav in Arabico*, and his introduction explains Achab as a sea-eagle.
+
+**Steele knew this section in no Arabic text.** His introduction (1920) lists the alchemy (Gaster §§125, 128), the
+magic ring (§126) and the poison (§127) among the additions of the Hebrew translator, Judah al-Harizi, and calls the
+alchemy "plainly Hebrew"; his notes say that the alchemy and ring chapters "are not found in any Arabic text that I
+know of". This Arabic copy of 1394 has all of them. That does not show which came first, since an Arabic copy could
+draw on the Hebrew; later scholarship on the point was not searched.
 
 ## How it was read
 
 The key was rebuilt by matching the ciphertext against the printed text, not from the ciphertext alone.
 
-1. The red heading on p. 197 is four signs, then a longer word beginning with the same two signs — the shape of
-   `علم العلوم`, "the science of sciences", which is where the *Sirr*'s alchemical chapter opens in the editions.
-   That gave ع ل م و س.
+1. The red heading on p. 197 is three signs, then a longer word that has those three again after the article, with one
+   more sign among them — the shape of `علم العلوم`, "the science of sciences", which is where the *Sirr*'s alchemical chapter opens in the editions.
+   That gave ع ل م ا و.
 2. Those values spread through the common words (`من`, `في`, `ثم`, `هاذا`, `الي`) and the definite article.
 3. From there the printed parallel carried the rest: Gaster's English and Steele's Latin give the sense of each
    sentence, and the Arabic fell out word by word. The alchemical vocabulary (`الزرنيخ`, `زيبق`, `الخل`,
@@ -102,19 +109,27 @@ The copy is not in classical orthography, and the reading files keep what is wri
 
 `reading.md` normalises these; `lines.txt` does not.
 
+Two places on p. 198 where the reading had changed the text without saying so, put right 23 Dec 2026 from the
+transcription (neither has a damaged sign there; the image was not opened again):
+- 198.11 `هاذه`, feminine, stands before the masculine `الخاتم`. A slip: marked `هذ[ا]` in the reading and counted as a
+  hole.
+- 198.12 `مهابا`, `مُهاباً`, "held in awe", is good Arabic and is kept as written; the reading had `مهيبا`. Not a hole.
+
 ## Transcription doubts
 
 - `ض` in `سقوضها` (199.11) — read: ط, giving `سقوطها`, "her dejection" (Venus); checked: image, decode. The sign
   as written is the plain barred rectangle (ض); ط differs only by a tail at the right, and no tail is present.
   The shape is clear, so this is recorded as the scribe's error, not a damaged sign, and the reading marks it
-  `سقو[ط]ها`. No astrological sense can be made of ض here.
+  `سقو[ط]ها`. Counted as a hole. No astrological sense can be made of ض here.
 - `المستان` (203.13) — read: `المست[ع]ان`, the standard closing formula `وهو المستعان`; checked: image, decode.
   The ʿayn sign is absent, not faint. Whether a sign was omitted by the scribe or lost to the cipher's
-  exemplar cannot be told from one copy; the reading marks the supplement.
+  exemplar cannot be told from one copy; the reading marks the supplement. Counted as a hole.
+- `وتقا` (199.5) — read: `وتق[ر]أ`, "and you recite"; checked: image, decode (the line shows in `docs/ljs456_lead.jpg`). There is no
+  rāʾ on the page and no sign is lost; the same word is written in full at 200.13 (`وتقرا`). A slip, marked in the reading and counted as a hole.
 - `ترش` (203.12) — read: `ترش`, left as written; checked: image, decode. Context (`ترش وتغتبط`, beside Steele's
   `ipsis perficies et videbis gubernationem tuam` and Gaster's "through them shalt thou prosper") wants a verb
   of prospering, and `تُرْشَد` ("you will be rightly guided") would fit, but the three signs are undamaged and
-  give only ت ر ش. Not emended; the translation renders the sense the parallels carry and says that it does.
+  give only ت ر ش. Not emended, and counted as a hole; the translation renders the sense the parallels carry and says that it does.
 - `لم تخف` (197.8) — read: `لم تخف`, as written; checked: image, decode. The parallels say the opposite (Steele
   `celatur dispositio eorum`, Gaster "though their inner nature may remain hidden") and LJS 456 negates it. The
   signs of `لم` are clear on the image. Recorded as a divergence of this copy, not emended.
@@ -127,23 +142,23 @@ The copy is not in classical orthography, and the reading files keep what is wri
 - the six angel names at 201.1–3 — read: as transcribed; checked: image, decode. The names are
   `مضطرويل مككرويل …كويل عصصويل بريايل وفعصويل…ويل`. Same position as the eight above; two are broken across a
   line end and their word division is uncertain, marked `…` in the reading.
-- `يرض_ي_ك` (203.1) — read: `يرضيك`, "until it satisfies you"; checked: image, decode. The transcription marks two
-  lost signs here, but only one can be placed inside that spelling, so the reading brackets one supplement and not
-  two. The word itself is not in doubt (the sense and both parallels fix it); the position of the second gap is.
-  Not resolved: re-reading this line on the master at higher magnification is the next step.
 - the 15 signs lost to damage, in 13 words — read: supplied; checked: image, decode. They are listed under
   `## Remaining gaps`, and in each the surrounding signs, the sense and the printed parallel fix the word.
-  Marked `_` in `lines.txt` and `[ ]` in `reading.md`, and counted as unread in the read share.
+  Marked `_` in `lines.txt` and `[ ]` in `reading.md`, and counted as unread in the read share. At 203.1 the two signs
+  lost at the end are the ي and ك of `يرض[يك]`; an earlier note here wrongly left one of them unplaced.
 - the mark closing 203.14, a circle with a dot — read: an end-of-text rosette, not a letter; checked: image, decode.
   It is not one of the 29 letter shapes, it is not in `key.json`, and it is not counted among the 2,029 signs.
-  Reading it as a letter gives no word.
+  Reading it as a letter gives no word. A mark of the same shape closes the second talisman after `سرحل` (199.9; it shows
+  in `docs/ljs456_lead.jpg`), which supports the reading as a closing mark; `transcription.txt` leaves both out.
 
 ## Remaining gaps
 
 - none — every sign is read. 15 signs in 13 words are physically lost and supplied from context and the printed
   parallel: 197.1 `وحقي[ق]ة`, 197.4 `غي[ر]`, 197.5 `متع[ذ]رة`, 197.6 `الض[ر]ورية`, 197.7 `والاع[ر]اض`,
-  197.10 `[ح]تى` and `م[ن]`, 200.6 `و[ع]لى`, 201.14 `[ت]دعوك`, 202.7 `[م]ن`, 203.1 `[ف][ا]عده` and `يرض[ي]ك`,
-  203.2 `م[ن]`. Counted strictly as unread words, the reading is 485 of 498 words, 97.4%.
+  197.10 `[ح]تى` and `م[ن]`, 200.6 `و[ع]لى`, 201.14 `[ت]دعوك`, 202.7 `[م]ن`, 203.1 `[ف][ا]عده` and `يرض[يك]`,
+  203.2 `م[ن]`. Five more words have every sign but are a scribe's slip or give no sense as written: 198.11 `هاذه`,
+  199.5 `وتقا`, 199.11 `سقوضها`, 203.12 `ترش`, 203.13 `المستان` (Orthography, Transcription doubts). Counted strictly, with these 18
+  words as unread, the reading is 480 of 498 words, 96.4%.
 
 ## Escalation
 
@@ -157,10 +172,13 @@ The copy is not in classical orthography, and the reading files keep what is wri
 - [x] clear-pages: the rest of LJS 456 is in ordinary Arabic script. Checked either side of the cipher: p. 196
   (image 0346_0032) carries the illuminated heading `المقالة الثامنة في علوم خاصية واسرار ناموسية وذكر خواص
   الاحجار وما اشبه ذلك` — "the eighth discourse, on the sciences of special properties and nāmūsī secrets, and
-  an account of the properties of stones and the like" — so the cipher begins exactly where that discourse
-  begins, and the decoded p. 197.5 picks the word up again (`من جملة النواميس الضرورية`). p. 204 (image
-  0346_0040) resumes in clear Arabic with a new red section heading. No key, no gloss and no decipherment
-  anywhere in the codex.
+  an account of the properties of stones and the like". P. 197 (image 0346_0033) opens with four more lines of clear,
+  vocalised Arabic, ending `ان شاء الله`, before the red heading in cipher: the cipher begins within that discourse,
+  after four clear lines on p. 197, and the decoded p. 197.5 picks the word up again (`من جملة النواميس الضرورية`). p. 204 (image
+  0346_0040) resumes in clear Arabic with a new red section heading. No key and no decipherment was
+  seen in the codex. Notes in clear Arabic stand in the margins of p. 197 and beside the king's talisman on p. 198 (part
+  of the latter shows in `docs/ljs456_cipher.jpg`); they have not been transcribed, so whether they comment on the
+  enciphered text is not known.
 - [x] known-keys: no key for this sign set is known in DECODE, in print, or in the manuscript.
 - [x] print: the printed editions were used as the control, not merely searched — Gaster 1907–8 (Hebrew
   version with English translation) and Steele 1920 (Latin, with Ismail Ali's English). Badawi's 1954 Arabic
@@ -178,10 +196,10 @@ No reading of these pages has been found.
 - Digital Scriptorium DS693 and the Penn Digital Collections item repeat the same description.
 - The manuscript was sold at Christie's, 14 Oct. 2003, lot 23, to Lawrence J. Schoenberg. The lot description
   was not found online and has **not been checked**.
-- Penn's SIMS "video orientation" for LJS 456 (repository.upenn.edu/sims_video/196, dated 2022-12-16) and the
-  Schoenberg Institute blog post of 9 Sept 2024 **could not be read**: the repository returns 403 to scripts
-  and 500 in a browser, and the blog is behind a private-site gate. Whether either mentions the enciphered
-  pages is unknown. If a Penn curator described them first, the credit belongs there and this note should be
+- Penn's SIMS "video orientation" for LJS 456 (repository.upenn.edu/sims_video/196, dated 2022-12-16): the record was
+  read through the repository's API in the review of 23 Dec 2026, and its description names no cipher; the video itself
+  was **not watched**. The Schoenberg Institute blog post of 9 Sept 2024 **could not be read** (private-site gate).
+  Whether either mentions the enciphered pages is unknown. If a Penn curator described them first, the credit belongs there and this note should be
   corrected.
 - Searches for a published decipherment, a sign list, or a DECODE record for LJS 456 found nothing.
 - Provenance and bibliography, taken from the Penn Libraries catalogue record (bibid 9958446673503681) and the
@@ -190,9 +208,10 @@ No reading of these pages has been found.
   *Transformation of knowledge: early manuscripts from the collection of Lawrence J. Schoenberg* (London: Paul
   Holberton, 2006), p. 18 (LJS 456)". The 2006 volume was not seen.
 
-So: the text was never unknown — it has been in print since the 19th century — but the cipher of this copy
-appears not to have been read before. What is new here is the sign list, the transcription, the disturbed
-order, and the three Arabic words recovered behind the corrupt transliterations.
+So: the text was never unknown. This chapter is printed in Latin (from Achillini's edition of 1500; Steele 1920,
+pp. 173-175) and in Hebrew (Gaster). No Arabic edition was checked for it. The cipher of this copy appears not to have
+been read before. What is new here is the sign list, the transcription, the disturbed order, the two talismans with no
+parallel in either edition, and the two Arabic terms recovered behind the corrupt transliterations.
 
 ## Files
 

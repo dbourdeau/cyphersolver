@@ -94,7 +94,7 @@
   ],
   "sessions": 3,
   "first_date": "2026-09-18",
-  "last_date": "2026-12-22"
+  "last_date": "2026-12-23"
  },
  "solution": [
   {
@@ -196,6 +196,12 @@
    "kind": "verification",
    "what": "Key replay on ff. 46v-58r: 753 of 753 signs, 157 of 158 words exact, one marked emendation.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "PR review (AI agent, for the maintainers): signs of f. 44v and part of f. 57v compared with the page's crops, they agree. Eight words with one letter supplied or doubtful now count as holes: 10 holes, 1,000 of 1,010 words (99.0%).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -208,12 +214,12 @@
   ],
   "class": "read",
   "key": "recovered",
-  "fraction_read": 0.998,
+  "fraction_read": 0.99,
   "verification": [
    "key confirms",
    "independent verification"
   ],
-  "notes": "Ciphers broken by Wattenbach in 1869; not a first break. Added here: transcription and reading of the recipe cipher and the connected passages, about 900 of 1,010 words with no printed reading in the sources seen. Limits: Horchler 2005 pp. 146-150 not seen; both readers are models of one family who knew the values; no person has checked a passage. Counts: 1,010 words, 2 open; struck words not counted.",
+  "notes": "Ciphers broken by Wattenbach in 1869; not a first break. Added here: transcription and reading of the recipe cipher and the connected passages, about 900 of 1,010 words with no printed reading in the sources seen. Limits: Horchler 2005 pp. 146-150 not seen; both readers are models of one family who knew the values; no person has checked a passage. Counts: 1,010 words, 2 open and 8 with one letter supplied or doubtful; counted strictly 1,000 of 1,010 are sure (99.0%); struck words not counted.",
   "credits": [
    {
     "who": "wattenbach",
@@ -271,16 +277,16 @@
     "note": "Connected passages in full; the enciphered words of the other recipe leaves line by line with the clear words around them, not a full edition of the clear German. Plaintexts of f. 1r and f. 6v are Wattenbach's (1869), of f. 93r the 2014 catalogue's.",
     "translation": "texts/cpg597_en.md",
     "language": "de",
-    "read_share": 0.998,
+    "read_share": 0.99,
     "reading_review": {
      "grade": "A",
-     "by": "Claude Opus 5.6",
-     "date": "2026-12-22",
-     "note": "The connected passages read as German sentences with sense (f. 57v gives a complete procedure); the recipe words fit the clear German around them line by line. Two words open."
+     "by": "PR review of #3132 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-23",
+     "note": "The connected passages build German sentences with sense (ff. 57r-58r give a full procedure) and the English follows them. The recipe words are single words that fit the clear German around them. Signs of f. 44v and part of f. 57v compared with the page's crops: they agree. Eight words carry a supplied or doubtful letter and two are open."
     },
     "state": "read",
     "cipher_words": 1010,
-    "holes": 2
+    "holes": 10
    }
   ],
   "key_file": "texts/key.md",
