@@ -110,6 +110,78 @@
     "image_quality": "good",
     "notes": "Two Claude agents, blind to each other: every number agrees except one overwritten figure (first 1314 of image 73), settled on the image."
    }
+  },
+  {
+   "id": "before 18 Mar",
+   "read": "not read",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 713, image 24 left",
+   "date": "before 18 Mar 1778",
+   "year": 1778,
+   "country": "Bavaria",
+   "route": "Vieregg, Munich -> Ritter, Vienna",
+   "places": {
+    "from": "Munich",
+    "to": "Vienna"
+   },
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None found.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 35,
+    "distinct": 30,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/letter_before_18mar1778.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, about 4,680 pixels wide, seen in a browser; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other: every group agrees."
+   }
+  },
+  {
+   "id": "PS Feb",
+   "read": "not read",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 713, image 113 left",
+   "date": "about 1 Feb 1778",
+   "year": 1778,
+   "country": "Bavaria",
+   "route": "Ritter, Vienna -> Vieregg, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None found.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 19,
+    "distinct": 19,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/PS_feb1778.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, about 4,680 pixels wide, seen in a browser; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other: every group agrees."
+   }
   }
  ],
  "system": {
@@ -123,7 +195,7 @@
    "width": "variable",
    "separation": "dots"
   },
-  "distinct_symbols": 130,
+  "distinct_symbols": 155,
   "diacritics": {
    "used": true,
    "note": "two to four strokes under the last figure of some numbers; meaning not established"
@@ -140,7 +212,7 @@
     "common words",
     "names"
    ],
-   "unread_groups": 20
+   "unread_groups": 45
   },
   "nulls": {
    "present": false
@@ -222,6 +294,15 @@
    ],
    "what": "A second solver, given only text and glosses, found the same value for 19 of the 20 context values fitting two places or more and 26 of the 35 fitting one; shuffled values give 4 and 5 at most. Same text and same model: not a held-out test.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "The kept-out test again, with images 24 and 113 at full size: not measurable. No clear text above the numbers; 44 new groups give 4 passages with two grade A values, 8 required. The judge was not called, no score taken.",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -230,17 +311,17 @@
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Values from the clear text of the time above 42 groups, extended by context. The key is partial and proposed only; with it the text does not read: decoded, not read.",
   "first_break": "unknown",
-  "key_evidence": "Proposed, not validated: no part kept out could be tested. Two blind solvers agree on 45 of 55 context values (verification/CONTROLE5.txt). Freeze local only.",
+  "key_evidence": "Proposed, not validated: no part kept out could be tested, even with images 24 and 113 at full size (4 passages of the 8 required). Two blind solvers agree on 45 of 55 context values (verification/CONTROLE5.txt). Freeze local only.",
   "contribution": [
    "transcription"
   ],
   "fraction_read": 0.537,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "79 of 147 coded words without a gloss rest on grade A values only; the 23 with a grade B value, the 26 with a grade C value and the 19 open are not counted (verification/COMPTE-MOTS.txt).",
+  "fraction_read_source": "In the first three pieces (images 66, 72-73, 123): 79 of 147 coded words without a gloss rest on grade A values only; the 23 with a grade B value, the 26 with a grade C value and the 19 open are not counted (verification/COMPTE-MOTS.txt).",
   "codes_open": {
-   "open": 20,
-   "total": 130
+   "open": 45,
+   "total": 155
   },
   "verification": [
    "matched control"
@@ -270,10 +351,10 @@
    {
     "item": "a test of the key",
     "blocker": "workable",
-    "detail": "images 24, 113 and 118 of the same volume at full size (about 4,670 pixels, available from the archive's image server), and Gesandtschaft Wien 715 (Ritter with Vieregg and others), not looked at"
+    "detail": "images 24 and 113, copied at full size, give 4 passages for the 8 required; image 118 of the same volume and Gesandtschaft Wien 715 (Ritter with Vieregg and others) not looked at"
    },
    {
-    "item": "20 numbers without a value, among them five letter-and-number names",
+    "item": "45 numbers without a value, among them seven letter-and-number names",
     "blocker": "too-short",
     "detail": "each occurs once or twice"
    }

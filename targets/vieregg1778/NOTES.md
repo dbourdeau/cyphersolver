@@ -2,6 +2,8 @@
 
 Status: in progress. **Decoded, not read; key proposed, not validated** (no test was possible). Someone at the time wrote the clear text above 42 of 221 numbers. From those, and from context, we propose values for 110 of the 130 different numbers. Of the 147 coded words with no clear text above them, **79 rest on grade A values only** (0.537).
 
+**Added: images 24 and 113 at full size. The test of the key still cannot be made**: they bear no clear text above the numbers and give 4 usable passages for the 8 required. The key stays proposed, not validated.
+
 Contributed by Brice Dudout, with Claude agents. No person has checked the copies or the reading against the images.
 
 ## Documents
@@ -13,6 +15,8 @@ Bayerisches Hauptstaatsarchiv (BayHStA), München, **Gesandtschaft Wien 713**, l
 | 66 left | end of a P.S., bound before a P.S. of 11 December 1778 | 23 | none found |
 | 72 right, 73 | undated P.S. | 170 | above 42 |
 | 123 right | Ritter's draft no. 29, Vienna, 18 March 1778 | 28 | none found |
+| 24 left | a letter to Ritter, before 18 March 1778; end cites the words Ritter answers on image 123 | 35 | none |
+| 113 left | P.S. of Ritter, entered before no. 23, Vienna, 1 February 1778 | 19 | none |
 
 That the two P.S. are from Vieregg to Ritter comes from the archive's title and our earlier survey; they are not signed on these images.
 
@@ -36,7 +40,9 @@ Some fit without help from the clear words: *au-tri-che* (923-867-674), *du-ché
 
 - **Other Bavarian keys** (`reichlin1798`, `vieregg1798`, `mirandola1723` in PR #3366, `preysing1762` in PR #3377, `torring1718` in PR #3380, `cetto1799` in two states): 3 to 9 numbers in common with the glossed values, 0 or 1 equal, never above shuffled keys. None applies.
 - **Test inside the glosses**: not possible, too few numbers come back.
-- **Test on images 24, 113 and 118**, kept out: not possible. We have them only 900 pixels wide, they give fewer than the eight passages required, and part of image 24 repeats image 123.
+- **Test on images 24, 113 and 118**, kept out: not possible the first time. We had them only 900 pixels wide, they gave fewer than the eight passages required, and part of image 24 repeats image 123.
+- **The same test with images 24 and 113 at full size** (`verification/suite-024-113/`): **not measurable**. The protocol, hashed before the images were opened, allowed two ways. With clear text of the time above the numbers: there is none. Without it: a blind judge must pick the true key among shuffled ones on at least 8 passages carrying two grade A values each. Two blind copies agree on all 54 groups. Ten groups of image 24 repeat image 123 and are left out. The 44 new ones hold 13 grade A values and give **4 such passages**, on the division most favourable to us, made after the copies were read. The judge was not called and no score was taken. This says nothing for or against the key.
+- What fits, without being a test: "ni faire [1308] *des troupes*" (1173, 936, both grade C, image 24).
 - **Second solver**, added after the first two failed and fixed before it ran: same value for 19 of 20 context values fitting two places or more (14 required) and 26 of 35 fitting one. Shuffled values give 4 and 5 at most. It worked on the same text and is the same model, so this does not validate the key.
 
 ## Limits
@@ -62,8 +68,8 @@ Some fit without help from the clear words: *au-tri-che* (923-867-674), *du-ché
 
 ## Remaining gaps
 
-- A test of the key - blocker: workable; images 24, 113 and 118 of the same volume. The archive's image server gives them at about 4,670 pixels (seen in the review of PR #3396: the address in the METS file, followed by /full/full/0/default.jpg). Gesandtschaft Wien 715 was not looked at.
-- 20 numbers without a value, among them five letter-and-number names - blocker: too-short; each occurs once or twice in these three pieces.
+- A test of the key - blocker: workable; images 24 and 113, now copied at about 4,670 pixels, are not enough (4 passages of 8). Image 118 of the same volume, not opened at full size, or Gesandtschaft Wien 715, not looked at, may give the rest.
+- 45 numbers without a value (20 in the first three pieces, 25 more in images 24 and 113), among them seven letter-and-number names - blocker: too-short; each occurs once or twice in these five pieces.
 
 ## Escalation
 
@@ -72,7 +78,7 @@ Some fit without help from the clear words: *au-tri-che* (923-867-674), *du-ché
 - [x] known-keys - the Bavarian keys in the repository and DECODE R9035-R9037 compared; none applies.
 - [ ] print - no edition found; Kramer 1997 not seen.
 - [x] key-rebuild - from the clear words of the time and from context.
-- [ ] retry - with images 24, 113 and 118 at full size.
+- [ ] retry - done with images 24 and 113, too few passages; image 118 remains.
 
 ## Files
 
