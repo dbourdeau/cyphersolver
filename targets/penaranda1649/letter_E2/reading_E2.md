@@ -1,6 +1,6 @@
 # Letter E (PARES 3939339, images 63-69), second reading, 23 Dec 2026
 
-**State: read in part.** 897 words: **850 sure (94.8 %)**, 28 probable (3.1 %), 9 restored (1.0 %), 10 unresolved (1.1 %). The reading of 8-9 Dec 2026 (`../letter_E/reading_E.md`, kept as it was) had 710 sure of 934 (76.0 %). The total falls because a sign read "y" (12 words) is a punctuation mark and some words were cut differently. 94.8 % is under the 95 % bar, and no second person has read the text: **not read** in the sense of the README. The letter has no decipherment of the time to check it.
+**State: read in part.** 897 words: **850 sure (94.76 %)**, 28 probable (3.1 %), 9 restored (1.0 %), 10 unresolved (1.1 %). The reading of 8-9 Dec 2026 (`../letter_E/reading_E.md`, kept as it was) had 710 sure of 934 (76.0 %). The total falls because a sign read "y" (12 words) is a punctuation mark and some words were cut differently. That is under the 95 % bar (853 words are needed), and no second person has read the text: **not read** in the sense of the README. The letter has no decipherment of the time in its file; a passage of 41 words was printed in 1885 (see "In print").
 
 Reader: Claude Opus 5.6 agents for Brice Dudout. Images from PARES, none reproduced.
 
@@ -18,12 +18,31 @@ Rule in `REGLE-E2.md` (French), hashed locally at 18:07 UTC before any measure; 
 
 `python3 -I replay_letter_E2.py` reruns all this (output: `REPLAY-letter_E2.txt`). It lists 13 sure words the aligner does not match in one run: doubled letters or ties, checked by eye.
 
+## Third step: the letter of 16 April 1650 (23 Dec 2026, evening): nothing attested
+Rule `REGLE-E3.md`, hashed at 18:29 UTC before the letter was read, and its amendment at 18:30. It counts glossed occurrences only, at least two different words per sign, with no score. **Not blind on the values:** they were already proposed, and the letter had been seen as thumbnails (*coniuntura* could be made out). The cipher (images 15-18) and its decipherment (19-21) were transcribed by two agents who did not see each other's part.
+- 5 = x: still one word (*Sanvinox*); the sign is not in the new letter.
+- 8xu = hu: one word (*huuiessen*).
+- pu = yu: one occurrence, *Conjuntura*. The alignment tool counts it against the value, because the gloss has an n the cipher does not show. It is the same word as in letter E, so it could not have been a second one.
+- 8xo = ho and ul = us: not in the letter.
+
+So no value is attested, the 9 restored words stay restored and **the count stays at 850 of 897**. `python3 -I replay_letter_E3.py` reruns this.
+
+**Reserved:** the letter of 30 April 1650 (OSUNA,CT.12,D.1, item 5; images 24-29) was not read. It too had been seen as thumbnails by the agent who proposed K2d, so that agent cannot validate K2d on it. A test for an agent who has not seen it, per sign, with precision, recall and controls, is in `PREREG-VALIDATION-3004.md`; it has not been run.
+
+## In print: a passage quoted in 1885
+Peñaranda's letter to Philip IV, Brussels, 28 January 1650, quotes what "el conde de Suazemberg escribió al Señor Archiduque" (CODOIN vol. 84, Madrid 1885, pp. 469-470). Two passages are those of letter E: 41 words, 38 the same once spelling is folded. *confianya* and *rayonable* are the scribe's sign g for z; the third difference is *podia* where the print has *podria*, and the cipher does write po-di-a. The print was found after the text was fixed and changed no word. It touches four K2d values, once each (11 = c, 7 = u, looped 3 = p, tall v = b): a check on those words, not a validation of K2d.
+
+The same volume settles other points:
+- **Author and addressee.** Schwarzenberg wrote it to the Archduke (Leopold Wilhelm); Peñaranda sent copies on 4 December 1649 (p. 457) and 15 January 1650 (pp. 461-462). The sign rendered V.E. may therefore be V.A. (Su Alteza); it is left as it was.
+- **Date.** Schwarzenberg took from 24 November to 7 December between Paris and Irun (p. 460), so the cover's "24 de 9bre" is November 1649.
+- **The ambassador** is Luis (Alvise) Contarini, whom Peñaranda had met at "Quebreyn" (pp. 462, 470). "en que ‹brein› ‹que› ‹el› no cesaria" is thus very probably "en Quebrein, que el no cesaria". The words stay unresolved in the count, because the rule fixed in advance lets no other word change.
+
 ## Corrections to the first reading
 - `sil` (Su Magestad, attested on 8 May: "su Mg.d ha resuelto") had been read `fil` (Francia) twice. So "the intention of **His Majesty** was to make a firm peace", and "if **His Majesty's** arms had made more progress in Catalonia". The first translation said France both times.
 - "dando el negocio muestras de concluirse enteramente, se les quitase ahora el hilo de la tratación"; "cada una quedase en poder de su Rey"; "Calés y otras plazas de la Soma"; "pasaba aquí voz que el Conde de Oñate..."; "no haberlas aceptado".
 - The sign 670 of line 64.05 was read 170 (*paz*) by the blind reader and on a new look; Brice Dudout had chosen the form 6 on 9 Dec. Kept as {probable}.
 
-## Who writes to whom: to be reopened
+## Who writes to whom: what the document shows (settled by CODOIN 84, above)
 - The cover (image 63) reads "Copia de carta del Conde de Suau[z]emberg p.a el Conde de Peñaranda mi S.r en Paris 24 de 9bre [?] de 1649". The clear copy of 16 April 1650 (3939349, image 19) has "la venida del Conde de Suazemberg", so the name is probably Schwarzenberg, not "Fuansemberg".
 - The letter opens "Ser.mo S.r", ends "cuya serenísima persona" and speaks of the Count of Peñaranda in the third person. The addressee is thus probably a prince, perhaps Archduke Leopold Wilhelm in Brussels; the copy would have been made for Peñaranda. This is an inference. The sign rendered V.E. could then be V.A.
 - The cover carries the pencil mark "leg 11-6 5", the letter "Leg 11-4 15": they may not belong together.
@@ -65,9 +84,8 @@ He spoke to me again of whether I would like to see the Cardinal, who would be r
 *Postscript (Italian):* This report was made in great haste for the post, because of my wish to leave before night; nevertheless it was better [done] before Signor Contarini left. I humbly beg Your Excellency to excuse the faults that may occur in it.
 
 ## Not checked
-- Printed editions and correspondences (Peñaranda, Schwarzenberg, the Venetian ambassadors) were not searched, apart from one web query that returned nothing on this letter; so nothing is said about novelty.
+- **Print.** Searched as raw OCR: CODOIN 82-84, Mazarin's letters III-IV, Chéruel's *Minorité* III-IV, Calendar of State Papers Venetian 28 (Oct 1649 - Feb 1650), and more lightly Barozzi-Berchet (France). The full letter was not found; the passage above was. Not seen: Lonchay-Cuvelier IV, Séré 2007, the *XVIIe siècle* 2023/1 article on the 1648-1650 talks, any edition of the nuncio's or the Venetian dispatches. Peñaranda enclosed copies in letters that CODOIN 84 prints from Simancas (Estado, leg. 2073), so a clear copy may survive there. No claim of novelty is made.
 - DECODE, public search of 23 Dec 2026: no record for "Peñaranda" or "OSUNA"; "Schwarzenberg" gives one unrelated letter of 1639.
-- The glossed letters of 16 and 30 April 1650 (3939349, images 15-21 and 25-29) were seen as thumbnails only. They could settle pu = yu and 5 = x.
 - `HASHES-record.txt` also lists working scripts that are not filed (they held local paths); `replay_letter_E2.py` replaces them.
 
 Prepared with Claude agents, for Brice Dudout.
