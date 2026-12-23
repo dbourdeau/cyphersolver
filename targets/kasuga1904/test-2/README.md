@@ -13,17 +13,17 @@ Written 23 December 2026, 17:10-17:30 CET, after the three runs (17:07-17:08 CET
 
 - Every figure is well above its controls. None reaches the bar the rule set (at least 30 entries and at least 75 %, on the settled text and on each copy).
 - In series 3 the entries frozen at the first test give 10 of 18 (55.6 %), against 92.8 % in the first test.
-- No word of the other key occurs in any telegram of the three series, so the book of each series was guessed right.
-- **Proposals:** none of the 57 frozen proposals was met (0 of 41 in book 2, 0 of 16 in book 1).
+- No word of the other key occurs in any telegram of the three series. In series 1 most telegrams hold no word of either key, so for those the book stays a guess.
+- **Proposals:** none of the 57 frozen proposals occurs in a telegram that the rule keeps (0 of 41 in book 2, 0 of 16 in book 1). One, `trapacear`, occurs in two telegrams the rule leaves out; see below.
 - **Doubtful entries**, counted apart: series 2, 0 of 2; series 3, 3 of 4.
 - **The 20 telegrams first drawn** (`sample.tsv`), as information only (addendum A): one of them is kept, T06 (C11081493400 p. 8). Its three key words are all found at their place; the only miss of series 1 is in T33.
 - Series 1 is short because the destroyer forms carry one to ten words, and most of those words are in neither key: 47 of the 50 telegrams have fewer than 2 key words.
 
 ## Looked at after the scores (not counted)
 
-- **Old character forms.** `score.py` (frozen, unchanged since the first test) folds many old forms into new ones, but not 收, 彈 or 轉. The copyists wrote what the sheets show, and the third reader ruled 收 where the copies differed. Four of the ten misses of series 2 come from this alone: `borracha` and `borrasca` (領收), `cuya` (彈薬, five occurrences), `freiratico` (公試運轉). The one miss of series 1 is `freiratico` again. With these three forms folded, series 2 would give 27 of 33 and series 1 9 of 9. Neither figure is declared: the program was not run again, and the score stays as it was. Copy 2 scored higher than the settled text because it wrote 収 in some places.
-- **Series 3.** In T65, several missed meanings (如何, ニ付, 可, 但, 英国人, 手段, 利用) do stand in the clear text, but at 0.68-0.91 of its length, where the words that carry them sit at 0.36-0.67. This looks like a translation that rearranges the message. Other misses are particles (ニシテ, ニ向フ, ニ在ル, オ経) missing from the free wording. This has not been checked word by word.
-- `trapacear` (unsettled in `NOTES.md`): T08 is that word alone, with the clear text ポートサイトヘ向ケ出ル; T36 ends with it, and its clear text ends with the same phrase. The two support "leave for Port Said". The word is in neither key nor in the proposals, and nothing is added.
+- **Old character forms.** `score.py` (frozen, unchanged since the first test) folds many old forms into new ones, but not 收, 彈 or 轉. The copyists wrote what the sheets show, and the third reader ruled 收 where the copies differed. Four of the ten misses of series 2 are entries whose meaning is written with one of these forms in the clear text: `borracha` and `borrasca` (領收), `cuya` (彈薬), `freiratico` (公試運轉). The one miss of series 1 is `freiratico` too. The program was not run again, so how many of them would count is not known, and the score stays as it was.
+- **Series 3.** In T65, several missed meanings (如何, ニ付, 可, 但, 英国人, 手段) do stand in the clear text, but at 0.76-0.91 of its length, where the words that carry them sit at 0.36-0.67. This looks like a translation that rearranges the message. Other misses (ニシテ, ニ向フ, ニ在ル) are absent from the clear text. オ経 is absent from the settled text only because the third reader left that sign unread; copy 1 reads it. None of this has been checked word by word.
+- `trapacear` (book 2, unsettled in `NOTES.md`; frozen proposal ポートサイドヘ向ケ, "for Port Said", strength medium): T08 is that word alone, and its clear text is ポートセードヘ向ケ出ル (the same port, spelled another way); T36 ends with it, and its clear text ends with the same phrase. Both agree with the proposal and suggest that the verb 出ル belongs to it. The rule leaves both telegrams out for want of key words, so this is outside the figures, and nothing is added to the key.
 - `lacrimoso`: the last of six words in T50 (C11081494800 p. 13), whose clear text ends 今日帰朝ノ途ニ就ク. It may be the word the clerk of 1899 could not read (`lanfrteaos`, guessed as 帰朝途ニ就ク); the two spellings share only the first two letters. Not settled, nothing added.
 
 ## How it was done

@@ -95,9 +95,9 @@ The rule, the two keys, the 57 proposals and the program were hashed at 15:10 CE
   - 11 of 19 for the entries never tested;
   - 21 of 37 for all entries.
 
-All figures are far above the 400 controls (best 2 to 8). None meets the bar (30 entries and 75 %). No proposal was met.
+All figures are far above the 400 controls (best 2 to 8). None meets the bar (30 entries and 75 %). No proposal occurs in a telegram that the rule keeps; `trapacear` occurs in two that it leaves out, and both agree with its proposal ("for Port Said"). Nothing is added to the key.
 
-After the score, we found that the frozen `score.py` does not fold the old forms 收, 彈 and 轉, which cost four entries of the second series. Nothing is changed and no figure is re-declared. Details and limits are in `test-2/README.md`; the masking of the Japanese notes for the word copyist was partial.
+After the score, we found that the frozen `score.py` does not fold the old forms 收, 彈 and 轉, which touch four of the ten misses of the second series. Nothing is changed and no figure is re-declared. Details and limits are in `test-2/README.md`; the masking of the Japanese notes for the word copyist was partial.
 
 **Pages of the Kasuga volume that no file here cites.** These pages are marked in a survey of the volume as holding code words or work sheets:
 
