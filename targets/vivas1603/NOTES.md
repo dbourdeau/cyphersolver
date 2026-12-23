@@ -48,6 +48,12 @@ This repository, its pull requests and issues; Cryptiana `spanish3.htm`, `spanis
 
 DECODE's public list of records (10,106 entries, metadata only, copy of 23 December 2026), searched for Vivas, Genova/Génova/Genoa, Simancas/AGS, 1432, 1603 and Cp.39: no entry for this letter, its clear copy, Vivas or legajo 1432. Its Simancas entries are of the 16th century, the latest in Genoa being Miguel de Oviedo's of 1571 (record 2698). Images and undated Spanish keys there (for instance 7077 and 7450, dated only 1601-1800) were not compared.
 
+## Erratum
+
+23 December 2026, 02:36 (Paris time), written after the test score was known. `clear_learn.txt` has "havia su amo"; the image (EST,LEG,1432,61, image 1, line 26) has "haria". The file is hashed in `FREEZE.txt` and is left as it is.
+The key does not change: the cipher has 336 626 r at 2.8, ha-ri-a, and `key.tsv` already gives 626 = ri, from seven places. The line is in the learning half, so the test score is not affected either. `binasco1600`, which uses this table, is not affected.
+The error was found by a check of ten lines drawn at random, made against the images by a new agent: no difference on 71 cipher signs, one on 39 words of the clear.
+
 ## Files
 
 `cipher.txt`, `clear_learn.txt`, `clear_test.txt`: transcriptions. `learn.py` then `learn2.py`: alignment (the second, with length priors, is the one used; the key was then settled by hand). `score.py`: the measure, reading `key_src.txt`. `published_cp39.txt`: the published values, typed for comparison.
