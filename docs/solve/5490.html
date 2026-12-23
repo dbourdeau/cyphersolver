@@ -94,19 +94,22 @@ THE CIPHER
     - Laursen’s Danish treaty edition: https://runeberg.org/danotrak/5/0199.html
 
 WHAT IS KNOWN
-  Status: Long bare numerical cipher with occasional clear words. A recent partial-key attempt produced isolated plausible fragments and failed to establish a running reading.
+  Known so far (checked 22 Dec 2026): 303 of 500 words decoded with the key of targets/krag1660 (PR #2616, 22 Dec 2026): decoded, not read. The three letters of the envoys in the same cipher (cat. 5491, 5492, 5493) are read in part: https://cyphersolver.com/krag1660.html.
+  Still open: 89 codes that occur in no letter with a clear text (100 tokens); no running sentences. The held-out test failed.
+  History and prior art: Long bare numerical cipher with occasional clear words. A recent partial-key attempt produced isolated plausible fragments and failed to establish a running reading.
   Outcome so far: not yet attempted by the project
   Check first: Collate the two body pages against the published transcription and compare the adjacent draft before applying any dated attribution.
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/krag1660/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/krag1660/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/krag1660/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -146,7 +149,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/krag1660/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+5490&amp;target=catalogue+5490
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -162,12 +165,12 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> The opening group sequence is 26·42·13·61·84·10·46·55·6·74·36·46·37·21·914·1242. Two pages of dotted groups are bare apart from occasional clear words and some ink showing through the paper. (https://api.rigsarkivet.dk/ao/v1/images/48900072; checked 2026-12-08 by dbourdeau with Codex) <a href="https://api.rigsarkivet.dk/ao/v1/images/48900072" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 22 Dec 2026</span> 303 of 500 words decoded with the key of targets/krag1660 (PR #2616, 22 Dec 2026): decoded, not read. The three letters of the envoys in the same cipher (cat. 5491, 5492, 5493) are read in part: https://cyphersolver.com/krag1660.html.</p><p class="ko"><i class="o">open</i> 89 codes that occur in no letter with a clear text (100 tokens); no running sentences. The held-out test failed.</p>
 
-
-<p><b>Status and prior art.</b> Long bare numerical cipher with occasional clear words. A recent partial-key attempt produced isolated plausible fragments and failed to establish a running reading.</p>
+<p><b>History and prior art.</b> Long bare numerical cipher with occasional clear words. A recent partial-key attempt produced isolated plausible fragments and failed to establish a running reading.</p>
 <p><b>Outcome so far.</b> Not yet attempted by the project.</p>
 <p><b>Check first.</b> Collate the two body pages against the published transcription and compare the adjacent draft before applying any dated attribution.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/krag1660/NOTES.md" rel="noopener">targets/krag1660/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/krag1660" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -190,7 +193,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=1887d37f"></script>
+<script src="catalogue-data.js?v=52f8c8d4"></script>
 <script src="site.js?v=24d6371d"></script>
 </body>
 </html>
