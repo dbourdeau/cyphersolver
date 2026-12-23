@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "heemskerck1676",
- "title": "Coenraad van Heemskerck and Sébastien de Chièze to the King of Spain, Madrid, 15 February 1676: cipher paragraph of the copy sent to Gaspar Fagel (Nationaal Archief 3.01.18 inv. 387, scan 0032), key rebuilt from a glossed sibling",
+ "title": "Coenraad van Heemskerck and Sébastien de Chièze to the King of Spain, Madrid, 15 February and 6 April 1676: cipher passages of the copies sent to Gaspar Fagel (Nationaal Archief 3.01.18 inv. 387, scan 0032, and inv. 388, scans 0035-0036), key rebuilt from a glossed sibling",
  "documents": [
   {
    "id": "1676-02-15",
@@ -38,6 +38,43 @@
     "image_quality": "good",
     "notes": "Two transcriptions by two Claude Opus agents, the second blind: 370 of 370 groups the same. No person has checked the numbers."
    }
+  },
+  {
+   "id": "1676-04-06",
+   "read": "read in part",
+   "shelfmark": "Nationaal Archief (The Hague), Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 388, scan 0035 (right page) and scan 0036 (left page, first line)",
+   "date": "1676-04-06",
+   "year": 1676,
+   "country": "Netherlands",
+   "route": "Sébastien de Chièze (Dutch envoy, Madrid) -> King of Spain; copy to Gaspar Fagel (Grand Pensionary, The Hague)",
+   "places": {
+    "from": "Madrid",
+    "to": "The Hague"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "separate folio",
+     "separate collection"
+    ],
+    "source": "Dutch translation of the time on the next leaf (inv. 388, scans 0036 right and 0037 left); clear copy in Spanish in Heemskerck's report, NL-HaNA 1.01.02 inv. 8585, no. 103, scans 0131 right and 0132 left, found after the decode was frozen.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 478,
+    "distinct": 76,
+    "unit": "code groups",
+    "measured": true,
+    "file": "1676-04-06/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief IIIF image, 3600 px wide, crops enlarged",
+    "image_quality": "good",
+    "notes": "Two transcriptions by two Claude Opus agents, the second blind: 476 of 478 groups the same. No person has checked the numbers."
+   }
   }
  ],
  "system": {
@@ -50,7 +87,7 @@
    "width": "1-2",
    "separation": "mixed"
   },
-  "distinct_symbols": 72,
+  "distinct_symbols": 83,
   "diacritics": {
    "used": false
   },
@@ -70,7 +107,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "NL-HaNA 1.01.02 inv. 8585, scan 98 right: the memoir in clear. Krämer 1892, p. 254, lists the memoir by date. No earlier key found on 23 Dec 2026.",
+   "where": "NL-HaNA 1.01.02 inv. 8585, scan 98 right: the memoir in clear. Krämer 1892, p. 254, lists the memoir by date. No earlier key found on 23 Dec 2026. The memorial of 6 April is there too, no. 103 (scans 0131-0132), and in a Dutch translation of the time beside the cipher copy.",
    "found": "after reading",
    "used": false
   },
@@ -133,13 +170,31 @@
    "kind": "literature search",
    "what": "Repository, DECODE, web, Krämer 1892. Krämer's source, Heemskerck's report (1.01.02 inv. 8585), holds the memoir in clear; it agrees with the decode but for small variants (verification/clear_copy_8585.md).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "sibling key",
+   "what": "Same frozen key, unchanged, on the Spanish memorial of 6 April 1676 (inv. 388): 478 groups, one code (76) not in the key; 100 of 108 cipher words read without correction.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "what": "Spanish letter-trigram score of that decode: true key -7.563 per letter, best of 200 shuffled keys -9.877. A first run on a wrong corpus file is disclosed in verification/1676-04-06/README.md.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Blind second transcription: 476 of 478 groups. Clear copy found after the freeze (1.01.02 inv. 8585, no. 103), itself transcribed twice: it agrees but for copying slips and small variants (verification/1676-04-06/clear_copy_comparison.md).",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "already solved",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Key rebuilt from the marginal decipherment of the time on scan 0048 of the same volume, tested on scan 0045, then applied to scan 0032.",
+  "method_basis": "Key rebuilt from the marginal decipherment of the time on scan 0048 of the same volume, tested on scan 0045, then applied to scan 0032. The same key then read the Spanish memorial of 6 April 1676 in inv. 388.",
   "contribution": [
    "transcription",
    "key recovered"
@@ -152,9 +207,9 @@
   "first_break": false,
   "gaps": [
    {
-    "item": "Three-digit codes of the Dutch letters in inv. 387 (scan 0053) and the letters of inv. 388",
+    "item": "Three-digit codes of the Dutch letters in inv. 387 (scan 0053) and inv. 388",
     "blocker": "not-attempted",
-    "detail": "Outside this document; the alphabet looks the same on scan 0053."
+    "detail": "Outside these two documents. All 226 scans of inv. 388 were looked at small: the other cipher passages seen have decipherments of the time."
    }
   ],
   "texts": [
@@ -171,6 +226,20 @@
     "holes": 0,
     "note": "Cipher words are the 76 groups of numbers between stops. No person has read it against the image.",
     "summary": "The envoys tell the King that the States cannot pay the allies' subsidies. If he cannot either, both should make a tolerable peace, in confidence and without showing their common weakness."
+   },
+   {
+    "doc": "1676-04-06",
+    "transcription": "1676-04-06/transcription.txt",
+    "decryption": "1676-04-06/decryption.txt",
+    "reading": "1676-04-06/reading_es.md",
+    "translation": "1676-04-06/translation_en.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.926,
+    "cipher_words": 108,
+    "holes": 8,
+    "note": "Cipher words are the 108 groups of numbers between stops. The eight holes are copying slips, one code outside the key and two disputed numbers; the clear copy of 1676 settles all eight. No person has read it against the image.",
+    "summary": "Chièze tells the King that the 40,000 florins a month cover only the bread wagons, that the States cannot carry more, and that delay over the eight regiments asked for by Villahermosa will leave affairs in an inextricable perplexity."
    }
   ],
   "key_file": "key.tsv",
@@ -182,10 +251,23 @@
     "note": "NL-HaNA 3.01.18 inv. 387, scan 0032, found in our own sweep of the Nationaal Archief; not in the catalogue, research/leads.json, a target or DECODE's public search on 23 Dec 2026. The project's keyword harvest of 11 Nov 2026 (research/sweep_2026-11-11_dutch_oai/na_hits.jsonl, line 4071) had the inventory line of inv. 387 as a raw hit, never made a lead. Not 'with solution': the text was read at the time."
    },
    {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-23",
+    "note": "NL-HaNA 3.01.18 inv. 388, scans 0035-0036, found by going through the volume next to inv. 387. Not 'with solution': the text was in clear at the time."
+   },
+   {
     "who": "contemporary",
     "role": "prior solution",
     "date": "1676",
     "note": "The memoir in clear, no. 51 in Heemskerck's report to the States General, NL-HaNA 1.01.02 inv. 8585, scan 98 right; found after the decode was frozen.",
+    "published": false
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1676",
+    "note": "Memorial of 6 April 1676: Dutch translation in inv. 388, scans 0036-0037, and Spanish clear copy, no. 103 in Heemskerck's report, NL-HaNA 1.01.02 inv. 8585, scans 0131-0132.",
     "published": false
    },
    {
@@ -199,9 +281,9 @@
     "who": "dudout",
     "role": "transcription",
     "date": "2026-12-23",
-    "note": "Brice Dudout, with Claude Opus agents: transcription and key rebuilt from the glossed sibling."
+    "note": "Brice Dudout, with Claude Opus agents: transcriptions, and key rebuilt from the glossed sibling."
    }
   ],
-  "notes": "No first reading is claimed: the text was already in clear in the States General archive. This folder adds the key and the transcription."
+  "notes": "No first reading is claimed: both texts were already in clear in the States General archive. This folder adds the key and the transcriptions."
  }
 }

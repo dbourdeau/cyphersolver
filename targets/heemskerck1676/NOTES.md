@@ -48,9 +48,24 @@ All 76 cipher words come straight from the frozen key, with no correction. A sec
 - 23 (line 10, third number, blotted) - read: 23; checked: image, decode, transcription; "pour".
 - 73 (line 19, overwritten) - read: 73; checked: image, decode, transcription; "quellement" ends on it.
 
+## Second document: Chièze to the King of Spain, Madrid, 6 April 1676
+
+Inv. 388, scan 0035 right and the first line of scan 0036 left: a memorial in Spanish, 478 numbers scattered through the clear text, no decipherment on the page. Files in `1676-04-06/`.
+
+Chièze says that the 40,000 florins a month cover only the bread wagons and that the States can carry no more. There is little hope of the promised army of 22,000 men, since Villahermosa asks the States for eight more regiments.
+
+**Not lost either.** The next leaf has a Dutch translation of the time, and Heemskerck's report has the Spanish text in clear (1.01.02 inv. 8585, no. 103). We saw the nature of the Dutch leaf before the decode, and read it only afterwards. The Spanish copy was found after the freeze.
+
+The key above was used unchanged. 100 of 108 cipher words come straight from it. The other eight are listed in `1676-04-06/uncertain_words.md`: slips of the pen, two numbers on which the two transcriptions differ, and one code outside the key, 76. The clear copy settles all eight. By our 95% rule the state is "read in part" (92.6%).
+
+True key -7.563 per letter on Spanish trigrams, best of 200 shuffled keys -9.877. A second agent transcribed the numbers blind: 476 of 478 the same.
+
+What it adds to the key: 76 = z ("hazer"), one group only, so not put in `key.tsv`. 47 = x is now confirmed by the clear copy ("inextricable", "perplexidad"). 62 = y ("veinte y dos mil") still rests on sense, since the clear copy has "22.^m".
+
 ## Remaining gaps
 
 - The other cipher passages of inv. 387 have period decipherments and are not transcribed here, scans 0045 (right) and 0048 aside. The Dutch letters of April 1676 (scan 0053) add three-digit codes; not studied.
-- Inv. 388 (Chièze, 1676-1679) was not opened: the key may serve there.
+- Inv. 388 (Chièze, 1676-1679, 226 scans): all scans were looked at, small (900 px). Every other cipher passage we saw has its decipherment of the time, between the lines or in the margin; short undeciphered groups could have escaped us. Those passages are not transcribed here. Letters of 1677 add three-digit codes; not studied.
+- DECODE's public search for Chieze was made for the first document and not repeated.
 
 No image is copied here. The archive's file for inv. 8585 marks it as public domain; its general terms allow reuse unless stated otherwise.
