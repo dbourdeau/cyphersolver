@@ -56,8 +56,8 @@ The clear pages were transcribed twice. Reader A had read the machine transcript
 ## Transcription doubts
 
 - 94 (scan 0047, second number) - read: 94; checked: image, decode, transcription; "waerby".
-- 53 (scan 0155, "werden") - read: 53; checked: image, decode, transcription.
-- 137 (scan 0155) - read: 137; checked: image, transcription; the middle digit is blotted, 157 is possible.
+- 53 (scan 0155, "werden") - read: 53; checked: image, decode, transcription; both blind readers of 24 December 2026 give 53 first.
+- 137 (scan 0155) - read: 137; checked: image, transcription; the middle digit is blotted, 157 is possible. On 24 December 2026 two more Claude agents, without key or text, read the 5000 px image: both give 157 first (65%) and 137 second. Not settled; the meaning, Ho: Mo:, comes from the clear copy and does not depend on it.
 - 60 and 52 (scan 0159, "spel", "ministers") - read: 60, 52; checked: image, decode, transcription.
 - 6 (scan 0194, second indicator, blotted) - read: 6; checked: image, decode, transcription; the only one of the 24 that gives Dutch.
 
