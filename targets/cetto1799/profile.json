@@ -183,6 +183,28 @@
    ],
    "what": "Images 136-137 again with the second key: 337 of 447 words sure (326 before), 97 probable, 7 restored, 6 open.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Two enciphered sheets with clear text of the time in BayHStA, NL Montgelas 74 (images 4 and 5), copied twice without the key: the figures agree on all 194 groups.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "key_2.tsv unchanged on sheet B: 63 of 80 grade A values found in place (0.787), best of 200 permuted keys 0.163; bar 0.80 set beforehand, missed. Sheet A: 2 of 24, not this key. Four values proposed, not merged.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Gesandtschaft Paris 255 (1796-1797), three images copied by two blind readers at 900 pixels: 13 of 155, 71 of 236 and 81 of 309 groups agree. Not usable; no value taken.",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -239,6 +261,11 @@
     "item": "a clear copy of the memoir",
     "blocker": "not-attempted",
     "detail": "may survive in the papers of the duchy of Berg"
+   },
+   {
+    "item": "Gesandtschaft Paris 255, images 90-91: Cetto's no 28 to the duke of Zweibrücken, about 52 groups without clear text",
+    "blocker": "workable",
+    "detail": "needs images larger than 900 pixels; 154 other images of the volume have clear text between the lines and could widen the key"
    }
   ],
   "texts": [

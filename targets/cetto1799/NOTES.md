@@ -4,6 +4,8 @@ Status: **read in part**. The despatches of this volume were deciphered between 
 
 Contributed by Brice Dudout, with Claude agents. No person has checked the transcriptions or the reading against the images.
 
+Added later the same day: `key_2.tsv` tried on two older files. The one test possible **failed** by a little (0.787, bar 0.80); four values are proposed, not validated. See "The same code in 1795-1797?".
+
 ## Documents
 
 Bayerisches Hauptstaatsarchiv (BayHStA), München, **Gesandtschaft Paris 1447**, "Politischer Schriftwechsel", 1799, 178 images: https://www.gda.bayern.de/mets/199620e0-327d-46ea-955a-d6dd7761f74f . No image is copied here.
@@ -54,6 +56,21 @@ Bar set beforehand: 0.80, 0.30 above the control, 60 groups. The program that me
 - On the four pages 22 probable words and one open word became sure, and 12 sure words fell to probable, among them *tout* (three times: the group also stands for *toute*), *grand* and *situation*. All changes: `verification/suite/changes.tsv`.
 - Seven groups of the four pages that had no value now have one. Two of them fit three words restored before: 3278 (*euple*, in *peuple*) and 3326 (*bras*, in *braconniers* and *braquer*). Five words open before are now filled: 3159 *connoître* (A, two places); 2367 *adopte*, so *adoptoit* (A, two places; the ending is B); 2525 *éclat*, so *a éclaté*; 3174 *non seulement*, which the *mais encore* two lines below calls for; 2608 *liens*, so *liés*, the weakest. The last three rest on one place each and stay probable.
 
+## The same code in 1795-1797? (added 23 Dec 2026)
+
+Both files below carry clear text of the time: nothing here is a new reading. `key.tsv`, `key_2.tsv` and the reading of the four pages are unchanged. Folder: `verification/montgelas74/`.
+
+**Montgelas papers (BayHStA, NL Montgelas Maximilian 74, catalogue 584).** Two enciphered sheets with the clear text between the lines, to Montgelas while he served the duke of Zweibrücken. Two readers copied them from 2776-pixel images without seeing the key; their figures agree on all 194 groups. The key, the bar (0.80, 0.30 above the control, 60 groups) and the rule were hashed before the copies; the short program that applies the 1799 measure to these files was written after them.
+
+| Sheet | Grade A values of `key_2.tsv` found in place | Share | Best of 200 permuted keys | Result |
+|---|---|---|---|---|
+| B (image 5, 124 groups: Madame de Forbach struck off the list of émigrés) | 63 of 80 | **0.787** | 0.163 | **test failed**, just under the bar |
+| A (image 4, 70 groups: Bischoffwerder and the king of Prussia) | 2 of 24 | 0.083 | 0.250 | not this key |
+
+Sheet B is far above chance, so the same code, or a close relative, is likely, but the bar set beforehand was missed. Seen afterwards, and not a test: both readers have "leste" where the word is *liste*; with "liste" the count is 66 of 80 (0.825). `proposed_values.tsv` lists four groups that neither key has (1645 *cinquante*, 2604 *mille*, 1539 *vend*, 1233 *Mlle*) and one change (3113 *livre*). They rest on one place each, were cut by hand by someone who knew the key, and are **proposed, not validated**; they are not merged into `key_2.tsv`. None of them occurs in the four pages read above.
+
+**Gesandtschaft Paris 255 (Dec 1796 - Dec 1797, 280 images).** Letters of Duke Max Joseph of Zweibrücken to Cetto. Counted on 900-pixel images, one pass: 154 images have figures with clear text between the lines, 1 more has a short line without it (image 261, 6 groups), 121 are all in clear, 2 are blank, and 2 have bare figures only: images 90-91, Cetto's no 28 to the duke, about 52 groups. No clear copy of no 28 was noticed in the volume. At 900 pixels the figures cannot be copied: two blind readers agreed on 13 of 155, 71 of 236 and 81 of 309 groups. So no value was taken from this volume and no 28 was not tried. Larger images are needed.
+
 ## The four pages
 
 Two readers copied the figures; the second did not see the first copy, the key or the clear text. They agree on 563 of 565 groups; the two differences (2673 or 2672, 3312 or 3342) are on corrected figures and the words there are counted as probable. Both readers are Claude agents.
@@ -68,6 +85,8 @@ Two readers copied the figures; the second did not see the first copy, the key o
 ## Prior art (23 Dec 2026)
 
 No edition, key or decipherment of these four pages was found. Searched: this repository (catalogue, targets, pull requests and issues; nothing on Paris 1447; 584 and 2007 are other Bavarian files); DECODE, public search, "Cetto", 0 records; the web, four queries. **Not opened:** the biography of Cetto (*Anton Freiherr von Cetto (1756-1847)*), E. Weis's *Montgelas*, and the archives of the duchy of Berg, where the memoir may survive in clear. So no claim is made that the text is unknown.
+
+For the two files of 1795-1797: this repository, pull requests and issues have only the catalogue entry 584. DECODE was not searched by these shelfmarks (browser not available), nor were biographies and editions of Montgelas.
 
 ## Files
 
