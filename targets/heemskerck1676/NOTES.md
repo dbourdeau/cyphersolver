@@ -4,7 +4,7 @@ A French memoir by the two Dutch envoys, Coenraad van Heemskerck and Sébastien 
 
 It says that the Dutch cannot pay the subsidies of the allies. If the King cannot pay them either, both should make a tolerable peace without letting their weakness show.
 
-**This text was not lost.** A clear copy of the memoir is in Heemskerck's report to the States General (NL-HaNA 1.01.02 inv. 8585, scan 98, no. 51). We found it after the decode was frozen, and it agrees (`verification/clear_copy_8585.md`). What is new here is the key and the transcription.
+**This text was not lost, and no first reading is claimed.** A clear copy of the memoir is in Heemskerck's report to the States General (NL-HaNA 1.01.02 inv. 8585, scan 98, no. 51). We found it after the decode was frozen, and it agrees (`verification/clear_copy_8585.md`). This folder adds the key and the transcription.
 
 ## System
 
@@ -37,7 +37,7 @@ All 76 cipher words come straight from the frozen key, with no correction. A sec
 
 ## Prior art, 23 December 2026
 
-- This repository, its issues and pull requests: nothing on inv. 387 or on this letter. Issues #3243 and #3244 (inv. 365 and 367) are other letters in other systems.
+- This repository, its issues and pull requests: nothing on this letter. The inventory line of inv. 387 ("some letters partly in cipher") is a raw hit in the project's harvest of 11 November 2026 (`research/sweep_2026-11-11_dutch_oai/na_hits.jsonl`, line 4071); it never became a lead. Issues #3243 and #3244 (inv. 365 and 367) are other letters in other systems.
 - DECODE, public search: no record for Heemskerck, Heemskerk or Chieze.
 - F. J. L. Krämer, *De Nederlandsch-Spaansche diplomatie vóór den vrede van Nijmegen* (1892), used Heemskerck's report and lists the memoir by its date (p. 254). In the machine-read text we found neither the passage nor this key.
 - Not consulted: Japikse's edition of the correspondence of William III, Spanish archives.

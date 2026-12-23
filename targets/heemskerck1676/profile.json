@@ -136,7 +136,7 @@
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "already solved",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Key rebuilt from the marginal decipherment of the time on scan 0048 of the same volume, tested on scan 0045, then applied to scan 0032.",
@@ -148,11 +148,8 @@
    "key confirms",
    "independent clear copy"
   ],
-  "provenance": "mixed",
-  "fraction_read": 1.0,
-  "fraction_read_method": "measured",
-  "fraction_read_unit": "words",
-  "fraction_read_source": "decryption.txt: 76 of 76 cipher words from the frozen key",
+  "provenance": "contributed",
+  "first_break": false,
   "gaps": [
    {
     "item": "Three-digit codes of the Dutch letters in inv. 387 (scan 0053) and the letters of inv. 388",
@@ -180,9 +177,16 @@
   "credits": [
    {
     "who": "dudout",
-    "role": "transcription",
+    "role": "new cipher",
     "date": "2026-12-23",
-    "note": "Brice Dudout, with Claude Opus agents: transcription and key rebuilt from the glossed sibling."
+    "note": "NL-HaNA 3.01.18 inv. 387, scan 0032, found in our own sweep of the Nationaal Archief; not in the catalogue, research/leads.json, a target or DECODE's public search on 23 Dec 2026. The project's keyword harvest of 11 Nov 2026 (research/sweep_2026-11-11_dutch_oai/na_hits.jsonl, line 4071) had the inventory line of inv. 387 as a raw hit, never made a lead. Not 'with solution': the text was read at the time."
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1676",
+    "note": "The memoir in clear, no. 51 in Heemskerck's report to the States General, NL-HaNA 1.01.02 inv. 8585, scan 98 right; found after the decode was frozen.",
+    "published": false
    },
    {
     "who": "contemporary",
@@ -190,8 +194,14 @@
     "date": "1676",
     "note": "Marginal and interlinear decipherments on scans 0048 and 0045 of inv. 387.",
     "published": false
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-23",
+    "note": "Brice Dudout, with Claude Opus agents: transcription and key rebuilt from the glossed sibling."
    }
   ],
-  "notes": "The text was already in clear in the States General archive; the key is what this folder adds."
+  "notes": "No first reading is claimed: the text was already in clear in the States General archive. This folder adds the key and the transcription."
  }
 }
