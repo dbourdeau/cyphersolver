@@ -1,0 +1,317 @@
+{
+ "schema_version": 1,
+ "target": "elphin1921",
+ "title": "Two Royal Irish Constabulary cipher telegrams, District Inspector Strokestown and Sergeant Elphin, 11 Aug 1921, keyword ATHLONE: read in part",
+ "documents": [
+  {
+   "id": "ie-ma-cp-04-36-p26-e1",
+   "read": "read in part",
+   "shelfmark": "Military Archives (Dublin), Collins Papers, IE-MA-CP-04-36, PDF p. 26 (archive no. XXV), first telegram (E1)",
+   "date": "11 Aug 1921",
+   "year": 1921,
+   "country": "Ireland",
+   "route": "Strokestown -> Elphin",
+   "places": {
+    "from": "Strokestown",
+    "to": "Elphin"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Typed copy (\"COPY.\") by the O/C North Roscommon Brigade, I.R.A., enclosed in his letter to the Adjutant General, G.H.Q., of 15 Aug 1921 (p. 27): \"I cannot make them out.\" No reading in the file."
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.militaryarchives.ie/uploads/MAC-002/IE_MA_CP_04_36.pdf#page=26",
+    "image_quality": "good"
+   },
+   "length": {
+    "tokens": 63,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   }
+  },
+  {
+   "id": "ie-ma-cp-04-36-p26-e2",
+   "read": "read",
+   "shelfmark": "Military Archives (Dublin), Collins Papers, IE-MA-CP-04-36, PDF p. 26 (archive no. XXV), second telegram (E2)",
+   "date": "11 Aug 1921",
+   "year": 1921,
+   "country": "Ireland",
+   "route": "Elphin -> Strokestown",
+   "places": {
+    "from": "Elphin",
+    "to": "Strokestown"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Typed copy (\"COPY.\") by the O/C North Roscommon Brigade, I.R.A., enclosed in his letter to the Adjutant General, G.H.Q., of 15 Aug 1921 (p. 27): \"I cannot make them out.\" No reading in the file."
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.militaryarchives.ie/uploads/MAC-002/IE_MA_CP_04_36.pdf#page=26",
+    "image_quality": "good"
+   },
+   "length": {
+    "tokens": 39,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Royal Irish Constabulary letter cipher: simple substitution with a reciprocal alphabet from the keyword ATHLONE in the period layout (ATHLONEBCDFGI over ZYXWVUSRQPMK, I for itself, no J); first three and last three letters of each telegram dummies; groups of five for telegraph charging, no word division.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 23,
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true
+  },
+  "diacritics": {
+   "used": false
+  },
+  "key_order": "keyword-derived",
+  "word_division": "none",
+  "sibling_key": "Same construction as PASTURE (nenagh1921), MICHAEL (aerial1921) and INTERVAL (gowna1920); ATHLONE is not among the 19 keywords named in the Collins Papers."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "The O/C North Roscommon Brigade could not read them (15 Aug 1921, IE-MA-CP-04-36 p. 27); no G.H.Q. reply found. Not in the repository (catalogue, targets, issues, pull requests, 22 Dec 2026).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "first_date": "2026-12-14",
+  "last_date": "2026-12-22",
+  "human_role": "Andrew Beling chose the lane (Irish Military Archives) and set the rules (frozen plans, controls, a blind reading check, a second look at tests filed as misses); AI agents searched the archive, transcribed, tested, found the key on the second look, checked and wrote up. No person has checked the reading.",
+  "models": [
+   "Claude Opus 5.5 (Anthropic), agents run by Andrew Beling"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-14",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "Transcribed from 4x renders of PDF p. 26 by an AI agent; Apple Vision OCR agrees except two places where it is plainly wrong on the image (a repeated SULIU, DIZYS for DWZYS).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search"
+   ],
+   "what": "Frozen plan (DigiCert RFC 3161 stamp): T1, keyword layouts over /usr/share/dict/words on both telegrams together. No English; ATHLONE is not in that list (work/dec14/run_T1.txt).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "T2, reciprocal annealing on English 4-grams, both telegrams: every restart reached an alphabet close to the right one (murays ... orginary ... no motive), but under the plan's mark of 80% of letters in words; filed as a miss (work/dec14/run_T2.txt).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search"
+   ],
+   "what": "Second frozen plan: double-keyword layouts (Archer, BMH WS 819), and a battery of the 19 keywords named in the Collins Papers, singly and as ordered pairs: missed (work/dec14/run_D.txt, kwbattery_run_target.txt).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "hypothesis",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Second look at tests filed as misses (not blind): from the letter pairs of the 14 Dec outputs an AI agent saw that a keyword layout must begin A T . . O N E and proposed ATHLONE; a plan was written and hashed before the controlled run (work/plan_2026-12-22.md).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search"
+   ],
+   "what": "All 294,487 keyword alphabets (both G.H.Q. set-ups) from a 261,640-word list (dictionary, about 960 Irish names, words of our OCR of the Collins Papers; work/wordlist.py): ATHLONE first, -5.276 per scored quadgram; 1,000 shuffles of the letters through the same search, best -5.929; a rerun with another seed by a second agent, best -6.018; none at or above (work/run_search_controls*.txt).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Blind reading check: one fresh AI reader, told only that the 30 strings were decipherment outputs of early twentieth-century English telegrams, most of them on scrambled input, was given this decode, three other candidates, two known-right decodes and 24 shuffled-search controls: it called this decode genuine (97), found both known decodes, rejected every control and the Mitchelstown candidate (work/blind_reader.md).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Every group checked again on the page image, the slipped ones first (KWZL twice, TFVYI, BTHWZ, EIHUS): all as typed. The layout's rules checked on the telegrams: I the only self-paired letter, no J, three dummies at each end; the 22 Jan 1921 set-up gives the same alphabet (work/run_key_check.txt).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "docs/_validate.py: too short.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "literature search",
+   "technique": [
+    "other"
+   ],
+   "what": "Web search for a report of the broken window at Murray's, Elphin, Aug 1921: nothing found; local papers not seen.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "exhaustive search",
+    "statistical test"
+   ],
+   "what": "Held-out half (suggested by the independent cold check, rerun with our own code): E1 alone puts ATHLONE first of all 294,487 alphabets (-5.285; best of 200 shuffles -5.808); E2, not used, then reads; E2 alone also ranks ATHLONE first but does not beat its shuffles (2 of 200) (work/run_halves.txt).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Independent cold check by an AI agent of ours that did not build the package: own transcription from the archive PDF (all 102 letters agree), own decoder, own 4-gram table, 2,000 shuffles (best -5.764 against -5.079 real); counts confirmed; it found the opening iw to be the same L-for-E slip as glaw (taken up).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-22",
+   "model": "en-modern",
+   "file": "validation.tsv",
+   "verdict": "too short",
+   "notes": "84 read letters of 90 (the six bracketed letters left out; the twelve dummies as nulls); too short for the test."
+  },
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Keyword search over the period layout with a word list that includes Irish place names, beating 1,000 shuffled controls run through the same search; the keyword was first seen in the letter pairs of an annealing run on the cipher text alone (14 Dec 2026), which had reached most of the alphabet.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.7,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "14/20 words come out of key.tsv unchanged (E1 9/13, E2 5/7); docs/_replay.py: 84/90 letters exact, 6 marked; the twelve dummy letters are not text.",
+  "first_break": true,
+  "verification": [
+   "matched control",
+   "key confirms",
+   "statistical test"
+  ],
+  "gaps": [
+   {
+    "item": "E1 i[s] (opening), gla[s] twice",
+    "blocker": "needs-physical-access",
+    "detail": "the copy has cipher L where E is needed in all three places (iw, glaw, glaw), as typed on the image; only the I.R.A. typed copy survives"
+   },
+   {
+    "item": "E1 moti[v]e",
+    "blocker": "needs-physical-access",
+    "detail": "the copy has D (motipe) where O is needed; as typed on the image"
+   },
+   {
+    "item": "E2 [g]las, asi[g]ned",
+    "blocker": "needs-physical-access",
+    "detail": "cipher H where K is needed, twice; as typed on the image"
+   }
+  ],
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "note": "with AI agents: found in the Collins Papers, transcribed, tested (missed, 14 Dec 2026), keyword ATHLONE found on a second look (22 Dec 2026), read in part",
+    "date": "2026-12-22",
+    "source": "pull request (this folder)"
+   },
+   {
+    "who": "ira-intelligence-1921",
+    "role": "pointer",
+    "note": "the O/C North Roscommon Brigade copied the two telegrams (15 Aug 1921); G.H.Q. Intelligence's letters of 22 Jan and 9 Mar 1921 give the dummy rule and the layout",
+    "date": "1921",
+    "source": "https://www.militaryarchives.ie/uploads/MAC-002/IE_MA_CP_04_36.pdf"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "ie-ma-cp-04-36-p26-e1",
+    "label": "E1, D.I. Strokestown to Sergeant, Elphin, 11 Aug 1921",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "language": "en",
+    "state": "read in part",
+    "read_share": 0.692,
+    "floor_used": false,
+    "cipher_words": 13,
+    "holes": 4,
+    "summary": "Is Murray's broken window plate gla[ss] or ordinary gla[ss]? Any moti[v]e yet? (Letters in brackets are read from the sense, one cipher letter each; is, glass and glass rest on the same slip, cipher L where E is needed.)"
+   },
+   {
+    "doc": "ie-ma-cp-04-36-p26-e2",
+    "label": "E2, Sergeant, Elphin, to D.I. Strokestown, 11 Aug 1921",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.714,
+    "floor_used": true,
+    "cipher_words": 7,
+    "holes": 2,
+    "summary": "Re your wire: ordinary [g]lass. No motive a[s]si[g]ned. (Letters in brackets are read from the sense; the cipher writes a doubled letter once.)"
+   }
+  ],
+  "key_file": "key.tsv",
+  "provenance": "project"
+ }
+}
