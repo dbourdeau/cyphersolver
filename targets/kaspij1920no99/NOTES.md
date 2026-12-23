@@ -1,0 +1,36 @@
+# kaspij1920no99: Military Commissar of Guryev and Radio Chief Bakhtin (ZUT to AZA), 15 December 1920: Kaspij Radiogram Nr 99 (Third Army Relay 1241) reporting impossibility of action until opening of navigation (CAW-WBH I.301.8.665/3 p. 34, catalogue 11288)
+
+Status: decoded, not read (`5 / 15 = 33.3%` exact words under published `targets/kaspij1920/key.tsv` unchanged, `0.0%` unmarked differences).
+
+## 1. Archival Witness and Cipher System
+
+- **Archive & shelfmark:** `Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.665, part 3, PDF p. 34`
+- **Source URL:** https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=34
+- **Cipher family:** Kaspij 1920 2-digit Russian substitution cipher (targets/kaspij1920)
+- **Measured length:** `34` code groups (`34` distinct), `84` decoded cipher units.
+
+### Edited Reading (`reading.md`)
+
+> ктф [комиссару] [службы] [связи] [до] [открытия] [навигации] не представляется [возможным]. [Военком] [Гурьевска] и радио Бахтин
+
+### English Translation (`translation.md`)
+
+> [Ref. ktf, to the Commissar of the Communications] Service [clear: 'wat' and 'kca' = 531]: until the opening of navigation it does not appear possible. Military Commissar of Guryevsk [Guryev] and Radio [Chief] Bakhtin.
+
+## Transcription doubts
+
+- **Doubtful groups & wireless slips**: Clear-text service insert 'grm wat i kca = 531 .' splits the cipher stream into two even-length runs; trailing 00 in 05000 is null padding — read: as inked on Polish intercept sheet (bracketed in `reading.md`); checked: image, decode.
+
+## Remaining gaps
+
+- 10 bracketed words affected by unvalued Kaspij pairs (`05`, `08`, `14`, `48`, `65`, `86` left open in published `targets/kaspij1920/key.tsv`) and wireless reception slips - blocker: no-key-material; published table applied unchanged on I.301.8.665/3 p. 34.
+
+## Escalation
+
+- [x] siblings: Checked `targets/kaspij1920/` and companion Batch 64/65 Caspian Flotilla wires in `I.301.8.665/2-3` for shared call signs and duplicate receptions.
+- [x] clear-pages: Checked I.301.8.665/3 p. 34 and adjacent folios in `I.301.8.665/2-3`; no contemporary Polish interlinear reading appears on these sheets.
+- [x] known-keys: Applied the published `targets/kaspij1920/key.tsv` table unchanged (leaving `05`, `08`, `14`, `48`, `65`, `86` open and bracketing their letters in `reading.md`).
+- [n/a] print: No printed edition of this Caspian Flotilla radiogram is known; printed Soviet naval collections were not searched offline.
+- [x] key-rebuild: Kept the published `kaspij1920` key unchanged; additional values are withheld pending a separate evidence-backed proposal to `targets/kaspij1920/`.
+- [x] retry: Re-verified all cipher groups against the published table with `0.0%` unmarked differences on `docs/_replay.py --check`.
+- [ ] physical: Companion Polish Cipher Bureau translation files (`I.301.8.655/1-3`, `I.301.8.632`) and physical archive inspection remain unconsulted offline.
