@@ -39,14 +39,14 @@ number	value	source	evidence	in_these_letters	certainty	supplied_by
 38	u	G	block of five; glosses in WVO 4497 and other siblings	yes	fixed	both
 39	u	G	block of five; glosses in WVO 4497 and other siblings	yes	fixed	both
 40	u	G	block of five; glosses in WVO 4497 and other siblings	yes	fixed	both
-41	w	B	from its place in the block of five	-	fixed	ours
-42	w	B	from its place in the block of five	-	fixed	ours
-43	w	B	from its place in the block of five	-	fixed	ours
-44	w	B	from its place in the block of five	-	fixed	ours
-45	w	B	from its place in the block of five	-	fixed	ours
+41	w	B	from its place in the block of five	yes	fixed	ours
+42	w	B	from its place in the block of five	yes	fixed	ours
+43	w	B	from its place in the block of five	yes	fixed	ours
+44	w	B	from its place in the block of five	yes	fixed	ours
+45	w	B	from its place in the block of five	yes	fixed	ours
 46	x	G	block of five; glosses in WVO 4497 and other siblings	yes	fixed	both
 47	x	G	block of five; glosses in WVO 4497 and other siblings	yes	fixed	both
-48	x	G	block of five; glosses in WVO 4497 and other siblings	-	fixed	both
+48	x	G	block of five; glosses in WVO 4497 and other siblings	yes	fixed	both
 49	x	G	block of five; glosses in WVO 4497 and other siblings	yes	fixed	both
 50	x	B	from its place in the block of five; not seen under a gloss	yes	fixed	both
 51	y	G	block of five; glosses in WVO 4497 and other siblings	yes	fixed	both
@@ -166,12 +166,12 @@ number	value	source	evidence	in_these_letters	certainty	supplied_by
 192	le roi de France	G	WVO 4497 pp. 1-2: gloss	yes	fixed	ours; Fagerlind agrees
 194	la reine d'Angleterre	G	WVO 5801 p. 5: gloss "la R. dangletere"	yes	fixed	ours; Fagerlind agrees
 200	le duc d'Albe	G	WVO 4497, 4499: gloss; WVO 5797 p. 6: Groen prints "Herzog von Alba" (IV, 224)	yes	fixed	Fagerlind, from the print; gloss or print also seen by us
-201	d'Allemagne	G	WVO 4497 p. 1: gloss "dalemagne"	-	fixed	both: Fagerlind from context, ours from the gloss
+201	Allemagne	G	WVO 4497 p. 1: gloss "dalemagne"; the value stands without the article because WVO 4612 writes "de 201"	yes	fixed	both: Fagerlind from context, ours from the gloss
 202	France	G	WVO 4497 pp. 1-2: gloss "France"; WVO 5797 p. 4: Groen prints "aus Französischen schreiben" (IV, 222)	yes	fixed	Fagerlind, from the print; gloss or print also seen by us
 203	Espagne	G	WVO 5801 p. 5: gloss "spagnie", in "l'ambassadeur de"	yes	fixed	ours; Fagerlind agrees
 204	?	C	no gloss. "forces venues d'204" in 4611: a name that starts with a vowel; Italy would fit	yes	open	both
 205	?	C	no gloss. "venir au 205" in 4610, "E.G. und 205 sachen" in WVO 5797 p. 5; the Low Countries would fit	yes	open	both
-211	Brabant	G	WVO 4496 p. 4: gloss	-	fixed	ours; Fagerlind agrees
+211	Brabant	G	WVO 4496 p. 4: gloss	yes	fixed	ours; Fagerlind agrees
 217	Geertruydenberg	G	WVO 4614: decipherment of the time	-	fixed	ours
 218	Tillemont	G	WVO 4613: decipherment of the time	-	fixed	ours
 221	Hollande	G	WVO 4497 p. 3: gloss	yes	fixed	ours
@@ -181,7 +181,8 @@ number	value	source	evidence	in_these_letters	certainty	supplied_by
 254	Gruningen	G	WVO 5805 p. 1: gloss "Gruningen"; WVO 5797 p. 4: Groen prints "Grönningen" (IV, 222)	yes	fixed	Fagerlind, from the print; gloss or print also seen by us
 270	Bommel	G	WVO 4614, 4615: decipherment of the time	-	fixed	ours
 272	Nieumegen	G	WVO 4615: decipherment of the time	-	fixed	ours
-276	Maestricht	G	WVO 4613: decipherment of the time	-	fixed	ours
+276	Maestricht	G	WVO 4613: decipherment of the time	yes	fixed	ours
+279	?	C	no gloss. WVO 4612: "de 279 mesmes, encores qu'elle en soit bien voisine", "avec l'evesque de 279"; Liege would fit	yes	open	Fagerlind
 284	Arnstadt	G	WVO 4497 p. 3: gloss	-	fixed	ours
 289	Francfort	G	WVO 4614: decipherment of the time	-	fixed	ours
 294	Embden	G	WVO 4497 p. 3: gloss	-	fixed	ours
@@ -189,14 +190,15 @@ number	value	source	evidence	in_these_letters	certainty	supplied_by
 311	pays	G	WVO 4499: gloss	yes	fixed	ours
 312	ville	G	WVO 4499: gloss; clear text of 4613	yes	fixed	ours
 313	village	P	WVO 4614 p. 3 "ung grand 313", its decipherment p. 6 "vng grand villaige"	yes	fixed	ours; Fagerlind agrees
+314	?	C	no gloss. WVO 4612: "me saisir la ville et 314 de Limborch"; chasteau would fit, after 312 ville and 313 village	yes	open	Fagerlind
 326	artillerie	G	WVO 4615: decipherment of the time; WVO 5805 p. 2: Groen prints "artillerie" (IV, 228)	-	fixed	Fagerlind, from the print; gloss or print also seen by us
 331	guerre	G	WVO 4496 p. 5: gloss	yes	fixed	ours; Fagerlind agrees
 335	cavallerie	G	WVO 4497: gloss	yes	fixed	ours; Fagerlind agrees
 336	infanterie	G	WVO 4497: gloss	yes	fixed	ours; Fagerlind agrees
-337	reystres	G	WVO 4614, 4615: decipherment of the time	-	fixed	ours
+337	reystres	G	WVO 4614, 4615: decipherment of the time	yes	fixed	ours
 338	chevaulx legiers	G	WVO 4613: decipherment of the time	yes	fixed	ours
 339	harquebouziers	G	WVO 4613: decipherment of the time	yes	fixed	ours
 347	vivres	G	WVO 4613: decipherment of the time	-	fixed	ours
-350	argent	G	WVO 5797 p. 4 "das 350", twice: Groen prints "das geld" (IV, 222); WVO 5805 p. 2: Groen prints "[l'argent]" (IV, 228)	-	fixed	Fagerlind, from the print; gloss or print also seen by us
+350	argent	G	WVO 5797 p. 4 "das 350", twice: Groen prints "das geld" (IV, 222); WVO 5805 p. 2: Groen prints "[l'argent]" (IV, 228)	yes	fixed	Fagerlind, from the print; gloss or print also seen by us
 351	bateaux	G	WVO 4497 p. 3: gloss "bateaux"; WVO 5805 p. 1: gloss "batteaux"	-	fixed	Fagerlind, from the print; gloss or print also seen by us
 359	pontons	G	WVO 5805 p. 1: gloss "Pontons"; Groen prints "pontons" (IV, 227)	-	fixed	Fagerlind, from the print; gloss or print also seen by us
