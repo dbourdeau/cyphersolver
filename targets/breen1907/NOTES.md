@@ -22,9 +22,11 @@ The review by the maintainers' AI agent applied the key again and got the same t
 ## Count
 `decode.py --check` gives 107 signs in 31 pieces between commas and spaces. *differ|ently* runs over two lines and is one word, so 30 words, all read.
 
+**Statistical test** (`docs/_validate.py`, `validation.tsv`, model en-modern): pass. The key scores -2.114 a letter; 200 random keys average -6.958, and the best key fitted to shuffled signs reaches -3.115.
+
 ## Transcription doubts
 - L6 "I" - read: I; checked: image, decode; the sign is faint under the watermark of the portal.
-- L5 fourth letter of "differ" - read: F; checked: decode; a second way of drawing F.
+- L5 fourth letter of "differ" - read: F; checked: image, decode; a second way of drawing F, with the left curl closed (looked at again on the HCPortal scan, 22 December 2026, by an AI agent).
 
 M, B, C, P and V occur once each. "me", "but", "cute", "pal" and "have" fix them.
 

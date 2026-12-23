@@ -31,7 +31,11 @@
     "by": "llm from images",
     "source": "WVO (Huygens Instituut) scan",
     "image_quality": "unknown",
-    "notes": "OrjanLax345's copy, corrected after gustavfagerlind-bump's review of the scan (l/m, s/b, one g). ajbeling reads one sign of line 6 as sch. The maintainers' review could not open the scan (the Huygens server did not answer on 22 Dec 2026)."
+    "notes": "OrjanLax345's copy, corrected after gustavfagerlind-bump's review of the scan (l/m, s/b, one g). The first sign of \"slagen\" (line 6) is a separate sign, sch: ajbeling, accepted by OrjanLax345; it stands as 6 in this copy. Compared with the scan by an AI agent for the maintainers, 22 Dec 2026: no other difference."
+   },
+   "places": {
+    "from": "Brussels",
+    "to": "Dresden"
    }
   }
  ],
@@ -116,6 +120,18 @@
    "kind": "verification",
    "what": "Maintainers' review: the key applied to the copy by an independent script gives the same text; 47 of 50 words, 3 holes. Scan not opened.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "OrjanLax345 accepted ajbeling's reading of the first sign of \"slagen\" as a separate sign, sch (28 signs). The key file here keeps the earlier copy.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "An AI agent for the maintainers, not a person, compared the whole copy with the WVO scan, line by line, when the Huygens server answered again: one difference, the sch sign. Not blind to the text.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -149,6 +165,12 @@
     "who": "johansson",
     "role": "solution",
     "note": "OrjanLax345: transcription, key matched with the sibling letters, reading and translation (issue #3181)",
+    "date": "2026-12-22"
+   },
+   {
+    "who": "gustavfagerlind",
+    "role": "verification",
+    "note": "gustavfagerlind-bump: read the scan before seeing the issue, same text; three corrections to the sign table (issue #3181)",
     "date": "2026-12-22"
    },
    {

@@ -58,7 +58,10 @@ Two independent blind AI vision passes transcribed all three pages (`pp. 56–58
 ## Escalation
 
 - [x] siblings: scanned the full 76-page AHSEDENA `exp. XI/481.4/9920` PDF and located the San Luis Potosí cipher/plaintext witness pair `W1` (`pp. 68–69`, J. Altamirano, 8 Aug 1878) in the exact same key.
+- [x] clear-pages: the witness W1 (p. 69 in cipher, p. 68 in clear) is the only page of this key with its translation; used.
 - [x] known-keys: matched `W1`'s 19 primary codes directly to T1 and T2.
 - [x] key-rebuild: extended from 19 primary codes (`W1`) to 29 codes (`W1` + `T2`, frozen as `key_v1.tsv`) and then 35 codes across `W1` + `T1` + `T2`, confirming the arithmetic vowel progressions and descending consonant band.
+- [x] print: catalogue vetting of 21 Dec 2026: no printed text or study of these two telegrams found; the UNAM edition of the Archivo del General Porfirio Díaz was not searched volume by volume.
+- [x] retry: the 35-code key was replayed on both telegrams (361 of 361 groups mapped); the last word of T2 stays garbled.
 - [x] blind-holdout: froze `key_v1.tsv` + `holdout_v1.txt` (T1, 279 tokens) before inspecting or decoding T1; measured once (`z = +12.78`, `0/200`, `lex = 0.4247` vs bar `0.55`, reported honestly as `NOT VALIDATED`).
 - [x] image-check: adjudicated all 361 cipher groups across `pp. 56–58` against 200 DPI scans (AI vision only).

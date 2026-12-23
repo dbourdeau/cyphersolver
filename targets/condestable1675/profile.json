@@ -1429,7 +1429,8 @@
           "reader_kind": "model",
           "date": "2026-12-03",
           "note": "Read the translation of the time of the cipher part (transcription/0911_translation_cipherpart.txt, settled from two readers) as Spanish sentences and translated it here (translation/0911.md): coherent throughout (no favourite since the forming of the King's household; only the Queen is, must be and will be). The text is the translation of the time, not a reading made here."
-        }
+        },
+        "decryption": "decryption/0911_keyv9.txt"
       },
       {
         "doc": "1009",
@@ -1448,7 +1449,8 @@
           "reader_kind": "model",
           "date": "2026-12-03",
           "note": "Read the translation of the time (verification/reference_source_v1.txt, the C1 reference) as Spanish sentences and translated it here (translation/1009.md): coherent throughout (the direction of the bills of exchange, the exhausted treasury, the Constable's excuse in the Council, his predecessor's men, the 60,000 reales for the Princes of Brunswick). The text is the translation of the time, not a reading made here; not settled on the image."
-        }
+        },
+        "decryption": "decryption/1009_keyv9.txt"
       },
       {
         "doc": "1025",
@@ -1467,11 +1469,18 @@
           "reader_kind": "model",
           "date": "2026-12-03",
           "note": "Read the translation of the time (verification/reference_source_v2.txt, the C2 reference, reader A) as Spanish sentences and translated it here (translation/1025.md): coherent (opinions on the rupture, Monterrey's conditional orders, Turenne, the cattle raids, the bales of Monterrey's goods sent to San Sebastián), with one unclear clause ('à no poder escusar') and the readers' differences unsettled. The text is the translation of the time, not a reading made here; key v2 missed its test on this letter, which does not affect this text."
-        }
+        },
+        "decryption": "decryption/1025_keyv9.txt"
       },
       {
         "doc": "0913",
-    "reading_review": {"grade": "B", "by": "PR review of #3229 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read in Spanish: The line-by-line reading is broken: a quarter of the words are holes and some sentences stay open. 96 of 125 words by key v9 (count rerun). Scan not compared."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3229 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-22",
+          "note": "Read in Spanish: The line-by-line reading is broken: a quarter of the words are holes and some sentences stay open. 96 of 125 words by key v9 (count rerun). Scan not compared."
+        },
         "label": "13 Sep 1673 (read with key v9, 22 Dec 2026)",
         "transcription": [
           "transcription/0913_cipher_settled.tsv"
@@ -1504,12 +1513,19 @@
           "date": "2026-12-05",
           "reader_kind": "model",
           "note": "Read the key v3 decode (decryption/1025ps_keyv3.txt, 181 of 184 groups valued) as Spanish against the translation of the time that supplies the words (translation/1025.md, last paragraph): the decode is a spaced letter string that follows the translation through the news of the shipments of the Count of Monterrey's goods to San Sebastian, the accountant Mendiriz and Mottes, and the request to report what is learned. Grade B: the sense comes from the period translation, the decode is not word-divided and a few groups are holes (80, two others). The held-out score (char 0.8671 against a best control of 0.2931) is the evidence for the key; no person has checked the transcription."
-        }
+        },
+        "decryption": "decryption/1025ps_keyv9.txt"
       },
       {
         "doc": "0509_1674",
-    "reading_review": {"grade": "B", "by": "PR review of #3229 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "The text is the translation of the time, one reader; read in Spanish and put into English in this review: coherent. It is the test text, not a reading by the key."},
-    "translation": "translation/0509_1674.md",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3229 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-22",
+          "note": "The text is the translation of the time, one reader; read in Spanish and put into English in this review: coherent. It is the test text, not a reading by the key."
+        },
+        "translation": "translation/0509_1674.md",
         "label": "9 May 1674 (Mss/2409 no. 74; held-out C4)",
         "transcription": "verification/heldout_settled_v4.tsv",
         "contemporary": "verification/heldout4_readings/X_0509C_translation.tsv",
@@ -1517,11 +1533,18 @@
         "state": "read",
         "read_share": 1.0,
         "summary": "Of the allies' hopes for the campaign from June and the Duke of San Germán in Catalonia with an army of 12,000 foot, 4,000 horse and 26 guns, and 24 ships and 26 galleys sent by sea.",
-        "note": "Text of the translation of the time on the facing page (vol. 2 image 116 R), the Duke of Villahermosa's secretariat; one reader (X). Located 20 Dec 2026 in images held since 3 Dec."
+        "note": "Text of the translation of the time on the facing page (vol. 2 image 116 R), the Duke of Villahermosa's secretariat; one reader (X). Located 20 Dec 2026 in images held since 3 Dec.",
+        "decryption": "decryption/0509_1674_keyv9.txt"
       },
       {
         "doc": "0619",
-    "reading_review": {"grade": "B", "by": "PR review of #3229 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Opening read in Spanish and English: connected sentences on the affairs of Flanders. Some words are filled by sense and marked as holes. 880 of 975 words by key v9 (count rerun). Scan not compared."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3229 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-22",
+          "note": "Opening read in Spanish and English: connected sentences on the affairs of Flanders. Some words are filled by sense and marked as holes. 880 of 975 words by key v9 (count rerun). Scan not compared."
+        },
         "label": "19 Jun 1675 (key v9)",
         "transcription": [
           "transcription/0619_cipher_settled.tsv"
@@ -1539,7 +1562,13 @@
       },
       {
         "doc": "0828",
-    "reading_review": {"grade": "B", "by": "PR review of #3229 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Opening read in Spanish and English: connected sentences on the affairs of Flanders. Some words are filled by sense and marked as holes. 165 of 180 words by key v9 (count rerun). Scan not compared."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3229 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-22",
+          "note": "Opening read in Spanish and English: connected sentences on the affairs of Flanders. Some words are filled by sense and marked as holes. 165 of 180 words by key v9 (count rerun). Scan not compared."
+        },
         "label": "28 Aug 1675 (key v9)",
         "transcription": [
           "transcription/0828_cipher_settled.tsv"
@@ -1557,7 +1586,13 @@
       },
       {
         "doc": "1120",
-    "reading_review": {"grade": "B", "by": "PR review of #3229 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Opening read in Spanish and English: connected sentences on the affairs of Flanders. Some words are filled by sense and marked as holes. 455 of 492 words by key v9 (count rerun). Scan not compared."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3229 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-22",
+          "note": "Opening read in Spanish and English: connected sentences on the affairs of Flanders. Some words are filled by sense and marked as holes. 455 of 492 words by key v9 (count rerun). Scan not compared."
+        },
         "label": "20 Nov 1675 (key v9)",
         "transcription": [
           "transcription/1120_cipher_settled.tsv"
@@ -1575,7 +1610,13 @@
       },
       {
         "doc": "2409n123",
-    "reading_review": {"grade": "A", "by": "PR review of #3229 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read in Spanish: connected sentences on the affairs of Flanders. Holes do not break the sense. 113 of 120 words by key v9 (count rerun). Scan not compared."},
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #3229 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-22",
+          "note": "Read in Spanish: connected sentences on the affairs of Flanders. Holes do not break the sense. 113 of 120 words by key v9 (count rerun). Scan not compared."
+        },
         "label": "1672 (Mss/2409 no. 123) (key v9)",
         "transcription": [
           "transcription/2409n123_cipher_settled.tsv"
@@ -1593,7 +1634,13 @@
       },
       {
         "doc": "2409n054",
-    "reading_review": {"grade": "B", "by": "PR review of #3229 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read in Spanish: A few lines, one sentence. 23 of 28 words by key v9 (count rerun). Scan not compared."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3229 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-22",
+          "note": "Read in Spanish: A few lines, one sentence. 23 of 28 words by key v9 (count rerun). Scan not compared."
+        },
         "label": "1 Feb 1673 (Mss/2409 no. 54) (key v9)",
         "transcription": [
           "transcription/2409n054_cipher_settled.tsv"
@@ -1611,7 +1658,13 @@
       },
       {
         "doc": "2409n144",
-    "reading_review": {"grade": "B", "by": "PR review of #3229 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Opening read in Spanish and English: connected sentences on the affairs of Flanders. Some words are filled by sense and marked as holes. 730 of 879 words by key v9 (count rerun). Scan not compared."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3229 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-22",
+          "note": "Opening read in Spanish and English: connected sentences on the affairs of Flanders. Some words are filled by sense and marked as holes. 730 of 879 words by key v9 (count rerun). Scan not compared."
+        },
         "label": "2 Jan 1675 (Mss/2409 no. 144) (key v9)",
         "transcription": [
           "transcription/2409n144_cipher_settled.tsv"
@@ -1629,7 +1682,13 @@
       },
       {
         "doc": "2409n156",
-    "reading_review": {"grade": "B", "by": "PR review of #3229 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Opening read in Spanish and English: Duplicate of no. 144, read separately; the text agrees with it. 752 of 886 words by key v9 (count rerun). Scan not compared."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3229 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-22",
+          "note": "Opening read in Spanish and English: Duplicate of no. 144, read separately; the text agrees with it. 752 of 886 words by key v9 (count rerun). Scan not compared."
+        },
         "label": "2 Jan 1675, duplicate (Mss/2409 no. 156) (key v9)",
         "transcription": [
           "transcription/2409n156_cipher_settled.tsv"
@@ -1647,7 +1706,13 @@
       },
       {
         "doc": "2414n073",
-    "reading_review": {"grade": "B", "by": "PR review of #3229 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Opening read in Spanish and English: connected sentences on the affairs of Flanders. Some words are filled by sense and marked as holes. 215 of 255 words by key v9 (count rerun). Scan not compared."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3229 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-22",
+          "note": "Opening read in Spanish and English: connected sentences on the affairs of Flanders. Some words are filled by sense and marked as holes. 215 of 255 words by key v9 (count rerun). Scan not compared."
+        },
         "label": "13 Feb 1675 (Mss/2414 no. 73) (key v9)",
         "transcription": [
           "transcription/2414n073_cipher_settled.tsv"
@@ -1665,7 +1730,13 @@
       },
       {
         "doc": "2414n034",
-    "reading_review": {"grade": "A", "by": "PR review of #3229 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Opening read in Spanish and English: connected sentences on the affairs of Flanders. Holes do not break the sense. 260 of 277 words by key v9 (count rerun). Scan not compared."},
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #3229 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-22",
+          "note": "Opening read in Spanish and English: connected sentences on the affairs of Flanders. Holes do not break the sense. 260 of 277 words by key v9 (count rerun). Scan not compared."
+        },
         "label": "28 Feb 1675 (Mss/2414 no. 34) (key v9)",
         "transcription": [
           "transcription/2414n034_cipher_settled.tsv"
@@ -1683,7 +1754,13 @@
       },
       {
         "doc": "2414n089",
-    "reading_review": {"grade": "B", "by": "PR review of #3229 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Opening read in Spanish and English: connected sentences on the affairs of Flanders. Some words are filled by sense and marked as holes. 267 of 305 words by key v9 (count rerun). Scan not compared."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3229 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-22",
+          "note": "Opening read in Spanish and English: connected sentences on the affairs of Flanders. Some words are filled by sense and marked as holes. 267 of 305 words by key v9 (count rerun). Scan not compared."
+        },
         "label": "8 May 1675 (Mss/2414 no. 89) (key v9)",
         "transcription": [
           "transcription/2414n089_cipher_settled.tsv"
@@ -1701,7 +1778,13 @@
       },
       {
         "doc": "2410n040",
-    "reading_review": {"grade": "B", "by": "PR review of #3229 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Opening read in Spanish and English: connected sentences on the affairs of Flanders. Some words are filled by sense and marked as holes. 827 of 935 words by key v9 (count rerun). Scan not compared."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3229 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-22",
+          "note": "Opening read in Spanish and English: connected sentences on the affairs of Flanders. Some words are filled by sense and marked as holes. 827 of 935 words by key v9 (count rerun). Scan not compared."
+        },
         "label": "11 Sep 1675 (Mss/2410 no. 40) (key v9)",
         "transcription": [
           "transcription/2410n040_cipher_settled.tsv"
@@ -1719,7 +1802,13 @@
       },
       {
         "doc": "2411f001",
-    "reading_review": {"grade": "B", "by": "PR review of #3229 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Opening read in Spanish and English: connected sentences on the affairs of Flanders. Some words are filled by sense and marked as holes. 244 of 271 words by key v9 (count rerun). Scan not compared."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3229 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-22",
+          "note": "Opening read in Spanish and English: connected sentences on the affairs of Flanders. Some words are filled by sense and marked as holes. 244 of 271 words by key v9 (count rerun). Scan not compared."
+        },
         "label": "1676 (Mss/2411 f. 1r-v) (key v9)",
         "transcription": [
           "transcription/2411f001_cipher_settled.tsv"
@@ -1734,6 +1823,116 @@
         "read_share": 0.9,
         "cipher_words": 271,
         "holes": 27
+      },
+      {
+        "doc": "0410_1675",
+        "label": "10 Apr 1675 (translated at the time; used to build or test the key)",
+        "transcription": "transcription/C0410_cipher_settled.tsv",
+        "contemporary": "transcription/raw/C0410_translation_RY.tsv",
+        "decryption": "decryption/0410_1675_keyv9.txt",
+        "language": "es",
+        "state": "decoded, not read",
+        "note": "Mechanical decode with key v9, for checking. The letter has a translation of the time; no reading of our own was made and it is not in the count."
+      },
+      {
+        "doc": "0130_1676",
+        "label": "30 Jan 1676 (translated at the time; used to build or test the key)",
+        "transcription": "key_build/v8/training/T0130_cipher.tsv",
+        "contemporary": "key_build/v8/training/T0130_translation.tsv",
+        "decryption": "decryption/0130_1676_keyv9.txt",
+        "language": "es",
+        "state": "decoded, not read",
+        "note": "Mechanical decode with key v9, for checking. The letter has a translation of the time; no reading of our own was made and it is not in the count."
+      },
+      {
+        "doc": "0311_1676",
+        "label": "11 Mar 1676 (translated at the time; used to build or test the key)",
+        "transcription": "key_build/v8/training/T0311_cipher.tsv",
+        "contemporary": "key_build/v8/training/T0311_translation.tsv",
+        "decryption": "decryption/0311_1676_keyv9.txt",
+        "language": "es",
+        "state": "decoded, not read",
+        "note": "Mechanical decode with key v9, for checking. The letter has a translation of the time; no reading of our own was made and it is not in the count."
+      },
+      {
+        "doc": "0701_1676",
+        "label": "1 Jul 1676 (translated at the time; used to build or test the key)",
+        "transcription": "key_build/v8/training/T0701_cipher.tsv",
+        "contemporary": "key_build/v8/training/T0701_translation.tsv",
+        "decryption": "decryption/0701_1676_keyv9.txt",
+        "language": "es",
+        "state": "decoded, not read",
+        "note": "Mechanical decode with key v9, for checking. The letter has a translation of the time; no reading of our own was made and it is not in the count."
+      },
+      {
+        "doc": "0715_1676",
+        "label": "15 Jul 1676 (translated at the time; used to build or test the key)",
+        "transcription": "key_build/v8/training/T0715_cipher.tsv",
+        "contemporary": "key_build/v8/training/T0715_translation.tsv",
+        "decryption": "decryption/0715_1676_keyv9.txt",
+        "language": "es",
+        "state": "decoded, not read",
+        "note": "Mechanical decode with key v9, for checking. The letter has a translation of the time; no reading of our own was made and it is not in the count."
+      },
+      {
+        "doc": "0226_1676",
+        "label": "26 Feb 1676 (translated at the time; used to build or test the key)",
+        "transcription": "key_build/v9/training/T0226_cipher.tsv",
+        "contemporary": "key_build/v9/training/T0226_translation.tsv",
+        "decryption": "decryption/0226_1676_keyv9.txt",
+        "language": "es",
+        "state": "decoded, not read",
+        "note": "Mechanical decode with key v9, for checking. The letter has a translation of the time; no reading of our own was made and it is not in the count."
+      },
+      {
+        "doc": "0729_1676",
+        "label": "29 Jul 1676 (translated at the time; used to build or test the key)",
+        "transcription": "key_build/v9/training/T0729_cipher.tsv",
+        "contemporary": "key_build/v9/training/T0729_translation.tsv",
+        "decryption": "decryption/0729_1676_keyv9.txt",
+        "language": "es",
+        "state": "decoded, not read",
+        "note": "Mechanical decode with key v9, for checking. The letter has a translation of the time; no reading of our own was made and it is not in the count."
+      },
+      {
+        "doc": "0310_1677",
+        "label": "10 Mar 1677 (translated at the time; used to build or test the key)",
+        "transcription": "verification/heldout_settled_v11.tsv",
+        "contemporary": "verification/heldout11_readings/V_C160_translation.tsv",
+        "decryption": "decryption/0310_1677_keyv9.txt",
+        "language": "es",
+        "state": "decoded, not read",
+        "note": "Mechanical decode with key v9, for checking. The letter has a translation of the time; no reading of our own was made and it is not in the count."
+      },
+      {
+        "doc": "0113_1677",
+        "label": "13 Jan 1677 (translated at the time; used to build or test the key)",
+        "transcription": "verification/heldout12_readings/L_C210_cipher.tsv",
+        "contemporary": "verification/heldout12_readings/L_C210_translation.tsv",
+        "decryption": "decryption/0113_1677_keyv9.txt",
+        "language": "es",
+        "state": "decoded, not read",
+        "note": "Mechanical decode with key v9, for checking. The letter has a translation of the time; no reading of our own was made and it is not in the count."
+      },
+      {
+        "doc": "0617_1676",
+        "label": "17 Jun 1676 (translated at the time; used to build or test the key)",
+        "transcription": "verification/heldout_settled_v9.tsv",
+        "contemporary": "verification/heldout9_readings/U_0617_translation.tsv",
+        "decryption": "decryption/0617_1676_keyv9.txt",
+        "language": "es",
+        "state": "decoded, not read",
+        "note": "Mechanical decode with key v9, for checking. The letter has a translation of the time; no reading of our own was made and it is not in the count."
+      },
+      {
+        "doc": "0327_1675",
+        "label": "27 Mar 1675 (translated at the time; used to build or test the key)",
+        "transcription": "verification/heldout_settled_v7.tsv",
+        "contemporary": "verification/heldout7_readings/Z_0327_translation.tsv",
+        "decryption": "decryption/0327_1675_keyv9.txt",
+        "language": "es",
+        "state": "decoded, not read",
+        "note": "Mechanical decode with key v9, for checking. The letter has a translation of the time; no reading of our own was made and it is not in the count."
       }
     ],
     "key_file": [

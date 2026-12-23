@@ -83,16 +83,16 @@ So the print's x stands for both letters. The likely cause is that the manuscrip
 or the printer: Canterac's own cipher has x for r, and r for a. This cause is inference; the manuscript was not seen.
 
 ## Transcription doubts
-- Every cipher line (22 Dec 2026). Read: as `transcription.txt`. Checked: image, decode, transcription. The seven printed
+- Every cipher line (22 Dec 2026) - read: as `transcription.txt`; checked: image, decode, transcription; the seven printed
   lines were compared letter by letter with image n523 at 2x. The independent checker made a separate copy, which
   agrees in all 328 units.
-- p (line 4, before *Santo Tomás*). Read: p as printed. Checked: image, decode. The print plainly has p (gives c); the
+- p (line 4, before *Santo Tomás*) - read: p as printed; checked: image, decode, transcription; the print plainly has p (gives c); the
   sense wants o (gives d). A misprint, marked [d].
-- u (lines 5-6, in *advirtiendo* and *dicho*). Read: u as printed. Checked: image, decode. The print has u (gives t)
+- u (lines 5-6, in *advirtiendo* and *dicho*) - read: u as printed; checked: image, decode, transcription; the print has u (gives t)
   where v (gives i) is wanted. Marked [i].
-- v (line 6, in *pevepuxb*). Read: v as printed. Checked: image, decode. The print has v (gives i) where u (gives t) is
+- v (line 6, in *pevepuxb*) - read: v as printed; checked: image, decode, transcription; the print has v (gives i) where u (gives t) is
   wanted for Cutuctay. Marked [t].
-- f (line 5, *rvrqe*). Read: f as printed. Checked: image, decode. The name in the postscript (Aballe) wants ll. Unread.
+- f (line 5, *rvrqe*) - read: f as printed; checked: image, decode, transcription; the name in the postscript (Aballe) wants ll. Unread.
 
 ## Prior decipherment
 Searched on 12 Nov and 22 Dec 2026, and by the checker on 22 Dec; none found.
@@ -135,20 +135,21 @@ Sources are given for each point. The geographical points are inference and are 
 ## Remaining gaps
 Each hole is counted once, by its first cause. The total is 29.
 
-| Gap | Words | Blocker (outside) | What would settle it |
-|---|---|---|---|
-| A printed x where the sense wants a | 23 | The print has x for both r and a | The manuscript (O'Leary papers, Caracas) or another copy |
-| Misprints: p for o (*de*); u/v (*advirtiendo*, *dicho*, *Cutuctay*) | 4 | The print | The manuscript |
-| *rvrqe* (Aballe?) | 1 | The name as printed does not fit the key | The manuscript, or the man identified |
-| A lone s before *fuerzas* | 1 | The print | The manuscript |
+- A printed x where the sense wants a, 23 words - blocker: needs-physical-access; the print has x for both r and a. The manuscript (O'Leary papers, Caracas) or another copy would settle it.
+- Misprints: p for o (*de*); u/v (*advirtiendo*, *dicho*, *Cutuctay*), 4 words - blocker: needs-physical-access; the fault is in the print. The manuscript would settle it.
+- *rvrqe* (Aballe?), 1 word - blocker: needs-physical-access; the name as printed does not fit the key. The manuscript, or the man identified, would settle it.
+- A lone s before *fuerzas*, 1 word - blocker: needs-physical-access; the manuscript would settle it.
 
 ## Escalation
 - [x] siblings: the other Canterac letters in O'Leary XI were read; they are in clear.
-- [x] clear pages: the postscript of this letter, used as a check.
-- [x] known keys: Paz Soldán's Ricafort and Raulet tables were compared; they do not fit.
-- [x] key rebuild: the keyword alphabet MERITOS explains the whole table.
-- [x] print: O'Leary editions, Paz Soldán, Lohmann/Narváez, Tauzin, the web.
-- [ ] O'Connor 1905, Rodil 1955, *Colección documental*, the Caracas manuscripts: not reached.
+- [x] clear-pages: the postscript of this letter, used as a check.
+- [x] known-keys: Paz Soldán's Ricafort and Raulet tables were compared; they do not fit.
+- [x] key-rebuild: the keyword alphabet MERITOS explains the whole table.
+- [x] print: O'Leary editions, Paz Soldán, Lohmann/Narváez, Tauzin, the web. Not reached: O'Connor 1905, Rodil 1955, *Colección documental*, the Caracas manuscripts.
+- [x] retry: the letters set from context after the search (a = z, ll = j) were checked against the keyword, which gives the same values; the 29 marked words stay as listed above.
+
+## Statistical test
+`docs/_validate.py`, 22 December 2026 (maintainers): verdict pass. The reading scores -2.401 per letter against a mean of -5.800 for random keys and -3.335 for keys refitted to shuffled text (`validation.tsv`).
 
 ## Credits
 - Daniel Florencio O'Leary collected the documents; Simón B. O'Leary published them, Caracas 1879-1888.
