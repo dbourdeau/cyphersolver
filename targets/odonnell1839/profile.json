@@ -1,0 +1,304 @@
+{
+ "schema_version": 1,
+ "target": "odonnell1839",
+ "title": "Leopoldo O'Donnell to Baldomero Espartero, three letters, 21-22 October 1839 (AHN, DIVERSOS-COLECCIONES,195,N.51, PARES 4180419): homophonic number cipher, read in part",
+ "documents": [
+  {
+   "id": "t1",
+   "read": "read in part",
+   "shelfmark": "AHN, DIVERSOS-COLECCIONES,195,N.51, PARES 4180419, images 8-9",
+   "date": "21 October 1839",
+   "year": 1839,
+   "country": "Spain",
+   "route": "Camarillas -> Espartero's headquarters",
+   "places": {
+    "from": "Camarillas, Teruel",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 291,
+    "distinct": 70,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4180419",
+    "image_quality": "poor",
+    "notes": "Small images (about 1053 x 183 pixels) with a watermark. Read twice by the same model; the second reader had only the images. See verification/README.md."
+   }
+  },
+  {
+   "id": "t2",
+   "read": "read in part",
+   "shelfmark": "AHN, DIVERSOS-COLECCIONES,195,N.51, PARES 4180419, images 12-13",
+   "date": "21 October 1839",
+   "year": 1839,
+   "country": "Spain",
+   "route": "On the road to Camarillas -> Espartero's headquarters",
+   "places": {
+    "from": "near Camarillas, Teruel",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 32,
+    "distinct": 28,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4180419",
+    "image_quality": "poor",
+    "notes": "Small images (about 1053 x 183 pixels) with a watermark. Read twice by the same model; the second reader had only the images. See verification/README.md."
+   }
+  },
+  {
+   "id": "t3",
+   "read": "read in part",
+   "shelfmark": "AHN, DIVERSOS-COLECCIONES,195,N.51, PARES 4180419, images 14-15",
+   "date": "22 October 1839",
+   "year": 1839,
+   "country": "Spain",
+   "route": "Camarillas -> Espartero's headquarters",
+   "places": {
+    "from": "Camarillas, Teruel",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 123,
+    "distinct": 64,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4180419",
+    "image_quality": "poor",
+    "notes": "Small images (about 1053 x 183 pixels) with a watermark. Read twice by the same model; the second reader had only the images. See verification/README.md."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Numbers 1-24 are a 24-letter alphabet backwards (1 = z, 24 = a); from 25 the alphabet runs forwards and starts again at 49, 73, 97 and 121.",
+  "symbol_kind": "digits",
+  "word_division": "none",
+  "distinct_symbols": 83,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Mark Vladimir Prizmic, 'Three diplomatic ciphers partly read', Zenodo, 13 Dec 2026, doi 10.5281/zenodo.25132015: the system, three words (reconocimiento, reconoceré, Fortanete), 19 number values (15 agree with this key) and a provisional transcription of the three letters. Not checked: DECODE, Cryptiana and HCPortal live.",
+   "found": "after reading",
+   "used": true
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Brice Dudout asked for the work. No person has checked the transcription or the reading.",
+  "tools": [
+   "Python scoring script"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6), agent run by Brice Dudout"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "solver",
+   "technique": [
+    "crib testing",
+    "key-structure hypothesis",
+    "manual reconstruction"
+   ],
+   "what": "Words suggested by the clear text around the cipher (reconocimiento, fortificarle, mantener, punto) gave 51 values on the first strip. All fit one alphabetical rule, which gave the others.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "5350, second strip held out, frozen key, one run: 135 groups, all in the key, score -2.443, best of 200 shuffled keys -6.393. Two words of the strip had been recognised by eye before the freeze; without them -2.527 against -6.463.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "5351 and 5352 held out whole, same frozen key, one run each: 32 of 32 groups, -2.287 against -5.392; 122 of 122 groups, -3.523 against -6.046 (best of 200 shuffled keys).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Second readings from the numbers and the key alone, by the same model: the same 61 of 78 words sure.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Words suggested by the clear text around the cipher (reconocimiento, fortificarle, mantener, punto) gave 51 values on the first strip. All fit one alphabetical rule, which gave the others.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "first_break": false,
+  "fraction_read": 0.782,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-22",
+   "verdict": "pass",
+   "notes": "Own test, not docs/_validate.py: see verification/README.md. The test passed."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "prizmic",
+    "role": "prior solution",
+    "note": "Partial: the system, three words and 19 number values (15 agree with this key). Seen after our key was frozen and first tested.",
+    "date": "2026-12-13",
+    "source": "https://doi.org/10.5281/zenodo.25132015"
+   },
+   {
+    "who": "prizmic",
+    "role": "transcription",
+    "note": "Numbers of 5350 hidden by the watermark on our image (dominan) and the clear words Sin duda.",
+    "date": "2026-12-13",
+    "source": "https://doi.org/10.5281/zenodo.25132015"
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "Catalogue entries 5350 to 5352: file, images and description.",
+    "date": "2026-12-08"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "Complete key, transcriptions, tests and readings, made with a Claude agent (Opus 5.6); partial, after Prizmic's first values.",
+    "date": "2026-12-22"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "17 of 78 words: 16 with a corrected or supplied sign, 1 not read; most hang on 3 or 9 in small images",
+    "blocker": "illegible"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "t1",
+    "label": "5350: Camarillas, 21 October 1839",
+    "transcription": "transcription.txt",
+    "decryption": "texts/5350_decryption.txt",
+    "reading": "texts/5350_reading.md",
+    "translation": "texts/5350_translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.906,
+    "cipher_words": 53,
+    "holes": 1,
+    "cipher_markup": "⟦⟧",
+    "summary": "O'Donnell reports that the village is not fit to be fortified, places it in relation to the line Espartero wants to hold, and says he will stay there for orders.",
+    "note": "Second transcription and second reading by the same model. No reading_review: it is for the reviewer."
+   },
+   {
+    "doc": "t2",
+    "label": "5351: on the road to Camarillas, 21 October 1839",
+    "transcription": "transcription.txt",
+    "decryption": "texts/5351_decryption.txt",
+    "reading": "texts/5351_reading.md",
+    "translation": "texts/5351_translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.5,
+    "cipher_words": 4,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "summary": "O'Donnell will reconnoitre Camarillas the next day and say whether it should be fortified.",
+    "note": "Second transcription and second reading by the same model. No reading_review: it is for the reviewer."
+   },
+   {
+    "doc": "t3",
+    "label": "5352: Camarillas, 22 October 1839",
+    "transcription": "transcription.txt",
+    "decryption": "texts/5352_decryption.txt",
+    "reading": "texts/5352_reading.md",
+    "translation": "texts/5352_translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.524,
+    "cipher_words": 21,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "summary": "O'Donnell advises against the movement on Fortanete unless Espartero's troops cross the Guadalope, for want of provisions and a cart road.",
+    "note": "Second transcription and second reading by the same model. No reading_review: it is for the reviewer."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image in the repository. Origen de los datos: Ministerio de Cultura."
+ }
+}
