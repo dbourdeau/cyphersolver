@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "vivas1603",
- "title": "The Spanish embassy in Genoa to Philip III in the cipher Cp.39: Juan Vivas, 8 November 1603 (AGS EST,LEG,1432,169), decipherment of the time found; the Count of Binasco, 11 February 1600 (EST,LEG,1430,169 and 170), read in part with the same table",
+ "title": "Letters in the Spanish cipher Cp.39: Juan Vivas, 8 November 1603 (AGS EST,LEG,1432,169), decipherment of the time found; the Count of Binasco, 11 February 1600 (EST,LEG,1430,169 and 170), read in part with the same table; Philip III to the Count of Fuentes, 8 and 19 October 1602 (BNE Mss/8695), already solved at the time",
  "documents": [
   {
    "id": "L169",
@@ -104,6 +104,74 @@
     "image_quality": "good",
     "notes": "Two transcriptions by two AI agents, the second without key or text: 904 of 905 groups equal over both letters. No person checked the signs."
    }
+  },
+  {
+   "id": "n18",
+   "read": "read",
+   "shelfmark": "Biblioteca Nacional de España, Mss/8695, vol. 1, ff. 946-947 (PDF 895-896)",
+   "date": "19 October 1602",
+   "year": 1602,
+   "country": "Spain",
+   "route": "Philip III (Ventosilla) -> Count of Fuentes, governor of Milan",
+   "places": {
+    "from": "Ventosilla",
+    "to": "Milan"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear leaf beside it, Mss/8695, vol. 1, PDF 896-897"
+   },
+   "length": {
+    "tokens": 479,
+    "unit": "symbols",
+    "measured": true,
+    "file": "fuentes1602/n18_cipher_A.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "PDF of the Biblioteca Nacional de España, downloaded by hand",
+    "image_quality": "good",
+    "notes": "Two transcriptions by two AI agents, the second without key or text; they agree wherever both read a number. No person checked the signs."
+   }
+  },
+  {
+   "id": "n12",
+   "read": "read",
+   "shelfmark": "Biblioteca Nacional de España, Mss/8695, vol. 1, f. 915 (PDF 868)",
+   "date": "8 October 1602",
+   "year": 1602,
+   "country": "Spain",
+   "route": "Philip III (Valladolid) -> Count of Fuentes, governor of Milan",
+   "places": {
+    "from": "Valladolid",
+    "to": "Milan"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear leaf beside it, Mss/8695, vol. 1, f. 916 (PDF 869)"
+   },
+   "length": {
+    "tokens": 186,
+    "unit": "symbols",
+    "measured": true,
+    "file": "fuentes1602/n12_cipher_A.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "PDF of the Biblioteca Nacional de España, downloaded by hand",
+    "image_quality": "good",
+    "notes": "Two transcriptions by two AI agents, the second without key or text; they agree wherever both read a number. No person checked the signs."
+   }
   }
  ],
  "system": {
@@ -199,6 +267,15 @@
    ],
    "what": "Binasco: One measurement per letter, letter-trigram score of the decoded text against 200 shuffled keys: -2.958 against best -3.214 (no. 169), -2.908 against -3.280 (no. 170); coverage 0.853 and 0.822.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Fuentes 1602: the 388 values plus 58 learned on no. 18, tested once on no. 12: similarity 0.714, coverage 0.790, best of 200 shuffled keys 0.292. Bars 0.60, 0.70 and +0.20 set beforehand.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -266,6 +343,18 @@
     "role": "solution",
     "note": "Binasco letters transcribed and read in part with the table of the Vivas letter; 93 further values proposed",
     "date": "2026-12-23"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "clear leaves of the two letters to Fuentes, BNE Mss/8695; names unknown",
+    "date": "1602"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "two letters to Fuentes of October 1602 transcribed with their clear leaves; 79 values added to key.tsv, 34 of them already in the published tables",
+    "date": "2026-12-23"
    }
   ],
   "gaps": [
@@ -287,7 +376,7 @@
    {
     "item": "Binasco: 93 values proposed from context",
     "blocker": "workable",
-    "detail": "Two tests (nos. 174; 183 and 193) not conclusive: 12 codes tested, 10 right, 337: in conflict, 189 withdrawn; 81 untested. See key.tsv and binasco1600/values_status.tsv."
+    "detail": "Two tests (nos. 174; 183 and 193) not conclusive: 12 codes tested, 10 right, 337: in conflict, 189 withdrawn; 81 untested. See key.tsv and binasco1600/values_status.tsv. Two letters of 1602 (fuentes1602/) then had 20 of the 93, 15 for the first time: all right except 323, once right and once wrong; 66 untested."
    },
    {
     "item": "Binasco: independent check of the reading",
@@ -311,6 +400,13 @@
     "method": "read with known key",
     "extent": "partial",
     "basis": "The 295 values drawn from the Vivas letter, frozen before these letters were transcribed. Words whose groups all come from the frozen key: 395 of 523 (words.py). With values proposed from context: 513 of 523; two tests on other letters not conclusive (too few codes testable: 6 and 8)."
+   },
+   {
+    "label": "Philip III to Fuentes, 8 and 19 Oct 1602",
+    "records": "BNE Mss/8695, vol. 1, PDF 868-869 and 895-897",
+    "method": "key recovered based on adjacent plaintext",
+    "extent": "complete",
+    "basis": "Texts from the clear leaves of the time. Key tested on the letter of 8 October: fuentes1602/MEASURE-n12.txt."
    }
   ],
   "texts": [
