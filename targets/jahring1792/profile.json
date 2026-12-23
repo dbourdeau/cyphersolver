@@ -107,6 +107,111 @@
     "image_quality": "fair",
     "notes": "One pass only, four line fragments; the lines are overwritten by the key letters and strokes of the second hand. Not reconciled."
    }
+  },
+  {
+   "id": "img117_may1792",
+   "read": "read in part",
+   "shelfmark": "HStAD D 4 Nr. 487/4, image 117, right page (postscript in French)",
+   "date": "4 May 1792",
+   "year": 1792,
+   "country": "Germany",
+   "route": "Darmstadt -> Georg Karl of Hesse-Darmstadt",
+   "places": {
+    "from": "Darmstadt",
+    "to": "unknown"
+   },
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "pages": 1,
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "A second hand wrote the key over most runs and \"puisse conclure quelque chose\" under one of them."
+   },
+   "length": {
+    "tokens": 113,
+    "distinct": 23,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_117_122_125.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "HStAD Arcinsys digitalisate, https://digitalisate-he.arcinsys.de/hstad/d_4/487--4/hstad_d_4_nr_487--4_NNN.jpg",
+    "image_quality": "good",
+    "notes": "Two independent AI copies made without the key (heldout_122_125_frozen/), settled on the image; 29 of 866 letters over the three texts hesitated or differed."
+   }
+  },
+  {
+   "id": "img122_124_may1792",
+   "read": "read in part",
+   "shelfmark": "HStAD D 4 Nr. 487/4, images 122 (right page), 123 and 124 (left page): report and postscripts",
+   "date": "11 May 1792",
+   "year": 1792,
+   "country": "Germany",
+   "route": "Hofrat Jähring -> Georg Karl of Hesse-Darmstadt",
+   "places": {
+    "from": "Darmstadt",
+    "to": "unknown"
+   },
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "pages": 4,
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "A second hand wrote the key over the runs, a few letters of plain text over 122.1 and 17 letters without sense under 123.1."
+   },
+   "length": {
+    "tokens": 354,
+    "distinct": 26,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_117_122_125.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "HStAD Arcinsys digitalisate, https://digitalisate-he.arcinsys.de/hstad/d_4/487--4/hstad_d_4_nr_487--4_NNN.jpg",
+    "image_quality": "good",
+    "notes": "Two independent AI copies made without the key (heldout_122_125_frozen/), settled on the image; 29 of 866 letters over the three texts hesitated or differed."
+   }
+  },
+  {
+   "id": "img124r_125_may1792",
+   "read": "read in part",
+   "shelfmark": "HStAD D 4 Nr. 487/4, images 124 (right page) and 125 (left page): report",
+   "date": "16 May 1792",
+   "year": 1792,
+   "country": "Germany",
+   "route": "Hofrat Jähring -> Georg Karl of Hesse-Darmstadt",
+   "places": {
+    "from": "Darmstadt",
+    "to": "unknown"
+   },
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "pages": 2,
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "A second hand wrote the key over the runs and part of \"nicht mehr glaube\" near 125.5."
+   },
+   "length": {
+    "tokens": 399,
+    "distinct": 26,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_117_122_125.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "HStAD Arcinsys digitalisate, https://digitalisate-he.arcinsys.de/hstad/d_4/487--4/hstad_d_4_nr_487--4_NNN.jpg",
+    "image_quality": "good",
+    "notes": "Two independent AI copies made without the key (heldout_122_125_frozen/), settled on the image; 29 of 866 letters over the three texts hesitated or differed."
+   }
   }
  ],
  "system": {
@@ -152,10 +257,11 @@
   ],
   "models": [
    "AI language-model agents (WAINUT), viewing the images",
-   "Google Gemini and Anthropic Claude (run 120.5 and image 121, Dec 2026, for williamsv)"
+   "Google Gemini and Anthropic Claude (run 120.5 and image 121, Dec 2026, for williamsv)",
+   "Anthropic Claude Opus agents (images 117 and 122-125, Dec 2026, for Brice Dudout)"
   ],
   "first_date": "2026-11-12",
-  "last_date": "2026-12-17"
+  "last_date": "2026-12-23"
  },
  "solution": [
   {
@@ -265,6 +371,28 @@
    "kind": "reading",
    "what": "Run 120.5 and the 121 block read with lccompany's key: 88 cipher words, 53 verbatim, 25 marked changes, 10 holes; reading_121.md and translation_121.md rewritten.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Images 117 and 122-125 opened one page at a time; 36 cipher runs (866 letters) copied twice by AI agents without the key; copies hashed before decryption; 29 letters hesitated or differed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "key matching"
+   ],
+   "what": "Protocol hashed before the images were opened. 26 runs of images 123-125 held out, frozen key: bigram score -2.628 against a best of -3.983 for 200 shuffled keys; Vigenere -4.870, Beaufort -4.719. German model from a printed book of 1655.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "what": "158 cipher words: 134 verbatim, 23 marked changes, 1 hole (123.1). The looped d reads d on these images, not f. A second AI agent divided the mechanical text blind and agrees on nearly all runs.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -335,6 +463,12 @@
     "role": "verification",
     "date": "2026-12-17",
     "note": "William L. L. Williams V: human reader of the blind sheets JH and JH2 (12 look-alike signs of run 120.5 and image 121; key written before the sheet)"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-23",
+    "note": "Brice Dudout with Claude: images 117 and 122-125, 36 runs, 866 letters, read with the key of lccompany; held-out test on images 123-125"
    }
   ],
   "key_file": [
@@ -358,9 +492,14 @@
     "detail": "Undecided on this image; s gives the a of \"anstatt\", the looped d-shape would give x. Kept as s."
    },
    {
-    "item": "Images 1-118 and 122-226 of 487/4, and 487/6",
+    "item": "Images 1-116, 118 and 126-226 of 487/4, and 487/6",
     "blocker": "not-attempted",
-    "detail": "Not paged through for further cipher; short runs elsewhere were seen only on contact sheets."
+    "detail": "Not paged through in full; about 30 images looked at on 23 Dec 2026, mostly at reduced size, without cipher seen."
+   },
+   {
+    "item": "Run 123.1 (17 letters)",
+    "blocker": "illegible",
+    "detail": "The two copies agree on the signs, but the decryption builds no words; a second hand of the time got the same letters."
    }
   ],
   "texts": [
@@ -411,6 +550,42 @@
      "date": "2026-12-18",
      "note": "Read reading_121.md against decryption_121.txt (replayed from transcription_121.txt with the frozen key: identical) and translation_121.md. 121.1a, 121.2, 121.3 and 121.4 build German sentences with the holes in place; 120.5 line 2 reads only with six marked changes in eleven words and is the weakest stretch. Counted 52-53 verbatim, 25-26 marked, 10-11 holes of 88-89 words. Image 121 spot-checked on Arcinsys (121.3 lines 1-2, 121.4 start): agrees. Read in part."
     }
+   },
+   {
+    "doc": "img117_may1792",
+    "label": "Image 117, French postscript of 4 May 1792",
+    "transcription": "transcription_117_122_125.txt",
+    "decryption": "decryption_117_122_125.txt",
+    "reading": "reading_117_122_125.md",
+    "translation": "translation_117_122_125.md",
+    "language": "fr",
+    "state": "read in part",
+    "summary": "The Landgravine has declared herself against the prince's marriage; he cannot conclude anything without calming the minds at Darmstadt in person; is he bound to remain a bachelor?",
+    "note": "5 runs, 22 words: 18 verbatim, 4 marked. The clear frame is an approximate working transcription. No human reader has checked the signs."
+   },
+   {
+    "doc": "img122_124_may1792",
+    "label": "Images 122-124 left, report of 11 May 1792",
+    "transcription": "transcription_117_122_125.txt",
+    "decryption": "decryption_117_122_125.txt",
+    "reading": "reading_117_122_125.md",
+    "translation": "translation_117_122_125.md",
+    "language": "de",
+    "state": "read in part",
+    "summary": "The cash office can hardly meet current expenses; the Landgravine opposes the marriage; the Landgrave might be won over if the prince renounced the Hanau appanage for his descendants.",
+    "note": "14 runs, 60 words: 45 verbatim, 14 marked, 1 hole. The clear frame is an approximate working transcription. No human reader has checked the signs."
+   },
+   {
+    "doc": "img124r_125_may1792",
+    "label": "Images 124 right and 125, report of 16 May 1792",
+    "transcription": "transcription_117_122_125.txt",
+    "decryption": "decryption_117_122_125.txt",
+    "reading": "reading_117_122_125.md",
+    "translation": "translation_117_122_125.md",
+    "language": "de",
+    "state": "read in part",
+    "summary": "They have never been harder pressed; Jähring no longer believes in the friendship of \"Frau L.\"; if no marriage comes about the prince should find a yearly allowance, as trade brings too little to cover the deficit.",
+    "note": "17 runs, 76 words: 71 verbatim, 5 marked. The clear frame is an approximate working transcription. No human reader has checked the signs."
    }
   ]
  }
