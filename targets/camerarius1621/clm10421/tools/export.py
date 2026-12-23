@@ -1,17 +1,21 @@
-"""Rebuild decryption.txt, key.tsv and counts.tsv from the frozen files (no reading added).
+"""Rebuild first-decode/ (decryption.txt, key.tsv, counts.tsv) from the frozen files (no reading added).
+
+This is the decode of 22 Dec 2026, with the letter key from the glosses of this volume alone. The current one is in ../redecode/.
 
     python3 tools/export.py [--check]      # from anywhere; --check compares instead of writing
 
 Runs the frozen D-departage/regle_d.py up to the adjudicated positions, with its hard-coded folder replaced by this one,
 then applies the frozen letter key. The status of each word comes from D-departage/lecture-D.tsv, written by the same rule.
 """
-import collections, io, contextlib, json, os, sys
+import builtins, collections, contextlib, functools, io, json, pathlib, sys
 
-T = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + '/'
+# forward slashes on every system: the path is written into the source text of regle_d.py, where a Windows backslash is an escape
+T = pathlib.Path(__file__).resolve().parents[1].as_posix() + '/'
+OUT = T + 'first-decode/'
 src = open(T + 'D-departage/regle_d.py', encoding='utf-8').read()
 hard = src.split('R="', 1)[1].split('"', 1)[0]
 argv, sys.argv = sys.argv, ['regle_d.py', T + 'D-departage/lecture-C.txt']
-g = {}
+g = {'open': functools.partial(builtins.open, encoding='utf-8')}  # the frozen script names no encoding
 with contextlib.redirect_stdout(io.StringIO()):
     exec(src.replace(hard, T).split('\nrd=lambda', 1)[0], g)
 sys.argv = argv
@@ -61,9 +65,9 @@ bad = 0
 for f, lines in res.items():
     text = '\n'.join(lines) + '\n'
     if '--check' in sys.argv:
-        same = open(T + f, encoding='utf-8').read() == text
+        same = open(OUT + f, encoding='utf-8').read() == text
         bad |= not same
         print(f, 'ok' if same else 'DIFFERS')
     else:
-        open(T + f, 'w', encoding='utf-8', newline='\n').write(text)
+        open(OUT + f, 'w', encoding='utf-8', newline='\n').write(text)
 sys.exit(bad)

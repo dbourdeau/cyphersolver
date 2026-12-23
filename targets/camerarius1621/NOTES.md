@@ -200,3 +200,20 @@ one spelling in `spelled60.tsv` was corrected after a first freeze, before any s
 
 Prior art, 22 Dec 2026: nothing on Clm 10416 in the HCPortal AI register (2184 records) or in 33 of about 320 Cryptiana pages; in the repository, lead
 2185 and pull request #265 (leads). DECODE was not searched live: **inconclusive**. No edition of the two pieces found; Schubert (1955) not opened.
+
+## 23 Dec 2026: three letters of Clm 10421 in this code (pull request #3066)
+
+Contributed by Brice Dudout, with a Claude agent (claude-opus-5-6). **Decoded, not read**: nobody else has reviewed the reading. Everything is in
+`clm10421/` (see its `NOTES.md`); `key.tsv`, `n59-60/` and `n194/` are not changed.
+
+Three letters in Italian of May-July 1622 (MDZ bsb00116469, scans 73-77), one to the chancellor at Heidelberg, the writer not established. They were
+first submitted as a target of their own, `rusdorf1622`, with a letter key taken from glosses in the same volume. The maintainer saw that it is this
+key: a script confirms that the 36 numbers in both have the same values. With the letter signs of `n59-60/`, 64 of 130 cipher words are sure, 53
+probable and 13 open; 34 of the probable ones are code values, mostly guessed from the sentence and the alphabetical place.
+
+**For the author of `key.tsv` to decide:**
+
+- **1683** is *König in Dennemarck* here, from scans 582 and 749. The new letters need the *King of Bohemia*: they call the same person 1684 and then
+  "il detto 1683". A faint gloss in Clm 10421 (scan 493) reads "Roy de Bo[..]". On scan 749 the glosses over 1683 and 1684 look the same to our agent.
+- **2453** *Regenspurg* and **2748** *Straßb[urg]* are glossed on scan 749 and are not in the list.
+- **501**: a "signor" in the new letters, so [?Cardinal ...] does not fit well.
