@@ -153,7 +153,7 @@ def main(argv):
         if not isinstance(q.get('key'), dict):  # "key": null = queued without a key (unread target)
             q['key'] = {'none': 'no key'}
         base = q
-        for rec, r in q['records'].items():
+        for rec, r in (q.get('records') or {}).items():  # an entry may be metadata only
             if r.get('sent'):
                 continue
             # A record may carry its own "key" (e.g. {"none": ...} for a sibling in another system); it

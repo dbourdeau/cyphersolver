@@ -82,8 +82,8 @@ La Vrilliere in no. 41.
 The contributor's checks on the image are his (AI readings); the unchecked ones are not listed here but under Remaining gaps.
 
 - `368` (key image 24, no. 38 "interce[368]te") - read: p (since 7 Dec; was unread `[368 g?]`); checked: image, decode; a flourished C or G on the table image, the context wants p, and A. Beling's reading of the alphabetical key (image 22) gives p; still AI readers only.
-- `378` (key image 24, "quittant") - read: unread; checked: image, decode; neither the table value p nor the second reading r fits the context.
-- `1167` (key image 24, nos. 38 and 41 "M.") - read: `{1167 M.}` guess; checked: image, decode; the table gives "est,es", the writer seems to use it for M. (1166 is m).
+- `378` (key image 24, "quittant") - read: unread; checked: image, decode; neither the table value p nor the second reading r fits the context. On 22 Dec 2026 an AI agent read 378 under t in the alphabetical key (image 22: 116, 852, 378), as G. Fagerlind proposed (issue #3096); *quittant* fits. The table and the count are not changed yet.
+- `1167` (key image 24, nos. 38 and 41 "M.") - read: `{1167 M.}` guess; checked: image, decode; the table gives "est,es", the writer seems to use it for M. (1166 is m). Image 22 has 1167 twice, under m (70, 295, 769, 1167) and under "est, es" (AI reading, 22 Dec 2026), so *M.* has support in the key.
 - `488` (key image 18, no. 42 "au p[lus] tot") - read: `{488 lus}` guess; checked: image, decode; the table gives "Louis", the context wants "plus".
 - `770` (key image 18, no. 42 "autori[770]") - read: unread; checked: image, decode; not legible in the table, 809 is "o".
 
@@ -158,6 +158,19 @@ ruling of 6 Dec that every document must clear it, the target is read. No. 41 st
 differing groups were taken, or the seven looped-8 groups of no. 41 read as 4 (Codex), it could fall under again. The maintainer
 may prefer to keep it read in part until a person has checked the key table against the images (the issue stays open for that).
 Page `docs/beylon1769.html` and the results record owe a re-read and update.
+
+## Second look at the alphabetical key (22 Dec 2026, issue #3096)
+
+Gustav Fagerlind proposed corrections from the alphabetical key, F 474 image 22. An AI agent read the full-size TIFF for the maintainers:
+
+- 1047 is "Chiffre marqt la table" (the group that names the table in use). It is blank on image 24. It explains the opening of nos. 38-40.
+- 818 is "in, s", so *in-utile*, *in-fini*, *mo-in-s* are table values, not guesses. The image-24 entry was read as "m,s".
+- 378 is t, and 1167 is also m (see Transcription doubts).
+
+Fagerlind also lists groups one digit away from the group the sense wants, for example 213 for 913 and 1160 for 1180 (*peu-vent*).
+The wanted values agree with the filed tables. One place was looked for on the letter images, *re-jo-in-dre* in no. 41 (image 178):
+213 is written 213, so it is the writer's slip, but the next group is **818**, not the filed 418. It is a transcription error, and 818 is *in*.
+The key table, transcription, readings and counts are not changed yet, and the read shares have not been measured again.
 
 ## Remaining gaps
 

@@ -1,0 +1,64 @@
+# 62 code words of the Speyer & Co. cable code, from seven telegrams of 1904, 1907 and 1908 and one letter (OrjanLax345, issue #3108). MIT License.
+code_word	value	telegram	status	notes
+singvogel	we have sent to-day	1904.11.79p1	NEW	pencil decode on form
+ruebol	notice	1904.11.79p1	NEW	matches pencil decode
+sechssamig	redemption	1904.11.79p1	CONFIRMS_2985	matches #2985 (12.76p1)
+spliseruhr	of the	1904.11.79p1	VARIANT_OF_FROZEN	spelling variant of key_frozen speiseruhr='of the'
+rudinos	Treasury notes	1904.11.79p1	NEW	informs CONFLICTS_suite rudinos/radesbys
+runagate	we offer you	1904.11.102p1	NEW	
+alpentrift	50,000	1904.11.102p1	SETTLES_AMBIGUOUS	RESOLVES #2998 AMBIGUOUS_SPAN: antappen='6,200,000' + alpentrift='50,000' (6,250,000)
+philomele	cable transfer	1904.11.102p1	NEW	matches table_1904.tsv
+reisewerk	Do you intend	1907.8.61p1	NEW	
+patusco	authorize	1907.8.61p1	NEW	
+naschhaft	National Railroad of Mexico	1907.8.61p1,1907.8.61p10	CONFIRMS_FROZEN	
+penurious	Board	1907.8.61p1	VARIANT_OF_FROZEN	singular of key_frozen penuriouss='Boards'
+praedamus	declaring	1907.8.61p1	NEW	
+abendblume	1%	1907.8.61p1	NEW	cf. abendmahl='2%' (#2985/#3001)
+privanca	dividend	1907.8.61p1,1907.8.61p10	NEW	2x across 2 telegrams
+kaufopfer	National Railroad preferred stock	1907.8.61p1,1907.8.61p4,1907.8.61p10,1907.8.61p15	CONFIRMS_3001	4x in 1907.8.61; matches #3001
+possidebo	this month	1907.8.61p1	NEW	
+medica	Speyer & Co.	1907.8.61p1	CONFIRMS_FROZEN	
+strammheit	Refers to your yesterday's wire	1907.8.61p4	NEW	
+ravizzone	Mexican Government	1907.8.61p4	NEW	
+armsgat	100,000 shares	1907.8.61p4	NEW	cf. ambuling='100,000'
+kaufswerth	2nd. preferred stock	1907.8.61p4	NEW	Kauf- stock family
+kauftuch	deferred stock	1907.8.61p4	NEW	Kauf- stock family
+sleepily	since our last	1907.8.61p4	NEW	
+appetizing	4 shares	1907.8.61p4	NEW	follows accounting
+kaufleute	common stock	1907.8.61p4	NEW	2x in 1907.8.61p4; Kauf- stock family
+salgadura	outstanding	1907.8.61p4	NEW	cf. List No. 11 salgamis='Amount outstanding'
+sommerzeit	Speyer & Co. suggest	1907.8.61p10	NEW	
+overjoyed	Board of Directors	1907.8.61p10	NEW	
+probadora	dividend has been declared	1907.8.61p10	NEW	
+salceto	out of	1907.8.61p10	NEW	
+purello	net earnings	1907.8.61p10	CONFIRMS_3001	matches #3001
+postbezirk	six months	1907.8.61p10	CONFIRMS_2998	matches #2998
+highroad	1906	1907.8.61p10	NEW	h* year sub-block 4/4: highland(1904)<highroad(1906)<hilarating(1909)<hipocras(1926)
+recogites	We have received	1907.8.61p15	NEW	
+scoundrel	from	1907.8.61p15	NEW	
+mahljahr	Cravath, Henderson & de Gersdorff	1907.8.61p15	CONFIRMS_3001	LIVE confirmation of List No. 11 (#3001, p.86)
+ambuling	100,000	1907.8.61p15	CONFIRMS_2985	matches #2985 (12.23p3)
+rosenhonig	dollars	1907.8.61p15	CONFIRMS_2985	matches #2985 (12.26p2)
+probenadel	dividend on	1907.8.61p15	NEW	
+stofwolk	which we have placed	1907.8.61p15	NEW	
+princelet	at your disposal	1907.8.61p15	NEW	
+regneront	For your information	1908.9.37p1	CONFIRMS_KEY_TSV	
+osmelite	J. H. Schroeder & Co.	1908.9.37p1	NEW	
+osteine	Speyer Brothers	1908.9.37p1	NEW	
+oberbolken		1908.9.37p1	UNTRANSLATED	Underlined & left untranslated in 1908.9.37 p2 (context: European syndicate bank)
+obdachlos	Hope & Co.	1908.9.37p1	NEW	
+pectorals	Banks	1908.9.37p1	CONFIRMS_2998	plural; note #2998 pectorals='Bank's' in 9.13p1
+pectuntur	Banking	1908.9.37p1	CONFIRMS_3001	matches #3001
+readjourn	Group	1908.9.37p1	CONFIRMS_3001	matches #3001
+sollevar	subscription	1908.9.37p1	NEW	
+herilite	June 3rd	1908.9.37p1	NEW	h* date sub-block 9/9: hemigale(May 6)<herilite(Jun 3)<heroical(Jun 10)
+armsweeps	137,500 (with armenvogt)	1908.9.37p1	AMBIGUOUS_SPAN	additive split with armenvogt=137,500 (exact split uncertain)
+armenvogt	137,500 (with armsweeps)	1908.9.37p1	AMBIGUOUS_SPAN	additive split with armsweeps=137,500 (exact split uncertain)
+albrausch	94	1908.9.37p1	NEW	
+rejetable	and accrued interest	1908.9.37p1	CONFIRMS_2998	matches #2998
+medikus	James Speyer	1908.9.37p1	CONFIRMS_FROZEN	
+lionly	United National Railways of Mexico Prior Lien 4 1/2% 50 Year Sinking Fund redeemable Gold Bonds, Jan 1, July 1	1907.8.61p42,1908.9.37p1	NEW_LIST	page 70 of the code book, letter of Speyer & Co., 1 June 1907, in use from 12 June 1907
+lionship	United National Railways of Mexico Guaranteed General Mortgage 4% 70 Year Sinking Fund redeemable Gold Bonds, Apl 1, Oct 1	1907.8.61p42	NEW_LIST	page 70 of the code book, letter of Speyer & Co., 1 June 1907, in use from 12 June 1907
+kesselofen	United National Railways of Mexico Non-Cumulative 4% First Preferred Stock	1907.8.61p42	NEW_LIST	page 37 of the code book, letter of Speyer & Co., 1 June 1907, in use from 12 June 1907
+kesselring	United National Railways of Mexico Non-Cumulative 5% Second Preferred Stock	1907.8.61p42	NEW_LIST	page 37 of the code book, letter of Speyer & Co., 1 June 1907, in use from 12 June 1907
+kettenbaum	United National Railways of Mexico Common Stock	1907.8.61p42	NEW_LIST	page 37 of the code book, letter of Speyer & Co., 1 June 1907, in use from 12 June 1907

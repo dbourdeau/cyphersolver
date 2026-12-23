@@ -77,7 +77,7 @@
   },
   {
    "id": "8",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "BayHStA, Bayerische Gesandtschaft Wien 777, images 162-163",
    "date": "11 Nov 1804",
    "year": 1804,
@@ -113,7 +113,7 @@
   },
   {
    "id": "9",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "BayHStA, Bayerische Gesandtschaft Wien 777, images 166-167",
    "date": "20 Nov 1804",
    "year": 1804,
@@ -149,7 +149,7 @@
   },
   {
    "id": "10",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "BayHStA, Bayerische Gesandtschaft Wien 777, images 252-254",
    "date": "4 Dec 1804",
    "year": 1804,
@@ -185,7 +185,7 @@
   },
   {
    "id": "11",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "BayHStA, Bayerische Gesandtschaft Wien 777, images 255-256",
    "date": "14 Dec 1804",
    "year": 1804,
@@ -221,7 +221,7 @@
   },
   {
    "id": "12",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "BayHStA, Bayerische Gesandtschaft Wien 777, images 257-258",
    "date": "21 Dec 1804",
    "year": 1804,
@@ -317,7 +317,8 @@
    "verification/transcription_b/compare.py"
   ],
   "models": [
-   "claude-opus-5-6"
+   "claude-opus-5-6",
+   "claude-sonnet-5-6"
   ],
   "sessions": 1,
   "first_date": "2026-12-22",
@@ -433,6 +434,12 @@
    "kind": "verification",
    "what": "Review round 22 (PR #3037, AI agent review): the measures replay (no 11 held out 0.944, best permuted key 0.268; Wien 778 no 4 0.889, control 0.256), the counts of the key-only reading hold (411 of 548 words, 334 without the probable ones) and nine lines each of images 245 and 255 agree with the scans. Nos 5 and 6 are marked read, on their minutes in clear of 1804; nos 8 to 12 wait for English translations.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "what": "Reading files and English translations of nos 8 to 12, taken from the decipherment of the time between the lines. keyonly_check.py and compare.py given their inputs inside the folder and re-run.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -446,10 +453,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 1.0,
+  "fraction_read": 0.999,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "Nos 5 and 6 only, measured on the minutes in clear of 1804, which give their whole text. Key alone: 411 of 548 words (0.750) of the two ends, 334 without the probable ones (0.610), read before the minutes were seen (reading/n05_key_only.md and n06_key_only.md; an open group counts as one word). Nos 8 to 12 are not counted: their clear texts are not translated yet.",
+  "fraction_read_source": "All seven despatches are known from clear texts of the time: nos 5 and 6 from the minutes in clear, nos 8 to 12 from the decipherment written between the lines (3 words not read in their transcription, out of 2187). None of this is a share deciphered by the key. Key alone: 411 of 548 words (0.750) of the ends of nos 5 and 6, 334 without the probable ones (0.610), read before the minutes were seen (reading/n05_key_only.md and n06_key_only.md; an open group counts as one word).",
   "codes_open": {
    "open": 109,
    "total": 526,
@@ -484,16 +491,6 @@
     "item": "sharp image of the Bavarian table of 1805",
     "blocker": "not-attempted",
     "detail": "compared from a 368 x 455 photograph only (exhibition Bayern-Frankreich, 57 B): 0 of 32 common values agree, single figures often doubtful"
-   },
-   {
-    "item": "nos 8 to 12: known from their clear texts of the time; English translations not made",
-    "blocker": "workable",
-    "detail": "with a translation of each they can be marked as read from the decipherment of the time"
-   },
-   {
-    "item": "verification/transcription_b/keyonly_check.py and compare.py need inputs that are not in the folder",
-    "blocker": "workable",
-    "detail": "the earlier version of the two key-only reading files (commit 54fddbfb452) and the folder wien777-transcription-B; to be supplied by the contributor"
    }
   ],
   "texts": [
@@ -544,8 +541,13 @@
     "decryption": "decryption/n08.txt",
     "contemporary": "transcription/n08_contemporary_clear.txt",
     "language": "fr",
-    "state": "decoded, not read",
-    "summary": "To Mieg: the seizure of the English chargé d'affaires at Hamburg, seen from Berlin, and what Vienna may do. Clear text of the time."
+    "state": "read",
+    "summary": "To Mieg: the seizure of the English chargé d'affaires at Hamburg, seen from Berlin, and what Vienna may do. Clear text of the time.",
+    "reading": "reading/n08.md",
+    "translation": "reading/n08_en.md",
+    "reading_review": {"grade": "B", "by": "PR review of #3115 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the French, which is the decipherment written between the lines in 1804, against the English: one coherent despatch. The file has the same words as transcription/n08_contemporary_clear.txt (267 words). This judges the text of the time, not a decipherment with the key. Images not opened."},
+    "read_share": 1.0,
+    "note": "Read from the decipherment of the time written between the lines, not from a decipherment of ours. The clear text was transcribed once, by one AI reader; read_share counts its words without [?]."
    },
    {
     "doc": "9",
@@ -554,8 +556,13 @@
     "decryption": "decryption/n09.txt",
     "contemporary": "transcription/n09_contemporary_clear.txt",
     "language": "fr",
-    "state": "decoded, not read",
-    "summary": "News from Berlin: no proposal from Vienna to Prussia; Russian views; the seizure of Rumbold at Hamburg. Clear text of the time."
+    "state": "read",
+    "summary": "News from Berlin: no proposal from Vienna to Prussia; Russian views; the seizure of Rumbold at Hamburg. Clear text of the time.",
+    "reading": "reading/n09.md",
+    "translation": "reading/n09_en.md",
+    "reading_review": {"grade": "B", "by": "PR review of #3115 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the French, which is the decipherment written between the lines in 1804, against the English: coherent; one word not read. The file has the same words as transcription/n09_contemporary_clear.txt (401 words). This judges the text of the time, not a decipherment with the key. Images not opened."},
+    "read_share": 0.998,
+    "note": "Read from the decipherment of the time written between the lines, not from a decipherment of ours. The clear text was transcribed once, by one AI reader; read_share counts its words without [?]."
    },
    {
     "doc": "10",
@@ -564,8 +571,13 @@
     "decryption": "decryption/n10.txt",
     "contemporary": "transcription/n10_contemporary_clear.txt",
     "language": "fr",
-    "state": "decoded, not read",
-    "summary": "Rumbold's release, the war party in France, Talleyrand's note, Piedmont and Spain. Clear text of the time."
+    "state": "read",
+    "summary": "Rumbold's release, the war party in France, Talleyrand's note, Piedmont and Spain. Clear text of the time.",
+    "reading": "reading/n10.md",
+    "translation": "reading/n10_en.md",
+    "reading_review": {"grade": "B", "by": "PR review of #3115 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the French, which is the decipherment written between the lines in 1804, against the English: coherent throughout. The file has the same words as transcription/n10_contemporary_clear.txt (398 words). This judges the text of the time, not a decipherment with the key. Images not opened."},
+    "read_share": 1.0,
+    "note": "Read from the decipherment of the time written between the lines, not from a decipherment of ours. The clear text was transcribed once, by one AI reader; read_share counts its words without [?]."
    },
    {
     "doc": "11",
@@ -574,8 +586,13 @@
     "decryption": "decryption/n11.txt",
     "contemporary": "transcription/n11_contemporary_clear.txt",
     "language": "fr",
-    "state": "decoded, not read",
-    "summary": "Metternich at Berlin, the Hamburg affair, Prussia and Austria, the fears for Naples. Clear text of the time."
+    "state": "read",
+    "summary": "Metternich at Berlin, the Hamburg affair, Prussia and Austria, the fears for Naples. Clear text of the time.",
+    "reading": "reading/n11.md",
+    "translation": "reading/n11_en.md",
+    "reading_review": {"grade": "B", "by": "PR review of #3115 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the French, which is the decipherment written between the lines in 1804, against the English: coherent; two odd words of the transcription (savoir for avoir, d'autres but) kept and noted. The file has the same words as transcription/n11_contemporary_clear.txt (482 words). This judges the text of the time, not a decipherment with the key. Images not opened."},
+    "read_share": 1.0,
+    "note": "Read from the decipherment of the time written between the lines, not from a decipherment of ours. The clear text was transcribed once, by one AI reader; read_share counts its words without [?]."
    },
    {
     "doc": "12",
@@ -584,8 +601,13 @@
     "decryption": "decryption/n12.txt",
     "contemporary": "transcription/n12_contemporary_clear.txt",
     "language": "fr",
-    "state": "decoded, not read",
-    "summary": "Russian mediation, the Arch-Chancellor and the German concordat, Prussian policy. Clear text of the time."
+    "state": "read",
+    "summary": "Russian mediation, the Arch-Chancellor and the German concordat, Prussian policy. Clear text of the time.",
+    "reading": "reading/n12.md",
+    "translation": "reading/n12_en.md",
+    "reading_review": {"grade": "B", "by": "PR review of #3115 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the French, which is the decipherment written between the lines in 1804, against the English: coherent; two words not read. The file has the same words as transcription/n12_contemporary_clear.txt (639 words). This judges the text of the time, not a decipherment with the key. Images not opened."},
+    "read_share": 0.997,
+    "note": "Read from the decipherment of the time written between the lines, not from a decipherment of ours. The clear text was transcribed once, by one AI reader; read_share counts its words without [?]."
    }
   ],
   "key_file": "key.tsv"

@@ -1,0 +1,209 @@
+{
+ "schema_version": 1,
+ "target": "ensisheim1659",
+ "title": "Charles Colbert to Jean-Baptiste Colbert, Ensisheim, 24 June 1659: the towns of Alsace fear the Count of Harcourt; found and key by S. Tomokiyo (BnF, Melanges de Colbert 101)",
+ "documents": [
+  {
+   "id": "0624",
+   "read": "read",
+   "shelfmark": "Paris, BnF, Melanges de Colbert 101, ff. 491r-492v (views 508, 509, 511); Gallica btv1b10035513z",
+   "date": "24 June 1659",
+   "year": 1659,
+   "country": "France",
+   "route": "Ensisheim -> Paris",
+   "places": {
+    "from": "Ensisheim",
+    "to": "Paris"
+   },
+   "language": "French",
+   "pages": 4,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the letter and none found in the books searched. Tomokiyo prints the first words."
+   },
+   "length": {
+    "tokens": 75,
+    "distinct": 36,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Gallica IIIF images of a black-and-white microfilm",
+    "image_quality": "fair",
+    "notes": "Three AI readers, two of them blind; all agree on the 75 signs."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "Drawn signs are letters, two-digit numbers are syllables in alphabetical order, barred three-digit numbers go on with the syllables; a bar over a two-digit number makes it a name.",
+  "symbol_kind": "digits and symbols",
+  "digit_groups": {
+   "width": "2-3",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 36,
+  "diacritics": {
+   "used": true,
+   "note": "a straight bar over a two-digit number makes a name; three-digit numbers all carry one"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names"
+   ]
+  },
+  "nulls": {
+   "present": true,
+   "count": 4
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "sibling_key": "Letters with a decipherment of the time in the same volume, ff. 440r and 449v",
+  "notes": "Clear words stand among the cipher."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "S. Tomokiyo (Cryptiana, louisxiv0.htm) found the letter, published the key and printed the first words of the passage.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "published key",
+   "cleartext context"
+  ],
+  "attack": "published key",
+  "human_role": "Andrew Beling set the task and its rules. AI agents transcribed, read, counted and wrote. No person has checked the transcription, reading or translation.",
+  "tools": [
+   "count_words.py",
+   "decrypt.py",
+   "replay.py",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "Claude Opus 5.6"
+  ],
+  "first_date": "2026-12-21",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Tomokiyo's table taken as the key and checked against the decipherment of 1659 on f. 440r, which proves two more values.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "Seven cipher lines copied by two AI readers, the second blind; one difference, settled on the image before decoding by script.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "23 of 25 cipher words by the key and the two proved values; 20 by Tomokiyo's table alone.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "An AI agent that did not build the folder copied the lines blind (75 of 75 signs agree), retyped the key and recounted: same count. Its remarks on the notes were applied.",
+   "result": "worked"
+  },
+  {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 75 tokens, 36 types, fr-1600-letters order 4: reading -1.913 per letter; random keys -3.076 (z 7.3); key annealed onto shuffled ciphertext best -2.114 (mean -2.172, z 6.5); annealer on the real text -2.008. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-22", "model": "fr-1600-letters", "file": "validation.tsv", "tokens": 75, "types": 36, "tokens_per_type": 2.08, "score": -1.913, "nulls": {"random keys": {"n": 200, "mean": -3.076, "sd": 0.159, "max": -2.687, "z": 7.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.172, "sd": 0.04, "max": -2.114, "z": 6.5, "p": 0.1429}}, "power": -2.008, "verdict": "pass", "notes": "claimed per-occurrence score -1.913; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.008"}, 
+  "class": "read",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "The key is S. Tomokiyo's; 20 words come from it alone and 3 more from two values proved by a decipherment of 1659 in the same volume.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "fraction_read": 0.92,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "23 of 25 cipher words, count_words.py (COUNTS.json). A word that fails on spelling is a hole. Two holes in fewer than 40 words: read by the short-text rule.",
+  "verification": ["key confirms", "contemporary decipherment", "historical consistency", "statistical test"],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "key_evidence": "Tomokiyo's table agrees with the decipherments of 1659 on f. 440r, which also prove 18 = et, the sign for Philippsburg and the bracketed 23 = ce.",
+  "gaps": [
+   {
+    "item": "gouverneur (line 4): the signs give gouveneur",
+    "blocker": "needs-physical-access",
+    "detail": "The place is at the dark, worn edge of the leaf; the original or a colour photograph would show whether an r stood there."
+   },
+   {
+    "item": "recevoir (line 6): the signs give recevoire",
+    "blocker": "needs-physical-access",
+    "detail": "All signs are clear; it is the writer's own spelling or slip. Only a draft or second copy could settle it; none is known to us."
+   }
+  ],
+  "credits": [
+   {"who": "tomokiyo", "role": "new cipher", "note": "found the letter and printed its first words (Cryptiana)", "source": "https://cryptiana.web.fc2.com/code/louisxiv0.htm"},
+   {
+    "who": "tomokiyo",
+    "role": "key or decipherment used",
+    "note": "Cryptiana: found the letter, rebuilt and published the key (\"Colbert-Croissy Cipher (1659)\"), printed the first words",
+    "source": "https://cryptiana.web.fc2.com/code/louisxiv0.htm"
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "Andrew Beling, with AI agents: transcription, two added values, full reading of the cipher passage and translation",
+    "date": "2026-12-22"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "decipherments between the lines of sister letters in the volume",
+    "date": "1659-04"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "0624",
+    "reading_review": {"grade": "B", "by": "PR review of #3230 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "French and English read in full: the cipher words complete the clear sentences. 23 of 25 words by the key; read under the short-text floor. Scan not compared."},
+    "label": "Charles Colbert to Jean-Baptiste Colbert, Ensisheim, 24 June 1659 (first article)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "fr",
+    "state": "read",
+    "read_share": 0.92,
+    "cipher_words": 25,
+    "holes": 2,
+    "floor_used": true,
+    "note": "Two holes in 25 cipher words: read by the rule for short texts (fewer than 40 words, at most two holes).",
+    "summary": "The intendant of Alsace tells his brother in cipher that the ten imperial towns fear the Count of Harcourt and would come over more easily if Cardinal Mazarin were governor in his place.",
+    "cipher_markup": "**"
+   }
+  ]
+ }
+}

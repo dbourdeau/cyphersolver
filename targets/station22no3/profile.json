@@ -1,0 +1,160 @@
+{
+ "schema_version": 1,
+ "target": "station22no3",
+ "title": "Russian field radiogram, station 22 no. 3, 18 May 1920 (CAW-WBH I.301.8.646): 25 syllables of the key, taken from the Polish red-pencil reading",
+ "documents": [
+  {
+   "id": "8968",
+   "read": "not read",
+   "shelfmark": "Central Military Archive (CAW-WBH), Division II NDWP, I.301.8.646, part 2, PDF p. 6 (Seventh Army copy); other copies part 2 p. 3 and part 1 p. 92",
+   "date": "1920-05-18",
+   "year": 1920,
+   "country": "Soviet Russia",
+   "route": "Unidentified stations, taken by Polish station 22",
+   "language": "Russian",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Reading in red pencil by Polish radio intelligence, over the letter groups only.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 59,
+    "distinct": 25,
+    "unit": "symbols",
+    "measured": true,
+    "file": "pairs.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703141359id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_646_2.pdf#page=6",
+    "image_quality": "fair",
+    "notes": "Only the runs where syllables and red letters are equal in number. One pass; no person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Two-letter syllables stand for single Russian letters. The message also has four-figure groups, not deciphered on this copy.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": "unknown",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Red-pencil reading on the Polish copies, part 2 pp. 3 and 6.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Brice Dudout set the task and the rules; no person has checked the transcription.",
+  "tools": [
+   "replay.py"
+  ],
+  "models": [
+   "Claude Opus 5.6"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "59 syllables paired with the red letters above them: 25 different, two with conflicting values. No test was run.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "literature search",
+   "what": "DECODE, Cryptiana, HCPortal register and leads.json: no published key.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "key_file": "key.tsv",
+  "key_evidence": "Taken from the reading of the time; no independent test.",
+  "method": "read from existing decipherment",
+  "method_basis": "The Polish red-pencil reading gives the letters; the key was read off it.",
+  "contribution": [
+   "key recovered"
+  ],
+  "first_break": false,
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "provenance": "mixed",
+  "gaps": [
+   {
+    "item": "ta (щ, ш) and we (н, х) have two values each",
+    "blocker": "workable"
+   },
+   {
+    "item": "four-figure groups at the head have no reading",
+    "blocker": "no-key-material"
+   },
+   {
+    "item": "runs where the red reading and the syllables differ in length were left out",
+    "blocker": "workable"
+   }
+  ],
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-22",
+    "note": "Transcription, and the key read off the decipherment of the time, with AI agents (Claude Opus 5.6)."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1920",
+    "note": "Polish radio intelligence, red-pencil reading."
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "Lead 8968 and the match between the three copies."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "8968",
+    "state": "not prose",
+    "language": "ru",
+    "transcription": "pairs.txt",
+    "decryption": "key.tsv",
+    "note": "Separate runs used to build the key, not the running message.",
+    "summary": "Fragments on reporting where to obtain something, a head of radio and a military commissar Petrukhin, as deciphered by the Polish service in 1920."
+   }
+  ]
+ }
+}

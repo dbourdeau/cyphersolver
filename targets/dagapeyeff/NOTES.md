@@ -133,6 +133,25 @@ construction is excluded.
 | repeated 3-grams | **5** | 16.8 |
 | repeated 4-grams | **0** | 6.6 |
 
+## The rare cells all stand in the last column (issue #2726, added 22 Dec 2026)
+
+Write the 196 pairs in 14 rows of 14. The five rare cells (92, 93, 94, 71, 04; eight uses in all) then stand only in
+the fourteenth column. The other 13 columns hold 182 pairs and use exactly 13 cells, with counts from 9 to 20: flat
+(chi-squared 8.71 on 12 degrees of freedom), IoC 0.07553. `columns.py` prints these figures. By chance, all eight would
+fall in one of the 14 columns with probability 9.0e-10; the width of 14 was chosen after seeing the text, so that
+number overstates the case somewhat.
+
+The observation is not ours and was online before: Tim Marland (dagapeyeffresearch.com) and Nick Pelling (Cipher
+Mysteries), as Lance Skarada (lskarada) credits them in issue #2726, and a MsgTrail post, "Unmasking the D'Agapeyeff
+Cipher". Skarada brought it to this project with the counts. It fits a last column of nulls or padding, but it gives no
+reading, and it does not change the conclusion below.
+
+Any later test should treat the last column apart: shuffling all 196 pairs together spreads the rare cells over the
+other columns, and the controls are then not comparable with the text.
+
+**Not checked:** the issue also reports a large search over eight cipher families with no signal. It came without code
+or command lines, so it is not recorded here as a result.
+
 ## Overall
 
 Five independent lines now agree: the frequency profile (order-independent, so it survives any

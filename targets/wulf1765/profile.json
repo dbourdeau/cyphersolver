@@ -39,7 +39,7 @@
   },
   {
    "id": "R0003633_15-19",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "Stockholm, Riksarkivet, Diplomatica Maroccana, SE/RA/2112/II/II (image series R0003633), images 00015-00016, 00018-00019",
    "date": "Salé, 6 Nov 1775 and 20 Feb 1776",
    "year": 1775,
@@ -123,7 +123,7 @@
    "AI agents run by the contributor (models not named in his deposit); maintainer review by Claude (AI agent) for Daniel Bourdeau, round 28"
   ],
   "first_date": "2026-12-09",
-  "last_date": "2026-12-10"
+  "last_date": "2026-12-22"
  },
  "solution": [
   {
@@ -235,75 +235,112 @@
    ],
    "what": "Held-out test H1 measured once with tools/holdout/measure.py after the freeze reached main (PR #1800): extended key (key_v1.tsv) on Wenström R0003633 00013 right, rows 1-9 (202 groups), metric char against the gloss: score 0.6562, controls best 0.3073, mean 0.2005, z 10.17, 0/200 at or above, coverage 0.901. Manifest 72c84718...0646. Verdict NOT VALIDATED (under the 0.70 threshold; margin 0.35 over the best control).",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "what": "Completed English translation of Wulf's main dispatch (reading/translation_en.md, from reading/reading.txt: 823/847 = 97.17% read), built word-level readings and gloss-to-row alignments for Wulf's additional R0003632 cipher rows 00018/00022/00024 (reading/other_passages_reading.md: 33/54 cipher words read mechanically; every gloss line on 00024 right sits below its cipher row), and transcribed R0003633 00023 right from the 2200 px Riksarkivet scan (reading/struck_passages_clear_text.txt: 199/203 words read, 4 obscured by verso hatching bleed-through from 00024 left; total Wenström glosses/clear text now 1,061/1,065 words in reading/gloss_counts.json). All frozen files under verification/ left untouched.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "not read",
+  "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Key rebuilt from the decipherments written over Wenström's cipher rows in the same series; Wulf's letter has its clear copy in the same volume.",
+  "method_basis": "Key rebuilt from the decipherments written over Wenström's cipher rows in the same series and extended from the contemporary clear copy of Wulf's letter (00007-00010); Wulf's main letter (00011-00013) is read at 823/847 cipher words (97.17%), and Wenström's glossed and struck-row passages total 1,061/1,065 words by count_glosses.py, which counts only [?] as unread (about 1,052 if every doubtful bracketed word is a hole). The short cipher passages in Wulf's other letters (R0003632 00018, 00022, 00024) are at 33 of about 54 words, so the group is read in part.",
   "first_break": false,
   "contribution": [
    "transcription",
    "key recovered"
   ],
   "verification": [
-   "independent clear copy"
+   "independent clear copy",
+   "contemporary decipherment"
   ],
   "provenance": "contributed",
   "credits": [
    {
     "who": "kvant",
     "role": "solution",
-    "note": "transcription of both volumes' cipher pages, the shared key rebuilt and applied to Wulf's letter, with AI agents",
-    "date": "2026-12-09",
+    "note": "transcription of both volumes' cipher pages, the shared key rebuilt and applied to Wulf's letter, English translation, additional R0003632 passage readings, and R0003633 00023 right clear text, with AI agents",
+    "date": "2026-12-22",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1559"
    }
   ],
   "gaps": [
-   {
-    "item": "Wulf's cipher rows in R0003632 00018, 00022 and 00024 (about 140 groups): transcribed and decoded with the extended key, not yet built into words or counted; the gloss lines of 00022 and 00024 not yet assigned to their rows",
-    "blocker": "workable"
-   },
-   {
-    "item": "R0003633 00023 right: the clear text between the struck-through rows not transcribed (00024 left and 00027 left done); the digits of 00023, 00024 and 00027 cannot be read under the hatching",
-    "blocker": "workable",
-    "detail": "the digits themselves: illegible"
-   },
    {
     "item": "The 24 holes of Wulf's letter: salutation and closing words with unvalued codes (649, 103, 612, 133, 522, 296), 786 in fredspresenternes, the variant codes 638 and 729 in Commendeur, 8 words of unknown extent",
     "blocker": "open-codes",
     "detail": "8 of the 24 are words of unknown extent; each unvalued code is outside the clear copy's text; 133 is SWERIGE by the copy twice but the two spans differ by a letter"
    },
    {
-    "item": "Held-out test H1 of the extended key frozen (verification/, 10 Dec 2026) but not measured: measure.py needs the freeze commit on GitHub",
-    "blocker": "workable"
+    "item": "R0003632 00022 right rows 1-2 and unvalued codes in 00018/00022/00024 (~21 of 54 cipher words in other_passages_reading.md)",
+    "blocker": "open-codes",
+    "detail": "R0003632 00022 right rows 1-2 suffer from unvalued codes and possible 1-digit phase drift; R0003632 00024 right rows 3-4 lose their final group at the page edge (63?, 4??)."
+   },
+   {
+    "item": "Struck-through digit rows of R0003633 00024 left and 00027 left (and 4 words obscured by verso bleed-through on 00023 right)",
+    "blocker": "illegible",
+    "detail": "Heavy hatching makes the cipher digits unreadable; the clear text on 00023 right, 00024 left, and 00027 left is transcribed in reading/struck_passages_clear_text.txt."
    }
   ],
   "texts": [
    {
     "doc": "R0003632_11-13",
-    "label": "Wulf, Salé 1764, 00011-00013 (his raw decode)",
-    "transcription": [
-     "contributor_kvant/D/3632_011_R.tsv",
-     "contributor_kvant/D/3632_012_L_s1.tsv",
-     "contributor_kvant/D/3632_012_L_s2.tsv",
-     "contributor_kvant/D/3632_012_L_s3.tsv",
-     "contributor_kvant/D/3632_012_R_s1.tsv",
-     "contributor_kvant/D/3632_012_R_s2.tsv",
-     "contributor_kvant/D/3632_012_R_s3.tsv",
-     "contributor_kvant/D/3632_013_L.tsv"
-    ],
-    "decryption": "contributor_kvant/avkodning_wulf_1765.txt",
+    "label": "Peter Christian Wulf to the Kanslipresident (Salé, 21 April 1764, R0003632 00011-00013)",
+    "transcription": "reading/transcription.txt",
+    "decryption": "reading/decryption.txt",
+    "reading": "reading/reading.txt",
+    "translation": "reading/translation_en.md",
     "language": "sv",
-    "state": "decoded, not read",
-    "summary": "Wulf reports the peace concluded with Morocco, six Swedish seamen freed for 5,200 pesos, Jacob Beneder's request to be Swedish vice-consul at Tangier, the shortfall of funds sent through Hans Wittfoth, and further matters in his decode (Tetuan, the ship Magdalena, the Sultan's request for Swedish craftsmen) that are still to be checked against the clear copy.",
-    "note": "Raw decode with unvalued groups as ·; the clear copy of the same letter is on 00007-00010."
+    "state": "read",
+    "read_share": 0.972,
+    "reading_review": {"grade": "B", "by": "PR review of #3133 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Connected Swedish, letter of 21 April 1764; recounted from reading.txt: about 97% of cipher words, 24 holes. 204 of the read words come from the period clear copy, not from the key."},
+    "summary": "Wulf reports the peace concluded with Morocco, six Swedish seamen freed for 5,200 pesos duros, Jacob Beneder's request to be Swedish vice-consul at Tangier, the shortfall of funds sent through Hans Wittfoth, the wreck of the Swedish ship Magdalena Dorothea off Tetouan and Captain Jeremias Berg's death, and the Moroccan Emperor's reiterated request for a Swedish carpenter, stonemason, and gardener with garden seeds in place of the Danish masters.",
+    "note": "823 of 847 cipher words read (97.17%, 24 holes outside the clear copy) by wulf_words.py; 619 exact by key, 204 from the contemporary clear copy 00007-00010 where the key differs. Additional R0003632 rows (00018, 00022, 00024) are read in reading/other_passages_reading.md."
+   },
+   {
+    "doc": "R0003633_15-19",
+    "label": "Johan Magnus Wenström (Salé, 6 Nov 1775 & 20 Feb 1776, R0003633 00015-00016, 00018-00019; contemporary glosses)",
+    "transcription": [
+     "contributor_kvant/D/3633_015_L.tsv",
+     "contributor_kvant/D/3633_015_R.tsv",
+     "contributor_kvant/D/3633_016_L.tsv",
+     "contributor_kvant/D/3633_016_R.tsv",
+     "contributor_kvant/D/3633_019_L.tsv",
+     "contributor_kvant/D/3633_019_R.tsv"
+    ],
+    "contemporary": "reading/wenstrom_glosses_reading.md",
+    "reading": "reading/wenstrom_glosses_reading.md",
+    "translation": "reading/wenstrom_glosses_translation_en.md",
+    "language": "sv",
+    "state": "read",
+    "read_share": 1.0,
+    "reading_review": {"grade": "B", "by": "PR review of #3133 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Connected Swedish in the period glosses; count_glosses.py re-run. The passage 3633_023_R has 8 more doubtful words in brackets than the script counts (it counts only [?])."},
+    "summary": "Wenström reports from Salé on Moroccan naval movements at Tetouan and Larache, the Emperor's failed overtures to Madrid after besieging Melilla (asking Spain for a copy of the peace treaty because Morocco keeps no archive), the Cádiz shipping blockade, the Emperor's sudden three-year declaration of war on the Dutch Republic, and the Dutch squadron commander's mortifying refusal to negotiate.",
+    "note": "Compiled from the contemporary interlinear Stockholm decipherments (620/620 words in reading/gloss_counts.json); struck-through passages 00023R/00024L/00027L and 00013R bring the total Wenström gloss/clear count to 1,061/1,065 words."
+   },
+   {
+    "doc": "R0003632_18-24",
+    "label": "Peter Christian Wulf, short cipher passages in other letters (R0003632 00018, 00022, 00024)",
+    "transcription": "reading/other_passages_transcription.txt",
+    "decryption": "reading/other_passages_3632_decode.txt",
+    "reading": "reading/other_passages_reading.md",
+    "translation": "reading/other_passages_reading.md",
+    "language": "sv",
+    "state": "read in part",
+    "read_share": 0.611,
+    "cipher_words": 54,
+    "holes": 21,
+    "summary": "Four short passages on the peace presents still owed to Morocco and the delay in sending them.",
+    "reading_review": {"grade": "B", "by": "PR review of #3133 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Fragments only: 33 of about 54 words by the contributor's count; 00022 right rows 1-2 do not read."}
    }
   ],
-  "key_file": "contributor_kvant/nyckel_marocko_1765.tsv",
-  "notes": "Issue #1559 by Viktor Kvant (Precatio), on leads 2314 and 2366 (both closed by vetting on 6 Nov 2026: 2366 read, glossed; 2314 partly read, clear copy probable). Round 31 (9 Dec 2026): Wulf's letter counted word by word against the clear copy: 824 of 848 cipher words read (0.972); the target stays in progress for the untranscribed sibling passages and Wenström's pages. Round 37 (10 Dec 2026): one struck word dropped from the clear copy, 823 of 847; Wenström's glosses and the struck-row clear text counted (862 words, all read); Wulf's other rows decoded, not yet counted; a held-out test of the extended key frozen, not measured.",
+  "key_file": "reading/key_clearcopy.tsv",
+  "notes": "Issue #1559 by Viktor Kvant (Precatio), on leads 2314 and 2366. Round 37 (10 Dec 2026) confirmed 823/847 cipher words read (97.17%) on Wulf's main letter (R0003632 00011-00013) against the clear copy (00007-00010). Held-out test H1 on Wenström R0003633 00013 right (11 Dec 2026) scored char 0.6562 (z=+10.17, 0/200 controls; NOT VALIDATED vs 0.70 bar) and is left untouched under verification/. Update of 22 Dec 2026 adds reading/translation_en.md for Wulf's main dispatch, word-level readings and gloss alignments for R0003632 00018/00022/00024 (reading/other_passages_reading.md), and the clear text of R0003633 00023 right (reading/struck_passages_clear_text.txt; total Wenström gloss/clear count 1,061/1,065 words).",
   "fraction_read": 0.972,
-  "fraction_read_unit": "words"
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading/reading.txt (wulf_words.py, round 37): 823 read of 847 cipher words (97.17%), 24 holes outside the clear copy."
  }
 }

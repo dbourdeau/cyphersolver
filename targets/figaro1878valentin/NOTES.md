@@ -1,5 +1,7 @@
 # Valentin in Le Figaro, 10 October 1878
 
+Status: attempted, open (decoded, not read; 5 of 10 printed groups match words under the published V. T. A. alphabet, and the gaps leave no connected sentence)
+
 **Text state — decoded, not read.** The published V. T. A. alphabet supports **LUNDY MINUIT** and **ENOUGH … ALL TIME** in catalogue 5712. Five of the ten printed cipher groups support lexical matches. The gaps leave the connection between the fragments unresolved. The signature *Valentin* is in clear. [Didier Müller’s facsimile from the Bibliothèque nationale de France](https://www.apprendre-en-ligne.net/crypto/Figaro/1878/18781010-Valentin.jpg) · [Gallica issue](https://gallica.bnf.fr/ark:/12148/cb34355551z/date18781010)
 
 ## Sources and credit

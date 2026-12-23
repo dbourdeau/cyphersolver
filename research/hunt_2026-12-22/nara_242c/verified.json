@@ -1,0 +1,100 @@
+[
+ {
+  "n": 1,
+  "title": "Administrator of Nauru and Resident Commissioner Ocean Island, six figure telegrams intercepted by the raiders Komet and Orion, 9-15 December 1940",
+  "verdict": "corrected",
+  "changes": "Counts corrected (f. 1069: 168 groups, ck 174/173; f. 1070: 29, ck 34/33); messages 003 and 004 rewritten in column order from ff. 1071-1072; 004's '81184' replaced by 34527 ('34527?24507?'); 005: struck 2218x removed (47 groups); 007 checked on f. 222; three untranscribed messages on roll 3052 f. 221 recorded; Schiff 36 attribution marked as inference; search lines rerun.",
+  "evidence": "Images roll 2941 ff. 1069-1074, roll 3052 ff. 221-222; pairs.py; known.py Nauru/Ocean Island; one web search."
+ },
+ {
+  "n": 2,
+  "title": "Clandestine transmitter near Fedje, 16 five-letter groups taken down by Vorpostenboot M 1, 19 May 1942",
+  "verdict": "corrected",
+  "changes": "thsrx, grlhc, pcdra (not therx, grlho, podra); kqrzb confirmed; row/column order marked uncertain; Holmengrå search marked not checked; searches rerun.",
+  "evidence": "roll 2844 f. 966 enlarged; known.py; web search for 'wiesw' 'nirhd'."
+ },
+ {
+  "n": 3,
+  "title": "Admiral at Colombo to the Norwegian ship Thelma, recyphered Merchant Navy Code message not broken by the raider Kormoran, 25 September 1941",
+  "verdict": "ok",
+  "changes": "Minor: indicator inference stated as inference; search lines rerun.",
+  "evidence": "roll 3051 f. 728 image: all 22 groups agree; the 1222 message read 'nach Tafel 13'."
+ },
+ {
+  "n": 4,
+  "title": "Linienschiff Schleswig-Holstein W/T log at Danzig, Enigma messages of 1 September 1939 (key day 1 September 1939, 2 messages)",
+  "verdict": "corrected",
+  "changes": "f. 230 read enlarged: closing pair qdpf tdbs against opening qdpw tdbs; call-column 264001 and time '/25' noted; Westerplatte timing (from memory) removed; messages 002 and 004 noted as not entered; key_check rewritten after a search for published 1 Sep 1939 settings (none).",
+  "evidence": "ff. 230-231 images; known.py; web search (Schmeh 2017/2021 Dabis posts only)."
+ },
+ {
+  "n": 5,
+  "title": "Station VKYI to all British warships, 36-group cipher message after the sinking of Athelking, intercepted by the raider Atlantis, 9 September 1940",
+  "verdict": "ok",
+  "changes": "Search lines rerun; nothing else.",
+  "evidence": "roll 3131 f. 229 image: all 36 groups agree."
+ },
+ {
+  "n": 6,
+  "title": "U 35 to the Befehlshaber der Spanienstreitkräfte, two naval Enigma messages on the sinking of the cruiser Baleares, 6 March 1938",
+  "verdict": "corrected",
+  "changes": "Key list read from the f. 526 image (II I III, not the OCR's 'II III'); Dora procedure established from roll 3480 ff. 483-495; key trial negative with controls; system changed to Funkschlüssel M, key not held; solvability 2; xnay -> xnqy; title and verify rewritten.",
+  "evidence": "roll 3414 ff. 41, 44-45; roll 3480 ff. 490, 492, 526; enigma.py/brute.py/ctrl.py in scratchpad n242c_v; Weierud et al. 2010 App. A."
+ },
+ {
+  "n": 7,
+  "title": "ZSCR to GZH, twelve four-letter groups taken in on the 'Dan' frequency and sent on to Berlin by the German naval attaché in Tokyo, 10 May 1942",
+  "verdict": "ok",
+  "changes": "None; searches rerun (known.py ZSCR, Doggerbank, roll 3659: no hits; pairs.py: none).",
+  "evidence": "roll 3659 f. 21 image: 12 groups agree, diary text as in folio_note."
+ },
+ {
+  "n": 8,
+  "title": "Two German telegrams for the auxiliary cruisers taken down by the supply ship Havelland and not deciphered on board, 1 and 3 August 1940",
+  "verdict": "reject",
+  "changes": "Moved to held.json: duplicate of catalogue 707 (same roll 3391 ff. 877-878); the only group-pair hit, nairl errjw, is cat. 707.",
+  "evidence": "pairs.py hit in catalogue.json; frames as in cat. 707."
+ },
+ {
+  "n": 9,
+  "title": "Two Kriegsmarine four-letter messages picked up in Tokyo on the Norddeich frequency and cabled to Berlin, 9 and 17 May 1941",
+  "verdict": "ok",
+  "changes": "Minor: the f. 342 MNO note (same message taken and passed on by Norddeich) added; searches rerun.",
+  "evidence": "roll 3844 ff. 342, 345 images: 99 and 23 groups agree; ff. 348-350 OCR. pairs.py rerun over 1,696 pairs (no hit outside the lane but cat. 707 for Havelland); known.py rerun"
+ },
+ {
+  "n": 10,
+  "title": "US Navy five-letter messages of Cavite and other Pacific stations taken down by the German B-Stelle in Tokyo and cabled to Berlin, November 1941-January 1942",
+  "verdict": "corrected",
+  "changes": "022 checked on f. 174: 58 groups as the header (not 64), OILMF/WIMDC/ZQMYF fixed; 024 checked on f. 212: OSIXX restored, 73 groups as the header; HAQEK shared by 021/022 shows a system indicator; one entry kept as one system shown by form; unentered frames marked not viewed.",
+  "evidence": "roll 4083 ff. 99, 163, 174, 212, 213 images. pairs.py rerun over 1,696 pairs (no hit outside the lane but cat. 707 for Havelland); known.py rerun"
+ },
+ {
+  "n": 11,
+  "title": "New Zealand Naval Board four-letter messages taken down by the German B-Stelle in Tokyo and cabled to Berlin, January 1942",
+  "verdict": "corrected",
+  "changes": "028 checked on f. 224 (was OCR only); f. 228 Admiralty message is CDE 33 with GACT + 32 groups (not 'about 35'), not entered.",
+  "evidence": "roll 4083 ff. 164, 173, 224, 228 images. pairs.py rerun over 1,696 pairs (no hit outside the lane but cat. 707 for Havelland); known.py rerun"
+ },
+ {
+  "n": 12,
+  "title": "Messages from US Navy stations to WGBC taken down by the German B-Stelle in Tokyo, which could not read one with 'Hansa 1', January 1942",
+  "verdict": "corrected",
+  "changes": "What WGBC and 'Hansa 1' are now comes from the film: f. 43 (WGBC 2 = Pacific merchant broadcast), f. 132 (13 WGBC messages read by the B-Stelle) and roll 3964 f. 744 (Hansaschlüssel 1); the 'inference, not checked' line replaced; '2035 / 11' is time and day, not a count; system line adds the high letter repetition. No published code book found, so not held under rule (d).",
+  "evidence": "roll 4083 ff. 243, 244, 264 images; ff. 43, 132 and roll 3964 f. 744 OCR; one web search. pairs.py rerun over 1,696 pairs (no hit outside the lane but cat. 707 for Havelland); known.py rerun"
+ },
+ {
+  "n": 13,
+  "title": "Seekriegsleitung to the naval attaché Buenos Aires: the list of supply ships for the new key material, in 45 four-letter groups, 29 February 1940",
+  "verdict": "corrected",
+  "changes": "Status rewritten: the attaché read it at the time (f. 106, 'Beginn Entschlüsselung richtig'), with corrections ff. 107-108; the likely plaintext is the ship list of f. 121; key ('Zahlenreihen Caesar' + telegram of 1 March) not held; crib test negative; literature marked not checked.",
+  "evidence": "roll 4089 f. 102 image; ff. 95-123 OCR; crib test in the second reader's notes."
+ },
+ {
+  "n": 14,
+  "title": "Sailing order for the tanker Germania at Ponta Delgada, 40 groups, 15 November 1940 (OKW Ausland IV via the naval attaché Lisbon): Ziffer 4 of OKW 2718 enciphered 'nach Schlüssel Germania'",
+  "verdict": "reject",
+  "changes": "Moved to held.json: the same 40 groups are on roll 1880 f. 453 (OKW to the naval attaché Lisbon, 15 Nov 1940), identified there as Ziffer 4 of OKW 2718 enciphered with Schlüssel Germania; clear text on f. 458 (and Skl's version f. 457). Date corrected to 15 Nov 1940. Groups rsvmd, oslii, mmtzw settled from f. 453.",
+  "evidence": "Images viewed: roll 1880 ff. 453, 457, 458; roll 4090 f. 823. Group-by-group comparison: 37/40 agree, 3 doubtful settled."
+ }
+]

@@ -2,6 +2,16 @@
 
 Status: no write-up (attempted and closed: no ciphertext, no full codebook; nothing to publish)
 
+## Update, 22 December 2026: the code book is found, the entry stays open
+
+Both blockers named below have moved. The work is in [`targets/statecode1867`](../statecode1867/NOTES.md).
+- **The full code book of 1867 is online:** NARA T1171 roll 1 ([NAID 417267710](https://catalog.archives.gov/id/417267710)), files 0006-0087.
+- **Two undivided cables from Vienna in this code are known,** both from John Jay and both with Jay's own clear text: 31 July 1869, which J. C. Bancroft Davis could not read (the leading candidate), and 19 June 1869, which Fish answered within about a day (the second). The case for and against each is there. Neither is proved to be the one John Haswell meant, so this target is not closed by them.
+- **What would settle it:** Haswell's letter to Fish of 8 July 1873 (Library of Congress, Hamilton Fish Papers, reel 95), above all the words after "Vienna".
+- **Page numbers.** In the PDF of *Masked Dispatches* the passages are on printed pp. 121 ("never decoded"), 137 (the quotation from Haswell, and "never deciphered") and 168 ("probably never decrypted"), not pp. 106 and 131. "Never deciphered" is Weber's wording, not Haswell's. The series for Vienna is T157, not M46.
+
+The text of 27 October 2026 follows as written.
+
 ## What the document is
 One telegram, c. 1867-1873, from the US minister at Vienna (Watts or Jay) to Washington, sent in the 1867
 State Department code with the code letters run together. John Haswell to Fish, 8 Jul 1873 (Fish Papers reel 95),

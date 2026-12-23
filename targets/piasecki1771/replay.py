@@ -14,7 +14,7 @@ DIVIDED = False
 POLYPHONY: dict[str, list[str]] = {}
 ORIGINAL = ("4980", "4938")
 ADDED = {"4937": (20,), "4939": (20,), "4679": (20, 7), "4681": (20, 20)}
-GRIDS = ["transcription_v26d.txt"] + [f"transcription_{n}.txt" for n in ADDED]
+GRIDS = ["transcription_v27.txt"] + [f"transcription_{n}.txt" for n in ADDED]
 SOURCES = {
     "key": "key.tsv",
     "transcription": " + ".join(GRIDS),

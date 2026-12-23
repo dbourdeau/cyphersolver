@@ -30,7 +30,7 @@ Ernst Christoph von Manteuffel was the Saxon envoy in Berlin [1]; Count Flemming
 also King of Poland. In November 1715 Polish nobles had formed the Confederation of Tarnogród against him and his Saxon troops. Russian troops
 came in; peace was signed in November 1716; a Diet was called for 1 February 1717 [3]. These letters fall between.
 
-Kirchmann reports talks at The Hague with Görtz, minister of the King of Sweden. Beyond "an old confidant" of Görtz (0045L) we know nothing of Kirchmann. Ilgen was the
+Kirchmann reports talks at The Hague with Görtz, minister of the King of Sweden. Kirchmann is "an old confidant" of Görtz (0045L). In December 1715, at the siege of Stralsund, a letter in cipher from Görtz was found in a packet sent out of the town, addressed to "un nommé Kirchmann Secrétaire du Comte de Flemming"; he was put under arrest, and said that Flemming had the key [6]. The name, the master and the correspondent fit; we take him for the same man. Ilgen was the
 King of Prussia's chief adviser on foreign affairs [4]. Löllhöffel, by the letter itself, was Prussia's envoy at Warsaw.
 
 On 8 January Manteuffel tells of an audience with Frederick William I on "the great affair". The letter says only that by this project a king of Poland "would be" sovereign. Flemming had earlier proposed that Prussian troops help Augustus establish his sovereignty in a reduced Poland [5]; that this is the same
@@ -39,6 +39,7 @@ project is our guess. The King does not say that he fears Augustus. He fears a l
 [1] https://de.wikipedia.org/wiki/Ernst_Christoph_von_Manteuffel. [2] https://de.wikipedia.org/wiki/Jacob_Heinrich_von_Flemming.
 [3] https://en.wikipedia.org/wiki/Tarnogr%C3%B3d_Confederation. [4] https://de.wikipedia.org/wiki/Heinrich_R%C3%BCdiger_von_Ilgen.
 [5] L. R. Lewitter, "Towards Partition", part 1, https://sgecr.co.uk/lewitter/chapter6part1.html. All opened 21 Dec 2026.
+[6] A letter from the camp dated 8 December 1715, in the journal of the 1715 campaign printed by J. G. Droysen, *Geschichte der preussischen Politik*, IV.4 (Leipzig 1870), pp. 357-358, https://archive.org/details/p4geschichtederpre04droyuoft (opened 22 Dec 2026; p. 358 read on the page image, p. 357 in machine-read text).
 
 ## Documents
 
@@ -205,7 +206,7 @@ Same readers, merge rule and key as the section above; local, nothing posted, no
   12 Dec package), 0068R, 0069L, 0069R (pp. 50-51v) and 0110L-0110R (p. 80v-81). 2,637 groups; the two readers
   disagreed on 98, all left doubtful (no image settlement this time); everything hashed and stamped before decoding
   (`freeze/MANIFEST_k2.sha256`, FreeTSA 20 Dec 2026 20:41:52 GMT; `freeze/NOTE_k2.md`). Raw readings:
-  `transcriptions/raw_2026-12-20b/`; decodes `decode/k2/`.
+  `transcriptions/raw_2026-12-20b/`; decodes `decode/k2/` (0110L: the same as `decode/c/0110L.txt`).
 - Counted (`reading/k2_runs.tsv`, `reading/COUNT_k2.txt`): 0053L 51/79, 0056R 89/113, 0058L 68/99, 0110L 2/3, 0110R
   53/76; **263 of 370 (0.711)**, made before the doubtful groups were settled (superseded: 291 of 370 after the settlement and image looks of the next section). Most holes are struck numbers read as plain by both readers (a plain 200-225 is a name
   code, a struck one a letter), which the one-digit rule cannot repair; 26 one-digit groups are listed for an image
@@ -232,7 +233,7 @@ text of these pages); local, nothing posted; no person has checked it.
   "written x204") as x204, and 0051R run 9 (one heavy line across the run hides each group's own stroke) left open.
 - **Result.** k2: 76 of 98 places settled, 22 left open (under the cancellation lines, blots, the page edge); G3-G5:
   39 of 62 settled, 23 open. New files `transcriptions/<page>_final.tsv` (the frozen `*_settled.tsv` are unchanged;
-  the count script prefers `_final`), decodes `decode/k2_final/`. **Count before settlement 263 of 370; after
+  the count script prefers `_final`), decodes `decode/k2_final/` (six pages that came out the same as in `decode/c/` are kept only there, see `COPIES.tsv`). **Count before settlement 263 of 370; after
   settlement, reading unchanged, 268** (13 of the 14 doubt-rule words confirmed, one, *donne*, now a hole; six holes
   read); one reading change for a word the key now gives (`reading/k2_READING_CHANGES.tsv`: 0110R run 2 *son <Secret>
   aire*): 269.
@@ -602,7 +603,7 @@ Counts after check 10 (below: all undecided places open); earlier counts of this
 transcribed every line; the rule (`RULE_NEW.md`), H's file and A's file were time-stamped in that order (FreeTSA 21 Dec 2026, 23:20:34, 23:42:00, 23:48:47 GMT).
 They agree on 1,363 of 1,586 numbers. The lead then settled the differences on the frames, knowing the key; nobody reviewed those verdicts, it left 32 differences
 unlooked, and in a sample of five of its calls of a stroke under the long ruled lines we could confirm at most one. So its verdicts are not used
-(`lead_verdicts_not_used/`). Under `RULE_C55.md`, written and stamped before any of these pages was decoded, a place stands where A and H agree; elsewhere it takes
+(the folder `lead_verdicts_not_used/` was taken out on 22 Dec 2026, since nothing reads it; it is in the repository's history, merge eb46e85978dc). Under `RULE_C55.md`, written and stamped before any of these pages was decoded, a place stands where A and H agree; elsewhere it takes
 our own look on the enlarged frame (`calls.tsv`, 27 places) or else both readers' options, `{a|b}`, which the key does not read. Stamps: 22 Dec 2026 00:14:31 GMT,
 and 00:18:37 after a build fault that wrote two small numbers twice on 0071L was mended (note in `RULE_C55.md`). The decode, the readings and the count came after.
 - The runs are cut per letter; a run going over a page break stays one run, because the cancel rule works across it (0070R-0071L: *nop* + struck 218 = *not(re)*).
@@ -720,7 +721,7 @@ third look unreliable, three wrong clear-text changes among eight drawn, and som
 - [x] clear-pages and retry (21 Dec 2026): the chancery's decipherment of the letter of 8 Jan 1717 found in the same volume (0099R-0103L); the clear text of the eight papers read twice and settled; 0069L-R read anew.
 - [x] retry (21 Dec 2026): every cipher number of the nine papers read a third time, blind; nine left-out numbers found; the key tested on 0040R-0042L, 0070R-0071R, 0073R and 0075R-0079L.
 - [x] retry (22 Dec 2026): 0026R-0036L and 0070R-0079L transcribed twice (one reader blind), settled under a stamped rule, decoded and counted (M1-M4); 0085R run 3 group 1 corrected after the independent check.
-- [x] print: no edition or modern reading found by the contributor, nor by web searches at the review and after it (22 Dec 2026: Kirchmann, Manteuffel, Flemming, Görtz, 1717, the shelfmark); no printed volume was opened.
+- [x] print: no edition or modern reading found by the contributor, nor by web searches at the review and after it (22 Dec 2026: Kirchmann, Manteuffel, Flemming, Görtz, 1717, the shelfmark). One printed work was then searched, in the Internet Archive's machine-read text: J. G. Droysen, *Geschichte der preussischen Politik*, IV.2 (1869) and IV.4 (1870, documents). It uses Manteuffel's reports of these years, and IV.4 pp. 357-358 names Kirchmann in December 1715 (see What was happening), but we found none of these letters. The machine reading of its Gothic type is poor, so a quotation could have been missed. Not opened: D. Legutke, *Diplomatie als soziale Institution* (Saxon envoys at The Hague), and Seydewitz's life of Manteuffel (1926).
 - [n/a] key-rebuild: not needed; the period key is applied unchanged.
 - [x] retry (N1, 18 Dec 2026): 14 groups settled and 24 one-digit groups looked at on crops; the doubtful groups of G3-G5 not.
 - [x] siblings (20 Dec 2026): files 0081 and 0083-0094 transcribed twice, settled, decoded and counted (section of that date).
@@ -786,9 +787,11 @@ G3-G5: the 23 doubtful groups left open on 20 Dec 2026 are superseded by the set
 ## Transcription doubts
 
 The eight papers (21 Dec 2026): 67 groups corrected after blind looks, then 221 more after the third reading (`transcriptions/third/THIRD_CALLS.tsv`, which also lists the 111 differences where the value in use was kept), each with its rule and grade in `reading/NUMBERS_papers.tsv`; every
-  slip in `reading/CHECKS_papers.tsv`; places and calls in `transcriptions/papers_clear/settle/`. Clear text: *juste* or *jusste*
-  (0081L), the initials on 0108L and the words blotted out in the heading of 0109R stay open (`{A|B}`, `[?]` in
-  `transcriptions/papers_clear/settled/`).
+  slip in `reading/CHECKS_papers.tsv`; places and calls in `transcriptions/papers_clear/settle/`. Three places in the clear text stay open, below.
+
+- 0081L, clear column, line 3 {juste|jusste} - read: juste; checked: image, transcription (clear words, so no decode bears on it); a third look saw a double s, *jusste*, likely (`settle/CALLS_B1.tsv`, P034); the sense is the same.
+- 0108L, the initials that sign the letter {AM|ECM} - read: open; checked: image, transcription (clear, no decode); built like the initials on 0045L, with more strokes than A and M, but the letters before the M cannot be parted (P066).
+- 0109R, heading, after "Copie d'une lettre", three words blotted out - read: open; checked: image, transcription (clear, no decode); illegible under the ink.
 
 Every doubtful group is kept as `{a|b}` (both readings) in `transcriptions/*_settled.tsv` and decodes as `?` in
   `decode/`; 65 in N1 0060L-0062R and 57 in G3-G5 were merged by the frozen rule and not settled on crops; those of
@@ -822,8 +825,10 @@ The other doubtful groups of N1 stay as `{a|b}` unless the blind settler of rule
 
 ## Files
 
+- `replay.py` (with `replay.json`, `replay.tsv`): the key applied by machine to every counted paper, for `docs/_replay.py kirchmann1717 --check`. It shows that every difference between the key and the filed readings is marked. Its "exact" (2,079 of 2,544 words) is not our count: 87 of those are words we mark as not the key's own. The count by the key alone stays 2,045 of 2,529, which `scripts/papers_count.py`, `new_count.py` and `g_count.py` make.
+- `COPIES.tsv`: the 91 exact copies counted at the review, each with the file it equals, and one more pair found since (`decode/0062L_final.txt`, equal to an older file). 23 were removed on 22 Dec 2026, 69 stay because a count script opens them, a time-stamped manifest names them, or (two files) for the reason given there.
 - `transcriptions/g_2026-12-22/` (G1, G2, G4, G5: H's numbers and clear words, K's clear words, settled files, stamps), `reading/g_readings.tsv`, `reading/CHECKS_g.tsv`, `reading/COUNT_g.txt`, `decode/g/`, `READING_g_words.md`, `scripts/g_count.py`; `letters/G1.md`, `G2.md`, `G4.md`, `G5.md`, `M1.md` to `M4.md` with `_en.md`.
-- `transcriptions/new_2026-12-22/` (M1-M4: readers A and H, rules, looks, settled files, stamps; the stopped lead's verdicts kept as `lead_verdicts_not_used/`), `reading/new_readings.tsv`, `reading/new_runs.tsv`, `reading/CHECKS_new.tsv`, `reading/COUNT_new.txt`, `decode/new/`, `READING_new_words.md`, `scripts/new_count.py`.
+- `transcriptions/new_2026-12-22/` (M1-M4: readers A and H, rules, looks, settled files, stamps), `reading/new_readings.tsv`, `reading/new_runs.tsv`, `reading/CHECKS_new.tsv`, `reading/COUNT_new.txt`, `decode/new/`, `READING_new_words.md`, `scripts/new_count.py`.
 - `README.md` (the contributor's account); `letters/` (the nine papers whole, French and `_en.md` English);
   `READING_papers_words.md` (every cipher word with its class); `transcriptions/third/` (the third blind reading). `READING_0059R.md`, `READING_0059R-0062R.md` (N1, 9 Dec 2026, with elisions).
 - Superseded on 21 Dec 2026 and kept as the record of the earlier counts: `N1_LETTER.md`, `N1_LETTER_en.md`,

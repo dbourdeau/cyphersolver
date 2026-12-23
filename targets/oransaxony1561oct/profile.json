@@ -1,0 +1,285 @@
+{
+ "schema_version": 1,
+ "target": "oransaxony1561oct",
+ "title": "William of Orange to August of Saxony, Breda, 24 October 1561: cipher passage on a reported marriage of the Prince of Spain and Vendôme's claim to Navarre, key recovered from the cipher text alone",
+ "documents": [
+  {
+   "id": "53",
+   "read": "read",
+   "shelfmark": "Dresden, Saechsisches Hauptstaatsarchiv, Geheimer Rat (Geheimes Archiv), Loc. 9941/3 (Printzen), f. 266r-v; WVO letter 53",
+   "date": "24 October 1561",
+   "year": 1561,
+   "country": "Orange-Nassau",
+   "route": "William of Orange (Breda) -> August, Elector of Saxony (Dresden)",
+   "language": "German",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate collection"
+    ],
+    "source": "No decipherment on the letter and none named by WVO. WVO's summary 'Berichten over Spanje en Frankrijk' reflects the cipher only (the clear text names neither), so an earlier reading very probably exists; not seen and not used. The 20th-century copy in the Collectie Japikse (The Hague) is the likely source (inference)."
+   },
+   "length": {
+    "tokens": 364,
+    "distinct": 23,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "WVO (Huygens Instituut) scan of the Dresden original, pages 1-2",
+    "image_quality": "fair",
+    "notes": "Reader E's blind AI copy and the first reader's copy (not blind to the sense); 14 places settled on the enlarged image before solving; one sign after 'werd' left open (probably e). Token count excludes points and gaps; the open sign is counted."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Simple substitution of German letters by figures and letter-like signs, two or perhaps three signs for s, w written as two u-signs; no code signs.",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 22,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "partial",
+  "doubled_letters": "written twice",
+  "sibling_key": "None known. The shapes are those of the key of WVO 57/58/74 (1561-1562; WVO 57 is solved in issue #3182) with other values.",
+  "notes": "Two, perhaps three, signs for s (tall lambda; short lambda and wedge, which may be one shape)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Probably exists, not seen: WVO's summary of the letter ('Berichten over Spanje en Frankrijk') reflects only the cipher, so its maker or their source knew the sense. Likely source the Collectie Japikse copy (The Hague, 20th century), by inference. N. Japikse, Correspondentie van Willem den Eerste I (1934) not seen; WVO does not cite it for 53. Our reading is independent of it.",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and its rules. AI agents transcribed, recovered the key, decoded, counted and wrote. No person has checked the transcription, reading or translation.",
+  "tools": [
+   "verification/solver/solve.py",
+   "verification/solver/lm_de.py",
+   "decode.py",
+   "count_words.py",
+   "replay.py",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "Claude Opus 5.5",
+   "Claude Opus 5.6"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "Blind AI copy (reader E) and the first reader's copy (not blind to the sense) of the 13 cipher lines (364 signs); 14 places settled on the enlarged image and the copy frozen before solving; one sign left open.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "hypothesis",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The key of WVO 57/74 (same shapes) applied to 53: nonsense. 53 has a key of its own.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction",
+    "contextual inference"
+   ],
+   "what": "The first reader (an AI agent) read the passage by hand from its own copy, with a table of its own (verification/first_reader/).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Positive control: a planted 364-letter German text with homophones for e and n, held out of the 4-gram model, recovered at 99.2% of letters (verification/solver/solve_plant.txt).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "A second agent, which had read the first reader's German text but not its table, solved the frozen copy from 16 random starts with German letter 4-grams from Groen van Prinsterer I: the best key (-2.455 a sign, reached by several starts) reads German throughout and agrees with the first reader's table on every value.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Negative control: the same signs shuffled, seeds 1-5: with 8 starts each -4.66 to -4.83 a sign, with 16 starts each best -4.659 to -4.834; no German (verification/solver/solve_shuf*.txt).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "The frozen solver (16 starts) on reader E's blind copy as it stood before settling: the same key and German (-2.405 a sign); all 22 shared sign names get the same value; E's one-off shapes 7c and y get stray values. The reading depends neither on the first reader's copy nor on the settling (verification/solver/solve_E_unsettled16.txt).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "66 of 68 cipher words by the key; two holes (geschre[i], werd[e]). 'zw regieren' read as zw = zu, the clerk's spelling in the clear text.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Check by an agent that had not solved 53 (fresh reader, not blind to the gist, blind to the key and the transcription): own copy of the same 364 signs (two doubtful places, no contradiction); own solver (iterated local search, 4-grams from Groen IV and the Supplement) gives the same 21 values in 15 of 16 starts (-1.818 a sign; next solution -3.292, nonsense; six shuffles -3.345 to -3.454; plant 100%); 66 of 68 confirmed (verification/second_check/).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 342 tokens, 23 types, de-1500s order 4: reading -2.008 per letter; random keys -6.573 (z 7.3); key annealed onto shuffled ciphertext best -3.842 (mean -3.916, z 27.4); annealer on the real text -2.008. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "literature search",
+   "what": "The clear text of the letter names neither Spain nor France, but WVO's summary does: an earlier reading of the cipher very probably exists (likely the Collectie Japikse copy, not seen). Japikse's printed Correspondentie I (1934) not seen.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-22",
+   "model": "de-1500s",
+   "file": "validation.tsv",
+   "tokens": 342,
+   "types": 23,
+   "tokens_per_type": 14.87,
+   "score": -2.008,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.573,
+     "sd": 0.621,
+     "max": -4.943,
+     "z": 7.3,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.916,
+     "sd": 0.07,
+     "max": -3.842,
+     "z": 27.4,
+     "p": 0.1429
+    }
+   },
+   "power": -2.008,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.008; polyphony 0.0; 13 unread tokens left out; annealer on the real text from random keys reached -2.008"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "No key or decipherment of the time is known. The first reader (a Claude Opus 5.6 agent) read the passage by hand; a Claude Opus 5.5 agent, which had read that German text but not its table, then recovered the key with a simulated-annealing solver scored by German 4-grams from Groen van Prinsterer I. The same frozen solver gives the same key on reader E's blind copy before settling. An agent that had solved nothing then checked it: its own copy (blind to key and transcription, not to the gist) and its own solver on another corpus give the same 364 signs, the same values and 66 of 68 words. Controls: a planted text of the same length recovered at 99.2%; shuffled signs give no German (verification/solver/).",
+  "key_evidence": "No outside key material exists. Within the text: every sign gives known German words in every place. The checker's margins: 9 = f (2 places) is the weakest (5.3 units, resting on the sense of Franckreich and furgang), then pi = p (2 places, 15.0) and 8 = b (5 places, 20.3); all others 23 or more. Three solvers agree: the frozen solver on the settled copy and on reader E's unsettled blind copy, and the checker's own solver on its own copy with a different corpus (the next solution there is nonsense). WVO's summary (Spain, then France) agrees with the content from outside.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.971,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "66 of 68 cipher words, count_words.py (COUNTS.json).",
+  "verification": [
+   "independent verification",
+   "matched control",
+   "statistical test",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "geschrei (f. 266r line 7): the last sign is the t-sign",
+    "blocker": "needs-physical-access",
+    "detail": "Both copies see the bar; the original or a better image would show whether it is a pen stroke."
+   },
+   {
+    "item": "werde (f. 266v line 2): the sign after 'werd' is probably e, not certain",
+    "blocker": "needs-physical-access",
+    "detail": "A flagged stroke like the page's 1, with ascenders of the line below running into it; the original would show it."
+   }
+  ],
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "Andrew Beling, with AI agents: transcription, key recovered from the cipher alone, reading, translation and count",
+    "date": "2026-12-22"
+   }
+  ],
+  "texts": [
+   {
+    "reading_review": {"grade": "A", "by": "PR review of #3236 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read as sentences: coherent Early New High German throughout, two marked holes."},
+    "doc": "53",
+    "label": "William of Orange to August of Saxony, Breda, 24 October 1561, cipher passage (f. 266r-v)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 0.971,
+    "cipher_words": 68,
+    "holes": 2,
+    "summary": "Orange reports that the Prince of Spain is to marry his father's sister and come to govern the Netherlands, and that the Duke of Vendome is said to want Navarre back, which Orange doubts with the King of France so young.",
+    "note": "Two holes: geschre[i] (cipher t) and werd[e] (sign probably e, not certain)."
+   }
+  ]
+ }
+}
