@@ -72,15 +72,25 @@ Frozen before any group of images 71-274 was decoded (`FROZEN_TEST.md`, sha256 a
 - An independent agent copied T057, T059, T061 and T062 blind (476 groups, no difference) and looked up every group of T059 and T062 on the page images (no wrong lookup); its fixes are applied.
 
 ## Transcription doubts
-- Groups with a figure lost in a punch hole or unprinted are open, unless the run makes the figure certain in kind (a two-letter group: _4868 = 24868 ON in THURSTON, _5731 = 25731 CH in CHAMBERY, _1605 = 21605 OA in OAKGROVD; _8524 in T060 from the twin cable T061): these are context, starred.
-- 47 groups are corrected by us, each named in the notes of its telegram and in `groups.tsv` (class `ours`): a neighbouring entry or one figure off. An independent check looked at all 47 on the image: in 46 the tape, typed copy or handwritten sheet has the figures as we copied them, so the slip is in the telegram as sent, received or drafted. One is undecided: T158, image 211R, 68324, whose second figure is written over (8, 9 or 2; if 2, it is 62324 Evacuación as sent). The 1937 reader ringed 73112 in T057 and pencilled a 4 above 84611 in T159.
-- T176: the group copied 88820 is rewritten on the sheet, a 5 and a 3 over the first two figures: 53820 Desconcertar ("noticias desconcertantes"), seen by two agents.
-- Overtyped or retouched figures on the typed copies are listed in the notes of each telegram; letter groups typed over with X and struck groups are not counted.
+- groups with a figure lost in a punch hole or unprinted (marked `_` in `groups.tsv`) - read: open, unless the run makes the figure certain in kind (a two-letter group: _4868 = 24868 ON in THURSTON, _5731 = 25731 CH in CHAMBERY, _1605 = 21605 OA in OAKGROVD; _8524 in T060 from the twin cable T061); checked: image, decode, transcription; those are context, starred, and not counted.
+- the 47 groups corrected by us (named in the notes of each telegram and in `groups.tsv`, class `ours`) - read: a neighbouring entry, or one figure off; checked: image, decode, transcription; an independent check looked at all 47 on the image: in 46 the tape, typed copy or handwritten sheet has the figures as we copied them, so the slip is in the telegram as sent, received or drafted. The 1937 reader ringed 73112 in T057 and pencilled a 4 above 84611 in T159.
+- 68324 (T158, image 211R; one of the 47) - read: 68324; checked: image, decode, transcription; the second figure is written over (8, 9 or 2; if 2, it is 62324 Evacuación as sent); undecided.
+- 88820 (T176) - read: 53820 Desconcertar ("noticias desconcertantes"); checked: image, decode, transcription; a 5 and a 3 are written over the first two figures, seen by two agents.
+- overtyped or retouched figures on the typed copies - read: as listed in the notes of each telegram; checked: image, decode, transcription; letter groups typed over with X and struck groups are not counted.
 
 ## Remaining gaps
-- **Six dictionary pages are not in the scan:** 474 and 476 (Condigno to Congregación), 684 and 686 (Homicida to Hotel), 892 and 893 (Salvo to Seca), where the alphabet breaks. Their words are open or context (13 groups open). Blocker: those pages, or another copy of the same pocket dictionary. The clerk's ink numbers skip elsewhere without a break in the alphabet (481, 648-649, and past 985, the last page): groups on such numbers (16) and groups whose entry runs past the last entry of its page (22) are slips or another use, not missing pages; they are open.
-- **The numbered list of names** is not in the file: list numbers not tested are context ([24] Lizaso, [14] Gamboa, [17] Hacienda, [18] Industria, [26] Marina Civil and others) or holes ([69], [71], [50], [10], [11], [12] and others). Blocker: the list itself.
-- **The second letter alphabet** of February 1937 (CAMPSA, GARCIA, BLIX, LORD REDESDALE ...) is not in the key file; rebuilt from context, starred.
-- Letter groups in an alphabet we cannot read (ZTWCTQEZ, ZTAGKRHD, ZJHTXNDA and others), and a few dictionary words that fit nothing and are left as sent (Risco, Lazo, Gamella, Pocero, Mulato and others, each noted).
-- First sheets missing for T040 and T140.
-- Prior work: Arrien 2014 and the other works listed above not seen.
+650 of the 14,706 code groups are not counted as read: 432 have a value by context only, 47 are corrected by us, 171 are open.
+- **The numbered list of names** is not in the file: 296 groups have a value by context ([24] Lizaso, [14] Gamboa, [17] Hacienda, [18] Industria, [26] Marina Civil and others) and 88 are holes or do not fit the list's form ([69], [71], [50], [10], [11], [12] and others) - blocker: no-key-material; the list itself.
+- **Six dictionary pages are not in the scan:** 474 and 476 (Condigno to Congregación), 684 and 686 (Homicida to Hotel), 892 and 893 (Salvo to Seca), where the alphabet breaks. Their words are open (13 groups) or context - blocker: no-key-material; those pages, or another copy of the same pocket dictionary. The clerk's ink numbers skip elsewhere without a break in the alphabet (481, 648-649, and past 985, the last page).
+- **The second letter alphabet** of February 1937 (CAMPSA, GARCIA, BLIX, LORD REDESDALE ...) is not in the key file; rebuilt from context, starred. A few letter groups are in an alphabet we cannot read (ZTWCTQEZ, ZTAGKRHD, ZJHTXNDA and others) - blocker: no-key-material; the table for these groups.
+- **Slips and lost figures:** the 47 groups we corrected, 16 groups on ink numbers no page carries, 22 whose entry runs past the last entry of its page, and the groups with a figure lost - blocker: needs-physical-access; the forms show them as copied, and only another copy of the telegrams (Bilbao's, say) would settle them; none is in the file.
+
+Context, not reading gaps: the first sheets of T040 and T140 are missing from the file. A few dictionary words fit nothing and are left as sent (Risco, Lazo, Gamella, Pocero, Mulato and others, each noted). Arrien 2014 and the other works listed above were not seen.
+
+## Escalation
+- [x] siblings: the whole file was gone through (images 1-274, 241 telegrams and slips); the fifteen in the second code are in `../lizaso1937b/`.
+- [x] clear-pages: no clear copy of a coded telegram was found; the pencil decipherment on T036 and the pencil corrections of 1937 were used where they are clear.
+- [x] known-keys: the code book itself, sheet 685, the letter strip and the number table of legajo 271-03; the two other books there are photographed only to their first page.
+- [x] print: Hansard, *The Times* and Manning's papers give the substance of several telegrams, none prints one; the works not seen are listed under "Who read this before us".
+- [x] key-rebuild: the list of names rebuilt from the telegrams and tested (test B), 89330 = se (test C), the letter table (test E, then found in the key file).
+- [x] retry: January-April read again with the values of 22 December 2026; all 47 corrected groups looked at again on the image.

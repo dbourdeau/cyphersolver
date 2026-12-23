@@ -28,6 +28,23 @@ Details in [verification/README.md](verification/README.md).
 ## Transcription
 Two agents of the same model read the scan. The second had neither the key nor the first transcription. They agree on all 147 groups, which is also the count written on the form.
 
+## Transcription doubts
+- `44` (L06, seventh letter of *setecientas*) - read: 44; checked: image, decode, transcription; both transcriptions and the maintainers' comparison with the scan have 44 (i), where the sense wants c (43); a slip on the received form
+- `63` (L11, first letter of *posesión*) - read: 63; checked: image, decode, transcription; clear on the form, a everywhere else, where the sense wants p; a slip on the received form
+- `P. 37` (heading) - read: 37, the letter before it not settled; checked: image, decode (the text does not depend on it); the P is a stamp that also stands at the foot of the sheet, and the handwriting under it may be *Nr.* (question put on PR #3260)
+
+## Remaining gaps
+- setecientas, posesión - blocker: no-key-material; one group each is wrong on the received form (44, 63), and the sender's draft is not on the sheet
+- noviembre - blocker: no-key-material; groups 22 and 83 occur only here, so only the sense gives b and r
+
+## Escalation
+- [x] siblings - ANC1-700-T-412 (catalogue 2843) and T-420 (targets/gobernacion1873oct15) compared; this key does not fit T-412, and the key of T-420 does not fit this sheet
+- [n/a] clear-pages - one sheet, with no decipherment on it
+- [x] known-keys - the key of 15 October 1873 (*Clave L. 13*) does not fit (PR #3071)
+- [x] print - no printed text found (catalogue 2845, check of 15 November 2026)
+- [x] key-rebuild - annealing with the guess *correo envio*, then seven values corrected by sense
+- [x] retry - a second transcription agrees on all 147 groups; the slips stay
+
 ## Limits
 - 23 of 26 cipher words need nothing supplied (88 %). That is under 95 %, so the class is `read in part`, although the whole text makes sense.
 - The guess *correo envio* was ours. The language model alone did not prefer the true text.
