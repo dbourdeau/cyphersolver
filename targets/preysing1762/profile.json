@@ -153,7 +153,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "Clear text of the time between the lines of images 15 and 36. None found for image 110. DECODE R8003 (BL Add MS 32270 f. 189) is a numerical key 'Haslang - Preysing'; its image needs an account and was not seen, so whether it is this key is unknown.",
+   "where": "Clear text of the time between the lines of images 15 and 36. None found for image 110. DECODE R8003, Haslang, BL Add MS 32270 f. 189, compared: a different key.",
    "found": "before attempt",
    "used": true
   },
@@ -179,7 +179,7 @@
   {
    "date": "2026-12-23",
    "kind": "literature search",
-   "what": "Repository, pull requests, issues, two web queries: nothing on this correspondence. DECODE public search: Eyck 0 records; Preysing 1 record (R8003, a key, image not public). Printed editions and Cryptiana not searched.",
+   "what": "Repository, pull requests, issues, two web queries: nothing on this correspondence. DECODE public search: Eyck 0 records; Preysing 1 record (R8003, a key, compared: 0 equal values on 175 shared numbers). Printed editions and Cryptiana not searched.",
    "result": "partial"
   },
   {
@@ -270,11 +270,6 @@
     "item": "number 304 (a court or country) and the other 34 numbers without a value",
     "blocker": "workable",
     "detail": "images 35 and 37 of the same volume carry the rest of the letter of February in this cipher; not copied"
-   },
-   {
-    "item": "DECODE R8003, key Haslang - Preysing",
-    "blocker": "not-attempted",
-    "detail": "image behind an account; to be compared with key.tsv"
    },
    {
     "item": "image 119, November 1762, another cipher",

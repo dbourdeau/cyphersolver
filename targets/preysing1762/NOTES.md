@@ -60,7 +60,7 @@ Numbers: two blind copies, 587 numbers each, no line of different length; they a
 
 ## Prior art (23 Dec 2026)
 
-This repository, its pull requests and issues: nothing on Preysing and Eyck. The Bavarian code of 1799 (`cetto1799`) has numbers above 1000 only and is another one. DECODE, public search: nothing for "Eyck"; for "Preysing" one record, **R8003, a numerical key "Haslang - Preysing"** (British Library, Add MS 32270 f. 189). Its image needs an account and we have not seen it, so **we do not know whether it is this key**. Two web queries found no edition. Printed editions, biographies and Cryptiana were not searched.
+This repository, its pull requests and issues: nothing on Preysing and Eyck. The Bavarian code of 1799 (`cetto1799`) has numbers above 1000 only and is another one. DECODE, public search: nothing for "Eyck"; for "Preysing" one record, R8003, a numerical key marked "Haslang, Preysing &c." (British Library, Add MS 32270 f. 189). **DECODE R8003, Haslang, BL Add MS 32270 f. 189, compared: a different key.** That table runs from 1 to 1000, ours to 1136. An agent who had not seen our key copied its entries for our numbers: of the 175 numbers with a value in both, **none has the same value** (0 of 80 for grade A; entries shuffled at random give 0.3 on average). It does not give the clear text of image 119 either. The image was seen through an account and is not reproduced here, nor is the table. Two web queries found no edition. Printed editions, biographies and Cryptiana were not searched.
 
 ## Files
 
