@@ -64,6 +64,68 @@
     "notes": "Tokens from his JSON only (not in the issue body); the project did not open the image. The line division is from his decoded lines."
    },
    "read": "read"
+  },
+  {
+   "id": "R0003590-nov1739",
+   "shelfmark": "Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/24 (R0003590), images 289-294: Höpken and Carlson to the Chancery President, despatch No. 28 (duplicate), cipher passages in Swedish",
+   "date": "Pera (Constantinople), 9/20 November 1739",
+   "year": 1739,
+   "country": "Sweden",
+   "route": "Carl Fredrik von Höpken and Edvard Carlson (Pera) -> the President of the Chancery, Stockholm (catalogue 2245)",
+   "language": "Swedish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of this despatch is known: the cipher runs are bare (no interlinear gloss), and no printed text was found. The clear text around the runs gives the context (Major Sinclair named in clear on image 290).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 2072,
+    "distinct": 23,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_R0003590_nov1739.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Riksarkivet viewer, https://sok.riksarkivet.se/bildvisning/R0003590_00289 to _00294, read at full zoom by Claude for W. L. L. Williams V, 21 Dec 2026; an earlier partial transcription by Google Gemini (531 groups, without the marks) was checked and replaced.",
+    "image_quality": "good",
+    "notes": "The right page of image 292 is cut at the outer edge of the scan: a few groups at the ends of lines 1-4 are lost ([cut]). The clear text between the runs is not copied."
+   },
+   "read": "read in part"
+  },
+  {
+   "id": "R0003590-dec1739",
+   "shelfmark": "Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/24 (R0003590), images 320-325: Höpken and Carlson to the Chancery President, despatch No. 31 (duplicate), in Swedish",
+   "date": "Pera (Constantinople), 20/31 December 1739",
+   "year": 1739,
+   "country": "Sweden",
+   "route": "Carl Fredrik von Höpken and Edvard Carlson (Pera) -> the President of the Chancery, Stockholm",
+   "language": "Swedish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment is known: the groups are bare (no interlinear gloss), and no printed text was found. Words left in clear between the groups give the context.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 3201,
+    "distinct": 22,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_R0003590_dec1739.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Riksarkivet viewer, https://sok.riksarkivet.se/bildvisning/R0003590_00320 to _00325, read by Claude for W. L. L. Williams V, 21 Dec 2026; every line compared with the images a second time by the same reader.",
+    "image_quality": "good",
+    "notes": "Same reader twice, not an independent transcription."
+   },
+   "read": "read in part"
   }
  ],
  "system": {
@@ -74,7 +136,8 @@
   "symbol_kind": "digits",
   "distinct_symbols": 22,
   "diacritics": {
-   "used": false
+   "used": true,
+   "note": "In the Swedish despatches only: a bar over a group doubles the letter; a ring or two dots over 15 (a) and 28 (o) give å, ä, ö."
   },
   "homophones": {
    "used": false
@@ -106,14 +169,15 @@
   "human_role": "Vincent Johansson directed the work with an AI assistant (Antigravity / Gemini) and posted it; the project checked that the key reproduces the decode on the transcriptions, not the transcriptions against the images.",
   "models": [
    "Antigravity / Gemini (Vincent Johansson, issue #2534), key recovery, transcription and readings",
-   "PR review of #2534 by an AI agent for the maintainers (17 Dec 2026)"
+   "PR review of #2534 by an AI agent for the maintainers (17 Dec 2026)",
+   "Anthropic Claude (21 Dec 2026), transcription of R0003590 images 289-294 from the viewer and the Swedish reading, for W. L. L. Williams V; Google Gemini (20 Dec 2026), a first partial transcription (531 groups)"
   ],
   "tools": [
    "Python 3",
    "decode.py"
   ],
   "first_date": "2026-12-16",
-  "last_date": "2026-12-17"
+  "last_date": "2026-12-21"
  },
  "solution": [
   {
@@ -134,6 +198,16 @@
    ],
    "what": "PR review of #2534 and the integration (AI agent, for the maintainers): the 22-value table applied to the 318 tokens of the issue gives clean Latin (ARTICULOS SEQUENTES CONCLUDERE STATUIMUS ART PRIMUS INTER SER ET POTENT REGEM FRIDERICUM ...); his JSON tokens for 288L equal the issue's; all 678 tokens of 293LR decode to his 31 literal lines; the divided Latin equals the decode except at the three scribal slips he names. Not checked: the transcriptions against the images; the Latin against the printed treaty (Sverges Traktater VIII:1; Wenck 1781).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "solver",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "The two-digit key applied to the Swedish cipher runs of the despatch of 9/20 Nov 1739 (R0003590, images 289-294), transcribed from the images by Claude for W. L. L. Williams V. In Swedish the writer adds marks the Latin enclosure does not need: a bar over a group doubles the letter, a ring or two dots over 15 and 28 give å, ä, ö, a C-like sign stands for -lig, and 26 (Q in the Latin) stands for r in two words; these are recorded as recovered from context. Four-digit groups of another code (5432, 6543, 4132) stand in the runs and are left unread.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -143,7 +217,8 @@
   "method_basis": "A 22-value substitution recovered from 996 two-digit groups of two passages by Vincent Johansson (issue #2534). The plaintext, the treaty of December 1739, is printed (Sverges Traktater VIII:1; Wenck 1781) and was available to the contributor's model and to the reviewer, so the reading is not blind; the key is new in the repository. The transcriptions are not checked against the images.",
   "contribution": [
    "transcription",
-   "key recovered"
+   "key recovered",
+   "key extended or corrected"
   ],
   "verification": [
    "historical consistency"
@@ -162,6 +237,13 @@
     "date": "2026-12-16",
     "note": "Recovered the 22-value key from the ciphertext alone and decoded images 288L and 293LR (issue #2534; worked with an AI assistant, Antigravity / Gemini, under his direction, as disclosed). Code, ledger and plates at github.com/OrjanLax345/computational-philology-cryptanalysis.",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/2534"
+   },
+   {
+    "who": "williamsv",
+    "role": "solution",
+    "date": "2026-12-21",
+    "note": "Read the Swedish despatches of 9/20 Nov 1739 (R0003590 images 289-294, catalogue 2245) and 20/31 Dec 1739 (images 320-325) with this key: transcription of 5,300+ groups from the images, the marks (bar = doubled letter; ring and dots = å, ä, ö), the C-like sign = -lig and 26 = r from context; working with Anthropic Claude (transcription, reading) after a first partial pass by Google Gemini.",
+    "source": "this PR"
    }
   ],
   "texts": [
@@ -205,6 +287,34 @@
      "date": "2026-12-17",
      "note": "Read reading_293LR.md as Latin: a full ratification and signature clause in sentences (exchange of ratifications within four months, notice to Russia, the envoys' seal and signature, the exchange against the Turkish copy), matching translation.md; 678 of 678 groups decode with three named scribal slips. Graded B, not A: the tokens are the contributor's and were not checked against the image, and the formula is predictable."
     }
+   },
+   {
+    "doc": "R0003590-nov1739",
+    "label": "Höpken and Carlson, Pera, 9/20 November 1739: the Sinclair murder, the French ambassador, the Reis Effendi, Otter in Basra (images 289-294)",
+    "transcription": "transcription_R0003590_nov1739.txt",
+    "decryption": "decryption_R0003590_nov1739.txt",
+    "reading": "reading_R0003590_nov1739.md",
+    "translation": "translation_R0003590_nov1739.md",
+    "language": "sv",
+    "state": "read in part",
+    "read_share": 0.87,
+    "summary": "The envoys informed the Turks 'in fitting colours' of the murder of Major Sinclair; the French ambassador at the army forbade his suite to mention it; the Turks' resentment turns on the Russian negotiator Cangioni and Colonel Brown; Swedish mistrust is being stirred at the Porte; Bonneval keeps quiet; Johan Otter has gone from Isfahan to Basra for the French East India Company; postscript: the full powers have arrived and are being deciphered.",
+    "cipher_words": 469,
+    "holes": 61
+   },
+   {
+    "doc": "R0003590-dec1739",
+    "label": "Höpken and Carlson, Pera, 20/31 December 1739: the French ambassador's part in the peace (images 320-325)",
+    "transcription": "transcription_R0003590_dec1739.txt",
+    "decryption": "decryption_R0003590_dec1739.txt",
+    "reading": "reading_R0003590_dec1739.md",
+    "translation": "translation_R0003590_dec1739.md",
+    "language": "sv",
+    "state": "read in part",
+    "read_share": 0.928,
+    "summary": "The envoys attack the French ambassador, who mediated the newly ratified peace while acting as plenipotentiary for one side, refute his excuses, hint at the negotiator Cangioni's empty purse, and criticise the frontier and the title 'imperatrice di tutta la parte del nord'.",
+    "cipher_words": 629,
+    "holes": 45
    }
   ],
   "gaps": [
