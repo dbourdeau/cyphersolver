@@ -11,6 +11,7 @@ targets/holbeck1551/second-test-frozen/lecteurs/*.txt whitespace=-trailing-space
 
 # kasuga1904: rule, key, words and score of the 23 December 2026 test stay byte for byte; words.tsv has rows ending in tabs
 targets/kasuga1904/test-frozen/** -text -whitespace
+targets/kasuga1904/test-1899/** -text -whitespace
 targets/kasuga1904/verification/added/*.t* -whitespace
 
 # hashed:start (tools/frozen_attributes.py --write; do not edit by hand)
@@ -557,6 +558,7 @@ targets/kain1915/verification/earlier_plan/* -text
 targets/kaliningrad/contributor_craigvg/heldout/* -text
 targets/kanawha1863/freeze/round2/* -text
 targets/karl12_1706_rehnskiold/verification/* -text
+targets/kasuga1904/test-1899/* -text
 targets/kirchmann1717/* -text
 targets/kirchmann1717/keys/* -text
 targets/kirchmann1717/letters/* -text
