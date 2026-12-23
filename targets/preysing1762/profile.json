@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "preysing1762",
- "title": "Munich to the Bavarian envoy in Paris, 1762 (BayHStA Gesandtschaft Paris 21): two letters deciphered at the time, key rebuilt from them and tested; a passage of 11 September without clear text decoded, not read",
+ "title": "Munich to the Bavarian envoy in Paris, 1762 (BayHStA Gesandtschaft Paris 21): two letters deciphered at the time, key rebuilt from them and tested twice; a passage of 11 September without clear text decoded, not read",
  "documents": [
   {
    "id": "16 Jan",
@@ -72,7 +72,7 @@
     "by": "llm from images",
     "source": "BayHStA image, 4703 pixels wide, saved from a browser; not in this repository",
     "image_quality": "good",
-    "notes": "Two Claude agents, blind to each other: 301 of 302 groups agree. Images 35 and 37, the rest of the letter, were not available at full size."
+    "notes": "Two Claude agents, blind to each other: 301 of 302 groups agree. Images 35 and 37, the rest of the letter, are a document of their own below."
    }
   },
   {
@@ -110,6 +110,42 @@
     "image_quality": "good",
     "notes": "Two Claude agents, blind to each other: all 47 groups agree."
    }
+  },
+  {
+   "id": "26 Feb, first and last pages",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Paris 21, images 35 right and 37 left",
+   "date": "26 Feb 1762",
+   "year": 1762,
+   "country": "Bavaria",
+   "route": "Preysing, Munich -> Eyck, Bavarian envoy, Paris",
+   "places": {
+    "from": "Munich",
+    "to": "Paris"
+   },
+   "language": "French",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Clear text written between the lines at the time.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 209,
+    "distinct": 145,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/26feb_first_last.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, about 4,700 pixels wide, seen in a browser; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other: 206 of 209 groups agree without a doubtful figure; three settled on the image after the test. Clear text copied twice, blind."
+   }
   }
  ],
  "system": {
@@ -123,7 +159,7 @@
    "width": "variable",
    "separation": "dots"
   },
-  "distinct_symbols": 266,
+  "distinct_symbols": 313,
   "diacritics": {
    "used": true,
    "note": "one to four strokes under some numbers; meaning not established"
@@ -133,14 +169,14 @@
   },
   "nomenclator": {
    "present": true,
-   "entries": 227,
+   "entries": 268,
    "kinds": [
     "syllables",
     "word parts",
     "common words",
     "names"
    ],
-   "unread_groups": 35
+   "unread_groups": 41
   },
   "nulls": {
    "present": true,
@@ -148,12 +184,12 @@
   },
   "key_order": "random",
   "word_division": "none",
-  "notes": "distinct_symbols counts doubtful numbers too. entries counts 98 grade A and 129 grade B values of key.tsv. Image 119 (November 1762) is in another cipher with small numbers: transcription only, no key."
+  "notes": "distinct_symbols counts doubtful numbers too. entries counts 131 grade A and 137 grade B values of key.tsv. Image 119 (November 1762) is in another cipher with small numbers: transcription only, no key."
  },
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "Clear text of the time between the lines of images 15 and 36. None found for image 110. DECODE R8003, Haslang, BL Add MS 32270 f. 189, compared: a different key.",
+   "where": "Clear text of the time between the lines of images 15, 35, 36 and 37. None found for image 110. DECODE R8003, Haslang, BL Add MS 32270 f. 189, compared: a different key.",
    "found": "before attempt",
    "used": true
   },
@@ -224,6 +260,26 @@
    ],
    "what": "Passage of 11 September with the final key, two blind readers: the same 26 words of 35 sure in both (20 on grade A values only), one name open.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "The key from images 15, 16 and 36, unchanged, on images 35 and 37 of the February letter, never used before, measured once: 77 of 84 grade A values of two letters or more in place (0.917), best of 5,000 permuted keys 0.393; same bar. Same letter as image 36, other pages.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "technique": [
+    "plaintext matching",
+    "contextual inference"
+   ],
+   "what": "Key extended with images 35 and 37 (131 grade A, 137 grade B values). Two values proposed from the context for 11 September, 249 and 321, are confirmed by the clear text of the time; 134, 889, 1034 and 563 do not occur there. 28 of 35 words sure: still decoded, not read.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -232,16 +288,16 @@
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Values cut from the clear text written between the lines of two letters, tested on one of them kept out, then applied to a passage without clear text.",
   "first_break": "unknown",
-  "key_evidence": "Tested key (verification/cle-test.tsv, letter of 26 February only): 35 of 39 grade A values in place on the letter of 16 January (0.897), best of 5,000 permuted keys 0.564. Freeze local only. key.tsv, used for the reading, adds the second letter and has no test of its own.",
+  "key_evidence": "Tested key (verification/cle-test.tsv, letter of 26 February only): 35 of 39 grade A values in place on the letter of 16 January (0.897), best of 5,000 permuted keys 0.564. Key with both letters (verification/suite-035-037/cle-testee.tsv) on images 35 and 37, not used for it: 77 of 84 (0.917), best permuted key 0.393. Freeze local only. key.tsv adds images 35 and 37 and has no test of its own.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "parts": [{"label": "January and February 1762: deciphered at the time", "records": "images 15-16 and 36", "method": "key recovered based on adjacent plaintext", "extent": "partial", "basis": "Clear text written between the lines in 1762; the key was cut from it. The last six numbers of January have no clear text and are not read."}, {"label": "11 September 1762: decoded, not read", "records": "image 110 right", "method": "key recovered based on adjacent plaintext", "extent": "none", "basis": "No clear text. 20 of 35 words on grade A values, 26 with values seen once in the glossed letters."}],
+  "parts": [{"label": "January and February 1762: deciphered at the time", "records": "images 15-16 and 35-37", "method": "key recovered based on adjacent plaintext", "extent": "partial", "basis": "Clear text written between the lines in 1762; the key was cut from it. The last six numbers of January have no clear text and are not read."}, {"label": "11 September 1762: decoded, not read", "records": "image 110 right", "method": "key recovered based on adjacent plaintext", "extent": "none", "basis": "No clear text. 23 of 35 words on grade A values, 28 with values seen once in the glossed letters."}],
   "codes_open": {
-   "open": 35,
-   "total": 266,
-   "tokens_open": 40
+   "open": 41,
+   "total": 313,
+   "tokens_open": 45
   },
   "verification": [
    "matched control",
@@ -264,9 +320,9 @@
   ],
   "gaps": [
    {
-    "item": "number 304 (a court or country) and the other 34 numbers without a value",
+    "item": "number 304 (a court or country) and the other 40 numbers without a value",
     "blocker": "workable",
-    "detail": "images 35 and 37 of the same volume carry the rest of the letter of February in this cipher; not copied"
+    "detail": "another glossed letter is needed; the rest of the volume was seen on small images only"
    },
    {
     "item": "image 119, November 1762, another cipher",
@@ -289,7 +345,7 @@
     "reading": "reading/11sep.md",
     "translation": "reading/11sep_en.md",
     "state": "decoded, not read",
-    "read_share": 0.571,
+    "read_share": 0.657,
     "summary": "What it costs the envoy to be able to inform Munich well of all that goes on in the cabinets of France and of another power, not read, in relation to the negotiation."
    },
    {
@@ -318,6 +374,19 @@
     "state": "read in part",
     "summary": "Munich denies having made engagements with the King's enemies and suspects France of seeking a pretext to suspend its subsidies. Deciphered at the time.",
     "reading_review": {"grade": "A", "by": "PR review of #3377 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Clear text of the time, not a decipherment of ours. Connected French; the text begins and ends on pages not copied. The English agrees. Image not opened in this review."},
+    "note": "The reading is the clear text of 1762: nothing is deciphered here."
+   },
+   {
+    "doc": "26 Feb, first and last pages",
+    "label": "Preysing to Eyck, 26 Feb 1762, first and last pages: deciphered at the time",
+    "transcription": "transcription/26feb_first_last.txt",
+    "decryption": "decryption/26feb_first_last.txt",
+    "contemporary": "reading/26feb_first_last.md",
+    "language": "fr",
+    "reading": "reading/26feb_first_last.md",
+    "translation": "reading/26feb_first_last_en.md",
+    "state": "read in part",
+    "summary": "Munich explains why it told neither Folard nor Eyck of the renewed treaty with the Palatine court before the signature, fears harm to their credit, and asks to know soon what it may rely on. Deciphered at the time.",
     "note": "The reading is the clear text of 1762: nothing is deciphered here."
    }
   ],
