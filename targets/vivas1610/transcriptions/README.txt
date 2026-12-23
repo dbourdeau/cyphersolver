@@ -1,1 +1,5 @@
 Notation: one group per blank. Modifiers written after the group: ^ = small cross above; ~ = hook/hacek above; _ = cross stroke after the group; # = double cross stroke after the group; ? = cut in the gutter or not read. Long-tailed initial written J (Ja Je Ji Jo Ju Jan); z-like initial written Z (Zel Zal Zen Zil Zi); H, B, T, V, X, I, x, f = single signs. "/" (scribe's stop) kept. Word spacing of the clear leaves is ours; struck-out words omitted; ... = cut in the gutter.
+
+Clear leaves: Vn_clear.txt are the frozen files (see ../FREEZE.txt), with known errors listed in ../ERRATA.md. Use Vn_clear_reread.txt: [ ] = not visible (gutter or torn edge), completed from the sense or the cipher; [...] = not completed.
+Spelling, in both sets: lower case, no punctuation or accents; abbreviations expanded (que, duque, marques, nuestro, para, -miento, vexa for V.Ex.a, magd kept); consonant u written v, long i/J written i or j by the word; the long z-like letter written z or c, not consistently; words separated by us.
+Four spellings regularised in the frozen files are given as on the leaf in the reread ones: cossas, conbiene (twice), doliana (V6), suppe (V8).

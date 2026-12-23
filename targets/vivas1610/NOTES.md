@@ -2,6 +2,8 @@
 
 **Already solved at the time.** Each letter has a clear leaf beside it in the volume, apparently Fuentes's chancery deciphering it. The text is theirs; no new reading is claimed. What this folder adds is the key, tested once on a letter kept aside, and transcriptions.
 
+**Corrected on 23 December 2026, after the test:** five wrong words in the frozen clear text of V8, six words missing at the end of a paragraph of V5, and cut line ends completed without a mark. See `ERRATA.md`; read the clear leaves in `transcriptions/*_clear_reread.txt`. The key does not change. The test was not run again.
+
 ## Documents
 
 Biblioteca Nacional de España, Mss/8695, vol. 1. "PDF" is the page of the library's file; folios are the modern pencil numbers, some hard to read. All 1610, from Turin, signed Don Juan Vivas.
@@ -34,7 +36,7 @@ Homophonic and syllabic, with a nomenclator. 207 values in `key.tsv`:
 
 1. V6, V7 and V8 transcribed with their clear leaves; `learn.py` aligns them (22 hand seeds, then repeated best alignment); the table was then set by hand (`build_key.py`).
 2. Key, scorer and protocol hashed before the pages of V5 were opened by this agent. The cipher side of V5 was transcribed and hashed before its clear leaf was opened (`FREEZE.txt`).
-3. One measure (`MEASURE-V5.txt`): coverage 0.980 (bar 0.90), similarity 0.866 (bar 0.80), best of 200 shuffled keys 0.305 (bar: best + 0.20). **Pass.**
+3. One measure (`MEASURE-V5.txt`): coverage 0.980 (bar 0.90), similarity 0.866 (bar 0.80) against the frozen `V5_clear.txt`, which lacks six words of the leaf (`ERRATA.md`), best of 200 shuffled keys 0.305 (bar: best + 0.20). **Pass.**
 
 Similarity is 1 minus edit distance over the longer length, after the spelling normalisation in `score.py` (u/v/b, i/y/j, h dropped, doubles reduced). The groups lost in the gutter at the ends of lines count against the key.
 
@@ -44,7 +46,7 @@ Nine groups of V5 had no value. Their meaning from the clear leaf is in `key_add
 
 ## Limits
 
-- One AI agent did the transcriptions, the key and the test. There was no second transcription, and no person has checked the signs.
+- One AI agent did the transcriptions, the key and the test. A second AI agent reread the four clear texts and five cipher lines (`ERRATA.md`); the rest of the cipher has one transcription. No person has checked the signs.
 - Hashes stayed on our machine. One trailing space was removed from `learn.py` after the freeze, so its hash differs from `FREEZE.txt`.
 - The ends of lines on versos (V5, V6, V8) are cut in the gutter and marked `?`.
 - In V5 three groups before *tiene perdido el respeto* (51 82 Je, *puede*) are marked in the manuscript as if cancelled; they are transcribed and counted.
