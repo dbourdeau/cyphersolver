@@ -81,16 +81,22 @@
       "score": 1.3344353067639894,
       "notes": "Best shuffle −0.23668786. Width selected using this ciphertext. The model averages over all 874 slots, including the mask. The prior printed circular was located after fitting and reading."
     },
+    "fraction_read": 0.767,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "count_words.py on words.tsv: 99 of the 129 words of the circular printed in 1959 (DVP SSSR III, no. 150) stand exactly in the key output, 30 holes: 27 words with a corrupted letter, the masked slot 773, and two spellings that differ from the print (OFFICIALQNAIA, MEEROVICHU). X, STOP and two damaged marks are excluded. First counted 2026-12-18, checked with the same result on 2026-12-23, both by AI agents. With the two spellings, 101 of 129.",
     "provenance": "contributed",
     "credits": [
       {"who": "bourdeau", "role": "identification", "date": "2026-12-08", "note": "Catalogue vetting identified the Warsaw intercept, its continuation and the signed dispatch.", "source": "https://cyphersolver.com/solve/6700.html"},
       {"who": "ajbeling", "role": "transcription", "date": "2026-12-12", "note": "With AI agents, transcribed and rechecked the full two-leaf Warsaw transmission.", "source": "evidence/groups.tsv"},
-      {"who": "ajbeling", "role": "solution", "date": "2026-12-12", "note": "With AI agents, fitted the provisional order from ciphertext and matched the transmission to the already published circular. The 1959 editors have priority for publication of the text.", "covers": "provisional cipher order for dispatch 6985", "source": "RECOVERY.md"}
+      {"who": "ajbeling", "role": "solution", "date": "2026-12-12", "note": "With AI agents, fitted the provisional order from ciphertext and matched the transmission to the already published circular. The 1959 editors have priority for publication of the text.", "covers": "provisional cipher order for dispatch 6985", "source": "RECOVERY.md"},
+      {"who": "dvp-iii-1959", "role": "prior solution", "date": "1959", "source": "https://dvp.sssr.su/III.pdf", "covers": "the complete text of the circular", "note": "Documents on the Foreign Policy of the USSR, vol. III (Moscow, 1959; ed. G. A. Belov et al.), no. 150, pp. 295-296, prints the complete circular of 25 October 1920. Found after the fit and the frozen projection reading; used to measure the projection."}
     ],
     "gaps": [
-      {"item": "Doubtful wire glyph", "blocker": "workable", "detail": "One overstroked glyph at wire slot 773. The printed circular supports U at output 858. The literal mask is preserved."},
-      {"item": "Relationship of the three dates", "blocker": "workable", "detail": "The print is dated 25 October, the signed Warsaw dispatch 27 October and its radio heading 28 October. The print does not give a 6985 serial and the transmitter’s exact dispatch sequence remains open."},
-      {"item": "Scope of the order", "blocker": "workable", "detail": "The shuffled refits use this transmission. Neither a period key nor key reuse on another telegram has been established."}
+      {"item": "27 words with a corrupted letter", "blocker": "needs-physical-access", "detail": "The faults stand in the Polish intercept copy, the only one known. A cleaner copy would have to come from the Soviet outgoing file or another intercept."},
+      {"item": "Doubtful wire glyph", "blocker": "illegible", "detail": "One overstroked glyph at wire slot 773, inspected on the only known copy. The printed circular supports U at output 858. The literal mask is preserved."},
+      {"item": "Relationship of the three dates", "blocker": "needs-physical-access", "detail": "The print is dated 25 October, the signed Warsaw dispatch 27 October and its radio heading 28 October. The print does not give a 6985 serial and the transmitter’s exact dispatch sequence remains open."},
+      {"item": "Scope of the order", "blocker": "no-key-material", "detail": "The shuffled refits use this transmission. Neither a period key nor key reuse on another telegram has been established."}
     ],
     "texts": [
       {
@@ -101,7 +107,7 @@
         "transcription": "ciphertext.txt",
         "decryption": "decryption.txt",
         "summary": "The circular directs Soviet representatives to publicize diplomatic notes. Chicherin reports allegations involving Latvian leaders, accuses the Entente and recounts an exchange in the Berdichev armistice commission.",
-        "note": "The complete circular is publicly printed. The projected text retains its literal corruptions and the mask. The adapter checks selected examples and the profile carries no reading share."
+        "note": "99 of 129 words exact against the circular printed in 1959, 30 holes (words.tsv, evidence/print-word-match.tsv). The complete text is the 1959 editors', not a reading made here. The projection keeps its literal corruptions and the mask.", "read_share": 0.767, "cipher_words": 129, "holes": 30
       }
     ]
   }

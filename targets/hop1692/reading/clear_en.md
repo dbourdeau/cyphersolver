@@ -1,0 +1,11 @@
+# Hop to the Grand Pensionary, Copenhagen, 15/25 November 1692: English
+
+English of `clear_nl.md`, made by a Claude agent. No person has checked it. [?] = doubtful word.
+
+I do not speak of the subsidies which the King, so I am told, draws from France, to the sum of 250,000 rixdollars a year. For this subsidy is paid neither exactly nor regularly; it is also often spent in France on gallantries that are sent over here, and so only part of it reaches the King's treasury. I therefore trust that by using the orders given me, on promising money and taking over troops, we shall be amply able to match what this court now draws from France, especially if[?] the ministers too may find their account in it.
+
+The ministers, as things now stand, find their advantage in three ways. First, by gifts which they receive from France itself. Second, by issuing passports to ships that sail to France under Danish flags, and that must pay more in proportion as they are great smugglers. Third, by the shares in those ships that are given[?] to them free, so as to have their support and protection. If they were to be disposed to leave France and to side with us, this advantage would have to be made good, the more so because some of those ministers have not much of their own and yet live in great style.
+
+To make them a present I have been authorised by His Majesty, with Your Honour's approval [the page seems to have "niet", not; the sense asks for "met", with], to spend up to ten or fifteen thousand rixdollars, once. But those who know them well think that this is not enough, and that to win them over[?] we shall have to promise them a yearly pension. This yearly pension, they say, need not be large, and only for two or three persons; by giving it we should have to give the King that much less, so that the money to be spent by us would come to the same, and our aim would be the better reached.
+
+I have thought that I ought to inform Your Honour of this, and to leave it to your consideration whether it would not be useful to authorise me somewhat more amply to act in this as the case requires, and as shall be most useful, provided I do not exceed the sum for which I am already authorised, unless I am mistaken; and if I should have misunderstood this, may it please Your Honour to inform me.

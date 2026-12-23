@@ -9,7 +9,7 @@
     "gustavfagerlind-bump"
    ],
    "url": "https://www.gc6.se/analys/",
-   "note": "Corrected five codes of the Fersen key of 1677 from other letters of 1676-77 with a decipherment of the time (fersen1677, issue #3202, 22 Dec 2026). Issue #3100 (22 Dec 2026): solution of four cipher letters of Louis of Nassau to William of Orange, 1573-1574 (WVO 4610, 4611, 4612, 4616; catalogue 11562, nassau1574), with name values from Groen van Prinsterer's printed text and the syllable table of WVO 4612; worked with an AI model. Credited as he asks: Gustav Fagerlind, https://www.gc6.se/analys/."
+   "note": "Corrected five codes of the Fersen key of 1677 from other letters of 1676-77 with a decipherment of the time (fersen1677, issue #3202, 22 Dec 2026). Issue #3100 (22 Dec 2026): solution of four cipher letters of Louis of Nassau to William of Orange, 1573-1574 (WVO 4610, 4611, 4612, 4616; catalogue 11562, nassau1574), with name values from Groen van Prinsterer's printed text and the syllable table of WVO 4612; worked with an AI model. Credited as he asks: Gustav Fagerlind, https://www.gc6.se/analys/. Issue #3096 (20-23 Dec 2026), with Claude: four key values of the Beylon letters from the alphabetical key F 474 image 22, one transcription error and ten one-digit slips read on the Alvin images (beylon1769). Issue #3181 (22 Dec 2026): read William of Orange's cipher postscript of 16 Sept 1564 (oransaxony1564) from the scan before seeing the published solution, same text, with three corrections to the sign table."
   },
   {
    "id": "shobrook",
@@ -1602,6 +1602,16 @@
    ]
   },
   {
+   "id": "montalvo",
+   "name": "Bernardo Montalvo",
+   "kind": "person",
+   "github": [
+    "0xmontalvo"
+   ],
+   "url": "https://doi.org/10.5281/zenodo.25546104",
+   "note": "Issue #3246 (22 Dec 2026): read Gerónimo Treviño's telegram of 10 June 1878 (trevino1878) independently, with the same key as PR #3213; worked with an AI model."
+  },
+  {
    "id": "ajbeling",
    "name": "Andrew Beling",
    "bio": "Code work on American diplomatic letters (Jefferson's Code No. 16 rebuilt, Morris's 1814-15 letters) and Florentine dispatches; vetting of leads; works with AI agents.",
@@ -2602,6 +2612,13 @@
    "kind": "historical",
    "url": "https://dvp.sssr.su/II.pdf",
    "note": "The Moscow edition prints part of Chicherin’s telegram of 14 February 1920 to Litvinov and related diplomatic notes and agreements."
+  },
+  {
+   "id": "dvp-iii-1959",
+   "name": "Editors of Документы внешней политики СССР, vol. III (1959)",
+   "kind": "historical",
+   "url": "https://dvp.sssr.su/III.pdf",
+   "note": "The Moscow edition (ed. G. A. Belov et al.) prints Chicherin's circular of 25 October 1920 to all Soviet representatives abroad (no. 150, pp. 295-296), the text of Warsaw radiogram 6985."
   },
   {
    "id": "vi-kpss-1969",
@@ -3675,6 +3692,12 @@
   "note": "Printed the 1644 letters to Rupert with cipher groups in Memoirs of Prince Rupert and the Cavaliers (1849), II p. 471 and III pp. 29–30."
  },
  {
+  "id": "michael-webb",
+  "name": "Michael Webb",
+  "kind": "person",
+  "note": "Bodleian Libraries. Transcribed the King's Cipher of MS. Carte 194 ff. 12v-13r (key 118 of the rupert folder) and pointed out the letters in the Carte papers that go with it."
+ },
+ {
   "id": "lois-newby",
   "name": "Lois Newby",
   "kind": "person",
@@ -3709,7 +3732,7 @@
   "kind": "person",
   "github": ["agp1p7"],
   "bio": "Independent blind transcription and solve of castillo1527; also reports a partial reading of Heiligenkreuz Cod. 250 and a Spanish letter of 1497 (held).",
-  "note": "Issue #2302 (14-15 Dec 2026): blind verification of castillo1527, all 36 lines transcribed and solved before opening the target (63-sign inventory, 598 tokens, C# annealing solver with a Castilian 4-gram model, with Gemini); agrees with the published reading and changes no key value. Issues #2308 (partial reading of Heiligenkreuz Cod. 250 fol. 168r, held for crops) and #2460 (ACA Sástago 193, DECODE R10176, held) are not credited. Named 'Hamilton' in #2302 and #2308 and 'Feng-Yi (Hamilton) Wang' in #2460 and #2592: which name to show is asked of him. PR #2661 (18 Dec 2026): seven Mazzini letters to Giovanni Zugni of 1863 (catalogue 11051-11057, mazzini1863zugni): transcription, the key found by a corpus search (Berchet, Il Rimorso, lines 1-20), decode, control and reading (credited, solution). PR #2592 (17 Dec 2026): found that CEHM DLXXIII.2.41.1-41 and 2.41.19-41 carry one report and recovered both tables from the pair (credited, veracruz1914). PR #2588 (17 Dec 2026): 29 more Díaz-Reyes telegrams of 1889-1909 transcribed, 25 decoded with the diaz1886 table, 61 proposed values and draft readings (credited, transcription, diaz1886); the four in other tables became a separate lead. PR #2695 (18 Dec 2026): page-image check of Mazzini's letter to Giuseppe Nathan (catalogue 11062; g01 prints a Roman II in both printings) and its 1870 date; folded into mazzini1870 at his request, credited (verification). He asked on #2695 to be credited as Feng-Yi (Hamilton) Wang. PR #2696 (18-19 Dec 2026): Ernest Rinzi's enciphered journal (UIUC RBML Post-1650 MS 0668, catalogue 10781, rinzi1898): the digits 5, 6 and 7 of Gaffney's key settled from the first page's index, a second numeral set, and 301 cipher words not read before on the eight online leaves (credited, solution). PR #2807 (19 Dec 2026): Maycotte's telegram No. 12 to Obregón of 24 April 1920 (catalogue 5521, maiocotte1920): table rebuilt from No. 83 and its typed plaintext, transcription, decipherment and translation, with Gemini (credited, solution). PR #2799 (19-20 Dec 2026): Kopp's SWET radiogram No. 187 of 5 April 1921 (catalogue 11201, swet1921no187), deciphered with the swet1921 table unchanged, with Gemini (credited, solution). PR #2776 (19-21 Dec 2026): Patiño's official telegram no. 31 from Trinidad, Cuba, 3 January 1866 (catalogue 5303, patino1866): transcription and the homophonic letter table recovered from the 99 figures alone, with Gemini (credited, solution). PR #2777 (19-21 Dec 2026): runes on a postcard of Sassnitz, about 1900 (catalogue 10664, sassnitz1900): full-size scans found, the 32 runes transcribed and matched to Rosander's Swedish runic row of 1882, with Gemini (credited, solution). PR #2782 (19-21 Dec 2026): Ernesto Madero's Western Union telegram to Limantour of 1 October 1911 (catalogue 10757, ernestomadero1911): tape transcribed and paired with the contemporary decipherment 19.89, date and sender corrected, Caesar signature decoded, with Gemini (credited, transcription). PR #2860 (20-21 Dec 2026): José Mina's report to R. W. Greer of 16 January 1922 (catalogue 10742, mina1922): 15 runs transcribed, homophonic table recovered from the ciphertext, reading and translation, with Gemini (credited, solution). PRs #2670 and #2774 (18-21 Dec 2026): Bernardo Reyes's four coded messages to Porfirio Díaz of 10-27 Nov 1885 (catalogue 1446 and 10747, reyes1885): transcriptions, the 1885 table rebuilt from eleven translated sibling sheets, the 1885/1886 shift rule, reading and translation, 71 of 98 cipher words, with Gemini and Claude (credited, solution). Round of 21-22 Dec 2026, all with Gemini: PR #2796, the alphanumeric cipher postcard to Maria Walter, Memmingen, 7 April 1918 (catalogue 5457, memmingen1918_walter), read before by Eugen Antal (HCPortal AI register 2166, 10 Dec 2026; found on 22 Dec, not used), transcription, replay and control, and the key recovered again independently, 28 of 30 words (credited, transcription); PR #2980, the P. 37. B. notice in Le Figaro of 26 April 1883 (catalogue 5794, figaro1883apr26), key recovered from the ciphertext, 4 of 7 words (credited, solution); PRs #2968, #2971, #2973 and #2984, Le Figaro notices read before by Reinhard and Daniel Navarro Leiva (figaro1893mi, figaro1889y7, figaro1898shifted, figaro1891oct30), transcriptions, replays and controls (credited, transcription); PRs #2966 and #2972, comparison notices in figaro1887polyphone and figaro1894no25 (transcriptions and controls)."
+  "note": "Issue #2302 (14-15 Dec 2026): blind verification of castillo1527, all 36 lines transcribed and solved before opening the target (63-sign inventory, 598 tokens, C# annealing solver with a Castilian 4-gram model, with Gemini); agrees with the published reading and changes no key value. Issues #2308 (partial reading of Heiligenkreuz Cod. 250 fol. 168r, held for crops) and #2460 (ACA Sástago 193, DECODE R10176, held) are not credited. Named 'Hamilton' in #2302 and #2308 and 'Feng-Yi (Hamilton) Wang' in #2460 and #2592: which name to show is asked of him. PR #2661 (18 Dec 2026): seven Mazzini letters to Giovanni Zugni of 1863 (catalogue 11051-11057, mazzini1863zugni): transcription, the key found by a corpus search (Berchet, Il Rimorso, lines 1-20), decode, control and reading (credited, solution). PR #2592 (17 Dec 2026): found that CEHM DLXXIII.2.41.1-41 and 2.41.19-41 carry one report and recovered both tables from the pair (credited, veracruz1914). PR #2588 (17 Dec 2026): 29 more Díaz-Reyes telegrams of 1889-1909 transcribed, 25 decoded with the diaz1886 table, 61 proposed values and draft readings (credited, transcription, diaz1886); the four in other tables became a separate lead. PR #2695 (18 Dec 2026): page-image check of Mazzini's letter to Giuseppe Nathan (catalogue 11062; g01 prints a Roman II in both printings) and its 1870 date; folded into mazzini1870 at his request, credited (verification). He asked on #2695 to be credited as Feng-Yi (Hamilton) Wang. PR #2696 (18-19 Dec 2026): Ernest Rinzi's enciphered journal (UIUC RBML Post-1650 MS 0668, catalogue 10781, rinzi1898): the digits 5, 6 and 7 of Gaffney's key settled from the first page's index, a second numeral set, and 301 cipher words not read before on the eight online leaves (credited, solution). PR #2807 (19 Dec 2026): Maycotte's telegram No. 12 to Obregón of 24 April 1920 (catalogue 5521, maiocotte1920): table rebuilt from No. 83 and its typed plaintext, transcription, decipherment and translation, with Gemini (credited, solution). PR #2799 (19-20 Dec 2026): Kopp's SWET radiogram No. 187 of 5 April 1921 (catalogue 11201, swet1921no187), deciphered with the swet1921 table unchanged, with Gemini (credited, solution). PR #2776 (19-21 Dec 2026): Patiño's official telegram no. 31 from Trinidad, Cuba, 3 January 1866 (catalogue 5303, patino1866): transcription and the homophonic letter table recovered from the 99 figures alone, with Gemini (credited, solution). PR #2777 (19-21 Dec 2026): runes on a postcard of Sassnitz, about 1900 (catalogue 10664, sassnitz1900): full-size scans found, the 32 runes transcribed and matched to Rosander's Swedish runic row of 1882, with Gemini (credited, solution). PR #2782 (19-21 Dec 2026): Ernesto Madero's Western Union telegram to Limantour of 1 October 1911 (catalogue 10757, ernestomadero1911): tape transcribed and paired with the contemporary decipherment 19.89, date and sender corrected, Caesar signature decoded, with Gemini (credited, transcription). PR #2860 (20-21 Dec 2026): José Mina's report to R. W. Greer of 16 January 1922 (catalogue 10742, mina1922): 15 runs transcribed, homophonic table recovered from the ciphertext, reading and translation, with Gemini (credited, solution). PRs #2670 and #2774 (18-21 Dec 2026): Bernardo Reyes's four coded messages to Porfirio Díaz of 10-27 Nov 1885 (catalogue 1446 and 10747, reyes1885): transcriptions, the 1885 table rebuilt from eleven translated sibling sheets, the 1885/1886 shift rule, reading and translation, 71 of 98 cipher words, with Gemini and Claude (credited, solution). Round of 21-22 Dec 2026, all with Gemini: PR #2796, the alphanumeric cipher postcard to Maria Walter, Memmingen, 7 April 1918 (catalogue 5457, memmingen1918_walter), read before by Eugen Antal (HCPortal AI register 2166, 10 Dec 2026; found on 22 Dec, not used), transcription, replay and control, and the key recovered again independently, 28 of 30 words (credited, transcription); PR #2980, the P. 37. B. notice in Le Figaro of 26 April 1883 (catalogue 5794, figaro1883apr26), key recovered from the ciphertext, 4 of 7 words (credited, solution); PRs #2968, #2971, #2973 and #2984, Le Figaro notices read before by Reinhard and Daniel Navarro Leiva (figaro1893mi, figaro1889y7, figaro1898shifted, figaro1891oct30), transcriptions, replays and controls (credited, transcription); PRs #2966 and #2972, comparison notices in figaro1887polyphone and figaro1894no25 (transcriptions and controls). Round of 23 Dec 2026, all with Gemini: PR #3351, Chicherin to Litvinov nos. 563 and 576, 7 and 8 March 1920 (catalogue 10632 and 10633, chicherin1920no563, chicherin1920no576), column orders recovered from the ciphertext, 97 of 164 and 109 of 185 words (credited, solution); PR #3356, Burja radiogram 196, February 1921 (catalogue 11174, burja1921no196), read with the known Burja key, 151 of 197 words."
  }
 ,
  {
@@ -3931,19 +3954,6 @@
   "note": "Issue #2902 and PR #2947 (16-21 Dec 2026), working as HDecode with AI models (Claude Opus 5.5, OpenAI GPT-6.3 Astra and Codex, DeepSeek V4.1 and GLM 5.3 in GitHub Copilot): new transcriptions, new sign values and a fuller reading of Pandolfini's cipher letters MAP LXXII 307, 309, 310, 311 and 322 (pandolfini1514, key v7), with hand drawings of disputed signs. Issue #3035 (22 Dec 2026): key recovered from the ciphertext, transcription, reading and translation of Thököly's letter of 12 October 1682 (thokoly1682, part of catalogue 1230), with Claude Code. Credited as asked: Attila Kormos (aiasz), https://aiasz.hu/history/ and, for thokoly1682, https://aiasz.hu/thokoly-1682/. Texts CC BY 4.0."
  },
  {
-  "id": "gustavfagerlind",
-  "name": "gustavfagerlind-bump",
-  "kind": "person",
-  "url": "https://github.com/gustavfagerlind-bump",
-  "github": [
-   "gustavfagerlind-bump"
-  ],
-  "aliases": [
-   "gustavfagerlind-bump"
-  ],
-  "note": "Issue #3181 (22 Dec 2026): read the scan of William of Orange's cipher postscript of 16 Sept 1564 (WVO 126, oransaxony1564) before seeing the published solution, same text, and gave three corrections to the sign table; works with Claude."
- },
- {
   "id": "neidhardt",
   "name": "Werner Neidhardt (HfV)",
   "kind": "person",
@@ -3955,6 +3965,14 @@
   "kind": "historical",
   "url": "https://archive.org/details/10020918bsb",
   "note": "Leben und Thaten des Fürsten Georg Friedrich von Waldeck, vol. I (Arolsen, 1867), pp. 380-383: prints in clear the report of the Vienna conference of 15 February 1675 (heemskerck1675)."
+ },
+ {
+  "id": "noailles-1867",
+  "name": "Marquis de Noailles (1867)",
+  "bio": "Marquis de Noailles, Henri de Valois et la Pologne en 1572 (Paris, 1867): printed Jean Bazin's cipher letter of 15 September 1573 in clear.",
+  "kind": "historical",
+  "url": "https://archive.org/details/henridevaloisetl03noaiuoft",
+  "note": "Henri de Valois et la Pologne en 1572, t. III (Paris, 1867), pp. 475-484 (bazin1573, pp. 191-198 of the manuscript)."
  }
 ]
 }

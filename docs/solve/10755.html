@@ -90,10 +90,11 @@ THE CIPHER
     - CEHM catalogue: https://www.cehm.org.mx/Buscador/FichaBasica/71141?Tipo=A
 
 WHAT IS KNOWN
-  Status: The visible groups include “55-47-13” (tentative transcription). No aligned decipher on the inspected images. CEHM flags coded material. Its synopsis gives no continuous translation. No published reading located for DLI-1.35.16992.
+  Status: The visible groups include “55-47-13” (tentative transcription). No aligned decipher on the inspected images. CEHM flags coded material. Its synopsis gives no continuous translation. No published reading located for DLI-1.35.16992. Attempted 22 Dec 2026 (PR #3337): targets/reyes1901, transcribed twice; the proposed key fails on DLI-1.35.16992; not read.
   Outcome so far: not yet attempted by the project
   Check first: For the quoted groups, targets/reyes1886/key.tsv gives ?ae, and targets/meza1901/key.tsv gives g??. A question mark means the table lacks that group. Neither comparison establishes a reading of this passage.
   Class C: no key and no deciphered sibling is known, so expect a ciphertext-only attack.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/reyes1901/NOTES.md
   Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/reyes1886/NOTES.md
   Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/meza1901/NOTES.md
 
@@ -101,9 +102,9 @@ STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); targets/reyes1886/NOTES.md (everything
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/reyes1901/NOTES.md (everything
    already tried on this cipher, with the files it used); and lang/README.md (shared language models).
-   Put all your work in targets/reyes1886/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   Put all your work in targets/reyes1901/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
    under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
@@ -144,7 +145,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/reyes1886/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/reyes1901/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+10755&amp;target=catalogue+10755
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -162,10 +163,10 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>What is known</h2>
 
 
-<p><b>Status and prior art.</b> The visible groups include “55-47-13” (tentative transcription). No aligned decipher on the inspected images. CEHM flags coded material. Its synopsis gives no continuous translation. No published reading located for DLI-1.35.16992.</p>
+<p><b>Status and prior art.</b> The visible groups include “55-47-13” (tentative transcription). No aligned decipher on the inspected images. CEHM flags coded material. Its synopsis gives no continuous translation. No published reading located for DLI-1.35.16992. Attempted 22 Dec 2026 (PR #3337): targets/reyes1901, transcribed twice; the proposed key fails on DLI-1.35.16992; not read.</p>
 <p><b>Outcome so far.</b> Not yet attempted by the project.</p>
 <p><b>Check first.</b> For the quoted groups, targets/reyes1886/key.tsv gives ?ae, and targets/meza1901/key.tsv gives g??. A question mark means the table lacks that group. Neither comparison establishes a reading of this passage.</p>
-<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/reyes1886/NOTES.md" rel="noopener">targets/reyes1886/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/reyes1886" rel="noopener">the folder</a>)</li><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/meza1901/NOTES.md" rel="noopener">targets/meza1901/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/meza1901" rel="noopener">the folder</a>)</li></ul>
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/reyes1901/NOTES.md" rel="noopener">targets/reyes1901/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/reyes1901" rel="noopener">the folder</a>)</li><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/reyes1886/NOTES.md" rel="noopener">targets/reyes1886/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/reyes1886" rel="noopener">the folder</a>)</li><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/meza1901/NOTES.md" rel="noopener">targets/meza1901/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/meza1901" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -188,7 +189,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=a82e807c"></script>
+<script src="catalogue-data.js?v=511c9cb9"></script>
 <script src="site.js?v=24d6371d"></script>
 </body>
 </html>

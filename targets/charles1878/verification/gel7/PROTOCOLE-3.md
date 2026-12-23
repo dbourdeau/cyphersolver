@@ -1,0 +1,2 @@
+# Protocole 3 : 9923 (Charles), écrit avant d'ouvrir p. 32-33 et p. 2-3
+Clé : alphabet sur les nombres impairs, tirée de la seule paire f. 5-6 ; 18 et 48 (une fois chacun, à la place de 19 et 49) exclus. held.json (Daniel Bourdeau, 21/12/2026) avait déjà donné 11=a 13=b 15=c 17=d 19=e et la première ligne de la cible. Contrôle : f. 28 (p. 33) haché avant le clair f. 27 (p. 32). Même mesure et même critère que les protocoles 1 et 2. Cible p. 2-3 ouverte ensuite, transcription hachée avant décodage.
