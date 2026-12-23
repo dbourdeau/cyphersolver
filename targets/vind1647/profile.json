@@ -189,9 +189,10 @@
    ],
    "what": "Two new blind copies of the twelve lines by model readers (Claude Opus 5.6, not told the document, language, key or reading), rule hashed before the strips were made: they agree with the folder on 325 and 324 of 326 signs not under review. Two signs changed: hmlu to hmu (dit) and eotpq to ootpq (bogstaffuer; the two readings of 26 Nov 2026 had e). Read words 65 to 67 of 74. broder and alle stay holes: the copies are divided. Run by Claude for Brice Dudout; no person has checked the signs.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-23", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 342 tokens, 23 types, da-modern order 4: reading -3.023 per letter; random keys -7.129 (z 5.5); key annealed onto shuffled ciphertext best -3.932 (mean -4.002, z 16.4); annealer on the real text -3.391. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-23", "model": "da-modern", "file": "validation.tsv", "tokens": 342, "types": 23, "tokens_per_type": 14.87, "score": -3.023, "nulls": {"random keys": {"n": 200, "mean": -7.129, "sd": 0.748, "max": -5.348, "z": 5.5, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.002, "sd": 0.06, "max": -3.932, "z": 16.4, "p": 0.1429}}, "power": -3.391, "verdict": "pass", "notes": "claimed per-occurrence score -3.023; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.391"}, 
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
@@ -203,9 +204,7 @@
   "fraction_read": 0.905,
   "fraction_read_method": "measured",
   "fraction_read_source": "count_words.py over transcription.txt and key.tsv: 67 of 74 cipher words read, 7 holes (each needs a changed or supplied letter, rests on a sign re-read after the solve on the sense alone, or is not understood); 66 of 74 if the first sign of line 12 is e, as in the two readings of 26 Nov 2026.",
-  "verification": [
-   "matched control"
-  ],
+  "verification": ["matched control", "statistical test"],
   "gaps": [
    {
     "item": "line 01, yqfhpq ('broder'), and line 11, xkkp ('alle')",
