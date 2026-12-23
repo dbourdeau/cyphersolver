@@ -230,3 +230,63 @@ before the thumbnails; controls 3/3): the looped B (z) gives *diligenza* (was di
 9 -> 8, unresolved 21 -> 20; sure or probable 95.01% -> 95.24% (801/841, margin 2.05 words), and 95.23% (799/839) with
 our stricter tokenisation, so the line is reached on both counts. Sure words alone: 89.4%. The state is left to the
 maintainer. Files: `dudout/no63_signs_2411_95b.txt`, `dudout/no63_reading_2411_95b.md`. No image is committed (Gallica).
+
+## 23 Dec 2026 - no. 63 f. 115r lines 1-27 transcribed and read; the looped b-sign is two signs (KubaFracek, with Claude)
+
+Work of Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek). Files in
+`verification_kubafracek/`. No human palaeographer has checked it.
+
+**Transcription.** All cipher signs of f. 115r page lines 2-27 (887 signs, Gallica view 119) were written down by shape
+before any transcription, reading or note of this folder was opened; only Lasry's key image, the page list, the fetch
+scripts, the titles of the earlier pull requests and a task note naming the look-alike pairs had been seen. `blind_transcription.txt` has SHA-256
+`831bd32e6ff9062f0882c51c9fab89d28c4b32e2d53d20091c2a143876ffb893`. That it came first rests on our own record. Lines are
+counted on the page: the "line 28" of the earlier notes (*-solverse*) is page line 24, so the open stretch is page lines
+2-23 (750 signs), and lines 24-27 (137 signs) overlap `dudout/`.
+
+**Overlap with `dudout/no63_signs_2411_95b.txt`, page lines 24-27.** 124 of 133 signs agree (nulls left out; his z and s
+counted as one class). Of the nine others, on the image: 4 not Y, U not 1, italic n not p (*de vostra*, not *di*), italic n
+not gamma, one looped f sign twice where he has the other f sign, and an italic n he leaves out (*provisione*). Two are
+blotted and stay open: a V or round u in *difficulta*, and a T written over another sign in *vostra*. Only *de* / *di*
+and the last letter of *provisione* touch the text, and his reading already prints *provisione*.
+
+**Reading.** Key unchanged. 149 cipher words: 139 sure (93.3%), 8 probable, 1 restored, 1 group unread
+(`reading_words.tsv`, `reading_f115r.md` with an English translation). The gaps of `no63_reading.md` close as follows:
+- *l'habia mo[s]tro [...] non si voler* is **l'habiamo trovata non si voler** (we found him unwilling);
+- *dovesi [...] ben risoluta* is **dovesi o fosi ben risoluta** (word cut probable);
+- *da questa [...] exclusion* is **da questa mo exclusion** (probable);
+- before *excluse* the signs give *t u n o l t r a n e*: *oltra ne* is probable, *t u n* is not read;
+- *[?gia]* and *[?et]* are sure; *[?molte]* is written *iolte*.
+Three words are misspelt in the signs themselves (*cipitaneato*, *capinaneani*, *suasiin*).
+
+**Controls.** The letters of the reading fall in chains of dictionary words for 0.925 of their length, against at most
+0.358 for 200 permuted keys and 0.383 for 200 shuffles of the signs (`check.py`, word list `lang/lexicons/it.json.gz`; this
+is not the measure used in `dudout/`, whose corpus was not at hand, and the figures are not comparable).
+
+**Look-alike pairs.** The shapes were labelled before the reading. When the labels are shuffled inside a pair (2,000 times)
+the words score as high in 0 shuffles for pi/n, 0 for pi/square pi, 1 for Y/y, 2 for the ringed T/tau and 27 for T/tau. In no
+word of the list does only the other member of the pair give a dictionary word. So in these lines shape alone separates the
+pairs. For T/tau the test is weak (7 and 4 signs), and it says nothing yet about the later leaves.
+
+**The looped b-sign is two signs.** All places found in nos. 62, 63, 65 and 66 were looked up on the images
+(`two_b_signs.tsv`, 35 places):
+- a small plain B, 12 places, always **rr**: carrica, error, guerra, rimarra, ridurre, Ferrara, errore, arrivo;
+- a large B with a flourish over the top and a tail to the left, 23 places, always **z**.
+The value rr does not rest on sense only: in no. 62 (f. 113r) the plain B stands under the contemporary decipherment "ala
+carrica dil capitaneato". For the 26 places whose value this folder gave before the forms were sorted, form and value agree
+without exception (8 rr, 18 z; 1 in 1,562,275 for a random split of these sizes). The two forms were sorted by us with the
+words known, so this is not a blind test; they are easy to tell apart, and the places are listed for checking. This settles
+the open point "z in no. 63, rr in no. 66": the two had been merged under one alias in `dudout/`. `KEY.md` is not edited.
+
+**What the plain B = rr gives elsewhere in no. 63** (proposed; the earlier files and their word counts are not changed):
+- f. 115v page line 17: *conoscere un [?] c'hano fato* is **conoscerebero l'error c'hano fato**;
+- f. 115v page line 22: *la gue[rra]* is written out, **guerra**: the line ends in a plain B and u, missing in the sign
+  file. The sign was looked for there because the value called for it;
+- f. 116r page line 33: *per tal [?] lo poseva far ricercare* is **per tal carrica lo poseva far ricercare**;
+- f. 123r line 5: *rima{s}a in tuto deserto* is **rimarra in tuto deserto**. The clear *sa* before it then needs no
+  completion: "that plan which will have been made about His Holiness, and which Your Majesty knows, will remain wholly
+  abandoned".
+Also, in *de Spagna* (f. 115v page line 3) the sign is the long-tailed 3 (a), not the z sign.
+
+**State of the gaps above.** "no. 63 f. 115r lines 1-27 read only in part": worked; one group of three letters is left
+(*t u n*, legible, no word) - the signs are clear, so a better image will not help. "the looped b-sign": settled. Of the 25
+groups of the first gap, two are read. `fraction_read` and the state are left to the maintainer.

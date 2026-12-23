@@ -264,7 +264,18 @@
   {"date": "2026-11-24", "kind": "verification", "technique": ["manual reconstruction"], "what": "Second blind sign sheet 2411-95 (dudout/sign_check/): Brice Dudout chose the shape seen for the single pi / italic-n sign of 3 unread groups of no. 63 f. 116r (rule hashed before anything was shown, final SHA-256 19fd37eb...; controls 3/3; Claude built and scored the sheet). All three are the italic n (e): et and e (sure), egli era (probable, word cut by sense). Words: sure 748 -> 750, probable 48 -> 49, unresolved 24 -> 21 of 841; sure or probable 94.6% -> 95.01%, at the line by 0.05 word only (94.99% with a stricter 839-word tokenisation; 89.2% sure only); state left to the maintainer. Rule M not re-run. Images: Gallica, none committed.", "result": "partial"},
   {"date": "2026-11-25", "kind": "verification", "technique": ["manual reconstruction"], "what": "Third blind sign sheet 2411-95b (dudout/sign_check/): Brice Dudout chose the shape seen for 2 single-sign doubts of no. 63 (rule hashed before the thumbnails, SHA-256 b589c88e...; controls 3/3; Claude built and scored the sheet). Looped B (z): diligenza (was diligen[tia], restored); barred looped delta (o): serviva o al tirar (was unread); both sure. Words: sure 750 -> 752, restored 9 -> 8, unresolved 21 -> 20 of 841; sure or probable 95.01% -> 95.24% (801/841, margin 2.05 words), 95.23% (799/839) with the stricter tokenisation; 89.4% sure only; state left to the maintainer. Rule M not re-run. Images: Gallica, none committed.", "result": "partial"},
   {"date": "2026-11-12", "kind": "verification", "technique": ["key matching", "contextual inference"], "what": "Brice Dudout (Claude Opus 5.5): no. 65 cipher runs left open in n65_reading.md (foot of f. 119r, foot of f. 119v, f. 120r) re-read sign by sign on Gallica views 123-124; transcription frozen by SHA-256 before decoding. One pre-registered measure (1904 cipher-sign tokens, matignon1586c3 rule, it-cinquecento): 0.990 vs 0.874 for n65_transcription.md, all 400 controls below (shuffled text max 0.901). Reading: 99.3% of cipher words sure or probable, none unresolved; the looped b-sign reads rr twice and z once here (dudout/README.md).", "result": "partial"},
-  {"date": "2026-11-12", "kind": "verification", "technique": ["statistical test"], "what": "Integration check: measure63.py and measure65.py reproduce 0.919 / 0.990 (shuffled-text controls reach 0.853 / 0.901: the honest margin is against the shuffles); first lines of the sign file decode to Italian; the read bar recounted on words (the README unit): no. 63 stretch 743 sure + 52 probable of 841 = 94.5% (88.4% sure only), under 95%: state decoded, not read -> read in part. Sign files not compared with the images by the project.", "result": "worked"}
+  {"date": "2026-11-12", "kind": "verification", "technique": ["statistical test"], "what": "Integration check: measure63.py and measure65.py reproduce 0.919 / 0.990 (shuffled-text controls reach 0.853 / 0.901: the honest margin is against the shuffles); first lines of the sign file decode to Italian; the read bar recounted on words (the README unit): no. 63 stretch 743 sure + 52 probable of 841 = 94.5% (88.4% sure only), under 95%: state decoded, not read -> read in part. Sign files not compared with the images by the project.", "result": "worked"},
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "technique": [
+    "key matching",
+    "contextual inference",
+    "statistical test"
+   ],
+   "what": "KubaFracek with Claude (Anthropic) through Claude Code: no. 63 f. 115r page lines 2-27 (887 signs) transcribed by shape before the folder's transcriptions and readings were opened (SHA-256 831bd32e..., order on our own record). Lines 24-27 against dudout/: 124 of 133 signs agree. Lines 2-23, key unchanged: 139 of 149 cipher words sure, 8 probable, 1 restored, 1 unread; dictionary-chain coverage 0.925 against at most 0.383 for 400 controls. Shuffled labels inside the look-alike pairs: shape separates pi/n, pi/square pi and Y/y, T/tau only weakly. The looped b-sign is two signs: plain B = rr (12 places, one under the contemporary gloss 'ala carrica' of no. 62) and ornate B = z (23 places); this gives error, guerra, carrica and rimarra in no. 63 (verification_kubafracek/).",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "method": "read with known key",
@@ -315,7 +326,8 @@
     "role": "verification",
     "note": "no. 63 f. 115r (line 28)-116v re-read sign by sign on the images (transcription frozen before decoding, one pre-registered measure 0.919 vs 0.717, 400 controls below) and read in sentences: 97.3% of cipher letters sure or probable by the 95% rule (dudout/); no. 65 gaps (foot of ff. 119r, 119v, f. 120r) re-read the same way, 0.990 vs 0.874, 99.3% of cipher words sure or probable",
     "date": "2026-11-12"
-   }
+   },
+   {"who": "kubafracek", "role": "verification", "note": "no. 63 f. 115r lines 1-27 transcribed from the images before the existing files were opened, and read; the looped b-sign separated into plain B = rr and ornate B = z (verification_kubafracek/)", "date": "2026-12-23"}
   ],
   "key": "recovered",
   "fraction_read_source": "22 Oct 2026, reading audit: only text that builds sentences counts. Estimated from the glyph elements in xml/ (no65.xml 3,888, no66.xml 1,249, no63.xml 3,131) plus about 389 glyphs on f. 123r: no. 65 and f. 123r (about 4,277) read, no. 66's cipher and no. 63 ff. 115-116 do not; about half. The earlier value was 'unknown' (no sign count of read glyphs). 23 Oct 2026 (batch b23): no. 66 now reads; glyphs of documents that read / all from xml/ (no65 3,888 + no66 1,249 + f. 123r ~389 = 5,526 of 8,657 with no63 3,131) = 0.64; no66.xml undercounts no. 66 (f. 121v L21-43 and f. 122r were never in it), so the true share is a little higher.",
