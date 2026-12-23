@@ -1,0 +1,182 @@
+{
+ "schema_version": 1,
+ "target": "lizaso1937b",
+ "title": "Basque Government in Santander and its London delegation, fifteen telegrams in the \"Triunfo\" dictionary code, 16-27 July 1937",
+ "documents": [
+  {
+   "id": "1937-07-triunfo",
+   "read": "not read",
+   "shelfmark": "Archivo Histórico de Euskadi, Gobierno Vasco, Presidencia, Delegación en Londres (Lizaso), legajo 256-01; Badator images 001_01033_00254-00264 and 00267-00268 (telegrams T214-T227 and T229)",
+   "date": "16-27 July 1937",
+   "year": 1937,
+   "country": "Spain",
+   "route": "Basque delegation, London <-> Basque Government, Santander",
+   "places": {
+    "from": "London",
+    "to": "Santander"
+   },
+   "language": "Spanish",
+   "pages": 21,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of the time is known for these telegrams."
+   },
+   "length": {
+    "tokens": 879,
+    "distinct": 622,
+    "unit": "code groups",
+    "measured": true,
+    "file": "groups.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "AHE images on Badator (not reproduced)",
+    "image_quality": "good",
+    "notes": "two blind copies by AI agents, differences settled on the image"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Book code on a Spanish-German pocket dictionary renumbered in ink: five figures = page (3) and entry (2), the entry counted down a column without saying which. Key sheets give letters (groups beginning with 0, cut in threes on a table of nine blocks, two letters each), 94 names on reserved page numbers with 45-99, and grammar marks on nine page numbers.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "5",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 622,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "names",
+    "places"
+   ],
+   "unread_groups": 487
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "sibling_key": "targets/lizaso1937: the first code of the same correspondence, on another dictionary; it does not fit these telegrams.",
+  "notes": "Key: AHE legajo 271-03, Badator images 001_01059_00255-00259 (cover, flyleaf and first page of the dictionary) and 00266-00268 (the key sheets, copied in key.tsv). Homophones: each name has three page numbers and any number 45-99; each grammar mark has nine page numbers."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "The recipients of 1937 must have deciphered the cables; no decipherment is known. No printed text found; Arrien, Salvad a los ninos (2014), not seen.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "Andrew Beling chose the target and set the rules (frozen held-out tests, independent checks); AI agents transcribed, decoded, tested, checked one another and wrote up. No person has checked the images.",
+  "tools": [
+   "Apple Vision text recognition",
+   "replay.py",
+   "count.py"
+  ],
+  "models": [
+   "claude-opus-5-5",
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Key sheets for a second code found in legajo 271-03 (letter table, places, persons and offices, grammar); the sheet's own example MARIA comes out. Two row letters of the table and the filling up of a word with 0 are our readings, borne out by the spelled words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "what": "The key sheets applied to the fifteen telegrams: 391 of 879 groups (letters 176, names 50, grammar 165); 16 of them follow a one-figure repair of ours in T227, which is not counted. 482 dictionary groups and 5 with a lost figure are open.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "access",
+   "what": "The dictionary is Arthur Enenkel, Diccionario español-alemán y alemán-español (Paris, Garnier; page 1 agrees with the 1891 printing, Google Books hv4aAAAAYAAJ). The clerk skipped numbers when inking the pages (ink 151 = page 1, ink 171 = page 14), and only page 1 was photographed, so the other ink numbers are not known. No dictionary word was looked up or guessed.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "read with known key",
+  "method_basis": "The key sheets of the time (AHE 271-03, images 00266-00268) give letters, names and grammar. The dictionary words are not read: the ink page numbers of the book were not photographed. The text is decoded, not read.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.445,
+  "fraction_read_unit": "tokens",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "count.py: 391 of 879 code groups decoded by the key sheet (375 = 42.7% without the 16 that follow our repair in T227).",
+  "verification": [
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the delegation's key sheets for the \"Triunfo\" code (AHE 271-03)",
+    "date": "1937",
+    "published": false
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher",
+    "note": "telegrams brought in decoded, not read: transcription, key sheets copied and applied, dictionary identified, with AI agents",
+    "date": "2026-12-22"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1937-07-triunfo",
+    "label": "Fifteen telegrams of 16-27 July 1937 between Santander and London in the second code (Clave Triunfo)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "language": "es",
+    "state": "decoded, not read",
+    "cipher_words": 879,
+    "holes": 488,
+    "summary": "Four cables from Santander and eleven outgoing copies and drafts from London, mostly to and from Gamboa. The key sheet gives 391 of 879 groups: names of ships, places and offices, spelled words, grammar. The dictionary words are not read."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "482 dictionary groups",
+    "blocker": "needs-physical-access",
+    "detail": "the ink page numbers of the \"Triunfo\" dictionary in AHE legajo 271-03 were not photographed; with them each group narrows to two words on a known page of the free scan"
+   },
+   {
+    "item": "five groups with a figure lost (T219, T220, T221, T222, T226)",
+    "blocker": "illegible",
+    "detail": "the figures are not on the sheet or tape"
+   }
+  ]
+ }
+}
