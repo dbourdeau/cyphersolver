@@ -2,7 +2,7 @@
 
 A secret resolution, in Dutch, with 410 numbers. Nationaal Archief, The Hague, 1.01.02 (Staten-Generaal): the draft is inv. 4026, scans 168-169; the register copy is inv. 4592, scan 184.
 
-**Already known in clear; no solution is claimed.** The clear text stands beside the numbers of the draft, on scan 169, right page. This folder adds the key, taken from that text, and the transcription.
+**Already known in clear; no solution is claimed. The key was tested on a held-out part (94 of 94 letters), but the test was not blind.** The clear text stands beside the numbers of the draft, on scan 169, right page. This folder adds the key, taken from that text, and the transcription.
 
 Hop, envoy extraordinary to the Elector of Brandenburg, is told to steer matters at that court, as well and as secretly as he can, so that the treaty on the Danish disputes is negotiated at Hamburg under the Elector's mediation. He is to report through the Griffier.
 
