@@ -70,10 +70,10 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
-      "found": "not found",
-      "where": "Checked repository targets (swet1921, swet1921_latin, krassin1921, kopp1921, stomoniakov1921), issues/PRs, and DVP SSSR vol. IV; Radiogram Nr 273 / Moscow Nr 3598-s of 17 June 1921 (catalogue #9031) is absent from all 115 dispatches in targets/swet1921/.",
-      "used": false
+      "exists": "online",
+      "found": "after reading",
+      "used": false,
+      "where": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (David Oranchak, 21 December 2026, linked from issue #3005; not consulted during this independent decipherment)"
     },
     "inputs": [
       "images",
@@ -148,6 +148,12 @@
     },
     "credits": [
       {
+        "who": "oranchak",
+        "role": "prior solution",
+        "date": "2026-12-21",
+        "note": "Published reading, transcript, and column order for catalogue #9031 at https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (linked from issue #3005); not used in this independent decipherment"
+      },
+      {
         "who": "vandergalien",
         "role": "key or decipherment used",
         "date": "2026-12-14",
@@ -185,7 +191,7 @@
     "fraction_read": 0.786885,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured identically by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 22-column Order 091: 48 of 61 cipher words exact (78.69%), 13 marked, 0 unmarked (228 of 241 pairs exact = 94.61%).",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against key.tsv: 48 of 61 cipher words exact (78.69%), 13 marked, 0 unread, 0 unmarked.",
     "key_file": [
       "key.tsv",
       "key.json"

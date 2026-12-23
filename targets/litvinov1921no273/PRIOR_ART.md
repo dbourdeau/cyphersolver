@@ -1,5 +1,5 @@
 # Prior Art — `litvinov1921no273` (Catalogue #9031)
 
-- **Key system (`targets/swet1921/`)**: The NKID SWET 2-digit Russian substitution table (`targets/swet1921/key.tsv`, SHA-256 `7d0a1868...`) and framing/indicator rules were recovered by **Craig Vander Galien** (`vandergalien`, PR `#2420`, 14 Dec 2026).
-- **Target `#9031` (SWET Nr 273 / Moscow Nr 3598-s of 17 June 1921)**: Checked `targets/swet1921/` (all 115 dispatches), `targets/swet1921_latin/`, open/closed PRs, and issues for `#9031`, `litvinov1921no273`, and `3598-s` (0 prior readings or PRs).
-- **Attribution**: Marked `first_break: false` with `outcome.method: "read with known key"`, crediting `vandergalien` (`key or decipherment used`), `caw-wbh` (`pointer`), `bourdeau` (`pointer`), and `agp1p7` (`solution` for this new telegram transcription, Order `091` 22-column permutation recovery, and reading).
+- **Prior online solution (`oranchak`, 2026-12-21)**: David Oranchak published a reading, transcript, and column order for Catalogue `#9031` at https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (linked from issue `#3005`). This submission was decoded independently before consulting that page (`prior_solution.found: false`, `prior_solution.used: false`).
+- **Base key table (`targets/swet1921/frozen/key.json`)**: Frozen SWET 1921 Russian 2-digit table and Order `091` from `targets/swet1921/`.
+- **Attribution**: Marked `first_break: false` with `outcome.method: "read with known key"`, crediting `oranchak` (`prior solution`), `vandergalien`, `caw-wbh`, `bourdeau`, and `agp1p7`.
