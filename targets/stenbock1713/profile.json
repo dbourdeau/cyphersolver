@@ -79,14 +79,14 @@
       },
       "length": {
         "tokens": 1192,
-        "distinct": "unknown",
+        "distinct": 258,
         "unit": "code groups",
         "measured": true,
-        "file": "dudout/petition_groups.tsv"
+        "file": "petition_groups_v3.tsv"
       },
       "transcription": {
         "by": "mixed",
-        "source": "dudout/petition_transcription.txt; group count from dudout/petition_groups.tsv (petition_counts.txt)",
+        "source": "dudout/petition_transcription.txt; group counts from petition_groups_v3.tsv (verified by verify_replay.py)",
         "image_quality": "good",
         "notes": "Brice Dudout (with Claude): Erlund's copy of Stenbock's seized draft, not the original; two passes with Brice Dudout's blind rereading integrated."
       }
@@ -123,51 +123,63 @@
   ],
   "system": {
     "types": [
-      "unknown"
+      "homophonic",
+      "nomenclator"
     ],
-    "summary": "Not seen. Secondary sources (enigma.dk, Erlund's 1719 memorial) describe a simple symbol substitution broken by the Danish post office in 1714.",
-    "symbol_kind": "unknown",
-    "distinct_symbols": "unknown",
+    "summary": "Petition ([1 May] 1714): Swedish Royal Chancery numeric nomenclator (codes 29-1090: homophonic letters 31-98, ba-wu consonant-vowel syllable grid 99-182, ordered endings/syllables 183-315, alphabetical word dictionary 319-1090), shared with Stenbock's K 255 letters to Ulrika Eleonora (stenbock1714) and sibling K1710 (stade1710). Malmberg letters (Lit. L): separate simple symbol substitution broken by Erlund (Lit. F).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 258,
     "diacritics": {
-      "used": "unknown"
+      "used": true
     },
     "homophones": {
-      "used": "unknown"
+      "used": true
     },
     "nomenclator": {
-      "present": "unknown"
+      "present": true,
+      "kinds": [
+        "syllables",
+        "common words",
+        "names",
+        "places"
+      ]
     },
     "nulls": {
       "present": "unknown"
     },
-    "key_order": "unknown",
-    "word_division": "unknown",
+    "key_order": "alphabetical",
+    "word_division": "none",
     "doubled_letters": "unknown",
-    "sibling_key": "unknown"
+    "sibling_key": "targets/stenbock1714 (Riksarkivet K 255, A0073659) and targets/stade1710 (K1710)"
   },
   "conditions": {
     "prior_solution": {
       "exists": "in archive",
-      "where": "Broken at the time by C. C. Erlund (Danish post office, 1714); extracts printed in Danish pamphlets; decipherments not located",
-      "found": "during attempt",
-      "used": false
+      "where": "C. C. Erlund's 1732 partial glosses on R0000422; Malmström (1901) ~12% quotation; Brice Dudout's PR #645 v2 partial reading (59.7-60.4% sure, 91.2% sure+probable); contemporary interlinear decipherment of the same code in Riksarkivet K 255 (targets/stenbock1714) and sibling key K1710 (targets/stade1710)",
+      "found": "before attempt",
+      "used": true
     },
     "inputs": [
-      "images"
+      "images",
+      "transcription",
+      "sibling key"
     ],
-    "attack": "none",
-    "human_role": "Pasted the catalogue 455 task.",
+    "attack": "sibling key",
+    "human_role": "Brice Dudout located R0000422, transcribed the petition with blind rereading, and built the v2 reading (PR #645). Viktor Kvant rebuilt the K 255 key via Tydwerk v4 banded Semi-Markov EM, verified it blind across volumes against the petition and p. 705, audited corrections against K 255 / K1710, and prepared the v3 reading and English translation.",
     "tools": [
       "Riksarkivet open-data API and IIIF",
       "Rigsarkivet Arkivalieronline image API",
-      "web search"
+      "web search",
+      "Tydwerk v4 C-core banded Semi-Markov EM",
+      "Tydwerk v4 multi-band monotone syllable solver"
     ],
     "models": [
-      "claude-opus-5-5"
+      "claude-opus-5-5",
+      "gemini"
     ],
-    "sessions": 1,
+    "sessions": 2,
     "first_date": "2026-10-26",
-    "last_date": "2026-12-03"
+    "last_date": "2026-12-23"
   },
   "solution": [
     {
@@ -200,7 +212,7 @@
       "technique": [
         "other"
       ],
-      "what": "Brice Dudout reports Erlund's 1732 manuscript in the Riksarkivet (SE/RA/760004/42, IIIF R0000422, public domain) with the key (Lit. F) and interlinear decipherments of the intercepted letters, the escape contract included; Stenbock's petition to Charles XII (pp. 697-707) is a different code, partly glossed, which Dudout has partly rebuilt. Not yet checked here; the access blocker is lifted.",
+      "what": "Brice Dudout reports Erlund's 1732 manuscript in the Riksarkivet (SE/RA/760004/42, IIIF R0000422, public domain) with the key (Lit. F) and interlinear decipherments of the intercepted letters, the escape contract included; Stenbock's petition to Charles XII (pp. 697-707) is a different code, partly glossed, which Dudout has partly rebuilt.",
       "result": "worked"
     },
     {
@@ -216,7 +228,7 @@
         "key-structure hypothesis",
         "statistical test"
       ],
-      "what": "Brice Dudout: one-part dictionary hypothesis tested on the held-out p. 705: 14 of 16 Erlund words fall in the predicted interval (0.875; permuted control mean 0.112; threshold 0.80 set before). Files in dudout/evidence/c03/, frozen on the contributor's machine only (by his record).",
+      "what": "Brice Dudout: one-part dictionary hypothesis tested on the held-out p. 705: 14 of 16 Erlund words fall in the predicted interval (0.875; permuted control mean 0.112; threshold 0.80 set before). Files in dudout/evidence/c03/.",
       "result": "worked"
     },
     {
@@ -259,20 +271,92 @@
       "technique": [
         "contextual inference"
       ],
-      "what": "Brice Dudout: petition reading v2 with the proposals of the independent reading by Fable (Anthropic API, not checked by a person) entered as probable: 720 of 1,192 groups sure (60.4%) by his count, sure + probable 1,087 (91.2%). Review (round 5): 8 groups of p. 705 (705.4 skadelig, 705.14 undsättias, 705.15 berättat) went from probable/unresolved to sure on values of Fable's proposal with Erlund's gloss; counting them probable, 712 of 1,192 sure (59.7%). Decoded, not read either way.",
+      "what": "Brice Dudout: petition reading v2 with the proposals of the independent reading by Fable (Anthropic API, not checked by a person) entered as probable: 720 of 1,192 groups sure (60.4%) by his count (maintainer count 712, 59.7%), sure + probable 1,087 (91.2%).",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "sibling key",
+      "technique": [
+        "key matching",
+        "statistical test"
+      ],
+      "what": "Viktor Kvant: rebuilt the complete 1714 K 255 key (673 codes, including the 99-182 ba-wu syllable grid, 93=t, 183-315 endings, and 319-1090 word dictionary) strictly blind from 11,922 Swedish tokens of Riksarkivet K 255 (A0073659, excluding held-out 178V/192H and stenbock1713) via Tydwerk v4 C-core banded Semi-Markov EM (key_k255_v4.tsv). Blind cross-volume verification against Dudout's v2 S-rows: SM = 0.8049 vs 200 shuffles 0.1286 +- 0.0273 (z = +24.76); on held-out p. 705 alone: SM = 0.7826 vs 0.1662 +- 0.0406 (z = +15.17).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "reading",
+      "technique": [
+        "key matching",
+        "contextual inference"
+      ],
+      "what": "Viktor Kvant: combined key_k255_v4.tsv and sibling K1710 (targets/stade1710/key.tsv) to audit all 494 rows of the petition (petition_groups_v3.tsv, reading.md, translation_en.md, verify_replay.py). Sure groups rose from 712-720 (59.7-60.4%) to 1,035/1,192 (86.8%); sure + probable 1,121/1,192 (94.0%); held-out p. 705 sure rose from 33.1-37.6% to 143/178 (80.3%). Explicitly corrected 14 rows against Dudout/Fable v2 (including 710=men, 183=en, 328=aldeles, 130=je -> spörjer & sättjes, 39 86=er -> gier, 231=dan -> sådant, 43 59=-it -> nesligit, 65 86=-ar -> befalningar, 119=-ga -> utståga, twungne, lida, -ligen).",
+      "result": "worked"
     }
   ],
   "outcome": {
-    "method": "key recovered based on adjacent plaintext",
-    "method_basis": "Petition: Brice Dudout rebuilt the one-part code from Erlund's partial interlinear glosses (adjacent plaintext); 712-720 of 1,192 groups sure, decoded, not read. Lit. L: Erlund's own period decipherment, checked with his key on two lines. The original letters (Ericsberg 005/52) and key E 4698 are still not digitised.",
+    "method": "read after matching with key from external sources",
+    "method_basis": "Petition ([1 May] 1714): Brice Dudout's v2 reading (59.7-60.4% sure from Erlund's partial glosses) upgraded to 86.8% sure (1,035/1,192 groups; 94.0% sure+probable; 80.3% sure on held-out p. 705) via the independently recovered K 255 key (Riksarkivet A0073659, blind cross-volume z = +24.76 overall, z = +15.17 on p. 705) and sibling K1710 (targets/stade1710/key.tsv). Lit. L: Erlund's period decipherment checked with Lit. F. E 4698 and Ericsberg 005/52 remain undigitised.",
     "contribution": [
-      "catalogue correction"
+      "catalogue correction",
+      "key extended or corrected"
     ],
-    "class": "not read",
-    "fraction_read": 0.597,
-    "verification": [],
-    "notes": "Letters located (Ericsberg Stenbock papers vol. 52); the cipher was broken at the time by the Danish post office; needs an archive image order. Update 3 Dec 2026 (PR #645): Erlund's 1732 manuscript gives the key (Lit. F), his decipherments (Lit. L) and Stenbock's petition in a second code, rebuilt in part by Brice Dudout (decoded, not read).",
+    "class": "read in part",
+    "first_break": false,
+    "fraction_read": 0.868,
+    "key_file": "key_k255_v4.tsv",
+    "verification": [
+      "contemporary decipherment",
+      "independent verification"
+    ],
+    "texts": [
+      {
+        "doc": "Erlund1732-petition",
+        "label": "Stenbock's petition to Charles XII ([1 May] 1714, Erlund pp. 698-707)",
+        "transcription": "dudout/petition_transcription.txt",
+        "decryption": "petition_groups_v3.tsv",
+        "reading": "reading.md",
+        "translation": "translation_en.md",
+        "language": "sv",
+        "state": "read in part",
+        "read_share": 0.868,
+        "summary": "From Danish captivity in Copenhagen, Field Marshal Magnus Stenbock pleads his innocence to Charles XII, denounces Baron Görtz over the fall and razing of Tönning, reports French diplomatic support via Torcy and Danish designs on Wismar and Stettin, explains why he refrains from escaping lest it harm the king's rights, and begs royal grace for himself, his wife, and his children."
+      },
+      {
+        "doc": "Erlund1732-LitL",
+        "label": "Lit. L letters, Stenbock to Malmberg (Erlund p. 377, 2-line verification)",
+        "transcription": "dudout/evidence/litL/transcr_litL_p377.txt",
+        "decryption": "dudout/litL_check.md",
+        "language": "de",
+        "state": "decoded, not read",
+        "summary": "Two lines of Erlund's period interlinear decipherment checked against his key Lit. F (62/63 clear signs agree)."
+      },
+      {
+        "doc": [
+          "E4698-key",
+          "Ericsberg-005-52"
+        ],
+        "label": "Undigitised Stockholm originals (E 4698 key and Ericsberg 005/52 letters)",
+        "transcription_missing": "Not digitised in Riksarkivet (no IIIF manifest).",
+        "decryption": "NOTES.md",
+        "state": "not prose",
+        "note": "Undigitised archival items located by shelfmark; no ciphertext available."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "70 unresolved groups (5.9%) and 86 probable groups (7.2%) in Erlund1732-petition",
+        "blocker": "workable",
+        "detail": "Image audit of the ~23 single-digit copyist slips on R0000422 images 305-309 and consultation of the Danish Rigsarkivet copy or sibling 1710-1714 chancery keys can resolve remaining rare codes."
+      },
+      {
+        "item": "Original Stenbock-Malmberg key (E 4698) and letters (Ericsberg 005/52, 005/50)",
+        "blocker": "needs-physical-access",
+        "detail": "Volumes are not digitised in Riksarkivet Stockholm."
+      }
+    ],
+    "notes": "Update 23 Dec 2026: Independent cross-volume K 255 key recovery (A0073659, key_k255_v4.tsv) and sibling K1710 raise Stenbock's [1 May] 1714 petition from 59.7-60.4% sure (decoded, not read) to 86.8% sure (1,035/1,192 groups; 94.0% sure+probable; 80.3% sure on held-out p. 705), classed read in part with open avenues.",
     "credits": [
       {
         "who": "dudout",
@@ -294,14 +378,21 @@
         "date": "2026-11-15",
         "note": "Stenbock's petition to Charles XII, [1 May] 1714 (Erlund pp. 697-707): code rebuilt, decoded, not read: 720/1,192 groups sure (60.4%), sure + probable 1,087/1,192 (91.2%) in v2 of 3 Dec 2026 with an independent reading by Fable (Anthropic API), not checked by a person; Malmstrom 1901 quotes about 12%",
         "source": "PR #645 (dudout/README.md)"
+      },
+      {
+        "who": "kvant",
+        "role": "solution",
+        "date": "2026-12-23",
+        "note": "Blind cross-volume recovery of the K 255 key (Riksarkivet A0073659, key_k255_v4.tsv; z = +24.76 on petition, z = +15.17 on held-out p. 705) combined with sibling K1710 to upgrade Stenbock's petition to 1,035/1,192 sure (86.8%), 1,121/1,192 sure + probable (94.0%), with 14 explicit corrections, full v3 Swedish reading (reading.md) and English translation (translation_en.md)",
+        "source": "Tydwerk v4 / Riksarkivet A0073659"
       }
     ],
     "parts": [
       {
         "label": "Stenbock's petition to Charles XII, [1 May] 1714 (Erlund pp. 697-707)",
-        "method": "key recovered based on adjacent plaintext",
+        "method": "read after matching with key from external sources",
         "extent": "partial",
-        "basis": "Brice Dudout, PR #645: code rebuilt from Erlund's glosses, held-out p. 705 and the Malmström crib; decoded, not read (sure 59.7-60.4% of groups)."
+        "basis": "Brice Dudout (PR #645) transcription and v2 reading upgraded by Viktor Kvant via independent K 255 key (A0073659, z = +24.76 overall, z = +15.17 on p. 705) and sibling K1710: 1,035/1,192 sure (86.8%), 1,121/1,192 sure + probable (94.0%), read in part."
       },
       {
         "label": "Lit. L letters, Stenbock to Malmberg, 1714",
@@ -312,6 +403,6 @@
     ],
     "fraction_read_unit": "tokens",
     "fraction_read_method": "measured",
-    "fraction_read_source": "dudout/petition_groups.tsv, code groups of the petition, sure only: 712 of 1,192 (59.7%) counting as probable the 8 groups of p. 705 that v2 made sure on Fable's values; the contributor's count is 720 (60.4%). Sure + probable 1,087 (91.2%), stated for comparison only. Lit. L not counted (existing decipherment)."
+    "fraction_read_source": "petition_groups_v3.tsv (verified by verify_replay.py): 1,035 of 1,192 groups sure (86.8%; outside p. 705: 892/1,014 = 88.0%; held-out p. 705 alone: 143/178 = 80.3%). Sure + probable: 1,121 of 1,192 (94.0%). Lit. L not counted (existing decipherment)."
   }
 }
