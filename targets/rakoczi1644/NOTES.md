@@ -86,3 +86,43 @@ Craig Vander Galien (CraigVG) filed a full reading of the same letter in issue #
 ## Credits
 
 Transcription, key table, decipherment, Latin reading and translation: minimumnz with AI sessions (PR #1435). An independent transcription, decipherment, reading and translation of the whole letter: Craig Vander Galien (CraigVG), with AI tools (issue #1407).
+
+## Check against the codebook facsimile and the letter's image (KubaFracek, 23 Dec 2026)
+
+Work by Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek). No human palaeographer has checked it. Files in `verification_kubafracek/`; `python verification_kubafracek/compare.py` prints every number below. The main transcription, key, reading and count are unchanged.
+
+**Blind transcription of the letter.** Made from R0003533_00008 before the existing transcription, key or reading was opened, and hashed then (`blind_transcription.txt`, SHA-256 `1aaa38088afdbd70931eeddfe8f1c6dfad12ba0a7ce98163b7173fcdf22d4be2`). Seen before it: the header and first three clear lines of `transcription_f08.txt`, and a list of the codes reported as open. The order rests on our own record. The sign names were matched to the existing ones afterwards. Against `transcription_f08.txt`: 348 of 349 groups the same (the other is a second name for the same sign Q), 43 of 48 endings. Of the five endings, three were errors or loose readings in the blind file (252, 895, 649), one is the smeared letter before *mur* over 659, and one is a correction to the main file (1220). Each is settled in `corrections.tsv`.
+
+**`key.tsv` against the facsimile** (the Commons PDF answered at the first request, 23 Dec 2026). The 50 word codes were read on the facsimile before `key.tsv` was opened (`codebook_reading.tsv`, SHA-256 `617ff70b95419affd69e5ec5711b980f67fdf0efb2443fe9befb8588054ba379`): 49 agree in entry and page. Different: 454 is *Defectio* (p. 4), not *Defectus*; the reading *defectum* does not change. In the letter table (p. 14) 114 of 120 values agree; the other six come from the three numbers already noted above as ambiguous (26/28, 70/76, 55/15). On the facsimile they are clear, and `key.tsv` has the corrected values:
+
+| Letter | Facsimile | `key.tsv` | In the letter |
+|---|---|---|---|
+| a | 12, 20, **26** | 28 | 28 is used 4 times, always a |
+| c | 60, 68, **70** | 76 | 76 is used 3 times, always c |
+| k | **55**, 23, 31 | 15 | not used |
+
+26, 70 and 55 stand a second time under t, i and l, and the rows go up by 8, so these are slips of the surviving copy, and the letter confirms 28 and 76. The writer's own table was therefore better than this copy in at least two places. One 26 in the letter does want a (*imperi-26-libus*, L19); by the table as it is written, 26 may be a, so *imperialibus* needs no added letter. Whether that closes the hole is left to the maintainers.
+
+**The surviving copy is known to have faults.** It counts 635 twice and has no 634, has no 1035, and gives *Dux* the number 599 between 568 and 570. A note in German beside 506-508 (p. 4) belongs to the bracketed words opposite, *Dissimulatio, Dissipare, Dissolvere* (540-542, each with a 6 over the 4); I read it as "In diesen 3 worten ist befunden worden 560. 561. 562 so villeicht ex errore geschehen": in these three words 560, 561, 562 were found, perhaps by mistake. So a user of the book had already met codes that were one digit off. This supports reading the open codes below as slips. It does not say which.
+
+**Changes proposed** (in `transcription_f08_v2.txt`):
+
+- L21, 1220: the ending is *es*, not *ii*. It has the same shape as the *es* at the end of the superscript of 895 in the same line. *Ordin-es* gives *ordines confoederatos*, "the confederate Estates", where the reading has [?ordinarios]. This differs from the third look of 10 Dec, which called *ii* clear.
+- L22, first sign (`curl?`): the sign for o (as in L25) with its stem bent; *confoederat-o-s* is then complete.
+
+**Open codes**
+
+- 694^u: 694 and 649 differ by two digits swapped, and 649 is used in L28 for *exercit-* (*exercitium*). Of the 29 codes one slip away from 694, only 649 gives a word with *u* that fits. *Exercitu* is well supported; the slip itself cannot be shown.
+- 199^ros: 50 codes are one slip away (`one_slip_neighbours.tsv`). Six give a Latin word with *ros*; the best in sense is 1099 *motus*, *motu-ros*: "cum iusto exercitu contra Imperatorem Romanorum moturos". It keeps to the way endings are joined, which *processuros* does not. With so many neighbours some fit is expected by chance, so this is a conjecture and 199 stays open.
+- 1037^e: 30 neighbours, four give a word; the best is 1137 *nominare*, *nomin-e*: "quae nomine eiusdem tractata". *Mediatione* is not in the book. Also a conjecture, for the same reason; open.
+- 1994: the facsimile has *November*, its last digit written over another. 1944 *pacem tractare*, one digit away, would also explain the *et* that follows: "eandem universalem pacem tractare et concludere", as in L22 *de tractanda et concludenda universali pace*. The entry is confirmed; the slip is still a conjecture.
+- 439^ito and 1562^ore: 438 *Debere* and 1564 *tempus* are confirmed on the facsimile. Nothing new.
+- 20 or 50 (L28): nearer 20 in my blind reading and at higher zoom; open.
+- D before 1756^i: 64 pixels high, like the clear D of *Dnum* and *Deo* (64 each); the only certain cipher D (L20) is 49. As a cipher sign it is w, which gives nothing. *Domino* is now the better supported reading, on one comparison sign.
+- *enabsenniawsd* (L20-L21): every sign and value is confirmed on both images. Open.
+
+**The same-day letter to Axel Oxenstierna is not online.** Riksarkivet's catalogue API gives E 692 (*Rademacher-Rattke*, SE/RA/720701/II/01/B/I/E 692, id `8jzgGACfBg3R1OZjnoNNC7`) as not digitised, and its IIIF collection is empty; as a control, the collection of 2119.5/4 lists its manifest R0003533. The parallel text needs an order from the archive. `sok.riksarkivet.se` answered 403 and was not tried again.
+
+**What the PDF holds.** P. 1 is a cover, "Rakocÿ Clavis". Pp. 11-12 are another key with other numbers; its cover (p. 15) says, as I read it, that it is for use between Field Marshal Torstensson and Rákóczi, presented in Stockholm on 6 October 1644, so after this letter. P. 18 is a third key with the stamps "Ridderstolpe" and "RA 8/1938". The papers are therefore, at least in part, Riksarkivet's; the shelfmark is not given.
+
+State of the two workable gaps: the comparison of the codebook is done for every row of `key.tsv`; the Oxenstierna letter needs physical access. `fraction_read` stays 0.856. If the maintainers accept *ordines*, one hole of the 17 closes.

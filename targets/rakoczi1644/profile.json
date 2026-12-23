@@ -167,6 +167,18 @@
       "kind": "reading",
       "what": "Strict word count measured for the 'read in part, open avenues' tier: the 13 cipher runs mapped word by word from decryption_f08.txt to reading_f08.md, 118 Latin words from cipher, 17 holes (the 17 already listed), 101 of 118 = 85.6%. Replaces the estimate of 17 holes in about 120 words taken from issue #1407's count.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "verification",
+      "what": "KubaFracek (with Claude (Anthropic) through Claude Code): the letter transcribed blind from R0003533_00008 before the existing files were opened (order on our own record): 348 of 349 groups and 43 of 48 endings agree with transcription_f08.txt. key.tsv compared with the Commons codebook facsimile: 49 of 50 word codes agree (454 is Defectio, not Defectus); 114 of 120 letter values agree, the other six following from three slips of the surviving copy (26 for 28 under a, 70 for 76 under c, 55 for 15 under k), for which key.tsv has the corrected values; the letter itself confirms 28 and 76. Two changes proposed: 1220^es (ordines) for 1220^ii, and the sign before 81 in L22 as o. 694, 199, 1037, 1994, the digit 20 or 50 and the run enabsenniawsd stay open. See verification_kubafracek/ and NOTES.md.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "sibling key",
+      "what": "The same-day letter to Axel Oxenstierna (E 692) located in Riksarkivet's catalogue API (SE/RA/720701/II/01/B/I/E 692, id 8jzgGACfBg3R1OZjnoNNC7): not digitised, and its IIIF collection is empty (control: the collection of 2119.5/4 lists its manifest). It needs an order from the archive.",
+      "result": "failed"
     }
   ],
   "outcome": {
@@ -200,6 +212,12 @@
         "date": "2026-12-07",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/1407",
         "published": false
+      },
+      {
+        "who": "kubafracek",
+        "role": "verification",
+        "note": "blind transcription of the letter, comparison of key.tsv with the codebook facsimile, two corrections proposed, and the Oxenstierna letter found to be undigitised; Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz; no human palaeographer",
+        "date": "2026-12-23"
       }
     ],
     "gaps": [
