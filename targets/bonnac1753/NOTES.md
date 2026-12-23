@@ -38,7 +38,7 @@ This folder said that no period clear had been found for the five passages. That
 
 **New values.** The letters of N° 43 and 45 give a clear word for 21 codes that had no sure value: `key_additions_2026-12-23.tsv`. They are proposed, not tested: none of them stands in the passage of N° 65. They are not in `key.tsv`. No value was drawn from N° 65. The readings and translations of December were not changed and have not been compared word for word with the clear letters.
 
-**N° 42 and 1 December.** Neighbouring views opened: 89, 91, 120, 125, 126, 291, 294, 331, 334 of inv. 5178; blank or letters of other writers. In the register itself the margins go from 14 August (n° 11) to 28 August (n° 12) and from 29 November (N° 63) to 14 December (N° 64): no letter of 24 August or 1 December. Not opened for this purpose: views 48-88, 92-119, 127-289, 296-329, 336-338, and inv. 5177 outside views 52-65.
+**N° 42 and 1 December.** Neighbouring views opened: 88, 89, 91, 92, 120, 125, 126, 290, 291, 294, 295, 330, 331, 334, 335 of inv. 5178; blank or letters of other writers. In the register itself the margins go from 14 August (n° 11) to 28 August (n° 12) and from 29 November (N° 63) to 14 December (N° 64): no letter of 24 August or 1 December. Not opened for this purpose: views 48-87, 93-119, 127-289, 296-329, 336-338, and inv. 5177 outside views 52-65.
 
 ## Documents
 
