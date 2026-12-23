@@ -131,7 +131,7 @@
   },
   "nomenclator": {
    "present": true,
-   "entries": 43,
+   "entries": 46,
    "kinds": [
     "names",
     "places",
@@ -145,14 +145,14 @@
   },
   "key_order": "partly alphabetical",
   "word_division": "none",
-  "sibling_key": "Letters between Louis, John and William of Nassau-Orange, 1573-1574, with a decipherment of the time: WVO 4496, 4497, 4499, 4613, 4614, 5204, 5801, 5805 and others",
-  "notes": "Clear words stand among the cipher."
+  "sibling_key": "Letters between Louis, John and William of Nassau-Orange, 1573-1574, with a decipherment of the time or a printed text: WVO 4496, 4497, 4499, 4613, 4614, 5204, 5797, 5801, 5805 and others",
+  "notes": "Clear words stand among the cipher. WVO 4612 and 5805 also use the numbers as syllables (Gustav Fagerlind, issue #3100); these three letters do not."
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "Orange's chancery read the letters: he answered all three (Groen van Prinsterer, Archives, IV, nos. 427, 433, 484). Its decipherment was not found, nor the text in print; NOTES.md lists what was searched and what was not seen.",
-   "found": "not found",
+   "exists": "online",
+   "where": "Gustav Fagerlind, issue #3100 (22 Dec 2026), solution of all four letters of catalogue 11562. Our reading of three was made separately, before we saw it; one clear word in 4610 (\"s'en\") was taken over afterwards and checked on the scan. Orange's chancery read the letters at the time: he answered all three (Groen van Prinsterer, Archives, IV, nos. 427, 433, 484). Its decipherment was not found, nor the text in print; NOTES.md lists what was searched.",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -161,7 +161,7 @@
    "cleartext context"
   ],
   "attack": "sibling key",
-  "human_role": "Andrew Beling set the task and its rules. AI agents transcribed, read, counted and wrote. No person has checked the transcription, reading or translation.",
+  "human_role": "Andrew Beling set the task and its rules. AI agents transcribed, read, counted and wrote. No person on our side has checked the transcription, reading or translation.",
   "tools": [
    "count_words.py",
    "decrypt.py",
@@ -173,7 +173,7 @@
    "Claude Opus 5.6"
   ],
   "first_date": "2026-12-22",
-  "last_date": "2026-12-22"
+  "last_date": "2026-12-23"
  },
  "solution": [
   {
@@ -213,22 +213,28 @@
    "result": "worked"
   },
   {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Compared with Gustav Fagerlind's solution (issue #3100). He reports 3,308 of our 3,335 numbers the same as his. His four points on our text were looked at again on the scans by one agent: one clear word taken over, one number pair redivided (still a hole), two readings given both ways. His values from Groen's printed text (IV, nos. 444, 445) set beside the scans of WVO 5797 and 5805. No count changed.",
+   "result": "worked"
+  },
+  {
    "date": "2026-12-22",
    "kind": "verification",
    "technique": [
     "statistical test",
     "language-model scoring"
    ],
-   "what": "Statistical validation (docs/_validate.py): 3317 tokens, 162 types, fr-1600-letters: reading -2.040 per letter; random keys -5.753 (z 15.5); key annealed onto shuffled ciphertext best -3.560 (mean -3.572, z 101.7); annealer on the real text -3.068. Verdict: pass.",
+   "what": "Statistical validation (docs/_validate.py): 3318 tokens, 162 types, fr-1600-letters: reading -2.040 per letter; random keys -5.753 (z 15.5); key annealed onto shuffled ciphertext best -3.565 (mean -3.579, z 82.1); annealer on the real text -2.961. Verdict: pass.",
    "result": "worked"
   }
  ],
  "outcome": {
   "validation": {
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "model": "fr-1600-letters",
    "file": "validation.tsv",
-   "tokens": 3317,
+   "tokens": 3318,
    "types": 162,
    "tokens_per_type": 20.48,
    "score": -2.04,
@@ -243,21 +249,21 @@
     },
     "shuffled refit": {
      "n": 6,
-     "mean": -3.572,
-     "sd": 0.015,
-     "max": -3.56,
-     "z": 101.7,
+     "mean": -3.579,
+     "sd": 0.019,
+     "max": -3.565,
+     "z": 82.1,
      "p": 0.1429
     }
    },
-   "power": -3.068,
+   "power": -2.961,
    "verdict": "pass",
-   "notes": "claimed per-occurrence score -2.039; polyphony 0.001; 18 unread tokens left out"
+   "notes": "claimed per-occurrence score -2.039; polyphony 0.001; 17 unread tokens left out"
   },
   "class": "read in part",
   "key": "recovered",
   "method": "read with known key",
-  "method_basis": "A known key rebuilt from letters of the same brothers that were deciphered at the time; not a break. Every word counted comes from that key. The letter of 2 July 1573 is read (237 of 240 words); the other two are at 94.3% and 93.8%.",
+  "method_basis": "A known key rebuilt from letters of the same brothers that were deciphered at the time; not a break. The solution is Gustav Fagerlind's (issue #3100); the texts here are an independent second reading. Every word counted comes from that key. The letter of 2 July 1573 is read (237 of 240 words); the other two are at 94.3% and 93.8%.",
   "contribution": [
    "transcription",
    "key recovered"
@@ -273,12 +279,12 @@
   ],
   "provenance": "contributed",
   "key_file": "key.tsv",
-  "key_evidence": "Source of each value in key.tsv. Orange's answer of 17 June 1573 (Groen IV, 157) repeats the cipher words of the letter of 3 June almost word for word.",
+  "key_evidence": "One table for both readings, key.tsv: source, evidence, certainty and supplier of each value. 170, 175 and 184 are probable, 204 and 205 open; none of the five is used in the counts. Orange's answer of 17 June 1573 (Groen IV, 157) repeats the cipher words of the letter of 3 June almost word for word.",
   "gaps": [
    {
     "item": "5 name numbers: 170, 184, 205 in 4610; 17[5], 204 in 4611",
     "blocker": "no-key-material",
-    "detail": "No decipherment for them in the letters seen (NOTES.md, Escalation). WVO 7205, 7206 and 7208, which have a separate decipherment of the time, were not seen: the site bars automated agents."
+    "detail": "No clear decipherment for them in any letter seen: the gloss over 175 (WVO 4497) is cut off, the note over 184 (5552) is pale, undated and has another first name. The key sheet or another deciphered letter would settle them."
    },
    {
     "item": "4610: 8 words at a fold, a hole or under a paper flap",
@@ -303,16 +309,23 @@
   ],
   "credits": [
    {
+    "who": "fagerlind",
+    "role": "solution",
+    "note": "Gustav Fagerlind, https://www.gc6.se/analys/: solution of all four letters of catalogue 11562; name values from Groen's printed text, the syllable table, corrections to our text",
+    "date": "2026-12-22",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3100"
+   },
+   {
+    "who": "ajbeling",
+    "role": "verification",
+    "note": "Andrew Beling, with AI agents: independent second reading of WVO 4610, 4611 and 4616; the transcriptions, key table, readings and translations in this folder",
+    "date": "2026-12-22"
+   },
+   {
     "who": "contemporary",
     "role": "key or decipherment used",
     "note": "decipherments of the time on other letters of William, Louis and John of Nassau",
     "date": "1573/1574"
-   },
-   {
-    "who": "ajbeling",
-    "role": "solution",
-    "note": "Andrew Beling, with AI agents: transcription, key file, texts and translations",
-    "date": "2026-12-22"
    }
   ],
   "texts": [

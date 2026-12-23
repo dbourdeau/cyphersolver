@@ -10,7 +10,7 @@ SOURCES = {'key': 'key.tsv', 'transcription': [f'transcription_{d}.txt' for d in
 
 def key():
     rows = [r.split('\t') for r in (HERE / 'key.tsv').read_text(encoding='utf-8').splitlines()[1:]]
-    return {r[0]: r[1] for r in rows if len(r) > 1}
+    return {r[0]: r[1] for r in rows if r[5] == 'fixed'}   # probable and open values are not used: they stay holes
 
 
 def tokens(docs=DOCS, k=None):
