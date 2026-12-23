@@ -1,8 +1,10 @@
-# BnF Arabe 2357, ff. 12r-58v: English
+# BnF Arabe 2357, ff. 1v and 12r-58v: English
 
 By Claude (AI model); not checked by a person who reads Arabic. `[ ]` = corrected word, `[...]` = not understood, `( )` = from the clear text around the
 run. "kundur" is frankincense; "labakh" is a tree of Egypt.
 
+- 10:1000,1065: black [cumin] and kundur and sandarac and giant fennel (kalkh).
+- 10:1230: [...] (you go down on your right; then a passage twenty cubits long).
 - 31:1480,1543: kundur and sandarac and blue bdellium [and] nigella and [...] hoopoe's feathers.
 - 32:797: kundur and sandarac.
 - 32:987: kundur and sandarac.

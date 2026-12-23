@@ -8,7 +8,7 @@ REST=dict(SAD='ص',LPM='ف',ALY='ل',DD='خ',M='ح',MIM='ز',LAMT='ا',TA='م',A
 K={**GLOSS,**REST}
 # signs that carry a second (third) letter; the first value is the one decoded, a choice of another is marked in the reading
 SECOND=dict(SAD='ضط',HAT='ف',VX='غ')
-OTHER=('64 y=895','106 y=1590','109 y=830','39 y=865','57 y=430')  # other sign sets or separated ordinary letters: not this alphabet
+OTHER=('10 y=1520','64 y=895','106 y=1590','109 y=830','39 y=865','57 y=430')  # other sign sets or separated ordinary letters: not this alphabet
 if __name__=='__main__':
     n=k=0
     for r in csv.DictReader(open('runs.tsv',encoding='utf8'),delimiter='\t',quoting=csv.QUOTE_NONE):
