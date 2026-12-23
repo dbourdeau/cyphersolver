@@ -1,8 +1,8 @@
 # penaranda1649: extension K2c of the Albornoz embassy cipher, from the Count of Peñaranda's letters of 1649-1650 (AHNOB Osuna)
 
-Status: in progress. **Key extension, frozen and measured once, not read: every letter used in the measure already carries its decipherment of the time.** One letter that has none, letter E of PARES 3939339, is **read in part** (94.8 % sure words on 23 Dec 2026, 76.0 % on 9 Dec, under the 95 % bar; `letter_E2/`). Class: not read (decoded, not read) for the key and the measured letter. Method: key recovered based on adjacent plaintext. No `reading_review` is recorded and none is claimed.
+Status: in progress. **Key extension, frozen and measured once, not read: every letter used in the measure already carries its decipherment of the time.** One letter that has none, letter E of PARES 3939339, is **read in part** (94.8 % sure words on 23 Dec 2026, 76.0 % on 9 Dec, under the 95 % bar; `letter_E2/`). The sign values added for it (K2d) are **proposed, not validated**: their test failed as first written and was amended after the result was seen. Class: not read (decoded, not read) for the key and the measured letter. Method: key recovered based on adjacent plaintext. No `reading_review` is recorded and none is claimed.
 
-Credit: Archivo Histórico de la Nobleza (Toledo), fondo Osuna, via PARES (images consulted, **none in this folder**; text transcriptions with unit and image numbers only). The decipherments of the time that accompany each letter are the reference. The base cipher K2 is `targets/albornoz1648` (Brice Dudout, merged); this folder only extends it. Transcriptions, K2c and measure: Brice Dudout with Claude agents.
+Credit: Archivo Histórico de la Nobleza (Toledo), fondo Osuna, via PARES (« Origen de los datos: Ministerio de Cultura »; images consulted, **none in this folder**; text transcriptions with unit and image numbers only). The decipherments of the time that accompany each letter are the reference. The base cipher K2 is `targets/albornoz1648` (Brice Dudout, merged); this folder only extends it. Transcriptions, K2c and measure: Brice Dudout with Claude agents.
 
 ## What this is
 
