@@ -1,0 +1,60 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v6.json",
+ "name": "monterrey1675 M6: key v4 (v3 pairs + 8 May + 11 Sep and 9 Oct against their contemporary copies) on the letter of 31 Jul 1675 (Mss/2410 ff. 69r-70r) against its translation of the time (f. 67r-v)",
+ "measured_at": "2026-12-20T20:35:18Z",
+ "manifest": "MANIFEST_v5.sha256",
+ "manifest_sha256": "636ecf31ef33e33d9441cc4b7e4bdd885e1627fb0ae17205a3870b87fb1bda49",
+ "frozen_files": {
+  "PROTOCOL_v5.json": "dc204f94da785ceaaaf11d8e293ef6007a3a034d3903adad268cbbb5a997cfcb",
+  "PROTOCOL_v6.json": "8ac7180b650c4e0cc88fed90a5b8a77b796150674eb347f925c82bbe3a6af8ff",
+  "PROTOCOL_v5.md": "859ecc39ff8de340fdb307b6ef96693b75b5d2d0327b79b85a38e0d155beb6d4",
+  "key_v3.tsv": "6b712115fc6dc1894699a7e6895f4ada2c938f6f900a0aeb429564cdc9260934",
+  "key_v4.tsv": "dd26580f5e62b8546272749c047601ab2cfba94b9ef56529a093e7c5a35c6183",
+  "holdout_v5.txt": "cda297230ac272a0bb8610d4ec9364ca3ac1b1758bd700ab30a842a8990e99d7",
+  "reference_v5.txt": "f000aae3975c778c6a8c5b65bc1eab4b50d6cac37303a616dcb129ba1653e520",
+  "reference_source_v5.txt": "8ae13071b6a913a7ba800994864ec95e1a86a4c0f1fe3d689936bb0228cba0f8",
+  "heldout_settled_v5.tsv": "aa6111efa12a9594e312c11381caf06eee79a5fdebd8b74c318ac9752483c88d",
+  "heldout5_readings/X_0731_cipher.tsv": "fc2a4d71ab944427ff94ae66156dca4d80b91635ecf819242d97b058698e32ba",
+  "heldout5_readings/X_0731_translation.tsv": "b99c815387f1c5768810c264c491caa1a03b9050728a788adc97974ae35ef742",
+  "heldout5_readings/L_0731_cipher.tsv": "1ab2fb44d2df0480a68a3040affb2f285786d984f772b064c773e8cf3636bb48"
+ },
+ "git": {
+  "manifest_commit": "a3d781d491007502f00ba9c825d41c333794a620",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v5.sha256.tsr",
+   "time": "2026-12-20T20:35:11Z"
+  },
+  "head_at_measure": "a3d781d491007502f00ba9c825d41c333794a620"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "e49f22a1e63b45781c49d618ff97f37084335996b84708879d14421a9d7088cf"
+ },
+ "python": "3.9.6",
+ "metric": "char",
+ "groups": 467,
+ "coverage": 0.9443,
+ "score": 0.7879,
+ "controls": {
+  "n": 200,
+  "seed": 16750732,
+  "best": 0.2391,
+  "p95": 0.2031,
+  "mean": 0.1453,
+  "sd": 0.0404,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 15.9,
+ "criterion": {
+  "threshold": 0.7,
+  "margin": 0.3,
+  "bar": 0.7
+ },
+ "verdict": "VALIDATED"
+}

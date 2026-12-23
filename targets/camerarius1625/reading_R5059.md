@@ -1,42 +1,32 @@
-# R5059 (The Hague, 15/25 April 1625): the enciphered words read in their sentences
+# R5059: Ludwig Camerarius to Axel Oxenstierna, The Hague, 15/25 April 1625
 
-Clear Latin of the copy around each run, with the run replaced by its reading in braces. `{word}` = the decode spells the word; `{word~}` = read with one or two numbers that do not give the expected letter (listed in runs.tsv, note column); `[x]` = letters lost at a cut edge or in the gutter, supplied from the sense; `{[...]}` = run not read. English for the enciphered words follows each line. Cipher runs: 19; strict (decode = reading): 11; read with corrections or gaps: 7; not read: 1.
+Runs of numbers: 19. Given by the key: 16, namely 14 on the copy's own numbers (no mark) and 2 with lost numbers taken from the print (⁺). Words taken from the print: 3 (°). Open: 0.
 
-- P2 run 01: Causae sane graves ac verae sunt, cur [line break] {[le]gatum~} ad 2,22,...  
-  English: envoy
-- P2 run 02: 26,9. ad {conventum} hic fu-turum non miserit  
-  English: assembly (acc.)
-- P2 run 03: inprimis de contrahendo communi {foedere} Nam Dn.  
-  English: alliance (abl.)
-- P2 run 04: communi 4,...,80. Nam Dn. {Spensius~} non hic manet  
-  English: Spens
-- P2 run 05: ut cunctae [line break] {diffidentiae~} causae evellantur  
-  English: of distrust
-- P4 run 06: ut aequalem uter-[gutter] ... [line break] {[...]} 32,17,41,...  
-  English: (not read; decodes qex)
-- P4 run 07: 72,29,104. {exercitum~} educat, maxime  
-  English: army (acc.)
-- P4 run 08: Huic quidem ab initio [line break] {Germani} Principes non facile acce-dent  
-  English: German
-- P4 run 09: sed cum viderint tres {reges} Evangelicos cum Venetis  
-  English: kings
-- P4 run 10: Fabia nuper haec perscripta trans-...ijs. De {portubus} rem liquidam esse  
-  English: ports
-- P4 run 11: et ille, nisi fallor, a Gedeone in- [line break] {[Po]merania~} facile impetrari posset  
-  English: Pomerania
-- P4 run 12: de his aliis-que cum Dn. {Belinio} nostro. Is ipse  
-  English: Bellin (dat./abl.)
-- P5 run 13: penitus. Tum ut singuli {reges} singulos habeant  
-  English: kings
-- P5 run 14: singuli ... singulos habeant {exercitus~} uti hanc rem subiici saepius  
-  English: army
-- P5 run 15: Germanicus autem ... quae Dn. {Spens} mandaverit, hic videlicet  
-  English: Spens
-- P5 run 16: Sed ma-...res in se ipso gloriosissimus {rex} stimulos habet, propria virtutis  
-  English: king
-- P5 run 17: Ulysses nunc magnam [struck-through figures] [line break] {[S]axoniae~} partem ad se traduxit  
-  English: of Saxony
-- P5 run 18: et qui superioribus annis ... -um Eutropio {uniti} fuerunt. Hi omnes  
-  English: united
-- P5 run 19: Ptolomaei parum interest, cui suas pecunias det, modo {Austriaca} illa potentia diminutionem  
-  English: Austrian
+The clear Latin is that of the printed edition, M. G. Schybergson, *Sveriges och Hollands diplomatiska förbindelser 1621-1630* (Helsingfors 1881), transcribed from its page images; it was not compared word for word with the Uppsala copy. The words in numbers were read on the copy and compared with the print.
+
+Two marks show what the edition gave:
+
+- ⟦word⟧, no mark: a word written in numbers; the key gives every letter from the copy's own numbers (u = v, i = j = y; capitals and word division ours).
+- ⟦word⟧⁺: the key gives every letter, but one or more numbers are lost on the photograph and were taken from the print (`runs.tsv` names them).
+- ⟦word⟧°: the key does not give this word, because a number gives another letter; the word is the one printed beside the numbers in 1881.
+- Where groups are joined in one pair of brackets, they take the weaker mark (° before ⁺ before none).
+- An open word is a hole in its place.
+- Round brackets after a cover name, e.g. Menelai (regis Angliae), are the editor's of 1881.
+- English: translation_R5059.md.
+
+## Letter of 15/25 April 1625, from the second paragraph (the opening is in reading_R5058.md) (Schybergson no. XXV, pp. 203-208)
+
+Causae sane graves ac verae sunt, cur ⟦legatum⟧ ad ⟦conventum⟧ hic futurum non miserit, aut mittere forte adhuc non possit. Sed cum Ucalegon (Rex Angliae) hunc instituerit, et Ulysses (Rex Daniae) se ad illum suos missurum esse denunciaverit, verendum est, ne ut multa alia, ita etiam hoc Lentulus (Rex Daniae) in suum commodum vertat. Sed facile hoc per Varronem (Rutgersium) diverti posset, si litteras fiduciae, et magis specialia mandata haberet, inprimis de contrahendo communi ⟦foedere⟧. Nam Dn. ⟦Spensius⟧° non hic manet, sed recta in Biscaiam (Sueciam) iturus est. Nos vero sic censuimus, hic ante omnia firmandum, ut firma perpetuaque sit inter Gedeonem (Regem Sueciae) et Lentulum (Regem Daniae) amicitia, ut cunctae ⟦diffidentiae⟧ causae evellantur penitus. Tum ut singuli ⟦reges⟧ singulos habeant ⟦exercitus⟧° sicuti hanc rem subieci saepius. Neque enim aliter fieri posse apparuit, cum Ulysses (Rex Daniae) eo rem perduxisset, ut Menelaus (Rex Angliae) cupidius huius oblata, quam Gedeonis (Regis Sueciae), utpote minoris oneris, arripuerit, vel potius, cum sententiam suam pro more mutavit, sicuti ex actis constat. Germanicus (Princeps Walliae) autem quae Dn. ⟦Spens⟧ mandaverit, hic videlicet plenissime, et simul quae hic cognovit, plenius ad Herum referet, ut pluribus ea commemorare nunc opus non sit.
+
+Satis video, cur in ista inopinata rerum conversione ad Ulyssis (Regis Daniae) declarationem subsecuta Scipio Africanus (Rex Sueciae) se affectasse aliquid prudenter caveat. Sed profecto affectatio dici non potest, quando generosus aliquis Rex aut Princeps ultro ad opem ferendam oppressis accurrit. Quin quod iamdudum, ut hoc faceret Gedeon (rex Sueciae), et nuper etiam invitatus est, non tantum a Davide (Rege Bohemiae), sed ab ipso etiam Menelao (rege Angliae) et Germanico (principe Walliae)? Invitabitur etiam procul dubio ulterius et exquisitius coniunctim ab omnibus, qui hic convenient. Sed maiores in se ipso gloriosissimus ⟦rex⟧ stimulos habet, propriae virtutis, et verae gloriae incitamenta. Cumque statim ab initio expeditionem versus Sicambriam (Silesiam) sibi proposuerit, facilius eam nunc, ni fallor, prosequi poterit cunctis fere locis Severo (Caesare) et Alcimo (rege Hispaniae) aliis facientibus negotium. Hoc etiam ipse Lentulus (Rex Daniae), si serio et sincere agit, quod agit, expetet. Alexander (Bethlen Gabor) vero nihil aliud, quam eiusmodi expeditionem, exoptat, procul dubio iam abrupturus tractatus pacis, si de illa certus esset.
+
+Fateor in sola spe certum fundamentum collocari non posse, et ubi media sufficientia in promptu non sunt, non sine periculo res magnas suscipi. Verum quando metus plaerorumque occupavit animos, tum admodum difficile est hos eo perducere, ut aperte in partes veniant, qui si potentiores se movere conspiciunt, ultro accessuri essent. Ulysses (Rex Daniae) nunc magnam ⟦Saxoniae⟧⁺ partem ad se traduxit, restant Graeci (Hanseatici), et qui superioribus annis cum Eutropio (Rege Bohemiae) ⟦uniti⟧ fuerunt. Hi omnes lubentius Gedeoni (regi Sueciae), quam Lentulo (regi Daniae) suas vires adiuncturi essent. Etiam Ptolomaei (regis Galliae) parum interest, cui suas pecunias det, modo ⟦Austriaca⟧ illa potentia diminutionem aliquam patiatur. Neque dubitandum est, si omnibus idem scopus salutis publicae ex animo est propositus, facile media reperiri posse, ut aequalem uterque ⟦rex exercitum⟧° educat, maxime ubi prius firmum inter cunctos foedus conclusum fuerit.
+
+Huic quidem ab initio ⟦Germani⟧ Principes non facile accedent, sed cum viderint tres ⟦reges⟧ Evangelicos cum Venetis (Ordinibus Belgicis) coniunctos singulari foedere, nulla illis amplius dubitandi ratio superesse possit. Cupidos vero celerioris liberationis ex malis, in quibus tamdiu gemunt, nihil magis torquet, quam temporis ratio. Actum enim profecto esset, si Deus actionibus humanis felices successus largiri vellet, de Alcimo (rege Hispaniae) pariter et Julio Vindice (Caesare), si concurrentibus tot in locis tot Regibus simul et eodem tempore Gedeon (rex Sueciae) sua arma inferret Sicambriae (Silesiae). Quae vero ex intervallo fiunt, et lentiora et plerumque difficiliora sunt. Josephus (Camerarius) inprimis Ulyssis (regis Daniae) ingenium metuit, ne brevi de ardore suo remittens periculosis de pace tractatibus nos involvat. Quod facere non posset arctiore foedere constrictus, et se videret, nisi pergeret et ipse, tum omnem sibi fortitudinis laudem a Sc. Africano (rege Sueciae) praereptam iri.
+
+Magnum etiam procul dubio pondus habebunt, quae a Fabio (Radzivilio) nuper huc perscripta transmisi. De ⟦portubus⟧ rem liquidam esse debere, in confesso est. Verum si Lentulus (rex Daniae) officium facit, non nisi uno opus esset, siquidem versus Sicambriam (Silesiam) expeditio fieret, et ille, nisi fallor, a Gedeone (rege Sueciae) in ⟦Pomerania⟧⁺ facile impetrari posset. Contuli, sed breviter adhuc, de his aliisque cum Dn. ⟦Belinio⟧ nostro. Is ipse nunc ad Ill. Gen:tem V:am scribet, et quidem ut non dubito, me accuratius omnia subiiciet. Si Varro (Rutgersius) fiduciae litteras et pleniora mandata brevi acciperet, maxime hoc e re communi futurum esset, et ita diligentius et uberius cunctis circumstantiis negotiorum excussis, praeparatisque unanimiter ad haec necessariis, felicius cum bono Deo institui ex hoc loco ad Gedeonem (regem Sueciae) legatio posset. Interim in fide et industria nostra, quantum permittet nostra imbecillitas, nihil praetermissuri sumus, ut promoveantur consilia nostra ad Reip. afflictae salutem, et ut Gedeonis (regis Sueciae) in omnibus accurata habeatur ratio, quemadmodum par est et eius honor et gloria postulat.
+
+Hactenus scripseram, cum commode etiam cum ipso Gellio (Rutgersio) et Andreae (electoris Brandeb.) Legato de tota re collocutus sum. Uterque suas etiam rationes nunc exponet, et nos cuncti simul coniuncti fideli studio in posterum quoque laborabimus, ut satisfiat, quantum potis, heroicis Gedeonis (regis Sueciae) intentionibus. Varro (Rutgersius) quidem vigore epistolae in principio harum litterarum allegatae citra obligationem suo munere defungetur. Ego inter alia haec suggeram, ut si Sc. Africanus (rex Sueciae) expeditionem illam adeo laudabilem susceperit, et postea iterum petatur bello a Sosthene (rege Poloniae), tum Drusus (princeps Walliae) illi suppetias ferat gratitudinis loco. Si alia quoque in bonum Gedeonis (regis Sueciae) necessaria occurrent, nihil desiderari in mea fide patiar. Tantum celeriter curetur, ut Varro (Rutgersius) ulteriora mandata accipiat. Cetera hic ipse perscripset, in primis de morte Principis Mauricii, qui nudius tertius placide obiit. Magnus certe Heros ac Princeps cecidit in hoc populo Belgico. Deus ruinam hanc divina ope resarciat.
+
+Plura temporis angustia non permittebat. Rogo ignoscatur properatae et incultae scriptioni. S. R. M:ti devotissimi animi obsequia, Tuae vero Ill:ri Gen:ti summi cultus officia submisse defero. B. V. Loco consueto, 15/25 Aprilis anno 1625. Jam mihi indicatur, profisisci in castra Ordinum Delegatos, qui Principem Henricum loco fratris defuncti summum Praefectum rei bellicae, terra marique declarent, ac iusiurandum ab eo exigant. Deus faxit ut felicia sint eius imperii initia.
+

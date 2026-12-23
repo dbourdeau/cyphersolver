@@ -1,6 +1,6 @@
 # PO in Le Figaro, 23 October 1889
 
-Status: in progress (read, 32 of 32 coded signs; the write-up page is still owed: it needs a cipher snip cut from Müller's crop and a claims review; two points are asked of the contributor, below)
+Status: no write-up (read from existing decipherment; by Reinhard, 25 Nov 2026, with Müller's POYA table; 32 of 32 coded signs checked against Müller's crop)
 
 [Catalogue 5884](https://cyphersolver.com/solve/5884.html) · [Le Figaro at Gallica](https://gallica.bnf.fr/ark:/12148/cb34355551z/date18891023) · [Didier Müller's crop](https://www.apprendre-en-ligne.net/crypto/Figaro/1889/18891023-PO.jpg) · [Müller's crop of POYA, 16 Oct 1889](https://www.apprendre-en-ligne.net/crypto/Figaro/1889/18891016-POYA.jpg) · [Daniel Navarro Leiva's transcription](https://github.com/Dani-Navarr0/Ciphers/blob/5b0481799d3f5b2713c0e5c915e9ca9d22126dad/Le%20Figaro%20Unsolved/Mercredi%2023.10.1889%20-%2018891023-PO.md) · [Issue #2053](https://github.com/dbourdeau/cyphersolver/issues/2053)
 
@@ -20,20 +20,26 @@ A short personal notice: the advertiser acknowledges letters and says a further 
 
 The notice is read with the table of another notice, POYA of 16 Oct 1889, which is credited in Didier Müller's index to Müller (dm): a simple substitution of letters and digits, 13 signs: `0=T 1=C 3=I 4=L 5=E 7=P 8=R f=O m=S o=T q=V t=M z=A` ([key.tsv](key.tsv), as given in the issue). Both the digit 0 and the lowercase o stand for T; no sign of the notice is left out or reassigned. All 32 coded signs have a value, and 13 of the table's 13 signs occur.
 
-Check made here (the crop of POYA was opened): the groups 450, mzt, 7fmo and 85mo and the signature B. recur on 16 Oct, where 450 mzt tzo 7fmo 85mo read LET SAM MAT POST REST with the same table, which supports the choice of key independently of this reading. Müller's own table was **not** seen here: it is reproduced from the issue, whose contributor retrieved it again on 13 Dec 2026 from the index (the 16 Oct 1889 date, key tables enabled, row 18891016-POYA) and reports that the 13 entries used agree in both tables. A link to the exact page for citing is asked of the contributor (below).
+Check made here (the crop of POYA was opened): the groups 450, mzt, 7fmo and 85mo and the signature B. recur on 16 Oct, where 450 mzt tzo 7fmo 85mo read LET SAM MAT POST REST with the same table, which supports the choice of key independently of this reading. The key file was first reproduced from the issue. On 22 Dec 2026 the index was queried by date (16 and 23 Oct 1889): the POYA row credited to dm prints the table, and all 13 entries used here agree with it.
 
 ## How the key was obtained
 
-An existing key (Müller's POYA table), newly matched to this notice by Anxo (@jgs), 12 Dec 2026, with OpenAI Codex (GPT-6). The reading is the contributor's; the maintainer review of 13 Dec 2026 (an AI agent, not a person) re-applied the table to the 32 signs of Müller's crop (`python3 targets/figaro1889po/replay.py`; docs/_replay.py: 32 of 32 signs exact) and reproduced R TES LET MERCI RECEVR LET SAM POST REST. No cryptanalysis was done: the key was not found here and the 32 signs are too few for a test of it.
+An existing key (Müller's POYA table), matched to this notice by Reinhard on 25 Nov 2026 (above) and again, independently, by Anxo (@jgs), 12 Dec 2026, with OpenAI Codex (GPT-6). The reading is the contributor's; the maintainer review of 13 Dec 2026 (an AI agent, not a person) re-applied the table to the 32 signs of Müller's crop (`python3 targets/figaro1889po/replay.py`; docs/_replay.py: 32 of 32 signs exact) and reproduced R TES LET MERCI RECEVR LET SAM POST REST. No cryptanalysis was done: the key was not found here and the 32 signs are too few for a test of it.
 
 ## Published before?
 
-The key is Müller's (index entry POYA, 16 Oct 1889, credited to dm). The contributor reports on 13 Dec 2026 that Müller's index now credits the reading of 23 Oct 1889 to jgs; the maintainer review could not query the index (its form returned a generic list), so this was not seen here. Daniel Navarro Leiva's repository lists the notice as unsolved. Not checked: other PO notices, and other uses of the POYA key.
+Yes. Checked on 22 Dec 2026, in order of date:
 
-## Asked of the contributor
+- Reinhard (aureleindicia), 25 Nov 2026: [catalogue of readings, first commit c7861afa, line 191](https://github.com/aureleindicia/figaro-cryptogrammes/blob/c7861afa1c3114bacf3229d631e913dc6cd5a994/dechiffrements/CATALOGUE.md#L191) gives the notice under the key POYA as "r. tes. let. merci. recevr. let. sam. post. rest.", among the confirmed readings. It is the same reading, 17 days before the contributor's.
+- Anxo (@jgs), 12 Dec 2026, issue #2053: the same key and reading, matched independently; the issue reports no earlier reading found. Müller's index credits the reading to jgs (seen 22 Dec 2026).
+- Daniel Navarro Leiva, 13 Dec 2026: [the same key and reading](https://github.com/Dani-Navarr0/Ciphers/blob/e66b9ca7591839b3f04c0b76ce95624f79ad9e95/Solved/Le%20Figaro/1876-1900%20simple%20keys/Mercredi%2023.10.1889%20-%2018891023-PO.md), found by applying Müller's tables to the unsolved notices.
 
-- Link the exact page or table of Müller's POYA entry (values 0, 1, 3, 4, 5, 7, 8, f, m, o, q, t, z) so that it can be cited; the contributor's reply of 13 Dec gives the requests, which this folder has not run.
-- Whether Müller's index lists a reading for 23 Oct 1889 apart from the contributor's: reported as credited to jgs (above), not seen here.
+The key is Müller's (index entry POYA, 16 Oct 1889, credited to dm). Müller and Navarro Leiva expand the verb as *recevr[as]*. The HCPortal AI register (local copy, 2,184 records) has no Figaro record.
+
+## Points asked of the contributor, answered
+
+- Müller's POYA table: the contributor's reply of 13 Dec 2026 gives the request that returns it. It was run on 22 Dec 2026 and the 13 values agree. The index is a form, so there is no direct link to the row.
+- Whether Müller lists another reading for 23 Oct 1889: no, the row is credited to jgs.
 
 ## Transcription doubts
 
@@ -46,8 +52,8 @@ The key is Müller's (index entry POYA, 16 Oct 1889, credited to dm). The contri
 
 ## Escalation
 
-- [x] siblings. The POYA notice of 16 Oct 1889 (the key's source) was opened and shares four groups; other PO or POYA notices were not searched for here.
-- [x] known-keys and print. Müller's index (credited to dm) is the key's source; Navarro Leiva's repository was checked for a reading (above).
+- [x] siblings. The POYA notice of 16 Oct 1889 (the key's source) was opened and shares four groups; other POYA notices exist among Müller's crops (September to December 1889) and were not opened here.
+- [x] known-keys and print. Müller's index (credited to dm) is the key's source; the repositories of Reinhard and Navarro Leiva were checked for a reading (above).
 - [n/a] clear-pages, key rebuild, retry. All 32 signs read with the existing key.
 
 ## Reproduction
@@ -62,4 +68,4 @@ Double brackets in the transcription mark the nine cipher groups; the heading an
 
 The contributor used OpenAI Codex (GPT-6) for research, cryptanalysis, image review, programming, translation and drafting, and asked that the credit read Anxo (@jgs); "no independent review is claimed". The review that reproduced the reading was made by an AI agent for the maintainers; no human sign check is claimed. Source gallica.bnf.fr / Bibliothèque nationale de France; Didier Müller's public crops are linked only.
 
-Crop SHA-256 and a stored copy of the crop: not held in this folder. No write-up page yet: it needs a cipher snip cut from the crop and the claims review.
+Crop SHA-256 and a stored copy of the crop: not held in this folder. No write-up page: the reading was published before.

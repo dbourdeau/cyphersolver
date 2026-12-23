@@ -1,0 +1,20 @@
+Reader K, done 2026-12-21.
+page	rows
+0046R	33
+0047L	30
+0050R	32
+0051L	30
+0051R	29
+0052R	30
+0063R	38
+0064L	39
+0080Rb	29
+GLOSSES_K.tsv	27 rows
+
+Notes:
+- PIL was not available to python3 on this machine; crops were made with macOS sips instead (work/crop.sh). Crops are in K/work/.
+- Small serial figures written by another hand before cipher stretches (often with a slash or bracket) are given as <n> where they stand, also when not at a paragraph start: 0046R 22; 0050R 2, 12, 17, 25, 29; 0051L 15; 0051R 17, 24; 0052R 6; 0063R 1 (a marginal "4.)" before the heading), 8, 23, 30; 0064L 27. Strip the mid-line ones if only paragraph-start serials are wanted.
+- Not transcribed: the small figures "2." and "1" over two cipher groups in 0047L line 6 (they look like reordering marks).
+- Signatures/dockets at page foot (e.g. "manteuffel du 5e Janv:") are given as lines.
+- 0064L: two notes in the left margin, in another hand. They are listed in GLOSSES_K.tsv marked [margin], not in the page file.
+- 0080R: only the right-hand column. The letters A., B., C. and the numbers 1.-3. at the edge of the left column were left out.

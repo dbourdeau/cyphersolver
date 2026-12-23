@@ -4,7 +4,7 @@
 Villarreal también me piden algo en cuenta del presupuesto de este mes. Carezco absolutamente de recursos. No hay
 importaciones ningunas, el comercio se niega á toda operación por el año fiscal que concluye el último de éste, y los
 revoldes continúan en sus tentativas de subvertir el orden. Por diversos telegramas* he pedido se me remitan fondos
-{para} pago de mi {fuerza}, y {ni} se me ha {contestado}. *En esta situación y con semejante estado de cosas* no sé lo
+para pago de mi {fuerza}, y {ni} se me ha {contestado}. *En esta situación y con semejante estado de cosas* no sé lo
 que sucederá, porque las *cuestiones de estómago no tienen espera. Suplico á U. se sirva contestarme para saber á qué
 debo atenerme.*
 

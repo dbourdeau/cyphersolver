@@ -1,0 +1,148 @@
+{
+ "schema_version": 1,
+ "target": "buzanval1606",
+ "title": "Buzanval to Villeroy, The Hague, 29 September 1606 (BnF fr. 15952, f. 44r): deciphered at the time; partial key of 33 signs from the gloss, not tested",
+ "documents": [
+  {
+   "id": "bnf-fr15952-f44r",
+   "shelfmark": "BnF, Département des manuscrits, Français 15952, ff. 43-44, Gallica ark:/12148/btv1b90609143, views 90-92",
+   "date": "29 Sep 1606",
+   "year": 1606,
+   "country": "Dutch Republic",
+   "route": "The Hague -> Paris",
+   "places": {
+    "from": "The Hague",
+    "to": "Paris"
+   },
+   "language": "French",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Decipherment of the time written above the cipher, smaller than the cipher and ahead of it.",
+    "partial": false
+   },
+   "length": {
+    "tokens": "unknown",
+    "unit": "mixed",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Gallica images (Source gallica.bnf.fr / BnF), linked, not reproduced",
+    "image_quality": "good",
+    "notes": "Only f. 44r (view 92) was used, aligned by eye; no transcription is filed. Not checked by a person."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "Letter-like signs for letters; numbers and signs for syllables, words and names (84 ce, 91 de, 98 est, 36 Espagne).",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": "unknown",
+  "diacritics": {
+   "used": "unknown"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words",
+    "places"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "none",
+  "sibling_key": "By eye, not the key of targets/aerssens1607, targets/jeannin1607 or Tomokiyo's Buzanval 1601."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The interlinear decipherment of 1606 on the letter itself.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout found the item and set the rules. AI agents did the rest; no person has checked the readings.",
+  "tools": [
+   "none"
+  ],
+  "models": [
+   "claude-opus-5-6 (alignment by eye, partial key)"
+  ],
+  "first_date": "2026-12-07",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "33 values taken by eye from the gloss of f. 44r. No page kept apart, no score computed.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Six lines listed as bare in the vetting of 19 Dec 2026: the last three fall on the end of the gloss; the first three were not read in full.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Values taken from the interlinear gloss of 1606 on one page; 33 signs, many seen once.",
+  "contribution": [
+   "key recovered",
+   "catalogue correction"
+  ],
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "validation": {
+   "date": "2026-12-22",
+   "verdict": "not applicable",
+   "notes": "Not tested: no page was kept apart and no score was computed."
+  },
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "partial key from the gloss of 1606, not tested; with Claude agents",
+    "date": "2026-12-22"
+   }
+  ],
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "Other glossed lines of ff. 43-47 not transcribed",
+    "blocker": "not-attempted"
+   },
+   {
+    "item": "Key not tested",
+    "blocker": "not-attempted"
+   }
+  ],
+  "notes": "No reading is claimed. The letter was deciphered in 1606."
+ }
+}

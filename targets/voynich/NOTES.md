@@ -1134,3 +1134,17 @@ the published evidence and ten checks made on library scans (zodiac cycles score
 battlements, the Latin-letter notes, month names, dress, vessels, the Arizona radiocarbon report read in
 full); working reports are in `origin/`. Reading: Alpine belt, about 1405 to 1440, weight somewhat on the
 German-speaking side. Comparison composites that contain other libraries' images are kept out of the repository.
+
+**Origin map (22 Dec 2026).** `docs/voynich-map/` is an interactive map of the later provenance work, linked from section 11
+of the page. Its counts are larger and supersede the small samples above. Working area: the German-speaking lands, the
+Alps and northern Italy, low confidence; no town, workshop or person identified; not peer reviewed. It shows small credited
+details from other libraries. Daniel chose to publish all of them, including 12 whose reuse terms are restricted or
+unconfirmed (Vatican Chig. F.VII.158 and Urb. lat. 1425; Morgan M.855; BNCF Pal. 586; SBB germ. fol. 1191; Graz Ms 286;
+Augsburg II.1.2° 109; GNM Hs 18792; the St. Louis Hausbuch; ÖNB Cod. 1842 as shown in Ponzi's 2016 survey; the murals at
+Marseiller and Abondance). To take one down, replace its file in `docs/voynich-map/img/`. The generator is kept outside the
+repository.
+
+**Origin map, second update (22 Dec 2026).** Added: Getty Ms. 26 (Milan, about 1400, notched battlements) and Vienna Cod. 3085
+(crossbow archer, about 1469-75, Salzburg by its calendar only); a table of nine regions against five clues, in which no region
+is shown to fit both the human archer and the notched castle; the Twins, Crab and Pisces checks (no clue passed); castle counts for
+the Low Countries (0 of 10) and England (0 of 8); and the published quire figures of Busonero 2022.

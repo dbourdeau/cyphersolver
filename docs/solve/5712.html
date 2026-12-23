@@ -52,7 +52,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 5712 · class C · priority 3.0 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 5712 · class C · priority 3.0 · attempted, open</p>
   <h1>Valentin cipher notice in Le Figaro, 1878-10-10</h1>
   <p class="sub">Two full lines of mixed letters, digits and cross-like marks before the signature Valentin. Starts approximately P184q7 vd5ph.</p>
   <dl class="facts">
@@ -91,19 +91,22 @@ THE CIPHER
     - Müller's current cipher-advertisement index: https://www.apprendre-en-ligne.net/crypto/Figaro/index.php
 
 WHAT IS KNOWN
-  Status: The exact crop of the original newspaper was visually reviewed and listed only in the live unresolved query. No running reading of this notice was identified. The symbol use and final 2t-1-8 resemble the V. T. A. family. No known decoded same-rubric item appeared.
-  Outcome so far: not yet attempted by the project
+  Known so far (checked 21 Oct 2026): Decoded, not read, in targets/figaro1878valentin (Andrew Beling): the published V. T. A. alphabet gives LUNDY MINUIT and ENOUGH ... ALL TIME, 5 of 10 printed groups; no connected sentence.
+  Still open: The other five groups, among them one with an unidentified sign.
+  History and prior art: The exact crop of the original newspaper was visually reviewed and listed only in the live unresolved query. No running reading of this notice was identified. The symbol use and final 2t-1-8 resemble the V. T. A. family. No known decoded same-rubric item appeared.
+  Outcome so far: attempted, open: decoded, not read (targets/figaro1878valentin)
   Check first: Work from the printed image and compare recurring headings and ciphertext with other dates. Preserve punctuation and case.
   Class C: no key and no deciphered sibling is known, so expect a ciphertext-only attack.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/figaro1878valentin/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/figaro1878valentin/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/figaro1878valentin/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -143,7 +146,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/figaro1878valentin/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+5712&amp;target=catalogue+5712
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -159,12 +162,12 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> Two full lines of mixed letters, digits and cross-like marks before the signature Valentin. Starts approximately P184q7 vd5ph. (https://www.apprendre-en-ligne.net/crypto/Figaro/1878/18781010-Valentin.jpg; checked 2026-12-08 by dbourdeau with Codex) <a href="https://www.apprendre-en-ligne.net/crypto/Figaro/1878/18781010-Valentin.jpg" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 21 Oct 2026</span> Decoded, not read, in targets/figaro1878valentin (Andrew Beling): the published V. T. A. alphabet gives LUNDY MINUIT and ENOUGH ... ALL TIME, 5 of 10 printed groups; no connected sentence.</p><p class="ko"><i class="o">open</i> The other five groups, among them one with an unidentified sign.</p>
 
-
-<p><b>Status and prior art.</b> The exact crop of the original newspaper was visually reviewed and listed only in the live unresolved query. No running reading of this notice was identified. The symbol use and final 2t-1-8 resemble the V. T. A. family. No known decoded same-rubric item appeared.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project.</p>
+<p><b>History and prior art.</b> The exact crop of the original newspaper was visually reviewed and listed only in the live unresolved query. No running reading of this notice was identified. The symbol use and final 2t-1-8 resemble the V. T. A. family. No known decoded same-rubric item appeared.</p>
+<p><b>Outcome so far.</b> attempted, open: decoded, not read (targets/figaro1878valentin)</p>
 <p><b>Check first.</b> Work from the printed image and compare recurring headings and ciphertext with other dates. Preserve punctuation and case.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/figaro1878valentin/NOTES.md" rel="noopener">targets/figaro1878valentin/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/figaro1878valentin" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -187,7 +190,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=d9907ca9"></script>
+<script src="catalogue-data.js?v=1887d37f"></script>
 <script src="site.js?v=24d6371d"></script>
 </body>
 </html>

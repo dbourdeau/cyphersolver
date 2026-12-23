@@ -1,0 +1,55 @@
+{
+ "time_utc": "2026-12-21T16:42:16Z",
+ "params": {
+  "alpha": 0.2,
+  "beta": 2.0,
+  "sweeps": 25,
+  "nseeds": 30,
+  "minsup": 1,
+  "best_seed": 22,
+  "train_logscore": -796.3115725851202
+ },
+ "n_tokens_test": 41,
+ "n_jokers_test": 0,
+ "n_nonjoker_test": 41,
+ "n_covered": 32,
+ "lex_size": 72,
+ "C": 0.7804878048780488,
+ "M_reel": 0.37037037037037035,
+ "letters_good": 20,
+ "letters_pred": 54,
+ "per_line": {
+  "12": {
+   "good": 4,
+   "pred": 13,
+   "covered": 8,
+   "nonjoker": 13
+  },
+  "13": {
+   "good": 5,
+   "pred": 19,
+   "covered": 11,
+   "nonjoker": 13
+  },
+  "14": {
+   "good": 11,
+   "pred": 22,
+   "covered": 13,
+   "nonjoker": 15
+  }
+ },
+ "perm": {
+  "max": 0.26,
+  "mean": 0.1189044702160268,
+  "p95": 0.18867924528301888
+ },
+ "shift": {
+  "max": 0.391304347826087,
+  "mean": 0.24713244965106163
+ },
+ "max_all": 0.391304347826087,
+ "n_witness_ge_real": 1,
+ "criterion_initial": {
+  "ok": false
+ }
+}

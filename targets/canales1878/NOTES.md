@@ -1,9 +1,9 @@
 # canales1878: Servando Canales to the Ministry of War, Camargo and Matamoros, April-July 1878 (catalogue 11485)
 
 **State: decoded, not read (no reading_review yet).** Six cipher telegrams of General Servando Canales are decoded with
-every slip marked: 163 of 213 cipher words sure (76.5%), 44 probable, 6 holes. The pre-registered held-out test **failed
-its absolute bar** (0.811 < 0.85) while clearing the margin over shuffled keys (+0.39). Nothing here has been read by a
-person.
+every slip marked: 177 of 215 cipher words sure (82.3%), 34 probable, 4 holes. Two of the six have a decipherment of the
+time in the same file (14 June and 21 June). The pre-registered held-out test **failed its absolute bar** (0.811 < 0.85)
+while clearing the margin over shuffled keys (+0.39). No person has read the texts.
 
 ## The documents
 
@@ -16,11 +16,13 @@ Telegram forms of the Líneas Telegráficas del Gobierno Federal, signed by Serv
 | id | PDF pages | date | from | role |
 |---|---|---|---|---|
 | key source | 5-6 / 7 | 30 Apr 1878 | Matamoros | cipher telegram and its decipherment of the time |
+| key evidence | 34 / 33 | 7 Jun 1878 | Matamoros | cipher telegram and its decipherment of the time |
+| key evidence | 49 / 48 | 5 Jul 1878 | Matamoros | cipher telegram and its decipherment of the time |
 | 9921-A | 13 | 27 Apr 1878 | Camargo | training |
 | 9921-S14 | 14 | 27 Apr 1878 | Camargo | decoded after the test |
-| 9921-S29 | 29 | 14 Jun 1878 | Matamoros (to Gen. Manuel González) | decoded after the test (not in entry 11485) |
+| 9921-S29 | 29 / 27 | 14 Jun 1878 | Matamoros (to Gen. Manuel González) | decoded after the test; decipherment of the time on p. 27 (not in entry 11485) |
 | 9921-S42 | 42-43 | 19 Jun 1878 | Matamoros | decoded after the test |
-| 9921-S46 | 46 | 21 Jun 1878 | Matamoros | decoded after the test (not in entry 11485) |
+| 9921-S46 | 46 / 45 | 21 Jun 1878 | Matamoros | decoded after the test; decipherment of the time on p. 45 (not in entry 11485) |
 | 9921-H | 40-41 | 13 Jul 1878 | Matamoros | held out |
 
 Images: Memórica serves the PDF without an account; no reuse licence was found, so no image or crop is in this folder.
@@ -31,9 +33,12 @@ Images: Memórica serves the PDF without an account; no reuse licence was found,
   "Canales", "9921"; `git grep` on targets/, research/leads.json, unsolved.htm). Our sister target `mierteran1879`
   (exp. 9925, 1879) uses a different system.
 - Catalogue vetting of 21 Dec 2026 (entry 11485): no decipherment filed, no DECODE record.
-- In the file itself: the decipherment of the time of the telegram of 30 April (p. 7), the key source. On p. 41 the
-  ministry noted of the telegram of 13 July "que rectifique su parte en cifras porque no se entiende" and asked Canales to
-  resend it. None of the six targets has a decipherment.
+- In the file itself, the ministry's decipherments of five telegrams: p. 7 for p. 5-6 (30 April, the key source), p. 27 for
+  p. 29 (14 June), p. 45 for p. 46 (21 June), p. 33 for p. 34 (7 June) and p. 48 for p. 49 (5 July). Until 23 December
+  this page said that none of the six targets had one; that was wrong, and the maintainer's review of PR 3082 pointed out
+  the four pages. So the texts of 14 and 21 June are "read from existing decipherment" (`outcome.parts`).
+- The other four targets have none; we looked at all 49 pages. On p. 41 the ministry noted of the telegram of 13 July "que
+  rectifique su parte en cifras porque no se entiende" and asked Canales to resend it.
 
 ## The system and the key
 
@@ -47,10 +52,34 @@ The numbers 1-59 stand for letters in alphabetical order, vowels first:
 
 `key_K0_pair.tsv` (46 values) comes from `pair_alignment.tsv`, a word-by-word alignment of the telegram of 30 April
 (372 numbers) with its decipherment of the time; every one of its values fits the table above, which gives `key.tsv` (K1,
-59 values). The table is our reading of the values found, not a key sheet of the time; j, ñ, rr and x are by structure.
-The clerks slip often: a neighbouring homophone (4 for a, 16 for d), a dropped or doubled letter, a run written twice.
-The clerk of 1878 also paraphrased: where the cipher of 30 April spells *inutil* and *indios*, his decipherment has
+59 values). The table is our reading of the values found, not a key sheet of the time.
+The clerks slip often: a wrong number (4 = u for a in *lado*, 13 = i for o in *pero*), a dropped or doubled letter, a run written twice.
+The clerk of 1878 also paraphrased: where the cipher of 30 April spells *inutil* and *indios*, the decipherment has
 *inservible* and *enganchados*.
+
+### Key evidence from four more pairs
+
+`key_evidence_pairs.tsv` sets the telegrams of 7, 14 and 21 June and 5 July against the ministry's decipherments, word by
+word (`scripts/c_pairs.py` checks and sums it). None of the four was used to build the key. The cipher was read on the
+scan before the clear page was opened; the reader knew the key and, for p. 29, the maintainer's remarks.
+
+| pair | words | letter for letter | one named slip | other word in the clear | left out |
+|---|---|---|---|---|---|
+| p. 27 for p. 29 | 39 | 28 | 8 | 2 | 1 |
+| p. 45 for p. 46 | 26 | 21 | 1 | 4 | 0 |
+| p. 33 for p. 34 | 17 | 14 | 2 | 1 | 0 |
+| p. 48 for p. 49 | 9 | 5 | 3 | 1 | 0 |
+| all | 91 | 68 | 14 | 8 | 1 |
+
+The 68 words bear out 47 of the 59 values, on 270 groups, and no value is contradicted: no slip comes back as a second
+meaning. Five of these values were missing from the first pair: 21 and 43 (h), 22 (j), 27 (ñ), 37 (z). With the first
+pair, 51 values rest on words with a decipherment. *caballada* on p. 5, read correctly now, adds 24 (ll). The other seven
+come from the structure: 31 (rr) also fits *derramamiento* in the telegram of 13 July; 46, 53 and 59 occur only in words
+with a slip; 44, 49 and 57 do not occur at all.
+
+The pairs also show one habit of the clerks: the point inside a pair of numbers is lost (*aduanas* 7 40 46 48 for 7 40 4 6
+48; *fuerzas* 41 48 30 for 41 4 8 30). It explains *que* (29 48) in the telegram of 14 June and *guarnecen* (45 for 4 5) in
+that of 13 July. These words stay probable, because the groups as written do not give them.
 
 ## Held-out test (verification/)
 
@@ -71,24 +100,53 @@ Why it missed: the held-out telegram is the one the ministry could not understan
 (*americanrr*, *baaotante*, *nipipgunpunso*) break the segmentation of every run. Decoded after the measurement, it reads
 as plain Spanish (`texts/reading_H.md`).
 
+Two remarks of 23 December, which change nothing in the test: the 294 numbers include the clear figure 11 of "el dia 11",
+which is not cipher; and the check of p. 40 on the scan found no 7 read as 4, one group left out (a small 3, now
+restored) and one group that can be read (82).
+
+## Figures corrected on 23 December 2026
+
+The 7 of the hand of p. 29 has a bar and looks like a 4. The maintainer named five places on p. 29; the scan confirms all
+five (37 in *fuerzas*, 7 in *hasta* and *para*, 17 in *con* and *actual*). We then checked every figure of the seven
+telegrams. `transcription_corrections.tsv` lists each change with its reason; `scripts/c_correct.py` applies it to the
+hashed files, which stay as they were, and writes `transcription_corrected.txt` and `texts/decryption_*.txt`.
+
+| telegram | 7 read as 4 | other changes |
+|---|---|---|
+| 30 April (p. 5-6) | 2 (*hay*, *caballada*) | 1 (16 for 18) |
+| 27 April (p. 13) | none | 4 (*un*, *y los*, one figure of *vecinos*), and 98 confirmed |
+| 27 April (p. 14) | none | 64 confirmed |
+| 14 June (p. 29) | 5 | 401 where we had put a doubtful 41 |
+| 19 June (p. 42) | 3 (*para*; *remitan* and *me*, already settled on the review sheet) | 68 confirmed |
+| 21 June (p. 46) | none | 4 (three 4s read as 11, one 33 read as 32) |
+| 13 July (p. 40) | none | 2 (82; a small 3 restored) |
+
+The first figure of *fuerzas* on p. 29 stays a slip: the telegram has 401, not 41, so the word stays probable. So does
+*causa*: its 34 is a 34 on the scan.
+
 ## Readings
 
 Readings in `texts/reading_*.md` (normalised Spanish; `{x}` probable, `[x]` supplied, `[...]` unread, clear words in
-italics), notes on every slip and unread run in `reading_notes.md`, raw output in `texts/decryption_*.txt`. Counts are of cipher words only:
+italics), notes on every slip and unread run in
+`reading_notes.md`, raw output in `texts/decryption_*.txt`. A word is sure when its groups give it through `key.tsv` with
+nothing changed, never because the decipherment of the time has it. `word_table.tsv` lists every word and
+`scripts/c_words.py` checks and counts it:
 
 | doc | sure | probable | holes | words |
 |---|---|---|---|---|
-| A (27 Apr) | 28 | 9 | 1 | 38 |
-| S14 (27 Apr) | 28 | 4 | 2 | 34 |
-| S29 (14 Jun) | 23 | 10 | 3 | 36 |
-| S42 (19 Jun) | 20 | 4 | 0 | 24 |
-| S46 (21 Jun) | 20 | 6 | 0 | 26 |
+| A (27 Apr) | 31 | 7 | 1 | 39 |
+| S14 (27 Apr) | 27 | 3 | 2 | 32 |
+| S29 (14 Jun) | 29 | 9 | 1 | 39 |
+| S42 (19 Jun) | 21 | 3 | 0 | 24 |
+| S46 (21 Jun) | 25 | 1 | 0 | 26 |
 | H (13 Jul, held out) | 44 | 11 | 0 | 55 |
-| all | 163 (76.5%) | 44 | 6 | 213 |
+| all | 177 (82.3%) | 34 | 4 | 215 |
 
-Sure + probable 97.2%. Two words of S42 (*remitan*, *me*) became sure after a person compared five doubtful figures with
-samples of the same hand, no values shown (`review_sheet.tsv`, 22 Dec 2026). The other three figures (98, 68, 64) are confirmed as
-written, so they are slips of the cipher clerk. The hashed transcriptions and `texts/decryption_*.txt` keep the first readings. All texts stay *decoded, not read* until another reader records a reading_review.
+Sure + probable 98.1%. The counts before 23 December were 163, 44 and 6 of 213, made by hand. The word table also corrects
+two of them apart from the figures. In S14 we had counted two sure words too many (one is the supplied *a* before *su
+convinaciones*), and *darte* there reads with no change. In S46 we had counted one sure word as probable. On p. 42 a person
+had compared doubtful figures with samples of the same hand, no values shown (`review_sheet.tsv`, 22 Dec 2026): 47 twice,
+and 98, 68 and 64 confirmed as written. All texts stay *decoded, not read* until another reader records a reading_review.
 
 ## Content
 
@@ -100,5 +158,6 @@ Washington.
 
 ## Still open
 
-- Garbled runs in A, S14 and S29: a second, blind transcription of these runs.
+- Four runs not read: "edocoaoln" (A), "oti" and "64 5 7" (S14), "uae" (S29). The figures are as written on the scan, so
+  they are slips of the clerk; a second reader may see the word.
 - Other Canales telegrams in exp. 9925 (PDF p. 2-4, 15-16, 25, 33-34, 40, 47), not yet tried with this key.

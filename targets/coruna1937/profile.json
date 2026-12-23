@@ -1,0 +1,200 @@
+{
+ "schema_version": 1,
+ "target": "coruna1937",
+ "title": "A police telegram about a silver smuggler, Valladolid to La Coruña, 1937 (Arquivo do Reino de Galicia, 32551-116)",
+ "documents": [
+  {
+   "id": "telegram",
+   "read": "read in part",
+   "shelfmark": "Arquivo do Reino de Galicia, Goberno Civil da Coruña, 32551-116",
+   "date": "19 July or 19 September 1937",
+   "year": 1937,
+   "country": "Spain",
+   "route": "Valladolid -> La Coruña",
+   "places": {
+    "from": "Valladolid",
+    "to": "La Coruña"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "The governor's office's own copy, 32551-117, opened after the reading."
+   },
+   "length": {
+    "tokens": 126,
+    "distinct": 71,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Galiciana viewer, full size",
+    "image_quality": "good",
+    "notes": "Two AI readers, the second blind; they agree on 125 of 126 numbers."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic",
+   "homophonic"
+  ],
+  "summary": "Moving strip (cinta móvil): 29 letters over the numbers 10-96, three numbers a letter; the strip moves one place for each letter of a seven-letter key word and then starts again.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 71,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "notes": "Two-digit numbers written in groups of four. Only the length of the key word counts."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The governor's office's copy of 1937, 32551-117, the next item in the file.",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "sibling key",
+   "cleartext context"
+  ],
+  "attack": "sibling key",
+  "human_role": "Andrew Beling set the task and its rules. AI agents transcribed, read, counted and wrote. No person has checked the transcription, reading or translation.",
+  "tools": [
+   "make_key.py",
+   "decrypt.py",
+   "replay.py",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "Claude Opus 5.6"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "sibling key",
+   "technique": [
+    "manual reconstruction",
+    "key-structure hypothesis"
+   ],
+   "what": "The table rebuilt from 32551-210, a telegram with the letters written in by the clerk: 125 of 128 numbers fit. Its hash was taken after a first trial on 32551-116 had already read.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "what": "The table applied to 32551-116 with a key word of seven letters; 7 starts and 29 positions tried, one gives Spanish. 121 of 126 numbers and 16 of 21 words as received.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "what": "The same table on 32551-209, not used before: 38 of 38 numbers.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "The office's copy of 1937 (32551-117) gives the same text; it has passport 178 where the cipher gives 168.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "literature search",
+   "what": "The ban on the export of silver coin, 9 November 1936, in the Boletín Oficial del Estado; no earlier publication of the telegram or table found.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The table was rebuilt from another telegram of the same file on which a clerk wrote the letters.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.762,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "16 of 21 cipher words by decrypt.py (COUNTS.json). The office's copy of 1937 supplies the other five and has setenta where the key gives sesenta.",
+  "verification": [
+   "matched control",
+   "contemporary decipherment",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "key_evidence": "make_key.py; held-out test on 32551-209.",
+  "gaps": [
+   {
+    "item": "territorio, de, Casanova, ocho, frontera: one wrong number each",
+    "blocker": "needs-physical-access",
+    "detail": "The words are certain from the office's copy. The outgoing copy at Valladolid or the copies sent to Lugo, Oviedo, Pontevedra and Orense would show where the slip was made."
+   },
+   {
+    "item": "sesenta or setenta (passport 168 or 178)",
+    "blocker": "needs-physical-access",
+    "detail": "The same papers."
+   }
+  ],
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "The office of the civil governor of La Coruña: its copy, 32551-117",
+    "date": "1937"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "The clerk who wrote the letters on 32551-210",
+    "date": "1937"
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "Andrew Beling, with AI agents: table, reading, translation",
+    "date": "2026-12-22"
+   }
+  ],
+  "texts": [
+   {
+    "reading_review": {"grade": "B", "by": "PR review of #3237 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Telegraphic Spanish; reads as sentences with five marked holes, and agrees with the office copy."},
+    "doc": "telegram",
+    "label": "Police chief, Valladolid, to the civil governor, La Coruña, 1937",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.762,
+    "cipher_words": 21,
+    "holes": 5,
+    "cipher_markup": "⟨⟩",
+    "summary": "The police chief at Valladolid asks five provinces to watch and search Antonio Saintcoair Casanova, who travels by car on a Portuguese passport and is said to smuggle silver. He should have crossed the frontier at Badajoz on the 17th."
+   }
+  ]
+ }
+}

@@ -1,0 +1,163 @@
+{
+ "schema_version": 1,
+ "target": "knutsford1890",
+ "title": "The Colonial Office to Lord Stanley of Preston, 12 February 1890: Bering Sea telegram in code words, read from the text printed in 1891",
+ "documents": [
+  {
+   "id": "7271",
+   "read": "read",
+   "shelfmark": "Library and Archives Canada, RG 7 G21, vol. 49, file 158 pt 2b, reel T-201, images 612-613",
+   "date": "12 February 1890",
+   "year": 1890,
+   "country": "Great Britain",
+   "route": "Lord Knutsford, London -> Lord Stanley of Preston, Ottawa",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Canada, Sessional Paper no. 8b (Ottawa, 1891), document 175",
+    "partial": false
+   },
+   "length": {
+    "tokens": 14,
+    "distinct": 14,
+    "unit": "code groups",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Canadiana (heritage.canadiana.ca), reel T-201",
+    "image_quality": "good",
+    "notes": "Compared with the scan in the maintainers' review."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Colonial Office telegraph code: dictionary words for words, phrases and dates, mixed with clear English.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 90,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 90,
+   "kinds": [
+    "common words",
+    "names",
+    "phrases"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "where": "Canada, Sessional Paper no. 8b (Ottawa, 1891), document 175 (Stanley to Knutsford, 12 February 1890)",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Contributor (OrjanLax345) directed AI-assisted work; details not stated.",
+  "models": [
+   "unknown"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "literature search",
+   "what": "OrjanLax345: the clear text found in the Sessional Paper no. 8b (Ottawa, 1891), document 175.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "what": "OrjanLax345: the telegram and nine others of the file aligned with printed texts, clear copies and glosses; 90 code words.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Maintainers' review: images 612 and 613 opened, no difference; the printed text found in the Internet Archive scan text (cihm_14814). Images of the nine other telegrams not opened.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "partial",
+  "method": "read from existing decipherment",
+  "method_basis": "Stanley's despatch of the same day repeats the telegram in clear and was printed in 1891.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 14 of 14 code words have a value from the printed text (11 further words are clear).",
+  "credits": [
+   {
+    "who": "johansson",
+    "role": "solution",
+    "note": "OrjanLax345: the printed text located, transcriptions and key table from ten telegrams (issue #3109)",
+    "date": "2026-12-22"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "clear text in Stanley's despatch of 12 February 1890, printed in the Sessional Paper no. 8b",
+    "date": "1890"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "7271",
+    "label": "Knutsford to Stanley, London, 12 February 1890",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 14,
+    "holes": 0,
+    "summary": "The British minister at Washington may begin talks on a close season and on damages, and a Canadian representative will be asked to help him.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3109 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Read as sentences: coherent telegraphic English, the text printed in 1891."
+    }
+   }
+  ]
+ }
+}

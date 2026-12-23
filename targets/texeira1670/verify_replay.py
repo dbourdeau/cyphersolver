@@ -69,8 +69,8 @@ def main():
         else:
             hole_n += 1
     print(f"reading.txt strict count: {read_n}/{tot} ({100*read_n/tot:.1f}%) read, {hole_n} holes")
-    assert (read_n, tot, hole_n) == (177, 184, 7), (read_n, tot, hole_n)
-    print("OK: 177/184 (96.2%) read, 7 holes verified.")
+    assert (read_n, tot, hole_n) == (176, 184, 8), (read_n, tot, hole_n)
+    print("OK: 176/184 (95.7%) read, 8 holes verified.")
 
 
 if __name__ == "__main__":

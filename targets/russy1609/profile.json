@@ -1,0 +1,205 @@
+{
+ "schema_version": 1,
+ "target": "russy1609",
+ "title": "Russy to Henri IV, The Hague, November and 5 December 1609 (BnF fr. 15954): deciphered at the time; key partly rebuilt from the glosses, not validated (two held-out tests failed)",
+ "documents": [
+  {
+   "id": "bnf-fr15954-ff28-36",
+   "shelfmark": "BnF, Département des manuscrits, Français 15954, ff. 28-36, Gallica ark:/12148/btv1b90612214, views 62-77",
+   "date": "Nov 1609",
+   "year": 1609,
+   "country": "Dutch Republic",
+   "route": "The Hague -> Paris",
+   "places": {
+    "from": "The Hague",
+    "to": "Paris"
+   },
+   "language": "French",
+   "pages": 16,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Decipherment of the time written above the cipher, smaller than the cipher and ahead of it.",
+    "partial": false
+   },
+   "length": {
+    "tokens": "unknown",
+    "unit": "mixed",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Gallica images (Source gallica.bnf.fr / BnF), linked, not reproduced",
+    "image_quality": "good",
+    "notes": "Only the cipher of views 64 (test1/dev.txt), 71 and 73 (test2/held_cipher.txt) is transcribed here. Not checked by a person."
+   }
+  },
+  {
+   "id": "bnf-fr15954-ff41-45",
+   "shelfmark": "BnF, Département des manuscrits, Français 15954, ff. 41-45, Gallica ark:/12148/btv1b90612214, views 87-95",
+   "date": "5 Dec 1609",
+   "year": 1609,
+   "country": "Dutch Republic",
+   "route": "The Hague -> Paris",
+   "places": {
+    "from": "The Hague",
+    "to": "Paris"
+   },
+   "language": "French",
+   "pages": 9,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Decipherment of the time written above the cipher, smaller than the cipher and ahead of it.",
+    "partial": false
+   },
+   "length": {
+    "tokens": "unknown",
+    "unit": "mixed",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Gallica images (Source gallica.bnf.fr / BnF), linked, not reproduced",
+    "image_quality": "good",
+    "notes": "Cipher of views 88-91 and 95 in test1/dev.txt, of views 92-93 in test1/held_cipher.txt. Not checked by a person."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "Signs and single digits for letters, with several signs for common letters; syllables; numbers up to 99 for words and names. A comma after a number or letter belongs to the code (17 faict, 17, leur).",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 164,
+  "diacritics": {
+   "used": true,
+   "note": "A comma after a sign makes another code."
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "unknown",
+  "word_division": "partial",
+  "sibling_key": "Differs from targets/jeannin1607 (Lasry, 0 of 15 values), targets/aerssen1601 (1 of 28), Tomokiyo's Buzanval 1601 (2 of 16) and Du Maurier 1616 (0 of 20). Jeannin and Russy to the King, 20 Jan 1609 (fr. 15952 f. 214r) seems to use the same key: a few words by eye, not measured.",
+  "notes": "A few signs at the ends of passages probably carry no value."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The interlinear decipherment of 1609 on the letters themselves.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout found the item and set the rules. AI agents did the rest; no person has checked the readings.",
+  "tools": [
+   "measure.py (edit distance, 200 shuffled keys)"
+  ],
+  "models": [
+   "claude-opus-5-6 (cipher transcription, key, tests)",
+   "claude-sonnet-5-6 (glosses of the held-out pages)",
+   "claude-fable-5-2 (one run of 7 Dec 2026 on an earlier table; its proposals had been seen)"
+  ],
+  "first_date": "2026-12-07",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Key rebuilt by aligning cipher and gloss on views 64, 88-91 and 95 (762 signs), with 17 values kept from the table of 7 Dec 2026.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Test 1, views 92-93, table frozen and time-stamped by DigiCert at 14:53:33 GMT before the views were opened: 0.808, best of 200 shuffled keys 0.307, bar 0.85. The cipher transcriber could see the gloss.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Test 2, written after test 1 failed, views 71 and 73, table with views 92-93 added, time-stamped at 14:55:24 GMT before the views were opened: 0.707, best of 200 shuffled keys 0.267, bar 0.85.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Lines listed as bare in the vetting of 19 Dec 2026 on ff. 29v, 42r and 43r read with the key: they are covered by the gloss, which runs ahead of the cipher. Other listed lines not checked.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Values taken from the interlinear glosses of 1609; 164 codes, 96 of them seen more than once.",
+  "contribution": [
+   "key recovered",
+   "catalogue correction"
+  ],
+  "verification": [
+   "contemporary decipherment",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-22",
+   "verdict": "fail",
+   "notes": "The pre-set bar of 0.85 was not met: 0.808 (best shuffled key 0.307) and 0.707 (0.267). The table is not validated."
+  },
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "key partly rebuilt from the glosses of 1609, not validated; with Claude agents",
+    "date": "2026-12-22"
+   }
+  ],
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "Number codes absent from the table or seen once",
+    "blocker": "open-codes"
+   },
+   {
+    "item": "Views 65-70, 74 and 75 not transcribed in this pass",
+    "blocker": "not-attempted"
+   }
+  ],
+  "notes": "No reading is claimed. The letters were deciphered in 1609."
+ }
+}

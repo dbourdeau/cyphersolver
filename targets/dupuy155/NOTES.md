@@ -89,3 +89,13 @@ Lasry sent his report on this item as a PDF, extracted with `research/reading_au
 - [x] print: no edition of the unread passages found
 - [n/a] key-rebuild: the key reconstruction is George Lasry's, not this project's work
 - [x] retry: his full Readable text (24 Oct 2026) read and measured; holes left as he marks them
+
+## Independent verification (22 Dec 2026, Jakub Frąckiewicz)
+
+AI-assisted independent blind verification (`Gemini Helium High`, orchestrated by `Gemini Neon`; no human palaeographer check) of `f77` (`fol. 41r`), the primary listed view of BnF Dupuy 155 (Gallica `ark:/12148/btv1b10034035f`, view `f77`, OpenAPI IIIF v3 anonymous `/max/` `2136 × 2777` px). Full write-up, comparison script, and frozen blind file are in `verification_kubafracek/`.
+
+- **Frozen blind file:** `verification_kubafracek/blind_transcription.txt` (26 cipher lines `L01`–`L26`, `1659` digits; strict LF, `.gitattributes` `-text`), LF SHA-256 `49b3477d32923006181afa17ce786df23df27911c8f30cb2482357d712666a97` (blind order rests on our own record, published with this PR).
+- **Script-verified match (`verification_kubafracek/compare_blind_kubafracek.py`):** `835 / 937` (`89.11%`) tokenized groups map directly in undotted base `key_2.png`; raw undotted-key decode vs `lasry/report/readable.md` (`f41r`) is `809 / 1168` (`69.26%`, `SequenceMatcher` ratio `0.7768`), because overdots were not encoded inline in the frozen blind file and due to blind cursive digit confusions (`8`↔`0` in `83=che`, `89=di`, `28=f`; `37`↔`32`; `4`↔`9`; `2`↔`7`).
+- **Key finding on `50̇`:** both `?` marks in `lasry/report/readable.md` (`f41r`: `del medesimo di. ? Egli` at `L06L` and `che sono nati. ? Io replicai` at `L15M`) correspond directly to the same unidentified dotted sign `50̇` (`5` + dotted `0`) at sentence boundaries where the contemporary interlinear Italian has only a period (`.`) and no missing word — strongly suggesting `50̇` is a full-stop / sentence-break mark (or post-period null).
+- **Minor discrepancies flagged in `lasry/report/readable.md` (`f41r`):** (1) `L11L` omits `ad` (`ad anbe le parti`, cipher `22 26 …`, interlinear `ad ambe`); (2) `L11R`–`L12L` reads `a che` instead of `a chi` (cipher ends `32 1`, crisp short `1`, interlinear `a chi`); (3) `L15L` reads `che sono nati` instead of `che son nati` (cipher `83 5 0 36 36 22 42 1`, interlinear `che son nati`). Elsewhere (`Dopo`, `de corrieri`, `quel particolar`, `che teneva`) Lasry matches the cipher over the interlinear gloss.
+- **Scope:** `f77` (`fol. 41r`) only; `f78`–`f81` (`fol. 41v`–`43r`) continue the same letter and were not transcribed in this pass. Existing reading, key, scores, and `reading_review` are unchanged.

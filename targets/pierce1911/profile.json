@@ -1,0 +1,163 @@
+{
+ "schema_version": 1,
+ "target": "pierce1911",
+ "title": "Henry Clay Pierce to José Yves Limantour, New York, 29 May 1911: code words read from the translation of the time",
+ "documents": [
+  {
+   "id": "11444",
+   "read": "read",
+   "shelfmark": "CEHM-Carso, Fondo CDLIV (Colección José Y. Limantour), CDLIV.2a.1910.23.218",
+   "date": "29 May 1911",
+   "year": 1911,
+   "country": "United States",
+   "route": "Henry Clay Pierce, New York -> José Yves Limantour, Mexico City",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Handwritten 'Translation Personal', signed H C Pierce, CDLIV.2a.1910.23.223",
+    "partial": false
+   },
+   "length": {
+    "tokens": 22,
+    "distinct": 20,
+    "unit": "code groups",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "CEHM viewer JPEG",
+    "image_quality": "good",
+    "notes": "Compared with the scan in the maintainers' review."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Private code: 20 dictionary words for words, names and phrases, mixed with clear English.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 20,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 20,
+   "kinds": [
+    "common words",
+    "names",
+    "phrases"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "CEHM-Carso, CDLIV.2a.1910.23.223, in the same folder",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Contributor (OrjanLax345) directed AI-assisted work; details not stated.",
+  "models": [
+   "unknown"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "literature search",
+   "what": "OrjanLax345: the neighbouring leaves of the folder opened; no. 223 is the translation of the telegram.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "what": "OrjanLax345: the 54 words aligned with the translation; 20 code words get a value.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Maintainers' review: both scans opened, copies and alignment compared word by word, no difference.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "partial",
+  "method": "read from existing decipherment",
+  "method_basis": "The handwritten translation CDLIV.2a.1910.23.223 covers the whole telegram.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 22 of 22 code-word places have a value from the translation (32 further words are clear).",
+  "credits": [
+   {
+    "who": "johansson",
+    "role": "solution",
+    "note": "OrjanLax345: the translation located, transcription and alignment (issue #3178)",
+    "date": "2026-12-22"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "translation signed H C Pierce, CDLIV.2a.1910.23.223",
+    "date": "1911"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "11444",
+    "label": "Pierce to Limantour, New York, 29 May 1911",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 22,
+    "holes": 0,
+    "summary": "Pierce has asked for Ribon's resignation from the board of the National Railways of Mexico so that he can appoint Galbraith, and asks whom to deal with.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3178 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Read as sentences: coherent English in the words of the translation of the time; every code word has a value."
+    }
+   }
+  ]
+ }
+}

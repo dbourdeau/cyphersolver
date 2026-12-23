@@ -1,6 +1,6 @@
 # ridolfi1508: Giovanni Ridolfi to Piero Soderini, Blois, 20 January 1508 (catalogue lead 11291)
 
-Status: **in progress.** Key identified; decoded, not read. BNCF, Ginori Conti 29.111, cc. 3r-4r (Manus 610820). Images: [BNCF Teca](https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003826827) (public, no login; no image is reproduced here).
+Status: **in progress.** Key identified; pre-registered re-test on the glossed sister letter (22 Dec 2026): 0.937 (best of 200 controls 0.320) on c. 1v lines 1-6, lines not strictly held out: an earlier agent had read their glosses to build the first key, and the agent of this re-test saw scraps of them while cropping (post hoc check, not a second test: without the five 1507-08 additions, 0.881 against 0.306). The target letter cc. 3r-4r is decoded, not read. BNCF, Ginori Conti 29.111, cc. 3r-4r (Manus 610820). Images: [BNCF Teca](https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003826827) (public, no login; no image is reproduced here).
 
 Contributed by Brice Dudout. The key work, test, decode and 3r lines 1-9 were made by an AI agent (Claude Opus 5.5, Anthropic) on 19 December 2026; the transcription of 3r line 10 to 4r was made the same day by Claude Fable 5.2 (Anthropic, via API). Brice Dudout answered one review plate of 18 doubtful signs (two controls, both right). No person has compared the decode with the manuscript.
 
@@ -20,8 +20,35 @@ About 50 cipher lines (3r 22 lines; 3v 8 lines and a copy of the letter of 17 Ja
 - Whole letter, about 618 words: 143 sure and 28 probable, about 23 % sure and 28 % with probables. Status unchanged: decoded, not read.
 - No new measurement was made: H is spent and no fresh portion had been reserved before the Fable run.
 
+## Unified key and pre-registered re-test on c. 1v (22 Dec 2026)
+Folder `h3/` (see `h3/README.md`). Made by AI agents for Brice Dudout (key, transcription and test: Claude Opus 5.6; no person has checked it against the manuscript).
+- Why the first test fell short: the first labels merged signs that the period key keeps apart (theta = la, barred theta = ri; r = a, gamma = g; r with circle = va, gamma with circle = gi; t with raised e = ve), and we had not used the reading table of VI/82 (c. 3v, "Da diciferare").
+- Key: `h3/key/KEY_UNIFIED.tsv`, read from the VI/82 sheets (c. 2r, c. 3r, c. 3v) plus five 1507-08 additions: large crossed loop = le, tall loop = tt, a "come" sign, and 32 and 86 of the c. 3r name list. It is a working table, not a full copy of the sheets: the nulls, z, cc and several dictions are missing. It was not measured on the 1510 letters.
+- **Result (`h3/protocol/MESURE_H3.txt`): 0.937 (best of 200 controls 0.320) on c. 1v lines 1-6, lines not strictly held out: an earlier agent had read their glosses to build the first key, and the agent of this re-test saw scraps of them while cropping.** Margin 0.617; the pre-set bar (0.85, and best control + 0.30) is met. 257 signs, 428 letters of gloss.
+- Post hoc check, not a second test: without the five 1507-08 additions, 0.881 against 0.306.
+- Comparison announced in the pre-registration, run at review: KEY_1508b on the same cipher gives 0.743 (best of 200 controls 0.292). It uses the older, merged labels, so the comparison is rough.
+- Why this is not a clean held-out test: (1) the six lines belonged to training set A of 19 Dec, and "delle parole" (line 1) had been quoted as evidence for the crossed loop = le; (2) before the freeze the agent saw, at the right margin and between the lines, scraps of the gloss ("di questa M.ta", "essere", "Legato", "mi e parso"), so amendment 2, which mentions only the feet of letters, understates it; (3) the cipher was transcribed once, by an agent who could follow the sense; (4) the portion was changed twice before measuring, because glosses showed in the crops; (5) the freeze was hashed locally and not published first, so it does not meet the repository's rule (`tools/holdout/README.md`). The key is therefore supported, not validated.
+- The target letter cc. 3r-4r was not transcribed again. A trial on 3r line 2 suggests "per la prima altra ... pensando di scrivere ... particularmente"; no count is made from it.
+
+### Other work on the same key (KubaFracek)
+Two pull requests by KubaFracek (#2986 since merged), both of 21 December 2026, use VI/82 cc. 2r, 3r and 3v before us: #2986 (`machiavelli1510v134`, V/125) and #2990 (`luppi1510`, I/3). We had read the key map of #2986 before building ours; it already gave 32 (king of France), la / ri, ne / pi, ta / su, va and ve as separate signs. Priority for those points is theirs. Our values were then read on the sheets and the glosses; no file of theirs is copied. #2990 was read only after our test. Where `KEY_UNIFIED.tsv` differs (it is frozen and was not changed):
+
+| Sign | Here | #2986 / #2990 | Remark |
+|---|---|---|---|
+| 32 | maesta | #2986: re | The sheet has "Re di Francia". The glosses give "M.ta" on c. 1r line 21 and c. 1v line 4, but "il Re" on c. 1v line 5: #2986 is the literal value |
+| plain y | ma (b noted as second value) | #2990: b; #2986: ma and b as two labels | The sheets show two shapes, y = b and y with a crossed tail = ma; ours merges them |
+| 8-shaped diction | benche | #2990: bene | The sheets read "bench(e)" (c. 2r and c. 3v) |
+| barred O | nostro | #2990: modo | c. 3v reads "nro" with a bar; to be settled |
+| db-like loop | vostro | #2990: nostro | c. 2r reads "vostro" |
+| r with circle | va only | #2990: gi or ua | c. 3v separates r with circle (ua) from gamma with circle (gi) |
+| omega | da; a when barred | #2990: a or da on one label | same two values, split here |
+| r; theta; phi; bb; pi-shapes | one value each | #2990: a/g; ri/la with a separate la; pi/ne; su/ta; sa/ce | same values, split here into separate shapes |
+| triangle | d only | #2986: d or cc | cc is missing here |
+
+Labels that only look contradictory (same letters used for different shapes): B, H, O and cc in #2986, q0 in #2990.
+
 ## Remaining gaps
-- The 1507-08 key table differs from VI/82 in many entries; rebuild it entry by entry from the glossed letter cc. 1r-2r, then test it once on a fresh, reserved portion of that letter (e.g. c. 1r lines 15-21) - blocker: workable; not yet attempted beyond the three post-test label corrections of `key/KEY_1508b.tsv`
+- Re-transcribe cc. 3r-4r with the sign distinctions of `h3/key/KEY_UNIFIED.tsv` (the two existing passes use the merged labels) and read it - blocker: workable
 - 3r line 10 to 4r: a single machine transcription pass (about one sign in five may differ); signs told apart only by a small circle, dot or bar at the public resolution (821-865 px): n/pi, q/q0/9, 3/30/Ʒ/barred Ʒ, d/a0, C/G, g/q, the crossed strokes, th/con - blocker: illegible; a second, blind pass would help but the images stay at 821-865 px
 - Shapes with no label yet (y + raised 9 about 12 cases, y + circle, g + circle, a bar with two circles at 4r l5, l9 and 3v C02) and the value of 9 with a raised circle (3r l2), which is not in VI/82 - blocker: open-codes; no gloss or printed text for cc. 3r-4r
 
@@ -30,8 +57,8 @@ About 50 cipher lines (3r 22 lines; 3v 8 lines and a copy of the letter of 17 Ja
 - [x] clear-pages: no gloss or clear copy found for cc. 3r-4r; only cc. 1r-2r are glossed
 - [x] known-keys: Carte Machiavelli VI/82 c. 2r ("Cifera a li Oratori di Francia et Roma") fits the glosses and is applied; no other key of the series tried
 - [x] print: Desjardins II has no Ridolfi dispatch of Nov 1507-Jan 1508; no other edition searched
-- [ ] key-rebuild: not done; see the first gap (rebuild from the glosses of cc. 1r-2r, test on a fresh reserved portion)
-- [ ] retry: not done; to follow the key rebuild
+- [x] key-rebuild: done 22 Dec 2026 from all three VI/82 sheets and the glosses of c. 1r; pre-registered re-test: 0.937 (best of 200 controls 0.320) on c. 1v lines 1-6, lines not strictly held out: an earlier agent had read their glosses to build the first key, and the agent of this re-test saw scraps of them while cropping; post hoc check, not a second test: without the five 1507-08 additions, 0.881 against 0.306; see `h3/`
+- [ ] retry: not done; the target letter must be re-transcribed with the new sign distinctions first
 
 ## Files
 Frozen files are kept byte for byte, so their comment lines stay in French: `key/KEY_1508.tsv`, `transcription/H_chiffre.txt` (hashes in `protocol/GEL-1.sha256`, paths relative to `protocol/`; `transcription/LEGENDE.md` is the French frozen legend and `transcription/C_3r_l1-4.txt` the first four-line pass, both hashed before the test), and, added after the test, `transcription/H_glose.txt` and `protocol/MESURE_H.txt`. `key/KEY_1508b.tsv` = the frozen key plus the corrections made after the test. `transcription/LEGEND.md` is the English version of the frozen legend. Decoder: `python3 key/decode.py key/KEY_1508b.tsv transcription/C_3r_l1-9.txt` (same for `transcription/C_3r_l10-4r_fable.txt`). A key replay (docs/_replay.py) does not apply: there is no reading to replay.

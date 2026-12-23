@@ -1,6 +1,6 @@
 # pinckney1793 — Jefferson's Code No. 16 (Thomas Pinckney's London code, Weber's "663" code), 1793-1813
 
-One code, seven documents: Thomas Pinckney to Jefferson, London, 28 Aug 1793 (part of catalogue no. 484, Founders Online
+One code, thirteen documents. The first seven: Thomas Pinckney to Jefferson, London, 28 Aug 1793 (part of catalogue no. 484, Founders Online
 sweep, `research/founders_emlo/`); Pinckney from Spain and Paris, 1795 (two files); William Eaton at Tunis, 25 May 1801;
 Hammuda Bey to Jefferson, 8 Sep 1802, in Eaton's coded copy with Eaton's postscript; Eaton, 22 Oct 1802; Tobias Lear,
 [Jan] 1813. The 1793 passage was worked on 26-27 Oct 2026 inside `targets/legation1788/`; the six later letters, the
@@ -10,6 +10,8 @@ different codes, with their own page, `targets/legation1788/`.
 Since 14 Nov 2026 the folder also holds Tobias Lear's coded passages to Madison of 8 Nov and 31 Dec 1807, read in part with
 key v5, unaltered (this target's Code No. 16 key as revised by Andrew Beling in the round of 11 Nov 2026, already in the
 repository: `beling/round_2026-11-11/code16_key_v5.tsv`) ("Lear's passages of 8 November and 31 December 1807", below; [`beling/round_2026-11-14_lear1807/`](beling/round_2026-11-14_lear1807/README.md)).
+Since 22 Dec 2026 it also holds four short coded passages by Lear of 9 March, 26 May and 12 August 1808 and 12 March 1809, and values and
+corrections drawn from them ("Lear's passages of 1808-09", below): thirteen documents in all.
 
 ## What it is
 
@@ -29,6 +31,36 @@ the) and lists as not located.
 | Lear to Madison, [Jan] 1813 (`lear_181301`) | LoC James Monroe Papers reel 5, images 981-982 | 354 | John Graham's interlinear |
 | Lear to Madison, Algiers, 8 Nov 1807 (`lear_18071108`) | NARA M23 roll 9 frame 0182; roll 10 frame 0072 | 28 | none known; read here with key v5 (14 Nov 2026) |
 | Lear to Madison, Algiers, 31 Dec 1807 (`lear_18071231`) | M23 roll 9 frames 0187-0199; roll 10 frames 0075-0082 | 253 | the postscript only: pencil on its repeat, M23 roll 10 frame 0008; the rest read here with key v5 |
+| Lear to Madison, Algiers, 9 Mar 1808 (`lear_18080309`) | M23 roll 10 frames 0087 and 0014 | 114 | a clerk's slip on frame 0014; printed in clear on Founders Online |
+| Lear to Madison, Algiers, 26 May 1808 (`lear_18080526`) | M23 roll 10 frames 0044 and 0098 | 39 | pencil at the foot of frame 0044 |
+| Lear to Madison, Algiers, 12 Aug 1808 (`lear_18080812`) | M23 roll 10 frame 0126 | 34 | the clear text on Founders Online |
+| Lear to the Secretary of State, Algiers, 12 Mar 1809 (`lear_18090312`) | M23 roll 10 frame 0165 | 36 | pencil over the numbers |
+
+## How the cipher works
+
+Each number stands for a word, a syllable or a letter; the numbers follow no order, so the code needs its list. The writer spells what the
+list lacks from pieces. From Lear's letter of 12 March 1809 (M23 roll 10 frame 0165), with the clerk's pencil over the numbers:
+
+    663   1099 728 824 1544   829     663   735 1186
+    the   so - l - die - rs   govern  the   reg - ency        "the soldiers govern the regency"
+
+Marks under or after a group: + a plural or other ending, ++ or # a past ending, a small caret (it looks like a 3) doubles the last letter.
+The letters i and j, and u and v, are one letter each in the list: 640 = iu serves pre-iu-di-ces and suc-ces-iv-e-ly.
+
+## What was happening
+
+Thomas Pinckney was the United States minister in London (1793-94) and envoy to Spain (1795); William Eaton was consul at Tunis; Tobias Lear was
+consul general at Algiers. For the letters of 1807 see the history in the section on Lear's passages of 1807. Of 1808-09, from Lear's own clear text:
+
+- On 8 March 1808 the Dey agreed to release 106 slaves claimed by the French consul, "French, Genoise & Corsicans" taken within the past year; they
+  were to leave for Marseilles two days later (letter of 9 March, M23 roll 10 frames 0012-0013). In code Lear adds what it cost, fifty thousand
+  dollars in presents, and his fear that the Algerines would now turn on some other nation.
+- On 16 March the Dey demanded sixteen thousand dollars for eight of his subjects "said to have been destroyed on board the American Schooner Mary Ann", and on 24 March
+  threatened Lear with prison in chains (Lear to Madison, 28 March 1808, frame 0087).
+- Triplet, in the passage of 26 May, is probably Dr. Triplett, a physician then staying at Algiers, whom Lear names on 12 August (Founders Online 99-01-02-3409).
+- "The Emperor" is Napoleon by context; the passage does not name him.
+- The letter of 12 March 1809 tells in clear how a Dey was strangled and a new one, Hadge Alli, proclaimed the same morning; "it is uncertain how long
+  we may continue in this state", and then in code that the soldiers govern the regency (frame 0165).
 
 ## Sources and files
 
@@ -40,7 +72,8 @@ the) and lists as not located.
 - `beling/`: Andrew Beling's bundle (witness transcriptions of the six later letters, `key/code16_key_v4.tsv`, the tests
   with a frozen key, the comparison with `key.tsv`, decodes of Pinckney's undecoded frames).
 - `ct/<id>.txt`, `texts/<id>_decryption.txt`: built by `make_code16_texts.py` from the bundle's witness files for the six
-  later letters; `texts/<id>_reading.txt` written by hand from them. The three files of `pinckney_17930828` were made by
+  later letters; `texts/<id>_reading.txt` written by hand from them. Lear's `ct/` files of 1808-09 and his `texts/*_decryption.txt` of 1807-09 are built by
+  `beling/round_2026-12-22_lear1808/decode_enlarged.py`. The three files of `pinckney_17930828` were made by
   `../legation1788/make_profile.py` in October and edited by hand on 11 Nov.
 - `dl_m30.py`: downloads M30 roll 2 frames from the NARA catalog media server (images git-ignored).
 - `WORKLOG.md`: the Code No. 16 lines of the log of 26-27 Oct 2026, copied from `../legation1788/WORKLOG.md`.
@@ -145,6 +178,9 @@ the files as they stand give 0.961, 0.939 and 0.918, and the profile now has tho
 
 ## Outcome
 
+(Written on 11 Nov 2026 for the first seven documents. With Lear's passages of 1807 and 1808-09, thirteen documents: 1,750 of 1,823 words, 0.960, on 22 Dec 2026. The four of
+1808-09 were deciphered at the time or are in print; key v5 alone gives 172 of their 223 groups.)
+
 Method: read from existing decipherment. Six of the seven documents carry a decipherment of the time (or, for the Bey's
 letter, a translation printed in 1802), and the 1793 passage was printed deciphered in part by the PTJ editors (vol. 26,
 1995); the work was transcription, rebuilding values of the code from those decipherments and checking the editors'
@@ -187,7 +223,7 @@ groups with tests on a key frozen beforehand.
   paragraph says the comparison and decodes "were not regenerated"; sections 5 and 6 say they were, and re-running
   them reproduces the committed files, so they were.
 - Readings: the six texts were read as sentences. In Eaton 1801 four interlinear words were doubtfully transcribed;
-  the reading marks them: 855 [?is] (transcribed "professd"; 855 is "is" in cru-is-ing), 828 1506 1559 [?Barbary],
+  the reading marks them: 855 [?is] (transcribed "professd"; 855 is "is" in cru-is-ing; corrected 22 Dec 2026: 855 = who, see "Lear's passages of 1808-09"), 828 1506 1559 [?Barbary],
   1506 886 658 [?Bashaw] (transcribed "Barbary", blotted on the image; Bashaw three times in the Bey's letter),
   586 918 134 [?going] (transcribed "& my gains"). The printed editions were not opened in this check.
 - `make_profile.py` (in `../legation1788/`) was not re-run (it would drop hand edits); `profile.json` was edited directly.
@@ -273,7 +309,7 @@ The follow-up was verified independently before integration; this records the re
 - **v4 and v5.** v4 (537 groups: D 158, S1 111, S2 81, A 125, B 62) is still the key behind `texts/`. v5 has 549 (D 163,
   S1 110, S2 80, A 140, B 56). The texts show the clerks' words, not key values, so no sentence of a reading changes.
   None of 598, 640, 1366, 631 or 1160 occurs in the 28 Aug 1793 passage.
-- **Open conflicts between the key files** (none resolved here):
+- **Open conflicts between the key files** (none resolved here; 640, 598 and 1064 settled on 22 Dec 2026, see "Lear's passages of 1808-09"):
   - **631.** `key.tsv` has 631 = "6th" (frame 0196). v4's "th" (B, taken from the October table) was a wrong import; v5's
     "sixth" agrees with `key.tsv`. Settled.
   - **640, three ways.** `key.tsv` has 640 = "in" (frames 0180 and 0183, with "justi" once); v4 has "es" (S2); v5 enters
@@ -339,21 +375,19 @@ control, the 9 March 1808 passage). Key v5 is used as it stands and is not chang
 - **Corrections by the second reader, applied:** the English consul "has done al(l) in his power to [?hur]t us" (the verb ends in
   924 = t; not "injure"); "no [?dou]bt", not "nothing but" (the letters spell it); "will [?call] him" is a guess (606 is not in
   the table); "[?pi][?ra]cy can" rather than "[depred]ation can", since 1176 = cy is grade A (the S1 value 956 = ration is set
-  aside there); in "ten thousand [?dollar]s", the number is key values, but "ten" (1340) is a weak single fit in key v5 (grade S1)
+  aside there); in "ten thousand [?dollar]s" (since 22 Dec 2026 "dollars", 1026), the number is key values, but "ten" (1340) is a weak single fit in key v5 (grade S1)
   and the plural "s" (800) is grade S2; "dollars" and "presents" are guesses; Tri and first are
   fixed by their other occurrences, "follow" and "struggle" are guesses; the nation "at present not wel(l) [?dis][?pos]ed toward
   us" is Britain by context only, and "urged" and "disposed" are partly guessed (since 3 Dec 2026, issue #1138: "urged" is a key value
   plus the local value 1324 ged, and the verb reads "[?af]fected", 180 = fect a local value and 1477 = af a conjecture).
 
-What the passages say (key values and local values; guesses marked in the readings; "ten" is a weak key value, S1; as read since
-the issue #1138 values of 3 Dec 2026): Lear was [?oblig]ed to [?make presents] of ten thousand
-[?dollar]s [?among] the [?principal] men which effected the thing; he had reason to think the Algerines would be urged on by the
-representa[?tions] of a nation at present not well [?af]fected toward us; the English consul has done all in his power to [?hur]t
-us; this [?sy]stem of [?pira]cy cannot last long, Tripoli will quit it first, and here there will be a strou[?ggle]; he found so
-much secret [?work]ing to involve the United States in war; notwithstanding all this the Dey dreads the [?breach] of peace among the powers of Europe,
-knowing that one nation at [?least] will [?call] him (the Dey, from context) to an account, and there is no [?dou]bt a latent flame in this country,
-which will [?break] [?ou]t [?up]on the first favorable occasion;
-the only real security in this sea is a naval force.
+What the passages say (as read since 22 Dec 2026; guesses marked; "ten" is a weak key value, S1): Lear was [?oblig]ed to dispose of ten thousand
+dollars [?among] the great men who brought the thing about; he had reason to think the Algerines would be urged on by the representative of a nation at
+present not well [?af]fected toward us; the English consul has done all in his power to [?hur]t us; it is im[?possib]le that this system of piracy can last
+long, Tripoli will quit it first, and here there will be a strou[?gle]; he was [?sor]ry to find so much secret [?work]ing to involve the United States in
+war; the Dey dreads the [?event] of peace [?among] the powers of Europe, knowing that one nation at least will call him (the Dey, from context) to an
+account, and there is no [?dou]bt a latent flame in this country, which will [?bu]rst [?out] on the first favorable occasion; the only real security in
+this sea is a naval force.
 
 Established history, from print checked on 14 Nov 2026: in October 1807 an Algerine frigate took the ship Eagle, the brig Violet
 and the schooner Mary Ann, the annuities for two years not having been sent in naval and military stores (Lear's circular of
@@ -367,8 +401,8 @@ note. Richard Cartwright was British consul general at Algiers in 1806 (Naval Do
 still held the post in November 1807 was not checked, and the passage says only "the English consul here".
 
 Inference (ours): the passages add to the clear text Lear's private view that the English were behind the seizure and that the
-settlement cost presents to the men who arranged it. This is Lear's opinion as he wrote it, not established fact, and the
-amount's unit and the word "presents" are guesses.
+settlement cost money given to the men who arranged it. This is Lear's opinion as he wrote it, not established fact. (Until 22 Dec 2026
+the reading had "make presents" and the unit as guesses; 314 = dispose and 1026 = dollar replace them.)
 
 Who read them before: the postscript was deciphered at the time (frame 0008, hand not identified). For P1-P6 no decipherment
 was found on the film (roll 9 frames 0176-0199; roll 10 frames 0005-0016, 0042-0044, 0054-0056, 0070-0084; text layer of rolls
@@ -378,15 +412,17 @@ editors hold a Lear family key; their printed Secretary of State Series has reac
 (University of Virginia Press, https://upress.virginia.edu/series/PJM, seen 14 Nov 2026), so a later volume may print a decoding.
 This is the first reading known to us.
 
-- **Lear, 9 March 1808** (M23 roll 10 frame 0014, "Duplicate", 113 groups, one stained copy): read twice, the second time from
-  the end by a reader who had not seen the first (106 of 113 agree); decoded with key v5 at 0.717 in
-  `beling/round_2026-11-14_lear1807/lear_18080309/`. Preliminary: not read, not counted, not in `outcome.texts`.
+- **Lear, 9 March 1808.** The preliminary decode of the stained copy (`beling/round_2026-11-14_lear1807/lear_18080309/`) is superseded: the letter has a
+  clean copy on frame 0087 and a decipherment of the time on frame 0014 itself. See "Lear's passages of 1808-09".
 - **Pointer for the Eaton material.** The bare "Duplicate" copy of Hammuda Bey to Jefferson, 8 Sep 1802 (T303 roll 2 frames
   0302-0303) is a second coded copy of the letter in `eaton_18021009` (transcribed from the "Triplicate", frames 0299-0301). It
   was not transcribed here; it could settle the doubtful digits in that transcription (for example 1058?, 1350?, 371?-1184?,
   1432?, 610-564?).
 
 ### Reading review of the two Lear 1807 entries
+
+Replaced on 22 Dec 2026: the review of PR #3046 (an AI agent, for the maintainers) recorded grade B for both, and grade A for the four passages of 1808-09.
+What follows is the state before that.
 
 Preliminary. `CONTRIBUTING.md` (14 Nov 2026): a reading merges only with a `reading_review` graded A or B,
 "recorded by the reviewer, not by the author of the reading". The grades in `profile.json` (2 entries) were
@@ -468,15 +504,69 @@ is accepted as the outside verification, and the values go in as local values wi
   (161 of 194); the nine reading files 1,565 of 1,653 (0.947, was 1,553 of 1,652). The Lear texts stay read in part; the class
   (already solved) and the method do not change.
 
+## Lear's passages of 1808-09, and values and corrections from them (Andrew Beling, 22 Dec 2026)
+
+Contributed by Andrew Beling, with AI agents (Claude Opus 5.6); everything is in [`beling/round_2026-12-22_lear1808/`](beling/round_2026-12-22_lear1808/README.md). This is a
+follow-up of corrections and coverage, not a new decipherment.
+
+**Who read them before.** 9 March 1808: a clerk's slip headed "Decyphered." on frame 0014, printed in clear by the Madison Papers editors (Founders
+Online 99-01-02-2797). 26 May 1808: pencil at the foot of frame 0044; the editors print the numbers only (99-01-02-3118). 12 August 1808: printed in
+clear by the editors (99-01-02-3409) without a word that it is in code; the copy on the film (frame 0126) has no decipherment. 12 March 1809: pencil over
+the numbers; not found in print. Our note of 14 Nov that 9 March 1808 was unread was wrong.
+
+**Counts** (words with `research/reading_audit/v10_relabel.py` `share()`; groups with `decode_enlarged.py`):
+
+| Document | Words read, holes: before | after | Groups with a value: before | after |
+|---|---|---|---|---|
+| Lear 9 Mar 1808 | not counted | 93, 0 (1.000) | 89 of 114 | 114 |
+| Lear 26 May 1808 | not in the folder | 30, 0 (1.000) | 31 of 39 | 39 |
+| Lear 12 Aug 1808 | not in the folder | 26, 0 (1.000) | 28 of 34 | 34 |
+| Lear 12 Mar 1809 | not in the folder | 23, 0 (1.000) | 29 of 36 | 36 |
+| Lear 31 Dec 1807 | 161, 33 (0.830) | 173, 18 (0.906) | 220 of 253 | 234 |
+| Lear 8 Nov 1807 | 20, 4 (0.833) | the same | 24 of 28 | 24 |
+| Eaton 25 May 1801 | 244, 5 (0.980) | 245, 5 (0.980) | 151 of 196 | 158 |
+| Pinckney 28 Aug 1793 | 38, 1 | the same | 43 of 58 | 43 |
+| Other five readings | 1,102, 45 | the same | | |
+| All | 1,565, 88 (0.947; nine files) | 1,750, 73 (0.960; thirteen files) | | |
+
+"Before" for groups is key v5 with the older local values. The values that complete the four new passages come from those same decipherments, so
+1.000 there says the passages are read, not that the key passed a test; by key v5 alone they have 88, 28, 28 and 28 groups. The readings of the glossed
+letters show the clerks' words, so new values do not change them.
+
+**31 Dec 1807, old and new** (value and where else it stands): make presents -> dispose (314); [?dollar]s -> dollars (1026); principal -> great (214), all three
+from 9 March 1808; representa[?tions] -> representative (552 = tive, "alternative", Lear 1813); [?sy]stim -> systim (200, "system", 1795); [?pi][?ra]cy ->
+piracy (705 "happiness", 1802; 956 "declaration", 1813); [?whom] -> whom (1154, "with whom I converse", 15 Aug 1793); difficult[?ie]s -> difficulties (489);
+[?much surprised] -> [?sor]ry (1559 = ry, "carryed", 1793); self pre[?ser]vation -> preservation (962, "serviceable", 1801); [?nature] -> [?natur]e (940 = e);
+[?least] -> least (1083, "at least", 1795 and 1801); [?call] -> call (606 = cal, "calculation", 27 Nov 1793); [?break] [?ou]t [?up]on -> [?bu]rst [?out] on
+(1544 = rs). Two guesses are only better guesses: [?breach] -> [?event] of peace and [30] -> [?el]swhere. Neither is counted.
+
+**Changes that make a reading worse:** one. Eaton's cru-855-ing (22 Oct 1802, L18) would now read "cru-who-ing". The image has 855; it is Eaton's slip
+for 885 = is. The reading shows the word written over it and does not change.
+
+**Key v5** stays frozen. Four of its values are contradicted: 1155 "dec" (co), 956 "ration" (ra), 1479 "evi" (vi), 762 "can" (hap; from 742 misread on
+M31 0111). 640 = iu and 598 = es settle the two conflicts of the integration check of 12 Nov 2026; for 640 this rests on our inference that i/j and u/v
+are one letter each. 1064 = ou, written also where the word needs u.
+
+**Not done.** Pinckney's bare frames of 1793-95 were not read again as a whole; `m30_image_corrections.tsv` lists the twelve wrong or doubtful groups met on the way,
+and there are surely more.
+
+## Transcription doubts
+
+- 12 Aug 1808, group 6, 1119 or 1179: 1119 by the enlarged image; two readings of three agree; 1179 = rn in Pinckney's letter of 5 Jul 1793.
+- 9 Mar 1808, copy 0014, groups under stains (855, 673, 214, 108, 1300, 557): settled by the clean copy, frame 0087.
+- 12 Mar 1809, 251: one reader first had 257; the enlarged image shows 251, and the clerk wrote "bru" over it.
+- Lear Jan 1813, 981-L12, 1455?: second digit a blot; 1155 is likely (Me-x-i-co, 1155 = co); kept as doubtful because the image does not decide it.
+- Bey 1802, "actually": 1064 by the enlarged image (was 1063). Pinckney 1795, M31 0111-R-13: 742 by the enlarged image (was 762).
+
 ## Remaining gaps
 
 - Pinckney 28 Aug 1793, group 447 (first word of the passage, before "regiments") - blocker: too-short; single occurrence in all 15 coded Pinckney frames on M30 roll 2 and in none of the six other Code No. 16 letters, no decoding; Pinckney's own copy (PrC, Pinckney Family Papers, South Carolina Historical Society) not online
 - Pinckney 28 Aug 1793, ?55 668 800 (a general's name ending -at-s; the editors' [Dunda]s) - blocker: illegible; the first digits of ?55 are in the binding gutter, and 668 = at in Eaton 1801, Pinckney 1795 and the Bey's letter of 1802, so the groups do not spell Dundas (234 time and 501 secret are closed: attested in Lear 1813)
 - Pinckney 28 Oct and 18 Dec 1795 (M31 roll 7 frames 0111, 0177), line ends and several groups - blocker: illegible; binding gutter and a shadowed last line, the NARA JPEG is the only image
 - Eaton 22 Oct 1802 (T303 roll 2 frame 0320), six interlinear words - blocker: illegible; blotted on the film; the passage repeats the 9 Oct postscript, which reads
-- Lear 8 Nov and 31 Dec 1807, 37 groups with no key or local value (guesses marked in the readings) - blocker: no-key-material; not in key v5, no other occurrence with a decipherment, the Lear family key unprinted, the Madison Papers' printed series not yet at late 1807; eight groups took local values from the 1793 clear text on 3 Dec 2026 (issue #1138); 489 has only a doubtful ie(s) and 1477 (af) is a conjecture
-- Lear 9 Mar 1808 (M23 roll 10 frame 0014), 113 groups decoded preliminarily only - blocker: illegible; one stained copy, the two readings differ in 7 groups; not counted in the readings
-- Code No. 16 groups without a value (about 1,600 elements; 537 in key v4, 549 in v5; 598 and 640 carry conflicting values, see the integration check of 12 Nov 2026) - blocker: no-key-material; the original key (Lear family papers) is unprinted and was sold in 2010 to an unnamed buyer (contributor's notes)
+- Lear 31 Dec 1807 (0.906), 19 groups with no value (guesses marked in the reading: oblige 313, among 441 twice, af 1477, possib 85, fol-low 1422 715, gle 1108, oon 431, sor 1549, work 268, el 30, natur 201, ph 857, turn 931, event 1031, dou 208, bu 195, out 197) - blocker: no-key-material; none stands clearly in another Code No. 16 text we hold with a decipherment (208 is a doubtful reading under "If" in Eaton, 22 Oct 1802; 85 a doubtful one in Pinckney, 28 Oct 1795). The guesses are elements of Weber's list, but nothing outside the passage shows them. The key sheet (Lear family papers, unprinted), or a decipherment of this letter in a later Madison Papers volume, would settle them
+- Lear 8 Nov 1807 (0.833), 4 groups: 594 (hur), 511, 1356 (fes), 34 - blocker: no-key-material; as above, and no other occurrence of the four numbers
+- Code No. 16 groups without a value (about 1,600 elements; 537 in key v4, 549 in v5; 58 rows added or corrected on 22 Dec 2026) - blocker: no-key-material; the original key (Lear family papers) is unprinted and was sold in 2010 to an unnamed buyer (contributor's notes)
 
 ## Escalation
 
@@ -489,3 +579,5 @@ is accepted as the outside verification, and the values go in as local values wi
 - [x] print (14 Nov 2026, Lear 1807): Founders Online Early Access prints the groups as numbers only; Naval Documents vol. 6, American State Papers, Foreign Relations vol. 3 and Irwin (1931) searched: not decoded there; the Madison Papers' printed series ends at 30 Sep 1807
 - [x] clear-pages (14 Nov 2026, Lear 1807): frames either side on M23 rolls 9 and 10 and the 1808 letters paged; only the postscript has a decipherment (frame 0008)
 - [x] clear-pages (issue #1138, Lear 1807): Willy Nilsson's eight values checked against the PTJ clear text of 15 Aug 1793 and the NARA frames by Andrew Beling (3 Dec 2026), our own attempt having been blocked by the Founders Online bot check; accepted and applied as local values (decision by Daniel Bourdeau, 3 Dec 2026)
+- [x] siblings (22 Dec 2026): four more passages by Lear found on M23 roll 10 (1808-09), three with decipherments of the time; the text layer of rolls 5-14 searched for further Code No. 16 pages: none found (it shows no pencil glosses, and only the pages named here were looked at)
+- [x] key-rebuild (22 Dec 2026): every group open in Lear's letters looked up in all glosses of the target and in the clear text of 15 Aug 1793; 14 of the 33 open groups of 31 Dec 1807 closed

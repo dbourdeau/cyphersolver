@@ -1,0 +1,60 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v9.json",
+ "name": "condestable1675 C9: key_v7.tsv (built from every passage of the Constable's cipher deciphered at the time, 1673-1675; curation changed no value, so C10 is the same key and is not run separately) on the Constable's letter of 17 Jun 1676 (Mss/2411 f. 83r-v) against its translation of the time (f. 81r); PROTOCOL_C9.md",
+ "measured_at": "2026-12-21T22:03:35Z",
+ "manifest": "MANIFEST_v9.sha256",
+ "manifest_sha256": "8974aef2a23575083d07e83c2889909c64ca479a2fff70cffb0e13a3dea577e1",
+ "frozen_files": {
+  "PROTOCOL_v9.json": "1bb41a753b55bae8f474446715b936704a65a5dba56539e46867cbae91b4d49a",
+  "PROTOCOL_C9.md": "7c89d4d17ec513cec946e14fe408cbee7c3281e0de629337a90124d620ccb07d",
+  "key_v7.tsv": "d0b10a984421f0b6740c9fe1db519fe2e7c8497bb0c5cca5b84a1f06bb05e09f",
+  "holdout_v9.txt": "29247a802e722b95a0fe382d5dc33ef6c1895a6e920b094fc555840d4fb20366",
+  "reference_v9.txt": "93bbbc8607cfde699bfb849c97c20e256f673709cc3690e8093de753865f6a41",
+  "reference_source_v9.txt": "92eb92755117892ab1f4934b89276cfe5300356eb624c0ff7bb80bba31b789fe",
+  "heldout_settled_v9.tsv": "70fd337c8f4a9a6b612d976c3b95bab03b2d778d048d6a57c9faf07147219f3e",
+  "decisions_v9.tsv": "6df6000ef3d53d9793992778a9393b4b6f6ade05364e479bd720827e36fac8ce",
+  "SETTLE_RULE_0617.md": "ed73ff76115f2b6d0631d87fd17e568d032852de6658e3fc1b505af00f35a1d3",
+  "heldout9_readings/U_0617_cipher.tsv": "68c46b2f1c0d2ac606093d3805d77889fabb11b7c60ea76cd72319d14c6c9f2c",
+  "heldout9_readings/U_0617_translation.tsv": "873d9df5a5c0c1153d3398448901bd7cdebed8e21c0ce753a7873840bdf454ef",
+  "heldout9_readings/L_0617_cipher.tsv": "e8ed09aac5dd1875ab1c5af9d45ee13cfc049a2c9f3f23c161b37a544cbee2d2"
+ },
+ "git": {
+  "manifest_commit": "c2d0cc40505e83d4a629953090e3d0bfc7c680b8",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v9.sha256.tsr",
+   "time": "2026-12-21T22:03:28Z"
+  },
+  "head_at_measure": "c2d0cc40505e83d4a629953090e3d0bfc7c680b8"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "e49f22a1e63b45781c49d618ff97f37084335996b84708879d14421a9d7088cf"
+ },
+ "python": "3.9.6",
+ "metric": "char",
+ "groups": 555,
+ "coverage": 0.9892,
+ "score": 0.891,
+ "controls": {
+  "n": 200,
+  "seed": 16760617,
+  "best": 0.2245,
+  "p95": 0.1981,
+  "mean": 0.1352,
+  "sd": 0.0377,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 20.07,
+ "criterion": {
+  "threshold": 0.7,
+  "margin": 0.3,
+  "bar": 0.7
+ },
+ "verdict": "VALIDATED"
+}

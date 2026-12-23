@@ -1,0 +1,224 @@
+{
+ "schema_version": 1,
+ "target": "lionne1670",
+ "title": "Hugues de Lionne, Saint-Germain, 21 February 1670 (AD Isère 1 J 865): numbers and period clear text transcribed, alignment test (criterion not reached), partial key not validated",
+ "documents": [
+  {
+   "id": "adi-1J865",
+   "read": "read",
+   "shelfmark": "Archives départementales de l'Isère, 1 J 865",
+   "date": "21 Feb 1670",
+   "year": 1670,
+   "country": "France",
+   "route": "Saint-Germain -> addressee not named",
+   "language": "French",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Clear text of the time in small lighter writing above L1-L14 of the numbers; none for L15 (four numbers before the signature).",
+    "partial": true
+   },
+   "length": {
+    "tokens": 222,
+    "distinct": 83,
+    "unit": "code groups",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Two blind model readers from private images of the Archives départementales de l'Isère (not published); consensus in transcription.txt",
+    "image_quality": "good",
+    "notes": "The readers agree on every legible number; one shared doubt (L11) and four remarks marked in brackets; no person has checked the numbers against the images."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "undetermined"
+  ],
+  "summary": "Numbers of 1 to 3 digits (3 to 567), space-separated, a few marked above; one number for about 1.5 to 2 letters of the clear text; a hand alignment with the clear text of the time suggests letters, syllables and a few words, with homophones; not validated",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1 to 3 digits"
+  },
+  "distinct_symbols": 83,
+  "diacritics": {
+   "used": true,
+   "note": "a stroke, tilde or circumflex above 274, 383, 405, 564 and 12; meaning unknown"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "notes": "The system type is not established: the partial key is an alignment hypothesis."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Clear text of the time between the lines of the letter itself. Nothing for 1 J 865 in catalogue.json, research/leads.json, unsolved.htm, targets/, docs/ or the 50 open pull requests (main 3c1f9e85387, 21 Dec 2026); Lionne's other entries have no key; web search found no edition, reading or key of this letter. Not checked: Lettres inédites de Hugues de Lionne (Valence, 1879). DECODE and Cryptiana searched 22 Dec 2026: nothing for this letter or for a cipher of Lionne of 1670.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "known plaintext"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "A person obtained the images from the archive and chose the target. Model agents transcribed the numbers and the clear text, ran the alignment and wrote up. No person has checked the numbers against the images.",
+  "models": [
+   "Claude agents (Anthropic); versions not recorded",
+   "Claude Opus 5.6 (hand alignment and searches of 22 Dec 2026)"
+  ],
+  "first_date": "2026-12-21",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-21",
+   "kind": "transcription",
+   "what": "Numbers of 15 lines transcribed by two blind model readers (222 numbers, one shared doubt); period clear text of 14 lines transcribed separately, without reading the numbers.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "statistics",
+   "technique": [
+    "EM alignment",
+    "beam/DP decoding"
+   ],
+   "what": "Sub-test on L1-L11 only (4-fold cross-validation, parameters not tuned): pooled M 0.444, best shuffled control 0.181, C 0.75; no shifted-line control in the sub-test.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "prediction",
+   "technique": [
+    "EM alignment",
+    "statistical test"
+   ],
+   "what": "One run, protocol hashed before it, criterion of the sibling folder not readjusted: held-out L12-L14, C 0.78, M 0.37; shuffled controls up to 0.260 (0 of 200 reach M) but shifted-line controls up to 0.391 (1 of 50 reaches M, mean 0.247). Criterion not reached at any level. The method is bound to the line breaks, which the clear text runs over: the failure speaks about the method, not about whether the key can be recovered.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Partial key from L1-L14, post hoc, not measured: 81 numbers, 10 stable; the most frequent numbers have unstable segments. Not validated.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "literature search",
+   "what": "catalogue.json, research/leads.json, unsolved.htm, targets, docs and the open pull requests searched: nothing for this letter, no Lionne key; web search: no edition, reading or key. Chevalier 1879 edition not checked then; its machine-made text was searched on 22 Dec 2026, nothing found.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Hand alignment across the line breaks, post hoc, at the maintainers' suggestion: 219 of 222 places given a segment, the 45 numbers seen twice or more keep one segment each; 61, 81 and 91 not placed. No held-out test, not validated.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "literature search",
+   "what": "DECODE public record list and Cryptiana (blog search and article texts) searched by name, place, shelfmark and year; terms and results in NOTES.md. Nothing for this letter or its cipher.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Review round 22 (PR #2996, AI agent review): the outcome is set to read from existing decipherment, key partial. The clear text of the time was read in French and against the translation: 91 of the 92 words of the clear text of the time over the cipher passage (L1-L14) are made out without doubt. The four numbers of L15 have no clear text of their own. The alignment test and the hand alignment are unchanged and the key stays not validated.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "method": "read from existing decipherment",
+  "method_basis": "The partial key is inferred from the period clear text of the same letter by alignment. The text is read from the decipherment of the time written between the lines; no decipherment of our own is claimed. Criterion of the automatic line-by-line test not reached (this speaks about the method, not about whether the key can be recovered): a shifted-line control (0.391) beat the measured score (0.37).",
+  "fraction_read": 0.989,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "91 of the 92 words of the clear text of the time over the cipher passage (L1-L14) are made out without doubt; it measures how well the decipherment of the time is made out, not a decipherment with the partial key.",
+  "contribution": [
+   "transcription"
+  ],
+  "first_break": false,
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "note": "Found 1 J 865 on 24 Nov 2026 in the inventory of series 1 J of the Archives départementales de l'Isère, which describes the letter as partly in cipher, and obtained the images from the archive; no lead row before this folder; not in the catalogue, the leads, DECODE or Cryptiana (searched 21-22 Dec 2026)",
+    "date": "2026-11-24"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "the clear text written line by line between the lines of the letter; the partial key was inferred from it",
+    "date": "1670"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "One doubtful number (L11), one possible hidden number (L7), meaning of the marked numbers, autograph postscript",
+    "blocker": "workable"
+   },
+   {
+    "item": "Three numbers without a value (61, 81, 91) and the values seen once",
+    "blocker": "too-short"
+   },
+   {
+    "item": "A test of the hand-aligned values: other letters in the same cipher",
+    "blocker": "no-key-material"
+   },
+   {
+    "item": "Addressee and country",
+    "blocker": "not-attempted"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "adi-1J865",
+    "label": "Hugues de Lionne, Saint-Germain, 21 February 1670",
+    "transcription": "transcription.txt",
+    "contemporary": "epoch_clear.txt",
+    "decryption": "epoch_clear.txt",
+    "reading": "clear_modernized_fr.txt",
+    "translation": "translation_en.txt",
+    "language": "fr",
+    "state": "read",
+    "read_share": 0.989,
+    "cipher_words": 92,
+    "holes": 1,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2996 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-22",
+     "note": "The clear text of the time over the cipher passage was read in French and against the translation: one connected sentence, with one doubtful word ('ses', L13). The autograph postscript is in clear, is only partly legible, and is not counted."
+    },
+    "summary": "The writer sends a copy of his reply to a letter of the abbé Fantoni; the cipher passage tells the addressee that the King exhorts his friends to keep quiet and live well with the elected King rather than stir up new troubles, in which the King could take no part. Summary of the clear text of the time.",
+    "note": "No decipherment by this project: the key is partial and not validated; epoch_clear.txt is the clear text of the time set against the numbers."
+   }
+  ],
+  "key_file": "key_hand.tsv",
+  "notes": "Key values from a hand alignment, post hoc, not validated. Partial key, not validated; criterion not reached. No image in the repository: images are held privately and their publication has not been requested; credit for the images: Archives départementales de l'Isère (1 J 865)."
+ }
+}

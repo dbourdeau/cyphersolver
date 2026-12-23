@@ -11,7 +11,10 @@
       "year": 1641,
       "country": "Sweden",
       "route": "Carl Marinus (Zurich) -> Axel Oxenstierna (contemporary duplicate forwarded to Hugo Grotius, Paris)",
-      "places": {"from": "Zurich", "to": "Paris"},
+      "places": {
+        "from": "Zurich",
+        "to": "Paris"
+      },
       "language": "Latin",
       "cleartext_in_document": "interspersed",
       "plaintext": {
@@ -61,6 +64,39 @@
         "image_quality": "good",
         "notes": "Independently transcribed by two blind AI readers (transcription_1644_blind_A.txt, transcription_1644_blind_B.txt) from DECODE 7688 scans (1269x1898 / 1266x1893; 85/85 = 100.0% exact agreement between blind readers; initial top-clipped crop gave 140[?146/148] / 140 on p. 2 line 5, resolved to 146 on unclipped full-page scan). No human palaeographer has checked the scans yet."
       }
+    },
+    {
+      "id": "R0003222_00289-00290_1637_04_20",
+      "read": "read in part",
+      "shelfmark": "Stockholm, Riksarkivet, Diplomatica Gallica, Legaten Hugo Grotius, SE/RA/2105/I/A/7/9 (1636-1638), digitized volume R0003222, images 289 (right page) and 290",
+      "date": "20 Apr 1637",
+      "year": 1637,
+      "country": "Sweden",
+      "route": "probably Carl Marinus (Zurich) -> Axel Oxenstierna (inferred: Zurich, key)",
+      "places": {
+        "from": "Zurich",
+        "to": "unknown"
+      },
+      "language": "Latin",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment on the two scans. Not in Briefwisseling van Hugo Grotius vol. 8 (table of contents checked 22 Dec 2026). Novelty not established: Jönsson's edition of the Marinus–Oxenstierna letters (behind a CAPTCHA) and DECODE were not consulted.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 65,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_1637.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "good",
+        "notes": "Cipher passages only, from 2000x1490 scans: one AI agent, plus one blind AI reader (dudout/transcription_aveugle.tsv). They differ on one blotted group (34 / 49) and on 132 / 32. No person has checked it."
+      }
     }
   ],
   "system": {
@@ -68,7 +104,7 @@
       "homophonic",
       "nomenclator"
     ],
-    "summary": "Closed-form 6x4 column-major transposition of the 23-letter Latin alphabet (a-f, g-n, o-t, u-y) repeated across three homophone sets on codes 20-88 (mod 23: sets 20-42, 43-65, 66-88), plus 3-digit nomenclator codes above 100 (150, 132 in 1641; 113, 146, 132, 199 in 1644). Decodes the bare 1641 duplicate in R0003228 and the 6 May 1644 letter in E 657 (DECODE 7688: no key record, cipher type Unknown).",
+    "summary": "Closed-form 6x4 column-major transposition of the 23-letter Latin alphabet (a-f, g-n, o-t, u-y) repeated across three homophone sets on codes 20-88 (mod 23: sets 20-42, 43-65, 66-88), plus 3-digit nomenclator codes above 100 (150, 132 in 1641; 113, 146, 132, 199 in 1644; 132 in 1637). Decodes the bare 1641 duplicate in R0003228 and the 6 May 1644 letter in E 657 (DECODE 7688: no key record, cipher type Unknown).",
     "symbol_kind": "digits",
     "distinct_symbols": 60,
     "diacritics": {
@@ -93,7 +129,7 @@
   "conditions": {
     "prior_solution": {
       "exists": "online",
-      "where": "DECODE 7688 (status Decrypted) states: The edited and decrypted text can be found in the Riksarkivet's digital archive (record ao_4173, the 6 May 1644 letter); that record is behind a CAPTCHA and was not checked, so the extent of that decipherment, and whether the edition also has the 1641 letter, are not known. Otherwise: not in origin/main targets, catalogue.json, or research/leads.json; zero matches across all 1,699 key*.tsv files. Briefwisseling van Hugo Grotius XII no. 5227 note 1 confirms the 1641 Latin duplicate in RA Stockholm (Gallica 10) is unpublished. DECODE 7688 (6 May 1644, E 657) has no key record and links to captcha-gated Riksarkivet Oxenstierna web record ao_4173 (not accessed); printed AOSB Senare avdelningen vols. 1-14 do not print Marinus's correspondence. The online edition of Marinus's letters (AOSB II:15, ed. Arne Jönsson, sok.riksarkivet.se/oxenstierna) prints solved cipher by its editorial principles ('utgivningsprinciper': in italics, in angle brackets where the solution is the editor's); its letter records are behind a CAPTCHA and were not checked (21 Dec 2026), so whether it already deciphers either letter is open.",
+      "where": "DECODE 7688 (status Decrypted) states: The edited and decrypted text can be found in the Riksarkivet's digital archive (record ao_4173, the 6 May 1644 letter); that record is behind a CAPTCHA and was not checked, so the extent of that decipherment, and whether the edition also has the 1641 letter, are not known. Otherwise: not in origin/main targets, catalogue.json, or research/leads.json; zero matches across all 1,699 key*.tsv files. Briefwisseling van Hugo Grotius XII no. 5227 note 1 confirms the 1641 Latin duplicate in RA Stockholm (Gallica 10) is unpublished. DECODE 7688 (6 May 1644, E 657) has no key record and links to captcha-gated Riksarkivet Oxenstierna web record ao_4173 (not accessed); printed AOSB Senare avdelningen vols. 1-14 do not print Marinus's correspondence. The online edition of Marinus's letters (AOSB II:15, ed. Arne Jönsson, sok.riksarkivet.se/oxenstierna) prints solved cipher by its editorial principles ('utgivningsprinciper': in italics, in angle brackets where the solution is the editor's); its letter records are behind a CAPTCHA and were not checked (21 Dec 2026), so whether it already deciphers either letter is open. Letter of 20 April 1637 (R0003222): Novelty not established: Jönsson's edition of the Marinus–Oxenstierna letters (behind a CAPTCHA) and DECODE were not consulted.",
       "found": "during attempt",
       "used": false
     },
@@ -109,10 +145,11 @@
     ],
     "human_role": "Viktor Kvant located the 1641 volume in Riksarkivet and DECODE 7688 scans, and directed AI agents for blind transcription, ciphertext-only cryptanalysis, key reconstruction, and verification. No human palaeographic check on the scans yet.",
     "models": [
-      "AI agents (Gemini) directed by Viktor Kvant"
+      "AI agents (Gemini) directed by Viktor Kvant",
+      "Claude Opus 5.6 (letter of 20 April 1637), directed by Brice Dudout"
     ],
     "first_date": "2026-12-20",
-    "last_date": "2026-12-21"
+    "last_date": "2026-12-22"
   },
   "solution": [
     {
@@ -152,9 +189,36 @@
       ],
       "result": "worked"
     },
-    {"date": "2026-12-21", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 220 tokens, 54 types, la-letters order 4: reading -2.37 per letter; random keys -6.173 (z 10.8); key annealed onto shuffled ciphertext best -2.891 (mean -2.952, z 9.6); annealer on the real text -2.576. Verdict: pass.", "result": "worked"},
-    {"date": "2026-12-21", "kind": "control", "technique": ["other"], "what": "Write-up: DECODE 7688 re-read (record page and API view): status Decrypted, cipher type Unknown, no key record, and the note that the edited and decrypted text of the 1644 letter is in the Riksarkivet digital archive (Jönsson's edition, behind a CAPTCHA, not opened). Clear Latin compared by eye with Riksarkivet 00455-00456 and DECODE 7688 pp. 1-3: ten clear-text slips corrected and two missing clear sentences of 00456L and the 1641 postscript added; cipher groups unchanged.", "result": "worked"}
-   ],
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 220 tokens, 54 types, la-letters order 4: reading -2.37 per letter; random keys -6.173 (z 10.8); key annealed onto shuffled ciphertext best -2.891 (mean -2.952, z 9.6); annealer on the real text -2.576. Verdict: pass.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "control",
+      "technique": [
+        "other"
+      ],
+      "what": "Write-up: DECODE 7688 re-read (record page and API view): status Decrypted, cipher type Unknown, no key record, and the note that the edited and decrypted text of the 1644 letter is in the Riksarkivet digital archive (Jönsson's edition, behind a CAPTCHA, not opened). Clear Latin compared by eye with Riksarkivet 00455-00456 and DECODE 7688 pp. 1-3: ten clear-text slips corrected and two missing clear sentences of 00456L and the 1641 postscript added; cipher groups unchanged.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "verification",
+      "technique": [
+        "key matching",
+        "language-model scoring"
+      ],
+      "what": "Letter of 20 April 1637 (R0003222) read with key.tsv, unchanged: 64 of 65 groups have a value, 132 stays open. One measure on a blind AI transcription, uncorrected: key -3.043 per letter, 200 random letter orders on the same grid -5.563 +- 0.599 (best -4.246), z 4.21, bar z >= 4 and above every control. Words had been recognised by eye before the protocol was frozen, and the freeze is local (dudout/).",
+      "result": "worked"
+    }
+  ],
   "outcome": {
     "class": "read in part",
     "key": "recovered",
@@ -164,17 +228,49 @@
       "transcription",
       "key recovered"
     ],
-    "verification": ["statistical test", "key confirms"],
-    "validation": {"date": "2026-12-21", "model": "la-letters", "file": "validation.tsv", "tokens": 220, "types": 54, "tokens_per_type": 4.07, "score": -2.37, "nulls": {"random keys": {"n": 200, "mean": -6.173, "sd": 0.353, "max": -5.225, "z": 10.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.952, "sd": 0.061, "max": -2.891, "z": 9.6, "p": 0.1429}}, "power": -2.576, "verdict": "pass", "notes": "claimed per-occurrence score -2.37; polyphony 0.0; 6 unread tokens left out; annealer on the real text from random keys reached -2.576"},
+    "verification": [
+      "statistical test",
+      "key confirms"
+    ],
+    "validation": {
+      "date": "2026-12-21",
+      "model": "la-letters",
+      "file": "validation.tsv",
+      "tokens": 220,
+      "types": 54,
+      "tokens_per_type": 4.07,
+      "score": -2.37,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -6.173,
+          "sd": 0.353,
+          "max": -5.225,
+          "z": 10.8,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -2.952,
+          "sd": 0.061,
+          "max": -2.891,
+          "z": 9.6,
+          "p": 0.1429
+        }
+      },
+      "power": -2.576,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -2.37; polyphony 0.0; 6 unread tokens left out; annealer on the real text from random keys reached -2.576"
+    },
     "provenance": "contributed",
-    "fraction_read": 0.833,
+    "fraction_read": 0.827,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "word_ledger.tsv + word_ledger_1644.tsv: 35/42 cipher words read (83.3%) across both letters — 1641 bare duplicate: 24/26 (92.3%, 2 open nomenclator holes <150>, <132>); 1644 E 657 / DECODE 7688: 11/16 (68.8%: 2 contemporarily glossed on p. 1 + 9 bare read with key.tsv on p. 2, 5 open nomenclator holes <113>, <146>, <132>, <199>, <132>); 231/238 cipher tokens decoded (97.1%), checked by verify_replay.py",
+    "fraction_read_source": "word_ledger.tsv + word_ledger_1644.tsv: 43/52 cipher words read (82.7%) across the three letters; 35/42 (83.3%) in those of 1641 and 1644 — 1641 bare duplicate: 24/26 (92.3%, 2 open nomenclator holes <150>, <132>); 1644 E 657 / DECODE 7688: 11/16 (68.8%: 2 contemporarily glossed on p. 1 + 9 bare read with key.tsv on p. 2, 5 open nomenclator holes <113>, <146>, <132>, <199>, <132>); 231/238 cipher tokens decoded (97.1%), checked by verify_replay.py; 1637 (word_ledger_1637.tsv): 8/10 sure, 1 probable (patre), 1 open (<132>), 64/65 groups with a value, not covered by verify_replay.py",
     "codes_open": {
       "open": 5,
       "total": 60,
-      "tokens_open": 7
+      "tokens_open": 8
     },
     "credits": [
       {
@@ -182,6 +278,12 @@
         "role": "new cipher with solution",
         "note": "new cipher, blind AI transcriptions of 1641 and 1644 letters, ciphertext-only 6x4x3 mod-23 key recovery, word ledgers, Latin readings, English translations, and in-repo validation, with AI agents",
         "date": "2026-12-20"
+      },
+      {
+        "who": "dudout",
+        "role": "transcription",
+        "note": "letter of 20 April 1637 (R0003222): transcription and reading of the cipher passages with Viktor Kvant's key, unchanged, with AI agents",
+        "date": "2026-12-22"
       }
     ],
     "gaps": [
@@ -191,9 +293,9 @@
         "detail": "single-occurrence 3-digit nomenclator code (contextually Bernates/Bernenses); unrecoverable without Marinus's nomenclator key sheet"
       },
       {
-        "item": "<132> (1641, 00455R Block 1: conversiqve ad vicini <132> opem; and 1644, E 657 p. 2 twice: senatu <132> faventium; tam <199> quam <132>)",
+        "item": "<132> (1641, 00455R Block 1: conversiqve ad vicini <132> opem; and 1644, E 657 p. 2 twice: senatu <132> faventium; tam <199> quam <132>; and 1637, R0003222 image 289: Iosefo confesario <132>, qui ut pontifici)",
         "blocker": "no-key-material",
-        "detail": "3-digit nomenclator code occurring unglossed once in 1641 and twice in 1644 (contextually Galli/Galliae, France); unrecoverable without the nomenclator key sheet or a glossed witness"
+        "detail": "3-digit nomenclator code occurring unglossed once in 1641 and twice in 1644, and once in 1637 (contextually Galli/Galliae, France); unrecoverable without the nomenclator key sheet or a glossed witness"
       },
       {
         "item": "<113> (1644, E 657 p. 1: ut res <113> pro perditis teneant)",
@@ -214,6 +316,11 @@
         "item": "Prior art: Jönsson's online edition of the Marinus letters (AOSB II:15, Riksarkivet record ao_4173 and the Marinus list) not checked",
         "blocker": "needs-physical-access",
         "detail": "the records are behind a CAPTCHA that only a person may clear; the edition may print the cipher solved (editorial principles), and if so it would also give values for the open codes"
+      },
+      {
+        "item": "patre (1637, R0003222 image 289, 4th group blotted: 34 from the sense, 49 for the blind reader)",
+        "blocker": "illegible",
+        "detail": "counted as a hole; a sharper scan or a look at the original would settle it"
       }
     ],
     "texts": [
@@ -227,7 +334,12 @@
         "language": "la",
         "state": "read in part",
         "read_share": 0.923,
-        "reading_review": {"grade": "B", "by": "PR review of #2901 (AI agent, for the maintainers); not a person", "date": "2026-12-20", "note": "Read the whole letter: fluent Latin; the 26 cipher words fit the clear text (Bernese lords, the neighbour's aid, the creditors), 2 nomenclator codes open. verify_replay 153/153 tokens, ledger 24/26, blind collation 152/153 reproduced; runs of 00455R checked against the Riksarkivet IIIF image in round 18."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2901 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-20",
+          "note": "Read the whole letter: fluent Latin; the 26 cipher words fit the clear text (Bernese lords, the neighbour's aid, the creditors), 2 nomenclator codes open. verify_replay 153/153 tokens, ledger 24/26, blind collation 152/153 reproduced; runs of 00455R checked against the Riksarkivet IIIF image in round 18."
+        },
         "summary": "Warns Oxenstierna during the 1641 troubles between Bern and its peasants that a lordship hidden under a name code (probably the Bernese authorities, from the sense), wishing to act like absolute princes, may reject their friends' mediation and call in a neighbouring power (another name code), risking war across all Switzerland; deplores moral decay and misgovernment; and reports that the creditors of Baron Hofkirchen mean to sell his pledged furniture."
       },
       {
@@ -240,8 +352,26 @@
         "language": "la",
         "state": "read in part",
         "read_share": 0.688,
-        "reading_review": {"grade": "B", "by": "PR review of #2901 (AI agent, for the maintainers); not a person", "date": "2026-12-20", "note": "6 May 1644, E 657: 2 words glossed by the recipient (res, perditis), 9 bare words on p. 2 read with the key recovered from 1641 alone, no new cell (invidiam, sustinent, pagus, accusatus, iussu, faventium, Tigurinos, acuant, tripudiatum); each fits the clear Latin. 5 nomenclator codes open. verify_replay 85/85, ledger 11/16. DECODE scans not reopened by this review."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2901 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-20",
+          "note": "6 May 1644, E 657: 2 words glossed by the recipient (res, perditis), 9 bare words on p. 2 read with the key recovered from 1641 alone, no new cell (invidiam, sustinent, pagus, accusatus, iussu, faventium, Tigurinos, acuant, tripudiatum); each fits the clear Latin. 5 nomenclator codes open. verify_replay 85/85, ledger 11/16. DECODE scans not reopened by this review."
+        },
         "summary": "Reports rumours of Swedish setbacks in Denmark that make people hold the cause for lost (two words glossed on p. 1), and in unglossed cipher on p. 2 describes the backlash over the siege of Uberlingen: the canton of Zurich accused by an imprisoned Thurgau man (Tribler) of sending supplies into Uberlingen on the order of senators favouring a power in code (probably France), and the Catholic cantons and the Austrians sharpening their hatred of the Zurichers, meaning to use intercepted letters of Marinus about the rejoicing at Zurich over the siege of Constance; closes with a plea for his overdue salary."
+      },
+      {
+        "doc": "R0003222_00289-00290_1637_04_20",
+        "reading_review": {"grade": "B", "by": "PR review of #3167 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the Latin as sentences with the clear text around the cipher and the English: it construes. 8 of 10 cipher words sure; patre is probable (blotted group) and 132 is open. The cipher groups were compared with images 289 and 290 and agree."},
+        "label": "Probably Carl Marinus (Zurich) to Axel Oxenstierna, 20 Apr 1637 (R0003222, images 289-290), the sentences that carry cipher",
+        "transcription": "transcription_1637.txt",
+        "decryption": "decryption_1637.txt",
+        "reading": "reading_1637.md",
+        "translation": "translation_1637.md",
+        "language": "la",
+        "state": "read in part",
+        "read_share": 0.8,
+        "summary": "Blames Father Joseph for the trouble in the Grisons over the Valtelline; reports that Zurich secretly supplies Hohentwiel, which Imperial troops may besiege; and says that B. de Hofkirch, healed of his wound, means to go to the chancellor although the writer tried to prevent it."
       }
     ],
     "key_file": "key.tsv",

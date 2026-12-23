@@ -67,7 +67,8 @@
     "human_role": "George Lasry ran the work with ChatGPT Astra 6 and Anthropic Opus 5.5; this repository only spot-checked one sample against the Gallica image",
     "models": [
       "chatgpt-astra-6",
-      "claude-opus-5-5"
+      "claude-opus-5-5",
+      "Gemini Neon High (verification, 22 Dec 2026)"
     ],
     "first_date": "2026-10-10",
     "last_date": "2026-10-13"
@@ -112,6 +113,12 @@
       "kind": "reading",
       "what": "George Lasry's report PDF (24 Oct 2026) received and extracted to lasry/report/ (summary, key image, excerpt and translation, full Readable text by folio); outcome.texts now points at his full text. Read share 0.985 (whole), 0.996 (deciphered passages); state read.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "verification",
+      "what": "Independent blind verification by Jakub Frąckiewicz (kubafracek) with Gemini Neon High (no human palaeographer check): blind transcription of all 5 cipher folios from BnF Gallica OpenAPI IIIF scans (f311-f312, f314-f316; LF SHA-256 fd7aac888f154d22588c6b160d2a3220269f534357b86c683b283314b48563f7, digest published with this PR) replayed through Lasry's published key sheets (key_1..3.png) against all 16 bold cipher spans of readable.md: 812/815 aligned numeral match (99.63%; 812/816 = 99.51% incl. 1 extra sublinear mark; 809/815 = 99.26% strict incl. underlines; 0 unaccounted diffs across 2,227 chars). Confirms Lasry's 815-element count, key, and reading; flags two genuine ink discrepancies for maintainers (f316 L10 tok4 is '36', probably 367=ni with the last digit left out, not '96 ?'; f315 L02 tok13 has truncation underline '133_'=cou -> 'decouvrir', not 'decourvrir').",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -134,7 +141,8 @@
     "fraction_read_method": "measured",
     "fraction_read_source": "24 Oct 2026: deciphered passages of George Lasry's Readable text (lasry/report/readable.md) 0.996 (bare ? counted as unread); whole text 0.985 (v10_relabel.measure).",
     "verification": [
-      "key confirms"
+      "key confirms",
+      "independent verification"
     ],
     "provenance": "contributed",
     "credits": [
@@ -144,6 +152,12 @@
         "note": "with ChatGPT Astra 6 and Anthropic Opus 5.5; BnF cipher research",
         "date": "2026-10-10",
         "source": "BnF cipher research (report sent to Daniel Bourdeau, 13 Oct 2026)"
+      },
+      {
+        "who": "kubafracek",
+        "role": "verification",
+        "note": "independent blind transcription & key replay of all 5 cipher folios (812/815 = 99.63% numeral match), with Gemini Neon High",
+        "date": "2026-12-22"
       }
     ],
     "notes": "Result by George Lasry, not by this project. Spot-check 13 Oct 2026 (batch A): confirmed. Large 2-part-ish nomenclator (323 codes); 27 codes structurally inferred. Otter = Jean Otter, orientalist sent to Persia.",
