@@ -31,7 +31,7 @@
     "by": "llm from images",
     "source": "WVO (Huygens Instituut) scan",
     "image_quality": "unknown",
-    "notes": "OrjanLax345's copy; 8 separator dots not counted. The maintainers' review could not open the scan (the Huygens server did not answer on 22 Dec 2026)."
+    "notes": "OrjanLax345's copy; 8 separator dots not counted. Compared with the scan by an AI agent for the maintainers, 22 Dec 2026: no difference."
    }
   }
  ],
@@ -110,9 +110,16 @@
    "kind": "verification",
    "what": "Maintainers' review: the key applied to the copy by an independent script gives the same text; 56 of 61 words, 5 holes (words with a sign that rests on the sense only). Scan not opened.",
    "result": "worked"
-  }
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "An AI agent for the maintainers, not a person, compared the whole copy with the WVO scan, line by line, when the Huygens server answered again: no difference that changes a value. Not blind to the text.",
+   "result": "worked"
+  },
+  {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 276 tokens, 25 types, de-1500s order 4: reading -1.755 per letter; random keys -6.035 (z 5.3); key annealed onto shuffled ciphertext best -3.227 (mean -3.341, z 16.2); annealer on the real text -2.194. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-22", "model": "de-1500s", "file": "validation.tsv", "tokens": 276, "types": 25, "tokens_per_type": 11.04, "score": -1.755, "nulls": {"random keys": {"n": 200, "mean": -6.035, "sd": 0.8, "max": -3.89, "z": 5.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.341, "sd": 0.098, "max": -3.227, "z": 16.2, "p": 0.1429}}, "power": -2.194, "verdict": "pass", "notes": "claimed per-occurrence score -1.755; polyphony 0.0; 24 unread tokens left out; annealer on the real text from random keys reached -2.194"}, 
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
@@ -122,10 +129,7 @@
    "transcription",
    "key recovered"
   ],
-  "verification": [
-   "independent verification",
-   "key confirms"
-  ],
+  "verification": ["independent verification", "key confirms", "statistical test"],
   "provenance": "contributed",
   "key_file": "key.tsv",
   "fraction_read": 0.918,

@@ -244,9 +244,14 @@ Every one is a row with status `hole` in `alignment.tsv`: `key_output` is what s
 ## Transcription doubts
 Two AI readers copied all cipher lines; the second worked blind. They agree on 2,450 of 2,478 signs (11 February), 6,039 of 6,148 (12 February) and 2,201 of 2,271 (20 February). Every difference was settled on the image by shape, under a rule written before the second copy existed (`readers/`). An AI agent that had built none of this copied 19 random lines (267 signs); 265 agreed. The other two were f. 356v line 25 (26 in ours, 16 in the check; now left open) and f. 358r line 12 (? in ours, 164 in the check; settled as 164).
 
-**Signs changed after the first decoding,** so with the text already known. Each was judged by shape on a larger image and has its reason in `readers/settled_*.tsv`:
-- by the working agent: 208v.6 (? to 154), 208v.13 (? to 145), 357v.8 (first 28), 358v.18 (? to 17), 359r.16 (140 to 146);
-- after the check: 208r.2 (184 17 to 18 417), 356v.25 (26 to ?), 357v.19 (back to ?), 358r.12 (? to 164), and the q form of the nine at 207v.20, 214r.15, 214r.24 and 216v.22. At 356v.25 the checking agent sees 16, which would make the word *entreprendre*; we cannot decide it, and it stays a hole.
+- 26 (f. 356v line 25) - read: open, a hole; checked: image, decode, transcription; ours had 26, the checking agent sees 16 ("entreprendre").
+- 164 (f. 358r line 12) - read: 164; checked: image, decode, transcription; open in ours at first, 164 in the independent check; 164 17 20 gives "fust", which fits.
+- the undecided places in the table below - read: none, every one a hole; checked: image, decode, transcription; the film does not settle them.
+
+Signs changed after the first decoding, so with the text already known. Each was judged by shape on a larger image and has its reason in `readers/settled_*.tsv`:
+By the working agent: 208v.6 (? to 154), 208v.13 (? to 145), 357v.8 (first 28), 358v.18 (? to 17), 359r.16 (140 to 146);
+
+After the check: 208r.2 (184 17 to 18 417), 356v.25 (26 to ?), 357v.19 (back to ?), 358r.12 (? to 164), and the q form of the nine at 207v.20, 214r.15, 214r.24 and 216v.22. At 356v.25 the checking agent sees 16, which would make the word *entreprendre*; we cannot decide it, and it stays a hole.
 
 `readers/FREEZE.sha256` has the hashes of the rule and of both readings. All were recorded before the comparison, but only by the clock of our own machine, without an outside time stamp.
 

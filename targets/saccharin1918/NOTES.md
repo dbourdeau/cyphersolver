@@ -1,6 +1,6 @@
 # saccharin1918: letter of a saccharin smuggler, Dresden police teaching board 8-9 (catalogue 11877)
 
-Status: read in part. 99 of 119 cipher words sure (83.2%); 19 probable, 1 not read. The key is not ours: it is written on the board.
+Status: read in part, open avenues. 99 of 119 cipher words sure (83.2%); 19 probable, 1 not read. The key is not ours: it is written on the board.
 
 ## The document
 
@@ -34,8 +34,28 @@ The key is on the board. Prior art, 22 Dec 2026: catalogue.json, targets/ and re
 
 ## Remaining gaps
 
-- "Korbeziin" (blocker: workable: both readers have the same letters, no sense found).
-- Two words under stains (blocker: illegible).
+- "Korbeziin" - blocker: workable; both readers have the same letters, no sense found. Andrew Beling suggests a surname, "Korbezi", and "in".
+- Two words under stains - blocker: illegible
+
+## Transcription doubts
+
+- "Korbeziin" (l. 9) - read: Ksrblzffn; checked: image, decode, transcription (second reader, same letters)
+- zblmatln or zblmntln (l. 11) - read: zblmatln; checked: image, decode, transcription; a and n not told apart, counted as a hole
+- Crfotmel (l. 15) - read: Crfotmel; checked: image, decode, transcription; shape not plain, counted as a hole
+- [Met]ahnotlrse (l. 4) and [hnt]lrohcut (l. 12) - read: letters under stains from what is left; checked: image, decode, transcription; both holes
+
+## Escalation
+
+- [n/a] siblings: a single letter on a teaching board; no other letter of the writer is known
+- [x] clear-pages: the board has the key and no decipherment
+- [x] known-keys: the key printed on the board
+- [x] print: no decipherment found, see Prior work
+- [x] key-rebuild: the key is complete
+- [x] retry: second reading
+
+## Second, separate decipherment
+
+Andrew Beling (GitHub ajbeling) deciphered the letter separately and posted it on the thread of PR #3169: 89 of 119 words sure, the same text. He argues for a date before August 1914.
 
 ## Tools
 

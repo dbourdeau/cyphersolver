@@ -108,28 +108,28 @@ Contributed by William L. L. Williams V (GitHub willwilliams111), transcription 
 
 ## Remaining gaps
 
-None. The digit row at the foot of 00132_R was listed here as unglossed. Its gloss is the line written above it, *Ce qui donne, Monseigneur, un peu plus à penser* (read on the image in the review of PR #3134, 22 Dec 2026; the key gives the same words). It opens Letter 6. With it: 4,392 gloss words, 5 of them doubtful in brackets. `reading/count_glosses.py` does not count these 9 words.
+None. The digit row at the foot of 00132_R was listed here as unglossed. Its gloss is the line written above it, *Ce qui donne, Monseigneur, un peu plus à penser* (read on the image in the review of PR #3134, 22 Dec 2026; the key gives the same words). It opens Letter 6. With it: 4,392 gloss words, 5 of them then doubtful in brackets; all five were settled at the write-up of 22 Dec 2026 (below). `reading/count_glosses.py` does not count these 9 words.
 
 ## Escalation
 
 - [x] siblings: the duplicate copies of each letter are in the volume; 00364R/00366R compared by him.
 - [x] clear-pages: the glossed copies are the decipherment.
-- [ ] known-keys: none looked for.
-- [ ] print: not searched.
+- [x] known-keys: none needed, the glosses give the text; the tables of wulf1765 and stauden1775 are different systems.
+- [x] print: web search of 22 Dec 2026: no edition of the letters found. Mehdi Jerad has an article (2023, Qatar University repository, https://qspace.qu.edu.qa/handle/10576/42159) on the Swedish right to fly the flag at Tunis, 1764-1778, based mainly on Molinari's correspondence; not read here, so whether it quotes these letters is not known.
 - [n/a] key-rebuild: the glosses give the text; his rebuilt key is replayed (round 31) and used only for the correction.
 - [x] retry: the corrected row checked on the image of 00364R (round 31) and of the duplicate 00366R (round 37).
 
 ## Transcription doubts
 
-- the 11 digit disagreements between his two readers (6 of 19 crops) - read: adjudicated; checked: transcription (two readers); not checked on the image here
+- the 11 digit disagreements between his two readers (6 of 19 crops) - read: adjudicated; checked: image, decode, transcription; image by the contributor's two AI readers only
 - 00364R line 10 (the *autorité* line) - read: as transcribed by him; checked: image (round 31, full-resolution region: the digits agree), decode, transcription (the duplicate 00366R: digits agree on the image, round 37)
-- 00012L gloss line 5, *[traiter?] en [païs?]* - read: doubtful, kept marked; checked: image (full-resolution region); not checked against the decode
-- 00070L gloss line 8, *[secrient?]* - read: doubtful, kept marked; checked: transcription; not checked on the image here or against the decode
-- 00110L gloss line 9, *demeuré au [Carcan?]* (place name) - read: doubtful, kept marked; checked: transcription; not checked against the decode
-- 00118L gloss line 13, *[Isma?] Bey* - read: the clerk wrote *Isma* (Ismaël?), kept marked; checked: image (round 38); not checked against the decode
-- 00118R line 14 / 00119L line 1, *n'argentant* / *n'argenta-* - read: as written by the clerk; checked: transcription; not checked on the image here
-- 00140L line 9, *ni en permettre à* (*en* inserted above) - read: as written; checked: image (round 38)
-- 00064R line 8, *8000* against *3000* in his 00062R - read: 8000 on 00064R; checked: image of 00064R (round 38); 00062R not re-opened
+- 00012L gloss line 5, *[traiter?] en [païs?]* - read: *traiter en ce païs cy*; checked: image, decode, transcription; the key gives *tr ai t er ce pa y s ci* (22 Dec 2026)
+- 00070L gloss line 8, *[secrient?]* - read: *ici crient*; checked: image, decode, transcription; the ink has *icicrient*; the key gives *i y c ri ent cont re la p ro di ga li te* (155 = y, a weak value), so *ici* rests on the ink, not on the key (22 Dec 2026)
+- 00110L gloss line 9, *demeuré au [Carcan?]* (place name) - read: *Carouan* (Kairouan), the clerk wrote *Carcan*; checked: image, decode, transcription; the key gives *c ar ou an* (22 Dec 2026)
+- 00118L gloss line 13, *[Isma?] Bey* - read: *Isma Bey*; checked: image, decode, transcription; the key gives *qu is ma be y* (22 Dec 2026)
+- 00118R line 14 / 00119L line 1, *n'argentant* / *n'argenta-* - read: *n'ayant point* / *n'y a point*, the clerk's text is wrong; checked: image, decode, transcription; the key gives *n a a y ant point* and *n a y a point* (22 Dec 2026)
+- 00140L line 9, *ni en permettre à* (*en* inserted above) - read: *ni permettre*; checked: image, decode, transcription; the cipher has no group for *en*, the clerk added it (22 Dec 2026)
+- 00064R line 8, *8000* against *3000* in his 00062R - read: 3000; checked: image, decode, transcription; a small 3 stands above the 8 on 00064R, a correction by the clerk; the groups 395 445 have no sure value (22 Dec 2026)
 
 ## Credits
 
@@ -143,3 +143,11 @@ remaining glosses (round 38), the 00363R foot line, the 00064R duplicate, the gr
 - Viktor Kvant, *Consul J. A. Molinari's Unsegmented French Cipher from Tunis (1765-1770)*, Zenodo, 9 Dec 2026,
   doi:10.5281/zenodo.25002876.
 - Issue #1560: https://github.com/dbourdeau/cyphersolver/issues/1560
+
+## 22 Dec 2026: write-up, the doubtful words settled and two more slips of the clerk
+
+An AI agent working for the maintainers (not Viktor Kvant or William L. L. Williams V) opened the images of the seven doubtful places at full resolution, read the digit rows there and applied Kvant's key
+(`replay/doubts_2026-12-22.txt`). All five words in brackets are settled: *traiter*, *païs*, *ici crient*, *Carouan*, *Isma*. So **4,392 of
+4,392 gloss words** are read. Three more places where the clerk's text differs from the cipher: *Carcan* for *Carouan* (Kairouan),
+*n'argentant* for *n'ayant* and *n'argenta* for *n'y a*. `reading/reading.md` and `reading/translation_en.md` carry the corrections, the clerk's
+words kept in ⟨⟩; the gloss files keep his text. One reader read the digits.

@@ -101,23 +101,26 @@ The reading keeps the spelling of the key. A bracket marks a hole. `count_words.
 Two AI readers transcribed the page, the second without seeing the first or knowing the text. They differ in eight places. The image bore out the second reader at L10 ("gfftultue") and R15 ("mtuletutn", a typing slip of the first), and the first at L07 (ck, not ch) and R08 (x, not n). At R01 and R10 the first letter is c, not e (the second reader marked both, and an independent check read c); both words are holes. R16 is ck or ch in a word that is a hole. Two are only word gaps (R10, R17). The second reader put a mark of doubt or of overwriting on about 30 words; those not listed here agree with the first reading.
 - k (L02, "saecken") - read: k; checked: image, decode, transcription; cut by the fold. Counted as a hole.
 - t (R02, "geven") - read: t; checked: image, decode, transcription; b is possible (the key would give "gaven"); both readers marked it. Counted as a hole.
-- u (R03, "crijchsvolck") - read: u; checked: image, transcription; the second letter could be a closed a. The word is a hole in any case.
+- u (R03, "crijchsvolck") - read: u; checked: image, decode, transcription; the second letter could be a closed a. The word is a hole in any case.
 - n (R05, "staet") - read: n; checked: image, decode, transcription; written over another letter, with a raised c after it. A hole.
 - e (L09, "waer") - read: e; checked: image, decode, transcription; both readers have e where t is meant. A hole.
-- m (L03, "mogen") - read: m?; checked: image; an entry hook and two humps, m or n. A hole.
-- m (R18, "simpelijck") - read: m?; checked: image; the same shape as at L03. A hole.
+- m (L03, "mogen") - read: m?; checked: image, decode; an entry hook and two humps, m or n. A hole.
+- m (R18, "simpelijck") - read: m?; checked: image, decode; the same shape as at L03. A hole.
 - x (R08, "Ex.") - read: x; checked: image, decode, transcription; with a curl above it, an abbreviation for *Excellentie*; the second reader has n.
 
 ## Remaining gaps
-- "saecken" (L02), one letter in the fold - blocker: needs the leaf or a new photograph of it.
-- "geven" (R02), a letter that may be t or b - blocker: the image is sharp; the form itself is ambiguous in this hand. Only another writing of the same word by Brasser in this cipher could show his habit; the second copy shows what was meant.
-- "mogen" (L03) and "simpelijck" (R18), m or n - blocker: the shape is ambiguous in this hand.
-- Eleven words with a slip of the writer (L07, L09, L10, L12, R01, R03, R05, R06, R09, R10, R16) - blocker: nothing outside can lift them; the second copy shows what was meant.
+- "saecken" (L02), one letter in the fold - blocker: needs-physical-access; the leaf or a new photograph of it would show the letter.
+- "geven" (R02), a letter that may be t or b - blocker: illegible; the image is sharp, but the form itself is ambiguous in this hand. Only another writing of the same word by Brasser in this cipher could show his habit; the second copy shows what was meant.
+- "mogen" (L03) and "simpelijck" (R18), m or n - blocker: illegible; the shape is ambiguous in this hand.
+- Eleven words with a slip of the writer (L07, L09, L10, L12, R01, R03, R05, R06, R09, R10, R16) - blocker: no-key-material; no source can change what the writer wrote. The second copy shows what was meant.
+- The three added letters, 25 words: eight with a letter that could not be settled, seventeen with a slip or, in May, a word that gives no Dutch - blocker: illegible; and no-key-material for the slips.
 
 ## Escalation
 - [x] siblings: inv. 1622, 1623 and 1624 were looked through page by page (21 Dec 2026); the three letters without a decipherment of the time are read here (see above).
 - [x] print: none found in five web searches and an independent check. The 1723-25 edition of De Witt's correspondence with envoys has no Brunswick volume and ends in 1669; the Van Reede - Van Weede correspondence (Nederlandse historische bronnen 9, 1991) names Brasser only in passing; Aitzema ends in 1668. Not seen: Fruin and Japikse, *Brieven aan Johan de Witt* II (1922; no free full text found), Sylvius's continuation of Aitzema, Peeters and Huysman (2022).
+- [x] clear-pages: the duplicate in clear of the June letter (scans 130-131), the deciphered original of the February letter (scans 26-30) and the States General's deciphered copy of the 3 July report were found and used as checks.
 - [x] known-keys: not needed; the swap table is complete for the letters that occur.
+- [n/a] key-rebuild: the table is complete; nothing is left to extend, and the holes are slips and doubtful shapes.
 - [x] retry: the places in the two tables looked at again on enlarged crops, L01-L04, L10-L12 and R01-R05, 21 Dec 2026; then every hole and both doubtful letters again on the archive's full image (5,000 pixels), by a second session that did not make the transcriptions. That look made R02 a hole and confirmed the other ten.
 - [x] check: an AI agent that did not build the folder (it had made the second transcription) recounted it, compared reading and translation, and reran the scripts; its corrections are in. A later independent check (22 Dec 2026) found R01, R10 and June "ende" settled toward the sense; they and four more such places found on a second look are now holes.
 

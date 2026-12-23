@@ -11,7 +11,7 @@ Status: read (key rebuilt from the contemporary interlinear decipherment of the 
 - Earlier attempt: Jacob Houtrouw (issue #542, Nov 2026), sealed-plan letter-key rebuild from 691-694 applied to 432,
   failed the Italian score; he could count only 185 of 1,005 places at 1,272 px. Brice Dudout's claim (1-15 Dec 2026)
   has lapsed; nothing from him seen in the repo.
-- Earlier decipherment, found after this work (PR #2612, 22 Dec 2026): Jonathan Shobrook, working paper with transcription,
+- Earlier decipherment, reported in PR #2612 (opened 17 Dec 2026, the day before this work began; taken into account on 22 Dec 2026): Jonathan Shobrook, working paper with transcription,
   key, raw decode and controls, Zenodo, 21 Nov 2026, CC BY 4.0 (doi 10.5281/zenodo.24426552). It rebuilds the key from the
   same glossed letter of 31 Dec 1439 and reads about four fifths of c. 215, one word in eight doubtful, seven groups
   unread. It is the first decipherment of this letter; the key and reading here were made without it. Brice Dudout

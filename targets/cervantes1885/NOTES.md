@@ -78,10 +78,10 @@ Visual verification of `DLI.2.333.1.0001.jpg` was carried out by AI vision sessi
 re-check; no independent human eye-check was performed on the scan). All 110 cipher digits are crisp and unambiguous on
 the high-resolution CEHM scan.
 
-- `Macan[a/do]` (clear text, line 5, right edge) - read: Macana; checked: image, transcription; the right margin of the
+- `Macan[a/do]` (clear text, line 5, right edge) - read: Macana; checked: image, decode, transcription; clear text, so the key does not bear on it; the right margin of the
   scan clips immediately after `Macan` with an ascending/rounded terminal stroke compatible with `a` (`Macana`) or
   `do` (`Macando`, PR #2670's reading); does not affect any cipher group.
-- `padron` (clear text, line 6, before R1) - read: Padrón; checked: image, transcription; written in lowercase in the
+- `padron` (clear text, line 6, before R1) - read: Padrón; checked: image, decode, transcription; clear text, so the key does not bear on it; written in lowercase in the
   copy (`á que se refiere padron`), functioning as the informant's surname (*Padrón*).
 
 ## Remaining gaps
@@ -91,9 +91,12 @@ the high-resolution CEHM scan.
 ## Escalation
 
 - [x] siblings: Fondo DLI swept in PR #2670 (about 190 scans); `DLI.2.285.1` provided 25 independent code values.
+- [x] clear-pages: the sheet itself is part clear; the clear words fix the grammar around each run. No written decipherment on it.
 - [x] known-keys: the 1885 Reyes-Díaz code, `diaz1886`, and `reyes1886` are distinct systems.
 - [x] key-rebuild: extended from 30 values (PR #2670) to 52 values (all 51 codes of `DLI.2.333.1` + `16=o` from
   `DLI.2.285.1`), correcting 3 prior medium-confidence values (`1`, `5`, `35`).
+- [x] print: not searched beyond the catalogue vetting; the telegram is read in full.
+- [x] retry: the completed key replays 110 of 110.
 - [x] solver: constrained Spanish reconstruction over the 22 open codes + 3 medium codes with the 27 high-confidence
   values fixed solved all 8 runs (110/110 groups, 100%).
 - [x] image-check: all 110 cipher numbers re-verified against `DLI.2.333.1.0001.jpg` (AI vision only).

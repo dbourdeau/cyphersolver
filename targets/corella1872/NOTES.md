@@ -1,6 +1,7 @@
 # corella1872: D. Corella, San Luis Potosí, to the Minister of War, cipher telegram of 5 January 1872
 
-Status: read in part. 49 of 75 word places (65.3%) are read by the strict count of the read bar. Of the words spelt out in letter numbers, 49 of 52 (94.2%) are exactly what the key gives and 3 need a correction. The telegram also uses code numbers above 29 for short words and names: 23 places, 13 different numbers, none known; they are left as `[..]` and count as holes.
+Status: in progress. The write-up was held back on 22 Dec 2026: 16 of the 23 open code places are five repeated codes (61, 62, 114, 151, 179) whose values (*de*, *del*, *la*, *por*, *que*) fit wherever they occur, so rebuilding them from context is workable and comes next; then a same-key search in SEDENA files of 1871-72 other than 10846.
+State so far: read in part. 49 of 75 word places (65.3%) are read by the strict count of the read bar. Of the words spelt out in letter numbers, 49 of 52 (94.2%) are exactly what the key gives and 3 need a correction. The telegram also uses code numbers above 29 for short words and names: 23 places, 13 different numbers, none known; they are left as `[..]` and count as holes.
 Method: key recovered from ciphertext-only (crib from the clear words; the consonants run backwards through the alphabet).
 Catalogue: 11476.
 
@@ -23,6 +24,10 @@ Numbers 1-29 are letters. The consonants run backwards through the Spanish alpha
 3. `control.py`: the key scores -2.578 against a mean of -4.999 and a best of -3.610 for 5,000 shufflings of its letters among its numbers (z = 5.6).
 
 Transcription by Anthropic Claude from the PDF at 150 dpi. One reader, not blind. No check by a person.
+
+## Statistical validation
+
+`docs/_validate.py` (22 Dec 2026), on `validation.tsv` (283 numbers with a letter value, 25 different numbers; the key's own output, corrections not used; written by `mk_validation.py`), model es-modern: **pass**. The key scores -2.159 per letter; 200 random keys of the same kind average -7.269 (z = 6.4); keys fitted to shuffled text reach -3.567 at best. The test was run after the reading and is not a held-out test. It supports the key, not the open code numbers or the corrected words.
 
 ## Transcription doubts
 

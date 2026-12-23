@@ -1,6 +1,112 @@
 {
  "_about": "Queue of pending DECODE edits. Add entries via the /writeup skill; build with decode_updates/build.py; set sent:true once edited on DECODE.",
  "targets": {
+  "wulf1765": {
+   "skip": "No DECODE record is noted for these letters (Riksarkivet, Stockholm, R0003632 and R0003633), so there is no edit to send. HOLD: contributed transcription (Viktor Kvant, PR #3133); do not send until the contributor agrees."
+  },
+  "vanglo1912": {
+   "writeup": "https://cyphersolver.com/vanglo1912.html",
+   "skip": "Not on DECODE: no record by shelfmark in the catalogue vetting of 13 Dec 2026 (CEHM-Carso CDLIV.2a.1910.18.104, 27.145).",
+   "consent": "OrjanLax345 allows DECODE use of the transcriptions and key, MIT License (issue #3041)"
+  },
+  "stauden1775": {
+   "skip": "No DECODE record is noted for these letters (Riksarkivet, Stockholm, R0003619), so there is no edit to send. HOLD: contributed transcription (Viktor Kvant, PR #3137); do not send until the contributor agrees."
+  },
+  "solidariedade1913": {
+   "writeup": null,
+   "skip": "No DECODE record is named in the notes for Casa Comum 04504.004.030 (catalogue 11660); read in part, 11 of 15 words.",
+   "consent": "OrjanLax345 allows DECODE use of the transcription and key, MIT License (issue #3180)"
+  },
+  "saxonyoran1561": {
+   "writeup": "https://cyphersolver.com/saxonyoran1561.html",
+   "skip": "No DECODE record is named in the notes for The Hague, A 11/XIV B/41-6 (WVO 57). If proposed as a new record: August of Saxony to Orange, Nov 1561, simple substitution, 56 of 61 words.",
+   "consent": "OrjanLax345 allows DECODE use of the transcription, key and reading, MIT License (issue #3182)"
+  },
+  "pierce1911": {
+   "writeup": "https://cyphersolver.com/pierce1911.html",
+   "skip": "No DECODE record is named in the notes for CEHM-Carso CDLIV.2a.1910.23.218.",
+   "consent": "OrjanLax345 allows DECODE use of the transcription and key, MIT License (issue #3178)"
+  },
+  "pagni1544": {
+   "writeup": "https://cyphersolver.com/pagni1544.html",
+   "skip": "The contributor sends the transcription and reading to DECODE directly; nothing to send from here. The key table is DECODE R6035; publish no image of it.",
+   "hold": "HOLD: do not send the contributed files (Yassin En Naimi, issue #3032) until the contributor agrees; the contributor said they send them."
+  },
+  "oransaxony1564": {
+   "writeup": "https://cyphersolver.com/oransaxony1564.html",
+   "skip": "No DECODE record is named in the notes for Dresden, Loc. 8510/5 f. 139 (WVO 126). If proposed as a new record: Orange to August of Saxony, 16 Sept 1564, simple substitution, 47 of 50 words.",
+   "consent": "OrjanLax345 allows DECODE use of the transcription, key and reading, MIT License (issue #3181)"
+  },
+  "oransaxony1561oct": {
+   "writeup": "https://cyphersolver.com/oransaxony1561oct.html",
+   "skip": "No DECODE record is named in the notes for Dresden, Loc. 9941/3 f. 266 (WVO 53); the live DECODE site was not searched.",
+   "hold": "HOLD: contributed transcription, key and reading (Andrew Beling, PR #3236), do not send until the contributor agrees."
+  },
+  "molinari1765": {
+   "skip": "No DECODE record is noted for these letters (Riksarkivet, Stockholm, R0003585), so there is no edit to send. HOLD: contributed transcription (Viktor Kvant, PR #3134; William L. L. Williams V, PR #2246); do not send until the contributors agree."
+  },
+  "mann1798": {
+   "skip": "Not on DECODE (Harvard University Archives, HUD 800.5; lead 1441); no DECODE record, so no edit to send. HOLD: contributed transcription (Andrew Beling, PR #3228), do not send until the contributor agrees."
+  },
+  "lutovinov1921no541": {
+   "skip": "No DECODE record is noted for this message (Central Military Archive, Warsaw (CAW-WBH), I.301.8.660/1, pp. 134–136), so there is no edit to send. HOLD: contributed transcription (Feng-Yi (Hamilton) Wang, PR #3089); do not send until the contributor agrees."
+  },
+  "krag1660": {
+   "skip": "HOLD: contributed transcriptions (Viktor Kvant and impossiblebearclaw, PR #2616), do not send until the contributors agree. No DECODE record of these letters is recorded in the notes, so there is no edit to send."
+  },
+  "knutsford1890": {
+   "writeup": "https://cyphersolver.com/knutsford1890.html",
+   "skip": "Not on DECODE: the catalogue vetting of 8 Dec 2026 found no matching record (LAC RG 7 G21 vol. 49, reel T-201 images 612-613).",
+   "consent": "OrjanLax345 allows DECODE use of the transcriptions and key, MIT License (issue #3041)"
+  },
+  "klub1920no158": {
+   "skip": "No DECODE record is noted for this message (Central Military Archive, Warsaw (CAW-WBH), I.301.8.665/1, pp. 48–52, and 664/2, pp. 117–119), so there is no edit to send. HOLD: contributed transcription (Feng-Yi (Hamilton) Wang, PR #3185); do not send until the contributor agrees."
+  },
+  "ibarra1592doria": {
+   "writeup": "https://cyphersolver.com/ibarra1592doria.html",
+   "skip": "No DECODE record of BnF fr. 3641 no. 47 is named in the notes.",
+   "hold": "HOLD: contributed transcription, key additions and reading (Andrew Beling, PR #3033), do not send until the contributor agrees."
+  },
+  "ibarra1592": {
+   "writeup": "https://cyphersolver.com/ibarra1592.html",
+   "skip": "The letters (BnF fr. 3641 nos. 48-50) have no DECODE record that we know of; R4076 and R4077 are the key sheet, BnF fr. 3995 f. 97.",
+   "hold": "HOLD: contributed transcriptions, key additions and readings (Andrew Beling, PR #3033), do not send until the contributor agrees."
+  },
+  "gobernacion1873oct15": {
+   "skip": "No DECODE record is noted for this message (Arxiu Nacional de Catalunya, ANC1-700-T-420), so there is no edit to send. HOLD: contributed transcription (Feng-Yi (Hamilton) Wang, PR #3071); do not send until the contributor agrees."
+  },
+  "ensisheim1659": {
+   "skip": "No DECODE record is noted for this message (BnF, Mélanges de Colbert 101, ff. 491r–492v), so there is no edit to send. HOLD: contributed transcription (Andrew Beling, PR #3230); do not send until the contributor agrees."
+  },
+  "diezgutierrez1878": {
+   "skip": "Not on DECODE (SEDENA, Mexico City, XI/481.4/9920; the vetting of 21 Dec 2026 found no record), so no edit to send. HOLD: contributed transcription (Viktor Kvant, PR #3105); do not send until the contributor agrees."
+  },
+  "davaux1638": {
+   "skip": "No DECODE record of these letters is recorded in the notes (BnF Baluze 168–170; found by S. Tomokiyo), no edit to send. HOLD: contributed transcription (Andrew Beling, PR #3230), do not send until the contributor agrees."
+  },
+  "croissy1666": {
+   "skip": "No DECODE record of these letters is recorded in the notes (BnF, Mélanges de Colbert 136; found by S. Tomokiyo); DECODE was not searched, no edit to send. HOLD: contributed transcription (Andrew Beling, PR #3230), do not send until the contributor agrees."
+  },
+  "monterrey1675": {
+   "skip": "HOLD: contributed transcription (Andrew Beling, PR #3229), do not send until the contributor agrees. No DECODE record of this correspondence is recorded in the notes (BNE Mss/2408–2414), so there is no edit to send."
+  },
+  "monterrey1674": {
+   "skip": "HOLD: contributed transcription (Andrew Beling, PR #3229), do not send until the contributor agrees. No DECODE record of this correspondence is recorded in the notes (BNE Mss/2408–2414), so there is no edit to send."
+  },
+  "condestable1675": {
+   "skip": "HOLD: contributed transcription (Andrew Beling, PR #3229), do not send until the contributor agrees. No DECODE record of this correspondence is recorded in the notes (BNE Mss/2408–2414), so there is no edit to send."
+  },
+  "burja1921no205": {
+   "skip": "No DECODE record is noted for this message (Central Military Archive, Warsaw (CAW-WBH), I.301.8.658/3, pp. 58–60), so there is no edit to send. HOLD: contributed transcription (Feng-Yi (Hamilton) Wang, PR #3171); do not send until the contributor agrees."
+  },
+  "burja1921no186": {
+   "skip": "No DECODE record is noted for this message (Central Military Archive, Warsaw (CAW-WBH), I.301.8.658/3, pp. 31–32), so there is no edit to send. HOLD: contributed transcription (Feng-Yi (Hamilton) Wang, PR #3171); do not send until the contributor agrees."
+  },
+  "breen1907": {
+   "writeup": "https://cyphersolver.com/breen1907.html",
+   "skip": "On HCPortal (1515); no DECODE record is named in the notes.",
+   "consent": "OrjanLax345 allows DECODE use of the transcription, key and reading, MIT License (issue #3193); the image belongs to HCPortal"
+  },
   "campana1540": {
    "writeup": "https://cyphersolver.com/campana1540.html",
    "hold": "DO NOT SEND: the contributor (Yassin En Naimi, issue #3013) wrote on 22 Dec 2026 that the transcriptions, keys and readings went to DECODE directly.",
@@ -103,7 +209,7 @@
    "note": "Status and note may go; transcription, added key values and reading held."
   },
   "aliprandis1473": {
-   "writeup": null,
+   "writeup": "https://cyphersolver.com/aliprandis1473.html",
    "key": null,
    "cite": "Prabal Gupta, PR #825 (key recovered from R5511 and R5513); Jakub Frąckiewicz, issue #2736 and PR #2987 (R5512; the sign AP AP = p); Calendar of State Papers, Milan, vol. 1 (1912), no. 245, pp. 172-173.",
    "hold": "HOLD: contributed work (Jakub Frąckiewicz, with Prabal Gupta's key, issue #2736, PRs #2987 and #825) not cleared for DECODE. Do not send the transcription or reading until the contributor agrees; metadata corrections may go.",
@@ -121,16 +227,16 @@
       "start_day": "12",
       "plaintext_lang": "Italian"
      },
-     "note": "Pietro Aliprandi (de Aliprandis) to Galeazzo Maria Sforza, Duke of Milan, Ghent, 12 February 1473. Italian. The year is not on the leaf; it is from the calendared copy, CSP Milan I (1912), no. 245 (ASMi, Potenze Estere, Borgogna). 20 cipher lines, 391 word slots; same key as R5511 and R5513. Decoded in part: 302 of 379 words by the strict count. Page 2 is a separate clear address leaf.",
+     "note": "Pietro Aliprandi (de Aliprandis) to Galeazzo Maria Sforza, Duke of Milan, Ghent, 12 February 1473. Italian. The year is not on the leaf; it is from the calendared copy, CSP Milan I (1912), no. 245 (ASMi, Potenze Estere, Borgogna). 20 cipher lines, 391 word slots; same key as R5511 and R5513. Decoded in part: 316 of 377 words by the strict count. Page 2 is a separate clear address leaf.",
      "reading": null,
      "sent": false,
      "reading_not_needed": true,
      "transcription": [
-      "targets/aliprandis1473/r5512_signs.txt"
+      "targets/aliprandis1473/r5512_signs_v2.txt"
      ]
     }
    },
-   "note": "In progress, no page. R5512 metadata may go; transcription held."
+   "note": "Written up 22 Dec 2026, read in part, open avenues. R5512 metadata may go; transcription and reading held."
   },
   "machiavelli1510v134": {
    "writeup": null,
@@ -3563,7 +3669,7 @@
     "R4284": {
      "decode_status": "Non-decrypted",
      "proposed": "Non-decrypted",
-     "note": "Last part of Gustav II Adolf's letter to Axel Oxenstierna, Stockholm, 18 Nov 1627: Swedish in comma-separated numbers (822 groups, ~170 forms) with clear Latin connectives. Dated and named from the printed edition, Rikskansleren Axel Oxenstiernas skrifter och brefvexling II:1 (1888), no. 296, pp. 362-367, which prints the letter from another copy with Lars Grubbe's decipherment of the time; R4284 is the part from p. 366 (identified by Andrew Beling, 2026). R4284 has no dateline; the day 18 is the editors', from the register. The archival note 'Legat ... till L. Camerarius bref för 1628' is the filing, not the date. The key is the alphabet strip of DECODE R4325 (matched by Dolly Moulekhi, 2026): it gives 729 of 754 numbers a letter; 23 larger numbers are unresolved. Decoded, no reading or translation yet. A second leaf tests a letter cipher on four phrases (effusorem sanguinis, pestem patriae, praeter naturalem, disturbatorem religionis). Transcription attached.",
+     "note": "Last part of Gustav II Adolf's letter to Axel Oxenstierna, Stockholm, 18 Nov 1627: Swedish in comma-separated numbers (822 groups, ~170 forms) with clear Latin connectives. Dated and named from the printed edition, Rikskansleren Axel Oxenstiernas skrifter och brefvexling II:1 (1888), no. 296, pp. 362-367, which prints the letter from another copy with Lars Grubbe's decipherment of the time; R4284 is the part from p. 366 (identified by Andrew Beling, 2026). R4284 has no dateline; the day 18 is the editors', from the register. The archival note 'Legat ... till L. Camerarius bref för 1628' is the filing, not the date. The key is the alphabet strip of DECODE R4325 (matched by Dolly Moulekhi, 2026): it gives 743 of 761 numbers a letter on the transcription corrected by Viktor Kvant (22 Dec 2026, transcription_verified.txt, held: do not send it until the contributor agrees); 16 word codes are unresolved. 127 of 158 cipher words are read (80.4%), with a translation. A second leaf tests a letter cipher on four phrases (effusorem sanguinis, pestem patriae, praeter naturalem, disturbatorem religionis). Transcription attached.",
      "reading": null,
      "sent": false,
      "reading_not_needed": true,
@@ -12954,7 +13060,7 @@
     "R4337": {
      "decode_status": "Non-decrypted",
      "proposed": "Decrypted",
-     "note": "Two letters: images 1-2 Rusdorff to Oxenstierna, London, 26 February 1625 old style, signed Rusdorff (code 760), first page not photographed; image 3 the opening of a further, undated letter. Every letter sign read; code 628 unknown, some codes tentative.",
+     "note": "One letter, image order 3, 1, 2: Rusdorff to Oxenstierna, London, 26 February 1625 old style, signed Rusdorff (code 760). Every letter sign read; code 628 unknown, some codes tentative.",
      "reading": [
       {
        "file": "decode_updates/decryptions/R4337.txt"
@@ -18861,8 +18967,8 @@
    "hold": "HOLD: contributed transcriptions (Feng-Yi (Hamilton) Wang, PR #2670); not cleared with him for DECODE. Do not send transcriptions or readings until he agrees."
   },
   "cervantes1885": {
-   "skip": "Not on DECODE (CEHM-Carso, Mexico, Fondo DLI, DLI.2.333.1; catalogue 1446); no DECODE record, so no edit to send. Split from reyes1885 on 21 Dec 2026 (a different two-digit key); attempted, open.",
-   "hold": "HOLD: contributed transcription and partial key (Feng-Yi (Hamilton) Wang, PR #2670); not cleared with him for DECODE. Do not send the transcription or the two words read until he agrees."
+   "skip": "Not on DECODE (CEHM-Carso, Mexico, Fondo DLI, DLI.2.333.1; catalogue 1446); no DECODE record, so no edit to send. Split from reyes1885 on 21 Dec 2026 (a different two-digit key); deciphered in full 22 Dec 2026, https://cyphersolver.com/cervantes1885.html.",
+   "hold": "HOLD: contributed transcription, key and reading (Feng-Yi (Hamilton) Wang, PR #2670; Viktor Kvant, PR #3087); do not send until the contributors agree."
   },
   "chichester1608": {
    "skip": "Not a DECODE record: the letter is TNA SP 63/223 no. 69 (catalogue 1040, from an Internet Archive calendar sweep); no DECODE record is known, so there is nothing to correct."
@@ -19345,6 +19451,167 @@
    "writeup": null,
    "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: attempted, open. No key or cipher reading obtained. No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
    "hold": "HOLD: contributed work (Ben Hammersley; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+  },
+  "camerarius1625": {
+   "writeup": null,
+   "hold": "HOLD: do not send until the contributor agrees (Andrew Beling, PR #3062). Transcriptions and readings stay here until then; the reference to the edition of 1881 is metadata and may go.",
+   "cite": "M. G. Schybergson, Sveriges och Hollands diplomatiska förbindelser 1621-1630 (Helsingfors 1881), pp. 155-287, http://hdl.handle.net/10138/16923; Andrew Beling, with AI agents, cyphersolver PR #3062 (22 Dec 2026).",
+   "key": {
+    "decode": "R5037 (the key record)",
+    "file": "targets/camerarius1625/key.tsv"
+   },
+   "records": {
+    "R5048": {
+     "decode_status": "not checked here",
+     "proposed": "Partially decrypted",
+     "note": "Uppsala UB E 379 G, nineteenth-century copy. Ludwig Camerarius to Axel Oxenstierna, The Hague, 11/21 February 1625. Latin with words spelled in numbers 1-120. The table on R5037 gives 8 of 11 runs of numbers. Printed with the numbers and their meaning in M. G. Schybergson, Sveriges och Hollands diplomatiska förbindelser 1621-1630 (Helsingfors 1881), pp. 155-158. Key: R5037.",
+     "transcription": [
+      "targets/camerarius1625/transcription_R5048.txt"
+     ],
+     "reading": "targets/camerarius1625/reading_R5048.md",
+     "sent": false
+    },
+    "R5050": {
+     "decode_status": "not checked here",
+     "proposed": "Partially decrypted",
+     "note": "Uppsala UB E 379 G, nineteenth-century copy. Ludwig Camerarius to Axel Oxenstierna, The Hague, 5 March n.s. and 4/14 March 1625 (two letters). Latin with words spelled in numbers 1-120. The table on R5037 gives 18 of 27 runs of numbers. Printed with the numbers and their meaning in M. G. Schybergson, Sveriges och Hollands diplomatiska förbindelser 1621-1630 (Helsingfors 1881), pp. 162-169. Key: R5037.",
+     "transcription": [
+      "targets/camerarius1625/transcription_R5050.txt"
+     ],
+     "reading": "targets/camerarius1625/reading_R5050.md",
+     "sent": false
+    },
+    "R5052": {
+     "decode_status": "not checked here",
+     "proposed": "Partially decrypted",
+     "note": "Uppsala UB E 379 G, nineteenth-century copy. Ludwig Camerarius to Axel Oxenstierna, The Hague, 17/27 March 1625. Latin with words spelled in numbers 1-120. The table on R5037 gives 16 of 26 runs of numbers. Printed with the numbers and their meaning in M. G. Schybergson, Sveriges och Hollands diplomatiska förbindelser 1621-1630 (Helsingfors 1881), pp. 174-178. Key: R5037.",
+     "transcription": [
+      "targets/camerarius1625/transcription_R5052.txt"
+     ],
+     "reading": "targets/camerarius1625/reading_R5052.md",
+     "sent": false
+    },
+    "R5053": {
+     "decode_status": "not checked here",
+     "proposed": "Partially decrypted",
+     "note": "Uppsala UB E 379 G, nineteenth-century copy. Ludwig Camerarius to Axel Oxenstierna, The Hague, 18/28 March 1625. Latin with words spelled in numbers 1-120. The table on R5037 gives 29 of 38 runs of numbers. Printed with the numbers and their meaning in M. G. Schybergson, Sveriges och Hollands diplomatiska förbindelser 1621-1630 (Helsingfors 1881), pp. 179-183. Key: R5037.",
+     "transcription": [
+      "targets/camerarius1625/transcription_R5053.txt"
+     ],
+     "reading": "targets/camerarius1625/reading_R5053.md",
+     "sent": false
+    },
+    "R5055": {
+     "decode_status": "not checked here",
+     "proposed": "Partially decrypted",
+     "note": "Uppsala UB E 379 G, nineteenth-century copy. Ludwig Camerarius to Axel Oxenstierna, The Hague, 4 April 1625 n.s.. Latin with words spelled in numbers 1-120. The table on R5037 gives 23 of 26 runs of numbers. Printed with the numbers and their meaning in M. G. Schybergson, Sveriges och Hollands diplomatiska förbindelser 1621-1630 (Helsingfors 1881), pp. 184-186. Key: R5037.",
+     "transcription": [
+      "targets/camerarius1625/transcription_R5055.txt"
+     ],
+     "reading": "targets/camerarius1625/reading_R5055.md",
+     "sent": false
+    },
+    "R5056": {
+     "decode_status": "not checked here",
+     "proposed": "Partially decrypted",
+     "note": "Uppsala UB E 379 G, nineteenth-century copy. Ludwig Camerarius to Axel Oxenstierna, The Hague, 1/11 April 1625. Latin with words spelled in numbers 1-120. The table on R5037 gives 18 of 26 runs of numbers. Printed with the numbers and their meaning in M. G. Schybergson, Sveriges och Hollands diplomatiska förbindelser 1621-1630 (Helsingfors 1881), pp. 187-191. Key: R5037.",
+     "transcription": [
+      "targets/camerarius1625/transcription_R5056.txt"
+     ],
+     "reading": "targets/camerarius1625/reading_R5056.md",
+     "sent": false
+    },
+    "R5057": {
+     "decode_status": "not checked here",
+     "proposed": "Partially decrypted",
+     "note": "Uppsala UB E 379 G, nineteenth-century copy. Ludwig Camerarius to Axel Oxenstierna, The Hague, 8/18 April 1625. Latin with words spelled in numbers 1-120. The table on R5037 gives 23 of 28 runs of numbers. Printed with the numbers and their meaning in M. G. Schybergson, Sveriges och Hollands diplomatiska förbindelser 1621-1630 (Helsingfors 1881), pp. 192-196. Key: R5037.",
+     "transcription": [
+      "targets/camerarius1625/transcription_R5057.txt"
+     ],
+     "reading": "targets/camerarius1625/reading_R5057.md",
+     "sent": false
+    },
+    "R5058": {
+     "decode_status": "not checked here",
+     "proposed": "Partially decrypted",
+     "note": "Uppsala UB E 379 G, nineteenth-century copy. Ludwig Camerarius to Axel Oxenstierna, The Hague, 10/20 April 1625, with the opening of the letter of 15/25 April. Latin with words spelled in numbers 1-120. The table on R5037 gives 12 of 16 runs of numbers. Printed with the numbers and their meaning in M. G. Schybergson, Sveriges och Hollands diplomatiska förbindelser 1621-1630 (Helsingfors 1881), pp. 197-203. Key: R5037.",
+     "transcription": [
+      "targets/camerarius1625/transcription_R5058.txt"
+     ],
+     "reading": "targets/camerarius1625/reading_R5058.md",
+     "sent": false
+    },
+    "R5059": {
+     "decode_status": "not checked here",
+     "proposed": "Partially decrypted",
+     "note": "Uppsala UB E 379 G, nineteenth-century copy. Ludwig Camerarius to Axel Oxenstierna, The Hague, 15/25 April 1625. Latin with words spelled in numbers 1-120. The table on R5037 gives 16 of 19 runs of numbers. Printed with the numbers and their meaning in M. G. Schybergson, Sveriges och Hollands diplomatiska förbindelser 1621-1630 (Helsingfors 1881), pp. 203-208. Key: R5037.",
+     "transcription": [
+      "targets/camerarius1625/transcription_R5059.txt"
+     ],
+     "reading": "targets/camerarius1625/reading_R5059.md",
+     "sent": false
+    },
+    "R5060": {
+     "decode_status": "not checked here",
+     "proposed": "Partially decrypted",
+     "note": "Uppsala UB E 379 G, nineteenth-century copy. Ludwig Camerarius to Axel Oxenstierna, The Hague, 2 May 1625 n.s.. Latin with words spelled in numbers 1-120. The table on R5037 gives 21 of 26 runs of numbers. Printed with the numbers and their meaning in M. G. Schybergson, Sveriges och Hollands diplomatiska förbindelser 1621-1630 (Helsingfors 1881), pp. 209-214. Key: R5037.",
+     "transcription": [
+      "targets/camerarius1625/transcription_R5060.txt"
+     ],
+     "reading": "targets/camerarius1625/reading_R5060.md",
+     "sent": false
+    },
+    "R5061": {
+     "decode_status": "not checked here",
+     "proposed": "Partially decrypted",
+     "note": "Uppsala UB E 379 G, nineteenth-century copy. Ludwig Camerarius to Axel Oxenstierna, The Hague, 9 May 1625 n.s.. Latin with words spelled in numbers 1-120. The table on R5037 gives 7 of 9 runs of numbers. Printed with the numbers and their meaning in M. G. Schybergson, Sveriges och Hollands diplomatiska förbindelser 1621-1630 (Helsingfors 1881), pp. 215-217. Key: R5037.",
+     "transcription": [
+      "targets/camerarius1625/transcription_R5061.txt"
+     ],
+     "reading": "targets/camerarius1625/reading_R5061.md",
+     "sent": false
+    },
+    "R5062": {
+     "decode_status": "not checked here",
+     "proposed": "Partially decrypted",
+     "note": "Uppsala UB E 379 G, nineteenth-century copy. Ludwig Camerarius to Axel Oxenstierna, The Hague, 6/16 and 18/28 May 1625 (two letters). Latin with words spelled in numbers 1-120. The table on R5037 gives 30 of 36 runs of numbers. Printed with the numbers and their meaning in M. G. Schybergson, Sveriges och Hollands diplomatiska förbindelser 1621-1630 (Helsingfors 1881), pp. 218-230. Key: R5037.",
+     "transcription": [
+      "targets/camerarius1625/transcription_R5062.txt"
+     ],
+     "reading": "targets/camerarius1625/reading_R5062.md",
+     "sent": false
+    },
+    "R5068": {
+     "decode_status": "not checked here",
+     "proposed": "Partially decrypted",
+     "note": "Uppsala UB E 379 G, nineteenth-century copy. Ludwig Camerarius to Axel Oxenstierna, The Hague, 17/27 June 1625. Latin with words spelled in numbers 1-120. The table on R5037 gives 27 of 35 runs of numbers. Printed with the numbers and their meaning in M. G. Schybergson, Sveriges och Hollands diplomatiska förbindelser 1621-1630 (Helsingfors 1881), pp. 251-253. Key: R5037.",
+     "transcription": [
+      "targets/camerarius1625/transcription_R5068.txt"
+     ],
+     "reading": "targets/camerarius1625/reading_R5068.md",
+     "sent": false
+    },
+    "R5069": {
+     "decode_status": "not checked here",
+     "proposed": "Partially decrypted",
+     "note": "Uppsala UB E 379 G, nineteenth-century copy. Ludwig Camerarius to Axel Oxenstierna, The Hague, 1/11 July 1625. Latin with words spelled in numbers 1-120. The table on R5037 gives 11 of 13 runs of numbers. Printed with the numbers and their meaning in M. G. Schybergson, Sveriges och Hollands diplomatiska förbindelser 1621-1630 (Helsingfors 1881), pp. 254-257. Key: R5037.",
+     "transcription": [
+      "targets/camerarius1625/transcription_R5069.txt"
+     ],
+     "reading": "targets/camerarius1625/reading_R5069.md",
+     "sent": false
+    },
+    "R5085": {
+     "decode_status": "not checked here",
+     "proposed": "Partially decrypted",
+     "note": "Uppsala UB E 379 G, nineteenth-century copy. Ludwig Camerarius to Axel Oxenstierna, The Hague, 19/29 August 1625. Latin with words spelled in numbers 1-120. The table on R5037 gives 5 of 7 runs of numbers. Printed with the numbers and their meaning in M. G. Schybergson, Sveriges och Hollands diplomatiska förbindelser 1621-1630 (Helsingfors 1881), pp. 284-287. Key: R5037.",
+     "transcription": [
+      "targets/camerarius1625/transcription_R5085.txt"
+     ],
+     "reading": "targets/camerarius1625/reading_R5085.md",
+     "sent": false
+    }
+   }
   },
   "camerarius1630": {
    "writeup": null,
@@ -19922,6 +20189,93 @@
   },
   "ambrosiana118": {
    "skip": "Not a DECODE record: Milan, Biblioteca Ambrosiana A 118 inf. f. 154r (catalogue 1347, no decode_ids); nothing to queue."
+  },
+  "targets/aguilar1915": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Brice Dudout)."
+  },
+  "targets/barragan1920": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send the folder transcription until Brice Dudout agrees; Vincent Johansson’s own transcription (issue #3179) is under the MIT licence stated there."
+  },
+  "targets/bavariaparis1870": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Brice Dudout)."
+  },
+  "targets/brasser1672": {
+   "skip": "No DECODE record is named in the target's notes for NA 3.01.17 inv. 1624. Write-up https://cyphersolver.com/brasser1672.html. HOLD: do not send until the contributor agrees (Andrew Beling, PR #3054)."
+  },
+  "targets/canterac1824": {
+   "skip": "Known only from print (O'Leary, Memorias XI, 1883, p. 521); no DECODE record is named in the target's notes. Write-up https://cyphersolver.com/canterac1824.html. HOLD: do not send until the contributor agrees (Andrew Beling, PR #3226)."
+  },
+  "targets/chateauneuf1699": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Brice Dudout)."
+  },
+  "targets/coruna1937": {
+   "skip": "No DECODE record for Arquivo do Reino de Galicia 32551-116 (DECODE dump searched 21 Dec 2026, catalogue vetting). Write-up https://cyphersolver.com/coruna1937.html. HOLD: do not send until the contributor agrees (Andrew Beling, PR #3237)."
+  },
+  "targets/davis1808": {
+   "skip": "National Archives M466 roll 2, frames 0548-0804; no DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Andrew Beling, PR #3220)."
+  },
+  "targets/deleon1864": {
+   "skip": "Library of Congress MSS16550 reel 9, images 97 and 102; no DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Andrew Beling, PR #3060)."
+  },
+  "targets/diaz1901": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Brice Dudout)."
+  },
+  "targets/dioikitikon1925": {
+   "skip": "No DECODE record is named in the target's notes for the Venizelos archive telegrams (Benaki 173.103-173.106). Write-up https://cyphersolver.com/dioikitikon1925.html. HOLD: do not send until the contributor agrees (Andrew Beling, PR #3224); a new record from the contributed transcriptions needs that agreement first."
+  },
+  "targets/enriquez1879": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Brice Dudout)."
+  },
+  "targets/gonzalezcosio1908": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (William L. L. Williams V)."
+  },
+  "targets/haga1632": {
+   "skip": "No DECODE record is named in the target's notes for Clm 10369 nos. 307, 316, 350-352. Write-up https://cyphersolver.com/haga1632.html. HOLD: do not send until the contributor agrees (Andrew Beling, PR #3225)."
+  },
+  "targets/hess1861": {
+   "skip": "Library of Congress mal0748200 (Lincoln Papers); no DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Andrew Beling, PR #3058)."
+  },
+  "targets/lorenzo1488": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Brice Dudout)."
+  },
+  "targets/mazfouquet1652": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Brice Dudout)."
+  },
+  "targets/mcclellan1861": {
+   "skip": "Library of Congress mss31898, reels 6-10, thirty-one telegrams; no DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Andrew Beling, PR #3219)."
+  },
+  "targets/montauti1696": {
+   "skip": "University of Pennsylvania Oversize Ms. Codex 534, ff. 324-539; no DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Andrew Beling, PR #3218)."
+  },
+  "targets/nauplion1825": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (impossiblebearclaw)."
+  },
+  "targets/noriega1908": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Brice Dudout)."
+  },
+  "targets/north1863": {
+   "skip": "Official Records of the Navies, series II, vol. 2; printed text, no DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Andrew Beling, PR #3061)."
+  },
+  "targets/otalora1921": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Brice Dudout)."
+  },
+  "targets/pinkerton1861": {
+   "skip": "Not on DECODE by the notes; a code list with its meanings, nothing deciphered. HOLD: do not send until the contributor agrees (Andrew Beling, PR #3222)."
+  },
+  "targets/rech1913": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Brice Dudout)."
+  },
+  "targets/ritthaler1681": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Brice Dudout)."
+  },
+  "targets/rivera1908": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (William L. L. Williams V)."
+  },
+  "targets/saccharin1918": {
+   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Brice Dudout)."
+  },
+  "targets/statecode1867": {
+   "skip": "National Archives RG 59, cables of 1867-1873 on microfilm; no DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Andrew Beling, PR #3216)."
   }
  }
 }
