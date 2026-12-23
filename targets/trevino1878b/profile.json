@@ -1,0 +1,298 @@
+{
+ "schema_version": 1,
+ "target": "trevino1878b",
+ "title": "General Gerónimo Treviño, Monterrey, to the Minister of War, 31 May and 3 June 1878: three part-code telegrams, already known in clear; code partly rebuilt and tested",
+ "documents": [
+  {
+   "id": "9922-51",
+   "read": "read in part",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9922, PDF p. 51-52",
+   "date": "31 May 1878",
+   "year": 1878,
+   "country": "Mexico",
+   "route": "Gen. Gerónimo Treviño (Monterrey) -> Minister of War (Mexico City)",
+   "places": {
+    "from": "Monterrey",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Decipherment of the time by the Ministry, same file, PDF p. 50.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 202,
+    "distinct": 131,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_9922-51.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9922.pdf#page=51",
+    "image_quality": "good",
+    "notes": "Transcribed by a Claude agent (Opus 5.6) and hashed before any clear text was opened at full size; a second Claude agent copied it from the image alone. Differences are in NOTES.md. No person has checked it."
+   }
+  },
+  {
+   "id": "9922-54",
+   "read": "read in part",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9922, PDF p. 54",
+   "date": "3 Jun 1878",
+   "year": 1878,
+   "country": "Mexico",
+   "route": "Gen. Gerónimo Treviño (Monterrey) -> Minister of War (Mexico City)",
+   "places": {
+    "from": "Monterrey",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Decipherment of the time by the Ministry, same file, PDF p. 53.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 201,
+    "distinct": 127,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_9922-54.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9922.pdf#page=54",
+    "image_quality": "good",
+    "notes": "Transcribed by a Claude agent (Opus 5.6) and hashed before any clear text was opened at full size; a second Claude agent copied it from the image alone. Differences are in NOTES.md. No person has checked it."
+   }
+  },
+  {
+   "id": "9922-61",
+   "read": "read in part",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9922, PDF p. 61",
+   "date": "3 Jun 1878",
+   "year": 1878,
+   "country": "Mexico",
+   "route": "Gen. Gerónimo Treviño (Monterrey) -> Minister of War (Mexico City)",
+   "places": {
+    "from": "Monterrey",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Decipherment of the time by the Ministry, same file, PDF p. 60.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 82,
+    "distinct": 64,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_9922-61.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9922.pdf#page=61",
+    "image_quality": "good",
+    "notes": "Transcribed by a Claude agent (Opus 5.6) and hashed before any clear text was opened at full size; a second Claude agent copied it from the image alone. Differences are in NOTES.md. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "syllabic"
+  ],
+  "summary": "Numerical code: about 1-300 letters and syllables in reverse alphabetical order, about 500-6400 words in alphabetical order, 6800s places, 7800-7900s persons. A small number with \"cs\" after a verb gives its ending; 80 (s) marks the plural.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 178,
+  "diacritics": {
+   "used": true,
+   "note": "Small \"cs\" after a number from 1 to 86: verb ending."
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 149,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names",
+    "places"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "before attempt",
+   "used": true,
+   "where": "Decipherments of the time, with gaps, in the same file (PDF p. 50, 53, 60). Repository main 661ece0a109, pull requests and issues, 23 Dec 2026: nothing on these telegrams. DECODE public search of the same day: Treviño 0 records; 481.4, 29 records, none Mexican. Cryptiana live, HCPortal, the printed Archivo del General Porfirio Díaz and biographies were not searched."
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout directed the work; Claude agents (Opus 5.6) transcribed, aligned, tested and wrote it up. No person has read the images or the texts.",
+  "tools": [
+   "verification/outils/decode.py",
+   "verification/outils/mesure.py",
+   "verification/outils/parente.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Three cipher telegrams copied and hashed; blind second copy by another agent: 482 of 486 numbers agree.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching",
+    "manual reconstruction"
+   ],
+   "what": "The telegram of 31 May, repeated on 3 June, aligned with its two decipherments of the time: 121 values.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Key and decode of p. 61 hashed, then compared with the decipherment on p. 60: 43 of 46 values in place (0.935), best of 200 shuffled keys 0.348 with each of three seeds. Bar fixed before: 0.75 and above every shuffled key. Not fully blind: see NOTES.md.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "what": "28 values added and two changed (113, 143) after the test. The pencilled word \"oprsahayala\" of p. 60 explained as Garza Ayala with one wrong number (113 for 213).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "validation": {
+   "date": "2026-12-23",
+   "verdict": "pass",
+   "notes": "Own test, not docs/_validate.py: verification/PROTOCOLE-1.md. 43 of 46 values in place on a held-out telegram, best shuffled key 0.348. A few words of the held-out clear text had been seen before the protocol."
+  },
+  "verification": [
+   "matched control",
+   "contemporary decipherment",
+   "historical consistency"
+  ],
+  "method": "key recovered based on adjacent plaintext",
+  "key": "partial",
+  "method_basis": "Values taken from the Ministry's decipherments of 1878 in the same file.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1878",
+    "note": "The Ministry's decipherments, PDF p. 50, 53 and 60. Images not reproduced."
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-23",
+    "note": "Transcription, code values and test, with Claude agents (Opus 5.6)."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "413, 78, 17, 193, 4705, 5066 and 7626",
+    "blocker": "no-key-material",
+    "detail": "Slips or words met once, with no clear value; another telegram in this code is needed."
+   }
+  ],
+  "notes": "Texts already known in clear. No image in the repository; the scans are linked.",
+  "fraction_read": 0.902,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "138 of 153 cipher words are given by the numbers without a slip (96 of 104 and 42 of 49), the two sendings of the first text counted once. The values come from the decipherments of the time, so this measures how complete the key is, not a new reading.",
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "9922-54",
+    "label": "31 May, repeated 3 June 1878: Escobedo has crossed the border",
+    "transcription": "transcription_9922-54.txt",
+    "decryption": "texts/decryption_9922-54.txt",
+    "contemporary": "texts/contemporary_9922-53.txt",
+    "reading": "texts/reading_9922-54.md",
+    "translation": "texts/translation_9922-54.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.923,
+    "cipher_words": 104,
+    "holes": 8,
+    "cipher_markup": "⟦⟧",
+    "summary": "Escobedo has crossed with seventy or more men; Colonel Nuncio pursues him. Treviño has no horses or money and wants Charles unmasked. Deciphered at the time.",
+    "note": "Deciphered in 1878. The first sending (transcription_9922-51.txt) is used where the second has a slip."
+   },
+   {
+    "doc": "9922-51",
+    "label": "31 May 1878: first sending",
+    "transcription": "transcription_9922-51.txt",
+    "decryption": "texts/decryption_9922-51.txt",
+    "contemporary": "texts/contemporary_9922-50.txt",
+    "language": "es",
+    "state": "decoded, not read",
+    "summary": "First sending of the same text, with other slips. For the reading see 9922-54."
+   },
+   {
+    "doc": "9922-61",
+    "label": "3 June 1878: Charles will help; the towns are not paid",
+    "transcription": "transcription_9922-61.txt",
+    "decryption": "texts/decryption_9922-61.txt",
+    "contemporary": "texts/contemporary_9922-60.txt",
+    "reading": "texts/reading_9922-61.md",
+    "translation": "texts/translation_9922-61.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.857,
+    "cipher_words": 49,
+    "holes": 7,
+    "cipher_markup": "⟦⟧",
+    "summary": "Charles is ready to help against the rebellion. The towns give no help because they are not paid, and Treviño asks for funds. Deciphered at the time, except the name Garza Ayala.",
+    "note": "Deciphered in 1878; the clerk left one word, here explained as Garza Ayala."
+   }
+  ]
+ }
+}
