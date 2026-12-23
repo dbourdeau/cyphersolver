@@ -4,7 +4,11 @@ Nationaal Archief, NL-HaNA 3.01.18 (Fagel) inv. 365, scan 0062 (right page) and 
 
 **Already known in clear; no solution is claimed.** The decipherment is on the page, and the whole letter also stands in clear in the States General's register of incoming secret letters, 1.01.02 inv. 11671 scan 0699. This folder adds the key and the transcription.
 
-**A third table, 43, from Van Haren (added 23 December 2026).** The ambassador Willem van Haren used the same system on 21/31 August 1672, also deciphered on the page at the time: see [haren1672/NOTES.md](haren1672/NOTES.md). Its values are the rows 43 of `key.tsv`. Everything below is about Wolfsen's letter.
+**A third table, 43, from Van Haren (added 23 December 2026).** The ambassador Willem van Haren used the same system on 21/31 August 1672, also deciphered on the page at the time: see [haren1672/NOTES.md](haren1672/NOTES.md). Its values are the rows 43 of `key.tsv`.
+
+**Table 44 again, from Vienna (added 23 December 2026).** The envoys Heemskerck and Hamel Bruyninx used table 44, with another number for *a* and under the number 76, in their report of the conference of 23 September 1673, also deciphered on the page at the time: see [conference1673/NOTES.md](conference1673/NOTES.md). It gives b, f, k, l, w and y, which Wolfsen's letter lacks, and five word codes: the rows 76 of `key.tsv`.
+
+Everything below is about Wolfsen's letter.
 
 ## System
 

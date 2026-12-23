@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "wolfsen1673",
- "title": "Two letters from the Dutch embassy in Stockholm, Van Haren, 31 August 1672, and Johan Wolfsen, 6 December 1673: key of the cipher passages from the decipherments on the page (Nationaal Archief 3.01.18 inv. 364 and 365)",
+ "title": "Dutch envoys in Stockholm and Vienna, 1672-1673 (Van Haren, Wolfsen, Heemskerck and Hamel Bruyninx): key of the cipher passages from the decipherments on the page (Nationaal Archief 3.01.18 inv. 274, 364 and 365)",
  "documents": [
   {
    "id": "1673-12-06",
@@ -76,6 +76,43 @@
     "image_quality": "good",
     "notes": "Numbers copied by a Claude Opus agent from crops without the decipherment; the directing agent, who had seen the whole page, read the same 86. Decipherment copied by a second agent. No person has checked them."
    }
+  },
+  {
+   "id": "1673-09-23",
+   "read": "read",
+   "shelfmark": "Nationaal Archief (The Hague), Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 274, view 0116 (right page) to view 0119",
+   "date": "1673-09-23",
+   "year": 1673,
+   "country": "Netherlands",
+   "route": "Coenraad van Heemskerck and Gerard Hamel Bruyninx (Dutch envoys, Vienna) -> The Hague (kept in the papers of Grand Pensionary Fagel)",
+   "places": {
+    "from": "Vienna",
+    "to": "The Hague"
+   },
+   "language": "Dutch",
+   "pages": 7,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear",
+     "margin"
+    ],
+    "source": "Decipherment of the time on the same pages, above the numbers and again in the margin.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 906,
+    "distinct": 27,
+    "unit": "code groups",
+    "measured": true,
+    "file": "conference1673/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief image, 5000 px wide",
+    "image_quality": "good",
+    "notes": "Date is that of the conference; the year is inferred from the text. Numbers copied by two Claude Opus agents from strips with the decipherment masked; decipherment copied by two others. No person has checked them."
+   }
   }
  ],
  "system": {
@@ -83,7 +120,7 @@
    "polyalphabetic",
    "nomenclator"
   ],
-  "summary": "One number per letter, 9 to 32; the first number of a passage (36 or 44; 43 in Van Haren's letter) names the table. Numbers above the letters are words.",
+  "summary": "One number per letter, 9 to 32; the first number of a passage (36 or 44; 43 in Van Haren's letter; 76 in the report from Vienna) names the table. Numbers above the letters are words.",
   "symbol_kind": "digits",
   "digit_groups": {
    "width": "1-3",
@@ -107,12 +144,12 @@
   },
   "key_order": "alphabetical",
   "word_division": "none",
-  "notes": "In table 36 the number 29 stands for b and for y. A third table, indicator 33, is in scans 0068 and 0080 (issue #3243). Table 43 is from Van Haren's letter of 1672; that 43 is the indicator is inferred from the likeness with 36 and 44."
+  "notes": "In table 36 the number 29 stands for b and for y. A third table, indicator 33, is in scans 0068 and 0080 (issue #3243). Table 43 is from Van Haren's letter of 1672; that 43 is the indicator is inferred from the likeness with 36 and 44. Table 76, from the report of 1673 from Vienna, is table 44 with 5 for a."
  },
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "On the page, above the numbers, and in clear in NL-HaNA 1.01.02 inv. 11671 scan 0699. No key for these two tables found in this repository or its issues on 23 Dec 2026; DECODE not searched. Van Haren's letter: on the page, in the margin and above the line; its table not found in this repository or its issues.",
+   "where": "On the page, above the numbers, and in clear in NL-HaNA 1.01.02 inv. 11671 scan 0699. No key for these two tables found in this repository or its issues on 23 Dec 2026; DECODE not searched. Van Haren's letter: on the page, in the margin and above the line; its table not found in this repository or its issues. Report from Vienna: on the page, above the numbers and in the margin; its table is table 44 of this folder but for one letter.",
    "found": "before attempt",
    "used": true
   },
@@ -123,7 +160,7 @@
    "cleartext context"
   ],
   "attack": "known plaintext",
-  "human_role": "Brice Dudout directed the work. A Claude Opus agent transcribed the letter, took the key from the decipherment on the page and wrote the files. No person has checked the numbers or the text. Van Haren's letter: numbers and decipherment copied by two separate Claude Opus agents, the rest by a third.",
+  "human_role": "Brice Dudout directed the work. A Claude Opus agent transcribed the letter, took the key from the decipherment on the page and wrote the files. No person has checked the numbers or the text. Van Haren's letter: numbers and decipherment copied by two separate Claude Opus agents, the rest by a third. Report from Vienna: numbers and decipherment each copied by two Claude Opus agents, the rest by a fifth.",
   "tools": [
    "Nationaal Archief IIIF images",
    "Open Archieven machine transcriptions of 1.01.02",
@@ -178,6 +215,12 @@
    "kind": "verification",
    "what": "Second passage: 22 of 25; best of 200 shuffled tables 9 of 25. Not blind: the clear text is on the same page and was seen before the rule was hashed.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Table 44, unchanged, on the report from Vienna: 677 of the 688 paired numbers it has (0.984), 677 of all 808 (0.838); best of 200 shuffled tables 0.317. Not blind: the author of the rule had seen numbers and decipherment together. Table 76 then read off the pair.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -209,6 +252,11 @@
     "item": "Table 43: letters b, g, q, w, x, z; numbers 11, 18, 23, 29, 31, 32; other word codes",
     "blocker": "no-key-material",
     "detail": "Not used in Van Haren's letter."
+   },
+   {
+    "item": "Table 76: letters q, x, z; numbers 24, 30; other word codes",
+    "blocker": "no-key-material",
+    "detail": "Not used in the report from Vienna. 521 may be Lira: the decipherer first read 5 21 so."
    }
   ],
   "texts": [
@@ -246,6 +294,22 @@
     "floor_used": true,
     "note": "Read under the short-text floor. The text was known in clear at the time; it is not a reading of ours. The hole is fluctueert, written with two wrong numbers by the cipher clerk.",
     "summary": "Van Haren reports that the Councillors of the Realm of Sweden are divided, so that the outcome of every important deliberation in Stockholm is uncertain."
+   },
+   {
+    "doc": "1673-09-23",
+    "transcription": "conference1673/transcription.txt",
+    "decryption": "conference1673/decryption.txt",
+    "contemporary": "conference1673/gloss.txt",
+    "reading": "conference1673/reading_nl.md",
+    "translation": "conference1673/translation_en.md",
+    "language": "nl",
+    "state": "read",
+    "cipher_markup": "*",
+    "read_share": 0.953,
+    "cipher_words": 215,
+    "holes": 10,
+    "note": "The text was known in clear at the time; it is not a reading of ours. The ten holes are words the cipher clerk misspelled.",
+    "summary": "The imperial chancellor to the Dutch envoys: a diversion against France, Saxon troops to check Bavaria, 1,600 Lorrainers for the Emperor's army, secrecy about breaking off the talks at Cologne, and a Dutch subsidy to win the Elector of Mainz."
    }
   ],
   "key_file": "key.tsv",
@@ -269,6 +333,13 @@
     "role": "prior solution",
     "date": "1672",
     "note": "Van Haren's letter: decipherment in the margin and above the line, from which table 43 was taken.",
+    "published": false
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1673",
+    "note": "Report from Vienna: decipherment above the numbers and in the margin, from which table 76 was taken.",
     "published": false
    },
    {
