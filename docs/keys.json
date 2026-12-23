@@ -10062,6 +10062,14 @@
    "year": 1562,
    "found": 2026,
    "note": "The ordinary Arabic letter-number table (alif 1 to ghayn 1000). A digit gives the figure and the loops at its foot the power of ten: none, one, two or three. The letter values are common knowledge; the meaning of the loops was worked out here with an early reader's glosses in the manuscript in view, so the key counts as recovered from adjacent plaintext. The year is that of the copy. targets/ljs441/key.tsv."
+  },
+  {
+   "id": "k-arabe1224",
+   "label": "Key to the signs of BnF Arabe 1224, ff. 142r-241v (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Claude (AI model) for Daniel Bourdeau",
+   "year": null,
+   "note": "31 signs, one letter each, a few letters with two shapes. targets/arabe1224/key.tsv."
   }
  ],
  "links": [
@@ -16925,6 +16933,12 @@
    "target": "ljs441",
    "how": "rebuilt from",
    "note": "93 of 99 coded words; the second alphabet of ff. 20r and 21r is a different key, not recovered."
+  },
+  {
+   "key": "k-arabe1224",
+   "target": "arabe1224",
+   "how": "rebuilt from",
+   "note": "rebuilt from the names of suras on ff. 240v-241v and the incense list of f. 215v"
   }
  ],
  "sources": [
@@ -20108,6 +20122,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-ljs441"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-arabe1224"
   }
  ],
  "unlinked": {

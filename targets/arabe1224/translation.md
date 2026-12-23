@@ -1,0 +1,101 @@
+# BnF Arabe 1224, ff. 142r-241v: English
+
+By Claude (AI model); not checked by a person who reads Arabic. `[ ]` = corrected word, `[...]` = not understood, `( )` = from the clear text around the run.
+
+- 149L:8+150R:1: cense it with the white crab.
+- 150R:4: [sarcocolla?].
+- 150R:5: aloes.
+- 150R:6: (write it) [on the shoulder-blade] of a dog.
+- 150R:7: (on day) 7.
+- 150R:8: (the first time) 20 (times).
+- 150L:1a: (after every prayer) 7 (times).
+- 150L:1b+150L:2+150L:3: (its incense) sulphur and [asafoetida] and the person's hair.
+- 152R:2+152R:3a: (pluck) his hair.
+- 152R:3b: (blacken) his luck.
+- 152R:4a: (crush) his bones.
+- 152R:4b+152R:5a: (split) his skin.
+- 152R:5b: (cut) his liver.
+- 152R:6: (...) the earth.
+- 177L:5: (Muhammad) [...] (times).
+- 181L:1+181L:2: (cense it) [with storax and frankincense].
+- 182R:1: (a march of) 10 (days).
+- 182L:2: (on day) 3.
+- 183R:7: [a letter inside a magic word].
+- 183R:8: [a letter inside a magic word].
+- 183L:2: (come down,) O Barqan.
+- 183L:4: (by the right of) [...].
+- 184R:7: (these seals) on the shoulder-blade of a dog.
+- 185R:5+185R:6: (the incense) apple of the jinn (mandrake) and [benzoin?].
+- 185R:8: (for fleas take) a stick of tamarisk.
+- 185R:9+185R:10: (smear it) with fat of the [hedgehog].
+- 186R:3+186R:4a: (with the blood of) a [white] dove.
+- 186R:4b+186R:5: (the incense) rosemary.
+- 187L:9: [...].
+- 190R:1: [...].
+- 190R:8a: (day) 7.
+- 190R:8b: (day) 3.
+- 190R:8c: (day) 4.
+- 190R:margin: (day) 2.
+- 190R:10a: (day) 5.
+- 190R:10b: (day) 6.
+- 190L:1+190L:2: (a place called) the slave's mosque.
+- 190L:6: (the first) with the Mother of the Quran.
+- 190L:7: [and A-lam] nashrah.
+- 190L:8: Inna [anzalnahu].
+- 191R:3+191R:4: (slaughter over it) a [white] dove.
+- 191R:6+191R:7: (a place called) the slave's (pass).
+- 213R:10: [...].
+- 223R:2+223R:3+223R:4+223R:5+223R:6a: (the incense, which is) frankincense and [aloes-wood] and red [sandalwood] and [sandarac] and blue bdellium.
+- 223R:6b+223R:7: (and seven grains of) white pepper.
+- 223R:9: 7 (times).
+- 225L:2+225L:3a: O Khandash.
+- 225L:3b: (and O) Jil'awan.
+- 225L:4: (father of) the wonders.
+- 228R:2: (...) 3.
+- 228L:8: 7 (times, no more).
+- 228L:10: 7 (...).
+- 229R:7: (recite) [...].
+- 231R:8+231R:9+231R:10+231L:1+231L:2: (the incense) raw ambergris and [liquid storax] and frankincense and [benzoin] and pepper and blue [bdellium] and calamus and [Qamari] aloes-wood.
+- 232R:2+232R:3: (answer, O king) Jahmiya'il.
+- 232R:9: (O king) Khatantish.
+- 232L:5+232L:6a: (enter, O king) Khatantish.
+- 232L:6b+232L:7: (by the right of) Jahmiya'il.
+- 233R:5+233R:6: (come down, O king) Jahmiya'il.
+- 233R:9a: (O king) Khatantish.
+- 233R:9b+233R:10: (answer, O) Khatantish.
+- 234R:9: 7 (times).
+- 234L:4: (cense it) with frankincense.
+- 236L:7: 5 (times).
+- 237L:3+237L:4a: (the hill of the bride at) Sarus.
+- 237L:4b+237L:5: (slaughter over it) a black cat.
+- 237L:8: (slaughter over it) an owl.
+- 238R:1: (the bird at) Tadhqat (a place-name).
+- 238R:3: (slaughter over it) a hedgehog.
+- 238R:5+238R:6: (a place called) Tarumin.
+- 238R:8: (slaughter over it) a cow.
+- 238L:3: (called) Ishbi'an.
+- 238L:5+238L:6a: (slaughter over it) a white cock.
+- 238L:6b+238L:7: (yellow in) the beak.
+- 245L:3+245L:4+245L:5: (cense it with seed of) the castor plant and [spikenard] and sulphur.
+- 246R:3: (cense it) with storax.
+- 246R:4: (hang it up on the) 4th (night).
+- 246R:5: 7 (times).
+- 246L:2: (in the skin of) a fox.
+- 246L:4: 7 (times).
+- 246L:5+246L:6: (cense it) with sulphur and tar.
+- 246L:10: 7 (times).
+- 247R:5: 7 (times).
+- 247L:4: (fat of) the [snake].
+- 247L:5: (with seed of) the castor plant.
+- 248R:8: (sura) Ya-Sin.
+- 248R:9+248R:10: (sura) [al-Waqi'a].
+- 248L:1+248L:2a: (sura) al-Hashr.
+- 248L:2b+248L:3: (sura) al-Mulk.
+- 248L:4: Inna anzalnahu (al-Qadr).
+- 248L:5+248L:6: (sura) Idha zulzilat (al-Zalzala).
+- 248L:7: (sura) Quraysh.
+- 248L:8+248L:9+248L:10: (sura) Qul ya ayyuha l-kafirun.
+- 249R:1+249R:2a: (sura) Idha [ja'a nasru] llah.
+- 249R:2b+249R:3: (sura) [al-Ikhlas].
+- 249R:4: (sura) al-Falaq.
+- 249R:5: (sura) [al-Nas].
