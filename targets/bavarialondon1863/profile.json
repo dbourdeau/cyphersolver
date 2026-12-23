@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "bavarialondon1863",
- "title": "Bavarian telegraph code, London legation, 1863 (BayHStA Gesandtschaft London 349): partial key rebuilt from the glosses of the time on three telegrams",
+ "title": "Bavarian telegraph code, London legation, 1862-1871 (BayHStA Gesandtschaft London 348, 349, 358, 359): partial key rebuilt from the glosses of the time, and a telegram of 10 July 1871 decoded in part",
  "documents": [
   {
    "id": "l070",
@@ -58,7 +58,7 @@
     "location": [
      "interlinear"
     ],
-    "source": "Glosses of the time above the groups. Two groups open.",
+    "source": "Glosses of the time above the groups. One group open (3644, a bar).",
     "partial": true
    },
    "length": {
@@ -110,25 +110,60 @@
     "image_quality": "fair",
     "notes": "Second reader without the first reading; differences in transcription/aligned.tsv."
    }
+  },
+  {
+   "id": "v129-130",
+   "read": "not read",
+   "shelfmark": "BayHStA, Gesandtschaft London 359, v129-130",
+   "date": "10 Jul 1871",
+   "year": 1871,
+   "country": "Bavaria",
+   "route": "Eisenhart -> Hompesch, Bavarian legation, London",
+   "places": {
+    "from": "unknown",
+    "to": "London"
+   },
+   "language": "French",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 103,
+    "distinct": 75,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/v129-130.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images; not in this repository",
+    "image_quality": "fair",
+    "notes": "One reader; the same agent family checked every group again on a scan about 4700 pixels wide, no change. No blind second reading, no check by a person."
+   }
   }
  ],
  "system": {
   "types": [
    "code"
   ],
-  "summary": "Four-figure groups (2031-4789 seen) for French words, parts of words, single letters and a few phrases; no alphabetical order found.",
+  "summary": "Four-figure groups (2016-4791 seen) for French words, parts of words, single letters and a few phrases; no alphabetical order found.",
   "symbol_kind": "digits",
   "digit_groups": {
    "width": "4",
    "separation": "spaces"
   },
-  "distinct_symbols": 122,
+  "distinct_symbols": 175,
   "homophones": {
    "used": true
   },
   "nomenclator": {
    "present": true,
-   "entries": 119,
+   "entries": 389,
    "kinds": [
     "syllables",
     "word parts",
@@ -136,12 +171,12 @@
     "titles",
     "phrases"
    ],
-   "unread_groups": 3
+   "unread_groups": 41
   },
   "key_order": "random",
   "word_division": "none",
-  "sibling_key": "Not the table of the Vienna legation (bavariatelegraph1863, pull request #3053): 18 groups covered, none agrees.",
-  "notes": "entries counts 82 sure, 35 probable and 2 doubtful values. key_order: four rank tests on the 117 sure and probable values, |tau| at most 0.054, p 0.43 or more.",
+  "sibling_key": "Not the table of the Vienna legation (bavariatelegraph1863, pull request #3053): 18 groups covered, none agrees. The same table was in use in London in 1862, 1863 and 1870-71.",
+  "notes": "distinct_symbols counts the four documents here. entries counts key.tsv, which also uses glossed telegrams of 1862 and 1870-71: 204 sure, 176 probable and 9 doubtful values; unread_groups counts groups of the four documents without a value. key_order: four rank tests on 117 values of 1863, |tau| at most 0.054, p 0.43 or more.",
   "diacritics": {
    "used": false
   },
@@ -152,25 +187,29 @@
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "On the telegrams themselves: clear text of the time between the lines. No printed edition or key found; Jelavich, Balkan Studies 1961, not opened.",
+   "where": "On the telegrams themselves: clear text of the time between the lines. No printed edition or key found; Jelavich, Balkan Studies 1961, not opened. For the telegram of 1871: no clear text, key or edition found (repository, hcportal register, DECODE public record list, Cryptiana index, web).",
    "found": "before attempt",
    "used": true
   },
   "inputs": [
    "images",
-   "known plaintext"
+   "known plaintext",
+   "sibling key"
   ],
   "attack": "archive decipherment",
   "human_role": "Brice Dudout chose the volume, supplied the images and asked for the key to be published. No person has checked the transcription or the key against the images.",
   "tools": [
-   "verification/vienna-test/mesure.py"
+   "verification/vienna-test/mesure.py",
+   "verification/telegram1871/mesure.py",
+   "verification/telegram1871/lire.py",
+   "scripts/build_key.py"
   ],
   "models": [
    "claude-opus-5-6",
    "claude-sonnet-5-6"
   ],
   "first_date": "2026-12-22",
-  "last_date": "2026-12-22"
+  "last_date": "2026-12-23"
  },
  "solution": [
   {
@@ -228,18 +267,81 @@
    "kind": "literature search",
    "what": "This repository and the web: no key or edition found. DECODE and Cryptiana as searched the same day for the Vienna code (pull request #3053): nothing.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Protocol hashed locally. 1863 key alone against 363 glossed pairs of 1870-71: 82 covered, 82 agree; best of 200 permuted keys 0.220.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Key extended from glosses on 20 images of London 358 and 359 and frozen at 270 codes.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Frozen key against two held-out minutes: 22 of 22 covered pairs agree; best permuted key 0.091. Tests the key, not the words of the target.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "Frozen key on the target: 51 of 103 groups. 54 with three values added after the measurement. Sentences do not build.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "literature search",
+   "what": "2026-12-22: repository, hcportal register, DECODE public record list (Hompesch, Eisenhart, Gesandtschaft London, BayHStA), Cryptiana index and Napoleon III code page, web searches: nothing on this telegram.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "The glossed telegrams, 27 of 1862 and 1870-71 and three of 1863 in part, read again on scans about 4700 pixels wide by one agent who knew the key. 2832 russe, 3251 me, 3807 aussi, 3855 par and 4573 ll settled; wrong figures of the first reading corrected (verification/fullsize/changes.tsv).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "One key for 1862, 1863 and 1870-71: 392 groups, 389 with a value. 57 of 103 groups of the 1871 telegram have a value. Added after the measurement; not measured.",
+   "result": "partial"
   }
  ],
  "outcome": {
   "class": "already solved",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Key rebuilt from the interlinear glosses of the time on the same three telegrams; the texts come from those glosses, not from the key.",
+  "method_basis": "Key rebuilt from the interlinear glosses of the time. The three texts of 1863 come from those glosses, not from the key; the telegram of 1871 has no gloss and is decoded in part with the key.",
   "first_break": false,
-  "key_evidence": "The interlinear glosses of the time, read twice. No held-out test.",
+  "key_evidence": "The interlinear glosses of the time. The 1863 values were read twice. Table shared with 1870-71: frozen key against two held-out glossed minutes, 22 of 22 covered pairs, best of 200 permuted keys 0.091; local freeze only. The values added on 2026-12-23 are not measured.",
   "contribution": [
    "transcription",
-   "key recovered"
+   "key recovered",
+   "key extended or corrected"
   ],
   "verification": [
    "contemporary decipherment"
@@ -253,22 +355,44 @@
     "note": "volume found and brought in; transcription and key by Claude agents run by Brice Dudout"
    },
    {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-22",
+    "note": "telegram of 10 July 1871 brought in; transcription and key by Claude agents run for Brice Dudout"
+   },
+   {
     "who": "contemporary",
     "role": "prior solution",
     "date": "1863",
     "note": "clear text written between the lines at the legation; the key was taken from it"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1862, 1870-1871",
+    "note": "glosses written between the lines of other telegrams at the legation"
    }
   ],
   "gaps": [
    {
     "item": "2670 and 4760, l070",
     "blocker": "no-key-material",
-    "detail": "names without a gloss; need another telegram in the same code"
+    "detail": "names without a gloss; 2670 has none in London 348 image 312 either"
    },
    {
-    "item": "3807 and 3855, l146",
-    "blocker": "illegible",
-    "detail": "glosses not readable with certainty at 1800 pixels; need a better image or the sheet"
+    "item": "46 of 103 groups, v129-130",
+    "blocker": "workable",
+    "detail": "no value from the key; more glossed minutes in London 348-359"
+   },
+   {
+    "item": "3087 and 2214",
+    "blocker": "workable",
+    "detail": "le and royal rest on context only"
+   },
+   {
+    "item": "transcription of v129-130",
+    "blocker": "workable",
+    "detail": "one reader; a second blind reading is owed"
    }
   ],
   "texts": [
@@ -295,7 +419,7 @@
     "contemporary": "transcription/l146_contemporary_clear.txt",
     "language": "fr",
     "state": "read in part",
-    "summary": "The letter of the ninth is meant to ask for good offices for Bernau, not to complain; the rumours about Elliot are to be left out if they could do harm. Two glosses doubtful. Clear text of the time.",
+    "summary": "The letter of the ninth is meant to ask for good offices for Bernau, not to complain; the rumours about Elliot are to be left out if they could do harm. Clear text of the time.",
     "reading": "reading/l146.md",
     "translation": "reading/l146_en.md",
     "note": "The reading file gives the clear text of the time: already solved then, not read here. The decryption file is the unedited output of a key taken from the same glosses."
@@ -313,6 +437,17 @@
     "reading": "reading/l156.md",
     "translation": "reading/l156_en.md",
     "note": "The reading file gives the clear text of the time: already solved then, not read here. The decryption file is the unedited output of a key taken from the same glosses."
+   },
+   {
+    "doc": "v129-130",
+    "transcription": "transcription/v129-130.txt",
+    "decryption": "decryption/v129-130.txt",
+    "reading": "reading/v129-130.md",
+    "language": "fr",
+    "state": "decoded, not read",
+    "summary": "A telegram about a prince, apparently the Crown Prince of Prussia, and about not coming; about half of the groups have a value, and the sense is followed in places only.",
+    "note": "Partial decoding. 57 of 103 groups have a value in key.tsv; the frozen key of 22 December gave 51. The key was tested on other minutes; the words of this telegram are not measured.",
+    "label": "v129-130, 10 July 1871"
    }
   ],
   "key_file": "key.tsv"
