@@ -144,3 +144,9 @@ The words between « » are written in digits in the manuscript; the rest is in 
 
 - ثم تعمد الى «العلم» فتسحقه بمثل وزنه من ملح القلي وتسحقه بالخل يوما وليلة
 - وبالتعفين ويخدم به «الابق» «المصعد» عن يقين الى ان يغوص ويثبت
+
+## Notes on the wording
+
+- F. 40v: الغبيط is what the page has, with the dot. العبيط, "fresh, unaltered", is a plausible one-dot slip.
+- F. 60v: «القايمين» «بالنفس» can mean "self-subsisting" (normally written بنفسه) or "that subsist through the Soul".
+- Ff. 65r and 86v: «العلم» may be a cover name for arsenic. Suggested by Brice Dudout, not checked in Siggel's *Decknamen* (1951).

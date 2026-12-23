@@ -1,0 +1,123 @@
+{
+ "schema_version": 1,
+ "target": "librodeltesoro",
+ "title": "Libro del Tesoro (Libro del Candado), Madrid BNE Res. 20",
+ "documents": [
+  {
+   "id": "Res20",
+   "shelfmark": "Biblioteca Nacional de España, Res. 20",
+   "date": "unknown",
+   "year": "unknown",
+   "country": "Spain",
+   "route": "none (poem on alchemy)",
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition",
+     "separate collection"
+    ],
+    "source": "Fernández-Monzón and Cominges 1966 (not seen), cited by Galende Díaz, who prints two decoded passages",
+    "partial": true
+   },
+   "length": {
+    "tokens": "unknown",
+    "unit": "symbols",
+    "measured": false
+   },
+   "transcription": {
+    "by": "unknown",
+    "image_quality": "no images",
+    "notes": "Closed from the publication; images not viewed."
+   },
+   "read": "not applicable"
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Homophonic substitution with 145 signs, about five for each letter, and nulls (Galende Díaz).",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 145,
+  "diacritics": {
+   "used": "unknown"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "unknown",
+  "notes": "From Galende Díaz, not measured here."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "where": "F. Fernández-Monzón de Altolaguirre and A. de Cominges Bárcenas, Punta Europa 110-111 (1966), pp. 44-52, cited by J. C. Galende Díaz, pp. 56-59",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "published reading"
+  ],
+  "attack": "none",
+  "human_role": "Asked for six medieval leads to be pursued; no input on this target.",
+  "tools": [
+   "pymupdf",
+   "web search"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "literature search",
+   "what": "Galende Díaz cites the 1966 article that found the key and prints the decoded marginal note and f. 11 paragraph. The 1966 article itself was not seen.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "method": "read from existing decipherment",
+  "method_basis": "Nothing was read here: the key was published in 1966 and decoded passages are printed by Galende Díaz.",
+  "contribution": [
+   "none"
+  ],
+  "verification": [
+   "none"
+  ],
+  "credits": [
+   {
+    "who": "fernandez-monzon",
+    "role": "prior solution",
+    "date": "1966",
+    "note": "found the key, with Cominges Bárcenas (article not seen)",
+    "source": "Punta Europa 110-111 (1966), pp. 44-52, as cited by Galende Díaz"
+   },
+   {
+    "who": "cominges",
+    "role": "prior solution",
+    "date": "1966",
+    "note": "found the key, with Fernández-Monzón (article not seen)",
+    "source": "Punta Europa 110-111 (1966), pp. 44-52, as cited by Galende Díaz"
+   },
+   {
+    "who": "galende",
+    "role": "key or decipherment used",
+    "note": "reports the 1966 decipherment and prints two decoded passages",
+    "source": "Galende Díaz, pp. 56-59"
+   }
+  ],
+  "notes": "Fernández-Monzón de Altolaguirre and Cominges Bárcenas (1966) read it first. No write-up."
+ }
+}

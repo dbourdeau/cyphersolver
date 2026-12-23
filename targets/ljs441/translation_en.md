@@ -72,7 +72,7 @@ Working translation, not checked by an Arabist. The words between « » are in d
 
 ## F. 40v
 
-- (one part) of it raises 365 parts of «lead» [al-ghabīṭ, so written in both copies; perhaps a slip for al-ʿabīṭ, "fresh, unaltered"] and makes it on the spot pure, sound gold.
+- (one part) of it raises 365 parts of [fresh?] «lead» and makes it on the spot pure, sound gold. (The page has *al-ghabīṭ* after "lead"; *al-ʿabīṭ*, "fresh, unaltered", is a plausible one-dot slip.)
 
 ## F. 51v
 
@@ -81,7 +81,7 @@ Working translation, not checked by an Arabist. The words between « » are in d
 
 ## F. 60v
 
-- with the treated water, until the «whitening» of the «two substances» «that subsist» «by themselves» [or: "through the Soul"]
+- with the treated water, until the «whitening» of the «two» «self-subsisting» «substances» (or: the two substances «that subsist through the Soul»; "self-subsisting" is normally *bi-nafsih*, without the article)
 
 ## F. 61r
 
@@ -99,7 +99,7 @@ Working translation, not checked by an Arabist. The words between « » are in d
 
 - Among its secrets is that it fixes the «eagle» so that it does not flee from the fire
 - by the craft of waxing; and it fixes the «sublimed» «slave» (mercury) too, and makes it stand up to the fire.
-- it is thrown on the «ʿalam» (a cover name, not identified) over a gentle fire, and melts it
+- it is thrown on the «ʿalam» (or ʿilm; not identified, perhaps a cover name for arsenic: suggested by Brice Dudout, not checked in Siggel's *Decknamen*, 1951) over a gentle fire, and melts it
 
 ## F. 65v
 
@@ -142,5 +142,5 @@ Working translation, not checked by an Arabist. The words between « » are in d
 
 ## F. 86v
 
-- Then you take the «ʿalam» and grind it with its own weight of alkali salt, and grind it with vinegar for a day and a night.
+- Then you take the «ʿalam» (as on f. 65r) and grind it with its own weight of alkali salt, and grind it with vinegar for a day and a night.
 - and by putrefaction; and with it the «sublimed» «runaway» (mercury) is worked, with certainty, until it sinks in and is fixed.

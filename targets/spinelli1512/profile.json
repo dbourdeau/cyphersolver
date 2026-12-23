@@ -94,14 +94,14 @@
    "kinds": [
     "titles"
    ],
-   "unread_groups": 1
+   "unread_groups": 0
   },
   "nulls": {
    "present": true
   },
   "key_order": "unknown",
   "word_division": "none",
-  "notes": "Nulls: 7, ptop and dot. The single code sign is read from the glosses only (no tested value)."
+  "notes": "Nulls: 7, ptop and dot. The single code sign (Nplus, lo papa) is valued from the period glosses at its three places (key_v2.tsv, 20 Dec 2026), not by the held-out test."
  },
  "conditions": {
   "prior_solution": {
@@ -125,7 +125,7 @@
    "claude-opus-5-5"
   ],
   "first_date": "2026-11-28",
-  "last_date": "2026-12-02"
+  "last_date": "2026-12-20"
  },
  "solution": [
   {
@@ -200,28 +200,83 @@
    "kind": "verification",
    "result": "worked",
    "what": "PR #1197 (Andrew Beling's further reading of 2 Dec 2026) integrated by decision of Daniel Bourdeau, 3 Dec 2026. Recount of reading_words.tsv: A R 65, P 3, H 15 of 83; B R 71, P 3, H 7 of 81; 136 of 164 (0.829), as claimed; no hashed file in verification/ or plan/ touched. The four new words rest on signs the readers agree on, with the tested key's values. lamf = t added to the values proposed after the test; hxA (looped hx = s) and eps (= h, in the tested key) recorded as forms of known signs; 'confortata' corrected to confortato in Remaining gaps. New reading reviews recorded for both letters (grade B each, maintainer review) after reading the decryptions as sentences."
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "access",
+   "what": "Both DARA PDFs fetched again by curl (AHPZ_C_CRAR_000055.pdf from the item page's attachment path; 0056's item page was under maintenance, so its PDF path, opacaraimagenes.aragon.es/a8/fd/, was taken from the search results' thumbnail path); page images extracted with PyMuPDF.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "sibling key",
+   "what": "Sibling search in DARA by curl (Spinelli, Cariati, Cariate, Venecia 1511/1512/1513, Urrea 1512/1513, CRAR 1511/1512/1513) and the neighbouring CRAR items 0054 and 0057: only 0055 and 0056 are Spinelli's; no other letter in this key in the Colección Zurita.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "literature search",
+   "what": "Print: web searches for Zurita's Historia del rey don Hernando (libro X, 1512) and accounts of the Ravenna aftermath quoting Spinelli's letters: none found online; RAH A-14 (catalogue 1074, 1075) are Urrea's letters to Ferdinand in the king's cipher, not this key, and not online.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "transcription",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Hole places re-read on the images by an AI agent (Claude Opus 5.5): the gloss over B1.01 reads 'et pensa' (glosses.md had 'per presa'); B1.01 #3 looks like an a crossed by the gloss's descender (probable, a model call); B1.04 #6 (p or ptop) is a sign the earlier counts left out; B3.03 #2 rc against 2? (alcune); delibera's o has no tail, dubito's and dubitando's o are run into the bx stroke.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "crib",
+   "technique": [
+    "crib testing"
+   ],
+   "what": "Key extended from the period glosses (key_v2.tsv): hbar = s (nostre, cosi), fbar = r (confortato, restituire #12), Nplus = lo papa (alo papa, con lo papa, solo papa), each at two or more places with both readers agreeing on the sign. Not covered by the held-out test. lamf = t (one place), o = b (a second value for a letter sign) and the lone p = la S. (p is l elsewhere) kept out.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Retry with key_v2.tsv (decryption_v2_reader2.txt) and re-division: nostre, cossi, confortata, co, three lo papa codes and ad read; A2.04 'confortata [la S.] ad dare'; B1.01-02 'et [?pensa] de andare'; B3.02-03 '[?alcune] [terre]'; B1.04 #6 added as a hole. Strict count A 72 of 83 (was 65), B 69 of 80 (was 71 of 81), together 141 of 163 (0.865, was 0.829). Still under the 95% bar in both letters.",
+   "result": "partial"
   }
  ],
  "outcome": {
-  "validation": {"date": "2026-11-28", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 712, "types": 35, "score": -2.236, "power": -2.217, "verdict": "underdetermined", "notes": "Reported in the contributor’s cold check. The annealer on the actual text slightly exceeded the reading; see the separate frozen gloss test."},
+  "validation": {
+   "date": "2026-11-28",
+   "model": "it-cinquecento",
+   "file": "validation.tsv",
+   "tokens": 712,
+   "types": 35,
+   "score": -2.236,
+   "power": -2.217,
+   "verdict": "underdetermined",
+   "notes": "Reported in the contributor’s cold check. The annealer on the actual text slightly exceeded the reading; see the separate frozen gloss test."
+  },
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "The key was rebuilt from the glosses of the time on letter B and tested on letter A against letter A's glosses (held-out test passed). Every word counted as read is given by the key; in letter A (held out) the key was built without it, and the glosses there agree with most of it; in letter B the key was fitted to the glosses, so the glossed words of B are read from the gloss as well as the key. Where gloss and decode differ, the decode is given. No word is counted as read from a gloss alone.",
+  "method_basis": "The key was rebuilt from the glosses of the time on letter B and tested on letter A against letter A's glosses (held-out test passed). Every word counted as read is given by the key; in letter A (held out) the key was built without it, and the glosses there agree with most of it; in letter B the key was fitted to the glosses, so the glossed words of B are read from the gloss as well as the key. Where gloss and decode differ, the decode is given. No word is counted as read from a gloss alone. Three values added after the test (hbar, fbar, Nplus; key_v2.tsv, 20 Dec 2026) were read off the glosses at two or more places each and are not covered by the test.",
   "contribution": [
    "transcription",
    "key recovered",
    "catalogue correction",
    "sender or date identified"
   ],
-  "fraction_read": 0.829,
+  "fraction_read": 0.865,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading_words.tsv: cipher words only, 136 of 164 sure (A 65/83, B 71/81) after the further reading of 2 Dec 2026 (was 132 of 164); one model reader, with a third blind reader of the glosses and the hole lines.",
+  "fraction_read_source": "reading_words.tsv: cipher words only, 141 of 163 sure (A 72/83, B 69/80) after the swarm round of 20 Dec 2026 (was 136 of 164 on 2 Dec 2026); key_v2.tsv adds three values read off the period glosses at two or more places, not covered by the held-out test.",
   "codes_open": {
-   "open": 1,
+   "open": 0,
    "total": 1,
-   "tokens_open": 3
+   "tokens_open": 0
   },
   "verification": [
    "contemporary decipherment"
@@ -231,14 +286,14 @@
     "doc": "C_CRAR-0055",
     "label": "Letter A, Venice, 16 Apr 1512",
     "transcription": "transcription/reader2_transcription.txt",
-    "decryption": "decryption_reader2.txt",
+    "decryption": "decryption_v2_reader2.txt",
     "reading": "reading_A.md",
     "language": "it",
     "state": "read in part",
-    "read_share": 0.783,
+    "read_share": 0.867,
     "cipher_words": 83,
-    "holes": 18,
-    "summary": "After Ravenna: the Council of Ten met with the Giunta; Spinelli encouraged the Signoria to hearten the Pope; to treat with the Pope they would want the ten thousand Spanish foot made up with Italians and forty thousand ducats.",
+    "holes": 11,
+    "summary": "After Ravenna: the Council of Ten met with the Giunta; Spinelli encouraged the Signoria to hearten the Pope; to treat with the Pope they would want the ten thousand Spanish foot made up with Italians and forty thousand ducats; the Signoria will do it if the Pope moves.",
     "translation": "translation.md",
     "reading_review": {
      "grade": "B",
@@ -253,14 +308,14 @@
     "doc": "C_CRAR-0056",
     "label": "Letter B, Venice, 16 Apr 1512",
     "transcription": "transcription/reader2_transcription.txt",
-    "decryption": "decryption_reader2.txt",
+    "decryption": "decryption_v2_reader2.txt",
     "reading": "reading_B.md",
     "language": "it",
     "state": "read in part",
-    "read_share": 0.877,
-    "cipher_words": 81,
-    "holes": 10,
-    "summary": "The Viceroy to go to Naples and bring the army back to the field; Prospero Colonna with three hundred men at arms; the royal train fell to peasants; many principal men dead; if the French took Milan and did not restore it to the Emperor, they would come to terms with France.",
+    "read_share": 0.863,
+    "cipher_words": 80,
+    "holes": 11,
+    "summary": "The Viceroy to go to Naples and bring the army back to the field; Prospero Colonna with three hundred men at arms; the royal train fell to peasants; many principal men dead; if the French took towns of the state of Milan and did not restore them to the Emperor, he would come to terms with the King of France.",
     "translation": "translation.md",
     "reading_review": {
      "grade": "B",
@@ -272,7 +327,10 @@
     }
    }
   ],
-  "key_file": "key.tsv",
+  "key_file": [
+   "key.tsv",
+   "key_v2.tsv"
+  ],
   "credits": [
    {
     "who": "ajbeling",
@@ -303,22 +361,27 @@
    {
     "item": "sign o in letter A (dubito, dubitando, delibera)",
     "blocker": "no-key-material",
-    "detail": "the key gives c (from letter B and most of A); b wanted where the glosses write these words"
+    "detail": "the key gives c; b wanted where the glosses write these words; a separate tailless shape could only be settled by a person"
    },
    {
-    "item": "nostre, cossi, confortata, tutto, [papa] x3",
-    "blocker": "open-codes",
-    "detail": "signs hbar, fbar, lamf and Nplus valued only from the glosses, after the test: probable"
+    "item": "lone p where the glosses have la S. (A2.04, A2.10, B1.04 #6)",
+    "blocker": "no-key-material",
+    "detail": "p is l elsewhere; reading it as a code would give the sign a second use; no key, sibling or print"
    },
    {
-    "item": "A2.04 [d]; A2.07 milia; A2.09 se pagheno; A2.10 la S.; A3.01 delibera; B1.01 presa; B3.01-04 contrario, al ..., stato, restituire",
+    "item": "B2.01 tutto (lamf)",
+    "blocker": "too-short",
+    "detail": "one occurrence; the gloss value t has no second place to check it"
+   },
+   {
+    "item": "A2.07 milia, coe; A2.09 pagheno; B3.01-02 contrario; B3.03 stato, terre; B3.04 restituire",
     "blocker": "illegible",
-    "detail": "decode garbled over a few signs: doubtful bars, blots, a wrong letter, reader disagreements"
+    "detail": "blots, a cancelled sign, a sign overwritten by a gloss descender, signs with no value (e, the s of stato), a wrong letter"
    },
    {
-    "item": "A1.02 timore, A2.08 spagnioli, A2.09 se, B1.02 de, B1.04 che e",
+    "item": "A1.02 timore, A2.08 spagnioli, A2.09 se, B1.01 pensa, B1.02 de, B1.04 che e, B3.02-03 alcune",
     "blocker": "illegible",
-    "detail": "a sign the readers disagree on, settled only by model readers: probable"
+    "detail": "a sign the readers disagree on, settled only by model readers on the image: probable"
    }
   ]
  }

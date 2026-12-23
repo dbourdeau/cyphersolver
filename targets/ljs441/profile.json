@@ -139,7 +139,7 @@
     {
       "date": "2026-12-22",
       "kind": "control",
-      "what": "51 of 58 different groups in a word list of Mamluk-period texts and classical verse; 500 random keys give a mean of 3.3 and a maximum of 17 (recount after the corrections of 23 Dec: 52 of 60 different groups; random keys mean 3.8, maximum 20)",
+      "what": "51 of 58 different groups in a word list of Mamluk-period texts and classical verse; 500 random keys give a mean of 3.3 and a maximum of 17 (recount after the corrections of 23 Dec: 52 of 60 different groups; random keys mean 3.8, maximum 20; on the four Mamluk-period texts alone, without the verse corpus, 32 of 60, mean 1.5, maximum 11; no corpus file is in git, lang/corpora.py and lang/build_ar_poetry.py fetch them)",
       "result": "worked"
     },
     {
@@ -224,23 +224,29 @@
     {
       "date": "2026-12-23",
       "kind": "verification",
+      "what": "PR review (AI agent, for the maintainers): three groups of f. 33r compared with the image, they agree. The word-list count was rerun: 52 of 60 with the verse corpus, 32 of 60 without it. It is now stated that the early reader's glosses were seen while the key was being worked out.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "verification",
+      "what": "Review by Brice Dudout (PR #3326, with a separate AI agent): the red digits of ff. 17v, 33r, 60v, 65r and 86v copied blind from 1,500 px images. The figures agree almost everywhere (one 1 fewer in al-qayimayn, f. 60v; the end of the 'brain' group on f. 33r unclear to the copyist). The number of loops differed on several flat two-loop signs, which could not be separated at that size, so the loop counts are not independently confirmed. No Arabist.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "verification",
       "what": "BnF Arabe 2615 (1566), copied by two model readers without the key or LJS 441, matched word by word: 86 of 93 words the same in every letter, 88 of 90 hundreds letters the same; 'eagle' and 'scorpion' change places on ff. 65v and 86r, where Arabe 6560 sides with Paris",
       "result": "worked"
     },
     {
       "date": "2026-12-23",
       "kind": "hypothesis",
-      "what": "Second alphabet looked for in other copies: BnF Arabe 2615 has both lines with the same signs in the same order, without a gloss; Arabe 2616 has them with some shapes changed; still unread",
-      "result": "partial",
       "technique": [
         "repeat/pattern analysis"
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "verification",
-      "what": "Review by B. Dudout, assisted by a model: figures of five pages copied blind agree, loop counts not all confirmable at 1,500 px; two readings now given with their alternatives; method changed to adjacent plaintext",
-      "result": "worked"
+      ],
+      "what": "Second alphabet looked for in other copies: BnF Arabe 2615 has both lines with the same signs in the same order, without a gloss; Arabe 2616 has them with some shapes changed; still unread",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -277,8 +283,8 @@
     "class": "read in part",
     "key": "recovered",
     "method": "key recovered based on adjacent plaintext",
-    "method_basis": "An early reader wrote the plain letters beside or above many of the groups (ff. 17v-21r, 75v, 85r), and these glosses were seen while the rule for the loops (power of ten) was worked out. The letter values themselves are the ordinary Arabic ones.",
-    "key_evidence": "Separate-letter glosses in the margins of ff. 17v-21r, 75v and 85r; the same words in BnF Arabe 2615, 86 of 93 with every letter the same (paris2615.tsv)",
+    "method_basis": "What had to be recovered was the rule that the loops mark the power of ten; the letter values themselves are the ordinary Arabic letter-number table. The rule came from the word opening 1, 3-with-a-loop (the article al-) and the list on f. 33r, with an early reader's glosses beside part of the groups in view. Because that plaintext was seen while the rule was being worked out, the method is adjacent plaintext (changed 23 Dec 2026 from 'read after matching with key from external sources', on Brice Dudout's review of PR #3326), and the glosses are not a separate test.",
+    "key_evidence": "Separate-letter glosses in the margins of ff. 17v-21r, 75v and 85r, seen while the key was being worked out and so not a separate test; the same words in BnF Arabe 2615, copied without the key, 86 of 93 with every letter the same (paris2615.tsv)",
     "contribution": [
       "transcription"
     ],
@@ -306,7 +312,9 @@
       {
         "who": "dudout",
         "role": "verification",
-        "note": "Review of the write-up (PR #3326), assisted by a model: blind copy of the digits on five pages, alternatives for ff. 40v and 60v, method label"
+        "note": "Sample review with Claude: digits of five pages copied blind by a second AI agent (figures agree almost everywhere, loop counts not all confirmable at 1,500 px); method label corrected; second senses proposed on ff. 40v, 60v, 65r and 86v. No Arabist.",
+        "date": "2026-12-23",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/3326"
       }
     ],
     "key_file": "key.tsv",
@@ -327,13 +335,7 @@
         "read_share": 0.989,
         "cipher_words": 94,
         "holes": 1,
-        "reading_review": {
-          "grade": "B",
-          "by": "B. Dudout (review assisted by Claude, claude-sonnet-5-6)",
-          "reader_kind": "model",
-          "date": "2026-12-23",
-          "note": "Sample review: counts recomputed; digits of five pages copied blind by a second AI agent (figures agree, loop counts not all confirmable at 1500 px). No Arabist."
-        },
+        "reading_review": {"grade": "B", "by": "B. Dudout (review assisted by Claude, claude-sonnet-5-6)", "reader_kind": "model", "date": "2026-12-23", "note": "Sample review: counts recomputed; digits of five pages copied blind by a second AI agent (figures agree, loop counts not all confirmable at 1500 px). No Arabist."},
         "summary": "The coded words are the substances of the work, not whole sentences. Ff. 17v-21r and 32v-33r go through nine 'animal keys', hair, horns and hooves, galls, feathers, blood, milk, brain, eggs and urine, each assigned to a planet; later pages hide metals, salts and spirits (lead, tin, copper, iron, silver, gold, mercury, natron, sal ammoniac, alum), often behind a second cover name such as 'the slave' or 'the runaway' for mercury. F. 33v hides the name of the philosopher Ibn Sab'in."
       },
       {

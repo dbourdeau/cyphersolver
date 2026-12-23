@@ -1,14 +1,15 @@
 # La Guiche (Rome) to Montmorency, 22 Nov 1551: catalogue no. 10 (part)
 
-Status: in progress (23 Oct 2026, consistency pass: the escalation step `print` is not done, Ribier 1666 not grepped for this letter; the read-in-part close waits on it)
+Status: read in part, open avenues (20 Dec 2026: 92 of 99 cipher words read, strict count, `dec20/reading.md`; print done, Ribier 1666 has no copy of the letter; the l-for-g sign and one word of the struck lines are still workable)
 
 Catalogue entry 10 ("La Guiche (Rome), Noailles (Venice), Seure (Lisbon)", class C) grouped three ambassadors'
 letters in two BnF recueils. Worked 2026-09-21 (one session, Claude Opus 5). Split on 14 Oct 2026 from the joint
 entry under the one-key rule: Noailles 1558 (`../noailles1558/`) and Seure 1558 (`../seure1558/`) are different
 ciphers, each with its own page; see section 2.
 
-Outcome: **La Guiche read in part (new reading, key recovered ciphertext-only)**: 429 of 431 tokens have a value
-(measured, 14 Oct 2026); the struck-through opening reads only in fragments.
+Outcome (20 Dec 2026): **La Guiche read in part, open avenues (key recovered ciphertext-only)**: 92 of 99 cipher
+words read by the strict count (`dec20/reading.md`); the struck-through opening now reads as sentences. Earlier:
+429 of 431 tokens have a value (measured, 14 Oct 2026); the struck-through opening read only in fragments.
 
 22 Oct 2026, reading audit (George Lasry's test: can sentences be built and translated?): the audit graded the letter
 C; read through line by line here, **L2-L12 read** as French sentences (350 of 431 tokens, one open code sign `::`);
@@ -77,24 +78,100 @@ thumbnail was cut and before the answers; one amendment tightened five boxes bef
   at both places, perhaps a u/v homophone outside the key (not applied; "serfice" is still read "service").
 - Read share: `texts/laguiche1551_reading.md` 0.887 (165 words read, 21 holes); `dudout/reading.md` 0.898 (168, 19). Still read in part.
 
+## 20 Dec 2026: print, struck lines, strict count (Claude Opus 5.5)
+
+- **Print (Ribier 1666).** Vol. 2 of Ribier's *Lettres et memoires d'estat* is on archive.org as a Google scan,
+  `bub_gb_qWTswSr32NYC` (OCR text `.../bub_gb_qWTswSr32NYC_djvu.txt`, fetched by curl; the other two archive.org copies,
+  `bub_gb_Tbs9UbObcPUC` and `bub_gb_bOnmNv2ZLVoC`, are vol. 1). Grepped for Guiche, Mirepoix, Fiore/Flore, Sforza,
+  Adorne, Diego and the Rome letters of Nov 1551. La Guiche's letter of 22 Nov 1551 is not printed and no
+  decipherment is. Two passages bear on its content:
+  - Cardinal du Bellay to the King, Rome, 21 Jan. (margin year M.D.XLIX; the OCR prints the year as 1545), pp. 189-191:
+    a friar, for years confessor of "le Seigneur Barnabo Adorne", brings his proposal to take Genoa for the King, with
+    the recompense he asks for himself and his sons if it fails. This is the Genoese "sieur Barnabe Adorne" of the
+    cipher, whose "conditions qu'il demanderoit" La Guiche promises to report.
+  - A letter to the Constable from Rome, Nov. 1551, pp. 355-356 (signed "De la Croix" in the OCR; it follows Boucher's
+    letter of 20 Nov and speaks of the fourteen cardinals just made): "Dom Diego et l'autre Ambassadeur Dom Jean se sont
+    departis d'icy". The cipher has the Sienese envoy "party pour s'en retorner a Senes avec Dom Diego".
+  These are outside evidence for names and events the ciphertext-only key gives (`outcome.key_evidence`).
+- **Struck lines.** On the view 65 image the second, eighth and thirteenth signs of L0 have the descending-stem o shape
+  that the transcription gives as 4 in L2 "trouve" and at the end of L4 "dielo", not the closed-head t sign (Q) of L0
+  signs 11, 16, 18 and of L2x "pratique". Recoded in `dec20/guiche_ct.txt` (a copy of `dudout/guiche_ct.txt`, which is
+  left as it was), the struck lines decode as "domdielofitconstituerprisonnierencesteuile /
+  vnlsenoismoieiecroyqfeauresesteaduertyle": *Dom Die[g]o fit constituer prisonnier en ceste vile vn[g] Senois,
+  [?moie] ie croy q[u]e aures esté adverty. Le procès duquel i'ay trouvé moien de veoir ...* The writer struck the
+  lines but they are legible; the gap "illegible" is withdrawn.
+- **L7.** The run "le servi" goes on at the head of the next line with two signs, p 3 (c e), before the clear
+  "qu'il peut faire": "le service" (the p has a stroke across it; read as the barred p it gives "servise", the same word).
+- **Strict count** (`research/reading_audit/v10_relabel.py` `measure_text`, cipher words only, `cipher_markup` ⟨⟩):
+  before, `dudout/reading.md` 87 of 105 (0.829; six of its holes were bare `[…]` marks for clear words between the
+  cipher spans, so 87 of 99 without them); after, `dec20/reading.md` 92 of 99 (0.929). Holes: Die[g]o x2, vn[g], q[u]e, ser[v]ice, [?moie], [::].
+
+## Transcription doubts
+
+- Q or 4 (L0 signs 2, 8, 13) - read: 4 (o); checked: image, decode; the descending-stem o shape transcribed 4 in L2 "trouve" and at the end of L4 "dielo", not the closed-head t (Q) of L0 signs 11, 16, 18; gives "dom", "dielo", "constituer". No independent transcription.
+- p 3 (head of L8, the p crossed by a stroke) - read: c e or s e ("service" or "servise"); checked: image, decode; the word is the same either way. No independent transcription.
+- W (L0 sign 7, L1 sign 3, L4 sign 37, where g is wanted) - read: l by the key, g by the sense, marked as holes; checked: image, decode; a III shape at the Gallica full resolution, not told apart from the l sign of L3 "lambassadeur". No independent transcription.
+
+## Maintainer decisions, 20 Dec 2026
+
+- The three W where the sense wants g (Diego twice, "ung") are holes, not read: the key gives l, and a second value
+  for a sign is marked under the decryption rule (README Conventions, 16 Nov 2026), even though the key file has noted
+  "also g in Diego" since September.
+- The tailed 9/g sign in "q?e" and "ser?ice" stays unvalued (two occurrences, plate 2911 "none / other"): 2 holes.
+- "le service" (L7-L8) counts as read: the word is the same whether the stroked p is c or s (the rule for a sign that
+  cannot be told apart, applied by analogy with the one-digit rule's "the word counts as read either way").
+- "vile", "aures", "Senes", "Senois" are read as the key gives them (spellings of the time); no letter supplied.
+- The new reading is a new set of files in `dec20/` (transcription, decryption, reading, translation); the first-pass
+  files and Brice Dudout's recoded copies are left as they were. `outcome.texts` now has one entry for the letter, the
+  `dec20/` one, so that the letter is counted once (two entries summed it twice, "179 of 204 words"). The first-pass
+  entry and Brice Dudout's entry (his recoded copy, reviewed by him 29 Nov 2026, B; 0.898 with the clear words, 87 of
+  105 cipher words, 0.829) are folded into its note; their files stay in the folder and the entries are in the git
+  history. His credit (`outcome.credits`) and his plate (`outcome.sign_check`) are unchanged.
+- The stale by-eye `fraction_coherent` (0.87) is dropped; `fraction_read` is now the strict word share, 0.929.
+- Class: read in part, open avenues (92.9% of cipher words read, at least 80%; key evidence from Ribier; siblings,
+  clear pages, known keys and print done). Two gaps are `workable` (l-for-g sign, "moie").
+- No `decode_updates/queue.json` entry: the notes name no DECODE record for this letter, and DECODE was not searched
+  for one this session.
+- The page was rewritten in its head, glance box, sections 02 and 04 and Sources, with a new Open avenues section; it
+  needs the claims review and `--reviewed` (left to the coordinator).
+- Clear words not transcribed are written `…` without brackets in `dec20/reading.md`, so that the cipher-only count
+  does not take them for unread cipher words.
+- Claims review of the page (20 Dec 2026): the siblings step counts as done on the scope it covered (the leaf, the next
+  leaf, the margin and Morvilliers' 1549 letter, fr. 3138 view 70). The rest of fr. 3138 was not searched for another
+  letter of La Guiche in this cipher; conservatively it stays an open avenue (below), and the open-avenues tier stands.
+- "du dict sieur" (L11): the decryption has "dudidictsieur", the syllable "di" written twice (a dittography of the
+  writer). `dec20/reading.md` and the page now give it as the cipher has it, "du didict sieur", with a note; a mark
+  inside the word (di‹di›ct and the like) splits it into three words for the counter, so the word is left whole. It
+  counts as read, as before: re-measured 92 of 99, unchanged. "l'affaire" (L8, decryption "lafaire") is now "l'afaire",
+  the spelling the key gives; count unchanged.
+- Correction to the 20 Dec strict-count note: six, not four, of the holes in `dudout/reading.md` were bare `[…]` marks
+  for clear words (87 of 105 with them, 87 of 99 without).
+
 ## Files
 
 - `guiche_ct.txt`: La Guiche transcription. `reading_raw.txt`: decryption per line with the key above.
 - `solve.py` (failed free annealer), `solve1.py` (permutation annealer), `refine.py`.
+- `dec20/`: the 20 Dec 2026 transcription (`guiche_ct.txt`), decryption (`reading_raw.txt`), reading (`reading.md`) and
+  translation (`en.md`); the key as applied is in `texts/key.md` (20 Dec block).
 - Images: `research/gallica_sweep/btv1b90601662/`, `research/gallica_sweep/btv1b9059865k/`, `research/gallica_sweep/hi/` (git-ignored).
 
 ## Remaining gaps
 
-- La Guiche f. 60v: the four-dot code sign (::) after 'mal satisfaict de' and sign 5 - blocker: no-key-material; :: occurs once (conjecture 'l'Empereur', grade I), 5 only in the struck lines; the name is read 'Barnabe Adorne' (30 Sept 2026)
-- La Guiche f. 60v: the two struck-through first lines - blocker: illegible; struck through by the writer; read only in part
+Measured 20 Dec 2026 (`dec20/reading.md`, cipher words only): 92 of 99 read, 7 holes.
+
+- La Guiche f. 60v: the four-dot code sign (::) after 'mal satisfaict de' - blocker: no-key-material; one occurrence, no key of La Guiche's cipher in the repository or in Ribier 1666; conjecture 'l'Empereur' (grade I)
+- La Guiche f. 60v: the l sign W where the sense wants g (Die[g]o in L0 and L4, vn[g] in L1), 3 holes - blocker: workable; polyphone or look-alike, not told apart at the Gallica full resolution; a blind shape plate could settle it
+- La Guiche f. 60v: the tailed 9/g sign in L1 'q[u]e' and L10 'ser[v]ice', 2 holes - blocker: no-key-material; a sign outside the key, two occurrences; plate 2911 answered 'none / other'
+- La Guiche f. 60v: L1 '[?moie]' in the struck lines, 1 hole - blocker: workable; the key gives m o i e and no reading fits with one sign changed
 
 ## Escalation
 
-- [x] siblings: leaf, next leaf and margin of La Guiche checked; fr. 3138 view 70 has Morvilliers' 1549 letter with its decipherment (a different key)
+- [x] siblings: checked the leaf (f. 60v-61r), the next leaf and the margin of La Guiche's letter, and Morvilliers' 1549 letter in the same volume (fr. 3138 view 70, with its decipherment, a different key); the rest of fr. 3138 was not searched for other letters in this cipher (see Maintainer decisions, 20 Dec 2026, and Open avenues)
 - [x] clear-pages: La Guiche has no decipherment on the leaf, the next leaf or the margin
-- [n/a] known-keys: every letter sign has its value from the ciphertext-only key; the open pieces are a one-off code sign (::) and the writer's struck lines, which no letter key of the period would supply
-- [ ] print: not done — only a web search; Ribier, Lettres et memoires d'estat (1666), not grepped for this letter (Gallica and HathiTrust refused this session's requests on 14 Oct 2026)
+- [x] known-keys: 20 Dec 2026, the repository searched for keys of French correspondence from Rome c. 1551, of La Guiche and of fr. 3138: only Morvilliers's 1549 despatch (fr. 3138 no. 24, f. 70, another alphabet); none values the code sign or the tailed 9
+- [x] print: 20 Dec 2026, Ribier, Lettres et memoires d'estat (1666), vol. 2, OCR text of archive.org `bub_gb_qWTswSr32NYC` grepped: no copy of this letter, no decipherment; Barnabo Adorne (pp. 189-191) and Dom Diego's departure from Rome in Nov 1551 (pp. 355-356) are there (see the 20 Dec section). A web search (20 Dec) found no edition either
 - [x] key-rebuild: permutation anneal (solve1.py) plus refine.py with fixed signs; qu, p, y, v fixed by context
+- [x] retry (20 Dec 2026): the struck lines re-read on the image; three o signs of L0 recoded and two signs added to L7, so L0-L1 read as sentences (`dec20/`); the l-for-g sign and 'moie' stay open
 - [x] retry: the second pass of 30 Sept 2026 re-read every doubtful sign on the image with the extended key (+ = b, ff c = ss, the L2x run, X -> B in 'service'), see Corrections
 
 ## Corrections

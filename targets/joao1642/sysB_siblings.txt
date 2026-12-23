@@ -49,7 +49,7 @@ m0190 L18:     lix vxnox exoE qfE. qpb tix mE q ngtqp bpfn q vos e asfrs ixmxfmq
 #       prez.do f.o e das Inf.as porq este neg.o não q[uer]o q saiba mais q vós, e Luís Pr.a"
 #       = "sobre o casamento do Príncipe meu sobre todos muito amado e prezado filho e das Infantas, porque este
 #          negócio não quero que saiba mais que vós e Luís Pereira"
-#   Also: Carta 54 (af. 81) "Of.al da Junta de Munster"; Carta 59/60 (af. 85-86) "com o off.al da secretaria dos
+#   Also: Carta 54 (af. 81) "Of.al da Junta de Manster" (so spelt on m0276; the cipher gives munster); Carta 59/60 (af. 85-86) "com o off.al da secretaria dos
 #   Plenipotenciários de Fr.a ... official ... seus avisos"; Carta 82 (f. 110) "p.a Angola m.do huma Arm.da de 20
 #   Navios com ordem q e munições e capuchos bast.es p.a fundarem huma nova cid.e na boca do Rio q sirva de Metropole
 #   aquele R.no" (these four are system-A passages of 1643-44).
@@ -80,6 +80,9 @@ m0190 L18:     lix vxnox exoE qfE. qpb tix mE q ngtqp bpfn q vos e asfrs ixmxfmq
 #
 # System A (Latin-letter pseudo-words, 1642-43 key) seen, not transcribed:
 #   m0085  letter 20 Nov 1643, l.3 ('Ezzfgfpu ... upfreopuyx brenoxn'), short run
+#          CORRECTION 20 Dec 2026: this is letter 56 and it is in system B, not A: 'Ezzfgfpa upfreop uyx brenoxm'
+#          decodes with KEY_B to 'official da junta d?e munster' = m0276 'Carta 54 Decifrada ... af. 81' (see
+#          transcription_l56.txt). System B is therefore in use from Nov 1643.
 #   m0089  letter 20 Dec 1643 (Em resposta da carta de 27 de Set.), ~1 line ('Com ie ullaeaop forcet natao turr
 #          peracuncicataur')
 #   m0114  letter 22 Jan 1644, ~3.5 lines ('gotto oi duppo zoifix bxzo otzofofi xaincio / xaur eur ulfcZ dorinc ...
@@ -96,3 +99,23 @@ m0190 L18:     lix vxnox exoE qfE. qpb tix mE q ngtqp bpfn q vos e asfrs ixmxfmq
 #   Total system B: ~284 letters (148 + 31 + ~105).
 # Clear parallels: m0276 gives both new B passages in clear (Find 3); the 1645 texts repeat the l153 phrase
 #   'dos casamentos do príncipe meu sobre todos muito amado e prezado filho e das infantes', which gives the key.
+
+## Find 2, l. 18 re-read (20 Dec 2026): m0190 L17 end - L18 against m0276's clear text
+# The 27 Oct sweep read this run at contact-sheet size only. Re-read on autocontrast crops at 4-6x
+# (m0190_l18_cipher.txt; 10 cipher groups, 47 signs). Clear text (m0276, Carta 212): "porq este neg.o não q.ro q
+# saiba mais q vós, e Luís P.ra"; the copy writes three of the words in clear (q, q vos e).
+#   ilm      -> por        i = p, l = o, m = r (the 27 Oct 'ib?' misread the l)       sure
+#   Six      -> que?       decodes 'qpe': first sign a plain tall stroke (S or l), second an i-like sign, not the
+#                          v of letter 153's 'SvZ'; ends in x = e, not Z                   not sure
+#   ?xnox    -> este       xnox = este; one sign before it (v-like with a hook) unexplained  xnox sure
+#   exoEqfE  -> negocio    e = n, x = e, E = o, q = c, f = i; third sign o-like where g is needed  value o=g not sure
+#   epb      -> não        as in letter 153 ('epb' = nam); the 27 Oct 'qpb' misread the e   sure
+#   tzxmE    -> quero      xmE = ero sure; 'tz' for qu are not the S, v of letter 153         not sure
+#   n?fop    -> saiba      n = s, f = i, p = a sure; second sign y-like, fourth o-like where b (q) is needed
+#   bpfn     -> mais       sure
+#   as?rs    -> Luís       a = l sure; the rest does not give 'uis' with KEY_B (decodes l-i-?-u-i)   not sure
+#   ixmxfmp  -> Pereira    sure (the 27 Oct 'ixmxfmq' ends in p, a long descender)
+# RESULT: the sure values are all already in KEY_B (i p, l o, m r, x e, n s, o t, e n, E o, q c, f i, p a, b m, a l).
+# None of the values letter 153 lacks is attested: no v = d, no v = l, no t = p (t is the first sign of 'quero' here,
+# unsure), no Z (both 'que' end in x). Letter 153's count is unchanged (19 of 32). With m0179 and m0190 both read in
+# full, the volume has no further alphabet-B text (sweep m0070-m0289 above).

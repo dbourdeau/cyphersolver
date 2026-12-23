@@ -18,18 +18,18 @@ reading was reached, which sources the model saw, and what remains uncertain.
 ## Results
 
 <!-- glance:start -->
-**1,397** entries report a full or partial reading. The site has **1,423** [write-ups](https://cyphersolver.com/writeups.html) and **7,929** [open targets](https://cyphersolver.com/catalogue.html).
+**1,407** entries report a full or partial reading. The site has **1,434** [write-ups](https://cyphersolver.com/writeups.html) and **7,925** [open targets](https://cyphersolver.com/catalogue.html).
 
 | Outcome | Entries | Complete |
 |---|---:|---:|
-| [Key recovered from ciphertext-only](RESULTS.md#key-recovered-from-ciphertext-only) | 330 | 80 |
-| [Key recovered based on plaintext from external sources](RESULTS.md#key-recovered-based-on-plaintext-from-external-sources) | 63 | 20 |
-| [Key recovered based on adjacent plaintext](RESULTS.md#key-recovered-based-on-adjacent-plaintext) | 261 | 78 |
-| [Read after matching with key from external sources](RESULTS.md#read-after-matching-with-key-from-external-sources) | 119 | 34 |
-| [Read with known key](RESULTS.md#read-with-known-key) | 216 | 91 |
-| [Read from existing decipherment](RESULTS.md#read-from-existing-decipherment) | 408 | 335 |
+| [Key recovered from ciphertext-only](RESULTS.md#key-recovered-from-ciphertext-only) | 331 | 81 |
+| [Key recovered based on plaintext from external sources](RESULTS.md#key-recovered-based-on-plaintext-from-external-sources) | 65 | 22 |
+| [Key recovered based on adjacent plaintext](RESULTS.md#key-recovered-based-on-adjacent-plaintext) | 262 | 78 |
+| [Read after matching with key from external sources](RESULTS.md#read-after-matching-with-key-from-external-sources) | 120 | 35 |
+| [Read with known key](RESULTS.md#read-with-known-key) | 220 | 93 |
+| [Read from existing decipherment](RESULTS.md#read-from-existing-decipherment) | 409 | 335 |
 | [Not solved](RESULTS.md#not-solved) | 109 | &mdash; |
-| [Not applicable](RESULTS.md#not-applicable) | 29 | &mdash; |
+| [Not applicable](RESULTS.md#not-applicable) | 30 | &mdash; |
 | [In progress](RESULTS.md#in-progress) | 8 | &mdash; |
 <!-- glance:end -->
 

@@ -95,7 +95,7 @@
     },
     {
       "id": "F525_no41",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Uppsala universitetsbibliotek, Gustavianska samlingen F 525, no. 41 (Alvin alvin-record:270080, images 178-184)",
       "date": "spring 1771 (inferred)",
       "year": 1771,
@@ -120,7 +120,7 @@
         "by": "llm from images",
         "source": "Alvin IIPImage render at 3000 px, images 178-184",
         "image_quality": "good",
-        "notes": "Two independent AI transcriptions compared group by group (nos. 38-41: Codex and Claude Sonnet; no. 42: Claude and Codex); the Sonnet reading is the text for 38-41. No person has checked them."
+        "notes": "Two independent AI transcriptions compared group by group (nos. 38-41: Codex and Claude Sonnet; no. 42: Claude and Codex); the Sonnet reading is the text for 38-41. On 23 Dec 2026 four groups were changed (running numbers 223, 393, 545, 674) after Daniel Bourdeau looked at enlarged crops; apart from these and two single places read by B. Dudout by eye (41/81, 41/773; 41/393 was a control), no person has checked them."
       }
     },
     {
@@ -205,7 +205,7 @@
       "key from archive"
     ],
     "attack": "key from archive",
-    "human_role": "Harumi-Matsuba directed the work, found the key tables, and wrote the verdicts; no person checked the transcriptions or tables against the images.",
+    "human_role": "Harumi-Matsuba directed the work, found the key tables, and wrote the verdicts; on 7 Dec 2026 Brice Dudout read nine letter places by eye, and on 23 Dec 2026 Daniel Bourdeau four places of no. 41 on crops chosen by Claude (not blind); no person checked the rest of the transcriptions or the tables against the images.",
     "tools": [
       "Alvin IIPImage server renders at 3000 px",
       "independent blind transcriptions and table readings (Codex, Claude Sonnet)",
@@ -329,10 +329,19 @@
       ],
       "what": "Strict recount of all five readings at the write-up, every guess {number value} a hole: 752 of 771, 337 of 344, 228 of 230, 641 of 678 and 79 of 81 words (0.975, 0.980, 0.991, 0.945, 0.975). The review of PR #3325 had counted 690 of 724 (0.953) for no. 41 with a script that takes some unread names as words and counts the end nulls. Daniel Bourdeau first kept no. 41 as read on 0.953, then, shown 0.945 (confirmed by a second recount), classed it read in part.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "verification",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Four groups of no. 41 settled on the images: Claude cut enlarged crops of running numbers 223, 393, 545 and 674 from the full-size Alvin TIFFs (images 179-182, right pages) and set them next to clear 4, 5, 6 and 8 by the same writer; Daniel Bourdeau read an 8 at all four (985 parceque, 287 li, 825 honneur twice; filed 945, 267, 525, 525). Not blind: Claude chose the crops and had said beforehand that it saw an 8. Brice Dudout and Andrew Beling had the same on 7 Dec 2026 (issue #1342). Transcription, decrypt, reading and translation changed; no. 41 recounted by script at 646 of 679 words (0.951), all five letters 2042 of 2105 (0.970); the target is classed read again. Also compared by Claude only and not applied: 773 looks like 878, not 874, and 1026 on page 3 line 8 like 1028; 975 and 987 in the first Vrilliere stand as filed.",
+      "result": "worked"
     }
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "partial",
     "method": "read after matching with key from external sources",
     "method_basis": "Tables read from F 474 images 24 and 18, in the same collection as F 525, and matched to the letters; no key rebuilt from the ciphertext.",
@@ -342,10 +351,10 @@
       "sender or date identified",
       "catalogue correction"
     ],
-    "fraction_read": 0.968,
+    "fraction_read": 0.97,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Strict count of the README read bar, 23 Dec 2026, recounted by the coordinating review: every [..] and every {number value} guess a hole, {+x} one-digit slips read, acquis and boudez (no. 41) read because the table spells them, end nulls and editorial marks left out: 2037 of 2104 words (no. 38 752 of 771, no. 39 337 of 344, no. 40 228 of 230, no. 41 641 of 678, no. 42 79 of 81). Without the first eight groups of no. 41, if they are nulls (not known), that letter is 641 of 670, 0.957. research/reading_audit/v10_relabel.py does not take the guesses as holes and gives 0.982, 0.994, 0.992, 0.973, 0.990. Earlier published shares: 0.968, 0.975, 0.977, 0.954, 0.976 (7 Dec 2026, by that script).",
+    "fraction_read_source": "Strict count of the README read bar, 23 Dec 2026, recounted by the coordinating review: every [..] and every {number value} guess a hole, {+x} one-digit slips read, acquis and boudez (no. 41) read because the table spells them, end nulls and editorial marks left out: 2042 of 2105 words (no. 38 752 of 771, no. 39 337 of 344, no. 40 228 of 230, no. 41 646 of 679, after four groups checked by Daniel Bourdeau, 641 of 678 before, no. 42 79 of 81). Without the first eight groups of no. 41, if they are nulls (not known), that letter is 646 of 671, 0.963. research/reading_audit/v10_relabel.py does not take the guesses as holes and gave 0.982, 0.994, 0.992, 0.973, 0.990 before the change of the four groups. Earlier published shares: 0.968, 0.975, 0.977, 0.954, 0.976 (7 Dec 2026, by that script).",
     "verification": [
       "historical consistency"
     ],
@@ -384,14 +393,14 @@
       {
         "who": "ajbeling",
         "role": "verification",
-        "note": "checked the four unchecked key cells and ten question-marked key entries of F 474 image 24 against the alphabetical key (image 22), and the 40 differing letter places, with AI agents; issue #1342",
+        "note": "checked the four unchecked key cells and ten question-marked key entries of F 474 image 24 against the alphabetical key (image 22), and the 40 differing letter places, with AI agents, among them 985, 287, 825 and 825 in no. 41 (applied 23 Dec 2026); issue #1342",
         "date": "2026-12-07",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/1342"
       },
       {
         "who": "dudout",
         "role": "verification",
-        "note": "read 9 doubtful letter positions on full-resolution images as a person (blind digit plates, 3 hidden controls right); issue #1342",
+        "note": "read 9 doubtful letter positions on full-resolution images as a person (blind digit plates, 3 hidden controls right); one control was 287 in no. 41, and the transcription also had 985, 825 and 825 there (applied 23 Dec 2026); issue #1342",
         "date": "2026-12-07",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/1342"
       },
@@ -401,16 +410,29 @@
         "note": "378 t, 818 in, 1047 table marker and 1167 m in the key of image 24 from the alphabetical key (image 22); 418 -> 818 in no. 41; ten one-digit slips read on the Alvin TIFFs with crops; with Claude; issue #3096",
         "date": "2026-12-23",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/3096"
-      }
-    ],
-    "gaps": [
-      {
-        "item": "No. 41: 22 unread groups, and guesses, 29 holes among the 670 words after the opening; four more words would bring the letter over 95% if the eight opening groups count. First places to look at: 'Vrilliere' (twice), where 987 and 267 are each one digit from 287 li, and 975 one digit from 675 ri",
-        "blocker": "workable",
-        "detail": "the second Vrilliere (267), 525 twice and 945 were read 287, 825 and 985 in issue #1342 but not applied, the first Vrilliere was not looked at; the full-size Alvin TIFFs of F 525 download without the bot check"
       },
       {
-        "item": "Nos. 38 and 39: 878 as in (three places in no. 38, one in no. 39), one digit from 818 in; and the other whole-word guesses (410, 346, 525, 350 and others)",
+        "who": "bourdeau",
+        "role": "verification",
+        "note": "read four places of no. 41 on enlarged crops chosen by Claude, not blind: 985, 287, 825, 825",
+        "date": "2026-12-23"
+      }
+    ],
+    "human_check": {
+      "date": "2026-12-23",
+      "by": "bourdeau",
+      "passage": "no. 41, four groups: page 3 line 8 group 5, page 5 line 10 group 2, page 7 line 8 group 6, page 9 line 4 group 5 (running numbers 223, 393, 545, 674; Alvin images 179-182, right pages)",
+      "result": "corrected",
+      "note": "Daniel Bourdeau looked at enlarged crops from the full-size TIFFs next to clear 4, 5, 6 and 8 by the same writer and read an 8 at all four: 985 (filed 945), 287 (filed 267), 825 twice (filed 525). Not a blind reading: Claude chose the crops and had said beforehand that it saw an 8. Brice Dudout and Andrew Beling had the same four groups on 7 Dec 2026 (issue #1342)."
+    },
+    "gaps": [
+      {
+        "item": "No. 41: 22 unread groups, and guesses, 25 holes among the 671 words after the opening. First places to look at: the first 'Vrilliere' (page 3 line 1), where 987 is one digit from 287 li and 975 one digit from 675 ri, and 1026 as second (page 3 line 8), one digit from 1028",
+        "blocker": "workable",
+        "detail": "an AI look on 23 Dec 2026 (image 179) sees 975 and 987 in the first Vrilliere as filed, and 1028, not 1026; no person has checked these, and nothing was changed; the full-size Alvin TIFFs of F 525 download without the bot check"
+      },
+      {
+        "item": "Nos. 38 and 39: 878 as in (three places in no. 38, one in no. 39), one digit from 818 in; and the other whole-word guesses of these letters (410, 346 and others)",
         "blocker": "workable",
         "detail": "not looked at on the images; same files"
       },
@@ -425,7 +447,7 @@
         "detail": "a person can check the table on the full-size TIFFs of F 474, images 22 and 24"
       },
       {
-        "item": "Letter transcriptions: 25 of the 40 places where the contributor's and B. Dudout's transcriptions differ left unchanged; four of B. Dudout's person readings not applied (38/654, 38/1016, 41/81, 41/773); 40/2 open; no. 42 line 12 group 6 (783 or 785)",
+        "item": "Letter transcriptions: 20 of the 40 places where the contributor's and B. Dudout's transcriptions differ left unchanged (25 until five in no. 41 were changed on 23 Dec 2026: 60, 223, 393, 545, 674); four of B. Dudout's person readings not applied (38/654, 38/1016, 41/81, 41/773); 40/2 open; no. 42 line 12 group 6 (783 or 785)",
         "blocker": "workable",
         "detail": "to be settled on the full-size TIFFs"
       },
@@ -520,17 +542,17 @@
         "reading": "reading_no41.md",
         "translation": "translation_no41.md",
         "language": "fr",
-        "state": "read in part",
-        "read_share": 0.945,
-        "cipher_words": 678,
-        "holes": 37,
+        "state": "read",
+        "read_share": 0.951,
+        "cipher_words": 679,
+        "holes": 33,
         "reading_review": {
           "grade": "B",
           "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 20)",
           "date": "2026-12-07",
           "reader_kind": "model",
           "independent": false,
-          "note": "Read the reading file as French sentences against its translation. Coherent French but the most holey: 39 unread groups, 18 guessed, and a doubtful 8-group opening that may be nulls. Not checked against the images; the values taken from the key tables are the contributor's. Re-read on 7 Dec 2026 after the contributor's 15 letter-group and 11 key-table corrections (issue #1342); word share re-measured 0.954 (was 0.934). Still not checked against the images by a person. On 23 Dec 2026, by the strict count, 641 of 678 words (0.945): read in part, by the maintainer's decision."
+          "note": "Read the reading file as French sentences against its translation. Coherent French but the most holey: 39 unread groups, 18 guessed, and a doubtful 8-group opening that may be nulls. Not checked against the images; the values taken from the key tables are the contributor's. Re-read on 7 Dec 2026 after the contributor's 15 letter-group and 11 key-table corrections (issue #1342); word share re-measured 0.954 (was 0.934). Still not checked against the images by a person. On 23 Dec 2026, by the strict count, 641 of 678 words (0.945): read in part, by the maintainer's decision. The same day Daniel Bourdeau looked at four places on enlarged crops (985, 287, 825 twice): 646 of 679 words (0.951), read."
         },
         "summary": "Du Prat explains that Breteuil left him the cipher on leaving The Hague, proposes to have La Vrilliere read the dispatch through the writer's own cipher, or to send him the double of Beylon's cipher by express, and reports Breteuil in the King's favour after Choiseul's fall, the unforeseen events in Sweden, the new minister d'Usson and the secretary Barthelemy."
       },

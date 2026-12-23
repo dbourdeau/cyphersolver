@@ -1,0 +1,231 @@
+{
+ "schema_version": 1,
+ "target": "hm1648",
+ "title": "Henrietta Maria, Argyll papers, 22 January 1648",
+ "documents": [
+  {
+   "id": "34",
+   "shelfmark": "Argyll papers, HMC VI item 25, Maitland Club no. 34 (1839), pp. 41-42",
+   "year": 1648,
+   "date": "22 January 1648",
+   "country": "France",
+   "language": "French",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 222,
+    "distinct": 71,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://deriv.nls.uk/dcn23/8027/80270671.23.pdf#page=81",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Ordered CV syllables, marked and unmarked numbers and graphic signs. Several isolated groups remain open.",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 71,
+  "diacritics": {
+   "used": true,
+   "note": "Strokes and roof marks above figures. No number takes two values by its marks."
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No reading located in searches recorded in NOTES.md."
+  },
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Selected catalogue 8703.",
+  "models": [
+   "OpenAI Codex",
+   "Claude Opus 5.6"
+  ],
+  "tools": [
+   "PyMuPDF",
+   "Python",
+   "Numba",
+   "lang.lm"
+  ],
+  "sessions": 2,
+  "first_date": "2026-12-15",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {
+   "date": "2026-12-15",
+   "kind": "transcription",
+   "what": "Read the published facsimile and compared the HMC address.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "control",
+   "what": "Single-letter annealing recovered only 63 of 217 hidden control letters.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "reading",
+   "what": "VO U S and two spellings of POUR fixed the ordered syllable rows.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "what": "Grid offset test on synthetic and actual messages, plus 2000 shuffled grids.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 213 tokens, 62 types, fr-grand-siecle order 4: reading -2.07 per letter; random keys -3.908 (z 6.6); key annealed onto shuffled ciphertext best -2.242 (mean -2.32, z 6.0); annealer on the real text -2.266. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "what": "Rechecked the seven tentative readings on the enlarged facsimile: the last a of line 11 is clear text (et a la verite), 47 is s with any number of strokes (demandois pas), the 9 of line 13 is g, g and h are ordinary signs, 26 is l and stays tentative.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "literature search",
+   "what": "Looked for other letters in the key in the Lennoxlove calendar: two undeciphered letters of the Queen of the same months and five keys (GD406/1/2197), none online.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-23",
+   "model": "fr-grand-siecle",
+   "file": "validation.tsv",
+   "tokens": 213,
+   "types": 62,
+   "tokens_per_type": 3.44,
+   "score": -2.07,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -3.908,
+     "sd": 0.28,
+     "max": -3.165,
+     "z": 6.6,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.32,
+     "sd": 0.042,
+     "max": -2.242,
+     "z": 6.0,
+     "p": 0.1429
+    }
+   },
+   "power": -2.266,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.07; polyphony 0.0; 9 unread tokens left out; annealer on the real text from random keys reached -2.266"
+  },
+  "class": "read in part",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Repeated spellings and ordered syllables, with clear phrases as context.",
+  "contribution": [
+   "key recovered"
+  ],
+  "verification": [
+   "matched control",
+   "statistical test"
+  ],
+  "fraction_read": 0.871429,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "docs/_replay.py (62 words with values, 8 open groups counted as words), less qu'elles, whose l is tentative. By groups 213 of 222.",
+  "fraction_read_unit": "words",
+  "texts": [
+   {
+    "doc": "34",
+    "label": "Henrietta Maria, 22 January 1648",
+    "transcription": "transcription.txt",
+    "decryption": "reading.txt",
+    "reading": "french.txt",
+    "translation": "english.txt",
+    "language": "fr",
+    "summary": "The Queen has heard that the Scottish Committee of Estates approved declarations made in London and hopes for more for the King. She asks her correspondent for good offices and promises gratitude to the extent of her means.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2500 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-23",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read the French as sentences, the English against it, and all sixteen cipher lines against the Maitland Club facsimile: a connected letter with two parallel clauses 'si je ne ... pas'; the English follows. The signs behind the readings changed on 23 December are as transcribed. Eight scattered groups are open; the French is abrupt at 304 (seront a <304> l'estendue)."
+    },
+    "state": "read in part",
+    "cipher_words": 70,
+    "holes": 9,
+    "read_share": 0.871429
+   }
+  ],
+  "key": "partial",
+  "provenance": "project",
+  "credits": [
+   {
+    "who": "tomokiyo",
+    "role": "pointer",
+    "date": "2026-03-17",
+    "note": "Pointed to the HMC VI entry as a possibly undeciphered letter (cryptiana.blogspot.com)."
+   }
+  ],
+  "key_file": "key.txt",
+  "gaps": [
+   {
+    "item": "Address groups 303, 13 and 502",
+    "blocker": "no-key-material"
+   },
+   {
+    "item": "Group 51, between des and a Londres",
+    "blocker": "no-key-material"
+   },
+   {
+    "item": "Groups 402, 330, 302 and 304, perhaps nulls",
+    "blocker": "no-key-material"
+   },
+   {
+    "item": "Value l of 26 in qu'elles, one occurrence",
+    "blocker": "too-short"
+   }
+  ]
+ }
+}

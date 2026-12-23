@@ -2,12 +2,13 @@
 # Recounted by a cold-check AI agent (Claude Opus 5.5), 28 Nov 2026, after the test: spellings lle and llo as the key gives them, a third [papa] (A2.10) added, and words resting on a sign the readers disagree on marked probable (#1021 rule). A 62/83, B 70/81.
 # status: R read (every letter decoded, word makes sense), P probable, H hole. One model reader; no person has checked.
 # Further reading, 2 Dec 2026 (AI agent, Claude Opus 5.5; one more blind reader of the glosses and of the hole lines): lo timore, dare, se pagheno li, che e, lle; see NOTES.md, "Further reading, 2 Dec 2026".
+# 20 Dec 2026 (AI agent, Claude Opus 5.5, swarm round): values read off the period glosses at two or more places (hbar = s, fbar = r, Nplus = lo papa; key_v2.tsv) now give read words; re-divisions confortata [la S.] ad dare, co [lo papa], et pensa, alcune terre; B1.04 sign #6 added as a hole. See NOTES.md, "Maintainer decisions, 20 Dec 2026".
 # letter	lines	word	status	note
 A	A1.01	et	R	
 A	A1.01	fici	R	gloss fici
 A	A1.01	lle	R	cold check 28 Nov: the key gives lle (sign 5slash = ll, as in alle, villani); written as decoded; gloss le
 A	A1.01	cose	R	
-A	A1.01	nostre	H	s from sign hbar (H1 ht), no value in the key
+A	A1.01	nostre	R	20 Dec 2026: hbar = s, a value from the period glosses at two places (nostre A1.01, cosi A2.05), both readers read the sign alike (ht/hbar); key_v2.tsv; not covered by the held-out test
 A	A1.01-02	gagliarde	R	gloss gagliarde
 A	A1.02	per	R	
 A	A1.02	levare	R	gloss levara[se]
@@ -39,21 +40,21 @@ A	A2.02	sulo	R	solo
 A	A2.02	per	R	gloss per
 A	A2.02-03	questo	R	gloss chesto
 A	A2.04	hagio	R	gloss hagio
-A	A2.04	confortato	H	sign fbar (r) not in the key; decodes confo_tata
-A	A2.04	la	R	
-A	A2.04	[d]	H	2 Dec 2026: one sign g (d) between la and dare; the gloss reads la S. de Venetia ad dare, so the cipher has no S. here; the d may be the d of ad
+A	A2.04	confortata	R	20 Dec 2026: eps..fbar dsd c bslash c = confortata with fbar = r (period glosses at two places: confortato A2.04, restituire B3.04 #12; both readers read f/fbar alike); key_v2.tsv; the decode gives confortata (agreeing with la S.), the gloss confortato
+A	A2.04	[la S.]	H	20 Dec 2026: sign p standing alone, where the gloss has la S.; the decode gives a lone l; p is l elsewhere (lo, principali, del), so reading it as a code for la S. would give one sign two uses: hole
+A	A2.04	ad	R	20 Dec 2026: c g = a d, read alike by both readers; re-division: confortata [la S.] ad dare (the gloss has ad dare)
 A	A2.04-05	dare	R	2 Dec 2026: g c | h rc = d a r e, read alike by both readers; dare animo (to give heart); gloss dare
 A	A2.05	animo	R	
 A	A2.05	a	R	
-A	A2.05	[papa]	H	sign Nplus, a code for (lo) papa by the glosses (A2.05, A2.06); not in the key
+A	A2.05	‹lo papa›	R	20 Dec 2026: Nplus = lo papa, a code sign valued from the period glosses at all three places (alo papa A2.05, con lo papa A2.06, solo papa = se lo papa A2.10); both readers read the sign alike (Nx/Nplus); key_v2.tsv; one code counted as one word; not covered by the held-out test
 A	A2.05	et	R	
-A	A2.05	cossi	H	second s from hbar, not in the key
+A	A2.05	cossi	R	20 Dec 2026: hbar = s, a value from the period glosses at two places (nostre A1.01, cosi A2.05), both readers read the sign alike (ht/hbar); key_v2.tsv; not covered by the held-out test
 A	A2.05	fa	R	
 A	A2.06	se	R	
 A	A2.06	vole	R	
 A	A2.06	praticare	R	gloss praticare
-A	A2.06	con	H	decodes co_ (n sign doubtful)
-A	A2.06	[papa]	H	sign Nplus
+A	A2.06	co	R	20 Dec 2026: o qbar = c o, read alike by both readers; co (= con) before the code [lo papa], co lo papa; the gloss con lo papa
+A	A2.06	‹lo papa›	R	20 Dec 2026: Nplus = lo papa, a code sign valued from the period glosses at all three places (alo papa A2.05, con lo papa A2.06, solo papa = se lo papa A2.10); both readers read the sign alike (Nx/Nplus); key_v2.tsv; one code counted as one word; not covered by the held-out test
 A	A2.07	che	R	
 A	A2.07	se	R	
 A	A2.07	coe	H	unclear word
@@ -77,18 +78,17 @@ A	A2.09-10	ducati	R
 A	A2.10	so	R	gloss so
 A	A2.10	certo	R	gloss certo
 A	A2.10	che	R	gloss che
-A	A2.10	[la S.]	H	decodes lll
+A	A2.10	[la S.]	H	decodes lll; 20 Dec 2026: as at A2.04, a lone p where the gloss has la S.: stays a hole
 A	A2.10	llo	R	cold check 28 Nov: the key gives llo (5slash qbar); the hole [la S.] before it is the single sign p; gloss lo
 A	A2.10	fara	R	gloss fara
 A	A2.10	se	R	
-A	A2.10	[papa]	H	cold check 28 Nov: sign Nplus between se and lo (a code for (lo) papa by the glosses, solo papa lo move); left out of the first count
+A	A2.10	‹lo papa›	R	20 Dec 2026: Nplus = lo papa, a code sign valued from the period glosses at all three places (alo papa A2.05, con lo papa A2.06, solo papa = se lo papa A2.10); both readers read the sign alike (Nx/Nplus); key_v2.tsv; one code counted as one word; not covered by the held-out test
 A	A2.10	lo	R	gloss lo
 A	A2.10	move	R	gloss move
 A	A2.10	et	R	
 A	A3.01	delibera	H	decodes dellicera (sign o)
 B	B1.01	et	R	
-B	B1.01	presa	H	decodes pgns; gloss 'per presa'
-B	B1.02	a	R	
+B	B1.01	pensa	P	20 Dec 2026: the gloss over B1.01 reads et pensa (not per presa as glosses.md had it); L ? plus hx + c (B1.02 #1) = p ? n s a: sign #3 is read dbar? (second reader) and d? (first reader); seen on the image (model, 20 Dec 2026) as an a (e) crossed by the descender of the gloss p of pensa; a model settling a sign on the image: probable
 B	B1.02	de	P	cold check 28 Nov: the d sign is disputed (first reader q, no value; second g = d); the cold-check helper could not tell: probable
 B	B1.02	andare	R	gloss andarle
 B	B1.02	in	R	
@@ -101,6 +101,7 @@ B	B1.03	lo	R
 B	B1.03	tornare	R	
 B	B1.03	in	R	
 B	B1.04	campo	R	gloss campo
+B	B1.04	[la S.]	H	20 Dec 2026: sign #6 between campo and per, p (second reader) or ptop (first reader), left out of the earlier counts; the gloss has per che le S. in this clause; a lone p as at A2.04 and A2.10: counted as a hole (conservative)
 B	B1.04	per	R	
 B	B1.04	che	P	2 Dec 2026: o + 3 or eps + rc: the second reader reads 3 (f), a third blind reader eps (h), the first reader r3 c; with eps the key gives che; disputed, probable
 B	B1.04	e	P	2 Dec 2026: sign a (e), read alike by all three readers, but the readers differ on the signs before it (with the first reader's signs it ends a word); per che e soperiore (because it is superior); the 28 Nov "le" took the gloss word; probable
@@ -147,9 +148,8 @@ B	B3.01-02	contrario	H	decodes contranrio
 B	B3.02	voto	R	
 B	B3.02	quando	R	
 B	B3.02	pigliasero	R	
-B	B3.02	al	R	
-B	B3.02-03	[?]	H	decodes cunntnr
-B	B3.03	[?]	H	decodes _e
+B	B3.02	alcune	P	20 Dec 2026: c pbar o bx (B3.02) + plus rc (B3.03 #1-2, first reader) = a l c u n e; the second reader reads #2 as 2? (n), alcunn; disputed sign: probable; the gloss al..ma (alcuna) terra
+B	B3.02-03	terre	H	20 Dec 2026: dsd rc|2? h e a? = t e r ? e: sign e (a Latin e shape, seen once) has no value; the gloss terra; re-division of the earlier [?] [?]
 B	B3.03	del	R	
 B	B3.03	stato	H	decodes gtato
 B	B3.03	de	R	

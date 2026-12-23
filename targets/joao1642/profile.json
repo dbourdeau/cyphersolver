@@ -32,7 +32,7 @@
         "image_quality": "poor",
         "notes": "164 cipher words (707 letters) as measured; the transcription file counts 158 words because it joins words split at line ends."
       },
-      "read": "read"
+      "read": "read in part"
     },
     {
       "id": "MSLIV1017-00013",
@@ -51,8 +51,8 @@
         "source": "'Carta inclusa', the same letter in clear, m0025-m0026."
       },
       "length": {
-        "tokens": 920,
-        "distinct": 19,
+        "tokens": 1501,
+        "distinct": 23,
         "unit": "letters",
         "measured": true,
         "file": "cipher_l13.txt"
@@ -61,19 +61,19 @@
         "by": "llm from images",
         "source": "DigitArq scans m0024-m0026",
         "image_quality": "poor",
-        "notes": "Legible words only: m0025 ll. 3-5 and 12-16 are faint and left [..]; their text is known from the clear copy. 207 legible words, 920 letters measured."
+        "notes": "Whole letter transcribed: runs A-C on m0024 and run D on m0025 ll. 1-22, re-transcribed 20 Dec 2026 from autocontrast crops (the 27 Oct file had left half of run D out as faint). 328 cipher units, 1,501 letters measured (cipher_l13.txt)."
       },
-      "read": "read"
+      "read": "read in part"
     },
     {
       "id": "MSLIV1017-00044",
-      "shelfmark": "ANTT, Manuscritos da Livraria n.º 1017, letter 44 (PT/TT/MSLIV/1017/00044), 9 Oct 1643 letters on scans m0064-m0066",
+      "shelfmark": "ANTT, Manuscritos da Livraria n.º 1017, letter 44 (PT/TT/MSLIV/1017/00044), f. 62 (scan m0066, ll. 6-16)",
       "date": "9 Oct 1643",
       "year": 1643,
       "country": "Portugal",
       "route": "Évora -> Paris",
       "language": "Portuguese",
-      "pages": "unknown",
+      "pages": 1,
       "cleartext_in_document": "separate passages",
       "plaintext": {
         "location": [
@@ -81,17 +81,17 @@
         ]
       },
       "length": {
-        "tokens": 9,
-        "distinct": "unknown",
-        "unit": "mixed",
-        "measured": false,
-        "file": "transcription_l44.txt"
+        "tokens": 110,
+        "distinct": 19,
+        "unit": "letters",
+        "measured": true,
+        "file": "cipher_l44.txt"
       },
       "transcription": {
         "by": "llm from images",
-        "source": "DigitArq scans m0064-m0066",
+        "source": "DigitArq scan m0066",
         "image_quality": "poor",
-        "notes": "Letter 44 not pinned among several letters of 9 Oct 1643; 9 words transcribed on m0066, others unreadable at 1060 px. Length counted in cipher words from the transcription file, not measured."
+        "notes": "Identified 20 Dec 2026 by the run of ink numbers 42-48 on m0065-m0067; 17 cipher groups, 110 letters measured. The 27 Oct file had not pinned the letter."
       },
       "read": "read in part"
     },
@@ -111,17 +111,17 @@
         ]
       },
       "length": {
-        "tokens": 29,
-        "distinct": "unknown",
-        "unit": "mixed",
-        "measured": false,
-        "file": "transcription_l49.txt"
+        "tokens": 537,
+        "distinct": 22,
+        "unit": "letters",
+        "measured": true,
+        "file": "cipher_l49.txt"
       },
       "transcription": {
         "by": "llm from images",
         "source": "DigitArq scan m0068",
         "image_quality": "poor",
-        "notes": "Further short cipher words in ll. 8-13 not transcribable at this resolution. Length counted in cipher words from the transcription file, not measured."
+        "notes": "Whole letter transcribed 20 Dec 2026: 101 cipher units (the 27 Oct file had 29), 537 letters measured."
       },
       "read": "read in part"
     },
@@ -137,23 +137,24 @@
       "cleartext_in_document": "separate passages",
       "plaintext": {
         "location": [
-          "none"
-        ]
+          "separate folio"
+        ],
+        "source": "The volume's list of deciphered passages (m0276): 'Carta 54 Decifrada ... af. 81: Of.al da Junta de Manster'."
       },
       "length": {
-        "tokens": 4,
-        "distinct": "unknown",
-        "unit": "mixed",
-        "measured": false,
-        "file": "transcription_l56.txt"
+        "tokens": 25,
+        "distinct": 15,
+        "unit": "letters",
+        "measured": true,
+        "file": "cipher_l56.txt"
       },
       "transcription": {
         "by": "llm from images",
         "source": "DigitArq scan m0085",
         "image_quality": "poor",
-        "notes": "Three cipher words in a rubbed line plus the Castile symbol. Length counted in cipher words from the transcription file, not measured."
+        "notes": "Four cipher groups in alphabet B (found 20 Dec 2026; the 27 Oct file took them for alphabet A and the first sign for the crossed circle), 25 letters measured."
       },
-      "read": "read in part"
+      "read": "read"
     },
     {
       "id": "MSLIV1017-00153",
@@ -172,8 +173,8 @@
         "source": "No decipherment of this letter; the volume's list of deciphered passages (m0276) covers two sibling passages in the same alphabet (Cartas 187 and 212)."
       },
       "length": {
-        "tokens": 148,
-        "distinct": 21,
+        "tokens": 158,
+        "distinct": 24,
         "unit": "letters",
         "measured": true,
         "file": "l153_cipher.txt"
@@ -182,7 +183,7 @@
         "by": "llm from images",
         "source": "DigitArq scan m0157",
         "image_quality": "poor",
-        "notes": "28 words as first transcribed; l153_reading.txt divides them into 31 words and corrects zfoeE to zfacE from the siblings. Heading on the page says 21 Nov 1644, the date line 21 Sept 1644."
+        "notes": "Revised 20 Dec 2026 against m0157 and Brice Dudout's independent transcription (bpmSrxn; pn SvZ vln on|cE; puvZmofm; zfacE). 29 groups, 32 words, 158 letters measured. Heading on the page says 21 Nov 1644, the date line 21 Sept 1644."
       },
       "read": "read in part"
     }
@@ -193,7 +194,7 @@
       "homophonic",
       "nomenclator"
     ],
-    "summary": "Two letter-for-letter substitution alphabets with a few homophones, written as pseudo-words with word divisions kept, plus a symbol for Castile and a code word for the French king: alphabet A in Latin letters (1642-43), alphabet B in Greek-shaped signs (1644-45).",
+    "summary": "Two letter-for-letter substitution alphabets with a few homophones, written as pseudo-words with word divisions kept, plus a symbol for Castile and a code word for the French king: alphabet A in Latin letters (1642-43), alphabet B in Greek-shaped signs (from Nov 1643, letter 56, to 1645).",
     "symbol_kind": "letters",
     "distinct_symbols": 21,
     "diacritics": {
@@ -211,12 +212,12 @@
     "key_order": "random",
     "word_division": "kept",
     "doubled_letters": "unknown",
-    "sibling_key": "Same letter-book: clear copies of letters 8 (Papel junto), 9 and 13 (Carta inclusa) for alphabet A; the volume's list of deciphered passages (m0276) for Cartas 187 and 212 in alphabet B."
+    "sibling_key": "Same letter-book: clear copies of letters 8 (Papel junto), 9 and 13 (Carta inclusa) for alphabet A; the volume's list of deciphered passages (m0276) for Cartas 187 and 212 (and letter 56's passage) in alphabet B."
   },
   "conditions": {
     "prior_solution": {
       "exists": "in archive",
-      "where": "Contemporary clear copies of letters 9 and 13 in the letter-book, and a contemporary list deciphering Cartas 54, 59, 60, 82, 187 and 212 (m0276). Brice Dudout (email, 27 Oct 2026) had rebuilt alphabet A from the same clear copies (unpublished, key not seen). Laranjo Coelho's 1940-42 edition not seen.",
+      "where": "Contemporary clear copies of letters 9 and 13 in the letter-book, and a contemporary list deciphering Cartas 54 (letter 56's passage, ink number 56), 59, 60, 82, 187 and 212 (m0276). Brice Dudout (email, 27 Oct 2026) had rebuilt alphabet A from the same clear copies (unpublished, key not seen). Laranjo Coelho's 1940-42 edition not seen.",
       "found": "during attempt",
       "used": true
     },
@@ -238,9 +239,9 @@
     "models": [
       "claude-opus-5-5"
     ],
-    "sessions": 1,
+    "sessions": 2,
     "first_date": "2026-10-27",
-    "last_date": "2026-10-27"
+    "last_date": "2026-12-20"
   },
   "solution": [
     {
@@ -343,6 +344,89 @@
       "kind": "verification",
       "what": "Brice Dudout's reading of letter 153 published (https://bdudout.github.io/europe-chiffree/en/documents.html#nisa-1644), made independently and frozen before he saw the one here: P1 and P2 agree; he took two corrections from this reading (z in \"confiareis\", c = h in \"tenho\"); he reads the five words left open here; one disagreement in the clear text before the cipher (\"entenderá no\" against \"entende tão no[s]\"). His five words not yet checked here against m0157.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "access",
+      "what": "Re-fetched 18 DigitArq scans (m0019-m0026, m0064-m0068, m0085, m0089, m0114, m0157, m0179, m0190, m0276) by curl from the dissemination URL; it serves the 1,050-1,100-px images only.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "verification",
+      "technique": [
+        "crib testing"
+      ],
+      "what": "Letter 153's five open words checked on m0157 (autocontrast crops 2-4x) against Brice Dudout's transcription: his division 'pn SvZ vln on|cE ... puvZmofm' and the seventh sign of 'bpmSrxn' (marquês) confirmed on the image; 'as' and 'vos' read with the key (l = o from 'casamentos'); 'que' and 'advertir' need Z = e, attested in this letter only; 'on|cE' decodes 'tsho', not tenho.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "reading",
+      "what": "Letter 153 recounted strictly: 19 of 32 words read (the 27 Oct table counted 'efb' twice and read corrected words; 'confiareis' is written with f-a-i transposed). Key additions in key.py: l = o, S = q, Z = e, s = the f sign, and KEY_B_ALT for second values.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "what": "Letter 13 run D (m0025 ll. 1-22) re-transcribed from autocontrast line crops at 3-5x; the 27 Oct file had called ll. 3-5 and 12-16 illegible and stopped at l. 16. Checked against the Carta inclusa on m0026: 147 of 203 units read.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "what": "Letter 49 (m0068) transcribed in full by a subagent from line crops at 3-9x: 101 cipher units (the 27 Oct file had 29), 80 read; 'for' is cipher (das), Luís Pereira named in cipher, no ft or crossed circle.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "what": "Letter 44 identified by the ink numbers 42-48 in sequence on m0065-m0067 (first 9 Oct letter on m0066) and transcribed in full by a subagent: 17 units, 11 read.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "key from source",
+      "technique": [
+        "key matching",
+        "plaintext matching"
+      ],
+      "what": "Letter 56's four cipher groups decoded with alphabet B: 'official ... da junta de Munster', the words of m0276's 'Carta 54 Decifrada ... af. 81: Of.al da Junta de Manster'. Alphabet A gives nothing. Alphabet B was in use from Nov 1643.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "reading",
+      "what": "Strict recount of all six letters (holes by words; probable, corrected, miswritten and doubtful words and single-letter values are holes): 508 of 640 cipher words read (79.4%); the 27 Oct figure of 398 of 438 left out the untranscribed half of letter 13 run D, 72 of letter 49's groups and letter 44's real text.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "literature search",
+      "what": "Laranjo Coelho, Cartas de El-Rei D. João IV ao Conde da Vidigueira (1940-42): no digitised copy found; whether it prints the cipher passages is not checked.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "access",
+      "what": "DigitArq scans m0157, m0179, m0190 and m0276 fetched again by curl (rdigital/dissemination?fileId=...); no block.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "what": "m0190 l. 17 end - l. 18 (Carta 212, 7 Feb 1645), the alphabet-B run that the 27 Oct sweep had read only at contact-sheet size, transcribed on autocontrast crops at 4-6x: 10 cipher groups, 47 signs, with three words of the copy in clear (m0190_l18_cipher.txt). Corrections to 27 Oct: ilm (not ib?), epb (not qpb), final p of ixmxfmp.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "sibling key",
+      "technique": [
+        "plaintext matching",
+        "key matching"
+      ],
+      "what": "m0190 l. 18 aligned with m0276's clear text ('porq este neg.o não q.ro q saiba mais q vós, e Luís P.ra') to look for a second occurrence of the values letter 153 lacks (v = d, v = l, t = p, Z = e). The sure groups (por, este, não, mais, Pereira) use only values already in KEY_B; the two spellings of 'que' (Six, tzx-) are unsure and do not use letter 153's S v Z. No new value; letter 153 stays 19 of 32, the total 508 of 640.",
+      "result": "failed"
     }
   ],
   "outcome": {
@@ -377,16 +461,18 @@
       "notes": "claimed per-occurrence score -2.508; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.472"
     },
     "method": "key recovered based on adjacent plaintext",
-    "method_basis": "Both alphabets rebuilt from clear text in the same letter-book: the clear copies of letters 8, 9 and 13 (alphabet A) and the volume's list of deciphered passages for two 1645 siblings (alphabet B).",
+    "method_basis": "Both alphabets rebuilt from clear text in the same letter-book: the clear copies of letters 8, 9 and 13 (alphabet A) and the volume's list of deciphered passages for two 1645 siblings (alphabet B); the same list also deciphers letter 56's passage in alphabet B.",
     "contribution": [
       "transcription",
-      "key recovered"
+      "key recovered",
+      "catalogue correction"
     ],
     "class": "read in part",
     "key": "recovered",
-    "fraction_read": 0.909,
+    "fraction_read": 0.794,
+    "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "transcription_l09/l13/l44/l49/l56.txt counts and l153_reading.txt: 398 of 438 transcribed cipher words read; untranscribed illegible words not counted",
+    "fraction_read_source": "Strict count of 20 Dec 2026 over every cipher word of the six letters (outcome.texts cipher_words/holes): 9: 135/158; 13: 260/328; 44: 11/17; 49: 80/101; 56: 3/4; 153: 19/32; 508 of 640. Probable, corrected and miswritten words, doubtful signs and values attested in one letter only are holes.",
     "verification": [
       "statistical test",
       "independent verification"
@@ -398,14 +484,29 @@
     },
     "gaps": [
       {
-        "item": "cipher words of letters 44, 49, 56 (and m0025 ll. 3-5, 12-16 of letter 13)",
-        "blocker": "illegible",
-        "detail": "rubbed or faint at the 1060-px DigitArq resolution, the only images online; need better images from ANTT"
+        "item": "letters 9 and 13 (runs A-C): words the scribe miswrote or with a doubtful sign (23 in letter 9, 12 in runs A-C of letter 13)",
+        "blocker": "needs-physical-access",
+        "detail": "the clear copies give every word, but as written the cipher does not; whether a sign is the scribe's slip or a misreading at 1060 px needs a better image from ANTT"
       },
       {
-        "item": "letter 153, the four words before 'mandado' and one after it",
+        "item": "letter 13 run D (m0025), 56 holes clustered in ll. 13-22; letter 49, 21 holes (the goods list of ll. 11-12); letter 44, 6 holes",
+        "blocker": "illegible",
+        "detail": "rubbed, show-through and joined signs at 1060 px, the only size DigitArq serves; letters 44 and 49 have no clear copy, and the Carta inclusa only gives the sense of run D"
+      },
+      {
+        "item": "letter 153: 5 holes with a value found in this letter only (do: v = d; alguma: v = l; pessoa: t = p; que, advertir: Z = e)",
         "blocker": "too-short",
-        "detail": "five words in alphabet B with no parallel; values unsettled for d, g, r, l"
+        "detail": "32 words; the two short siblings in the same alphabet (m0179, m0190) give no second occurrence of these values: m0190 l. 18, the one stretch not aligned before, was re-read at 4-6x on 20 Dec 2026 against m0276 and gives none, and the volume holds no other alphabet-B text"
+      },
+      {
+        "item": "letter 153: 8 holes with an extra, wrong or transposed sign (prezado, e das, infantes, comunicareis nem, confiareis, tenho)",
+        "blocker": "needs-physical-access",
+        "detail": "as for letters 9 and 13: whether each sign is the scribe's slip or a misreading at 1060 px needs a better image from ANTT"
+      },
+      {
+        "item": "letter 56: 'de' (uyx, one extra sign)",
+        "blocker": "illegible",
+        "detail": "one sign between u and x not resolved at 1060 px; the contemporary decipherment (m0276) gives 'de'"
       }
     ],
     "credits": [
@@ -426,86 +527,136 @@
         "published": true
       }
     ],
-    "notes": "Letters 9 and 13 have contemporary clear copies, so their content was known; the new reading is letter 153 in alphabet B.",
+    "notes": "Letters 9 and 13 have contemporary clear copies and letter 56's passage is deciphered on m0276, so their content was known; the new reading is letter 153 in alphabet B, and letters 44 and 49, which have no decipherment.",
     "texts": [
       {
         "doc": "MSLIV1017-00009",
         "label": "Letter 9, 28 Dec 1642",
         "transcription": "cipher_l09.txt",
-        "decryption": "reading_l09.txt",
+        "decryption": "decryption_l09.txt",
         "contemporary": "clearcopy_l09.txt",
         "summary": "The release of the Infante D. Duarte: the French king's letters to Prince Thomas and Longueville to intercept his escort to Milan, Spanish prisoners of rank to be exchanged for him, force or flight too dangerous for his life, secrecy essential.",
-        "read_share": 0.943,
+        "read_share": 0.854,
         "state": "read in part",
         "translation": "translation_l09.txt",
         "language": "pt",
         "reading_review": {
-          "grade": "A",
-          "by": "Claude Opus 5.5 (model reader)",
-          "date": "2026-10-27",
-          "note": "Read as sentences against the clear copy: coherent Portuguese throughout; holes are one blotted name and a few doubtful words."
-        }
+         "grade": "A",
+         "by": "PR review of #2838 (AI agent, for the maintainers); not a person",
+         "reader_kind": "model",
+         "independent": true,
+         "date": "2026-12-23",
+         "note": "Reads as coherent Portuguese; checked against the clear copy. Images not compared."
+        },
+        "reading": "reading_l09.txt",
+        "cipher_words": 158,
+        "holes": 23
       },
       {
         "doc": "MSLIV1017-00013",
         "label": "Letter 13, 31 Dec 1642",
         "transcription": "cipher_l13.txt",
-        "decryption": "reading_l13.txt",
+        "decryption": "decryption_l13.txt",
         "contemporary": "clearcopy_l13.txt",
-        "summary": "French ships licensed for Madagascar; Richelieu reported dead, the man who most fomented the war with Castile; Nisa to penetrate the secrets of Castile and of the French court.",
-        "read_share": 0.961,
+        "summary": "French ships licensed for Madagascar; Richelieu reported dead, the man who most fomented the war with Castile; Nisa to penetrate the secrets of Castile and of the French court; São Lourenço belongs to the Portuguese crown, no foreigner may trade or build forts there, and the French court is to be told so without revealing that Nisa reported it.",
+        "read_share": 0.793,
         "state": "read in part",
         "translation": "translation_l13.txt",
         "language": "pt",
         "reading_review": {
-          "grade": "A",
+          "grade": "B",
           "by": "Claude Opus 5.5 (model reader)",
-          "date": "2026-10-27",
-          "note": "Runs A-C read as coherent sentences matching the Carta inclusa; run D is mostly illegible on the scan and given from the clear copy."
-        }
+          "date": "2026-12-20",
+          "note": "Runs A-C coherent with scattered holes; run D (m0025, re-transcribed 20 Dec 2026) builds the sentences of the Carta inclusa but its holes cluster in ll. 13-22."
+        },
+        "reading": "reading_l13.txt",
+        "cipher_words": 328,
+        "holes": 68
       },
       {
-        "doc": [
-          "MSLIV1017-00044",
-          "MSLIV1017-00049",
-          "MSLIV1017-00056"
-        ],
-        "label": "Letters 44, 49 and 56, 9 Oct and 20 Nov 1643",
-        "transcription": [
-          "transcription_l44.txt",
-          "transcription_l49.txt",
-          "transcription_l56.txt"
-        ],
-        "decryption": "reading_1643.txt",
-        "translation": "translation_1643.txt",
+        "doc": "MSLIV1017-00044",
+        "label": "Letter 44, 9 Oct 1643",
+        "transcription": "cipher_l44.txt",
+        "decryption": "decryption_l44.txt",
+        "reading": "reading_l44.txt",
+        "translation": "translation_l44.txt",
         "language": "pt",
-        "summary": "Short cipher runs inside clear letters: the congress of Münster, news of the Infante from Genoa, the instructions of France and Castile for the general peace.",
-        "read_share": 0.571,
+        "summary": "Thanks for the paper on Münster and the news of the Infante obtained from the French Resident in Genoa; the paper is of particular importance for the king's service.",
+        "cipher_words": 17,
+        "holes": 6,
+        "read_share": 0.647,
         "state": "read in part",
         "reading_review": {
           "grade": "B",
           "by": "Claude Opus 5.5 (model reader)",
-          "date": "2026-10-27",
-          "note": "Fragments: the legible words form phrases that fit the clear context; most words of the runs are illegible at 1060 px."
-        }
+          "date": "2026-12-20",
+          "note": "Short cipher runs inside a clear letter; the read words fit the clear sentences, the Infante formula and 'Münster' are holes."
+        },
+        "note": "Letter identified 20 Dec 2026 as the first 9 Oct 1643 letter on m0066 (ink numbers 42-48 run in sequence on m0065-m0067); whole letter transcribed (transcription_l44.txt)."
+      },
+      {
+        "doc": "MSLIV1017-00049",
+        "label": "Letter 49, 9 Oct 1643",
+        "transcription": "cipher_l49.txt",
+        "decryption": "decryption_l49.txt",
+        "reading": "reading_l49.txt",
+        "translation": "translation_l49.txt",
+        "language": "pt",
+        "summary": "Copies of the French and Castilian instructions for the peace treaties; money to be raised from goods sent to Nisa (sugar?, olive oil) to reward informants, 20,000 cruzados to Luís Pereira de Castro, gifts offered so that Portugal is included in the treaties of the general peace.",
+        "cipher_words": 101,
+        "holes": 21,
+        "read_share": 0.792,
+        "state": "read in part",
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude Opus 5.5 (model reader)",
+          "date": "2026-12-20",
+          "note": "Coherent sentences with the clear text around them; holes are single words, the list of goods on ll. 11-12 the largest cluster."
+        },
+        "note": "Whole letter transcribed 20 Dec 2026 (101 cipher units; the 27 Oct file had 29)."
+      },
+      {
+        "doc": "MSLIV1017-00056",
+        "label": "Letter 56, 20 Nov 1643",
+        "transcription": "cipher_l56.txt",
+        "decryption": "decryption_l56.txt",
+        "reading": "reading_l56.txt",
+        "translation": "translation_l56.txt",
+        "language": "pt",
+        "contemporary": "transcription_l56.txt",
+        "summary": "The understanding with the official of the Münster junta who handles the papers concerning private persons.",
+        "cipher_words": 4,
+        "holes": 1,
+        "read_share": 0.75,
+        "floor_used": true,
+        "state": "read",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude Opus 5.5 (model reader)",
+          "date": "2026-12-20",
+          "note": "One cipher phrase inside a clear sentence; the volume's list of deciphered passages (m0276) gives the same words."
+        },
+        "note": "In alphabet B, not A (found 20 Dec 2026). Under the short-text floor: 4 cipher words, 1 hole. The contemporary decipherment is m0276 'Of.al da Junta de Manster', quoted in transcription_l56.txt."
       },
       {
         "doc": "MSLIV1017-00153",
         "label": "Letter 153, 21 Sept 1644",
         "transcription": "l153_cipher.txt",
-        "decryption": "l153_reading.txt",
+        "decryption": "decryption_l153.txt",
         "reading": "reading_l153.txt",
         "summary": "The marriages of Prince Teodósio and the Infantas are not to be confided to the marquês de Cascais or anyone else.",
-        "read_share": 0.839,
+        "read_share": 0.594,
         "state": "read in part",
         "translation": "translation_l153.txt",
         "language": "pt",
         "reading_review": {
-          "grade": "A",
+          "grade": "B",
           "by": "Claude Opus 5.5 (model reader)",
-          "date": "2026-10-27",
-          "note": "Two coherent clauses in Portuguese, matching the 1645 sibling passage on the same subject; five words at the end unread."
-        }
+          "date": "2026-12-20",
+          "note": "Two coherent clauses that match the 1645 sibling passage; on the strict count 13 of 32 words are holes (values attested in this letter only, extra or transposed signs), all filled the same way by Brice Dudout's independent reading."
+        },
+        "cipher_words": 32,
+        "holes": 13
       }
     ],
     "key_file": [

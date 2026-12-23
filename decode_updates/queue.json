@@ -1,6 +1,12 @@
 {
  "_about": "Queue of pending DECODE edits. Add entries via the /writeup skill; build with decode_updates/build.py; set sent:true once edited on DECODE.",
  "targets": {
+  "hm1648": {
+   "skip": "No DECODE record found for this letter by reference or names (catalogue vetting of 12 Dec 2026; the live site was not searched again), so there is no edit to send."
+  },
+  "geheimschrift1932": {
+   "skip": "No DECODE record is known for this letter (Forum Polizeigeschichte Sachsen, inv. 14-20); the stored DECODE lists were searched on 21 Dec 2026, the live site was not. HOLD: private letter, deciphered with the key completed by Brice Dudout (PR #3177); do not send until the contributor agrees."
+  },
   "trevino1878": {
    "skip": "Not on DECODE (SEDENA, Mexico City, Operaciones Militares XI/481.4; no record found), so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PRs #3213, #3327); do not send until the contributor agrees."
   },
@@ -2352,7 +2358,7 @@
    "key": {
     "file": "targets/kauderbach1754/key.json",
     "lang": "FR",
-    "how": "one-to-one annealing onto the 1761 key vocabulary (R936)"
+    "how": "one-to-one annealing onto the 1761 key vocabulary (R936), corrected from the readings (49 = per, 20 Dec 2026)"
    },
    "cite": "R936 (1761 key, same design)",
    "fields": {
@@ -2361,110 +2367,113 @@
    "records": {
     "R1043": {
      "decode_status": "Non-decrypted",
-     "proposed": "Decrypted",
-     "note": "All ten read; 99.8% of 8,512 groups valued.",
+     "proposed": "Partially decrypted",
+     "note": "Key recovered from the ciphertext (two-figure codes for letters and syllables, 5 and 8 nulls; one key for all ten letters). 287 of 357 cipher words read (80.4%); the remaining holes are mostly look-alike figures not yet checked on the images. Clear sigla from context: S./. Holland, Q./. France, P./. England, U./. the Princess Governess, Y./. traité.",
      "reading": [
       {
-       "file": "targets/kauderbach1754/read/R1043.txt"
+       "file": "targets/kauderbach1754/read/R1043_reading.md"
       }
      ],
      "sent": false
     },
     "R1044": {
      "decode_status": "Non-decrypted",
-     "proposed": "Decrypted",
-     "note": "All ten read; 99.8% of 8,512 groups valued.",
+     "proposed": "Partially decrypted",
+     "note": "Key recovered from the ciphertext (two-figure codes for letters and syllables, 5 and 8 nulls; one key for all ten letters). 210 of 223 cipher words read (94.2%); the remaining holes are mostly look-alike figures not yet checked on the images. Clear sigla from context: S./. Holland, Q./. France, P./. England, U./. the Princess Governess, Y./. traité.",
      "reading": [
       {
-       "file": "targets/kauderbach1754/read/R1044.txt"
+       "file": "targets/kauderbach1754/read/R1044_reading.md"
       }
      ],
      "sent": false
     },
     "R1954": {
      "decode_status": "Non-decrypted",
-     "proposed": "Decrypted",
-     "note": "All ten read; 99.8% of 8,512 groups valued.",
+     "proposed": "Partially decrypted",
+     "note": "Key recovered from the ciphertext (two-figure codes for letters and syllables, 5 and 8 nulls; one key for all ten letters). 518 of 591 cipher words read (87.6%); the remaining holes are mostly look-alike figures not yet checked on the images. Clear sigla from context: S./. Holland, Q./. France, P./. England, U./. the Princess Governess, Y./. traité.",
      "reading": [
       {
-       "file": "targets/kauderbach1754/read/R1954.txt"
+       "file": "targets/kauderbach1754/read/R1954_reading.md"
+      },
+      {
+       "file": "targets/kauderbach1754/trans/R1954_r30.txt"
       }
      ],
      "sent": false
     },
     "R1958": {
      "decode_status": "Non-decrypted",
-     "proposed": "Decrypted",
-     "note": "All ten read; 99.8% of 8,512 groups valued.",
+     "proposed": "Partially decrypted",
+     "note": "Key recovered from the ciphertext (two-figure codes for letters and syllables, 5 and 8 nulls; one key for all ten letters). 178 of 193 cipher words read (92.2%); the remaining holes are mostly look-alike figures not yet checked on the images. Clear sigla from context: S./. Holland, Q./. France, P./. England, U./. the Princess Governess, Y./. traité.",
      "reading": [
       {
-       "file": "targets/kauderbach1754/read/R1958.txt"
+       "file": "targets/kauderbach1754/read/R1958_reading.md"
       }
      ],
      "sent": false
     },
     "R1959": {
      "decode_status": "Non-decrypted",
-     "proposed": "Decrypted",
-     "note": "All ten read; 99.8% of 8,512 groups valued.",
+     "proposed": "Partially decrypted",
+     "note": "Key recovered from the ciphertext (two-figure codes for letters and syllables, 5 and 8 nulls; one key for all ten letters). 131 of 138 cipher words read (94.9%); the remaining holes are mostly look-alike figures not yet checked on the images. Clear sigla from context: S./. Holland, Q./. France, P./. England, U./. the Princess Governess, Y./. traité.",
      "reading": [
       {
-       "file": "targets/kauderbach1754/read/R1959.txt"
+       "file": "targets/kauderbach1754/read/R1959_reading.md"
       }
      ],
      "sent": false
     },
     "R2078": {
      "decode_status": "Non-decrypted",
-     "proposed": "Decrypted",
-     "note": "All ten read; 99.8% of 8,512 groups valued.",
+     "proposed": "Partially decrypted",
+     "note": "Key recovered from the ciphertext (two-figure codes for letters and syllables, 5 and 8 nulls; one key for all ten letters). 347 of 404 cipher words read (85.9%); the remaining holes are mostly look-alike figures not yet checked on the images. Clear sigla from context: S./. Holland, Q./. France, P./. England, U./. the Princess Governess, Y./. traité.",
      "reading": [
       {
-       "file": "targets/kauderbach1754/read/R2078.txt"
+       "file": "targets/kauderbach1754/read/R2078_reading.md"
       }
      ],
      "sent": false
     },
     "R2079": {
      "decode_status": "Non-decrypted",
-     "proposed": "Decrypted",
-     "note": "All ten read; 99.8% of 8,512 groups valued.",
+     "proposed": "Partially decrypted",
+     "note": "Key recovered from the ciphertext (two-figure codes for letters and syllables, 5 and 8 nulls; one key for all ten letters). 190 of 200 cipher words read (95.0%); the remaining holes are mostly look-alike figures not yet checked on the images. Clear sigla from context: S./. Holland, Q./. France, P./. England, U./. the Princess Governess, Y./. traité.",
      "reading": [
       {
-       "file": "targets/kauderbach1754/read/R2079.txt"
+       "file": "targets/kauderbach1754/read/R2079_reading.md"
       }
      ],
      "sent": false
     },
     "R2080": {
      "decode_status": "Non-decrypted",
-     "proposed": "Decrypted",
-     "note": "All ten read; 99.8% of 8,512 groups valued.",
+     "proposed": "Partially decrypted",
+     "note": "Key recovered from the ciphertext (two-figure codes for letters and syllables, 5 and 8 nulls; one key for all ten letters). 360 of 409 cipher words read (88.0%); the remaining holes are mostly look-alike figures not yet checked on the images. Clear sigla from context: S./. Holland, Q./. France, P./. England, U./. the Princess Governess, Y./. traité.",
      "reading": [
       {
-       "file": "targets/kauderbach1754/read/R2080.txt"
+       "file": "targets/kauderbach1754/read/R2080_reading.md"
       }
      ],
      "sent": false
     },
     "R2081": {
      "decode_status": "Non-decrypted",
-     "proposed": "Decrypted",
-     "note": "All ten read; 99.8% of 8,512 groups valued.",
+     "proposed": "Partially decrypted",
+     "note": "Key recovered from the ciphertext (two-figure codes for letters and syllables, 5 and 8 nulls; one key for all ten letters). 282 of 308 cipher words read (91.6%); the remaining holes are mostly look-alike figures not yet checked on the images. Clear sigla from context: S./. Holland, Q./. France, P./. England, U./. the Princess Governess, Y./. traité.",
      "reading": [
       {
-       "file": "targets/kauderbach1754/read/R2081.txt"
+       "file": "targets/kauderbach1754/read/R2081_reading.md"
       }
      ],
      "sent": false
     },
     "R2082": {
      "decode_status": "Non-decrypted",
-     "proposed": "Decrypted",
-     "note": "All ten read; 99.8% of 8,512 groups valued.",
+     "proposed": "Partially decrypted",
+     "note": "Key recovered from the ciphertext (two-figure codes for letters and syllables, 5 and 8 nulls; one key for all ten letters). 135 of 146 cipher words read (92.5%); the remaining holes are mostly look-alike figures not yet checked on the images. Clear sigla from context: S./. Holland, Q./. France, P./. England, U./. the Princess Governess, Y./. traité.",
      "reading": [
       {
-       "file": "targets/kauderbach1754/read/R2082.txt"
+       "file": "targets/kauderbach1754/read/R2082_reading.md"
       }
      ],
      "sent": false
@@ -2959,7 +2968,7 @@
     "file": "targets/soria1523/keyA.md",
     "file2": "targets/soria1523/keyB.md",
     "lang": "ES",
-    "how": "key A rebuilt; key B also on R9844"
+    "how": "key A rebuilt; key B also on R9844; both keys are printed as Soria's Cipher 1 and Cipher 2 with the Emperor in Galende Díaz, Hispania 52/181 (1992), pp. 497-504 (per Tomokiyo's Cryptiana; not seen here), found after the rebuild"
    },
    "cite": "R9844 (key B)",
    "fields": {
@@ -3039,13 +3048,18 @@
     "R9494": {
      "decode_status": "Non-decrypted",
      "proposed": "Partially decrypted",
-     "note": "Key-A letters read nearly throughout; key-B in substance.",
+     "note": "Date: 1523, not 1524 as DECODE gives (the letter is dated 26 July 1523 in its own text). Key-A letters read nearly throughout; key-B in substance.",
      "reading": [
       {
        "file": "targets/soria1523/read_r9494.md"
       }
      ],
-     "sent": false
+     "sent": false,
+     "fields": {
+      "start_year": "1523",
+      "start_month": "7",
+      "start_day": "26"
+     }
     },
     "R9495": {
      "decode_status": "Non-decrypted",
@@ -3083,13 +3097,18 @@
     "R9498": {
      "decode_status": "Non-decrypted",
      "proposed": "Partially decrypted",
-     "note": "Duplicate of R9497 (used as a check); the reading of R9497 applies. Key-A letters read nearly throughout; key-B in substance.",
+     "note": "Date: 1523, not 1524 as DECODE gives (the letter is dated 13 August 1523 in its own text). Duplicate of R9497 (used as a check); the reading of R9497 applies. Key-A letters read nearly throughout; key-B in substance.",
      "reading": [
       {
        "file": "targets/soria1523/read_r9497_full.md"
       }
      ],
-     "sent": false
+     "sent": false,
+     "fields": {
+      "start_year": "1523",
+      "start_month": "8",
+      "start_day": "13"
+     }
     }
    }
   },
@@ -3098,7 +3117,7 @@
    "key": {
     "file": "targets/sanchez1522/key_codes.tsv",
     "lang": "ES",
-    "how": "Tomokiyo's key plus c-block numerals added here"
+    "how": "Tomokiyo's key plus c-block numerals and values from contemporary decipherments added here (R9635, R9641; 20 Dec 2026: 27 values from R9614 aligned with R9613's decipherment, tag dec2026 in the key file)"
    },
    "cite": "Tomokiyo, cryptiana, Sept 2025",
    "fields": {
@@ -3228,7 +3247,7 @@
     "R9640": {
      "decode_status": "Non-decrypted",
      "proposed": "Partially decrypted",
-     "note": "Venice, 22 Oct 1522, ff. 139r-141r: England's detention of Venetian goods, the French ambassador's threats, Geronimo Adorno's plan, Rhodes. No decipherment imaged. Read in part with Tomokiyo's key unchanged, 702 of 1,203 words sure (58.4%), 73.1% with probable words (Brice Dudout; second reading of ff. 139r-139v by Fable, Anthropic API, probable at most). Transcriptions attached; the cleaned reading is not queued yet because dudout/R9640_text_es.md predates the second reading.",
+     "note": "Venice, 22 Oct 1522, ff. 139r-141r: England's detention of Venetian goods, the French ambassador's threats, Geronimo Adorno's plan, Rhodes. No decipherment imaged. Read in part with Tomokiyo's key unchanged, 702 of 1,203 words sure (58.4%), 73.1% with probable words (Brice Dudout; second reading of ff. 139r-139v by Fable, Anthropic API, probable at most). Transcriptions attached; the cleaned reading is not queued yet because dudout/R9640_text_es.md predates the second reading. 20 Dec 2026: R9643 (23 Oct) is its duplicate; suggest a link.",
      "reading": null,
      "reading_not_needed": true,
      "sent": false,
@@ -3240,6 +3259,189 @@
       "start_year": 1522,
       "start_month": 10,
       "start_day": 22
+     }
+    },
+    "R9621": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Decrypted",
+     "note": "20 Dec 2026: the record's single image carries the decipherment of the time under the six cipher lines of f. 56r (the record's 'Inline Cleartext' is that decipherment, not only a clear close). Alonso Sánchez to the Grand Chancellor, Venice, 19 July 1522 (clear date). Read from the decipherment and checked word for word against the cipher with Tomokiyo's key (credit his key; he printed the reading in 2025).",
+     "reading": [
+      {
+       "file": "targets/sanchez1522/R9621_reading.md"
+      }
+     ],
+     "transcription": [
+      "targets/sanchez1522/R9621_decifrado_f56r.txt",
+      "targets/sanchez1522/R9621_cipher.txt"
+     ],
+     "sent": false,
+     "fields": {
+      "sender": "Alonso Sánchez",
+      "recipient": "Mercurino di Gattinara (Grand Chancellor)",
+      "start_year": 1522,
+      "start_month": 7,
+      "start_day": 19
+     }
+    },
+    "R9637": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Non-decrypted",
+     "note": "20 Dec 2026: clear date at the foot 'en venecia a xij de octubre 1522' and note 'es treslado de otra' (a copy). One page of cipher, transcribed here sign by sign and decoded with Tomokiyo's key (decoded, not read); offered as a transcription only. Later on 20 Dec 2026: it is a copy of R9636's postscript of 3 Oct (f. 70v.09-23); suggest a link to R9636.",
+     "reading": null,
+     "reading_not_needed": true,
+     "transcription": [
+      "targets/sanchez1522/R9637_signs.txt"
+     ],
+     "sent": false,
+     "fields": {
+      "start_year": 1522,
+      "start_month": 10,
+      "start_day": 12
+     }
+    },
+    "R9655": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Partially decrypted",
+     "note": "20 Dec 2026: Alonso Sánchez to Charles V, Venice, 13 Nov 1522 (clear date 'en venecia a xiij de nobienbre 1522'; clear note 'es treslado de otra'). It is the copy of the cipher postscript of 13 Nov that closes R9651 (f. 278r-v), whose clear opening gives the sentence 'al duq de Sessa el qual me escrive' (the rest in cipher). Transcribed sign by sign and read in part with Tomokiyo's key (credit his key) plus tac = escrive: 91 of 146 cipher words sure (62.3%, recounted 20 Dec 2026). The Pope to change the nuncio at Venice and send one Albergate, formerly in Spain for Pope Leo (CSP Spain 2 no. 500); the French party saying the French will be in Italy before Christmas. Suggest a link to R9651 (same text).",
+     "reading": [
+      {
+       "file": "targets/sanchez1522/R9655_reading.txt"
+      }
+     ],
+     "transcription": [
+      "targets/sanchez1522/R9655_signs.txt"
+     ],
+     "sent": false,
+     "fields": {
+      "sender": "Alonso Sánchez",
+      "recipient": "Charles V",
+      "start_year": 1522,
+      "start_month": 11,
+      "start_day": 13
+     }
+    },
+    "R9643": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Non-decrypted",
+     "note": "20 Dec 2026: Alonso Sánchez to Charles V, Venice, 23 Oct 1522 (clear date 'en venecia a xxiij de otubre de dxxij'), clear postscript 'Somos a xxviij del dicho y es treslado de otra embiada por via de genoua'; CSP Spain 2 no. 491. The duplicate of R9640 (22 Oct): suggest a link. Transcribed sign by sign (AI, not checked by a person) and decoded with Tomokiyo's key (credit his key); 59.3% of words sure, decoded, not read; offered as transcription and decode only.",
+     "reading": null,
+     "transcription": [
+      "targets/sanchez1522/R9643_signs.txt",
+      "targets/sanchez1522/R9643_clear.txt"
+     ],
+     "sent": false,
+     "fields": {
+      "sender": "Alonso Sánchez",
+      "recipient": "Charles V",
+      "start_year": 1522,
+      "start_month": 10,
+      "start_day": 23
+     },
+     "reading_not_needed": true
+    },
+    "R9636": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Partially decrypted",
+     "note": "20 Dec 2026: Alonso Sánchez to Charles V, Venice, 30 Sept 1522 (copy of the letter sent by Genoa, ff. 68r-69r) continued 3 Oct (ff. 69v-70v); CSP Spain 2 no. 482. Transcribed sign by sign (AI) and read in part with Tomokiyo's key (credit his key): 754 of 1,193 cipher words sure (63.2%). R9637 is a copy of its postscript of 3 Oct (f. 70v): suggest a link.",
+     "reading": [
+      {
+       "file": "targets/sanchez1522/R9636_reading.txt"
+      }
+     ],
+     "transcription": [
+      "targets/sanchez1522/R9636_signs.txt",
+      "targets/sanchez1522/R9636_clear.txt"
+     ],
+     "sent": false,
+     "fields": {
+      "sender": "Alonso Sánchez",
+      "recipient": "Charles V",
+      "start_year": 1522,
+      "start_month": 9,
+      "start_day": 30
+     }
+    },
+    "R9639": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Partially decrypted",
+     "note": "20 Dec 2026: Alonso Sánchez to Charles V, Venice, 15 Oct 1522 (clear date 'a xv de octubre de .D. xxij'); CSP Spain 2 no. 488 (no. 489 is its cipher duplicate, A.26 f. 116). Transcribed sign by sign (AI) and read in part with Tomokiyo's key (credit his key): 1,349 of 2,227 cipher words sure (60.6%).",
+     "reading": [
+      {
+       "file": "targets/sanchez1522/R9639_reading.txt"
+      }
+     ],
+     "transcription": [
+      "targets/sanchez1522/R9639_signs.txt",
+      "targets/sanchez1522/R9639_clear.txt"
+     ],
+     "sent": false,
+     "fields": {
+      "sender": "Alonso Sánchez",
+      "recipient": "Charles V",
+      "start_year": 1522,
+      "start_month": 10,
+      "start_day": 15
+     }
+    },
+    "R9638": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Partially decrypted",
+     "note": "20 Dec 2026: two letters of Alonso Sánchez to Charles V, Venice, 11 Oct 1522: one in clear (ff. 105r-105v) and one in cipher (ff. 107r-108r, clear postscript 'Somos a xv? del dicho y es treslado de otra'); DECODE's folio range 104-108; CSP Spain 2 no. 487. The cipher letter transcribed sign by sign (AI) and decoded with Tomokiyo's key (credit his key), 441 of 722 cipher words sure (61.1%); decoded, not yet a connected reading.",
+     "reading": [
+      {
+       "file": "targets/sanchez1522/R9638_reading.txt"
+      }
+     ],
+     "transcription": [
+      "targets/sanchez1522/R9638_signs.txt",
+      "targets/sanchez1522/R9638_clear.txt"
+     ],
+     "sent": false,
+     "fields": {
+      "sender": "Alonso Sánchez",
+      "recipient": "Charles V",
+      "start_year": 1522,
+      "start_month": 10,
+      "start_day": 11
+     }
+    },
+    "R9633": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Non-decrypted",
+     "note": "20 Dec 2026: Alonso Sánchez to Charles V, Venice, 1522, ff. 4r-7v; clear postscripts 'somos a iiij del dicho y esta es treslado de otras embiadas por genova y por inglaterra' and 'Cerrada a v del dicho' (month not named; the content suggests early September 1522, not checked). Not in CSP Spain 2. Transcribed sign by sign (AI) and decoded with Tomokiyo's key (credit his key) (58.8% of words sure, decoded, not read); offered as transcription and decode only.",
+     "reading": null,
+     "transcription": [
+      "targets/sanchez1522/R9633_signs.txt",
+      "targets/sanchez1522/R9633_clear.txt"
+     ],
+     "sent": false,
+     "fields": {
+      "sender": "Alonso Sánchez",
+      "recipient": "Charles V",
+      "start_year": 1522
+     },
+     "reading_not_needed": true
+    },
+    "R9651": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Partially decrypted",
+     "note": "20 Dec 2026: Alonso Sánchez to Charles V, Venice, letter of 8 Nov 1522 (clear date 'en venecia a viij de nouiembre de D xxij', ff. 276r-278r) with a cipher postscript of 13 Nov (f. 278r-v) of which R9655 is the copy (suggest a link); CSP Spain 2 no. 500. The 8 Nov letter transcribed sign by sign (AI) and read in part with Tomokiyo's key (credit his key): 685 of 1,099 cipher words sure (62.3%); the postscript is read with R9655.",
+     "reading": [
+      {
+       "file": "targets/sanchez1522/R9651_8nov_reading.txt"
+      }
+     ],
+     "transcription": [
+      "targets/sanchez1522/R9651_signs.txt",
+      "targets/sanchez1522/R9651_clear.txt"
+     ],
+     "sent": false,
+     "fields": {
+      "sender": "Alonso Sánchez",
+      "recipient": "Charles V",
+      "start_year": 1522,
+      "start_month": 11,
+      "start_day": 8
      }
     }
    }
@@ -9581,7 +9783,7 @@
       "targets/harley1582r8505/final/f4.txt",
       "targets/harley1582r8505/signs.md"
      ],
-     "note": "Identified and deciphered 22 Sept 2026. The document is the French political memoir 'L'Estat du Roy de Navarre & de son party en France' (heading on f. 263r), by Philippe Duplessis-Mornay, sent to Sir Francis Walsingham in May 1583; the language is French, not 'English?'. Both pieces on these leaves are printed in Mémoires et correspondance de Duplessis-Mornay, vol. II (Paris 1824): ff. 263r-264r are no. XLIX, 'Estat du roy de Navarre et de son parti en France, envoyé audict sieur de Valsingham, en mai 1583' (pp. 241-257), and f. 264v is part of no. XLVIII, the 'Discours envoyé à M. de Valsingham ... pour induire la royne Elizabeth à embrasser l'union du roy de Navarre et des princes protestans d'Allemaigne' (pp. 235-241); identified by syberfisherman (GitHub), cyphersolver issue #2701, 18 Dec 2026, after the key was recovered. The cipher is a homophonic alphabet of about fifty graphic signs, broken here from the ciphertext alone: the key is attached. Its unusual feature is that the letter m is written as a group of two, three or four dots, which earlier readings took for punctuation. 95.1% of the deciphered text reads as French; the print fixes the nomenclator: 81 = the king (Henri III), 21 = Monseigneur (Anjou), 51 = the king of Navarre, 72 = France, 99 = the Low Countries, 36 = the king of Spain, 57 = England; 721 is the letter e + 21 and 26 a misreading of 36; 6 ('[6] doit remedier', a clause the print omits) is probably the Queen. R8010 is a duplicate record of the same leaves. Note also that R8501 (Harley 1582 ff. 71-72) carries its own contemporary decipherment on f. 72r.",
+     "note": "Identified and deciphered 22 Sept 2026. The document is the French political memoir 'L'Estat du Roy de Navarre & de son party en France' (heading on f. 263r), by Philippe Duplessis-Mornay, sent to Sir Francis Walsingham in May 1583; the language is French, not 'English?'. Both pieces on these leaves are printed in Mémoires et correspondance de Duplessis-Mornay, vol. II (Paris 1824): ff. 263r-264r are no. XLIX, 'Estat du roy de Navarre et de son parti en France, envoyé audict sieur de Valsingham, en mai 1583' (pp. 241-257), and f. 264v is part of no. XLVIII, the 'Discours envoyé à M. de Valsingham ... pour induire la royne Elizabeth à embrasser l'union du roy de Navarre et des princes protestans d'Allemaigne' (pp. 235-241); identified by syberfisherman (GitHub), cyphersolver issue #2701, 18 Dec 2026, after the key was recovered. The cipher is a homophonic alphabet of about fifty graphic signs, broken here from the ciphertext alone: the key is attached. Its unusual feature is that the letter m is written as a group of two, three or four dots, which earlier readings took for punctuation. 95.1% of the deciphered text reads as French; the print fixes the nomenclator: 81 = the king (Henri III), 21 = Monseigneur (Anjou), 51 = the king of Navarre, 72 = France, 99 = the Low Countries, 36 = the king of Spain, 57 = England; 721 is the letter e + 21 and 26 a misreading of 36; 6 ('[6] doit remedier', a clause the print omits) is probably the Queen. R8010 is a duplicate record of the same leaves. Note also that R8501 (Harley 1582 ff. 71-72) carries its own contemporary decipherment on f. 72r. Update 20 Dec 2026: the cipher passages of ff. 264r-264v were re-read sign by sign on the R8010 images against the 1824 print; about 590 of 663 cipher words now read (630 with about 40 words whose look-alike sign only the print settles). Three key values were corrected: the sign transcribed F is x (not t), a sign formerly filed with G (a c-curve on a tall hooked ascender) is h, and the long-stemmed cross bx is c; the amended key is targets/harley1582r8505/print_reread/key_print.json. The re-transcription of ff. 264r-264v builds on Brice Dudout's (29 Oct 2026); its sign corrections are in targets/harley1582r8505/print_reread/corrections_264.tsv and are not to be sent until he agrees to his transcription going to DECODE.",
      "sent": false
     }
    }
@@ -14591,19 +14793,25 @@
    }
   },
   "soria1527": {
-   "writeup": null,
+   "writeup": "https://cyphersolver.com/soria1527.html",
    "key": {
-    "decode": "no key record; read at the time (decipherment f. 34r on the same record); cipher = Soria key B (soria1523)",
-    "lang": "ES"
+    "file": "targets/soria1523/keyB.md",
+    "file2": "targets/soria1527/keyB_R9487.md",
+    "lang": "ES",
+    "how": "Soria's key B (rebuilt in soria1523 from R9844 and its court decipherment; the same key is printed as Soria's Cipher 2 with the Emperor in Galende Díaz, Hispania 52/181 (1992), pp. 499-504, per Tomokiyo's Cryptiana, not seen here), with code values of this letter from its own contemporary decipherment (f. 34r)"
    },
    "cite": "RAH Salazar 9/17 f. 34r (contemporary decipherment)",
    "fields": {},
    "records": {
     "R9487": {
      "decode_status": "Non-decrypted",
-     "proposed": "Decrypted",
-     "note": "Date is 13 Dec 1527, not 1517: docket f. 34r 'xiij de deziembre [1]527'; content (Genoa lost, Clement VII gone to Orvieto, Antonio de Leyva at Milan, Bourbon's jewels pawned at Genoa). Image 4 right (f. 34r) is the contemporary decipherment 'Claro' A, B, C of the cipher passages; torn in B and C.",
-     "reading": null,
+     "proposed": "Partially decrypted",
+     "note": "Date is 13 Dec 1527, not 1517: docket f. 34r 'xiij de deziembre [1]527'; content (Genoa lost, Clement VII gone to Orvieto, Antonio de Leyva at Milan, Bourbon's jewels pawned at Genoa). Image 4 right (f. 34r) is the contemporary decipherment 'Claro' A, B, C, torn in B and C. B and C deciphered from the cipher of ff. 31v and 33r with Soria's key B (rebuilt from DECODE R9844 and extended from the key-B letters R9491, the post data of R9492, R9494 (checked against R9495), R9497 and R9498; R9488-R9490 and the bodies of R9492-R9493 are key A; the key is printed as Soria's Cipher 2 in Galende Díaz 1992, per Tomokiyo, not seen): 136 of 169 words; with the decipherment's words 246 of 282 cipher words read; eleven code groups open; the start of C (foot of f. 31v) torn and faded.",
+     "reading": [
+      {
+       "file": "targets/soria1527/R9487_reading.md"
+      }
+     ],
      "sent": false,
      "fields": {
       "start_year": "1527",
@@ -14612,7 +14820,10 @@
       "sender": "Lope de Soria",
       "receiver": "Charles V",
       "plaintext_lang": "Spanish"
-     }
+     },
+     "transcription": [
+      "targets/soria1527/R9487_cipher_signs.txt"
+     ]
     }
    }
   },
@@ -15336,7 +15547,7 @@
    "skip": "Not on DECODE: the ALS (NHi Jay Papers EJ 598), draft (NHi R. R. Livingston Papers) and Jay's Thomson code (NNC) have no DECODE records; nothing to correct. Candidate for a new record (Livingston-Jay 1781, Thomson code, lost Palfrey copy) if DECODE adds American Revolutionary material."
   },
   "joao1642": {
-   "skip": "Not on DECODE: ANTT Manuscritos da Livraria 1017 has no DECODE record; nothing to correct or add there."
+   "skip": "Not on DECODE: ANTT Manuscritos da Livraria 1017 has no DECODE record; nothing to correct or add there (rechecked 20 Dec 2026 with the strict recount; a new record would need the owner's upload)."
   },
   "deboli1789": {
    "skip": "Not on DECODE: the Deboli cipher despatches (AGAD Zbiór Popielów 17) and their clear texts (Zbiór Popielów 419, 417) have no DECODE record (list dump searched 26-27 Oct 2026); nothing to correct. A new record would need the owner's upload."
@@ -15573,7 +15784,7 @@
     "R7904": {
      "decode_status": "Non-decrypted",
      "proposed": "Partially decrypted",
-     "note": "Filippo Maria Visconti, Duke of Milan, to Francesco Sforza, Milan, 25 Nov 1446 (BnF italien 1583 f. 130). Deciphered with the Duke's key R5323: 88% of non-null signs. Image P2 is the verso, with the docket \"Mediolani die vigesimo quinto novembris\". The contemporary translation is BnF ital. 1583 f. 131 (not on DECODE).",
+     "note": "Filippo Maria Visconti, Duke of Milan, to Francesco Sforza, Milan, 25 Nov 1446 (BnF italien 1583 f. 130). Deciphered with the Duke's key R5323: 86.5% of non-null signs by the strict count of 20 Dec 2026. Image P2 is the verso, with the docket \"Mediolani die vigesimo quinto novembris\". The contemporary translation is BnF ital. 1583 f. 131 (not on DECODE).",
      "reading": [
       {
        "file": "decode_updates/decryptions/R7904.txt"
@@ -15592,10 +15803,21 @@
      ],
      "sent": false
     },
+    "R7909": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Partially decrypted",
+     "note": "Filippo Maria Visconti, Duke of Milan, to Francesco Sforza, Milan, 1 Dec 1446 (BnF italien 1583 f. 145; mount number \"(59.)\" on the slip). Deciphered with the Duke's key R5323 (also R1857 image 17): 840 of 925 non-null signs (90.8%), set against the 19th-century copy in BnF italien 1597 (Gallica btv1b10037396j, canvas 160), which was made by deciphering this slip. Gasparo degli Ubaldini's visit; the Duke cannot hold out through the winter; he asks for the Folignato to be sent; help from beyond the mountains offered at a price.",
+     "reading": [
+      {
+       "file": "decode_updates/decryptions/R7909.txt"
+      }
+     ],
+     "sent": false
+    },
     "R7914": {
      "decode_status": "Non-decrypted",
      "proposed": "Partially decrypted",
-     "note": "Filippo Maria Visconti, Duke of Milan, to Francesco Sforza, Milan, 12 Dec 1446 (BnF italien 1583 f. 154). Deciphered with the Duke's key R5323: 80% of non-null signs. The letter starts on image P2 (recto, with the folio number) and ends on P1 (verso).",
+     "note": "Filippo Maria Visconti, Duke of Milan, to Francesco Sforza, Milan, 12 Dec 1446 (BnF italien 1583 f. 154). Deciphered with the Duke's key R5323: 78.3% of non-null signs by the strict count of 20 Dec 2026. The letter starts on image P2 (recto, with the folio number) and ends on P1 (verso).",
      "reading": [
       {
        "file": "decode_updates/decryptions/R7914.txt"
@@ -15606,7 +15828,7 @@
     "R7915": {
      "decode_status": "Non-decrypted",
      "proposed": "Partially decrypted",
-     "note": "Filippo Maria Visconti, Duke of Milan, to Francesco Sforza, Cusago, 31 Dec 1446 (BnF italien 1583 f. 158). Deciphered with the Duke's key R5323: 89% of non-null signs; the mission to France, the Duke of Savoy, the Dauphin and Asti.",
+     "note": "Filippo Maria Visconti, Duke of Milan, to Francesco Sforza, Cusago, 31 Dec 1446 (BnF italien 1583 f. 158). Deciphered with the Duke's key R5323: 88.2% of non-null signs by the strict count of 20 Dec 2026; the mission to France, the Duke of Savoy, the Dauphin and Asti.",
      "reading": [
       {
        "file": "decode_updates/decryptions/R7915.txt"
@@ -18355,7 +18577,8 @@
      "shelfmark": "HHStA Wien, Reichskanzlei, Maximiliana 34-1-41 (AIS ID 4661947), fol. 106-111",
      "what": "Alberto Pio da Carpi (Rome) to Maximilian I, 31 Aug 1515, Latin, with a homophonic symbol cipher on fol. 106r l. 9 to fol. 106v l. 13 and no decipherment of the time (a later pencil covers 106r ll. 9-10). Not on DECODE (lead 886: five sibling letters of 1513-1515 carry glosses of the time, 29-2-50, 29-2-57, 29-2-94, 29-3-9, 33-2-3, all in the same series). Read in part with the key above: 271 of 295 words (0.919); reading targets/carpi1515/reading/reading_carpi1515.md, translation targets/carpi1515/translation/34-1-41.md, transcription targets/carpi1515/transcription/106r_settled.tsv and 106v_settled.tsv. Suggested as a new DECODE record, with the five sibling letters as records of their own (the glosses are the source of the key)."
     }
-   ]
+   ],
+   "skip": "Not a DECODE target: HHStA RK Maximiliana 34-1-41 came from upstream lead 886 (Archivinformationssystem), and DECODE has no record of Alberto Pio or of the Maximiliana series (searched for Carpi, Pio, Alberto and Maximilian, 19 Dec 2026), so there is no record whose status or metadata this work could correct. The transcription, key and partial reading are in the target folder if DECODE wants them."
   },
   "beylon1769": {
    "skip": "No DECODE record exists for Uppsala UB, Gustavianska F 525 (searched Beylon, Gustavianska on 6 Dec 2026, vetting of lead 3997), so there is no status, language or metadata to correct. The F 474 key volume has DECODE records R5156-R5168 that were not seen; if they exist they should be linked to the two tables here (key_f474_image24.tsv, key_f474_image18.tsv). A new record for the five letters with the transcriptions and readings could be offered if DECODE takes new records. HOLD: contributed transcriptions, keys and readings (Harumi-Matsuba, issue #1342; corrections Gustav Fagerlind, PR #3325), do not send until both contributors agree."
@@ -18370,7 +18593,28 @@
    "skip": "No DECODE record for Uppsala Waller Ms it-01133 (catalogue vetting searched DECODE for Rossetto, Ruggieri, Waller and Ferrara, 0 matching records); nothing on DECODE to correct. A record, if one is opened, would take targets/ruggieri1543/key.tsv, transcription_v1.txt and reading_cipher_it.md."
   },
   "flemming1716": {
-   "skip": "Dresden (Loc. 695) letters in no DECODE record; Flemming keys 7854-7856 not compared (images need a DECODE login this session lacks)"
+   "writeup": null,
+   "key": {
+    "file": "targets/flemming1716/key/key_v2.tsv",
+    "lang": "fr",
+    "how": "the 1925 key slip filed in Loc. 00695/03 (Dr. Feldman), its second alphabet completed and extended here (key v1, 5 Dec 2026; key v2, 19 Dec 2026); not one of the DECODE keys 7854-7856"
+   },
+   "cite": null,
+   "fields": {},
+   "records": {
+    "R7854": {
+     "decode_status": "N/A",
+     "proposed": "N/A",
+     "note": "Key, not a cipher letter. The address on the sheet (image I35500) reads \"a Mons. Samuel Ludolff, Secretaire de l'Envoié de Loß à Copenhague\": the receiver's first name is Samuel, not Daniel, and the envoy is Loss at Copenhagen, which fits the Copenhagen letters of Count Loss of Aug-Sept 1716 in Loc. 00695/03-04. Compared on 19 Dec 2026 with the key of the Flemming-Manteuffel-Loss cipher letters of 1716 (Loc. 00695/03-04): a different table (A 30/28, B 29/19 here; 11-15 a there).",
+     "reading": null,
+     "reading_not_needed": true,
+     "sent": false,
+     "fields": {
+      "receiver": "Samuel Ludolff, secretary of the Saxon envoy Loss in Copenhagen (address on the sheet)"
+     }
+    }
+   },
+   "note": "The 1716 cipher letters of Flemming, Manteuffel and Count Loss in HStA Dresden, Loc. 00695/03-04, are in no DECODE record; their key (the 1925 slip in the volume plus this project's extension) is not 7854, 7855 or 7856, which were opened and compared on 19 Dec 2026. 7855 and 7856 need no edit from this work."
   },
   "grana1650": {
    "skip": "Not a DECODE target: the 5 Dec 2026 vetting searched DECODE for Grana and for Infantado 1650 and found no record, and the profile has no R-number, so there is no DECODE record whose status, metadata or sibling links this work could correct; nothing to send."
@@ -18379,7 +18623,7 @@
    "skip": "Not a DECODE target: the record comes from the PARES hit list (lead 2707) and the profile has no R-number, so there is no DECODE record whose status, metadata or sibling links this work could correct; no DECODE search was made for this unit in this session, so a record, if one exists, was not looked for. Nothing to send."
   },
   "aerssens1607": {
-   "skip": "No DECODE record is named in the notes or the profile for BnF Français 15952 views 112-118 (DECODE was not checked for this shelfmark, NOTES 'Prior art'), so whether a record exists to correct is not known; both letters were read from the images on Gallica. A record, if one is found, would take targets/aerssens1607/key.tsv, the transcriptions and the readings, with the clerk's gloss of 1607 named as the earlier decipherment."
+   "skip": "No DECODE record is named in the notes or the profile for BnF Français 15952 views 112-118 (DECODE was not checked for this shelfmark, NOTES 'Prior art'), so whether a record exists to correct is not known; both letters were read from the images on Gallica. A record, if one is found, would take targets/aerssens1607/key.tsv, the transcriptions and the readings, with the clerk's gloss of 1607 named as the earlier decipherment. Key extended 20 Dec 2026 (137 entries: rare codes settled from the gloss and the order of the nomenclator, after the held-out test); reading 1,154 of 1,285 cipher words sure (strict count)."
   },
   "bourdeaux1808": {
    "skip": "No DECODE record is named in the notes or the profile for NA 2.01.08 inv. 319 (the scans came from the Nationaal Archief inventory; DECODE was not searched), so there is no status or metadata to correct. The relation to R1941 (Spaen, 1808) is unchecked in the notes. A record, if one exists, would take targets/bourdeaux1808/key.tsv and the transcriptions, with the clear copies bound after the cipher letters named as the plaintext."
@@ -19962,9 +20206,29 @@
    "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
   },
   "cotta1453": {
-   "writeup": null,
+   "writeup": "https://cyphersolver.com/cotta1453.html",
    "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: in progress. Read in part (method: read after matching with key from external sources). Not yet checked against Lydia Cerioni's edition of Sforza keys (1970) or the printed Sforza correspondence; a printed text of the slip is therefore not ... DECODE records named in the target files: R2853, R5437, R5443, R5444, R5467, R5495, R5496, R5497, R5498, R5499, R5507, R9784 (not checked here record by record). Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
-   "hold": "HOLD: contributed work (Andrew Beling, Jakub Frąckiewicz; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+   "hold": "HOLD: contributed work (Andrew Beling, Jakub Frąckiewicz; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go.",
+   "key": {
+    "file": "targets/cotta1453/key_albertoni97_f48r.tsv",
+    "lang": "IT",
+    "how": "Pietro Cotta's key of 8 March 1453 in the Milanese chancery's key register (Cremona, Biblioteca Statale, ms. Albertoni 97 f. 48r; DECODE R2853 p. 61 and R9784), matched to the slip by its heading 'per zifra petri cotte'; transcribed from the DECODE image and tested blind with a time-stamped frozen protocol"
+   },
+   "cite": null,
+   "fields": {
+    "author": "Pietro Cotta (heading 'per zifra petri cotte' and 'me Pietro' in the cipher)",
+    "plaintext_lang": "Italian",
+    "date": "undated; after 8 March 1453 (the date of the key)"
+   },
+   "records": {
+    "R5495": {
+     "decode_status": "N/A",
+     "proposed": "Partially decrypted",
+     "note": "Cipher enclosure of Pietro Cotta, read with his key of 8 March 1453 (Cremona, Albertoni 97 f. 48r): 57 of 62 cipher words are the key's output, 5 carry a marked emendation. Ser Leonardo asked Cotta to have the Illustrious Lord the Doge (of Genoa, inferred) send him to Your Lordship; Cotta declined. Ends in clear 'data ut in litteris'. Sibling slips of the same hand and key: R5496-R5499, R5507; Cotta's letters with the same key: R5437, R5443, R5444, R5467.",
+     "reading": "decode_updates/decryptions/R5495.txt",
+     "sent": false
+    }
+   }
   },
   "escudero1891": {
    "writeup": null,
@@ -20651,6 +20915,97 @@
   },
   "oxenstierna1635": {
    "skip": "No DECODE record is named in the notes for R0001378, fols. 57r-57c; the live site was not searched. HOLD: contributed transcriptions, key and readings (Viktor Kvant, PR #3130), do not send until the contributor agrees."
+  },
+  "heidelberg597": {
+   "writeup": "https://cyphersolver.com/heidelberg597.html",
+   "key": {
+    "file": "targets/heidelberg597/texts/key.md",
+    "lang": "DE",
+    "how": "The compiler's own alphabet (f. 1r), deciphered by Wattenbach in 1869, with values settled in running text; second alphabet from Wattenbach's plaintext of f. 6v; third from Wattenbach and the 2014 Heidelberg catalogue."
+   },
+   "cite": "Wilhelm Wattenbach, \"Alchymey teuczsch\", Anzeiger für Kunde der deutschen Vorzeit NF 16 (1869), cols. 264-268; Kalning, Miller, Zimmermann, Die Codices Palatini germanici (Cod. Pal. germ. 496-670), 2014, pp. 257-260.",
+   "fields": {
+    "cipher_types": "simple substitution, three alphabets",
+    "symbol_sets": "graphic signs",
+    "plaintext_lang": "German",
+    "cleartext_lang": "German",
+    "date": "1426 (begun; f. 9r)"
+   },
+   "records": {
+    "R2876": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Decrypted",
+     "note": "The ciphers were broken by Wattenbach in 1869. Connected passages in full; the single enciphered words of the other recipe leaves are listed by line in our repository. 1,013 enciphered words, 2 open and 8 with a letter supplied or doubtful.",
+     "reading": [
+      {
+       "file": "targets/heidelberg597/texts/cpg597_decryption.md"
+      },
+      {
+       "file": "targets/heidelberg597/texts/cpg597_recipe_cipher.md"
+      }
+     ],
+     "sent": false
+    }
+   }
+  },
+  "sanguszko1771": {
+   "writeup": "https://cyphersolver.com/sanguszko1771.html",
+   "key": {
+    "file": "targets/sanguszko1771/key/key_v2.json",
+    "lang": "pl",
+    "how": "rebuilt by aligning the signs with the decipherment written above every cipher line at the time; built on lines 1-7, frozen and time-stamped (RFC 3161), it reproduced lines 8-13 (letter agreement 0.881 against at most 0.276 for permuted keys); v2 of 19 Dec 2026 splits off signs for g, a and ż after an image re-check"
+   },
+   "cite": null,
+   "fields": {
+    "cipher_types": "simple substitution of letters by about 30 numeral-like and geometric signs (some letters with two or three signs), no word division; Polish and French",
+    "symbol_sets": "Graphic signs",
+    "plaintext_lang": "Polish, French",
+    "date": "4 November ('4 9bra'), year not written: 1768-1771 from the names Repnin and Saldern and the clear text's 'news of the war'",
+    "pages": "img33987 (f. 153): clear Polish, 13 cipher lines each with a decipherment of the time written above, clear Polish; img33988 (f. 155): clear Polish, right half blank"
+   },
+   "records": {
+    "R7523": {
+     "decode_status": "N/A (DECODE record; cipher type unknown, no key or decryption file)",
+     "proposed": "Partially decrypted",
+     "note": "The 13 cipher lines carry a decipherment of the time between the lines; the key was rebuilt from it here and the cipher re-read sign by sign: 98 of 104 cipher words. Józef Sanguszko asks how his journey abroad should be arranged with the elders, names a place near the border (Wro:, Gdańsk, Królewiec), says Zamoyski should be consulted, has no word of Repnin and awaits Saldern. Open: four words with a sign seen once, one under a blot, the last mark.",
+     "reading": "decode_updates/decryptions/R7523.txt",
+     "sent": false,
+     "transcription": [
+      "targets/sanguszko1771/transcription/R7523_settled_v2.txt"
+     ]
+    }
+   }
+  },
+  "philip1556": {
+   "skip": "no DECODE record known (AGS Estado leg. 513 docs. 20-23, lead 4733 carries no DECODE id; the vetting of 7 Dec 2026 found no record or reading of the panel in DECODE); nothing to correct"
+  },
+  "windischgraetz1721": {
+   "writeup": "https://cyphersolver.com/windischgraetz1721.html",
+   "key": {
+    "decode": "R5029",
+    "how": "Jakub Mírka's reconstructed key (xlsx on R5029, 2023), applied unchanged; four codes from interlinear glosses in R5025-R5028"
+   },
+   "cite": "Jakub Mírka, key reconstruction (xlsx) on DECODE R5025-R5029, 19 June 2023",
+   "fields": {},
+   "records": {
+    "R5029": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Partially decrypted",
+     "note": "Leopold Viktorin to Ernst Friedrich von Windischgrätz, Brussels, 18 Nov 1721 (DECODE's direction is right: the writer is the envoy who made the Spanish accession with Beretti Landi at The Hague, and Ernst Friedrich's R5028 of 3 Dec 1721 answers this letter). Read in part with Mírka's key: every letter-spelled passage gives German; by cipher words 51 of 80 read. Clear text transcribed in full. Additions to the key from glosses in the sibling letters: 78 = Compagnie (R5026 p.4 '85 191 78 85 152' glossed 'der Ostend. Compagnie dem Kayser', so 191 = Ostendisch alone), 103 = (Prinz) Eugen (R5028 p.1 'P.E.', R5026 p.5 'Eug.'; the key's '[Emp...?]'), 99 = Engländer (confirmed), 167 = Graf Miosch (R5025 p.3; the key's '[Micosch?]'). Open: 101, 102, 111, 130, 131, 139, 146, 149, 151, 164, 168, 172, 181, 182, 204, 205 (probably Rialp, from R5028's clear text), 206, 209, 225.",
+     "reading": [
+      {
+       "file": "targets/windischgraetz1721/R5029_reading.md"
+      },
+      {
+       "file": "targets/windischgraetz1721/R5029_transcription.txt"
+      }
+     ],
+     "sent": false
+    }
+   }
+  },
+  "puente1832": {
+   "skip": "Not a DECODE record: CEHM-Carso I-2.5.340.1 has no DECODE or HCPortal record (searched 9 Nov 2026, known.py); nothing to correct. A new DECODE record with the 20 Dec 2026 reading (131 of 133 enciphered words) could be proposed when records can be added."
   }
  }
 }

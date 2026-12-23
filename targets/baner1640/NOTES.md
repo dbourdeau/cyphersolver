@@ -1,7 +1,6 @@
-# Banér to Stålhandske, Hof, 29 December 1640 (intercepted copy, Kircher correspondence APUG 568 f. 239) — NOTES
-
-**Status: read in part — 246 of 275 cipher tokens (89.5%) inside words read as sense, measured (`python measure_sense.py`),
-5 Oct 2026** (was 246/274 by `decode.py`, which also counted a stray 'n' after code 513). First reading of the letter; key rebuilt here (`key.json`, 73 values after later additions such as 12 = p) from context cribs. It reads: Banér
+**Status: read in part — 41 of 63 cipher words (65.1%) read, strict count by words (`python measure_words.py`), 20 Dec 2026**
+(was "246 of 275 cipher tokens (89.5%) inside words read as sense", `measure_sense.py`, 5 Oct 2026: a token count, kept
+beside the word count; it does not decide the class). First reading of the letter; key rebuilt here (`key.json`, 73 values after later additions such as 12 = p) from context cribs. It reads: Banér
 means "nach der Oberpfaltz und gegen die [442]" to march; the enemy will gather against him "und etwa auch die in
 Schlesien agirende [361] dazu ziehen"; Stålhandske is to "gute acht geben" and, when the enemy moves, follow "mit
 einer guten Fürsichtigkeit"; report "durch Espionen"; and tell Banér "wohin er seine Marche zu richten". Open: the
@@ -185,27 +184,84 @@ are unread; one word ([?er]) has no sign behind it. Only one difference had no m
 difference marked. Weakness: the key was rebuilt from this one letter, so this is a check of consistency between key,
 transcription and reading.
 
+## Strict recount, 20 Dec 2026
+
+`measure_words.py` counts the words written in cipher in `APUG568-239_reading.md` (clear words in ⟨ ⟩ out, README
+Conventions 16 Nov 2026), by words (14 Nov 2026), with only sure words read (19 Nov 2026): **63 cipher words, 41 read,
+22 holes, 0.651** (S1 0/1, S2 3/6, S3 6/7, S4 6/9, S5 14/25, S6 5/7, S7 7/8). The 5 Oct figure, 246 of 275 figures inside
+sense words (89.5%), counted figures, so the letters of words that hold a code (darau[778], gegen[773], au[772],
+ko[770]en) or lack a letter (d[i]e, Schlesie[n], [M]arche) counted as read; the 24 Oct read_share 0.846 counted holes by
+marks. Holes now: the nine code words; the five 7xx codes read as letters (each occurs once, value from context only);
+Jobs[t] [508] (one word: the t is not in the cipher and the surname is in code); [513]n (the lone n after 513 is taken
+as the code word's ending, one word, not two); the S2 name and the S5 run, each counted as one word, the least the decode
+shows (an estimate: the S5 run "[766]eise n o u i r e c h t e" is counted as two holes, [766]eise and the rest); [?er]
+[?sich] for the decrypt "e ich"; d[i]e, Schlesie[n], [M]arche; "[?] o ?" before "ein guten". The figure falls from 89.5%
+to 65.1%. The class stays read in part: every gap is blocked from outside (below), so the open-avenues tier (80%) does not
+apply, and the target is not workable.
+
 ## Remaining gaps
 
-- S2 name after "Johann" (11 tokens, read "ohrspacbuet", plus the lone n after [513]) - blocker: needs-physical-access; the figures are confirmed on the manuscript and every value is fixed by other words (12 = p since 5 Oct), so the only known copy is corrupt; the sent original or a register copy in Banér's papers (Riksarkivet) is needed and is not digitised.
-- S5 "eisen o vi rechte" (14 tokens), "o ?" before "ein guten" (2), the stray e in "sobaldt e ich" (1) - blocker: needs-physical-access; figures confirmed on the manuscript, values fixed elsewhere, so the copy is corrupt; only another witness would settle them.
-- Code words 361, 442, 464, 508, 513, 568, 767, 773, 775 (766, 770, 772, 778, 783 read as letters) - blocker: no-key-material; no key survives (none of the Banér keys on DECODE is this one), each occurs once, and context gives only the sense.
+- S2 name after "Johann" (11 figures, read "ohrspacbuet") and [513]n - blocker: needs-physical-access; the figures are confirmed on the manuscript and every value is fixed by other words (12 = p since 5 Oct), so the only known copy is corrupt; Banér's drafts (Riksarkivet, Banérska samlingen SE/RA/720066/E 3150, "Johan Banérs koncepter och brev" 1626-1640) and the letters to him S-Ö (E 3153, where Stålhandske's would be) are not digitised (no image link in the APE EAD, 20 Dec 2026). 513 has no key.
+- S5 "[766]eise n o u i r e c h t e" (14 figures), "o ?" before "ein guten" (2), the stray e read [?er] [?sich] (1) - blocker: needs-physical-access; figures confirmed on the manuscript, values fixed elsewhere, so the copy is corrupt; only another witness (the sent original or Banér's draft, E 3150) would settle them.
+- Supplied or corrected letters: Jobs[t] [508], d[i]e, Schlesie[n], [M]arche - blocker: needs-physical-access; the copy drops or miswrites one letter in each (S7 checked again 20 Dec on the page crop: no figure between 26 and 18); only another witness shows the letter.
+- Code words 361, 442, 464, 508, 513, 568, 767, 773, 775, and the letter codes 766, 770, 772, 778, 783 - blocker: no-key-material; no key survives (none of the Banér keys on DECODE is this one), each occurs once, and context gives only the sense; a value taken from context alone is a hole.
 
 ## Escalation
 
 - [x] siblings: DECODE has no record of this letter; the Riksarkivet key box II (R4103-R4329, 100+ records) scanned
-  by API and cover labels; Banér keys R4122, R4123, R4325 and R4266 opened and transcribed.
+  by API and cover labels; Banér keys R4122, R4123, R4325 and R4266 opened and transcribed. 20 Dec 2026: Riksarkivet
+  search API (data.riksarkivet.se) for Stålhandske and Banér: the Banérska samlingen (SE/RA/720066) holds Banér's drafts
+  and letters 1626-1640 (E 3150) and the letters to him (E 3151-3153); none is digitised (the APE EAD records carry no
+  image link), so a draft of this letter or a Stålhandske letter in the same key cannot be reached online. The
+  Thomas Stålhandske archive in the search results is a later family. `baner1627` (Banér 1627) is another table (2 of 40
+  shared groups agree).
 - [x] clear-pages: the letter's clear text used throughout as context (every crib comes from it); no decipherment
   on the pages posted.
 - [x] known-keys: R4122 (Horn-Banér), R4123 and R4325 (Banér 1634), R4325's third and fourth alphabets, R4266 tried
   as is and at offsets -30..+30: no fit.
 - [x] print: web search for the letter, Cipherbrain comments, EMLO, Oxenstierna's printed letters (only Banér to
-  Oxenstierna): no reading.
+  Oxenstierna): no reading. 20 Dec 2026: searches in German for the intercepted letter (Theatrum Europaeum, "Stalhansch"):
+  nothing; Banér's letter of 1 Jan 1641 from Bayreuth (Dutch extract, *Briefwisseling van Hugo Grotius* 12, bijlage 7 bij
+  no. 5048, DBNL) has him marching on Regensburg four days on, and a Nuremberg report has him feint at Amberg and cross
+  the Danube at Donaustauf on 21 January: this fits "nach der Oberpfaltz und gegen die [442]" (442 = the Danube, *die
+  Donau*, or Regensburg) but gives no code value, so 442 stays a hole.
 - [x] key-rebuild: key rebuilt from cribs by multiset annealing and word-by-word extension (above).
 - [x] retry (5 Oct 2026): unread stretches re-transcribed at 2x from the scan; S6 12 restored (12 = p); S5 candidate
   readings scored in context, none fits; sense measure written (`measure_sense.py`).
 - [x] retry: manuscript scans fetched (Museo Galileo) and every line re-read; four figures corrected; every unread
   stretch re-run with the full key and with digit-confusion emendation (`emend.py`); S1 read (Jobs[t]), S7 completed.
+- [x] retry (20 Dec 2026): strict recount (`measure_words.py`); "das" restored (period spelling, not a supplied
+  letter); the Museo Galileo server did not answer (connection timed out), so S1, S2 and S7 were re-read on the page's
+  crops (`docs/baner1640_lead.jpg`, `docs/baner1640_s7.jpg`): figures as `ct_neal.txt`.
+
+## Transcription doubts
+
+- 86 (S4, first figure) - read: 86 (e, "etwa"); checked: image (Museo Galileo scan, 22 Sept 2026), decode; Neal 66.
+- 86 (S4, in "Schl-86-sien") - read: 86; checked: image (22 Sept), decode; Neal 36.
+- 47 (S5, "g u 47 e n") - read: 47 (t, "guten"); checked: image (22 Sept), decode; Neal 57.
+- 92 (S7, "richten") - read: 92 (n); checked: image (22 Sept), decode; Neal could not read it ("9?").
+- 12 (S6, "13. 12. 32") - read: 12 (p, "Espionen"); checked: image at 2x (5 Oct 2026), decode; Neal dropped it.
+- S7 gap between 26 and 18 ("seinen [M]arche") - read: no figure; checked: image (22 Sept, page crop 20 Dec 2026), decode; the copy omits the M.
+- S2 name, 11 figures (93 88 43 ... 24 29 23 13 12 85 28 70 16 27 25) - read: as `ct_neal.txt`; checked: image at 2x (5 Oct), page crop (20 Dec), decode; figures sure, the copy corrupt.
+- S5 "eisen o vi rechte" and "o ?" (88 2) - read: as `ct_neal.txt`; checked: image at 2x (5 Oct), decode, digit-confusion search (`emend.py`); figures sure, no emendation reads.
+
+## Maintainer decisions, 20 Dec 2026
+
+- The class is decided by words, not figures: 41 of 63 (0.651) replaces 246 of 275 (0.895) as the headline; the token
+  figure is kept beside it, labelled.
+- The five 7xx codes read as letters (766 = w, 770 = m, 772 = f, 778 = f, 783 = g) are holes: each occurs once and its
+  value comes from the context of that one word; they stay in `key_codeletters.tsv` as hypotheses. `codes_open` is now
+  14 of 14.
+- "das" (decrypt) is read: it is the normal 1640 spelling of the conjunction, a spelling convention, not a supplied
+  letter; the reading's "da[ss]" (1 Dec) is undone and its header says so.
+- The lone n after 513 is taken as the ending of the code word ("[513]n", one hole), not a separate word.
+- Jobs[508] is one hole word (Jobs[t] with the surname in code), the least count.
+- The two unread runs are counted at the least number of words the decode shows (S2 name one word; S5 run two words
+  with [766]eise): an estimate. Counting the S5 run as three words would give 41 of 64 (0.641); the class is the same.
+- 442 = the Danube or Regensburg from Banér's 1 Jan 1641 letter is recorded as context, not counted.
+- Every gap has an outside blocker, so the target stays read in part (not the open-avenues tier, not workable).
+
+- `outcome.fraction_coherent` removed (it held 0.898, the token share), so the site's extent badge follows `fraction_read`, the strict word count (coordinator, 20 Dec 2026).
 
 ## DECODE update queued
 

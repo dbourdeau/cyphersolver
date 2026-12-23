@@ -281,6 +281,66 @@
    "kind": "verification",
    "what": "Read share recorded over cipher words only (README Conventions, 16 Nov 2026), from measure.py, which counts only the cipher (kind C) words of the transcriptions: 2320 (MAP CXXXVII 252) 72/121 = 0.595, 2307 (MAP LXXXIX 142) 166/209 = 0.794 (doubtful words count as read there, so both are upper bounds). Both entries had carried state read with no read_share; both are now read in part under the read bar as it stood before 16 Nov. Class already read in part, fraction_read 0.761 (signs) unchanged.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "access",
+   "what": "Image recheck and MAP sibling paging attempted: the ASF server (archiviodistatofirenze.cultura.gov.it, also cultura.gov.it) refused or timed out every connection from curl and from WebFetch; no images of 142, 252 or 170 are kept in the folder or the main checkout. No sign could be re-read and filze LXXXIX, CXXXVII and LXXII could not be paged for Jan-Mar 1478 siblings.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "verification",
+   "what": "Strict recount by words (measure_words.py): unit = plain word written in cipher, code numerals counted (only 12 read), probable/corrected/supplied words holes, doubtful words no longer read. Before: 238/330 cipher groups with doubtful words counted as read (2320 72/121, 2307 166/209), 1,253/1,647 signs (76.1%). Strict first pass: 263/394 words (2320 80/141, 2307 183/253).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference",
+    "plaintext matching"
+   ],
+   "what": "'ce' (sigma + x) taken as the writer's spelling of che, as the contemporary decipherer read the same form ({sg} x 2 +) 'che' in LXXII 170 18/1, parallel to 'cuesta' for questa: 142 3/6 ce la, 17/6 ce bisogna. +2 words (265/394).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "plaintext matching"
+   ],
+   "what": "Word-final o: in LXXII 170 the glosses read a word-final o as o in palagio 6/8, antonio 10/4 and ridono 20/2, none at conf m/h as d. Key row o$ = o added to key_refined.tsv and decode.py. Control: no word already read changes; gains à domandato (252 10/7), ò (142 5/8 'non ò potuto'), no (142 10/9 'no gl'ò potuto'). 268/394. Medial o stays d (n[o]n, PBDLA stay holes).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "hypothesis",
+   "technique": [
+    "repeat/pattern analysis",
+    "plaintext matching"
+   ],
+   "what": "Recurring group OLDP/DLDP/EDP compared with LXXII 170 11/5 'd e l o p' glossed 'del papa': 'op' = papa (abbreviation pp), 'o l' = the writer's clear abbreviation dl for del. Fits all five places (questa mattina del papa [una] bolla piombata; ... del papa à domandato a [10]; gli crede ... del papa). Not counted: one gloss read at low confidence and not re-checkable today.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "reading",
+   "what": "Decryption files draft252.txt and draft142.txt regenerated from the key (they had been written with an earlier key: DUESTA, CANDELLERIA); reading.md marks every letter the key does not give ([x]) and gives the strict figures.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "literature search",
+   "what": "Warwick 'Italian elites' index of the persons named in Lorenzo de' Medici's Lettere of 1480-1486 (later than these letters; pages Ma-Me, P): no entry for Mazzinghi, no Antonio del Palagio; web searches for Mazzinghi in Rome 1479 and for the three Florentines threatened with Castel Sant'Angelo found nothing. No crib from print.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "control",
+   "what": "Claims review of the page and coordinator decision: the 83 groups that do not decode sorted against recheck.tsv (50 legible signs that do not decode, 22 never rechecked, 8 the recheck calls clear writing, 3 with a sign that cannot be told); the ASF outage treated as temporary; the sibling MAP CXXXVII 63 (catalogue 2321, Dudout's issue #357, 47%, not validated) noted as untried. Gaps relabelled workable except the 3 illegible; NOTES Status set to in progress; the 268/394 figure unchanged. Warwick index coverage checked: Lettere of 1480-1486.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -328,24 +388,49 @@
    "sender or date identified",
    "catalogue correction"
   ],
-  "fraction_read": 0.761,
+  "fraction_read": 0.68,
   "fraction_read_method": "measured",
-  "fraction_read_source": "measure.py on t252.tsv + t142.tsv: 1,253 of 1,647 cipher signs in words that read as sense (252: 371/581, 142: 882/1,066); unread words listed in measure.py.",
+  "fraction_read_source": "measure_words.py (20 Dec 2026), strict count by words over the cipher words only: 268 of 394 cipher words read (2320: 81/141, 2307: 187/253); probable, corrected and supplied words and every code numeral but 12 are holes. Supersedes measure.py (6 Nov 2026: 1,253 of 1,647 signs, 76.1%, doubtful words counted as read).",
   "codes_open": {
    "open": 6,
    "total": 7,
-   "tokens_open": 13
+   "tokens_open": 16
   },
   "gaps": [
    {
-    "item": "92 cipher words (394 signs) that do not decode to sense, listed in measure.py UNREAD",
-    "blocker": "illegible",
-    "detail": "signs are 8-14 px at the ASF server's maximum (1272 px wide); rechecked at 5-6x (recheck.tsv) and tested against look-alike variants (variants.py); no higher-resolution image online"
+    "item": "50 legible cipher groups that do not decode under the key (signs as transcribed in recheck.tsv, e.g. t252 2/6, t142 9/10, 27/2)",
+    "blocker": "workable",
+    "detail": "key rebuild, look-alike variants beyond variants.py, the sibling MAP CXXXVII 63 (catalogue 2321) untried"
    },
    {
-    "item": "code numerals 10, 30, 40, 51, 231, 10/3 and the recurring group OLDP/DLDP/EDP",
+    "item": "22 groups that do not decode and were never rechecked against the image (t252 2/1, 2/2, 6/9, 7/1, 10/1, 10/3, 10/4, 13/1; t142 3/2, 7/4, 9/9, 15/8, 15/12, 16/5, 20/5, 21/2, 21/4, 23/14, 26/10, 29/3, 29/4, 29/10)",
+    "blocker": "workable",
+    "detail": "to recheck when the ASF image server is back; it was down on 20 Dec 2026, a temporary outage"
+   },
+   {
+    "item": "8 groups the 6 Nov recheck calls clear writing (t252 1/6, 3/5, 3/8-3/11; t142 5/4, 35/2)",
+    "blocker": "workable",
+    "detail": "needs image check; recheck calls them clear writing. Kept in the denominator until checked"
+   },
+   {
+    "item": "3 groups with a sign the recheck could not tell (t252 9/7 n n or m n, 13/3 b or 6; t142 26/7 clipped)",
+    "blocker": "illegible",
+    "detail": "signs are 8-14 px at the ASF server's maximum (1272 px wide); no higher-resolution image online"
+   },
+   {
+    "item": "22 words that decode one or two letters from a word (n[o]n, [f]acino, pigl[ia]re, Palag[i]o, G[i]unta, part[ì], Chies[a], in[f]ino, [o]rdinò, [in]dustria, dett[o]mi, certissi[mo], riputa[zio]ne, bisogn[a] ...)",
+    "blocker": "no-key-material",
+    "detail": "the signs are as transcribed at 5-6x (recheck.tsv); the sense wants a second value for o (d/o), f (s/f) or m (g/gi/m) that the LXXII 170 glosses do not give in that position; choosing it from context would be a supplied letter"
+   },
+   {
+    "item": "code numerals 10 (x9), 30 (x2), 40 (x2), 51, 231, 10/3: 16 holes",
     "blocker": "no-key-material",
     "detail": "only 12 = Zanobi is glossed in LXXII 170; the gloss over 10 reads 'Duca' plus an illegible word; none of the Medici key sheets of 1472-1494 (MAP LXXII 178-189 bis, CXIX 115-127, LXXII 172, 209-210, CXXIV 184) is this cipher (keysheets.md)"
+   },
+   {
+    "item": "the recurring group OLDP / DLDP / EDP (5 holes): 'del papa' by hypothesis",
+    "blocker": "workable",
+    "detail": "LXXII 170 11/5 glosses 'd e l o p' as 'del papa' (gloss transcribed at low confidence), which would make 'op' a code for papa and 'o l' the writer's 'dl' for del; it fits all five places but rests on one low-confidence gloss that is to be re-read when the ASF image server is back (down on 20 Dec 2026, a temporary outage; retry)"
    }
   ],
   "credits": [
@@ -366,15 +451,17 @@
     "reading": "reading.md",
     "translation": "reading.md",
     "state": "read in part",
-    "summary": "An unsigned writer in Rome, three days before Mazzinghi's letter: the Pope has sent a brief, a letter was presented to [10], and the king is so enraged that the writer fears Antonio del Palagio, Pagolo Rucellai and Lionardo di Giunta, Florentines in Rome, will be seized and put in Castel Sant'Angelo; written in haste during the Pazzi War.",
+    "summary": "An unsigned writer in Rome, three days before Mazzinghi's letter: the Pope has sent a brief, a letter reached [10], and someone (perhaps the king; only the ending -re is read) is so enraged that the writer fears Antonio del Palagio, Pagolo Rucellai and Lionardo di Giunta, Florentines in Rome, will be seized and put in Castello (Sant'Angelo, by inference); written in haste during the Pazzi War.",
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5 (session)",
      "date": "2026-11-06",
-     "note": "Sentences form in most lines; lines 2-3 and 6 have several unread words in a row; 64% of signs read."
+     "note": "Sentences form in most lines; lines 2-3, 6 and 10 have several unread words in a row; 57% of cipher words read by the strict count (20 Dec 2026)."
     },
-    "read_share": 0.595,
-    "note": "16 Nov 2026: read share over cipher words only 0.595, from measure.py: 72 of the 121 cipher words of t252.tsv read (kind C rows; the clear words are not counted). Words read with doubt (?) count as read there, so this is an upper bound. The entry carried state read with no read_share although its own measure was far under the bar. The change to read in part comes from the read bar as it stood before 16 Nov 2026, not from the cipher-words rule."
+    "read_share": 0.574,
+    "note": "20 Dec 2026: strict recount by words (measure_words.py): 81 of 141 cipher words read; 60 holes = 4 code numerals (10), 2 of the recurring group OLDP, 7 words that need a letter the key does not give (n[o]n, [f]acino, pigl[ia]re, Palag[i]o, G[i]unta, part[ì], abbiate?), 47 groups that do not decode. Was 72/121 = 0.595 by groups with doubtful words counted as read (16 Nov).",
+    "cipher_words": 141,
+    "holes": 60
    },
    {
     "doc": "2307",
@@ -384,18 +471,21 @@
     "reading": "reading.md",
     "translation": "reading.md",
     "state": "read in part",
-    "summary": "Giovanni Mazzinghi warns the Medici from Rome: a bull under lead has been published in the Chancery revoking the privileges the Church had granted, a very cruel process is being made against them, and Iacopo de' Rossi of Pistoia and another Pistoiese, Cola, are involved in a plot ('quello ordino la morte di [30]', 'ogni cosa fanno per la vostra fine'). Nine months after the Pazzi conspiracy, during the war and the interdict.",
+    "summary": "Giovanni Mazzinghi warns the Medici from Rome: a [bull?] under lead has been published in the Chancery revoking the privileges the Church had granted, from Duke Filippo to this day, a very cruel process is being made against them, and Iacopo de' Rossi of Pistoia and another Pistoiese, Cola, are involved in a plot ('quello [o]rdinò la morte di [30]', a letter off, 'ogni cosa fanno per la vostra fine'). Nine months after the Pazzi conspiracy, during the war and the interdict.",
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5 (session)",
      "date": "2026-11-06",
-     "note": "Lines 1-18 build sentences with scattered holes; lines 18-37 mix clear abbreviations and cipher and read in stretches; 83% of signs read."
+     "note": "Lines 1-18 build sentences with scattered holes; lines 18-37 mix clear abbreviations and cipher and read in stretches; 74% of cipher words read by the strict count (20 Dec 2026)."
     },
-    "read_share": 0.794,
-    "note": "16 Nov 2026: read share over cipher words only 0.794, from measure.py: 166 of the 209 cipher words of t142.tsv read (kind C rows; clear words not counted; words read with doubt count as read, an upper bound). Carried state read with no read_share. The change to read in part comes from the existing read bar, not from the cipher-words rule."
+    "read_share": 0.739,
+    "note": "20 Dec 2026: strict recount by words (measure_words.py): 187 of 253 cipher words read; 66 holes = 12 code numerals (10 x5, 30 x2, 40 x2, 51, 231, 10/3), 3 of the group DLDP/EDP, 15 words that need a letter the key does not give (Chies[a], in[f]ino, [o]rdinò, [in]dustria, dett[o]mi, certissi[mo], riputa[zio]ne ...), 36 groups that do not decode. Was 166/209 = 0.794 by groups with doubtful words counted as read (16 Nov).",
+    "cipher_words": 253,
+    "holes": 66
    }
   ],
   "key_file": "key_refined.tsv",
-  "notes": "Dated 'gennaio 1478' in Florentine style, i.e. January 1479. Key from the sibling's contemporary gloss (external plaintext); no prior reading found."
+  "notes": "Dated 'gennaio 1478' in Florentine style, i.e. January 1479. Key from the sibling's contemporary gloss (external plaintext); no prior reading found.",
+  "fraction_read_unit": "words"
  }
 }
