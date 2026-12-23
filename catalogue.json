@@ -546034,67 +546034,6 @@
    "repository": "polizeimuseum-dd"
   },
   {
-   "id": 11878,
-   "title": "Private cipher letter on a Dresden police teaching board of 1932, with the key but no decipherment",
-   "year": 1932,
-   "date": "1932",
-   "correspondents": "Not named (private persons)",
-   "place": "Unknown (board used by the Dresden police)",
-   "period": "1901-1950",
-   "shelfmark": "Dresden, Forum Polizeigeschichte Sachsen, inv. 14-20",
-   "folio_note": "Photograph or original of the letter beside the key; the writing is faint.",
-   "cls": "C",
-   "importance": 3,
-   "solvability": 4,
-   "difficulty": 2,
-   "status": "Ciphertext seen on the scan; key on the board, no decipherment there or in the record.",
-   "why": "A private message kept as a police teaching example; its text has never been given by the museum. Held: no reading is to be published without the maintainers' decision (PR #3177).",
-   "score_note": "Scored from the scan; a key application, limited by the faint writing.",
-   "verify": "Read from the full-size image (5956 x 4110) with the key; keep any living-person details out.",
-   "links": [
-    {
-     "label": "museum-digital record",
-     "href": "https://sachsen.museum-digital.de/object/10530"
-    }
-   ],
-   "access": "image",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "scored": "vetted",
-   "counted": true,
-   "language": "German",
-   "region": "Germany",
-   "source": "museum-digital search, 21 Dec 2026",
-   "vetting": {
-    "date": "2026-12-21",
-    "by": "Claude Opus 5.6 swarm, lane mss_museums",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "museum-digital Sachsen, record 10530, image opened 21 Dec 2026",
-     "extent": "One full page, about 35 short lines by eye.",
-     "cipher": "Small strokes, dots and hooks, one sign per letter with extra signs for ch, sch and st; pale on the photograph."
-    },
-    "prior_art": {
-     "decode": "DECODE harvest stored in the repository (list.json, 10,106 rows, and 2,444 detailed views) searched for Kriminal, Polizei, Dresden: 18 detailed views and 179 list rows for Dresden, those looked at being Saxon State Archive; none from this museum. The live DECODE site was not queried.",
-     "tomokiyo": "Cached copies of the Cryptiana unsolved pages searched for Kriminal, Polizei, Dresden: no entry. Other Cryptiana pages were not checked.",
-     "lasry": "Cached copy of GL.htm searched for Kriminal, Polizei, Dresden: no entry.",
-     "edition": "museum-digital record 10530 says the key is shown and the deciphered message is missing.",
-     "literature": "The same web search surfaced this record but no reading of the message."
-    },
-    "key_check": "Full sign alphabet on the board, established by Kriminalsekretär Karl Berger (55/32). Not applied here.",
-    "duplicates": "known.py on Forum Polizei and Kriminalmuseum found nothing.",
-    "searches": [
-     {
-      "query": "Kriminalistische Monatshefte November 1932 \"Geheimschrift\" nicht entziffert Seite 261 Dresden Kriminalmuseum Lehrtafel Lösung",
-      "result": "Returned the museum record for this board, without a reading."
-     }
-    ]
-   },
-   "hunt_lane": "mss_museums",
-   "repository": "polizeimuseum-dd"
-  },
-  {
    "id": 11879,
    "title": "Zacharitsas, deputy governor-general at Kozani, to the Ministry of Communications: telegram in the code \"Διοικητικόν 1922\"",
    "year": 1922,
@@ -561107,7 +561046,7 @@
    "importance": 3,
    "solvability": 3,
    "difficulty": 3,
-   "status": "Open as far as checked. The Bureau glossary in the same roll gives part of the groups; no translation found in the roll. The first part of 192/16 has a clear text of the time (PDF p. 832), and so has 245/16. Decoded, not read, in targets/vonigel1916 (PR #3354), in progress.",
+   "status": "Deciphered before this entry was made. The repository's copy of ww1ciphers.com had no match on 22 Dec 2026; the site itself was searched on 23 Dec 2026 with George Lasry's permission.",
    "why": "A German embassy-office code message of 1916 from the von Igel papers, part of whose code groups are identified in a Bureau of Investigation glossary in the same roll.",
    "score_note": "Partial key in the volume: the glossary (frames 1026-1030, copy 1336-1340) gives about 9 of 140 groups.",
    "verify": "Check the von Igel grand-jury exhibits and the M1085 rolls 259-261 for a typed translation before claiming a reading.",
@@ -561130,7 +561069,7 @@
    "seen": "image",
    "needs_archive_scan": "no",
    "scored": "vetted",
-   "counted": true,
+   "counted": false,
    "vetting": {
     "date": "2026-12-22",
     "by": "Claude Opus 5.6 swarm, lane nara_other",
@@ -561163,7 +561102,9 @@
     "key_in_volume": "Bureau of Investigation glossary of code groups, M1085 roll 260 frames 1026-1030 (copy 1336-1340): 38 of 156 groups"
    },
    "hunt_lane": "nara_other",
-   "repository": "nara"
+   "repository": "nara",
+   "outcome": "read elsewhere: deciphered by George Lasry in September 2026 and published in his WWI Cipher Repository (nara-rg65-m1085-r671-0028-unidentified); the first two thirds have a clear text of the time",
+   "known": "The code is the Satzbuch (SB2 page numbers). Read again without his work in targets/vonigel1916 (Brice Dudout, PR #3354, 23 Dec 2026); the readings agree in sense, with small differences."
   },
   {
    "id": 12076,

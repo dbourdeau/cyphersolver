@@ -1,6 +1,14 @@
 {
  "keys": [
   {
+   "id": "k-geheimschrift1932",
+   "label": "Secret signs of a private letter, Dresden police board, 1932",
+   "kind": "contemporary key",
+   "by": "Dresden police (the board); t supplied by Brice Dudout",
+   "year": 1932,
+   "note": "26 signs, one for each letter, single signs for ch, sch and st; i and j share a sign. targets/geheimschrift1932/key.tsv."
+  },
+  {
    "id": "k-trevino1878",
    "label": "Monterrey telegraph cipher of Treviño and Naranjo, 1878",
    "kind": "rebuilt here",
@@ -9975,6 +9983,12 @@
  ],
  "links": [
   {
+   "key": "k-geheimschrift1932",
+   "target": "geheimschrift1932",
+   "how": "adapted",
+   "note": "The key written on the board, with t added and another shape for v; 308 of 317 words."
+  },
+  {
    "key": "k-trevino1878",
    "target": "trevino1878",
    "how": "rebuilt from",
@@ -16792,6 +16806,10 @@
   }
  ],
  "source_links": [
+  {
+   "source": "s-cyphersolver",
+   "key": "k-geheimschrift1932"
+  },
   {
    "source": "s-cyphersolver",
    "key": "k-trevino1878"

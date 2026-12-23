@@ -1,6 +1,30 @@
 # vonigel1916: code messages from the von Igel papers, New York and Washington, March-April 1916 (catalogue 12075)
 
-Status: in progress. Decoded, not read: no reader has graded the texts yet.
+Status: no write-up. Deciphered elsewhere first: George Lasry's WWI Cipher Repository (ww1ciphers.com) has all eight messages, the two passages without a clear included,
+deciphered by him in September 2026. He reads 245/16 and 194/16 in part (79 of 127 and 19 of 45 groups). Our readings of the two passages, made in December 2026 without seeing his, agree with his in sense, with the small differences listed below. Decoded, not read, by our own bar: no reader has graded our texts.
+
+## Found on ww1ciphers.com, 23 Dec 2026
+
+With George Lasry's permission to search the site, a Claude agent opened his group "Igel office, New York 1916" on 23 Dec 2026, after PR #3354 was merged. He names the book: the *Satzbuch*
+of the German military attaches. Our writing B is his main Satzbuch; our writing A is his SB2, the same book with other page numbers. The site gives credit and date for each message:
+
+| ours | his page | his source of the text |
+|---|---|---|
+| 192/16 (he reads the number as 198/16) | [frame 28](https://www.ww1ciphers.com/message/nara-rg65-m1085-r671-0028-unidentified) | clear of the time; the last paragraph by George Lasry, September 2026 |
+| 215/16, p. 822 | [frame 21](https://www.ww1ciphers.com/message/nara-rg65-m1085-r671-0021-unidentified) | clear of the time |
+| 215/16, p. 823 | [frame 22](https://www.ww1ciphers.com/message/nara-rg65-m1085-r671-0022-unidentified) | George Lasry, September 2026 |
+| 245/16 | [frame 31](https://www.ww1ciphers.com/message/nara-rg65-m1085-r671-0031) | first paragraph of the time; the rest by George Lasry, 79 of 127 groups |
+| 335/16 | [frame 39](https://www.ww1ciphers.com/message/nara-rg65-m1085-r671-0039) | clear of the time |
+| A 2565 | [frame 43](https://www.ww1ciphers.com/message/nara-rg65-m1085-r671-0043) | clear of the time |
+| 292/16 | [frame 42](https://www.ww1ciphers.com/message/nara-rg65-m1085-r671-0042) | George Lasry, September 2026, 47 of 53 groups |
+| 194/16 | [frame 46](https://www.ww1ciphers.com/message/nara-rg65-m1085-r671-0046) | George Lasry, September 2026, 19 of 45 groups |
+| A 2493 | [frame 38](https://www.ww1ciphers.com/message/nara-rg65-m1085-r671-0038) | clear of the time, completed by George Lasry |
+| telegram in ten-letter words, 15 April 1916 | [frame 41](https://www.ww1ciphers.com/message/nara-rg65-m1085-r671-0041) | George Lasry, October 2026: the letter code of the same book, with the tables printed by Mendelsohn in 1937 |
+
+**Comparison of the two passages without a clear.** The end of 192/16 is the same in sense throughout, *unerwuenscht erscheint*, *Bedingung*, *jederzeit* and *Wahl* included, which were only proposals here; he also reads *dort* for 04517, which we left unread.
+215/16, p. 823 agrees in sense, with these differences. His running text leaves the office of the trade expert open where we propose the New York Consulate General; his group table has *General* and, marked doubtful, *Konsul*, and only 30583 is unread there.
+He has *vollständig* for our *voll*, *hat* for *hätte*, *erhalten* for *ermittelt* and *drüben* for *dort über*. In the table he reads 108.000 for March, where we have 178.000 (his figure fits no better: 108 + 207 is not 285 either),
+and 558.000 for the loaded shells of September, where we have 538.000 (ours fits our total of 1.513.000; his total is partly unread). His readings and tables are his; they are linked here, not copied.
 
 Eight messages between the German military office in New York (Kriegsnachrichtenstelle, K.N.St.; papers seized from Wolf von Igel in April 1916)
 and the German Embassy in Washington use one code book, written in two ways. **For most of the text the clear of the time survives in the same
@@ -39,7 +63,7 @@ a further coding of the B groups. Not worked on.
 - FRUS 1916 Supplement prints the exchange on the seizure only. DECODE: no record for "Igel" or "Papen"; the seven for "Bernstorff" are of the 18th century.
 - Repository (main 6680fe97, 23 Dec 2026): no target, PR or issue on these papers. The book is not the one of `bernstorff1917` (code 75): the values differ.
 - Not searched: the trial exhibits, the New York press of September 1917, *Documents Relative to the Sinn Féin Movement* (1921), Mendelsohn's studies. Cryptiana's page on this
-  period did not open. ww1ciphers.com was not consulted.
+  period did not open. ww1ciphers.com was consulted only on 23 Dec 2026, after the merge: see the section above.
 
 ## The code
 
@@ -50,7 +74,7 @@ One alphabetical book of about 11,000 numbered entries, 200 to a page, the text 
 
 So the page checks the first of the three figures, and a misread figure often shows. Places (92000-97999) and numbers (98000 and up) follow at the end; there the page can be off
 by one. Hence the two "codes" of this dossier are one: 44 entries occur with a clear in both writings and mean the same in both. Of the 339 word entries with a clear or a glossary value, 338 stand in alphabetical
-order (after a few faint figures were settled by the page rule and the alphabet, see the gaps; participles under their verb: *gebeten* 1369 beside *Bitte* 1367; the exception is *seinerzeit*, 8037). We have not identified the book.
+order (after a few faint figures were settled by the page rule and the alphabet, see the gaps; participles under their verb: *gebeten* 1369 beside *Bitte* 1367; the exception is *seinerzeit*, 8037). We had not identified the book; it is the *Satzbuch* (George Lasry, see above).
 
 `key.tsv` has 420 entries: 314 sure (a legible clear), 44 probable (faint clear, a word split between groups, or only the Bureau's glossary), 62 proposed (no clear: our reading from the context, held in place by the alphabet).
 70 of the word entries occur in two or more messages.

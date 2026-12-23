@@ -1,6 +1,9 @@
 {
  "_about": "Queue of pending DECODE edits. Add entries via the /writeup skill; build with decode_updates/build.py; set sent:true once edited on DECODE.",
  "targets": {
+  "geheimschrift1932": {
+   "skip": "No DECODE record is known for this letter (Forum Polizeigeschichte Sachsen, inv. 14-20); the stored DECODE lists were searched on 21 Dec 2026, the live site was not. HOLD: private letter, deciphered with the key completed by Brice Dudout (PR #3177); do not send until the contributor agrees."
+  },
   "trevino1878": {
    "skip": "Not on DECODE (SEDENA, Mexico City, Operaciones Militares XI/481.4; no record found), so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PRs #3213, #3327); do not send until the contributor agrees."
   },

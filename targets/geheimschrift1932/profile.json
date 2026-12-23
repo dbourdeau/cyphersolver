@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
  "target": "geheimschrift1932",
- "title": "Private letter in signs, 1932 (Dresden, Forum Polizeigeschichte Sachsen, inv. 14-20): read with the key written on the police board, completed by the letter t; text not published",
+ "title": "Private letter in signs, 1932 (Dresden, Forum Polizeigeschichte Sachsen, inv. 14-20): deciphered with the key written on the police board, completed by the letter t",
  "documents": [
   {
    "id": "14-20",
    "read": "read",
    "shelfmark": "Dresden, Forum Polizeigeschichte Sachsen, inv. 14-20",
-   "date": "undated; police file number of 1932",
+   "date": "undated; 1932 from the board's file number and the owner's decision of 23 Dec 2026",
    "year": 1932,
    "country": "Germany",
    "language": "German",
@@ -19,16 +19,17 @@
     ]
    },
    "length": {
-    "tokens": 1480,
+    "tokens": 1500,
+    "distinct": 26,
     "unit": "symbols",
-    "measured": false,
-    "file": "withheld: private letter; the full text is available on request"
+    "measured": true,
+    "file": "transcription.txt"
    },
    "transcription": {
     "by": "llm from images",
     "source": "https://sachsen.museum-digital.de/object/10530",
     "image_quality": "good",
-    "notes": "pale ink, legible at full size; the transcriber knew the key; four corrections after decoding, one after a blind second reading by the same model; not published (private letter)"
+    "notes": "The published transcription was made on 23 Dec 2026 by an AI agent for the maintainers, with the key of PR #3177; doubts listed in NOTES.md. Brice Dudout's own transcription is not in the repository."
    }
   }
  ],
@@ -38,7 +39,7 @@
   ],
   "summary": "One invented sign per letter, with single signs for ch, sch and st; dots for umlauts",
   "symbol_kind": "symbols",
-  "distinct_symbols": 27,
+  "distinct_symbols": 26,
   "diacritics": {
    "used": true,
    "note": "two dots above a, o, u make the umlaut"
@@ -67,15 +68,16 @@
    "key from archive"
   ],
   "attack": "key from archive",
-  "human_role": "Brice Dudout chose the fund and set the rules (protocol before measure, held-out part, strict count). AI agents transcribed, decoded and wrote up.",
+  "human_role": "Brice Dudout chose the fund and set the rules (protocol before measure, held-out part, strict count); AI agents transcribed and decoded. Daniel Bourdeau read the letter and decided on 23 Dec 2026 that the text may be published.",
   "tools": [
    "decode.py"
   ],
   "models": [
-   "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout"
+   "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout",
+   "Claude Opus 5.6 (Anthropic), agent for the maintainers"
   ],
   "first_date": "2026-12-22",
-  "last_date": "2026-12-22"
+  "last_date": "2026-12-23"
  },
  "solution": [
   {
@@ -110,6 +112,36 @@
    "kind": "verification",
    "what": "Blind second transcription by the same model: 306 of 316 words the same; differences settled on the shape of the signs.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Letter transcribed again from the museum's image for the maintainers, with the key of the pull request and without Brice Dudout's transcription.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "what": "The sign for t tried with each of 28 values: with t, 84% of the 64 words that hold it are in a German corpus word list; the next best value, n, gives 17%.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "what": "Key against 2,000 shuffled keys on the published transcription: 238 of 288 words in a German list (0.826), best shuffled key 0.212.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "what": "German set as sentences and translated; strict count 308 of 317 cipher words sure, 8 probable, 1 not understood.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -122,15 +154,15 @@
    "transcription",
    "key extended or corrected"
   ],
-  "fraction_read": 0.975,
+  "fraction_read": 0.972,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "308 of 316 cipher words sure after a blind second reading; the 8 probable words are holes; the text is withheld (private letter)",
+  "fraction_read_source": "308 of 317 cipher words sure in the published transcription; 8 probable words and 1 not understood are holes, listed in NOTES.md. Brice Dudout's separate count: 308 of 316",
   "verification": [
    "matched control",
    "key confirms"
   ],
-  "provenance": "contributed",
+  "provenance": "mixed",
   "credits": [
    {
     "who": "contemporary",
@@ -142,23 +174,47 @@
     "who": "dudout",
     "role": "solution",
     "date": "2026-12-22",
-    "note": "transcription, letter t added to the key and reading, with Claude Opus 5.6 agents; text not published"
+    "note": "letter t added to the key, sign for v corrected, first transcription and reading (not published here), with Claude Opus 5.6 agents",
+    "source": "PR #3177"
    }
   ],
   "texts": [
    {
     "doc": "14-20",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3177 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Read the German as sentences against the decryption and the English: a connected personal letter. 308 of 317 words sure; 8 probable words marked, one not understood (hrs)."
+    },
     "label": "Letter in signs, 1932",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation_en.md",
     "language": "de",
     "state": "read",
-    "summary": "A personal letter about everyday matters, among them a planned journey and money.",
-    "read_share": 0.975,
-    "cipher_words": 316,
-    "holes": 8,
-    "note": "strict count: 8 probable words are holes; the text is not published (private letter), available on request"
+    "summary": "A love letter signed Gert: a trip to Budapest in doubt because of the exchange rate, a question about Christmas, and a request for complete openness.",
+    "read_share": 0.972,
+    "cipher_words": 317,
+    "holes": 9,
+    "note": "strict count: 8 probable words and 1 word not understood are holes; transcription and reading made for the maintainers on 23 Dec 2026"
    }
   ],
   "key_file": "key.tsv",
-  "notes": "No image in the repository (museum rights: RR-F). Transcription, clear text and translation left out: private letter. The full text is available on request."
+  "notes": "No image in the repository (museum rights: RR-F). The text was withheld in PR #3177 and is published by decision of the owner, Daniel Bourdeau, 23 Dec 2026.",
+  "gaps": [
+   {
+    "item": "\"hrs\" (l. 6)",
+    "blocker": "open-codes",
+    "detail": "signs plain but retouched; no sense found"
+   },
+   {
+    "item": "\"o\" before Budapest (l. 15)",
+    "blocker": "too-short",
+    "detail": "one sign, perhaps an abbreviation"
+   }
+  ]
  }
 }
