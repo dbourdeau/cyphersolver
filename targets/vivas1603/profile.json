@@ -1,0 +1,162 @@
+{
+ "schema_version": 1,
+ "target": "vivas1603",
+ "title": "Don Juan Vivas, Spanish ambassador in Genoa, to Philip III, 8 November 1603 (AGS EST,LEG,1432,169): decipherment of the time found, cipher identified as Cp.39",
+ "documents": [
+  {
+   "id": "L169",
+   "read": "read",
+   "shelfmark": "Archivo General de Simancas, EST,LEG,1432,169 (PARES 3578468)",
+   "date": "8 November 1603",
+   "year": 1603,
+   "country": "Italy",
+   "route": "Juan Vivas, Spanish ambassador (Genoa) -> Philip III",
+   "places": {
+    "from": "Genoa",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 4,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "AGS EST,LEG,1432,61 (PARES 3576849), headed Descifrada"
+   },
+   "length": {
+    "tokens": 1069,
+    "unit": "symbols",
+    "measured": true,
+    "file": "cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "PARES viewer images, saved one by one",
+    "image_quality": "good",
+    "notes": "One transcription by an AI agent; no person checked the signs."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Cp.39 (1595): three-digit groups for syllables in roughly alphabetical order; with two dots above, words or word beginnings; a few signs for single letters.",
+  "symbol_kind": "digits and symbols",
+  "digit_groups": {
+   "width": "3",
+   "separation": "spaces"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "word_division": "none",
+  "distinct_symbols": 298,
+  "diacritics": {
+   "used": true
+  },
+  "key_order": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "AGS EST,LEG,1432,61, headed Descifrada; the PARES records do not link it to no. 169. Cipher Cp.39 partly published by S. Tomokiyo (Cryptiana) and G. Lasry (targets/sessa1597).",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout set the rules (protocol before measurement, controls, no image republished) and lent the browser. AI agents found the pair, transcribed, aligned, measured and wrote. No person checked the transcription.",
+  "models": [
+   "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout"
+  ],
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Cipher letter and its clear copy transcribed once.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "key from source",
+   "what": "Cipher images 1-2 aligned with the clear; 232 values, frozen.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "One measurement on cipher images 3-4 against the clear: similarity 0.716, coverage 0.801, best of 200 shuffled keys 0.295. Bars 0.60, 0.70 and +0.20 set beforehand.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Half the letter aligned with its decipherment of the time; tested once on the other half. The cipher is Cp.39, already partly reconstructed by Tomokiyo and Lasry.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "validation": {
+   "date": "2026-12-23",
+   "verdict": "pass",
+   "file": "MEASURE.txt",
+   "notes": "Contributor's held-out test (not docs/_validate.py): 0.716 against 0.295 for the best of 200 shuffled keys; bars 0.60 and +0.20. Same agent transcribed and tested. Hashes kept on this machine only."
+  },
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "clear copy AGS EST,LEG,1432,61, from which the key was drawn; name unknown",
+    "date": "1603"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "cipher and clear transcribed and paired; key table drawn from them and tested once",
+    "date": "2026-12-23"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "second transcription",
+    "blocker": "workable",
+    "detail": "One AI transcription only."
+   },
+   {
+    "item": "Devos 1950, Cp.39",
+    "blocker": "workable",
+    "detail": "Not consulted; may give the full table and settle the conflicts listed in NOTES.md."
+   }
+  ],
+  "notes": "No new reading: the text is the decipherment of the time. Cp.39 values published before by S. Tomokiyo (Cryptiana) and G. Lasry (targets/sessa1597).",
+  "key_file": "key.tsv"
+ }
+}
