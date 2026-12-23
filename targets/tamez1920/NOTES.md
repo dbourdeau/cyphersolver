@@ -2,16 +2,16 @@
 
 Status: read in part. 18 of 22 cipher words are sure (81.8%); four are probable and count as holes.
 
-Colegio de México, Archivo Plutarco Elías Calles, MX CM_CFCE_0020_2821, PDF pp. 2-6 (catalogue 11472). Cipher on pp. 5-6 ([scan](https://repositorio.colmex.mx/downloads/44558h98g?locale=es#page=5)), in faint pencil. Linked, not copied. [Spanish](reading.md) · [English](translation.md)
+Colegio de México, Archivo Plutarco Elías Calles, MX CM_CFCE_0020_2821, PDF pp. 2-6 (catalogue 11472). Cipher on pp. 5-6 ([scan](https://repositorio.colmex.mx/downloads/44558h98g?locale=es#page=5)), in faint pencil. Linked, not copied (CC BY-NC-ND 4.0). [Spanish](reading.md) · [English](translation.md)
 
 ## What it says
-Only the source is in cipher: the head of the Intelligence Department in Nogales gave Tamez the news and asked not to be named. The clear text on pp. 2-4 warns Calles that federal troops are being sent against General Ángel Flores and are to land at Guaymas and Topolobampo.
+Only the source is in cipher: the head of a department in Nogales, probably Intelligence, gave Tamez the news and asked not to be named. The clear text on pp. 2-4 warns Calles that federal troops are being sent against General Ángel Flores and are to land at Guaymas and Topolobampo.
 
 ## Key
 One letter for one letter, from a typed sheet in the same archive headed "CLAVE", with the note "Sr. E. Tamez con el Sr. Gral Calles. Exclusiva" (MX CM_CFCE_0020_1065, [PDF p. 36](https://repositorio.colmex.mx/downloads/ng451n37g?locale=es#page=36), leaf 105). It is applied unchanged ([key.tsv](key.tsv)). `python docs/_replay.py tamez1920` repeats the decryption.
 
 ## Corrections to the catalogue entry
-- The sender is E. **Tamez**, not Gámez. The signature reads Tamez, and a key book in the same archive ([MX CM_CFCE_0020_1064](https://repositorio.colmex.mx/concern/archival_documents/tb09j971b?locale=es), PDF p. 9) lists "C. Emiliano Tamez, Insp. del Serv. de Migración, NOGALES, SON."
+- The sender is E. **Tamez**, not Gámez. The signature reads Tamez, and a key book in the same archive ([MX CM_CFCE_0020_1064](https://repositorio.colmex.mx/concern/archival_documents/tb09j971b?locale=es), PDF p. 9; dated 1922-1923 in the archive record) lists "C. Emiliano Tamez, Insp. del Serv. de Migración, NOGALES, SON."
 - The year is not on the form. The troops sent against Flores fit April 1920, as the entry says. The archive dates the file holding the key to 1923-1924.
 
 ## Transcription doubts

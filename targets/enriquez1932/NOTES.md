@@ -2,7 +2,7 @@
 
 Status: read in part. 5 of 8 cipher words are sure (62.5%); three are probable and count as holes.
 
-FAPECFT, Archivo Fernando Torreblanca, Fondo Plutarco Elías Calles, inv. 567 (5), fol. 555 (catalogue 11830). [Scan, UNM item 8189, p. 75](https://econtent.unm.edu/digital/api/collection/fapecft/id/8189/download#page=75). Linked, not copied. [Spanish](reading.md) · [English](translation.md)
+FAPECFT, Archivo Fernando Torreblanca, Fondo Plutarco Elías Calles, inv. 567 (5), fol. 555 (catalogue 11830). [Scan, UNM item 8189, p. 75](https://econtent.unm.edu/digital/api/collection/fapecft/id/8189/download#page=75). Linked, not copied (rights with FAPECFT, scans under CC BY-NC-ND 4.0). [Spanish](reading.md) · [English](translation.md)
 
 ## Key
 Rebuilt from the same sender's telegram of 30 April 1932, which survives in cipher (Colmex MX CM_CFCE_0020_0560_9, [PDF p. 112](https://repositorio.colmex.mx/downloads/c821gn891?locale=es#page=112)) and in clear (MX CM_CFCE_0020_2298, [PDF p. 43](https://repositorio.colmex.mx/downloads/fq977z896?locale=es#page=43), headed "DECIFRADO"). Number (15), word count (13) and time (18.15) match. The cipher sheet also has a "17." that the clear copy lacks. Enríquez signs it as constitutional governor of the state.
