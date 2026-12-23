@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "mazzini1864brusco",
- "title": "Six cipher letters of Giuseppe Mazzini to Vincenzo Brusco Onnis and Maurizio Quadrio, 1864-1868 (catalogue 11058-11061, 11063, and the uncatalogued VMMDLXXVII): Dante's Inferno XX as key; raids on the Po, uniforms of Bersaglieri",
+ "title": "Nine cipher letters of Giuseppe Mazzini to Vincenzo Brusco Onnis, Maurizio Quadrio and Ergisto Bezzi, 1864-1868 (catalogue 11058-11061, 11063, and the uncatalogued VMMDLXXVII, VMMCCCXCV, VMMDCCXCIX, VMMMDCCLXXX): Dante's Inferno XX as key; raids on the Po, uniforms of Bersaglieri, the arms factory of Val Trompia",
  "documents": [
   {
    "id": "11058",
@@ -190,13 +190,109 @@
     "from": "London",
     "to": "Milan"
    }
+  },
+  {
+   "id": "vmmcccxcv",
+   "read": "not read",
+   "shelfmark": "Mazzini, Scritti, Ed. Naz. LXXVIII, letter VMMCCCXCV, pp. 212 (Internet Archive scrittieditiedin78mazz, n225)",
+   "date": "[London], 10 June [1864]",
+   "year": 1864,
+   "country": "Italy",
+   "route": "Giuseppe Mazzini to Ergisto Bezzi",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 38,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/scrittieditiedin78mazz",
+    "notes": "Transcribed by Claude Opus 5.6 from the page images and a second time, blind, by a separate Claude Opus agent: no difference in 7 groups. Not in the catalogue."
+   },
+   "places": {
+    "from": "London",
+    "to": "Milan"
+   }
+  },
+  {
+   "id": "vmmdccxcix",
+   "read": "read in part",
+   "shelfmark": "Mazzini, Scritti, Ed. Naz. LXXX, letter VMMDCCXCIX, pp. 235-236 (Internet Archive scrittieditiedin80mazz, n246-n247)",
+   "date": "[London], 10 May [1865]",
+   "year": 1865,
+   "country": "Italy",
+   "route": "Giuseppe Mazzini to Vincenzo Brusco Onnis",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 59,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/scrittieditiedin80mazz",
+    "notes": "Transcribed by Claude Opus 5.6 from the page images and a second time, blind, by a separate Claude Opus agent: no difference in 11 groups. Not in the catalogue."
+   },
+   "places": {
+    "from": "London",
+    "to": "Milan"
+   }
+  },
+  {
+   "id": "vmmmdcclxxx",
+   "read": "read",
+   "shelfmark": "Mazzini, Scritti, Ed. Naz. LXXXVII, letter VMMMDCCLXXX, pp. 161-162 (Internet Archive scrittieditiedin87mazz, n158-n159)",
+   "date": "[London], 24 August [1868]",
+   "year": 1868,
+   "country": "Italy",
+   "route": "Giuseppe Mazzini to Vincenzo Brusco Onnis",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 44,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/scrittieditiedin87mazz",
+    "notes": "Transcribed by Claude Opus 5.6 from the page images and a second time, blind, by a separate Claude Opus agent: no difference in 9 groups. Not in the catalogue."
+   },
+   "places": {
+    "from": "London",
+    "to": "Milan"
+   }
   }
  ],
  "system": {
   "types": [
    "homophonic"
   ],
-  "summary": "Mazzini's verse-index cipher: a Roman numeral picks a line of a poem, each Arabic number a letter of that line (letters only, counted from 1); the line carries over until the next numeral. Key: Dante, Inferno XX, lines 1-11 (the 19th-century text), Mazzini's key with Vincenzo Brusco Onnis from 1864 to 1868; the edition marks one letter to Quadrio '(chiave Br[usco])'. Bare numbers are a separate code for people and places.",
+  "summary": "Mazzini's verse-index cipher: a Roman numeral picks a line of a poem, each Arabic number a letter of that line (letters only, counted from 1); the line carries over until the next numeral. Key: Dante, Inferno XX, lines 1-11 (the 19th-century text), Mazzini's key with Vincenzo Brusco Onnis from 1864 to 1868; the edition marks one letter to Quadrio and one to Ergisto Bezzi '(chiave Br[usco])'. Bare numbers are a separate code for people and places.",
   "symbol_kind": "digits",
   "diacritics": {
    "used": false
@@ -225,16 +321,17 @@
    "images"
   ],
   "attack": "crib",
-  "human_role": "William L. L. Williams V directed the work and approved the submission. No blind sheet: the transcription is of clean printed type, read by two independent readers on the page images.",
+  "human_role": "William L. L. Williams V directed the work and approved the submission. No blind sheet: the transcription is of clean printed type, read by two independent readers on the page images. Brice Dudout directed the addition of three letters on 22 Dec 2026.",
   "tools": [
    "Python (replay.py, control.py)"
   ],
   "models": [
    "Google Gemini (key found by crib and a search of Italian verse; first transcription)",
-   "Anthropic Claude Opus 5.5 (independent transcription from the page images, key checked, this folder)"
+   "Anthropic Claude Opus 5.5 (independent transcription from the page images, key checked, this folder)",
+   "Anthropic Claude Opus 5.6 (VMMCCCXCV, VMMDCCXCIX, VMMMDCCLXXX: transcription, blind second transcription, decoding with the published key)"
   ],
   "first_date": "2026-12-17",
-  "last_date": "2026-12-17"
+  "last_date": "2026-12-22"
  },
  "solution": [
   {
@@ -264,6 +361,15 @@
    ],
    "what": "control.py rerun at write-up over all six letters (VMMDLXXVII included): 45/45 checkable words with the real key; 2000 line-wise shuffles mean 0.04, max 2. docs/_replay.py: 45 of 52 cipher words and 224 of 251 numbers give the reading, every difference marked.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Three more letters (VMMCCCXCV, VMMDCCXCIX, VMMMDCCLXXX) decoded with the unchanged key. Protocol frozen before decoding, together with a letter to Sara Nathan in the Petrarch key; 7 of 29 groups already seen in a probe were left out. Held out: 8 of 22 outputs are lexicon words, 2000 line-wise shuffles give mean 1.28, max 5. By letter: VMMDCCXCIX 3/9 (0 of 2000 shuffles as good), VMMMDCCLXXX 4/6 (2 of 2000), VMMCCCXCV 1/6 (49 of 2000: not conclusive).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -291,6 +397,12 @@
     "role": "solution",
     "date": "2026-12-17",
     "note": "William L. L. Williams V, with Google Gemini (key) and Anthropic Claude (transcription, checks)."
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-22",
+    "note": "Brice Dudout, with Anthropic Claude Opus 5.6: VMMCCCXCV, VMMDCCXCIX and VMMMDCCLXXX transcribed and decoded with williamsv's key."
    }
   ],
   "contribution": [
@@ -298,10 +410,10 @@
    "transcription"
   ],
   "key_file": "key.tsv",
-  "fraction_read": 0.865,
+  "fraction_read": 0.857,
   "fraction_read_method": "measured",
   "fraction_read_unit": "tokens",
-  "fraction_read_source": "224 of 251 numbers give the reading's letter exactly (docs/_replay.py). By words: 45 of 52 read with nothing supplied (11058 2/2, 11059 10/13, 11060 15/16, 11061 10/13, 11063 5/5, VMMDLXXVII 3/3). Mazzini's own ', etc.' abbreviations count as read.",
+  "fraction_read_source": "335 of 391 numbers give the reading's letter exactly (docs/_replay.py). By words: 64 of 79 read with nothing supplied (11058 2/2, 11059 10/13, 11060 15/16, 11061 10/13, 11063 5/5, VMMDLXXVII 3/3, VMMCCCXCV 3/7, VMMDCCXCIX 7/11, VMMMDCCLXXX 9/9). Mazzini's own ', etc.' abbreviations count as read.",
   "gaps": [
    {
     "item": "11059 g03-g05 (key gives hna., uiaegl, llo.): the formula after 'il settimo'",
@@ -317,6 +429,16 @@
     "item": "11061 g08 (bbon.), g09 (vop.), g11 (civiooa)",
     "blocker": "needs-physical-access",
     "detail": "g08: the second 5 is damaged in print (3 gives bron.); g09: 14 for 11 gives vol.; g11 not read. Autograph in Rome."
+   },
+   {
+    "item": "VMMCCCXCV g02 (zpm), g03 (emnzani), g04 int[r]od., g07 (laulis)",
+    "blocker": "needs-physical-access",
+    "detail": "g02 is zugni if IV.18 was dropped after III.14 (the group of VMMDLXXVII g01 is III.14.IV.18.6.25.1). g03 and g07 not read. The edition used a copy held by the R. Commissione; Locatelli-Milesi p. 230 not seen."
+   },
+   {
+    "item": "VMMDCCXCIX g05 ca[r]abin., g08 (armasi), g09 (naunep), g10 [g]uard[i]a.",
+    "blocker": "needs-physical-access",
+    "detail": "g05: 33 is past the end of line I; 23 gives r. g08: one number changed gives armati or armadi, so it stays open. g10: every number one lower gives guard. Autograph in Rome."
    },
    {
     "item": "Bare code numbers (56., 116., 122., 150.)",
@@ -463,6 +585,51 @@
     },
     "summary": "Have one note delivered to Zugni and another to Bonet[...], the first by way of Manini.",
     "note": "3 of 3 cipher words; not in the catalogue."
+   },
+   {
+    "doc": "vmmcccxcv",
+    "label": "VMMCCCXCV to Ergisto Bezzi, [London], 10 June [1864]",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "decoded, not read",
+    "cipher_words": 7,
+    "holes": 4,
+    "read_share": 0.429,
+    "summary": "To Bezzi, in Brusco's key: Bonnet and two names not read; if part of the goods is brought in, Mazzini will come at once; Galician affairs are going well.",
+    "note": "3 of 7 cipher words read as printed, 1 marked (int[r]od.), 3 holes (one is probably Zugni with IV.18 missing). Under 60%, and the letter's own held-out test is not conclusive (NOTES.md): decoded, not read."
+   },
+   {
+    "doc": "vmmdccxcix",
+    "label": "VMMDCCXCIX to Vincenzo Brusco Onnis, [London], 10 May [1865]",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "read in part",
+    "cipher_words": 11,
+    "holes": 4,
+    "read_share": 0.636,
+    "summary": "Mazzini asks for a workman in the arms factory of Val Trompia, the number and calibre of the carbines kept there, ammunition, and a surprise at a given moment; National Guard heads along the frontier would give arms or let them be taken.",
+    "note": "7 of 11 cipher words read as printed, 2 marked (ca[r]abin., [g]uard[i]a.), 2 holes (the object of the surprise)."
+   },
+   {
+    "doc": "vmmmdcclxxx",
+    "label": "VMMMDCCLXXX to Vincenzo Brusco Onnis, [London], 24 August [1868]",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "read",
+    "cipher_words": 9,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "A postponed rising: for a movement in a city the season matters little, but for bands in the Alps one must think of snow and provisions; nothing from Garibaldi's side unless together with Friuli.",
+    "note": "0 holes in 9 cipher words."
    }
   ]
  }

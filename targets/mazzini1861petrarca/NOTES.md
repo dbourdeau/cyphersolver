@@ -76,6 +76,21 @@ VMMDXCIII g05-g08 (vapo., rav., most., nic) carry the editors' bracketed glosses
 [Nicotera], which they say come from the autograph (vol. LXXIX p. 213 n. 1). They are read from that printed
 decipherment; the key gives the same letters and confirms it.
 
+## Another letter in this key: VMMMCCXIII, decoded, not read (22 Dec 2026)
+
+To Sara Nathan, Lugano, [London], 1 August [1866], vol. LXXXII p. 280 (Internet Archive scrittieditiedin82mazz, leaf n291);
+"Inedita", autograph in the Museo del Risorgimento, Rome (fondo E. Nathan). It has two cipher groups, both on line II:
+
+| group | clear text around it | key output |
+|---|---|---|
+| `II.18.19.20.14.15.7.` | "invece di M. la vecchia ... sarebbe meglio al caso" | belinz |
+| `II.1.2.14.3.7.8.` | "dovrebbe tenersi in riserva, verso la ..." | chieza |
+
+The outputs look like a shortened Bellinzona and a spelling of Chiesa, a guess. Two groups are too few to test: one had been
+seen in a probe before the protocol was fixed, and the other is not a lexicon word as spelt. The letter is therefore not in
+transcription.txt or in the counts above. Transcribed twice from the page image, the second time blind, with no
+difference, by Anthropic Claude Opus 5.6, directed by Brice Dudout (bdudout).
+
 ## Transcription doubts
 
 Printed type, page images of the Internet Archive copies (leaves listed per document in profile.json). The Gemini agent
