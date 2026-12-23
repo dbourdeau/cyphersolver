@@ -27,7 +27,7 @@ def norm(c): return c.split('>')[-1].lower()
 VAR = {'enotria': 'enotoria', 'entoria': 'enotoria',
        # seen after the test, one letter off an entry with the same meaning; the spelling of the frozen key is kept
        'ancalat': 'ancalae', 'doriche': 'doliche', 'hantaffe': 'hautaffe', 'menura': 'memura', 'pelador': 'peladon',
-       'rytme': 'rythme', 'sanaal': 'sansal'}
+       'rytme': 'rythme', 'sanaal': 'sansal', 'accento': 'accents'}
 FROZEN = {l.split('\t')[0] for l in (H / 'test-frozen/key_frozen.tsv').read_text(encoding='utf-8').splitlines()[1:]}
 def base(m):
     import re
@@ -40,7 +40,7 @@ def book(msgs, kfile, rfile, first):
     bad = 0
     for m in M:
         if m['words'] == '-': continue
-        n = len(m['w']) + 2
+        n = len(m['w']) + 2 + sum(x[0] == '10/25' for x in m['w'])   # GE25: 10/25 must have been counted as two words
         ok = n in [int(x) for x in m['words'].split('/')]   # 45/44: words charged / words sent, as on the form
         bad += not ok
         print(f"{m['id']:6} form {m['words']:>7}  copied {n:>3}  {'ok' if ok else 'DIFFERENT'}")

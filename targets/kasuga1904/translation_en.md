@@ -46,7 +46,7 @@ Made from the code words' meanings and the clear texts of 1904. `[...]` marks a 
 
 # Telegrams added after the test, first book
 
-Short English versions made from the clear texts and glosses of 1903-1904, not word for word. One copy only, checked by nobody else yet.
+Short English versions made from the clear texts and glosses of 1903-1904, not word for word. No person has checked them.
 
 **TK1211**, Tokyo to Tamari, 11 December 1903. We do not wish to buy the Argentine cruisers.
 **LO09**, London, December. On two armoured [?] cruisers being built in Italy for Argentina, offered with their ammunition for £1,530,000: does the Japanese government intend to buy? Please answer.
@@ -60,7 +60,7 @@ Short English versions made from the clear texts and glosses of 1903-1904, not w
 **TK23**, Tokyo to Tamari, 23 December. The back-door way is unlikely to work; yesterday's order about the Chilean ships is withdrawn. Minister Hayashi has his orders for the Argentine ships. Send Matsuo and Iwamoto to inspect them. Takenouchi and Suzuki will be the supervising officers on board, the crews British.
 **TK24**, Tokyo to Tamari, 24 December. The purchase is decided. A tenth of the price is to be paid on the 28th through the Specie Bank, which guarantees the rest. If the deal fails, the deposit must come back and Japan must owe nothing.
 **LO25**, London, 25 December. Once the contract is signed we mean to sail within four weeks. Please release Takenouchi and Suzuki from their posts and appoint them to the ships.
-**GE25**, Genoa, 25 December. I have seen the ships, the inspector and the head of the firm. Both can leave within 15 days: stores, coal, compasses, ammunition to be loaded at Spezia. Trials good, 14,800 horsepower. The firm wants to deal here directly; delay may lose the ships. Wire at least a date. To avoid suspicion I go back on Tuesday. Takenouchi.
+**GE25**, Genoa, 25 December. I have seen the ships, the inspector and the head of the firm. Both can leave within 15 days: stores, coal, compasses, ammunition to be loaded at Spezia. Trials good, 14,800 horsepower. The firm wants to deal here directly; delay may lose the ships. Wire at least an answer about the date [?]. To avoid suspicion I go back on Tuesday. Takenouchi.
 **TK26a**, **TK26b**, **TK26c**, Tokyo to Paris, Berlin and Genoa, 26 December. Takenouchi and Suzuki are to come home on the ships as supervisors. Hayashi has been told to sign. Matsuo and Iwamoto leave London for Genoa on the 26th.
 **TK27**, Tokyo to Tamari, 27 December. Takenouchi's report from Genoa, passed on.
 **LO27**, London, 27 December. The English bank does not think the Specie Bank's credit enough. Please let the Bank of Japan's deposit in London be used for a time.
@@ -72,7 +72,7 @@ Short English versions made from the clear texts and glosses of 1903-1904, not w
 **LO30b**, London, 30 December. The purchase contract was signed today; the ships are to be handed over on 7 January.
 **TK30b**, Tokyo to Tamari, 30 December. The Rivadavia is named Kasuga and the Moreno Nisshin. Port of delivery: Yokosuka. Thank Minister Hayashi.
 **LO31a**, London, 31 December. Please put Kamo, Matsumura and Maruyama under me so that we can study the ships on the way and have them ready for service on arrival. Takenouchi.
-**LO31b**, London, 31 December. Delivery contract signed: insurance £50,000 a ship, sailing by 9 January, 15 knots, 35 days, calls at Port Said and Singapore, up to 214 men a ship.
+**LO31b**, London, 31 December. Delivery contract signed: insurance £50,000 a ship, sailing by 9 January, 15 knots, 35 days, calls at Port Said and Singapore, up to 214 men a ship, reservists where possible.
 **TK01a** to **TK01d**, Tokyo to London, Paris and Berlin, 1 January 1904. Kamo, Tadokoro, Chikudo, Matsumura and Maruyama are to come home on the ships. Bring the secret telegraph code with you.
 **LO01**, London, 1 January. Armstrong's hears that Japan would like to buy four more Argentine ships (Garibaldi, General Belgrano, General Mitre, General Roca). Please say what you intend.
 **PA02**, Paris, 2 January. Two Ducretet wireless sets for 13,240 francs: shall I buy them if they come in time? **TK03a**, Tokyo, 3 January. No need.
@@ -89,7 +89,7 @@ Short English versions made from the clear texts and glosses of 1903-1904, not w
 **GE28**, Genoa, Matsuo and Iwamoto, 28 December. The work on the two cruisers is good on the whole and the rest should be done by 7 January. Manuals are in Italian and are being translated. We ask that three men stay on for this.
 **GE29**, Genoa, 29 December. The old names are to come off and the new ones go on; wire us the names.
 **TK31**, Tokyo, 31 December. Rivadavia becomes Kasuga, Moreno becomes Nisshin; change the names on the ships.
-**GE30**, Genoa, Iwamoto, 30 December. Asks for up to £80 for entertaining the inspectors and the Ansaldo staff and for an office [...]; a third already paid from private money.
+**GE30**, Genoa, Iwamoto, 30 December. Asks for up to £80 for entertaining the inspectors and the Ansaldo staff and for an office; a third already paid from private money.
 **GE01**, Genoa, 1 January 1904. The equipment of the two ships in figures: boilers, searchlights, rounds for each gun, dynamos, torpedo tubes. Extra men and night work. Lieutenant Boyle of Armstrong's arrived last night.
 **GE04**, Genoa, 4 January. Several Russian officers are near by to spy on our ships, and Russian warships are alert. If we take the Suez Canal we fear being followed. The ships are painted grey like the British in the Mediterranean.
 **TK04**, Tokyo, 4 January. Tell Takenouchi: as soon as the work ends, go to Malta and wait for orders. Take care that nobody learns where the ships are bound.

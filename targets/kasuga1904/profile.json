@@ -27,8 +27,8 @@
     "partial": false
    },
    "length": {
-    "tokens": 306,
-    "distinct": 215,
+    "tokens": 309,
+    "distinct": 218,
     "unit": "code groups",
     "measured": true,
     "file": "messages.txt"
@@ -37,7 +37,7 @@
     "by": "llm from images",
     "source": "JACAR online viewer",
     "image_quality": "fair",
-    "notes": "One copy by a Claude Opus agent; no second copy yet, and no person has checked it. Names in plain letters are counted."
+    "notes": "Added messages: two copies by two Claude Opus agents, 2,046 words the same, 88 different, ruled on from the images by a third reader (Claude agents) who did not know which copy was which. No person has checked them. Names in plain letters are counted."
    }
   },
   {
@@ -65,7 +65,7 @@
    },
    "length": {
     "tokens": 536,
-    "distinct": 420,
+    "distinct": 419,
     "unit": "code groups",
     "measured": true,
     "file": "messages.txt"
@@ -74,7 +74,7 @@
     "by": "llm from images",
     "source": "JACAR online viewer",
     "image_quality": "fair",
-    "notes": "One copy by a Claude Opus agent; no second copy yet, and no person has checked it. Names in plain letters are counted. Counts cover messages.txt and messages2.txt."
+    "notes": "Added messages: two copies by two Claude Opus agents, 2,046 words the same, 88 different, ruled on from the images by a third reader (Claude agents) who did not know which copy was which. No person has checked them. Names in plain letters are counted. Counts cover messages.txt and messages2.txt."
    }
   },
   {
@@ -111,7 +111,7 @@
     "by": "llm from images",
     "source": "JACAR online viewer",
     "image_quality": "fair",
-    "notes": "One copy by a Claude Opus agent; no second copy yet, and no person has checked it. Names in plain letters are counted. Counts cover messages.txt and messages2.txt."
+    "notes": "Added messages: two copies by two Claude Opus agents, 2,046 words the same, 88 different, ruled on from the images by a third reader (Claude agents) who did not know which copy was which. No person has checked them. Names in plain letters are counted. Counts cover messages.txt and messages2.txt."
    }
   },
   {
@@ -139,7 +139,7 @@
    },
    "length": {
     "tokens": 510,
-    "distinct": 415,
+    "distinct": 416,
     "unit": "code groups",
     "measured": true,
     "file": "messages.txt"
@@ -148,7 +148,7 @@
     "by": "llm from images",
     "source": "JACAR online viewer",
     "image_quality": "fair",
-    "notes": "One copy by a Claude Opus agent; no second copy yet, and no person has checked it. Names in plain letters are counted. Counts cover messages.txt and messages2.txt."
+    "notes": "Added messages: two copies by two Claude Opus agents, 2,046 words the same, 88 different, ruled on from the images by a third reader (Claude agents) who did not know which copy was which. No person has checked them. Names in plain letters are counted. Counts cover messages.txt and messages2.txt."
    }
   },
   {
@@ -175,8 +175,8 @@
     "partial": false
    },
    "length": {
-    "tokens": 363,
-    "distinct": 263,
+    "tokens": 362,
+    "distinct": 262,
     "unit": "code groups",
     "measured": true,
     "file": "messages.txt"
@@ -185,7 +185,7 @@
     "by": "llm from images",
     "source": "JACAR online viewer",
     "image_quality": "fair",
-    "notes": "One copy by a Claude Opus agent; no second copy yet, and no person has checked it. Names in plain letters are counted. Counts cover messages.txt and messages2.txt."
+    "notes": "Added messages: two copies by two Claude Opus agents, 2,046 words the same, 88 different, ruled on from the images by a third reader (Claude agents) who did not know which copy was which. No person has checked them. Names in plain letters are counted. Counts cover messages.txt and messages2.txt."
    }
   },
   {
@@ -259,7 +259,7 @@
     "by": "llm from images",
     "source": "JACAR online viewer",
     "image_quality": "fair",
-    "notes": "First 21 messages: two independent copies by two Claude Opus agents, 482 of 505 code words the same, 23 differences ruled on from the image. Messages added after the test of the frozen key: one copy only. No person has checked them. Names in plain letters are counted."
+    "notes": "First 21 messages: two independent copies by two Claude Opus agents, 482 of 505 code words the same, 23 differences ruled on from the image. Added messages: two copies by two Claude Opus agents, 2,046 words the same, 88 different, ruled on from the images by a third reader (Claude agents) who did not know which copy was which. No person has checked them. Names in plain letters are counted."
    }
   },
   {
@@ -296,7 +296,7 @@
     "by": "llm from images",
     "source": "JACAR online viewer",
     "image_quality": "fair",
-    "notes": "First 21 messages: two independent copies by two Claude Opus agents, 482 of 505 code words the same, 23 differences ruled on from the image. Messages added after the test of the frozen key: one copy only. No person has checked them. Names in plain letters are counted."
+    "notes": "First 21 messages: two independent copies by two Claude Opus agents, 482 of 505 code words the same, 23 differences ruled on from the image. Added messages: two copies by two Claude Opus agents, 2,046 words the same, 88 different, ruled on from the images by a third reader (Claude agents) who did not know which copy was which. No person has checked them. Names in plain letters are counted."
    }
   },
   {
@@ -364,7 +364,7 @@
   },
   "key_order": "alphabetical",
   "word_division": "kept",
-  "notes": "distinct_symbols counts the code words seen in both books (895 and 419), without plain names. Particles are sent in plain letters after the code word."
+  "notes": "distinct_symbols counts the code words seen in both books (893 and 421), without plain names. Particles are sent in plain letters after the code word."
  },
  "conditions": {
   "prior_solution": {
@@ -434,7 +434,7 @@
    "technique": [
     "statistical test"
    ],
-   "what": "Frozen key of 351 entries tested once on telegrams not opened before, rule hashed first: 77 of 83 entries have the same meaning there; best of 200 shuffled keys 3, best of 200 shifted keys 5. The copyist had read the key.",
+   "what": "Frozen key of 351 entries tested once on telegrams not opened before, rule hashed first: 77 of 83 entries have the same meaning there; best of 200 shuffled keys 3, best of 200 shifted keys 5. The copyist had read the key, so the copy was not blind.",
    "result": "worked"
   },
   {
@@ -443,8 +443,14 @@
    "technique": [
     "plaintext matching"
    ],
-   "what": "After the test: first book extended from 351 to 895 entries (43 more messages), second book rebuilt with 419 entries (21 messages). One copy only.",
+   "what": "After the test: first book extended from 351 to 893 entries (43 more messages), second book rebuilt with 421 entries (21 messages).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Second independent copy of the 64 added messages: 2,046 words the same, 88 different; 139 differences in words and clear texts ruled on by a third reader without knowing the source of either reading. For information, the frozen key scores 77 of 83 again on the settled copy.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -463,14 +469,9 @@
   "first_break": false,
   "gaps": [
    {
-    "item": "Second copy of the 64 messages added after the test",
+    "item": "82 code words with no settled meaning",
     "blocker": "not-attempted",
-    "detail": "One copy by one agent; to be copied again without sight of the first and ruled on by a third reader."
-   },
-   {
-    "item": "88 code words with no settled meaning",
-    "blocker": "not-attempted",
-    "detail": "25 in messages.txt, 63 in messages2.txt (class U): the clear text is worded too freely, or the gloss is too faint."
+    "detail": "24 in messages.txt, 58 in messages2.txt (class U): the clear text is worded too freely, or the gloss is too faint."
    }
   ],
   "texts": [
