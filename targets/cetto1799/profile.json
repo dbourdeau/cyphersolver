@@ -1,0 +1,233 @@
+{
+ "schema_version": 1,
+ "target": "cetto1799",
+ "title": "Munich to Cetto in Paris, 1799 (BayHStA Gesandtschaft Paris 1447): Bavarian code rebuilt; four pages without clear text, on Düsseldorf, read in part",
+ "documents": [
+  {
+   "id": "annex a, end",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Paris 1447, images 136-137",
+   "date": "sent 17 Jun 1799",
+   "year": 1799,
+   "country": "Bavaria",
+   "route": "Munich -> Cetto, Paris",
+   "places": {
+    "from": "Munich",
+    "to": "Paris"
+   },
+   "language": "French",
+   "pages": 4,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None on these pages; the pages before them and the other despatches have clear text between the lines.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 565,
+    "distinct": 277,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/annex_a_end.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images, 2351 pixels; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, the second blind to the first; 563 of 565 groups agree. Strokes under figures are not transcribed."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "nomenclator"
+  ],
+  "summary": "Four-figure groups (1001-3399) in no alphabetical order for French words, syllables, endings and a few phrases; some groups stand for a stop or nothing.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "4",
+   "separation": "dots"
+  },
+  "distinct_symbols": 1399,
+  "diacritics": {
+   "used": true,
+   "note": "one or more strokes under single figures; meaning not established, not transcribed"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 1370,
+   "kinds": [
+    "syllables",
+    "word parts",
+    "common words",
+    "names",
+    "places",
+    "phrases"
+   ],
+   "unread_groups": 19
+  },
+  "nulls": {
+   "present": true,
+   "count": "unknown"
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "sibling_key": "The Bavarian code of 1804 (targets/gravenreuth1804) is of the same kind but different.",
+  "notes": "distinct_symbols counts all pages used, misreadings included. entries counts 763 grade A and 607 grade B values."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Clear text of the time between the lines of the despatches and of the first part of the memoir (images 133-135); none on images 136-137. No edition found; the biography of Cetto and Weis's Montgelas not opened.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout chose the archive and set the rules. No person has checked the transcriptions or the reading against the images.",
+  "tools": [
+   "verification/outils/apprendre.py (iterated Viterbi alignment)",
+   "verification/outils/mesure.py",
+   "verification/outils/lecture.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "literature search",
+   "what": "Repository, pull requests, issues, DECODE public search (Cetto: 0 records) and four web queries: no edition, key or decipherment of images 136-137 found.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Images 136-137 copied twice, the second time blind: 563 of 565 groups agree. 48 images with clear text between the lines copied once, about 12,180 groups.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "crib",
+   "technique": [
+    "EM alignment"
+   ],
+   "what": "First alignment started from line positions alone and settled on poor values (170 grade A groups).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "crib",
+   "technique": [
+    "EM alignment",
+    "plaintext matching"
+   ],
+   "what": "Same alignment started from the strings that recur near each group: 763 grade A groups, 607 grade B.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Frozen key on despatch no 15, kept out: 81 of 84 grade A values found in place (0.964), best of 200 permuted keys 0.179; bar 0.80.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Images 136-137 with the frozen key: 326 of 447 words sure, 100 probable, 10 restored, 11 open.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key learned from the clear text written between the lines of the other pages of the volume, tested on a despatch kept out, then applied to the four pages without clear text.",
+  "first_break": "unknown",
+  "key_evidence": "Held-out despatch no 15: 0.964 of 84 grade A values found in place, best of 200 permuted keys 0.179. Freeze local only.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.729,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "326 of 447 words with grade A values only (verification/lecture.tsv); probable, restored and open words are not counted.",
+  "codes_open": {
+   "open": 19,
+   "total": 277,
+   "tokens_open": 20
+  },
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher with solution",
+    "date": "2026-12-23",
+    "note": "volume found and brought in; key, test and partial reading by Claude agents run by Brice Dudout"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1799",
+    "note": "clear text between the lines of the other pages; the key was learned from it"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "19 groups without a value and the grade B values",
+    "blocker": "workable",
+    "detail": "images 33-39 and 53-71 of the same volume, with clear text, were not used"
+   },
+   {
+    "item": "meaning of the strokes under figures",
+    "blocker": "not-attempted",
+    "detail": "not transcribed"
+   },
+   {
+    "item": "a clear copy of the memoir",
+    "blocker": "not-attempted",
+    "detail": "may survive in the papers of the duchy of Berg"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "annex a, end",
+    "label": "Annex a to no 13, sent 17 Jun 1799: end of the memoir on Düsseldorf",
+    "transcription": "transcription/annex_a_end.txt",
+    "decryption": "decryption/annex_a_end.txt",
+    "language": "fr",
+    "reading": "reading/annex_a_end.md",
+    "translation": "reading/annex_a_end_en.md",
+    "state": "read in part",
+    "read_share": 0.729,
+    "summary": "The people of Berg bear the war patiently, but the rebuilding of Düsseldorf's fortifications caused such discontent that the French general turned cannon on the town; the writer asks for Berg to be put inside the line of demarcation, or for the works to be demolished."
+   }
+  ],
+  "key_file": "key.tsv"
+ }
+}

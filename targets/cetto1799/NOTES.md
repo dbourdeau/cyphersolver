@@ -1,0 +1,64 @@
+# Munich to Cetto in Paris, 1799 (BayHStA, Gesandtschaft Paris 1447): a Bavarian code rebuilt, and four pages without clear text read in part
+
+Status: **read in part**. The despatches of this volume were deciphered between the lines at the time. Four pages were not: the end of a memoir on Düsseldorf, 565 groups. The key was learned from the deciphered pages, tested on a despatch kept out, then used on those four pages. **326 of 447 words are sure (0.729)**, 100 probable, 10 restored, 11 open; only the sure ones are counted. No write-up.
+
+Contributed by Brice Dudout, with Claude agents. No person has checked the transcriptions or the reading against the images.
+
+## Documents
+
+Bayerisches Hauptstaatsarchiv (BayHStA), München, **Gesandtschaft Paris 1447**, "Politischer Schriftwechsel", 1799, 178 images: https://www.gda.bayern.de/mets/199620e0-327d-46ea-955a-d6dd7761f74f . No image is copied here.
+
+| Piece | Date (1799) | Images | Use |
+|---|---|---|---|
+| no 6 | 21 Apr | 84-90 | key |
+| no 7 and annex | 27 Apr | 91-97 | key |
+| no 8 | 3 May | 112-115 | key |
+| no 9 and a note | 14 May | 122-128 | key |
+| no 10 | 22 May | 129-132 | key |
+| annex a to no 13, first part | sent 17 Jun | 133-135 | key |
+| **annex a to no 13, end** | sent 17 Jun | **136-137** | **the text read here** |
+| nos 11, 12 | 1 and 9 Jun | 138-145 | key |
+| nos 13, 14 | 17 and 25 Jun | 154-161 | key |
+| no 15 | 4 Jul | 162 | kept out, test |
+
+The despatches are signed "Max. Jos. Electeur" and by Montgelas. Images 33-39 and 53-71 (nos of March and April) are also enciphered with clear text and were not used.
+
+**What the memoir is.** Image 133 has "cotte a:" in its margin, that is, annex a. No 13 has the same "cotte a." beside the sentence "Je Vous envoye à cet effet copie d'un memoire qu'à envoyé mon Conseiller intime de ce pays" (image 155), about the wish of the people of Düsseldorf to see their fortifications demolished like those of Mannheim. So the memoir was sent with no 13; its author is that privy councillor, not named. The link rests on this mark and on the subject.
+
+Terms of use: the page of the Bavarian State Archives (https://www.gda.bayern.de/footer/nutzungsbedingungen, 404 on 22 and 23 Dec 2026; read in the copy http://web.archive.org/web/20260213074623/https://www.gda.bayern.de/footer/nutzungsbedingungen) puts its digitised items under CC0 or the Public Domain Mark and asks for archive and shelfmark. The German Digital Library gives CC0 for this file. Neither names AI analysis or text mining. The site had no robots.txt (404) on 23 Dec 2026.
+
+## The code
+
+Four-figure groups, 1001 to 3399 in these pages, in no alphabetical order: words, syllables, endings, a few phrases. Some groups stand where the clear text has a stop or nothing (3384, 3242, 3222, 3179, 3010). Strokes under figures are not transcribed; their meaning is not established. It is **not** the code of 1804 in `gravenreuth1804`: 2436 is *à* here and *demande* there, 2494 is *du* here and *n* there.
+
+`key.tsv`: 1,370 groups, 763 with grade A, 607 with grade B (proposed only). The values come from a program that cuts the clear text into pieces, so an ending can stick to the wrong neighbour.
+
+## Test
+
+Protocol, target figures and key were hashed before the measure (local hashes only, `verification/GEL.txt`). Despatch no 15 was kept out of the key.
+
+| Key | Found in place | Share | Best of 200 permuted keys |
+|---|---|---|---|
+| grade A values | 81 of 84 | **0.964** | 0.179 (mean 0.073) |
+| grade A values of three letters or more (added afterwards) | 54 of 56 | 0.964 | 0.090 |
+
+Bar set beforehand: 0.80, 0.30 above the control, 60 groups. The program that measures was hashed with the key, before the clear text of no 15 was typed. Limits: whoever copied the figures of no 15 saw its clear text on the same image; the key was made by the program without it.
+
+## The four pages
+
+Two readers copied the figures; the second did not see the first copy, the key or the clear text. They agree on 563 of 565 groups; the two differences (2673 or 2672, 3312 or 3342) are on corrected figures and the words there are counted as probable. Both readers are Claude agents.
+
+- Reading: `reading/annex_a_end.md`; working translation: `reading/annex_a_end_en.md`; every word with its groups and key values: `verification/lecture.tsv`.
+- A word is sure only if all its groups have a grade A value that fits it. Elided words (l', d') count as words. The division into words and the probable words were made by one reader who knew the context; nobody has repeated that step.
+- 19 groups (20 places) are not in the key. Ten words were restored around some of them (Windeck, braconniers, spéculation, lucrative, ouvriers, braquer, indignation, peuple, écoutent, humanité). 3326 gives *bra* in two places, in *braconniers* and *braquer*.
+- Open: 1189, 1967, 1762, 3159, 1424, 2525, 2261 (a country beside Berg), 2608, 2367, 3174. In "cesser la [2310]e des contributions" 2310 is *vous* everywhere else, which does not fit.
+
+**What it says.** The people of Berg have been patient; soldiers sent to enforce payment in Windeck were met with respect. The rebuilding of the fortifications of Düsseldorf is another matter: the workmen's discontent broke out so seriously that the French general there turned cannon on the town. The writer asks for Berg to be brought inside the line of demarcation, or else for the works to be demolished and the requisitions ended. No 9 of 14 May (images 125-126) has the same two requests in clear text of the time, which fits.
+
+## Prior art (23 Dec 2026)
+
+No edition, key or decipherment of these four pages was found. Searched: this repository (catalogue, targets, pull requests and issues; nothing on Paris 1447; 584 and 2007 are other Bavarian files); DECODE, public search, "Cetto", 0 records; the web, four queries. **Not opened:** the biography of Cetto (*Anton Freiherr von Cetto (1756-1847)*), E. Weis's *Montgelas*, and the archives of the duchy of Berg, where the memoir may survive in clear. So no claim is made that the text is unknown.
+
+## Files
+
+`verification/PROTOCOLE.md` (protocol, French), `verification/paires/` (figures and clear text line by line; one reading, not repeated), `verification/outils/` (`apprendre.py` makes the key, `mesure.py` the test, `lecture.py` the word count). All three replay from the folder.
