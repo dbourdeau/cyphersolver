@@ -61,7 +61,7 @@ This test was blind: nothing had been decoded when the rule was written and hash
 
 Indicator 9, not used in the resolution, occurs here on five letters. Of the three settings left free, only B turned 4 gives words (*de hee*-ren hertogen). It is kept in `1687-09-10_fagel/indicator_9.tsv`, not in `key.tsv`.
 
-**No clear text of the passage is known to us; that does not prove there is none.** Opened: scans 1-52 of inv. 272, most of them as thumbnails; none found. Not searched: the rest of inv. 272, inv. 273, Hop's own papers, his letters to the States General. DECODE, public list, titles read for "1687" (15 records: Florence, Vienna, Brussels): none of Hop or of this archive. Two web searches gave nothing. Printed letters of Fagel or Hop from 1687 were not searched.
+**No clear text of the passage is known to us; that does not prove there is none.** Opened by eye, most of them at small size: all 240 scans of inv. 272 and all 123 scans of inv. 273 (January to April 1688); none found, and no other ciphered passage seen, so no further example of indicators 1, 2 or 9. A stray number inside a line could have been missed. Not searched: Hop's own papers, his letters to the States General. DECODE, public list, titles read for "1687" (15 records: Florence, Vienna, Brussels): none of Hop or of this archive. Two web searches gave nothing. Printed letters of Fagel or Hop from 1687 were not searched.
 
 ## What is inferred
 
@@ -89,7 +89,7 @@ Indicator 9, not used in the resolution, occurs here on five letters. Of the thr
 
 ## Leads
 
-- NL-HaNA 3.01.18 inv. 272-273, letters of Hop to Gaspar Fagel (`na_hits.jsonl`, line 4074, a raw hit never made a lead): one ciphered passage read, see "The letter to Fagel" above. Scans 53-240 of inv. 272 and all of inv. 273 have not been looked at.
+- NL-HaNA 3.01.18 inv. 272-273, letters of Hop to Gaspar Fagel (`na_hits.jsonl`, line 4074, a raw hit never made a lead): one ciphered passage read, see "The letter to Fagel" above. The rest of inv. 272 and all of inv. 273 were looked through at small size: no other ciphered passage seen.
 
 ## Images
 
