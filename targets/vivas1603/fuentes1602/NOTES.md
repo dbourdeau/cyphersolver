@@ -9,7 +9,7 @@
 
 "PDF" is the page of the library's file; folios are the modern pencil numbers, some hard to read. The numbers 18 and 12 are ours, from an inventory of the volume.
 
-**No. 18.** Francesco Guicciardini, ambassador of the Grand Duke of Tuscany, had proposed that the Grand Duke settle with his brother Don Pedro de' Medici, and has died. "Rodrigo de Mendoça", now ambassador, says he cannot go on with the matter without a commission. Fuentes is to let the Grand Duke understand, as if by way of advice and not in the King's name, that he should end the dispute. (The cipher has *Rodrigo Alodisio de Mendoça*. The middle name is struck out on the clear leaf.)
+**No. 18.** Francesco Guicciardini, ambassador of the Grand Duke of Tuscany, had proposed that the Grand Duke settle with his brother Don Pedro de' Medici, and has died. "Rodrigo de Mendoça", now ambassador, says he cannot go on with the matter without a commission. Fuentes is to let the Grand Duke understand, as if by way of advice and not in the King's name, that he should end the dispute. (The cipher has *Rodrigo a-lo-di-si-o de Mendoça*. The clear leaf has a struck-out passage after *Rodrigo*, which could not be read with certainty.)
 
 **No. 12.** Thanks to Fuentes for warning Archduke Albert of what Don Juan de' Medici intends in going to Flanders, and of the dealings of the Duke of Aarschot (*Ariscot*) and a Monsieur de "Rossio".
 
@@ -29,7 +29,7 @@ Six groups of no. 12 are hidden in a fold (end of L4); they count as groups with
 `../key.tsv` had 93 values proposed from context, 81 of them never tested. Twenty occur here:
 
 - **No. 12** (count announced in the protocol): 9 codes, 17 occurrences, all in place: 809, 201, 203:, 228, 243:, 185, 337, 428, 922.
-- **No. 18** (the clear had been read before the count was made, but the values were already public): 16 codes, 13 of them always in place. 201 and p miss once each, in the name struck out on the clear leaf. 323 "gar" is right in *encargaros* and wrong in *según*, where "gun" is needed.
+- **No. 18** (the clear had been read before the count was made, but the values were already public): 16 codes, 13 of them always in place. 201 and p miss once each, in *a-lo-di-si-o*, which the clear leaf does not have in its text. One of the five places of 762 *ver* is a word cut in the gutter (`CLEAR-COMPARED.md`). 323 "gar" is right in *encargaros* and wrong in *según*, where "gun" is needed.
 
 Fifteen of the twenty had never been tested, so 66 of the 93 are still untested. The status column of `../key.tsv` is unchanged; the evidence is in its notes.
 
@@ -50,7 +50,7 @@ Fifteen of the twenty had never been tested, so 66 of the 93 are still untested.
 
 ## Transcriptions
 
-Two of each, by separate AI agents of the same model. The second cipher copy was made from the images alone, by form. The two agree wherever both read a number; they differ in doubtful or cut digits (`diff` of the A and B files). The clear leaves were transcribed by the second agent without the cipher; the author of the key compared them with the images and did not make a full copy. `n18_clear.txt` and `n12_clear.txt` are the same texts with abbreviations expanded and struck words left out, for scoring. In n18_clear.txt, cut line ends are completed. No person has checked the signs or the texts.
+Two of each, by separate AI agents. The second cipher copy was made from the images alone, by form. The two agree wherever both read a number; they differ in doubtful or cut digits (`diff` of the A and B files). The clear leaves have two full copies, B and C, by two agents who did not have the cipher; C was made after the test. They have five disagreements, one of them in the running text (*mons* or *mos*), read again on the images by a third agent: `CLEAR-COMPARED.md`. No new value depends on them. `n18_clear.txt` and `n12_clear.txt` are the same texts with abbreviations expanded and struck words left out, for scoring. In n18_clear.txt, cut line ends are completed. No person has checked the signs or the texts.
 
 Hashes stayed on our machine.
 
