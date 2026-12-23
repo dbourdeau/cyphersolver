@@ -292,6 +292,22 @@
    ],
    "what": "Cetto's no 28 of 14 Apr 1797, 52 groups without clear text: 26 of 48 words sure with the tested key, 17 probable, 1 restored, 4 open. A second blind reader reached the same sentence.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Clear text of the 20 images of Paris 255 copied again by another agent, as clear text only: 31 places differ from reader A in about 5,870 words. A third reader checked the ones that could matter; two stay open. Declared scores unchanged.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Exploratory, after the fact: best overall match in order instead of first match, same six images: key_1797.tsv 0.940, key_2.tsv 0.927, best of 200 permuted keys 0.155. The declared results stand (0.884 passed, 0.786 failed).",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -353,11 +369,6 @@
     "item": "no 28 of 1797: groups 2128 (twice), 1668 and 1105, among them the name of the government",
     "blocker": "workable",
     "detail": "134 more images of Paris 255 have clear text between the lines and were not copied"
-   },
-   {
-    "item": "a copy of the clear text of the 20 images of Paris 255 made without looking at the figures",
-    "blocker": "not-attempted",
-    "detail": "both readers copied clear text and figures together"
    }
   ],
   "texts": [

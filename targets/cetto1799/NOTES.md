@@ -81,7 +81,7 @@ BayHStA, Gesandtschaft Paris 255, https://www.gda.bayern.de/mets/426fc551-3763-4
 
 **Rule.** The images, the six kept out, the bar (0.80, 0.30 above the control, 60 groups) and the order of the tests were hashed before any full-size image was seen (`verification/paris255/PROTOCOLE.md`, `FREEZE.txt`; local hashes only). Scores of the 900-pixel trial were known then.
 
-**Copies.** Two readers, blind to every key and to each other, agree on 6,624 of 6,642 groups (0.997; the lowest image 0.988). The clear text between the lines agrees on 0.979 of about 5,940 words, but each reader copied it together with the figures: a copy of the clear text made without looking at the figures **is still to do**.
+**Copies.** Two readers, blind to every key and to each other, agree on 6,624 of 6,642 groups (0.997; the lowest image 0.988). They copied the clear text between the lines together with the figures (0.979 of about 5,940 words agree); it was copied again later by another agent, as clear text only (below).
 
 | Key | Groups with an A value | Found in place (reader A / B) | Best of 200 permuted keys | Result |
 |---|---|---|---|---|
@@ -89,6 +89,10 @@ BayHStA, Gesandtschaft Paris 255, https://www.gda.bayern.de/mets/426fc551-3763-4
 | `key_1797.tsv`, from images 76, 77, 81, 82, 87, 88, 92, 100-102, 106, 107, 121, 125 | 1,255 of 2,424 | **0.884 / 0.885** | 0.143 | passed |
 
 Kept out: images 42, 70, 71, 138, 154, 211, from letters not used for the key; one of them, image 70, is at 0.783 alone. `key_1797.tsv` has 991 groups, 397 grade A.
+
+**The clear text, copied again.** Another agent copied the clear text of all 20 images on its own (`clear_2/`). Against reader A, about 5,870 words, it differs in **31 places**, accents, punctuation, spacing and ordinal signs set aside; most are endings and names. A third reader looked at the ones that could touch the key or the test, 26 questions, with the place but not the variants given (`clear_3/`). *Ravensberg* or *Ravensteign* (image 106) and *ses* or *sa* (image 211) stay open; *seroit* (image 102) and *la tournure* (image 211) are probably struck out. All 31: `clear_text_disagreements.tsv`. The hashed copies, keys and declared scores were not changed. Recomputed with the second copy, as an indication only: 0.883 for `key_1797.tsv`, 0.770 for `key_2.tsv`. A key rebuilt with the second copy differs in 13 groups, none of them in no 28.
+
+**A weakness of the measure, seen afterwards.** The declared measure takes the first match it finds, so one false match can throw off the rest of an image: with the 1799 key, image 138 gives 127 of 293. Taking the best overall match in order instead, same rule and 200 permuted keys, `key_1797.tsv` finds 0.940 and `key_2.tsv` 0.927 (0.939 and 0.924 with the second copy; best permuted key 0.155). This was chosen after seeing the results: **the failure of the 1799 key at 0.786 stands as declared**. Both sets of figures: `MEASURE_LATER.txt`.
 
 **Same code?** Compared afterwards, not a test: 287 groups have grade A in both keys; 209 have the same value and in 63 more one value contains the other (*mesure*, *mesures*). So it is the same code, or nearly, although the 1799 key misses the bar here as it did on the Montgelas sheet. That is why this is in the same folder. The keys are not merged. `key_1797_2.tsv` (1,196 groups, 559 grade A) was made after the test from all 20 images and has no test of its own.
 
