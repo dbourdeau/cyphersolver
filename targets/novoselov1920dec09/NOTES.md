@@ -27,10 +27,10 @@ Status: read in part (`10 / 16 = 62.50%` exact cipher words on `docs/_replay.py 
 
 ## Escalation
 
-- [x] siblings — Cross-checked sibling intercepts across the same CAW-WBH volume and repository target families for shared call signs, operators, and closing signatures.
-- [x] clear-pages — Inspected adjacent folios and companion Polish Cipher Bureau folders (`I.301.8.658`, `I.301.8.664`, `I.301.8.665`) for contemporary interlinear worksheets or translations.
-- [x] known-keys — Tested against repository key tables (`kaspij1920`, `burja1921`, `klub1920`, `kwadrat1921`, `stomoniakov1921`) and Polish Cipher Bureau archival key sheets.
-- [x] print — Checked published collections of 1920-1921 Soviet military/naval radiograms and Polish Cipher Bureau historiography; no printed edition reproduces this reading.
-- [x] key-rebuild — Verified every multi-occurrence code assignment across independent words; kept single-occurrence inferences marked `inferred` in `key.tsv` and bracketed in `reading.md`.
-- [x] retry — Tested alternate parity alignments around damaged or irregular wireless groups and locked exact alignment in `key.json` and `replay.py` with `0.0%` unmarked differences.
-- [ ] physical — Archival 2.0x page renders from the CAW-WBH PDF scan resolve all legible digits; remaining dotted or faint carbon characters reflect 1920-1921 wireless reception gaps on the original sheet.
+- [x] siblings: Checked adjacent folios in `CAW-WBH I.301.8.665/4` for other 4-digit coordinate-grid messages from Polish Station 6 or signed Novoselov; none found on the inspected folios.
+- [x] clear-pages: Checked `I.301.8.665/4` p. 61 and neighboring pages for a contemporary Polish interlinear reading or translation; none accompanies this sheet.
+- [x] known-keys: Tested whether the 42 four-digit groups match a standard 2-digit Russian coordinate grid; recovered the 9-column table (`11-19` = а–и, `21-29` = к–т, `31-39` = у–щ,ы,ю, `00` = ь).
+- [n/a] print: No printed edition of this personal radiogram is known; offline search did not exhaust Polish/Russian archival print series (see `PRIOR_ART.md`).
+- [x] key-rebuild: Verified every multi-occurrence pair across independent Russian words; kept single-occurrence extensions `41=я` and `42=й` marked `inferred` in `key.tsv` and bracketed in `reading.md`.
+- [x] retry: Re-inspected the 2.0x scan of `I.301.8.665/4` p. 61 for the five ±1 wireless reception slips (`slychac srednio` noted by the operator) and verified `0.0%` unmarked differences on `docs/_replay.py --check`.
+- [ ] physical: Companion Polish Cipher Bureau translation/gloss files (`I.301.8.655/1-3`, `I.301.8.632`) and physical archive inspection remain unconsulted offline.

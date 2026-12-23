@@ -1,5 +1,5 @@
 # Prior Art — `novoselov1920dec09` (Catalogue #11280)
 
-- **Key system (`key.tsv (newly recovered 9-column Russian coordinate grid)`)**: Recovered from ciphertext-only without contemporary worksheets.
-- **Target `#11280`**: No contemporary Polish Cipher Bureau reading, published decipherment, or repository issue/PR located for Station 6 intercept 1539. This submission is a pure ciphertext-only first break (`first_break: true`).
-- **Attribution**: Marked `first_break: true` with `outcome.method: "key recovered from ciphertext-only"`, crediting `caw-wbh`, `bourdeau`, and `agp1p7`.
+- **Searches conducted (2026-12-23)**: Checked `CAW-WBH I.301.8.665/4` p. 61 and adjacent folios (no interlinear Polish reading on the sheet), `catalogue.json` entry `#11280`, repository `targets/`, and GitHub issues/PRs.
+- **Unsearched archival/print sources**: Companion Polish Cipher Bureau translation/gloss files (such as `I.301.8.655/1-3` and `I.301.8.632`), Cryptiana, and printed Polish/Russian archival collections were not systematically searched offline.
+- **Status**: Because this message passed through the Polish Cipher Bureau and an alphabetical coordinate grid would have been straightforward for contemporary analysts, `first_break` is conservatively set to `false` and `prior_solution.exists` to `"unknown"`.
