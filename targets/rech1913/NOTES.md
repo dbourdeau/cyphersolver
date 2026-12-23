@@ -4,7 +4,7 @@ Status: read in part, open avenues. Key recovered from the ciphertext alone. 399
 
 ## The documents
 
-Pfälzer Musikantenland-Museum, Burg Lichtenberg, inv. 1984-1195, "Postkarten mit Geheimschrift im Dienste 'verschwiegener Liebe' des Hermann Rech, Etschberg". Record, 12 images, CC0: https://global.museum-digital.org/object/3162289. The cards are numbered here after the museum's image order (02, 04 ... 12); odd images are the picture sides. The museum gives no key and no reading.
+Pfälzer Musikantenland-Museum, Burg Lichtenberg, inv. 1984-1195, "Postkarten mit Geheimschrift im Dienste 'verschwiegener Liebe' des Hermann Rech, Etschberg". Record, 12 images, CC0: https://global.museum-digital.org/object/3162289. The cards are numbered here after the museum's image order (02, 04 ... 12); odd images are the picture sides. The museum's record gives no key and no reading; the key is in its photographs of the diaries (see The original key).
 
 ## The system
 
@@ -48,7 +48,7 @@ A second reader, given only the images and the frozen key, transcribed the six c
 
 ## Holes (25)
 
-04: weih (weis), verhprochen (versprochen), mitnander (einander). 12: "iht" (ist?). 10: "bend" (abend), gestern or gesteren. 08: Hermann (faint), "liesmal" (diesmal), "forgt" (folgt). 06: ja or da, "sreiben" (schreiben), bekomme, "nichtn" (nichts), war (twice), Ritz, grosartig, wusste, Antwort, grüssen, and five words destroyed or not read (estimate; one is probably Hermann, one nicht).
+04: weih (weis), verhprochen (versprochen), mitnander (einander). 12: "iht" (ist?). 10: "bend" (abend), gestern or gesteren. 08: Hermann (faint), "liesmal" (diesmal), "forgt" (folgt). 06: ja or da, "sreiben" (schreiben), bekomme, "nichtn" (nichts), war (twice), Litz, grosartig, wusste, Antwort, grüssen, and five words destroyed or not read (estimate; one is probably Hermann, one nicht).
 
 ## Prior work
 
@@ -56,16 +56,30 @@ Prior art, 22 Dec 2026: catalogue.json, targets/ and research/ of this repositor
 
 ## A seventh card, 8 December 1913 (found at the write-up, 22 Dec 2026)
 
-Image 144 of the 145 of diary inv. 1984-1049 (https://global.museum-digital.org/object/3114568, CC0). All 145 were looked at; it is the only cipher seen. Kusel, 8 December 1913, to Hermann Rech, 23rd Infantry Regiment, Landau. Read with the frozen key by one AI reader who had the key in hand; no second reading. 68 of 73 cipher words sure; not in the count above. Italics = in clear.
+Image 144 of the 145 of diary inv. 1984-1049 (https://global.museum-digital.org/object/3114568, CC0). All 145 were looked at; it is the only cipher message seen (the key on the facing page, image 145, was missed then). Kusel, 8 December 1913, to Hermann Rech, 23rd Infantry Regiment, Landau. Read with the frozen key by one AI reader who had the key in hand; no second reading. 68 of 73 cipher words sure; not in the count above. Italics = in clear.
 
 > Mei[n] lieber Hermann. Habe deinen Brief erhalten, herzlichen Dank dafür. Du must aber morchen mit der Karte zufrieden sein. Den Brief schreibe ich dir morchen Abend, dass ich dir gleich alles schreiben kann, was die Etschberger Bursch ge[sp]rochen haben. Die Zeit rükt immer näher heran, wo wir uns bald wiedersehn, denn ich freue mich doch so sehr darauf. Den Mittwoch erhälst du meinen Brief. *Ich wünsche dir* [d]ein liebes Herz *gute Besserung zu deinem Unwohlsein, bei mir geht es noch gut. Es grüßt* und küst dich herzl[ich dein]e Luis.
+
+## The original key (issue #3274, 23 Dec 2026)
+
+Tarruck Wheeler found the alphabet in Hermann Rech's own hand in both diaries: inv. 1984-1049, image 145, on the page facing the seventh card, and inv. 1984-1048, image 21. Under the first he writes that the secret signs are the same for the large and the small alphabet ("Es bleibt sich gleich im großen und kleinen A B C. die Geheimsilben bleiben dieselben"). Checked on both images at the review: his signs agree with `key.tsv` letter for letter except P and Z, where Luise writes the ordinary script letter, and K and W, two looped signs that are drawn alike on the cards too. X is a bar, Q and Y have their own signs; none of the three is used on the cards. The key here was recovered from the cards before the original was known.
+
+## Dates and names corrected (23 Dec 2026)
+
+Pointed out by Andrew Beling (comment on PR #3173, 22 Dec 2026) and Tarruck Wheeler (issue #3274), checked on the images at the review.
+
+- Card 10: postmark Ulmet, 16.1.14, so January and not July 1914; the place is Erdesbach, next to Ulmet.
+- Card 04: 13 July 1913, not 1915. The last figure is not clear by itself; the 1911 stamp and the address at the circus Mark, as on card 12 of 1913, speak for 1913. "Spittel", not "Kittel"; "Kätche", not "Käthe".
+- Card 12: circus Mark, Dudweiler.
+- Card 06: "Litz" is more likely than "Ritz" (the first sign is as tall as an l); still counted as a hole.
+- Tarruck Wheeler reads the postmark of card 02 as 4 March 1916, a month after the written date, and that of card 06 as October 1915. The review could see the 4 and the year 15, not the months.
 
 ## Remaining gaps
 
 - Card 06, words under the glue scars - blocker: illegible
 - Card 08, probable words - blocker: workable; the two readers differ or see only a slip
 - Margins of cards 02-12 in clear, not transcribed - blocker: workable
-- Card of 8 December 1913 - blocker: workable; needs a second, blind reader
+- Card of 8 December 1913, words lost at the damaged edge - blocker: illegible; a second, separate reading (issue #3274) gives the same text except "[me]in" for our "[d]ein"
 
 ## Transcription doubts
 
@@ -75,9 +89,9 @@ Image 144 of the 145 of diary inv. 1984-1049 (https://global.museum-digital.org/
 
 ## Escalation
 
-- [x] siblings: the card of 8 December 1913 found in diary 1984-1049; the 28 images of diary 1984-1048 looked through
+- [x] siblings: the card of 8 December 1913 found in diary 1984-1049; the 28 images of diary 1984-1048 looked through (the key on image 21 was missed then, see The original key)
 - [x] clear-pages: no decipherment on the cards or in the museum's record
-- [n/a] known-keys: a private alphabet; the museum has no key
+- [x] known-keys: the original key stands in both diaries; found after the key was recovered, by Tarruck Wheeler (issue #3274)
 - [x] print: no reading found, see Prior work
 - [x] key-rebuild: 20 signs, complete for these cards
 - [x] retry: second reading

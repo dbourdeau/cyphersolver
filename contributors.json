@@ -2,6 +2,16 @@
  "_about": "Everyone credited on a target (profile.json outcome.credits[].who is an id here). kind: project = this project; lead = the person who runs it (shown first on the Contributors page and the landing strip, not counted from credits); person = a living or modern contributor, scholar or organisation (ranked on the Contributors page); historical = earlier scholarship whose keys or editions are used (listed, not ranked); archive = contemporary keys and decipherments, chanceries, deciphering offices; database = DECODE and similar. github: logins, for matching pull requests and issues. aliases: other spellings found in the notes. Add a contributor here before crediting them; docs/_check_profile.py rejects an unknown id. bio: one sentence of at most 200 characters, shown on the contributor's page and card in place of the note; note is the full credit log, kept and shown folded on the person page. Write a bio whenever a note grows past 200 characters.",
  "contributors": [
   {
+   "id": "tarruckwheeler",
+   "name": "Tarruck Wheeler",
+   "kind": "person",
+   "github": [
+    "Tarrucks"
+   ],
+   "url": "https://github.com/Tarrucks",
+   "note": "Issue #3274 (23 Dec 2026): separate reading of the cipher postcards to Hermann Rech, a seventh card, and the original key in Rech's own hand (rech1913), with Claude."
+  },
+  {
    "id": "fagerlind",
    "name": "Gustav Fagerlind",
    "kind": "person",
