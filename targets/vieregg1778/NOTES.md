@@ -1,0 +1,53 @@
+# Vieregg (Munich) and Ritter (Vienna), 1778 (BayHStA, Gesandtschaft Wien 713): decoded, not read
+
+Status: **decoded, not read. No test was possible; the key is proposed, not validated.** Someone at the time wrote the clear text above 42 of 221 numbers. From those, and from context, we propose values for 110 of the 130 different numbers. Of the 147 coded words with no clear text above them, **79 rest on grade A values only** (0.537).
+
+Contributed by Brice Dudout, with Claude agents. No person has checked the copies or the reading against the images.
+
+## Documents
+
+Bayerisches Hauptstaatsarchiv (BayHStA), München, **Gesandtschaft Wien 713**, letters between Ritter, in Vienna, and Vieregg, 1778-1779: https://www.gda.bayern.de/mets/ba4cc36f-7e99-4a17-9360-0f2d97079bc5 . No image is copied here.
+
+| Image | Piece | Numbers | Clear text of the time |
+|---|---|---|---|
+| 66 left | end of a P.S., bound before a P.S. of 11 December 1778 | 23 | none found |
+| 72 right, 73 | undated P.S. | 170 | above 42 |
+| 123 right | Ritter's draft no. 29, Vienna, 18 March 1778 | 28 | none found |
+
+That the two P.S. are from Vieregg to Ritter comes from the archive's title and our earlier survey; they are not signed on these images.
+
+## What the undated P.S. seems to say
+
+Munich is working on the plan Ritter asked for, on what it would cede to the Imperial Court. He must say nothing until another plan is known; Munich's own is a last resort. If some part of the states must go to the house of Austria, by barter or by exchange for the districts it occupies in Lower Bavaria, he must insist on the return of twenty-one bailiwicks.
+
+The code spells out a year after the word *partage* (partition): [1322] three [1315] [1324] three. Both solvers took it as **1353**, and one read *Straubing* before it. The Bavarian dukes did divide Lower Bavaria in 1353, which fits, but we say so from general knowledge, and 1322, 1315 and 1324 are guesses.
+
+## Key
+
+`key.tsv`: 57 values of grade A (38 written above the numbers at the time, 19 from context), 26 of grade B, 27 of grade C.
+
+- **A**: written at the time, or found from context by two solvers blind to each other and fitting two places or more.
+- **B**: found by both, one place only.
+- **C**: the solvers differ, or only one proposes it.
+
+Some fit without help from the clear words: *au-tri-che* (923-867-674), *du-ché* (722-674), *du-pe* (722-1049), *au de-là* (923 992-750). *Mediating courts* (1304, 860-621-146) is disputed: the other solver read "deux Impératrices".
+
+## Checks
+
+- **Other Bavarian keys** (`reichlin1798`, `vieregg1798`, `mirandola1723`, `preysing1762`, `torring1718`, `cetto1799` in two states; five of them not yet in this repository): 3 to 9 numbers in common with the glossed values, 0 or 1 equal, never above shuffled keys. None applies.
+- **Test inside the glosses**: not possible, too few numbers come back.
+- **Test on images 24, 113 and 118**, kept out: not possible. We have them only 900 pixels wide, they give fewer than the eight passages required, and part of image 24 repeats image 123.
+- **Second solver**, added after the first two failed and fixed before it ran: same value for 19 of 20 context values fitting two places or more (14 required) and 26 of 35 fitting one. Shuffled values give 4 and 5 at most. It worked on the same text and is the same model, so this does not validate the key.
+
+## Limits
+
+- The coordinator saw the images reduced before writing the protocol.
+- All copyists and solvers are Claude agents. Hashes are local only.
+- In `verification/`, local folder names were taken out of the two instruction files and of `voisines.py`; the hashes in `GEL.txt` are those of the originals.
+- The second solver listed the file names of the working folder, without opening any file but its own.
+- The rest of the volume (227 images) was surveyed at 900 pixels only: a clear copy could be there. Gesandtschaft Wien 715 was not looked at.
+- Prior art: this repository only. DECODE, Cryptiana, HCPortal and the printed literature on 1778-1779 were **not** searched.
+
+## Files
+
+`transcription/`, `reading/` (with English), `key.tsv`, `verification/` (protocol, amendment, hashes, copies, frozen key, programs, results; in French).
