@@ -1,0 +1,324 @@
+{
+ "schema_version": 1,
+ "target": "stade1700",
+ "title": "Charles XII to Gyllenstierna, 24 May 1702, and the Council of the Realm to Gyllenstierna, 14 June and 6 August 1710: the Karl1700 nomenclator (NLA Stade Rep. 5a Nr. 670)",
+ "documents": [
+  {
+   "id": "1702",
+   "read": "read",
+   "shelfmark": "Niedersächsisches Landesarchiv, Abt. Stade, Rep. 5a Nr. 670, fols. 18r-19v (aufn_0019-0021)",
+   "date": "Praga near Warsaw, 24 May 1702",
+   "year": 1702,
+   "country": "Sweden",
+   "route": "Charles XII -> Nils Gyllenstierna",
+   "places": {
+    "from": "Praga near Warsaw",
+    "to": "Stettin"
+   },
+   "language": "Swedish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate collection"
+    ],
+    "source": "Registered clear copy, Riksarkivet, Riksregistraturet SE/RA/1112.1/B/629, A0039124_00919-00921; found after the reading and used to check it.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 345,
+    "unit": "code groups",
+    "measured": true,
+    "file": "decryption_1702.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "good",
+    "notes": "One reading from enlarged crops of the images, read a second time against fresh crops by the same agent on 23 Dec 2026. No independent second transcription."
+   }
+  },
+  {
+   "id": "1710aug",
+   "read": "read in part",
+   "shelfmark": "Niedersächsisches Landesarchiv, Abt. Stade, Rep. 5a Nr. 670, fols. 40r-42r (aufn_0041-0044)",
+   "date": "Stockholm, 6 August 1710",
+   "year": 1710,
+   "country": "Sweden",
+   "route": "The Council of the Realm -> Nils Gyllenstierna",
+   "places": {
+    "from": "Stockholm",
+    "to": "Stade"
+   },
+   "language": "Swedish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of the time in the file; no clear copy found.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 802,
+    "unit": "code groups",
+    "measured": true,
+    "file": "decryption_1710aug.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "good",
+    "notes": "One reading from enlarged crops of the images, read a second time against fresh crops by the same agent on 23 Dec 2026. No independent second transcription."
+   }
+  },
+  {
+   "id": "1710jun",
+   "read": "not read",
+   "shelfmark": "Niedersächsisches Landesarchiv, Abt. Stade, Rep. 5a Nr. 670, fols. 44r-46r (aufn_0045-0047)",
+   "date": "Stockholm, 14 June 1710",
+   "year": 1710,
+   "country": "Sweden",
+   "route": "The Council of the Realm -> Nils Gyllenstierna",
+   "places": {
+    "from": "Stockholm",
+    "to": "Stade"
+   },
+   "language": "Swedish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of the time in the file; no clear copy found.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 547,
+    "unit": "code groups",
+    "measured": true,
+    "file": "decryption_1710jun.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "good",
+    "notes": "One reading from enlarged crops of the images, read a second time against fresh crops by the same agent on 23 Dec 2026. No independent second transcription."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "nomenclator"
+  ],
+  "summary": "Numerical nomenclator, codes in alphabetical order, letters, syllables and words; a loose 8 announces three-digit groups and a loose 9 four-digit groups. In the letter of 14 June 1710 the digits run together without separators. Distinct groups counted over 1702 and 6 Aug 1710: 371.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 371,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "names",
+    "places",
+    "syllables"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "digit_groups": {
+   "width": "3-4",
+   "separation": "spaces"
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "The letter of 1702 has a registered clear copy in the Riksregistraturet (A0039124_00919-00921), found after the reading. No decipherment or clear copy found for the two letters of 1710.",
+   "found": "after reading",
+   "used": true
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Gustav Fagerlind (contributor) chose the file and directed Claude (AI), which transcribed, rebuilt the key from the glosses of 1700, read and translated.",
+  "models": [
+   "Claude (Anthropic)"
+  ],
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "The letters of 1702, 6 Aug 1710 and 14 June 1710 transcribed from the DDB images by Claude (AI).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "key from source",
+   "what": "Key rebuilt from the decipherments of the time over the King's letters of 29 March, 13 May and 16 July 1700 in the same file; gaps filled from the alphabetical order.",
+   "technique": [
+    "plaintext matching",
+    "key-structure hypothesis"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "what": "Letter of 24 May 1702 read with that key, then compared with the clear copy in the Riksregistraturet, found afterwards; ten values corrected.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "what": "Council letter of 6 Aug 1710 read with the same key; 116 values added from context (grade D) and 40 probable (grade E).",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "what": "Council letter of 14 June 1710 decoded with the same key; the run-together digits split by both restart rules, keeping the split with more known groups. About two thirds of the groups have values; not read as sentences.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "what": "K1710 (Dudout) and the fol. 106 key (Kvant) applied: no fit. Riksregistraturet B/647, B/649, B/650 and Stade Nr. 916 searched for clear copies of the 1710 letters: none.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "All digits read a second time against fresh crops of the images; one correction in 14 June 1710 (44v L21).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "The key was rebuilt from the decipherments of the time written over three earlier letters in the same key in the same file, then extended from the alphabetical order and from context.",
+  "first_break": false,
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "key extended or corrected"
+  ],
+  "verification": [
+   "independent clear copy"
+  ],
+  "provenance": "contributed",
+  "fraction_read": 0.862,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "credits": [
+   {
+    "who": "fagerlind",
+    "role": "new cipher",
+    "note": "found that fols. 18-19 and 40-46 are in cipher and carry no decipherment",
+    "date": "2026-12-23"
+   },
+   {
+    "who": "fagerlind",
+    "role": "solution",
+    "note": "transcriptions, key, readings and translations, with Claude (AI)",
+    "date": "2026-12-23"
+   },
+   {
+    "who": "kvant",
+    "role": "historical research",
+    "note": "inventory and keys of Rep. 5a Nr. 670 (Zenodo 10.5281/zenodo.25372158); first break of the Council's letter of 22 Nov 1710 (10.5281/zenodo.25372997)",
+    "date": "2026-12-18"
+   },
+   {
+    "who": "dudout",
+    "role": "historical research",
+    "note": "K1710 and stade1710, tested against these letters (no fit)",
+    "date": "2026-10-27"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "1710aug: 44 words with an unread group or a supplied letter, mostly codes that occur once or twice",
+    "blocker": "workable",
+    "detail": "Another letter in this key or the Council's draft would settle them."
+   },
+   {
+    "item": "1710aug: 28 words on probable (grade E) values",
+    "blocker": "workable"
+   },
+   {
+    "item": "1710jun: 202 of 547 groups without value; uncertain splits after clear text",
+    "blocker": "workable"
+   },
+   {
+    "item": "No clear copy of the 1710 letters",
+    "blocker": "needs-physical-access",
+    "detail": "The Council's drafts are in Riksarkivet and not online."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1702",
+    "label": "Charles XII, Praga near Warsaw, 24 May 1702 (fols. 18r-19v)",
+    "transcription": "transcription_1702.txt",
+    "decryption": "decryption_1702.txt",
+    "reading": "reading_1702.txt",
+    "translation": "translation_1702.txt",
+    "language": "sv",
+    "state": "read",
+    "clear_markup": "⟨⟩",
+    "read_share": 0.96,
+    "cipher_words": 173,
+    "holes": 7,
+    "reading_review": {"grade": "A", "by": "PR review of #3379 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read the Swedish with its English: connected period sentences throughout. Key output compared with the reading word by word: 7 of 173 cipher words have a letter supplied or changed, now marked. The clear copy in Stockholm and the scans at Stade were not opened."},
+    "summary": "Orders Gyllenstierna to march at once with the troops of Pomerania and Bremen and Count Mellin's infantry regiment by the direct road to Kraków, keeping discipline, provisioning from the inhabitants and sparing the noble manors. Registered clear copy in the Riksregistraturet."
+   },
+   {
+    "doc": "1710aug",
+    "label": "The Council, Stockholm, 6 August 1710 (fols. 40r-42r)",
+    "transcription": "transcription_1710aug.txt",
+    "decryption": "decryption_1710aug.txt",
+    "reading": "reading_1710aug.txt",
+    "translation": "translation_1710aug.txt",
+    "language": "sv",
+    "state": "read in part",
+    "clear_markup": "⟨⟩",
+    "read_share": 0.823,
+    "cipher_words": 430,
+    "holes": 76,
+    "reading_review": {"grade": "B", "by": "PR review of #3379 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read the Swedish with its English: the argument is connected from start to end (Danish fleet, landing in Scania, three regiments to be kept ready), with holes marked in place; two passages of about a line each stay broken. 354 of 430 cipher words by the strict count, probable words as holes."},
+    "summary": "Denmark is preparing to ferry Russian troops into Sweden while landing in Scania; the Swedish fleet and the army in Scania are weak; Gyllenstierna is to keep three regiments ready in secret to embark when the Swedish squadron comes off Rügen."
+   },
+   {
+    "doc": "1710jun",
+    "label": "The Council, Stockholm, 14 June 1710 (fols. 44r-46r)",
+    "transcription": "transcription_1710jun.txt",
+    "decryption": "decryption_1710jun.txt",
+    "language": "sv",
+    "state": "decoded, not read",
+    "clear_markup": "⟨⟩",
+    "summary": "Money and troops for Finland and the fleet; about two thirds of the groups have values, not yet read as sentences."
+   }
+  ],
+  "key_file": "key.tsv"
+ }
+}
