@@ -16,7 +16,7 @@ Part of this code was already in print. Chiharu Inaba (2011, "Nichiro senso-chu 
 
 Five entries are in both sets, with the same meaning each time: `abubus` now, `andjali` reaching, `anglify` two, `ankyra` entering port, `halosel` also. This is the same book, and the structure is Tomokiyo's finding.
 
-Nothing on these files was found on 23 December 2026 in this repository, its issues and pull requests, or DECODE's public search. The HCPortal AI register has no record of it (searched in the review of #3350). It is not a commercial code: the entries are Japanese verb endings and particles in iroha order. No printed code book was opened to look for the source of the word list.
+Nothing on these files was found on 23 December 2026 in this repository, its issues and pull requests, or DECODE's public search. The HCPortal AI register has no record of it (searched in the review of #3350). It is not a commercial code: the entries are Japanese verb endings and particles in iroha order. To look for the source of the code words, both word lists were later compared with the machine-read text (OCR, Internet Archive) of six printed commercial codes, among them Lieber (1896), and of four Portuguese dictionaries (one volume only for two of them); the Berne Official Vocabulary itself was not found (`word-lists/NOTES.md`).
 
 ## The key
 
