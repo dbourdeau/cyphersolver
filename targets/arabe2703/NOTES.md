@@ -1,6 +1,6 @@
 # BnF Arabe 2703, *Hall al-rumuz wa-fakk al-aqlam wa'l-tilasmat*: a handbook of secret alphabets, whole book
 
-Status: in progress (the study of the book is done; no page is written until the user decides)
+Status: no write-up (the study of the book is done; notes only, no page on the site, 23 Dec 2026)
 
 **No Arabist has checked any of this.** All readings of Arabic and all sign cuts are by a model from the Gallica images.
 
