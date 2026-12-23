@@ -52,7 +52,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 11349 · class C · priority 5.0 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 11349 · class C · priority 5.0 · attempted, open</p>
   <h1>Ser Antonio da Colle to Niccolo Michelozzi (Rome, 1491): clear letter with about six cipher runs, no decipherment</h1>
   <p class="sub">Another letter of the same series as catalogue 11298 with runs of the same sign set (division sign, digits, Greek-like letters), so the runs of cc. 40r, 44r and others can be read together.</p>
   <dl class="facts">
@@ -91,20 +91,24 @@ THE CIPHER
     - Manus record: https://manus.iccu.sbn.it/o/manus-api/title?id=612819
 
 WHAT IS KNOWN
-  Status: Not described as cipher in Manus; found by visual paging 19 Dec 2026. Same hand, place and months as catalogue 11298 (c. 40r, 27 Jan 1491).
-  Outcome so far: not yet attempted by the project
+  Known so far (checked 21 Oct 2026): c. 44r is transcribed. A key proposed from the glossed letters of Lorenzo de' Medici (targets/michelozzi1490) failed its fixed test (coverage 0.742 against a bar of 0.80).
+  Still open: Another letter of da Colle in this cipher, decoded once with the proposed key unchanged.
+  History and prior art: Not described as cipher in Manus; found by visual paging 19 Dec 2026. Same hand, place and months as catalogue 11298 (c. 40r, 27 Jan 1491).
+  Outcome so far: attempted, open: decoded, not read (targets/dacolle1491, PR #3261)
   Prior-art check: open as far as checked (19 Dec 2026: known.py on the shelfmark, Manus not describing this piece as cipher; no edition, DECODE, Tomokiyo or Lasry hit found)
   Check first: Transcribe the runs of cc. 40r, 41r, 44r together (one hand, one system), look for repeated groups; clear context gives cribs (Rome, castellan, Perugia).
   Class C: no key and no deciphered sibling is known, so expect a ciphertext-only attack.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/dacolle1491/NOTES.md
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/michelozzi1490/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/dacolle1491/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/dacolle1491/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -144,7 +148,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/dacolle1491/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+11349&amp;target=catalogue+11349
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -160,12 +164,12 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> Runs of ciphertext in the sign set of c. 40r (digits, the division sign, Latin letters and Greek-like forms) set in clear context (Roman news); the longest run fills about 1.5 lines mid-page. No gloss. (BNCF Ginori Conti 29.91.d (Teca idr BNCF0003832102, seq. 87), c. 44r viewed 19 Dec 2026 at full size and in enlarged crops; checked 2026-12-19 by dbourdeau with Claude (Ginori Conti paging))</p>
 <h2>What is known</h2>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 21 Oct 2026</span> c. 44r is transcribed. A key proposed from the glossed letters of Lorenzo de' Medici (targets/michelozzi1490) failed its fixed test (coverage 0.742 against a bar of 0.80).</p><p class="ko"><i class="o">open</i> Another letter of da Colle in this cipher, decoded once with the proposed key unchanged.</p>
 
-
-<p><b>Status and prior art.</b> Not described as cipher in Manus; found by visual paging 19 Dec 2026. Same hand, place and months as catalogue 11298 (c. 40r, 27 Jan 1491).</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project. Prior-art check: open as far as checked (19 Dec 2026: known.py on the shelfmark, Manus not describing this piece as cipher; no edition, DECODE, Tomokiyo or Lasry hit found).</p>
+<p><b>History and prior art.</b> Not described as cipher in Manus; found by visual paging 19 Dec 2026. Same hand, place and months as catalogue 11298 (c. 40r, 27 Jan 1491).</p>
+<p><b>Outcome so far.</b> attempted, open: decoded, not read (targets/dacolle1491, PR #3261) Prior-art check: open as far as checked (19 Dec 2026: known.py on the shelfmark, Manus not describing this piece as cipher; no edition, DECODE, Tomokiyo or Lasry hit found).</p>
 <p><b>Check first.</b> Transcribe the runs of cc. 40r, 41r, 44r together (one hand, one system), look for repeated groups; clear context gives cribs (Rome, castellan, Perugia).</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/dacolle1491/NOTES.md" rel="noopener">targets/dacolle1491/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/dacolle1491" rel="noopener">the folder</a>)</li><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/michelozzi1490/NOTES.md" rel="noopener">targets/michelozzi1490/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/michelozzi1490" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -188,7 +192,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=d793d8d3"></script>
+<script src="catalogue-data.js?v=a82e807c"></script>
 <script src="site.js?v=24d6371d"></script>
 </body>
 </html>
