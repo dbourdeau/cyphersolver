@@ -22,7 +22,7 @@
    },
    "length": {
     "tokens": 250,
-    "distinct": 86,
+    "distinct": 85,
     "unit": "code groups",
     "measured": true,
     "file": "transcription.txt"
@@ -31,7 +31,8 @@
     "by": "llm from images",
     "source": "BNE Digital viewer page 5, single-page PDF (one embedded image 1654 x 2473 px), CC BY 4.0",
     "image_quality": "good",
-    "notes": "Five readings are doubtful (181?, 75?, 45?, 104?, 120?); the measured distinct count of 86 counts 104? apart from 104, so the plain value count is 85. The long pen-stroke running through most groups is not transcribed; whether it carries meaning is open."
+    "corrections": 4,
+     "notes": "Four groups changed on 23 Dec 2026 (11.14, 13.14, 14.6, 17.11; NOTES.md). Three readings are doubtful (181?, 104?, 120?); the measured distinct count of 85 counts 104? apart from 104, so the plain value count is 84. The long pen-stroke running through most groups is not transcribed; whether it carries meaning is open."
    }
   }
  ],
@@ -41,9 +42,9 @@
    "homophonic",
    "nomenclator"
   ],
-  "summary": "Numeric cipher of 250 groups between a clear Spanish opening and closing; 85 distinct values from 10 to 224. As proposed by prinz-ai (issue #2501, 16 Dec 2026): a mixed alphabet and CV syllabary with homophones, a single horizontal stroke marking a letter or syllable, plus a separate unbarred series of word codes and an unbarred 224 treated as silent.",
+  "summary": "Numeric cipher of 250 groups between a clear Spanish opening and closing; 84 distinct values from 10 to 224. As proposed by prinz-ai (issue #2501, 16 Dec 2026): a mixed alphabet and CV syllabary with homophones, a single horizontal stroke marking a letter or syllable, plus a separate unbarred series of word codes and an unbarred 224 treated as silent.",
   "symbol_kind": "digits",
-  "distinct_symbols": 86,
+  "distinct_symbols": 85,
   "diacritics": {
    "used": true,
    "note": "A single horizontal stroke through a group marks a letter or syllable; an unbarred number is a separate entry (proposed, checked only for 36)."
@@ -77,17 +78,18 @@
    "transcription"
   ],
   "attack": "ciphertext-only",
-  "human_role": "Daniel Bourdeau pasted the project's task brief for catalogue no. 1599; no target-specific intervention recorded.",
+  "human_role": "Daniel Bourdeau pasted the project's task brief for catalogue no. 1599; no target-specific intervention recorded. On 23 Dec 2026 Brice Dudout read three contested signs on a picture sheet, without seeing the wanted reading.",
   "tools": [
    "solve_homophonic.py (letter-level homophonic annealer, es-golden-age-nospace order 5)",
    "Claude in Chrome for the BNE Digital viewer"
   ],
   "models": [
-   "claude-sonnet-5-5"
+   "claude-sonnet-5-5",
+   "claude-opus-5-6"
   ],
   "sessions": 1,
   "first_date": "2026-11-04",
-  "last_date": "2026-12-16"
+  "last_date": "2026-12-23"
  },
  "solution": [
   {
@@ -207,6 +209,13 @@
    "technique": ["key matching"],
    "what": "mikaelhammarlind-spec (issue #2686) checked transcription.txt against the BNE image group by group (a blind second reading of lines 2-20 agreed 246/246; same five doubts) and applied the DECODE R1688 key sheet unchanged: 62 of 250 groups, 15 of 85 values, German word codes without syntax, so not the key. His counts; R1688's transcription is behind the DECODE login and was not rechecked in review. R1687 and R1673 untested.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "technique": ["other"],
+   "what": "Eleven lines copied blind by two model readers (Claude Opus 5.6, told neither document, language, key nor reading; rule hashed beforehand): 134 of 134 groups not under review agree with the folder in each copy. Contested signs then chosen by a person (Brice Dudout) on a picture sheet. 13.14 128 to 123 (negociare) and 17.11 13 to 43 (yr) read; 11.14 75? to 45 and 14.6 45? to 46 move two key rows; semeiante becomes a hole (15.3 read three ways). Read word slots 94 to 95 of 107. docs/_validate.py not run again.",
+   "result": "partial"
   }
  ],
  "outcome": {"validation": {"date": "2026-12-16", "model": "es-golden-age-nospace", "file": "validation.tsv", "tokens": 235, "types": 73, "tokens_per_type": 3.22, "score": -1.91, "nulls": {"random keys": {"n": 200, "mean": -3.288, "sd": 0.14, "max": -2.887, "z": 9.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.127, "sd": 0.025, "max": -2.097, "z": 8.7, "p": 0.1429}}, "power": -2.094, "verdict": "pass", "notes": "claimed per-occurrence score -1.91; polyphony 0.0; 15 unread tokens left out; annealer on the real text from random keys reached -2.094"}, 
@@ -220,7 +229,7 @@
   "fraction_read": 0.944,
   "fraction_read_method": "measured",
   "fraction_read_unit": "tokens",
-  "fraction_read_source": "236 of 250 groups carry a key value (key.tsv applied by decode.py); the 14 unkeyed groups are 224 x4, the unbarred 36 at line 2 group 4 and 154, 181, 72, 202, 48, 119, 150, 139, 44. Several keyed values are marked open (83, 120, 128) and nine word codes are conjecture, so this measures coverage, not certainty.",
+  "fraction_read_source": "236 of 250 groups carry a key value (key.tsv applied by decode.py); the 14 unkeyed groups are 224 x4, the unbarred 36 at line 2 group 4 and 154, 181, 72, 202, 48, 119, 150, 139, 44. Several keyed values are marked open (83, 120) and nine word codes are conjecture, so this measures coverage, not certainty.",
   "key_file": "key.tsv",
   "key_evidence": "Continuous seventeenth-century Spanish diplomatic prose across 20 lines (Venice, ambassadors, the closing); the same syllable blocks read consistently in three vowel orders; the clear closing 'Guarde Dios' fixes 37 = G, 126 = AR and supports 44 = Dios. No parallel clear text, held-out passage or period key.",
   "provenance": "mixed",
@@ -252,6 +261,13 @@
     "note": "Checked this project's transcription group by group against the BNE image (blind second reading of lines 2-20: 246/246) and tested DECODE R1688 against the letter (negative) (issue #2686)",
     "date": "2026-12-18",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/2686"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "note": "With Claude (Anthropic): eleven lines copied blind twice on the BNE image and contested signs read by Brice Dudout; four groups changed (negociare, yr read; semeiante a hole), 94 to 95 of 107 word slots",
+    "date": "2026-12-23",
+    "source": "pull request (review/blind2/)"
    }
   ],
   "texts": [
@@ -274,9 +290,9 @@
     "translation": "english.txt",
     "summary": "Leopold I thanks Charles II for his letter of 8 February, asks him to have his ambassador in Venice inform the imperial ambassador there of what is negotiated about Italian affairs, so that they act in concert, and closes as 'good uncle and brother'.",
     "cipher_words": 107,
-    "holes": 13,
-    "read_share": 0.879,
-    "note": "Submitter's count of word slots (94 of 107 without a word-code gap or disputed unit), not run through research/reading_audit/v2_score.py; to be re-measured at write-up.",
+    "holes": 12,
+    "read_share": 0.888,
+    "note": "Word slots without a word-code gap or disputed unit: 94 of 107 by the submitter's count, 95 of 107 since 23 Dec 2026 (negociare and yr gained, semeiante lost; NOTES.md), not run through research/reading_audit/v2_score.py; to be re-measured at write-up.",
     "floor_used": false
    }
   ],
@@ -290,11 +306,11 @@
     "blocker": "no-key-material"
    },
    {
-    "item": "three cancellations (181?, 104?, 14), position 214 (13 or 43), open readings 83, 128, 120?, five transcription doubts",
-    "blocker": "workable",
-    "detail": "open BNE viewer page 5 and look again"
+    "item": "three cancellations (181?, 104?, 14) and open readings 83, 120?",
+    "blocker": "illegible",
+    "detail": "re-read blind on the BNE image on 23 Dec 2026: 181, 14, 83 and 120 copied again as they stand (83 and 120 have one use each), 15.3 read three ways (104, 141, 101)"
    }
   ],
-  "notes": "Key proposed by prinz-ai (issue #2501, 16 Dec 2026). Next: open the BNE image for the five doubts and position 214; look for a nomenclator sheet of the imperial court (DECODE R1673, R1687, R1688 are variable-length numerical keys, see key_search.md) for the nine word codes and 224."
+  "notes": "Key proposed by prinz-ai (issue #2501, 16 Dec 2026). Next: look for a nomenclator sheet of the imperial court (DECODE R1673, R1687, R1688 are variable-length numerical keys, see key_search.md) for the nine word codes and 224."
  }
 }
