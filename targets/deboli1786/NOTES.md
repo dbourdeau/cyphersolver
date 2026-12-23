@@ -60,10 +60,30 @@ Content: Deboli has handed Vice-Chancellor Ostermann his written observations on
 Branicki-Czartoryski affair) and sends them to the King, with a passage added for Ambassador Stackelberg, whose agreement is
 the condition for success in St Petersburg; Sedler presented the memorandum only on the Sunday.
 
+## Key K4 and the despatches of 1783 (`k4/`, 23 Dec 2026)
+
+Brice Dudout with Claude Opus 5.6 agents. **K4 is proposed, not validated.** It was learnt on 19 cipher/clear pairs (the 16 of K3
+plus the three pieces K3 was tested on) by a new aligner that keeps word boundaries and gives each group a distribution of values,
+with bounds taken from the alphabetical order of the code, and it is read with a beam decoder and a character language model
+(`k4/tools/k4lib.py`; the driver that ran the measurements is not published because it holds a local path; its hash is in
+`k4/GEL-1-prereg-cle.sha256`). The protocol (`k4/PREREG-K4.md`, in French) was hashed before any test piece was transcribed.
+
+- **Test A**, the held-out despatch of 10 Nov 1786 (ZbPop 2 scans 183 right - 184 left, 490 groups), against the cabinet's clear in
+  AKP 269 (scans 325 right - 327 left), opened after the decoding was hashed: **0.751** of the words, best of 200 shuffled keys
+  0.016: **partial** (K3 on the same piece: 0.646). The clear was transcribed a second time, blind, after the measurement: 686 of
+  689 words agree.
+- **Test B**, three despatches of 1783 in AGAD Zbiór Popielów 9 (12 Aug, 19 Aug, 10 Oct 1783; 389, 533 and 542 groups) with no clear
+  opened: the decoding beats all 200 shuffled keys in language-model likelihood on all three. This shows running French; it does
+  not measure accuracy. The decodings (`k4/decodage/*.dec`, unknown values in brackets) are **decoded, not read**. Their content
+  is **existing**: the cabinet's clears of 1783 are very probably in AKP 265, which we kept unopened as a blind control. The
+  date read on the first piece (12 Aug) is not checked, and its decoding mentions the Grand Duchess's confinement, which took
+  place on 9/20 Aug 1783. That is one more reason to read these decodings with care.
+
 ## Remaining gaps
 
 - 5 unresolved groups (774, 77x, 1039, 2036a, 279) and 8 restored (1602, 1165, 2255, 3551a, 1162, 1593b, 106, 2064) - blocker: open-codes; no usable attestation in the 18 other pairs; three possible digit misreadings (974, 1059, 2084) need a second reader of the scan
-- K3 not validated (0.645 against 0.85) - blocker: open-codes; truncated values cap the measure; a K4 would need new pairs and a new held-out piece
+- K3 not validated (0.645 against 0.85); K4 not validated either (0.751 on Z2-183, 23 Dec 2026) - blocker: open-codes; a K5 needs new pairs and a new held-out piece
+- the three 1783 despatches in k4/ decoded, not read - blocker: open-codes; reading by sense and a second reader to do; clears very probably in AKP 265 (kept unopened)
 - the rest of the despatch (scan 147) and the other 3865 pieces of ZbPop 2 and 3 - blocker: open-codes; K3 is partial, and unread pieces are kept unopened as held-out material for the next key
 
 ## Escalation
