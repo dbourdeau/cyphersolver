@@ -151,6 +151,63 @@
    ],
    "what": "Here: slip read by reflection and context: the Emperor is to be told that the Duke of Brunswick leads a disorderly life with loose women, bought a whole house for a public [?] and had [?] built, so that His Majesty has cast his disfavour on him. The writer is not consistent (W for M in Mayt., w kept in werden; t/f/k alike; u/n and e/o swapped). _check_reading: 50 words, hole rate 0.14, 2 of 5 sentences clean. Five words open; by the sentence measure (2 of 5 clean) the slip stays decoded, not read.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "access",
+   "what": "Here: the archive host was blocked by this session's network; allowed. Every image URL then returned HTTP 500 (max, min, default, thumbs; padded file names as in the METS), the PDF download gave 'Digitalisat nicht verfügbar', and an image of another fonds (Z 6 Nr. 391) failed the same way; polled every 2-3 minutes for over an hour. Unpadded file names return a placeholder image, not the page.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "access",
+   "what": "Here: the archive's METS files (xslt/index.aspx?xml=Z_44__A_9a_Ic_<volume>-producer.xml) list more digitised volumes than the series was searched in: Nr. 1 Bd. IV (1610-11, 218 images), Nr. 4 Bd. Ia (379), Bd. II (656), Bd. IIa (268), Bd. III (239), Nr. 7 (94), Nr. 8 (905), about 2,760 images not searched for cipher.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis"
+   ],
+   "what": "Here: whether line 6 eqou is 'oben' under a 180-degree turn (b->q) rather than a top-to-bottom reflection (b->p). Against: every other b on the slip is written p (bericht, Braun-, leben, Weibern, bawen, haben) and every d is q (der x3, werden, dass, unordentlich, dann, und, die, Ungnad), so the writer reflects; eqou is 'oden' as written and 'oben' stays a reading against the letters.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "literature search",
+   "what": "Here: web search for Heinrich Julius of Brunswick in Prague 1611 (mistress, house, disfavour) and for an edition of the Alairt reports. Deutsche Biographie: he stayed in Prague until his death (30 Jul 1613) with a short break in 1611/12; nothing on a house or a woman; no edition of the reports found. de.wikisource (ADB) not reachable from this session.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "verification",
+   "what": "Here: slip reading measured with research/reading_audit/v10_relabel.measure_text: 45 words, 2 holes ([?Zoddeln], [?oben]), read share 0.956; _check_reading: 49 tokens, 4 of 5 sentences clean. The profile's 0.86 dated from the five open words of 27 Oct.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "access",
+   "what": "Here: the archive's image server answered again (about 00:50 CET, 20 Dec 2026); the eleven listed 1610 images, Nr. 1 Bd. III image 80 and the slip (Nr. 4 Bd. I image 400) fetched at 2499 px. They are microfilm scans of two-page openings: the page is about 830 px wide, the pale cipher lines about 7 px high.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "transcription",
+   "what": "Here: the gloss (decipherment of the time) of the 18 May 1610 letter transcribed line by line from 3x crops (texts/letter1610-05-18_gloss.txt): the Passau soldiery, 2 regiments of foot and 1500 horse raised, Tschernembl and Hofkirchen at audience, the Prague towns to be mustered, the Jülich affair in council, Brandenburg's electorate rumoured to go to Brunswick. Measured: 338 words, 46 doubtful or unread, read share 0.88.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "verification",
+   "what": "Here: the cipher lines under two gloss lines read by reflection: 'qv gaotroyfou qoava vaqy zv' = das guetachten darauf auch zu (gloss: dass Guttachten darauf auch zu-), and 'Z. LogXmout ta aot auuq 1500. ta pyoaqt' = 2. Regiment zu fus und 1500 zu pferdt (the number in clear, not glossed). The gloss follows the cipher word for word; the writer's letter forms vary (a for u, o for c). A third check (the line under 'hinterblieben ... dan es in grosser') gave '... bewoten dann e[s] in grot[sser]' and did not settle the doubtful gloss word.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "access",
+   "what": "Here: Nr. 2 Bd. III-IV (50 images, 1500 px) on contact sheets: receipts (Quittanzen), Quelwitz's accounts (Designationes) and covers, no sign script, numbers in cipher or upside-down lines seen; Nr. 1 Bd. III image 80, which would not load for Brackx, is a docket 'Moravi ad Bohemos', no cipher. Nr. 1 Bd. IV (218 images) fetched; images 1-48 looked at on contact sheets, nothing seen, but at that size image 241's cipher page does not stand out from plain text either, so the sheet search is not conclusive and was stopped.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -161,7 +218,7 @@
    "transcription"
   ],
   "class": "not read",
-  "fraction_read": 0.86,
+  "fraction_read": 0.875,
   "fraction_read_method": "measured",
   "key": "not applicable",
   "verification": [
@@ -169,22 +226,22 @@
   ],
   "gaps": [
    {
-    "item": "Nov 1611 slip: five words open (noun after 'öffentlichen'; line 6 eqou, gacſſoa, ſi ſeſſou; line 2 ſel)",
+    "item": "Nov 1611 slip: two words tentative ([?Zoddeln] line 4, written ſoqqoju; [?oben] line 6, written eqou)",
     "blocker": "illegible",
-    "detail": "letter forms ambiguous once reflected at 2499 px, the archive's largest size; Brackx's reading or the literature on Heinrich Julius in Prague may settle them"
+    "detail": "letter forms ambiguous once reflected at 2499 px, the archive's largest size. eqou gives 'oden' as written: the writer reflects b->p and d->q everywhere else on the slip (6 b, 9 d), so 'oben' needs a slip of the pen. ſoqqoju gives '?eddeln' with the writer's e/o swap; Brackx reads Zoddeln (Grimm Zotte 4). The literature on Heinrich Julius in Prague, 1611, may name the woman or the house (not reachable from this session, 19 Dec 2026)"
    },
    {
-    "item": "1610 letters: decipherments not transcribed or checked against the cipher lines",
-    "blocker": "not-attempted",
-    "detail": "seven letters, images listed in NOTES.md"
+    "item": "1610 letters: the gloss of 18 May 1610 transcribed (338 words, 46 doubtful, 0.88); the other six letters (Nr. 1 Bd. II images 152-153, 177, 197; Nr. 1 Bd. III images 41-42, 154, 263) not transcribed; the cipher lines not transcribed letter by letter",
+    "blocker": "workable",
+    "detail": "images fetched 20 Dec 2026 once the server was back; the glosses are legible in large part at 3x; the pale cipher lines are about 7 px high on the 2499-px microfilm image and read only word by word against the gloss"
    },
    {
-    "item": "Nr. 2 Bd. III-IV, Nr. 5-6, Nr. 1 Bd. III image 80 not searched for letters in the prince's table",
-    "blocker": "not-attempted",
-    "detail": "accounts and newsletters; one image would not load"
+    "item": "Further cipher in the volumes not searched: Nr. 5-6 (412 images), Nr. 1 Bd. IV (1610-11, 218; first 48 images looked at on contact sheets, nothing seen), Nr. 4 Bd. Ia, II, IIa, III (379, 656, 268, 239), Nr. 7 (94), Nr. 8 (905), found 19 Dec 2026 from the METS files",
+    "blocker": "workable",
+    "detail": "at contact-sheet size a page of Alairt's pale upside-down lines under a dark gloss does not stand out from plain text (checked against image 241); the search needs page-size views or an ink-tone detector. Nr. 2 Bd. III-IV (50 images: receipts and accounts) and Nr. 1 Bd. III image 80 (a docket, 'Moravi ad Bohemos') checked 20 Dec 2026: no cipher seen"
    }
   ],
-  "notes": "In progress: catalogue 597, issue #128. Slip read in part 27 Oct 2026; 1610 letters not transcribed.",
+  "notes": "In progress: catalogue 597, issue #128. Slip read by reflection (45 words, 2 tentative, 0.956); 18 May 1610 letter read in part from its gloss (338 words, 46 doubtful, 0.88); six 1610 letters not transcribed. Overall 335 of 383 words, 0.875, measured 20 Dec 2026.",
   "texts": [
    {
     "doc": "slip1611",
@@ -194,7 +251,23 @@
     "summary": "The Emperor is to be told that the Duke of Brunswick leads a disorderly life with loose women and has fallen from favour.",
     "state": "decoded, not read",
     "language": "de",
-    "translation": "texts/slip1611_english.txt"
+    "translation": "texts/slip1611_english.txt",
+    "cipher_words": 45,
+    "holes": 2,
+    "read_share": 0.956
+   },
+   {
+    "doc": "letters1610",
+    "label": "Alairt, Prague, 18 May 1610 (Nr. 1 Bd. II images 241-242)",
+    "transcription_missing": "The cipher lines (pale ink, about 7 px x-height on the archive's 2499-px microfilm image of the opening) were not transcribed letter by letter; two lines were checked against the gloss by reflection (dass Guttachten darauf auch zu-; 2. Regiment zu fuss und 1500 zu Pferde).",
+    "contemporary": "texts/letter1610-05-18_gloss.txt",
+    "summary": "News from Prague: the Emperor's proposition, troops raised against the Passau soldiery (2 regiments of foot and 1500 horse; the Moravians 1 regiment), Austrian Protestant lords (Tschernembl, Hofkirchen) at audience and suspected of practising against King Matthias, Prague towns to be mustered, the electors and princes in council on the Jülich affair, and a rumour that Brandenburg would lose its electoral fiefs to Brunswick.",
+    "state": "read in part",
+    "language": "de",
+    "cipher_words": 338,
+    "holes": 46,
+    "read_share": 0.88,
+    "note": "Read from the decipherment of the time (the gloss), transcribed here; holes are words of the Kurrent gloss not read with confidence at the archive's resolution, and the unglossed formulas read from the cipher. No English translation yet."
    }
   ],
   "credits": [
@@ -205,6 +278,7 @@
     "date": "2026-10-27",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/128"
    }
-  ]
+  ],
+  "fraction_read_unit": "words"
  }
 }

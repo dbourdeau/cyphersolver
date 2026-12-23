@@ -1,55 +1,99 @@
-LETTER: João IV to the marquês de Nisa, Évora, 9 October 1643
-SCANS: candidates for DigitArq 00044 among the 9 Oct 1643 letters at
-  m0064 (f. 60) heading "De ElRei de 9 de Out.ro de 1643 / Carta"
-  m0065 (f. 61) heading "De ElRei de 9 de Out.ro de 1643 / Carta. 1.ª e 2.ª via",
-        continuing m0066 top and m0067 top (Rocroi, the funeral of Louis XIII, the
-        government "de meus Reinos") — this is the letter that reads as the
-        "discurso sobre o estado das coisas deste reino"
-  m0066 upper (f. 62) a further "De ElRei de 9 de Out.ro de 1643 / Carta"
-  m0066 lower a further one (ink number reads 46)
-  m0068 (f. 64) the letter covering Luís Pereira de Castro's instructions
-        (see transcription_l49.txt)
-The 10 Oct 1643 letter ends at the foot of m0067 ("Escrita em Evora a 10 de Out.ro de
-1643"), so the book is not strictly chronological here.
+# LETTER 44 -- João IV to the marquês de Nisa, Évora, 9 October 1643; ANTT MSLIV 1017 f. 62, scan m0066 (ink number 44).
+# Identified and transcribed in full 20 Dec 2026 (model transcription from autocontrast crops at 3-12x of the DigitArq
+# scan; replaces the 27 Oct file, which could not pin the letter and took its words from several letters).
+# Notation: cipher groups as written; [clear_text] with underscores; ? after an unsure sign; | = word carried over a
+# line end. DEC = key.py alphabet A; UNITS = verdict per unit, R read / H hole (strict count). No clear copy exists.
 
-I could not settle which of these carries the ink number 44: the figures on m0064-m0068
-are faint and the 1060-px scans will not resolve 4 / 7 / 9. What follows is the ciphered
-material found on the 9 Oct letters of m0065-m0067, with the run that is securely
-deciphered first.
+=====================================================================================================
+1. WHICH LETTER IS 44
+=====================================================================================================
+The ink letter-numbers beside "Carta" run in sequence across these scans (zooms n_*.png):
+  m0064 (f. 60)  two letters of 3 Oct 1643 (numbers not read; clear text, no cipher seen)
+  m0065 (f. 61)  5 Oct 1643 "Carta. 1.a e 2.a via" ......... ink 42 (clear)
+  m0065          8 Oct 1643 ............................... ink 43 (read clearly: "43"), runs on to m0066 lines 1-5
+  m0066 (f. 62)  9 Oct 1643, heading at line 6 of page ...... ink 44 (faint, pencil-grey, reads "44"; fits 43 -> 45)
+  m0066          9 Oct 1643, second letter ................. ink 45 (clear "45")
+  m0066          9 Oct 1643, third letter (foot) ........... ink 46 (clear "46"), runs on to m0067 lines 1-6 (Rocroi, funeral)
+  m0067 (f. 63)  10 Oct 1643 ............................... ink 47
+  m0067          10 Oct 1643 ............................... ink 48
+=> Letter 44 = the FIRST 9 Oct 1643 letter on m0066 (f. 62), page lines 6-16, heading "De ElRei de 9 de Out.ro de
+   1643 / Carta", ending "Escrita em Evora a 9 de Out.ro de 1643. Rey". It runs on m0066 only. The 44 itself is
+   faint, but the run 42, 43, [44], 45, 46, 47, 48 on consecutive headings settles it.
+   (The letter of transcription_l49.txt, m0068, is therefore not 44.)
 
-Convention: ? = doubtful letter; [?] = word not read.
+=====================================================================================================
+2. LETTER 44 (m0066, 9 Oct 1643) -- alphabet A (key.py decode)
+=====================================================================================================
+Clear lines with no cipher: L1 "C.e Almir.e Am.o Eu ElRei vos invio m.to saudar como aquelle q amo. Com",
+L2 "a Carta de 5 de Ag.to se recebeo o papel q de novo inviastes sobre as cau|", L5 "e sendo tudo m.to conf.e a
+satisfação q tenho de vosso cuid.o pareceo", L8 "(elle) se alcançaó. Tão bem se recebeo a vossa carta de 21 de Julho",
+L9 "Com o discurso sobre o est.o das coisas deste R.no q folguei m.to de ver.", L10 "Escrita em Evora a 9 de Out.ro
+de 1643. Rey". No ft and no ⊕ in this letter.
 
---------------------------------------------------------------------
-RUN A — m0066, letter beginning at line 7 of the page ("De ElRei de 9 de Out.ro de
-1643"), lines 11-14
+L3: [zas_de] Zxvnct [,_e_se_entendeo_q.to_alcançastes_do_Re.do_de_Fr.a_em_Ge|]
+DEC: Zxvnct -> (m/v)(u/v)ster = "muster"
+UNITS: Zxvnct=Munster H (decodes "muster": the n of Munster is missing; no i/n sign between x and v at 9x)
 
-l.11-12 (clear) Com a carta de 5 de Ag.to se recebeo o papel q de novo inviastes sobre
-        as cauzas de
-l.12 CIPHER: zxi?vnct
-     PLAIN:  Munster  (Münster, the peace congress)
-l.12-13 (clear) e se entendeo q.to alcançastes do Re.do de Fr.a em Genova com as novas
-l.13 CIPHER: fu ai?E?oinc? xcx? zxonce? grofuc? ptclofuatrou?
-     PLAIN:  "do Infante [Dom Duarte] ..." — fu = do, ai(E)oinc = Infante are secure
-             (same formula as the verified example 'fu aEoinc fuz fxotnc' = "do
-             Infante Dom Duarte"); the four following cipher words are not transcribed
-             with confidence.
-l.14-15 (clear) e sendo tudo m.to conf.me a satisfação q tenho de vosso cuid.o pareceo
-        se vos devia agradecer significando vos q
-l.15 CIPHER: ugoqco? venez? outse?
-     PLAIN:  not read (3 doubtful words)
+L4: [nova_com_as_novas] fu aiEo?inc xcx zxonic? gzc?ofuc ptclofuatuou?
+DEC: do | infante | (u/v)e(u/v) | (m/v)(u/v)atne | (b/p)(m/v)eadoe | lrezadoiroao
+UNITS: fu=do R; aiEoinc=Infante R; xcx=meu R (first x read as z, x/z confusion); zxonic=muito H;
+       gzcofuc=amado_e H; ptclofuatuou=prezado_irmão H
 
---------------------------------------------------------------------
-RUN B — m0066, line 1 of the page (end of the letter begun on m0065)
-l.1 (clear) ...se atalhou como convinha, e p[⊕]
-     The symbol ⊕ (Castela / ElRei de Castela) is used here inside otherwise clear text:
-     "...e por ⊕ q importava ao bom gov.o de meus R.nos..."
+L6: [se_vos_devia_agradecer_significando_vos_q] ugog?cp venez guetfc
+DEC: o(b/p)a(b/p)el | sctc(m/v) | (b/p)ocrde
+UNITS: ugogcp=o_papel R (run together); venez=se_tem R (e read as c twice, run together); guetfc=por_de H
 
---------------------------------------------------------------------
-COUNTS (from the lines transcribed above)
-  cipher words transcribed: 9  (+1 occurrence of the symbol ⊕)
-  decoding to sense: 3  (zxi?vnct = Münster; fu = do; ai(E)oinc = Infante)
-  left unread or doubtful: 6
+L7: gotnoexpot aE?gutnoicaod? goto zcx vetxaeu gcppor iunaeaor [q_con]
+DEC: (b/p)artac(u/v)lar | if(b/p)ortaneia+d | (b/p)ara | (m/v)e(u/v) | scr(u/v)ico | (b/p)ellas | noticias
+UNITS: gotnoexpot=particular R (5th sign o for a); aEgutnoicaod=importância H; goto=para R; zcx=meu R;
+       vetxaeu=serviço R (e as c, second e = ç); gcppor=pellas R; iunaeaor=notícias R
 
-CAVEAT: this file does not claim to be the whole of DigitArq 00044. The identification of
-letter 44 with one particular scan is unresolved; what is certain is the set of 9 Oct
-1643 letters listed at the head of this file and the cipher material they carry.
+LETTER 44 TOTALS: units 17; R 11; H 6
+  (L3 1 unit: 0R/1H; L4 6: 3R/3H; L6 3: 2R/1H; L7 7: 6R/1H)
+
+READING (cipher as Portuguese; clear words in round brackets; H units in <angle brackets> = sense from context):
+  (... se recebeo o papel q de novo inviastes sobre as cauzas de) <Munster>, (e se entendeo quanto alcançastes do
+  Residente de França em Genova com as novas) do Infante meu <muito> <amado e> <prezado irmão>; (e sendo tudo muito
+  conforme a satisfação q tenho de vosso cuidado, pareceo se vos devia agradecer, significando vos q) o papel se tem
+  <por de> particular <importância> para meu serviço pellas notícias (q con elle se alcançaó. Tão bem se recebeo a
+  vossa carta de 21 de Julho com o discurso sobre o estado das coisas deste Reino, q folguei muito de ver.)
+ENGLISH: With the letter of 5 August there arrived the paper you sent again on the business of Münster, and we
+  understood what you learnt from the French Resident in Genoa, with the news of the Infante, my most beloved and
+  esteemed brother; and as all this agrees with the satisfaction I have in your care, it seemed right to thank you,
+  telling you that the paper is held to be of particular importance for my service because of the news obtained
+  with it. The letter of 21 July with the discourse on the state of affairs of this kingdom was also received, which
+  I was very glad to see.
+  (The Infante is D. Duarte, João IV's brother, then a prisoner of Spain in Milan. "meu muito amado e prezado irmão"
+  is the formula the volume uses for the Prince, "meu muito amado e prezado filho", in the 1644-45 system-B letters.)
+
+DOUBTFUL SIGNS (letter 44):
+- Zxvnct (m0066 L3) - read: Zxvnct; checked: image (9x, z3b.png), decode; six clear signs, no n/i between x and v:
+  "muster" for Munster, so H. The earlier note's "zxi?vnct" is not supported by the image.
+- aiEoinc (m0066 L4) - read: o after E; checked: image (12x, y10.png), decode; the o is crossed by a descender from
+  the line above and looks like b; read as o it gives "infante" (b would give "infhnte").
+- xcx (m0066 L4) - read: xcx, taken as zcx; checked: image, decode; first sign has the x shape, not the hand's Z of
+  L7 "zcx"; R only under the x/z allowance.
+- zxonic (m0066 L4) - read: zxonic (end "ic" or "ie"); checked: image (9x, y1.png), decode "muatne"; "muito" would be
+  zxanu: end signs do not fit, H.
+- gzcofuc (m0066 L4) - read: g? z c? o f u c; checked: image (9x, y2.png), decode "pveadoe"; "amado e" would be
+  ozofuc: first and third signs do not fit, H.
+- ptclofuatuou (m0066 L4) - read: p t c l o f u a t u o u, last 3-4 signs at the gutter unsure; checked: image (9x,
+  y3/y4.png), decode "lrezadoiroao"; "prezado irmão" = gtclofu atzou: p written for g and u for z, H.
+- ugogcp (m0066 L6) - read: 4th sign g (open-bowl g, could be taken for q); checked: image (10x, z6f.png), decode
+  "opapel".
+- venez (m0066 L6) - read: venez; checked: image (8x, z6c/z6d), decode "setem" only with both e read as c.
+- guetfc (m0066 L6) - read: g u e t f c; checked: image (10x, z6e.png), decode "pocrde"; "por de" = gutfc: one extra
+  sign (the e), H.
+- aEgutnoicaod (m0066 L7) - read: 2nd sign a looped d/E-like sign, then a tall d-like loop before goto; checked:
+  image (9x, z7d/y5), decode "ifportaneia"+d; "importância" needs z in 2nd place and no final sign, H.
+- vetxaeu (m0066 L7) - read: 6th sign e (overstruck by a descender); checked: image (10x, y8.png), decode "serviço".
+
+=====================================================================================================
+4. OTHER CIPHER ON THESE SCANS (not transcribed)
+=====================================================================================================
+- m0066 L1 (continuation of letter 43, heading 8 Oct 1643 on m0065, ink 43): "e p[blot] q importava ao bom gov.o de
+  meus R.nos" -- one blotted sign after "e p", read in the earlier note as ⊕; at 4x it is an ink blot over a
+  short sign, not a certain ⊕. ~1 unit at most.
+- m0064 (two letters of 3 Oct 1643), m0065 (letters 42, 43), m0066 (letters 45, 46), m0067 (46 end, 47, 48), and
+  m0085 letters 57 (12 Nov 1643) and 58 (20 Nov 1643): no cipher pseudo-words seen at page scale (1x) on any of
+  them.

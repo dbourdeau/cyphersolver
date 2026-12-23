@@ -35,7 +35,7 @@
     "by": "llm from images",
     "source": "DECODE image (low resolution)",
     "image_quality": "fair",
-    "notes": "2712 tokens, 23 nulls, 292 unread; 89.1% of non-null tokens read"
+    "notes": "2712 tokens, 23 nulls, 292 unread, 0 with a doubtful value (counted as holes); strict count 2397/2689 = 89.1% of non-null tokens read (20 Dec 2026)"
    },
    "read": "read in part"
   },
@@ -71,7 +71,7 @@
     "by": "llm from images",
     "source": "DECODE image (low resolution)",
     "image_quality": "fair",
-    "notes": "1032 tokens, 25 nulls, 119 unread; 88.2% of non-null tokens read"
+    "notes": "1032 tokens, 25 nulls, 119 unread, 17 with a doubtful value (counted as holes); strict count 871/1007 = 86.5% of non-null tokens read (20 Dec 2026)"
    },
    "read": "read in part"
   },
@@ -107,9 +107,45 @@
     "by": "llm from images",
     "source": "DECODE image (low resolution)",
     "image_quality": "fair",
-    "notes": "562 tokens, 25 nulls, 23 unread; 95.7% of non-null tokens read"
+    "notes": "562 tokens, 25 nulls, 23 unread, 0 with a doubtful value (counted as holes); strict count 514/537 = 95.7% of non-null tokens read (20 Dec 2026)"
    },
    "read": "read"
+  },
+  {
+   "id": "f145",
+   "shelfmark": "BnF italien 1583 f. 145 (DECODE R7909)",
+   "date": "1 Dec 1446",
+   "year": 1446,
+   "country": "Duchy of Milan",
+   "route": "Filippo Maria Visconti, Duke of Milan (Milan) -> Francesco Sforza",
+   "places": {
+    "from": "Milan",
+    "to": "Pesaro"
+   },
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate collection"
+    ],
+    "source": "BnF ital. 1597 (Gallica btv1b10037396j) canvas 160, right page (mount number \"(59.)\"): 19th-c. copy made by deciphering this slip",
+    "partial": false
+   },
+   "length": {
+    "tokens": 937,
+    "distinct": 94,
+    "unit": "symbols",
+    "measured": true,
+    "file": "texts/f145_signs.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DECODE image (low resolution)",
+    "image_quality": "fair",
+    "notes": "937 tokens, 12 nulls, 85 unread, 0 with a doubtful value (counted as holes); strict count 840/925 = 90.8% of non-null tokens read (20 Dec 2026); values settled sign by sign against the 1597 copy (texts/f145_align.py), second pass on the image strips"
+   },
+   "read": "read in part"
   },
   {
    "id": "f154",
@@ -143,7 +179,7 @@
     "by": "llm from images",
     "source": "DECODE image (low resolution)",
     "image_quality": "fair",
-    "notes": "2291 tokens, 51 nulls, 438 unread; 80.4% of non-null tokens read"
+    "notes": "2291 tokens, 51 nulls, 438 unread, 48 with a doubtful value (counted as holes); strict count 1754/2240 = 78.3% of non-null tokens read (20 Dec 2026)"
    },
    "read": "read in part"
   },
@@ -179,7 +215,7 @@
     "by": "llm from images",
     "source": "DECODE image (low resolution)",
     "image_quality": "fair",
-    "notes": "584 tokens, 16 nulls, 60 unread; 89.4% of non-null tokens read"
+    "notes": "584 tokens, 16 nulls, 60 unread, 7 with a doubtful value (counted as holes); strict count 501/568 = 88.2% of non-null tokens read (20 Dec 2026)"
    },
    "read": "read in part"
   },
@@ -215,7 +251,7 @@
     "by": "llm from images",
     "source": "Gallica IIIF full-size canvas",
     "image_quality": "good",
-    "notes": "688 tokens, 11 nulls, 13 unread; 98.1% of non-null tokens read"
+    "notes": "688 tokens, 11 nulls, 13 unread, 12 with a doubtful value (counted as holes); strict count 652/677 = 96.3% of non-null tokens read (20 Dec 2026)"
    },
    "read": "read"
   },
@@ -251,7 +287,7 @@
     "by": "llm from images",
     "source": "Gallica IIIF full-size canvas",
     "image_quality": "good",
-    "notes": "641 tokens, 5 nulls, 9 unread; 98.6% of non-null tokens read"
+    "notes": "641 tokens, 5 nulls, 9 unread, 11 with a doubtful value (counted as holes); strict count 616/636 = 96.9% of non-null tokens read (20 Dec 2026)"
    },
    "read": "read"
   },
@@ -287,9 +323,9 @@
     "by": "llm from images",
     "source": "Gallica IIIF full-size canvas",
     "image_quality": "good",
-    "notes": "929 tokens, 20 nulls, 44 unread; 95.2% of non-null tokens read"
+    "notes": "929 tokens, 20 nulls, 72 unread, 43 with a doubtful value (counted as holes); strict count 794/909 = 87.3% of non-null tokens read (20 Dec 2026); the closing padding group is counted as holes, as on every other slip"
    },
-   "read": "read"
+   "read": "read in part"
   },
   {
    "id": "f23",
@@ -323,9 +359,9 @@
     "by": "llm from images",
     "source": "Gallica IIIF full-size canvas",
     "image_quality": "good",
-    "notes": "986 tokens, 26 nulls, 31 unread; 96.8% of non-null tokens read"
+    "notes": "986 tokens, 26 nulls, 44 unread, 41 with a doubtful value (counted as holes); strict count 875/960 = 91.1% of non-null tokens read (20 Dec 2026); the closing padding group is counted as holes, as on every other slip"
    },
-   "read": "read"
+   "read": "read in part"
   },
   {
    "id": "f30",
@@ -359,9 +395,9 @@
     "by": "llm from images",
     "source": "Gallica IIIF full-size canvas",
     "image_quality": "good",
-    "notes": "419 tokens, 18 nulls, 18 unread; 95.5% of non-null tokens read"
+    "notes": "419 tokens, 18 nulls, 18 unread, 3 with a doubtful value (counted as holes); strict count 380/401 = 94.8% of non-null tokens read (20 Dec 2026)"
    },
-   "read": "read"
+   "read": "read in part"
   },
   {
    "id": "f31",
@@ -395,7 +431,7 @@
     "by": "llm from images",
     "source": "Gallica IIIF full-size canvas",
     "image_quality": "good",
-    "notes": "455 tokens, 19 nulls, 15 unread; 96.6% of non-null tokens read"
+    "notes": "455 tokens, 19 nulls, 15 unread, 3 with a doubtful value (counted as holes); strict count 418/436 = 95.9% of non-null tokens read (20 Dec 2026)"
    },
    "read": "read"
   },
@@ -431,7 +467,7 @@
     "by": "llm from images",
     "source": "Gallica IIIF full-size canvas",
     "image_quality": "good",
-    "notes": "1179 tokens, 19 nulls, 18 unread; 98.4% of non-null tokens read"
+    "notes": "1179 tokens, 19 nulls, 18 unread, 5 with a doubtful value (counted as holes); strict count 1137/1160 = 98.0% of non-null tokens read (20 Dec 2026)"
    },
    "read": "read"
   },
@@ -467,7 +503,7 @@
     "by": "llm from images",
     "source": "Gallica IIIF full-size canvas",
     "image_quality": "good",
-    "notes": "1208 tokens, 29 nulls, 14 unread; 98.8% of non-null tokens read"
+    "notes": "1208 tokens, 29 nulls, 14 unread, 11 with a doubtful value (counted as holes); strict count 1154/1179 = 97.9% of non-null tokens read (20 Dec 2026)"
    },
    "read": "read"
   },
@@ -503,7 +539,7 @@
     "by": "llm from images",
     "source": "Gallica IIIF full-size canvas",
     "image_quality": "good",
-    "notes": "708 tokens, 7 nulls, 22 unread; 96.9% of non-null tokens read"
+    "notes": "708 tokens, 7 nulls, 22 unread, 8 with a doubtful value (counted as holes); strict count 671/701 = 95.7% of non-null tokens read (20 Dec 2026)"
    },
    "read": "read"
   },
@@ -539,7 +575,7 @@
     "by": "llm from images",
     "source": "Gallica IIIF full-size canvas",
     "image_quality": "good",
-    "notes": "703 tokens, 3 nulls, 8 unread; 98.9% of non-null tokens read"
+    "notes": "703 tokens, 3 nulls, 8 unread, 12 with a doubtful value (counted as holes); strict count 680/700 = 97.1% of non-null tokens read (20 Dec 2026)"
    },
    "read": "read"
   },
@@ -575,7 +611,7 @@
     "by": "llm from images",
     "source": "Gallica IIIF full-size canvas",
     "image_quality": "good",
-    "notes": "713 tokens, 10 nulls, 98 unread; 86.1% of non-null tokens read"
+    "notes": "713 tokens, 10 nulls, 80 unread, 18 with a doubtful value (counted as holes); strict count 605/703 = 86.1% of non-null tokens read (20 Dec 2026)"
    },
    "read": "read in part"
   },
@@ -611,9 +647,9 @@
     "by": "llm from images",
     "source": "Gallica IIIF full-size canvas",
     "image_quality": "good",
-    "notes": "sample only (274 tokens): the rest of the text is the later clear copy, checked on the sample"
+    "notes": "274 tokens, 14 nulls, 23 unread, 14 with a doubtful value (counted as holes); strict count 223/260 = 85.8% of non-null tokens read (20 Dec 2026)"
    },
-   "read": "read"
+   "read": "read in part"
   },
   {
    "id": "f94",
@@ -647,9 +683,9 @@
     "by": "llm from images",
     "source": "Gallica IIIF full-size canvas",
     "image_quality": "good",
-    "notes": "sample only (223 tokens): the rest of the text is the later clear copy, checked on the sample"
+    "notes": "223 tokens, 7 nulls, 11 unread, 4 with a doubtful value (counted as holes); strict count 201/216 = 93.1% of non-null tokens read (20 Dec 2026)"
    },
-   "read": "read"
+   "read": "read in part"
   },
   {
    "id": "f102",
@@ -683,7 +719,7 @@
     "by": "llm from images",
     "source": "Gallica IIIF full-size canvas",
     "image_quality": "good",
-    "notes": "330 tokens, 1 nulls, 19 unread; 94.2% of non-null tokens read"
+    "notes": "330 tokens, 1 nulls, 19 unread, 20 with a doubtful value (counted as holes); strict count 290/329 = 88.1% of non-null tokens read (20 Dec 2026)"
    },
    "read": "read in part"
   }
@@ -745,9 +781,9 @@
   "models": [
    "claude-opus-5-5"
   ],
-  "sessions": 2,
+  "sessions": 3,
   "first_date": "2026-10-28",
-  "last_date": "2026-10-29"
+  "last_date": "2026-12-20"
  },
  "solution": [
   {
@@ -876,6 +912,85 @@
    "kind": "literature search",
    "what": "Osio, Documenti diplomatici tratti dagli archivj milanesi III (1872) prints agents' reports, Sforza to the Duke of 12 Dec and the Pusterla procuration of 22 Dec 1446, none of the Duke's cipher letters.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "access",
+   "what": "Looked again for ital. 1583 on Gallica: the IIIF presentation manifests of the arks btv1b1003738N/1003739N (with computed check characters) are ital. 1586, 1588-1605 and 1584; ital. 1583 is not among them and the Gallica search is behind a bot check (connection closed to scripts). The DECODE slip images (R7902-R7915, served without login) are 8-bit greyscale of about 1,650-1,950 px width (11-13% mid-tones), not binarized; no better image of ital. 1583 was found.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "reading",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "f. 110 verso, line 1 (the crowded run \"fino a guerra finita in ogni\") re-examined at 6x on the DECODE image with the 1597 copy as crib: the signs touch and are struck through by a stroke; no segmentation could be seen, so nothing was counted.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "reading",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "texts/crib_fill.py: global alignment of each ital. 1584 slip with its clear text; an unread run is settled only when every sign takes a value it has at least twice elsewhere in the series and the run spells the clear letters exactly, with the four tokens either side aligned. Settled 17 tokens in f. 72 (da Pesaro, parira o, contribuire, et nui, che l, voglati da nui) and 1 in f. 24; candidates in ff. 5 and 83 rejected on inspection. Most of the remaining ital. 1584 holes are the closing padding groups or spelling variants of the copies.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching",
+    "contextual inference"
+   ],
+   "what": "Name sign < (blank heading in both key copies): the cipher slip f. 83 has it in L19 (\"el facto del <\", seen on the full-size Gallica canvas 80), where the later copy f. 82v writes \"S.\" with < drawn in the margin and a later pencil gloss \"di Faenza\"; Pusterla's letters from Ferrara of 7 Mar 1447 (barbavara1447, copy f. 70) concern the expense of \"the Magnificent Lord Guidemo\" and a letter to the lord of Faenza. f. 72 L9 \"li facti del Duca de Ferara et del <\" read as the lord of Faenza.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "control",
+   "what": "Recount: the 42 closing-padding tokens of ff. 23/24 (value {null:pad}) had been counted as read; counted as nulls now, as every other null. Fraction read 14,991/16,637 (90.1%) before this pass and 15,010/16,637 (90.2%) after, on the same counting.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "transcription",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "ital. 1583 f. 145 (1 Dec 1446) is on DECODE as R7909 (found by targets/tranchedini1446, 4 Nov 2026; it had been listed here as not on DECODE). Transcribed sign by sign from line strips of the DECODE image (937 tokens, texts/f145_signs_raw.txt), then aligned with the 19th-c. copy in ital. 1597 canvas 160 (texts/f145_copy1597.md, read from the BnF IIIF image API) by texts/f145_align.py: a sign takes a value only if it has it twice elsewhere in the series or in the key. First pass 686 of 937 tokens valued (73.2%).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "reading",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "f. 145 second pass: every unread run looked at again on 3x strips of the image against the copy (QUI gto, PERCHE 9+, PER barred q + o, af gtt, ib b3, a = q with a cross on the stem, az 5°, og p-, id ∂o, c o##, an barred z, g tt; the am sign is the key's -q, a stroke into a q, that the first pass wrote g). Result 840 of 925 non-null tokens read (90.8%), 234 of the copy's 277 words spelled by read signs (84.5%).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "control",
+   "what": "f. 145 transcription doubts checked on the image (rotated +4 / +5.5 deg, 2x): the g read as am shows the lead-in stroke of the key's -q in L2, L3, L6 and L8; the ʒ read as an is the barred z in L13, L15, L17 and L18; the g before ꝑ in L1 is the 9-based QUA group. All kept.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "reading",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "texts/crib_fill.py --doubt: each doubtful value x[?] of the ital. 1584 slips checked against the decipherment of the time or the later copy; the [?] is dropped only when the global alignment puts that value on the clear letters at no cost, the sign has that value twice elsewhere in undoubted uses and the neighbours align exactly. 61 of 263 doubtful values settled (f. 72: 8 of 26; ff. 23/24: 7 + 7 of 97); the rest stay holes. The regular crib pass, run again on ff. 23, 24, 72, settles nothing more.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "control",
+   "what": "Strict recount of every slip: doubtful values x[?] counted as holes (they had been counted as read), and the closing padding of ff. 23/24 counted as holes like the padding of every other slip (it had been made nulls earlier the same day). Overall 15,573 of 17,574 tokens over 20 slips (88.6%; 90.4% of non-null tokens), against 15,010 of 16,637 over 19 slips (90.2%) before. Slips at 95% or more: ff. 5, 8, 31, 36, 37, 64, 65 (ital. 1584) and 136 (ital. 1583); ff. 23, 24, 30, 83, 94 drop under 95% and are now read in part.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -889,9 +1004,9 @@
     "extent": "partial"
    },
    {
-    "label": "ital. 1584 ff. 5, 8, 23/24, 36/37, 83, 94, 102 (contemporary decipherments), 30/31, 64/65, 72 (later copies); ital. 1583 ff. 110, 136 (19th-c. copies in ital. 1597)",
+    "label": "ital. 1584 ff. 5, 8, 23/24, 36/37, 83, 94, 102 (contemporary decipherments), 30/31, 64/65, 72 (later copies); ital. 1583 ff. 110, 136, 145 (19th-c. copies in ital. 1597)",
     "method": "read from existing decipherment",
-    "extent": "complete"
+    "extent": "partial"
    }
   ],
   "contribution": [
@@ -900,9 +1015,9 @@
    "sender or date identified"
   ],
   "key": "not applicable",
-  "fraction_read": 0.904,
+  "fraction_read": 0.886,
   "fraction_read_method": "measured",
-  "fraction_read_source": "texts/f*_tokens.tsv, all cipher tokens of the 19 slips (nulls counted as not read; ff. 83 and 94 sampled)",
+  "fraction_read_source": "texts/f*_tokens.tsv, all cipher tokens of the 20 slips, strict count: nulls, unread signs, closing padding and every doubtful value x[?] count as not read (ff. 83 and 94 sampled)",
   "verification": [
    "contemporary decipherment",
    "independent clear copy",
@@ -911,7 +1026,7 @@
   ],
   "first_break": false,
   "provenance": "project",
-  "notes": "16637 tokens transcribed, 329 nulls, 1275 unread. Sixteen of the nineteen slips have a decipherment of the time or a later copy (ital. 1584 next to each slip; ital. 1583 ff. 110 and 136 in ital. 1597); only ff. 130, 154 and 158 are deciphered here with no clear text reached. ff. 110 and 136 were merged from a parallel session. f. 15 (key R5324) is written up as visconti1447.",
+  "notes": "17574 tokens transcribed over 20 slips, 341 nulls, 1383 unread (closing padding included), 277 with a doubtful value: 15,573 read by the strict count (88.6% of all tokens, 90.4% of non-null tokens), 20 Dec 2026. Before: 15,010 of 16,637 over 19 slips (90.2%), with doubtful values counted as read; f. 145 (DECODE R7909) added 20 Dec 2026. Seventeen of the twenty slips have a decipherment of the time or a later copy (ital. 1584 next to each slip; ital. 1583 ff. 110, 136 and 145 in ital. 1597); only ff. 130, 154 and 158 are deciphered here with no clear text reached. ff. 110 and 136 were merged from a parallel session. f. 15 (key R5324) is written up as visconti1447.",
   "credits": [
    {
     "who": "contemporary",
@@ -936,24 +1051,32 @@
   ],
   "gaps": [
    {
-    "item": "f. 110 verso (1 Nov 1446): 231 signs run together on the binarized DECODE image (the 1597 copy gives the sense)",
+    "item": "f. 110 verso (1 Nov 1446): 231 signs run together on the DECODE image (low-resolution greyscale, about 1,750 px across the leaf; re-examined at 6x on 20 Dec 2026); the 1597 copy gives the sense but not the signs",
     "blocker": "illegible"
    },
    {
-    "item": "f. 154 (12 Dec 1446): parts of 14 lines",
+    "item": "f. 154 (12 Dec 1446): parts of 14 lines (same DECODE image quality, page bent)",
     "blocker": "illegible"
    },
    {
-    "item": "ff. 130, 158: scattered stretches",
+    "item": "ff. 130, 158: scattered stretches (DECODE images; no clear text reached)",
     "blocker": "illegible"
    },
    {
-    "item": "f. 72: the name sign < (one use; both key copies leave its heading blank, the later decipherment f. 73 leaves it blank; est is read as S.ri Malatesti from the key and f. 73)",
+    "item": "f. 110 recto: the name sign ∿ð+ (2 uses, \"de li [∿ð+] del facto de li Venetiani\", \"la provisione medesma che ve dano li [∿ð+]\"); both key copies leave its heading blank and the 1597 copy leaves a blank marked \"V+\"; the context suggests a plural power paying Sforza (the Florentines?), not counted",
     "blocker": "no-key-material"
    },
    {
-    "item": "ital. 1583 f. 145 (1 Dec 1446; its 19th-c. copy is ital. 1597 canvas 160) and the translation f. 131: ital. 1583 is not digitised (microfilm MF 16151)",
+    "item": "ital. 1583 f. 131 (the contemporary translation of f. 130): only its last line shows, at the top edge of DECODE R7904 image 2; ital. 1583 is not on Gallica (BnF record: microfilm MF 16151)",
     "blocker": "needs-physical-access"
+   },
+   {
+    "item": "f. 145 (1 Dec 1446): 85 of 925 non-null signs unread (the title and the closing padding of L18-19, about 36; the rest scattered signs that the low-resolution DECODE image R7909 does not resolve), checked twice against the 1597 copy",
+    "blocker": "illegible"
+   },
+   {
+    "item": "ital. 1584 slips: 366 unread tokens and 205 doubtful values left after the crib passes of 20 Dec 2026 (closing padding groups after the title, and sign values attested once in the series, which neither key copy shows, and which the strict count does not take from the decipherments alone)",
+    "blocker": "no-key-material"
    }
   ],
   "texts": [
@@ -1000,6 +1123,24 @@
      "by": "claude-opus-5-5",
      "date": "2026-10-29",
      "note": "coherent; checked against the clear text"
+    }
+   },
+   {
+    "doc": "f145",
+    "label": "f. 145, Milan, 1 Dec 1446",
+    "transcription": "texts/f145.md",
+    "decryption": "texts/f145_reading.md",
+    "translation": "texts/f145_en.md",
+    "state": "read in part",
+    "summary": "Gasparo degli Ubaldini has come; the Duke cannot hold out on the defensive through the winter, not even to Christmas, without ruin, so Sforza must act at once; he asks for the Folignato or another trusted man to be sent, and says help from beyond the mountains is offered at a price he will pay only if Sforza refuses him.",
+    "cipher_words": 277,
+    "holes": 43,
+    "read_share": 0.845,
+    "reading_review": {
+     "grade": "B",
+     "by": "claude-opus-5-5",
+     "date": "2026-12-20",
+     "note": "the 1597 copy checked sign by sign: 234 of its 277 words spelled by read signs; the holes are the title, the closing padding and scattered words"
     }
    },
    {
@@ -1068,7 +1209,7 @@
     "transcription": "texts/f24.md",
     "decryption": "texts/f24_reading.md",
     "translation": "texts/f24_en.md",
-    "state": "read",
+    "state": "read in part",
     "summary": "Answer to Sforza's brief brought by Fra Benedetto da Valenza: the report from Cremona of a proclamation sparing Cremona is untrue and malicious; the Duke approves Sforza's writing to Cremona; on Foschino's request through Pietro Visconti at Pizzighettone.",
     "reading_review": {
      "grade": "A",
@@ -1083,7 +1224,7 @@
     "transcription": "texts/f23.md",
     "decryption": "texts/f23_reading.md",
     "translation": "texts/f23_en.md",
-    "state": "read",
+    "state": "read in part",
     "summary": "The same letter as f. 24, enciphered afresh with other homophones and re-sent on 24 February (\"duplicata die vigesimo quarto eiusdem\").",
     "reading_review": {
      "grade": "A",
@@ -1098,7 +1239,7 @@
     "transcription": "texts/f30.md",
     "decryption": "texts/f30_reading.md",
     "translation": "texts/f30_en.md",
-    "state": "read",
+    "state": "read in part",
     "summary": "Ser Battista, chancellor of the castellan of Castel Sant'Angelo, has come to Sforza for the Cardinal Camerlengo; the Duke is delighted and urges Sforza to deal with men trusted by the \"Signori\", since the Camerlengo can do everything with the Pope.",
     "reading_review": {
      "grade": "A",
@@ -1203,7 +1344,7 @@
     "transcription": "texts/f83.md",
     "decryption": "texts/f83_clear.md",
     "translation": "texts/f83_en.md",
-    "state": "read",
+    "state": "read in part",
     "summary": "The Dauphin and Asti through Tommaso da Bologna; Rome and the Cardinal Camerlengo; Padua or Verona offered to the Duke of Ferrara; the Malatesta condotte; the Count of Urbino's planned raid; discontent in Milan with the agreement.",
     "reading_review": {
      "grade": "A",
@@ -1218,7 +1359,7 @@
     "transcription": "texts/f94.md",
     "decryption": "texts/f94_clear.md",
     "translation": "texts/f94_en.md",
-    "state": "read",
+    "state": "read in part",
     "summary": "The Duke is glad Sforza sent Messer Nicola Maffeo; praises his letters to the College of Cardinals and the governor of the March and the truce with the Malatesta; asks how he should write from now on.",
     "reading_review": {
      "grade": "A",
@@ -1243,6 +1384,10 @@
     }
    }
   ],
-  "key_file": "key.md"
+  "key_file": "key.md",
+  "codes_open": {
+   "open": 1,
+   "tokens_open": 2
+  }
  }
 }

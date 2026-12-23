@@ -639,6 +639,59 @@
    ],
    "what": "Issue #1925 (ajbeling): AI agents compared k. 77r lines 1-5 of c024 (66 of 288 groups) with the image, read blind; agree after 90b (line 1) and 413 (line 3) were settled on enlargement, both already as in the transcription header and lines; the marked doubts (2407?, 1908?, small c over 1559) seen the same. No text, key or count change; credit only; no person checked the images.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "access",
+   "result": "failed",
+   "what": "Images of ZbPop 17 (agadd2.home.net.pl), the AGAD inventory and szukajwarchiwach refused by this session's network (proxy 403): the doubtful digits of the three letters could not be looked at again on the scans, and no further pair could be transcribed. Not a property of the archive; a session with that host allowed can do both."
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "control",
+   "technique": [
+    "language-model scoring"
+   ],
+   "result": "failed",
+   "what": "emend.py: candidates for an unread group from its key row (main value and the aligner's other strings) and from the groups one misreading away (0/8, 3/5, 1/7, 6/0/8, 9/4 ...; letter under dropped or changed; 11/4; a digit added, dropped or swapped), ranked with pl-1790 (order 6, no spaces) in a window. Held out on c106 with key_loo106.tsv and an LM rebuilt without the 18 Dec clear text: 75 groups misread on purpose by one confusable digit, best candidate right for 39 (52%), right among the top three for 57 (76%); on the 301 groups whose key value is not the aligned string, best right for 32 (11%). Too weak to read by itself; used only as a list of candidates for the hand reading."
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "control",
+   "technique": [
+    "contextual inference"
+   ],
+   "result": "worked",
+   "what": "Blind control of hand context reading (control_hand_c106.tsv): c106 decoded with key_loo106.tsv, its 20 unvalued groups read from context before the clear text was opened; 9 guessed, 9 give the right word (two with a syllable boundary off), 11 left unread. Small n, and easier groups than the unread groups of c042."
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "solver",
+   "technique": [
+    "EM alignment",
+    "beam/DP decoding"
+   ],
+   "result": "partial",
+   "what": "align12.py: the 15 May pair (c046/p039), left out before because the clear letter is longer than the cipher, cut in two where the decoded cipher leaves and rejoins the clear text (token 860 of 1,441; clear letters 0-2,471 and 7,625-9,354) and aligned as two pairs with the eleven others: key_12.tsv (1,747 groups valued against 1,707). Held out on c106: key from ten pairs plus 15 May 0.744 of groups exact against 0.745 for the ten pairs alone, 0.970 against 0.968 valued (no gain on a December letter). Gave values used in context for 1734bo zdr (3 places in c042) and 2039a bro; key_pass.tsv stays the reading key."
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "result": "partial",
+   "what": "Second hand reading of the three letters with the candidate lists: c042 84.8% -> 86.8% (3,727 -> 3,814 of 4,393), c104 89.4% -> 90.3% (1,092 -> 1,104 of 1,222), c024 95.5% -> 96.9% (275 -> 279 of 288). Of the 103 groups gained, 55 are key values restored after a neighbour was read (e.g. ie-de-n = jeden, do Smiły, przed wyniesieniem na trony) and 48 are context readings in fix.tsv, each with its note: a misread digit (1388b -> 1588b wie, monarchowie, zawierających; 860 -> 880 nay; 1668 -> 1608 względem; 651 -> 551 kro, krol pruski), a key alternative (1354c sie, 1117 przy), or the alphabetical bracket (973b obe, obeszliśmy się). Digit emendations not checked on the images (blocked)."
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 5159 tokens, 792 types, pl-1790 order 4: reading -2.136 per letter; random keys -3.035 (z 13.9); key annealed onto shuffled ciphertext best -2.278 (mean -2.293, z 13.4); annealer on the real text -2.253. Verdict: pass. Rerun on 19 Dec 2026 after the second hand reading (the 27 Oct run, on 5056 tokens, is kept above).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -668,28 +721,29 @@
    "catalogue correction"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "targets/deboli1789/reading/*.tsv (read.py): cipher tokens of the three despatches without a clear text, 5,094 of 5,903 read as sense",
-  "fraction_read": 0.863,
+  "fraction_read_source": "targets/deboli1789/reading/*.tsv (read.py): cipher tokens of the three despatches without a clear text, 5,197 of 5,903 read as sense (19 Dec 2026; 5,094 on 28 Oct)",
+  "fraction_read": 0.88,
   "codes_open": {
    "open": "unknown",
    "total": "unknown",
-   "tokens_open": 809
+   "tokens_open": 706
   },
   "verification": [
    "independent clear copy",
-   "matched control"
+   "matched control",
+   "statistical test"
   ],
   "gaps": [
    {
-    "item": "10 May 1789 (no. 042): 666 of 4,393 groups unread",
+    "item": "10 May 1789 (no. 042): 579 of 4,393 groups unread",
     "blocker": "open-codes"
    },
    {
-    "item": "14 Dec 1789 (no. 104): 130 of 1,222 groups unread",
+    "item": "14 Dec 1789 (no. 104): 118 of 1,222 groups unread",
     "blocker": "open-codes"
    },
    {
-    "item": "25 Mar 1789 (no. 024): 13 of 288 groups unread",
+    "item": "25 Mar 1789 (no. 024): 9 of 288 groups unread",
     "blocker": "open-codes"
    }
   ],
@@ -710,7 +764,7 @@
     "decryption": "reading/c024_1789-03-25.decoded.txt",
     "state": "read in part",
     "summary": "Postscript to the duplicate: Deboli will ask in every letter what Hetman Branicki is doing; the Prince of Nassau-Siegen writes that Branicki is one of the most devoted to Russia; Russia wants no new war.",
-    "read_share": 0.955,
+    "read_share": 0.969,
     "translation": "reading/c024_1789-03-25_en.md",
     "reading_review": {
      "grade": "B",
@@ -718,7 +772,7 @@
      "date": "2026-10-28",
      "note": "Read group by group against the key; groups whose value does not fit marked unread (reading/c024_1789-03-25.fix.tsv). The decode is unspaced syllables; word division and spelling are normalised in the English rendering, holes marked [...]."
     },
-    "note": "Key from the eleven pairs plus hand readings; token-level reading in reading/c024_1789-03-25.tsv",
+    "note": "Key from the eleven pairs plus hand readings; token-level reading in reading/c024_1789-03-25.tsv Second hand reading 19 Dec 2026 (context readings in the fix.tsv notes; digit emendations not checked on the images); the English rendering is of the 28 Oct reading.",
     "reading": "reading/c024_1789-03-25.txt"
    },
    {
@@ -737,7 +791,7 @@
     "decryption": "reading/c042_1789-05-10.decoded.txt",
     "state": "read in part",
     "summary": "Potemkin has left for the army; talks with Nassau-Siegen on the rumoured Ukrainian rising, Branicki and the withdrawal of the Russian commissariats; Stackelberg's report that the King of Prussia offers Poland help; a charge that the King wanted Branicki poisoned; 'now is the time for Poland to rise'.",
-    "read_share": 0.848,
+    "read_share": 0.868,
     "translation": "reading/c042_1789-05-10_en.md",
     "reading_review": {
      "grade": "B",
@@ -745,7 +799,7 @@
      "date": "2026-10-28",
      "note": "Read group by group against the key; groups whose value does not fit marked unread (reading/c042_1789-05-10.fix.tsv). The decode is unspaced syllables; word division and spelling are normalised in the English rendering, holes marked [...]."
     },
-    "note": "Key from the eleven pairs plus hand readings; token-level reading in reading/c042_1789-05-10.tsv"
+    "note": "Key from the eleven pairs plus hand readings; token-level reading in reading/c042_1789-05-10.tsv Second hand reading 19 Dec 2026 (context readings in the fix.tsv notes; digit emendations not checked on the images); the English rendering is of the 28 Oct reading."
    },
    {
     "doc": "c045_1789-05-12",
@@ -799,7 +853,7 @@
     "decryption": "reading/c104_1789-12-14.decoded.txt",
     "state": "read in part",
     "summary": "Potemkin's courier complained of rudeness and want of horses crossing Poland; escorts for Russian couriers; Stackelberg's reports against Deboli; Deboli asks to be recalled, that the letter be burnt and the answer sent apart for him to decipher himself.",
-    "read_share": 0.894,
+    "read_share": 0.903,
     "translation": "reading/c104_1789-12-14_en.md",
     "reading_review": {
      "grade": "B",
@@ -807,7 +861,7 @@
      "date": "2026-10-28",
      "note": "Read group by group against the key; groups whose value does not fit marked unread (reading/c104_1789-12-14.fix.tsv). The decode is unspaced syllables; word division and spelling are normalised in the English rendering, holes marked [...]."
     },
-    "note": "Key from the eleven pairs plus hand readings; token-level reading in reading/c104_1789-12-14.tsv"
+    "note": "Key from the eleven pairs plus hand readings; token-level reading in reading/c104_1789-12-14.tsv Second hand reading 19 Dec 2026 (context readings in the fix.tsv notes; digit emendations not checked on the images); the English rendering is of the 28 Oct reading."
    },
    {
     "doc": "c105_1789-12-15",
@@ -872,34 +926,34 @@
    }
   ],
   "validation": {
-   "date": "2026-10-27",
+   "date": "2026-12-19",
    "model": "pl-1790",
    "file": "validation.tsv",
-   "tokens": 5056,
-   "types": 759,
-   "tokens_per_type": 6.66,
-   "score": -2.329,
+   "tokens": 5159,
+   "types": 792,
+   "tokens_per_type": 6.51,
+   "score": -2.136,
    "nulls": {
     "random keys": {
      "n": 200,
-     "mean": -3.084,
+     "mean": -3.035,
      "sd": 0.065,
-     "max": -2.88,
-     "z": 11.6,
+     "max": -2.823,
+     "z": 13.9,
      "p": 0.005
     },
     "shuffled refit": {
      "n": 6,
-     "mean": -2.322,
-     "sd": 0.011,
-     "max": -2.307,
-     "z": -0.6,
-     "p": 0.7143
+     "mean": -2.293,
+     "sd": 0.012,
+     "max": -2.278,
+     "z": 13.4,
+     "p": 0.1429
     }
    },
-   "power": -2.296,
-   "verdict": "underdetermined",
-   "notes": "claimed per-occurrence score -2.328; polyphony 0.001; 809 unread tokens left out; annealer on the real text from random keys reached -2.296"
+   "power": -2.253,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.136; polyphony 0.004; 706 unread tokens left out; annealer on the real text from random keys reached -2.253"
   }
  }
 }

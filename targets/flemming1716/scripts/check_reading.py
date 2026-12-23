@@ -16,12 +16,16 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent.parent
 CODES = {'les-confédérés': 'les confédérés', 'confédérés': 'les confédérés', 'le-Roi-de-Prusse': 'le Roi de Prusse',
          'Roi-de-Prusse': 'le Roi de Prusse', 'Pologne': 'Pologne', 'la-Reine': 'la Reine', 'Reine': 'la Reine',
-         'Ilgen': 'Ilgen'}
+         'Ilgen': 'Ilgen',
+         # key v2 (19 Dec 2026): codes with a contemporary clear witness
+         'le-Czar': 'le Czar', 'Russiens': 'Russiens', 'le-Roi-mon-maître': 'le Roi mon maître',
+         'la-cour-de-Prusse': 'la cour de Prusse', 'Kniphausen': 'Kniphausen', 'V.E.': 'V.E.', 'V.E': 'V.E.', 'Courlande': 'Courlande'}
 
 
 def norm(s):
     s = ''.join(c for c in unicodedata.normalize('NFD', s.lower()) if unicodedata.category(c) != 'Mn')
-    return re.sub(r'[^a-z]', '', s).replace('j', 'i').replace('v', 'u')
+    # w: the table has no w; German w is enciphered with u/v (03-0139, key v2 conventions)
+    return re.sub(r'[^a-z]', '', s).replace('j', 'i').replace('v', 'u').replace('w', 'u')
 
 
 def decryption(doc):
@@ -47,7 +51,8 @@ def pattern(cipher):
             if part.startswith('['):
                 out.append('.*?')
             elif part.strip('.,;:!?()«»"\'') in CODES:
-                out.append(re.escape('<%s>' % CODES[part.strip('.,;:!?()«»"\'')]))
+                # a code name may also be spelled out in letters (Pologne in 03-0331 run 5)
+                out.append('(?:%s|%s)' % (re.escape('<%s>' % CODES[part.strip('.,;:!?()«»"\'')]), re.escape(norm(part))))
             else:
                 out.append(re.escape(norm(part)))
     return ''.join(out)

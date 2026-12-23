@@ -19,17 +19,17 @@
     "source": "No decipherment on the leaf, the next leaf or in the margin; the surrounding clear text gave context."
    },
    "length": {
-    "tokens": 431,
-    "distinct": 24,
+    "tokens": 434,
+    "distinct": 22,
     "unit": "symbols",
     "measured": true,
-    "file": "guiche_ct.txt"
+    "file": "dec20/guiche_ct.txt"
    },
    "transcription": {
     "by": "llm from images",
     "source": "Gallica IIIF full-resolution view 65",
     "image_quality": "good",
-    "notes": "First two lines struck through by the writer. 406 signs in the first pass; the 24-sign run L2x and the plain cross (b) and four-dot code sign added on 30 Sept 2026 give 431 tokens (counted from guiche_ct.txt lines L0-L12)."
+    "notes": "First two lines struck through by the writer. 406 signs in the first pass; the 24-sign run L2x and the plain cross (b) and four-dot code sign added on 30 Sept 2026 give 431 tokens (counted from guiche_ct.txt lines L0-L12). 20 Dec 2026: dec20/guiche_ct.txt (after plate 2911 and a re-read of L0 and L7 on the image) has 434 signs, 22 distinct, measured without the line labels."
    },
    "read": "read in part"
   }
@@ -62,7 +62,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "Web search found no edition of this letter; no decipherment in the volume.",
+   "where": "Web search found no edition of this letter; no decipherment in the volume; Ribier, Lettres et memoires d'estat (1666), vol. 2, has no copy of it (searched 20 Dec 2026).",
    "found": "unknown",
    "used": false
   },
@@ -79,9 +79,9 @@
    "claude-opus-5",
    "claude-opus-5-5"
   ],
-  "sessions": 2,
+  "sessions": 3,
   "first_date": "2026-09-21",
-  "last_date": "2026-09-30"
+  "last_date": "2026-12-20"
  },
  "solution": [
   {
@@ -204,7 +204,15 @@
    "technique": ["statistical test"]
   },
   {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 1 of 1 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"},
-  {"date": "2026-11-29", "kind": "transcription", "technique": ["manual reconstruction"], "what": "Blind shape plate guiche1551-2911 on ten doubtful signs of f. 60v (answered by Brice Dudout 29 Nov 2026, 3/3 controls; rule hashed before the sheet, dudout/plate_2911/). Eight answers recode the transcription, in recoded copies dudout/guiche_ct.txt, dudout/reading_raw.txt and dudout/reading.md (the original files are left as they were): L0 9th sign Q -> g ('fit'), an e added after 'cest' ('ceste'), L1 5 -> 3 (e, word still obscure), L4 F -> f ('Dom'), L6 X -> W ('facilement'), 4 -> Q ('reduiroit'), 8 -> P ('roy'), L10 p -> g ('informer' by the key). L1 'croy q?e' and L10 'ser?ice' answered 'none / other' ('a 9 or a g'): left as they were. Key unchanged. Read share 0.887 (texts/laguiche1551_reading.md, 165 words read, 21 holes) -> 0.898 (dudout/reading.md, 168 read, 19 holes); still under the 95% bar, class and state unchanged.", "result": "partial"}
+  {"date": "2026-11-29", "kind": "transcription", "technique": ["manual reconstruction"], "what": "Blind shape plate guiche1551-2911 on ten doubtful signs of f. 60v (answered by Brice Dudout 29 Nov 2026, 3/3 controls; rule hashed before the sheet, dudout/plate_2911/). Eight answers recode the transcription, in recoded copies dudout/guiche_ct.txt, dudout/reading_raw.txt and dudout/reading.md (the original files are left as they were): L0 9th sign Q -> g ('fit'), an e added after 'cest' ('ceste'), L1 5 -> 3 (e, word still obscure), L4 F -> f ('Dom'), L6 X -> W ('facilement'), 4 -> Q ('reduiroit'), 8 -> P ('roy'), L10 p -> g ('informer' by the key). L1 'croy q?e' and L10 'ser?ice' answered 'none / other' ('a 9 or a g'): left as they were. Key unchanged. Read share 0.887 (texts/laguiche1551_reading.md, 165 words read, 21 holes) -> 0.898 (dudout/reading.md, 168 read, 19 holes); still under the 95% bar, class and state unchanged.", "result": "partial"},
+  {"date": "2026-12-20", "kind": "literature search", "what": "Escalation step print: Ribier, Lettres et memoires d'estat (1666), vol. 2 (Henry II), the archive.org OCR text of the Google copy bub_gb_qWTswSr32NYC, grepped for Guiche, Mirepoix, Fiore/Flore, Sforza, Adorne, Diego and the Rome letters of Nov 1551. No copy of La Guiche's letter of 22 Nov 1551 and no decipherment. Two passages bear on its content: Cardinal du Bellay to the King, Rome, 21 Jan. (margin year 1549), pp. 189-191, on a practice for Genoa with 'le Seigneur Barnabo Adorne' through his confessor, with the recompense and conditions he asked (the 'sieur Barnabe Adorne' of the cipher, a Genoese); and a letter to the Constable from Rome, Nov. 1551 (pp. 355-356; signed 'De la Croix' in the OCR, written after the creation of cardinals of 20 Nov.), saying that 'Dom Diego et l'autre Ambassadeur Dom Jean se sont departis d'icy' (the cipher: the Sienese envoy 'est party ... avec Dom Diego').", "result": "partial"},
+  {"date": "2026-12-20", "kind": "verification", "what": "Escalation step known-keys: the repository searched for keys of French correspondence from Rome c. 1551, of La Guiche (bishop of Mirepoix) and of BnF fr. 3138: only Morvilliers's 1549 despatch with its decipherment (fr. 3138 no. 24, f. 70, another alphabet). No key that could value the four-dot code sign or the tailed 9 sign.", "result": "failed"},
+  {"date": "2026-12-20", "kind": "transcription", "technique": ["manual reconstruction"], "what": "Re-read of the struck lines and of L7 on the view 65 image (full resolution, no overlay), in a copy dec20/guiche_ct.txt of dudout/guiche_ct.txt: L0 signs 2, 8 and 13 Q -> 4 (they have the descending-stem o shape transcribed 4 in L2 'trouve' and L4 'dielo', not the closed-head t of L0 signs 11, 16, 18 and L2x 'pratique'); two signs (p 3) at the head of L8 added to L7, the end of 'le service' before the clear 'qu'il peut faire'. 434 signs, 22 distinct (measured).", "result": "worked"},
+  {"date": "2026-12-20", "kind": "reading", "what": "The struck lines L0-L1 decoded with the key unchanged (dec20/reading_raw.txt) and read as sentences: 'Dom Die[g]o fit constituer prisonnier en ceste vile vn[g] Senois, [?moie] ie croy q[u]e aures este adverty. Le proces duquel ...' (Mendoza had a Sienese imprisoned in Rome; La Guiche has found means to see the record of his trial). L7 now reads 'le service'.", "result": "worked"},
+  {"date": "2026-12-20", "kind": "hypothesis", "technique": ["key-structure hypothesis", "contextual inference"], "what": "The l sign W stands where the sense wants g three times (Dielo L0 and L4, vnl = 'ung' L1); no other sign gives g in the text (X went to W on plate 2911). A polyphone l/g or a look-alike g sign? At the Gallica full resolution the shapes are not told apart; the three words are kept as holes (Die[g]o, vn[g]). Workable by a blind shape plate.", "result": "partial"},
+  {"date": "2026-12-20", "kind": "hypothesis", "technique": ["contextual inference"], "what": "L1 'moie' (D 4 # 3, read by the key m o i e) between 'Senois' and 'ie croy': moien, mais, comme and a misplaced word break tried; none fits without changing two signs. Kept as a hole [?moie].", "result": "failed"},
+  {"date": "2026-12-20", "kind": "verification", "technique": ["statistical test"], "what": "Strict count over the cipher words only (cipher_markup, research/reading_audit/v10_relabel.py measure_text): dudout/reading.md 87 of 105 cipher words (0.829; six of its holes are bare clear-text marks between the cipher spans, so 87 of 99 without them; corrected from 'four' on 20 Dec 2026), dec20/reading.md 92 of 99 (0.929, 7 holes: Die[g]o x2, vn[g], q[u]e, ser[v]ice, [?moie], [::]). Under the 95% bar; status read in part, open avenues.", "result": "partial"},
+  {"date": "2026-12-20", "kind": "verification", "technique": ["statistical test"], "what": "Claims review of the page applied: dec20/reading.md now gives L11 'du didict sieur' as the decryption has it (the writer's repeated 'di') and L8 'l'afaire' as the key spells it; re-measured with measure_text (cipher_markup): 92 of 99 cipher words, 7 holes, unchanged. Sign count re-checked: 406 (first pass) + 25 (30 Sept: L2x 24, the code sign 1) + 1 (29 Nov, a pale e) + 2 (20 Dec, p 3 in L7) = 434, as measured.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -244,58 +252,47 @@
    "key recovered"
   ],
   "class": "read in part",
-  "fraction_read": 0.812,
+  "fraction_read": 0.929,
   "verification": [
    "historical consistency",
    "statistical test"
   ],
-  "notes": "Read in part: the text reads in substance; the struck-through opening reads in fragments and one code sign is open.",
+  "notes": "Read in part, open avenues (20 Dec 2026): 92 of 99 cipher words read (strict count, dec20/reading.md); the struck-through opening now reads as sentences; seven holes left (the l sign for g three times, the tailed 9 sign twice, one word of the struck lines, one code sign).",
   "gaps": [
    {
-    "item": "La Guiche f. 60v: the four-dot code sign (::) after 'mal satisfaict de' and sign 5",
+    "item": "La Guiche f. 60v: the four-dot code sign (::) after 'mal satisfaict de'",
     "blocker": "no-key-material",
-    "detail": ":: occurs once (conjecture 'l'Empereur', grade I), 5 only in the struck lines; the name is read 'Barnabe Adorne' (30 Sept 2026)"
+    "detail": "one occurrence, no key of La Guiche's cipher in the repository or in Ribier 1666; conjecture 'l'Empereur' (grade I)"
    },
    {
-    "item": "La Guiche f. 60v: the two struck-through first lines",
-    "blocker": "illegible",
-    "detail": "struck through by the writer; read only in part"
+    "item": "La Guiche f. 60v: the l sign W where the sense wants g (Die[g]o in L0 and L4, vn[g] in L1), 3 holes",
+    "blocker": "workable",
+    "detail": "a polyphone l/g or a look-alike g sign; the Gallica full-resolution image does not tell the shapes apart; a blind shape plate on the three W against the l of L3 'lambassadeur' could settle it"
+   },
+   {
+    "item": "La Guiche f. 60v: the tailed 9/g sign in L1 'q[u]e' and L10 'ser[v]ice', 2 holes",
+    "blocker": "no-key-material",
+    "detail": "a sign outside the key, two occurrences, both where u/v is wanted; plate 2911 answered 'none / other' ('a 9 or a g')"
+   },
+   {
+    "item": "La Guiche f. 60v: L1 '[?moie]' in the struck lines, 1 hole",
+    "blocker": "workable",
+    "detail": "the key gives m o i e between 'Senois' and 'ie croy'; no reading found with one sign changed; the line was struck through by the writer"
    }
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "Reading audit 22 Oct 2026: tokens in the lines that read as sentences, L2-L12 = 350 of 431 (guiche_ct.txt); the struck-through lines L0-L1 (81 tokens) read only in fragments. Withdrawn as a reading figure: 0.995 = every token has a value but the four-dot code sign (::) and sign 5 (L1). Earlier by-eye figure: about 352 of 406 first-pass signs read as sense (21 Sept), hence fraction_coherent.",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "20 Dec 2026: dec20/reading.md, cipher words only (cipher_markup), strict count, 92 of 99 cipher words read, 7 holes (research/reading_audit/v10_relabel.py measure_text). Before: dudout/reading.md 87 of 105 (0.829) by the same count. Earlier figures: reading audit 22 Oct 2026: tokens in the lines that read as sentences, L2-L12 = 350 of 431 (guiche_ct.txt); the struck-through lines L0-L1 (81 tokens) read only in fragments. Withdrawn as a reading figure: 0.995 = every token has a value but the four-dot code sign (::) and sign 5 (L1). Earlier by-eye figure: about 352 of 406 first-pass signs read as sense (21 Sept), hence fraction_coherent.",
   "key": "partial",
+  "key_evidence": "Print: Ribier, Lettres et memoires d'estat (1666), vol. 2, carries the people the ciphertext-only key gives: 'le Seigneur Barnabo Adorne', a Genoese treating with France through Rome on conditions and recompense (Cardinal du Bellay to the King, Rome, 21 Jan. [1549], pp. 189-191), and Dom Diego's departure from Rome in November 1551 (letter to the Constable, Rome, Nov. 1551, pp. 355-356), which the key reads as 'lequel est party pour s'en retorner a Senes avec Dom Diego' and 'du sieur Barnabe Adorne ... des conditions qu'il demanderoit'. Also the statistical validation of 11 Oct 2026 (z 6.6 against random keys).",
   "credits": [
    {"who": "dudout", "role": "verification", "note": "Blind shape plate guiche1551-2911 on ten doubtful signs (29 Nov 2026, 3/3 controls): eight signs recoded (fit, ceste, Dom, facilement, reduiroit, roy, informer by the key; the struck sign 5 is a 3), two left open; read share 0.887 -> 0.898. Recoded transcription, decryption and reading in dudout/, plate files in dudout/plate_2911/.", "date": "2026-11-29"}
   ],
   "sign_check": [
    {"date": "2026-11-29", "checker": "Brice Dudout", "checker_kind": "project", "model_roles": ["rule", "thumbnails", "sheet", "scoring", "remarks"], "signs_checked": 10, "controls": 3, "controls_passed": 3, "as_transcribed": 0, "corrected": 8, "unresolved": 2, "not_counted": 0, "rule": "NOTES.md, Blind shape plate guiche1551-2911 (29 Nov 2026): dudout/plate_2911/REGLE-SELECTION.md, hashed 29 Nov 2026 before any thumbnail and before the answers; cadres amended once before the answers (AVENANT-1-cadres.md)", "rule_hash": "ec0d32aa06fb8db7bb14739003cd36b5ca92cbb315384bb5340689cbe0966204", "sheet_faults": "Erratum to the frozen rule: G2 is the 9th sign of L0 (the rule labels it 8th, a miscount; its box and its effect are on the 9th sign). No thumbnail fault found. The '9 with a tail' shape of G4/G11 was not offered as an option of its own.", "note": "Sheet guiche1551-2911 (plate 128): 10 target signs plus 3 hidden controls (3, #, Q), all passed. 8 answers recode the transcription (results.tsv); 2 answers 'none / other' with the remark 'a 9 or a g' (L1 'croy q?e', L10 'ser?ice') leave those signs open. A model wrote the rule, cut the thumbnails, built the sheet, scored the answers and read the remarks."}
   ],
-  "fraction_coherent": 0.87,
   "texts": [
-   {
-    "doc": "laguiche1551",
-    "label": "La Guiche to Montmorency, Rome, 22 Nov 1551 (BnF fr. 3138 no. 22, f. 60v)",
-    "reading_review": {
-     "grade": "B",
-     "by": "Claude (reading audit)",
-     "date": "2026-10-22",
-     "note": "reading_raw.txt read line by line: L2-L12 (350 of 431 tokens) build French sentences with one open code sign [::] (the ambassador of Siena gone back with Dom Diego; Count Santa Fiora ill satisfied and easily won to the King's service; Barnabe Adorno and his conditions). The \"...\" in the normalised file are clear words not copied, not cipher holes. Only the two lines the writer struck through (L0-L1) read in fragments. Audit grade C refined: the cipher text outside the struck lines reads."
-    },
-    "language": "fr",
-    "transcription": "guiche_ct.txt",
-    "decryption": [
-     "reading_raw.txt",
-     "texts/laguiche1551_decryption.md"
-    ],
-    "summary": "Claude de la Guiche, in Rome, reports to Montmorency that the Sienese envoy has left Rome with Dom Diego (Diego Hurtado de Mendoza, imperial ambassador and master of Siena) and that the Count of Santa Fiora is discontented and would readily come over to the king's service on conditions; the winter of the Parma war, months before the Sienese rising of July 1552. The first two struck-through lines read only in part.",
-    "reading": "texts/laguiche1551_reading.md",
-    "translation": "texts/laguiche1551_en.md",
-    "read_share": 0.887,
-    "state": "read in part",
-    "note": "24 Oct 2026: 88.7% of the words of texts/laguiche1551_reading.md read as sense (v2_score explicit holes); coherent sentences but under the 95% read bar, so read in part."
-   },
-   {"doc": "laguiche1551", "label": "La Guiche to Montmorency: transcription recoded after blind shape plate 128 (Brice Dudout, 29 Nov 2026)", "language": "fr", "transcription": "dudout/guiche_ct.txt", "decryption": "dudout/reading_raw.txt", "reading": "dudout/reading.md", "translation": "texts/laguiche1551_en.md", "read_share": 0.898, "state": "read in part", "summary": "Claude de la Guiche, in Rome, reports to Montmorency that the Sienese envoy has left Rome with Dom Diego (Diego Hurtado de Mendoza, imperial ambassador and master of Siena) and that the Count of Santa Fiora is discontented and would readily come over to the king's service on conditions. The first two struck-through lines read only in part.", "note": "Recoded copies of guiche_ct.txt, reading_raw.txt and texts/laguiche1551_reading.md (left as they were), after blind shape plate guiche1551-2911: eight signs recoded with the key unchanged. 0.898 of the words read as sense (168 words read, 19 holes; the original reading: 165, 21, 0.887). Still under the 95% read bar, so read in part.", "reading_review": {"grade": "B", "by": "Brice Dudout", "reader_kind": "person", "date": "2026-11-29", "note": "Blind shape plate guiche1551-2911 (plate 128): ten doubtful signs shown as shapes only, no value, rule hashed before the sheet, hidden controls 3/3; eight recoded, two left open. Only the signs on the plate were checked by the reviewer; the rest of the transcription is the first pass. The translation texts/laguiche1551_en.md is not updated (it already reads 'informer', 'facilement', 'reduiroit', 'roy')."}}
+   {"doc": "laguiche1551", "label": "La Guiche to Montmorency, Rome, 22 Nov 1551 (BnF fr. 3138 no. 22, f. 60v): reading of 20 Dec 2026", "language": "fr", "transcription": "dec20/guiche_ct.txt", "decryption": "dec20/reading_raw.txt", "reading": "dec20/reading.md", "translation": "dec20/en.md", "cipher_markup": "⟨⟩", "cipher_words": 99, "holes": 7, "read_share": 0.929, "state": "read in part", "summary": "Claude de la Guiche, in Rome, reports to Montmorency that Dom Diego (Diego Hurtado de Mendoza, imperial ambassador and master of Siena) had a Sienese imprisoned in Rome and that La Guiche has seen the record of his trial; that the Sienese envoy has left Rome with Dom Diego; that the Count of Santa Fiora is discontented and would readily come over to the king's service; and that Barnabe Adorno's conditions for serving the king will follow. The winter of the Parma war, months before the Sienese rising of July 1552.", "reading_review": {"grade": "B", "by": "Claude Opus 5.5 (reading check)", "date": "2026-12-20", "note": "dec20/reading.md read through as sentences, struck lines included: every cipher run builds French sentences; 7 holes in 99 cipher words (Die[g]o x2, vn[g], q[u]e, ser[v]ice, [?moie], [::]). A model, not a person."}, "note": "20 Dec 2026: successor of texts/laguiche1551_reading.md (23 Oct 2026, the first pass, files left in texts/ and at the folder root) and of Brice Dudout's recoded copy after blind shape plate guiche1551-2911 (dudout/guiche_ct.txt, dudout/reading_raw.txt, dudout/reading.md, the base of this one; his plate is in outcome.sign_check and his credit in outcome.credits; his own texts entry, reviewed by him on 29 Nov 2026, measured 0.898 with the clear words and 87 of 105 cipher words, 0.829, is folded into this one so the letter is counted once): three o signs of L0 recoded and two signs added to L7 on the image, so the struck lines read. Strict count over the cipher words only: 92 of 99 (0.929); under the 95% bar, read in part, open avenues."}
   ],
   "key_file": "texts/key.md"
  }
