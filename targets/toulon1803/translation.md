@@ -4,7 +4,7 @@
 
 ⟨Citizen Minister!⟩
 
-[...] [...] [...] Russia [...] [...] [...] new cipher [...] [...] [...] [?a] secure [?manner] [?across] to make, [...] [...] [...] but very [...] opportunity [...] is [...] shall, when there [...] is in order in [...] [...] cipher [?no] [...] [...] [...] [?to] [...] the [...] [...] in order [?for] [?state's] [...] [...] to [?use] the [...] cipher between certain [?Ministers] [...] [...] [...]
+[...] [...] [...] Russia Berlin [...] a new cipher [...] [...] in [?a] secure [?manner] to be sent over, [...] [...] [...] but very [...] opportunity [...] is so shall, when there [...] is in order in [...] [?present] cipher no [...] [...] [...] to [?put] the [...] [...] in order [?for] [?State] [...] [...] to [?use] the [...] cipher between some [?Ministers] [...] [...] [...]
 
 ⟨Health and Respect!⟩
 ⟨L. van Toulon⟩
