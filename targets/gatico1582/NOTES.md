@@ -60,11 +60,28 @@ The hashes are local and have no outside time stamp.
 
 Counted by hand in words of the cipher passages, probable words counted as holes: 40 of 47 in the letter of 30 January (holes: 38 twice, 30 twice, 53, 77, Trau[23]en); 16 of 19 in that of 13 February (100, *imper{+i}tia*, *{+s}ano*).
 
+Five of the words counted as read hold a number that occurs only once in the two passages: *questi* (40), *Alemagna* (17), *inteligenza* (10 and 42), *favorirlo* (57), *cardinal* (95). Those values rest on the word alone: nothing else in the text checks them.
+
 ## Earlier work
 
-Searched on 23 December 2026: this repository, its issues and pull requests ("Gatico", "Gattico"); DECODE's public search ("Gatico", "Pomponazzi": no record; "Mantova": 32 records, of which the first 20 were seen, none of 1582); Tomokiyo's page on Mantua; two web searches. Nothing on these letters. The HCPortal AI register has no record for Gatico or Pomponazzi. **Not searched**: the printed editions (first of all E. Venturini, *Il carteggio tra la Corte Cesarea e Mantova (1559-1636)*, 2002) and the studies on Mantuan envoys at the imperial court, and the Hungarian literature on the Diet of 1582. So no claim is made that the text was unknown.
+Searched on 23 December 2026: this repository, its issues and pull requests ("Gatico", "Gattico"); DECODE's public search ("Gatico", "Pomponazzi": no record; "Mantova": 32 records, of which the first 20 were seen, none of 1582); Tomokiyo's page on Mantua; four web searches. Nothing on these letters. The HCPortal AI register has no record for Gatico or Pomponazzi.
+
+**Venturini 2002, not seen.** The edition that should hold or summarise the imperial court letters is E. Venturini, *Le collezioni Gonzaga: il carteggio tra la Corte Cesarea e Mantova (1559-1636)*, Silvana Editoriale, 2002, 815 pages (record of the Austrian Academy library: <https://oeaw.ac.at/resources/Record/990001321630504498>). We found no free text of it, so we cannot say whether these two letters are in it. Someone with the book can settle this by looking up Gatico/Gattico and January-February 1582.
+
+**The printed inventory of the archive**, seen in full text on the site of the Accademia Nazionale Virgiliana: P. Torelli, *L'Archivio Gonzaga di Mantova*, vol. I, 1920 (<https://www.accademianazionalevirgiliana.org/biblioteca/monumenta/1_mon.pdf>), and A. Luzio, vol. II, 1922 (<https://www.accademianazionalevirgiliana.org/biblioteca/monumenta/2_mon.pdf>). A word search in the machine-read text, which has errors, finds no mention of these letters. It gives a Camillo Gattico among the "antichi giureconsulti mantovani" whose legal opinions are in the d'Arco papers, no. 139 (I, p. 178); that he is our writer is likely, not shown. Luzio (II, p. 89) says that the key sheets explain almost all the ambassadors' dispatches that carry no decipherment, and that many decipherments were moved to other series of the archive.
+
+**Not opened**: a thesis on Mantua and the court of Rudolf II (theses.cz; the site answers scripts with a browser check) and two papers whose sites refused the request. The Hungarian literature on the Diet of 1582 was not searched. So no claim is made that the text was unknown.
+
+## Escalation
+
+- [x] siblings: online only. Vestigia's search for "Gatico" gives three letters of his, 23 and 30 January and 13 February 1582 (records 5785-5787); "Gattico" gives the same three. The first (15 different images, all looked at) is in clear throughout, so it adds no cipher. The next record of b. 533 (5788, Pietro da Parre, 19 April 1583; first four of its ten images looked at) has no cipher. Vestigia selects what concerns Hungary. By Luzio's inventory (II, p. 284) the letters of the envoys at the imperial court are in b. 460 (1580-1581) and b. 461 (1582-1583): the place to look for more of Gatico. We know of no photographs of them online; we did not ask the archive.
+- [x] clear-pages: all images of the two records looked at: no gloss, no decipherment, no loose sheet. The clear text was read around the cipher only.
+- [ ] known-keys: four Mantuan sources and the 26 DECODE records of b. 423 compared by eye (DECODE: first image of each record), none fits (see "How it was read"). Not seen: the rest of b. 423 (loose keys, filed by correspondent, A-L), b. 424 (M-Z) and b. 425 (keys in books) (Luzio, II, p. 283).
+- [ ] print: Venturini 2002 not seen; Torelli and Luzio searched (see "Earlier work").
+- [x] key-rebuild: 18 values changed or withdrawn from context after the test, 109 added; a second agent reached the same values.
+- [ ] retry: the doubtful figures were looked at again on enlarged images. 30, 38, 53, 77 and 100 stay open: there is no new cipher text to try them on.
 
 ## Remaining gaps
 
-- 30, 38, 53, 77, 100 - blocker: open-codes; more letters of Gatico in the same cipher, or the key sheet in Mantua (b. 423), would settle them.
+- 30, 38, 53, 77, 100 - blocker: open-codes; more letters of Gatico in the same cipher (Mantua, b. 460-461), or the key sheet (b. 423-425), would settle them.
 - The clear text of the two letters - blocker: not-attempted.

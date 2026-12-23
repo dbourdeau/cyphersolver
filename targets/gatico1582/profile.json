@@ -32,7 +32,7 @@
   "word_division": "none"
  },
  "conditions": {
-  "prior_solution": {"exists": "no", "where": "Repository, issues, pull requests, DECODE public search and Tomokiyo's page on Mantua searched on 23 December 2026. Printed editions and studies not searched.", "found": "not found", "used": false},
+  "prior_solution": {"exists": "no", "where": "Repository, issues, pull requests, DECODE public search, Tomokiyo's page on Mantua and the printed inventory of the Archivio Gonzaga (Torelli 1920, Luzio 1922) searched on 23 December 2026. The edition of Venturini (2002) was not seen: no free text found.", "found": "not found", "used": false},
   "inputs": ["images", "cleartext context"],
   "attack": "ciphertext-only",
   "human_role": "Brice Dudout set the search of the Vestigia photographs and its rules. No person has checked the transcription, the key or the reading.",
@@ -49,7 +49,9 @@
   {"date": "2026-12-23", "kind": "solver", "technique": ["simulated annealing", "language-model scoring"], "what": "Fit on the letter of 30 January only: same solution from three seeds, score -698.3; best of 20 shuffles -747.8.", "result": "worked"},
   {"date": "2026-12-23", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Frozen key applied once to the letter of 13 February: -239.4; best of 200 permuted keys -322.0. Protocol hashed before; local hashes only.", "result": "worked"},
   {"date": "2026-12-23", "kind": "reading", "technique": ["contextual inference"], "what": "18 of 42 values changed from context after the test (short words, rare letters); a second agent reached the same values without seeing them.", "result": "partial"},
-  {"date": "2026-12-23", "kind": "literature search", "what": "Repository, issues, pull requests, DECODE public search, Tomokiyo's Mantua page, two web searches: nothing on these letters. Editions not searched.", "result": "partial"}
+  {"date": "2026-12-23", "kind": "literature search", "what": "Repository, issues, pull requests, DECODE public search, Tomokiyo's Mantua page, two web searches: nothing on these letters. Editions not searched.", "result": "partial"},
+  {"date": "2026-12-23", "kind": "literature search", "what": "Follow-up: Venturini 2002 located in a library catalogue, not seen; inventory of Torelli and Luzio searched in its machine-read text: no mention of the letters, but the places of the envoys' letters (b. 460-461) and of the keys (b. 423-425).", "result": "partial"},
+  {"date": "2026-12-23", "kind": "literature search", "what": "Follow-up: more letters of Gatico. Vestigia has three; the third (23 January 1582, record 5785) is all in clear. No further cipher text online.", "result": "failed"}
  ],
  "outcome": {
   "class": "read in part",
@@ -64,7 +66,7 @@
    {"who": "dudout", "role": "new cipher with solution", "date": "2026-12-23", "note": "found in the Vestigia photographs, transcribed, key recovered and read in part; by Claude agents run by Brice Dudout"}
   ],
   "gaps": [
-   {"item": "30, 38, 53, 77, 100: persons and rare numbers", "blocker": "open-codes", "detail": "the 26 records of Mantua b. 423 on DECODE (R7858-7873, R7878-7887) were looked at, first image each: none is this key"},
+   {"item": "30, 38, 53, 77, 100: persons and rare numbers", "blocker": "open-codes", "detail": "the 26 records of Mantua b. 423 on DECODE (R7858-7873, R7878-7887) were looked at, first image each: none is this key; envoys' letters of 1580-1583 are in b. 460-461, keys in b. 423-425, not seen"},
    {"item": "clear text of the two letters", "blocker": "not-attempted"}
   ],
   "texts": [
