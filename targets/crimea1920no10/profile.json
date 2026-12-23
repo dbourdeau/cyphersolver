@@ -90,6 +90,12 @@
       "technique": [
         "statistical test"
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "transcription",
+      "what": "Maintainers' scan check by an AI agent (PDF p. 104 at 200 dpi): row 4 has 273202, not 283202; row 5 has 270108, not 260108; row 9 071602 looks like 071608; two silent corrections (683005, 0060329). Not yet applied to the files.",
+      "result": "partial"
     }
   ],
   "conditions": {
@@ -160,6 +166,11 @@
       }
     ],
     "gaps": [
+      {
+        "item": "Transcription errors found on the scan and the words marked because of them",
+        "blocker": "workable",
+        "detail": "Correct transcription.txt from the scan, decode again and recount (NOTES, Scan check)."
+      },
       {
         "item": "Lost opening (~245 groups on preceding unpreserved sheets), three top-clipped groups on row 1, singletons 18 and 28, and operator '?' in ?93200",
         "blocker": "illegible",

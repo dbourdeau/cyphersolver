@@ -1,6 +1,15 @@
 {
  "_about": "Queue of pending DECODE edits. Add entries via the /writeup skill; build with decode_updates/build.py; set sent:true once edited on DECODE.",
  "targets": {
+  "crimea1920no10": {
+   "skip": "No DECODE record found for CAW-WBH I.301.8.655/3 p. 104 (catalogue vetting, 16 Dec 2026). Target in progress, transcription to be corrected. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #3367)."
+  },
+  "aguilar1915b": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Bernardo Montalvo, issue #3265)."
+  },
+  "kassel1594": {
+   "skip": "No DECODE record for Kassel 4° Ms. chem. 60[5,2 in the stored DECODE lists (catalogue vetting, 21 Dec 2026; the live site was not searched). HOLD: do not send until the contributor agrees (Jakub Frąckiewicz, PR #3390)."
+  },
   "hm1648": {
    "skip": "No DECODE record found for this letter by reference or names (catalogue vetting of 12 Dec 2026; the live site was not searched again), so there is no edit to send."
   },

@@ -3795,6 +3795,11 @@ PAGES = [
          blurb='Six despatches from Henri IV&rsquo;s court in BL Stowe MS 166, which DECODE attributes to &ldquo;Lord Threr?&rdquo;, the addressee. The ciphered lines are a simple substitution of English in invented symbols; the key was recovered from the ciphertext alone, starting from the words the, of and to. Every passage is deciphered, 1,023 of 1,035 signs (98.8%), the four lines on f. 59 last (2 October 2026); the code symbols for persons are not identified with certainty. Butler&rsquo;s <i>Edmondes Papers</i> (1913) had already printed five of the six deciphered, which came to light only afterwards.',
          quote='&ldquo;the K. thereuppon saide vnto me that his faith is not vendible&rdquo;',
          rights='Manuscript images: British Library, via DECODE'),
+    dict(slug='kassel1594', footer_date='December 2026', label='Kassel alchemical heading', year='Late 16th century', y=1594.0, place='Universit&auml;tsbibliothek Kassel', st='solved', stt='key recovered from the ciphertext alone',
+         title='A cipher heading in a Kassel alchemical notebook, late 16th century',
+         blurb='Six lines in invented signs open a notebook of alchemical recipes (4&deg; Ms. chem. 60[5,2, f. 1r; catalogue 11858). They tell how to cast the philosophers&rsquo; stone on metal. A simple substitution, recovered from the ciphertext alone; all 26 words read. Contributed by Jakub Fr&#261;ckiewicz.',
+         quote='&ldquo;ein theil 1000 theilen gut golt gibt&rdquo;',
+         rights='Text only: the scan of the Universit&auml;tsbibliothek Kassel (ORKA) is linked, not reproduced; transcription, key, reading and translation by Jakub Fr&#261;ckiewicz with Gemini (PR #3390)'),
     dict(slug='edmondes1594', label='Edmondes from Laon 1594', year='1594', y=1594.52, place='camp before Laon &rarr; an unnamed lord', st='partial', stt='read in part',
          title='Thomas Edmondes to an unnamed lord, camp before Laon, 9 July 1594',
          blurb='The Historical Manuscripts Commission printed this Cecil Papers letter in 1892 with its 651 cipher letters left undeciphered. The key, the alphabet shifted seven places with extra equivalents from shifts of eight and ten, was recovered from the printed letters alone and tested on held-out letters. 636 of the 651 letters are deciphered, but only 57 of 147 words are sure; the manuscript was not seen and the person signs are open. The cipher gives the case of the person shown as 55 for a command in Brittany.',
@@ -4925,6 +4930,11 @@ PAGES = [
          blurb='A telegram from San Andr&eacute;s Tuxtla to the finance minister, with twelve words sent in numbers, one for each syllable or letter (CEHM-Carso, CDLIV.2a.1910.18.212; catalogue 10776). A typed copy of the time gives the whole text. The colonel asks for a duplicate of the letter acknowledging 2,315 pesos 64 centavos he had paid from his own pocket for his men. The 28 code values taken from the copy stand in alphabetical order but for one. Contributed by William L. L. Williams V.',
          quote='&ldquo;reconociendo los dos mil trescientos quince pesos &hellip; que supl&iacute; para haberes&rdquo;',
          rights='Text only: the CEHM-Carso images (CDLIV.2a.1910.18.211&ndash;212, visor.cehm.org.mx) are linked, not reproduced; transcription, code table and reading by William L. L. Williams V with Google Gemini and Anthropic Claude (PR #3023)'),
+    dict(slug='aguilar1915b', footer_date='December 2026', label='Aguilar to Galindo 1915', year='30 January 1915', y=1915.08, place='Veracruz &rarr; T&uacute;xpam', st='solved', stt='key recovered from the ciphertext alone',
+         title='General C&aacute;ndido Aguilar to General Agust&iacute;n M. Galindo, 30 January 1915',
+         blurb='A typed telegram (SEDENA XI/481.5/316, p. 68) ordering an attack on Temapache and setting terms for the rebels: guarantees for those who did not serve Huerta, prison for those who did. Four numbered alphabets, recovered from the ciphertext alone; 37 of 39 cipher words sure. Found and contributed by Bernardo Montalvo.',
+         quote='&ldquo;inicie violentamente operaciones sobre Temapache&rdquo;',
+         rights='Text only: the SEDENA scan (Mem&oacute;rica M&eacute;xico) is linked, not reproduced; transcription, key and first reading by Bernardo Montalvo (doi 10.5281/zenodo.25546103, CC BY 4.0)'),
     dict(slug='aguilar1915', footer_date='December 2026', label='Aguilar to Murrieta 1915', year='March 1915', y=1915.22, place='Veracruz &rarr; Jalapa', st='partial', stt='key recovered from the ciphertext alone',
          title='General C&aacute;ndido Aguilar to Colonel M. M. Murrieta, March 1915',
          blurb='A telegram on two sheets (SEDENA XI/481.5/316; catalogue 11495) after two rebel parties fired on each other: find the main body of the band and set up a good spy service. Four numbered alphabets, recovered from the ciphertext alone; 17 of 18 words sure. Contributed by Brice Dudout.',
@@ -6738,5 +6748,7 @@ IMAGES['mullinahone1921'] = None
 IMAGES['nassau1574'] = None
 IMAGES['torniello1526'] = None
 IMAGES['hm1648'] = None
+IMAGES['aguilar1915b'] = None
+IMAGES['kassel1594'] = None
 IMAGES['figaro1893rmay'] = None
 IMAGES['sudan1914'] = ('sudan1914_groups.jpg', 'The top of telegram 672: the dictionary words Aglossa and fistularia and the five cipher groups', 'Durham University Library, Abbas Hilmi II papers, HIL/65/1122, frame 310, via Durham IIIF (CC BY-NC-ND 4.0)')

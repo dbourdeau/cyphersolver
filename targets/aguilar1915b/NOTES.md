@@ -21,7 +21,7 @@ Bernardo Montalvo found it with a search over the four starting letters, scored 
 Made in the review, on another program and another language model: the search on the first run alone (44 groups) gives the same four letters. The other 169 groups, not used in the search, score -1.677 per letter; the best of 2000 shuffled keys scores -4.726. Details in [verification/MEASURE.txt](verification/MEASURE.txt).
 
 ## Transcription doubts
-- first group of *enviaré* - read: overtyped, not readable (`??`); checked: image; the sense wants e
+- first group of *enviaré* - read: overtyped, not readable (`??`); checked: image, decode; the next groups give *nviaré*, so the sense wants e
 - last group of *sí* - read: 31, clear on the scan; checked: image, decode; it gives *sd*, the sense wants 36 (i)
 
 ## Limits

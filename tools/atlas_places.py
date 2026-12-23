@@ -15,6 +15,7 @@ ATLAS = ROOT / 'docs' / 'atlas.json'
 
 # places added with the 25 Oct 2026 backfill (lat, lon); names are what the atlas shows
 NEW_PLACES = {
+    'Túxpam': [20.956, -97.406],  # aguilar1915b (Tuxpan, Veracruz)
     'Orizaba, Veracruz': [18.85, -97.1],  # leon1922
     'Tarragona': [41.119, 1.245],  # gobernacion1873dec10
     'Torgau': [51.56, 13.006],  # saxonyoran1561

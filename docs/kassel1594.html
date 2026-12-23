@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>An alchemist&rsquo;s cipher heading in a Kassel notebook, late 16th century</title>
+<meta name="description" content="Six lines in invented signs at the head of an alchemical notebook in Kassel (4&deg; Ms. chem. 60[5,2, f. 1r), late 16th century: how to cast the philosophers&rsquo; stone on metal. Key recovered from the ciphertext alone; all 26 cipher words read.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">[SUN] = f &middot; [OMEGA] = t &middot; [PI_BAR] = u, v &middot; [C_REV] = e<br>wie du den lapitem brauchen<br>the signs are named here by their shape</div>
+  <p class="kicker">Kassel, alchemical notebook &middot; simple substitution in invented signs &middot; late 16th century &middot; key recovered from the ciphertext alone</p>
+  <h1>A cipher heading in a Kassel alchemical notebook</h1>
+  <p class="sub">Six lines in secret signs open a book of alchemical recipes. They tell how to cast the philosophers&rsquo; stone on metal, and how much gold it gives.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; 26 of 26 cipher words</span></p>
+<dl>
+  <dt>The text</dt><dd>Six lines of cipher in German at the head of the first leaf. Recipes in clear German follow on the same page. The writer is not known.</dd>
+  <dt>Where</dt><dd>Universit&auml;tsbibliothek Kassel, 4&deg; Ms. chem. 60[5,2, f. 1r (<a href="https://orka.bibliothek.uni-kassel.de/viewer/image/1543834707658/9/" rel="noopener">scan, image 9</a>). Catalogue 11858. No DECODE record was found in the lists stored here.</dd>
+  <dt>The date</dt><dd>Late 16th century. An entry on f. 27r of the same notebook is dated 1594.</dd>
+  <dt>The cipher</dt><dd>One sign for one letter: 21 signs for 19 letters, since D and E also have a capital form. Words are kept apart.</dd>
+  <dt>How the key was found</dt><dd>From the cipher itself. The numerals 10, 100 and 1000 stand in clear and gave the way in.</dd>
+  <dt>What it says</dt><dd>How to use the stone and cast it on a metal; one part in a hundred gives a thousand parts of good gold.</dd>
+  <dt>Still open</dt><dd>Nothing in these six lines. Two faded signs are marked as doubtful, but the word is clear.</dd>
+  <dt>Credit</dt><dd>Transcription, key, test, reading and translation: Jakub Fr&#261;ckiewicz, with Gemini (<a href="https://github.com/dbourdeau/cyphersolver/pull/3390" rel="noopener">pull request #3390</a>).</dd>
+</dl>
+</div>
+
+<h2 id="document"><span class="num">01</span> The page</h2>
+<p>The library catalogue (Broszinski, 2011) says only &ldquo;Rezept in Geheimschrift&rdquo;, a recipe in secret writing. The six lines are really the heading of what follows. The clear recipes below them begin with a lye for cleaning the metals that are to be &ldquo;tinged&rdquo;, that is, transmuted.</p>
+<p>No image is shown, because the terms of reuse of the scan were not confirmed. The link above opens it.</p>
+
+<h2 id="reading"><span class="num">02</span> What it says</h2>
+<figure class="creveal" data-src="reveal/kassel1594.json"></figure>
+<blockquote lang="de" translate="no"><p>Wie du den <i>lapitem</i> brauchen und auf ein oder ander metal werffen solt. Das ein theil 10 und von den 100 theilen ein theil 1000 theilen gut golt gibt.</p></blockquote>
+<blockquote><p>How you shall use the philosophers&rsquo; stone (<i>lapitem</i>) and cast it upon one or another metal. So that one part yields 10, and of the 100 parts one part gives 1,000 parts of good gold.</p></blockquote>
+<p><i>Lapitem</i> is the Latin <i>lapidem</i>, &ldquo;stone&rdquo;, written with a t. The same writer puts <i>golt</i> for gold.</p>
+
+<h2 id="key"><span class="num">03</span> How the key was found</h2>
+<p>The clear numerals suggested parts and proportions. Words beside them had to be <i>ein</i>, <i>theil</i> and <i>theilen</i>, which gave t, h, e, i, l and n. The other letters followed from the words these opened.</p>
+<p>The sign for f is a circle with a dot, the alchemists&rsquo; usual sign for gold. One sign serves for both u and v.</p>
+<p>A cipher table stands on f. 125v of the same notebook. It is a different cipher, in figures, and shares no sign with this page.</p>
+
+<h2 id="check"><span class="num">04</span> How sure it is</h2>
+<ul>
+<li>Of the 26 words, 25 are in a German word list; the other is the Latin <i>lapitem</i>. With the letters of the key shuffled, 2,000 trials gave 2.66 words on average, and none reached 25.</li>
+<li>An AI reviewer compared all six lines with the scan, and every sign agreed. No person has checked them.</li>
+<li>The c and h of <i>brauchen</i> are faded at the worn edge of the leaf. The c occurs only there, and the p only in <i>lapitem</i>, so each rests on one word.</li>
+</ul>
+<p>No earlier reading was found. One article was not seen: R. Schmitz and A. Winkelmann, <i>Pharmazeutische Zeitung</i> 106 (1961), which prints cipher alphabets from Kassel.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li>Universit&auml;tsbibliothek Kassel &ndash; Landesbibliothek und Murhardsche Bibliothek der Stadt Kassel, 4&deg; Ms. chem. 60[5,2, f. 1r and f. 125v: <a href="https://orka.bibliothek.uni-kassel.de/viewer/image/1543834707658/9/" rel="noopener">ORKA, images 9 and 258</a>.</li>
+<li>Hartmut Broszinski, <i>Manuscripta chemica in quarto</i> (2011), through the <a href="https://resolver.staatsbibliothek-berlin.de/HSP0003C05600000000" rel="noopener">Handschriftenportal</a>.</li>
+</ul>
+<p class="muted">Transcription, key, decoder, test and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/kassel1594">targets/kassel1594</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

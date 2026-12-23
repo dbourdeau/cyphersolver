@@ -1,6 +1,6 @@
 # crimea1920no10: Closing of Soviet Radiogram Nr 10 on Registration of Crimean Prisoners of War and Refugees, 19 November 1920 (CAW-WBH I.301.8.655/3 p. 104, folio 343; catalogue 11172)
 
-Status: **first break**, read in part (`10 / 22 = 45.5%` exact cipher words on `docs/_replay.py --check` with `0.0%` unmarked differences; 5,000-trial random permutation controls **`z = 11.14`** key-table and **`z = 8.78`** digit-shuffle, **`0 / 5,000` exceedances**).
+Status: in progress (23 Dec 2026: the transcription has to be corrected against the scan first, see "Scan check"; no write-up yet). Contributed state: first break, read in part (`10 / 22 = 45.5%` exact cipher words on `docs/_replay.py --check` with `0.0%` unmarked differences; 5,000-trial random permutation controls **`z = 11.14`** key-table and **`z = 8.78`** digit-shuffle, **`0 / 5,000` exceedances**).
 
 ## 1. Archival Witness and Cipher System
 
@@ -28,6 +28,21 @@ Evaluated strictly with the 25 confirmed 1-to-1 monoalphabetic pairs against a d
 1. **5,000-trial key-table permutation:** real score `-2.9015` vs null mean `-4.3488` (`sd = 0.1299`), **`z = 11.14`**, **`0 / 5,000` exceedances**.
 2. **5,000-trial ciphertext digit-stream shuffle:** real score `-2.9015` vs null mean `-4.3685` (`sd = 0.1671`), **`z = 8.78`**, **`0 / 5,000` exceedances**.
 
+## Scan check (maintainers, 23 Dec 2026)
+
+An AI agent opened p. 104 of the public PDF at 200 dpi and compared it with `transcription.txt`. No person has checked it. The transcription, key, reading and counts in this folder are still the contributor's; nothing below is applied yet.
+
+Clear differences:
+- row 4, `283202`: the scan has `273202`. With 27 = т the word becomes *таквых*, for *таковых*; the open code 28 disappears.
+- row 5, `260108`: the scan has `270108`. The word becomes *организуетсе*, for *организуется*.
+- row 9, `071602`: the last pair looks like `08`. With 08 = е the word is *распоряжений*, letter for letter.
+- row 7, `083005`: the scan has `683005`. The first figure was corrected without a mark.
+- row 9, `060329`: the scan has `0060329`, seven figures.
+
+To settle on an enlargement: row 1 `240000` (looks like `290000`) and `102415` (looks like `102413`); the three cut groups at the end of row 1, whose lower halves show.
+
+Count: `docs/_replay.py` counts *Юдину* as exact, but it is in brackets in the reading and the decode has *юдинуд*. Counted strictly, 9 of 22 words are exact as the files stand, not 10.
+
 ## Transcription doubts
 
 - Row 1 right of `tok` (`??22?? ??30?? ?23226`) - read: clipped by top scan border; checked: image, decode; upper halves of these three groups are cut off at the top edge of folio 343 and excluded from the 59 complete groups.
@@ -37,6 +52,7 @@ Evaluated strictly with the 25 confirmed 1-to-1 monoalphabetic pairs against a d
 
 ## Remaining gaps
 
+- Transcription errors found in the scan check, and the words marked in the reading because of them - blocker: workable; correct `transcription.txt` from the scan, decode again, recount
 - First ~245 groups of the 307-group reception, three top-clipped groups on row 1, and unassigned codes (`12, 18, 20, 23, 25, 28, 31`) - blocker: illegible; preceding reception sheets do not survive in `I.301.8.655/3` (p. 103 belongs to a separate five-digit dispatch no. 31 to Bogdanov).
 
 ## Escalation

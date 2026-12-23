@@ -510324,7 +510324,7 @@
    "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.655, part 3, PDF 104, Closing no. 10, folio 343",
    "folio_note": "Closing no. 10, folio 343. Ten lines including a clipped top row and the closing group 301517. Six-digit groups alternate with clear zpt and tok. The date reads 19 noiabra 1920. The Polish log below has 22/XI, 11:30 and 307 groups for the full reception. Only the ending survives here. Reviewed at 1500 pixels across. No interlinear reading or accompanying decipherment identified.",
    "cls": "C",
-   "status": "Searches by date, closing number, group count and operator yielded no published reading. The diplomatic items dated 19 November in the project concern other circuits.",
+   "status": "Work in progress in targets/crimea1920no10: Feng-Yi (Hamilton) Wang (PR #3367, 23 Dec 2026) recovered a two-digit letter key from the ciphertext, and part of the text is read. The transcription still has to be corrected against the scan. Searches by date, closing number, group count and operator yielded no published reading. The diplomatic items dated 19 November in the project concern other circuits.",
    "why": "The preceding no. 31 to Bogdanov (7083) closes on p. 103 in another hand with a separate count and five-digit groups. The following sheet is a cover. No matching ending located for this six-digit fragment.",
    "importance": 1,
    "solvability": 1,
@@ -544667,71 +544667,6 @@
    },
    "hunt_lane": "mss_museums",
    "repository": "hab"
-  },
-  {
-   "id": 11858,
-   "title": "Recipe wholly in cipher on the first leaf of an alchemical notebook, Kassel, late 16th century",
-   "year": 1594,
-   "date": "late 16th century (an entry on f. 27r is dated 1594)",
-   "correspondents": "Unknown compiler",
-   "place": "Unknown (Hesse-Kassel collection)",
-   "language": "German likely",
-   "region": "Germany",
-   "period": "1589-1598",
-   "shelfmark": "Kassel, Universitätsbibliothek, 4° Ms. chem. 60[5,2, f. 1r",
-   "folio_note": "Seven lines at the head of f. 1r, about 130 signs by eye; German recipes follow in clear.",
-   "cls": "B",
-   "importance": 2,
-   "solvability": 4,
-   "difficulty": 2,
-   "status": "Ciphertext seen on the scan; the catalogue gives no reading and none stands on the page seen.",
-   "why": "A complete recipe in invented signs at the opening of a dated workshop notebook of the Kassel alchemical collection.",
-   "score_note": "Scored from the scan.",
-   "verify": "Transcribe the passage from the scan and count the signs.",
-   "source": "Handschriftenportal full-text sweep, 21 Dec 2026",
-   "links": [
-    {
-     "label": "ORKA scan, image 9 (f. 1r)",
-     "href": "https://orka.bibliothek.uni-kassel.de/viewer/image/1543834707658/9/"
-    },
-    {
-     "label": "Handschriftenportal record",
-     "href": "https://resolver.staatsbibliothek-berlin.de/HSP0003C05600000000"
-    }
-   ],
-   "access": "image",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "scored": "vetted",
-   "counted": true,
-   "vetting": {
-    "date": "2026-12-21",
-    "by": "Claude Opus 5.6 swarm, lane mss_museums",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "ORKA Kassel, images 9 (f. 1r) and 258 (f. 125v), opened 21 Dec 2026",
-     "extent": "Seven lines, about 130 signs, estimated by eye.",
-     "cipher": "Invented and planet-like signs in word groups; no gloss on the page."
-    },
-    "prior_art": {
-     "decode": "DECODE metadata harvest stored in the repository (list.json, 10,106 rows, and 2,444 detailed views; rerun 21 Dec after the full dump arrived) searched for Kassel: Kassel, 3 mentions, none this manuscript. The live DECODE site was not queried.",
-     "tomokiyo": "Cached copies of the Cryptiana unsolved pages searched for Kassel: no entry for this item. Other Cryptiana pages were not checked.",
-     "lasry": "Cached copy of GL.htm searched for Kassel: no entry for this item.",
-     "edition": "Broszinski, Manuscripta chemica in quarto (2011), as carried by the Handschriftenportal, says \"(1r) Rezept in Geheimschrift\" and gives no reading.",
-     "literature": "The HistoCrypt survey \"Sources of Alchemical Cryptography\" (Lang, Zotov, Piorko) was opened: its Kassel section lists only 2° Ms. chem. 4, 2° Ms. chem. 19 and 4° Ms. philol. 10. This notebook is not in it."
-    },
-    "key_check": "A vowel and consonant to digit table stands on f. 125v (seen). Its digits do not look like the signs on f. 1r, so it is probably another cipher; no decipherment was attempted. R. Schmitz and A. Winkelmann (Pharmazeutische Zeitung 106, 1961) print the Kassel alphabets A-H; their tables were not at hand and were not tested.",
-    "duplicates": "known.py: lead on Kassel 2° Ms. theol. 181 / chem. 19 mentions 60[5,2 as a separate volume with a cipher alphabet; the f. 1r recipe is not an entry anywhere.",
-    "searches": [
-     {
-      "query": "Kassel \"4° Ms. chem. 60\" alchemistische Rezepte Geheimschrift Landgraf Moritz Schmitz Winkelmann entschlüsselt",
-      "result": "Library records for other parts of Ms. chem. 60; no reading of this leaf."
-     }
-    ]
-   },
-   "hunt_lane": "mss_museums",
-   "repository": "ubkassel"
   },
   {
    "id": 11859,
