@@ -35,9 +35,9 @@
       "transcription": {
         "by": "llm from images",
         "source": "Rigsarkivet Arkivalieronline full-resolution scans 52788770 (3891x2805) and 52788771 (3891x2794), logged in frames.tsv",
-        "corrections": 52,
+        "corrections": 69,
         "image_quality": "fair",
-        "notes": "Dual-pass pre-decode transcription (transcription_v1.txt, 542 numeric tokens) frozen with DigiCert RFC 3161; 52 bleed-subtracted 12x/24x ink-verified post-holdout revisions logged in post_holdout_revisions.tsv (including 12 Vienna Table 1 18/28 reconciliations per targets/pentz1636/CORRECTION_2026-11-14_figure28.md) plus separation of later clerk docket p2_D01 (transcription_v1.txt and verification/ untouched)."
+        "notes": "Dual-pass pre-decode transcription (transcription_v1.txt, 542 numeric tokens) frozen with DigiCert RFC 3161; 52 bleed-subtracted 12x/24x ink-verified post-holdout revisions logged in post_holdout_revisions.tsv (including 12 Vienna Table 1 18/28 reconciliations per targets/pentz1636/CORRECTION_2026-11-14_figure28.md) plus separation of later clerk docket p2_D01 (transcription_v1.txt and verification/ untouched). 17 more signs changed on 23 Dec 2026 from two blind copies and a person's reading (review/blind2/changes.tsv)."
       }
     }
   ],
@@ -81,7 +81,7 @@
       "sibling key"
     ],
     "attack": "sibling key",
-    "human_role": "Operator impossiblebearclaw directed the workspace, quarantine protocol, and review; automated tools performed full-resolution bleed-through subtraction, dual-pass transcription, ciphertext-only SA key recovery, blind holdout verification, and gate checks.",
+    "human_role": "Operator impossiblebearclaw directed the workspace, quarantine protocol, and review; automated tools performed full-resolution bleed-through subtraction, dual-pass transcription, ciphertext-only SA key recovery, blind holdout verification, and gate checks. On 23 Dec 2026 Brice Dudout read eleven contested signs on a picture sheet, without seeing the wanted reading.",
     "tools": [
       "Official tools/holdout freeze.py, measure.py (9,999 controls, DigiCert RFC 3161), and check.py",
       "Official docs/_validate.py (de-1640s), docs/_replay.py, and docs/_check_reading.py",
@@ -89,11 +89,12 @@
       "Standalone CRLF-tolerant verify_2565.py"
     ],
     "models": [
-      "Google Gemini"
+      "Google Gemini",
+      "Anthropic model (blind copies of 23 Dec 2026)"
     ],
     "sessions": 7,
     "first_date": "2026-12-14",
-    "last_date": "2026-12-14"
+    "last_date": "2026-12-23"
   },
   "solution": [
     {
@@ -130,6 +131,15 @@
       ],
       "what": "Dual-side geometric bleed-through subtraction, sloped-baseline foreground-ink localization, and 40 ink-verified revisions plus 9 confirmed barred 3-digit nulls: docs/_validate.py improved from -3.137 (V1) to -2.746 (V2, z=7.0 random / z=26.9 shuffled refit -> pass; --control -> underdetermined); docs/_replay.py -> 97/110 (88.2%) exact words, 489/542 (90.2%) exact units, 0 unmarked, 0 dropped.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "transcription",
+      "technique": [
+        "other"
+      ],
+      "what": "Twenty lines copied blind by two model readers (told neither document, language, key nor reading; rule hashed beforehand): each agrees with the folder on 223 of 231 signs not under review. Eleven contested signs then chosen by a person (Brice Dudout) on a picture sheet. 17 signs changed: so, hogst, certa, sume, zu, criado gained; ein, seine, mich lost; nu keine becomes nur eine and mir becomes nur. Read words 99 of 110 to 102 of 111. docs/_validate.py not run again.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -173,9 +183,9 @@
       "key extended or corrected"
     ],
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by canonical docs/_replay.py on reading.md (99 exact + 3 marked + 8 unread = 110 cipher words; exact share 99/110 = 90.0%, schema holes = 11; docs/_check_reading.py: marginal 0.588 on reading.md).",
+    "fraction_read_source": "Measured by canonical docs/_replay.py on reading.md (102 exact + 6 marked + 3 unread = 111 cipher words; exact share 102/111 = 91.9%, schema holes = 9; 99 of 110 before the blind re-reading of 23 Dec 2026).",
     "fraction_read_unit": "words",
-    "fraction_read": 0.9,
+    "fraction_read": 0.919,
     "codes_open": {
       "open": 0,
       "total": 31,
@@ -230,6 +240,13 @@
         "role": "solution",
         "date": "2026-12-14",
         "note": "9 opening barred 3-digit salutation nulls, full recto+verso diplomatic reading and bilingual translation using Vienna Table 1."
+      },
+      {
+        "who": "dudout",
+        "role": "verification",
+        "date": "2026-12-23",
+        "note": "With AI agents: twenty lines copied blind twice and eleven contested signs read by Brice Dudout; 17 signs changed, 99 of 110 to 102 of 111 words.",
+        "source": "pull request (review/blind2/)"
       }
     ],
     "key_file": [
@@ -238,7 +255,7 @@
     ],
     "gaps": [
       {
-        "item": "Localized degraded or ambiguous spans on p1_L02 #13 (s), p1_L15 (wocogst), p1_L16-L17 (ceztasume + eiarhtion flanking zur, 4 holes), p1_L20 (ziur), p2_L14 (tzspeea), plus 3 marked scribal/ductus slips ([z]ufur, nac[h], [c]riado) remain holes on black-and-white microfilm.",
+        "item": "p1_L02 #13 (s), p1_L20 (inf[o]r, xirr) and p2_L14 (ezspeea), plus five words with a sign that does not give the word ([e]in, repar[a]tion, s[e]ine, n[a]c[h], mic[h]), remain holes on black-and-white microfilm (blind re-reading of 23 Dec 2026 included).",
         "blocker": "illegible"
       }
     ],
@@ -252,13 +269,13 @@
         "state": "read in part",
         "language": "de",
         "cipher_markup": "⟦⟧",
-        "cipher_words": 110,
-        "holes": 11,
-        "summary": "Recto and verso of Christian von Pentz's 14/24 Feb Glueckstadt dispatch (99 exact + 3 marked + 8 unread = 110 cipher words; 90.0% exact words, 498/542 = 91.9% exact units, 11 schema holes).",
-        "note": "Full replay decomposition: 99 exact + 3 marked + 8 unread = 110 cipher words (holes=11 counts 8 unread [..] + 3 marked words; 4 bracketed tokens / 4 marked units including alfeld[t] dittography unit 15=l).",
+        "cipher_words": 111,
+        "holes": 9,
+        "summary": "Recto and verso of Christian von Pentz's 14/24 Feb Glueckstadt dispatch (102 exact + 6 marked + 3 unread = 111 cipher words; 91.9% exact words, 521/541 = 96.3% exact units, 9 schema holes).",
+        "note": "Full replay decomposition: 102 exact + 6 marked + 3 unread = 111 cipher words (holes=9 counts 3 unread [..] + 6 marked words; alfeld[t], dittography unit 15=l, counts as exact).",
         "reading_review": {"grade": "B", "by": "PR review of #2300 (AI agent, for the maintainers); not a person", "date": "2026-12-17", "note": "Read reading.md and translation.md against decryption.txt: German with Spanish/Portuguese closing formulas, holes marked. Compared with the independently transcribed and read #2391 (astra_glueckstadt1644): 515 matching codes of 567 (the contributor's alignment gives 515/551). Differences that change the sense (p1_L05 nu keine vs nur eine; p1_L20 informi) are listed in NOTES and not settled. Signs not checked against the scan in this review."}
       }
     ],
-    "notes": "Read with known key (Vienna Table 1 from targets/pentz1636, 24 letter slots + 9 barred 3-digit opening nulls); docs/_validate.py pass (-2.662, z=17.1). Replay: 99/110 (90.0%) exact words, 498/542 (91.9%) exact units."
+    "notes": "Read with known key (Vienna Table 1 from targets/pentz1636, 24 letter slots + 9 barred 3-digit opening nulls); docs/_validate.py pass (-2.662, z=17.1). Replay: 102/111 (91.9%) exact words, 521/541 (96.3%) exact units."
   }
 }
