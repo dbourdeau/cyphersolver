@@ -1,8 +1,8 @@
 # penaranda1649: extension K2c of the Albornoz embassy cipher, from the Count of Peñaranda's letters of 1649-1650 (AHNOB Osuna)
 
-Status: in progress. **Key extension, frozen and measured once, not read: every letter used in the measure already carries its decipherment of the time.** One letter that has none, letter E of PARES 3939339, is **read in part** (76.0 % sure words, under the 95 % bar; `letter_E/`). Class: not read (decoded, not read) for the key and the measured letter. Method: key recovered based on adjacent plaintext. No `reading_review` is recorded and none is claimed.
+Status: in progress. **Key extension, frozen and measured once, not read: every letter used in the measure already carries its decipherment of the time.** One letter that has none, letter E of PARES 3939339, is **read in part** (850 of 897 sure words, 94.76 %, on 23 Dec 2026; 76.0 % on 9 Dec; under the 95 % bar; `letter_E2/`). A passage of it was printed in 1885. The sign values added for it (K2d) are **proposed, not validated**: their test failed as first written and was amended after the result was seen. Class: not read (decoded, not read) for the key and the measured letter. Method: key recovered based on adjacent plaintext. No `reading_review` is recorded and none is claimed.
 
-Credit: Archivo Histórico de la Nobleza (Toledo), fondo Osuna, via PARES (images consulted, **none in this folder**; text transcriptions with unit and image numbers only). The decipherments of the time that accompany each letter are the reference. The base cipher K2 is `targets/albornoz1648` (Brice Dudout, merged); this folder only extends it. Transcriptions, K2c and measure: Brice Dudout with Claude agents.
+Credit: Archivo Histórico de la Nobleza (Toledo), fondo Osuna, via PARES (« Origen de los datos: Ministerio de Cultura »; images consulted, **none in this folder**; text transcriptions with unit and image numbers only). The decipherments of the time that accompany each letter are the reference. The base cipher K2 is `targets/albornoz1648` (Brice Dudout, merged); this folder only extends it. Transcriptions, K2c and measure: Brice Dudout with Claude agents.
 
 ## What this is
 
@@ -14,7 +14,7 @@ K2c is the K2 table (cipher of the Albornoz embassy, 1648-49) plus the K2b addit
 
 - Every letter used has its decipherment of the time in the same unit, so the plaintext is not new.
 - Repository (clone 87f0c4ba, 20 Dec 2026): no target on these units. The lead for PARES 3939341 (three Peñaranda letters of Dec 1649) records them as existing decipherments, with K2 as the cipher key; issue #1215 (Brice Dudout, 3 Dec 2026) mentions PARES 3939341, 3939362 and 3993075. Pull requests and issues searched for "Peñaranda Infantado", "Osuna Peñaranda 1649", "K2c", "albornoz1648": nothing on K2c.
-- Not searched: printed editions of the Osuna correspondence.
+- **Letter E is partly in print**: Peñaranda quotes two passages of it (41 words) to Philip IV on 28 Jan 1650, CODOIN 84 (Madrid 1885), p. 470. Volumes 82-84 were searched as OCR on 23 Dec 2026; the full letter was not found in them. Not seen: Lonchay-Cuvelier IV, Séré 2007, editions of the nuncio's and the Venetian dispatches. For the other letters, printed editions were not searched.
 
 ## The measure (one, 8 Dec 2026)
 
@@ -24,6 +24,12 @@ K2c is the K2 table (cipher of the Albornoz embassy, 1648-49) plus the K2b addit
 - **Result** (`mesure-K2c/MESURE-K2c.txt`): **0.881**; controls median 0.456, 99th percentile 0.484, **best 0.487**. Criterion met. Content (decipherment): the Duke of Lorraine and the conditions offered for peace with France.
 - **What it shows.** K2c as a whole (K2 and K2b included) decodes a letter it was not built on, in the same cipher family, to 0.881 of the plain copy. It does **not** isolate what the extension adds: a baseline with K2 + K2b alone on the same letter was not computed, and the measure is not repeated.
 - **Training material** (in sample, not a measure; `training/`): four letters of PARES 3939339 (OSUNA,CT.11,D.4: 13 Nov, Nov, 1 Dec p. 51 and 4 Dec 1649) aligned on their decipherments; replay scores of K2c on them: 0.971, 0.920, 0.947, 0.932. The 3 Dec alignments on PARES 3939341 are not filed.
+
+## Letter E, second reading (23 Dec 2026)
+
+Values K2d, read off the letter of 5 April 1650 and frozen before the letter of 8 May 1650 was opened, plus a second blind transcription of letter E. On the letter of 8 May (transcribed blind) K2c+K2d scores 0.8685, best of 200 permuted keys 0.454, K2c alone 0.8589. The per-sign criterion failed as first written (a recall score favours long values); an amended one, written after that result, is met in sample. Details, corrections (*Su Magestad* had been read *Francia* twice) and the doubt on author and addressee: `letter_E2/reading_E2.md`. K2c and its measure are unchanged.
+
+**Third step, same day.** Five values still lacked two glossed words. The glossed letter of 16 April 1650 was read for them under a rule hashed before: none is attested, and the count does not move. The letter of 30 April 1650 is kept unread for a validation of K2d by an agent who has not seen it (`letter_E2/PREREG-VALIDATION-3004.md`, not run). CODOIN 84 names the author (Schwarzenberg), the addressee (the Archduke) and the date (24 Nov 1649).
 
 ## Declared deviations
 
@@ -40,12 +46,13 @@ K2c is the K2 table (cipher of the Albornoz embassy, 1648-49) plus the K2b addit
 
 ## Files
 
-`profile.json`, `NOTES.md`, `keys/K2c_penaranda1649_FROZEN.tsv`, `tools/k2c.py`, `PREREG-K2c.md`, `PREREG-K2c.tsq`, `PREREG-K2c.tsr`, `PREREG-K2c_DigiCertTrustedRootG4.pem` (the public root certificate), `mesure-K2c/` (held-out cipher and plain transcriptions, hashes, result), `training/` (eight transcription files), `letter_E/` (transcription of letter E, raw decode with the frozen key, post-freeze sign hypotheses, partial reading), `replay_penaranda1649.py`, `SHA256SUMS`. Text only; nothing derived from an image. The reading of letter E is not covered by the measure: it was made after it, with the key unchanged (sha256 5f44e0a0...893b7d), and nothing in it was timestamped.
+`profile.json`, `NOTES.md`, `keys/K2c_penaranda1649_FROZEN.tsv`, `tools/k2c.py`, `PREREG-K2c.md`, `PREREG-K2c.tsq`, `PREREG-K2c.tsr`, `PREREG-K2c_DigiCertTrustedRootG4.pem` (the public root certificate), `mesure-K2c/` (held-out cipher and plain transcriptions, hashes, result), `training/` (eight transcription files), `letter_E2/` (second reading of 23 Dec 2026: rule, blind transcriptions, values K2d, replay, text), `letter_E/` (first reading, superseded: transcription of letter E, raw decode with the frozen key, post-freeze sign hypotheses, partial reading), `replay_penaranda1649.py`, `SHA256SUMS`. Text only; nothing derived from an image. The reading of letter E is not covered by the measure: it was made after it, with the key unchanged (sha256 5f44e0a0...893b7d), and nothing in it was timestamped.
 
 ## Remaining gaps
 
 - K2c values that disagree with `albornoz1648` (74, 57, 58, 59, 26) - blocker: workable; a gloss in another letter would decide whether they are another hand or errors.
-- signs left open in `albornoz1648` (underlined A, 124, the cross-11) are not in these letters; letter E of PARES 3939339 (images 63-69) has no decipherment of the time - blocker: no-key-material; it was read in part with the frozen key (`letter_E/reading_E.md`), 12.4 % of its words resting on post-freeze sign values that only a piece of the same hand with a decipherment of the time could check.
+- signs left open in `albornoz1648` (underlined A, 124, the cross-11) are not in these letters - blocker: no-key-material.
+- letter E of PARES 3939339 (images 63-69) has no decipherment of the time in its file - blocker: workable; read in part at 94.76 % sure words (`letter_E2/reading_E2.md`). The earlier statement that no glossed piece shares its sign forms was wrong: the letter of 5 April 1650 does. Five values remain without two glossed words (5, 8xo, 8xu, pu, ul); the letter of 16 April 1650 did not settle them. Two ways on: the letter of 30 April 1650, reserved for a validation, or a copy enclosed in Peñaranda's letters (printed in CODOIN 84 from Simancas, Estado, leg. 2073).
 - what K2c alone adds over K2 + K2b on the held-out letter is not isolated, and no second reader has checked the transcriptions - blocker: workable; a K2 + K2b baseline on the same letter, or a fresh letter under a new PREREG.
 
 ## Escalation
@@ -53,7 +60,7 @@ K2c is the K2 table (cipher of the Albornoz embassy, 1648-49) plus the K2b addit
 - [x] siblings - the letters of PARES 3939339, 3939341 and 3939349 were inventoried; the Grana letters of 1650 (PARES 3939362) use another numeric key and are not here.
 - [x] clear-pages - every letter used has its decipherment of the time; the measure is made against it.
 - [x] known-keys - K2 and K2b of `albornoz1648` are the base; K1 of the Rome 1643-45 family is behind them.
-- [ ] print - printed editions of the Osuna correspondence not searched (open avenue).
+- [ ] print - CODOIN 82-84 searched for letter E (one passage printed, vol. 84 p. 470); Lonchay-Cuvelier IV and the Venetian and nunciature dispatches not seen (open avenue).
 - [n/a] key-rebuild - the extension is read off aligned pairs, with the base key given.
 - [n/a] retry - no second measure on the held-out letter, by the rule of the PREREG.
 

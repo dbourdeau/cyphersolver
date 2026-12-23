@@ -74,10 +74,10 @@
   },
   {
    "id": "osuna-ct11-d4-letterE",
-   "shelfmark": "Archivo Histórico de la Nobleza, OSUNA,CT.11,D.4 (PARES 3939339), letter E: copy of a letter to the Count of Peñaranda, Paris, 24 [month?] 1649; cover image 63, cipher images 64-69, no decipherment of the time",
-   "date": "24 [7bre or 9bre?] 1649",
+   "shelfmark": "Archivo Histórico de la Nobleza, OSUNA,CT.11,D.4 (PARES 3939339), letter E: copy of a letter to the Count of Peñaranda, Paris, 24 November 1649; cover image 63, cipher images 64-69, no decipherment of the time",
+   "date": "24 November 1649",
    "year": 1649,
-   "route": "Count of 'Fuansemberg'(?) (Paris) -> Count of Peñaranda",
+   "route": "Count of Schwarzenberg ('Suauzemberg'; Paris) -> Archduke Leopold Wilhelm (Brussels), by CODOIN 84, pp. 457 and 469-470; copy for the Count of Peñaranda, by the cover",
    "places": {
     "from": "Paris",
     "to": "Brussels"
@@ -86,20 +86,20 @@
     "location": [
      "none"
     ],
-    "source": "None: no decipherment of the time is filed with this letter.",
+    "source": "None filed with this letter. Peñaranda quotes 41 words of it in clear to Philip IV, 28 Jan 1650 (CODOIN 84, Madrid 1885, p. 470).",
     "partial": false
    },
    "length": {
-    "tokens": 2226,
+    "tokens": 2237,
     "unit": "mixed",
     "measured": false,
-    "file": "letter_E/T-E-cipher.txt"
+    "file": "letter_E2/T-E2-cipher.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "Model reader (Claude Opus 5.5 agent) on PARES images, after the K2c measure; 12 forms corrected after a review sheet answered by Brice Dudout from the page (3 hidden controls right). No image in this folder.",
+    "source": "Two model readers on PARES images: Claude Opus 5.5 (Dec 8-9, 12 forms corrected after a review sheet answered by Brice Dudout) and Claude Opus 5.6 (Dec 23, blind, by shape only); differences settled on the image. No image in this folder.",
     "image_quality": "fair",
-    "notes": "42 transcribed lines carry a doubtful token; images about 1,050 px wide."
+    "notes": "The two transcriptions agree on 2,060 of 2,226 tokens. Images about 1,050 px wide."
    },
    "read": "read in part",
    "country": "France",
@@ -143,10 +143,11 @@
   "attack": "known plaintext",
   "human_role": "Brice Dudout directed the work; Claude agents transcribed the letters and decipherments, built K2c and ran the single measure. No person has checked the transcriptions.",
   "models": [
-   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout (transcriptions, K2c, single measure)"
+   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout (transcriptions, K2c, single measure)",
+   "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout (second reading of letter E, values K2d, 23 Dec 2026)"
   ],
   "first_date": "2026-12-03",
-  "last_date": "2026-12-08"
+  "last_date": "2026-12-23"
  },
  "solution": [
   {
@@ -156,6 +157,15 @@
     "key matching"
    ],
    "what": "K2c (K2 + K2b of albornoz1648 + values aligned on the contemporary decipherments of four letters of PARES 3939339 and the letters of 3939341) frozen and timestamped (DigiCert) before PARES 3939349 was opened; one measure on the first letter of 3939349 that has a decipherment of the time (5 April 1650), against 200 controls with permuted letter values.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Letter E read again: values K2d aligned on the decipherment of the letter of 5 April 1650, whole key tested on the letter of 8 May 1650 (0.8685, best of 200 controls 0.454; K2c alone 0.8589), second blind transcription. Per-sign criterion failed as first written, amended afterwards.",
    "result": "partial"
   }
  ],
@@ -205,17 +215,22 @@
     "detail": "possibly another hand or another year of the same cipher; 74 rests on one aligned word ('seguro'); the single measure does not decide them."
    },
    {
-    "item": "signs left open in albornoz1648 (underlined A, 124, X11) not found in these letters; letter E (PARES 3939339, images 63-69) has no decipherment of the time",
+    "item": "signs left open in albornoz1648 (underlined A, 124, X11) not found in these letters",
     "blocker": "no-key-material",
-    "detail": "letter E was read in part with the frozen key after the measure (letter_E/reading_E.md: 76.0 % sure words, 12.4 % restored on post-freeze sign values that no piece of the same hand can check)."
+    "detail": "none of the letters of these units carries them."
    },
    {
     "item": "the extension is not isolated by the measure; no second reader of the transcriptions",
     "blocker": "workable",
     "detail": "a baseline with K2 + K2b alone on the same held-out letter would show what K2c adds; it was not computed and the measure is not repeated."
+   },
+   {
+    "item": "letter E (PARES 3939339, images 63-69): 47 of 897 words not sure",
+    "blocker": "workable",
+    "detail": "letter_E2/reading_E2.md: values 5, 8xo, 8xu, pu and ul lack two glossed words; the letter of 16 April 1650 did not settle them. The letter of 30 April 1650 is reserved for a validation of K2d (PREREG-VALIDATION-3004.md, not run)."
    }
   ],
-  "notes": "Key extension, not read, for the letters that carry a decipherment of the time. Letter E, which has none, is read in part (76.0 % sure words, under the 95 % bar) in letter_E/. The measure passed for the key as a whole (0.881 against 0.487); what K2c alone adds is not isolated.",
+  "notes": "Key extension, not read, for the letters that carry a decipherment of the time. Letter E, which has none, is read in part (850 of 897 sure words, 94.76 %, under the 95 % bar) in letter_E2/; the first reading is in letter_E/. The measure passed for the key as a whole (0.881 against 0.487); what K2c alone adds is not isolated.",
   "fraction_read": 0,
   "fraction_read_method": "estimated",
   "fraction_read_source": "no reading claimed; every letter used carries its decipherment of the time.",
@@ -236,15 +251,15 @@
     "doc": [
      "osuna-ct11-d4-letterE"
     ],
-    "label": "Letter E (Paris, 24 [month?] 1649, to the Count of Peñaranda): read in part with the frozen K2c, no decipherment of the time to check it",
-    "transcription": "letter_E/T-E-cipher.txt",
-    "decryption": "letter_E/reading_E.md",
+    "label": "Letter E (Schwarzenberg to the Archduke, Paris, 24 Nov 1649): read in part with K2c and values attested by the glossed letter of 5 April 1650; no decipherment of the time in its file; 41 words of it printed in 1885 (CODOIN 84, p. 470)",
+    "transcription": "letter_E2/T-E2-cipher.txt",
+    "decryption": "letter_E2/TEXT-E2.txt",
     "language": "es",
     "state": "read in part",
-    "summary": "934 words: 710 sure (76.0 %), 46 probable, 116 restored (post-freeze sign values, not validated), 62 unresolved; sure + probable 80.9 %, under the 95 % bar. The Venetian ambassador's report to the author on Mazarin, the meeting with Peñaranda, Catalonia and a truce; Italian postscript. No second reader. The raw decode with the frozen key is letter_E/DECODE-E-frozen-key.txt.",
-    "translation": "letter_E/reading_E.md"
+    "summary": "897 words: 850 sure (94.76 %), 28 probable, 9 restored, 10 unresolved; under the 95 % bar. The Venetian ambassador's proposals to the author on Mazarin, the meeting with Peñaranda, Catalonia and a truce; Italian postscript. Two blind transcriptions by models, no human second reader. First reading: letter_E/.",
+    "translation": "letter_E2/reading_E2.md"
    }
   ],
-  "key_evidence": "K2c applied once to the 2080 tokens of the letter of 5 April 1650 (PARES 3939349): score 0.881, best of 200 controls 0.487, PREREG timestamped by DigiCert on 8 Dec 2026 at 21:50:43 GMT before 3939349 was opened."
+  "key_evidence": "K2c applied once to the 2080 tokens of the letter of 5 April 1650 (PARES 3939349): score 0.881, best of 200 controls 0.487, PREREG timestamped by DigiCert on 8 Dec 2026 at 21:50:43 GMT before 3939349 was opened. The K2d values added on 23 Dec 2026 for letter E are proposed, not validated: the per-sign test failed as first written and was amended after the result was seen."
  }
 }
