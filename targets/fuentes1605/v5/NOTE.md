@@ -18,7 +18,7 @@
 
 Key v4 plus **69 values read after the test** from N15 and four more letters of the volume: N10 (Madrid, 14 June 1606), N21 (Balsaín, 14 October 1604), N22 (copy of a letter of Baltasar de Zúñiga from Paris, 15 December 1604, sent in cipher) and N24 (the Duke of Lerma, Madrid, 19 April 1607, in the same cipher). No value of v4 was changed. Examples: 93 *i*, 304 *d*, p *h*, b *t*, g *z*, fes *-mente*, cal *tanto*, Ki *pri*, 2376 *pare*, Zzus *su majestad*, gul *vuestra majestad*, hel *vuestra excelencia*, dos *marquesa*, 209 *español*. The fourth column of the key says where each was seen; most rest on one or two places.
 
-Fit on these letters (`DESCRIPTIVE-v5.txt`, `describe_v5.py`), **descriptive only, not a test**: v4 then v5, similarity N15 0.834 → 0.928, N21 0.886 → 0.959, N22 0.832 → 0.946, N24 0.743 → 0.956. N10 stays at 0.286: its clear leaf covers only the first two cipher lines, and the other two lines do not decode with this key.
+Fit on these letters (`DESCRIPTIVE-v5.txt`, `describe_v5.py`), **descriptive only, not a test**: v4 then v5, similarity N15 0.834 → 0.928, N21 0.886 → 0.959, N22 0.832 → 0.946, N24 0.743 → 0.956. N10 stays at 0.286: its clear leaf covers only the first two cipher lines, and the other two lines do not decode with this key. **Wrong, corrected on 23 December 2026:** the copy lacked the first two cipher lines; with them N10 decodes in full, see `ERRATUM-N10.md`.
 
 ## Transcriptions of N10, N21, N22, N24 (`copies/`)
 
