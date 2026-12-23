@@ -1,104 +1,132 @@
 # English translation of cipher passages on HAB Cod. Guelf. 123 Blank., scans 00098-00100 (ff. 48v-49v)
 
-Doubtful or truncated words carry the same markers as `reading_98_100.md`.
+Follows `reading_98_100.md` line by line. `[?...]` marks a doubtful word.
 
 ## Scan 00098 (f. 48v), left column
-egg-shells
+
+eggshells
 calcined
-[?...] with
-vinegar [?...] [?water]
-royal (aqua regia)
-[?...] [?...]
+dissolved with
+vinegar or water
+(aqua) regia
+black powder
 
 ## Scan 00098 (f. 48v), middle upper (inline in Latin prose)
-extracts [?...] [?...]
-[...] burnt salt [?...]
-[?...] and [?...] [?...]
-egg white [?...]
 
-## Scan 00098 (f. 48v), middle lower ingredient list
-[?...] of vinegar
+extracted saffron colour (German)
+of burnt pebble (German: kisling stein), sal [?alkali]
+and with potash (clavellated ash)
+dried white of egg
+
+## Scan 00098 (f. 48v), middle lower list
+
+lees of vinegar
 sulphur
-arsenic
+[?arsenic]
 oil of vitriol
-quintessence of [?glass/vitriol]
-salt of [?vitriol]
-earth of [?vitriol]
-salt borax
-feathered alum
+quintessence of [?glass or vitriol]
+salt of glass
+earth of glass
+borax salt
+feather alum
 sal ammoniac
-antimony e[x]tractum [... 2] and and
+antimony extracted [?with] tartar and aqua fortis
 extracted borax
-salt of [?caput] mortuum
-verdigris (green copper)
-Yemeni alum
-wax
-[?...] of glass
-[?...]
-[?tutty]
+salt of caput mortuum
+green Venus (verdigris)
+Yemen alum
+[?onion]
+gall of glass (sandiver)
+glass
+tutty
 red sulphur
-[?lapis] calaminaris
+calamine [?stone] in aqua fortis
 
 ## Scan 00098 (f. 48v), right-middle column
+
 oil of antimony
-[?black] borax
-[?living] sal ammoniac
+black borax
+fixed sal ammoniac
 salt of lime
 verdigris
 human blood
-[?...] salt
-red lead (minium)
-[?white lead (cerussa)]
+fused salt
+minium
+white lead
 
 ## Scan 00098 (f. 48v), right-bottom column
+
 oil of tartar
-those of mercury
-egg white
+[the water] of mercury
+white of eggs
 oil of egg yolks
 virgin's milk
 alkali salt
 spirit of alum and saltpetre
 dragon's blood
-alkali salt from [?the apothecary]
+alkali salt from the apothecary
 oil of saltpetre
-oil from [?...] saltpetre and tartar
+oil from [?] saltpetre and tartar, [?spirit] [?] of Jupiter (tin)
 
-## Scan 00098 (f. 48v), far-right upper block
-Moreover he says [?...] [?...] [?...]
-in this way it is purified above [?...]
-[?...] from distilled [?water] and
-the matter is dissolved [and] coagulated
-and [?remains] as residue
-[?...] [?...] [?that] is cast off
+## Scan 00098 (f. 48v), far-right upper block (words broken at a line end are joined)
+
+this [?...] is done
+now a little
+with distilled water is poured over it and
+the coagulated matter is dissolved and leaves a residue,
+a white one, which is thrown away,
 and the residue is coagulated again
 
 ## Scan 00098 (f. 48v), far-right lower block
-with the [?ferment] of gold
-extracted antimony [?...]
-of dissolved matter [?...]
-[?...]
+
+with ferment of [?gold]
+fixed extract of antimony
+of the dissolved matter [?kept back]
 sal alembroth
-[?...] [?...] [?...]
 
-## Scan 00099 (f. 49r), top (recipe 45)
+## Scan 00098 (f. 48v), right margin, written upwards
+
+said [?name]
+
+## Scan 00099 (f. 49r), recipe 45
+
 vinegar
-quintessence of [?...] and vinegar with
-[?...] [?epilepsy]
+quintessence of wine and vinegar mixed with aqua fortis
+Schedel's, against epilepsy
 
-## Scan 00099 (f. 49r), right-middle (recipes 47-48, 54)
+## Scan 00099 (f. 49r), recipes 47, 48 and 54
+
 from Christopher the monk
-to distil gold through [?...]
+to distil gold through the alembic
 let gold be dissolved in it
 to the solution of gold
 of oil of vitriol
 not distilled
-[?...] of gold
-let it remain at the bottom and
-[?...] will have passed through
+until nothing of the gold
+remains at the bottom and
+all has passed over the alembic
 
-## Scan 00100 (f. 49v), recipes 55, 58, 62
-[?...] [?...]
-[?vitriol], alum, [?burnt], equal parts, of cinnabar, antimony, sublimed mercury
-equal parts
-Flamberger
-[?...] [?...] two, white and red, without [?...]
+## Scan 00100 (f. 49v), recipe 55
+
+[?...] [?] [?salt of nitre]
+of glass, burnt [?alum], 4 lot each; of cinnabar, antimony, sublimed mercury
+2 lot each
+
+## Scan 00100 (f. 49v), names in recipes 57 to 61
+
+Johannes Mockner (name)
+Flamberger (name)
+[?Christoph] (name)
+[?Mock] (name)
+Weuer (name)
+
+## Scan 00100 (f. 49v), recipe 62
+
+Mock (name)
+of the pulment, and [?are taken]
+two, white and red, [?without] [?brick]
+
+## Scan 00100 (f. 49v), recipes 63 and 67
+
+Weuer and Mocken (names)
+Weuer: [?marcasite]

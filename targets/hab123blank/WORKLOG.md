@@ -39,3 +39,9 @@
      - `reading_98_100.md` (ff. 48v–49v): **211 cipher words, 115 sure, 96 holes (`read_share = 0.545`)** — recorded as `state: "decoded, not read"` in `profile.json` (mostly ingredient lists/headings and below the 60% per-document floor; no self-assigned `reading_review`).
      - `reading_59v.md` (independent cross-check of f. 59v): **152 cipher words, 104 sure, 48 holes (`read_share = 0.684`)** — kept alongside Brice Dudout's existing `reading.md` (`106` of `169` = `0.627`, `63` holes, maintainer review grade B), which remains the primary entry for `f. 59v`.
    - Built `validation.tsv` (1,174 rows: 1,167 mapped cipher signs + 7 unmapped signs from `transcription_98_100.txt` under `key_extended.tsv`) and ran `python docs/_validate.py hab123blank` (Latin order-4 character LM against 200 random keys and 6 annealed shuffled-ciphertext refits): reading `-2.733` per letter (polyphony `0.0`), random keys mean `-5.836` (SD `0.511`, max `-4.190`, `z = 6.1`, `p = 0.005`), shuffled refit mean `-3.572` (SD `0.041`, max `-3.525`, `z = 20.7`, `p = 0.1429`), annealer power `-2.680` → **verdict: `pass`**.
+
+## 23 Dec 2026: review of PR #3191 (Claude, run by Jakub Frąckiewicz)
+
+- Transcribed scans 00098–00100 again from the full-size HAB files; kept `q`, `4` and `9` apart; joined words broken at a line end.
+- Rewrote `transcription_98_100.txt`, `decryption_98_100.txt` (by `decode.py`), `reading_98_100.md`, `translation_en_98_100.md`, `validation.tsv` and the notes on `9`, `q`, `4`, `e` and `z` in `key_extended.tsv`. No key value was changed.
+- New count: 178 of 225 words sure (0.791). `_validate.py`: pass, −2.456 per letter. The failed test of 27 Nov is now named in `outcome.validation`.

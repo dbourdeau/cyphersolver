@@ -103,10 +103,10 @@ Brice Dudout's original `key.tsv` (K1, 27 Nov 2026) is kept untouched. The earli
 
 - **`4 = f`** (rank 4 of consonants `b..m`): attested in *cristoffero* (00099), *fundo* (00099), *flamberger* (00100), *hofmenen* (00103), and *critoffero* (00104). This completes the `1..9 = b..m` consonant series.
 - **`7 = k`** (rank 7): confirmed in *alkali* (twice on 00098) and *khrolo* (00101, matching index *aquae Caroli*), alongside *schlacken* on f. 59v.
-- **`z = z`**: attested in *zinobrii* (00100, recipe 55); rare `z` shapes in f. 59v are cursive `2`/`3` slips.
+- **`z`**: open. The word read as *zinobrii* (00100, recipe 55) on 22 Dec is `2kop1tkk`, *cinobrii*; the value `z = z` is kept in the table only for the rare `z` of f. 59v.
 - **`y = y`**: attested in *rostayscherin* (00103, recipe 81).
 - **Allographs:** `j = b` (kept from K1), `s = g` (cursive variant of `5`), `T = r` (tall tau variant of `t`/`r`), `e = t` (open-top `c`).
-- **Polyphony:** `9` stands for `m` and in many cursive occurrences shares its form with `q` (*quinta*, *quia*, *quodlibet*, *quatuor*, *quantitate*, *aqua*); `x` stands for `u`/`v` and also `x` (*ex*, *borax*, *extractum*, *reduxi*; `xx` = `w` on 00103). Under the strict read bar, every word using a secondary value of `9` or `x` is bracketed in `reading_*.md` and counted as a hole.
+- **`q`, `4` and `9`:** on scans 00098–00100 these are three signs. `q` is plain q (*quinta*, *quintam*, *aqua* twice, *que*) and `9` is always `m`: it stands for `q` in no word there. On f. 59v the question was not checked again. `x` stands for `u`/`v` and also for `x` (*ex*, *borax*, *extractum*, *fixum*); every word with `x` read as x is bracketed and counted as a hole.
 
 Cross-folio spot checks reproduced by `control_test.py`:
 - Scan 00101 r. 72: `b 76tp8p` → `a khrolo` (index: *aquae Caroli*)
@@ -116,13 +116,15 @@ Cross-folio spot checks reproduced by `control_test.py`:
 
 ### Statistical validation and control tests
 
-1. **Official statistical validation (`docs/_validate.py hab123blank` on `validation.tsv`):**
+**The pre-registered held-out test of 27 Nov 2026 on f. 59v failed** (0.406 against a bar of 0.503, `prereg/RESULT.md`). The later tests below do not undo that result.
+
+1. **First statistical validation, 22 Dec 2026, on the first transcription (replaced, see the update of 23 Dec):**
    - Tested `transcription_98_100.txt` decoded deterministically with `key_extended.tsv` (`1,167` read signs, `7` unmapped signs, `24` types, `48.62` tokens/type, `1,146` letters, Latin order-4 character model `la`, polyphony `0.0`).
    - Reading score: **`-2.733`** per letter.
    - Null 1 (200 random keys): mean `-5.836`, SD `0.511`, max `-4.190`, **`z = 6.1`**, `p = 0.005`.
    - Null 2 (6 annealed shuffled-ciphertext refits): mean `-3.572`, SD `0.041`, max `-3.525`, **`z = 20.7`**, `p = 0.1429`.
    - Annealer power on real ciphertext: `-2.680`.
-   - **Verdict: `pass`.** This resolves the validation gap on a fresh 1,167-sign corpus outside f. 59v.
+   - **Verdict: `pass`.**
 
 2. **Cross-folio matched control & negative control (`control_test.py`):**
    - Frozen pre-key artifacts in `verification/` (LF SHA-256 hashes recorded in `verification/SHA256SUMS` and protected with `-text` in `.gitattributes`):
@@ -133,7 +135,7 @@ Cross-folio spot checks reproduced by `control_test.py`:
    - Scoring `verification/key_from_98_100.tsv` (22 entries) on `verification/transcription_59v_frozen.txt` (161 tokens, 852 chars) under a combined Latin/German trigram model gives **`-8.1686`** per trigram vs 200 shuffled random keys (mean `-13.0789`, SD `0.8788`, max `-10.9826`, **`z = +5.59`**, beats **200/200**).
    - **Negative control (scan 00096 reciprocal table):** Scoring the reciprocal table on scan 00096 (`f. ~47v`) on `verification/transcription_59v_frozen.txt` gives **`-16.2418`** (`z = -3.60`), reproducing Brice Dudout's 2 Dec 2026 finding that the volume uses at least two cipher systems.
 
-### Strict read-bar counts (22 Dec 2026)
+### Strict read-bar counts (22 Dec 2026; the ff. 48v–49v count is replaced on 23 Dec)
 
 Every letter supplied or altered against the unedited deterministic `decryption_*.txt` (including secondary values of polyphonic `9 -> q` and `x -> x`) and every doubtful or unreadable word is marked in `[...]` / `[?word]` and counted as a hole:
 
@@ -155,3 +157,21 @@ Every letter supplied or altered against the unedited deterministic `decryption_
 - f. 59v unresolved cipher words (Brice Dudout's 16 unresolved words in `reading.md`; 48 strict holes in cross-check `reading_59v.md`) - blocker: illegible; partly cursive ambiguity and polyphony (`9`/`q`, `x`)
 - other cipher system in the volume (reciprocal period table on scan 00096 / f. ~47v and any remaining cipher passages in ff. 23v–45r) - blocker: not-attempted; negative control confirms 00096 table is distinct from System 2 (`z = -3.60` on f. 59v)
 - manuscript images - blocker: not-attempted; HAB scans show a CC BY-SA 3.0 DE badge, kept linked only and not committed in this folder
+
+## Update (23 Dec 2026): second transcription of scans 00098–00100
+
+The maintainers' review of PR #3191 found many misread signs. All cipher on the three scans was transcribed again from enlargements of the full-size HAB files (`max/00098`–`max/00100`, 2997 × 4178 px), by Claude (Anthropic) run by Jakub Frąckiewicz. The reader knew the key and the first version, so this is not a blind transcription, and no human palaeographer has checked it.
+
+- **Count:** 225 cipher words, **178 sure (0.791), 47 holes**. The count of 22 Dec was 115 of 211 (0.545).
+- **Signs settled:** *fex aceti* (`4fx`), *fel uitri* (`4f8 xkctk`), *uittri* (`xkcctk`), *alumen plumosum* (`+8x9pdx9`), *capitis* (`2b+kckd`), *uiridis* (`xktk3kd`), *cum fermento* (`4ft9focp`), *alembicum* (`b8f91k2x9`), *donec nichil solis* (`3pof2 ok26k8 dp8kd`), *cinobrii* (`2kop1tkk`), *spiritus alummi et salnitri*, *facit residenciam*.
+- **Added passages:** names in recipes 57–61, 63 and 67 on 00100 (*iohannes mockner*, *mock*, *mocken*, *ueuer*), one word in recipe 67, and a line in the right margin of 00098. Whether *ueuer* is the "Jorg weber" named in clear on 00099 is open.
+- **Recipe 45:** `d26f3f8d 2po f+k8fo2kb9` reads *schedels con[tra] epilenciam*.
+- **Validation again (`docs/_validate.py`, 1,266 signs, 21 types):** reading −2.456 per letter; 200 random keys mean −5.816, max −4.646 (z = 6.1); 6 refits on shuffled text mean −3.596, max −3.557 (z = 60.0); annealer on the real text −2.456. Verdict: pass. Because the key was known during transcription, this shows that text and key fit each other, not an independent confirmation.
+- **Frozen files:** `verification/` is unchanged; `control_test.py` still uses it.
+
+### Transcription doubts (23 Dec 2026)
+
+- 00098 *xkcctk* after *quinta essencia*: the third sign is closed like an a. *sal alkuli*: `x` where *alkali* needs `b`.
+- 00098 `d8x9fo` (*alumen*): first sign a blot between d and b. `2f+f`: *cepe* or, with t, *cere*. `4xdx9`: first sign faint.
+- 00098 `dp8kd` after *fermento*: d or b. `df+ft b2kp`: *seper acio* as written, sense open. The end of the last line (`d+xd p kpxkd`) is partly blotted.
+- 00100 `xfxtd k5t db8ok` (recipe 55): signs clear, sense open. `dkof 8bcftf` (*sine latere*): d or b, and c or t. `2tkdp4`: the first sign is a large z-shaped 2.
