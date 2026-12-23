@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "target": "chicherin1920no364",
+  "title": "Georgy Chicherin (for EKKI / Comintern) to Maxim Litvinov, Moscow to Copenhagen, 20 February 1920: ROSSIA Radiogram No. 364 (Indicator 9870) Transmitting Comintern Theses Against Centrist Parties, the White Finnish Social Democrats, and Any Intermediate International (CAW-WBH I.301.8.653/3 p. 11, catalogue 6279)",
+  "documents": [
+    {
+      "id": "caw-653-3-p11-cat6279",
+      "read": "read in part",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.653 part 3, fol. 270 (stamped 235), PDF p. 11",
+      "date": "1920-02-20",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Moscow -> Copenhagen",
+      "places": {
+        "from": "Moscow",
+        "to": "Copenhagen"
+      },
+      "language": "Russian in Latin transliteration",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "Clear Polish station routing header, indicator, and dated close survive on the Warsaw intercept sheet; no contemporary interlinear decipherment accompanies the cipher body."
+      },
+      "length": {
+        "tokens": 177,
+        "distinct": 177,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=11",
+        "image_quality": "good",
+        "notes": "Transcribed directly from 2.2x archival PDF renders of Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.653 part 3, fol. 270 (stamped 235), PDF p. 11, preserving all 177 visible groups (870 transposition grid cells under indicator ROSSIA 9870)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Soviet NKID ROSSIA single 29-column transposition over Latin-transliterated Russian (Key 09, indicator ROSSIA 9870, 870 grid cells, wire_block_for_each_plain_column_zero_based = [12, 7, 10, 28, 3, 21, 0, 6, 13, 26, 16, 1, 25, 17, 2, 19, 8, 4, 14, 24, 9, 22, 27, 11, 20, 23, 5, 18, 15]).",
+    "symbol_kind": "letters",
+    "distinct_symbols": 26,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "partial"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "Checked CAW-WBH I.301.8.653/3, catalogue.json, repository targets/issues/PRs on 2026-12-23; companion Polish Cipher Bureau translation files (I.301.8.655/1-3, I.301.8.632) and DVP SSSR print volumes were not exhaustively searched offline."
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 23 Dec 2026: transcribed 177 groups from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.653 part 3, fol. 270 (stamped 235), PDF p. 11, recovered 29-column ROSSIA Key 09 permutation from ciphertext-only simulated annealing, verified character-level replay, and executed two 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-23",
+    "last_date": "2026-12-23"
+  },
+  "solution": [
+    {
+      "date": "2026-12-23",
+      "kind": "transcription",
+      "what": "Transcribed all 177 visible groups and clear Polish station headers/indicators from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.653 part 3, fol. 270 (stamped 235), PDF p. 11.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "solver",
+      "what": "Recovered 29-column ROSSIA Key 09 permutation [12, 7, 10, 28, 3, 21, 0, 6, 13, 26, 16, 1, 25, 17, 2, 19, 8, 4, 14, 24, 9, 22, 27, 11, 20, 23, 5, 18, 15] over 870 grid cells via multi-width 2/3/4-gram simulated annealing without plaintext cribs.",
+      "result": "worked",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "control",
+      "what": "Two 5,000-trial random permutation controls against a disjoint historical Russian 3-gram corpus: 29-column order shuffle (z = 11.59, 0/5000 exceedances) and ciphertext stream letter shuffle (z = 11.96, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Ciphertext-only recovery of 29-column ROSSIA Key 09 (870 grid cells); 35 of 115 whole-document cipher words stand exact (30.43%, 602/863 exact scored cells = 69.8%, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-23",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (35/115 exact transposition words, 602/863 exact cells = 69.8%, 0.0% unmarked, reproduces), docs/_check_reading.py, and two 5,000-trial controls in control.py (z = 11.59 / 11.96, 0/5000 exceedances)."
+    },
+    "credits": [
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.653 part 3, fol. 270 (stamped 235), PDF p. 11"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #6279"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-23",
+        "note": "Transcribed 177 groups from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.653 part 3, fol. 270 (stamped 235), PDF p. 11, recovered 29-column ROSSIA Key 09 permutation from ciphertext-only optimization, established the 870-cell Russian reading and historical context, and built replay and 5,000-trial controls (with AI assistance (Gemini))"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "80 bracketed or unvalued word slot(s) affected by single-witness Polish wireless reception slips or unvalued inner numeric groups",
+        "blocker": "illegible",
+        "detail": "Single-witness Polish radio-intercept sheet in Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.653 part 3, fol. 270 (stamped 235), PDF p. 11 without an outgoing Moscow NKID archival copy"
+      }
+    ],
+    "fraction_read": 0.304348,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against key.json: 35 of 115 cipher words exact (30.43%), 80 marked/unread, 0 unmarked.",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "texts": [
+      {
+        "doc": "caw-653-3-p11-cat6279",
+        "label": "Georgy Chicherin (for EKKI / Comintern) to Maxim Litvinov, Moscow to Copenhagen, 20 February 1920: ROSSIA Radiogram No. 364 (Indicator 9870) Transmitting Comintern Theses Against Centrist Parties, the White Finnish Social Democrats, and Any Intermediate International (CAW-WBH I.301.8.653/3 p. 11, catalogue 6279)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian",
+        "state": "decoded, not read",
+        "read_share": 0.304348,
+        "cipher_words": 115,
+        "holes": 80,
+        "summary": "Moscow to Maxim Litvinov in Copenhagen (Kraków Station Rad. 131 intercept of 23 February 1920, dated 20 February 1920, No. 364, ROSSIA indicator 9870, 29-column rectangular transposition of 870 cells): transmits the Executive Committee of the Comintern (EKKI) programmatic critique against Western centrist/Independent Socialist parties (theses 8–10 on semi-proletarians and land confiscation without reformist illusions, followed by points 1–5 on the International, colonial uprisings, breaking with 'social-traitors', condemning outreach to the White Finnish Social Democrats, and rejecting any intermediate 'Fourth' / Two-and-a-Half International), closing 'continuation follows'."
+      }
+    ]
+  }
+}
