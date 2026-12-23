@@ -128,9 +128,10 @@
       "kind": "verification",
       "what": "Re-verified all 110 cipher groups against the CEHM scan DLI.2.333.1.0001.jpg (AI vision only) and verified deterministic replay with replay_cervantes.py (110/110 mapped, 8/8 runs matching expected Spanish).",
       "result": "worked"
-    }
-  ],
-  "outcome": {
+    },
+    {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 110 tokens, 51 types, es-modern order 4: reading -2.202 per letter; random keys -5.629 (z 8.8); key annealed onto shuffled ciphertext best -2.338 (mean -2.426, z 4.1); annealer on the real text -2.21. Verdict: pass.", "result": "worked"}
+   ],
+  "outcome": {"validation": {"date": "2026-12-22", "model": "es-modern", "file": "validation.tsv", "tokens": 110, "types": 51, "tokens_per_type": 2.16, "score": -2.202, "nulls": {"random keys": {"n": 200, "mean": -5.629, "sd": 0.388, "max": -4.674, "z": 8.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.426, "sd": 0.054, "max": -2.338, "z": 4.1, "p": 0.1429}}, "power": -2.21, "verdict": "pass", "notes": "claimed per-occurrence score -2.202; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.21"}, 
     "class": "read",
     "key": "partial",
     "method": "key recovered based on plaintext from external sources",
@@ -140,9 +141,7 @@
       "key recovered",
       "key extended or corrected"
     ],
-    "verification": [
-      "none"
-    ],
+    "verification": ["statistical test"],
     "provenance": "contributed",
     "first_break": false,
     "fraction_read": 1.0,

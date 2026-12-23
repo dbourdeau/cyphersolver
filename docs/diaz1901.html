@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Porfirio D&iacute;az to General Bernardo Reyes: a cipher telegram of 17 March 1901</title>
+<meta name="description" content="Telegram of President Porfirio D&iacute;az, Cuernavaca, to General Bernardo Reyes, 17 March 1901, about a parade on 2 April and the diplomatic corps. Key recovered from the ciphertext alone; 30 of 33 words sure.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">41-65 &middot; 54-37-84 &middot; 18-61-56-65-41-91-11-61-18-31-41-99-51<br>no hay inconveniente<br>41 = n &middot; 65 = o &middot; 54 = h &middot; 37 = a</div>
+  <p class="kicker">Cuernavaca &rarr; General Reyes &middot; table of letters by tens and units &middot; 17 March 1901 &middot; key recovered from the ciphertext alone</p>
+  <h1>Porfirio D&iacute;az to General Bernardo Reyes, 17 March 1901</h1>
+  <p class="sub">The president has nothing against a parade on 2 April, but wants to know how the diplomats would take the festivities.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from the ciphertext alone &middot; 30 of 33 words sure</span></p>
+<dl>
+  <dt>The telegram</dt><dd>Porfirio D&iacute;az, president of Mexico, from Cuernavaca, to General Bernardo Reyes, 17 March 1901. In Spanish: 183 numbers and a few clear words on two pages.</dd>
+  <dt>Where</dt><dd>CEHM-Carso, Mexico City, DLI.34.6603.1: <a href="https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/34/6603/1/DLI.34.6603.1.0001.jpg" rel="noopener">page 1</a>, <a href="https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/34/6603/1/DLI.34.6603.1.0002.jpg" rel="noopener">page 2</a>. Catalogue 11346; no DECODE record was found.</dd>
+  <dt>The cipher</dt><dd>Two figures for one letter: the tens figure picks one of three rows of the alphabet, the unit the letter in it.</dd>
+  <dt>How the key was found</dt><dd>By a computer search for a table of this kind on the first 136 numbers. The last 46, of the 182 in the first transcription, were the test.</dd>
+  <dt>What it says</dt><dd>No objection to a parade on 2 April; ask our colleagues in the government how far festivities this month would be well received by the diplomatic corps.</dd>
+  <dt>Still open</dt><dd>Three words that need one letter supplied. The sense is complete.</dd>
+  <dt>Credit</dt><dd>Key, reading, translation, test and second transcription: Brice Dudout, with Claude Opus 5.6 agents (<a href="https://github.com/dbourdeau/cyphersolver/pull/3227" rel="noopener">pull request #3227</a>). First transcription: Feng-Yi (Hamilton) Wang (<a href="https://github.com/dbourdeau/cyphersolver/pull/2588" rel="noopener">pull request #2588</a>).</dd>
+</dl>
+</div>
+
+<h2 id="telegram"><span class="num">01</span> The telegram</h2>
+<p>The scans are linked and not shown, since CEHM-Carso reserves all rights on its site. An AI reviewer compared both pages with the transcription.</p>
+<p>The first transcription, by Feng-Yi (Hamilton) Wang, came to the project before the key was known. A second AI reader, without the key or the first version, then read the scans again. The two differ in seven places, and in six of them the second version mends a word. That version is the one used here.</p>
+
+<h2 id="reading"><span class="num">02</span> What it says</h2>
+<figure class="creveal" data-src="reveal/diaz1901.json"></figure>
+<p>Cipher in double brackets; in the words in braces one letter is supplied.</p>
+<blockquote lang="es" translate="no"><p>&#10214;No hay inconveniente ni indiscrecion&#10215; en &#10214;preparar {parada}&#10215; para &#10214;dos abril; estar&eacute;&#10215; enteramente &#10214;listo; pero consulte con nuestros&#10215; compa&ntilde;eros &#10214;de gobierno hasta qu&eacute; punto&#10215; puedan &#10214;ser diplom&aacute;ticas fiestas&#10215; con tal motivo &#10214;{este} mes, hasta&#10215; que punto &#10214;puedan ser&#10215; bien &#10214;aceptadas {por} el cuerpo diplom&aacute;tico&#10215;.</p></blockquote>
+<blockquote><p>There is no objection, nor any indiscretion, in preparing a parade for 2 April; I shall be entirely ready. But ask our colleagues in the government how far festivities on that occasion this month can be diplomatic, how far they can be well accepted by the diplomatic corps.</p></blockquote>
+
+<h2 id="key"><span class="num">03</span> How the key was found</h2>
+<p>The solver assumed a table of three alphabetical rows of ten letters, with the order of the units unknown, and let a computer search for it on the first 136 numbers. The text came out at once. The rows run a to i, j to q and r to z, with <i>ch</i>, <i>ll</i>, <i>&ntilde;</i> and <i>rr</i> as letters of their own; the units run 7 3 6 9 0 1 2 5 4 8.</p>
+<p>The plan and the key were fixed before the last 46 numbers were tried. Of their 8 words 7 come out whole, and no shuffled key among 2,000 comes near the score. The test used the first transcription, and was not run again on the second.</p>
+
+<h2 id="open"><span class="num">04</span> What is open</h2>
+<p>The numbers give <i>parda</i> for <i>parada</i>, and <i>est mes</i> for <i>este mes</i>. In <i>por</i> the line has 29, with a small 24 above it that gives the right letter. The three are not counted: 30 of 33 words (90.9 per cent).</p>
+<p>No person has checked the transcription. The review of the pull request was made by an AI agent, not a person.</p>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>Centro de Estudios de Historia de M&eacute;xico (CEHM-Carso), DLI.34.6603.1, two images: <a href="https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/34/6603/1/DLI.34.6603.1.0001.jpg" rel="noopener">1</a>, <a href="https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/34/6603/1/DLI.34.6603.1.0002.jpg" rel="noopener">2</a>.</li>
+<li>First transcription: Feng-Yi (Hamilton) Wang, <a href="https://github.com/dbourdeau/cyphersolver/pull/2588" rel="noopener">pull request #2588</a>.</li>
+<li>Second transcription, key, reading and test: Brice Dudout, with Claude Opus 5.6 agents, <a href="https://github.com/dbourdeau/cyphersolver/pull/3227" rel="noopener">pull request #3227</a>.</li>
+</ul>
+<p class="muted">The transcription, the key, the reading and the test are in <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/diaz1901">targets/diaz1901</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

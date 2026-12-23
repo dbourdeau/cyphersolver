@@ -236,28 +236,37 @@ reading is logged with its figures (`letters_new/NN_changes.tsv` in the working 
 
 ## Transcription doubts
 
-- **Dots.** Which figure a dot belongs to is the commonest doubt. Readers and adjudicators gave each dot to the figure it stands
+- Dots (all letters) - read: on the figure the dot stands over; checked: image, decode, transcription; which figure a dot belongs to is the commonest doubt. Readers and adjudicators gave each dot to the figure it stands
   over. Where they could not tell, the group is open.
-- **Figure shapes.** 3 and 7 are both hooks, told apart by a small lower curl; 8 is written open like u.
-- **Letter of 26 Dec 1696.** It was first read and divided by one agent with the sense in view. Of its groups, 56 were
+- 3 or 7, and 8 (all letters) - read: by shape; checked: image, decode, transcription; 3 and 7 are both hooks, told apart by a small lower curl; 8 is written open like u.
+- 56 groups in the letter of 26 Dec 1696 - read: as settled on the image, 16 left open; checked: image, decode, transcription; the letter was first read and divided by one agent with the sense in view. Of its groups, 56 were
   supported by neither of two later blind readers; the image settled 40 of them, and 16 stay open.
 
 ## Remaining gaps
 
-- **Ten code numbers, 63 holes.** No gloss for them in Codex 534. In Codex 531 (the same cipher, interlined) nine do not occur;
-  158 has two glosses (ff. 20r and 24v), q.do or q.to, quando or quanto, so its value is still open. Blocker: Stanford M0320 box 1
+- Ten code numbers, 63 holes - blocker: open-codes; no gloss for them in Codex 534. In Codex 531 (the same cipher, interlined) nine do not occur;
+  158 has two glosses (ff. 20r and 24v), q.do or q.to, quando or quanto, so its value is still open. Stanford M0320 box 1
   folder 1 ("Ciphers", Montauti papers) and the cipher keys of 1689 and 1694 (Penn Ms. Coll. 180, folder 114) are not online.
-- **26 Dec 1696 (letter 10), 16 open groups and 50 holes beyond the codes.** Blocker: the image does not decide. A minute or
+- 26 Dec 1696 (letter 10), 16 open groups and 50 holes beyond the codes - blocker: illegible; the image does not decide. A minute or
   register copy in Florence (Archivio di Stato, Mediceo del Principato) would settle them.
-- **Letters 12-24 (Cosimo's letters of May 1696 - January 1699), 332 holes beyond the codes.** They are 111 doubtful stretches
+- Letters 12-24 (Cosimo's letters of May 1696 - January 1699), 332 holes beyond the codes - blocker: illegible; they are 111 doubtful stretches
   whose letters make no sure word, 214 words resting on a supplied letter, and 7 words the figures give in another form: a slip
   of the clerk or a figure every reader misread, often a 3 for a 7 or a 17 for a 13. The figures the readers suspect are listed
-  in the working package, not used. Blocker: the figures are settled on the best images there are. A minute or register copy in
+  in the working package, not used. The figures are settled on the best images there are. A minute or register copy in
   Florence (Archivio di Stato, Mediceo del Principato, correspondence with Vienna) would settle them; a duplicate may be among
   the Montauti papers at Stanford (M0320 box 1 folder 4).
-- **Letters 25-28 (the Palatine copies), 89 holes beyond the codes.** 31 doubtful stretches, 57 words resting on a supplied
-  letter, 1 word the figures give in another form. Blocker: the letters copied are those of the Elector and Electress Palatine to Cosimo; the originals, which would settle
+- Letters 25-28 (the Palatine copies), 89 holes beyond the codes - blocker: illegible; 31 doubtful stretches, 57 words resting on a supplied
+  letter, 1 word the figures give in another form. The letters copied are those of the Elector and Electress Palatine to Cosimo; the originals, which would settle
   the holes, would be in Florence (Archivio di Stato, Mediceo del Principato) and are not online.
+
+## Escalation
+
+- [x] siblings: every leaf of the series without a running decipherment (ff. 324-539) is read; Codex 531, in the same cipher, was searched for the ten open codes.
+- [x] clear-pages: the decipherments between the lines of other letters in Codex 534 are the source of the key.
+- [x] known-keys: a possible contemporary key (Stanford M0320 box 1 folder 1; Penn Ms. Coll. 180, folder 114) is not online.
+- [x] print: no edition or modern decipherment found in searches of 13 Nov and 21 Dec 2026.
+- [x] key-rebuild: the table was rebuilt from the interlines and tested; ten codes have no gloss anywhere in the volume.
+- [x] retry: doubtful stretches read again on the settled figures; every dot and doubtful figure of letters 17-28 looked at again on the images.
 
 ## Who read it before
 

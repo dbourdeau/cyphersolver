@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Munich to the Bavarian legation in Paris: two cipher telegrams, July 1870</title>
+<meta name="description" content="Two cipher telegrams from the Bavarian Foreign Ministry to its legation in Paris, 16 and 18 July 1870. Key rebuilt from legation drafts with their clear text; 27 of 28 words sure; one of two tests failed.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">97 51 35 38 20 76 16 &middot; 43 61 &middot; 62 66 44 76 &middot; 36 44 55 13 98<br>Ben&uuml;tzen Sie Ihren Urlaub</div>
+  <p class="kicker">Munich &rarr; Paris &middot; two-figure code on a sliding table &middot; 16 and 18 July 1870 &middot; key recovered from adjacent plaintext</p>
+  <h1>Munich to the Bavarian legation in Paris, 16 and 18 July 1870</h1>
+  <p class="sub">&ldquo;Use your leave to give explanations here in person.&rdquo; As France and Prussia go to war, Munich tells its envoy in Paris to hand over his business and bring the important papers.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from adjacent plaintext &middot; 27 of 28 words sure</span></p>
+<dl>
+  <dt>The telegrams</dt><dd>Two telegrams from the Bavarian Foreign Ministry in Munich to the legation in Paris. The first, of 16 July 1870, is signed Bray; the second, no. 22446, is of 18 July. In German, wholly in figures.</dd>
+  <dt>Where</dt><dd>Bayerisches Hauptstaatsarchiv, Munich, Gesandtschaft Paris 1534, images 298 (fol. 270) and 306 (fol. 277). Not in this project&rsquo;s catalogue; no DECODE record was found.</dd>
+  <dt>The cipher</dt><dd>Ninety two-figure numbers for letters, syllables and short words, in alphabetical order. The whole table slides by a fixed amount from one message to the next.</dd>
+  <dt>How the key was found</dt><dd>From drafts of the legation in the same volume, with the clear text beside the figures.</dd>
+  <dt>What they say</dt><dd>Come and report in person, hand over to Rudhart, bring the papers. Two days later: the travel money for military men is granted.</dd>
+  <dt>Still open</dt><dd>One word of the first telegram, and a check against the scans by a person.</dd>
+  <dt>Credit</dt><dd>Transcription, key, reading, translation and test: Brice Dudout, with Claude agents (Opus 5.6; second reader Sonnet) (<a href="https://github.com/dbourdeau/cyphersolver/pull/3090" rel="noopener">pull request #3090</a>).</dd>
+</dl>
+</div>
+
+<h2 id="telegrams"><span class="num">01</span> The telegrams</h2>
+<p>Count Bray-Steinburg was the Bavarian minister in Munich. The envoy in Paris was Count Friedrich von Quadt-Wykradt-Isny. Gideon Rudhart had been posted to the legation in February 1869, and later represented Bavaria in Paris.</p>
+<p>The volume of the legation&rsquo;s political papers holds other messages in this code, many with a clear text beside the figures. For these two none was found in the volume.</p>
+<p>The archive&rsquo;s scans are not shown here. Nobody on this project&rsquo;s side has opened them: the figures are those of the contributor&rsquo;s two AI readers, who agreed on all 264.</p>
+
+<h2 id="reading"><span class="num">02</span> What they say</h2>
+<figure class="creveal" data-src="reveal/bavariaparis1870.json"></figure>
+<p><b>16 July 1870, 2.05 pm.</b> The brackets mark a slip in the figures.</p>
+<blockquote lang="de" translate="no"><p>Ben&uuml;tzen Sie Ihren Urlaub, um hier m&uuml;ndlich Aufschluss zu ge[be]n. Gesch&auml;fte sind Rudhart zu &uuml;bertragen. Wichtigere Papiere mitzunehmen.</p></blockquote>
+<blockquote><p>Use your leave to give explanations here in person. Business is to be handed over to Rudhart. The more important papers are to be brought along.</p></blockquote>
+<p><b>18 July 1870, 7.45 pm.</b></p>
+<blockquote lang="de" translate="no"><p>Die verlangten Reisegelder f&uuml;r Milit&auml;rs bewilligt unter F&uuml;hrung genauer Namenslisten.</p></blockquote>
+<blockquote><p>The travel money requested for military men is granted, on condition that exact lists of names are kept.</p></blockquote>
+<p>The first telegram may be a recall of the envoy, dressed up as a leave. That is an interpretation: the text only tells the envoy to use the leave and to hand over.</p>
+
+<h2 id="key"><span class="num">03</span> The key and its tests</h2>
+<p>The numbers 10 to 99 run through the alphabet: 10 <i>auf</i>, 11 <i>an</i>, 13 <i>au</i>, 15 <i>a</i>, down to 99 <i>aus</i>. For each message the sender shifted the whole table. The seventh group is almost always the blank, and so gives the shift away.</p>
+<p>The key came from pieces with a clear text. It was then tested twice, with these results:</p>
+<ul>
+<li><b>The first test failed.</b> It asked whether the key makes better German of the two telegrams than 2,000 shuffled keys. On the first telegram 179 shuffled keys did as well; on the second, 1,576. The contributor thinks that the score was badly chosen, but says so only afterwards.</li>
+<li><b>The second test was met.</b> It used a draft that had played no part in the key. The key gave the clear text in 125 of 140 groups, 89.3 per cent; the best of 2,000 shuffled keys gave 43.8.</li>
+</ul>
+<p>The second result does not cancel the first. Thirteen values were first guessed from the two telegrams themselves. Each was later met again in another piece with its clear text.</p>
+
+<h2 id="open"><span class="num">04</span> What is open</h2>
+<ul>
+<li><i>geben</i>: the figures have 69, &ldquo;f&uuml;r&rdquo;, where the sense wants 97, &ldquo;be&rdquo;. It counts as a hole. The Munich draft of the telegram would settle it.</li>
+<li>Several editions and studies of the crisis were not consulted, among them Fester (1913), Oncken (1926) and Doeberl (1925), nor the ministry&rsquo;s own files in Munich. Either telegram may be in print.</li>
+<li>Who ran the legation after Quadt left.</li>
+</ul>
+<p>In all, 27 of 28 words are sure. No person has checked the figures, the key or the texts. The review of the pull request was made by an AI agent, not a person.</p>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>Bayerisches Hauptstaatsarchiv, Munich, Gesandtschaft Paris 1534, images 298 and 306; the drafts used for the key are in the same volume and, for one image, in Gesandtschaft Paris 1535.</li>
+<li>Gesandtendatenbank, bavarikon, for the people of the legation.</li>
+<li>Transcription, key, readings, translation and tests: Brice Dudout, with Claude Opus 5.6 agents, <a href="https://github.com/dbourdeau/cyphersolver/pull/3090" rel="noopener">pull request #3090</a>.</li>
+</ul>
+<p class="muted">The figures, the key, the texts and the test files are in <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/bavariaparis1870">targets/bavariaparis1870</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

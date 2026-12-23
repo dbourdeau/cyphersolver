@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>General C&aacute;ndido Aguilar to Colonel Murrieta: a cipher telegram of March 1915</title>
+<meta name="description" content="Telegram of General C&aacute;ndido Aguilar, Veracruz, to Colonel M. M. Murrieta, Jalapa, March 1915, ordering him to find the main body of a rebel band. Key recovered from the ciphertext alone; 17 of 18 words sure.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">03-14-17-01-15-11 &middot; 26-01 &middot; 70-23 &middot; 03-97-18-05-08-51-97<br>grueso de la gavilla<br>1 = e &middot; 27 = n &middot; 53 = u &middot; 79 = i</div>
+  <p class="kicker">Veracruz &rarr; Jalapa &middot; four numbered alphabets &middot; March 1915 &middot; key recovered from the ciphertext alone</p>
+  <h1>General Aguilar to Colonel Murrieta, March 1915</h1>
+  <p class="sub">Two rebel parties have fired on each other. Find out where the main body is, and set up a good spy service.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from the ciphertext alone &middot; 17 of 18 words sure</span></p>
+<dl>
+  <dt>The telegram</dt><dd>General C&aacute;ndido Aguilar, Veracruz, to Colonel M. M. Murrieta, Jalapa, 20 or 30 March 1915 (the first figure of the day is unclear). Two sheets in Spanish, clear words and numbers mixed.</dd>
+  <dt>Where</dt><dd>Archive of the Secretar&iacute;a de la Defensa Nacional, Mexico City, Operaciones Militares, XI/481.5/316, vol. I, pp. 95&ndash;96 of the <a href="https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_316_1.pdf#page=95" rel="noopener">scanned PDF</a>. Catalogue 11495; no DECODE record was found.</dd>
+  <dt>The cipher</dt><dd>Two figures for one letter. The numbers 1 to 99 are four runs of the alphabet, starting at 1 = e, 27 = n, 53 = u and 79 = i.</dd>
+  <dt>How the key was found</dt><dd>By a computer search for the four starting letters on the first sheet. The second sheet was the test.</dd>
+  <dt>What it says</dt><dd>Report where the main body of the band is, so that the forces can go out against it.</dd>
+  <dt>Still open</dt><dd>One word, <i>batirlos</i>, which lacks a letter on the form; and the day.</dd>
+  <dt>Credit</dt><dd>Transcription, key, reading, translation and test: Brice Dudout, with Claude Opus 5.6 agents (<a href="https://github.com/dbourdeau/cyphersolver/pull/3208" rel="noopener">pull request #3208</a>).</dd>
+</dl>
+</div>
+
+<h2 id="telegram"><span class="num">01</span> The telegram</h2>
+<p>Murrieta had reported an exchange of fire between two rebel parties. This is Aguilar&rsquo;s answer. The second sheet begins by repeating the last eleven numbers of the first.</p>
+<p>The scan is linked and not shown, since its terms of reuse were not checked. An AI reviewer compared the second sheet with the transcription, not the first.</p>
+
+<h2 id="reading"><span class="num">02</span> What it says</h2>
+<figure class="creveal" data-src="reveal/aguilar1915.json"></figure>
+<p>Cipher in double brackets; the word in braces is restored by the sense.</p>
+<blockquote lang="es" translate="no"><p>Enterado telegrama 18 en que comun&iacute;came tiroteo que hubo entre dos partidas rebeldes. Informe d&oacute;nde est&aacute;n &#10214;grueso de la gavilla para que&#10215; sepan &#10214;fuerzas que&#10215; saldr&aacute;n de &#10214;esta a batirla&#10215;. &#10214;Establezca&#10215; buen &#10214;servicio espionaje&#10215; para que informe &#10214;mismas fuerzas saldran {batirlos}&#10215;.</p></blockquote>
+<blockquote><p>I have noted telegram 18, in which you tell me of the exchange of fire between two rebel parties. Report where the main body of the band is, so that the forces that will leave here to attack it may know. Set up a good spy service to report. The same forces will go out to attack them.</p></blockquote>
+
+<h2 id="key"><span class="num">03</span> How the key was found</h2>
+<p>If the numbers are four runs of the alphabet, only four starting letters are unknown. The search tried them for several alphabets and run lengths on the first sheet, and scored each result as Spanish.</p>
+<p>With the key frozen, 6 of the 7 words on the second sheet come out whole, and no shuffled key among 2,000 comes near its score. Eleven of its 60 numbers repeat the first sheet, so 49 are really new.</p>
+<p>General Barrag&aacute;n&rsquo;s <a href="barragan1920.html">telegram of 1920</a> has a key of the same build with other starting letters.</p>
+
+<h2 id="open"><span class="num">04</span> What is open</h2>
+<ul>
+<li>The numbers give <i>batiros</i>. It is probably <i>batirlos</i>, &ldquo;attack them&rdquo;, but could also be <i>a tiros</i>, &ldquo;with gunfire&rdquo;. It is not counted: 17 of 18 words (94.4 per cent).</li>
+<li>The paper has a hole at the last number of the first sheet. The repeat on the second sheet gives it, 41.</li>
+</ul>
+<p>Two AI readers of the same model transcribed the text, so they may share errors. No person has checked it. The review of the pull request was made by an AI agent, not a person.</p>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>SEDENA, Archivo Hist&oacute;rico, Operaciones Militares, XI/481.5/316, vol. I, PDF pp. 95&ndash;96: <a href="https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_316_1.pdf#page=95" rel="noopener">Mem&oacute;rica M&eacute;xico</a>.</li>
+<li>Transcription, key, readings and test: Brice Dudout, with Claude Opus 5.6 agents, <a href="https://github.com/dbourdeau/cyphersolver/pull/3208" rel="noopener">pull request #3208</a>.</li>
+</ul>
+<p class="muted">The transcription, the key, the readings and the test are in <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/aguilar1915">targets/aguilar1915</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

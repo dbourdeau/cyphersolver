@@ -154,6 +154,12 @@
    "kind": "reading",
    "what": "Compiled all 11 letters (38 glossed pages, 4,383 words) into flowing French prose reading (reading/reading.md) and complete English translation (reading/translation_en.md), preserving Kvant's key-verified correction on 00364R/00366R ('a toute l'autorité' vs clerk's gloss 'manque d'autorité').",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "At the write-up (AI agent for the maintainers, not the contributors; one reader): the images of the seven doubtful places opened, their digit rows read and decoded with Kvant's key (replay/doubts_2026-12-22.txt). The five bracketed words are settled (traiter, pais, ici crient, Carouan, Isma), and the clerk's n'argentant and n'argenta are slips for n'ayant and n'y a. 4,392 of 4,392 gloss words.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -195,7 +201,8 @@
    {
     "doc": "R0003585",
     "label": "Consul J. A. Molinari in Tunis (11 letters, 1764-1770, R0003585; 38 glossed pages)",
-    "transcription": "contributor_kvant/D/R0003585_00364_R.tsv",
+    "transcription": ["contributor_kvant/D/R0003585_00062_R.tsv", "contributor_kvant/D/R0003585_00108_L.tsv", "contributor_kvant/D/R0003585_00108_R.tsv", "contributor_kvant/D/R0003585_00133_L.tsv", "contributor_kvant/D/R0003585_00133_R.tsv", "contributor_kvant/D/R0003585_00134_L.tsv", "contributor_kvant/D/R0003585_00138_L.tsv", "contributor_kvant/D/R0003585_00149_L.tsv", "contributor_kvant/D/R0003585_00149_R.tsv", "contributor_kvant/D/R0003585_00150_L.tsv", "contributor_kvant/D/R0003585_00153_L.tsv", "contributor_kvant/D/R0003585_00155_R.tsv", "contributor_kvant/D/R0003585_00156_L.tsv", "contributor_kvant/D/R0003585_00158_L.tsv", "contributor_kvant/D/R0003585_00172_L.tsv", "contributor_kvant/D/R0003585_00172_R.tsv", "contributor_kvant/D/R0003585_00364_L.tsv", "contributor_kvant/D/R0003585_00364_R.tsv", "contributor_kvant/D/R0003585_00366_R.tsv"],
+    "decryption": "reading/decryption.txt",
     "contemporary": "reading/reading.md",
     "reading": "reading/reading.md",
     "translation": "reading/translation_en.md",
@@ -203,7 +210,7 @@
     "state": "read",
     "read_share": 1.0,
     "note": "All 11 letters (4,383/4,383 words in reading/gloss_counts.json) compiled verbatim from contributor_kvant/D/*.tsv and reading/glosses_*.txt. On 00364R/00366R (7 July 1770), the key replay shows 'et que le Bey a toute l'autorité' where the clerk's gloss wrote 'manque d'autorité'.",
-    "reading_review": {"grade": "B", "by": "PR review of #3134 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Connected French in all 11 letters, compiled from the period glosses; 5 words of 4,392 are doubtful in brackets. The row at the foot of 00132_R was read on the image: its gloss stands above it and the key gives the same words."},
+    "reading_review": {"grade": "B", "by": "PR review of #3134 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Connected French in all 11 letters, compiled from the period glosses; 5 words of 4,392 were doubtful in brackets (settled at the write-up, 22 Dec 2026). The row at the foot of 00132_R was read on the image: its gloss stands above it and the key gives the same words."},
     "summary": "Eleven enciphered diplomatic dispatches from Swedish Consul Johan Adam Molinari in Tunis (Sept 1764 to July 1770) covering the Ottoman-mediated restoration of Swedish-Tunisian peace, the Bey's avarice and Algerian gold tributes, consular flag fees, the lost Swedish and French treaties, Salé corsair disputes, the fall of the Dey of Algiers' brother and secret executions at the Bardo, and the French naval blockade and bombardment of Tunis in July 1770."
    }
   ],

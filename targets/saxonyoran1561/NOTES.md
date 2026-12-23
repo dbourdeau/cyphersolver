@@ -17,10 +17,18 @@ A simple substitution of German letters by figures and signs (29 signs in 312 pl
 ## How it was read
 - OrjanLax345 copied the seven lines from the WVO scan and recovered the key from this text alone. The issue does not describe the steps in detail.
 - ajbeling read it separately, with the same sense, and found the outside evidence: WVO 74 (f. 19) and WVO 58 (f. 272) have decipherments of the time that give the same values. The signs for *wir*, *Kaiser*, x and the square are in neither letter.
-- The review by the maintainers' AI agent applied the key to the copy with its own script and got the same text and the count below. It could not open the scans: the Huygens server did not answer on 22 December 2026.
+- The review by the maintainers' AI agent applied the key to the copy with its own script and got the same text and the count below. It could not open the scans, because the Huygens server did not answer.
+- Later on 22 December 2026 the server answered. An AI agent for the maintainers, not a person, compared all seven lines of the copy with the scan and found no difference in the signs. It knew the text. WVO 58 and 74 were not opened.
 
 ## Count
 `count_words.py`, output in `COUNTS.json`; word by word in `alignment.tsv`: 56 of 61 words (91.8%). Holes: *[wir]*, *[Kaiser]*, *[Kaiser]s*, *Ma[x]imilianum*, *[Churfürs]ten*. OrjanLax345 counts signs: 311 of 312 have a value. `docs/_replay.py` compares only letters, so it finds one marked word (the square) and 60 of 61 words equal to the key output; the count here is stricter.
+
+**Statistical test** (`docs/_validate.py`, `validation.tsv`, model de-1500s): pass. The key scores -1.755 a letter; 200 random keys average -6.035, and the best key fitted to shuffled signs reaches -3.227. The signs of the five hole words and the word signs are left out (276 signs tested).
+
+## Transcription doubts
+- □ (line 6, before "-ten") - read: no value; checked: image, decode; a plain hollow square; *Churfürs-* fits the sense best (ajbeling, OrjanLax345). Counted as a hole.
+- Q, ♁ and Λ (*wir*, *Kaiser*, x) - read: by the sense; checked: image, decode; the signs are clear on the scan and are not in WVO 58 or 74 (ajbeling). Counted as holes.
+- % (line 4, "einem") and : (line 7, "halten") - read: n, e; checked: image, decode; a stroke with two dots and two dots, once each; the words fix them.
 
 ## Who read it before
 No decipherment was found. Not seen: the Dresden minute (Loc. 9941/3 ff. 268r-269v), an excerpt in Wiesbaden (Abt. 171 M, nr. 319-321), and Demandt, *Nassau-oranische Korrespondenzen* I, p. 78 no. 113. Any of these may hold the text.

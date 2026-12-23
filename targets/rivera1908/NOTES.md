@@ -40,10 +40,14 @@ f to a run down from 1; l to g run down from 19; m to z run up from 32. Numbers 
 
 1. Clear words gave cribs: after *Enterado superior telegrama de Ud. relativo* the ten numbers **47.4.58.39.19.51.40.49.38.48** occur four times in these telegrams and fit *revoltosos*; after *Jefes Políticos*, **31.52.14.7.15.19.53.42.5.62.11.54.3.34.10.15.32.4** is *Guadalupe y Cuencamé*.
 2. Letters fell into short runs of numbers; the runs fill an alphabet that goes down then up, which gave the rest.
-3. `control.py`: the key scores -2.653 against a mean of -4.704 and a best of -3.835 for 5,000 shufflings (z = 7.6). The key built from r13 alone scores -2.607 on r1 and r15 (z = 6.1). The split was chosen after the reading, so it is not a pre-registered test.
+3. `control.py`: the key scores -2.653 against a mean of -4.704 and a best of -3.835 for 5,000 shufflings (z = 7.6). The key built from r13 alone scores -2.607 on r1 and r15 (z = 6.0). The split was chosen after the reading, so it is not a pre-registered test.
 4. The pencil letters *p r e p* over the first four numbers of r13 (PDF 14) agree with the key.
 
 Transcription by Anthropic Claude from the PDF at 170 dpi, one reader, not blind. No check by a person.
+
+## Statistical validation
+
+`docs/_validate.py` (22 Dec 2026), on `validation.tsv` (304 numbers with a letter value, 52 different numbers; the key's own output, corrections not used; written by `mk_validation.py`), model es-modern: **pass**. The key scores -2.322 per letter; 200 random keys of the same kind average -6.729 (z = 8.7); keys fitted to shuffled text reach -2.967 at best. The test was run after the reading and is not a held-out test. It supports the key, not the open code numbers or the corrected words.
 
 ## Transcription doubts
 

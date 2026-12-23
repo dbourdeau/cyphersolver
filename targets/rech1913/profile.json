@@ -253,6 +253,7 @@
   }
  ],
  "outcome": {
+  "validation": {"date": "2026-12-22", "model": "de-modern", "file": "validation.tsv", "tokens": 1929, "types": 22, "tokens_per_type": 87.68, "score": -1.824, "nulls": {"random keys": {"n": 200, "mean": -7.323, "sd": 0.559, "max": -5.848, "z": 9.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -5.114, "sd": 0.057, "max": -5.025, "z": 57.5, "p": 0.1429}}, "power": -2.995, "verdict": "pass", "notes": "docs/_validate.py on the six cards, run at the write-up"},
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
@@ -292,11 +293,12 @@
    },
    {
     "item": "clear notes in the margins",
-    "blocker": "not-attempted"
+    "blocker": "workable"
    },
    {
-    "item": "further cipher card of 8 December 1913, named in the record of diary 1984-1049 (145 images)",
-    "blocker": "not-attempted"
+    "item": "card of 8 December 1913 (diary 1984-1049, image 144): one reading with the key in hand, 68 of 73 words",
+    "blocker": "workable",
+    "detail": "needs a second, blind reader; not in the count"
    }
   ],
   "texts": [

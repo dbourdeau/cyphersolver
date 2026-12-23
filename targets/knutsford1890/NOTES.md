@@ -22,7 +22,9 @@ Dictionary words stand for words and phrases. OrjanLax345 collected 90 of them b
 Two values have two wordings. KETTLEPINS is "Minister at" in a gloss of the time on the telegram of 3 February 1890; here "Minister at United States" is divided between it and ANACLASTIC. HEARTIEST is "instructed" in 1888 and "received instructions" here.
 
 ## Transcription doubts
-None: the two copies agree. On the form FIELDWORKS is written as two words (field works); the charge of 27 words needs one.
+- none: the two copies agree.
+
+On the form FIELDWORKS is written as two words (field works); the charge of 27 words needs one.
 
 ## Who read it before
 The addressee's office, and the Sessional Paper printed in 1891. The catalogue check of 8 December 2026 did not have the printed text.

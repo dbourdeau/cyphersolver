@@ -137,15 +137,17 @@ The C2 miss does not rule the key out for 1673: the score is far above every con
 
 ## Escalation
 
-- Siblings with a translation of the time, all now used: 9 May 1674 (Mss/2409 f. 113, held-out C4, then training); 27 Mar and
+- [x] siblings: letters with a translation of the time, all now used: 9 May 1674 (Mss/2409 f. 113, held-out C4, then training); 27 Mar and
   10 Apr 1675 (Mss/2414 ff. 135-138 and 181-184, held-out C5-C7, then training); 17 Jun 1676 (Mss/2411 no. 21, held-out C9, then
   training); 30 Jan, 11 Mar, 1 Jul and 15 Jul 1676 (Mss/2411 nos. 36, 53; Mss/2413 no. 18; Mss/2412 no. 24; training for key v8,
   transcribed 21-22 Dec); 10 Mar 1677 (Mss/2414 no. 160, held-out C11). Then (22 Dec) 26 Feb and 29 Jul 1676 (Mss/2411 no. 2, Mss/2412 no. 88; training for key v9) and 13 Jan 1677 (Mss/2414
   no. 210, held-out C12). Looked at, no code added: Mss/2414 no. 37 (in clear), no. 79 (3 Jul 1675) and Mss/2411 no. 18 (8 Sep
   1676; its cipher groups are inked over).
-- The 1673 question: done 6 Dec (`reading/compare_1673_1675.md`); same key.
-- Known keys and print: none found (lead 2253 prior-art search, 6 Nov 2026; web searches of 21 Dec by the checker).
-- Retry: done, with keys v3, v5, v7, v8 and v9.
+- [x] clear-pages: every item the Inventario lists as translated for this writer was looked at (22 Dec, `key_build/v9/inventario_translated.tsv`); none belongs to the thirteen bare letters.
+- [x] key-rebuild: keys v1 to v9, each extended by translated letters and tested on one it was not built from. The 1673 question: done 6 Dec (`reading/compare_1673_1675.md`); same key.
+- [x] known-keys: none found; the two Monterrey keys do not fit.
+- [x] print: none found (lead 2253 prior-art search, 6 Nov 2026; web searches of 21 Dec by the checker).
+- [x] retry: done, with keys v3, v5, v7, v8 and v9.
 
 ## Follow-up of 20 Dec 2026: sources located, no new count
 
@@ -292,15 +294,14 @@ Eighth Villahermosa round; lead agent Claude Opus 5.5, one blind helper (reader 
 ## Remaining gaps
 
 701 holes in the 5,728 counted words. Outside blockers only:
-- **Codes whose value no passage of the time fixes** (open-codes): codes not in key v9 (82, 101, ec, 29, 92, con, sou, i, 62, cin, #vbar, #ploop) and codes with two uses the key cannot separate (`uy`
+- codes whose value no passage of the time fixes - blocker: open-codes; codes not in key v9 (82, 101, ec, 29, 92, con, sou, i, 62, cin, #vbar, #ploop) and codes with two uses the key cannot separate (`uy`
   por/lla, `tres` Conde/Consejo, `25` m/ta). Every translated Constable item in Inventario VII has now been looked at (all items with "tradu" listed with "El mismo" resolved,
   22 Dec; `key_build/v9/inventario_translated.tsv`): all are in key v9 except three fragments, looked at on 22 Dec: Mss/2414 no. 37
   (13 Mar 1675) is entirely in clear, with no cipher group; no. 79 (3 Jul 1675) has 101 groups, all with key v9 values and none of the
   missing codes; Mss/2411 no. 18 (8 Sep 1676) has its groups inked over at the time, illegible (`verification/C13_RESULT.md`). What would
   settle them: a decipherment of the time of the bare letters, or a key sheet; none is listed. Untranslated passages cannot help.
-- **39 places where the two blind readers name a sign differently and the image does not settle it at this resolution**
-  (needs a sharper image or the volume).
-- **Groups cut in the gutter or lost**, on ff. 305r, 306r, 307r, 79r and 79 places in the nine bare letters of Mss/2409-2414
+- 39 places where the two blind readers name a sign differently and the image does not settle it at this resolution - blocker: needs-physical-access; a sharper image or the volume.
+- groups cut in the gutter or lost - blocker: needs-physical-access; on ff. 305r, 306r, 307r, 79r and 79 places in the nine bare letters of Mss/2409-2414
   (needs-physical-access: a gutter-safe image or the volume), and three lines of Mss/2410 no. 40
   (f. 124r, lines 13-15) inked over at the time.
 
@@ -347,13 +348,17 @@ Integrated from PR #1218 (Andrew Beling), after PR #1217, by Claude (AI agent) f
 
 ## Transcription doubts
 
-- 26 Feb 1676 (key v9 training, Mss/2411 no. 2), image 12 L line 17, group 10: `in` or `en`; one reader; the image does not settle it (training only, no effect on the count).
-- 13 Jan 1677 (C12) and the 26 Feb and 29 Jul 1676 training letters were read by one reader (the lead); an independent blind check of 82 of their groups found none wrong and one unsettled.
-- f. 119r (C3): `ax` / `ox`: reader C wrote `ox`, reader D `ax?` in four places; at this resolution the first letter is not decided; named `ax` as in C2 (checked: image). Line 5 "37 6" / "376" and line 12's closing signs (#dbar, #abar, #cbar, a flourish) as reader C read them (checked: image, undecided).
+- 26 Feb 1676 (key v9 training, Mss/2411 no. 2), image 12 L line 17, group 10 - read: `in` or `en`, open; checked: image, decode; key v9 gives ri for one and re for the other; one reader; the image does not settle it (training only, no effect on the count).
 
-- Reader A writes marks above i-groups (`ip^`, `id^`); the C2 settler found them to be the ordinary i-dot. Marks above are dropped throughout.
-- `or` / `er`: the readers often differ; in training the lead agent read `or` on the image in four places.
-- The barred c (€-like) is `#cbar` in reader A's names and `e` in reader B's; unified to `#cbar` where they align.
+13 Jan 1677 (C12) and the 26 Feb and 29 Jul 1676 training letters were read by one reader (the lead); an independent blind check of 82 of their groups found none wrong and one unsettled.
+- f. 119r (C3), `ax` / `ox` - read: `ax`; checked: image, decode, transcription; key v9 has `ax` (lo) and no `ox`; reader C wrote `ox`, reader D `ax?` in four places; at this resolution the first letter is not decided; named `ax` as in C2 (checked: image). Line 5 "37 6" / "376" and line 12's closing signs (#dbar, #abar, #cbar, a flourish) as reader C read them (checked: image, undecided).
+
+Naming rules:
+
+- marks above i-groups - read: the ordinary i-dot, dropped; checked: image, decode; key v9 has values for `ip` and `id` and no marked form; reader A writes marks above i-groups (`ip^`, `id^`); the C2 settler found them to be the ordinary i-dot. Marks above are dropped throughout.
+- `or` / `er` - read: `or` in the four training places looked at; checked: image, decode; key v9 has both, `or` lo and `er` le; the readers often differ; in training the lead agent read `or` on the image in four places.
+
+The barred c (€-like) is `#cbar` in reader A's names and `e` in reader B's; unified to `#cbar` where they align.
 
 ## Checks
 

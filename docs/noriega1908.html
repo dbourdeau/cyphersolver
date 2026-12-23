@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zen&oacute;n Noriega to General de la Vega: two cipher telegrams from La Ascensi&oacute;n, 10 July 1908</title>
+<meta name="description" content="Two telegrams of Zen&oacute;n Noriega from La Ascensi&oacute;n, Chihuahua, to General Jos&eacute; Mar&iacute;a de la Vega, 10 July 1908, in the days after the raid on Palomas. Key recovered from the ciphertext alone; 25 of 28 words sure.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">72-68-83-91-77-11-71-66-74-85<br>Boca Grande<br>tens 7, 8, 9: a to j &middot; 4, 5, 6: l to q &middot; 1, 2, 3: r to z</div>
+  <p class="kicker">La Ascensi&oacute;n &rarr; General de la Vega &middot; table of letters by tens and units &middot; 10 July 1908 &middot; key recovered from the ciphertext alone</p>
+  <h1>Zen&oacute;n Noriega to General de la Vega, 10 July 1908</h1>
+  <p class="sub">After the raid on Palomas: a party goes out to look for tracks, and twenty-seven horses are too thin to march.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from the ciphertext alone &middot; 25 of 28 words sure</span></p>
+<dl>
+  <dt>The telegrams</dt><dd>Zen&oacute;n Noriega, La Ascensi&oacute;n, Chihuahua, to General Jos&eacute; Mar&iacute;a de la Vega, 10 July 1908. Two telegrams in Spanish, clear words and numbers mixed: 121 and 46 numbers.</dd>
+  <dt>Where</dt><dd>Archive of the Secretar&iacute;a de la Defensa Nacional, Mexico City, Operaciones Militares, XI/481.4/14710, pp. 80&ndash;82 of the <a href="https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_14710.pdf#page=80" rel="noopener">scanned PDF</a>. Catalogue 11493; no DECODE record was found.</dd>
+  <dt>The cipher</dt><dd>Two figures for one letter: the tens figure picks a row of the alphabet, the unit the letter in it. Three tens figures serve each row.</dd>
+  <dt>How the key was found</dt><dd>From place names between clear words: &ldquo;procedente &hellip;, pasando por &hellip;&rdquo; fits <i>Palomas</i> and <i>Boca Grande</i>.</dd>
+  <dt>What it says</dt><dd>The municipal head goes out with twenty-five men to look for tracks. Noriega leaves for Corralitos, and reports that he has 27 lean horses that cannot march.</dd>
+  <dt>Still open</dt><dd>Three words with a wrong number on the form.</dd>
+  <dt>Credit</dt><dd>Transcription, key, reading, translation and test: Brice Dudout, with Claude Opus 5.6 agents (<a href="https://github.com/dbourdeau/cyphersolver/pull/3204" rel="noopener">pull request #3204</a>).</dd>
+</dl>
+</div>
+
+<h2 id="telegrams"><span class="num">01</span> The telegrams</h2>
+<p>At the turn of June and July 1908 rebels raided Palomas on the United States border. These telegrams belong to the operations that followed. The Ministry of War&rsquo;s own telegrams of those weeks, in the same folder and in another cipher, have <a href="gonzalezcosio1908.html">their own page</a>.</p>
+<p>The scan is linked and not shown, since its terms of reuse were not checked. An AI reviewer compared p. 80 with the transcription, not pp. 81&ndash;82.</p>
+
+<h2 id="reading"><span class="num">02</span> What they say</h2>
+<figure class="creveal" data-src="reveal/noriega1908.json"></figure>
+<p>Cipher in double brackets; words in braces are restored by the sense.</p>
+<blockquote lang="es" translate="no"><p>No. 1: Enterado mensaje cifrado de ayer. Desde luego sale &#10214;{jefe} municipal con instrucciones buscar huellas lleva&#10215; veinticinco &#10214;hombres&#10215;. Dicho &#10214;jefe conoce perfectamente {terreno}&#10215;. Anoche lleg&oacute; procedente &#10214;Palomas&#10215; pasando por &#10214;Boca Grande&#10215; y &#10214;espia&#10215; lo acompa&ntilde;a &#10214;gente&#10215; para &#10214;correos rapidos&#10215; caso necesario.</p>
+<p>No. 2: Urgente. Enterado mensaje de hoy. Salgo luego para &#10214;Corralitos&#10215;. Manifiesto a Ud tengo 27 caballos &#10214;flacos que no pueden caminar&#10215;, &#10214;se {cansan} luego&#10215;.</p></blockquote>
+<blockquote><p>No. 1: I have noted your cipher message of yesterday. The municipal head leaves at once, with instructions to look for tracks; he takes twenty-five men. The said head knows the ground perfectly. He arrived last night from Palomas by way of Boca Grande, and a scout goes with him; people for fast couriers in case of need.</p>
+<p>No. 2: Urgent. I have noted your message of today. I leave at once for Corralitos. I report to you that I have 27 lean horses that cannot march; they tire at once.</p></blockquote>
+<p>The end of no. 1 has no punctuation, and how its last words hang together is uncertain.</p>
+
+<h2 id="key"><span class="num">03</span> How the key was found</h2>
+<p>In no. 1 <i>Palomas</i> after <i>procedente</i> and <i>Boca Grande</i> after <i>pasando por</i> both need 71 = a. With them <i>hombres</i> fits after <i>veinticinco</i>. A computer search with these values fixed found the rest, and the values fell into a regular table, which had not been assumed.</p>
+<p>No. 2 was the test. With the key frozen, 8 of its 9 words come out whole, and no shuffled key among 2,000 comes near its score. The first word, <i>Corralitos</i>, had been seen to fit before the key was frozen; the key was not changed after that.</p>
+<p>The same kind of table opened the telegrams of <a href="enriquez1879.html">General Enr&iacute;quez of 1879</a>.</p>
+
+<h2 id="open"><span class="num">04</span> What is open</h2>
+<p>In <i>jefe</i>, <i>terreno</i> and <i>cansan</i> a number on the form does not give the letter. They are not counted: 17 of 19 words are sure in no. 1 and 8 of 9 in no. 2, together 25 of 28 (89.3 per cent).</p>
+<p>Two AI readers of the same model transcribed the text, so they may share errors. No person has checked it. The review of the pull request was made by an AI agent, not a person.</p>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>SEDENA, Archivo Hist&oacute;rico, Operaciones Militares, XI/481.4/14710, PDF pp. 80&ndash;82: <a href="https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_14710.pdf#page=80" rel="noopener">Mem&oacute;rica M&eacute;xico</a>.</li>
+<li>Transcription, key, readings and test: Brice Dudout, with Claude Opus 5.6 agents, <a href="https://github.com/dbourdeau/cyphersolver/pull/3204" rel="noopener">pull request #3204</a>.</li>
+</ul>
+<p class="muted">The transcription, the key, the readings and the test are in <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/noriega1908">targets/noriega1908</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

@@ -1,6 +1,10 @@
 # monterrey1675: the Count of Monterrey to the Duke of Villahermosa, Madrid 1675 (BNE Mss/2408, Mss/2410 and Mss/2414, lead 3982)
 
-Status (22 Dec 2026): **read in part; not at the 95% bar.** Letters read by the key alone (one definition for the three Villahermosa targets, 22 Dec 2026): the three bare letters judged word by word against key v5 (passed M10) by scripts/judge.py, whichever way the count moved: 629 strict words of 809 (0.778): 14 Aug 232/308, 3 Jul 210/255, 17 Jul 187/246 (scripts/count_keyv5.py). The count was made stricter on 22 Dec 2026: every group of a judged line now belongs to a word, so a word whose group was dropped at a line edge is a hole (636 of 810 before; see `## Checks`). Shown separately and not in the share: 11 Sep and 9 Oct 1675 read from the copies of the time, 474 of 479 words resting on those copies. Earlier figures: 639/810 by hand (21 Dec; 14 Aug kept on key v4 under a one-sided rule) and 1,113/1,289 mixing the copies in. The status paragraphs below are as written at the time.
+Status: in progress. Next step: the start of the letter of 8 May 1675, Mss/2408 f. 139r, seen by two readers on 6 Dec 2026 but not aligned or read;
+nothing outside stops it. Until it is done the target is not finished: no results record and no result claimed on the site
+(docs/condestable1675.html says only that these letters are still being worked on).
+
+Count of 22 Dec 2026: **read in part; not at the 95% bar.** Letters read by the key alone (one definition for the three Villahermosa targets, 22 Dec 2026): the three bare letters judged word by word against key v5 (passed M10) by scripts/judge.py, whichever way the count moved: 629 strict words of 809 (0.778): 14 Aug 232/308, 3 Jul 210/255, 17 Jul 187/246 (scripts/count_keyv5.py). The count was made stricter on 22 Dec 2026: every group of a judged line now belongs to a word, so a word whose group was dropped at a line edge is a hole (636 of 810 before; see `## Checks`). Shown separately and not in the share: 11 Sep and 9 Oct 1675 read from the copies of the time, 474 of 479 words resting on those copies. Earlier figures: 639/810 by hand (21 Dec; 14 Aug kept on key v4 under a one-sided rule) and 1,113/1,289 mixing the copies in. The status paragraphs below are as written at the time.
 
 Status: in progress. Read in part: the key was recovered from the translations of the time in the same volumes ("key recovered based on adjacent plaintext") and passed two frozen held-out tests on letters it was not built from. One letter with no translation, 14 Aug 1675, was read with it in draft: 214 of 340 words read strictly (0.629), counting every emended, supplied or disputed word and every unread stretch as a hole.
 
@@ -153,12 +157,12 @@ M1-M4 are below the README example's 0.85; M10 is above it.
 
 ## Escalation
 
-- Siblings: lead 3982's marginal clear of 8 May 1675 (Mss/2408 f. 139v) used as held-out M3/M4 (6 Dec). The volumes hold more translated Monterrey letters (Mss/2410 no. 73 was used as M2; Mss/2411-2414 hold others, by the Inventario). Later done: 31 Jul 1675 (M5/M6), 10 Apr 1675 (key v5) and 23 Oct 1675 (M9/M10) aligned or tested (20-21 Dec); the 1676-1677 Monterrey letters checked so far use an all-number cipher, a different system. The start of the 8 May letter, f. 139r, seen by two readers on 6 Dec, not aligned.
-- Clear pages: the 14 Aug letter has none on the pages held.
-- Known keys: none found; the 1674 Monterrey key does not fit (40-47% of groups outside it).
-- Print: no edition of this correspondence found (lead 2253 prior-art search, 6 Nov 2026; not repeated).
-- Key rebuild: key v2 from two letters, then keys v3-v5 (6-20 Dec), each tested on a further translated letter (M3-M10); key v5 is counted.
-- Retry: the bare letters of 11 Sep and 9 Oct 1675 read with key v2 (6 Dec). Key v3 now exists (frozen 6 Dec); with it 640 of the 14 Aug letter's 671 groups have a value (key v2: 621), 614 of 652 for 11 Sep (601) and 458 of 494 for 9 Oct (443). Later: 11 Sep and 9 Oct read from the copies of the time; 14 Aug, 3 Jul and 17 Jul judged against key v5 (22 Dec).
+- [x] siblings: lead 3982's marginal clear of 8 May 1675 (Mss/2408 f. 139v) used as held-out M3/M4 (6 Dec). The volumes hold more translated Monterrey letters (Mss/2410 no. 73 was used as M2; Mss/2411-2414 hold others, by the Inventario). Later done: 31 Jul 1675 (M5/M6), 10 Apr 1675 (key v5) and 23 Oct 1675 (M9/M10) aligned or tested (20-21 Dec); the 1676-1677 Monterrey letters checked so far use an all-number cipher, a different system. The start of the 8 May letter, f. 139r, seen by two readers on 6 Dec, not aligned.
+- [x] clear-pages: the 14 Aug letter has none on the pages held.
+- [x] known-keys: none found; the 1674 Monterrey key does not fit (40-47% of groups outside it).
+- [x] print: no edition of this correspondence found (lead 2253 prior-art search, 6 Nov 2026; not repeated).
+- [x] key-rebuild: key v2 from two letters, then keys v3-v5 (6-20 Dec), each tested on a further translated letter (M3-M10); key v5 is counted.
+- [x] retry: the bare letters of 11 Sep and 9 Oct 1675 read with key v2 (6 Dec). Key v3 now exists (frozen 6 Dec); with it 640 of the 14 Aug letter's 671 groups have a value (key v2: 621), 614 of 652 for 11 Sep (601) and 458 of 494 for 9 Oct (443). Later: 11 Sep and 9 Oct read from the copies of the time; 14 Aug, 3 Jul and 17 Jul judged against key v5 (22 Dec).
 
 ## Follow-up of 21 Dec 2026: fresh third calls on reader disputes
 
@@ -173,11 +177,11 @@ Mss/2411 (images 170-171, 473-474) and Mss/2412 (images 346-350) are in an all-n
 
 ## Remaining gaps
 
-- 14 Aug 1675: 76 holes in 308 words; 3 Jul 45 holes in 255; 17 Jul 59 holes in 246 (all with key v5, scripts/count_keyv5.py; open-codes). No clear is listed in the Inventario. Codes not in the keys, codes for long words capped at four letters, eleven 14 Aug reader disputes that a third blind call did not settle (two would need a fourth reader), gutter losses and the signature's show-through. What would close them: another letter of Monterrey's 1675 system with a decipherment of the time; the 1676-1677 Monterrey letters checked so far use an all-number cipher (needs-new-source).
-- Mahudes, 4 Dec 1675 (Mss/2410 no. 12): cipher cancelled by over-writing at the time (illegible; a multispectral image).
-- Three words of the 11 Sep copy and the disputed word of the 9 Oct copy, lost in the binding where the cipher's own groups are lost in the gutter of f. 127v (needs-physical-access).
-- The cancelled cipher blocks of 20 Nov 1675 and 31 Jul 1675 (illegible).
-- The start of the 8 May letter, f. 139r: seen by two readers on 6 Dec (dateline and appointment); not aligned.
+- 14 Aug 1675: 76 holes in 308 words; 3 Jul 45 holes in 255; 17 Jul 59 holes in 246 - blocker: open-codes; all with key v5, scripts/count_keyv5.py. No clear is listed in the Inventario. Codes not in the keys, codes for long words capped at four letters, eleven 14 Aug reader disputes that a third blind call did not settle (two would need a fourth reader), gutter losses and the signature's show-through. What would close them: another letter of Monterrey's 1675 system with a decipherment of the time; the 1676-1677 Monterrey letters checked so far use an all-number cipher (needs-new-source).
+- Mahudes, 4 Dec 1675 (Mss/2410 no. 12): cipher cancelled by over-writing at the time - blocker: illegible; a multispectral image might show it.
+- three words of the 11 Sep copy and the disputed word of the 9 Oct copy - blocker: needs-physical-access; lost in the binding where the cipher's own groups are lost in the gutter of f. 127v.
+- the cancelled cipher blocks of 20 Nov 1675 and 31 Jul 1675 - blocker: illegible.
+- The start of the 8 May letter, f. 139r: seen by two readers on 6 Dec (dateline and appointment); not aligned - blocker: not-attempted; the next step.
 
 ## Maintainer review, round 5 (3 Dec 2026, PR #1217)
 Integrated from PR #1217 (Andrew Beling) by Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5):
@@ -197,13 +201,13 @@ Integrated from PR #1217 (Andrew Beling) by Claude (AI agent) for Daniel Bourdea
 
 ## Transcription doubts
 
-- f. 139v (M3/M4): the struck `St ga` opening line 1 (reader D: a barred S or z); line-end `e` (l1) and `à` (l7, reader D `#caret 1`) seen by reader C only; l23 `so` / `10`, l24 `17` / `12`, `19 #endsign` / `12? #pflourish` (checked: image, undecided; pivot C).
+- f. 139v (M3/M4), seven places - read: as reader C, the pivot; checked: image, decode, transcription; key v5 gives different values for the two forms of l23 (mo, b) and l24 (r, f) and does not settle them by itself; the struck `St ga` opening line 1 (reader D: a barred S or z); line-end `e` (l1) and `à` (l7, reader D `#caret 1`) seen by reader C only; l23 `so` / `10`, l24 `17` / `12`, `19 #endsign` / `12? #pflourish` (checked: image, undecided; pivot C).
 
-- 11 Sep and 9 Oct 1675: the writer's t and 8 look alike (`to` / `80`, `te` / `8e`); readers C and D differ at 233R l15 and 234L l21 and in the reading two groups settled as 80 read as `to` (= on) by sense (128L l17, l22), marked as emendations; key v3 gives 80 the value on (checked: image, decode). 50 / so and 20 / 90 as in the earlier letters. 127R l25 `ro` / `70` and 233R l21 `90` / `go` are undecided on the image; the reading follows reader D (`70` al, `go` cho) by sense, marked.
+- 11 Sep and 9 Oct 1675, t and 8 - read: by shape, two by sense and marked; checked: image, decode, transcription; key v5 gives `to` and 80 the same value (on), so that pair changes nothing; the writer's t and 8 look alike (`to` / `80`, `te` / `8e`); readers C and D differ at 233R l15 and 234L l21 and in the reading two groups settled as 80 read as `to` (= on) by sense (128L l17, l22), marked as emendations; key v3 gives 80 the value on (checked: image, decode). 50 / so and 20 / 90 as in the earlier letters. 127R l25 `ro` / `70` and 233R l21 `90` / `go` are undecided on the image; the reading follows reader D (`70` al, `go` cho) by sense, marked.
 
-- Monterrey's 5 and s look alike before o (50 / so); the image settler told them apart by shape in M2 (12 to reader A, 9 to reader B); in the training letter they stand as reader A read them.
-- 12 / 13 and 2 / 3 in this hand are often not decided at this image resolution.
-- Groups lost in the gutter of f. 149v and f. 239v-240v are marked `??`.
+- 5 and s before o (50 / so) - read: by shape; checked: image, decode, transcription; key v5 gives ra for 50 and mo for `so`; the two look alike; the image settler told them apart by shape in M2 (12 to reader A, 9 to reader B); in the training letter they stand as reader A read them.
+- 12 / 13 and 2 / 3 - read: as transcribed; checked: image, decode; key v5 gives f and e, m and n, so a wrong choice shows as a departure and counts as a hole; in this hand they are often not decided at this image resolution.
+- groups lost in the gutter of f. 149v and f. 239v-240v - read: none, lost; checked: image, decode; no group, so no value; they are marked `??`.
 
 ## Checks
 

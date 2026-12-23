@@ -382,24 +382,23 @@
    "kind": "verification",
    "what": "Review round 21 (PR #3011, AI agent review): replay rerun (469 of 482 words, 97.3%); glosses and figures sampled on five full-size scans, all as given; 72 = bå found glossed on 00131R L02 (262.45.136.72.85 = pläga både) and added to glossed_attestations_v4.tsv, so 26 of the 40 codes are attested and 14 remain unglossed (247 glossed codes). No key value or reading changed.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-22", "kind": "transcription", "what": "At the write-up (AI agent for the maintainers, not the contributor): a cipher passage of catalogue 5891 that had been left out was found on 00173L, two lines of 32 groups about ten lines above the known one. The unchanged key v4 gives 12 of 12 words, every code with a direct gloss: så myckit mer confirmerar at de hafva någon desein på dhenne sidan. Total now 481 of 494. The pages of the other five letters were looked over for further passages; none found.", "result": "worked"},
+  {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1466 tokens, 225 types, sv-modern order 4: reading -2.808 per letter; random keys -5.211 (z 11.1); key annealed onto shuffled ciphertext best -3.117 (mean -3.161, z 15.3); annealer on the real text -3.035. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-22", "model": "sv-modern", "file": "validation.tsv", "tokens": 1466, "types": 225, "tokens_per_type": 6.52, "score": -2.808, "nulls": {"random keys": {"n": 200, "mean": -5.211, "sd": 0.217, "max": -4.683, "z": 11.1, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.161, "sd": 0.023, "max": -3.117, "z": 15.3, "p": 0.1429}}, "power": -3.035, "verdict": "pass", "notes": "claimed per-occurrence score -2.808; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.035"}, 
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Syllabary rebuilt from the chancery's interlinear decipherments of 27 System 3 leaves in the same volume (10 original plus 17 added on 21 Dec 2026; 247 directly glossed codes, 14 remaining unglossed non-numeral codes filled by alphabetical position, 1 literal numeral 6), checked by a frozen one-shot held-out test on 00153L + 00161R-00162L (z +12.71, 0/200 controls, lex 0.3387 vs bar 0.35 -> NOT VALIDATED), and replayed across all six bare letters (469/482 = 97.3%; five letters 96.3%-100.0%, #5973 49/52 = 94.2%).",
+  "method_basis": "Syllabary rebuilt from the chancery's interlinear decipherments of 27 System 3 leaves in the same volume (10 original plus 17 added on 21 Dec 2026; 247 directly glossed codes, 14 remaining unglossed non-numeral codes filled by alphabetical position, 1 literal numeral 6), checked by a frozen one-shot held-out test on 00153L + 00161R-00162L (z +12.71, 0/200 controls, lex 0.3387 vs bar 0.35 -> NOT VALIDATED), and replayed across all six bare letters (481/494 = 97.4%; five letters 96.3%-100.0%, #5973 49/52 = 94.2%).",
   "first_break": true,
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "verification": [
-   "contemporary decipherment",
-   "matched control"
-  ],
+  "verification": ["contemporary decipherment", "matched control", "statistical test"],
   "provenance": "contributed",
-  "fraction_read": 0.973,
+  "fraction_read": 0.974,
   "key_file": "key_sperling1679_v4.tsv",
   "credits": [
    {
@@ -489,13 +488,13 @@
     "decryption": "texts/decryption_5891.txt",
     "reading": "texts/reading_5891.md",
     "translation": "texts/translation_5891.md",
-    "reading_review": {"grade": "B", "by": "PR review of #3067 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the Swedish as sentences against the replayed key output and the English: it construes, with the holes and corrected slips marked. 11 of 11 cipher words. The figures were sampled on the scans in the review of PR #3011, not again here."},
+    "reading_review": {"grade": "B", "by": "PR review of #3067 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the Swedish as sentences against the replayed key output and the English: it construes, with the holes and corrected slips marked. 11 of 11 cipher words in the part then transcribed (23 with the passage added at the write-up, which this review did not see). The figures were sampled on the scans in the review of PR #3011, not again here."},
     "language": "sv",
     "state": "read",
     "read_share": 1.0,
-    "cipher_words": 11,
+    "cipher_words": 23,
     "holes": 0,
-    "summary": "Reports expecting his emissary back from Lübeck with the present wind."
+    "summary": "Says that some news confirms all the more that the Danes have a design on this side, and expects his emissary back from Lübeck with the present wind."
    },
    {
     "doc": "catalogue_5973",

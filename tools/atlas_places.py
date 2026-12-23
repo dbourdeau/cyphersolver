@@ -15,6 +15,17 @@ ATLAS = ROOT / 'docs' / 'atlas.json'
 
 # places added with the 25 Oct 2026 backfill (lat, lon); names are what the atlas shows
 NEW_PLACES = {
+    'Torgau': [51.56, 13.006],  # saxonyoran1561
+    'Kusel': [49.539, 7.404],  # rech1913
+    'Breda': [51.589, 4.776],  # oransaxony1561oct
+    'La Ascensión': [31.093, -107.996],  # noriega1908
+    'Epernay': [49.04, 3.96],  # mazfouquet1652
+    'Ottawa': [45.421, -75.697],  # knutsford1890
+    'Sicily': [37.5, 14.0],  # ibarra1592
+    'Cuernavaca': [18.924, -99.222],  # diaz1901
+    'Monroe, New York': [41.331, -74.187],  # breen1907
+    'Veracruz': [19.19, -96.134],  # aguilar1915
+    'Jalapa': [19.541, -96.927],  # aguilar1915
     'Marienbad': [49.965, 12.701],  # scherer1905: telegram of 1905
     'Maastricht': [50.849, 5.688],  # crommon1672: the States' deputies at Maastricht, 27 June 1672
     'Majorca': [39.570, 2.650],  # nucheze1662: Nuchèze off Majorca, April 1662

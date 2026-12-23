@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>General Barrag&aacute;n to General Maycotte: a cipher telegram on Obreg&oacute;n&rsquo;s flight, 15 April 1920</title>
+<meta name="description" content="Telegram of General Juan Barrag&aacute;n, Mexico City, to General Fortunato Maycotte, 15 April 1920, on the flight of &Aacute;lvaro Obreg&oacute;n. Key recovered from the ciphertext alone by two solvers; 58 of 72 words sure.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">44-39-01-51-18-71 &middot; 40-03-06 &middot; 39-16-42-29-21-59-02<br>tomada por Obreg&oacute;n<br>1 = m &middot; 27 = c &middot; 53 = i &middot; 79 = e</div>
+  <p class="kicker">Mexico City &rarr; General Maycotte &middot; four numbered alphabets &middot; 15 April 1920 &middot; key recovered from the ciphertext alone</p>
+  <h1>General Barrag&aacute;n to General Maycotte, 15 April 1920</h1>
+  <p class="sub">Obreg&oacute;n has fled the capital. Barrag&aacute;n tells the general in his path where Obreg&oacute;n is thought to be going, and with whom. Maycotte went over to Obreg&oacute;n.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from the ciphertext alone &middot; 58 of 72 words sure</span></p>
+<dl>
+  <dt>The telegram</dt><dd>General Juan Barrag&aacute;n, Mexico City, to General Fortunato Maycotte, 15 April 1920, headed <i>clave uno veinte</i>. In Spanish: 372 numbers on three forms.</dd>
+  <dt>Where</dt><dd>FAPECFT, Mexico City, Fondo &Aacute;lvaro Obreg&oacute;n, papers of the 1920 movement, fols. 15&ndash;17; University of New Mexico, <a href="https://econtent.unm.edu/digital/api/collection/fapecft/id/5841/download#page=15" rel="noopener">item 5841, PDF pp. 15&ndash;17</a>. Catalogue 11825; no DECODE record was found.</dd>
+  <dt>The cipher</dt><dd>Two figures for one letter. The numbers 1 to 99 are four runs of the alphabet, starting at 1 = m, 27 = c, 53 = i and 79 = e.</dd>
+  <dt>How the key was found</dt><dd>By a computer search for the four starting letters, on the first two forms. The third form was kept aside and then opened with the key as it stood.</dd>
+  <dt>What it says</dt><dd>Obreg&oacute;n is on his way to Guerrero, where he is thought to count on Colonel Alfredo Mart&iacute;nez; part of General R&oacute;mulo Figueroa&rsquo;s command is committed to him. Take the necessary measures.</dd>
+  <dt>Still open</dt><dd>Fourteen words with a wrong or missing number on the form.</dd>
+  <dt>Credit</dt><dd>Solved twice, independently. Vincent Johansson posted transcription, key and reading first (<a href="https://github.com/dbourdeau/cyphersolver/issues/3179" rel="noopener">issue #3179</a>); Brice Dudout, with Claude Opus 5.6 agents, sent in the version followed here about two and a half hours later (<a href="https://github.com/dbourdeau/cyphersolver/pull/3209" rel="noopener">pull request #3209</a>).</dd>
+</dl>
+</div>
+
+<h2 id="telegram"><span class="num">01</span> The telegram</h2>
+<p>In April 1920 &Aacute;lvaro Obreg&oacute;n fled Mexico City and made for the state of Guerrero. Barrag&aacute;n warned General Maycotte. The general went over to Obreg&oacute;n instead; three telegrams between the two men from the same month are on <a href="maiocotte1920.html">their own page</a>.</p>
+<p>The scans are linked and not shown: the university publishes them under CC BY-NC-ND 4.0. An AI reviewer compared the first of the three forms with the transcription, not the other two.</p>
+
+<h2 id="reading"><span class="num">02</span> What it says</h2>
+<figure class="creveal" data-src="reveal/barragan1920.json"></figure>
+<p>Words in braces are restored by the sense; everything else in double brackets is what the key gives.</p>
+<blockquote lang="es" translate="no"><p>&#10214;Nuevos {informes} tomada por Obregon y demas acompa&ntilde;antes confirman fue para ese estado en donde se {supone} cuenta con el coronel Alfredo {Mart&iacute;nez} {que} tiene sus fuerzas en Coyuca de Catalan para dirijirse despues a {Pungarabato}&#10215;, &#10214;pues parece lo acompa&ntilde;a {tambi&eacute;n} el {Gral} Cipriano {Jaimes}&#10215;. (punto) &#10214;Se dice tambien que otra de las corporaciones del {general} Romulo {Figueroa} {est&aacute;} comprometida con Obregon&#10215;. (punto) &#10214;{Te} comunico {estos} datos para que tomes las {medidas} del caso&#10215;. Le saludo afectuosamente. Gral J. Barrag&aacute;n</p></blockquote>
+<blockquote><p>Fresh reports [of the route] taken by Obreg&oacute;n and his companions confirm that he went to that State, where he is thought to count on Colonel Alfredo Mart&iacute;nez, who has his forces in Coyuca de Catal&aacute;n, and then to go on to Pungarabato, for General Cipriano Jaimes too seems to be with him. It is also said that another of General R&oacute;mulo Figueroa&rsquo;s corps is committed to Obreg&oacute;n. I give you these facts so that you may take the necessary measures. With kind regards, General J. Barrag&aacute;n.</p></blockquote>
+<p>A word seems to be missing near the start; &ldquo;of the route&rdquo; is a guess.</p>
+
+<h2 id="key"><span class="num">03</span> How the key was found</h2>
+<p>If the numbers are four runs of the alphabet, only four starting letters are unknown. Dudout&rsquo;s search tried them for several alphabets and run lengths on the first two forms, scoring each result as Spanish.</p>
+<p>The third form was not used. With the key frozen, 7 of its 8 words came out whole, and no shuffled key among 2,000 came near its score. Johansson worked separately: the two transcriptions agree in all 372 numbers, and the two keys in all 54 values that the text uses.</p>
+<p>The heading, <i>clave uno veinte</i> (&ldquo;key one twenty&rdquo;), may name the key. No link with the starting letters was found.</p>
+
+<h2 id="open"><span class="num">04</span> What is open</h2>
+<p>Fourteen words, in braces above, do not come out whole from the numbers on the form. The sense is clear in each, but they are not counted: 51 of 64 words are sure on the first two forms and 7 of 8 on the third, together 58 of 72 (80.6 per cent). Barrag&aacute;n&rsquo;s draft is not in the file.</p>
+<p>Two AI readers of the same model transcribed the text, so they may share errors. No person has checked it. The review of the pull request was made by an AI agent, not a person.</p>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>Fideicomiso Archivos Plutarco El&iacute;as Calles y Fernando Torreblanca, Fondo &Aacute;lvaro Obreg&oacute;n, papers of the 1920 movement, fols. 15&ndash;17: University of New Mexico Digital Repository, <a href="https://econtent.unm.edu/digital/api/collection/fapecft/id/5841/download#page=15" rel="noopener">item 5841, PDF pp. 15&ndash;17</a>.</li>
+<li>Vincent Johansson, transcription, key and reading, <a href="https://github.com/dbourdeau/cyphersolver/issues/3179" rel="noopener">issue #3179</a> (22 December 2026, 19:42 UTC).</li>
+<li>Brice Dudout, with Claude Opus 5.6 agents, <a href="https://github.com/dbourdeau/cyphersolver/pull/3209" rel="noopener">pull request #3209</a> (22 December 2026, 22:09 UTC).</li>
+</ul>
+<p class="muted">The transcription, the key, the readings and the test are in <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/barragan1920">targets/barragan1920</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

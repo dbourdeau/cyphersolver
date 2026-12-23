@@ -150,23 +150,43 @@
    "kind": "reading",
    "what": "Rebuilt on the MERITOS key (x = r): 73 cipher words, 44 read on the read bar (0.603); 23 holes are an x read as a, 4 misprints, 2 unread. The searched key alone, frozen before the keyword, gives 37; the frozen rule's own count was 60. cuiuctay read as Cutuctay with a correction (u/v), still a hole.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 322 tokens, 23 types, es-golden-age-nospace order 4: reading -2.401 per letter; random keys -5.8 (z 6.1); key annealed onto shuffled ciphertext best -3.27 (mean -3.335, z 18.1); annealer on the real text -2.381. Verdict: pass.", "result": "worked"}
  ],
  "outcome": {
+  "gaps": [
+   {
+    "item": "a printed x where the sense wants a, 23 words",
+    "blocker": "needs-physical-access",
+    "detail": "The print has x for both r and a; the manuscript or another copy would settle it."
+   },
+   {
+    "item": "misprints: p for o (de), u/v (advirtiendo, dicho, Cutuctay), 4 words",
+    "blocker": "needs-physical-access",
+    "detail": "The fault is in the print."
+   },
+   {
+    "item": "rvrqe (Aballe?), 1 word",
+    "blocker": "needs-physical-access",
+    "detail": "The name as printed does not fit the key."
+   },
+   {
+    "item": "a lone s before fuerzas, 1 word",
+    "blocker": "needs-physical-access",
+    "detail": "The manuscript would settle it."
+   }
+  ],"validation": {"date": "2026-12-22", "model": "es-golden-age-nospace", "file": "validation.tsv", "tokens": 322, "types": 23, "tokens_per_type": 14.0, "score": -2.401, "nulls": {"random keys": {"n": 200, "mean": -5.8, "sd": 0.556, "max": -4.575, "z": 6.1, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.335, "sd": 0.052, "max": -3.27, "z": 18.1, "p": 0.1429}}, "power": -2.381, "verdict": "pass", "notes": "claimed per-occurrence score -2.16; polyphony 0.062; 6 unread tokens left out; annealer on the real text from random keys reached -2.381"}, 
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "first_break": true,
+  "first_break": false,
   "method_basis": "Key found from the printed ciphertext alone by annealing with a Spanish model, then recognised as the keyword alphabet MERITOS; no key or plaintext source exists for this letter.",
   "key_evidence": "The key is a keyword alphabet (MERITOS) that generates all 22 occurring values (20 of them found by search before the keyword was seen; 6,345 other Spanish words reach at most 17); the clear postscript's names (Caparrós, Aballe) appear in the cipher; a post hoc split test reproduces 96.8% of runs 3-4 from a key fitted on runs 1-2 (shuffled text at most 43.2%).",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "verification": [
-   "matched control",
-   "key confirms"
-  ],
+  "verification": ["matched control", "key confirms", "statistical test"],
   "fraction_read": 0.603,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
@@ -189,6 +209,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
+    "summary": "Five weeks after his defeat at Junín, Canterac tells Colonel Sánchez that he may go to Santo Tomás, is to pass the word to the others coming from the coast, and will find royalist forces at the bridges of Huacachaca and Cutuctay.",
     "language": "Spanish",
     "state": "read in part",
     "cipher_words": 73,

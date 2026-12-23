@@ -148,9 +148,10 @@
       ],
       "what": "Pre-registered strictly blind holdout test (verification/RESULT_v1.json) of the 29-code training key on unseen T1 (279 groups): lex = 0.4247 vs 200 shuffled controls (best = 0.1544, mean = 0.0492, z = 12.78, 0/200, p = 0.005); below pre-registered bar 0.55 (NOT VALIDATED) due to 4 unattested homophones and proper nouns. Deterministic replay verified with decode.py (361/361 groups).",
       "result": "partial"
-    }
-  ],
-  "outcome": {
+    },
+    {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 361 tokens, 35 types, es-modern order 4: reading -2.462 per letter; random keys -6.281 (z 7.7); key annealed onto shuffled ciphertext best -3.601 (mean -3.713, z 16.6); annealer on the real text -2.733. Verdict: pass.", "result": "worked"}
+   ],
+  "outcome": {"validation": {"date": "2026-12-22", "model": "es-modern", "file": "validation.tsv", "tokens": 361, "types": 35, "tokens_per_type": 10.31, "score": -2.462, "nulls": {"random keys": {"n": 200, "mean": -6.281, "sd": 0.498, "max": -5.227, "z": 7.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.713, "sd": 0.075, "max": -3.601, "z": 16.6, "p": 0.1429}}, "power": -2.733, "verdict": "pass", "notes": "claimed per-occurrence score -2.462; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.733"}, 
     "class": "read in part",
     "key": "partial",
     "method": "key recovered based on plaintext from external sources",
@@ -159,9 +160,7 @@
       "transcription",
       "key recovered"
     ],
-    "verification": [
-      "historical consistency"
-    ],
+    "verification": ["historical consistency", "statistical test"],
     "provenance": "contributed",
     "first_break": true,
     "fraction_read": 0.9834,

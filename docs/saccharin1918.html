@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A saccharin smuggler&rsquo;s cipher letter on a Dresden police teaching board</title>
+<meta name="description" content="An undated letter of a saccharin smuggler in Basel, pasted on a Dresden police teaching board with its key. Deciphered with that key: 99 of 119 words sure. The contents, the key and what is still open.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">Alfn elfblr Irlhnd<br>Mein lieber Freund<br>a &harr; m &middot; o &harr; s &middot; e &harr; l &middot; f &harr; i &middot; h &harr; u</div>
+  <p class="kicker">Basel &rarr; unnamed friend &middot; five pairs of swapped letters &middot; undated &middot; deciphered with a known key</p>
+  <h1>A saccharin smuggler&rsquo;s cipher letter</h1>
+  <p class="sub">A barrel has left Basel, two customs officers found nothing in it, and a man at Ober Rochlitz is said to be under arrest. The Dresden police pasted the letter on a teaching board, with the key below it.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Deciphered with a known key &middot; 99 of 119 words sure</span></p>
+<dl>
+  <dt>The letter</dt><dd>Emil Fellmann, writing from Basel, to a friend he does not name. German, one page, undated.</dd>
+  <dt>Where</dt><dd>Forum Polizeigeschichte Sachsen, Dresden, <a href="https://sachsen.museum-digital.de/object/10501" rel="noopener">inv. 8-9</a>. Catalogue 11877; no DECODE record was found.</dd>
+  <dt>The cipher</dt><dd>Ten letters swapped in pairs. All other letters stand for themselves.</dd>
+  <dt>How the key was found</dt><dd>It is written on the board. The museum notes that the decipherment is missing.</dd>
+  <dt>What it says</dt><dd>A barrel went off on the 4th to the French border. Next time it will hold 100 kilos, 50 of them crystal and 50 tablets.</dd>
+  <dt>Still open</dt><dd>What <i>Korbeziin</i> means; two words under stains; the date.</dd>
+  <dt>Credit</dt><dd>Transcription, reading, translation and test: Brice Dudout, with Claude Opus 5.6 agents (<a href="https://github.com/dbourdeau/cyphersolver/pull/3169" rel="noopener">pull request #3169</a>). The key is on the police board. Andrew Beling deciphered the letter separately, on the same thread.</dd>
+</dl>
+</div>
+
+<h2 id="letter"><span class="num">01</span> The letter and the board</h2>
+<p>The former criminal museum of the Dresden police (1894&ndash;1945) collected objects for teaching. One of its boards carries this letter with the caption &ldquo;Ein in Geheimschrift geschriebener Brief eines S&uuml;&szlig;stoffschmugglers&rdquo;: a letter of a sweetener smuggler, written in cipher. The key is printed below it.</p>
+<p>The museum&rsquo;s image is under reserved rights, so it is linked and not shown. An AI reviewer opened it and compared the greeting, some of the lines and the signature with the transcription.</p>
+
+<h2 id="reading"><span class="num">02</span> What it says</h2>
+<figure class="creveal" data-src="reveal/saccharin1918.json"></figure>
+<p>Words in braces are probable: a letter had to be corrected, a sign is stained, or a name is uncertain.</p>
+<blockquote lang="de" translate="no"><p>Mein {lieber} Freund. Anbei sende ich Ihnen einen Frachtbrief, damit Sie {sehen}, da&szlig; das Fa&szlig; am 4. von Basel nach {Altm&uuml;nsterol} an der franz&ouml;sischen Grenze abgegangen ist. Ich denke, da&szlig; ich den, das Duplikat Frachtbrief von Altm&uuml;nsterol {morgen} {Montag} von dem dortigen {Spediteur} bekomme, und werde Ihnen {denselben} {sofort} {zuschicken}.</p>
+<p>Was ist denn los mit dem [&hellip;] Ober Rochlitz? Derselbe soll verhaftet sein mit seine 2 S&ouml;hne und Tochter, wie {Buttilker} mir gesagt hat, {aber} ich glaube es nicht. Das Fa&szlig; ist sehr gut gemacht, denn es {haben} es 2 {Finanzbeamten} {untersucht} und nichts dabei gefunden hier in Basel. {Sobald} Sie das Fa&szlig; erhalten {haben}, so werde ich dann eines {laden} lassen mit 100 Kilo, 50 {Kristall} und 50 {Tabletten}. Mit bestem Gru&szlig; Emil Fellmann.</p></blockquote>
+<blockquote><p>My dear friend, I enclose a waybill, so that you can see that the barrel left Basel on the 4th for Altm&uuml;nsterol on the French border. I think I shall get the duplicate waybill of Altm&uuml;nsterol tomorrow, Monday, from the forwarding agent there, and I will send it to you at once.</p>
+<p>What is the matter with the [&hellip;] Ober Rochlitz? He is said to have been arrested with his two sons and daughter, as Buttilker told me, but I do not believe it. The barrel is very well made, for two customs officers have examined it here in Basel and found nothing in it. As soon as you have received the barrel, I will have one loaded with 100 kilos, 50 crystal and 50 tablets. With best regards, Emil Fellmann.</p></blockquote>
+
+<h2 id="key"><span class="num">03</span> The key and the check</h2>
+<p>Five pairs change places: a and m, o and s, e and l, f and i, h and u. The writer often forgets a swap or makes one too many. <i>Lieber</i> comes out as &ldquo;leiber&rdquo;, and <i>laden</i> as &ldquo;eaden&rdquo;. Such words are counted as probable, not sure.</p>
+<p>The key fits: 83 of 103 words of three letters or more are in a German word list, 80.6 per cent, where the best of 2,000 shuffled keys reaches 37.9. After corrections on the image the share is 75.5 per cent of 102, because more of the writer&rsquo;s slips are kept.</p>
+<p>A second AI reader, of the same model, transcribed the letter from the image and the key alone. The two gave the same word in 108 of 119 places. Andrew Beling&rsquo;s separate decipherment has the same text, with 89 of 119 words sure.</p>
+
+<h2 id="open">Open avenues</h2>
+<ul>
+<li><b>The date.</b> The letter calls Altm&uuml;nsterol, in Alsace, a place on the French border. That fits the years when Alsace was German, 1871 to 1918. Beling argues for before August 1914. The 1918 in this page&rsquo;s address is an upper limit, not a date.</li>
+<li><b><i>Korbeziin</i>.</b> Both readers saw the same letters, before &ldquo;Ober Rochlitz&rdquo;. Beling suggests a surname, &ldquo;Korbezi&rdquo;, and the word &ldquo;in&rdquo;.</li>
+<li><b>Two stained words</b> need a better image.</li>
+</ul>
+<p>In all, 99 of 119 words are sure (83.2 per cent), 19 are probable and one has no sense. No person has checked the transcription. The review of the pull request was made by an AI agent, not a person.</p>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>Forum Polizeigeschichte Sachsen, Dresden, inv. 8-9: <a href="https://sachsen.museum-digital.de/object/10501" rel="noopener">museum-digital, object 10501</a>.</li>
+<li>Transcription, reading, translation and test: Brice Dudout, with Claude Opus 5.6 agents, <a href="https://github.com/dbourdeau/cyphersolver/pull/3169" rel="noopener">pull request #3169</a>.</li>
+<li>Andrew Beling, separate decipherment, comment on <a href="https://github.com/dbourdeau/cyphersolver/pull/3169" rel="noopener">pull request #3169</a>, December 2026.</li>
+</ul>
+<p class="muted">The transcription, the key, the reading and the script are in <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/saccharin1918">targets/saccharin1918</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>
