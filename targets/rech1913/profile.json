@@ -1,0 +1,396 @@
+{
+ "schema_version": 1,
+ "target": "rech1913",
+ "title": "Six cipher postcards from Luise to the travelling musician Hermann Rech of Etschberg, 1913-1916: key recovered from the ciphertext, 94% of the words read",
+ "documents": [
+  {
+   "id": "card12",
+   "read": "read",
+   "shelfmark": "Burg Lichtenberg (Thallichtenberg), Pfälzer Musikantenland-Museum, inv. 1984-1195, image 12",
+   "date": "postmark 1913",
+   "year": 1913,
+   "country": "Germany",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 271,
+    "unit": "symbols",
+    "measured": false,
+    "file": "card12.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://global.museum-digital.org/object/3162289",
+    "image_quality": "good",
+    "notes": ""
+   }
+  },
+  {
+   "id": "card10",
+   "read": "read",
+   "shelfmark": "Burg Lichtenberg (Thallichtenberg), Pfälzer Musikantenland-Museum, inv. 1984-1195, image 10",
+   "date": "16 Jul 1914",
+   "year": 1914,
+   "country": "Germany",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 459,
+    "unit": "symbols",
+    "measured": false,
+    "file": "card10.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://global.museum-digital.org/object/3162289",
+    "image_quality": "good",
+    "notes": ""
+   }
+  },
+  {
+   "id": "card04",
+   "read": "read in part",
+   "shelfmark": "Burg Lichtenberg (Thallichtenberg), Pfälzer Musikantenland-Museum, inv. 1984-1195, image 04",
+   "date": "13 Jul 1915",
+   "year": 1915,
+   "country": "Germany",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 433,
+    "unit": "symbols",
+    "measured": false,
+    "file": "card04.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://global.museum-digital.org/object/3162289",
+    "image_quality": "good",
+    "notes": ""
+   }
+  },
+  {
+   "id": "card08",
+   "read": "read in part",
+   "shelfmark": "Burg Lichtenberg (Thallichtenberg), Pfälzer Musikantenland-Museum, inv. 1984-1195, image 08",
+   "date": "19 Sep 1915",
+   "year": 1915,
+   "country": "Germany",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 285,
+    "unit": "symbols",
+    "measured": false,
+    "file": "card08.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://global.museum-digital.org/object/3162289",
+    "image_quality": "fair",
+    "notes": ""
+   }
+  },
+  {
+   "id": "card06",
+   "read": "read in part",
+   "shelfmark": "Burg Lichtenberg (Thallichtenberg), Pfälzer Musikantenland-Museum, inv. 1984-1195, image 06",
+   "date": "postmark 1915",
+   "year": 1915,
+   "country": "Germany",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 283,
+    "unit": "symbols",
+    "measured": false,
+    "file": "card06.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://global.museum-digital.org/object/3162289",
+    "image_quality": "fair",
+    "notes": ""
+   }
+  },
+  {
+   "id": "card02",
+   "read": "read",
+   "shelfmark": "Burg Lichtenberg (Thallichtenberg), Pfälzer Musikantenland-Museum, inv. 1984-1195, image 02",
+   "date": "3 Feb 1916",
+   "year": 1916,
+   "country": "Germany",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 198,
+    "unit": "symbols",
+    "measured": false,
+    "file": "card02.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://global.museum-digital.org/object/3162289",
+    "image_quality": "good",
+    "notes": ""
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Simple substitution, one invented sign or figure per letter, words closed by a dot",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 20,
+  "diacritics": {
+   "used": true,
+   "note": "two dots above a sign make the umlaut; a bar above the figure 2 makes u"
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Prior art, 22 Dec 2026: catalogue.json, targets/ and research/ of this repository (main af3a072de33), open pull requests by title and folder, issues by search; Cryptiana (unsolved.htm and the German page, live); Klaus Schmeh's blog, by its search box; one general web search. Not checked: the live DECODE site, and HCPortal (the page did not load for a script).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Brice Dudout chose the fund and set the rules (protocol before measure, held-out part, strict count). AI agents transcribed, decoded and wrote up.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "Card 04 transcribed; card 12 set aside before any reading.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "hypothesis",
+   "what": "First line of card 04 read as 'mein lieber hermann' from its word pattern and the addressee's name; the rest of the alphabet follows from card 04.",
+   "result": "worked",
+   "technique": [
+    "repeat/pattern analysis",
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "prediction",
+   "what": "Frozen key applied to card 12: 0.930 of words in a German list, best of 2,000 shuffled keys 0.158.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "what": "Key applied to cards 02, 06, 08 and 10.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Blind second transcription of the six cards by the same model: 385 of 419 words the same; differences settled on the shape of the signs.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "No key or clear text is known; the salutation of card 04 was guessed from its pattern and the address, and card 12, set aside, confirmed the key.",
+  "key_evidence": "Card 12, set aside before the attack and read once with the frozen key.",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "sender or date identified"
+  ],
+  "fraction_read": 0.941,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "399 of 424 cipher words sure after a blind second reading; probable, destroyed and unread words are holes (the number of words destroyed on card 06 is an estimate, 5)",
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "solution",
+    "date": "2026-12-22",
+    "note": "key, transcriptions, readings and translations of the six cards, with Claude Opus 5.6 agents"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "words under the glue scars of card 06",
+    "blocker": "illegible"
+   },
+   {
+    "item": "probable words of card 08",
+    "blocker": "workable",
+    "detail": "two readers of the same model differ or see only a slip"
+   },
+   {
+    "item": "clear notes in the margins",
+    "blocker": "not-attempted"
+   },
+   {
+    "item": "further cipher card of 8 December 1913, named in the record of diary 1984-1049 (145 images)",
+    "blocker": "not-attempted"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "card12",
+    "label": "Luise to Hermann Rech, postmark 1913",
+    "transcription": "card12.txt",
+    "decryption": "decryption12.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "de",
+    "state": "read",
+    "summary": "Luise thanks Hermann for a card and awaits his promised letter.",
+    "read_share": 0.983,
+    "cipher_words": 60,
+    "holes": 1,
+    "note": "strict count: probable, destroyed and unread words are holes"
+   },
+   {
+    "doc": "card10",
+    "label": "Luise to Hermann Rech, 16 Jul 1914",
+    "transcription": "card10.txt",
+    "decryption": "decryption10.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "de",
+    "state": "read",
+    "summary": "Luise tells Hermann not to worry about what she wrote the day before.",
+    "read_share": 0.98,
+    "cipher_words": 100,
+    "holes": 2,
+    "note": "strict count: probable, destroyed and unread words are holes"
+   },
+   {
+    "doc": "card04",
+    "label": "Luise to Hermann Rech, 13 Jul 1915",
+    "transcription": "card04.txt",
+    "decryption": "decryption04.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "de",
+    "state": "read in part",
+    "summary": "Thanks for a card, travel plans, the promised pictures; she longs to see him.",
+    "read_share": 0.969,
+    "cipher_words": 96,
+    "holes": 3,
+    "note": "strict count: probable, destroyed and unread words are holes"
+   },
+   {
+    "doc": "card08",
+    "label": "Luise to Hermann Rech, 19 Sep 1915",
+    "transcription": "card08.txt",
+    "decryption": "decryption08.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "de",
+    "state": "read in part",
+    "summary": "A card in place of a letter; she would like a photograph of the two of them.",
+    "read_share": 0.948,
+    "cipher_words": 58,
+    "holes": 3,
+    "note": "strict count: probable, destroyed and unread words are holes"
+   },
+   {
+    "doc": "card06",
+    "label": "Luise to Hermann Rech, postmark 1915",
+    "transcription": "card06.txt",
+    "decryption": "decryption06.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "de",
+    "state": "read in part",
+    "summary": "No letter from him this morning; a visit from Miss Ritz.",
+    "read_share": 0.771,
+    "cipher_words": 70,
+    "holes": 16,
+    "note": "strict count: probable, destroyed and unread words are holes"
+   },
+   {
+    "doc": "card02",
+    "label": "Luise to Hermann Rech, 3 Feb 1916",
+    "transcription": "card02.txt",
+    "decryption": "decryption02.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "de",
+    "state": "read",
+    "summary": "She asks for the promised letter by Monday.",
+    "read_share": 1.0,
+    "cipher_words": 40,
+    "holes": 0,
+    "note": "strict count: probable, destroyed and unread words are holes"
+   }
+  ],
+  "key_file": "key.tsv"
+ }
+}
