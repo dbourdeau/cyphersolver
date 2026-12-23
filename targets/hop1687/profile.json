@@ -1,0 +1,189 @@
+{
+ "schema_version": 1,
+ "target": "hop1687",
+ "title": "The States General to Jacob Hop at Berlin, 28 November 1687 (Nationaal Archief 1.01.02 inv. 4026 and 4592): key from the clear text beside the draft",
+ "documents": [
+  {
+   "id": "1687-11-28",
+   "read": "read",
+   "shelfmark": "Nationaal Archief, The Hague, 1.01.02 (Staten-Generaal), inv. 4026, scans 168-169 (draft), and inv. 4592, scan 184 (register copy)",
+   "date": "28 November 1687",
+   "year": 1687,
+   "country": "Netherlands",
+   "route": "States General, The Hague -> Jacob Hop, envoy extraordinary, Berlin",
+   "places": {
+    "from": "The Hague",
+    "to": "Berlin"
+   },
+   "language": "Dutch",
+   "pages": 3,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "The clear text of the ciphered part stands on the right page of scan 169 of inv. 4026, beside the numbers.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 410,
+    "distinct": 92,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief images, 5000 pixels; not in this repository",
+    "image_quality": "good",
+    "notes": "Numbers: one agent, from both copies, knowing the clear text; the copies differ in one number. A second agent copied the register copy blind: 410 of 410 the same. Clear text: a second agent who saw only that page. No person has checked them."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic",
+   "homophonic"
+  ],
+  "summary": "Numbers 25-96 for 24 letters, three per letter, in groups of six; a number from 1 to 24 sets the order of the groups and turns the letters inside them.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-2",
+   "separation": "dots"
+  },
+  "distinct_symbols": 92,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "kept",
+  "notes": "Indicators 1, 2 and 9 do not occur. The alphabet is taken in columns: aeinrw dhmquz cglpty bfkosx."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Clear text beside the numbers, NL-HaNA 1.01.02 inv. 4026 scan 169 right. No key found.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Brice Dudout directed the work. Claude Opus agents found the pages, transcribed them, took the key from the clear text and wrote the files. No person has checked the numbers or the text.",
+  "tools": [
+   "Nationaal Archief images",
+   "verification/check_key.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Rule of the 24 settings taken from the first part of the resolution, matched with its clear text.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "what": "Frozen key on the last 94 letters, held out: 94 of 94 in order as in the clear; best of 1,000 shuffled keys 38. Not blind: the last words had been recognised by eye before the protocol was written.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "410 numbers from the draft and the register copy, which differ in one; clear text read by two agents, the second from that page alone.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "literature search",
+   "what": "Den Tex 1861 gives the background, not this resolution. This repository: nothing. DECODE: no record found under the shelfmarks. Cryptiana, HCPortal and printed resolutions not searched for it.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key taken from the clear text that stands beside the numbers of the draft.",
+  "first_break": false,
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-23",
+    "note": "NL-HaNA 1.01.02 inv. 4026 and 4592, found in our own search of the Nationaal Archief. Not 'with solution': the text was known in clear."
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1687",
+    "note": "The clear text beside the numbers of the draft.",
+    "published": false
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1687",
+    "note": "The same clear text, from which the key was taken.",
+    "published": false
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-23",
+    "note": "Brice Dudout, with Claude Opus agents: transcription, and key taken from the clear text."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Indicators 1, 2 and 9",
+    "blocker": "no-key-material",
+    "detail": "Not used here. Three settings are left over; which belongs to which is not known."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1687-11-28",
+    "transcription": "transcription.tsv",
+    "decryption": "decryption.txt",
+    "contemporary": "clear_text.txt",
+    "reading": "reading/clear_nl.md",
+    "translation": "reading/clear_en.md",
+    "language": "nl",
+    "state": "read",
+    "note": "The clear text was known at the time. decryption.txt is the unedited output of the key.",
+    "summary": "Hop is told to steer matters at the Berlin court, secretly, so that the treaty on the Danish disputes is negotiated at Hamburg under the Elector's mediation."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No solution and no reading is claimed."
+ }
+}
