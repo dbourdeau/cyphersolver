@@ -240,47 +240,13 @@
     "image_quality": "good",
     "notes": "two blind copies by AI agents, differences settled on the image"
    }
-  },
-  {
-   "id": "1937-07_second_code",
-   "read": "read in part",
-   "shelfmark": "Archivo Histórico de Euskadi, Gobierno Vasco, Presidencia, Delegación en Londres (Lizaso), legajo 256-01; Badator images 001_01033_00254-00268",
-   "date": "16-27 July 1937",
-   "year": 1937,
-   "country": "Spain",
-   "route": "Basque Government, Bilbao (from late June Santander) <-> Basque delegation, London",
-   "places": {
-    "from": "Santander",
-    "to": "London"
-   },
-   "language": "Spanish",
-   "pages": 15,
-   "cleartext_in_document": "interspersed",
-   "plaintext": {
-    "location": [
-     "none"
-    ],
-    "source": "No decipherment of the time beside the groups, except a pencil decipherment on T036 and two pencil corrections on T062."
-   },
-   "length": {
-    "tokens": 879,
-    "unit": "code groups",
-    "measured": true,
-    "file": "groups.tsv"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "AHE images on Badator (not reproduced)",
-    "image_quality": "good",
-    "notes": "two blind copies by AI agents, differences settled on the image"
-   }
   }
  ],
  "system": {
   "types": [
    "code"
   ],
-  "summary": "Book code on a Spanish-English pocket dictionary renumbered in ink: five figures = page (3) and entry (2). Grammar sheet \"685\" for persons, tenses, participle, gerund/plural, plural and EUZKADI; groups 2AABB = two letters from the slide strip in the key file (images 00264-00265); groups 1MMNN with MM = NN + 9 = entry NN of a numbered list of names (not in the file); numbers in letters by a reversed table; clear words mixed in. From 16 July 1937 a second book code, \"Clave Triunfo\", on a Spanish-German pocket dictionary of which only the first page was photographed.",
+  "summary": "Book code on a Spanish-English pocket dictionary renumbered in ink: five figures = page (3) and entry (2). Grammar sheet \"685\" for persons, tenses, participle, gerund/plural, plural and EUZKADI; groups 2AABB = two letters from the slide strip in the key file (images 00264-00265); groups 1MMNN with MM = NN + 9 = entry NN of a numbered list of names (not in the file); numbers in letters by a reversed table; clear words mixed in.",
   "symbol_kind": "digits",
   "distinct_symbols": "unknown",
   "diacritics": {
@@ -297,7 +263,8 @@
   },
   "key_order": "alphabetical",
   "word_division": "kept",
-  "notes": "Key: AHE legajo 271-03 (Badator images 001_01059); the July key sheet is on images 00266-00268 of the same legajo."
+  "notes": "Key: AHE legajo 271-03 (Badator images 001_01059).",
+  "sibling_key": "targets/lizaso1937b: fifteen telegrams of the same file, 16-27 July 1937, in a second code (\"Clave Triunfo\") on another dictionary; not used here."
  },
  "conditions": {
   "prior_solution": {
@@ -342,19 +309,19 @@
   {
    "date": "2026-12-22",
    "kind": "verification",
-   "what": "Held-out tests on images 71-274, frozen first: list form 549/593; list values 9 of 10 (Paris missed); 89330 = se 97/98; two-letter table rank 1000/1000; no clear copy found. An independent agent copied 476 groups blind (no difference) and looked up T059 and T062 on the pages.",
+   "what": "Held-out tests on images 71-274, frozen first: list form 549/593 (549/556 without the second-code telegrams, now targets/lizaso1937b); list values 9 of 10 (Paris missed); 89330 = se 97/98; two-letter table rank 1000/1000; no clear copy found. An independent agent copied 476 groups blind (no difference) and looked up T059 and T062 on the pages.",
    "result": "worked"
   },
   {
    "date": "2026-12-22",
    "kind": "reading",
-   "what": "All telegrams outside the July code written out in Spanish and English: 14056 of 14706 groups (95.6%) without context values, 14488 (98.5%) with them; 47 groups corrected by us and not counted.",
+   "what": "All 226 telegrams in the first code written out in Spanish and English: 14056 of 14706 groups (95.6%) without context values (13716, 93.3%, without the 340 tested values either), 14488 (98.5%) with them; 47 groups corrected by us and not counted.",
    "result": "worked"
   },
   {
    "date": "2026-12-22",
    "kind": "access",
-   "what": "The July telegrams use a second dictionary code (\"Clave Triunfo\", a Spanish-German pocket dictionary inked from page 151); only its cover and first page are photographed in the file (legajo 271-03, images 00255-00259). That page is the same setting of type as page 1 of Arthur Enenkel, Diccionario español-alemán y alemán-español (Paris, Garnier, 1891; Google Books hv4aAAAAYAAJ); the clerk skipped numbers when inking the pages (ink 151 = page 1, ink 171 = page 14; irregularly, we infer, as in the first book), the other pages' ink numbers were not photographed, and a group names an entry number without its column. The July telegrams are decoded in part by the key sheet; the dictionary words are not read.",
+   "what": "Fifteen telegrams of 16-27 July 1937 found to use a second dictionary code (\"Clave Triunfo\"); they are a target of their own, targets/lizaso1937b (decoded, not read).",
    "result": "partial"
   },
   {
@@ -368,14 +335,14 @@
   "class": "read in part",
   "key": "not applicable",
   "method": "read with known key",
-  "method_basis": "The code book of the time (AHE 271-03): every dictionary group counted on the page image; values added after the frozen tests are marked tested or context in groups.tsv; context values and our corrections are counted apart (count.py).",
+  "method_basis": "The code book of the time (AHE 271-03): every dictionary group counted on the page image; values added after the frozen tests are marked tested or context in groups.tsv. The main count (95.6%) includes 340 groups whose added value passed a frozen test; without them it is 13716 of 14706 (93.3%). Context values and our corrections are counted apart (count.py).",
   "contribution": [
    "transcription",
    "key extended or corrected"
   ],
   "fraction_read": 0.956,
   "fraction_read_method": "measured",
-  "fraction_read_source": "count.py: 14056 of 14706 code groups outside the July code read without context values; 14488 (98.5%) with them. The July code (391 of 879 groups) is decoded in part by the key sheet; the dictionary words are not read.",
+  "fraction_read_source": "count.py: 14056 of 14706 code groups read without context values; 13716 (93.3%) without the 340 tested values either; 14488 (98.5%) with context values. The fifteen telegrams in the second code are in targets/lizaso1937b and are not counted here.",
   "verification": [
    "independent verification",
    "contemporary decipherment",
@@ -432,11 +399,6 @@
     "label": "Telegrams of July 1937 (43)",
     "method": "read with known key",
     "extent": "partial"
-   },
-   {
-    "label": "Fifteen telegrams of 16-27 July 1937 between Santander and London in the second code (Clave Triunfo): decoded in part by the key sheet; the dictionary words are not read",
-    "method": "read with known key",
-    "extent": "partial"
    }
   ],
   "texts": [
@@ -452,7 +414,7 @@
     "reading": "reading_1937-01.md",
     "translation": "translation_1937-01.md",
     "read_share": 0.985,
-    "summary": "8 telegrams; 337 of 342 code groups read without context values (98.5%), 341 with them (99.7%)."
+    "summary": "8 telegrams; 337 of 342 code groups read without context values (98.5%), 341 with them (99.7%); 332 (97.1%) without the 5 tested values either."
    },
    {
     "doc": "1937-02",
@@ -466,7 +428,7 @@
     "reading": "reading_1937-02.md",
     "translation": "translation_1937-02.md",
     "read_share": 0.945,
-    "summary": "27 telegrams; 1141 of 1207 code groups read without context values (94.5%), 1191 with them (98.7%)."
+    "summary": "27 telegrams; 1141 of 1207 code groups read without context values (94.5%), 1191 with them (98.7%); 1132 (93.8%) without the 9 tested values either."
    },
    {
     "doc": "1937-03",
@@ -480,7 +442,7 @@
     "reading": "reading_1937-03.md",
     "translation": "translation_1937-03.md",
     "read_share": 0.967,
-    "summary": "23 telegrams; 1054 of 1090 code groups read without context values (96.7%), 1075 with them (98.6%)."
+    "summary": "23 telegrams; 1054 of 1090 code groups read without context values (96.7%), 1075 with them (98.6%); 1026 (94.1%) without the 28 tested values either."
    },
    {
     "doc": "1937-04",
@@ -494,7 +456,7 @@
     "reading": "reading_1937-04.md",
     "translation": "translation_1937-04.md",
     "read_share": 0.976,
-    "summary": "10 telegrams; 936 of 959 code groups read without context values (97.6%), 944 with them (98.4%)."
+    "summary": "10 telegrams; 936 of 959 code groups read without context values (97.6%), 944 with them (98.4%); 917 (95.6%) without the 19 tested values either."
    },
    {
     "doc": "1937-05",
@@ -508,7 +470,7 @@
     "reading": "reading_1937-05.md",
     "translation": "translation_1937-05.md",
     "read_share": 0.957,
-    "summary": "36 telegrams; 2068 of 2161 code groups read without context values (95.7%), 2117 with them (98.0%)."
+    "summary": "36 telegrams; 2068 of 2161 code groups read without context values (95.7%), 2117 with them (98.0%); 2014 (93.2%) without the 54 tested values either."
    },
    {
     "doc": "1937-06",
@@ -522,7 +484,7 @@
     "reading": "reading_1937-06.md",
     "translation": "translation_1937-06.md",
     "read_share": 0.958,
-    "summary": "73 telegrams; 5375 of 5612 code groups read without context values (95.8%), 5542 with them (98.8%)."
+    "summary": "73 telegrams; 5375 of 5612 code groups read without context values (95.8%), 5542 with them (98.8%); 5244 (93.4%) without the 131 tested values either."
    },
    {
     "doc": "1937-07",
@@ -536,18 +498,7 @@
     "reading": "reading_1937-07.md",
     "translation": "translation_1937-07.md",
     "read_share": 0.943,
-    "summary": "43 telegrams; 3145 of 3335 code groups read without context values (94.3%), 3278 with them (98.3%)."
-   },
-   {
-    "doc": "1937-07_second_code",
-    "label": "Fifteen telegrams of 16-27 July 1937 between Santander and London in the second code (Clave Triunfo): decoded in part by the key sheet; the dictionary words are not read",
-    "transcription": "transcription_1937-07_second_code.txt",
-    "language": "es",
-    "state": "decoded, not read",
-    "cipher_words": 879,
-    "holes": 488,
-    "decryption": "decryption_1937-07_second_code.txt",
-    "summary": "Decoded in part by the key sheet; the dictionary words are not read: 391 of 879 groups (letters, names, grammar), 375 without the 16 read after our one-figure repair in T227; the book's ink page numbers were not photographed."
+    "summary": "43 telegrams; 3145 of 3335 code groups read without context values (94.3%), 3278 with them (98.3%); 3051 (91.5%) without the 94 tested values either."
    }
   ]
  }
