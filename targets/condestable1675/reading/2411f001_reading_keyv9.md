@@ -8,7 +8,7 @@ Draft reading by an AI agent (Claude Opus 5.5, lead of the eighth Villahermosa r
 No decipherment of the time is known for this letter: every word rests on key v8 (`verification/key_v8.tsv`, passed held-out C11).
 Transcription: blind readers W and X (pivot W); their differences settled under `transcription/bare8/SETTLE_RULE_BARE.md` and its addendum (stamped
 before any decode), on crops, before decoding (`transcription/2411f001_decisions.tsv`); a place the crop did not settle is kept as
-a|b and counts as a hole unless both readings give the same value. Decode: `decryption/2411f001_keyv8.txt`.
+a|b and counts as a hole unless both readings give the same value. Decode: key v8 (its file was removed on 22 Dec 2026; key v9's is `decryption/2411f001_keyv9.txt`).
 
 Conventions as the other key v8 readings: plain words are spelled by key v8 values alone (checked by `scripts/judge.py`);
 «word»[emend: ...] = a word the key does not spell (a hole); [?: ...] = unread (a hole). A word broken at a line end counts

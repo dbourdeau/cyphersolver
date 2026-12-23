@@ -29,6 +29,20 @@ So the open layer is the code vocabulary, a code, not a cipher. Two kinds of led
 - **Received ledgers already decoded** (mssEC 08, 09, 12, 13, 32): the texts are in clear; only about 1% of words
   match the code list, and those are false hits (Washington, Winchester, White as ordinary words).
 
+## Source and terms
+
+- **Credit.** Thomas T. Eckert Papers, mssEC (the item number stands with each telegram), The Huntington Library, San Marino, California. "Transcription text provided by the
+  volunteers of Decoding the Civil War (2016-2017)" (the catalogue note in the item records).
+- **The Library's terms**, "Use of Materials and Reproductions", as shown on the Huntington Digital Library
+  (<https://hdl.huntington.org/>, page saved 14 Oct 2026; the notice is dated March 2015). The Library owns the objects, in most
+  cases not the copyright, and says that it "cannot grant or deny permission to publish". No permission is needed to quote
+  unpublished manuscripts. It asks for credit with the item named, and to be told (reference@huntington.org) when a whole letter
+  or a large part of a manuscript is published. It leaves the question of rights to the person who publishes.
+- **The volunteers' text.** We found no separate licence for it. The item records send the reader to
+  <https://www.huntington.org/library-rights-permissions>; that page refused our request on 22 Dec 2026, so what it says now is not
+  checked here.
+- No image is in this folder.
+
 ## The keys in the Eckert papers
 
 The printed "Cipher for Telegraphic Correspondence" gives route tables (blind words, line indicators, routes for

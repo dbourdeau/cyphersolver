@@ -21,9 +21,9 @@ copies of the 1691-92 despatches; this volume is that series.
 ## The two intercepted letters of June 1693, same code (added 22 Dec 2026)
 
 **Two readings.** Brice Dudout read these letters here first (PR #3091, this section and `na11691/`). Andrew Beling read them
-separately and published later the same day (PR #3238, `beling/`): 3 June 279 of 318 cipher words (87.7%), read in part; 15 June 224 of
-232 (96.6%), read. The counted texts are those of `beling/`. The transcriptions agree in 1,377 of 1,378 groups (15 June, after
-185 98: 60 here, 6 in `beling/`). Of 173 values in both keys, 167 are the same. The other six: 93 *uan* here, *esper* there
+separately and published later the same day (PR #3238, `beling/`): 3 June 279 of 318 cipher words (87.7%), read in part; 15 June 223 of
+232 (96.1%), read. The counted texts are those of `beling/`. The transcriptions agree in 1,377 of 1,378 groups (15 June, after
+185 98 207: 60 here, 6 in `beling/`; looked at again on 22 Dec 2026, a blot after the 6 leaves it open, so `beling/` now has it as a doubtful sign, not counted). Of 173 values in both keys, 167 are the same. The other six: 93 *uan* here, *esper* there
 (from a letter of 1690; it gives *esperances*); 148 *tenir*, *rendre* (from the print of 1886); 253 *es*, *fu* (from a letter of 1690); 159, 193 (*et*, *est*) and 199 differ
 little.
 

@@ -3,7 +3,7 @@ whichever way the count moves (replaces the one-sided rule of verification/PROTO
 The letters read from copies of the time (11 Sep, 9 Oct 1675) are shown separately by scripts/count_all.py.
 Usage (from the target folder): python3 -I scripts/count_keyv5.py"""
 import subprocess, sys, re
-DOCS = [('14 Aug 1675', 'transcription/0814_cipher_settled.tsv', 'reading/0814_keyv4_reading.md'),
+DOCS = [('14 Aug 1675', 'transcription/0814_cipher_settled.tsv', 'reading/0814_keyv5_reading.md'),
         ('3 Jul 1675', 'transcription/0703_cipher_settled.tsv', 'reading/0703_keyv5_reading.md'),
         ('17 Jul 1675', 'transcription/0717_cipher_settled.tsv', 'reading/0717_keyv5_reading.md')]
 S = H = 0
