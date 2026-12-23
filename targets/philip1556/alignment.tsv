@@ -1,0 +1,110 @@
+# philip1556: word alignment of the panel (revised 20 Dec 2026 with transcription.txt as checked on Luo's facsimile).
+# One row per word (or null); signs as in transcription.txt; a word broken across lines lists both lines.
+# basis: key = outside Lobo Cabrera's quotation, the word counts as read only if key_G.tsv's values (scripts/decrypt.py) spell it;
+#        lobo = inside the quotation (c05 para .. c10 fronteras), read from Lobo Cabrera's printed text when every sign of the word has a key value;
+#        unresolved = signs with no reading; null = not a word. Counted by scripts/count.py.
+# c03 «deste mes que yra con esta»: the parse is this revision's (the contributor's unresolved run); c05 the 4̣ after «intentar» is a «de» that Lobo's quotation does not print.
+# c10 «frontera[s]»: the panel's right edge cuts the line after «ra»; Lobo's text gives the s, which is a supplied letter and so a hole (strict count).
+# c06 «hazia»: its D has a dot below (Ḍ), a sign with no value in Luo's table; Lobo's zi is a value taken from his text, so a hole.
+line	signs	word	basis
+c01	cüy+	-	null
+c01	v̈	-	null
+c01	6 yo:	por	key
+c01	∓	-	null
+c02	λ uy+	el	key
+c02	8/ 7 .ω t.	capitulo	key
+c02	4̣	de	key
+c02	∽ m	una	key
+c02	8/ yo: 9-	carta	key
+c02	4̣	de	key
+c02	.r	mi	key
+c02	notug3	embaxador	key
+c02	∞ ot:	en	key
+c02	Et	Francia	key
+c02	8̇	que	key
+c02	n̥	he	key
+c02	8̣ 3̇ 3 ẓ	recibido	key
+c03	äp	-	null
+c03	ç	y	key
+c03	4̣	de	key
+c03	t.	lo	key
+c03	ρ ż 7̇	‹s co qui›	unresolved
+c03	4̣ δ :8	deste	key
+c03	.n δ	mes	key
+c03	8̇	que	key
+c03	ç 9.	yra	key
+c03	ż ot:	con	key
+c03	∞ ρ 9-	esta	key
+c03	ẋ̣ 9.	vera	key
+c03	rand	Vuestra	key
+c03,c04	ꝕ uy+ .8 Ꝥ	Alteza	key
+c04	∞ uy+	el	key
+c04	effe	aviso	key
+c04	8̇	que	key
+c04	∞ uy+	el	key
+c04	mh x. ꝕ	havia	key
+c04	.8 r ẓ	tenido	key
+c04	4	de	key
+c04	8̇	que	key
+c04	.t Ⱥ ꝛ. ∽ yo:	Mossiur	key
+c04	4̣	de	key
+c04,c05	ẋ ot: ẓ .m	Vandoma	key
+c05	n. ẋ ot: 9-	levanta	key
+c05	ẋ	‹ẋ›	unresolved
+c05	9̇ ot: ·7 ṡ mẏ	quantidad	key
+c05	4	de	key
+c05	ta	gente	key
+c05	9 9.	para	lobo
+c05	è ot: :8 ot: 9- yo:	intentar	lobo
+c05	4̣	de	key
+c06	mh Ḋ yo:	hazer	lobo
+c06	ꝛo uy+ ⊥ ot:	algun	lobo
+c06	2 uy+ .6	salto	lobo
+c06	mh Ḍ ꝛo	hazia	lobo
+c06	m ẋ λu ꝛo	Navarra	lobo
+c06	ç	y	lobo
+c06	ꝛo ∽ ot: 8̇	aunque	lobo
+c07	λ uy+	el	lobo
+c07	tt	no	lobo
+c07	8.	se	lobo
+c07	ꝛo ·3 yo: .m	afirma	lobo
+c07	∞ ot:	en	lobo
+c07	∞ λe à	ella	lobo
+c07	.6 ṣ x. ꝛo	todavia	lobo
+c07	.n	me	lobo
+c07	mh	ha	lobo
+c07	9 8̣ δ 3̇ ẓ	parescido	lobo
+c08	∞ δ mo 7. x. yo: t.	escrivirlo	lobo
+c08	ꝛo	a	lobo
+c08	rand	Vuestra	lobo
+c08	ꝛo uy+ .8 Ꝥ	Alteza	lobo
+c08	Se	para que	lobo
+c08	W ∞ Z:	luego	lobo
+c08	.m ot: 4	mande	lobo
+c09	ꝛo x. 2 yo:	avisar	lobo
+c09	ꝛo uy+	al	lobo
+c09	Dar	duque	lobo
+c09	4	de	lobo
+c09	ꝛo uy+ I yo: 8̇ yo: 8̇	Alburquerque	lobo
+c09	8̈	-	null
+c09	8̇	que	lobo
+c09	∞ ρ .8	este	lobo
+c09	ż ot:	con	lobo
+c10	λ uy+	el	lobo
+c10	8̣ 8/ .6	recato	lobo
+c10	8̇	que	lobo
+c10	ż ot: x. ∞ n	conviene	lobo
+c10	ç	y	lobo
+c10	θ̣ x̣ ꝛo	provea	lobo
+c10	ꝕ	a	lobo
+c10	m. δ	las	lobo
+c10	·θ ot: .8 9.	frontera[s]	lobo
+c11	4	de	key
+c11	.m n 9.	manera	key
+c11	8̇	que	key
+c11	tt	no	key
+c11	ω λ ṣ	pueda	key
+c11	ω. 4̇ 4 yo:	suceder	key
+c11	ꝛo uy+ ⊥ ot:	algun	key
+c11,c12	è ot: ż ot: x̣ r ∞ ot: :8	inconveniente	key
+c12	∓	-	null

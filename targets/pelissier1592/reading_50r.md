@@ -6,7 +6,7 @@ garbled, they are given in brackets, e.g. [e i a n t]. Row labels (C1…) refer 
 
 ## Reading
 
-{[?]tions (?) toutes contraires, et si vous considerez comme peu a peu ilz vont minant l'authorité de celuy (?),
+{[?]tions (?) toutes contraires, et si vous considerez comme peu a peu ilz vont minant l'authorité de [z6z] (?), luy
 ayant premierement osté la disposition des finances, le commandement aux armes, et que par pratiques et aultres voyes
 ilz luy diminuent le credit, tant qu'il [e n p e u u e n t u u u s i o n e r e s], que leur intention est de
 l'abaisser le plus qu'ilz pourront. Dieu veulle que je me trompe, et ne scay s'ilz [?] parvenoient a leurs fins,
@@ -30,8 +30,8 @@ resolution sur la partie de cinquante mil escutz dont les seigneurs don Joan et 
 tousiours esperance. Je vous ay mandé par ma precedente que je m'y estois acheminé pour {[a] prendre congé du Roy afin
 de m'en retourner, comme j'estimois le faire, ayant [e r i n s p r e e a s] de ma demande} le long temps que l'on
 avoit tardé sans me respondre; mais puis que l'on m'a donné {moyen de sejourner davantage, j'attendray une [n c t o
-r] (?) tout le mois; pour quoy s'il [?] la volonté de celuy (?) et la vostre, et si dedans ce temps il ne m'est
-pourveu de moyens, je prendray ma derniere (?) resolution, [n'y] ayant tant plus d'o[r] (?) de retourner [a m e n d i
+r] (?) tout le mois; pour quoy s'il [?] la volonté de [z6z] et la vostre, et si dedans ce temps il ne m'est
+pourveu de moyens, je reprendray (?) ma premiere resolution, [n'y] ayant tant plus d'o[r] (?) de retourner [a m e n d i
 e r u e] (?) les langaiges qui m'ont esté tenus, et ayant esté vaines (?) mes plaintes sans que les miennes ayent esté
 entendues, et si r[?] ... sans [?] a vostre [?] suffisant tesmoignage que [u o r m i t h u e s] inutile}. Je vous
 baise bien humblement les mains et prie Dieu qu'il vous conserve en santé tres heureuse et longue vye. A Burgos le
@@ -140,3 +140,9 @@ que de dire" (no sign stands between; the [?] was removed).
   not firm); A D z4 30 t k 8 o 9 D T dz before "suffisant" not read. "[u o r m i t h u e s]" before "inutile" open.
 - C37: "[o n c o n c t o r] … [i t a d]".
 - C39-C40: "don Fran[cisco]" is doubtful.
+
+## Pass 5 (20 Dec 2026)
+
+- C2: `de celuy (?),` -> `de [z6z] (?), luy`: `n D | z 6^ z | II X 56 | x 60 q 4 z4` = de | z6z | luy | ayant; "celuy" had one sign too many. II X 56 = luy is clear; z 6 z is the recurring code group (ff. 46r-50r), here with a flat-topped 6, so the group keeps (?). crops/p5_50r_C2.jpg.
+- C30: `la volonté de celuy (?) et la vostre` -> `la volonté de [z6z] et la vostre`: `v e3 | z 6 z | w | II x | A z 4 tt h rr` (round 6; the E was a round epsilon). crops/p5_50r_C30.jpg.
+- C31: `je prendray ma derniere (?) resolution` -> `je reprendray (?) ma premiere resolution`: `oo q | Tp r + 4_ pi g Q e3` = ma | premiere (the T has the hooked end and descender = p; the delta after g is the big open-looped Q = r; + is the small cross e). Before "prendray" the big Q and tall S (r e) follow a blotted sign, so "reprendray" keeps (?) (the blot may hide a sign). Sense: he will take up again his first resolution, to go home. crops/p5_50r_C31.jpg, C31b, C31blot.

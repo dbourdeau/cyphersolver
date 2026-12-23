@@ -1,0 +1,121 @@
+{
+ "schema_version": 1,
+ "target": "morbio1484",
+ "title": "Enciphered astronomical note, Göttingen Cod. Ms. Morbio 15 (catalogue 3803)",
+ "documents": [
+  {
+   "id": "note",
+   "shelfmark": "SUB Göttingen, Cod. Ms. Morbio 15, note at the end",
+   "date": "perhaps 1484",
+   "year": 1484,
+   "country": "unknown",
+   "route": "none (annotation)",
+   "language": "Latin",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Bischoff 1954 no. 74: a partial and doubtful reading",
+    "partial": true
+   },
+   "length": {
+    "tokens": "unknown",
+    "unit": "symbols",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Bischoff 1954, table p. 25: line 2 only",
+    "image_quality": "fair",
+    "notes": "Pattern of line 2 noted (1231234 456); the rest of the note is not reproduced."
+   },
+   "read": "not read"
+  }
+ ],
+ "system": {
+  "types": [
+   "undetermined"
+  ],
+  "summary": "Invented signs; line 2 has ten signs with six values, consistent with simple substitution.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": "unknown",
+  "diacritics": {
+   "used": "unknown"
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "notes": "Only line 2 seen."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "B. Bischoff, MIÖG 62 (1954), p. 13 no. 74 and table p. 25",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "none",
+  "human_role": "Asked for six medieval leads to be pursued; no input on this target.",
+  "tools": [
+   "pymupdf"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "access",
+   "what": "The note is not online: reading room only; Fragmentarium has other Morbio fragments; one leaf of Morbio 15 is pictured, not this one.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "literature search",
+   "what": "Bischoff's table p. 25 does reproduce line 2, against the statement in catalogue 3803.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "hypothesis",
+   "what": "Line 2 has the pattern 1231234 456, which allows \"barbare / eid\" as Bischoff has it. Ten signs cannot test it.",
+   "result": "partial",
+   "technique": [
+    "contextual inference"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "offline only",
+  "method": "not applicable",
+  "key": "none",
+  "verification": [
+   "none"
+  ],
+  "contribution": [
+   "catalogue correction"
+  ],
+  "gaps": [
+   {
+    "item": "the whole note except line 2",
+    "blocker": "needs-physical-access"
+   }
+  ],
+  "notes": "Not read. Bischoff's partial reading stands untested."
+ }
+}

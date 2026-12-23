@@ -272,6 +272,33 @@
    "kind": "control",
    "what": "Key replay added (replay.py, docs/_replay.py): key.json and key_codeletters.tsv applied with decode.py's rule to ct_neal.txt, against APUG568-239_reading.md as one run; clear words in ⟨ ⟩ left out, decode.py's UNREAD spans and the nine open codes holes, decode.py's EMEND not applied. Units: 245 of 252 give the reading's letter, 1 marked, 6 unread, 13 open. Words of the reading in the cipher passages: 41 of 53 the key's output (77.4%), 5 marked, 7 unread. One unmarked difference, dass where the key gives das: now da[ss], with a note in the reading's header; no letter changed. Now every difference is marked (replay: reproduces). The key was rebuilt from this letter, so this is a consistency check.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Strict recount by words (README Conventions 14 and 19 Nov 2026) with new measure_words.py over the cipher words of APUG568-239_reading.md: 63 cipher words, 41 read, 22 holes (0.651); the earlier 246/275 counted figures, including those of words that hold a code or lack a letter. 'das' (decrypt) restored in the reading for da[ss]: period spelling of the conjunction; replay 42/53 exact, every difference marked.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "literature search",
+   "technique": [
+    "other"
+   ],
+   "what": "Siblings and print: Riksarkivet search API (data.riksarkivet.se) for Stålhandske and Banér: Banérska samlingen SE/RA/720066 holds Banér's koncepter och brev 1626-1640 (E 3150) and letters to him S-Ö (E 3153), both without digitised images (APE EAD has no dao); a draft or Stålhandske's replies there could give the S2 name, the S5 stretch and the code key. Web search for the letter in print: nothing; Banér's letter of 1 Jan 1641 (Bayreuth, Dutch extract, Briefwisseling van Hugo Grotius 12, bijlage 7 bij no. 5048) confirms the march on Regensburg, the sense of 442, but gives no code value.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "Doubtful signs: Museo Galileo scan server (archimede.imss.fi.it) unreachable from here on 20 Dec 2026 (connection timed out); S7 'seinen arche' re-read on the page crop docs/baner1640_s7.jpg: 98 86 26 18 23 28 81 86, no figure for the M; S1-S2 re-read on docs/baner1640_lead.jpg: figures as ct_neal.txt.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -313,14 +340,14 @@
   ],
   "class": "read in part",
   "key": "partial",
-  "fraction_read": 0.895,
+  "fraction_read_unit": "words",
+  "fraction_read": 0.651,
   "fraction_read_method": "measured",
-  "fraction_read_source": "measure_sense.py over ct_neal.txt (corrected against the APUG 568 scans, 12 restored in S6): two-digit cipher tokens inside words read as sense, 246/275; code words excluded",
-  "fraction_coherent": 0.898,
+  "fraction_read_source": "measure_words.py (20 Dec 2026): strict count by words over the cipher words of APUG568-239_reading.md, clear words out: 41 of 63 cipher words read; holes are words with an unvalued code, the five codes read as letters from context (each occurs once), supplied or corrected letters (d[i]e, Schlesie[n], [M]arche, Jobs[t]), the [?er] [?sich] words and the two unread runs (each counted as one word, the least the decode shows: an estimate). The earlier token figure, 246 of 275 two-digit figures inside sense words (89.5%, measure_sense.py), is kept beside it and does not decide the class.",
   "codes_open": {
-   "open": 9,
+   "open": 14,
    "total": 14,
-   "tokens_open": 9
+   "tokens_open": 14
   },
   "verification": [
    "historical consistency",
@@ -329,22 +356,27 @@
   ],
   "gaps": [
    {
-    "item": "S2 name after 'Johann' (11 tokens)",
+    "item": "S2 name after 'Johann' (11 figures) and [513]n",
     "blocker": "needs-physical-access",
-    "detail": "Figures confirmed on the manuscript scan; values fixed elsewhere, so the only known copy is corrupt; the sent original or a Swedish register copy is not digitised."
+    "detail": "Figures confirmed on the manuscript scan, every value fixed by other words: the only known copy is corrupt in the name. Banér's drafts (Riksarkivet, Banérska samlingen SE/RA/720066/E 3150, koncepter och brev 1626-1640) and Stålhandske's letters to him (E 3153) are not digitised (no image link in the APE EAD, 20 Dec 2026). 513 is a code with no key."
    },
    {
-    "item": "S5 'eisen o vi rechte' (14), 'o ?' (2), stray e (1)",
+    "item": "S5 '[766]eise n o u i r e c h t e' (14 figures), 'o ?' (2), the stray e read [?er] and [?sich]",
     "blocker": "needs-physical-access",
-    "detail": "Figures confirmed on the manuscript scan; the copy is corrupt; another witness needed."
+    "detail": "Figures confirmed on the manuscript scan; values fixed elsewhere, so the copy is corrupt here; another witness (the sent original or a draft) is needed."
    },
    {
-    "item": "Code words 361, 442, 464, 508, 513, 568, 767, 773, 775",
+    "item": "Supplied or corrected letters: Jobs[t] [508], d[i]e, Schlesie[n], [M]arche",
+    "blocker": "needs-physical-access",
+    "detail": "The copy omits or miswrites one letter in each (seinen [M]arche checked on the page crop 20 Dec 2026: no figure between 26 and 18). Only another witness would show the letter."
+   },
+   {
+    "item": "Code words 361, 442, 464, 508, 513, 568, 767, 773, 775, and the letter codes 766, 770, 772, 778, 783",
     "blocker": "no-key-material",
-    "detail": "No key survives; each occurs once. 766, 770, 772, 778, 783 read as letters."
+    "detail": "No key survives (none of the Banér keys on DECODE, R4122, R4123/R4325, R4266, is this one); each occurs once; context gives only the sense (442 = Regensburg or the Danube, from Banér's letter of 1 Jan 1641 in the Grotius correspondence; the 7xx as letters from the annealer). Values from context alone are holes."
    }
   ],
-  "notes": "First reading of the letter. Key rebuilt here from context cribs; no Swedish key on DECODE matches. 22 Oct 2026, reading audit (graded C): re-read; the cipher runs complete the clear sentences with scattered code words, so the grade is overturned (reviewed B). A full English translation (not only the sense paragraph) still to add.",
+  "notes": "First reading of the letter. Key rebuilt here from context cribs; no Swedish key on DECODE matches. 22 Oct 2026, reading audit (graded C): re-read; the cipher runs complete the clear sentences with scattered code words, so the grade is overturned (reviewed B). A full English translation (not only the sense paragraph) still to add. 20 Dec 2026: strict recount by words, 41 of 63 cipher words (0.651), was 246/275 tokens; class stays read in part, every gap blocked from outside. Codes: 20 Dec 2026: 766, 770, 772, 778, 783 read as letters from context only (each occurs once, values not in a second word), so all 14 counted open; the letter values stay in key_codeletters.tsv as hypotheses.",
   "texts": [
    {
     "doc": "APUG568-239",
@@ -361,9 +393,11 @@
     },
     "reading": "APUG568-239_reading.md",
     "translation": "APUG568-239_en.md",
-    "read_share": 0.846,
+    "read_share": 0.651,
     "state": "read in part",
-    "note": "24 Oct 2026: 84.6% of the words of APUG568-239_reading.md read as sense (v2_score explicit holes); coherent sentences but under the 95% read bar, so read in part."
+    "note": "20 Dec 2026 strict recount by words (measure_words.py): 41 of 63 cipher words read (0.651), 22 holes; the 24 Oct figure (0.846, v2_score over the whole reading file) counted holes by marks and took the 7xx letter codes and supplied letters as read. Token figure for comparison: 246/275 figures inside sense words (89.5%).",
+    "cipher_words": 63,
+    "holes": 22
    }
   ],
   "key_file": [

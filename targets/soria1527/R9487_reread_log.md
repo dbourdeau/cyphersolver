@@ -93,3 +93,44 @@ Score (`research/reading_audit/b17_score.py`, LANG_=es): plain 0.583 (14/24), ex
 Reader's judgement: A, the closing paragraph and the end of C read; B and the start of C now build sentences that can
 be translated, with holes (4 of 24 sentences keep more than one hole in ten words). Under 95%: **read in part**. The
 [?word]s of point 4 and every sign of B and C still need the image.
+
+## 20 Dec 2026: third pass, with the images (Claude Opus 5.5, swarm session)
+
+The shared DECODE cookie of 21 Sept 2026 still opened the four R9487 images (3480 x 2269 px each; `decode/img/`,
+git-ignored). Every doubtful sign of the 23 Oct transcription and the Claro's doubtful words were looked at enlarged,
+with no overlay.
+
+1. **Signs corrected** (`R9487_cipher_signs.txt`): B line 5 `n+ ᶜ r ꝗ 8 m+` (an interlinear c = r) = *provea*; B line 6
+   ends `9 r c ∞ y` and line 7 begins `ϵ 7` (E = g in key B) = *d'Orange*; C line 1 `n+ r 9 c 4 m+` = *podria* and `n+ 7 c
+   ∞̸ r` = *pe-r-?-o* (an ∞ with a stroke through it, unexplained; the Claro has *pero*). The sign under the ink blot in B
+   line 3 shows the cross and ring of +o (= y); kept as a hole.
+2. **The Claro re-read** (`claro.md`): *el exer[ci]to seran con V. Ma[gesta]d* (not "Emper(?)"): *yal* = exercito at its
+   three places, from the decipherment of the time. A: *obra de otros hezem(?) mil*, *dellos y de las joyas*. C: *pero que
+   si~~enten mucho~~ bien*, *[p]odria q[ue], pero no dexan de usar de[…]*.
+3. **Clear text in the count**: *Ayer recebi una letra* (foot of f. 31r) and *Todos los enemigos … por do quiere* (f. 33r)
+   are written in clear in the letter; the Claro repeats them. Marked ⟨ ⟩ and left out of the count (README Conventions,
+   16 Nov 2026).
+4. **A cipher block the reading had skipped**: two lines at the foot of f. 31v, after the clear *contra V. M.*, torn away
+   at the left and faded at the right, ending with the closer. They are the start of C: line 2 `c r sub pob zed` = -ro que
+   si bien, the Claro's *pero que si bien*. Line 1's visible signs (`m+ y 3 7 h ƀ r ∞ r c h ∞ 9 ∞ tic tef n+ ꝗ 9`) do not
+   decode to sense. The reading ran *dizen que [?servidores] de V. Magestad*; it now has a hole of about 16 words there
+   (estimate: 2 lost at the left of line 1 after the Claro's seven words, 6 visible and unread, 4 lost at the left of
+   line 2, 4 faded after *bien*).
+5. **Siblings** (`../soria1523/read_r9491_b.md`, `read_r9494.md`, `read_r9497*.md`, `read_r9492*.md`): *ync* = ello (R9491,
+   with the clear postscript's *pensar en ello*) gives *algunas diuisiones [yod] ellos*. *sab* is open in R9491 and R9497
+   too (*no se [sab]*, both fitting *puede*); *zu* once in R9494, unvalued; *soc* = rey in R9497; *pur* in R9492 is in
+   that letter's key-A body. *pur* = ya fits both places here (*a-ya en el dicho exercito*, *ya-lli estavan*): not adopted.
+6. **Print**: CSP Spain III.2, December 1527 (11-20, 21-31): not calendared. Kolosova's master's thesis (2016) has no
+   table of Soria's codes; her doctoral thesis (teseo 34168) timed out.
+
+Strict count (`research/reading_audit/v10_relabel.py` measure_text, `clear_markup` ⟨⟩): **250 of 285 cipher words, 35
+holes, 0.877**. Before: 260 of 291 (0.893), which counted 28 clear words as read and left the C-start fragment out
+(about 232 of 279, 0.83, by today's rules).
+
+## 20 Dec 2026, second claims review: zif
+
+`keyB_R9487.md` gave zif = -cierto from the "Claro *desconcierto* region", but `claro.md` B line 4 reads *qualquier
+desor[den …]*: the Claro does not have *desconcierto*, so the value is by sense. zif is now open and *desconcierto*
+(`zog ∂ zof zif r`) a hole, `[?desconcierto]`. Strict count: **249 of 285 cipher words, 36 holes, 0.874** (was 250, 35,
+0.877). Groups valued from the Claro: sixteen; open: 11 of 48 groups, 12 of 103 group tokens. The open-avenues bar (80%)
+now holds for a C-start fragment of up to 42 words (249 / 311 = 0.801).

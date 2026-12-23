@@ -80,8 +80,8 @@ before 1497 that is a text cipher. The candidates below are what is left.
   sign alphabets in 1869 (Anzeiger NF 16, cols. 264-268, facsimiles and plaintexts of ff. 1r, 5v, 6v); Eis
   1957/1982 printed extracts; the 2014 Heidelberg catalogue (pp. 257-260) gives its cipher quotations resolved.
   DECODE R2876 "Non-decrypted" is stale. "ff. 70-71" was Bischoff's 1954 item numbering, not folios.
-- The struck alphabets on f. 1r and f. 91v/6v were recovered and checked against the printed plaintexts. What
-  remains is a transcription of the recipe leaves, of philological value only.
+- The struck alphabets on f. 1r and f. 91v/6v were recovered and checked against the printed plaintexts. The
+  recipe cipher was transcribed and deciphered on 22 Dec 2026; the system stays Wattenbach's.
 
 ## Tier B: solid reads that would beat 1497 but not 1449
 

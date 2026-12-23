@@ -5,8 +5,8 @@ The enciphered pages as continuous Arabic, in the order the manuscript writes th
 diplomatic text, sign for sign, is in `lines.txt`.
 
 `[ ]` encloses a letter supplied for a sign physically lost, or an emendation. Every one is listed in
-`NOTES.md` under `## Remaining gaps` and `## Transcription doubts`. 485 of 498 words read; 15 signs lost in 13
-words. Headings are given with the ink they are written in.
+`NOTES.md` under `## Remaining gaps`, `## Orthography` and `## Transcription doubts`. 480 of 498 words read: 13 words hold the 15 lost
+signs, and five more have a scribe's slip or give no sense as written. Headings are given with the ink they are written in.
 
 ---
 
@@ -32,7 +32,7 @@ words. Headings are given with the ink they are written in.
 وذلك يومَ الأحد، والساعةُ للشمس، والطالعُ الأسدُ والشمسُ فيه، والقمرُ في درجة الشرف من العاشر، والنحوسُ غائبةٌ
 عنه.
 
-فمن تقلَّدَ هذا الخاتمَ لم يزل مَهيباً مُبلَّغاً كلَّ عملٍ يبتغيه في دنياه، غيرَ عانٍ في شيء.
+فمن تقلَّدَ هذ[ا] الخاتمَ لم يزل مُهاباً مُبلَّغاً كلَّ عملٍ يبتغيه في دنياه، غيرَ عانٍ في شيء.
 
 ---
 
@@ -43,7 +43,7 @@ words. Headings are given with the ink they are written in.
 … فأرٌ محرَقٌ. وتدفن الصورةَ في أعلى موضعٍ في المدينة، فإن العساكرَ تفرُّ عنها، فلا يستقرُّ فيها أحدٌ ما دامت
 صورةُ الطلسم فيها مدفونةً.
 
-وتقرأ أسماءَ هؤلاء الملائكةِ عند إدخال الغبار المحرَق وعند دفنها عشرَ مرات، وهم: عِلْيان، ناعكويا، أعمال،
+وتق[ر]أ أسماءَ هؤلاء الملائكةِ عند إدخال الغبار المحرَق وعند دفنها عشرَ مرات، وهم: عِلْيان، ناعكويا، أعمال،
 بمسلك، مسائل، بقال، خبليل، سرحل.
 
 ---
@@ -93,10 +93,7 @@ words. Headings are given with the ink they are written in.
 > runs parallel to Gaster §125's second half and Steele's Latin, line for line.*
 
 وشَمِّعْها بدهن البيض، وصَعِّدِ الكلَّ في كوزٍ على ما تقدَّم من تعليمي لك. وإن لم يخرج أبيضَ صافياً
-[ف][أ]عِدْهُ حتى يرض[ي]ك.[^1]
-
-[^1]: The transcription marks two lost signs in this word; only one can be placed
-inside the spelling. See `NOTES.md`, Transcription doubts.
+[ف][أ]عِدْهُ حتى يرض[يك].
 
 … منه درهماً على سبعةٍ م[ن] المريخِ ودرهمٍ من القمر، فإنه جيدٌ إن شا[ء الله].
 
@@ -117,9 +114,9 @@ inside the spelling. See `NOTES.md`, Transcription doubts.
 
 ---
 
-## Note on three words
+## Note on two terms
 
-`الروسختج` (*rūsakhtaj*, burnt copper), `العقاب` (*al-ʿuqāb*, "the eagle") and `شبّاً وزاجاً` (*shabb wa-zāj*,
-alum and vitriol) appear in the Hebrew and Latin versions only as unreadable transliterations — "Hadwn Ktag" /
-`ros chasag`, "Paras"/"Akab" / `peres`/`achavo`, and "Shsbuzag" / `sciavzag`. The last is two ordinary Arabic
-words run together into one. See `NOTES.md`.
+`الروسختج` (*rūsakhtaj*, burnt copper) and `شبّاً وزاجاً` (*shabb wa-zāj*, alum and vitriol) appear in the Hebrew
+and Latin versions only as unreadable transliterations — "Hadwn Ktag" / `ros chasag`, and "Shsbuzag" / `sciavzag`.
+The second is two ordinary Arabic words run together into one. `العقاب` (*al-ʿuqāb*, "the eagle") was not lost:
+Gaster and Steele print the Arabic name as 'Akab and *achav*. See `NOTES.md`.

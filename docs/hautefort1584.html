@@ -1,0 +1,754 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hautefort to Villeroy, 1584 — cipher, known key applied, partial</title><!-- title: Hautefort to Villeroy, 1584 | Cyphersolver #fc0b6e -->
+<meta name="description" content="An offer to Lesdiguières near Gap and a warning to Navarre. A partial decipherment of Hautefort’s letters to Villeroy using Satoshi Tomokiyo’s table.">
+<link rel="stylesheet" href="style.css?v=24d6371d">
+<meta name="date" content="2026-12-15">
+<meta name="last-modified" content="2026-12-23">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<!-- social:start -->
+<link rel="canonical" href="https://cyphersolver.com/hautefort1584.html">
+<link rel="alternate" type="application/atom+xml" title="Cyphersolver: new write-ups" href="https://cyphersolver.com/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Cyphersolver">
+<meta property="og:url" content="https://cyphersolver.com/hautefort1584.html">
+<meta property="og:title" content="Hautefort to Villeroy, 1584 — cipher, known key applied, partial">
+<meta property="og:description" content="An offer to Lesdiguières near Gap and a warning to Navarre. A partial decipherment of Hautefort’s letters to Villeroy using Satoshi Tomokiyo’s table.">
+<meta property="og:image" content="https://cyphersolver.com/hautefort1584_lead.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Hautefort to Villeroy, 1584","description":"An offer to Lesdiguières near Gap and a warning to Navarre. A partial decipherment of Hautefort’s letters to Villeroy using Satoshi Tomokiyo’s table.","url":"https://cyphersolver.com/hautefort1584.html","mainEntityOfPage":"https://cyphersolver.com/hautefort1584.html","inLanguage":"en","image":["https://cyphersolver.com/hautefort1584_lead.jpg"],"isPartOf":{"@type":"WebSite","name":"Cyphersolver","url":"https://cyphersolver.com/"},"author":[{"@type":"Person","name":"Brice Dudout"},{"@type":"Person","name":"minimumnz"},{"@type":"Person","name":"Larry Beck"}],"datePublished":"2026-12-16T00:36:53Z","dateModified":"2026-12-23"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"Write-ups","item":"https://cyphersolver.com/writeups.html"},{"@type":"ListItem","position":3,"name":"Hautefort 1584","item":"https://cyphersolver.com/hautefort1584.html"}]}</script>
+<!-- social:end -->
+</head>
+<body id="top">
+<header class="nav"><a class="skip" href="#content">Skip to content</a><div class="in">
+  <a class="brand" href="index.html"><span class="glyph">972</span><span>Cyphersolver</span></a>
+  <button class="navtoggle" type="button" aria-expanded="false" aria-controls="sitemenu"><span></span><span></span><span></span><i>Menu</i></button>
+  <nav id="sitemenu" class="links" aria-label="Site">
+    <details class="menu"><summary class="active">Write-ups <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
+      <div class="panel wp"><div class="foot"><a class="all" href="writeups.html">All write-ups, with filters &rarr;</a><a href="findings.html">All findings, newest first</a><a href="writeups.html#src=notes">Results only in the notes</a></div></div></details>
+    <details class="menu"><summary>Explore <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
+      <div class="panel ex"><div class="grp"><h4>Start here</h4><ul><li><a href="highlights.html"><b>Highlights</b><span class="d">Twenty favourites: the funny, the historic, the ingenious, the hardest</span></a></li><li><a href="top25.html"><b>Top 25 unsolved ciphers</b><span class="d">Twenty-five ciphers with no accepted reading, ranked</span></a></li><li><a href="iceberg.html"><b>The cipher iceberg</b><span class="d">From Caesar at the tip to the letters no one has read, in 3D</span></a></li></ul></div><div class="grp"><h4>Maps and patterns</h4><ul><li><a href="atlas.html"><b>Atlas</b><span class="d">Every letter drawn on the map, five centuries of it</span></a></li><li><a href="key-evolution.html"><b>How keys changed</b><span class="d">Six centuries of keys in charts, from an Arabic casebook to code books</span></a></li><li><a href="coverage.html"><b>Sweep coverage</b><span class="d">Which archive volumes hold cipher, and which nobody has searched</span></a></li><li><a href="keys.html"><b>Key web</b><span class="d">Which key opened which letter</span></a></li></ul></div><div class="grp"><h4>Try and take part</h4><ul><li><a href="secret.html"><b>Write a secret letter</b><span class="d">Seal a message in a real historical cipher</span></a></li><li><a href="voynich-replicas.html"><b>Voynich replicas</b><span class="d">Twelve modern imitation pages: can you tell them from the real book?</span></a></li><li><a href="historians.html"><b>For historians</b><span class="d">Study a document and publish with us</span></a></li><li><a href="contribute.html"><b>Contribute</b><span class="d">Send a solution, a new cipher or a check of a reading</span></a></li><li><a href="support.html"><b>Support</b><span class="d">Keep the ledger free: any amount, or your logo on the site from $100</span></a></li></ul></div><div class="grp"><h4>Reference</h4><ul><li><a href="glossary.html"><b>Glossary</b><span class="d">How each cipher was solved, and the terms used</span></a></li><li><a href="credits.html"><b>Credits ledger</b><span class="d">Every result: how it was obtained, who solved and checked it</span></a></li><li><a href="corrections.html"><b>Corrections</b><span class="d">What was published and then corrected or withdrawn</span></a></li><li><a href="method.html"><b>Method and review</b><span class="d">How a reading is made, checked and graded, and by whom</span></a></li></ul></div><div class="foot"><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">The code and the working notes on GitHub &#8599;</a></div></div></details>
+    <span class="navlab">Help</span>
+    <a class="navcat" href="catalogue.html"><span class="ncpre">Unsolved </span>catalogue<span class="sticker" aria-hidden="true"><span><b>Help<br>Solve!</b></span></span></a>
+    <a class="navcat" href="further.html">Read further<span class="sticker alt" aria-hidden="true"><span><b>Finish<br>It!</b></span></span></a>
+    <a class="navcat" href="archives.html">To the archive<span class="sticker arc" aria-hidden="true"><span><b>Go<br>Look!</b></span></span></a>
+    <a href="contributors.html">Contributors</a>
+    <a class="navsupport" href="support.html">Support</a>
+    <button class="searchbtn" type="button" aria-label="Search the site" aria-keyshortcuts="/ Control+K"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></button>
+    <button class="theme" type="button" aria-label="Switch between dark and light" title="Dark / light"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg></button>
+  </nav>
+</div><span id="content" tabindex="-1"></span></header>
+<div class="search" id="search" hidden>
+  <div class="sbox" role="dialog" aria-modal="true" aria-label="Search the site">
+    <form class="sform" role="search" onsubmit="return false">
+      <svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <input type="search" id="sq" placeholder="Search names, places, shelfmarks, words of the cipher&hellip;" autocomplete="off" spellcheck="false" aria-label="Search" aria-controls="sres">
+      <button type="button" class="sclose" aria-label="Close search">Esc</button>
+    </form>
+    <div class="sres" id="sres" role="listbox" aria-label="Results"></div>
+    <div class="shint"><span><kbd>&uarr;</kbd><kbd>&darr;</kbd> move</span><span><kbd>&crarr;</kbd> open</span><span><kbd>Esc</kbd> close</span><span class="sn" id="sn"></span></div>
+  </div>
+</div>
+<section class="hero op op-wide"><!-- op --><div class="op-lead"><!-- /op -->
+<p class="kicker">Dauphiné · 1584 · Letters in cipher</p>
+<h1>The question that stopped the conversation, 1584</h1><!-- op --><blockquote class="op-quote short" dir="auto" translate="no"><p>&ldquo;il en eust bien aprins davantaige&rdquo;</p></blockquote><!-- /op -->
+<div class="parties"><figure class="party recipient"><img src="portrait_nicolas-de-neufville-seigneur-de-villeroy.jpg" width="192" height="192" decoding="async" alt="Nicolas de Neufville, seigneur de Villeroy" title="Nicolas de Neufville, seigneur de Villeroy: Portrait drawing, c. 1568. Wikimedia Commons, public domain." loading="lazy"><figcaption><span class="role">to</span>Nicolas de Neufville, seigneur de Villeroy</figcaption></figure></div><!-- /parties -->
+<p class="readjump"><a href="#texts">Go to the full text &darr;</a></p><!-- /readjump -->
+<p class="sub">When a visitor offered Lesdiguières a command, Lesdiguières asked whether the king of Navarre knew. Hautefort tells Villeroy why Lesdiguières later wished he had waited.</p>
+<!-- op --><p class="op-verdict v-part"><b>Deciphered in part: 96% of the cipher words are sure.</b> <a href="glossary.html#known">Its key was already known</a>.</p></div><figure class="op-fig"><img class="op-wide-img" src="hautefort1584_lead.jpg" width="1200" height="251" decoding="async" alt="The opening on f. 207r. After Monsieur a group of unusual signs precedes je cuide avoir." fetchpriority="high"><figcaption><span class="credit">Image: Biblioth&egrave;que nationale de France, Fran&ccedil;ais 15568, f. 207r, Gallica view 215.</span></figcaption></figure><div class="op-record"><!-- /op --><p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-12-15">15 December 2026</time> &middot; updated <time datetime="2026-12-23">23 December 2026</time></p>
+<p class="outcome">Method: <a href="glossary.html#known" title="read with known key">known key applied</a> &middot; Extent: partial (96% of cipher words sure, not the sign count)</p><!-- /outcome -->
+<p class="credits">Contributed by <a href="contributors.html#dudout">Brice Dudout</a> (solution) and <a href="contributors.html#minimumnz">minimumnz</a> (solution for fr. 15568 ff. 207r–209v, continuous edition; solution for fr. 15567 ff. 158r–158v, 160r, 160v, 161r, 161v) and <a href="contributors.html#tomokiyo">Satoshi Tomokiyo</a> (key or decipherment used) and <a href="contributors.html#beck">Larry Beck</a> (transcription) &middot; Also credited &middot; <a href="contributors.html#impossiblebearclaw">impossiblebearclaw</a> (pointer to a source; earlier solution for f. 209v)</p><!-- /credits -->
+<!-- op --></div><!-- /op --></section>
+<main>
+<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#meeting">A meeting near Gap</a><a href="#evidence">What Hautefort heard</a><a href="#march">The other hand</a><a href="#crosses">The cross in compagnie</a><a href="#test">How much reads?</a><a href="#open">Open avenues</a><a href="#texts">Full texts</a><a href="#sources">Sources</a></nav>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Known key applied &middot; partial (96% of cipher words sure, not the sign count)</span></p>
+<dl>
+<dt>The letters</dt><dd>Hautefort to Nicolas de Neufville, seigneur de Villeroy. One dispatch is signed at Grenoble on 16 March 1584. The six-page report has no date we can read.</dd>
+<dt>Where</dt><dd>Bibliothèque nationale de France, Français 15567, ff. 158–161 and Français 15568, ff. 207–209. Catalogue 2839 and 2841.</dd>
+<dt>The cipher</dt><dd>Two hands use signs for letters and numbers or special marks for whole words. Several signs can stand for the same letter.</dd>
+<dt>How it was deciphered</dt><dd>Satoshi Tomokiyo reconstructed part of the key from words written between the lines. Comparing repeated words helped extend it to the second hand.</dd>
+<dt>What it says</dt><dd>Lesdiguières reported an approach from Savoy to the king of Navarre. Hautefort explains why he himself had hesitated to pass on the story.</dd>
+<dt>Still open</dt><dd>Two names, an interruption in clear French and other groups of unknown length make the word counts upper estimates of coverage.</dd>
+<dt>Credit</dt><dd>Brice Dudout and his AI assistants established the working keys. Larry Beck with ChatGPT drafted the reading through 209r. Impossiblebearclaw supplied the ending and address. Minimumnz with OpenAI Codex collated the pages and prepared the continuous French and English texts.</dd>
+</dl>
+</div>
+
+<h2 id="meeting"><span class="num">01</span> A meeting near Gap</h2>
+<figure data-credit="Bibliothèque nationale de France, Français 15568, f. 207r, Gallica view 215"><img src="hautefort1584_lead.jpg" width="1200" height="251" decoding="async" alt="Monsieur in running script, followed by rows of cipher signs" loading="lazy"><figcaption>After <i>Monsieur</i> a group of unusual signs precedes <i>je cuide avoir</i>, “I believe I have”. The group remains unexplained. <span class="credit">Image: Bibliothèque nationale de France, Français 15568, f. 207r, Gallica view 215.</span></figcaption></figure>
+<p>About seven or eight in the morning, Lesdiguières went out. His companions knew nothing of the appointment. He met a man who called himself Alexandre, and asked him where he was going. Alexandre agreed to stay and spent the day there. Only when the two were apart from the others did Alexandre explain what he had come to offer.</p>
+<p>So runs the story Calignon told Hautefort. The visitor offered Lesdiguières his choice of commands, or the means to wage war on his own. Lesdiguières had already alerted the king of Navarre to the approach. Now he asked if the king was involved. Alexandre said that nothing of it had yet been communicated to the king. When Lesdiguières insisted that he needed the king’s consent, Alexandre stopped.</p>
+<blockquote lang="fr" translate="no">Dont le dict Calignon me dict que le dict Esdiguières se repentist bien, pource qu’il en eust bien aprins davantaige.</blockquote>
+<p>Calignon said Lesdiguières much regretted it. He could have learned a good deal more. He sent word to Navarre at once. The account reaches Villeroy at second hand, and Hautefort is careful to say how little he could confirm himself.</p>
+
+<h2 id="evidence"><span class="num">02</span> What Hautefort heard</h2>
+<p>On f. 208v Hautefort recalls meeting Lesdiguières with Maugiron to settle a quarrel between Glandaige and Gouvernet. Lesdiguières had hinted at something of the sort. His words were too vague for Hautefort to judge, and Hautefort had no chance to ask him privately. Villeroy had since asked him to investigate for the king.</p>
+<p>By the last page Hautefort is weighing the danger of a young prince’s ambitions against the risk that someone else might profit by his fall. He wants to keep the prince’s friendship and preserve his position. The address on f. 210v, upside down in the scan, names Villeroy.</p>
+
+<h2 id="march"><span class="num">03</span> The other hand</h2>
+<p>The dispatch signed on 16 March also mentions the quarrel. Here the writer reports suspicions about Spain and Savoy. He urges attention to Marseille and Toulon and asks that the Huguenots be made to hand back their artillery if they get more time to return the towns they hold. This is the closing argument on f. 161v.</p>
+<blockquote lang="fr" translate="no">… parce que c’est ce que plus nous tient en craincte d’eux.</blockquote>
+<p>“Because that is what most keeps us in fear of them.” He is referring to their artillery. The separately addressed piece on f. 158 concerns Château-Dauphin and Quirieu. Maugiron is well at the beginning and has fallen ill by the end. We cannot tell whether this was the enclosure mentioned in the March correspondence.</p>
+
+<h2 id="crosses"><span class="num">04</span> The cross in compagnie</h2>
+<figure class="creveal" data-src="reveal/hautefort1584.json"></figure>
+<figure data-credit="Bibliothèque nationale de France, Français 15568, f. 207v, Gallica view 216"><img src="hautefort1584_compagnie.jpg" width="555" height="101" decoding="async" alt="A narrow four followed by a broad cross near the centre of the cipher line" loading="lazy"><figcaption>In the middle of <i>compagnie</i> the pair immediately after the 3-shaped mark reads <i>ag</i>. The 3 itself gives p. <span class="credit">Image: Bibliothèque nationale de France, Français 15568, f. 207v, Gallica view 216.</span></figcaption></figure>
+<p>Look at the two successive signs in <i lang="fr" translate="no">compagnie</i> on 207v, line 2. The first has a short diagonal that makes a little 4. The second spreads out on both sides of the upright. The key gives <b>a</b> and <b>g</b>. The same distinction separates the two signs in <i lang="fr" translate="no">grande</i> on line 12, this time with an r between them.</p>
+<p>The first transcription of four pages used three labels for 34 cross-like marks, allowing g, e and m. In the revised transcription 23 are crosses and 11 are fours. A <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f207-209/crosses.md">comparison of their proportions</a> shows why width helps and where it fails. Neither of the extra values is needed at these positions.</p>
+
+<h2 id="test"><span class="num">05</span> How much reads?</h2>
+<p>Tomokiyo had already linked this key to f. 207. The team corrected his table on the first hand and tested the second hand on the opening eleven lines of 207v. The score of 0.879 cleared 0.85 and beat the best of 200 shuffled keys (0.536) by more than the required 0.30. On 160v the masked test fell short at 0.787. Both passes came from the same AI agent. The later edition uses visible glosses and proposed code values outside those tests.</p>
+<p>In the six-page report, 949 of 971 word positions are unmarked. Six gaps and 16 conjectures remain across 136 lines. The first hand adds 771 of 812 positions. Together the two hands give 1720 of 1783 words. Each gap counts once even if it conceals several words. The tally includes words that depend on proposed values such as 15 for <i lang="fr" translate="no">dict</i>. Brackets with a question mark flag conjectures. Grade B reflects a coherent but provisional reading checked by AI.</p>
+
+<h2 id="open">Open avenues</h2>
+<ul>
+<li>On 207r compare the marks after <i>Monsieur</i> with other openings. Look for a second use of the two z-shaped signs before <i>portées</i> to test whether they form a number. The object may be jewels. The signs spell out fifty thousand écus in cash.</li>
+<li>Compare the former employer on 207r.13 with the matching sign on 207v.6 and the different loop on 207r.15. A parallel account naming the principals could separate them. Compare the clear <i>Je vous diray</i> with 160r and the interrupted title on 161r.8.</li>
+<li>On 208v.24 nine groups follow <i>particulièrement</i>. Test the apparent cancellation against another copy. The proposed value <i>tout</i> for 40 leaves the passage obscure. Another use of 13 and a parallel ending could check both doubtful words on 209v.</li>
+<li>Collate the glosses on 158, 160 and 161 to distinguish the two curved signs for m and s and check the names and company clause on 158r. Check the gap after <i>retour</i> and the title before Revol against Français 16911. Compare the enclosures and addresses before assigning a date to f. 158.</li>
+</ul>
+<!-- texts:start -->
+<h2 id="texts">Full texts</h2>
+<p>The transcription and the decryption of every document on this page, so that the reading can be used and checked. Short files are shown here; all are in the repository.</p>
+<h3>fr. 15567 f. 161r ll. 1-14, March 1584 <span class="st partial">read in part</span></h3>
+<p>Hautefort recalls the Gouvernet dispute. Lesdiguières argues that the Huguenots hate nothing so much as the Inquisition.</p>
+<p class="muted">Builds coherent sentences, but its word share is at or above the 95% read bar, and it stays read in part for another reason stated on this page (96% of words read sure here); the holes are marked in the reading.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f161r/lines.tsv">lines.tsv</a></p><pre translate="no">line	signs	reading
+01	a X T X Q W &amp; Q 12 4 ^ 8 S z O H q X° W 4 X q O 8 / z m H	duquel je vous ai escrit par l’autre
+02	C2 O 8 / Q L z P O B 4 W S2 9 8 O L H Q n 8 f2 B L 5 r 8	chifre. Encor que, à la derniere fois que [?nous]
+03	W 8 S 4 X P L F r 8 X v 4 W S2 b Q L H Q O 8 3 5 X O	les avons veuz à la feniere pour
+04	W 4 X w H L z q Q D 8 L K / 9 8 W 4 T X Q O 8 k 8 9 X	l’apoinctement de la querele du
+05	15 + 5 X r Q O L 8 K / Q q 9 r 17 9 8 + W 4 L 9 S2 H ^ Q /	dit Gouvernet et du sieur de Glandaige,
+06	W Q 15 8 S a H + X &amp; 8 O 8 S / D P L S q O 4 8 L Q S q O 8	le dit Esdiguières monstra en estre
+07	b P O q 4 W H 8 L Q &amp; r S T r Q S 4 DEL 20 9 &amp; O Q B W U	fort aliené, jusques à nous dire que [?l’on]
+08	L S w X 1 S 5 2 P ^ q W Q 15 17 9 8 clear-Je clear-vous clear-diray hooked-FF 9 Q	soubsonoit le dit sieur de ⟨Je vous diray⟩ [...] de
+09	W 4 15 8 &amp; L K 8 k H + Q L z 8 Q q v W L 8 b 4 k P ^ q 3 4	la dite inteligence, et qu’il ne faloit pas
+10	S B L z 8 S3 4 F P L S 8 9 5 X 1 K 4 a 8 S m X + r Q L	qu’en ce cas on se doubta des
+11	P q v 3 w X O L 8 DEL m S2 H O n &amp; 8 L q 4 L K / B W H L	Huguenotz pour ne haïr rien tant que
+12	v S H q &amp; P L / P O S H q 4 L K 8 S q / v W ^ 4 ^ q 5 hookfoot 4	l’Inquisition. Or si tant est qu’il i ait
+13	S H 5 L / a 8 S Q 9 w X 6 q 8 O 9 8 / W 8 S 3 4 H + L P W	occasion de se doubter de l’Espaignol
+14	8 K 9 X a r z 9 8 S 4 X 5 ^ Q &amp; W S Q L 1 W Q 4 X 8 z S	et du duc de Savoie, il [?semble] avec</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f161r/decryption.tsv">decryption.tsv</a></p><pre translate="no">01	duquelievousaiescritparlautre|chi
+02	[C2]re|encorquealaderniere[f2]quenoue
+03	lesauonsueuialafenierepour
+04	lauoinctement|delaquereledu
+05	[15]gouuernet|etdu[17]deglandaiie|
+06	le[15]esdiguieres|monstraenestre
+07	fortalieneiusquesa{del}nousdirequelo
+08	nsoubsonoitle[15][17]de⟨Je⟩⟨vous⟩⟨diray⟩[hooked-FF]de
+09	la[15]einteligenceetilnefaloitpa
+10	squencecasonsedoubtadeshuguen
+11	otipourne{del}hairrientant|quelin
+12	isition|orsitantest|iliaito[hookfoot]a
+13	sion|desedoubterde|lespaignol
+14	etduducdesauoieilsenbleauecs</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f161r/reading_fr.txt">reading_fr.txt</a></p><pre translate="no">duquel je vous ai escrit par l’autre chifre. Encor que, à la derniere fois que [?nous] les avons veuz à la feniere pour l’apoinctement de la querele du dit Gouvernet et du sieur de Glandaige, le dit Esdiguières monstra en estre fort aliené, jusques à nous dire que [?l’on] soubsonoit le dit sieur de ⟨Je vous diray⟩ [...] de la dite inteligence, et qu’il ne faloit pas qu’en ce cas on se doubta des Huguenotz pour ne haïr rien tant que l’Inquisition. Or si tant est qu’il i ait occasion de se doubter de l’Espaignol et du duc de Savoie, il [?semble] avec</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f161r/reading_en.txt">reading_en.txt</a></p><pre translate="no">… about whom I wrote to you in the other cipher. Although, the last time [?we] saw them at the fenière to settle the quarrel between the said Gouvernet and the sieur de Glandaige, the said Lesdiguières showed himself deeply opposed to it, going so far as to tell us that [?people] suspected the said sieur de ⟨I shall tell you⟩ [...] of the said secret dealings, and that one should in this case have no suspicion of the Huguenots, since they hate nothing so much as the Inquisition. Now if indeed there is reason to suspect the Spaniard and the duke of Savoy, it [?seems] with …</pre></details>
+<h3>fr. 15567 f. 160v ll. 1-15, March 1584 <span class="st partial">read in part</span></h3>
+<p>The wait for an answer from Savoy, an apparent warning about posts under His Highness, and a possible reference to Revol as a source of information.</p>
+<p class="muted">Builds coherent sentences, but under the read bar of 95% of words read as sense (92% of words read sure here); the holes are marked in the reading.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f160v/lines.tsv">lines.tsv</a></p><pre translate="no">line	signs	reading
+01	9 X 3 8 O S P 2 4 H + Q / &amp; 5 H L z q B H Q D 8 S P X r H 8 L S	du personaige, joinct que je me souviens
+02	4 X P H O S 5 r X Q L q P X ^ 9 H O 8 4 S 8 F 3 4 O Q L S	avoir souvent ouï dire à ses parens
+03	v W S Q b 4 S z m 5 DEL ^ q W 4 8 K Q S q 5 ^ K Q L 3	qu’il se faschoit là et estoit en
+04	4 H L 8 9 Q z 8 v W L 4 X P ◊ q 3 P H L z q 9 8 O	paine de ce qu’il n’avoit poinct de
+05	8 S 3 P L S 8 9 X 9 r z a 8 S 4 X 5 ◊ Q S3 O 8 S Q	response du duc de Savoye. [?Présentement]
+06	L K 8 D Q L q H W c 8 r O / Q S z O H q / v W F Q	il leur escrit qu’il se
+07	b 4 S z m 8 S Q D 1 W 4 6 W Q D 8 L q 8 L z 8 k Q	fasche semblablement en cele
+08	S3 P X O 8 q T X H W L Q q 4 S z m 8 T r 4 S 8 O Q K	cour et qu’il ne tasche qu’à se
+09	H O 8 n 9 P 2 S2 L q Q S 3 8 O 4 L z 8 a 8 S q O 8 6 H	retirer, donant esperance d’estre
+10	8 L q P S K 9 Q O 8 q 5 r O barredPair box S2 1 / D 4 L 9 Q 8 L w	bientost de retour. [...] [?Mande] en
+11	X q O Q / v W / L 8 / b 4 r W q / 3 W X S / B z 8 X 7 v 4 r	outre qu’il ne fault plus que ceux qui
+12	P ^ L q 8 S q 4 K 9 8 S 5 L S2 W q Q A 8 S 4 Z 8 L	[?avoint] estat de son Altese
+13	a 8 L q 9 4 X P H O 3 W X S n H 8 L / &amp; Q S z 4 ◊	[?s’attendent] d’avoir plus rien. Je scay
+14	v W b O Q T X 8 L q Q D 5 L 15 9 8 O Q X P W / v 4 r	qu’il frequente [?mon] [?dit] de Revol, qui
+15	O 4 D 8 H k Q X O D w ◊ 8 L 9 8 S P L 9 Q O z 8 T X	aura meilleur moyen de sonder ce</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f160v/decryption.tsv">decryption.tsv</a></p><pre translate="no">01	dupersonaige|ioinctqueiemesouuiens
+02	auoirsouuentouidireasesparens
+03	ilsefascho{del}itlaetestoitenp
+04	ainedeceilnauo[◊]tpoinctder
+05	esponseduducdesauo[◊]ecrese
+06	ntementilceur|escrit|ilse
+07	faschesemblablementencele
+08	couretquilnetaschequaseret
+09	irerdonantesperancedestrebi
+10	entostderetour[barredPair][box]ab|mandeeno
+11	utre|il|ne|fault|plus|queceuxiau
+12	ointestatdesonaltesesapen
+13	dentdauoirplusrien|iesca[◊]
+14	ilfrequentemon[15]dereuol|iau
+15	rameileurmo[◊]endesondercequ</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f160v/reading_fr.txt">reading_fr.txt</a></p><pre translate="no">du personaige, joinct que je me souviens avoir souvent ouï dire à ses parens qu’il se faschoit là et estoit en paine de ce qu’il n’avoit poinct de response du duc de Savoye. [?Présentement] il leur escrit qu’il se fasche semblablement en cele cour et qu’il ne tasche qu’à se retirer, donant esperance d’estre bientost de retour. [...] [?Mande] en outre qu’il ne fault plus que ceux qui [?avoint] estat de son Altese [?s’attendent] d’avoir plus rien. Je scay qu’il frequente [?mon] [?dit] de Revol, qui aura meilleur moyen de sonder ce</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f160v/reading_en.txt">reading_en.txt</a></p><pre translate="no">… of the man. Besides, I remember often hearing his relatives say that he was vexed there and was troubled because he had received no answer from the duke of Savoy. [?Now] he writes to them that he is likewise vexed at that court and that he seeks only to withdraw, holding out the hope of being back soon. [...] [?He reports] further that those who [?held] office under His Highness should [?expect] nothing more. I know that he keeps company with [?the aforementioned] de Revol, who will have a better way to sound out what …</pre></details>
+<h3>Hautefort to Villeroy, fr. 15568 ff. 207r–209v, continuous six-page edition <span class="st partial">read in part</span></h3>
+<p>Calignon reports the duke of Savoy’s offer to Lesdiguières and the warning sent to the king of Navarre. Hautefort assesses what he heard and the risk to France if the young prince falls.</p>
+<p class="muted">Builds coherent sentences, but its word share is at or above the 95% read bar, and it stays read in part for another reason stated on this page (98% of words read sure here); the holes are marked in the reading.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f207r/lines.tsv">lines.tsv</a></p><pre translate="no">line	signs	reading
+01	M~ W box G straight1 G n-small loop-V open-bowl large2 H Q z r ^ a 8 4 X 5 a&#x27; O divider w O2 H F G r	Monsieur, [...] je cuide avoir omis à vous
+02	P X S 9 ^ n Q X° c 4 W 8 q O Q B H 8 12 G ^ Q L a Q n f H 8 O W a&#x27; Q r g S z n ^	dire par la letre que je vous ay en dernier lieu escrite,
+03	K Q q 5 X S3 m 4 L K c 8 X P ^ G + Q 9 r F H 8 r n a Q S 8 ^! X O 8 q	touchant le voiage du sieur de Ségur et
+04	9 X z w L F Q H k a&#x27; 8 n S3 G W H ^! L P f 8 L 4 k Q gamma G H + f 8 B 5 r	du conseiller Calignon en Alemaigne, que, oultre
+05	c K n Q W 8 S 1 J ^ X 8 F a r O w ^ 9 Q &amp; v W small-v ^ z z Z 5 O q Q 8 S	les [?bagues] du roy de Navarre qu’ilz y [...] portées,
+06	H c f ^ 4 r P ^ q B z ^ L T X G f q Q D H c 8 F S3 r S 8 L 9 Q L th 8	il n’i avoit que cinquante mil escus en deniers.
+07	n F 4 X S r n 3 W X S W 8 15 S3 4 W a&#x27; + L w L D 4 9 8 3 r ^ S	Au surplus, le dict Calignon m’a depuis
+08	O G z 5 f K Q S3 P O2 8 arch r Q W B 3 8 X a Q q 8 gamma Z F G r 4 L K	raconté comme quelque peu de temps avant
+09	W 4 gamma 5 O q 9 8 F 3 a&#x27; J n q W Q ^! 5 X r 8 n L Q X O a 8 r H k	la mort d’Espiart, le gouverneur de Vileneuve
+10	Q L 8 X r 8 a G S K 9 X B c H W L Q gamma 4 S z 8 r 9 ^ n Q 4 X	d’Ast, duquel il ne m’a sceu dire autrement
+11	K O Q D 8 f q W Q L blotted 5 gamma w X c 8 a Q F H + f Q n S H L 5 f	le [?nom] ou le designer, sinon
+12	v W F 4 X-flat 8 k Q c 8 S 8 H ^! f Q X r 4 W 8 7 G L a n Q 8 K	qu’il s’apelle le seigneur Alexandre et
+13	v c 4 G q O Q F b P ^ S 33 8 J gamma 5 L 17 a 8 hooked-FF c X ^ gamma 4 L 9 4	qu’il a autres fois esté à Monsieur de [...], lui manda
+14	arch r H W G X w ^ K 4 z 5 O2 r f H T X Q O 4 r 8 z W r ^ 9 Q	qu’il avoit à communiquer avec lui de
+15	c 4 X° q a Q gamma w f 17 a 8 tied-X 9 8 S3 m 5 F 8 a Q K 16 F + n G	la part de Monsieur de [...] de chose de très grande
+16	f a g H gamma 3 5 n q 4 L z Q S3 w f z 8 n L G f q c 8 DEL	importance, concernant le
+17	DEL 6 H 8 f a X 15 Q F a H ^! r a&#x27; 8 n Q S 8 K 9 Q 7o F 5 L	bien du dict Esdiguières et de tout son
+18	X° K ^ 4 DD W 8 15 17 a 8 F 9 H + r H Q O 8 F f Q X 5 r W	parti. À quoy le dict sieur d’Esdiguières ne voulut
+19	r K S ^ q w F K b Q n 8 O Q S Z w L F 8 4 H f S Q L G 9 X	si tost fere response, ains en advertist
+20	8 n K H F q * 9 Q &amp; divider v W r ^ gamma 4 L a G 9 8 S z 4 X 5 H n	roy de Navarre, qui lui manda de sçavoir
+21	B S3 8 F K P ^ q S X O DD a&#x27; W G A H ^! f 4 z 8 n K 4 H L H 5	que c’estoit. Sur quoy il assigna certain jour
+22	X O G r W H Q X 9 8 n w D 5 c P f 3 n Q F a 8 + 4 Z K W	au lieu de Romolon près de Gapt. Là
+23	G 5 X F 8 S q 4 L q O Q f a r W 8 F 5 H n 3 O Q S3 8 9 4 L K	où, s’estant rendu le soir précédant,
+24	4 hookfoot P gamma Z G H ^ f Q 9 8 3 W X S ^ 8 r n F + Q L K H W bs m 5 O2	[?acompaigné] de plusieurs gentilzhommes
+25	8 S a Q F 5 L X° q ^ c Q W 8 f 9 8 D 4 H L S X O c 8 F S Q 3	de son parti, le lendemain sur les sept
+26	q w X m r H z K m 8 X n Q S a r D 4 q ^ f a&#x27; W 4 k G J W 8 1 G	ou huict heures du matin il ala à l’ébat…</pre></details>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f207v/lines.tsv">lines.tsv</a></p><pre translate="no">line	signs	reading
+01	K a X z 5 r F q Q B W 8 15 3 Q O S 5 2 4 H ^! 8 a Q X w ^ K r 8	l’ébat du cousté que le dict personaige devoit venir
+02	f ^ O S G L F B 4 X S3 r f 9 Q S G z 5 gamma 3 4 + L H Q 8 f F S3 Q	sans que aucun de sa compagnie en sceut
+03	X q n a&#x27; 8 L Q q W 4 ^ G f K O 8 L z P f q n Q W X ^ 9 8 gamma 4 L	rien. Et l’aiant rencontré, lui demanda
+04	a G P X z Q S q B c 4 k 5 ^ K H W n Q F 3 w L a B S3 8 F q	où c’est [?qu’il] aloit. Il respond que c’estoit
+05	P ^ K 9 8 r Q n F gamma 5 f 17 a 8 clear-Je clear-vous clear-diray long-minims G long-minims v-loop low-e long-minim	devers Monsieur de [...].
+06	low-e G hooked-FF 3 n H 8 9 Q a 8 gamma 8 X O Q n ^ W c 4 hookfoot P n 9 G 8 K a Q gamma	Prié de demeurer, il l’acorda et demeura
+07	8 X O J W 4 q 5 r K W 8 H 5 r n G X Q z q r 7 9 X O G f q W Q	là tout le jour avec [?eux]. Durant lequel,
+08	B c F 8 S K 4 L q Q F arch X J O K 8 S W 8 15 17 G W Q 7 4	s’estant esquartés, le dict sieur Alexandre,
+09	f 9 n 8 4 3 O Q S Z c X S H 8 r F 3 O Q triangle-loop G S3 8 S Q q 4 a H X	après plusieurs préfaces et adjurations,
+10	n 4 K a&#x27; 5 f F 15 G r 15 8 S a H + X ^ Q O 8 F v W 4 X P ^ q	dict au dict Esdiguières qu’il avoit
+11	z m G O ^! Q 9 8 S w L 4 W q Q A 8 c X ^ a H n Q B k 8 G r 5 ^ q	charge de son Altese lui dire qu’ele avoit
+12	X L 8 K O Q S + n 4 f 9 8 Q L K O 8 Z n H f F Q 8 L gamma G ^ f	une très grande entreprinse en main,
+13	Q L W 4 B k 8 Q k Q S 8 n 5 ^ q K 8 k Q gamma 8 f K G a F H S K	en laquelle elle seroit tellement adsistée
+14	8 Q 9 8 F 3 n ^ L z H Z 4 X W 7 Z O a&#x27; f S3 8 S 9 Q c G z m	des principaulx princes de la chrestienté
+15	O Q F q H 8 f K Q v k L 8 F Q f 3 5 X r P ^ K B 6 8 4 X S3	qu’il ne s’en pouvoit que beaucoup
+16	5 r Z 8 S 3 Q n 8 O B X° gamma ^ z 8 W 4 3 5 X r w ^ K q H O Q n	espérer, que parmi cela pouvoit tirer
+17	X L 8 W P f ^! r Q S X ^ q Q 9 8 + X Q Lv 8 divider F divider 8 q B S z 4 S3	une longue suite de guerres. Et que, sçachant
+18	m 4 f K S G 15 Q J W K 8 A Q z w O2 8 c Q 15 17 9 Q S a H ^! X	sa dicte Altesse comme le dict sieur d’Esdiguières
+19	^ 8 n Q S 33 5 ^ q z 4 X G k H 8 O divider Q DEL q 3 8 O S 5 2 4 H ^! Q	estoit cavalier et personaige
+20	Z P X n F X ^ r O 8 X L Q b 5 O q r f 8 Q k 8 a 8 S H n w ^	pour suivre une fortune, elle désiroit
+21	K W Q D 3 c 5 ^ Q O W X ^ 1 G H k 8 O P ^ K c 4 z G n q Q	l’emploier, lui baileroit la carte
+22	6 W J f S3 m Q 3 P X n z 5 O2 G f 9 Q O 4 z G X 4 k 8 O ^ Q P	blanche pour comander à cavalerie ou
+23	X G H L bowl 4 f q Q O a&#x27; 8 5 r 1 a&#x27; Q L S H W 4 a&#x27; D 5 ^ K gamma ^ q	à infanterie, ou bien, s’il aimoit [?mieulx]
+24	r W 7 b 8 O Q + X 8 Lv Q 4 X° q c X ^ 8 L 9 P 2 Q O 5 ^ K c 8	fere guerre à part, lui en doneroit le
+25	D P ^ Q L B S H W F Q X 5 r c w ^ K n 8 S 5 r W a O Q 9 ^ 8 L	moien. Que s’il se vouloit resouldre d’i entendre…</pre></details>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f208r/lines.tsv">lines.tsv</a></p><pre translate="no">line	signs	reading
+01	q Q f 9 O Q H W c X ^ 8 f X° c 8 O 5 ^ K 4 3 n 8 S Z W X F w r c q	entendre, il lui en parleroit après plus oultre.
+02	O 8 divider T X 4 c m P n S W Q 15 8 F 9 H + X a&#x27; Q O 8 S c r ^ a 8 gamma 4 L	Qu’alhors le dict Esdiguières lui demanda
+03	9 G S a&#x27; W Q * 9 8 &amp; Q F q 5 ^ K a 8 W 4 X° q H Q 8 K S a&#x27;	si le Roy de Navarre estoit de la partie et si
+04	z 8 F q 5 ^ K S3 m P S Q v 3 8 X W q ink-at-foot K 5 X n L 8 O 4 X Z O	c’estoit chose qui peult tourner au
+05	8 H X 9 th z Q a H S3 8 W X ^ 5 r 9 Q S w f X° q ^ c 8 15 3 Q O S P	prejudice d’icelui ou de son parti. Le dict personaige
+06	2 4 H ^! 8 O Q S 3 w L 9 H q v c f Q L 4 X P ^ K 3 5 H L S3 q Q L z	respondit qu’il n’en avoit poinct encores
+07	w O Q S 8 F q 8 O H Q f z 5 O2 X L H B 4 r 15 * 32 B S H W r w	esté rien comuniqué au dict Roy, mais que s’il vouloit
+08	X c P ^ K H W 8 L S Q O P ^ K 8 q B 3 w X n c 8 gamma 5 H f + F z 8	il en seroit, et que pour le moings c’estoit
+09	S q P ^ K S3 m 5 F 8 v O Q X H 8 L 9 O w ^ K G W 4 a X J f q G H	chose qui reviendroit à l’advantaige
+10	+ 8 9 Q z 8 r 7 a 8 c Q r n X° q ^ 3 5 X n W Q S Z w X r 5 H O	de ceux de leur parti pour les pouvoir
+11	3 W X S ^! 4 O Q L K H n 9 8 W 4 Z 8 O S Q z X q H w f 9 P L K	plus garentir de la persecution dont
+12	H W bs 8 S q overwritten P ^ 8 f K gamma 8 L 4 S3 Q S K G f q 33 v W 4 X P	ilz estoient menacés. Tant est qu’il avoit
+13	^ K G S Q n 8 F 5 X W a O 8 X° q H S3 r c H Q O 8 gamma Q L K B c 4	à se resouldre particulierement. Que là-desus
+14	9 Q A X S c 8 15 Q S a H + X th 8 O Q F S Q q O w X r 4 L q S r O 3	le dict Esdiguières, se trouvant surpris,
+15	n H S F 4 a X E L z Q 4 9 8 a H n Q S3 P O2 8 H c 8 S q 5 ^ K X	s’advancea de dire, come il estoit voué
+16	P r 8 S Q O X H q 8 r n 4 X 15 * 9 8 &amp; L Q 3 w X r 5 ^ K	serviteur au dict Roy de Navarre, ne pouvoit
+17	overwritten Q r 5 X c P ^ K Z 8 L S 8 O 4 z m P S Q v f 8 b X F K	[?ne] vouloit penser à chose qui ne fust
+18	9 r F S3 8 X Q q r 5 W w L q Q a H z 8 c X ^ v b X S K z G	du sceu et volonté d’icelui, qui fust cause
+19	X S Q B c 8 15 3 Q O S P O2 4 H ^! 8 F G Lv 8 S q 4 9 5 L q W Q	que le dict [?personaige] s’arresta. Dont le
+20	15 S3 4 c H + f w L D 8 a H z K B W 8 a H z q Q S 9 H ^! X a&#x27; 8	dict Calignon me dict que le dict Esdiguières
+21	O Q F S 8 n Q 3 8 L q H F K 1 H 8 L Z 5 X O z Q v W 8 L Q X S	se repentist bien, pource qu’il en eust
+22	K 6 th Q L 4 3 O H f F 9 4 X 4 L q J a&#x27; + Q v c 8 L 9 5 2 G H f	bien aprins davantaige. Qu’il en dona incontinant
+23	S3 P L q H f 4 L K 4 a X H S E X * 9 Q &amp; S3 5 O2 Q 4 X A th	advis au Roy de Navarre, come ausi,
+24	4 H G L q 3 8 X G Z n Q S G 3 O H L F 9 X z G X-flat H q G th f 8	aiant peu après aprins du capitaine
+25	6 Q G X O 8 ^! 4 n 9 v 4 X 5 ^ K 8 S q Q D G n 8 S z m 4 W a Q S 4	Beauregard, qui avoit esté mareschal de sa
+26	S3 w D 3 4 H + f th 8 W Q F D Q S D 8 F 9 H S z P X O F B 12 G X	compaignie, les mesmes discours que vous avés…</pre></details>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f208v/lines.tsv">lines.tsv</a></p><pre translate="no">line	signs	reading
+01	8 S Q L q 8 f 9 r S a H S3 Q W X th H c W Q S3 5 f F 8 H k 4 a	… avés entendus d’iceluy, il le conseilla
+02	8 L 4 9 X Q O q th n W 8 * 9 8 &amp; v W Q 3 P X Lv 5 ^ K b 8 O Q	d’en advertir le Roy de Navarre, qui le pourroit fere
+03	8 L q Q L 9 O 8 4 X * 8 K G a H w X 7 q G B W Q 15 S3 G X-flat H K 4 H	entendre au Roy, et adjouxta que le dict
+04	f Q 6 8 4 X O Q ^! G n a 4 X P ^ q G A Q r n 8 W 8 9 H z q 17 9 Q S a H	capitaine Beauregard avoit aseuré le dict sieur
+05	+ r th 8 O Q S DEL f 8 c 4 X w H n 3 P H f S3 q K Q r G S G D 4 H 8 S	d’Esdiguières ne l’avoir poinct teu à sa Majesté.
+06	K Q 12 F z 4 X Q S gamma H 8 r W 7 D P L 17 S3 Q arch X 8 f Q F K 3	Vous scavés mieulx, Monsieur, ce qu’en est.
+07	5 X O W 8 gamma P a&#x27; f S L 8 16 F X c q 8 H W Z G S 9 Q z 8 v c	Pour le moins ne résulte-t-il pas de ce qu’il
+08	12 G 3 W Q X gamma 8 L D 4 L a Q O 6 H 8 f 12 9 a&#x27; O 4 H ^ 8 B W	vous a pleu m’en mander. Bien vous dirai-je que
+09	m 5 n S B gamma w f 17 9 Q gamma 4 X + H n 5 f Q q D P ^ b X S gamma 8	lorsque Monsieur de Maugiron et moi fusmes
+10	F 4 c G bowl 8 L H Q O 8 3 5 r n 4 X-flat w H L z q 8 n c G T	à la feniere pour apoincter la
+11	r 8 O Q k 8 9 Q S 17 F a 8 + W G f a 4 H ^! 8 Q K 9 Q +	querelle des sieurs de Glandaige et de
+12	5 X r Q O L 8 q 4 W G X 8 n H K Q W 8 15 Q S 9 a&#x27; ^! X H	Gouvernet, à la vérité le dict Esdiguières
+13	Q O 8 F 20 q 5 X z m 8 4 B c B S3 m w S 8 v O 8 r Q f P	nous [?toucha] quelque chose qui revenoit
+14	^ K G z 8 a H F S3 P X O S 32 S3 Q b X S q Q L K 8 O	à ce discours, mais ce fust en
+15	D 8 S F H ^! 8 f Q O 4 X W 7 Q K F H X 4 + r Q S B 9 8	termes si généraulx et si vagues que de
+16	gamma 4 X° q H Q L 8 F z G X 5 ^ S B c b w L a 8 gamma Q f K ^ 9 8	ma part je ne scavois quel fondement y
+17	X 5 H n bowl 8 n Q 8 q D P H f F gamma Q S 8 gamma 1 W OVER H W 8 S q O	devoir fere, et moins me [?semble-t-il] estre
+18	8 4 Z n 5 3 w F 9 8 f a P 2 8 n G 9 X a&#x27; S 4 fork 8 f a r gamma 8	à propos d’en doner advis, atendu
+19	S 8 Q gamma 8 f q W 4 ^ O G L 9 Q X n a r 14 Q q 9 8 S 3 8 O	[?mesmement] la [?grandeur] du faict et des
+20	F 5 2 4 H + Q S B W 5 f ^ gamma Q F c w ^ K 4 X A H B a&#x27; Q	personaiges que l’on y mesloit. Ausi que je
+21	f 8 X c Q W P ^ S H n L 8 c 8 gamma 5 H 8 f a Q X° c 8 O q 4 L K	n’eu le loisir ne le moien de parler tant
+22	3 8 X S 5 H q G X° K G r 15 Q S 9 H ^! X a&#x27; 8 O Q F Z P X n	peu soit à part au dict Esdiguières pour
+23	W Q L b Q O 8 9 Q z W 4 a&#x27; n 8 O 3 c X F X° q a&#x27; z X W H 8 O	l’en fere declairer plus particulièrement
+24	8 gamma Q f K # F r r curl b mdown 40 psi a&#x27; 8 12 Q S S3 O H S z Q S3	[...]. Je vous escris ceci,
+25	^ D P f 17 Z 5 X n w 1 q 8 gamma 3 Q 16 O 4 z Q B 12 D 4 X Q S z	Monsieur, pour obtemperer à ce que vous m’avés ci-devant…</pre></details>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f209r/lines.tsv">lines.tsv</a></p><pre translate="no">line	signs	reading
+01	^ 9 8 X 4 L q gamma G f a Q B S 4 gamma G H Q S K 8 r 5 X W w	… ci-devant mandé que Sa Majesté vouloit
+02	^ K T r Q H 8 3 O H L S Q Z 8 a&#x27; L 8 G 3 Q L 8 q O Q n S3 8	que je prinse peine à pénétrer ce
+03	14 F H 9 4 a X 8 f q r n Q H 8 L 3 5 X Lv P ^ S 4 X-flat O 8	faict, si d’adventure j’en pourrois
+04	f 9 DEL n Q B c B z m 5 S Q T X 8 ^ 3 8 r W q a 5 2 8 n c	aprendre quelque chose [?qui] y peult doner
+05	X gamma H Q O 8 a&#x27; Q 12 9 H O 4 a&#x27; G r A a&#x27; B W Q 15 S3 4 c H ^! L	lumière. Je vous dirai ausi que le dict Calignon
+06	5 f gamma 8 b Q H S q z 8 9 a&#x27; S z P X O F 7o 4 r W w L + X W q O	me feist ce discours tout au long, ultro
+07	P Q K a 8 c X ^ gamma 8 S gamma Q S 4 L F B H Q W r ^ 8 f Q X A 8	et de lui-mesme, sans que je lui en eusse
+08	a 5 2 8 4 X z r f G O ^! r gamma 8 L q f Q P hookfoot 4 S H w L f Q 9 8	doné aucun argument ne occasion, ne
+09	X 4 L K f 8 4 3 O 8 S v c gamma 8 L Q X S K 14 W 5 X r Q O q r n	devant ne après qu’il m’en eust faict l’ouverture.
+10	8 Q L S P O2 8 gamma 5 L 17 W 8 7o S Q gamma 6 W 8 n Q X 8 f H O c G	En somme, Monsieur, le tout semble revenir là,
+11	B c 5 L 9 Q X P ^ K 4 r w H O gamma ^ S Q L W 4 q Q S K 8 9 8	que l’on devoit avoir mis en la teste de
+12	S3 Q H 8 X f Q 3 O H f z 8 X L Q 5 Z a&#x27; f H P L a 8 S 4 hookfoot O 5	ce jeune prince une opinion de s’accroistre
+13	H F q 16 9 8 W G n X ^ f Q 8 K 9 a&#x27; A H 3 4 q a&#x27; 5 L a 8	de la ruine et disipation de
+14	z 8 S q Q S K G K Q q v W S Q O 5 ^ K W 8 S3 m 8 b 9 Q	cest Estat et qu’il seroit le chef de
+15	c 8 L K n Q Z O H f S 8 a H 8 X r Q X H k 8 v W 4 H q 1 a&#x27; Q	l’entreprinse. Dieu veuille qu’il ait bien
+16	f 3 Q n 9 X z 8 S q Q b P k Q P Z H L a&#x27; 5 f 8 q X w W P	perdu ceste fole opinion et [?volonté],
+17	K 8 z 4 n H W 33 b w n K 4 z O G H f a n 8 v c f 8 L	car il est fort à craindre qu’il n’en
+18	O 4 6 G fork 8 O H Q L q 4 L a a&#x27; S v W S 8 O 4 8 L Q F 3 8	rabate rien tandis qu’il sera en
+19	O 4 L z Q 9 4 X P a&#x27; n W X L 8 9 Q S H f b G L q 8 S	espérance d’avoir l’une des infantes
+20	a 8 S 3 4 H + L Q 4 H L S a&#x27; B ^ 8 L K 8 L F v c 8 L	d’Espaigne, ainsi que j’entens qu’il en
+21	Q S q bowl 5 n K Z 8 O S X 4 9 8 7o 8 S flourished-f H X-overwritten W L Q S q	est fort persuadé. Toutesfois, il n’est
+22	Z 4 F B c 8 K Q D 3 F L Q b 4 z 8 f G H S q O Q 9	pas que le temps ne face naistre
+23	8 F z m 5 S 8 F v c X ^ b Q O w L q P X r O H n W 8	des choses qui lui feront ouvrir les
+24	S ^ Q X 7 W 5 X S q Q O P L K 9 Q z 8 F K 8 Lv Q r n 8	ieux, l’ousteront de cest erreur
+25	K W Q O 8 L 9 n P f K 3 Q X q Q S K n 8 X L Z Q r 3 c	et le rendront peut-estre un peu plus…</pre></details>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f209v/lines.tsv">lines.tsv</a></p><pre translate="no">line	signs	reading
+01	r F 4 9 X H S 8 S3 5 O2 Q z 8 O q G H L Q D 8 f K 20 4 X	plus advisé, comme certainement nous
+02	P f F w W 8 9 Q S H O 8 n 3 P X n 20 8 S q O Q G gamma 5 L	avons [?à] le desirer, pour nous estre à mon
+03	G a r H S K O 5 Z 3 W r F G 3 O w Z 5 S H 8 L Q 9 a&#x27;	advis trop plus à propos, je ne
+04	F 3 4 S F 8 X c 8 gamma Q f q c 8 O Q q 8 L H n Q f 13 4	dis pas seulement le retenir en [?bonne]
+05	D a&#x27; q ^ Q 32 G X A H c 8 S3 5 L F Q O X 8 O Q f S w L 8	amitié, mais ausi le conserver en son
+06	F K O 8 B S H W X 8 f 5 th q G S Q 3 8 O 9 n 8 S3 4 n K Q	estre, que s’il venoit à se perdre. Car
+07	W S Q Z 5 X Lv P th q 3 O Q X 4 W P H O a 8 S G n X H f	tel se pourroit prevaloir de sa
+08	8 v c 20 DEL 8 L O Q X H 8 L a O 5 ^ q K O 5 3 Z W X S + O	ruine qu’il nous en reviendroit trop plus
+09	4 L 9 a w O2 G H ^! Q B 20 f 8 3 5 X r P L F Z O Q X 5 a&#x27; n	grand domaige que nous ne pouvons prevoir.</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f207r/decryption.tsv">decryption.tsv</a></p><pre translate="no">01	?l?a[straight1]a[n-small][loop-V][open-bowl][large2]iecuideauoir[divider]omisau
+02	ousdireparlaletrequeievousaiendernierlieu?scri
+03	tetouchantleuoiagedusieurdeseguret
+04	duconseiliercalignonenale[gamma]aignequeou
+05	ltrelessaiuesduroidenauarrequil[small-v]iccportees
+06	ilniauoitquecinquantemilescusendenie
+07	rsausurpluslelcalignonmadepuis
+08	racontecome[arch]uelquepeudete[gamma]psauant
+09	la[gamma]ortdespiartlegouuerneurdeuil
+10	eneuuedastduquelilne[gamma]asceudireau
+11	trementlen[blotted]o[gamma]ouledesignersinon
+12	quilsa[X-flat]eleleseigneuualexandreet
+13	quilaatresfois[33]ea[gamma]onsieurde[hooked-FF]lui[gamma]anda
+14	[arch]uilauoitacomuniquerauecluide
+15	lapartde[gamma]onsieurde[tied-X]dechosedet?sgra
+16	nd?i[gamma]portanceconcernantle{del}
+17	{del}biendulesdiguieresetde?son
+18	partia?lelsieurdesdiguieresneuoul
+19	utsitostfereresponseainsenadu
+20	ertistroidenauarre[divider]quilui[gamma]andadescauoir
+21	quecestoitsur?ilasignacertainio
+22	uraulieuderomolonpresdegaptl
+23	aousestantrendulesoirprecedant
+24	a[hookfoot]o[gamma]paiinedeplusieursgentil?hom
+25	esdesonpartilelendemainsurlessep
+26	touhuictheuresdumatinilalaalesa</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f207v/decryption.tsv">decryption.tsv</a></p><pre translate="no">01	tducoustequelelpersonaigedeuoitue
+02	nirsansqueaucundesaco[gamma]pagnieensce
+03	utrienetlaiantrencontreluide[gamma]an
+04	daoucestquelaloitilrespondquecest
+05	oitdeuers[gamma]onsieurde[clear-Je][clear-vous][clear-diray][long-minims]a[long-minims][v-loop][low-e][long-minim]
+06	[low-e]a[hooked-FF]priedede[gamma]eurerilla[hookfoot]ordaetde[gamma]
+07	euralatoutleiourauectuxdurantle
+08	quelsestantes[arch]uarteslelsieuralexa
+09	ndreapresplusieuspre[triangle-loop]acesetadiu
+10	rationslaulesdiguieresquilauoit
+11	chargedesonalteseluidirequeleauoit
+12	unetresgrandeentreprinseen[gamma]ain
+13	enlaqueleeleseroittele[gamma]entadsist
+14	eedesprincipaulxprincesdelach
+15	restientequilnesenpouuoitquebeauc
+16	oupespererquepar[gamma]icelapouuoittirer
+17	unelonguesuitedegueue[divider]s[divider]etquescac
+18	hantsalealtesecomelelsieurdesdigu
+19	ieres[33]oitcaualier[divider]e{del}tpersonaige
+20	poursuiureunefortuneeledesiroi
+21	tlemploierluisaileroitlacarte
+22	blanchepourcomanderacaualerieo
+23	uain[bowl]anterieousiensilaimoit[gamma]it
+24	ulxferegueueapartluiendoneroitle
+25	moienquesilseuouloitresouldredien</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f208r/decryption.tsv">decryption.tsv</a></p><pre translate="no">01	tendreilluienparleroitapresplusoult
+02	re[divider]qualhorslelesdiguieresluide[gamma]an
+03	dasileroidenauarreestoitdelapartieetsi
+04	cestoitchosequipeult[ink-at-foot]tourneraupr
+05	eiudicediceluioudesonpartilelperso
+06	naigeresponditquilnenauoitpoinctenc
+07	oresesteriencomuniqueaulroi[32]quesiluo
+08	uloitilenseroitetquepourle[gamma]oingsce
+09	stoitchosequireuiendroitaladuantai
+10	gedeceuxdeleurpartipourlespouuoir
+11	plusgarentirdelapersecutiondont
+12	il?est[overwritten]oient[gamma]enacestant[33]quilauo
+13	itaseresouldreparticuliere[gamma]entquela
+14	desuslelesdiguieressetrouuantsurp
+15	rissaduanceadedirecomeilestoitu
+16	oueseruiteuraulroidenauarrenepouuoit
+17	[overwritten]euouloitpenserachosequinefust
+18	dusceuetuolontediceluiquifustca
+19	usequelelpersomaigesauestadontle
+20	lcalignonmedictqueledictesdiguie
+21	resserepentistsienpourcequileneus
+22	tbienaprinsdauantaigequilendonain
+23	continantaduisauroidenauarrecomeausi
+24	aiantpeuapresaprinsduca[X-flat]itaine
+25	beauregardquiauoitestemareschaldesa
+26	compaignielesmesmesdiscoursquevousau</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f208v/decryption.tsv">decryption.tsv</a></p><pre translate="no">01	esentendusdiceluiilleconseilad
+02	enaduertirleroidenauarrequilepouuoitfere
+03	entendreauroietadiouxtaquelelca[X-flat]itai
+04	nebeauregardauoitaseureledictsieurdesdi
+05	guieres{del}nelauoirpoinctteuasamaies
+06	tevousscaues[gamma]ieulxmonsieurce[arch]uenestp
+07	ourle[gamma]oinsne?sulteilpasdecequil
+08	vousapleu[gamma]enmanderbienvousdiraiiequel
+09	horsque[gamma]onsieurde[gamma]augironetmoifus[gamma]e
+10	sala[bowl]enierepoura[X-flat]oincterlaq
+11	uereledessieursdeglandaigeetdeg
+12	ouuernetalaueritelelesdigui
+13	eres[20]toucheaquelquechosequireueno
+14	itacediscours[32]cefustenter
+15	messigeneraulxetsiuaguesquede
+16	[gamma]apartienescauoisquelfonde[gamma]entide
+17	uoir[bowl]ereetmoins[gamma]ese[gamma]sl[OVER]ilestr
+18	eaproposdendoneraduisa[fork]endu[gamma]e
+19	see[gamma]entlairandeurdu?etdesper
+20	sonaigesqueloni[gamma]esloitausiqueie
+21	neuleloisirnele[gamma]oiendeparlertant
+22	peusoitapartaulesdiguierespour
+23	lenferedeclairerplusparticulier
+24	e[gamma]ent[#]suu[curl]f[mdown][40][psi]ievousescriscec
+25	imonsieurpouroste[gamma]pe?racequevousmauesc</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f209r/decryption.tsv">decryption.tsv</a></p><pre translate="no">01	ideuant[gamma]andequesa[gamma]aiesteuoulo
+02	itqueieprinsepeineapenetrerce
+03	?sidaduentureienpouuoisa[X-flat]re
+04	nd{del}requelquechosequeipeultdonerl
+05	u[gamma]iereievousdiraiausiquelelcalign
+06	on[gamma]efeistcediscours?aulongultr
+07	oetdelui[gamma]es[gamma]esansqueieluieneuse
+08	doneaucunargu[gamma]entneo[hookfoot]asionnede
+09	uantneapresquil[gamma]eneust?louuertur
+10	eensome[gamma]onsieurle?se[gamma]blereuenirla
+11	quelondeuoitauoir[gamma]isenlatestede
+12	ceieuneprinceuneopiniondesa[hookfoot]ro
+13	ist?delaruineetdisipationde
+14	cestestatetquilseroitlechefde
+15	lentreprinsedieuueuilequilaitsie
+16	nperducestefoleopinionetuolo
+17	tecaril[33]fortacraindrequilnen
+18	raba[fork]erientandisquilseraenespe
+19	rancedauoirlunedesinfantes
+20	despaigneainsiqueientensquilen
+21	est[bowl]ortpersuade?es[flourished-f]i[X-overwritten]lnest
+22	pasqueletempsnefacenaistred
+23	eschosesquiluiferontouurirle
+24	sieuxlousterontdecesteueure
+25	tlerendrontpeutestreunpeupl</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f209v/decryption.tsv">decryption.tsv</a></p><pre translate="no">01	usaduisecomecertainement[20]au
+02	onsoledesirerpour[20]estrea[gamma]on
+03	aduistropplusaproposienedi
+04	spasseule[gamma]entlereteniren[13]a
+05	mitie[32]ausileconseruerensone
+06	strequesiluenoitaseperdrecarte
+07	lsepouuoitpreualoirdesaruin
+08	equil[20]{del}enreuiendroittropplusgr
+09	anddomaigeque[20]nepouuonspreuoir</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f207-209/reading_fr.txt">reading_fr.txt</a></p><pre translate="no">Monsieur, [...] je cuide avoir omis à vous dire par la letre que je vous ay en dernier lieu escrite, touchant le voiage du sieur de Ségur et du conseiller Calignon en Alemaigne, que, oultre les [?bagues] du roy de Navarre qu’ilz y [...] portées, il n’i avoit que cinquante mil escus en deniers.
+Au surplus, le dict Calignon m’a depuis raconté comme quelque peu de temps avant la mort d’Espiart, le gouverneur de Vileneuve d’Ast, duquel il ne m’a sceu dire autrement le [?nom] ou le designer, sinon qu’il s’apelle le seigneur Alexandre et qu’il a autres fois esté à Monsieur de [...], lui manda qu’il avoit à communiquer avec lui de la part de Monsieur de [...] de chose de très grande importance, concernant le bien du dict Esdiguières et de tout son parti.
+À quoy le dict sieur d’Esdiguières ne voulut si tost fere response, ains en advertist roy de Navarre, qui lui manda de sçavoir que c’estoit. Sur quoy il assigna certain jour au lieu de Romolon près de Gapt. Là où, s’estant rendu le soir précédant, [?acompaigné] de plusieurs gentilzhommes de son parti, le lendemain sur les sept ou huict heures du matin il ala à l’ébat du cousté que le dict personaige devoit venir sans que aucun de sa compagnie en sceut rien.
+Et l’aiant rencontré, lui demanda où c’est [?qu’il] aloit. Il respond que c’estoit devers Monsieur de [...].
+Prié de demeurer, il l’acorda et demeura là tout le jour avec [?eux].
+Durant lequel, s’estant esquartés, le dict sieur Alexandre, après plusieurs préfaces et adjurations, dict au dict Esdiguières qu’il avoit charge de son Altese lui dire qu’ele avoit une très grande entreprinse en main, en laquelle elle seroit tellement adsistée des principaulx princes de la chrestienté qu’il ne s’en pouvoit que beaucoup espérer, que parmi cela pouvoit tirer une longue suite de guerres.
+Et que, sçachant sa dicte Altesse comme le dict sieur d’Esdiguières estoit cavalier et personaige pour suivre une fortune, elle désiroit l’emploier, lui baileroit la carte blanche pour comander à cavalerie ou à infanterie, ou bien, s’il aimoit [?mieulx] fere guerre à part, lui en doneroit le moien.
+Que s’il se vouloit resouldre d’i entendre, il lui en parleroit après plus oultre. Qu’alhors le dict Esdiguières lui demanda si le Roy de Navarre estoit de la partie et si c’estoit chose qui peult tourner au prejudice d’icelui ou de son parti.
+Le dict personaige respondit qu’il n’en avoit poinct encores esté rien comuniqué au dict Roy, mais que s’il vouloit il en seroit, et que pour le moings c’estoit chose qui reviendroit à l’advantaige de ceux de leur parti pour les pouvoir plus garentir de la persecution dont ilz estoient menacés. Tant est qu’il avoit à se resouldre particulierement.
+Que là-desus le dict Esdiguières, se trouvant surpris, s’advancea de dire, come il estoit voué serviteur au dict Roy de Navarre, ne pouvoit [?ne] vouloit penser à chose qui ne fust du sceu et volonté d’icelui, qui fust cause que le dict [?personaige] s’arresta.
+Dont le dict Calignon me dict que le dict Esdiguières se repentist bien, pource qu’il en eust bien aprins davantaige.
+Qu’il en dona incontinant advis au Roy de Navarre, come ausi, aiant peu après aprins du capitaine Beauregard, qui avoit esté mareschal de sa compaignie, les mesmes discours que vous avés entendus d’iceluy, il le conseilla d’en advertir le Roy de Navarre, qui le pourroit fere entendre au Roy, et adjouxta que le dict capitaine Beauregard avoit aseuré le dict sieur d’Esdiguières ne l’avoir poinct teu à sa Majesté.
+Vous scavés mieulx, Monsieur, ce qu’en est. Pour le moins ne résulte-t-il pas de ce qu’il vous a pleu m’en mander.
+Bien vous dirai-je que lorsque Monsieur de Maugiron et moi fusmes à la feniere pour apoincter la querelle des sieurs de Glandaige et de Gouvernet, à la vérité le dict Esdiguières nous [?toucha] quelque chose qui revenoit à ce discours, mais ce fust en termes si généraulx et si vagues que de ma part je ne scavois quel fondement y devoir fere, et moins me [?semble-t-il] estre à propos d’en doner advis, atendu [?mesmement] la [?grandeur] du faict et des personaiges que l’on y mesloit. Ausi que je n’eu le loisir ne le moien de parler tant peu soit à part au dict Esdiguières pour l’en fere declairer plus particulièrement [...].
+Je vous escris ceci, Monsieur, pour obtemperer à ce que vous m’avés ci-devant mandé que Sa Majesté vouloit que je prinse peine à pénétrer ce faict, si d’adventure j’en pourrois aprendre quelque chose [?qui] y peult doner lumière.
+Je vous dirai ausi que le dict Calignon me feist ce discours tout au long, ultro et de lui-mesme, sans que je lui en eusse doné aucun argument ne occasion, ne devant ne après qu’il m’en eust faict l’ouverture.
+En somme, Monsieur, le tout semble revenir là, que l’on devoit avoir mis en la teste de ce jeune prince une opinion de s’accroistre de la ruine et disipation de cest Estat et qu’il seroit le chef de l’entreprinse.
+Dieu veuille qu’il ait bien perdu ceste fole opinion et [?volonté], car il est fort à craindre qu’il n’en rabate rien tandis qu’il sera en espérance d’avoir l’une des infantes d’Espaigne, ainsi que j’entens qu’il en est fort persuadé.
+Toutesfois, il n’est pas que le temps ne face naistre des choses qui lui feront ouvrir les ieux, l’ousteront de cest erreur et le rendront peut-estre un peu plus advisé, comme certainement nous avons [?à] le desirer, pour nous estre à mon advis trop plus à propos, je ne dis pas seulement le retenir en [?bonne] amitié, mais ausi le conserver en son estre, que s’il venoit à se perdre. Car tel se pourroit prevaloir de sa ruine qu’il nous en reviendroit trop plus grand domaige que nous ne pouvons prevoir.</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f207-209/reading_en.txt">reading_en.txt</a></p><pre translate="no">Sir, [...] I believe I omitted to tell you in my last letter, about the journey of the sieur de Ségur and Councillor Calignon to Germany, that apart from the king of Navarre’s [?jewels], which they [...] carried there, there were only fifty thousand écus in cash.
+Furthermore, the said Calignon has since told me that, a little before Espiart’s death, the governor of Villeneuve d’Asti sent word to Lesdiguières. Calignon could give me no further account of the governor’s [?name] or identity except that he was called Seigneur Alexandre and had formerly been in the service of Monsieur de [...]. The governor said he had something of great importance to communicate on behalf of Monsieur de [...], concerning the interests of the said Lesdiguières and his whole party.
+The said sieur de Lesdiguières was unwilling to give a prompt answer to this. Instead, he informed the king of Navarre, who sent him word to find out what it was. Thereupon Lesdiguières appointed a day at Romolon near Gap. He arrived there the previous evening [?accompanied] by several gentlemen of his party. The following morning, at about seven or eight, he went out for recreation in the direction from which the said man was to come, without anyone in his company knowing anything about it.
+On meeting the visitor, Lesdiguières asked where [?he] was going. The visitor replies that he was on his way to see Monsieur de [...].
+Asked to stay, he agreed and spent the whole day there with [?them].
+During that time, when they had drawn apart, the said Sieur Alexandre, after several preambles and solemn appeals, told the said Lesdiguières that he had instructions from His Highness to tell him that His Highness had a very great undertaking in hand. He said His Highness would have such support from the leading princes of Christendom that much could be hoped for, and that in the course of it a long series of wars could follow.
+The said Highness knew the said sieur de Lesdiguières to be a cavalryman and a man fit to pursue his fortune. His Highness wished to employ him and would give him carte blanche to command cavalry or infantry. Or, if he [?preferred] to make war on his own, His Highness would give him the means to do so.
+If Lesdiguières would make up his mind to consider it, Alexandre would tell him more about it later. Then the said Lesdiguières asked him whether the king of Navarre was involved, and whether the undertaking could harm the king or his party.
+The said man replied that nothing of it had yet been communicated to the said king, but that if the king wished, he would be part of it. At the very least it would benefit the people of their party by giving them greater protection against the persecution that they were threatened with. In any case, Lesdiguières had to decide for himself.
+At that the said Lesdiguières, taken by surprise, went so far as to say that, as a devoted servant of the said king of Navarre, he could not [?and would not] consider anything without the king’s knowledge and consent. That was why the said [?man] stopped there.
+The said Calignon tells me that Lesdiguières much regretted this, because he would have learned a good deal more. He sent word of it at once to the king of Navarre. Moreover, having heard shortly afterwards from Captain Beauregard, who had been marshal of his company, the same account that you have heard from him, he advised him to inform the King of Navarre, who could bring it to the king’s attention. He added that the said captain Beauregard had assured the said Sieur de Lesdiguières that he had not kept it from His Majesty.
+You know better, sir, how matters stand. At least that does not follow from what you were pleased to write to me about it.
+I can tell you that when Monsieur de Maugiron and I went to la fenière to settle the quarrel between the sieurs de Glandaige and de Gouvernet, the said Lesdiguières did indeed [?mention] something to us that bore on this account, but he spoke in such general and vague terms that, for my part, I did not know how much weight to give it. It [?seems] even less appropriate to report it, given [?especially] the [?importance] of the matter and the people said to be involved. Besides, I had neither the time nor the means to speak even briefly in private with the said Lesdiguières to have him explain it in more detail [...].
+I write this to you, sir, to comply with the instructions you previously sent me. You said His Majesty wished me to take pains to get to the bottom of this affair, in case I could learn anything [?that] might shed light on it.
+I will also tell you that the said Calignon gave me this account at length, unprompted and of his own accord. I gave him no grounds or occasion to do so, either before or after he broached it with me.
+In short, sir, it all seems to come down to this. Someone must have put it into this young prince’s head that he could advance himself through the ruin and breakup of this state and that he would lead the undertaking.
+God grant that he has indeed abandoned this foolish notion and [?intention]. There is good reason to fear that he will give up none of it while he hopes to marry one of the Spanish infantas, as I understand he is firmly convinced he will.
+Nevertheless, it is bound to happen that time will bring about things that open his eyes, draw him out of this error and perhaps make him a little more prudent, as we certainly have [?reason to] wish. For in my judgment it is far better for us, I say, not merely to keep him in [?good] friendship, but also to preserve him in his present condition, than if he were to come to ruin. Someone could take advantage of his ruin in such a way that we would suffer far greater harm than we can foresee.</pre></details>
+<h3>fr. 15567 f. 161v, the eleven closing cipher lines, Grenoble, 16 March 1584 <span class="st partial">read in part</span></h3>
+<p>The isolated bastion would be of little use. If the Huguenots are given longer to return their fortified towns, Hautefort asks that they be made to return the artillery.</p>
+<p class="muted">Builds coherent sentences, but its word share is at or above the 95% read bar, and it stays read in part for another reason stated on this page (98% of words read sure here); the holes are marked in the reading.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f161v/lines.tsv">lines.tsv</a></p><pre translate="no">line	signs	reading
+01	O2 8 L z Q / 4 X 6 P r q 9 8 W r L 9 8 S a Q X 7 b 4 X 7 1 P r	Commencé au bout de l&#x27;un des deux fauxbourz,
+02	O v X° z Q B S H W P L X Q L 5 ^ q 4 8 S q O Q 3 O Q A 8 / W Q 15	parce que si l&#x27;on venoit à estre presé, le dit
+03	1 4 S q H k P L / f Q / S 8 O X H O P ^ q 9 Q O H 8 L 4 H L S H q 5 r K	bastilon ne serviroit de rien ainsi tout
+04	S Q X W 8 q S 8 3 4 O 8 S H 9 4 a X Q L q r O 8 DEL 4 9 X H S P	seul et separé. Si d&#x27;adventure advisoit
+05	^ q a 8 3 O P W 5 L + Q O 4 X 7 m X + r Q L P q v / W Q K 8 O D Q	de prolonger aux Huguenotz le terme
+06	9 8 O 4 L 9 O 8 W Q S 3 W 4 z 8 S a 8 S 8 r O q Q / S P X r Q L 8 S	de randre les places de seurté, souvenés
+07	X 5 r S F H W k 5 X F / 3 W 4 H z q / B / 4 X D P H L + S / Q L z 8	vous, s&#x27;il [?vous] plaict, que au moings en ce
+08	3 4 H S / 5 L W 8 X O / b 4 z Q / O 8 L 9 n Q W 4 n q H k 8 O &amp; 8 / Q	païs on leur face rendre l&#x27;artilerie, et
+09	q v W o Q X O / S P ^ q / 9 8 C2 Q L 9 r / a 8 L b Q O 8 triangle-loop Q n 8 P X 4 r 5	qu’il [?leur] soit defendu d&#x27;en fere fere ou avoir
+10	H O / 9 4 X q n 8 / X° z Q B S3 8 S q z 8 B 3 W X S 20 q H 8 L K 8 L	d&#x27;autre, parce que c&#x27;est ce que plus nous tient en
+11	z O 4 H L z q Q 9 8 X 7	craincte d&#x27;eux.</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f161v/decryption.tsv">decryption.tsv</a></p><pre translate="no">01	[O2]ence|auboutdelundesdeuxfauxbou
+02	riparcequesilonuenoitaestreprese|le[15]
+03	bastilon|ne|seruiroitderienainsitout
+04	seuletseparesidaduenture{del}aduiso
+05	itdeprolongerauxhuguenoti|leterme
+06	derandrelesplacesdeseurte|souuenes
+07	uoussillous|plaict|que|aumoings|ence
+08	pais|onleur|face|rendrelartilerie|e
+09	tiloeur|soit|de[C2]endu|denfere[triangle-loop]ereouauo
+10	ir|dautre|parcequecestcequeplusnoustienten
+11	crainctedeux</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f161v/reading_fr.txt">reading_fr.txt</a></p><pre translate="no">Commencé au bout de l&#x27;un des deux fauxbourz, parce que si l&#x27;on venoit à estre presé, le dit bastilon ne serviroit de rien ainsi tout seul et separé.
+
+Si d&#x27;adventure advisoit de prolonger aux Huguenotz le terme de randre les places de seurté, souvenés vous, s&#x27;il [?vous] plaict, que au moings en ce païs on leur face rendre l&#x27;artilerie, et qu’il [?leur] soit defendu d&#x27;en fere fere ou avoir d&#x27;autre, parce que c&#x27;est ce que plus nous tient en craincte d&#x27;eux.</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f161v/reading_en.txt">reading_en.txt</a></p><pre translate="no">[Continued from the previous page, about a small bastion:] “Begun at the end of one of the two suburbs, because if one were to be hard pressed, the said bastion would be of no use, all alone and detached like that.”
+
+“If it should be thought advisable to give the Huguenots more time to return the fortified towns entrusted to them, remember, if [?you] please, that in this country at least they should be made to return the artillery, and that it should be forbidden [?to them] to have more made or to possess any more, because that is what most keeps us in fear of them.”</pre></details>
+<h3>fr. 15567 f. 160r, the eighteen opening cipher lines, Grenoble, 16 March 1584 <span class="st partial">read in part</span></h3>
+<p>Espiart’s cousin and the warning conveyed through Plesis. Hautefort suspects Servain because he spent so long in Montpellier. Chastillon’s role is discussed.</p>
+<p class="muted">Builds coherent sentences, but its word share is at or above the 95% read bar, and it stays read in part for another reason stated on this page (95% of words read sure here); the holes are marked in the reading.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f160r/lines.tsv">lines.tsv</a></p><pre translate="no">line	signs	reading
+01	40 H 8 L Q a w X 1 K 5 ^ S 3 5 H L z q B X° W 8 z P r S H	[40] Je ne doubtois poinct que par le cousin
+02	L a 8 S 3 &amp; 4 O q 12 L 8 12 Q S z W 4 H O S3 &amp; A H 8 S 9 Q W 4	d&#x27;Espiart vous ne vous esclaircisiés de la
+03	a 5 r 1 q Q 5 r X P r S 8 S q H Q S 3 w r O W Q O 8 + 4 n 9 ^	doubte où vous estiés pour le regard [?de]
+04	8 W 4 9 r 8 O q H A Q D 8 L q B W 8 O 5 ^ 9 Q f a 5 2 P ^ q	l&#x27;advertisement que le roi de [?Navarre] donoit
+05	4 X * X° W Q 17 9 8 3 W Q A H S F H 4 H L S &amp; 8 S q &amp; W	au roi par le sieur de Plesis. Si ainsi est, il
+06	^ 4 + O 4 L 9 S2 x 4 O J L z Q B W Q 17 9 8 S Q O X	i a grand [?aparance] que le sieur de Servain
+07	4 H L 9 5 ^ q Q S K n 8 a Q W 4 X° q H 8 4 z S2 r	doit estre de la partie, à cause
+08	S Q D 8 S y Q a X W P L + S Q H 5 r O v W 4 14 S2	mesme du long sejour qu’il a fait à
+09	D 5 L q 3 8 k H Q O 8 q T r 5 L f 8 3 Q r q g 8 L	Montpelier et qu&#x27;on ne peut [?penser]
+10	? 8 O B k Q 4 X q O 8 z 4 X S Q W ^ 4 r O 5 ^ K	quele autre cause l&#x27;i auroit
+11	O Q q 8 L X X P ^ O Q ^ S2 r O w ^ q P hookfoot 4 S H 5 L	retenu. Voire i auroit occasion
+12	9 8 S w 1 S P 2 Q O B W 8 17 9 Q z m 4 S q H k P L f	de sobsoner que le sieur de Chastillon
+13	8 S P ^ q a 8 W 4 3 4 O K H Q / X° z 8 T X 8 W Q 15	ne soit de la partie, parce que le dit
+14	S Q O X 4 H L S 8 1 4 P X ^ O v W 4 X 5 ^ K + O 4 L 9	Servain se fait ouïr qu’il avoit grand
+15	S3 P L r 8 O S 4 q H 5 L 4 r 8 z W X ◊ 8 q L ^ 4 O	conversation avec luy, et n&#x27;i a rien
+16	H Q L v z P D 1 4 Z 8 / q 4 L K / z 8 S q Q S X S 3	qui [?combatte] tant ceste suspition
+17	&amp; K H P L / B W 4 z P + L 5 H A 4 L z 8 B 20 4 X 5 L	que la cognoisance que nous avons
+18	S 9 8 W 4 + O w A 8 r O 9 8 W 8 L q Q L 9 8 D Q L q	de la groseur de l&#x27;entendement</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f160r/decryption.tsv">decryption.tsv</a></p><pre translate="no">01	[40]ienedoubtoispoinctqueparlecousi
+02	ndespiartvousnevousesclaircisiesdela
+03	doubteouuousestiespourleregardi
+04	eladuertisementqueleroidendonoit
+05	au[*]parle[17]deplesissiainsiestil
+06	iagrandauarsncequele[17]deseru
+07	aindoitestredelapartieacau
+08	semes[y]edulongseiourila[14]a
+09	montpelieretquonnepeut[g]en
+10	[?]erqueleautrecauseliauroit
+11	retenuuoireiauroito[hookfoot]asion
+12	desobsonerquele[17]dechastilonn
+13	esoitdelapartie|parcequele[15]
+14	seruainsebaouirilauoitgrand
+15	conuersationaueclu[◊]etniar
+16	ienicombape|tant|cestesusp
+17	ition|quelacognoisancequenousauon
+18	sdelagroseurdelentendement</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f160r/reading_fr.txt">reading_fr.txt</a></p><pre translate="no">[40] Je ne doubtois poinct que par le cousin d&#x27;Espiart vous ne vous esclaircisiés de la doubte où vous estiés pour le regard [?de] l&#x27;advertisement que le roi de [?Navarre] donoit au roi par le sieur de Plesis.
+
+Si ainsi est, il i a grand [?aparance] que le sieur de Servain doit estre de la partie, à cause mesme du long sejour qu’il a fait à Montpelier et qu&#x27;on ne peut [?penser] quele autre cause l&#x27;i auroit retenu.
+
+Voire i auroit occasion de sobsoner que le sieur de Chastillon ne soit de la partie, parce que le dit Servain se fait ouïr qu’il avoit grand conversation avec luy, et n&#x27;i a rien qui [?combatte] tant ceste suspition que la cognoisance que nous avons de la groseur de l&#x27;entendement</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f160r/reading_en.txt">reading_en.txt</a></p><pre translate="no">[40] “I had no doubt that through Espiart&#x27;s cousin you would clear up the doubt you had with regard [?to] the warning that the king of [?Navarre] gave the king through the sieur de Plesis. If that is so, there is considerable [?likelihood] that the sieur de Servain must be involved, especially because of the long stay that he made in Montpellier, and because one cannot [?think] what other reason would have kept him there. Indeed, there would be reason to question whether the sieur de Chastillon is involved, because the said Servain makes it known that he associated closely with him. And there is nothing that [?counters] this suspicion so much as what we know of the dullness of the understanding [continued on f. 160v: of the man].”</pre></details>
+<h3>fr. 15567 f. 160v ll. 16–23, Grenoble, 16 March 1584 <span class="st partial">read in part</span></h3>
+<p>Hautefort will inquire about what Espiart’s cousin delivered to Gouvernet and leans toward Councillor Marquet’s opinion.</p>
+<p class="muted">Builds coherent sentences, but under the read bar of 95% of words read as sense (94% of words read sure here); the holes are marked in the reading.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f160v-end/lines.tsv">lines.tsv</a></p><pre translate="no">line	signs	reading
+16	8 L 33 T X 4 L q S2 W 8 S 9 H + X &amp; Q O 8 S / Q Q 4	qu’en est. Quant à Lesdiguières [?et] à
+17	+ 5 r X Q O L 8 q / H 8 K 4 S z m Q O 4 ◊ a 8 S z 4	Gouvernet, je tascheray de scavoir
+18	X P ^ O 5 X S 8 L q H O 9 8 7 q O 8 D Q L K B z 8 S q	ou sentir dextrement que c’est
+19	a 8 S 18 S 9 Q 8 S 3 H 4 O q / B S P L z 5 r F H L 4	des [?lettres] d’Espiart que son cousin a
+20	O 8 L 9 X Q S 4 X 15 + P X r Q O L 8 q 8 K Q L T X 8 k	rendues au dit Gouvernet, et en quele
+21	Q P 3 H 5 L W X L Q q W 4 X K n 8 Q S q 6 H 8 L	[?opinion] l’un et l’autre est. Bien
+22	12 9 H O 4 ◊ &amp; 8 z Q 3 8 L 9 4 L q B &amp; H L z W H L Q	vous diray je cependant que j’incline
+23	b P O q / 4 W S2 9 X H S a X z 5 L S Q H k &amp; Q O D 4 O T X 8 q	fort à l’advis du conseilier Marquet,</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f160v-end/decryption.tsv">decryption.tsv</a></p><pre translate="no">16	en[33]quantalesdiguieres|eea
+17	gouuernet|ietaschera[◊]desca
+18	uoirousentirdextrementquecest
+19	des[18]sdeespiart|quesoncousina
+20	renduesau[15]gouuernetetenquel
+21	eopionlunetlautreestbien
+22	vousdira[◊]iecependantqueiincline
+23	fort|aladuisduconseiliermarquet</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f160v-end/reading_fr.txt">reading_fr.txt</a></p><pre translate="no">qu’en est. Quant à Lesdiguières [?et] à Gouvernet, je tascheray de scavoir ou sentir dextrement que c’est des [?lettres] d’Espiart que son cousin a rendues au dit Gouvernet, et en quele [?opinion] l’un et l’autre est. Bien vous diray je cependant que j’incline fort à l’advis du conseilier Marquet,</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f160v-end/reading_en.txt">reading_en.txt</a></p><pre translate="no">[Continuing “to sound out how things …”] stand. As for Lesdiguières [?and] Gouvernet, I shall try to learn or discreetly find out what is behind Espiart’s [?letters] that his cousin delivered to the said Gouvernet, and what [?opinion] each of them holds. Meanwhile I will tell you that I lean strongly towards the opinion of Councillor Marquet, [continued on the recto: as I wrote to you …].</pre></details>
+<h3>fr. 15567 f. 161r ll. 15–26, Grenoble, 16 March 1584 <span class="st partial">read in part</span></h3>
+<p>Hautefort discusses the coast of Provence, especially Marseille and Toulon. He recommends earthworks at Carmagnola. The name Lafitte is tentative.</p>
+<p class="muted">Builds coherent sentences, but its word share is at or above the 95% read bar, and it stays read in part for another reason stated on this page (97% of words read sure here); the holes are marked in the reading.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f161r-end/lines.tsv">lines.tsv</a></p><pre translate="no">line	signs	reading
+15	r X P O q 4 K H 5 L B W 5 L 9 w ^ q K 4 L q 3 W X S 3	[?suportation] que l’on doit tant plus penser
+16	8 L S 8 O 4 X 7 b P O q H C2 H z 4 q &amp; 5 L S 9 8 W 4 z P S q	aux fortifications de la coste
+17	Q a 8 3 O 5 r 8 L z Q D 8 S y Q D Q L K 9 8 y 4 O S 8 H	de Provence, mesmement de Marseile
+18	k Q 8 q a Q K m 5 W w L 3 P X O W Q S O 4 H S 5 L F	et de Tholon, pour les raisons
+19	v P L K 8 S q Q O 8 D 5 L S q O Q 8 S 4 X * X° W Q z 4 3	qui ont esté remonstrées au roi par le capitaine
+20	H q 4 H L 8 DEL m Q O z X W 8 8 q 3 S2 O 8 H k Q D 8 L q / J X 7	Hercule, et pareilement aux
+21	3 W 4 z 8 S 9 r D 4 O T X H S 4 q 9 8 S S2 W r z 8 S	places du marquisat de Saluces,
+22	Q q v W b X S K D 4 L a 8 4 X DEL 17 9 Q W S2 b H Y 8 9 8	et qu’il fust mandé au sieur de [?Lafitte] de
+23	b 8 O Q 3 W X S q P F K q O 4 X S2 H k Q O 4 8 L z Q H L 9 O Q	fere plus tost travailler à enceindre
+24	W Q S b 4 X 7 1 P X O v 9 Q z 4 O D S2 H ^ L 5 W Q 8 L b 4 H S S2	les fauxbourz de Carmaignole, en faisant
+25	L q W 8 K P X q 9 8 K Q O 8 / S Q X W 8 D 8 L q / B L 5 L 3 4 S	le tout de tere seulement, que non pas
+26	a 8 S 4 D r S Q O 4 ^ b Q O 8 D X O Q O W 8 6 4 S q H k 5 L z P	de s’amuser à i fere murer le bastilon</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f161r-end/decryption.tsv">decryption.tsv</a></p><pre translate="no">15	uuortationquelondoittantplusp
+16	enserauxforti[C2]icationsdelacost
+17	edeprouencemes[y]ementde[y]arsei
+18	leetdetholonpourlesraisons
+19	iontesteremonstreesau[*]parlecap
+20	itaine{del}herculeetpareilement|sux
+21	placesdumarquisatdesaluces
+22	etilfustmandeau{del}[17]delafi[Y]ede
+23	fereplustosttrauaileraenceindre
+24	lesfauxbouridecarmaiinoleenfaisa
+25	ntletoutdetere|seulement|quenonpas
+26	desamuseraiferemurerlebastilonco</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f161r-end/reading_fr.txt">reading_fr.txt</a></p><pre translate="no">[?suportation] que l’on doit tant plus penser aux fortifications de la coste de Provence, mesmement de Marseile et de Tholon, pour les raisons qui ont esté remonstrées au roi par le capitaine Hercule, et pareilement aux places du marquisat de Saluces, et qu’il fust mandé au sieur de [?Lafitte] de fere plus tost travailler à enceindre les fauxbourz de Carmaignole, en faisant le tout de tere seulement, que non pas de s’amuser à i fere murer le bastilon</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f161r-end/reading_en.txt">reading_en.txt</a></p><pre translate="no">[Continuing “it seems, with …”] [?due deference], that all the more thought should be given to the fortifications of the coast of Provence, especially those of Marseille and Toulon, for the reasons which Captain Hercule has put before the king. The same applies to the strongholds of the marquisate of Saluces. It also seems advisable that word be sent to the sieur de [?Lafitte] to put people to work enclosing the suburbs of Carmagnola, making the whole enclosure of earth alone, in preference to spending time having the little bastion walled there [continued on f. 161v: begun at the end of one of the two suburbs …].</pre></details>
+<h3>fr. 15567 f. 158r, 26 cipher lines, addressed letter without a date <span class="st partial">read in part</span></h3>
+<p>Maugiron fears the arrival of Montpensier. Saint-Jullin holds Quirieu. The keeper of Château-Dauphin has withdrawn.</p>
+<p class="muted">Builds coherent sentences, but under the read bar of 95% of words read as sense (93% of words read sure here); the holes are marked in the reading.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f158r/lines.tsv">lines.tsv</a></p><pre translate="no">line	signs	reading
+01	# box D P S H 8 X O 9 Q D 4 r + H O 5 L / S Q 3 P O q 8 1 H 8 L Q q	[?#] [?box] [?Monsieur] de Maugiron se porte bien et
+02	W 4 8 S z m 4 X Q 8 3 w r O z 8 S q Q f2 &amp; W 4 S H + O 4 L q	l’a [?eschapée] pour ceste fois. Il a si grant
+03	3 Q X O 9 8 W 4 X Q L r 8 a 8 D P L S &amp; Q X O 9 8 D 5 L q 3 8 L S H	peur de la venue de Monsieur de Montpensier
+04	Q O v W 14 P2 z Q v W 3 8 X q 3 5 r O b Q O 8 B z 8 X 7 v q H Q	qu’il fait [?tout] ce qu’il peut pour fere que ceux qui tiennent
+05	2 Q L K z m 4 S q 8 4 X 9 4 X W 3 m H L Q K T r H O &amp; 8 X W 8	Chasteau Daulphin et Quirieu le
+06	X Q r H k 8 L q / O Q D 8 z q O 8 / f 8 4 L q D H L K v W 8 17	veuillent remectre. [?Neantmoins] le sieur
+07	a 8 S 4 H L z q &amp; X W H L / K H Q L q 8 L z P O 1 5 L 3 w X O W	de Sainct Julin tient encor bon pour le
+08	Q 15 T X H O &amp; 8 r D 4 H S W 8 17 / 9 S2 W H X Q Q v 4 W 4 + S2 O 9 8	dit Quirieu, mais le sieur [?d’Alive…], qui a la garde
+09	a r z m 4 S q Q 4 X a 4 X W 3 m H L / S 8 F q 9 8 H 4 / n 8 q H O 8	du chasteau Daulphin, s’est desjà retiré
+10	Q L H L K 8 L q H P N a 8 N H O Q q 5 X O L 8 n 3 W X S W Q	en intention de n’i retourner plus. Le
+11	17 9 8 z m 4 S q Q W 15 B 12 q O P X r 8 S 6 5 L / T X w L W S2	sieur de Chastel dit que vous trouvés bon qu’on lasche
+12	S z m 8 / W Q 15 z m 4 S K 8 S2 X 9 S2 r W 3 m H L 3 5 r O	le dit Chasteau Daulphin pour
+13	a P 2 Q O B W T X 8 z 5 L q 8 f K Q D 8 f q 4 y P L 15 17 9 8	doner quelque contentement à mon dit sieur de
+14	D 5 L q 3 8 f S H Q O 32 S H P L W Q W r ^ z 8 a Q 8 q B	Montpensier. Mais si on le lui cède et que
+15	W 8 * f 8 3 4 O W Q z c S2 H O / &amp; W X P r W 9 n 4 3 4 A	le roi ne parle clair, il vouldra passer
+16	8 O P X q O Q 8 q S Q O 4 &amp; D 3 P A H 1 W Q B 20 4 X W q n 8 S	outre et sera impossible que nous aultres
+17	W X ^ O 8 S H S q &amp; P L S q S2 X S F Q r W v / D 5 f 17 O r v Q	lui résistions tous seuls. Monsieur [?Ruzé]
+18	33 3 4 O q H &amp; c S Q 14 P X ^ O B W Q * W 4 D S2 L 9 Q S2 X	est parti. Il se fait ouïr que le roi l’a mandé
+19	Q k 8 O / &amp; Q D 4 A 8 r O Q B z 8 f Q F 8 O 4 S 4 L F v W &amp; L z H	[?apeler]. Je m’aseure que ce ne sera sans qu’il incite
+20	q Q z 8 3 O H L S3 Q 4 X 8 f H O Q L S P L + 5 X r Q O L 8 D Q f K	ce prince à venir en son gouvernement.
+21	&amp; W S Q X Q L K 8 v W 6 P X n O Q n 4 1 H 8 L b P n q K 4 L q	Il se vente qu’il bourrera bien fort tant
+22	S X O 13 S3 P D 3 4 ^ L ^ 8 B / S r n W Q S + 8 L F 9 8 S Q F q	sur [?sa] compaignie que sur les gens des
+23	4 S K v / 32 &amp; Q 12 3 O P D Q z q v D P X 17 B 3 P X O W 8 n Q +	[?Estats]. Mais je vous promectz, [?Monsieur], que pour le
+24	S2 O 9 a Q 13 15 Q z 5 D 3 4 + L ^ 8 Q k 8 S Q F Q L q S H L ?	regard de [?sa] dite compagnie, ele se sent si
+25	y 8 B k Q L 8 S 8 f 9 P 2 8 3 5 H L z q 9 8 3 Q H f 8 S H W F	[?nette] que l’en ne s’en done poinct de peine. S’il
+26	8 W 4 H A 8 + X Q n 8 S X 8 P H O X° 9 8 W 4 &amp; W S Q O 4 1 H Q	se laise gueres veoir par delà, il sera bien</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f158r/decryption.tsv">decryption.tsv</a></p><pre translate="no">01	[#][box]mosieurdemaugiron|seportebienet
+02	laeschaueepourceste[f2]ilasigrant
+03	peurdelauenuedemonsieurdemontpensi
+04	eril[14][P2]ceilpeutpourferequeceuxitie
+05	nentchasteaudaulphinetquirieule
+06	ueuilent|remectre|neantmintile[17]
+07	desainctiulin|tientencorbonpourl
+08	e[15]quirieumaisle[17]|daliueeialagarde
+09	duchasteaudaulphin|sestdeia|retire
+10	enintentiondeniretournerplusle
+11	[17]dechastel[15]quevoustrouuesbon|quonla
+12	sche|le[15]chasteaudaulphinpour
+13	donerquelquecontentementa[y]on[15][17]de
+14	montpensier[32]sionleluicedeetque
+15	le[*]neparleccair|iluouldrapas
+16	eroutreetseraimposiblequenousaultres
+17	luiresistionstausseuli|mon[17]ruie
+18	[33]partiicse[14]ouirquele[*]lamandeau
+19	eler|iemaseurequeceneserasansilinci
+20	teceprinceauenirensongouuernement
+21	ilseuenteilbourrerabienforttant
+22	sur[13]compainieque|surlesgensdesest
+23	asti|[32]ievouspromectimou[17]quepourlereg
+24	ardde[13][15]ecompagnieelesesentsin[?]
+25	[y]equelenesendonepoinctdepeinesils
+26	elaisegueresueoirpardelailserabie</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f158r/reading_fr.txt">reading_fr.txt</a></p><pre translate="no">[?#] [?box] [?Monsieur] de Maugiron se porte bien et l’a [?eschapée] pour ceste fois. Il a si grant peur de la venue de Monsieur de Montpensier qu’il fait [?tout] ce qu’il peut pour fere que ceux qui tiennent Chasteau Daulphin et Quirieu le veuillent remectre. [?Neantmoins] le sieur de Sainct Julin tient encor bon pour le dit Quirieu, mais le sieur [?d’Alive…], qui a la garde du chasteau Daulphin, s’est desjà retiré en intention de n’i retourner plus. Le sieur de Chastel dit que vous trouvés bon qu’on lasche le dit Chasteau Daulphin pour doner quelque contentement à mon dit sieur de Montpensier. Mais si on le lui cède et que le roi ne parle clair, il vouldra passer outre et sera impossible que nous aultres lui résistions tous seuls. Monsieur [?Ruzé] est parti. Il se fait ouïr que le roi l’a mandé [?apeler]. Je m’aseure que ce ne sera sans qu’il incite ce prince à venir en son gouvernement. Il se vente qu’il bourrera bien fort tant sur [?sa] compaignie que sur les gens des [?Estats]. Mais je vous promectz, [?Monsieur], que pour le regard de [?sa] dite compagnie, ele se sent si [?nette] que l’en ne s’en done poinct de peine. S’il se laise gueres veoir par delà, il sera bien</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f158r/reading_en.txt">reading_en.txt</a></p><pre translate="no">[?#] [?box] [?Monsieur] de Maugiron is well and has [?escaped] this time. He is so afraid of the arrival of Monsieur de Montpensier that he does [?everything] that he can to make those who hold Château-Dauphin and Quirieu hand them over. [?Nevertheless], the sieur de Sainct Julin still holds firm at the said Quirieu. But the sieur [?d’Alive…], who has custody of Château-Dauphin, has already withdrawn, intending never to return. The sieur de Chastel says you approve of letting the said Château-Dauphin go, to give some satisfaction to my said lord of Montpensier. But if they yield it to him and the king does not speak plainly, he will want to go further, and it will be impossible for us to resist him all on our own. Monsieur [?Ruzé] has departed. It is given out that the king sent for him [?to appear]. I am sure this will entail his urging this prince to come to the province he governs. He boasts that he will [?come down very hard] on both [?his] company and the men of the [?Estates]. But I promise you, [?Monsieur], that as regards [?his] said company, it feels so [?free of blame] that one need have no concern about it. Should he show himself at all over there, it will be quite [continued on the verso].</pre></details>
+<h3>fr. 15567 f. 158v, 11 cipher lines, end of the addressed letter <span class="st partial">read in part</span></h3>
+<p>The writer questions a man’s integrity. Maugiron left yesterday and fell ill at Moyrenc (probably Moirans). News from Languedoc is enclosed.</p>
+<p class="muted">Builds coherent sentences, but its word share is at or above the 95% read bar, and it stays read in part for another reason stated on this page (96% of words read sure here); the holes are marked in the reading.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f158v/lines.tsv">lines.tsv</a></p><pre translate="no">line	signs	reading
+01	L 4 H S Q S2 9 8 F z P X r H n a 8 B W 8 S 3 O H q &amp; W 33 Z	aisé à [?descouvrir] de quel esprit il est poulsé,
+02	P X W S Q 8 q S H W 5 f F 8 L Q f T X H 8 O q K 4 L q 3 Q	et si l’on s’en enquiert, tant peu
+03	X S P ^ q 5 L q O w X r 8 O 4 v W L 8 S q 3 4 F K Q L X	soit, on trouvera qu’il n’est pas tenu
+04	b P n K Q L q H 8 O z 4 O &amp; W 33 S3 m 4 O + Q 9 8 3 W X S H	fort entier, car il est chargé de plusieurs
+05	Q r n S z m P F 8 S H L a ^ + L Q S 9 8 S 4 z m 4 n ^ Q 32	choses indignes de sa charge. Mais
+06	20 4 H D 5 L S D H Q X W 7 T r P L c 8 S z 4 z m 8 9 4 H	nous aimons mieulx qu’on le scache [?d’ailleurs].
+07	k 8 r S D 5 L S H 8 X O 9 Q D 4 r + H O P f X° q &amp; S K m ^ 8 O 9	Monsieur de Maugiron partist hier d’icy
+08	H z ^ Q q 8 S q K X D 1 Q D 4 W S2 a 8 4 D P ◊ n 8 L z 12 q O P X r	et est tumbé malade à Moyrenc. Vous
+09	8 O Q S z ◊ 8 L z W P S W 8 S Q 7 K O 4 H z q v 9 8 S L 5 X r Q k	trouverés cy enclos les extraictz des nouveles
+10	8 F B L 5 X S 4 r P L S 9 X z 5 r q 8 a Q W 4 L + X Q 9	que nous avons du [?cousté] de
+11	P z	Languedoc.</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f158v/decryption.tsv">decryption.tsv</a></p><pre translate="no">01	naiseadescouuirdequelespritil[33]p
+02	oulseetsilonsenenquierttantpe
+03	usoitontrouuerailnestpastenu
+04	fortentiercaril[33]chargedeplusi
+05	eurschosesindignesdesacharie[32]
+06	nousaimonsmieulxquoncescachedai
+07	leusmonsieurdemaugironpartisthierd
+08	icietesttumbemaladeamo[◊]rencvoustrouu
+09	eresc[◊]encloslesextraictidesnouuel
+10	esquenousauonsducoutedelangued
+11	oc</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f158v/reading_fr.txt">reading_fr.txt</a></p><pre translate="no">aisé à [?descouvrir] de quel esprit il est poulsé, et si l’on s’en enquiert, tant peu soit, on trouvera qu’il n’est pas tenu fort entier, car il est chargé de plusieurs choses indignes de sa charge. Mais nous aimons mieulx qu’on le scache [?d’ailleurs]. Monsieur de Maugiron partist hier d’icy et est tumbé malade à Moyrenc. Vous trouverés cy enclos les extraictz des nouveles que nous avons du [?cousté] de Languedoc.</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/f158v/reading_en.txt">reading_en.txt</a></p><pre translate="no">It will be quite easy [continuing from the recto] to [?discover] what spirit he is moved by. If anyone makes even a slight inquiry, they will find that he is held to be of little integrity, for he is accused of several things unworthy of his office. But we prefer that people learn it from [?elsewhere]. Monsieur de Maugiron left here yesterday and fell ill at Moyrenc. You will find enclosed here the extracts of the news we have from the [?direction] of Languedoc.</pre></details>
+<p class="ftext">Key: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/key_hand1.json">key_hand1.json</a>, <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/key_hand1_v3.json">key_hand1_v3.json</a>, <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/key_hand2.json">key_hand2.json</a>, <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hautefort1584/key_proposals.json">key_proposals.json</a></p>
+<!-- texts:end -->
+<!-- replay:start -->
+<figure class="sreplay" data-src="steps/hautefort1584.json"></figure>
+<!-- replay:end -->
+<h2 id="sources"><span class="num">06</span> Sources</h2>
+<p>BnF, Gallica, <a href="https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f215.item">Français 15568, views 215–218</a> and <a href="https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f219.item">address, view 219</a>. <a href="https://gallica.bnf.fr/ark:/12148/btv1b90639282/f164.item">Français 15567, views 164–168</a>. Satoshi Tomokiyo, <a href="https://cryptiana.web.fc2.com/code/henryiii.htm">French ciphers during the reigns of Charles IX and Henry III</a>, under Hautefort.</p>
+<p class="muted">See the <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/hautefort1584">transcriptions, keys, page comparisons and test reports</a>.</p>
+<!-- cite:start -->
+<details class="cite" id="cite"><summary>Cite this page</summary>
+<p class="citetext">Brice Dudout, minimumnz and Larry Beck, “Hautefort to Villeroy, 1584”, Cyphersolver, posted 15 December 2026, updated 23 December 2026, repository commit 5e38c1fa07, https://cyphersolver.com/hautefort1584.html.</p>
+<p class="citebtns"><button type="button" data-copy="Brice Dudout, minimumnz and Larry Beck, “Hautefort to Villeroy, 1584”, Cyphersolver, posted 15 December 2026, updated 23 December 2026, repository commit 5e38c1fa07, https://cyphersolver.com/hautefort1584.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-hautefort1584,
+  author = {Brice Dudout and minimumnz and Larry Beck},
+  title = {Hautefort to Villeroy, 1584},
+  year = {2026},
+  howpublished = {Cyphersolver},
+  note = {posted 15 December 2026, updated 23 December 2026, repository commit 5e38c1fa07},
+  url = {https://cyphersolver.com/hautefort1584.html}
+}">Copy BibTeX</button></p>
+</details>
+<!-- cite:end -->
+</main>
+<footer><div class="in">
+  <span>Daniel Bourdeau, September 2026 &middot; Text released under CC BY 4.0 &middot; Biblioth&egrave;que nationale de France, via Gallica</span>
+  <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="segur1583.html" rel="prev">&larr; S&eacute;gur 1583 1583</a><a href="segur.html" rel="next">S&eacute;gur 1585&ndash;86 &rarr;</a><a href="https://github.com/dbourdeau/cyphersolver/issues/new?template=verification.yml&amp;title=Verification%3A+hautefort1584&amp;page=https%3A%2F%2Fcyphersolver.com%2Fhautefort1584.html" rel="noopener">Contest or verify this reading &#8599;</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="support.html">Support &hearts;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
+</div></footer>
+<script src="cipher-reveal.js?v=2ca93935" defer></script>
+<script src="solve-replay.js?v=24d6371d" defer></script>
+<script src="zoom.js?v=24d6371d" defer></script>
+<script src="site.js?v=24d6371d"></script>
+</body>
+</html>

@@ -1,48 +1,48 @@
 # Letter 00153 (heading on the page 'De ElRei de 21 de Nov.ro de 1644'; dated 'Escrita em Lx.a a 21 de Set.ro de 1644'), scan m0157
-# System B (1644-45), key keyB in key.py, rebuilt from the volume's own list of deciphered passages (m0276: Cartas 187 and 212)
-# set against the same phrases in cipher on m0179 and m0190 (sysB_siblings.txt).
-# Format: cipher word(s) TAB reading. [?] = doubtful, [..] = unread. Clear words of the letter in brackets for context.
-
+# System B (1644-45), KEY_B and KEY_B_ALT in key.py, rebuilt from the volume's own list of deciphered passages (m0276:
+# Cartas 187 and 212) set against the same phrases in cipher on m0179 and m0190 (sysB_siblings.txt).
+# Strict word table, recounted 20 Dec 2026 (README Conventions, 19 Nov 2026): one line per word of the reading.
+# Format: cipher group TAB key output (decryption_l153.txt) TAB reading TAB R/H and why.
+# R = the key gives the word from the signs as transcribed (letter-form look-alikes of the B labels allowed; a second
+# value of a label only where m0276's clear text fixes it). H = hole: a sign value attested in this letter alone, an
+# extra or missing sign, or a word taken from sense. Holes are [word] in reading_l153.txt.
 # [... os neg.os q ali estavão à vossa conta encarregados ao Marquês de Cascais, visto se não entende tão no]
-uEn	dos
-qotpbxeoln	casamentos
-vE	do
-imfeqtix	principe
-bxv	meu
-nEqmx	sobre
-oEuEn	todos
-bvsoE	muito
-pbpuE	amado
-x	e
-imxt pueEE	prezado
-zfoeE	filho
-fuepn	e das
-fcrzpeoxn	infantes
+uEn	dos	dos	R
+qotpbxeoln	c(a)samen(t)os, o = a and t = s as in m0190's casamento	casamentos	R
+vE	(u/d/l)o	do	H: v = d attested here only
+imfeqtix	princ(i)pe, t = i as in m0179/m0190	príncipe	R
+bxv	meu	meu	R
+nEqmx	so(b)re, q = b as in m0179	sobre	R
+oEuEn	todos	todos	R (run together with the next three in the group oEuEnbvsoEpbpuEx)
+bvsoE	muito (s = the f sign, i)	muito	R
+pbpuE	amado	amado	R
+x	e	e	R
+imxt pueEE	prezadoo	prezado	H: one sign too many (m0179 and m0190 have puE)
+zfacE	filho	filho	R (signs read 'oe' on 27 Oct and by Dudout; see Transcription doubts in NOTES.md)
+fuepn	idnas	e das	H: f for x and an extra e; 2 words
+fcrzpeoxn	ihufantes	infantes	H: c for e and an extra r (m0190 fcrpeoxn)
 # [sobre q vos mandei escrever: porq.]
-xnoxn	estes
-epb	não
-qEbEefogmxfn	comunicareis
-efb	nem
-qEbzofmxfn	confiareis
-pE	ao
-bpmvxn	marquês
-exb	nem
-p	a
-Eromp	outra
-pvdvbp	alguma [?]
-txnnEp	pessoa
+xnoxn	estes	estes	R
+epb	nam	não	R
+qEbEefogmxfnefb	comonitcreisnim	comunicareis nem	H: E for v (u) and o for q (c) in 'comunicareis', f for x in 'nem'; 2 words
+qEbzofmxfn	comf(t/a)ireis	confiareis	H: 'zof' gives f-a-i, the word needs f-i-a (Dudout reads the same signs); m for n before f is a spelling
+pE	ao	ao	R
+bpmSrxn	marques, S = q from this word	marquês	R (the clear text before names the Marquês de Cascais)
+exb	nem	nem	R
+p	a	a	R
+Eromp	outra	outra	R
+pvdvbp	a(u/l)guma	alguma	H: v = l attested here only; second sign v or e
+txnnEp	zessoa	pessoa	H: t = p attested here only
 # [mais q]
-pn	[..]
-Evcv	[..]
-Eno	[..]
-nE	[..]
+pn	as	as	R
+SvZ	que	que	H: Z = e attested in this letter only (here and in advertir)
+vln	vos	vos	R
+on|cE	tsho	tenho	H: decodes 'tsho'; the word is Dudout's from sense
 # [mandado]
-purzmofm	[..]
+puvZmofm	aduertir with Z = e	advertir	H: Z = e attested in this letter only
 # [Escrita em Lx.a a 21 de Set.ro de 1644. Rey]
 #
-# Reading: "visto se não entende tão no[s] dos casamentos do Príncipe meu sobre todos muito amado e prezado filho e das
-# Infantas, sobre que vos mandei escrever: porque estes não comunicareis nem confiareis ao Marquês nem a outra alguma[?]
-# pessoa, mais que [..] mandado [..]." Compare Carta 212 (m0190, deciphered on m0276): "sobre o casamento do Príncipe
-# ... e das Infantas, porque este negócio não quero que saiba mais que vós e Luís Pereira".
-#
-# Count (cipher words, as divided in this file): 31; read 26 (1 doubtful); unread 5 (pn Evcv Eno nE purzmofm).
+# Count: 32 words (prezado, e das, comunicareis nem counted as their words: 1, 2, 2); read 19, holes 13 (59.4%).
+# The 27 Oct count of 26 of 31 counted 'efb' twice (inside qEbEefogmxfnefb and on its own) and read the corrected
+# and transposed words. Brice Dudout's reading (dudout/) agrees on every word read here and fills the holes from sense
+# ("as que vos {tenho} mandado advertir").

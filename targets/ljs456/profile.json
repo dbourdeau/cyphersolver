@@ -13,7 +13,7 @@
    "route": "not a letter: a chapter of a book",
    "language": "Arabic",
    "pages": 7,
-   "cleartext_in_document": "none",
+   "cleartext_in_document": "separate passages",
    "plaintext": {
     "location": [
      "printed edition"
@@ -66,7 +66,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "No reading of these pages found. OPenn's record for LJS 456, the Penn Libraries catalogue record (bibid 9958446673503681), Digital Scriptorium DS693 and the Penn Digital Collections item all describe the contents without mentioning a cipher, a secret alphabet or unreadable pages, and none names pp. 197-203. No DECODE record. No publication, thesis or sign list found by search. Two sources could not be read and are recorded as unchecked: Penn's SIMS video orientation for LJS 456 (repository.upenn.edu/sims_video/196, 2022-12-16; the host returns 403 to scripts and 500 in a browser) and the Schoenberg Institute blog post of 9 Sept 2024 (behind a private-site gate). The Christie's lot description (14 Oct 2003, lot 23) was not found online.",
+   "where": "No reading of these pages found. OPenn's record for LJS 456, the Penn Libraries catalogue record (bibid 9958446673503681), Digital Scriptorium DS693 and the Penn Digital Collections item all describe the contents without mentioning a cipher, a secret alphabet or unreadable pages, and none names pp. 197-203. No DECODE record. No publication, thesis or sign list found by search. Two sources are recorded as unchecked: Penn's SIMS video orientation for LJS 456 (repository.upenn.edu/sims_video/196, 2022-12-16; its record, read through the repository API on 23 Dec 2026, names no cipher, the video was not watched) and the Schoenberg Institute blog post of 9 Sept 2024 (behind a private-site gate). The Christie's lot description (14 Oct 2003, lot 23) was not found online.",
    "found": "not found",
    "used": false
   },
@@ -86,7 +86,7 @@
   ],
   "sessions": 2,
   "first_date": "2026-12-22",
-  "last_date": "2026-12-22"
+  "last_date": "2026-12-23"
  },
  "solution": [
   {
@@ -98,7 +98,7 @@
   {
    "date": "2026-12-22",
    "kind": "hypothesis",
-   "what": "Identified the extent of the cipher: pp. 197-203 only. p. 196 (image 0346_0032) carries, in clear and illuminated, the heading of the eighth discourse, 'on the sciences of special properties and namusi secrets, and the properties of stones'; p. 204 (image 0346_0040) resumes in clear Arabic with a new red heading. The cipher begins and ends with that discourse.",
+   "what": "Identified the extent of the cipher: pp. 197-203 only. p. 196 (image 0346_0032) carries, in clear and illuminated, the heading of the eighth discourse, 'on the sciences of special properties and namusi secrets, and the properties of stones'; p. 204 (image 0346_0040) resumes in clear Arabic with a new red heading. Corrected 23 Dec 2026: p. 197 opens with four lines of clear Arabic, so the cipher begins within that discourse, at the red heading of p. 197.",
    "result": "worked",
    "technique": [
     "contextual inference"
@@ -117,7 +117,7 @@
     "plaintext matching",
     "repeat/pattern analysis"
    ],
-   "what": "The red heading on p. 197 has the pattern of 'ilm al-'ulum (four signs, then a longer word opening with the same two signs), which is where the Sirr al-asrar's alchemical chapter opens in the printed editions. That fixed ayn, lam, mim, waw, sin.",
+   "what": "The red heading on p. 197 has the pattern of 'ilm al-'ulum (three signs, then a longer word that has those three again after the article), which is where the Sirr al-asrar's alchemical chapter opens in the printed editions. That fixed ayn, lam, mim, alif, waw.",
    "result": "worked"
   },
   {
@@ -136,7 +136,7 @@
    "technique": [
     "plaintext matching"
    ],
-   "what": "Read against the printed parallels sentence by sentence: Gaster's English translation of the Hebrew version and Steele's Latin. The alchemical vocabulary (al-zarnikh, zibaq, al-khall, yaqut ahmar) confirmed whole blocks. All 2029 signs read; 485 of 498 words, 97.4%, counting any word with a lost sign as unread.",
+   "what": "Read against the printed parallels sentence by sentence: Gaster's English translation of the Hebrew version and Steele's Latin. The alchemical vocabulary (al-zarnikh, zibaq, al-khall, yaqut ahmar) confirmed whole blocks. All 2029 signs read; 485 of 498 words, 97.4%, counting any word with a lost sign as unread (480, 96.4%, after the review of 23 Dec 2026).",
    "result": "worked"
   },
   {
@@ -176,7 +176,7 @@
    "technique": [
     "plaintext matching"
    ],
-   "what": "Three technical terms that the Hebrew and Latin versions carry only as corrupt transliterations are legible in the Arabic: al-rusakhtaj (burnt copper) for 'Hadwn Ktag' / 'ros chasag'; al-'uqab (the eagle) for 'Paras'/'Akab' / 'peres'/'achavo'; and shabb wa-zaj (alum and vitriol), two ordinary words, for the single unreadable name 'Shsbuzag' / 'sciavzag'.",
+   "what": "Two technical terms that the Hebrew and Latin versions carry only as corrupt transliterations are legible in the Arabic: al-rusakhtaj (burnt copper) for 'Hadwn Ktag' / 'ros chasag'; and shabb wa-zaj (alum and vitriol), two ordinary words, for the single unreadable name 'Shsbuzag' / 'sciavzag'. A third, al-'uqab (the eagle), was first counted and is withdrawn: both versions give the Arabic name.",
    "result": "worked"
   },
   {
@@ -199,6 +199,18 @@
     "language-model scoring"
    ],
    "what": "Statistical validation (docs/_validate.py): 2029 tokens, 29 types, ar-mamluk order 4: reading -2.76 per letter; random keys -5.564 (z 6.9); key annealed onto shuffled ciphertext best -3.587 (mean -3.624, z 31.9); annealer on the real text -2.76. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "PR review (AI agent, for the maintainers): sampled lines of pp. 197 and 203 agree with the images. Corrected after it: four clear lines at the top of p. 197; the chapter's Latin in print from 1500; two garbled terms, not three; both lost signs of 203.1 placed; five words with a scribe's slip or no sense counted as holes, 480 of 498 words (96.4%).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Review by Brice Dudout (PR #3309, with a separate AI agent): the first eight lines of pp. 197, 200 and 203 copied blind by shape, without the transcription, key or reading: 471 of 484 signs agree (97.3%), the differences mostly on damaged or faint signs. Counts recomputed; pp. 197-198 read in Arabic. No Arabist.",
    "result": "worked"
   }
  ],
@@ -237,22 +249,22 @@
   "key": "recovered",
   "method": "key recovered based on plaintext from external sources",
   "method_basis": "The key was rebuilt by matching the ciphertext against the same chapter in print. The way in was the red heading on p. 197, whose pattern is that of 'ilm al-'ulum, the opening of the Sirr al-asrar's alchemical chapter in the printed editions; the rest followed from Gaster's English and Steele's Latin, sentence by sentence. The statistical test shows the cipher is also breakable from the ciphertext alone (an annealer from a random start reaches the reading's score), but that is not how it was read here.",
-  "key_evidence": "The two talismans on pp. 198.B-201.5 have no printed parallel and were not used in building the key; read with it they give continuous idiomatic Arabic. The scribe's own enciphered cross-reference at p. 198.3 ('the completion of this discourse comes after this') is borne out by the text at pp. 202.12-203.9, which is a prediction the key makes and the manuscript keeps.",
+  "key_evidence": "The two talismans on pp. 198.B-201.5 have no printed parallel and were not used in building the key; read with it they give continuous idiomatic Arabic. The scribe's own enciphered cross-reference at p. 198.3 ('the completion of this discourse comes after this') is borne out by the text at pp. 202.12-203.9.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
   "first_break": true,
-  "fraction_read": 0.974,
+  "fraction_read": 0.964,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "485 of 498 word pieces in lines.txt contain no lost sign. The 13 words with a lost sign are counted as unread, although in each the surrounding signs, the sense and the printed parallel fix the word. By signs, 2,029 of 2,044 positions survive on the page; the 15 lost are supplied.",
+  "fraction_read_source": "480 of 498 word pieces in lines.txt. Counted as unread: 13 words with a lost sign, although in each the surrounding signs, the sense and the printed parallel fix the word, and 5 with a scribe's slip or no sense as written (198.11, 199.5, 199.11, 203.12, 203.13). By signs, 2,029 of 2,044 positions survive on the page; the 15 lost are supplied.",
   "verification": [
    "matched control",
    "key confirms",
    "statistical test"
   ],
-  "notes": "The plaintext was never unknown: the Sirr al-asrar has been in print since the 19th century, and the enciphered chapter is one the editions carry in clear. The encipherment marks the status of the content (alchemy, talismans, poison) rather than concealing it. What is new is the sign list, the transcription, the disturbed order, and the three Arabic words recovered behind corrupt transliterations in the Hebrew and Latin versions. first_break is recorded true on the evidence searched; two Penn sources could not be read (see conditions.prior_solution.where), and if either describes these pages first, this field and the credits should be corrected.",
+  "notes": "The plaintext was never unknown: the chapter is printed in Latin (from Achillini's edition of 1500) and in Hebrew (Gaster 1907-8); no Arabic edition was checked for it. Steele (1920) took the alchemy, ring and poison sections for additions of the Hebrew translator and knew the alchemy and ring chapters in no Arabic text; this Arabic copy of 1394 has them. The encipherment marks the status of the content (alchemy, talismans, poison) rather than concealing it. What is new is the sign list, the transcription, the disturbed order, the two talismans without a parallel in either edition, and the two Arabic terms recovered behind corrupt transliterations in the Hebrew and Latin versions. first_break is recorded true on the evidence searched; one Penn video was not watched and one blog post could not be read (see conditions.prior_solution.where), and if either describes these pages first, this field and the credits should be corrected.",
   "key_file": "key.json",
   "texts": [
    {
@@ -264,26 +276,20 @@
     "translation": "translation_en.md",
     "state": "read",
     "language": "ar",
-    "read_share": 0.974,
+    "read_share": 0.964,
     "cipher_words": 498,
-    "holes": 13,
-    "reading_review": {
-     "grade": "B",
-     "by": "B. Dudout (review assisted by Claude, claude-sonnet-5-6)",
-     "reader_kind": "model",
-     "date": "2026-12-23",
-     "note": "Sample review: counts recomputed; 24 lines copied blind by a second AI agent (97.3% agreement); pp. 197-198 read in Arabic. No Arabist."
-    },
-    "summary": "The chapter the Sirr al-asrar devotes to the making of silver and gold, three talismans, and the poison bish. It opens by saying the true nature of silver and gold cannot be grasped, since nothing in creation resembles the Creator's own work, and then gives a recipe with arsenic, vinegar and a mercury-silver amalgam. There follow the king's talisman (a gold ring with a red ruby, engraved with a proud woman riding a lion and six men before her), a talisman to empty a city, and a fourth to drive a named man from his town. The poison bish is described as never absent from the treasuries of kings, 'among the secrets and the hidden weapons to which your statecraft will one day call you'. The chapter ends by telling Alexander that alchemy is not a true science: the true alchemy is ploughing and sowing."
+    "holes": 18,
+    "reading_review": {"grade": "B", "by": "B. Dudout (review assisted by Claude, claude-sonnet-5-6)", "reader_kind": "model", "date": "2026-12-23", "note": "Sample review: counts recomputed; 24 lines copied blind by a second AI agent (97.3% agreement); pp. 197-198 read in Arabic. No Arabist."},
+    "summary": "The chapter the Sirr al-asrar devotes to the making of silver and gold, three talismans, and the poison bish. It opens by saying the true nature of silver and gold cannot be grasped, since nothing in creation resembles the Creator's own work, and then gives a recipe with arsenic, vinegar and a mercury-silver amalgam. There follow the king's talisman (a gold ring with a red ruby, engraved with a proud woman riding a lion and six men before her), a talisman to empty a city, and a fourth to drive a named man from his town. The poison bish is described as never absent from the treasuries of kings, 'among the secrets and the hidden weapons to which your statecraft will one day call you'. The chapter ends by telling Alexander that the true alchemy is ploughing and sowing."
    }
   ],
   "credits": [
    {
     "who": "dudout",
     "role": "verification",
+    "note": "Sample review with Claude: 24 lines copied blind by a second AI agent, 471 of 484 signs agree (97.3%); counts recomputed; pp. 197-198 read in Arabic. No Arabist.",
     "date": "2026-12-23",
-    "source": "https://github.com/dbourdeau/cyphersolver/pull/3309, review comment of 23 Dec 2026 on head 8a545d75a34",
-    "note": "Review of the reading: 471 of 484 signs on the first eight lines of pp. 197, 200 and 203 copied blind by a second AI agent agree (97.3%), the differences on damaged or faint signs; the 498 cipher words and 13 words with a lost sign recomputed from transcription.txt; the outcome method and the first_break claim confirmed by his own search. Graded B. Review assisted by Claude (claude-sonnet-5-6); no Arabist read it."
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/3309"
    }
   ]
  }
