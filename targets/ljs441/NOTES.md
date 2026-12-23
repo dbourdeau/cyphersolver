@@ -1,0 +1,69 @@
+# Penn LJS 441, al-Jildaki, Kitab al-Misbah: words written in numerals (copied AH 970 / 1562, Aleppo)
+
+Status: read in part (digit code read 22 Dec 2026, rechecked 23 Dec; 93 of 99 coded words; two short runs in a second alphabet unread; no review by an Arabic reader)
+
+Images: OPenn, LJS 441 (public domain, plain curl). PDF page p of the Internet Archive copy is OPenn image p-1.
+
+## The code
+- A word is spelled out in Arabic-Indic digits, one digit per letter, by the ordinary letter values (alif 1, ba 2 ... ghayn 1000).
+- The power of ten is drawn as loops at the foot of the digit: none = units, one = tens, two = hundreds, three = 1000.
+- So 1, 3 with a loop opens most groups: alif, lam, the article.
+- The code's 5 is itself drawn like a B; that body is not a loop. (The plain oval 5 is used for ordinary numbers.) The loops of 7 and 8 sit at the ends of the arms.
+- Key: `key.tsv`; script: `decode.py`; digits as copied: `groups.tsv`; output: `reading.tsv`; the words in their sentences: `reading.md`, `translation_en.md`.
+
+## Result
+- 93 words, 525 digits, 60 different groups, on 27 pages. All decode to Arabic words that fit their sentences (one after a one-loop correction, f. 33v).
+- Ff. 32v-33r give nine animal keys with their planets: hair (Saturn), horns and hooves (Jupiter), galls (Mars), feathers (the Sun), blood (Venus), milk (Mercury), brain (the Moon), eggs (Mercury), urine (the Moon).
+- Metals and minerals: lead (al-usrub), tin, copper, iron, gold, silver, mercury, natron, sal ammoniac, alum, realgar, orpiment, magnesia, kharsini.
+- Cover names stay cover names under the code: the slave and the runaway (mercury), the eagle (sal ammoniac), the scorpion (sulphur).
+- Not only substances. F. 33v hides the name Ibn Sab'in; f. 66r "it acts on copper with a good effect" (fi'lan hasanan); f. 85r "it makes gold like wax", "the elixir".
+- F. 75v: the juice of the white bryony (roots, fruit and leaves; named in clear on the page) "congeals the runaway, hardens the two leads and cleans them both".
+
+## Checks
+- Glosses in the manuscript itself give the plain word beside many groups on ff. 17v-21r, 75v and 85r; they give the same word wherever they were legible; the verb prefix is y- for t- in the note of f. 85r and unclear in that of f. 75v. They were also used while the key was being worked out, so they are not a fully separate test.
+- 52 of the 60 different groups are in a word list from the Mamluk-period corpora in `lang/` and `ar-classical-poetry` (pre-Islamic to 1517; not in git); random keys give 3.8 on average, 20 at most (500 keys). The rest include two names and technical words.
+- Second copy, 23 Dec 2026 (`second_copy.tsv`): a separate model session copied all 62 coded lines from image strips without seeing `groups.tsv`. It agrees on 515 of the 519 digits visible in its strips (six more were cut off by the strip), once the B-shaped body of the 5 is not counted as a loop. Not a human check. In ten strips the early reader's letters were visible.
+- Corrections made then: ff. 17v and 85r, a clear "and" had been copied as a digit 6; f. 18r, the group before "horses" has no article (*shaʿr al-khayl*, "hair of horses").
+- `docs/_validate.py`: verdict weak. The key scores -2.534 per letter; random keys -5.453 (4.9 sd, 5 needed for a pass); keys fitted to shuffled digits -3.187, best -3.116. The text is a list of often repeated words, which this test is not made for.
+
+## Prior readings
+An early reader glossed part of the groups in the margins (date of the hand not established). Searched 23 Dec 2026, no published account of the code found:
+- Opened, nothing on numerals or cipher in this book: Penn's record; S. HamadnAllah, JAIS 25.1 (2025) 109-131, doi 10.5617/jais.12444 (on this book, 37 manuscripts; an earlier note here wrongly gave the author as P. Ferguson); Y. Tayara, "Solving the rumuz", BJHS Themes 10 (2025) 149-169, doi 10.1017/bjt.2025.10028.
+- Not opened: N. G. Harris, Arabica 64 (2017) 531-556, which cites LJS 441 f. 29a, and his dissertation; Transformation of Knowledge (2006) pp. 111-112; Moureau and de Callatay, "In Code We Trust" (2021).
+- Other copies of the book, none seen: BnF Arabe 2615 (AH 973) and 2616, Chester Beatty 4553 and 4995, Suleymaniye Carullah (cited by Tayara); Umm al-Qura University 20.500.12248/101674 (130 ff., AH 1321, server did not answer). Gallica refused scripts, the built-in browser and Chrome on 23 Dec, so whether 2615 is digitised is not known. Internet Archive 20230722_20230722_1612 is the Penn scan again; AAskZad-1154998 is the lithograph of AH 1302.
+
+## The second alphabet (unread)
+- F. 20r line 14: three groups of three signs and one of five, divided by X. F. 21r line 20: seven signs. 21 letter signs in all.
+- F. 20r has letters over it in black, read at full resolution as k l s / q sh r / b w l / ʿ ṣ a f r: "calcined shell", "urine", and what may be "sparrows" (ʿaṣāfir). The fifth letter from the end was misread earlier. The letter count matches the signs, 3+3+3+5.
+- One-to-one, those letters contradict themselves: the 2-with-loop would be s, sh, l and r, the 8 q and w, the inverted T r and f. So the reader's gloss is recorded, but the alphabet is not reconstructed.
+- F. 21r, right to left, has the pattern A B C A D E F, if the plain 2 (second) and the 2-with-loop (seventh) differ. Of 11,925 word types in the period texts and the machine-read text of the print of AH 1302, 18 fit; most are misreadings or phrases. The one that suits "a tenth of ... for cleansing" is al-ṣābūn, "soap". If the two signs are the same, al-ghāsūl (a washing plant) fits instead. Superseded, see the next point.
+- **Better proposals (22 Dec, later).** F. 21r: the full sentence is "a tenth of [7 signs] for correction and balancing, suited to correcting the odours",
+  after a passage on foul smells. *Al-kāfūr*, "camphor", has the same pattern and suits it; its last letter r is the letter the early reader wrote over
+  the same sign at the end of f. 20r, where soap needs n. In the larger word lists used for this check (not the 11,925 above), 515 al- words have the pattern, so the choice rests on sense and that one letter.
+- F. 20r: *kils qishr bayḍ ʿaṣāfir*, "calcined shell of sparrows' eggs", if the reader's b-w-l (urine) stands for b-y-ḍ (eggs). It makes one phrase, and
+  the verses quoted on f. 21r name eggs and "the calx of our shell" in one line. The glossed letters are b-w-l, so this corrects the reader. An alphabet still does not follow.
+- Both are conjectures, not counted as read.
+- Tried by hand: the digit code with bars in place of loops, and the overwritten letters as a key. Neither gives words in both lines.
+
+## Transcription doubts
+- number (f. 40v line 14, before "parts of lead") - read: 365, ordinary number, not code; checked: image, decode, transcription; as code it would give j-w-h, no word; plain digits under an overline; the second copy wrote them right to left as 563. The word after "lead" is written الغبيط; perhaps العبيط, "raw", is meant.
+- al-qayimayn bi-l-nafs (f. 60v) - read: "self-subsisting"; checked: image, decode; "standing in the soul" is the literal alternative.
+- 3 with one loop (f. 33v line 5, third digit of "hair") - read: one loop on the page, two needed; checked: image, decode, transcription; both copies see one loop; the same word stands seven more times with two. A scribe's slip, marked [ ] in the reading.
+- 3 and 1 (f. 35r line 9, "sal ammoniac") - read: 3 with two loops, 1 with none; checked: image, decode, transcription; two loops lie side by side under 3 and 1; the second copy gave one to each. The word settles it.
+- last digit (f. 20v line 6, "hair") - read: 2 with two loops; checked: image, decode, transcription; the second copy saw a weak second notch (3) and gave 2 as the alternative; the margin has the word in letters.
+- last 1 (f. 66r line 14, "good") - read: 1, the final alif of ḥasanan; checked: image, decode, transcription; the second copy took this stroke for part of the next clear word.
+
+In the clear text of f. 33v the title is written البدؤ and taken as Ibn Sabʿin's *Budd*; an identification, not certain.
+
+## Remaining gaps
+- F. 20r line 14 and f. 21r line 20, second alphabet, five groups, 21 signs - blocker: too-short; no other copy with this chapter seen
+- F. 18r, left margin: a coded word inside a faded note - blocker: illegible
+- F. 17v, right margin: two rows of plain digits in a reader's note (4 3 3? 1 1 8? / 1 3? 9 3 1 2), without loops; not counted as a coded word - blocker: too-short
+
+## Escalation
+- [x] siblings: all 261 images of the manuscript paged for further code (one reader, reduced images)
+- [x] clear-pages: margins and interlinear letters used
+- [x] known-keys: ordinary letter values
+- [x] print: the lithograph of 1302 AH (Internet Archive AAlexandrina-141956) goes from the preface to the second section, so it lacks the chapter with both lines. It keeps the digit code (e.g. its pp. 37, 40, 49). Its p. 40 has the nine digits of f. 61r ("squirting cucumber", 1" 5" 1 / 1 3' 8 4' 1 2") exactly as ours (checked 23 Dec 2026 on Internet Archive AAskZad-1154998, image 41); its other groups were not compared. Internet Archive 20251023_20251023_0101 has the same 261 pages as this manuscript and looks like the same scan. 20230727_20230727, a commentary that quotes the book in clear (*Khulāṣat al-Miṣbāḥ*), was paged for its first 16 of 131 openings. It covers the same "keys" and quotes the sentence before the 7 signs (a tenth of plain water, a tenth of the *sarayān* matter), but leaves the hidden ingredient out. A manuscript is recorded at Birmingham (Islamic Arabic 629, Fihrist); not seen.
+- [x] key-rebuild: second alphabet tried by hand
+- [x] retry: the second alphabet tried again after the recheck, with the digit code and the f. 20r letters; nothing further

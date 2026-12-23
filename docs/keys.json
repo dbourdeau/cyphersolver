@@ -10012,6 +10012,15 @@
    "year": 1394,
    "found": 2026,
    "note": "Simple substitution: 29 invented shapes, one for each of the 28 Arabic letters and one for the lām-alif ligature. No homophones, nulls or code groups. Rebuilt by matching the ciphertext against the printed Hebrew and Latin versions of the Sirr al-asrār, starting from the red heading ‘ilm al-‘ulūm on p. 197. No key for the alphabet survives in the manuscript or anywhere else. targets/ljs456/key.json."
+  },
+  {
+   "id": "k-ljs441",
+   "label": "Al-Jildaki's digit code: Arabic letter values with loops for the power of ten (Penn LJS 441)",
+   "kind": "rebuilt here",
+   "by": "Daniel Bourdeau, with Claude",
+   "year": 1562,
+   "found": 2026,
+   "note": "The ordinary Arabic letter-number table (alif 1 to ghayn 1000). A digit gives the figure and the loops at its foot the power of ten: none, one, two or three. The letter values are common knowledge; the meaning of the loops was worked out here and agrees with an early reader's glosses in the manuscript. The year is that of the copy. targets/ljs441/key.tsv."
   }
  ],
  "links": [
@@ -16830,6 +16839,12 @@
    "target": "ljs456",
    "how": "rebuilt from",
    "note": "Rebuilt from these seven pages against the printed editions; all 29 signs fixed, 485 of 498 words read."
+  },
+  {
+   "key": "k-ljs441",
+   "target": "ljs441",
+   "how": "rebuilt from",
+   "note": "93 of 99 coded words; the second alphabet of ff. 20r and 21r is a different key, not recovered."
   }
  ],
  "sources": [
@@ -19994,6 +20009,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-ljs456"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-ljs441"
   }
  ],
  "unlinked": {
