@@ -1,70 +1,92 @@
-# trevino1878: Gen. Gerónimo Treviño, Monterrey, to the Minister of War, 10 June 1878: part-cipher telegram on Naranjo and the lack of money (catalogue 11481) [decoded, not read; no held-out test, key proposed, not validated]
+# trevino1878: Generals Treviño and Naranjo, Monterrey, to the Minister of War, April to June 1878: four part-cipher telegrams in one key
 
-**State: decoded, not read; no held-out test, key proposed, not validated.** There is no reading_review. 36 of 38 cipher words come from the key without a slip (94.7%); counting the two words with one wrong number, as the table does, gives 38 of 38. There is **no held-out test**. No person has checked the images or the reading.
+**Read in part.** 111 of 134 cipher words are sure (83 %). The key passed a held-out test. No person has checked the images or the readings.
 
-## The documents
+Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, on Memórica México. The scans are linked,
+not copied. The Memórica records of files 9919 and 9922 give the licence « Uso educativo no comercial »; the licence of file 9920 was not noted.
 
-Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, on Memórica México.
+| Text | Sender | Scan | Numbers | Cipher words | Sure | Not sure |
+|---|---|---|---|---|---|---|
+| [10 June 1878](texts/reading_9920-50.md) ([English](texts/translation_9920-50.md)) | Treviño | [exp. 9920, p. 50](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9920.pdf#page=50) | 198 | 38 | 36 | 2 |
+| [16 May 1878](texts/reading_9922-16.md) ([English](texts/translation_9922-16.md)) | Treviño | [exp. 9922, p. 21](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9922.pdf#page=21) | 227 | 45 | 40 | 5 |
+| [5 April 1878](texts/reading_9919-04.md) ([English](texts/translation_9919-04.md)) | Naranjo | [exp. 9919, p. 6](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9919.pdf#page=6) | 91 | 18 | 13 | 5 |
+| [7 May 1878](texts/reading_9919-18.md) ([English](texts/translation_9919-18.md)) | Naranjo | [exp. 9919, p. 24](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9919.pdf#page=24) | 151 | 33 | 22 | 11 |
 
-| id | PDF pages | date | route | numbers | sure | probable | open | words |
-|---|---|---|---|---|---|---|---|---|
-| 9920-50 | [exp. 9920, p. 50-51](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9920.pdf#page=50) | 10 Jun 1878 | Gen. Gerónimo Treviño (Monterrey) -> Minister of War (Mexico City) | 198 | 38 | 0 | 0 | 38 |
+A word is *sure* when the key gives it with no wrong, missing or extra number. All others are in `[?...]` in the readings.
 
-PDF of exp. XI/481.4/9920: SHA-256 `51c94668f51116acd7c3755711539f36231de2c03974db8091e4fe6757ad6cfc`, downloaded 22 Dec 2026.
-Memórica serves the PDF without an account. We did not find the reuse licence of the item, so no image or crop is here, only links.
+The first telegram (catalogue 11481) was published here on 22 December 2026 as decoded, not read, because nothing was left to test the key on.
+The other three, and the test, were added on 23 December.
 
-## The system and the key
+## What they say
 
-**Proposed, not validated.** Homophonic substitution, numbers 1-75: vowels in 1-19 (three numbers each: a 3 6 9, e 10 12 19, i 2 4 8, o 1 5 7, u 11 13 16), consonants 18-75 in an order not recovered.
+- **5 April, Naranjo.** Pay comes a month late. In cipher: this month's money will not reach Monterrey before the middle of May.
+- **7 May, Naranjo.** Funds promised at Zacatecas were withdrawn. In cipher: rumours of the revolt, want of money, information that the convoy will
+  be attacked on the road, and towns (Linares, Matehuala) that must not be occupied.
+- **16 May, Treviño.** He had already given the order the Ministry sends. Colonel Mier at Linares with a column, with General Cuéllar, and Colonel
+  Rodríguez with cavalry, are to act against the rebels.
+- **10 June, Treviño.** No money; the officers ask for it every day.
 
-Values and their source are in `key.tsv`; `?` marks a number without a value.
+## Key
 
-## How it was solved
-
-Solved by hand from the clear words written between the cipher runs (*De hoy a mañana espero noticias de* … *Naranjo*, *persecución*;
-*llegada de* … *por lo que*).
+Homophonic substitution, numbers 1 to 89, one letter per number; full list in [key.tsv](key.tsv). The two generals use the same table. The first 43
+values were solved by hand from the clear words of the telegram of 10 June. The others come from telegrams that lie in files 9922 and 9919 next
+to a clear text written out by the Ministry. In those pairs no value contradicts the first table. `47` has three uses with three values and is left open.
+`20` and `28` are less sure for Treviño (see the notes in the file).
 
 ## Test
 
-**No validated measurement.** The whole telegram was used to find the key, so no part could be held out. Descriptive only: lexical coverage 0.773, best of 2,000 shuffled keys 0.525, mean 0.339, none at or above.
+Telegrams with a period clear text were kept apart; their cipher was transcribed and hashed before the clear text was opened.
 
-**A check from the file itself.** On PDF p. 51 the ministry's reply, in clear and dated 12 June 1878, acknowledges the cipher telegram
-and, "respecto á recursos", says that the Treasury has $49,958.88 placed, of which $24,366.68 are on deposit at San Luis and $6,172.09
-at Zacatecas. That answers what the decode says: no news of the funds at San Luis, and lack of money. The agent opened this page
-only after the reading was made. It confirms the subject, not each word.
+| Held-out text | Numbers | Letters that agree | Best of 200 shuffled keys |
+|---|---|---|---|
+| Treviño, file 9922 f. 29 and 34 | 747 | 0.910 | 0.360 |
+| Naranjo, file 9919 f. 13 | 237 | 0.937 | 0.353 |
 
-## Other keys of the same archive
+The bar, fixed before, was 0.85 and 0.25 above the best control. A second agent then transcribed the period clear texts from the images alone. The two copies differ in 2 of 432
+cipher words; with these corrected no key value changes and Naranjo's score is 0.933. Details and files: [verification/heldout](verification/heldout/README.md).
 
-Compared with the other keys of the series (counts in `verification/key_comparison.txt`): Canales 1878 (our PR #3082) 6 equal values in
-35, Corona 1871 (PR #3116, Precatio) 6 in 25; about 2 are expected by chance. The vowels sit in the low numbers in all three, which is
-one habit of design, not one table.
-`verification/key_comparison.txt` has the counts.
+## Checks from the files
 
-## Prior art
-
-- Repository, 22 Dec 2026 (main c2583d09dda, open pull requests with their files, issues, contributor branches): nothing on this telegram.
-- Catalogue vetting of 21 Dec 2026 (entry 11481): no decipherment filed, no record in the DECODE dump, nothing in local copies of
-  Cryptiana's unsolved.htm and GL.htm; Narváez 2015 reads other telegrams.
-- **Not searched:** live DECODE, HCPortal, Cryptiana's thematic pages, the UNAM edition of the Archivo del General Porfirio Díaz.
-  We therefore make no claim of priority.
-
-## Deviations
-
-- The freeze was not posted on #1023 before the measurement.
-- The word list used for the descriptive score (29,691 Spanish words, SHA-256 a404de88...) is local and not committed.
-- The second transcription and the second reading are by Claude agents, blind to the first ones but of the same model family.
-- There is no pre-registered protocol for this target.
+- 16 May: the Ministry's order of the same day (9922, p. 23) sends columns by Linares and Galeana against Amador. Its answer on the back of the
+  telegram (p. 22) names the columns of Mier and Rodríguez, and Cuéllar. Both were opened after the decoding.
+- 10 June: the answer on p. 51 of file 9920 speaks of the Treasury's funds at San Luis and Zacatecas.
+- 7 May: pencil strokes on the sheet divide the cipher into words as we do, which suggests that a clerk read it at the time. His text is not in the pages we opened;
+  the draft answers (f. 20 to 23) do not give the passages.
 
 ## Transcription doubts
 
-- "conducta" the second time is spelled *conducla* (26 for 36)
-- "pronto" is spelled *prpnto*: `50` with a filled blot for the 0; the blind second transcription gives 5 as the alternative, and 5 = o gives *pronto* exactly
-- first number of *fondos a S. Luis*, `1` - the blind second transcription notes a paper hole before it that may hide a digit (1, 11 or 21)
+- `17` or `19`, line 3, eighth number (9922-16) - read: 17; checked: image, decode, transcription; gives *comunicarme*
+- `19` or `17`, line 3, twelfth number (9922-16) - read: 19; checked: image, decode, transcription; gives *es*
+- `59` or `57`, line 12 (9922-16) - read: 59; checked: image, decode, transcription; gives *deben*
+- `63` or `6 3` (9919-18, passage 2) - read: 63; checked: image, decode, transcription; gives the *d* of *datos*
+- `32` or `37` in *no [?se]* (9919-04) - read: 32, underlined on the sheet; checked: image, decode, transcription
+- 9920-50: *conducta* is written with 26 for 36; *pronto* with 50 for 5; a paper hole before the first number of *fondos*
 
 ## Remaining gaps
 
-- validation - blocker: no-key-material; No second telegram of Treviño in this key was found in the pages opened; without one the key cannot be tested on unseen text.
+- 23 words with a slip - blocker: no-key-material; the numbers on the forms do not give the word and the senders' drafts are not in the files
+- 9922 p. 37 (about 25 numbers) and p. 75 - blocker: not-attempted
+
+## Prior work
+
+Searched on 23 December 2026: this repository (main 205ce9305af), pull requests and issues; DECODE public search (Treviño 0 records, Naranjo 0, shelfmark
+481.4: 29 records, none Mexican). Nothing on the three added telegrams. Compared on 23 December with what is published on the same series: diezgutierrez1878 (#3105, Precatio), canales1878 (#3082), diezgutierrez1878b (#3212), trevino1878
+(#3213), patino1878 (#3215), the open pull requests of Precatio (#3084, #3107, #3112, #3116) and the issues of 0xmontalvo (#3246, #3263, #3264, #3265, #3298). None
+of them covers files 9919 or 9922. **Not searched:** Cryptiana live, HCPortal, the printed Archivo del General
+Porfirio Díaz, and editions or biographies of Treviño and Naranjo. No claim of priority.
+
+Treviño's telegram of 11 June 1879 (catalogue 11502), read by 0xmontalvo in #3264, is in another key.
+
+0xmontalvo read the telegram of 10 June independently with the same key (issue #3246) and gives the priority of the key to our pull request #3213.
+
+## Deviations
+
+- `docs/_check_reading.py` rates the four readings below its 0.70 line (0.25 for 9922-16, 0.50 to 0.60 for the others): the unsure words are spread over most sentences.
+- The freezes were not posted on #1023.
+- `32` = q was learned from a Naranjo telegram after 9922-16 had been decoded. The word *que* it gives there is not counted as sure.
+- The first transcriber had the key when he transcribed. The second reader had only the images: 469 numbers of 469 agree. Both are the same model.
+- The comparison with other Mexican keys is in `verification/key_comparison.txt` (made for the first table).
 
 ## Credit
 
-Catalogue entry by Daniel Bourdeau's vetting pass. dudout (Brice Dudout, with Claude agents): transcription; the key and the reading are proposals, not validated.
+Daniel Bourdeau's vetting pass: catalogue entry 11481. 0xmontalvo: independent reading of 9920-50. dudout (Brice Dudout, with Claude agents): transcriptions, key, test, readings.
