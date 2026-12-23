@@ -48,7 +48,11 @@ Second transcription by another agent, without key or text: 904 of 905 groups eq
 
 ## Prior art, 23 December 2026
 
-- PARES: neither record says "Descifrada", while the next letter, no. 171, does and is a clear copy. The dockets do not say it either. The list for "Binasco" (858 records) was checked for the months around the date: no other piece of 11 February 1600. The rest of legajo 1430 was not opened, so a clear copy under another title or date is not excluded; `vivas1603` shows that this happens.
+- **we found no earlier decipherment** of either letter. Search in the PARES records of legajo 1430, 23 December 2026, 02:46 (Paris time), after the test score was known:
+  - All 117 records of legajo 1430 that name Binasco were seen in title and date. Four are of February 1600: no. 168 (3 February), 169 and 170 (11 February), 171 (28 February).
+  - Of the records that name Binasco and Philip III, 14 contain "Descifrada" (nos. 39, 40, 171, 172, 175, 178-182, 186, 192, 206, 213) and none is dated 11 February. "Descifrado" with Binasco: none. "Copia": two, neither from February 1600 (1429,170 and 1430,51).
+  - Records and first pages opened: 168, 171, 173, 174. 171 is the clear copy of a letter of 28 February; 173 is in clear; 168 (3 February) is partly in cipher, with no decipherment on its first page; 174 (20 March) is partly in cipher with a decipherment in the margin. None gives the text of 169 or 170. The dockets of 169 and 170 do not mention one.
+  - Limit: the records do not always say that a piece is in cipher or deciphered (168, 174, and 1432,61 in `vivas1603`). The pieces of the legajo under other names were not opened.
 - This repository, its pull requests and issues: only the catalogue row and the PARES search lists.
 - DECODE's public list (10,106 entries, metadata only, copy of 23 December 2026): no entry for Binasco or legajo 1430.
 - Cryptiana, `spanish3.htm`: Cp.39, and a short passage of a Binasco letter of 1597; not these letters. Two web searches: nothing.
