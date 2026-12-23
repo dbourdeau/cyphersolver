@@ -1,4 +1,4 @@
-# python3 etape2.py, compter3.py, compter-0007.py, then python3 build.py (from this folder): writes ../key.tsv, ../transcription.txt, ../decryption.txt, ../decryption.tsv
+# python3 etape2.py, compter3.py, compter4.py, compter-0007.py, then python3 build.py (from this folder): writes ../key.tsv, ../transcription.txt, ../decryption.txt, ../decryption.tsv
 import re,contextlib,io,collections
 buf=io.StringIO()
 with contextlib.redirect_stdout(buf): exec(open('compter.py',encoding='utf8').read())
@@ -11,6 +11,9 @@ for k in sorted(K,key=int):
     if k=='308': b='gloss of the time, scans 0016 and 0017'
     if k=='180': b='clear text of 0007; the frozen table had s from a doubtful number'
     if k=='142': v='e, f'; b='e in 0007 (dagen, partie); f in fond, scan 0004 left'
+    if k=='154': b='IN DOUBT. context, one word (conuoi); scan 0067 has s where a number read 154 stands (ose, scan 0076), perhaps 184'
+    if k=='168': b+='; one open number read 168 has another letter in the clear text of scan 0067 (conn, scan 0076): words with it are not counted as certain'
+    if k=='131': o.write('130\tb\tgloss of the time on scan 0019 (baponne), one word, found after the failed test T1 and not used in it\n')
     o.write(f'{k}\t{v}\t{b}\n')
 o.write('221\tfinances\tclear text of the passage on scan 0004 left (written ZZ1)\n')
 clean=lambda s:re.sub(r'\s+',' ',s).strip()
@@ -20,7 +23,7 @@ def strip(s):
     s=re.sub(r'\[(?!\.\.\.|\d{3}\])[^\]]*\]','',s); s=re.sub(r'\((?:ligne coup|ligne|surch|soul|signe|\d+=|179|4 de|tache|dernier|milieu)[^)]*\)','',s)
     return s.replace('<<','[').replace('>>',']')
 words={}
-for l in open('lecture-suite-3.tsv',encoding='utf8'):
+for l in open('lecture-suite-4.tsv',encoding='utf8'):
     a=l.rstrip('\n').split('\t')
     if a[0]!='piece': words.setdefault(a[0],[]).append(a)
 raw=collections.OrderedDict()
@@ -83,7 +86,7 @@ for l in open('lecture-0007.tsv',encoding='utf8'):
 dec('0007',[list(x) for x in seven],w7,None)
 tsv=open('../decryption.tsv','w',encoding='utf8'); tsv.write('scan\tline\tnumbers\tletters_from_key\tword\tstatus\treason\n')
 FR={'sur':'certain','probable':'probable','trou':'not read','code':'code known from the clear text','sur (table gelee 0006)':'certain, frozen table alone','sur (table etendue)':'certain, table extended after the test'}
-RS={'copies en desaccord':'copies differ','groupe douteux':'doubtful number','nombre non fixé':'number still open','valeur rare ou absente':'value seen in one or two words, or none','ecart de lettre':'a letter differs'}
+RS={'copies en desaccord':'copies differ','groupe douteux':'doubtful number','nombre non fixé':'number still open','valeur rare ou absente':'value seen in one or two words, or none','ecart de lettre':'a letter differs','valeur contredite':'value 154 or 168, put in doubt by a clear text of the time','mot pris du clair 0067':'word from the clear text of scan 0067; the numbers give conn'}
 rs=lambda s:'; '.join(RS[x] for x in s.split('; ') if x) or '-'
 for l in open('lecture-0007.tsv',encoding='utf8'):
     a=l.rstrip('\n').split('\t')

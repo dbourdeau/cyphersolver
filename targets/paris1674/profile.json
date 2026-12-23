@@ -57,7 +57,7 @@
     "location": [
      "none"
     ],
-    "source": "None seen; most of the volume was not opened."
+    "source": "None seen; not yet searched for: most of the volume was not opened."
    },
    "length": {
     "tokens": 39,
@@ -91,7 +91,7 @@
     "location": [
      "none"
     ],
-    "source": "None seen; most of the volume was not opened."
+    "source": "None seen; not yet searched for: most of the volume was not opened."
    },
    "length": {
     "tokens": 10,
@@ -125,7 +125,7 @@
     "location": [
      "none"
     ],
-    "source": "None seen; most of the volume was not opened."
+    "source": "None seen; not yet searched for: most of the volume was not opened."
    },
    "length": {
     "tokens": 106,
@@ -158,7 +158,7 @@
     "location": [
      "none"
     ],
-    "source": "None seen; most of the volume was not opened."
+    "source": "None seen; not yet searched for: most of the volume was not opened."
    },
    "length": {
     "tokens": 444,
@@ -191,7 +191,7 @@
     "location": [
      "none"
     ],
-    "source": "None seen; most of the volume was not opened."
+    "source": "None seen; not yet searched for: most of the volume was not opened."
    },
    "length": {
     "tokens": 425,
@@ -222,9 +222,10 @@
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
-     "none"
+     "separate folio"
     ],
-    "source": "None seen; most of the volume was not opened."
+    "partial": false,
+    "source": "Clear text of the time in another hand, loose leaf on scan 0067; found after the reading."
    },
    "length": {
     "tokens": 235,
@@ -276,7 +277,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "Clear text of the time for scans 0006, 0007 and 0004 left only (scans 0004-0006). No key and no clear text found for the other pieces on 23 December 2026; most of the volume was not opened. The letters are known to historians: Levillain 2012 (https://journals.openedition.org/mcv/4682) cites and prints in part letters of inv. 417, but none of the cipher words read here.",
+   "where": "Clear text of the time for scans 0006, 0007 and 0004 left (scans 0004-0006), found before the attempt and used for the key; and for scan 0076 (loose leaf on scan 0067), found after the reading. No key and no clear text found for the other pieces on 23 December 2026; most of the volume was not opened. The letters are known to historians: Levillain 2012 (https://journals.openedition.org/mcv/4682) cites and prints in part letters of inv. 417, but none of the cipher words read here.",
    "found": "before attempt",
    "used": true
   },
@@ -353,37 +354,65 @@
    "kind": "verification",
    "what": "Frozen reading compared with the passages printed by Levillain 2012 (letters of 4 and 13 May, 9 July and 8 November 1674): no cipher word covered, so none confirmed and none contradicted. No reading changed.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Second test, rule hashed first: the extended table on three cipher lines of scan 0019, glossed at the time. 40 of 48 covered numbers right, 83.3%, for a threshold of 90%: failed. Best of 200 shuffled tables 33.3%, 37.5% and 39.6% with three seeds. After the fact, with the lines joined and one raised number moved: 44 of 48, 91.7%; not a test.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Loose leaf on scan 0067 recognised, after the reading, as the clear text of slip 0076 (the hashed matching rule had given no match). It confirms the 37 certain words and 11 of the 12 probable ones; the last one, given as 'conn', is 'Comte'. Slip 0076 taken out of the count of new readings.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Strict recount, rule written with the results known: words with a context value put in doubt by a clear text of the time (154, 168) are no longer certain. Without slip 0076, from 160 to 155 of 208 cipher words.",
+   "result": "partial"
   }
  ],
  "outcome": {
   "class": "read in part",
-  "fraction_read": 0.767,
+  "fraction_read": 0.745,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "verification/compter3.py (REGLE-3.md): 197 of 257 cipher words certain in the pieces with no clear text seen; probable words count as unread. The letter of scan 0007, known in clear, is left out (51 of 87).",
+  "fraction_read_source": "verification/compter4.py (REGLE-CORRECTIF.md): 155 of 208 cipher words certain in the pieces with no clear text seen; probable words count as unread. The letters known in clear at the time are left out: scan 0007 (51 of 87) and scan 0076 (37 of 49).",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Slip on scan 0006 and its clear text of the time.",
+  "key_evidence": "Two tests against clear texts of the time, rules hashed first. Test 1, passed: key frozen on the slip of scan 0006 alone, held-out letter of scan 0007, 231 of 240 covered numbers right (96.2%), 59.4% covered. Test 2, FAILED: the extended table on the glossed lines of scan 0019, 40 of 48 (83.3%) for a threshold of 90%, above every shuffled table (best 39.6%). After the fact, not a test: the clear text of slip 0076 on scan 0067 confirms 48 of its 49 words.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
   "verification": [
    "matched control",
-   "independent clear copy"
+   "independent clear copy",
+   "contemporary decipherment"
   ],
   "provenance": "contributed",
   "first_break": false,
   "gaps": [
    {
-    "item": "59 probable words and 1 not read in the pieces without clear text",
+    "item": "52 probable words and 1 not read in the pieces without clear text",
     "blocker": "workable",
-    "detail": "36 open numbers, mostly 5 or 8, and slips of the writer; a person could compare them with the images."
+    "detail": "28 open numbers, mostly 5 or 8, values 154 and 168 in doubt, and slips of the writer; a person could compare them with the images."
+   },
+   {
+    "item": "Clear texts of 0014, 0016-0017, 0029-0030, 0052-0053 and 0074-0075",
+    "blocker": "not-attempted",
+    "detail": "Not yet searched for; scans 0067-0068 hold none of them."
    },
    {
     "item": "Rest of inv. 417",
     "blocker": "not-attempted",
-    "detail": "Scans 0008-0012, 0019-0028, 0032-0050, 0055-0072 and 0078 onwards not opened."
+    "detail": "Scans 0008-0012, 0020-0028, 0032-0050, 0055-0066, 0069-0072 and 0078 onwards not opened."
    },
    {
     "item": "Name of the writer",
@@ -462,10 +491,10 @@
     "language": "fr",
     "state": "read in part",
     "cipher_markup": "*",
-    "read_share": 0.667,
+    "read_share": 0.641,
     "cipher_words": 78,
-    "holes": 26,
-    "note": "52 of 78 cipher words certain. No second reading.",
+    "holes": 28,
+    "note": "50 of 78 cipher words certain. No second reading.",
     "summary": "News on money for Ath, on England, Bavaria and the Countess of Soissons, and on a call to bring accounts of the battle of Seneffe."
    },
    {
@@ -477,10 +506,10 @@
     "language": "fr",
     "state": "read in part",
     "cipher_markup": "*",
-    "read_share": 0.844,
+    "read_share": 0.811,
     "cipher_words": 90,
-    "holes": 14,
-    "note": "76 of 90 cipher words certain. No second reading.",
+    "holes": 17,
+    "note": "73 of 90 cipher words certain. No second reading.",
     "summary": "The garrisons of Sedan, Mézières, Charleville, Metz, Nancy and other towns; Cardinal de Retz has spoken again to the writer."
    },
    {
@@ -495,8 +524,9 @@
     "read_share": 0.755,
     "cipher_words": 49,
     "holes": 12,
-    "note": "37 of 49 cipher words certain. No second reading.",
-    "summary": "A million sent to Sweden, the Swedish resident often at court, and a letter to be forwarded by a friend in England."
+    "note": "Known in clear at the time (scan 0067); not counted as a new reading. 37 of 49 cipher words certain, all confirmed by the clear text; 'Comte' is taken from it.",
+    "summary": "A million sent to Sweden, the Swedish resident often at court, and a letter to be forwarded by a friend in England.",
+    "contemporary": "verification/clair-0067.txt"
    }
   ],
   "key_file": "key.tsv",
@@ -519,14 +549,14 @@
     "who": "contemporary",
     "role": "prior solution",
     "date": "1674",
-    "note": "Clear text of scans 0006, 0007 and 0004 left, on scans 0004-0006.",
+    "note": "Clear text of scans 0006, 0007 and 0004 left, on scans 0004-0006; of slip 0076, on scan 0067.",
     "published": false
    },
    {
     "who": "contemporary",
     "role": "key or decipherment used",
     "date": "1674",
-    "note": "The same clear text, from which the key was taken.",
+    "note": "The clear text on scans 0004-0006, from which the key was taken.",
     "published": false
    },
    {
@@ -536,6 +566,6 @@
     "note": "Brice Dudout, with Claude Opus agents: transcription, key taken from the clear text, and partial reading of the later letters."
    }
   ],
-  "notes": "No solution is claimed for the pieces known in clear. Scans 0007, 0014 and 0016-0017 are decoded, not read: fewer than 60% of their cipher words are certain."
+  "notes": "No solution is claimed for the pieces known in clear at the time (0006, 0007, 0004 left, 0076). Scans 0007, 0014 and 0016-0017 are decoded, not read: fewer than 60% of their cipher words are certain."
  }
 }
