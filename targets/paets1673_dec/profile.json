@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "1673-12-25",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Nationaal Archief (The Hague), States General, NL-HaNA 1.01.02 inv. 3932, scans 0141 right to 0146 left; clear resolution at scans 0147 right to 0150 right",
    "date": "1673-12-25",
    "year": 1673,
@@ -36,7 +36,7 @@
     "by": "llm from images",
     "source": "https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/3932/file/NL-HaNA_1.01.02_3932_0141",
     "image_quality": "good",
-    "notes": "Two Claude Opus agents, without key or clear text: one number of 2,962 differs. No person has checked the scans."
+    "notes": "Two Claude Opus agents, without key or clear text: one number of 2,962 differs. One person, Brice Dudout, and a further agent re-read 24 numbers on the images (16 doubtful, 8 controls). No person has checked the rest."
    }
   }
  ],
@@ -90,7 +90,7 @@
    "cleartext context"
   ],
   "attack": "published key",
-  "human_role": "Brice Dudout directed the work. Claude Opus agents found the pages, transcribed them, applied the published key and wrote the files. No person has checked the numbers or the text.",
+  "human_role": "Brice Dudout directed the work and re-read 24 numbers on the images; whether the reading had been seen before is not known. Claude Opus agents found the pages, transcribed them, applied the published key and wrote the files. No person has checked the rest.",
   "tools": [
    "Nationaal Archief images",
    "Open Archieven search",
@@ -136,6 +136,12 @@
    "kind": "literature search",
    "what": "Krämer 1892 cites the resolution (p. 131) and the letter (p. 135); no full text found there. Other editions not searched.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "14 words with a doubtful number re-read by one person and by a new agent, under a rule hashed beforehand: 9 confirmed, 5 stay holes. Count corrected from 543 to 541, then 550 of 575.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -157,6 +163,11 @@
     "item": "16 slips of the clerk",
     "blocker": "needs-physical-access",
     "detail": "The letter as sent may have the right numbers; it was not looked for."
+   },
+   {
+    "item": "5 words with a doubtful number",
+    "blocker": "illegible",
+    "detail": "Numbers inked over or crossed; the two re-readers did not both give the transcribed number."
    }
   ],
   "texts": [
@@ -168,9 +179,9 @@
     "reading": "reading_nl.md",
     "translation": "translation_en.md",
     "language": "nl",
-    "state": "read in part",
+    "state": "read",
     "cipher_markup": "*",
-    "note": "The text was known in clear at the time; it is not a reading of ours. 543 of 575 cipher words (94.4%) come from the numbers with the published key alone.",
+    "note": "The text was known in clear at the time; it is not a reading of ours. 550 of 575 cipher words (95.7%) come from the numbers with the published key alone.",
     "summary": "The States General complain that Spain has not sent the ratification or carried out the secret article on a breach with England, set out their own war effort, and ask Paets to press Madrid to prepare for the spring and to draw Denmark, Brandenburg and Lüneburg into the alliance."
    }
   ],
@@ -187,7 +198,7 @@
     "who": "vandergalien",
     "role": "key or decipherment used",
     "date": "2026-12-11",
-    "note": "Nine code values and the key file of paets1673_1674, used unchanged; he had suggested the meaning of 220."
+    "note": "Nine code values and the key file of paets1673_1674, used unchanged."
    },
    {
     "who": "contemporary",

@@ -1,4 +1,4 @@
-"""Strict word count. A hole = a word with a wrong, missing or doubtful number, or a code without a value in the published key."""
+"""Strict word count. A hole = a word with a wrong, missing or still doubtful number, or a code without a value in the published key."""
 import sys,json,pathlib
 H=pathlib.Path(__file__).resolve().parent
 from decode import key,items,words
@@ -22,15 +22,17 @@ def rows(base=H):
         pos=0
         for p in SPL.get(w['s'],w['s']).split():
             nn=w['nums'][pos:pos+len(p)]; pos+=len(p)
-            st='slip' if p in SLIP else 'doubt' if w['q'] and any((w['line'],x) in D for x in (p,)) else 'plain'
+            st='slip' if p in SLIP else 'doubt' if (w['line'],p) in OPEN else 'confirmed' if (w['line'],p) in CONF else 'plain'
             out.append((st,w['line'],SLIP.get(p,p),'.'.join(nn),w['al'],p))
         assert pos==len(w['nums']),w
     return out
 NEW={'220':'Lunenburch','235':'Weenen','291':'Denemarcken','403':'voorverhaelde'}
-D={('141R.22','int'),('141R.26','extraditie'),('142L.08','dispenseren'),('142L.19','maeccen'),('142R.07','ondragelycc'),('144L.01','fransche'),('144L.21','uan'),('145L.20','werden'),('145R.12','fransche'),('145R.33','werde'),('146L.02','quamen'),('146L.04','uoorgeuen')}
+# words with a number that reader A or B marked as doubtful; after the re-reading (verification/reread/) either confirmed or still a hole
+OPEN={('141R.22','int'),('142L.08','dispenseren'),('142L.19','maeccen'),('144L.21','uan'),('145R.12','fransche')}
+CONF={('141R.26','de'),('142R.07','ondragelycc'),('144L.01','fransche'),('145L.20','werden'),('145R.33','werde'),('146L.02','quamen'),('146L.04','uoorgeuen'),('144R.33','seer'),('144R.33','notable')}
 if __name__=='__main__':
     from collections import Counter
-    r=rows(); c=Counter(x[0] for x in r); n=sum(c[k] for k in ('plain','code','slip','doubt','code-new')); h=c['slip']+c['doubt']+c['code-new']
+    r=rows(); c=Counter(x[0] for x in r); n=sum(c[k] for k in ('plain','confirmed','code','slip','doubt','code-new')); h=c['slip']+c['doubt']+c['code-new']
     with open(H/'decryption.tsv','w') as f:
         f.write('line\tstatus\tnumbers\talphabet\tas_deciphered\treading\n')
         for st,l,rd,nu,al,raw in r: f.write('\t'.join([l,st,nu,al or '',raw,rd])+'\n')
