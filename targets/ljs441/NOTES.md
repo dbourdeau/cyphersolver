@@ -1,6 +1,6 @@
 # Penn LJS 441, al-Jildaki, Kitab al-Misbah: words written in numerals (copied AH 970 / 1562, Aleppo)
 
-Status: read in part (digit code read 22 Dec 2026, rechecked 23 Dec; 93 of 99 coded words; two short runs in a second alphabet unread; no review by an Arabic reader)
+Status: read (23 Dec 2026; 97 of 99 coded words: 93 in the digit code, four in the second alphabet; one probable word and one illegible one are holes; no review by an Arabic reader)
 
 Images: OPenn, LJS 441 (public domain, plain curl). PDF page p of the Internet Archive copy is OPenn image p-1.
 
@@ -30,7 +30,7 @@ Images: OPenn, LJS 441 (public domain, plain curl). PDF page p of the Internet A
 - 52 of the 60 different groups are in a word list from the Mamluk-period corpora in `lang/` and `ar-classical-poetry` (pre-Islamic to 1517); random keys give 3.8 on average, 20 at most (500 keys). The rest include two names and technical words. On the four Mamluk-period texts alone, without the verse: 32 of 60, random keys 1.5 on average, 11 at most (both rerun 23 Dec 2026 with `decode.py <corpus folder>`). No corpus file is in git (`lang/corpora/` is ignored): `python -m lang.corpora <id>` fetches the four, `python -m lang.build_ar_poetry` builds the verse.
 - Second copy, 23 Dec 2026 (`second_copy.tsv`): a separate model session copied all 62 coded lines from image strips without seeing `groups.tsv`. It agrees on 515 of the 519 digits visible in its strips (six more were cut off by the strip), once the B-shaped body of the 5 is not counted as a loop. Not a human check. In ten strips the early reader's letters were visible.
 - Blind copy by Brice Dudout, 23 Dec 2026 (PR #3326): a separate AI agent copied the red digits of ff. 17v, 33r, 60v, 65r and 86v from 1,500 px images without our files. The figures agree almost everywhere (one 1 fewer in *al-qayimayn*, f. 60v; the end of the "brain" group on f. 33r unclear to it). The number of loops differed on several flat two-loop signs, which it could not separate at that size: the loop counts are not independently confirmed there. He graded the first text B. No Arabist.
-- Our own reviewer's finding (AI agent, 23 Dec 2026, grade A; replaced in `profile.json` by Dudout's block): the coded words are single words inside clear Arabic sentences; each fits its sentence in grammar and sense, and the English follows. Three groups on f. 33r compared with the image: they agree. One word needs a one-loop correction (f. 33v), one in a faded note is unread. The two lines in the second alphabet are not read and not counted. No Arabist has checked it.
+- Our own reviewer's finding (AI agent, 23 Dec 2026, grade A; replaced in `profile.json` by Dudout's block): the coded words are single words inside clear Arabic sentences; each fits its sentence in grammar and sense, and the English follows. Three groups on f. 33r compared with the image: they agree. One word needs a one-loop correction (f. 33v), one in a faded note is unread. The two lines in the second alphabet were not read or counted then. No Arabist has checked it.
 - Corrections made after the second copy: ff. 17v and 85r, a clear "and" had been copied as a digit 6; f. 18r, the group before "horses" has no article (*shaʿr al-khayl*, "hair of horses").
 - `docs/_validate.py`: verdict weak. The key scores -2.534 per letter; random keys -5.453 (4.9 sd, 5 needed for a pass); keys fitted to shuffled digits -3.187, best -3.116. The text is a list of often repeated words, which this test is not made for.
 
@@ -40,7 +40,18 @@ An early reader glossed part of the groups in the margins (date of the hand not 
 - Not opened: N. G. Harris, Arabica 64 (2017) 531-556, which cites LJS 441 f. 29a, and his dissertation; Transformation of Knowledge (2006) pp. 111-112; Moureau and de Callatay, "In Code We Trust" (2021).
 - Other copies of the book: BnF Arabe 2615, 2616 and 6560, seen (see Checks and The second alphabet). Not seen: Chester Beatty 4553 and 4995, Suleymaniye Carullah (cited by Tayara); Umm al-Qura University 20.500.12248/101674 (130 ff., AH 1321, server did not answer). gallica.bnf.fr refused access on 23 Dec; openapi.bnf.fr, which Brice Dudout pointed to, serves the same images. Vajda's notices of 2615 and 2616 do not mention a cipher. Internet Archive 20230722_20230722_1612 is the Penn scan again; AAskZad-1154998 is the lithograph of AH 1302.
 
-## The second alphabet (unread)
+## The second alphabet
+Current state (23 Dec 2026, evening), full account in `second_alphabet.md`:
+- **F. 20r line 14 is read: `عشره دراهم درهم عقار`, "(for every) ten dirhams, one dirham of drug".** 17 signs, key in `second_key.tsv`. The X is a letter, h; it had been taken as a word divider. Found from the sentence, which wants a quantity after "for every".
+- Eight repeats are required and all are there. One blemish: m is "2" once and "3" once; BnF Arabe 2616 has "2" both times. Checked on the full-size OPenn master (0274_0040.tif) and in BnF Arabe 2615 and 2616.
+- Blind copy, 23 Dec 2026: a separate AI agent copied both lines, here and in Arabe 2615, from crops without key or reading: the same 17 and 7 signs with the same repeats.
+- Control (`second_alphabet_test.py`, 23 Dec 2026): 31,870,423 stretches of 17 letters in the six Arabic texts of `lang/corpora` (mostly verse): none has these repeats, whether or not 2 and 3 are one letter.
+- The key comes from this line and the clear words around it alone: no gloss, no table, no copy with a solution. The early reader's letters above the line are a wrong guess.
+- **F. 21r line 20: probably *al-kāfūr*, "camphor"; a hole, not counted as read.** Alif in first and fourth place and final r follow from f. 20r. Of the al- words of this length, 19 fit (`second_alphabet_test.py`); camphor is the commonest (174) and the only substance we recognise. It needs l for the "2", which is m in f. 20r.
+- Count: the four words of f. 20r and the one of f. 21r are the same five groups as before, so the total stays 99.
+- The reading was made in the project's sweep of BnF's Arabic manuscripts, on Arabe 2615, and then checked on LJS 441.
+
+### Earlier work on it (22-23 Dec 2026, superseded where it says unread)
 - F. 20r line 14: three groups of three signs and one of five, divided by X. F. 21r line 20: seven signs. 21 letter signs in all.
 - F. 20r has letters over it in black, read at full resolution as k l s / q sh r / b w l / ʿ ṣ a f r: "calcined shell", "urine", and what may be "sparrows" (ʿaṣāfir). The fifth letter from the end was misread earlier. The letter count matches the signs, 3+3+3+5.
 - One-to-one, those letters contradict themselves: the 2-with-loop would be s, sh, l and r, the 8 q and w, the inverted T r and f. So the reader's gloss is recorded, but the alphabet is not reconstructed.
@@ -68,7 +79,7 @@ An early reader glossed part of the groups in the margins (date of the hand not 
 In the clear text of f. 33v the title is written البدؤ and taken as Ibn Sabʿin's *Budd*; an identification, not certain.
 
 ## Remaining gaps
-- F. 20r line 14 and f. 21r line 20, second alphabet, five groups, 21 signs - blocker: too-short; BnF Arabe 2615 and 2616 have the same signs and no gloss
+- F. 21r line 20, second alphabet, one word of seven signs, probably "camphor" - blocker: too-short; three of its letters occur nowhere else, and BnF Arabe 2615 and 2616 have the same signs and no gloss
 - F. 18r, left margin: a coded word inside a faded note - blocker: illegible
 - F. 17v, right margin: two rows of plain digits in a reader's note (4 3 3? 1 1 8? / 1 3? 9 3 1 2), without loops; not counted as a coded word - blocker: too-short
 
@@ -78,4 +89,4 @@ In the clear text of f. 33v the title is written البدؤ and taken as Ibn Sab
 - [x] known-keys: ordinary letter values
 - [x] print: the lithograph of 1302 AH (Internet Archive AAlexandrina-141956) goes from the preface to the second section, so it lacks the chapter with both lines. It keeps the digit code (e.g. its pp. 37, 40, 49). Its p. 40 has the nine digits of f. 61r ("squirting cucumber", 1" 5" 1 / 1 3' 8 4' 1 2") exactly as ours (checked 23 Dec 2026 on Internet Archive AAskZad-1154998, image 41); its other groups were not compared. Internet Archive 20251023_20251023_0101 has the same 261 pages as this manuscript and looks like the same scan. 20230727_20230727, a commentary that quotes the book in clear (*Khulāṣat al-Miṣbāḥ*), was paged for its first 16 of 131 openings. It covers the same "keys" and quotes the sentence before the 7 signs (a tenth of plain water, a tenth of the *sarayān* matter), but leaves the hidden ingredient out. A manuscript is recorded at Birmingham (Islamic Arabic 629, Fihrist); not seen.
 - [x] key-rebuild: second alphabet tried by hand
-- [x] retry: the second alphabet tried again after the recheck, with the digit code and the f. 20r letters; nothing further
+- [x] retry: the second alphabet tried again after the recheck, with the digit code and the f. 20r letters; nothing further. Tried again on 23 Dec with X as a letter: f. 20r read, f. 21r narrowed to a probable word
