@@ -1,4 +1,6 @@
 
+# bosch1622: the hashed gloss table has rows ending in a tab
+targets/bosch1622/H-bosch/releve-gloses.tsv whitespace=-blank-at-eol
 # law-lauriston-c2-099-1767: frozen key tables end their rows with a tab; their SHA-256 is recorded, so the bytes stay and git diff --check is told to skip them
 targets/law-lauriston-c2-099-1767/verification/keys/*.tsv whitespace=-trailing-space
 targets/law-lauriston-c2-099-1767/verification/consolidation/em_runs/*.tsv whitespace=-trailing-space
@@ -144,6 +146,7 @@ targets/bonde1675code246/verification/* -text
 targets/bonnac1753/validation/src/* -text
 targets/bonnac1753/validation/src/validation/* -text
 targets/borch1778/verification/* -text
+targets/bosch1622/H-bosch/* -text
 targets/bourdeaux1799/dudout/berlin-1796-1798/inv252/validation/* -text
 targets/bourdeaux1799/dudout/berlin-1796-1798/inv253/clairs/* -text
 targets/bourdeaux1799/dudout/berlin-1796-1798/inv253/validation/* -text
