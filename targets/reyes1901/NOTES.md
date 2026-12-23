@@ -19,4 +19,4 @@ The run 67-13-50-23-67-10-61 has the shape of *Naranjo*, and 74-40-17-?8-?2-65-4
 - No person has checked the transcription or the reading. Both readers are the same model.
 
 ## Prior work
-None found on 22 Dec 2026: catalogue 10746, 10754, 10755 and 11375, targets/, open pull requests with their files and issues, searched for the entries, the shelfmark and the names. The keys of reyes1890, reyes1902 and meza1901 do not fit. Not checked: DECODE, Cryptiana and HCPortal live (the catalogue vetting of 13 and 20 December found nothing there), and Roberto Narváez's book of 2019. No claim of priority.
+None found on 22 Dec 2026: catalogue 10746, 10754, 10755 and 11375, targets/, open pull requests with their files and issues, searched for the entries, the shelfmark and the names. The keys of reyes1890, reyes1902 and meza1901 do not fit. DECODE's public list, searched on 23 Dec 2026 for "Reyes" and "DLI": nothing on these letters. Not checked: Cryptiana and HCPortal live (the catalogue vetting of 13 and 20 December found nothing there), and Roberto Narváez's book of 2019. No claim of priority.
