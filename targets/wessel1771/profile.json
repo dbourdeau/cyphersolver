@@ -23,7 +23,7 @@
    },
    "length": {
     "tokens": 1379,
-    "distinct": 31,
+    "distinct": 28,
     "unit": "symbols",
     "measured": false,
     "file": "transcriptions/consensus_decrypt.txt"
@@ -32,7 +32,7 @@
     "by": "llm from images",
     "source": "Scans of the Archiwum Państwowe w Łodzi (szukajwarchiwach.gov.pl), not reproduced",
     "image_quality": "fair",
-    "notes": "Two independent passes (Claude Opus 5.5) on each half of the left column, agreement about 94 % of the lines at letter level, then a third targeted pass (Claude Sonnet 5.5) on the 84 diverging places and on the signs r, D**, U**, and an arbitration (majority, else third pass if 'high' confidence, else first pass). Dot counts (0, 1, 2) are the main source of error. Not checked by a person."
+    "notes": "Two independent passes (Claude Opus 5.5) on each half of the left column, agreement about 94 % of the lines at letter level, then a third targeted pass (Claude Sonnet 5.5) on the 84 diverging places and on the signs r, D**, U**, and an arbitration (majority, else third pass if 'high' confidence, else first pass). A blind fourth pass (Claude Opus 5.6, 23 Dec 2026) equals the consensus on 95.7 % of the signs; the 56 disagreements were looked at on the scan and settled by two of three. Dot counts (0, 1, 2) are the main source of error. Not checked by a person."
    }
   }
  ],
@@ -43,7 +43,7 @@
   ],
   "summary": "Pigpen (Freemason-type) substitution with 13 shapes and 0, 1 or 2 dots, one sign per letter; some letters have two signs (c = 7*, l = 7**; i = O**, j = O**; s = U*, ś = U*; z = D, ż = D), no diacritics, no nulls seen.",
   "symbol_kind": "symbols",
-  "distinct_symbols": 31,
+  "distinct_symbols": 26,
   "diacritics": {
    "used": true,
    "note": "0, 1 or 2 dots inside the pigpen shape select the letter"
@@ -80,11 +80,12 @@
   ],
   "models": [
    "Claude Opus 5.5 (Anthropic): transcription passes on the cipher column, reading",
-   "Claude Sonnet 5.5 (Anthropic): crib-pair transcription of the right column, third targeted pass, coordination"
+   "Claude Sonnet 5.5 (Anthropic): crib-pair transcription of the right column, third targeted pass, coordination",
+   "Claude Opus 5.6 (Anthropic): blind fourth transcription, look at the disagreements, recount (23 Dec 2026)"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-12-09",
-  "last_date": "2026-12-09"
+  "last_date": "2026-12-23"
  },
  "solution": [
   {
@@ -141,21 +142,27 @@
    "kind": "verification",
    "what": "Second transcription of the six articles received (issue #2536, OrjanLax345; AI-made, not blind), compared by the PR review: key equal on 22 of 24 signs (differences: bare r = p against r with one dot = p; U** = h against U2 = r); 1,049 of our 1,354 glyphs align with its 1,327 (77%), the largest difference 23 places with bare r against r with one dot. Bears on the open dot-count check; not an image check. No change to key.tsv, class or shares.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Blind fourth transcription of the left column (1,354 signs, 95.7 % equal to the consensus), the 56 disagreements looked at on the scan, two of three kept. Same key, same strict rule: 25 words up, 3 down, 195 of 252 certain (77.4 %). The blind reader saw 42 bare r and none with a dot. A key relearned from the right column alone gives no value to bare r, D** or J** and s to U**: without those signs the count is 154 of 252.",
+   "result": "partial"
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "The clear Polish of the reply of 10 April, written beside its cipher lines on the same scans, gave the key; the letter of 24 March, not used for the key, reads as Polish with 68.7 % of words certain.",
+  "method_basis": "The clear Polish of the reply of 10 April, written beside its cipher lines on the same scans, gave the key; the letter of 24 March, not used for the key, reads as Polish with 77.4 % of words certain.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.687,
+  "fraction_read": 0.774,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "Strict count in reading.md: 173 certain of 252 words (probable, restored and unresolved words are holes); 95.6 % when probable words are counted.",
+  "fraction_read_source": "Strict count in reading.md: 195 certain of 252 words (probable and restored words are holes); 96.0 % when probable words are counted. 173 of 252 before the 23 Dec 2026 pass.",
   "first_break": false,
   "verification": [],
   "validation": {
@@ -168,7 +175,7 @@
    {
     "who": "dudout",
     "role": "solution",
-    "note": "Key learned from the glossed reply of 10 April, three-pass transcription, decoding and reading of the 24 March letter, with Claude Opus 5.5 and Sonnet 5.5 agents; not checked by a person. Scans: Archiwum Państwowe w Łodzi, not reproduced.",
+    "note": "Key learned from the glossed reply of 10 April, three-pass transcription, decoding and reading of the 24 March letter, with Claude Opus 5.5 and Sonnet 5.5 agents; blind fourth pass and recount on 23 Dec 2026 with Claude Opus 5.6 agents; not checked by a person. Scans: Archiwum Państwowe w Łodzi, not reproduced.",
     "date": "2026-12-09",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1643"
    },
@@ -179,18 +186,25 @@
     "note": "Issue #2536: a second, AI-made transcription of the six left-column articles (not blind, made with Antigravity / Gemini): 77% of our glyphs align with it, 23 places where it has r with one dot against our bare r; key equal on 22 of 24 signs. Counted as a second transcription pass, not as a reading; class and shares unchanged",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/2536",
     "published": true
+   },
+   {
+    "who": "kubafracek",
+    "role": "identification",
+    "date": "2026-12-18",
+    "note": "Issue #2693: 'korczynskiemi' in article 6, from the two dots of the third sign (r, not n), with a printed parallel of 11 March 1771",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2693"
    }
   ],
   "gaps": [
    {
-    "item": "68 probable words (one lost or extra dot, or a mirrored C/D sign): under the 95 % bar",
-    "blocker": "not-attempted",
-    "detail": "the scans are public (szukajwarchiwach.gov.pl): a blind human check of the dot counts on the doubtful signs"
+    "item": "47 probable words (a sign has to be corrected): under the 95 % bar",
+    "blocker": "workable",
+    "detail": "both transcriptions mostly agree on the sign, so these look like slips of the cipher clerk; a person's look at the public scans would tell"
    },
    {
-    "item": "10 restored words (an illegible sign each) and 1 unresolved word (article 6)",
-    "blocker": "not-attempted",
-    "detail": "check the signs on the full-resolution scans; the referent of the unresolved word is not identified"
+    "item": "10 restored words (a sign left undecided in each, often one dot or two)",
+    "blocker": "workable",
+    "detail": "check the signs on the full-resolution scans; 'korczynskiemi' (article 6, issue #2693) still has one undecided sign"
    },
    {
     "item": "The reply of 10 April (right column) and the French letter on scans 35-37 are not read here",
@@ -208,17 +222,16 @@
     "translation": "translation.md",
     "language": "pl",
     "state": "read in part",
-    "read_share": 0.687,
+    "read_share": 0.774,
     "reading_review": {
      "grade": "B",
-     "by": "Claude Opus 5.5 (model reader, not independent of the decoding session)",
-     "date": "2026-12-09",
+     "by": "PR review of #3287 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
-     "independent": false,
-     "note": "Coherent but normalised (word division, spelling, diacritics restored)."
+     "date": "2026-12-23",
+     "note": "All 75 lines decode from consensus and key as committed; 195 certain, 47 probable, 10 restored of 252 recounted; every certain word is in the raw decoding. Reads as six connected Polish articles. Signs not checked on the scans by this review."
     },
     "summary": "Instructions from the Bar Confederation circle: insist at the Senate against the old opinion, console Dzierzanowski and have him write to Pulaski and Walewski, gather well-meaning people at Presov with the Ordynat and the voivode's wife of Belz, and keep away from projects and decoys. The reply of 10 April confirms articles 1, 4, 5 and 6.",
-    "note": "Words marked {probable} need a corrected sign; [restored] and unresolved are holes."
+    "note": "Words marked {probable} need a corrected sign; [restored] words are holes."
    }
   ],
   "key_file": "key.tsv",

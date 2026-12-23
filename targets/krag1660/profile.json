@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "krag1660",
-  "title": "Frederick III's chancery to Otto Krag and Gosche von Buchwaldt, cipher dispatch no. 12 (1660, Frames 21r-22l; catalogue 5490)",
+  "title": "Frederick III's chancery and Otto Krag / Gosche von Buchwaldt (The Hague, 1660): Dispatch No. 12 (#5490, decoded, not read) and unit 261380 dispatches (#5491, #5492, #5493, read)",
   "documents": [
     {
       "id": "rigsarkivet-tkua-261375-f21r-f22l",
@@ -38,6 +38,115 @@
         "corrections": 20,
         "image_quality": "good",
         "notes": "Frame 21r re-audited at 4416x3436 (6 fixes from 1600px v1 preview, keeping transcription_v1.txt untouched); Frame 22l transcribed at 4435x3436 (41 cipher lines + 2 closing clear Danish lines)."
+      }
+    },
+    {
+      "id": "rigsarkivet-tkua-261380-f263r-5491",
+      "read": "read",
+      "shelfmark": "Rigsarkivet, TKUA Speciel del, Nederlandene, Arkivalieronline unit 261380, frame 263r (dated/signed on 264r; catalogue 5491)",
+      "date": "1660-02-28 / 1660-03-09 (28 Febr. / 9 Martij Ao 1660)",
+      "year": 1660,
+      "country": "Denmark",
+      "route": "Otto Krag and Gosche von Buchwaldt (The Hague) -> Frederick III (Copenhagen)",
+      "places": {
+        "from": "The Hague",
+        "to": "Copenhagen"
+      },
+      "language": "German",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "margin",
+          "interlinear"
+        ],
+        "source": "Contemporary chancery marginal summary for L01-L03 and partial interlinear glosses above L04-L05 and L08; L06-L07 ('einseitigen friden') and full continuous sequence unglossed.",
+        "partial": true
+      },
+      "length": {
+        "tokens": 85,
+        "distinct": 33,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_5491.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Rigsarkivet Arkivalieronline full-resolution scan 48902001 (4473x3436, Frame 263r)",
+        "image_quality": "good",
+        "notes": "Two independent blind AI readers transcribed cipher-only crops without key or marginalia; disagreements settled on 6x zoom, and f263r_L01 final group (66 = z, previously read as null 65) was spotted by Viktor Kvant on human eye inspection of the cropped image."
+      }
+    },
+    {
+      "id": "rigsarkivet-tkua-261380-f277r-f279l-5492",
+      "read": "read in part",
+      "shelfmark": "Rigsarkivet, TKUA Speciel del, Nederlandene, Arkivalieronline unit 261380, frames 277r, 278r, 279l (signed on 279r; catalogue 5492)",
+      "date": "1660-03-26 / 1660-04-05 (26 Martij / 5 Aprill 1660)",
+      "year": 1660,
+      "country": "Denmark",
+      "route": "Otto Krag and Gosche von Buchwaldt (The Hague) -> Frederick III (Copenhagen)",
+      "places": {
+        "from": "The Hague",
+        "to": "Copenhagen"
+      },
+      "language": "German",
+      "pages": 3,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "margin"
+        ],
+        "source": "Short contemporary chancery marginal summaries beside each of the three cipher blocks; no continuous interlinear decipherment.",
+        "partial": true
+      },
+      "length": {
+        "tokens": 218,
+        "distinct": 52,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_5492.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Rigsarkivet Arkivalieronline full-resolution scans 48902015, 48902016, 48902017 (4473x3436, Frames 277r, 278r, 279l)",
+        "image_quality": "good",
+        "notes": "Two independent blind AI readers transcribed cipher-only crops without key or marginalia; disagreements settled on 6x-12x zooms, with targeted human eye checks by Viktor Kvant on f277r_L02 (97), f277r_L06 (23.3.16), f278r_L01-L05 (22.1 / 9.74 / 2 / 74.21), and f279l_L03 (9.4.[smudged].11.23 and 22.31.86.6.84.49.37.16)."
+      }
+    },
+    {
+      "id": "rigsarkivet-tkua-261380-f284r-5493",
+      "read": "read",
+      "shelfmark": "Rigsarkivet, TKUA Speciel del, Nederlandene, Arkivalieronline unit 261380, frame 284r (dated/signed on 285l; catalogue 5493)",
+      "date": "1660-04-03 / 1660-04-13 (3 / 13 Aprill Anno 1660)",
+      "year": 1660,
+      "country": "Denmark",
+      "route": "Otto Krag and Gosche von Buchwaldt (The Hague) -> Frederick III (Copenhagen)",
+      "places": {
+        "from": "The Hague",
+        "to": "Copenhagen"
+      },
+      "language": "German",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "margin"
+        ],
+        "source": "Short 3-line contemporary marginal summary for the first clause ('deren ein unter der Staten covert der sicherheit halben.') and an isolated gloss above L06; second half unglossed.",
+        "partial": true
+      },
+      "length": {
+        "tokens": 69,
+        "distinct": 27,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_5493.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Rigsarkivet Arkivalieronline full-resolution scan 48902022 (4473x3436, Frame 284r)",
+        "image_quality": "good",
+        "notes": "Two independent blind AI readers transcribed cipher-only crops without key or marginalia; disagreements settled on 6x zoom and logged in NOTES.md."
       }
     }
   ],
@@ -83,9 +192,9 @@
   "conditions": {
     "prior_solution": {
       "exists": "partial",
-      "where": "GitHub issue #1193 (Brice Dudout, 3 Dec 2026) ran a failed held-out test on Frame 21r (S=0.690 vs 0.85 bar, no published key or reading); partial sibling key in research/dudout_tkua_copenhagen_2026-12/buchwaldt1660/KEY.json.",
+      "where": "Base key K3 (154 entries) established on #5490 by Brice Dudout (Issue #1193) and impossiblebearclaw (PR #1848); contemporary chancery marginal summaries beside blocks on #5491-#5493.",
       "found": "before attempt",
-      "used": false
+      "used": true
     },
     "inputs": [
       "images",
@@ -171,7 +280,7 @@
       "verdict": "underdetermined",
       "notes": "Underdetermined on da-modern (6.59 tokens/type, 100 unread tokens). Shuffled-refit control scored higher than the key (z=-2.6, p=1.0). Statistical test is omitted from outcome.verification and key evidence rests on direct parallel witnesses."
     },
-    "class": "not read",
+    "class": "read in part",
     "key": "partial",
     "method": "key recovered based on adjacent plaintext",
     "method_basis": "Most nomenclator codes were rebuilt here by aligning Letter A's cipher (frames 5r-9r) with its clear copy in the same unit (LETTER-A.md / LETTER-A-CODES.tsv), 72 stratum-2 codes, 67 verified directly in LETTER-A.md and 5 resting on external unit 261383 / 261380 gloss pages (snippets recorded, scans not in the repository). Some codes were taken from the sibling key buchwaldt1660/KEY.json and from examples in issue #1193 (credited to dudout). The key was extended to 154 entries across frames 21r-22l (883 of 983 tokens assigned or null), giving phrase-level decoding (key replay 303 of 500 words = 60.6%) rather than continuous sentences. The pre-registered holdout failed and the shuffled-refit control scores higher than the key (z=-2.6, p=1.0); evidence rests on the parallel clear-to-cipher witnesses.",
@@ -181,9 +290,9 @@
       "key extended or corrected"
     ],
     "fraction_read_method": "measured",
-    "fraction_read_source": "Classified as not read (decoded, not read) because docs/_check_reading.py reports not a reading; canonical docs/_replay.py share on reading.md is 303 of 500 words (60.6%, 197 unread).",
+    "fraction_read_source": "379 of 585 cipher words read across all 4 documents (#5490: 303/500 decoded, not read; #5491: 20/21 read; #5492: 41/47 read in part; #5493: 15/17 read, short-text floor; repaired slips and uncertain words counted as holes under the rebuilt-key rule).",
     "fraction_read_unit": "words",
-    "fraction_read": 0.0,
+    "fraction_read": 0.6479,
     "codes_open": {
       "open": 89,
       "total": 223,
@@ -217,16 +326,27 @@
         "date": "2026-12-02",
         "note": "Base sibling key (buchwaldt1660/KEY.json) and Letter A clear-copy alignment in Issue #1193",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/1193"
+      },
+      {
+        "who": "kvant",
+        "role": "solution",
+        "date": "2026-12-17",
+        "note": "Independent blind AI double transcription with targeted human eye verification by Viktor Kvant on doubtful groups, key extension (+1 Stratum-1 homophone 66=z and +5 Stratum-2 codes in key_5491_5493.tsv: 267 churfürst, 590 englischen, 1080 käyser, 1422 pohlen, 1703 schwedische), full German readings and English translations for catalogue #5491, #5492, and #5493."
       }
     ],
     "key_file": [
       "key.tsv",
-      "SIGN-MAP.tsv"
+      "SIGN-MAP.tsv",
+      "key_5491_5493.tsv"
     ],
     "gaps": [
       {
         "item": "89 distinct open code types (86 nomenclator + 3 Stratum-1; 100 tokens) remain unanchored after completing Letter A (frames 5r-9r), sweeping unit 261375 frames f10-f20 & f23-f29, and harvesting external unit 261383/261380 glosses.",
         "blocker": "open-codes"
+      },
+      {
+        "item": "Nine in-ink writer's slips, edge damage, or uncertain words across #5491-#5493 (#5491: F{+r}ieden; #5492: al{s/t}o, mocht{e/c}n, Sa{+c}he, [?b]erkennen, [?s], [?aleinen]; #5493: d{+e}ren from 4 36 21 6, {+i}st).",
+        "blocker": "illegible"
       }
     ],
     "texts": [
@@ -242,8 +362,52 @@
         "cipher_words": 500,
         "holes": 197,
         "summary": "Frames 21r-22l of Dispatch No. 12 (1660): phrase-level decoding (303 of 500 words = 60.6% in replay.json, 197 unread, 0 non-words or shards counted as read); classified as decoded, not read."
+      },
+      {
+        "doc": "rigsarkivet-tkua-261380-f263r-5491",
+        "transcription": "transcription_5491.txt",
+        "decryption": "decryption_5491.txt",
+        "reading": "reading_5491.md",
+        "translation": "translation_5491.md",
+        "reading_review": {"grade": "B", "by": "PR review of #2616 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the German as sentences against the decryption and the English: it construes throughout; one supplied letter marked, F{+r}ieden. 20 of 21 words. Replay passes. Images of this letter not opened in this round."},
+        "state": "read",
+        "language": "de",
+        "read_share": 0.9524,
+        "cipher_words": 21,
+        "holes": 1,
+        "summary": "Hague dispatch of 28 Feb / 9 Mar 1660 (#5491): warns that the Emperor and Elector of Brandenburg will follow suit and urges that the Dutch Republic promise Poland no separate Dano-Swedish peace."
+      },
+      {
+        "doc": "rigsarkivet-tkua-261380-f277r-f279l-5492",
+        "transcription": "transcription_5492.txt",
+        "decryption": "decryption_5492.txt",
+        "reading": "reading_5492.md",
+        "translation": "translation_5492.md",
+        "reading_review": {"grade": "B", "by": "PR review of #2616 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the German as sentences against the decryption and the English: it construes, with six holes marked (three repaired slips; berkennen, s and aleinen left as doubtful). 41 of 47 words, recounted. Replay passes."},
+        "state": "read in part",
+        "language": "de",
+        "read_share": 0.8723,
+        "cipher_words": 47,
+        "holes": 6,
+        "summary": "Hague dispatch of 26 Mar / 5 Apr 1660 (#5492, 3 cipher blocks): keeping triplicates out of Swedish hands, referring Dutch compensation claims to French and English mediators, and deferring concessions so that delay may harm the opposing side at the treaty talks."
+      },
+      {
+        "doc": "rigsarkivet-tkua-261380-f284r-5493",
+        "transcription": "transcription_5493.txt",
+        "decryption": "decryption_5493.txt",
+        "reading": "reading_5493.md",
+        "translation": "translation_5493.md",
+        "reading_review": {"grade": "B", "by": "PR review of #2616 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the German as sentences against the decryption and the English: short and coherent, two supplied letters marked (d{+e}ren, {+i}st). 15 of 17 words; read under the short-text floor (17 words, 2 holes). The opening 4 36 21 6 seen on the full-size scan."},
+        "state": "read",
+        "language": "de",
+        "read_share": 0.8824,
+        "cipher_words": 17,
+        "floor_used": true,
+        "holes": 2,
+        "summary": "Hague dispatch of 3 / 13 Apr 1660 (#5493): one duplicate of the 30 Mar / 9 Apr dispatch sent under the States' cover and the other sent forward by post."
       }
     ],
-    "notes": "Open partial decoding of Frames 21r-22l (983 numeric groups, 223 distinct; 883 assigned/null, 100 open; replay 303 of 500 words = 60.6%). Pre-registered holdout RESULT_v1.json failed (z=0.81, NOT VALIDATED), shuffled-refit scored higher than the key (z=-2.6, p=1.0), and docs/_check_reading.py reports not a reading."
+    "notes": "Catalogue #5491 (20/21 = 95.2%, read), #5492 (41/47 = 87.2%, read in part), and #5493 (15/17 = 88.2%, 2 holes of 17 words: read under the short-text floor) decoded using key K3 extended by 1 Stratum-1 entry (66=z) and 5 Stratum-2 codes in key_5491_5493.tsv (160 entries, verified by verify_5491_5493.py; repaired slips and uncertain words counted as holes under the rebuilt-key rule). Dispatch No. 12 (#5490, Frames 21r-22l) remains decoded, not read (303 of 500 words = 60.6%, 89 open codes).",
+    "first_break": false
   }
 }

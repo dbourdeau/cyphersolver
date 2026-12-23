@@ -1,0 +1,5 @@
+# O'Donnell to Espartero, Camarillas, 22 October 1839
+
+There is no obstacle to carrying out the movement on Fortanete that Your Excellency indicates to me, but in my judgement it should not be made unless the troops under Your Excellency's direct command cross the river Guadalope. I base this opinion on the fact that, until that is done, my present position at Camarillas lies beyond this river and flanks on the left the positions held by the army corps that Your Excellency leads in person. Besides, if I advanced, I should find myself obliged, once the three or four days were over for which I can carry provisions [clear words uncertain: *el Sit.º*], since it is not a cart road, either to return here, which would not have a good moral effect, or to go on towards Villafranca, or to come out into the kingdom of Valencia.
+
+The rest is in clear. It is raining, and he has time to receive new orders. Meanwhile he is having a chapel close to the village lightly fortified, to make the quarters safer.

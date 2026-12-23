@@ -202,3 +202,10 @@ the key. Not checked: the sign-by-sign transcription against the Vestigia photog
   recorded (faded on the only exposure).
 - What would unblock it: fix a sign inventory on the known-plaintext passages (R1101 against the clear copy 7a,
   Vestigia 1283), transcribe line by line from the public Vestigia photographs, and have a person check it.
+
+## 23 Dec 2026: V1302 (R1105) and the undeciphered part of V1404 (R1117) (Brice Dudout)
+
+Decoded, not read: both pre-registered tests failed (0.6107 against a threshold of 0.70; 0.6467 against 0.80; best
+controls 0.2500 and 0.3109). Correction to the 19 Sep statement on the 1483 letters: the slip V1405 covers only the last
+of the three cipher passages of V1404. "Purgat" is the King of Hungary and "Militat" King Ferdinand, by V1390 against
+its contemporary clear copy V1391. `profile.json` is not changed. Files: `dudout/v1302_v1404/`.

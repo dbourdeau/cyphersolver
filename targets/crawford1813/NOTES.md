@@ -1,6 +1,6 @@
 # William H. Crawford to James Monroe, Paris, 15 Aug 1813 (Despatch No. 3, item 1): a coded letter in the JQA code
 
-Status: in progress. Next step: compare with Brice Dudout's parallel reading (below; his pull request will carry his transcription), then a second reading of the groups read once and the retry step on Crawford's other coded runs.
+Status: in progress. The comparison with Brice Dudout's parallel reading and the second reading of all groups are done (22 Dec 2026, `dudout/second_reading_2212/`; corrections listed, not applied). Next step: apply them, then the retry step on Crawford's other coded runs.
 
 **Date corrected 27 Oct 2026: 15 Aug 1813, not 3 Sept** (see "Date and Brice Dudout's parallel reading" below).
 Contributed by WAINUT (27 Oct 2026). Read in part with the JQA code table (`../jqa/code_table.tsv`, applied
@@ -155,7 +155,7 @@ differ from the table are listed in `../jqa/overlay_dudout.tsv`. Catalogue 652 w
 
 - comparison with Brice Dudout's transcription and reading (1,371 groups against 1,368 here; group 9 of the heading) - blocker: not-attempted; his pull request will carry his files.
 - about 40 context words marked [?] and the open groups ([102], [267], [343], [366], [529], [58], [104], [531], [665], [700], [909], [1204], [1313], [1444] and others) - blocker: open-codes; most occur once here. Crawford's other coded despatches in the same volume (frames 0031-0033, 0047-0049, 0065-0067, 0072, 0086-0090, 0199-0201, 0213-0214) are workable siblings, not yet transcribed, and the next source of occurrences.
-- about 89% of the groups were read once only - blocker: not-attempted; a second full reading against the frames is workable and still to do.
+- 33 groups not settled by four readings (`dudout/second_reading_2212/collation.tsv`) - blocker: illegible; the second full reading was done on 22 Dec 2026, 1,335 of 1,368 groups are settled, 54 of them against `crawford1813_transcription.txt` (not applied yet)
 
 ## Escalation
 

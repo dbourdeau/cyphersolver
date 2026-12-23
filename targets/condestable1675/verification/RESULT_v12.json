@@ -1,0 +1,56 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v12.json",
+ "name": "condestable1675 C12: key_v9.tsv (built from every passage of the Constable's cipher deciphered at the time that we hold, 1673-1677, including the 26 Feb and 29 Jul 1676 letters and the former held-out C11) on the Constable's letter of 13 Jan 1677 (Mss/2414 no. 210, ff. 654r-655r) against its translation of the time (ff. 656r-657r); PROTOCOL_C12.md",
+ "measured_at": "2026-12-22T02:20:57Z",
+ "manifest": "MANIFEST_v12.sha256",
+ "manifest_sha256": "c580b8f521069329ea6fb4dcb33376684f7fc243be8bce39b7a329154246c6bc",
+ "frozen_files": {
+  "PROTOCOL_v12.json": "20a17d3d6b63430d54ee88b228c4013c0098db13f64833816f21425d66f69d86",
+  "PROTOCOL_C12.md": "93d7415696070582e9e79d6cdbdc620363e2c0b11956799fd7c71442b5684dde",
+  "key_v9.tsv": "13d7fe292f1d3975be7093e6756efdc8abca2134e3ffb5a6418e12e3bfbe9603",
+  "holdout_v12.txt": "7fb5c5877c6d5b6efc47fc16afc9460b0fd9d5d9b41c1e644ffb0cecd2990adb",
+  "reference_v12.txt": "a1ac04248ac76518a3fa1fca59496edb8b22f8b94f75a67ee0578ba54c942c70",
+  "reference_source_v12.txt": "26f67247413dc3d7e4507d9792a57051c665b045b58e2b56e1aa3efbd2556644",
+  "heldout12_readings/L_C210_cipher.tsv": "f6efb9ca0ed60c2f53bf30cefc283f7d93bed160e1fb40a7636a06914a21a4da",
+  "heldout12_readings/L_C210_translation.tsv": "4f9d26fd7323a6a8b18875318bb4f8dd3135016434f9ea2f11214f2be23feada"
+ },
+ "git": {
+  "manifest_commit": "5ac9394e3d88bcd64158a8eda321d08996b8588d",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v12.sha256.tsr",
+   "time": "2026-12-22T02:20:50Z"
+  },
+  "head_at_measure": "5ac9394e3d88bcd64158a8eda321d08996b8588d"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "e49f22a1e63b45781c49d618ff97f37084335996b84708879d14421a9d7088cf"
+ },
+ "python": "3.9.6",
+ "metric": "char",
+ "groups": 744,
+ "coverage": 0.9839,
+ "score": 0.9071,
+ "controls": {
+  "n": 200,
+  "seed": 16770113,
+  "best": 0.2194,
+  "p95": 0.1953,
+  "mean": 0.1373,
+  "sd": 0.0334,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 23.03,
+ "criterion": {
+  "threshold": 0.7,
+  "margin": 0.3,
+  "bar": 0.7
+ },
+ "verdict": "VALIDATED"
+}

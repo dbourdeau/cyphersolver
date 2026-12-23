@@ -1,0 +1,58 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v4.json",
+ "name": "condestable1675 C4: key v3 (frozen 6 Dec 2026) on the Constable's letter of 9 May 1674 (Mss/2409 no. 74, vol. 2 image 117 R) against its translation of the time (image 116 R)",
+ "measured_at": "2026-12-20T20:46:42Z",
+ "manifest": "MANIFEST_v4.sha256",
+ "manifest_sha256": "230845e6d1563708dc24e061b62759f17e0f05724845ecb6fcd0563728496888",
+ "frozen_files": {
+  "PROTOCOL_v4.json": "6a3d96ec1f30cd1db04695f68ebe14f3e3c42550b16b1104f04dd5e1d4f9a10a",
+  "PROTOCOL_C4.md": "04599a2c9358580ce1c1a9b88301fc29aa81356d8aa86f4d2456eb9cd6628e51",
+  "key_v3.tsv": "fd332f2aea32b7179f7b3232ad50dec48a4d6fec552b162b67483cc0f030d92a",
+  "holdout_v4.txt": "3b6daa611cc82d7a45190c11b65991507cab38a4d119e04d113a627324358318",
+  "reference_v4.txt": "85f05a8dd6f56da37beb982c642426351dddcd294389ae89ef4c4b0186a2eb59",
+  "heldout_settled_v4.tsv": "4d6e25c5eb57d1ef322c737eb03b75767b23af1db98446ece98a8f64b382ddb2",
+  "heldout_decisions_v4.md": "1cd82626bd16ac85dd380abb861ca49105b8d9eccfbd04bbdbcd6d522747eac9",
+  "heldout4_readings/X_0509C_cipher.tsv": "969369b0386dfb20f53fddac95f50d06f290b645abd3ec020edb67f40646ca8b",
+  "heldout4_readings/X_0509C_translation.tsv": "109d67fbe279178cabef2a1881f16846d334f84052d3ff90db163ffb51e8b5bb",
+  "heldout4_readings/L_0509C_cipher.tsv": "547783cce867b8d5d29749913231b49466d9423c7b7396a2a8c144eb8edda7bd"
+ },
+ "git": {
+  "manifest_commit": "d4e5cdaae7ebdf8d1e8e81214e17f916706adf16",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v4.sha256.tsr",
+   "time": "2026-12-20T20:46:41Z"
+  },
+  "head_at_measure": "d4e5cdaae7ebdf8d1e8e81214e17f916706adf16"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "e49f22a1e63b45781c49d618ff97f37084335996b84708879d14421a9d7088cf"
+ },
+ "python": "3.9.6",
+ "metric": "char",
+ "groups": 243,
+ "coverage": 0.9383,
+ "score": 0.7601,
+ "controls": {
+  "n": 200,
+  "seed": 16740509,
+  "best": 0.2534,
+  "p95": 0.2265,
+  "mean": 0.1554,
+  "sd": 0.0454,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 13.33,
+ "criterion": {
+  "threshold": 0.7,
+  "margin": 0.3,
+  "bar": 0.7
+ },
+ "verdict": "VALIDATED"
+}

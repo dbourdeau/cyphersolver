@@ -1,0 +1,307 @@
+{
+ "schema_version": 1,
+ "target": "ritthaler1681",
+ "title": "Michael Ritthaler, Wolfenbüttel librarian, to Duke Rudolf August, drafts in a pronounceable cipher, 1681-1682 (Cod. Guelf. 252.2 Extrav.): key from his own interlinear Latin, four more drafts read",
+ "documents": [
+  {
+   "id": "f120v",
+   "read": "read in part",
+   "shelfmark": "Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 252.2 Extrav., f. 120v",
+   "date": "undated",
+   "year": 1681,
+   "country": "Brunswick-Wolfenbüttel",
+   "language": "Latin",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 384,
+    "unit": "letters",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://diglib.hab.de/mss/252-2-extrav/start.htm",
+    "image_quality": "good",
+    "notes": ""
+   }
+  },
+  {
+   "id": "f148r",
+   "read": "read",
+   "shelfmark": "Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 252.2 Extrav., f. 148r",
+   "date": "1 Nov 1681",
+   "year": 1681,
+   "country": "Brunswick-Wolfenbüttel",
+   "language": "Latin",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 434,
+    "unit": "letters",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://diglib.hab.de/mss/252-2-extrav/start.htm",
+    "image_quality": "good",
+    "notes": ""
+   }
+  },
+  {
+   "id": "f154r",
+   "read": "read",
+   "shelfmark": "Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 252.2 Extrav., f. 154r",
+   "date": "undated, Christmas",
+   "year": 1681,
+   "country": "Brunswick-Wolfenbüttel",
+   "language": "Latin",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 116,
+    "unit": "letters",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://diglib.hab.de/mss/252-2-extrav/start.htm",
+    "image_quality": "good",
+    "notes": ""
+   }
+  },
+  {
+   "id": "f158v",
+   "read": "read",
+   "shelfmark": "Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 252.2 Extrav., f. 158v",
+   "date": "16 Jan 1682",
+   "year": 1682,
+   "country": "Brunswick-Wolfenbüttel",
+   "language": "Latin",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 187,
+    "unit": "letters",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://diglib.hab.de/mss/252-2-extrav/start.htm",
+    "image_quality": "good",
+    "notes": ""
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Reciprocal substitution by pairs of like letters (a-e, o-u, i-y, b-p, c-g, d-t, k-q, l-r, m-n, v-w, x-z), f for s and long s for f",
+  "symbol_kind": "letters",
+  "distinct_symbols": 25,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "f. 163v has Ritthaler's own Latin between the lines; nothing for the other four drafts. Prior art, 22 Dec 2026: catalogue.json, targets/ and research/ of this repository (main af3a072de33), open pull requests by title and folder, issues by search; Cryptiana (unsolved.htm and the German page, live); Klaus Schmeh's blog, by its search box; one general web search. Not checked: the live DECODE site, and HCPortal (the page did not load for a script).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout chose the fund and set the rules (protocol before measure, held-out part, strict count). AI agents transcribed, decoded and wrote up.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "what": "36 word pairs of f. 163v (cipher with Ritthaler's Latin below) give the alphabet, which is reciprocal.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "prediction",
+   "what": "Key applied to ff. 120v, 148r, 154r, 158v: 0.747 of words in a Latin list, best of 2,000 shuffled keys 0.060.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Two chronograms on f. 148r each add up to 1681.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Blind second transcription of the four drafts by the same model: 178 of 182 words the same; differences settled on the shape of the letters.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {"date": "2026-12-22", "model": "la-letters", "file": "validation.tsv", "tokens": 1121, "types": 25, "tokens_per_type": 44.84, "score": -2.227, "nulls": {"random keys": {"n": 200, "mean": -6.5, "sd": 0.736, "max": -4.064, "z": 5.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.482, "sd": 0.038, "max": -3.439, "z": 33.3, "p": 0.1429}}, "power": -2.22, "verdict": "pass", "notes": "docs/_validate.py on the four drafts, struck and clear passages left out, run at the write-up"},
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key taken from the Latin written by Ritthaler under the cipher of f. 163v, a neighbouring draft.",
+  "key_evidence": "Key fixed on f. 163v and applied to four drafts without a reading; two chronograms of 1681 confirm it.",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "sender or date identified",
+   "catalogue correction"
+  ],
+  "fraction_read": 0.968,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "179 of 185 cipher words sure after a blind second reading; the 6 probable or unread items listed in NOTES.md are holes; struck-out cipher not counted",
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Ritthaler's Latin between the lines of f. 163v",
+    "date": "1682"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "date": "2026-12-22",
+    "note": "key from f. 163v, transcription, reading and translation of ff. 120v, 148r, 154r and 158v, with Claude Opus 5.6 agents"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "drafts on ff. 119r-v, 123v, 142v and 147r-v, located 22 Dec 2026",
+    "blocker": "workable",
+    "detail": "the key is held; not transcribed"
+   },
+   {
+    "item": "Z.T.E.G. (f. 120v) and a small sign on f. 154r",
+    "blocker": "workable"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f120v",
+    "reading_review": {"grade": "A", "by": "PR review of #3174 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the Latin as sentences against the decryption and the English: connected, 57 of 61 words sure, the dating formula open. Page image not compared."},
+    "label": "Ritthaler to Duke Rudolf August, f. 120v, undated",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "la",
+    "state": "read in part",
+    "summary": "He has gone through a shorthand; other languages would almost be quicker to learn.",
+    "read_share": 0.934,
+    "cipher_words": 61,
+    "holes": 4,
+    "note": "strict count; struck-out cipher not counted; the four drafts share the files"
+   },
+   {
+    "doc": "f148r",
+    "reading_review": {"grade": "A", "by": "PR review of #3174 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the Latin as sentences against the decryption and the English: connected, 72 of 73 words sure. Both chronograms add up to 1681. The upper part of image 303 was compared with the transcription and agrees, struck words included."},
+    "label": "Ritthaler to Duke Rudolf August, f. 148r, 1 Nov 1681",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "la",
+    "state": "read",
+    "summary": "On moving into a dwelling in the castle; two chronograms of 1681.",
+    "read_share": 0.986,
+    "cipher_words": 73,
+    "holes": 1,
+    "note": "strict count; struck-out cipher not counted; the four drafts share the files"
+   },
+   {
+    "doc": "f154r",
+    "reading_review": {"grade": "A", "by": "PR review of #3174 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the Latin as sentences against the decryption and the English: connected, 19 of 20 words sure. Page image not compared."},
+    "label": "Ritthaler to Duke Rudolf August, f. 154r, undated, Christmas",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "la",
+    "state": "read",
+    "summary": "Christmas wishes; thanks for six shirts from the Hanisius estate.",
+    "read_share": 0.95,
+    "cipher_words": 20,
+    "holes": 1,
+    "note": "strict count; struck-out cipher not counted; the four drafts share the files"
+   },
+   {
+    "doc": "f158v",
+    "reading_review": {"grade": "A", "by": "PR review of #3174 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the Latin as sentences against the decryption and the English: connected with the clear Latin around it, 31 of 31 words sure. Page image not compared."},
+    "label": "Ritthaler to Duke Rudolf August, f. 158v, 16 Jan 1682",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "la",
+    "state": "read",
+    "summary": "No money to travel; the first quarter's pay is withheld.",
+    "read_share": 1.0,
+    "cipher_words": 31,
+    "holes": 0,
+    "note": "strict count; struck-out cipher not counted; the four drafts share the files"
+   }
+  ],
+  "key_file": "key.tsv"
+ }
+}

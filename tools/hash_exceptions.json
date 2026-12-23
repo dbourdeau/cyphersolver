@@ -2,6 +2,86 @@
  "note": "Files whose SHA-256 in a hash manifest no longer matches, checked 9 Dec 2026, each with the reason. A manifest is a record of what was frozen: it is not rewritten to fit a later file, and a later deliberate edit is not undone. tools/frozen_attributes.py --verify skips these and fails on any other mismatch.",
  "exceptions": [
   {
+   "manifest": "targets/diaz1901/SHA256SUMS",
+   "file": "targets/diaz1901/NOTES.md",
+   "sha256": "5b69ac0c4deb7c71fe2449eeb4cdc589b0f8048535da71767f3f8b75521c8284",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "review data and NOTES sections added by the maintainers after PR #3227 was hashed; the contributed version is in the PR head"
+  },
+  {
+   "manifest": "targets/diaz1901/SHA256SUMS",
+   "file": "targets/diaz1901/profile.json",
+   "sha256": "e7b8b016a26481af05857a7b193d9a5a250d09934cb1d019cb36849c1a271d84",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "review data and NOTES sections added by the maintainers after PR #3227 was hashed; the contributed version is in the PR head"
+  },
+  {
+   "manifest": "targets/barragan1920/SHA256SUMS",
+   "file": "targets/barragan1920/NOTES.md",
+   "sha256": "30419ab907f66cffd795e0f6b582beb05973c27e4801495c9101e497939483a1",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "review data and NOTES sections added by the maintainers after PR #3209 was hashed; the contributed version is in the PR head"
+  },
+  {
+   "manifest": "targets/barragan1920/SHA256SUMS",
+   "file": "targets/barragan1920/profile.json",
+   "sha256": "a1c946007502af4bb5d318d8f5de1092860c37fe00292ca05a89f0d3d4979fd0",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "review data and NOTES sections added by the maintainers after PR #3209 was hashed; the contributed version is in the PR head"
+  },
+  {
+   "manifest": "targets/aguilar1915/SHA256SUMS",
+   "file": "targets/aguilar1915/NOTES.md",
+   "sha256": "8dc88fc9a8c278d17442b843132fdedbdd3228da16446fd5ddd168e4525e89f6",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "review data and NOTES sections added by the maintainers after PR #3208 was hashed; the contributed version is in the PR head"
+  },
+  {
+   "manifest": "targets/aguilar1915/SHA256SUMS",
+   "file": "targets/aguilar1915/profile.json",
+   "sha256": "4ba2bb3125c330ce00eeb95d055789c6f86e8add36417e226c357ff242d03433",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "review data and NOTES sections added by the maintainers after PR #3208 was hashed; the contributed version is in the PR head"
+  },
+  {
+   "manifest": "targets/enriquez1879/SHA256SUMS",
+   "file": "targets/enriquez1879/NOTES.md",
+   "sha256": "173c240f0929d6a7857a8c6051f6127a47c46a8a4d123ead922c5767b5c743e7",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "review data and NOTES sections added by the maintainers after PR #3207 was hashed; the contributed version is in the PR head"
+  },
+  {
+   "manifest": "targets/enriquez1879/SHA256SUMS",
+   "file": "targets/enriquez1879/profile.json",
+   "sha256": "786f6412c6a37b0409011e7eb30a57588af6aa9c6480ef5af4ae062e48a922b4",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "review data and NOTES sections added by the maintainers after PR #3207 was hashed; the contributed version is in the PR head"
+  },
+  {
+   "manifest": "targets/noriega1908/SHA256SUMS",
+   "file": "targets/noriega1908/NOTES.md",
+   "sha256": "d4278bfb614c8846bc60ce0620fa8c9159e7618f0a23fc2f3d941f7d6bb60443",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "review data and NOTES sections added by the maintainers after PR #3204 was hashed; the contributed version is in the PR head"
+  },
+  {
+   "manifest": "targets/noriega1908/SHA256SUMS",
+   "file": "targets/noriega1908/profile.json",
+   "sha256": "9b986b8340e07eb05376e7dc15a095c243eeb71b387398a7eb3e2bd2ff60051f",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "review data and NOTES sections added by the maintainers after PR #3204 was hashed; the contributed version is in the PR head"
+  },
+  {
    "manifest": "targets/abel1797/frozen/PROTOCOLE.sha256",
    "file": "targets/abel1797/frozen/PROTOCOLE.md",
    "sha256": "ad9255426edd2bec19e3c0b7fbdc83ada456d5371bc2024862c46022242e9484",
@@ -768,6 +848,94 @@
    "kind": "filed-elsewhere",
    "matches_commit": null,
    "reason": "moved unchanged (git mv) to targets/cervantes1885/texts/DLI.2.333.1.txt, which matches the recorded hash, in the one key, one entry split of 21 Dec 2026 (round-20 review, owner's decision): Cervantes's two-digit telegram DLI.2.333.1 moved to targets/cervantes1885 and DLI.4.649.1 (1886 table) taken off the documents and Full texts."
+  },
+  {
+   "manifest": "targets/bavariatelegraph1863/verification/1866/PREREG-2.sha256",
+   "file": "targets/bavariatelegraph1863/verification/1866/PREREG-2-ADDENDUM.md",
+   "sha256": "db0daa738efd244a21132a2fb48ed1c28d5fd6c2ef320d5a80c055bfb9d28580",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "one line added after the table was frozen and before the measurement (two pieces dropped for want of a clear text); the file matches GEL-test2.sha256 in the same folder"
+  },
+  {
+   "manifest": "targets/bavariatelegraph1863/verification/1866/GEL-test1.sha256",
+   "file": "targets/bavariatelegraph1863/verification/1866/test1.py",
+   "sha256": "8e0e218e9296b77b5ab1ea2e61ffc6a464ba2424f83d09756c54098a6a199c94",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "one import line added after the first freeze and before the run; the second hash of the file in the same manifest matches"
+  },
+  {
+   "manifest": "targets/caracena1664/verification/FREEZE1.sha256",
+   "file": "targets/caracena1664/verification/seed.tsv",
+   "sha256": "274cc54530f41e48e2e0cd7d1edf8d59d4db81b4f97f472da565b296bd088039",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "whitespace only, declared by the contributor"
+  },
+  {
+   "manifest": "targets/gobernacion1873dec10/SHA256SUMS",
+   "file": "targets/gobernacion1873dec10/NOTES.md",
+   "sha256": "65e95b2f974ada8115f384ea881b5da3672bbff3f08b754ed99114a5ba7121b5",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "review data and a corrected count added by the maintainers after PR #3260 was hashed"
+  },
+  {
+   "manifest": "targets/gobernacion1873dec10/SHA256SUMS",
+   "file": "targets/gobernacion1873dec10/profile.json",
+   "sha256": "88e27c4438e25f7ac7b95c3822c5f7f0e3c36203a339352a8cc4ee1afc52ed75",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "review data and a corrected count added by the maintainers after PR #3260 was hashed"
+  },
+  {
+   "manifest": "targets/ibarra1922/SHA256SUMS",
+   "file": "targets/ibarra1922/NOTES.md",
+   "sha256": "20eb1642484c3e32c2e306a6b4dcb28e017387a1f67a324a89a605e00fd113b1",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "review data added by the maintainers after PR #3239 was hashed"
+  },
+  {
+   "manifest": "targets/ibarra1922/SHA256SUMS",
+   "file": "targets/ibarra1922/profile.json",
+   "sha256": "550666dae19253c969fd5afdbf5f76a464dc9560d0d7b0fb7d77151f74deafce",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "review data added by the maintainers after PR #3239 was hashed"
+  },
+  {
+   "manifest": "targets/leon1922/SHA256SUMS",
+   "file": "targets/leon1922/NOTES.md",
+   "sha256": "cd32bfe56c2e290cbd7113be5f09d11811c48d4245e448c5c7df9e5882c43abb",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "review data and class added by the maintainers after PR #3276 was hashed"
+  },
+  {
+   "manifest": "targets/leon1922/SHA256SUMS",
+   "file": "targets/leon1922/profile.json",
+   "sha256": "fecf74f2f609e883d8fb695ebf3c8eb8701fff62db3f3d2dcfa334324196e7f6",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "review data and class added by the maintainers after PR #3276 was hashed"
+  },
+  {
+   "manifest": "targets/ronquillo1646/verification/FREEZE2.sha256",
+   "file": "targets/ronquillo1646/verification/measure.py",
+   "sha256": "b74796384f6fbdc8e2d495e565c4a4bc5c345b7b9b87d49debb8b8171f1c5ce7",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "paths changed for the repository after the run; declared by the contributor"
+  },
+  {
+   "manifest": "targets/ronquillo1646/verification/FREEZE2.sha256",
+   "file": "targets/ronquillo1646/verification/align.py",
+   "sha256": "de1e2509f2e29a3b1413c9a96e6d3ffcca764cf362123b027176474159238bb6",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "paths changed for the repository after the run; declared by the contributor"
   }
  ]
 }

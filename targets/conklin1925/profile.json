@@ -1,0 +1,176 @@
+{
+ "schema_version": 1,
+ "target": "conklin1925",
+ "title": "W. H. Conklin's 'C.C. characters' cryptogram of the Declaration of Independence (1925), catalogue 850",
+ "documents": [
+  {
+   "id": "nypl-msscol176-sheet",
+   "read": "not read",
+   "shelfmark": "New York Public Library, Manuscripts and Archives Division, MssCol 176 (Bacon cipher collection, Riverbank Labs boxes 13-21)",
+   "date": "1925",
+   "year": 1925,
+   "country": "United States",
+   "route": "William H. Conklin, M.D. (Ansonia, CT) -> unknown (copy in Riverbank / Fabyan papers)",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "The sheet's footer states that the Declaration of Independence (1,339 words with 56 signers) is keyed with three unpublished texts ('a study in high finance, a story of love and devotion, a history of successful effort', 3,000 or 8,000 words in all). Only the Declaration plaintext is public; the three keying texts and C.C. character rules are absent from the sheet.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 56,
+    "distinct": 56,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Feature-coded transcription of 56 unclipped high-resolution C.C. characters (22 title, 10 Row-39 footer, 24 bar.jpg close-up) from Klaus Schmeh's Cipherbrain photographs (25 Mar 2018); full sheet contains 1,634 grid+title characters (39x41 + 13 + 22), of which 1,578 body glyphs are too low-resolution at 1010x1500 for fine stroke transcription.",
+    "corrections": 0,
+    "image_quality": "fair",
+    "notes": "No human palaeographer check. The two close-up photographs (2731x277 footer and 590x390 bar.jpg) are crisp, while the 1010x1500 full-sheet image (~21x29 px per glyph) blurs fine ticks."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic",
+   "other",
+   "undetermined"
+  ],
+  "summary": "Invented vertical-stem compound glyph script ('C.C. characters', 1,634 grid+title signs on the sheet vs. 1,636 stated in the footer) with asymmetric left/right quadrant stroke zones, explicitly keyed with three unpublished texts; neither the glyph table nor the keying rule is present on the sheet.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 56,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "notes": "Controlled repeat tests across 56 transcribed HD glyphs (56/56 unique), 128 HD interior glyphs in bar.jpg (0 exact duplicates, max stem-masked cosine 0.780), and 1,599 full-sheet body glyphs (max cluster degree 1 at cosine >= 0.85) rule out unkeyed word-for-word substitution (which predicts 11,938 identical word pairs and up to 79x clusters) and shorthand."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Checked Cipherbrain (25 Mar 2018 post and 15 comments), DECODE, Cryptiana, and Galland (1945). Conklin's companion 1925 booklet (LoC Fabyan Collection) and letter (NCM Kruh Collection) are offline and unexamined.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Jakub Frąckiewicz (kubafracek) selected catalogue 850 and directed the investigation and verification.",
+  "tools": [
+   "Python 3 (analyze_conklin.py, stdlib statistics & permutation controls)",
+   "Pillow, NumPy, SciPy (local scan deskew, FFT localization, stem-normalized quadrant density and cosine similarity)"
+  ],
+  "models": [
+   "Gemini Neon High"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "literature search",
+   "what": "Read the 2731x277 footer photograph verbatim and located William Homer Conklin, M.D. (Ansonia, CT) in Galland (1945), confirming the Declaration is keyed with three unpublished texts and accompanied by his 1925 booklet 'The code-word, the true cipher and the cryptogram' (LoC Fabyan Collection) and Kruh Collection letter (NCM). Confirmed the sheet is a true cipher, not shorthand.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "statistics",
+   "what": "Counted every row and column on the full sheet (3 title lines 5+5+12=22, 39 full rows x 41 columns = 1,599, Row 40 partial = 13; total 1,634 grid+title glyphs, correcting the transposed 39x41 catalogue note) and localized bar.jpg via FFT (r = 0.858) to rows 11-18, cols 12-28.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "Transcribed 56 unclipped high-resolution C.C. characters (22 title, 10 Row-39 footer, 24 bar.jpg) in explicit 4-quadrant feature notation (transcription.txt); 56/56 are distinct (IC = 0.00000, marginal quadrant entropy sum 12.41 bits/glyph).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "hypothesis",
+   "technique": [
+    "repeat/pattern analysis",
+    "key-structure hypothesis",
+    "statistical test"
+   ],
+   "what": "Tested unkeyed word-for-word substitution (and fixed 4/5-char unkeyed blocks) against the official Declaration of Independence across the 56 transcribed glyphs, 128 HD interior glyphs of bar.jpg (0 exact duplicates, max stem-masked cos 0.780 vs. 33-202 repeat pairs in every 128-word Declaration window), and 1,599 full-sheet body glyphs (max cluster degree 1 at cos >= 0.85 vs. 79x 'of' / 76x 'the').",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Measured stem-normalized vertical stroke attachment density across 128 HD glyphs in bar.jpg (5.4x mid-left gap dividing UL/LL vs. continuous right-side zones) and ran a 10,000-trial independent-quadrant permutation control on the 56 transcribed glyphs (mean 0.707 repeat pairs, P(0 repeats) = 0.4875).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "none",
+  "method": "not solved",
+  "method_basis": "No key or decipherment recovered; the sheet explicitly states the Declaration is keyed with three unpublished texts, and controlled repeat tests rule out unkeyed word-for-word substitution.",
+  "contribution": [
+   "transcription",
+   "sender or date identified",
+   "catalogue correction"
+  ],
+  "fraction_read": 0,
+  "verification": [
+   "none"
+  ],
+  "texts": [
+   {
+    "doc": "nypl-msscol176-sheet",
+    "transcription": "transcription.txt"
+   }
+  ],
+  "notes": "Confirmed genuine 1925 invented-script cipher (not shorthand) by Dr. William Homer Conklin, M.D. of Ansonia, CT; corrected grid geometry to 41 cols x 39 full rows + 13 + 22 title = 1,634 characters; ruled out unkeyed word-for-word substitution; requires offline LoC Fabyan / NCM Kruh holdings and a high-res NYPL scan.",
+  "credits": [
+   {
+    "who": "schmeh",
+    "role": "new cipher",
+    "note": "Photographed and published the NYPL MssCol 176 sheet, footer, and close-up on Cipherbrain",
+    "date": "2018-03-25",
+    "source": "https://scienceblogs.de/klausis-krypto-kolumne/2018/03/25/an-encrypted-message-from-1925/",
+    "published": true
+   },
+   {
+    "who": "thomas_cb",
+    "role": "identification",
+    "note": "Identified the author as William H. Conklin and cited the NCM Kruh Collection and LoC Fabyan Collection holdings (Cipherbrain comments #7 and #10)",
+    "date": "2018-03-26",
+    "source": "https://scienceblogs.de/klausis-krypto-kolumne/2018/03/25/an-encrypted-message-from-1925/",
+    "published": true
+   },
+   {
+    "who": "kubafracek",
+    "role": "transcription",
+    "note": "Feature-coded transcription of 56 high-resolution C.C. characters, grid count correction, Galland 1945 bibliographic identification, and controlled repeat and quadrant-anatomy tests (with Gemini Neon High)",
+    "date": "2026-12-22",
+    "published": false
+   }
+  ]
+ }
+}

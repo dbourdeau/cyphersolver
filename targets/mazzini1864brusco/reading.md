@@ -1,4 +1,4 @@
-# Reading, Mazzini 1864-1868 cipher groups, key Dante Inferno XX (catalogue 11058-11061, 11063)
+# Reading, Mazzini 1864-1868 cipher groups, key Dante Inferno XX (catalogue 11058-11061, 11063, and four uncatalogued letters)
 #
 # Each letter: the passage with the cipher words in bold, clear text as printed in the edition, then the cipher words
 # in order (the line replay.py checks). Conventions: a cipher word is given as the key spells it; a final '.' marks a
@@ -41,3 +41,21 @@ Fate avere il biglietto che porta 32. a **zugni** — e quello che porta 2. a **
 Tant'è, l'operazione da me suggerita sui **distr.**, etc., mi pare importante [..] Se parte almeno dei **cinquant.**, etc., potesse procurarsi **uniform.**, etc., di **bers.**, etc. che si trovano dai rigattieri di Genova e altrove, sarebbe eccellente cosa. Intendeste che si tratterebbe di assalire di notte, dileguarsi, e possibilmente riassalire la seconda notte per nuovamente dileguarsi. [..] Aspetto sempre per sapere se riescirono a **pass.**, etc.
 
 ⟦distr. cinquant. uniform. bers. pass.⟧
+
+## vmmcccxcv: VMMCCCXCV, to Ergisto Bezzi, [London], 10 June [1864] (vol. LXXVIII p. 212)
+
+[..] Ricordate a Ben[edetto] per questo oggetto (chiave Br[usco]), **bonnet** — e **###** e **#######**. Se udrò da voi che parte almeno 18. è **int[r]od.**, etc., — **verro** subito. Finché non è, a che pro'? Le cose **galiz.**, etc. progrediscono assai bene. Ed è probabile che in **######** possa aver luogo 30.
+
+⟦bonnet ### ####### int[r]od. verro galiz. ######⟧
+
+## vmmdccxcix: VMMDCCXCIX, to Vincenzo Brusco Onnis, [London], 10 May [1865] (vol. LXXX pp. 235-236)
+
+Avete o potete avere un operaio nella **fabrica** — **armi** — ch'è in **val** — **trompia** o in altra qualunque nella zona voluta? Bisognerebbe sapere se v'è sempre un certo numero di **ca[r]abin.**, etc. — dove? — quale **calibr.**, etc. — e a ogni dato possibile. Lo stesso bisognerebbe fare intorno ad altri depositi: poi, preparare **muniz.**, etc., adatta; e in un momento dato, sorprendere **######** — **######**. Vi sono, intorno alla frontiera, capi di **[g]uard[i]a.**, etc. — **naz.**, etc. buoni, che darebbero o lascerebbero prendere. Uno non sospetto dovrebbe farne il giro.
+
+⟦fabrica armi val trompia ca[r]abin. calibr. muniz. ###### ###### [g]uard[i]a. naz.⟧
+
+## vmmmdcclxxx: VMMMDCCLXXX, to Vincenzo Brusco Onnis, [London], 24 August [1868] (vol. LXXXVII pp. 161-162)
+
+Per poco che l'aggiornamento prenda tempo, sarebbe imprudente la cosa. Trattandosi di **moto** — **citta** — a **generale** poco importa **stag.**, etc. Ma per **bande** — **alpi** — bisogna pensare a **nevi** — **viveri.**, etc. Riflettano. E per amor del cielo nulla dalle parti di 56. [Garibaldi], se non insieme a **friu.**, etc.
+
+⟦moto citta generale stag. bande alpi nevi viveri. friu.⟧

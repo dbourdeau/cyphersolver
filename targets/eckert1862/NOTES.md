@@ -29,6 +29,20 @@ So the open layer is the code vocabulary, a code, not a cipher. Two kinds of led
 - **Received ledgers already decoded** (mssEC 08, 09, 12, 13, 32): the texts are in clear; only about 1% of words
   match the code list, and those are false hits (Washington, Winchester, White as ordinary words).
 
+## Source and terms
+
+- **Credit.** Thomas T. Eckert Papers, mssEC (the item number stands with each telegram), The Huntington Library, San Marino, California. "Transcription text provided by the
+  volunteers of Decoding the Civil War (2016-2017)" (the catalogue note in the item records).
+- **The Library's terms**, "Use of Materials and Reproductions", as shown on the Huntington Digital Library
+  (<https://hdl.huntington.org/>, page saved 14 Oct 2026; the notice is dated March 2015). The Library owns the objects, in most
+  cases not the copyright, and says that it "cannot grant or deny permission to publish". No permission is needed to quote
+  unpublished manuscripts. It asks for credit with the item named, and to be told (reference@huntington.org) when a whole letter
+  or a large part of a manuscript is published. It leaves the question of rights to the person who publishes.
+- **The volunteers' text.** We found no separate licence for it. The item records send the reader to
+  <https://www.huntington.org/library-rights-permissions>; that page refused our request on 22 Dec 2026, so what it says now is not
+  checked here.
+- No image is in this folder.
+
 ## The keys in the Eckert papers
 
 The printed "Cipher for Telegraphic Correspondence" gives route tables (blind words, line indicators, routes for
@@ -41,7 +55,7 @@ printed words were refilled with new meanings for each issue. What the papers ho
 | mssEC 46 (Book #1, 6th copy) | a different 1864 filling (Atlanta campaign places, Rebel generals), pages glued over | Sherman's 1864 traffic (not checked) |
 | mssEC 38 (Generals and Places, S. B. Fairchild, New Orleans) | Banks's Department of the Gulf, 1863 (Port Hudson, Brashear, Opelousas) | Gulf 1863 (not checked) |
 | mssEC 47-48 (Book #2) | selected 112-entry extraction; two copies checked for Java = Johnston | selected Feb 1864 telegrams U1 and pp9-10 (see 12 Nov addition); catalogue dates alone do not date every entry |
-| mssEC 49-66 (Book #5, 16 copies) | not transcribed here | not assessed |
+| mssEC 49-66 (Book #5, 16 copies) | copy mssEC 51 transcribed (`addition_2026-12-23/`) | most of mssEC 20 and 21, Dec 1865 - Jul 1867 |
 | mssEC 67 (Book #9) | existing verified extraction | T1-T11 of mssEC19 pp1-7 |
 | mssEC 37, 39, 40 (handwritten) | post-1866 codes ("Act of Congress of July 1866") | 1866-67 |
 | mssEC 36 | Stager's memoranda: who held which key where | index to the keys |
@@ -65,6 +79,7 @@ checked against a second copy line by line.
 a measure of the reading: it includes false hits on clear words (place names in the headings, ordinary words
 that are also code words), and it does not count the code words the book lacks (Harrow, plague, Rowley, Knocks in
 the telegrams above). Book #1 also fits mssEC 20 (Sent, Dec 1865-Jul 1867: Galway = Richmond, Frog = New York).
+(23 Dec 2026: only a few telegrams of mssEC 20 are in Book #1 or #2; most are in Book #5, see below.)
 No telegram has yet been measured against the read bar.
 
 ## The 1862 telegrams: the key is not in the papers
@@ -101,11 +116,12 @@ carry no hole, so they would not change the figure either way.
 - Corpus: harvest of the 67 items still running at the time of writing; telegram counts per ledger in
   `ledgers.tsv` once complete. Blocker: none.
 - 1862 coded ledgers (mssEC 15, 01, 24, 22): code meanings not in the papers. Blocker: no key material in the
-  papers; workable from the Official Records and the decoded Received ledgers.
+  papers; workable from the Official Records and the decoded Received ledgers. (22 Dec 2026: mssEC 22 and the No. 10
+  part of mssEC 16 now have a rebuilt table, see the last section but one.)
 - 1864-65 coded ledgers (mssEC 25, 20, 23): Book #1 applies (mssEC 35, the "Dana" ledger, is in `targets/eckertdana1864`:
   twelve telegrams in Book #2, four in Book #1, four in a book not held); code words missing from the book, header and
   signature false hits, and a per-telegram reading measure are still to do. Blocker: none.
-- Books #2, #5, #9 and mssEC 46/38 fillings not transcribed. Blocker: none.
+- mssEC 46/38 fillings not transcribed (Book #2 is whole in `targets/eckertdana1864`, Book #5 in `addition_2026-12-23/`). Blocker: none.
 
 ## Escalation
 
@@ -217,8 +233,8 @@ were not counted as read in that attempt. The old output is retained unchanged; 
 
 ### Remaining gaps (this contribution)
 
-- Most mssEC19 pp8-400 remain unattempted. The 12 Nov addition reads the complete selected pp9-10 McPhail wrapper/report (14-15 Feb) and the 16 Feb Grant telegram; this does not promote the rest of the ledger. Blocker for the remaining pages: not attempted; key must be selected per message.
-- U3: the heading is 10; six No.10 tokens remain without verified values. The matching key filling has not been located. U1 uses No.2 and U2 uses No.1. Their post-signature check wording remains separate and unresolved.
+- Most mssEC19 pp8-400 remain unattempted (22 Dec 2026: searched for No. 10 only; about 800 telegrams, February 1864 to December 1865, at least half in other books, chiefly Nos. 1 and 2; a task of its own). The 12 Nov addition reads the complete selected pp9-10 McPhail wrapper/report (14-15 Feb) and the 16 Feb Grant telegram; this does not promote the rest of the ledger. Blocker for the remaining pages: not attempted; key must be selected per message.
+- U3: the heading is 10; six No.10 tokens remain without verified values. The matching key filling has not been located. (Closed 22 Dec 2026: all six read with the rebuilt No. 10 table.) U1 uses No.2 and U2 uses No.1. Their post-signature check wording remains separate and unresolved.
 - Pages2 and5 remain unchecked against the transcription in this work. Selected U1/U2/U3 and both pp9-10 telegrams were image-checked for the addition; checking selected lower messages does not certify every other message on pp6-7.
 - OR was not searched for T1 and T3 beyond vols. 32 pt. 2 and 33. D. H. Bates, *Lincoln in the Telegraph Office*
   (1907; archive.org `cu31924032766846`, OCR) was searched for T1, T3 and Cipher No. 9: T1 and T3 are not in it, and
@@ -308,7 +324,7 @@ Verified from the files by the integrating reader (an AI reader, not a person).
 - **One key, one entry.** `civilwar1862`, `union1864`, `army1865` and `ammen1864` hold other War Department telegrams;
   none holds mssEC 19 pp. 4-10. The Kanawha telegrams (`kanawha1863`) use a different route and word list.
 - **Status.** Still in progress, no page: U3 waits on Cipher Book No. 10 (blocker: no key material), and the rest of
-  the ledger is not attempted, which is workable.
+  the ledger is not attempted, which is workable. (22 Dec 2026: U3 is read.)
 
 ### Follow-up on the PR #576 notes (15 Nov 2026, Andrew Beling, with AI agents)
 
@@ -337,7 +353,8 @@ Looked at by one AI reader (Claude), not by a person.
   Asia = Alabama, Abel = Aquia Creek and Austria = Big Sandy. (The 12 Nov worksheet had Asia = Havana and Abel = Squirrel
   Creek; the image gives Alabama and Aquia Creek. Neither is McClellan, so the verdict stands.) Its other entries for the
   six U3 words (Pauline, Quarrel, Ink, Rodneyed, Abel, Viola) were recorded as a rejected test and are not entered in any
-  key. U3 still has no key: the six words stay holes.
+  key. U3 still has no key: the six words stay holes. (22 Dec 2026: read with the table
+  rebuilt from the ledgers.)
 - **Official Records pages and the Stager register.** Nothing new beyond the 12-13 Nov checks already recorded above.
 
 ## 6 Dec 2026: 1862 code words from the Official Records (Brandon Murphy - zoomequipd, with Claude)
@@ -385,8 +402,105 @@ I do not edit, so the applied text is not scored; whether to list it is yours to
 coded ledgers" and the escalation steps "print" and "key rebuild for
 1862" above are worked in part by this; I have left those lines as they stand.
 
+## 22 Dec 2026: Cipher No. 10 rebuilt, U3 read, 1862 words closed (Andrew Beling, with AI agents)
+
+Folder [`addition_2026-12-22/`](addition_2026-12-22/README.md); its README has the method, the test and its limits.
+
+- **The table.** No copy of Cipher Book No. 10 was found (`no10_search.tsv`). It was rebuilt from 280 telegrams of
+  mssEC 16 and 22 that also stand in clear elsewhere, August 1862 to December 1863: 312 code words, 184 on two or more
+  telegrams, 81 on one, 47 only through the partner word of their printed line.
+- **The test**, set up beforehand on 31 telegrams kept back whole and run once: a value for 226 of 235 code words
+  (96.2%), 213 of the 215 that the scorer could compare right (99.1%); shuffled table 1.6% on average, 11.4% at best.
+  The freeze is a hash in our own log, not a registered one. The maker of the table had earlier seen lists of single
+  word pairs from all of mssEC 16, though not these telegrams beside their print.
+- **Three telegrams found in clear after we had read them** agree in 24 of 24 values that can be compared
+  (`later_proofs.tsv`): Banks, 16 October 1862 (OR I/19/2 p. 437); Burnside to Halleck, 9 December (OR I/21 p. 61);
+  Burnside to Lincoln, 18 December (Lincoln Papers, Library of Congress, transcribed by the Lincoln Studies Center,
+  Knox College).
+- **U3 is read**, six words of six: Pauline = Brigadier, Quarrel = General, Ink = Baltimore, Rodneyed = guarded,
+  Abel = Halleck, Viola = 12.30 p.m. All values come from other telegrams.
+- **66 No. 10 telegrams, U3 among them, with no printed or online text found** in the 277 texts searched: 57 read, 9
+  read in part. Among them: Burnside asks Lincoln on 16 December 1862 to make Stahel a major general (Lincoln's answer
+  of that day is in print); Governor Curtin tells McClellan of Jackson at Williamsport, 12 September 1862; Hooker's
+  defence of Butterfield for the Senate, 12 March 1863; President Johnson has Governor Morton told in secret of the
+  commutation for Bowles, Milligan and Horsey, 31 May 1865 (Stanton's own secret order to Hovey of 30 May is in print,
+  OR II/8 pp. 583-584).
+- **Telling the books apart.** Nos. 9, 10 and 12 share one printed word list and Nos. 9 and 10 were in use at once, so a
+  telegram has to be sorted before it is decoded. These lines tell at a glance:
+
+  | line in the book | No. 9 (Plum 1882) | No. 10 (rebuilt) | No. 12 |
+  |---|---|---|---|
+  | Adam / Asia | President Lincoln | McClellan | Halleck (Plum p. 52) |
+  | Abel / Austria | Secretary of State | Halleck | not seen |
+  | Bethune / Blanchard | Farragut | the President | Gooding (*) |
+  | Mohawk / Monarch | Newbern | Washington | Berwick Bay (*) |
+  | Quorum / Quarrel | Pemberton | General | mortar boats (*) |
+
+  (*) From the Friedman scan of a Department of the Gulf filling, taken here for No. 12; the War Department's No. 12 may
+  differ. "The enemy" is udder or umber in No. 10, wiley or windham in No. 9.
+- **Real disagreements with the print:** "query in chief" for general (mssEC 16 p. 44), umber where the print has troops
+  (p. 46; the page does say Umber), adverb where it has Franklin's (mssEC 22 p. 66), volcano where it has "offensive"
+  (p. 45), advent where it has Burnside (p. 267; a slip or a doubtful reading), a signature Argyle where it has Parke
+  (p. 111). The rest are ordinary words or broken scans; those inside a telegram are in the column `against` of the table.
+- **Another book in between.** Halleck to Grant, 16 October 1863 (mssEC 16 p. 331), has Asia for Halleck, Rodney for
+  Grant, Harp and Herald for Louisville: not No. 10, perhaps No. 12.
+- **1862.** McClellan's telegram books C-10 and C-11 (Library of Congress, McClellan Papers, reel 63), where clerks wrote
+  meanings over the code words, and the Official Records close 14 words of the open list (`key_1862_additions.tsv`):
+  Baltic = Pope, Barber = Stanton, label = Rappahannock, weigh = volunteers, quack = cannon (25 May), comet = L. Thomas,
+  Badger = Sigel, Indus = Stanton (March), and in Pope's telegram of 4 July Quack = Sigel, queen = Banks, quadrons =
+  McDowell's, trance = Winchester, virtue = artillery, Sable = Washington. The girls' names at the end are hours
+  (`hours_1862.tsv`).
+- **Corrections to `addition_2026-12-06/key_1862_with_mssEC24.tsv`** (that file is left as it is): Clifton is G. V. Fox in
+  April, not McClellan; Carthage is P. H. Watson on 11 May, not cavalry; Baden cannot be Heintzelman on 6 March, since
+  the telegram is addressed to him; Danube cannot be McDowell on 14 March (inferred).
+- **mssEC 19** runs to 2 December 1865, not 1864 as the 27 October entry above and the profile had it.
+- **Dates.** Glosses in the same books show No. 9 in use from late July 1862, and the ledgers No. 10 from 14 August 1862.
+  Plum (vol. 1, p. 52) dates No. 9 to January 1863, for the Western Departments at least, and No. 10 a few months later.
+
+### Remaining gaps (22 Dec 2026)
+
+- **Words the table does not give, in nine telegrams:** Opal (mssEC 22, 12 March 1863), Roland (mssEC 16, 17 June 1863),
+  lamb and lady (mssEC 16, 9 May 1863; one line, a place), white (mssEC 19, 26 April 1865; "arrest" by the sense), irving
+  (Beaufort?), growl (Ohio?), reward and romance (Lieutenant?), topple (cipher?) and youth (26 September 1863; "Troops" in
+  No. 9). Blocker: no printed text of a No. 10 telegram that uses them was found in the 277 texts searched. In other
+  Union books Opal is Winchester or army, Roland infantry. A copy of No. 10 would settle them.
+- **A copy of No. 10.** Best lead: the Union code book at the National Cryptologic Museum. The museum's page (opened
+  22 Dec 2026) says General Hooker's code clerk used the book, but shows no picture. Blocker: the book has to be seen at
+  the museum. If Adam stands beside McClellan it is No. 10. Hooker's headquarters used No. 9 as well.
+- **81 words on one telegram and 47 by the printed line only** wait for a second telegram. Blocker: none was found in the
+  277 texts. Army volumes I/9, I/30 parts 1 and 2 and I/36 part 2 were not among them, and 4,130 pages of the others are
+  short or missing in our scans (`or_pages_covered.tsv`).
+- **Clear copies among the presidents' papers.** Burnside's two telegrams to Lincoln of 16 December 1862 may stand in the
+  Lincoln Papers near item 20219, and the telegram of 31 May 1865 in the Andrew Johnson Papers (Library of Congress).
+  Blocker: the site asks for a check that a person has to pass.
+
+## 23 Dec 2026: Cipher Book No. 5 (Brice Dudout, with Claude agents)
+
+Folder `addition_2026-12-23/`; its README has the test, the two readers and the limits. Book No. 5 (copy mssEC 51) is
+transcribed and opens 133 telegrams of mssEC 21 and mssEC 20. On held-out pages its day and month words agree with the
+clear heading date in 117 of 120 places (random reassignments: at most 17). 2,736 code words, 2 holes.
+
+Claude agents compared 72 telegrams (the 47 that the sampling rule took as signed by or addressed to Grant, and 25 others drawn at
+random) with congressional documents of 1866-1868 and a few memoirs: 16 are in print there, all from the group of 47. Six more,
+outside the sample, are printed in whole or in part.
+The other 56 were not found in the texts listed in `SOURCES.tsv`, which does not mean unpublished. *The Papers of Ulysses S. Grant* could
+not be checked, so no telegram is called new. References: `addition_2026-12-23/COLLATION.md`. The telegrams to Baldwin (Dec 1865) and Dealy (Fort Monroe) need another key.
+
 ## Transcription doubts
 
 - whole (mssEC 01 p. 83, 23 Feb 1862; also mssEC 01 pp. 117-118 and its copy mssEC 02 p. 17, 21 Mar) - read: Whole [?Whale]; checked: image (p. 83 only), decode, print; the image has a capitalised pencil word W-h-?-l-e, third letter o or a, in "one Company of Whole & two companies of sixteenth United States Infty", where "whole" makes no sense; the Official Records have "cavalry" at all three places and Whale = cavalry in 7 telegrams. Stays doubtful. (6 Dec 2026)
 - Borman, Bormen (mssEC 15 p. [36] lines 3 and 8, 16 Feb 1862) - read: Bremen, both; checked: image, decode, print; on the image the two words are written alike, B-r-e-m-e-n with a cramped "re"; the print has Grant at both places and Bremen = Grant in 6 telegrams. The applied text keeps the transcription's spellings, being the key's unedited output. (6 Dec 2026)
 - rampart, ramparts (mssEC 24 p. [6] line 12 and p. [7] line 5) - read: rampants, rampant; checked: image (these two places), decode, print, and for p. [6] the copy of the same telegram in mssEC 15 p. [103], which reads "rampant" in ink; the pencil word has n before t at both places. Rampant and Rampart in `key_1862_with_mssEC24.tsv` (15 and 11 telegrams, = enemy) are one code word; the other places in mssEC 24 were not looked at. (6 Dec 2026)
+- Humphrey, adorn, austria (mssEC 16 pp. 368-369, 21 Dec 1863) - read: as written; checked: image, decode; in No. 10 the last two would be Schenck and Halleck, in No. 9 all three fit (Fort Warren, Dix, Secretary of State), so the telegram is No. 9. (22 Dec 2026)
+- Numbers, number(s) (mssEC 16 pp. 27, 120, 126, 135, 217, 237; mssEC 22 p. 54) - read: Umber(s), the enemy in No. 10; checked: image, decode, print. (22 Dec 2026)
+- youth (mssEC 16, 26 Sept 1863, Halleck to Meade) - read: youth; checked: image, decode; a No. 9 word ("Troops") in a No. 10 telegram, probably the clerk's slip. Stays a hole. (22 Dec 2026)
+- personnel (mssEC 16 p. 156, 18 Mar 1863, Meigs to Garrett; 16-8226-3) - read: personnel; checked: image; written over another word and blotted. Stays doubtful. (22 Dec 2026)
+- Adam (mssEC 16 pp. 127, 174, 177) and Advent (mssEC 22 p. 279) - read: Adorn, Adorn, Adorn (Schenck) and Adverb (Burnside); checked: image, print. (22 Dec 2026)
+- Advent (mssEC 22 p. 267, 11 Nov 1862) - read: Advent; checked: image, print, copy in mssEC 16 p. 88 (Adverb); the ending is poor. Stays doubtful. (22 Dec 2026)
+- wently (mssEC 22 p. 295, 21 Jan 1863, Sigel to Parke) - read: wently P O, a post office in clear; checked: image; the place was not identified. (22 Dec 2026)
+- ans (mssEC 16 p. 188, 23 May 1863, Butterfield to Ingalls) - read: ans (answer), where the volunteers have "and"; checked: image. (22 Dec 2026)
+- gander (mssEC 21 p. [31], 17 May 1867) - read: Gender; checked: image, decode. (23 Dec 2026)
+- Foster (mssEC 20 p. [10], "act of Wagner Foster", 17 May 1866) - read: Fowler; checked: image, decode. (23 Dec 2026)
+- Mar 30 1866 (mssEC 21 p. [24], heading of 21-56) - read: Nov 30 1866; checked: image, print; the month is a hasty pencil word that can be read Nov, the entry stands between 20 Oct and 17 Dec 1866, and H. Ex. Doc. 39-8 p. 3 prints the telegram under 30 Nov 1866, 4 p.m. The image was read knowing the print. (23 Dec 2026)
+- 2 grieve (mssEC 21 p. [40], 13 Jul 1867) - read: V grieve; checked: image, decode. (23 Dec 2026)
+- visions (mssEC 21 p. [31], 15 May 1867) - read: views; checked: image, sense. (23 Dec 2026)

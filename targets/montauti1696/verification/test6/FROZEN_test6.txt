@@ -1,0 +1,25 @@
+# test 6 freeze, 2026-12-22 03:28:10 EST, before any figure or interline of ff. 34r-35r was read
+d1ea3a1d95bd194650c3708a8d49f9d61b8e67cec4511c3b903538ce496ae453  c531/t6/TEST_PLAN_test6.md
+114fcc086376e647ac08fbfdedae547b28bc55209d93fa79d54a6153646b8b76  key_v5.json
+b3035be0094abbbbc5a803a63cf09114df2d60b0086f6055d9e3686bb0ed0903  helper/BRIEF_READ.md
+79e8286a653b1384b244faa90fd9d619d4b690487fb336efad60d2611d172ed6  scripts/heldout7.py
+79f32154a2c146dee93dd8ae2ad22ad89e230ff4c9e4c29b0aa383b4fe913388  scripts/divide.py
+c5bc55d3201b252bb4d6e0e411d349730c5486423a9af6cf7cb2b227c392e33c  scripts/strict.py
+16795b99c235d7ca997cdda48274a1109abd58493be8c330e39d4af7df092dd9  scripts/strict2.py
+11a8c6fdd58e26dd850d68ec8a9cde3959e74177f4da522d5cb6ed6e5c48e9fa  c531/t6/MASK.tsv
+8bb03473315d4b16a9f5bb8c97ce83a3f4a68458b744a1330f9360eb152cdb9f  scripts/maskcrops5.py
+# masked crops made 04:05 EST by a mask helper (not the builder, as the plan said; the builder's automatic masks failed); 34r line 24 keeps a ~4 px stub of one interline tail touching a figure
+acb629dd5b5e12d01a948305496fd481664e2c062dfabcfb174d49f3eb183254  helper/BRIEF_T6.md
+# mask check 04:09 EST: c531/t6/MASKCHECK.tsv: no crop shows interline writing; 25 show isolated stroke fragments at the band edges or margin writing past the line ends, none a legible letter; 61 of 62 lines touch the band edge (16 slightly). Accepted as a limit: the copy may miss cut tops and tails, which counts against the test.
+6816f9d6b5d3148929f58480a3de2f49ecdd761ccf585055d453ac513303b062  c531/t6/MASKCHECK.tsv
+# reading frozen 2026-12-22 04:40:38 EST, before the interline of ff. 34r-35r was copied
+c9438fbb479af9f69a533aac3f5a2d3ab9a5e2ea5de8cfb97b3d4e57433cc2f7  c531/t6/figures_A.txt
+1bcb11c52fb17f5f4ea847bc59c4ee13e842f6fc2107ea529620633eec6e7712  c531/t6/figures_B.txt
+f54c7a10f4a363c50c533a4fbc96a9d8d125a1d1d4b9dc7ab5af37acbe950cce  c531/t6/figures.txt
+c0d89c22333866efbd775df697949358d5bd357e65832e9ea0e83ac40876ac0e  c531/t6/figures_diff.tsv
+3c6b7b027aa2186631de3823485d8858ec08d929aba2b2479c0ba13c068d59ae  c531/t6/reading.md
+4f58723723272d0f21512ff32229e2b84860211de190ad07b65548de0de6d95d  c531/t6/reading_notes.md
+da4d3026c8fae4066520bc61fcc4a363aac8c1756fc9daa974c43fe1faa0111b  c531/t6/interline.txt
+7013c58e5df93c9e8441619e0569fd76c8ba24a6186da0f5bbe6c71883ac1109  c531/t6/interline_A.txt
+1db74c9d7d305c32a7821ca96f8963d4b29f2fd875eab2f30f42ebd311361110  c531/t6/interline_B.txt
+8353dec63a3ae5221cd0740e32a6831b1ae2385ffb368d4f5dc0fd6f34a8c77e  c531/t6/interline_diff.tsv

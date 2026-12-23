@@ -1,6 +1,6 @@
 # Colonel J. Guerra to Lt. Col. Ernesto Robert, Lampazos Cipher Telegram of 22 November 1913 (`DLXXIII.1.32.21-41`, Catalogue 1468)
 
-Status: read in part (35 of 38 cipher words read, `read_share: 0.921`; 3 holes: the open single figure `65` = `[f?]` and the clerk slips `s[e]` (L06) and `Vill[a]` (L07), counted as holes).
+Status: read in part (32 of 35 cipher words read, `read_share: 0.914`; until 22 Dec 2026 given as 35 of 38, which counted cipher segments and so counted *vengan*, *caballos* and *apenas* twice, issue #3094; 3 holes: the open single figure `65` = `[f?]` and the clerk slips `s[e]` (L06) and `Vill[a]` (L07), counted as holes).
 
 [Spanish reading](reading.md) · [English translation](translation.md) · [Key table](key.tsv) · [Prior art](PRIOR_ART.md)
 

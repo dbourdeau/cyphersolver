@@ -1,0 +1,12 @@
+/* voynich-replicas.html: quiz, stage switch, piece explorer */
+(()=>{const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const cap=["The real page, folio 103v, as photographed by Yale.","The same photograph with the writing taken off by software. Stains, stars and page edges are untouched.","The replica: new text, written on that parchment with cut-out handwriting."];
+$$("#seg button").forEach((b,i)=>b.onclick=()=>{$$("#seg button").forEach((x,j)=>x.setAttribute("aria-pressed",i==j));$$(".steps img").forEach((x,j)=>x.classList.toggle("on",j==i||j==0));$("#stepcap").textContent=cap[i]});
+const P=$(".pieces"),B=$$(".pieces button"),R=$("#readout"),r0=R.textContent;const show=b=>{const n=B.filter(x=>x.dataset.p==b.dataset.p).length;R.textContent=`This piece was cut from folio ${b.dataset.p}, text line ${b.dataset.l}. ${n} ${n==1?"piece":"pieces"} in this view came from that page.`;B.forEach(x=>x.classList.toggle("same",x.dataset.p==b.dataset.p))};
+B.forEach(b=>{b.onmouseenter=b.onfocus=b.onclick=()=>show(b)});P.onmouseleave=()=>{R.textContent=r0;B.forEach(x=>x.classList.remove("same"))};
+$("#allp").onclick=e=>{const o=P.classList.toggle("all");e.target.setAttribute("aria-pressed",o)};
+const K=[[1, "111v"], [0, "113v"], [1, "105v"], [0, "104v"], [0, "107r"], [1, "103v"], [1, "106r"], [0, "114v"]],Q=$("#quiz");let n=0,ok=0,caught=0;
+function ask(){Q.innerHTML=`<div class="pic"><img src="vreplicas/q${n+1}.jpg" alt="Crop ${n+1} of ${K.length}: real page or imitation?"></div><div class="row"><span>${n+1} of ${K.length}</span><button data-a="0">Real manuscript</button><button data-a="1">Imitation</button></div>`;$$("button",Q).forEach(b=>b.onclick=()=>tell(+b.dataset.a))}
+function tell(a){const [k,p]=K[n],good=a==k;ok+=good;caught+=(k&&a);$(".pic",Q).insertAdjacentHTML("beforeend",`<span class="tag ${k?"":"r"}">${k?"MODERN IMITATION":"REAL: FOLIO "+p.toUpperCase()}</span>`);n++;$(".row",Q).innerHTML=`<b>${good?"Right.":"Wrong."}</b> <span>${k?"This is a replica.":"This is the real book."}</span> <button>${n<K.length?"Next":"See the score"}</button>`;const b=$("button",Q);b.focus();b.onclick=n<K.length?ask:end}
+function end(){const f=K.filter(x=>x[0]).length;Q.innerHTML=`<p><b>${ok} of ${K.length} right.</b> You caught ${caught} of the ${f} replicas. Guessing gets about ${K.length/2}.</p><div class="row"><button>Try again</button></div>`;$("button",Q).onclick=()=>{n=ok=caught=0;ask()}}
+ask()})();

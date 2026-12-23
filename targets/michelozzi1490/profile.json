@@ -1,0 +1,167 @@
+{
+ "schema_version": 1,
+ "target": "michelozzi1490",
+ "title": "Lorenzo de' Medici to Niccolò Michelozzi in Rome, 1489-90 (Florence, BNCF, Ginori Conti 29.132): key taken from the interlinear decipherment of the time",
+ "documents": [
+  {
+   "id": "gc29-132-c2r",
+   "read": "not read",
+   "shelfmark": "Florence, BNCF, Ginori Conti 29.132, c. 2r, upper half (lead 2212; Teca BNCF0003827727 seq. 3)",
+   "date": "7 December 1489",
+   "year": 1489,
+   "country": "Italy",
+   "route": "Lorenzo de' Medici, Florence, to Niccolò Michelozzi, Rome",
+   "language": "Italian",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Interlinear decipherment of the time over the cipher runs.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 212,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BNCF Teca images (about 890 px wide), Claude Opus 5.6 agent without the key",
+    "image_quality": "fair",
+    "notes": "ten overlapping crops, so some signs are counted twice"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Letters, digits and signs for single letters with homophones, signs for doubled letters, and a few word signs (che, per, di, io, the Pope, the King).",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 42,
+  "diacritics": {
+   "used": true,
+   "note": "dot below the bar = c, dot above = n"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "names"
+   ]
+  },
+  "nulls": "unknown",
+  "key_order": "random"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Interlinear decipherment of the time on the leaves; Lorenzo de' Medici, Lettere XVI (2011) probably prints the letters (not consulted).",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Brice Dudout directed the work. Claude agents transcribed, aligned the glosses, tested the key and wrote up.",
+  "models": [
+   "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "42 values from the glossed runs of cc. 25r, 31r and 39r.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Frozen key on the unused upper half of c. 2r, transcribed without the key: similarity to the gloss 0.849, best of 2,000 permuted keys 0.332.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Same key on michelozzi1483 (MAP LI 269), repository transcription: z = 0.94, bar not met.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key inferred from the interlinear decipherment of the time. The content is the decipherment's; no reading of ours is claimed.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "first_break": false,
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "the interlinear decipherment",
+    "date": "1489"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "Brice Dudout with Claude Opus 5.6 agents: signs transcribed, glosses aligned, key table. Content existing, not a solution.",
+    "date": "2026-12-22"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "leads 2212 and 11360-11364 (Ginori Conti paging sweep)"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "c. 37r, a second glossed cipher",
+    "blocker": "not-attempted"
+   },
+   {
+    "item": "the other glossed leaves of 29.132 and 29.136",
+    "blocker": "not-attempted"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "gc29-132-c2r",
+    "label": "Lorenzo de' Medici to Niccolò Michelozzi, 7 December 1489 (upper half of c. 2r)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "language": "it",
+    "state": "decoded, not read",
+    "summary": "Ciphered words on a proposed agreement between the Pope and the King of Naples: terms put to the Pope, the payment of arrears, the tribute and the barons.",
+    "note": "machine decode set against the gloss of the time"
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "profile.json says mixed: _check_profile.py refuses contributed when our only credit is the transcription (precedent baluze1709). No image included."
+ }
+}

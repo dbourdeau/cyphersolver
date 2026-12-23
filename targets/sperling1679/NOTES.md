@@ -1,6 +1,6 @@
 # Göran Sperling (Malmö) to Charles XI, November 1678 - June 1679: an alphabetical syllabary of 1-358 (Riksarkivet R0003391; catalogue 5871, 5872, 5873, 5891, 5973, 5974)
 
-Status: in progress
+Status: read in part: 481 of 494 cipher words (97.4%); five of the six letters at 96.3% to 100%, catalogue 5973 at 49 of 52 (94.2%). Written up 22 Dec 2026 (docs/sperling1679.html).
 
 Catalogue 5871, 5872, 5873, 5891, 5973, 5974.
 
@@ -273,5 +273,43 @@ the full-size scans (`00120R`, `00131R`, `00164R`, `00174R`, `00208L`): every gl
 are now attested and 14 remain without a gloss. In the strict gloss-only count this moves one word, *både* in 5974 (74 -> 75);
 5873 (245 of 257) is unchanged. No key value and no reading changes, and the frozen files in `verification/` are untouched.
 
-Still needed before the letters can be written up: the six corrected readings as files, one per letter, each with an English
-translation, listed in `outcome.texts` in `profile.json`. They exist now only as the fixes the replay script applies.
+The six corrected readings and their English translations are in `texts/`, one pair per letter, listed in `outcome.texts` in
+`profile.json` (PR #3067, 22 Dec 2026). Replayed again in that review: 1,434 groups, no difference from the key output.
+
+## 22 Dec 2026: write-up, a missed passage in 5891
+
+At the write-up an AI agent working for the maintainers (not the contributor, Viktor Kvant) opened the scans of all six letters (images 00101-00102, 00108-00109, 00120-00121, 00172-00173, 00207-00208,
+00212-00213) to look for cipher that had been left out. One passage had been: **00173L, about ten lines above the known one**, two lines,
+32 groups, between the clear *huilket* and *huar thet och blir*:
+
+    300.226.81.182.217.34.82.29. / 119.34.217.272.34.62.85.152.130.8.236.144.29.85.35.17.177.268.86.111.231.290.83.29.
+
+The unchanged key v4 gives *så myckit mer confirmerar at de hafva någon desein på dhenne sidan*: 12 of 12 words, no slip, every code
+glossed elsewhere. It was not used to build the key. 5891 is now 23 of 23, and the six letters together 481 of 494 (97.4%). The files in
+`texts/` carry it; `replay/replay_malmo.py` reads the contributor's files and still counts 469 of 482. One reader (an AI agent) read the
+numbers; no second transcription was made.
+
+The other five letters show no further passage. The same images carry other letters with bare cipher that are not in this target: 00102R
+(29 Nov 1678), 00109R (1 Dec 1678) and 00173R (31 Mar 1679). They were not transcribed here.
+
+Statistical test (`docs/_validate.py`, `validation.tsv`): pass.
+
+## 23 Dec 2026: four more images (134, 142, 152, 157), key v4 unchanged
+
+Images taken by hand by Brice Dudout; work by Claude agents (Opus 5.6). Files, reading and translation: `hand_images_2312/`.
+
+- **Test on new pages.** Protocol, key and transcription hashed first (local freeze). 00142R, 00152R and 00157L, 427 groups: `lex` 0.5108, best of 200 shuffled keys 0.1877, z 15.88; bar 0.35 and +0.20: passed. With the word list of PR #3011: 0.4030, passed. The run as frozen also had 00134 and 00152L (0.5212); both repeat glossed letters (00136L-R very probably, 00150R) and were taken out afterwards, as the protocol asks.
+- **Sure words, key unchanged:** 00134 207 of 221 (93.7%), 00142R 29 of 30, 00152R 19 of 20 (one page each of longer letters), 00157L 90 of 97 (92.8%). Read in part.
+- **Proposed, not applied** (`hand_images_2312/key_proposals.tsv`): 291 = *sl* (not *sk*), 132 = *få* (not *fu*), 215 = *mb* (not *må*), each from a gloss already filed; eight new values from context, of which 124 = *fl* stands in three places. 291 = *sl* would also close `s{+l}ike` in 5873.
+- **Two more glossed leaves:** 00142L (gives 116 = *ex* its first gloss, *at expediera*) and 00157R (*anslag*, 291 = *sl*).
+- 347 (a place), 367 and 368 (troops) stay open. The counts of the six catalogued letters and `profile.json` are not changed here.
+
+### The same day: glossed copies of 134 and 157L, and 143L
+
+Files: `hand_images_2312/second_batch/`. Key v4 and all counts above unchanged.
+
+- **134 and 157L have a period clear text**, on 00135R-00136R and 00158L. Neither is a first reading. 00158L is glossed and not in the v4 list.
+- **Agreement with the gloss, frozen reading:** 134, 199 of 203 sure words (98.0%), or 199 of 217 glossed words (91.7%) if every word not marked sure counts as wrong; 157L, 88 of 90 and 88 of 96.
+- **Confirmed by gloss, not applied:** 291 = *sl*, 132 = *få*, 215 = *mb*, 124 = *fl*, 74 = *bö*, 49 = *ac*, 240 = *ob*. **New:** 347 = *Helsingborg*, 367 = *cavalleriet*, 368 = *infanteriet* (by elimination). 59, 76, 73 and 208 stay open.
+- **00143L** is the end of 00142R, letter of 27 Jan 1679: 31 of 31 words with key v4; its last two passages repeat the glossed 00142L.
+- With 157L left out too, the test on 00142R and 00152R (158 groups) gives 0.6818 against 0.1825; computed after the fact.

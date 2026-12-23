@@ -1,0 +1,4 @@
+alphabet: abcdefghiklmnopqrstuwxyz (24; i=j, u=v)
+rule: a capital letter opens each passage. It is the first plain letter AND the setting: number 25 = that letter, 26 = the next, and so on round the alphabet.
+numbers 25-48, 49-72, 73-96 are three equal runs of the alphabet: plain = ALPHABET[(n - 25 + index(capital)) mod 24]
+numbers above 96 = code words, no values assigned in v1 (355 371 521 564 569 573)
