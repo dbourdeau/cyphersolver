@@ -2,6 +2,8 @@
 
 **Status: decoded, not read. The pre-registered test failed** (margin 0.22 against the 0.30 fixed beforehand; details below). Key: proposed, not validated. The letter alphabet below turns every cipher passage of views 0154-0164 into Dutch letter strings, and two blind readers divided them into words. They agree on 359 of 454 cipher words (79.1%), plus 19 with a one-letter repair. No code number has a value, no contemporary clear copy was found, and no person has checked the transcription or the reading. Nothing here enters a reading total.
 
+**Added 23 December 2026, after submission.** In [PR #3340](https://github.com/dbourdeau/cyphersolver/pull/3340#issuecomment-7988256401), ajbeling reports that the key is confirmed: Boreel's own letters to De Witt of October 1671 to March 1672 (Nationaal Archief 3.01.17, inv. 1723-1725) are digitised, carry decipherments of the time written over the numbers, and use both alphabets (the one from 10: inv. 1724, scan 2; the one from 78: scans 14 and 26). **We have not seen these decipherments.** The confirmation is ajbeling's. It does not change the result of our test, which failed and stays recorded as it is. ajbeling also reports values for ten of the 19 codes and is to add them and a reading to this folder; they are not used here. See the [erratum](ERRATUM-2026-12-23.md) for one corrected figure.
+
 ## Documents
 
 Nationaal Archief, The Hague, 1.01.02 (States General), inv. 11670, register of incoming secret letters, 1672, views 0154-0164 (open viewing on the archive's site; images not included here). These are the register copies of Boreel's letters from London, headed "Ambr. Boreel." and signed "Joh: Boreel". They carry double dates, for example "London 7 Juny / 28 May 1672", received "18 Juny 1672" (view 0158, left page). They were written in the weeks around the battle of Solebay (7 June 1672 NS). The passages in cipher are on views 0154-0156 and 0158-0163. Views 0157 and 0164 are in clear.
@@ -25,9 +27,10 @@ The alphabet comes from the lead of our search thread, which read it off the mac
 
 Two AI readers (Claude Opus) transcribed every number on the images, each without seeing the other's work, the machine text or any key ([transcription/reader_A](transcription/reader_A/SUMMARY.txt), [transcription/reader_B](transcription/reader_B/SUMMARY.txt)).
 
-- Both counted 2,576 numbers, view by view the same.
+- Both counted 2,576 numbers, view by view the same. One of them is not cipher: on view 0155, left page, line 20, the first 12, underlined, is a plain figure ("tien a 12 daegen"). Both readers had taken it as cipher. ajbeling pointed it out; checked on the image, 23 December 2026. The merged transcription now has 2,575 cipher numbers ([erratum](ERRATUM-2026-12-23.md)); the two readers' files are left as written.
+- ajbeling, who transcribed the same pages without sight of ours, reports that of 2,575 numbers 2,564 are the same. Of the twelve differences, eleven are at figures that one of us had marked doubtful and the twelfth is that 12. We have not seen ajbeling's transcription, and the eleven other places were not re-examined.
 - They differ on no number. In 22 places one or both marked a doubt, mostly figures cut by the gutter at the end of a left-page line, and blots ([compare_readers.txt](transcription/compare_readers.txt)).
-- [transcription.txt](transcription.txt) merges the two copies and marks every doubtful place with ?. The clear words around the figures come from reader A, read quickly, as context only. [cipher_numbers.txt](cipher_numbers.txt) gives the figures alone.
+- [transcription.txt](transcription.txt) merges the two copies and marks every doubtful place with ?. The clear words around the figures come from reader A, read quickly, as context only. [cipher_numbers.txt](cipher_numbers.txt) gives the figures alone. [decryption.txt](decryption.txt), [reading.txt](reading.txt) and the word counts are left as the blind readers had them: there the plain 12 still appears as a letter c, inside a stretch counted as a hole.
 
 ## Measurement, 23 December 2026 (failed)
 
@@ -83,10 +86,11 @@ The two readers agree word for word almost everywhere outside the codes. The num
 
 ## Gaps
 
-- **Code values** (54 occurrences): blocker key material. Boreel's own letters are the best lead. Nationaal Archief 1.01.02 inv. 12589.148 has six of them to Griffier Fagel, 1 January to 24 May 1672, in cipher, each with a duplicate "zonder cijfer" (without cipher) according to the inventory. They are listed in `research/nationaal_archief/README.md` (Boreel in London; formerly catalogue entry 374). They were not digitised when last checked (27 October 2026) and we have not seen them. If they use the same code, they could give its values. A code list or other letters in the same code would do as well.
+- **Code values** (54 occurrences): blocker key material in this folder. ajbeling reports values for ten codes, 37 of the 54 places, from the deciphered letters in 3.01.17; they are ajbeling's to add. For the others, Boreel's own letters are a lead. Nationaal Archief 1.01.02 inv. 12589.148 has six of them to Griffier Fagel, 1 January to 24 May 1672, in cipher, each with a duplicate "zonder cijfer" (without cipher) according to the inventory. They are listed in `research/nationaal_archief/README.md` (Boreel in London; formerly catalogue entry 374). They were not digitised when last checked (27 October 2026) and we have not seen them. If they use the same code, they could give its values. A code list or other letters in the same code would do as well.
+- **The decipherments in 3.01.17, inv. 1723-1725:** reported by ajbeling, not seen by us.
 - **A second test:** a pre-registered test on other letters in this cipher, with a stricter lexicon, is still possible.
 - **No human has checked** the transcription or the reading.
 
 ## Provenance and licence
 
-Images: Nationaal Archief, open viewing, not included. Transcriptions, key, readings and notes: Brice Dudout, with AI agents (Claude Opus), 23 December 2026.
+Images: Nationaal Archief, open viewing, not included. Transcriptions, key, readings and notes: Brice Dudout, with AI agents (Claude Opus), 23 December 2026. Confirmation of the key from period decipherments, and the plain 12 on view 0155: ajbeling (Andrew Beling, with AI agents), 23 December 2026.
