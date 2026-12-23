@@ -30,7 +30,7 @@ The convention of pull request #1014 (the freeze manifest must have left the mac
 - 200 witnesses (random French vocabularies of the same size from an 1890s French text): best 0.084, mean 0.045; threshold best + 0.30 = 0.384. Same code, partial key. **The 0.85 bar is not met.**
 - Trigram readability of the decode: rank 1 of 201 against 200 shuffled keys (log-p -2.066 against -2.103 at best). A descriptive check, not a validation.
 - The witnesses draw words uniformly over types, so function words weigh less in them than in the key; the 0.594 figure is given for that reason. The language model is an 1890s Canadian French text with OCR noise, not a telegraphic corpus.
-- Limits: readers and key transcribers are models, not checked by a human; the multi-word lines of the lists are imperfectly aligned (a value may be shifted by one word); the code is assumed unchanged between 1907 and 1908; no 1907 decode exists to measure agreement against.
+- Limits: readers and key transcribers are models, not checked by a human; the multi-word lines of the lists are imperfectly aligned (a value may be shifted by one word); the code is assumed unchanged between 1907 and 1908; no 1907 decode was known then to measure agreement against (found on 23 Dec 2026, see the 1904 section).
 
 ## Replay
 
@@ -44,13 +44,18 @@ The convention of pull request #1014 (the freeze manifest must have left the mac
 
 Vincent Johansson (issue #2944, PR #2961) applied `key_1908.tsv` to four earlier Noetzlin-Limantour telegrams (catalogue 10764, 25 Sept 1900; 10773, 10774, 10775, 15-19 Dec 1903) and checked it against the 29 Nov 1901 `CLAVE.` sheet (CDLIV.2a.1901.11.24246). Of the 54 body words, 30 match the key exactly (22 of them code words), 5 pass in clear, 7 match by stem and 1 by a copying slip: 43 of 54; 11 stay open. The CLAVE sheet agrees with the key on 10 of its 10 entries. Decoded in part, not read. Submitted as `targets/noetzlin1900_1903/`, folded here into `telegrams_1900_1903/` at the merge (review round 20; one key, one entry); its README, data and replay (`replay_noetzlin_1900_1903.py`, prints REPLAY_OK) are there. This section and the gap and escalation lines it changes were added by the maintainers on 21 Dec 2026, after the freeze of this folder (tools/hash_exceptions.json).
 
+## 1904 telegrams and the 1907 decode lists (23 Dec 2026)
+
+`telegrams_1904/` holds 28 coded cables of 1904 (CDLIV.2a.1904.13), 21 of them with a period clear, and the typed lists of 1907 (CDLIV.2a.1907.18.2). Those lists decode six of the seven telegrams above (all but no. 204), so their text was already known at the time. The key, unchanged, agrees with the 1907 lists on 174 of 183 code words (0.951, bar 0.85 met) and with the 1904 clears on 396 of 473 (0.837, bar 0.85 not met); best shuffled key 0.082. 303 of the 335 words of 1907 now have a period value. Single copies, no second reader: still decoded, not read. Added after the freeze of this folder; the frozen files are unchanged.
+
 ## Remaining gaps
 
-- 101 of 335 code words have no value in the 1908 lists - blocker: open-codes; the code book is not in the fund, the lists only give the words used in 1908.
+- 101 of 335 code words have no value in the 1908 lists; the 1907 lists give most of them (telegrams_1904/), 32 words still have no period value, 29 of them in no. 204 - blocker: open-codes; the code book is not in the fund.
 - files 1907.18.3-6 (33 other telegrams of 1907) not read - blocker: workable; they may add values and a 1907 check. (The 1901 decoder is now done: see the 1900-1903 section; 10 of its 10 entries agree with the 1908 key.)
 - 11 of the 54 body words of the four 1900-1903 telegrams have no value (dynamite, Boulingrin, halali; accoler, beable; elevation, Clane, ours, ovine, empan; pekin; telegrams_1900_1903/README.md) - blocker: open-codes; the code book is not in the fund.
 - multi-word lines of the lists are misaligned in places - blocker: workable; a human re-reading of the list pages would fix the values.
-- no 1907 decode to measure agreement against - blocker: open-codes; none found in the fund or in print.
+- telegram 204 (May 1907) has no decode list; the six others have one in CDLIV.2a.1907.18.2 (telegrams_1904/) - blocker: open-codes.
+- one single copy of the 1904 cables and of the 1904 and 1907 lists; images 35-49 of 1907.18.2 not transcribed - blocker: workable; a second blind copy is needed before any reading is claimed.
 
 ## Escalation
 
