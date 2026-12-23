@@ -735,7 +735,15 @@
     "read_share": 0.949,
     "cipher_words": 138,
     "holes": 7,
-    "state": "read in part"
+    "state": "read in part",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2838 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-23",
+     "note": "Reads as coherent French with scattered holes. Read from the text only; images not compared."
+    }
    },
    {
     "doc": "R2081",
@@ -786,7 +794,15 @@
     "read_share": 0.942,
     "cipher_words": 223,
     "holes": 13,
-    "state": "read in part"
+    "state": "read in part",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2838 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-23",
+     "note": "Coherent French, raw, with holes. Read from the text only; images not compared."
+    }
    },
    {
     "doc": "R1954",
@@ -811,9 +827,11 @@
     "translation": "read/R1954_en.md",
     "reading_review": {
      "grade": "B",
-     "by": "Claude (round 30)",
-     "date": "2026-12-20",
-     "note": "Coherent French sentences through ff. 1-4 with scattered holes; the f. 2 d'Affry clause and three short runs on f. 4 stay unread. English in read/R1954_en.md."
+     "by": "PR review of #2838 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-23",
+     "note": "Coherent French, raw, with holes. Read from the text only; images not compared."
     }
    },
    {

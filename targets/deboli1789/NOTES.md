@@ -1,5 +1,8 @@
 # Deboli → Stanisław August, St Petersburg cipher despatches, 1789 (Unsolved Catalogue 418)
 
+Status: in progress (23 Dec 2026: the gaps of nos. 042 and 104 can still be worked, see Remaining gaps, and the shares
+below count cipher groups, not words, so the "read in part, open avenues" tier is not claimed).
+
 Outcome: read in part. 103 of the 106 despatches have their plaintext in the clear series (read from existing
 decipherment); the key was rebuilt from eleven aligned pairs and applied to the three despatches that have none
 (key recovered based on adjacent plaintext): 25 Mar 96.9%, 14 Dec 90.3%, 10 May 86.8% of cipher groups read as
@@ -192,11 +195,11 @@ before, 0.159 after (a word with a bracketed letter counts as a hole). `read_sha
 
 ## Remaining gaps
 
-- 10 May 1789 (no. 042): 579 of 4,393 groups unread - blocker: open-codes; runs of groups that do not construe, in a hand
+- 10 May 1789 (no. 042): 579 of 4,393 groups unread - blocker: workable; runs of groups that do not construe, in a hand
   where 0/8 and 3/5 are hard to tell apart (154 groups transcribed with ?), several with no value in the twelve pairs.
   Re-reading the doubtful digits on the scans and transcribing more pairs near May (pairs.tsv lists 100) would narrow
   them; both need the AGAD image host, which this session's network refuses (19 Dec 2026), so they are not spent.
-- 14 Dec 1789 (no. 104): 118 of 1,222 groups unread - blocker: open-codes; same cause, a different hand (1185/1105);
+- 14 Dec 1789 (no. 104): 118 of 1,222 groups unread - blocker: workable; same cause, a different hand (1185/1105);
   "{1185}{1648}" three times is a name not in any pair.
 - 25 Mar 1789 (no. 024): 9 of 288 groups unread - blocker: open-codes; 1407, 672b, 1430, 2140b, 1383, 538, 67, 108, 2089,
   each once.

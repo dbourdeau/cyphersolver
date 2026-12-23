@@ -234,8 +234,15 @@
   "credits": [
    {
     "who": "vandergalien",
+    "role": "transcription",
+    "note": "proposed most of the corrections (issue #2224, with Gemini and OpenAI Codex as AI tools) that, once confirmed on the scan on 20 Dec 2026, brought the count from 122 of 149 (0.819) to 131 of 133 enciphered words (0.985)",
+    "date": "2026-12-15",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2224"
+   },
+   {
+    "who": "vandergalien",
     "role": "verification",
-    "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: L1-22 and the dateline compared; L9-11, L14-15, L17 and smaller readings proposed, not checked against the scan; the literal-x case pr.Xxm. questioned",
+    "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: L1-22 and the dateline compared; L9-11, L14-15, L17 and smaller readings proposed (checked against the scan on 20 Dec 2026 and adopted where they hold); the literal-x case pr.Xxm. questioned",
     "date": "2026-12-15",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/2224"
    }
@@ -251,9 +258,11 @@
     "summary": "A report sent from Puente Nacional, Veracruz, at seven in the evening of 6 June 1832, to an officer styled V.E., signed Durán: the section that was to occupy Palo Gacho or La Laja was to leave at dawn, but V.E.'s notes of the 2nd show that no movement has been made or is planned by that Division, so the writer, in agreement with Sr. Rincón, will wait for V.E. to order a combination of these forces with those leaving Jalapa; here and at La Laja it is hard to learn the enemy's movements for the retreat V.E. directs; he asks for a day to be set to be at La Laja, soon, because supplies last five or six days. Setting in the 1832 civil war is the editor's inference.",
     "reading_review": {
      "grade": "A",
-     "by": "Claude Opus 5.5",
-     "date": "2026-12-20",
-     "note": "Coherent sentences throughout with two holes (como, este) whose sense is fixed by the syntax; self-review by the model, not an independent Spanish reader. Previous review: grade B, Claude Sonnet 5.5, 9 Nov 2026."
+     "by": "PR review of #2838 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-23",
+     "note": "Whole report reads as connected Spanish; two holes. Transcription compared by eye with the CEHM scan."
     },
     "read_share": 0.985,
     "clear_markup": "⟨⟩",

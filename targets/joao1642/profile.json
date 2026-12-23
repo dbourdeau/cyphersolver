@@ -541,10 +541,12 @@
         "translation": "translation_l09.txt",
         "language": "pt",
         "reading_review": {
-          "grade": "A",
-          "by": "Claude Opus 5.5 (model reader)",
-          "date": "2026-12-20",
-          "note": "Recounted strictly 20 Dec 2026: coherent Portuguese throughout against the clear copy; 23 holes are doubtful signs and words the scribe miswrote (marked in the reading), scattered over the three runs."
+         "grade": "A",
+         "by": "PR review of #2838 (AI agent, for the maintainers); not a person",
+         "reader_kind": "model",
+         "independent": true,
+         "date": "2026-12-23",
+         "note": "Reads as coherent Portuguese; checked against the clear copy. Images not compared."
         },
         "reading": "reading_l09.txt",
         "cipher_words": 158,

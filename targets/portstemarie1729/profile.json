@@ -286,9 +286,11 @@
     "read_share": 0.83,
     "reading_review": {
      "grade": "B",
-     "by": "an AI agent, recount of 19 Dec 2026",
-     "date": "2026-12-19",
-     "note": "The decode reads as coherent French and every clause can be followed, but holes cluster in some sentences (five in 'Quand vous me ... du [214]'), and docs/_check_reading.py counts 26% of sentences clean; read share 0.830 by words (class: read in part)."
+     "by": "PR review of #2838 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-23",
+     "note": "Connected text with holes, coherent but raw. Read from the text only; images not compared."
     },
     "cipher_words": 106,
     "holes": 18

@@ -15,7 +15,7 @@ the 3% limit, so it stays *decoded, not read*. Key partial: 77 group tokens unre
 **Revision of 20 Dec 2026: 0.842, look-alikes under 3%, still decoded, not read.** Terrateig's further quoted phrases
 and paraphrase of the letter (vol. I pp. 631-632), reached as Google Books search snippets, cover ll. 32-36, 45, 50-51,
 56-57 and 63-66; a blind image check of the `sin` tokens the model had read *en* settled 37 of them as *ſim*. The revised
-reading (`review2026-12/n73_reading_2026-12-20.md`; Brackx's files unchanged) measures 0.842 (1,111 words, 209 holes, with `sif` at 45.20 tentative;
+reading (`review2026-12/n73_reading_2026-12-20.md`; Brackx's files unchanged) measures 0.842 (1,111 of 1,320 words read, 209 holes, with `sif` at 45.20 tentative;
 Brackx's reading under the same measure today 0.832) and look-alike readings 80 of 5,337 letters (1.50%). Under 95%,
 with long unread stretches, it stays *decoded, not read*. Doussinague 1944 is still not online.
 
@@ -150,7 +150,7 @@ The 1511-12 nomenclator, the N.74 system and the N.79 "Clave de cifra" table wer
 - Brackx's files in `brackx2026/` are left as he sent them; the revision lives in `review2026-12/` and the profile points to it. Credit for the key, the reading and the first crib stays his (issue #94).
 - Class kept *decoded, not read*: the look-alike share is under 3% now, but 0.842 is under 95% and the unread stretches (ll. 1-5, 40-47, 52-56, 85-89, 95-100, 114-121) are not scattered holes. The open-avenues tier is not claimed: the letter does not build sentences with only scattered holes.
 - The read share is now measured with today's `v10_relabel.py`, which gives Brackx's October file 0.832 (222 holes) where it gave 0.824 (235) on 25 Oct; both figures are stated.
-- Claims review (later on 20 Dec 2026): `sif` at 45.20 had been made firm (*firme*, in *firmeza*) from Terrateig's paraphrase alone, against the rule above. Conservative choice: `sif` stays tentative, so the reading has *{?firme}za*, a hole; `X` 45.21 = z stays decided by the paraphrase (a look-alike). Re-measured with `v10_relabel.py`: 1,111 words, 209 holes, 0.842 (0.8417, was 0.8424); ll. 9-31 0.949 and look-alikes 1.50% unchanged; tentative group tokens 28.
+- Claims review (later on 20 Dec 2026): `sif` at 45.20 had been made firm (*firme*, in *firmeza*) from Terrateig's paraphrase alone, against the rule above. Conservative choice: `sif` stays tentative, so the reading has *{?firme}za*, a hole; `X` 45.21 = z stays decided by the paraphrase (a look-alike). Re-measured with `v10_relabel.py`: 1,111 of 1,320 words read, 209 holes, 0.842 (0.8417, was 0.8424); ll. 9-31 0.949 and look-alikes 1.50% unchanged; tentative group tokens 28.
 - The snippet row *sería muy peligrosa ...* is used at 56 and 66, not across ll. 55-57: its line field now reads 56, 66, and the covered lines are given as 32-36, 45, 50-51, 56-57 and 63-66 (l. 55 joins the lines no printed phrase reaches). The paraphrase at l. 48 changed nothing and is not counted as cover.
 - HathiTrust, a 403 to scripts, was searched in Chrome on 20 Dec 2026: its catalogue has one Doussinague item (*Hispanidad y catolicismo*, 1939), a title search finds only Maravall 1956, a full-text phrase search finds the title only in a 1947 exhibition list. Doussinague 1944 is not held there; the blocker stands.
 
@@ -164,5 +164,5 @@ The 1511-12 nomenclator, the N.74 system and the N.79 "Clave de cifra" table wer
   Gist re-copied; 0.824, still decoded, not read; `_validate.py` pass; prior print recorded (Doussinague 1944).
 - 20 Dec 2026: Doussinague 1944 sought online, not found; Terrateig pp. 631-632 snippets used for ll. 32-66; blind
   image check of 57 `sin` tokens (37 settled); revised reading 0.842, look-alikes 1.50%; still decoded, not read.
-- 20 Dec 2026 (claims review): `sif` at 45.20 made tentative (paraphrase only); re-measured 0.842 (1,111 words,
+- 20 Dec 2026 (claims review): `sif` at 45.20 made tentative (paraphrase only); re-measured 0.842 (1,111 of 1,320 words read,
   209 holes); HathiTrust searched in Chrome, Doussinague 1944 not held.

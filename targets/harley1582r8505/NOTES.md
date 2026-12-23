@@ -1,15 +1,15 @@
 # Duplessis-Mornay to Walsingham, May 1583: "L'Estat du Roy de Navarre et de son party en France" (ff. 263r-264r) and the end of his "Discours" (f. 264v) (BL Harley MS 1582 ff. 263-264; DECODE R8505)
 
-Status: read in part, open avenues (20 Dec 2026: ff. 264r-264v 630 of 663 cipher words, 0.950, measured; ff. 263r-263v not re-read)
+Status: read in part, open avenues (20 Dec 2026, headline figure set 23 Dec 2026: ff. 264r-264v about 590 of 663 cipher words, 0.89; 630 of 663, 0.950, with about 40 words whose look-alike sign only the 1824 print settles; ff. 263r-263v not re-read)
 
 **20 Dec 2026, ff. 264r-264v re-read against the print and the images.** Dudout's transcription was decoded and
 aligned clause by clause with the 1824 print (`print_reread/align.py`, `print_xlix.txt`, `print_xlviii.txt`); every
 place where decode and print part was looked at on DECODE R8010 P3/P4 at full resolution. 40 sign corrections
 (`print_reread/corrections_264.tsv`) and three key values (F = x, a new sign Gh = h, bx = c;
 `print_reread/key_print.json`), changed after the held-out test and so not covered by it. The new line-by-line
-reading is `print_reread/reading_264.md`: **630 of 663 cipher words read (0.950)**, 264r 252/259, 264v 378/404;
-before 533/666 (0.800). About 40 of the words counted read rest on the reader's first-choice shape, which the print
-confirms, without a re-look at the image in this pass; held as holes they give about 590/663 (0.89). ff. 263r-263v
+reading is `print_reread/reading_264.md`: **about 590 of 663 cipher words read (0.89)**; guided by the print 630 of 663 (0.950), 264r 252/259, 264v 378/404;
+before 533/666 (0.800). About 40 of the 630 rest on the reader's first-choice shape, which the print
+confirms, without a re-look at the image in this pass; since 23 Dec 2026 they are held as holes, and 590/663 is the figure used (review of PR #2838). ff. 263r-263v
 were not re-read, so the class stays read in part. Access: the archive.org download host answered 403 to the
 proxy; the stream view of the same item served the text. No source needed Claude in Chrome.
 
@@ -239,7 +239,7 @@ braces (his 96 probable words; a few braced words also carry a restored letter),
 ## Remaining gaps
 
 - ff. 263r-263v cipher clauses (169 cipher words, not counted) - blocker: workable; not re-read against the print: a word alignment of the b28 decode gives 28 of 83 (263r) and 30 of 86 (263v) words differing from the print before image work; the same pass as 264r-264v would let them be counted
-- about 40 words of ff. 264r-264v counted read on the first-choice shape, not re-examined on the image (mostly 264v 3.38-3.46) - blocker: workable; check them in close crops; held as holes the count is about 590/663 (0.89)
+- about 40 words of ff. 264r-264v read on the first-choice shape, not re-examined on the image (mostly 264v 3.38-3.46), held as holes in the count of about 590/663 (0.89) - blocker: workable; check them in close crops; with them the count is 630/663 (0.950)
 - unresolved and probable words of f. 264v (‹exices›, ‹pernumieuq›, ‹Beluevre›, ‹roa›, ‹parta›, ‹eu›, ‹deefie›, ‹aparende›, ‹tau›, ‹suoset›, ‹baones›, ‹simcomoder›, ‹ces›; {desseings}, {armee}, {quand}, {france}, {despende}, {les}) - blocker: workable; most sit in clauses the print omits or rewords (3.1-3.5, 3.24, 3.39-3.47); signs seen, the decode gives no word
 - the x-sign and the writer's slips (perple[x], au[x], ceu[x], eu[x], l'e[x]ecuteur; conseil[s], establi[s], desquel[s], [d]emeure, esloigne[r], [n]e, [d]issuada, [c]este, s[e]ul) - blocker: illegible; slips of the writer and signs lost in the gutter, seen on the image; the x look-alikes cannot be told from Pi or the ne bar at the image's resolution
 - doubtful names and words in the clear text of all four sides, marked [?…] - blocker: illegible; fine secretary hand at the photograph's resolution
@@ -291,5 +291,5 @@ With key.json unchanged, and after a blind check on the two last cipher lines of
 
 Daniel Bourdeau delegated these decisions to the session on 20 Dec 2026 and asked that no one be contacted.
 
-- The ~40 words on ff. 264r-264v that only the 1824 print confirms stay counted as the page states them (630 of 663, 95.0%, with the 0.89 floor shown), and the target stays "read in part, open avenues", not read, until those words are checked on the R8010 images.
+- The ~40 words on ff. 264r-264v that only the 1824 print confirms were first counted as read (630 of 663, 95.0%, with the 0.89 floor shown); since 23 Dec 2026 the headline is the count without them (about 590 of 663, 0.89), with 0.95 as the print-guided figure. The target stays "read in part, open avenues", not read, until those words are checked on the R8010 images.
 - Brice Dudout's re-transcription stays held in the DECODE queue until he agrees; no one is to be contacted about it from this project for now.

@@ -1,7 +1,7 @@
 # Johann von Alairt to Prince Johann Georg I of Anhalt-Dessau, Prague 1610-11: upside-down German, and an undeciphered slip of November 1611
 
 Status: in progress (the Nov 1611 slip read here by reflection, 45 words with 2 tentative, 0.956; the 18 May 1610
-letter read in part from its decipherment of the time, 338 words with 46 doubtful, 0.88; overall 335 of 383 words,
+letter read in part from its decipherment of the time, 338 words with 46 doubtful, 0.864; overall 335 of 383 words,
 0.875, measured 20 Dec 2026; six 1610 letters not yet transcribed).
 
 Catalogue no. 597. Checked image by image by Michael Brackx (@brackxm, issue #128, 27 Oct 2026), with Claude Code.
@@ -96,7 +96,7 @@ the salutation, the closing line, date and signature are not glossed. Numbers st
 not glossed (*2. Regiment zu fuss und 1500 zu Pferde*: the gloss leaves a gap where the cipher has 1500).
 Transcribed here from 3x crops: `texts/letter1610-05-18_gloss.txt` (gloss line for line, unglossed formulas read
 from the cipher). Measured with `v10_relabel.measure_text`: 338 words, 46 holes (Kurrent words not read with
-confidence, unread formula words), read share 0.88. No English translation yet.
+confidence, unread formula words), 292 of 338 read, read share 0.864. No English translation yet.
 
 Content: the Emperor's proposition sent a week before; the gutachten on it kept secret; troops raised against the
 Passau soldiery (two regiments of foot and 1500 horse; the Moravians one regiment); Georg Erasmus von Tschernembl,
@@ -185,5 +185,5 @@ disfavour upon him.*
   Slip measured on the read bar: 45 words, 2 tentative, 0.956. eqou tested against the writer's b/d rule: *oden* as
   written. Web search for print: nothing new.
 - 20 Dec 2026: server back; 1610 images fetched. 18 May 1610 gloss transcribed (texts/letter1610-05-18_gloss.txt,
-  338 words, 46 doubtful, 0.88) and checked against the cipher on three lines. Nr. 2 Bd. III-IV and Nr. 1 Bd. III
+  338 words, 46 doubtful, 0.864) and checked against the cipher on three lines. Nr. 2 Bd. III-IV and Nr. 1 Bd. III
   image 80: no cipher. Overall 335 of 383 words, 0.875.

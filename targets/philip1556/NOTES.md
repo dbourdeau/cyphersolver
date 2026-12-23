@@ -38,7 +38,7 @@ Differences from Lobo's text: the cipher has "parescido" (Lobo "paresçido"), "A
 Digits with dot or stroke positions: "8." dot right, ".8" dot left, "8̇" dot above, "4̣" dot below, "8̄" bar. Letter-like signs are named by shape (ot:, uy+, yo:, ꝛo, mh, ẋ, x., Ḋ, Ꝥ). Nomenclator codes are written as they appear.
 
 ## Images
-No images are included. PARES images (Archivos Estatales) are cited only. Luo's facsimile is in the open-access article. For the write-up (20 Dec 2026) one crop of Luo's facsimile, lines c04-c09, is on the page as `docs/philip1556_cipher.jpg`, credited to AGS Estado leg. 513 via Luo 2025 p. 113; the full images stay out of the repository.
+No images are included. PARES images (Archivos Estatales) are cited only. Luo's facsimile is in the open-access article. The page shows no image of the cipher: a crop of Luo's facsimile (p. 113) made for the write-up on 20 Dec 2026 was taken out on 23 Dec 2026, because the licence of the figure has not been checked.
 
 ## Maintainer review (9 Dec 2026, round 27: PR #1542)
 

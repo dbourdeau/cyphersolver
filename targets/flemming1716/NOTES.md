@@ -10,7 +10,8 @@ written before decoding (its order rests on local file times only): five clear t
 **one misses it, 0.849 against 0.85** (Loss to Wackerbarth, 5 Sept 1716), because 20 transcription disagreements were
 left as gaps (25 of the 32 doubtful groups of three passages were later settled on the image by a blind reading
 under a rule written first, 6 Dec 2026; the test figures were not re-scored). Over the eight readings, 769 of 983 cipher words were read strictly (0.782, the figure of 5-11 Dec 2026). **Key v2
-(19 Dec 2026, below) and 36 doubtful groups settled on the decode raise this to 776 of 885 cipher words (0.877)**, by
+(19 Dec 2026, below) and 36 doubtful groups settled on the decode raise this to 776 of 885 cipher words (0.877)** over the same eight; with the four Manteuffel papers of August
+1716 (03-0321, 03-0356, 03-0363, 03-0368: 288 of 375) **every counted reading together gives 1,064 of 1,260 (0.844)**, by
 `scripts/count.py` with the repository's measure (`research/reading_audit/v10_relabel.py`); the same measure on the
 readings as they stood before gives 555 of 769 (0.722), the difference from 0.782 being the word counts of the older
 measure. Every supplied or corrected letter, guessed word, unvalued code and doubtful group is still a hole. Key v2
