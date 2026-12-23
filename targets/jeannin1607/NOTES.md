@@ -1,6 +1,6 @@
 # Villeroy; Henri IV → Pierre Jeannin and fellow envoys, 1607, BnF Français 3516 — Villeroy / royal cipher
 
-Status: in progress (ff87v-88r, ff112v-116v still to transcribe and decipher with Lasry's 110-symbol key)
+Status: in progress (all pages now transcribed; ff. 87v-88r and 112v-116v added 22 Dec 2026 in `rest/`, one reader; a second blind reading is open)
 
 **24 Oct 2026, DECODE check** (Claude Opus 5.5): George Lasry's permission of 24 Oct 2026 covers his decryptions on DECODE. Searched the full DECODE record list (10,606 records, fetched 24 Oct 2026 with the project cookie) for this shelfmark (Français 3516 — Villeroy / royal cipher): no record, so DECODE holds no decryption of it; his full text exists only in his BnF cipher research report files. The excerpt state is kept.
 
@@ -93,7 +93,7 @@ Our look (15 Dec 2026, an AI agent for the maintainers, one reader, crops of row
 ## Remaining gaps
 
 - ff86r-87r, f112r: 10 unread groups, 3 doubtful words (1,099 of 1,145 elements identified) - blocker: no-key-material; interlinear plaintext only at ff86r-86v and 112r.
-- ff87v-88r, ff112v-116v: not transcribed or deciphered in his report (11 of 15 pages) - blocker: not-attempted; his 110-symbol key exists, so these pages can be transcribed and deciphered here.
+- ff87v-88r, ff112v-116v: transcribed and read on 22 Dec 2026 (see below); 11 words with letters supplied, 25 slips of the cipher clerk, 5 signs not read, 24 key values seen once - blocker: workable; a second blind reader is needed, and ff86r-87r, f112r have not been re-read with the longer key.
 
 ## Escalation
 
@@ -109,3 +109,12 @@ Our look (15 Dec 2026, an AI agent for the maintainers, one reader, crops of row
 A sign-by-sign collation of selected passages adds six corroborated values to Lasry’s chart. On f. 87r the cipher and contemporary gloss preserve a negative omitted by the 1656, 1819 and 1875 editions. On f. 116v the cipher gives *leurs navires* where the checked editions print *les navires*. The proposed value of barred 90 remains provisional. The sampled wording on f. 113r matches the 1875 text. Contemporary glosses are also visible beyond the leaves identified in the original report.
 
 See the [contribution note](CONTRIBUTION_NOTE.md), [cipher transcription](TRANSCRIPTION.txt), [French readings, alignments and English translations](PLAINTEXT.md), [key additions](key_additions.md), [source locations](SOURCES.md) and [Python verifier](verify.py). This evidence covers the listed passages and comparisons. The original report’s document-level coverage figures still refer to Lasry’s work.
+
+## Ff. 87v-88r and 112v-116v (22 Dec 2026)
+
+Brice Dudout, with a Claude agent (Claude Opus 5.6). The eleven pages left open are transcribed (5,184 signs) and read in [`rest/`](rest/REST.md). **The text was already known**: the period decipherment stands between the lines, and both letters are in print. New here: the signs, a longer key and the variants of this witness.
+
+- Test on f. 115r, kept out until the key was frozen: 0.928 agreement with the period gloss, best of 200 shuffled keys 0.290.
+- 1,855 cipher words, 1,793 given whole by the key (96.7 %). One reader, so not claimed as read.
+- 60 key entries beyond Lasry's chart and `key_additions.md`, 24 of them seen once. They include a cancel sign, a pair of signs around a cancelled passage, a second repeat sign and nulls.
+- Main variant: on f. 114r the cipher has *cinq cens mil livres* where the print has *quinze cent mille écus*; a darker hand made that correction on the gloss.

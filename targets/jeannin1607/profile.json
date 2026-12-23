@@ -11,24 +11,24 @@
       "year": 1607,
       "country": "France",
       "language": "French",
-      "cleartext_in_document": "unknown",
+      "cleartext_in_document": "interspersed",
       "plaintext": {
         "location": [
           "interlinear",
           "printed edition"
         ],
-        "source": "contemporary interlinear decipherment on the cipher pages (seen in our spot-check); printed in Jeannin, Négociations (1656; 1875), probably",
+        "source": "contemporary interlinear decipherment on the cipher pages, all of ff. 87v-88r and 112v-116v included; printed in Jeannin, Négociations (1656, 1819, 1875 editions; 1875 pp. 64-65 and 86-88 compared for these pages on the OCR text)",
         "partial": true
       },
       "length": {
-        "tokens": 1145,
+        "tokens": 6329,
         "unit": "symbols",
         "measured": false
       },
       "transcription": {
         "by": "mixed",
         "source": "George Lasry, with ChatGPT Astra 6 and Anthropic Opus 5.5, \"BnF cipher research\", 10 October 2026, sent to Daniel Bourdeau on 13 October 2026",
-        "notes": "Transcription by George Lasry (LLM-assisted); counts from his report: Transcribed passages: 1,145 elements, 1,099 identified. Not re-measured here."
+        "notes": "Transcription by George Lasry (LLM-assisted); counts from his report: Transcribed passages: 1,145 elements, 1,099 identified. Not re-measured here. Ff. 87v-88r and 112v-116v: 5,184 signs transcribed from the BnF images by a Claude agent (Claude Opus 5.6) for Brice Dudout, 22 Dec 2026 (rest/signs.txt); tokens above = 1,145 + 5,184."
       }
     }
   ],
@@ -37,28 +37,29 @@
       "nomenclator"
     ],
     "summary": "From Lasry's report: 110 symbols: 35 letter signs, 74 in nomenclature, 1 repetition sign.",
-    "symbol_kind": "unknown",
+    "symbol_kind": "digits and symbols",
     "distinct_symbols": 110,
     "diacritics": {
-      "used": "unknown"
+      "used": true,
+      "note": "an overbar or two dots above a number or letter select a word of the nomenclature; 21, 38, 68, 69, 75, 76, 77 and 84 have two values, one for each mark"
     },
     "homophones": {
-      "used": "unknown"
+      "used": true
     },
     "nomenclator": {
       "present": true,
       "entries": 74
     },
     "nulls": {
-      "present": "unknown"
+      "present": true
     },
     "key_order": "unknown",
-    "notes": "System fields filled only from the key summary in Lasry's report; the rest is not established here."
+    "notes": "System fields filled only from the key summary in Lasry's report; the rest is not established here. 22 Dec 2026 (rest/key.tsv): on ff. 87v-88r and 112v-116v 164 distinct signs occur; 60 are new against Lasry's chart and key_additions.md (53 values, 24 of them seen once, and 7 working signs: a cancel sign, a pair that opens and closes a cancelled passage, a second repeat sign, three nulls)."
   },
   "conditions": {
     "prior_solution": {
       "exists": "in print",
-      "where": "contemporary interlinear decipherment on the cipher pages (seen in our spot-check); printed in Jeannin, Négociations (1656; 1875), probably",
+      "where": "contemporary interlinear decipherment on the cipher pages, all of ff. 87v-88r and 112v-116v included; printed in Jeannin, Négociations (1656, 1819, 1875 editions; 1875 pp. 64-65 and 86-88 compared for these pages on the OCR text)",
       "found": "after reading"
     },
     "inputs": [
@@ -67,13 +68,14 @@
       "known plaintext"
     ],
     "attack": "known plaintext",
-    "human_role": "George Lasry ran the work with ChatGPT Astra 6 and Anthropic Opus 5.5; this repository only spot-checked one sample against the Gallica image",
+    "human_role": "George Lasry ran the work with ChatGPT Astra 6 and Anthropic Opus 5.5; this repository only spot-checked one sample against the Gallica image; ff. 87v-88r and 112v-116v: Brice Dudout directed a Claude agent (Claude Opus 5.6), 22 Dec 2026",
     "models": [
       "chatgpt-astra-6",
-      "claude-opus-5-5"
+      "claude-opus-5-5",
+      "claude-opus-5-6"
     ],
     "first_date": "2026-10-10",
-    "last_date": "2026-10-13"
+    "last_date": "2026-12-22"
   },
   "solution": [
     {
@@ -117,11 +119,29 @@
       ],
       "what": "Issue #2387: first six cipher rows and the start of row 7 of f. 86r compared with Lasry's System A chart and report; no key value changes. Proposals: row 3 light-hand gloss du Roy dangleterre fills the first question mark; row 7 ouuertement printed as ouu[e]rtement. Crops of rows 3 and 7 on the Gallica IIIF image (15 Dec 2026, one AI reader) show both glosses; the sign decomposition was not checked against the chart. Held as proposals; no file changed (issue #2387, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader)",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "transcription",
+      "what": "The eleven pages left open (ff. 87v-88r, 112v-116v) transcribed sign by sign: 5,184 signs, 5 not read (rest/signs.txt). The period decipherment stands between the lines, so the transcription is not blind to it.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "control",
+      "what": "F. 115r kept out while the key was completed from the glosses of the other ten pages; key and signs frozen by hash; one measure: agreement of the mechanical decode with the period gloss 0.928, best of 200 shuffled keys 0.290 (threshold 0.85 and best control + 0.30). rest/PREREG.md, rest/FREEZE.txt, rest/frozen/.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "reading",
+      "what": "Reading of the eleven pages checked letter by letter against the decode by script: 1,855 cipher words, 1,793 given whole by the key (0.967), 26 worded from the gloss, 11 with letters supplied, 25 slips of the cipher clerk. One reader. Already deciphered at the time and in print; differences from the 1875 text listed in rest/REST.md.",
+      "result": "partial"
     }
   ],
   "outcome": {
     "class": "read in part",
-    "key": "unknown",
+    "key": "partial",
     "method": "key recovered based on adjacent plaintext",
     "parts": [
       {
@@ -133,12 +153,14 @@
     ],
     "method_basis": "George Lasry's report PDF (24 Oct 2026, lasry/report/): ciphertext-only No; his key with the plaintext beside the cipher (key recovered based on adjacent plaintext).",
     "contribution": [
-      "none"
+      "transcription",
+      "key extended or corrected"
     ],
     "verification": [
-      "contemporary decipherment"
+      "contemporary decipherment",
+      "matched control"
     ],
-    "provenance": "contributed",
+    "provenance": "mixed",
     "credits": [
       {
         "who": "lasry",
@@ -153,11 +175,33 @@
         "note": "with Gemini (transcription) and OpenAI Codex (image check) as AI tools under his direction, all model work internal; he reports having reviewed the check: rows 1-7 of f. 86r compared with Lasry's System A chart; proposed du Roy dangleterre from the gloss on row 3 and ouu[e]rtement on row 7; no key values changed",
         "date": "2026-12-14",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/2387"
+      },
+      {
+        "who": "contemporary",
+        "role": "prior solution",
+        "note": "the interlinear decipherment of the time on ff. 87v-88r and 112v-116v; the new key values were taken from it",
+        "date": "1607"
+      },
+      {
+        "who": "dudout",
+        "role": "transcription",
+        "note": "ff. 87v-88r and 112v-116v: signs, reading and comparison with the 1875 print, with a Claude agent (Claude Opus 5.6). Text already deciphered at the time and in print: not a solution.",
+        "date": "2026-12-22"
+      },
+      {
+        "who": "dudout",
+        "role": "key corrected",
+        "note": "key extended: 60 entries new against Lasry's chart and EscalatorStudios' additions, 24 of them provisional (rest/key.tsv)",
+        "date": "2026-12-22"
       }
     ],
-    "notes": "Result by George Lasry, not by this project. Spot-check 13 Oct 2026 (batch B): confirmed. Only 2/15 pages deciphered (+2 in part). Interlinear on ff86 and 112. Jeannin negotiations 1607 printed (Negociations du president Jeannin, 1656) - likely in print.",
+    "notes": "Result by George Lasry, not by this project. Spot-check 13 Oct 2026 (batch B): confirmed. Only 2/15 pages deciphered (+2 in part). Interlinear on ff86 and 112. Jeannin negotiations 1607 printed (Negociations du president Jeannin, 1656) - likely in print. 22 Dec 2026: the eleven open pages added in rest/.",
     "first_break": false,
-    "key_file": ["lasry_p084_1.png", "key_additions.md"],
+    "key_file": [
+      "lasry_p084_1.png",
+      "key_additions.md",
+      "rest/key.tsv"
+    ],
     "texts": [
       {
         "doc": "jeannin1607",
@@ -176,11 +220,23 @@
           "date": "2026-10-24",
           "note": "George Lasry's report PDF (24 Oct 2026): full Readable text by folio (bold = deciphered), read against his excerpt, his summary and the key image; whole text 0.986, deciphered passages 0.968. Not re-deciphered here."
         }
+      },
+      {
+        "doc": "jeannin1607",
+        "label": "Ff. 87v-88r (end of Villeroy to Jeannin, 15 June 1607) and 112v-116v (Henri IV to Jeannin, Buzanval and Russy, 8 July 1607)",
+        "transcription": "rest/signs.txt",
+        "decryption": "rest/decryption.txt",
+        "reading": "rest/reading.txt",
+        "language": "fr",
+        "read_share": 0.967,
+        "state": "read in part",
+        "summary": "Villeroy asks what the States will do with the cautionary towns, Prince Maurice and their government if there is peace, and says that France will not go beyond 375,000 livres nor enter open war with Spain. Henri IV doubts that Spain will accept the terms, prefers a long truce to nothing, distrusts the king of England, will not carry the cost of the war alone, and proposes a defensive league with the States and a second, secret and offensive one.",
+        "note": "Already deciphered at the time and in print (1656, 1819, 1875). 1,855 cipher words: 1,793 given whole by the key, 26 worded from the gloss, 11 with letters supplied, 25 slips of the cipher clerk. One reader, no second blind reading, so the 95 % bar is not claimed. No translation yet. In reading.txt <a:b> = the sign gives a, the gloss has b; ~a:b~ = slip of the clerk."
       }
     ],
-    "fraction_read": 0.968,
+    "fraction_read": 0.967,
     "fraction_read_method": "measured",
-    "fraction_read_source": "24 Oct 2026, deciphered passages of George Lasry's full Readable text (lasry/report/readable.md, report PDF of 24 Oct 2026): 0.968; whole text 0.986 (v10_relabel.measure).",
+    "fraction_read_source": "22 Dec 2026: 394 words of George Lasry's deciphered passages at 0.968 (24 Oct 2026) and 1,855 words of ff. 87v-88r, 112v-116v at 0.967 (rest/check_reading.py).",
     "gaps": [
       {
         "item": "ff86r-87r, f112r: 10 unread groups, 3 doubtful words (1,099 of 1,145 elements identified)",
@@ -188,9 +244,9 @@
         "detail": "interlinear plaintext only at ff86r-86v and 112r"
       },
       {
-        "item": "ff87v-88r, ff112v-116v: not transcribed or deciphered in his report (11 of 15 pages)",
-        "blocker": "not-attempted",
-        "detail": "his 110-symbol key exists; to transcribe and decipher here"
+        "item": "ff. 87v-88r, 112v-116v: 11 words with letters supplied, 25 slips of the clerk, 5 signs not read, 24 key values seen once",
+        "blocker": "workable",
+        "detail": "needs a second blind reader; George Lasry's ff. 86r-87r and 112r have not been re-read with the longer key"
       }
     ]
   }
