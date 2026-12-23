@@ -99,7 +99,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "in print",
-   "where": "Partial: old interlinear decipherment on the leaf; extract of the first half in Chéruel, Lettres du cardinal Mazarin IV, no. CCXL, p. 591-592. No reading of the bare runs of f. 23 found. Key: S. Tomokiyo published a table of this cipher from the same volume (Cryptiana, mazarin.htm, 2021) and names f. 23 as using it, without a reading; DECODE R7893 has it as a linked key.",
+   "where": "Partial: old interlinear decipherment on the leaf; extract of the first half in Chéruel, Lettres du cardinal Mazarin IV, no. CCXL, p. 591-592. Chéruel, vol. V (table of analysed letters, 5 January 1652, about p. 740), lists a letter \"A l'abbé Fouquet\", dated Epernay, from Aff. étr., France, t. 887, f. 4. His summary matches this letter: someone at court for important business, a halt at Epernay to wait for the cannon, men wanted for the guards. He did not connect it with no. CCXL. That text was not seen. No print of the bare runs of f. 23 found. Key: S. Tomokiyo published a table of this cipher from the same volume (Cryptiana, mazarin.htm, 2021) and names f. 23 as using it, without a reading; DECODE R7893 has it as a linked key.",
    "found": "before attempt",
    "used": true
   },
@@ -193,11 +193,16 @@
     "doc": "fr23202-f23",
     "label": "Mazarin to the abbé Fouquet, Epernay, 5 January 1652 (BnF Français 23202, f. 23)",
     "transcription": "f23_bare_runs.tsv",
-    "decryption": "f23_reading.txt",
+    "decryption": "f23_bare_runs.tsv",
+    "reading": "f23_reading.txt",
+    "translation": "f23_translation.md",
     "language": "fr",
     "state": "read in part",
     "summary": "On his way back into France with troops, Mazarin waits two days at Epernay for his cannon. Most of the troops have marched so as to be at Méry-sur-Seine in two days, where he means to cross. He asks the abbé Fouquet for five or six trusted men for his guards.",
-    "read_share": 0.923
+    "read_share": 0.923,
+    "cipher_words": 52,
+    "holes": 4,
+    "reading_review": {"grade": "A", "by": "PR review of #3141 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Whole sentences in good French; the words read from the bare runs fit the clear text on both sides. f. 23v was opened (Gallica, canvas 41) and its bare runs agree with the transcription."}
    }
   ],
   "key_file": "key.tsv",

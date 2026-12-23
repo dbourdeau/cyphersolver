@@ -1,6 +1,6 @@
 # trevino1878: Gen. Gerónimo Treviño, Monterrey, to the Minister of War, 10 June 1878: part-cipher telegram on Naranjo and the lack of money (catalogue 11481) [decoded, not read; no held-out test, key proposed, not validated]
 
-**State: decoded, not read; no held-out test, key proposed, not validated.** There is no reading_review. 38 of 38 cipher words sure (100%), 0 probable, 0 open. There is **no held-out test**. No person has checked the images or the reading.
+**State: decoded, not read; no held-out test, key proposed, not validated.** There is no reading_review. 36 of 38 cipher words come from the key without a slip (94.7%); counting the two words with one wrong number, as the table does, gives 38 of 38. There is **no held-out test**. No person has checked the images or the reading.
 
 ## The documents
 

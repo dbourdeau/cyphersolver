@@ -20,6 +20,22 @@ The second reader is the same model as the first (Claude Opus 5.6), working from
 - The clear text does not name the review or its director. Letters of 1921 in a [Colegio de México file](https://repositorio.colmex.mx/downloads/nv9354614?locale=es) discuss aid through Otálora to the writer José María Vargas Vila and his *Némesis*. That is a likely identification, not a proven one.
 - The key alphabet begins FABULI..., with later letters VEROS; the word or phrase behind it is not known.
 
+## Transcription doubts
+- `H` in KLHXM - read: H, typed over another letter; checked: image, enlarged view, decode
+- `D` in *ca[m]ino* - read: D; the sense wants B; checked: image, decode
+
+## Remaining gaps
+- *uno* in *cada uno* - blocker: illegible; the letter is typed over another
+- *camino* - blocker: no-key-material; the cable gives *caaino* and no draft is known
+
+## Escalation
+- [x] siblings - the square comes from the cable of 26 July (f. 18); it does not read catalogue 11831
+- [x] clear-pages - the worksheet on f. 18 gives clear text, key word and cipher
+- [x] known-keys - the square of f. 18 with the new key word LUCIR
+- [x] print - see Prior work
+- [x] key-rebuild - all 26 letters of the square are placed
+- [x] retry - second reading, 161 of 161 letters the same
+
 ## Prior work
 None found on 22 December 2026; sources in `profile.json`. No claim of priority. MI-8 papers of 1916 mention a "Clave Relaciones" (`research/nara_triage_e`); they were not seen.
 

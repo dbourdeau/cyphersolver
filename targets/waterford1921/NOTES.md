@@ -14,8 +14,10 @@ and its letter of 10 Feb 1921 (same file, PDF pp. 5-6) says a message sent earli
 brigade the figure and letter ciphers then in use. Not in this repository by its cipher groups (22 Dec 2026). The second
 message on the same page (7.5 P.M. 5/2/21, "TROOPS. MULLINAHONE.") is message W2 in Andrew Beling's
 `targets/oxfords1921/work/transcription.txt`, and `targets/aerial1921/work/wsolve.py` is headed "Tools for the
-Waterford test (14 Dec 2026)": Andrew Beling seems to have tested this page before us. No result of that test is
-published that we found. If he has one, it has priority. Mahon and Gillogly, *Decoding the IRA* (2008), deal with the
+Waterford test (14 Dec 2026)". Andrew Beling answered on pull request 3131 (22 Dec 2026): that test, from a separate
+transcription, had ORANGEROOT in the same layout as its best dictionary result, with a matching text; it fell short of
+the test's pass mark, was filed as a miss and was not published. Beling gives the credit for the key to Brice Dudout.
+The one difference is the second letter of group 8 ("?" there, O here). Mahon and Gillogly, *Decoding the IRA* (2008), deal with the
 I.R.A.'s own transposition ciphers of the later 1920s (from reviews and the publisher's description; the book itself
 was not seen).
 
@@ -23,7 +25,7 @@ Catalogues, 22 Dec 2026:
 
 - **HCPortal** (ai.hcportal.eu/register, JSON export, searched as text for the archive, the places and our target names): only `gowna1920` from the Collins Papers, nothing on this telegram.
 - **Cryptiana** (its main index page, and one web search): no entry on Ireland, the I.R.A. or the R.I.C. Other pages of the site were not opened.
-- **DECODE: inconclusive.** One automated request to the RecordsView page with "Irish" as search term came back unfiltered (the first 20 of 10,106 records), so nothing was in fact searched. A search in a browser is still to be done.
+- **DECODE: nothing.** In the review of pull request 3131 (22 Dec 2026) the RecordsList keyword search was run for Waterford, Ireland, Irish, Dublin and Collins: no record of this telegram.
 
 ## Document
 
@@ -87,5 +89,5 @@ Two other ciphers in the same run gave nothing: Mallow (IE-MA-CP-05-02-08 p. 12)
 
 - [x] siblings: the Mullinahone message on the same page (Beling's W2) was not rerun here; Mallow, Limerick, Nenagh were run under the same plan.
 - [x] known-keys: the 14 police keywords of the period (PORTSAID, PERSIAN GULF, CUMBERLAND, SICAMORE, PASTURE, INTERVAL, MICHAEL, REMOVAL and others) were in the list; none is this key.
-- [ ] DECODE: search by browser, not done (above).
+- [x] DECODE: keyword search, nothing (above).
 - [ ] human reader: wanted.

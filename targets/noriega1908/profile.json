@@ -157,7 +157,6 @@
    "transcription",
    "key recovered"
   ],
-  "first_break": true,
   "fraction_read": 0.893,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
@@ -188,7 +187,8 @@
   "gaps": [
    {
     "item": "3 words carry a slip or a letter restored by sense (in braces in the readings)",
-    "blocker": "workable"
+    "blocker": "no-key-material",
+    "detail": "the figures on the form do not give the letter; the sender's draft is not in the file"
    }
   ],
   "texts": [
@@ -203,10 +203,17 @@
     "state": "read in part",
     "read_share": 0.895,
     "cipher_words": 19,
-    "holes": 0,
+    "holes": 2,
     "cipher_markup": "⟦⟧",
     "summary": "A municipal head leaves with 25 men to look for tracks; he came the night before from Palomas by Boca Grande.",
-    "note": "Second transcription blind, by the same model. No reading_review: it is for the reviewer."
+    "note": "Second transcription blind, by the same model.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3204 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Plain Spanish military report; 17 of 19 cipher words come from the key as written."
+    }
    },
    {
     "doc": "no2",
@@ -219,10 +226,17 @@
     "state": "read in part",
     "read_share": 0.889,
     "cipher_words": 9,
-    "holes": 0,
+    "holes": 1,
     "cipher_markup": "⟦⟧",
     "summary": "He leaves for Corralitos with 27 lean horses that cannot march.",
-    "note": "Second transcription blind, by the same model. No reading_review: it is for the reviewer."
+    "note": "Second transcription blind, by the same model.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3204 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Two plain sentences, decoded with the key fixed on the other telegram; 8 of 9 words from the key as written."
+    }
    }
   ],
   "key_file": "key.tsv",

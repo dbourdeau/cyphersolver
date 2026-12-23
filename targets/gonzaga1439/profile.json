@@ -60,10 +60,10 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "unknown",
-   "found": "not found",
+   "exists": "online",
+   "found": "after reading",
    "used": false,
-   "where": "Catalogue 2946 vetting (15 Nov 2026: DECODE, Tomokiyo, Lasry GL.htm, MAP inventory, web); web search 18 Dec 2026: no edition or study. Jacob Houtrouw's failed attempt (issue #542, Nov 2026) known."
+   "where": "Jonathan Shobrook, working paper, Zenodo, 21 Nov 2026, doi 10.5281/zenodo.24426552: about four fifths of c. 215 read (reported in PR #2612, 17 Dec 2026). Not found by the catalogue vetting (15 Nov 2026) or the web search of 18 Dec 2026. Jacob Houtrouw's failed attempt (issue #542, Nov 2026) known."
   },
   "inputs": [
    "images",
@@ -350,6 +350,24 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "note": "interlinear decipherment of the sibling letter MAP XI 691-693 (31 Dec 1439), from which the key was rebuilt"
+   },
+   {
+    "who": "shobrook",
+    "role": "prior solution",
+    "note": "earlier partial decipherment of c. 215 from the same glossed letter, Zenodo, 21 Nov 2026; not used here",
+    "source": "https://doi.org/10.5281/zenodo.24426552"
+   },
+   {
+    "who": "benhammersley",
+    "role": "pointer",
+    "note": "reported the earlier decipherment (PR #2612)",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2612"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "note": "compared the earlier key with an independent key from the glosses, 42 aligned cipher words (PR #2612)",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2612"
    }
   ]
  }

@@ -192,7 +192,7 @@
   }
  ],
  "outcome": {
-  "class": "not read",
+  "class": "read",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Key from drafts of the same volume that carry their clear text on the sheet; tested once on another such draft (image 301).",
   "key": "partial",
@@ -252,10 +252,11 @@
   "fraction_read": 0.964,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "Sure words: 17 of 18 in 298 and 10 of 10 in 306, 27 of 28; our own count, no reading_review.",
+  "fraction_read_source": "Sure words: 17 of 18 in 298 and 10 of 10 in 306, 27 of 28; the contributor's count.",
   "texts": [
    {
     "doc": "298",
+    "reading_review": {"grade": "A", "by": "PR review of #3090 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the German as sentences against the decryption and the English: three connected sentences, 17 of 18 words sure. Every cell used is met in a sibling piece with its clear text. Image not opened in this review."},
     "label": "16 July 1870: report in person, hand over to Rudhart",
     "transcription": "transcription.txt",
     "decryption": "texts/decryption_298.txt",
@@ -263,12 +264,15 @@
     "translation": "texts/translation_298.md",
     "language": "de",
     "summary": "The minister tells the envoy to use his leave to give explanations in Munich, to hand over business to Rudhart and to bring the more important papers. 17 of 18 words sure, 'geben' probable.",
-    "state": "decoded, not read",
+    "state": "read",
+    "read_share": 0.944,
+    "floor_used": true,
     "cipher_words": 18,
     "holes": 1
    },
    {
     "doc": "306",
+    "reading_review": {"grade": "A", "by": "PR review of #3090 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the German as a sentence against the decryption and the English: connected, 10 of 10 words sure. Every cell used is met in a sibling piece with its clear text. Image not opened in this review."},
     "label": "18 July 1870: travel money for military men",
     "transcription": "transcription.txt",
     "decryption": "texts/decryption_306.txt",
@@ -276,11 +280,13 @@
     "translation": "texts/translation_306.md",
     "language": "de",
     "summary": "The travel money requested for military men is granted, on condition that exact lists of names are kept. 10 of 10 words sure.",
-    "state": "decoded, not read",
+    "state": "read",
+    "read_share": 1.0,
+    "floor_used": true,
     "cipher_words": 10,
     "holes": 0
    }
   ],
-  "notes": "Decoded, not read: no reading_review. That 298 is a recall under cover of leave is an interpretation, not in the text."
+  "notes": "Both texts are under 40 words and are counted as read under the short-text floor. That 298 is a recall under cover of leave is an interpretation, not in the text."
  }
 }

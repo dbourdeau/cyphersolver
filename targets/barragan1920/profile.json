@@ -156,7 +156,6 @@
    "transcription",
    "key recovered"
   ],
-  "first_break": true,
   "fraction_read": 0.806,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
@@ -180,14 +179,21 @@
    {
     "who": "dudout",
     "role": "solution",
-    "note": "Transcription, key, test and readings, made with a Claude agent (Opus 5.6).",
+    "note": "Transcription, key, test and readings, made with a Claude agent (Opus 5.6). Independent of issue #3179.",
+    "date": "2026-12-22"
+   },
+   {
+    "who": "johansson",
+    "role": "solution",
+    "note": "Independent transcription, key and reading, issue #3179 (posted before PR #3209); 372 of 372 groups and all 54 key values used agree.",
     "date": "2026-12-22"
    }
   ],
   "gaps": [
    {
     "item": "14 words carry a slip or a letter restored by sense (in braces in the readings)",
-    "blocker": "workable"
+    "blocker": "no-key-material",
+    "detail": "the figures on the form do not give the letter; the sender's draft is not in the file"
    }
   ],
   "texts": [
@@ -202,10 +208,17 @@
     "state": "read in part",
     "read_share": 0.797,
     "cipher_words": 64,
-    "holes": 0,
+    "holes": 13,
     "cipher_markup": "⟦⟧",
     "summary": "Barragán reports that Obregón has fled to Guerrero, where Colonel Alfredo Martínez, General Cipriano Jaimes and a corps of General Rómulo Figueroa are thought to be on his side.",
-    "note": "Second transcription blind, by the same model. No reading_review: it is for the reviewer."
+    "note": "Second transcription blind, by the same model.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3209 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Connected Spanish with names that fit April 1920; 51 of 64 words from the key as written, the others need one letter each or little more."
+    }
    },
    {
     "doc": "t2",
@@ -218,10 +231,17 @@
     "state": "read in part",
     "read_share": 0.875,
     "cipher_words": 8,
-    "holes": 0,
+    "holes": 1,
     "cipher_markup": "⟦⟧",
     "summary": "Maycotte is asked to take the necessary measures.",
-    "note": "Second transcription blind, by the same model. No reading_review: it is for the reviewer."
+    "note": "Second transcription blind, by the same model.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3209 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Plain closing request, decoded with the key fixed on the other forms; 7 of 8 words from the key as written."
+    }
    }
   ],
   "key_file": "key.tsv",

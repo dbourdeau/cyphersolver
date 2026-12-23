@@ -153,5 +153,5 @@ beforehand. The control (`marks68.py`) gives 0.633 of the letters in Spanish wor
 
 **After review of PR #3029 (22 Dec 2026).** The protocol and its hash are now in `protocol_marks/` (dating by local file
 times only, committed after the measure; one departure, 95 = ru and 30 = ju, stated in the reading file). 13 + v-mark is
-not always ze: on f. 130 L07 and L21 it is don ("a donde V.E.", "ira donde V.E."; Daniel Bourdeau), and the image does
+not always ze: on f. 130 L07 and L21 it is don ("a donde V.E.", "ira donde V.E."; review of PR #3029), and the image does
 not separate the two signs reliably. 77 occurs once in no. 68 (l. 17), not twice: the sign once read 77 in l. 14 is II.

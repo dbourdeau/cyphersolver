@@ -38,5 +38,21 @@ The minister's draft answer on p. 24, in clear, orders that the force about to l
 - Two groups of the first telegram are single figures, 4 and 6. The word is left as a hole.
 - The initial of the sender is read J. on p. 24; p. 25 is less clear.
 
+## Transcription doubts
+- `4`, `6` (t1) - read: single figures; checked: image, decode
+- the words in braces in the readings: *lista*, *verificado* - read: as on the form; checked: image, decode
+
+## Remaining gaps
+- lista (t1), verificado (t2) - blocker: no-key-material; the figures on the form do not give the letter; the sender's draft is not in the file
+- one word of t1, groups 42 4 6 31 57 - blocker: no-key-material; two groups are single figures on the form
+
+## Escalation
+- [x] siblings - the key was compared with the keys of the other Mexican folders named under Prior work; none is the same
+- [x] clear-pages - the minister's draft answer on p. 24 agrees with the reading
+- [x] known-keys - same comparison; no key fits
+- [x] print - see Prior work
+- [x] key-rebuild - the table is regular and complete
+- [x] retry - a second blind transcription by the same model
+
 ## Prior work
 None found on 22 Dec 2026: catalogue 11487 (its check of 21 Dec found no DECODE record and nothing in the Cryptiana pages unsolved.htm and GL.htm), targets/, open pull requests with their files, issues, HCPortal cryptogram names, three web searches, and the text of Roberto Narváez, 'Sobre algunos sistemas criptográficos mexicanos de principios del siglo XX' (Documenta & Instrumenta 2015), searched for the names. The key was compared with those of the other Mexican folders in open pull requests: #3112 (sapien1908), #3084 (ballesteros1908), #3105 (diezgutierrez1878), #3107 (escobedo1876), #3116 (corona1871), #3082 (canales1878) and #3059 (mierteran1879). No key is the same. Not checked: DECODE and Cryptiana live, Narváez's articles in Historia Mexicana (the site excludes our crawler) and his book of 2019. No claim of priority.

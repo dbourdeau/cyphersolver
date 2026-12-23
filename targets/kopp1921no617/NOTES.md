@@ -97,9 +97,9 @@ shows that the system at this length gives a ciphertext-only attack no repeats t
 ## Remaining gaps
 
 - All 135 groups: no value known - blocker: no-key-material; the key text or table named MARS is not in the file or in print as far as searched.
-- Other messages in the MARS key - blocker: not searched; only PDF pp. 89-100 of part 1 were looked at. Parts 1-6 of
+- Other messages in the MARS key - blocker: workable; only PDF pp. 89-100 of part 1 were looked at. Parts 1-6 of
   I.301.8.660 and the NARA M316 reels may hold more, including traffic under the earlier MARS key that "new" implies.
-- The REBUS and Aralov sheets of the same shape (catalogue 6521, 6286, 6355) - blocker: not transcribed; whether they share the layout (38 lines, five variants) is untested.
+- The REBUS and Aralov sheets of the same shape (catalogue 6521, 6286, 6355) - blocker: workable; the sheets are not transcribed, and whether they share the layout (38 lines, five variants) is untested.
 - The four out-of-shape groups - blocker: too-short; one message cannot show whether they are indicators, numbers or errors.
 
 ## Escalation

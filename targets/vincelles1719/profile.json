@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "target": "vincelles1719",
- "title": "Dubois and Vincelles 1719: the abbé Dubois (Paris) and the chevalier de Vincelles (Naples), July-October 1719 (Bibliothèque municipale de Dijon, Ms 717): key rebuilt from the recipient's gloss, unglossed passages read in part, Vincelles's own cipher tables",
+ "title": "Dubois and Vincelles 1719: the abbé Dubois (Paris) and the chevalier de Vincelles (Naples), July-October 1719 (Bibliothèque municipale de Dijon, Ms 717): key rebuilt from the recipient's gloss, unglossed passages decoded, not read, Vincelles's own cipher tables",
  "documents": [
   {
    "id": "1719-08-08",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Bibliothèque municipale de Dijon, Ms 717, ff. 215v-218r",
    "date": "8 August 1719",
    "year": 1719,
@@ -265,7 +265,7 @@
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "not read",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
   "key_evidence": "The key taken from the glossed letter of 15 August predicts the glossed part of the letter of 8 August (character agreement 0.982 on 109 covered groups, best shuffled key 0.232).",
@@ -345,7 +345,7 @@
     "reading": "1719-08-08_reading.md",
     "translation": "1719-08-08_translation.md",
     "language": "fr",
-    "state": "read in part",
+    "state": "decoded, not read",
     "summary": "Dubois to Vincelles: consent to the preference given to Sicily over Sardinia, without proposing it first (glossed). Unglossed: the state of affairs in Sicily; the postscript asks Vincelles to be careful in what he says of the action of [?Francavilla].",
     "cipher_words": 410,
     "holes": 192,

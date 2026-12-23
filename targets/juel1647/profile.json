@@ -140,7 +140,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "Fryxell, Handlingar rörande Sverges historia 1 (1836) prints a Swedish abstract of this register without the cipher passages; DECODE, Tomokiyo and Lasry have nothing (catalogue vetting 11 Nov 2026); a web search of 12 Nov 2026 found nothing on these passages. Brice Dudout's PR #410 (vibejuel1651) publishes Vibe's old cipher and notes that p. 115 is in it, without reading it.",
+   "where": "Fryxell, Handlingar rörande Sverges historia 1 (1836) prints a Swedish abstract of this register without the cipher passages (its entries of November 1647 to the chancellor, p. 86, give the same news as p. 6: discontent with Wrangel, the wish to send Torstenson out again, and his condition of becoming Marshal of the Realm); DECODE, Tomokiyo and Lasry have nothing (catalogue vetting 11 Nov 2026); a web search of 12 Nov 2026 found nothing on these passages. Brice Dudout's PR #410 (vibejuel1651) publishes Vibe's old cipher and notes that p. 115 is in it, without reading it.",
    "found": "not found",
    "used": false
   },
@@ -380,7 +380,10 @@
     "note": "Three cipher words (general, urangel = Wrangel, torstenson), all without repair, and four codes from the key's list: 86 and 208 certain, 66 and 60 probable (the figures could be the letters bb and bo) and counted as holes. decryption_hsehested_vibeold.txt is the failed trial of 12 Nov 2026.",
     "reading": "reading_hsehested.md",
     "translation": "translation_hsehested.md",
-    "read_share": 0.714
+    "read_share": 0.714,
+    "cipher_words": 7,
+    "holes": 2,
+    "reading_review": {"grade": "B", "by": "PR review of #3063 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Three name words (general, Wrangel, Torstenson) and two codes are sure and fit the clear Danish around them; the sentence makes sense. Codes 66 and 60 are probable and count as holes. The image was not opened in this review (the archive server did not answer)."}
    }
   ],
   "key_file": [

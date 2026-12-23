@@ -1399,6 +1399,7 @@
         "decryption": "p301/decryption_1682-12-06.txt",
         "reading": "p301/reading_1682-12-06.md",
         "translation": "p301/translation_1682-12-06.md",
+        "reading_review": {"grade": "B", "by": "PR review of #3189 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the German as sentences against the decryption and the English. Image 302 right construes without a gap (Zierowski's letter: no ambassador, so as not to alarm the French and Brandenburg). The four pages at the binding construe with many marked holes, most of them filled from the clerk's line. Counts replayed: 307 of 373. About twelve of the 25 lines of image 302 right compared with the Riksarkivet scan; no difference found."},
         "language": "de",
         "state": "read in part",
         "summary": "The first half of the despatch. The Imperial resident Zierowski presses for a secret alliance of the Emperor, Sweden and Poland. In a letter of 24 November from Lemberg, which Dörffler copies, he wants no Swedish ambassador sent, because it would alarm the French and Brandenburg: conclude in secret first, solemnities later. Dörffler believes the many reports of such an alliance are spread on purpose from the court and from Danzig, and names two of the King's closest ministers as having exaggerated the Swedish war preparations against Moscow.",
@@ -1723,6 +1724,7 @@
         "decryption": "p327/decryption_1683-03-05.txt",
         "reading": "p327/reading_1683-03-05.md",
         "translation": "p327/translation_1683-03-05.md",
+        "reading_review": {"grade": "B", "by": "PR review of #3189 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the German as sentences against the decryption and the English: it construes (the Königsberg mail, the Treasurer's letter in cipher, the Brandenburgers' complaint), with holes marked at the binding. Counts replayed: 193 of 224. All ten lines of image 327 left compared with the Riksarkivet scan; no difference found."},
         "language": "de",
         "state": "read in part",
         "summary": "How the affair of the burned cipher began. The King had the Königsberg mail searched and found a letter to France by the Crown Treasurer Morstin, mostly in cipher; the Treasurer read it aloud until he came to the cipher, then said he could not go on and would send home for the key. The last page has the answer given to the Brandenburg ambassador, the Brandenburgers' complaint about the searching of their mail, and the Voivode of Posen as head of their faction.",
@@ -1934,6 +1936,16 @@
         "item": "[p301] five words that do not read as written (ambassadus, sclussen, reli, woden, sarnowki)",
         "blocker": "no-key-material",
         "detail": "the readers agree on the digits; a letter is missing or, in Regi, another syllable stands; the clerk's line has the words"
+      },
+      {
+        "item": "[p327] 20 words at the binding of images 326 left and 327 left, whose numbers are cut or hidden",
+        "blocker": "needs-physical-access",
+        "detail": "the clerk's line has most of the words; the digits need a flatter scan or the volume itself"
+      },
+      {
+        "item": "[p327] seven other words (six that the digits do not give, and zwischen on a doubtful digit in the fold), and four words with one digit changed (interesse, selbst, Umbgang, Wissenschafft)",
+        "blocker": "no-key-material",
+        "detail": "the readers agree on the digits; listed in p327/README.md"
       }
     ]
   }

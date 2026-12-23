@@ -10,7 +10,7 @@ CAW-WBH, Division II NDWP, I.301.8.646, [part 2, PDF p. 6](https://web.archive.o
 
 ## Key
 
-Two-letter syllables stand for single Russian letters. [pairs.txt](pairs.txt) holds the eight runs where syllables and red letters are equal in number: 59 syllables, 25 of them different ([key.tsv](key.tsv), `python3 targets/station22no3/replay.py`). Nine rest on a single use. Two more conflict, one use each way: *ta* (щ, ш) and *we* (н, х).
+Two-letter syllables stand for single Russian letters. [pairs.txt](pairs.txt) holds the seven runs where syllables and red letters are equal in number: 59 syllables, 25 of them different ([key.tsv](key.tsv), `python3 targets/station22no3/replay.py`). Nine rest on a single use. Two more conflict, one use each way: *ta* (щ, ш) and *we* (н, х).
 
 The runs contain *дополучить*, *врид начрадио*, *один шесть* and *военком Петрухин*. Runs of unequal length were left out rather than forced.
 

@@ -1,6 +1,6 @@
 # garciaguerra1871: G. García, Zacatecas, and Gen. Donato Guerra, Durango, to the Minister of War, March and June 1871: two telegrams in one simple substitution (catalogue 11477) [decoded, not read; held-out test failed, key proposed, not validated]
 
-**State: decoded, not read; held-out test failed, key proposed, not validated.** There is no reading_review. 31 of 33 cipher words sure (94%), 2 probable, 0 open. The held-out test **did not meet** its criterion (0.514; best of 200 shuffled keys 0.432). No person has checked the images or the reading.
+**State: decoded, not read; held-out test failed, key proposed, not validated.** There is no reading_review. 29 of 33 cipher words come from the key without a slip (88%); counting words with one wrong number, as the table does, gives 31 of 33, 2 probable. The held-out test **did not meet** its criterion (0.514; best of 200 shuffled keys 0.432). No person has checked the images or the reading.
 
 ## The documents
 

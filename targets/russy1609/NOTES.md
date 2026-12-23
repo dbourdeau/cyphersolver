@@ -41,7 +41,7 @@ Signs and single digits for letters, with several signs for the common letters; 
 - The agent that transcribed the cipher could see the gloss on the same image. A second agent read the gloss without the table or the transcription. The tests are therefore not fully blind. A few codes on views 91-93 had also been looked at on 7 Dec 2026, without entering the table.
 - Most errors come from number codes absent from the table; the spelled words come out. The five and sixteen values learned from the test pages were added to `key.tsv` afterwards and marked; no score was computed again.
 - All four views are used up for testing.
-- To replay: `python3 -I -B measure.py TABLE.tsv held_cipher.txt held_gloss.txt` in `test1/` or `test2/`. The protocols (`PREREG.md`, `PREREG-2.md`) are in French, as frozen; the points above are their content.
+- To replay: `python3 -I -X utf8 -B measure.py TABLE.tsv held_cipher.txt held_gloss.txt` in `test1/` or `test2/` (without `-X utf8` a Windows console misreads the signs and test 1 gives 0.799). The protocols (`PREREG.md`, `PREREG-2.md`) are in French, as frozen; the points above are their content.
 
 ## Other keys
 

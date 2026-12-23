@@ -198,11 +198,11 @@
     "detail": "Values from one word each."
    }
   ],
-  "notes": "Test failed. Key proposed, not validated. Decoded, not read: no reading_review. Our count: 31 of 33 cipher words sure (words with one wrong number are counted sure and listed), 2 probable, 0 open.",
-  "fraction_read": 0.939,
+  "notes": "Test failed. Key proposed, not validated. Decoded, not read: no reading_review. Our count: 29 of 33 cipher words without a slip (31 of 33 when words with one wrong number are counted), 2 probable, 0 open.",
+  "fraction_read": 0.879,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "Sure words graded by a second, blind reader (Claude agent): 31 of 33.",
+  "fraction_read_source": "Strict count of the PR review: words that the key gives with no wrong number, 29 of 33 (García 24 of 27, Guerra 5 of 6).",
   "key_file": "key.tsv",
   "texts": [
    {
@@ -212,7 +212,7 @@
     "decryption": "texts/decryption_9288-20.txt",
     "reading": "texts/reading_9288-20.md",
     "language": "es",
-    "summary": "Order disturbed at Huanusco; García de la Cadena and Lozada are expected to rise in Jalisco and Zacatecas; cavalry needed. 25 of 27 words sure, 2 probable.",
+    "summary": "Order disturbed at Huanusco; García de la Cadena and Lozada are expected to rise in Jalisco and Zacatecas; cavalry needed. 24 of 27 words without a slip.",
     "translation": "texts/translation_9288-20.md",
     "state": "decoded, not read"
    },
@@ -223,7 +223,7 @@
     "decryption": "texts/decryption_10846-27.txt",
     "reading": "texts/reading_10846-27.md",
     "language": "es",
-    "summary": "The Eleventh (a battalion) has risen; the eastern part of the State of Sinaloa is in insurrection. 6 of 6 cipher words sure.",
+    "summary": "The Eleventh (a battalion) has risen; the eastern part of the State of Sinaloa is in insurrection. 5 of 6 cipher words without a slip.",
     "translation": "texts/translation_10846-27.md",
     "state": "decoded, not read"
    }

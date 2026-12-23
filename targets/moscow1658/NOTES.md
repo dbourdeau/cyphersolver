@@ -12,7 +12,7 @@ The letter mixes Danish in clear, numbers of two to four figures, lowercase ciph
 
 ## What is new
 
-The marks in the left margin, "d." or "cl. d." and "b." or "cl. b.", say which of two alphabets a line uses. With that, 36 of the 45 lowercase words transcribed decode exactly; 7 more need one letter corrected or supplied, and 2 stay unread ([key.tsv](key.tsv), [words.tsv](words.tsv), `python3 targets/moscow1658/replay.py`).
+The marks in the left margin, "d." or "cl. d." and "b." or "cl. b.", say which of two alphabets a line uses. With that, 36 of the 45 lowercase words transcribed decode with no letter changed (one of them, *louentklou*, is not an identified word); 7 more need one letter corrected or supplied, and 2 stay unread ([key.tsv](key.tsv), [words.tsv](words.tsv), `python3 targets/moscow1658/replay.py`).
 
 The most useful result is the names of the Swedish envoys: *Gustaf Bielke*, *Philip Crusstern*, *Alexander von Essen*. *Philip*, *Crusstern*, *von* and *Essen* decode exactly. The other three each have one wrong letter: *gustak*, *mielke*, *alehander*. The embassy itself is known to historians (see Prior work), so this places the names in the letter; it is not a discovery about the embassy.
 

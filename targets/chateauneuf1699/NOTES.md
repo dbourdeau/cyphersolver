@@ -18,7 +18,20 @@ copies of the 1691-92 despatches; this volume is that series.
 
 ## The two intercepted letters of June 1693, same code (added 22 Dec 2026)
 
-Status of this part: decoded, not read. **Held-out page (scan 0248), key frozen beforehand: 63 of 100 cipher words sure (63.0 %).**
+**Two readings.** Brice Dudout read these letters here first (PR #3091, this section and `na11691/`). Andrew Beling read them
+separately and published later the same day (PR #3238, `beling/`): 3 June 279 of 318 cipher words (87.7%), read in part; 15 June 224 of
+232 (96.6%), read. The counted texts are those of `beling/`. The transcriptions agree in 1,377 of 1,378 groups (15 June, after
+185 98: 60 here, 6 in `beling/`). Of 173 values in both keys, 167 are the same. The other six: 93 *uan* here, *esper* there
+(from a letter of 1690; it gives *esperances*); 148 *tenir*, *rendre* (from the print of 1886); 253 *es*, *fu* (from a letter of 1690); 159, 193 (*et*, *est*) and 199 differ
+little.
+
+**Correction.** 405, 406 and 407 are not mute: they cancel the group before them (`beling/NOTES.md`). The period glosses of 1699 in
+`na11691/glosses_166PO-A-6.md` (f. 148v) show it twice: 56 118 59 99 59? 405 is glossed *trouvé* (59 cancelled), and 18 405 108 53 stands
+for *ris* (18 cancelled). So 18 = *sou*, taken from that gloss, is doubtful.
+
+The rest of this section is the first reading, as written.
+
+Status of the first reading: decoded, not read. **Held-out page (scan 0248), key frozen beforehand: 63 of 100 cipher words sure (63.0 %).**
 Files in `na11691/`. The 1699 document above (catalogue 7127) is unchanged. They are filed here, not in a folder of their own,
 because the code is the same: one key, one folder.
 
@@ -77,7 +90,8 @@ name that letter 1 gives in cipher.
 record list: none of the 68 records found by "Constantinople" is a Châteauneuf letter or dated 1693; "Andrinople", "Adrianople" and
 "Heemskerck" return nothing; "Chateauneuf" returns BL Add MS 61574 (The Hague, 1717-18). Record pages were not opened one by one. Not
 seen: La Courneuve, Correspondance politique, Turquie, 133CP/24 (January 1692 to March 1694), where a deciphered original may be; the
-printed Heinsius correspondence. An earlier reading cannot be excluded.
+printed Heinsius correspondence. An earlier reading cannot be excluded. Found by Andrew Beling: the code of 1690 on Cryptiana
+(Tomokiyo 2015, Walker 2026), and an extract of the letter of 15 June printed by Hurmuzaki in 1886 from the decipherment of the time.
 
 **Credits.** Youngwoo Yoon (issue #1743): the 1699 alignment, the starting key. Centre des Archives diplomatiques de Nantes,
 166PO/A/6: the period glosses. Nationaal Archief: the photographs.

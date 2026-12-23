@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "seggerde1540",
- "title": "Joachim von Seggerde and Balthasar von Stechau to Duke Heinrich the Younger of Brunswick, 15 July 1540: 19 cipher passages read in part with the archival key on f. 4 (HStAM 3 Nr. 774, ff. 22-27; catalogue 11646)",
+ "title": "Joachim von Seggerde and Balthasar von Stechau to Duke Heinrich the Younger of Brunswick, 15 July 1540: 19 cipher passages decoded with the archival key on f. 4 (HStAM 3 Nr. 774, ff. 22-27; catalogue 11646)",
  "documents": [
   {
    "id": "hstam3-774-f22",
@@ -62,7 +62,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "Archival key sheet f. 4 and reading f. 3 of the sister letter (April 1540); marginal name glosses on f. 25r of this letter. No printed text of the July letter found.",
+   "where": "Archival key sheet f. 4 and reading f. 3 of the sister letter (April 1540); marginal name glosses on f. 25r of this letter. No printed text of the July letter found. Küch, Politisches Archiv I (1904), pp. 485-486, no. 774, summarises the July 1540 papers in a few lines (Bremen arming against Balthasar von Esens, Brunswick hostile, reports and news); it prints no text and mentions no decipherment of the July letter. The text of Lenz, Briefwechsel I-III, was searched for both writers: nothing on this letter.",
    "found": "before attempt",
    "used": true
   },
@@ -126,7 +126,7 @@
    "key confirms",
    "historical consistency"
   ],
-  "notes": "Short text: labelled read in part under the light rule (shuffled keys + blind second reader). The freeze was time-stamped, not pushed, before the measure.",
+  "notes": "Short text, decoded, not read; checked with shuffled keys and a blind second reader. The freeze was time-stamped, not pushed, before the measure.",
   "gaps": [
    {
     "item": "R19 'bost'",
@@ -175,7 +175,7 @@
     "language": "de",
     "state": "decoded, not read",
     "cipher_words": 60,
-    "holes": 1,
+    "holes": 11,
     "reading": "reading.txt",
     "translation": "translation.md"
    }

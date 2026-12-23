@@ -78,7 +78,7 @@
   "tools": [
    "Python (frozen/cle/mesure.py, decode_first.py)",
    "macOS web2 word list (/usr/share/dict/words)",
-   "second-test-frozen/mesure_v2.py with lexique-epoque.txt"
+   "second-test-frozen/mesure_v2.py with lexique-epoque.txt (kept as lexique-epoque.txt.gz)"
   ],
   "models": [
    "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout (transcription, key, measure, write-up)",
@@ -231,8 +231,6 @@
     "reading": "reading.md",
     "language": "en",
     "state": "decoded, not read",
-    "cipher_words": 1050,
-    "holes": 18,
     "summary": "Unvalidated: a merchant's letter about proceedings brought by Edinburgh merchants over pipes of oil, the witnesses and documents needed against them, the sale of fish, a sermon before the King, ships stayed in Zealand with money aboard, and the exchange rate.",
     "note": "Both tests of 22 December failed (0.7465 and 0.839; bar 0.85). Rendering in modern English by a model, without the images; no person has checked it; no reading_review."
    }

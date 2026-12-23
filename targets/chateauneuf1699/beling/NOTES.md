@@ -56,7 +56,7 @@ We noticed in the 1693 letters that the group before them is always in the way, 
 - **1690:** all 11 places read well without the group before the sign (`control/cancel_1690.tsv`). Four of them are fixed by print, because the drafts of these letters were published: *porter diligemment des* [406] *à Andrinople* is "porter diligemment à Andrinople" in the draft.
 - **1693:** 20 of 21 places (`control/cancel_1693.tsv`). The exception is *mois* on 3 June, 106 26 405 54, where the *i* is needed. We count that word as a hole.
 - **Chance:** an independent checker struck out the group at 1,000 random places. The text stayed good at about 9% of them.
-- **1699:** the lines of `chateauneuf1699` in the repository (f. 148v, and the quotations from f. 139) have no number above 347, so they cannot test the rule. If more of CADN 166PO/A/6 is transcribed, 405 to 407 are the first thing to look at there.
+- **1699:** the period glosses that Brice Dudout copied from f. 148v (`../na11691/glosses_166PO-A-6.md`) have the sign twice, and both fit (found at the review of 22 Dec 2026): 56 118 59 99 59? 405 is glossed *trouvé*, with the last 59 cancelled, and 18 405 108 53 stands for *ris*, with 18 cancelled. If more of CADN 166PO/A/6 is transcribed, 405 to 407 are the first thing to look at there.
 
 The rule also explains why "Transylvanie" (388) seemed to stand after "au contraire" on 15 June. It would mend the published plain text of 1690 in two places, "Lors" before "je ne suis pas moins content" and the filled-in words before "un traité".
 

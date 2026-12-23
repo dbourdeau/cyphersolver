@@ -131,7 +131,6 @@
    "transcription",
    "key recovered"
   ],
-  "first_break": true,
   "fraction_read": 0.938,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
@@ -142,6 +141,12 @@
   "provenance": "contributed",
   "credits": [
    {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 11828: file, page and description.",
+    "date": "2026-12-21"
+   },
+   {
     "who": "dudout",
     "role": "solution",
     "note": "square rebuilt from the worksheet of f. 18, key word LUCIR, reading of the cable",
@@ -151,11 +156,11 @@
   "gaps": [
    {
     "item": "*uno* in 'cada uno': cipher letter H typed over another letter (group KLHXM)",
-    "blocker": "workable"
+    "blocker": "illegible"
    },
    {
     "item": "last word: the cable gives 'caaino', repaired to 'camino'",
-    "blocker": "workable"
+    "blocker": "no-key-material"
    }
   ],
   "texts": [
@@ -173,7 +178,14 @@
     "holes": 2,
     "cipher_markup": "⟦⟧",
     "summary": "The consul answers Obregón's question: the review will first appear on 20 August; the aid is 5,000 pesetas and a thousand copies a month for a year.",
-    "note": "Second reader is the same model. No protocol before the first reading. No reading_review yet: it is for the reviewer."
+    "note": "Second reader is the same model. No protocol before the first reading.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3175 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Clear Spanish answer to Obregon's question; 30 of 32 words sure."
+    }
    }
   ],
   "key_file": "key.tsv",

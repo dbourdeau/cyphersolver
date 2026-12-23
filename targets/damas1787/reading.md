@@ -18,7 +18,7 @@ La Guadeloupe a des moyens d’une longue résistance ; sa garnison [et] celle d
 
 ## State of the reading
 
-First published decipherment, to our knowledge. Count of 22 Dec 2026 under the rule of 19 Nov 2026 (README Conventions: only sure words count as read): cipher part (463 numbers, 302 words), 287 sure (95.03%), 3 probable {x}, 8 restored from the sense [x], 4 unresolved ‹…› (‹269›, ‹464›, ‹686›, ‹190›): exactly on the 95% bar (287), with no margin. Tabago (831, twice) is now attested by two cipher/clear pairs of the time; before: 285 sure (94.4%). The three numbers 208 = j'ai, 762 = tant and 493 = chacun now come from cipher/clear pairs of the time (key.tsv), so J’ai (2 words), tant and chacune are sure; before: 281 sure, 5 probable, 12 restored.
+First published decipherment, to our knowledge. Count of 22 Dec 2026 under the rule of 19 Nov 2026 (README Conventions: only sure words count as read): cipher part (463 numbers; 298 cipher words, the four words *du 4 août 1786*, in clear inside the cipher, being left out by the rule of 16 Nov 2026), 283 sure (94.97%), 3 probable {x}, 8 restored from the sense [x], 4 unresolved ‹…› (‹269›, ‹464›, ‹686›, ‹190›): one word short of the 95% bar (284), read in part. Tabago (831, twice) is now attested by two cipher/clear pairs of the time; before: 281 of 298 (94.3%; given then as 285 of 302, with the four clear words). The three numbers 208 = j'ai, 762 = tant and 493 = chacun now come from cipher/clear pairs of the time (key.tsv), so J’ai (2 words), tant and chacune are sure; before: 281 sure, 5 probable, 12 restored.
 
 ## Justifications
 

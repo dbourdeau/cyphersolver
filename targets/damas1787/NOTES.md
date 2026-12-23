@@ -1,6 +1,6 @@
 # Damas 1787: the governor of the Windward Islands to the minister of the Navy, Martinique, 2 Nov 1787
 
-Status: read in part, on the 95% bar since 22 Dec 2026, class left to the maintainer (Brice Dudout; sure words only: 287 of 302 cipher words = 95.03%; 3 probable, 8 restored, 4 unresolved. Was 285 = 94.4% on 3 Dec 2026. Was 281 sure / 286 with probables = 94.7% on 5 Nov 2026; three numbers now come from cipher/clear pairs of the time, see "Three values from pairs of the time").
+Status: read in part, one word short of the 95% bar (Brice Dudout; recount of the maintainers, 22 Dec 2026, sure words only: 283 of 298 cipher words = 94.97%, the four clear words inside the cipher left out; 3 probable, 8 restored, 4 unresolved. Was given as 285 of 302 = 94.4% on 3 Dec 2026, with the clear words. Was 281 sure / 286 with probables = 94.7% on 5 Nov 2026; three numbers now come from cipher/clear pairs of the time, see "Three values from pairs of the time").
 
 Contributed by Brice Dudout (Europe chiffrée), 28 Oct 2026. Not in the catalogue. Published write-up:
 https://bdudout.github.io/europe-chiffree/en/documents.html#damas-1787
@@ -24,7 +24,7 @@ K6 frozen, then tested on a held-out letter of the same cipher (Bouillé no. 415
 
 ## Reading
 
-First published decipherment, to our knowledge. Count of 22 Dec 2026 under the rule of 19 Nov 2026 (README Conventions: only sure words count as read): cipher part (463 numbers, 302 words), 287 sure (95.03%), 3 probable {x}, 8 restored from the sense [x], 4 unresolved ‹…› (‹269›, ‹464›, ‹686›, ‹190›): exactly on the 95% bar (287), with no margin. Tabago (831, twice) is now attested by two cipher/clear pairs of the time; before: 285 sure (94.4%). The three numbers 208 = j'ai, 762 = tant and 493 = chacun now come from cipher/clear pairs of the time (key.tsv), so J’ai (2 words), tant and chacune are sure; before: 281 sure, 5 probable, 12 restored.
+First published decipherment, to our knowledge. Count of 22 Dec 2026 under the rule of 19 Nov 2026 (README Conventions: only sure words count as read): cipher part (463 numbers; 298 cipher words, the four words *du 4 août 1786*, in clear inside the cipher, being left out by the rule of 16 Nov 2026), 283 sure (94.97%), 3 probable {x}, 8 restored from the sense [x], 4 unresolved ‹…› (‹269›, ‹464›, ‹686›, ‹190›): one word short of the 95% bar (284), read in part. Tabago (831, twice) is now attested by two cipher/clear pairs of the time; before: 281 of 298 (94.3%; given then as 285 of 302, with the four clear words). The three numbers 208 = j'ai, 762 = tant and 493 = chacun now come from cipher/clear pairs of the time (key.tsv), so J’ai (2 words), tant and chacune are sure; before: 281 sure, 5 probable, 12 restored.
 
 Files: `transcription.txt`, `decryption.txt`, `reading.md`, `translation.md`, `key.tsv`.
 
@@ -96,7 +96,7 @@ numbers, one the French. The first read 831 in both pairs and at both places in 
 l. 10 and l. 17 of the page's cipher); all 51 of its groups on Damas's leaves agree with `transcription.txt`. The second read
 "Tabago" at both aligned places. Model readings, not a person's.
 
-Count: 285 -> **287 of 302 = 95.03%**, the smallest number that reaches 95%. One word lost puts it under the bar.
+Count: two words more. The total of 302 included the four words *du 4 août 1786*, which are in clear inside the cipher; only cipher words count (README Conventions, 16 Nov 2026). So 281 -> **283 of 298 = 94.97%**, one word short of the bar (284). Contributor's figure: 287 of 302 = 95.03%.
 
 Not counted, for a later check:
 - *{entièrement}* (226.788.17.245): the first pair of f. 97 has `226.788.361.380` = "entiers de terre", so 788 is *iers*

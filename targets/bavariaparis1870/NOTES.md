@@ -1,6 +1,6 @@
 # Bavarian legation in Paris, July 1870: two-figure code with a sliding table (BayHStA, Gesandtschaft Paris 1534)
 
-Status: **decoded, not read (no reading_review yet)**; no write-up. Two telegrams without a clear text in the volume, images 298
+Status: **read** (27 of 28 words sure; short-text floor). Two telegrams without a clear text in the volume, images 298
 and 306, are decoded with a key rebuilt from drafts of the same volume that carry their clear text.
 
 Decoded by a model (Claude Opus 5.6, second reader Claude Sonnet). No person has checked the figures, the key or the texts.

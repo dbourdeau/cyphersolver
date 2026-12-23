@@ -8,7 +8,7 @@ Biblioteca nazionale centrale di Firenze, Autografi Palatini IV/77, 2 leaves, 4 
 **Corrections to lead 1559.** The letter is signed "Giob. Gondi" and the library's own metadata names Giovanni Battista Gondi (1589-1664) as sender and Leopoldo de' Medici as addressee, not Cosimo Minerbetti and an unnamed recipient. It has four pages, not one leaf.
 
 ## System (`key.tsv`)
-Contiguous figures, several letters to a value: 3 a, 4 u/v, 5 o, 6 e, 7 i, 8 d, 9 p/q, 1 f/g, 10 b/c, 30 l/r, 40 n/s, 50 m/h, 60 t. An accent doubles the letter; a bar marks a word (4 et, 5 che, 7 non, 8 per); 80 is con; numbers from 209 to 288 are words, names and pauses. A figure followed by 0 is one unit, so the cutting is not ambiguous. The gloss can run up to a line ahead of or behind the cipher.
+Contiguous figures, several letters to a value: 3 a, 4 u/v, 5 o, 6 e, 7 i, 8 d, 9 p (key.tsv), 1 f/g, 10 b/c, 30 l/r, 40 n/s, 50 m/h, 60 t. An accent doubles the letter; a bar marks a word (4 et, 5 che, 7 non, 8 per); 80 is con; numbers from 209 to 288 are words, names and pauses. A figure followed by 0 is one unit, so the cutting is not ambiguous. The gloss can run up to a line ahead of or behind the cipher.
 
 ## Test
 `frozen/` is the set as run (protocol in French). Key fixed on 1r-1v, then compared once with the gloss of 2r-2v (542 cipher units): agreement 0.880, best of 200 permuted keys 0.557, mean 0.212 (thresholds 0.85 and best control + 0.30). `python3 mesure.py`, run in that folder, gives the same figures. Hashed locally with no outside time stamp, and the pages had been seen at full-page size before: not a held-out test under PR #1014.

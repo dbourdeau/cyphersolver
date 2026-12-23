@@ -159,11 +159,11 @@
     "detail": "An empty cell of the table; probably a slip for 29 = i."
    }
   ],
-  "notes": "Decoded, not read: no reading_review. Our count: 36 of 37 cipher words sure (words with one wrong number are counted sure and listed), 0 probable, 1 open.",
-  "fraction_read": 0.973,
+  "notes": "Decoded, not read: no reading_review. Our count: 29 of 36 cipher words without a slip (36 of 37 when words with one wrong number are counted), 0 probable, 1 open.",
+  "fraction_read": 0.806,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "Sure words graded by a second, blind reader (Claude agent): 36 of 37.",
+  "fraction_read_source": "Strict count of the PR review: words that the key gives with no wrong number, 29 of 36.",
   "key_file": "key.tsv",
   "texts": [
    {
@@ -173,7 +173,7 @@
     "decryption": "texts/decryption_9920-66.txt",
     "reading": "texts/reading_9920-66.md",
     "language": "es",
-    "summary": "Pedro Martínez, the Palacios and Amador attack the small garrison of Catorce; more cavalry may be needed. 36 of 37 cipher words sure.",
+    "summary": "Pedro Martínez, the Palacios and Amador attack the small garrison of Catorce; more cavalry may be needed. 29 of 36 cipher words without a slip.",
     "translation": "texts/translation_9920-66.md",
     "state": "decoded, not read"
    }

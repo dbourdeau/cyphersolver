@@ -300,7 +300,14 @@
     "read_share": 0.87,
     "summary": "The envoys informed the Turks 'in fitting colours' of the murder of Major Sinclair; the French ambassador at the army forbade his suite to mention it; the Turks' resentment turns on the Russian negotiator Cangioni and Colonel Brown; Swedish mistrust is being stirred at the Porte; Bonneval keeps quiet; Johan Otter has gone from Isfahan to Basra for the French East India Company; postscript: the full powers have arrived and are being deciphered.",
     "cipher_words": 469,
-    "holes": 61
+    "holes": 61,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3003 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Read reading_R0003590_nov1739.md as Swedish against translation_R0003590_nov1739.md: the despatch runs in sentences (the murder of Sinclair, the French ambassador, the Reis Effendi, Otter). Graded B: brackets for unmarked vowels and 11 unread code names stand in many sentences. decode_swedish.py --check reproduces the decryption. Images not reopened in this review."
+    }
    },
    {
     "doc": "R0003590-dec1739",
@@ -314,7 +321,14 @@
     "read_share": 0.928,
     "summary": "The envoys attack the French ambassador, who mediated the newly ratified peace while acting as plenipotentiary for one side, refute his excuses, hint at the negotiator Cangioni's empty purse, and criticise the frontier and the title 'imperatrice di tutta la parte del nord'.",
     "cipher_words": 629,
-    "holes": 45
+    "holes": 45,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3003 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Read reading_R0003590_dec1739.md as Swedish against translation_R0003590_dec1739.md: continuous argument against the French ambassador, in sentences, with scattered gaps. Graded B because the spelling is raw and the images were not reopened. decode_swedish.py --check reproduces the decryption."
+    }
    }
   ],
   "gaps": [

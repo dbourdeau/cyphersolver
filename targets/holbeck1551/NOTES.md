@@ -11,7 +11,8 @@ Files are in `second-test-frozen/` (protocol in French). Page 3 was already spen
 - **Before page 3:** protocol (`PROTOCOLE.md`), then key, lexicon, measure and the reading of pages 1-2 hashed
   (`GEL-AVANT-P3.sha256`). The key is the November key, unchanged. The lexicon is new: period English (the notes of
   the run name Ascham 1570 and Machyn 1550-63) plus the system word list; the exact input files and their editions
-  were not recorded, only the resulting list of normalised forms (`lexique-epoque.txt`).
+  were not recorded, only the resulting list of 240,785 normalised forms. It is kept compressed: run `gunzip -k lexique-epoque.txt.gz` in
+  `second-test-frozen/` to get the hashed file `lexique-epoque.txt` (SHA-256 d8c52714...1879ab) before a replay.
 - **M** (`MESURE-M.txt`): page 3, pass 1: **0.7465**, best of 200 shuffled keys 0.5023, mean 0.185. Fail (under 0.85,
   and +0.244 under the required +0.30). Development pages with the same lexicon: 0.861 and 0.879.
 - **L** (`MESURE-L.txt`, `accord.py`, `lecteurs/`): two model readers without images, one on each transcription pass,

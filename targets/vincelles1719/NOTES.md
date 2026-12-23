@@ -1,6 +1,6 @@
-# vincelles1719: abbé Dubois and the chevalier de Vincelles, Paris and Naples, 1719 (Bibliothèque municipale de Dijon, Ms 717): key rebuilt from the recipient's gloss, unglossed passages read in part
+# vincelles1719: abbé Dubois and the chevalier de Vincelles, Paris and Naples, 1719 (Bibliothèque municipale de Dijon, Ms 717): key rebuilt from the recipient's gloss, unglossed passages decoded, not read
 
-Status: read in part. The letter of 15 August 1719 is glossed throughout by its recipient and the letter of 8 August in part: their content is an existing decipherment. The key rebuilt from the gloss was applied to the passages with no gloss: 290 of 605 words (47.9%) are sure for both readers. Next step: other glossed letters of the volume, or the plain drafts and originals at the Archives diplomatiques.
+Status: decoded, not read. The letter of 15 August 1719 is glossed throughout by its recipient and the letter of 8 August in part: their content is an existing decipherment. The key rebuilt from the gloss was applied to the passages with no gloss: 290 of 605 words (47.9%) are sure for both readers. Next step: other glossed letters of the volume, or the plain drafts and originals at the Archives diplomatiques.
 
 Contributed by Brice Dudout (L'Europe chiffrée), with Claude Opus 5.6 agents.
 
@@ -49,7 +49,7 @@ Files and hashes are in `verification/` (protocols in French). The hashes were t
 | 1 July, f. 29v | 78/80 | 23/69 (33.3%) |
 | 4-5 Oct, f. 111r | 64/65 | 14/39 (35.9%) |
 
-The letter of 8 August is read in part (218 of 410 unglossed words, 53.2%), which is under the 60% per document that the "open avenues" tier asks for. The letter of 15 August is marked "decoded, not read" only because its text is the recipient's decipherment, not ours (precedent `baluze1709`). The other three unglossed pieces decode but do not build sentences: "decoded, not read". So the transcription holds at the level of groups, but the reading is far below the 95% bar. The rule is strict on form: 16 words were refused only because the key's value and the word differ in spelling or because the cut mark applies (prise / prie, ser-roit / seroit). They stay holes. Words are counted as the larger of the two readers' word counts; where groups do not map to words this is an estimate.
+The letter of 8 August is decoded, not read (218 of 410 unglossed words, 53.2%, under the 60% per document that a partial reading needs). The letter of 15 August is marked "decoded, not read" only because its text is the recipient's decipherment, not ours (precedent `baluze1709`). The other three unglossed pieces decode but do not build sentences: "decoded, not read". So the transcription holds at the level of groups, but the reading is far below the 95% bar. The rule is strict on form: 16 words were refused only because the key's value and the word differ in spelling or because the cut mark applies (prise / prie, ser-roit / seroit). They stay holes. Words are counted as the larger of the two readers' word counts; where groups do not map to words this is an estimate.
 
 ## The second system: Vincelles's own cipher tables (`vincelles_tables/`)
 

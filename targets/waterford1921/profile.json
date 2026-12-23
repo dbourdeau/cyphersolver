@@ -57,8 +57,8 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "unknown",
-   "where": "No reading in the file (G.H.Q.: \"Neither of above will work.\"). Andrew Beling's aerial1921/work/wsolve.py is headed \"Tools for the Waterford test (14 Dec 2026)\"; no result of it found. Not in this repository by cipher groups (22 Dec 2026). HCPortal and the Cryptiana index: nothing; DECODE: inconclusive, not effectively searched (22 Dec 2026).",
+   "exists": "unpublished",
+   "where": "No reading in the file (G.H.Q.: \"Neither of above will work.\"). Andrew Beling's aerial1921/work/wsolve.py is headed \"Tools for the Waterford test (14 Dec 2026)\"; that test had ORANGEROOT in the same layout as its best dictionary result, was filed as a miss and not published (Andrew Beling, comment on pull request 3131, 22 Dec 2026). Not in this repository by cipher groups (22 Dec 2026). HCPortal and the Cryptiana index: nothing; DECODE: keyword search for Waterford, Ireland, Irish, Dublin and Collins, nothing (22 Dec 2026).",
    "found": "not found",
    "used": false
   },
@@ -115,9 +115,9 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.43,
+  "fraction_read": 0.357,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Blind word split (reading.md): 6 of 14 words read (managers with a slip, and, no, members, or, ranks); 8 holes. By positions 28 of 100.",
+  "fraction_read_source": "Blind word split (reading.md): 5 of 14 words sure (and, no, members, or, ranks); managers has a slip and counts as a hole: 9 holes. By positions 28 of 100.",
   "verification": [
    "matched control"
   ],
@@ -180,13 +180,13 @@
     "language": "en",
     "state": "decoded, not read",
     "cipher_words": 14,
-    "holes": 8,
-    "read_share": 0.43,
+    "holes": 9,
+    "read_share": 0.357,
     "summary": "Seems to ask for lists of persons (managers, members, ranks, details); not read.",
     "note": "Word count from a blind AI reader's split of the decode; the lead agent's fuller restitution in NOTES.md is a hypothesis and is not counted."
    }
   ],
   "key_file": "key.tsv",
-  "provenance": "project"
+  "provenance": "contributed"
  }
 }

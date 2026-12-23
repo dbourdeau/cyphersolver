@@ -25,6 +25,20 @@ The plan and the key were hashed before the held-out part was decoded. Details i
 ## Transcription
 The first transcription is by agp1p7 (PR #2588, 182 numbers). A second agent of the same model as the solver then read the scans without key or first reading and found 183. The two differ in seven places; six of the second reader's versions mend a word (*indiscrecion*, *nuestros*, *ser diplomáticas*, *fiestas*, *mes*). The seventh is the 21 or 29 in *por*. The published transcription is the second one.
 
+## Transcription doubts
+- `29` with a small `24` above it (L14, *por*) - read: 29; checked: image, decode
+
+## Remaining gaps
+- parada, este, por - blocker: no-key-material; the figures on the form do not give the letter; the sender's draft is not in the file
+
+## Escalation
+- [x] siblings - targets/escontria1902 tried its own key here on 21 December, without result
+- [n/a] clear-pages - the document is two pages, both in cipher
+- [x] known-keys - the escontria1902 key does not fit
+- [x] print - see Prior work
+- [x] key-rebuild - the table is regular and complete
+- [x] retry - a second transcription made without the key or the first reading
+
 ## Limits
 - 30 of 33 cipher words need nothing supplied (91 %). That is under 95 %, so the class is `read in part`, although the whole text makes sense.
 - The test was run on agp1p7's transcription, before the second reading.

@@ -36,7 +36,7 @@ men who serve; [...] at the least it seems nothing else but that <tor> is being 
 | group | value | basis |
 |---|---|---|
 | 13 + v-mark | ze | f. 130 "para 64 13v" = clerk "para haser" (f. 131v); no. 68: haze(r) 4x, hazemos, dize 2x |
-| 13 + v-mark | don | f. 130 L07 "13 x 13v 11 28" = clerk "a conde V.E." and L21 "99 13v 11 28" = clerk "ra con de V.E.": "a donde V.E.", "ira donde V.E." (pointed out by Daniel Bourdeau in review of PR #3029); not used in the reading of no. 68 |
+| 13 + v-mark | don | f. 130 L07 "13 x 13v 11 28" = clerk "a conde V.E." and L21 "99 13v 11 28" = clerk "ra con de V.E.": "a donde V.E.", "ira donde V.E." (pointed out in the review of PR #3029); not used in the reading of no. 68 |
 | 12 + v-mark | zi | f. 130 "73. 82 12v r" = clerk "servicio", "41 53 12v r" = clerk "negocio"; no. 68: desauzia, dezian |
 | 67 | qui (keyM: quo) | f. 130 "65° 67 p 99" = clerk "xales guoera" (quales quiera), "11 x 67" = clerk "de aqui"; no. 68: Idiaquez (spelled -quiz) |
 | +N, &N | r or l inserted | f. 130 +98° tres, +11 dre in "podre"; f. 143 pli; no. 68: tregua, presente, amedrente, ingleses, platico |

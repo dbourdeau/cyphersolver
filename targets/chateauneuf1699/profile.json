@@ -128,7 +128,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "the period decipherment written on f. 148v itself, displaced above cipher lines 3-4; for the letters of June 1693 none found (133CP/24 not seen)",
+   "where": "the period decipherment written on f. 148v itself, displaced above cipher lines 3-4; for the letters of June 1693, an extract of 15 June printed by Hurmuzaki in 1886 from the decipherment of the office (118 of its 232 cipher words); 133CP/24 not seen",
    "found": "before attempt",
    "used": true
   },
@@ -240,17 +240,17 @@
    "transcription",
    "key extended or corrected"
   ],
-  "fraction_read": 0.944,
+  "fraction_read": 0.915,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading.md: 18 cipher words in the 38 groups; 17 read; 1 hole (de, 20[2], cut at the binding); read under the short-text floor. This figure covers the 1699 passage only; for the 1693 letters see parts and notes.",
+  "fraction_read_source": "520 of 568 cipher words. 1699 passage (reading.md): 17 of 18, one hole (de, 20[2], cut at the binding), read under the short-text floor. 3 June 1693: 279 of 318; 15 June 1693: 224 of 232 (beling/counts.tsv, decode.py --check).",
   "verification": [
    "contemporary decipherment",
    "key confirms",
    "matched control"
   ],
   "provenance": "mixed",
-  "notes": "1699 passage (7127), read: Status in progress: the transcription and the place of the gloss are the contributor's (AI-assisted) and were not compared with the scan here (host refused by this session's network proxy). Letters of June 1693, decoded, not read: held-out scan 0248, 63 of 100 cipher words sure with the frozen key; both letters after the measurement, 451 sure of 612, marks set by one model reader; local freeze only; no person has checked them.",
+  "notes": "1699 passage (7127), read: Status in progress: the transcription and the place of the gloss are the contributor's (AI-assisted) and were not compared with the scan here (host refused by this session's network proxy). Letters of June 1693: first reading by Brice Dudout (PR #3091: held-out scan 0248, 63 of 100 cipher words sure with the frozen key; both letters, 451 sure of 612); second, separate reading by Andrew Beling (PR #3238: 503 of 550 by the key). The two transcriptions agree in all but one of 1,378 groups. 405, 406 and 407 cancel the group before them. No person has checked them.",
   "gaps": [
    {
     "item": "the transcription and the position of the gloss against the scan (f. 148v, ff. 139r-v)",
@@ -308,14 +308,36 @@
     "who": "dudout",
     "role": "solution",
     "date": "2026-12-22",
-    "note": "transcription, key extension and tests by Claude agents run by Brice Dudout; decoded, not read",
+    "note": "transcription, key extension and tests by Claude agents run by Brice Dudout; first reading here (PR #3091), with a frozen key and a held-out page",
     "covers": "the letters of June 1693"
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2026-12-22",
+    "note": "Andrew Beling, with AI agents: second, separate reading (PR #3238), 503 of 550 words; the signs 405-407 that cancel the group before them; full texts and translations",
+    "covers": "the letters of June 1693"
+   },
+   {
+    "who": "tomokiyo",
+    "role": "key or decipherment used",
+    "date": "2026-12-22",
+    "note": "Cryptiana: values of the code of 1690 (2015), and the letters of 1690 completed there by Daniel Glenn Walker (2026)",
+    "covers": "the letters of June 1693"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1693",
+    "note": "the King's office deciphered the originals; an extract of 15 June was printed from it by Hurmuzaki in 1886",
+    "covers": "the letter of 15 June 1693, in part"
    }
   ],
   "key_file": [
    "alignment.tsv",
    "na11691/frozen/cle-2.tsv",
-   "na11691/key_after_measurement.tsv"
+   "na11691/key_after_measurement.tsv",
+   "beling/key.tsv"
   ],
   "texts": [
    {
@@ -347,33 +369,53 @@
     "doc": "na11691-1693-06-03",
     "label": "NA 1.01.02 inv. 11691, 3 June 1693",
     "transcription": [
-     "na11691/groups_1693-06-03.txt"
+     "beling/ct/june3.txt"
     ],
     "decryption": [
-     "na11691/decryption_1693-06-03.txt"
+     "beling/decryption/june3.txt"
     ],
-    "reading": "na11691/reading_1693-06-03.md",
-    "translation": "na11691/reading_1693-06-03.md",
-    "summary": "Châteauneuf reports pressing the Kaimakam over the long stay of the English and Dutch ambassadors, whose presence could suggest better peace proposals than those made, and speaks of a death that would delay the separate peace.",
+    "reading": "beling/reading/june3.md",
+    "translation": "beling/translation/june3.md",
+    "summary": "Châteauneuf presses the Kaymakam and the Grand Vizier to send away the ambassadors of England and Holland, whose stay makes people expect better peace terms and keeps the troops of Asia from setting out; news of the seraglio and of Count Thököly's gout.",
     "language": "fr",
-    "state": "decoded, not read",
-    "note": "Held-out scan 0248 with the frozen key: 63 of 100 words sure (na11691/reading_0248_frozen_key.md). Probable words count as holes. Sure words, marked after the measurement by one model reader: 252 of 353."
+    "state": "read in part",
+    "read_share": 0.877,
+    "cipher_words": 318,
+    "holes": 39,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3238 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "French and English read: connected sentences; the 39 holes leave some of them open, and 24 of the holes come from faults in the copy. 279 of 318 words by the key (decode.py --check rerun)."
+    },
+    "note": "Brice Dudout's first reading, made and filed earlier the same day: na11691/reading_1693-06-03.md, 252 of 353 words sure by his own word division; held-out scan 0248 with his frozen key, 63 of 100."
    },
    {
     "doc": "na11691-1693-06-15",
     "label": "NA 1.01.02 inv. 11691, 15 June 1693",
     "transcription": [
-     "na11691/groups_1693-06-15.txt"
+     "beling/ct/june15.txt"
     ],
     "decryption": [
-     "na11691/decryption_1693-06-15.txt"
+     "beling/decryption/june15.txt"
     ],
-    "reading": "na11691/reading_1693-06-15.md",
-    "translation": "na11691/reading_1693-06-15.md",
-    "summary": "Châteauneuf writes of a separate peace between the Ottoman Empire and Venice, of letters for the abbé de Polignac and the Sieur de Baluze in Poland, and of the Grand Chancellor's sentiments.",
+    "reading": "beling/reading/june15.md",
+    "translation": "beling/translation/june15.md",
+    "summary": "Louis XIV's ambassador at Venice will work for a separate peace between the Turks and Venice; how letters for Poland travel; why Heemskerck should be sent to Constantinople and not back to Vienna.",
     "language": "fr",
-    "state": "decoded, not read",
-    "note": "Pages used to extend the key. Probable words count as holes. Sure words, marked after the measurement by one model reader: 199 of 259."
+    "state": "read",
+    "read_share": 0.966,
+    "cipher_words": 232,
+    "holes": 8,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3238 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "French and English read: connected sentences. 224 of 232 words by the key (decode.py --check rerun). Without the cancelling signs 405-407 the count would be 214 (92.2%). Cipher lines of scan 0245, left page, compared: agree."
+    },
+    "note": "Brice Dudout's first reading, made and filed earlier the same day: na11691/reading_1693-06-15.md, 199 of 259 words sure by his own word division. The extract printed in 1886 from the office's decipherment covers 118 of the 232 words."
    }
   ],
   "method_basis": "The 1699 passage is read from its own period gloss. The 1693 letters are decoded with its values, extended from other period glosses in CADN 166PO/A/6 and from context (see parts).",
@@ -390,7 +432,7 @@
     "records": "na11691-1693-06-03, na11691-1693-06-15",
     "method": "read after matching with key from external sources",
     "extent": "partial",
-    "basis": "decoded, not read: the 1699 key extended from the glosses of 166PO/A/6 and from context; held-out page 0248: 63 of 100 cipher words sure with the key frozen beforehand"
+    "basis": "values of 1690 (Tomokiyo, Walker) and of the glosses of 1699, 12 values from the extract printed in 1886, 11 from context and the layout of the table (beling/key.tsv); first reading with the 1699 key alone, extended (na11691/)"
    }
   ],
   "key_evidence": "Held-out scan 0248, key frozen locally beforehand: added values beat 9,999 permutations (p 0.0001); period glosses of 1699 in CADN 166PO/A/6."

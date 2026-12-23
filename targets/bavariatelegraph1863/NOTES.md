@@ -1,6 +1,6 @@
 # Bavarian telegraph code, Vienna legation, 1863-67 (BayHStA, Gesandtschaft Wien 1704, 1705, 1706 and 1708): partial keys from clear texts of the time
 
-Status: **mostly already known from clear texts of the time; four telegrams of 1866-67 without one are read in part; the telegram of 28 April 1863 is not read; partial keys recovered here**; no write-up. The target keeps its first name. Two sets of pieces in one four-figure code:
+Status: **mostly already known from clear texts of the time; of four telegrams of 1866-67 without one, two are read in part (1866_373, 1866_341) and two are decoded, not read (1866_379, 1867_275); the telegram of 28 April 1863 is not read; partial keys recovered here**; no write-up. The target keeps its first name. Two sets of pieces in one four-figure code:
 
 - **1863-64**, nine pieces (volumes 1704 and 1705): the sections from "Documents" on.
 - **1865-67**, twenty-five pieces (volumes 1706 and 1708): the next section.
@@ -43,7 +43,7 @@ Gesandtschaft Wien 1708 is the legation's political correspondence of 1866; imag
 
 **Already known from their clear text of the time**: all but the four below. Where the draft or the gloss has holes, the piece is marked "read in part".
 
-**Without a clear text, read in part** (letters in square brackets are guesses from the context, never sure; numbers are groups without a value):
+**Without a clear text, read in part or (1866_379, 1867_275) decoded, not read** (letters in square brackets are guesses from the context, never sure; numbers are groups without a value):
 
 | Id | With the key | Open |
 |---|---|---|

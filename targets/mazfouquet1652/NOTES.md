@@ -11,6 +11,9 @@ of f. 23v between the lines. The runs left bare are read here, and the last of t
 - Chéruel, *Lettres du cardinal Mazarin* IV (1883), no. CCXL, p. 591-592, prints an extract from the glosses, up to
   "bon ordre a l'instant", "sans indication de lieu ni de date". From the two days' halt he placed it at Rethel,
   31 December 1651. The bare runs correct this.
+- Chéruel, vol. V (table of analysed letters, 5 January 1652, about p. 740), lists a letter "A l'abbé Fouquet", dated Epernay, from Aff. étr., France, t. 887, f. 4. His summary matches this letter: someone at court for important business, a halt at Epernay to wait for the cannon, men wanted for the guards. He did not connect it with no. CCXL.
+  So the date and the place were already in print, and a text of the letter is held at the Affaires étrangères. That text was not seen here
+  (found in the review of pull request 3141, 22 Dec 2026); it should be compared with the bare runs.
 - **S. Tomokiyo, "Cardinal Mazarin and Ciphers"** (Cryptiana, 20 March 2021, modified 12 March 2025,
   http://cryptiana.web.fc2.com/code/mazarin.htm) had already rebuilt this cipher from the interlinear glosses of fr. 23202
   ("Mazarin-Fouquet Cipher (1651-1652)") and published the table. It names f. 23, "(n.d.)", as being in the same cipher

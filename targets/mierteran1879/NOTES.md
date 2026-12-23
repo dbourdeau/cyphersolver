@@ -80,15 +80,22 @@ Readings in `texts/reading_T*.md` (normalised Spanish; `{x}` probable, `[x]` sup
 | all | 149 (75.6%) | 37 | 11 | 197 | sure + probable 94.4% |
 
 **T1** (27 Feb, 1.40 p.m.). Independencia: the form omits the syllable *den*. Félix: 11 = x, its only occurrence.
-Carrasco: c enciphered twice (`43 83`); *encuentra*: n twice. presencia: first group 70 (h in this key, as in *noche*).
+Carrasco: c enciphered twice (`43 83`); *encuentra*: n twice. presencia: first group transcribed as 70 (h); the scan has 90 (p).
 esto: 34 (r) for o. pueden: first group on p. 20 overwritten (38? or 30; 30 = p). `79 7? 47 36 53` not read.
 
+**Corrections on review (22 Dec 2026).** The frozen transcription is not changed. On the scan: p. 19 line 9 begins 90 (p), so
+*presencia* is clean, and the unread run there is `79 7? 77 36 53`; p. 21 has the clear word *expreso*, not *espero*; p. 28 line 3 has
+19 (v), so *vino* is clean; the last lines of p. 28 have 53 (u) in *ayudante*. The commander in T2 is Abelardo Pinto: `62 68 61 28 62 99 69 37`
+is *abelamdo*, with 99 (m) for 94 (r), after a stray 67; a clear letter in the same file (p. 59) names "Comandante Abelardo Pinto" of the
+Independencia. The name and the readings 90, 77, 19 and *expreso* were first given by marcelolacanna (issue #3198, 22 Dec 2026), who recovered
+the same key independently from the same pair, about fifteen hours after PR #3059. The word counts below are those of the frozen transcription.
+
 **T2** (27 Feb, 2.10 p.m.). Cuesta: no slip, name not confirmed elsewhere. `67 62 68 61 28 62 | 99 69 37` decode
-*gabela mdo* before *Pinto*: the commander's name is not read. licencia: a stray 19 before it.
+*gabela mdo* before *Pinto*: Abelardo, see the corrections above. licencia: a stray 19 before it.
 
 **T3** (20 Mar). Hand B: its 8 is close to 2, 1 to 7, 4 to 9, and the ruled lines cross the figures, so many slips
-may be our misreadings of the scan rather than errors on the form. 17 = z in *fuerza*, *diez*, but v is wanted in
-*vino*. Batallón diez y siete: *jiez* (84 for d), *shete* (60 for i). capitán *cbpitan*; Juan *ruan* (24 for j).
+may be our misreadings of the scan rather than errors on the form. 17 = z in *fuerza*, *diez*; the 17 transcribed in
+*vino* is 19 (v) on the scan. Batallón diez y siete: *jiez* (84 for d), *shete* (60 for i). capitán *cbpitan*; Juan *ruan* (24 for j).
 veintitrés: 84 for t. Flores: *ilores*. Atanasio Salas: *atana* + clear SI + *osa* + clear LAS (split inferred).
 ayudante: 63 for u. [?Carogaria] and [?Suárez] [?Agüero]: struck groups, unread. Gutiérrez: *gubierrez*.
 oficiales *oficaales*, mismo *mdsmo*, Nación *nacbnn*, Jefatura with 65 (f) written above. The run
@@ -109,7 +116,6 @@ torn corner, `55 27`; 55 taken as y by analogy with 15.
 
 - T3 (hand B): a blind second transcription against the scan at the doubtful figures. Blocker: workable.
 - Groups 25, 55, 77, 45, 74: other cipher telegrams of Mier y Terán in AHSEDENA files. Blocker: workable.
-- The commander of the Independencia in T2 (*gabela mdo ... Pinto*): navy lists of 1879. Blocker: workable.
 - The same file holds other cipher telegrams (Canales, Matamoros, 1878, p. 2-4; others p. 15-16, 25, 33-34, 40, 47) not
   tried here.
 

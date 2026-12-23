@@ -9,7 +9,7 @@
 - **f. 4 (image 11), "Schlüssel"**: a later archival key sheet (19th-century hand, the same hand as f. 3 and as the user sheet of 1877/1902 on image 3 suggests archive use) giving a simple substitution: a 4, b ɔ-sign, c 7, d π, e ♀-like loop with cross, f σ, g z-with-tail, h θ, i 8-loop, k looped sign with tail, l β, m φ, n reversed E, o loop+cross ("αx"), r 2, s 5, t 9, u 3, v Δ, w ξ, z script H; **p and q blank**.
 - **f. 3 (images 9-10)**: the same hand's reading of 24 numbered cipher passages of Stephan Schmidt's letter of 4 April 1540 (f. 2). The finding aid (Küch's inventory text in Arcinsys) says that letter is in transcription in Samtarchiv III 114, 62.
 - **Marginal glosses on f. 25r**: "Gebhart Schenck" and "von Mönnichhausen / Amelunxen" stand in the margin beside the two cipher passages R17-R18, in a later hand. So at least these names of the July letter were already deciphered by an earlier reader. Our contribution is the full decoding and reading of all 19 cipher passages of the July letter, with the key applied as found.
-- Prior-art checks (22 Dec 2026): catalogue.json, research/leads.json, targets/*/NOTES.md, open and closed PRs and issues of dbourdeau/cyphersolver searched for Seggerde, Stechau, "3, 774", v3200165 and 11646: no hit apart from the catalogue entry. No printed edition of the July letter was found by the hunt; Lenz/Küch not opened.
+- Prior-art checks (22 Dec 2026): catalogue.json, research/leads.json, targets/*/NOTES.md, open and closed PRs and issues of dbourdeau/cyphersolver searched for Seggerde, Stechau, "3, 774", v3200165 and 11646: no hit apart from the catalogue entry. No printed edition of the July letter was found. Küch, Politisches Archiv I (1904), pp. 485-486, no. 774, summarises the July 1540 papers in a few lines (Bremen arming against Balthasar von Esens, Brunswick hostile, reports and news); it prints no text and mentions no decipherment of the July letter. The text of Lenz, Briefwechsel I-III, was searched for both writers: nothing on this letter.
 
 ## What was done (22 Dec 2026)
 
@@ -37,6 +37,6 @@
 
 ## Open
 
-- Check the Hessian editions (Lenz, Briefwechsel Landgraf Philipps; Küch, Politisches Archiv) and literature on Heinrich the Younger for a print of this letter or of the margin decipherment.
+- Check the literature on Heinrich the Younger for a print of this letter or of the margin decipherment.
 - Identify Georg von Rauenspurg and settle the p sign; reread R11 (bürger) and R19 (bost) on the image at higher magnification.
 - Other cipher passages in the same file: Stephan Schmidt to Stopler, May 1540 (near images 35-38), and the rest of the April letter against f. 3 (passages 9-24), not done here.
