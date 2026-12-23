@@ -141,6 +141,18 @@
    "kind": "literature search",
    "what": "Not done for ff. 126r-139v: James J. Supple's edition of Lucinge's letters of 1588 (Droz, 2006) was not opened; these passages may be in print. Inconclusive.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "f. 134r (Paris, 16 August 1588; 1,232 signs) transcribed a second time from the BnF image before the first transcription was opened: agreement 0.956 (54 differences, 12 of them only names), settled on the image, one sign open. Divided into words with George Lasry's key unchanged: 251 cipher words, 242 sure, 3 probable, 6 times the number 93, 0 unread; English translation added. 93 proposed as V. A. (Vostre Altesse). The null and a bold B stand at clause ends. Control: words of 4 letters or more from George Lasry's pages cover 0.531 of the letters with his key, at most 0.030 with 1,000 shuffled keys. By Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "literature search",
+   "what": "f. 134r in print: inconclusive. Of J. J. Supple's edition (Lettres de 1588, Droz, 2006) only the publisher's sample (introduction, list of headings) was seen; no heading names the abbe or Beaujeu, the letters themselves were not seen.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -177,6 +189,13 @@
     "note": "with Claude Opus agents: shape transcription of ff. 126r-139v, blind second transcription of three pages, held-out test; George Lasry's key used unchanged",
     "date": "2026-12-22",
     "source": "targets/lucinge1588/NOTES.md"
+   },
+   {
+    "who": "kubafracek",
+    "role": "verification",
+    "note": "with Claude (Anthropic) through Claude Code: second transcription, word division, reading and translation of f. 134r; George Lasry's key unchanged",
+    "date": "2026-12-23",
+    "source": "targets/lucinge1588/verification_kubafracek/"
    }
   ],
   "notes": "Result by George Lasry, not by this project. Spot-check 13 Oct 2026 (batch A): partly confirmed. Only 7/30 cipher pages deciphered (+1 in part); 19 numerical codes unidentified. Lucinge-Savoy dispatches 1588 are partly printed (Lucinge, Lettres sur la cour d Henri III, ed. Dufour 1964-) - worth checking for overlap. 22 Dec 2026: ff. 126r-139v transcribed and decoded with his key (held-out test passed), not read: blind second transcription below 0.95 agreement.",

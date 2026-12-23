@@ -209,3 +209,49 @@ of signs, below the 0.95 set beforehand, so no page here is called read and no w
 - [x] print: no edition of the unread passages found
 - [n/a] key-rebuild: the key reconstruction is George Lasry's, not this project's work
 - [x] retry: his full Readable text (24 Oct 2026) read and measured; holes left as he marks them
+
+## f. 134r (Paris, 16 August 1588): second transcription, word division and reading (23 Dec 2026)
+
+Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek). Files in `verification_kubafracek/`. The key is
+George Lasry's, unchanged (`rest/key.tsv`); the first transcription is Brice Dudout's (`rest/transcription/134r.txt`), left as it is.
+No human palaeographer has checked this.
+
+- **Why this page.** f. 134r is the only one-page letter in ff. 126r-139v and had no second transcription: 20 full lines of cipher
+  and two signs on line 21, then clear text.
+- **Second transcription.** The signs were written down from the BnF image (view 124) before the existing transcription or
+  decryption of the page was opened: `blind_transcription.txt`, sha256
+  84bb316b35ff39f6e6fab230403297d52246fb3694599c570846fbfac7b53009. That it came first rests on our own record. The sign list with
+  its values, and these notes, had been seen, so the transcriber knew the key: it is independent of the first transcription, not of
+  the key.
+- **Comparison** (`compare.py`, `differences.tsv`): 1,232 signs each, 54 differences, agreement 0.956, above the 0.95 of the December
+  protocol. 12 differences are only names (the first copy writes "looped-Q1" or "phi" for R2 of the key table, and "B" for the bold
+  B); 38 change a letter, mostly the box with a tail (e) taken for F1 (n) or G1 (g). On the image the second copy was kept in all
+  of these: about 15 places were looked at again at three times the size, the others only on the full-size crops. One sign at the torn end of line 14 stays open, and one on line 10 beside a tear is doubtful.
+- **One sign corrected in the second copy.** Line 18, sign 30: the tail of the box is inked over, so the writer turned e into c
+  (*cette*). `transcription_134r_v2.txt` has this change and no other.
+- **Reading** (`reading_134r.txt`, English in `translation_134r_en.md`). `check_reading.py` confirms that the words spell the decoded
+  letters exactly, apart from supplied letters in [ ] and the open sign. 251 cipher words: 242 sure, 3 probable (*secret[s]*, *tire[r]*,
+  *[en]tretenir*, all at damaged line ends or the line after one), 6 times the number 93, none unread.
+- **What it says.** An abbé who promises "de si rares secrets" and the sieur de Beaujeu want to go to the Duke. Beaujeu asks for a
+  passport because the passages are guarded "pour la sante"; the abbé asks for the means to travel with two servants. Lucinge
+  cannot hold them much longer without an answer. The page names neither the abbé nor the nature of the secrets.
+- **93 = Vostre Altesse (V. A.), proposed.** In this letter 93 is the person written to: Lucinge waits for what 93 will order, and he has
+  made Beaujeu's goodwill known to 93. What refers back to it is feminine (*d'elle*, *la trouver*, *la rendront ... contente*, *elle peult*), as
+  *Altesse* requires, and the clear text of the same letter has "a V. A.". The decoded letters around 93 on the other pages were
+  looked through (about 70 places, many of them faulty in the first transcription): none was seen that speaks against it, but
+  they are not read, so this is not a count. On f. 138v 93 would do better to recall Lucinge than let him be driven out. S. A.
+  (*Son Altesse*) would fit the grammar as well. `rest/key.tsv` is unchanged.
+- **The null marks a stop.** On f. 134r the bold D (null in the key table) stands in 6 places and the bold B (not in the table) in 4,
+  once side by side; all 9 places fall between two clauses of the reading. On the other 19 pages the letters after such a mark open with
+  a word like *et*, *car*, *mais*, *il*, *ie* in 0.390 of 177 cases, against 0.057 on average at random places (best of 1,000 draws 0.136).
+  The list of opening words was written after looking, so this describes the habit and is not a blind test. It helps with dividing
+  the words on the pages still unread. The bold B has no letter value here.
+- **Control of the reading** (`control.py`). One automatic rule, dividing the letters into words of four letters or more found in George
+  Lasry's own pages, covers 0.531 of the letters with his key; with 1,000 shuffled keys the mean is 0.005 and the best 0.030.
+- **Print: inconclusive.** James J. Supple edited Lucinge's letters of 1588 (*Lettres de 1588. Un monde renversé*, Droz, 2006). Only the
+  publisher's free sample was seen (introduction and list of headings, not the letters). It says that the letters were often in cipher. No
+  heading names the abbé or Beaujeu, but most headings give only the main political subject and no date, so this letter may
+  well be in it. Dufour's volumes hold the letters of 1585 and 1586. Nothing here is claimed as unpublished.
+- **Still open.** The other 16 pages without a second transcription (ff. 126r-127v, 128v-130r, 135r-136r, 137r-138r, 139r-139v) and the
+  reading of all 19 other pages. While checking 93 and the stops we saw decoded fragments of all of them, so a later blind
+  transcription should be made by someone who has not. `fraction_read` and the state of the target are unchanged.
