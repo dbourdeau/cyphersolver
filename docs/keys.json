@@ -27,7 +27,7 @@
   {
    "id": "k-statecode1867",
    "label": "Cipher and Key, Department of State, 1 July 1867",
-   "kind": "surviving key",
+   "kind": "archive key",
    "by": "United States Department of State",
    "year": 1867,
    "note": "Printed book, words to codes and codes to words, one to three letters each. NARA T1171 roll 1, NAID 417267710, files 0006-0087, with the corrections of November 1868 in ink. Values used: targets/statecode1867/key_1867_values_used.tsv."
@@ -123,7 +123,7 @@
   {
    "id": "k-cobb-lexicon",
    "label": "Cobb's Miniature Lexicon, the Confederate Navy's dictionary code",
-   "kind": "printed book",
+   "kind": "contemporary key",
    "by": "Named by Wilson and McKay (2012) and Alexander Rose (2022)",
    "year": 1861,
    "note": "Page and place on the page, with small letters for endings. Counted on the 1867 and 1856 printings. targets/north1863/key.tsv holds the numbers used in seven letters."
@@ -163,7 +163,7 @@
   {
    "id": "k-stager-first1861",
    "label": "Stager's first cipher for McClellan, 1861",
-   "kind": "printed key",
+   "kind": "contemporary key",
    "by": "W. R. Plum (1882)",
    "year": 1861,
    "note": "Six columns: up 6, down 1, up 5, down 2, up 4, down 3, an empty word after every six; size words and code names on a card. Plum, vol. 1, pp. 44-47."
@@ -9753,7 +9753,7 @@
   {
    "key": "k-wulf1765",
    "target": "wulf1765",
-   "how": "rebuilt",
+   "how": "rebuilt from",
    "note": "823 of 847 cipher words of Wulf’s letter; 33 of about 54 in his short passages."
   },
   {
@@ -9765,19 +9765,19 @@
   {
    "key": "k-stauden1775",
    "target": "stauden1775",
-   "how": "rebuilt",
+   "how": "rebuilt from",
    "note": "Rebuilt from the decipherment of the time; 809 numbers."
   },
   {
    "key": "k-statecode1867",
-   "how": "read with",
+   "how": "read unchanged",
    "note": "749 of 875 groups right in 41 counted texts; 18 more texts explained with the clear words only.",
    "target": "statecode1867"
   },
   {
    "key": "k-sperling1679",
    "target": "sperling1679",
-   "how": "rebuilt",
+   "how": "rebuilt from",
    "note": "481 of 494 cipher words in six letters."
   },
   {
@@ -9842,7 +9842,7 @@
   },
   {
    "key": "k-cobb-lexicon",
-   "how": "read with",
+   "how": "read unchanged",
    "note": "1,227 of 1,287 numbers give the word as printed.",
    "target": "north1863"
   },
@@ -9867,12 +9867,12 @@
   {
    "key": "k-molinari1765",
    "target": "molinari1765",
-   "how": "rebuilt",
+   "how": "rebuilt from",
    "note": "Rebuilt from the decipherment of the time; corrects it in four places, first in the letter of 7 July 1770."
   },
   {
    "key": "k-stager-first1861",
-   "how": "read with",
+   "how": "read unchanged",
    "note": "Telegram L, 23 June 1861.",
    "target": "mcclellan1861"
   },
@@ -9895,15 +9895,9 @@
    "note": "The name was identified from the clear entries of the same diary; 11 of 11 places."
   },
   {
-   "key": "k-krassin1921",
-   "target": "lutovinov1921no541",
-   "how": "read unchanged",
-   "note": "66 of 92 cipher words; the square is 33 by 33."
-  },
-  {
    "key": "k-krag1660",
    "target": "krag1660",
-   "how": "rebuilt",
+   "how": "rebuilt from",
    "note": "76 of 85 cipher words in three letters of 1660; 303 of 500 in dispatch no. 12, which is decoded, not read."
   },
   {
@@ -9911,12 +9905,6 @@
    "target": "knutsford1890",
    "how": "rebuilt from",
    "note": "Values from the text printed in 1891; 14 of 14 code words."
-  },
-  {
-   "key": "k-klub-ii-1920",
-   "target": "klub1920no158",
-   "how": "adapted",
-   "note": "The letter table unchanged; two subtractors, 164320 and 023461, taken in turn. 65 of 105 cipher words."
   },
   {
    "key": "k-tomokiyo-spanish1590s",
@@ -9963,7 +9951,7 @@
   {
    "key": "k-diezgutierrez1878",
    "target": "diezgutierrez1878",
-   "how": "rebuilt",
+   "how": "rebuilt from",
    "note": "361 numbers, 63 of 67 cipher words in two telegrams."
   },
   {
@@ -9987,7 +9975,7 @@
   {
    "key": "k-tomokiyo-davaux1637",
    "target": "davaux1638",
-   "how": "applied",
+   "how": "read unchanged",
    "note": "308 of 313 cipher words in five letters; Tomokiyo had printed 83 of them."
   },
   {
@@ -10005,13 +9993,13 @@
   {
    "key": "k-condestable1675",
    "target": "condestable1675",
-   "how": "rebuilt",
+   "how": "rebuilt from",
    "note": "5,027 of 5,728 words in thirteen letters with no translation of the time."
   },
   {
    "key": "k-monterrey1674",
-   "target": "monterrey1674",
-   "how": "rebuilt",
+   "target": "condestable1675",
+   "how": "rebuilt from",
    "note": "607 of 784 words in six letters with no text of the time."
   },
   {
@@ -10023,7 +10011,7 @@
   {
    "key": "k-cervantes1885",
    "target": "cervantes1885",
-   "how": "rebuilt",
+   "how": "rebuilt from",
    "note": "All 110 numbers, 19 of 19 cipher words."
   },
   {
@@ -10031,18 +10019,6 @@
    "how": "rebuilt from",
    "note": "Recovered from this letter alone; 44 of 73 cipher words, 23 others need a at a printed x.",
    "target": "canterac1824"
-  },
-  {
-   "key": "k-burja1921",
-   "target": "burja1921no205",
-   "how": "read unchanged",
-   "note": "62 of 86 cipher words, 72.1%"
-  },
-  {
-   "key": "k-burja1921",
-   "target": "burja1921no186",
-   "how": "read unchanged",
-   "note": "31 of 44 cipher words, 70.5%"
   },
   {
    "key": "k-breen1907",
@@ -10071,7 +10047,7 @@
   {
    "key": "k-aliprandis1473",
    "target": "aliprandis1473",
-   "how": "applied",
+   "how": "read unchanged",
    "note": "316 of 377 words; the key came from R5511 and R5513."
   },
   {
