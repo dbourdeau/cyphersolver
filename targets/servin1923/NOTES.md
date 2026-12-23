@@ -1,6 +1,6 @@
 # servin1923: the "Clave E" table of the Félix Díaz papers, and thirteen letters read with it
 
-Status: read in part, open avenues. 552 of 584 cipher words are clean. Six of the thirteen letters are read, seven in part; two of these seven are decoded but miss their control.
+Status: read in part, open avenues. 552 of 584 cipher words are clean. Six of the thirteen letters are read, five are read in part, and two are decoded, not read (they miss their control).
 
 CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz). Typed and handwritten letters, partly in two-figure groups.
 
