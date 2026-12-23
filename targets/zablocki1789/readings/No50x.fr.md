@@ -1,4 +1,4 @@
-# Zabłocki to King Stanisław August, Berlin, end of a despatch before 24 October 1789 (its beginning, scan 376, not transcribed)
+# Zabłocki to King Stanisław August, Berlin, end of a despatch, scan 377 (No 48 of 17 October 1789 by the King's reply; its beginning, scan 376, not transcribed)
 
 AI work (Claude Opus 5.6, for Brice Dudout), not checked by a person. Label R35, reader G (the lower of two blind readings; the other is in raw_H/).
 Convention: strict; every supplied letter is bracketed and a hole; codes in brackets have no value; `[?word]` is a guess or a value that does not fit.
