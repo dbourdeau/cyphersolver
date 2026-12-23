@@ -21,7 +21,7 @@ def Af(n): pg=-(-n//200)+6; return f'{n%1000:03d}{pg}'
 def Bf(n): return f'{n:04d}' if n<9000 else str(81000+n)
 cnt=collections.Counter()
 with open(O+'/key.tsv','w') as f:
-    f.write('# Code book of the German military office, New York 1916. serial = number in the book; form A = last three figures of the serial + page (page = ceil(serial/200)+6); form B = the serial, from 9000 on written 90000+.\n# level: sure = a clear of the time gives it; probable = the clear is faint, or a word is split between groups; proposed = no clear of the time, our reading from context and alphabetical place.\n# places and numbers (serial 92000 up) do not follow the page rule exactly: no computed form is given for them.\nserial\tform_A\tform_B\tvalue\tlevel\tpieces\tsources\n')
+    f.write('# Code book of the German military office, New York 1916. serial = number in the book; form A = last three figures of the serial + page (page = ceil(serial/200)+6); form B = the serial, from 9000 on written 90000+.\n# level: sure = a clear of the time gives it; probable = the clear is faint, a word is split between groups, or only the glossary of the Bureau of Investigation gives it; proposed = no clear of the time, our reading from context and alphabetical place.\n# places and numbers (serial 92000 up) do not follow the page rule exactly: no computed form is given for them.\nserial\tform_A\tform_B\tvalue\tlevel\tpieces\tsources\n')
     for k in sorted(set(key)|set(inf),key=lambda k:({'w':0,'g':1,'n':2}[k[0]],k[1])):
         v,src,_=key.get(k) or inf[k]; l=lev(k); cnt[l]+=1
         s='; '.join(f"{'/'.join(sorted(x[0] for x in xs))} in {WHERE[p]}" for p,xs in src.items())

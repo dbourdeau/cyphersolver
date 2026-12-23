@@ -11,18 +11,18 @@ clear is found, not deciphered by us.** The key comes from these clears. Read wi
 ## The documents
 
 National Archives (US), RG 65, Investigative Case Files of the Bureau of Investigation, Old German Files, M1085, roll 671, dossier OG 257187, pages 821-847 of the
-dossier's PDF. The images were downloaded by hand by Brice Dudout; the film is a weak negative. `inventory.tsv` lists every page. No image is in this folder.
+dossier's PDF. The images were downloaded by hand by Brice Dudout; the film is a weak negative. Fifteen frames of roll 260 were added on 23 Dec 2026. `inventory.tsv` lists every page. No image is in this folder.
 
 | id | page | date | writing | groups | clear of the time |
 |---|---|---|---|---|---|
 | 192-16 | 831 | 3 Mar 1916 | A | 110 + 46 | draft p. 832 for the first 110; none found for the last 46 |
 | 215-16 | 822-823 | 10 Mar 1916 | A | 97 + 83 | draft p. 821 for p. 822; none found for p. 823 (draft p. 2 is not in the dossier) |
-| 245-16 | 833 | 21 Mar 1916 | A | 127 | draft p. 834, faint |
+| 245-16 | 833 | 21 Mar 1916 | A | 127 | draft p. 834, faint; legible on roll 260, frame 1090 |
 | 335-16 | 840 | 17 Apr 1916 | B | 91 | Bureau interlinear p. 826 |
 | A2565 | 843 | rec. 12 Apr 1916 | B | 77 | at the foot; Bureau copy p. 827 |
 | 292-16 | 842 | 7 Apr 1916 | B | 53 | draft p. 828 |
 | 194-16 | 846 | 4 Mar 1916 | B | 44 | draft p. 845, left half gone |
-| A2493 | 839 | 6 Apr 1916 | B | 42 | at the foot, half gone |
+| A2493 | 839 | 6 Apr 1916 | B | 42 | at the foot, half gone; Bureau glossary |
 
 The same papers hold a telegram in ten-letter words (15 April 1916, p. 841 and 844), with its clear. Pencilled B groups stand above the clear, so the words may be
 a further coding of the B groups. Not worked on.
@@ -33,9 +33,9 @@ a further coding of the B groups. Not worked on.
   [archive.org](https://archive.org/details/germanplotsintri00sper)), p. 53-54: 335/16 whole, with its signature left in figures ("5132 8167 0230"), the Irish telegram of
   p. 841, and the note on Devoy's 500 dollars (p. 825), dated there 10 April 1916. John Price Jones and Hollister, *The German Secret Service in America* (1918,
   [Gutenberg 58652](https://www.gutenberg.org/ebooks/58652)): 335/16, the report on Chakravarty and Euphrat (p. 838) and A 2565.
-- We found no print of 192/16, 215/16, 245/16, 292/16, 194/16 or A 2493. The catalogue entry (22 Dec 2026) says that a translation of 245/16 is on roll 260, frames
-  1089-1090, and lists other frames there with translations (0946, 0950-0951, 0988, 0992, 1016-1022, 1035, 1313-1314, 1348, 1367, 1372-1376, 1574). We have not seen roll 260: **a clear of our
-  two passages may be there.**
+- We found no print of 192/16, 215/16, 245/16, 292/16, 194/16 or A 2493. **Roll 260 was seen on 23 Dec 2026, frames 1016-1023, 1026-1030, 1089 and 1090: no clear of our two passages is on them.** The
+  catalogue entry says that an OCR of frames 900-2000 was searched for a translation of 192/16 without result. The other frames it lists as having translations (0946, 0950-0951, 0988, 0992, 1035,
+  1313-1314, 1348, 1367, 1372-1376, 1574) belong to other messages; we have not opened them.
 - FRUS 1916 Supplement prints the exchange on the seizure only. DECODE: no record for "Igel" or "Papen"; the seven for "Bernstorff" are of the 18th century.
 - Repository (main 6680fe97, 23 Dec 2026): no target, PR or issue on these papers. The book is not the one of `bernstorff1917` (code 75): the values differ.
 - Not searched: the trial exhibits, the New York press of September 1917, *Documents Relative to the Sinn Féin Movement* (1921), Mendelsohn's studies. Cryptiana's page on this
@@ -49,10 +49,10 @@ One alphabetical book of about 11,000 numbered entries, 200 to a page, the text 
 - **A**: the last three figures of the number, then the page (90616 = 906, page 16 = 1906 *der*; 30953 = 309, page 53 = 9309 *und*). Page = number / 200, rounded up, + 6.
 
 So the page checks the first of the three figures, and a misread figure often shows. Places (92000-97999) and numbers (98000 and up) follow at the end; there the page can be off
-by one. Hence the two "codes" of this dossier are one: 44 entries occur with a clear in both writings and mean the same in both. Of the 334 word entries with a clear, 333 stand in alphabetical
+by one. Hence the two "codes" of this dossier are one: 44 entries occur with a clear in both writings and mean the same in both. Of the 339 word entries with a clear or a glossary value, 338 stand in alphabetical
 order (after a few faint figures were settled by the page rule and the alphabet, see the gaps; participles under their verb: *gebeten* 1369 beside *Bitte* 1367; the exception is *seinerzeit*, 8037). We have not identified the book.
 
-`key.tsv` has 419 entries: 308 sure (a legible clear), 45 probable (faint clear, or a word split between groups), 66 proposed (no clear: our reading from the context, held in place by the alphabet).
+`key.tsv` has 420 entries: 314 sure (a legible clear), 44 probable (faint clear, a word split between groups, or only the Bureau's glossary), 62 proposed (no clear: our reading from the context, held in place by the alphabet).
 70 of the word entries occur in two or more messages.
 
 ## Test (verification/)
@@ -67,8 +67,24 @@ timestamped (RFC 3161, DigiCert, 23 Dec 2026, 09:03:38 GMT), seed 192, 1,000 wit
 | M2: groups of the two passages whose entry has a clear elsewhere | 0.50 | 67 of 129 = 0.519 | 0.124 |
 
 All three bars were met, M2 only just. The first run stopped on a programming error after C1; one line was corrected, the files were hashed again (09:03:56 GMT), and M1 and M2 were seen only then
-(`verification/protocole/ADDENDUM.md`). Two pairs lost by an editing slip were put back after the run; M2 is then 69 of 129 (0.535). `verification/` holds the frozen files of the second run and `run1/` those of the
+(`verification/protocole/ADDENDUM.md`). Two pairs lost by an editing slip were put back after the run; M2 is then 69 of 129 (0.535). With the corrections from roll 260, C1 is 292 of 292 and M2 unchanged (`verification/measure_after_roll260.txt`). `verification/` holds the frozen files of the second run and `run1/` those of the
 first; `scripts/` has the data as corrected afterwards. M1 is partly circular: three of the 129 groups (63545, 33423, 70820) had been settled by the page rule itself, so 126 obey it as typed or plainly legible. C1 is weaker than it looks: the same agent aligned groups and clears and had seen all the messages.
+
+## Roll 260
+
+Seen after the key was built and measured, so it is a check from outside, though not a blind one.
+
+- **Frames 1026-1030**: the Bureau's typed glossary, 219 lines (`texts/bureau_glossary.tsv`). It agrees with the key except for about a dozen lines. Those we could check are the Bureau's errors: neighbours
+  shifted by one group (43324 "sein", 32653 "für", 77845 "sich"; the German draft on frame 1090 has *für*, *-ung*, *schloss*), a word divided wrongly (0311 "diversion"), or a value the alphabet excludes
+  (6118 "huelsen", between *Munition* and *nach*). It knows the book only as a list of numbers.
+- It gives a value for four entries that were only our proposals: 8765 *Telegramm*, 2416 *einverstanden*, 8871 *Tonne*, 6944 *Pulver*. All four proposals were right. It also gives 9560 *Verbindung* and, for the
+  irregular group 9877, *treten*: 8877 would be its place in the alphabet, so 9877 is probably a slip of the typist. A 2493 now ends "bitte mit holländischer Kommission in Verbindung treten".
+- It lists 5787 6493 2959 as *Mausolf*, a name in some other message. That supports 6493 *ol*, which we had proposed in the name Waetzoldt.
+- It gives **none** of the other proposed values of the two passages without clear.
+- **Frames 1089-1090**: the sheet and the draft of 245/16 (our p. 833-834) in a much better photograph. The German clerk wrote the groups above the words. Six groups that we had misread on the
+  faint film are corrected from it (25553, 95016, 88941, 43554, 03127, 17545), the figures marked doubtful are settled, and six values pass from probable to sure.
+- **Frame 1023**: 192/16 again. The groups of the end that can be read there are the same.
+- Frames 1016 (194/16), 1017 and 1021 (A 2565), 1019 (the Irish telegram) and 1022 (335/16) are further copies of messages of this dossier; 1018 and 1020 are nearly illegible.
 
 ## What the two passages say
 
@@ -92,18 +108,18 @@ to decide, so these words are not independent evidence for the key.
 
 - p. 831: 63545 (typed 63545 or 63546; only page 45 is possible), 76745 (or 75745; both obey the page rule, 7767 *schliessen* stands beside 7766 *schliess-*), 04517, 16457, 63130: clear on the enlarged image.
 - p. 823: 33423 (typed 3423) and 70820 (typed 20820): a figure missing or wrong in the typing; both values are proposals.
-- p. 833: the figures marked ? are faint; the draft p. 834 has most of them.
+- p. 833: settled on roll 260, frames 1089-1090. The word *Presse* is 82941 in the heading and 88941 in the text; both fit the alphabet, and one of them is a slip.
 - p. 846: 8604, 6287, 95012: faint, no second copy.
 - p. 823, table: March 178,000 + 207,000 is not 285,000; every other month with three figures adds up.
 
 ## Remaining gaps
 
-- 4631 (63130, p. 831 line 2), 2045 (04517, p. 831), 9560 and "9877" (p. 839), 3141 and 0616 (p. 846): no value. "9877" is not a regular B group.
+- 4631 (63130, p. 831 line 2), 2045 (04517, p. 831), 3141 and 0616 (p. 846): no value.
 - 9370 10164 (p. 831, second last line): {unserer} {Wahl} fits the alphabet, but the grammar is rough.
-- Slips of the typist, kept as typed: 76915 for 79615 *dass*, 56515 for 56514 *Büro* (p. 822), the second 1109 on p. 842 (draft: *öffentliche*).
-- Figures supplied by the page rule where the type is blotted: 38838, 63545 (p. 831), 33423, 70820 (p. 823; typed 3423 and 20820), 61255, 28918, 63355, 28553, 44354, 20458 (p. 833).
+- Slips of the typist, kept as typed and left without value in the tables: 17545 for 17547 *so* (p. 833; the clerk's own draft has the same), 9877 for 8877 *treten* (p. 839), 76915 for 79615 *dass*, 56515 for 56514 *Büro* (p. 822), the second 1109 on p. 842 (draft: *öffentliche*).
+- Figures supplied by the page rule where the type is blotted: 38838, 63545 (p. 831), 33423, 70820 (p. 823; typed 3423 and 20820).
 - Three groups on p. 846 (*[Seat]tle*, *New Orleans*) are too faint.
-- To see: roll 260, frames 1016-1023, 1026-1030, 1089-1090 (the Bureau's glossary and translations).
+- To see: the trial exhibits and the press of 1917, for a clear of the two passages.
 - Drafts p. 825 and 838, the pencilled groups of p. 841 and the names on p. 829-830 are not in the key.
 
 ## Files

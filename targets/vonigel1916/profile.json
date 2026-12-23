@@ -266,7 +266,7 @@
   ],
   "summary": "One-part (alphabetical) code book of about 11,000 numbered entries, 200 to a page. Written as the four-figure number (from 9000 on 90000 is added to the part above 9000), or as its last three figures followed by the page (number / 200 rounded up, + 6). Places at 92000-97999, numbers at 98000 and up. Clear words mixed in.",
   "symbol_kind": "digits",
-  "distinct_symbols": 419,
+  "distinct_symbols": 420,
   "digit_groups": {
    "separation": "spaces"
   },
@@ -296,7 +296,7 @@
    "exists": "in archive",
    "found": "before attempt",
    "used": true,
-   "where": "Drafts, clears at the foot and Bureau of Investigation interlinears in the same dossier (PDF p. 821, 826-828, 832, 834, 839, 843, 845); English of 335/16 and A 2565 in print in 1918 (Sperry; Jones and Hollister). For the last 46 groups of 192/16 and the 83 groups of 215/16 p. 823 none found; roll 260, where the catalogue lists translations and a partial glossary, was not seen."
+   "where": "Drafts, clears at the foot and Bureau of Investigation interlinears in the same dossier (PDF p. 821, 826-828, 832, 834, 839, 843, 845); English of 335/16 and A 2565 in print in 1918 (Sperry; Jones and Hollister). For the last 46 groups of 192/16 and the 83 groups of 215/16 p. 823 none found, roll 260 frames 1016-1023, 1026-1030 and 1089-1090 included; the Bureau's glossary there (1026-1030) gives none of their proposed values."
   },
   "inputs": [
    "images",
@@ -330,7 +330,7 @@
     "plaintext matching",
     "manual reconstruction"
    ],
-   "what": "Groups aligned with the clears of the time: 353 entries (308 sure, 45 probable).",
+   "what": "Groups aligned with the clears of the time: 358 entries (314 sure, 44 probable), five of the probable ones from the Bureau's glossary on roll 260.",
    "result": "worked"
   },
   {
@@ -339,7 +339,7 @@
    "technique": [
     "key-structure hypothesis"
    ],
-   "what": "The two kinds of group in the dossier are one book: number, or last three figures + page. 44 entries occur with a clear in both writings, none contradicts; 333 of 334 word entries stand in alphabetical order.",
+   "what": "The two kinds of group in the dossier are one book: number, or last three figures + page. 44 entries occur with a clear in both writings, none contradicts; 338 of 339 word entries stand in alphabetical order.",
    "result": "worked"
   },
   {
@@ -363,7 +363,7 @@
   {
    "date": "2026-12-23",
    "kind": "literature search",
-   "what": "Sperry 1918 and Jones and Hollister 1918 print 335/16 and A 2565 in English. Trial exhibits, the press of 1917, the 1921 Sinn Fein documents and roll 260 not searched.",
+   "what": "Sperry 1918 and Jones and Hollister 1918 print 335/16 and A 2565 in English. Trial exhibits, the press of 1917, the 1921 Sinn Fein documents not searched. Roll 260 (15 frames seen after the measure): no clear of the two passages; the Bureau's glossary confirms four proposed values and gives a fifth.",
    "result": "partial"
   }
  ],
@@ -425,12 +425,12 @@
   ],
   "gaps": [
    {
-    "item": "Glossary and translations on M1085 roll 260 (frames 1016-1023, 1026-1030, 1089-1090)",
+    "item": "Trial exhibits and press of 1917",
     "blocker": "not-attempted",
-    "detail": "May hold a clear of the two passages and confirm the proposed values."
+    "detail": "May hold a clear of the two passages."
    },
    {
-    "item": "Entries 4631, 2045, 9560, 3141, 0616 and the irregular group 9877",
+    "item": "Entries 4631, 2045, 3141, 0616",
     "blocker": "workable",
     "detail": "No clear of the time; the alphabet gives only limits."
    },
@@ -440,7 +440,7 @@
     "detail": "Its clear is known; how the words stand for the groups is not worked out."
    }
   ],
-  "notes": "Decoded, not read, until a reader grades the texts. Of 770 groups 635 have a sure value, 54 a probable one, 70 a proposed one, 11 none (word_table.tsv).",
+  "notes": "Decoded, not read, until a reader grades the texts. Of 770 groups 639 have a sure value, 53 a probable one, 66 a proposed one, 12 none (word_table.tsv).",
   "texts": [
    {
     "doc": "192-16",
