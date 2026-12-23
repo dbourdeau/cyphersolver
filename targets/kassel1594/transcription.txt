@@ -1,0 +1,54 @@
+# Transcription of Kassel, Universitätsbibliothek, 4° Ms. chem. 60[5,2, f. 1r (ORKA image 9)
+# Six cipher lines at the head of f. 1r (Catalogue #11858), above clear German alchemical recipes.
+# Source IIIF: https://orka.bibliothek.uni-kassel.de/viewer/api/v1/records/1543834707658/files/images/00000009.tif/full/1500,/0/default.jpg
+# Format: one manuscript word group per line (spaces separate cipher signs);
+#   clear Arabic numerals and manuscript punctuation are recorded on '# clear:' / '# punc:' lines
+#   so that docs/_check_profile.py --measure counts cipher signs only (110 signs, 21 distinct forms).
+#   '?' marks two faded edge signs in Line 1 (confirmed via blue-channel enhancement).
+
+# Line 1
+[W_ARC] [Y_DESC] [C_REV]
+[BOX_R] [PI_BAR]
+[BOX_R] [C_REV] [Z_FLAT]
+[V_TICK] [A_DIAG] [P_STEM] [Y_DESC] [OMEGA] [C_REV] [FIG3]
+[B_LOOP] [X_CURV] [A_DIAG] [PI_BAR] [C_HOOK]? [H_BAR]?
+
+# Line 2
+[C_REV] [Z_FLAT]
+[PI_BAR] [Z_FLAT] [BOX_R]
+[A_DIAG] [PI_BAR] [SUN]
+[EPS_CAP] [Y_DESC] [Z_FLAT]
+[O_STEM] [BOX_R] [C_REV] [X_CURV]
+[A_DIAG] [Z_FLAT]
+# punc: :
+
+# Line 3
+[BOX_R] [C_REV] [X_CURV]
+[FIG3] [C_REV] [OMEGA] [A_DIAG] [V_TICK]
+[W_ARC] [C_REV] [X_CURV] [SUN] [SUN] [C_REV] [Z_FLAT]
+[S_CURL] [O_STEM] [V_TICK] [OMEGA]
+# punc: .
+
+# Line 4
+[BOX_L] [A_DIAG] [S_CURL]
+[C_REV] [Y_DESC] [Z_FLAT]
+[OMEGA] [H_BAR] [C_REV] [Y_DESC] [V_TICK]
+# clear: 10
+[PI_BAR] [Z_FLAT] [BOX_R]
+[PI_BAR] [O_STEM] [Z_FLAT]
+[BOX_R] [C_REV] [Z_FLAT]
+
+# Line 5
+# clear: 100
+[OMEGA] [H_BAR] [C_REV] [Y_DESC] [V_TICK] [C_REV] [Z_FLAT]
+[C_REV] [Y_DESC] [Z_FLAT]
+[OMEGA] [H_BAR] [C_REV] [Y_DESC] [V_TICK]
+# clear: 1000
+[OMEGA] [H_BAR] [C_REV] [Y_DESC]
+
+# Line 6
+[V_TICK] [C_REV] [Z_FLAT]
+[G_DESC] [PI_BAR] [OMEGA]
+[G_DESC] [O_STEM] [V_TICK] [OMEGA]
+[G_DESC] [Y_DESC] [B_LOOP] [OMEGA]
+# punc: .
