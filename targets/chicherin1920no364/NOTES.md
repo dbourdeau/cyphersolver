@@ -1,6 +1,6 @@
 # Georgy Chicherin (for EKKI / Comintern) to Maxim Litvinov, Moscow to Copenhagen, 20 February 1920: ROSSIA Radiogram No. 364 (Indicator 9870) Transmitting Comintern Theses Against Centrist Parties, the White Finnish Social Democrats, and Any Intermediate International (CAW-WBH I.301.8.653/3 p. 11, catalogue 6279)
 
-Status: decoded, not read (`35 / 115 = 30.4%` exact words on `docs/_replay.py --check`, `0.0%` unmarked differences).
+Status: decoded, not read (`33 / 121 = 27.3%` exact words on `docs/_replay.py chicherin1920no364 --check`, `0.0%` unmarked differences; 29-column key 9 order independently confirmed by `targets/chicherin1920no563` / PR `#3351`).
 
 [Reading](reading.md) · [English Translation](translation.md) · [Mechanical Decryption](decryption.txt) · [Transcription](transcription.txt) · [Column Order](key.json)
 

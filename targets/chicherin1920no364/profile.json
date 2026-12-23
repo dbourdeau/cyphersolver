@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "caw-653-3-p11-cat6279",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.653 part 3, fol. 270 (stamped 235), PDF p. 11",
       "date": "1920-02-20",
       "year": 1920,
@@ -154,10 +154,10 @@
         "detail": "Single-witness Polish radio-intercept sheet in Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.653 part 3, fol. 270 (stamped 235), PDF p. 11 without an outgoing Moscow NKID archival copy"
       }
     ],
-    "fraction_read": 0.304348,
+    "fraction_read": 0.2727,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py over reading.md against key.json: 35 of 115 cipher words exact (30.43%), 80 marked/unread, 0 unmarked.",
+    "fraction_read_source": "Measured by docs/_replay.py chicherin1920no364 --check: 33 of 121 cipher words exact (27.3%), 88 marked/unread holes, 0.0% unmarked differences; published as decoded, not read (<45% exact words).",
     "key_file": [
       "key.tsv",
       "key.json"
@@ -174,9 +174,9 @@
         "translation": "translation.md",
         "language": "Russian",
         "state": "decoded, not read",
-        "read_share": 0.304348,
-        "cipher_words": 115,
-        "holes": 80,
+        "read_share": 0.2727,
+        "cipher_words": 121,
+        "holes": 88,
         "summary": "Moscow to Maxim Litvinov in Copenhagen (Kraków Station Rad. 131 intercept of 23 February 1920, dated 20 February 1920, No. 364, ROSSIA indicator 9870, 29-column rectangular transposition of 870 cells): transmits the Executive Committee of the Comintern (EKKI) programmatic critique against Western centrist/Independent Socialist parties (theses 8–10 on semi-proletarians and land confiscation without reformist illusions, followed by points 1–5 on the International, colonial uprisings, breaking with 'social-traitors', condemning outreach to the White Finnish Social Democrats, and rejecting any intermediate 'Fourth' / Two-and-a-Half International), closing 'continuation follows'."
       }
     ]
