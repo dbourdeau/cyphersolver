@@ -14,7 +14,7 @@ Terms of use: the Bavarian State Archives put their digitised items under CC0 or
 
 ## What it says
 
-See `reading/p123-124_en.md`. The clear text was copied twice, blind; the reconciled text is in `reading/p123.md` and `reading/p124.md`. The copies differ on "richtig" or "wichtig" (124 right, line 1) and "wolle" or "wollte" (124 left, line 21).
+See `reading/p123-124_en.md`. The reconciled text is in `reading/p123.md` and `reading/p124.md`. The first two blind copies of each image gave text and groups together, so a third agent copied the clear text alone, without the numbers and without seeing any other copy: `verification/copies/h1-clair-seul.txt`. It differs from the text first reconciled in **35 places** out of about 420 words, most of them abbreviations, spelling and the place of marginal additions. Another reader judged the seven that matter, without knowing whose variants they were (`verification/copies/troisieme-lecteur-reponses.txt`): *Roubeln*, *wollte*, *richtig* adopted; *wahren* or *wehren*, *Landesfürste*, *Aergerniß*, *einer* stay in doubt. The numbers are on the same image, so the separation is not complete. The scores above were declared before this check and are unchanged; nothing was measured again.
 
 ## The cipher
 

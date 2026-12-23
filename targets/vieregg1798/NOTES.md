@@ -12,7 +12,7 @@ Terms of use: the Bavarian State Archives put their digitised items under CC0 or
 
 ## What it says
 
-See `reading/p059-062_en.md`: the etiquette Reichlin's wife must observe at the Russian court.
+See `reading/p059-062_en.md`: the etiquette Reichlin's wife must observe at the Russian court. The clear extract was copied by two agents who saw neither each other's copy nor the cipher; its sheets carry no numbers (some show through, faint and reversed, on a blank page). They differ in **2 places** (the ends of *nouvel(le)* and *Com(te)*, at the edge of the sheet), which a third reader could not settle for certain. The passages in clear on the letter itself were copied with the groups. The scores above were declared before this check and are unchanged; nothing was measured again.
 
 ## The cipher
 

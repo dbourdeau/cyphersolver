@@ -12,13 +12,13 @@ Terms of use: the Bavarian State Archives put their digitised items under CC0 or
 
 ## What it says
 
-See `reading/p101-104_en.md`: Bavaria's expectancy to Mirandola and Concordia in the treaty being negotiated in Vienna. The joined text, `reading/p101-104.md`, was made once, by one agent, from two copies.
+See `reading/p101-104_en.md`: Bavaria's expectancy to Mirandola and Concordia in the treaty being negotiated in Vienna. The joined text, `reading/p101-104.md`, was made once, by one agent.
 
 ## The cipher
 
-A syllabary in **alphabetical order**. Two series of letters (10 *a*, 11 *b*, 12 *c*, 13 *d*, 15 *e*, 16 *f* ... and 50 *m*, 51 *n*, 60 *s*, 75 *t*, 82 *z*), syllables beginning with a consonant (106 *be*, 107 *bi*, 110 *bu* ... 232 *we*, 233 *wi*, 252 *zu*), syllables beginning with a vowel (260 *al* ... 338 *us*), then words (352 *auf* ... 625 *herzog*, 813 *modena*, 1011 *römreich*, 1162 *wer*). 670 is an abbreviation read *JKM*, Ihre Kaiserliche Majestät; the copies differ on it and it was settled on the image after the test (grade C).
+A syllabary in **alphabetical order**. Two series of letters (10 *a*, 11 *b*, 12 *c*, 13 *d*, 15 *e*, 16 *f* ... and 50 *m*, 51 *n*, 60 *s*, 75 *t*, 82 *z*), syllables beginning with a consonant (106 *be*, 107 *bi*, 110 *bu* ... 232 *we*, 233 *wi*, 252 *zu*), syllables beginning with a vowel (260 *al* ... 338 *us*), then words (352 *auf* ... 625 *herzog*, 813 *modena*, 1011 *römreich*, 1162 *wer*). 670 is an abbreviation read *JKM*, Ihre Kaiserliche Majestät; the copies differ on it.
 
-`key.tsv`: 112 values of grade A (same syllable in both copies in at least two places and two thirds of them), 45 of grade B. The program knew nothing of the alphabetical order, so the order is a check of its own; it also shows where the missing numbers should fall. No missing value is filled in here.
+`key.tsv`: 112 values of grade A (same syllable in both copies in at least two places and two thirds of them), 44 of grade B and three of grade C, settled on the image after the test (670 *JKM*, 21 *k*, 153 *ke*). The program knew nothing of the alphabetical order, so the order is a check of its own; it also shows where the missing numbers should fall. No missing value is filled in here.
 
 ## Test
 
@@ -37,6 +37,12 @@ Seven of the eleven misses are one letter: the first copy took the long *f* for 
 - Hashes are local only (`verification/GEL.txt`), with no outside time stamp.
 - Protocol, measuring programs and copies are in French or carry French comments. The protocol covers three pieces tried together; each has its own folder.
 - The copyists saw number and syllable on the same image; the second copyist of the six pages took the clear text from the glosses, so it is not a separate reading.
+
+## Second copy of the clear text
+
+One of the two copyists of the six pages had taken the clear text from the glosses, so a new agent copied the clear text alone (syllables and clear words, no numbers) on all seven pages, without seeing any other copy: `verification/copies/g1-clair-seul.txt`. It differs from the transcription in **56 places** out of about 1,190 units, marks of doubt and spelling included. The 19 questions on this sheet, together with those on the two pieces of 1798, went to a third reader, who was given the variants but not whose they were. For the three pieces: 38 answers, 12 sure, 25 probable, 1 undecided (`verification/copies/troisieme-lecteur-reponses.txt`). This changed the key (21 *k*, not *t*; 153 *ke*) and about twenty words of the joined text. **The separation is not complete**: the numbers are on the same image, and both the new copyist and the third reader say that some of them may have weighed on a few readings. The scores above were declared before this check and are unchanged; nothing was measured again.
+
+`docs/_check_reading.py` rates this text **"marginal" (0.472: 25 of 53 sentences come out clean)**: the German of 1723 is abbreviated and tangled, the syllables are joined by us, and holes remain.
 
 ## Prior art (23 Dec 2026)
 
