@@ -35,7 +35,7 @@
     "by": "llm from images",
     "source": "PARES JPEGs at zoom 10 (about 1000x1420)",
     "image_quality": "good",
-    "notes": "Sign conventions written first; two passes from different crops (2x-3x, the second with contrast stretch); 14 disagreements settled on 3x-4x zooms (RECONCILE.md); after the blind review one shape (upright 1 + crossed stroke) is transcribed 11 in all 4 places where it occurs. Images 1-2 only. Length: 411 cipher signs (104 distinct sign forms) in 26 cipher lines of about 130, 187 cipher words; counted on transcription_1410_115.txt without word gaps, line-end fillers and commas."
+    "notes": "Sign conventions written first; two passes from different crops (2x-3x, the second with contrast stretch); 14 disagreements settled on 3x-4x zooms (RECONCILE.md); after the blind review one shape (upright 1 + crossed stroke) is transcribed 11 in all 4 places where it occurs. Images 1-2 only. Length: 411 cipher signs (104 distinct sign forms) in 26 cipher lines of about 130, 187 cipher words; counted on transcription_1410_115.txt without word gaps, line-end fillers and commas. Images 3-6 (23 Dec 2026, dudout/images_3_6/): 1,232 further signs in 78 lines, two independent model transcriptions (one blind), agreement 0.990. The length above is for images 1-2 only."
    }
   },
   {
@@ -152,10 +152,11 @@
    "scripts in this folder (decryption, held-out test, mark check)"
   ],
   "models": [
-   "AI language-model agents (WAINUT), viewing the images"
+   "AI language-model agents (WAINUT), viewing the images",
+   "Claude Opus 5.6 (Anthropic), for Brice Dudout: images 3-6"
   ],
   "first_date": "2026-11-12",
-  "last_date": "2026-11-13"
+  "last_date": "2026-12-23"
  },
  "solution": [
   {
@@ -265,6 +266,12 @@
    "kind": "access",
    "what": "Full-texts audit: 1410,77 and its decipherment 1410,111 are not in the folder; PARES records 3576845 and 3577649 requested three times in this session, HTTP 429 each time. Neither a transcription nor a decryption of 1410,77 could be made; the document stays without texts.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Images 3-6 (78 cipher lines, 1,232 signs) transcribed twice, once blind (0.990 agreement), and decrypted with the frozen key unchanged. 516 words, 467 given by the key alone (90.5 %). Trigram measure -2.141 per letter against at most -3.028 for 200 permuted keys. Five sign rules proposed from this letter would bring 39 more words; they are not in the key or the count.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -275,9 +282,9 @@
   "contribution": [
    "transcription"
   ],
-  "fraction_read": 0.19,
-  "fraction_read_method": "estimated",
-  "fraction_read_source": "26 of about 130 cipher lines (images 1-2 of the 6 cipher images), counted on the images.",
+  "fraction_read": 0.91,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "Whole cipher, images 1-6: 640 of 703 words given by the frozen key without repair (173 of 187 on images 1-2, 467 of 516 on images 3-6).",
   "verification": [
    "key confirms",
    "matched control",
@@ -315,6 +322,12 @@
     "role": "identification",
     "note": "decipherments 1410,110 and 1410,111 found and matched to the cipher copies 1410,135 and 1410,77 (PR #593); key adapted to the copyist's hand and checked on the fresh pair; transcription of 1410,135",
     "date": "2026-11-14"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "78 cipher lines of images 3-6, two model transcriptions (one blind), decryption with the frozen key and reading, with Claude Opus 5.6 agents",
+    "date": "2026-12-23"
    }
   ],
   "texts": [
@@ -328,13 +341,26 @@
     "language": "es",
     "state": "read in part",
     "summary": "The ambassadors play down the report that the French will send an ordinary ambassador to Genoa: perhaps the Count of [Fiesco] and some exiles of the conspiracy or their relatives pressed for it, but it is no general request of the 'new' nobles, whose leading men now make one body with the 'old'; if a French ambassador could ever be kept out it is now, though Genoa is too changeable to promise anything. On the conspiracy, they gave the Signoria the King's letter on investigating it and punishing the guilty.",
-    "note": "Images 1-2 only (26 of about 130 cipher lines). 187 cipher words: 173 verbatim from the signs (92.5%), 3 with a marked repair, 3 guesses (Fiesco, llaman, mucho), 8 holes (signs with marks the key does not give, among them acá and inferiores). Images 3-6 not transcribed.",
+    "note": "Images 1-2 only (26 of 104 cipher lines). 187 cipher words: 173 verbatim from the signs (92.5%), 3 with a marked repair, 3 guesses (Fiesco, llaman, mucho), 8 holes (signs with marks the key does not give, among them acá and inferiores). Images 3-6 are the next text.",
     "reading_review": {
      "grade": "B",
      "by": "independent AI language-model agent (blind review)",
      "date": "2026-11-13",
      "note": "The five sentences build sense in 16th-century chancery Spanish, with one or two marked holes or guesses each; 4 lines of image 2 (68 signs) were read by shape before opening the transcription and 64 signs agree. Only 26 of about 130 cipher lines are read, and acá llaman is the weakest guess."
     }
+   },
+   {
+    "doc": "ags_est_1410_115",
+    "label": "AGS Estado 1410,115, cipher of images 3-6",
+    "transcription": "dudout/images_3_6/transcription_images_3_6.txt",
+    "decryption": "dudout/images_3_6/decryption_images_3_6.txt",
+    "reading": "dudout/images_3_6/reading_images_3_6.md",
+    "translation": "dudout/images_3_6/translation_images_3_6.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.905,
+    "summary": "The ambassadors asked the Signoria to look into any foreign dealings behind the conspiracy, and were thanked by two senators. They want to answer those who say the King knew of the plot, and suggest that a minister of weight speak to the Genoese or their ambassador. The absent have been condemned to death and loss of goods; two of three dismissed judges are held and tortured, the third has fled, and one is charged with writing to the bishop of Acqui.",
+    "note": "516 cipher words: 467 given by the frozen key (90.5 %), 39 more with five sign rules proposed from this letter, 8 probable, 2 holes. Two model transcriptions, one blind; not checked by a person."
    },
    {
     "doc": "ags_est_1410_135",
@@ -364,14 +390,14 @@
   ],
   "gaps": [
    {
-    "item": "Images 3-6 of 1410,115 (about 105 cipher lines)",
-    "blocker": "not-attempted",
-    "detail": "Not transcribed in this round; the same key should apply."
+    "item": "Images 3-6 of 1410,115: 39 words that need a sign rule, 8 probable, 2 holes (code group 80, a crossed 4)",
+    "blocker": "workable",
+    "detail": "test the sign rules of dudout/images_3_6/README.md on the glossed pair 1410,65-66"
    },
    {
     "item": "Marks not in K_P2: tilde over 33, underline, small 2 above, dot after vowel 2, code 30. underlined",
     "blocker": "open-codes",
-    "detail": "Proposals from sense only (underline r -> l)."
+    "detail": "Rules proposed from images 3-6 in dudout/images_3_6/README.md (small 2 = cancelled, 2 with a vowel mark = f, underline = l); not added to the key."
    },
    {
     "item": "Guesses: Fiesco (signs fiesbo), acá llaman (signs a? quilaman), inferiores (signs jn?riores), mucho (signs meco)",
@@ -384,9 +410,9 @@
     "detail": "Close to the crossed 4 of this hand; read as 14, the four words would need repairs."
    },
    {
-    "item": "No independent blind transcription",
+    "item": "No blind transcription of images 1-2",
     "blocker": "not-attempted",
-    "detail": "Only the blind reviewer's 4 lines (68 signs) checked by a second reader; no human palaeographer."
+    "detail": "Only the blind reviewer's 4 lines (68 signs) checked by a second reader; images 3-6 have one. No human palaeographer."
    },
    {
     "item": "Don John's letters (donjuan/): 1410,77 and its decipherment 1410,111 not transcribed in the folder; pairings and the 1410,135 transcription not compared with the images by a second reader",
@@ -398,6 +424,7 @@
     "blocker": "open-codes",
     "detail": "Values from 1410,110 only, not added to the frozen key."
    }
-  ]
+  ],
+  "fraction_read_unit": "words"
  }
 }
