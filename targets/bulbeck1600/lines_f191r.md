@@ -1,5 +1,7 @@
 # f191r: the reading line by line (for replay.py); cipher words in ⟦ ⟧
 
+<!-- One block per line of transcription.txt that has cipher words. A word that runs on into the next line is given whole on the line where it begins. -->
+
 ## f191r.1
 Nim C: ⟦vitriol⟧, geuß so darüber so viel
 
@@ -7,8 +9,7 @@ Nim C: ⟦vitriol⟧, geuß so darüber so viel
 ⟦gebrandten wein⟧, Vitriol, bis es …
 
 ## f191r.3
-… Darnach zeuch dz Oel von dem ⟦gebranden wein⟧, Durch AB: Unnd distilier Das Oel noch ein mal …
+dem ⟦gebranden wein⟧, Durch AB: Unnd distilier …
 
 ## f191r.4
-… dz Oel ⟦an die sonnen⟧, Voll zusammen vermacht …
-
+Stelle dz Oel ⟦an die sonnen⟧, Wol zusammen vermacht …

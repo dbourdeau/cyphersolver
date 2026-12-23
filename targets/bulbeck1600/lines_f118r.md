@@ -1,7 +1,9 @@
 # f118r: the reading line by line (for replay.py); cipher words in ⟦ ⟧
 
+<!-- One block per line of transcription.txt that has cipher words. A word that runs on into the next line is given whole on the line where it begins. -->
+
 ## f118r.1
-… Oder ⟦drei tage⟧
+… Oder ⟦drei tage⟧ (ta- ends the row; -ge. begins the next)
 
 ## f118r.2
 ⟦nach dem⟧
@@ -10,14 +12,13 @@
 ⟦vollen⟧
 
 ## f118r.4
-⟦mon gebrauchen⟧ (the last five signs, -uchen, stand at the end of the main-text line)
-
-## f118r.5
-… 3 ⟦tage vor⟧
+⟦mon gebrauchen⟧ (gebra- ends the row; -uchen. stands after the end of the main-text line, row 5)
 
 ## f118r.6
-⟦dem neuen⟧
+Die Purgierung soll geschehen 3 ⟦tage vor⟧
 
 ## f118r.7
-⟦monde⟧
+⟦dem neuen⟧ (neü- ends the row; -en begins the next)
 
+## f118r.8
+⟦monde⟧

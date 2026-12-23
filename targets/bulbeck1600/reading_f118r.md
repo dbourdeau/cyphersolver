@@ -4,4 +4,4 @@
 <!-- measure: cipher_markup=⟦⟧ -->
 <!-- Conventions: NOTES.md, "Reading conventions"; the same reading line by line is in lines_f118r.md. -->
 
-… Oder ⟦drei tage nach dem vollen mon gebrauchen⟧ … 3 ⟦tage vor dem neuen monde⟧.
+… Der(?) Kr. soll diß auch der Zeit Unterschiedt Wenigst trinkhen(?). Oder ⟦drei tage nach dem vollen mon gebrauchen⟧. … Die Purgierung soll geschehen 3 ⟦tage vor dem neuen monde⟧.

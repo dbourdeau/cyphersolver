@@ -1,11 +1,21 @@
 # f105r: the reading line by line (for replay.py); cipher words in ⟦ ⟧
 
+<!-- One block per line of transcription.txt that has cipher words. A word that runs on into the next line is given whole on the line where it begins. -->
+
 ## f105r.1
-Aqua cinamomi … nim ⟦[..]⟧ auf linder wärme stehen …
+Laß ein ⟦[..]⟧ auf linder werm stehen, Dernach geuß 3 quartem daran, … (in the margin: putre:)
 
 ## f105r.2
-Oleum croci … geuß von dem allerreinsten ⟦spiritu vini, putrificirs⟧ auf ein ⟦monat, in fimo equino⟧,
+geuß von dem allerreinsten, ⟦spiritu⟧
 
 ## f105r.3
-… Thue in ihn ⟦den helm⟧, Und geuß ⟦s: v:⟧ in dem ⟦t:⟧ distilirs …
+⟦vini, putrificirs auf ein⟧
 
+## f105r.4
+⟦monat, in fimo equino⟧, Wan dz geschehen, so nimb den Safran, Unndt
+
+## f105r.5
+Thue in Ihn ⟦den helm⟧, Und geuß
+
+## f105r.6
+⟦s: v:⟧ In dem ⟦k:⟧ Und distilirs, so steigt …

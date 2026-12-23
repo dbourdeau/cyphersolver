@@ -1,6 +1,5 @@
 # model: de-1500s
-# source: pages.py and key.tsv (build_texts.py); signs of words read as holes are ?
-# note: the 4-shape of the one unread word on f. 115r L5 is left unread
+# source: transcription.txt and key.tsv (replay.py); signs of words read as [..] or [?x] in lines_<page>.md are ?
 ρ	?
 ʃ	?
 8	s
@@ -25,6 +24,12 @@
 ƨ	i
 9	r
 8	s
+ħ	a
+θ	u
+ʃ	f
+ɔ	e
+ƨ	i
+7	n
 ♀	m
 ϶	o
 7	n
@@ -51,7 +56,7 @@
 ♀	m
 8	s
 θ	u
-⊏	t
+E	k
 ♀	m
 ƨ	i
 9	r
@@ -185,7 +190,6 @@ E	k
 θ	u
 ɋ	l
 ƨ	i
-ɔ	e
 9	r
 8	s
 ƨ	i
@@ -268,20 +272,19 @@ E	k
 ɋ	l
 ħ	a
 8	s
-⊙	h
+Θ	h
 ϶	o
-⊙	h
+Θ	h
 ɔ	e
 8	s
 ɛ	c
 ⊙	h
-⟜	d
 †	b
 ɔ	e
 7	n
 8	s
 ɛ	c
-⊙	h
+Θ	h
 ꝏ	w
 ɔ	e
 †	b
@@ -293,7 +296,7 @@ E	k
 7	n
 ƨ	i
 ɛ	c
-⊙	h
+Θ	h
 ⊏	t
 ⟜	d
 ɔ	e
@@ -389,19 +392,19 @@ E	k
 ħ	a
 ɛ	c
 ⊙	h
-♀	m
+ρ	p
 ɔ	e
 9	r
-ħ	?
-9	?
-9	?
-ɔ	?
-4	?
-♁	?
+ħ	a
+9	r
+9	r
+ɔ	e
+7	n
+ɥ	a
 ħ	a
 θ	u
 ɛ	c
-⊙	h
+Θ	h
 ɔ	e
 ƨ	i
 7	n
@@ -421,7 +424,7 @@ E	k
 ⊏	t
 8	s
 ɛ	c
-⊙	h
+●	h
 ɔ	e
 ƨ	i
 ⟜	d
@@ -480,7 +483,7 @@ E	k
 ♀	m
 ħ	a
 ɛ	c
-⊙	h
+Θ	h
 ɔ	e
 8	s
 €	z
@@ -505,7 +508,7 @@ E	k
 8	s
 ⊏	t
 ɔ	e
-⊙	h
+Θ	h
 ɔ	e
 7	n
 ɔ	e
@@ -521,6 +524,7 @@ E	k
 ʃ	f
 ƨ	i
 7	n
+⟜	d
 8	s
 ⊏	t
 θ	u
@@ -548,7 +552,7 @@ E	k
 8	?
 8	?
 θ	?
-ɥ	?
+7	?
 ƨ	?
 θ	u
 7	n
@@ -569,7 +573,7 @@ E	k
 ʃ	f
 8	s
 ɛ	c
-⊙	h
+Θ	h
 ꝏ	w
 †	b
 ɔ	e
@@ -579,7 +583,7 @@ E	k
 8	s
 8	s
 ɛ	c
-⊙	h
+Θ	h
 ɔ	e
 ƨ	i
 ⟜	d
@@ -639,7 +643,7 @@ E	k
 ħ	a
 9	r
 ɛ	c
-⊙	h
+Θ	h
 ƨ	i
 ɔ	e
 ƨ	i
@@ -673,7 +677,6 @@ E	k
 ⟜	d
 ɔ	e
 9	r
-ɔ	e
 7	n
 ♀	m
 ϶	o
@@ -746,6 +749,7 @@ E	k
 ɋ	l
 θ	u
 ƨ	i
+ɔ	e
 9	r
 ⊏	t
 ɛ	c
@@ -763,6 +767,7 @@ E	k
 ɋ	l
 θ	u
 ƨ	i
+ɔ	e
 9	r
 8	s
 ρ	p
@@ -794,7 +799,6 @@ E	k
 θ	u
 ɋ	l
 ƨ	i
-ɔ	e
 9	r
 8	s
 ɛ	c
@@ -866,6 +870,7 @@ E	k
 ħ	a
 7	n
 ♁	g
+⊙	h
 ⟜	d
 ɔ	e
 9	r
@@ -879,7 +884,7 @@ E	k
 ɔ	e
 8	s
 ɛ	c
-⊙	h
+Θ	h
 ϶	o
 ρ	p
 ʃ	f
@@ -937,8 +942,8 @@ E	k
 ϶	o
 9	r
 7	n
-϶	o
-⟜	d
+ɔ	e
+Θ	h
 ɔ	e
 9	r
 θ	u
@@ -960,6 +965,7 @@ E	k
 ħ	a
 7	n
 ♁	g
+⊙	h
 ⟜	d
 ɔ	e
 9	r
@@ -995,7 +1001,7 @@ E	k
 7	n
 ♁	g
 ɔ	e
-†	b
+b	b
 9	r
 ħ	a
 θ	u

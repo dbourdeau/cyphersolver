@@ -4,4 +4,4 @@
 <!-- measure: cipher_markup=⟦⟧ -->
 <!-- Conventions: NOTES.md, "Reading conventions"; the same reading line by line is in lines_f114r.md. -->
 
-Ein Gutten gerechten Warhafftigen Balsam zu machen, welcher weder lebendig noch todt faulen lest … zu einem Volkommenen elixir gemacht werden, als aus ⟦mirren⟧, ⟦safran⟧, Und ⟦aloepatico⟧. Und vonn ⟦zimetrinden⟧ … R. ⟦mirre⟧, ⟦aloepatico⟧, ⟦croci⟧, ⟦cinamomi⟧, Ana j. quart. Thue es in ein ⟦pellican⟧, in ⟦arena⟧, Las … zwen monat.
+Ein Gutten gerechten Warhafftigen Balsam zu machen, Welcher weder Lebendiges noch Todtes faulen lest. … zu einem Volkommenen elixir gemacht werden, als auß ⟦mirren, safran⟧, Und ⟦aloepatico⟧. Und vonn ⟦zimetrinden⟧, außerab(?) Kraft nun ein solches Kompt, folgen wir De eorum generatione. … Und Lassen also auß seinem anfang. R. ⟦mirre, aloepatico, croci, cinamomi⟧. Ana j. quart. Thue es in ein ⟦pellican⟧, in ⟦arena⟧, Las ascendire(n?) ein auf dz wenigst zwen monat, Darnach separiers per Alembicum, …
