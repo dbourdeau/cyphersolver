@@ -45,3 +45,4 @@
 - Transcribed scans 00098–00100 again from the full-size HAB files; kept `q`, `4` and `9` apart; joined words broken at a line end.
 - Rewrote `transcription_98_100.txt`, `decryption_98_100.txt` (by `decode.py`), `reading_98_100.md`, `translation_en_98_100.md`, `validation.tsv` and the notes on `9`, `q`, `4`, `e` and `z` in `key_extended.tsv`. No key value was changed.
 - New count: 178 of 225 words sure (0.791). `_validate.py`: pass, −2.456 per letter. The failed test of 27 Nov is now named in `outcome.validation`.
+- Blind second reading of the three scans by a separate Claude run: 1,257 of 1,267 signs agree. Two missed words added on 00099 (`+ft`, and `xf1ft` as a hole). Count now 179 of 227 (0.789, 48 holes); `_validate.py`: pass, −2.457 per letter.

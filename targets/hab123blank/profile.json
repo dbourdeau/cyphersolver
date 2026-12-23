@@ -52,7 +52,7 @@
     "source": "Butzmann, Die Blankenburger Handschriften, p. 131, notes cipher in earlier recipes without a reading; scans 00098-00100 located 2 Dec 2026 (Brice Dudout, PR #1027) and first transcribed and decoded 22 Dec 2026."
    },
    "length": {
-    "tokens": 1266,
+    "tokens": 1274,
     "distinct": 21,
     "unit": "symbols",
     "measured": true,
@@ -62,7 +62,7 @@
     "by": "llm from images",
     "source": "HAB digital library, diglib.hab.de/mss/123-blank/start.htm?image=00098 (scans 00098-00100; CC BY-SA 3.0 DE badge on scans, no images committed)",
     "image_quality": "good",
-    "notes": "Second transcription of 23 Dec 2026 by Claude (Anthropic) from enlargements of the full-size HAB files, after the review of PR #3191; made with the key and the first version known, so it is not blind. 225 cipher words. The first transcription (Gemini Helium High, 22 Dec 2026) is unchanged in verification/transcription_98_100_frozen.txt."
+    "notes": "Second transcription of 23 Dec 2026 by Claude (Anthropic) from enlargements of the full-size HAB files, after the review of PR #3191; made with the key and the first version known, so it is not blind. 227 cipher words. A blind second reading by a separate Claude run agrees on 1,257 of 1,267 signs and supplied two missed words. The first transcription (Gemini Helium High, 22 Dec 2026) is unchanged in verification/transcription_98_100_frozen.txt."
    }
   }
  ],
@@ -216,15 +216,16 @@
   },
   {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1167 tokens, 24 types, la order 4: reading -2.733 per letter; random keys -5.836 (z 6.1); key annealed onto shuffled ciphertext best -3.525 (mean -3.572, z 20.7); annealer on the real text -2.68. Verdict: pass.", "result": "worked"},
   {"date": "2026-12-23", "kind": "transcription", "what": "After the review of PR #3191: scans 00098-00100 transcribed again from the full-size HAB files, with q, 4 and 9 kept apart, and short passages left out on 22 Dec added (names in recipes 57-61, 63 and 67, the margin of f. 48v). 9 stands for q in no word. 178 of 225 cipher words sure (0.791, 47 holes); before, 115 of 211 (0.545).", "result": "worked"},
-  {"date": "2026-12-23", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py) on the second transcription: 1266 tokens, 21 types, la order 4: reading -2.456 per letter; random keys -5.816 (z 6.1); key annealed onto shuffled ciphertext best -3.557 (mean -3.596, z 60.0); annealer on the real text -2.456. Verdict: pass. The transcription was made with the key known. The pre-registered test of 27 Nov 2026 on f. 59v failed and stays failed.", "result": "worked"}
+  {"date": "2026-12-23", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py) on the second transcription: 1266 tokens, 21 types, la order 4: reading -2.456 per letter; random keys -5.816 (z 6.1); key annealed onto shuffled ciphertext best -3.557 (mean -3.596, z 60.0); annealer on the real text -2.456. Verdict: pass. The transcription was made with the key known. The pre-registered test of 27 Nov 2026 on f. 59v failed and stays failed.", "result": "worked"},
+  {"date": "2026-12-23", "kind": "transcription", "what": "Blind second reading of scans 00098-00100 by a separate Claude run that saw no key, transcription or notes: 1,257 of 1,267 signs agree. Two missed words added (+ft, and xf1ft as a hole): 179 of 227 sure (0.789, 48 holes). Validation run again on 1274 tokens: reading -2.457 per letter; random keys -5.815 (z 6.1); shuffled refit best -3.593 (mean -3.624, z 37.9). Verdict: pass.", "result": "worked"}
  ],
  "outcome": {
-  "validation": {"date": "2026-12-23", "model": "la", "file": "validation.tsv", "tokens": 1266, "types": 21, "tokens_per_type": 60.29, "score": -2.456, "nulls": {"random keys": {"n": 200, "mean": -5.816, "sd": 0.548, "max": -4.646, "z": 6.1, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.596, "sd": 0.019, "max": -3.557, "z": 60.0, "p": 0.1429}}, "power": -2.456, "verdict": "pass", "notes": "Scans 00098-00100, second transcription, made with the key known. FAILED EARLIER TEST: the pre-registered held-out test of 27 Nov 2026 on f. 59v gave 0.406 against a bar of 0.503 (prereg/RESULT.md); this pass does not undo it. claimed per-occurrence score -2.456; polyphony 0.0; 1 unread token left out; annealer on the real text from random keys reached -2.456"},
+  "validation": {"date": "2026-12-23", "model": "la", "file": "validation.tsv", "tokens": 1274, "types": 21, "tokens_per_type": 60.67, "score": -2.457, "nulls": {"random keys": {"n": 200, "mean": -5.815, "sd": 0.547, "max": -4.664, "z": 6.1, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.624, "sd": 0.031, "max": -3.593, "z": 37.9, "p": 0.1429}}, "power": -2.457, "verdict": "pass", "notes": "Scans 00098-00100, second transcription, made with the key known. FAILED EARLIER TEST: the pre-registered held-out test of 27 Nov 2026 on f. 59v gave 0.406 against a bar of 0.503 (prereg/RESULT.md); this pass does not undo it. claimed per-occurrence score -2.457; polyphony 0.0; 1 unread token left out; annealer on the real text from random keys reached -2.457"},
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Key rebuilt from the cipher of the pages themselves (f. 59v by Brice Dudout; extended and confirmed on ff. 48v-49v and cross-folio headings on scans 00101-00117 by Jakub Frąckiewicz), with the clear Latin and German around the cipher as context; no key, gloss or clear copy found.",
-  "key_evidence": "Official statistical validation (docs/_validate.py) passes on scans 00098-00100 (1,266 signs, second transcription; z = 6.1 vs 200 random keys, z = 60.0 vs 6 annealed shuffled-ciphertext refits), while the pre-registered held-out test of 27 Nov 2026 on f. 59v failed (0.406 against 0.503); verification/key_from_98_100.tsv scores z = +5.59 (beats 200/200 random keys) on f. 59v in control_test.py; key_extended.tsv also reads cipher headings and names on scans 00101, 00103, 00104, and 00117.",
+  "key_evidence": "Official statistical validation (docs/_validate.py) passes on scans 00098-00100 (1,274 signs, second transcription; z = 6.1 vs 200 random keys, z = 37.9 vs 6 annealed shuffled-ciphertext refits), while the pre-registered held-out test of 27 Nov 2026 on f. 59v failed (0.406 against 0.503); verification/key_from_98_100.tsv scores z = +5.59 (beats 200/200 random keys) on f. 59v in control_test.py; key_extended.tsv also reads cipher headings and names on scans 00101, 00103, 00104, and 00117.",
   "contribution": [
    "transcription",
    "key recovered",
@@ -233,7 +234,7 @@
   "fraction_read": 0.627,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading.tsv (f. 59v, the counted read-in-part document): 106 sure of 169 cipher words (recounted 3 Dec 2026 after the review of PR #1027; 63 holes). Scans 00098-00100 (ff. 48v-49v, reading_98_100.md: 178 of 225 strictly sure, 0.791, 47 holes) are classed decoded, not read and left out of the headline read share; independent f. 59v cross-check reading_59v.md gives 104 of 152 strictly sure (0.684, 48 holes).",
+  "fraction_read_source": "reading.tsv (f. 59v, the counted read-in-part document): 106 sure of 169 cipher words (recounted 3 Dec 2026 after the review of PR #1027; 63 holes). Scans 00098-00100 (ff. 48v-49v, reading_98_100.md: 179 of 227 strictly sure, 0.789, 48 holes) are classed decoded, not read and left out of the headline read share; independent f. 59v cross-check reading_59v.md gives 104 of 152 strictly sure (0.684, 48 holes).",
   "first_break": true,
   "verification": ["historical consistency", "matched control", "statistical test"],
   "provenance": "contributed",
@@ -268,7 +269,7 @@
    {
     "item": "ff. 48v-49v (scans 00098-00100) single-letter slips and unresolved recipe words",
     "blocker": "workable",
-    "detail": "47 of 225 cipher words in reading_98_100.md are holes: 13 only because x is read as the letter x (borax, extractum, fixum, ex, fex, dixit), the rest slips of the writer, doubtful signs and names. A blind second reader has not checked the page."
+    "detail": "48 of 227 cipher words in reading_98_100.md are holes: 13 only because x is read as the letter x (borax, extractum, fixum, ex, fex, dixit), the rest slips of the writer, doubtful signs and names. A blind second AI reading agrees on 1,257 of 1,267 signs; no human palaeographer has checked the page."
    },
    {
     "item": "f. 59v unresolved cipher words",
@@ -317,10 +318,10 @@
     "translation": "translation_en_98_100.md",
     "language": "la",
     "state": "decoded, not read",
-    "read_share": 0.791,
-    "cipher_words": 225,
-    "holes": 47,
-    "summary": "Alchemical ingredient lists (oleum vitrioli, sal borax, alumen plumosum, sal armoniacum, sanguis draconis, sal alkali, salnitri, sal alembrot, cinobrii, sublimed mercury), recipe headings ('a cristoffero monacho', 'flamberger'), and short dissolution/coagulation notes in Latin with German terms. 115 of 225 cipher words strictly sure under key_extended.tsv (0.791, 96 holes); marked decoded, not read pending an enlarged re-transcription of single-letter slips.",
+    "read_share": 0.789,
+    "cipher_words": 227,
+    "holes": 48,
+    "summary": "Alchemical ingredient lists (oleum vitrioli, sal borax, alumen plumosum, sal armoniacum, sanguis draconis, sal alkali, salnitri, sal alembrot, cinobrii, sublimed mercury), recipe headings ('a cristoffero monacho', 'flamberger'), and short dissolution/coagulation notes in Latin with German terms. 179 of 227 cipher words strictly sure under key_extended.tsv (0.789, 48 holes); marked decoded, not read.",
     "note": "No reading_review self-assigned by contributor; independent cross-check of f. 59v is also provided in transcription_59v.txt, decryption_59v.txt, reading_59v.md (104 of 152 cipher words strictly sure, 0.684, 48 holes), and translation_en_59v.md."
    }
   ],

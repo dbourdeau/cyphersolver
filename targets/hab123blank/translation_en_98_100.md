@@ -104,7 +104,11 @@ of oil of vitriol
 not distilled
 until nothing of the gold
 remains at the bottom and
-all has passed over the alembic
+all has passed over through the alembic
+
+## Scan 00099 (f. 49r), recipe 53
+
+[Ueber?] (a name; the clear text around it says that this is his secret and that he later denied it)
 
 ## Scan 00100 (f. 49v), recipe 55
 

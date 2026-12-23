@@ -1,6 +1,6 @@
 # Reading of cipher passages on HAB Cod. Guelf. 123 Blank., scans 00098-00100 (ff. 48v-49v)
 
-Latin with a few German words, decoded with `key_extended.tsv` from `transcription_98_100.txt` (second transcription, 23 Dec 2026). Each word without brackets is the unedited decoding. Words that need a supplied or altered letter, words with `x` read as the letter x, and doubtful or unread words are in `[...]` and count as holes: **178 of 225 cipher words sure (0.791), 47 holes**. A word broken at a line end is written as one word. Clear Latin around the cipher is not repeated here.
+Latin with a few German words, decoded with `key_extended.tsv` from `transcription_98_100.txt` (second transcription, 23 Dec 2026). Each word without brackets is the unedited decoding. Words that need a supplied or altered letter, words with `x` read as the letter x, and doubtful or unread words are in `[...]` and count as holes: **179 of 227 cipher words sure (0.789), 48 holes**. A word broken at a line end is written as one word. Clear Latin around the cipher is not repeated here.
 
 ## Scan 00098 (f. 48v), left column
 
@@ -104,7 +104,11 @@ olei uittrioli
 non distillatum
 donec nichil solis
 in fundo remaneat et
-totus transierit alembicum
+totus transierit per alembicum
+
+## Scan 00099 (f. 49r), recipe 53
+
+[?ueber]
 
 ## Scan 00100 (f. 49v), recipe 55
 

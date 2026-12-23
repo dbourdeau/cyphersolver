@@ -162,11 +162,12 @@ Every letter supplied or altered against the unedited deterministic `decryption_
 
 The maintainers' review of PR #3191 found many misread signs. All cipher on the three scans was transcribed again from enlargements of the full-size HAB files (`max/00098`–`max/00100`, 2997 × 4178 px), by Claude (Anthropic) run by Jakub Frąckiewicz. The reader knew the key and the first version, so this is not a blind transcription, and no human palaeographer has checked it.
 
-- **Count:** 225 cipher words, **178 sure (0.791), 47 holes**. The count of 22 Dec was 115 of 211 (0.545).
+- **Count:** 227 cipher words, **179 sure (0.789), 48 holes** (178 of 225 before the blind reading below). The count of 22 Dec was 115 of 211 (0.545).
 - **Signs settled:** *fex aceti* (`4fx`), *fel uitri* (`4f8 xkctk`), *uittri* (`xkcctk`), *alumen plumosum* (`+8x9pdx9`), *capitis* (`2b+kckd`), *uiridis* (`xktk3kd`), *cum fermento* (`4ft9focp`), *alembicum* (`b8f91k2x9`), *donec nichil solis* (`3pof2 ok26k8 dp8kd`), *cinobrii* (`2kop1tkk`), *spiritus alummi et salnitri*, *facit residenciam*.
 - **Added passages:** names in recipes 57–61, 63 and 67 on 00100 (*iohannes mockner*, *mock*, *mocken*, *ueuer*), one word in recipe 67, and a line in the right margin of 00098. Whether *ueuer* is the "Jorg weber" named in clear on 00099 is open.
 - **Recipe 45:** `d26f3f8d 2po f+k8fo2kb9` reads *schedels con[tra] epilenciam*.
-- **Validation again (`docs/_validate.py`, 1,266 signs, 21 types):** reading −2.456 per letter; 200 random keys mean −5.816, max −4.646 (z = 6.1); 6 refits on shuffled text mean −3.596, max −3.557 (z = 60.0); annealer on the real text −2.456. Verdict: pass. Because the key was known during transcription, this shows that text and key fit each other, not an independent confirmation.
+- **Validation again (`docs/_validate.py`, 1,274 signs, 21 types):** reading −2.457 per letter; 200 random keys mean −5.815, max −4.664 (z = 6.1); 6 refits on shuffled text mean −3.624, max −3.593 (z = 37.9); annealer on the real text −2.457. Verdict: pass. Because the key was known during transcription, this shows that text and key fit each other, not an independent confirmation.
+- **Blind second reading (23 Dec 2026).** A separate Claude run was given only the three scans and a list of sign shapes, without key, transcription or notes. Compared sign by sign (T with t, j with 1 and z with 2 taken as one sign), it agrees with 1,257 of the 1,267 signs of the second transcription. It also found two words missing here, both confirmed on the scan and added: `+ft` (*per*) before *alembicum*, and `xf1ft` in recipe 53 on 00099 (perhaps the name *Ueber*, kept as a hole because the third sign is unclear). Both readings are by AI and may share errors; no human palaeographer has checked the page.
 - **Frozen files:** `verification/` is unchanged; `control_test.py` still uses it.
 
 ### Transcription doubts (23 Dec 2026)
@@ -174,4 +175,5 @@ The maintainers' review of PR #3191 found many misread signs. All cipher on the 
 - 00098 *xkcctk* after *quinta essencia*: the third sign is closed like an a. *sal alkuli*: `x` where *alkali* needs `b`.
 - 00098 `d8x9fo` (*alumen*): first sign a blot between d and b. `2f+f`: *cepe* or, with t, *cere*. `4xdx9`: first sign faint.
 - 00098 `dp8kd` after *fermento*: d or b. `df+ft b2kp`: *seper acio* as written, sense open. The end of the last line (`d+xd p kpxkd`) is partly blotted.
+- Signs the blind reading saw differently, kept as they were: 00098 `6x9boxd` (the o is a ring with a dot above, perhaps 8), `8b+kb` (first sign overwritten, perhaps d), `db8kctk` (the t is a cross like +), and the word after `6kftpo` in the margin. The cedilla-like tail on the c of *acetum* (`b2fex9`, 00099) was read there as plain c. `xf1ft` (00099, recipe 53): third sign 1, 7 or x.
 - 00100 `xfxtd k5t db8ok` (recipe 55): signs clear, sense open. `dkof 8bcftf` (*sine latere*): d or b, and c or t. `2tkdp4`: the first sign is a large z-shaped 2.
