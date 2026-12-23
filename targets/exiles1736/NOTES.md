@@ -50,3 +50,31 @@ Marked on 16 Nov 2026: 11 places in `reading.md`, with no letter of the text cha
 - [x] print: the contributor scanned Konopczyński (1909) for keywords and ran one web search on the names; no printed copy found; Polish editions of the 1733-36 correspondence not searched
 - [x] key-rebuild: the key was found by the contributor's count-matching solver on Polish next-letter counts on this letter alone (98.2% of letter tokens), and settled by reading the numbers against the Polish; a solver on a Polish model agrees on 93.1% of tokens
 - [x] retry: the doubtful groups were retried by the contributor against the scan; the project did not retry them
+
+## Independent check of the transcription on the scans, 23 Dec 2026
+
+Done by Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek). AI-assisted; no human palaeographer took part. Files are in `verification_kubafracek/`. The seven AGAD scans were read from local copies; no image is in the repository. Both transcriptions were made by AI models from the same scans, so errors common to such readers would not show here.
+
+**Blind step.** All 139 cipher rows of pages 1 to 8 (p1.05 to p8.11, the whole cipher text) were transcribed from the scans before any transcription, key, reading or note in this folder was opened. The column heading of `key.tsv` and one comment line of `codes.tsv` (no values) had been seen. The file is `blind_transcription.txt`, SHA-256 `ab1b52aeb591d189fe762d0eaf07a5bbd7c0c52b9a83dce64a1b61bfcc733aa4`; that it came first rests on our own record.
+
+**Result** (`compare.py`): 2,844 signs on each side, 2,843 equal, 1 different. Of 2,673 word divisions 2,661 are equal and 12 differ. Every difference was looked at again at two to three times size:
+
+- **p5.22: the code group is 156, not 136.** The middle digit has the raised flag of the 5 in "53" of the same row and not the round top of the 3s beside it. It is the same group as in p7.24. So the letter has no group 136, and 156 occurs twice.
+- Divisions: in 11 of the 12 places the scan shows what the blind pass has (`corrections.tsv`). In p3.12, between 8.45 and 3.45, no mark can be seen, so that place is open and was not changed. No division changes a letter; "między" (p1.23), "ieżeliby" (p6.01) and "defensionis" (p7.14) are now one word in the numbers too.
+- p4.13 does have 12, not 21, in "cza[s]": the slip is the writer's.
+
+`transcription_v2.txt` is the transcription with these 12 changes. `transcription.txt`, `decryption.txt`, `codes.tsv` and `reading.md` were left as they are. With `key.tsv` the blind transcription gives the letters of `decryption.txt` in 138 of 139 rows; the one different row is p5.22 (`check_changes.py`).
+
+**What 156 means for the open groups.** The value Warszawa was given to "136" for "iechać do [136] dla porozumienia się tamże cum ministris extraneis"; the clear text then says that the two lords left for Warsaw. That evidence belongs to 156. The other place, until now open, is "że [156] absolute non praetendit abdykacyi Stanisław[a]" and does not wish a general treaty (p7.24 to p8.02). "Warsaw" for the court of Augustus there fits, and the Saxon court was already one of the guesses for this group. One meaning therefore suits both places: **156 = Warsaw, or the court there (proposed, from context)**. Two uses are not a proof and no control is possible on them; "the court" as such would also suit both. If it is accepted, eight code groups stay unread instead of nine. 142 (p6.01, "w [142]") is read correctly on the scan, but its value Warszawa rests on that one place, and it is a second number for a name that already has one, so it is less sure than before.
+
+The other eight groups (145, 175, 195, 289, 505, 613, 715, 5455) and 675 were read alike by both sides and stay open. Read as undotted letters, as 435 and 4345 are, none gives a word. No value is proposed.
+
+**Clear text seen on the way** (not a full check; the clear parts were not transcribed blind):
+
+- p1.07 "Krociusinko donosząc" (file: Krociusienko donoszę); p1.09 "certum" (file: centum; the reading has certum); p1.16 "upacyfikowania prędszego, ginącey" (file: przedsięgo, gingcey; reading: [?uspokoienia]); p4.16 "nieszczęśliwych" (file: niecierpliwych; reading: [?nieszczęśliwych]). p1.24 "à Christianissimo Rege" is plain on the scan, so its [?] can go.
+- p2.16 has "cale", "wholly", where the file and the reading have "całe"; p5.13 "Odpowiedziały"; p7.16 "z Zaczesski" as far as the letters go (reading: [?zaczepki]), still doubtful.
+- P.S., p8.21: the name printed [?Pekrzyńska] ends clearly in "-hrynska", with h and no "krz". "Czehryńska", the wife of the starosta of Czehryń (Chyhyryn), is proposed; the first two letters are not clear.
+
+**Signature.** It is a monogram with an M and a closing loop like an O or b, after a large initial stroke. No name can be read; the gap stays. The third digit of the year has a round top and a base loop and can be read as 2 or 3; 1736 still rests on the contents.
+
+`fraction_read` was not changed. The third remaining gap asked for a check against the scans by a human; the check against the scans is now done, by an AI model, and the human one is still missing.
