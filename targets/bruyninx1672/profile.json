@@ -214,6 +214,12 @@
    "kind": "reading",
    "what": "Frozen rule applied to the second copy: 17 of 26, 5 of 14 and 4 of 4 cipher words sure; 7 more probable. New: \"fides gallica\" and \"Fransche hof\", with the opening numbers as written.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Not blind. Bruyninx, Vienna, 27 October 1672 (3.01.18 inv. 274, views 0019-0020), with the decipherment of the time; not used for the key. Rule hashed before copies and score, but its author had seen numbers and glosses. Frozen key: 94 of 106 letters (0.887); best of 200 shuffled alphabets 0.311; all 18 readable occurrences of known codes agree. New: ten codes sure, five probable. 213 (the Emperor) fills one hole: 18 of 26 in the Bruyninx letter.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -222,7 +228,7 @@
   "key_file": "key.tsv",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Key rebuilt from interlinear decipherments of the time in the same volume, tested on a held-out page, then applied unchanged.",
-  "key_evidence": "Held-out page 0.844 against 0.351 for the best of 200 shuffled alphabets; the same rule gives \"geassisteert van ... Bielke\" in a letter from Stockholm and \"fides gallica\" and \"Fransche hof\" in letters from Paris, none of them used to make it.",
+  "key_evidence": "Held-out page 0.844 against 0.351 for the best of 200 shuffled alphabets; the same rule gives \"geassisteert van ... Bielke\" in a letter from Stockholm and \"fides gallica\" and \"Fransche hof\" in letters from Paris, none of them used to make it; a glossed letter of October 1672 in another volume agrees at 0.887 (not blind).",
   "contribution": [
    "transcription",
    "key recovered"
@@ -237,7 +243,7 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "date": "1672",
-    "note": "Interlinear decipherments in NA 3.01.17 inv. 1611, views 0028-0029, 0074-0078 and 0092.",
+    "note": "Interlinear decipherments in NA 3.01.17 inv. 1611, views 0028-0029, 0074-0078 and 0092, and NA 3.01.18 inv. 274, views 0019-0020.",
     "published": false
    },
    {
@@ -258,10 +264,10 @@
     "reading": "reading_nl.md",
     "translation": "translation_en.md",
     "cipher_words": 26,
-    "holes": 9,
-    "read_share": 0.6538,
-    "summary": "Guarding the Rhine matters as much as guarding the Spanish Netherlands; an alliance with the Empire is needed; one prince should be assured against sudden attack, and can be sounded through the Baron van Schonborn in Vienna.",
-    "note": "Strict count: three of the nine holes are probable words."
+    "holes": 8,
+    "read_share": 0.6923,
+    "summary": "Guarding the Rhine matters as much as guarding the Spanish Netherlands; an alliance with the Empire is needed, with an offer to the Emperor and to one prince, who should be assured against sudden attack and can be sounded through the Baron van Schonborn in Vienna.",
+    "note": "Strict count: three of the eight holes are probable words."
    },
    {
     "doc": "haren",
@@ -296,7 +302,7 @@
   ],
   "gaps": [
    {
-    "item": "Codes 213, 222, 432, 435, 437, 791, 852, 1148",
+    "item": "Codes 222, 432, 435, 437, 791, 852, 1148",
     "blocker": "open-codes",
     "detail": "No gloss, or an unreadable one, on the views opened."
    },
@@ -311,9 +317,9 @@
     "detail": "Neighbouring views and Fruin and Japikse, Brieven aan Johan de Witt II (1922), still to be checked."
    }
   ],
-  "fraction_read": 0.591,
+  "fraction_read": 0.614,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "COUNTS.json: 26 of 44 cipher words sure over the three pieces (17 of 26; 5 of 14; 4 of 4). Probable words count as unread."
+  "fraction_read_source": "COUNTS.json: 27 of 44 cipher words sure over the three pieces (18 of 26; 5 of 14; 4 of 4). Probable words count as unread."
  }
 }
