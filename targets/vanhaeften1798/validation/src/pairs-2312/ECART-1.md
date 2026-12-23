@@ -1,0 +1,4 @@
+# Departure 1 from PREREG-VH-6 (2026-12-23 19:26:35 CET), H still unopened, no v4 yet
+The leaves grouped under N27 in the protocol are not all of N27. Each leaf was aligned alone (table v3) with five clear copies (feuilles.py). N27 = v0090 R + v0091 L + v0093 R, contiguous, 0-1025 of 1025 letters. v0090 L is N26 (letters 1345-1817 of 2476), directly before v0087 R + v0088 L (1817-2476). The missing middle of N26 is then v0085 L (full size, now copied) and v0089 R (1000 px only, left out: free gap). This choice uses v3 and learning pieces only.
+Test 1 is run again for N27 with these leaves, and on v0085 L + v0090 L for N26. The clear copies NOV14 and NOV24 are dated 12 and 23 November 1796.
+Addendum: v0089 R proved legible at 1000 px and is used (its marks are less certain); v0085 L and v0089 R copied by the operator, who had seen five lines of the clear copy of N27 and forty lines of the key, not the clear copy of N26.
