@@ -1,0 +1,239 @@
+{
+ "schema_version": 1,
+ "target": "binasco1600",
+ "title": "The Count of Binasco, Spanish ambassador in Genoa, to Philip III, 11 February 1600 (AGS EST,LEG,1430,169 and 170): two cipher letters read in part with the Cp.39 table of vivas1603",
+ "documents": [
+  {
+   "id": "L169",
+   "read": "read in part",
+   "shelfmark": "Archivo General de Simancas, EST,LEG,1430,169 (PARES 3666187)",
+   "date": "11 February 1600",
+   "year": 1600,
+   "country": "Italy",
+   "route": "Pedro González de Mendoza, Count of Binasco, Spanish ambassador (Genoa) -> Philip III",
+   "places": {
+    "from": "Genoa",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment found; PARES record and docket do not mention one."
+   },
+   "length": {
+    "tokens": 658,
+    "unit": "symbols",
+    "measured": true,
+    "file": "cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "PARES viewer images, saved one by one",
+    "image_quality": "good",
+    "notes": "Two transcriptions by two AI agents, the second without key or text: 904 of 905 groups equal over both letters. No person checked the signs."
+   }
+  },
+  {
+   "id": "L170",
+   "read": "read in part",
+   "shelfmark": "Archivo General de Simancas, EST,LEG,1430,170 (PARES 3666190)",
+   "date": "11 February 1600",
+   "year": 1600,
+   "country": "Italy",
+   "route": "Pedro González de Mendoza, Count of Binasco, Spanish ambassador (Genoa) -> Philip III",
+   "places": {
+    "from": "Genoa",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment found; PARES record and docket do not mention one."
+   },
+   "length": {
+    "tokens": 247,
+    "unit": "symbols",
+    "measured": true,
+    "file": "cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "PARES viewer images, saved one by one",
+    "image_quality": "good",
+    "notes": "Two transcriptions by two AI agents, the second without key or text: 904 of 905 groups equal over both letters. No person checked the signs."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Cp.39 (1595): three-digit groups for syllables in roughly alphabetical order; with two dots above, words or word beginnings; a few signs for single letters.",
+  "symbol_kind": "digits and symbols",
+  "digit_groups": {
+   "width": "3",
+   "separation": "spaces"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "word_division": "none",
+  "distinct_symbols": 267,
+  "diacritics": {
+   "used": true
+  },
+  "key_order": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found on 23 Dec 2026 in PARES records, this repository, DECODE's public list, Cryptiana or two web searches. The rest of legajo 1430 was not opened. The cipher, Cp.39, was partly published by S. Tomokiyo (Cryptiana) and G. Lasry (targets/sessa1597).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "sibling key",
+  "human_role": "Brice Dudout set the rules (protocol before measurement, controls, no image republished) and lent the browser. AI agents found the letters, transcribed twice, measured and read. No person checked the transcription or the reading.",
+  "models": [
+   "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout"
+  ],
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Both letters transcribed, then again by a second agent without key or text; 904 of 905 groups equal.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "key from source",
+   "what": "Table of vivas1603 (295 values, from a letter of 1603 and its decipherment of the time) applied unchanged.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "One measurement per letter, letter-trigram score of the decoded text against 200 shuffled keys: -2.958 against best -3.214 (no. 169), -2.908 against -3.280 (no. 170); coverage 0.853 and 0.822.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "fraction_read": 0.755,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "Words whose groups all come from the frozen key: 395 of 523 (words.py). With values proposed from context: 516 of 523, not tested.",
+  "key": "partial",
+  "method": "read with known key",
+  "method_basis": "The Cp.39 table of vivas1603, frozen before these letters were transcribed.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "verification": [
+   "matched control"
+  ],
+  "validation": {
+   "date": "2026-12-23",
+   "verdict": "pass",
+   "file": "MEASURE.txt",
+   "notes": "Contributor's test (not docs/_validate.py), bars set beforehand in PROTOCOL.md. It tests the 295 frozen values, not the 93 proposed ones. Hashes kept on this machine only."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "tomokiyo",
+    "role": "prior solution",
+    "note": "published part of the Cp.39 table, from BnF fr. 15972",
+    "source": "https://cryptiana.web.fc2.com/code/spanish3.htm"
+   },
+   {
+    "who": "lasry",
+    "role": "prior solution",
+    "note": "published part of the Cp.39 table, from BnF fr. 23054",
+    "date": "2026-10-10",
+    "source": "targets/sessa1597 (BnF cipher research report)"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "both letters transcribed and read in part with the vivas1603 table; 93 further values proposed",
+    "date": "2026-12-23"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "codes 199:, 687, 331, 293:, 576:, 239:, small triangle",
+    "blocker": "open-codes",
+    "detail": "One occurrence each; no value fits well enough."
+   },
+   {
+    "item": "93 values proposed from context",
+    "blocker": "workable",
+    "detail": "To be tested on another letter in Cp.39."
+   },
+   {
+    "item": "independent check of the reading",
+    "blocker": "workable",
+    "detail": "Read by one AI agent only."
+   }
+  ],
+  "notes": "No decipherment of the time was found; one may survive in the unopened part of legajo 1430.",
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "L169",
+    "label": "Binasco to Philip III, no. 169",
+    "transcription": [
+     "cipher.txt"
+    ],
+    "language": "es",
+    "reading": "reading_es.md",
+    "translation": "reading_en.md",
+    "state": "read in part",
+    "read_share": 0.768,
+    "summary": "The French ambassador to Rome in Genoa: talk of Henri IV's marriage, Saluzzo, peace with England; the wish of some Genoese for a resident French ambassador; Finale."
+   },
+   {
+    "doc": "L170",
+    "label": "Binasco to Philip III, no. 170",
+    "transcription": [
+     "cipher.txt"
+    ],
+    "language": "es",
+    "reading": "reading_es.md",
+    "translation": "reading_en.md",
+    "state": "read in part",
+    "read_share": 0.722,
+    "summary": "Baron Becaria's entry into the fief of Campi, Finale, Juan Ambrosio Doria, and the ambassador's journey avoiding the Grand Duke."
+   }
+  ]
+ }
+}
