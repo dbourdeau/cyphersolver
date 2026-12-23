@@ -32,6 +32,16 @@ Rule, measures and the two cipher copies were hashed locally before the scripts 
 
 The controls keep the blocks of three and shuffle the letters. The second figure is strict: a difference of spelling between cipher and clear copy (*avec* / *aueq*, *estre fait* / *faict*), a slip or a sign counts as a miss.
 
+## Second copy of the glosses
+
+After the test, another Claude agent copied the glossed lines again from the images; it states that it opened no earlier copy, key or note (`data/glosses_reader_L2.txt`). Compared with `scripts/compare_glosses.py`:
+
+- Numbers and signs: 653 in each copy, no difference. The division into 135 glossed words is the same.
+- Glosses: 5 of 135 differ in a letter. Four are one abbreviation written out differently (*voors.* / *voorss*). The fifth, scan 0165 right, is *uijtterste*: the image has two t, so the second copy is right and ours (*uijterste*) is wrong. The cipher itself has one t.
+- Key: no value changes. On the second copy the true key gets 0.950 on the training part and 0.937 on the held-out part (0.940 above); the best of 200 shuffled keys gets 0.293 and 0.299.
+
+The hashed gloss files are left as they were, with that error.
+
 ## Count
 
 With the frozen key alone: 770 words, elided words counted apart. 21 have a slip of the cipher clerk (*recetoir* for *recevoir*, *oayx* for *payx*), and 23 are signs or number codes that the glossed page does not give (*ao* the States, 244 Germany, the numbers of troops). That leaves 726 of 770 (94.3%), so the profile says "read in part" for the decode. The clear copies settle the rest. The clerk wrote two short passages twice.
