@@ -276,7 +276,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "Clear text of the time for scans 0006, 0007 and 0004 left only (scans 0004-0006). No key and no clear text found for the other pieces on 23 December 2026; most of the volume was not opened.",
+   "where": "Clear text of the time for scans 0006, 0007 and 0004 left only (scans 0004-0006). No key and no clear text found for the other pieces on 23 December 2026; most of the volume was not opened. The letters are known to historians: Levillain 2012 (https://journals.openedition.org/mcv/4682) cites and prints in part letters of inv. 417, but none of the cipher words read here.",
    "found": "before attempt",
    "used": true
   },
@@ -339,7 +339,13 @@
   {
    "date": "2026-12-23",
    "kind": "literature search",
-   "what": "Repository searched for the values of the key: nothing. DECODE: nothing. Web searches: nothing, inconclusive. Cryptiana, HCPortal and printed editions not searched.",
+   "what": "Repository searched for the values of the key: nothing. DECODE: nothing. Literature searched in part: Levillain 2012 cites and prints in part letters of inv. 417, writer anonymous. Malettke 1976, pp. 360-368, not seen. Cryptiana and HCPortal not searched.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Frozen reading compared with the passages printed by Levillain 2012 (letters of 4 and 13 May, 9 July and 8 November 1674): no cipher word covered, so none confirmed and none contradicted. No reading changed.",
    "result": "partial"
   }
  ],
@@ -375,7 +381,8 @@
    },
    {
     "item": "Name of the writer",
-    "blocker": "not-attempted"
+    "blocker": "workable",
+    "detail": "Not identified. Levillain 2012 leaves the writer anonymous; literature searched in part, hands not compared."
    }
   ],
   "texts": [
@@ -492,7 +499,15 @@
     "who": "dudout",
     "role": "new cipher",
     "date": "2026-12-23",
-    "note": "pieces found in inv. 417 and brought in"
+    "note": "pieces of inv. 417 brought in; new only in the sense of absent from DECODE and from this catalogue (the letters are known to historians, see Levillain 2012)"
+   },
+   {
+    "who": "levillain",
+    "role": "historical research",
+    "date": "2012",
+    "note": "cites and prints in part letters of inv. 417 (§ 19, 44 and 50), writer anonymous; no cipher word read here is covered",
+    "source": "https://journals.openedition.org/mcv/4682",
+    "published": true
    },
    {
     "who": "contemporary",

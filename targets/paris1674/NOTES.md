@@ -4,6 +4,8 @@ Nationaal Archief, The Hague, archive of the Grand Pensionary Gaspar Fagel, NL-H
 
 **What is new and what is not**
 
+- **The letters are known to historians.** C.-É. Levillain, "Une guerre souterraine contre Louis XIV. L'Espagne, la Hollande et les projets de révolte de 1674", *Mélanges de la Casa de Velázquez* 42-2 (2012), https://journals.openedition.org/mcv/4682, cites and prints in part letters of inv. 417, as "anon. à Fagel" (see "Comparison with Levillain 2012"). He names no writer and does not mention a cipher.
+- **"New cipher" here means only this:** absent from the DECODE public list and from the catalogue of this repository on 23 December 2026. It does not mean an unknown document.
 - **Already known in clear:** scan 0006 (slip), scan 0007 (letter, about 4 May 1674) and four cipher lines on scan 0004 left. The clear text of the time is on scans 0004 right, 0005 and 0006. No solution is claimed for them.
 - **The key** is taken from the slip and its clear text. We did not find it published.
 - **Read with that key:** scans 0014, 0016-0017, 0029-0030, 0052-0053, 0074-0076. We saw no clear text for them, but **most of the volume was not opened**, so one may exist. Of 257 cipher words, 186 are certain (72%), 70 probable, 1 not read.
@@ -64,6 +66,23 @@ One gloss of the time supports the key: "Sedan" stands in brown ink over 182 140
 - "conn:" before Wrangel is taken as *connétable*.
 - The dates of the undated slips are not known. They lie on letters of 15 October 1674 (0052-0053) and 18 January (0074-0076).
 
+## Comparison with Levillain 2012
+
+Done on 23 December 2026, after `decryption.tsv`, `decryption.txt`, `key.tsv` and `reading_fr.md` had been frozen and hashed. **No reading was changed.**
+
+| Levillain | letter cited | what he gives | in our pieces |
+|---|---|---|---|
+| § 19, n. 29 | 8 Nov. 1674 | short quotation: bills of exchange from Holland in Rohan's boxes | no piece of that date here |
+| § 44, n. 77-79 | 4 May 1674 | four short quotations: fear of a Dutch landing, Brittany, Brest, Bordeaux | none is in 0007 or in its clear text |
+| § 44, n. 80 | 13 May 1674 | one quotation: the people want peace with Holland | no piece of that date here |
+| § 50, n. 91 | 9 July 1674 | three words, "insultes du peuple" | 0029 line 19 has "insultes", in clear, without "du peuple" |
+
+- **Cipher words confirmed: 0. Contradicted: 0. Not covered: all, 87 in 0007 and 257 in the later pieces.** The article is therefore no check of the key or of the reading, for or against.
+- Words such as "milice", "paix" and "Brest" occur on both sides, but in other sentences. They are not counted.
+- His 4 May passages are not in 0007. He cites another letter, or leaves we did not open. A sheet lying under scan 0004 is headed "4 may de Paris", and the slip 0006, on landings on the coast, refers to a letter "de la mesme date". Our date for 0007, "about 4 May", stays an estimate.
+- 9 July: he may cite another letter of that day, or quote 0029 loosely. Not settled.
+- He does not say whether he read words in clear in the letters or a clear text of the time. His spelling is modernised.
+
 ## Transcription
 
 Claude Opus agents, from images about 4,400 pixels wide, two blind copies of every cipher piece and of the clear text. `transcription.txt` is copy A. The two copies are in `verification/`. **No person has checked them.** Words in clear were not proofread.
@@ -73,7 +92,9 @@ Claude Opus agents, from images about 4,400 pixels wide, two blind copies of eve
 - This repository at `3ad3984d`: every file with number-letter pairs (100,342 text files read) compared with this key; best agreement 31% of shared numbers, chance level. The same search finds a known key at 100%. A key shifted by a constant would not be found.
 - Inv. 417 is not in the repository, in `research/nationaal_archief/`, or in `na_hits.jsonl`.
 - DECODE public list, titles read: "Fagel" (90 records), "3.01.18" (85), "1674" (36), "1675" (4). No record of 3.01.18 inv. 417 or of letters from Paris to Fagel in these years.
-- Three web searches: nothing on these letters, inconclusive. Not checked: Cryptiana, HCPortal, printed editions, studies of the Dutch agents in France in 1674.
+- Literature, searched in part: Levillain 2012 (above), found after the reading was frozen. Ravaisson, *Archives de la Bastille*, vol. 7, Cauzé de Nazelle's memoirs (ed. Daudet, 1899) and L. Matte (1910) were searched as machine-read text for the names in the letters: nothing, inconclusive because the text is poor.
+- **Not seen:** Klaus Malettke, *Opposition und Konspiration unter Ludwig XIV. Studien zu Kritik und Widerstand gegen System und Politik des französischen Königs während der ersten Hälfte seiner persönlichen Regierung*, Göttingen, Vandenhoeck & Ruprecht, 1976 (Veröffentlichungen des Max-Planck-Instituts für Geschichte 49), pp. 360-368. According to Levillain (notes 86 and 90), these pages print two memoirs from another Fagel archive, NA 1.10.29 inv. 447 (nos. 55 and 52), not letters of inv. 417.
+- Not checked: Cryptiana, HCPortal, other studies of the Dutch agents in France in 1674.
 - Neighbouring views opened: 0004-0007, 0013-0018, 0029-0031, 0051-0054, 0073-0077. Not opened: 0008-0012, 0019-0028, 0032-0050, 0055-0072, 0078 onwards.
 
 Photographs: Nationaal Archief. No image is copied here.
@@ -82,7 +103,7 @@ Photographs: Nationaal Archief. No image is copied here.
 
 - 70 probable words and 1 not read - blocker: workable; a person could compare the doubtful numbers with the images.
 - The rest of the volume - blocker: not-attempted.
-- The writer's name - blocker: not-attempted.
+- The writer's name - not identified after a partial search of the literature; Levillain 2012 leaves him anonymous. Blocker: workable; compare the hands and look for a signature or receipts in the unopened scans.
 
 ## Files
 
