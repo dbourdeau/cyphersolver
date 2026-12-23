@@ -1,0 +1,288 @@
+{
+ "schema_version": 1,
+ "target": "costabili1491",
+ "title": "Beltrame Costabili to Eleonora d'Aragona, Esztergom 1491 (ASMo Ambasciatori Ungheria b. 2): key rebuilt from contemporary decipherments",
+ "documents": [
+  {
+   "id": "V2998",
+   "read": "not read",
+   "shelfmark": "ASMo Ambasciatori Ungheria b. 2, Costabili (1491) no. 37 (Vestigia 2998; MNL DF 295956)",
+   "date": "1 Nov 1491",
+   "year": 1491,
+   "country": "Ferrara",
+   "route": "Esztergom -> Ferrara",
+   "places": {
+    "from": "Esztergom",
+    "to": "Ferrara"
+   },
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear slip of the time laid on the letter",
+    "partial": false
+   },
+   "length": {
+    "tokens": 385,
+    "unit": "symbols",
+    "measured": false,
+    "file": "test/trans_v2998_blind.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Vestigia images",
+    "image_quality": "good",
+    "notes": "Blind copy by a second agent; line beginnings hidden by the folded slip"
+   }
+  },
+  {
+   "id": "V3005",
+   "read": "not read",
+   "shelfmark": "ASMo Ambasciatori Ungheria b. 2, Costabili (1491) no. 44a (Vestigia 3005; MNL DF 295963; DECODE R1167)",
+   "date": "22 Dec 1491",
+   "year": 1491,
+   "country": "Ferrara",
+   "route": "Esztergom -> Ferrara",
+   "places": {
+    "from": "Esztergom",
+    "to": "Ferrara"
+   },
+   "language": "Italian",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, no. 44b (Vestigia 4065)",
+    "partial": false
+   },
+   "length": {
+    "tokens": 809,
+    "unit": "symbols",
+    "measured": false,
+    "file": "test/train_v3005_r.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Vestigia images",
+    "image_quality": "good",
+    "notes": "Recto only, cipher words only, aligned with the clear copy"
+   }
+  },
+  {
+   "id": "V2745",
+   "read": "not read",
+   "shelfmark": "ASMo Ambasciatori Ungheria b. 2, Costabili (1488) no. 10 (Vestigia 2745; MNL DF 295721)",
+   "date": "13 May 1488",
+   "year": 1488,
+   "country": "Ferrara",
+   "route": "Esztergom -> Ferrara",
+   "places": {
+    "from": "unknown",
+    "to": "Ferrara"
+   },
+   "language": "Italian",
+   "pages": 4,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No gloss or slip in the eight photographs",
+    "partial": false
+   },
+   "length": {
+    "tokens": 24,
+    "unit": "symbols",
+    "measured": false,
+    "file": "v2745_signs.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Vestigia images",
+    "image_quality": "good",
+    "notes": "Three cipher words and a star; another cipher"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Simple substitution with a few homophones, single signs for ss, ll and qu, and code signs for persons; word gaps kept, clear words mixed in.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 34,
+  "diacritics": {
+   "used": true,
+   "note": "A crossed stem on b marks a null; a foot bar on q separates u/v from c."
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 4,
+   "kinds": [
+    "names",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "random",
+  "word_division": "kept",
+  "doubled_letters": "special signs for ss and ll",
+  "sibling_key": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Este decipherments of 1491: clear copy V4065 of V3005, clear slip on V2998. No key found in the repository, on DECODE's public pages or in Berzeviczy 1914.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout set the rules (protocol hashed before the test, held-out letter, blind copy). AI agents transcribed and aligned; no palaeographer checked.",
+  "tools": [
+   "test/measure.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout"
+  ],
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "literature search",
+   "what": "Repository, DECODE public list, Berzeviczy 1914 and the OCR of MDE II-IV searched: contemporary clears known, no key found.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "crib",
+   "technique": [
+    "manual reconstruction",
+    "plaintext matching"
+   ],
+   "what": "Key built from V3005 recto (191 cipher words, 809 signs) against the clear copy V4065.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Held-out V2998, blind copy of 385 signs, against its clear slip: agreement 0.863, best of 200 shuffled keys 0.235; criterion fixed beforehand (0.85).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Key applied to the 23 signs of V2745 (1488): no words; several signs are not in the key. Another cipher, too short to read.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "what": "Second independent copy of the two clears, differences settled on the images by a third reader: none of substance in the slip of V2998, 8 in V4065 p. 1 (191 words compared). No key value changes. For information, V2998 would score 0.867 with the reference corrected; 0.863 stays the declared result.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "validation": {
+   "date": "2026-12-23",
+   "verdict": "pass",
+   "notes": "Contributor's own protocol, hashed locally before the test, not docs/_validate.py. V2998, held out, against the clear slip: 0.863, best of 200 shuffled keys 0.235 (criterion 0.85). The key builder had seen the slip; the sign copy was blind."
+  },
+  "key": "recovered",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "Key rebuilt from the clear copy of V3005 made at Ferrara in 1491.",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "catalogue correction"
+  ],
+  "fraction_read": "unknown",
+  "verification": [
+   "contemporary decipherment",
+   "matched control"
+  ],
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Este chancery decipherments of 1491: clear copy V4065 and the slip on V2998",
+    "date": "1491"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "cipher of V2998 and of V3005 recto; key rebuilt from the contemporary clears",
+    "covers": "V2998, V3005",
+    "date": "2026-12-23"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "V3005 pp. 2-3 not transcribed",
+    "blocker": "workable",
+    "detail": "covered by the clear copy V4065"
+   },
+   {
+    "item": "V4065 line 14: one word lost in a tear",
+    "blocker": "illegible"
+   },
+   {
+    "item": "signs H, D and the two forms of -e",
+    "blocker": "workable"
+   },
+   {
+    "item": "V2745: 23 signs of another cipher",
+    "blocker": "too-short"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "V2998",
+    "label": "Costabili to Eleonora d'Aragona, Esztergom, 1 Nov 1491",
+    "transcription": "test/trans_v2998_blind.txt",
+    "decryption": "v2998_decryption.txt",
+    "contemporary": "test/slip_v2998.txt",
+    "reading": "v2998_reading.txt",
+    "translation": "v2998_en.md",
+    "language": "it",
+    "state": "decoded, not read",
+    "summary": "Mafio dal Naso says at Milan that King Vladislaus gave no promise to Queen Beatrice; she still hopes for a settlement and keeps giving presents. Deciphered in 1491."
+   },
+   {
+    "doc": "V3005",
+    "label": "Costabili to Eleonora d'Aragona, 22 Dec 1491: recto, cipher words only",
+    "transcription": "test/train_v3005_r.txt",
+    "decryption": "v3005_r_decryption.txt",
+    "language": "it",
+    "state": "decoded, not read",
+    "summary": "Training page of the key: the king's envoys excuse his absence and put the queen off to the coming diet. Deciphered in 1491 (V4065)."
+   }
+  ],
+  "key_file": "key.tsv",
+  "key_evidence": "Rebuilt from V3005 recto against its contemporary clear copy; held-out test on V2998: 0.863, best of 200 shuffled keys 0.235."
+ }
+}
