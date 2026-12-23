@@ -1,0 +1,164 @@
+{
+ "schema_version": 1,
+ "target": "geheimschrift1932",
+ "title": "Private letter in signs, 1932 (Dresden, Forum Polizeigeschichte Sachsen, inv. 14-20): read with the key written on the police board, completed by the letter t; text not published",
+ "documents": [
+  {
+   "id": "14-20",
+   "read": "read",
+   "shelfmark": "Dresden, Forum Polizeigeschichte Sachsen, inv. 14-20",
+   "date": "undated; police file number of 1932",
+   "year": 1932,
+   "country": "Germany",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 1480,
+    "unit": "symbols",
+    "measured": false,
+    "file": "withheld: private letter; the full text is available on request"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://sachsen.museum-digital.de/object/10530",
+    "image_quality": "good",
+    "notes": "pale ink, legible at full size; the transcriber knew the key; four corrections after decoding, one after a blind second reading by the same model; not published (private letter)"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One invented sign per letter, with single signs for ch, sch and st; dots for umlauts",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 27,
+  "diacritics": {
+   "used": true,
+   "note": "two dots above a, o, u make the umlaut"
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "The key is on the board; the museum record says the decipherment is missing. Prior art, 22 Dec 2026: catalogue.json, targets/ and research/ of this repository (main af3a072de33), open pull requests by title and folder, issues by search; Cryptiana (unsolved.htm and the German page, live); Klaus Schmeh's blog, by its search box; one general web search. Not checked: the live DECODE site, and HCPortal (the page did not load for a script).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "Brice Dudout chose the fund and set the rules (protocol before measure, held-out part, strict count). AI agents transcribed, decoded and wrote up.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "Letter transcribed from the full-size museum image.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "what": "Key written on the board applied (decode.py).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "hypothesis",
+   "what": "t, missing on the board, identified from the words; v has another shape in the letter.",
+   "result": "worked",
+   "technique": [
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "what": "2,000 shuffled keys: best 0.163 of words in a German list, against 0.915.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Blind second transcription by the same model: 306 of 316 words the same; differences settled on the shape of the signs.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "The key is written beside the letter on the police board; t is supplied from the letter.",
+  "key_evidence": "The key is written on the board, outside the letter.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "fraction_read": 0.975,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "308 of 316 cipher words sure after a blind second reading; the 8 probable words are holes; the text is withheld (private letter)",
+  "verification": [
+   "matched control",
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "key written on the board, established by a Dresden police detective (file 55/32)",
+    "date": "1932"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "date": "2026-12-22",
+    "note": "transcription, letter t added to the key and reading, with Claude Opus 5.6 agents; text not published"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "14-20",
+    "label": "Letter in signs, 1932",
+    "language": "de",
+    "state": "read",
+    "summary": "A personal letter about everyday matters, among them a planned journey and money.",
+    "read_share": 0.975,
+    "cipher_words": 316,
+    "holes": 8,
+    "note": "strict count: 8 probable words are holes; the text is not published (private letter), available on request"
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image in the repository (museum rights: RR-F). Transcription, clear text and translation left out: private letter. The full text is available on request."
+ }
+}
