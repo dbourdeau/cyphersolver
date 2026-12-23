@@ -768,6 +768,22 @@
    "kind": "filed-elsewhere",
    "matches_commit": null,
    "reason": "moved unchanged (git mv) to targets/cervantes1885/texts/DLI.2.333.1.txt, which matches the recorded hash, in the one key, one entry split of 21 Dec 2026 (round-20 review, owner's decision): Cervantes's two-digit telegram DLI.2.333.1 moved to targets/cervantes1885 and DLI.4.649.1 (1886 table) taken off the documents and Full texts."
+  },
+  {
+   "manifest": "targets/bavariatelegraph1863/verification/1866/PREREG-2.sha256",
+   "file": "targets/bavariatelegraph1863/verification/1866/PREREG-2-ADDENDUM.md",
+   "sha256": "db0daa738efd244a21132a2fb48ed1c28d5fd6c2ef320d5a80c055bfb9d28580",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "one line added after the table was frozen and before the measurement (two pieces dropped for want of a clear text); the file matches GEL-test2.sha256 in the same folder"
+  },
+  {
+   "manifest": "targets/bavariatelegraph1863/verification/1866/GEL-test1.sha256",
+   "file": "targets/bavariatelegraph1863/verification/1866/test1.py",
+   "sha256": "8e0e218e9296b77b5ab1ea2e61ffc6a464ba2424f83d09756c54098a6a199c94",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "one import line added after the first freeze and before the run; the second hash of the file in the same manifest matches"
   }
  ]
 }
