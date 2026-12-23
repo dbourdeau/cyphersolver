@@ -1,6 +1,6 @@
 # Viktor Kopp (relaying Paweł Łapiński and Rubinstein) to Georgy Chicherin and Andrey Lezhava, Berlin to Moscow, 14 December 1920: SALAMBO Radiogram No. 737 on Polish plans to intern Poles in the future Soviet embassy in Warsaw and a defective-goods ultimatum (CAW-WBH I.301.8.660/6 pp. 78–79, catalogue 11234)
 
-Status: read in part (`35 / 87` exact words = `40.23%`, `393 / 524` exact scored cells = `75.0%`, `0.0%` unmarked differences).
+Status: decoded, not read (`35 / 87` exact words = `40.23%`, `393 / 524` exact scored cells = `75.0%`, `0.0%` unmarked differences).
 
 [Reading](reading.md) · [English Translation](translation.md) · [Mechanical Decryption](decryption.txt) · [Transcription](transcription.txt) · [Column Order](key.json)
 
@@ -37,7 +37,7 @@ Transmitted by Viktor Kopp in Berlin to Georgy Chicherin in Moscow (14 December 
 - [x] siblings — Cross-checked all 23 remaining `I.301.8.660/6` SALAMBO intercepts in Batch 66 and all repository SALAMBO folders by 2-digit indicator prefix, establishing the exact Key `75` match with `targets/lezhava1920no7796/key.json (SALAMBO Key 75, indicator 75155, width 15)`.
 - [x] clear-pages — Inspected clear German/Russian routing headers, word counts, spoken indicators, and signed closes across both rendered PDF pages.
 - [x] known-keys — Screened all 203 repository column permutations; Key `75` (`width = 15`) uniquely decodes the `533`-cell grid end-to-end.
-- [x] print — Checked published Soviet diplomatic series references (`DVP SSSR` vol. III, Matveev 2017) noted in repository `PRIOR_ART` records; no prior decipherment of Catalogue `#11234` exists.
+- [n/a] print: Checked repository `PRIOR_ART` summaries only; `DVP SSSR` vol. III and Matveev (2017) page ranges were not consulted directly offline.
 - [x] key-rebuild — Verified exact ragged column heights (`divmod(533, 15)`) and zero-modification transfer of `[6, 8, 0, 4, 1, 10, 11, 12, 3, 7, 13, 9, 14, 5, 2]` across two 5,000-trial controls (`z = 9.87` and `z = 10.69`).
 - [x] retry — Re-inspected high-resolution 2.0x page renders line-by-line to verify short groups, line-break joins, Kurrent diacritics, and overstrikes without promoting contextual restorations to exact words.
 - [ ] physical — Outgoing/incoming Moscow NKID file copies (AVP RF / RGASPI) and TNA HW 12 intercepts remain unconsulted offline.

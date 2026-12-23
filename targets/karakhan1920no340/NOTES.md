@@ -1,6 +1,6 @@
 # Lev Karakhan (relaying Karl Radek, Deputy Chairman of Tsentroevak) to Viktor Kopp for Alexander Eiduk, Moscow to Berlin, 14 November 1920: SALAMBO Radiogram No. 340 on repatriating 300 Russian POWs from Northern Schleswig via Germany (CAW-WBH I.301.8.660/6 pp. 116–117, catalogue 6864)
 
-Status: read in part (`50 / 142` exact words = `35.21%`, `553 / 779` exact scored cells = `71.0%`, `0.0%` unmarked differences).
+Status: decoded, not read (`50 / 142` exact words = `35.21%`, `553 / 779` exact scored cells = `71.0%`, `0.0%` unmarked differences).
 
 [Reading](reading.md) · [English Translation](translation.md) · [Mechanical Decryption](decryption.txt) · [Transcription](transcription.txt) · [Column Order](key.json)
 
@@ -37,7 +37,7 @@ Transmitted by Lev Karakhan in Moscow to Viktor Kopp in Berlin (14 November 1920
 - [x] siblings — Cross-checked all 23 remaining `I.301.8.660/6` SALAMBO intercepts in Batch 66 and all repository SALAMBO folders by 2-digit indicator prefix, establishing the exact Key `05` match with `targets/chicherin1920no7808/key.json (SALAMBO Key 05, indicator 05538, width 25)`.
 - [x] clear-pages — Inspected clear German/Russian routing headers, word counts, spoken indicators, and signed closes across both rendered PDF pages.
 - [x] known-keys — Screened all 203 repository column permutations; Key `05` (`width = 25`) uniquely decodes the `780`-cell grid end-to-end.
-- [x] print — Checked published Soviet diplomatic series references (`DVP SSSR` vol. III, Matveev 2017) noted in repository `PRIOR_ART` records; no prior decipherment of Catalogue `#6864` exists.
+- [n/a] print: Checked repository `PRIOR_ART` summaries only; `DVP SSSR` vol. III and Matveev (2017) page ranges were not consulted directly offline.
 - [x] key-rebuild — Verified exact ragged column heights (`divmod(780, 25)`) and zero-modification transfer of `[14, 22, 2, 17, 5, 3, 23, 1, 19, 0, 12, 24, 21, 7, 9, 13, 4, 20, 15, 8, 10, 6, 16, 18, 11]` across two 5,000-trial controls (`z = 9.57` and `z = 9.79`).
 - [x] retry — Re-inspected high-resolution 2.0x page renders line-by-line to verify short groups, line-break joins, Kurrent diacritics, and overstrikes without promoting contextual restorations to exact words.
 - [ ] physical — Outgoing/incoming Moscow NKID file copies (AVP RF / RGASPI) and TNA HW 12 intercepts remain unconsulted offline.

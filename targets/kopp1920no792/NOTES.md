@@ -38,7 +38,7 @@ Relayed by Viktor Kopp in Berlin to Georgy Chicherin in Moscow (Poznań typed in
 - [x] siblings — Cross-checked all 23 remaining `I.301.8.660/6` SALAMBO intercepts in Batch 66 and all repository SALAMBO folders by 2-digit indicator prefix, establishing the exact Key `89` match with `targets/kopp1920no551/key.json (SALAMBO Key 89, indicator 89376, width 22; also shared by targets/chicherin1920no10453/key.json, indicator 89438)`.
 - [x] clear-pages — Inspected clear German/Russian routing headers, word counts, spoken indicators, and signed closes across both rendered PDF pages.
 - [x] known-keys — Screened all 203 repository column permutations; Key `89` (`width = 22`) uniquely decodes the `979`-cell grid end-to-end.
-- [x] print — Checked published Soviet diplomatic series references (`DVP SSSR` vol. III, Matveev 2017) noted in repository `PRIOR_ART` records; no prior decipherment of Catalogue `#6693` exists.
+- [n/a] print: Checked repository `PRIOR_ART` summaries only; `DVP SSSR` vol. III and Matveev (2017) page ranges were not consulted directly offline.
 - [x] key-rebuild — Verified exact ragged column heights (`divmod(979, 22)`) and zero-modification transfer of `[12, 0, 7, 1, 15, 8, 2, 17, 3, 19, 13, 4, 18, 14, 5, 11, 16, 9, 20, 6, 21, 10]` across two 5,000-trial controls (`z = 20.08` and `z = 20.64`).
 - [x] retry — Re-inspected high-resolution 2.0x page renders line-by-line to verify short groups, line-break joins, Kurrent diacritics, and overstrikes without promoting contextual restorations to exact words.
 - [ ] physical — Outgoing/incoming Moscow NKID file copies (AVP RF / RGASPI) and TNA HW 12 intercepts remain unconsulted offline.
