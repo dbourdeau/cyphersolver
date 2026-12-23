@@ -285,3 +285,13 @@ Images taken by hand by Brice Dudout; work by Claude agents (Opus 5.6). Files, r
 - **Proposed, not applied** (`hand_images_2312/key_proposals.tsv`): 291 = *sl* (not *sk*), 132 = *få* (not *fu*), 215 = *mb* (not *må*), each from a gloss already filed; eight new values from context, of which 124 = *fl* stands in three places. 291 = *sl* would also close `s{+l}ike` in 5873.
 - **Two more glossed leaves:** 00142L (gives 116 = *ex* its first gloss, *at expediera*) and 00157R (*anslag*, 291 = *sl*).
 - 347 (a place), 367 and 368 (troops) stay open. The counts of the six catalogued letters and `profile.json` are not changed here.
+
+### The same day: glossed copies of 134 and 157L, and 143L
+
+Files: `hand_images_2312/second_batch/`. Key v4 and all counts above unchanged.
+
+- **134 and 157L have a period clear text**, on 00135R-00136R and 00158L. Neither is a first reading. 00158L is glossed and not in the v4 list.
+- **Agreement with the gloss, frozen reading:** 134, 199 of 203 sure words (98.0%), or 199 of 217 glossed words (91.7%) if every word not marked sure counts as wrong; 157L, 88 of 90 and 88 of 96.
+- **Confirmed by gloss, not applied:** 291 = *sl*, 132 = *få*, 215 = *mb*, 124 = *fl*, 74 = *bö*, 49 = *ac*, 240 = *ob*. **New:** 347 = *Helsingborg*, 367 = *cavalleriet*, 368 = *infanteriet* (by elimination). 59, 76, 73 and 208 stay open.
+- **00143L** is the end of 00142R, letter of 27 Jan 1679: 31 of 31 words with key v4; its last two passages repeat the glossed 00142L.
+- With 157L left out too, the test on 00142R and 00152R (158 groups) gives 0.6818 against 0.1825; computed after the fact.

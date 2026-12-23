@@ -4,16 +4,18 @@
 Key: Viktor Kvant's `key_sperling1679_v4.tsv`. Transcription, measure, reading and translation: Claude agents (Opus 5.6), for Brice Dudout.
 No person has checked the figures or the reading.
 
+**Added later the same day (`second_batch/`):** the glossed copies of 134 (135R-136R) and 157L (158L) and the end of 142R (143L). 134 and 157L are not first readings. The gloss agrees with 98.0% of the sure words of 134 and confirms seven proposed values. The counts below are left as measured.
+
 ## What each leaf is
 
 | leaf | letter | gloss known elsewhere? |
 |---|---|---|
-| 134L-R | end of the letter of 17 Jan 1679 | very probably the text of the glossed 00136L-R: strings that `glossed_attestations_v4.tsv` lists for those leaves stand here (*Malmö*, *defension*, *reqvireras*, *miöhl*, *post*, *icke alenast med Gudz hielp*), in the order of the line numbers given there. We have not seen 00135-00136. |
+| 134L-R | end of the letter of 17 Jan 1679 | very probably the text of the glossed 00136L-R: strings that `glossed_attestations_v4.tsv` lists for those leaves stand here (*Malmö*, *defension*, *reqvireras*, *miöhl*, *post*, *icke alenast med Gudz hielp*), in the order of the line numbers given there. Confirmed in `second_batch/`. |
 | 142L | end of the letter of 27 Jan 1679, two short passages | **glossed on the leaf**; not in the v4 list of glossed leaves |
-| 142R | first page of a doublet, after 18 Jan 1679; goes on overleaf (not seen) | none found |
+| 142R | first page of a doublet of the letter of 27 Jan 1679; goes on on 143L (`second_batch/`) | none found; 141R not seen |
 | 152L | end of the letter of 31 Jan 1679 | yes: its first 63 groups are, group for group, the end of the filed transcription of the glossed 00150R. Not counted as a reading. |
 | 152R | first page of a doublet, 3 Feb 1679; goes on on 00153L, the held-out passage of PR #3011 | none found |
-| 157L | end of the letter of 12 Feb 1679, with a postscript | none found; 00157R is the first page of a doublet of this letter, **glossed**, and not in the v4 list |
+| 157L | end of the letter of 12 Feb 1679, with a postscript | **yes, on 00158L** (`second_batch/`); 00157R is the first page of a doublet of this letter, **glossed**, and not in the v4 list |
 
 ## Test
 
@@ -64,6 +66,7 @@ The last column is for information: those values were found on these same leaves
 ## Open
 
 - The three corrections (291, 132, 215) rest on glosses already filed. They are not applied to the key. With 291 = *sl*, *slike* in 5873 is no longer a slip.
-- 347, 367 and 368 have no value. The glossed leaf after 00157R (00158) should repeat this passage; 00143 should have the end of 142R.
-- Slips or doubtful words: 310 for 210 (*låter*), 138 for 130 (*lefva*), an extra 35 before *utur*, no *e* in *entreprisen*, *ån* for *än*, and 300 read as a number.
-- Not checked: the clear text was not transcribed; DECODE and Cryptiana were not searched again for these four images.
+- 347, 367 and 368 had no value here; `second_batch/` gives them from the gloss of 158L.
+- Slips or doubtful words: 310 for 210 (*låter*), 138 for 130 (*lefva*), an extra 35 before *utur* (it belongs to the word before, *låtas*), no *e* in *entreprisen*, *ån* for *än*, and 300 read as a number.
+- Prior art, 23 Dec 2026: the public record list of DECODE and the 298 article pages of Cryptiana have no Sperling letter. DECODE lists unattributed 17th-century Swedish keys (*Chifferklaver låda II*) whose images we did not open.
+- Not checked: the clear text was not transcribed.
