@@ -1,6 +1,6 @@
-# fuentes1605: Philip III to the Count of Fuentes, governor of Milan, 1605-1606 (BNE Mss/8695, vol. 1): royal cipher, key proposed, not validated
+# fuentes1605: Philip III to the Count of Fuentes, governor of Milan, 1604-1607 (BNE Mss/8695, vol. 1): royal cipher, key proposed, not validated
 
-**Decoded, not read. Both held-out tests failed.** Each letter has a clear leaf of the time beside it in the volume (Fuentes's chancery decipherment, it seems). The text is theirs; no new reading is claimed. This folder gives a proposed key of the cipher and six transcriptions. The key falls short of the similarity bar on two letters it had not seen.
+**Decoded, not read. Test failed: all three held-out tests failed.** Each letter has a clear leaf of the time beside it in the volume (Fuentes's chancery decipherment, it seems). The text is theirs; no new reading is claimed. This folder gives a proposed key of the cipher and ten transcriptions. The key falls short of the similarity bar on each of the three letters it had not seen (0.796, 0.766, 0.764; bar 0.80).
 
 ## Documents
 
@@ -13,9 +13,13 @@ Biblioteca Nacional de España, Mss/8695, vol. 1 (papers of the Count of Fuentes
 | N16 | El Pardo, 30 Nov. 1606, copy of the letter to the Count of Benavente | PDF 881 (f. 930) | PDF 882 (f. 931) | 348 | learning |
 | N17 | El Pardo, 30 Nov. 1606 | PDF 884 (f. 934) | PDF 885 (f. 935) | 327 | learning |
 | N6 | Valladolid, 20 Jan. 1605 | PDF 848 (f. 891) | PDF 849 (f. 892) | 250 | test 1, then learning |
-| N19 | Valladolid, 6 Jan. 1605 | PDF 898 (f. 950) | PDF 899 (f. 951) | 273 | test 2 |
+| N19 | Valladolid, 6 Jan. 1605 | PDF 898 (f. 950) | PDF 899 (f. 951) | 273 | test 2, then learning |
+| N20 | 18 April 1607 | PDF 901 | PDF 902 (f. 955) | 222 | learning (round 3) |
+| N23 | Valladolid, 20 March 1605 | PDF 910-911 | PDF 911-912 | 759 | learning (round 3) |
+| N7 | undated copy: the Duke of Bouillon's offers, sent with N6 | PDF 850-851 | PDF 851-852 | 619 | learning (round 3) |
+| N4 | Valladolid, the 22nd (month not read; probably 1604, as the siege of Sluis is current) | PDF 33-34 (ff. 31-32) | PDF 34-35 (ff. 32-33) | 862 | test 3 |
 
-Subjects: Dutch settlements planned with French leave and the galleys of Genoa (N16, N17); the Duke of Lorraine's heir and the Mantua match (N9); the King of France and the English Catholics (N8); a paper sent by Archduke Albert (N6); the Duke of Bouillon and a letter of Baltasar de Zúñiga (N19).
+Subjects: Dutch settlements planned with French leave and the galleys of Genoa (N16, N17); the Duke of Lorraine's heir and the Mantua match (N9); the King of France and the English Catholics (N8); a paper sent by Archduke Albert (N6); the Duke of Bouillon and a letter of Baltasar de Zúñiga (N19); the Pope and Venice (N20); French designs on Italy and the Grisons (N23); the Duke of Bouillon's offers (N7); Carlos Henart, once secretary of Biron, and the Duke of Bouillon at Sedan (N4).
 
 The clear leaves are transcribed as running text, without the crossings-out. In N8 the clear leaf starts after the clear part of the letter. In N9 a few words of the clear leaf could not be read and are left out.
 
@@ -23,7 +27,7 @@ Images: the PDF was downloaded by hand from bnedigital.bne.es on 23 December 202
 
 ## The system
 
-Syllabic and homophonic, with a nomenclator (`key.tsv`, 232 values):
+Syllabic and homophonic, with a nomenclator (`key.tsv`, 252 values):
 - numbers 1-89 in rows of five, consonant + vowel, some rows forward and some backward: 1-5 sa se si so su, 6-10 tu to ti te ta, 16-19 ma me mi mo, 20-24 bu bo bi be ba, 25-29 da de di do du, 50-54 cu co ci ce ca, 60-64 na ne ni no nu, 65-69 pu po pi pe pa, 70-74 ru ro ri re ra, 80-84 lu lo li le la. The rows 11, 30, 35, 40, 45, 55, 75 and 85 are less sure (status `grid` means the value is inferred from the row and was never seen in a learning letter);
 - signs for single letters: q n, V and a crossed 4 e, 90 e or a, 97 and 289 s, 311 and f r, r o, m i, 94 l, 95 m, 99 y, d u, D d;
 - words: 101, 500-502 que, 504-506 de, 237 para, 172 duque, 212 estado, sas *rey de Francia*, dir *Francia*, Ko pro, Ke pre, and so on;
@@ -38,9 +42,12 @@ Syllabic and homophonic, with a nomenclator (`key.tsv`, 232 values):
 3. N6 then became a learning letter (`v2/align_N6.txt`): 22 values added (key v2).
 4. **Test 2** (`PROTOCOL-2.md`, `MEASURE-N19.txt`). Key v2 hashed before PDF 898-899 were opened. Coverage 0.908, similarity 0.766, best of 200 shuffled keys 0.306. **Failed** on similarity. The decode follows the clear leaf closely in its second half; in its first lines the cipher order and the clear leaf differ in places (the transcription of those lines may be at fault; it was not corrected after the test).
 
-`python3 score.py N19` repeats test 2. To repeat test 1, run `score.py N6` in a copy of the folder where `v2/key_v1.tsv` is renamed `key.tsv`. All hashes are in `FREEZE.txt`; a trailing space was later removed from `learn.py`, so its hash differs.
+5. N19 then became a learning letter, with three more letters and their clear leaves (N20, N23, N7; `v2/align_v3.txt`): 20 values added by hand (key v3, 252 values; key v2 kept as `v2/key_v2.tsv`, its build script as `v2/build_key_v2.py`).
+6. **Test 3** (`PROTOCOL-3.md`, `MEASURE-N4.txt`), the last one. Key v3, scorer and protocol hashed before PDF 33-35 were opened. Coverage 0.957, similarity 0.764, best of 200 shuffled keys 0.295. **Failed** on similarity. 37 groups had no value (marked signs, rare words). Deviation, written in `PROTOCOL-3.md` before the clear leaf was read: one crop of the cipher page also showed the first words of about twenty lines of the clear leaf; the cipher was transcribed after that. The key was already hashed.
 
-The bars were met on the learning letters (0.98-1.00), as expected, and both test letters are far above the shuffled keys (0.31). The key works in the main, but it was not shown to be complete enough at the bar set beforehand.
+`python3 score.py N4` repeats test 3. To repeat test 2, use `v2/key_v2.tsv` as `key.tsv`. To repeat test 1, run `score.py N6` in a copy of the folder where `v2/key_v1.tsv` is renamed `key.tsv`. All hashes are in `FREEZE.txt`; a trailing space was later removed from `learn.py`, so its hash differs.
+
+With key v3 the first five learning letters score 0.98-1.00, but the four added in round 3 score only 0.84-0.89 (N19 0.836, N20 0.894, N23 0.853) and N7 0.564, although the key was drawn from them. All three test letters are far above the shuffled keys (about 0.30). Three tests, three failures at about the same level (0.76-0.80) while the key grew from 213 to 252 values: the gap is probably not only missing values. Likely causes, not separated here: errors in a single transcription of long cipher pages, homophones and word signs still unknown, and clear leaves that do not follow the cipher word for word (N7 is a copy whose clear may be a different version). The key works in the main, but it was not shown to be complete enough at the bar set beforehand.
 
 ## Limits
 

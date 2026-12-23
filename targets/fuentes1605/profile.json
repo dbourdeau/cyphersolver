@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "fuentes1605",
- "title": "Philip III to the Count of Fuentes, governor of Milan, 1605-1606 (BNE Mss/8695, vol. 1): royal cipher, key proposed from the decipherments of the time, not validated",
+ "title": "Philip III to the Count of Fuentes, governor of Milan, 1604-1607 (BNE Mss/8695, vol. 1): royal cipher, key proposed from the decipherments of the time, not validated",
  "documents": [
   {
    "id": "N8",
@@ -204,7 +204,143 @@
     "by": "llm from images",
     "source": "BNE digital copy (PDF), downloaded by hand",
     "image_quality": "good",
-    "notes": "Use: held out in test 2 (failed). One transcription by an AI agent; no person checked the signs."
+    "notes": "Use: held out in test 2 (failed), then learning. One transcription by an AI agent; no person checked the signs."
+   }
+  },
+  {
+   "id": "N20",
+   "read": "not read",
+   "shelfmark": "Biblioteca Nacional de España, Mss/8695, vol. 1, PDF 901",
+   "date": "18 April 1607",
+   "year": 1607,
+   "country": "Spain",
+   "route": "Philip III (countersigned Pedro Franqueza) -> Count of Fuentes, governor of Milan",
+   "places": {
+    "to": "Milan",
+    "from": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear leaf, f. 955 (PDF 902)"
+   },
+   "length": {
+    "tokens": 222,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcriptions/N20_cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BNE digital copy (PDF), downloaded by hand",
+    "image_quality": "good",
+    "notes": "Use: learning. One transcription by an AI agent; no person checked the signs."
+   }
+  },
+  {
+   "id": "N23",
+   "read": "not read",
+   "shelfmark": "Biblioteca Nacional de España, Mss/8695, vol. 1, PDF 910-911",
+   "date": "20 March 1605",
+   "year": 1605,
+   "country": "Spain",
+   "route": "Philip III (countersigned Pedro Franqueza) -> Count of Fuentes, governor of Milan",
+   "places": {
+    "from": "Valladolid",
+    "to": "Milan"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear leaf, PDF 911-912"
+   },
+   "length": {
+    "tokens": 759,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcriptions/N23_cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BNE digital copy (PDF), downloaded by hand",
+    "image_quality": "good",
+    "notes": "Use: learning. One transcription by an AI agent; no person checked the signs."
+   }
+  },
+  {
+   "id": "N7",
+   "read": "not read",
+   "shelfmark": "Biblioteca Nacional de España, Mss/8695, vol. 1, PDF 850-851, copy of the Duke of Bouillon's offers sent with N6",
+   "date": "undated (sent with the letter of 20 January 1605)",
+   "year": 1605,
+   "country": "Spain",
+   "route": "Philip III (countersigned Pedro Franqueza) -> Count of Fuentes, governor of Milan",
+   "places": {
+    "to": "Milan",
+    "from": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear leaf, PDF 851-852"
+   },
+   "length": {
+    "tokens": 619,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcriptions/N7_cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BNE digital copy (PDF), downloaded by hand",
+    "image_quality": "good",
+    "notes": "Use: learning. One transcription by an AI agent; no person checked the signs."
+   }
+  },
+  {
+   "id": "N4",
+   "read": "not read",
+   "shelfmark": "Biblioteca Nacional de España, Mss/8695, vol. 1, ff. 31-32 (PDF 33-34)",
+   "date": "22 [month not read], probably 1604 (from the content)",
+   "year": 1604,
+   "country": "Spain",
+   "route": "Philip III (countersigned Pedro Franqueza) -> Count of Fuentes, governor of Milan",
+   "places": {
+    "from": "Valladolid",
+    "to": "Milan"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear leaf, ff. 32-33 (PDF 34-35)"
+   },
+   "length": {
+    "tokens": 862,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcriptions/N4_cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BNE digital copy (PDF), downloaded by hand",
+    "image_quality": "good",
+    "notes": "Use: held out in test 3 (failed). One transcription by an AI agent; no person checked the signs."
    }
   }
  ],
@@ -234,7 +370,7 @@
    "present": true
   },
   "word_division": "none",
-  "distinct_symbols": 232,
+  "distinct_symbols": 252,
   "diacritics": {
    "used": true
   },
@@ -254,7 +390,7 @@
   "attack": "known plaintext",
   "human_role": "Brice Dudout downloaded the PDF by hand and set the rules (protocol before measurement, controls, no image republished). AI agents transcribed, aligned, measured and wrote. No person checked the transcription.",
   "models": [
-   "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout"
+   "Claude Opus 5.6 and 5.5 (Anthropic), agents run by Brice Dudout"
   ],
   "first_date": "2026-12-23",
   "last_date": "2026-12-23"
@@ -263,13 +399,13 @@
   {
    "date": "2026-12-23",
    "kind": "transcription",
-   "what": "Six cipher letters and their clear leaves transcribed once.",
+   "what": "Ten cipher letters and their clear leaves transcribed once.",
    "result": "worked"
   },
   {
    "date": "2026-12-23",
    "kind": "key from source",
-   "what": "Four letters aligned with their clear leaves; 213 values frozen (v1), then 232 after the first test (v2).",
+   "what": "Letters aligned with their clear leaves; 213 values frozen (v1), 232 after test 1 (v2), 252 after test 2 with three more learning letters (v3).",
    "result": "partial"
   },
   {
@@ -289,13 +425,22 @@
    ],
    "what": "Test 2, key v2 on the letter of 6 January 1605: coverage 0.908, similarity 0.766, best of 200 shuffled keys 0.306. Same bars. Failed.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Test 3 (third test, after two failures), key v3 on the letter of the 22nd, probably 1604 (ff. 31-32): coverage 0.957, similarity 0.764, best of 200 shuffled keys 0.295. Same bars. Failed. Part of the clear leaf was glimpsed before the cipher was transcribed (written in PROTOCOL-3.md).",
+   "result": "failed"
   }
  ],
  "outcome": {
   "class": "already solved",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Four letters aligned with their decipherments of the time; two held-out tests failed on the similarity bar.",
+  "method_basis": "Nine letters aligned with their decipherments of the time; three held-out tests failed on the similarity bar.",
   "contribution": [
    "transcription"
   ],
@@ -305,8 +450,8 @@
   "validation": {
    "date": "2026-12-23",
    "verdict": "fail",
-   "file": "MEASURE-N19.txt",
-   "notes": "Contributor's held-out tests (not docs/_validate.py). Test 1 (MEASURE-N6.txt) and test 2 (MEASURE-N19.txt) both failed: similarity 0.796 and 0.766 against a bar of 0.80; far above shuffled keys (0.31). Key proposed, not validated. Same agent transcribed and tested. Hashes kept on this machine only."
+   "file": "MEASURE-N4.txt",
+   "notes": "Contributor's held-out tests (not docs/_validate.py). Test 1 (MEASURE-N6.txt), test 2 (MEASURE-N19.txt) and test 3 (MEASURE-N4.txt) all failed: similarity 0.796, 0.766 and 0.764 against a bar of 0.80; far above shuffled keys (about 0.30). Key proposed, not validated. Same agent transcribed and tested. Hashes kept on this machine only."
   },
   "provenance": "mixed",
   "credits": [
@@ -314,12 +459,12 @@
     "who": "contemporary",
     "role": "prior solution",
     "note": "clear leaves beside each letter in Mss/8695, from which the key was drawn; names unknown",
-    "date": "1605-1606"
+    "date": "1604-1607"
    },
    {
     "who": "dudout",
     "role": "transcription",
-    "note": "cipher and clear leaves transcribed; key proposed, two held-out tests failed",
+    "note": "cipher and clear leaves transcribed; key proposed, three held-out tests failed",
     "date": "2026-12-23"
    }
   ],
@@ -327,12 +472,12 @@
    {
     "item": "key not validated",
     "blocker": "workable",
-    "detail": "Both held-out tests failed on similarity (0.796, 0.766; bar 0.80). A second transcription of the test letters, or a test on another letter, is needed."
+    "detail": "All three held-out tests failed on similarity (0.796, 0.766, 0.764; bar 0.80). Letters added to learning also stay at 0.84-0.89. A second, independent transcription is the next step, not more values."
    },
    {
     "item": "letters not transcribed",
     "blocker": "workable",
-    "detail": "At least ten more letters of 1604-1607 in the volume look to be in this cipher (PDF 33-35, 300, 850-852, 861-862, 877-880, 901-902, 904-905, 907-912), most with clear leaves."
+    "detail": "About six more letters of 1604-1607 in the volume look to be in this cipher (PDF 300, 861-862, 877-880, 904-905, 907-909), most with clear leaves."
    },
    {
     "item": "second transcription",
