@@ -42,6 +42,25 @@ In *nushadur* and *ishkhar* the stems that cross the underline are exactly those
 A blind agent measured the stems (`verification/stems`). They agree with the rule in these three words. The kha of *khall* is borderline, against the rule. The two of view 285 margin both cross, as *khar* wants. On view 288 none crosses, against *kurrath*.
 The rule was seen on some of the same groups, so it proves nothing yet. If it holds, the stems do the work of the loops in LJS 441.
 
+## Second search, whole volume (24 December 2026): no new group, so no new test
+A second protocol (key, stem rule, longer word list with *ishkhar*, thresholds) was hashed before any further view was opened. Blind AI readers then went through the 335 other views, two to an image, about 1,000 px a page.
+- Views 284, 285, 288 and 292 were hidden among them as a check: all four were found, with the same digits (285 line 16 read 544).
+- A second blind reader sorted the 19 doubtful places at full size. **No other underlined group of digits stands for a word.** They are dates, degrees, sums, talisman inscriptions and scribbles.
+- Nothing was measured. The key and the stem rule remain hypotheses, and this volume seems to hold no material to test them.
+- Limits: crowded margins could hide a small group; no person checked.
+
+## View 312: two words in invented signs, not the digit system
+Two recipes for growing melons in a buried skull hide whose skull it is. The signs stand in plain sentences, and a violet hand has put small letters above them.
+
+| Place | Signs, right to left | Violet marks, read blind (first choices) | Proposal |
+|---|---|---|---|
+| first recipe | I, dot, H, V with loops, H, H with two bars | k?, a or r, h?, r, d | ? + *mard*, man: doubtful |
+| second recipe | cross, H with two bars, V with loops | d?, d, m | *adam*, human being: doubtful |
+
+- Values if both hold: H = r, V with loops = m, H with two bars = d, cross = a. Three of the signs come back, and the values stay the same.
+- The blind reader gave d twice and r (once tied with a) for the H signs, but m for the V only once. The first sign (perhaps *pir*, old, or *sar*, head) is open, and so is the small oval after the first word.
+- Noticed after the sweep, by a model that knew the sentence: a lead, not a test. The sweep asked for digits, so other words in signs may have been missed.
+
 ## Transcription doubts
 - 285 line 16, digits 2 and 3 - read: 4 4; checked: image; copy B has 2 2
 - 285 line 9, middle sign - read: 9; checked: image; could be 6, 2 or 7
@@ -50,16 +69,18 @@ The rule was seen on some of the same groups, so it proves nothing yet. If it ho
 ## Prior work searched
 - 24 December 2026: this repository, its issues and pull requests: nothing on LJS 414. `ljs441` has the same letter values.
 - Penn's record on archive.org speaks of astronomy and astrology, not of recipes or cipher. A few web searches found nothing on code in this volume.
-- **Not consulted**: DECODE's own search, the OPenn page (connection dropped), Persian catalogues, and studies of code in Persian alchemy.
+- DECODE searched for Persian, LJS, Kislak: no record
+- **Not consulted**: the OPenn page (connection dropped), Persian catalogues, and studies of code in Persian alchemy.
 
 ## Remaining gaps
 - 285 line 9, middle sign - blocker: illegible
 - 288 line 2, digits clear but no word that fits - blocker: too-short
 - the glosses of views 284, 285, 288 and 292, for a reader of Persian - blocker: workable
-- groups elsewhere in the volume, for a new held-out test of the key and of the stems - blocker: not-attempted
+- view 312, first sign of the first word, and the violet marks, for a reader of Persian - blocker: workable
 
 ## Files
 `transcription.tsv`, `key.tsv`, `decryption.tsv`, `reading.md`, `translation.md`. In `verification/`, as they were made and partly in French: protocol, word list, script and result, the two copies of the digits, the two readings of the glosses, the stems. The script expects its own folder as working directory.
+`verification/second_search/`: second protocol, word list, unused script, the four sweeps, the sorting, the blind reading of view 312.
 The hashes are local, with no outside time stamp:
 - `PROTOCOLE.md` f63d6b91baea122c1da632a284f5447c7a7fdc0272790c1e98e98b2962e37a19
 - `lexique.txt` f9d4093ce115c0aa950db254ee0705a5580645fc7e35b9d666b459e3e2b10d91
@@ -71,3 +92,6 @@ The hashes are local, with no outside time stamp:
 - `resultat.json` 573755a3d0ed4b3e1daf4f4b5a0afe4e621af06e255a858ebd134f94e7c99a7e
 - `PROTOCOLE-2-hampes.md` 381d6bc7af3e75413cd7f806906848c3e5c33871e1ede44d703b9492b135fb90
 - `stems/hampes.json` e7dbd5acaee838f136a66683943c4654a74a4d51629672236c255f761a79f5d2
+- `second_search/PROTOCOLE-3.md` ca90bbc82fa2b326dd34cbab363e8bdd682167781d748e8ea996dbf754ce0cc1
+- `second_search/lexique-2.txt` 2c92563ab4977abab29149f506c14152d94fc773626c41b9e26df8c940c4181d
+- `second_search/mesure.py` e6f75f0a48c21562e150dd7f43f721f601262055e743324918d913ea4938e3d1
