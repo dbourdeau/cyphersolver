@@ -1,7 +1,7 @@
 # trevino1878b: General Treviño, Monterrey, to the Minister of War, 31 May and 3 June 1878: three part-code telegrams, already known in clear, code partly rebuilt
 
 Status: read in part. The Ministry deciphered these telegrams in 1878, with gaps, and its clear texts are in the file. New here: 149 values of the
-code, tested on a held-out telegram, and an explanation of a word that the clerk could not read. No person has checked the images or the readings.
+code, tested on a held-out telegram (43 of 46; **the test was not fully blind**, see "Test"), and an explanation of a word that the clerk could not read. No person has checked the images or the readings.
 
 Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9922, on Memórica México
 ([PDF](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9922.pdf), SHA-256
