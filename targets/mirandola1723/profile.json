@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "target": "mirandola1723",
+ "title": "Elector Max Emanuel to his envoy in Vienna, 12 Feb 1723, on Mirandola and Concordia (BayHStA Gesandtschaft Wien 144): deciphered at the time; key rebuilt from it and tested",
+ "documents": [
+  {
+   "id": "p101-104",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 144, images 101-104",
+   "date": "12 Feb 1723",
+   "year": 1723,
+   "country": "Bavaria",
+   "route": "Elector Max Emanuel, Munich -> Bavarian envoy, Vienna",
+   "places": {
+    "from": "Munich",
+    "to": "Vienna"
+   },
+   "language": "German",
+   "pages": 7,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Syllables written above the numbers at the time.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 1015,
+    "distinct": 161,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/p101-104.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, full size; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other. The numbers agree in 1,014 of 1,015 places, number and syllable in 956."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "nomenclator"
+  ],
+  "summary": "A syllabary in alphabetical order: numbers of two to four figures for letters (two series), syllables from be to zu, word parts, then common words and names from auf to wer.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "variable",
+   "separation": "dots"
+  },
+  "distinct_symbols": 161,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 158,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names"
+   ],
+   "unread_groups": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "notes": "entries counts 112 grade A, 45 grade B and 1 grade C value of key.tsv. The letters have two series (10-33 and 50-82)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Syllables written above the numbers on the letter itself.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout chose the archive and set the rules. No person has checked the copies against the images.",
+  "tools": [
+   "verification/outils/cle_gloses.py",
+   "verification/outils/mesure_places.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "First attempt on images 900 pixels wide: most figures in doubt.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Images 101-104 at full size, each page copied by two blind agents: 1,014 of 1,015 numbers agree, 956 with the same syllable.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Key by program from the places where both copies have the same number and the same syllable, six pages: 104 grade A and 41 grade B values; after the test, 112 and 45 from seven pages.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Frozen key on the page kept out (103 right), measured once: 103 of 114 grade A values equal to the syllable (0.904), best of 5,000 permuted keys 0.175; bar 0.80 and 60 places.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "literature search",
+   "what": "Repository, pull requests, issues, DECODE public search (Mirandola: one record, Madrid, 1517; Gesandtschaft: Saxon ones only): no key or edition found; printed correspondence and Cryptiana not searched.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Values cut from the underlined words of the minute, whose groups stand above them.",
+  "first_break": false,
+  "key_evidence": "Tested key (verification/cle-C.tsv, six pages): 103 of 114 grade A values equal to the syllable on the seventh page, best permuted key 0.175. key.tsv adds that page afterwards and has no test of its own. The values also run in alphabetical order, which no program was told.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "matched control",
+   "contemporary decipherment"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-23",
+    "note": "volume found and brought in; copies, key and test by Claude agents run by Brice Dudout"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1723",
+    "note": "the letter was deciphered between the lines; the key was taken from it"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "45 grade B values and the gaps of the table",
+    "blocker": "workable",
+    "detail": "other letters of 1721-1725 in the legation's files may use this key; not looked at"
+   },
+   {
+    "item": "six numbers without syllables on image 103 right, lines 12-13",
+    "blocker": "workable",
+    "detail": "underlined with dashes, perhaps cancelled"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "p101-104",
+    "label": "Max Emanuel to his envoy in Vienna, 12 Feb 1723",
+    "transcription": "transcription/p101-104.txt",
+    "contemporary": "reading/p101-104.md",
+    "language": "de",
+    "state": "read in part",
+    "reading": "reading/p101-104.md",
+    "translation": "reading/p101-104_en.md",
+    "summary": "Good offices with the Empire are not enough: the Emperor, who let Modena have Mirandola and Concordia, must buy Modena out or give Bavaria an equal compensation. Deciphered at the time.",
+    "note": "The reading file joins the syllables written in 1723: nothing is deciphered here."
+   }
+  ],
+  "key_file": "key.tsv"
+ }
+}

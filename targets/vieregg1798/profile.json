@@ -1,0 +1,193 @@
+{
+ "schema_version": 1,
+ "target": "vieregg1798",
+ "title": "Munich to Baron von Reichlin in St. Petersburg, 13 June 1798 (BayHStA Gesandtschaft St. Petersburg 26): clear extract of the time; partial key proposed, test failed for want of places",
+ "documents": [
+  {
+   "id": "p059-060",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft St. Petersburg 26, images 59-60",
+   "date": "13 Jun 1798",
+   "year": 1798,
+   "country": "Bavaria",
+   "route": "Munich -> Bavarian legation, St. Petersburg",
+   "places": {
+    "from": "Munich",
+    "to": "St. Petersburg"
+   },
+   "language": "French",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Images 61-62 of the same volume: an extract in clear, of the time, of the passage in cipher.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 160,
+    "distinct": 102,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/p059-060.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, full size; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other. They agree on all 160 groups; one figure is in doubt."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "nomenclator"
+  ],
+  "summary": "Numbers of one to four figures (3 to 1677) for French words, syllables and letters, in no visible order; plain words and endings are mixed in.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "variable",
+   "separation": "dots"
+  },
+  "distinct_symbols": 102,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 86,
+   "kinds": [
+    "syllables",
+    "word parts",
+    "common words"
+   ],
+   "unread_groups": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "none",
+  "notes": "entries counts 40 grade A and 46 grade B values of key.tsv."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Clear extract of the time on images 61-62 of the same volume.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout chose the archive and set the rules. No person has checked the copies against the images.",
+  "tools": [
+   "verification/outils/cle_mots.py",
+   "verification/outils/mesure_suite.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "First attempt on images 900 pixels wide: most figures in doubt.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Images 59-60 (cipher) and 61-62 (clear) at full size, each copied by two blind agents: 160 of 160 groups agree.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Groups set by hand against the clear extract: 32 grade A and 39 grade B values; after the test, 40 and 46 from the whole letter.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Frozen key on the right half of image 60: 9 of 9 grade A values fell in place, but 25 places were required and permuted keys reached 0.889. Test failed for want of places.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "literature search",
+   "what": "Repository, pull requests, issues, DECODE public search (Vieregg, Reichlin): no key or edition found; printed correspondence and Cryptiana not searched.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Values cut from the underlined words of the minute, whose groups stand above them.",
+  "first_break": false,
+  "key_evidence": "Proposed, not validated. The held-out test failed for want of places (9 of 9; 25 required; best permuted key 0.889).",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "none"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-23",
+    "note": "volume found and brought in; copies, key and test by Claude agents run by Brice Dudout"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1798",
+    "note": "the minute is in clear; the key was taken from it"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "46 grade B values and about ten groups without a value",
+    "blocker": "workable",
+    "detail": "other letters from Munich in the same volume may use this key; not looked at"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "p059-060",
+    "label": "Munich to Reichlin, 13 June 1798",
+    "transcription": "transcription/p059-060.txt",
+    "contemporary": "transcription/p061-062_contemporary_clear.txt",
+    "language": "fr",
+    "state": "read in part",
+    "reading": "reading/p059-062.md",
+    "translation": "reading/p059-062_en.md",
+    "summary": "How should Reichlin's wife behave at the Russian court? Munich does not know the ceremonial and has asked Count Wickenburg, once in Petersburg, to reply. Clear text of the time.",
+    "note": "The reading file gives the clear text of the time: nothing is deciphered here."
+   }
+  ],
+  "key_file": "key.tsv"
+ }
+}
