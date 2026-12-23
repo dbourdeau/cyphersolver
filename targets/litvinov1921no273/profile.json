@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "target": "litvinov1921no273",
+  "title": "Maxim Litvinov to Polpred Yuri Lutovinov, Moscow to Berlin, 17 June 1921: SWET Radiogram Nr 273 (Moscow Nr 3598/s) on monthly remittance to Simon Yakubovich in Leipzig, Kolarov and Kobetsky's 5,000-mark transfer to Lyuba Dimitrova via Comrade Thomas and Alkalai, and forwarding Nr 192 to Orlov (CAW-WBH I.301.8.660/5, catalogue 9031)",
+  "documents": [
+    {
+      "id": "caw-660-5-p58-59",
+      "read": "read in part",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 5, fols. 617-618 (PDF pp. 58-59)",
+      "date": "1921-06-17",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Moscow -> Berlin",
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
+      "language": "Russian",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "No contemporary decipherment or Polish Cipher Bureau worksheet accompanies fols. 617-618 in CAW-WBH I.301.8.660/5."
+      },
+      "length": {
+        "tokens": 107,
+        "distinct": 106,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf",
+        "image_quality": "good",
+        "notes": "Transcribed directly from 300-DPI renders of CAW-WBH I.301.8.660/5 PDF pp. 58-59 (handwritten Polish radio-intercept log signed by Senior Private Kowalski on 17 June 1921 at 20:20). Preserves all 107 inked 5-digit groups verbatim (535 digits), including opener 24680, periodic counters 00025/00050/00075/00100, and the duplicated line-break group 09598 at L11.G6-L12.G1."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "transposition",
+      "superencipherment"
+    ],
+    "summary": "Soviet NKID SWET 2-digit Russian letter and syllable substitution table (96 alphabetic/digraph values plus 90='.' and 84='\"', frozen SHA-256 7d0a1868... from targets/swet1921/key.tsv) superenciphered by writing the 241 pairs (482 digits) across rows of a 22-column grid (Order 091: wire_block_to_grid_col = [4,10,14,2,11,1,18,16,3,0,7,9,17,8,13,15,21,5,6,12,20,19]), reading down columns top to bottom, inserting 10 early indicator digits (1908102162 -> Order 091, 482 digits) at digit 3 of the first 10 body groups and 2 late indicator groups (57471 62452 -> Order 091, 482 digits) before closing group 11000 (3 terminal fill zeros), with opener 24680 and periodic counters every 25 groups.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged (zero cells altered or added) and independently recovers the 22-column transposition permutation for Order 091 from ciphertext."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "after reading",
+      "used": false,
+      "where": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (David Oranchak, 21 December 2026, linked from issue #3005; not consulted during this independent decipherment)"
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 22 Dec 2026: transcribed 107 handwritten groups from CAW-WBH I.301.8.660/5 pp. 58-59 (verifying L06.G5 = 22911 at 300 DPI), identified line-break duplicate 09598 at L11.G6-L12.G1 via 25-group counter spacing, parsed dual decimal indicators 1908102162 / 5747162452 (Order 091, width 22, 482 payload digits + 3 trailing zeros in 11000), recovered the exact 22-column permutation with unchanged targets/swet1921/key.tsv, and executed 5,000-trial controls."
+    ],
+    "first_date": "2026-12-22",
+    "last_date": "2026-12-22"
+  },
+  "solution": [
+    {
+      "date": "2026-12-22",
+      "kind": "transcription",
+      "what": "Transcribed all 107 handwritten 5-digit groups (535 digits) and clear French/German/Polish dockets from CAW-WBH I.301.8.660/5 PDF pp. 58-59, catching the line-break repetition of 09598 (L11.G6 and L12.G1) via exact 25-group spacing between counters 00050 and 00075 and confirming L06.G5 = 22911 on a 300-DPI zoom crop.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "hypothesis",
+      "what": "Extracted early indicator digits 19081 02162 (digit 3 of body groups 1-10) and late indicator groups 57471 62452 (body groups 99-100 before 11000), decoding both to SWET Order 091 (width 22) and payload length 482 digits (505 raw body digits - 20 indicator digits - 3 terminal zero fill digits = 482 = 241 pairs).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "sibling key",
+      "what": "Recovered the exact 22-column permutation [4,10,14,2,11,1,18,16,3,0,7,9,17,8,13,15,21,5,6,12,20,19] by simulated annealing and exhaustive 10! sub-block verification using Craig Vander Galien's unchanged targets/swet1921/key.tsv table, yielding continuous 3-paragraph Russian instructions signed by Maxim Litvinov.",
+      "result": "worked",
+      "technique": [
+        "simulated annealing",
+        "exhaustive search"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "control",
+      "what": "Three 5,000-trial random permutation controls on a strictly disjoint 19,655-letter Russian Cyrillic corpus: 96-cell table permutation (z = 5.00, 0/5000 exceedances), 22-column transposition permutation (z = 7.01, 0/5000 exceedances), and 482-digit stream permutation (0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "read with known key",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged (zero cells altered) together with the 22-column Order 091 permutation recovered from the 482-digit payload; classified 'read in part' under the strict 95% literal-word rule because single-digit wireless slips affect 12 words and one Leipzig suburb/street modifier ([Юнштеттер]) is conservatively bracketed (48/61 exact words = 78.69%, 228/241 exact pairs = 94.61%, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "key recovered",
+      "sender or date identified"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-22",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check via prefix-free reversible Latin encoding (48/61 exact words = 78.7%, 228/241 exact pairs = 94.6%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial random permutation controls in control.py (z = 5.00, z = 7.01, z = 6.87; 0/5000 exceedances on all three controls)."
+    },
+    "credits": [
+      {
+        "who": "oranchak",
+        "role": "prior solution",
+        "date": "2026-12-21",
+        "note": "Published reading, transcript, and column order for catalogue #9031 at https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (linked from issue #3005); not used in this independent decipherment"
+      },
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-14",
+        "note": "Frozen SWET Russian 2-digit substitution table (targets/swet1921/key.tsv, SHA-256 7d0a1868...) and SWET framing/indicator specification"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "CAW-WBH I.301.8.660 part 5, fols. 617-618 (PDF pp. 58-59), Polish radio-intercept log recorded by Senior Private Kowalski on 17 June 1921"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #9031"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-22",
+        "note": "Transcribed 107 handwritten groups from CAW-WBH I.301.8.660/5 pp. 58-59 (resolving L11.G6-L12.G1 duplicate 09598 and L06.G5 = 22911 at 300 DPI), parsed dual indicators 1908102162 / 5747162452 (Order 091, 482 digits), recovered the exact 22-column permutation using Craig Vander Galien's frozen swet1921/key.tsv, deciphered Maxim Litvinov's three-part instructions to Polpred Yuri Lutovinov, and built reversible-Latin replay and 5,000-trial controls (with AI assistance (Gemini))"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Twelve single-digit wireless reception slips ([д]ве, пять[со]т, [Сообщите], п[я]ть, тыся[ч], ч[то]бы, сообщ[и]л, [Мо]скву, ч[то], из[ве]стно, событи[я]х, од[ин], пере[д]аите)",
+        "blocker": "illegible",
+        "detail": "Single-witness handwritten Polish wireless intercept log with no parallel NARA M316 or Moscow archive copy staged"
+      },
+      {
+        "item": "Leipzig address modifier [Юнштеттер] before Хеинвег три три (Hainweg 33)",
+        "blocker": "needs-physical-access",
+        "detail": "Literal pairs 76-23-74-06-14-06-03 read юнштеттер; conservatively bracketed as a hole pending a Leipzig directory check for Simon Yakubovich at Hainweg 33"
+      }
+    ],
+    "fraction_read": 0.786885,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against key.tsv: 48 of 61 cipher words exact (78.69%), 13 marked, 0 unread, 0 unmarked.",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "texts": [
+      {
+        "doc": "caw-660-5-p58-59",
+        "label": "SWET Nr 273 (Moscow Nr 3598/s), Maxim Litvinov to Polpred Yuri Lutovinov, Moscow to Berlin, 17 June 1921",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "ru",
+        "state": "read in part",
+        "read_share": 0.786885,
+        "cipher_words": 61,
+        "holes": 13,
+        "summary": "Maxim Litvinov instructs Polpred Yuri Lutovinov in Berlin (1) to remit 2,500 German marks monthly from extraordinary expenses to Simon Yakubovich at Hainweg 33 in Leipzig (Nr 1497); (2) to deliver a message for Comrade Thomas (Jacob Reich) from Vasil Kolarov and Mikhail Kobetsky asking Alkalai to hand 5,000 marks to Lyuba Dimitrova and report immediately to Moscow what he knows of events in Bulgaria (Nr 252); and (3) to pass Soviet message Nr 192 to Orlov."
+      }
+    ]
+  }
+}
