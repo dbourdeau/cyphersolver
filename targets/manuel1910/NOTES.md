@@ -38,7 +38,7 @@ marked with a trailing ?. At Pena the receiver struck each group of m0021-22 thr
 groups of m0015; what the marks mean is not known.
 
 **Corrections to the first pass.** The first pass listed 15 groups of m0021, starting at 37708. The sheet has two
-more groups before it (4965?, read as four digits, and 89864?), the group read 37644 is 39644 (as in m0015 and
+more groups before it (49105, first read as the four digits 4965, and 89864?), the group read 37644 is 39644 (as in m0015 and
 m0022), and the telegram goes on for 37 items on m0022 (marked sheet 2). The receiver corrected 47183 to 97183 by
 writing 9 above the 4; 97183 is also in m0015.
 

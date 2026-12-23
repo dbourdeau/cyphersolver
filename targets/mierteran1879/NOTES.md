@@ -73,11 +73,11 @@ Readings in `texts/reading_T*.md` (normalised Spanish; `{x}` probable, `[x]` sup
 
 | doc | sure | probable | holes | words | state |
 |---|---|---|---|---|---|
-| T1 | 25 | 7 | 1 | 33 | decoded, not read |
+| T1 | 25 | 9 | 0 | 34 | decoded, not read |
 | T2 | 17 | 4 | 2 | 23 | decoded, not read |
 | T3 | 83 | 23 | 8 | 114 | decoded, not read |
 | T4 | 24 | 3 | 0 | 27 | read in part |
-| all | 149 (75.6%) | 37 | 11 | 197 | sure + probable 94.4% |
+| all | 149 (75.3%) | 39 | 10 | 198 | sure + probable 94.9% |
 
 **T1** (27 Feb, 1.40 p.m.). Independencia: the form omits the syllable *den*. Félix: 11 = x, its only occurrence.
 Carrasco: c enciphered twice (`43 83`); *encuentra*: n twice. presencia: first group transcribed as 70 (h); the scan has 90 (p).
@@ -88,7 +88,12 @@ esto: 34 (r) for o. pueden: first group on p. 20 overwritten (38? or 30; 30 = p)
 19 (v), so *vino* is clean; the last lines of p. 28 have 53 (u) in *ayudante*. The commander in T2 is Abelardo Pinto: `62 68 61 28 62 99 69 37`
 is *abelamdo*, with 99 (m) for 94 (r), after a stray 67; a clear letter in the same file (p. 59) names "Comandante Abelardo Pinto" of the
 Independencia. The name and the readings 90, 77, 19 and *expreso* were first given by marcelolacanna (issue #3198, 22 Dec 2026), who recovered
-the same key independently from the same pair, about fifteen hours after PR #3059. The word counts below are those of the frozen transcription.
+the same key independently from the same pair, about fifteen hours after PR #3059. The word counts are those of the frozen transcription, except *de aquel* below.
+
+**De aquel (23 Dec 2026).** two-cool, who had transcribed T1, T2 and T4 and found the key before seeing issue #3198, reads the run after *presencia* as
+*de aquel*: `79 7 77 36 53 71 | 38`, d . . q u e | l. 36 is q here; 7 and 77 stand where 71 (e) and 72 (a) are wanted, so both words are probable, not sure.
+A pencil stroke on the form comes just before 79, and the l that began the next line now has its word. T1 goes from 33 to 34 words.
+By that comment 463 of 471 groups agree with the transcription in issue #3198. In line 4 we read `73 97` (c, o) on the scan in *Carrasco*, where the frozen transcription has `43 97`; both give c.
 
 **T2** (27 Feb, 2.10 p.m.). Cuesta: no slip, name not confirmed elsewhere. `67 62 68 61 28 62 | 99 69 37` decode
 *gabela mdo* before *Pinto*: Abelardo, see the corrections above. licencia: a stray 19 before it.
@@ -123,4 +128,4 @@ torn corner, `55 27`; 55 taken as y by analogy with 15.
 
 Daniel Bourdeau found and vetted the entry (catalogue 11486, hunt of 21 Dec 2026) and pointed to the pair on p. 31-32.
 The key comes from the decipherment of the time on p. 32. Transcription, key extension, test and readings: Brice Dudout
-with a Claude agent (Opus 5.5), 22 Dec 2026. `reading_review` is left to the reviewer.
+with a Claude agent (Opus 5.5), 22 Dec 2026. Independent checks: marcelolacanna (issue #3198) and two-cool (comment there). `reading_review` is left to the reviewer.

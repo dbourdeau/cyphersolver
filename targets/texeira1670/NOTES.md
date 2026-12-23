@@ -158,7 +158,7 @@ the brackets in the entry of 11 Dec no longer apply.
 
 - 2 words under blots or a deletion: `24.2` (six digits struck out by the writer) and `19.1` *maintinerat* (one digit under a blot) - blocker: illegible; checked on the full-size scan.
 - `28.1` *contractet* (a blot on the 8 of 85) - blocker: illegible; checked on the full-size scan.
-- 4 words the writer misspelled in cipher: `12.2` *radlr* for *rader*, `20.5` *lid* for *wid*, `24.8` *befodrat* for *befordrat*, `27.4` *hiälö* for *hiälp* - blocker: too-short; the digits are clear, and there is no second copy to correct them from.
+- 4 words the writer misspelled in cipher: `12.2` *radlr* for *rader*, `20.5` *lid* for *wid*, `24.8` *befodrat* for *befordrat*, `27.4` *hiälö* for *hiälp* - blocker: too-short; the digits are clear except in `12.2` (43 or 83, see the second readings of 23 Dec 2026), and there is no second copy to correct them from.
 - `10.9` *excellentu*: pairs 49 and 25 occur only here - blocker: too-short; no other page of the volume uses the table.
 
 ## Open questions
@@ -197,6 +197,21 @@ the brackets in the entry of 11 Dec no longer apply.
 
 The other unsure chains are listed in `reading.txt`. They were compared with the scan on 22 Dec 2026 (AI agent) and agree with the word read; the digits are in
 `transcription_checked.txt`.
+
+## Second readings of 23 Dec 2026
+
+Two readers copied the cipher from the image before they opened our files. Both used AI models; no person has compared the page.
+
+- Brice Dudout (issue #3347, 10:13 UTC): page lines 15-18, 34 of 34 groups and 342 of 342 digits as in `transcription_checked.txt`.
+- Parithosh Jayanthi (issue #3385, 17:15 UTC, separate; the earlier issue was found after the copy was saved): all 21 lines, 851 of 856 pairs the same. The key was not changed.
+
+Points from #3385, looked at again on the full-size scan (AI agent, for the maintainers):
+
+- `12.2`: the fourth pair can be 83 and not 43. The faint sign has a closed upper loop and no long stem. 83 gives *rador* (lines), a word. Two
+  earlier looks had 43. The sign is not settled, so the word stays a hole and the count stays 176 of 184.
+- `13.4`, `14.2` and `30.2`: a small raised 3 stands after 29.21. It was missing in our transcription. It is probably the usual sign for a final z: *h. e(xcellent)z*.
+- `21.3`: under the black blot before 59.51. there is brown ink, a bowl and an arc, as of a 6. A group is hidden there; 67. (*m.*, "min k. b.") is possible, not certain.
+- `10.9`: 25 = z was proposed again. It occurs once, so the word stays a hole.
 
 ## Credits
 

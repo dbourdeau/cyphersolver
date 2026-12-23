@@ -30,6 +30,9 @@ Found by machine on the first 59 groups: annealing over a table of three alphabe
 
 **The test failed**: 5 of the 2000 shuffled keys score higher. The passage has only 13 groups, too few for this test. Details in [verification/README.md](verification/README.md).
 
+## A second solution
+Bernardo Montalvo (0xmontalvo, issue #3264, 22 Dec 2026) found the table separately and reads the same text. The units and the rows of the tens 1, 2, 3, 4, 7, 8 and 9 are the same. Montalvo puts the tens figure 5 in the row a to j; we have it in the row s to z. Only 53 and 59 decide it: our row gives the u of *ninguno* and the v of *va*, the other gives *ningcno* and *da*. 71 of 72 groups agree; the tenth is 36 on the scan, not 56. This supports the key, but it is not a held-out test, and the failed test stands. The scan has *dé* with its accent before *U.*
+
 ## Context
 *Gral Ord* fits General E. O. C. Ord, who commanded the Department of Texas in 1879. The telegram does not give his first names.
 

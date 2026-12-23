@@ -272,6 +272,18 @@
     "role": "solution",
     "note": "Transcription, key extension, pre-registered test and readings made with a Claude agent (Opus 5.5).",
     "date": "2026-12-22"
+   },
+   {
+    "who": "marcelolacanna",
+    "role": "verification",
+    "note": "Issue #3198: the same key from the same pair, independently; corrections, among them the name Abelardo Pinto.",
+    "date": "2026-12-22"
+   },
+   {
+    "who": "two-cool",
+    "role": "verification",
+    "note": "Comment on issue #3198: own transcription of the telegrams of 27 February and 16 April and own key; read *de aquel* in the first telegram.",
+    "date": "2026-12-23"
    }
   ],
   "gaps": [
@@ -287,10 +299,10 @@
    }
   ],
   "notes": "Read in part: the held-out telegram reads at 24 of 27 words sure; the three training telegrams stay 'decoded, not read' under the 80% sure-word bar we set ourselves. The pre-registered test failed its absolute bar (0.806 < 0.85) and is reported as such.",
-  "fraction_read": 0.756,
+  "fraction_read": 0.753,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "Sure words of the four readings: (25 + 17 + 83 + 24) of (33 + 23 + 114 + 27) cipher words; with probable words 0.944.",
+  "fraction_read_source": "Sure words of the four readings: (25 + 17 + 83 + 24) of (34 + 23 + 114 + 27) cipher words; with probable words 0.949.",
   "key_file": "key.tsv",
   "texts": [
    {
@@ -300,7 +312,7 @@
     "decryption": "texts/decryption_T1.txt",
     "reading": "texts/reading_T1.md",
     "language": "es",
-    "summary": "The steamer Independencia is without pay or rations because its paymaster Félix Carrasco is on leave in the capital; he must leave that night for Veracruz. 25 of 33 cipher words sure, 7 probable.",
+    "summary": "The steamer Independencia is without pay or rations because its paymaster Félix Carrasco is on leave in the capital; he must leave that night for Veracruz. 25 of 34 cipher words sure, 9 probable.",
     "translation": "texts/translation_T1.md",
     "state": "decoded, not read"
    },
