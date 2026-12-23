@@ -1,0 +1,214 @@
+{
+ "schema_version": 1,
+ "target": "pauw1635",
+ "title": "Articles of the Franco-Dutch treaty in cipher, papers of Adriaan Pauw and Johan de Knuyt, Paris, about January 1635 (Nationaal Archief 1.01.02 inv. 4563 and 3907): key from a letter glossed at the time",
+ "documents": [
+  {
+   "id": "1635-01",
+   "read": "read in part",
+   "shelfmark": "Nationaal Archief (The Hague), States General, NL-HaNA 1.01.02 inv. 4563, scans 0266-0271; second copy inv. 3907, scans 0359-0361",
+   "date": "1635-01",
+   "year": 1635,
+   "country": "Netherlands",
+   "route": "Adriaan Pauw and Johan de Knuyt (Dutch ambassadors, Paris) -> The Hague (sender and date inferred)",
+   "places": {
+    "from": "Paris",
+    "to": "The Hague"
+   },
+   "language": "French",
+   "pages": 11,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copies of the time in inv. 3907 (scans 0358, 0359, 0361) and inv. 4563 (scans 0264-0266). Final wording of nearly all of it in print: treaty of 8 February 1635, articles I and IX and a secret article, Du Mont, Corps universel diplomatique VI/1.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 3390,
+    "distinct": 64,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief IIIF images, 3200 px wide, crops enlarged",
+    "image_quality": "good",
+    "notes": "Two blind transcriptions by two Claude Opus agents: all numbers the same. No person has checked them."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "23-letter alphabet in order, three consecutive numbers per letter (10-78); numbers standing alone and signs for words and names.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2-4",
+   "separation": "dots"
+  },
+  "distinct_symbols": 64,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "names",
+    "titles",
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "notes": "distinct_symbols counts the long French text only."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Clear copies in the same two volumes, NL-HaNA 1.01.02 inv. 3907 and 4563; nearly all of the text is in print in the treaty of 8 February 1635 (Du Mont VI/1). No earlier key found on 23 Dec 2026.",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Brice Dudout directed the work. Claude Opus agents found the pages, transcribed, rebuilt the key and wrote the files. No person has checked the numbers or the reading.",
+  "tools": [
+   "Nationaal Archief IIIF images",
+   "Open Archieven machine transcriptions of 1.01.02",
+   "Python scripts in this folder"
+  ],
+  "models": [
+   "Claude Opus 5.6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Two blind copies of the cipher, one independent copy of the clear pages.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "sibling key",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Rule read off the glossed postscript of 10 December 1634 (inv. 4563 scans 0164-0165), then hashed locally.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "what": "267 held-out glossed letters: true key 0.940, best of 200 shuffled keys 0.300.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "what": "Second independent copy of the glosses, after the test: 653 numbers and signs, no difference; 5 of 135 glosses differ in a letter; no key value changes (held-out part 0.937).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "what": "Rule applied unchanged to the long French text: 726 of 770 words exact; 21 slips of the clerk, 23 signs not in the frozen key.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "literature search",
+   "what": "Repository, DECODE, web, machine text of Du Mont VI. The treaty in print has nearly all of the text.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Interlinear decipherment of the time in a letter of 10 December 1634 by the same ambassadors, applied unchanged to the long text.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "matched control",
+   "independent clear copy",
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "first_break": false,
+  "gaps": [
+   {
+    "item": "Second copy, inv. 3907",
+    "blocker": "not-attempted",
+    "detail": "Not collated number by number."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1635-01",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_fr.md",
+    "translation": "translation_en.md",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.943,
+    "cipher_words": 770,
+    "holes": 44,
+    "cipher_markup": "*",
+    "note": "Frozen key alone: 21 words with a slip of the clerk and 23 signs or number codes without a value count as holes. The clear copies of the time settle all of them. No person has read it against the image.",
+    "summary": "Draft articles of the Franco-Dutch alliance of 1635: two armies of 25,000 foot and 5,000 horse, their joint command and watchword, and no peace or truce with Spain except together."
+   }
+  ],
+  "key_file": "key.tsv",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-23",
+    "note": "NL-HaNA 1.01.02 inv. 4563 and 3907, found in our own sweep of the Nationaal Archief; not in the catalogue, leads or harvest of 11 Nov 2026. Credit asked under the rule in issue #2630. Not 'with solution': the text was read at the time."
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1635",
+    "note": "Clear copies in inv. 3907 and inv. 4563.",
+    "published": false
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1634",
+    "note": "Interlinear decipherment of the letter of 10 December 1634, inv. 4563 scans 0164-0166.",
+    "published": false
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-23",
+    "note": "Brice Dudout, with Claude Opus agents: transcription and key rebuilt from the glossed letter."
+   }
+  ],
+  "notes": "No first reading is claimed."
+ }
+}
