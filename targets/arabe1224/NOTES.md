@@ -6,6 +6,8 @@ Status: read in part (key recovered; every open piece blocked from outside)
   anchor watermarks compared with the end of the 16th century; "Western script, probably of Morisco origin"; pieces "to which a magical value
   is given". The catalogue notice says nothing of a cipher. Gallica btv1b110011247 (from microfilm), one opening per view: the left page of
   view v is f. (v-7)r, the right page f. (v-8)v; checked on the pencil numbers 143, 224 and 241.
+- Date and owner (added 23 Dec 2026): Vajda's typed notice (Gallica btv1b8452660d view 740) says 17th century, a Maghribi copy, from the library of G. Gaulmin, old number 234;
+  the online notice has the late 16th-century watermark comparison and Thevenot 210. Not reconciled; the date followed here is Vajda's.
 - Signs stand inside ordinary sentences for things a user might want kept back: ingredients, incense, victims, sura names, names of spirits, places
   where treasure lies, and the numbers of days and repetitions.
 
@@ -47,7 +49,8 @@ letter, above all 200 random keys (best -4.196) but just below keys fitted to sh
 ## Prior art (23 Dec 2026)
 - DECODE: none of the 10,106 records lists the shelfmark. Repository, catalogue, leads, pull requests: no mention as a cipher.
 - Web: nothing on the signs of this manuscript.
-- Not seen: Vajda's typed notice for Arabe 1224; A. Labarta's work on Morisco magic (*Libro de dichos maravillosos*) and on secret alphabets.
+- Vajda's typed notice (view 740) read on the image: "signes cabalistiques" (ff. 105v-147v), "charmes et invocations" (ff. 169-243); no key, no reading.
+- Not seen: A. Labarta's work on Morisco magic (*Libro de dichos maravillosos*) and on secret alphabets.
   So: no published reading found, not "first".
 - No person who reads Arabic has checked the readings.
 
@@ -69,6 +72,6 @@ letter, above all 200 random keys (best -4.196) but just below keys fitted to sh
 - [x] siblings: openings 140-252 all opened; Arabe 2357 (`targets/arabe2357`) has a different alphabet
 - [x] clear-pages: no clear copy of a cipher passage found in the openings
 - [x] known-keys: the key of Arabe 2357 is another alphabet; no other key at hand for this hand
-- [x] print: web searched; Vajda and Labarta not seen
+- [x] print: web searched; Vajda read, no key or reading; Labarta not seen
 - [x] key-rebuild: values for t(ah), th and d(ad) added from single words
 - [x] retry: every run decoded again and cut into words

@@ -7,7 +7,7 @@
    "id": "ff12r-58v",
    "read": "read in part",
    "shelfmark": "Paris, Bibliotheque nationale de France, Arabe 2357, ff. 12r-58v (Gallica btv1b52506742m, views 31-124)",
-   "year": "unknown",
+   "date": "17th century (Vajda's typed notice)", "year": "unknown",
    "country": "unknown",
    "language": "Arabic",
    "cleartext_in_document": "interspersed",
@@ -155,9 +155,48 @@
    "what": "DECODE list, repository, web: no reading found. Kamal, Livre des perles enfouies (1907), prints incense lists of the same kind in clear; no passage word for word the same.",
    "result": "partial"
   },
-  {"date": "2026-12-23", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 2129 tokens, 41 types, ar-mamluk order 4: reading -3.549 per letter; random keys -4.479 (z 2.2); key annealed onto shuffled ciphertext best -2.811 (mean -2.861, z -20.4); annealer on the real text -2.432. Verdict: underdetermined.", "result": "partial"}
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 2129 tokens, 41 types, ar-mamluk order 4: reading -3.549 per letter; random keys -4.479 (z 2.2); key annealed onto shuffled ciphertext best -2.811 (mean -2.861, z -20.4); annealer on the real text -2.432. Verdict: underdetermined.",
+   "result": "partial"
+  }
  ],
- "outcome": {"validation": {"date": "2026-12-23", "model": "ar-mamluk", "file": "validation.tsv", "tokens": 2129, "types": 41, "tokens_per_type": 51.93, "score": -3.549, "nulls": {"random keys": {"n": 200, "mean": -4.479, "sd": 0.427, "max": -3.27, "z": 2.2, "p": 0.0199}, "shuffled refit": {"n": 6, "mean": -2.861, "sd": 0.034, "max": -2.811, "z": -20.4, "p": 1.0}}, "power": -2.432, "verdict": "underdetermined", "notes": "claimed per-occurrence score -3.549; polyphony 0.0; 14 unread tokens left out; annealer on the real text from random keys reached -2.432"}, 
+ "outcome": {
+  "validation": {
+   "date": "2026-12-23",
+   "model": "ar-mamluk",
+   "file": "validation.tsv",
+   "tokens": 2129,
+   "types": 41,
+   "tokens_per_type": 51.93,
+   "score": -3.549,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -4.479,
+     "sd": 0.427,
+     "max": -3.27,
+     "z": 2.2,
+     "p": 0.0199
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.861,
+     "sd": 0.034,
+     "max": -2.811,
+     "z": -20.4,
+     "p": 1.0
+    }
+   },
+   "power": -2.432,
+   "verdict": "underdetermined",
+   "notes": "claimed per-occurrence score -3.549; polyphony 0.0; 14 unread tokens left out; annealer on the real text from random keys reached -2.432"
+  },
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
@@ -173,7 +212,9 @@
   "fraction_read_unit": "words",
   "fraction_read_source": "words.txt, counted by words.py: 359 of 483 cipher words are the unedited output of the key; corrected words and second values are holes",
   "key_evidence": "The letters glossed over the signs on f. 32r by an unidentified hand; the clear lists of the same tract; lists of the same drugs printed in clear by Kamal (1907).",
-  "verification": ["key confirms"],
+  "verification": [
+   "key confirms"
+  ],
   "key_file": "key.tsv",
   "texts": [
    {
@@ -202,7 +243,7 @@
    {
     "item": "97 words with a sign missing, doubled or exchanged",
     "blocker": "no-key-material",
-    "detail": "Copyist slips; no second copy of the tract known."
+    "detail": "Copyist slips; no second copy of the tract identified."
    },
    {
     "item": "18 words that need the second value of a sign (SAD, HAT, VX)",
@@ -223,6 +264,11 @@
     "item": "Five runs in other sign sets or in separated ordinary letters (views 39, 57, 64, 106, 109)",
     "blocker": "too-short",
     "detail": "Not this alphabet; left out of the count."
+   },
+   {
+    "item": "F. 1v, the first leaf of the tract bound out of place: three passages",
+    "blocker": "illegible",
+    "detail": "Faded and stained; found after the count and not included in it."
    }
   ]
  }

@@ -5,6 +5,13 @@ Status: read in part (key recovered; every open piece blocked from outside)
 - Paris, Bibliotheque nationale de France, Arabe 2357 (Ancien fonds arabe 929; Regius 1002), 225 ff., paper, "various hands of the 16th and
   17th centuries". Colour scan Gallica btv1b52506742m, one page per view: view = 2 x folio + 7 (recto), + 8 (verso); checked on the pencil
   numbers of ff. 12, 32, 45, 46. A second scan is btv1b11002192k.
+- Date (added 23 Dec 2026): 17th century for ff. 1v and 12-58 (Vajda's typed notice, Gallica btv1b8452212z view 521); views 519-520 describe the volume
+  as a made-up collection of 16th- and 17th-century pieces. Title on f. 1v: "k. al-Ma'arib fi jami` al-khabaya wa-l-mana'ih wa-l-matalib".
+- **F. 1v (view 10) is the first leaf of the tract**, bound out of place. Looked at on the image 23 Dec 2026, after the count: a preface ("from the time of Hermes the wise
+  philosopher, copied from his book that was in the treasury of Pharaoh in Egypt") and three passages in the same signs, faded and stained. Made out: "(k)und(u)r wa-sandarus
+  wa-kalkh" (kundur, sandarac, giant fennel). Not transcribed in runs.tsv and not in any figure here.
+- Arabe 2764, a treasure book with its own two alphabets, has a very similar title ("Ghayat al-ma'arib fi 'l-mana'ih wa-'l-khabaya wa-'l-matalib"). Its first section is about
+  another place, so it is not simply the same text; nothing past the openings was compared.
 - The tract is the piece the catalogue calls "Sur l'art de decouvrir les tresors caches". Its catalogue notice for the volume mentions
   "passages en chiffres et en caracteres de convention" (de Slane, quoted in `research/sweep_2026-11-15_arabic/part_C.md`).
 - Two kinds of sign writing stand in the tract: (1) strings to be copied on potsherds, introduced as writing to be copied: charms, not taken
@@ -64,7 +71,8 @@ the text is lists of drug names, with kundur and sandarus together in 46 of the 
 ## Prior art (23 Dec 2026)
 - DECODE: none of the 10,106 records lists the shelfmark (record list by API). Repository, catalogue, leads, pull requests: only part_C.md.
 - Web: nothing on these signs. C. Bonmariage and S. Moureau, *Le Cercle des lettres de l'alphabet* (Brill 2017), edit another text of the volume.
-- Not seen: Vajda's typed notice for Arabe 2357; C. Braun's thesis on Arabic treasure manuals (Warburg Institute, 2017). So: no published reading
+- Vajda's typed notices for Arabe 2357 (views 519-521) read on the images: no key, no reading, no mention of the signs.
+- Not seen: C. Braun's thesis on Arabic treasure manuals (Warburg Institute, 2017). So: no published reading
   found, not "first".
 - No person who reads Arabic has checked the readings.
 
@@ -80,17 +88,18 @@ the text is lists of drug names, with kundur and sandarus together in 46 of the 
 - `?` marks in runs.tsv (35) - read: as copied; checked: image, decode; most of the doubtful lines were looked at again on enlarged strips
 
 ## Remaining gaps
-- 97 words with a sign missing, doubled or exchanged - blocker: no-key-material; copyist's slips, no second copy of the tract known
+- 97 words with a sign missing, doubled or exchanged - blocker: no-key-material; copyist's slips, no second copy of the tract identified
 - 18 words that need the second value of SAD, HAT or VX - blocker: no-key-material; only the sense decides
 - 9 words not understood (views 31, 42, 53, 88, 90, 99, 107) - blocker: no-key-material; no parallel text
 - shapes seen once (FT, FT2, SY, SE, VL, INV, KT, SW, TT, CR) and E3 (three times, view 94) - blocker: too-short; one place each
 - views 64 (y 895), 106 (y 1590), 109 (y 830), 39 (y 865): runs in other sign sets, 6 to 21 signs - blocker: too-short; not this alphabet, not counted
+- f. 1v (view 10), three passages - blocker: illegible; faded and stained, found after the count, only a few words made out
 - view 57 (y 430): ordinary letters written apart - blocker: too-short; not this alphabet, not counted
 
 ## Escalation
 - [x] siblings: whole tract, views 28-128, opened; Arabe 1224 (`targets/arabe1224`) has a different alphabet
 - [x] clear-pages: the clear lists of views 34, 40, 73, 77, 114 name the same drugs; used for step 1
 - [x] known-keys: the gloss of view 71 applied throughout; other glosses on views 96, 99, 107, 119, 123
-- [x] print: Kamal 1907 searched for parallels; Bonmariage and Moureau is another text; Vajda and Braun not seen
+- [x] print: Kamal 1907 searched for parallels; Bonmariage and Moureau is another text; Vajda read, nothing on the signs; Braun not seen
 - [x] key-rebuild: 23 Dec, second values and j, f added from the images
 - [x] retry: every run decoded again with the extended key and cut into words
