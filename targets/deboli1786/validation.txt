@@ -34,3 +34,15 @@ Test B, three despatches of 1783 (ZbPop 9) without a clear: log-likelihood per l
     This says K4 gives running French on 1783; it does not measure word accuracy. The decodings are "decoded, not read".
 Hashes (SHA-256): K4 fdf643bf85e4561c...; protocol 221fbf7be9b4a21c...; transcription z2_183 db251444bf0f0377...;
 decoding z2_183 7bf4af801882f811...; clear (not published) 3d5d49e6c72761cc...; verdict 95c5ca5f025958b8...
+
+R6 (key K4 unchanged, 23 Dec 2026; protocol k4/PREREG-265.md, hashed at 19:32 CET before AGAD AKP 265 was opened; k4/VERDICT-265.md):
+Word-by-word measurement of the three 1783 despatches (ZbPop 9) against the cabinet's clear in AKP 265 (scans 660-661, 670-671, 740-741),
+transcribed by an agent that had seen neither decoding nor reading. One run, 200 shuffled keys.
+    K4 decoding : 764/1227 = 0.623 ; controls max 0.017 -> margin 0.606 (12 Aug 0.737 ; 19 Aug 0.658 ; 10 Oct 0.504)
+    VERDICT : PARTIAL, K4 is not validated on 1783 (0.85 needed). Forecast 0.60-0.72.
+    Reading by sense, hashed before the clear, certain + probable words only: 12 Aug 281/327 = 0.859 ; 19 Aug 360/450 = 0.800 ;
+    10 Oct 301/441 = 0.683 ; together 942/1218 = 0.773 (controls max 0.061). None reaches 0.95.
+    Amendment before the measurement (k4/AMENDEMENT-265-1.md): of the two copies of 10 Oct, the ink text before its pencil corrections was
+    chosen on word counts alone. For information, afterwards: K4 reads 0.389 of the corrected fair copy and 0.344 of the cancelled text.
+    A second blind transcription of the clear, made afterwards, differs only in three spellings and in how "V.M:" is written.
+Hashes (SHA-256): protocol 30bebd592ce7a6f8...; amendment f8ca609d9e1a561d...; measurement 9701a2258448e728...

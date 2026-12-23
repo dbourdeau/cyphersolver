@@ -18,6 +18,9 @@ targets/kasuga1904/verification/added/*.t* -whitespace
 
 # deboli1786: the K4 tools of 23 December 2026 are hashed (k4/GEL-1-prereg-cle.sha256) and keep their trailing spaces
 targets/deboli1786/k4/tools/*.py whitespace=-trailing-space
+# deboli1786: hashed reading and measurement of 1783 (k4/GEL-6, GEL-8, GEL-9), rows ending in an empty field
+targets/deboli1786/k4/lecture/*.tsv whitespace=-trailing-space
+targets/deboli1786/k4/*265*.txt whitespace=-trailing-space
 
 # hashed:start (tools/frozen_attributes.py --write; do not edit by hand)
 lang/* -text
@@ -335,7 +338,9 @@ targets/damasco1917/verification/* -text
 targets/deboli1786/k4/* -text
 targets/deboli1786/k4/decodage/* -text
 targets/deboli1786/k4/key/* -text
+targets/deboli1786/k4/lecture/* -text
 targets/deboli1786/k4/tools/* -text
+targets/deboli1786/k4/tools2/* -text
 targets/deboli1786/k4/transcription/* -text
 targets/deboli1787/dudout/second-transcription/* -text
 targets/deboli1787/dudout/second-transcription/copies/* -text
