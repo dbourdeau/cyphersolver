@@ -17,8 +17,9 @@ Parses targets/beichlingen1698/transcription.txt (or a sibling path), reports:
 Usage:
   python targets/beichlingen1698/solve_and_control.py [--seed N] [--ctrls N] [--steps N]
 """
-import argparse, gzip, json, math, pathlib, random, re, sys
+import argparse, gzip, json, math, os, pathlib, random, re, sys
 from collections import Counter
+from concurrent.futures import ProcessPoolExecutor
 
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
@@ -249,14 +250,13 @@ def main():
     print(f'Distinct FRAMES:      {len(set(frames))} | IC={ic(frames):.4f} | H={entropy(frames):.3f} bits')
     print(f'Distinct MARKS:       {len(set(marks))} | IC={ic(marks):.4f} | H={entropy(marks):.3f} bits')
 
-    no_bar = [t for t in all_toks if t != 'BAR']
-    cf = Counter(no_bar)
+    cf = Counter(all_toks)
     s_obs = len(cf)
     f1 = sum(1 for v in cf.values() if v == 1)
     f2 = sum(1 for v in cf.values() if v == 2)
     chao1 = s_obs + (f1 * f1) / (2 * f2) if f2 else s_obs
-    print(f'Chao1 (excl. BAR): N={len(no_bar)}, S_obs={s_obs}, f1={f1}, f2={f2}, f3+={s_obs-f1-f2}')
-    print(f'Good-Turing coverage: {1 - f1/len(no_bar):.3f} | Chao1 est. total symbols: {chao1:.1f}')
+    print(f'Chao1: N={len(all_toks)}, S_obs={s_obs}, f1={f1}, f2={f2}, f3+={s_obs-f1-f2}')
+    print(f'Good-Turing coverage: {1 - f1/len(all_toks):.3f} | Chao1 est. total symbols: {chao1:.1f}')
 
     print('\nFrames:', Counter(frames).most_common())
     print('Top 15 marks:', Counter(marks).most_common(15))
@@ -339,10 +339,10 @@ def main():
 
     # Merged marks variant
     merge = {
-        'bigdot': 'dot', 'hash': 'grid', 'x': 'plus', 'cross': 'plus',
+        'bigdot': 'dot', 'hash': 'grid', 'cdot': 'c', 'x': 'plus', 'cross': 'plus',
         'plusTop': 'plus', 'crossL': 'plus', 'crossR': 'plus',
-        'oBot': 'o', 'oLeft': 'o', 'starBot': 'star', 'angle': 'gt',
-        'barTop': 'topBar', 'triTR': 'triTop', 'triLeft': 'triTop',
+        'oBot': 'o', 'oLeft': 'o', 'starBot': 'star', 'xTR': 'star',
+        'barTop': 'topBar', 'triTR': 'triTop', 'triR': 'triTop',
     }
     segs_marks = [[split_tok(t)[1] for t in s] for s in segs_full]
     segs_marks_m = [[merge.get(m, m) for m in s] for s in segs_marks]
@@ -359,9 +359,11 @@ def main():
         ('MARKS_MERGED', 'la', segs_marks_m),
     ]
     results = []
-    for label, lang, segs in tests:
-        res = run_control(label, lang, segs, n_ctrl=args.ctrls, steps=args.steps,
-                          restarts=args.restarts, seed=args.seed)
+    with ProcessPoolExecutor(max_workers=min(len(tests), max(1, (os.cpu_count() or 2) - 2))) as pool:
+        jobs = [pool.submit(run_control, label, lang, segs, args.ctrls, args.steps, args.restarts, args.seed)
+                for label, lang, segs in tests]
+    for (label, lang, _), job in zip(tests, jobs):
+        res = job.result()
         results.append(res)
         print(f"  [{lang:2s}] {label:12s}: real={res['real']:.4f} | ctrl={res['ctrl_mean']:.4f}+-{res['ctrl_sd']:.4f} "
               f"| z={res['z']:+.2f} | p={res['p']:.3f}")

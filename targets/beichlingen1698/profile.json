@@ -21,8 +21,8 @@
         "source": "No contemporary decipherment, gloss, or geometric key survives in the Chiffern packet (frames 1195–1201 checked)."
       },
       "length": {
-        "tokens": 158,
-        "distinct": 84,
+        "tokens": 161,
+        "distinct": 81,
         "unit": "symbols",
         "measured": true,
         "file": "cipher_tokens.txt"
@@ -31,7 +31,7 @@
         "by": "llm from images",
         "source": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=fe662e72-6774-4d7c-bb36-be0f5694cae4#digitalisat",
         "image_quality": "good",
-        "notes": "Full-size archive JPEGs of frames 1198 (recto), 1199 (verso), and 1200 (turned fold, rotated 90 degrees clockwise). Clear French phrases recorded in braces in transcription.txt; pure cipher tokens in cipher_tokens.txt. Doubtful marks flagged '?' and detailed in NOTES.md. Single AI-assisted reader; no human palaeographer check."
+        "notes": "Full-size archive JPEGs of frames 1198 (recto), 1199 (verso), and 1200 (turned fold, turned 90 degrees counter-clockwise). Second transcription of 23 Dec 2026 after the review of PR #3114. Clear French phrases recorded in braces in transcription.txt; pure cipher tokens in cipher_tokens.txt. Doubtful marks flagged '?' and detailed in NOTES.md. Single AI-assisted reader; no human palaeographer check."
       }
     }
   ],
@@ -39,12 +39,12 @@
     "types": [
       "undetermined"
     ],
-    "summary": "Geometric grid-based cipher combining 9 cells of a 3x3 tic-tac-toe frame (plus 1 bare horizontal bar) with interior and edge-attached marks (dots, paired stacked drops, circles, crosses, bars, T/inverted-T, Arabic digits 2/3/7, and attachments); 84 distinct symbols in 158 tokens (IC 0.0177, Chao1 ~149 symbols) suggest a large homophonic, syllabic, or nomenclator system.",
+    "summary": "Geometric grid-based cipher combining 9 cells of a 3x3 tic-tac-toe frame with interior and edge-attached marks (dots, paired stacked drops, circles, crosses, bars, T/inverted-T, Arabic digits 2/3/7, and attachments); 81 distinct symbols in 161 tokens (IC 0.0210, Chao1 ~131 symbols) suggest a large homophonic, syllabic, or nomenclator system.",
     "symbol_kind": "symbols",
-    "distinct_symbols": 84,
+    "distinct_symbols": 81,
     "diacritics": {
       "used": true,
-      "note": "Interior marks (especially stacked double drop 'dd' x30, single dot x21, crescent 'c' x15, plus/odot/invT/eq/dash/digits) and edge-attached ticks, triangles, crosses, circles, and stars modify the 9 grid frames. MI(frame, mark) = 1.531 vs. 1.152 +/- 0.051 permuted (p < 0.001)."
+      "note": "Interior marks (especially stacked double drop 'dd' x34, single dot x21, crescent 'c' x12, plus/odot/invT/eq/dash/digits) and edge-attached ticks, triangles, crosses, circles, and stars modify the 9 grid frames. MI(frame, mark) = 1.613 vs. 1.140 +/- 0.048 permuted (p < 0.001)."
     },
     "homophones": {
       "used": "unknown"
@@ -78,11 +78,12 @@
     ],
     "models": [
       "Gemini Helium High",
-      "Gemini Neon"
+      "Gemini Neon",
+      "Claude (Anthropic)"
     ],
-    "sessions": 1,
+    "sessions": 2,
     "first_date": "2026-12-22",
-    "last_date": "2026-12-22"
+    "last_date": "2026-12-23"
   },
   "solution": [
     {
@@ -136,13 +137,28 @@
       ],
       "what": "Compared all 7 solver configurations against 12 length-matched shuffled controls: French FULL_HOMO z=-0.61 (p=0.846), MARKS_RAW z=+0.17 (p=0.462), MARKS_MERGED z=+0.47 (p=0.385); German MARKS_RAW z=+0.95 (p=0.231), MARKS_MERGED z=-0.36 (p=0.769); Latin MARKS_RAW z=-0.78 (p=0.846), MARKS_MERGED z=-0.27 (p=0.692). No configuration beats shuffled controls.",
       "result": "ruled out"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "transcription",
+      "what": "After the review of PR #3114, compared every line again with the archive images: BAR removed (show-through), second closing line added, frame 1200 read turned 90 degrees counter-clockwise, frames corrected in L02, L06, L09, L11, L12, L14, L15 and V02. 161 tokens, 81 distinct.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "All counts and the 7 solver configurations run again on the corrected transcription: French z=+1.43, +0.66, -0.15; German z=-0.11, +2.35 (p=0.077); Latin z=-1.11, -1.05. No configuration is significant against 12 shuffled controls.",
+      "result": "ruled out"
     }
   ],
   "outcome": {
     "class": "not read",
     "key": "none",
     "method": "not solved",
-    "method_basis": "No geometric key survives in the packet, and simulated annealing across full tokens and marks-only projections in French, German, and Latin stayed inside 12 length-matched shuffled controls (best z=+0.95, p=0.231).",
+    "method_basis": "No geometric key survives in the packet, and simulated annealing across full tokens and marks-only projections in French, German, and Latin did not beat 12 length-matched shuffled controls (best z=+2.35, p=0.077, one of seven tests).",
     "contribution": [
       "transcription"
     ],
@@ -151,14 +167,14 @@
       "statistical test"
     ],
     "validation": {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "model": "solve_and_control.py (fr/de/la 4-gram from lang/lexicons)",
       "file": "cipher_tokens.txt",
-      "tokens": 158,
-      "types": 84,
-      "tokens_per_type": 1.88,
+      "tokens": 161,
+      "types": 81,
+      "tokens_per_type": 1.99,
       "verdict": "fail",
-      "notes": "No solver configuration exceeded 12 length-matched shuffled controls (best [de] MARKS_RAW z=+0.95, p=0.231). Clear French baseline on 1198 = -3.7971 log10/4g; FULL_HOMO overfits both real (-3.3827) and shuffled (-3.3570) data."
+      "notes": "No solver configuration exceeded 12 length-matched shuffled controls (best [de] MARKS_MERGED z=+2.35, p=0.077, one of seven tests). Clear French baseline on 1198 = -3.7971 log10/4g; FULL_HOMO overfits both real (-3.3464) and shuffled (-3.3866) data."
     },
     "credits": [
       {
@@ -175,14 +191,14 @@
         "detail": "Packet frames 1195–1201 contain only a German nomenclator list (fol. 1070) and numeric key table (fol. 1071); no geometric key table survives with the letter."
       },
       {
-        "item": "Short, high-vocabulary ciphertext (158 tokens, 84 types, Chao1 ~149)",
+        "item": "Short, high-vocabulary ciphertext (161 tokens, 81 types, Chao1 ~131)",
         "blocker": "too-short",
-        "detail": "Too few tokens per symbol (1.88) for ciphertext-only statistical recovery without overfitting."
+        "detail": "Too few tokens per symbol (1.99) for ciphertext-only statistical recovery without overfitting."
       },
       {
-        "item": "Unverified doubtful glyph shapes and turned flap orientation",
+        "item": "Unverified doubtful glyph shapes",
         "blocker": "not-attempted",
-        "detail": "Single AI-assisted transcription; no human palaeographer or blind second reader has checked the D/BR frames, edge attachments, L11 sub-dot, or 90-degree rotation of frame 1200."
+        "detail": "Single AI-assisted transcription; no human palaeographer or blind second reader has checked the edge attachments, the L11 sub-dot or the marks flagged ? in transcription.txt."
       }
     ],
     "notes": "Full feature-level transcription (including 17 glyphs on the turned flap, frame 1200), clear French context, structural permutation tests, and reproducible matched-control solver committed. No plaintext claimed."
