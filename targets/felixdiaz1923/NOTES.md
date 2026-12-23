@@ -41,7 +41,7 @@ The keys were frozen before the later pages were downloaded. DCXXI.10.962.1, 8.8
 - Hashes were made on our own machine; there is no outside timestamp.
 
 ## Prior work
-Checked on 23 Dec 2026: this repository (targets, catalogue, research), its open pull requests and issues, and two web searches. No reading of these letters found. Their shelfmarks stand in `research/latam_mexico/cehm_hits.json`, a raw list of CEHM records. The CEHM records summarise the letters and name some of the people in square brackets. **Not checked:** DECODE, HCPortal, Cryptiana, and Narváez's book of 2019. No claim of priority.
+Checked on 23 Dec 2026: this repository (targets, catalogue, research), its open pull requests and issues, and two web searches. No reading of these letters found. Their shelfmarks stand in `research/latam_mexico/cehm_hits.json`, the raw list of CEHM records of Daniel Bourdeau's sweep of 28 Oct 2026, so the find is credited to him. Catalogue entry 1445 covers the fonds but lists other letters; `research/leads.json` has none. The CEHM records summarise the letters and name some of the people in square brackets. DECODE: its full public list, 10,106 records, fetched once on 23 Dec 2026, has none with DCXXI, CEHM, Carso, Mexico or the writers' names. Cryptiana: the index and the page of unsolved ciphers name no Mexican cipher; its other pages were not opened. **Not checked:** HCPortal and Narváez's book of 2019. No claim of priority.
 
 ## Images
 CEHM's public viewer, no login. The footer says "Todos los derechos reservados"; no robots.txt and no terms of use were found (23 Dec 2026). The scans are linked, not copied.

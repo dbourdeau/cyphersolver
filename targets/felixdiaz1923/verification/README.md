@@ -12,7 +12,13 @@ Keys and protocol were hashed on 23 Dec 2026 before the later pages were downloa
 
 In DCXXI.5.502.2 the words are mostly names, and VV, L and S are counted as words. Its page 2 shows through, reversed, on page 1; it was not copied before the freeze.
 
-DCXXI.9.919.1 has one page. Its three pencil notes (*José Arango*, *levantamiento simultáneo*, *Cárdenas*) agree with the cipher; they had been seen before the key was written down.
+DCXXI.9.919.1 has one page. Its three pencil notes (*José Arango*, *levantamiento simultáneo*, *Cárdenas*) agree with the cipher; they had been seen before the key was written down. A second agent, who saw only the margin, reads the same words (`period_clear/notes_9.919.1_B.txt`).
+
+DCXXI.8.824.2 has no period note: the second agent found none in the margins of either page, only the end of the letter and the signatures. Its key comes from the cipher.
+
+DCXXI.5.502.2: the second agent, on margin strips, confirms *Oaxaca*, *Juan Garrido*, *Guatemala* and *W y L*. *Alvarado* and *Breceda* are cut off in the strips; the notes beside *Willy* and *San Andrés Tuxtla* are not legible enough to count.
+
+These second copies were made on 23 Dec 2026 at about 02:15 UTC, the test scores being known.
 
 DCXXI.10.975.2, 10.1026.1 and 17.1714.1 have no test. The key of 17.1714.1 was fitted to its single run of 112 signs.
 
