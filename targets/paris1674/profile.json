@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "letter-0007",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Nationaal Archief (The Hague), Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 417, scan 0007 right, with the slip on scan 0006 and four lines on scan 0004 left",
    "date": "1674-05",
    "year": 1674,
@@ -339,12 +339,16 @@
   {
    "date": "2026-12-23",
    "kind": "literature search",
-   "what": "Repository searched for the values of the key: nothing. DECODE and web searches: nothing, inconclusive. Cryptiana, HCPortal and printed editions not searched.",
+   "what": "Repository searched for the values of the key: nothing. DECODE: nothing. Web searches: nothing, inconclusive. Cryptiana, HCPortal and printed editions not searched.",
    "result": "partial"
   }
  ],
  "outcome": {
   "class": "read in part",
+  "fraction_read": 0.724,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "verification/lecture-suite.tsv: 186 of 257 cipher words certain in the pieces with no clear text seen; probable words count as unread. The letter of scan 0007, known in clear, is left out (51 of 87).",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Slip on scan 0006 and its clear text of the time.",
@@ -382,7 +386,7 @@
     "reading": "reading_fr.md",
     "translation": "translation_en.md",
     "language": "fr",
-    "state": "read in part",
+    "state": "decoded, not read",
     "cipher_markup": "*",
     "read_share": 0.586,
     "cipher_words": 87,
@@ -511,6 +515,6 @@
     "note": "Brice Dudout, with Claude Opus agents: transcription, key taken from the clear text, and partial reading of the later letters."
    }
   ],
-  "notes": "No solution is claimed for the pieces known in clear. Scans 0014, 0016-0017 and 0052-0053 are decoded, not read."
+  "notes": "No solution is claimed for the pieces known in clear. Scans 0007, 0014, 0016-0017 and 0052-0053 are decoded, not read: fewer than 60% of their cipher words are certain."
  }
 }

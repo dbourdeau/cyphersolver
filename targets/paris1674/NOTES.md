@@ -43,7 +43,7 @@ Rule in `verification/REGLE-COMPTE.md`, written after decoding and before counti
 
 | scans | date | cipher words | certain | |
 |---|---|---|---|---|
-| 0007 | about 4 May 1674 | 87 | 51 | known in clear; 27 probable, 9 codes known from the clear text |
+| 0007 | about 4 May 1674 | 87 | 51 | decoded, not read; known in clear at the time; 27 probable, 9 codes known from the clear text |
 | 0014 | 28 May 1674 | 11 | 6 (55%) | decoded, not read |
 | 0016-0017 | 25 May | 2 | 1 (50%) | decoded, not read; plus the glossed code 308 |
 | 0029-0030 | 9 July 1674 | 27 | 25 (93%) | |
@@ -72,7 +72,7 @@ Claude Opus agents, from images about 4,400 pixels wide, two blind copies of eve
 
 - This repository at `3ad3984d`: every file with number-letter pairs (100,342 text files read) compared with this key; best agreement 31% of shared numbers, chance level. The same search finds a known key at 100%. A key shifted by a constant would not be found.
 - Inv. 417 is not in the repository, in `research/nationaal_archief/`, or in `na_hits.jsonl`.
-- DECODE: "Fagel" 90 records, about half seen; "3.01.18" 20 of 85 seen; nothing, inconclusive.
+- DECODE public list, titles read: "Fagel" (90 records), "3.01.18" (85), "1674" (36), "1675" (4). No record of 3.01.18 inv. 417 or of letters from Paris to Fagel in these years.
 - Three web searches: nothing on these letters, inconclusive. Not checked: Cryptiana, HCPortal, printed editions, studies of the Dutch agents in France in 1674.
 - Neighbouring views opened: 0004-0007, 0013-0018, 0029-0031, 0051-0054, 0073-0077. Not opened: 0008-0012, 0019-0028, 0032-0050, 0055-0072, 0078 onwards.
 
