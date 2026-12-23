@@ -40,7 +40,7 @@ Second transcription by another agent, without key or text: 904 of 905 groups eq
 | A | 379 | 291 (76.8%) | 84 | 4 |
 | B | 144 | 104 (72.2%) | 37 | 3 |
 
-- `key_proposed.tsv`: 93 values proposed from context, after the measure. Many occur once. They have no conclusive test (see no. 174 below). Tomokiyo or Lasry had published 28 of these codes: 25 agree with at least one of them (500:, which Lasry gives as SB, counted as the same), and 417, 460 and 484 differ in one letter. We had seen their tables, so this is not an independent check.
+- `key_proposed.tsv`: 93 values proposed from context, after the measure. Many occur once. They have no conclusive test (see the two tests below and `values_status.tsv`). Tomokiyo or Lasry had published 28 of these codes: 25 agree with at least one of them (500:, which Lasry gives as SB, counted as the same), and 417, 460 and 484 differ in one letter. We had seen their tables, so this is not an independent check.
 - Weakest proposals: 166: (account), 483: (Saluzzo), 887 (hablaria), 944: (Signoria, perhaps a slip for 494:).
 - Open: 199:, 687, 331, 293:, 576:, 239:, and the small triangle in A2.7. Also unclear although read: "mo sennoraes" (A2.14, 468 is damaged), "destando" (A1.18), "poesto" (B1.6).
 - "Campi" (174 553) is what the groups give; the fief has not been identified.
@@ -51,11 +51,22 @@ Second transcription by another agent, without key or text: 904 of 905 groups eq
 AGS EST,LEG,1430,174 (PARES 3666227), Binasco to Philip III, 20 March 1600, has cipher passages with a decipherment of the time in the margin. The rule was hashed before its groups were transcribed and before the margin was read (`test174/PROTOCOL-2.md`). The second transcriber worked from crops without the margin: 177 of 180 groups equal; the line C1.11 (4 groups) was missing from those crops. The frozen key alone placed the groups on the decipherment (89% of its values fit), then each proposed value was compared with the letters found at its place.
 
 - **The list does not pass.** Only 6 proposed codes stood in a testable place; the rule asked for 8. Five were right (484 ne, 492 nal, 811 ya, 907 cre, p a); the best of 200 shuffles had 2. No value changes status, and no. 168 was not read, as the rule said.
-- **One was wrong.** 337:, proposed as "lugar", stands for "licencia" in no. 174 (C1.14). The two places where we read "lugar" (A2.16, B1.2) are now marked (?); 514 words remain with proposals instead of 516. The strict count (395) does not use proposed values and is unchanged.
+- **One did not fit.** 337:, proposed as "lugar", stands where the decipherment of no. 174 has "licencia" (C1.14). The second test below gives "lugar": the value is in conflict.
 - Six more proposed codes stand beside a group that has no frozen value, or that did not fit, and were not tested: 166, 185, 188, 481:, 573, 851. 427 in C2.2 was first typed 477, then corrected on the image before the margin was opened.
 - Seen too early: a few words of the last line of the decipherment, which runs under the cipher, were visible in the first transcriber's crop. The groups struck out in the original were not transcribed.
 
-`key_proposed.tsv` is left as hashed; it still shows "lugar".
+- Margin read again, 23 December 2026, 03:15, after the result was known, by another agent who saw neither the cipher nor the first reading (`test174/margin_sheet_reader2.txt`, following the sheet; `gloss174.txt` is the text used, with abbreviations written out). "licencia" is confirmed on the sheet. The test run on this second reading gives the same 6 codes and the same result.
+
+## Second test, on nos. 183 and 193: not conclusive (23 December 2026, 03:15, Paris time)
+
+The pieces marked "Descifrada" that we opened (171, 172, 175) are clear copies without cipher. Two unmarked pieces of the same dates as marked ones are in cipher with a decipherment in the margin: EST,LEG,1430,183 (PARES 3666301, 21 June 1600) and 1430,193 (PARES 3666366, 24 July 1600, a duplicate). Both were chosen, and the rule hashed, before either was read (`test183/PROTOCOL-3.md`). Cipher: two readers on crops without the margin; the 180 groups of the lines D1.3 to D1.13 are identical. No. 193 is struck out word by word and only about half of its groups are used. Margins: read by another agent who saw no cipher; the first reader checked that text on the images but had not typed a version of their own before receiving it.
+
+- **The list does not pass.** 8 codes were testable; the rule asked for 12. Seven were right: 257 fi, 323 gar, 337: lugar, 368: negocio, 592 qui, 888 bra, 907 cre. The best of 200 shuffles had 3. The frozen key fits the decipherments at 92% and 89% of its places.
+- 189 "cur" did not fit ("ca"). The group is in a struck line and may be 159, which is "ca" in the frozen key; by the rule it is withdrawn all the same.
+- 337: is right here and wrong in no. 174. By the rule a value in conflict is withdrawn.
+- No. 168 was not read, as the rule said.
+
+**After both tests**: 12 different proposed codes have been tested, 10 right each time, 1 in conflict, 1 withdrawn, 81 never tested. Adding the two tests together was not planned, so this is a description and not a pass. `values_status.tsv` gives the status of each value; `key_proposed.tsv` is left as hashed. In the readings the places of 337: (A2.16, B1.2) and 189 (B1.19) are marked (?). 513 words remain readable with proposals instead of 516. The strict count, 395 of 523, uses no proposed value and is unchanged.
 
 ## Prior art, 23 December 2026
 
@@ -71,6 +82,6 @@ AGS EST,LEG,1430,174 (PARES 3666227), Binasco to Philip III, 20 March 1600, has 
 
 ## Files
 
-`cipher.txt`, `transcription2.txt`: the two transcriptions. `key.tsv`: the frozen key. `key_proposed.tsv`: values proposed afterwards. `reading_es.md`, `reading_en.md`: text and translation. `words.txt`, `words.py`: word division and count. `decode.py`: group by group. `test174/`: the test on no. 174 (`python3 align2.py cipher174_final.txt gloss174.txt`, beside copies of the two key files). `lm.py`, `measure.py`: the measure, run as `python3 measure.py key.tsv ../../lang/lexicons/es.json.gz cipher.txt A`.
+`cipher.txt`, `transcription2.txt`: the two transcriptions. `key.tsv`: the frozen key. `key_proposed.tsv`: values proposed afterwards. `reading_es.md`, `reading_en.md`: text and translation. `words.txt`, `words.py`: word division and count. `decode.py`: group by group. `values_status.tsv`: status of each proposed value. `test183/`: the second test (`align3.py`, run beside copies of the two key files). `test174/`: the test on no. 174 (`python3 align2.py cipher174_final.txt gloss174.txt`, beside copies of the two key files). `lm.py`, `measure.py`: the measure, run as `python3 measure.py key.tsv ../../lang/lexicons/es.json.gz cipher.txt A`.
 
 Images: Origen de los datos: Ministerio de Cultura (España), Archivo General de Simancas, PARES. None is reproduced here.

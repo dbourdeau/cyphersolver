@@ -32,6 +32,6 @@ The matter of Finale is passed over in silence [...]. The emperor returns to [..
 
 (In clear:) They say the Duke of Savoy was to leave Paris on the 25th(?) of last month, well dispatched and content, and that the first troop of his people has already reached Piedmont. Here, in Florence and in Rome there is much talk about this, as is the custom.
 
-That Monsieur de Lencur does not pass, on this journey to Rome, by the place where the Grand Duke is, is held to be an artifice, or [so it is said] on entering Tuscany(?); and it is an argument for believing more than he says about his master's marriage with the princess Maria.
+That Monsieur de Lencur(?) does not pass, on this journey to Rome, by the place where the Grand Duke is, is held to be an artifice, or [so it is said] on entering Tuscany(?); and it is an argument for believing more than he says about his master's marriage with the princess Maria.
 
 This republic offered him a galley as far as Lerici, but because of the bad weather he left by land on the 8th of this month.
