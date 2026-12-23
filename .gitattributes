@@ -13,6 +13,7 @@ targets/holbeck1551/second-test-frozen/lecteurs/*.txt whitespace=-trailing-space
 targets/kasuga1904/test-frozen/** -text -whitespace
 targets/kasuga1904/test-1899/** -text -whitespace
 targets/kasuga1904/test-2/** -text -whitespace
+targets/kasuga1904/test-3/** -text -whitespace
 targets/kasuga1904/verification/added/*.t* -whitespace
 
 # hashed:start (tools/frozen_attributes.py --write; do not edit by hand)
@@ -593,6 +594,9 @@ targets/kasuga1904/test-1899/* -text
 targets/kasuga1904/test-2/* -text
 targets/kasuga1904/test-2/copies/* -text
 targets/kasuga1904/test-2/runs/* -text
+targets/kasuga1904/test-3/* -text
+targets/kasuga1904/test-3/copies/* -text
+targets/kasuga1904/test-3/runs/* -text
 targets/kasuga1904/word-lists/* -text
 targets/kirchmann1717/* -text
 targets/kirchmann1717/keys/* -text

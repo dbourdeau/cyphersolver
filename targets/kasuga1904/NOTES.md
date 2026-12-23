@@ -106,6 +106,17 @@ After the score, we found that the frozen `score.py` does not fold the old forms
 
 They were not opened for this check.
 
+## Third test, on longer telegrams of 1900 (23 December 2026): the second key is confirmed
+
+The second key was tried once more, on telegrams of the battleships Asahi and Shikishima chosen because they are longer (C11081497300, C11081503900, C11081504000, C11081504100). The rule was hashed before the images were opened, and the program ran once.
+
+- **41 of 45 entries (91.1 %) have the frozen meaning.** The bar was 30 entries and 75 %. Best of 200 shuffled keys: 6; best of 200 shifted keys: 4. Each of the two clear copies alone gives 41 of 45 as well.
+- **It is the third try for this key.** The first had nothing to count, and the second was inconclusive; those verdicts stand.
+- **Scope.** 45 of the 421 entries are tested here, 31 for the first time. Only 26 % of the words in these telegrams are in the key, so it does not read them. The first key was not tested again.
+- **Proposals.** Four were met: `apara` "almost" and `infortuna` サル stand at their place, `trapacear` differs by one particle, `desvao` does not fit. None is added to the key.
+
+This time the Japanese was covered and the covering checked before anyone copied the words, and the words were copied twice, blind. Details and limits: `test-3/README.md`.
+
 ## Not settled
 
 - All copies and rulings were made by Claude agents. No person has checked them.
