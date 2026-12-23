@@ -231,13 +231,19 @@
    "file": "MEASURE-V5.txt",
    "notes": "Contributor's held-out test (not docs/_validate.py): 0.866 against 0.305 for the best of 200 shuffled keys; bars 0.80 and +0.20. Same agent transcribed and tested. Hashes kept on this machine only."
   },
-  "provenance": "mixed",
+  "provenance": "contributed",
   "credits": [
    {
     "who": "contemporary",
     "role": "prior solution",
     "note": "clear leaves beside each letter in Mss/8695, from which the key was drawn; names unknown",
     "date": "1610"
+   },
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-23",
+    "note": "The four letters of BNE Mss/8695, vol. 1, found and brought in; Mss/8695 is not in the catalogue, research/leads.json, the research sweeps, a target or DECODE's public list on 23 Dec 2026. Not 'with solution': the text was read at the time."
    },
    {
     "who": "dudout",
