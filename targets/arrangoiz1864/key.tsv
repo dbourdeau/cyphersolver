@@ -1,73 +1,46 @@
-# Keys of the two documents. cipher "book" = Arrangoiz to Aguilar, 26 July 1864: sign = page/line of an unnamed book, value = one letter,
+# Key of Arrangoiz to Aguilar, 26 July 1864: sign = page/line of an unnamed book, value = one letter,
 #   recovered here from the ciphertext, its repeats and the clear words around it. status: repeated = the sign stands in two or more words that read;
 #   single = it stands in one word only and rests on the sense of that word; open = no sure value (nothing is counted on it).
-# cipher "syllable" = Aguilar to Hidalgo, 1864. status: gloss = written over the number in Hidalgo's letter of 18 August 1864;
-#   order = follows from the regular order the glosses fix (see NOTES.md); open = no value.
-# words: for the book, the cipher words (numbered as in the decryption) in which the sign stands.
-cipher	sign	value	status	count	words	note
-book	1/2	a	repeated	4	4,7,9,15	
-book	1/3	d	repeated	4	4,7,10,16	
-book	1/5	t	single	1	4	
-book	1/9	d	single	1	10	
-book	1/16	o	single	1	7	
-book	2/2	e	repeated	2	7,16	
-book	2/4		open	1	17	an initial before two dashes; g is a proposal (Gutierrez)
-book	3/9	a	repeated	2	4,10	
-book	4/2	u	repeated	3	1,12,14	
-book	4/3	g	single	1	8	
-book	4/6	e	single	1	5	
-book	5/1	p	repeated	2	5,7	
-book	5/3	e	single	1	7	
-book	5/5	a	repeated	5	3,8,11,14	
-book	5/7		open	1	6	n is a proposal (nro)
-book	5/8	t	repeated	2	4,11	
-book	5/11		open	1	6	r is a proposal (nro)
-book	5/13	m	single	1	7	
-book	5/14		open	1	6	o is a proposal (nro)
-book	6/2	h	repeated	2	3,9	
-book	6/3	n	repeated	3	2,11,14	
-book	6/4	d	single	1	5	
-book	6/8	n	single	1	3	
-book	7/1	e	repeated	3	1,5,8	
-book	7/3	s	repeated	7	1,2,5,11,12,13	
-book	7/4	r	repeated	4	1,4,5,7	
-book	7/5	b	single	1	8	
-book	7/6	o	repeated	6	2,4,10,12,13	
-book	7/7	t	single	1	11	
-book	7/9	r	single	1	7	
-book	7/10	c	single	1	1	
-book	7/11	l	repeated	2	8,13	
-book	7/12		open	1	15	probably l (la); h (ha) and y (ya) also fit
-book	8/2	b	single	1	12	
-book	8/4	c	single	1	1	
-book	8/7	d	single	1	12	
-book	9/2	c	single	1	5	
-book	11/2	t	single	1	12	
-book	11/14	i	single	1	12	
-book	15/2	o	single	1	5	
-book	16/1	i	single	1	5	
-syllable	34	a	gloss	1	6	
-syllable	42	i	order	1	5	ninth letter from 34 = a
-syllable	47	n	gloss	1	5	
-syllable	48	o	gloss	0		
-syllable	51	r	gloss	1	6	
-syllable	52	s	gloss	0		
-syllable	100	ob	order	1	4	block of b, 92-101
-syllable	103	ce	order	1	5	block of c, 102-111; 104 = ci is glossed
-syllable	104	ci	gloss	0		
-syllable	114	di	gloss	0		
-syllable	133	ge	order	1	4	block of g, 132-141; j instead of g is possible
-syllable	142	la	order	1	6	block of l, 142-151
-syllable	153	me	order	1	6	block of m, 152-161
-syllable	163	ne	gloss	0		
-syllable	165	no	order	1	5	block of n, 162-171; 163, 166 and 169 are glossed
-syllable	166	nu	gloss	0		
-syllable	169	in	gloss	0		
-syllable	175	po	gloss	0		
-syllable	193	se	gloss	0		
-syllable	203	te	gloss	1	5	
-syllable	205	to	order	1	4	block of t, 202-211; 203 = te is glossed
-syllable	289		open	1	3	a name or title
-syllable	355		open	1	2	a name or title
-syllable	360		open	1	1	a name or title
-syllable	367	Meglia	gloss	0		
+# words: the cipher words (numbered as in the decryption) in which the sign stands.
+sign	value	status	count	words	note
+1/2	a	repeated	4	4,7,9,15	
+1/3	d	repeated	4	4,7,10,16	
+1/5	t	single	1	4	
+1/9	d	single	1	10	
+1/16	o	single	1	7	
+2/2	e	repeated	2	7,16	
+2/4		open	1	17	an initial before two dashes; g is a proposal (Gutierrez)
+3/9	a	repeated	2	4,10	
+4/2	u	repeated	3	1,12,14	
+4/3	g	single	1	8	
+4/6	e	single	1	5	
+5/1	p	repeated	2	5,7	
+5/3	e	single	1	7	
+5/5	a	repeated	5	3,8,11,14	
+5/7		open	1	6	n is a proposal (nro)
+5/8	t	repeated	2	4,11	
+5/11		open	1	6	r is a proposal (nro)
+5/13	m	single	1	7	
+5/14		open	1	6	o is a proposal (nro)
+6/2	h	repeated	2	3,9	
+6/3	n	repeated	3	2,11,14	
+6/4	d	single	1	5	
+6/8	n	single	1	3	
+7/1	e	repeated	3	1,5,8	
+7/3	s	repeated	7	1,2,5,11,12,13	
+7/4	r	repeated	4	1,4,5,7	
+7/5	b	single	1	8	
+7/6	o	repeated	6	2,4,10,12,13	
+7/7	t	single	1	11	
+7/9	r	single	1	7	
+7/10	c	single	1	1	
+7/11	l	repeated	2	8,13	
+7/12		open	1	15	probably l (la); h (ha) and y (ya) also fit
+8/2	b	single	1	12	
+8/4	c	single	1	1	
+8/7	d	single	1	12	
+9/2	c	single	1	5	
+11/2	t	single	1	12	
+11/14	i	single	1	12	
+15/2	o	single	1	5	
+16/1	i	single	1	5	

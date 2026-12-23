@@ -1,6 +1,6 @@
 # Translation: Aguilar y Marocho to Hidalgo, undated, after 18 August 1864
 
-English translation of `reading_1864_note.md`. Words in cipher are in *italics*; *[NNN]* is a code without a value, as in the reading.
+English translation of `reading.md`. Words in cipher are in *italics*; *[NNN]* is a code without a value, as in the reading.
 
 Hidalgo, Paris, 7 Rue Panthievre
 
