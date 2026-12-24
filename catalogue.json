@@ -85941,36 +85941,28 @@
   {
    "id": 2895,
    "counted": true,
-   "year": 1890,
-   "date": "c. 1885-1896 (manuscripts written for or sent to E. G. Browne by Subh-i Azal in Cyprus; F. 16 is dated 31 May 1885)",
-   "title": "Unexplained \"cyphers\" of Subh-i Azal at the ends of Babi manuscripts (Cambridge, Browne F. 43 and F. 16)",
-   "correspondents": "Mirza Yahya Subh-i Azal (writer or scribe); sent to E. G. Browne",
-   "place": "Famagusta, Cyprus",
+   "year": 1885,
+   "date": "1 June 1885",
+   "title": "Unexplained number in a colophon of 1885 (Cambridge, Browne F. 16)",
+   "correspondents": "An unnamed Azali scribe; the volume reached E. G. Browne from Persia through Subh-i Azal",
+   "place": "Persia (not certain)",
    "language": "unknown (Arabic or Persian; the texts they close are Arabic)",
    "region": "Other",
    "period": "1801-1900",
-   "shelfmark": "Cambridge University Library, E. G. Browne Collection, F. 43 (BBF. 4), end of the Naghamat al-ruh and of item 3; F. 16 (BBF. 9), f. 261a",
-   "folio_note": "Not seen. Short groups of signs in the place of a scribe's name or signature, at the end of two items of F. 43 and in the colophon of F. 16; length not stated.",
+   "shelfmark": "Cambridge University Library, E. G. Browne Collection, F. 16 (BBF. 9), f. 261b",
+   "folio_note": "Five digits, printed by Browne as 51092, where the scribe's name should stand. Manuscript not seen.",
    "cls": "C",
-   "status": "Fihrist records, from Browne's own descriptions. F. 43: 'Cyphers appended at the end (repeated at the end of item 3) indicate, per Subh-i-Ezel's own oral statement to Browne, that the writing is his, though he declined to explain their meaning further; Browne speculates they relate to abjad notation.' F. 16: 'The scribe's name is not given, only \"cyphers\" which Browne could not get Subh-i-Ezel to explain.' Not seen: cudl.lib.cam.ac.uk is 403 to scripts here, and whether these volumes are digitised was not established.",
-   "why": "A deliberate, never-explained signature cipher of the head of the Azali Babis, attested in at least two manuscripts; small, but with a known writer and a likely content (a name or title).",
-   "importance": 2,
+   "status": "Browne, JRAS 1892, p. 651 n. 1: 'The cyphers at the end of the colophon appear to represent in some cabbalistic fashion the scribe's name.' 24 Dec 2026: the two numbers of F. 43 and F. 39, once part of this entry, were read (targets/azal1885). 51092 has a zero and is not in that key. Suggestion only: two abjad sums, 92 Muhammad and 510 Taqi; no scribe of that name identified.",
+   "why": "A number that Browne could not explain, printed where the scribe's name should stand.",
+   "importance": 1,
    "solvability": 2,
    "difficulty": 3,
    "score_note": "Scored from the catalogue description during the Arabic sweep of 15 Nov 2026, part C (research/sweep_2026-11-15_arabic/); not viewed",
-   "verify": "Open Browne F. 43 and F. 16 on Cambridge Digital Library in a browser (or order images); read Browne's Descriptive Catalogue (Nicholson 1932) and his JRAS 1892 catalogue of Babi manuscripts for the signs; search the Babi studies literature (MacEoin, Sources for Early Babi Doctrine and History) for an explanation.",
+   "verify": "Order an image of Browne F. 16, f. 261b, or find it on Cambridge Digital Library; look for other volumes by the same scribe and for a scribe named Muhammad Taqi.",
    "links": [
-    {
-     "label": "Fihrist record F. 43 (TEI)",
-     "href": "https://github.com/fihristorg/fihrist-mss/blob/master/collections/cambridge%20university/F_43.xml"
-    },
     {
      "label": "Fihrist record F. 16 (TEI)",
      "href": "https://github.com/fihristorg/fihrist-mss/blob/master/collections/cambridge%20university/F_16.xml"
-    },
-    {
-     "label": "Browne, JRAS 1892, p. 489: the F. 43 digits printed (archive.org)",
-     "href": "https://archive.org/details/journalofroyalas2418roya/page/n510/mode/1up"
     },
     {
      "label": "Browne, JRAS 1892, p. 651: the F. 16 colophon digits (archive.org)",
@@ -86031,7 +86023,8 @@
     "duplicates": "known.py 'Browne F. 43', 'Browne F. 16', 'Subh-i', 'Azal' (15 Nov 2026): only this lead, its sweep notes (research/sweep_2026-11-15_arabic part_C, README, candidates.json) and an unrelated OeNB 'Mazal' lead. decode_search.py as under prior_art.decode: 0 relevant records. No open issue or pull request names 2895, Browne or Azal (gh search, 15 Nov 2026).",
     "verdict": "open"
    },
-   "repository": "cambridge-ul"
+   "repository": "cambridge-ul",
+   "outcome": "attempted, open"
   },
   {
    "id": 2896,
