@@ -1,16 +1,17 @@
 # Count of Sabugosa to Queen Amélie, four code telegrams of 1903, 1904 and 1910 (ANTT PT/TT/CAM/M14, catalogue 410)
 
-Status: contributed by WAINUT (27 Oct 2026). Three of the four telegrams are read from decodes made at the time and
-filed in the same unit (one of them with the decoder's own gaps). Pairing the decodes with the groups gives 52
-values of a one-part (alphabetical) Portuguese code. The 1903 telegram has no decode and is not read. The site page
-and the ledger rows are left to the maintainer.
+Status: read in part. 104 of 106 groups have their word. Three telegrams are read in full; that of 24 May 1910 has 35 of 37
+groups. Three were first read from decodes made at the time and filed in the same unit (WAINUT, 27 Oct 2026). joaocpst-code
+found the printed code book and its page rule and read the 1903 telegram (issue #3315, 23 Dec 2026).
+Key state: recovered (a printed book and a page rule).
 
 Catalogue 410. Contributed by WAINUT (https://github.com/WAINUTAI). The work was done with AI language-model agents;
 the transcriptions were made with a vision-capable language model and checked against the DigitArq images. The two
 printed telegrams (m0014, m0016) were re-read independently. The decodes on the clear cards were found later, while
 checking the contact sheets. A reviewing agent re-read the decode cards (m0004, m0005, m0008, m0009) and the groups
 of m0010 and m0012-13 against the images once more; it agrees, except that m0005 reads "tratar ei de" (tratarei),
-not "Tratar é de", now corrected. The pairing of groups with words has been checked by the alphabetical order only.
+not "Tratar é de", now corrected. The
+printed code book later confirmed the pairing of groups with words.
 
 ## 1. The unit
 
@@ -26,10 +27,10 @@ not "Tratar é de", now corrected. The pairing of groups with words has been che
 
 | telegram | route and date | groups | decode of the time | state |
 |---|---|---|---|---|
-| m0014 | Lisbon -> Paris, 13 May 1903 (stamp probable), "AMPLIATION", signed SABUGOSO | 43 | none found | not read |
+| m0014 | Lisbon -> Paris, 13 May 1903 (stamp probable), "AMPLIATION", signed SABUGOSO | 43 | none found | read (code book) |
 | m0016 | Lisbon (Alcântara) -> Naples, 24 Apr 1904 | 10, among clear words | m0009, dated 24-4-04 | read |
 | m0010 | London (Buckingham Palace) -> Lisbon (Necessidades), 21 May 1910 | 16 | m0008, dated 21-5-10 | read |
-| m0012-13 | London -> Lisbon (Necessidades), received 24 May 1910 | 37 | m0005 + m0004, with question marks | read in part |
+| m0012-13 | London -> Lisbon (Necessidades), received 24 May 1910 | 37 | m0005 + m0004, with question marks | read in part, 35 of 37 |
 
 Headers, stamps and word counts are in the transcription files. For the three handwritten and Naples forms, the
 word count on the form equals groups + clear words + address words, which checks the number of groups.
@@ -64,17 +65,23 @@ Only "veio ... mesmo" is coded; the code has the infinitive "ser" where the sens
 tomorrow." Edward VII had been buried the day before; the King is George V. Soveral is the Marquis of Soveral,
 Portuguese minister in London [our identification].
 
-**m0012-13, 24 May 1910** (`m0012_*`), with the decoder's gaps kept:
+**m0012-13, 24 May 1910** (`m0012_*`):
 
-> Rainha Alexandra recebeu-me hontem á noite, dizendo-me palavras muito agradaveis [?]. S. M. ElRei terminou dizendo
-> [?va] [?] [?conde] [?socegado], tratarei de o casar. Não tive occasião ver Princeza. Soveral diz ir tratar
-> [?subsequente] negociação. Sabugosa.
+> Rainha Alexandra recebeu-me hontem á noite, dizendo-me palavras muito agradaveis [?]. S. M. ElRei terminou dizendo: vá [?] conde socegado, tratarei de o casar. Não tive occasião ver Princeza. Soveral diz ir tratar subsequente negociação. Sabugosa.
 
-"Queen Alexandra received me last night and said very kind words to me [?]. His Majesty the King ended by saying
-[...]: 'I will see to getting him married.' I had no opportunity to see the Princess. Soveral says [he] will go to handle
-the [?further] negotiation." The decoder wrote "tratar ei" (tratarei, "I will see to"; group 19719 = the ending
--ei, which falls between e 19656 and ElRei 19728), so the marriage sentence is probably the King's own words. "Him"
-is presumably King Manuel II; the Princess is not named.
+"Queen Alexandra received me last night and said very kind words to me [?]. His Majesty the King ended by saying: 'Go [?] at
+ease, Count; I will see to getting him married.' I had no opportunity to see the Princess. Soveral says [he] will go to handle
+the later negotiation." The decoder marked va, conde, socegado and subsequente as doubtful; the code book has these words at
+their groups. The two [?] are 1738 and 3667. The book gives Malaquias and Parallelogrammo there, which make no sense, so the
+groups are garbled. The decoder wrote "tratar ei" (tratarei, "I will see to"). The Count is Sabugosa. "Him" is presumably King
+Manuel II; the Princess is not named.
+
+**m0014, 13 May 1903** (`m0014_*`):
+
+> Imprensa diz estar projectad[a] ahi manifestação de sympathia a Vossa Magestade nos dia[s] dezeséte e vinte e dois. Ignoro sua natureza e fundamento. Mas em vista [do] discurso [de] Arroio e commentario[s], novidades, chamo a sua attenção sobre [a] conveniencia de fazer evitar qualquer manifestação que seja mal interpretad[a]. Sabugosa.
+
+"The press says that a demonstration of sympathy for Your Majesty is planned there on the 17th and 22nd. I do not know its nature or its basis. But in view of Arroio's speech and the comments and news, I draw your attention to the advantage of having any demonstration avoided that could be wrongly understood." Words in brackets are supplied. Hintze Ribeiro had reported Arroio's speech to the Queen
+two days before (`targets/hintze1903`).
 
 These are the 1910 attempts to arrange a British marriage for Manuel II, in the days after Edward VII's funeral.
 `related_clear.md` transcribes two more cards of the same week: a decode of 22 May (m0001, probably continued on
@@ -83,28 +90,25 @@ Princess will please His Majesty the King"), whose coded telegram is not in M14,
 21 May (m0007). The missing coded telegram of 22 May, like the one behind Manuel's pencil decode in M13
 (`targets/manuel1910`), may be in another CAM unit; if either turns up, its decode is a crib for the code. Whether these cards are quoted in the literature on Manuel II was not checked.
 
-## 4. The code (`code_values.tsv`, `python code.py`, output in `code_output.txt`)
+## 4. The code (`book_values.tsv`, `python book.py`)
 
-52 groups get a value from the three decodes, with no conflict between them. Graded as in the README: C from a
-decode one group to one word, M where the decoder marked a doubt or the value stands out of alphabetical place, I
-for our split of a decoded phrase over groups.
+The code is a printed book: *Diccionario Cryptographico especialmente coordenado para a correspondencia official* (Lisbon,
+1890), [on Google Books](https://books.google.com/books?id=zNuWr_gIfCoC), 100 numbered rows on a page, words on pp. 1-214 and
+places on pp. 217-238. joaocpst-code found it and the rule for the pages (issue #3315).
 
-- **One-part, alphabetical.** Five-digit groups (11501-23400) carry words from a to h (agradaveis 12190 ... hontem
-  23024); four-digit groups (0139-9019) carry words from i to v (informação 0139, ir 0320 ... veio 8975). Within each
-  series the numbers follow the alphabet. Grade C values: 3 of 406 pairs out of order in the 4-digit series, 0 of
-  136 in the 5-digit series; 2000 random shuffles of the same words over the same numbers give at least 117 and 32.
-  The 3 pairs are tive/terminou (7753/7785) and ver/veio (8747-8748/8975).
-- **Names are spelled in pieces.** Soveral is three groups, 7034 / 8747 / 12296 = So / ver / al: in m0004 the decoder
-  first wrote a word in So- and struck it, then wrote "ver al". The same three groups stand for "Soveral" in m0010.
-- **One code 1903-1910.** The 1904 and 1910 values fall into one alphabetical order, and the 1903 telegram m0014
-  shares 19482 (diz), 18063 (de, twice) and 19656 (e, three times).
-- **What the order says about the decodes.** socegado 7114 sits next to socegar 7115 (1904), which supports the
-  doubtful "socegado". The decoder's "va" (0539) stands among i-m words, so it is probably wrong. 13657, which m0008
-  renders "assumpto" (the matter), stands just after casar 13616; by its place it is a word in cas- (casamento,
-  marriage?) and "assumpto" may be the decoder's paraphrase. Not adopted.
-
-**m0014 (13 May 1903).** 6 of 43 groups take a value (diz, de x2, e x3); `code.py` lists the alphabetical
-neighbours of the other 37. Not enough to read.
+- **Rule.** Label = group without its last two figures; row = the last two figures. Page = label + 122, and after 236 the
+  count starts again at 1; pages 215-216 are skipped. So the four-figure groups begin in the letter i and the five-figure groups
+  hold a to h, as WAINUT had seen.
+- **Check.** All 87 different groups with a word were looked up in the book. The words of the decodes of 1904 and 1910 stand
+  at the pages and rows the rule gives.
+- **Corrected figures.** Three groups of m0012-13 were misread here: 15616 casar (not 13616), 3151 occasião (not 3351) and
+  0520 ir (not 0320). The images confirm the new figures. In m0010 the group for tenciona is probably 7716, not 7416: the
+  second figure can be 7 or 4 under the stroke, and Tencionar stands at 7716.
+- **Two early doubts are settled.** "Assumpto" is exactly 13657. "Vá" is 0539 because the book lists it with the forms of Ir.
+- **One code 1903-1910.** The rule is the same in all four telegrams. `targets/hintze1903` (1903) and `targets/evora1913`
+  (1913) use the same book with other page rules.
+- `code.py`, `code_values.tsv` and `code_output.txt` hold the 52 values of October and their order test, run again with the
+  corrected figures. The 29 pairs out of order come from vá and from tive/terminou and ver/veio.
 
 ## 5. Prior work
 
@@ -120,29 +124,29 @@ neighbours of the other 37. Not enough to read.
 
 ## Remaining gaps
 
-- m0014, 43 groups (Lisbon -> Paris, 13 May 1903) - blocker: no-key-material. No decode; 6 groups have a value,
-  the rest only alphabetical bounds; the codebook was not found.
-- m0012-13: 1738, 3667 (blank in the decode) and the doubtful 0539 va, 17004 conde, 7114 socegado - blocker: open-codes.
-  Single occurrences; the alphabetical bounds (1738 between ir and me, 3667 just after para) do not fix a word.
-- 13657, the decoder's "assumpto" - blocker: open-codes. Its place suggests a word in cas-; one occurrence.
+- m0012-13: 1738 and 3667 - blocker: illegible; garbled in sending. The receiver marked both, and the book gives words
+  without sense. One changed figure, 3067, would give "o" for 3667 (a guess, not counted).
 
 ## Escalation
 
 - [x] siblings: all four telegrams and the clear cards of M14 examined; three decodes found and paired. Other CAM
-  units were not searched: they may hold more of Sabugosa's decoded telegrams or the printed codebook, either of which
-  would read m0014
+  units were not searched: they may hold more telegrams in this code
 - [x] clear-pages: m0016's clear words frame its code; the related cards are in related_clear.md
-- [x] known-keys: King Carlos's 1903 code (targets/carlos1903) and Manuel II's 1910 code (targets/manuel1910) are different codes
+- [x] known-keys: the printed code book of 1890 reads all four telegrams; King Carlos's 1903 code (targets/carlos1903) and Manuel II's 1910 code (targets/manuel1910) use
+  other groups
 - [x] print: one web search; no edition found
-- [x] key-rebuild: 52 values rebuilt and the alphabetical order tested against shuffles; applied to m0014
-- [x] retry: the decoder's doubtful values (0539 va, 7114 socegado, 13657 assumpto, 17004 conde, 7328 subsequente) and
-  the blanks 1738 and 3667 regraded against the alphabetical bounds of the 52 values (section 4, `code_output.txt`);
-  m0014 retried with the rebuilt key (6 of 43 groups take a value, the rest only bounds); none becomes readable
+- [x] key-rebuild: 52 values in October; the book and the exact page rule in December
+- [x] retry: every group looked up in the book; only 1738 and 3667 stay open, tried with one figure changed
 
 ## Files
 
 - `m0010_*`, `m0012_*`, `m0016_*`: transcription, decode of the time (`_contemporary.txt`), group-by-group
   decryption, reading (Portuguese) and translation (`_en.md`)
-- `m0014_transcription.txt`, `m0014_decryption.txt` (6 values)
-- `code_values.tsv`: the 52 values with grade and source; `code.py`, `code_output.txt`
+- `m0014_transcription.txt`, `m0014_decryption.txt`, `m0014_reading.md`, `m0014_en.md`
+- `book_values.tsv`: the 87 different groups with page, row and entry of the book; `book.py`: the rule and the count
+- `code_values.tsv`: the 52 values from the decodes; `code.py`, `code_output.txt`
 - `related_clear.md`: the decode of 22 May 1910 without its telegram, and the Queen's reply of 21 May
+
+## Provenance and licence
+The page rule, the reading of m0014 and the group table of m0012-13 come from joaocpst-code, issue #3315, CC BY 4.0, made with
+Antigravity (Gemini Neon). The English of m0014 was edited here.

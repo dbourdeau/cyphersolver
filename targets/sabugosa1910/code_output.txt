@@ -1,10 +1,10 @@
 52 groups with a value; conflicts between decodes: none
 4-digit (below 10000), all values: 32 values, 29 pairs out of alphabetical order of 496; 2000 shuffles: mean 247.2, min 124
-4-digit (below 10000), grade C only: 29 values, 3 pairs out of alphabetical order of 406; 2000 shuffles: mean 202.8, min 117
-5-digit (10000 and up), all values: 20 values, 1 pairs out of alphabetical order of 190; 2000 shuffles: mean 95.1, min 42
-5-digit (10000 and up), grade C only: 17 values, 0 pairs out of alphabetical order of 136; 2000 shuffles: mean 68.0, min 32
-grade C and I values out of alphabetical place (group, word, pairs): [('7753', 'tive', 1), ('7785', 'terminou', 1), ('8747', 'ver', 1), ('8748', 'ver', 1), ('8975', 'veio', 2)]
-grade M values (decoder doubtful or out of place): [('13657', 'assumpto'), ('0539', 'va'), ('17004', 'conde'), ('7114', 'socegado'), ('7328', 'subsequente')]
+4-digit (below 10000), grade C only: 32 values, 29 pairs out of alphabetical order of 496; 2000 shuffles: mean 248.6, min 150
+5-digit (10000 and up), all values: 20 values, 0 pairs out of alphabetical order of 190; 2000 shuffles: mean 95.0, min 43
+5-digit (10000 and up), grade C only: 20 values, 0 pairs out of alphabetical order of 190; 2000 shuffles: mean 94.7, min 46
+grade C and I values out of alphabetical place (group, word, pairs): [('0539', 'vá', 26), ('2013', 'me', 1), ('2189', 'mesmo', 1), ('2231', 'meu', 1), ('2606', 'muito', 1), ('2703', 'não', 1), ('2807', 'negociação', 1), ('2915', 'á noite', 1), ('3067', 'o', 1), ('3151', 'occasião', 1), ('3578', 'palavras', 1), ('3650', 'para', 1), ('4859', 'Princeza', 1), ('5411', 'Rainha', 1), ('5578', 'recebeu', 1), ('5819', 'S. M. ElRei', 1), ('6744', 'sempre', 1), ('6815', 'ser', 1), ('6827', 'serei', 1), ('7034', 'So', 1), ('7114', 'socegado', 1), ('7115', 'socegar', 1), ('7328', 'subsequente', 1), ('7716', 'tenciona', 1), ('7753', 'tive', 2), ('7785', 'terminou', 2), ('8175', 'tratar', 1), ('8747', 'ver', 1), ('8748', 'ver', 1), ('8975', 'veio', 2)]
+grade M values (decoder doubtful or out of place): []
 
 m0014: 43 groups, 6 with a value: [(2, '19482', 'diz'), (7, '18063', 'de'), (14, '19656', 'e'), (20, '19656', 'e'), (28, '19656', 'e'), (35, '18063', 'de')]
   m0014 groups, with the alphabetical neighbours of each (word before < group < word after):
@@ -12,10 +12,10 @@ m0014: 43 groups, 6 with a value: [(2, '19482', 'diz'), (7, '18063', 'de'), (14,
     20922: Espero .. falar
      4978: Princeza .. Rainha
     12248: agradaveis .. al
-     1834: va .. me
-     7515: tenciona .. tive
+     1834: vá .. me
+     7515: subsequente .. tenciona
     11501: (start) .. agradaveis
-     1685: va .. me
+     1685: vá .. me
      2953: á noite .. o
     19146: de .. diz
     19143: de .. diz
@@ -26,22 +26,22 @@ m0014: 43 groups, 6 with a value: [(2, '19482', 'diz'), (7, '18063', 'de'), (14,
      2744: não .. negociação
     22241: falar .. Hoje
      4441: para .. Princeza
-     1950: va .. me
+     1950: vá .. me
     19773: ElRei .. Espero
      9019: veio .. (end)
     19335: de .. diz
-    13478: amanhã .. casar
+    13478: amanhã .. assumpto
     16640: com ella .. conde
      3023: á noite .. o
      6354: S. M. ElRei .. sempre
-    13762: assumpto .. com ella
+    13762: assumpto .. casar
      7064: So .. socegado
     17435: conde .. coração
     21647: falar .. Hoje
     21147: Espero .. falar
      5205: Princeza .. Rainha
-     1834: va .. me
+     1834: vá .. me
      5254: Princeza .. Rainha
      6834: serei .. So
-     1735: va .. me
-     0404: ir .. va
+     1735: vá .. me
+     0404: informação .. ir

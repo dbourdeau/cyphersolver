@@ -1,48 +1,47 @@
-# m0001 (Lisbon -> Naples, 23 Apr 1903): no decode of the time. Clear words in capitals; one group has a value from
-# m0003 (41285 = Vossa Magestade); the other 28 are open. After each open group, its place among the decoded values
-# under the page model (code.py, part 4), and our guesses, which are not readings.
-AGRADECO MUITO A CARTA DE VOSSA MAGESTADE . NO       (clear)
-34648   [?]   (after acerca, before arroio)
-7684    [?]   (after divorciado, before factos)
-DAS                                                  (clear)
-22922   [?]   (after camara, before contestar)
-EM                                                   (clear)
-67033   [?]   (after visita, before livorno: high block, a name?)
-PARECE .+ ME                                         (clear)
-50272   [?]   (after franceza, before presidente)
-32540   [?]   (after acerca, before arroio)
-55354   [?]   (after referencia, before termos)
-NO                                                   (clear)
-57136   [?]   (after referencia, before termos; guess: seu)
-53803   [?]   (after referencia, before termos; guess: regresso)
-A                                                    (clear)
-67394   [?]   (four below 67398 Livorno; guess: Lisboa)
-63194   [?]   (after viagem, before visita)
-NAO                                                  (clear)
-60134   [?]   (after termos, before viagem)
-10972   [?]   (after divorciado, before factos)
-EM                                                   (clear)
-49920   [?]   (after franceza, before presidente)
-1347    [?]   (after da, before hoje)
-49638   [?]   (after ministro, before franceza)
-MAS                                                  (clear)
-41285   Vossa Magestade   (as in m0003)
-15716   [?]   (after convenientes, before divorciado)
-35512   [?]   (before acerca)
-COM                                                  (clear)
-10928   [?]   (after divorciado, before factos)
-O QUE                                                (clear)
-42476   [?]   (after magestade, before ministro)
-56840   [?]   (after referencia, before termos)
-49638   [?]   (after ministro, before franceza)
-VOU                                                  (clear)
-60775   [?]   (after termos, before viagem)
-15128   [?]   (after convenientes, before divorciado)
-DAS                                                  (clear)
-53251   [?]   (after presidente, before referencia)
-55354   [?]   (after referencia, before termos)
-QUE VOSSA MAGESTADE                                  (clear)
-42414   [?]   (after magestade, before ministro)
-,
-5249    [?]   (after falta, before da)
-E MUITO DEDICADAMENTE BAIJO A SUA MAO .+ HINTZE RIBEIRO .+   (clear)
+# m0001 (Lisbon -> Naples, 23 Apr 1903): the 29 groups in the printed code book (book_values.tsv, book.py).
+# (clear) = words in clear on the form. Entries as in the book, nothing corrected.
+(clear) AGRADECO MUITO A CARTA DE VOSSA MAGESTADE . NO
+34648   Actual. Actualmente
+7684    Estado
+(clear) DAS
+22922   Causa
+(clear) EM
+67033   Hespanha
+(clear) PARECE .+ ME
+50272   Preferivel
+32540   Alteza
+55354   S (letra)
+(clear) NO
+57136   Seu
+53803   Regressar. Regresso
+(clear) A
+67394   Lisboa
+63194   Virgula (,)
+(clear) NAO
+60134   Tocar
+10972   em (syllaba)
+(clear) EM
+49920   Porto
+1347    Hespanhol
+49638   Ponto
+(clear) MAS
+41285   Vossa Magestade
+15716   Decidir
+35512   A'
+(clear) COM
+10928   El-rei
+(clear) O QUE
+42476   Melhor
+56840   Fôr
+49638   Ponto
+(clear) VOU
+60775   Tratar
+15128   Sem demora
+(clear) DAS
+53251   Recommendação
+55354   S (letra)
+(clear) QUE VOSSA MAGESTADE
+42414   Me
+(clear) ,
+5249    Faz
+(clear) E MUITO DEDICADAMENTE BAIJO A SUA MAO .+ HINTZE RIBEIRO .+
