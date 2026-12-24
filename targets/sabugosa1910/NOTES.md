@@ -97,8 +97,9 @@ The code is a printed book: *Diccionario Cryptographico especialmente coordenado
 places on pp. 217-238. joaocpst-code found it and the rule for the pages (issue #3315).
 
 - **Rule.** Label = group without its last two figures; row = the last two figures. Page = label + 122, and after 236 the
-  count starts again at 1; pages 215-216 are skipped. So the four-figure groups begin in the letter i and the five-figure groups
-  hold a to h, as WAINUT had seen.
+  count starts again at 1; pages 215-216 are skipped. So the five-figure groups hold a to the first words in i
+  (23184 Ignoro, 23400 Imprensa) and the four-figure groups go on from 0139 Informar to v. WAINUT had seen the two series as
+  a to h and i to v.
 - **Check.** All 87 different groups with a word were looked up in the book. The words of the decodes of 1904 and 1910 stand
   at the pages and rows the rule gives.
 - **Corrected figures.** Three groups of m0012-13 were misread here: 15616 casar (not 13616), 3151 occasião (not 3351) and
