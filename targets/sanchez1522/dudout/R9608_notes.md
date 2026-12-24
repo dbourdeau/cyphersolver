@@ -33,7 +33,7 @@ In this clean hand the forms the repository's labels merge are distinct, and his
 | barred q with a double bowl / long looped f with 3 | m or r | m / r |
 | 3 with a crossed tail (`Z`) | a, s or c | a |
 
-The same held-out page gives S -2.235, best control -2.593, z 7.49. Announced one-by-one swaps there: `20` = t, `B=` = m, `dd` = e and `gl` = r are supported (3 or more places); **figure-eight = g and plain q = t come out against us by a small margin** (-0.008 and -0.002); the other eight have too few places. The values were partly drawn from ff. 96r-96v, so only f. 97r tests them. We do not change the key: if the maintainer accepts the split, the letters already read in part could be relabelled by form.
+The same held-out page gives S -2.235, best control -2.593, z 7.49. Announced one-by-one swaps there: `20` = t, `B=` = m, `dd` = e and `gl` = r are supported (3 or more places); **figure-eight = g and plain q = t come out against us by a small margin** (-0.008 and -0.002); the other eight have too few places. The values were partly drawn from ff. 96r-96v, so only f. 97r tests them here. Four further letters test all 14 values, and support them, these two included (`LOT-2412_notes.md`). We do not change the key: if the maintainer accepts the split, the letters already read in part could be relabelled by form.
 
 ## Hashes (SHA-256)
 - `protocol/r9608/AVENANT-1.md` 64c85dcc0a8c32a02645329c3e43eb888ad22fd3da78e1a891314f2a983d5717
