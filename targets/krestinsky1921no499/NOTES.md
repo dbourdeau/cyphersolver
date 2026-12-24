@@ -1,6 +1,6 @@
 # krestinsky1921no499: Nikolai Krestinsky (via Yuri Lutovinov) to Georgy Chicherin, Berlin to Moscow, 9 June 1921: SWET Radiogram Nr 499 declining a diplomatic appointment in favor of regional work in the Urals (CAW-WBH I.301.8.660/2 p. 83, catalogue 9193)
 
-Status: read in part (strict cipher-word share `61 / 74 = 82.43%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and independently recovered (matching Oranchak's 21 Dec 2026 Order 071) `20`-column SWET Order `071` permutation `[18, 1, 13, 2, 14, 15, 16, 8, 11, 5, 9, 19, 6, 7, 10, 12, 3, 17, 4, 0]` (broken from ciphertext alone); `297 / 311 = 95.5%` exact scored digit pairs).
+Status: read in part (strict cipher-word share `62 / 74 = 83.78%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and independently recovered (matching Oranchak's 21 Dec 2026 Order 071) `20`-column SWET Order `071` permutation `[18, 1, 13, 2, 14, 15, 16, 8, 11, 5, 9, 19, 6, 7, 10, 12, 3, 17, 4, 0]` (broken from ciphertext alone); `298 / 311 = 95.8%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -13,7 +13,7 @@ Berlin-to-Moscow SWET Radiogram Nr 499 of 9 June 1921 transmitted by Yuri Lutovi
 
 ### Deciphered Text (`reading.md`)
 
-> О[т] [К]рестинского. Удивляюсь вашему предложению при наличии бо[ле]е подходящ[и]х кандидат[у]р Шеин[м]ана Сокольникова и Берзина. [М]ен[я] [же] все более тянет на местную хозяиственную и административную работу част[но]сти на Урал если постановление Ц.К. о разрешении мне после [от]пуска ехать на [У]рал оста[ет]ся однако в силе я ваше предложение категоричес[ки] от[к]л[о]няю. Если же мне придется работать в Москве в Наркомфине то я предпочитаю Берлин. Убед[и]тельн[о] прошу не выступать инициатором пересмотра вопро[са] о моеи поездке на Урал. Крестинскии
+> О[т] [К]рестинского. Удивляюсь вашему предложению при наличии бо[ле]е подходящ[и]х кандидатур Шеин[м]ана Сокольникова и Берзина. [М]ен[я] [же] все более тянет на местную хозяиственную и административную работу част[но]сти на Урал если постановление Ц.К. о разрешении мне после [от]пуска ехать на [У]рал оста[ет]ся однако в силе я ваше предложение категоричес[ки] от[к]л[о]няю. Если же мне придется работать в Москве в Наркомфине то я предпочитаю Берлин. Убед[и]тельн[о] прошу не выступать инициатором пересмотра вопро[са] о моеи поездке на Урал. Крестинскии
 
 ### English Translation (`translation.md`)
 
@@ -29,11 +29,12 @@ Berlin-to-Moscow SWET Radiogram Nr 499 of 9 June 1921 transmitted by Yuri Lutovi
 
 ## Transcription doubts
 
+- Scan-verification pass (25 Dec 2026, 220 DPI crop of p. 83): `05992` has `1` overtyped on `2` (`05991`), resolving `кандидат[у]р` → `кандидатур` (62/74 exact words = 83.8%, 298/311 exact pairs = 95.8%) — read: overtyped `1`/`2` confirmed on scan; checked: image, decode.
 - Both early (`071`, `628`) and late (`628`, `071`) decimal indicators match `628` payload digits (`314` pairs, terminal zero fill `2` from `14200`, raw index `15` `0326` padded as `?0326`) and independently recovered (matching Oranchak's 21 Dec 2026 Order 071) 20-column Order `071` permutation `[18, 1, 13, 2, 14, 15, 16, 8, 11, 5, 9, 19, 6, 7, 10, 12, 3, 17, 4, 0]` — read: as inked on Polish intercept sheet (bracketed in `reading.md`); checked: image, decode.
 
 ## Remaining gaps
 
-- 13 bracketed word(s) affected by single-digit wireless reception slips, dropped groups, or mid-grid table transition in Polish intercept sheet - blocker: illegible; Polish radio-intercept copy in I_301_8_660_2.pdf pp. 83 with no parallel NARA M316 or Moscow outgoing copy staged
+- 12 bracketed word(s) affected by single-digit wireless reception slips, dropped groups, or mid-grid table transition in Polish intercept sheet - blocker: illegible; Polish radio-intercept copy in I_301_8_660_2.pdf pp. 83 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 

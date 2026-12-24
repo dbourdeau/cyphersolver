@@ -108,6 +108,11 @@ the files gives 306 and 13.)
   the same order pattern gives the same K2, and no source for it was found. It is a fit, not an identification, and is
   not adopted as the key. A sighting in Albertelli p. 177 or a BCRA poem list, or a second message of the same net whose
   K2 fits the same words, would settle it. The reading does not depend on it.
+  Tarruck Wheeler (issue #3585, 24 Dec 2026) noted that with this wording the two keys pair up in five runs, one for each
+  letter of the indicator WMDAQ: nature / est, couleurs / chatoyantes, le / moment, le coucher / du soleil, tout / est.
+  Of the 25 ways to cut both keys into five runs it is the one that reads as French throughout. It would explain the
+  indicator. It rests on one message, and the wording of K2 was itself chosen to fit K1's phrase or the order pattern, so
+  it is a hypothesis and not a second proof of that wording. A second message with its keys would test it.
 - The 11 words with a received Morse error - blocker: no-key-material; reception errors of 1944, not key errors;
   restored from the sense, as the 1944 decipherer did.
 - Exact SHD shelfmark, and a human check of the letters on the image - blocker: needs-physical-access; only the

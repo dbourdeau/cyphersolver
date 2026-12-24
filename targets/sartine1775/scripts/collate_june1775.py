@@ -21,7 +21,7 @@ def main():
     differences = {'silent', 'dropped', 'added'}
     rows = []
     former_counts = Counter()
-    for label, words in replay.mechanical():
+    for label, words in replay.mechanical(legacy=True):
         found, counts, _, _ = _replay.compare(label, words, before[label], replay.POLYPHONY, replay.DIVIDED)
         former_counts.update(counts)
         rows.extend(row for row in found if row[-1] in differences)

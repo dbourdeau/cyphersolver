@@ -107,7 +107,7 @@ His file `hopken_1735_00110_00112L_bare131.tsv` gives, for 22 spans, the groups,
   5 unread. Most probable words need one of the long fitted values again: 1615 *ssadeurs* standing for *ssa* in *dessa* and
   *mesurer*, 1559 as a null inside *emellertid*, *ändskaam* in an unclear word twice. This confirms round 31: the long
   values must be split before bare passages can be counted.
-- Not done: the right page of 00171 and image 00172, the other bare pages (364-365, 370-373).
+- Not done in this round: the right page of 00171 and image 00172, the other bare pages (364-365, 370-373). Done on 24 Dec 2026 (last section).
 
 ## What stays open
 
@@ -134,7 +134,7 @@ two folders stay separate. Revisit if a revised key shows the disagreements are 
 - Image 00170 (3 March 1736): 93 of 101 cipher words read with the frozen key, 6 words each with one code first met there, 2 holes - blocker: open-codes
 - Code values he marks by context only (rare codes shown in brackets in `avkodning_1735_nov17.txt`) - blocker: open-codes
 - Image 00171 left page (round 37): 44 read of 61 cipher words with the frozen key, 12 probable (long fitted values), 5 unread (3 codes not in the key) - blocker: open-codes
-- The rest of volume I/9/20: paged in round 37 (glossed and bare pages listed there); 00171R, 00172, 00364-365, 00370-373 bare and not transcribed, the glossed pages not used to extend the key - blocker: not-attempted
+- The rest of volume I/9/20: paged in round 37 (glossed and bare pages listed there); 00171R, 00172, 00364-365 and 00370R-372L were transcribed and decoded on 24 Dec 2026 (last section); still not done: the clear pages of letter B, the other glossed pages, and a trial of the 100 added values on another page - blocker: not-attempted
 - Whether the key of this volume continues into R0003582 (58 of 122 shared groups agree) - blocker: no-key-material
 - Transcription not compared with the images by a person - blocker: needs-physical-access
 
@@ -151,3 +151,90 @@ two folders stay separate. Revisit if a revised key shows the disagreements are 
 
 Viktor Kvant (Precatio), with AI agents: transcription of nine images, the key table, the held-out tests and the decode of
 00110-00112L. The contemporary interlinear gloss in the volume is the plaintext used.
+
+## Bare pages 171R-172R, 364-365 and 370R-372L (24 Dec 2026, KubaFracek)
+
+Work by KubaFracek with Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz. The key is Viktor Kvant's of
+5 Dec 2026, unchanged; the volume was paged in round 37. Files in `verification_kubafracek/`. No person has compared the
+transcription or the gloss reading with the scans.
+
+**Main result: the key holds on these pages, and both letters exist twice in the volume, the second time with the chancery's
+gloss.** The pages are therefore not unread in the archive. The gloss is used here as an answer key.
+
+| letter | bare copy | glossed copy |
+|---|---|---|
+| A, Höpken and Carlson to the King, Pera, 3 March 1736 (the glossed copy is dated 4/15 March) | 169R-172R | 173R-177L |
+| B, the same to the King, 12/23 February 1738 | 361-374 (cipher on 364-365, 370R-372L) | 334R-356 (cipher on 336R-338R, 353R-355R) |
+
+Round 37 lists 373 among the bare number pages; from 372L line 16 on, 373 included, the text looked clear at overview size.
+
+**Order of the work.** Transcription, decoding with the frozen key, a word reading, SHA-256 of these files, then the glossed copy.
+This order rests on our own record. Seen before the reading: thumbnails of the volume (a few gloss words of letter B can be made
+out), the glossed opening of letter A (173R: 1195 Said Effendi, 1523 bu), and the contributor's own notes, which suggested 1684 = fred.
+SHA-256: `blind_transcription.txt` 1832654153fb331a37c4c7b8ab3997f6e67403f12b049b3914d511d87d4098be, `reading_blind.txt`
+f89024174a2d1361c0a808f76e0d22f1b9a03a42b26e2aa51bfd1f0d39330c2a.
+
+**Transcription.** 1,197 groups (A 384, B 813). A second pass by the same reader over 371L and 172L: 290 of 290 groups with the same
+digits, 289 with the same mark (`compare_passes.py`). It is not an independent reader.
+
+**Marks.** A ring over a group turns the a or o of its value into å, two dots turn it into ä or ö: 1327 ma, 1327 with ring må. Letters
+written behind a group belong to the word (1407 + e = *eller*). `profile.json` had `diacritics.used: false`; corrected at the review of
+PR #3553.
+
+**Frozen key alone** (`decode.py`): 1,093 of 1,197 groups have a value (91.3%); it beats 1,000 of 1,000 shuffles, z = +5.80 (A +4.73,
+B +5.60). The letters model is a small one built from the clear Swedish of these letters and the volume's glosses, because the corpus of
+`sv-modern` could not be downloaded on this computer; the z values cannot be compared with those of rounds 28 and 37.
+
+**Word reading before the gloss** (`score_blind.py`; sure = the frozen key gives the word, apart from marks and doubled letters):
+
+| | words | sure | probable | unread |
+|---|---|---|---|---|
+| A | 166 | 119 (71.7%) | 43 | 4 |
+| B | 343 | 218 (63.6%) | 102 | 23 |
+| both | 509 | 337 (66.2%) | 145 | 27 |
+
+**Against the gloss** (`compare_gloss.py`, `gloss_compare.tsv`; four words have no gloss):
+
+| | glossed | same | another form | different |
+|---|---|---|---|---|
+| sure | 335 | 320 | 12 | 3 |
+| probable | 143 | 119 | 13 | 11 |
+
+- The three sure words that differ: *stor* (gloss *god*, 172L line 6, where the glossed copy seems to have another group), and two wrong
+  word divisions (*froideur*, *courieren*).
+- Most of the wrong probable words are one mistake with consequences for the sense: **1684 is *alliance*, not *fred***, and 1586 1584 is
+  *commerce tractat*. Said Effendi and Bonneval speak of a commercial treaty and a defensive alliance, not of a peace. The contributor's
+  later suggestion 1684 = fred (round 28) falls with it: on 170 the gloss has "perpetuelle alliancen".
+- The same reader read the gloss, knowing the reading, so a doubtful gloss word may have been seen as agreeing.
+
+**Additions** (`additions.py`, `key_additions.tsv`; the frozen key file is untouched): 100 values, 61 for codes not in the key, 39 changed or
+shortened (1615 ss, 1616 rt, 1675 am ...). (The script
+prints 101 and 62: it also counts 1014 = tt, which no word of the reading uses.) 42 are used in at least two different words under the gloss, 57 in one, and 1 (1361) has
+no gloss. Of the 507 words of the corrected reading (`reading_v2.txt`):
+
+| | words | frozen key | with additions | irregular |
+|---|---|---|---|---|
+| A | 167 | 120 (71.9%) | 158 | 9 |
+| B | 340 | 215 (63.2%) | 317 | 23 |
+| both | 507 | 335 (66.1%) | 475 (93.7%) | 32 |
+
+The additions were made from these pages, so the last figures are no test. The same values shuffled among their codes give 1.1 further words
+on average (at most 12 in 200 shuffles), against 140. The irregular words are abbreviations (*ambassadeur* as 1675 1457 1615), letters
+behind a group, and slips that both copies share (*obligera* with 1118 *wi*, *till* with 1338 *ker*).
+
+**Check against `hopken1739/key.tsv`** (maintainers, 24 Dec 2026, proposed by Brice Dudout in the review of PR #3553). That table comes from
+the French gloss of another volume (R0003582). It has 47 of the 100 codes, and 27 of these have exactly the same value (1684 = *alliance*
+among them); the same values shuffled among the 47 codes agree at most 5 times in 1,000 shuffles (mean 0.7). Of the 20 codes marked *confirmed*
+there, 17 agree; 1656 (*fri*, there *le*), 1674 (*tret*, there *tre*) and 1695 (*sy*, there *fi*) do not. So the additions as a whole have
+support from outside these pages; it does not prove each single value.
+
+**Texts.** `letter_A_1736_sv.txt` and `_en.txt`: letter A whole; 170 and 171L there come from the gloss and clear text of the glossed copy, read
+once. It fills the holes of rounds 28 and 37 (170: *wördnad*, *hyser*, *bedt*;
+171L: *förtroende*, *amusera*, *desse ambassadeurer*, *credit*). `letter_B_1738_sv.txt` and `_en.txt`: only the
+cipher passages of letter B with the clear text around them.
+
+`python docs/_check_reading.py --file` gives clean shares of 0.107 (A) and 0.016 (B): its Swedish word list does not know much of the spelling
+of 1736. `fraction_read` and the outcome are unchanged.
+
+**Not done:** the clear pages of letter B (361-363, 366-370L, 372R-374); a group by group collation of the two copies; the additions tried on
+another page of the volume; the other glossed pages; a second reader; `replay/replay_00170.py` could not be run here (same missing corpus).

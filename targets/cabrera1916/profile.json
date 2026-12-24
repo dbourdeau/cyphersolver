@@ -82,7 +82,7 @@
     "source": "No clear copy or decipherment of the time identified (PR #1893)."
    },
    "length": {
-    "tokens": 939,
+    "tokens": 938,
     "distinct": 26,
     "unit": "letters",
     "measured": true,
@@ -210,14 +210,14 @@
    "what": "Searched Cyphersolver PRs and issues, DECODE (10,106 records), Cryptiana and Lasry's list, Zenodo, GitHub, Google Books and the Libro Rojo for this telegram; only PR #1893 has it (PRIOR_ART.md).",
    "result": "worked"
   },
-  {"date": "2026-12-17", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 2161 tokens, 26 types, es-modern order 4: reading -2.326 per letter; random keys -7.961 (z 8.4); key annealed onto shuffled ciphertext best -4.694 (mean -4.719, z 111.5); annealer on the real text -2.326. Verdict: pass.", "result": "worked"},
+  {"date": "2026-12-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 2166 tokens, 26 types, es-modern order 4: reading -2.327 per letter; random keys -7.963 (z 8.4); key annealed onto shuffled ciphertext best -4.692 (mean -4.74, z 58.6); annealer on the real text -2.327. Verdict: pass.", "result": "worked"},
    {"date": "2026-12-12", "kind": "verification", "what": "Write-up check: no crop of the scans is published (UNM item 505 is CC BY-NC-ND 4.0, rights FAPECFT; the no-derivatives term does not clearly allow a cropped figure, and the scan was not downloaded for the write-up); the page shows the transcription, the key and a letter-by-letter reveal of f. 82-83 decoded from transcription.txt. Fabela XII and Narvaez (2019) still not seen.", "result": "worked"},
   {"date": "2026-12-10", "kind": "crib", "technique": ["crib testing"], "what": "akmathes (PR #1893): eight contextual cribs on 5765 f. 79 (segundo lugar, compliquen cada vez más, frontera, organizadas en Estados Unidos ...) gave twelve reciprocal pairs (24 letters), transferred to ff. 80-81, to 5754 and to 5782; 0 of 1,000 shuffles as high on each held-out part, plants recovered.", "result": "worked"},
   {"date": "2026-12-17", "kind": "reading", "what": "5754 and 5765 integrated from PR #1893 (head 93691b94c) into telegrams/: transcriptions, readings and translations by akmathes, replayed under key.tsv (j/k included). The literals equal akmathes's at every sign except three where his table had no j or k; 5765's two [J]efe become exact. 5754: 32 of 38 cipher words; 5765: 127 of 166.", "result": "partial"},
   {"date": "2026-12-17", "kind": "verification", "what": "Reading review of 5754 and 5765 by an AI agent for the maintainers: both read as Spanish sentences with their clear frames and graded B; replay.py and docs/_replay.py --check pass; scans not opened.", "result": "worked"}
  ],
  "outcome": {
-  "validation": {"date": "2026-12-17", "model": "es-modern", "file": "validation.tsv", "tokens": 2161, "types": 26, "tokens_per_type": 83.12, "score": -2.326, "nulls": {"random keys": {"n": 200, "mean": -7.961, "sd": 0.673, "max": -5.509, "z": 8.4, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.719, "sd": 0.021, "max": -4.694, "z": 111.5, "p": 0.1429}}, "power": -2.326, "verdict": "pass", "notes": "claimed per-occurrence score -2.326; polyphony 0.0; 66 unread tokens left out; annealer on the real text from random keys reached -2.326"},
+  "validation": {"date": "2026-12-24", "model": "es-modern", "file": "validation.tsv", "tokens": 2166, "types": 26, "tokens_per_type": 83.31, "score": -2.327, "nulls": {"random keys": {"n": 200, "mean": -7.963, "sd": 0.671, "max": -5.568, "z": 8.4, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.74, "sd": 0.041, "max": -4.692, "z": 58.6, "p": 0.1429}}, "power": -2.327, "verdict": "pass", "notes": "claimed per-occurrence score -2.327; polyphony 0.0; 60 unread tokens left out; annealer on the real text from random keys reached -2.327"},
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
@@ -227,10 +227,10 @@
    "transcription",
    "key extended or corrected"
   ],
-  "fraction_read": 0.7552,
+  "fraction_read": 0.7829,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "327 of 433 cipher words over three telegrams, counted by replay.py: 5782 168 of 229 (reading.md cipher spans, each word with a replaced, supplied or left-out letter a hole), 5754 32 of 38 and 5765 127 of 166 (telegrams/<id>/reading.md cipher spans, a word touched by a bracket a hole, [...] not counted); the clear words are not counted.",
+  "fraction_read_source": "339 of 433 cipher words over three telegrams, counted by replay.py: 5782 168 of 229 (reading.md cipher spans, each word with a replaced, supplied or left-out letter a hole), 5754 33 of 38 and 5765 138 of 166 (telegrams/<id>/reading.md cipher spans, a word touched by a bracket a hole, [...] not counted); the clear words are not counted.",
   "verification": ["key confirms", "matched control", "statistical test"],
   "provenance": "contributed",
   "credits": [
@@ -293,8 +293,8 @@
     "cipher_markup": "⟦⟧",
     "summary": "Amador, who went with Obregón to the day's conference with Scott, asks Cabrera to grasp how delicate the situation is and to give Obregón the powers to settle it freely: acting with too much rigour would only push towards an imminent break.",
     "cipher_words": 38,
-    "holes": 6,
-    "read_share": 0.8421,
+    "holes": 5,
+    "read_share": 0.8684,
     "reading_review": {
      "grade": "B",
      "by": "PR review of #1893 (AI agent, for the maintainers); not a person",
@@ -303,7 +303,7 @@
      "independent": true,
      "note": "Read with its clear frame as Spanish sentences: the cipher carries de lo delicado de la situación aquí y de la necesidad de dar al general Obregón facultades para que la resuelva con libertad de criterio dentro de, and two short later spans; all six holes are one- or two-letter repairs. Scan not opened by the reviewer."
     },
-    "note": "32 of 38 cipher words read exactly; 6 holes, single-letter repairs (ne[c]esidad, g[e]neral, fa[c]u[l]tades, libe[r]tad, crit[e]rio, d[e]ntro), listed in NOTES.md; counted by replay.py. Transcription, reading and translation by akmathes (PR #1893)."
+    "note": "33 of 38 cipher words read exactly; 5 holes, single-letter repairs (g[e]neral, fa[c]u[l]tades, libe[r]tad, crit[e]rio, d[e]ntro), listed in NOTES.md; counted by replay.py. Transcription, reading and translation by akmathes (PR #1893), scan-checked 24 Dec 2026."
    },
    {
     "doc": "5765",
@@ -317,8 +317,8 @@
     "cipher_markup": "⟦⟧",
     "summary": "Cabrera puts the prevention of further border incidents before the withdrawal from Chihuahua: Boquillas was the work of bands organized in the United States, so the Americans must police their side too; he proposes a military arrangement on the placing of Mexican and American forces, the reciprocal-crossing agreement meanwhile, and asks Amador to discuss this with Obregón.",
     "cipher_words": 166,
-    "holes": 39,
-    "read_share": 0.7651,
+    "holes": 28,
+    "read_share": 0.8313,
     "reading_review": {
      "grade": "B",
      "by": "PR review of #1893 (AI agent, for the maintainers); not a person",
@@ -327,7 +327,7 @@
      "independent": true,
      "note": "Read with its clear frame as connected Spanish across all three leaves (e.g. es indiscutible que incidente Boquillas no fue ocasionado por partidas procedentes de territorio mexicano sino organizadas en Estados Unidos); about a quarter of the cipher words carry a repair or are supplied, mostly single letters, and some supplied words are guesses from the sense. Scan not opened by the reviewer."
     },
-    "note": "127 of 166 cipher words read exactly; 39 holes (repaired letters, and whole words supplied such as [general], [internacional], [Chihuahua], [concentrara], [fronteras]), and one overprinted stretch of eight signs on f. 79 ([...], extent unknown, not counted); listed in NOTES.md; counted by replay.py. The two exact Jefe rest on the pair j/k. Transcription, reading and translation by akmathes (PR #1893)."
+    "note": "138 of 166 cipher words read exactly; 28 holes (repaired letters, and whole words supplied such as [general], [internacional], [Chihuahua], [concentrara], [fronteras]), and one overprinted stretch of eight signs on f. 79 ([...], extent unknown, not counted); listed in NOTES.md; counted by replay.py. The two exact Jefe rest on the pair j/k. Transcription, reading and translation by akmathes (PR #1893), scan-checked 24 Dec 2026."
    }
   ],
   "key_file": "key.tsv",
@@ -369,12 +369,12 @@
     "detail": "slip with no parallel: más with a stray letter, or muchas with two letters missing; another copy of the telegram would decide"
    },
    {
-    "item": "5754: 6 words with repaired letters (ne[c]esidad, g[e]neral, fa[c]u[l]tades, libe[r]tad, crit[e]rio, d[e]ntro); 2 doubtful signs and a cancelled span after rigor",
+    "item": "5754: 5 words with repaired letters (g[e]neral, fa[c]u[l]tades, libe[r]tad, crit[e]rio, d[e]ntro); 1 doubtful sign and a cancelled span after rigor",
     "blocker": "needs-physical-access",
     "detail": "slip with no parallel, or a doubtful typed letter on the only copy; another copy of the telegram (the sender's draft) would decide"
    },
    {
-    "item": "5765: 39 words with repaired letters or supplied words (e.g. [general], [internacional], [Chihuahua], [concentrara], [fronteras])",
+    "item": "5765: 28 words with repaired letters or supplied words (e.g. [general], [internacional], [Chihuahua], [concentrara], [fronteras])",
     "blocker": "needs-physical-access",
     "detail": "slip with no parallel or a stretch left unread: the key gives other letters or none; no second copy of the telegram is among the scans"
    },

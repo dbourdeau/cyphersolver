@@ -2,7 +2,7 @@
 
 Letters only are counted (accents dropped, è = e). Positions are 1-based.
 
-## D: Dante, Inferno XX, lines 1-11 (19th-century text: nuova, materia, letanie, Come il)
+## D: Dante, Inferno XX, lines 1-12 (19th-century text: nuova, materia, letanie, Come il)
 
 1. Di nuova pena mi convien far versi  (28 letters)
 2. E dar materia al ventesimo canto  (27 letters)
@@ -15,6 +15,9 @@ Letters only are counted (accents dropped, è = e). Positions are 1-based.
 9. Che fanno le letanie in questo mondo.  (30 letters)
 10. Come il viso mi scese in lor più basso,  (30 letters)
 11. Mirabilmente apparve esser travolto  (32 letters)
+12. Ciascun dal mento al principio del casso  (34 letters)
+
+Line 12 was added on 24 Dec 2026 (warrofua, issue #3051): one letter uses it, once (XII.6.1 = uc in cartuc., VMMCCLXXVII).
 
 
 Mazzini used Dante as a key before: targets/mazzini1859_lugano reads a passage of 1859 with Inferno I.

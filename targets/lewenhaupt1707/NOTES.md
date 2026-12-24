@@ -1,6 +1,6 @@
 # Paleographic, Structural, and Cryptographic Notes (`lewenhaupt1707`)
 
-Status: read in part, open avenues (450/467 cipher words read, 96.36 %, after the gloss pass of 17 December 2026).
+Status: read in part, open avenues (669/719 cipher words read, 93.0 %, on 24 December 2026: 450/467 on 00182, 00183 and 00185 after the gloss pass of 17 December, and 219/252 on 00184, 00186 and the postscript 00187L, section 6).
 
 ## 1. Archival Context and Transparency on `00187R`–`00190`
 
@@ -77,7 +77,7 @@ Not promoted:
 The blind gloss readings of the duplicate contradict three probable values of section 4. They are left as they are in `key.tsv` and in the brackets of `reading_00185.md` and `translation_00185.md`, for the original contributor, Viktor Kvant (`kvant`, PR #2481), to review; these values are his section 4 notes and appear on the page's translation (maintainer note, review of PR #2632, 18 December 2026):
 - `682`: gloss `vorschlagen wil` (and `reussiren wie(?)`), i.e. ≈ **will**, not *werde/wird*.
 - `442`: gloss `so muß ich allezeit`, i.e. **allezeit**, not *auch*.
-- `632`: gloss `Fürst Wisnowiski`, i.e. **Fürst**, not *printz*.
+- `632`: gloss `Fürst Wisnowiski`, i.e. **Fürst**, not *printz*. (Withdrawn on 24 December 2026: the gloss reads *Printz*, section 6.4.)
 
 ### 5.5 Deviations
 - v1: its unit was ill-designed (see above); amendment 1 came after a glance at `00188`; the freeze was local only; v1's crops were bad, and the readers made their own.
@@ -94,9 +94,10 @@ The blind gloss readings of the duplicate contradict three probable values of se
 
 ## Remaining gaps
 
-- 00185: 15 holes in 147 words after the gloss pass of 17 December 2026 (section 5); `682`, `442` and `632` have probable values that the gloss contradicts (section 5.4) - blocker: workable; review of these three values by the original contributor.
-- 00183: unattested code 290 (gloss on `00188`: `zwantzig tausend Mann`, so probably *tausend*; no value was fixed in advance, so it is not counted). The blotted group is resolved (section 5.3) - blocker: workable.
-- Human check of the digits against the scan - blocker: workable; both blind transcribers were AI sessions (98.82% agreement on 00185, 6 positions masked `?`).
+- 00185: 15 holes in 147 words after the gloss pass of 17 December 2026 (section 5); section 6 proposes `682` = will, `442` = allezeit and `632` = printz (this last against section 5.4) and closes every hole but `57` - blocker: workable; the values are not in `key.tsv`, and the decision is left to the original contributor and the maintainers.
+- 00183: unattested code 290 (gloss on `00188`: `zwantzig tausend Mann`; section 6.4 proposes *tausend*; not in `key.tsv`, so not counted). The blotted group is resolved (section 5.3) - blocker: workable.
+- 00184 (19 of 157 words), 00186 (11 of 64) and the postscript 00187L (3 of 31): 33 words need a value outside the key, a corrected slip, or a letter the key does not give - blocker: workable; 23 values are proposed in `verification_kubafracek/proposed_values.tsv` (section 6.4).
+- Human check of the digits of all six files against the scan - blocker: workable; all transcribers were AI sessions (98.82% agreement on 00185, 6 positions masked `?`).
 
 ## Escalation
 
@@ -105,9 +106,61 @@ The blind gloss readings of the duplicate contradict three probable values of se
 - [x] known-keys: the lewenhaupt1706 key tried and extended (33 new codes, 6 fixes).
 - [n/a] print: no printed edition identified.
 - [x] key-rebuild: key extended on 00182-00183, frozen, applied blind to 00185.
-- [x] retry: the 14 post-measurement codes retried on 00185 and kept out of the frozen key.
+- [x] retry: the 14 post-measurement codes retried on 00185 and kept out of the frozen key; the open values looked at again on the duplicate on 24 December 2026 (sections 6.4 and 6.5).
 
 ## Open avenues
 
-- Done on 17 December 2026 (section 5): the gloss of `00188`–`00191` was read blind, and `00191` was used as a pre-registered held-out page (PASS). Still open: the original leaves `00184` and `00186` (downloaded, not yet transcribed); a review of `682`, `442` and `632` against the gloss (section 5.4); and `290` (probably *tausend*).
-- Have a person compare the transcribed digits of 00182, 00183 and 00185, and the blind gloss readings of 00188-00191, with the images.
+- Done on 17 December 2026 (section 5): the gloss of `00188`–`00191` was read blind, and `00191` was used as a pre-registered held-out page (PASS). Done on 24 December 2026 (section 6): the original leaves `00184` and `00186` and the postscript on `00187` left were transcribed and read.
+- Still open: whether the 23 proposed values, among them `682` = will, `442` = allezeit, `632` = printz and `290` = tausend, enter the key; and code `57` on 00185.
+- Have a person compare the transcribed digits of 00182 to 00186 and the postscript, and the blind gloss readings of 00188-00191, with the images.
+
+## 6. Original leaves 00184 and 00186, the postscript, and the open values (24 December 2026)
+
+Added by KubaFracek with Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz. It builds on Viktor Kvant's key, transcriptions and readings (PR #2481) and on Brice Dudout's blind gloss pass (PR #2632). `key.tsv` and all earlier files and figures are unchanged. No person has checked this section against the images.
+
+### 6.1 Transcription
+- 00184 (532 groups) and 00186 left (231 groups) were transcribed from full-resolution crops before any transcription, reading, key or section text of this folder was opened; only the section headings of `NOTES.md` had been listed. `verification_kubafracek/blind_transcription.txt`, SHA-256 `1f6a81aab8bf0fba9739895b5653e47b46b3f836e2add186f80352eae0ba32bc`.
+- A second pass over 00184 left and 00186 left from other cuts gave 500 of 500 groups equal (`blind_transcription_pass2.txt`, SHA-256 `5ec9d9a9c402aac22d5dee7ced4a73a8624637b4b77eee2277aefdaa10d7f929`). Both passes are by the same AI session, minutes apart, so this measures care, not independence. That the blind files came first rests on our own record.
+- **Postscript.** Image 00187 left, the back of the signed leaf, holds a signed postscript in cipher with a period gloss. This folder did not mention it. It has 89 groups. It was transcribed with the gloss in view, so it is not blind.
+
+### 6.2 Decoding with the unchanged key
+
+| Page | Groups | In the frozen key | Words sure | Words probable | Unread |
+|---|---:|---:|---:|---:|---:|
+| 00184 | 532 | 518 (97.4%) | 138 | 19 | 0 |
+| 00186 | 231 | 224 (97.0%) | 53 | 11 | 0 |
+| 00187 left | 89 | 87 (97.8%) | 28 | 3 | 0 |
+
+"Sure" = the frozen key alone gives the word, apart from spelling (umlaut, u/v, i/j and ij, one or two consonants, word division). "Probable" = the word needs a value from `proposed_values.tsv` or a clerk's slip put right, even where the gloss gives the word, or the key gives other letters than the word. Word by word: `words.tsv`. Word division is ours.
+
+Control: the share of decoded letters covered by words of five or more letters from `verification/lexicon_de_v1.txt` is 0.6301 with the frozen key; 200 shuffled keys (seed 20261224) reach at most 0.5426, mean 0.3735, 0/200 at or above. The gap is small because the values are syllables and whole words, so shuffled keys also make German words. The measure was chosen after the text had been read.
+
+Recount after Brice Dudout's review of PR #3554 (24 December 2026, maintainers): five words counted as sure differ from the key output by a dropped or changed letter and are now probable: *aller* (`440 32` = allen-r), *difficultät* (`89` = chu) and *gleicher* (`16 20 12 18 44 32` = g-l-e-i-ch-r) on 00184, *allergnädigsten* and *allerdemütigst* (allen-r again) on 00186. Before: 141 and 55 sure, 224 of 252 with the postscript; now 138 and 53, 219 of 252. Four readings now keep the spelling of the cipher (*hiher*, *hisiger*, *völlich*, *noth*); they had *hieher*, *hiesiger*, *völlig*, *noht*.
+
+`440` is probably *alle*, not *allen*: it stands before `59` (n) in *allen*, before `32` (r) in *aller*, and alone for *alle* on 00185 (line 14, "alle übrige Regimenter"). The key is not changed. The older files 00182, 00183 and 00185 were not recounted by this rule; at least *alle* on 00185 would become a hole there.
+
+### 6.3 Collation with the duplicate (00189-00191)
+Script: `check.py`; all differences with a verdict from both images: `collation.tsv`.
+- 00184: 506 groups are identical to the reader's transcription of the duplicate. Of 23 places that differ, 3 are real differences between the manuscripts, 16 are misreadings of the duplicate where gloss strokes cross the numbers, and 4 cannot be decided there.
+- 00186: 226 or 227 of 231 are identical, depending on the reader. Three real differences, three misreadings.
+- Real differences: the duplicate is wrong with 82 for 88 (Statscontoir), a repeated 216, 115 for 215 (hiesiger) and 114 for 214 (diese). The original is wrong with 84 for 81 (bedrängte) and 49 for 59 (in). So 49 is not a new code.
+- Slips in both copies: 75 for 74 in *Stadts* and in *Unvermögenheit*, 74 for 75 in *auff*, and a missing `l` in *welches*. The postscript has 97 for 37 in *höchste*.
+- Small double marks above some groups stand for umlauts: 75" in *Schützung* and *verhüten*, 162" in *allerdemütigst*, 27" in *Unvermögenheit*, 94" in *Düna*, 99" in *verfügen*.
+
+### 6.4 The four open values
+- `632` = **printz**. Viktor Kvant's value is right. On 00190 right the gloss reads "Printz Wiesnowiski" above line 7 and "der Printz" above line 13. The words "Fürst" and "der Feind" in `gloss_v1/00190.txt`, on which section 5.4 rests, are misreadings.
+- `682` = **will**, not *werde/wird*. Both places have it in the gloss ("reussiren will", "verschlagen wil"), and it follows 680 = wohl, 681 = weiss.
+- `442` = **allezeit** (probable), not *auch*. The gloss is clear ("so muß ich allezeit meinen"), but there is one place only.
+- `290` = **tausend**. The original on 00183 left has `281 290 600`, not `28 290 608` as in `transcription_00183.txt`: the 1 of 281 is written, then a blot, and 600 is plain. With 281 = 20 and 600 = man this is "bis auf zwanzig tausend Mann", which is the gloss. The new page gives 289 with the gloss "hundert Pferde", and the number row (281 = 20, 282 = 30) puts 100 at 289 and 1000 at 290.
+
+These and 19 other proposed values are in `proposed_values.tsv` with their evidence. One differs from section 4: `197` = **mu**, not *mo* (gloss "dismuntirten"; the text spells *Mundirung* with mu; between 194 = me and 198 = na the row leaves 195 mi, 196 mo, 197 mu). It stays probable. Whether to add any of them to the key is left to Viktor Kvant and the maintainers.
+
+### 6.5 The holes of 00185
+With these values and a new look at the masked places, every bracket in `reading_00185.md` closes except one. The masked numbers are, on the original: 101 in *verschlagen*, 27 in *vonnöthen*, 216 in *so ist*, 323 in *daß er*, 517 at the end. "607" is 601 = march ("im March begriffen", gloss "marche"). `[ver]ringert` is not in the cipher: the numbers are 135 175 24 135 67 57, "geringer" and 57, in both copies. 57 (= m in the key) stays open.
+
+`reading_00185.md`, `transcription_00183.txt`, `transcription_00185.txt` and the figure 450/467 are left as they are. By the same rule the figure could be recounted; that is for the maintainers.
+
+### 6.6 The whole letter
+`letter_00181_00187L.md` gives the complete reading and an English translation of 00181-00187 left in one place, with every changed word marked.
+
+Still open: the name of the major-general on 00183 (the cipher has "schiz", the gloss was read "Schyttet"), 57 on 00185, and a check by a person.

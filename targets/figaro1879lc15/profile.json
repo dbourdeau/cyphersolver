@@ -262,6 +262,96 @@
     "by": "mixed",
     "source": "Transcribed from Didier Müller Gallica crop 18791007-LC15.jpg (https://www.apprendre-en-ligne.net/crypto/Figaro/1879/18791007-LC15.jpg)."
    }
+  },
+  {
+   "id": "cat-5568",
+   "read": "not read",
+   "shelfmark": "Le Figaro, 1880-08-28, catalogue 5568",
+   "date": "1880-08-28",
+   "year": 1880,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "unrelated source"
+    ],
+    "source": "Reinhard (aureleindicia/figaro-cryptogrammes, CATALOGUE.md lines 461-463, partial fragments)"
+   },
+   "length": {
+    "tokens": 29,
+    "distinct": 14,
+    "unit": "symbols",
+    "measured": true,
+    "file": "notices/5568/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1880/18800828-LC15.jpg",
+    "image_quality": "fair",
+    "notes": "Transcribed directly from Didier Müller's public Gallica crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1880/18800828-LC15.jpg); open signs i and l left blank in key.tsv."
+   }
+  },
+  {
+   "id": "cat-5574",
+   "read": "not read",
+   "shelfmark": "Le Figaro, 1880-10-10, catalogue 5574",
+   "date": "1880-10-10",
+   "year": 1880,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "unrelated source"
+    ],
+    "source": "Reinhard (aureleindicia/figaro-cryptogrammes, CATALOGUE.md lines 461-463, partial fragments)"
+   },
+   "length": {
+    "tokens": 30,
+    "distinct": 15,
+    "unit": "symbols",
+    "measured": true,
+    "file": "notices/5574/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1880/18801010-LC15.jpg",
+    "image_quality": "fair",
+    "notes": "Transcribed directly from Didier Müller's public Gallica crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1880/18801010-LC15.jpg); open signs i and l left blank in key.tsv."
+   }
+  },
+  {
+   "id": "cat-5577",
+   "read": "not read",
+   "shelfmark": "Le Figaro, 1880-10-19, catalogue 5577",
+   "date": "1880-10-19",
+   "year": 1880,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "unrelated source"
+    ],
+    "source": "Reinhard (aureleindicia/figaro-cryptogrammes, CATALOGUE.md lines 461-463, partial fragments)"
+   },
+   "length": {
+    "tokens": 29,
+    "distinct": 17,
+    "unit": "symbols",
+    "measured": true,
+    "file": "notices/5577/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1880/18801019-LC15.jpg",
+    "image_quality": "fair",
+    "notes": "Transcribed directly from Didier Müller's public Gallica crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1880/18801019-LC15.jpg); open signs i and l left blank in key.tsv."
+   }
   }
  ],
  "system": {
@@ -376,10 +466,10 @@
   "verification": [
    "key confirms"
   ],
-  "fraction_read": 0.425,
+  "fraction_read": 0.37963,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "9 notices, 34 of 80 cipher words exact in the replay (310/315 units). Each bracketed word counts as a hole, except the `M.B.` signature initials, which the replay counts as read (9 words; 25/80 if they are counted as holes).",
+  "fraction_read_source": "12 notices, 41 of 108 cipher words exact in the replay (390/396 units, 7 open codes). 5568, 5574 and 5577 (#3558) are decoded, not read (2/10, 1/9, 0/9 exact); in them the M.B. initials are bracketed. Each bracketed word counts as a hole, except the `M.B.` signature initials, which the replay counts as read (9 words; 25/80 if they are counted as holes).",
   "key_file": "key.tsv",
   "key_evidence": "Published tables linked in NOTES.md. The key file lists only the signs encountered.",
   "provenance": "mixed",
@@ -468,7 +558,12 @@
    },
    {
     "doc": "cat-5569",
-    "reading_review": {"grade": "B", "by": "PR review of #2935 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Telegraphic French under the first L. C. 15 table; 5571, 5573, 5578 reproduce Reinhard's readings; 5569 rests on the provisional 5 = v, 5572 on the singleton r = h; most words are bracketed expansions of abbreviations; 5865 checked against Müller's crop, extends Reinhard's partial reading with q = x and [revenu]."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2935 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-21",
+     "note": "Telegraphic French under the first L. C. 15 table; 5571, 5573, 5578 reproduce Reinhard's readings; 5569 rests on the provisional 5 = v, 5572 on the singleton r = h; most words are bracketed expansions of abbreviations; 5865 checked against Müller's crop, extends Reinhard's partial reading with q = x and [revenu]."
+    },
     "label": "Le Figaro L. C. 15 notice, 1880-09-05 (cat. 5569)",
     "transcription": "notices/5569/transcription.txt",
     "decryption": "notices/5569/decryption.tsv",
@@ -483,7 +578,12 @@
    },
    {
     "doc": "cat-5570",
-    "reading_review": {"grade": "B", "by": "PR review of #2935 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Telegraphic French under the first L. C. 15 table; 5571, 5573, 5578 reproduce Reinhard's readings; 5569 rests on the provisional 5 = v, 5572 on the singleton r = h; most words are bracketed expansions of abbreviations; 5865 checked against Müller's crop, extends Reinhard's partial reading with q = x and [revenu]."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2935 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-21",
+     "note": "Telegraphic French under the first L. C. 15 table; 5571, 5573, 5578 reproduce Reinhard's readings; 5569 rests on the provisional 5 = v, 5572 on the singleton r = h; most words are bracketed expansions of abbreviations; 5865 checked against Müller's crop, extends Reinhard's partial reading with q = x and [revenu]."
+    },
     "label": "Le Figaro L. C. 15 notice, 1880-09-12 (cat. 5570)",
     "transcription": "notices/5570/transcription.txt",
     "decryption": "notices/5570/decryption.tsv",
@@ -498,7 +598,12 @@
    },
    {
     "doc": "cat-5571",
-    "reading_review": {"grade": "B", "by": "PR review of #2935 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Telegraphic French under the first L. C. 15 table; 5571, 5573, 5578 reproduce Reinhard's readings; 5569 rests on the provisional 5 = v, 5572 on the singleton r = h; most words are bracketed expansions of abbreviations; 5865 checked against Müller's crop, extends Reinhard's partial reading with q = x and [revenu]."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2935 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-21",
+     "note": "Telegraphic French under the first L. C. 15 table; 5571, 5573, 5578 reproduce Reinhard's readings; 5569 rests on the provisional 5 = v, 5572 on the singleton r = h; most words are bracketed expansions of abbreviations; 5865 checked against Müller's crop, extends Reinhard's partial reading with q = x and [revenu]."
+    },
     "label": "Le Figaro L. C. 15 notice, 1880-09-19 (cat. 5571)",
     "transcription": "notices/5571/transcription.txt",
     "decryption": "notices/5571/decryption.tsv",
@@ -513,7 +618,12 @@
    },
    {
     "doc": "cat-5572",
-    "reading_review": {"grade": "B", "by": "PR review of #2935 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Telegraphic French under the first L. C. 15 table; 5571, 5573, 5578 reproduce Reinhard's readings; 5569 rests on the provisional 5 = v, 5572 on the singleton r = h; most words are bracketed expansions of abbreviations; 5865 checked against Müller's crop, extends Reinhard's partial reading with q = x and [revenu]."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2935 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-21",
+     "note": "Telegraphic French under the first L. C. 15 table; 5571, 5573, 5578 reproduce Reinhard's readings; 5569 rests on the provisional 5 = v, 5572 on the singleton r = h; most words are bracketed expansions of abbreviations; 5865 checked against Müller's crop, extends Reinhard's partial reading with q = x and [revenu]."
+    },
     "label": "Le Figaro L. C. 15 notice, 1880-09-26 (cat. 5572)",
     "transcription": "notices/5572/transcription.txt",
     "decryption": "notices/5572/decryption.tsv",
@@ -528,7 +638,12 @@
    },
    {
     "doc": "cat-5573",
-    "reading_review": {"grade": "B", "by": "PR review of #2935 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Telegraphic French under the first L. C. 15 table; 5571, 5573, 5578 reproduce Reinhard's readings; 5569 rests on the provisional 5 = v, 5572 on the singleton r = h; most words are bracketed expansions of abbreviations; 5865 checked against Müller's crop, extends Reinhard's partial reading with q = x and [revenu]."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2935 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-21",
+     "note": "Telegraphic French under the first L. C. 15 table; 5571, 5573, 5578 reproduce Reinhard's readings; 5569 rests on the provisional 5 = v, 5572 on the singleton r = h; most words are bracketed expansions of abbreviations; 5865 checked against Müller's crop, extends Reinhard's partial reading with q = x and [revenu]."
+    },
     "label": "Le Figaro L. C. 15 notice, 1880-10-03 (cat. 5573)",
     "transcription": "notices/5573/transcription.txt",
     "decryption": "notices/5573/decryption.tsv",
@@ -543,7 +658,12 @@
    },
    {
     "doc": "cat-5578",
-    "reading_review": {"grade": "B", "by": "PR review of #2935 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Telegraphic French under the first L. C. 15 table; 5571, 5573, 5578 reproduce Reinhard's readings; 5569 rests on the provisional 5 = v, 5572 on the singleton r = h; most words are bracketed expansions of abbreviations; 5865 checked against Müller's crop, extends Reinhard's partial reading with q = x and [revenu]."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2935 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-21",
+     "note": "Telegraphic French under the first L. C. 15 table; 5571, 5573, 5578 reproduce Reinhard's readings; 5569 rests on the provisional 5 = v, 5572 on the singleton r = h; most words are bracketed expansions of abbreviations; 5865 checked against Müller's crop, extends Reinhard's partial reading with q = x and [revenu]."
+    },
     "label": "Le Figaro L. C. 15 notice, 1880-10-26 (cat. 5578)",
     "transcription": "notices/5578/transcription.txt",
     "decryption": "notices/5578/decryption.tsv",
@@ -558,7 +678,12 @@
    },
    {
     "doc": "cat-5865",
-    "reading_review": {"grade": "B", "by": "PR review of #2935 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Telegraphic French under the first L. C. 15 table; 5571, 5573, 5578 reproduce Reinhard's readings; 5569 rests on the provisional 5 = v, 5572 on the singleton r = h; most words are bracketed expansions of abbreviations; 5865 checked against Müller's crop, extends Reinhard's partial reading with q = x and [revenu]."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2935 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-21",
+     "note": "Telegraphic French under the first L. C. 15 table; 5571, 5573, 5578 reproduce Reinhard's readings; 5569 rests on the provisional 5 = v, 5572 on the singleton r = h; most words are bracketed expansions of abbreviations; 5865 checked against Müller's crop, extends Reinhard's partial reading with q = x and [revenu]."
+    },
     "language": "fr",
     "state": "read in part",
     "summary": "Received exquisite letters, could not write, safely returned to Paris; adores you, kisses {unes?} sadly.",
@@ -569,6 +694,48 @@
     "decryption": "notices/5865/decryption.tsv",
     "reading": "notices/5865/reading.txt",
     "translation": "notices/5865/english.txt"
+   },
+   {
+    "doc": "cat-5568",
+    "label": "Le Figaro L. C. 15 notice, 1880-08-28 (cat. 5568)",
+    "transcription": "notices/5568/transcription.txt",
+    "decryption": "notices/5568/decryption.tsv",
+    "reading": "notices/5568/reading.txt",
+    "translation": "notices/5568/english.txt",
+    "language": "fr",
+    "state": "decoded, not read",
+    "cipher_words": 10,
+    "holes": 8,
+    "read_share": 0.2,
+    "summary": "Sad month; adore you always; M. B.; [open segment]; tender kisses."
+   },
+   {
+    "doc": "cat-5574",
+    "label": "Le Figaro L. C. 15 notice, 1880-10-10 (cat. 5574)",
+    "transcription": "notices/5574/transcription.txt",
+    "decryption": "notices/5574/decryption.tsv",
+    "reading": "notices/5574/reading.txt",
+    "translation": "notices/5574/english.txt",
+    "language": "fr",
+    "state": "decoded, not read",
+    "cipher_words": 9,
+    "holes": 8,
+    "read_share": 0.111111,
+    "summary": "Delivered by M. B. B.; unhappy month; M. B. B.; tender, adore you always."
+   },
+   {
+    "doc": "cat-5577",
+    "label": "Le Figaro L. C. 15 notice, 1880-10-19 (cat. 5577)",
+    "transcription": "notices/5577/transcription.txt",
+    "decryption": "notices/5577/decryption.tsv",
+    "reading": "notices/5577/reading.txt",
+    "translation": "notices/5577/english.txt",
+    "language": "fr",
+    "state": "decoded, not read",
+    "cipher_words": 9,
+    "holes": 9,
+    "read_share": 0.0,
+    "summary": "Another [open word] long week; adore you [deeply?]; received letter; M. B. M. B."
    }
   ],
   "gaps": [
@@ -581,6 +748,11 @@
     "item": "5865 w13 (dgm0 = unes) and 3 slips",
     "blocker": "open-codes",
     "detail": "Unidentified referent unes plus [revenu], [baise], [tristement]."
+   },
+   {
+    "item": "1880 notices (5568, 5574, 5577): open signs i and l plus telegraphic expansions",
+    "blocker": "open-codes",
+    "detail": "Signs i (6x: three in 5568, two in 5574, one in 5577; o would fit mois, toujours, noms and fort) and l (1x in 5577) are left open in key.tsv, against Reinhard's i = g and l = h, which give no French, and bracketed in reading.txt alongside abbreviated expansions."
    }
   ]
  }

@@ -32,3 +32,11 @@ If you think, God willing, the thing feasible, act with speed (I have strong rea
 ## bagnasco1872: to Rosario Bagnasco, Palermo, [Pisa], 27 February 1872
 
 Please hand the enclosed without delay to the friends **Lup[...]** and **Nap[...]**. [..] I accept your declaration and count on you, as Sicilians and patriots. Be sure that I will never risk you and the country without absolute certainty that **your rising will be followed** at once by the **mainland**. [..]
+
+## campanella1868: to Federico Campanella, Florence, [Lugano], 6 November [1868]
+
+[..] In **Sic[ily]** things would go as they should, if **Cat[ania]** did not trouble the waters by failing in a promise made to **Pal[ermo]**. In truth, I am rolling the stone of Sisyphus. [..]
+
+## campanella1869c: to Federico Campanella, Florence, [Lugano], 8 September [1869]
+
+[..] **Ottavio Min[o]li**, who for various reasons has no ready money now, puts at my disposal a document or share [..]: value 10,000 lire. This would be the security for whoever paid the 10,000 lire to me. [..] If he wants to deal with the owner of the share, let him do so, but at this address: **Luigi Bessi, stockbroker**, Via **Accademia Albertina**, with the name of the friend with the share on an inner wrapper. [..]

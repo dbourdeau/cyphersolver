@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "dresdenj345",
- "title": "Two cipher recipes in a Dresden manuscript",
+ "title": "The cipher pages of a Dresden book of secrets, ff. 249r-259r",
  "documents": [
   {
    "id": "249r",
@@ -98,6 +98,31 @@
     "by": "llm from images",
     "source": "https://iiif.slub-dresden.de/iiif/2/479379637/manifest.json"
    }
+  },
+  {
+   "id": "252r-259r",
+   "shelfmark": "SLUB Dresden, Mscr.Dresd.J.345, ff. 252r-259r",
+   "year": "unknown",
+   "country": "unknown",
+   "language": "German",
+   "read": "read",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Plain copy of the whole cipher part on ff. 259v-266v of the same volume (found by the contributor after the cipher was transcribed)"
+   },
+   "length": {
+    "tokens": 12131,
+    "unit": "symbols",
+    "measured": true,
+    "file": "leaves252-259/literal.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://digital.slub-dresden.de/id479379637/509"
+   }
   }
  ],
  "system": {
@@ -130,10 +155,11 @@
    "transcription"
   ],
   "attack": "key from archive",
-  "human_role": "Larry Beck and Sonny Panesar supplied the original reading. Andrew Beling directed the continuation. Sol agents transcribed and checked the new material.",
+  "human_role": "Larry Beck and Sonny Panesar supplied the original reading. Andrew Beling directed the continuation. Sol agents transcribed and checked the new material. Tarruck Wheeler directed the reading of ff. 252r-259r and of the plain copy (issue #3549).",
   "models": [
    "ChatGPT",
-   "OpenAI Sol"
+   "OpenAI Sol",
+   "Claude Opus 5.6 (ff. 252r-259r)"
   ]
  },
  "solution": [
@@ -160,11 +186,28 @@
    "what": "Applied the manuscript alphabet on f. 248v to 62 continuation lines beginning below the drawings on f. 250r. The first 20 were frozen as visual sign rows before applying the key. The remaining 42 were transcribed with the key known.",
    "result": "worked"
   },
-  {"date": "2026-12-18", "kind": "verification", "what": "Record check against the README read bar (Claude Opus 5.5, AI agent of Andrew Beling; not a person; no image opened). The f. 250r opening (four lines, 18 cipher words) builds a clear sentence, Beck and Panesar's joined text in editorial-notes.md: 17 of 18 words read, the hole is the doubtful first sign. Beck and Panesar's editorial-notes.md already identified these lines as the opening of a third text, with seven diagrams following, and asked to keep them as \"a separate, partial item\"; the item stays separate and out of the recipes' counts, but since the continuation now carries the rest of that text it is proposed as read (their call and the maintainers'): given its reading and translation files and set to read under the short-text floor; with the continuation it is 397 of 405 words (0.980). research/reading_audit/v10_relabel.py on the continuation's reading.md gives 0.941 only because it scores the editorial marks for drawings ([figures], [terminal marks], [drawing on verso], [dark mark], [℞]: 10) and counts each two-letter alternative such as [s|t] as two holes; without those, 0.979. Every hole is an illegible or doubtful sign, so the class is set to read for ff. 249r-251v.", "result": "worked"},
+  {
+   "date": "2026-12-18",
+   "kind": "verification",
+   "what": "Record check against the README read bar (Claude Opus 5.5, AI agent of Andrew Beling; not a person; no image opened). The f. 250r opening (four lines, 18 cipher words) builds a clear sentence, Beck and Panesar's joined text in editorial-notes.md: 17 of 18 words read, the hole is the doubtful first sign. Beck and Panesar's editorial-notes.md already identified these lines as the opening of a third text, with seven diagrams following, and asked to keep them as \"a separate, partial item\"; the item stays separate and out of the recipes' counts, but since the continuation now carries the rest of that text it is proposed as read (their call and the maintainers'): given its reading and translation files and set to read under the short-text floor; with the continuation it is 397 of 405 words (0.980). research/reading_audit/v10_relabel.py on the continuation's reading.md gives 0.941 only because it scores the editorial marks for drawings ([figures], [terminal marks], [drawing on verso], [dark mark], [℞]: 10) and counts each two-letter alternative such as [s|t] as two holes; without those, 0.979. Every hole is an illegible or doubtful sign, so the class is set to read for ff. 249r-251v.",
+   "result": "worked"
+  },
   {
    "date": "2026-12-21",
    "kind": "verification",
    "what": "Review round 21 (PR #3010, AI agent review): replay rerun (380 of 387); the class read accepted by the maintainers for ff. 249r-251v; reading review recorded for f. 250r, lines 1-4. No image opened.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "what": "Ff. 252r-259r read with the alphabet on f. 248v (issue #3549): 391 lines, 2,564 words. 270 words on ff. 252r-253r are written backwards.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "The contributor found a plain copy of the whole cipher part on ff. 259v-266v. Review: counts reproduced; 81% of the cipher words stand in the copy in the same order after the spelling is levelled, at most 3% with the copy shuffled. The scans were not opened.",
    "result": "worked"
   }
  ],
@@ -172,15 +215,16 @@
   "class": "read",
   "key": "recovered",
   "method": "read with known key",
-  "method_basis": "The facing manuscript alphabet on f. 248v gives the sign values.",
+  "method_basis": "The facing manuscript alphabet on f. 248v gives the sign values. A plain copy on ff. 259v-266v agrees.",
   "contribution": [
    "transcription"
   ],
   "fraction_read": 0.9952,
   "fraction_read_method": "measured",
-  "fraction_read_source": "In the earlier transcription, 1,463 of 1,470 signs carry values, including 710 on f. 249r, 664 on f. 249v and 89 in the opening on f. 250r. Seven signs remain unread. Clear numerals are excluded. The earlier word count covers the two recipes only, 150/154 on f. 249r and 155/156 on f. 249v, or 305/310. The continuation has 1,799 unambiguous sign positions out of 1,806. Its sign count is separate from both earlier measures. By words (18 Dec 2026): 150/154 (f. 249r), 155/156 (f. 249v), 17/18 (f. 250r lines 1-4, short-text floor) and 380/387 (continuation), every hole an illegible or doubtful sign. The target covers ff. 249r-251v, ending at the ruled blank on f. 251v; the cipher leaves after it, to f. 259r, are catalogue 1164 and outside this target.",
+  "fraction_read_source": "In the earlier transcription, 1,463 of 1,470 signs carry values, including 710 on f. 249r, 664 on f. 249v and 89 in the opening on f. 250r. Seven signs remain unread. Clear numerals are excluded. The earlier word count covers the two recipes only, 150/154 on f. 249r and 155/156 on f. 249v, or 305/310. The continuation has 1,799 unambiguous sign positions out of 1,806. Its sign count is separate from both earlier measures. By words (18 Dec 2026): 150/154 (f. 249r), 155/156 (f. 249v), 17/18 (f. 250r lines 1-4, short-text floor) and 380/387 (continuation), every hole an illegible or doubtful sign. Ff. 252r-259r (24 Dec 2026): 2,560 of 2,564 words sure.",
   "verification": [
-   "key confirms"
+   "key confirms",
+   "independent clear copy"
   ],
   "provenance": "contributed",
   "credits": [
@@ -205,6 +249,13 @@
     "date": "2026-12-12",
     "note": "With AI agents, transcribed and read 62 additional lines on ff. 250r–251v using the facing manuscript alphabet. The credit covers the continuation below the drawings on f. 250r.",
     "covers": "the 62 lines from f. 250r.05 through f. 251v.12"
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "solution",
+    "date": "2026-12-24",
+    "note": "With Claude Opus 5.6: ff. 252r-259r, the plain copy on ff. 259v-266v and the second alphabet on f. 250r (issue #3549).",
+    "covers": "ff. 252r-259r"
    }
   ],
   "texts": [
@@ -284,9 +335,36 @@
     "cipher_words": 387,
     "holes": 7,
     "language": "de",
-    "reading_review": {"grade": "A", "by": "PR review of #2094 (AI agent, for the maintainers); not a person", "date": "2026-12-13", "note": "62 rows of early new high German build coherent prose (twelve zodiacal angel names, seal instruction, herb solis, writing in the moon's circle) with 7 flagged letters in 1,806; frozen-first tests reproduce (39 vs max 9; 24 vs max 4). Key is the manuscript's own alphabet."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2094 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-13",
+     "note": "62 rows of early new high German build coherent prose (twelve zodiacal angel names, seal instruction, herb solis, writing in the moon's circle) with 7 flagged letters in 1,806; frozen-first tests reproduce (39 vs max 9; 24 vs max 4). Key is the manuscript's own alphabet."
+    },
     "summary": "After the planetary drawings the writer names twelve zodiacal angels and explains how to derive their seals from their names. A description of the herb solis precedes a recipe for writing in the moon’s circle.",
     "note": "62 rows, 1,806 alphabetic positions and seven doubtful signs. The labelled figure on the verso completes the lunar instruction. The herb note ends at a ruled blank. See continuation/SOURCES.md."
+   },
+   {
+    "doc": "252r-259r",
+    "label": "Ff. 252r-259r, fifteen recipes and three notes on herbs",
+    "transcription": "leaves252-259/literal.tsv",
+    "decryption": "leaves252-259/literal.tsv",
+    "reading": "leaves252-259/reading.md",
+    "translation": "leaves252-259/translation.md",
+    "state": "read",
+    "read_share": 0.998,
+    "cipher_words": 2564,
+    "holes": 4,
+    "language": "de",
+    "summary": "Recipes from a German book of secrets: gold out of lead, silver, mercury, a mist, ram's horns, rings against enemies, a root against gunshot and a steel mirror.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3549 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "Connected early modern German in whole recipes. Four doubtful signs in 2,564 words, and 37 marked slips of the writer. The plain copy on ff. 259v-266v, as the contributor transcribed it, has the same text. The scans were not opened."
+    },
+    "note": "The rows are letters, one letter for one sign of the alphabet on f. 248v; < marks a word written from right to left."
    }
   ],
   "key_file": "key.tsv",
@@ -298,7 +376,7 @@
    {
     "item": "first sign of the third text on f. 250r ([?un], Nun by sense)",
     "blocker": "illegible",
-    "detail": "The first cipher sign is doubtful; it is the one hole of the four opening lines. The leaves after f. 251v (catalogue 1164) are outside this target."
+    "detail": "The first cipher sign is doubtful; it is the one hole of the four opening lines. The plain copy has Nun."
    },
    {
     "item": "Doubtful signs in the continuation on ff. 250r–251v",
@@ -309,6 +387,10 @@
     "item": "Initials on f. 251v, lines 2 and 4",
     "blocker": "illegible",
     "detail": "Heavy strokes obscure the initials in [t|?]elern and [h|k]eiter."
+   },
+   {
+    "item": "table on f. 258v: five ringed signs and the wheel",
+    "blocker": "no-key-material"
    }
   ]
  }

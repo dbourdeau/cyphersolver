@@ -1,0 +1,59 @@
+# Catalogue 9603 · Lwów reception 1651, 23 December 1920, keyword ПОЕЗД
+
+Status: in progress. Read in part: 11 of 21 cipher words read as the figures stand (52%), measured on `reading.md`.
+
+## The document
+
+The end of a message (start missing on both copies), RAK to 1 RV: the Polish typed copy, CAW-WBH I.301.8.664, part 2,
+PDF p. 54 (Lwów no. 1651, 23 December, 12.42), and the station 11 pencil reception, part 1, PDF p. 120, with four
+more groups before the first toczka. `transcription.tsv` follows the pencil reception where the two differ and notes
+the typed reading.
+
+## Key
+
+Subtract the additive given for each group in `transcription.tsv` (whole six-figure numbers, modulo 1,000,000); the
+remainder is three pairs 01-29. Read the pairs in the table of `key.json`: the keyword with repeated letters dropped,
+then the unused letters of the 29-letter alphabet (а-я without ё, й, ъ, э; й is written и), in rows as wide as the
+keyword; the columns are numbered in turn from the left downwards and from the right upwards (first column down, last
+column up, second down, next to last up ...). The rule is the Polish cipher bureau's typed sheet, CAW-WBH
+I.301.8.631, part 1, PDF p. 80; the same rule gives the bureau's own Kursk table (01 к, 02 а, 03 д, 04 и, 05 о ...).
+`python decode.py` writes `decryption.txt`, the unedited output of the key.
+
+Additives 245013 and 310542 in turn, restarting after each toczka (the Kursk additives); keyword ПОЕЗД, found by
+Tarruck Wheeler with a lexicon search (issue #3608, 24 Dec 2026).
+
+## Control
+
+The review (24 Dec 2026) re-implemented the table rule and the additives from the issue and reproduced the
+contributor's decryption exactly. It then tried every Russian word form of 4 to 12 letters found in the repository's
+Russian texts (26,834 forms) as the keyword, with the same additives, scored with a 4-gram model built from the same
+texts (none of these messages is in it): the claimed keyword ranks first; the bureau's other keywords (КУРСК, КУЗНЕЦ,
+ЗВЕЗДА, ЖУРНАЛ) stay at the mean, and shuffled pairs score far lower. Numbers are in `profile.json`, solution steps.
+
+## Reading
+
+… December this year; the guard of the sugar factories unchanged; the chief of staff of the 60th Division (наштадив
+шесть ноль), Pomazkin, acting commissar …; enciphered by Karpenko. The signature Наштадив шесть ноль … Помазкин also
+closes catalogue 9604 (target palba1920), sent the same day with the same additives and another keyword.
+
+- **Groups ending in 3333** (correction by Tarruck Wheeler, issue #3608, 24 Dec 2026, 20:28 UTC): each carries one letter, the first pair minus the first two figures of the additive whose turn it is; 3333 is filler. 343333 gives и (for й), so the sentence ends "без изменений"; 433333 gives о. Not yet applied to `decryption` or to the count, which stay as first checked.
+
+## Remaining gaps
+
+- The start of the message - blocker: illegible; missing on both copies.
+- Garbled groups (ноль, военком, руб…, the date) - blocker: workable; other receptions not searched.
+
+## Escalation
+
+- [x] siblings - the two receptions collated.
+- [x] clear-pages - no gloss on either sheet.
+- [x] known-keys - Kursk table fails.
+- [ ] print - not searched.
+- [x] key-rebuild - lexicon search; review control.
+- [ ] retry - not yet.
+
+## Credit
+
+Tarruck Wheeler (issue #3608, CC BY 4.0 for the transcription, reading and translation): keyword, transcription
+and reading, with Claude (Anthropic). The Polish cipher bureau of 1920: additives and the table rule. CAW-WBH: the
+scans (not licensed with this folder).

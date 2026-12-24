@@ -1,8 +1,8 @@
 # Philip IV to the Marquis of Santa Cruz, July 1634 - May 1635: the 1634 key (catalogue 4399, 4400, 4401, 4402, 4403, 5484)
 
-Status: read in part (9 Dec 2026, round 29): six letters in the 1634 key, 590 of 658 cipher words sure (89.7%):
-D.113 89 of 94 (94.7%), D.99 119 of 134 (88.8%), D.107 99 of 110 (90.0%), D.118 16 of 21 (76.2%), D.143 108 of 117
-(92.3%), D.145 159 of 182 (87.4%). Key rebuilt by the contributor from contemporary decipherments of sibling letters
+Status: read in part (updated 24 Dec 2026): six letters in the 1634 key, 620 of 657 cipher words sure (94.4%):
+D.113 91 of 94 (96.8%), D.99 130 of 136 (95.6%), D.107 103 of 110 (93.6%), D.118 16 of 19 (84.2%), D.143 112 of 117
+(95.7%), D.145 168 of 181 (92.8%). Key rebuilt by the contributor from contemporary decipherments of sibling letters
 of 1634-1635; the holes are codes no sibling decipherment values, plus two stained or inked groups in D.99. Written up
 (`docs/santacruz1634.html`).
 
@@ -24,13 +24,13 @@ see the skip in `decode_updates/queue.json`.
 
 | catalogue | shelfmark | date | frames | cipher signs | cipher words | sure | issue |
 |---|---|---|---|---|---|---|---|
-| 4399 | C.51, D.99 (unit D.85-105, PARES 12877555) | 24 July 1634 | 45 (docket 46) | 264 | 134 | 119 | #1596 |
-| 4400 | C.51, D.107 (unit D.106-116, PARES 12877594) | 20 Aug 1634, duplicate | 3 (docket 4) | 205 | 110 | 99 | #1597 |
-| 4401 | C.51, D.113 (unit D.106-116, PARES 12877594) | 8 Sept 1634 | 29 | 217 | 94 | 89 | #1548 |
-| 5484 | C.51, D.118, duplicate D.117 (PARES 12877672) | 29 Sept 1634 | 3 (docket 4); D.117 1-2 | 57 | 21 | 16 | #1608 |
-| 4402 | C.51, D.143 (PARES 12878118) | 2 Apr 1635 | 36 (docket 37) | 230 | 117 | 108 | #1598 |
-| 4403 | C.51, D.145 (PARES 12878118) | 26 May 1635 | 41-42 (docket 43) | 376 | 182 | 159 | #1599 |
-| | | | | 1,349 | 658 | 590 | |
+| 4399 | C.51, D.99 (unit D.85-105, PARES 12877555) | 24 July 1634 | 45 (docket 46) | 264 | 136 | 130 | #1596 |
+| 4400 | C.51, D.107 (unit D.106-116, PARES 12877594) | 20 Aug 1634, duplicate | 3 (docket 4) | 205 | 110 | 103 | #1597 |
+| 4401 | C.51, D.113 (unit D.106-116, PARES 12877594) | 8 Sept 1634 | 29 | 217 | 94 | 91 | #1548 |
+| 5484 | C.51, D.118, duplicate D.117 (PARES 12877672) | 29 Sept 1634 | 3 (docket 4); D.117 1-2 | 57 | 19 | 16 | #1608 |
+| 4402 | C.51, D.143 (PARES 12878118) | 2 Apr 1635 | 36 (docket 37) | 230 | 117 | 112 | #1598 |
+| 4403 | C.51, D.145 (PARES 12878118) | 26 May 1635 | 41-42 (docket 43) | 376 | 181 | 168 | #1599 |
+| | | | | 1,349 | 657 | 620 | |
 
 Cipher signs: tokens of each `transcription.txt` without the clear passages and line labels (counted here). Cipher
 words: the rows of each `words.tsv` (sure + holes). All are letters of Philip IV to Álvaro de Bazán, II marqués de
@@ -62,17 +62,21 @@ A syllabary of two- and three-letter groups (`tin`, `cel`, `pan`, `ton`), number
 signs (`Xeq`, `Punder` = e, `DEL`), with word codes (`Cshape` = cardenal) and marks. Not key B of 1632
 (`targets/santacruz1632/`: `42` = de, `16` = y there; en and r here).
 
-`vandergalien/4401/key.json`: 191 signs, each with its evidence, every counted value graded D (aligned with a period
-decipherment): D.96 (marginal decipherment, PARES 12877555 frame 37), D.101/102, D.103/104 (frames 49-56), D.108/110,
-D.111/112, D.114/115 and D.121/122 (PARES 12877672). D.113 itself is not among the sources (checked: no evidence line cites D.113 or frame 29).
+`vandergalien/4401/key.json`: 193 signs since 24 Dec 2026 (191 before), each with its evidence, every counted value
+graded D (aligned with a period decipherment) except `135+` = socorra (P, probable): D.96 (marginal decipherment, PARES 12877555 frame 37), D.101/102, D.103/104 (frames 49-56), D.108/110,
+D.111/112, D.114/115 and D.121/122 (PARES 12877672). On 9 Dec 2026 no evidence line cited D.113 or frame 29; the two signs added
+on 24 Dec, `DEL+` (also from D.134/135) and `135+`, name the word of D.113 as support as well.
 
 Outcome method: key recovered based on plaintext from external sources (decipherments of other letters of the same
 correspondence). No held-out test.
 
 **DEL+.** In D.108 the group `42 DEL+ 16` stands where D.112 (the decipherment of D.111, a re-encipherment of the same
 dispatch) reads *encargar*; but D.111's own cipher spells *encaminar* syllable by syllable (frame 22). The contributor
-rejects the value *carga* and leaves DEL+ unvalued (`rejected_value.json`); *encaminar* in D.113 is a hole. We agree:
-the group has two candidate values and no clean pair.
+rejected the value *carga* (`rejected_value.json`), and until 24 Dec 2026 DEL+ had no value and *encaminar* in D.113 was a
+hole. Since then D.134/135, where `42 DEL+ DEL ho` stands for *encaminando*, gives DEL+ = *camina* (grade D in
+`4401/key.json`), and *encaminar* is counted. `5484/key.json` (D.118) still has the old value *carga* (grade E); no word uses
+it there. The six keys therefore disagree on DEL+, and also on plain `193`: *voluntad* in `4403/key.json` (D.145, from
+D.124/125, told apart from primed `19'3` = *avise*), *avise* in the other five, where no counted word uses it.
 
 ## Check made here (9 Dec 2026, maintainer review)
 
@@ -117,21 +121,20 @@ more alignments on D.108, D.111/112, D.114/115. Our checks:
 
 ## Remaining gaps
 
-- D.113: codes `49'` (priesa), `han~` (os), `135+` (socorráis), `88` (particular) - blocker: open-codes; never in an aligned sibling pair; the readings are from context only.
-- D.113: `DEL+` (encaminar) - blocker: open-codes; the only pair contradicts itself (D.112 *encargar* against D.111's spelled *encaminar*).
-- D.99: `36~`, `44~` (twice, leva), `tec`, `tun`, `0`, `tic`, `cel+`, the opening `L`, and the marked numbers `1500^up`, `500^loop`, `1500^down` (12 words) - blocker: open-codes; no aligned pair values them; the marked numbers are figures whose raised marks have no value.
+- D.113: codes `49'` (priesa), `han~` (os), `88` (particular) (3 words) - blocker: open-codes; never in an aligned sibling pair; the readings are from context only.
+- D.99: `44~` (twice, leva) and the opening `L` (3 words) - blocker: open-codes; no aligned pair values them.
 - D.99: *referidos* (45.10-11, `ten ec tin ho tt` = re-es-ri-do-s) - blocker: open-codes; the groups do not spell the word, and no pair shows `ec` = fe.
 - D.99: `?ink` (45.08) and `?p ?ten` (45.09) - blocker: illegible; an ink blot and a stain on frame 45, no other copy.
-- D.107: `0`, `s`, `hol`, `52~`, `um`, `88`, `ir s`, `137`, `17'`, `52 ten`, `Ploop` (11 words) - blocker: open-codes; unvalued or (Ploop) kept out by the contributor's unchanged-key ruling.
-- D.118: `L`, `?L/Punder` (twice), `18 6 tt` and `Vplain` (vuestras cartas), `117` (relacion, valued only from the letter's own other copy) - blocker: open-codes; the clear copy D.117 gives the sense but no independent value.
-- D.143: `rat`, `1603`, `Sbox7`, `Darc tun`, `Lloop` (as a), `g^loop`, `bro`, `37'`, `38~` (9 words) - blocker: open-codes; unvalued signs, or groups whose values do not spell the word the sentence needs (*apruebo*, *haberse*).
-- D.145: `gal`, `192`, `53`, `38~`, `ux`, `teX`, `193`, `135+`, `bri`, `0`, `4_`, `Darc tun`, `hal`, `q` and others (23 words) - blocker: open-codes; unvalued signs, or values that do not spell the word (`53` otro for *otros*, `193` avise for *aviso*, `for` co for *con*).
+- D.107: `s` (*o* and in *fío*, `ir s`), `hol`, `52` (*ordenare*, twice), `88`, `17'` (7 words) - blocker: open-codes; unvalued.
+- D.118: `18 6 tt` and `Vplain` (vuestras cartas), `117` (relacion, valued only from the letter's own other copy) (3 words) - blocker: open-codes; the closing `3.05:3` `qBoundary` before clear *haveis* is a nonlexical separator matching D.111 f.22.
+- D.143: `rat`, `Sbox7` (*comunicando*), `Lloop` (as a, *haberse*), `37'` (*Alemania*), `38~` (5 words) - blocker: open-codes; unvalued signs, or groups whose values do not spell the word the sentence needs.
+- D.145: `gal`, `192`, `53`, `38~`, `ux`, `teX`, `hal`, `socoxer` (emended to *socorrer*), `mesmas` (conflicting plural `tt` at `41.17:1`) and others (13 holes; 11 formerly open words resolved, 2 doubtful readings withdrawn and the word total corrected from 182 to 181 on 24 Dec 2026) - blocker: open-codes; unvalued signs, or values that do not spell the word (`53` otro for *otros*, `for` co for *con*).
 
 ## Escalation
 
 - [x] siblings: D.96, D.101/102, D.103/104, D.108/110, D.111/112, D.114/115, D.121/122, D.124/125, D.134/135, D.148/149
   aligned for the key; the undeciphered siblings D.99, D.107, D.118 (and D.117), D.143, D.145 are now read with it. None
-  of them carries a decipherment, so they value no open code; the codes open in D.113 (`88`, `135+`) are open in them too.
+  of them carries a decipherment, so they value no open code; `88` is open in D.113 and D.107, `38~` in D.143 and D.145.
 - [x] clear-pages: D.117 is the other copy of D.118 and writes part of the cipher passage in clear; used for the sense of
   D.118's holes, not counted. No other clear copy; the dockets (frames 4, 37, 43, 46) are clear summaries only.
 - [x] known-keys: key B of 1632 and key A of 1629-1632 differ (see above); the 1635 general cipher
@@ -139,27 +142,27 @@ more alignments on D.108, D.111/112, D.114/115. Our checks:
 - [x] print: CCE III (Lonchay-Cuvelier) has no entry for 24 July 1634; Tomokiyo has no table of this key; contributor's
   phrase searches found no text.
 - [x] key-rebuild: every aligned sibling pair in the units D.85-105, D.106-116, D.117-130 and D.133-150 used by the
-  contributor; DEL+ examined and left open.
+  contributor; DEL+ valued *camina* from D.134/135 and `135+` *socorra* on 24 Dec 2026.
 - [x] retry: every hole retried against the merged keys of the six letters; none of the open codes has a value in any.
 
 ## Transcription doubts
 
-- `DEL+` (29.07) - read: a taller outline triangle with an attached +, kept apart from DEL; checked: image (here), decode, transcription (the second transcript agrees); a hole.
+- `DEL+` (29.07) - read: a taller outline triangle with an attached +, kept apart from DEL; checked: image (here), decode, transcription (the second transcript agrees); *camina* from D.134/135, *encaminar* counted since 24 Dec 2026.
 - `han~` / `han^` (29.08) - read: the forked mark over han; checked: image, decode, transcription (the two transcripts name the mark differently); a hole.
 - `33E'`, `49'` (29.05) - read: raised marks kept, not normalised; checked: image (here), decode; `49'` is a hole, `33E'` gives a sure word.
 - `puz3` (29.08, 29.10), `Lloop` (29.02, 29.04) - read: one label each, compared with the sibling instances; checked: image (contributor), decode; words sure.
 - the one sign on which the two blind transcripts of D.113 differ (216 of 217 agree, `vandergalien/4401/sign_comparison.json`) - read: as in the published transcription; checked: image (contributor), decode, transcription; it falls in a word that is already a hole.
 - `67` (D.99 45.14:5) - read: 67 (blind: 63); checked: image (here, frame 45: the same 7 as `71` at 45.15), decode, transcription; gives *persona*, sure.
-- `tic` (D.99 45.16:14) - read: tic, not tt; checked: image (contributor), decode; the word *podáis* is a hole either way.
+- `tic` (D.99 45.16:14) - read: tic, not tt; checked: image (contributor), decode; *hazer*, and *podáis hazer* is counted since 24 Dec 2026.
 - `?ink`, `?p ?ten` (D.99 45.08-45.09) - read: blot and stain; checked: image (here), decode; holes.
-- `Ploop` (D.107 3.11:7) - read: Ploop, not L (the second transcriber's `g L`); checked: image (contributor), decode, transcription (blind Gemini reading); a hole by the unchanged-key ruling.
-- `0` (D.107 3.02:14) - read: small 0, not O; checked: image (contributor), decode, transcription; a hole either way.
+- `Ploop` (D.107 3.11:7) - read: Ploop, not L (the second transcriber's `g L`); checked: image (contributor), decode, transcription (blind Gemini reading); *cuidado*, counted since 24 Dec 2026 (a hole before, by the unchanged-key ruling).
+- `0` (D.107 3.02:14) - read: small 0, not O; checked: image (contributor), decode, transcription; `0` = c (grade P), *con* counted since 24 Dec 2026.
 - `Sbox7` against `Sbox lparen` (D.143 36.07:5-6) - read: unresolved segmentation; checked: image (contributor), decode, transcription (Opus blind); *comunicando* a hole either way.
 - `39~` / `38~` (D.143 36.12:9) - read: undecidable, the signature crosses the second digit; checked: image (contributor), decode, transcription; a hole.
-- `g^loop` (D.143 36.09:1) - read: g with a raised loop, unvalued; checked: image (contributor), decode, transcription; hole ([?9]).
+- `g^loop` (D.143 36.09:1) - read: g with a raised loop, now written `9^loop` (36.08:1 in `words.tsv`); checked: image (contributor), decode, transcription; the figure 9 (grade P), counted since 24 Dec 2026.
 - the nine D.145 signs on which the blind Opus transcription and Codex differed (`vandergalien/4403/TRANSCRIPTION_DOUBTS.md`) - read: as tabled there (eight conceded to the image, `20` kept); checked: image (contributor), decode, transcription; no count change except the sure words named there.
-- `bri` (D.145 41.16) - read: bri or bin under bleed-through; checked: image (contributor), decode; in *prontitud*, a hole.
-- `?L/Punder` (D.118 3.02, 3.05) - read: unresolved between two signs; checked: image (contributor), decode, transcription (Opus blind); holes.
+- `bri` (D.145 41.16:1) - read: `ton` (`ro`, Grade D) on 24 Dec 2026 scan re-inspection; resolves *prontitud*; checked: image, decode, transcription (`bri` in the first one).
+- `?L/Punder` (D.118 3.02, 3.05) - read: unresolved between two signs; checked: image (contributor), decode, transcription (Opus blind); since 24 Dec 2026 taken as boundary marks (`qBoundary`) and left out of the word count.
 
 ## Files
 
@@ -168,3 +171,10 @@ more alignments on D.108, D.111/112, D.114/115. Our checks:
   PRIOR_ART.md, count.json, the blind comparisons (`comparison/`); 4401 also rejected_value.json, sign_comparison.json.
 - `vandergalien/code/`: decode_1634.py, count_words.py, replay.py (the contributor's; not run here).
 - `vandergalien/README.md`, `LICENSE`, `CITATION.cff`, `SOURCES_AND_RIGHTS.md` (version 5272839).
+
+## D.145 and D.118 revisions (24 Dec 2026)
+
+- Six D.145 holes resolved by re-inspection of PARES 12878118 frames 41–42: `41.15:1` `tis` (*si*, Grade D), `41.16:1` `ton` (*prontitud*, all 6 signs Grade D), `41.16:8` `pon` (*lo*, Grade D), `41.17:16–17` `he` + `p` (*prudencia*, 5 signs Grade D + `tun = ru` Grade P from the `tan/ten/tin/ton` series and *grueso*/*apruebo*), `42.02:4` `tan` (*assegura*, Grade D), and `42.02:14` `13~` (*mucho*, Grade D). Three other D.145 places stay open (`41.02:20`, `41.11:17`, `41.15:2`), and D.143 `36.11:9` (`38~`) stays open pending an external gloss.
+- Two further D.145 words confirmed from sibling decipherments: plain `193` = *voluntad* at `41.12:13` (D.124/125 f.26/32 *precisa voluntad*, distinct from primed `19'3` = *avise* in D.101/102 and D.103/104) and `0` = `c` in *escrivo* at `41.16:9–12` (Grade P, corroborated by D.108/D.111, D.107/D.121–122, and D.99).
+- Two D.145 words withdrawn to holes: `41.06:5–8` `socoxer` -> `[?socorrer]` (emended spelling) and `41.16:15–41.17:1` `mesma` -> `[?mesmas]` (the following `tt` = `s` on `41.17:1` yields plural *mesmas* conflicting with singular *la*; `41.17:2–4` stays `[...]`). D.145 count at this step: 165 of 182 (90.7%); final count of the day 168 of 181 (92.8%).
+- On D.118 (`5484`), `117` (`[?relación]`, `3.04:2`) is downgraded to Grade E in `5484/key.json` and marked a hole in `5484/words.tsv` to match the existing published deduction; the closing single-cross mark before clear *haveis* (`3.05:3`, `qBoundary`) is recorded as a nonlexical separator matching D.111 f.22 (-1 denominator, D.118 16 of 20, 80.0% at this step; final count of the day 16 of 19, 84.2%). Further sibling-decipherment alignments and numeral/boundary checks (`numeral_pairs.tsv`, `pair_checks.tsv`) resolve additional holes across all six letters: D.113 *encaminar* (`DEL+` = *camina*, D.134/135) and *socorráis* (`135+` = *socorra*, D.124/125 stem + Grade D `+`); D.99 *han hecho* (`tec`, D.111/112), *necesario* (`36~`, D.148/149), *1500/500/1500* (`^up/^loop/^down`), *grueso* (`tun = ru`), *quien* (`celE`, D.148/149 & D.124/125), *escribo* (`0 = c`), and *podáis hazer* (`tic`, D.108/110 & D.111/112); D.107 *con* (`0 = c`), *ello* (`um`, D.108/110), *cuidado* (`Ploop`, D.108/110), and *servicio* (`137`, D.124/125), while leaving `s` (*o*, *fío*) open pending external attestation of the sign; D.118 opening `qBoundary` framing marks (`3.02:2,4`, matching D.117); D.143 *importante* (`1603`), *apruebo* (`tun = ru`), *9* (`9^loop`), and *dificultad* (`bro`, D.111/112), with `37'` glossed as hole `[?Alemania]`; and D.145 *al Conde* (`4_`, D.134/135 & D.124/125), *socorra* (`135+`), and two `qBoundary` separators (`41.06:14`, `42.02:15`). All six letters pass `decode_1634.py` / `replay.check_new()` with zero drift, totalling 620 of 657 sure cipher words (94.4%).

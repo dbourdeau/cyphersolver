@@ -1,0 +1,3 @@
+# 15 January 1911, no. 7, XI/481.5/61, part 3, PDF pp. 158 and 160
+
+I have noted your message of last night. The Ministry is already ordering you to employ García Peña. Put under his orders the whole of the Fourteenth and, reinforcing it with at least another three hundred infantry of that garrison, let him go to El Rosario to restore communication with Navarro and agree with him how to act against the enemy. On no account allow Navarro to be cut off. For the rest, you are left entirely free to proceed, on condition that you nowhere place detachments of fewer than one hundred men nor risk artillery with fewer than three hundred.

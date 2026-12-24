@@ -66,7 +66,7 @@ Fetched one at a time by a declared program (`private-research-fetch/1.0`). The 
 - Group `aps` in report I (Bild 4), between *so* and *groß*, is not in the table; probably a null, not proved - blocker: open-codes
 - `gh` and `anw` in report I are corrected on the sheet; read by sense and by the gloss - blocker: illegible
 - The supplement of the table (Bild 22-25) is copied once, from the smaller images, and untested - blocker: not-attempted
-- Other bundles where the table may serve (A 16 a Bü 405, 707, 710, 711, 713, 715, 716) were not opened - blocker: not-attempted
+- Other bundles where the table may serve (A 16 a Bü 405, 711, 715, 716) were not opened - blocker: not-attempted. Bü 707 (April and May 1801): three pieces read with this table, see `targets/normann1801ligny`. Bü 713: one passage of 22 July 1801 read with this table, see `targets/seckendorf1801`. Bü 710 (from 28 Oct 1801) uses another table, see `targets/normann1801ligny`
 
 ## Escalation
 

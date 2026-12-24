@@ -1,10 +1,10 @@
 # Le Figaro, L. C. 15
 
-Status: no write-up (read in part from existing decipherment; 34/80 words exact in replay, 310/315 units)
+Status: no write-up (read in part from existing decipherment; 41/108 words exact in replay, 390/396 units; 5568, 5574 and 5577 decoded, not read)
 
 The two September 1879 messages repeat BIEN T’ADORE. The spacing is editorial. This is the earlier system, separate from the second key in issue #2039. The edited reading follows Daniel Navarro Leiva for 5370. The literal table follows Reinhard.
 
-9 notices, 34 of 80 cipher words exact in the replay (310/315 units). Each bracketed word counts as a hole, except the `M.B.` signature initials, which the replay counts as read (9 words; 25/80 if they are counted as holes). The short-text rule is applied to each notice separately. It allows up to two holes.
+12 notices, 41 of 108 cipher words exact in the replay (390/396 units). Each bracketed word counts as a hole, except the `M.B.` signature initials of the nine earlier notices, which the replay counts as read (9 words; in those nine, 25/80 if they are counted as holes). In 5568, 5574 and 5577 the initials are bracketed. The short-text rule is applied to each notice separately. It allows up to two holes.
 
 Read continuous letters and digits under Reinhard’s first LC15 table. Both 0 and o can represent S. Both 5 and y give M here.
 
@@ -81,4 +81,6 @@ cb164054933c7e3d1bac1edca702669184084158e85345e35df645d7e51df65f  18800919-LC15.
   - `96709my` (5865 w14) - read: `[tristement]`; checked: image, decode (abbreviated `tristem`)
 - Remaining gaps:
   - `5865 w13 (dgm0 = unes)` — unclear referent after *baise* (blocker: open-codes)
-- **L. C. 15 notices still outside this folder**: #5568, #5574, #5577, and 15 Oct / 21 Oct 1879.
+- **Signs `i` and `l` (`5568`, `5574`, `5577`).** Sign `i` occurs six times: three in 5568 (`5io`, `9iu`, `gi5`), two in 5574 (`5io`, `9iu`) and one in 5577 (`4i`); sign `l` once, in 5577 (`pl9`). Reinhard's strings give `i = g` and `l = h`. We depart from that and leave both open in `key.tsv`: `g` gives *mgs*, *tgj*, *ngm*, *fg*, and `h` gives *dht*, which are not French, while `i = o` would give *mos* (mois), *toj* (toujours), *nom* and *fo*. `i = o` is a proposal from the sense only. The three `print.txt` strings, with `i` in these places, agree with Müller's crops (review of PR #3558).
+- **`5577`.** *long* before *semaine* is not French as it stands, so it is taken as a shortened *longue* and counted as a hole, and the guess *dit* for `pl9` is withdrawn (after Brice Dudout's review of PR #3558). Exact words 0 of 9 (before: 1 of 9). The replay tool now sets one letter of *Encore* against `p`, which is why it gives 390 exact units and not 391.
+- **L. C. 15 notices still outside this folder**: 15 Oct / 21 Oct 1879. #5568, #5574 and #5577 were added in #3558 (decoded, not read: most words are bracketed expansions of two- to four-letter abbreviations; signs i and l left open).

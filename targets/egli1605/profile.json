@@ -105,6 +105,12 @@
    "kind": "verification",
    "what": "Maintainers' review: the two lines compared with the ORKA scan; the 24 kept letters agree.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Tarruck Wheeler (issue #3550): separate reading of 23 December, the same three words; Egli's clear notes on ff. 117v and 134v say the same (as reported, pages not opened by the maintainers).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -123,7 +129,8 @@
    "key recovered"
   ],
   "verification": [
-   "historical consistency"
+   "historical consistency",
+   "independent verification"
   ],
   "provenance": "contributed",
   "key_file": "key.tsv",
@@ -144,6 +151,12 @@
     "role": "new cipher",
     "note": "Catalogue entry 11864.",
     "date": "2026-12-21"
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "verification",
+    "note": "Separate reading with the same result, and Egli's clear notes on ff. 117v and 134v, with Claude Opus 5.6 (issue #3550)",
+    "date": "2026-12-24"
    }
   ],
   "gaps": [],

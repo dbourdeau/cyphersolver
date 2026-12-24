@@ -377,6 +377,12 @@
       ],
       "what": "Maintainer review (round 31): every sure word of both ledgers rebuilt by script from the D/P values (87 of 87, 69 of 69); PARES images 12876939/22 and 12742545/13 downloaded and compared by eye with the transcriptions: agree. The contributor's replay not run.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "verification",
+      "what": "Added 4 D.48/D.50 attestations for SL=z/c in 4745/key.json; upgraded fur=du (D.7/D.8 Dunquerque) and 17=o (D.48/D.49 alojado) to Grade D in 4394/key.json (+5 sure: duda, duque, duplicado, o x2; 463/528 codex, 473/528 reconciled via decode_1634.py / replay.check_new); restored 9 literal key_K6A.tsv words (+6 slots) in D.213 reading_marked.md (1,066/1,178). Five-letter total: 1,815 of 2,044 sure (88.8%).",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -388,9 +394,9 @@
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.884,
+    "fraction_read": 0.888,
     "fraction_read_method": "measured",
-    "fraction_read_source": "Five letters, sure words only. D.213: 1,057 of 1,172 cipher words sure (90.2%), measured on the repository files of this folder (reading.md, with key_K6A.tsv and key_K6A_additions_EM.tsv; probable words are holes under the 19 Nov 2026 rule); earlier figures and the v2_score difference in NOTES.md. D.214 (round 29): 130 read of 160 total cipher words (0.813), vandergalien/4745/words.tsv. D.60 (round 29): 458 read of 528 (0.867), the contributor's lower provider count (vandergalien/4394/comparison/codex/count.json); 468 of 528 on the reconciled ledger vandergalien/4394/words.tsv. D.104 (round 31): 87 read of 100 total cipher words (0.870), vandergalien/5483/words.tsv (84 on the blind transcription). D.6 (round 31): 69 read of 78 (0.885), vandergalien/5482/words.tsv (68 without K = l). Five letters together 1,801 of 2,038 = 0.884.",
+    "fraction_read_source": "Five letters, sure words only (updated 24 Dec 2026). D.213: 1,066 of 1,178 cipher words sure (90.5%, reading_marked.md, +9 sure/+6 slots from literal key_K6A.tsv readings). D.214 (round 29): 130 read of 160 total cipher words (0.813), vandergalien/4745/words.tsv. D.60 (round 29, updated): 463 read of 528 (0.877), the contributor's lower provider count (vandergalien/4394/comparison/codex/count.json); 473 of 528 on the reconciled ledger vandergalien/4394/words.tsv (+5 sure from Grade D fur=du and 17=o). D.104 (round 31): 87 read of 100 total cipher words (0.870), vandergalien/5483/words.tsv. D.6 (round 31): 69 read of 78 (0.885), vandergalien/5482/words.tsv. Five letters together 1,815 of 2,044 = 0.888.",
     "first_break": true,
     "verification": [
       "matched control",
@@ -466,7 +472,7 @@
           "date": "2026-11-18",
           "note": "reading.md read as sentences after the corrections: the five chancery paragraphs still parse; the marks now cover every word the key files do not give (94 marked words: reader's choices, values not attested in the pairs, restored and unresolved groups; and 21 probable words). Changes of sense: \"cuando el ejército francés\" (tel = quando), \"de [ninguna] manera\" x3 (the underlined L, as in \"sin L contemplación\"), \"conforme a la cual\" and \"en lo cual\" (dol), \"de {cualquier} contravención\" (dul), \"lo que se os dize\" (fir), \"la [ciudad] y castillo de Casal\"."
         },
-        "read_share": 0.902
+        "read_share": 0.905
       },
       {
         "doc": "santa-cruz-c50-d167",
@@ -506,7 +512,7 @@
         "translation": "vandergalien/4394/translation_en.md",
         "language": "es",
         "state": "read in part",
-        "read_share": 0.867,
+        "read_share": 0.877,
         "summary": "The King explains to the Infanta Isabel Clara Eugenia that his despatch of 7 April on raising troops in Alsace was too short: he has provided [600] thousand [?ducats] for a diversion against France, [200] thousand each in Flanders, [?Milan] and Germany, to be used as she decides with Gonzalo de Córdoba, Santa Cruz and Aytona, for Monsieur, Lorraine or Pappenheim, or against Holland or the Swede. Words in brackets are holes of the reading.",
         "reading_review": {
           "grade": "A",

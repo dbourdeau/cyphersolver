@@ -20,7 +20,7 @@
         "source": "No parallel clear text established for this witness."
       },
       "length": {
-        "tokens": 1381,
+        "tokens": 1382,
         "unit": "code groups",
         "measured": true,
         "file": "letters/17020421/transcription.tsv"
@@ -94,16 +94,7 @@
       "what": "The unchanged key gave 148 strict words on the fit pages and 92 on reserved 7R–8L. The planted recovery scored 843/844 letters. Zero of 1,000 fixed-key shuffles matched either segment. The independent sample agreed on 101/114 groups before adjudication.",
       "result": "worked"
     },
-    {
-      "date": "2026-12-11",
-      "kind": "verification",
-      "technique": [
-        "statistical test",
-        "language-model scoring"
-      ],
-      "what": "Statistical validation (docs/_validate.py): 511 tokens, 54 types, pt-modern order 4: reading -2.296 per letter; random keys -6.105 (z 8.6); key annealed onto shuffled ciphertext best -2.961 (mean -3.046, z 12.5); annealer on the real text -2.435. Verdict: pass.",
-      "result": "worked"
-    },
+    {"date": "2026-12-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 513 tokens, 54 types, pt-modern order 4: reading -2.292 per letter; random keys -6.103 (z 8.6); key annealed onto shuffled ciphertext best -2.993 (mean -3.083, z 9.9); annealer on the real text -2.51. Verdict: pass.", "result": "worked"},
     {
       "date": "2026-12-11",
       "kind": "literature search",
@@ -127,45 +118,16 @@
     }
   ],
   "outcome": {
-    "validation": {
-      "date": "2026-12-11",
-      "model": "pt-modern",
-      "file": "validation.tsv",
-      "tokens": 511,
-      "types": 54,
-      "tokens_per_type": 9.46,
-      "score": -2.296,
-      "nulls": {
-        "random keys": {
-          "n": 200,
-          "mean": -6.105,
-          "sd": 0.444,
-          "max": -4.966,
-          "z": 8.6,
-          "p": 0.005
-        },
-        "shuffled refit": {
-          "n": 6,
-          "mean": -3.046,
-          "sd": 0.06,
-          "max": -2.961,
-          "z": 12.5,
-          "p": 0.1429
-        }
-      },
-      "power": -2.435,
-      "verdict": "pass",
-      "notes": "claimed per-occurrence score -2.296; polyphony 0.0; 22 unread tokens left out; annealer on the real text from random keys reached -2.435"
-    },
+    "validation": {"date": "2026-12-24", "model": "pt-modern", "file": "validation.tsv", "tokens": 513, "types": 54, "tokens_per_type": 9.5, "score": -2.292, "nulls": {"random keys": {"n": 200, "mean": -6.103, "sd": 0.444, "max": -5.012, "z": 8.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.083, "sd": 0.08, "max": -2.993, "z": 9.9, "p": 0.1429}}, "power": -2.51, "verdict": "pass", "notes": "claimed per-occurrence score -2.292; polyphony 0.0; 21 unread tokens left out; annealer on the real text from random keys reached -2.51"},
     "provenance": "contributed",
     "key": "partial",
     "method": "key recovered from ciphertext-only",
     "method_basis": "The alphabet was fitted on PDF 6L–7L with a Portuguese letter model. Two fits agreed. A null-capable fit deleted necessary letters and was discarded.",
     "key_evidence": "The unchanged key gave 148 strict words on the fit pages and 92 on reserved 7R–8L. The planted recovery scored 843/844 letters. Zero of 1,000 fixed-key shuffles matched either segment. The independent sample agreed on 101/114 groups before adjudication.",
-    "fraction_read": 0.777,
+    "fraction_read": 0.801,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Whole letters, unit words: strict words over all word slots, 240 of 309 = 0.777. letters/*/words.tsv divides every cipher group of each letter into word slots (positions in audit-transcription.tsv where present, otherwise transcription.tsv); a slot is read only when its signs, under the table frozen before the test (the local June key for 21 June 1698), spell an accepted historical form. Counted by read_share() in targets/foyos1697/edition.py, which replay.py runs and checks against this field. Per letter: 17020421 240/309. Holes by cause: 16 sign without a value, 42 spelling, 11 doubtful sign. A lower bound: words that read only with values settled after the test are holes. Clear writing is excluded.",
+    "fraction_read_source": "Whole letters, unit words: strict words over all word slots, 250 of 312 = 0.801. letters/*/words.tsv divides every cipher group of each letter into word slots (positions in audit-transcription.tsv where present, otherwise transcription.tsv); a slot is read only when its signs, under the table frozen before the test, spell an accepted historical form. Counted by read_share() in targets/foyos1697/edition.py, which replay.py runs and checks against this field. Per letter: 17020421 250/312. Holes by cause: 16 sign without a value, 35 spelling, 11 doubtful sign. A lower bound: words that read only with values settled after the test are holes. Clear writing is excluded.",
     "gaps": [
       {
         "item": "Code groups without a value: 16 word slots (higher whole-word codes such as 120 and 126)",
@@ -178,7 +140,7 @@
         "detail": "checked against the scan, the decode and the independent sample; the public PDF is the only image."
       },
       {
-        "item": "Spelling outside the accepted list under the frozen key: 42 word slots",
+        "item": "Spelling outside the accepted list under the frozen key: 35 word slots",
         "blocker": "no-key-material",
         "detail": "the values were retried at every occurrence; a clear copy or a sibling letter in the same table (BNP COD. 8580, COD. 6687//3) would settle them, and neither is online."
       }
@@ -187,11 +149,7 @@
       "transcription",
       "key recovered"
     ],
-    "verification": [
-      "matched control",
-      "historical consistency",
-      "statistical test"
-    ],
+    "verification": ["matched control", "historical consistency", "statistical test"],
     "credits": [
       {
         "who": "vandergalien",

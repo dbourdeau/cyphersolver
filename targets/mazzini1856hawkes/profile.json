@@ -1,0 +1,182 @@
+{
+ "schema_version": 1,
+ "target": "mazzini1856hawkes",
+ "title": "Giuseppe Mazzini to Emilie A. Hawkes, London, Genoa, 29 June 1856 (not catalogued): the key is the letter itself; a postal address in Turin",
+ "documents": [
+  {
+   "id": "hawkes1856",
+   "read": "read",
+   "shelfmark": "Mazzini, Scritti, Ed. Naz. LVI, letter MMMMCCCCXCV, pp. 284-288 (autograph: Museo del Risorgimento, Rome)",
+   "date": "[Genoa], 29 June [1856]",
+   "year": 1856,
+   "country": "Italy",
+   "route": "Giuseppe Mazzini (Genoa) to Emilie A. Hawkes, London",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 47,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/scrittieditiedin56mazz",
+    "notes": "Transcribed from the page images by warrofua with Claude (issue #3600); compared with the page images (n302-n304) in the review: no difference."
+   },
+   "places": {
+    "from": "Genoa",
+    "to": "London"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Mazzini's verse-index cipher: a Roman numeral picks a line of a text, each Arabic number a letter of that line (letters only, counted from 1); the line holds until the next numeral. Key: the letter's own clear text.",
+  "symbol_kind": "digits",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "kept",
+  "distinct_symbols": 40
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "The edition prints the numbers without a reading (PRIOR_ART.md)."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "warrofua directed Claude and submitted the solution. The review for the maintainers was done by an AI agent.",
+  "tools": [
+   "Python (replay.py, control.py)"
+  ],
+  "models": [
+   "Anthropic Claude (contributor; model version not stated)",
+   "Anthropic Claude Opus 5.6 (review, this folder)"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis"
+   ],
+   "what": "warrofua, with Claude, tested possible line starts of the letter's own text (issue #3600, 24 Dec 2026). One start of line IX gave \"tailleur\" and \"turi\", one start of line II gave \"rue\" and \"neu\", and the other lines followed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Review: 47 numbers compared with the page images, no difference; decoded again with a separate script.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "7 of 7 checkable words with the real key; 2,000 shuffles of the letters inside each key line give at most 1.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-24",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 47,
+   "verdict": "not applicable",
+   "notes": "Short text; control.py is the test"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The key text is the clear text of the same letter. warrofua found the line starts by testing where each line must begin for its numbers to give words; no other source was used for the key.",
+  "key_evidence": "Nine line starts give 47 letters and seven words (principiano, marchand, tailleur, rue, neuve, turin, minolli); every start is at the beginning of a word and the starts are in order. Mazzini himself describes such a key: to Piero Cironi, 8 Aug 1856, 'con base le linee della lettera stessa' (vol. LVII p. 4, cited by warrofua, not checked here).",
+  "verification": [
+   "matched control",
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "date": "2026-12-24",
+    "note": "warrofua, with Claude: key, transcription, reading and translation (issue #3600; CC BY 4.0).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3600"
+   }
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "7 of 7 cipher words read with nothing supplied; 0 with a marked letter. Mazzini's own abbreviations count as read.",
+  "gaps": [
+   {
+    "item": "line breaks of the autograph",
+    "blocker": "needs-physical-access",
+    "detail": "The breaks are inferred from the cipher. The autograph in the Museo del Risorgimento, Rome, would show them, and where lines VI and VIII begin."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "hawkes1856",
+    "label": "MMMMCCCCXCV to Emilie A. Hawkes, London, [Genoa], 29 June [1856]",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "en",
+    "state": "read",
+    "cipher_words": 7,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "From hiding in Genoa, Mazzini gives Emilie Hawkes a safe postal address: Principiano, tailor, rue Neuve, Turin, with an inner envelope for O. Minolli.",
+    "note": "0 marked letter(s) in 7 cipher words.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3600 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "A French postal address inside an English sentence: Mr Principiano, marchand tailleur, rue Neuve, Turin; inner envelope to O. Minolli. 7 of 7 words, nothing supplied."
+    }
+   }
+  ]
+ }
+}

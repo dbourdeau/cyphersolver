@@ -2,9 +2,9 @@
 
 Status: in progress (24 Dec 2026). D.156 (catalogue 5440) is read in part and D.164 (5444) is read, from Brice
 Dudout's two blind passes (PR #1689), rewritten in the `key1635/` labels and decoded with the sheet, and from a blind
-re-reading of all their cipher lines on the images (24 Dec 2026, `review/blind-2412/`): 558 read of 600 total cipher
-words (93.0%; 548 before) and 474 read of 495 (95.8%; 455 of 496 before). The counted letters stand at 3363/3505 words
-(95.9%). D.179 is checked on the images on all seven pages by Craig Vander Galien (PR #1669): 1476
+re-reading of all their cipher lines on the images (24 Dec 2026, `review/blind-2412/`): 560 read of 600 total cipher
+words (93.3%; 548 before) and 474 read of 495 (95.8%; 455 of 496 before). The counted letters stand at 3365/3505 words
+(96.0%). D.179 is checked on the images on all seven pages by Craig Vander Galien (PR #1669): 1476
 read of 1532 total cipher words (96.3%), and a contemporary clear copy of it, D.181, exists. The target is not
 finished: D.156 is under the read bar, D.212 is not seen, and the further letters of the same cipher that Brice Dudout's notes name
 (D.202, D.205, D.208, D.213, two with clear copies) are not in this folder. See Remaining gaps.
@@ -276,7 +276,7 @@ The rule was written and hashed before the strips were cut. The key is unchanged
 
 - Control, signs not in question (hole words, g/q, hook + vowel and pass disagreements left out): D.156 1119 signs,
   A 99.8%, B 95.4%; D.164 1101 signs, A 99.6%, B 97.6%. Bar 95%.
-- **D.156: 548 to 558 read of 600** (12 gained, 2 lost); by page 177/190, 160/171, 153/167, 68/72. Under 95% (570).
+- **D.156: 548 to 560 read of 600** (12 gained, 0 lost; `y_` = `Yunder` *imbierno* twice restored from period key sheet C.53 D.1 fol. 90); by page 177/190, 161/171, 154/167, 68/72. Under 95% (570).
 - **D.164: 455 of 496 to 474 of 495** (19 gained, none lost); by page 34/39, 109/112, 100/105, 102/106, 94/97, 35/36.
 - Without the names of persons: D.156 547 to 556 of 595; D.164 447 of 488 to 466 of 487.
 - 23 signs written `g` by the D.156 passes are the sheet's q_i (i) in both copies; the hook with an inscribed e (Ze, be)
@@ -295,7 +295,7 @@ The rule was written and hashed before the strips were cut. The key is unchanged
 - D.170: *prevenir*, *salen*, *guarnicion*, *las*, *juzgar* - blocker: open-codes; ambiguous glyphs (n/m, ç/z).
 - D.215: *ofrece*, written `y 12 49 29` = oprece - blocker: open-codes; a slip in the cipher, not repaired.
 - D.201 (catalogue 5447): the names Uitenholts and Mucc (Musch), *provincias*, *etc*, *despidió*, *todo* - blocker: open-codes; names spelled as written, not identified in the cipher; damaged or clipped groups.
-- D.156 (catalogue 5440): 42 holes of 600 words; D.164 (5444): 21 of 495 (`d156_d164/`) - blocker: open-codes / workable; at least twelve D.156 words and six D.164 words hang on one sign that the two blind copies read differently (listed at the end of each reading); the others are labels without a sheet value, clerk's spellings and the underlined small y (imbierno, twice).
+- D.156 (catalogue 5440): 40 holes of 600 words; D.164 (5444): 21 of 495 (`d156_d164/`) - blocker: open-codes / workable; at least twelve D.156 words and six D.164 words hang on one sign that the two blind copies read differently (listed at the end of each reading); the others are labels without a sheet value and clerk's spellings.
 - D.212 (lead 4409): not seen - blocker: workable.
 - D.202 (clear copy D.203), D.205, D.208 (clear copy D.209), D.213: letters of the same cipher in Brice Dudout's working files (PREREG-C14, PR #1669 comment), not filed here - blocker: workable; ask for the transcriptions.
 

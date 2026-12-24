@@ -39,14 +39,14 @@
       "shelfmark": "Last leaf of Logopandecteision (London, 1653), in some copies only (NLS H.32.a.39); reprinted Maitland Club Works (1834) p. 417",
       "year": 1653,
       "country": "Scotland",
-      "language": "unknown",
+      "language": "English",
       "pages": 1,
       "cleartext_in_document": "separate passages",
       "plaintext": {
         "location": [
           "unrelated source"
         ],
-        "source": "Claimed Proquiritation reading (Aug 2026 claim); does not reproduce here",
+        "source": "Vals AI, 31 Aug 2026; reproduced on the 1834 Works text",
         "partial": false
       },
       "length": {
@@ -61,7 +61,7 @@
         "image_quality": "fair",
         "notes": "Year is the earliest printing that carries it; composition date unknown. Position 56 is 38 in the 1653 print and in 1834; Schmeh's 33 is a misreading (ct.py corrected 14 Oct 2026, sum 1078)."
       },
-      "read": "not read"
+      "read": "read"
     }
   ],
   "system": {
@@ -259,7 +259,7 @@
       "transcription",
       "key extended or corrected"
     ],
-    "class": "read in part",
+    "class": "read",
     "gaps": [
       {
         "item": "octastich position 149 (position 158 resolved 20 Oct 2026)",
@@ -272,19 +272,19 @@
         "detail": "numbers confirmed on the 1983 photographs; writer's or compositor's slips, letter fixed by context only"
       },
       {
-        "item": "distich, 64 numbers",
-        "blocker": "no-key-material",
-        "detail": "claimed Proquiritation rule gives 34/64, chance; page-index variants on The Jewel and Logopandecteision at chance; key text not identified; verse, Parva peto couplet and octastich texts as word/letter-index keys also at noise (5 Oct 2026)"
+        "item": "distich line 1 position 19, line 2 positions 15 and 17",
+        "blocker": "needs-physical-access",
+        "detail": "One word off in the automatic count of the 1834 text. Two are explained by a hyphenated compound counted as two words (church-man, parol-breaking); line 2 position 17 is not explained. The Proquiritation pages of the 1653 copy with the distich leaf (NLS H.32.a.39) were not seen."
       }
     ],
-    "fraction_read": 0.785,
+    "fraction_read": 0.96,
     "verification": [
       "matched control",
       "historical consistency"
     ],
-    "notes": "Octastich read (0.961 measured as sense): line 5 re-read 5 Oct 2026 as 'And [?] overthrow his usurp'd authoritie'; 11 positions are slips or TCP gaps. Distich (64 numbers) unread, so the target stays read in part.",
+    "notes": "Octastich read (0.961 measured as sense): line 5 re-read 5 Oct 2026 as 'And [?] overthrow his usurp'd authoritie'; 11 positions are slips or TCP gaps. Distich read from the decipherment Vals AI published, reproduced on the 1834 text (61 of 64 letters).",
     "fraction_read_method": "measured",
-    "fraction_read_source": "measure_sense.py / measure_sense.txt: octastich 274 of 285 positions read as sense (233 exact, 41 within 2 words of the first occurrence); distich 64 unread; 274/349; 0.785 is pooled over the two cryptograms, which are different constructions: per part, octastich 0.961, distich 0 (outcome.parts)",
+    "fraction_read_source": "measure_sense.py / measure_sense.txt: octastich 274 of 285 positions read as sense (233 exact, 41 within 2 words of the first occurrence); distich 61 of 64 letters (distich_two_texts.txt); (274+61)/349 = 0.960, pooled over the two cryptograms, which are different constructions: per part, octastich 0.961, distich 0.953 (outcome.parts)",
     "key": "partial",
     "credits": [
       {
@@ -322,16 +322,16 @@
         "basis": "274 of 285 positions read as sense (0.961, measured, measure_sense.txt); rule published by Vals AI (31 Aug 2026) and verified here from the text and the numbers alone (238/284 first-occurrence hits against 0.43 for shuffled and random-page controls); 11 positions are slips or, for position 158, a TCP gap resolved on 20 Oct 2026 (275/285 = 0.965 if counted)"
       },
       {
-        "label": "distich: construction unknown",
+        "label": "distich: number i of each line -> word n of Proquiritation i, first letter, in the text of the 1834 Works",
         "records": "the Cyphral Distich, Logopandecteision (1653) last leaf / Works 1834 p. 417 (64 numbers)",
-        "method": "not solved",
-        "extent": "none",
-        "basis": "0 of 64 read; the claimed Proquiritation rule gives 34/64, chance, and no English; page-index variants on The Jewel and Logopandecteision at chance; the verse, the Parva peto couplet and the octastich texts as index keys at noise; key text not identified"
+        "method": "read from existing decipherment",
+        "extent": "complete",
+        "basis": "Vals AI's rule and plaintext (31 Aug 2026) reproduce on the 1834 Works text: 61 of 64 letters with no hand correction (0.953); 10,000 shuffles of the paragraphs give at most 17 (mean 5.6). On the 1653 EEBO-TCP text, a different version, the rule gives 6 of 64."
       }
     ],
     "texts": [
-      {"doc": "octastich", "label": "The Cyphral Octastich, The Jewel (London, 1652), last leaf", "transcription": "texts/octastich_transcription.txt", "decryption": ["texts/octastich_decryption.md", "decode_1983_full.tsv", "reading_octastich.txt"], "summary": "A royalist prayer for Charles II in ottava rima ('Great Lord, mantaine that regal familie / Whereof King Charls the second is the head'), written in London in March 1652 by Urquhart, a prisoner of Worcester, and hidden as a book cipher on The Jewel itself.", "language": "en", "read_share": 1.0},
-      {"doc": "distich", "label": "The Cyphral Distich, Logopandecteision (1653), last leaf", "transcription": "texts/distich_transcription.txt", "decryption": "texts/distich_decryption.md", "summary": "64 numbers in two lines; not deciphered. The published Proquiritation reading does not reproduce here.", "language": "en", "state": "decoded, not read", "note": "Not deciphered; no text of it exists (re-read b36, 23 Oct 2026): no contemporary or modern decipherment (the August 2026 Proquiritation claim does not reproduce, 34/64 first-occurrence hits, chance); the 1653 leaf (NLS H.32.a.39, Scheers 2021) and the 1834 Works p. 417 carry only the numbers, the six-line verse and the Parva peto couplet. Tried and at chance: word-index on the Proquiritations, page-index variants on The Jewel and Logopandecteision, Scheers's variants, the verse texts as word/letter keys (5 and 20 Oct), and in b36 the n-th letter of the k-th Proquiritation (with/without signatures, offsets 0/1, line 2 forwards or reversed; best -6.99/char against shuffled controls up to -6.22; research/reading_audit/b36_distich.py). Blocker: no-key-material (construction and key text unknown)."}
+      {"doc": "octastich", "label": "The Cyphral Octastich, The Jewel (London, 1652), last leaf", "transcription": "texts/octastich_transcription.txt", "decryption": ["texts/octastich_decryption.md", "decode_1983_full.tsv", "reading_octastich.txt"], "summary": "A royalist prayer for Charles II in ottava rima ('Great Lord, mantaine that regal familie / Whereof King Charls the second is the head'), written in London in March 1652 by Urquhart, a prisoner of Worcester, and hidden as a book cipher on The Jewel itself.", "language": "en", "read_share": 1.0, "reading_review": {"grade": "A", "by": "PR review of #3604 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "Eight rhyming lines of English and Amen, so be it. One letter of line 5 is open and marked."}},
+      {"doc": "distich", "label": "The Cyphral Distich, Logopandecteision (1653), last leaf", "transcription": "texts/distich_transcription.txt", "decryption": "texts/distich_decryption.md", "summary": "A rhyming royalist couplet: 'O God uphold King Charls the second and / Make him the supreme ruler of this land.' Published by Vals AI on 31 August 2026.", "language": "en", "state": "read", "cipher_words": 16, "holes": 2, "read_share": 0.875, "floor_used": true, "reading_review": {"grade": "A", "by": "PR review of #3604 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "Two rhyming lines of plain English that fit the author and the date. The rule was rerun on the archive.org text of the 1834 Works: 61 of 64 letters."}, "note": "Read by the short-text floor (16 words, 2 holes: Char[l]s and supr[e]m[e], where the automatic count is one word off). Rule and plaintext are Vals AI's; reproduced on the 1834 text (distich_two_texts.py)."}
     ],
     "key_file": "decode_1983_full.tsv"
   }

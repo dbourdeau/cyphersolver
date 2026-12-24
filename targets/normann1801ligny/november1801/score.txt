@@ -1,0 +1,33 @@
+== 1. Reading test, key of commit 9307f2ae, each dispatch apart (frozen/read_test.py; threshold: above all 2000 controls and z >= 4)
+Nr3-chiffre.txt: numbers 318, in key 289 (91%), letter triples 164, score -2.213
+  all values shuffled: mean -4.627 sd 0.593 best -3.094 z 4.1
+  letters shuffled, nulls kept: mean -4.652 sd 0.443 best -3.581 z 5.5
+  PASS
+Nr4-chiffre.txt: numbers 513, in key 430 (84%), letter triples 147, score -2.288
+  all values shuffled: mean -4.562 sd 0.762 best -3.114 z 3.0
+  letters shuffled, nulls kept: mean -4.594 sd 0.592 best -3.040 z 3.9
+  FAIL
+Nr5-chiffre.txt: numbers 964, in key 840 (87%), letter triples 368, score -2.177
+  all values shuffled: mean -4.575 sd 0.654 best -3.303 z 3.7
+  letters shuffled, nulls kept: mean -4.634 sd 0.470 best -3.471 z 5.2
+  FAIL
+Nr11-chiffre.txt: numbers 682, in key 549 (80%), letter triples 147, score -2.294
+  all values shuffled: mean -4.562 sd 0.529 best -3.304 z 4.3
+  letters shuffled, nulls kept: mean -4.558 sd 0.489 best -3.240 z 4.6
+  PASS
+
+== 2. Segments
+4 runs covered by the clear 18 used 17 left out [6] numbers left out 1 used 149
+5 runs covered by the clear 47 used 35 left out [11, 12, 15, 16, 20, 21, 24, 29, 30, 31, 32, 46] numbers left out 27 used 265
+11 runs covered by the clear 90 used 69 left out [0, 1, 2, 3, 6, 8, 22, 29, 34, 39, 40, 41, 42, 45, 64, 66, 67, 72, 73, 77, 86] numbers left out 71 used 611
+
+== 3. Key against the clears copied blind (frozen/measure2.py)
+A. key of No 1 unchanged
+Nr 4: numbers 149, in key 132; 101/113 = 0.894; best control 0.416, mean 0.264; letters of the clear covered 101/134 = 0.754; PASS
+Nr 5: numbers 265, in key 230; 191/204 = 0.936; best control 0.368, mean 0.259; letters of the clear covered 191/242 = 0.789; PASS
+Nr 11: numbers 611, in key 490; 317/340 = 0.932; best control 0.332, mean 0.239; letters of the clear covered 317/389 = 0.815; PASS
+Nr 4+5+11: numbers 1025, in key 852; 609/657 = 0.927; best control 0.333, mean 0.250; letters of the clear covered 609/765 = 0.796; PASS
+B. new values from first halves: 37 {'92': 'b', '165': 'u', '38': 'm', '9': 'w', '15': 'b', '56': 'i', '11': 'h', '67': 'f', '22': 'f', '28': 'h', '23': 'u', '42': 'g', '34': 'g', '198': '', '101': '', '58': 't', '193': '', '150': '', '90': '', '80': '', '25': '', '180': '', '44': '', '205': 'z', '74': '', '27': '', '60': '', '120': '', '52': 'k', '57': 'h', '118': '', '134': 'w', '104': '', '159': 'b', '145': '', '186': '', '48': ''}
+second halves, key of No 1: numbers 485, in key 401; 277/303 = 0.914; best control 0.350, mean 0.243; letters of the clear covered 277/355 = 0.780; PASS
+second halves, key + new values: numbers 485, in key 474; 314/343 = 0.915; best control 0.297, mean 0.223; letters of the clear covered 314/355 = 0.885; PASS
+occurrences of new values in second halves: 63 agree of 73; disagreements (segment, number, learned, seen): [('4.14', '34', 'g', 'v'), ('5.45', '15', 'b', ''), ('5.45', '9', 'w', 'v'), ('11.53', '150', '', 'l'), ('11.62', '57', 'h', ''), ('11.62', '104', '', 'h'), ('11.69', '60', '', 'k'), ('11.74', '11', 'h', 'e'), ('11.78', '150', '', 's'), ('11.81', '92', 'b', '')]

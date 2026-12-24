@@ -1,0 +1,204 @@
+{
+ "schema_version": 1,
+ "target": "morkov1803",
+ "title": "Count A. I. Morkov to Count S. R. Vorontsov, Paris, 11 November 1803 (Arkhiv Vorontsova 20, no. 80): the French over the figures is not their decipherment; not read",
+ "documents": [
+  {
+   "id": "kn20-80",
+   "read": "not read",
+   "shelfmark": "Arkhiv knyazya Vorontsova, kn. 20, no. 80, pp. 176-180",
+   "date": "30 October (11 November) 1803",
+   "year": 1803,
+   "country": "Russia",
+   "route": "Morkov, Paris -> S. R. Vorontsov, London (inferred)",
+   "places": {
+    "from": "Paris",
+    "to": "London"
+   },
+   "language": "unknown",
+   "pages": 5,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "French is printed over 621 of the groups; the tests show it is not carried by them."
+   },
+   "length": {
+    "tokens": 702,
+    "distinct": 576,
+    "unit": "code groups",
+    "measured": false,
+    "file": "copie1/copie1.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/arhivknjazjavorontsovakn20bumagigrafo65/page/n185/mode/1up",
+    "image_quality": "good",
+    "notes": "Copied twice, the second time blind: no difference."
+   }
+  },
+  {
+   "id": "kn18-60",
+   "read": "not read",
+   "shelfmark": "Arkhiv knyazya Vorontsova, kn. 18, no. 60, pp. 401-402",
+   "date": "summer 1805",
+   "year": 1805,
+   "country": "Russia",
+   "route": "D. P. Tatishchev -> S. R. Vorontsov, London",
+   "places": {
+    "from": "unknown",
+    "to": "London"
+   },
+   "language": "unknown",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "French is printed over 152 of the groups; same remark."
+   },
+   "length": {
+    "tokens": 224,
+    "distinct": 202,
+    "unit": "code groups",
+    "measured": false,
+    "file": "copie1/copie1.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/arhivknjazjavorontsovakn18bumagigrafo24/page/n414/mode/1up",
+    "image_quality": "good",
+    "notes": "Copied twice, the second time blind: no difference."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "undetermined"
+  ],
+  "summary": "Four-figure groups; whether they are filler or a code with a text of its own is not known.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2-4",
+   "separation": "dots"
+  },
+  "distinct_symbols": 735,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "The edition prints French over most rows; it is not a decipherment of the figures. The entry's transcription of the tail (research/hunt_2026-12-23/print_runs) was read before this work."
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout asked for the work. No person has checked the transcription or the tests.",
+  "tools": [
+   "Python scripts in protocole/"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6)",
+   "Claude Sonnet (second copy)"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "Both letters copied in full from the page images, twice, the second time blind: no difference.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "statistical test"
+   ],
+   "what": "The figures carry the French printed over them. Rows sharing a group share no French beyond chance (p = 0.24); all of 200 artificial codes are detected.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Table from pp. 176-178 tried on the French rows of pp. 179-180: 23 shuffles of 200 do as well. So it was not applied to the tail.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "hypothesis",
+   "technique": [
+    "repeat/pattern analysis",
+    "contextual inference"
+   ],
+   "what": "The French stood between the rows in invisible ink. Supported by the volumes and by the layout of the Tatishchev letter; originals not seen.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "none",
+  "method": "not solved",
+  "method_basis": "The printed French gives no values: tests T1 and T2, protocole/resultats.txt.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "none"
+  ],
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue 12211, with the tail, the companion letter and the first doubts about the table.",
+    "date": "2026-12-23"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "Both letters in full, and the tests. With Claude agents (Opus 5.6, Sonnet).",
+    "date": "2026-12-24"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "The 81 groups of the tail",
+    "blocker": "no-key-material",
+    "detail": "The French over the other rows gives no values."
+   },
+   {
+    "item": "Nature of the figures",
+    "blocker": "needs-physical-access",
+    "detail": "The originals would show whether the French is in another ink."
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked."
+ }
+}

@@ -1,6 +1,16 @@
 # sartine1775: Sartine to consul de La Vallée at Algiers, 26 June 1775 (catalogue 7111)
 
-Status: in progress. Read in part. The [20 December supplement](beling_2026-12-20/README.md) gives 1,689 of
+Status: in progress. Read in part. The [24 December supplement](supplement_2026-12-24/README.md) gives 1,735 of
+1,830 cipher words (94.8%), 95 holes, combining a consistent period-decipherment key
+(`313 = able`, `261 = gre`, `337 = a`, `431_// = mal`, `118 = verit`, `556_/ = sembl`, `665 = ger`, `305 = e` from
+1762 `139r.15-16` *représentée* with `447 = present`, `372 = pouvoir` / `372_// = pouvo`), the 1756 marginal
+decipherment `22PO/A/3` f. 132r (`349 = os`, *d'Ossun*; `450 = reponse`), high-confidence AI single-sign image
+checks (no human palaeographer; 11/11 controls right at high confidence) on `532 = dont` and six June places, and
+internally reviewed June readings checked directly on archive scans (including `54 = laisse`, `188 = paix`,
+`591 = ns`, `138 = premier`, `152_/ = desir`, `228 = ayant`, and remaining occurrences of `613`, `579_/`, `631`,
+`315`, `166_/`, `434`, *convenues*, *devroit*), while joining four split half-word fragments and marking
+`f.147r.2:11` (`des (?)`) doubtful. `menuisier`, `exactement`, `de[304]t`, `avisons cu (?)`, and `442 = jo`
+remain open. Andrew Beling's [20 December supplement](beling_2026-12-20/README.md) (PR #2907) gives 1,689 of
 1,842 cipher words, 153 holes. Its script checks the updated reading and key. The original replay,
 collation and all frozen test files remain with the earlier edition. The 1762 decipherment supports
 a change to 170. Two disputed digits have now been read independently. All earlier figures below
