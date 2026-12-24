@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "target": "kopp1921no176",
+  "title": "Georgy Chicherin to Viktor Kopp, Moscow to Berlin, 5 May 1921: SWET Radiogram Nr 176 (Moscow Nr 2098/s) from Mikhail Kobetsky to Comrade Thomas conveying the Comintern Small Bureau's decision to convene the Communist Youth International Congress alongside the Third Comintern Congress (CAW-WBH I.301.8.660/4 pp. 71-72, catalogue 9089)",
+  "documents": [
+    {
+      "id": "caw-660-4-p71-72",
+      "read": "read in part",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF pp. 71-72",
+      "date": "1921-05-05",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Moscow -> Berlin",
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
+      "language": "Russian",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "No contemporary decipherment or Polish Cipher Bureau worksheet accompanies PDF pp. 71-72 in I_301_8_660_4.pdf."
+      },
+      "length": {
+        "tokens": 104,
+        "distinct": 104,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704084659id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_4.pdf",
+        "image_quality": "good",
+        "notes": "Transcribed directly from archival renders of Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF pp. 71-72 (PDF pp. 71-72), preserving all 104 groups verbatim including opener 24864 and periodic 25-group counters."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "transposition",
+      "superencipherment"
+    ],
+    "summary": "Soviet NKID SWET 2-digit Russian letter and syllable substitution table (96 alphabetic/digraph values plus 90='.' and 84='\"', frozen SHA-256 7d0a1868... from targets/swet1921/key.tsv) superenciphered by 26-column SWET Order 011 permutation [4, 12, 19, 23, 25, 10, 0, 14, 21, 1, 15, 7, 18, 24, 3, 11, 8, 9, 22, 6, 17, 16, 2, 5, 13, 20] over 478 payload digits (239 pairs), framed with opener 24864, 25-group counters, 10 early indicator digits (digit 3 of body groups 1-10), 2 late indicator groups, and 2 terminal zero fill digit(s).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged (zero cells modified) together with 26-column SWET Order 011 permutation [4, 12, 19, 23, 25, 10, 0, 14, 21, 1, 15, 7, 18, 24, 3, 11, 8, 9, 22, 6, 17, 16, 2, 5, 13, 20]."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "where": "Checked all 115 dispatches in targets/swet1921/ (NOTES.md, profile.json, catalogue.tsv, wires.json, reserve.json), swet1921_latin, repository PRs/Issues, and DVP SSSR vol. IV; catalogue #9089 is absent from all prior solutions.",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 22 Dec 2026: transcribed 104 groups from I_301_8_660_4.pdf pp. 71-72, aligned 25-group counters and dual SWET decimal indicators, applied 26-column SWET Order 011 permutation [4, 12, 19, 23, 25, 10, 0, 14, 21, 1, 15, 7, 18, 24, 3, 11, 8, 9, 22, 6, 17, 16, 2, 5, 13, 20] with unchanged targets/swet1921/key.tsv, and executed three 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-22",
+    "last_date": "2026-12-22"
+  },
+  "solution": [
+    {
+      "date": "2026-12-22",
+      "kind": "transcription",
+      "what": "Transcribed all 104 handwritten 5-digit groups and clear Polish/German/French radio dockets from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF pp. 71-72 (PDF pp. 71-72).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "hypothesis",
+      "what": "Verified SWET 25-group counter intervals and dual decimal indicators identifying Order 011 (width 26) and 478 payload digits (239 pairs, terminal zero fill = 2).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "sibling key",
+      "what": "Deciphered 478 payload digits via 26-column SWET Order 011 permutation [4, 12, 19, 23, 25, 10, 0, 14, 21, 1, 15, 7, 18, 24, 3, 11, 8, 9, 22, 6, 17, 16, 2, 5, 13, 20] and Craig Vander Galien's unchanged targets/swet1921/key.tsv table, recovering 30/54 exact Russian words (55.56%) and 207/238 exact scored pairs (87.0%).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "control",
+      "what": "Three 5,000-trial random permutation controls on a strictly disjoint Russian Cyrillic corpus: 96-cell table permutation (z = 4.32, 0/5000 exceedances), 26-column transposition permutation (z = 5.79, 0/5000 exceedances), and 478-digit stream permutation (z = 5.76, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "not applicable",
+    "method": "read with known key",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged together with 26-column SWET Order 011 permutation [4, 12, 19, 23, 25, 10, 0, 14, 21, 1, 15, 7, 18, 24, 3, 11, 8, 9, 22, 6, 17, 16, 2, 5, 13, 20]; 30 of 54 cipher words are exact (55.56%, 207/238 scored pairs exact = 87.0%, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "sender or date identified"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-22",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check via prefix-free reversible Latin encoding (30/54 exact words = 55.6%, 207/238 exact pairs = 87.0%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 4.32 / 5.79 / 5.76, 0/5000 exceedances)."
+    },
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-14",
+        "note": "Frozen SWET Russian 2-digit substitution table (targets/swet1921/key.tsv, SHA-256 7d0a1868...) and SWET framing/indicator specification plus SWET Order 011 permutation"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF pp. 71-72 (PDF pp. 71-72)"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #9089"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-22",
+        "note": "Transcribed 104 groups from I_301_8_660_4.pdf pp. 71-72, aligned SWET counters and dual indicators, applied 26-column SWET Order 011 permutation [4, 12, 19, 23, 25, 10, 0, 14, 21, 1, 15, 7, 18, 24, 3, 11, 8, 9, 22, 6, 17, 16, 2, 5, 13, 20] with frozen swet1921/key.tsv, established the Russian reading and historical context, and built reversible-Latin replay and 5,000-trial controls (with AI assistance (Gemini))"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "24 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet",
+        "blocker": "illegible",
+        "detail": "Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 71-72 with no parallel NARA M316 or Moscow outgoing copy staged"
+      }
+    ],
+    "fraction_read": 0.566,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 26-column Order 011: 30 of 54 cipher words exact (55.56%), 24 marked/unread, 0 unmarked (207/238 scored pairs exact = 87.0%).",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "texts": [
+      {
+        "doc": "caw-660-4-p71-72",
+        "label": "Georgy Chicherin to Viktor Kopp, Moscow to Berlin, 5 May 1921: SWET Radiogram Nr 176 (Moscow Nr 2098/s) from Mikhail Kobetsky to Comrade Thomas conveying the Comintern Small Bureau's decision to convene the Communist Youth International Congress alongside the Third Comintern Congress (CAW-WBH I.301.8.660/4 pp. 71-72, catalogue 9089)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "ru",
+        "state": "read in part",
+        "read_share": 0.566038,
+        "cipher_words": 53,
+        "holes": 23,
+        "summary": "Relayed via Georgy Chicherin and Viktor Kopp (Nr 176 / 2098-s), Mikhail Kobetsky instructs Comrade Thomas (Jacob Reich) in Berlin to inform the Berlin-based Executive Committee of the Communist Youth International (KIM, led by Willi Münzenberg) that the Comintern Small Bureau regrets their dispute over moving the Youth Congress from Germany to Moscow and advises convening the Second KIM Congress in Moscow concurrently with the Third Comintern Congress."
+      }
+    ]
+  }
+}

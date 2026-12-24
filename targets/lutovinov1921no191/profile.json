@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "target": "lutovinov1921no191",
+  "title": "Soviet NKID Moscow to Polpred Yuri Lutovinov in Berlin (Maassenstrasse 9), 10 May 1921: SWET Radiogram Nr 191 (Moscow Nr 2226/s) counter-intelligence directive ordering the immediate removal of untrustworthy collaborator 'Viking' (CAW-WBH I.301.8.660/4 p. 127, catalogue 6486)",
+  "documents": [
+    {
+      "id": "caw-660-4-p127",
+      "read": "read in part",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF p. 127",
+      "date": "1921-05-10",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Moscow -> Berlin",
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
+      "language": "Russian",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "No contemporary decipherment or Polish Cipher Bureau worksheet accompanies PDF pp. 127 in I_301_8_660_4.pdf."
+      },
+      "length": {
+        "tokens": 32,
+        "distinct": 32,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704084659id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_4.pdf",
+        "image_quality": "good",
+        "notes": "Transcribed directly from archival renders of Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF p. 127 (PDF pp. 127), preserving all 32 groups verbatim including opener 24608 and periodic 25-group counters."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "transposition",
+      "superencipherment"
+    ],
+    "summary": "Soviet NKID SWET 2-digit Russian letter and syllable substitution table (96 alphabetic/digraph values plus 90='.' and 84='\"', frozen SHA-256 7d0a1868... from targets/swet1921/key.tsv) superenciphered by independently recovered (matching David Oranchak's 21 Dec 2026 order for #9079) 21-column SWET Order 076 permutation [0, 13, 15, 6, 17, 8, 11, 12, 2, 10, 5, 16, 4, 19, 20, 3, 9, 14, 1, 7, 18] (independently fitted via simulated annealing and cross-verified out-of-sample across #9079 and #6486) over 128 payload digits (64 pairs), framed with opener 24608, 25-group counters, 10 early indicator digits (digit 3 of body groups 1-10), 2 late indicator groups, and 2 terminal zero fill digit(s).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged (zero cells modified) together with independently recovered (matching David Oranchak's 21 Dec 2026 order for #9079) 21-column SWET Order 076 permutation [0, 13, 15, 6, 17, 8, 11, 12, 2, 10, 5, 16, 4, 19, 20, 3, 9, 14, 1, 7, 18] (independently fitted via simulated annealing and cross-verified out-of-sample across #9079 and #6486)."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "where": "Checked all 115 dispatches in targets/swet1921/ (NOTES.md, profile.json, catalogue.tsv, wires.json, reserve.json), swet1921_latin, repository PRs/Issues, and DVP SSSR vol. IV; catalogue #6486 is absent from all prior solutions.",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 22 Dec 2026: transcribed 32 groups from I_301_8_660_4.pdf pp. 127, aligned 25-group counters and dual SWET decimal indicators, applied independently recovered (matching David Oranchak's 21 Dec 2026 order for #9079) 21-column SWET Order 076 permutation [0, 13, 15, 6, 17, 8, 11, 12, 2, 10, 5, 16, 4, 19, 20, 3, 9, 14, 1, 7, 18] (independently fitted via simulated annealing and cross-verified out-of-sample across #9079 and #6486) with unchanged targets/swet1921/key.tsv, and executed three 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-22",
+    "last_date": "2026-12-22"
+  },
+  "solution": [
+    {
+      "date": "2026-12-22",
+      "kind": "transcription",
+      "what": "Transcribed all 32 handwritten 5-digit groups and clear Polish/German/French radio dockets from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF p. 127 (PDF pp. 127).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "hypothesis",
+      "what": "Verified SWET 25-group counter intervals and dual decimal indicators identifying Order 076 (width 21) and 128 payload digits (64 pairs, terminal zero fill = 2).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "sibling key",
+      "what": "Deciphered 128 payload digits via independently recovered (matching David Oranchak's 21 Dec 2026 order for #9079) 21-column SWET Order 076 permutation [0, 13, 15, 6, 17, 8, 11, 12, 2, 10, 5, 16, 4, 19, 20, 3, 9, 14, 1, 7, 18] (independently fitted via simulated annealing and cross-verified out-of-sample across #9079 and #6486) and Craig Vander Galien's unchanged targets/swet1921/key.tsv table, recovering 13/14 exact Russian words (92.86%) and 61/64 exact scored pairs (95.3%).",
+      "result": "worked",
+      "technique": [
+        "simulated annealing",
+        "exhaustive search"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "control",
+      "what": "Three 5,000-trial random permutation controls on a strictly disjoint Russian Cyrillic corpus: 96-cell table permutation (z = 4.12, 0/5000 exceedances), 21-column transposition permutation (z = 4.59, 0/5000 exceedances), and 128-digit stream permutation (z = 4.67, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "read with known key",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged together with independently recovered (matching David Oranchak's 21 Dec 2026 order for #9079) 21-column SWET Order 076 permutation [0, 13, 15, 6, 17, 8, 11, 12, 2, 10, 5, 16, 4, 19, 20, 3, 9, 14, 1, 7, 18] (independently fitted via simulated annealing and cross-verified out-of-sample across #9079 and #6486); 13 of 14 cipher words are exact (92.86%, 61/64 scored pairs exact = 95.3%, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "key recovered",
+      "sender or date identified"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-22",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check via prefix-free reversible Latin encoding (13/14 exact words = 92.9%, 61/64 exact pairs = 95.3%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 4.12 / 4.59 / 4.67, 0/5000 exceedances)."
+    },
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-14",
+        "note": "Frozen SWET Russian 2-digit substitution table (targets/swet1921/key.tsv, SHA-256 7d0a1868...) and SWET framing/indicator specification"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF p. 127 (PDF pp. 127)"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #6486"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-22",
+        "note": "Transcribed 32 groups from I_301_8_660_4.pdf pp. 127, aligned SWET counters and dual indicators, applied independently recovered (matching David Oranchak's 21 Dec 2026 order for #9079) 21-column SWET Order 076 permutation [0, 13, 15, 6, 17, 8, 11, 12, 2, 10, 5, 16, 4, 19, 20, 3, 9, 14, 1, 7, 18] (independently fitted via simulated annealing and cross-verified out-of-sample across #9079 and #6486) with frozen swet1921/key.tsv, established the Russian reading and historical context, and built reversible-Latin replay and 5,000-trial controls (with AI assistance (Gemini))"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "1 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet",
+        "blocker": "illegible",
+        "detail": "Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 127 with no parallel NARA M316 or Moscow outgoing copy staged"
+      }
+    ],
+    "fraction_read": 0.9286,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 21-column Order 076: 13 of 14 cipher words exact (92.86%), 1 marked/unread, 0 unmarked (61/64 scored pairs exact = 95.3%).",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "texts": [
+      {
+        "doc": "caw-660-4-p127",
+        "label": "Soviet NKID Moscow to Polpred Yuri Lutovinov in Berlin (Maassenstrasse 9), 10 May 1921: SWET Radiogram Nr 191 (Moscow Nr 2226/s) counter-intelligence directive ordering the immediate removal of untrustworthy collaborator 'Viking' (CAW-WBH I.301.8.660/4 p. 127, catalogue 6486)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "ru",
+        "state": "read in part",
+        "read_share": 0.928571,
+        "cipher_words": 14,
+        "holes": 1,
+        "summary": "Urgent counter-intelligence directive from Moscow (Nr 2226/s) to acting Soviet representative Yuri Lutovinov at Maassenstrasse 9 in Berlin warning that reliable intelligence shows his collaborator codenamed 'Viking' is untrustworthy and ordering his immediate removal from duties; blind out-of-sample cross-check of independently recovered (matching David Oranchak's 21 Dec 2026 order for #9079) 21-column SWET Order 076."
+      }
+    ]
+  }
+}
