@@ -1,0 +1,317 @@
+{
+ "schema_version": 1,
+ "target": "munich1757",
+ "title": "Munich to the Bavarian envoy in Paris, January 1757 (BayHStA Gesandtschaft Paris 16): three letters already known in clear, key rebuilt from the clear text of the time and tested",
+ "documents": [
+  {
+   "id": "24 Jan",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Paris 16, images 13 and 14 left (first page, image 12 right, in clear)",
+   "date": "24 Jan 1757",
+   "year": 1757,
+   "country": "Bavaria",
+   "route": "Munich -> Bavarian envoy, Paris (recipient inferred)",
+   "places": {
+    "from": "Munich",
+    "to": "Paris"
+   },
+   "language": "French",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Clear text written above the numbers by the recipient at the time.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 221,
+    "distinct": 176,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/24jan.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 900 pixels wide for two pages; not in this repository",
+    "image_quality": "poor",
+    "notes": "Two Claude agents, blind to each other, on the same small image: the same number for 172 of 221 groups; the others are written a|b, which raises the count of distinct symbols."
+   }
+  },
+  {
+   "id": "25 Jan",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Paris 16, images 14 right and 15 left",
+   "date": "25 Jan 1757",
+   "year": 1757,
+   "country": "Bavaria",
+   "route": "Munich -> Bavarian envoy, Paris (recipient inferred)",
+   "places": {
+    "from": "Munich",
+    "to": "Paris"
+   },
+   "language": "French",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Clear text written above the numbers by the recipient at the time.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 73,
+    "distinct": 66,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/25jan.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 900 pixels wide for two pages; not in this repository",
+    "image_quality": "poor",
+    "notes": "Two Claude agents, blind to each other, on the same small image: the same number for 57 of 73 groups; the others are written a|b, which raises the count of distinct symbols."
+   }
+  },
+  {
+   "id": "26 Jan",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Paris 16, images 22 right to 28 left",
+   "date": "26 Jan 1757",
+   "year": 1757,
+   "country": "Bavaria",
+   "route": "Munich -> Bavarian envoy, Paris (recipient inferred)",
+   "places": {
+    "from": "Munich",
+    "to": "Paris"
+   },
+   "language": "French",
+   "pages": 12,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Clear text written above the numbers by the recipient at the time.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 917,
+    "distinct": 536,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/26jan.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 900 pixels wide for two pages; not in this repository",
+    "image_quality": "poor",
+    "notes": "Two Claude agents, blind to each other, on the same small image: the same number for 672 of 917 groups; the others are written a|b, which raises the count of distinct symbols."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "nomenclator"
+  ],
+  "summary": "Numbers from 5 to about 1284, in no alphabetical order, for French words, syllables, letters and names; several numbers for the commonest words.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "variable",
+   "separation": "dots"
+  },
+  "distinct_symbols": 512,
+  "diacritics": {
+   "used": "unknown"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 192,
+   "kinds": [
+    "syllables",
+    "word parts",
+    "common words",
+    "names"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "notes": "distinct_symbols is the count in copy 1 (490 in copy 2) and includes misread numbers. entries counts 64 grade A and 128 grade B values of key.tsv."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Clear text of the time above the numbers; almost no number is without it.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout chose the archive and set the rules. No person has checked the copies or the reading against the images.",
+  "tools": [
+   "verification/tools/mesure.py",
+   "verification/tools/finalkey.py",
+   "verification/tools/transcribe.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "literature search",
+   "what": "Repository, pull requests, issues, keys of this repository: nothing on this volume and no key with these values. Live DECODE site, printed editions and Cryptiana not searched.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "Images 15 and 25 set apart on their numbers. Numbers and clear text copied twice by blind agents, 1,099 groups on the working images (802 alike, image 6 included) and 156 on the two kept out, from images 900 pixels wide.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Clear text of images 13, 14, 22-24 and 26-28 shared among its numbers, first by a program that aligns the two, then value by value on enlarged images.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Frozen key on images 15 and 25, measured once: 22 of 57 values found in place in one copy (0.386), 21 of 54 in the other (0.389); best of 600 keys with shuffled values 0.246 and 0.259. Bar 0.30 and above every shuffled key. The bar was set after the working images had given 0.589 and 0.535.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Final key: 26 values set or changed after the two images were opened, four entries dropped; not tested itself.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Values cut from the clear text written above the numbers in 1757, tested on two images kept out.",
+  "first_break": "unknown",
+  "key_evidence": "verification/cle-test.tsv on images 15 and 25: 22 of 57 and 21 of 54 values in place (0.386, 0.389), best of 600 shuffled keys 0.259. key.tsv adds or changes 26 values after the test. Freeze local only.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "matched control",
+   "contemporary decipherment"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-24",
+    "note": "volume found and brought in; copies, key and test by Claude agents run by Brice Dudout"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1757",
+    "note": "clear text above the numbers; the key was cut from it"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "doubtful figures and unread words of the clear text",
+    "blocker": "workable",
+    "detail": "images of 900 pixels for two pages; full-size images of 13-15 and 22-28 are needed"
+   },
+   {
+    "item": "numbers without a value, about 480 of 1,211 places",
+    "blocker": "workable",
+    "detail": "the same full-size images; many are misread figures"
+   },
+   {
+    "item": "images 41 and 42, official letters with numbers and clear text",
+    "blocker": "not-attempted",
+    "detail": "possible link with the code of Preysing's letters of 1756 (Gesandtschaft Paris 15), not settled"
+   },
+   {
+    "item": "image 6 right, 41 numbers in another hand",
+    "blocker": "workable",
+    "detail": "the two copies agree on 9 numbers"
+   },
+   {
+    "item": "images 84 to 233 of the volume",
+    "blocker": "not-attempted",
+    "detail": "not seen"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "24 Jan",
+    "label": "B. de Schroff [?] to the envoy in Paris, 24 Jan 1757: deciphered at the time",
+    "transcription": "transcription/24jan.txt",
+    "decryption": "decryption/24jan.txt",
+    "contemporary": "reading/24jan.md",
+    "language": "fr",
+    "reading": "reading/24jan.md",
+    "translation": "reading/24jan_en.md",
+    "state": "read in part",
+    "summary": "The Elector is surprised that a quarter of the subsidies is overdue, asks whether the event of 5 January is the only cause, and wants the bills of exchange sent to Count Preysing. Deciphered at the time.",
+    "note": "The reading is the clear text of 1757: nothing is deciphered here."
+   },
+   {
+    "doc": "25 Jan",
+    "label": "Private letter from Munich, 25 Jan 1757: deciphered at the time",
+    "transcription": "transcription/25jan.txt",
+    "decryption": "decryption/25jan.txt",
+    "contemporary": "reading/25jan.md",
+    "language": "fr",
+    "reading": "reading/25jan.md",
+    "translation": "reading/25jan_en.md",
+    "state": "read in part",
+    "summary": "A short private note: the letter for showing missed the post, and a fuller one will follow the next day. Deciphered at the time.",
+    "note": "The reading is the clear text of 1757: nothing is deciphered here."
+   },
+   {
+    "doc": "26 Jan",
+    "label": "Private letter from Munich, 26 Jan 1757: deciphered at the time",
+    "transcription": "transcription/26jan.txt",
+    "decryption": "decryption/26jan.txt",
+    "contemporary": "reading/26jan.md",
+    "language": "fr",
+    "reading": "reading/26jan.md",
+    "translation": "reading/26jan_en.md",
+    "state": "read in part",
+    "summary": "Folard told the writer that France wishes the Elector to give a corps of troops to the service of Vienna; the writer suspects Vienna of the idea and asks for discretion. Extracts only. Deciphered at the time.",
+    "note": "The reading is the clear text of 1757, extracts only: nothing is deciphered here."
+   }
+  ],
+  "key_file": "key.tsv"
+ }
+}
