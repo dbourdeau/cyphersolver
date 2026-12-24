@@ -116,3 +116,22 @@ Not in this repository: the three pairs (ANOM C8 A 81 f. 55-56 and f. 212-213, C
 and aligned, and the K7/K8 key files with their hashes (23248c6c..., e0763cb1...); the three values rest on the
 contributor's record until those extracts are committed. Not checked on the ANOM images. Two sure words short of the
 bar; still read in part.
+
+## 269 = précaution, from a modern transcription only (24 Dec 2026, not counted)
+
+Brice Dudout, with Claude agents. The proposal of 22 Dec 2026 was read again by fresh readers. In ANOM COL C8 A 81 f. 114
+ff., image 0199 has `87.211.185.607.817.269.817.45.607.580.705.398`, and a **modern** handwritten slip filed with the letter
+(image 0200; author and date not known) has "ainsi toutes les précautions pour la sureté". No clear text of the time is known for this
+passage.
+
+Three fresh Claude Sonnet agents, one pass each, under a rule hashed first (SHA-256 dbb5a331...f1f61b0, local, not
+timestamped outside): the first read 269 in that letter and in Damas's (image FRANOM23_C8B_16_0260, end of the third line of
+cipher), and agrees with `transcription.txt` on the 46 other groups of the three lines; the second read "précautions" on the
+slip; the third, with 269 masked, gave "précaution" as certain. Damas would then write "vous verrez par les précautions que l'on
+prend dans cette isle"; he uses the word in the clear opening of the same letter. That is a fit of sense, not a proof.
+
+The count does not change: **283 of 298 = 94.97%**, read in part, and ‹269› stays open in `reading.md`. If the maintainer accepts
+a modern transcription as evidence for this number: 284 of 298 = 95.3%, the smallest number that reaches 95%, with no
+margin. The same decision settles six words of grassebouille1779 (NOTES there, 24 Dec 2026).
+
+The images (ANOM IREL) carry no licence and are not included.

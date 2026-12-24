@@ -18,9 +18,9 @@ Protocol written before any computation; held-out pair fixed in advance: Bouill�
 
 ## Reading
 
-First published decipherment, to our knowledge. Daniel Bourdeau's rule (95% of words read in their sense): text 794 words (760 certain, 9 probable, 21 restored, 4 unresolved; 99.5%; 759/9/22/4 until 16 Dec 2026), tables 472 words (435 certain, 3 probable, 24 restored, 10 unresolved; 97.9%); together 1,266 words, 1,195 certain (94.4%), 12 probable (0.9%), 45 restored (3.6%), 14 unresolved (1.1%) -> 98.9%.
+First published decipherment, to our knowledge. Daniel Bourdeau's rule (95% of words read in their sense): text 794 words (760 certain, 9 probable, 21 restored, 4 unresolved; 99.5%; 759/9/22/4 until 16 Dec 2026), tables 472 words (435 certain, 3 probable, 24 restored, 10 unresolved; 97.9%); together 1,266 words, 1,195 certain (94.4%), 12 probable (0.9%), 45 restored (3.6%), 14 unresolved (1.1%) -> 98.9%. Since 24 Dec 2026: 1,199 certain of 1,264 (94.9%), last section.
 
-Files: `transcription.txt`, `decryption.txt`, `reading.md`, `translation.md`, `key.tsv`.
+Files: `transcription.txt`, `decryption.txt`, `reading.md`, `translation.md`, `key.tsv` (K8), `key_additions_2412.tsv` (values of 24 Dec 2026, outside K8).
 
 ## Notes
 
@@ -93,3 +93,42 @@ Bouillé's letter no. 398 of 29 March 1780 (ANOM COL C8 A 79 ff. 57-59v), checke
 docs/bouille1780.html: Daniel Bourdeau decided on 1 Dec 2026 not to fold it in here, as a separate letter with its own
 measurement and profile. When this target is written up, its page links bouille1780.html (and bouille1778.html,
 martinique1778.html), as bouille1780.html links this folder.
+
+## 24 Dec 2026: 534 and 401 from clear text of the time; still under 95%
+
+Brice Dudout, with Claude agents. Two letters of 1782 in Bouillé's code, already used for damas1787 (831 = Tabago), have
+their clear text of the time beside them and give two numbers left open here:
+
+| number | cipher | clear of the time | words here |
+|---|---|---|---|
+| 534 = mouvement(s) | ANOM COL C8 A 81 f. 105 (image 0180): `607.817.534.361.250.35` and `503.270.534` | f. 107 (0184): "les mouvemens de L'Ennemi", "par ce mouvement" | mouvemens, twice (0311 l. 25, 0312 l. 8) |
+| 401 = Europe | C8 A 81 f. 97 v. (0168): `655.17.271.162.110.401` | f. 99 v. (0171): "la grande armée d'Europe" | d'Europe (0310 l. 6) |
+
+*décapée* (0312 l. 20, `361.102.449.162`) needs no new value: K8 already prints "de ca pé e" in `decryption.txt` (361 = de/dé,
+102 = ca, 449 = pé, 162 = e, all glossed). The reading had dropped 361 and left the other three numbers open, as three
+words. *Décaper*, of a ship, is an old sea term, to pass a cape or leave a bay (Dictionnaire de l'Académie, 9th ed.): "dès
+qu'elle aura décapée, on détachera une corvette". The final e is as written.
+
+Count, sure words only: before 1,195 of 1,266 = 94.4%. With 534 and 401: 1,198 of 1,266 = 94.6%. With *décapée*, one word
+in place of three: **1,199 of 1,264 = 94.9%** (text 764 of 792, tables 435 of 472); 12 probable, 42 restored, 11
+unresolved. **The 95% bar is not reached**: it needs 1,201 of 1,264. Still read in part. The base of 1,266 is the count of
+28 Oct 2026, not recounted here.
+
+Not counted:
+- *{profitant}* (832.803.762): stays probable. 762 = tant is accepted in damas1787, but the alignment reader below could not
+  settle 803 in "de me fixer" (`361.240.803.408.666`): 408 has the value "nous" in K8, which does not fit there. K8 does have
+  803 = fi from glosses.
+- Six words that rest on **modern** transcriptions only (author and date not known), listed in `key_additions_2412.tsv`:
+  *cartouches* three times (441 = car), *détaillés* and *détail* (574 = détail), *haut* (818, "affûts à haut rouage"). They stay
+  marked in `reading.md`. If the maintainer gives them full weight: 1,205 of 1,264 = 95.3%. The bar is passed only that way.
+
+How it was checked: rule written and hashed before any answer (SHA-256 dbb5a33137bf36ad553d7155e71f5c653ebfe650df66b515f801bd14ef1f61b0,
+local, not timestamped outside). Three fresh Claude Sonnet agents, one pass each: one copied the numbers from crops, one
+the French, neither with key or question; the third, given the numbers, the known values and the clear, with the open
+groups masked, said what each stands for. The number reader agrees with `transcription.txt` on all 244 other groups
+compared on these leaves, and read every open number as transcribed (one
+neighbour on f. 105 was given as "175?"; it is 173 on the image, and 173 was given to the third reader). The third gave mouvemens, mouvement, Europe, détail
+and haut as certain, car as likely, 803 as undecidable. The preparation and the count are by a Claude Opus 5.6 agent that
+knew the proposals. Model readings; no person has read these passages. No `reading_review` is changed.
+
+The images (ANOM IREL) carry no licence and are not included.
