@@ -9,7 +9,7 @@ Contributed by Brice Dudout, with Claude agents. No person has checked the copie
 Hessisches Staatsarchiv Darmstadt (HStAD), D 12 Nr. 30/41, views 194-197 (stamped fol. 151-152): a postscript, *Unterthänigstes P.Stum*, dated at the end *Berlin den 7. Jul. 1801* and signed *Lichtenberg*. German, with 13 short passages in numbers on views 195-197. No image is in this folder.
 
 - The address is *Euer Hochfürstliche Durchlaucht*: by date and file, Landgrave Ludwig X (our inference; he is not named).
-- The archive's title, as noted in our sweep of 11 November 2026, is Lichtenberg, minister at Darmstadt, 1798-1819. We did not reopen the finding aid.
+- The finding aid (Arcinsys record 1730948, as noted by our survey of 24 December 2026) lists "Teilweise chiffriertes Schreiben mit Mitteilungen aus Berlin, 1801"; the file is that of Lichtenberg, minister at Darmstadt, 1798-1819 (sweep of 11 November 2026).
 - Neighbouring views opened: 189-193 (fol. 146-148), another letter signed Lichtenberg, all in clear, about the estate and accounts of the same Reckert. View 197 is the last. The stamps jump from 148 to 151: the letter to which this postscript belongs may be on fol. 149-150, which we have not seen.
 - The sweep of 11 November 2026 (`research/sweep_2026-11-11_german/README.md`) paged all 197 images on contact sheets and mentions no other cipher. We did not repeat that.
 
@@ -45,7 +45,7 @@ Two copies by agents of the same model: 44 of 47 numbers agree; the three that d
 
 - This repository: only the two sweep notes (11 November: seen, excluded as read at the time; 21 December: "not viewed"). No target, pull request or issue on "Lichtenberg" with this shelfmark. Nine characteristic pairs (761 *par*, 714 *que*, 3513 *manoeuvres*, 2783 *Electeur Palatin* ...) searched in all `.tsv` and `.csv` files of `targets/`: none.
 - DECODE, public list, no login: "Lichtenberg" and "Darmstadt", no records.
-- Two web searches on the letter (shelfmark; names and matter): nothing. **Not consulted:** Cryptiana, HCPortal, printed works on Lichtenberg or on Hesse-Darmstadt, the finding aid itself.
+- Two web searches on the letter (shelfmark; names and matter): nothing. **Not consulted:** Cryptiana, HCPortal, printed works on Lichtenberg or on Hesse-Darmstadt.
 
 ## Remaining gaps
 
