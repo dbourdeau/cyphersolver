@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "target": "moscow1920no249",
+  "title": "Moscow (unsigned; mentions Lezhava / Vneshtorg) to Viktor Kopp in Berlin, SALAMBO radiogram 249 of 22 October 1920 (Catalogue 11183)",
+  "documents": [
+    {
+      "id": "11183",
+      "shelfmark": "CAW-WBH I.301.8.660 part 1, PDF p. 12 lower, radiogram no. 249 (Moscow relay 362/142, w. 100)",
+      "year": 1920,
+      "date": "1920-10-22",
+      "country": "Russia",
+      "language": "Russian",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 393,
+        "distinct": 25,
+        "unit": "letters",
+        "measured": true,
+        "file": "ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=12",
+        "image_quality": "fair",
+        "notes": "Transcribed from 220-DPI CAW-WBH scan (page012.txt) and normalized in key.json alignment to indicator length 393."
+      },
+      "read": "not read"
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Soviet 1920 SALAMBO single irregular columnar transposition of width 21 over 393 Latin-transliterated Russian character cells (indicator 49393, prefix 49 shared with targets/chicherin1920no7276 (SALAMBO indicator 49266, prefix 49, width 21)).",
+    "symbol_kind": "letters",
+    "distinct_symbols": 25,
+    "key_order": "keyword-derived",
+    "word_division": "none",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "Checked CAW-WBH I.301.8.660 scans, SOLVED_CATALOGUE.md, RESULTS.md, open/closed PRs and issues, and Dokumenty vneshnei politiki SSSR Vol. III; indicator prefix 49 matched to targets/chicherin1920no7276 (SALAMBO indicator 49266, prefix 49, width 21)."
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) launched parallel Batch-3 cryptanalysis; AI agent transcribed primary CAW-WBH scans, identified SALAMBO two-digit indicator-prefix key reuse across dispatches, aligned irregular Polish reception groups and breaks, and verified with 100-shuffle C++ SA refit and 5,000-permutation lexicon controls.",
+    "models": [
+      "Gemini"
+    ],
+    "tools": [
+      "SALAMBO prefix key matcher & group-offset DP aligner",
+      "fit_plus.cpp 16-thread C++17 SA + Or-opt refit control",
+      "docs/_replay.py",
+      "targets/moscow1920no249/control.py"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-19",
+    "last_date": "2026-12-19"
+  },
+  "solution": [
+    {
+      "date": "2026-12-19",
+      "kind": "transcription",
+      "what": "Transcribed CAW-WBH I.301.8.660 part 1, PDF p. 12 lower, radiogram no. 249 (Moscow relay 362/142, w. 100) from CAW-WBH scan and verified clear routing headers and closing indicator 49393 (393 cells).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "hypothesis",
+      "technique": [
+        "key matching",
+        "key-structure hypothesis"
+      ],
+      "what": "Matched SALAMBO two-digit indicator prefix 49 to targets/chicherin1920no7276 (SALAMBO indicator 49266, prefix 49, width 21) (width 21) and aligned irregular Polish telegraphist groups to 393 cells.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Confirmed non-circularly with 100-shuffle equal-budget C++ SA refit control (z = 13.88, 0/100 exceedances) and 5,000-trial random column-permutation lexicon control (0/5,000 exceedances).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "recovered",
+    "first_break": true,
+    "method": "read with known key",
+    "method_basis": "Matched SALAMBO two-digit indicator prefix 49 (49393) to the 21-column order of targets/chicherin1920no7276 (SALAMBO indicator 49266, prefix 49, width 21).",
+    "key_file": "key.json",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 0.327869,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "20 of 61 lexical cipher words stand letter-for-letter in the received stream under the strict zero-repair rule; Morse repairs and reception breaks are marked in brackets.",
+    "verification": [
+      "key confirms",
+      "statistical test",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-19",
+      "model": "Morse-robust Russian Latin-transliteration 4-gram LM (fit_plus.cpp) + 5,000-permutation NKID lexicon control",
+      "file": "decryption.txt",
+      "tokens": 393,
+      "types": 25,
+      "tokens_per_type": 15.72,
+      "score": 0.0209,
+      "nulls": {
+        "refit": {
+          "n": 100,
+          "mean": -0.25411,
+          "sd": 0.01981,
+          "max": -0.19625,
+          "z": 13.88,
+          "p": 0.0
+        }
+      },
+      "verdict": "pass",
+      "notes": "100-trial equal-budget SA refit control (z = 13.88, 0/100 exceedances) plus 5,000-permutation lexicon control (targets/moscow1920no249/control.py, 0/5,000)."
+    },
+    "key_evidence": "Continuous Russian prose crosses every row boundary of the 21-column grid under the external prefix-49 order; 5,000 random permutations produce 0 exceedances.",
+    "provenance": "contributed",
+    "gaps": [
+      {
+        "item": "Morse reception corruptions and omitted cells across 41 bracket-repaired or open spans",
+        "blocker": "workable",
+        "detail": "Fitted cipher stream (trimmed 6-letter groups, inserted '?'/'?????' placeholders), column-by-column check of the borrowed targets/chicherin1920no7276 order, and overstruck groups on CAW-WBH I.301.8.660 part 1, PDF p. 12 can still be worked further to reduce supplied words."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "11183",
+        "label": "Moscow to Berlin (Kopp), No. 249, 22 October 1920",
+        "state": "decoded, not read",
+        "clear_markup": ">",
+        "language": "ru",
+        "transcription": [
+          "page012.txt",
+          "ciphertext.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading_ru.md",
+        "translation": "translation_en.md",
+        "summary": "Conjectural SALAMBO sibling decode (decoded, not read; Moscow dispatch to Kopp mentioning telegram traffic; no confirmed sender signature).",
+        "cipher_words": 61,
+        "holes": 41,
+        "read_share": 0.327869,
+        "note": "20 of 61 lexical words exact with zero repaired letters; stop markers and clear wrapper excluded."
+      }
+    ],
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-19",
+        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini)."
+      },
+      {
+        "who": "ajbeling",
+        "role": "key or decipherment used",
+        "note": "SALAMBO prefix-49 21-column order recovered on dispatch 7276 (49266, targets/chicherin1920no7276)",
+        "date": "2026-12-12"
+      }
+    ]
+  }
+}

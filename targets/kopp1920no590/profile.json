@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "target": "kopp1920no590",
+  "title": "Berlin mission (Paweł Łapiński via Viktor Kopp) to Georgy Chicherin, Berlin radiogram 590 of 27 November 1920 (Catalogue 11181)",
+  "documents": [
+    {
+      "id": "11181",
+      "read": "read in part",
+      "date": "1920-11-27",
+      "year": 1920,
+      "shelfmark": "CAW-WBH I.301.8.660 part 1, PDF p. 22 middle, radiogram no. 590 (Berlin service no. 253, w. 195)",
+      "country": "Soviet Russia",
+      "route": "Paweł Łapiński / Berlin mission (Berlin via Nauen) → Georgy Chicherin (Moscow)",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian in Latin transliteration",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear routing preamble and closing survive on the Polish intercept sheet; no printed plaintext found in DVP SSSR Vol. III."
+      },
+      "length": {
+        "tokens": 872,
+        "distinct": 26,
+        "unit": "letters",
+        "measured": true,
+        "file": "ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=22",
+        "image_quality": "good",
+        "notes": "Transcribed directly from high-resolution WBH page scan (872 fitted grid positions matching indicator 99872)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Single 27-column irregular columnar transposition of Latin-transliterated Russian (SALAMBO 99872, 872 cells).",
+    "symbol_kind": "letters",
+    "distinct_symbols": 26,
+    "key_order": "not applicable",
+    "word_division": "none",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "Checked GitHub issues/PRs, SOLVED_CATALOGUE.md, RESULTS.md, DVP SSSR Vol. III, DECODE, Cryptiana, Lasry, and HistoCrypt/Cryptologia (PRIOR_ART.md)."
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed parallel exhaustive cryptanalysis of zero-collision targets; AI agent transcribed the WBH intercept scan, recovered the columnar transposition key via simulated annealing and Or-opt refinement, aligned the full Russian reading and English translation, and ran 100-trial equal-budget SA refit controls.",
+    "models": [
+      "Gemini"
+    ],
+    "tools": [
+      "Simulated annealing + Or-opt columnar solver (fit_plus.cpp)",
+      "docs/_replay.py",
+      "targets/kopp1920no590/control.py"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-19",
+    "last_date": "2026-12-19"
+  },
+  "solution": [
+    {
+      "date": "2026-12-19",
+      "kind": "transcription",
+      "what": "Transcribed CAW-WBH I.301.8.660 part 1, PDF p. 22 middle, radiogram no. 590 (Berlin service no. 253, w. 195) from the WBH facsimile scan and verified the 872-position stream against indicator 99872.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "solver",
+      "technique": [
+        "language-model scoring",
+        "simulated annealing"
+      ],
+      "what": "Recovered the 27-column permutation under a Morse-robust Russian transliteration 4-gram model (0.458881 nats/char vs -0.364085 +/- 0.016623 across 100 refitted shuffles, z = 49.51).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "reading",
+      "what": "Aligned all 872 grid positions to continuous Cyrillic Russian and English translation (59/124 exact zero-repair words, 65 bracket-marked Morse/typescript repairs).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Verified bidirectional cell replay (docs/_replay.py --check, 0 unmarked differences), 100-trial equal-budget SA refit control (z = 49.51, 0/100), and 2,000-permutation Russian diplomatic lexicon control (0/2000).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "first_break": true,
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Recovered the 27-column permutation directly from the Polish radio intercept via simulated annealing and Or-opt block refinement.",
+    "key_file": "key.json",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 0.4758,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "Strict alignment.tsv count: 59 of 124 cipher words exact (47.6%), 65 bracket-repaired words.",
+    "verification": [
+      "key confirms",
+      "statistical test",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-19",
+      "model": "Morse-robust Russian Latin-transliteration 4-gram LM (fit_plus.cpp)",
+      "file": "decryption.txt",
+      "tokens": 872,
+      "types": 26,
+      "tokens_per_type": 33.538,
+      "score": 0.458881,
+      "nulls": {
+        "refit": {
+          "n": 100,
+          "mean": -0.364085,
+          "sd": 0.016623,
+          "max": -0.314294,
+          "z": 49.51,
+          "p": 0.0
+        }
+      },
+      "verdict": "pass",
+      "notes": "100-trial equal-budget SA + Or-opt refit control on shuffled ciphertext (z = 49.51, 0/100 exceedances) plus 2,000-permutation Russian diplomatic lexicon control (targets/kopp1920no590/control.py, 0/2000)."
+    },
+    "key_evidence": "Continuous Russian prose crosses every row boundary of the 27-column grid; 100-trial equal-budget SA refit control yields z = 49.51 (0/100 >= real).",
+    "provenance": "contributed",
+    "gaps": [
+      {
+        "item": "Morse reception and typescript corruptions in 65 bracket-repaired words plus omitted intercept cells restored by context",
+        "blocker": "needs-physical-access",
+        "detail": "All repaired words are uniquely determined by Russian grammar and historical context, but verifying verbatim transmitted letters requires an archival Moscow/Berlin file copy."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "11181",
+        "label": "Catalogue 11181 · 1920-11-27 · Paweł Łapiński / Berlin mission (Berlin via Nauen) → Georgy Chicherin (Moscow)",
+        "state": "read in part",
+        "reading_review": {"grade": "B", "by": "PR review of #2928 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "Most sentences are connected; raw in places, and a few bracketed conjectures do not make sense yet. Four groups on PDF p. 22 were corrected from the page (egeqi, quter, ooqqa, seqtd). 59 of 124 words exact, the rest repaired in brackets."},
+        "clear_markup": ">",
+        "language": "ru",
+        "transcription": [
+          "page022_mid.txt",
+          "ciphertext.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading_ru.md",
+        "translation": "translation_en.md",
+        "summary": "Continuation of dispatch 589 from Paweł Łapiński under SALAMBO 99872 (872 cells, width 27): analyzes how Polish National Democrat (Endecja) plans depend on French wait-and-see policy and face internal contradictions in the Little Entente, explains why neither Endecja nor France dares overthrow Piłsudski for fear of army collapse, advises exploiting Jan Dąbski's weakened position alongside Wincenty Witos's peasant party at Riga for rapid peace, and warns that delays in POW exchange are provoking mounting irritation.",
+        "cipher_words": 124,
+        "holes": 65,
+        "read_share": 0.475806,
+        "note": "59 of 124 cipher words stand with zero repaired letters; proper-name x markers and clear wrapper excluded."
+      }
+    ],
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-19",
+        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini)."
+      }
+    ]
+  }
+}

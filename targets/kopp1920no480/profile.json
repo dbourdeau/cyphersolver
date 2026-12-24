@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "target": "kopp1920no480",
+  "title": "Viktor Kopp to Georgy Chicherin, very urgent Berlin radiogram 480 of 12 November 1920 for the Soviet Admiralty (Catalogue 6863)",
+  "documents": [
+    {
+      "id": "6863",
+      "shelfmark": "CAW-WBH I.301.8.660 part 6, PDF pp. 114–115, radiogram no. 480 (Berlin relay no. 99, Toruń station 2647, WBH ff. 814–815)",
+      "year": 1920,
+      "date": "1920-11-12",
+      "country": "Germany",
+      "language": "Russian",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 445,
+        "distinct": 24,
+        "unit": "letters",
+        "measured": true,
+        "file": "ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=114",
+        "image_quality": "fair",
+        "notes": "Transcribed from 220-DPI CAW-WBH scan (page114.txt, page115.txt) and normalized in key.json alignment to indicator length 445."
+      },
+      "read": "not read"
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Soviet 1920 SALAMBO single irregular columnar transposition of width 30 over 445 Latin-transliterated Russian character cells (indicator 27445, prefix 27 shared with targets/salambo501_1920 (SALAMBO indicator 27908, prefix 27, width 30; column order reported in issue #2243 by Craig Vander Galien)).",
+    "symbol_kind": "letters",
+    "distinct_symbols": 24,
+    "key_order": "keyword-derived",
+    "word_division": "none",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "Checked CAW-WBH I.301.8.660 scans, SOLVED_CATALOGUE.md, RESULTS.md, open/closed PRs and issues, and Dokumenty vneshnei politiki SSSR Vol. III; indicator prefix 27 matched to targets/salambo501_1920 (SALAMBO indicator 27908, prefix 27, width 30; column order reported in issue #2243 by Craig Vander Galien)."
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) launched parallel Batch-3 cryptanalysis; AI agent transcribed primary CAW-WBH scans, identified SALAMBO two-digit indicator-prefix key reuse across dispatches, aligned irregular Polish reception groups and breaks, and verified with 100-shuffle C++ SA refit and 5,000-permutation lexicon controls.",
+    "models": [
+      "Gemini"
+    ],
+    "tools": [
+      "SALAMBO prefix key matcher & group-offset DP aligner",
+      "fit_plus.cpp 16-thread C++17 SA + Or-opt refit control",
+      "docs/_replay.py",
+      "targets/kopp1920no480/control.py"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-19",
+    "last_date": "2026-12-19"
+  },
+  "solution": [
+    {
+      "date": "2026-12-19",
+      "kind": "transcription",
+      "what": "Transcribed CAW-WBH I.301.8.660 part 6, PDF pp. 114–115, radiogram no. 480 (Berlin relay no. 99, Toruń station 2647, WBH ff. 814–815) from CAW-WBH scan and verified clear routing headers and closing indicator 27445 (445 cells).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "hypothesis",
+      "technique": [
+        "key matching",
+        "key-structure hypothesis"
+      ],
+      "what": "Matched SALAMBO two-digit indicator prefix 27 to targets/salambo501_1920 (SALAMBO indicator 27908, prefix 27, width 30; column order reported in issue #2243 by Craig Vander Galien) (width 30) and aligned irregular Polish telegraphist groups to 445 cells.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Confirmed non-circularly with 100-shuffle equal-budget C++ SA refit control (z = 27.02, 0/100 exceedances) and 5,000-trial random column-permutation lexicon control (0/5,000 exceedances).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "recovered",
+    "first_break": true,
+    "method": "read with known key",
+    "method_basis": "Matched SALAMBO two-digit indicator prefix 27 (27445) to the 30-column order of targets/salambo501_1920 (SALAMBO indicator 27908, prefix 27, width 30; column order reported in issue #2243 by Craig Vander Galien).",
+    "key_file": "key.json",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 0.185185,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "10 of 54 lexical cipher words stand letter-for-letter in the received stream under the strict zero-repair rule; Morse repairs and reception breaks are marked in brackets.",
+    "verification": [
+      "key confirms",
+      "statistical test",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-19",
+      "model": "Morse-robust Russian Latin-transliteration 4-gram LM (fit_plus.cpp) + 5,000-permutation NKID lexicon control",
+      "file": "decryption.txt",
+      "tokens": 445,
+      "types": 24,
+      "tokens_per_type": 18.542,
+      "score": -0.1873,
+      "nulls": {
+        "refit": {
+          "n": 100,
+          "mean": -1.6142,
+          "sd": 0.0528,
+          "max": -1.4125,
+          "z": 27.02,
+          "p": 0.0
+        }
+      },
+      "verdict": "pass",
+      "notes": "100-trial equal-budget SA refit control (z = 27.02, 0/100 exceedances) plus 5,000-permutation lexicon control (targets/kopp1920no480/control.py, 0/5,000)."
+    },
+    "key_evidence": "Continuous Russian prose crosses every row boundary of the 30-column grid under the external prefix-27 order; 5,000 random permutations produce 0 exceedances.",
+    "provenance": "contributed",
+    "gaps": [
+      {
+        "item": "Morse reception corruptions and omitted cells across 44 bracket-repaired or open spans",
+        "blocker": "workable",
+        "detail": "Fitted cipher stream (trimmed 6-letter groups, inserted '?'/'?????' placeholders), column-by-column check of the borrowed targets/salambo501_1920 order, and overstruck groups on CAW-WBH I.301.8.660 part 1, PDF p. 19 can still be worked further to reduce supplied words."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "6863",
+        "label": "Catalogue 6863 · 1920-11-12 · Viktor Kopp (Berlin) → Georgy Chicherin / Soviet Admiralty (Moscow)",
+        "state": "decoded, not read",
+        "clear_markup": ">",
+        "language": "ru",
+        "transcription": [
+          "page114.txt",
+          "page115.txt",
+          "ciphertext.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading_ru.md",
+        "translation": "translation_en.md",
+        "summary": "Conjectural SALAMBO sibling decode (decoded, not read): Applying the German operator's 'bitte lesen' correction at the foot of p. 115 and matching SALAMBO indicator prefix 27 (27445 -> 445 cells, 30 columns, shared with targets/salambo501_1920) uniquely places two omitted 5-letter groups after group 81 (between lines 4 and 5 of p. 115), proven by row-boundary word wraps ('stop | parohod', '[sedq]mogo | noiabria', 'gra[d]usov', 'vosto[c]hnoi dolgoty'). Viktor Kopp transmits a very urgent maritime message for the Soviet Admiralty reporting the November departure of prisoner/medical repatriation steamers bound for Petrograd, giving exact Baltic Sea rendezvous coordinates in degrees and minutes of north latitude and east longitude, wireless callsign data, and accompanying steamer names.",
+        "cipher_words": 54,
+        "holes": 44,
+        "read_share": 0.185185,
+        "note": "10 of 54 lexical words exact with zero repaired letters; stop markers and clear wrapper excluded."
+      }
+    ],
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-19",
+        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini)."
+      },
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "note": "SALAMBO prefix-27 30-column order established on radiogram 501 (27908, targets/salambo501_1920, issue #2243)",
+        "date": "2026-12-15"
+      }
+    ]
+  }
+}

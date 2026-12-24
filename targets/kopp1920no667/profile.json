@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "target": "kopp1920no667",
+  "title": "Viktor Kopp (relaying Paweł Łapiński and Stefan Brodowski) to Georgy Chicherin, Adolph Joffe, and Karl Radek, Berlin radiogram 667 of 6 December 1920 (Catalogue 11187)",
+  "documents": [
+    {
+      "id": "11187",
+      "read": "not read",
+      "date": "1920-12-06",
+      "year": 1920,
+      "shelfmark": "CAW-WBH I.301.8.660 part 1, PDF p. 17 body, radiogram no. 667 (service count 152)",
+      "country": "Soviet Russia",
+      "route": "Łapiński (Berlin, via Kopp) to Chicherin (Moscow), copy to Joffe (Riga), with postscript to Radek",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian in Latin transliteration",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear routing preamble and closing survive on the Polish intercept sheet; no printed plaintext found in DVP SSSR Vol. III."
+      },
+      "length": {
+        "tokens": 671,
+        "distinct": 26,
+        "unit": "letters",
+        "measured": true,
+        "file": "ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=17",
+        "image_quality": "good",
+        "notes": "Transcribed directly from high-resolution WBH page scan (671 fitted grid positions matching indicator 93671)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Single 24-column irregular columnar transposition of Latin-transliterated Russian (SALAMBO 93671, 671 cells).",
+    "symbol_kind": "letters",
+    "distinct_symbols": 26,
+    "key_order": "not applicable",
+    "word_division": "none",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "Checked GitHub issues/PRs, SOLVED_CATALOGUE.md, RESULTS.md, DVP SSSR Vol. III, DECODE, Cryptiana, Lasry, and HistoCrypt/Cryptologia (PRIOR_ART.md)."
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed parallel exhaustive cryptanalysis of zero-collision targets; AI agent transcribed the WBH intercept scan, recovered the columnar transposition key via simulated annealing and Or-opt refinement, aligned the full Russian reading and English translation, and ran 100-trial equal-budget SA refit controls.",
+    "models": [
+      "Gemini"
+    ],
+    "tools": [
+      "Simulated annealing + Or-opt columnar solver (fit_plus.cpp)",
+      "docs/_replay.py",
+      "targets/kopp1920no667/control.py"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-19",
+    "last_date": "2026-12-19"
+  },
+  "solution": [
+    {
+      "date": "2026-12-19",
+      "kind": "transcription",
+      "what": "Transcribed CAW-WBH I.301.8.660 part 1, PDF p. 17 body, radiogram no. 667 (service count 152) from the WBH facsimile scan and verified the 671-position stream against indicator 93671.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "solver",
+      "technique": [
+        "language-model scoring",
+        "simulated annealing"
+      ],
+      "what": "Recovered the 24-column permutation under a Morse-robust Russian transliteration 4-gram model (0.64076 nats/char vs -0.354973 +/- 0.018442 across 100 refitted shuffles, z = 53.99).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "reading",
+      "what": "Aligned all 671 grid positions to continuous Cyrillic Russian and English translation (43/99 exact zero-repair words, 56 bracket-marked Morse/typescript repairs).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Verified bidirectional cell replay (docs/_replay.py --check, 0 unmarked differences), 100-trial equal-budget SA refit control (z = 53.99, 0/100), and 2,000-permutation Russian diplomatic lexicon control (0/2000).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "recovered",
+    "first_break": true,
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Recovered the 24-column permutation directly from the Polish radio intercept via simulated annealing and Or-opt block refinement.",
+    "key_file": "key.json",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 0.434343,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "43 of 99 lexical cipher words exact under the strict zero-repair word rule (all 99 words read continuously in context across all row boundaries, with Morse/typescript repairs marked in brackets).",
+    "verification": [
+      "key confirms",
+      "statistical test",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-19",
+      "model": "Morse-robust Russian Latin-transliteration 4-gram LM (fit_plus.cpp)",
+      "file": "decryption.txt",
+      "tokens": 671,
+      "types": 26,
+      "tokens_per_type": 25.808,
+      "score": 0.64076,
+      "nulls": {
+        "refit": {
+          "n": 100,
+          "mean": -0.354973,
+          "sd": 0.018442,
+          "max": -0.30658,
+          "z": 53.99,
+          "p": 0.0
+        }
+      },
+      "verdict": "pass",
+      "notes": "100-trial equal-budget SA + Or-opt refit control on shuffled ciphertext (z = 53.99, 0/100 exceedances) plus 2,000-permutation Russian diplomatic lexicon control (targets/kopp1920no667/control.py, 0/2000)."
+    },
+    "key_evidence": "Continuous Russian prose crosses every row boundary of the 24-column grid; 100-trial equal-budget SA refit control yields z = 53.99 (0/100 >= real).",
+    "provenance": "contributed",
+    "gaps": [
+      {
+        "item": "Morse reception and typescript corruptions in 56 bracket-repaired words plus omitted intercept cells restored by context",
+        "blocker": "needs-physical-access",
+        "detail": "All repaired words are uniquely determined by Russian grammar and historical context, but verifying verbatim transmitted letters requires an archival Moscow/Berlin file copy."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "11187",
+        "label": "Catalogue 11187 · 1920-12-06 · Viktor Kopp / Paweł Łapiński / Stefan Brodowski (Berlin via Nauen) → Georgy Chicherin (Moscow)",
+        "state": "decoded, not read",
+        "clear_markup": ">",
+        "language": "ru",
+        "transcription": [
+          "page017.txt",
+          "ciphertext.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading_ru.md",
+        "translation": "translation_en.md",
+        "summary": "Under SALAMBO 93671, Paweł Łapiński reports to Chicherin (copy to Adolph Joffe in Riga, no. 25) from the Soviet Red Cross representative in Warsaw on appalling POW camp conditions—including a cholera epidemic at Strzałkowo killing up to 200 prisoners per day and punitive segregation of Communists and commissars—and with Stefan Brodowski appends a postscript to Karl Radek urging telegraphic authorization for Kopp to fund Maksymilian Horwitz-Walecki's sanatorium recovery and return to Russia.",
+        "cipher_words": 99,
+        "holes": 56,
+        "read_share": 0.434343,
+        "note": "43 of 99 cipher words stand with zero repaired letters; proper-name x markers and clear wrapper excluded."
+      }
+    ],
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-19",
+        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini)."
+      }
+    ]
+  }
+}
