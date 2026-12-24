@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "target": "sloan1883",
+  "title": "A. C. Sloan to a lodge brother, the 1884 Odd Fellows passwords and their explanations in cipher, Las Vegas, New Mexico, 28 December 1883 (catalogue 11893)",
+  "documents": [
+    {
+      "id": "sloan1883",
+      "read": "read",
+      "shelfmark": "Huntington Library, William G. Ritch Papers, WGR R6-D233 (UNM Digital Collections ritchpapers/1953)",
+      "date": "28 December 1883",
+      "year": 1883,
+      "country": "United States",
+      "route": "A. C. Sloan, D.D.G.S. (Las Vegas, New Mexico Territory) -> lodge brother (William G. Ritch Papers, Santa Fe)",
+      "language": "English",
+      "pages": 1,
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Bare symbol ciphertext inside a clear English letter; no decipherment or key on the page (UNM ritchpapers/1953)."
+      },
+      "length": {
+        "tokens": 34,
+        "distinct": 16,
+        "unit": "symbols",
+        "measured": false,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "UNM Digital Collections IIIF image https://nmdigital.unm.edu/iiif/2/ritchpapers:1953/full/full/0/default.jpg (1250 x 1852 px), cropped at full resolution.",
+        "image_quality": "good",
+        "notes": "34 symbol tokens in 6 word-spaced groups (4, 5, 7, 3, 5, 10 signs), 16 distinct signs. Two minor graphic variants (a small right-base pen tail on the second O in cheer, and heavier ink fill in the center of the first SPIRAL in fraternity) are resolved unambiguously by shape and cross-word constraints."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Simple monoalphabetic geometric/symbolic substitution cipher with word spaces preserved, used by an I.O.O.F. District Deputy Grand Sire to transmit the 1884 Annual Traveling Password, Semi-Annual Password, and their explanations.",
+    "symbol_kind": "symbols",
+    "distinct_symbols": 16,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "kept",
+    "doubled_letters": "written twice",
+    "notes": "16 of 26 English letters occur in this 34-sign message (a, c, e, f, g, h, i, l, m, n, o, r, t, u, w, y); the other 10 letters do not appear."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "Catalogue vetting (21 Dec 2026) and web searches on 24 Dec 2026 for A. C. Sloan, WGR R6-D233, and the 1884 IOOF ATPW 'What cheer' / 'Welcome' returned no published reading or key.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Directed target selection and reviewed the submission (Jakub Frąckiewicz, @KubaFracek); Gemini transcribed the scan, ran the exact-CSP solver and controls, and drafted the write-up.",
+    "tools": [
+      "exact bijective lexicon CSP (scripts/control.py)",
+      "shuffled-ciphertext CSP null and random-key bigram control (scripts/control.py)"
+    ],
+    "models": [
+      "Gemini"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-24",
+    "last_date": "2026-12-24"
+  },
+  "solution": [
+    {
+      "date": "2026-12-24",
+      "kind": "access",
+      "what": "Downloaded the full-resolution UNM IIIF scan of Huntington Library WGR R6-D233 (ritchpapers/1953, 1250 x 1852 px).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "transcription",
+      "what": "Cropped the cipher area at full resolution and transcribed all 34 symbol tokens across 6 word-spaced groups (16 distinct signs).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "solver",
+      "technique": [
+        "SAT/constraint solving",
+        "exhaustive search"
+      ],
+      "what": "Ran an exhaustive zero-crib bijective CSP over all 29,657 alphabetic words of lang/lexicons/en.json.gz (scripts/control.py). Exactly one valid 6-word English assignment exists: 'what cheer' / 'welcome' (A.T.P.W. 1884) and 'our great' / 'fraternity' (S.A.P.W.).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Shuffled-ciphertext CSP null (0/1,000 shuffles admit any 6-word English bijection, p < 0.001); split-half cross-validation across 5 shared sign types (Half 1 -> Half 2 covers 12/18 = 66.7% and uniquely fixes 'our great fraternity'; Half 2 -> Half 1 covers 8/16 = 50.0% and uniquely fixes 'what cheer welcome'); 10,000 random 16-letter bijections give word-hit z = +23.81 (0/10,000 >= 6/6) and character-bigram z = +4.34 (0/10,000 >= real).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Zero-crib exhaustive bijective CSP over the 29,657-word English lexicon uniquely recovers all 16 occurring signs; confirmed by shuffled-ciphertext null (0/1,000), split-half held-out uniqueness, random-key controls (z = +23.81 word hits, z = +4.34 bigrams), and semantic agreement between each password and its explanation.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "scripts/decrypt.py: 34 of 34 cipher signs and 6 of 6 enciphered words decoded verbatim (100%).",
+    "verification": [
+      "matched control",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "key_file": "key.tsv",
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogue entry 11893 (hunt of 21 Dec 2026, lane north_america).",
+        "date": "2026-12-21"
+      },
+      {
+        "who": "kubafracek",
+        "role": "solution",
+        "note": "Transcribed from UNM IIIF scan, solved ciphertext-only by exhaustive lexicon CSP, and verified with offline shuffled-ciphertext, split-half, and random-key controls (with Gemini assistance).",
+        "date": "2026-12-24"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "sloan1883",
+        "label": "28 Dec 1883, A. C. Sloan (Las Vegas, NM) to a lodge brother, WGR R6-D233",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading_sloan1883.md",
+        "language": "en",
+        "state": "read",
+        "cipher_words": 6,
+        "holes": 0,
+        "reading_review": {"grade": "A", "by": "PR review of #3530 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "Two passwords and their explanations: what cheer / welcome, our great / fraternity. All 34 signs compared with the scan, no difference; scripts/decrypt.py and scripts/control.py rerun with the same results."},
+        "read_share": 1.0,
+        "summary": "A. C. Sloan, District Deputy Grand Sire of the Odd Fellows in Las Vegas, New Mexico, sends a brother the 1884 Annual Traveling Password ('what cheer', explanation 'welcome') and the Semi-Annual Password ('our great', explanation 'fraternity') in a 16-symbol substitution cipher."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Unattested alphabet letters (b, d, j, k, p, q, s, v, x, z)",
+        "blocker": "no-key-material",
+        "detail": "Ten letters of the 26-letter alphabet do not occur in these 34 signs; another Odd Fellows circular or key card in the same symbol alphabet is needed to complete the remaining ten entries."
+      }
+    ]
+  }
+}
