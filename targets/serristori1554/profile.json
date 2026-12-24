@@ -143,11 +143,17 @@
       "kind": "control",
       "what": "One swap tied the dotted values on isolated words. Only the proposed values matched all three selected phrase tests. These comparisons are retrospective. The whole-text validation record above refers to B.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "reading",
+      "what": "Extended strict edition and English translation to all five cipher-bearing folios (c. 193r 317/392, cc. 192v/194r/195r 50/60, c. 193v unchanged 292/363; combined 659/815, 80.86%), applying blind-confirmed 193r:L11 9^ = su (sul) and 193r:L21 85 = n (tanta), while keeping 193r:L20 [efetuassi] and singleton table-B values [ocasione] and [burle] bracketed. Revalidated whole text (-2.016, pass).",
+      "result": "partial"
     }
   ],
   "outcome": {
     "validation": {
-      "date": "2026-12-12",
+      "date": "2026-12-24",
       "model": "it-cinquecento",
       "file": "validation.tsv",
       "tokens": 2151,
@@ -157,24 +163,24 @@
       "nulls": {
         "random keys": {
           "n": 200,
-          "mean": -3.286,
-          "sd": 0.123,
-          "max": -2.985,
+          "mean": -3.287,
+          "sd": 0.124,
+          "max": -2.987,
           "z": 10.3,
           "p": 0.005
         },
         "shuffled refit": {
           "n": 6,
-          "mean": -2.588,
-          "sd": 0.013,
-          "max": -2.574,
-          "z": 44.5,
+          "mean": -2.578,
+          "sd": 0.007,
+          "max": -2.57,
+          "z": 83.6,
           "p": 0.1429
         }
       },
-      "power": -2.436,
+      "power": -2.481,
       "verdict": "pass",
-      "notes": "claimed per-occurrence score -2.016; polyphony 0.0; 74 unread tokens left out; annealer on the real text from random keys reached -2.436"
+      "notes": "claimed per-occurrence score -2.016; polyphony 0.0; 74 unread tokens left out; annealer on the real text from random keys reached -2.481"
     },
     "class": "read in part",
     "key": "partial",
@@ -186,10 +192,10 @@
       "transcription",
       "decipherment with ambiguous key"
     ],
-    "fraction_read": 0.804408,
+    "fraction_read": 0.808589,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "The 80.44% applies only to the edited c. 193v (reading_193v.md), 292 of at least 363 cipher words. It contains 1,927 of the dispatch’s 4,446 figures (43%). The larger c. 193r (2,218 figures) and the three shorter passages have literal decodes only.",
+    "fraction_read_source": "All five cipher-bearing folios (4,446 figures) now have strict editions: 659 of at least 815 counted cipher words (80.86%, 156 holes), comprising c. 193v (292/363, unchanged), c. 193r (317/392, reading_193r.md), and cc. 192v, 194r, 195r (50/60, reading_short.md).",
     "verification": [
       "historical consistency",
       "statistical test"
@@ -242,7 +248,7 @@
     "texts": [
       {
         "doc": "2341",
-        "label": "Edited c. 193v only (43% of the figures). Literal decode only for c. 193r and the other passages",
+        "label": "c. 193v (1,927 of 4,446 figures)",
         "transcription": "transcription.txt",
         "decryption": [
           "decryption.txt",
@@ -256,8 +262,41 @@
         "holes": 71,
         "read_share": 0.804408,
         "summary": "Serristori relays reports of preparations in Castro and passes on news from Captain Franciosino of Perugia.",
-        "note": "The 80.44% word count covers only c. 193v. The full B replay and the revised verso units are supplied separately. Capitalized doubts are explicit holes. Each V.E. counts as two words and each bare gap as one, making 363 a minimum denominator.",
+        "note": "Covers c. 193v (unchanged baseline edition). The full B replay and the revised verso units are supplied separately. Capitalized doubts are explicit holes. Each V.E. counts as two words and each bare gap as one, making 363 a minimum denominator.",
         "reading_review": {"grade": "B", "by": "PR review of #2029 (AI agent, for the maintainers); not a person", "reader_kind": "model", "independent": true, "date": "2026-12-16", "note": "Read reading_193v.md and translation_193v.md against decryption.txt: the Italian builds sentences (Siena/Castro fort, ladders and bridges, Captain Franciosino at Montefiascone and Bolsena) with the holes marked; 19 of 31 sentences clean in the diagnostic. Reran replay.py, edition_audit.py (292/363, 71 holes, 0 silent changes) and SHA256SUMS: all reproduce. The share is one word above 80% and covers c. 193v only (43% of the figures); c. 193r is a literal decode. Scans not opened."}
+      },
+      {
+        "doc": "2341-193r",
+        "label": "c. 193r (2,218 of 4,446 figures)",
+        "transcription": "transcription.txt",
+        "decryption": [
+          "decryption.txt",
+          "marked_193r.txt"
+        ],
+        "reading": "reading_193r.md",
+        "translation": "translation_193r.md",
+        "language": "it",
+        "state": "read in part",
+        "cipher_words": 392,
+        "holes": 75,
+        "read_share": 0.808673,
+        "summary": "Serristori outlines a plan with Captain Francioso, the Cardinal and Signor Santa Fiore, Paolo Giordano Orsini's territory at Baccano, and Signor Alberto da Sipicciano to intercept French money consignments.",
+        "note": "Covers all 25 cipher lines of c. 193r using table B, 96 = lo, 17 = da (a|da in table B) at L14 and L18, blind-confirmed 85 = n at L21 (tanta), and the checked dot mark 9 = su at L11 (sul). L20 [efetuassi] and singleton table-B entries [ocasione] and [burle] stay bracketed; capitalized doubts ([?Pavolo], [?Roma], [?Sipiciano]) are explicit holes."
+      },
+      {
+        "doc": "2341-short",
+        "label": "cc. 192v, 194r, 195r (301 of 4,446 figures)",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading_short.md",
+        "translation": "translation_short.md",
+        "language": "it",
+        "state": "read in part",
+        "cipher_words": 60,
+        "holes": 10,
+        "read_share": 0.833333,
+        "summary": "Three short cipher inserts amid clear text: Cardinal Ferrara's departure (192v), Bernardo and de Serragli (194r), and l'Orso di Venetia (195r).",
+        "note": "Audited directly against table B in decryption.txt with no dot overrides: c. 192v (25/29), c. 194r (21/27), c. 195r (4/4)."
       }
     ],
     "key_file": [
