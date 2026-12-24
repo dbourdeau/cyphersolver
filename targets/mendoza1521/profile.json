@@ -1,0 +1,118 @@
+{
+ "schema_version": 1,
+ "target": "mendoza1521",
+ "title": "Francisco de Mendoza to Chièvres, Guadalajara, 12 March 1521 (AGS PTR,LEG,2,86,2): key from the clear text",
+ "documents": [
+  {
+   "id": "1521-03-12",
+   "read": "read",
+   "shelfmark": "Archivo General de Simancas, PTR,LEG,2,86,2 (PARES 12990026), views 2-4",
+   "date": "12 March 1521",
+   "year": 1521,
+   "country": "Spain",
+   "route": "Francisco de Mendoza, Guadalajara -> Guillaume de Croy, lord of Chièvres",
+   "places": {"from": "Guadalajara", "to": "unknown"},
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": ["separate folio", "printed edition"],
+    "source": "Sheet f. 141 of the same file (views 5-6); Danvila, Historia crítica y documentada de las Comunidades de Castilla, vol. III, pp. 537-538.",
+    "partial": false
+   },
+   "length": {"tokens": 2090, "distinct": 46, "unit": "symbols", "measured": true, "file": "transcription.txt"},
+   "transcription": {
+    "by": "llm from images",
+    "source": "Screen captures of the PARES viewer at 100%; not in this repository. Origen de los datos: Ministerio de Cultura.",
+    "image_quality": "good",
+    "notes": "Two agents of the same model, by shape, without the clear text: 15 differences in 2,090 signs. No person has checked them."
+   }
+  }
+ ],
+ "system": {
+  "types": ["homophonic"],
+  "summary": "35 signs: 31 for 18 letters, three for each vowel and one for each consonant, and 4 nulls.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 35,
+  "diacritics": {"used": true},
+  "homophones": {"used": true},
+  "nomenclator": {"present": false},
+  "nulls": {"present": true},
+  "key_order": "random",
+  "word_division": "none",
+  "notes": "i = i, j, y; u = u, v; c = c, ç; n = n, ñ."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "where": "Danvila, Comunidades de Castilla, vol. III, pp. 536-538; also in clear on f. 141 of the file. No key found.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": ["images", "known plaintext"],
+  "attack": "archive decipherment",
+  "human_role": "Brice Dudout directed the work. Claude Opus agents transcribed the pages, took the key from the clear text and wrote the files. No person has checked them.",
+  "tools": ["PARES viewer", "verification/check_key.py"],
+  "models": ["claude-opus-5-6"],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "technique": ["plaintext matching"],
+   "what": "Views 2-3 aligned with Danvila's text, one value per sign.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "what": "Frozen key on view 4, held out, 370 signs: 0.964 of the letters; best of 200 shuffled keys 0.259. The analyst knew the clear text; the copyists did not.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "literature search",
+   "what": "Text in Danvila. No key in this repository, Cryptiana (three Spanish pages) or the DECODE pages seen. Kolosova, Bergenroth and Alcocer not consulted.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "key_evidence": "Key taken from views 2-3, frozen, then applied once to view 4: 0.964 of the letters, best of 200 shuffled keys 0.259.",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key taken from the clear text of the passage, which is on a sheet of the same file and in Danvila's edition.",
+  "first_break": false,
+  "contribution": ["transcription", "key recovered"],
+  "verification": ["contemporary decipherment", "matched control"],
+  "provenance": "mixed",
+  "credits": [
+   {"who": "danvila", "role": "prior solution", "date": "1898", "note": "Printed the letter with the cipher passage in clear.", "source": "Comunidades de Castilla, vol. III (Memorial Histórico Español XXXVII, 1898), pp. 536-538"},
+   {"who": "contemporary", "role": "prior solution", "date": "1521", "note": "The clear text on f. 141. Its hand and exact date are not established.", "published": false},
+   {"who": "danvila", "role": "key or decipherment used", "date": "1898", "note": "His text was aligned with the signs to take the key."},
+   {"who": "dudout", "role": "transcription", "date": "2026-12-24", "note": "Brice Dudout, with Claude Opus agents: transcription, and key taken from the clear text."}
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "1521-03-12",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "contemporary": "clear_text.txt",
+    "reading": "reading/reading_es.md",
+    "translation": "reading/translation_en.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.982,
+    "cipher_words": 493,
+    "holes": 9,
+    "note": "The text was already known. decryption.txt is the unedited output of the key.",
+    "summary": "Mendoza tells Chièvres who wants the archbishopric of Toledo in March 1521: the duke of the Infantado's view, the bishop of Zamora's attempts and the bishop of Córdoba's candidature."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No solution is claimed."
+ }
+}
