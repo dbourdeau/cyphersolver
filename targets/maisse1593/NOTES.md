@@ -122,8 +122,8 @@ the doubtful signs listed under Remaining gaps.
 
 ## Remaining gaps
 
-- the cipher lines of ff. 406 and 410-411 have one blind reading each - blocker: not-attempted; next step, a second reading (the catalogue and line crops make it quick)
-- signs the readers could not separate reliably: `y` (o) from Tomokiyo's y-sign, `a~` alone, `1`, `4` (about 200 signs, 3%) - blocker: illegible; values come from the copies
+- the settled transcription of 24 Dec 2026 (`verification_kubafracek/`) is not yet in the main files, and 54 places in it stay open - blocker: workable
+- signs not settled: `a~` alone, `1`, `4` - blocker: illegible; the `y` sign was separated into two signs on 24 Dec 2026 (last section)
 - three copy readings open (fol. 172v l. 24, 193v l. 24, 194v l. 24); "Gien-ne" (fol. 195v) not identified - blocker: illegible
 
 ## Escalation
@@ -229,3 +229,36 @@ Source: one of five plates, each showing only the framed sign and reference shap
 **Decision by Daniel Bourdeau, 1 Dec 2026 (issue #1061): no change.** The three confirmed signs agree with the transcription as it
 stands; the two "4?" of l.5 stay open. Transcription, reading and counts unchanged. Recorded by Claude (AI agent) for Daniel
 Bourdeau.
+
+## Second blind reading of the cipher lines, 24 Dec 2026
+
+Done by Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek). No human palaeographer took part. Files are in `verification_kubafracek/`; no image is in the repository. It builds on Andrew Beling's transcription, catalogue, key and copy text (`beling/`) and on Tomokiyo's key. Both readings were made by AI models with the same sign names, so errors common to such readers would not show.
+
+**Blind step.** All 148 cipher lines (f. 406r l. 13 and ll. 23-43, f. 406v, ff. 410r l. 10 to 411v l. 3) were read from the Gallica images (canvases 457, 458, 461-463). The file is `blind_transcription.txt`, SHA-256 `44b4134ad18321e8144f3704224bed5baf3d8ebe56648df7fe7ed83ee6181e39`. Seen by then: the sign catalogue (shapes only), the comment lines of the existing transcription files, one clear-text sentence of f. 406 and the length of the f. 410 block; no cipher row, key value, decryption or printed edition. That it came first rests on our own record.
+
+**Comparison** (`compare.py`): 6,267 aligned signs, 5,840 with the same name (0.932). Of 379 places that differ, 265 change the value under the key (f. 406r l. 13 not counted). Each was looked at again at higher zoom (`corrections.tsv`): the blind reading is kept in 102, the existing one in 98, a third in 11, and 54 stay open (blots, the binding, faint strokes; the existing sign is kept there). `settled_transcription.tsv` is the result. The two "4?" of f. 410v l. 5 are still not settled.
+
+**Match with the clear copies** (`settle_and_test.py`, letters of the decryption that equal the copy):
+
+| reading | key | f. 406 | ff. 410-411 |
+|---|---|---|---|
+| existing | unchanged | 2,509/2,768 (0.906) | 4,526/4,983 (0.908) |
+| blind | unchanged | 2,566/2,773 (0.925) | 4,538/4,941 (0.918) |
+| settled | unchanged | 2,543/2,761 (0.921) | 4,585/4,972 (0.922) |
+| settled | with the three values below | 2,565/2,763 (0.928) | 4,630/4,974 (0.931) |
+
+These are in-sample: the key was built on these lines and this copy, and the copy was open when the differences were settled. "Unchanged" gives the new shape names the value of the sign they were filed under (`yu`, `y` = o; `yy+` = et; `6b+` = a).
+
+**Which shapes can be told apart.** The copy letter was taken with the sign itself masked. The y, yy and 6b groups were then sorted a second time from crops in shuffled order, without name, line or copy on the crop (`shape_sort.tsv`); the sorter had already seen the first alignments, so this is a consistency check and not a blind test. The chances quoted are for shuffled labels within each group. There are no held-out lines to test on.
+
+- **`y` is two signs.** With a head like u (`yu`, 66 places) the copy has o in 52 and y or i alone in none. With a head like v (`y`, 59 places) the copy has y in 39, i in 11 and o alone in none (chance 5e-26). This is Tomokiyo's own distinction: he draws the first under o and the second under y. The u-headed form is found on f. 406 and f. 410r only.
+- **A crossed `yy` is mm.** The copy has mm at all 7 places (f. 406v ll. 12, 22; f. 410v l. 24; f. 411r ll. 4, 26, 27, 29: commerce, hommes, commandemens, commencer, nommer, commung, nommez) and at none of the 41 plain `yy`, which are et (chance 1.4e-8). New value; the earlier files have it as `yy`, `Y`, `eps` and `x s5`.
+- **`6b` with a bar on top is nn.** The copy has nn at all 4 places (f. 406v ll. 6, 16; f. 410v l. 31; f. 411r l. 21: ennemis, annee, personne, honneur) and at none of the 8 without the bar, which are a (chance 0.002). Tomokiyo has the barred sign under n.
+- `ſı` at f. 411r ll. 4 and 16, drawn alike, stands where the copy has "donner" both times. Proposed only: two places.
+- `eps` is not found: of the two places with that name in the existing files, f. 406r l. 31 is the dotted C (luy, as in the copy) and f. 410v l. 24 is the crossed `yy`. `curl` (leur) and `Dot` (les) differ by the dot; six signs named `Dot` have none, and the copy has leur at three of them.
+- `1`: a free-standing full stroke is o (f. 406: 7 clear places). Many `1`s of the existing files are a dot or the entry stroke of the next letter and stand for nothing in the copy.
+- `a~` alone: aduis at f. 410r ll. 18 and 25; the other two places are doubtful. `4`: only 2 places are left and neither gives q. Neither sign can be settled from these leaves.
+
+**What changes in the text.** `copy_letters_changed.tsv` lists every run of copy letters gained or lost (178 letters newly matched, 18 no longer). Words that now come out include commerce, commandemens, commencer, nommez, ennemis, honneur, personne, "qu'il y a desia", "leurs despeches", "des diguieres". The French of the readings is that of the copy, so it does not change. The decryption is unspaced, so sure, probable and unread words cannot be counted from a file and no word count is given.
+
+The transcriptions, key, readings and `fraction_read` in the main files were left as they are. The first gap above (one blind reading) is now covered by a second reading, and of the second gap the `y` part is settled. Still open: the 54 places, `4`, `a~` alone, and the three copy readings of Brienne 13, which were not looked at.

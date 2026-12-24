@@ -338,6 +338,12 @@
    "kind": "verification",
    "what": "Decision by Daniel Bourdeau, 1 Dec 2026 (issue #1061), recorded by Claude (AI agent) for him: Brice Dudout's blind human shape check of f. 410v (l.12 rank 6 and l.16 rank 11 a~, l.29 rank 41 uy confirmed; l.5 '4?' twice not settled) changes nothing; transcription, reading and counts unchanged.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Second blind sign-by-sign transcription of all 148 cipher lines of ff. 406 and 410-411 by Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek), compared with Andrew Beling's: 5,840 of 6,267 aligned signs equal (0.932). Of 265 places that change the value, 102 go to the blind reading, 98 to the existing one, 11 to a third, 54 open. Key unchanged, the settled reading matches the copies at 0.921 (f. 406) and 0.922 (ff. 410-411), in-sample. The y sign is two shapes, u-headed = o and v-headed = y/i (as in Tomokiyo's key); crossed yy = mm (7 of 7 places) and barred 6b = nn (4 of 4) are proposed; with these 0.928 and 0.931. Files in verification_kubafracek/; main files, key and fraction_read unchanged. AI-assisted, no human palaeographer.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -513,14 +519,14 @@
   "fraction_read_source": "beling/results/full_decryption.txt, 12 Nov 2026: 7,035 of 7,751 decrypted letters (0.908) equal the letters of the clear copies (f. 406 0.906, f. 410 0.908); built on the same lines, so in-sample; on the 84 held-out lines 0.894. The contributor's own figure, 0.989 (0.994 with the nine judged values), counts signs that take any value (6,166 of 6,238 by the mechanical rule) and is not a read share.",
   "gaps": [
    {
-    "item": "the cipher lines of ff. 406 and 410-411 have one blind reading each",
-    "blocker": "not-attempted",
-    "detail": "next step: a second reading (the sign catalogue and line crops make it quick); beling/, 12 Nov 2026"
+    "item": "the settled transcription of 24 Dec 2026 is not yet in the main files; 54 places in it stay open",
+    "blocker": "workable",
+    "detail": "second blind reading done (KubaFracek, verification_kubafracek/settled_transcription.tsv, corrections.tsv): agreement 0.932; match with the clear copies 0.921 and 0.922 with the key unchanged"
    },
    {
-    "item": "signs the readers could not separate reliably: y (o) from Tomokiyo's y-sign, a~ alone, 1, 4 (about 200 signs, 3%)",
+    "item": "signs not settled: a~ alone, 1, 4",
     "blocker": "illegible",
-    "detail": "values come from the copies (beling/README.md section 8)"
+    "detail": "the y sign is two signs, o (u-shaped head) and y or i (v-shaped head), 24 Dec 2026; a~ alone and 4 occur too few times to settle, and many 1s are only strokes"
    },
    {
     "item": "three copy readings open (fol. 172v l. 24, 193v l. 24, 194v l. 24); 'Gien-ne' (fol. 195v) not identified",
