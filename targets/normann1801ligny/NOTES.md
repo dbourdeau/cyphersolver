@@ -29,7 +29,7 @@ This section describes the table of 201 entries, now `november1801/frozen/key_93
 | code words | 22 | 25 | | |
 | three-letter nulls | 2 | 7 | | |
 
-- Numbers up to 207: one letter each, with many homophones (ten or more for e), or nothing. "Sure" for numbers means at least two occurrences agreeing and at least 80 % of all occurrences. A null seen once is only the best alignment.
+- Numbers up to 207: one letter each, with many homophones (ten or more for e), or nothing. "Sure" for numbers means at least two occurrences agreeing and at least 80 % of all occurrences. A null seen once is only the best alignment. In No 1, 146 different numbers occur, 41 of them once; 61 between 1 and 207 do not occur, and 77 was left without a value.
 - Codes of one to three letters: words. "Sure" means that the place of the code between known words isolates its meaning; "probable" that the meaning was shared out inside a group of codes.
 - Three-letter codes beginning with b or c, and `qla`: nulls.
 
