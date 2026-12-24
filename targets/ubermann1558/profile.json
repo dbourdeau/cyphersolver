@@ -1,0 +1,260 @@
+{
+ "schema_version": 1,
+ "target": "ubermann1558",
+ "title": "Barber surgeons' sign cipher in three Heidelberg recipe books",
+ "documents": [
+  {
+   "id": "541",
+   "read": "read",
+   "shelfmark": "Heidelberg, Universitätsbibliothek, Cod. Pal. germ. 541, ff. 48r, 50r, 56ar",
+   "date": "about 1560",
+   "year": 1560,
+   "country": "Germany",
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio",
+     "printed edition"
+    ]
+   },
+   "length": {
+    "tokens": 357,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://digi.ub.uni-heidelberg.de/diglit/cpg541"
+   }
+  },
+  {
+   "id": "556",
+   "read": "read",
+   "shelfmark": "Heidelberg, Universitätsbibliothek, Cod. Pal. germ. 556, part II, ff. 62r-101r",
+   "date": "1553 to 1563",
+   "year": 1560,
+   "country": "Germany",
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 392,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://digi.ub.uni-heidelberg.de/diglit/cpg556"
+   }
+  },
+  {
+   "id": "755",
+   "read": "read",
+   "shelfmark": "Heidelberg, Universitätsbibliothek, Cod. Pal. germ. 755, ff. 1r-21v",
+   "date": "1558",
+   "year": 1558,
+   "country": "Germany",
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 661,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://digi.ub.uni-heidelberg.de/diglit/cpg755"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One sign for one letter, for key words inside clear German. Some words use a second alphabet, letters in a 3 by 3 grid with dots.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 23,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "unknown",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "found": "before attempt",
+   "where": "Two hidden words stand in clear on 541 f. 49v, and the Heidelberg catalogue of 2014 prints the three enciphered headings of 541 in clear. No key in print was found; Schofer 2003 was not seen.",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Tarruck Wheeler directed the work and sent it (issue #3592). No person has checked it.",
+  "models": [
+   "Claude Opus 5.6, Dec 2026: transcription, key, reading, translation"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "crib",
+   "what": "Two words in clear on 541 f. 49v and the three headings printed in the catalogue give 18 signs.",
+   "result": "worked",
+   "technique": [
+    "crib testing"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "what": "The same signs read 556 and 755; k, x and q were added there.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "hypothesis",
+   "what": "A 3 by 3 grid with dots in the usual order of letters gives erseicum in the margin of 556 f. 71r. The empty grid was then found on 755 f. 6v.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Review: count reproduced (284 words, 3 unsure). The parallel copies of three recipes were compared in the transcription. The scans were not opened.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Two enciphered words written in clear on f. 49v of the same book, with three headings printed in the library's catalogue.",
+  "key_evidence": "One key reads three books; words hidden in one copy of a recipe are clear in another.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "first_break": "unknown",
+  "fraction_read": 0.989,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "count.py: 281 of 284 enciphered words sure; 281 of 289 with five unread groups as holes",
+  "credits": [
+   {
+    "who": "tarruckwheeler",
+    "role": "new cipher with solution",
+    "note": "Transcription, key, reading and translation, with Claude Opus 5.6 (issue #3592)",
+    "date": "2026-12-24"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "541 f. 56ar, signs of another kind before the heading",
+    "blocker": "no-key-material"
+   },
+   {
+    "item": "faint or small groups: 541 f. 48r, 556 f. 71r, 755 ff. 6r and 6v",
+    "blocker": "illegible"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "541",
+    "label": "Cod. Pal. germ. 541: a blessing, two tests and a plaster",
+    "transcription": "transcription.txt",
+    "decryption": "transcription.txt",
+    "reading": "reading_541.md",
+    "translation": "translation_541.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 0.976,
+    "cipher_words": 82,
+    "holes": 2,
+    "summary": "A blessing against enemies, two tests for women and a plaster for stab wounds.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3592 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "Three pages of connected German; the words in cipher fit the clear words around them. Two groups are not read. The scans were not opened."
+    }
+   },
+   {
+    "doc": "556",
+    "label": "Cod. Pal. germ. 556, part II: sixteen pages of recipes",
+    "transcription": "transcription.txt",
+    "decryption": "transcription.txt",
+    "reading": "reading_556.md",
+    "translation": "translation_556.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 0.987,
+    "cipher_words": 76,
+    "holes": 1,
+    "summary": "Recipes of town surgeons; the hidden words are ingredients, among them arsenic.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3592 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "Clear recipes with hidden ingredients that fit. The English gives one recipe in full and the others by their hidden words. The scans were not opened."
+    }
+   },
+   {
+    "doc": "755",
+    "label": "Cod. Pal. germ. 755: David Übermann's recipe book",
+    "transcription": "transcription.txt",
+    "decryption": "transcription.txt",
+    "reading": "reading_755.md",
+    "translation": "translation_755.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 0.962,
+    "cipher_words": 131,
+    "holes": 5,
+    "summary": "A wood cure and a mercury salve for syphilis, a charm to stop blood, and plasters.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3592 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "Connected German. Three words unsure and two groups not read. The English gives three texts in full and the others by their hidden words. The scans were not opened."
+    }
+   }
+  ]
+ }
+}

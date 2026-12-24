@@ -1,5 +1,20 @@
 # Minensonderkommando Bulgarien — Six Mixed Telegrams (January–April 1917, Catalogue #12025)
 
+Status: in progress. By the published code values 100 of 123 groups (81.3%) are read. Nos. 383, 319 and 60 are read (two, one and two groups open, under the floor for short texts); Nos. 315, T. 1102 and T. 949 are read in part. T. 1102 also survives in clear on frame 362.
+Method: read after matching with key from external sources (Code 2500, published by George Lasry on ww1ciphers.com).
+Catalogue: 12025.
+
+[Transcription](transcription.txt) · [code values used](confirmed_vocab_12025.json) · [key output](decryption.txt) · [reading](reading.md) · [English](translation.md) · [check](verify_12025.py)
+
+## Checked in the review of PR #3568 (24 Dec 2026, an AI agent)
+
+- `verify_12025.py` runs and gives the counts below.
+- Four of the 64 published values were compared with the message pages they cite (01168, 15075, 26729 and, through Code 18470, 01470): all four agree.
+- A group is read here only when the published book gives its value. The groups marked BRACKETED, PT_CORROB, GARBLE_CORR and UNRESOLVED (23 of 123) are open; their words in the reading are marked. So the "TOTAL SOLVED" line of the table below is an upper figure, not the share read.
+- Seven groups were read again on the film with the code or the clear copy in view (see Transcription doubts); without them 93 groups are read.
+- Nineteen groups of T. 1102 have a published value, and each fits the clear copy as the contributor gives it. Five of them were read again on the film with that copy in view, so 14 are an independent check of the key.
+- Not checked: the film frames.
+
 ## Summary
 Six mixed German plaintext/cipher telegrams from the war-diary appendix (*Anlage 2 zum Kriegstagebuch*, `A.III.9`, 1 Jan–5 Jun 1917) of the Imperial German Navy's *Minensonderkommando Bulgarien* (M.S.B. / M.S.K.B.), preserved in **NARA RG 242, microfilm T1022, roll 278, NAID 336084781, frames 345, 370, 377, 384, 399, and 421** (123 transcribed cipher groups; 86 unique codes after 7 verified manuscript reading restorations, 87 unique in raw transcript).
 
@@ -25,13 +40,13 @@ False-friend dictionary collisions from telegraph garbles (`09470`, `41919`) and
 | **PT_CORROB** (empty block, NARA plaintext identification) | **2/86 (2.3%) / 2/123 (1.6%)** | 2/87 (2.3%) / 2/123 (1.6%) |
 | **GARBLE_CORR** (original telegraph/scribal garbles recovered) | **4/86 (4.7%) / 4/123 (3.3%)** | 4/87 (4.6%) / 4/123 (3.3%) |
 | **UNRESOLVED** (4 unattested on f377 + unrecovered count `09470`) | **5/86 (5.8%) / 5/123 (4.1%)** | 12/87 (13.8%) / 12/123 (9.8%) |
-| **TOTAL SOLVED** | **81/86 (94.2%) / 118/123 (95.9%)** | **75/87 (86.2%) / 111/123 (90.2%)** |
+| **All but UNRESOLVED (upper figure)** | **81/86 (94.2%) / 118/123 (95.9%)** | **75/87 (86.2%) / 111/123 (90.2%)** |
 
 ---
 
 ## Documents, Readings, English Translations, and Line-by-Line Decryptions
 
-### 1. `nara242-102` — No. 383 (13 April 1917, Frame 345) — **Read (22/22 cipher groups)**
+### 1. `nara242-102` — No. 383 (13 April 1917, Frame 345) — **Read (20/22 groups)**
 - **Source**: [NARA NAID 336084781, frame 345](https://catalog.archives.gov/id/336084781?objectPage=345) (*M.S.B. to Marine-Attaché Sofia, for Admiralstab, S.K. Türkei, V.O. II. bulg. Armee*)
 - **German Reading**:
   > An Marine-Attaché Sofia. Für Admiralstab, S.K. Türkei, V.O. II. bulg. Armee. X. bulg. Division beabsichtigt weitere Minen legen vor [?Lef]teros Bucht und Cerpandi Fluß. Absendung weiterer 40 U. 20 Minen nach [?Drama]. Vorschlag wird übersandt. — M.S.B. Nr. 383.
@@ -67,7 +82,7 @@ False-friend dictionary collisions from telegraph garbles (`09470`, `41919`) and
 
 ---
 
-### 2. `nara242-103` — No. 319 (30 March 1917, Frame 370) — **Read (12/12 cipher groups)**
+### 2. `nara242-103` — No. 319 (30 March 1917, Frame 370) — **Read (11/12 groups)**
 - **Source**: [NARA NAID 336084781, frame 370](https://catalog.archives.gov/id/336084781?objectPage=370) (*M.S.B. to Marine-Attaché Sofia, for Marineamt / S.K. Türkei & V.O. II. bulg. Armee*)
 - **German Reading**:
   > Telegramm 30/III.17. An Marineattaché Sofia. I. Erbitte Auskunft über Standort über am 13.III. mit Nr. 233 bestellten Minen. Benötige sie dringend. II. Für Marineamt. Minenplan [?Cavalla] genehmigt. Bitte um weitere 60 U. 20 Minen, beschleunigt ebenfalls nach Badoma. Bitte S.K. Türkei und V.O. II. bulg. Armee. — M.S.B. 319.
@@ -93,7 +108,7 @@ False-friend dictionary collisions from telegraph garbles (`09470`, `41919`) and
 
 ---
 
-### 3. `nara242-104` — No. 315 (29 March 1917, Frame 377) — **Read in part (17/21 cipher groups; 4 unattested groups)**
+### 3. `nara242-104` — No. 315 (29 March 1917, Frame 377) — **Read in part (15/21 groups)**
 - **Source**: [NARA NAID 336084781, frame 377](https://catalog.archives.gov/id/336084781?objectPage=377) (*M.S.B. to Marine-Attaché Sofia, for Admiralstab, S.K. Türkei & V.O. II. bulg. Armee*)
 - **German Reading**:
   > An Marine-Attaché Sofia. Für Admiralstab, S.K. Türkei und V.O. II. bulg. Armee. Minenplan Dedeagatsch und [?Porto] [?Lagos] mit Flugzeug verloren. Flugstation drahtet: "[?Trümmer], Flugmaschine bei Kap Fener [04263] [11453]. Minenplan also keineswegs in Feindes Hand geraten." X. bulg. Division benachrichtigt: beabsichtige Minen [03172] [39296] legen, wenn kein Gegenbefehl. — M.S.B. Nr. 315.
@@ -128,7 +143,7 @@ False-friend dictionary collisions from telegraph garbles (`09470`, `41919`) and
 
 ---
 
-### 4. `nara242-105` — T. 1102 (received 24 March 1917, Frame 384) — **Read (27/27 cipher groups; verbatim plaintext found on frame 362)**
+### 4. `nara242-105` — T. 1102 (received 24 March 1917, Frame 384) — **Read in part (19/27 groups); clear copy on frame 362**
 - **Source**: [NARA NAID 336084781, frame 384](https://catalog.archives.gov/id/336084781?objectPage=384) (*Arnim, Sofia, relaying Sonderkommando Türkei telegram to M.S.B.*)
 - **Archival Plaintext Counterpart (Frame 362, *Konstantinopel, 21.III.1917, B.Nr. 1646, p. 72*)**:
   > *"Für M.S.B. Seflugstation Xanthi meldet: Zwischen Kap Fener und Apostoli Rocks Minensperre in cirka 1/2 sm Ausdehnung parallel der Küste gefunden. Ungefähr durch Flugzeug festgestellte Lage 40.55 nord und 25.15 ost. Sonderkommando"*
@@ -170,7 +185,7 @@ False-friend dictionary collisions from telegraph garbles (`09470`, `41919`) and
 
 ---
 
-### 5. `nara242-106` — T. 949 (11 March 1917, received 13 March 1917, Frame 399) — **Read (17/18 cipher groups; 1 garbled count)**
+### 5. `nara242-106` — T. 949 (11 March 1917, received 13 March 1917, Frame 399) — **Read in part (14/18 groups)**
 - **Source**: [NARA NAID 336084781, frame 399](https://catalog.archives.gov/id/336084781?objectPage=399) (*Arnim, Sofia, relaying Marineamt A.VI.S. 4324 to M.S.B., B.No. 235*)
 - **German Reading**:
   > Aus Sofia v. 11.III. Marineamt A.VI.S. 4324 telgt: [09470] Minen [?U]/20 und 60 Minen [?C]/77 gingen ab 8. März v. W'haven. Posen 8795, Saarbrücken 6128, Altona 4892, München 36099, Cassel 11256. Wann sollen [Minen? ← garbled 37292] nach Badoma abgehen? — Arnim T. 949.
@@ -202,7 +217,7 @@ False-friend dictionary collisions from telegraph garbles (`09470`, `41919`) and
 
 ---
 
-### 6. `nara242-107` — No. 60 (**9 January 1917**, Frame 421) — **Read (23/23 cipher groups)**
+### 6. `nara242-107` — No. 60 (**9 January 1917**, Frame 421) — **Read (21/23 groups)**
 - **Source**: [NARA NAID 336084781, frame 421](https://catalog.archives.gov/id/336084781?objectPage=421) (*M.S.K.B. to Marine-Attaché Sofia for Sonderkommando Türkei; header clearly dated `Geheim! 9 Januar 1917`, correcting catalogue date `31 January 1917`*)
 - **German Reading**:
   > An Marine-Attaché Sofia für Sond. Türkei. 2589. Verwendung [?E]-Minen in Dedeagatsch möglich, jedoch nach Ansicht Admiralstabs u 20 Minen genügen. Bitte Übersendung von C. 77 und u 20 Minen gem. dortigem Telegramm S.K. 28 D. v. 3.I. weil handlicher. In Kavala kommen nur u 20 Minen in Frage. Absendung erster Transport 5 Tage nach [?Abgang] [...]. — M.S.K.B. Nr. 60.
@@ -258,13 +273,29 @@ False-friend dictionary collisions from telegraph garbles (`09470`, `41919`) and
 - `37292` (`nara242-106`, f399 line 6) - read: `37292` (probable scribal/telegraph garble for `37273 = mine -n`); checked: image, decode; HD crop clearly writes `37292`.
 
 ## Remaining gaps
-1. **`04263?` (`18470:07193`) and `11453?` (`18470:06783`) on `nara242-104` (frame 377)**: Correspond to `angetrieben` in the plaintext report on frame 364, but `04263?` is heavily faded and both slots are unattested in the 9,955-entry public `Code 18470` / sister-code corpus (`ww1ciphers.com`). Blocker: physical codebook inspection (TNA ADM 223 / HW 7 or PA AA `Code 18470` pages 067 and 071) or a clearer copy of telegram No. 315.
-2. **`03172` (`18470:23052`) and `39296` (`18470:22376`) on `nara242-104` (frame 377)**: Clearly legible on HD scan, but both slots are unattested in the 9,955-entry public corpus (intra-block ranges: `23051=. < 23052` on p. 230; `22374=ausgezeichnet < 22376 < 22377=auszug` on p. 223). Blocker: physical codebook pages 223 and 230.
-3. **`09470` on `nara242-106` (frame 399)**: Clearly written as `9470`, which collides with `wunderlich ::` (`18470:14550`). The intended U/20 mine count shipped from Wilhelmshaven on 8 March 1917 is not stated in plain in the adjacent frames checked (`f359`, `f335`, `f400`). Blocker: locating the Marineamt A.VI.S. 4324 shipping manifest or Sofia War Diary copy.
+
+- 04263 and 11453 (frame 377) - blocker: open-codes; no published value; the clear report on frame 364 has *angetrieben* here
+- 03172 and 39296 (frame 377) - blocker: open-codes; no published value
+- 09470 (frame 399) - blocker: open-codes; the value *wunderlich* makes no sense where a number of mines is needed
+- 14 groups with a proposed word (42025, 15881, 16005, 43608, 19451, 31530, 01351, 03433, 35006 twice, 36202, 29054, 26696, 02776) - blocker: open-codes; the words come from the alphabet, the clear copy or the file index
+- 14178, 41919, 37292 and 38694 - blocker: open-codes; garbled in the telegram
+
+## Escalation
+
+- [x] siblings: the file index (frames 265-267) and the replies on frames 369 and 400
+- [x] clear-pages: frames 362 and 364
+- [x] known-keys: Code 2500 fits without encipherment
+- [x] print: none found
+- [n/a] key-rebuild: the book is known; only the open values are missing
+- [x] retry: the doubtful groups read again on the film by the contributor
 
 ## Conditions of Use of Images & Sources
 - **Archival Images**: All manuscript scans are public-domain U.S. National Archives and Records Administration (NARA) digitized microfilm frames (RG 242, T1022, roll 278, NAID 336084781), linked via NARA catalog URLs and not committed to git. No reuse or AI-analysis restrictions apply.
 - **Codebook Citations**: Individual word attestations cite specific public message pages on George Lasry's [The WWI Cipher Repository](https://www.ww1ciphers.com/) (`ww1ciphers.com/message/...`). No bulk codebook tables or crawler caches are included in this release package (`confirmed_vocab_12025.json` contains exclusively the 86 codes appearing in #12025).
+
+## Credit
+
+Kosuke Hatai (roiponn), with Gemini models: identification of the code, second look at the film, reading and translation, PR #3568 and issue #3563. George Lasry: Code 2500 and Code 18470, [The WWI Cipher Repository](https://www.ww1ciphers.com/code/2500). Catalogue entry and first transcription: the maintainers' sweep of December 2026.
 
 ## Tools & Independent Audit
 - **Tools used**: AI assistance (Gemini models for cryptanalysis, manuscript inspection, and independent adversarial audit), pure Python 3 standard library (`verify_12025.py`), and macOS `sips` for lossless HD crop and gamma contrast enhancement of NARA TIF scans.

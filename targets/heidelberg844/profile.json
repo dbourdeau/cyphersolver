@@ -1,0 +1,150 @@
+{
+ "schema_version": 1,
+ "target": "heidelberg844",
+ "title": "A question about a prisoner in cipher, Heidelberg, Cod. Pal. germ. 844, f. 11r",
+ "documents": [
+  {
+   "id": "f11r",
+   "read": "read",
+   "shelfmark": "Heidelberg, Universitätsbibliothek, Cod. Pal. germ. 844, f. 11r",
+   "date": "16th century",
+   "year": 1550,
+   "country": "Germany",
+   "language": "German",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 33,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://digi.ub.uni-heidelberg.de/diglit/cpg844/0025",
+    "notes": "One sign is half lost at a seam."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One sign for one letter, with dots between the words.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 15,
+  "diacritics": {
+   "used": "unknown"
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "unknown",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "where": "The Heidelberg catalogue of 2016 (p. 665) mentions a line in secret writing without a reading. Web search and the HCPortal register: nothing.",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Tarruck Wheeler directed the work and sent it (issue #3598). No person has checked it.",
+  "models": [
+   "Claude Opus 5.6, Dec 2026: transcription, key, reading, translation"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "hypothesis",
+   "what": "The pattern of the sixth word fits one of 43,778 old German word forms, gefengknus. The other words follow from der, aus and ob.",
+   "result": "worked",
+   "technique": [
+    "repeat/pattern analysis",
+    "manual reconstruction"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Review: key replayed on the 33 signs as sent. The scan was not opened and the word list test was not run again.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Word patterns and sense. The parallel question in clear on f. 87v was found afterwards.",
+  "key_evidence": "Ten of the 15 letters come two or more times and fit each time.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "first_break": true,
+  "fraction_read": 0.857,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "6 of 7 words; Mentzer is a hole (short-text rule)",
+  "credits": [
+   {
+    "who": "tarruckwheeler",
+    "role": "new cipher with solution",
+    "note": "Transcription, key, reading and translation, with Claude Opus 5.6 (issue #3598)",
+    "date": "2026-12-24"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "the name Mentzer: a half lost sign, and two signs that occur only here",
+    "blocker": "too-short"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f11r",
+    "label": "The line above the charts",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 0.857,
+    "cipher_words": 7,
+    "holes": 1,
+    "floor_used": true,
+    "summary": "A question for an oracle: will the man from Mainz get out of prison?",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3598 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "One German question that fits the page of oracle charts. The name rests on sense, and the last two words are clumsy. The scan was not opened."
+    }
+   }
+  ]
+ }
+}
