@@ -64,7 +64,7 @@ A second agent copied the clear (views 4-5) from the images without seeing the f
 
 ## November 1801: the same key opens dispatches 3, 4, 5 and 11 (folder `november1801`)
 
-Four more dispatches of Bü 710, all from Paris: No 3 (2 Nov, views 7-8), No 4 (4 Nov, views 11-12), No 5 (6 Nov, views 14-16) and No 11 (16 Nov, views 51-53). 3603 cipher groups were copied by one agent who had neither key nor clear. The clears of the time for No 4, No 5 (its first page) and No 11 (complete) were copied by another agent told to use neither the cipher nor the key; the ciphered page stands beside the clear on some views. All copies were hashed before the key was applied. The text is known in clear. For No 3 no clear is at hand: views 9-10, where one would be expected, were not seen.
+Four more dispatches of Bü 710, all from Paris: No 3 (2 Nov, views 7-8), No 4 (4 Nov, views 11-12), No 5 (6 Nov, views 14-16) and No 11 (16 Nov, views 51-53). 3603 cipher groups were copied by one agent who had neither key nor clear. The clears of the time for No 4, No 5 (its first page) and No 11 (complete) were copied by another agent told to use neither the cipher nor the key; the ciphered page stands beside the clear on some views. All copies were hashed before the key was applied. The text is known in clear. No 3 has its clear too (views 9 right, 10 and 11 left); an earlier version of these notes said it had none. It was copied after the key was completed and serves as a test, below.
 
 **Reading test** (`november1801/frozen/PROTOCOL2.md`, hashed first). The key of commit 9307f2ae, unchanged; letters scored as German or French, against 2000 shuffled keys. Required: above all controls and z of 4 or more.
 
@@ -96,11 +96,17 @@ Limits: this measure was announced in an addendum, after the decoded text and th
 - Three-letter codes in ba., ca. and ql.: nulls, very frequent in No 5 and No 11.
 - With it 3123 of the 3603 groups have a value (86.7 %): No 3 388 of 492, No 4 603 of 701, No 5 1251 of 1401, No 11 881 of 1009.
 
-**No 3 without a clear.** What the key gives fits the German in clear on the sheet, for example (capitals: ciphered; spelling normalised):
+**No 3, a test kept apart** (`november1801/no3_test`). No 3 gave the key no value. Its clear, "ad No 3", was copied by a new agent who saw neither cipher nor key. The completed key was then applied unchanged, with a protocol hashed before the clear was opened (`PROTOCOL3.md`): the decoded text is placed in order along the whole clear, no cutting by hand, nothing left out.
 
-- und selbst BAYERN HAT KEIN GEHEIMEN [`cv`, perhaps `cr` Artikel]
-- das SCHICKSAL GEISTLICHER CHURFÜRSTEN NICHT ENTSCHIEDEN IST
-- mit dem allgemeinen Ausdruck einer [`atl` `vh`] ET DE FAVORISER EN GÉNÉRAL LES INTÉRÊTS DE LA MAISON DUCALE begnügen müssen
+| No 3, against 1000 shuffled keys | letters from numbers | best control | letters of code words | best control |
+|---|---|---|---|---|
+| announced measure (copy of the clear stopped at view 10) | **246 of 289 (85.1 %), pass** | 52.6 % | **280 of 422 (66.4 %), fail** (70 % required) | 60.0 % |
+| same, cipher cut where that copy stops (announced) | 235 of 245 (95.9 %) | 53.9 % | 259 of 324 (79.9 %) | 62.7 % |
+| whole cipher, whole clear (added after the result) | **304 of 315 (96.5 %)** | 54.0 % | 347 of 436 (79.6 %) | 60.1 % |
+
+The first line is low because the last page of the clear (view 11 left) had not been recognised; the verdicts are left as announced. The last line also has the five ciphered lines of view 9 left, copied by the author of the measure after reading the clear. The author had read the decoded text before; key and earlier copy were not changed. The letters of the words are held down by abbreviations and other spellings in the clear (*H. v. W.* for the code *Herzog von Würtemberg*). The controls stand high because the text may skip freely along the clear.
+
+The clear also shows a slip in the copy of the cipher: the group copied `Rd` in points 3 and 4 is `zd`, *Marcoff*, not `rd`, *geheim*. The hashed copy is unchanged.
 
 The four decryptions are unedited (`november1801/decryption_nr*.txt`); the German in clear between the groups was not copied. They are filed as decoded, not read.
 
@@ -116,7 +122,7 @@ Checked on 24 Dec 2026: targets, catalogue and leads of this repository, open an
 - 16 numbers between 1 and 207 have no value (4, 63, 86, 87, 95, 113, 115, 129, 132, 137, 139, 143, 156, 183, 196, 206) - blocker: no-key-material
 - 9, 24, 51, 53, 59, 78, 106, 112, 119, 147 and 200 open; 480 groups of the November dispatches without a value, mostly code words - blocker: open-codes
 - November dispatches: cipher copied once; German in clear not copied, so no running text - blocker: not-attempted
-- Views 9-10, 13 and 17 (clear of No 3, ends of the clears of No 4 and No 5) not seen - blocker: not-attempted
+- Views 13 and 17 (ends of the clears of No 4 and No 5) not used yet - blocker: not-attempted
 - Other ciphered dispatches of Bü 710 (views 18 to 150) not copied; some have a clear copy (ad No. 14, 15, 16, 20, 26, 29) - blocker: not-attempted
 - E 70 a Bü 469 (cipher of the Paris legation, 1801-1811, named in `abel1797`) may hold the original table - blocker: not-attempted
 

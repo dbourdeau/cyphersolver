@@ -40,7 +40,7 @@
   {
    "id": "dispatch3",
    "read": "not read",
-   "shelfmark": "HStA Stuttgart, A 16 a Bü 710, views 7-8 (No 3)",
+   "shelfmark": "HStA Stuttgart, A 16 a Bü 710, views 7-9 (No 3)",
    "date": "2 Nov 1801",
    "year": 1801,
    "country": "Germany",
@@ -53,9 +53,9 @@
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
-     "none"
+     "separate folio"
     ],
-    "source": "none at hand; views 9-10 not seen"
+    "source": "clear of the time, \"ad No 3\", views 9 right, 10 and 11 left (november1801/no3_test)"
    },
    "length": {
     "tokens": 492,
@@ -288,6 +288,16 @@
    ],
    "what": "Key completed on the four dispatches with a clear: 191 numbers and 132 code words.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Completed key, unchanged, on No 3, which gave it no value, against its clear copied by a new agent. Announced measure: numbers 246 of 289 (85.1 %, best of 1000 shuffled keys 52.6 %), pass; code words 280 of 422 (66.4 %, best 60.0 %), fail (70 % required), the copy of the clear lacking its last page. With the whole clear: 304 of 315 (96.5 %) and 347 of 436 (79.6 %).",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -347,7 +357,7 @@
     "blocker": "open-codes"
    },
    {
-    "item": "dispatches of Bü 710 after view 53 and between views 18 and 32 not copied; views 9-10, 13 and 17 not seen",
+    "item": "dispatches of Bü 710 after view 53 and between views 18 and 32 not copied; views 13 and 17 (ends of the clears of No 4 and No 5) not used yet",
     "blocker": "not-attempted"
    }
   ],
@@ -374,7 +384,8 @@
     "decryption": "november1801/decryption_nr3.txt",
     "language": "de",
     "state": "decoded, not read",
-    "note": "388 of 492 groups have a value. No clear at hand (views 9-10 not seen)."
+    "note": "388 of 492 groups have a value. Already known in clear.",
+    "contemporary": "november1801/no3_test/Nr3-clair.txt"
    },
    {
     "doc": "dispatch4",
