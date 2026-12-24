@@ -14,7 +14,7 @@ Status: read in part (79 of 91 cipher words, 86.8%, strict count of 24 Dec 2026)
   - "zur": R4536's 0 carries two marks (z in the alphabet), seen on image 0248 under the decipherer's z, which he wrote
     over an n. R4500 has a plain 0.
   - "Landtstand" (the estates): R4500 gives W = t where R4536's W carries two dots (no value; the decipherer wrote H),
-    and R4536 gives a clear 0 where R4500's sign is a 0 crossed by a stroke of the gloss above.
+    and R4536 gives a clear 0 where R4500's sign looks like a 0 crossed by a stroke of the gloss above.
   - "fast begriffen": 2 = f (the alphabet's small 2) for three of the 2s; with r the run gives "rast begrirren", no
     German (lexicon check). Replaces "[?das] [?begehren]".
   - "dagegen": R4500's signs (plain 5) and R4500's own gloss; it replaces "[?Stände] gegen", whose "ren" belongs to
@@ -23,6 +23,9 @@ Status: read in part (79 of 91 cipher words, 86.8%, strict count of 24 Dec 2026)
   - "Keiser.": marked 9 = k (as in unbekandt) and a hook for the abbreviation.
   - "conjuncturn gelegen": R4500's signs; the old "[?ungelegen]" rested on a blot over the decipherer's letter.
     "was an dessen ... gelegen" = how much depends on it.
+- **Gaps of the 12 Dec list closed by the second copy:** the end of cipher line 1 (~9 signs) now reads "Landtstand
+  inhaeriren" from both copies; the two theta / d-shaped-s places of line 2 are settled by R4536, which has a clear theta
+  in "noch" and theta then d-shaped s in "dcs..." (the run itself stays a hole).
 - **Total: 79 of 91 cipher words (86.8%).** Not the read bar. Every hole that remains is a word whose letters the signs
   of both copies do not give: clerk's slips on clear signs (seit, zuhahl, dossen, nichan, allerhocstg', maiesten,
   uaiern, afl), the run "dcshall ue(d)r ru(d)r" before brachten, and "kan", where the copies differ (R4536 [k]rn, R4500
