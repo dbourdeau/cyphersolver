@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "target": "rossia1920no367",
+  "title": "Dispatch 367 to Litvinov, Moscow to Copenhagen, 20 February 1920 (ROSSIA 22910, catalogue 12227): column order recovered from the ciphertext alone, read in part",
+  "documents": [
+    {
+      "id": "12227",
+      "read": "read in part",
+      "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.653 part 3, PDF p. 10, dispatch 367, series 251, radio 1420, indicator 22910",
+      "date": "1920-02-20",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Moscow (sender not named; Chicherin inferred from the series) → Maxim Litvinov",
+      "places": {
+        "from": "Moscow",
+        "to": "Copenhagen"
+      },
+      "language": "Russian in Latin transliteration",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear Polish reception heading, address, indicator and dated close survive on the intercept sheet. No parallel plaintext was located for this dispatch."
+      },
+      "length": {
+        "tokens": 901,
+        "distinct": 26,
+        "unit": "letters",
+        "measured": true,
+        "file": "verification/ct367.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=10",
+        "notes": "Transcription of the wbh_x1 lane (research/hunt_2026-12-23/wbh_x1/transcriptions.py, '367'), unchanged: 182 groups, six of 6 letters and eight of 4. Frozen cleaning to 910 cells (901 letters and 9 jokers) in verification/PROTOCOLE.md. Not collated again against the scan for this target."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "ROSSIA single columnar transposition over Russian in Latin letters: width 26, 35 full rows, 910 cells (indicator 22910 = key 22, 910 cells). Order in key.json, rossia1920 convention.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 26,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "partial"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "Searched on 24 December 2026: catalogue.json (entry 12227, status open), targets/ and research/ of the repository, and the issues and pull requests of dbourdeau/cyphersolver for 12227, dispatch 367, series 251, 22910, ROSSIA and Litvinov: no reading. The vetting of the entry (23 December 2026) found no publication and tried the 172 held orders without result. Dokumenty vneshnei politiki SSSR II and the British decrypts (TNA HW 12) were not searched."
+    },
+    "inputs": [
+      "transcription",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Brice Dudout chose the target and set the rules. No person has checked the transcription against the scan or the Russian reading.",
+    "tools": [
+      "verification/src/tr.c (simulated annealing, 4-grams)",
+      "verification/src/prep.py",
+      "verification/src/evalr.py",
+      "fit.py (reading aid, after the test)",
+      "check.py"
+    ],
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-24",
+    "last_date": "2026-12-24"
+  },
+  "solution": [
+    {
+      "date": "2026-12-23",
+      "kind": "transcription",
+      "what": "182 groups transcribed from PDF p. 10 by the wbh_x1 lane (vetting of catalogue entry 12227); held orders tried at vetting: none reads it.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "literature search",
+      "what": "Prior art searched in the repository, the catalogue and the issues and pull requests of dbourdeau/cyphersolver: no reading of dispatch 367.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "hypothesis",
+      "what": "Indicator 22910 read as key 22 and 910 cells (as 43975 and 9986 in #3351); cleaning frozen to 910 cells; protocol hashed (SHA-256 ad17dcd5...) before any computation on 367, after tuning on 6608, 9497 and one artificial text.",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "control",
+      "what": "Positive controls, blind, before the target: 6608 (W 25, 100%), 9497 (W 29, 100%), synA26 (W 26, 92.0%), synB24 (W 24, irregular grid, 92.6%).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "solver",
+      "what": "Widths 21 to 26 searched (27 to 29 not finished): best width 26, score -3.307, against -4.19 to -4.31 at other widths and -4.21 at best for shuffled ciphertexts nos. 0-3; margin 0.90 (threshold 0.30).",
+      "result": "worked",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "control",
+      "what": "Held-out rows 26-35: the order found on rows 1-25 alone is the same (4 seeds of 4); on rows 26-35 it scores -3.343, against -4.713 at best for 200 random orders and -4.575 at best for 200 shuffled ciphertexts.",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "reading",
+      "what": "Word-by-word reading after the test, helped by fit.py (positions of the extra or missing letter in the 14 defective groups, order fixed): 147 words, 57 sure, 49 probable, 31 restored, 10 unresolved.",
+      "result": "partial",
+      "technique": [
+        "contextual inference",
+        "language-model scoring"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Column order (width 26) recovered by simulated annealing on the ciphertext alone, under a protocol hashed before the computation, with positive controls, shuffled ciphertexts and a held-out portion.",
+    "first_break": true,
+    "key_evidence": "Margin 0.90 over the best shuffled ciphertext (threshold 0.30); same order from rows 1-25 alone; on rows 26-35 -3.343 against -4.713 (200 random orders) and -4.575 (200 shuffles). Widths 27-29 and shuffles 4-7 not run.",
+    "contribution": [
+      "key recovered"
+    ],
+    "verification": [
+      "matched control",
+      "statistical test",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "validation": {
+      "date": "2026-12-24",
+      "verdict": "pass",
+      "notes": "Protocol decision rule met (verification/RESULTAT.md, French). check.py reproduces the ciphertext, both decryptions and the word counts. Departures from the protocol are stated in NOTES.md."
+    },
+    "credits": [
+      {
+        "who": "dudout",
+        "role": "solution",
+        "date": "2026-12-24",
+        "note": "protocol, column order, controls, reading and translation by Claude agents run by Brice Dudout"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "the CAW-WBH series and the catalogue, whose wbh_x1 lane (project, Claude Opus 5.6 swarm) transcribed and vetted entry 12227"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "I.301.8.653 part 3, PDF p. 10"
+      },
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "note": "targets/rossia1920: published orders of 6608 and 9497 used as positive controls, and its key convention"
+      },
+      {
+        "who": "agp1p7",
+        "role": "key or decipherment used",
+        "note": "#3351 and #3334: ciphertext-only columnar breaks of the ROSSIA family and the reading of an indicator as key number and cell count (43975, 9986), applied here to 22910"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "10 unresolved and 31 restored words",
+        "blocker": "illegible",
+        "detail": "single reception; slips of the copy (u/n, c/e, n/m). A collation of the 14 defective groups and of the doubtful letters against the scan may settle some."
+      },
+      {
+        "item": "widths 27 to 29 and shuffles 4 to 7 not run",
+        "blocker": "workable",
+        "detail": "the run was stopped before the end; it does not change the order found"
+      }
+    ],
+    "fraction_read": 0.721088,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "reading.tsv, counted by check.py: 106 of 147 words read as sense (57 sure + 49 probable); 31 restored, 10 unresolved.",
+    "key_file": "key.json",
+    "texts": [
+      {
+        "doc": "12227",
+        "label": "Dispatch 367 to Litvinov, Moscow to Copenhagen, 20 February 1920",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian",
+        "state": "read in part",
+        "read_share": 0.721088,
+        "cipher_words": 147,
+        "holes": 41,
+        "summary": "Recognition of Kopp as plenipotentiary for prisoner-of-war affairs; Müller's request to confirm the telegram; Kopp to be declared plenipotentiary for all matters, with the right to use cipher; agreement to exchange correspondents with the Frankfurter Zeitung on condition of the use of radio; Litvinov's proposal to unify the philanthropic missions accepted; the guests in Moscow go hungry. To be continued."
+      }
+    ]
+  }
+}
