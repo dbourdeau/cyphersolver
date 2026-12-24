@@ -76,13 +76,13 @@
     {
       "id": "bil15_erskein_063L",
       "read": "read",
-      "shelfmark": "Stockholm, Riksarkivet, SE/RA/1133/1133.08/~/17 (1645), image series R0001382, enclosure Bil. N:o 15, image 00063 left (dated 2 July 1645 on 00064R)",
+      "shelfmark": "Stockholm, Riksarkivet, SE/RA/1133/1133.08/~/17 (1645), image series R0001382, enclosure Bil. N:o 16, image 00063 left (dated 2 July 1645 on 00064R)",
       "date": "1645-07-02",
       "year": 1645,
       "country": "Sweden",
-      "route": "Alexander Erskein (Transylvanian camp near Tyrnau) -> Lennart Torstenson",
+      "route": "Alexander Erskein (Transylvanian camp near Strasa) -> Lennart Torstenson",
       "places": {
-        "from": "Tyrnau (Trnava / Drnfa)",
+        "from": "camp near Strasa",
         "to": "Brno"
       },
       "language": "German",
@@ -111,13 +111,13 @@
     {
       "id": "bil15_erskein_063R",
       "read": "read",
-      "shelfmark": "Stockholm, Riksarkivet, SE/RA/1133/1133.08/~/17 (1645), image series R0001382, enclosure Bil. N:o 15, image 00063 right (dated 2 July 1645 on 00064R)",
+      "shelfmark": "Stockholm, Riksarkivet, SE/RA/1133/1133.08/~/17 (1645), image series R0001382, enclosure Bil. N:o 16, image 00063 right (dated 2 July 1645 on 00064R)",
       "date": "1645-07-02",
       "year": 1645,
       "country": "Sweden",
-      "route": "Alexander Erskein (Transylvanian camp near Tyrnau) -> Lennart Torstenson",
+      "route": "Alexander Erskein (Transylvanian camp near Strasa) -> Lennart Torstenson",
       "places": {
-        "from": "Tyrnau (Trnava / Drnfa)",
+        "from": "camp near Strasa",
         "to": "Brno"
       },
       "language": "German",
@@ -282,6 +282,146 @@
         "image_quality": "good",
         "notes": "Single-pass AI reader transcription from full-resolution crops (472 tokens on 086R + 675 tokens on 088R, including 88 lowercase letter null tokens); no human palaeographer checked the signs."
       }
+    },
+    {
+      "id": "bil15_erskein_057R_060R",
+      "read": "read",
+      "shelfmark": "Stockholm, Riksarkivet, SE/RA/1133/1133.08/~/17 (1645), image series R0001382, enclosure Bil. N:o 15, images 00057 right to 00061 left",
+      "date": "1645-07-01",
+      "year": 1645,
+      "country": "Sweden",
+      "route": "Alexander Erskein (Transylvanian camp) -> Lennart Torstenson",
+      "places": {
+        "from": "Strasa",
+        "to": "Brno"
+      },
+      "language": "German",
+      "cleartext_in_document": "interspersed",
+      "pages": 8,
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Cipher passages between clear text; no gloss used. Three opening words on 057R have pencil glosses, seen while transcribing."
+      },
+      "length": {
+        "tokens": 885,
+        "distinct": 100,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_057R_060R.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF scans R0001382",
+        "image_quality": "good",
+        "notes": "Blind to the decoding, by Claude (Anthropic) through Claude Code; no human palaeographer checked the signs. Second pass on 058L only."
+      }
+    },
+    {
+      "id": "bil16_erskein_064L",
+      "read": "read",
+      "shelfmark": "Stockholm, Riksarkivet, SE/RA/1133/1133.08/~/17 (1645), image series R0001382, enclosure Bil. N:o 16, image 00064 left",
+      "date": "1645-07-02",
+      "year": 1645,
+      "country": "Sweden",
+      "route": "Alexander Erskein (Transylvanian camp) -> Lennart Torstenson",
+      "places": {
+        "from": "Strasa",
+        "to": "Brno"
+      },
+      "language": "German",
+      "cleartext_in_document": "interspersed",
+      "pages": 1,
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Cipher passages between clear text; no gloss used."
+      },
+      "length": {
+        "tokens": 669,
+        "distinct": 104,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_064L.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF scans R0001382",
+        "image_quality": "good",
+        "notes": "Blind to the decoding, by Claude (Anthropic) through Claude Code; no human palaeographer checked the signs. Second pass on 064L; with 058L 1018/1019 signs agree."
+      }
+    },
+    {
+      "id": "bil23_sigismund_080L_080R",
+      "read": "read",
+      "shelfmark": "Stockholm, Riksarkivet, SE/RA/1133/1133.08/~/17 (1645), image series R0001382, enclosure Bil. N:o 23, image 00080 left and right",
+      "date": "1645-07",
+      "year": 1645,
+      "country": "Sweden",
+      "route": "Prince Sigismund Rákóczi -> Lennart Torstenson",
+      "places": {
+        "from": "Transylvanian camp",
+        "to": "Brno"
+      },
+      "language": "Latin",
+      "cleartext_in_document": "interspersed",
+      "pages": 2,
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Cipher passages between clear text; no gloss used."
+      },
+      "length": {
+        "tokens": 1102,
+        "distinct": 105,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_080L_080R.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF scans R0001382",
+        "image_quality": "good",
+        "notes": "Blind to the decoding, by Claude (Anthropic) through Claude Code; no human palaeographer checked the signs. Second pass on 080R: 444/445 signs agree."
+      }
+    },
+    {
+      "id": "bil29_rakoczi_087L_088L",
+      "read": "read",
+      "shelfmark": "Stockholm, Riksarkivet, SE/RA/1133/1133.08/~/17 (1645), image series R0001382, enclosure Bil. N:o 29, images 00087 left to 00088 left",
+      "date": "1645-07-28",
+      "year": 1645,
+      "country": "Sweden",
+      "route": "Prince George I Rákóczi (camp at Holíč) -> Lennart Torstenson",
+      "places": {
+        "from": "Holíč (Holič)",
+        "to": "Brno"
+      },
+      "language": "Latin",
+      "cleartext_in_document": "interspersed",
+      "pages": 3,
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Cipher passages between clear text; no gloss used."
+      },
+      "length": {
+        "tokens": 1718,
+        "distinct": 99,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_087L_088L.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF scans R0001382",
+        "image_quality": "good",
+        "notes": "Blind to the decoding, by Claude (Anthropic) through Claude Code; no human palaeographer checked the signs. Second pass on 087R: 719/720 signs agree. 137 null letters are not counted in tokens."
+      }
     }
   ],
   "system": {
@@ -410,6 +550,16 @@
       ],
       "what": "Write-up check: Szilágyi, Actes et documents (Budapest 1874), cited in the pencil note on R0001382_00065, located online (MEK 08524, MTAK REAL-EOD 769) but not opened; the comparison stays open. The three open gaps marked not-attempted (continuation pages, Szilágyi, human sign check) were relabelled workable: they can still be worked and none is part of the eight documents counted.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Four further texts in the same key transcribed blind (057R-060R, 064L, 080L-080R, 087L-088L; 4,374 numeric groups) and decoded with the unchanged key.tsv: 0 of 1,000 shuffled keys as good for any of the four. New values 3 = x (five places) and 102 = y instead of j; 219 is France, not Prince Rákóczi. Szilágyi 1874 opened after the signs, words and values were fixed: cipher printed there with its plaintext (Croissy, January and May 1645, pp. 232, 313, 314) agrees with key.tsv in 108 of 121 letters, and no. CLVIII, the instruction for Sigismund Rákóczi, has the same points and the same five figures as Bil. N:o 23. Files in verification_kubafracek/. By Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek).",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -468,6 +618,12 @@
         "role": "solution",
         "note": "Archival discovery in R0001382, dual blind AI transcriptions of German 084R (99.57%) and Latin 079R (100.00%), zero-anchor C simulated-annealing break, two DigiCert RFC 3161 pre-registered holdouts (German z=+23.38 and Latin z=+23.86, both VALIDATED), treaty and Holíč decryptions, and full German/Latin/English readings.",
         "date": "2026-12-14"
+      },
+      {
+        "who": "kubafracek",
+        "role": "verification",
+        "note": "Four further texts in the same key (057R-060R, 064L, 080L-080R, 087L-088L): transcription, reading, English translation, control, and comparison with Szilágyi 1874. By Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz.",
+        "date": "2026-12-24"
       }
     ],
     "texts": [
@@ -499,14 +655,14 @@
           "bil15_erskein_063L",
           "bil15_erskein_063R"
         ],
-        "label": "Alexander Erskein, camp near Tyrnau, 2 July 1645: bare dispatch pages 063L-063R",
+        "label": "Alexander Erskein, camp near Strasa, 2 July 1645: bare dispatch pages 063L-063R (Bil. N:o 16)",
         "transcription": "transcription_063R.txt",
         "decryption": "decryption_063R.txt",
         "reading": "reading_063_erskein.md",
         "translation": "translation_063_erskein_en.md",
         "language": "de",
         "state": "read",
-        "summary": "Erskein reports that Imperial garrisons in Hungary keep Rákóczi from moving out, warns of Rákóczi's preference for attacking Pressburg, and exposes that France ([900]) concluded a separate treaty (ein absonderlich foedus) with Rákóczi ([219]) undermining the double obligation with Sweden ([220]), plus Rákóczi's 48,000-thaler subsidy pledge for 1,500 men.",
+        "summary": "Erskein reports that Imperial garrisons in Hungary keep Rákóczi from moving out, warns of Rákóczi's preference for attacking Pressburg, and reports that the Prince ([900]) concluded a separate treaty (ein absonderlich foedus) with France ([219]) undermining the double obligation with Sweden ([220]), plus the French envoy's pledge of 48,000 thalers a year for 1,500 men.",
         "note": "929/934 groups on 063L-063R decoded mechanically by key.tsv (220 now confirmed as Suecia; 5 remaining tokens are context-proposed 219 and 900).",
         "reading_review": {
           "grade": "B",
@@ -579,6 +735,98 @@
           "independent": true,
           "note": "Read the reading file as sentences in the stated language (German / Latin) with the English translation: coherent, scattered bracketed fixes; the reading is normalised (spacing, uu->w, scribal slips corrected in brackets). Replaces the contributor's own self-graded review, which does not count."
         }
+      },
+      {
+        "doc": [
+          "bil15_erskein_057R_060R"
+        ],
+        "label": "Alexander Erskein, camp at Strasa, 1 July 1645: complete letter (Bil. N:o 15)",
+        "transcription": "transcription_057R_060R.txt",
+        "decryption": "decryption_057R_060R.txt",
+        "reading": "reading_057R_061L_erskein_bil15.md",
+        "translation": "translation_057R_061L_erskein_bil15_en.md",
+        "language": "de",
+        "state": "read",
+        "read_share": 0.981,
+        "cipher_words": 156,
+        "holes": 3,
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #3556 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-24",
+          "note": "A long German report of an audience; the cipher phrases fit the clear sentences around them, 3 of 156 words probable, three name codes left as codes."
+        },
+        "summary": "Erskein describes his reception and audience with George I Rákóczi. In cipher: a quarrel over the first place at table with a French envoy, the Catholic councillors, the Prince's fear of the Turk, and that the Hungarians are not yet behind him."
+      },
+      {
+        "doc": [
+          "bil16_erskein_064L"
+        ],
+        "label": "Alexander Erskein, 2 July 1645: page 064L (Bil. N:o 16)",
+        "transcription": "transcription_064L.txt",
+        "decryption": "decryption_064L.txt",
+        "reading": "reading_064L_erskein_bil16.md",
+        "translation": "translation_064L_erskein_bil16_en.md",
+        "language": "de",
+        "state": "read",
+        "read_share": 0.973,
+        "cipher_words": 113,
+        "holes": 3,
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #3556 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-24",
+          "note": "Real German in long sentences, cipher and clear text joined; three words corrected or probable, names as codes."
+        },
+        "summary": "Torstenson would help with his whole army, but Sweden would have been better served by a war in Silesia; the 48,000 a year cannot be granted, and the clause on the Turk is harmful."
+      },
+      {
+        "doc": [
+          "bil23_sigismund_080L_080R"
+        ],
+        "label": "Sigismund Rákóczi, July 1645: rest of the memorandum (Bil. N:o 23)",
+        "transcription": "transcription_080L_080R.txt",
+        "decryption": "decryption_080L_080R.txt",
+        "reading": "reading_080L_080R_sigismund_bil23.md",
+        "translation": "translation_080L_080R_sigismund_bil23_en.md",
+        "language": "la",
+        "state": "read",
+        "read_share": 0.974,
+        "cipher_words": 152,
+        "holes": 4,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3556 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-24",
+          "note": "Real Latin: seven sentences of requests and complaint, with sense throughout; one word unread, three probable, many small slips of the clerk put right. The printed instruction of 13 July 1645 has the same points and figures."
+        },
+        "summary": "Asks for 100,000, 37,500 and 39,000 thalers, says Pressburg should have been taken in time, and asks for troops, a gunfounder and a miner."
+      },
+      {
+        "doc": [
+          "bil29_rakoczi_087L_088L"
+        ],
+        "label": "George I Rákóczi, Holíč, 28 July 1645: rest of the letter (Bil. N:o 29)",
+        "transcription": "transcription_087L_088L.txt",
+        "decryption": "decryption_087L_088L.txt",
+        "reading": "reading_087L_088L_holic_bil29.md",
+        "translation": "translation_087L_088L_holic_bil29_en.md",
+        "language": "la",
+        "state": "read",
+        "read_share": 0.986,
+        "cipher_words": 282,
+        "holes": 4,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3556 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-24",
+          "note": "Real Latin, but in long and involved sentences; 4 of 282 words probable, the codes 200 and 4300 open, 18 small corrections of signs."
+        },
+        "summary": "Demands 137,000 thalers under the alliance besides the 36,000, recalls that he fought without Swedish help, and doubts that any later Hungarian prince would do the same."
       }
     ],
     "key_file": [
@@ -588,24 +836,24 @@
     ],
     "gaps": [
       {
-        "item": "4 unseen codes in 1..115 (3, 5, 49, 103)",
+        "item": "codes 49 and 103 not seen; 3 = x, 5 = y and 102 = y proposed",
         "blocker": "open-codes",
-        "detail": "belong to rare letters k, x, y not encountered in these 11 pages"
+        "detail": "values of key_additions_2026-12-24.tsv, not entered in key.tsv"
       },
       {
-        "item": "Rare 3-digit nomenclator codes 219, 800, 900 on 063R and 086R",
+        "item": "Name codes 219, 800, 900, 200, 273 and 4300",
         "blocker": "too-short",
-        "detail": "proposed from context as Fürst Rákóczi (4x), Ottoman/Turkish Porte (1x), and Frankreich (1x)"
+        "detail": "from context: 219 the French envoy or France (064L has Legatus 219), 900 Prince Rákóczi (once), 800 the Turk, 200 the King of France, 273 d'Avaugour; 4300 open"
       },
       {
-        "item": "Remaining bare cipher continuation pages in R0001382 (039-041, 058, 060, 064, 080, 087L-088L)",
+        "item": "Remaining bare cipher continuation pages in R0001382 (038-040)",
         "blocker": "workable",
-        "detail": "continuation pages of the same 1645 dossiers in this same key, outside the eight documents counted here; left for follow-up (marked not-attempted until 18 Dec 2026)"
+        "detail": "articles of the treaty, same key; the other continuation pages were read on 24 Dec 2026"
       },
       {
         "item": "Comparison with Sándor Szilágyi (1874), Actes et documents, p. 319",
         "blocker": "workable",
-        "detail": "cited in a 19th-century pencil note on R0001382_00065; the volume is online (MEK 08524, MTAK REAL-EOD 769) but was not opened, so a printed text of these documents is not ruled out (marked not-attempted until 18 Dec 2026)"
+        "detail": "searched on 24 Dec 2026 in its machine-read text: none of the four new texts found; the instruction behind Bil. 23 (no. CLVIII) and two letters of Croissy with cipher in this key are printed there. The texts of 14 Dec 2026 were not searched for one by one."
       },
       {
         "item": "Human palaeographic check of transcriptions",
