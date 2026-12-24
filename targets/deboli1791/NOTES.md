@@ -179,3 +179,64 @@ What was missing was the link between these Polish texts and the cipher original
 the originals as unread cipher and the decipherments as ordinary letters. The decipherments are contemporary (the
 King's cabinet, 1791). This project found the link on 26 Oct 2026 while attempting the cipher; deboli1790 found it
 independently on 27 Oct. The sample text comes from the decipherments.
+
+## Despatch 019 read from the cipher (24 Dec 2026, KubaFracek)
+
+Work by Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek). It uses the 1791 key of this folder and the
+pairing with ZbPop 421, both from the work of Oct 2026 above, and `key_K4.tsv` of target `deboli1788` (Brice Dudout), which itself
+extends the key of `deboli1789` (Daniel Bourdeau). Those files are unchanged. No human palaeographer has checked the new reading.
+
+**Result.** The despatch of 8 March 1791 (ZbPop 5, img 0101-0106, code A throughout) is read in substance: 1,285 words, of which 1,165
+are given as sure (90.7%), 80 as probable and 40 are unread. "Sure" is this reader's own mark. No clear copy was found, so the
+reading has no outside check. Polish text `texts/019_pl.txt`, English `texts/019_en.md`.
+
+**Order of work** (our own record, `verification_kubafracek/hash_log.txt`; SHA-256 there). This NOTES.md, with the values it prints, was
+read first. Image 0101 was transcribed and hashed (6bf33ba5...) before the key tables were opened, then decoded. Images 0102-0106 were
+transcribed after that decode had been seen, so for them the transcription is not blind to the key. The whole transcription
+(7c87e1f0...) and the frozen reading (420aae55...) were hashed before clear copies and prints were searched. Three later corrections
+of the transcription are in `corrections_019.tsv`; the changes to the frozen reading are in `reading_changes_019.tsv`.
+
+**Coverage and control** (`python scripts/decode_019.py`):
+
+| text | groups | in key A, unchanged | key A + K4 | with the 20 additions |
+|---|---|---|---|---|
+| image 0101, as first transcribed | 255 | 219 (85.9%) | 252 (98.8%) | 252 (98.8%) |
+| whole, as first transcribed | 2,439 | 2,002 (82.1%) | 2,397 (98.3%) | 2,398 (98.3%) |
+| whole, corrected | 2,439 | 2,003 (82.1%) | 2,397 (98.3%) | 2,398 (98.3%) |
+
+In the last two columns a group with a mark letter may take the value of the unmarked group. The additions mostly replace values; they
+cover 72 occurrences. Coverage does not test a key, so the values were also shuffled among the groups 500 times and scored with a
+letter model made from the clear texts of 1789 and 1791 (log-probability per letter; higher is better):
+
+| text and key | true key | shuffles, mean | best shuffle | shuffles at or above |
+|---|---|---|---|---|
+| image 0101, key A | -2.410 | -2.600 | -2.391 | 2 of 500 |
+| whole, key A | -2.411 | -2.612 | -2.420 | 0 |
+| whole, A + K4 | -2.466 | -2.786 | -2.589 | 0 |
+| whole, with additions | -2.464 | -2.802 | -2.601 | 0 |
+
+A second pass over image 0104 gave the same number for 386 of 388 groups. It was made by the same reader after the decode, from new
+crops, so it is not independent. Both differences are one question: `907b`/`906` here is probably **90b** (dzi in K4).
+
+**ZbPop 421 item 039 belongs to despatch 001, not to 019 or 014.** The undated item 039 (k. 113-114, img 0142-0144, "z Portą. Czystą to iest
+kontradykcyą...") is the continuation of the decipherment of 001 (4 Jan 1791). It follows `groups_001.txt` from about group 630
+("z por | Pol | . | 2169 | ą | to | iest | kon | tra | dy | k | cyą") to near the end (Igelstrom's starosties in Samogitia). This explains why
+item 088 looked short for 2,202 groups. It was matched by reading, not aligned group by group. Item 003 (img 0009-0011) shows only an
+envelope and scraps. So 014 and 019 remain without a partner in ZbPop 421.
+
+**Key additions** (`key_additions_019.tsv`). 13 values are shown by 001 against item 039 (among them 1385 = st, 1260 = ri, 130 = enie,
+110 = ę, 2162a = czn, 645 = Litewsk beside "my"). 7 rest on two or more places of 019 only, which is context and weaker (1043 = osob,
+1404o = szcze, 1127 = Pan and others). Several replace values that `align/` marks [?]; `align/` itself is not changed.
+
+**What it says.** Surprise that the King did not confirm Rosenkrantz's news of preliminaries at Sistova; Potemkin expected; praise for the project
+submitted by the Vice-Chancellor (Podkanclerzy), in six numbered points: the end of the liberum veto, a quick settlement of
+government, taxes and army, the two Deputations and a bishop Deboli distrusts, a man of many "metamorphoses" who may make a Marshal
+vanish, and doubts on a royal sanction. Bernstorff has written that Prussia, England and Holland mean to obtain Danzig from Poland. A postscript in another hand reports
+Potemkin's entry to Moscow and Goltz's wish to break the Austrian alliance. The groups for the bishop's name (456a) are unread.
+
+**Search for prints.** Kalinka, *Sejm Czteroletni*, was searched by keyword in the archive.org text of three volumes (names and the
+date): no quotation of this despatch was found; it does quote Deboli's report of 15 March 1791. The archive.org text of Kalinka's *Ostatnie lata*, vol. I, is
+only a fragment, so that book was **not** checked. One web search found nothing. The King's letters of March 1791 and Łojek's edition were not checked.
+
+**Left undone.** Despatch 014; a group-by-group alignment of 001 with item 039, which would give further paired values; a second
+independent reader for 019.
