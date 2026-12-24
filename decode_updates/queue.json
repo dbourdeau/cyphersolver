@@ -21246,6 +21246,24 @@
   },
   "puente1832": {
    "skip": "Not a DECODE record: CEHM-Carso I-2.5.340.1 has no DECODE or HCPortal record (searched 9 Nov 2026, known.py); nothing to correct. A new DECODE record with the 20 Dec 2026 reading (131 of 133 enciphered words) could be proposed when records can be added."
+  },
+  "maryligons1577": {
+   "writeup": "https://cyphersolver.com/maryligons1577.html",
+   "key": {
+    "none": "key recovered here from the adjacent period decipherment (SP 53/10 no. 86), checked by eye against the held key leaf DECODE R4008 (SP 53/23); targets/maryligons1577/key.tsv",
+    "lang": "EN"
+   },
+   "cite": "Boyd, Calendar of State Papers relating to Scotland, vol. V (1907), no. 260, pp. 232-233 (prints the period decipherment, which lacks the passage)",
+   "fields": {},
+   "records": {
+    "R3826": {
+     "decode_status": "N/A",
+     "proposed": "Decrypted (at the time)",
+     "note": "Mary Queen of Scots to Ligons, Sheffield, 3 Aug 1577 (TNA SP 53/10 no. 85, cipher; no. 86, period decipherment). The period decipherment lacks 129 cipher signs at cipher lines 24-25 (after 'And farther can tell you nothing'); deciphered here with a key recovered from the rest of the letter: 123 of 129 signs give the right letter (single frozen decode), one name sign on no key. Status seen on the record page 24 Dec 2026: N/A. Checks done with AI tools; no person has checked each sign by hand.",
+     "reading": "targets/maryligons1577/reading.md",
+     "sent": false
+    }
+   }
   }
  }
 }
