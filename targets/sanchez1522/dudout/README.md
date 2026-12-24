@@ -104,6 +104,11 @@ word it cannot spell is marked by hand). Markup as R9610. Counts (`scripts/count
   A second plate (2511b) settled the closed figure-eight sign written `oo`: it is the bold `OO` (g) at 22 places (*tregua*, *engaño*
   at 208v.27 instead of *danyo*, ...); the open `oo` (d) is kept at 208r.07. Again, words on agent-only places (12 of 22) are probable.
 
+## 10. R9608 — `R9608_signs.txt`, `R9608_decode_A.txt`, `R9608_reading.txt`, `R9608_text_es.md`, `R9608_en.md`, `R9608_notes.md` (24 Dec 2026)
+Alonso Sánchez to Charles V, Venice, 21 May 1522 (9/24 ff. 96r-97r). Two blind copies, one pre-registered measure (PASS), two blind readers:
+486 of 724 cipher words sure (67.1 %), read in part. `R9608_decode_B.txt` and `R9608_reading_forms.txt` use one value per sign form
+(90.2 %): a proposal, set out in `R9608_notes.md`.
+
 ## Not done
-R9603, R9604, R9608, R9609, R9611, R9612, R9618, R9620, R9623, R9628, R9630 are triaged, not read;
+R9603, R9604, R9609, R9611, R9612, R9618, R9620, R9623, R9628, R9630 are triaged, not read;
 so are the ten lot-1 records other than R9607. No new key value is applied. A second pass on the image for the † words of R9647, of R9640 ff. 140r-141r (and of R9614's other † classes) is not done; R9640 ff. 139r-139v have an independent second reading by Fable (Anthropic API, 3 Dec 2026, `R9640_signs_pass2_fable.txt`): 19 † words became probable, 15 † words where both passes see the same shape (z/d, xo/x, 3/c) are left as they were.
