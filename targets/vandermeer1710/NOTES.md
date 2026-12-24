@@ -2,7 +2,7 @@
 
 Status: **already solved at the time**: the registers have the clear text between the lines of both letters, and the resolution of 1706 has its minute in clear on the page before. New here are the transcription and a **partial key rebuilt from it**. No new reading is claimed; no write-up.
 
-Contributed by Brice Dudout, with a Claude agent (claude-opus-5-6). No person has checked the transcription or the key against the images.
+Contributed by Brice Dudout, with Claude agents (claude-opus-5-6). No person has checked the transcription or the key against the images.
 
 ## Documents
 
@@ -12,19 +12,19 @@ Two letters of the envoy of the States General in Savoy, copied in the registers
 
 | Id | Place and date | Inventory, scans | Passages in cipher | Groups | Different |
 |---|---|---|---|---|---|
-| turin | Turin, 24 May 1710, received 14 June | 11718, 403-404 | T1-T8 | 306 | 169 |
+| turin | Turin, 24 May 1710, received 14 June | 11718, 402-405 | T0-T9 | 361 | 179 |
 | maurienne | camp at St-Jean-de-Maurienne, 28 July 1708, received 17 August | 11715, 510-511 | M1-M7 | 220 | 147 |
 | resolution1706 | The Hague, 4 January 1706 | 4151, 17-18 (clear minute: 16) | R1-R2 | 418 | 202 |
 
-The Turin letter runs over scans 402-405; its date (402) and signature (405) were read only in the machine transcription (HTR) of Open Archieven. The other scans were read on the images. `maurienne` is complete.
+`turin` (complete since 24 December 2026, see "The Turin letter read again") and `maurienne` are complete. The Turin letter is addressed to a "Wel Edele Gestrenge Heer", not to the States General themselves.
 
-In 1710 he reports on a plan for a rising in Dauphiné: an agent to go back to Geneva, money, arms and powder. In 1708 he gives the plan for the next days: Rhebinder's march over Mont Genèvre to invest Exilles. In 1706 the States General answer his letter of 4 November 1705: Colonel Cavalier is to go back to the Cévennes by unknown roads, and the envoy may furnish credit at Geneva for three or four hundred pistoles more, if England bears two thirds. Dutch texts and English translations are in `reading/`.
+In 1710 he reports on an officer's proposal to stir up a rising in Dauphiné: an agent to go back to Geneva, money, arms and powder. In 1708 he gives the plan for the next days: Rhebinder's march over Mont Genèvre to invest Exilles. In 1706 the States General answer his letter of 4 November 1705: Colonel Cavalier is to go back to the Cévennes by unknown roads, and the envoy may furnish credit at Geneva for three or four hundred pistoles more, if England bears two thirds. Dutch texts and English translations are in `reading/`.
 
 The clear text between the lines **runs ahead** of the figures: it is written in one go over the first rows, and the last rows of a passage are bare. So it does not say which group stands for which letters. That had to be worked out.
 
 ## System
 
-291 different groups in the three documents (222 in the two letters, 69 more in 1706).
+294 different groups in the three documents (222 in the two letters as first read, 69 more in 1706, 3 more in the ends of the Turin letter).
 
 - **1-200**: single letters with homophones (*e* has 16 groups), a few pairs (*oo*); no alphabetical order (4038 pairs in order, 4406 against, counted on the two letters).
 - **from 205**: words in alphabetical order: 205 *aen*, 218 *aldaar*, 236 *ander*, 241 *armee*, 244 *artillerie*, 251 *betaalen*, 296 *daar*, 325 *deselve*, 351 *een*, 363 *ende*, 390 *generael*, 400 *haar*, 422 *het*, 440 *in*, 450 *is*, 470 *meer*, 499 *niet*.
@@ -67,9 +67,9 @@ The protocols (in French) were hashed locally before each run (`verification/SHA
 
 | Grade | Groups | Meaning |
 |---|---|---|
-| sure | 181 | the same value at two or more places |
-| probable | 107 | seen once, or with different values |
-| none | 3 | 48, 170, 179 |
+| sure | 187 | the same value at two or more places |
+| probable | 106 | seen once, or with different values |
+| none | 1 | 48 |
 
 Conflicts: 192 is *e* twice, but at T2.22 the clear has *na* (probably a slip for 492 *na*); 119 is *k* in *konnen* (T5.16) and *kunnen* (R1.104) but stands for the *l* of *Col* (M4.20), probably a slip of the copyist; 88 is *g* elsewhere, but M2.1 stands where the clear has *van de* (88^, perhaps with the bar left out).
 
@@ -79,7 +79,10 @@ The cipher and the clear differ in small ways: *seggen* and one *is* (T7) have n
 
 ## Transcription doubts
 
-- 52 (T2.38) - read: 6, 52; checked: image; written "6,52" with a comma between, could be taken as 652.
+- 52 (T2.38) - read: 6, 52; checked: image, decode; written "6,52" with a comma between. **A difference between copies:** two of three readers who did not know the text took it as 652. Kept as 6, 52: *persoonen* needs r and s there, and T0 has "9,12" written the same way.
+- 172^ (T0.10) - read: 172^; checked: image, decode; a small sign like a slanting cross touches the clear text above; one reader without the text read a cross. The clear has *Dauphine*. Not counted in the key or the test.
+- 65 (T9.11) - read: 65; checked: image, decode; no bar on the page, but the clear has *sullen* (65^); the bar was probably left out.
+- 30, 7 (T0.4, T0.5) - read: 30, 7; checked: image, decode; could be taken as 307 by the spacing alone.
 - 499 (T7.17) - read: 499; checked: image, decode; added small between 452 and 88, the first figure could be 1; *niet* fits.
 - 172^ (T2.10) - read: 172 with a circumflex; checked: image, decode; the same sign stands on 161 and 117 in 1708.
 - 192 (T2.22) - read: 192; checked: image, decode; does not fit *na*.
@@ -107,7 +110,20 @@ Over the 225 words of the body the two copies differ at **three places, one of t
 
 **No value of the key changes**, and the test above does not use 119^. The first copy is kept as it was hashed; the corrections are in `resolution1706_contemporary_clear.txt` and `reading/`.
 
-The figures of all three documents had one reading only, by an agent who also knew the clear text; no second reader.
+The figures of `maurienne` and `resolution1706` had one reading only, by an agent who also knew the clear text; no second reader. Those of `turin` have been read again (below).
+
+## The Turin letter read again (24 December 2026)
+
+The first copy came from images 2,000 pixels wide, scans 403-404 only. The four scans 402-405 were taken again at 5,000 pixels.
+
+- **Readers.** Two agents copied the rows of figures, each alone, without key, clear text or earlier copy. The clear text between the lines was masked; a few syllables stayed visible, and the readers said so. They are of the same model as the first copyist; no person has checked.
+- **The 306 groups of T1-T8:** both readers have the same groups as the first copy, with one difference: at T2.38 the first copy has two groups, 6, 52, and they have one, 652 (see "Transcription doubts").
+- **55 new groups**, on which the two readers agree (the sign on 172 excepted): T0 on scan 402 (20 groups), the end of T8 (7) and T9 (28) on scan 405.
+- **Test.** The published key, unchanged (`verification/key_1706_1710_frozen.tsv`), on T0 and T9, which have their own clear text and had never been copied: it covers 45 of 48 groups, and **64 of 65 letters of its values are found in order (0.985)**. Best of 200 keys with the values exchanged 0.431, mean 0.295. The bar was: above all 200, by 0.15 or more. The one letter that does not fit is 35 = t: the clear has *opstand*, the cipher *opstant*. The operator had seen the page small, with cipher and clear, before writing the protocol; the readers had not.
+- Second measure: only the values met in 1706 or 1708, on T1-T8: 329 of 350 letters (0.940), best control 0.409. Not independent, since those values were set by an agent who knew the key of 1710.
+- **Then the new groups were set against the clear.** 170 = m, 179 = a and 177 = i close *mainteneren* (written *mainteneeren*); 38 = f, 216 = *alle*. 32, 36, 49, 53, 356 and 17^ are met a second time with the same value and are now sure. 216 *alle* stands before 218 *aldaar*: one more pair against the alphabetical order. The figures on order above were not counted again.
+
+`verification/check_1710_new.py <this folder>` gives the figures again; protocol in `verification/PREREG-1710-new.md` (French, the whole file as hashed; part C is this folder, the other parts are two other folders; hashed locally, no outside time stamp).
 
 ## Prior work
 
@@ -117,7 +133,6 @@ Searched on 23 December 2026 for 1706: this repository, all pull requests and is
 
 ## Remaining gaps
 
-- Scans 402 and 405 of inv. 11718 have more groups of the Turin letter, not read on images.
 - A letter of 1707 (inv. 11713, scans 443-445 and 475) has several hundred groups with clear text in the margin; it was not used and would extend the key.
 - DECODE record 2804 should be compared.
 - The envoy's own papers are in the Nationaal Archief, 1.02.03 (A. van der Meer, 1690-1713): not looked at; the table itself may be there.

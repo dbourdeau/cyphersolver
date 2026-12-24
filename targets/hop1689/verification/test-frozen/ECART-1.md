@@ -1,0 +1,5 @@
+# Écart 1 et précisions, écrit le 2026-12-24 01:05 CET, aucun score connu, aucun mot du clair vu
+- Les deux copistes du clair n'ont trouvé aucune lettre A-D sur le papier : D n'est pas dans un fichier à part, mais dans une annexe continue (880 mots) placée dans L1_A.txt et L2_A.txt. L'agent principal n'a vu que des comptes de lignes et de mots.
+- D fait 171 des 1 271 groupes des annexes, soit les derniers 13,5 %. Si l'ordre est le même, D commence vers le mot 762 sur 880.
+- Isolement : seules les lignes jusqu'au mot 635 (L1_A ligne 172, avant la vue 0172 D) sont ouvertes d'abord. Les lignes suivantes sont ouvertes par petits pas, seulement jusqu'à la fin de C telle que la clé la prédit ; la suite reste fermée jusqu'au gel de la clé.
+- Copie du chiffre : 1 882 groupes, quatre désaccords entre les deux copies aveugles, tranchés à l'image : 0180G 3 = 57 (douteux), 0182G 17 = b185, 0183D 3 = 25 (douteux), 0183D 5 = 155. 0179D 10 = 181 (douteux) : lu 183? par les deux copistes, corrigé en 181 d'après leur seconde lecture possible, SANS nouvel examen de l'image à cette heure.

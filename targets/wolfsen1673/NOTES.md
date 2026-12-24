@@ -40,7 +40,7 @@ In table 36 the number 29 stands for both b (*Blom*, *Ratisbon*) and y (*keyserl
 
 "The march of the imperial army to the aid (or in favour) of their High Mightinesses" makes sense. The register's "neerlage tot clachten" does not. `key.tsv` follows the page and says so in its notes.
 
-The word above 366 is hard to read. Reader 1 had *faveur*, reader 2 *secours* with a doubt. A third reader, shown only the image and not told of either, first leaned to *secours* and then, on a sharper crop, called it undecidable between *secours* and *faveurs*. Both fit the sense. We leave it open.
+The word above 366 is hard to read. Reader 1 had *faveur*, reader 2 *secours* with a doubt. A third reader, shown only the image and not told of either, first leaned to *secours* and then, on a sharper crop, called it undecidable between *secours* and *faveurs*. Both fit the sense. On 24 December 2026 two more agents, shown only an enlarged crop of the 5000 px image, both gave *faveur* first, at 40 and 45%, the end of the word unclear to both. That leans to *faveur*, but we still leave it open.
 
 ## The other two cipher letters in inv. 365
 
@@ -67,7 +67,7 @@ What the register adds to the issue:
 
 ## Not checked
 
-- The numbers were copied by one reader, who knew the text. No second copy of them has been made, and no person has checked them.
+- The numbers were first copied by one reader, who knew the text. On 24 December 2026 two more Claude agents, without key or notes, copied those of scan 0062 from strips of the 5000 px image: 153 of 153 groups the same in both (best of 200 shuffled orders 0.29). The brown decipherment was visible above the numbers. The 29 numbers of scan 0063 have no second copy. Files: `../heemskerck1675/verification/blind_2026-12-24/`. No person has checked them.
 - The gloss and the register entry were copied twice, by two Claude agents. Reader 2 read the register before the gloss, so the second copy of the gloss is not blind to the text. The two differ on one word, the one above 366. All readers are Claude models.
 - The gloss is small, and some endings are supplied from the numbers (`gloss.txt`).
 

@@ -10,14 +10,20 @@ differ on it, or it is supplied from context; `[?]` is a word not read at all; `
 estimate where the groups do not divide into words). Spelling is the decode's (u for v, n or nn for ñ, the -aes
 endings), with word division added. A word whose letters are spelled by the decode but needs i where a group labelled
 `g` stands (sheet value e) is a hole: the passes do not separate the sheet's q-like `q_i` (i) from the E-row `g` (e).
-The images were not compared here (PARES is refused from this session).
+Changed on 24 December 2026 by a blind re-reading of every cipher line on the images (`../review/blind-2412/`): the
+sign-by-sign result is in `D156_transcription_reread.txt` and `D156_decryption_reread.txt`. A hole was closed only when
+both blind copies agree on all its signs and the unchanged sheet gives the word; so a bracketed word may be spelled by
+the merged decode while the two copies still differ on one of its signs. The two copies separate the sheet's `q_i` (i)
+from the E-row `g` (e): 23 places noted `g` by the passes are q, hence imbernar, dispongais, executeis, hagais,
+intentar, importa. [imbierno] twice (4.17, 5.15) is a hole since that date: both copies write the underlined sign with
+a small y, a label the sheet does not give (the passes write Y).
 
 ## Page 1 (frame 3)
 
 «El Rey. Marques de Santacruz, primo, de mi consejo de estado, mi teniente general de la mar.»
-Una de las cosas que oy me ponen en mayor cuydado es la conservacion y defensa del [estado] de Milan [?] que es sin
+Una de las cosas que oy me ponen en mayor cuydado es la conservacion y defensa del estado de Milan [?] que es sin
 duda que si franceses se uen algo desembarazados del empenno en que se hallan en Flandes [intentaran]
-[acometelle] y que este sera su mayor [designio] y mas con los puestos que oy tienen ocupados y fortificados en la
+acometelle y que este sera su mayor [designio] y mas con los puestos que oy tienen ocupados y fortificados en la
 Valtolina. Esta consideracion me [ha] hecho mudar de intento en lo que ha de obrar en [primer] lugar esa armada,
 que ha de ser con la gente de ella desalojar a franceses de los pasos que tienen en la Valtolina y Grisones, y assi
 escribo al Cardenal Albornoz pida la gente que fuere menester [para] esta faccion a vos y al Marques de
@@ -30,33 +36,33 @@ año que [viene], en [?] la armada
 
 de navios redondos se embiara a Cadiz para que se junte con los que ay alli, y con mayor refuerzo si
 [conviniere] se pueda socorrer el estado de Milan o los de Flandes o obrar otros efectos [importantes] a mi
-monarquia. Las galeras haran todo el [daño] que [pudieren] en la [?] Francia entretanto que se obra la faccion
+monarquia. Las galeras haran todo el daño que [pudieren] en la [?] Francia entretanto que se obra la faccion
 de la Valtolina, y acabada aquella y entrando los tiempos en que sera menester recogerse lo haran las esquadras a
-sus puestos, [bolbiendo] a Catalunna la de España, y con ella diez [?] o [seis] galeras de Genova con todo lo
-necesario para embernar en España, porque conviene que [el] Marques de [Villafranca] se halle por lo menos con 16
-galeras para lo que se [huviere] de obrar por aca el imbierno, y [?] estas galeras que he dicho con
+sus puestos, bolbiendo a Catalunna la de España, y con ella diez [?] o seis galeras de Genova con todo lo
+necesario para imbernar en España, porque conviene que [el] Marques de Villafranca se halle por lo menos con 16
+galeras para lo que se huuiere de obrar por aca el [imbierno], y [?] estas galeras que he dicho con
 [guarnicion] [?], y todas las [demas] esquadras han de estar en orden para primero de abril, si no mandare yo que
-sea antes, y en esta conformidad es mi voluntad dispongaes y
+sea antes, y en esta conformidad es mi voluntad dispongais y
 
 ## Page 3 (frame 5)
 
-executees lo que os tocare, y tambien [advierto] al Marques de [Villafranca] que acabada la faccion de la
+executeis lo que os tocare, y tambien aduierto al Marques de [Villafranca] que acabada la faccion de la
 Valtolina, pudiendose escusar los mallorquines [del] estado de Milan, los buelba a Barcelona. Y si la faccion
 de la Valtolina [estuviese] [?] o se pudiese executar con tanta brevedad que antes de fin de agosto o a fin del
-[?] [?] vuestra, haviendo [?] la [suficiente] para [atacar] algun puesto en tierra o [islas], os encargo mucho que
-lo hagaes y soliciteis, pues quedaria todo el mes de setiembre, que sera bueno en la mar, y este año que ha entrado
-tan tarde el uerano se puede creer que tambien el imbierno [entrara] mas [?] tarde, y seria gran servicio y
-[aventajar] mucho nuestras cosas si se pudiese con esa armada [conseguir] en este mismo año lo de los pasos y el
-quedar con puesto de [importancia] en Francia, [haziendo] daño en el comercio de Francia este medio tiempo que se
+[?] [?] vuestra, haviendo [?] la [suficiente] para [atacar] algun puesto en tierra o islas, os encargo mucho que
+lo hagais y soliciteis, pues quedaria todo el mes de setiembre, que sera bueno en la mar, y este año que ha entrado
+tan tarde el uerano se puede creer que tambien el [imbierno] [entrara] mas [?] tarde, y seria gran servicio y
+[aventajar] mucho nuestras cosas si se pudiese con esa armada conseguir en este mismo año lo de los pasos y el
+quedar con puesto de importancia en Francia, [haziendo] daño en el comercio de Francia este medio tiempo que se
 executare lo de la Valtolina, de que podria
 
 ## Page 4 (frame 6)
 
-resultar que se assiguracen franceses que no [quereis] ententar otra cosa [?] puesto [en] tierra, de que naceria
+resultar que se assiguracen franceses que no quereis intentar otra cosa [?] puesto [en] tierra, de que naceria
 el hallar los mas desprebenidos quando despues se atacase.
 «Todo lo remito a vra prudencia y conocimiento de la guerra y a la del Marques de Villafranca con quien como os
 tengo dicho lo haueis de comunicar»
-y tambien de quanto emporta en el estado presente de las cosas bolber por las nuestras y hazer de manera contra
+y tambien de quanto importa en el estado presente de las cosas bolber por las nuestras y hazer de manera contra
 Francia que ellos mismos nos den satisfacion de los daños que nos han hecho [?] en quanto sea posible, que os
 encargo [?] apretadamente.
 «De Madrid a 11 de Julio de 1635. Yo el Rey. Geronimo Villanueva»
@@ -66,4 +72,9 @@ encargo [?] apretadamente.
 (3.04: pass 1 `10 16^I 16`, pass 2 `lo 16 16^I`), the [?] after la in 4.07 (a run of groups cancelled with raised
 I, T and & marks; pass 1 leaves `12 e`, pass 2 `12`), the [?] after os encargo (6.11-6.12: pass 1 `Sbar e Uhook v
 n`, pass 2 `i e i 13`). The [?] of 4.17 is `p o L 3 48 Lbar`, decoded a e n d ra + a sign with no value (extent unknown, counted as one
-word); [aventajar] in 5.16 is `v nbar o h 53 63`, decoded a u e s ta xar (s where the sense wants n).»
+word); [aventajar] in 5.16 is `v nbar o h 53 63`, decoded a u e s ta xar (s where the sense wants n).
+After the re-reading of 24 December 2026: the last sign of the [?] of 4.17 is a tall L with an extra stroke in both copies,
+no sheet value; the [?] of 6.11 starts `Uhook q_i 19 v` (u i u a) in both, with the word division and the next sign (13 or B)
+not settled. Still open because the two copies differ on one sign: [designio] (3.07), [viene] (3.22), [conviniere] (4.03),
+[importantes] (4.05), [pudieren] (4.06), [Villafranca] (3.17, 5.02), [estuviese] (5.06), [atacar] (5.09), [haziendo] (5.19),
+[?] and [en] (6.02).»

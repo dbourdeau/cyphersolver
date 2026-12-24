@@ -1,0 +1,170 @@
+{
+ "schema_version": 1,
+ "target": "lichtenthal77",
+ "title": "Two coded lines on the last page of Karlsruhe, BLB, Cod. Lichtenthal 77, f. 246v, 15th century (contributed)",
+ "documents": [
+  {
+   "id": "lichtenthal77",
+   "read": "read in part",
+   "shelfmark": "Karlsruhe, Badische Landesbibliothek, Cod. Lichtenthal 77, f. 246v",
+   "year": 1450,
+   "date": "15th century (the book is of about 1430)",
+   "country": "Germany",
+   "route": "unknown",
+   "language": "German",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment found with the text."
+   },
+   "length": {
+    "tokens": 30,
+    "distinct": 15,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BLB scan, https://digital.blb-karlsruhe.de/download/webcache/1000/1248267.",
+    "image_quality": "good",
+    "notes": "Line 1 is a pattern of letters, not a drawing of the signs; one struck-out sign is left out."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Line 2: each vowel is replaced by the next letter (a > b, e > f, i > k, o > p, u > x). Line 1 is in about 13 invented signs, a different key; its signs are given as letters in order of first appearance.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 15,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No earlier reading found by the contributor in web searches and in this repository, nor in the AI Decipherment Register (HCPortal, our copy). Heinzer and Stamm 1987 (p. 191) say only that the page is partly in secret writing.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Luca Di Santo directed the work and sent it. No person is recorded as having compared the text with the image.",
+  "tools": [
+   "decode.py (this folder)"
+  ],
+  "models": [
+   "Claude (Claude Code), version not stated, for Luca Di Santo",
+   "Claude Opus 5.6 (claude-opus-5-6): the maintainers' review and filing"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "Text typed from the page image by the contributor's AI model.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "hypothesis",
+   "what": "The vowel rule was tried directly on line 2 and fits every word. Line 1 was worked by hand from its word pattern and stays open.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "repeat/pattern analysis"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Maintainers: key applied again by script (decode.py --check). Line 2 was compared with the scan and agrees. The sign list of line 1 is plausible at the scale of the scan but was not settled sign by sign.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The vowel rule was tried directly on line 2 and fits every word. Line 1 was worked by hand from its word pattern and stays open.",
+  "key_evidence": "Line 2 is a German sentence with the plain vowel rule. For line 1 there is no evidence outside its 26 signs.",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.562,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 9 of 16 words; a word that needs a mended letter, or is doubtful or open, is a hole",
+  "verification": [
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-24",
+   "verdict": "not applicable",
+   "notes": "Line 2 uses a fixed rule; line 1 has no accepted key."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "disanto",
+    "role": "new cipher with solution",
+    "date": "2026-12-24",
+    "note": "Luca Di Santo with Claude (Claude Code): finding, transcription, key, reading and translation (issue #3486)"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "line 1, seven words in invented signs",
+    "blocker": "too-short",
+    "detail": "26 signs of about 13 kinds, each word pattern allowing several German words; the contributor found 54 fits, which agree only in \"du\", \"und dir\" and \"ander\"."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "lichtenthal77",
+    "label": "Karlsruhe, Badische Landesbibliothek, Cod. Lichtenthal 77, f. 246v",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "de",
+    "state": "read in part",
+    "read_share": 0.562,
+    "cipher_words": 16,
+    "holes": 7,
+    "floor_used": false,
+    "summary": "Under a proverb in clear stand two coded lines. The second asks God's mercy \"from house to house\"; the first is addressed to someone as \"du\" and is not read.",
+    "note": "Words are counted as the text divides them; clear words in the coded text are counted with it.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3486 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "Line 2 was compared with the scan and agrees. The sign list of line 1 is plausible at the scale of the scan but was not settled sign by sign."
+    }
+   }
+  ]
+ }
+}

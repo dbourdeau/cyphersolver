@@ -1,0 +1,169 @@
+{
+ "schema_version": 1,
+ "target": "clm28178",
+ "title": "\"Iacomina de lue bela dona\": a lady's name in vowel code in a law book, Munich, BSB, Clm 28178, 15th century (contributed)",
+ "documents": [
+  {
+   "id": "clm28178",
+   "read": "read",
+   "shelfmark": "Munich, Bayerische Staatsbibliothek, Clm 28178, ff. 48v, 51r, 103v, 126v, 148v",
+   "year": 1450,
+   "date": "15th century (the book is of the 14th)",
+   "country": "Italy",
+   "route": "unknown",
+   "language": "Italian",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment found with the text."
+   },
+   "length": {
+    "tokens": 70,
+    "distinct": 11,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BSB scan bsb00105141 (f. 51r: image 105).",
+    "image_quality": "good",
+    "notes": "Five of the copies; others (ff. 134r, 226v and more) are rubbed and not given."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Each vowel is replaced by the next letter: a > b, e > f, i > k, o > p, u > x.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 11,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "The name Jacomina was already known: a hand on f. 229v partly solves the words, and the catalogue notes it. For \"de lue, bela dona\" the contributor found no earlier reading. Not checked: Manuscripta juridica.",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Luca Di Santo directed the work and sent it. No person is recorded as having compared the text with the image.",
+  "tools": [
+   "decode.py (this folder)"
+  ],
+  "models": [
+   "Claude (Claude Code), version not stated, for Luca Di Santo",
+   "Claude Opus 5.6 (claude-opus-5-6): the maintainers' review and filing"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "Text typed from the page image by the contributor's AI model.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "hypothesis",
+   "what": "The vowel rule, common in medieval books, was tried directly and fits every word.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "repeat/pattern analysis"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Maintainers: key applied again by script (decode.py --check). The copy on f. 51r was compared with the scan and agrees; the other four copies were not opened.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The vowel rule, common in medieval books, was tried directly and fits every word.",
+  "key_evidence": "One rule fits every copy; a hand on f. 229v of the book itself writes \"Jacomina\" as its solution.",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.933,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 14 of 15 words; a word that needs a mended letter, or is doubtful or open, is a hole",
+  "verification": [
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-24",
+   "verdict": "not applicable",
+   "notes": "Fixed rule; 14 words."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bsb-catalogue",
+    "role": "prior solution",
+    "note": "Notes that a hand on f. 229v partly solves the words as \"Jacomina\"; prints the coded letters"
+   },
+   {
+    "who": "disanto",
+    "role": "new cipher with solution",
+    "date": "2026-12-24",
+    "note": "Luca Di Santo with Claude (Claude Code): finding, transcription, key, reading and translation (issue #3486)"
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "clm28178",
+    "label": "Munich, Bayerische Staatsbibliothek, Clm 28178, ff. 48v, 51r, 103v, 126v, 148v",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "read",
+    "read_share": 0.933,
+    "cipher_words": 15,
+    "holes": 1,
+    "floor_used": true,
+    "summary": "The same lady's name written again and again in a copy of Justinian's Codex. Whether \"de lue\" is a family or a place is not known.",
+    "note": "Words are counted as the reading divides them.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3486 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "The copy on f. 51r was compared with the scan and agrees; the other four copies were not opened."
+    }
+   }
+  ]
+ }
+}

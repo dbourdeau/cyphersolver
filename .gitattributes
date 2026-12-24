@@ -11,6 +11,8 @@ targets/holbeck1551/second-test-frozen/lecteurs/*.txt whitespace=-trailing-space
 
 # kasuga1904: rule, key, words and score of the 23 December 2026 test stay byte for byte; words.tsv has rows ending in tabs
 targets/kasuga1904/test-frozen/** -text -whitespace
+targets/hop1689/verification/test-frozen/** -text -whitespace
+targets/hop1689/verification/v2/** -text -whitespace
 targets/kasuga1904/test-1899/** -text -whitespace
 targets/kasuga1904/test-2/** -text -whitespace
 targets/kasuga1904/test-3/** -text -whitespace
@@ -25,6 +27,15 @@ targets/deboli1786/k4/*265*.txt whitespace=-trailing-space
 # juel1647: hashed blind copies and measurements of the 1645 letters have rows ending in a tab or a space
 targets/juel1647/christianopel_1645/** -whitespace
 
+# sfondrato1582: files hashed in FREEZE-*.txt and page1/GEL-*.txt keep their bytes (two frozen scripts end lines with a space)
+targets/sfondrato1582/scripts/*.py -text whitespace=-trailing-space
+targets/sfondrato1582/page1/** -text whitespace=-trailing-space
+targets/sfondrato1582/copies/** -text
+targets/sfondrato1582/PROTOCOL.md -text
+targets/sfondrato1582/SIGNES-2.md -text
+targets/sfondrato1582/AMENDMENT-1.md -text
+targets/sfondrato1582/CALIBRATION.txt -text
+targets/sfondrato1582/MEASURE.txt -text
 # hashed:start (tools/frozen_attributes.py --write; do not edit by hand)
 lang/* -text
 lang/lexicons/* -text
@@ -560,6 +571,8 @@ targets/hesse1620/verification/blind_letter/* -text
 targets/hesse1620/verification/key_readings/* -text
 targets/hill1893/verification/* -text
 targets/hofkriegsrat1629/* -text
+targets/hop1689/verification/v2/* -text
+targets/hop1689/verification/v2/scripts/* -text
 targets/hopken1739/* -text
 targets/hopken1739_2241/addendum_0381/verification/* -text
 targets/hopken1739_2241/verification/* -text
@@ -585,6 +598,10 @@ targets/idiaquez1577/* -text
 targets/idiaquez1577/donjuan/* -text
 targets/idiaquez1577/dudout/* -text
 targets/idiaquez1577/dudout/sign_check_2511/* -text
+targets/jablonowski1791/key/* -text
+targets/jablonowski1791/scripts/* -text
+targets/jablonowski1791/tests/pairs_1792/tx/* -text
+targets/jablonowski1791/training/* -text
 targets/jaff1883/* -text
 targets/jaff1883/evidence/* -text
 targets/jaff1883/wires/* -text
@@ -1173,10 +1190,20 @@ targets/zablocki1780/verification/v8_H3/src/* -text
 targets/zablocki1789/control65/* -text
 targets/zablocki1789/lot1/* -text
 targets/zablocki1789/lot2/* -text
+targets/zablocki1789/lot3/* -text
+targets/zablocki1789/lot3/tools/* -text
+targets/zablocki1789/lot3/transcription/* -text
+targets/zablocki1789/lot4/* -text
+targets/zablocki1789/lot4/key/* -text
+targets/zablocki1789/lot4/tools/* -text
+targets/zablocki1789/lot4/training/* -text
+targets/zablocki1789/lot4/transcription/* -text
+targets/zablocki1789/tools/* -text
 targets/zablocki1789/transcription/lot1/* -text
 targets/zablocki1789/transcription/lot2/* -text
 targets/zablocki1789/transcription/record/* -text
 targets/zablocki1789/verification/* -text
+tools/holdout/* -text
 # hashed:end
 
 # malcolm1810: frozen PREREG whose hash was taken with a trailing space on one line
@@ -1230,6 +1257,9 @@ targets/gatico1582/verification/frozen/** -text -whitespace
 
 # preysing1762: protocol, data and scripts kept as hashed
 targets/preysing1762/verification/** -whitespace
+
+# eyck1756: protocol, data and scripts kept as hashed
+targets/eyck1756/verification/** -whitespace
 
 # trevino1878b: protocol, data and scripts kept as hashed
 targets/trevino1878b/verification/** -text -whitespace

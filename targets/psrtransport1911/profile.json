@@ -1,0 +1,232 @@
+{
+ "schema_version": 1,
+ "target": "psrtransport1911",
+ "title": "Two letters of the Socialist Revolutionary Party's transport network, 4 March and 25 April 1911: a book cipher on a Polish novel in Russian",
+ "documents": [
+  {
+   "id": "iisg257-66",
+   "read": "read",
+   "shelfmark": "IISG Amsterdam, ARCH01038, inv. 257, images 66-72",
+   "date": "4 March 1911 (year inferred)",
+   "year": 1911,
+   "country": "Russia",
+   "route": "not stated",
+   "language": "Russian",
+   "pages": 7,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "No decipherment of this letter found."
+   },
+   "length": {
+    "tokens": 416,
+    "distinct": "unknown",
+    "unit": "code groups",
+    "measured": true,
+    "file": "decryption.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://hdl.handle.net/10622/ARCH01038.257",
+    "image_quality": "unknown",
+    "notes": "75 enciphered words. Copied by Claude Opus 5.6 for the contributor (issue #3481); not compared with the scans in the review."
+   }
+  },
+  {
+   "id": "iisg257-121",
+   "read": "read",
+   "shelfmark": "IISG Amsterdam, ARCH01038, inv. 257, images 121-122",
+   "date": "25 April 1911 (year inferred)",
+   "year": 1911,
+   "country": "Russia",
+   "route": "not stated",
+   "language": "Russian",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "No decipherment of this letter found."
+   },
+   "length": {
+    "tokens": 73,
+    "distinct": "unknown",
+    "unit": "code groups",
+    "measured": true,
+    "file": "decryption.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://hdl.handle.net/10622/ARCH01038.257",
+    "image_quality": "unknown",
+    "notes": "14 enciphered words. Copied by Claude Opus 5.6 for the contributor (issue #3481); not compared with the scans in the review."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "other"
+  ],
+  "summary": "Each letter of a secret word is line/letter on one page of a printed novel; the page is the day of the month (page 10 in the letter of 4 March).",
+  "symbol_kind": "digits",
+  "word_division": "kept",
+  "distinct_symbols": "unknown",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found: web (23-24 Dec 2026), catalogue vetting.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Jacob Houtrouw directed the work. No person has compared the numbers with the scans.",
+  "tools": [
+   "Python scripts of the contributor",
+   "verify.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "Contributor: the numbers of both letters copied from the scans; 28 numbers of the letter of 4 March corrected later, with the key known.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "hypothesis",
+   "technique": [
+    "other"
+   ],
+   "what": "Contributor: letters of three glossed letters of the folder put back on the page; the pieces of lines led to Niemojewski's novel in Russian.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Review: all 489 numbers looked up again, same text; on the wrong key page 21 of 416 and 5 of 73 letters agree.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The key book was found from the decipherments written between the lines of three other letters of the same folder.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 11853.",
+    "date": "2026-12-21"
+   },
+   {
+    "who": "houtrouw",
+    "role": "solution",
+    "note": "Issue #3481, with Claude Opus 5.6: key book, transcription, reading and translation; CC BY 4.0.",
+    "date": "2026-12-24"
+   }
+  ],
+  "key_file": "key.tsv",
+  "key_evidence": "489 numbers give 89 Russian words that fit the clear text around them; the letter of 25 April was looked up once on the page its date names.",
+  "gaps": [
+   {
+    "item": "The other letters of catalogue 11853",
+    "blocker": "not-attempted",
+    "detail": "The contributor is copying them."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "iisg257-66",
+    "label": "Letter 1/1 of 4 March 1911",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "ru",
+    "state": "read",
+    "read_share": 0.96,
+    "cipher_words": 75,
+    "holes": 3,
+    "summary": "Smuggling routes for party literature through Persia, by sea and by post, a courier, and cover names for ten places.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3481 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "Coherent Russian; the enciphered words fit the clear sentences. Three words have a stand-in letter for f. Not compared with the scans."
+    }
+   },
+   {
+    "doc": "iisg257-121",
+    "label": "Letter to Piter No. 1 of 25 April 1911",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "ru",
+    "state": "read",
+    "read_share": 0.929,
+    "cipher_words": 14,
+    "holes": 1,
+    "floor_used": true,
+    "summary": "The writer knows no point called Eman, only the route Stockholm, Torneo, Terioki to Taivola.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3481 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "Coherent Russian. One word ends in i for short i. The name Eman is not explained. Not compared with the scans."
+    }
+   }
+  ],
+  "fraction_read": 0.955,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decryption.txt against reading.md: 85 of 89 enciphered words are the unedited key output.",
+  "notes": "No image in the repository. The scans are linked; rights remain with the institute."
+ }
+}

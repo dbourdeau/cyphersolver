@@ -51,6 +51,13 @@ Proposed transcription, for an Arabist to check. `[?]` marks a doubtful word. No
 
 > والحمه [?] عليه والله اعلم . وما رايت غرة [?] من العالم أحمق عقلا من الذي ترجم هذا الوضع . ولينظر ان شا الله تعالى وبه التوفيق
 
+**The verb *tarjama* (ترجم)** in this passage usually means "to translate" or "to give a heading". In medieval Arabic it
+is also a word for enciphering, as the review of #3455 pointed out. Two checks (24 December 2026): in Penn LJS 51, a
+15th-century book of ciphers read in this repository (`targets/ljs51/`), *mutarjam* is the usual word for a ciphered text;
+and Ibn al-Durayhim wrote a book on *ḥall al-tarjama*, "solving ciphers" in the translation given by
+<https://en.wikipedia.org/wiki/Ibn_al-Durayhim>. No dictionary or edition was opened. So the word **supports a cipher but
+does not prove one**; which sense is meant here is for an Arabist to say.
+
 ## What was tried, and failed
 
 The protocol was hashed before any key was tried (`tests/PROTOCOLE.md`, in French, SHA-256 `571a96fe...59ab1`). Keys were
@@ -108,6 +115,12 @@ Because of these gaps this is filed as a pointer, not as a new cipher, and the r
 ## What is left
 
 1. An Arabist's opinion on the passage above and on whether the signs are writing at all.
-2. The 2006 catalogue, p. 110.
+2. The 2006 catalogue, *Transformation of Knowledge*, p. 110.
 3. A third copy from a larger image, if OPenn has one.
 4. Another copy of either work.
+5. Cryptiana (Tomokiyo), page by page: only the snapshot of its list of unsolved ciphers was searched.
+6. The literature on Arabic cryptology, for the same signs or the same use of *tarjama*: al-Kindī, Ibn ʻAdlān, Ibn
+   Dunaynīr and Ibn al-Durayhim in the editions of Mrayati, Meer Alam and at-Tayyan (*Arabic Origins of Cryptology*); al-Kadi in
+   *Cryptologia* (1992); Moureau and de Callataÿ (2021).
+
+Items 2, 5 and 6 are needed before this can become a catalogue entry (review of #3455).

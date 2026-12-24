@@ -15,6 +15,9 @@ ATLAS = ROOT / 'docs' / 'atlas.json'
 
 # places added with the 25 Oct 2026 backfill (lat, lon); names are what the atlas shows
 NEW_PLACES = {
+    'Palma (Mozambique)': [-10.774, 40.473],  # ferreiragil1916
+    'Weiden in der Oberpfalz': [49.677, 12.156],  # weiden1918
+    'Mitterteich': [49.95, 12.244],  # weiden1918
     'Počátky': [49.260, 15.240],  # dedera1916
     'Brixen': [46.716, 11.657],  # dedera1916
     'Savona': [44.309, 8.477],  # fregoso1478, savona1478

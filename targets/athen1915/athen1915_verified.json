@@ -1,0 +1,888 @@
+{
+  "catalogue_id": 12028,
+  "target_slug": "targets/athen1915",
+  "title": "General Staff code telegrams to the military attaché at Athens, November 1915 to January 1916 (NARA RG 242, T1022, Roll 854)",
+  "verdict": "DECODED",
+  "system_summary": "Mackensen Satzbuch (Athens variant, Punkt 25742, GLIPA digit order: Athens page = d4 d5 d1, line = d2 d3; 4-digit supplement signs 080/081 with omitted leading zero) combined with an embedded 12-pair self-reciprocal alphabetical involution cipher (unprefixed on 1915-11-11, qe- prefixed from Dec 1915; 11/12 pairs ink-verified bidirectionally plus j->v 4x ink, adding b<->z and j->v missing from ww1ciphers.com).",
+  "attribution": {
+    "codebook_source": "George Lasry, The WWI Cipher Repository — The Yellow 'Mackensen' Satzbuch",
+    "codebook_url": "https://ww1ciphers.com/chapter/satzbuch-mackensen",
+    "letter_groups_url": "https://ww1ciphers.com/chapter/satzbuch-mackensen-letter-groups",
+    "published_athens_messages_url": "https://ww1ciphers.com/messages/sb-mackensen/x-sb-punkt-25742-athen",
+    "published_athens_frames_on_ww1ciphers": [
+      "NARA RG 242 T1022 roll 694 f.1025 (1915-12-08)",
+      "NARA RG 242 T1022 roll 694 f.1054 (1915-12-17)",
+      "NARA RG 242 T1022 roll 694 f.1059 (1915-12-20)",
+      "NARA RG 242 T1022 roll 694 ff.1075-1076 (1915-12-25)",
+      "NARA RG 242 T1022 roll 695 f.0076 (1916-01-14)"
+    ],
+    "roll_854_overlap_with_ww1ciphers": 0,
+    "ai_credit": "Google Gemini (via Google Antigravity)"
+  },
+  "nara_scans": [
+    {
+      "file": "T1022-0854-00310.tif",
+      "roll": 854,
+      "naid": "336609854",
+      "frame": 310,
+      "date": "1915-11-11",
+      "role": "athen1915-01 top half (overlaid by clear slip; complete page on f.311)",
+      "bytes": 35910478,
+      "sha256": "2e996816688189affdbb6ef208c0dbbb382e47c2b9b23a5d8013448b62d986b1",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0854/T1022-0854-00310.tif"
+    },
+    {
+      "file": "T1022-0854-00311.tif",
+      "roll": 854,
+      "naid": "336609854",
+      "frame": 311,
+      "date": "1915-11-11",
+      "role": "athen1915-01 full sheet 1 (file B 21444; unprefixed letter involution)",
+      "bytes": 35910478,
+      "sha256": "d227edf1f5769224ac726a4556ff40a130e462dc50b6edcbc8ae0a7d6e425e3f",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0854/T1022-0854-00311.tif"
+    },
+    {
+      "file": "T1022-0854-00312.tif",
+      "roll": 854,
+      "naid": "336609854",
+      "frame": 312,
+      "date": "1915-11-11",
+      "role": "athen1915-01 sheet 2 continuation + complete vergl. collation repeat",
+      "bytes": 35910478,
+      "sha256": "d03838141f8153761c04ed4331210a4d22319be74d19782f9ead1452bcd4f9fe",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0854/T1022-0854-00312.tif"
+    },
+    {
+      "file": "T1022-0854-00438.tif",
+      "roll": 854,
+      "naid": "336609854",
+      "frame": 438,
+      "date": "1915-12-12",
+      "role": "athen1915-02 complete telegram (file B 24219; 14 qe- letter tokens)",
+      "bytes": 35910478,
+      "sha256": "12b2f6f9dd9ea0ccad26a929e925179dd1b21310dafcf32061eb0db6805bc19e",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0854/T1022-0854-00438.tif"
+    },
+    {
+      "file": "T1022-0854-00439.tif",
+      "roll": 854,
+      "naid": "336609854",
+      "frame": 439,
+      "date": "1915-12-12",
+      "role": "athen1915-02 complete numeric zahlenvergleich collation repeat",
+      "bytes": 35788750,
+      "sha256": "b158761aaa359332a1ab7e5f293589d54b2f818c6f29b9d73a7e9447b9f54953",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0854/T1022-0854-00439.tif"
+    },
+    {
+      "file": "T1022-0854-00447.tif",
+      "roll": 854,
+      "naid": "336609854",
+      "frame": 447,
+      "date": "1915-12-14",
+      "role": "athen1915-03 complete telegram + numeric zahlenvergleichung (file B 24389)",
+      "bytes": 35423558,
+      "sha256": "86cd1d63f44ed02dc96006972e605aff69f66dd99d7a68231ff64d67045430bf",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0854/T1022-0854-00447.tif"
+    },
+    {
+      "file": "T1022-0854-00448.tif",
+      "roll": 854,
+      "naid": "336609854",
+      "frame": 448,
+      "date": "1915-12-14",
+      "role": "athen1915-03 verso qe- letter-group collation repeat (prints qehekf for front gehekf)",
+      "bytes": 35910478,
+      "sha256": "35dc8c69063f88af0af26d8703ba81e73f00325d6a060e69cfa838399557c3d2",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0854/T1022-0854-00448.tif"
+    },
+    {
+      "file": "T1022-0854-00475.tif",
+      "roll": 854,
+      "naid": "336609854",
+      "frame": 475,
+      "date": "1915-12-29",
+      "role": "athen1915-04 complete telegram + vergleichung collation repeat (file B 25449)",
+      "bytes": 34084542,
+      "sha256": "c6c98277fe80e1970832353d9ae14635a34d04aa8b301eea4e44815f4b93e5b4",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0854/T1022-0854-00475.tif"
+    },
+    {
+      "file": "T1022-0854-00488.tif",
+      "roll": 854,
+      "naid": "336609854",
+      "frame": 488,
+      "date": "1916-01-06",
+      "role": "athen1915-05 complete telegram (file B 414; 4 qe- letter tokens confirming b<->z)",
+      "bytes": 37371222,
+      "sha256": "357190c48f01d53b7e97c7b6d05954cc1e9d1ca4b2665330754d0db33af0fe1e",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0854/T1022-0854-00488.tif"
+    }
+  ],
+  "corpus_stats": {
+    "messages_count": 5,
+    "nara_frames_verified": 9,
+    "codegroups_5d_total": 367,
+    "codegroups_5d_exact_total": 323,
+    "codegroups_5d_exact_pct": 88.0,
+    "codegroups_5d_ww1ciphers_exact": 319,
+    "codegroups_5d_new_athens_page_exact": 4,
+    "codegroups_5d_clerk_slip_raw": 2,
+    "codegroups_5d_unpublished_line": 42,
+    "supplement_4d_total": 2,
+    "involution_tokens_ink_verified": 42,
+    "involution_tokens_distinct": 38,
+    "key_table_unique_total": 201,
+    "key_table_unique_multi_ge2": 63,
+    "key_table_unique_singletons_1x": 138,
+    "key_table_exact_unique_total": 161,
+    "key_table_exact_unique_multi_ge2": 59,
+    "key_table_exact_unique_singletons_1x": 102,
+    "tier_counts_unique": {
+      "ww1ciphers_exact": 157,
+      "context_bracketed": 38,
+      "ww1ciphers_exact_4d": 2,
+      "clerk_slip_raw": 2,
+      "new_athens_page_exact": 2
+    },
+    "tier_counts_tokens": {
+      "ww1ciphers_exact": 319,
+      "context_bracketed": 42,
+      "ww1ciphers_exact_4d": 2,
+      "clerk_slip_raw": 2,
+      "new_athens_page_exact": 4
+    },
+    "new_athens_page_mappings": {
+      "exact_vocab_confirmed": {
+        "416": "414",
+        "538": "538"
+      },
+      "geographical_A_pages": {
+        "685": "682",
+        "688": "683"
+      }
+    },
+    "per_message": [
+      {
+        "message_id": "athen1915-01",
+        "date": "1915-11-11",
+        "frames": "310-312",
+        "file_ref": "B 21444",
+        "total_tokens": 123,
+        "codegroups_5d": 106,
+        "ww1ciphers_exact_5d": 95,
+        "new_athens_page_exact_5d": 0,
+        "exact_5d_total": 95,
+        "exact_5d_pct": 89.6,
+        "clerk_slip_5d": 1,
+        "unpublished_line_5d": 10,
+        "supplement_4d": 2,
+        "involution_tokens": 13,
+        "plain_tokens": 2
+      },
+      {
+        "message_id": "athen1915-02",
+        "date": "1915-12-12",
+        "frames": "438-439",
+        "file_ref": "B 24219",
+        "total_tokens": 130,
+        "codegroups_5d": 77,
+        "ww1ciphers_exact_5d": 62,
+        "new_athens_page_exact_5d": 1,
+        "exact_5d_total": 63,
+        "exact_5d_pct": 81.8,
+        "clerk_slip_5d": 0,
+        "unpublished_line_5d": 14,
+        "supplement_4d": 0,
+        "involution_tokens": 14,
+        "plain_tokens": 39
+      },
+      {
+        "message_id": "athen1915-03",
+        "date": "1915-12-14",
+        "frames": "447-448",
+        "file_ref": "B 24389",
+        "total_tokens": 85,
+        "codegroups_5d": 73,
+        "ww1ciphers_exact_5d": 63,
+        "new_athens_page_exact_5d": 1,
+        "exact_5d_total": 64,
+        "exact_5d_pct": 87.7,
+        "clerk_slip_5d": 1,
+        "unpublished_line_5d": 8,
+        "supplement_4d": 0,
+        "involution_tokens": 11,
+        "plain_tokens": 1
+      },
+      {
+        "message_id": "athen1915-04",
+        "date": "1915-12-29",
+        "frames": "475",
+        "file_ref": "B 25449",
+        "total_tokens": 38,
+        "codegroups_5d": 36,
+        "ww1ciphers_exact_5d": 34,
+        "new_athens_page_exact_5d": 1,
+        "exact_5d_total": 35,
+        "exact_5d_pct": 97.2,
+        "clerk_slip_5d": 0,
+        "unpublished_line_5d": 1,
+        "supplement_4d": 0,
+        "involution_tokens": 0,
+        "plain_tokens": 2
+      },
+      {
+        "message_id": "athen1915-05",
+        "date": "1916-01-06",
+        "frames": "488",
+        "file_ref": "B 414",
+        "total_tokens": 81,
+        "codegroups_5d": 75,
+        "ww1ciphers_exact_5d": 65,
+        "new_athens_page_exact_5d": 1,
+        "exact_5d_total": 66,
+        "exact_5d_pct": 88.0,
+        "clerk_slip_5d": 0,
+        "unpublished_line_5d": 9,
+        "supplement_4d": 0,
+        "involution_tokens": 4,
+        "plain_tokens": 2
+      }
+    ]
+  },
+  "involution_cipher": {
+    "pair_count": 12,
+    "bidirectional_ink_verified_pairs": 11,
+    "newly_attested_beyond_ww1ciphers": [
+      "b<->z (bidirectional ink: 2x b->z, 5x z->b)",
+      "j->v (unidirectional ink: 4x j->v)"
+    ],
+    "unattested_cipher_letters": [
+      "v",
+      "x"
+    ],
+    "key_rows": [
+      {
+        "pair": "a<->u",
+        "a_to_b_ink": 10,
+        "b_to_a_ink": 40,
+        "total_ink": 50,
+        "bidirectional_ink": "true",
+        "ww1ciphers_athens_table": "present",
+        "notes": "Confirmed bidirectionally in ink"
+      },
+      {
+        "pair": "b<->z",
+        "a_to_b_ink": 2,
+        "b_to_a_ink": 5,
+        "total_ink": 7,
+        "bidirectional_ink": "true",
+        "ww1ciphers_athens_table": "MISSING_NEWLY_ATTESTED",
+        "notes": "Confirmed bidirectionally in ink"
+      },
+      {
+        "pair": "c<->g",
+        "a_to_b_ink": 5,
+        "b_to_a_ink": 11,
+        "total_ink": 16,
+        "bidirectional_ink": "true",
+        "ww1ciphers_athens_table": "present",
+        "notes": "Confirmed bidirectionally in ink"
+      },
+      {
+        "pair": "d<->m",
+        "a_to_b_ink": 11,
+        "b_to_a_ink": 10,
+        "total_ink": 21,
+        "bidirectional_ink": "true",
+        "ww1ciphers_athens_table": "present",
+        "notes": "Confirmed bidirectionally in ink"
+      },
+      {
+        "pair": "e<->o",
+        "a_to_b_ink": 19,
+        "b_to_a_ink": 22,
+        "total_ink": 41,
+        "bidirectional_ink": "true",
+        "ww1ciphers_athens_table": "present",
+        "notes": "Confirmed bidirectionally in ink"
+      },
+      {
+        "pair": "f<->l",
+        "a_to_b_ink": 14,
+        "b_to_a_ink": 8,
+        "total_ink": 22,
+        "bidirectional_ink": "true",
+        "ww1ciphers_athens_table": "present",
+        "notes": "Confirmed bidirectionally in ink"
+      },
+      {
+        "pair": "h<->k",
+        "a_to_b_ink": 13,
+        "b_to_a_ink": 9,
+        "total_ink": 22,
+        "bidirectional_ink": "true",
+        "ww1ciphers_athens_table": "present",
+        "notes": "Confirmed bidirectionally in ink"
+      },
+      {
+        "pair": "i<->y",
+        "a_to_b_ink": 3,
+        "b_to_a_ink": 25,
+        "total_ink": 28,
+        "bidirectional_ink": "true",
+        "ww1ciphers_athens_table": "present",
+        "notes": "Confirmed bidirectionally in ink"
+      },
+      {
+        "pair": "j<->v",
+        "a_to_b_ink": 4,
+        "b_to_a_ink": 0,
+        "total_ink": 4,
+        "bidirectional_ink": "false",
+        "ww1ciphers_athens_table": "MISSING_NEWLY_ATTESTED",
+        "notes": "Unidirectional in corpus (j->v 4x ink: antivari, kavala x3; v->j unattested)"
+      },
+      {
+        "pair": "n<->t",
+        "a_to_b_ink": 9,
+        "b_to_a_ink": 22,
+        "total_ink": 31,
+        "bidirectional_ink": "true",
+        "ww1ciphers_athens_table": "present",
+        "notes": "Confirmed bidirectionally in ink"
+      },
+      {
+        "pair": "p<->w",
+        "a_to_b_ink": 2,
+        "b_to_a_ink": 3,
+        "total_ink": 5,
+        "bidirectional_ink": "true",
+        "ww1ciphers_athens_table": "present",
+        "notes": "Confirmed bidirectionally in ink"
+      },
+      {
+        "pair": "r<->s",
+        "a_to_b_ink": 19,
+        "b_to_a_ink": 19,
+        "total_ink": 38,
+        "bidirectional_ink": "true",
+        "ww1ciphers_athens_table": "present",
+        "notes": "Confirmed bidirectionally in ink"
+      }
+    ],
+    "tokens": [
+      {
+        "message_id": "athen1915-01",
+        "date": "1915-11-11",
+        "raw_token": "wysuoar",
+        "prefix_qe": false,
+        "prefix_slip_ge": false,
+        "cipher_body": "wysuoar",
+        "decoded": "piraeus"
+      },
+      {
+        "message_id": "athen1915-01",
+        "date": "1915-11-11",
+        "raw_token": "utnyjusy",
+        "prefix_qe": false,
+        "prefix_slip_ge": false,
+        "cipher_body": "utnyjusy",
+        "decoded": "antivari"
+      },
+      {
+        "message_id": "athen1915-01",
+        "date": "1915-11-11",
+        "raw_token": "hesla",
+        "prefix_qe": false,
+        "prefix_slip_ge": false,
+        "cipher_body": "hesla",
+        "decoded": "korfu"
+      },
+      {
+        "message_id": "athen1915-01",
+        "date": "1915-11-11",
+        "raw_token": "oter",
+        "prefix_qe": false,
+        "prefix_slip_ge": false,
+        "cipher_body": "oter",
+        "decoded": "enos"
+      },
+      {
+        "message_id": "athen1915-01",
+        "date": "1915-11-11",
+        "raw_token": "uryunyrgkot",
+        "prefix_qe": false,
+        "prefix_slip_ge": false,
+        "cipher_body": "uryunyrgkot",
+        "decoded": "asiatischen"
+      },
+      {
+        "message_id": "athen1915-01",
+        "date": "1915-11-11",
+        "raw_token": "had",
+        "prefix_qe": false,
+        "prefix_slip_ge": false,
+        "cipher_body": "had",
+        "decoded": "kum"
+      },
+      {
+        "message_id": "athen1915-01",
+        "date": "1915-11-11",
+        "raw_token": "hufory",
+        "prefix_qe": false,
+        "prefix_slip_ge": false,
+        "cipher_body": "hufory",
+        "decoded": "kalesi"
+      },
+      {
+        "message_id": "athen1915-01",
+        "date": "1915-11-11",
+        "raw_token": "umutu",
+        "prefix_qe": false,
+        "prefix_slip_ge": false,
+        "cipher_body": "umutu",
+        "decoded": "adana"
+      },
+      {
+        "message_id": "athen1915-01",
+        "date": "1915-11-11",
+        "raw_token": "risyrgkot",
+        "prefix_qe": false,
+        "prefix_slip_ge": false,
+        "cipher_body": "risyrgkot",
+        "decoded": "syrischen"
+      },
+      {
+        "message_id": "athen1915-01",
+        "date": "1915-11-11",
+        "raw_token": "uociwnyrgkot",
+        "prefix_qe": false,
+        "prefix_slip_ge": false,
+        "cipher_body": "uociwnyrgkot",
+        "decoded": "aegyptischen"
+      },
+      {
+        "message_id": "athen1915-01",
+        "date": "1915-11-11",
+        "raw_token": "umutu",
+        "prefix_qe": false,
+        "prefix_slip_ge": false,
+        "cipher_body": "umutu",
+        "decoded": "adana"
+      },
+      {
+        "message_id": "athen1915-01",
+        "date": "1915-11-11",
+        "raw_token": "uzrefan",
+        "prefix_qe": false,
+        "prefix_slip_ge": false,
+        "cipher_body": "uzrefan",
+        "decoded": "absolut"
+      },
+      {
+        "message_id": "athen1915-01",
+        "date": "1915-11-11",
+        "raw_token": "tez",
+        "prefix_qe": false,
+        "prefix_slip_ge": false,
+        "cipher_body": "tez",
+        "decoded": "nob"
+      },
+      {
+        "message_id": "athen1915-02",
+        "date": "1915-12-12",
+        "raw_token": "qekelldutt",
+        "prefix_qe": true,
+        "prefix_slip_ge": false,
+        "cipher_body": "kelldutt",
+        "decoded": "hoffmann"
+      },
+      {
+        "message_id": "athen1915-02",
+        "date": "1915-12-12",
+        "raw_token": "qegemo",
+        "prefix_qe": true,
+        "prefix_slip_ge": false,
+        "cipher_body": "gemo",
+        "decoded": "code"
+      },
+      {
+        "message_id": "athen1915-02",
+        "date": "1915-12-12",
+        "raw_token": "qeheotodutt",
+        "prefix_qe": true,
+        "prefix_slip_ge": false,
+        "cipher_body": "heotodutt",
+        "decoded": "koenemann"
+      },
+      {
+        "message_id": "athen1915-02",
+        "date": "1915-12-12",
+        "raw_token": "qehsytcz",
+        "prefix_qe": true,
+        "prefix_slip_ge": false,
+        "cipher_body": "hsytcz",
+        "decoded": "kringb"
+      },
+      {
+        "message_id": "athen1915-02",
+        "date": "1915-12-12",
+        "raw_token": "qewysuor",
+        "prefix_qe": true,
+        "prefix_slip_ge": false,
+        "cipher_body": "wysuor",
+        "decoded": "piraes"
+      },
+      {
+        "message_id": "athen1915-02",
+        "date": "1915-12-12",
+        "raw_token": "qecofucosnot",
+        "prefix_qe": true,
+        "prefix_slip_ge": false,
+        "cipher_body": "cofucosnot",
+        "decoded": "gelagerten"
+      },
+      {
+        "message_id": "athen1915-02",
+        "date": "1915-12-12",
+        "raw_token": "qedamser",
+        "prefix_qe": true,
+        "prefix_slip_ge": false,
+        "cipher_body": "damser",
+        "decoded": "mudros"
+      },
+      {
+        "message_id": "athen1915-02",
+        "date": "1915-12-12",
+        "raw_token": "qehesla",
+        "prefix_qe": true,
+        "prefix_slip_ge": false,
+        "cipher_body": "hesla",
+        "decoded": "korfu"
+      },
+      {
+        "message_id": "athen1915-02",
+        "date": "1915-12-12",
+        "raw_token": "qelathnyetyosn",
+        "prefix_qe": true,
+        "prefix_slip_ge": false,
+        "cipher_body": "lathnyetyosn",
+        "decoded": "funktioniert"
+      },
+      {
+        "message_id": "athen1915-02",
+        "date": "1915-12-12",
+        "raw_token": "qehesla",
+        "prefix_qe": true,
+        "prefix_slip_ge": false,
+        "cipher_body": "hesla",
+        "decoded": "korfu"
+      },
+      {
+        "message_id": "athen1915-02",
+        "date": "1915-12-12",
+        "raw_token": "qehupufu",
+        "prefix_qe": true,
+        "prefix_slip_ge": false,
+        "cipher_body": "hupufu",
+        "decoded": "kawala"
+      },
+      {
+        "message_id": "athen1915-02",
+        "date": "1915-12-12",
+        "raw_token": "qedyfer",
+        "prefix_qe": true,
+        "prefix_slip_ge": false,
+        "cipher_body": "dyfer",
+        "decoded": "milos"
+      },
+      {
+        "message_id": "athen1915-02",
+        "date": "1915-12-12",
+        "raw_token": "qetez",
+        "prefix_qe": true,
+        "prefix_slip_ge": false,
+        "cipher_body": "tez",
+        "decoded": "nob"
+      },
+      {
+        "message_id": "athen1915-02",
+        "date": "1915-12-12",
+        "raw_token": "qeseodyrgk",
+        "prefix_qe": true,
+        "prefix_slip_ge": false,
+        "cipher_body": "seodyrgk",
+        "decoded": "roemisch"
+      },
+      {
+        "message_id": "athen1915-03",
+        "date": "1915-12-14",
+        "raw_token": "qetygutmser",
+        "prefix_qe": true,
+        "prefix_slip_ge": false,
+        "cipher_body": "tygutmser",
+        "decoded": "nicandros"
+      },
+      {
+        "message_id": "athen1915-03",
+        "date": "1915-12-14",
+        "raw_token": "qedosbutyr",
+        "prefix_qe": true,
+        "prefix_slip_ge": false,
+        "cipher_body": "dosbutyr",
+        "decoded": "merzanis"
+      },
+      {
+        "message_id": "athen1915-03",
+        "date": "1915-12-14",
+        "raw_token": "qehujufu",
+        "prefix_qe": true,
+        "prefix_slip_ge": false,
+        "cipher_body": "hujufu",
+        "decoded": "kavala"
+      },
+      {
+        "message_id": "athen1915-03",
+        "date": "1915-12-14",
+        "raw_token": "qeutcofer",
+        "prefix_qe": true,
+        "prefix_slip_ge": false,
+        "cipher_body": "utcofer",
+        "decoded": "angelos"
+      },
+      {
+        "message_id": "athen1915-03",
+        "date": "1915-12-14",
+        "raw_token": "qepulyur",
+        "prefix_qe": true,
+        "prefix_slip_ge": false,
+        "cipher_body": "pulyur",
+        "decoded": "wafias"
+      },
+      {
+        "message_id": "athen1915-03",
+        "date": "1915-12-14",
+        "raw_token": "qemsudu",
+        "prefix_qe": true,
+        "prefix_slip_ge": false,
+        "cipher_body": "msudu",
+        "decoded": "drama"
+      },
+      {
+        "message_id": "athen1915-03",
+        "date": "1915-12-14",
+        "raw_token": "qelsymosygy",
+        "prefix_qe": true,
+        "prefix_slip_ge": false,
+        "cipher_body": "lsymosygy",
+        "decoded": "friderici"
+      },
+      {
+        "message_id": "athen1915-03",
+        "date": "1915-12-14",
+        "raw_token": "qehujufu",
+        "prefix_qe": true,
+        "prefix_slip_ge": false,
+        "cipher_body": "hujufu",
+        "decoded": "kavala"
+      },
+      {
+        "message_id": "athen1915-03",
+        "date": "1915-12-14",
+        "raw_token": "qedunkyfmo",
+        "prefix_qe": true,
+        "prefix_slip_ge": false,
+        "cipher_body": "dunkyfmo",
+        "decoded": "mathilde"
+      },
+      {
+        "message_id": "athen1915-03",
+        "date": "1915-12-14",
+        "raw_token": "gehekf",
+        "prefix_qe": true,
+        "prefix_slip_ge": true,
+        "cipher_body": "hekf",
+        "decoded": "kohl"
+      },
+      {
+        "message_id": "athen1915-03",
+        "date": "1915-12-14",
+        "raw_token": "qehujufu",
+        "prefix_qe": true,
+        "prefix_slip_ge": false,
+        "cipher_body": "hujufu",
+        "decoded": "kavala"
+      },
+      {
+        "message_id": "athen1915-05",
+        "date": "1916-01-06",
+        "raw_token": "qegkufgkymygo",
+        "prefix_qe": true,
+        "prefix_slip_ge": false,
+        "cipher_body": "gkufgkymygo",
+        "decoded": "chalchidice"
+      },
+      {
+        "message_id": "athen1915-05",
+        "date": "1916-01-06",
+        "raw_token": "qeridy",
+        "prefix_qe": true,
+        "prefix_slip_ge": false,
+        "cipher_body": "ridy",
+        "decoded": "symi"
+      },
+      {
+        "message_id": "athen1915-05",
+        "date": "1916-01-06",
+        "raw_token": "qezamsad",
+        "prefix_qe": true,
+        "prefix_slip_ge": false,
+        "cipher_body": "zamsad",
+        "decoded": "budrum"
+      },
+      {
+        "message_id": "athen1915-05",
+        "date": "1916-01-06",
+        "raw_token": "qegurnoffesybe",
+        "prefix_qe": true,
+        "prefix_slip_ge": false,
+        "cipher_body": "gurnoffesybe",
+        "decoded": "castellorizo"
+      }
+    ]
+  },
+  "check2_digit_perm_result": {
+    "status": "OK",
+    "mode": "codebook",
+    "width": 5,
+    "total_groups": 367,
+    "permutations_tested": 120,
+    "restricted_positions": [],
+    "pos_unique_counts": [
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    "identity_score": 0.043597,
+    "best_score": 0.880109,
+    "best_label": "DEABC",
+    "best_is_non_identity": true,
+    "best_is_cyclic_rotation": true,
+    "z_score_vs_perms": 9.909,
+    "candidates": [
+      {
+        "perm": [
+          3,
+          4,
+          0,
+          1,
+          2
+        ],
+        "label": "DEABC",
+        "is_identity": false,
+        "is_cyclic_rotation": true,
+        "score": 0.880109,
+        "token_hits": 323,
+        "total_tokens": 367,
+        "unique_hits": 159,
+        "unique_tokens": 199
+      },
+      {
+        "perm": [
+          3,
+          4,
+          0,
+          2,
+          1
+        ],
+        "label": "DEACB",
+        "is_identity": false,
+        "is_cyclic_rotation": false,
+        "score": 0.277929,
+        "token_hits": 102,
+        "total_tokens": 367,
+        "unique_hits": 54,
+        "unique_tokens": 199
+      },
+      {
+        "perm": [
+          3,
+          0,
+          4,
+          1,
+          2
+        ],
+        "label": "DAEBC",
+        "is_identity": false,
+        "is_cyclic_rotation": false,
+        "score": 0.141689,
+        "token_hits": 52,
+        "total_tokens": 367,
+        "unique_hits": 18,
+        "unique_tokens": 199
+      },
+      {
+        "perm": [
+          1,
+          4,
+          0,
+          3,
+          2
+        ],
+        "label": "BEADC",
+        "is_identity": false,
+        "is_cyclic_rotation": false,
+        "score": 0.128065,
+        "token_hits": 47,
+        "total_tokens": 367,
+        "unique_hits": 25,
+        "unique_tokens": 199
+      },
+      {
+        "perm": [
+          3,
+          2,
+          0,
+          1,
+          4
+        ],
+        "label": "DCABE",
+        "is_identity": false,
+        "is_cyclic_rotation": false,
+        "score": 0.128065,
+        "token_hits": 47,
+        "total_tokens": 367,
+        "unique_hits": 21,
+        "unique_tokens": 199
+      }
+    ]
+  },
+  "escalation_checklist": {
+    "check1_companion_folder_sweep": {
+      "status": "HIT",
+      "notes": "Swept Roll 854 neighboring frames 309-313, 437-439, 446-449, 474-476, 487-489 via ocr_854.json and downloaded 4 newly identified full-resolution continuation/collation TIFFs (ff. 311, 312, 439, 448). Discovered that f.310 is a partially overlaid top half whose full sheet 1 is f.311 and continuation + full collation repeat is f.312; f.439 is the numeric zahlenvergleich for f.438; f.448 is the verso qe- letter-group collation repeat for f.447 (printing qehekf for front gehekf); ff. 313, 449, 476, 489 are Admiralstab forwarding cover slips. Confirmed via ww1ciphers.com x-sb-punkt-25742-athen that all 5 Roll 854 telegrams are unpublished there (ww1ciphers holds Rolls 694/695 only)."
+    },
+    "check2_digit_perm_120": {
+      "status": "HIT",
+      "notes": "Ran escalation_checks.py digit-perm across all 5!=120 intra-group permutations on all 367 ink-verified 5-digit groups against Mackensen PAGLI codebook: best_label=DEABC (perm=[3, 4, 0, 1, 2], GLIPA->PAGLI cyclic rotation) hit 323/367 (88.0%, z=+9.91) vs identity 4.4%."
+    },
+    "check3_block_route_transposition": {
+      "status": "NOT_APPLICABLE",
+      "notes": "System is the Mackensen Satzbuch 5-figure GLIPA codebook (with 4-digit 080/081 supplement signs) plus an embedded 12-pair self-reciprocal letter involution already solved 42/42 (100%) in ink with no transposition layer."
+    },
+    "check4_sibling_target_lookup": {
+      "status": "RUN",
+      "notes": "Ran sibling_target_lookup.py --cat-id 12028 --query 'Athens Constantinople Sofia NARA T1022 Mackensen'; returned NARA T1022 German naval/attache siblings (brugge1914, ludendorff1918, kz2208, dresden1913) and verified zero overlap with the 5 published Athens Mackensen telegrams on ww1ciphers.com (r694 ff.1025, 1054, 1059, 1075-1076; r695 f.0076)."
+    },
+    "check5_free_homophone_and_full_corpus": {
+      "status": "RUN",
+      "pages_available": 9,
+      "pages_transcribed": 9,
+      "notes": "All 9 full-resolution NARA Roll 854 TIFF frames (ff. 310, 311, 312, 438, 439, 447, 448, 475, 488) visually inspected at native ink resolution, cross-checked against collation repeats, resolving teleprinter 3 vs 8 OCR errors and isolating 2 raw-ink clerk adjacent-digit transposition slips (88513->88531 ist, 21438->21348 sofort). Free-homophone Viterbi not applicable to Mackensen 5-figure codebook."
+    }
+  }
+}
