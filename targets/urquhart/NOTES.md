@@ -1,4 +1,12 @@
-# Thomas Urquhart's Cyphral Octastich read in full; the distich claim not reproduced
+# Thomas Urquhart's Cyphral Octastich and Distich, both read
+
+**24 Dec 2026, distich: read from existing decipherment (Vals AI, 31 Aug 2026).** This replaces every "not deciphered" and "not
+reproduced" about the distich below. Those tests ran on the 1653 EEBO-TCP text. The 1834 *Works* print a different version
+of the Proquiritations, and on that text the published rule gives 61 of 64 letters with no hand correction (§6a): "O God uphold King
+Charls the second and / Make him the supreme ruler of this land." Rerun for issue #3604 (David Scheers, who reports the same
+result from the 1834 pages): 61 of 64; 10,000 shuffles of the paragraphs give at most 17 (mean 5.6). Two of the three misses are
+hyphenated compounds (church-man, parol-breaking); line 2 position 17 is open. Still not seen: a 1653 copy with these
+Proquiritations (NLS H.32.a.39 has the distich leaf).
 
 **23 Oct 2026, re-read (REREAD_BRIEF batch b36, Claude Opus 5.5): distich still decoded, not read.** No text of it exists: no decipherment on the 1653 leaf or in the 1834 Works, and the August claim does not reproduce. One more construction tried: the k-th number as the n-th *letter* of the k-th Proquiritation (with and without signatures, offsets 0/1, line 2 forwards or reversed): best −6.99/char against shuffled controls up to −6.22, no English (`research/reading_audit/b36_distich.py`). Blocker unchanged: no-key-material.
 
@@ -15,8 +23,8 @@ in some copies only: David Scheers photographed it in the National Library of Sc
 Language and Ciphers*, 2021, Urquhart appendix); the EEB-filmed copy lacks the leaf.
 
 Two cryptograms, two results (one-key review, 14 Oct 2026): the profile gives the outcome per part in `outcome.parts`
-(octastich: read with known key, 274/285 = 0.961; distich: not solved, 0/64) and README has one row per part, as
-soria1523 does. The pooled 274/349 = 0.785 is neither cryptogram's result and is kept only as a labelled total.
+(octastich: read with known key, 274/285 = 0.961; distich: read from existing decipherment, 61/64 = 0.953, since 24 Dec 2026) and README has one row per part, as
+soria1523 does. The pooled 335/349 = 0.960 is neither cryptogram's result and is kept only as a labelled total.
 
 **Status (16 Sept 2026): octastich read.** It is a book cipher on *The Jewel* itself: the k-th number, counting straight
 through the poem, is a word index into physical page k of the 1652 edition, the letter is that word's initial, and
@@ -245,7 +253,7 @@ text was the book it is printed in, and the poem said so.
 ## Remaining gaps
 - octastich position 149 (one letter of line 5) - blocker: illegible; p. 149 word 2 is "Colonel" on the EEBO images too (Scheers), so 149 is a slip in the book. Position 158 resolved 20 Oct 2026 from Scheers's photographs (printed [158] used twice)
 - octastich 9 other positions (55, 66, 106, 151, 207, 232, 239, 250, 283) - blocker: illegible (writer's/compositor's slips; numbers re-checked on the 1983 photographs, letter fixed by context only)
-- distich, 64 numbers - blocker: no-key-material; claimed Proquiritation rule gives 34/64 (counted on the 1653 TCP text), chance; 20 Dec 2026 (§6a): the same rule gives 61/64 on the 1834 Proquiritations, a different version, so the maintainer may wish to revisit this blocker (one place and the 1653 state would then be needs-physical-access, NLS H.32.a.39); page-index variants on The Jewel and Logopandecteision at chance; letter-index on the Proquiritations at chance (23 Oct 2026, b36); key text not identified
+- distich, line 1 position 19 and line 2 positions 15 and 17 (one word off in the 1834 text) - blocker: needs-physical-access (the 1653 Proquiritations of NLS H.32.a.39)
 
 ## Escalation
 - [n/a] siblings: printed cryptograms in a book, no archival sibling records exist

@@ -1,0 +1,176 @@
+{
+ "schema_version": 1,
+ "target": "wachtendonck1759",
+ "title": "Wachtendonck to van Eyck, Bavarian-Palatine correspondence with Paris, 1759: a homophonic key of 14 numbers from one name already in clear; a second passage decoded, not read (BayHStA Gesandtschaft Paris 111)",
+ "documents": [
+  {
+   "id": "054",
+   "read": "read",
+   "shelfmark": "Bayerisches Hauptstaatsarchiv (BayHStA), Gesandtschaft Paris 111, image 054",
+   "date": "12 Feb 1759",
+   "year": 1759,
+   "country": "Palatinate",
+   "route": "Wachtendonck (Mannheim/Schwetzingen) -> van Eyck (Paris)",
+   "places": {
+    "to": "Paris",
+    "from": "Mannheim"
+   },
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "'Le Cardinal de Bern[is]', written above the figures at the time."
+   },
+   "length": {
+    "tokens": 17,
+    "distinct": 14,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA scan, about 4700 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Two model readers, the same 17 numbers."
+   }
+  },
+  {
+   "id": "117",
+   "read": "not read",
+   "shelfmark": "Bayerisches Hauptstaatsarchiv (BayHStA), Gesandtschaft Paris 111, image 117",
+   "date": "Jun 1759",
+   "year": 1759,
+   "country": "Palatinate",
+   "route": "Wachtendonck (Mannheim/Schwetzingen) -> van Eyck (Paris)",
+   "places": {
+    "to": "Paris",
+    "from": "Schwetzingen (from the dated image 116)"
+   },
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear text found on images 116 to 118."
+   },
+   "length": {
+    "tokens": 15,
+    "distinct": 14,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA scan, about 4700 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Two model readers, the same 15 numbers; figures written without spaces."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two-figure numbers, one to a letter, with homophones (a = 17, 27; d = 5, 18; e = 30, 32; i = 14, 29). Only 14 numbers are known.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2",
+   "separation": "mixed"
+  },
+  "distinct_symbols": 21,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "found": "before attempt",
+   "used": true,
+   "where": "The clear text of the 12 February passage is on the sheet. Nothing found for the June passage (searches of 24 Dec 2026 listed in NOTES.md)."
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout directed the work; Claude agents transcribed, built the key and wrote the texts. No person has checked the images, the key or the texts.",
+  "tools": [
+   "verification/apply.py"
+  ],
+  "models": [
+   "claude-sonnet-5-6",
+   "claude-opus (second reader; version not recorded)"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "what": "14 numbers from the 17 figures of image 054 and the clear text above them.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Frozen key on image 117: 8 of 15 numbers covered; shuffled-key control not possible.",
+   "result": "failed",
+   "technique": [
+    "key matching"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key cut from the only passage found with clear text of the time.",
+  "key": "partial",
+  "key_file": "key.tsv",
+  "key_evidence": "Internal agreement only (three repeated numbers give the same letter). No held-out test.",
+  "validation": {
+   "date": "2026-12-24",
+   "verdict": "too short",
+   "notes": "Image 117: 53.3% of numbers covered; fewer than 30, so no control."
+  },
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "provenance": "project",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "Passages found, copied and a partial key built by Claude agents run by Brice Dudout. The name in the 12 February passage was written in clear at the time.",
+    "date": "2026-12-24"
+   }
+  ],
+  "gaps": []
+ }
+}

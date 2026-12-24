@@ -1,4 +1,4 @@
-"""Mazzini 1864-1868 (catalogue 11058-11061, 11063): verse-index cipher groups, key Dante, Inferno XX 1-11 (KEY_TEXTS.md).
+"""Mazzini 1864-1868 (catalogue 11058-11061, 11063): verse-index cipher groups, key Dante, Inferno XX 1-12 (KEY_TEXTS.md).
 A Roman numeral picks a line of the key text (KEY_TEXTS.md), each Arabic number a letter of that line; a group with no
 Roman numeral goes on with the line last named. key.tsv lists every (key, line, position) -> letter.
 Run: python replay.py [--write]   (prints the key output per letter; --write rewrites decryption.txt)"""
@@ -11,7 +11,7 @@ HERE = Path(__file__).resolve().parent
 SOURCES = {"key": "key.tsv", "transcription": "transcription.txt", "reading": "reading.md"}
 DIVIDED = True
 POLYPHONY = {}
-ROM = {'I': 1, 'II': 2, 'III': 3, 'IV': 4, 'V': 5, 'VI': 6, 'VII': 7, 'VIII': 8, 'IX': 9, 'X': 10, 'XI': 11}
+ROM = {'I': 1, 'II': 2, 'III': 3, 'IV': 4, 'V': 5, 'VI': 6, 'VII': 7, 'VIII': 8, 'IX': 9, 'X': 10, 'XI': 11, 'XII': 12}
 TOKEN = re.compile(r'[IVXL]+|\d+')
 
 def read(name):

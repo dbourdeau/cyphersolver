@@ -1,6 +1,67 @@
 {
  "_about": "Queue of pending DECODE edits. Add entries via the /writeup skill; build with decode_updates/build.py; set sent:true once edited on DECODE. Brice Dudout agreed on 23 Dec 2026 (issue #3450) that his own transcriptions, keys and readings may go (no images; not geheimschrift1932; breves1610 waits for George Lasry). In shared folders a HOLD that names other people stays until they agree too.",
  "targets": {
+  "ubermann1558": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Tarruck Wheeler, issue #3592).",
+   "writeup": "https://cyphersolver.com/ubermann1558.html"
+  },
+  "swet1921no272": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #3584).",
+   "writeup": "https://cyphersolver.com/swet1921no272.html"
+  },
+  "shiba1900": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Andrew Sabo, issue #3531).",
+   "writeup": "https://cyphersolver.com/shiba1900.html"
+  },
+  "seckendorf1801": {
+   "skip": "No DECODE record is named in the notes; the public DECODE search for the sister folder normann1801 found none (PR #3603).",
+   "writeup": "https://cyphersolver.com/seckendorf1801.html"
+  },
+  "mazzini1871petroni": {"skip": "Not a DECODE record: printed in Mazzini, Scritti editi ed inediti, Edizione Nazionale; no DECODE record is named in the notes and DECODE was not searched live. HOLD: warrofua has not been asked about DECODE use.", "writeup": "https://cyphersolver.com/mazzini1871petroni.html"},
+  "mazzini1871marco": {"skip": "Not a DECODE record: printed in Mazzini, Scritti editi ed inediti, Edizione Nazionale; no DECODE record is named in the notes and DECODE was not searched live. HOLD: warrofua has not been asked about DECODE use.", "writeup": "https://cyphersolver.com/mazzini1871marco.html"},
+  "mazzini1869bertani": {"skip": "Not a DECODE record: printed in Mazzini, Scritti editi ed inediti, Edizione Nazionale; no DECODE record is named in the notes and DECODE was not searched live. HOLD: warrofua has not been asked about DECODE use.", "writeup": "https://cyphersolver.com/mazzini1869bertani.html"},
+  "mazzini1868dagnino": {"skip": "Not a DECODE record: printed in Mazzini, Scritti editi ed inediti, Edizione Nazionale; no DECODE record is named in the notes and DECODE was not searched live. HOLD: warrofua has not been asked about DECODE use.", "writeup": "https://cyphersolver.com/mazzini1868dagnino.html"},
+  "mazzini1856hawkes": {"skip": "Not a DECODE record: printed in Mazzini, Scritti editi ed inediti, Edizione Nazionale; no DECODE record is named in the notes and DECODE was not searched live. HOLD: warrofua has not been asked about DECODE use.", "writeup": "https://cyphersolver.com/mazzini1856hawkes.html"},
+  "huerta1901": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Tarruck Wheeler, issue #3565).",
+   "writeup": "https://cyphersolver.com/huerta1901.html"
+  },
+  "heidelberg844": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Tarruck Wheeler, issue #3598).",
+   "writeup": "https://cyphersolver.com/heidelberg844.html"
+  },
+  "guerra1911": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Bernardo Montalvo, issue #3298, PR #3593).",
+   "writeup": "https://cyphersolver.com/guerra1911.html"
+  },
+  "fuero1876": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #3582).",
+   "writeup": "https://cyphersolver.com/fuero1876.html"
+  },
+  "escudero1890": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Tarruck Wheeler, issue #3567).",
+   "writeup": "https://cyphersolver.com/escudero1890.html"
+  },
+  "colet1842": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Tarruck Wheeler, issue #3579).",
+   "writeup": "https://cyphersolver.com/colet1842.html"
+  },
+  "cardenas1903": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Tarruck Wheeler, issue #3566).",
+   "writeup": "https://cyphersolver.com/cardenas1903.html"
+  },
+  "canales1879": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Pablo Martínez Bernal, issue #3534).",
+   "writeup": "https://cyphersolver.com/canales1879.html"
+  },
+  "burtsev1900": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Tarruck Wheeler, issue #3587).",
+   "writeup": "https://cyphersolver.com/burtsev1900.html"
+  },
+  "berriozabal1896": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Tarruck Wheeler, issue #3564).",
+   "writeup": "https://cyphersolver.com/berriozabal1896.html"
+  },
   "ralamb1657code2": {
    "skip": "DECODE was not searched. Could be sent: key (51 signs), transcription and old decipherment. HOLD: do not send until the contributor agrees (Jakub Frąckiewicz, PR #3525).",
    "writeup": "https://cyphersolver.com/ralamb1657code2.html"
@@ -202,7 +263,7 @@
    "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Bernardo Montalvo, issues #3298 and #3265)."
   },
   "diaz1911": {
-   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Bernardo Montalvo, issue #3298)."
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Bernardo Montalvo, issue #3298, PR #3591)."
   },
   "r5457": {
    "writeup": "https://cyphersolver.com/r5457.html",
@@ -1526,7 +1587,7 @@
    "skip": "No DECODE record known: catalogue 2341 lists no decode_ids and DECODE was not searched again for this write-up (private holdings could not be searched in full), so nothing on DECODE is known to need correcting; the page and the repository folder carry the reading."
   },
   "lewenhaupt1707": {
-   "skip": "Not a DECODE record: Riksarkivet Livonica II, digital volume R0000913 (uncatalogued, no decode_ids); nothing to queue. Hold: Viktor Kvant (kvant) has not been asked about any DECODE use."
+   "skip": "Not a DECODE record: Riksarkivet Livonica II, digital volume R0000913 (uncatalogued, no decode_ids); nothing to queue. Hold: Viktor Kvant (kvant) has not been asked about any DECODE use. The transcriptions of 00184, 00186 and the postscript 00187L (Jakub Frąckiewicz, PR #3554): HOLD: do not send until the contributor agrees."
   },
   "riga1709": {
    "skip": "Not a DECODE record: Riksarkivet Livonica II, digital volume R0000913 (uncatalogued, no decode_ids); nothing to queue. Hold: Viktor Kvant (kvant) has not been asked about any DECODE use."
@@ -10589,7 +10650,7 @@
       "targets/harley1582r8505/final/f4.txt",
       "targets/harley1582r8505/signs.md"
      ],
-     "note": "Identified and deciphered 22 Sept 2026. The document is the French political memoir 'L'Estat du Roy de Navarre & de son party en France' (heading on f. 263r), by Philippe Duplessis-Mornay, sent to Sir Francis Walsingham in May 1583; the language is French, not 'English?'. Both pieces on these leaves are printed in Mémoires et correspondance de Duplessis-Mornay, vol. II (Paris 1824): ff. 263r-264r are no. XLIX, 'Estat du roy de Navarre et de son parti en France, envoyé audict sieur de Valsingham, en mai 1583' (pp. 241-257), and f. 264v is part of no. XLVIII, the 'Discours envoyé à M. de Valsingham ... pour induire la royne Elizabeth à embrasser l'union du roy de Navarre et des princes protestans d'Allemaigne' (pp. 235-241); identified by syberfisherman (GitHub), cyphersolver issue #2701, 18 Dec 2026, after the key was recovered. The cipher is a homophonic alphabet of about fifty graphic signs, broken here from the ciphertext alone: the key is attached. Its unusual feature is that the letter m is written as a group of two, three or four dots, which earlier readings took for punctuation. 95.1% of the deciphered text reads as French; the print fixes the nomenclator: 81 = the king (Henri III), 21 = Monseigneur (Anjou), 51 = the king of Navarre, 72 = France, 99 = the Low Countries, 36 = the king of Spain, 57 = England; 721 is the letter e + 21 and 26 a misreading of 36; 6 ('[6] doit remedier', a clause the print omits) is probably the Queen. R8010 is a duplicate record of the same leaves. Note also that R8501 (Harley 1582 ff. 71-72) carries its own contemporary decipherment on f. 72r. Update 20 Dec 2026: the cipher passages of ff. 264r-264v were re-read sign by sign on the R8010 images against the 1824 print; about 590 of 663 cipher words now read (630 with about 40 words whose look-alike sign only the print settles). Three key values were corrected: the sign transcribed F is x (not t), a sign formerly filed with G (a c-curve on a tall hooked ascender) is h, and the long-stemmed cross bx is c; the amended key is targets/harley1582r8505/print_reread/key_print.json. The re-transcription of ff. 264r-264v builds on Brice Dudout's (29 Oct 2026); its sign corrections are in targets/harley1582r8505/print_reread/corrections_264.tsv and are not to be sent until he agrees to his transcription going to DECODE.",
+     "note": "Identified and deciphered 22 Sept 2026. The document is the French political memoir 'L'Estat du Roy de Navarre & de son party en France' (heading on f. 263r), by Philippe Duplessis-Mornay, sent to Sir Francis Walsingham in May 1583; the language is French, not 'English?'. Both pieces on these leaves are printed in Mémoires et correspondance de Duplessis-Mornay, vol. II (Paris 1824): ff. 263r-264r are no. XLIX, 'Estat du roy de Navarre et de son parti en France, envoyé audict sieur de Valsingham, en mai 1583' (pp. 241-257), and f. 264v is part of no. XLVIII, the 'Discours envoyé à M. de Valsingham ... pour induire la royne Elizabeth à embrasser l'union du roy de Navarre et des princes protestans d'Allemaigne' (pp. 235-241); identified by syberfisherman (GitHub), cyphersolver issue #2701, 18 Dec 2026, after the key was recovered. The cipher is a homophonic alphabet of about fifty graphic signs, broken here from the ciphertext alone: the key is attached. Its unusual feature is that the letter m is written as a group of two, three or four dots, which earlier readings took for punctuation. 95.1% of the deciphered text reads as French; the print fixes the nomenclator: 81 = the king (Henri III), 21 = Monseigneur (Anjou), 51 = the king of Navarre, 72 = France, 99 = the Low Countries, 36 = the king of Spain, 57 = England; 721 is the letter e + 21 and 26 a misreading of 36; 6 ('[6] doit remedier', a clause the print omits) is probably the Queen. R8010 is a duplicate record of the same leaves. Note also that R8501 (Harley 1582 ff. 71-72) carries its own contemporary decipherment on f. 72r. Update 20 Dec 2026: the cipher passages of ff. 264r-264v were re-read sign by sign on the R8010 images against the 1824 print; 632 of 663 cipher words now read (after two blind shape tests of 24 Dec 2026). Three key values were corrected: the sign transcribed F is x (not t), a sign formerly filed with G (a c-curve on a tall hooked ascender) is h, and the long-stemmed cross bx is c; the amended key is targets/harley1582r8505/print_reread/key_print.json. The re-transcription of ff. 264r-264v builds on Brice Dudout's (29 Oct 2026); its sign corrections are in targets/harley1582r8505/print_reread/corrections_264.tsv and are not to be sent until he agrees to his transcription going to DECODE.",
      "sent": false
     }
    }
@@ -16332,7 +16393,7 @@
    "skip": "Not on DECODE: no record for HStAD D 4 Nr. 248/3 or any Erbach or Hesse-Darmstadt item (searched the 10,106-record DECODE list dumps, 27 Oct 2026); nothing to correct. A new-record submission (three 1666 letters, key text, transcriptions in targets/erbach1653/) would need DECODE upload rights."
   },
   "deboli1791": {
-   "skip": "Not on DECODE: the Deboli cipher despatches (AGAD Zbiór Popielów 5) and their decipherments (Zbiór Popielów 421) have no DECODE record (list dump searched 26 Oct 2026); nothing to correct. A new record would need the owner's upload."
+   "skip": "Not on DECODE: the Deboli cipher despatches (AGAD Zbiór Popielów 5) and their decipherments (Zbiór Popielów 421) have no DECODE record (list dump searched 26 Oct 2026); nothing to correct. A new record would need the owner's upload. The transcription and reading of despatch 019 (Jakub Frąckiewicz, PR #3555): HOLD: do not send until the contributor agrees."
   },
   "puebla1507": {
    "skip": "Not on DECODE: no record for AGS Patronato Real, Tratados con Inglaterra leg. 5 ff. 31-32 (Puebla to Ferdinand, 15 Apr 1507; PARES 2208061); nothing to correct. Readings in print: Bergenroth, CSP Spain I nos. 511-512 and Supplement (1868) nos. 14-15. A new record would need the AGS images."
@@ -19559,7 +19620,7 @@
    "skip": "Not a DECODE target: AHNOB OSUNA,CT.8,D.5 (PARES 3939460) has no DECODE record (items 44, 64 and 12, catalogue 4136, 4137 and 4135; DECODE RecordsList searched for Oñate, Coloma, Albornoz and 3939460 in the catalogue vetting of 6 Dec 2026), so there is nothing to correct or add there."
   },
   "qusuny1700": {
-   "skip": "Not a DECODE record: Wellcome MS Arabic 449 f. 1a is not on DECODE, so there is no record to correct."
+   "skip": "Not DECODE records: Wellcome MS Arabic 449 f. 1a and BnF Arabe 2728, 2718 and 2702 are not on DECODE (record list of 30 Oct 2026), so there is no record to correct."
   },
   "jones1802": {
    "skip": "Not a DECODE record: British Library IOR/L/PS/9/76/49, 51, 212, 217 on the Qatar Digital Library; no DECODE record found for Harford Jones's code letters."
@@ -20746,7 +20807,7 @@
    "skip": "Not a DECODE record: BSB Munich Clm 10415 n. 58 (catalogue 2184; the vetting of 4 Nov 2026 found no DECODE record for a BSB Clm 103xx item); no DECODE record to correct."
   },
   "torstenson1645": {
-   "skip": "No DECODE record known: Riksarkivet R0001382 (1645 enclosures) is not in the catalogue and no DECODE record was found or cited in the folder; DECODE was not searched for it in this write-up, so nothing to correct is known."
+   "skip": "No DECODE record known: Riksarkivet R0001382 (1645 enclosures) is not in the catalogue and no DECODE record was found or cited in the folder; DECODE was not searched for it in this write-up, so nothing to correct is known. The transcriptions of 57R-60R, 64L, 80L-80R and 87L-88L (Jakub Frąckiewicz, PR #3556): HOLD: do not send until the contributor agrees."
   },
   "whitworth1708": {
    "skip": "Not a DECODE record: The National Archives SP 91/5 (catalogue 863, no decode_ids), deciphered in 1708 and printed in 1886, so there is no record to correct. Hold: Andrew Beling has not been asked about DECODE use of his transcriptions and table."

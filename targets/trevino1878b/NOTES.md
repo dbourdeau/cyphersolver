@@ -84,6 +84,14 @@ because the open words are spread over many sentences.
 - `231` or `241` (9922-51 / 9922-54) - read: 231 and 241; 231 *er* fits *esfuerzo*, whose last syllable is missing
 - `1694` (9922-51, 9922-54) - read: 1694; one decipherment gives *decímetro*, the other *decir*
 
+## Other telegrams in this code (issue #3559, Vincent Johansson with Google Gemini, MIT licence)
+
+Three telegrams of exp. XI/481.4/9920 (catalogue 11484), compared with the scan in the review of the issue (24 Dec 2026, an AI agent). Decoded in part, not read.
+
+- **PDF p. 42**, Doroteo López, 11 June 1878: *Con anterioridad 369. 15cs 7870. 999. 99. 4545. 5803. 13. 2508. 99 = Sírvase U. 4852. 154. 75. 155. 982. para que 5151. 43cs. 89. 101. 155. 261. 110. en concepto que 2549. 203. 75. 251. 5281. 85cs. en Tepic*. The syllables of [key.tsv](key.tsv) fit without a change: 203 75 251 *ha sido*, 101 155 261 110 *Palacios*. They give 12 of 25 numbers; every word number is open. By its place 5281, with the participle ending 85cs, should be a verb in *re-*.
+- **PDF p. 36**, Luis Mier y Terán, 26 May 1878: *Recibido su telégrama en cifras 5870. 27cs. 1586. 93. 257. 124. 251. 147 (or 177). 182. 252*. Only 257 *cu*, 251 *do*, 252 *di* are known: 3 of 9.
+- **PDF p. 39**, J. Alonso Flores, 29 May 1878. Its decipherment of the time is on p. 38: *He redoblado la vigilancia y tomado providencias para evitar cualquiera trastorno aunque no temo pronunciamiento arriba. No hay novedad.* It gives 5172 redoblar, 6563 vigilancia, 6160 tomar, 4930 providencia, 4410 para, 2508 evitar, 1551 cualquiera, 6271 trastorno, 6038 temer. Five of these stand a few places too low for the word list here (4410 *para* before 4422 *pagar*, 4930 *providencia* before 4934 *proporcionar*, 5172 before 5200 *recurso*, 2508 before 2513 *esta*, 1551 before 1554 *coronel*), so Flores may have used another setting of the list. The values are not in key.tsv.
+
 ## Remaining gaps
 
 - 413 after *proporcione* (9922-61) - blocker: no-key-material; the clerk of 1878 left it out, *algunos* is a guess

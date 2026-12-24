@@ -1,4 +1,4 @@
-"""Mazzini to Adriano Lemmi, August 1868 (not catalogued): verse-index cipher groups, key Manzoni, Adelchi III chorus 1-12 (KEY_TEXTS.md).
+"""Eight Mazzini letters of 1868-1872 (not catalogued): verse-index cipher groups, key Manzoni, Adelchi III chorus 1-15 (KEY_TEXTS.md).
 A Roman numeral picks a line of the key text (KEY_TEXTS.md), each Arabic number a letter of that line; a group with no
 Roman numeral goes on with the line last named. key.tsv lists every (key, line, position) -> letter.
 Run: python replay.py [--write]   (prints the key output per letter; --write rewrites decryption.txt)"""

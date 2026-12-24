@@ -1,4 +1,4 @@
-# Reading, Mazzini 1864-1868 cipher groups, key Dante Inferno XX (catalogue 11058-11061, 11063, and four uncatalogued letters)
+# Reading, Mazzini 1863-1868 cipher groups, key Dante Inferno XX (catalogue 11058-11061, 11063, and six uncatalogued letters)
 #
 # Each letter: the passage with the cipher words in bold, clear text as printed in the edition, then the cipher words
 # in order (the line replay.py checks). Conventions: a cipher word is given as the key spells it; a final '.' marks a
@@ -59,3 +59,15 @@ Avete o potete avere un operaio nella **fabrica** — **armi** — ch'è in **va
 Per poco che l'aggiornamento prenda tempo, sarebbe imprudente la cosa. Trattandosi di **moto** — **citta** — a **generale** poco importa **stag.**, etc. Ma per **bande** — **alpi** — bisogna pensare a **nevi** — **viveri.**, etc. Riflettano. E per amor del cielo nulla dalle parti di 56. [Garibaldi], se non insieme a **friu.**, etc.
 
 ⟦moto citta generale stag. bande alpi nevi viveri. friu.⟧
+
+## vmmclxxv: VMMCLXXV, to Vincenzo Brusco Onnis, [London], 23 [November 1863] (vol. LXXVI pp. 209-210)
+
+Sopra una parola di speranza e promessa dall'interno, **verro**. Dove no, a qual pro'? Dite dei 20,000 a 56. [Bezzi]. E ditegli che bisognerebbe avviare 130. [carabine] a **tre** — **quat.**, etc. — **cinque** — con 234. [munizioni] — a qualche **casa** — ad ogni **sentiere** — **confine**. Riesciranno utili. Ho un disegno di **mobil.**, etc. che eluderebbe 221. [Governo].
+
+⟦verro tre quat. cinque casa sentiere confine mobil.⟧
+
+## vmmcclxxvii: VMMCCLXXVII, to Ergisto Bezzi, [London], 1 February [1864] (vol. LXXVI pp. 332-333)
+
+[..] bisogna che il Comitato Centrale, giovandosi dell'autorità del capo, indirizzi a 39. [Cadore], 38. [Friuli] e 6. [Trentino] uno scritto ben fatto che spiegando loro le difficoltà accenni il modo di superarle in parte. [..] Bisogna che le 41. (Cifra Comitato Centrale) escano da una serie di **[sorpre]s** (cifra Br[usco]) che ne somministrino. In parecchie località sono 42. (cifra vostra) 18. [revolvers] di **dogan.**, etc. — **miliz.**, etc. e altro. E quando si hanno 16. (cifra vostra) e **pugn.**, etc. si possono operare. Poi si fugge e si costituisce 41. (cifra Comitato Centrale). Noto il **calibro** si preparano **cartuc.**, etc. Bisogna insistere su queste cose. [..] Ricordate ciò ch'io vi dissi una volta sopra 28. (cifra Br[usco]) [Verona] e un De **paoli**. Interrogate in proposito **angiolini**. È informato.
+
+⟦[sorpre]s dogan. miliz. pugn. calibro cartuc. paoli angiolini⟧

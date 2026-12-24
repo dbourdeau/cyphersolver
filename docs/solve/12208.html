@@ -52,7 +52,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 12208 · class B · priority 6.5 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 12208 · class B · priority 6.5 · attempted, open</p>
   <h1>Sir Edward Nicholas to the Marquess of Ormond, Antwerp, 22 September 1651: 65 cipher groups printed without a reading</h1>
   <p class="sub">Nicholas reports rumours about shipping and a meeting just before the news of Worcester was certain.</p>
   <dl class="facts">
@@ -90,19 +90,20 @@ THE CIPHER
     - P. 209 (scan): https://archive.org/details/calmarqormonde01greauoft/page/n224/mode/1up
 
 WHAT IS KNOWN
-  Status: Printed bare in 1902. No reading found.
-  Outcome so far: not yet attempted by the project
+  Status: Read in part, 24 Dec 2026 (Tarruck Wheeler, issue #3569): 13 of 31 cipher words (targets/nicholas1651). Next step: DECODE R3071.
+  Outcome so far: attempted, open: deciphered in part (targets/nicholas1651)
   Check first: Open DECODE R3071 (Egerton MS 2550, f. 31) and apply it. Look for sibling letters of 1651 in the Carte papers with a decipherment.
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/nicholas1651/NOTES.md
   Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/ormonde/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); targets/ormonde/NOTES.md (everything
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/nicholas1651/NOTES.md (everything
    already tried on this cipher, with the files it used); and lang/README.md (shared language models).
-   Put all your work in targets/ormonde/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   Put all your work in targets/nicholas1651/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
    under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
@@ -143,7 +144,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/ormonde/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/nicholas1651/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+12208&amp;target=catalogue+12208
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -161,10 +162,10 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>What is known</h2>
 
 
-<p><b>Status and prior art.</b> Printed bare in 1902. No reading found.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project.</p>
+<p><b>Status and prior art.</b> Read in part, 24 Dec 2026 (Tarruck Wheeler, issue #3569): 13 of 31 cipher words (targets/nicholas1651). Next step: DECODE R3071.</p>
+<p><b>Outcome so far.</b> attempted, open: deciphered in part (targets/nicholas1651)</p>
 <p><b>Check first.</b> Open DECODE R3071 (Egerton MS 2550, f. 31) and apply it. Look for sibling letters of 1651 in the Carte papers with a decipherment.</p>
-<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ormonde/NOTES.md" rel="noopener">targets/ormonde/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/ormonde" rel="noopener">the folder</a>)</li></ul>
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/nicholas1651/NOTES.md" rel="noopener">targets/nicholas1651/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/nicholas1651" rel="noopener">the folder</a>)</li><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ormonde/NOTES.md" rel="noopener">targets/ormonde/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/ormonde" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -187,7 +188,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=5a898d87"></script>
+<script src="catalogue-data.js?v=c21d8757"></script>
 <script src="site.js?v=24d6371d"></script>
 </body>
 </html>

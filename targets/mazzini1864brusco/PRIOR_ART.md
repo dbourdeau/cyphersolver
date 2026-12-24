@@ -18,6 +18,8 @@ edition's own note in vol. 65).
 | The edition, vol. LXXVIII p. 212 | note to VMMCCCXCV | 2026-12-22 | "Pubbl. in gran parte, da G. Locatelli-Milesi, op. cit., p. 230"; groups printed bare, "(chiave Br[usco])" |
 | G. Locatelli-Milesi, *Ergisto Bezzi* (1916), p. 230 | VMMCCCXCV | 2026-12-22 | not seen: no copy found on the Internet Archive. Issue #3051 reports that pp. 220-221 print another Bezzi letter with dots for the cipher. Whether p. 230 gives a decipherment is open |
 | The edition, vols. LXXX p. 235, LXXXVII p. 161 | notes to VMMDCCXCIX, VMMMDCCLXXX | 2026-12-22 | "Inedita. L'autografo si conserva nel Museo del Risorgimento di Roma (fondo E. Nathan)"; no decipherment |
+| The edition, vol. LXXVI pp. 209-210, 332-333 | VMMCLXXV, VMMCCLXXVII | 2026-12-24 | VMMCLXXV "Inedita"; the verse groups printed bare, only the bare code numbers glossed |
+| G. Locatelli-Milesi, *Ergisto Bezzi* (1916), pp. 220-221 | VMMCCLXXVII | 2026-12-22 | reported by warrofua (issue #3051): prints the letter with dots for the cipher passages; not checked here |
 | F. Sinagra, I cifrari di Giuseppe Mazzini | Brusco; Bezzi; 1864-1868 | 2026-12-22 | none of the added letters |
 | Cyphersolver main, issues, PRs | VMMCCCXCV; VMMDCCXCIX; VMMMDCCLXXX | 2026-12-22 | all three passages are bare rows of Malcolm McBratney's census (research/mazzini_epistolario_census_2026-12, rows 78:226, 80:255, 87:163; merged 12 Dec 2026), whose README calls them leads; no reading. Not in catalogue.json, research/leads.json or another target. #3051 covers two other letters |
 | DECODE, public records list | Mazzini; Brusco | 2026-12-22 | not checked: the search address tried returned the whole list (10,106 records) for every word, a control word included |

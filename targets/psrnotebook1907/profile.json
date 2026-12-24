@@ -1,0 +1,201 @@
+{
+ "schema_version": 1,
+ "target": "psrnotebook1907",
+ "title": "The enciphered address notebook \"Б. О.\" of the Socialist Revolutionary Party, c. 1907: a book cipher whose key page was rebuilt",
+ "documents": [
+  {
+   "id": "iisg743-24",
+   "read": "read in part",
+   "shelfmark": "IISG Amsterdam, ARCH01038, inv. 743, images 24-28",
+   "date": "c. 1907 (from dated papers of the folder)",
+   "year": 1907,
+   "country": "Russia",
+   "route": "not stated",
+   "language": "Russian",
+   "pages": 5,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "No decipherment found in the notebook or the folder."
+   },
+   "length": {
+    "tokens": 774,
+    "distinct": 80,
+    "unit": "code groups",
+    "measured": true,
+    "file": "decryption.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://hdl.handle.net/10622/ARCH01038.743",
+    "image_quality": "unknown",
+    "notes": "112 enciphered words. Copied by Claude Opus 5.5 for the contributor (issue #3611), images 24-27 twice; not compared with the scans in the review."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "other"
+  ],
+  "summary": "Each letter is line/letter on one page of an unidentified printed book; images 24-28 share one page. Groups of pages use different key pages.",
+  "symbol_kind": "digits",
+  "word_division": "partial",
+  "distinct_symbols": 80,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found: web (24 Dec 2026), catalogue vetting.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Jacob Houtrouw directed the work. No person has compared the numbers with the scans.",
+  "tools": [
+   "simulated-annealing solver of the contributor (C++)",
+   "verify.py"
+  ],
+  "models": [
+   "claude-opus-5-5",
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "Contributor: images 24-27 copied twice (97.5% agreement over 577 numbers), image 28 once.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing"
+   ],
+   "what": "Contributor: letter of each number by annealing under a Russian character model. Runs 1-5 failed on the final hard sign; run 6 read two sections in large part but missed its held-back test; run 7 missed its agreement test (85.2% against 90%).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "hypothesis",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Contributor: the key read by hand from images 24-27 and frozen at 57 places.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Contributor: the frozen key on image 28 scores -2.77 a letter against -3.81 for the best of 1,000 random deals of the same letters; six long words stand in it unchanged.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Review: 774 numbers looked up again in 75 places, same text; 96 of 112 words with no letter corrected, supplied or doubtful.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The letters of 75 places on the key page were found from the numbers alone; the book is not identified.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 11847.",
+    "date": "2026-12-21"
+   },
+   {
+    "who": "houtrouw",
+    "role": "solution",
+    "note": "Issue #3611, with Claude Opus 5.5 and 5.6: transcription, key, reading and translation; CC BY 4.0.",
+    "date": "2026-12-24"
+   }
+  ],
+  "key_file": "key.tsv",
+  "key_evidence": "A key frozen on images 24-27 gave readable text on image 28.",
+  "gaps": [
+   {
+    "item": "Images 21-23 and 29-87 of the notebook",
+    "blocker": "not-attempted",
+    "detail": "Other key pages; the contributor is checking them."
+   },
+   {
+    "item": "Five places of key page A",
+    "blocker": "workable",
+    "detail": "14/1, 18/8, 1/1, 16/9 and 22/4 occur too seldom to fix their letters."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "iisg743-24",
+    "label": "Notebook \"Б. О.\", images 24-28",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "ru",
+    "state": "read in part",
+    "read_share": 0.857,
+    "cipher_words": 112,
+    "holes": 16,
+    "summary": "Army officers and units in Radom, the Vilna district, Siberia and Turkestan, with a warning against Captain Fenin and Kornilov.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3611 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "List entries in coherent Russian: town, unit, rank, name. Surnames cannot be confirmed by the sense. Not compared with the scans."
+    }
+   }
+  ],
+  "fraction_read": 0.857,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "96 of 112 enciphered words of images 24-28: decryption.txt against reading.md. The other pages of the notebook are not counted.",
+  "notes": "No image in the repository. The scans are linked; rights remain with the institute."
+ }
+}

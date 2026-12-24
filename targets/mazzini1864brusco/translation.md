@@ -37,3 +37,13 @@ Have you, or can you get, a workman in the **arms factory** that is in **Val Tro
 ## vmmmdcclxxx: to Vincenzo Brusco Onnis, [London], 24 August [1868]
 
 If the postponement takes any time at all, the thing would be imprudent. If it is a matter of a **movement** in a **city**, or a **general** one, the **seas[on]** matters little. But for **bands** in the **Alps** one has to think of **snows** and **provisions**. Let them reflect. And for heaven's sake, nothing from the side of 56 [Garibaldi] unless together with **Friu[li]**.
+
+## vmmclxxv: to Vincenzo Brusco Onnis, [London], 23 [November 1863]
+
+On a word of hope and promise from inside, **I will come**. If not, what for? Tell 56 [Bezzi] about the 20,000. And tell him that 130 [carbines] should be sent in **threes**, **fours**, **fives**, with 234 [ammunition], to some **house**, at every **path** on the **border**. They will be useful. I have a plan of **mobil[isation?]** that would get round 221 [the Government].
+
+## vmmcclxxvii: to Ergisto Bezzi, [London], 1 February [1864]
+
+[..] the Central Committee, drawing on the chief's authority, must send 39 [Cadore], 38 [Friuli] and 6 [Trentino] a well-written letter that explains the difficulties to them and points out how to overcome them in part. [..] The 41 [bands?] must come out of a series of **surprises** that supply them with arms. In several places there are 42 [...] 18 [revolvers] of **customs [men]**, **militia** and others. And once there are 16 [bombs] and **dagg[ers]**, they can be carried out. Then you flee and form a 41 [band?]. Once the **calibre** is known, **cartr[idges]** are prepared. These things must be insisted on. [..] Remember what I once told you about 28 [Verona] and a De **Paoli**. Ask **Angiolini** about it. He is informed.
+
+The meaning of 41 is taken from Mazzini's next printed letter to Bezzi (16 February 1864, VMMCCXCII, vol. LXXVIII pp. 11-12), where he repeats the sentence in clear ("onde ogni banda esca dalla sorpresa d'un piccolo distaccamento, d'un posto di doganieri"); no printed key gives it. The meaning of 16 is the edition's gloss in another letter (VMMLXXII, vol. LXXVI p. 46). 42 is open.

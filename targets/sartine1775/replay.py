@@ -8,9 +8,15 @@ ROOT = Path(__file__).resolve().parent
 DIVIDED = False
 POLYPHONY = {}
 SOURCES = {
-    'key': 'key/key_v3.tsv',
-    'transcription': 'transcriptions/1775-06-26_cipher_settled.txt',
-    'reading': 'reading_fr_diplomatic.md',
+    'key': 'supplement_2026-12-24/key.tsv',
+    'transcription': 'supplement_2026-12-24/cipher.txt',
+    'reading': 'supplement_2026-12-24/reading_fr_diplomatic.md',
+}
+# Period-witnessed unequal-length polyphones (264 fro/ci; 676 francois/france).
+COMBINATIONS = {
+    ('482', '551', '264', '122'): (2, 'ci'),
+    ('448', '676'): (1, 'france'),
+    ('589', '676'): (1, 'france'),
 }
 SHORTENED = {'115_4': 'arti', '167_4': 'atten', '240_5': 'negoci'}
 # Some reading paragraphs start after the first group on the cited line.
@@ -50,15 +56,18 @@ def reading(path=SOURCES['reading']):
     return {label: replay_text(text) for label, text in passages(path).items()}
 
 
-def mechanical():
+def mechanical(legacy=False):
+    key_path = 'key/key_v3.tsv' if legacy else SOURCES['key']
+    tx_path = 'transcriptions/1775-06-26_cipher_settled.txt' if legacy else SOURCES['transcription']
+    rd_path = 'reading_fr_diplomatic.md' if legacy else SOURCES['reading']
     key = {}
-    for row in rows(SOURCES['key']):
+    for row in rows(key_path):
         group, value, *_ = row.split('\t')
         key[group] = '' if value == '0' else value
 
-    starts = set(passages(SOURCES['reading']))
+    starts = set(passages(rd_path))
     paragraphs = {}
-    for row in rows(SOURCES['transcription']):
+    for row in rows(tx_path):
         line, *groups = row.partition('  #')[0].split()
         for i, raw in enumerate(groups):
             if line in starts and i == START_OFFSETS.get(line, 0):
@@ -66,7 +75,12 @@ def mechanical():
                 paragraphs[line] = paragraph
             if '{struck}' not in raw:
                 group = re.split(r'[_{]', raw, maxsplit=1)[0]
-                paragraph.append((raw, SHORTENED.get(raw, key.get(group))))
+                val = SHORTENED.get(raw, key.get(group) if legacy else key.get(raw, key.get(group)))
+                paragraph.append((raw, val))
+                if not legacy and 'supplement_2026-12-24' in str(SOURCES['key']):
+                    for seq, (idx, alt) in COMBINATIONS.items():
+                        if len(paragraph) >= len(seq) and tuple(re.split(r'[_{]', g, maxsplit=1)[0] for g, _ in paragraph[-len(seq):]) == seq:
+                            paragraph[idx - len(seq)] = (paragraph[idx - len(seq)][0], alt)
     if paragraphs.keys() != starts:
         raise ValueError('The reading and transcription have different paragraph starts')
     return [(label, [paragraph]) for label, paragraph in paragraphs.items()]

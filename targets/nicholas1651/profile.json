@@ -1,0 +1,193 @@
+{
+ "schema_version": 1,
+ "target": "nicholas1651",
+ "title": "Sir Edward Nicholas to the Marquess of Ormond, Antwerp, 22 September 1651 (catalogue 12208)",
+ "documents": [
+  {
+   "id": "1651-09-22",
+   "read": "read in part",
+   "shelfmark": "Ormonde papers, printed in HMC Ormonde, New Series I (1902), pp. 208-209",
+   "date": "22 September 1651 (new style)",
+   "year": 1651,
+   "country": "England",
+   "route": "Sir Edward Nicholas -> James Butler, Marquess of Ormond",
+   "places": {
+    "from": "Antwerp",
+    "to": "unknown"
+   },
+   "language": "English",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy found."
+   },
+   "length": {
+    "tokens": 65,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/calmarqormonde01greauoft/page/n224/mode/1up",
+    "image_quality": "good",
+    "notes": "From the printed page; the manuscript was not seen."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Low numbers for letters, a few syllables and a blank; higher numbers up to about 550 for words in roughly alphabetical order.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "commas"
+  },
+  "distinct_symbols": 45,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "names",
+    "places",
+    "syllables"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "where": "The calendar of 1902 prints the numbers bare. Not in Carte 1739 or the Nicholas Papers I (contributor).",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "published key",
+   "cleartext context"
+  ],
+  "attack": "published key",
+  "human_role": "Tarruck Wheeler directed the work and sent it (issue #3569). No person has checked it.",
+  "models": [
+   "Claude Opus 5.6, Dec 2026: transcription, key, reading, translation"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "what": "Tomokiyo's key of the letter of 20 June 1649 (Egerton MS 2533, f. 496) gives 28 of the 65 numbers.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "what": "Values that come back in this letter (y, u, l, and, design, a blank), then 16 values used once, by sense and alphabetical place.",
+   "result": "partial",
+   "technique": [
+    "contextual inference",
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Review: 65 numbers compared with the printed page; 19 values compared with Tomokiyo's article.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "read after matching with key from external sources",
+  "method_basis": "A key of another letter of the same circle, rebuilt by S. Tomokiyo, was found to fit.",
+  "key_evidence": "28 of 65 numbers have a value in the key of 1649 and all give sense.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "first_break": true,
+  "fraction_read": 0.419,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "31 cipher words; 15 chosen by sense and 3 open are holes",
+  "credits": [
+   {
+    "who": "tarruckwheeler",
+    "role": "solution",
+    "note": "Key, reading and translation, with Claude Opus 5.6 (issue #3569)",
+    "date": "2026-12-24"
+   },
+   {
+    "who": "tomokiyo",
+    "role": "key or decipherment used",
+    "note": "Key of the letter of 20 June 1649, Cryptiana blog, 26 Sept 2023.",
+    "date": "2023-09-26"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 12208.",
+    "date": "2026-12-23"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "15 words chosen by sense; codes 480, 489, 522",
+    "blocker": "workable",
+    "detail": "compare with the key British Library, Egerton MS 2550, f. 31 (DECODE R3071)"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1651-09-22",
+    "label": "Passage in the letter of 22 September 1651",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "en",
+    "state": "read in part",
+    "read_share": 0.419,
+    "cipher_words": 31,
+    "holes": 18,
+    "cipher_markup": "⟦⟧",
+    "summary": "A rumour of a plan to bring men from Normandy to England.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3569 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "Good English of the time that joins the clear words without a break. More than half of the cipher words were chosen by sense."
+    }
+   }
+  ]
+ }
+}

@@ -1032,6 +1032,38 @@
    "kind": "edited-after-hashing",
    "matches_commit": null,
    "reason": "one line changed by the contributor after hashing (a control stopped with an error), declared in NOTES.md; the script still writes the frozen key byte for byte (review of PR #3525)"
+  },
+  {
+   "manifest": "targets/schleswigholstein1939/SHA256SUMS.txt",
+   "file": "targets/schleswigholstein1939/NOTES.md",
+   "sha256": "9af8a33de195bd1255b6bda7b1d0b6e1ff3b38d6d4a9e35d4128c76acfa74707",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "edited by the maintainers after PR #3571 was hashed (status, period decryptions and word count); the contributed version is in the PR head"
+  },
+  {
+   "manifest": "targets/schleswigholstein1939/SHA256SUMS.txt",
+   "file": "targets/schleswigholstein1939/profile.json",
+   "sha256": "d3d8468f796467a81fb20b06ea0da89df2636ab43bf01b553c8ba74dc939967f",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "edited by the maintainers after PR #3571 was hashed (reading_review, word count and summary); the contributed version is in the PR head"
+  },
+  {
+   "manifest": "targets/schleswigholstein1939/SHA256SUMS.txt",
+   "file": "targets/schleswigholstein1939/replay.py",
+   "sha256": "a98cb89d56aa86ac41aca2f61336f3c90092af7a1d81144a996e30714799dc5f",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "edited by the maintainers after PR #3571 was hashed (reads key and texts from the files instead of constants; same result); the contributed version is in the PR head"
+  },
+  {
+   "manifest": "targets/schleswigholstein1939/SHA256SUMS.txt",
+   "file": "targets/schleswigholstein1939/translation.md",
+   "sha256": "0af90d0add4e4acffef054e7d5cd938adb6e1cba45cf6fb43d18280e479c1c1f",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "edited by the maintainers after PR #3571 was hashed (the reading of Stapellauf as the birth marked as probable); the contributed version is in the PR head"
   }
  ]
 }

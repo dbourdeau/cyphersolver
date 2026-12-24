@@ -1,0 +1,30 @@
+== A. Table of normann1801 (Bü 402) applied to this dispatch: normann1801/frozen/score.py normann1801/frozen/key.tsv frozen/cipher_A.tsv frozen/clear.txt
+code 2 / 65
+num 5 / 38
+ALL 7 / 103 0.068
+controls max 0.104 mean 0.062
+FAIL
+
+== B. Number table rebuilt from the training part, measured once on the held-out part: python3 frozen/rebuild.py frozen/segments.tsv test
+held-out numbers 244; known from training 211; valued as letters 194; aligned to an equal letter 174 = 0.897
+controls 200: max 0.394 mean 0.315
+PASS
+H01 nfidentiellement n ? i d e n t r e m e n t -
+H02 vousledis o ? o u ? s ? e d i s e
+H03 redigeletraite ? r e ? d m g e ? e t r a i t e ? ?
+H04 lesigner ? i l e s i - g n e ? r
+H05 leprendresurmoi l e - p r e n d r e e - s u r m - o i -
+H06 russland r u s ? l a n d e
+H07 proiet p a r o i e t ?
+H08 fortacoeurau ? f o r t a c o e u r a u
+H09 la - a
+H10 lesarticlessecr ? l e s a - - r t i c - e s s e c r
+H11 nabandonnera n a l a e i n d o n n e r a
+H12 fuerstlichen ? g e r s t - r c ? e n
+H13 heit m ? e i t ?
+H14 gerueckt g e r u c ? t
+H15 cetto ? c e t ? t o -
+H16 lexempledecetto - e ? e m ? l e d e c e t ? t ? o
+H17 vousobligera e o u s o l l m g e r ?
+H18 traiteparticulier - ? t r a i t ? e p a r t i c u l i e r d
+H19 ourrezpasleviter o u r r e s e ? a - s - e ? i t ? e r - ?
