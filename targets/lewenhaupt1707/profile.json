@@ -104,6 +104,108 @@
         "source": "Riksarkivet IIIF; two independent blind AI readers (503/509 = 98.82% consensus; 6 disagreements masked as ?)",
         "image_quality": "good"
       }
+    },
+    {
+      "id": "R0000913_00184",
+      "read": "read in part",
+      "shelfmark": "Riksarkivet (Stockholm), Livonica II, Skrivelser från guvernörer i Riga 1706-1709, SE/RA/2402/2402.1/C/III/122, images R0000913_00184L-00184R (unglossed original)",
+      "date": "7 April 1707",
+      "year": 1707,
+      "country": "Sweden",
+      "route": "Adam Ludwig Lewenhaupt (Riga) -> King Charles XII (Altranstädt)",
+      "places": {
+        "from": "Riga",
+        "to": "Altranstädt"
+      },
+      "language": "German",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Period gloss on the duplicate, images 00189-00191."
+      },
+      "length": {
+        "tokens": 532,
+        "distinct": 135,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_00184.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF; full-resolution crops",
+        "image_quality": "good"
+      }
+    },
+    {
+      "id": "R0000913_00186",
+      "read": "read in part",
+      "shelfmark": "Riksarkivet (Stockholm), Livonica II, Skrivelser från guvernörer i Riga 1706-1709, SE/RA/2402/2402.1/C/III/122, images R0000913_00186L-00186R (unglossed original, close and signature)",
+      "date": "7 April 1707",
+      "year": 1707,
+      "country": "Sweden",
+      "route": "Adam Ludwig Lewenhaupt (Riga) -> King Charles XII (Altranstädt)",
+      "places": {
+        "from": "Riga",
+        "to": "Altranstädt"
+      },
+      "language": "German",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Period gloss on the duplicate, images 00189-00191."
+      },
+      "length": {
+        "tokens": 231,
+        "distinct": 99,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_00186.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF; full-resolution crops",
+        "image_quality": "good"
+      }
+    },
+    {
+      "id": "R0000913_00187L",
+      "read": "read in part",
+      "shelfmark": "Riksarkivet (Stockholm), Livonica II, Skrivelser från guvernörer i Riga 1706-1709, SE/RA/2402/2402.1/C/III/122, image R0000913_00187L (postscript on the back of the signed leaf, with period gloss)",
+      "date": "7 April 1707",
+      "year": 1707,
+      "country": "Sweden",
+      "route": "Adam Ludwig Lewenhaupt (Riga) -> King Charles XII (Altranstädt)",
+      "places": {
+        "from": "Riga",
+        "to": "Altranstädt"
+      },
+      "language": "German",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "Period gloss above the numbers."
+      },
+      "length": {
+        "tokens": 89,
+        "distinct": 59,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_00187L.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF; full-resolution crops",
+        "image_quality": "good"
+      }
     }
   ],
   "system": {
@@ -198,6 +300,15 @@
       ],
       "what": "Gloss pass v2. The protocol was hashed and DigiCert RFC 3161 timestamped before image 00191 was downloaded. Comparison was on the whole virgin page 00191, concatenated, by global Levenshtein alignment, with the same frozen key, 200 permuted keys and seed 20261217. Three blind readers: A = 0.8140, 0.7762 and 0.7957, median 0.7957, against a best control of 0.2823, 0/200 controls at or above it. Criterion: 0/200, +0.30 and >= 0.60. PASS. Eight holed words were promoted (442 -> 450/467).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "verification",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "Blind transcription of the original leaves 00184 and 00186 (763 groups; second pass over two pages 500/500 by the same AI session), decoded with the unchanged key (742/763 groups covered) and collated with the glossed duplicate: 6 real differences between the two manuscripts. Postscript 00187L (89 groups, period gloss) found and transcribed. Lexicon coverage 0.6301 against a best of 0.5426 for 200 shuffled keys. Open values: 632 = printz confirmed (the gloss reading Fürst was a misreading), 682 = will, 442 = allezeit, 290 = tausend; proposed only, key.tsv unchanged (NOTES.md section 6).",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -240,20 +351,25 @@
       "transcription",
       "key extended or corrected"
     ],
-    "fraction_read": 0.9636,
+    "fraction_read": 0.9374,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "Measured across the three reading files: 450 of 467 cipher words read without holes (152/153 on 00182, 166/167 on 00183, 132/147 on 00185). On 17 December 2026, eight holed words were promoted because the blind-read contemporary gloss of the duplicate (00188-00191) gave exactly the values fixed in advance. This followed a pre-registered v2 measurement (NOTES.md section 5). The key file is unchanged.",
+    "fraction_read_source": "24 December 2026: 674 of 719 cipher words over six files: 450 of 467 on 00182, 00183 and 00185, and 224 of 252 on 00184 (141/157), 00186 (55/64) and the postscript 00187L (28/31); a word that needs a value outside key.tsv counts as a hole. Before, three reading files: 450 of 467 cipher words read without holes (152/153 on 00182, 166/167 on 00183, 132/147 on 00185). On 17 December 2026, eight holed words were promoted because the blind-read contemporary gloss of the duplicate (00188-00191) gave exactly the values fixed in advance. This followed a pre-registered v2 measurement (NOTES.md section 5). The key file is unchanged.",
     "gaps": [
       {
         "item": "00185: 15 holes in 147 words",
         "blocker": "workable",
-        "detail": "The gloss contradicts the probable values of 682 (gloss: will), 442 (allezeit) and 632 (Fürst) in NOTES.md section 4; they are left for the original contributor to review (NOTES.md section 5.4)."
+        "detail": "Section 6 of NOTES.md proposes 682 = will, 442 = allezeit and 632 = printz and closes every hole but 57; the values are not in key.tsv yet and are left for the original contributor and the maintainers."
       },
       {
         "item": "00183: one unattested code (290)",
         "blocker": "workable",
-        "detail": "The gloss on 00188 reads 'zwantzig tausend Mann', so it is probably 'tausend'; no value was fixed in advance, so it is not counted."
+        "detail": "The gloss on 00188 reads 'zwantzig tausend Mann', and the new page 00184 has 289 under the gloss 'hundert': 290 = tausend is proposed (NOTES.md section 6.4), not in key.tsv yet, not counted."
+      },
+      {
+        "item": "00184, 00186 and 00187L: 28 of 252 words need a value outside the key",
+        "blocker": "workable",
+        "detail": "23 values are proposed in verification_kubafracek/proposed_values.tsv; none is in key.tsv."
       },
       {
         "item": "No human check of the transcribed digits against the scan",
@@ -291,6 +407,12 @@
         "role": "verification",
         "note": "Contemporary gloss of the duplicate 00188-00191: v1 line-by-line measurement failed (A 0.2386); pre-registered v2 on virgin page 00191 (RFC 3161 timestamp before download) passed (A 0.7957 vs best control 0.2823, 0/200); 8 words promoted; 3 section-4 values reported as contradicted by the gloss.",
         "date": "2026-12-17"
+      },
+      {
+        "who": "kubafracek",
+        "role": "verification",
+        "note": "KubaFracek with Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz: transcription, reading and translation of 00184, 00186 and the postscript 00187L; collation with the duplicate; proposed values for the open codes.",
+        "date": "2026-12-24"
       }
     ],
     "texts": [
@@ -353,6 +475,69 @@
           "note": "Coherent German chancery prose; 15 holes in 147 words (89.8%) after seven words were confirmed by the blind-read contemporary gloss of the duplicate under the pre-registered v2 test; 682, 442 and 632 keep probable values the gloss contradicts."
         },
         "summary": "Lewenhaupt describes pledging his own modest property to Riga burghers to outfit the Åbo County Regiment, reports Field Hetman Sapieha marching from Tilsit into Samogitia, and relates telling Prince Wiśniowiecki to declare himself publicly and strike the Muscovites like Śmigielski."
+      },
+      {
+        "doc": "R0000913_00184",
+        "label": "Lewenhaupt to Charles XII, original spread (Riga, 7 April 1707, R0000913_00184)",
+        "transcription": "transcription_00184.txt",
+        "decryption": "decryption_00184.txt",
+        "reading": "reading_00184.md",
+        "translation": "translation_00184.md",
+        "language": "de",
+        "state": "read in part",
+        "read_share": 0.8981,
+        "cipher_words": 157,
+        "holes": 16,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3554 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-24",
+          "note": "Coherent German chancery prose through both pages; 16 of 157 cipher words need a value outside the key or a corrected slip, and the gloss of the duplicate gives most of them."
+        },
+        "summary": "Lewenhaupt complains that he gets only assignments on ruined Lithuania and Courland, that there is no fodder at Riga for a hundred horses, and that the Riga magistrate and the provincial governors refuse him help."
+      },
+      {
+        "doc": "R0000913_00186",
+        "label": "Lewenhaupt to Charles XII, original, close (Riga, 7 April 1707, R0000913_00186)",
+        "transcription": "transcription_00186.txt",
+        "decryption": "decryption_00186.txt",
+        "reading": "reading_00186.md",
+        "translation": "translation_00186.md",
+        "language": "de",
+        "state": "read in part",
+        "read_share": 0.8594,
+        "cipher_words": 64,
+        "holes": 9,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3554 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-24",
+          "note": "One long, complete German sentence of petition and the close; 9 of 64 cipher words need a value outside the key or a corrected slip."
+        },
+        "summary": "He begs the King for timely relief of the hard-pressed province and signs, Riga, 7 April 1707."
+      },
+      {
+        "doc": "R0000913_00187L",
+        "label": "Lewenhaupt to Charles XII, postscript (Riga, 7 April 1707, R0000913_00187L)",
+        "transcription": "transcription_00187L.txt",
+        "decryption": "decryption_00187L.txt",
+        "reading": "reading_00187L.md",
+        "translation": "translation_00187L.md",
+        "language": "de",
+        "state": "read in part",
+        "read_share": 0.9032,
+        "cipher_words": 31,
+        "holes": 3,
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #3554 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-24",
+          "note": "One complete German sentence; 3 of 31 cipher words need a value outside the key, and the period gloss above the line has the same words."
+        },
+        "summary": "He has been kept in Riga by the utmost necessity and will rejoin the field troops when the Dvina is free of ice."
       }
     ],
     "key_file": "key.tsv"

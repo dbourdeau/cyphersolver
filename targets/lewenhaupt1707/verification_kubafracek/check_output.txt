@@ -1,0 +1,55 @@
+two passes, 184L and 186L: 500/500 groups equal (500 in pass 2)
+
+== words ==
+184L+184R: 532 groups, 518 in the frozen key (97.4%); words sure 141, probable 16, unread 0
+186L: 231 groups, 224 in the frozen key (97.0%); words sure 55, probable 9, unread 0
+187L: 89 groups, 87 in the frozen key (97.8%); words sure 28, probable 3, unread 0
+
+== collation with the readers' transcriptions of the duplicate ==
+00184 against 00189-00190:
+  184L l2: original 88 | duplicate 82 (L l19)
+  184L l3: original 59 | duplicate 39 (L l19)
+  184L l4: original 59 | duplicate 27 (L l21)
+  184L l5: original - | duplicate 216 (L l21)
+  184L l8: original 625 135 33 | duplicate ? 138 37 (R l3)
+  184L l9: original 492 | duplicate ? (R l4)
+  184L l10: original 9 | duplicate 91 (R l5)
+  184L l10: original 106 | duplicate 108 (R l6)
+  184L l11: original 215 | duplicate 216 (R l6)
+  184L l15: original 174 | duplicate 114 (R l10)
+  184L l16: original 74 | duplicate 24 (R l11)
+  184L l17: original 107 | duplicate 101 (R l12)
+  184L l18: original 72 173 | duplicate 79 ? (R l13)
+  184L l19: original 79 | duplicate 174 (R l15)
+  184R l1: original 74 | duplicate 24 (R l16)
+  184R l3: original 28 | duplicate 98 (R l17)
+  184R l4: original 88 | duplicate ? (R l19)
+  184R l6: original 92 | duplicate 99 (R l20)
+  184R l11: original 215 | duplicate 115 (L l3)
+  184R l13: original 32 12 | duplicate 37 ? (L l5)
+  184R l15: original 79 | duplicate 74 (L l7)
+  184R l15: original 315 | duplicate 316 (L l7)
+  184R l18: original 17 | duplicate 111 (L l10)
+  original 532, duplicate 533, identical 506
+00186L against 00191, reader 1:
+  186L l4: original 8 | duplicate 6 (L l6)
+  186L l5: original 214 | duplicate 114 (L l7)
+  186L l6: original 84 | duplicate 81 (L l8)
+  186L l6: original 49 | duplicate 59 (L l8)
+  186L l13: original 114 | duplicate 144 (L l15)
+  original 231, duplicate 231, identical 226
+00186L against 00191, reader 2:
+  186L l5: original 214 | duplicate 114 (L l7)
+  186L l6: original 84 | duplicate 81 (L l8)
+  186L l6: original 49 | duplicate 59 (L l8)
+  186L l9: original 160 | duplicate 760 (L l10)
+  original 231, duplicate 231, identical 227
+00186L against 00191, reader 3:
+  186L l5: original 214 | duplicate 114 (L l7)
+  186L l6: original 84 | duplicate 81 (L l8)
+  186L l6: original 49 | duplicate 59 (L l8)
+  186L l13: original 114 | duplicate 144 (L l15)
+  original 231, duplicate 231, identical 227
+
+== control: share of decoded letters covered by lexicon words of 5+ letters, frozen key against 200 shuffled keys ==
+frozen key 0.6301; shuffled best 0.5426, mean 0.3735; 0/200 at or above
