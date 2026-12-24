@@ -1,15 +1,16 @@
 {
  "schema_version": 1,
  "target": "palm1727",
- "title": "Palm (London) to Starhemberg, German letter with ciphered passages, 1727 (BL Add MS 32270 ff. 16-17; DECODE R7927, R7930)",
+ "title": "Palm (London) to Starhemberg, German letter with ciphered passages, early Feb 1726 (catalogued 1727; BL Add MS 32270 ff. 16-17; DECODE R7927, R7930)",
  "documents": [
   {
    "id": "R7927",
+   "read": "read in part",
    "shelfmark": "British Library, Add MS 32270 ff. 16-17; DECODE R7927",
-   "date": "1727",
-   "year": 1727,
+   "date": "early Feb 1726 (catalogued 1727)",
+   "year": 1726,
    "country": "Holy Roman Empire",
-   "route": "London -> unknown",
+   "route": "London -> Vienna",
    "language": "German",
    "pages": 2,
    "cleartext_in_document": "mostly clear",
@@ -17,7 +18,8 @@
     "location": [
      "interlinear"
     ],
-    "source": "A few groups glossed interlinearly by the Deciphering Branch (33=e, 23=n, 10=d, 15=t, 40=long s, 230=der); no full decipherment."
+    "source": "A few groups glossed interlinearly by the Deciphering Branch (several misread or shifted in the initial notes: 10=e not d, 15=r not t, 40=r not long s, 230=e not der); no full decipherment.",
+    "partial": true
    },
    "length": {
     "tokens": 185,
@@ -39,25 +41,39 @@
    "homophonic",
    "nomenclator"
   ],
-  "summary": "Numbers 2-79 for letters (47 values seen, about two per letter) and 3-figure groups for words and syllables (230 = der), in a mostly clear German letter.",
+  "summary": "24-letter parity-interleaved boustrophedon on 1-48 (Row 1 even 2..24=a..m, odd 23..1=n..z; Row 2 odd 25..47=a..m, even 48..26=n..z), extra letter homophones (49, 50, 124, 138, 170, 210, 230, 380), nulls on 51-79, and underlined 3-digit nomenclator codes.",
   "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "spaces"
+  },
   "distinct_symbols": 57,
   "diacritics": {
    "used": false
   },
   "homophones": {
-   "used": true
+   "used": true,
+   "max_per_vowel": 5,
+   "max_per_consonant": 3
   },
   "nomenclator": {
-   "present": true
+   "present": true,
+   "entries": 4,
+   "kinds": [
+    "names",
+    "places",
+    "titles"
+   ],
+   "unread_groups": 4
   },
   "nulls": {
-   "present": "unknown"
+   "present": true,
+   "count": 12
   },
-  "key_order": "unknown",
-  "word_division": "unknown",
-  "doubled_letters": "unknown",
-  "sibling_key": "R7928 (Windischgraetz-Starhemberg letter key, 1-50) tested: does not fit the glosses"
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "doubled_letters": "written twice",
+  "sibling_key": "R7928 (Windischgraetz-Starhemberg letter key, 1-50): shares 40=r, differs on 23=u vs 23=n; not used"
  },
  "conditions": {
   "prior_solution": {
@@ -67,22 +83,27 @@
    "used": false
   },
   "inputs": [
-   "images"
+   "images",
+   "transcription",
+   "cleartext context"
   ],
   "attack": "ciphertext-only",
-  "human_role": "Selected the target; the DECODE session cookie was supplied earlier.",
+  "human_role": "Earlier session selected the target and supplied the DECODE cookie; Viktor Kvant directed the Tydwerk v6 ciphertext-only attack and verified the parity-boustrophedon table and historical references.",
   "tools": [
    "DECODE authenticated image download",
    "DECODE API metadata",
    "lang de-modern 5-gram simulated annealing",
+   "Tydwerk v6 Parallel Tempering (homofon_pt) with preserved clear-text 5-gram boundaries",
+   "verify_replay.py",
    "web search"
   ],
   "models": [
-   "claude-opus-5"
+   "claude-opus-5",
+   "gemini-3"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-09-21",
-  "last_date": "2026-09-21"
+  "last_date": "2026-12-24"
  },
  "solution": [
   {
@@ -93,7 +114,10 @@
   },
   {
    "date": "2026-09-21",
-   "kind": "hypothesis", "technique": ["key-structure hypothesis"],
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis"
+   ],
    "what": "R7930 turned out to be only the cover of a Palm-Visconti letter plus a 1-500 French/Italian nomenclator worksheet; the letter itself is not imaged. R7928 is a Windischgraetz-Starhemberg key fragment.",
    "result": "worked"
   },
@@ -111,7 +135,12 @@
   },
   {
    "date": "2026-09-21",
-   "kind": "solver", "technique": ["simulated annealing", "language-model scoring", "plaintext matching"],
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "plaintext matching"
+   ],
    "what": "Simulated annealing on letter values with de-modern 5-grams, codes drawn from a word/syllable list, gloss values pinned; 6+6+6 restarts.",
    "result": "failed"
   },
@@ -123,7 +152,13 @@
   },
   {
    "date": "2026-09-21",
-   "kind": "solver", "technique": ["simulated annealing", "repeat/pattern analysis", "plaintext matching"],
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "repeat/pattern analysis",
+    "plaintext matching"
+   ],
    "what": "Longer annealing (12 restarts x 250k moves) with six gloss pins: scores scattered -1985 to -2022, no two runs agree.",
    "result": "failed"
   },
@@ -132,18 +167,121 @@
    "kind": "control",
    "what": "Synthetic German homophonic text of the same length and symbol count (162 tokens, 47 values), true values of the 6 commonest symbols pinned: solver recovered 81/162 and 71/162 tokens (two seeds), unreadable.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Blind Parallel Tempering (Tydwerk v6 homofon_pt on 17th/18th-c German 5-grams) with clear German words kept as fixed boundary anchors and zero glosses pinned recovered readable German words (unruhig, das meer, ursach, aeusserste, verderben) in 0.6 s (bpt 2.426, z=+17.7) and exposed six wrong/shifted prior glosses.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "manual reconstruction"
+   ],
+   "what": "Identified exact 24-letter parity-interleaved boustrophedon on 1-48 (Row 1 even 2..24=a..m, odd 23..1=n..z; Row 2 odd 25..47=a..m, even 48..26=n..z), 8 extra letter homophones (49, 50, 124, 138, 170, 210, 230, 380), and 12 nulls on 51-79.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "what": "Decoded 181 of 185 cipher tokens (97.8%; 165 letters + 16 nulls) and 22 of 26 cipher words (84.6%); verified historical events (George I's storm crossing to Rye, 4 Jan 1726; death of Countess Sophie Caroline von Platen-Hallermund in Hanover, 23 Jan 1726), redating R7927 to early February 1726.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Standalone verify_replay.py confirmed 185/185 token parity (ct.txt == groups.txt), 48/48 boustrophedon rule consistency, and exact byte-for-byte replay to decryption.txt.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "method": "not solved",
-  "method_basis": "R7927's 14 cipher passages were transcribed with their few contemporary glosses, but ciphertext-only annealing failed and a same-size control showed the text is too short; the R7928 key fragment contradicts the glosses.",
-  "contribution": ["transcription", "catalogue correction"],
-  "class": "not read",
-  "fraction_read": 0,
-  "verification": [],
-  "notes": "Closed as infeasible ciphertext-only: a same-size control with correct pins reaches only 44-50% token accuracy. Needs Palm's key or the Deciphering Branch clear copy.",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Parallel Tempering with preserved clear-text 5-gram boundaries and zero gloss pins recovered the 24-letter parity-interleaved boustrophedon key (1-48), extra letter homophones, and 51-79 null band directly from ct.txt.",
+  "key": "partial",
+  "first_break": true,
+  "provenance": "mixed",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "sender or date identified",
+   "catalogue correction"
+  ],
+  "class": "read in part",
+  "fraction_read": 0.978,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "decryption.txt / verify_replay.py: 181 of 185 cipher tokens decoded (165 letters + 16 nulls); 4 single-occurrence codes open",
+  "codes_open": {
+   "open": 4,
+   "total": 4,
+   "tokens_open": 4
+  },
+  "key_file": "key.tsv",
+  "verification": [
+   "historical consistency",
+   "key confirms"
+  ],
+  "gaps": [
+   {
+    "item": "Code 474 (line 4, 1 occurrence)",
+    "blocker": "open-codes",
+    "detail": "Single-occurrence underlined nomenclator code before 'selbst ist'; historically King George I, needs key sheet or second occurrence."
+   },
+   {
+    "item": "Code 799 (line 4, 1 occurrence)",
+    "blocker": "open-codes",
+    "detail": "Single-occurrence underlined code inside se[799]nr ankunft; needs image check or key sheet."
+   },
+   {
+    "item": "Code 432 (line 8, 1 occurrence)",
+    "blocker": "open-codes",
+    "detail": "Single-occurrence underlined nomenclator code for place of Countess Platen's death; historically Hanover (23 Jan 1726), needs key sheet."
+   },
+   {
+    "item": "Code 423 (line 11, 1 occurrence)",
+    "blocker": "open-codes",
+    "detail": "Single-occurrence underlined nomenclator code in 'man um [423] in die aeusserste zerrittung und verderben zu bringen'; contextually England / the King, needs key sheet."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "R7927",
+    "label": "R7927 (BL Add MS 32270 ff. 16v-17r, early Feb 1726)",
+    "transcription": "ct.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "de",
+    "read_share": 0.846,
+    "cipher_words": 26,
+    "holes": 4,
+    "cipher_markup": "«»",
+    "summary": "Palm reports from London (early Feb 1726) that [474] (George I) has been restless and pensive since his perilous sea crossing (4 Jan 1726) and the death of Countess Platen at [432] (Hanover, 23 Jan 1726), and relays London rumours that if war breaks out Vienna could entrust the government of the Austrian Netherlands to the Pretender."
+   }
+  ],
+  "notes": "181/185 cipher tokens (97.8%) and 22/26 cipher words (84.6%) read cleanly via the exact 24-letter parity-boustrophedon (1-48), extra letter homophones, and 51-79 null band; only 4 single-occurrence underlined codes remain open. Six earlier glosses proved wrong or shifted, explaining why earlier pinned-gloss runs failed.",
   "credits": [
-    {"who": "feyseel", "role": "verification", "note": "PR #21: word-level solver test on R7927; no German, the block traced to glosses or transcription", "date": "2026-10-04", "source": "https://github.com/dbourdeau/cyphersolver/pull/21"}
+   {
+    "who": "feyseel",
+    "role": "verification",
+    "note": "PR #21: word-level solver test on R7927; traced the block to glosses or transcription",
+    "date": "2026-10-04",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/21"
+   },
+   {
+    "who": "kvant",
+    "role": "solution",
+    "note": "Ciphertext-only recovery of the 1-48 parity-boustrophedon key, extra homophones, 51-79 null band, gloss corrections, and Feb 1726 redating (Tydwerk v6, with Gemini)",
+    "date": "2026-12-24"
+   }
   ]
  }
 }
