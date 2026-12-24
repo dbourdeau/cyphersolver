@@ -1,8 +1,6 @@
 # Valenti Gonzaga to Gualterio, Rome to Naples, 1745-1753: two cipher systems, keys recovered from the ciphertext (BL Add MS 20620; DECODE R8090-R8145; Cyphersolver lead 11326)
 
-Status: in progress. Read in part, keys partial. Filed with the keys on Malcolm McBratney's decision (23 Dec 2026: file the full package with keys once every letter had a blind reader; done 24 Dec 2026). Not finished under the read bar: some gaps are workable (Remaining gaps), so no site page yet.
-
-Zenodo deposit: https://doi.org/10.5281/zenodo.25585652 (CC BY-NC 4.0, 24 Dec 2026).
+Status: in progress. Keys partly recovered from the ciphertext; all 56 documents decoded, not read (24 Dec 2026: no document yet reads as coherent sentences with an English translation; `docs/_check_reading.py` last line below). Filed with the keys on Malcolm McBratney's decision (23 Dec 2026: file the full package with keys once every letter had a blind reader; done 24 Dec 2026). Not finished under the read bar: some gaps are workable (Remaining gaps), so no site page yet.
 
 Prepared 24 Dec 2026 (FILE-NAPLES-PREP) from the stamped package PKG-NAPLES (23 Dec 2026, manifest ea3a6732...2536ede). This is a lead, not a find. Every figure here comes from a stamped file in `work/`, by the rule stated beside it.
 
@@ -64,7 +62,8 @@ Unit = one cipher group. Terminators, marks and clear words are not units. S = g
 3. [measured] The 14 letters of Sep to Dec 1745 (S2-03b) under v1.0 all fail 65% whole-word (15.7% to 38.9%). Under v1.1, tested once as a held-out key, 6 of 14 pass (35.7% to 71.3%); that is not the figure of record.
 4. [measured] System B/C, 3 held-out letters: R8121 328/353 = 92.9%; R8141 490/526 = 93.2%; R8126 336/357 = 94.1%. Whole-word 85.8%, 75.7%, 79.0%.
 5. [measured] Training letters carry no figure (circular): A 1,201 groups in R8142 to R8145 by the S2-01 parser (90, 172, 503, 436); S2_01 RESULT says 1,205. The difference of 4 is not explained (likely the bare "?" groups). B/C 2,941 groups (1,076 + 348 + 353 + 305 + 859).
-6. Read bar (README Conventions, 95%): no letter meets it. Class: read in part. R8092 is not read.
+6. Read bar (README Conventions, 95%): no letter meets it. Class: not read; every `outcome.texts` entry is "decoded, not read" (24 Dec 2026). The per-unit figures above measure the key, not a reading: the readings in `readings/` still have holes in most sentences, and `translations/summaries_en_v1.0.md` holds English gists, not translations.
+7. [measured] `python docs/_check_reading.py naples1745`, run 24 Dec 2026 before the pull request, last line after the re-marking: `target: clean share 0.207, worst R8094 0.017, shapes {'reading': 56}, translated 0/56, plus 56 decoded, not read` (before it the line ended "plus 1 decoded, not read"). The best files are the readings of S2-01 (0.693) and B/C (0.653), both "marginal"; every raw decode is "not a reading" (0.0 to 0.191).
 
 ## Controls
 
@@ -154,7 +153,7 @@ Gists in `translations/summaries_en_v1.0.md` (one per record, made by script fro
 
 ## Prior art
 
-See PRIOR_ART.md. NOT FOUND as far as checked, including the filing-day re-check of 24 Dec 2026 (fresh Cyphersolver clone, GitHub, DECODE), a non-Anthropic check (ChatGPT, X-GPT-PA-01 v1.0 and v2.0) and a full reading of Lasry, Megyesi and Kopal (2021), whose corpus has no Naples nunciature and nothing from 1744 to 1753. Zenodo re-checked on filing day in Malcolm's Chrome (Gualterio: 3 unrelated hits; "Valenti Gonzaga" 0; nuncio AND Naples AND cipher 0).
+See PRIOR_ART.md. NOT FOUND as far as checked, including the filing-day re-check of 24 Dec 2026 (fresh Cyphersolver clone, GitHub, DECODE), a non-Anthropic check (ChatGPT, X-GPT-PA-01 v1.0 and v2.0) and a full reading of Lasry, Megyesi and Kopal (2021), whose corpus has no Naples nunciature and nothing from 1744 to 1753. Not checked on filing day: Zenodo (the API was blocked from this workspace; last checked 23 Dec 2026 in Chrome, 0 hits, control 111).
 
 ## Remaining gaps
 
@@ -183,12 +182,19 @@ Stamp note [measured]: the S2_03c folder-level stamp (14:40:32 UTC) predates the
 
 ## Transcription doubts
 
-- 'a'-shaped sign (R8138, 36 columns) - read: 2; checked: decode, transcription (blind reader N3 kept it as "a"); not checked against the image without AI: open.
-- 'r'-shaped sign (R8130 73 columns, R8140 57 columns) - read: 2; checked: decode, transcription (blind reader N4 kept it as "r"); not checked against the image without AI: open.
-- 3 against 7 (R8105, 85 columns) - read: 7; checked: decode, transcription (blind reader N1 read 3); open.
-- ')'-shaped short stroke (R8102, 5 DIFFER and 3 ONLY_OURS columns) - read: 1; checked: decode, transcription (blind reader N5 read 7); open.
-- 1 and 7, 2 and 7 in the early-1745 hand (all system A letters of 1745) - read: by the glyph rule frozen before decoding (S2-04 s.2); checked: decode, transcription (blind readers N1, N2); the per-column lists are `work/BLIND_CMP/NAP_CMP_2*/S2_disagree/`; open.
-- R8092 P2 lines 1 to 5 and R8107 P1 lines 1 to 6 - read: as in the frozen transcriptions, with [?] marks; checked: decode, transcription (blind readers); illegible in the DECODE images.
+No person has checked any image. Every transcription, both first and blind, was made by AI agents from the DECODE images, and every doubt below was weighed by AI agents and by script only. "image" below means an AI agent looked at the DECODE image, not a person. The evidence for each doubt is the blind comparison in `work/BLIND_CMP/` (`NAP_CMP_23/S4_flags/flags_v1.0.tsv`, `NAP_CMP_24/S4_flags/flags_v1.1.tsv`, `NAP_CMP_24/S4_flags/flags_N4_v1.0.tsv`, `NAP_CMP_25/S4_flags/flags_N5_v1.0.tsv`; per-column lists in each `S2_disagree/`) and the decode of each reading with the frozen key (in-key share ours / blind, from the blind-reading table above). Nothing below has been settled from an enlarged image without overlay; every item stays open and keeps its mark in the transcriptions.
+
+- R8092 page 2, lines 1 to 5 (our P2; heavy show-through) - read: as in the frozen transcription, with [?] marks; checked: image (AI agents), decode, independent transcription (blind reader N1); agreement 449/536 = 83.77% (flagged), 78 disagreeing columns, most on P2 L1 to L5 (14, 12, 9, 8, 7), pairs 2>1, 7>2, 5>3, 7>1; in-key share 92.0 / 89.4; per-unit S 52.2%. Open: illegible in the DECODE images; the letter is decoded, not read.
+- R8107 page 1, lines 1 to 6 (ink bleed) - read: as in the frozen transcription, with [?] marks; checked: image (AI agents: per-digit crops, a halo-suppressed cut, the mirrored verso), decode, independent transcription (N1); agreement 516/601 = 85.86% (flagged), 78 disagreeing columns, most on P1 L1 to L6, top pair 7>1 (9); in-key share 91.7 / 89.3. Open: illegible in the DECODE images.
+- 3 against 7 (R8105, 85 of 129 DIFFER columns) - read: 7; checked: decode, independent transcription (N1 read 3; 0 columns the other way round); agreement 936/1073 = 87.23% (flagged), 1021/1073 = 95.15% if the two readings agree; in-key share ours 80.9 / blind 74.9, which favours 7 but does not settle it. Open: needs the sign looked at enlarged, without overlay, by a person.
+- 'a'-shaped sign (R8138, 36 columns) - read: 2; checked: decode, independent transcription (N3 kept it as "a"); agreement 1048/1171 = 89.50% (flagged), 1084/1171 = 92.57% if a = 2; in-key share 80.3 / 78.3. Open: a sign convention, not settled from the image.
+- 'r'-shaped sign (R8130 73 columns, R8140 57 columns) - read: 2; checked: decode, independent transcription (N4 kept it as "r"); agreement R8130 527/604 = 87.25% (600/604 = 99.34% if r = 2), R8140 348/408 = 85.29% (405/408 = 99.26% if r = 2); in-key share 92.3 / 92.3 and 95.7 / 95.7. Open: a sign convention, not settled from the image.
+- ')'-shaped short stroke (R8102, 5 DIFFER and 3 ONLY_OURS columns) - read: 1; checked: decode, independent transcription (N5 read 7); agreement 699/723 = 96.68%. Open.
+- R8093 page 2 (f.124v; 1 to 4 digits lost per line in the gutter) - read: digits marked lost; checked: image (AI agents), independent transcription (N1, 2098/2139 = 98.08% over the record); kept out of training and of every figure. Open: illegible.
+- 1 and 7, 2 and 7 in the early-1745 hand (all system A letters of 1745) - read: by the glyph rule frozen before decoding (S2-04 s.2); checked: decode, independent transcription (N1, N2); per-column lists in `work/BLIND_CMP/NAP_CMP_2*/S2_disagree/`. Open.
+- The other disagreeing columns (2,362 in all, Remaining gaps) - judged by rule only (our slip 283, blind slip 449, can't tell 1,630); none settled from the image. Open.
+
+Tools: Anthropic Claude agents (transcription from the images, keys, decoders, scorers, controls, blind second readings, these comparisons); OpenAI ChatGPT (one publication search); the project's `docs/_check_reading.py`, `docs/_check_profile.py`, `docs/_check_terms.py`, `docs/_validate.py`. No person read the images or the decodes.
 
 ## Files
 
