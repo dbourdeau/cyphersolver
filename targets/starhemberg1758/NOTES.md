@@ -1,6 +1,6 @@
 # Georg Adam Starhemberg (Paris) to the Austrian envoy at Madrid [Rosenberg?], 23 May 1758: NOTES
 
-Status: read. 182 of 190 cipher words are sure (95.8%), with the surviving 1752 key and no digit of the letter changed; eight are holes. Six of the 182 rest on the alphabetical lists of the key book DECODE R1698, which differ from its numerical tables. Without those lists the count is 176 of 190 (92.6%), under the bar. The project has not checked the key images or the photographs.
+Status: read in part. 176 of 190 cipher words are sure (92.6%), with the surviving 1752 key and no digit of the letter changed; fourteen are holes. Six of the fourteen (*es*, *Statssecretario*, *gleicher*, *entschließen*, *setzen*, *Beseres*) are read by the contributor from the alphabetical lists of the key book DECODE R1698, which differ from its numerical tables. With them the count is 182 of 190 (95.8%), a complete reading. The project has not seen those list entries or the photographs, so on 23 December 2026 the maintainers entered the letter at the lower count; a person who opens R1698, pages 2 and 4, can settle it.
 
 [German](reading.md) · [English](translation.md) · [key output](decryption.txt)
 
@@ -104,6 +104,7 @@ State stays read in part (0.904). Nothing was checked on the photographs or on t
 - *Hoffnung* (twice), *vorsichtig*, *geschicktes*: 99 for *g* - blocker: no-key-material; no table or list gives it.
 - *und* (twice): 119 - blocker: no-key-material; the key has 49.
 - *ersprießlichen* and *gemachte* - blocker: no-key-material; the groups give *er-sp-s-lichen* and *ge-macht*, and no second copy is known.
+- *es*, *Statssecretario*, *gleicher*, *entschließen*, *setzen*, *Beseres*: read from the lists of R1698 only - blocker: needs-physical-access; DECODE needs a login.
 - The four list entries of R1698 and the five digits from the photographs, not checked by a person or by the project - blocker: needs-physical-access; DECODE needs a login, and the photographs are Pillon's and not shareable.
 
 ## Escalation

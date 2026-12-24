@@ -31,7 +31,7 @@
     "image_quality": "no images",
     "notes": "No image in the project's hands; the photographs are Pillon's and not shareable. Tomokiyo's digits re-fetched 14 Nov 2026 agree with the contributor's apart from the five insertions. Length: 1,726 digits (symbols); 407 units in the contributor's parse (units.txt)."
    },
-   "read": "read"
+   "read": "read in part"
   }
  ],
  "system": {
@@ -136,7 +136,8 @@
    "what": "Recount: 182 of 190 cipher words = 95.8%, eight holes (99 for g four times, 119 for und twice, ersprießlichen, gemachte). Without the lists of R1698, by the numerical tables alone: 176 of 190 = 92.6%. docs/_replay.py: 182 exact, 6 changed inside brackets, 2 open codes, none unmarked.",
    "result": "worked"
   },
-  {"date": "2026-12-23", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 365 tokens, 232 types, de-1740s order 4: reading -1.84 per letter; random keys -2.443 (z 13.6); key annealed onto shuffled ciphertext best -1.828 (mean -1.846, z 0.5); annealer on the real text -1.801. Verdict: underdetermined.", "result": "partial"}
+  {"date": "2026-12-23", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 365 tokens, 232 types, de-1740s order 4: reading -1.84 per letter; random keys -2.443 (z 13.6); key annealed onto shuffled ciphertext best -1.828 (mean -1.846, z 0.5); annealer on the real text -1.801. Verdict: underdetermined.", "result": "partial"},
+  {"date": "2026-12-23", "kind": "verification", "what": "Maintainers' review of PR #3444: counts reproduced. DECODE R1698 could not be opened (login), so the six words that rest on its alphabetical lists are entered as holes: 176 of 190 = 92.6%, read in part.", "result": "partial"}
  ],
  "outcome": {"validation": {"date": "2026-12-23", "model": "de-1740s", "file": "validation.tsv", "tokens": 365, "types": 232, "tokens_per_type": 1.57, "score": -1.84, "nulls": {"random keys": {"n": 200, "mean": -2.443, "sd": 0.044, "max": -2.342, "z": 13.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -1.846, "sd": 0.013, "max": -1.828, "z": 0.5, "p": 0.5714}}, "power": -1.801, "verdict": "underdetermined", "notes": "claimed per-occurrence score -1.791; polyphony 0.052; 6 unread tokens left out; annealer on the real text from random keys reached -1.801"}, 
   "method": "read after matching with key from external sources",
@@ -145,12 +146,12 @@
    "decipherment with ambiguous key",
    "transcription"
   ],
-  "class": "read",
+  "class": "read in part",
   "key": "recovered",
   "provenance": "contributed",
-  "fraction_read": 0.958,
+  "fraction_read": 0.926,
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading.md: 182 of 190 cipher words; 176 of 190 (92.6%) if the alphabetical lists of DECODE R1698 are not accepted as key (counted 23 Dec 2026)",
+  "fraction_read_source": "reading.md: 176 of 190 cipher words; 182 of 190 (95.8%) with six words read by the contributor from the alphabetical lists of DECODE R1698, which the project has not seen (counted 23 Dec 2026)",
   "verification": ["key confirms", "historical consistency"],
   "codes_open": {
    "open": 1,
@@ -174,6 +175,11 @@
     "detail": "the groups lack rie and the final e; no second copy known"
    },
    {
+    "item": "es, Statssecretario, gleicher, entschließen, setzen, Beseres",
+    "blocker": "needs-physical-access",
+    "detail": "read only from the alphabetical lists of DECODE R1698, pages 2 and 4 (login needed)"
+   },
+   {
     "item": "a person's check of four list entries in R1698 and of five digits in the photographs",
     "blocker": "needs-physical-access",
     "detail": "DECODE login; photographs are Pillon's, not shareable"
@@ -186,13 +192,13 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read",
+    "state": "read in part",
     "language": "de",
-    "read_share": 0.958,
+    "read_share": 0.926,
     "summary": "Starhemberg hopes the memorandum given to Wall will bring Spain into the war or towards an honourable peace, reads the matching statements of Farinelli and Wall as a sign that the cession of Minorca would bring Spain in against England and Prussia, and tells the envoy to keep working on Wall until the courier Zinner arrives.",
-    "reading_review": {"grade": "A", "by": "PR review of #3444 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Three long German sentences that hold from end to end and follow from the committed groups and key values; eight single words are holes. The key images (DECODE R1698, login) and the photographs were not seen in this review."},
+    "reading_review": {"grade": "A", "by": "PR review of #3444 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Three long German sentences that hold from end to end and follow from the committed groups and key values; fourteen single words are holes, six of them because their key entries were not seen by the project. The key images (DECODE R1698, login) and the photographs were not seen in this review."},
     "cipher_words": 190,
-    "holes": 8,
+    "holes": 14,
     "cipher_markup": "⟦⟧"
    }
   ],

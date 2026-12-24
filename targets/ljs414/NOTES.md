@@ -78,6 +78,15 @@ Two recipes for growing melons in a buried skull hide whose skull it is. The sig
 - the glosses of views 284, 285, 288 and 292, for a reader of Persian - blocker: workable
 - view 312, first sign of the first word, and the violet marks, for a reader of Persian - blocker: workable
 
+## Escalation
+
+- [x] siblings - the whole volume was searched on 24 December 2026, no other digit group stands for a word; `ljs441` has the same letter values.
+- [ ] clear-pages - the notes beside views 284, 285, 288 and 292 need a reader of Persian.
+- [x] known-keys - the letter values of `ljs441` applied; the key is probable, one of two tests failed.
+- [ ] print - Persian catalogues and studies of code in Persian alchemy not consulted.
+- [ ] key-rebuild - not possible from eight groups; needs more groups.
+- [ ] retry - after new groups or a specialist's reading of the notes.
+
 ## Files
 `transcription.tsv`, `key.tsv`, `decryption.tsv`, `reading.md`, `translation.md`. In `verification/`, as they were made and partly in French: protocol, word list, script and result, the two copies of the digits, the two readings of the glosses, the stems. The script expects its own folder as working directory.
 `verification/second_search/`: second protocol, word list, unused script, the four sweeps, the sorting, the blind reading of view 312.
