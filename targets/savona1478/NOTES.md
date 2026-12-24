@@ -16,7 +16,7 @@ R5549 is from Ambrosius Mirabalia, castellan, and the other officials of Savona.
 
 ## Cipher
 
-One sign for most letters, two or three for a few, signs for *et* and *per*, and six signs for names and titles: *m* with a small mark above. `key.tsv` has the values. The name signs have no value there. *Vostre Excellentie*, *fanti* and *dinari* are read from the sentence, stand in braces and count as holes. The contributor's own count leaves these signs out and gives 294 of 309 words (95 %) for R5549.
+One sign for most letters, two for six of them (*a, e, i, o, t, u*), signs for *et* and *per*, and six signs for names and titles: *m* with a small mark above. `key.tsv` has the values. The name signs have no value there. *Vostre Excellentie*, *fanti* and *dinari* are read from the sentence, stand in braces and count as holes. The contributor's own count leaves these signs out and gives 294 of 309 words (95 %) for R5549.
 
 The key was found in R5549 alone. Without change it reads R5544 (contributor: -581, best of 20,000 shuffled keys -912) and the slip (-426 against -718).
 
