@@ -3,11 +3,13 @@
 # Blind words are rebuilt from the stamped S3_decode files (blind_tokenised_A_<suffix>.txt through the record's frozen decoder; blind_rawformat_<suffix>.txt digits through common2.parse for B/C).
 # 5,000 class-preserving key shuffles (values permuted among 2-digit groups and among 4-digit groups) at seed 20261112 and at seed 7, on the blind decode.
 # Our first-pass true score is given beside it (same metric, frozen transcription). python3 -I controls_v1.1.py nap v1.1
+from pathlib import Path
+_HERE = Path(__file__).resolve().parent
 import sys, os, re, json, random, importlib.util
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, '..', 'S1_align')); import importlib; nap = importlib.import_module(sys.argv[1] if len(sys.argv) > 1 else 'nap')
 SUF = sys.argv[2] if len(sys.argv) > 2 else 'v1.1'
-sys.path.insert(0, '/home/claude/cyphersolver'); from lang import lm
+sys.path.insert(0, str(_HERE.parents[5])); from lang import lm
 os.chdir(HERE)
 m = lm.load('it-cinquecento')
 def load(path, keypath, name):

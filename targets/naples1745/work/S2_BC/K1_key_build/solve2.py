@@ -2,8 +2,10 @@
 # Changes: no empty token; objective = LM mean log-prob per char  -  LAMBDA * KL(decoded letter distribution || Italian letter distribution from the model's own corpus sample).
 # Vocabulary: single letters, plus syllables only for groups already assigned a letter in a second phase (not used here).
 # python3 -I solve2.py SEED [shuffle] [iters]
+from pathlib import Path
+_HERE = Path(__file__).resolve().parent
 import sys,random,math,json,os
-sys.path.insert(0,'/home/claude/cyphersolver'); sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0,str(_HERE.parents[4])); sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from lang import lm
 from common import *
 from collections import Counter

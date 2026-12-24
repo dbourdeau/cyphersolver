@@ -3,6 +3,8 @@
 # Run log: see RESULT.
 # Public outputs (no key value, no decoded text): blind_rawformat_N4_v1.0.txt, blind_tokenised_A_N4_v1.0.txt, read_figures_N4_v1.0.tsv, validation_N4_v1.0.txt
 # Private outputs (decoded text, per-figure word flags): ../PRIVATE_KEY/S3_blind_decode/
+from pathlib import Path
+_HERE = Path(__file__).resolve().parent
 import sys, os, re, json, hashlib, importlib.util, collections
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, '..', 'S1_align'))
@@ -26,7 +28,7 @@ def decoder(rec):
 def fold(s): return s.lower().replace('v', 'u').replace('j', 'i')
 V = set()
 for f in ('it-nunziature.txt', 'it-renaissance.txt'):
-    for w in re.findall(r"[a-zàèéìòù]+", open('/home/claude/cyphersolver/lang/corpora/' + f, encoding='utf-8', errors='ignore').read().lower()):
+    for w in re.findall(r"[a-zàèéìòù]+", open(str(_HERE.parents[5] / 'lang' / 'corpora' / f), encoding='utf-8', errors='ignore').read().lower()):
         V.add(fold(w.translate(str.maketrans('àèéìòù', 'aeeiou'))))
 def invocab(s): return fold(s.replace('?', '')) in V
 

@@ -3,7 +3,7 @@ import re, sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import nap
 from nap import *  # noqa
-N4 = nap.LEAD + '/out/BLIND_N4/blind_figures_v1.0.txt'
+N4 = nap.W + '/BLIND_CMP/BLIND_N4/blind_figures_v1.0.txt'
 S01H = nap.W + '/S2_01/T2_heldout_transcription/S2_01 held-out transcription v1.0 22Dec2026.txt'
 REC = {r: ('A', 'A1.0', None, nap.W + '/S2_01/D1_decode/decode_v1.0.py', S01H, 'held-out') for r in ['R8130', 'R8137', 'R8140']}
 ORDER = sorted(REC)

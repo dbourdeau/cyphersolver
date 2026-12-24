@@ -147,7 +147,7 @@ Key v1.1 proposal: SHA-256 24779a62...28251003, stamped in S2-02 at 13:25:04 UTC
 
 1. Key v1.0 now gives sense in 28 records (8 in S2-01, 6 in S2-02, 14 here) from Sep 1745 to Sep 1753, and key v1.1 passed its first held-out test. v1.1 looks ready to be frozen as a working key, with its own fresh held-out set drawn from the January to March 1746 records still untranscribed.
 2. Content, from the gists in READINGS_INTERNAL ([unverified] against any history): the French ambassador at Naples seeking a Spanish grandeeship through the Duke of Salas; Rome's reserve over recognising the newly elected emperor; a hunt in Rome for the printer of a seditious sheet circulating in Naples; the Stuart prince near Edinburgh; the fall of Valenza and the blockade of a citadel in Lombardy.
-3. The BL "decipherings" in the same volume remain the outside check. Asking the BL is an Outlook draft for the owner, not done here.
+3. The BL "decipherings" in the same volume remain the outside check.
 
 ## 8. Failures and limits
 

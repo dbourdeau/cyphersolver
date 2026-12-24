@@ -91,6 +91,6 @@ Key: KNOWN = a reading or key for this volume is published; PARTLY = a related k
 
 ## 7. Evidence kept
 
-Folder out/PA_S2/evidence: BL record JSON for Add MS 20620, the parent fonds, 20591-20614 and 20634-20635; the 1875 catalogue excerpt; the DECODE search rows; the Zenodo query log; the Cryptiana page; the clone heads. Bulky downloads (HistoCrypt PDFs, catalogue OCR, raw query files) are in /home/claude/lead/work_pa/raw, outside the stamped folder.
+Saved copies of third-party pages are not held here. Sources: British Library catalogue, Add MS 20620 https://searcharchives.bl.uk/catalog/040-002090951 ; parent fonds Add MS 20584-20686 https://searcharchives.bl.uk/catalog/032-002090911 ; Add MS 20591-20614 https://searcharchives.bl.uk/catalog/036-002090920 ; Add MS 20634-20635 https://searcharchives.bl.uk/catalog/036-002090968 ; BM Catalogue of Additions to the MSS 1854-1860 (1875), p. 206 (Internet Archive OCR; no URL recorded) ; DECODE public list search https://de-crypt.org/decrypt-web/RecordsList ; Zenodo records API https://zenodo.org/api/records ; Tomokiyo, Cryptiana, papal cipher posts (no URL recorded) ; repository clones https://github.com/dbourdeau/cyphersolver and https://github.com/NoAutopilot/cipher-lab .
 
 AI-checked; no person has checked this by hand.

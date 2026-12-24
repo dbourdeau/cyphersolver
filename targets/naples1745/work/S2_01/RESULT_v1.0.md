@@ -132,7 +132,7 @@ Metric: mean log-probability per character of the decoded cipher words under the
 
 1. Key A appears to read the whole 1745 to 1753 run. Transcribing the other 40 or so system-A records would give a full set of readings. Largest first: R8091 (4 pages), R8119, R8125, R8127, R8129, R8135 (3 pages each).
 2. Hands B and C (8 records) look like one or two other systems. Not attempted. R8106 is endorsed "con un foglio", so hand B may be the cipher used for enclosures.
-3. The "decipherings" named in the BL catalogue are the obvious outside check. Asking the BL which folios hold them is an Outlook draft for the owner to send, not something done here.
+3. The "decipherings" named in the BL catalogue are the obvious outside check.
 4. Content leads from the gists (see READINGS_INTERNAL): the 1752 Naples to Vienna marriage talk, the 1746 Holy Week prayer dispute and the Parma investiture, the 1753 search for an Archbishop of Naples.
 
 ## 9. Failures and limits

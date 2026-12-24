@@ -1,7 +1,9 @@
 # NAP-CMP-24 step 5 v1.1 (NAP-CMP-25; from NAP-CMP-24 combined_v1.0.py, adds N5): combined table N1 + N2 + N3 + N4 + N5, every record, then the total; coverage of R8090-R8145. Reads stamped outputs only. python3 -I combined_v1.0.py
+from pathlib import Path
+_HERE = Path(__file__).resolve().parent
 import csv, json, os
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
-A23 = '/home/claude/lead/out/NAP_CMP_23'; A24 = '/home/claude/lead/out/NAP_CMP_24'; A25 = '/home/claude/lead/out/NAP_CMP_25'
+A23 = str(_HERE.parents[1] / 'NAP_CMP_23'); A24 = str(_HERE.parents[1] / 'NAP_CMP_24'); A25 = str(_HERE.parents[1] / 'NAP_CMP_25')
 SRC = [('N2+N3', A23 + '/S1_align/align_per_record_v1.0.tsv', A23 + '/S3_decode/read_figures_v1.0.tsv', A23 + '/S3_controls/controls_v1.0.json'),
        ('N1', A24 + '/S1_align/align_per_record_v1.1.tsv', A24 + '/S3_decode/read_figures_v1.1.tsv', A24 + '/S3_controls/controls_v1.1.json'),
        ('N4', A24 + '/S1_align/align_per_record_N4_v1.0.tsv', A24 + '/S3_decode/read_figures_N4_v1.0.tsv', A24 + '/S3_controls/controls_N4_v1.0.json'),

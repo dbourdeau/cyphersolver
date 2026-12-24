@@ -1,8 +1,10 @@
 # S2-BC controls v1.0 on the held-out letters. Metric: mean log-prob per character of the decoded words under the shared Italian model it-cinquecento (as in S2-01/S2-02).
 # (a) 5,000 key shuffles at seeds 20261112 and 7: values permuted among the key's groups (2-digit among 2-digit, 4-digit among 4-digit).
 # (b) 2,000 ciphertext shuffles (seed 20261112): the letter's groups permuted across positions, word lengths kept, decoded with the true key.
+from pathlib import Path
+_HERE = Path(__file__).resolve().parent
 import sys,random,json,os
-sys.path.insert(0,'/home/claude/cyphersolver'); sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0,str(_HERE.parents[4])); sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from lang import lm
 import decode_v1_0 as d
 key=d.key; m=lm.load('it-cinquecento')

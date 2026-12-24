@@ -76,7 +76,7 @@ Metric as in S2-01: mean log-probability per character under the shared Italian 
 
 1. Key v1.0 now reads 14 records (8 in S2-01, 6 here) from Oct 1745 to Sep 1753. The 34 untranscribed system-A records are the plain next step. The 1746 hand of R8125, R8129 and R8135 is the easiest; R8131, R8133, R8136 and R8139 are full one-page letters in that period.
 2. Content, from the gists in READINGS_INTERNAL ([unverified] against any history): the Asti surprise and the French minister in Turin, March 1746; the change of first minister at Naples and a caution about Tanucci; refugees and deserters at Ascoli; Austrian troops and the port of Goro.
-3. The BL "decipherings" in the same volume remain the outside check. Asking the BL is an Outlook draft for the owner, not done here.
+3. The BL "decipherings" in the same volume remain the outside check.
 
 ## 7. Failures and limits
 

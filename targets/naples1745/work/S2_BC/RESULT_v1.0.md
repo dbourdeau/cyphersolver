@@ -111,7 +111,7 @@ Metric: mean log-probability per character of the decoded words under `it-cinque
 1. The volume holds two ciphers used side by side by the same office for the same nuncio: system A for general despatches (48 records by look) and system B/C for one negotiation (8 records). S2-01 guessed that hand B was for enclosures; the readings point instead to a subject-specific cipher. [derived]
 2. Content leads, all [unverified]: the 1745 abolition of the patenti and the naming of Cardinals Alessandro [Albani] and Acquaviva as the offenders; the Norcia border commission of 1745 to 1746 and its stalling in 1750 over the Neapolitan commissioner Don Angelo Cavalcanti.
 3. The enclosed "foglio" of 12 Nov 1745 (the draft preliminaries) is not in these images. If it survives it would be an outside check on R8106.
-4. The BL "decipherings" in the same volume remain the plain outside check for both systems. Asking the BL is an Outlook draft for the owner, not done here.
+4. The BL "decipherings" in the same volume remain the plain outside check for both systems.
 
 ## 10. Failures and limits
 

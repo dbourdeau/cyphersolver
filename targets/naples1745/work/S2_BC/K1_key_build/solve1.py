@@ -1,8 +1,10 @@
 # S2-BC solver pass 1 (ciphertext-only): simulated annealing, each 2-digit group -> one token from a fixed vocabulary of Italian letters and short syllables.
 # Objective: mean log-prob per char under lang model it-cinquecento on the decoded words (word breaks from the terminator).
 # python3 -I solve1.py SEED [shuffle]   ('shuffle' = control: the groups of the training text are permuted first)
+from pathlib import Path
+_HERE = Path(__file__).resolve().parent
 import sys,random,math,json,os
-sys.path.insert(0,'/home/claude/cyphersolver'); sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0,str(_HERE.parents[4])); sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from lang import lm
 from common import *
 m=lm.load('it-cinquecento')

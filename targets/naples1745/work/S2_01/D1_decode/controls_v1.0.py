@@ -1,8 +1,10 @@
 # S2-01 controls v1.0. Metric: mean log-prob per character of the decoded cipher words under the shared Italian model it-cinquecento (order 5, u/v folded).
 # (a) 5,000 key shuffles at seeds 20261112 and 7: key values permuted among the key's groups (2-digit among 2-digit, 4-digit among 4-digit).
 # (b) 2,000 ciphertext shuffles (seed 20261112): the letter's groups permuted across positions, word lengths kept, decoded with the true key.
+from pathlib import Path
+_HERE = Path(__file__).resolve().parent
 import sys,random,importlib.util,json
-sys.path.insert(0,'/home/claude/cyphersolver')
+sys.path.insert(0,str(_HERE.parents[4]))
 from lang import lm
 spec=importlib.util.spec_from_file_location('d','decode_v1.0.py'); d=importlib.util.module_from_spec(spec); spec.loader.exec_module(d)
 key=d.key; m=lm.load('it-cinquecento')

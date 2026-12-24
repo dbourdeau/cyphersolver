@@ -1,14 +1,14 @@
 # nap.py v1.1 (NAP-CMP-24; from NAP-CMP-23 nap.py v1.0: REC for R8090-R8107, BLIND_N1 parser, one-side-only pages left out): shared parsing, alignment and tokenising helpers. Structure only; the key is loaded only by S3/S2 callers.
+from pathlib import Path
+_HERE = Path(__file__).resolve().parent
 import re, os, json, importlib.util, sys
-LEAD = '/home/claude/lead'
-PKG = LEAD + '/pkg/naples1745'
-W = PKG + '/targets/naples1745/work'
-N2 = LEAD + '/out/BLIND_N2/blind_figures_v1.0.txt'
-N3 = LEAD + '/out/BLIND_N3/blind_figures_v1.0.txt'
-N1 = LEAD + '/out/BLIND_N1/blind_figures_v1.0.txt'
-KEYS = {'A1.0': PKG + '/PRIVATE_KEY/work/S2_01/K1_key/S2_01 key INTERNAL v1.0 22Dec2026.json',
-        'A1.1': PKG + '/PRIVATE_KEY/work/S2_02/K2_key_v1.1_proposal/S2_02 key INTERNAL v1.1 PROPOSAL 22Dec2026.json',
-        'BC1.0': PKG + '/PRIVATE_KEY/work/S2_BC/K2_key_frozen/S2_BC key INTERNAL v1.0 23Dec2026.json'}
+W = str(_HERE.parents[3] / 'work')
+N2 = W + '/BLIND_CMP/BLIND_N2/blind_figures_v1.0.txt'
+N3 = W + '/BLIND_CMP/BLIND_N3/blind_figures_v1.0.txt'
+N1 = W + '/BLIND_CMP/BLIND_N1/blind_figures_v1.0.txt'
+KEYS = {'A1.0': W + '/S2_01/K1_key/S2_01 key INTERNAL v1.0 22Dec2026.json',
+        'A1.1': W + '/S2_02/K2_key_v1.1_proposal/S2_02 key INTERNAL v1.1 PROPOSAL 22Dec2026.json',
+        'BC1.0': W + '/S2_BC/K2_key_frozen/S2_BC key INTERNAL v1.0 23Dec2026.json'}
 KEY_SHA = {'A1.0': 'a7ba600eaad1ac05c276b688553e57a69d3748418cc727479d32ebd4a1cc3b21',
            'A1.1': '24779a62a8c19153f6cfc650dbfc018bcc48026f66f6f82a3fc2bf0d28251003',
            'BC1.0': '552b06a6750cbae644f78c5f16df4a795fa90e67471ac058988154cf868284e0'}

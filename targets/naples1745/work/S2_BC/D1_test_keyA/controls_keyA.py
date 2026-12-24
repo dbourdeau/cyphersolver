@@ -1,6 +1,8 @@
 # S2-BC test 1 controls: key A v1.1 applied to hands B and C under system A's structure. Same metric as S2-01/02. 5,000 key shuffles at seeds 20261112 and 7.
+from pathlib import Path
+_HERE = Path(__file__).resolve().parent
 import sys,random,json,os
-sys.path.insert(0,'/home/claude/cyphersolver'); sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0,str(_HERE.parents[4])); sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from lang import lm
 import test_keyA as t
 import glob
