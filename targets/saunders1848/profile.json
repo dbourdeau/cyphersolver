@@ -1,0 +1,200 @@
+{
+ "schema_version": 1,
+ "target": "saunders1848",
+ "title": "Romulus M. Saunders to James Buchanan, Madrid, 21 November 1848: coded postscript on Cuba, in the State Department code",
+ "documents": [
+  {
+   "id": "saunders1848",
+   "read": "read",
+   "shelfmark": "NARA RG 59, Despatches from U.S. Ministers to Spain, M31 roll 35 (NAID 188614648), frame 0480: postscript to despatch No. 42",
+   "date": "21 Nov 1848",
+   "year": 1848,
+   "country": "United States",
+   "route": "Madrid -> Washington",
+   "places": {
+    "from": "Madrid",
+    "to": "Washington"
+   },
+   "language": "English",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio",
+     "printed edition"
+    ],
+    "source": "State Department clerk's decipherment on frame 0486 of the same roll (period_decipherment.txt); House Ex. Doc. 121, 32nd Cong., 1st sess. (1852), pp. 56-57, in clear with no mention of code.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 90,
+    "distinct": 72,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "National Archives Catalog images, M31 roll 35 frame 0480",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions, the second made without the first or the key; they agree on all 90 groups."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "syllabic"
+  ],
+  "summary": "The State Department's numerical code of 1,600 numbers for words, syllables and letters (the = 1385), whose sheet survives at NARA M97 roll 13 frames 1056-1057 (Weber's WE028).",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2-4",
+   "separation": "commas"
+  },
+  "distinct_symbols": 72,
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 1600,
+   "kinds": [
+    "syllables",
+    "common words",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "sibling_key": "the State Department code sheet as transcribed in ../morris1813/beling/key/codebook_M97_13_transcription.csv (also the key of everett1825 and poinsettbutler1826)",
+  "diacritics": {
+   "used": false
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "where": "House Ex. Doc. 121, 32nd Cong., 1st sess. (1852), pp. 56-57, prints the postscript in clear. The State Department clerk's decipherment is on M31 roll 35 frame 0486. Both were found after the reading and not used for it.",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "Andrew Beling directed the search of the despatches; AI agents found the passage, read the images, decoded and checked. No person has checked the groups against the image yet.",
+  "tools": [
+   "decode.py",
+   "replay.py (docs/_replay.py)"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 2,
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "Andrew Beling: the 90 groups on frame 0480 transcribed twice; the two transcriptions agree.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Andrew Beling: the WE028 sheet applied unchanged; every group has a value and the text reads throughout.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "literature search",
+   "what": "Andrew Beling: the clerk's decipherment found on frame 0486 and the 1852 print found; Manning vol. XI not seen.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Andrew Beling: the reading has the same words as the clerk's decipherment and the 1852 print; both settle 681 as are.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "The surviving State Department code sheet gives all 90 groups. The clerk's decipherment and the 1852 print were found afterwards and agree.",
+  "contribution": [
+   "transcription"
+  ],
+  "first_break": false,
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md, 61 of 61 cipher words (docs/_replay.py, replay.tsv). 681 counted as are, which only the numerical half of the sheet has; as a hole the share would be 60 of 61.",
+  "codes_open": {
+   "open": 0,
+   "total": 72,
+   "tokens_open": 0
+  },
+  "verification": [
+   "contemporary decipherment",
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "key_evidence": "The State Department's own code sheet, NARA M97 roll 13 frames 1056-1057, transcribed in targets/morris1813/beling/key before this letter was read, and used unchanged.",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "the State Department clerk who deciphered the postscript (M31 roll 35 frame 0486), name unknown"
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2026-12-24",
+    "note": "Andrew Beling, with AI agents: the coded original located, transcribed and read with the WE028 sheet"
+   },
+   {
+    "who": "ajbeling",
+    "role": "key or decipherment used",
+    "date": "2026-10-31",
+    "note": "Andrew Beling's own transcription of the State Department code sheet (targets/morris1813/beling/key)"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the State Department's code sheet itself, NARA M97 roll 13 frames 1056-1057 (Weber, WE028)"
+   }
+  ],
+  "gaps": [],
+  "key_file": "../morris1813/beling/key/codebook_M97_13_transcription.csv",
+  "texts": [
+   {
+    "doc": "saunders1848",
+    "label": "Saunders to Buchanan, Madrid, 21 Nov 1848: postscript in code to No. 42",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "contemporary": "period_decipherment.txt",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 61,
+    "holes": 0,
+    "summary": "Saunders, United States minister in Madrid, reports no encouragement to raise the purchase of Cuba again: public opinion is against a cession, the ministry would not venture on it, Pidal and Mon oppose it, and Narváez says nothing."
+   }
+  ]
+ }
+}
