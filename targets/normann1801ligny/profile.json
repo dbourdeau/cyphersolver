@@ -134,6 +134,70 @@
    }
   },
   {
+   "id": "dispatch6",
+   "read": "read",
+   "shelfmark": "HStA Stuttgart, A 16 a Bü 710, views 18-23 (No 6)",
+   "date": "4 Nov 1801",
+   "year": 1801,
+   "country": "Germany",
+   "route": "Normann, envoy of Württemberg -> Duke of Württemberg",
+   "places": {
+    "from": "Paris",
+    "to": "Stuttgart"
+   },
+   "language": "French and German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "clear of the time, \"ad No 6\", views 24 to 30; beginning and end used, 25-29 not seen"
+   },
+   "length": {
+    "tokens": 5642,
+    "unit": "mixed",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Landesarchiv Baden-Württemberg viewer",
+    "image_quality": "good",
+    "notes": "one AI copy of the cipher, made without key or clear; the French in clear copied"
+   }
+  },
+  {
+   "id": "dispatch7",
+   "read": "not read",
+   "shelfmark": "HStA Stuttgart, A 16 a Bü 710, views 30-32 (No 7)",
+   "date": "7 Nov 1801",
+   "year": 1801,
+   "country": "Germany",
+   "route": "Normann, envoy of Württemberg -> Duke of Württemberg",
+   "places": {
+    "from": "Paris",
+    "to": "Stuttgart"
+   },
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "clear of the time, \"ad No 7\", from view 32 right; first page used"
+   },
+   "length": {
+    "tokens": 992,
+    "unit": "mixed",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Landesarchiv Baden-Württemberg viewer",
+    "image_quality": "good",
+    "notes": "one AI copy of the cipher, made without key or clear; most of the German in clear not copied"
+   }
+  },
+  {
    "id": "dispatch11",
    "read": "not read",
    "shelfmark": "HStA Stuttgart, A 16 a Bü 710, views 51-53 (No 11)",
@@ -298,6 +362,35 @@
    ],
    "what": "Completed key, unchanged, on No 3, which gave it no value, against its clear copied by a new agent. Announced measure: numbers 246 of 289 (85.1 %, best of 1000 shuffled keys 52.6 %), pass; code words 280 of 422 (66.4 %, best 60.0 %), fail (70 % required), the copy of the clear lacking its last page. With the whole clear: 304 of 315 (96.5 %) and 347 of 436 (79.6 %).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Key of 370 entries, unchanged, on parts of No 6 and No 7 against their clears: letters from numbers 381 of 410, 113 of 122 and 108 of 113 (best of 1000 shuffled keys 36.3, 54.9 and 59.3 %). Parts cut by eye.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Key extended from the clears of Nos 3, 4, 5, 6, 7 and 11 and from the context of No 6: 517 entries, 204 numbers and 266 code words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Bü 707 (22 April, 28 April, 16 May 1801) tried with both tables: the table of normann1801 reads it (141 of 144 letters, best control 61.8 %), this one does not (57 of 79, best control 84.8 %).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -322,7 +415,7 @@
   "fraction_read": 0.99,
   "fraction_read_method": "measured",
   "fraction_read_unit": "tokens",
-  "fraction_read_source": "decryption.txt (No 1): 631 of 633 groups have a value in key.tsv. The four November dispatches are decoded, not read: 3123 of 3603 groups have a value.",
+  "fraction_read_source": "decryption.txt (No 1): 631 of 633 groups have a value in key.tsv. No 6 is read: 5469 of 5642 groups have a value. The other November dispatches are decoded, not read: 4222 of 4595 groups have a value.",
   "codes_open": {
    "open": 2,
    "total": 204,
@@ -349,15 +442,15 @@
     "blocker": "not-attempted"
    },
    {
-    "item": "16 numbers between 1 and 207 without a value",
+    "item": "3 numbers between 1 and 207 without a value (115, 183, 196)",
     "blocker": "no-key-material"
    },
    {
-    "item": "11 numbers open; 480 groups of the November dispatches without a value, mostly code words",
+    "item": "11 numbers open; about 550 groups of the November dispatches without a value, mostly code words and class nulls",
     "blocker": "open-codes"
    },
    {
-    "item": "dispatches of Bü 710 after view 53 and between views 18 and 32 not copied; views 13 and 17 (ends of the clears of No 4 and No 5) not used yet",
+    "item": "dispatches of Bü 710 after view 53 and between views 33 and 50 not copied; views 25-29 and 33 (clears of No 6 and No 7) not seen",
     "blocker": "not-attempted"
    }
   ],
@@ -384,7 +477,7 @@
     "decryption": "november1801/decryption_nr3.txt",
     "language": "de",
     "state": "decoded, not read",
-    "note": "388 of 492 groups have a value. Already known in clear.",
+    "note": "459 of 492 groups have a value. Already known in clear.",
     "contemporary": "november1801/no3_test/Nr3-clair.txt"
    },
    {
@@ -394,7 +487,7 @@
     "decryption": "november1801/decryption_nr4.txt",
     "language": "de",
     "state": "decoded, not read",
-    "note": "603 of 701 groups have a value. Already known in clear.",
+    "note": "652 of 701 groups have a value. Already known in clear.",
     "contemporary": "november1801/frozen/Nr4-clair.txt"
    },
    {
@@ -404,8 +497,32 @@
     "decryption": "november1801/decryption_nr5.txt",
     "language": "de",
     "state": "decoded, not read",
-    "note": "1251 of 1401 groups have a value. Already known in clear.",
+    "note": "1303 of 1401 groups have a value. Already known in clear.",
     "contemporary": "november1801/frozen/Nr5-clair.txt"
+   },
+   {
+    "doc": "dispatch6",
+    "label": "Dispatch No 6, Paris, 4 Nov 1801: conversation with Talleyrand",
+    "transcription": "november1801/no6_no7/frozen/Nr6-chiffre.txt",
+    "decryption": "november1801/no6_no7/decryption_nr6.txt",
+    "reading": "november1801/no6_no7/reading_nr6.md",
+    "translation": "november1801/no6_no7/translation_nr6.md",
+    "contemporary": "november1801/no6_no7/frozen/Nr6-clair.txt",
+    "language": "fr",
+    "state": "read",
+    "read_share": 0.97,
+    "summary": "Normann reports his talk with Talleyrand: the released state prisoners, the officer Wolff, whether France guarantees the constitution of Württemberg against the Duke, the compensation promised to Russia, and his presentation to the First Consul.",
+    "note": "Already known in clear; the middle of the clear of the time was not seen."
+   },
+   {
+    "doc": "dispatch7",
+    "label": "Dispatch No 7, Paris, 7 Nov 1801",
+    "transcription": "november1801/no6_no7/frozen/Nr7-chiffre.txt",
+    "decryption": "november1801/no6_no7/decryption_nr7.txt",
+    "contemporary": "november1801/no6_no7/frozen/Nr7-clair.txt",
+    "language": "de",
+    "state": "decoded, not read",
+    "note": "899 of 992 groups have a value. Already known in clear."
    },
    {
     "doc": "dispatch11",
@@ -414,7 +531,7 @@
     "decryption": "november1801/decryption_nr11.txt",
     "language": "de",
     "state": "decoded, not read",
-    "note": "881 of 1009 groups have a value. Already known in clear.",
+    "note": "909 of 1009 groups have a value. Already known in clear.",
     "contemporary": "november1801/frozen/Nr11-clair.txt"
    }
   ],
