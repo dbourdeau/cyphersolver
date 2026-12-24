@@ -215,3 +215,12 @@ With memoricamexico.gob.mx now reachable: exp. 9921 downloaded again (SHA-256 a2
 - 401 (p. 29, *fuerzas*) - read: 401; checked: image, decode, clear text of the time; a slip for 41.
 - 64 (p. 14) - read: 64; checked: image, decode; confirmed as written, outside the table.
 - 98 (p. 13) and 68 (p. 42) - read: 98 and 68; checked: image, decode; confirmed by a person on the review sheet.
+
+## Maintainer decisions, 24 Dec 2026
+
+Daniel Bourdeau delegated these decisions to the session on 20 Dec 2026 and asked that no one be contacted.
+- Written up in the "read in part, open avenues" tier at 187 of 215 (87.0%): the 13 July telegram's 11 probable
+  words need the rectified telegram, which is in neither file; other XI/481.4 files of July-August 1878 are unsearched.
+- Claims review of the page (24 Dec 2026) applied: the review credit of 23 Dec is a verification, not the
+  transcription (Brice Dudout's); the vowels take three numbers each; the run of 27 April is underlined from its
+  second group; the 24 Dec escalation pass is credited; the two telegram summaries count "by the key alone".
