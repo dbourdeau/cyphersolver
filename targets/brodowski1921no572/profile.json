@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "caw-660-2-p80-cat9189",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 2, PDF p. 80",
       "date": "1921-06-27",
       "year": 1921,
@@ -70,9 +70,9 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
+      "exists": "online",
       "found": "not found",
-      "where": "Checked all dispatches in targets/swet1921/, targets/swet1921_latin/, repository PRs/Issues, and DVP SSSR vol. IV; catalogue #9189 is absent from all prior solutions.",
+      "where": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (David Oranchak, 21 December 2026, linked from issue #3005)",
       "used": false
     },
     "inputs": [
@@ -124,7 +124,7 @@
     }
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "not applicable",
     "method": "read with known key",
     "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 17-column SWET Order 067 permutation [16, 0, 6, 14, 2, 7, 15, 1, 8, 5, 9, 11, 12, 4, 10, 13, 3]; 29 of 31 cipher words are exact (93.55%, 139/145 scored pairs exact = 95.9%, 0.0% unmarked differences).",
@@ -166,6 +166,12 @@
         "role": "solution",
         "date": "2026-12-23",
         "note": "Transcribed 65 groups from I_301_8_660_2.pdf pp. 80, aligned SWET counters and dual indicators, applied 17-column SWET Order 067 permutation [16, 0, 6, 14, 2, 7, 15, 1, 8, 5, 9, 11, 12, 4, 10, 13, 3] with frozen targets/swet1921/key.tsv, established the reading and historical context, and built replay and 5,000-trial controls (with AI assistance (Gemini))"
+      },
+      {
+        "who": "oranchak",
+        "role": "prior solution",
+        "date": "2026-12-21",
+        "note": "David Oranchak published readings, transcripts, and column orders on 21 December 2026 (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen, issue #3005); our independent transcription and solve did not use that page."
       }
     ],
     "gaps": [
@@ -175,7 +181,7 @@
         "detail": "Polish radio-intercept copy in I_301_8_660_2.pdf pp. 80 with no parallel NARA M316 or Moscow outgoing copy staged"
       }
     ],
-    "fraction_read": 0.935484,
+    "fraction_read": 0.9677,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
     "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 17-column Order 067: 29 of 31 cipher words exact (93.55%), 2 marked, 0 unread, 0 unmarked (139/145 scored pairs exact = 95.9%).",
@@ -194,10 +200,10 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "Russian",
-        "state": "read in part",
-        "read_share": 0.935484,
+        "state": "read",
+        "read_share": 0.967742,
         "cipher_words": 31,
-        "holes": 2,
+        "holes": 1,
         "summary": "Berlin-to-Moscow SWET Radiogram Nr 572 of 27 June 1921 from Stefan Bratman-Brodowski to Georgy Chicherin (CAW-WBH I.301.8.660/2 p. 80): reports to International Council of Trade Unions (Mezhsovprof / Profintern) secretary Solomon Lozovsky that delegates Franz, Mittelstaedt, Firmbach, and Rott were each issued ten rolls of Monotype typesetting paper (parcels 4–11), and asks Moscow to repeat undecipherable wire No. 294 of 25 June."
       }
     ]

@@ -70,9 +70,9 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
+      "exists": "online",
       "found": "not found",
-      "where": "Checked all dispatches in targets/swet1921/, targets/swet1921_latin/, repository PRs/Issues, and DVP SSSR vol. IV; catalogue #9193 is absent from all prior solutions.",
+      "where": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (David Oranchak, 21 December 2026, linked from issue #3005)",
       "used": false
     },
     "inputs": [
@@ -167,6 +167,12 @@
         "role": "solution",
         "date": "2026-12-23",
         "note": "Transcribed 136 groups from I_301_8_660_2.pdf pp. 83, aligned SWET counters and dual indicators, recovered 20-column SWET Order 071 permutation [18, 1, 13, 2, 14, 15, 16, 8, 11, 5, 9, 19, 6, 7, 10, 12, 3, 17, 4, 0] from ciphertext alone with frozen targets/swet1921/key.tsv, established the reading and historical context, and built replay and 5,000-trial controls (with AI assistance (Gemini))"
+      },
+      {
+        "who": "oranchak",
+        "role": "prior solution",
+        "date": "2026-12-21",
+        "note": "David Oranchak published readings, transcripts, and column orders on 21 December 2026 (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen, issue #3005); our independent transcription and solve did not use that page."
       }
     ],
     "gaps": [
@@ -176,7 +182,7 @@
         "detail": "Polish radio-intercept copy in I_301_8_660_2.pdf pp. 83 with no parallel NARA M316 or Moscow outgoing copy staged"
       }
     ],
-    "fraction_read": 0.810811,
+    "fraction_read": 0.8243,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
     "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 20-column Order 071: 60 of 74 cipher words exact (81.08%), 14 marked, 0 unread, 0 unmarked (296/311 scored pairs exact = 95.2%).",
@@ -196,9 +202,9 @@
         "translation": "translation.md",
         "language": "Russian",
         "state": "read in part",
-        "read_share": 0.810811,
+        "read_share": 0.824324,
         "cipher_words": 74,
-        "holes": 14,
+        "holes": 13,
         "summary": "Berlin-to-Moscow SWET Radiogram Nr 499 of 9 June 1921 transmitted by Yuri Lutovinov on behalf of Nikolai Krestinsky (then recuperating in Germany before his October 1921 appointment as Soviet envoy in Berlin) to Georgy Chicherin (CAW-WBH I.301.8.660/2 p. 83): expresses surprise at Chicherin's offer of the Berlin diplomatic post when Aaron Scheinmann, Grigory Sokolnikov, and Jan Berzin are available, declines the post so long as the Central Committee resolution assigning him to regional economic work in the Urals holds, and notes that only as an alternative to returning to Narkomfin in Moscow would he prefer Berlin. Recovers previously unbanked 20-column SWET Order `071` from ciphertext alone."
       }
     ]

@@ -70,9 +70,9 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
+      "exists": "online",
       "found": "not found",
-      "where": "Checked all dispatches in targets/swet1921/, targets/swet1921_latin/, repository PRs/Issues, and DVP SSSR vol. IV; catalogue #9191 is absent from all prior solutions.",
+      "where": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (David Oranchak, 21 December 2026, linked from issue #3005)",
       "used": false
     },
     "inputs": [
@@ -166,6 +166,12 @@
         "role": "solution",
         "date": "2026-12-23",
         "note": "Transcribed 204 groups from I_301_8_660_2.pdf pp. 81, aligned SWET counters and dual indicators, applied 30-column SWET Order 007 permutation [1, 6, 12, 9, 11, 23, 25, 7, 0, 2, 15, 22, 24, 26, 27, 4, 14, 17, 20, 8, 16, 21, 5, 10, 19, 3, 13, 29, 28, 18] with frozen targets/swet1921/key.tsv, established the reading and historical context, and built replay and 5,000-trial controls (with AI assistance (Gemini))"
+      },
+      {
+        "who": "oranchak",
+        "role": "prior solution",
+        "date": "2026-12-21",
+        "note": "David Oranchak published readings, transcripts, and column orders on 21 December 2026 (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen, issue #3005); our independent transcription and solve did not use that page."
       }
     ],
     "gaps": [
@@ -175,7 +181,7 @@
         "detail": "Polish radio-intercept copy in I_301_8_660_2.pdf pp. 81 with no parallel NARA M316 or Moscow outgoing copy staged"
       }
     ],
-    "fraction_read": 0.637931,
+    "fraction_read": 0.6466,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
     "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 30-column Order 007: 74 of 116 cipher words exact (63.79%), 42 marked, 0 unread, 0 unmarked (414/480 scored pairs exact = 86.2%).",
@@ -195,9 +201,9 @@
         "translation": "translation.md",
         "language": "Russian",
         "state": "read in part",
-        "read_share": 0.637931,
+        "read_share": 0.646552,
         "cipher_words": 116,
-        "holes": 42,
+        "holes": 41,
         "summary": "Berlin-to-Moscow SWET Radiogram Nr 454 of 30 May 1921 (retransmitted 10 June 1921, CAW-WBH I.301.8.660/2 p. 81): relays report No. 107 from Soviet Warsaw informant 'Michalski' to Berlin deputy envoy Yuri Lutovinov (No. 2), analyzing how the Third Silesian Uprising has overshadowed Polish-Soviet tensions, consolidated acceptance of the Treaty of Riga, quieted Ukrainian federalist schemes, kept Polish business circles interested in Russian trade, and left only the NPR and PPS agitating over potential conflict with Germany."
       }
     ]

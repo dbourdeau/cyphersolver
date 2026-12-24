@@ -1,6 +1,6 @@
 # krestinsky1921no499: Nikolai Krestinsky (via Yuri Lutovinov) to Georgy Chicherin, Berlin to Moscow, 9 June 1921: SWET Radiogram Nr 499 declining a diplomatic appointment in favor of regional work in the Urals (CAW-WBH I.301.8.660/2 p. 83, catalogue 9193)
 
-Status: read in part (strict cipher-word share `60 / 74 = 81.08%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and newly recovered `20`-column SWET Order `071` permutation `[18, 1, 13, 2, 14, 15, 16, 8, 11, 5, 9, 19, 6, 7, 10, 12, 3, 17, 4, 0]` (broken from ciphertext alone); `296 / 311 = 95.2%` exact scored digit pairs).
+Status: read in part (strict cipher-word share `60 / 74 = 81.08%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and independently recovered (matching Oranchak's 21 Dec 2026 Order 071) `20`-column SWET Order `071` permutation `[18, 1, 13, 2, 14, 15, 16, 8, 11, 5, 9, 19, 6, 7, 10, 12, 3, 17, 4, 0]` (broken from ciphertext alone); `296 / 311 = 95.2%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -21,7 +21,7 @@ Berlin-to-Moscow SWET Radiogram Nr 499 of 9 June 1921 transmitted by Yuri Lutovi
 
 ## 2. Cryptographic Parameters and Quantitative Controls
 
-- **Cipher system:** Soviet NKID `SWET` 2-digit substitution (`targets/swet1921/key.tsv`, SHA-256 `7d0a1868a08539f8...`, zero cells modified) superenciphered by newly recovered `20`-column SWET Order `071` permutation `[18, 1, 13, 2, 14, 15, 16, 8, 11, 5, 9, 19, 6, 7, 10, 12, 3, 17, 4, 0]` (broken from ciphertext alone).
+- **Cipher system:** Soviet NKID `SWET` 2-digit substitution (`targets/swet1921/key.tsv`, SHA-256 `7d0a1868a08539f8...`, zero cells modified) superenciphered by independently recovered (matching Oranchak's 21 Dec 2026 Order 071) `20`-column SWET Order `071` permutation `[18, 1, 13, 2, 14, 15, 16, 8, 11, 5, 9, 19, 6, 7, 10, 12, 3, 17, 4, 0]` (broken from ciphertext alone).
 - **5,000-trial statistical controls (`control.py`):**
   1. Table permutation control (5,000 trials): `z = 6.50`, `0 / 5000` exceedances.
   2. `20`-column transposition permutation control (5,000 trials): `z = 10.28`, `0 / 5000` exceedances.
@@ -29,7 +29,7 @@ Berlin-to-Moscow SWET Radiogram Nr 499 of 9 June 1921 transmitted by Yuri Lutovi
 
 ## Transcription doubts
 
-- Both early (`071`, `628`) and late (`628`, `071`) decimal indicators match `628` payload digits (`314` pairs, terminal zero fill `2` from `14200`, raw index `15` `0326` padded as `?0326`) and newly recovered 20-column Order `071` permutation `[18, 1, 13, 2, 14, 15, 16, 8, 11, 5, 9, 19, 6, 7, 10, 12, 3, 17, 4, 0]` — read: as inked on Polish intercept sheet (bracketed in `reading.md`); checked: image, decode.
+- Both early (`071`, `628`) and late (`628`, `071`) decimal indicators match `628` payload digits (`314` pairs, terminal zero fill `2` from `14200`, raw index `15` `0326` padded as `?0326`) and independently recovered (matching Oranchak's 21 Dec 2026 Order 071) 20-column Order `071` permutation `[18, 1, 13, 2, 14, 15, 16, 8, 11, 5, 9, 19, 6, 7, 10, 12, 3, 17, 4, 0]` — read: as inked on Polish intercept sheet (bracketed in `reading.md`); checked: image, decode.
 
 ## Remaining gaps
 

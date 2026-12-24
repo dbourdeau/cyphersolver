@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "kopp1921count168",
-  "title": "Viktor Kopp and Zarkh to Georgy Chicherin and Leonid Krasin, Berlin to Moscow, 2 August 1921: SWET Radiogram on German minesweeping off the Murman coast and stalled barter currency transfers (CAW-WBH I.301.8.660/2 pp. 72-73, catalogue 9183)",
+  "title": "Viktor Kopp and Zarkh to Georgy Chicherin and Leonid Krasin, Berlin to Moscow, 2 August 1921: SWET Radiogram Nr 733 (alt. 783) on German minesweeping off the Murman coast and stalled barter currency transfers (CAW-WBH I.301.8.660/2 pp. 72-73, catalogue 9183)",
   "documents": [
     {
       "id": "caw-660-2-p72-73-cat9183",
@@ -70,9 +70,9 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
+      "exists": "online",
       "found": "not found",
-      "where": "Checked all dispatches in targets/swet1921/, targets/swet1921_latin/, repository PRs/Issues, and DVP SSSR vol. IV; catalogue #9183 is absent from all prior solutions.",
+      "where": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (David Oranchak, 21 December 2026, linked from issue #3005)",
       "used": false
     },
     "inputs": [
@@ -166,6 +166,12 @@
         "role": "solution",
         "date": "2026-12-23",
         "note": "Transcribed 156 groups from I_301_8_660_2.pdf pp. 72-73, aligned SWET counters and dual indicators, applied 28-column SWET Order 032 permutation [1, 13, 26, 6, 16, 17, 14, 0, 7, 15, 18, 5, 8, 11, 19, 22, 4, 24, 2, 3, 12, 21, 23, 9, 25, 10, 20, 27] with frozen targets/swet1921/key.tsv, established the reading and historical context, and built replay and 5,000-trial controls (with AI assistance (Gemini))"
+      },
+      {
+        "who": "oranchak",
+        "role": "prior solution",
+        "date": "2026-12-21",
+        "note": "David Oranchak published readings, transcripts, and column orders on 21 December 2026 (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen, issue #3005); our independent transcription and solve did not use that page."
       }
     ],
     "gaps": [
@@ -175,7 +181,7 @@
         "detail": "Polish radio-intercept copy in I_301_8_660_2.pdf pp. 72-73 with no parallel NARA M316 or Moscow outgoing copy staged"
       }
     ],
-    "fraction_read": 0.746988,
+    "fraction_read": 0.7711,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
     "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 28-column Order 032: 62 of 83 cipher words exact (74.70%), 21 marked, 0 unread, 0 unmarked (327/357 scored pairs exact = 91.6%).",
@@ -195,9 +201,9 @@
         "translation": "translation.md",
         "language": "Russian",
         "state": "read in part",
-        "read_share": 0.746988,
+        "read_share": 0.771084,
         "cipher_words": 83,
-        "holes": 21,
+        "holes": 19,
         "summary": "Berlin-to-Moscow SWET Radiogram (word count 168) of 2 August 1921 from Viktor Kopp to Georgy Chicherin (CAW-WBH I.301.8.660/2 pp. 72–73): replies to Moscow cipher No. 2042 explaining that German vessels off the Murman coast were sweeping naval mines under Entente treaty obligations and were unaware of Soviet coastal rules, followed by an urgent message of 1 August (No. 215-a) from trade official Zarkh to Foreign Trade Commissar Leonid Krasin warning that commodity-exchange procurement orders remain stalled for lack of foreign currency."
       }
     ]
