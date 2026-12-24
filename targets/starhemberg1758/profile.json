@@ -29,9 +29,9 @@
     "by": "published",
     "source": "Tomokiyo's Cryptiana transcription from Pillon's image (1,721 digits) plus five digits read by the contributor of issue #555 from manuscript photographs",
     "image_quality": "no images",
-    "notes": "No image in the project's hands; the photographs are Pillon's and not shareable. Tomokiyo's digits re-fetched 14 Nov 2026 agree with the contributor's apart from the five insertions. Length: 1,726 digits (symbols); 413 units in the contributor's parse (units.txt, measured: 413 tokens, 223 distinct)."
+    "notes": "No image in the project's hands; the photographs are Pillon's and not shareable. Tomokiyo's digits re-fetched 14 Nov 2026 agree with the contributor's apart from the five insertions. Length: 1,726 digits (symbols); 407 units in the contributor's parse (units.txt)."
    },
-   "read": "read in part"
+   "read": "read"
   }
  ],
  "system": {
@@ -57,7 +57,7 @@
   "key_order": "unknown",
   "word_division": "none",
   "doubled_letters": "unknown",
-  "notes": "Key per the contributor: DECODE R1695 and R1698 (1752 tables), R1696/R1697 instructions and worked examples; not checked here."
+  "notes": "Key per the contributor: DECODE R1695 and R1698 (1752 tables and alphabetical lists), R1696/R1697 instructions and worked examples; not checked by the project."
  },
  "conditions": {
   "prior_solution": {
@@ -72,16 +72,20 @@
    "images"
   ],
   "attack": "key from archive",
-  "human_role": "Contributed result (GitHub issue #555, aaymeloglu): the contributor matched the 1752 tables to the digit stream and checked the photographs; the project only checked and filed it. The contributor names OpenAI Codex as the tool used.",
+  "human_role": "Contributed result (GitHub issue #555, aaymeloglu). Andrew Aymeloglu obtained the photographs and directed the work; AI models read the photographs and the key images, parsed the digits and wrote the edition. The project checked and filed the first version.",
   "tools": [
-   "two-table parse and alignment (contributor's run_checks.py, not run here)",
-   "own_check.py (project's own check)"
+   "two-table parse and alignment (contributor)",
+   "replay.py (docs/_replay.py)",
+   "own_check.py (project's own check of the November files)"
   ],
   "models": [
-   "unknown"
+   "OpenAI Codex (Sept 2026)",
+   "claude-opus-5-6",
+   "gemini (review through agy, 23 Dec 2026)",
+   "gpt (review through codex, 23 Dec 2026)"
   ],
   "first_date": "2026-11-14",
-  "last_date": "2026-11-14"
+  "last_date": "2026-12-23"
  },
  "solution": [
   {
@@ -116,66 +120,86 @@
    "kind": "verification",
    "what": "Audit section J: the German reading and its English read as sentences against alignment.tsv and a reading review recorded (grade A; state stays read in part, read_share 0.904).",
    "result": "worked"
-  }
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "By the contributor: every group looked up again on the DECODE images of R1698 and R1695, in the numerical tables and the alphabetical lists. The eleven digit repairs of September are withdrawn: some rested on misread key values, and four numbers in the letter (31211 es, 31168 s, 30073 sich, 55 en) are the numbers printed in the lists of R1698. No digit of the letter is changed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "what": "Recount: 182 of 190 cipher words = 95.8%, eight holes (99 for g four times, 119 for und twice, ersprießlichen, gemachte). Without the lists of R1698, by the numerical tables alone: 176 of 190 = 92.6%. docs/_replay.py: 182 exact, 6 changed inside brackets, 2 open codes, none unmarked.",
+   "result": "worked"
+  },
+  {"date": "2026-12-23", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 365 tokens, 232 types, de-1740s order 4: reading -1.84 per letter; random keys -2.443 (z 13.6); key annealed onto shuffled ciphertext best -1.828 (mean -1.846, z 0.5); annealer on the real text -1.801. Verdict: underdetermined.", "result": "partial"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-23", "model": "de-1740s", "file": "validation.tsv", "tokens": 365, "types": 232, "tokens_per_type": 1.57, "score": -1.84, "nulls": {"random keys": {"n": 200, "mean": -2.443, "sd": 0.044, "max": -2.342, "z": 13.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -1.846, "sd": 0.013, "max": -1.828, "z": 0.5, "p": 0.5714}}, "power": -1.801, "verdict": "underdetermined", "notes": "claimed per-occurrence score -1.791; polyphony 0.052; 6 unread tokens left out; annealer on the real text from random keys reached -1.801"}, 
   "method": "read after matching with key from external sources",
-  "method_basis": "The 1752 Austrian Clavis Prima/Secunda (DECODE R1695/R1698), matched to the digit stream by the contributor of issue #555.",
+  "method_basis": "The 1752 Austrian Clavis Prima/Secunda (DECODE R1695/R1698), numerical tables and alphabetical lists, matched to the digit stream by the contributor of issue #555.",
   "contribution": [
    "decipherment with ambiguous key",
    "transcription"
   ],
-  "class": "read in part",
-  "key": "partial",
+  "class": "read",
+  "key": "recovered",
   "provenance": "contributed",
-  "fraction_read": 0.904,
+  "fraction_read": 0.958,
   "fraction_read_method": "measured",
-  "fraction_read_source": "aaymeloglu/edition.md, German of the encrypted passage: 170 of 188 words read under the strict rule (counted 14 Nov 2026)",
-  "verification": [
-   "historical consistency"
-  ],
+  "fraction_read_source": "reading.md: 182 of 190 cipher words; 176 of 190 (92.6%) if the alphabetical lists of DECODE R1698 are not accepted as key (counted 23 Dec 2026)",
+  "verification": ["key confirms", "historical consistency"],
   "codes_open": {
-   "open": 2,
-   "total": 223,
+   "open": 1,
+   "total": 234,
    "tokens_open": 2
   },
   "gaps": [
    {
-    "item": "five digits from the photographs and eleven digit repairs",
+    "item": "99 where the sense wants g (Hoffnung twice, vorsichtig, geschicktes)",
+    "blocker": "no-key-material",
+    "detail": "no table or list gives 99 = g"
+   },
+   {
+    "item": "119 where the sense wants und (twice)",
+    "blocker": "no-key-material",
+    "detail": "not in the key; und is 49"
+   },
+   {
+    "item": "ersprießlichen and gemachte",
+    "blocker": "no-key-material",
+    "detail": "the groups lack rie and the final e; no second copy known"
+   },
+   {
+    "item": "a person's check of four list entries in R1698 and of five digits in the photographs",
     "blocker": "needs-physical-access",
-    "detail": "photographs are Pillon's, not shareable"
-   },
-   {
-    "item": "the 1752 key tables as transcribed by the contributor (stat?, bereit?, Verlangen?, gege)",
-    "blocker": "not-attempted",
-    "detail": "check on DECODE R1695/R1698 with a login"
-   },
-   {
-    "item": "the defective 119 at the recto/verso join",
-    "blocker": "illegible",
-    "detail": "writer's error, no second copy"
+    "detail": "DECODE login; photographs are Pillon's, not shareable"
    }
   ],
   "texts": [
    {
     "doc": "1758-05-23",
-    "transcription": "ciphertext.txt",
-    "decryption": "aaymeloglu/alignment.tsv",
-    "reading": "aaymeloglu/edition.md",
-    "translation": "aaymeloglu/edition.md",
-    "state": "read in part",
+    "transcription": "units.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
     "language": "de",
-    "read_share": 0.904,
+    "read_share": 0.958,
     "summary": "Starhemberg hopes the memorandum given to Wall will bring Spain into the war or towards an honourable peace, reads the matching statements of Farinelli and Wall as a sign that the cession of Minorca would bring Spain in against England and Prussia, and tells the envoy to keep working on Wall until the courier Zinner arrives.",
-    "reading_review": {
-     "grade": "A",
-     "by": "Claude (session of 14 Nov 2026)",
-     "date": "2026-11-14",
-     "note": "Read the German reading and the English of aaymeloglu/edition.md as sentences, with the code-by-code output in alignment.tsv beside them. The enciphered text is three long sentences and each holds from end to end (the memorandum given to Wall; Farinelli's and Wall's matching statements and Minorca; the courier Zinner and the advice to keep working on Wall). The holes are scattered single words: stattlich?, bereit?, Verlangen?, the defective 119 at the leaf join, and letters supplied in brackets. The reading is the contributor's reconstruction with eleven proposed digit repairs and four contextual readings of 99 as g, none checked on the photographs here: read in part (read_share 0.904)."
-    }
+    "reading_review": {"grade": "A", "by": "PR review of #3444 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Three long German sentences that hold from end to end and follow from the committed groups and key values; eight single words are holes. The key images (DECODE R1698, login) and the photographs were not seen in this review."},
+    "cipher_words": 190,
+    "holes": 8,
+    "cipher_markup": "⟦⟧"
    }
   ],
   "key_file": [
+   "aaymeloglu/key.tsv",
+   "aaymeloglu/key-corrections.tsv",
+   "aaymeloglu/endings.tsv",
    "aaymeloglu/working-prima-v4.tsv",
    "aaymeloglu/working-secunda.tsv"
   ],
@@ -187,6 +211,12 @@
     "date": "2026-11-13",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/555",
     "published": true
+   },
+   {
+    "who": "aymeloglu",
+    "role": "solution",
+    "note": "key read again on the DECODE images and the letter read without digit repairs",
+    "date": "2026-12-23"
    },
    {
     "who": "tomokiyo",
@@ -204,6 +234,7 @@
     "note": "1752 Austrian Prima/Secunda tables, DECODE R1695/R1698"
    }
   ],
-  "notes": "Recipient's name not in the letter; Rosenberg by context only. codes_open: the two malformed units {30073} and {33139} of the manuscript parse; the defective 119."
+  "notes": "Recipient's name not in the letter; Rosenberg by context only. codes_open: 119 (twice). The unmarked 883 at each end is not read and not counted as a word.",
+  "fraction_read_unit": "words"
  }
 }

@@ -1,8 +1,8 @@
 # Georg Adam Starhemberg (Paris) to the Austrian envoy at Madrid [Rosenberg?], 23 May 1758: NOTES
 
-Status: in progress. Read in part by a contributor (GitHub issue #555, aaymeloglu), strict 170/188 words = 90.4 %, with the
-1752 Austrian Prima/Secunda tables (DECODE R1695/R1698). The key tables and the five digits added from the manuscript
-photographs were not checked here (DECODE login; photographs not shareable), so the folder has no page yet.
+Status: read. 182 of 190 cipher words are sure (95.8%), with the surviving 1752 key and no digit of the letter changed; eight are holes. Six of the 182 rest on the alphabetical lists of the key book DECODE R1698, which differ from its numerical tables. Without those lists the count is 176 of 190 (92.6%), under the bar. The project has not checked the key images or the photographs.
+
+[German](reading.md) · [English](translation.md) · [key output](decryption.txt)
 
 ## The document
 
@@ -18,7 +18,45 @@ Not in catalogue.json or research/leads.json; catalogue.json mentions the item o
 unsolved Adam Starhemberg 1758"). Not the key of targets/starhemberg1721 (the Riva letters, 1720-27). No other target uses
 the 1752 tables (R1695-R1698). One key, one entry: a new folder.
 
+## 23 Dec 2026: key read again, digit repairs withdrawn (Andrew Aymeloglu)
+
+The first version (170 of 188 words, 90.4%) needed eleven conjectural digit repairs. Every group was looked up again on the DECODE images, in the numerical tables and in the alphabetical lists. No repair was needed.
+
+- **Values misread in September.** For example, B 31389 is *Engelland*, not a number to be repaired, and B 31329 is *Ständen* (*itzigen Umständen*). All corrections, with the page each was read on: [key-corrections.tsv](aaymeloglu/key-corrections.tsv).
+- **The clerk enciphered from the lists.** R1698 has numerical tables for deciphering and alphabetical lists for enciphering. The lists have copying errors, and the letter repeats four of them:
+
+| Line | Letter | List in R1698 | List in R1695 | Numerical table | Reads |
+|---|---|---|---|---|---|
+| R2 | A 31211 | es: **31211**, 31429 | es: 31221, 31429 | 31221 | *es* |
+| R3, V10 | A 31168 | s: 31154, 31447, **31168** | s: 31368 | 31368 | *Statssecretario*, *Beseres* |
+| R4-R5 | A 30073 | sich: **30073** | sich: 31073 | 31073 | *vorsichti[g]* |
+| V6, V8 | B 55 | en: **55**, 31158, 31275 | en: 95 | 95 | *entschließen*, *setzen* |
+
+A 31211 is also *be* and A 31168 is also *u*, their values in the numerical table. The letter uses both.
+
+The six words that rest on the lists are *es*, *Statssecretario*, *entschließen*, *setzen*, *Beseres* and *gleicher* (ending *-er* of B 02).
+
+**Endings.** The key gives many entries a choice of forms (*hand - lung/en*, *me - t/n/r*, *nicht - s*) and leaves the choice to the reader. A word counts as read when the key lists its form. [endings.tsv](aaymeloglu/endings.tsv) has the entries, except where `key.tsv` already gives every form (B 31300 *te/ten/ter*).
+
+**Files.** `units.txt` holds the 407 groups; [groups.tsv](groups.tsv) adds the key value and the form used; [key.tsv](aaymeloglu/key.tsv) has every group that occurs. The September repair files are removed, as nothing uses them. The two `working-*.tsv` tables are the September transcriptions, which `key-corrections.tsv` corrects, so `own_check.py` now lists more differences from them.
+
+`python docs/_replay.py starhemberg1758 --check`: 182 words are the key's output, 6 differ inside brackets, and 2 are the open code 119. None differs without a mark.
+
+`python docs/_validate.py starhemberg1758`: the key scores far above random keys (z 13.6, p 0.005), but the verdict is "underdetermined". With 232 different codes in 365 groups, a key fitted freely to the text could score as well. The reading rests on the surviving key, not on this test.
+
+**Models.** OpenAI Codex read the photographs and made the September edition. Claude (Opus 5.6) read the key images again and made this one. Gemini and GPT reviewed it from the text files alone.
+
+## Transcription doubts
+
+- `31211`, `31168`, `30073`, `55` (entries in the lists of R1698) - read: as given; checked: image, decode, transcription; two model readers, shown the entries as shuffled strips without the letter or the key, read all four as here. Both marked 30073 (or 30673), 31168 and 55 (or 95) as less than certain. No person has checked them blind.
+- `99` for *g* (R2, R5, V4, V12) - read: 99; checked: image, decode; the G line of the lists begins *gg. 31114* and *gg 31004*, and that *gg* looks like 99. The words stay holes.
+- `119` for *und* (R6, R7) - read: 119; checked: image, decode; the key has 49, and the 4 of the list is open at the top. The words stay holes.
+- last digit of `31405` (*bey*, V5) - read: 5; checked: image, decode; a 6 in this hand has a tall loop above the line.
+- five digits at the line ends of V1, V2 and V9 - read: 5, 11, 31; checked: image, decode; they are on the photographs and not in Tomokiyo's transcription.
+
 ## 14 Nov 2026: issue #555 (aaymeloglu), integration check
+
+*This section describes the files as first filed in November: 413 units, eleven repairs, 170 of 188 words. The current files and counts are above.*
 
 Claim (issue #555; the contributor's public repository aaymeloglu/unsolved-ciphers, folder starhemberg-1758, CC0). Copied into
 `aaymeloglu/`: `manuscript-lines.json` (transcription), `manuscript-tokens.json` (graded parse), `alignment.tsv`,
@@ -63,15 +101,14 @@ and each holds from end to end; the holes are single words (*stattlich?*, *berei
 State stays read in part (0.904). Nothing was checked on the photographs or on the DECODE key tables in this pass.
 
 ## Remaining gaps
-- The five digits added from the photographs and the eleven digit repairs: - blocker: needs-physical-access; the photographs are Pillon's
-  and not shareable. Ask Pillon (or Tomokiyo) for a check, as the contributor suggests.
-- The 1752 key tables as transcribed by the contributor (handwritten alternatives: stat?, bereit?, Verlangen?, gege): - blocker: not-attempted;
-  check on DECODE R1695/R1698 with a login, which is workable.
-- The defective 119 at the recto/verso join: - blocker: illegible; a writer's error, no second copy known.
+- *Hoffnung* (twice), *vorsichtig*, *geschicktes*: 99 for *g* - blocker: no-key-material; no table or list gives it.
+- *und* (twice): 119 - blocker: no-key-material; the key has 49.
+- *ersprießlichen* and *gemachte* - blocker: no-key-material; the groups give *er-sp-s-lichen* and *ge-macht*, and no second copy is known.
+- The four list entries of R1698 and the five digits from the photographs, not checked by a person or by the project - blocker: needs-physical-access; DECODE needs a login, and the photographs are Pillon's and not shareable.
 
 ## Escalation
 - [ ] siblings: other Starhemberg-Madrid letters of 1757-58 in the 1752 key (HHStA Staatskanzlei; not searched).
-- [x] clear-pages: the clear opening and closing are read (contributor).
-- [x] known-keys: the 1752 Prima/Secunda tables (contributor).
+- [x] clear-pages: the clear opening and closing are read.
+- [x] known-keys: both copies of the 1752 key, DECODE R1695 and R1698.
 - [ ] print: the Starhemberg-Kaunitz-Madrid correspondence of 1758 in print (not searched here).
-- [ ] retry: check the tables on DECODE and the photographs with Pillon, then recount.
+- [x] retry: every group looked up again on the DECODE images, 23 Dec 2026.
