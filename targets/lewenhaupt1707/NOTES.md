@@ -77,7 +77,7 @@ Not promoted:
 The blind gloss readings of the duplicate contradict three probable values of section 4. They are left as they are in `key.tsv` and in the brackets of `reading_00185.md` and `translation_00185.md`, for the original contributor, Viktor Kvant (`kvant`, PR #2481), to review; these values are his section 4 notes and appear on the page's translation (maintainer note, review of PR #2632, 18 December 2026):
 - `682`: gloss `vorschlagen wil` (and `reussiren wie(?)`), i.e. ≈ **will**, not *werde/wird*.
 - `442`: gloss `so muß ich allezeit`, i.e. **allezeit**, not *auch*.
-- `632`: gloss `Fürst Wisnowiski`, i.e. **Fürst**, not *printz*.
+- `632`: **withdrawn on 24 December 2026.** We had reported the gloss as `Fürst Wisnowiski`, against *printz*. That was our misreading: the gloss has `Printz Wiesnowiski` (`00190R`, line 7) and `der Printz` (line 13, which `gloss_v1/00190.txt` gives as `der Feind`). Viktor Kvant's *printz* is right. KubaFracek found the error (PR #3554); three new blind readings agree with him (`verification/gloss_632/`). The frozen file `gloss_v1/00190.txt` is left as it was. The measurements of sections 5.1 and 5.2 and the count 450/467 do not use this word.
 
 ### 5.5 Deviations
 - v1: its unit was ill-designed (see above); amendment 1 came after a glance at `00188`; the freeze was local only; v1's crops were bad, and the readers made their own.
@@ -94,7 +94,7 @@ The blind gloss readings of the duplicate contradict three probable values of se
 
 ## Remaining gaps
 
-- 00185: 15 holes in 147 words after the gloss pass of 17 December 2026 (section 5); `682`, `442` and `632` have probable values that the gloss contradicts (section 5.4) - blocker: workable; review of these three values by the original contributor.
+- 00185: 15 holes in 147 words after the gloss pass of 17 December 2026 (section 5); `682` and `442` have probable values that the gloss contradicts, and `632` = *printz* agrees with it (section 5.4, corrected 24 December 2026) - blocker: workable; review of these values by the original contributor.
 - 00183: unattested code 290 (gloss on `00188`: `zwantzig tausend Mann`, so probably *tausend*; no value was fixed in advance, so it is not counted). The blotted group is resolved (section 5.3) - blocker: workable.
 - Human check of the digits against the scan - blocker: workable; both blind transcribers were AI sessions (98.82% agreement on 00185, 6 positions masked `?`).
 
@@ -109,5 +109,5 @@ The blind gloss readings of the duplicate contradict three probable values of se
 
 ## Open avenues
 
-- Done on 17 December 2026 (section 5): the gloss of `00188`–`00191` was read blind, and `00191` was used as a pre-registered held-out page (PASS). Still open: the original leaves `00184` and `00186` (downloaded, not yet transcribed); a review of `682`, `442` and `632` against the gloss (section 5.4); and `290` (probably *tausend*).
+- Done on 17 December 2026 (section 5): the gloss of `00188`–`00191` was read blind, and `00191` was used as a pre-registered held-out page (PASS). Still open: the original leaves `00184` and `00186` (downloaded, not yet transcribed); a review of `682` and `442` against the gloss (section 5.4); and `290` (probably *tausend*).
 - Have a person compare the transcribed digits of 00182, 00183 and 00185, and the blind gloss readings of 00188-00191, with the images.
