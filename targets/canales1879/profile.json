@@ -171,9 +171,9 @@
    "what": "Review: 416 groups transcribed again from the scan; the same nine misfits; the 21 groups of the telegram of June, not used for the table, give five words without a correction.",
    "result": "worked"
   },
-  {"date": "2026-12-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 413 tokens, 62 types, es-modern order 4: reading -2.149 per letter; random keys -7.07 (z 10.5); key annealed onto shuffled ciphertext best -2.983 (mean -3.088, z 16.8); annealer on the real text -2.896. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 413 tokens, 62 types, es-modern order 4: reading -2.329 per letter; random keys -7.055 (z 10.7); key annealed onto shuffled ciphertext best -3.379 (mean -3.538, z 12.9); annealer on the real text -2.891. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {"validation": {"date": "2026-12-24", "model": "es-modern", "file": "validation.tsv", "tokens": 413, "types": 62, "tokens_per_type": 6.66, "score": -2.149, "nulls": {"random keys": {"n": 200, "mean": -7.07, "sd": 0.47, "max": -5.652, "z": 10.5, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.088, "sd": 0.056, "max": -2.983, "z": 16.8, "p": 0.1429}}, "power": -2.896, "verdict": "pass", "notes": "claimed per-occurrence score -1.961; polyphony 0.015; 58 unread tokens left out; annealer on the real text from random keys reached -2.896"}, 
+ "outcome": {"validation": {"date": "2026-12-24", "model": "es-modern", "file": "validation.tsv", "tokens": 413, "types": 62, "tokens_per_type": 6.66, "score": -2.329, "nulls": {"random keys": {"n": 200, "mean": -7.055, "sd": 0.443, "max": -5.732, "z": 10.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.538, "sd": 0.094, "max": -3.379, "z": 12.9, "p": 0.1429}}, "power": -2.891, "verdict": "pass", "notes": "claimed per-occurrence score -2.209; polyphony 0.015; 3 unread tokens left out; annealer on the real text from random keys reached -2.891"}, 
   "class": "read",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",

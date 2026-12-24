@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A question to the oracle in cipher, Heidelberg, 16th century</title>
+<meta name="description" content="One line of 33 secret signs above three fortune-telling charts in a German handbook asks whether a man will get out of prison. Key recovered from the ciphertext alone; 6 of 7 words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">II T &delta; T 9 II o 9 I &#611;<br>g e f e n g k n u s<br>gefengknus = prison</div>
+  <p class="kicker">Heidelberg University Library &middot; one sign for one letter &middot; 16th century &middot; key recovered from the ciphertext alone</p>
+  <h1>A question to the oracle in cipher</h1>
+  <p class="sub">Above three fortune-telling charts someone wrote a line in secret signs. It asks whether a man will get out of prison.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from the ciphertext alone &middot; 6 of 7 words</span></p>
+<dl>
+  <dt>The line</dt><dd>33 signs in German on the first page of a handbook of geomancy, a way of telling fortunes. Three charts stand below it.</dd>
+  <dt>Where</dt><dd>Universit&auml;tsbibliothek Heidelberg, <a href="https://digi.ub.uni-heidelberg.de/diglit/cpg844/0025" rel="noopener">Cod. Pal. germ. 844, f. 11r</a>.</dd>
+  <dt>The cipher</dt><dd>One sign for one letter, 15 different signs, with dots between the words.</dd>
+  <dt>How it was deciphered</dt><dd>From one long word. Its pattern of repeated signs fits <i>gefengknus</i>, prison.</dd>
+  <dt>What it says</dt><dd>&ldquo;Whether the man from Mainz will get out of prison.&rdquo;</dd>
+  <dt>Still open</dt><dd>The third word, read as <i>Mentzer</i>. We count it as a gap.</dd>
+  <dt>Credit</dt><dd>Find, transcription, key, reading and translation: Tarruck Wheeler, with Claude Opus 5.6 (<a href="https://github.com/dbourdeau/cyphersolver/issues/3598" rel="noopener">issue #3598</a>, CC BY 4.0).</dd>
+</dl>
+</div>
+
+<h2 id="line"><span class="num">01</span> The line</h2>
+<figure class="creveal" data-src="reveal/heidelberg844.json"></figure>
+<blockquote lang="de" translate="no"><p>Ob der [Mentzer] aus der gefengkn&uuml;s kom er.</p></blockquote>
+<blockquote><p>Whether the [man from Mainz] will get out of prison.</p></blockquote>
+<p><i>Mentzer</i> can mean a man from Mainz, or a man of that name. The charts below the line were cast to answer the question. Who asked it, when, and who the prisoner was is not known.</p>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<p>The sixth word has ten signs in the pattern 1 2 3 2 4 1 5 4 6 7. The contributor tested this on a list of 43,778 old German word forms, and only <i>gefengknus</i> fits. That gives seven letters. Then <i>der</i> comes out twice, and <i>aus</i>, <i>ob</i> and <i>komer</i> follow.</p>
+<p>In the strip above and in the figure, each sign is shown by the nearest common character. The shapes are described in <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/heidelberg844/key.tsv">key.tsv</a>.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>Ten of the 15 letters come two or more times and fit each time. <i>a</i>, <i>b</i> and <i>f</i> come once, in words that leave no other choice.</li>
+<li>The same question stands in plain German in a list on f. 87v of the same volume: <span lang="de" translate="no"><i>Ob der gefangenn leddig werdt</i></span>, whether the prisoner will be freed. The contributor found it after the reading.</li>
+<li>33 signs are few. The text is too short for our statistical test. We did not repeat the contributor&rsquo;s test with the word list.</li>
+<li>An AI agent for this project ran the key again on the 33 signs as sent, with the same text. We did not compare the signs with the scan, because the library&rsquo;s site showed a bot check. No person has checked the work.</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> What is open</h2>
+<ul>
+<li><b>The name.</b> The n of <i>Mentzer</i> is half lost at a seam in the paper, and its t and z occur nowhere else. <i>Meltzer</i>, <i>Mentler</i> or <i>Menzler</i> would also fit.</li>
+<li><b>The ending.</b> <i>kom er</i>, literally &ldquo;may he come&rdquo;, is clumsy, but similar questions in the volume end in <i>kumb</i>.</li>
+<li><b>Prior work.</b> As reported by the contributor, the Heidelberg catalogue of 2016 (p. 665) mentions a line in secret writing without a reading, and the older descriptions of 1887, 1903 and 1938 do not mention it. We found no earlier reading on the web.</li>
+</ul>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>Universit&auml;tsbibliothek Heidelberg, <a href="https://digi.ub.uni-heidelberg.de/diglit/cpg844/0025" rel="noopener">Cod. Pal. germ. 844, f. 11r</a>.</li>
+<li>Printed descriptions, cited from the contributor&rsquo;s report: Bartsch 1887, p. 180; Bolte 1903; Jungbluth 1938; the catalogue of 2016, p. 665.</li>
+<li>Tarruck Wheeler, transcription, key, reading and translation, <a href="https://github.com/dbourdeau/cyphersolver/issues/3598" rel="noopener">issue #3598</a>, CC BY 4.0.</li>
+<li>Other ciphers in the same library, with their own pages: <a href="ubermann1558.html">the barber surgeons&rsquo; recipe books</a>, <a href="heidelberg597.html">an alchemists&rsquo; notebook of 1426</a>. The alphabets of the notebook do not fit this line.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/heidelberg844">targets/heidelberg844</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

@@ -1,0 +1,40 @@
+"""Adapter for docs/_replay.py: key.tsv applied to transcriptions/t*.txt, against texts/t*_reading.md.
+
+The cipher runs on without word division, so words are counted over the reading. A word restored by sense
+({ } in the reading) counts as a marked emendation."""
+import pathlib
+import re
+
+H = pathlib.Path(__file__).resolve().parent
+DIVIDED = False
+POLYPHONY = {}
+SOURCES = {'key': 'key.tsv', 'transcription': 'transcriptions/t1-t9.txt', 'reading': 'texts/t1-t9_reading.md'}
+
+
+def mechanical():
+    key = {str(int(l.split('\t')[0])): l.split('\t')[1]
+           for l in (H / 'key.tsv').read_text(encoding='utf8').splitlines()[1:] if l.strip()}
+    out = []
+    for i in range(1, 10):
+        text = '\n'.join(l for l in (H / f'transcriptions/t{i}.txt').read_text(encoding='utf8').splitlines()
+                         if not l.startswith('#'))
+        text = re.sub(r'\[(G\. Cos[ií]o|E\. Rasc[oó]n)\.?\]\s*$', '', text)     # the signature, which the reading leaves out
+        word = []
+        for part in re.split(r'(\[[^\]]*\])', text):
+            if part.startswith('['):
+                word.append((None, part[1:-1]))
+            else:
+                for g in part.split():
+                    v = key.get(str(int(g)))
+                    word.append((g, None if v in (None, '', '?') else v))
+        out.append((f't{i}', [word]))
+    return out
+
+
+def reading():
+    out = {}
+    for i in range(1, 10):
+        t = (H / f'texts/t{i}_reading.md').read_text(encoding='utf8').split('\n\n', 2)[2]
+        t = re.sub(r'\[(\w+)\]', r'\1', t)        # clear words completed by the editor (t8)
+        out[f't{i}'] = t.replace('⟦', '').replace('⟧', '').replace('{', '[').replace('}', ']')
+    return out
