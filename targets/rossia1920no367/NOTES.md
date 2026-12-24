@@ -47,8 +47,10 @@ written after tuning on 6608, 9497 (published orders of targets/rossia1920) and 
 in the repository, see `verification/rulat.info` and `verification/src/build_lm.py`). Widths 21 to 29, four seeds,
 25 starts × 2,000,000 steps.
 
-1. **Positive controls, blind, before the target** (`verification/controls/controles.txt`): 6608 (W 25, 100% of
-   letters), 9497 (W 29, 100%), synA26 (W 26, 92.0%), synB24 (W 24, irregular grid, 92.6%). All four pass.
+1. **Positive controls, before the target** (`verification/controls/controles.txt`): 6608 (W 25, 100% of
+   letters), 9497 (W 29, 100%), synA26 (W 26, 92.0%), synB24 (W 24, irregular grid, 92.6%). All four pass. Only
+   synB24 is a blind control: the settings had been tuned on the other three. The program was given none of the
+   orders. `verification/RESULTAT.md`, left as written, calls all four blind ("à l'aveugle"); that is too strong.
 2. **Target**: best width 26, score −3.307; widths 21 to 25: −4.19 to −4.31. **Shuffled ciphertexts** (nos. 0-3,
    widths 21 to 26): best −4.21. Margin 0.90 against a threshold of 0.30 (`verification/controls/widths.tsv`).
 3. **Held-out portion**: the order searched on rows 1-25 alone (650 letters) is the same, 4 seeds of 4
@@ -62,6 +64,14 @@ widths 27 to 29 were not finished for the target or the shuffles; at width 26 on
 1 or 2 of each shuffle finished; shuffles 4 to 7 (planned at width 26) left no output. `verification/RESULTAT.md`
 says "nos. 0 to 7"; the outputs hold nos. 0 to 3 only. The script of the held-out test was not kept, only its
 outputs. Nothing was adjusted after the result.
+
+**Corrected on 24 December 2026, after a review of the pull request.** `verification/src/lm.h`, which `tr.c`
+includes, was missing and is added (SHA-256 75088639...; the protocol hashes `tr.c` but not this file). The frozen
+`tr.c` compiles with it (`cc -O2 -o tr tr.c -lm`) and, with `rulat.bin`, gives −3.3065 again for the order in
+`key.json`. A full re-run still needs `rulat.bin`, which is not published. Local folder names in `PROTOCOLE.sha256`,
+`rulat.info`, `build_lm.py`, `evalr.py`, `prep.py` and `job.sh` were replaced after the measure by a bare file name or
+by the placeholder `$WORK`, to be set by hand before a run; nothing else in them changed. The files hashed in the
+protocol (`tr.c`, `ct367.txt`) and the protocol itself are untouched.
 
 ## Reading
 
