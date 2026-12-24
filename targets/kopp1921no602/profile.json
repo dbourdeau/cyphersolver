@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "target": "kopp1921no602",
+  "title": "Viktor Kopp to Georgy Chicherin, Berlin to Moscow, 4 July 1921: SWET Radiogram Nr 602 on official Soviet agrément for Kurt Wiedenfeld and Ago von Maltzan's backing for Admiral Hintze (CAW-WBH I.301.8.660/2 pp. 55, 61, catalogue 11254)",
+  "documents": [
+    {
+      "id": "caw-660-2-p55-61-cat11254",
+      "read": "read in part",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 2, PDF pp. 55,61",
+      "date": "1921-07-04",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin -> Moscow",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "No contemporary decipherment or Polish Cipher Bureau worksheet accompanies PDF pp. 55,61 in I_301_8_660_2.pdf."
+      },
+      "length": {
+        "tokens": 71,
+        "distinct": 71,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704063402id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_2.pdf#page=55",
+        "image_quality": "good",
+        "notes": "Transcribed directly from archival renders of Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 2, PDF pp. 55,61, preserving all 71 groups verbatim including opener 20048 and periodic 25-group counters."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "transposition",
+      "superencipherment"
+    ],
+    "summary": "Soviet NKID SWET 2-digit substitution table (frozen SHA-256 7d0a1868a085... from targets/swet1921/key.tsv) superenciphered by 20-column SWET Order 058 permutation [8, 12, 10, 4, 17, 3, 9, 15, 2, 18, 7, 1, 6, 11, 13, 0, 14, 5, 16, 19] over 320 payload digits (160 pairs), framed with opener 20048, 25-group counters, 10 early indicator digits (digit 3 of body groups 1-10), 2 late indicator groups, and 0 terminal zero fill digit(s).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged (zero cells modified) together with 20-column SWET Order 058 permutation [8, 12, 10, 4, 17, 3, 9, 15, 2, 18, 7, 1, 6, 11, 13, 0, 14, 5, 16, 19]."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "not found",
+      "where": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (David Oranchak, 21 December 2026, linked from issue #3005)",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 23 Dec 2026: transcribed 71 groups from I_301_8_660_2.pdf pp. 55,61, aligned 25-group counters and dual SWET decimal indicators, applied 20-column SWET Order 058 permutation [8, 12, 10, 4, 17, 3, 9, 15, 2, 18, 7, 1, 6, 11, 13, 0, 14, 5, 16, 19] with unchanged targets/swet1921/key.tsv, and executed three 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-23",
+    "last_date": "2026-12-23"
+  },
+  "solution": [
+    {
+      "date": "2026-12-23",
+      "kind": "transcription",
+      "what": "Transcribed all 71 5-digit groups and clear radio dockets from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 2, PDF pp. 55,61.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "hypothesis",
+      "what": "Verified SWET 25-group counter intervals and dual decimal indicators identifying Order 058 (width 20) and 320 payload digits (160 pairs, terminal zero fill = 0).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "sibling key",
+      "what": "Deciphered 320 payload digits via 20-column SWET Order 058 permutation [8, 12, 10, 4, 17, 3, 9, 15, 2, 18, 7, 1, 6, 11, 13, 0, 14, 5, 16, 19] and Craig Vander Galien's unchanged targets/swet1921/key.tsv table, recovering 31/35 exact words (88.57%) and 155/160 exact scored pairs (96.9%).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "control",
+      "what": "Three 5,000-trial random permutation controls: table permutation (z = 7.12, 0/5000 exceedances), 20-column transposition permutation (z = 8.47, 0/5000 exceedances), and 320-digit stream permutation (z = 8.79, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "not applicable",
+    "method": "read with known key",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 20-column SWET Order 058 permutation [8, 12, 10, 4, 17, 3, 9, 15, 2, 18, 7, 1, 6, 11, 13, 0, 14, 5, 16, 19]; 31 of 35 cipher words are exact (88.57%, 155/160 scored pairs exact = 96.9%, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "sender or date identified"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-23",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (31/35 exact words = 88.6%, 155/160 exact pairs = 96.9%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 7.12 / 8.47 / 8.79, 0/5000 exceedances)."
+    },
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-14",
+        "note": "Frozen SWET substitution table (targets/swet1921/key.tsv, SHA-256 7d0a1868a085...) and SWET framing/indicator specification plus SWET Order 058 permutation"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 2, PDF pp. 55,61"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #11254"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-23",
+        "note": "Transcribed 71 groups from I_301_8_660_2.pdf pp. 55,61, aligned SWET counters and dual indicators, applied 20-column SWET Order 058 permutation [8, 12, 10, 4, 17, 3, 9, 15, 2, 18, 7, 1, 6, 11, 13, 0, 14, 5, 16, 19] with frozen targets/swet1921/key.tsv, established the reading and historical context, and built replay and 5,000-trial controls (with AI assistance (Gemini))"
+      },
+      {
+        "who": "oranchak",
+        "role": "prior solution",
+        "date": "2026-12-21",
+        "note": "David Oranchak published readings, transcripts, and column orders on 21 December 2026 (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen, issue #3005); our independent transcription and solve did not use that page."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "4 bracketed word(s) affected by single-digit wireless reception slips, dropped groups, or mid-grid table transition in Polish intercept sheet",
+        "blocker": "illegible",
+        "detail": "Polish radio-intercept copy in I_301_8_660_2.pdf pp. 55,61 with no parallel NARA M316 or Moscow outgoing copy staged"
+      }
+    ],
+    "fraction_read": 0.8857,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 20-column Order 058: 31 of 35 cipher words exact (88.57%), 4 marked, 0 unread, 0 unmarked (155/160 scored pairs exact = 96.9%).",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "texts": [
+      {
+        "doc": "caw-660-2-p55-61-cat11254",
+        "label": "Viktor Kopp to Georgy Chicherin, Berlin to Moscow, 4 July 1921: SWET Radiogram Nr 602 on official Soviet agrément for Kurt Wiedenfeld and Ago von Maltzan's backing for Admiral Hintze (CAW-WBH I.301.8.660/2 pp. 55, 61, catalogue 11254)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian",
+        "state": "read in part",
+        "reading_review": {"grade": "B", "by": "PR review of #3153 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "Connected Russian on Wiedenfeld, Maltzan and Hintze; five small repairs or fewer. 31 of 35 words exact, the rest repaired in brackets."},
+        "read_share": 0.885714,
+        "cipher_words": 35,
+        "holes": 4,
+        "summary": "Berlin-to-Moscow SWET Radiogram Nr 602 of 4 July 1921 from Viktor Kopp to Georgy Chicherin (CAW-WBH I.301.8.660/2 p. 61 primary, p. 55 parallel copy): replies to Chicherin's letter No. 54 of 30 June confirming formal Soviet agrément for Kurt Wiedenfeld as Germany's representative in Moscow, while reporting that Auswaertiges Amt Eastern Department head Ago von Maltzan stressed Wiedenfeld's interim status and continues backing former Foreign Secretary Paul von Hintze as permanent envoy."
+      }
+    ]
+  }
+}
