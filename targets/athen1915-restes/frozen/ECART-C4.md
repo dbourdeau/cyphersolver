@@ -1,0 +1,1 @@
+Écart au protocole, noté avant la mesure C4 : la feuille produite par `applique.py` (C4-FEUILLE.txt) montrait dans le contexte d'un article la bonne réponse de ses voisins. Elle n'a été donnée à aucun lecteur. `C4-FEUILLE-BIS.txt` reprend les mêmes articles et les mêmes options, avec tous les choix d'un texte ouverts à la fois. Seuils inchangés.
