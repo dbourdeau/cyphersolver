@@ -1,27 +1,7 @@
 # Turin, 6 May 1607
 
-Each line corresponds to the same line in the French reading. Italics translate ordinary script. A gap can cover part of a word or several words. Quotation marks retain possible cover names. Some short phrases have no recoverable grammatical subject.
+Main translation since 24 December 2026, taken without change from [reading_v2.md](verification_kubafracek/reading_v2.md). `{…}` marks words that rest on the clear leaf f. 62 (views 486 and 485); `[…]` marks groups that are not read. The cover names are given by their meaning. Partial translation of 11 December 2026: [main_20261211/translation_en.md](main_20261211/translation_en.md).
 
-| Line | English |
-|---|---|
-| B02 | *Meanwhile “the coolness”* does not disarm […] of expense […] the […]. |
-| B03 | Various […] attributes it to the design concerning |
-| B04 | Geneva. […] Nobody stirs. […] |
-| B05 | […] partisans of […] in the Grisons […] for the *“plumber.”* |
-| B06 | […] some war […] *“the platform.”* |
-| B07 | […] that one […] intention to […] some […]. |
-| B08 | […] *“the musket”* […] forces *“of the post.” There are some who say* |
-| B09 | *that there is* more […] the peace of Italy is not |
-| B10 | so soon […] in […]. *On this side he awaits* […] of |
-| B11 | […] of his expenses, the […] *meanwhile in* |
-| M01 | *the other* […] of the state of Milan, *and* the complaint |
-| M02 | […] Spaniards […] charge […] *[abbreviation uncertain]* also |
-| M03 | […] his, her or its privileges broken […]. |
-| M04 | […] of […] thousand […] per day […]. |
-| M05 | […] *“the month of July.” Furthermore there is “the musket”* Leopold, |
-| M06 | of whose marriage one speaks with *“the month of October” [remainder of the clear clause uncertain]* |
-| M07 | *[uncertain connection] that the* Marquis of Castillon has spoken for *the* |
-| M08 | *[uncertain word] and young gentleman who is* still here, of […] |
-| M09 | part […] the project […] *it is thought that they await the season* |
-| M10 | of the marriage *“of the month of October” [uncertain continuation]* […] throughout *all [places]* |
-| M11 | […] state […] at the same […] *“of the month of November”* […] *“the alder” [or “the ell”].* |
+Meanwhile Fuentes does not disarm, {but} grows in forces; from this {arise} various {talks} that put it down to the design on Geneva. {But} […] nobody stirs, which has […] the partisans of Spain in the Grisons; some hold that it is for the Sultan, who has some war against the Republic of Venice, others that it is for the election to the Empire at the diet that they wish to hold, with some {opinion} {that} it will be for the Archduke Leopold, {brother} of the Queen of Spain. There are some who say that it is more likely {that it is} because the peace of Italy is not so soon known in Spain. He awaits {advice} from that side of what he will have to do with his forces. The suspicion meanwhile remains {outside} the state of Milan and the complaint inside it, {for} the country is […] burdened by it, and the city too, which sees and says that its privileges are broken. The expense is {held} to be six thousand écus a day, besides the oppression of the people. This was said by the Duke of Savoy. For the rest, it is the Archduke Leopold whose marriage is spoken of with the eldest daughter of the Duke of Savoy, although it is also thought that the Marquis of Castillon has spoken for the Emperor, and that a gentleman who is still here on his behalf continues the project. It is believed that they await the conclusion of the marriage of the eldest daughter, who is highly praised everywhere. {It is} the plan to make at the same time that of the second daughter with the eldest son of the Duke of Mantua.
+
+The two "qui" clauses on the Sultan and on the election are translated as "some … others"; this is an interpretation. "Cest estat pour" is translated from the sense.
