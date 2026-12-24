@@ -57,7 +57,13 @@ Two agents copied the figures (1,018 of 1,025 groups agree), a third the clear t
 
 ## Prior art (24 Dec 2026)
 
-No key and no edition found. Searched: this repository, its pull requests and issues ("Rechberg", "Wien 1625"); two web searches, in German and in French. The papers of Eberhard Weis hold copies of letters from Montgelas to Rechberg, 1811-1823 (German Digital Library): **not opened**. **Not done:** DECODE's public search, Cryptiana, HCPortal, printed works on Montgelas.
+No key and no edition found on 24 Dec 2026. Searched: this repository, its pull requests and issues ("Rechberg", "Wien 1625"); two web searches, in German and in French. The papers of Eberhard Weis hold copies of letters from Montgelas to Rechberg, 1811-1823 (German Digital Library): **not opened**. **Not done:** printed works on Montgelas.
+
+Searched later the same day:
+
+- DECODE, public search without an account: no record for "Rechberg", "Montgelas", "Bayerisches Hauptstaatsarchiv" or "Gesandtschaft Wien". "Bavaria" gives 154 records. The archive stands there as "Bavaria Main State Archive"; sorted by place, its records are all from one volume, Kurbayern Äußeres Archiv 4591 (1475-1625). Nearest in date: Bavarian keys in British Library Add MS 32270, R8004 (from 10 June 1802, numerical) and R8005 to R8008 (1814-1838). Their images are marked as needing an account: **not opened, not compared with this key**.
+- Cryptiana (its index, read in a saved copy, and the pages "Some German Ciphers: 1540-1815" and "Habsburg Codes and Ciphers", read online; the other pages not one by one): nothing on Rechberg or on 1811. The first page notes a Bavarian codebook used by Gravenreuth in 1805-1807, already cited in `gravenreuth1804`: **not compared with this key**. It also says that the King of Bavaria shared a code with the French until 1813.
+- HCPortal (our copy of 23 Sept 2026: metadata of 1,493 cryptograms and an index of keys, not the live site): nothing on Rechberg, Montgelas or this archive.
 
 ## Remaining gaps
 
