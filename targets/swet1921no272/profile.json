@@ -114,6 +114,27 @@
       "statistical test",
       "historical consistency"
     ],
+    "validation": {
+      "date": "2026-12-25",
+      "model": "Frozen swet1921 pair-bigram log-likelihood permutation control (control.py)",
+      "file": "decryption.txt",
+      "tokens": 72,
+      "types": 42,
+      "tokens_per_type": 1.714,
+      "score": 0.24234,
+      "nulls": {
+        "permutation": {
+          "n": 5000,
+          "mean": -0.6205,
+          "sd": 0.12339,
+          "max": -0.19526,
+          "z": 6.99,
+          "p": 0.0002
+        }
+      },
+      "verdict": "pass",
+      "notes": "5,000 shuffled 22-column permutations under frozen swet1921 pair-bigram log-likelihood: z = 6.99, 0/5000 exceedances."
+    },
     "credits": [
       {
         "who": "agp1p7",
