@@ -27,7 +27,7 @@ The contributor also gave a solver the 134 numbers of f. 35v under random names:
 
 Statistical test (`docs/_validate.py`, model de-1500s): pass. The key scores -2.338 a letter; 200 random keys average -6.192, and the best key fitted to shuffled signs reaches -3.341.
 
-The maintainers' AI agent read both pages on the scan on 23 Dec 2026. The numbers agree. In the clear text it reads *volgett* (follows) where the issue has *vergeht*, so the sentence is "it grows and follows the moon as it waxes".
+The maintainers' AI agent read both pages on the scan on 23 Dec 2026. The numbers agree. In the clear text it reads *volgett* (follows) where the issue has *vergeht*, so the sentence is "it grows and follows the moon as it waxes". It also has *im*(?) for the issue's *gar*(?), and small differences of spelling or doubt marks in *gerichts*, *himelfarbe*, *abgehett*, *wechset*, *hochsten* and *werte*(?).
 
 ## Transcription doubts
 

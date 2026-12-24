@@ -23,7 +23,7 @@ From the cipher alone. After "Experimentum De" come two long words with the same
 
 **Outside proof.** The same alphabet is written out in another manuscript of the library, 4° Ms. chem. 72, f. 4v ([ORKA image 10](https://orka.bibliothek.uni-kassel.de/viewer/image/1493107578880/10/)), along the bottom edge and up the right margin. Tarruck Wheeler found it after the key was worked out. The maintainers' AI agent looked at it: the signs agree.
 
-**Test on held-back words.** Jacob Houtrouw's model gave a solver only the first 22 words. That key read the last seven words with 37 of 37 signs right (as reported).
+**Test on held-back words.** Jacob Houtrouw's model gave a solver only the first 22 words. That key gave 37 of 37 signs right in the last seven words; the other five signs there are l, which the first 22 words do not have (as reported).
 
 ## Count
 

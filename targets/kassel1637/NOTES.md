@@ -11,7 +11,7 @@ Universitätsbibliothek Kassel, 2° Ms. chem. 15 (not 4° Ms. chem. 15), ff. [58
 
 Each row has a sign and, beside it, its name in cipher. F. 58r is complete, with 53 rows; f. 59r has the first 30 names and f. 311r 36. At the foot of f. 311r stands in clear "Azot. silentium." The names are German or Latin: metals, salts, materials and operations.
 
-**The first 13 signs are not in their usual sense.** They are folded around row 7. The Sun sign means sal ammoniac and the star of sal ammoniac means gold; the signs of Venus and saltpetre, Mars and vitriol, Mercury and sulphur, Jupiter and antimony change places in the same way. A stranger who met the Sun in a recipe written with this list would read gold for sal ammoniac. The contributor saw this after the reading.
+**Twelve of the first 13 signs are not in their usual sense.** They are folded around row 7 (lead), which has no partner. The Sun sign means sal ammoniac and the star of sal ammoniac means gold; the signs of Venus and saltpetre, Mars and vitriol, Mercury and sulphur, Jupiter and antimony change places in the same way. A stranger who met the Sun in a recipe written with this list would read gold for sal ammoniac. The contributor saw this after the reading.
 
 An earlier reader wrote "sal armoniac" and "sal" in pencil beside rows 10 and 13 of f. 58r.
 
