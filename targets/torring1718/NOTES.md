@@ -142,9 +142,15 @@ Both copyists of the undated minute wrote 539, 469, 592 where the key has 538 *r
 
 ## Prior art (23 Dec 2026)
 
-No key and no edition found. Searched: this repository, its pull requests and issues (catalogue row 582 is another Bavarian envoy in Vienna, 1730-1735); DECODE's public search ("Törring", "Bayerisches Hauptstaatsarchiv": no record; "Gesandtschaft": Saxon ones only); two web searches. The life of Törring in the *Allgemeine Deutsche Biographie* tells of the mission of 1717 and the marriage talks but quotes no letter. **Not done:** Cryptiana and HCPortal page by page, printed studies of the marriage talks. We do not claim that these minutes are unknown.
+No key and no edition found. Searched: this repository, its pull requests and issues (catalogue row 582 is another Bavarian envoy in Vienna, 1730-1735); DECODE's public search ("Törring", "Bayerisches Hauptstaatsarchiv": no record; "Gesandtschaft": Saxon ones only); two web searches. The life of Törring in the *Allgemeine Deutsche Biographie* tells of the mission of 1717 and the marriage talks but quotes no letter. **Not done:** printed studies of the marriage talks. We do not claim that these minutes are unknown.
 
 For 1719, searched the same day: this repository, pull requests and issues (only this folder); DECODE's public search ("Bayerisches Hauptstaatsarchiv": no record); one web search for an edition of Törring's reports (none found). For the minute of 19 January: the pull requests and issues again and one more web search (none found); DECODE was not asked again.
+
+On 24 Dec 2026, for the letters of 1718 and 1719 together, no key or edition found:
+
+- DECODE, public search without an account: no record for "Törring", "Max Emanuel", "Bayerisches Hauptstaatsarchiv" or "Gesandtschaft Wien". "Bavaria" gives 154 records. The archive stands there as "Bavaria Main State Archive"; sorted by place, its records are all from one volume, Kurbayern Äußeres Archiv 4591 (1475-1625); so the search of 23 December under the German name could not find them. Others that are Bavarian: a key in Brussels (R940, 1553-1729) and keys in British Library Add MS 32270, the earliest dated 1741 (R7998); R8003 carries only the dates of the whole volume, 1719-1839. Judged by their dates and titles: **not compared with this key**.
+- Cryptiana (its index, read in a saved copy, and the pages "Some German Ciphers: 1540-1815" and "Habsburg Codes and Ciphers", read online; the other pages not one by one): nothing on Törring or on 1718-1719.
+- HCPortal (our copy of 23 Sept 2026: metadata of 1,493 cryptograms and an index of keys, not the live site): nothing on Törring, Max Emanuel or this archive.
 
 ## Remaining gaps
 
