@@ -1,9 +1,12 @@
 # ballesteros1908: Luis Ballesteros, Ciudad Juárez, to the 2nd Military Zone, June-July 1908 (catalogue 11489)
 
-**State: decoded, not read (no reading_review yet).** All nineteen cipher telegrams decode to plain Spanish: 274 of 296 cipher
-words sure, 20 probable, 2 unresolved (99.3% with probable words). The pre-registered held-out test **failed its absolute bar**
-(0.840 < 0.85) while clearing the margin over shuffled keys by +0.403. No person has read the
-texts; one compared nine doubtful figures with samples (`review_sheet.tsv`).
+Status: read in part, open avenues
+
+**Read in part · 280 of 298 cipher words** (0.940, strict count of the read bar, 24 Dec 2026). All nineteen cipher
+telegrams decode to plain Spanish; 17 of them meet the read bar (six by the short-text floor), B32 and B68 are read in
+part with three holes each. The pre-registered held-out test **failed its absolute bar** (0.840 < 0.85) while clearing the
+margin over shuffled keys by +0.403. One person compared nine doubtful figures with samples (`review_sheet.tsv`); every
+other transcription is one pass by a model. Key: partial (K1, 60 values; 37, 12, 25, 46, 50 open).
 
 ## The documents
 
@@ -38,7 +41,9 @@ was found, so no image or crop is in this folder.
 | 14710-B97 | 97, 99 | 12 Jul (6?) | troops and thirty-two prisoners sent to Chihuahua |
 
 Other cipher telegrams in the file (from Mexico City signed José M. Mier and G. Cosío, Durango, Parral, Ascensión) are not
-part of this target; several are faint carbon copies. They may use the same table.
+part of this target; several are faint carbon copies. None uses this table (checked 24 Dec 2026, see Escalation); they
+have their own folders (`gonzalezcosio1908`, `lozano1908`, `rivera1908`, `camargo1908`, `noriega1908`, `sapien1908`).
+Memórica gives the record's licence as "Uso educativo no comercial" (seen 24 Dec 2026).
 
 ## Prior art
 
@@ -75,7 +80,7 @@ only external proof of order.
 
 ## Reading notes (every probable and unresolved word)
 
-All transcriptions are one pass by a model. Probable words, by telegram:
+All transcriptions are one pass by a model. Probable words, by telegram (state of 22 Dec 2026; Gaudencio, Maese, escribió, verbalmente, Pavía and the treinta y of B88 are read since the pass of 24 Dec, below):
 - Settled by a person on a review sheet (`review_sheet.tsv`, 22 Dec 2026; nine figures, no values shown): *avisó*, *visité*,
   *listos* (B02) and *pistolas* (B09) have 51 = s, and *ataque* (B32) has 45 57 = q u. These five words are now counted sure.
   `transcription.txt` is hashed and keeps the first readings (57, 57, 61, 57?, 43? 54?), so `texts/decryption_*.txt` do too. In
@@ -93,6 +98,65 @@ All transcriptions are one pass by a model. Probable words, by telegram:
   presos": groups 5 3 / 4 84 uncertain; the note at the foot of the page gives "treinta y tres pres.".
 - HOLD: *pequeños* (37 = ñ, new value).
 Spellings of the cipher kept: *hullendo*, *dirijense*, *Ascención*.
+
+
+## Escalation pass, 24 Dec 2026 (this project)
+
+An escalation pass by this project; the credits above (bourdeau, the pencil of the time, Brice Dudout) are unchanged.
+
+- **Strict recount.** The readings were rewritten with the cipher words in ⟦ ⟧ (aligned with `texts/decryption_*.txt`)
+  and probable words as `[?word]`, and measured with `research/reading_audit/v10_relabel.measure_text`: 273 of 298 cipher
+  words read (0.916) before this pass. The earlier 274 of 296 (0.926) left out the three words supplied for sense
+  ([y] in B28, [a] in B46 and B61) and counted the clear end of B61 ("transcribirlo a V. para su superior conocimiento",
+  written on p. 62) as cipher.
+- **B88, treinta y** (2 words): the cipher has 53 4 84 after "trein" (4 = c, 84 outside the table); the pencil of the time
+  over the groups hesitates (a struck letter over 5), and the note at the foot of the page gives "treinta y tres pres.".
+  Read from that decipherment of the time, the plain text beside the cipher.
+- **B46, Gaudencio Maese** (2 words) and **B54, Pavía** (1 word): every figure sure and every letter given by K1; they were
+  held as probable only because the names are not found elsewhere (one web search each on 24 Dec 2026: nothing). Read as
+  the key gives them; group 74 before Pavía stays unread.
+- **B46, escribió and verbalmente** (2 words): the cipher writes one e too many (18 between Maese and escribió; 18 18 in
+  verbalme-e-nte); the doubled sign is dropped and marked `{-e}`, every letter of the word is in the key, nothing is
+  supplied (the same treatment as the repeated stretches of the held-out telegram).
+- **A fourth decipherment of the time**: p. 98, the back of the B97 form, has in pencil "conduciendo treinta y dos
+  presos", which agrees with K1's decode of the end of B97 and was not used to build the key. p. 85 has a pencil
+  decipherment of the Mexico City telegram of 10 Jul on p. 83 ("no es conveniente que disponga Ud. que el primer cuadro se
+  mueva de su ..."), in another key (its gloss gives 40 = n, 31 = o, 9 = e).
+- Result: 280 of 298 (0.940). The 95% bar is not reached and not reachable in this session: 8 holes rest on doubtful
+  figures that need a blind second transcription by a person (an AI re-reading knows the expected word and would give
+  probable words only, so the figures were not re-read here), 8 on slips of the cipher or words supplied for sense, 1 on
+  group 74, 1 on value 37. Keeping the supplied words out of the reading would give 280 of 295 (0.949) and leave B32 and
+  B68 under the bar, so it would not change the class; they are kept as holes.
+
+## Transcription doubts
+- 29 (B02, movimiento) - read: 29 = j for i; checked: image, decode; a 27 or 28 would give the word; not settled
+- 38 (B09, promueve) - read: 38 = n for v; checked: image, decode; 58 would give the word; not settled
+- 43? (B32, herido) - read: 43 = p for o; checked: image, decode; 40 would give the word; not settled
+- 53, 32 (B32, cincuenta, sección) - read: as written; checked: image, decode, a person's review sheet (22 Dec 2026); slips of the cipher
+- 19 (B34, conocimiento) - read: 19 = f for n; checked: image, decode, review sheet; slip of the cipher
+- 51/57, 45 57, 61 (B02 avisó, visité, listos; B09 pistolas; B32 ataque) - read: 51 = s, 45 57 = qu; checked: image, decode, review sheet (a person); settled
+- 72?, 6 (B68, cincuenta individuos) - read: 72 outside the table, 6 = c for i; checked: image, decode; not settled
+- 28? (B68, distrito) - read: 28 = i; checked: image, decode; doubtful figure; not settled
+- 27? (B70, gente) - read: 27 = i for g; checked: image, decode; 21 would give the word; not settled
+- ?? (B70, encuéntranse) - read: one struck group, illegible; checked: image, decode; not settled
+- 74? (B54, before Pavía) - read: 74, outside the table (7 4?); checked: image (24 Dec 2026, "74.43" with no clear space), decode; not settled
+- 5? 3? 4? 84? (B88) - read: as written; checked: image (24 Dec 2026), the pencil of the time and the note at the foot; the words come from the note
+- 37 (HOLD, pequeños) - read: 37; checked: image, decode; value seen once, not in K1
+
+## Remaining gaps
+- doubtful figures: movimiento (B02), promueve (B09), herido (B32), cincuenta, individuos, distrito (B68), gente, encuéntranse (B70), 8 holes - blocker: workable; a blind second transcription by a person at these points; an AI re-reading is not blind and gives probable words only; herido and one word of B68 would put B32 and B68 under the short-text floor
+- group 74 before Pavía (B54) - blocker: workable; a person reading the form may tell 7 4 from 74; no other occurrence
+- slips of the cipher and omissions: cincuenta, sección (B32), conocimiento (B34), bandoleros (B44), plaza (B97); words supplied for sense [y] (B28), [a] (B46, B61), 8 holes - blocker: no-key-material; the figures are on the form as read (three confirmed by a person), and the sender's drafts are not in the file
+- pequeños (HOLD, value 37); values 12, 25, 46, 50 never seen - blocker: no-key-material; every other cipher telegram of exp. 14710 uses another key, and no other 1908 Juárez cipher was found on Memórica
+
+## Escalation
+- [x] siblings: every other cipher telegram of exp. 14710 tried against K1 on 24 Dec 2026 (Mexico City: Cosío p. 83, whose pencil gloss gives 40 = n, 31 = o, 9 = e, Mier p. 102; Palomas, Sapién p. 109; numbers above 65 in Lozano p. 21, Rivera p. 13, Cosío p. 19, Camargo p. 5); none uses K1, as the sibling folders had found. Memórica searched (descifrar, telegrama descifrar, Ballesteros 1908, Palomas 1908, clave Chihuahua) and seven neighbouring expedientes (14706, 14709, 14711, 14713, 14715, 14717, 14719) opened: no other Juárez cipher of 1908
+- [x] clear-pages: all 118 pages looked at on 24 Dec 2026; p. 98 is a fourth pencil decipherment of the time (end of B97, agrees with K1); p. 85 deciphers p. 83 (other key); the note at the foot of p. 88 gives treinta y tres
+- [x] known-keys: not the table of Mier y Terán 1879 (mierteran1879) nor of Canales 1878 (catalogue 11485), nor any key of the sibling folders of exp. 14710 (noriega1908, lozano1908, rivera1908, sapien1908, gonzalezcosio1908, camargo1908)
+- [x] print: catalogue vetting of 21 Dec 2026 (no DECODE record, nothing in unsolved.htm or GL.htm); web searches of 24 Dec 2026 for Gaudencio Maese and for Guillermo Espinosa with Pavía: nothing
+- [x] key-rebuild: by the homophone blocks 37 falls between m (35-36) and n (38-39), so a third n (telegraph spelling pequenos) or ñ; seen once, so held as a hole; 12, 25, 46, 50 never occur; the withdrawn value 61 = y rests on nothing
+- [x] retry: every probable and unread word re-examined in context on 24 Dec 2026: 7 words now read (treinta, y, Gaudencio, Maese, Pavía, escribió, verbalmente); the doubtful figures wait for a blind reader
+
 
 ## Context (not checked against other sources)
 
