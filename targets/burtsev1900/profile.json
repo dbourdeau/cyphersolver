@@ -1,0 +1,179 @@
+{
+ "schema_version": 1,
+ "target": "burtsev1900",
+ "title": "The copyist's number puzzle in the Burtsev Apocalypse, BAN 1.5.93, f. 128v (catalogue 3929)",
+ "documents": [
+  {
+   "id": "128v",
+   "read": "read in part",
+   "shelfmark": "Library of the Russian Academy of Sciences (BAN), 1.5.93 (Burtsev 21), f. 128v",
+   "date": "late 19th or early 20th century",
+   "year": 1900,
+   "country": "Russia",
+   "route": "Copyist -> reader",
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   },
+   "language": "Russian",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy found."
+   },
+   "length": {
+    "tokens": 4,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "https://arran.ru/images/nd/biblio/1/article5.pdf#page=87",
+    "image_quality": "no images",
+    "notes": "Printed text; the manuscript was not seen."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "other"
+  ],
+  "summary": "Number puzzle: each name is given by the number of its letters, vowels and consonants and by the sum of their Church Slavonic numerals.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "3-4",
+   "separation": "mixed"
+  },
+  "distinct_symbols": 4,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "not applicable",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "where": "Butskikh 2024 lists it as not deciphered; Podkovyrova 2005 and 2016 print it without a solution.",
+   "used": false
+  },
+  "inputs": [
+   "transcription"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Tarruck Wheeler directed the work and sent it (issue #3587). No person has checked it.",
+  "models": [
+   "Claude Opus 5.6, Dec 2026: transcription, key, reading, translation"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "hypothesis",
+   "what": "Same formula as the puzzle in the Life of Patriarch Nikon, whose total is the sum of the parts.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "solver",
+   "what": "About 261,000 Russian names run through the clues: 7 first names, 29 patronymics and 21 surnames fit (contributor report).",
+   "result": "partial",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Review: sums recomputed; own list of 126 church names and 85 patronymics gives only Самуилъ and Григорьевичъ. The total 7334 is not the sum of the parts.",
+   "result": "partial",
+   "technique": [
+    "exhaustive search"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Names found from the clues alone.",
+  "key_evidence": "Two common names meet all clues, and no other in our own list does.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "none"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "first_break": true,
+  "fraction_read": 0.667,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "3 names, the surname probable",
+  "credits": [
+   {
+    "who": "tarruckwheeler",
+    "role": "solution",
+    "note": "Key, reading and translation, with Claude Opus 5.6 (issue #3587)",
+    "date": "2026-12-24"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 3929.",
+    "date": "2026-11-22"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "surname; total 7334 against 2394",
+    "blocker": "needs-physical-access",
+    "detail": "f. 128v is not online"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "128v",
+    "label": "The copyist's name",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "ru",
+    "state": "read in part",
+    "read_share": 0.667,
+    "cipher_words": 3,
+    "holes": 1,
+    "cipher_markup": "⟦⟧",
+    "summary": "The copyist calls himself Samuil Grigorievich, probably Spiridonov.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3587 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "Two ordinary names meet every clue. The surname needs unusual spelling and the printed total does not agree."
+    }
+   }
+  ]
+ }
+}

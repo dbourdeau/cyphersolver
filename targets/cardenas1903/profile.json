@@ -1,0 +1,187 @@
+{
+ "schema_version": 1,
+ "target": "cardenas1903",
+ "title": "Bernardo Reyes to Governor Miguel Cárdenas of Coahuila, 9 May 1903 (catalogue 11953)",
+ "documents": [
+  {
+   "id": "19958",
+   "read": "read in part",
+   "shelfmark": "CEHM-Carso, DLI-1.40.19958",
+   "date": "9 May 1903",
+   "year": 1903,
+   "country": "Mexico",
+   "route": "Bernardo Reyes -> Miguel Cárdenas",
+   "places": {
+    "from": "Monterrey",
+    "to": "Saltillo"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy found."
+   },
+   "length": {
+    "tokens": 26,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI-1/40/19958/DLI-1.40.19958.0001.jpg",
+    "image_quality": "fair",
+    "notes": "Three numbers have a worn digit."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Each letter owns a box of one to three neighbouring numbers. Some letters stand in clear.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-2",
+   "separation": "mixed"
+  },
+  "distinct_symbols": 20,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "random",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "where": "The archive card gives no reading. Nothing in this repository or on the web. Narváez 2019 not checked.",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Tarruck Wheeler directed the work and sent it (issue #3566). No person has checked it.",
+  "models": [
+   "Claude Opus 5.6, Dec 2026: transcription, key, reading, translation"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "crib",
+   "what": "apoderarse de after Ojalá pudiera Ud.; then alguna carta de and a name.",
+   "result": "worked",
+   "technique": [
+    "crib testing",
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "what": "Word search with 30,520 Spanish words under the box rule: 223 sets fit, 220 begin with apoderarse (contributor report, program not in the folder).",
+   "result": "partial",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Review: numbers compared with the scan; every letter inside one box of the printed form of key No. 11.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Rebuilt from the cipher and the clear letters around it.",
+  "key_evidence": "Printed boxes of the surviving key form No. 11.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "first_break": true,
+  "fraction_read": 0.5,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "6 cipher words, three with letters by sense",
+  "credits": [
+   {
+    "who": "tarruckwheeler",
+    "role": "solution",
+    "note": "Key, reading and translation, with Claude Opus 5.6 (issue #3566)",
+    "date": "2026-12-24"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 11953 with a first copy of the numbers.",
+    "date": "2026-12-22"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "alguna",
+    "blocker": "illegible",
+    "detail": "three worn digits"
+   },
+   {
+    "item": "carta, Pineda",
+    "blocker": "too-short",
+    "detail": "6, 63 and 20 stand once"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "19958",
+    "label": "Letter of 9 May 1903",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.5,
+    "cipher_words": 6,
+    "holes": 3,
+    "cipher_markup": "⟦⟧",
+    "summary": "Reyes wishes that the governor could get hold of some letter of Pineda.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3566 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "A correct Spanish sentence that fits the letter, but short: three of six words hold letters taken from the sense."
+    }
+   }
+  ]
+ }
+}

@@ -1348,7 +1348,7 @@ description in the axis table, 5 = the high one, 3 = a typical entry on Tomokiyo
 - N 3: Vals AI published a plaintext in Aug 2026; this reading was made without it and extends the transcription, but is not first.
 - R 4: 285 numbers re-transcribed from the 1983 edition's photographs on the HCPortal record (Schmeh's public 272 were 13 short); EEBO-TCP text aligned to physical pages.
 - F 5: Schmeh Top 50 no. 28, with a live public dispute over the distich.
-- V 4: ten letters of line 5 unread at a TCP text defect; the distich claim fails and stays open.
+- V 4: one letter of line 5 open; the distich, published by Vals AI, reproduces on the 1834 text (61 of 64 letters).
 - 0.75 + 0.50 + 0.60 + 0.40 + 0.50 + 0.40 = **3.15**
 
 **9. Armstrong → Madison, coded postscript, 1808**

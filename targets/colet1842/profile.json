@@ -1,0 +1,171 @@
+{
+ "schema_version": 1,
+ "target": "colet1842",
+ "title": "The publisher's riddle in Louise Colet's Poésies, Paris, 1842 (catalogue 12206)",
+ "documents": [
+  {
+   "id": "1842",
+   "read": "read",
+   "shelfmark": "Louise Colet, Poésies (Paris, Lacrampe, 1842), back of the last leaf; Gallica bpt6k54037484, view 551",
+   "date": "1842",
+   "year": 1842,
+   "country": "France",
+   "route": "The publisher (Quesneville) -> Louise Colet and her readers",
+   "places": {
+    "from": "Paris",
+    "to": "Paris"
+   },
+   "language": "French",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "The name was known in 1919 (L'Intermédiaire, vol. 79, col. 459)."
+   },
+   "length": {
+    "tokens": 22,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k54037484/f551.item",
+    "image_quality": "good",
+    "notes": "58 digits in two printed lines, divided into 22 page numbers."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "other"
+  ],
+  "summary": "Page numbers of the same book, run together. A small capital at the foot of each page gives one letter.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2-3",
+   "separation": "contiguous"
+  },
+  "distinct_symbols": 11,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "not applicable",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "found": "before attempt",
+   "where": "L'Intermédiaire des chercheurs et curieux, vol. 79 (1919), col. 459: the publisher is Dr Quesneville and the figures only give the name. How they give it is not explained.",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Tarruck Wheeler directed the work and sent it (issue #3579). No person has checked it.",
+  "models": [
+   "Claude Opus 5.6, Dec 2026: transcription, key, reading, translation"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "hypothesis",
+   "what": "Two lines with the same eleven numbers in different order; the numbers are pages of the book.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis",
+    "repeat/pattern analysis"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "what": "A small capital at the foot of nine of the pages named, and of two pages close by (529 for 530, 153 for 160): QUESNEVILLE.",
+   "result": "worked",
+   "technique": [
+    "manual reconstruction"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Review: figures and eleven letters seen on Gallica's images.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The page numbers and the letters were found in the book itself. The publisher's name was known in print from 1919 and was not needed.",
+  "key_evidence": "Eleven letters in the order of line 2 give the name of the known publisher.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "first_break": true,
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "1 word, 11 of 11 letters",
+  "credits": [
+   {
+    "who": "tarruckwheeler",
+    "role": "solution",
+    "note": "Key, reading and translation, with Claude Opus 5.6 (issue #3579)",
+    "date": "2026-12-24"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 12206; the second reader's note suggested page numbers.",
+    "date": "2026-12-23"
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "1842",
+    "label": "The figures on the last leaf",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "fr",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 1,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "summary": "The name of the publisher, Quesneville.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3579 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "The letters give the surname of the known publisher, in the order printed. All eleven letters seen on the images."
+    }
+   }
+  ]
+ }
+}

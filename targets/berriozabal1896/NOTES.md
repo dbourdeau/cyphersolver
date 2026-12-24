@@ -1,0 +1,50 @@
+# Gen. Felipe Berriozábal to General Bernardo Reyes, 9 September 1896
+
+Status: read. 27 of 28 cipher words (96.4%); one word has a number too many on the form.
+Key state: recovered from the ciphertext.
+
+Catalogue 11290. Key and reading by Tarruck Wheeler with Claude Opus 5.6 (issue #3564, 24 Dec 2026, 16:08 UTC). First transcription by Feng-Yi (Hamilton) Wang (PR #2588).
+
+CEHM-Carso, Mexico City, Fondo DLI, DLI.25.4925.1: [form 1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/25/4925/1/DLI.25.4925.1.0001.jpg), [form 2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/25/4925/1/DLI.25.4925.1.0002.jpg), [back](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/25/4925/1/DLI.25.4925.1.0003.jpg). 125 numbers, 34 different.
+
+## What it says
+
+The Minister of War tells Reyes in Monterrey not to give the federal courts the records of the trial of Segundo Flores Treviño and associates without his order. Reyes's office could not read it. The pencil note on the back says: *No se pudo traducir por no tener la clave y se pidió q. se repitiera con la nº 11 del Gral Reyes.*
+
+According to the contributor, the archive's cards say that Flores Treviño was named in a plot found out at Monclova in March 1896 and got five years in prison. The cards were not opened in review.
+
+## The key
+
+A letter owns a box of neighbouring numbers, any of which may stand for it (`key.tsv`, 20 letters). The way in was the closing formula *previa orden expresa de este Ministerio*. The 34 numbers come back 91 times and each keeps its letter.
+
+Evidence from outside the text: [Key No. 11](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/24/4648/2/DLI.24.4648.2.0001.jpg) (DLI.24.4648.2), a printed form with the letters written in by hand, has the numbers in boxes: 1 2 3, 4, 5 6, 7, 8 9 10, 11 12 and so on. The letters differ from those here, but every letter of this key stays inside one printed box and no box holds two of them. The contributor saw the sheet after the key was done. We compared the two on the scan. The name Segundo Flores Treviño stands on the archive's cards, which the contributor opened after reading it.
+
+A solver that knew only the box rule came to 120 of the 125 letters, and shuffled copies stayed below it (contributor's report; the program is not in this folder and was not rerun). Our own test is in `validation.tsv`.
+
+x, j, ñ and z stand once each. Their words, *expresa*, *juzgado* and *Treviño*, leave no other choice.
+
+## Count
+
+`python decode.py --check` reproduces `decryption.txt`. The one hole is *Se[ ]gundo*: line 6 has 37 **47** 18 31 47 12 44, which gives *sengundo*. In clear, *no nos* is a slip for *no los*.
+
+The key is not No. 11 (tested by Brice Dudout, targets/escudero1891), nor that of targets/escontria1902 or targets/reyes1902.
+
+## Transcription doubts
+
+- p1l6, the first 47 - read: 47; checked: image, decode; clear on the form, one number too many.
+
+## Who read it before
+
+No reading found. The archive's card says *Legajo sin traducción* (contributor's report). Not checked: Narváez 2019.
+
+## Remaining gaps
+
+- None in the text; one superfluous number on the form.
+
+## Escalation
+
+- Siblings: the repeat in key No. 11 was looked for among the neighbouring records by Brice Dudout and not found. Known keys: No. 11 fails.
+
+## Provenance and licence
+
+Licence: Tarruck Wheeler's transcription, key table, reading and translation are under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), stated in issue #3564. This does not cover the archive's images; none are in this folder. The work was made with Claude (Anthropic, Opus 5.6). No person has checked it.

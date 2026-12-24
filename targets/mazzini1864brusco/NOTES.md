@@ -1,15 +1,18 @@
-# Catalogue 11058, 11059, 11060, 11061, 11063 and four uncatalogued letters: Giuseppe Mazzini to Vincenzo Brusco Onnis, Maurizio Quadrio and Ergisto Bezzi, 1864-1868
+# Catalogue 11058, 11059, 11060, 11061, 11063 and six uncatalogued letters: Giuseppe Mazzini to Vincenzo Brusco Onnis, Maurizio Quadrio and Ergisto Bezzi, 1863-1868
 
-Status: read in part. 64 of 79 cipher words read with nothing supplied; 335 of 391 numbers give the reading's letter
+Status: read in part. 79 of 95 cipher words read with nothing supplied; 419 of 475 numbers give the reading's letter
 (docs/_replay.py). By letter: 11058 read (2/2), 11063 read (5/5), VMMDLXXVII read (3/3), 11060 read (15/16, one
 misprinted number), 11059 read in part (10/13), 11061 read in part (10/13).
 
 Three letters were added on 22 Dec 2026 with the same key, unchanged: VMMMDCCLXXX read (9/9), VMMDCCXCIX read in part
 (7/11), VMMCCCXCV decoded, not read (3/7).
 
+Two more were added on 24 Dec 2026 (warrofua, issue #3051), with line 12 of the canto added to the key: VMMCLXXV read (8/8),
+VMMCCLXXVII read by the short-text floor (7/8).
+
 ## What it is
 
-Six letters in the Edizione Nazionale with the cipher numbers printed bare: five to Vincenzo Brusco Onnis in Milan
+The first six letters are in the Edizione Nazionale with the cipher numbers printed bare: five to Vincenzo Brusco Onnis in Milan
 (29 Apr 1864, 28 Jun 1864, 31 Oct 1864, 2 Nov 1864, 3 Nov 1868) and one to Maurizio Quadrio (28 Nov 1864), where the editors print
 "(chiave Br[usco])" after the first group: Mazzini tells Quadrio he is writing in Brusco's key. The autographs are in the
 Museo del Risorgimento, Rome (Milan for 11063 and VMMDLXXVII).
@@ -39,20 +42,29 @@ Added 22 Dec 2026, none in the catalogue; all three passages were already listed
   group gives Bonnet, spelt with two n; "bonet" in VMMDLXXVII is probably the same person, and both letters
   seem to name Zugni beside them.
 
-Issue #3051 (warrofua) reads two further letters with this key, VMMCLXXV and VMMCCLXXVII. They are not included here.
+Added 24 Dec 2026 from issue #3051 (warrofua), neither in the catalogue; both are the earliest use of this key found so far:
+
+- VMMCLXXV (23 Nov 1863, vol. LXXVI pp. 209-210), to Brusco: carbines should be sent in threes, fours and fives, with
+  ammunition, to some house, at every path on the border; Mazzini will come on a word of hope from inside.
+- VMMCCLXXVII (1 Feb 1864, vol. LXXVI pp. 332-333), to Ergisto Bezzi, where the edition prints "(cifra Br[usco])" after
+  the first group: arms are to be taken by surprises on customs men and militia; daggers, calibre, cartridges; a De Paoli
+  and Angiolini. Its bare code numbers: the edition glosses 39 Cadore, 38 Friuli, 6 Trentino, 18 revolvers, 28 Verona. 16 is
+  glossed "Bombe" in VMMLXXII (vol. LXXVI p. 46). 41 is probably "banda": warrofua found that Mazzini repeats the sentence in
+  clear to Bezzi on 16 Feb 1864 (VMMCCXCII, vol. LXXVIII pp. 11-12: "onde ogni banda esca dalla sorpresa d'un piccolo
+  distaccamento, d'un posto di doganieri"). This is the author's paraphrase, not a printed key. 42 is open.
 
 ## The system and the key
 
 Mazzini's verse book cipher (as in mazzini1870, mazzini1869clarina): Roman numeral = line of a poem, Arabic numbers =
-letters of that line, letters only; the line holds until the next Roman numeral. Key: Dante, Inferno XX, lines 1-11, in
+letters of that line, letters only; the line holds until the next Roman numeral. Key: Dante, Inferno XX, lines 1-12 (line 12 is used once), in
 the 19th-century text (KEY_TEXTS.md). The four places where that text differs from the modern edition are each fixed by a
 decoded word. targets/mazzini1859_lugano reads a passage of 1859 with Inferno I, so Dante as a key is Mazzini's habit.
 
 Found by the Gemini agent by crib: 11060 (31 Oct 1864) and a letter to Sara Nathan of the next day, in another key,
 speak of the same plan; the Nathan words were run against Italian verse texts and only Inferno XX fits. No source names
 this key for these letters (the editors' "(chiave Br[usco])" does not say what it is), so the method is "read after
-matching with key from external sources", as in mazzini1870. control.py: 45 of 45 checkable words with the real key;
-2000 shuffles of the letters inside each key line give at most 2.
+matching with key from external sources", as in mazzini1870. control.py (all eleven letters): 79 of 79 checkable words with
+the real key; 2000 shuffles of the letters inside each key line give at most 2.
 
 ## Transcription doubts
 
@@ -80,7 +92,12 @@ n198 (vol. 87 p. 201); VMMDLXXVII, n194-n195 (vol. 79 pp. 181-182). The doubts a
 - VMMDCCXCIX g09 `I.16.7.4.3.9.8.` - read: ######; checked: image, decode, transcription; key gives naunep; no line of the key gives a word.
 - VMMDCCXCIX g10 `V.5.6.7.8.9., etc.` - read: [g]uard[i]a.; checked: image, decode, transcription; key gives uarda; V.4.5.6.7.8 would give guard.
 
-The three added letters were transcribed twice from the page images, the second time blind by a separate agent, with no
+- VMMCCLXXVII g01 `1. 27. 5. 23. 8. 23. 9. II. 19.` - read: [sorpre]s; checked: image, decode, transcription; page image p. 333; an Arabic 1 is printed where the key needs the Roman I. Kept as printed, counted as a hole.
+
+VMMCLXXV and VMMCCLXXVII: warrofua's transcription, compared number by number with the page images in the review of issue
+#3051: no difference.
+
+The three letters added on 22 Dec 2026 were transcribed twice from the page images, the second time blind by a separate agent, with no
 difference in 27 groups. The four single-number repairs named above were looked for after the test, and none is counted as read.
 
 Two readers: the Gemini agent's transcription and Claude's from the page images agree except at 11061 g02 (decided on the image). No blind sheet: clean print. VMMDLXXVII was transcribed by Claude alone.
@@ -89,11 +106,12 @@ Two readers: the Gemini agent's transcription and Claude's from the page images 
 
 - 11059 g03-g05, 11060 g08, 11061 g08, g09, g11, VMMDCCXCIX g05, g08-g10 - blocker: needs-physical-access (the autographs in Rome).
 - VMMCCCXCV g02-g04, g07 - blocker: needs-physical-access (the edition printed from a copy held by the R. Commissione; Locatelli-Milesi, *Ergisto Bezzi*, p. 230, not seen).
-- Bare code numbers 56., 116., 122., 150. - blocker: open-codes (the edition glosses 56 Bezzi, 116 viaggio, 150 Garibaldi).
+- VMMCCLXXVII g01 - blocker: needs-physical-access (autograph in Rome).
+- Bare code numbers 41., 42., 56., 116., 122., 150. - blocker: open-codes (the edition glosses 56 Bezzi, 116 viaggio, 150 Garibaldi; 41 probably banda; 42 and 122 open).
 
 ## Escalation
 
-- [x] siblings: every letter with cipher groups in vols. LXXVI-XCI (archive OCR, then the page image) decoded with this key, including the 1864-1868 letters to Brusco and Quadrio outside the catalogue: only VMMDLXXVII (2 Nov 1864) was found to read, and it was added. That was incomplete. Warrofua showed in issue #3051 (Dec 2026) that VMMCLXXV (to Brusco, 23 Nov 1863, vol. LXXVI pp. 209-210) and VMMCCLXXVII (to Ergisto Bezzi, 1 Feb 1864, vol. LXXVI pp. 332-333) also read with it, with line 12 added; they are not filed here yet. The sweep also missed three letters, added on 22 Dec 2026 (VMMCCCXCV, VMMDCCXCIX, VMMMDCCLXXX), so more may remain. 11051-11057 (Zugni 1863) and 11065-11067 do not read with it.
+- [x] siblings: every letter with cipher groups in vols. LXXVI-XCI (archive OCR, then the page image) decoded with this key, including the 1864-1868 letters to Brusco and Quadrio outside the catalogue: only VMMDLXXVII (2 Nov 1864) was found to read, and it was added. That was incomplete. Warrofua showed in issue #3051 (Dec 2026) that VMMCLXXV (to Brusco, 23 Nov 1863, vol. LXXVI pp. 209-210) and VMMCCLXXVII (to Ergisto Bezzi, 1 Feb 1864, vol. LXXVI pp. 332-333) also read with it, with line 12 added; both were added here on 24 Dec 2026. The sweep also missed three letters, added on 22 Dec 2026 (VMMCCCXCV, VMMDCCXCIX, VMMMDCCLXXX), so more may remain. 11051-11057 (Zugni 1863) and 11065-11067 do not read with it.
 - [x] clear-pages: the clear text of p. 229 (letter before 11061) names Ravenna, Ancona, Brindisi and a steamer, as 11061 decodes.
 - [x] print: the edition's notes print no decipherment of these groups; Sinagra's pamphlet on Mazzini's ciphers does not print Inferno XX; no other printing found (PRIOR_ART.md).
 - [x] key-rebuild: not needed; the key is a complete printed text, so every (line, position) value is known.
@@ -104,7 +122,7 @@ Two readers: the Gemini agent's transcription and Claude's from the page images 
 ## Checks
 
 - `python3 replay.py --write`; `python3 docs/_replay.py mazzini1864brusco --check`: reproduces (every difference marked).
-- `python3 control.py` (23 Dec 2026, all nine letters): 64 of 64 checkable words come out exactly with the real key; 2000 line-wise
+- `python3 control.py` (24 Dec 2026, all eleven letters): 79 of 79 checkable words come out exactly with the real key; 2000 line-wise
   shuffles give mean 0.04, max 2, none as good. Holes and marked words are left out, so this tests the key, not the reading.
 - Added letters, protocol frozen before decoding (22 Dec 2026), run together with VMMMCCXIII (mazzini1861petrarca). Score:
   outputs that are words of the Italian lexicon in targets/medici1460_2353/verification (for "etc." groups, prefixes).
@@ -121,3 +139,6 @@ transcription. Anthropic Claude Opus 5.5 (lead) checked every group on the page 
 
 VMMCCCXCV, VMMDCCXCIX and VMMMDCCLXXX: transcribed and decoded with this key by Anthropic Claude Opus 5.6, directed by Brice
 Dudout (bdudout), 22 Dec 2026. The key is William L. L. Williams V's.
+
+VMMCLXXV and VMMCCLXXVII: found, transcribed, decoded and translated by warrofua with Anthropic Claude (issue #3051, 22 Dec
+2026; CC BY 4.0), with William L. L. Williams V's key; warrofua added line 12.

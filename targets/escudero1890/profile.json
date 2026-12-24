@@ -1,0 +1,180 @@
+{
+ "schema_version": 1,
+ "target": "escudero1890",
+ "title": "Ignacio M. Escudero to Gen. Bernardo Reyes, 11 June 1890, Clave nº 2 (part of catalogue 1460)",
+ "documents": [
+  {
+   "id": "2285",
+   "read": "read in part",
+   "shelfmark": "CEHM-Carso, Fondo DLI, DLI.12.2285.1",
+   "date": "11 June 1890",
+   "year": 1890,
+   "country": "Mexico",
+   "route": "Ignacio M. Escudero -> Gen. Bernardo Reyes",
+   "places": {
+    "from": "Mexico City",
+    "to": "Monterrey"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy found."
+   },
+   "length": {
+    "tokens": 29,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/12/2285/1/DLI.12.2285.1.0001.jpg",
+    "image_quality": "good",
+    "notes": "First copy by Brice Dudout (PR #2733), six places read differently."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two-figure numbers for letters; the last digit gives the letter within each of three rows of tens.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2",
+   "separation": "mixed"
+  },
+  "distinct_symbols": 22,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "where": "The archive marks it without translation. PR #2733 has the numbers, not decoded. Narváez 2019 not checked.",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Tarruck Wheeler directed the work and sent it (issue #3567). No person has checked it.",
+  "models": [
+   "Claude Opus 5.6, Dec 2026: transcription, key, reading, translation"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "crib",
+   "what": "94 numbers of DLI.12.2267.1 set against its clear copy: 28 values, no clash.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "what": "Four values added by the last-digit rule, v by sense; que, García and grave need a corrected letter.",
+   "result": "partial",
+   "technique": [
+    "key-structure hypothesis",
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Review: the pairs recounted, the key applied, both telegrams and the clear copy opened on the scans.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Rebuilt from a telegram of five days before, headed with the same key number, whose clear copy is filed with it.",
+  "key_evidence": "28 values from 94 numbers without a clash; the heading Clave nº 2 on both.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "first_break": true,
+  "fraction_read": 0.5,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "6 cipher words, three with a corrected or supplied letter",
+  "credits": [
+   {
+    "who": "tarruckwheeler",
+    "role": "solution",
+    "note": "Key, reading and translation, with Claude Opus 5.6 (issue #3567)",
+    "date": "2026-12-24"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "First copy of the 29 numbers (PR #2733).",
+    "date": "2026-12-18"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "que, García, grave",
+    "blocker": "no-key-material",
+    "detail": "g and v do not occur in the telegram with a clear copy; two slips of the clerk supposed"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "2285",
+    "label": "Telegram of 11 June 1890",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.5,
+    "cipher_words": 6,
+    "holes": 3,
+    "cipher_markup": "⟦⟧",
+    "summary": "The matter of García is grave.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3567 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "The sentence is good Spanish and joins the clear words, but three of six words need a corrected or supplied letter."
+    }
+   }
+  ]
+ }
+}

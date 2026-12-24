@@ -431,7 +431,7 @@ These are patterns over the 18 items above, not measurements.
 
 - **Transcription from images.** Ottobon at 70 % per token, the Mondoucet aligners at baseline, Béthune needing a 4× re-transcription, Tomokiyo's normalised strings hiding glyph variants. Nearly every partial reading stops at a transcription problem, not a cryptanalytic one.
 - **Blind homophonic and syllabic solving on short texts.** The annealers fail their controls below roughly 500 tokens at 130+ symbols, and word nomenclators are out of reach without a crib. Colbert, Chaulnes, Joyeuse, Birago and SP 53 all stop there.
-- **Over-claiming, caught by controls.** The Armstrong pencil score, the SP 53 same-key inference and the Urquhart distich each looked good until the control was run. The record is honest because the controls were run, not because the first reading was right.
+- **Over-claiming, caught by controls.** The Armstrong pencil score and the SP 53 same-key inference each looked good until the control was run. The record is honest because the controls were run, not because the first reading was right.
 
 ## Checked / not checked
 

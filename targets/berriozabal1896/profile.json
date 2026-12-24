@@ -1,0 +1,175 @@
+{
+ "schema_version": 1,
+ "target": "berriozabal1896",
+ "title": "Gen. Felipe Berriozábal to General Bernardo Reyes, Mexico City to Monterrey, 9 September 1896 (catalogue 11290)",
+ "documents": [
+  {
+   "id": "4925",
+   "read": "read",
+   "shelfmark": "CEHM-Carso, Fondo DLI, DLI.25.4925.1",
+   "date": "9 September 1896",
+   "year": 1896,
+   "country": "Mexico",
+   "route": "Gen. Felipe Berriozábal, Minister of War -> General Jefe 3a Zona (Bernardo Reyes)",
+   "places": {
+    "from": "Mexico City",
+    "to": "Monterrey"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy found."
+   },
+   "length": {
+    "tokens": 125,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/25/4925/1/DLI.25.4925.1.0001.jpg",
+    "image_quality": "good",
+    "notes": "First transcription by Feng-Yi (Hamilton) Wang (PR #2588); all 125 numbers compared with the scans in review."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Each letter owns a box of one to three neighbouring numbers; a printed form with the letters written in by hand (see key No. 11, DLI.24.4648.2).",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-2",
+   "separation": "dots"
+  },
+  "distinct_symbols": 34,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "where": "The archive marks it without translation. Nothing in DECODE (catalogue check of 19 Dec 2026), in this repository or on the web. Narváez 2019 not checked.",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Tarruck Wheeler directed the work and sent it (issue #3564). No person has checked it.",
+  "models": [
+   "Claude Opus 5.6, Dec 2026: transcription, key, reading, translation"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "crib",
+   "what": "Closing formula guessed as previa orden expresa de este Ministerio; p, r, a and e agree across the two words.",
+   "result": "worked",
+   "technique": [
+    "crib testing",
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "solver",
+   "what": "A blind solver with one run of numbers per letter: 120 of 125 letters, score -280.3 against -305.2 for the best of 12 shuffled copies (contributor report, program not in the folder).",
+   "result": "worked",
+   "technique": [
+    "automated search (unspecified)"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Review: 125 numbers compared with the scans; key applied; every letter inside one box of the printed form of key No. 11.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {"date": "2026-12-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 125 tokens, 34 types, es-modern order 4: reading -2.139 per letter; random keys -5.939 (z 7.4); key annealed onto shuffled ciphertext best -2.662 (mean -2.759, z 7.9); annealer on the real text -2.664. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-24", "model": "es-modern", "file": "validation.tsv", "tokens": 125, "types": 34, "tokens_per_type": 3.68, "score": -2.139, "nulls": {"random keys": {"n": 200, "mean": -5.939, "sd": 0.515, "max": -4.755, "z": 7.4, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.759, "sd": 0.079, "max": -2.662, "z": 7.9, "p": 0.1429}}, "power": -2.664, "verdict": "pass", "notes": "claimed per-occurrence score -2.139; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.664"}, 
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Rebuilt from the cipher alone, starting from the closing formula next to clear words.",
+  "key_evidence": "Printed boxes of the surviving key form No. 11; no clash in 91 repeats; the name is on the archive cards.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": ["statistical test", "historical consistency"],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "first_break": true,
+  "fraction_read": 0.964,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "28 cipher words, one with a superfluous number",
+  "credits": [
+   {
+    "who": "tarruckwheeler",
+    "role": "solution",
+    "note": "Key, reading and translation, with Claude Opus 5.6 (issue #3564)",
+    "date": "2026-12-24"
+   },
+   {
+    "who": "agp1p7",
+    "role": "transcription",
+    "note": "First transcription of the 125 groups (PR #2588).",
+    "date": "2026-12-17"
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "4925",
+    "label": "Telegram of 9 September 1896",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.964,
+    "cipher_words": 28,
+    "holes": 1,
+    "cipher_markup": "⟦⟧",
+    "summary": "Do not hand the records of the trial of Segundo Flores Treviño to the courts without an order of the Ministry.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3564 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "A complete Spanish order that joins the clear words on the form without a break. Numbers compared with the scan."
+    }
+   }
+  ]
+ }
+}
