@@ -49,7 +49,7 @@ Protocol, choice of the pages kept out, copies, key and programs were hashed bef
 
 Two agents copied the figures (1,018 of 1,025 groups agree), a third the clear text. The copyists of the figures had the clear text on the same image and were told to ignore it.
 
-**A second check, on the minute.** The figures of 11 January were decoded with the frozen key and the output hashed before the minute was opened. 182 of its 196 grade A values of three letters or more stand in the minute in the same order (0.929); best permuted key 0.137. The method was written down before the minute was opened; no bar was set.
+**A second check, on the minute.** The figures of 11 January were decoded with the frozen key and the output hashed before the minute was opened. 182 of its 196 grade A values of three letters or more stand in the minute in the same order (0.929); best permuted key 0.137. The method was written down before the minute was opened; no bar was set. To run it again: `K1-clair.txt` (the minutes) and `N1-nombres.txt` (first copy of the figures), missing from the first version, are now in `verification/copies/`, with the hashes given in `GEL.txt`. The programs also need the tested key as `verification/cle.tsv`: `grep -v '^#' key.tsv > verification/cle.tsv`, then `python3 verification/outils/compare_minute.py`, which gives 182 of 196 again.
 
 ## The two despatches without clear text between the lines
 
@@ -73,5 +73,5 @@ Searched later the same day:
 ## Limits
 
 - The interlined pages used for the key were copied once. On image 154 left the last signs of a few lines are lost in the binding.
-- `GEL.txt` names files under their working names: `cle.tsv` is `key.tsv` without the header lines; the list of alignments (`alignements.tsv`) is not included, `verification/outils/cle.py` writes it again.
+- `GEL.txt` names files under their working names: `cle.tsv` is `key.tsv` without the comment lines (same groups, grades and values; its column names were in French and some lines ended with a tab, so the hash differs); the list of alignments (`alignements.tsv`) is not included, `verification/outils/cle.py` writes it again.
 - All copyists are Claude agents. Protocol and programs are in French.

@@ -40,7 +40,14 @@ This folder said that no period clear had been found for the five passages. That
 
 **The readings against the letters, word for word (24 December 2026).** Rule hashed before the clear texts were opened. Of 416 words given without a mark, 20 are wrong (4.8 %, 95 % interval 3.1-7.3); of 39 marked `[?]`, 6 (15.4 %, 7.2-29.7). By letter, unmarked: N° 43 1 of 36, N° 45 7 of 221, N° 65 12 of 159. Main causes: values of the key (12 of the 20), then places where the cipher itself departs from the clear (6); for the marked words, words forced by the context (4 of 6). Three letters of one folder, clear and comparison by AI agents, nobody repeated it: not a general error rate. Table, list and limits: `comparison_2026-12-24/`.
 
-Two groups were miscopied, as the images show: N° 45, view 122 left, end of line 2, 837 and not 83 (« zèle »); N° 65, view 332 right, line 2, 591 and not 691 (« vend »). The transcription files are not corrected.
+Two groups were miscopied, as the images show: N° 45, view 122 left, end of line 2, 837 and not 83 (« zèle »); N° 65, view 332 right, line 2, 591 and not 691 (« vend »). Both were looked at again on 24 December 2026 and corrected in `transcription_n45.txt` and `transcription_n65.txt`; the two decryption files were made again with `decode_key.py`:
+
+| piece | place | before | now | value | on the image |
+|---|---|---|---|---|---|
+| N° 45 | view 122 left, line 2, last group | 83 (*avoit*) | 837 | *ze* | 83 is plain; of the third figure only the long tail shows, at the fold: a 7, by its shape and by the clear « zèle » |
+| N° 65 | view 332 right, line 2, 7th group | 691 (no value) | 591 | *vent* | plain, same shape as the 591 of the next line |
+
+Count: N° 45 still 338 of 370 groups with a sure value (0.9135); N° 65 235 of 265 (0.8868), before 234 (0.8830). The tests, readings, translations and word counts above and below were made on the old copies and are unchanged; so are the frozen files in `validation/src/`. The clear letters were known when the two groups were corrected, so this is no new test. With the corrected files the script of 23 December gives 0.942 for N° 65 (coverage 0.864) and 0.944 for N° 45 (0.892). The look at the images was by an AI agent, not a person.
 
 The 21 new values stay untested: we have no other ciphered dispatch of Bonnac with a clear text, apart from those the table was built on. Codes 374, 375 and 564 also stand in N° 42 or 1 December, where the words fit the sense.
 
@@ -389,7 +396,7 @@ means the AI transcribers' look at the scans (two passes, magnification as state
 - `key.tsv`: table v2 (code, value, status, occurrences, evidence, origin, note). `decode_key.py key.tsv
   transcription_X.txt` gives `decryption_X.txt` without its header line.
 - `transcription_<piece>.txt`, `decryption_<piece>.txt` for n59, n60, n61, n61_annex, n62, n63, n43, n43_copy2, n45,
-  n42, dec01, n65. The remarks of the transcribers are translated; the groups are those of the frozen files.
+  n42, dec01, n65. The remarks of the transcribers are translated; the groups are those of the frozen files, but for the two corrected on 24 December 2026 (837 in n45, 591 in n65).
 - `cleartext_<piece>.txt` for n43, n45, n59, n60, n61, n61_annex, n62, n63, n65: the period clear texts as transcribed (spelling of
   the copy, line for line).
 - `comparison_2026-12-24/`: the readings of N° 43, 45 and 65 against the clear letters, word for word.
