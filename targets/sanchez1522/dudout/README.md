@@ -1,6 +1,6 @@
 # sanchez1522 — dudout/ (Brice Dudout, 12 Nov 2026)
 
-Status: read in part, fourteen letters: the five below, and since 24 Dec 2026 R9608, R9603, R9604, R9609, R9611, R9612, R9618, R9620, R9623 (sections 10 to 12). By the README rule (sure words only; the contributor's sure + probable in brackets):
+Status: read in part, fifteen letters: the five below, and since 24 Dec 2026 R9608, R9603, R9604, R9609, R9611, R9612, R9618, R9620, R9623, R9630 (sections 10 to 13). By the README rule (sure words only; the contributor's sure + probable in brackets):
 R9607 (14 May 1522) 72.1 % (79.9 % after the frozen re-check); R9610 (2 June) 60.8 % (82.2 % after the second pass);
 R9614 (18 June, a second copy of R9613) 62.9 % (84.4 %, after the sign plates of 25 Nov 2026, `PROPOSAL-2511.md`; was 62.4 % (77.3 %)); R9640 (22 Oct) 58.4 % (73.1 %, after the independent second reading of ff. 139r-139v by Fable, 3 Dec 2026; was 71.5 %); R9647 (7 Nov) 60.9 % (75.6 %).
 Key unchanged throughout: the lot-3 measure of four proposed code values FAILED, so none is added. The figures in
@@ -117,6 +117,8 @@ The table by sign form, fixed on R9608, holds on all four (89.6 %): still a prop
 Letters of 11 June - 8 August 1522, two of them to the Grand Chancellor: 63.8, 68.4, 67.0 and 63.7 % of cipher words sure, read in part.
 R9623 repeats a cipher paragraph in clear: the two agree, and show `paf` = manda-.
 
+## 13. R9630, R9628 — same file names; `LOT3-2412_notes.md` (24 Dec 2026)
+R9630 (27 August 1522, to the Grand Chancellor): 63.4 % of cipher words sure, read in part. R9628 (15 August, a leaf with holes): 59.9 %, deciphered, not read.
+
 ## Not done
-R9628, R9630 are triaged, not read;
-so are the ten lot-1 records other than R9607. No new key value is applied. A second pass on the image for the † words of R9647, of R9640 ff. 140r-141r (and of R9614's other † classes) is not done; R9640 ff. 139r-139v have an independent second reading by Fable (Anthropic API, 3 Dec 2026, `R9640_signs_pass2_fable.txt`): 19 † words became probable, 15 † words where both passes see the same shape (z/d, xo/x, 3/c) are left as they were.
+The ten lot-1 records other than R9607 are triaged, not read. No new key value is applied. A second pass on the image for the † words of R9647, of R9640 ff. 140r-141r (and of R9614's other † classes) is not done; R9640 ff. 139r-139v have an independent second reading by Fable (Anthropic API, 3 Dec 2026, `R9640_signs_pass2_fable.txt`): 19 † words became probable, 15 † words where both passes see the same shape (z/d, xo/x, 3/c) are left as they were.

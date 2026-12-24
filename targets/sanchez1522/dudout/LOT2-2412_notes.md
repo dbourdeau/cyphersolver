@@ -38,7 +38,7 @@ Two forms the earlier list lacked, both in Tomokiyo's drawing:
 - **x with a loop to the right** (`xl`): m, in 13 places. The repository has it as `xm` = m.
 - **the same, crossed by a stroke** (`xc`): x, in 15 places (*dexar, dixo, dixe, Xativa, debaxo, quexa*), all of which want x. The repository has no label for it. One copyist took both forms for the figure-eight, which may explain some doubtful `OO` in other transcriptions.
 
-One-by-one exchanges on the four letters together (4,507 tokens): 14 of the 16 values are supported, among them figure-eight = g (+0.004, 29 places) and plain q = t (+0.010, 29 places). Two come out against: isolated looped g = q (`gq`, 9 places, -0.0005), and crossed x = x (-0.016). The second says little: the comparison text is a modern-spelling *Don Quijote*, where *dixo* and *dexar* are written with j, so x is almost absent from it. Over the five letters read before (`LOT-2412_notes.md`) and these, no value of the form table is contradicted twice.
+One-by-one exchanges on the four letters together (4,507 tokens): 14 of the 16 values are supported, among them figure-eight = g (+0.004, 29 places) and plain q = t (+0.010, 29 places). Two come out against: isolated looped g = q (`gq`, 9 places, -0.0005), and crossed x = x (-0.016). The second says little: the comparison text is a modern-spelling *Don Quijote*, where *dixo* and *dexar* are written with j, so x is almost absent from it. Over the five letters read before (`LOT-2412_notes.md`) and these, no value of the form table is contradicted twice (for `gq` see also `LOT3-2412_notes.md`).
 
 ## Code values met again (not applied)
 Those proposed in `LOT-2412_notes.md`; all new places agree.
