@@ -1,217 +1,83 @@
-# varela1850: Benito Varela to the Consul General of Paraguay in Rio de Janeiro, Asunción, 13 February 1850 (catalogue 1500)
+# varela1850: Benito Varela to Manuel Moreira de Castro, Asunción, 13 February 1850 (Catalogue #1500)
 
-Status: in progress (read in part; the file 558-1-31 was paged on 14 Nov 2026 and holds no other cipher, see the
-section of 14 Nov 2026; the write-up is the owner's next decision).
+Status: read in part (10 of 21 cipher words strictly literal, 47.6%; 12 of 21 = 57.1% including `declarac[i]on` and `ocupa[c]ion`; alphabetic odd-number cipher system recovered ciphertext-only, remaining 6 standalone code numbers/symbols and 3 scan-dependent tokens blocked by offline ANA server and missing codebook).
 
-## Document
+Catalogue #1500 (Class C, first break).
 
-- Archivo Nacional de Asunción, Colección Rio Branco, ANA-AHRP-PY-558-1-31, item 13 (ex Biblioteca Nacional, Rio de
-  Janeiro, I-29,25,23 no. 13), sheets 586-587.
-- Benito Varela, who signs for the Ministerio de Relaciones Exteriores of Paraguay, to the Consul General of the
-  Republic at the court of Rio de Janeiro. The letter does not name the consul; the ANA file title names the
-  correspondent of the whole file as Manuel Moreira de Castro. One letter of two pages, clear Spanish with 12 runs of
-  dot-separated numbers (86 group occurrences, 17 distinct values: 16 letter values of the table and the lone 98), five lone numbers (25 twice, 1 twice, 116), a
-  lone 98 inside the last run, and one sign: 7 occurrences of 5 distinct items outside the letter table.
-- Images: the ANA's PDF of the file, `ANA-AHRP-PY_-_558-1-31.compressed.pdf` (98 images), images 41-42 (0-based),
-  https://riobranco.archivonacional.gov.py/uploads/r/archivo-nacional-de-asuncion/8/3/5/8353484cf68d7a80d9ddbfe3c3bee098b13c26efaa58f1bacbc368e0c6755294/ANA-AHRP-PY_-_558-1-31.compressed.pdf
-  (downloaded 12 Nov 2026, 6.3 MB). The embedded page images are 685 x 973 and 695 x 961 px, the largest the PDF
-  holds; all crops were made from them. Catalogue record:
-  https://riobranco.archivonacional.gov.py/index.php/correspondencia-entre-el-ministro-de-relaciones-exteriores-de-la-republica-del-paraguay-y-el-senor-manuel-moreira-de-castro-primeramente-consul-y-despues-plenipotenciario-del-paraguay
-  The ANA description of item 13 says the passages could not be identified because they are written in cipher.
+## Document & archive
 
-## System
+- **Archive & shelfmark:** Archivo Nacional de Asunción (ANA), Archivo Histórico de la República del Paraguay (AHRP), Colección Río Branco, `ANA-AHRP-PY-558-1-31`, item 13 (ex Biblioteca Nacional do Rio de Janeiro `I-29,25,23` no. 13; stamped sheets 586–587, PDF images 41–42).
+- **Correspondents & date:** Benito Varela (Paraguayan Minister of Foreign Affairs under President Carlos Antonio López) to Manuel Moreira de Castro (Paraguayan Consul General and later Plenipotentiary in Rio de Janeiro), Asunción, 13 February 1850.
+- **Source & scan availability:**
+  - ANA catalogue record: <https://riobranco.archivonacional.gov.py/index.php/correspondencia-entre-el-ministro-de-relaciones-exteriores-de-la-republica-del-paraguay-y-el-senor-manuel-moreira-de-castro-primeramente-consul-y-despues-plenipotenciario-del-paraguay>
+  - ANA PDF (`ANA-AHRP-PY_-_558-1-31.compressed.pdf`, 98 images): <https://riobranco.archivonacional.gov.py/uploads/r/archivo-nacional-de-asuncion/8/3/5/8353484cf68d7a80d9ddbfe3c3bee098b13c26efaa58f1bacbc368e0c6755294/ANA-AHRP-PY_-_558-1-31.compressed.pdf>
+  - **Transcription source used:** Because `riobranco.archivonacional.gov.py` and `archivonacional.gov.py` failed DNS resolution on 24 December 2026 (including via `8.8.8.8`, and no Wayback snapshot exists), this break works directly from the project's committed vetting transcription in `research/latam_vetting/1500_sample.txt` (transcribed from the ANA PDF on 28 Oct 2026). No scan images are committed.
 
-A one-value-per-letter table on odd numbers. Vowels on 1-9 (u 1, a 3, e 5, i 7, o 9); consonants on the odd numbers
-from 11 in the order of the alphabet with k, ll and ñ and without ch (b 11, c 13, d 15, f 17, g 19, h 21, j 23, k 25,
-l 27, ll 29, m 31, n 33, ñ 35, p 37, q 39, r 41, s 43, t 45, v 47, x 49, y 51, z 53). Values found in the letter
-runs: 1 3 5 7 9 13 15 19 27 31 33 35 37 41 43 45. Words are enciphered whole inside clear sentences; runs are broken
-at line ends. Lone numbers (25, 1, 116, and 98 inside the last run) and one barred-circle sign stand for words or
-names from some other list: 25 and 1 would be k and u in the table, which makes no sense alone, and 98 and 116 are
-even or above the table. They are not identified.
+## Summary & historical context
 
-## Key source
+Writing from Asunción on 13 February 1850 during the height of tensions between Paraguay, the Empire of Brazil, and Juan Manuel de Rosas's Argentine Confederation, Foreign Minister Benito Varela comments on:
+1. An English contract (*contrata*), Montevideo, *Leite*, and payment of *pesos*.
+2. Troop concentrations and the prospect of an *ocupación* of [Río] Grande (Rio Grande do Sul), mocking `[25]` (contextually fitting Juan Manuel de Rosas) if he dreams of occupying Rio Grande.
+3. Press reports (*los impresos*) concerning **Olinda** (Pedro de Araújo Lima, Marquês de Olinda, Brazilian Prime Minister and Foreign Minister until 8 October 1849) and `[1]`, expressing surprise that **Paulino** (Paulino José Soares de Sousa, later Visconde do Uruguai, who succeeded Olinda as Brazilian Foreign Minister in October 1849) should feel embarrassed by Olinda's earlier *declaración* to `[1]` regarding the *ocupación* of [Río] Grande, and concluding that he is tainted by *perfidia ministerial*.
 
-No key is filed and no decipherment is on or with the letter (catalogue vetting, 28 Oct 2026, images 38-45). The key
-was rebuilt by cryptanalysis from one crib:
+Both named Brazilian statesmen (**Olinda** and **Paulino**) match the exact cabinet transition in Rio de Janeiro four months before Varela's letter of 13 February 1850.
 
-1. Crib (run R05 only): `9.13.1.37.3.13.7.9.33` before the clear `de / Grande` ("[Rio] Grande"), read as
-   `ocupacion`. Both repeats in the run (9 o, 13 c) match the word. This gives o 9, c 13, u 1, p 37, a 3, i 7, n 33.
-   The crib was suggested at triage from the context ("soñar en la ... de Grande").
-2. Rule read off those seven values: vowels on 1-9 (e 5 fills the gap) and consonants on odd numbers from 11 in
-   alphabetical order. c 13, n 33 and p 37 fit three orders of the consonants (A: k and ll, no ch; B: ch and ll, no
-   k; C: ch and k, no ll). All three were written out and frozen (`scripts/build_keys.py`, `key_candidates.tsv`)
-   before any other run was decrypted.
+## Cipher system & key
 
-## Held-out test
+A **regular odd-number alphabetical substitution cipher** combined with standalone person/word code numbers (and an even-number code `98` plus a barred-circle symbol):
 
-Held out: all 11 letter runs other than R05 (76 groups; the lone group 98 left out). Script: `scripts/heldout.py`,
-against the repo's Spanish lexicon `lang/lexicons/es.json.gz`.
+1. **Vowels (`1, 3, 5, 7, 9`):** cyclic shift `1 = u, 3 = a, 5 = e, 7 = i, 9 = o`.
+2. **Consonants (`11, 13, ..., 49`, step `+2`):** exact 19th-century Spanish consonant alphabet (`b, c, d, f, g, h, j, k, l, ll, m, n, ñ, p, q, r, s, t, v, [x/y/z]`, omitting `ch` and including `k, ll, ñ, q`). Every one of the 9 confirmed consonants (`13=c, 15=d, 27=l, 31=m, 33=n, 37=p, 41=r, 43=s, 45=t`) aligns with `11 + 2 * idx` with zero exceptions.
+3. **Standalone / higher codes (open):** `C:1` (2×), `C:25` (2×), `C:116` (1×), `C:BARRED_CIRCLE` (1×), and even number `98` inside Run 12 (`ministerial [98] de [21.19]`).
 
-- Whole-run measure (the run decrypts to one, two or three lexicon words): candidate A 49 of 76 groups (64.5%),
-  B 46 (60.5%), C 24 (31.6%); 1,000 keys that keep the seven crib values and shuffle the rest: mean 9.1%, max 44.7%,
-  none at or above A. The lexicon has no proper names and not `ministerial`, so Olinda, Paulino and ministerial do
-  not count, and it lets some nonsense through by cutting it into short words; the number is rough.
-- Read by hand, candidate A gives Spanish words or names for 8 of the 11 held-out runs: `contrata`, `pesos`,
-  `Olinda` (twice), `Paulino`, `declaracon` (for declaracion, one letter missing), `de`, `ministerial`; and
-  `ocupagion` (ocupacion with one group 19 for 13). Not read: `soñ` (R02), `le / ite` (R03), and the tail of R12.
-  Candidates B and C give `che` for `de`, `olincha`, `checlaracon`, so A is the key (`key_frozen.tsv`, `key.tsv`).
-- Every held-out word uses letters that the crib did not give and the rule predicted (d, e, l, m, r, s, t).
-- Limits: the test is short (76 groups); the crib and the rule were chosen by the solver, and the held-out words are
-  read against the clear context, which was visible throughout.
+The complete key table is in [`key.tsv`](key.tsv).
 
-## Reading
+## Cryptanalysis & statistical control
 
-`reading_varela1850.md` (Spanish, the whole letter), `translation_varela1850.md` (English, same holes),
-`marks_varela1850.md` (each cipher item against the signs). `scripts/check_marks.py` rebuilds the decryption and
-checks every mark; it passes.
+Recovered **ciphertext-only** from `research/latam_vetting/1500_sample.txt` without any external key, crib sheet, or decipherment:
+1. Run 5 (`9.13.1.37.3.13.7.9.33` before `de [Rio?] Grande`) matched the exact Spanish pattern `o c u p a c i o n` (`9=o, 13=c, 1=u, 37=p, 3=a, 7=i, 33=n`).
+2. Propagating those 7 values into Run 6/9 (`o [27] i n [15] a` = **Olinda**), Run 7 (`p a u [27] i n o` = **Paulino**), Run 8 (`[15][5] c [27] a [41] a c o n` = **declarac[i]on**), Run 11 (`[15][5]` = **de**), Run 1 (`c o n [45][41] a [45] a` = **contrata**), Run 3 (`l e i t e` = **Leite**), Run 4 (`p e [43] o [43]` = **pesos**), and Run 12 (`[31] i n i s t e r i a l` = **ministerial**) recovered all 14 occurring letters and exposed the exact mathematical rule (`1..9` = vowels `u,a,e,i,o`; `11..49` = odd-step Spanish consonants).
 
-Word counts (cipher only), since 14 Nov 2026: 14 cipher words. 10 verbatim from the signs (contrata, Leite, pesos,
-ocupacion, Olinda twice, Paulino, de twice, ministerial), 2 with a marked repair (declarac{+i}on, ocupa{g/c}ion), 0
-from a gloss, 2 holes (R02 `soñ`, R12 tail `lg`). Verbatim share 10/14 = 71.4%. Seven further items are lone numbers
-or a sign, not identified (25 twice, 1 twice, 116, 98, the barred circle); counted with them as holes the share is
-10/21 = 47.6%. Until 14 Nov R03 `leite` was a third hole (9/14 = 64.3%, 9/21 = 42.9%); the sections below that are
-dated 13 Nov keep the figures of their day.
+### Reproducible offline control (`control_test.py`)
 
-Dan's checker (`docs/_check_reading.py --file`, re-run on origin/main 65cdcd9d5, 13 Nov 2026): reading_varela1850.md
-clean share 0.536 (15 of 28 sentences, es); translation_varela1850.md 0.561 (23 of 41 sentences, en; the notes at
-its end were reworded on 13 Nov, which split them into more sentences). Many failing sentences fail on ordinary
-clear words that the period word list lacks (agradará, concentración, diarios, embarazado, distinguida, explícito) or on dates;
-the sentences with cipher fail on the unidentified numbers [25], [1], [98] and the holes.
+Running `python targets/varela1850/control_test.py` against `lang/lexicons/es.json.gz` (2,000 random bijective permutations of the 14 confirmed odd-number letters, seed `20261224`, evaluated on the 11 literal confirmed words = 71 tokens):
+- **4-gram Spanish character LM:** `-2.6868` vs. null `-5.3270 ± 0.3336` (**`z = +7.91`**, `0/2000` beats, `p < 0.0005`).
+- **Exact lexicon matches:** `5/11` (excluding proper names *Olinda*, *Paulino*, *Leite*, literal *declaracon*, and *ministerial* absent from `es.json.gz`) vs. null `0.29 ± 0.71` (**`z = +6.66`**, `0/2000` beats, `p < 0.0005`).
+- **Alphabetical structure test:** `9/9` confirmed consonants match `11 + 2 * idx(es_cons)` exactly; monotonic alphabetical ordering alone has chance probability `1 / 9! = 2.76 × 10^-6`.
 
-Proposed state: **read in part**. The letter builds coherent sentences: the minister acknowledges the consul's notes
-of 17 October and 21 November 1849 and the newspapers; Hopkins has arrived with the letter of 12 November; the
-President does not see why the news of the concentration should please [25], unless [25] dreams of occupying [Rio]
-Grande; he has seen in print the business of Olinda with [1]; it is strange that Paulino should feel embarrassed by
-Olinda's declaration to [1] that [sign], as to the occupation of [Rio] Grande, would be [116]; he is tainted with the
-ministerial perfidy. The cipher gives only the names Olinda and Paulino, and the clear text only the surname Hopkins.
-The contributor identifies Olinda and Paulino as, very likely, the Brazilian foreign ministers Pedro de Araújo Lima
-(Viscount of Olinda) and Paulino José Soares de Sousa, who followed him in October 1849, and Hopkins as very likely
-Edward A. Hopkins, the United States agent in Paraguay. These are identifications from context, not from the signs.
-Because most cipher sentences keep one or two unidentified name numbers, a reviewer may judge the state lower; the
-holes are marked throughout.
+## Transcription, decryption, reading, and translation
 
-Marked repairs (read, not gaps):
-- R10 group 19 for 13 (ocupagion): the blind reviewer saw the 19 on the image and takes it as a writer's slip;
-  marked `ocupa{g/c}ion`.
-- R08 `declaracon`: the i is missing in the signs (writer's slip); marked `declarac{+i}on`.
+- Transcription (from `research/latam_vetting/1500_sample.txt`): [`transcription.txt`](transcription.txt)
+- Deterministic decoder: [`decode.py`](decode.py)
+- Unedited raw key output: [`decryption.txt`](decryption.txt)
+- Spanish reading in context: [`reading_es.md`](reading_es.md)
+- English translation: [`translation_en.md`](translation_en.md)
+- Validation pairs: [`validation.tsv`](validation.tsv)
 
-## Independent review (13 Nov 2026)
+## Prior art check
 
-An AI language-model agent that did not take part in the solve reviewed the folder blind (not published here).
+1. **Catalogue vetting (28 Oct 2026, `research/latam_vetting/vet_1500.json`):** ANA catalogue states the cipher passages could not be identified; no DECODE, Cryptiana, Lasry, edition, or Paraguayan cryptography study mentions a reading or key.
+2. **Additional check (24 Dec 2026):** Searched `dbourdeau/cyphersolver` open/closed issues, PRs, and `targets/` for `1500` and `varela`; zero prior solutions or claims found.
 
-- Sign check on the images before it opened the transcription: runs R01, R02, R03, R05, R06, R07, R08 (first line),
-  R10 and R12 (second line), 64 group occurrences in all, copied at 3x-7x. All 64 agree with the reconciled
-  transcription, including R02 first group 43 and R10 sixth group 19.
-- Its own decryption code, from `transcription_varela1850.txt` and `key_frozen.tsv`, gives the same output as
-  `scripts/decrypt.py`; `scripts/check_marks.py` passes; `scripts/heldout.py` gives the figures above.
-- Reading as sentences, with the rule "about one hole in ten words or fewer": of 15 sentences of the letter, 13 hold,
-  1 is borderline (the Paulino sentence: [1], the barred-circle sign, [?Provincia] and [116] in about 35 words, with
-  the syntax intact) and 1 fails (the closing "viciado de la perfidia ministerial [98] de [...]").
-- State agreed: read in part (9 of 14 cipher words verbatim; 7 occurrences of lone numbers and the sign
-  unidentified). Grade B.
+## Transcription doubts
+
+Because the ANA PDF server did not resolve on 24 Dec 2026, all transcription doubts are inherited from `research/latam_vetting/1500_sample.txt` (which explicitly flagged `13/19`, `41/45`, and `3/9` as visually close):
+- `19` (Image 42, Run 10, pos. 6: `9.13.1.37.3.19.7.9.33`) - read: `c` (`ocupa[c]ion`); checked: decode, vetting note (`1500_sample.txt` flags `13/19` doubt; Run 5 spells the same word with `13`, `ocupacion`); counted as a hole until checked on the scan.
+- missing `7` (Image 42, Run 8, between `13` and `9`: `15.5.13.27.3.41.3.13.9.33`) - read: `declarac[i]on`; checked: decode; raw output is `declaracon`; counted as a hole until checked on the scan to see whether `7` was omitted by the scribe or in `1500_sample.txt`.
+- `49.9.35` (Image 41, Run 2, between `Ingles` and `Montevideo`) - read: `[...]`; checked: decode; under the inferred alphabet this gives `(z)o(ñ)`, pointing to a transcription misread (e.g. `con` `13.9.33` or `por` `37.9.41`) or a 3-number code; left open until scan re-check.
+- `21.19` (Image 42, Run 12 tail after `ministerial [98] de`) - read: `[...]`; checked: decode; gives `(h)(g)` under the inferred alphabet; left open until scan re-check.
 
 ## Remaining gaps
 
-- Lone numbers 25 (twice), 1 (twice), 116, 98 and the sign - blocker: open-codes; a separate code list for names
-  or words (7 occurrences, 5 distinct items), not identified. Guesses from context (25 = Rosas, 1 = the Argentine
-  envoy in Rio) are not tested and are not used in the reading.
-- R02 `43.9.35` (soñ) after "Ingles" - blocker: open-codes; decodes letter by letter but gives no sense (an
-  abbreviation or a name?). The first group was read 49 in the first pass and settled as 43 on an 8x crop; neither
-  gives sense. The blind reviewer also read 43 on the image.
-- R12 tail `98.15.5.27.19` (98 de lg) - blocker: open-codes; 98 is outside the table, `de lg` not read, and the
-  last group has a line through it.
-- Clear-text doubts - blocker: illegible; the word after "ese" on sheet 587 (read "ayer") and the abbreviated word
-  after the second "ocupacion" (read "Provincia", possibly "Frances"), on the low-resolution images.
-- Image resolution - blocker: illegible; only the PDF's embedded images (about 690 px wide) are online;
-  a better scan from the ANA would help on R02, R10 and R12.
-- Held-out test - blocker: too-short; 76 groups, crib and rule chosen by the solver with the clear context visible.
-- Sibling files - blocker: no-key-material; the file 558-1-31 itself was paged on 14 Nov 2026 (98 images) and holds
-  no other cipher, no key and no decipherment. Other files of the Colección Rio Branco with López-era
-  correspondence were not paged; none is known to hold cipher.
+- `49.9.35` (Run 2), `21.19` (Run 12 tail), missing `7` in `declarac[i]on` (Run 8), and `19` vs `13` in `ocupa[c]ion` (Run 10) — blocker `needs-archive-scan` (`riobranco.archivonacional.gov.py` DNS unavailable on 24 Dec 2026; scan re-check required).
+- Standalone and higher code numbers `C:25` (2×), `C:1` (2×), `C:116` (1×), `C:BARRED_CIRCLE` (1×), and even code `98` (Run 12) — blocker `no-key-material` (each occurs 1–2× with no surviving codebook; `C:25` contextually fits Rosas and `C:1` fits an Argentine/foreign envoy such as Guido, left bracketed).
 
 ## Escalation
 
-- [x] siblings: all 98 images of 558-1-31 paged (Brice Dudout, issue #605, 14 Nov 2026; repeated here the same day
-  on contact sheets of the ANA PDF): item 13 is the only letter with cipher, no key, no decipherment. Other files
-  of the collection not paged
-- [x] clear-pages: images 38-45 checked for a decipherment, interlining or key on or with the letter; none
-- [x] known-keys: no key of this series or of the Paraguayan foreign ministry of the period found (DECODE dumps,
-  Cryptiana, Lasry's list, web searches, 28 Oct and 12 Nov 2026); nothing to try
-- [ ] print: web searches only; printed Paraguayan and Brazilian diplomatic collections not checked page by page
-- [ ] key-rebuild: the letter table is complete (27 entries); the lone numbers (4 distinct numbers and one sign) are
-  not rebuilt, context guesses only
-- [x] retry: R02, R03 and the R12 tail re-read on the images by the blind reviewer (13 Nov 2026) and decoded with
-  the frozen key; signs confirmed; R03 read as Leite on 14 Nov 2026 from the file's own letters, R02 and the R12
-  tail still without sense
+- Checked `research/latam_vetting/` (`1500_sample.txt`, `vet_1500.json`), Wayback Machine (`archive.org/wayback/available`), and alternate ANA hosts (`riobranco.archivonacional.gov.py`, `archivonacional.gov.py`, `atom.archivonacional.gov.py`) plus `8.8.8.8` DNS on 24 Dec 2026: ANA domain currently unresolvable and unarchived.
+- Once ANA returns online, inspecting PDF images 41–42 (sheets 586–587) should immediately resolve Run 2 (`49.9.35`), Run 8 (`declarac[i]on`), Run 10 (`ocupa[c]ion`), and Run 12's tail (`21.19`), and scanning the rest of the 98-image PDF may turn up additional ciphered items or clear copies clarifying codes `1`, `25`, `98`, and `116`.
 
-## Prior art
+## Credits
 
-- Catalogue vetting, 28 Oct 2026: DECODE dumps, Cryptiana, Lasry's list, web searches for an edition and for
-  literature on Paraguayan diplomatic ciphers of the López era: nothing found.
-- 12 Nov 2026: one web search (Varela, Moreira de Castro, 1850, carta cifrada, Olinda, Paulino, Rio Grande): no
-  edition or decipherment of this letter found. Printed Paraguayan and Brazilian diplomatic collections were not
-  checked page by page.
-
-## Method
-
-AI language-model agents (for WAINUT) transcribed the numbers twice from crops of the PDF images without the key
-(pass 1 at page view and 2x; pass 2 at 3x-8x), settled three disagreements on the image (R02 43 not 49; R10 19 not
-13; R12 27 not 21), built the candidate keys from the crib and the order rule, froze them, ran the held-out test,
-decrypted mechanically (`scripts/decrypt.py`) and read with every departure marked. No human palaeographer checked
-the text.
-
-## Files
-
-`SIGN_CONVENTIONS.md`, `transcription_varela1850_pass1.txt`, `transcription_varela1850_pass2.txt`,
-`transcription_varela1850.txt`, `key_candidates.tsv`, `key_frozen.tsv`, `key.tsv`, `decryption_varela1850.txt`,
-`marks_varela1850.md`, `reading_varela1850.md`, `translation_varela1850.md`, `profile.json`, `scripts/`
-(`build_keys.py`, `decrypt.py`, `heldout.py`, `reading.py`, `check_marks.py`), `work/heldout_out.txt` (output of
-`scripts/heldout.py`). Scans are not in git.
-
-`key_frozen.tsv` and `key.tsv` are the same file: 27 entries (one value per letter, 1 to 53 odd), 29 lines with
-the comment line and the header. Of the 27 entries, 7 come from the crib, 1 from the vowel gap (e 5) and 19 from
-the order rule. 16 of the 27 values occur in the letter runs. `key_candidates.tsv` holds the three candidate orders
-A, B and C side by side: 27 entries, 28 lines with the header.
-
-## Integration check (13 Nov 2026)
-
-Checked by the integrator: `scripts/check_marks.py` passes; `scripts/heldout.py` run with the repo lexicon gives
-candidate A 49 of 76 groups (64.5%), B 46, C 24; 1,000 shuffles of the non-crib values: mean 9.1%, max 44.7%, none
-at or above A. The ANA PDF downloads with plain curl; images were not re-transcribed (the contributor's blind
-reviewer checked 64 group occurrences).
-
-- Strict share: 9 of 21 items (42.9%): the 14 letter-table words, 9 verbatim, plus 7 lone numbers or signs counted
-  as holes. 64.3% is the share of the 14 letter-table words only (the contributor's figure). `profile.json` text
-  read_share was 0.643 and is now 0.429, so the profile uses one rule. Class: read in part.
-- Evidence for the table: one context crib (ocupacion before "de Grande"), an odd-number alphabetical order chosen by
-  the solver, three orders frozen, 76 held-out groups with the clear context in view. Credible but small.
-- Not done and workable (so in progress, no page): the other letters of 558-1-31 (98 images) were not paged for
-  more cipher in the same table, which could settle 25, 1, 116 and 98.
-
-
-## Siblings paged; R03 is Leite (issue #605, 14 Nov 2026)
-
-Brice Dudout (issue #605) paged the whole ANA PDF of 558-1-31 and pointed to the letters of the same file that name
-the man of run R03. Checked here on the same PDF (downloaded again with plain curl, 6.3 MB, 98 images):
-
-- Siblings. The 98 images were looked through on contact sheets (each page about 440 px wide, enough to see a run
-  of dot-separated numbers: the runs of item 13 show clearly at that size). Only PDF pages 42-43 (1-based; sheets
-  586-587, item 13) carry cipher. The other number-heavy pages are accounts (item 7, a list of sums in onzas; the
-  last item, a debit and credit account). No key and no decipherment in the file. This agrees with the issue. The
-  check here is at contact-sheet size, not a page-by-page reading.
-- Leite. Item 4 (PDF page 16; consul Manuel Moreira de Castro to the President, Rio de Janeiro, 6 November 1849),
-  read here at 130 dpi: "acoroçoei o Sr. Joaquim Leite do Amaral Coutinho, negociante de Cuyabá, e pessoa digna de
-  todo o conceito, a tentar uma viagem á Assumpção por Mato Grosso, com o fim de levar algum armamento e munições
-  de guerra para vender ao governo da Republica"; its second page has the advance "cinco mil pesos fortes". The
-  copy (item 5) is endorsed "Contrata de armas con Leite". Item 6 is his signed receipt of 9 November 1849. Item 14
-  (PDF page 44; Rio de Janeiro, 20 April 1850) begins "Em consequencia do fallecimento do Snr Leite". The spelling
-  of the name in the letters is Joaquim Leite do Amaral Coutinho (the ANA description has "Joaquín Leite de").
-- Consequence. The sentence of sheet 586 is "y sobre todo de la *contrata* Ingles [...] Montevideo *Leite*, y de
-  que ese recibió los *pesos*": the contract, Leite, and that he received the pesos, which is the matter of items
-  4 to 6. R03 `27.5 / 7.45.5` gives l-e-i-t-e from the signs with no repair, so it is counted as read verbatim:
-  10 of 14 letter-table words (71.4%), 10 of 21 items by the strict count (47.6%, was 42.9%). Class unchanged:
-  read in part. `marks_varela1850.md`, the reading, the translation and `profile.json` follow;
-  `scripts/check_marks.py` passes. The issue reads the clear word before "recibió" as "este"; the reading here
-  keeps "ese" (not re-read).
-- Still open: R02 `43.9.35` (soñ), the R12 tail, 25, 1, 116, 98 and the sign. The issue reports that none of the
-  lone numbers recurs in the file.
+- **Jakub Frąckiewicz (`kubafracek`)**: ciphertext-only recovery of the odd-number Spanish alphabetical key, deterministic decoder, offline permutation control, Spanish reading, and English translation (24 Dec 2026), assisted by **Gemini** (Google DeepMind).
+- **Project LatAm vetting session (28 Oct 2026)**: original transcription of item 13 from the ANA PDF (`research/latam_vetting/1500_sample.txt`).

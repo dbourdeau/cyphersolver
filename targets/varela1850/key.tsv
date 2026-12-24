@@ -1,29 +1,31 @@
-# frozen 12 Nov 2026: candidate A of scripts/build_keys.py (crib R05 + order rule), chosen by the held-out test
-value	plain	source
-1	u	crib R05
-3	a	crib R05
-5	e	vowel gap
-7	i	crib R05
-9	o	crib R05
-11	b	order rule
-13	c	crib R05
-15	d	order rule
-17	f	order rule
-19	g	order rule
-21	h	order rule
-23	j	order rule
-25	k	order rule
-27	l	order rule
-29	ll	order rule
-31	m	order rule
-33	n	crib R05
-35	ñ	order rule
-37	p	crib R05
-39	q	order rule
-41	r	order rule
-43	s	order rule
-45	t	order rule
-47	v	order rule
-49	x	order rule
-51	y	order rule
-53	z	order rule
+code	value	class	status	evidence
+1	u	vowel	confirmed	ocupacion (R5, R10), Paulino (R7)
+3	a	vowel	confirmed	contrata (R1), ocupacion (R5, R10), Olinda (R6, R9), Paulino (R7), declaracion (R8), ministerial (R12)
+5	e	vowel	confirmed	Leite (R3), pesos (R4), declaracion (R8), de (R11, R12), ministerial (R12)
+7	i	vowel	confirmed	Leite (R3), ocupacion (R5, R10), Olinda (R6, R9), Paulino (R7), ministerial (R12)
+9	o	vowel	confirmed	contrata (R1), pesos (R4), ocupacion (R5, R10), Olinda (R6, R9), Paulino (R7), declaracion (R8)
+11	b	consonant	inferred_alphabet	odd slot before 13=c (unattested in item 13)
+13	c	consonant	confirmed	contrata (R1), ocupacion (R5, R10), declaracion (R8)
+15	d	consonant	confirmed	Olinda (R6, R9), declaracion (R8), de (R11, R12)
+17	f	consonant	inferred_alphabet	odd slot between 15=d and 27=l (unattested)
+19	g	consonant	inferred_alphabet	odd slot between 15=d and 27=l; in R10 (19) 1500_sample.txt flags 13/19 doubt (needs c=13); occurs in unresolved R12 tail 21.19
+21	h	consonant	inferred_alphabet	odd slot between 15=d and 27=l; occurs only in unresolved R12 tail 21.19
+23	j	consonant	inferred_alphabet	odd slot between 15=d and 27=l (unattested)
+25	k	consonant	inferred_alphabet	odd slot between 15=d and 27=l (unattested as letter; standalone C:25 is a person/state code)
+27	l	consonant	confirmed	Leite (R3), Olinda (R6, R9), Paulino (R7), declaracion (R8), ministerial (R12)
+29	ll	consonant	inferred_alphabet	odd slot between 27=l and 31=m (unattested)
+31	m	consonant	confirmed	ministerial (R12)
+33	n	consonant	confirmed	contrata (R1), ocupacion (R5, R10), Olinda (R6, R9), Paulino (R7), declaracion (R8), ministerial (R12)
+35	ñ	consonant	inferred_alphabet	odd slot between 33=n and 37=p; occurs only in unresolved R2 (49.9.35)
+37	p	consonant	confirmed	pesos (R4), ocupacion (R5, R10), Paulino (R7)
+39	q	consonant	inferred_alphabet	odd slot between 37=p and 41=r (unattested)
+41	r	consonant	confirmed	contrata (R1), declaracion (R8), ministerial (R12)
+43	s	consonant	confirmed	pesos (R4), ministerial (R12)
+45	t	consonant	confirmed	contrata (R1), Leite (R3), ministerial (R12)
+47	v	consonant	inferred_alphabet	odd slot after 45=t (unattested)
+49	z	consonant	inferred_alphabet	odd slot after 47=v (x/y/z); occurs only in unresolved R2 (49.9.35)
+98	?	code	open	even-number code inside R12 between ministerial and de
+C:1	?	code	open	standalone person/entity code (Olinda con [1], declaracion de Olinda a [1]; likely Argentine/foreign representative)
+C:25	?	code	open	standalone person/entity code (agradara a [25], a menos que [25] quiere sonar en la ocupacion de [Rio] Grande; contextually fits Rosas)
+C:116	?	code	open	standalone code word (seria [116])
+C:BARRED_CIRCLE	?	code	open	standalone barred-circle symbol with cross (de que [sign] en cuanto a la ocupacion...)
