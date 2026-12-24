@@ -26,8 +26,8 @@
         "partial": false
       },
       "length": {
-        "tokens": 27,
-        "distinct": 21,
+        "tokens": 28,
+        "distinct": 22,
         "unit": "mixed",
         "measured": false,
         "file": "transcription.txt"
@@ -46,13 +46,13 @@
       "code",
       "nomenclator"
     ],
-    "summary": "Mixed three-layer system: (1) Spanish letters shifted to numbers 132-160, (2) reversed letter-for-letter substitution (ll=r, ch=e, y=c, ...), and (3) alphabetically ordered ~170-1950 code numbers, Spanish code words, and unit/inflection markers (arrobas, quintales, <n> centavos).",
+    "summary": "Mixed three-layer system: (1) Spanish letters shifted to numbers 132-160, (2) reversed letter-for-letter substitution (ll=r, ch=e, y=c, ...), and (3) alphabetically ordered 71-1975 code numbers, Spanish code words, and ending signs (arrobas, quintales, <n> centavos).",
     "symbol_kind": "digits and letters",
     "digit_groups": {
       "width": "variable",
       "separation": "dots"
     },
-    "distinct_symbols": 139,
+    "distinct_symbols": 251,
     "diacritics": {
       "used": false
     },
@@ -61,21 +61,21 @@
     },
     "nomenclator": {
       "present": true,
-      "entries": 90,
+      "entries": 188,
       "kinds": [
         "common words",
         "names",
         "places",
         "titles"
       ],
-      "unread_groups": 5
+      "unread_groups": 4
     },
     "nulls": {
       "present": false
     },
     "key_order": "partly alphabetical",
     "word_division": "partial",
-    "notes": "Number-for-letter layer runs 132-160 with c=132, ch=133, a=134, b=135, f-z=136-158, d=159, e=160. Confirmed word-code numbers follow Spanish initial-letter order with zero cross-letter inversions (z=5.92, p=0.00010 vs 10,000 permutations); short function words cluster at the tail of letter blocks D, E, and H."
+    "notes": "Number-for-letter layer runs 132-160 with c=132, ch=133, a=134, b=135, f-z=136-158, d=159, e=160. The 22 code numbers confirmed by two or more telegrams follow Spanish initial-letter order without exception (concordance 0.9783, z=6.24, p=0.00010 vs 10,000 permutations); of all 74, three probable ones break it (131, 380, 932). Short words stand at the end of letter blocks. Code words nearly always share the initial letter of their meaning (111 of 113)."
   },
   "conditions": {
     "prior_solution": {
@@ -97,11 +97,12 @@
       "docs/_validate.py"
     ],
     "models": [
-      "Gemini (Antigravity agent)"
+      "Gemini (Antigravity agent)",
+      "Claude (Anthropic) through Claude Code"
     ],
-    "sessions": 1,
+    "sessions": 2,
     "first_date": "2026-12-23",
-    "last_date": "2026-12-23"
+    "last_date": "2026-12-24"
   },
   "solution": [
     {
@@ -168,13 +169,41 @@
       ],
       "what": "Applied key.tsv deterministically to p. 21 via decode.py: decoded 20/27 cipher tokens (74.1%; 22/27 incl. tentative '15 centavos') and 6/11 cipher words (que, remitió, Coronel, los, Distritos, recorrió). Identified p. 20 (9 Feb 1879, Col. J. Garibay) as immediate context for open code 801 (between 779=Gobernador and 822=hoy).",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "verification",
+      "technique": [
+        "plaintext matching",
+        "manual reconstruction"
+      ],
+      "what": "After the maintainer's review of the pull request: checked `de hacer` (= deshacer, de), 1568 (p. 121, before 1368) and 1807 (p. 127, before 1907) on the scan, then compared all 24 telegram and slip pairs again (Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek)). Key 139 to 251 entries; further misread numbers and wrong values corrected; 1706, 1941, aldama and 801 occur in no other telegram of the folder.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Alphabetical order test on the corrected key without exclusions, 10,000 shuffles: 22 confirmed numbers 0.9783 vs mean 0.4997 (SD 0.0767, max 0.7783), z=6.24, p=0.00010; all 74 numbers 0.9473 vs 0.5003 (SD 0.0400, max 0.6433), z=11.17, p=0.00010. Between initial letters only 131=Gefe, 380=para and 932=de break the order, all from one slip.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "reading",
+      "technique": [
+        "manual reconstruction"
+      ],
+      "what": "Corrected key applied to p. 21 by decode.py: 23 of 28 cipher tokens confirmed (24 with 1568, which rests on one slip) and 8 of 12 cipher words (recibió, que, remitió, Coronel, de, los, Distritos, recorrió). These figures replace those of 2026-12-23.",
+      "result": "partial"
     }
   ],
   "outcome": {
     "class": "not read",
     "key": "partial",
     "method": "key recovered based on adjacent plaintext",
-    "method_basis": "All three cipher layers (132-160 letters, reversed letters, alphabetical code numbers and Spanish code words) were reconstructed from ~20 companion Abraham Plata telegrams with contemporary decipherment slips in exp. XI/481.4/11959; five unattested codebook items on p. 21 remain open.",
+    "method_basis": "All three cipher layers (132-160 letters, reversed letters, alphabetical code numbers and Spanish code words) were reconstructed from 24 companion Abraham Plata telegrams with contemporary decipherment slips in exp. XI/481.4/11959; four unattested codebook items on p. 21 remain open.",
     "contribution": [
       "transcription",
       "key recovered"
@@ -185,13 +214,13 @@
       "historical consistency"
     ],
     "validation": {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "verdict": "too short",
       "file": "validation.tsv",
       "model": "es-modern",
-      "tokens": 27,
-      "types": 21,
-      "notes": "PDF p. 21 has 27 cipher tokens (20 firmly read), below docs/_validate.py MIN_TOKENS=40. Independent permutation control in decode.py confirms alphabetical ordering of the 23 confirmed codebook numbers (concordance 0.9444 vs null 0.5002, z=5.92, p=0.00010, zero cross-letter inversions)."
+      "tokens": 28,
+      "types": 22,
+      "notes": "PDF p. 21 has 28 cipher tokens (23 confirmed), below docs/_validate.py MIN_TOKENS=40. Independent permutation control in decode.py on the corrected key: concordance 0.9783 for the 22 confirmed code numbers (null 0.4997, z=6.24, p=0.00010) and 0.9473 for all 74 (null 0.5003, z=11.17, p=0.00010)."
     },
     "provenance": "contributed",
     "credits": [
@@ -212,38 +241,50 @@
         "role": "solution",
         "note": "Jakub Frąckiewicz with AI assistance (Gemini, Antigravity): transcription of p. 21, three-layer key recovery from companion slips, decoder, statistical controls, and partial reading. No human check yet.",
         "date": "2026-12-23"
+      },
+      {
+        "who": "bourdeau",
+        "role": "verification",
+        "note": "Repository review of the pull request (AI-assisted): de hacer = deshacer, 1568, 1807, and several values missing from the key.",
+        "date": "2026-12-24"
+      },
+      {
+        "who": "kubafracek",
+        "role": "verification",
+        "note": "Revision made with Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek): all slip pairs compared again, key, decoder and texts corrected. No palaeographer has checked the scans.",
+        "date": "2026-12-24"
       }
     ],
-    "fraction_read": 0.741,
+    "fraction_read": 0.821,
     "fraction_read_unit": "tokens",
     "fraction_read_method": "measured",
-    "fraction_read_source": "targets/plata1879/decode.py on transcription.txt: 20 of 27 cipher tokens firmly decoded (22/27 = 0.815 including tentative '15 centavos' inflection marker); 6 of 11 cipher words firmly read (0.545).",
+    "fraction_read_source": "targets/plata1879/decode.py on transcription.txt: 23 of 28 cipher tokens have a value found in at least two telegrams (24/28 = 0.857 with 1568, one slip); 8 of 12 cipher words have a value (0.667), 7 of them confirmed.",
     "codes_open": {
-      "open": 5,
-      "total": 11,
-      "tokens_open": 5
+      "open": 4,
+      "total": 12,
+      "tokens_open": 4
     },
     "key_file": "key.tsv",
     "gaps": [
       {
-        "item": "1706, 1941, 1568 (line 1)",
+        "item": "1706 (line 1)",
         "blocker": "no-key-material",
-        "detail": "Unattested in any companion slip of exp. XI/481.4/11959; printed codebook absent."
+        "detail": "In no other telegram of exp. XI/481.4/11959. Next to 1705 = sin (p. 133); no slip gives a value."
       },
       {
-        "item": "15 centavos (line 1)",
-        "blocker": "open-codes",
-        "detail": "Follows 3rd-sg-preterite verbs on pp. 120 and 127, but p. 122 also supplies 'ayer' without a separate token."
+        "item": "1941 (line 1)",
+        "blocker": "no-key-material",
+        "detail": "In no other telegram of the folder. Between 1915 = violent- (p. 39) and 1975 = Zitácuaro (pp. 40, 57)."
       },
       {
         "item": "aldama (line 2)",
         "blocker": "no-key-material",
-        "detail": "Unattested code word (a- block)."
+        "detail": "Code word found in no other telegram; probably a word in a-."
       },
       {
         "item": "801 (line 3)",
         "blocker": "no-key-material",
-        "detail": "Unattested code number in G-H block between 779 (Gobernador) and 822 (hoy); context points to Col. J. Garibay (p. 20) but no slip confirms it."
+        "detail": "Between 779 (Gobernador) and 822 (hoy), probably a name; context points to Col. J. Garibay (p. 20) but no slip confirms it."
       }
     ],
     "texts": [
@@ -256,10 +297,10 @@
         "translation": "translation_en.md",
         "language": "es",
         "state": "decoded, not read",
-        "read_share": 0.545,
-        "cipher_words": 11,
-        "holes": 5,
-        "summary": "Abraham Plata asks the Secretary of War about an item sent by Colonel [801] concerning the districts he toured (probable reference to Col. J. Garibay's 9 Feb 1879 report on PDF p. 20). Six of eleven cipher words read firmly; five codebook entries remain open."
+        "read_share": 0.667,
+        "cipher_words": 12,
+        "holes": 4,
+        "summary": "Abraham Plata asks the Secretary of War about the receipt of something sent by Colonel [801] from the districts he toured. Eight of twelve cipher words have a value from the slips; four codebook entries remain open."
       }
     ],
     "notes": "No images committed; scans linked to Memórica México. Single AI-assisted pass, no blind second reader."

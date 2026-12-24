@@ -21,111 +21,101 @@ DECRYPTION_PATH = HERE / "decryption.txt"
 TOKEN_RE = re.compile(r"\d+|[^\W\d_]+|[.,=;:()]+", re.UNICODE)
 
 
+# Written forms that stand for one key entry. `de hacer` on p. 21 is the code word `deshacer` (= de) written as two
+# words without the s. As clear Spanish "de hacer los Distritos" gives no sense, and the clerks also divide the word
+# elsewhere ("des-hacer" on pp. 64, 77, 95 and 131). The transcription keeps the written form.
+JOINED = {"de hacer": "deshacer"}
+
+CLEAR_WORDS = {"dignese", "u", "decirme", "que"}
+
+
 def load_key(path: pathlib.Path = KEY_PATH):
-    num_letter: dict[str, str] = {}
-    rev_letter: dict[str, str] = {}
-    code_word: dict[str, tuple[str, str]] = {}
-    code_num: dict[str, tuple[str, str]] = {}
+    """key.tsv as {layer: {cipher: (plain, confidence)}}."""
+    key: dict[str, dict[str, tuple[str, str]]] = {}
     with path.open(encoding="utf-8") as fh:
-        reader = csv.DictReader(fh, delimiter="\t")
-        for row in reader:
-            layer = row["layer"].strip()
-            c = row["cipher"].strip()
-            p = row["plain"].strip()
-            conf = row["confidence"].strip()
-            if layer == "num_letter":
-                num_letter[c] = p
-            elif layer == "rev_letter":
-                rev_letter[c] = p
-            elif layer == "code_word":
-                code_word[c.lower()] = (p, conf)
-            elif layer == "code_num":
-                code_num[c] = (p, conf)
-    return num_letter, rev_letter, code_word, code_num
+        for row in csv.DictReader(fh, delimiter="\t"):
+            key.setdefault(row["layer"], {})[row["cipher"].lower()] = (row["plain"], row["confidence"])
+    return key
 
 
-def decode_body(lines: list[str], num_letter, rev_letter, code_word, code_num):
-    """Apply key deterministically to the body lines of transcription.txt."""
-    out_lines = []
-    # Skip salutation (line 1) and signature (last line) from cipher-token counts
-    body_lines = []
-    for raw in lines:
-        s = raw.strip()
-        if not s or s.startswith("#"):
-            continue
-        body_lines.append(s)
+def show(plain: str, conf: str) -> str:
+    return "{" + plain + "}" if conf == "confirmed" else "[?" + plain + "]"
 
-    if len(body_lines) < 3:
+
+def decode_body(lines: list[str], key):
+    """Apply the key to the body of transcription.txt.
+
+    Returns the output lines and the units. A unit is (written, kind, shown, confidence, n_tokens, line);
+    `de hacer` is one token, a marker such as `15 centavos` counts as two (number and word).
+    """
+    body = [ln.strip() for ln in lines if ln.strip() and not ln.startswith("#")]
+    if len(body) < 3:
         raise ValueError("Unexpected transcription structure")
-
-    header = body_lines[0]
-    sig = body_lines[-1]
-    middle = body_lines[1:-1]
-
-    # Flatten middle lines into raw tokens while tracking line breaks
-    # Handle multi-word marker "15 centavos" deterministically
-    line_out = [header]
-    flat_tokens: list[tuple[str, str, str]] = []  # (raw, kind, decoded)
-
-    # First pass: tokenize each line
-    raw_lines = [TOKEN_RE.findall(ln) for ln in middle]
-    # Flatten with line index, stripping punctuation tokens for cipher logic
-    seq = []
-    for li, toks in enumerate(raw_lines):
-        for t in toks:
-            if re.fullmatch(r"[.,=;:()]+", t):
-                continue
-            seq.append((li, t))
-
-    clear_words = {"dignese", "u", "decirme", "de", "hacer", "que"}
-    decoded_per_line: list[list[str]] = [[] for _ in middle]
-
+    seq = [(li, t) for li, ln in enumerate(body[1:-1]) for t in TOKEN_RE.findall(ln)
+           if not re.fullmatch(r"[.,=;:()]+", t)]
+    units = []
     i = 0
     while i < len(seq):
         li, tok = seq[i]
         low = tok.lower()
-        # Check two-token inflection marker ("15 centavos")
-        if i + 1 < len(seq) and f"{low} {seq[i+1][1].lower()}" in code_word:
-            phrase = f"{low} {seq[i+1][1].lower()}"
-            plain, conf = code_word[phrase]
-            decoded_per_line[li].append(f"[{phrase}:{plain}]")
-            flat_tokens.append((tok, "marker_num", f"[{plain}]"))
-            flat_tokens.append((seq[i+1][1], "marker_word", f"[{plain}]"))
+        pair = f"{low} {seq[i + 1][1].lower()}" if i + 1 < len(seq) else ""
+        if pair in JOINED:
+            plain, conf = key["code_word"][JOINED[pair]]
+            units.append((f"{tok} {seq[i + 1][1]}", "code_word", show(plain, conf), conf, 1, li))
             i += 2
             continue
-
-        if tok in num_letter:
-            ch = num_letter[tok]
-            decoded_per_line[li].append(ch)
-            flat_tokens.append((tok, "num_letter", ch))
-        elif tok in code_num:
-            plain, conf = code_num[tok]
-            decoded_per_line[li].append(f"{{{plain}}}" if conf == "confirmed" else f"[?{plain}]")
-            flat_tokens.append((tok, "code_num", plain))
-        elif tok.isdigit():
-            decoded_per_line[li].append(f"[{tok}]")
-            flat_tokens.append((tok, "unknown_num", "?"))
-        elif low in code_word:
-            plain, conf = code_word[low]
-            decoded_per_line[li].append(f"{{{plain}}}" if conf == "confirmed" else f"[?{plain}]")
-            flat_tokens.append((tok, "code_word", plain))
-        elif low in clear_words:
-            # Disambiguate clear "que" vs cipher "ch"/"y"/"ll"
-            decoded_per_line[li].append(tok)
-            flat_tokens.append((tok, "clear", tok))
-        elif low in rev_letter and len(low) <= 2:
-            ch = rev_letter[low]
-            decoded_per_line[li].append(ch)
-            flat_tokens.append((tok, "rev_letter", ch))
+        if pair in key["marker"]:
+            plain, conf = key["marker"][pair]
+            units.append((f"{tok} {seq[i + 1][1]}", "marker", show(plain, conf), conf, 2, li))
+            i += 2
+            continue
+        for layer in ("num_letter", "code_num", "code_word", "marker"):
+            if low in key[layer]:
+                plain, conf = key[layer][low]
+                units.append((tok, layer, plain if layer == "num_letter" else show(plain, conf), conf, 1, li))
+                break
         else:
-            decoded_per_line[li].append(f"[{tok}]")
-            flat_tokens.append((tok, "unknown_word", "?"))
+            if low in CLEAR_WORDS:
+                units.append((tok, "clear", tok, "clear", 1, li))
+            elif low in key["rev_letter"]:
+                plain, conf = key["rev_letter"][low]
+                units.append((tok, "rev_letter", plain, conf, 1, li))
+            else:
+                units.append((tok, "unknown", f"[{tok}]", "open", 1, li))
         i += 1
+    out = [" ".join(u[2] for u in units if u[5] == li) for li in range(len(body) - 2)]
+    return [body[0]] + out + [body[-1]], units
 
-    for parts in decoded_per_line:
-        line_out.append(" ".join(parts))
-    line_out.append(sig)
-    return line_out, flat_tokens
+
+def cipher_words(units):
+    """Group the units into words: a code group takes a following marker or a single following plural letter,
+    and a run of letters (both alphabets) is one word."""
+    words = []
+    i = 0
+    letters = ("num_letter", "rev_letter")
+    while i < len(units):
+        kind = units[i][1]
+        if kind == "clear":
+            i += 1
+            continue
+        j = i + 1
+        if kind in letters:
+            while j < len(units) and units[j][1] in letters:
+                j += 1
+        elif j < len(units) and units[j][1] == "marker":
+            j += 1
+        else:
+            k = j
+            while k < len(units) and units[k][1] in letters:
+                k += 1
+            if k == j + 1:
+                j = k
+        group = units[i:j]
+        confs = {u[3] for u in group}
+        state = "open" if "open" in confs else "probable" if "probable" in confs else "confirmed"
+        words.append((" ".join(u[0] for u in group), " ".join(u[2] for u in group), state))
+        i = j
+    return words
 
 
 def strip_accents_lower(s: str) -> str:
@@ -134,105 +124,101 @@ def strip_accents_lower(s: str) -> str:
     return s.lower()
 
 
-def alphabetical_concordance_test(code_num: dict[str, tuple[str, str]], trials: int = 10000, seed: int = 42):
-    """Test whether confirmed alphabetical code numbers follow Spanish alphabetical order vs shuffled controls."""
-    # Exclude ordinal/numeric outliers (1719=2a, 1720=6o, 1854=una) and unconfirmed/ambiguous entries
-    # First test ALL confirmed alphabetic words (explicitly noting 1719=segunda, 1720=sexto, 1495=que, 1190=telegrama)
-    items = []
-    for k, (v, conf) in code_num.items():
-        if conf != "confirmed":
-            continue
-        norm = strip_accents_lower(v)
-        if norm in ("2a", "6o", "ud."):
-            continue
-        items.append((int(k), norm))
-    items.sort(key=lambda x: x[0])
+def sort_form(plain: str) -> str:
+    """Word used for the order test: first word, no accents, no stem hyphen; Ud. is usted; names are filed by surname."""
+    w = strip_accents_lower(re.split(r"[ (]", plain)[0]).rstrip("-.")
+    return {"ud": "usted"}.get(w, w)
 
-    def concordant_fraction(words: list[str]) -> float:
-        conc = 0
-        tot = 0
-        for a in range(len(words)):
-            for b in range(a + 1, len(words)):
-                if words[a] == words[b]:
-                    continue
-                tot += 1
-                if words[a] < words[b]:
-                    conc += 1
-        return conc / tot if tot else 0.0
 
+def concordance(words: list[str]) -> float:
+    pairs = [(a, b) for i, a in enumerate(words) for b in words[i + 1:] if a != b]
+    return sum(a < b for a, b in pairs) / len(pairs)
+
+
+def order_test(items, trials: int = 10000, seed: int = 42):
+    """Pairwise alphabetical concordance of code numbers against shuffled word lists."""
     words = [w for _, w in items]
-    obs = concordant_fraction(words)
+    obs = concordance(words)
     rng = random.Random(seed)
     nulls = []
-    ge = 0
     for _ in range(trials):
         shuf = words[:]
         rng.shuffle(shuf)
-        sc = concordant_fraction(shuf)
-        nulls.append(sc)
-        if sc >= obs:
-            ge += 1
-    mean = sum(nulls) / len(nulls)
-    sd = (sum((x - mean) ** 2 for x in nulls) / len(nulls)) ** 0.5
-    return {
-        "n": len(items),
-        "observed": obs,
-        "null_mean": mean,
-        "null_sd": sd,
-        "null_max": max(nulls),
-        "z": (obs - mean) / sd if sd else 0.0,
-        "p": (ge + 1) / (trials + 1),
-        "items": items,
-    }
+        nulls.append(concordance(shuf))
+    mean = sum(nulls) / trials
+    sd = (sum((x - mean) ** 2 for x in nulls) / trials) ** 0.5
+    inv = [(a, b) for i, a in enumerate(items) for b in items[i + 1:] if a[1] > b[1]]
+    return {"n": len(items), "obs": obs, "mean": mean, "sd": sd, "max": max(nulls), "z": (obs - mean) / sd,
+            "p": (sum(x >= obs for x in nulls) + 1) / (trials + 1),
+            "cross": [x for x in inv if x[0][1][0] != x[1][1][0]],
+            "within": [x for x in inv if x[0][1][0] == x[1][1][0]]}
+
+
+def breakers(inversions):
+    """Entries to take out, most inversions first, until no inversion is left (ties: lower number)."""
+    left, out = list(inversions), []
+    while left:
+        count: dict = {}
+        for pair in left:
+            for it in pair:
+                count[it] = count.get(it, 0) + 1
+        worst = min(count, key=lambda it: (-count[it], it[0]))
+        out.append(worst)
+        left = [pair for pair in left if worst not in pair]
+    return sorted(out)
 
 
 def main():
-    write = "--write" in sys.argv
-    num_letter, rev_letter, code_word, code_num = load_key()
+    key = load_key()
     lines = TRANSCRIPTION_PATH.read_text(encoding="utf-8").splitlines()
-    dec_lines, flat = decode_body(lines, num_letter, rev_letter, code_word, code_num)
-
-    # Compute exact token statistics (excluding clear Spanish words)
-    cipher_toks = [x for x in flat if x[1] != "clear"]
-    confirmed_toks = [x for x in cipher_toks if x[1] in ("num_letter", "rev_letter", "code_word", "code_num")]
-    tentative_toks = [x for x in cipher_toks if x[1] in ("marker_num", "marker_word")]
-    open_toks = [x for x in cipher_toks if x[1] in ("unknown_num", "unknown_word")]
-
+    dec_lines, units = decode_body(lines, key)
     print("=== DECRYPTION OUTPUT (unedited) ===")
-    for ln in dec_lines:
-        print(ln)
-    print()
-    print(f"Cipher tokens total: {len(cipher_toks)}")
-    print(f"  Confirmed decoded: {len(confirmed_toks)} ({len(confirmed_toks)/len(cipher_toks):.3f})")
-    print(f"  Tentative marker:  {len(tentative_toks)} ({len(tentative_toks)/len(cipher_toks):.3f})")
-    print(f"  Open/unknown:      {len(open_toks)} ({len(open_toks)/len(cipher_toks):.3f})")
-    print(f"  Open tokens list:  {[x[0] for x in open_toks]}")
+    print("\n".join(dec_lines))
 
-    res = alphabetical_concordance_test(code_num)
+    cipher = [u for u in units if u[1] != "clear"]
+    total = sum(u[4] for u in cipher)
+    words = cipher_words(units)
     print()
-    print("=== STATISTICAL CONTROL: ALPHABETICAL ORDER OF CONFIRMED CODE NUMBERS ===")
-    print(f"  n = {res['n']} confirmed word entries (excluding 2a, 6o, Ud.)")
-    print(f"  Pairwise concordance: {res['observed']:.4f}")
-    print(f"  Shuffled null (10,000 perms): mean={res['null_mean']:.4f}, sd={res['null_sd']:.4f}, max={res['null_max']:.4f}")
-    print(f"  z = {res['z']:.2f}, p = {res['p']:.5f}")
-    # List any inversions for full transparency
-    invs = []
-    it = res["items"]
-    for a in range(len(it)):
-        for b in range(a + 1, len(it)):
-            if it[a][1] > it[b][1]:
-                invs.append((it[a], it[b]))
-    print(f"  Inversions ({len(invs)}): {invs}")
+    print(f"Cipher tokens: {total} (`de hacer` = 1, `15 centavos` = 2)")
+    for st in ("confirmed", "probable", "open"):
+        n = sum(u[4] for u in cipher if u[3] == st)
+        print(f"  {st:9} {n:2} ({n / total:.3f})  words {sum(w[2] == st for w in words)} of {len(words)}")
+    n = sum(w[2] != "open" for w in words)
+    print(f"  words with a value from the slips: {n} of {len(words)} ({n / len(words):.3f})")
+    for w in words:
+        print(f"    {w[2]:9} {w[0]} = {w[1]}")
 
-    if write:
+    code_num = {int(c): v for c, v in key["code_num"].items() if c.isdigit()}
+    every = [(c, sort_form(p), conf) for c, (p, conf) in sorted(code_num.items())]
+    print()
+    print("=== ALPHABETICAL ORDER OF THE CODE NUMBERS (10,000 shuffles, seed 42) ===")
+    for name, sel in (("confirmed entries", [x for x in every if x[2] == "confirmed"]), ("all entries", every)):
+        r = order_test([(c, w) for c, w, _ in sel])
+        conf = {c: k for c, _, k in sel}
+        fmt = lambda its: ", ".join(f"{c}={w} ({conf[c]})" for c, w in its) or "none"
+        print(f"  {name}: n = {r['n']}, concordance {r['obs']:.4f}, shuffled mean {r['mean']:.4f}, sd {r['sd']:.4f}, "
+              f"max {r['max']:.4f}, z = {r['z']:.2f}, p = {r['p']:.5f}")
+        print(f"    pairs out of order: {len(r['cross'])} between initial letters, {len(r['within'])} within one letter")
+        print(f"    break the order of initial letters: {fmt(breakers(r['cross']))}")
+        rest = [p for p in r["within"] if not set(p) & set(breakers(r["cross"]))]
+        print(f"    out of order only within a letter: {fmt(breakers(rest))}")
+
+    same = [(c, p) for c, (p, _) in key["code_word"].items()]
+    hit = [x for x in same if strip_accents_lower(x[0])[0] in {strip_accents_lower(w)[0] for w in x[1].split()}]
+    print()
+    print(f"Code words that share an initial letter with their meaning: {len(hit)} of {len(same)}")
+    print(f"  exceptions: {', '.join(f'{c}={p}' for c, p in same if (c, p) not in hit)}")
+
+    if "--write" in sys.argv:
         header = [
             "# Unedited deterministic key output produced by targets/plata1879/decode.py from key.tsv",
-            "# Braces {...} = confirmed code word/number from companion slips in exp. XI/481.4/11959;",
-            "# Brackets [...] = open/unresolved or tentative grammatical marker (15 centavos).",
+            "# Braces {...} = value found on the slips of at least two telegrams in exp. XI/481.4/11959;",
+            "# [?...] = value found on one slip only; other brackets = no value. A final hyphen marks a word stem.",
             "",
         ]
-        DECRYPTION_PATH.write_text("\n".join(header + dec_lines) + "\n", encoding="utf-8")
-        print(f"\nWrote {DECRYPTION_PATH}")
+        with DECRYPTION_PATH.open("w", encoding="utf-8", newline="\n") as fh:
+            fh.write("\n".join(header + dec_lines) + "\n")
+        print(f"\nWrote {DECRYPTION_PATH.name}")
 
 
 if __name__ == "__main__":

@@ -1,11 +1,11 @@
 # model: es-modern
 # source: targets/plata1879/transcription.txt
-# note: Token-by-token alignment of p. 21 cipher tokens only (27 tokens; below docs/_validate.py MIN_TOKENS=40). Unresolved code numbers/words marked '?'. '15' and 'centavos' left '?' because their inflection-marker role is tentative.
+# note: Token-by-token alignment of p. 21 cipher tokens only (28 tokens; below docs/_validate.py MIN_TOKENS=40). Open groups are marked '?'. 'de hacer' is one token (code word deshacer = de); 1568 = recib- rests on one slip; '15 centavos' = -ó, so 'centavos' has no letter of its own (-).
 1706	?
 1941	?
-1568	?
-15	?
-centavos	?
+1568	recib
+15	ó
+centavos	-
 aldama	?
 quintar	que
 150	r
@@ -17,6 +17,7 @@ quintar	que
 147	o
 cimbra	Coronel
 801	?
+de hacer	de
 linage	los
 507	Distrito
 151	s
