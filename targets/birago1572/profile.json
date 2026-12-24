@@ -436,6 +436,12 @@
    "kind": "verification",
    "what": "Second transcription by shape (KubaFracek with Claude) of nos. 71, 85 (f. 168r), 86, 87 (f. 178r-v) and 90 (ff. 184r-185r), made before the sign files were opened (SHA-256 7ecda0f5..., own record): 2,585 of 2,625 paired signs the same (98.48%); 19 of the 40 differences corrected in new files, earlier files unchanged. Double cross sorted on the images: one bar = e, two bars = n; 147 of 150 blind forms agree with the letter the older readings chose by sense (shuffled forms: mean 75.3, best of 20,000 runs 99). Key additions: theta with two bars = da (3 cases), 4 = g (8 cases). Passages of nos. 71, 85, 86, 90 and f. 166 read anew in verification_kubafracek/readings_revised.md; codes 53, 58, 67 and 15 stay open. Read share not counted again.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Corrected passages carried into the main reading files (KubaFracek with Claude), as asked in the comment on PR #3441. Each changed sign of nos. 71, 77, 85, 86, 87 and 90 was looked at again on the Gallica images, knowing the reading; none was refused, two words are kept as only probable (no. 85 'servigio', no. 86 'è'). Words counted again with the script of the former figure, which gives 721 of 831 on the former files and 758 of 836 on the new ones (0.868 to 0.907). By letter: no. 71 0.780/0.860, no. 77 0.879/0.939, no. 85 0.784/0.892, no. 86 0.834/0.895, no. 87 0.900/0.914, no. 90 0.889/0.913. Every changed line is in NOTES.md (24 Dec 2026).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -448,9 +454,9 @@
    "key extended or corrected",
    "decipherment with ambiguous key"
   ],
-  "fraction_read": 0.868,
+  "fraction_read": 0.907,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Sure words only, v10_relabel measure with clear text left out, eight read or read-in-part letters: 721 read words of 831 measured (no. 73, decoded not read, left out).",
+  "fraction_read_source": "Sure words only, v10_relabel measure with clear text left out, eight read or read-in-part letters: 758 read words of 836 measured (no. 73, decoded not read, left out). Recounted on 24 Dec 2026 after the corrected passages were carried into texts/*_reading.md; the same script gives the former 721 of 831 on the former files (verification_kubafracek/count_words.py).",
   "codes_open": {
    "open": 3,
    "total": 10,
@@ -525,7 +531,7 @@
    {
     "item": "nos. 71, 85, 86: unread groups and doubtful letters not in the gutter",
     "blocker": "not-attempted",
-    "detail": "looked at again on the images on 23 Dec 2026 (verification_kubafracek/readings_revised.md); the changed passages are not yet carried into texts/*_reading.md and the words not counted again"
+    "detail": "looked at again on the images on 23 Dec 2026 (verification_kubafracek/readings_revised.md); the changed passages were carried into texts/*_reading.md and the words counted again on 24 Dec 2026; what is still open is listed in NOTES.md, section of that date"
    },
    {
     "item": "no. 86: letters hidden in the gutter",
@@ -542,121 +548,130 @@
    {
     "doc": "no87",
     "label": "No. 87, 8 Sep 1572, ff. 178r-179r (checked against the decipherment of the time)",
-    "transcription": "texts/no87_signs.txt",
-    "decryption": "texts/no87_decryption.txt",
+    "transcription": "verification_kubafracek/signs_v2/no87_signs.txt",
+    "decryption": "verification_kubafracek/signs_v2/no87_decryption.txt",
     "reading": "texts/no87_reading.md",
     "translation": "texts/no87_reading.md",
     "language": "it",
     "state": "read in part",
     "clear_markup": "⟨⟩",
-    "read_share": 0.9,
+    "read_share": 0.914,
     "summary": "Bellegarde, who meant to leave for Gascony, went back to Carmagnola on the news (the St Bartholomew's Day massacre) and stays there, favouring the Huguenots and depending on the Montmorency; he holds the castles of Carmagnola and Revello with Huguenot garrisons. The King should give these governments to Catholics who are neither Bellegarde's brother nor his dependants. He and his wife are of the Huguenot opinion. The baron des Adrets shows his discontent at the event in France; Birago would rather be rid of these men.",
-    "note": "Sure words only (README 19 Nov 2026): 22 holes in 221 measured words. 13 of the 21 probable words are given by the slip of the time (codes, word signs, Carde); counted as holes all the same. The slip is the existing decipherment; this reading checks the key against it (no. 87 slip readings of the o-sign as i are wrong: the sense needs o, 10 cases).",
+    "note": "Sure words only (README 19 Nov 2026): 19 holes in 221 measured words. Before the corrections of 24 Dec 2026 there were 22, and 13 of the 21 probable words are given by the slip of the time (codes, word signs, Carde); counted as holes all the same. The slip is the existing decipherment; this reading checks the key against it (no. 87 slip readings of the o-sign as i are wrong: the sense needs o, 10 cases).",
     "reading_review": {
      "grade": "A",
-     "by": "Claude Opus 5.5 (independent text review, fresh agent that did not write the readings; for Brice Dudout)",
-     "date": "2026-11-30",
-     "note": "Near-complete, coherent reading (Bellegarde back at Carmagnola after St Bartholomew), confirmed by the slip of the time; weakness: the word signs are valued from that same slip. Review found 'la mollie' (his wife) where the reading had a hole, and one unmarked spelling change; both corrected."
+     "by": "PR review of #3515 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "Read again as Italian after the corrections of 24 Dec 2026, against the English: coherent, \"necesario\", \"servigio\" and \"contenere\" fit their sentences. 202 of 221 measured words sure. Signs of this letter not compared with the image in this review."
     }
    },
    {
     "doc": "no86",
     "label": "No. 86, 27 Aug 1572, ff. 174r-175v",
-    "transcription": "texts/no86_signs.txt",
-    "decryption": "texts/no86_decryption.txt",
+    "transcription": "verification_kubafracek/signs_v2/no86_signs.txt",
+    "decryption": "verification_kubafracek/signs_v2/no86_decryption.txt",
     "reading": "texts/no86_reading.md",
     "translation": "texts/no86_reading.md",
     "language": "it",
     "state": "read in part",
     "clear_markup": "⟨⟩",
-    "read_share": 0.834,
+    "read_share": 0.895,
     "summary": "Birago suspects the baron's son of dealing closely with Bellegarde over the government of Carmagnola; the men of Carmagnola are harassed; the Huguenots there are very bad, with their two captains, both Huguenots; he names Costanzo Cordero and Sanfre and warns the duke on the government of the place.",
-    "note": "Sure words only: 36 holes in 217 measured words. By sense (sure + probable) 201 of 208 cipher words (96.6%), the count used before 19 Nov 2026.",
+    "note": "Sure words only: 23 holes in 219 (24 Dec 2026; before, 36 in 217) measured words. By sense (sure + probable) 201 of 208 cipher words (96.6%), the count used before 19 Nov 2026.",
     "reading_review": {
      "grade": "B",
-     "by": "Claude Opus 5.5 (independent text review, fresh agent that did not write the readings; for Brice Dudout)",
-     "date": "2026-11-30",
-     "note": "Coherent, with many rough spots: seven unread groups, probable words, letters supplied from the gutter and a few strained clauses. Three unmarked spelling normalisations and one translation (V4) corrected after review."
+     "by": "PR review of #3515 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "Read again as Italian after the corrections: \"et di gia ... ne restano travagliati\" and \"per volere fare il servigio del Re io non aquisti la mala gratia\" now make sentences. 196 of 219 measured words sure; probable words and gutter losses remain. Signs of this letter not compared with the image in this review."
     }
    },
    {
     "doc": "no90",
     "label": "No. 90, 2 Oct 1572, ff. 184r-185v",
-    "transcription": "texts/no90_signs.txt",
-    "decryption": "texts/no90_decryption.txt",
+    "transcription": "verification_kubafracek/signs_v2/no90_signs.txt",
+    "decryption": "verification_kubafracek/signs_v2/no90_decryption.txt",
     "reading": "texts/no90_reading.md",
     "translation": "texts/no90_reading.md",
     "language": "it",
     "state": "read in part",
     "clear_markup": "⟨⟩",
-    "read_share": 0.889,
+    "read_share": 0.913,
     "summary": "Birago reports his dealings with the Count of Millesimo to bring him to the King's side and the Cengio fort; Bellegarde, after the execution of the Admiral (Coligny), is shaken, his letters to the Admiral in favour of the Huguenots are said to be found; Birago asks that the governments be given to men who are not dependent on the Montmorency.",
-    "note": "Sure words only: 29 holes in 261 measured words; codes 53, 58 and 67 have no value. By sense 220 of 233 cipher words (94.4%).",
+    "note": "Sure words only: 23 holes in 264 measured words (24 Dec 2026; before, 29 in 261); codes 53, 58, 67 and 15 have no value. By sense 220 of 233 cipher words (94.4%).",
     "reading_review": {
      "grade": "B",
-     "by": "Claude Opus 5.5 (independent text review, fresh agent that did not write the readings; for Brice Dudout)",
-     "date": "2026-11-30",
-     "note": "Coherent in most passages but raw: unread groups, three codes without value (53, 58, 67), passage 5 barely sentence-like. Review found the double cross read e where the key said n: recoded e|n for this letter; z3 conflicts and a lost code 8 now stated in the notes."
+     "by": "PR review of #3515 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "Read again as Italian after the corrections: passages 5 and 7 now read as sentences (\"sopraintendente, meno venutone, scrittomi cosa alcuna\"). 241 of 264 measured words sure; codes 53, 58, 67 and 15 have no value. Signs of this letter not compared with the image in this review."
     }
    },
    {
     "doc": "no71",
     "label": "No. 71, 7 Feb 1572, f. 139v",
-    "transcription": "texts/no71_signs.txt",
-    "decryption": "texts/no71_decryption.txt",
+    "transcription": "verification_kubafracek/signs_v2/no71_signs.txt",
+    "decryption": "verification_kubafracek/signs_v2/no71_decryption.txt",
     "reading": "texts/no71_reading.md",
     "translation": "texts/no71_reading.md",
     "language": "it",
     "state": "read in part",
     "clear_markup": "⟨⟩",
-    "read_share": 0.78,
+    "read_share": 0.86,
     "summary": "Bellegarde and the Count of Coconato, 'body and soul' Bellegarde's man; the wicked nature of the governor.",
-    "note": "Sure words only: 11 holes in 50 measured words; the line ends are in the gutter.",
+    "note": "Sure words only: 7 holes in 50 measured words (24 Dec 2026; before, 11); the line ends are in the gutter.",
     "reading_review": {
      "grade": "B",
-     "by": "Claude Opus 5.5 (independent text review, fresh agent that did not write the readings; for Brice Dudout)",
-     "date": "2026-11-30",
-     "note": "Fragmentary: the line ends are lost in the gutter, so only clause-level sense comes through (Coconato as Bellegarde's man, a wicked nature)."
+     "by": "PR review of #3515 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "Clause-level sense only, because the line ends are in the gutter; \"favore et agiutto da\" and \"tutto cio che lui vole\" read well. 43 of 50 measured words sure."
     }
    },
    {
     "doc": "no85",
     "label": "No. 85, 29 Jul 1572, f. 168r-v",
-    "transcription": "texts/no85_signs.txt",
-    "decryption": "texts/no85_decryption.txt",
+    "transcription": "verification_kubafracek/signs_v2/no85_signs.txt",
+    "decryption": "verification_kubafracek/signs_v2/no85_decryption.txt",
     "reading": "texts/no85_reading.md",
     "translation": "texts/no85_reading.md",
     "language": "it",
     "state": "read in part",
     "clear_markup": "⟨⟩",
-    "read_share": 0.784,
+    "read_share": 0.892,
     "summary": "Progress with their Highnesses of Savoy; Bellegarde's conduct gives much trouble.",
-    "note": "Sure words only: 8 holes in 37 measured words (31 cipher words).",
+    "note": "Sure words only: 4 holes in 37 measured words (24 Dec 2026; before, 8) (31 cipher words).",
     "reading_review": {
      "grade": "B",
-     "by": "Claude Opus 5.5 (independent text review, fresh agent that did not write the readings; for Brice Dudout)",
-     "date": "2026-11-30",
-     "note": "f. 168r coherent; f. 168v only partly sentence-like, with several unread groups."
+     "by": "PR review of #3515 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "f. 168r coherent; f. 168v partly so (\"tanto fastidio da a me\"). All three cipher lines of f. 168v were compared with the image (Gallica view 172) and agree with the sign file; the last word is written \"reruigio\", so \"servigio\" stays probable. 33 of 37 measured words sure."
     }
    },
    {
     "doc": "no77",
     "label": "No. 77, 9 Jun 1572, f. 152r-v",
-    "transcription": "texts/no77_signs.txt",
-    "decryption": "texts/no77_decryption.txt",
+    "transcription": "verification_kubafracek/signs_v2/no77_signs.txt",
+    "decryption": "verification_kubafracek/signs_v2/no77_decryption.txt",
     "reading": "texts/no77_reading.md",
     "translation": "texts/no77_reading.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "clear_markup": "⟨⟩",
-    "read_share": 0.879,
+    "read_share": 0.917,
+    "floor_used": true,
+    "cipher_words": 24,
+    "holes": 2,
     "summary": "Birago must dissemble, since Bellegarde has, without occasion, tried to take away his reputation and put his honour in jeopardy; he lets the Huguenots show themselves.",
-    "note": "24 cipher words, 4 holes: over the short-text floor (2), so read in part. A modern slip (Gallica view 154) reads part of the f. 152r passage; this reading agrees and fills its gaps.",
+    "note": "24 cipher words, 2 holes since the corrections of 24 Dec 2026 (before, 4): within the short-text floor (2), so read (maintainers, 24 Dec 2026). Share 22 of 24 cipher words; by the measure of the count above it is 31 of 33, 0.939. A modern slip (Gallica view 154) reads part of the f. 152r passage; this reading agrees and fills its gaps.",
     "reading_review": {
      "grade": "A",
-     "by": "Claude Opus 5.5 (independent text review, fresh agent that did not write the readings; for Brice Dudout)",
-     "date": "2026-11-30",
-     "note": "Short, coherent passage, confirmed independently by a modern slip; two probable words; 'occasione' now marked as an emendation."
+     "by": "PR review of #3515 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "Short, coherent passage, agrees with a modern slip where that slip reads. Two probable words (\"pensato\", \"mostrare\") in 24 cipher words: inside the floor for short texts, so read. Signs not compared with the image in this review."
     }
    },
    {
