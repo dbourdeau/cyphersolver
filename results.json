@@ -2506,7 +2506,7 @@
      "date": "undated (volume 1635–52)",
      "landed": "22 Sept 2026",
      "extent": "partial",
-     "result": "The homophonic key rebuilt from R4500 reads cipher lines 8–14 (46 words), reporting the needs of the fortress to the Emperor and the Elector of Bavaria. The period gloss over lines 1–4 checked the reconstruction and fixed M = w and 8 = o. See the separate entry for the reading of lines 1–7 from R4536.",
+     "result": "The homophonic key rebuilt from R4500 first read cipher lines 8–14, reporting the needs of the fortress to the Emperor and the Elector of Bavaria; the period gloss over lines 1–4 checked it and fixed M = w and 8 = o. Recounted strictly on 24 Dec 2026 with the period alphabet of the second copy (R4536): 42 of 47 cipher words, five holes where both copies miswrite a letter. See the separate entry for lines 1–7.",
      "where": "[`targets/marburg1635/`](targets/marburg1635/) · [write-up](https://cyphersolver.com/marburg1635.html)"
     },
     {
@@ -6345,6 +6345,14 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**Unknown writer → Hesse-Kassel**, Hessisches Staatsarchiv Marburg, HStAM 4 d Nr. 1218 no. 49 (DECODE R4500, catalogue 153, class B), cipher lines 1–7, read with the period alphabet of its second copy (image 0248, DECODE R4536)",
+     "date": "undated (volume 1635–52)",
+     "landed": "12 Dec 2026; 24 Dec 2026",
+     "extent": "partial",
+     "result": "Andrew Beling, with AI agents, matched the second copy by a frozen comparison (0.960 and 0.944 identity against a shuffled maximum of 0.450); it carries a period decipherment, the alphabet and a note on the nulls. On 24 Dec 2026 the alphabet was applied to the signs of both copies: 37 of 44 cipher words in lines 1–7 (was 29 of 46), seven holes, most of them letters miswritten in both copies. Overall 79 of 91 cipher words (86.8%).",
+     "where": "[`targets/marburg1635/`](targets/marburg1635/) · [write-up](https://cyphersolver.com/marburg1635.html)"
+    },
     {
      "target": "Count Leopold Viktorin von Windischgrätz, Brussels → his brother Count Ernst Friedrich von Windischgrätz (DECODE's direction, confirmed 20 Dec 2026), SOA Plzeň RA Windischgrätz inv. 1433 karton 202 (DECODE R5029, \"non-decrypted\"; catalogue item 68, class A)",
      "date": "18 Nov 1721",
@@ -11383,14 +11391,6 @@
      "extent": "complete",
      "result": "**The Foreign Ministry's decipherment of the time**, bound beside the cipher (scans 0370-0371, exhibited 28 July 1803), transcribed; all 287 groups aligned with it (group 12, *hier*, missing from the clerk's copy, restored). The code is S. E. Croiset's six-series *Correspondentiecijffer* (NA 2.21.045 inv. 34313), not the codebook R1035 (5 Aug 1803, matches at chance). All letters are opened in St Petersburg; a channel to Alexander I through General van Suchtelen for the treaty of commerce; Hogendorp distrusts 'ons Cyffer' (the Prussian minister's was had by bribing a valet) and asks for another. Sillem (1890) had paraphrased two paragraphs. Reading review A (1 Dec 2026).",
      "where": "[`targets/R1942/`](targets/R1942/) · [write-up](https://cyphersolver.com/r1942.html)"
-    },
-    {
-     "target": "**Unknown writer → Hesse-Kassel**, Hessisches Staatsarchiv Marburg, HStAM 4 d Nr. 1218 no. 49 (DECODE R4500, catalogue 153, class B), cipher lines 1–7 from the parallel decipherment on image 0248 (DECODE R4536)",
-     "date": "undated (volume 1635–52)",
-     "landed": "12 Dec 2026",
-     "extent": "partial",
-     "result": "Andrew Beling, with AI agents, matched the second copy by a frozen comparison (0.960 and 0.944 identity against a shuffled maximum of 0.450). The period decipherment supports 29 of 46 words in lines 1–7. Four visible emendations lacking support from the signs are among 17 holes. R4536 also preserves the alphabet and a note explaining nulls. Overall, 75 of 92 cipher words read.",
-     "where": "[`targets/marburg1635/`](targets/marburg1635/) · [write-up](https://cyphersolver.com/marburg1635.html)"
     }
    ]
   },

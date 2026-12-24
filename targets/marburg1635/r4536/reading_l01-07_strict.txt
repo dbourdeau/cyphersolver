@@ -1,59 +1,66 @@
-# Cipher lines 1-7 of R4500, read from the period decipherment over its second copy (HStAM 4 d Nr. 1218,
-# image 0248; DECODE R4536). Word division follows the decipherment. Clear words and struck nulls are excluded.
-# R = read. H = hole. Probable, supplied and illegible words are holes, including a decipherer's correction
-# that gives a letter unsupported by the corresponding cipher sign. The diplomatic gloss retains those corrections.
-# The last column compares the historical repository key on R4500 (decode_l1_7.py) and the period alphabet of R4536.
-# Gloss letters from blind reader R1 (blind/gloss_R1.txt); R2's differences are in gloss_reading.txt.
+# Cipher lines 1-7 of R4500, read with the period alphabet of its second copy (HStAM 4 d Nr. 1218, image 0248;
+# DECODE R4536) applied to the signs of both copies. Escalation pass of this project, 24 Dec 2026; it replaces the
+# table of 12 Dec 2026 (46 words, 29 read, 17 holes), whose word-by-word notes are kept in the last column where they
+# still hold.
 #
-# n	word	period decipherment (copy line)	state	R4500 comparison / period key evidence
-1	die	die (G01)	R	R4500 gives "iie" (transcription) or "die" (CTTS, first sign 1): same with the CTTS reading
-2	[?Landtstand]	Landts Hand (G01)	H	the decipherer reads the marked w-sign as H; "Landtstand" would need it to be st (our conjecture). The L of Landts rests on A = l (repository: A = a)
-3	inhaeriren	in hae {d}ri {d}ren (G01)	R	repository "ta?dinhae rir": same letters with the 1s as nulls; the word is a Latin loan (inhäriren, persist); our word division
-4	noch	noch (G01)	R	same
-5	[?zur]	zu {d}r, z written over n (G01-G02)	H	decipherer's correction: the sign is a plain 0 (n) in both copies (repository "nu" + "12" = r); "1 2" = null + r
-6	[?zeit]	s eit, z written above s (G02)	H	repository "eit"; the z is the decipherer's correction
-7	ihren	ih{d}ren (G02)	R	same ("ihr" + en)
-8	[?deschall]	dc shall, "schall" written above (G02)	H	not made out
-9	[?der]	edr, "der" written above (G02)	H	decipherer's correction
-10	[?über]brachten	rudr b{d}racht, "uber" above; en (G02-G03)	H	"uber" is written above signs that give r-u-[d]-r (2 9 1 2), and R4500 has other signs at this place (7 4 1 2, "ihr"), so the correction does not carry to R4500; "brachten" alone: the copy has 9 marked (b) and 4 (h) where R4500's transcription has 9 and F (cold check, 12 Dec 2026: hole)
-11	beschwerungen	enbeschwe{d}rungen (G03)	R	repository "enueschw er ungen": same with 9 marked = b
-12	ich	ich (G03)	R	same
-13	[?kan]	k[blot] r n, "a" written above (G03)	H	decipherer's correction; R4500's own interlinear gloss also has "kann" here (NOTES: "das kann dieses orths halber"), though R4500's transcription has other signs ("A 3 9 1 7", repository "agudi"): the copies or the transcriptions differ, not compared further
-14	dieses	diese s (G03)	R	repository "eseso": same from "di-"
-15	orts	{d}rts (G03)	R	same ("1 2" = r)
-16	halber	hal bedr (G04)	R	same (9 marked = b)
-17	[?das]	{x}as{t}, faint "as" above (G04)	H	R4500's own interlinear gloss reads "observiren" here; the two period decipherments disagree
-18	[?begehren]	be[g]{d}rir (G04)	H	not made out
-19	[?Stände]	{t}endä (G04)	H	not made out
-20	gegen	gegen (G04)	R	same
-21	denselben	denselb / en (G04-G05)	R	same
-22	etwas	etwas (G05)	R	same
-23	tentiert	tent ie{d}rt (G05)	R	same
-24	werden	we{d}rden (G05)	R	same with the CTTS 1
-25	solte	solte (G05)	R	same
-26	[?zumahl]	zuh / mahl (G05-G06)	H	a stray h; the repository supplies m (zu[m]ahl)
-27	nicht	nnicht (G06)	R	same (a stray n before it, belonging to no word)
-28	unbekandt	unbekandt (G06)	R	**rests on a corrected value**: the copy writes 9 marked twice, read b then k; the repository reads "unbewandt"
-29	[?was]	ẅ·a: (G06)	H	not made out
-30	[?und]	band (G06)	H	not made out
-31	[?ob]	öß (G06)	H	not made out
-32	[?en]	en (G06)	H	a stray syllable or the end of a word
-33	gepuhrender	gepuh{d}rend / e{d}r (G06-G07)	R	the copy spells it gepuhrender (t-shaped sign = p); modern German gebührender
-34	Mantenirung	m an{h}t eni{d}rung (G07)	R	the decipherer writes "mantenirung" (French maintenir), dropping the 9; repository "manutenirung"
-35	der	de{d}r (G07)	R	same
-36	[?Keiserl.]	kei se{d}{d}re (G07)	H	the k rests on 9 marked = k; ending not made out
-37	Mait.	Mait (G08)	R	same
-38	und	und (G08)	R	same
-39	dem	dem (G08)	R	same
-40	Reich	{d}reich (G08)	R	same
-41	wie	wie (G08)	R	same
-42	auch	auch (G08)	R	same; the copy then has "E. Fürstl. Durchl." in clear (not a cipher word)
-43	bei	bei (G09)	R	same (9 marked = b)
-44	diesen	diesen (G09)	R	same
-45	conjunctur	conjunc tu{d}r (G09)	R	same with the CTTS theta
-46	[?ungelegen]	[blot: a?]gelegen (G09)	H	a blotted letter; R4500 "n gelegen"
+# Rule (README Conventions, "Only sure words count as read"): a word is R when the key gives every letter from the signs
+# as transcribed, in R4500 (texts/R4500_ctts_tokens.txt) or in R4536 (blind/cipher_R1.txt), with nothing supplied or
+# corrected. A word is H when any letter has to be supplied or changed, including the corrections the period
+# decipherer wrote over his own letters. Key: ../texts/key.md (period alphabet and the sign variants listed there).
+# 1 before 2 is the null of the margin note. 2 is r or f (the alphabet's f is a small 2; the decipherer himself
+# corrects r to f in "auf" and "fal"); the choice is made by sense and is stated where it is made.
+# Word division follows the sense, not the gaps of the copies ("les mots sont deschirez", margin note).
 #
-# Totals: 46 cipher words, 29 read, 17 holes (63.0%). The visible emendations in zur, zeit, der and kan
-# are printed in brackets and counted as holes because their changed letters lack support from the corresponding
-# signs. R4500's interlinear gloss has kann. Über in überbrachten is an emendation over signs absent from R4500.
-# Unbekandt uses an attested period value (marked 9 = k); the period alphabet and French note support it.
+# n	word	R4536 signs -> key	R4500 signs -> key	state	evidence
+1	die	1 7 6 -> die	?1 7 6 -> die	R	first sign of R4500 a dotted 1 (CTTS)
+2	Landtstand	A 5 0 1 W S Ẅ 5 0 1 -> landts[Ẅ]and	A 5 0 1 W F W 5 ?9 1 -> landtsta[?]d	R	read from both copies, nothing supplied: R4536's W carries two dots (no value in the alphabet; the decipherer wrote H over it), R4500 has it plain (W = t); R4500's doubtful sign after 5 looks like a 0 crossed by a long stroke of the gloss above (image, 24 Dec 2026), R4536 has a clear 0 (n). Landstand = the estates (lexicon: landstand, 11). The R4500 gloss above the line begins "die Lan..." and runs on in a cramped hand; R4536's decipherer wrote "Landts Hand"
+3	inhaeriren	7 0 4 5 6 1 2 7 1 2 6 0 -> in hae(d)ri(d)ren	same	R	Latin loan inhäriren, persist; 1 before 2 null
+4	noch	0 8 T 4	same	R
+5	zur	0̈ 9 1 2 -> zu(d)r	0 9 1 2 -> nu(d)r	R	R4536's 0 carries two marks above it (image 0248, the marks sit under the decipherer's z, which he wrote over an n): 0 with marks = z in the period alphabet. R4500 has a plain 0 (n). Read from R4536; the old table took the sign as plain in both copies
+6	[?zeit]	F 6 7 W -> seit	?F 6 7 W -> seit	H	s for z in both copies; the decipherer wrote z over s. Needs a letter changed
+7	ihren	7 4 1 2 6 0	same	R
+8	[?deschall]	1 T F 4 5 D̈ -> dcshall	1 T F 4 5 D -> dcshal	H	not made out; the decipherer wrote "schall" above. "deshalber" would need c->e and u->b (two letters changed)
+9	[?der]	9 6 1 2 -> ue(d)r	same	H	the decipherer wrote "der" above "edr"
+10	[?über]brachten	2 9 1 2 / 9̃ 1 2 5 T 4 W 6 0 -> ru(d)r b(d)rachten	7 4 1 2 9 1 2 5 T F W 6 0 -> ih(d)r u(d)racsten	H	"brachten" is given by R4536's signs; "über" (decipherer, written above) is not given by either copy, and R4500 has other signs (ihr, u r a c s t). One word, one hole
+11	beschwerungen	9̃ 6 F T 4 M 6 1 2 9 0 3 6 0	9 6 F T 4 M 6 1 2 9 0 3 6 0 -> ueschwerungen	R	marked 9 = b in R4536
+12	ich	7 T 4	same	R
+13	[?kan]	9̃? 2 0 -> [k]rn	A 3 9 -> lgu	H	the copies differ; the decipherer of R4536 wrote a over his r, R4500's gloss has "kann". Neither copy gives the word
+14	dieses	1 7 6 F E F 8 (o of orts)	1 7 6 F 6 F -> dieses	R	R4500 gives it
+15	orts	8 1 2 W F -> o(d)rts	same	R
+16	halber	4 5 D 9̃ 6 1 2 -> halbe(d)r	4 5 D 9 6 1 2 -> halue(d)r	R	marked 9 = b in R4536
+17	fast	2 5 E W -> [2]aSt	2 5 F W -> [2]ast	R	2 = f (period alphabet); with 2 = r "rast". Changed 24 Dec 2026 (was "[?das]", from the faint "as" above; R4500's gloss has "observiren" over this stretch)
+18	begriffen	9̃ 6 3 1 2 7 2 / 2 6 0 -> beg(d)ri[2][2]en	9 6 3 1 2 7 2 2 6 0 -> ueg(d)ri[2][2]en	R	the two 2s after i = f f; the first 2 (after the null 1) = r. Lexicon: begriffen (866); r for all three gives "begrirren", not a word. Was "[?begehren]" (decipherer "be[g]drir")
+19	dagegen	1 5̃ / 3 6 3 6 0 -> da gegen	1 5 3 6 3 6 0 -> dagegen	R	R4500 (plain 5) gives dagegen, as its own period gloss does ("dagegen den selben"). R4536's 5 carries a mark (not valued). Replaces old words 19-20 "[?Stände] gegen": the "ren" the decipherer read as "tendä" belongs to begriffen
+20	denselben	1 6 0 F 6 D 9̃ 6 0	j 6 0 F 6 D 9 6 0	R	R4536 gives it (marked 9 = b)
+21	etwas	6 W M 5 S	6 W M 5 F	R
+22	tentiert	W 6 0 W 7 6 1 2 W	same	R
+23	werden	M 6 1 2 1 6 0	same	R	CTTS 1 in R4500
+24	solte	F 8 D W 6	same	R
+25	[?zumahl]	0̈ 9 4 / 5 4 D -> zuh ahl	0¨ 9 4 5 4 D -> zuhahl	H	h for m in both copies: the sign is a plain 4 on both images (R4536 g05/g06, 24 Dec 2026), not the crossed 4 of m; the decipherer wrote "zuh" and then "mahl". Needs a letter changed
+26	nicht	0 0 7 T 4 W -> nnicht	same	R	a stray n before it, belonging to no word
+27	unbekandt	9 0 9̃ 6 9̃ 5 0 1 W	9 0 9~ 6 9~ 5 0 1 W	R	marked 9 = b, then k (period alphabet k; margin note "quelques fois k")
+28	was	M 5 S -> was	M s F -> w?s	R	R4536 gives it (S = s, as in Landts and etwas, both read s by the decipherer). Was "[?was]" (decipherer "ẅ·a:")
+29	an	5 0 -> an	s 0 -> ?n	R	R4536 gives it. New word: the old table had "[?und] [?ob] [?en]" here, from the decipherer's "band öß en"
+30	[?dessen]	1 8 E 6 0 -> doSen	1 8 F- 6 0 -> doSSen	H	o for e in both copies ("was an dessen gebührender Manutenirung ... gelegen"); needs a letter changed
+31	gepuhrender	3 6 t 9 4 1 2 6 0 1 / 6 1 2	3 6 X 9 4 1 2 6 0 1 6 1 2	R	t-shaped / crossed t = p; spelling gepührender (gebührender)
+32	manutenirung	Q / 5 0 4 W 6 0 7 1 2 9 0 3 -> manhtenirung	q 5 0 9 W 6 0 7 1 2 9 0 3 -> manutenirung	R	R4500 gives it (R4536 has 4 for 9; the decipherer struck the h)
+33	der	1 6 1 2	same	R
+34	Keiser.	9 6 7 / E 6 1 1 2 Z	9~ 6 7 F 6 1 2 [hook] -> keiser'	R	R4500: marked 9 = k, then a hook (abbreviation mark): Keiser(lichen), written abbreviated like Mait. Was "[?Keiserl.]"
+35	Mait.	Q 5 7 W	q 5 7 W	R
+36	und	9 0 1	same	R
+37	dem	1 6 Q -> dem	1 6 4 -> deh	R	R4536 gives it
+38	Reich	1 2 6 7 T 4	same	R
+39	wie	M 7 6	same	R
+40	auch	5 9 T 4	same	R	R4536 then has "E. Fürstl. Durchl." in clear (not a cipher word)
+41	bei	9̃ 6 7	9~ 6 7	R
+42	diesen	1 7 6 F 6 0	same	R
+43	conjuncturn	T 8 0 7 9 U T W 9 1 2 0	T 8 0 7 9 0 T W 9 1 2 0 -> coniunctu(d)rn	R	R4500 gives it (Conjuncturen, dative plural); i/j convention. Was "conjunctur"
+44	gelegen	3 6 D 6 3 6 0	same	R	R4500 and R4536 give "gelegen"; the old "[?ungelegen]" rested on the blot over the decipherer's letter. "was an dessen ... gelegen" = how much depends on it
+#
+# Totals (24 Dec 2026): 44 cipher words, 37 read, 7 holes (84.1%). Before (12 Dec 2026): 46 words, 29 read, 17 holes.
+# The word count falls by two because the old words 19-20 ("Stände gegen") are one word, dagegen, and the old words
+# 29-32 ("was und ob en") are three, "was an dessen".
+# New read words: Landtstand, zur, fast, begriffen, dagegen, was, an, Keiser., gelegen (and conjuncturn spelled out).
+# Holes: zeit, deschall, der, [über]brachten, kan, zumahl, dessen. Five of them need a letter changed in signs that are
+# clear and agree in both copies (zeit, zumahl, dessen; der and über written above by the decipherer); kan has different
+# signs in the two copies, neither giving a word; deschall is not made out.
