@@ -73,7 +73,7 @@ The rule counts as wrong every number whose letter the copyist marked doubtful. 
 
 The letter describes a divided and inactive court; the right of the Electoral Prince, whose mother's renunciation is called an illusion; the French offer of ships and troops for Ceuta, declined; Harrach's claim to the credit for it; and advice to cultivate the "ministre mitre" and Hop. A postscript in clear treats the rank of envoys and ambassadors.
 
-**Limits.** The copyist of the numbers could not avoid seeing the letters above them. The coordinating agent had the May key and saw small images of all pages before writing the rule. *Documentos inéditos* (2004) was not consulted and may print this letter too.
+**Limits.** The copyist of the numbers could not avoid seeing the letters above them, nor the copyist of the letters the numbers below. The coordinating agent had the May key and saw small images of all pages before writing the rule. *Documentos inéditos* (2004) was not consulted and may print this letter too.
 
 ## Prior art (24 Dec 2026)
 
