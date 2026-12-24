@@ -123,5 +123,8 @@ R9630 (27 August 1522, to the Grand Chancellor): 63.4 % of cipher words sure, re
 ## 14. R9594, R9631 — same file names; `LOT4-2412_notes.md` (24 Dec 2026)
 R9594 (15 March 1522, CSP 396): 60.9 % of cipher words sure; R9631 (27 August, CSP 470, Richard Pace's reception): 62.1 %. Both read in part.
 
+## 15. R9616, R9617: test of the sign table — `TABLE-B-TEST-2412.md` (24 Dec 2026)
+The one-value-per-form table passes its pre-registered test on R9616 (26-30 June 1522). It is not applied. R9616 is decoded, not read: 67.2 % of cipher words sure with the repository's table; R9617, its second copy, is copied only.
+
 ## Not done
-R9616/R9617, R9624/R9626 and R9632 are triaged, not read. No new key value is applied. A second pass on the image for the † words of R9647, of R9640 ff. 140r-141r (and of R9614's other † classes) is not done; R9640 ff. 139r-139v have an independent second reading by Fable (Anthropic API, 3 Dec 2026, `R9640_signs_pass2_fable.txt`): 19 † words became probable, 15 † words where both passes see the same shape (z/d, xo/x, 3/c) are left as they were.
+R9624/R9626 and R9632 are triaged, not read. No new key value is applied. A second pass on the image for the † words of R9647, of R9640 ff. 140r-141r (and of R9614's other † classes) is not done; R9640 ff. 139r-139v have an independent second reading by Fable (Anthropic API, 3 Dec 2026, `R9640_signs_pass2_fable.txt`): 19 † words became probable, 15 † words where both passes see the same shape (z/d, xo/x, 3/c) are left as they were.
