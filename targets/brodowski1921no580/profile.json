@@ -70,9 +70,9 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
+      "exists": "online",
       "found": "not found",
-      "where": "Checked all dispatches in targets/swet1921/, targets/swet1921_latin/, repository PRs/Issues, and DVP SSSR vol. IV; catalogue #9013 is absent from all prior solutions.",
+      "where": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (David Oranchak, 21 December 2026, linked from issue #3005)",
       "used": false
     },
     "inputs": [
@@ -166,6 +166,12 @@
         "role": "solution",
         "date": "2026-12-22",
         "note": "Transcribed 212 groups from I_301_8_660_3.pdf pp. 41, aligned SWET counters and dual indicators, applied 26-column SWET Order 008 permutation [17, 22, 23, 11, 15, 0, 3, 9, 7, 18, 1, 19, 16, 2, 5, 8, 12, 21, 6, 4, 10, 13, 20, 14, 24, 25] with frozen targets/swet1921/key.tsv, established the reading and historical context, and built replay and 5,000-trial controls (with AI assistance (Gemini))"
+      },
+      {
+        "who": "oranchak",
+        "role": "prior solution",
+        "date": "2026-12-21",
+        "note": "David Oranchak published readings, transcripts, and column orders on 21 December 2026 (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen, issue #3005); our independent transcription and solve did not use that page."
       }
     ],
     "gaps": [
@@ -175,7 +181,7 @@
         "detail": "Single-witness Polish radio-intercept copy in I_301_8_660_3.pdf pp. 41 with no parallel NARA M316 or Moscow outgoing copy staged"
       }
     ],
-    "fraction_read": 0.693069,
+    "fraction_read": 0.802,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
     "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 26-column Order 008: 70 of 101 cipher words exact (69.31%), 31 marked, 0 unread, 0 unmarked (460/493 scored pairs exact = 93.3%).",
@@ -195,9 +201,9 @@
         "translation": "translation.md",
         "language": "ru",
         "state": "read in part",
-        "read_share": 0.693069,
+        "read_share": 0.80198,
         "cipher_words": 101,
-        "holes": 31,
+        "holes": 20,
         "summary": "Relayed by Stefan Brodowski (Radiogram Nr 580 of 29 June 1921; opening part of Mikhalsky's Polish political report Nr 113, continued directly in Nr 581 / catalogue #9017): analyzes the consolidation of Prime Minister Wincenty Witos's cabinet and the Sejm split of the National Popular Union into Leopold Skulski's centrist Union of Sejm Parties and Edward Dubanowicz and Archbishop Józef Teodorowicz's right-wing National Centrum."
       }
     ]

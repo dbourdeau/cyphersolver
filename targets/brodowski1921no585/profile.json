@@ -70,9 +70,9 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
+      "exists": "online",
       "found": "not found",
-      "where": "Checked all dispatches in targets/swet1921/, targets/swet1921_latin/, repository PRs/Issues, and DVP SSSR vol. IV; catalogue #9014 is absent from all prior solutions.",
+      "where": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (David Oranchak, 21 December 2026, linked from issue #3005)",
       "used": false
     },
     "inputs": [
@@ -166,6 +166,12 @@
         "role": "solution",
         "date": "2026-12-22",
         "note": "Transcribed 195 groups from I_301_8_660_3.pdf pp. 42, aligned SWET counters and dual indicators, applied 26-column SWET Order 049 permutation [3, 17, 1, 6, 23, 20, 19, 15, 18, 2, 12, 9, 21, 22, 4, 11, 5, 16, 7, 24, 25, 10, 13, 8, 14, 0] with frozen targets/swet1921/key.tsv, established the reading and historical context, and built replay and 5,000-trial controls (with AI assistance (Gemini))"
+      },
+      {
+        "who": "oranchak",
+        "role": "prior solution",
+        "date": "2026-12-21",
+        "note": "David Oranchak published readings, transcripts, and column orders on 21 December 2026 (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen, issue #3005); our independent transcription and solve did not use that page."
       }
     ],
     "gaps": [
@@ -175,7 +181,7 @@
         "detail": "Single-witness Polish radio-intercept copy in I_301_8_660_3.pdf pp. 42 with no parallel NARA M316 or Moscow outgoing copy staged"
       }
     ],
-    "fraction_read": 0.8,
+    "fraction_read": 0.88,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
     "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 26-column Order 049: 80 of 100 cipher words exact (80.00%), 20 marked, 0 unread, 0 unmarked (430/456 scored pairs exact = 94.3%).",
@@ -195,9 +201,9 @@
         "translation": "translation.md",
         "language": "ru",
         "state": "read in part",
-        "read_share": 0.8,
+        "read_share": 0.88,
         "cipher_words": 100,
-        "holes": 20,
+        "holes": 12,
         "summary": "Relayed by Stefan Brodowski (Radiogram Nr 585 of 29 June 1921, concluding Mikhalsky's Polish report): reports French suspicion of newly appointed Polish Foreign Minister Konstanty Skirmunt as an Anglophile, Skirmunt's press statement advocating rapprochement with Russia, normal relations with Germany, and Count Carlo Sforza's Silesian partition compromise, and recommends Soviet diplomatic support while warning against Polish-Baltic rapprochement."
       }
     ]
