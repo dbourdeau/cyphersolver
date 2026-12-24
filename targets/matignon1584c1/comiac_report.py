@@ -19,7 +19,7 @@ EDITS = {
     23: {11: ("6", "m", "maison"), 21: ("6", "m", "Comiac"), 27: ("y", "q", "long return")},
     24: {8: ("D", "qui", "slant"), 9: ("6", "m", "plain 6"), 11: ("Dp", "ss", "Dx"),
          16: ("±", "a", "DBL"), 28: ("4|", "[a]", "link uncertain")},
-    25: {3: ("Dp", "ss", "Dx"), 23: ("±", "[n]a", "dots and 4"),
+    25: {3: ("Dp", "ss", "Dx"), 23: ("±", "na", "dots and 4"),
          37: ("g3", "c", "Kvant car"), 38: ("±", "a", "DBL")},
     26: {9: ("6", "m", "plain 6"), 15: ("3", "", "one ui"), 16: ("7", "", "one ui"),
          21: ("w", "s", "linked pair"), 36: ("Dp", "d", "diamond")},
@@ -27,7 +27,7 @@ EDITS = {
          28: ("Dp", "r", "second pass R"), 33: ("D", "qui", "slant")},
     28: {25: ("3", "", "Kvant sequence"), 28: ("6", "x", "six"), 32: ("4", "g", "P4")},
     29: {3: ("6", "m", "plain 6")},
-    30: {21: ("?", "[s]", "linked loops under blot"), 35: ("zz", "par", "waves")},
+    30: {21: ("?", "s", "linked loops under blot"), 35: ("zz", "par", "waves")},
 }
 
 # End index and spaced trial. No normalization of royal code, u/v, i/j or names.
@@ -37,12 +37,12 @@ GROUPS = {
     23: [(6, "saisiz"), (18, "de sa maison de"), (32, "comiac en quercy"), (39, "ien feiz"), (44, "insan")],
     24: [(2, "ze"), (7, "au leroy hl"), (15, "qui masseura"), (27, "auoir escript"),
          (36, "[a] les faire")],
-    25: [(5, "cesser"), (20, "toutefoys de cela"), (36, "il [n]a rien este faict"), (39, "car")],
+    25: [(5, "cesser"), (20, "toutefoys de cela"), (36, "il na rien este faict"), (39, "car")],
     26: [(12, "presentement"), (23, "ie uiens de"), (37, "receuoir lres de"), (44, "saint su")],
     27: [(5, "plice"), (18, "par ou il me mande que"), (26, "au lien de"), (35, "trente quilz"), (40, "estoi")],
     28: [(3, "ent"), (18, "ilz sont a present"), (34, "plus de six uingtz"), (38, "dans")],
     29: [(8, "sa maison"), (19, "le sieur de la"), (32, "rochefoucault"), (40, "est arriu")],
-    30: [(1, "e"), (10, "pres du leroy hl"), (20, "delibere de"), (25, "[s]uire"), (37, "du tout son parti")],
+    30: [(1, "e"), (10, "pres du leroy hl"), (20, "delibere de"), (25, "suire"), (37, "du tout son parti")],
 }
 
 
