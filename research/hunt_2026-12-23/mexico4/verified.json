@@ -1,0 +1,23 @@
+[
+ {
+  "n": 0,
+  "title": "Lt. Col. Abraham Bandala, Querétaro, to the Minister of War, letter-cipher telegram composed by an unnamed agent, 3 November 1876",
+  "verdict": "corrected",
+  "changes": "Rank (Lt. Col., not Gen.), true author, 48 letters not 47, doubtful signs named, context, key_check with controls, duplicates.",
+  "evidence": "Scan p. 293 transcribed before the finder's copy was opened; differs only in r/v, c/e, t/l. pp. 280 and 295 read. No reading or answer on pp. 256-315. Native scan is 500 px wide, so the letter forms cannot be settled better."
+ },
+ {
+  "n": 1,
+  "title": "José Vargas, Celaya, to the Minister of War, letter-and-figure cipher telegram, 23 October 1876",
+  "verdict": "corrected",
+  "changes": "45 or 46 signs, doubtful d and r/t named, context of pp. 34 and 42, key_check with controls, duplicates.",
+  "evidence": "Scan p. 41 transcribed before the finder's copy was opened; differs in one doubtful sign (d) and one r/t. Note under it: 'Enterado de su parte en cifra. Escobedo'. No answer quoting the text on pp. 16-75."
+ },
+ {
+  "n": null,
+  "title": "Key material the lane had not applied: catalogue 10820, 11445, 11446, 11447",
+  "verdict": "applied",
+  "changes": "attach.json: results added.",
+  "evidence": "Scherer: 155 values from 1912-13 (../mexico5/scherer_1912_values.tsv, scherer_apply.py) give 3 of 27 code words in 11445, 0 of 13 in 11446, 1 of 8 in 11447: all stay unread. The book is one-part, so the script gives alphabetical limits for the rest. Camacho: 92 values from the September 1902 clear texts (../mexico5/camacho_1902_values.tsv, camacho_apply.md): 10823 and 10824 now read in good part, 10820 in part, 10825 not. 11423-11438 are in the same code and were not worked through."
+ }
+]

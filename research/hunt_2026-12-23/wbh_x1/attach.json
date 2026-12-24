@@ -1,0 +1,51 @@
+[
+ {
+  "id": 9586,
+  "title": "UTES no. 518, sheet with 32 five-figure groups, possibly the missing opening of 9586",
+  "evidence": "The sheet (f. 413) comes just before 9586 (ff. 414-416), in the same hand and layout, with 'totehka' in clear, and closes with a diagonal stroke under its last row and no signature, so it may be a whole short message rather than a beginning; 9586 has no beginning. Opens 'nummer 518 stop utes 23131 02283 24833 66039'; ends 29122 88862 56038. If it belongs there, 9586 is UTES traffic like 9583-9585. The join is likely, not proved. Second reader: 32 groups counted on the sheet (4, 6, 6, 5 with 'totchka', 6, 5), not 40.",
+  "shelfmark": "CAW-WBH I.301.8.653, part 4, PDF p. 26",
+  "link": "https://web.archive.org/web/20200703192750id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_4.pdf#page=26"
+ },
+ {
+  "id": 6595,
+  "title": "Karakhan in Moscow to Aralov at Angora, no. 4131, 23 November 1922, 92 words",
+  "evidence": "Same correspondents, direction and weeks as 6595 (no. 3531, 6 December 1922), with the counters 00050 and 00075 that also stand in the Angora traffic. No REBUS on the sheet. Opens 88507 24826 36265 80048 61579; ends 15862 61176 92149 39173.",
+  "shelfmark": "CAW-WBH I.301.8.653, part 3, PDF p. 120",
+  "link": "https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=120"
+ },
+ {
+  "id": 6356,
+  "title": "To Karakhan in Moscow, 'Moscou No 187', French typed copy (sender not named; Aralov at Angora inferred)",
+  "evidence": "Heading 'Moscou No 187 par priorité Markom indeh Karakanon' (Narkomindel, Karakhan); the closing reads '24138 20016 Kolxni kow', no name of Aralov on the sheet; 20016 is circled with 'RAS' in pencil. About 150 places in 16 rows with gaps. It is not 6287, also no. 187, which opens 88550 39174. Opens 88875 1802. 94972 43941 59616; ends 24138 20016, and 20016 also ends 6234 (no. 171) and 9512. Date not on the sheet. Attached by circuit and closing group, not by a key.",
+  "shelfmark": "CAW-WBH I.301.8.653, part 4, PDF p. 61",
+  "link": "https://web.archive.org/web/20200703192750id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_4.pdf#page=61"
+ },
+ {
+  "id": 6354,
+  "title": "Aralov at Angora, no. 185, tail, 'Twer de raz'",
+  "evidence": "33 groups, 'Twer de raz' at head and foot; ends '20056 = nr 185 angora aralow = mil gsl'. The margin date reads 4/II (or 4/10); the February 1923 date rests on the station-log order between nos. 183 (6355) and 181 (6354), not on the sheet. Opens 65288 56667 68118 66620; ends 63441 85476 54232 20056.",
+  "shelfmark": "CAW-WBH I.301.8.653, part 4, PDF p. 86",
+  "link": "https://web.archive.org/web/20200703192750id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_4.pdf#page=86"
+ },
+ {
+  "id": 6519,
+  "title": "Angora to Sevastopol, beginning missing, French listening post R1915, December 1922",
+  "evidence": "Same circuit and direction as 6519. Contains the counters 00050 and 00075. Opens 32206 37272 39518 68719 01292. The post notes that it is sent by the Russian mission at Angora.",
+  "shelfmark": "CAW-WBH I.301.8.653, part 4, PDF p. 73",
+  "link": "https://web.archive.org/web/20200703192750id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_4.pdf#page=73"
+ },
+ {
+  "id": 12052,
+  "title": "Berlin to the German consulate general at Tiflis, no. 31, 3 February 1923, signed Hauschild",
+  "evidence": "Attached by circuit only (Auswärtiges Amt to Tiflis). The message is fourteen months later than the group and shares no more groups with the indexed German messages than chance (2 of 19), so the code may be another. About 20 groups: 02155 07002 43060 50065 21071 09102 ... 72434 00000 24804.",
+  "shelfmark": "CAW-WBH I.301.8.653, part 4, PDF p. 97",
+  "link": "https://web.archive.org/web/20200703192750id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_4.pdf#page=97"
+ },
+ {
+  "id": 6244,
+  "title": "Chicherin to Litvinov in Copenhagen, cipher dispatch no. 344 (written 244), 19 February 1920, beginning missing (station 10 log 74)",
+  "evidence": "Probably in the column order of 6244 (width 29), which is also the order of 6282, 9473 and 9504. The indicator words 'senyat dewjat vosem schestj' end in 986, and in the 22 telegrams of targets/rossia1920 compared (indicator in NOTES.md against ciphertext.txt) the last three figures of the indicator equal the letter count; 986 = 29 x 34, so every column holds 34 letters. The sheet has 889 letters, so about 100 (20 groups) are lost at the front: the first three columns read out (7, 11 and 14 in the 6244 order). A chain fit of column offsets (tests/second_reader/dp3.py, dp4.py) gives the 6244 order a trigram score of -2.92 per letter against -3.24 for the best of the other 63 held orders and -3.24 for the best of 40 shuffled width-29 orders; read ROSSIA telegrams score about -2.4. In the pairwise test, 7 to 10 of the 22 plaintext-adjacent column pairs of the 6244 order (two alignments) are each column's best partner among 26. Fragments such as zapros, nazyva-, perehod, dal'she, budeni-, predlo-, kooperat-, zavtra appear, but no sentence reads: not read. Attached because the system is held, not counted as a new key. Opens lllio llgii eomka tsote; ends eenod epreu xpass spanes.",
+  "shelfmark": "CAW-WBH I.301.8.653, part 3, PDF pp. 24-25",
+  "link": "https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=24"
+ }
+]

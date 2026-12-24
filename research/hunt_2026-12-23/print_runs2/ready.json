@@ -1,0 +1,468 @@
+[
+ {
+  "title": "Jan Andrzej Morsztyn to Krzysztof Grzymułtowski, Warsaw, 27 January 1670: two number passages the editor could not read",
+  "year": 1670,
+  "date": "27 January 1670",
+  "correspondents": "Jan Andrzej Morsztyn (Morstin), Crown Grand Treasurer → Krzysztof Grzymułtowski, castellan of Poznań",
+  "place": "Warsaw (place of receipt not stated)",
+  "language": "Polish",
+  "region": "Poland-Lithuania",
+  "period": "1651-1700",
+  "shelfmark": "Ossolineum, MS 245, p. 246 (old copy; shelfmark as cited in the print, manuscript not seen)",
+  "folio_note": "Printed in Acta historica res gestas Poloniae illustrantia (Sobieski papers, part 2, 1881), preface pp. VI-VII. Two runs of numbers, 10 and 8 groups, in a clear letter.",
+  "cls": "B",
+  "importance": 3,
+  "solvability": 1,
+  "difficulty": 5,
+  "status": "Printed bare. The editor says the cipher had never been read and that he tried and failed.",
+  "why": "The 'suspect letter' of the Crown Treasurer. The editor blames its number passage for the tumult against Grzymułtowski at the Środa sejmik.",
+  "score_note": "Only 18 groups, in a careless copy, so it needs a key or a sibling letter. The editor supposed three ranges: letters, syllables, names.",
+  "verify": "Check Listy Jana Andrzeja Morstina, ed. S. Ochmann-Staniszewska (2002), not seen. Look for other copies of the letter in 1670 miscellanies, and for a Morsztyn-Grzymułtowski key. Compare catalogue 441 and 440.",
+  "source": "Acta historica res gestas Poloniae illustrantia, Sobieski papers, part 2 (Kraków 1881), pp. V-VII",
+  "links": [
+   {
+    "label": "Preface p. VI (scan)",
+    "href": "https://archive.org/details/actahistoricare09ulangoog/page/n15/mode/1up"
+   },
+   {
+    "label": "Preface p. VII, the cipher (scan)",
+    "href": "https://archive.org/details/actahistoricare09ulangoog/page/n16/mode/1up"
+   }
+  ],
+  "access": "online",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-23",
+   "by": "Claude Opus 5.6 swarm, lane print_runs2",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "Page images n15 and n16 (pp. VI-VII) opened 23 Dec 2026",
+    "extent": "18 groups in two runs of 10 and 8",
+    "cipher": "242, 60, 220, 13, 252, 244, 224, 3. 214, 60 [clear: też my z drugiemi strony bardzo dobrze.] 620. 12, 113, 69, 44, 60, 47, 226."
+   },
+   "prior_art": {
+    "decode": "known.py (DECODE dumps included) on Morsztyn, Morstin, Grzymułtowski, Ossol 245 and the date: only the Morsztyn-Lubomirski letters R7517-R7519 of the 1660s, other letters.",
+    "tomokiyo": "Cached Cryptiana pages in the repo, through known.py: nothing. The site was not queried for this item.",
+    "lasry": "Nothing in the repo's Lasry material, through known.py.",
+    "edition": "The editor (preface pp. V-VI) writes that he tried and could not read it, and that the partial keys he had made from Radziwiłł's letters to Aleksander Lubomirski (1668) and Sobieski's to his wife (1670) do not fit.",
+    "literature": "One web search in Polish found no reading. The 2002 edition of Morsztyn's letters was not seen."
+   },
+   "key_check": "No key for this pair is held in the project. The editor's failed tests are quoted above; no test was run here. Second reader, 23 Dec 2026: pages VI-VII and the errata there checked; 18 groups are too few to attack without a key.",
+   "duplicates": "Catalogue 441 (Morsztyn to Lubomirski, 1662, continuous digits) and 440 (Radziwiłł to Lubomirski, 1669) are other letters. The same page is also in the copy actahistoricare08ulangoog.",
+   "searches": [
+    {
+     "query": "known.py: Morsztyn, Morstin, Grzymułtowski, Ossol 245, 27 January 1670",
+     "result": "no record of this letter"
+    },
+    {
+     "query": "Web: Morsztyn, Grzymułtowski, 27 stycznia 1670, szyfr, sejmik średzki",
+     "result": "nothing on this letter or a reading of it"
+    }
+   ]
+  }
+ },
+ {
+  "title": "James Craggs in Barcelona and Marlborough in Brussels, 1709: code passages left bare in the printed Dispatches",
+  "year": 1709,
+  "date": "26 January and 29 April 1709",
+  "correspondents": "James Craggs → Duke of Marlborough; Duke of Marlborough → James Stanhope",
+  "place": "Barcelona; Brussels",
+  "language": "English",
+  "region": "England",
+  "period": "1701-1800",
+  "shelfmark": "Marlborough papers; original shelfmarks not checked. Printed in Murray, Letters and Dispatches of John Churchill, vol. IV, pp. 408-409 and 413-414 (note)",
+  "folio_note": "Craggs, 29 April 1709, new style (extract): 25 groups up to 2165, bare. Marlborough to Stanhope, 26 January 1709: six bare groups, with three other passages of the same letter glossed in print.",
+  "cls": "B",
+  "importance": 3,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "Printed bare. The two letters share groups 206, 252, 293, 471 and 718, so one code is likely; some values are given by the glosses in the Stanhope letter.",
+  "why": "Craggs reports to Marlborough on the court of Charles III in Spain and the administration of Limburg.",
+  "score_note": "A code of over 2,000 groups and only 31 bare groups. It needs the key, which may survive with the deciphered Craggs letters of 1708-09.",
+  "verify": "Test the key that the British Library catalogue reports in Add MS 61517, ff. 15-16v and 39-40v (Craggs to Sunderland, 1708-09). Look for the received letter among the Craggs letters in the Blenheim papers.",
+  "source": "G. Murray (ed.), Letters and Dispatches of John Churchill, First Duke of Marlborough, vol. IV (1845)",
+  "links": [
+   {
+    "label": "Craggs, p. 414 note (scan)",
+    "href": "https://archive.org/details/lettersanddispa00ofgoog/page/n432/mode/1up"
+   },
+   {
+    "label": "Marlborough to Stanhope, p. 409 (scan)",
+    "href": "https://archive.org/details/lettersanddispa00ofgoog/page/n427/mode/1up"
+   }
+  ],
+  "access": "online",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-23",
+   "by": "Claude Opus 5.6 swarm, lane print_runs2",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "Page images n426, n427 and n432 opened 23 Dec 2026",
+    "extent": "25 bare groups (Craggs) and 6 bare groups (Marlborough)",
+    "cipher": "676. 2048. 471. 2165. 662 ... 215. 106. 206. 753. 718."
+   },
+   "prior_art": {
+    "decode": "known.py (DECODE dumps included) on Craggs, Stanhope and Marlborough: neither letter.",
+    "tomokiyo": "Cached Cryptiana pages, through known.py: neither letter. The site was not queried for this item.",
+    "lasry": "Nothing in the repo's Lasry material, through known.py.",
+    "edition": "Murray prints both passages without a reading; he glosses three other passages of the Stanhope letter.",
+    "literature": "One web search found nothing on these passages."
+   },
+   "key_check": "No key held in the project. The glosses give 1357 = King of France, and 'despair', 'being able to keep his grandson on' and 'the throne' for 206-398, 190-107 and 47-262. The Add MS 61517 key was not seen. Second reader, 23 Dec 2026: the shared groups 206, 252, 293, 471 and 718 confirmed; the glosses stand over whole phrases, so few single values are certain and the bare passages do not read.",
+   "duplicates": "Catalogue 8819 (Add MS 61517, letters to Dubois, 1717-18) is another correspondence.",
+   "searches": [
+    {
+     "query": "known.py: Craggs, Stanhope, Marlborough, Add MS 61517",
+     "result": "catalogue 8819 only, another correspondence"
+    },
+    {
+     "query": "Web: Craggs to Marlborough, Barcelona, April 1709, cipher",
+     "result": "nothing on this passage"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Sir Robert Walsh to Charles II, 30 August 1656: names left in figures in the Clarendon calendar",
+  "year": 1656,
+  "date": "[1656?] 30 and 31 August, old style",
+  "correspondents": "Sir Robert Walsh (Welsh) → Charles II",
+  "place": "Not stated (England implied)",
+  "language": "English",
+  "region": "England",
+  "period": "1651-1700",
+  "shelfmark": "Bodleian Library, Clarendon State Papers; Calendar vol. III, nos. 514 and 515 (volume and folio of the manuscript not checked)",
+  "folio_note": "Seven names spelled in one- and two-digit figures (45 groups) and eight unresolved code numbers from 154 to 931 left in the calendar's summary. No. 515 is a second copy by the same writer.",
+  "cls": "B",
+  "importance": 3,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "The calendar resolves only 213 as Cromwell and prints the other figures as they stand.",
+  "why": "Walsh names the person who 'betrayed the business', and officers of a county who were ready to change sides. The King's court later examined Walsh as a suspected agent of Cromwell.",
+  "score_note": "Only 45 spelling groups over about 34 values, but the names are historical persons with rank and county given. The manuscripts, which may carry more cipher, were not seen.",
+  "verify": "Open the two manuscripts at the Bodleian: a decipherment may stand between the lines. Try the spelled names in other letters of the same calendar volume (Hopton, Sydenham, Musgrave) as a key; that test was not made.",
+  "source": "W. D. Macray (ed.), Calendar of the Clarendon State Papers, vol. III (1876), p. 169",
+  "links": [
+   {
+    "label": "Calendar III, p. 169 (scan)",
+    "href": "https://archive.org/details/calendarofclaren03bodluoft/page/n188/mode/1up"
+   }
+  ],
+  "access": "online",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-23",
+   "by": "Claude Opus 5.6 swarm, lane print_runs2",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "Page image n188 (p. 169) opened 23 Dec 2026; manuscript not seen",
+    "extent": "45 spelling groups in seven names and 8 unresolved code numbers",
+    "cipher": "11. 27. 49. 35. 55. 49. 21. 36. 44. 71. ... 5. 57. 60. 74. 66. 71. 36."
+   },
+   "prior_art": {
+    "decode": "known.py (DECODE dumps included) on Robert Walsh and Robert Welsh: no hits.",
+    "tomokiyo": "Cached Cryptiana pages, through known.py: no hits. The site was not queried for this item.",
+    "lasry": "Nothing in the repo's Lasry material, through known.py.",
+    "edition": "Macray's calendar leaves the names in figures. The three-volume Clarendon State Papers (1767-86) was not checked for this letter.",
+    "literature": "One web search found nothing on this letter."
+   },
+   "key_check": "No key for Walsh is held in the project. Second reader, 23 Dec 2026: single shifted alphabets and an alphabetical homophonic table gave nothing better than shuffled controls. Walsh's letters nos. 405 and 412 in the same volume show no figures in the calendar.",
+   "duplicates": "A scan of catalogue.json for Clarendon items of 1650-62 shows other letters only. No. 515 repeats no. 514 and is counted once.",
+   "searches": [
+    {
+     "query": "known.py: Robert Welsh, Robert Walsh, Clarendon MS 52",
+     "result": "no hits"
+    },
+    {
+     "query": "Web: Sir Robert Walsh, Charles II, August 1656, cipher names, Clarendon",
+     "result": "nothing on this letter"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Three number strings printed in Louise Colet's Poésies by its anonymous publisher, Paris, 1842",
+  "year": 1842,
+  "date": "1842",
+  "correspondents": "Anonymous publisher (named in 1919 as Dr Quesneville) → Louise Colet and the readers of the edition",
+  "place": "Paris",
+  "language": "French",
+  "region": "France",
+  "period": "1801-1900",
+  "shelfmark": "Poésies de Mme Louise Colet (Paris, Lacrampe, 1842, 25 copies), last leaf; figures as reprinted in L'Intermédiaire des chercheurs et curieux, vol. 79, col. 225",
+  "folio_note": "57 digits in three strings of 8, 31 and 18, seen only in the 1919 reprint.",
+  "cls": "C",
+  "importance": 1,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "Reported in March 1919 as never deciphered. A later note in the same volume cites an 1842 letter by Quesneville saying that the figures only give the author's name; it prints no reading.",
+  "why": "A small puzzle in a famous luxury edition, whose secret publisher was the subject of gossip at the time.",
+  "score_note": "The meaning is roughly known, so the text is a check. Cut in threes, many groups fall between 129 and 530, and 129, 160, 225, 285 and 530 recur or nearly recur. The book is said to run to page 534, so page references are possible; not tested.",
+  "verify": "Check the figures on the last leaf of the 1842 edition (Gallica bpt6k54037484, not opened), then test page or line references for 'Quesneville'. Second reader, 23 Dec 2026: the strings seem to be run-together numbers, perhaps pages: 33, 49, 66, 85 and then 129, 160, 177, 225, 285 rise in order, and 160, 49, 33, 225, 129 and 285 return in the third string. Try the first letters of those pages.",
+  "source": "L'Intermédiaire des chercheurs et curieux, vol. 79 (1919), cols. 224-225 and 459",
+  "links": [
+   {
+    "label": "L'Intermédiaire, cols. 225-226 (scan)",
+    "href": "https://archive.org/details/lintermediairedeschercheursetcu79/page/n122/mode/1up"
+   },
+   {
+    "label": "L'Intermédiaire, col. 459, the later note (scan)",
+    "href": "https://archive.org/details/lintermediairedeschercheursetcu79/page/n239/mode/1up"
+   }
+  ],
+  "access": "online",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-23",
+   "by": "Claude Opus 5.6 swarm, lane print_runs2",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "Page images n122 (cols. 225-226) and n239 (cols. 459-460) opened 23 Dec 2026; the 1842 book itself not opened",
+    "extent": "57 digits in three strings, as reprinted in 1919",
+    "cipher": "33496685. — 129160177225285521530 1778365530. — 160493352225129285."
+   },
+   "prior_art": {
+    "decode": "known.py (DECODE dumps included) on Louise Colet: no hits.",
+    "tomokiyo": "Cached Cryptiana pages, through known.py: no hits. The site was not queried.",
+    "lasry": "Nothing in the repo's Lasry material, through known.py.",
+    "edition": "The 1842 edition was not opened.",
+    "literature": "L'Intermédiaire, vol. 79, col. 459, reports the general meaning (the publisher's name) without a reading. One web search found nothing more."
+   },
+   "key_check": "No key held.",
+   "duplicates": "None found in the catalogue or the leads.",
+   "searches": [
+    {
+     "query": "known.py: Louise Colet",
+     "result": "no hits"
+    },
+    {
+     "query": "Web: Louise Colet Poésies 1842 Quesneville chiffres cabalistiques",
+     "result": "nothing on the figures"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Edward Hyde to Prince Rupert, Bath, 27 May 1645: 27 number groups left bare by Warburton",
+  "year": 1645,
+  "date": "27 May 1645",
+  "correspondents": "Sir Edward Hyde → Prince Rupert",
+  "place": "Bath",
+  "language": "English",
+  "region": "England",
+  "period": "1611-1650",
+  "shelfmark": "Rupert correspondence; original shelfmark not checked (British Library, Add MS 18980-18982 are the likely volumes). Printed in Warburton, Memoirs of Prince Rupert, vol. III, pp. 92-94",
+  "folio_note": "One cipher passage on p. 93 about a person 'infinitely troubled' by orders from Court; the rest of the letter is clear.",
+  "cls": "B",
+  "importance": 4,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "Printed bare in 1849. No reading found.",
+  "why": "The future Lord Clarendon writes three weeks before Naseby about quarrels over command in the West.",
+  "score_note": "Short, and mostly word codes. It becomes readable if the royalist nomenclator with groups up to about 400 is found or rebuilt.",
+  "verify": "Open the manuscript: many of Rupert's letters carry a decipherment between the lines. Test together with Maurice's letter of 7 July 1645 and with Sloane MS 1519, f. 80.",
+  "source": "E. Warburton, Memoirs of Prince Rupert and the Cavaliers (1849), vol. III",
+  "links": [
+   {
+    "label": "Vol. III, p. 93 (scan)",
+    "href": "https://archive.org/details/memoirsofprincer03warbuoft/page/n106/mode/1up"
+   },
+   {
+    "label": "Vol. III, p. 94, date and signature (scan)",
+    "href": "https://archive.org/details/memoirsofprincer03warbuoft/page/n107/mode/1up"
+   }
+  ],
+  "access": "online",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-23",
+   "by": "Claude Opus 5.6 swarm, lane print_runs2",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "Page images n106 and n107 (pp. 93-94) opened 23 Dec 2026; manuscript not seen",
+    "extent": "27 groups in one passage of a clear letter",
+    "cipher": "194, 134, 240, 255, 329, 240, 225, 156 ... 330, 241, Mr. 100, 241, 391"
+   },
+   "prior_art": {
+    "tomokiyo": "His Rupert keys are used in targets/rupert; this letter is not mentioned there. The site was not queried for this item.",
+    "lasry": "Nothing in the repo's Lasry material, through known.py.",
+    "decode": "targets/rupert/decode_records.tsv and known.py: no record of this letter was matched. The 47 DECODE records from Add MS 18980-18982 were not opened again.",
+    "edition": "Warburton prints the numbers without a reading.",
+    "literature": "One web search on Hyde, Rupert, Bath and May 1645 found no reading."
+   },
+   "key_check": "The key tables of the repository's 1640s targets were run over the 27 groups by script: no table gave sense. The Nicholas-Rupert values of Tomokiyo were not tested. The range (28 to 399) matches Maurice's letter of 7 July 1645 (highest group 398), so one nomenclator is possible. Second reader, 23 Dec 2026: every key table (.tsv) in targets/ was run over the groups again; none gave sense.",
+   "duplicates": "Catalogue 11998 includes another Hyde letter to Rupert, Bristol, 2 April 1645 (Sloane MS 1519, f. 80), probably in a related cipher. Maurice's letter of 7 July 1645 is in targets/rupert.",
+   "searches": [
+    {
+     "query": "known.py: Hyde to Prince Rupert, Add MS 18982, 18981, Warburton",
+     "result": "no record of this letter"
+    },
+    {
+     "query": "Web: Edward Hyde to Prince Rupert, May 1645, cipher, Fox, Slingsby",
+     "result": "only the Sloane MS 1519 letter of 2 April 1645"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Sir Edward Nicholas to the Marquess of Ormond, Antwerp, 22 September 1651: 65 cipher groups printed without a reading",
+  "year": 1651,
+  "date": "22 September 1651, new style",
+  "correspondents": "Sir Edward Nicholas (signing 'Edward ap John ap Edward') → James Butler, Marquess of Ormond",
+  "place": "Antwerp",
+  "language": "English",
+  "region": "England",
+  "period": "1651-1700",
+  "shelfmark": "Ormonde papers, Kilkenny Castle (present shelfmark not checked). Printed in Historical Manuscripts Commission, Ormonde, New Series vol. I (1902), pp. 208-209",
+  "folio_note": "Clear letter with one long cipher passage; low numbers spell letters and numbers above about 100 stand for words, up to 523. 65 groups, 41 of them below 100.",
+  "cls": "B",
+  "importance": 3,
+  "solvability": 4,
+  "difficulty": 2,
+  "status": "Printed bare in 1902. No reading found.",
+  "why": "Nicholas reports rumours about shipping and a meeting just before the news of Worcester was certain.",
+  "score_note": "Short, but a key for this pair of correspondents is listed in the British Library and on DECODE.",
+  "verify": "Open DECODE R3071 (Egerton MS 2550, f. 31) and apply it. Look for sibling letters of 1651 in the Carte papers with a decipherment.",
+  "source": "Calendar of the Manuscripts of the Marquess of Ormonde, New Series, vol. I (1902)",
+  "links": [
+   {
+    "label": "P. 208, heading (scan)",
+    "href": "https://archive.org/details/calmarqormonde01greauoft/page/n223/mode/1up"
+   },
+   {
+    "label": "P. 209 (scan)",
+    "href": "https://archive.org/details/calmarqormonde01greauoft/page/n224/mode/1up"
+   }
+  ],
+  "access": "online",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-23",
+   "by": "Claude Opus 5.6 swarm, lane print_runs2",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "Page images n223 and n224 (pp. 208-209) opened 23 Dec 2026",
+    "extent": "65 groups in one passage",
+    "cipher": "251 the 2, 7, 151 course 329, 364 some 164 that 277, 69, 318 ... 523, 327, 3, 32, 4, 8, 12, 21, 1."
+   },
+   "prior_art": {
+    "tomokiyo": "Cached Cryptiana pages, through known.py: nothing on this item. The site was not queried.",
+    "lasry": "Nothing in the repo's Lasry material, through known.py.",
+    "decode": "known.py (DECODE dumps included) on Nicholas to Ormond: no record of this letter. R3071 is a one-page key record, King and Nicholas to Ormonde.",
+    "edition": "The Historical Manuscripts Commission calendar (1902) prints the figures without gloss or note.",
+    "literature": "One web search found no reading. Carte's collections and the Nicholas Papers were not searched for this letter."
+   },
+   "key_check": "A likely key survives: British Library, Egerton MS 2550, f. 31 (DECODE R3071), 'The King; Sir Edward Nicholas' to Ormonde. It was not seen or tested. The key printed on p. 293 of the same volume (1-3 k, 19-21 q ...) belongs to a letter of 1653-54 and gives no sense here in its low numbers. Second reader, 23 Dec 2026: shifted alphabets, an alphabetical homophonic table and every key table (.tsv) in targets/ gave no reading.",
+   "duplicates": "targets/ormonde covers the Maltravers letters of 1634-35 in the same volume and only mentions pp. 209-214. No catalogue entry or lead for this letter.",
+   "searches": [
+    {
+     "query": "known.py: Nicholas to Ormond, Sir Edward Nicholas, ap Edward",
+     "result": "no record of this letter; key record R3071"
+    },
+    {
+     "query": "Web: Nicholas to Ormond, Antwerp, September 1651, cipher",
+     "result": "no reading; British Library entry for Egerton MS 2550, keys to ciphers used by Nicholas"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Willem Nieupoort and Johan de Witt, Westminster and The Hague, April to November 1655: number-cipher passages printed without a reading",
+  "year": 1655,
+  "date": "2 April, 29 October and 19 November 1655",
+  "correspondents": "Willem Nieupoort, ambassador in England ↔ Johan de Witt",
+  "place": "Westminster; The Hague",
+  "language": "Dutch",
+  "region": "Low Countries",
+  "period": "1651-1700",
+  "cls": "B",
+  "shelfmark": "Nationaal Archief 3.01.17 (Archief Johan de Witt); the original was not looked up. Printed in Brieven geschreven ende gewisselt tusschen den heer Johan de Witt ... (1723-25), vol. III, pp. 36, 134, 141-142",
+  "folio_note": "Both directions. Numbers 1-99 appear to spell letters; numbers above about 100 stand for persons and places. That the April letter uses the same table as the two autumn letters is assumed, not shown. On p. 141 the print runs several figures together (8913150). In the April letter 81 92 18 and 79 90 16 stand before two code numbers and differ by 2 throughout, perhaps the same short word in neighbouring homophones.",
+  "importance": 3,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "Printed bare in the 1720s. No reading found.",
+  "why": "Private letters on Cromwell, France and Sweden in the year of the Anglo-French treaty.",
+  "score_note": "Short runs with many homophones; the clear Dutch around them limits the sense.",
+  "verify": "Search 3.01.17 for the originals with interlinear readings, and Thurloe for intercepted copies.",
+  "source": "Brieven geschreven ende gewisselt tusschen den heer Johan de Witt, vol. III",
+  "links": [
+   {
+    "label": "P. 36",
+    "href": "https://archive.org/details/brievengeschreve03witt/page/n85/mode/1up"
+   },
+   {
+    "label": "P. 134",
+    "href": "https://archive.org/details/brievengeschreve03witt/page/n183/mode/1up"
+   },
+   {
+    "label": "P. 141",
+    "href": "https://archive.org/details/brievengeschreve03witt/page/n190/mode/1up"
+   },
+   {
+    "label": "P. 142",
+    "href": "https://archive.org/details/brievengeschreve03witt/page/n191/mode/1up"
+   }
+  ],
+  "access": "online",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-23",
+   "by": "Claude Opus 5.6 swarm, lane print_runs2",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "Vol. III, page images n85 (p. 36), n183 (p. 134), n190 (p. 141) and n191 (p. 142) opened 23 Dec 2026",
+    "extent": "About 85 letter groups and a dozen three-digit code numbers in three letters",
+    "cipher": "4, 74, 22, 19, 24, 52, 82, 41, 5, 26, 36, voor een 53, 37, 50, 39, 77, 80, 12, 70 ..."
+   },
+   "prior_art": {
+    "tomokiyo": "Local copy searched through known.py: not listed.",
+    "lasry": "Local copy searched through known.py: not listed.",
+    "decode": "known.py (DECODE dumps included) with the names: no record of these passages.",
+    "edition": "The edition of 1723-25 prints the figures without a reading or note. Fruin's and Japikse's Brieven van/aan Johan de Witt were not searched.",
+    "literature": "One web search found no reading or key."
+   },
+   "key_check": "The table of 1653-54 (targets/beuningen1653/key.tsv, letters 4-65) does not fit: single figures here run to 99. A letter of early 1655 in the same volume says De Witt had a key running to 357 and asks for the rest. That key was not found. Second reader, 23 Dec 2026: not the shifting 24-letter alphabet that reads the De Witt letters of 1659-1666; a table in alphabetical order, both directions, scored no better than shuffled controls; no key table (.tsv) in targets/ fits.",
+   "duplicates": "Catalogue 11842 (1653) and 2797 are other letters under the 1653 table. No entry for these letters.",
+   "searches": [
+    {
+     "query": "known.py: Willem Nieupoort, 1655",
+     "result": "no hit on these letters"
+    },
+    {
+     "query": "Web: Willem Nieupoort, 1655, Johan de Witt, cijferschrift, sleutel, ontcijferd",
+     "result": "nothing on the cipher"
+    }
+   ]
+  }
+ }
+]
