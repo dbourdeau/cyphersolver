@@ -1,6 +1,6 @@
 # canales1878: Servando Canales to the Ministry of War, Camargo and Matamoros, April-July 1878 (catalogue 11485)
 
-Status: in progress. Read in part: 187 of 215 cipher words (87.0%). The Canales telegrams of exp. 9925 are still to be tried with this key.
+Status: read in part, open avenues. 187 of 215 cipher words read (87.0%, strict count of 24 Dec 2026; no counted telegram under 60%). The Canales telegrams of exp. 9925 were tried on 24 Dec 2026 (rerun): all are of 1879 and in another number table, so none is a sibling in this key and none is the rectified telegram of 13 July 1878.
 
 Six cipher telegrams of General Servando Canales are decoded with
 every slip marked: by the key alone 177 of 215 cipher words sure (82.3%), 34 probable, 4 holes. Two of the six have a decipherment of the
@@ -165,20 +165,62 @@ Washington.
 
 - Four runs, "edocoaoln" (A), "oti" and "64 5 7" (S14), "uae" (S29) - blocker: workable; the figures are as written on the scan, so
   they are slips of the clerk; a second reader may see the word.
-- 24 probable words in A, S14, S42 and H - blocker: workable; slips of the clerk that the key alone does not settle.
-- Other Canales telegrams in exp. 9925 (PDF p. 2-4, 15-16, 25, 33-34, 40, 47) - blocker: workable; not yet tried with this key.
+- 13 probable words in A, S14 and S42 - blocker: workable; slips of the clerk that the key alone does not settle.
+- The 11 probable words of H (13 July) - blocker: workable; the figures were checked again on the scan on 24 Dec 2026 and
+  are as written (slips of the clerk of 1878; the ministry itself could not read this telegram). H alone has more holes
+  than the 10 the whole target may have at 95% (205 of 215). What would close it: the rectified telegram the ministry
+  asked for on 22 July 1878, or Canales's draft. It is not in exp. 9921 or exp. 9925; another file of the series
+  XI/481.4 for July-August 1878 may hold it (not searched: the series has no item-level index online that was found).
 
 ## Escalation
 
-- [ ] siblings: the telegrams of 7 June and 5 July in the same file are used; those of exp. 9925 are not tried yet.
+- [x] siblings: the telegrams of 7 June and 5 July in the same file are used. Exp. 9925 (59 PDF pages, SHA-256 97eaca87...) opened on 24 Dec 2026 (rerun): its Canales telegrams (9 Apr 1879, PDF p. 2-4, with a decipherment of the time on p. 5; 5 Apr 1879, p. 33-34, with its decipherment on p. 35-36; 12 Apr 1879, p. 10, all in clear; 13 Jun 1879, p. 56; PDF page numbers, not the stamped folios) are of 1879 and use numbers up to 97 (77, 87, 94, 97 ...), outside this key's 1-59, so they are in another table and are not counted here. No telegram of July-August 1878 by Canales is in it.
 - [x] clear-pages: all 49 pages looked at; five decipherments of the time found.
 - [x] known-keys: the key of `mierteran1879` (exp. 9925) is a different system.
-- [ ] print: no edition searched.
+- [x] print: 24 Dec 2026 web search (Canales, Naranjo, Piedras Negras, Zamacona; FRUS 1878; the UNAM Porfirio Díaz archive volumes) found other Canales telegrams of 1878 in clear, none of these six. Narváez, "Algunos ejemplos de criptografía militar mexicana (1860-1879)", *Historia Mexicana* 65/2 (2015), works on AHSEDENA telegrams; historiamexicana.colmex.mx was refused by the session's network allowlist, so whether it prints exp. 9921 is not checked. Rerun of 24 Dec 2026: historiamexicana.colmex.mx answers with a Cloudflare bot check (HTTP 403; needs a browser, none in this session); the copies at revistas.colmex.mx, redib.org, doaj.org and www.scielo.org.mx are refused by the session's network allowlist. The catalogue vetting of 21 Dec 2026 (entry 11485, `vetting.searches`) records the article as read in full: it reads telegrams of Carrillo (1869), Larrañaga (1869) and Escobedo (1870) from exp. 9288, two of 1876 from exp. 11632 and one of 1879 from exp. 9924, not exp. 9921; the search snippets seen here (Ayestarán 1860, Carrillo 1869) agree. Not re-read in this session.
 - [x] key-rebuild: 59 values, 47 of them borne out by four more pairs.
-- [x] retry: every figure checked again on the scan on 23 December 2026.
+- [x] retry: every figure checked again on the scan on 23 December 2026. On 24 Dec 2026 every unread run was tried again
+  by script (`scripts/c_holes.py`: every regrouping of its digits, every one-group substitution and every one-group drop,
+  decoded with `key.tsv` and looked up in `lang/lexicons/es.json.gz`): 64 5 7 as 6 45 7 gives *a la* ("ayudarles a la
+  operación de la Sierrita"), 4 5 9 as 45 9 gives *le*; both change the groups as written, so they stay probable (holes on
+  the strict count). 2 33 13 and the run of A give nothing that fits.
+
+## Escalation pass of 24 Dec 2026 (this project)
+
+Recount by the current word rule: 187 of 215 cipher words read (A 31/39, S14 27/32, S29 38/39 with the decipherment of
+p. 27, S42 21/24, S46 26/26 with that of p. 45, H 44/55). Unchanged. Nothing new could be read: the two sources that
+could move it (the scans of exp. 9921 and 9925 on memoricamexico.gob.mx; Narváez 2015 on historiamexicana.colmex.mx) were
+refused by the session's network allowlist. The offline retry of the holes is under Escalation, retry.
+
+## Escalation pass of 24 Dec 2026, rerun (this project)
+
+With memoricamexico.gob.mx now reachable: exp. 9921 downloaded again (SHA-256 a265c7e3..., unchanged) and exp. 9925 (97eaca87...).
+- Telegram H (p. 40) looked at again at 300 dpi on lines 2-4 and 7-8, which hold seven of its 11 probable words:
+  26 53 (*americanrr*), 38 6 5 3 33 (*baaotante*), 1 30 1 (*territoro*), 39 12 48 (*nacinal*), 50 1 38 (*pob*),
+  25 48 25 82 30 and 48 17 15 (*me encuentro*): the figures are as transcribed (82 stays doubtful). The other four
+  (*ameriuanos*, *ningún*, *punto*, *guarnecen*) were not looked at again in this pass; they were checked on 23 Dec 2026.
+  No count moves.
+- The run of A re-checked on p. 13 at 300 dpi: as transcribed (the runs of S14 and S29 were not looked at again). The two
+  4s of *utro* and *ludo* on line 3 are 4s, not barred 7s. The run 18 2 17 3 6 2 23 26 is underlined,
+  as is *Reynosa* on lines 6-7, so it may be the name of the place the fifty dragoons were sent to; no place name was
+  found that its letters (d o c o a o l n) give. Still a hole.
+- Exp. 9925: no telegram in this key (see Escalation, siblings), and not the rectified telegram of 13 July.
+- Narváez 2015: not reachable here (see Escalation, print); by the catalogue vetting of 21 Dec 2026 it does not treat exp. 9921.
+- Count unchanged: 187 of 215 (87.0%). The target meets the open-avenues tier (README Conventions, 9 Dec 2026): 87.0%
+  overall, lowest telegram A at 79.5%, key evidence from four pairs not used to build the key, siblings, clear pages,
+  known keys and print done. The write-up is drafted with an Open avenues section.
 
 ## Transcription doubts
 
 - 401 (p. 29, *fuerzas*) - read: 401; checked: image, decode, clear text of the time; a slip for 41.
 - 64 (p. 14) - read: 64; checked: image, decode; confirmed as written, outside the table.
 - 98 (p. 13) and 68 (p. 42) - read: 98 and 68; checked: image, decode; confirmed by a person on the review sheet.
+
+## Maintainer decisions, 24 Dec 2026
+
+Daniel Bourdeau delegated these decisions to the session on 20 Dec 2026 and asked that no one be contacted.
+- Written up in the "read in part, open avenues" tier at 187 of 215 (87.0%): the 13 July telegram's 11 probable
+  words need the rectified telegram, which is in neither file; other XI/481.4 files of July-August 1878 are unsearched.
+- Claims review of the page (24 Dec 2026) applied: the review credit of 23 Dec is a verification, not the
+  transcription (Brice Dudout's); the vowels take three numbers each; the run of 27 April is underlined from its
+  second group; the 24 Dec escalation pass is credited; the two telegram summaries count "by the key alone".

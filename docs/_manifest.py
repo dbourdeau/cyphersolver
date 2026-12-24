@@ -746,8 +746,8 @@ PAGES = [
          rights='Nationaal Archief, 3.01.14 (Oldenbarnevelt), inv. 2019, scans 57, 46 and 43 (CC0).'),
     dict(slug='brulart1615', label='Louis XIII to Br&ucirc;lart de L&eacute;on', year='1615&ndash;17', y=1615.71, place='Poitiers, Paris &rarr; Venice', st='found', stt='read by Tomokiyo',
          title='Louis XIII to Br&ucirc;lart de L&eacute;on in Venice, 1615 and 1617',
-         blurb='Two royal letters to the French ambassador in Venice (BnF fr. 18043 f. 83 and fr. 18044 f. 109, DECODE R2785 and R2786), partly in the Br&ucirc;lart de L&eacute;on cipher of 1615&ndash;18. Satoshi Tomokiyo reconstructed its key and read both letters in 2021; both letters carry a contemporary decipherment between the lines, transcribed here and checked against his key. No new decipherment was made here; a few symbols Tomokiyo left open are probably nulls.',
-         quote='&ldquo;retirer a Gennes&rdquo; (interlinear decipherment, 15 Sept 1615)',
+         blurb='Two royal letters to the French ambassador in Venice (BnF fr. 18043 f. 83 and fr. 18044 f. 109, DECODE R2785 and R2786), partly in the Br&ucirc;lart de L&eacute;on cipher of 1615&ndash;18. Satoshi Tomokiyo reconstructed its key in 2021; both letters carry a contemporary decipherment between the lines, transcribed here and checked against his key, and the cipher was decoded sign by sign with it: 171 of 185 cipher words read (R2785 128 of 132). The remaining signs of 1617 are not in the key; paired &theta; signs are read here as cancelling what stands between them.',
+         quote='&ldquo;retirer a Gennes&rdquo; (interlinear decipherment, September 1615)',
          rights='Biblioth&egrave;que nationale de France, via DECODE R2785'),
     dict(slug='andreae1616', label='Chymische Hochzeit inscriptions', year='1616', y=1616, place='Strassburg (printed book)', st='found', stt='already read',
          title='The inscriptions of the <i>Chymische Hochzeit</i>, 1616',
@@ -1320,8 +1320,8 @@ PAGES = [
          rights='St&aacute;tn&iacute; oblastn&iacute; archiv v Plzni, via DECODE R3811&ndash;R4736'),
     dict(slug='marburg1635', label='Marburg cipher report', year='1635&ndash;52', y=1635.5, place='Unknown &rarr; Hesse-Kassel', st='partial', stt='read in part',
          title='Cipher report to Hesse-Kassel, Thirty Years&rsquo; War',
-         blurb='An officer writing from a fortress asks to be excused. The key recovered from his fourteen lines of cipher at Marburg (R4500) reads the closing sentence. A second copy (R4536) carries a period decipherment that brings the total to 75 of 92 cipher words.',
-         quote='&ldquo;damit ich aus allen fall entschuldigt sein&rdquo;',
+         blurb='An officer writing from a fortress asks to be excused. A second copy of his fourteen lines of cipher (R4536) carries the period alphabet; applied to both copies it reads 78 of 91 cipher words.',
+         quote='&ldquo;die notturft dieser Vestung&rdquo;',
          rights='Hessisches Staatsarchiv Marburg, HStAM 4 d Nr. 1218, via DECODE'),
     dict(slug='kassel1637', footer_date='December 2026', label='Private list of alchemical signs', year='before about 1637', y=1637.0, place='Universit&auml;tsbibliothek Kassel', st='solved', stt='key from the ciphertext',
          title='A private list of alchemical signs with their names in cipher, Kassel, before about 1637',
@@ -1461,6 +1461,11 @@ PAGES = [
          blurb='Four telegrams from the northern border (SEDENA XI/481.4/9919, 9920 and 9922; catalogue 11481 and three more): late pay, a convoy at risk, columns sent against the rebels. Brice Dudout found the key from the clear words of one telegram and tested it on others that the Ministry had written out in clear. 111 of 134 cipher words.',
          quote='&ldquo;me piden dinero y a todos contesto que ya vendr&aacute;&rdquo;',
          rights='Text only: the SEDENA scans (Mem&oacute;rica M&eacute;xico) are linked, not reproduced; transcription, key, test and readings by Brice Dudout with Claude Opus 5.6 agents (PRs #3213, #3327)'),
+    dict(slug='canales1878', footer_date='December 2026', label='Canales 1878', year='April&ndash;July 1878', y=1878.4, place='Camargo and Matamoros &rarr; Mexico City', st='partial', stt='key from adjacent plaintext, in part',
+         title='Servando Canales to the Ministry of War, Camargo and Matamoros, 1878 (SEDENA XI/481.4/9921)',
+         blurb='Six cipher telegrams of General Servando Canales from the lower Rio Grande (catalogue 11485): Lerdist raids from Texas, no money to pay the troops, and on 13 July a warning that American forces were about to cross at Piedras Negras. The key comes from a telegram filed with its decipherment of the time. 187 of 215 cipher words.',
+         quote='&ldquo;incapaz de resistir un ataque formal&rdquo;',
+         rights='Text only: the SEDENA scan (Mem&oacute;rica M&eacute;xico) is linked, not reproduced; transcription, key, test and readings by Brice Dudout with a Claude agent'),
     dict(slug='diezgutierrez1878', footer_date='December 2026', label='D&iacute;ez Guti&eacute;rrez 1878', year='12&ndash;13 July 1878', y=1878.53, place='San Luis Potos&iacute; &rarr; Mexico City', st='partial', stt='key recovered based on plaintext from external sources, in part',
          title='Two telegrams on the rising in Nuevo Le&oacute;n, 1878 (SEDENA XI/481.4/9920)',
          blurb='The governor of San Luis Potos&iacute; reports rebels in Zaragoza: the town looted, a man shot, seven merchants carried off. Viktor Kvant took the key from a translated telegram in the same file. 63 of 67 cipher words.',
@@ -3564,9 +3569,9 @@ PAGES = [
          blurb='R&aacute;k&oacute;czi&rsquo;s own Latin letter, eight weeks after the Peace of Szatm&aacute;r, in a syllabic cipher with homophones (DECODE R483, misdated 7 June). His clerk deciphered it between the lines; the decipherment was transcribed, and the lost key rebuilt from it by alignment (224 codes, 70% of the clerk&rsquo;s letters reproduced).',
          quote='&ldquo;nos Regem extra dietam promulgatum &hellip; agnoscere non posse&rdquo;',
          rights='Manuscript: Magyar Nemzeti Lev&eacute;lt&aacute;r; images not reproduced because archive permission is required'),
-    dict(slug='henter1707', label='Hent&eacute;r to R&aacute;k&oacute;czi 1707', year='1707', y=1707.5, place='Constantinople &rarr; R&aacute;k&oacute;czi', st='partial', stt='existing decipherment, in part',
+    dict(slug='henter1707', label='Hent&eacute;r to R&aacute;k&oacute;czi 1707', year='1707', y=1707.5, place='Constantinople &rarr; R&aacute;k&oacute;czi', st='solved', stt='existing decipherment',
          title='Mih&aacute;ly Hent&eacute;r to Ferenc R&aacute;k&oacute;czi II, 8 July 1707',
-         blurb='A letter from R&aacute;k&oacute;czi&rsquo;s envoy at the Porte in a simple substitution (DECODE R496), catalogued with no decipherment and a placeholder date. A contemporary Hungarian decipherment is written between the lines; it was transcribed and checked against key values fixed from two sibling letters. About a fifth of the interlinear text stays uncertain where the hand overlaps the cipher.',
+         blurb='A letter from R&aacute;k&oacute;czi&rsquo;s envoy at the Porte in a simple substitution (DECODE R496), catalogued with no decipherment and a placeholder date. A contemporary Hungarian decipherment is written between the lines. Its alphabet, checked on a sibling letter (R533), was used to decode the cipher sign by sign: 126 of 128 cipher words read. The figures correct the interlinear: the pasha offered cannonballs, not grain, and the captive is Hent&eacute;r&rsquo;s son.',
          quote='&ldquo;ha Fels&eacute;ged hat vagy h&eacute;t ezer hadat a r&aacute;cok ellen k&uuml;ldene&rdquo;',
          rights='Manuscript: Magyar Nemzeti Lev&eacute;lt&aacute;r; images not reproduced because archive permission is required'),
     dict(slug='nunzio1718', label='Nunziatura di Spagna 1718', year='1718&ndash;20', y=1718.1, place='Rome &rarr; Madrid', st='found', stt='already solved; key extended',
@@ -3691,7 +3696,7 @@ PAGES = [
          rights='Archiwum Narodowe w Krakowie, Archiwum Sanguszk&oacute;w 406/1, via DECODE (restricted; detail shown with credit)'),
     dict(slug='mercier1761', label='La Touche and La Rivi&egrave;re 1761', year='1761', y=1761.45, place='Martinique &rarr; Versailles', st='partial', stt='read in part',
          title='La Touche and La Rivi&egrave;re to Berryer, Martinique, 12 June 1761',
-         blurb='A letter of the governor and the intendant of Martinique to the Navy minister (ANOM COL C8 A 64 f&deg; 1), catalogued as largely in cipher and never transcribed in clear. No key survives; a ciphertext-only solver failed its control and the 1765 Martinique key does not fit. The two-part code was rebuilt from the decipherment of the time written above a sibling letter of August 1761 and extended from context: 754 of 818 cipher numbers read as sense (92.2%), with about 40 single-use code words open.',
+         blurb='A letter of the governor and the intendant of Martinique to the Navy minister (ANOM COL C8 A 64 f&deg; 1), catalogued as largely in cipher and never transcribed in clear. No key survives; a ciphertext-only solver failed its control and the 1765 Martinique key does not fit. The two-part code was rebuilt from the decipherments of the time written above two sibling letters (August 1761 and October 1759) and extended from context: 206 of 410 cipher words (50.2%) rest on values from those decipherments; the rest use values from context, doubtful values or about 40 code words still open.',
          quote='&ldquo;trois mille barils de farines et douze cent barils de beuf; la farine &agrave; soixante livres le baril&rdquo;',
          rights='Manuscript rights: Archives nationales d&rsquo;outre-mer, via ANOM IREL'),
     dict(slug='r1875', label='Foscarini 1761', year='1761', y=1761.8, place='Escorial &rarr; Venice', st='found', stt='read at the time',
@@ -5141,6 +5146,11 @@ PAGES = [
          blurb='Two telegrams from Puebla (SEDENA XI/481.4/9925; catalogue 11487): three hundred men are ready to leave, but there is no money for their pay. A table of letters by tens and units, recovered from the ciphertext alone; 28 of 31 words sure, 8 of 10 on the telegram kept aside as a test. The minister&rsquo;s draft answer in clear agrees. Contributed by Brice Dudout.',
          quote='&ldquo;no lo han verificado por falta de dinero hasta para un d&iacute;a de socorro&rdquo;',
          rights='Text only: the SEDENA scan (Mem&oacute;rica M&eacute;xico) is linked, not reproduced; transcription, key, reading and translation by Brice Dudout with Claude Opus 5.6 agents (PR #3207)'),
+    dict(slug='ballesteros1908', footer_date='December 2026', label='Ballesteros to de la Vega 1908', year='17 June&ndash;12 July 1908', y=1908.49, place='Ciudad Ju&aacute;rez &rarr; General de la Vega', st='partial', stt='key from adjacent plaintext, in part',
+         title='Luis Ballesteros to General de la Vega, Ciudad Ju&aacute;rez, 1908 (SEDENA XI/481.4/14710)',
+         blurb='Nineteen cipher telegrams from Ciudad Ju&aacute;rez to the commander of the 2nd Military Zone during the border rising of June and July 1908 (catalogue 11489): arrests in El Paso, the attack on the customs post at Palomas, rumours of a thousand men against Ju&aacute;rez, prisoners brought in from Casas Grandes. The key comes from three telegrams deciphered in pencil at the time. 280 of 298 cipher words.',
+         quote='&ldquo;proceder&eacute; conforme se sirva ordenarme en caso de necesidad&rdquo;',
+         rights='Text only: the SEDENA scan (Mem&oacute;rica M&eacute;xico) is linked, not reproduced; transcription, key, test and first readings by Brice Dudout with a Claude agent; strict recount and escalation pass by this project'),
     dict(slug='gonzalezcosio1908', footer_date='December 2026', label='Ministry of War to Chihuahua 1908', year='27 June&ndash;13 July 1908', y=1908.5, place='Mexico City &rarr; Chihuahua', st='partial', stt='key recovered from the ciphertext alone',
          title='The Mexican Ministry of War to the commander at Chihuahua, June and July 1908',
          blurb='Ten telegrams of the Ministry of War during the Palomas rising (SEDENA XI/481.4/14710; catalogue 11488): troops to Casas Grandes, cartridges by rail, a report of a thousand men attacking Ciudad Ju&aacute;rez that the ministry does not believe. Key recovered from the ciphertext alone; a pencil decipherment on one telegram agrees on all 46 letter numbers. 149 of 180 word places read. Contributed by William L. L. Williams V.',
@@ -6945,6 +6955,8 @@ IMAGES['charles1878'] = None
 IMAGES['corona1871'] = None
 IMAGES['sapien1908'] = None
 IMAGES['trevino1878'] = None
+IMAGES['ballesteros1908'] = None
+IMAGES['canales1878'] = None
 IMAGES['diezgutierrez1878'] = None
 IMAGES['enriquez1879'] = None
 IMAGES['gonzalezcosio1908'] = None

@@ -1,6 +1,40 @@
 # Louis XIII to Brûlart de Léon, ambassador in Venice, 1615 and 1617 — BnF fr. 18043 f. 83–84, fr. 18044 f. 109–110 (DECODE R2785, R2786) — NOTES
 
-Status: in progress (write-up not refreshed).
+Status: read in part.
+
+**24 Dec 2026, escalation pass (this project).** Goal: the read bar. Result: **171 of 185 cipher words (0.924)**, up from
+168 of 191 (0.880); R2785 **read** (128 of 132, 0.970), R2786 read in part (43 of 53, 0.811). Class stays *read in part*:
+R2786 is under the bar and its residue has no key value. Credits unchanged (Tomokiyo's key; the contemporary decipherer).
+- Recount first, strict (README Conventions, the 16 Nov rule; hand count on the bold runs): 122/132 and 46/59, as recorded.
+- Sources fetched (scratchpad only, deleted after): Tomokiyo's key table (cryptiana louisxiii.htm); Gallica IIIF through
+  openapi.bnf.fr, fr. 18043 `btv1b90619879` views 84-85 (ff. 82v-84r), fr. 18044 `btv1b9061986w` views 114-115
+  (ff. 108v-110r), and the sibling cipher letters fr. 18044 f. 20v (view 25) and f. 168r (view 173). No host refused;
+  no browser needed.
+- **R2785, f. 83r-83v re-read sign by sign** against the glosses and the key (`texts/R2785_reading.md` notes, align
+  runs 4, 9, 15, 20, 22, 23): "autre" (gloss over the group 4,; Tomokiyo's "6 autre?" is queried); the supplied "[et]"
+  dropped (in neither the figures nor the gloss); "ceste" = ꝭ 31, ft (the 22 Oct figures were misread); "m'est
+  possible [...] [?lors] de propos" (gloss legible; y = m and p-o-s-s-i key values); "prenne part ausdictz" (w b q T);
+  "volontiers" and "luy" are clear words, "espoir" = e-s-p-o-i-r. 122 -> 128 of 132: **R2785 read** (0.970).
+- **R2786, θ is a bracket.** θ comes in pairs (109r r21/r22; 109v r8/r9, r11/r12, r22 twice) and is read as the "nul
+  between these two signs" pair that Tomokiyo documents for Sancy's ciphers of the same years (louisxiii.htm). Between the
+  r8/r9 pair stand 16, 21 ꝭ ₤ b i ψ / ꝁ ± f: no French, unglossed, now cancelled, and "inconvenients qui augmenteront de
+  toutes parts" joins up. Between the r11/r12 pair stands "en mesme temps" (key values; the decipherer left it
+  unglossed): cancelled, no longer counted (3 read words fewer). The clear words "C'est pourquoy" (109r) and "je vous
+  asseure" (109v r22) stand between θ pairs: clear decoys if the rule holds; kept in the text, the sentences read either
+  way. R2785's null lines begin and end with θ. Not settled: the θ after "laisse" (110r r1) has no partner, and the
+  rule is a judgement from the pattern, not a value written in a key. The third sign of 109v r10, read θ on 22 Oct, is a
+  crossed delete sign with a descender.
+- **R2786 row 21**: ƒ 35 29̄ m c ♀̶ ff = l-en-te-n-d-r-e, "l'entendre" (the decipherer: "l'Intention"); 7, ƒ 11̄ 75 =
+  au-t-re-ment, "autrement" (he wrote "aulcunement"). ƒ is l in the first word and t in the second: the key's ʄ and
+  crossed long s look alike in this hand, and the glossed sibling f. 20v has the same sign as l ("l'effect", "qu'ilz")
+  and as t ("continuer"). Row 23: after "Je" only the delete sign stands (not a word). f. 110r r1: "a penser" is a clear
+  word (read "6 a[?]" on 22 Oct). 46/59 -> 43/53 (0.811).
+- **Siblings f. 20v and f. 168r** (Puysieux, 31 Oct 1617 and 1618): f. 20v is fully glossed and confirms the values used
+  (‡ = o in "monde", ♀ = p, ꝗ = r, ✕ = u, ꝺ = c in "d'imprudence"); neither has θ, ♁ or ct, so they do not test the
+  bracket and give nothing for R2786's residue.
+- **Not covered by a held-out test**: the readings are from glosses plus Tomokiyo's key, not a key this project rebuilt,
+  and the θ rule was fitted on these letters; no fresh material with θ was found to test it.
+- R2785's date: Tomokiyo's page dates the letter 26 Sept 1615; the day is written "x6" (see the siblings block); left at 16.
 
 **23 Oct 2026, siblings step (escalation 0a).** Neighbours opened; nothing gives a decipherment or key of the residue,
 but two clear companion letters confirm two doubtful names, and the R2785 spaced-sign lines are now judged nulls.
@@ -143,20 +177,30 @@ cipher runs; the recorded 0.971 and 0.961 were measured on the whole reading wit
 
 ## Escalation (record)
 
-- [x] siblings: 23 Oct 2026, DECODE R2782-R2789 (unrelated) and the Gallica leaves next to both letters opened: Puysieux's clear companion letters (fr. 18043 ff. 85-86; fr. 18044 ff. 107-108, 111) confirm Manseau and Padavin; a further glossed Louis XIII letter in the same cipher (fr. 18043 f. 87, not on DECODE); no decipherment or key of the residue; R2785's spaced-sign lines judged nulls
-- [x] clear-pages: contemporary interlinear decipherment on the R2785 text page
-- [x] known-keys: Tomokiyo's 1615–18 key is the key of these letters
-- [x] print: louisxiii.htm checked
-- [x] key-rebuild: the key exists (Tomokiyo); 22 Oct 2026 θ identified as a null, no other change
-- [x] retry: 22 Oct 2026 (b17) the pages fetched, decipherments transcribed and checked with the key; both letters read
+- [x] siblings: 23 Oct 2026, DECODE R2782-R2789 (unrelated) and the Gallica leaves next to both letters opened: Puysieux's clear companion letters (fr. 18043 ff. 85-86; fr. 18044 ff. 107-108, 111) confirm Manseau and Padavin; a further glossed Louis XIII letter in the same cipher (fr. 18043 f. 87, not on DECODE); no decipherment or key of the residue; R2785's spaced-sign lines judged nulls. 24 Dec 2026: fr. 18044 f. 20v (glossed, confirms the sign values used) and f. 168r opened; no θ, ♁ or ct in them; ff. 184, 283, 315 not opened
+- [x] clear-pages: contemporary interlinear decipherment on both letters; 24 Dec 2026 re-read on the Gallica full-resolution images
+- [x] known-keys: Tomokiyo's 1615–18 key is the key of these letters; his table fetched and applied sign by sign on 24 Dec 2026
+- [x] print: louisxiii.htm checked (24 Dec 2026: its note on the cancel signs of Sancy's ciphers gives the θ bracket)
+- [x] key-rebuild: 22 Oct 2026 θ identified; 24 Dec 2026 θ read as a cancel-between bracket, ƒ as both l and t; no value can be rebuilt for ♁, ct, ꝁ, A, 5' or the curl from the few places they occur
+- [x] retry: 22 Oct 2026 (b17) both letters read from the glosses; 24 Dec 2026 every unread group retried in context on the Gallica images (R2785 6 holes filled; R2786 rows 8-12, 21-23 and f. 110r r1)
 
 ## Remaining gaps
 
-- R2786 f. 109v rows 9-11 / f. 110r row 1 outside the glossed words - blocker: no-key-material; no contemporary decipherment, no French under Tomokiyo's key with θ/φ as nulls, the companion Puysieux letters give the sense only (Tomokiyo: probably nulls)
-- R2785 f. 83v: three cramped glosses ("m'est possible", "[?lors] de [?propos]", "l'Equidray", the gloss after "ont este") - blocker: illegible; blotted on the DECODE and the Gallica full-resolution images, signs beneath ambiguous in the key, no sibling repeats the clauses
+- R2786 f. 109v rows 21-23 and f. 110r r1 (8 holes), the pair ꝁ b before "inconvenients" (1) and "de se [...] si avant engagez" (1) - blocker: no-key-material; the signs left (♁, ct, ꝁ, A, 5', the curl, 31̄) are outside Tomokiyo's key or stand alone, give no French with any value the key allows, the same cluster (♁, ct, б, 4) stands in R2785's null lines, the decipherer left them unglossed (his gloss over 31̄ ♀̶ ⊥, "trouveroi[t]" or "donnerois", is not what the signs spell), the glossed siblings f. 20v and f. 168r do not use them, and Puysieux's clear letters of 25-26 July give the sense only (Tomokiyo: probably nulls)
+- R2785 f. 83v: the [...] after "ont este", the signs ʄʃ after "possible", "[?lors]" and "[?l'Equidray]" (4 holes) - blocker: illegible; on the Gallica full-resolution image the gloss after "ont este" runs into the gutter and is cut, ʄʃ has no value in the key, the first letter of "lors" could be h, and "l'Equidray" is the decipherer's legible word over signs (ꝭ 91, x q B ʃ tt) that do not spell it with the key; no sibling repeats the clauses
 
 Closed: R2785 and R2786 had no plaintext in the repository; closed 22 Oct 2026 (b17), both read, texts/.
 Closed 23 Oct 2026 (siblings): R2785 f. 83v rows 17-18 and f. 84r row 2, judged nulls (see the siblings block); the clear name "[?Manjeaux]" = Manseau; R2786 "[?Padavin]" = Padavin.
+Closed 24 Dec 2026: R2785 "autre", "[et]", "ceste", "m'est possible ... de propos", "part ausdictz", "volontiers ... luy ... espoir"; R2786 the [16] [21] [...] of the inconvenients row (θ bracket), "l'entendre" and "autrement", the hole after "Je" (a delete sign), "a penser" (clear).
+
+## Transcription doubts
+
+- ƒ (R2786 109v r10, r21) - read: l in "la" and "l'entendre", t in "continuation" and "autrement"; checked: image, decode, transcription (glossed sibling fr. 18044 f. 20v uses the same sign for l and t); the reading follows the word the key values make
+- 81 or 31 (R2785 83v r9, before "possible") - read: est (31); checked: image, decode; the 3 of this hand is close to an 8, as in "ont 81,tt" = "ont este" (r11)
+- θ vs crossed delete sign (R2786 109v r10, third sign) - read: crossed delete sign; checked: image, decode (with it as θ the bracket would close on the glossed 'par la continuation'); it has a descender, θ has none
+- "a penser" (R2786 110r r1) - read: clear word; checked: image, decode (the line reads 'laisse [...] a penser [...] en son endroict'); written in the clear hand between cipher signs
+- "luy" (R2785 83v r12) - read: clear word; checked: image, decode ('fomentez par luy soubz espoir'); clear hand, not the cipher "suy" of 22 Oct
+- first letter of "[?lors]" (R2785 83v r9 gloss) - read: l, doubtful (h possible); checked: image, decode (ƒ ♀ g tt = l-o-r-s with ƒ as l); open
 
 ## 14 Nov 2026: full-texts pass, transcription split from the reading, key file
 
@@ -172,3 +216,16 @@ Closed 23 Oct 2026 (siblings): R2785 f. 83v rows 17-18 and f. 84r row 2, judged 
   align files do not agree and are kept as made: "est" is given for both 30 and 31, and 6 appears as "a" (R2786
   run 3) and as "autre" (R2785 run 4, citing the key).
 - No reading, state or figure changed.
+
+## Maintainer decisions, 24 Dec 2026
+
+Daniel Bourdeau delegated these decisions to the session on 20 Dec 2026 and asked that no one be contacted.
+- The paired-θ "cancel what stands between" reading is accepted as disclosed: a judgement from the pattern
+  (Tomokiyo's note on Sancy's ciphers), not tested on a held-out passage. The count 171 of 185 rests on it.
+- The day of R2785 stays open: written "x6", taken here as the 16th; Tomokiyo's page has the 26th, the docket
+  15 or 25. The profile's "15 Sep 1615" title and date are the catalogue's and were not changed.
+- Claims review of the page (24 Dec 2026) applied: θ wording in the glance box, the date line, credits
+  (Tomokiyo: key; the contemporary decipherment: reading), the treatise remark marked unchecked, "probably made
+  in the embassy" and Sancy's office cut, the quoted "nul", where the ten holes lie and why the four are open,
+  "probably nulls", the sabran1633 link, the 22 Oct θ sentence pointed at its revision, the extent chip
+  (fraction_read_unit words) and the card blurb in docs/_manifest.py.

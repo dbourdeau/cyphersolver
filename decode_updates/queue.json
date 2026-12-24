@@ -451,7 +451,7 @@
    "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "canales1878": {
-   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
+   "skip": "Not on DECODE (SEDENA, Mexico City, Operaciones Militares XI/481.4/9921; the catalogue vetting of 21 Dec 2026 searched the harvested DECODE dump for Mexic, SEDENA and the names: no record), so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "caracena1664": {
    "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
@@ -5004,7 +5004,9 @@
   "brulart1615": {
    "writeup": "https://cyphersolver.com/brulart1615.html",
    "key": {
-    "decode": "Tomokiyo's key file on R2785 and R2786 (DOC_2785_2021-Aug-10, DOC_2786_2021-Aug-10, same image: 'Brulart de Leon's Cipher (1615-1618)')"
+    "decode": "Tomokiyo's key file on R2785 and R2786 (DOC_2785_2021-Aug-10, DOC_2786_2021-Aug-10, same image: 'Brulart de Leon's Cipher (1615-1618)')",
+    "file": "targets/brulart1615/texts/key_checked.tsv",
+    "how": "Tomokiyo's table applied sign by sign on 24 Dec 2026; additions here: θ a cancel-between bracket (a judgement from its pairing in R2786), the f-like sign used for both l and t, as in the glossed sibling fr. 18044 f. 20v"
    },
    "cite": "S. Tomokiyo, 'French Ciphers during the Reign of Louis XIII', https://cryptiana.web.fc2.com/code/louisxiii.htm ('Brulart de Leon')",
    "fields": {},
@@ -5012,19 +5014,39 @@
     "R2785": {
      "decode_status": "Partially decrypted",
      "proposed": "Partially decrypted",
-     "note": "Read by Tomokiyo with his reconstructed key (2021); the text page in image 1 also carries a contemporary interlinear decipherment over most cipher runs. Origin Poitiers fits the clear text (the King held in the town by his eldest sister's illness, Sept 1615). Not re-deciphered here; metadata checked, nothing to correct. A different cipher from R2748 (Louis XIII to Sabran, 1631), with which it was grouped in the project's catalogue.",
-     "reading": null,
-     "reading_not_needed": true,
-     "transcription": [],
+     "note": "Louis XIII to Léon Brûlart, Poitiers, 16 Sept 1615 (date line 'le xvi jour de Septembre'; DECODE has 15 Sept, Tomokiyo's page 26 Sept; the docket reads 15 or 25). Clear French with cipher runs and a contemporary interlinear decipherment over most of them; transcribed here and checked run by run against Tomokiyo's key: 128 of 132 cipher words (97.0%); the spaced-sign lines at the foot of f. 83v and the head of f. 84r are nulls; four words open (a gloss cut at the gutter, the name '[?l'Equidray]'). Sibling not on DECODE: fr. 18043 f. 87, a further Louis XIII letter to Léon in the same cipher with a full interlinear decipherment (Poitiers, late Sept 1615).",
+     "reading": [
+      {
+       "file": "targets/brulart1615/texts/R2785_reading.md"
+      },
+      {
+       "file": "targets/brulart1615/texts/R2785_en.md"
+      }
+     ],
+     "reading_not_needed": false,
+     "transcription": [
+      "targets/brulart1615/texts/R2785_transcription.txt",
+      "targets/brulart1615/texts/R2785_align.tsv"
+     ],
      "sent": false
     },
     "R2786": {
      "decode_status": "Partially decrypted",
      "proposed": "Partially decrypted",
-     "note": "Read by Tomokiyo with his reconstructed key (2021); the few unread symbols are probably cancelled signs (his note). Not re-deciphered here; metadata checked, nothing to correct.",
-     "reading": null,
-     "reading_not_needed": true,
-     "transcription": [],
+     "note": "Louis XIII to Léon Brûlart, Paris, 25 July 1617. Clear French with cipher runs, most glossed by a contemporary decipherer; transcribed here and checked against Tomokiyo's key: 43 of 53 cipher words (81.1%). θ comes in pairs and cancels the signs between (f. 109v rows 8-9, 11-12); the last cipher rows of f. 109v and f. 110r row 1 keep signs outside the key, probably nulls (Tomokiyo's note). The decipherer's 'incommoditez', 'l'Intention', 'aulcunement' are 'inconvenients', 'l'entendre', 'autrement' in the figures.",
+     "reading": [
+      {
+       "file": "targets/brulart1615/texts/R2786_reading.md"
+      },
+      {
+       "file": "targets/brulart1615/texts/R2786_en.md"
+      }
+     ],
+     "reading_not_needed": false,
+     "transcription": [
+      "targets/brulart1615/texts/R2786_transcription.txt",
+      "targets/brulart1615/texts/R2786_align.tsv"
+     ],
      "sent": false
     }
    }
@@ -9080,7 +9102,7 @@
     "R4500": {
      "decode_status": "Partially decrypted",
      "proposed": "Partially decrypted",
-     "note": "German report to Hesse-Kassel. Cipher lines 8-14 were read with the reconstructed key. The period decipherment on R4536 supports 29 of 46 words in lines 1-7; 75 of 92 words read overall.",
+     "note": "German report to Hesse-Kassel. The period alphabet of the second copy (R4536) applied to both copies reads 78 of 91 cipher words (lines 1-7: 36 of 44; lines 8-14: 42 of 47); the 13 holes are mostly letters miswritten in both copies (Landtstand, put together from both copies, counts as a hole).",
      "reading": [
       {
        "file": "targets/marburg1635/r4536/l01-07_de.md",
@@ -21374,6 +21396,46 @@
      "sent": false
     }
    }
+  },
+  "henter1707": {
+   "writeup": "https://cyphersolver.com/henter1707.html",
+   "key": {
+    "file": "targets/henter1707/texts/mnl-g15-d80-f38_key.tsv",
+    "lang": "HU",
+    "how": "alphabet fixed by the contemporary interlinear decipherment on the leaf, checked on the sibling letters R533/R534"
+   },
+   "cite": "Benedek Láng, doctoral dissertation (C.Hen.01-03), https://real-d.mtak.hu/922/7/dc_758_13_doktori_mu.pdf",
+   "fields": {},
+   "records": {
+    "R496": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Decrypted",
+     "fields": {
+      "date": "8 July 1707",
+      "inline_plaintext": true,
+      "place": "Constantinople",
+      "sender": "Mihály Hentér",
+      "receiver": "Ferenc Rákóczi II"
+     },
+     "note": "A contemporary Hungarian decipherment is written between the cipher lines (inline plaintext, not flagged). Dated Constantinople, 8 July 1707 (not 1 January). One folio: letter on the recto, address on the verso. Same system as R533 (fol. 40) and R534 (fol. 46). The cipher was decoded sign by sign with the interlinear's alphabet (24 Dec 2026): 126 of 128 cipher words.",
+     "reading": [
+      {
+       "file": "decode_updates/decryptions/R496.txt"
+      }
+     ],
+     "transcription": [
+      "targets/henter1707/texts/mnl-g15-d80-f38_p1-2_cipher.tsv",
+      "targets/henter1707/texts/mnl-g15-d80-f38_p3-4_cipher.tsv"
+     ],
+     "sent": false
+    }
+   }
+  },
+  "ballesteros1908": {
+   "skip": "Not on DECODE (SEDENA, Mexico City, Operaciones Militares XI/481.4/14710; the catalogue vetting of 21 Dec 2026 found no DECODE record), so there is no edit to send. HOLD: transcription by Brice Dudout with a Claude agent (PR #3083); do not send until the contributor agrees."
+  },
+  "mierteran1879": {
+   "skip": "No DECODE record exists for these four telegrams (catalogue vetting of 21 Dec 2026; none named in the notes); a new record would be proposed, not an edit. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026) for his transcription, key and reading, no images; credit \"Brice Dudout, with Claude agents\". The corrections of marcelolacanna and two-cool (issue #3198) and the project's recount and key table of 24 Dec 2026 are in the v2 files; state how far the result is checked (held-out test failed its bar; no person has checked the scan). No write-up yet (in progress, 151 of 196 cipher words)."
   }
  }
 }

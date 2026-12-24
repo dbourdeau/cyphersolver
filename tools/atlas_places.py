@@ -70,6 +70,7 @@ NEW_PLACES = {
     'Sevastopol': [44.62, 33.53],  # karmen1922
     'Novorossiysk': [44.72, 37.77],  # karmen1922
     'Chihuahua': [28.635, -106.089],  # pesqueira1917
+    'Ciudad Juárez': [31.739, -106.487],  # ballesteros1908: Ciudad Juárez, Chihuahua, on the border
     'Puebla': [19.04, -98.2],  # melendez1912
     'Zamora, Michoacán': [19.99, -102.28],  # felicista1922
     'León, Guanajuato': [21.12, -101.68],  # felicista1922
@@ -120,6 +121,7 @@ NEW_PLACES = {
     'Martinique': [14.602, -61.071],  # Fort-Royal (Fort-de-France), seat of the governor and intendant of the Windward Islands
     'Mexico City': [19.433, -99.133],  # US legation, Ellis 1836-39
     'Monterrey': [25.671, -100.309],  # Madero family, 1910 (madero1910)
+    'Camargo': [26.316, -98.833],  # canales1878: Camargo, Tamaulipas, on the Rio Grande
     'Batavia': [-6.13, 106.81],  # batavia1800: Batavia (today Jakarta), seat of the Governor-General
     'Fürstenau': [49.664, 9.003],  # Schloss Fürstenau, Michelstadt (Odenwald)
     'Potsdam': [52.391, 13.065], 'Emmerich': [51.835, 6.245], 'Lyon': [45.764, 4.836], 'Prague': [50.088, 14.42], 'Breslau': [51.11, 17.03], 'Danzig': [54.35, 18.65],

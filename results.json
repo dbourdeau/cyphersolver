@@ -2710,11 +2710,11 @@
      "where": "[`targets/sabran1633/`](targets/sabran1633/) · [write-up](https://cyphersolver.com/sabran1633.html)"
     },
     {
-     "target": "**Unknown writer → Hesse-Kassel**, Hessisches Staatsarchiv Marburg, HStAM 4 d Nr. 1218 no. 49 (DECODE R4500, \"partially decrypted\"; catalogue 153, class B), cipher lines 8–14",
      "date": "undated (volume 1635–52)",
-     "landed": "22 Sept 2026",
      "extent": "partial",
-     "result": "The homophonic key rebuilt from R4500 reads cipher lines 8–14 (46 words), reporting the needs of the fortress to the Emperor and the Elector of Bavaria. The period gloss over lines 1–4 checked the reconstruction and fixed M = w and 8 = o. See the separate entry for the reading of lines 1–7 from R4536.",
+     "landed": "22 Sept 2026",
+     "result": "The homophonic key rebuilt from R4500 first read cipher lines 8–14, reporting the needs of the fortress to the Emperor and the Elector of Bavaria; the period gloss over lines 1–4 checked it and fixed M = w and 8 = o. Recounted strictly on 24 Dec 2026 with the period alphabet of the second copy (R4536): 42 of 47 cipher words, five holes where both copies miswrite a letter. See the separate entry for lines 1–7.",
+     "target": "**Unknown writer → Hesse-Kassel**, Hessisches Staatsarchiv Marburg, HStAM 4 d Nr. 1218 no. 49 (DECODE R4500, \"partially decrypted\"; catalogue 153, class B), cipher lines 8–14",
      "where": "[`targets/marburg1635/`](targets/marburg1635/) · [write-up](https://cyphersolver.com/marburg1635.html)"
     },
     {
@@ -4756,11 +4756,11 @@
      "where": "[`targets/ferducci1532/`](targets/ferducci1532/) · [write-up](https://cyphersolver.com/ferducci1532.html)"
     },
     {
-     "target": "**Le Vassor de La Touche and Le Mercier de La Rivière → Berryer (Navy)**, Martinique, duplicata; ANOM COL C8 A 64 f° 1 (inventory: largely in cipher, never transcribed in clear); catalogue 542 (class C)",
      "date": "12 Jun 1761",
-     "landed": "27 Oct 2026",
      "extent": "partial",
-     "result": "Two-part numerical nomenclator (values 11–696), 818 groups. The 1765 Martinique key (C8 A 67 f° 178) does not fit, and a ciphertext-only annealer over its vocabulary failed its control. Key rebuilt from the interlinear decipherment of the sibling letter C8 A 63 f° 208 (La Rivière, 21 Aug 1761; 19 line pairs, ~110 values) and extended from context; validated (pass). 771/818 groups valued, 754 read as sense (92.2%, measured): orders 3,000 barrels of flour and 1,200 of beef from Saint Eustatius, a siege budget, payment half in bills of exchange. Open: ~40 single-use code words (47 groups), two encipherer slips",
+     "landed": "27 Oct 2026",
+     "result": "Two-part numerical nomenclator (values 11–696), 818 groups. The 1765 Martinique key (C8 A 67 f° 178) does not fit, and a ciphertext-only annealer over its vocabulary failed its control. Key rebuilt from the interlinear decipherment of the sibling letter C8 A 63 f° 208 (La Rivière, 21 Aug 1761; 19 line pairs, ~110 values) and extended from context; validated (pass). A second glossed letter in the same code, Beauharnais 2 Oct 1759 (C8 A 62 image 0345), found in the ANOM image sweep of 24 Dec 2026, confirmed 12 context values (642 qu'il with its value corrected), corrected 576 (des) and gave 100 ennemi. 773/818 groups valued (94.5%); 754 read as sense (92.2% of groups, 27 Oct 2026, before the 1759 letter); by the strict word count 206 of 410 cipher words (50.2%, 24 Dec 2026; 186 of 409 before the 1759 letter) rest on values from the two decipherments of the time, the rest on context-only, doubtful or open values. It orders 3,000 barrels of flour and 1,200 of beef from Saint Eustatius, a siege budget, payment half in bills of exchange. Open: 99 words on context-only values, 39 code words with no value (45 groups, 33 used once), two encipherer slips; about three quarters of the C8 A 61-64 images need a browser",
+     "target": "**Le Vassor de La Touche and Le Mercier de La Rivière → Berryer (Navy)**, Martinique, duplicata; ANOM COL C8 A 64 f° 1 (inventory: largely in cipher, never transcribed in clear); catalogue 542 (class C)",
      "where": "[`targets/mercier1761/`](targets/mercier1761/) · [write-up](https://cyphersolver.com/mercier1761.html)"
     },
     {
@@ -5594,6 +5594,22 @@
      "extent": "none (key obtained in part, text not read)",
      "result": "**Key rebuilt from the period decipherments of the same volume, not validated**: numeric nomenclator 1-499 fitted on the interlinear glosses of Villeneuve's letters of 9 and 29 Jul 1737; the pre-registered held-out test of K1 failed (0.661 against a bar of 0.85, best of 200 controls 0.263). Key K2 applied to both letters: the opening clauses read (the Porte means to make a treaty of commerce with the King of the Two Sicilies), the rest stays fragments; decoded, not read. Mechanical count 463 of 1,096 cipher words (0.422), an upper bound: most \"sure\" words are syllables. 186 target groups use codes absent from K2. Not Lasry's Villeneuve → Otter key (2 of 69 shared codes agree, chance level). Open: a fresh held-out portion from other glossed 1737 letters (not ordered).",
      "where": "[`targets/villeneuve1737maurepas/`](targets/villeneuve1737maurepas/) · [write-up](https://cyphersolver.com/villeneuve1737maurepas.html)"
+    },
+    {
+     "target": "**Luis Ballesteros (Ciudad Juárez) → General José María de la Vega, 2nd Military Zone, Chihuahua**, nineteen cipher telegrams, SEDENA, Operaciones Militares, XI/481.4/14710, PDF pp. 2–4, 9–11, 28–29, 32–35, 44–47, 54–57, 61–63, 65–71, 84, 86, 88–89, 97, 99 (catalogue 11489; Brice Dudout with a Claude agent, PR #3083; not on DECODE)",
+     "date": "17 June – 12 July 1908",
+     "landed": "22 Dec 2026",
+     "extent": "partial (280 of 298 cipher words, 94.0%; open avenues)",
+     "result": "**Key recovered based on adjacent plaintext**: 33 values from the pencil decipherments of the time over three telegrams of 10–11 July (pp. 84, 86, 88), extended on the other telegrams to 60 values in near-alphabetical blocks (b 1–3, c 4–6, a 7–9 ... z 64–65). Pre-registered held-out test on the telegram of 7 July: 0.840 against a bar of 0.85 (best shuffled key 0.437), failed; a fourth pencil decipherment of the time (p. 98, found 24 Dec 2026) agrees with the key. The Juárez end of the rising of June–July 1908: arrests in El Paso, the attack on the customs post at Palomas, rumours of a thousand men against Juárez, troops and prisoners moved to and from Casas Grandes. 17 of 19 telegrams at the read bar. Open avenues: 8 words on doubtful figures that need a blind second transcription by a person, group 74; 8 holes are slips of the cipher or supplied words. Catalogue 11489 removed.",
+     "where": "[`targets/ballesteros1908/`](targets/ballesteros1908/) · [write-up](https://cyphersolver.com/ballesteros1908.html)"
+    },
+    {
+     "date": "27 Apr – 13 Jul 1878",
+     "extent": "partial (187 of 215 cipher words: 31/39, 27/32, 38/39, 21/24, 26/26, 44/55)",
+     "landed": "22 Dec 2026",
+     "result": "**Key recovered based on adjacent plaintext**: 46 values from the telegram of 30 April and its decipherment of the time (pp. 5–7); their alphabetical order (vowels 1–15, consonants b–z at 16–37 and 38–59) gives all 59. Four more pairs of the time bear out 47 values and contradict none; the telegrams of 14 and 21 June are counted from their decipherments (pp. 27, 45). Pre-registered held-out test on 13 July: 0.811 against a bar of 0.85 (best shuffled key 0.421), failed. Lerdist raids from Texas, no money for the troops, American forces near Piedras Negras. Open avenues: four unread runs and 24 words with a clerk's slip, 11 of them in the telegram of 13 July that the ministry could not read; the Canales telegrams of 1879 in exp. 9925 use another table. Catalogue 11485 removed.",
+     "target": "**General Servando Canales (Camargo and Matamoros) → Ministry of War, Mexico City**, six part-cipher telegrams, SEDENA XI/481.4/9921, pp. 13, 14, 29, 40–43, 46 (cat. 11485; Brice Dudout with a Claude agent, PR #3082)",
+     "where": "[`targets/canales1878/`](targets/canales1878/) · [write-up](https://cyphersolver.com/canales1878.html)"
     }
    ]
   },
@@ -8464,6 +8480,14 @@
      "extent": "partial (478 of 788 cipher words sure, 61%)",
      "result": "**Known key applied**: Brianson's key, transcribed and frozen (K2), passed a held-out test on the second and third pages of the 17 Aug letter (0.869 against the best of 200 shuffled keys, 0.293; 0.792 without a '?' step declared after the run, a fail); the 1655 Condé–Barrière key scored 0.205. Letters decoded with the frozen key; differences from Brianson's typescript listed (division, entretienne, Bordeaux for his ?/1, avec for his ?/9 ...). Condé steers his party at Bordeaux: the Chauvesouris kept out of the deliberations, the Parlement to sit through the vacation, things put in a state to take up arms at Bordeaux. Open: name codes 96, 97, 99 and others, the K2b corrections (not validated), the unusable fourth page of 17 Aug. The 1652 name table of the bundle is another system (lead 3937).",
      "where": "[`targets/conde1651/`](targets/conde1651/) · [write-up](https://cyphersolver.com/conde1651.html)"
+    },
+    {
+     "date": "undated (volume 1635–52)",
+     "extent": "partial",
+     "landed": "12 Dec 2026; 24 Dec 2026",
+     "result": "Andrew Beling, with AI agents, matched the second copy by a frozen comparison (0.960 and 0.944 identity against a shuffled maximum of 0.450); it carries a period decipherment, the alphabet and a note on the nulls. On 24 Dec 2026 the alphabet was applied sign by sign to both copies: 36 of 44 cipher words in lines 1–7 (was 29 of 46), eight holes, most of them letters miswritten in both copies; Landtstand, put together from both copies, counts as a hole. Overall 78 of 91 cipher words (85.7%).",
+     "target": "**Unknown writer → Hesse-Kassel**, Hessisches Staatsarchiv Marburg, HStAM 4 d Nr. 1218 no. 49 (DECODE R4500, catalogue 153, class B), cipher lines 1–7, read with the period alphabet of its second copy (image 0248, DECODE R4536)",
+     "where": "[`targets/marburg1635/`](targets/marburg1635/) · [write-up](https://cyphersolver.com/marburg1635.html)"
     }
    ]
   },
@@ -11425,11 +11449,11 @@
      "where": "[`targets/camus1586/`](targets/camus1586/) · [write-up](https://cyphersolver.com/camus1586.html)"
     },
     {
-     "target": "Louis XIII → Léon Brûlart, ambassador in Venice (countersigned Brûlart de Sillery), 2 letters, BnF fr. 18043 f. 83–84 and fr. 18044 f. 109–110 (DECODE R2785, R2786, \"partially decrypted\"; catalogue 191, class C; split 14 Oct 2026 from the joint entry louis1615)",
      "date": "15 Sep 1615, 25 Jul 1617",
-     "landed": "21 Sept 2026",
      "extent": "partial",
-     "result": "**Cipher words only, 16 Nov 2026**: R2785 122 of 132 (92.4%), R2786 46 of 59 (78.0%), both read in part (the whole letters with their clear text, 97.1% and 96.1%, are not the measure). **Reading audit, 22–23 Oct 2026** (George Lasry: a reading must build coherent sentences): both letters read on 22 Oct from their contemporary interlinear decipherments, checked against Tomokiyo's key (texts/; θ a null; R2785 dated 16 Sept 1615). About 60 spaced signs of R2785 (probably nulls) and rows 9–11 of R2786 f. 109v stay open. Solved earlier by Satoshi Tomokiyo (key reconstructed, both letters read, DECODE 2021; key on Cryptiana louisxiii.htm). **Found already deciphered; nothing added to the text, key not re-applied.** The Brûlart de Léon cipher of 1615–18: homophonic signs, numbers with virgule or overbar for words and syllables, dotted vowels for princes; the 1615 letter also has a contemporary interlinear decipherment. Open: a few symbols Tomokiyo left unread, probably nulls or cancelled. The 1631 Sabran letter is another cipher, with its own row",
+     "landed": "21 Sept 2026",
+     "result": "**Escalation pass, 24 Dec 2026** (Gallica full-resolution images, Tomokiyo's key table applied sign by sign): R2785 128 of 132 cipher words (97.0%), over the bar; R2786 43 of 53 (81.1%), read in part; together 171 of 185 (92.4%). In R2786 θ comes in pairs and cancels the signs between (the unvalued 16 and 21 of f. 109v, and the unglossed \"en mesme temps\"); the decipherer's \"l'Intention ... aulcunement\" is \"l'entendre ... autrement\" in the figures. Open: ten word-places in the last cipher rows of R2786 (signs outside the key), four in R2785 (a gloss cut at the gutter, the name [?l'Equidray]). **Cipher words only, 16 Nov 2026**: R2785 122 of 132 (92.4%), R2786 46 of 59 (78.0%), both read in part (the whole letters with their clear text, 97.1% and 96.1%, are not the measure). **Reading audit, 22–23 Oct 2026** (George Lasry: a reading must build coherent sentences): both letters read on 22 Oct from their contemporary interlinear decipherments, checked against Tomokiyo's key (texts/; θ a null; R2785 dated 16 Sept 1615). About 60 spaced signs of R2785 (nulls) left out. Solved earlier by Satoshi Tomokiyo (key reconstructed, both letters read, DECODE 2021; key on Cryptiana louisxiii.htm). **Found already deciphered; the key re-applied here sign by sign (22 Oct, 24 Dec 2026).** The Brûlart de Léon cipher of 1615–18: homophonic signs, numbers with virgule or overbar for words and syllables, dotted vowels for princes; the 1615 letter also has a contemporary interlinear decipherment. The 1631 Sabran letter is another cipher, with its own row",
+     "target": "Louis XIII → Léon Brûlart, ambassador in Venice (countersigned Brûlart de Sillery), 2 letters, BnF fr. 18043 f. 83–84 and fr. 18044 f. 109–110 (DECODE R2785, R2786, \"partially decrypted\"; catalogue 191, class C; split 14 Oct 2026 from the joint entry louis1615)",
      "where": "[`targets/brulart1615/`](targets/brulart1615/) · [write-up](https://cyphersolver.com/brulart1615.html)"
     },
     {
@@ -11521,11 +11545,11 @@
      "where": "[targets/clair357/](targets/clair357/), [write-up](https://cyphersolver.com/clair357.html)"
     },
     {
-     "target": "Mihály Hentér → Ferenc Rákóczi II, Constantinople, 8 Jul 1707, MNL OL G 15 Caps. D Fasc. 80 fol. 38 (DECODE R496, \"non-decrypted\", misdated 1 Jan 1707; catalogue 49, class C)",
      "date": "8 Jul 1707",
+     "extent": "complete (126 of 128 cipher words, 98.4%)",
      "landed": "20 Sept 2026",
-     "extent": "partial",
-     "result": "**Cipher words only, 16 Nov 2026** (the read share counts the words written in cipher; the whole letter is cipher): read in part; paragraphs 1–2 50 of 53 words (94.3%), paragraphs 3–4 62 of 66 (93.9%), both under 95%, with the bracketed clauses and the [?] words as holes. **Reading audit, 22–23 Oct 2026** (George Lasry: a reading must build coherent sentences): paragraphs 3–4, decoded, not read on 22 Oct, were read on 23 Oct from the interlinear checked against the figures, so the whole letter builds sentences. Solved earlier by **Deciphered at the time, between the lines** (20 Sept 2026). DECODE records no inline plaintext, but a contemporary Hungarian decipherment is written over the cipher. Monoalphabetic key confirmed on sibling letters R533/R534 (wi6xi2i4 = Felséged). The pasha of Belgrade offers troops, powder and grain against the Serbs; Hentér presses for an audience with the grand vizier; a plea for a captive's release. Some middle clauses need a palaeographer..",
+     "result": "**Escalation pass, 24 Dec 2026**: the whole cipher transcribed sign by sign from the full-resolution image and decoded with the interlinear's alphabet; 126 of 128 cipher words (98.4%; paragraphs 1–2 60 of 62, paragraphs 3–4 66 of 66), read. The figures fill the interlinear's two gaps (*Csak a raczokot veszthetnek el*; *audentiat szerezen*) and correct it: cannonballs (*golyobissal*), not grain; *titkon* (secretly); a Mr Skellet asked to obtain the audience; the captive is Hentér's son (*fiam*, not *uram*). Holes: p[o]rral (o not written), [?segeltene]. **Cipher words only, 16 Nov 2026**: read in part, 112 of 119 words (94.1%). **Reading audit, 22–23 Oct 2026** (George Lasry: a reading must build coherent sentences): paragraphs 3–4 read on 23 Oct from the interlinear checked against the figures. Solved earlier by **Deciphered at the time, between the lines** (20 Sept 2026). DECODE records no inline plaintext, but a contemporary Hungarian decipherment is written over the cipher. Monoalphabetic key confirmed on sibling letters R533/R534 (wi6xi2i4 = Felséged).",
+     "target": "Mihály Hentér → Ferenc Rákóczi II, Constantinople, 8 Jul 1707, MNL OL G 15 Caps. D Fasc. 80 fol. 38 (DECODE R496, \"non-decrypted\", misdated 1 Jan 1707; catalogue 49, class C)",
      "where": "[`targets/henter1707/`](targets/henter1707/) · [write-up](https://cyphersolver.com/henter1707.html)"
     },
     {
@@ -11743,14 +11767,6 @@
      "extent": "complete",
      "result": "**The Foreign Ministry's decipherment of the time**, bound beside the cipher (scans 0370-0371, exhibited 28 July 1803), transcribed; all 287 groups aligned with it (group 12, *hier*, missing from the clerk's copy, restored). The code is S. E. Croiset's six-series *Correspondentiecijffer* (NA 2.21.045 inv. 34313), not the codebook R1035 (5 Aug 1803, matches at chance). All letters are opened in St Petersburg; a channel to Alexander I through General van Suchtelen for the treaty of commerce; Hogendorp distrusts 'ons Cyffer' (the Prussian minister's was had by bribing a valet) and asks for another. Sillem (1890) had paraphrased two paragraphs. Reading review A (1 Dec 2026).",
      "where": "[`targets/R1942/`](targets/R1942/) · [write-up](https://cyphersolver.com/r1942.html)"
-    },
-    {
-     "target": "**Unknown writer → Hesse-Kassel**, Hessisches Staatsarchiv Marburg, HStAM 4 d Nr. 1218 no. 49 (DECODE R4500, catalogue 153, class B), cipher lines 1–7 from the parallel decipherment on image 0248 (DECODE R4536)",
-     "date": "undated (volume 1635–52)",
-     "landed": "12 Dec 2026",
-     "extent": "partial",
-     "result": "Andrew Beling, with AI agents, matched the second copy by a frozen comparison (0.960 and 0.944 identity against a shuffled maximum of 0.450). The period decipherment supports 29 of 46 words in lines 1–7. Four visible emendations lacking support from the signs are among 17 holes. R4536 also preserves the alphabet and a note explaining nulls. Overall, 75 of 92 cipher words read.",
-     "where": "[`targets/marburg1635/`](targets/marburg1635/) · [write-up](https://cyphersolver.com/marburg1635.html)"
     }
    ]
   },
