@@ -170,9 +170,10 @@
    ],
    "what": "Review: 416 groups transcribed again from the scan; the same nine misfits; the 21 groups of the telegram of June, not used for the table, give five words without a correction.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 413 tokens, 62 types, es-modern order 4: reading -2.149 per letter; random keys -7.07 (z 10.5); key annealed onto shuffled ciphertext best -2.983 (mean -3.088, z 16.8); annealer on the real text -2.896. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-24", "model": "es-modern", "file": "validation.tsv", "tokens": 413, "types": 62, "tokens_per_type": 6.66, "score": -2.149, "nulls": {"random keys": {"n": 200, "mean": -7.07, "sd": 0.47, "max": -5.652, "z": 10.5, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.088, "sd": 0.056, "max": -2.983, "z": 16.8, "p": 0.1429}}, "power": -2.896, "verdict": "pass", "notes": "claimed per-occurrence score -1.961; polyphony 0.015; 58 unread tokens left out; annealer on the real text from random keys reached -2.896"}, 
   "class": "read",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
@@ -181,10 +182,7 @@
    "transcription",
    "key recovered"
   ],
-  "verification": [
-   "contemporary decipherment",
-   "key confirms"
-  ],
+  "verification": ["contemporary decipherment", "key confirms", "statistical test"],
   "provenance": "contributed",
   "credits": [
    {

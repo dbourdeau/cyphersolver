@@ -30,7 +30,7 @@ As reported by the contributor: the Heidelberg catalogue of 2016 (p. 665) mentio
 
 ## Transcription doubts
 
-- third sign of the third word - read: n; checked: image (contributor); only the right half is left, at a seam in the paper
+- third sign of the third word - read: n; checked: image (contributor), decode (the key gives *mentzer* with n); only the right half is left, at a seam in the paper
 - last word, komer - read: kom er, "may he come"; checked: image (contributor), decode; clumsy, but similar questions of the volume end in *kumb*
 
 ## Remaining gaps

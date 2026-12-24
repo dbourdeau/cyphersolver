@@ -39,9 +39,9 @@ As reported by the contributor: the Heidelberg catalogues (Kalning, Miller, Zimm
 
 ## Transcription doubts
 
-- 755 f. 5r, ALOT or ALAT waßer - read: both, perhaps alum water; checked: image (contributor); the sense stays open
+- 755 f. 5r, ALOT or ALAT waßer - read: both, perhaps alum water; checked: image, decode (contributor); the sense stays open
 - 755 f. 19r, ROTEVN and STR - read: rotten (red chard), and the start of a surname; checked: image (contributor), decode
-- 556 f. 80r, DERT HOLTZ, and 755 f. 1r, MVNIA - read: as written; checked: image (contributor); the sense is not sure
+- 556 f. 80r, DERT HOLTZ, and 755 f. 1r, MVNIA - read: as written; checked: image, decode (contributor); the sense is not sure
 - the signs for o and t, and for i and u, look alike - read: as given; checked: image (contributor), decode
 
 ## Remaining gaps

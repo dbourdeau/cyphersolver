@@ -34,9 +34,11 @@ It differs from the keys of `canales1878` and `mierteran1879`. Pablo Martínez B
 
 - All 416 groups transcribed again from the scan, since the issue has no full transcription. The table gives the contributor's fit: the same nine groups differ from the decipherments.
 - The nine: p. 33 87 (n), 83 and 52 (qu); p. 34 16 (r), 84 (r), 19 (t); p. 3 67 (e); p. 4 28 (s), 34 (d). Each is one figure off (87 for 84, 84 for 86, 16 for 86, 67 for 64 and so on).
-- Beyond them: *fiado* lacks its f and *destruir* its first r on p. 2; p. 34 has *pags* where the copy has *paga*.
+- Beyond them: *fiado* lacks its f and *destruir* its first r on p. 2; p. 34 has *pags* where the copy has *paga*; p. 33 has a clear *á* inside the cipher word *ron*, left out of the reading.
 - The copy on p. 5 leaves out *ayer* (15 40 14 86, p. 4), as the contributor found, and *se ve* (25 14 42 34, p. 2). The copy on p. 36 has *situármela* where the form has *avisarmela*, and 31 where the form has 33.
 - The telegram of June is the test of the table: 21 groups, 5 words, none corrected.
+- `docs/_validate.py` (24 Dec 2026, `mk_validation.py`, `validation.tsv`): pass. The reading scores -2.149 per letter, the best random key -5.652, the best key fitted to shuffled groups -2.983.
+- `docs/_replay.py` (`replay.py`): the key reproduces the reading, and every difference is marked in it.
 
 ## Prior art
 
@@ -45,8 +47,8 @@ The two April telegrams were deciphered at the War Ministry. None found for that
 ## Transcription doubts
 
 - 45 after "de este me" (p. 34) - read: 45 55 64, "mes, se"; checked: image, decode
-- "15" after 15 in "el dia 15" (p. 34) - read: the number 15 in clear; checked: image, copy (p. 35)
-- "33" after "del dia" (p. 34) - read: 33 in clear, 31 in the copy; checked: image, copy
+- "15" after 15 in "el dia 15" (p. 34) - read: the number 15 in clear; checked: image, decode (the group before it gives *dia*), copy (p. 35)
+- "33" after "del dia" (p. 34) - read: 33 in clear, 31 in the copy; checked: image, decode (the group before it gives *dia*), copy (p. 36)
 
 ## Remaining gaps
 
