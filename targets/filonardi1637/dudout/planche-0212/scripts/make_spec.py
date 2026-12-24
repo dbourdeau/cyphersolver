@@ -7,7 +7,7 @@ Copie adaptée de campori-charles5/planche-0212/scripts/make_spec.py.
 🔴 Images Inguimbertine privées. Cadres de contexte choisis sans mot en clair (le clair intercalé de 174r.03/04/10/11 et 188r.05/06/11/13 est hors cadre)."""
 import json, os
 OUT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-R = '/Volumes/SPOF_2/Archives-Veille-cyber/RECUS-ARCHIVES/carpentras-inguimbertine-SBM-26-261-2026-12-02/'
+R = '$WORK/RECUS-ARCHIVES/carpentras-inguimbertine-SBM-26-261-2026-12-02/'
 IM = {'f174': R + 'Ms 437 fol 173v-174r.jpg', 'f188': R + 'Ms 437 fol 187v-188r.jpg'}
 # Formes = chiffres SÛRS de la même main (lecture concordante transcription / image, hors de toute cible et de tout contrôle).
 F = {

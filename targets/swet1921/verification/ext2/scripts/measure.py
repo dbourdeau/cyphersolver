@@ -1,6 +1,6 @@
 """Mesure unique d'un id : ordre de banque prédit par l'indicateur, fill = chiffres - taille indiquée.
 Usage: measure.py ID   (refuse de rejouer : crée results/ID.lock)"""
-import sys,os; sys.path.insert(0,'/Users/bdudout/Documents/cypher/dechiffrements-europe/swet1921-ext2/scripts')
+import sys,os; sys.path.insert(0,'$WORK/swet1921-ext2/scripts')
 from lib import *
 n=sys.argv[1]; N=1999
 lock=f'{ROOT}/results/{n}.lock'

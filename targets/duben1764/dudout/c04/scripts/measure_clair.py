@@ -1,6 +1,6 @@
 """C04 — mesure unique (PREREG-AMENDEMENT-1) : key_c03 (gelée) sur 121-124L contre le clair 127-128. Graine 1231."""
 import sys,json,re,random,difflib,statistics
-B='/Users/bdudout/Documents/Veille cyber/dechiffrements-europe/lovisa-ulrika-1764/cryptanalysis/'
+B='$WORK/lovisa-ulrika-1764/cryptanalysis/'
 ORDER=['121','122L','123R','124L','122R']
 def groups():
     pages={p:[] for p in ORDER}

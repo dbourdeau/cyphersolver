@@ -12,8 +12,8 @@ import collections, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from wmetric import norm
 
-CS = '/Users/bdudout/Documents/Veille cyber/_shared/cyphersolver'
-DOR = '/Users/bdudout/Documents/Veille cyber/dechiffrements-europe/dorffler-1686'
+CS = '.'
+DOR = '$WORK/dorffler-1686'
 TWO = 'an in zu so es er ob da wo im am um ab du wi ia ie al eh'.split()
 NAMES = ('elbing elbinga berlin brandenburg sachsen sachsische litthauen polen pohlen posen lemberg sambor stryi dolyna '
          'kamieniec camieniec mazeppa moscau czar czaar tartar tartarn turcken ukrain kiow danzig krakau cracau warschau '

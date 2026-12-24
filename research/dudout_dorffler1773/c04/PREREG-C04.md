@@ -19,7 +19,7 @@ Opus's. No change to the table after this PREREG.
 img. **474** of SE/RA/2115/I/19/102 (R0003596), **right-hand page, all cipher lines and all gloss over them**.
 474 was never sent to any API, never cropped for Fable, never transcribed, never viewed before this hash (C02 only made a
 reduced overview `work/s474/ov.jpg` to locate cipher pages; it is not opened in C04 before the freeze of step 1).
-Source: `/Volumes/SPOF_2/.../dorffler-1686/sources/full_R0003596_00474.jpg` (≈ 4000 px).
+Source: `$WORK/sources/full_R0003596_00474.jpg` (≈ 4000 px).
 
 ## Metric (identical to C03): `fable/measure.py` SHA-256 47ee24e4…ddb5, unchanged
 S = 1 − Σ_b lev(D_b, G_b) / Σ_b max(|D_b|, |G_b|) over the scored blocks; D_b = TABLE-C04 applied to the block's
