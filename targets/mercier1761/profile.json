@@ -342,6 +342,12 @@
       "kind": "verification",
       "what": "strict_count.py re-run after the key and reading changes: 206 of 410 cipher words sure (0.502; the l'[100]ce[511] word split into 'ennemi' and 'ce[511]'), context 99, doubtful 36, supplied 28, open 41. docs/_replay.py: reproduces, every difference marked.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "sibling key",
+      "what": "Same thumbnail sweep of C8 A 61 (1756-1758; 109 images served, numbering ends near 0626): no cipher page among the served images.",
+      "result": "failed"
     }
   ],
   "outcome": {
@@ -392,7 +398,7 @@
       {
         "item": "99 cipher words resting on values taken from context in this letter (source L in key1761.tsv: 491 vo, 340 so, 667 tion, 306 an, 357 é, 535 ant, 128 mo, 54 g, 87 d, 634 ra, 315 mille, 534 attaqué ...)",
         "blocker": "no-key-material",
-        "detail": "each value is consistent over the letter's repeats, but the strict rule counts a context value as a hole; both glossed letters in this code (C8 A 63 f. 208; C8 A 62 image 0345) are used in full; the script sweep of C8 A 62-64 found no third, and about two thirds of those images (the verso of the 1759 letter among them) are not served to scripts and need a browser; MAR/G/178 and COL B 113/114 offline"
+        "detail": "each value is consistent over the letter's repeats, but the strict rule counts a context value as a hole; both glossed letters in this code (C8 A 63 f. 208; C8 A 62 image 0345) are used in full; the script sweep of C8 A 61-64 found no third, and about two thirds of those images (the verso of the 1759 letter among them) are not served to scripts and need a browser; MAR/G/178 and COL B 113/114 offline"
       },
       {
         "item": "about 40 single-use word codes (41 words)",
