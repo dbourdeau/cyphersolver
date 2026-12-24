@@ -1,0 +1,226 @@
+{
+ "schema_version": 1,
+ "target": "torring1721",
+ "title": "Munich to Count Törring in Vienna, 1721-1722 (BayHStA Gesandtschaft Wien 140 and 143): French one-part code rebuilt from letters deciphered at the time, and tested",
+ "documents": [
+  {
+   "id": "letters",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 140, images 097-098; Wien 143, images 055-056 and 062-067",
+   "date": "26 Jul 1721; 4 and 20 Mar 1722",
+   "year": 1721,
+   "country": "Bavaria",
+   "route": "Elector Max Emanuel and de Wilhelm, Munich -> Count Törring, Vienna",
+   "places": {
+    "from": "Munich",
+    "to": "Vienna"
+   },
+   "language": "French",
+   "pages": 15,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Syllables and words written over most numbers at the time.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 2142,
+    "distinct": 373,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/letters.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images at full size, seen as screenshots; not in this repository",
+    "image_quality": "fair",
+    "notes": "Two Claude agents, blind to each other. Pale pencil glosses."
+   }
+  },
+  {
+   "id": "wien140_058",
+   "read": "not read",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 140, image 058",
+   "date": "undated, about 1721",
+   "year": 1721,
+   "country": "Bavaria",
+   "route": "Munich -> Vienna (presumed)",
+   "places": {
+    "from": "Munich",
+    "to": "Vienna"
+   },
+   "language": "French",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Over the numbers of the lower part of 058 right only.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 92,
+    "distinct": 63,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien140_058.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images at full size, seen as screenshots; not in this repository",
+    "image_quality": "fair",
+    "notes": "Two Claude agents, blind to each other. Pale pencil glosses."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "nomenclator"
+  ],
+  "summary": "One-part code in French alphabetical order, 50 a to 720 deux, for letters, syllables and words; persons from about 730 on.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "variable",
+   "separation": "dots"
+  },
+  "distinct_symbols": 321,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 321,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names"
+   ],
+   "unread_groups": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "sibling_key": "torring1718 (same legation, 1718-1719): same kind of code, another table.",
+  "notes": "entries counts key.tsv: 208 grade A, 113 grade B."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Glosses on the letters themselves; none on the first page of Wien 140, image 058.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout chose the archive and set the rules. No person has checked the copies against the images.",
+  "tools": [
+   "verification/outils/cle_gloses.py",
+   "verification/outils/mesure_places.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "First run measured nothing: page names differed between the two copies, so the key was empty (0 of 0).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Page names made alike, files hashed again: 155 of 173 grade A values equal to the gloss on the kept-out letter (0.896), best permuted key 0.092; bar 0.80.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "what": "Wien 140, image 058, part without glosses: 24 of 41 enciphered words from glossed values, 17 open.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Values taken from the glosses written over the numbers at the time.",
+  "first_break": false,
+  "key_evidence": "verification/key_tested.tsv: 155 of 173 grade A values equal to the gloss on a letter kept out, best permuted key 0.092. key.tsv adds that letter and another afterwards and has no test of its own. The values also run in alphabetical order, which the program was not told. Freeze local only.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "matched control",
+   "contemporary decipherment"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-24",
+    "note": "volumes found and brought in; copies, key and test by Claude agents run by Brice Dudout"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1721-1722",
+    "note": "the letters were deciphered between the lines; the key was taken from them"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "persons from about 730 on",
+    "blocker": "workable",
+    "detail": "no gloss on the pages used; more pages in Wien 140 and 143 not taken at full size"
+   },
+   {
+    "item": "Wien 140, image 058: 17 words, date and writer",
+    "blocker": "workable",
+    "detail": "neighbouring images seen at 900 pixels only"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "wien140_058",
+    "label": "Undated leaf, Wien 140, image 058, about 1721",
+    "transcription": "transcription/wien140_058.txt",
+    "decryption": "decryption/wien140_058.txt",
+    "language": "fr",
+    "state": "decoded, not read",
+    "read_share": 0.585,
+    "cipher_words": 41,
+    "holes": 17,
+    "note": "Counts only the words without gloss, image 058 left and lines 1-8 of 058 right.",
+    "summary": "A letter not received, a sum in florins kept whole for the person it is meant for, a secret plan of the Elector."
+   }
+  ],
+  "key_file": "key.tsv"
+ }
+}
