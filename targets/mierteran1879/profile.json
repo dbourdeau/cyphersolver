@@ -148,7 +148,7 @@
   "types": [
    "homophonic"
   ],
-  "summary": "Letters enciphered as two-figure groups with two to four homophones each (a = 62, 72, 82; e = 61, 71, 81, 41, 51 ...), clear words and syllables mixed in. The units figure mostly names the letter within three families of tens ({6,7,8}: 0 h 1 e 2 a 3 c 4 j 5 f 6 i 7 g 8 b 9 d; {2,3,9}: 0 p 1 n 3 ll 4 r 7 o 8 l 9 m; {1,4,5}: 1 e 2 s 3 u 5 y 7 z 8 t 9 v), with exceptions (43 = c, 46 = i, 36 = l).",
+  "summary": "Letters enciphered as two-figure groups with two or three homophones each, clear words and syllables mixed in. The key is a table of three alphabetical rows with one order of the units figure (2 8 3 9 1 5 7 0 6 4): tens 6/7/8 = a b c d e f g h i j, tens 2/3/9 = k l ll m n ñ o p q r, tens 1/4/5 = s t u v x y z (e.g. 62, 72, 82 = a; 21, 31, 91 = n; 12, 42, 52 = s). Exceptions found in use: 41 and 51 = e, 46 = i, 54 = r, 43 = c beside u (rebuilt here from the period decipherment of 8 Apr 1879, 24 Dec 2026).",
   "symbol_kind": "digits",
   "distinct_symbols": 71,
   "diacritics": {
@@ -163,7 +163,7 @@
   "nulls": {
    "present": "unknown"
   },
-  "key_order": "unknown",
+  "key_order": "partly alphabetical",
   "word_division": "none"
  },
  "conditions": {
@@ -178,18 +178,20 @@
    "known plaintext"
   ],
   "attack": "known plaintext",
-  "human_role": "Brice Dudout directed the work; a Claude agent (Opus 5.5) transcribed, recovered the key, ran the test and wrote the readings. No person has read the images or the readings.",
+  "human_role": "An AI agent working with Brice Dudout, who directed the work, transcribed the telegrams, recovered the key, ran the test and wrote the readings. No person has read the images or the readings; both independent transcribers (marcelolacanna, two-cool) also worked with AI models.",
   "tools": [
    "scripts/dec.py",
    "scripts/measure.py",
    "docs/_check_profile.py",
-   "docs/_check_reading.py"
+   "docs/_check_reading.py",
+   "scripts/dec2.py",
+   "scripts/retry_lm.py"
   ],
   "models": [
    "claude-opus-5-5"
   ],
   "first_date": "2026-12-22",
-  "last_date": "2026-12-22"
+  "last_date": "2026-12-24"
  },
  "solution": [
   {
@@ -232,6 +234,67 @@
    "kind": "reading",
    "what": "Readings with every slip marked. Telegram of 16 Apr (held out, decoded after the measurement): 24 of 27 cipher words sure, 3 probable. 27 Feb (1.40 p.m.): 25/33 sure, 7 probable, 1 hole; 27 Feb (2.10 p.m.): 17/23 sure, 4 probable, 2 holes; 20 Mar: 83/114 sure, 23 probable, 8 holes.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "what": "Escalation pass, recount first: the four readings recounted word by word under the README rule of 19 Nov 2026 (a word is read when the key gives it with nothing supplied), with the scan corrections of 22-23 Dec 2026 applied (90 presencia, 77, 19 vino, 53 ayudante, 73 Carrasco). Names the key spells in full (Cuesta, Robleda, Loredo, Salas) and Félix (11 = x) count as read; every word with a slip, an extra or missing letter, an unknown group or an illegible figure is a hole. Before this pass: 149 of 198 (0.753), the figure in NOTES.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Siblings in AHSEDENA on Memórica: exp. 9925's other cipher telegrams (PDF p. 1-4, 15-16, 25, 33-34, 40, 47) are from other senders (Matamoros, Monterrey, Mazatlán, Cuernavaca, León, Enríquez at Puebla), none from Veracruz. Exp. 9924 (Telegramas reservados y cifrados 1878-79, 282 PDF pages, SHA-256 88f2048e...) headers all viewed: Mier y Terán's cipher telegrams there are of June 1879 (folios 76, 80, 82, 84, 101) and use another table: folio 80 (PDF p. 89), 'referente á 82.65.30.17.68.80.14.76.54.47.52.80.65.36.81.50' = Gral Manuel García (its clear copy is folio 81), g = 82, a = 30/80/50, r = 65; folio 44 (PDF p. 45) is the clear copy of his telegram of 13 Feb 1879 with no cipher form. No other telegram in the key of February-April 1879 found, so groups 25, 77, 7 are not settled from a sibling.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "manual reconstruction"
+   ],
+   "what": "Key rebuild from structure: the 37 consistent values of the 40 in K0 (the period pair alone; its 17, 46, 52 apart) fix a table of three alphabetical rows with one order of the units, 2 8 3 9 1 5 7 0 6 4: tens 6/7/8 = a b c d e f g h i j, tens 2/3/9 = k l ll m n ñ o p q r, tens 1/4/5 = s t u v x y z (the last three columns of that row unused or homophones: 46 = i in the pair). Of the 28 values K1 added from the training telegrams, 24 are the cells this table gives (checked after the fact, not a held-out test); the 4 others are 41 and 51 (e, three occurrences in context), 54 (r) and 36 (l, one slip in T3). K2 = K1 + three new cells (74 = j, 45 = y, 55 = y) and one change (36 = q replaces K1's l) (key_K2.tsv): 74 and 45 give 'y José' and 'José Suárez' in T3, 36 = q fits two-cool's 'de aquel'. K2 is not covered by the held-out test; no fresh telegram in this key exists for a new one.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "Scan re-read by a Claude agent at the doubtful places (not blind, not a person): the groups bracketed as struck in T3 (Antonio, Ruvalcaba, Suárez, Agüero, capitán, tres, García, Jefatura) are crossed by thin grey pencil strokes, the same as the word-division strokes of p. 19 and 26, and are read (transcription_v2.txt, 'nn^'); p. 28 line 9 ends 84 (Juan), not 24; 65 written above the line in Jefatura is the writer's insertion. Not settled on the scan: 34/37 (esto, p. 19), 38/30 (pueden, p. 20), the pencil-crossed 86/85 (Flores), 62/63 (García), 6? (Ruvalcaba). The 8/2, 1/7, 4/9 forms of hand B were compared; the slips listed in the readings are on the forms.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "T2: the 19 (v) before 'licencia', marked as a stray on 22 Dec, is V. (usted): 'le conceda V. licencia para pasar a esa capital a hablar con V.'. T2 then reads 21 of 23 cipher words (2 holes, short-text floor).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "solver",
+   "technique": [
+    "language-model scoring"
+   ],
+   "what": "Retry of the unread runs (scripts/retry_lm.py): every one-digit variant of each group, decoded with K2 and scored in context with lang es-modern. Nothing settles: 'uastrn' best 'uastre'; the 19 before Lorenzo best d (D. = Don?); 'anlolos' best 'anlobos'; 25 in batall-25-es best p or n; 12 77 after refundirse unchanged. No variant is counted.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "what": "Strict count of reading_v2_T1-T4: T1 27 of 34 (7 holes), T2 21 of 23 (2), T3 87 of 113 (26), T4 24 of 27 (3); 159 of 197 cipher words, 0.807. Read in part, open avenues tier (README, 9 Dec 2026): over 80%, no telegram under 60%, key evidence from the period decipherment of 8 Apr 1879.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "what": "Maintainer decision (Daniel Bourdeau's delegation of 20 Dec 2026, applied as on marburg1635, ballesteros1908, spinelli1512): a word is sure only if sure on the frozen transcription.txt or on an independent transcription (marcelolacanna's, issue #3198); a word resting on a figure changed or a struck/doubtful group admitted by an AI agent on the scan after the decode was known is a hole. T3 holes added: Juan (24 frozen, 84 on the re-read), ayudante (63 -> 53), Antonio, Suárez, Agüero, capitán before Juan Manuel (struck groups admitted 24 Dec), Jefe and Jacinto (84? settled on the image; 24 in marcelolacanna's). The supplied 'en' in T3 is not in the cipher (58 82 91 | 61 12 58 61 = tán este) and leaves the count. Recount: T3 79 of 112 (was 87 of 113); all 151 of 196 cipher words, 0.770 (was 159 of 197, 0.807; 151 of 197, 0.766, with 'en' as a hole). Under the open-avenues floor of 80%: status in progress, class read in part; page and ledger entries withdrawn. Claims-review fixes recorded in NOTES (header count, K2 cells, T2 floor, slip list, roles, dates, tools). marcelolacanna's T3 was never collated with the frozen one: open avenue.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -240,7 +303,7 @@
    "verdict": "fail",
    "notes": "Pre-registered held-out test (verification/): lexical coverage 0.806 against a bar of 0.85; best of 200 shuffled keys 0.477. The bar is missed because of names and unknown groups (25, 55, a torn corner) in a 153-group telegram; the held-out text decodes to plain Spanish (reading_T4.md). Recorded as a failure, not re-run. Transcriptions by a model; no second reader."
   },
-  "class": "not read",
+  "class": "read in part",
   "verification": [
    "statistical test",
    "contemporary decipherment"
@@ -270,7 +333,7 @@
    {
     "who": "dudout",
     "role": "solution",
-    "note": "Transcription, key extension, pre-registered test and readings made with a Claude agent (Opus 5.5).",
+    "note": "Directed the work: an AI agent working with Brice Dudout made the transcription, recovered and extended the key, ran the pre-registered test and wrote the readings.",
     "date": "2026-12-22"
    },
    {
@@ -288,68 +351,143 @@
   ],
   "gaps": [
    {
-    "item": "20 Mar 1879 (hand B): 83 of 114 cipher words sure; 8 holes, mostly names",
+    "item": "20 Mar 1879 (hand B): 33 holes in 112 cipher words, most of them single slips on the form (8/2, 1/7, 4/9, 6/5 and others: plaza 83 for a, siete 60 for i, Gutiérrez 68 for t) in names and common words",
     "blocker": "workable",
-    "detail": "A second, blind transcription against the scan at the doubtful figures (8/2, 1/7, 4/9) should turn most probable words into sure ones."
+    "detail": "A blind second transcription by a person at the doubtful figures (Flores, García, Ruvalcaba) and a second telegram of hand B in this key would settle some; slips written on the form stay holes under the key we have (it is rebuilt, so the one-digit rule does not apply)."
    },
    {
-    "item": "Groups 25, 55, 77, 45, 74 and the lone 7? not in the key",
+    "item": "20 Mar 1879: eight words resting on an AI agent's re-read of the scan (Juan, ayudante, Antonio, Suárez, Agüero, capitán before Juan Manuel, Jefe, Jacinto)",
     "blocker": "workable",
-    "detail": "One or two occurrences each; other enciphered telegrams of Mier y Terán in AHSEDENA files would settle them."
+    "detail": "Holes under the maintainer decision of 24 Dec 2026: the figures were changed or the struck groups admitted by an AI agent after the decode was known, which is not blind. A person's blind check of those figures against the scan would settle them."
+   },
+   {
+    "item": "20 Mar 1879: marcelolacanna's transcription (issue #3198) never collated with the frozen one",
+    "blocker": "workable",
+    "detail": "The 463 of 471 agreement covers T1, T2 and T4. Differences in T3 include repartieron 94/92, capitán 83/23, Batallón veinticinco 68/64, capitán before Antonio Loredo 83/88, militar 99/44 and 58/52, la 98/97, este 58/52 (frozen/marcelolacanna); a person's collation against the scan would settle them."
+   },
+   {
+    "item": "Unread runs: 'uastrn' (a surname, T3), 12 77 after refundirse, 19 before Lorenzo, 'anlolos' (T3), 25 in batallones (T4)",
+    "blocker": "workable",
+    "detail": "Language-model retry of one-digit variants settles none (scripts/retry_lm.py). Another telegram of Mier y Terán of February-April 1879 in this key would test 25 and 77; none in exp. 9925 or 9924."
+   },
+   {
+    "item": "27 Feb 1879, 1.40 p.m.: de aquel (the lone 7 and 77), esto (34/37), pueden (38/30 overwritten)",
+    "blocker": "workable",
+    "detail": "Figures not settled on the 150 dpi scan; a higher-resolution image from AHSEDENA, or a person reading the scan, would settle them."
+   },
+   {
+    "item": "16 Apr 1879: Arroyo (torn corner on p. 27)",
+    "blocker": "illegible",
+    "detail": "A group may be lost in the tear after 24; no other copy of the telegram is known."
    }
   ],
-  "notes": "Read in part: the held-out telegram reads at 24 of 27 words sure; the three training telegrams stay 'decoded, not read' under the 80% sure-word bar we set ourselves. The pre-registered test failed its absolute bar (0.806 < 0.85) and is reported as such.",
-  "fraction_read": 0.753,
+  "notes": "In progress, class read in part: 151 of 196 cipher words sure (0.770), under the 80% floor of the open-avenues tier, after the maintainer decision of 24 Dec 2026 made the words resting on AI re-reads of the scan holes. T2 is read by the short-text floor (21 of 23). The pre-registered test failed its absolute bar (0.806 < 0.85) and is reported as such. Scan re-readings by AI agents, not blind and not a person; no person has compared the transcription with the scan. The page and its ledger entries were withdrawn on 24 Dec 2026.",
+  "fraction_read": 0.77,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "Sure words of the four readings: (25 + 17 + 83 + 24) of (34 + 23 + 114 + 27) cipher words; with probable words 0.949.",
-  "key_file": "key.tsv",
+  "fraction_read_source": "Strict count of the four v2 readings (texts/reading_v2_T*.md) under the maintainer decision of 24 Dec 2026 (a word is sure only if sure on the frozen transcription or on an independent one; words resting on an AI agent's re-read of the scan are holes): sure words (27 + 21 + 79 + 24) of (34 + 23 + 112 + 27) cipher words = 151 of 196 (0.770). The 'en' supplied in T3 is not in the cipher and is not counted (with it as a hole: 151 of 197, 0.766). Before the decision: 159 of 197 (0.807); before the escalation pass: 149 of 198 (0.753).",
+  "key_file": "key_K2.tsv",
   "texts": [
    {
     "doc": "9925-T1",
     "label": "27 Feb 1879, 1.40 p.m.: steamer Independencia without pay",
-    "transcription": "transcription.txt",
-    "decryption": "texts/decryption_T1.txt",
-    "reading": "texts/reading_T1.md",
+    "transcription": "transcription_v2.txt",
+    "decryption": "texts/decryption_v2_T1.txt",
+    "reading": "texts/reading_v2_T1.md",
     "language": "es",
-    "summary": "The steamer Independencia is without pay or rations because its paymaster Félix Carrasco is on leave in the capital; he must leave that night for Veracruz. 25 of 34 cipher words sure, 9 probable.",
-    "translation": "texts/translation_T1.md",
-    "state": "decoded, not read"
+    "summary": "The steamer Independencia is without pay or rations because its paymaster Félix Carrasco is on leave in the capital; he must leave that night for Veracruz. 27 of 34 cipher words sure.",
+    "translation": "texts/translation_v2_T1.md",
+    "state": "read in part",
+    "clear_markup": "⟨⟩",
+    "cipher_words": 34,
+    "holes": 7,
+    "read_share": 0.794,
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude agent (escalation pass of 24 Dec 2026, the session that wrote the v2 readings); not a person",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2026-12-24",
+     "note": "Read as sentences against decryption_v2_T1.txt: coherent from end to end, every hole marked, hence B. 27 of 34 cipher words sure. No person has read it."
+    }
    },
    {
     "doc": "9925-T2",
     "label": "27 Feb 1879, 2.10 p.m.: leave for the commander of the Independencia",
-    "transcription": "transcription.txt",
-    "decryption": "texts/decryption_T2.txt",
-    "reading": "texts/reading_T2.md",
+    "transcription": "transcription_v2.txt",
+    "decryption": "texts/decryption_v2_T2.txt",
+    "reading": "texts/reading_v2_T2.md",
     "language": "es",
-    "summary": "Mier y Terán advises that the commander of the Independencia be given leave to go to Mexico City. 17 of 23 sure, 4 probable.",
-    "translation": "texts/translation_T2.md",
-    "state": "decoded, not read"
+    "summary": "Mier y Terán advises that the commander of the Independencia, Abelardo Pinto, be given leave to go to Mexico City to speak with the minister. 21 of 23 cipher words sure (short-text floor).",
+    "translation": "texts/translation_v2_T2.md",
+    "state": "read",
+    "clear_markup": "⟨⟩",
+    "cipher_words": 23,
+    "holes": 2,
+    "read_share": 0.913,
+    "floor_used": true,
+    "note": "Read by the short-text floor, not at 95%: 23 cipher words, 2 holes (Independencia, Abelardo).",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude agent (escalation pass of 24 Dec 2026, the session that wrote the v2 readings); not a person",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2026-12-24",
+     "note": "Read as sentences against decryption_v2_T2.txt: coherent from end to end, every hole marked, hence B. 21 of 23 cipher words sure. No person has read it."
+    }
    },
    {
     "doc": "9925-T3",
     "label": "20 Mar 1879: officers of the 18th distributed among the battalions",
-    "transcription": "transcription.txt",
-    "decryption": "texts/decryption_T3.txt",
-    "reading": "texts/reading_T3.md",
+    "transcription": "transcription_v2.txt",
+    "decryption": "texts/decryption_v2_T3.txt",
+    "reading": "texts/reading_v2_T3.md",
     "language": "es",
-    "summary": "How the officers of the 18th were distributed among the 17th, 23rd and 25th battalions and the military command, with their names; asks that they be paid like the garrison. 83 of 114 sure, 23 probable.",
-    "translation": "texts/translation_T3.md",
-    "state": "decoded, not read"
+    "summary": "How the officers of the 18th were distributed among the 17th, 23rd and 25th battalions and the military command, with their names; asks that they be paid like the garrison. 79 of 112 cipher words sure (24 Dec 2026 maintainer decision; the supplied 'en' is not counted).",
+    "translation": "texts/translation_v2_T3.md",
+    "state": "read in part",
+    "clear_markup": "⟨⟩",
+    "cipher_words": 112,
+    "holes": 33,
+    "read_share": 0.705,
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude agent (escalation pass of 24 Dec 2026, the session that wrote the v2 readings); not a person",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2026-12-24",
+     "note": "Read as sentences against decryption_v2_T3.txt: coherent from end to end, every hole marked, hence B. 79 of 112 cipher words sure after the maintainer decision of 24 Dec 2026 (87 of 113 before). No person has read it."
+    },
+    "note": "Counted under the maintainer decision of 24 Dec 2026: Juan, ayudante, Antonio, Suárez, Agüero, capitán (before Juan Manuel), Jefe and Jacinto rest on an AI agent's re-read of the scan and are holes; 'en' before 'este estado' is not in the cipher and is not counted."
    },
    {
     "doc": "9925-T4",
     "label": "16 Apr 1879: clothing for the 17th, 23rd and 25th battalions (held out)",
-    "transcription": "transcription.txt",
-    "decryption": "texts/decryption_T4.txt",
-    "reading": "texts/reading_T4.md",
+    "transcription": "transcription_v2.txt",
+    "decryption": "texts/decryption_v2_T4.txt",
+    "reading": "texts/reading_v2_T4.md",
     "language": "es",
-    "summary": "Asks that the 17th, 23rd and 25th battalions be remembered in the distribution of clothing; the returns are with commander Agustín Camacho y Arroyo. 24 of 27 sure, 3 probable.",
-    "translation": "texts/translation_T4.md",
-    "state": "decoded, not read",
-    "read_share": 0.889
+    "summary": "Asks that the 17th, 23rd and 25th battalions be remembered in the distribution of clothing; the returns are with commander Agustín Camacho y Arroyo. Held out from the key; 24 of 27 cipher words sure.",
+    "translation": "texts/translation_v2_T4.md",
+    "state": "read in part",
+    "read_share": 0.889,
+    "clear_markup": "⟨⟩",
+    "cipher_words": 27,
+    "holes": 3,
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude agent (escalation pass of 24 Dec 2026, the session that wrote the v2 readings); not a person",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2026-12-24",
+     "note": "Read as sentences against decryption_v2_T4.txt: coherent from end to end, every hole marked, hence B. 24 of 27 cipher words sure. No person has read it."
+    }
    }
-  ]
+  ],
+  "key_evidence": "The decipherment of the time of Mier y Terán's telegram of 8 Apr 1879 in the same file (PDF p. 31-32) gives K0 (40 values) and fixes the table of three alphabetical rows; 24 of the 28 values later found on the training telegrams are cells of that table. The pre-registered held-out test on the telegram of 16 Apr 1879 scored 0.806 against 0.477 for the best of 200 shuffled keys and missed its absolute bar of 0.85 (K1). K2 is not covered by it.",
+  "codes_open": {
+   "open": 3,
+   "tokens_open": 3
+  }
  }
 }

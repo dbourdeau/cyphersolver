@@ -1,9 +1,14 @@
 # mierteran1879: Luis Mier y Terán to the Ministry of War, Veracruz, February-April 1879 (catalogue 11486)
 
-**State: decoded, not read (no reading_review yet; on our count T4 would be read in part).** The held-out telegram of 16 April reads at 24 of 27 cipher words sure (3 probable); the three
-training telegrams are decoded with every slip marked but stay *decoded, not read* (73-76% of their words sure). The
-pre-registered held-out test **failed its absolute bar** (0.806 < 0.85) while clearing the margin over shuffled keys.
-Nothing here has been read by a person.
+Status: in progress (class read in part; under the 80% floor of the open-avenues tier). Maintainer decision of 24 Dec
+2026 (below): a word is sure only if it is sure on the frozen `transcription.txt` or on an independent transcription;
+words whose figures an AI agent changed or admitted on the scan after the decode was known are holes. Strict count of
+the v2 readings: 151 of 196 cipher words sure (0.770); 27 Feb 1.40 p.m. 27/34, 27 Feb 2.10 p.m. 21/23 (read by the
+short-text floor, 2 holes in 23 words, not at 95%), 20 Mar 79/112, 16 Apr 24/27. Before the decision: 159 of 197
+(0.807); before the escalation pass: 149 of 198 (0.753). The pre-registered held-out test on the telegram of 16 April
+**failed its absolute bar** (0.806 < 0.85) while clearing the margin over shuffled keys; key K2 of 24 Dec 2026 is not
+covered by it. Scan re-readings are by AI agents, not blind; no person has compared the transcription with the scan.
+The page, its ledger entries and its catalogue removal were withdrawn on 24 Dec 2026; no write-up until the floor is met.
 
 ## The documents
 
@@ -20,7 +25,7 @@ Telegráficas del Gobierno Federal, Veracruz to the Palacio Nacional, signed Lui
 | 9925-T2 | 21 | 27 Feb 1879, 2.10 p.m. | Minister of War |
 | 9925-T3 | 28-30 | 20 Mar 1879, 4.11 p.m. (three forms, another hand) | Secretary of War |
 | 9925-T4 | 26-27 | 16 Apr 1879, 4 p.m. | Secretary of War |
-| key source | 31 / 32 | 8 Apr 1879 | Secretary of War; decipherment of the time on p. 32 |
+| key source | 31 / 32 | 8 Apr 1879 (9 April in marcelolacanna's issue #3198; not checked on the form) | Secretary of War; decipherment of the time on p. 32 |
 
 Images: Memórica serves the PDF without an account; no reuse licence was found, so no image or crop is in this folder.
 
@@ -41,7 +46,7 @@ Letters as two-figure groups, two to four homophones per letter, clear words and
 | tens | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 6, 7, 8 | h | e | a | c | j | f | i | g | b | d |
-| 2, 3, 9 | p | n | ? | ll | r | ? | (36 l) | o | l | m |
+| 2, 3, 9 | p | n | ? | ll | r | ? | q (36; K1 had l) | o | l | m |
 | 1, 4, 5 | ? | e (11 x) | s | u (43 c) | r (54) | y | (46 i) | z | t | v |
 
 The table is our reading of the values found, not a key sheet of the time. `key_K0_pair.tsv` (40 values) is aligned by
@@ -68,16 +73,25 @@ held-out telegram, decoded after the measurement, reads as plain Spanish (`texts
 
 ## Readings
 
-Readings in `texts/reading_T*.md` (normalised Spanish; `{x}` probable, `[x]` supplied, `[...]` unread), raw output in
-`texts/decryption_T*.txt` (clear words of the form in capitals). Counts are of cipher words only:
+Readings v2 (24 Dec 2026, the counted ones) in `texts/reading_v2_T*.md`: ⟨x⟩ clear on the form, [?x] probable,
+[...] unread, every hole explained in the file's notes; decryption `texts/decryption_v2_T*.txt` (`scripts/dec2.py`,
+`key_K2.tsv`, `transcription_v2.txt`); translations `texts/translation_v2_T*.md`. The readings of 22 Dec 2026
+(`texts/reading_T*.md`, K1 on the frozen transcription) are kept as they were. Counts are of cipher words only, a word
+half clear and half cipher counting as cipher:
 
-| doc | sure | probable | holes | words | state |
+| doc | sure | holes | words | share | state |
 |---|---|---|---|---|---|
-| T1 | 25 | 9 | 0 | 34 | decoded, not read |
-| T2 | 17 | 4 | 2 | 23 | decoded, not read |
-| T3 | 83 | 23 | 8 | 114 | decoded, not read |
-| T4 | 24 | 3 | 0 | 27 | read in part |
-| all | 149 (75.3%) | 39 | 10 | 198 | sure + probable 94.9% |
+| T1 | 27 | 7 | 34 | 0.794 | read in part |
+| T2 | 21 | 2 | 23 | 0.913 | read (short-text floor: under 40 words, 2 holes) |
+| T3 | 79 | 33 | 112 | 0.705 | read in part |
+| T4 | 24 | 3 | 27 | 0.889 | read in part |
+| all | 151 (77.0%) | 45 | 196 | | read in part (in progress; under the 80% floor) |
+
+Counted under the maintainer decision of 24 Dec 2026 (below). Before it (escalation pass of 24 Dec 2026): T3 87 of 113,
+all 159 of 197 (0.807).
+
+Before 24 Dec 2026 (count of 22-23 Dec): T1 25 sure of 34, T2 17/23, T3 83/114, T4 24/27; 149 of 198 (0.753), with
+probable words 0.949. The notes below are those of 22-23 Dec; where they differ, `texts/reading_v2_T*.md` holds.
 
 **T1** (27 Feb, 1.40 p.m.). Independencia: the form omits the syllable *den*. Félix: 11 = x, its only occurrence.
 Carrasco: c enciphered twice (`43 83`); *encuentra*: n twice. presencia: first group transcribed as 70 (h); the scan has 90 (p).
@@ -111,21 +125,127 @@ torn corner, `55 27`; 55 taken as y by analogy with 15.
 
 ## Transcription doubts
 
-- `7?` (T1, p. 19 line 9) - read: a lone 7; checked: image; no second figure visible. Unresolved.
-- `38?` (T1, p. 20 line 1) - read: 38 or 30, overwritten; checked: image, decode (30 = p gives *pueden*). Unresolved.
-- `84? 85? 88? 93? 78?` (T3, p. 28) - read as given; checked: image only; hand B, 8/2 and 4/9 confusable. Unresolved.
-- `??` (T4, p. 27 line 1) - torn corner after 24; one group may be lost. Unresolved.
-- No second, blind transcription was made; no person compared the transcription with the scan.
+Checked on 24 Dec 2026 by an AI agent on the scan enlarged 2-5x without overlay, and against the decode. These are AI
+observations: not blind, to be checked by a person. Under the maintainer decision of 24 Dec 2026 a word that rests on
+one of them is a hole.
+
+- `7?` (T1, p. 19 line 9) - read: a lone 7; checked: image, decode; no second figure visible. Unresolved: *de* stays a hole.
+- `34` (T1, p. 19 last line, *esto*) - read: 34 or 37, the second figure heavy, perhaps written over; checked: image, decode (37 = o gives *esto*). Unresolved: a hole.
+- `38?` (T1, p. 20 line 1) - read: 38 or 30, overwritten; checked: image, decode (30 = p gives *pueden*). Unresolved: a hole.
+- `84? 85? 88? 93? 78?` (T3, p. 28) - read: as given; checked: image, decode; each compared with the 8, 2, 4 and 9 of the same lines: the forms are those of hand B's 8, 4, 3. Settled as transcribed by the AI agent (jefe, fuerza, refundirse's 85, batallón, subteniente, Jacinto); 88 in *capitán* (b for a) stays a slip on the form. fuerza (85), batallón (88, 93) and subteniente (88) are sure on marcelolacanna's independent transcription; jefe and Jacinto are 24 there, so both are holes.
+- `24` (T3, p. 28 line 9, last group) - read: 84; checked: image, decode (84 = j gives *Juan*). Corrected in `transcription_v2.txt` (14 in marcelolacanna's): *Juan* is a hole.
+- struck groups `[52] [97] [47] [37] [30] [86] [63]` (T3, p. 28-29) - read: written by the writer and crossed by thin grey pencil strokes like the word-division strokes of p. 19 and 26; checked: image (colour, 5x), decode. Read as written (`nn^`) in `transcription_v2.txt`; Antonio, Suárez, Agüero and capitán (before Juan Manuel) rest on this alone and are holes.
+- `[63?]` (T3, p. 29 line 2, García) - read: 62 or 63 under a pencil stroke; checked: image, decode (only 63 = c gives García). Unresolved: a hole.
+- `[6?]` (T3, p. 29 line 5, Ruvalcaba) - read: 6 and a figure under two pencil strokes; checked: image, decode (68 = b wanted). Unresolved: a hole.
+- first group of p. 28 line 14 (Flores) - read: 86 or 85 under a pencil stroke; checked: image, decode (85 = f gives *Flores*). Unresolved: a hole.
+- `??` (T4, p. 27 line 1) - read: torn corner after 24; one group may be lost; checked: image, decode. Unresolved.
+No second, blind transcription was made; no person compared the transcription with the scan.
+
+## The escalation pass of 24 Dec 2026
+
+Made by this project (an AI agent), 24 Dec 2026; no contributor's work is re-credited by it.
+
+1. **Recount.** The four readings were recounted word by word under the README rule of 19 Nov 2026 with the scan
+   corrections of 22-23 Dec applied: names the key spells in full (Cuesta, Robleda, Loredo, Salas) and Félix
+   (11 = x) count as read; every word with a slip, an extra or missing letter, an unknown group or an illegible
+   figure is a hole, so the probable words of 22 Dec are now holes and the 0.949 "with probable words" is no longer
+   quoted as a figure.
+2. **The key is a table.** The 37 consistent values of the 40 in K0 (the period pair alone) fix three alphabetical rows with
+   one order of the units, 2 8 3 9 1 5 7 0 6 4: tens 6/7/8 = a-j, tens 2/3/9 = k l ll m n ñ o p q r, tens 1/4/5 =
+   s t u v x y z. 24 of the 28 values K1 took from the training telegrams are cells of that table (checked after
+   the fact, not a held-out test); the others are 41 and 51 = e, 54 = r and 36 = l. `key_K2.tsv` = K1 + three new cells
+   (74 = j, 45 = y, 55 = y) and one change (36 = q replaces K1's l, which came from one slip in T3). It gives *y José* and *José Suárez*
+   in T3 and the q of two-cool's *de aquel*. **K2 is not covered by the held-out test**, and there is no fresh
+   telegram in this key for a new one.
+3. **Pencil strokes.** The groups the frozen transcription brackets as struck in T3 (the last group of Antonio,
+   Ruvalcaba, Suárez, Agüero and *tres*, 30 86 in *capitán*, the c of García and of Jefatura) are crossed by thin
+   grey strokes, the same pencil as the word-division strokes on p. 19 and 26, not by the writer's ink; each gives
+   the wanted letter except the 63 of Jefatura. They are read in `transcription_v2.txt` (`nn^`).
+4. **Scan re-read** at the doubtful places by an AI agent (not blind, not a person): p. 28 line 9 ends 84 (Juan),
+   not 24. Not settled: 34/37 (esto), 38/30 (pueden), 86/85 (Flores, under a pencil stroke), 62/63 (García), the
+   6? of Ruvalcaba. The hand-B slips listed in `reading_v2_T3.md` are on the forms as the AI agent sees them (8/2, 1/7, 4/9,
+   and others: plaza 83 for a, siete 60 for i, Gutiérrez 68 for t; compared group by group); a slip on the form stays a hole, because the key is rebuilt, not the surviving key of the period.
+5. **V. licencia.** In T2 the 19 (v) before *licencia* is V. (*usted*): *le conceda V. licencia para pasar a esa
+   capital a hablar con V.*
+6. **Siblings.** Exp. 9925's other cipher telegrams are from other senders. Exp. 9924 (*Telegramas reservados y
+   cifrados*, 1878-79, 282 PDF pages, SHA-256 88f2048ee661bea4c6bea81cfb93ce88a74060d4f383a50a3b4a8568e5cbb2c5,
+   downloaded 24 Dec 2026 and deleted after use): every header viewed. Mier y Terán's cipher telegrams there are of
+   June 1879 (folios 76, 80, 82, 84, 101) and use another table: on folio 80 (PDF p. 89) *referente á 82.65.30.17.68.
+   80.14.76.54.47.52.80.65.36.81.50* is *Gral Manuel García* (clear copy on folio 81), so g = 82, a = 30/80/50. Folio
+   44 (PDF p. 45) is the clear copy of his telegram of 13 Feb 1879 on the 13th battalion, with no cipher form. No
+   telegram in the key of February-April 1879 was found, and no pencil decipherment of the time at the foot of the
+   target forms.
+7. **Retry.** `scripts/retry_lm.py` scores every one-digit variant of each group in the unread runs with lang
+   es-modern: nothing settles (*uastrn* best *uastre*; the 19 before Lorenzo best d, perhaps D. for Don; 25 in
+   *batall-25-es* best p or n). No variant is counted.
 
 ## Remaining gaps
 
-- T3 (hand B): a blind second transcription against the scan at the doubtful figures. Blocker: workable.
-- Groups 25, 55, 77, 45, 74: other cipher telegrams of Mier y Terán in AHSEDENA files. Blocker: workable.
-- The same file holds other cipher telegrams (Canales, Matamoros, 1878, p. 2-4; others p. 15-16, 25, 33-34, 40, 47) not
-  tried here.
+- 20 Mar 1879 (hand B): 33 holes in 112 cipher words, mostly single slips on the form in names and common words - blocker: workable; a person reading the scan blind at Flores, García, Ruvalcaba, and a second hand-B telegram in this key; slips on the form stay holes under a rebuilt key
+- 20 Mar 1879: eight words that rest on an AI agent's re-read of the scan (Juan, ayudante, Antonio, Suárez, Agüero, capitán before Juan Manuel, Jefe, Jacinto) - blocker: workable; a person's blind check of those figures against the scan
+- 20 Mar 1879: marcelolacanna's transcription of T3 (issue #3198) never collated with the frozen one - blocker: workable; collate the places where they differ (listed under the maintainer decisions below)
+- Unread runs uastrn (a surname), 12 77, the 19 before Lorenzo, anlolos (T3), 25 in batallones (T4) - blocker: workable; the language-model retry settles none; another Mier y Terán telegram of Feb-Apr 1879 in this key would test 25 and 77, none in exp. 9925 or 9924
+- 27 Feb 1879, 1.40 p.m.: de aquel (the lone 7 and 77), esto (34/37), pueden (38/30 overwritten) - blocker: workable; a higher-resolution image from AHSEDENA or a person at the scan
+- 16 Apr 1879: Arroyo - blocker: illegible; torn corner after 24 on p. 27, no other copy known
+
+## Escalation
+
+- [x] siblings: exp. 9925 other cipher telegrams (other senders); exp. 9924 all 282 pages: Mier y Terán's June 1879 telegrams use another table (folio 80, Gral Manuel García); nothing in this key
+- [x] clear-pages: exp. 9925 p. 32 (the pair, used); exp. 9924 folio 44 (clear copy of 13 Feb 1879, no cipher form), folios 81, 83, 85, 102 (clear copies of the June telegrams, another key); no pencil decipherment at the foot of the target forms
+- [x] known-keys: K0 from the pair; the June 1879 Mier y Terán table (exp. 9924) does not fit; the keys of canales1878, trevino1879, diezgutierrez1878b, ballesteros1908 compared in those folders: other rows (trevino1879 shares the order of the units)
+- [x] print: Narváez, "Algunos ejemplos de criptografía militar mexicana (1860-1879)", Historia Mexicana 65/2 (2015), reads telegrams of exp. 9288, 11632 and 9924, not these (catalogue vetting of 21 Dec 2026); historiamexicana.colmex.mx needs a browser (Cloudflare check, canales1878 NOTES); web search of 21 Dec 2026 found no edition of these telegrams
+- [x] key-rebuild: table of three alphabetical rows from K0; K2 adds 74, 45, 55, 36 (not covered by the held-out test)
+- [x] retry: every unread run and doubtful figure re-read on the scan and scored with one-digit variants (scripts/retry_lm.py); T2 19 = V.
 
 ## Credits
 
 Daniel Bourdeau found and vetted the entry (catalogue 11486, hunt of 21 Dec 2026) and pointed to the pair on p. 31-32.
-The key comes from the decipherment of the time on p. 32. Transcription, key extension, test and readings: Brice Dudout
-with a Claude agent (Opus 5.5), 22 Dec 2026. Independent checks: marcelolacanna (issue #3198) and two-cool (comment there). `reading_review` is left to the reviewer.
+The key comes from the decipherment of the time on p. 32. Transcription, key recovery, test and readings: an AI agent
+working with Brice Dudout, 22 Dec 2026. Independent checks: marcelolacanna (issue #3198) and two-cool (comment there). `reading_review` is left to the reviewer.
+The escalation pass of 24 Dec 2026 (recount, table key K2, pencil strokes, siblings in exp. 9924, retry) was made by this project with an AI agent. Both independent transcribers (marcelolacanna, two-cool) worked with AI models.
+
+## Maintainer decisions, 24 Dec 2026
+
+**Decision.** Daniel Bourdeau delegated decisions to the session on 20 Dec 2026 and asked that no one be contacted; the
+rule below was applied as on marburg1635, ballesteros1908 and spinelli1512 the same day. A word counts as sure only if
+it is sure on the frozen `transcription.txt` or on an independent transcription (marcelolacanna's, issue #3198). Where a
+figure was changed, or a struck or doubtful group was admitted, by an AI agent looking at the scan after the decode was
+known, the word is a hole (probable at best): an AI re-read is not blind. The re-reads stay recorded under
+Transcription doubts as AI observations, to be checked by a person.
+
+**Words made holes (T3, 20 Mar 1879).** *Juan* after the first capitán (p. 28 line 9: 24 frozen, 84 on the AI re-read,
+14 in marcelolacanna's); *ayudante* (63 in both transcriptions, 53 on the AI review of 22 Dec); *Antonio* (José Antonio),
+*Suárez*, *Agüero* and *capitán* before Juan Manuel (struck groups admitted on the AI re-read of 24 Dec; marcelolacanna's
+copy lacks the struck groups of the first three and has an extra 87 before Agüero's o); *Jefe* and *Jacinto* (84? frozen,
+24 in marcelolacanna's, settled as 84 by the AI agent). fuerza (85?), Batallón (88? 93?) and subteniente (88?) stay sure:
+marcelolacanna's copy has the same figures.
+
+**[en].** The *en* before *este estado* in T3 is not in the cipher (`58 82 91 | 61 12 58 61` = *tán este*). The read
+share counts cipher words only (README), so it is removed from the count and written (en) in the reading: T3 has 112
+cipher words, not 113.
+
+**Figures.** T3: before 87 sure, 26 holes, 113 words (0.770); after 79 sure, 33 holes, 112 words (0.705). T1 27/34,
+T2 21/23 (short-text floor), T4 24/27 unchanged. All: before 159 of 197 (0.807), after 151 of 196 (0.770); with [en]
+kept as a hole it would be 151 of 197 (0.766). Under the 80% floor of the open-avenues tier, so the status is in
+progress and the class read in part. The page, the ledger entries and the catalogue removal were reverted by the
+coordinator the same day and are not recreated.
+
+**Review fixes (claims review of the withdrawn page against these files).**
+- `reading_v2_T3.md` header count was "112 cipher words, 25 holes, 87 sure", inconsistent with its own reading (113,
+  26, 87); now 112, 33, 79.
+- K2: 36 = q replaces K1's l, so K2 is three new cells (74, 45, 55) and one change, not four new cells (NOTES,
+  `key_K2.tsv` header, profile).
+- "The 37 consistent values of the 40 in K0" fix the table (not all of K0); the table above now shows 36 = q.
+- T2 is read by the short-text floor (21 of 23, 2 holes), not at 95%.
+- The hand-B slips are not only 8/2, 1/7, 4/9: plaza (83 for a), siete (60 for i), Gutiérrez (68 for t) are others.
+- Roles: an AI agent working with Brice Dudout transcribed, recovered the key and wrote the readings.
+- two-cool's name is spelt so (the GitHub login).
+- The key-source telegram is dated 8 April here and 9 April in marcelolacanna's issue #3198: not checked on the form.
+- Profile: `conditions.last_date` 2026-12-24; tools `scripts/dec2.py`, `scripts/retry_lm.py`.
+
+**Open avenue: marcelolacanna's T3 was never collated.** The "463 of 471 groups agree" figure covers T1, T2 and T4 only.
+marcelolacanna's T3 (issue #3198, marked low-confidence there) differs from the frozen transcription at least at:
+repartieron 94/92, capitán (Batallón veintitrés) 83/23, Batallón veinticinco 68/64, capitán before Antonio Loredo 83/88,
+militar 99/44 and 58/52, la 98/97, este 58/52 (frozen/marcelolacanna), besides Juan, Jefe, Jacinto and the struck groups
+above. A person's collation of the two against the scan would settle these. Both independent transcribers
+(marcelolacanna, two-cool) worked with AI models, so neither copy is a person's blind reading either.

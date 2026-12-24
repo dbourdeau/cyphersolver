@@ -1,7 +1,9 @@
 # Key for the 1761 Windward Islands nomenclator (La Touche / La Rivière to the minister), rebuilt from the
 # contemporary interlinear decipherment of the sibling letter ANOM C8 A 63 f° 208 (no. 178, 21 Aug 1761).
 # See sibling178_pairs.txt. conf: A = two or more consistent occurrences; B = one clean alignment; C = doubtful.
-# source: s = sibling alignment; L = context in the target letter (C8 A 64 f° 1), added later.
+# source: s = sibling alignment; L = context in the target letter (C8 A 64 f° 1), added later;
+#   b = interlinear decipherment of Beauharnais to the minister, Martinique 2 Oct 1759 (ANOM C8 A 62 image 0345, f° 192),
+#   same code, found 24 Dec 2026 (sibling1759_pairs.txt). L+b = context value confirmed by that gloss.
 group	value	conf	source	evidence
 11	?	-	-	-
 533	notre	A	s	p1 x2
@@ -48,7 +50,7 @@ group	value	conf	source	evidence
 286	je	A	s	p5, p6, q1
 341	me	A	s	je me suis p5; mes q1
 496	su	B	s+L	sibling 'je me su[is]'; letter 'su-pè-f-lu' (superflu)
-234	i	A	L	letter 'so-i-x-an-te' (soixante), 'c-ro-i-re' x2 (croire); sibling 'rien' = 471 234 (r+ien?) and p5 doubtful
+234	i	A	L+b	letter 'so-i-x-an-te' (soixante), 'c-ro-i-re' x2 (croire); sibling 'rien' = 471 234 (r+ien?) and p5 doubtful; Beauharnais 2 Oct 1759 (C8 A 62 img 0345, interlinear decipherment): ve-no-i-t (venoit); i-c-y (icy); ar-i-vé (arrivés)
 199	?	C	s	p5, unaligned
 694	?	C	s	p5, overwritten group
 514	pe	B	s	petit p5
@@ -118,7 +120,7 @@ group	value	conf	source	evidence
 306	an	B	L	'soixante'
 357	é	A	L	'ne nous é-t-ant venus' x2
 535	ant	A	L	'é-t-ant venus' x2
-15	ge	A	L	'di-li-ge-n-ce'; 'mo-i-ti-e' context
+15	ge	A	L+b	'di-li-ge-n-ce'; 'mo-i-ti-e' context; Beauharnais 2 Oct 1759 (C8 A 62 img 0345, interlinear decipherment): cha-n-ge-r (changer)
 128	mo	A	L	'mo-n-se-i-g-ne-eu-r'; 'mo-i-ti-e' x4 (moitié)
 54	g	A	L	'Monseigneur' x2
 337	mon	B	L	'mon-se-i-g-ne-eu-r'
@@ -126,28 +128,28 @@ group	value	conf	source	evidence
 588	livres	C	L	'farine à soixante [588] le baril'; 'bœuf à [424] [588]'
 259	cu	A	L	's-pe-cu-la-tion'; 'ca-l-cu-le-r'
 144	ca	B	L	'nous devons [455] ca-l-cu-le-r les consommations' (cf. clear 'bien calculés')
-482	ar	A	L	'ar-ri-ve-r' x2
-123	cha	B	L	'de cha-n-ge' x2 (lettres de change)
+482	ar	A	L+b	'ar-ri-ve-r' x2; Beauharnais 2 Oct 1759 (C8 A 62 img 0345, interlinear decipherment): ar-i-vé (arrivés)
+123	cha	B	L+b	'de cha-n-ge' x2 (lettres de change); Beauharnais 2 Oct 1759 (C8 A 62 img 0345, interlinear decipherment): à cha-n-ge-r (changer)
 525	vaisseau	C	L	'les vaisseau-x Es-pa-g-no-l-s que vous nous a-vi-és an-non-cé, Monseigneur'
 452	pa	B	L	'Es-pa-g-no-l-s'
-378	no	A	L	'Es-pa-g-no-l-s'; 'à no-u-ri-r' x2
+378	no	A	L+b	'Es-pa-g-no-l-s'; 'à no-u-ri-r' x2; Beauharnais 2 Oct 1759 (C8 A 62 img 0345, interlinear decipherment): ve-no-i-t (venoit)
 193	vi	B	L	'a-vi-és'; 're-vi-en-d-ra' x2
 542	non	C	L	'an-non-cé'
-159	cé	C	L	'an-non-cé'
+159	cé	B	L+b	'an-non-cé'; Beauharnais 2 Oct 1759 (C8 A 62 img 0345, interlinear decipherment): de ces colons (614 159 35 51 280 674)
 87	d	A	L	're-vi-en-d-ra' x2; 'atten-d-re'; 'il fa-u-d-ra'
 634	ra	A	L	'pay-e-ra'; 'reviend-ra' x2; 'es-pe-ra-n-ce'; 'faud-ra'
 179	lu	B	L	'ré-vo-lu-tion'; 'l'-lu-n et l'autre' (l'un)
 428	autre	B	L	'l'un et l'autre plus cher'
-389	si	A	L	'po-si-tion'; 'si-e-ge' (siège); 'si nous ne sommes'
+389	si	A	L+b	'po-si-tion'; 'si-e-ge' (siège); 'si nous ne sommes'; Beauharnais 2 Oct 1759 (C8 A 62 img 0345, interlinear decipherment): si l'ennemi
 325	po	A	L	'dans cette po-si-tion'; 'nous ne po-u-vons' x2
-437	mi	B	L	'trois mi-le ba-ril-s' (mille); 'p-ro-mi-s'
+437	mi	A	L+b	'trois mi-le ba-ril-s' (mille); 'p-ro-mi-s'; Beauharnais 2 Oct 1759 (C8 A 62 img 0345, interlinear decipherment): do-mi-na-ti-on (domination)
 657	p	C	L	'p-ro-mi-s par M. le Duc de Choiseul'
 636	point	B	L	'ne nous étant point venus'
-409	secour	C	L	'les secour-s en vivres promis'
+409	secour	B	L+b	'les secour-s en vivres promis'; Beauharnais 2 Oct 1759 (C8 A 62 img 0345, interlinear decipherment): les secours (569 409)
 394	M.	C	L	'par M. le D.. de Choiseul'
 659	faire	B	L	'de nous faire passer en toute diligence'
 235	ril	B	L	'trois mille ba-ril' de farines'
-294	do	B	L	'do-u-z-e cent barils de beuf' x2
+294	do	B	L+b	'do-u-z-e cent barils de beuf' x2; Beauharnais 2 Oct 1759 (C8 A 62 img 0345, interlinear decipherment): do-mi-na-ti-on (domination)
 268	z	B	L	'douze'
 424	cent	B	L	'douze cent barils' x2; 'le beuf à cent livres le baril'
 60	fa	B	L	'il fa-u-d-ra'
@@ -160,14 +162,14 @@ group	value	conf	source	evidence
 68	sur	B	L	'à moins qu'il ne sur-vienne'; 'n'est fondée sur ri[en]'
 597	un	B	L	'en [339] un-e révolution'; 'ce n'est pas un petit travail'
 303	moin	C	L	'à moin-s qu'il ne survienne'; 'au moin-s dix'
-642	s qu'il	C	L	'à moins qu'il ne survienne' (one group)
+642	qu'il	B	L+b	'à moins qu'il ne survienne' (one group); Beauharnais 2 Oct 1759 (C8 A 62 img 0345, interlinear decipherment): plus qu'ils (488 642 674); value corrected from 's qu'il': the s of 'moins' in the target is not in this group
 696	tête	B	L	'trois [315] tête-s ...  par tête'
 142	er	B	L	'milli-er-s'
 570	ex	A	L	'ex-é-cu-te-r'; 'l'ex-ac-ti-tu-de'
 329	fo	B	L	'fo-u-r-ni-r à la consommation'
 379	jusqu'	B	L	'jusqu'à ce moment'
 73	go	A	L	'vi-go-u-re-u-se-ment' (vigoureusement)
-51	lo	A	L	'a-lo-r-s'; 'la lo-n-ge-u-r d'un siège'
+51	lo	A	L+b	'a-lo-r-s'; 'la lo-n-ge-u-r d'un siège'; Beauharnais 2 Oct 1759 (C8 A 62 img 0345, interlinear decipherment): co-lo-n-s (colons)
 221	ab	B	L	'ab-so-r-be-s' (absorbés)
 156	va	A	L	'a-va-ri-es'; 'tra-va-il'
 544	ou	A	L	'ou-ve-r-t'; 'argent ou denrées' x2
@@ -182,7 +184,7 @@ group	value	conf	source	evidence
 34	soien	B	L	'[propositions] soien-t acceptées'
 683	puis	B	L	'qu'el-s puis-se-nd s'exécuter' (puissent)
 222	ir	B	L	'as-so-ir sur el[le] nos spéculations' (assoir); 'que no-ir-s'
-576	nos	B	L	'nos spéculations'; 'à nos [459]s de Saint Eustache'; 'à [327] nos [264]s'
+576	des	B	b	'nos spéculations'; 'à nos [459]s de Saint Eustache'; 'à [327] nos [264]s'; Beauharnais 2 Oct 1759 (C8 A 62 img 0345, interlinear decipherment): partie des habitants (602 576 695 674); context value 'nos' corrected to 'des'
 202	com	B	L	'un an com-pris'; 'com-men-cer'
 102	an	B	L	'c'est par an trois [315] têtes'; 'absorbés [675] un an compris'
 250	fond	B	L	'n'est fond-ée sur ri[en]'; 'les fond-s de cette moitié'
@@ -207,3 +209,4 @@ group	value	conf	source	evidence
 540	port	C	L	'est à notre port-e'
 392	très	C	L	'consommation courante de très peu de jours'
 122	jours	C	L	'de très peu de jours'
+100	ennemi	B	b	Beauharnais 2 Oct 1759 (C8 A 62 img 0345, interlinear decipherment): si l'ennemi (389 176 100)

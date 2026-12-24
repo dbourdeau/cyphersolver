@@ -1,6 +1,6 @@
 # spinelli1512: Giovanni Battista Spinelli, Count of Cariati, to Pedro de Urrea, Venice, 16 April 1512, two letters (catalogue 2865)
 
-Status: read in part (letter A 72 of 83 cipher words sure, 0.867; letter B 69 of 80, 0.863; together 141 of 163, 0.865, after the swarm round of 20 Dec 2026 below; A 65/83 and B 71/81 after 2 Dec 2026). Key recovered from the period glosses of letter B; a held-out test on letter A's glossed lines, frozen and stamped by FreeTSA before it was run, passed. Three values added on 20 Dec 2026 from the glosses (hbar, fbar, Nplus; `key_v2.tsv`) are not covered by that test.
+Status: read in part (letter A 72 of 83 cipher words sure, 0.867; letter B 69 of 80, 0.863; together 141 of 163, 0.865, after the swarm round of 20 Dec 2026 below; A 65/83 and B 71/81 after 2 Dec 2026). Key recovered from the period glosses of letter B; a held-out test on letter A's glossed lines, frozen and stamped by FreeTSA before it was run, passed. Three values added on 20 Dec 2026 from the glosses (hbar, fbar, Nplus; `key_v2.tsv`) are not covered by that test. Escalation pass of 24 Dec 2026 ("Further work, 24 Dec 2026" below): strict recount confirms 141 of 163; no word moved.
 
 AI agents (Claude Opus 5.5) did all of this work on 28 Nov 2026 between 04:08 and 05:05 UTC: a lead agent and two
 helper agents, each of which transcribed the cipher blind. No person has checked the transcription, the key or the
@@ -146,6 +146,41 @@ decisions by Daniel Bourdeau, 3 Dec 2026.
   principal men dead), B3 is broken over the Milan clause. Grade B for each. The PR's own checks were made by Andrew
   Beling's agents and stay an author note.
 
+## Further work, 24 Dec 2026 (escalation pass)
+
+By an AI agent for this project, aiming at the 95% read bar. No count changed: 141 of 163 (0.865)
+before and after; A 72 R, 3 P, 8 H of 83; B 69 R, 5 P, 6 H of 80. Credits above are unchanged.
+
+- **Strict recount.** `reading_words.tsv` recounted by the README word rule (probable, supplied and marked words are
+  holes; one Nplus code is one word): A 72/83, B 69/80, the same as the 20 Dec 2026 figures and the profile.
+- **Ceiling.** The bar needs 155 of 163. Eight of the 22 open words are probable on a sign the readers disagree on;
+  under the #1021 rule only a person's blind call on those signs moves them. Even with all eight, letter A and B
+  together come to 149 (0.914); the bar is reached only if, besides, o = b (3), the lone p (3) and one single-place
+  value were all accepted. No route open to an AI session reaches 95%.
+- **Images: blocked here.** Both DARA hosts were refused by this session's network allowlist (`dara.aragon.es` and
+  `opacaraimagenes.aragon.es`, proxy 403 "no rule allows host"), so the hole places could not be looked at again.
+  A model's look would in any case only give probable words.
+- **DECODE.** `de-crypt.org` answered a search with a 302 to its login: the cookie has expired; no new DECODE search.
+- **Key rebuild from the readings.** (1) No sign in `key_v2.tsv` gives b: every letter of the plain text of both letters
+  has a sign except b (and z, x, which no word needs). The three places where the glosses want b (dubitando, dubito,
+  delibera) are all transcribed o by both readers. A b sign must exist in a 40-sign key of this kind, so these three are
+  most likely a b sign close to o in shape (delibera's has no tail), not a second value of o. This is evidence for the
+  maintainer; under the marked-letter rule the words stay holes until a person compares the o shapes. (2) The key has
+  a doubled-letter sign, 5slash = ll; lamf at B2.01 (tu[lamf]o, gloss tutto) fits a second one, lamf = tt, which makes
+  the decode spell tutto with no supplied letter. It is still one place (too-short). (3) The sign e of terre and 6bar
+  at the s of stato each occur once; with e = r and 6bar = s they would give terre and stato, but each value rests on
+  one place, so both stay holes.
+- **Language-model check** (`lang` model it-modern; it-cinquecento could not be built, its archive.org sources were
+  refused by the network allowlist): at each disputed place the sense reading scores best per letter (timore -4.94 vs
+  timose -5.01; pensa -4.24 vs pgnsa -4.72; che -4.62 vs cfe -6.11; stato -4.74 vs gtato -5.70; contrario -5.49 vs
+  contrarrio -5.80 vs contranrio -6.69; spagnioli, se, alcune likewise; for A2.07 cosi -6.09 beats coe -6.62 and cioe
+  -6.57, but cosi is not what the signs give). This supports the probable readings but does not move them: a score is
+  not a sign call.
+- **Retry in context.** Every hole decoded again: B1.04 #6 sits between campo and per, while the gloss puts le S. after
+  per che, so the gloss does not place la S. at that sign (the first reader's ptop, a bracket sign, would make it no word
+  at all); left as a hole, as decided on 20 Dec 2026. B3.04 restituire decodes rest[cancelled]ittuire[blot]: one sign
+  struck by the writer and one blotted; stays a hole. A2.07 coe gives no sure word.
+
 ## Remaining gaps
 
 Counted on 20 Dec 2026 (`reading_words.tsv`): letter A 11 holes (8 H, 3 P) of 83, letter B 11 (6 H, 5 P) of 80.
@@ -189,8 +224,9 @@ words; the start of B3.03; A2.07 and B3.01 blots; pf (et) after clear text may b
 - [x] clear-pages: the interlinear glosses in both letters and the text in clear are recorded in glosses.md; 20 Dec 2026 the glosses over the hole places were looked at again on the images (B1.01 reads et pensa, not per presa).
 - [n/a] known-keys: catalogue 1074 and 1075 (RAH Salazar y Castro A-14) are Pedro de Urrea's own letters to Ferdinand, in Spanish and in the king's cipher, not this private Spinelli-Urrea key, and no images of them are online (catalogue entries: "not viewed"). No other key of Spinelli's is known in DECODE or in print.
 - [x] print: the catalogue and the recorded name-and-date search found no prior reading. 20 Dec 2026: web searches for Zurita's Historia del rey don Hernando (libro X, 1512) and the Ravenna aftermath found no digitised text quoting these letters; a printed account could only give context, and every remaining hole is a sign-level problem (a sign with no value or a disputed sign), which context does not settle.
-- [x] key-rebuild: 20 Dec 2026 hbar, fbar and Nplus entered `key_v2.tsv` from the glosses (two or more places each); o = b, lamf = t and the lone p = la S. stay out (see Remaining gaps).
-- [x] retry: 20 Dec 2026 every hole was decoded again with `key_v2.tsv` (`decryption_v2_reader2.txt`) and regraded; A2.04, A2.06, B1.01-02 and B3.02-03 re-divided.
+- [x] key-rebuild: 20 Dec 2026 hbar, fbar and Nplus entered `key_v2.tsv` from the glosses (two or more places each); o = b, lamf = t and the lone p = la S. stay out (see Remaining gaps). 24 Dec 2026: no sign gives b (supports a b sign like o at the three b places); lamf = tt fits the doubled-letter pattern of 5slash = ll; e and 6bar are single places. No value entered the key.
+- [x] retry: 20 Dec 2026 every hole was decoded again with `key_v2.tsv` (`decryption_v2_reader2.txt`) and regraded; A2.04, A2.06, B1.01-02 and B3.02-03 re-divided. 24 Dec 2026: retried again in context with a language-model check of every disputed place; no word moved (Further work, 24 Dec 2026).
+Images (24 Dec 2026): the DARA hosts dara.aragon.es and opacaraimagenes.aragon.es were refused by the network allowlist of the 24 Dec 2026 session; a fresh look needs a session that can reach them, and a person for the shape calls.
 
 ## Prior work
 
