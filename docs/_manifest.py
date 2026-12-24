@@ -1411,6 +1411,11 @@ PAGES = [
          blurb='Four telegrams from the northern border (SEDENA XI/481.4/9919, 9920 and 9922; catalogue 11481 and three more): late pay, a convoy at risk, columns sent against the rebels. Brice Dudout found the key from the clear words of one telegram and tested it on others that the Ministry had written out in clear. 111 of 134 cipher words.',
          quote='&ldquo;me piden dinero y a todos contesto que ya vendr&aacute;&rdquo;',
          rights='Text only: the SEDENA scans (Mem&oacute;rica M&eacute;xico) are linked, not reproduced; transcription, key, test and readings by Brice Dudout with Claude Opus 5.6 agents (PRs #3213, #3327)'),
+    dict(slug='canales1878', footer_date='December 2026', label='Canales 1878', year='April&ndash;July 1878', y=1878.4, place='Camargo and Matamoros &rarr; Mexico City', st='partial', stt='key from adjacent plaintext, in part',
+         title='Servando Canales to the Ministry of War, Camargo and Matamoros, 1878 (SEDENA XI/481.4/9921)',
+         blurb='Six cipher telegrams of General Servando Canales from the lower Rio Grande (catalogue 11485): Lerdist raids from Texas, no money to pay the troops, and on 13 July a warning that American forces were about to cross at Piedras Negras. The key comes from a telegram filed with its decipherment of the time. 187 of 215 cipher words.',
+         quote='&ldquo;incapaz de resistir un ataque formal&rdquo;',
+         rights='Text only: the SEDENA scan (Mem&oacute;rica M&eacute;xico) is linked, not reproduced; transcription, key, test and readings by Brice Dudout with a Claude agent'),
     dict(slug='diezgutierrez1878', footer_date='December 2026', label='D&iacute;ez Guti&eacute;rrez 1878', year='12&ndash;13 July 1878', y=1878.53, place='San Luis Potos&iacute; &rarr; Mexico City', st='partial', stt='key recovered based on plaintext from external sources, in part',
          title='Two telegrams on the rising in Nuevo Le&oacute;n, 1878 (SEDENA XI/481.4/9920)',
          blurb='The governor of San Luis Potos&iacute; reports rebels in Zaragoza: the town looted, a man shot, seven merchants carried off. Viktor Kvant took the key from a translated telegram in the same file. 63 of 67 cipher words.',
@@ -6724,6 +6729,7 @@ IMAGES['charles1878'] = None
 IMAGES['corona1871'] = None
 IMAGES['sapien1908'] = None
 IMAGES['trevino1878'] = None
+IMAGES['canales1878'] = None
 IMAGES['diezgutierrez1878'] = None
 IMAGES['enriquez1879'] = None
 IMAGES['gonzalezcosio1908'] = None
