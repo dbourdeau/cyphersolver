@@ -1,6 +1,6 @@
 # canales1878: Servando Canales to the Ministry of War, Camargo and Matamoros, April-July 1878 (catalogue 11485)
 
-Status: in progress. Read in part: 187 of 215 cipher words (87.0%). The Canales telegrams of exp. 9925 are still to be tried with this key.
+Status: in progress. Read in part: 187 of 215 cipher words (87.0%, recounted strictly on 24 Dec 2026). The Canales telegrams of exp. 9925 are still to be tried with this key: the escalation pass of 24 Dec 2026 could not reach memoricamexico.gob.mx (refused by that session's network allowlist).
 
 Six cipher telegrams of General Servando Canales are decoded with
 every slip marked: by the key alone 177 of 215 cipher words sure (82.3%), 34 probable, 4 holes. Two of the six have a decipherment of the
@@ -167,15 +167,32 @@ Washington.
   they are slips of the clerk; a second reader may see the word.
 - 24 probable words in A, S14, S42 and H - blocker: workable; slips of the clerk that the key alone does not settle.
 - Other Canales telegrams in exp. 9925 (PDF p. 2-4, 15-16, 25, 33-34, 40, 47) - blocker: workable; not yet tried with this key.
+  On 24 Dec 2026 the PDF could not be fetched: memoricamexico.gob.mx is refused by that cloud session's network allowlist
+  (not a bot check on the archive's side); a session that can reach it, or a browser, can do it.
+- What would move the count: H alone has 11 holes, more than the 10 the whole target may have at 95% (205 of 215), so the
+  read bar needs either a resent or deciphered copy of the telegram of 13 July (the ministry asked Canales on 22 July to
+  rectify it; exp. 9925 or another file of the series may hold the reply) or a figure-by-figure re-check of H's slips on
+  the scan. Both need the Memórica PDFs.
 
 ## Escalation
 
-- [ ] siblings: the telegrams of 7 June and 5 July in the same file are used; those of exp. 9925 are not tried yet.
+- [ ] siblings: the telegrams of 7 June and 5 July in the same file are used; those of exp. 9925 are not tried yet (24 Dec 2026: host refused by the session's network allowlist).
 - [x] clear-pages: all 49 pages looked at; five decipherments of the time found.
 - [x] known-keys: the key of `mierteran1879` (exp. 9925) is a different system.
-- [ ] print: no edition searched.
+- [ ] print: 24 Dec 2026 web search (Canales, Naranjo, Piedras Negras, Zamacona; FRUS 1878; the UNAM Porfirio Díaz archive volumes) found other Canales telegrams of 1878 in clear, none of these six. Narváez, "Algunos ejemplos de criptografía militar mexicana (1860-1879)", *Historia Mexicana* 65/2 (2015), works on AHSEDENA telegrams; historiamexicana.colmex.mx was refused by the session's network allowlist, so whether it prints exp. 9921 is not checked.
 - [x] key-rebuild: 59 values, 47 of them borne out by four more pairs.
-- [x] retry: every figure checked again on the scan on 23 December 2026.
+- [x] retry: every figure checked again on the scan on 23 December 2026. On 24 Dec 2026 every unread run was tried again
+  by script (`scripts/c_holes.py`: every regrouping of its digits, every one-group substitution and every one-group drop,
+  decoded with `key.tsv` and looked up in `lang/lexicons/es.json.gz`): 64 5 7 as 6 45 7 gives *a la* ("ayudarles a la
+  operación de la Sierrita"), 4 5 9 as 45 9 gives *le*; both change the groups as written, so they stay probable (holes on
+  the strict count). 2 33 13 and the run of A give nothing that fits.
+
+## Escalation pass of 24 Dec 2026 (this project)
+
+Recount by the current word rule: 187 of 215 cipher words read (A 31/39, S14 27/32, S29 38/39 with the decipherment of
+p. 27, S42 21/24, S46 26/26 with that of p. 45, H 44/55). Unchanged. Nothing new could be read: the two sources that
+could move it (the scans of exp. 9921 and 9925 on memoricamexico.gob.mx; Narváez 2015 on historiamexicana.colmex.mx) were
+refused by the session's network allowlist. The offline retry of the holes is under Escalation, retry.
 
 ## Transcription doubts
 
