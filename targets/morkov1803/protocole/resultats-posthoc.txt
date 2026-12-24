@@ -1,0 +1,29 @@
+rows 75 groups 621 tail 81 Tat 224
+artificial units 703 types 293 target pairs 165
+words 409 distinct words 213
+top [('2568', 7), ('5312', 6), ('5611', 5), ('2432', 5), ('6432', 4), ('3425', 4), ('9137', 4), ('2046', 4), ('2159', 4), ('3237', 3), ('1312', 3), ('9345', 3), ('5737', 3), ('5641', 3), ('5216', 3), ('4299', 3)]
+a shift p: {-12: 0.392, -11: 0.057, -10: 0.531, -9: 0.424, -8: 0.832, -7: 0.278, -6: 0.255, -5: 0.187, -4: 0.967, -3: 0.307, -2: 0.779, -1: 0.722, 0: 0.257, 1: 0.472, 2: 0.986, 3: 0.377, 4: 0.548, 5: 0.538, 6: 0.36, 7: 0.633, 8: 0.181, 9: 0.106, 10: 0.937, 11: 0.736, 12: 0.759}
+b groups seen <=2 times: pairs 58 obs 0.0441 mean 0.0360 p 0.058
+b groups seen <=3 times: pairs 79 obs 0.0436 mean 0.0359 p 0.043
+b power, share of repeats due to nulls 0.7 p<.05 1.00
+b power, share of repeats due to nulls 0.8 p<.05 1.00
+b power, share of repeats due to nulls 0.9 p<.05 1.00
+c body/Tat 495 202 common 40 expected if even over 1000-9999 11.1 ['1019', '1172', '1238', '1353', '1538', '1600', '1682', '1728', '1764', '1829', '2046', '2159', '2345', '2432', '2656', '2947', '3000', '3227', '3244', '3759', '4046', '4064', '4080', '4568', '4759', '4777', '5017', '5220', '5221', '5238', '5312', '5999', '6226', '6432', '7017', '7221', '7552', '7616', '8432', '9917']
+c body/tail 495 80 common 19 expected if even over 1000-9999 4.4 ['1017', '1220', '1353', '2111', '2159', '3241', '3262', '3345', '4046', '4294', '5737', '5784', '6341', '7552', '9100', '9499', '9538', '9694', '9884']
+c Tat/tail 202 80 common 7 expected if even over 1000-9999 1.8 ['1353', '2064', '2159', '4046', '7552', '7556', '8540']
+c equal pairs inside body 164 expected even 20.0
+c equal pairs inside tail 0 expected even 0.4
+c equal pairs inside Tat 25 expected even 2.8
+c body groups seen 1 422 also in Tat 0.059 also in tail 0.036
+c body groups seen 2 57 also in Tat 0.175 also in tail 0.035
+c body groups seen 3 7 also in Tat 0.000 also in tail 0.143
+c body groups seen 4+ 9 also in Tat 0.556 also in tail 0.111
+d repeated neighbours in body [(('5312', '6599'), 2), (('9137', '2178'), 2)] shared with Tat [] with tail []
+d shuffles mean 0.15 max 3
+e row pairs with a common two-word phrase 42 common groups 5 shuffles mean 2.51 p 0.118
+e same count in one artificial code 10
+e rows monsieur/comte: [('je ne doute pas monsieur le comte', ['6315', '3237', '7413', '2014', '3759', '4547', '6775', '2280', '7019']), ('quant a moi personnellement monsieur', ['1884', '2380', '5986', '7933', '6938', '5100', '7793', '4932']), ('le comte voici quelle est', ['4836', '5611', '4241', '7535', '3227', '5216', '4641', '8713']), ('vous transmettre monsieur', ['6844', '1017', '4881', '9600', '6764', '4324', '9137', '2178']), ('le comte la copie litterale', ['4381', '3728', '6158', '2242', '5160', '3189', '5312', '4500'])]
+f step tail 6 81 body 1 621 p 1.3e-05
+g neighbour rows, same last three figures in the same column: [(9, 7)]
+g same, Morkov body [(36, 1), (57, 1)]
+g bare rows Tat [3, 6, 9, 12, 15, 18, 21, 24] of 25
