@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "eyck1756",
- "title": "Munich to the Bavarian envoy in Paris, April 1756 (BayHStA Gesandtschaft Paris 15): four private letters deciphered at the time, key of the alphabetical code rebuilt from them and tested",
+ "title": "Baron de Schroff, Munich, to the Bavarian envoy in Paris, April to August 1756 (BayHStA Gesandtschaft Paris 15): eight private letters deciphered at the time, key of the alphabetical code rebuilt from them and tested twice",
  "documents": [
   {
    "id": "13 Apr",
@@ -10,7 +10,7 @@
    "date": "13 Apr 1756",
    "year": 1756,
    "country": "Bavaria",
-   "route": "unnamed writer, Munich -> Bavarian envoy, Paris",
+   "route": "Baron de Schroff (inferred), Munich -> Bavarian envoy, Paris",
    "places": {
     "from": "Munich",
     "to": "Paris"
@@ -46,7 +46,7 @@
    "date": "19 Apr 1756",
    "year": 1756,
    "country": "Bavaria",
-   "route": "unnamed writer, Munich -> Bavarian envoy, Paris",
+   "route": "Baron de Schroff (inferred), Munich -> Bavarian envoy, Paris",
    "places": {
     "from": "Munich",
     "to": "Paris"
@@ -82,7 +82,7 @@
    "date": "21 Apr 1756",
    "year": 1756,
    "country": "Bavaria",
-   "route": "unnamed writer, Munich -> Bavarian envoy, Paris",
+   "route": "Baron de Schroff (inferred), Munich -> Bavarian envoy, Paris",
    "places": {
     "from": "Munich",
     "to": "Paris"
@@ -118,7 +118,7 @@
    "date": "23 Apr 1756",
    "year": 1756,
    "country": "Bavaria",
-   "route": "unnamed writer, Munich -> Bavarian envoy, Paris",
+   "route": "Baron de Schroff (inferred), Munich -> Bavarian envoy, Paris",
    "places": {
     "from": "Munich",
     "to": "Paris"
@@ -146,6 +146,150 @@
     "image_quality": "good",
     "notes": "Two Claude agents, blind to each other; over the four letters 900 of 936 groups agree without a doubtful figure."
    }
+  },
+  {
+   "id": "11 Jul",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Paris 15, images 177 right, 178 left, 178 right, 179 left, 179 right",
+   "date": "11 Jul 1756",
+   "year": 1756,
+   "country": "Bavaria",
+   "route": "Baron de Schroff, Munich -> Bavarian envoy, Paris",
+   "places": {
+    "from": "Munich",
+    "to": "Paris"
+   },
+   "language": "French",
+   "pages": 5,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Clear text written between the lines at the time, but for a few numbers.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 426,
+    "distinct": 203,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/11jul.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "screen captures of the BayHStA viewer, 1568 x 678 pixels, one to four bands a page; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other; over the four letters of the summer 1,233 of 1,258 groups agree without a doubtful figure."
+   }
+  },
+  {
+   "id": "12 Jul",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Paris 15, images 162, 163 left, 163 right, 164 left",
+   "date": "12 Jul 1756",
+   "year": 1756,
+   "country": "Bavaria",
+   "route": "Baron de Schroff (inferred), Munich -> Bavarian envoy, Paris",
+   "places": {
+    "from": "Munich",
+    "to": "Paris"
+   },
+   "language": "French",
+   "pages": 4,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Clear text written between the lines at the time, but for a few numbers.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 557,
+    "distinct": 257,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/12jul.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "screen captures of the BayHStA viewer, 1568 x 678 pixels, one to four bands a page; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other; over the four letters of the summer 1,233 of 1,258 groups agree without a doubtful figure."
+   }
+  },
+  {
+   "id": "undated",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Paris 15, images 220 left, 220 right, 221",
+   "date": "summer 1756, no date",
+   "year": 1756,
+   "country": "Bavaria",
+   "route": "Baron de Schroff (inferred), Munich -> Bavarian envoy, Paris",
+   "places": {
+    "from": "Munich",
+    "to": "Paris"
+   },
+   "language": "French",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Clear text written between the lines at the time.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 136,
+    "distinct": 99,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/undated.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "screen captures of the BayHStA viewer, 1568 x 678 pixels, one to four bands a page; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other; over the four letters of the summer 1,233 of 1,258 groups agree without a doubtful figure."
+   }
+  },
+  {
+   "id": "15 Aug",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Paris 15, images 224, 225 left, 225 right, 226",
+   "date": "15 Aug 1756",
+   "year": 1756,
+   "country": "Bavaria",
+   "route": "Baron de Schroff (inferred), Munich -> Bavarian envoy, Paris",
+   "places": {
+    "from": "Munich",
+    "to": "Paris"
+   },
+   "language": "French",
+   "pages": 4,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Clear text written between the lines at the time.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 141,
+    "distinct": 93,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/15aug.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "screen captures of the BayHStA viewer, 1568 x 678 pixels, one to four bands a page; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other; over the four letters of the summer 1,233 of 1,258 groups agree without a doubtful figure."
+   }
   }
  ],
  "system": {
@@ -153,13 +297,13 @@
    "code",
    "nomenclator"
   ],
-  "summary": "Numbers from 2 to 939 for French words, syllables and letters, in alphabetical order up to 862, then names; several numbers for the commonest words.",
+  "summary": "Numbers from 1 to 960 for French words, syllables and letters, in alphabetical order up to 862, then names; several numbers for the commonest words.",
   "symbol_kind": "digits",
   "digit_groups": {
    "width": "variable",
    "separation": "dots"
   },
-  "distinct_symbols": 375,
+  "distinct_symbols": 520,
   "diacritics": {
    "used": false,
    "note": "strokes under some numbers were not copied"
@@ -169,14 +313,14 @@
   },
   "nomenclator": {
    "present": true,
-   "entries": 260,
+   "entries": 422,
    "kinds": [
     "syllables",
     "word parts",
     "common words",
     "names"
    ],
-   "unread_groups": 115
+   "unread_groups": 98
   },
   "nulls": {
    "present": "unknown",
@@ -184,12 +328,12 @@
   },
   "key_order": "alphabetical",
   "word_division": "none",
-  "notes": "distinct_symbols counts doubtful numbers too. entries counts 133 grade A and 127 grade B values of key.tsv."
+  "notes": "distinct_symbols counts doubtful numbers too. entries counts 251 grade A and 171 grade B values of key.tsv."
  },
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "Clear text of the time between the lines of all four letters. No earlier key found.",
+   "where": "Clear text of the time between the lines of all eight letters. No earlier key found.",
    "found": "before attempt",
    "used": true
   },
@@ -201,7 +345,8 @@
   "human_role": "Brice Dudout chose the archive and set the rules. No person has checked the copies against the images.",
   "tools": [
    "verification/outils/cle_commune.py",
-   "verification/outils/mesure2.py"
+   "verification/outils/mesure2.py",
+   "verification/suite-ete-1756/outils/mesure2c.py"
   ],
   "models": [
    "claude-opus-5-6"
@@ -250,23 +395,54 @@
    ],
    "what": "Letter of 23 April added after the test: 133 grade A and 127 grade B values, no score of its own. The code is seen to be in alphabetical order: 99.5% of pairs of the tested grade A values in order, at most 60.6% in 500 shuffles.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "literature search",
+   "what": "DECODE's public list searched for Eyck (none), Preysing (R8003 only) and Bayerisches. Writer: signature B. de Schroff on images 179 left and right; the purchase of General Wachsenstein's estate in 1756 by Johann Adam von Schroff, told by an independent source, matches the letter of 21 April.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "Four more letters, July and August 1756, sixteen pages: two blind copies agree on 1,233 of 1,258 numbers. Clear text copied twice.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "The key of 260 values, unchanged, on these four letters, measured once: 473 of 509 grade A values of two letters or more in place (0.929), best of 5,000 permuted keys 0.305; same bar. Each letter alone is far above its control.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "The four letters added: 251 grade A and 171 grade B values, no score of its own. The line left blank in 1756 at the end of the postscript of 11 July gives 'et quelque mille florins'.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "already solved",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Values cut from the clear text written between the lines of three letters, tested on a fourth kept out.",
+  "method_basis": "Values cut from the clear text written between the lines of three letters, tested on a fourth kept out, then on four more.",
   "first_break": "unknown",
-  "key_evidence": "Key from the letters of 13, 19 and 21 April (verification/mesure/cleA-test.tsv) on the letter of 23 April, not used for it: 58 of 64 grade A values in place (0.906), best of 5,000 permuted keys 0.359. Its values are in alphabetical order, which was seen afterwards. key.tsv adds the fourth letter and has no score of its own. Freeze local only.",
+  "key_evidence": "Key from the letters of 13, 19 and 21 April (verification/mesure/cleA-test.tsv) on the letter of 23 April: 58 of 64 grade A values in place (0.906), best of 5,000 permuted keys 0.359. Key with 23 April added (verification/suite-ete-1756/mesure/cle-publiee-4914b6da417.tsv) on four letters of July and August, not used for it: 473 of 509 (0.929), control 0.305. Values in alphabetical order. key.tsv adds these four letters and has no score of its own. Freeze local only.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
   "codes_open": {
-   "open": 115,
-   "total": 375,
-   "tokens_open": 152
+   "open": 98,
+   "total": 520,
+   "tokens_open": 123
   },
   "verification": [
    "matched control",
@@ -284,14 +460,14 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "date": "1756",
-    "note": "clear text between the lines of the four letters; the key was cut from it"
+    "note": "clear text between the lines of the eight letters; the key was cut from it"
    }
   ],
   "gaps": [
    {
-    "item": "115 numbers without a value",
+    "item": "98 numbers without a value",
     "blocker": "workable",
-    "detail": "more glossed letters of July and August 1756 on images 162-164, 177-179, 220, 221 and 224-226, not copied yet; 31 of the 115 are doubtful figures"
+    "detail": "48 are doubtful figures; more letters of 1756 with clear text on images 184-186 and 203-205, not copied in full size"
    },
    {
     "item": "images 61-63, 24 April 1756, another hand",
@@ -299,9 +475,14 @@
     "detail": "code not compared"
    },
    {
-    "item": "name of the writer",
-    "blocker": "not-attempted",
-    "detail": "he drafts and enciphers Preysing's orders and has bought an estate of the late General Vaxenstein; biographies not searched"
+    "item": "five numbers without clear text, image 163 left, lines 2-3",
+    "blocker": "too-short",
+    "detail": "et ci at io ns with the key, two figures doubtful, sense not settled"
+   },
+   {
+    "item": "writer of the seven unsigned letters",
+    "blocker": "workable",
+    "detail": "Baron de Schroff by inference; an autograph in the Bavarian State Library (Oefeleana 224-231) would settle the hand"
    }
   ],
   "texts": [
@@ -355,6 +536,58 @@
     "translation": "reading/23apr_en.md",
     "state": "read in part",
     "summary": "A man at Ratisbon has called the writer the agent of the French court in Bavaria; the envoy is to have Folard silence him. The writer must encipher Preysing's draft. Deciphered at the time.",
+    "note": "The reading is the clear text of 1756, lines with numbers only: nothing is deciphered here."
+   },
+   {
+    "doc": "11 Jul",
+    "label": "Baron de Schroff to the envoy in Paris, 11 Jul 1756: deciphered at the time",
+    "transcription": "transcription/11jul.txt",
+    "decryption": "decryption/11jul.txt",
+    "contemporary": "reading/11jul.md",
+    "language": "fr",
+    "reading": "reading/11jul.md",
+    "translation": "reading/11jul_en.md",
+    "state": "read in part",
+    "summary": "Signed B. de Schroff. The party of Vienna works on the Elector before the signature with France; he advises holding to France. In the postscript he asks for a loan of 6,000 florins: his purchase of land cost thirty-odd thousand (last words read with the key). The rest deciphered at the time.",
+    "note": "The reading is the clear text of 1756, lines with numbers only; one line of eight numbers, left blank in 1756, is read with the key and set apart."
+   },
+   {
+    "doc": "12 Jul",
+    "label": "Baron de Schroff to the envoy in Paris, 12 Jul 1756: deciphered at the time",
+    "transcription": "transcription/12jul.txt",
+    "decryption": "decryption/12jul.txt",
+    "contemporary": "reading/12jul.md",
+    "language": "fr",
+    "reading": "reading/12jul.md",
+    "translation": "reading/12jul_en.md",
+    "state": "read in part",
+    "summary": "The secret of the treaty is to stay with Preysing, the envoy, Folard and himself; the envoy is to write Preysing a letter fit to be shown. Deciphered at the time.",
+    "note": "The reading is the clear text of 1756, lines with numbers only: nothing is deciphered here."
+   },
+   {
+    "doc": "undated",
+    "label": "Baron de Schroff to the envoy in Paris, summer 1756, no date: deciphered at the time",
+    "transcription": "transcription/undated.txt",
+    "decryption": "decryption/undated.txt",
+    "contemporary": "reading/undated.md",
+    "language": "fr",
+    "reading": "reading/undated.md",
+    "translation": "reading/undated_en.md",
+    "state": "read in part",
+    "summary": "He asks for a new cipher, because this one is shared with a man who has gone over to the opposite party; the Elector is kind but pliable. Deciphered at the time.",
+    "note": "The reading is the clear text of 1756, lines with numbers only: nothing is deciphered here."
+   },
+   {
+    "doc": "15 Aug",
+    "label": "Baron de Schroff to the envoy in Paris, 15 Aug 1756: deciphered at the time",
+    "transcription": "transcription/15aug.txt",
+    "decryption": "decryption/15aug.txt",
+    "contemporary": "reading/15aug.md",
+    "language": "fr",
+    "reading": "reading/15aug.md",
+    "translation": "reading/15aug_en.md",
+    "state": "read in part",
+    "summary": "The Elector wants to know who the two men are who signed Baron de Beaujeu and C. Barry de Ceres. Deciphered at the time.",
     "note": "The reading is the clear text of 1756, lines with numbers only: nothing is deciphered here."
    }
   ],
