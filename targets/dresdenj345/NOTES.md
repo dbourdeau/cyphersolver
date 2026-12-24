@@ -28,8 +28,8 @@ Tarruck Wheeler, with Claude Opus 5.6, read the 14 remaining pages of cipher wit
 - f. 249v heading and f. 250r first sign - read: krei? and ?un; checked: image as described by the contributor or prior review, decode; The filed proxy rows preserve both open signs. The alphabet separates i and y. In the [follow-up sign check](https://github.com/dbourdeau/cyphersolver/issues/787#issuecomment-7077603313), the contributors checked all 123 positions transcribed I against the facing alphabet: 63 on f. 249r, 54 on f. 249v and six on f. 250r. None securely showed the closed-loop sign labelled y with two dots.
 - ff. 250r–251v continuation - read: `Ba[?]biel`, `ers[s|t]`, `zei?h` and further doubtful forms; checked: image, decode, transcription; The final leaf also leaves the initials of [t|?]elern and [h|k]eiter open. The eighth angel’s name probably has `r` by the comparative list and an r-like curve in red ink. The filed literal retains the hole. The same-reader image comparisons, editorial joins and sense-based readings are listed in the [sign checks](continuation/adjudication.tsv).
 - ff. 252r-259r - read: le[g]ſ (253r.17), e[s] (255v.17), far[b]en (257r.34), hol[t]e (257v.22); checked: image (contributor), decode; The plain copy has Legs, es, farben, holtz.
-- f. 252v line 1, a weight sign before xv - read: not identified; checked: image (contributor); The plain copy has the same sign.
-- f. 255r line 5 - read: ſicherlich; checked: image (contributor); The plain copy has "lächerlich". Both are clear.
+- f. 252v line 1, a weight sign before xv - read: not identified; checked: image, decode (contributor); The plain copy has the same sign.
+- f. 255r line 5 - read: ſicherlich; checked: image, decode (contributor); The plain copy has "lächerlich". Both are clear.
 
 ## Remaining gaps
 
