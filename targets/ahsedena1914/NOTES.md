@@ -7,6 +7,7 @@ A key that reads several telegrams gets a folder of its own. File names begin wi
 | Telegram | Date | From, to | Starting letters | Groups | Cipher words | Sure | Texts |
 |---|---|---|---|---|---|---|---|
 | XI/481.5/73, PDF p. 47 | 22 June 1916 | Diéguez, Guadalajara, to Estrada, Empalme | V O E S | 84 | 20 | 20 | [reading](texts/73-p047_reading.md), [English](texts/73-p047_translation.md), [key](keys/73-p047.tsv) |
+| XI/481.5/316, vol. I, PDF p. 81 | 15 February 1916 | Túxpam to López M., Veracruz | V W L R | 78 | 12 | 9 | [reading](texts/316_1-p081_reading.md), [English](texts/316_1-p081_translation.md), [key](keys/316_1-p081.tsv) |
 
 # XI/481.5/73, PDF p. 47: General M. M. Diéguez, Guadalajara, to General Enrique Estrada, Empalme, 22 June 1916
 
@@ -60,3 +61,42 @@ Not found on 23 Dec 2026 in this repository as cloned that day (every targets/*/
 
 ## Credit
 Bernardo Montalvo (0xmontalvo), issue #3298: found the telegram, transcription, key and reading, made with Claude (Anthropic). Zenodo, https://doi.org/10.5281/zenodo.25549248, CC BY 4.0.
+
+# XI/481.5/316, vol. I, PDF p. 81: Túxpam to Lieutenant Colonel A. López M., Veracruz, 15 February 1916
+
+Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/316, vol. I, PDF p. 81. Not a catalogue entry. The scan is linked, not copied.
+
+**Read in part.** 9 of 12 cipher words are sure (75 %); two are restored by sense and the last is cut at the foot of the sheet.
+
+[Reading](texts/316_1-p081_reading.md) ([English](texts/316_1-p081_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_316_1.pdf#page=81))
+
+| Text | Groups | Cipher words | Sure | Restored | Not read |
+|---|---|---|---|---|---|
+| Telegram, PDF p. 81 | 78 | 12 | 9 | 3 | 0 |
+
+## The sheet
+Pencil on a telegraph form. **There are letters under the numbers**, many of them faint or run into the figures. The end is missing: the text stops at *gobi* at the foot of the sheet, and the next page of the volume is another document. The sender's name is lost with it.
+
+**Date.** The writer put 1915. The form was printed on 11 November 1915 and the stamp of the Veracruz office is of February 1916, so the date is 15 February 1916.
+
+## Key
+Four runs of the alphabet over 1-26, 27-52, 53-78 and 79-100, starting at 1 = v, 27 = w, 53 = l, 79 = r. Full list in [keys/316_1-p081.tsv](keys/316_1-p081.tsv). The first two rows rest on many groups; the third on 56, 60 and 68, and the fourth on one group, 88.
+
+## Test
+The letters under the lines were copied from the image and compared with the table: [verification/316_1-p081_WITNESS.txt](verification/316_1-p081_WITNESS.txt). They remove a group that the first transcription had wrongly (in *desagradables*) and bear on a doubtful one (in *urge*).
+
+## Transcription doubts
+- 60 (*villistas*) - read: 60, also by the author; checked: image, decode; it gives s, the word needs l
+- 23 (end of line 6, *urge*) - read: 23; checked: image, decode; the author reads 25; the shape admits both; the period letter on it looks like r, which is what 23 gives (25 gives t)
+- 12 23 12 10 (*urge*) - read: as written, after 26 23; checked: image, decode; the groups for *rg* stand twice, as *urgrge*
+- 09 (before 88) - read: 09, with a long pen stroke before it that is not a group; checked: image, decode
+
+## Limits
+- The groups and the letters were read from the scan by AI models. On 24 Dec 2026 the author compared the 78 groups with the scan, from a list of the numbers (not a blind reading), and differed in one: the last of line 6, which he reads 25. No person has checked the reading, or the period letters except the one under 44.
+- *Gobierno* is a guess for the cut word *gobi*.
+
+## Prior work
+Searched on 24 Dec 2026: the shelfmark in every targets/*/profile.json of this repository and its open pull requests; nothing on these telegrams besides issue #3265. Not checked: DECODE and Cryptiana live, HCPortal, Isidro Fabela's Documentos históricos de la Revolución Mexicana, R. Narváez's articles and book on Mexican keys. No claim of a first reading.
+
+## Credit
+Bernardo Montalvo (0xmontalvo), issue #3265: found the telegram, transcription, key and reading, made with Claude (Anthropic). Zenodo, https://doi.org/10.5281/zenodo.25546103, CC BY 4.0. The maintainers noticed the letters under the lines and the year.
