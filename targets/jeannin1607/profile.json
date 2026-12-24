@@ -137,6 +137,30 @@
       "kind": "reading",
       "what": "Reading of the eleven pages checked letter by letter against the decode by script: 1,855 cipher words, 1,793 given whole by the key (0.967), 26 worded from the gloss, 11 with letters supplied, 25 slips of the cipher clerk. One reader. Already deciphered at the time and in print; differences from the 1875 text listed in rest/REST.md.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "transcription",
+      "what": "All fifteen pages transcribed sign by sign by fauxnatty with AI assistance, both letters translated into English and compared with the 1656 and 1875 editions on page images (attempt_fauxnatty/). The eleven pages of rest/ were done apart from rest/signs.txt. The period gloss was visible, both lists are AI work, and they may share errors.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "verification",
+      "what": "AI-assisted sign sample of 20 rows (419 cipher signs) and targeted checks of discrepancies, key attestations, both printed editions and both English translations. Gloss visible during shape transcription. Four newly doubtful words and four alternate-value words marked as holes. Strict counts 736/780 and 1482/1566. No human sign review of this reading. See attempt_fauxnatty/NOTES.md.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "verification",
+      "what": "The contributor compared four selected glyphs with labelled manuscript examples. Confirmed cFlag at 151.19.21 and ro at 194.10.24; accepted nSingle at 197.22.4, where primary decode now gives iazrai and the expected word remains a hole; could not tell at 193.18.26. Two words restored. Strict counts 737/780 and 1483/1566. Targeted human sign comparison only; no complete human reading review.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "verification",
+      "what": "The second sign list set against rest/signs.txt on the eleven shared pages (attempt_fauxnatty/tools/compare_rest.py): 22 places differ in 5,184 signs, 15 with different signs and 7 signs only in the second list. Each was looked at again on the image with AI assistance (attempt_fauxnatty/differences_from_rest.md): six support a change in rest/signs.txt, six show rest/signs.txt right or safer, three are in doubt both ways, seven change no word. rest/ is left as it was. The English of ff. 87v-88r and 112v-116v is cut into one file (attempt_fauxnatty/translation_ff87v-88r_112v-116v.md). No human review of these places.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -193,14 +217,22 @@
         "role": "key corrected",
         "note": "key extended: 60 entries new against Lasry's chart and EscalatorStudios' additions, 24 of them provisional (rest/key.tsv)",
         "date": "2026-12-22"
+      },
+      {
+        "who": "fauxnatty",
+        "role": "transcription",
+        "note": "second sign transcription of all fifteen pages, English translation of both letters, list of sign differences from rest/signs.txt, comparison with the 1656 and 1875 page images; AI-assisted with OpenAI Codex and Anthropic Claude (attempt_fauxnatty/)",
+        "date": "2026-12-22"
       }
     ],
-    "notes": "Result by George Lasry, not by this project. Spot-check 13 Oct 2026 (batch B): confirmed. Only 2/15 pages deciphered (+2 in part). Interlinear on ff86 and 112. Jeannin negotiations 1607 printed (Negociations du president Jeannin, 1656) - likely in print. 22 Dec 2026: the eleven open pages added in rest/.",
+    "notes": "Result by George Lasry, not by this project. Spot-check 13 Oct 2026 (batch B): confirmed. Only 2/15 pages deciphered (+2 in part). Interlinear on ff86 and 112. Jeannin negotiations 1607 printed (Negociations du president Jeannin, 1656) - likely in print. 22 Dec 2026: the eleven open pages added in rest/. A second reading of both whole letters, with English translations, is in attempt_fauxnatty/.",
     "first_break": false,
     "key_file": [
       "lasry_p084_1.png",
       "key_additions.md",
-      "rest/key.tsv"
+      "rest/key.tsv",
+      "attempt_fauxnatty/key_chart.tsv",
+      "attempt_fauxnatty/key_added.tsv"
     ],
     "texts": [
       {
@@ -227,10 +259,49 @@
         "transcription": "rest/signs.txt",
         "decryption": "rest/decryption.txt",
         "reading": "rest/reading.txt",
+        "translation": "attempt_fauxnatty/translation_ff87v-88r_112v-116v.md",
         "language": "fr",
-        "state": "decoded, not read",
+        "state": "read in part",
+        "read_share": 0.964,
+        "cipher_words": 1855,
+        "holes": 67,
+        "reading_review": {"grade": "B", "by": "PR review of #3411 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "The eleven pages read as sentences in French and in the English of attempt_fauxnatty. 1,793 of 1,855 words are given whole by the key; five of these rest on signs that the second transcription reads otherwise (volontiers, assurer, nous, les, ma)."},
         "summary": "Villeroy asks what the States will do with the cautionary towns, Prince Maurice and their government if there is peace, and says that France will not go beyond 375,000 livres nor enter open war with Spain. Henri IV doubts that Spain will accept the terms, prefers a long truce to nothing, distrusts the king of England, will not carry the cost of the war alone, and proposes a defensive league with the States and a second, secret and offensive one.",
-        "note": "Already deciphered at the time and in print (1656, 1819, 1875). 1,855 cipher words: 1,793 given whole by the key, 26 worded from the gloss, 11 with letters supplied, 25 slips of the cipher clerk. By the word rule 1,793 of 1,855 = 0.967. Filed as decoded, not read, only because no English translation is here yet. One is announced as a separate pull request (thread of PR #3255); the state is set again when it is in. In reading.txt <a:b> = the sign gives a, the gloss has b; ~a:b~ = slip of the clerk."
+        "note": "Already deciphered at the time and in print (1656, 1819, 1875). 1,855 cipher words: 1,793 given whole by the key, 26 worded from the gloss, 11 with letters supplied, 25 slips of the cipher clerk. By the word rule 1,793 of 1,855 = 0.967. The share given here, 1,788 of 1,855 = 0.964, leaves out five words that rest on signs the second transcription reads otherwise (attempt_fauxnatty/differences_from_rest.md, section 1). Kept at read in part: with every value seen only once left out, the count of the second transcription for these pages is 1,655 of 1,751 = 0.945. The English was made from the second French reading (fauxnatty, PR #3411); its header lists the five places where the two readings differ in sense. In reading.txt <a:b> = the sign gives a, the gloss has b; ~a:b~ = slip of the clerk."
+      },
+      {
+        "doc": "jeannin1607",
+        "label": "Second reading: Villeroy to Jeannin and fellow envoys, 15 June 1607, whole letter (ff. 86r-88r)",
+        "transcription": "attempt_fauxnatty/signs.txt",
+        "decryption": "attempt_fauxnatty/decryption.txt",
+        "reading": "attempt_fauxnatty/reading_villeroy.md",
+        "translation": "attempt_fauxnatty/translation_villeroy.md",
+        "language": "fr",
+        "cipher_markup": "**",
+        "read_share": 0.949,
+        "state": "read in part",
+        "summary": "Instructions for Dutch negotiations with Spain, protecting the States and their French alliance, and the limits on French aid.",
+        "note": "Repository v10_relabel.measure_text: 779/821 counted cipher words, share 0.949. Strict count 737/780 (94.49%). The complete sign and decryption files contain both letters by view. AI-assisted comparison with one selected glyph confirmed by the contributor (151.19.21); full human sign review pending.",
+        "cipher_words": 821,
+        "holes": 42,
+        "reading_review": {"grade": "B", "by": "PR review of #3411 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Whole French text and English read. Running sentences on the talks with the States, the cautionary towns and the limits of French aid. 42 of 821 counted words are holes (clerk's slips, values seen once, signs in doubt); the period gloss gives most of them, and they stay in brackets."}
+      },
+      {
+        "doc": "jeannin1607",
+        "label": "Second reading: Henri IV to Jeannin, Buzanval and Russy, 8 July 1607, whole letter (ff. 112r-116v)",
+        "transcription": "attempt_fauxnatty/signs.txt",
+        "decryption": "attempt_fauxnatty/decryption.txt",
+        "reading": "attempt_fauxnatty/reading_henri.md",
+        "translation": "attempt_fauxnatty/translation_henri.md",
+        "language": "fr",
+        "cipher_markup": "**",
+        "read_share": 0.951,
+        "state": "read in part",
+        "summary": "The king accepts the possibility of a long truce, doubts Spanish and English promises, discusses French and allied financing, and proposes defensive and secret offensive leagues.",
+        "note": "Repository v10_relabel.measure_text: 1596/1679 counted cipher words, share 0.951. Strict count 1483/1566 (94.70%). The complete sign and decryption files contain both letters by view. AI-assisted comparison; the contributor identified two of three selected glyphs, with the third unclear. Full human sign review pending.",
+        "cipher_words": 1679,
+        "holes": 83,
+        "reading_review": {"grade": "B", "by": "PR review of #3411 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Whole French text and English read. Running sentences on the truce, the league with the States and the cost of the war. 83 of 1,679 counted words are holes; the period gloss gives most of them, and they stay in brackets. Two of the disputed signs on f. 114r (114r.03.12, 114r.10.23) agree with the contributor on the BnF image."}
       }
     ],
     "fraction_read": 0.968,
@@ -246,6 +317,16 @@
         "item": "ff. 87v-88r, 112v-116v: 11 words with letters supplied, 25 slips of the clerk, 5 signs not read, 24 key values seen once",
         "blocker": "workable",
         "detail": "needs a second blind reader; George Lasry's ff. 86r-87r and 112r have not been re-read with the longer key"
+      },
+      {
+        "item": "second reading (attempt_fauxnatty/): words that rest on a value seen once or on a sign with no value",
+        "blocker": "open-codes",
+        "detail": "another letter in Lasry's System A could settle them; see attempt_fauxnatty/attestations.tsv and holes.tsv"
+      },
+      {
+        "item": "second reading: signs in doubt (gutter, paper patch, blot, cramped line ends)",
+        "blocker": "illegible",
+        "detail": "Listed in NOTES.md, Transcription doubts. Four selected glyphs compared by the contributor, three identified; additional sign checks remain pending."
       }
     ]
   }
