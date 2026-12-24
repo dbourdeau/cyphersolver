@@ -3313,6 +3313,11 @@ PAGES = [
          blurb='F&eacute;lix D&iacute;az has taken Veracruz &ldquo;without slightest war firing&rdquo;, and six months later bankers prepare a new loan. Two cables to the circle of Jos&eacute; Yves Limantour in Paris, deciphered through decodes of the time in the same folders: 67 of 67 code words. Contributed by Vincent Johansson.',
          quote='&ldquo;it is certain Veracruz entirely in the hands neveu without slightest war firing&rdquo;',
          rights='Text only: the CEHM-Carso images (CDLIV.2a.1910.27.145, 27.150, 18.104 and 18.107, visor.cehm.org.mx) are linked, not reproduced; transcriptions and list of code words by Vincent Johansson (OrjanLax345), MIT License (issue #3110)'),
+    dict(slug='evora1913', footer_date='December 2026', label='Civil governors to the Interior Minister 1913', year='24 February to 5 April 1913', y=1913.2, place='&Eacute;vora, Beja, Santar&eacute;m &rarr; Lisbon', st='partial', stt='external key matched, partial',
+         title='Twelve code telegrams to the Portuguese Minister of the Interior, 1913',
+         blurb='Twelve telegrams from the civil governors of &Eacute;vora, Beja and Santar&eacute;m to Rodrigo Jos&eacute; Rodrigues, on syndicalist propaganda, arrests and a rural congress. The code is a printed Portuguese book of 1890 with one rule for the pages, found by joaocpst-code. 226 of 230 groups; ten telegrams are complete. The transcription was not compared with the forms.',
+         quote='&ldquo;pois eu desejo apanhar-os [em] flagrante de surpresa&rdquo;',
+         rights='Text only: the forms (Funda&ccedil;&atilde;o M&aacute;rio Soares e Maria Barroso, Casa Comum, 09515.007) are linked, not reproduced; transcription, key and Portuguese readings by joaocpst-code, CC BY 4.0 (issue #3318)'),
     dict(slug='dresden1913', label='S.M.S. Dresden radio telegram 1913', year='10 April 1913', footer_date='December 2026', y=1913.27, place='S.M.S. Dresden &rarr; Admiralstab, Berlin', st='partial', stt='key from the ciphertext',
          title='S.M.S. Dresden to the Admiralstab (&ldquo;Pugio&rdquo;), radio telegram of 10 April 1913',
          blurb='Eight ten-letter code words radioed by the cruiser Dresden four days after she left Kiel for the Adriatic, sent under the Admiralstab&rsquo;s peacetime cover address Pugio. The slider setting 720 was recovered here by searching all 1,000 settings of the Default slider over the Verkehrsbuch: it is the only one that puts four groups on known entries. They read Dresden, Mittelländisches Meer and Mittelmeer-Division; four groups need the codebook itself.',
@@ -6818,5 +6823,6 @@ IMAGES['kassel1610'] = ('kassel1610_f69v.jpg', 'F. 69v: how to make oil of vitri
 IMAGES['kassel1586'] = ('kassel1586_f39v.jpg', 'F. 39v: &ldquo;drei theil kopfer, ein theil &hellip;&rdquo;', 'Universit&auml;tsbibliothek Kassel, 4&deg; Ms. chem. 60[3,3, f. 39v (image 84), via ORKA, Public Domain Mark 1.0')
 IMAGES['egli1605'] = ('egli1605_f33v.jpg', 'F. 33v, the last lines, with three words in cipher', 'Universit&auml;tsbibliothek Kassel, 4&deg; Ms. chem. 58, f. 33v (image 70), via ORKA, Public Domain Mark 1.0')
 IMAGES['figaro1893rmay'] = None
+IMAGES['evora1913'] = None
 IMAGES['sudan1914'] = ('sudan1914_groups.jpg', 'The top of telegram 672: the dictionary words Aglossa and fistularia and the five cipher groups', 'Durham University Library, Abbas Hilmi II papers, HIL/65/1122, frame 310, via Durham IIIF (CC BY-NC-ND 4.0)')
 IMAGES['arabe3048'] = ('arabe3048_lead.jpg', 'F. 63r: the incense written as trees', 'Bibliothèque nationale de France, Arabe 3048 f. 63r, via Gallica (btv1b108844973, view 66)')

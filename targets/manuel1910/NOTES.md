@@ -52,8 +52,9 @@ writing 9 above the 4; 97183 is also in m0015.
 - m0019 consists of the three groups of m0022 that are underlined in brown (57710 29134 70790). It is probably a
   service repetition of doubtful groups [our inference].
 - Short items 05 and 06 stand between groups, as "03" does in King Carlos's 1903 telegrams.
-- Sabugosa's alphabetical code (`targets/sabugosa1910`, 52 values) does not fit: no group matches, as written or with
-  the struck third digit dropped, and 7 of 79 groups would then fall beyond its last known value (veio 9019).
+- Sabugosa's alphabetical code (`targets/sabugosa1910`) does not fit: none of the 83 five-figure groups matches one of its 87
+  known groups, as written or with the struck third digit dropped, and 67 of the 83 are above 23400, its highest known group.
+  (Counted again on 23 Dec 2026. The first count named "veio 9019" as the last value; veio is 8975, and 9019 is Vista.)
 
 ## 3a. Values from other telegrams (`code_values.tsv`, `python apply_values.py`)
 

@@ -103,14 +103,14 @@ and places on pp. 217-238. joaocpst-code found it and the rule for the pages (is
 
 Brice Dudout (PR #572, `VERIFY_dudout_20261114.md`, `verify_dudout_20261114.py`) re-read all 54 groups of m0001 and
 m0003 and the decode of the time on the four DigitArq images: no difference from the transcriptions; *divorciado* and
-*contestar* legible, *Livorno* still doubtful. His script re-derives the telegraph word counts (75 and 46), applies
+*contestar* legible, *Livorno* still doubtful. The script re-derives the telegraph word counts (75 and 46), applies
 `code_values.tsv` to m0003 (25 of 25 groups as published) and refits the page model: rho 0.957, 21 of 24 in order, 500
 shuffles at most 0.697. Re-run here: same figures. The images were not fetched again here.
 
-His proposal for the two groups out of order was 50554 = *Presidente da Republica* as one phrase, 3707 = *franceza*, and
-49641 = the full stop the decoder wrote after *franceza*. The code book confirmed all three on 23 Dec 2026. He also noted that
+The proposal of PR #572 for the two groups out of order was 50554 = *Presidente da Republica* as one phrase, 3707 = *franceza*, and
+49641 = the full stop the decoder wrote after *franceza*. The code book confirmed all three on 23 Dec 2026. PR #572 also noted that
 the three highest groups (67033, 67394, 67398) look like a block of place names at the end of the book. That is right too:
-Hespanha, Lisboa and Livorno, pp. 226-227. His script compares `m0003_decryption.txt` with `code_values.tsv` as they stood on
+Hespanha, Lisboa and Livorno, pp. 226-227. The script compares `m0003_decryption.txt` with `code_values.tsv` as they stood on
 14 Nov 2026; after the correction of the three groups it reports them as different.
 
 Read share: m0003 25 of 25 groups, m0001 29 of 29 (28 of 29 if "causa" for "cousas" is counted as a slip).

@@ -1,6 +1,10 @@
 {
  "_about": "Queue of pending DECODE edits. Add entries via the /writeup skill; build with decode_updates/build.py; set sent:true once edited on DECODE. Brice Dudout agreed on 23 Dec 2026 (issue #3450) that his own transcriptions, keys and readings may go (no images; not geheimschrift1932; breves1610 waits for George Lasry). In shared folders a HOLD that names other people stays until they agree too.",
  "targets": {
+  "evora1913": {
+   "writeup": "https://cyphersolver.com/evora1913.html",
+   "skip": "No DECODE record is named in the notes; the catalogue vetting of 6 Dec 2026 found no matching record in public DECODE searches. HOLD: do not send until the contributor agrees (joaocpst-code, issue #3318)."
+  },
   "lagarde1577": {
    "skip": "No DECODE record for this letter in the harvested DECODE dump (catalogue vetting, 21 Dec 2026; the live site was not queried). HOLD: do not send until the contributor agrees (Jakub Frąckiewicz, PR #3434).",
    "writeup": "https://cyphersolver.com/lagarde1577.html"

@@ -40,10 +40,10 @@ Words that the book does not have are built from parts: 29034 98732 = Syndico + 
 - **The images were not seen by the maintainers.** Casa Comum does not admit AI agents.
 
 ## Transcription doubts
-- 4513, 00030 - read: 00030; checked: not checked against the image; the rule gives no page.
-- 4513, 38836 - read: 38836, second figure smudged; checked: not checked against the image; Intransigente, or Jogo if 35836.
-- 4514, 14440 - read: 14440, underlined on the form; checked: not checked against the image; Destemido does not fit, 24440 is Destino.
-- 4514, 58341 - read: 58341; checked: not checked against the image; Dominar does not fit, 58342 is Domingo, and the next day was a Sunday.
+- 4513, 00030 - read: 00030; checked: decode (image not seen here); the rule gives no page.
+- 4513, 38836 - read: 38836, second figure smudged; checked: decode (image not seen here); Intransigente, or Jogo if 35836.
+- 4514, 14440 - read: 14440, underlined on the form; checked: decode (image not seen here); Destemido does not fit, 24440 is Destino.
+- 4514, 58341 - read: 58341; checked: decode (image not seen here); Dominar does not fit, 58342 is Domingo, and the next day was a Sunday.
 
 ## Who read it before
 No earlier reading is known. The minister's register 09515.009, which joaocpst-code names for the change of keys, was not checked.

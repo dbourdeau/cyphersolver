@@ -1,5 +1,7 @@
 {
  "keys": [
+  {"id": "k-diccionario-1890", "label": "Diccionario Cryptographico (Lisbon, 1890)", "kind": "contemporary key", "by": "Printed for Portuguese official correspondence; matched to the telegrams by joaocpst-code", "year": 1890, "note": "Printed code book, 100 numbered rows to a page, words on pp. 1-214 and places on pp. 217-238 (Google Books zNuWr_gIfCoC). Each user had a rule that changes the page numbers."},
+  {"id": "k-manuel1910", "label": "Manuel II's code of 1910 (358 values from glossed telegrams)", "kind": "rebuilt here", "by": "joaocpst-code", "year": 1910, "note": "Values from telegrams of March to May 1910 with the words written above the groups (PT/TT/CAM/M05, M07, M08). targets/manuel1910/code_values.tsv."},
   {"id": "k-lagarde1577", "label": "La Garde to Orange 1577: numbers counted from DOMINUS", "kind": "rebuilt here", "by": "Jakub Frąckiewicz (with Gemini)", "year": 1577, "note": "Period 7; numbers 1 to 24 count forward from the key letter, barred numbers backward. targets/lagarde1577/key.tsv."},
   {"id": "k-kassel1625", "label": "Struck-out experiment, Kassel 4° Ms. chem. 60[1,2 f. 86v: 17 signs for 18 letters", "kind": "rebuilt here", "by": "Tarruck Wheeler (with Claude)", "year": 1625, "note": "Letters turned round, mirrored or drawn with corners; one sign for p and q. The same alphabet is written out in 4° Ms. chem. 72, f. 4v. Year approximate. targets/kassel1625/key.tsv."},
   {"id": "k-kassel1604", "label": "Kassel recipes, 4° Ms. chem. 60[9,2 f. 46r: 23 planet and zodiac signs", "kind": "contemporary key", "by": "The unknown writer of the recipes; matched by Tarruck Wheeler (with Claude)", "year": 1604, "note": "A row of 23 signs under \"A b c\", in the order of the alphabet, without letters beside them. targets/kassel1604/key.tsv."},
@@ -1623,7 +1625,7 @@
    "kind": "rebuilt here",
    "by": "cyphersolver",
    "year": 1903,
-   "note": "Code of up to five figures (1347-67398 seen). 24 values from aligning the 11 May 1903 telegram (ANTT PT/TT/CAM/M15 m0003) with the decode written under it, segment by segment (27 Oct 2026, WAINUT); order alphabetical within page blocks of 100 with the lower pages reversed (hypothesis). targets/hintze1903/code_values.tsv."
+   "note": "Code of up to five figures (1347-67398 seen). 24 values from aligning the 11 May 1903 telegram (ANTT PT/TT/CAM/M15 m0003) with the decode written under it, segment by segment (27 Oct 2026, WAINUT); order alphabetical within page blocks of 100 with the lower pages reversed (hypothesis). Since 23 Dec 2026 known to be the printed Diccionario Cryptographico of 1890 with a page rule (issue #3314). targets/hintze1903/code_values.tsv."
   },
   {
    "id": "k-lima-1909-code",
@@ -1639,7 +1641,7 @@
    "kind": "rebuilt here",
    "by": "WAINUT",
    "year": 1910,
-   "note": "One-part Portuguese code: 11501-23400 = a-h, 0139-9019 = i-v; 52 values paired from the decodes of the time on m0009, m0008 and m0005 + m0004 of PT/TT/CAM/M14 (targets/sabugosa1910/code_values.tsv)."
+   "note": "One-part Portuguese code: 11501-23400 = a-h, 0139-9019 = i-v; 52 values paired from the decodes of the time on m0009, m0008 and m0005 + m0004 of PT/TT/CAM/M14 (targets/sabugosa1910/code_values.tsv). Since 23 Dec 2026 known to be the printed Diccionario Cryptographico of 1890 with the pages shifted by 122 (issue #3315)."
   },
   {
    "id": "k-manchesterbluff",
@@ -10073,6 +10075,10 @@
   }
  ],
  "links": [
+  {"key": "k-diccionario-1890", "target": "evora1913", "how": "adapted", "note": "page = 476 - 9 x (10 x d4 + d3) - d2, row = 10 x d1 + d5; 226 of 230 groups"},
+  {"key": "k-diccionario-1890", "target": "hintze1903", "how": "adapted", "note": "page labels go up by 3, pages 119 to 1 backwards, then 120 onwards; 54 of 54 groups"},
+  {"key": "k-diccionario-1890", "target": "sabugosa1910", "how": "adapted", "note": "page = label + 122, starting again after 236; 104 of 106 groups"},
+  {"key": "k-manuel1910", "target": "manuel1910", "how": "partial", "note": "29 of 83 five-figure groups have a value; the telegrams are not read"},
   {"key": "k-lagarde1577", "target": "lagarde1577", "how": "rebuilt from", "note": "Key recovered from the ciphertext alone; 35 of 37 cipher words."},
   {"key": "k-kassel1625", "target": "kassel1625", "how": "rebuilt from", "note": "Key recovered from the ciphertext alone and confirmed by the alphabet in 4° Ms. chem. 72; 27 of 29 cipher words."},
   {"key": "k-kassel1604", "target": "kassel1604", "how": "read unchanged", "note": "The writer's own row of signs on f. 46r; 130 of 134 words (f. 52v is mostly in Hebrew letters, not in this key)."},
@@ -11360,7 +11366,7 @@
    "key": "k-hintze1903",
    "target": "hintze1903",
    "how": "rebuilt from",
-   "note": "24 values from the decode of the time on m0003; only 41285 recurs in m0001"
+   "note": "24 values (27 Oct 2026) from the decode of the time on m0003; only 41285 recurs in m0001"
   },
   {
    "key": "k-lima-1909-code",
@@ -16974,6 +16980,7 @@
   }
  ],
  "source_links": [
+  {"source": "s-cyphersolver", "key": "k-manuel1910"},
   {"source": "s-cyphersolver", "key": "k-lagarde1577"},
   {"source": "s-cyphersolver", "key": "k-kassel1625"},
   {"source": "s-cyphersolver", "key": "k-kassel1583"},
@@ -20152,7 +20159,6 @@
   "milroy": "Stager Cipher No. 7 route grid published by Richard Bean (cryptiana, 2026); two runs checked here, no key file rebuilt or reused",
   "duben1764": "Not read: no key found for the May 1764 letter. Key table 219 (targets/duben1764/payne2026/key219.txt) is not this letter's key; it decodes the cipher groups of Schück's printed letter 143 (February 1771), see payne2026/KEY219_PROVENANCE.md (PR #185).",
   "carlos1903": "deciphered from the decodes of the time (the card m0060 and the ink decode on m0058); no key: only four group values follow from the repeats, and the codebook was not found",
-  "manuel1910": "No key: the code is not identified, and no decode or codebook has been found; no group has a value.",
   "deboli1791": "Read from the contemporary decipherments (AGAD Zbiór Popielów 421); the code tables in targets/deboli1791/align are partial by-products of the alignment, and the keys (Zbiór Popielów 444, 451, 453, 454) are not online.",
   "smallwood1777": "Not a cipher: erased words marked with printer’s symbols; no key exists.",
   "garcilaso1498": "Not solved: no key fits the Garcilaso-cipher passages; the probable key (Garcilaso's 1496 letters, RAH Salazar A-11) is not online.",
@@ -20611,7 +20617,7 @@
   {
    "key": "k-sabugosa-code",
    "target": "hintze1903",
-   "note": "no group shared (code.py, part 5)"
+   "note": "no group shared (code.py, part 5); it is the same printed book with another page rule"
   },
   {
    "key": "k-lima-1909-code",
@@ -20631,7 +20637,7 @@
   {
    "key": "k-sabugosa-code",
    "target": "manuel1910",
-   "note": "no group of the three telegrams matches its 52 known values, as written or with the struck third figure dropped; 7 of 79 groups would fall beyond its last known value (veio 9019)"
+   "note": "none of the 83 five-figure groups matches one of its 87 known groups, as written or with the struck third figure dropped; 67 are above 23400, its highest known group"
   },
   {
    "key": "k-completevictory",

@@ -2,9 +2,9 @@
  "slug": "hintze1903",
  "anchor": "reading",
  "title": "Monte Estoril to Paris, 11 May 1903: the whole telegram",
- "caption": "All 25 code groups of Hintze Ribeiro's telegram to Queen Amélie (ANTT PT/TT/CAM/M15, image m0003), with the clear words between them. Each group takes the unit the decode of the time puts in its place.",
+ "caption": "All 25 code groups of Hintze Ribeiro's telegram to Queen Amélie (ANTT PT/TT/CAM/M15, image m0003), with the clear words between them. Each group takes the word of the decode of the time, and the printed code book has that word at the group.",
  "unit": "code groups",
- "key_note": "Values from targets/hintze1903/code_values.tsv, tabulated by aligning the groups with the decode written under the strips, segment by segment between the clear words (code.py, part 2). Tiles marked uncertain are the 'probable' values: the split of Camara dos Pares / Arroio / divorciado over three groups is ours, Livorno and contestar are doubtful readings of the ink, and the split of 'da Rep. franceza' over 3707 49641 is in doubt. The telegram has only 25 groups, fewer than the usual 40.",
+ "key_note": "Values from targets/hintze1903/m0003_decryption.txt. All 25 stand in the printed Diccionario Cryptographico of 1890 (book_values.tsv), which also settles how the decode divides over the groups: 50554 is Presidente da Republica, 3707 franceza and 49641 the full stop. The telegram has only 25 groups, fewer than the usual 40.",
  "tokens": [
   {
    "g": "1378",
@@ -19,17 +19,17 @@
   {
    "g": "24724",
    "p": "Camara dos Pares",
-   "cls": "unc"
+   "cls": ""
   },
   {
    "g": "29878",
    "p": "Arroio",
-   "cls": "unc"
+   "cls": ""
   },
   {
    "g": "11876",
    "p": "divorciado",
-   "cls": "unc"
+   "cls": ""
   },
   {
    "g": "",
@@ -58,7 +58,7 @@
   },
   {
    "g": "41285",
-   "p": "Vossa Magestade",
+   "p": "V. M.",
    "cls": ""
   },
   {
@@ -84,7 +84,7 @@
   {
    "g": "67398",
    "p": "Livorno",
-   "cls": "unc"
+   "cls": ""
   },
   {
    "g": "",
@@ -103,18 +103,18 @@
   },
   {
    "g": "50554",
-   "p": "Presidente",
+   "p": "Presidente da Republica",
    "cls": ""
   },
   {
    "g": "3707",
-   "p": "da Republica",
-   "cls": "unc"
+   "p": "franceza",
+   "cls": ""
   },
   {
    "g": "49641",
-   "p": "franceza",
-   "cls": "unc"
+   "p": ".",
+   "cls": ""
   },
   {
    "g": "43322",
@@ -124,7 +124,7 @@
   {
    "g": "18148",
    "p": "contestar",
-   "cls": "unc"
+   "cls": ""
   },
   {
    "g": "5554",
