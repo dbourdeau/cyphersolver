@@ -21,7 +21,7 @@ By the plan, the table was therefore **not** applied to the 81 groups.
 **Seen or computed afterwards** (exploratory, `protocole/posthoc*.py`):
 
 - *Monsieur le comte* occurs three times and shares no group between the three places.
-- Moving the French by 1 to 12 rows either way changes nothing. An artificial code is still detected when 90 % of its repeats are nulls. Between the two letters, 67 row pairs share a group and their French is no closer than chance (p = 0.21).
+- Moving the French by 1 to 12 rows either way changes nothing. An artificial code is still detected when many of its repeats are due to nulls: always up to 60 %, in 99 % of cases at 70 %, 80 % at 80 %, but only 37 % at 90 % (400 codes each, p < 0.05, `protocole/posthoc3.py`). A code with nine repeats in ten due to nulls is therefore not excluded. Between the two letters, 67 row pairs share a group and their French is no closer than chance (p = 0.21).
 - Leaving out the frequent groups gives p = 0.04 to 0.06. One of many looks; a real code scores far higher.
 - Tatishchev: exactly every third row is bare (rows 3, 6 ... 24 of 25) while the sentence runs on across it. Row 10 repeats row 9 with other first figures: 6018 2064 8756 4947 1112 9151, then 8018 4064 2756 8947 3112 7151.
 - The tail holds 6 groups in even steps (8765, 1357, 2468, 3579, 9876, 6543), three of them in a row; the 621 groups before it hold one (2345).
@@ -55,9 +55,10 @@ So the figures are either filler taken from a real table, or a real message of t
 - [ ] physical: the originals were not seen
 
 ## Limits
-- The two copies agree in every figure and every word, but both readers are the same model, and no person has checked them. The print may have its own errors.
+- The two copies agree in every figure and every word, but both readers are Claude models (Opus 5.6 for the first, Sonnet for the second), and no person has checked them. The print may have its own errors.
 - The stray line "4080. 5151." of p. 177, repeated in the next row, is dropped from the counts (621 groups, not 623).
 - The hashes were made on our own machine; there is no outside timestamp. The oddities of the Tatishchev letter and the run 1357 2468 3579 were seen before the plan was written, and the plan says so.
+- Corrected on 24 December 2026 after a review: the generator in `tests.py` never goes above about 46 % of repeats due to nulls. The planned "50 %" case of T1 was in fact 46 %, and the lines 0.7, 0.8 and 0.9 of `protocole/resultats-posthoc.txt` are that same case. `protocole/posthoc3.py` measures the real shares (`protocole/resultats-posthoc3.txt`); at a true 50 % every code is detected, so the verdicts of T1 and T2 stand. The hashed files are not changed.
 - The artificial codes give words and three-letter pieces a number each, with homophones. A code of another build might be harder to detect.
 
 ## Prior work
