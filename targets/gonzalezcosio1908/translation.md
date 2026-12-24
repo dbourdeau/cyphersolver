@@ -1,6 +1,6 @@
 # Translation: ten cipher telegrams of the Secretaría de Guerra y Marina to the commander of the 2nd Military Zone, Chihuahua, 1908
 
-Free English rendering of reading.md. Words in ( ) are supplied for sense; [code] marks a code number whose meaning is not known.
+Free English rendering of reading.md. Words in ( ) are supplied for sense;  [code] marks a code number whose meaning is not known.
 
 ## j27a — 27 June 1908, G. Cosío (urgent)
 
