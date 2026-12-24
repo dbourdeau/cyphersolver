@@ -20,7 +20,7 @@ Runs of words that look like no language were searched in the newspaper text; th
 
 ## Transcription doubts
 
-None known; "lettre" and "ie" are so in print.
+- none: the transcription agrees with the newspaper page; "lettre" and "ie" are so in print
 
 ## Remaining gaps
 

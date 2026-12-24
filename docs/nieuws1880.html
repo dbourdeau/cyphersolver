@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A notice to Mina, Amsterdam, 1880</title>
+<meta name="description" content="One coded sentence in English to Mina, printed in the Amsterdam newspaper Het Nieuws van den Dag on 13 April 1880. The alphabet is reversed; key recovered from the ciphertext alone, 9 of 11 words as printed.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">Nrmz R olev blf<br>Mina I love you<br>the alphabet reversed: z for a &middot; y for b &middot; a for z</div>
+  <p class="kicker">Amsterdam, Het Nieuws van den Dag &middot; reversed alphabet &middot; 13 April 1880 &middot; key recovered from the ciphertext alone</p>
+  <h1>A coded notice to Mina, Amsterdam, 1880</h1>
+  <p class="sub">A Dutch newspaper prints one sentence of love in English, written with the alphabet turned round.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; 9 of 11 words as printed</span></p>
+<dl>
+  <dt>The notice</dt><dd>One sentence in English, headed &ldquo;DOES.&rdquo;. Nobody is identified.</dd>
+  <dt>Where</dt><dd><i>Het Nieuws van den Dag</i> (Amsterdam), 13 April 1880, <a href="https://resolver.kb.nl/resolve?urn=ddd:010063065:mpeg21:p008" rel="noopener">p. 8</a> (KB, the national library of the Netherlands, on Delpher).</dd>
+  <dt>The cipher</dt><dd>The alphabet reversed: z stands for a, y for b, and so on.</dd>
+  <dt>How the key was found</dt><dd>By trying simple rules on words in newspaper text that look like no language.</dd>
+  <dt>What it says</dt><dd>&ldquo;Mina, I love you. Send letter if you have read it.&rdquo;</dd>
+  <dt>Still open</dt><dd>Who they were, and what the heading means.</dd>
+  <dt>Credit</dt><dd>Luca Di Santo found the notice and sent the transcription, key and reading, with Claude (<a href="https://github.com/dbourdeau/cyphersolver/issues/3491" rel="noopener">issue #3491</a>, CC BY 4.0).</dd>
+</dl>
+</div>
+
+<h2 id="reading"><span class="num">01</span> What it says</h2>
+<figure class="creveal" data-src="reveal/nieuws1880.json"></figure>
+<p>The key gives <i>Mina I love you send lettre ie you have read it.</i> With two words mended:</p>
+<blockquote><p>Mina, I love you. Send [letter] [if] you have read it.</p></blockquote>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<p>The first letter of the alphabet changes places with the last, the second with the last but one, and so on. The same step writes and reads.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>One fixed rule gives an English sentence.</li>
+<li>An AI agent for this project applied the key again and read the notice on the newspaper page. It agrees with the transcription, and <i>lettre</i> and <i>ie</i> are so in the print. No person is recorded as having compared them.</li>
+<li>Nine of the 11 words stand as printed. Our rule for texts under 40 words allows two open words, so it counts as complete.</li>
+</ul>
+<p>The contributor did not search the web for this notice. No earlier reading was found in this project or in our copy of the AI Decipherment Register (HCPortal). No picture is shown here; the link above leads to the page.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li><i>Het Nieuws van den Dag</i>, Amsterdam, 13 April 1880, p. 8: KB, Delpher, ddd:010063065.</li>
+<li>Transcription, key and reading: Luca Di Santo (GitHub: Zelozzzz), with Claude (Claude Code), <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>.</li>
+</ul>
+<p>Two French notices of 1896 in the same paper use <a href="nieuws1896.html">another key, with its own page</a>.</p>
+<p class="muted">Transcription, key, decoder and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/nieuws1880">targets/nieuws1880</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

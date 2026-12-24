@@ -20,6 +20,8 @@ Runs of words that look like no language were searched in the newspaper text and
 
 ## Transcription doubts
 
+- none: the contributor marks no doubtful letter, and the key gives every word
+
 Not compared with the page by the maintainers.
 
 ## Remaining gaps

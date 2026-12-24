@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The WOLHOUDEN notices, Rotterdam, 1879&ndash;1880</title>
+<meta name="description" content="Twenty-nine coded personal notices in the Rotterdamsch Nieuwsblad, 21 June 1879 to 7 June 1880, by which two people arranged their evening meetings. Key recovered from the ciphertext alone; 394 of 429 words, the rest misprints.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">Mbrk badre dr onak.<br>Zoek onder de bank.<br>every letter moves 13 places &middot; d and k stay &middot; &ldquo;ij&rdquo; is one letter, for l</div>
+  <p class="kicker">Rotterdam, newspaper notices &middot; letter shift &middot; 21 June 1879 to 7 June 1880 &middot; key recovered from the ciphertext alone</p>
+  <h1>The WOLHOUDEN notices, Rotterdam, 1879&ndash;1880</h1>
+  <p class="sub">For a year two people arranged their evening meetings through coded notices in a Rotterdam newspaper: a bench, a book left as a sign, an obstacle by the bridge.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break, partial &middot; 394 of 429 words</span></p>
+<dl>
+  <dt>The notices</dt><dd>29 short personal notices in Dutch. Nobody is identified.</dd>
+  <dt>Where</dt><dd><i>Rotterdamsch Nieuwsblad</i>, 21 June 1879 to 7 June 1880 (KB, the national library of the Netherlands, on Delpher).</dd>
+  <dt>The cipher</dt><dd>Each letter is moved 13 places in the alphabet. The letters d and k are left as they are, and the printed &ldquo;ij&rdquo; counts as one letter. Figures are in clear.</dd>
+  <dt>How the key was found</dt><dd>By searching newspaper text for common Dutch words in shifted form. One rule gives all 29.</dd>
+  <dt>What they say</dt><dd>When to meet, when not, and why the other did not come.</dd>
+  <dt>Still open</dt><dd>35 words have a misprint and are mended by the sense. What WOLHOUDEN means is not known, and there may be more notices.</dd>
+  <dt>Credit</dt><dd>Luca Di Santo found the notices and sent the transcription, key, reading and translation, with Claude (<a href="https://github.com/dbourdeau/cyphersolver/issues/3456" rel="noopener">issue #3456</a>, CC BY 4.0).</dd>
+</dl>
+</div>
+
+<h2 id="reading"><span class="num">01</span> What they say</h2>
+<figure class="creveal" data-src="reveal/wolhouden1879.json"></figure>
+<p>The first notice, of 21 June 1879, asks if the other has found something &ldquo;in the usual place&rdquo;. It was printed again on 25 June. A selection of the rest, with mended words in square brackets:</p>
+<div class="tw"><table>
+<thead><tr><th>Date</th><th>Dutch</th><th>English</th></tr></thead>
+<tbody>
+<tr><td>10 Sept 1879</td><td lang="nl" translate="no">Kunt ge donderdag avond ongeveer half negen ik zal er trachten te zyn. Adieu.</td><td>Can you, Thursday evening around half past eight? I will try to be there. Adieu.</td></tr>
+<tr><td>17 Nov 1879</td><td lang="nl" translate="no">Kon wel, stond er voor maar durfde niet. Zondag zeven uur, ge gaat nu niet uit, wel? Adieu.</td><td>I could, and stood outside, but didn&rsquo;t dare. Sunday, seven o&rsquo;clock. You&rsquo;re not going out now, are you? Adieu.</td></tr>
+<tr><td>2 Dec 1879</td><td lang="nl" translate="no">Donderdag acht, geen sneeuw, anders Zondag zeven. Heb dank.</td><td>Thursday eight if no snow, otherwise Sunday seven. Thank you.</td></tr>
+<tr><td>26 Jan 1880</td><td lang="nl" translate="no">K [Was] en ben er nog beroerd van! Zoolang die hinderpaal by de brug er is kan ik, hoe me&rsquo;t ook spyt, niet komen. Zendt me [eens] iets!</td><td>I was, and still am, upset by it! As long as that obstacle by the bridge is there I can&rsquo;t come, sorry as I am. Do send me something!</td></tr>
+<tr><td>13 Apr 1880</td><td lang="nl" translate="no">Zoek onder de bank.</td><td>Look under the bench.</td></tr>
+<tr><td>7 June 1880</td><td lang="nl" translate="no">[Ja] we zien elkaar weer maar waarom zoo kort zal uitvoerige krant zenden adieu.</td><td>Yes, we will see each other again, but why so short? Will send a detailed newspaper. Adieu.</td></tr>
+</tbody>
+</table></div>
+<p>On 15 December 1879 the writer announces the last meeting of the year, on Sunday at six, &ldquo;because of the moon&rdquo;. All 29 notices are given in full below.</p>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<p>With a shift of 13 the same step serves to write and to read: a is n and n is a, e is r and r is e. Two letters, d and k, are not moved. The paper prints <i>ij</i> as one letter; it stands for l, and l stands for the Dutch <i>y</i>.</p>
+<p>Luca Di Santo shifted common Dutch words, looked for them in Delpher&rsquo;s full text, and tried every shift on what came up.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>One rule, with nothing to choose, turns all 29 notices into Dutch.</li>
+<li>An AI agent for this project applied the key again to all 29, with the same output. It compared two notices with the newspaper page, those of 21 June 1879 and 26 January 1880, and both agree. The other 27 were not opened. No person is recorded as having compared the text with the page.</li>
+<li>394 of the 429 words (91.8%) come out as the key gives them. The other 35 need a mended letter, and stand in square brackets.</li>
+<li>Three more words are printed here as the key gives them, though they too look like misprints: <i>Zebt</i> for <i>Hebt</i> (twice) and <i>noor</i> for <i>door</i>. With these as misprints the count is 391 of 429 (91.1%).</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> What is open</h2>
+<ul>
+<li><b>The misprints.</b> Each notice was printed once, except the first, which has the same slip both times. So nothing in the text can prove how a word should be mended. The least sure is &ldquo;[weg] [nu]&rdquo; on 15 August 1879.</li>
+<li><b>The name.</b> WOLHOUDEN stands in the first four notices and is not explained.</li>
+<li><b>More notices.</b> The contributor searched February 1879 to December 1880 and part of January 1879. Most of the hits were not opened.</li>
+</ul>
+<p>No earlier reading was found by the contributor on the web, or in our copy of the AI Decipherment Register (HCPortal).</p>
+<p>No picture of the notices is shown here; the links below lead to two of the pages.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li><i>Rotterdamsch Nieuwsblad</i>, KB, Delpher: for example <a href="https://resolver.kb.nl/resolve?urn=ddd:011006445:mpeg21" rel="noopener">25 June 1879</a> and <a href="https://resolver.kb.nl/resolve?urn=ddd:011006624:mpeg21" rel="noopener">26 January 1880</a>. The addresses of all 29 are in <a href="https://github.com/dbourdeau/cyphersolver/issues/3456" rel="noopener">issue #3456</a>.</li>
+<li>Transcription, key, reading and translation: Luca Di Santo (GitHub: Zelozzzz), with Claude (Claude Code), <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>.</li>
+</ul>
+<p class="muted">Transcription, key, decoder and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/wolhouden1879">targets/wolhouden1879</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

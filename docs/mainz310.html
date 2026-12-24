@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A hidden prayer from the Mainz Charterhouse, 16th century</title>
+<meta name="description" content="Four lines of Latin in secret letters at the head of a manuscript from the Mainz Charterhouse: Come, Holy Spirit. Vowels and consonants are each moved one place. Key recovered from the ciphertext, helped by the well-known text; 18 of 19 words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">Vame rumbsa rnepesor panga<br>Veni sancte spiritus reple<br>a = e &middot; e = i &middot; o = u &middot; m = n &middot; p = r</div>
+  <p class="kicker">Mainz Charterhouse &middot; vowels and consonants moved one place &middot; 16th century &middot; key recovered from the ciphertext</p>
+  <h1>A hidden prayer from the Mainz Charterhouse</h1>
+  <p class="sub">Four lines of odd letters at the head of a monastery book turn out to be the prayer &ldquo;Come, Holy Spirit&rdquo;.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; 18 of 19 words</span></p>
+<dl>
+  <dt>The text</dt><dd>Four lines of Latin, written in the 16th century by the catalogue&rsquo;s date, on the first leaf of an older theological book.</dd>
+  <dt>Where</dt><dd>Mainz, Wissenschaftliche Stadtbibliothek, Hs I 310, f. 1r (<a href="https://digi.ub.uni-heidelberg.de/diglit/mzstb_hs_i_310/0003" rel="noopener">scan at Heidelberg University Library</a>).</dd>
+  <dt>The cipher</dt><dd>Each vowel is written as the vowel before it, and each consonant as the consonant before it.</dd>
+  <dt>How the key was found</dt><dd>Two short words that looked like <i>et</i> and <i>in</i> led to a well-known chant, and the chant gave the rule.</dd>
+  <dt>What it says</dt><dd>&ldquo;Come, Holy Spirit, fill the hearts of your faithful&rdquo;, and a last line: &ldquo;Come, Lord Jesus, and grant success.&rdquo;</dd>
+  <dt>Still open</dt><dd>One word, <i>aor</i>.</dd>
+  <dt>Credit</dt><dd>Jacob Houtrouw sent the transcription, key, reading and translation, with Claude Opus 5.5 and 5.6 (<a href="https://github.com/dbourdeau/cyphersolver/issues/3430" rel="noopener">issue #3430</a>, CC BY 4.0). The page was on this project&rsquo;s list of leads.</dd>
+</dl>
+</div>
+
+<h2 id="reading"><span class="num">01</span> What it says</h2>
+<figure class="creveal" data-src="reveal/mainz310.json"></figure>
+<blockquote lang="la" translate="no"><p>Veni Sancte Spiritus, reple tuorum corda fidelium, et tui amoris in [?eis] ignem accende. Veni Domine Iesu et prosperare.</p></blockquote>
+<blockquote><p>Come, Holy Spirit, fill the hearts of your faithful, and kindle in [?them] the fire of your love. Come, Lord Jesus, and grant success.</p></blockquote>
+<p>The first three lines are an antiphon, a short chant, for Pentecost. No other copy of the fourth line was found, so it may be the writer&rsquo;s own.</p>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<p>There are two circles of letters. To read, go one place on in the right circle:</p>
+<ul>
+<li>vowels: a, e, i, o, u, and back to a;</li>
+<li>consonants: b, c, d, f, g, l, m, n, p, r, s, t, and back to b.</li>
+</ul>
+<p>So vowels stay vowels, and the lines can almost be spoken. The library&rsquo;s catalogue (Gerhard List, 2006) prints the letters under &ldquo;Geheimschrift (?)&rdquo;, secret writing, with no reading. The contributor started from those letters. <i>As</i> stands twice where <i>et</i> would, and <i>em</i> where <i>in</i> would. With these guesses the chant showed itself, and the rule was then applied to the letters on the scan.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>One rule gives 18 of the 19 words, and also the fourth line, which is not part of the chant.</li>
+<li>The first count was 15 of 19. Three more words, <i>cilema</i>, <i>npirnapupa</i> and <i>vliper</i>, were settled by a closer look at the scan, when the expected text was already known.</li>
+<li>An AI agent for this project compared all 19 words with the scan, and the letters agree. It too knew the text. No person has compared them.</li>
+<li>A statistical test made here passes: the key scores &minus;2.290 a letter, and the best key fitted to shuffled letters reaches &minus;2.663. The text is short, with 96 letters.</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> What is open</h2>
+<p>In the third line the page has <i>aor</i>, which gives <i>eus</i>. The chant has <i>eis</i>, &ldquo;them&rdquo;. The letter stands under an ink blot, but it is an o. It is probably a slip of the writer, and the word is counted as open. For a text under 40 words our rule allows two.</p>
+<p>No earlier reading was found on the web, in this project or in our copy of the AI Decipherment Register (HCPortal). We did not open the catalogue text ourselves.</p>
+<p>No picture is shown here: the library&rsquo;s server asked for a check against robots when we went back for one. The link above opens the page.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li>Mainz, Wissenschaftliche Stadtbibliothek, Hs I 310, f. 1r: Heidelberg University Library, <a href="https://doi.org/10.11588/diglit.66094" rel="noopener">doi 10.11588/diglit.66094</a>, page 0003.</li>
+<li>Gerhard List, <i>Die Handschriften der Stadtbibliothek Mainz</i>, vol. 3 (2006), pp. 209&ndash;214, as cited by the contributor.</li>
+<li>Transcription, key, reading and translation: Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.5 and 5.6, <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>.</li>
+</ul>
+<p class="muted">Transcription, key, decoder, test and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/mainz310">targets/mainz310</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

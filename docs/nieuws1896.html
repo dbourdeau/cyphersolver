@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two French notices, Amsterdam, September 1896</title>
+<meta name="description" content="Two coded notices in French in the Amsterdam newspaper Het Nieuws van den Dag, 11 and 18 September 1896, about a meeting on Friday and a local train to Utrecht. Key recovered from the ciphertext alone; 71 of 89 words, the rest misprints.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">fkhulh wd ohwwuh<br>cherie ta lettre<br>each letter is printed three steps on: d for a &middot; h for e</div>
+  <p class="kicker">Amsterdam, Het Nieuws van den Dag &middot; letter shift &middot; 11 and 18 September 1896 &middot; key recovered from the ciphertext alone</p>
+  <h1>Two coded French notices, Amsterdam, September 1896</h1>
+  <p class="sub">Two notices in a Dutch newspaper, in French and in code, settle a meeting on Friday and the train to take.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break, partial &middot; 71 of 89 words</span></p>
+<dl>
+  <dt>The notices</dt><dd>Two personal notices in French, a week apart, probably of one couple. Nobody is identified.</dd>
+  <dt>Where</dt><dd><i>Het Nieuws van den Dag</i> (Amsterdam), <a href="https://resolver.kb.nl/resolve?urn=ddd:010092505:mpeg21:p010" rel="noopener">11 September 1896, p. 10</a>, and <a href="https://resolver.kb.nl/resolve?urn=ddd:010092511:mpeg21:p014" rel="noopener">18 September 1896, p. 14</a> (KB, the national library of the Netherlands, on Delpher).</dd>
+  <dt>The cipher</dt><dd>Each letter is printed three steps on in the alphabet.</dd>
+  <dt>How the key was found</dt><dd>By trying every shift on words in newspaper text that look like no language.</dd>
+  <dt>What they say</dt><dd>&ldquo;I expect you on Friday&rdquo;, and a week later: &ldquo;come on Friday by the local train, Utrecht&rdquo;.</dd>
+  <dt>Still open</dt><dd>18 words have a misprint and are mended by the sense, among them the name &ldquo;Betsy&rdquo;.</dd>
+  <dt>Credit</dt><dd>Luca Di Santo found the notices and sent the transcription, key, reading and translation, with Claude (<a href="https://github.com/dbourdeau/cyphersolver/issues/3491" rel="noopener">issue #3491</a>, CC BY 4.0).</dd>
+</dl>
+</div>
+
+<h2 id="reading"><span class="num">01</span> What they say</h2>
+<figure class="creveal" data-src="reveal/nieuws1896.json"></figure>
+<p>Words in square brackets are mended. On 11 September:</p>
+<blockquote lang="fr" translate="no"><p>cherie ta lettre [parle] de jeudi mais [nous] sommes convenus [pour] vendredi &mdash; ainsi je tattens vendredi chez &mdash; meme si tu dois [rentrer] tot et meme si je ne recois pas [de] telegramme demain [jeudi] excepte dimanche jy suis &mdash; [coeur] va de mal en pire.</p></blockquote>
+<blockquote><p>Darling, your letter speaks of Thursday, but we agreed on Friday. So I expect you on Friday at &mdash;. Even if you must go home early, and even if I get no telegram. Except tomorrow, Thursday; on Sunday I am there. Heart goes from bad to worse.</p></blockquote>
+<p>On 18 September, under the printed heading &ldquo;Drole de compos&eacute;e / DELFT RIJSWIJK&rdquo;:</p>
+<blockquote lang="fr" translate="no"><p>anna &mdash; merci [pour] lettre de mardi &mdash; javais une lettre dans ma poche aujour dhui &mdash; [viens] vendredi par [localtrein] utrecht &mdash; je [te] [attends] meme sans [reponse] &mdash; tu peux [rentrer] a midi &mdash; eviter que [betsy] vienne [loger]. &mdash; Il y a eu des [annonces] jeudi et [samedi] soir. &mdash;</p></blockquote>
+<blockquote><p>Anna &mdash; thanks for Tuesday&rsquo;s letter &mdash; I had a letter in my pocket today &mdash; come on Friday by the local train, Utrecht &mdash; I&rsquo;ll wait for you even without a reply &mdash; you can go home at noon &mdash; avoid having Betsy come to stay. &mdash; There were notices on Thursday and Saturday evening.</p></blockquote>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<p>To read, go three letters back: <i>f</i> is c, <i>k</i> is h, <i>h</i> is e. <i>Localtrein</i>, the local train, is a Dutch word in the French text.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>One shift gives connected French in both notices.</li>
+<li>An AI agent for this project applied the key again and read both notices on the newspaper page. They agree with the transcription, and the misprints are in the print. No person is recorded as having compared them.</li>
+<li>71 of the 89 words (79.8%) come out as the key gives them. The other 18 need one or two letters mended.</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> What is open</h2>
+<ul>
+<li><b>The mended words.</b> Each notice was printed once, so the text cannot prove them. The least sure are <i>rentrer</i> in the first (the key gives <i>renrozer</i>) and <i>Betsy</i> in the second (<i>zetsy</i>).</li>
+<li><b>One damaged letter</b> in <i>parle</i>, in the first notice.</li>
+<li><b>The days.</b> &ldquo;Tomorrow, Thursday&rdquo; does not fit a paper dated on a Friday.</li>
+<li><b>Other notices.</b> Those of Thursday and Saturday, which the second notice mentions, were not found.</li>
+</ul>
+<p>No earlier reading was found by the contributor on the web, or in our copy of the AI Decipherment Register (HCPortal). No picture is shown here; the links above lead to the pages.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li><i>Het Nieuws van den Dag</i>, Amsterdam, 11 September 1896, p. 10, and 18 September 1896, p. 14: KB, Delpher, ddd:010092505 and ddd:010092511.</li>
+<li>Transcription, key, reading and translation: Luca Di Santo (GitHub: Zelozzzz), with Claude (Claude Code), <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>.</li>
+</ul>
+<p>An English notice of 1880 in the same paper uses <a href="nieuws1880.html">another key, with its own page</a>.</p>
+<p class="muted">Transcription, key, decoder and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/nieuws1896">targets/nieuws1896</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

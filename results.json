@@ -14,6 +14,54 @@
    ],
    "rows": [
     {
+     "target": "**A Latin prayer from the Mainz Charterhouse**, Mainz, Wissenschaftliche Stadtbibliothek, Hs I 310, f. 1r (contributed by Jacob Houtrouw, issue #3430; not a catalogue entry)",
+     "date": "16th century (the catalogue)",
+     "landed": "24 Dec 2026",
+     "extent": "complete (18 of 19 words; short text)",
+     "result": "**Key recovered from ciphertext-only**, helped by a well-known text: each vowel is written as the vowel before it and each consonant as the consonant before it. *Veni Sancte Spiritus, reple tuorum corda fidelium*, then *Veni Domine Iesu et prosperare*. The first count was 15 of 19; three words were settled in later looks at the scan with the text known. An AI agent compared all 19 words with the scan. Open: aor (eus for eis). Statistical test passed.",
+     "where": "[`targets/mainz310/`](targets/mainz310/) · [write-up](https://cyphersolver.com/mainz310.html)"
+    },
+    {
+     "target": "**Two French notices, one to Anna**, Het Nieuws van den Dag, Amsterdam, 11 September 1896, p. 10, and 18 September 1896, p. 14 (KB, Delpher) (contributed by Luca Di Santo, issue #3491; not a catalogue entry)",
+     "date": "11 and 18 September 1896",
+     "landed": "24 Dec 2026",
+     "extent": "partial (71 of 89 words, 79.8%)",
+     "result": "**Key recovered from ciphertext-only**: every letter printed three steps on. A meeting on Friday, a local train to Utrecht, and somebody, perhaps Betsy, who should not come to stay. Open: 18 words with a misprint, mended by the sense, that a single printing cannot prove. An AI agent compared both notices with the newspaper pages. Nobody is identified.",
+     "where": "[`targets/nieuws1896/`](targets/nieuws1896/) · [write-up](https://cyphersolver.com/nieuws1896.html)"
+    },
+    {
+     "target": "**A notice to Mina**, Het Nieuws van den Dag, Amsterdam, 13 April 1880, p. 8 (KB, Delpher) (contributed by Luca Di Santo, issue #3491; not a catalogue entry)",
+     "date": "13 April 1880",
+     "landed": "24 Dec 2026",
+     "extent": "complete (9 of 11 words as printed; short text)",
+     "result": "**Key recovered from ciphertext-only**: the alphabet reversed. One sentence in English in a Dutch paper: *Mina, I love you. Send letter if you have read it.* Two words have a misprint and are mended (lettre, ie). An AI agent compared the notice with the newspaper page. The contributor did not search the web for this notice. Nobody is identified.",
+     "where": "[`targets/nieuws1880/`](targets/nieuws1880/) · [write-up](https://cyphersolver.com/nieuws1880.html)"
+    },
+    {
+     "target": "**A notice headed “N.”**, Aftonbladet, Stockholm, 4 December 1873, p. 4, no. 9820 (Kungliga biblioteket) (contributed by Luca Di Santo, issue #3491; not a catalogue entry)",
+     "date": "4 December 1873",
+     "landed": "24 Dec 2026",
+     "extent": "complete (23 of 23 words)",
+     "result": "**Key recovered from ciphertext-only**: every letter printed one step on in the Swedish alphabet without w; eight words are in clear. *Why should you deceive me? … Come here soon, I am longing.* The library’s page answered “410 Gone”, so the text was not compared with the scan. Nobody is identified.",
+     "where": "[`targets/aftonbladet1873/`](targets/aftonbladet1873/) · [write-up](https://cyphersolver.com/aftonbladet1873.html)"
+    },
+    {
+     "target": "**The WOLHOUDEN notices**, 29 personal notices in the Rotterdamsch Nieuwsblad (KB, Delpher) (contributed by Luca Di Santo, issue #3456; not a catalogue entry)",
+     "date": "21 June 1879 to 7 June 1880",
+     "landed": "24 Dec 2026",
+     "extent": "partial (394 of 429 words, 91.8%)",
+     "result": "**Key recovered from ciphertext-only**: every letter moved 13 places, d and k left as they are, the printed ij counted as one letter; one rule gives all 29 notices. Two people arrange evening meetings for a year: a bench, a book left as a sign, an obstacle by the bridge, a pause because of the moon. Open: 35 words with a misprint, mended by the sense, that a single printing cannot prove; what WOLHOUDEN means. An AI agent compared two notices with the page; the other 27 were not opened.",
+     "where": "[`targets/wolhouden1879/`](targets/wolhouden1879/) · [write-up](https://cyphersolver.com/wolhouden1879.html)"
+    },
+    {
+     "target": "**An unnamed writer → a woman engaged to someone else**, two notices in the Tages-Post, Linz, 29 July 1877, p. 6, and 18 August 1877, p. 4 (ÖNB, ANNO) (contributed by Luca Di Santo, issue #3456; not a catalogue entry)",
+     "date": "29 July and 18 August 1877",
+     "landed": "24 Dec 2026",
+     "extent": "complete (423 of 431 words, 98.1%)",
+     "result": "**Key recovered from ciphertext-only**: every letter is printed one step back in the alphabet; found by a search for shifted German words in newspaper text. The writer keeps diary pages for the woman, explains why two messages were not printed, and asks when to come to H...... without meeting her fiancé. Open: eight words with a misprint, mended by the sense. ANNO shows a bot check, so the text was not compared with the page. Nobody is identified.",
+     "where": "[`targets/linz1877/`](targets/linz1877/) · [write-up](https://cyphersolver.com/linz1877.html)"
+    },
+    {
      "target": "**General Ferreira Gil (Palma, Mozambique) → Ministry of the Colonies (Lisbon)**, telegram No. 4500, Museu da Presidência da República, PT/MPR/AAJA/CX233/0094 (catalogue 11658; contributed by joaocpst-code, issue #3470, with a second, matching solution by tonyhdigital-hub, issue #3475)",
      "date": "25 October 1916",
      "landed": "24 Dec 2026",
@@ -3412,6 +3460,14 @@
    ],
    "rows": [
     {
+     "target": "**Runes in a Latin book of alchemy**, Universitätsbibliothek Kassel, 4° Ms. chem. 93, ff. 1v-43v (contributed by Jacob Houtrouw, issue #3431; not a catalogue entry)",
+     "date": "1503 (the volume)",
+     "landed": "24 Dec 2026",
+     "extent": "partial (51 of 55 cipher words, 92.7%)",
+     "result": "**Key recovered based on adjacent plaintext**: an early reader’s notes on 22 words and the clear Latin around the others. The signs, by the contributor’s description, are Scandinavian runes with a few of the scribe’s own; they hide the names of ingredients. Open: four words that the signs do not give. The library’s server shows a bot check, so nobody on our side compared the signs with the scan. Broszinski, “Klösterliche Alchemie”, not seen, so no claim to have noticed the runes first. Statistical test passed.",
+     "where": "[`targets/kassel1503/`](targets/kassel1503/) · [write-up](https://cyphersolver.com/kassel1503.html)"
+    },
+    {
      "target": "**Field Marshal Magnus Stenbock, prisoner in Copenhagen → King Charles XII of Sweden**, petition in the Swedish chancery cipher, copied by the Danish postal controller C. C. Erlund, Riksarkivet Stockholm, SE/RA/760004/42 pp. 697-707 (contributed by Brice Dudout, PR #645, and Viktor Kvant, PR #3348; catalogue item 455)",
      "date": "1 May 1714 (date from Malmström)",
      "landed": "23 Dec 2026",
@@ -6585,6 +6641,14 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**An unnamed writer (Lübeck) → King Gustav Vasa of Sweden**, a booklet of war secrets, Universitätsbibliothek Kassel, 4° Ms. chem. 30, ff. 53r-63r (contributed by Jacob Houtrouw, issue #3429; not a catalogue entry)",
+     "date": "dated Whitsun eve 1548 (1546 in another entry, as reported); copy of the early 17th century",
+     "landed": "24 Dec 2026",
+     "extent": "complete (195 of 200 cipher words, 97.5%)",
+     "result": "**Read with known key**: the key stands on f. 63r of the same volume, one sign for one letter. Fire carried into a town by birds, a diving helmet, a powder without a bang, cures and tricks; the cipher hides the words that matter. Old notes give 111 of the 200 words. Open: five words, the date, the writer. The library’s server shows a bot check, so nobody on our side compared the signs or the key with the scan. Statistical test passed. Moran and Feldhaus not seen.",
+     "where": "[`targets/kassel1548/`](targets/kassel1548/) · [write-up](https://cyphersolver.com/kassel1548.html)"
+    },
     {
      "target": "**US War Department (Stanton, Eckert, Dana, Townsend and others) → Dix, Sheridan, Canby, Halleck and others**, twenty-four telegrams, Huntington Library, Thomas T. Eckert Papers, mssEC 16, 18 and 19 (contributed by Luca Di Santo, issues #3453, #3483 and #3485)",
      "date": "3 May 1863 to 29 October 1865",

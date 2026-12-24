@@ -20,7 +20,7 @@ Runs of words that look like no language were searched in the newspaper text and
 
 ## Transcription doubts
 
-One damaged letter in "s.luoh" or "s.uoh" (parle), 11 September.
+- damaged letter in "s{.}uoh" (11 September, fourth word) - read: a, for *parle*; checked: image, decode; the print is damaged there and the sense gives the letter. Kept in [ ].
 
 ## Remaining gaps
 
@@ -28,7 +28,14 @@ One damaged letter in "s.luoh" or "s.uoh" (parle), 11 September.
 
 ## Escalation
 
-The key was applied to the whole text. What is open cannot be settled from the text itself (see Remaining gaps). No clear copy is known.
+The key was applied to the whole text. What is open cannot be settled from the text itself (see Remaining gaps).
+
+- [x] siblings: the notices of Thursday and Saturday that the second notice mentions were not found by the contributor
+- [n/a] clear-pages: single notices in a newspaper; no clear copy is known
+- [n/a] known-keys: one fixed shift reads both notices
+- [x] print: the contributor's web searches found no earlier reading or reprint
+- [n/a] key-rebuild: the rule is a fixed shift with no free value
+- [x] retry: every word that the key does not give was mended by the sense and marked [ ]
 
 ## Prior art
 

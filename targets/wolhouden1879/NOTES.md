@@ -20,15 +20,26 @@ Common Dutch words, shifted, were searched in the full text of the newspapers, a
 
 ## Transcription doubts
 
+- none: the contributor marks no doubtful letter; what does not fit the key is taken as a misprint
+
 The words in [ ] are taken as misprints of the paper, not of the copy; 27 of the 29 notices were not compared with the page by the maintainers.
 
 ## Remaining gaps
 
 - **the misprinted words in [ ] in reading.md** (blocker: too-short). Each is one or two wrong letters in a notice of a few words. The notices were printed once (only that of 21 June again on the 25th, with the same slip in "iets"), so nothing in the text can prove the mending.
 
+Three more words stand in the reading as the key gives them, though the sense wants another letter: *Zebt* (21 and 25 June 1879, for *Hebt*) and *noor* (18 October 1879, for *door*). They are not in [ ] and are counted as read. Counted as holes they give 391 of 429 words (91.1%).
+
 ## Escalation
 
-The key was applied to the whole text. What is open cannot be settled from the text itself (see Remaining gaps). No clear copy is known.
+The key was applied to the whole text. What is open cannot be settled from the text itself (see Remaining gaps).
+
+- [x] siblings: the contributor searched Delpher for February 1879 to December 1880 and part of January 1879 and found eleven more notices in the same key; most other hits were not opened
+- [n/a] clear-pages: single notices in a newspaper; no clear copy is known
+- [n/a] known-keys: one fixed rule reads all 29 notices
+- [x] print: the contributor's web searches found no earlier reading or reprint
+- [n/a] key-rebuild: the rule is a fixed shift with no free value
+- [x] retry: every word that the key does not give was mended by the sense and marked [ ]
 
 ## Prior art
 

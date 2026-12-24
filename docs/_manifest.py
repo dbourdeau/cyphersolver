@@ -1431,6 +1431,11 @@ PAGES = [
     dict(slug='castle1864', label='Castle journals 1864&ndash;65', year='1864', y=1864.84, place='Army of the Potomac (private journal)', st='partial', stt='known key, partial', title='Davis E. Castle&rsquo;s coded journal entries, 1864&ndash;1865', blurb='A Union signal officer wrote three private journal entries in Albert J. Myer&rsquo;s published flag alphabets. Andrew Beling identified the codes; the visible groups give 8 of 11 counted words, and the start of each passage is cut off by the photographs.', quote='&ldquo;Mattie promised to b[e] my wife.&rdquo;', rights='William L. Clements Library, University of Michigan (research copy, not reproduced); codes: A. J. Myer, A Manual of Signals, 1868'),
     dict(slug='arroyo1865', label='Arroyo New York dispatches 1865', year='18 and 22 January 1865', y=1865.05, place='New York &rarr; Mexico City', st='solved', stt='key from adjacent plaintext', title='Luis de Arroyo&rsquo;s New York dispatches, January 1865', blurb='Two confidential reports to the Imperial government of Mexico hide their Spanish message in selected pieces of longer cover text. The first 63 positions of the route come from the Ministry&rsquo;s contemporary decipherment of No. 4; the last 14 from comparing two copies of No. 3. No. 3 gives 279 of 292 words; no physical grille was found.', quote='No cabe duda en que se trabaja fuertemente contra M&eacute;xico.', rights='Images linked, not reproduced: CEHM-Carso, Fundaci&oacute;n Carlos Slim, VII-3.2.106.1.'),
     dict(slug='taiwanoffice1874', label='Taiwan Office telegrams 1874', year='1874', y=1874.7, place='Nagasaki &rarr; Tokyo', st='partial', stt='read in part', title='The Taiwan Office code telegrams of August&ndash;November 1874', blurb='Six Japanese telegrams from Nagasaki in two-sign kana and number coordinates, whose word table was revised in September and October. The period tables, checked against the clerks&rsquo; glosses and clear copies, give 76 of 79 cipher words, 71 from the tables alone. Early groups in the first telegram remain open.', quote='我昨日到着。李仙得ノヿスデニトケテ &middot; 20 August 1874', rights='National Archives of Japan Digital Archive (free reuse with the source named)'),
+    dict(slug='linz1877', footer_date='December 2026', label='Tages-Post love letters 1877', year='29 July and 18 August 1877', y=1877.57, place='Linz', st='solved', stt='key recovered from the ciphertext alone',
+         title='Two coded love letters in the Tages-Post, Linz, 1877',
+         blurb='Two personal notices in German to a woman who is engaged to someone else: diary pages, two messages that were never printed, and a visit planned around the fianc&eacute;. Every letter is one step back in the alphabet. Key recovered from the ciphertext alone; 423 of 431 words. Contributed by Luca Di Santo.',
+         quote='&ldquo;damit ich nicht etwa mit deinem verlobten zusammentreffe&rdquo;',
+         rights='Text only: the newspaper page (&Ouml;NB, ANNO) is linked, not reproduced; transcription, key, reading and translation by Luca Di Santo with Claude (issue #3456, CC BY 4.0)'),
     dict(slug='charles1878', footer_date='December 2026', label='Charles to the Minister of War 1878', year='6 April 1878', y=1878.26, place='Saltillo &rarr; Mexico City', st='partial', stt='key from external plaintext, in part',
          title='General Hip&oacute;lito Charles to the Minister of War, Saltillo, 6 April 1878',
          blurb='One telegram in two copies (SEDENA XI/481.4/9923): Pedro Mart&iacute;nez seems to feel unsafe at his hacienda and goes out every night, and a political measure could calm the sierra. The odd numbers from 11 to 59 are the alphabet in order. Brice Dudout wrote out the key from another telegram and its clear text; 79 of 98 cipher words over the two copies.',
@@ -1456,6 +1461,16 @@ PAGES = [
          blurb='The governor of San Luis Potos&iacute; reports rebels in Zaragoza: the town looted, a man shot, seven merchants carried off. Viktor Kvant took the key from a translated telegram in the same file. 63 of 67 cipher words.',
          quote='&ldquo;se llevaron siete comerciantes&rdquo;',
          rights='Archivo Hist&oacute;rico de la Secretar&iacute;a de la Defensa Nacional, Mexico City, XI/481.4/9920, scan at Mem&oacute;rica (not reproduced); key and readings by Viktor Kvant with AI agents (PR #3105)'),
+    dict(slug='wolhouden1879', footer_date='December 2026', label='WOLHOUDEN notices 1879&ndash;1880', year='21 June 1879 &ndash; 7 June 1880', y=1879.47, place='Rotterdam', st='partial', stt='key recovered from the ciphertext alone',
+         title='The WOLHOUDEN notices, Rotterdam, 1879&ndash;1880',
+         blurb='For a year two people arranged their evening meetings through 29 coded notices in the Rotterdamsch Nieuwsblad: a bench, a book left as a sign, an obstacle by the bridge. Every letter moves 13 places, except d and k. Key recovered from the ciphertext alone; 394 of 429 words, the rest misprints. Contributed by Luca Di Santo.',
+         quote='&ldquo;Kon wel, stond er voor maar durfde niet.&rdquo;',
+         rights='Text only: the newspaper pages (KB, Delpher) are linked, not reproduced; transcription, key, reading and translation by Luca Di Santo with Claude (issue #3456, CC BY 4.0)'),
+    dict(slug='nieuws1880', footer_date='December 2026', label='Notice to Mina 1880', year='13 April 1880', y=1880.28, place='Amsterdam', st='solved', stt='key recovered from the ciphertext alone',
+         title='A coded notice to Mina, Amsterdam, 1880',
+         blurb='One sentence of love in English, in a Dutch newspaper, written with the alphabet reversed. Key recovered from the ciphertext alone; 9 of 11 words stand as printed, two are mended. Contributed by Luca Di Santo.',
+         quote='&ldquo;Mina I love you&rdquo;',
+         rights='Text only: the newspaper page (KB, Delpher) is linked, not reproduced; transcription, key, reading and translation by Luca Di Santo with Claude (issue #3491, CC BY 4.0)'),
     dict(slug='figaro1880ga', label='G. A. in Le Figaro 1880', year='16 October 1880', footer_date='December 2026', y=1880.79, place='Paris', st='solved', stt='key from the ciphertext', title='G. A. in Le Figaro, 16 October 1880', blurb='A two-line personal notice signed G. A., in Roman numerals and Arabic figures. Arabic figures stand for a to j and Roman numerals for k to z: every one of the 25 signs gives <em>Rue de Monceau 67. Merci. O&ugrave; &eacute;crire ?</em> The rule was recovered from the notice alone; the notice is too short for a statistical test.', quote='&ldquo;Rue de Monceau 67. Merci. O&ugrave; &eacute;crire ?&rdquo;', rights='Le Figaro, Paris, 16 October 1880, via Gallica (BnF); crop and index by Didier M&uuml;ller; reading by Craig Vander Galien with AI agents (PR #1964)'),
     dict(slug='figaro1881jeannette', label='Jeannette in Le Figaro 1881', year='7 October 1881', footer_date='December 2026', y=1881.77, place='Paris', st='solved', stt='key from an external table',
          title='Jeannette in Le Figaro, 7 October 1881',
@@ -2159,6 +2174,11 @@ PAGES = [
          blurb='Gonzalo Fern&aacute;ndez de C&oacute;rdoba&rsquo;s price for taking the fleet against the Turk: harbours in Italy for his sick, wounded and stores (BnF Espagnol 318 no. 92). The cipher is the <i>Cifra general</i> printed by Galende D&iacute;az, confirmed against a later hand&rsquo;s interlinear glosses; about three quarters of the letter is deciphered with it. The volume&rsquo;s other ciphered letters, in other ciphers, have their own pages.',
          quote='&ldquo;y tiempo, por estar en tanto&rdquo; &middot; the glossator&rsquo;s own words, from the printed key',
          rights='Manuscript rights: Biblioth&egrave;que nationale de France'),
+    dict(slug='kassel1503', footer_date='December 2026', label='Runes in alchemy, Kassel 1503', year='1503', y=1503.0, place='Universit&auml;tsbibliothek Kassel', st='partial', stt='key from notes and clear text',
+         title='Runes in a book of alchemy, Kassel, 1503',
+         blurb='A Latin book of alchemy (4&deg; Ms. chem. 93) writes saltpetre, gold, quicksilver and egg shells in signs that the contributor identifies as Scandinavian runes. An early reader had already solved them and left notes. Key recovered from these notes and the clear text; 51 of 55 words, not compared with the scan by us. Contributed by Jacob Houtrouw.',
+         quote='&ldquo;Recipe ALUMINIS partes iii, SALIS PETRE partes ii&rdquo;',
+         rights='Text only: the scan of the Universit&auml;tsbibliothek Kassel (ORKA) is linked, not reproduced; transcription, key, reading and translation by Jacob Houtrouw with Claude (issue #3431, CC BY 4.0)'),
     dict(slug='esp318no94', label='Viceroy of Sicily 1503', year='1503', y=1503.32, place='Messina &rarr; Ferdinand', st='stuck', stt='key recovered, not read',
          title='The viceroy of Sicily to Ferdinand, Messina, 27 April 1503',
          blurb='A four-page letter in clear and cipher (BnF Espagnol 318 no. 94), written the day before Cerignola. Paolo Rosson published a first reading online on 4 October 2026; independently, Michael Brackx recovered its homophonic alphabet of 39 sign classes from the ciphertext alone and read about twenty code groups from context; the alphabet was found again here from random starts. The letter follows the aftermath of Seminara: the looting, an inquiry under oath, the prisoners in the castle, Portocarrero&rsquo;s death and the quarrel over his post. About 90 code groups stay open.',
@@ -3117,6 +3137,11 @@ PAGES = [
          blurb='DECODE R9218, catalogued as a numerical nomenclator letter, is a cleartext English letter from C. Ben. Schaeblin to Mr Jones about compiling a new French cipher of 3000 numbers, with ways to disguise the groups. The only figures are his worked examples. Transcribed in full.',
          quote='&ldquo;by taking ye Figures of every Cypher backwards, E.G. 1753. write 3571&rdquo;',
          rights='British Library, via DECODE R9218'),
+    dict(slug='kassel1548', footer_date='December 2026', label='War secrets for Gustav Vasa 1548', year='1548 (as dated; a later copy)', y=1548.38, place='L&uuml;beck &rarr; Sweden', st='solved', stt='known key',
+         title='War secrets for King Gustav Vasa, dated L&uuml;beck 1548',
+         blurb='A booklet of war secrets for the King of Sweden, in a Kassel manuscript (4&deg; Ms. chem. 30): fire carried by birds, a powder without a bang, and a diving helmet with eye glasses. The words that matter are in secret signs. Deciphered with the key in the same volume; 195 of 200 words, not compared with the scan by us. Contributed by Jacob Houtrouw.',
+         quote='&ldquo;ZWEI OGEN LOCHER MIT starcken BRILL GLESERN&rdquo;',
+         rights='Text only: the scan of the Universit&auml;tsbibliothek Kassel (ORKA) is linked, not reproduced; transcription, key, reading and translation by Jacob Houtrouw with Claude (issue #3429, CC BY 4.0)'),
     dict(slug='burgo1527', label='Charles V to Prince Philip (catalogued Burgo 1527)', year='1543&ndash;54', y=1548.5, place='Emperor &rarr; Prince Philip', st='found', stt='not a cipher',
          title='Charles V to Prince Philip on a Fugger exchange (catalogued as Burgo to Gattinara, 1527)',
          blurb='DECODE R9970, AGS Estado leg. 1563 fol. 572, catalogued after Galende D&iacute;az as Andrea del Burgo&rsquo;s ciphered letter to Gattinara from Ferrara, 26 October 1527, holds no cipher. It is two drafts of a clear Spanish minute &ldquo;al pr&iacute;ncipe&rdquo;: the Emperor tells Prince Philip of an exchange of 110,770 ducats with Anton Fugger, written 1543&ndash;1554. The Burgo letter is not on the record.',
@@ -4137,6 +4162,11 @@ PAGES = [
          quote='&ldquo;Pinarolo et Turino sono socorsi&rdquo;',
          author='Malcolm McBratney',
          rights='Biblioteca Estense Universitaria, Modena, Autografoteca Campori (Lodovico Media Library, CC BY-NC-SA)'),
+    dict(slug='mainz310', footer_date='December 2026', label='Prayer, Mainz Hs I 310', year='16th century', y=1550.0, place='Mainz', st='solved', stt='key recovered from the ciphertext alone',
+         title='A hidden prayer from the Mainz Charterhouse, 16th century',
+         blurb='Four lines of odd letters at the head of a manuscript from the Mainz Charterhouse are the prayer &ldquo;Come, Holy Spirit&rdquo;. Vowels and consonants are each moved one place. Key recovered from the ciphertext, helped by the well-known text; 18 of 19 words. Contributed by Jacob Houtrouw.',
+         quote='&ldquo;Veni Domine Iesu et prosperare&rdquo;',
+         rights='Text only: the scan (Heidelberg University Library, Public Domain Mark 1.0) is linked, not reproduced; transcription, key, reading and translation by Jacob Houtrouw with Claude (issue #3430, CC BY 4.0)'),
     dict(slug='muzio1550', footer_date='November 2026', label='Muzio to Ferrante Gonzaga 1550', year='1550', y=1550.03, place='Rome &rarr; Ferrante Gonzaga', st='partial', stt='key from adjacent plaintext',
          title='Girolamo Muzio to Ferrante Gonzaga, Rome, 11 January 1550',
          blurb='An agent&rsquo;s conclave news in one block of 860 cipher units, written in the days after the death of Paul III. Malcolm McBratney recovered the key from a sister letter of the next day, where an early hand had written letters over one cipher line and a decipherment in the margin. 0.909 of the words read by the site&rsquo;s rule, under the 95% bar; two code groups have no value and the order of events rests on his record.',
@@ -4842,6 +4872,11 @@ PAGES = [
          blurb='A pigeon telegram from the director general of telegraphs at Tours to three officials in besieged Paris, in the telegraph inspectors&rsquo; code mixed with clear words, from Alexandre Pillon&rsquo;s collection. The code behaves as a paged alphabetical book (page 01&ndash;99, line 01&ndash;30); 238 values were rebuilt from the clear words and the book order, and 469 of 754 groups (62%) have a value as written (491 with seventeen assumed digit slips). Steenackers sets out the line to take towards the post office, reports Prussians leaving Saint-Germain with pickaxes and gives a recipe for coating cotton balloons. One transcription, no second text, seventeen assumed digit slips unchecked.',
          quote='quelque chose de nouveau, de saisissant, de r&eacute;volutionnaire &eacute;tait n&eacute;cessaire &middot; de l&agrave;, le d&eacute;cret de r&eacute;union',
          rights='Telegram: Alexandre Pillon&rsquo;s private collection (crops of the scan and the transcription published with his permission)'),
+    dict(slug='aftonbladet1873', footer_date='December 2026', label='Notice in Aftonbladet 1873', year='4 December 1873', y=1873.92, place='Stockholm', st='solved', stt='key recovered from the ciphertext alone',
+         title='A coded notice in Aftonbladet, Stockholm, 1873',
+         blurb='A short love notice in Swedish, partly in clear: why should you deceive me, and come here soon. Each letter is one step on in the Swedish alphabet. Key recovered from the ciphertext alone; all 23 words. Contributed by Luca Di Santo.',
+         quote='&ldquo;Och &auml;nd&aring; &auml;lskar jag dig f&ouml;r evigt.&rdquo;',
+         rights='Text only: the newspaper page (Kungliga biblioteket) is linked, not reproduced; transcription, key, reading and translation by Luca Di Santo with Claude (issue #3491, CC BY 4.0)'),
     dict(slug='gobernacion1873dec10', footer_date='December 2026', label='Madrid to Tarragona 1873', year='10 December 1873', y=1873.94, place='Madrid &rarr; Tarragona', st='partial', stt='key recovered from the ciphertext alone',
          title='The Ministry of the Interior to its Delegate at Tarragona, 10 December 1873',
          blurb='A cipher telegram from Madrid announces a bill of exchange for 377 escudos 700 mil&eacute;simas, the Governor&rsquo;s salary up to 30 November 1873 (Arxiu Nacional de Catalunya, ANC1-700-T-429; catalogue 2845). The key, 48 two-figure numbers for single letters, was recovered from the ciphertext with one guessed phrase; 23 of 26 cipher words are sure and the sense is complete. Contributed by Brice Dudout.',
@@ -4886,6 +4921,11 @@ PAGES = [
          title='The Debosnys cryptograms, 1882&ndash;1883',
          blurb='About 1,200 invented glyphs left in jail by Henry Debosnys, hanged in 1883; three passages were transcribed. The cipher poem is twenty lines of rhyming couplets, most likely in a French syllabary. Every testable crib failed, and the text is at or below its unicity distance, so no key can be recovered from the ciphertext alone; not solved.',
          quote='final glyph matches in 9 of 10 couplets &middot; 0 of 9 across &middot; planted 1,000-glyph syllabary: 0% recovered'),
+    dict(slug='nieuws1896', footer_date='December 2026', label='French notices, Amsterdam 1896', year='11 and 18 September 1896', y=1896.69, place='Amsterdam', st='partial', stt='key recovered from the ciphertext alone',
+         title='Two coded French notices, Amsterdam, September 1896',
+         blurb='Two notices in French in a Dutch newspaper, a week apart and probably of one couple: a meeting on Friday and the local train to Utrecht. Each letter is three steps on. Key recovered from the ciphertext alone; 71 of 89 words, the rest misprints. Contributed by Luca Di Santo.',
+         quote='&ldquo;ainsi je tattens vendredi&rdquo;',
+         rights='Text only: the newspaper pages (KB, Delpher) are linked, not reproduced; transcription, key, reading and translation by Luca Di Santo with Claude (issue #3491, CC BY 4.0)'),
     dict(slug='toreno1897', footer_date='December 2026', label='Clave telegrams, Cuba 1897', year='31 December 1896&ndash;29 January 1897', y=1897.03, place='Havana &harr; eastern and central Cuba', st='partial', stt='key from the ciphertext',
          title='The Clave telegrams of Weyler&rsquo;s army in Cuba, January 1897',
          blurb='Fifty-one telegrams between General Weyler&rsquo;s headquarters in Havana and his commanders in the field, in one table of 90 two-digit numbers that a key letter shifts. The table was recovered from the ciphertext alone and tested on telegrams set aside beforehand: 898 of 1,039 cipher words. They follow M&aacute;ximo G&oacute;mez, plan convoys to Bayamo, report the siege of Arroyo Blanco and argue over sugar mills that grind burnt cane. Contributed by impossiblebearclaw.',
@@ -6873,6 +6913,14 @@ IMAGES['kassel1719'] = ('kassel1719_f101.jpg', 'Stanhope&rsquo;s answer to Boyne
 IMAGES['dedera1916'] = None
 IMAGES['ahsedena1914'] = None
 IMAGES['diaz1911'] = None
+IMAGES['kassel1503'] = None
+IMAGES['mainz310'] = None
+IMAGES['kassel1548'] = None
+IMAGES['nieuws1896'] = None
+IMAGES['nieuws1880'] = None
+IMAGES['aftonbladet1873'] = None
+IMAGES['wolhouden1879'] = None
+IMAGES['linz1877'] = None
 IMAGES['laubenstein1908'] = None
 IMAGES['limantour1898'] = None
 IMAGES['eckertsent1865'] = None

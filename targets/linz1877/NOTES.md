@@ -20,7 +20,9 @@ Common German words, shifted, were searched in the full text of the newspapers; 
 
 ## Transcription doubts
 
-Not compared with the newspaper page by the maintainers. The words in [ ] are misprints or slips of the pen as typed.
+- none: the contributor marks no doubtful letter; the words in [ ] are misprints or slips of the pen as typed
+
+Not compared with the newspaper page by the maintainers.
 
 ## Remaining gaps
 
