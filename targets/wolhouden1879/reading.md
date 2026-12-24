@@ -4,11 +4,11 @@ The output of the key, word by word. A word in [ ] departs from the key (a mispr
 
 ## 1879-06-21
 
-Zebt ge ze gevonden op de bekende plaats? Meldt me dat s. v. p. en nog [iets] meer. [WOLHOUDEN].
+[Hebt] ge ze gevonden op de bekende plaats? Meldt me dat s. v. p. en nog [iets] meer. [WOLHOUDEN].
 
 ## 1879-06-25
 
-Zebt ge ze gevonden op de bekende plaats? Meldt me dat s. v. p. en nog [iets] meer. W.O.L.H.O.U.D.E.N.
+[Hebt] ge ze gevonden op de bekende plaats? Meldt me dat s. v. p. en nog [iets] meer. W.O.L.H.O.U.D.E.N.
 
 ## 1879-08-13
 
@@ -48,7 +48,7 @@ Kon onmogelyk [Vrydag] wel Zon dag half acht.
 
 ## 1879-10-18
 
-Was noor [zamenloop] van [omstandigheden] verhinderd, ['k] kan nu met dit [tydperk] [ook] [niet] meer, [dus] tot later wanneer ik bericht. Vaarwel 'k [Schryf] wel eens wat.
+Was [door] [zamenloop] van [omstandigheden] verhinderd, ['k] kan nu met dit [tydperk] [ook] [niet] meer, [dus] tot later wanneer ik bericht. Vaarwel 'k [Schryf] wel eens wat.
 
 ## 1879-11-17
 

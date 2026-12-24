@@ -1,6 +1,6 @@
 # The WOLHOUDEN notices: 29 coded love ads in the Rotterdamsch Nieuwsblad, 21 June 1879 to 7 June 1880 (contributed)
 
-Status: read in part (394 of 429 words, 91.8%); key recovered from ciphertext-only.
+Status: read in part (391 of 429 words, 91.1%); key recovered from ciphertext-only.
 
 Rotterdamsch Nieuwsblad, 29 personal notices, 21 June 1879 to 7 June 1880 (KB, Delpher). Typed from the page images on Delpher (addresses in issue #3456).
 
@@ -26,9 +26,9 @@ The words in [ ] are taken as misprints of the paper, not of the copy; 27 of the
 
 ## Remaining gaps
 
-- **the misprinted words in [ ] in reading.md** (blocker: too-short). Each is one or two wrong letters in a notice of a few words. The notices were printed once (only that of 21 June again on the 25th, with the same slip in "iets"), so nothing in the text can prove the mending.
+- **the misprinted words in [ ] in reading.md** (blocker: too-short). Most have one or two wrong letters, in a notice of a few words. The notices were printed once (only that of 21 June again on the 25th, with the same slips in "Hebt" and "iets"), so nothing in the text can prove the mending.
 
-Three more words stand in the reading as the key gives them, though the sense wants another letter: *Zebt* (21 and 25 June 1879, for *Hebt*) and *noor* (18 October 1879, for *door*). They are not in [ ] and are counted as read. Counted as holes they give 391 of 429 words (91.1%).
+The claims review of 24 Dec 2026 put three more words in [ ]: *Hebt* (21 and 25 June 1879, the key gives *Zebt*) and *door* (18 October 1879, the key gives *noor*). A word that needs a mended letter is a hole, so the count is 391 of 429 words (91.1%); it was 394 (91.8%) before.
 
 ## Escalation
 

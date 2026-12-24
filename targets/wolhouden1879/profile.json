@@ -20,8 +20,8 @@
     "source": "No decipherment found with the text."
    },
    "length": {
-    "tokens": 1763,
-    "distinct": 27,
+    "tokens": 1708,
+    "distinct": 25,
     "unit": "letters",
     "measured": true,
     "file": "transcription.txt"
@@ -40,7 +40,7 @@
   ],
   "summary": "Letter shift: every letter moved 13 places, d and k left as they are, and the printed \"ij\" counted as one letter (y, so it stands for l). Figures in clear.",
   "symbol_kind": "letters",
-  "distinct_symbols": 27,
+  "distinct_symbols": 25,
   "diacritics": {
    "used": false
   },
@@ -113,10 +113,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.918,
+  "fraction_read": 0.911,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --check: 394 of 429 words; a word that needs a mended letter, or is doubtful or open, is a hole",
+  "fraction_read_source": "decode.py --check: 391 of 429 words; a word that needs a mended letter, or is doubtful or open, is a hole",
   "verification": [
    "key confirms"
   ],
@@ -138,7 +138,7 @@
    {
     "item": "the misprinted words in [ ] in reading.md",
     "blocker": "too-short",
-    "detail": "Each is one or two wrong letters in a notice of a few words. The notices were printed once (only that of 21 June again on the 25th, with the same slip in \"iets\"), so nothing in the text can prove the mending."
+    "detail": "Most have one or two wrong letters, in a notice of a few words. The notices were printed once (only that of 21 June again on the 25th, with the same slips in \"Hebt\" and \"iets\"), so nothing in the text can prove the mending."
    }
   ],
   "texts": [
@@ -151,9 +151,9 @@
     "translation": "translation.md",
     "language": "nl",
     "state": "read in part",
-    "read_share": 0.918,
+    "read_share": 0.911,
     "cipher_words": 429,
-    "holes": 35,
+    "holes": 38,
     "floor_used": false,
     "summary": "Two people arrange evening meetings for a year through the paper: a bench, a book left as a sign, the obstacle by the bridge, and in December a pause because of the moon. What WOLHOUDEN means is not known, and nobody is identified.",
     "note": "Words are counted as the reading divides them.",

@@ -1,6 +1,6 @@
 # A coded notice headed "N." in Aftonbladet, Stockholm, 4 December 1873 (contributed)
 
-Status: read (23 of 23 words, 100.0%); key recovered from ciphertext-only.
+Status: read (23 of 23 words, 100.0%; 15 in cipher, 8 in clear); key recovered from ciphertext-only.
 
 Aftonbladet (Stockholm), 4 December 1873, p. 4, notice no. 9820 (Kungliga biblioteket). Typed from the page scan at data.kb.se/dark-98576 (p. 4).
 

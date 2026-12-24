@@ -24,7 +24,7 @@ Runs of words that look like no language were searched in the newspaper text and
 
 ## Remaining gaps
 
-- **the misprinted words in [ ] in reading.md** (blocker: too-short). Each is one or two wrong letters; every notice was printed once, so the text cannot prove the mending ("rentrer", "Betsy").
+- **the misprinted words in [ ] in reading.md** (blocker: too-short). Each has one or two wrong letters, but *renrozer* (for *rentrer*) three, and *parle* a damaged one; every notice was printed once, so the text cannot prove the mending ("rentrer", "Betsy").
 
 ## Escalation
 
