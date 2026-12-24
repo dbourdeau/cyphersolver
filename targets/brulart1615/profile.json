@@ -27,12 +27,12 @@
     "measured": false
    },
    "transcription": {
-    "by": "DECODE",
-    "source": "not transcribed here",
-    "image_quality": "unknown",
-    "notes": "One of three DECODE images viewed (a text page: clear French with cipher runs, most with an interlinear decipherment above them); not transcribed here."
+    "by": "llm from images",
+    "source": "texts/R2785_transcription.txt and texts/R2785_align.tsv: DECODE images (22 Oct 2026), corrected on the Gallica full-resolution images (24 Dec 2026)",
+    "image_quality": "fair",
+    "notes": "Cipher runs and interlinear glosses transcribed by the model; a single AI transcription, not checked by a person. Corrections of 24 Dec 2026 are listed in the reading file's notes."
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "R2786",
@@ -58,10 +58,10 @@
     "measured": false
    },
    "transcription": {
-    "by": "DECODE",
-    "source": "not transcribed here",
-    "image_quality": "unknown",
-    "notes": "One of three DECODE images viewed (the address leaf); not transcribed here."
+    "by": "llm from images",
+    "source": "texts/R2786_transcription.txt and texts/R2786_align.tsv: DECODE images (22 Oct 2026), corrected on the Gallica full-resolution images (24 Dec 2026)",
+    "image_quality": "fair",
+    "notes": "Cipher runs and interlinear glosses transcribed by the model; a single AI transcription, not checked by a person. Corrections of 24 Dec 2026 are listed in the reading file's notes."
    },
    "read": "read in part"
   }
@@ -228,6 +228,60 @@
    "kind": "verification",
    "what": "Full-texts pass: both entries listed the reading file as the transcription. The cipher runs as written were extracted from the figures_as_read column of the align files into texts/R2785_transcription.txt (26 runs) and texts/R2786_transcription.txt (14 runs), which now stand as the transcription with the align files; the reading files hold the plaintext. outcome.key_file was missing: texts/key_checked.tsv compiled from the key_check column of the align files (the values of Tomokiyo's key stated there, and the project's theta = null). Tomokiyo's full key table is not in the folder and was not copied.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "access",
+   "what": "Escalation pass (this project): Tomokiyo's key table fetched from cryptiana louisxiii.htm (louisxiii_Brulartdeleon.png, scratchpad only); Gallica IIIF full-resolution images fetched through openapi.bnf.fr: fr. 18043 btv1b90619879 views 84-85 (ff. 82v-84r), fr. 18044 btv1b9061986w views 114-115 (ff. 108v-110r). Tomokiyo's page dates R2785 26 Sept 1615 (the docket and the day 'x6' are recorded in NOTES). Also: two duplicate outcome.texts entries (stale whole-letter shares) merged into the current ones.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "manual reconstruction"
+   ],
+   "what": "R2785 f. 83r-83v re-read sign by sign against the glosses and the key table: 'autre' (gloss over 4,), [et] dropped (not in the figures), 'ceste' = ꝭ 31, ft (figures misread on 22 Oct), 'm'est possible [...] [?lors] de propos' (gloss legible, key values y=m, ω p tt tto 2', 20, propos), 'part ausdictz' (w b q T), 'volontiers' and 'luy' clear, 'espoir' = ft tt ω p 2' q. Read share 122/132 -> 128/132 (0.924 -> 0.970).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "R2786 f. 109r row 21 ('de se [...] si avant engagez', signs ### ʃʃ q ɧ), f. 109v rows 8 and 21-23 and f. 110r row 1 retried on the Gallica image with the full key table, taking θ, φ, ♁ and the crossed 24-like sign as nulls or cancelling: no French; the gloss over 31̄ ꝗ L reads like 'donneron[t]' with 31̄ outside the key. The 6 of 'ʔ 6 ʔ ₣ λ' (engagez) is the a-sign б of the key. Nothing filled: 46 of 59 unchanged.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "hypothesis",
+   "technique": [
+    "key matching",
+    "manual reconstruction"
+   ],
+   "what": "R2786 θ pattern: θ comes in pairs (109r r21/r22; 109v r8/r9, r11/r12, r22 twice) and is read as the 'nul between these two signs' bracket that Tomokiyo describes for Sancy's ciphers of the same years. Between the r8/r9 pair stand 16, 21 ꝭ ₤ b i ψ / ꝁ ± f (no French, unglossed): cancelled, so 'inconvenients qui augmenteront' joins up. Between the r11/r12 pair stands 'en mesme temps' (unglossed): cancelled, not counted. The clear words 'C'est pourquoy' and 'je vous asseure' stand between θ pairs (decoys if the rule holds). R2785's null lines begin and end with θ. The third sign of r10 is a crossed delete sign with a descender, not θ. The 110r θ has no partner.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "R2786 f. 109v r21 re-read on the Gallica image: ƒ 35 29̄ m c ♀̶ ff = l-en-te-n-d-r-e 'l'entendre' (decipherer 'l'Intention'), 7, ƒ 11̄ 75 = au-t-re-ment 'autrement' (decipherer 'aulcunement'), ξ cancelled by φ; r23: after 'Je' only the delete sign; f. 110r r1: 'a penser' is clear (read '6 a[?]' on 22 Oct). R2786 46 of 59 -> 43 of 53 cipher words (0.811); overall 171 of 185 (0.924).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Siblings: fr. 18044 f. 20v (Puysieux to Leon, Paris 31 Oct 1617, view 25) and f. 168r (1618, view 173) fetched through openapi.bnf.fr IIIF. f. 20v is fully glossed and confirms the values used: ƒ 38 = l'effect and 8̄ ƒ λ = qu'ilz (ƒ = l), 18 ƒ 2' m ʒ ff ꝗ = continuer (ƒ = t), η ‡ 20 = monde (‡ = o), x 2' η ♀ ꝗ ✕ x 35 ꝺ ff = d'imprudence (♀ = p, ꝗ = r, ✕ = u, ꝺ = c). Neither letter has θ, ♁ or ct, so the bracket reading is not tested on them; they give no value for R2786's residue.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -240,7 +294,7 @@
   ],
   "class": "read in part",
   "key": "partial",
-  "fraction_read": 0.88,
+  "fraction_read": 0.924,
   "grades": "unknown",
   "verification": [
    "none"
@@ -270,58 +324,6 @@
      "texts/R2785_reading.md",
      "https://de-crypt.org/decrypt-web/RecordsView/2785"
     ],
-    "summary": "Louis XIII, countersigned by Brûlart de Sillery, to Léon Brûlart, his ambassador in Venice: clear French with cipher runs (contemporary decipherments above them mention 'Marini', 'retirer a Gennes', 'domestiques', 'aucun ombrage'); the King is still held in the town by his eldest sister's illness, which fits the court at Poitiers in September 1615. The reading is Satoshi Tomokiyo's, with his key, on DECODE R2785 and cryptiana louisxiii.htm.",
-    "state": "read in part",
-    "language": "fr",
-    "transcription": [
-     "texts/R2785_reading.md",
-     "texts/R2785_align.tsv"
-    ],
-    "reading": "texts/R2785_reading.md",
-    "translation": "texts/R2785_en.md",
-    "reading_review": {
-     "grade": "B",
-     "by": "Claude Opus 5.5",
-     "date": "2026-10-22",
-     "note": "Read 22 Oct 2026 (b17): clear text and the contemporary interlinear decipherment transcribed from the DECODE images (ff. 83r-84r), every run checked against Tomokiyo's key (texts/R2785_align.tsv); _check_reading.py on the body 0.854 (35/41). Open: three spaced-sign lines with no decipherment that give no French under the key (probably nulls, as Tomokiyo noted) and three cramped glosses on f. 83v. Dated 16 (not 15) Sept 1615."
-    },
-    "read_share": 0.924,
-    "cipher_markup": "**",
-    "note": "16 Nov 2026, read share over cipher words only (README Conventions): the cipher runs are bold in texts/R2785_reading.md (markup only, the reading is unchanged), taken from the runs of texts/R2785_align.tsv; clear words inside a run (ce, la, du, et, envers les, tant, soyent, qui, a propos en, davantage apres, en la, affaires, tousiours) and the clear letter around the runs are left out. 122 of 132 cipher words read, 0.924, read in part. Holes (10): [?autre], [et] supplied, [?ceste], [?m'est possible] (2 words), the [...] after it, [?l'Equidray], and three [...] in the closing clause (one word each, an estimate); the spaced-sign lines at the foot of f. 83v and the head of f. 84r are judged nulls and are not words. The two doubtful clear words [?scaurions] [?presser] are in clear text and do not count. Whole letter, clear included, not the measure: 0.971 (the figure recorded until 16 Nov 2026). v10_relabel.py with the declaration gives 0.913 (126 words, 12 holes): it counts an apostrophe form as two words and [?m'est possible] as three holes; the hand count is the figure of record."
-   },
-   {
-    "doc": "R2786",
-    "label": "Paris, 25 Jul 1617",
-    "decryption": [
-     "texts/R2786_reading.md",
-     "https://de-crypt.org/decrypt-web/RecordsView/2786"
-    ],
-    "summary": "Louis XIII (countersigned Brûlart de Sillery) to Léon Brûlart, ambassador in Venice; read by Satoshi Tomokiyo with his reconstructed Brûlart de Léon key (1615-18). Its contents are not described in the repository; only the address leaf was fetched.",
-    "state": "read in part",
-    "language": "fr",
-    "transcription": [
-     "texts/R2786_reading.md",
-     "texts/R2786_align.tsv"
-    ],
-    "reading": "texts/R2786_reading.md",
-    "translation": "texts/R2786_en.md",
-    "reading_review": {
-     "grade": "B",
-     "by": "Claude Opus 5.5",
-     "date": "2026-10-22",
-     "note": "Read 22 Oct 2026 (b17): clear text and the contemporary interlinear decipherment transcribed from the DECODE images (ff. 109r-110r), checked against Tomokiyo's key; 'incommoditez' corrected to the figures' 'inconvenients', and the unglossed 'en mesme temps' decoded with the key (texts/R2786_align.tsv); _check_reading.py on the body 0.863 (44/51). Open: most of f. 109v rows 9-11 and 110r row 1 (no decipherment, no French under the key) and the figures 16, 21 of row 8."
-    },
-    "read_share": 0.78,
-    "cipher_markup": "**",
-    "note": "16 Nov 2026, read share over cipher words only (README Conventions): the cipher runs are bold in texts/R2786_reading.md (markup only, the reading is unchanged), taken from the runs of texts/R2786_align.tsv; the clear letter around them and the clear words je vous asseure, Je and et vous are left out, and so are the doubtful words and the [...] in clear passages (ce [...] obtiennent, for which no align row exists). 46 of 59 cipher words read, 0.780, read in part. Holes (13): [...] x4 and the unvalued [16] [21] in the inconvenients row, three [...] in the l'intention row, two after a me and two after Je / et vous, and one before en son endroict (one word each, an estimate); en mesme temps was decoded here with the key without a gloss and counts as read. Whole letter, clear included, not the measure: 0.961 (the figure recorded until 16 Nov 2026). v10_relabel.py with the declaration gives 0.794 (50 words, 13 holes): it counts an apostrophe form as two words; the hand count is the figure of record."
-   },
-   {
-    "doc": "R2785",
-    "label": "Poitiers, 16 Sep 1615",
-    "decryption": [
-     "texts/R2785_reading.md",
-     "https://de-crypt.org/decrypt-web/RecordsView/2785"
-    ],
     "summary": "Louis XIII, countersigned by Brûlart de Sillery, to Léon Brûlart, his ambassador in Venice: clear French with cipher runs (contemporary decipherments above them mention 'Marini', 'retirer a Gennes', 'domestiques', 'aucun ombrage'); the King is still held in the town by his eldest sister's illness, which fits the court at Poitiers in September 1615. The King disapproves of the Duke of Mantua's harshness and orders Marini to withdraw to Genoa. The text given here follows the contemporary interlinear decipherment, transcribed on 22 Oct 2026 and checked run by run against Satoshi Tomokiyo's key (DECODE R2785, cryptiana louisxiii.htm).",
     "state": "read",
     "language": "fr",
@@ -335,9 +337,13 @@
      "grade": "B",
      "by": "Claude Opus 5.5",
      "date": "2026-10-22",
-     "note": "Read 22 Oct 2026 (b17): clear text and the contemporary interlinear decipherment transcribed from the DECODE images (ff. 83r-84r), every run checked against Tomokiyo's key (texts/R2785_align.tsv); _check_reading.py on the body 0.854 (35/41). Open: three spaced-sign lines with no decipherment that give no French under the key (probably nulls, as Tomokiyo noted) and three cramped glosses on f. 83v. Dated 16 (not 15) Sept 1615."
+     "note": "Read 22 Oct 2026 (b17): clear text and the contemporary interlinear decipherment transcribed from the DECODE images (ff. 83r-84r), every run checked against Tomokiyo's key (texts/R2785_align.tsv); _check_reading.py on the body 0.854 (35/41). Open: three spaced-sign lines with no decipherment that give no French under the key (probably nulls, as Tomokiyo noted) and three cramped glosses on f. 83v. Dated 16 (not 15) Sept 1615. 24 Dec 2026: re-read on the Gallica images (escalation pass); 128 of 132 cipher words read."
     },
-    "read_share": 0.971
+    "read_share": 0.97,
+    "cipher_markup": "**",
+    "note": "16 Nov 2026, read share over cipher words only (README Conventions): the cipher runs are bold in texts/R2785_reading.md (markup only, the reading is unchanged), taken from the runs of texts/R2785_align.tsv; clear words inside a run (ce, la, du, et, envers les, tant, soyent, qui, a propos en, davantage apres, en la, affaires, tousiours) and the clear letter around the runs are left out. 122 of 132 cipher words read, 0.924, read in part. Holes (10): [?autre], [et] supplied, [?ceste], [?m'est possible] (2 words), the [...] after it, [?l'Equidray], and three [...] in the closing clause (one word each, an estimate); the spaced-sign lines at the foot of f. 83v and the head of f. 84r are judged nulls and are not words. The two doubtful clear words [?scaurions] [?presser] are in clear text and do not count. Whole letter, clear included, not the measure: 0.971 (the figure recorded until 16 Nov 2026). v10_relabel.py with the declaration gives 0.913 (126 words, 12 holes): it counts an apostrophe form as two words and [?m'est possible] as three holes; the hand count is the figure of record. (24 Dec 2026: a duplicate outcome.texts entry for this document, left from the 14 Nov 2026 full-texts pass with the whole-letter share and state 'read', merged into this one: its transcription files and summary kept.) 24 Dec 2026, escalation pass (this project), re-read on the Gallica full-resolution images (fr. 18043 views 84-85) against the glosses and Tomokiyo's key table (cryptiana louisxiii.htm, fetched): 122 of 132 -> 128 of 132 cipher words, 0.924 -> 0.970, read. Changes: 'autre' read from the legible contemporary gloss over the word group 4, (Tomokiyo's '6 autre?' is queried; 6 in R2786 is the a-sign); the supplied [et] dropped (no 'et' in the figures or the gloss); 'ceste' = ꝭ 31, ft, a misread of the figures corrected; 'm'est possible [...] [?lors] de propos' from the legible gloss with key values (y m, ω p tt tto 2' p-o-s-s-i, 20 de, propos), one [...] estimated hole becoming six words with two holes; 'prenne part ausdictz' for 'prenne par ses dictz' (w b q T = part; one word fewer); 'volontiers' and 'luy' found to be clear words (the 22 Oct transcription had 'suy' as cipher), 'espoir' the gloss over e-s-p-o-i-r. Holes (4): the [...] after 'ont este' (gloss cut at the gutter), the two signs ʄʃ after 'possible' (no value), [?lors] (h or l), [?l'Equidray] (name not identified). Counted by hand on the bold runs, an apostrophe form as one word.",
+    "cipher_words": 132,
+    "holes": 4
    },
    {
     "doc": "R2786",
@@ -347,7 +353,7 @@
      "https://de-crypt.org/decrypt-web/RecordsView/2786"
     ],
     "summary": "Louis XIII (countersigned Brûlart de Sillery) to Léon Brûlart, ambassador in Venice: Venice should take the openings offered to end the war; the Duke of Savoy should use the forces sent to his help to conclude an agreement rather than prolong the war; the Venetian secretary Padavin has had to withdraw from the Grisons, and Gueffier has reported on the Leagues. The text given here follows the contemporary interlinear decipherment, transcribed on 22 Oct 2026 and checked against Satoshi Tomokiyo's reconstructed Brûlart de Léon key (1615-18); one unglossed run was decoded with that key.",
-    "state": "read",
+    "state": "read in part",
     "language": "fr",
     "transcription": [
      "texts/R2786_transcription.txt",
@@ -361,22 +367,28 @@
      "date": "2026-10-22",
      "note": "Read 22 Oct 2026 (b17): clear text and the contemporary interlinear decipherment transcribed from the DECODE images (ff. 109r-110r), checked against Tomokiyo's key; 'incommoditez' corrected to the figures' 'inconvenients', and the unglossed 'en mesme temps' decoded with the key (texts/R2786_align.tsv); _check_reading.py on the body 0.863 (44/51). Open: most of f. 109v rows 9-11 and 110r row 1 (no decipherment, no French under the key) and the figures 16, 21 of row 8."
     },
-    "read_share": 0.961
+    "read_share": 0.811,
+    "cipher_markup": "**",
+    "note": "16 Nov 2026, read share over cipher words only (README Conventions): the cipher runs are bold in texts/R2786_reading.md (markup only, the reading is unchanged), taken from the runs of texts/R2786_align.tsv; the clear letter around them and the clear words je vous asseure, Je and et vous are left out, and so are the doubtful words and the [...] in clear passages (ce [...] obtiennent, for which no align row exists). 46 of 59 cipher words read, 0.780, read in part. Holes (13): [...] x4 and the unvalued [16] [21] in the inconvenients row, three [...] in the l'intention row, two after a me and two after Je / et vous, and one before en son endroict (one word each, an estimate); en mesme temps was decoded here with the key without a gloss and counts as read. Whole letter, clear included, not the measure: 0.961 (the figure recorded until 16 Nov 2026). v10_relabel.py with the declaration gives 0.794 (50 words, 13 holes): it counts an apostrophe form as two words; the hand count is the figure of record. (24 Dec 2026: a duplicate outcome.texts entry for this document, left from the 14 Nov 2026 full-texts pass with the whole-letter share and state 'read', merged into this one: its transcription files and summary kept.) 24 Dec 2026 (escalation pass, this project): θ read as a 'nul between these two signs' bracket; the [16] [21] [...] block of the inconvenients row (between two θ) and 'en mesme temps' (between two θ, unglossed) are cancelled and no longer counted; row 21 re-read with the key as \"l'entendre ... autrement\" (decipherer: l'Intention, aulcunement); after 'Je' only the delete sign; 'a penser' on f. 110r is clear. 59 -> 53 cipher words, 13 -> 10 holes, 43 read (0.811); hand count by the same rules as 16 Nov.",
+    "cipher_words": 53,
+    "holes": 10
    }
   ],
   "gaps": [
    {
-    "item": "R2786 f. 109v rows 9-11 / f. 110r row 1 outside the glossed words (R2785's three spaced-sign lines were judged nulls on 23 Oct 2026 and left out of its reading; see NOTES)",
+    "item": "R2786 f. 109v rows 21-23 and f. 110r row 1 (8 holes: ξ φ ꝁ A 5'd before \"l'entendre\", the T after it, ꝁ ♁ before the θ pair, ct and 31̄ ♀̶ ⊥ around 'a me', the curl after 'et vous', θ ♁ б and φ 4 ꝁ around 'a penser'), the sign pair ꝁ b before 'inconvenients' (1) and 'de se [...] si avant engagez' (1)",
     "blocker": "no-key-material",
-    "detail": "no contemporary decipherment, no French under Tomokiyo's key with or without θ and φ as nulls, and the siblings checked 23 Oct 2026 (Puysieux's clear letters of 25 and 26 July 1617, fr. 18044 ff. 111r-v and 107r-108r) give the sense of the Savoy paragraph but not its words; Tomokiyo's DECODE notes take such passages for nulls or cancelled signs"
+    "detail": "24 Dec 2026 on the Gallica image (fr. 18044 views 114-115) with Tomokiyo's full table and the glossed sibling fr. 18044 f. 20v (Puysieux, 31 Oct 1617, which confirms ƒ as both l and t, ‡ = o, ♀ = p, ꝗ = r, ✕ = u, ꝺ = c): the remaining signs (♁, ct, ꝁ, A, 5', the curl, 31̄) are outside the key or alone, give no French in any value the key allows, and the same cluster (♁, ct, б, 4) stands in R2785's null lines; the decipherer left them unglossed except 'a', 'me' and a gloss over 31̄ ♀̶ ⊥ read 'trouveroi[t]' or 'donnerois' that the signs do not spell. The θ after 'laisse' (110r) has no partner. The gloss after 'de se' is cut short and ### ʃʃ q ɧ spells no word. Puysieux's clear letters of 25-26 July 1617 give the sense only. No further sign value can be rebuilt from these few signs; fr. 18044 ff. 184, 283, 315 were not opened."
    },
    {
-    "item": "R2785 f. 83v: three cramped interlinear glosses ('m'est possible', '[?lors] de [?propos]', 'l'Equidray') and the gloss after 'ont este'",
+    "item": "R2785 f. 83v: the [...] after 'ont este', the signs ʄʃ after 'possible', '[?lors]' and '[?l'Equidray]' (4 holes)",
     "blocker": "illegible",
-    "detail": "the decipherer's hand is small and blotted at the resolution of the DECODE photographs; the letter signs under them are partly ambiguous in the key (the circled sign is l or y); the Gallica full-resolution images (23 Oct 2026) are no clearer, and no sibling letter repeats these clauses"
+    "detail": "24 Dec 2026 on the Gallica full-resolution image: the gloss after 'ont este' ('d'que…') runs into the gutter and is cut; ʄʃ has a tall stroke for gloss and no value in the key; the first letter of 'lors' could be h; 'l'Equidray' is the decipherer's legible word but no place or person of that name was found and the signs (ʔ 91, x q B ʃ tt) do not spell it with the key."
    }
   ],
-  "fraction_read_source": "22 Oct 2026, re-read (b17): both documents of outcome.texts read (2 of 2). The unread pieces inside them (R2785's three spaced-sign lines, about 60 signs, probably nulls; parts of R2786 f. 109v rows 9-11) are named in gaps. 23 Oct 2026 (siblings pass): R2785's spaced-sign lines judged nulls and left out of the reading; read_share by v10_relabel.share 0.971 (R2785) and 0.961 (R2786). 23 Oct 2026 (cl): the 1.0 counts documents whose sentences read; it is not a share of signs: both documents stay read in part (documents[].read) because of those passages, so the class is read in part. 16 Nov 2026 (read share over cipher words only, README Conventions): fraction_read 1.0 -> 0.88, the share of cipher words read over both letters, 168 of 191 (R2785 122 of 132, R2786 46 of 59), counted by hand on the bold cipher runs of the two reading files; it is a word share, not a count of cipher signs (no transcription of the signs exists); both documents are read in part.",
-  "key_file": "texts/key_checked.tsv"
+  "fraction_read_source": "22 Oct 2026, re-read (b17): both documents of outcome.texts read (2 of 2). The unread pieces inside them (R2785's three spaced-sign lines, about 60 signs, probably nulls; parts of R2786 f. 109v rows 9-11) are named in gaps. 23 Oct 2026 (siblings pass): R2785's spaced-sign lines judged nulls and left out of the reading; read_share by v10_relabel.share 0.971 (R2785) and 0.961 (R2786). 23 Oct 2026 (cl): the 1.0 counts documents whose sentences read; it is not a share of signs: both documents stay read in part (documents[].read) because of those passages, so the class is read in part. 16 Nov 2026 (read share over cipher words only, README Conventions): fraction_read 1.0 -> 0.88, the share of cipher words read over both letters, 168 of 191 (R2785 122 of 132, R2786 46 of 59), counted by hand on the bold cipher runs of the two reading files; it is a word share, not a count of cipher signs (no transcription of the signs exists); both documents are read in part. 24 Dec 2026 (escalation pass, Gallica images re-read against the glosses and Tomokiyo's key table): R2785 122 of 132 -> 128 of 132 (0.970, read); R2786 unchanged 46 of 59 (0.780); fraction_read 0.88 -> 0.911, 174 of 191. The class stays read in part because R2786 is under the bar. 24 Dec 2026, second part of the pass (R2786 rows 8-12, 21-23 and f. 110r r1 re-read sign by sign on the Gallica image; θ bracket): R2786 46 of 59 -> 43 of 53 (0.811); fraction_read 0.911 -> 0.924, 171 of 185 (R2785 128 of 132, R2786 43 of 53). R2786 is under the bar, so the class stays read in part.",
+  "key_file": "texts/key_checked.tsv",
+  "key_evidence": "Satoshi Tomokiyo's key table for the Brulart de Leon cipher (1615-18), reconstructed from other letters of fr. 18043/18044 (cryptiana louisxiii.htm; DECODE DOC_2785), and the contemporary interlinear decipherments on both letters and on the sibling letter fr. 18043 f. 87.",
+  "fraction_read_method": "measured"
  }
 }

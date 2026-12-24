@@ -1114,7 +1114,7 @@ Ranked by how firmly the negative is established and how prominent the item was.
 
 **Louis XIII → Melchior de Sabran (Dijon, 1631; catalogue 191)**: solved by George Lasry in 2022; since 22 Oct 2026 ranked with the whole Louis XIII–Sabran cipher (row "Louis XIII–Sabran cipher" above). [Write-up](https://cyphersolver.com/sabran1633.html).
 
-**Louis XIII → Léon Brûlart, ambassador in Venice (1615, 1617; catalogue 191)**: read by Satoshi Tomokiyo with his reconstructed key (DECODE R2785, R2786, 2021); interlinear decipherment on the 1615 letter; key not re-applied here. Ranked as source identification, not as a solve. [Write-up](https://cyphersolver.com/brulart1615.html).
+**Louis XIII → Léon Brûlart, ambassador in Venice (1615, 1617; catalogue 191)**: read by Satoshi Tomokiyo with his reconstructed key (DECODE R2785, R2786, 2021); interlinear decipherments on both letters; his key applied here sign by sign (24 Dec 2026: 171 of 185 cipher words, 92.4%, partial). Ranked as source identification, not as a solve. [Write-up](https://cyphersolver.com/brulart1615.html).
 
 **Jean du Bellay → Montmorency, London, 16 June 1529 (fr. 3078 no. 3; by-product of catalogue item 4)**: printed in clear by Scheurer, *Correspondance du cardinal Jean du Bellay* t. I (1969), no. 12 p. 41, with the 22 Oct 1529 opening (pp. 111–112) that Le Grand and Brewer left blank; the item's four 1529 letters are in Le Grand 1688. The key was re-derived from the 22 June interlinear and lines 0–6 deciphered from the leaf before Scheurer was found (formerly ranked 119 † at 2.55 as an unread residue). Ranked as source identification, not as a solve. [Write-up](https://cyphersolver.com/dubellay.html).
 
