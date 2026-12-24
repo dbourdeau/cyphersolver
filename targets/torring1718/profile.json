@@ -182,6 +182,42 @@
     "source": "None found on images 018 to 025.",
     "partial": false
    }
+  },
+  {
+   "id": "letters-1719",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 132, images 112-115 and 128-130; Wien 133, images 035-036",
+   "date": "2 Jun, 1 and 7 Jul 1719, and a letter of autumn 1719",
+   "year": 1719,
+   "country": "Bavaria",
+   "route": "de Wilhelm, Nymphenburg -> Bavarian envoy, Vienna",
+   "places": {
+    "from": "Nymphenburg",
+    "to": "Vienna"
+   },
+   "language": "French",
+   "pages": 15,
+   "cleartext_in_document": "interspersed",
+   "length": {
+    "tokens": 764,
+    "distinct": 260,
+    "unit": "code groups",
+    "measured": true,
+    "file": "verification/wien131-133-1719/copies/U1718-1.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images at full size, seen as screenshots; not in this repository",
+    "image_quality": "fair",
+    "notes": "Two Claude agents, blind to each other: 763 of 764 numbers agree. Pale pencil glosses. The second part is in copies/H1718-1.txt."
+   },
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Syllables and words written over most numbers at the time.",
+    "partial": true
+   }
   }
  ],
  "system": {
@@ -195,7 +231,7 @@
    "width": "variable",
    "separation": "dots"
   },
-  "distinct_symbols": 337,
+  "distinct_symbols": 358,
   "diacritics": {
    "used": false
   },
@@ -204,7 +240,7 @@
   },
   "nomenclator": {
    "present": true,
-   "entries": 337,
+   "entries": 358,
    "kinds": [
     "syllables",
     "common words",
@@ -217,7 +253,7 @@
   },
   "key_order": "alphabetical",
   "word_division": "none",
-  "notes": "entries counts key.tsv: 120 grade A, 102 B, 106 C (deduced or worn) and 9 names (5 from worn glosses, 4 from the clear reply of 1719)."
+  "notes": "entries counts key.tsv: 123 grade A, 139 B, 87 C (deduced or worn) and 9 names (5 from worn glosses, 4 from the clear reply of 1719)."
  },
  "conditions": {
   "prior_solution": {
@@ -244,9 +280,9 @@
   "models": [
    "claude-opus-5-6"
   ],
-  "sessions": 2,
+  "sessions": 3,
   "first_date": "2026-12-23",
-  "last_date": "2026-12-23"
+  "last_date": "2026-12-24"
  },
  "solution": [
   {
@@ -330,6 +366,25 @@
    "kind": "reading",
    "what": "Minute of 19 January 1719 (Wien 131, images 018-024), same key, no new test: 154 of 201 enciphered words from glossed values, 44 probable, 3 not read. A second blind reader has the same word for every sure one and the same value for the 13 numbers we had filled in. Ten of these added to key.tsv as grade C.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Glossed letters of 1719 (Wien 132 and 133), key unchanged: 61 of 82 grade A values equal to the gloss (0.744), best permuted key 0.122; bar 0.80 set beforehand, missed.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "The same glosses confirm 19 deduced values and give 21 new ones, all in alphabetical place. Words from glossed values, names left out: 225 of 281, 123 of 161, 174 of 209 and 159 of 201 in the four minutes (217, 114, 168 and 154 before).",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -338,7 +393,7 @@
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Values taken from the glosses of four letters, then applied to four minutes that carry none.",
   "first_break": false,
-  "key_evidence": "Tested key (verification/cle-testee.tsv): 92 of 98 grade A values equal to the gloss on pages kept out, best permuted key 0.163. The values run in alphabetical order, which the program was not told. For the 1719 volume a first test failed and a second, designed afterwards, passed on unopened images.",
+  "key_evidence": "Tested key (verification/cle-testee.tsv): 92 of 98 grade A values equal to the gloss on pages kept out, best permuted key 0.163. The values run in alphabetical order, which the program was not told. For the 1719 volume a first test failed and a second, designed afterwards, passed on unopened images. A third test, on glossed letters of 1719, failed: 61 of 82 (0.744), bar 0.80.",
   "contribution": [
    "transcription",
    "key recovered"
@@ -366,10 +421,10 @@
    {
     "item": "persons and places from 723 on",
     "blocker": "workable",
-    "detail": "only a few carry a gloss, mostly worn; other letters of the volume may name them"
+    "detail": "only a few carry a gloss, mostly worn; six letters of 1719 with glosses do not name them"
    },
    {
-    "item": "11 words of 1718 not read and 100 that rest on a deduced value; 1 and 40 in the minute of 4 January 1719, 3 and 44 in that of 19 January",
+    "item": "11 words of 1718 not read and 83 that rest on a deduced value; 1 and 34 in the minute of 4 January 1719, 3 and 39 in that of 19 January",
     "blocker": "workable",
     "detail": "about 60 more images of the volume carry glossed letters or minutes; not taken at full size"
    },
@@ -390,10 +445,16 @@
     "reading": "reading/minutes_fr.md",
     "translation": "reading/minutes_en.md",
     "summary": "The marriage of the Electoral Prince: an order stopped by a counter-order, the Emperor who cannot declare for him without the Prince of Saxony, talk of Sinzendorf, Flemming and the peace with the Turks.",
-    "read_share": 0.689,
+    "read_share": 0.714,
     "cipher_words": 315,
-    "holes": 98,
-    "reading_review": {"grade": "B", "by": "PR review of #3380 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Connected French that joins the clear words of the minute; 217 of 315 cipher words on glossed values, 57 probable, 7 not read, 34 numbers for persons or places. English agrees. Image 041 left opened: numbers agree, and the open two-stroke sign is unlike the closed 9."}
+    "holes": 90,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3380 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Connected French that joins the clear words of the minute; 217 of 315 cipher words on glossed values, 57 probable, 7 not read, 34 numbers for persons or places. English agrees. Image 041 left opened: numbers agree, and the open two-stroke sign is unlike the closed 9."
+    }
    },
    {
     "doc": "minute-29jan",
@@ -405,10 +466,16 @@
     "reading": "reading/minutes_fr.md",
     "translation": "reading/minutes_en.md",
     "summary": "Do not take alarm at Viennese talk; the Saxons are as tired of the uncertainty as we are; at so haughty a court one must be feared, not loved.",
-    "read_share": 0.671,
+    "read_share": 0.724,
     "cipher_words": 170,
-    "holes": 56,
-    "reading_review": {"grade": "B", "by": "PR review of #3380 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Connected French that joins the clear words of the minute; 114 of 170 cipher words on glossed values, 43 probable, 4 not read, 9 numbers for persons or places. English agrees. Image 008 right opened: numbers agree with the transcription."}
+    "holes": 47,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3380 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Connected French that joins the clear words of the minute; 114 of 170 cipher words on glossed values, 43 probable, 4 not read, 9 numbers for persons or places. English agrees. Image 008 right opened: numbers agree with the transcription."
+    }
    },
    {
     "doc": "minute-4jan1719",
@@ -420,10 +487,16 @@
     "translation": "reading/minute-1719_en.md",
     "summary": "Prince Eugene and Count Starhemberg on the marriage of the Electoral Prince: whether the Emperor should be pressed, the rival Saxon match, and support for the election at Münster.",
     "decryption": "decryption/minute-4jan1719.txt",
-    "read_share": 0.668,
+    "read_share": 0.689,
     "cipher_words": 286,
-    "holes": 95,
-    "reading_review": {"grade": "B", "by": "PR review of #3435 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Connected French that joins the clear words of the minute; 191 of 286 cipher words count as read, the rest are probable, open or numbers for persons. The English agrees and names the persons only where the key does. Image not opened for this minute."}
+    "holes": 89,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3435 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Connected French that joins the clear words of the minute; 191 of 286 cipher words count as read, the rest are probable, open or numbers for persons. The English agrees and names the persons only where the key does. Image not opened for this minute."
+    }
    },
    {
     "doc": "minute-19jan1719",
@@ -435,10 +508,16 @@
     "translation": "reading/minute-19jan1719_en.md",
     "summary": "Before an audience on the marriage of the Electoral Prince: Prince Eugene's advice, Count Starhemberg on the Emperor's irresolution, talk of Alberoni, the bishoprics of Münster and Paderborn, and a lady to be humoured.",
     "decryption": "decryption/minute-19jan1719.txt",
-    "read_share": 0.649,
+    "read_share": 0.668,
     "cipher_words": 259,
-    "holes": 91,
-    "reading_review": {"grade": "B", "by": "PR review of #3435 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Connected French that joins the clear words of the minute; 168 of 259 cipher words count as read, the rest are probable, open or numbers for persons. The English agrees. Image 020 left opened: the numbers agree with the transcription, except that 1391 in line 23 looks like 139 and a comma."}
+    "holes": 86,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3435 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Connected French that joins the clear words of the minute; 168 of 259 cipher words count as read, the rest are probable, open or numbers for persons. The English agrees. Image 020 left opened: the numbers agree with the transcription, except that 1391 in line 23 looks like 139 and a comma."
+    }
    }
   ],
   "key_file": "key.tsv"

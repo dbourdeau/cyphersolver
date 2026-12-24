@@ -6,6 +6,17 @@ Status: in progress; two minutes **read in part**. Four letters from Munich carr
 
 **Added: the next minute, 19 January 1719** (Wien 131, images 018-024), with the same key: **154 of 201 enciphered words (0.766) come from glossed values, 44 are probable, 3 are not read**; 58 code numbers of persons or places are not counted. Counted as for the minute of 4 January (723 and 735, 14 places, read; the other names open), it is **168 of 259 (0.649)**, the figure in `profile.json`. A reading only: no new test.
 
+**Added 24 Dec 2026: six glossed letters of 1719** (Wien 132 and 133), already known in clear. **The test planned on them failed**: 61 of 82 grade A values equal to the gloss (0.744, bar 0.80; best permuted key 0.122). Their glosses confirm 19 values that were only probable and add 21, so the counts above, which are those of the first readings, become:
+
+| Minute | Words from glossed values, names left out | All code names counted as open | 723 and 735 counted as read |
+|---|---|---|---|
+| Express, Jan 1718 | 225 of 281 (0.801) | **225 of 315 (0.714)** | 234 of 315 (0.743) |
+| 29 Jan 1718 | 123 of 161 (0.764) | **123 of 170 (0.724)** | 125 of 170 (0.735) |
+| 4 Jan 1719 | 174 of 209 (0.833) | 174 of 286 (0.608) | **197 of 286 (0.689)** |
+| 19 Jan 1719 | 159 of 201 (0.791) | 159 of 259 (0.614) | **173 of 259 (0.668)** |
+
+In bold the figure in `profile.json`, same convention as before for each text. The answer to the minute of 19 January was found too. None of the persons 757, 727, 728, 733, 736 and 756 has a legible gloss. See "Letters of 1719".
+
 Contributed by Brice Dudout, with Claude agents. No person has checked the copies against the images.
 
 ## Documents
@@ -66,11 +77,40 @@ See `reading/minute-19jan1719_en.md`. The envoy is about to ask the Emperor for 
 
 Image 025 right begins another draft, almost all in clear ("Je fus hier à l'audience de ..."): the audience itself. It has two numbers. It is copied in `verification/wien131-19jan1719/copies/`, not published as a reading; its continuation was not looked at.
 
+## Letters of 1719 (added 24 Dec 2026)
+
+All from de Wilhelm to the envoy, with the decipherment of the time over most numbers: **already known in clear**, no new reading. Folder `verification/wien131-133-1719/`.
+
+| Letter | Volume and images | Use |
+|---|---|---|
+| Nymphenburg, 2 June 1719, and a note endorsed 10 June | Wien 132, 112-115 | values |
+| Nymphenburg, 7 July 1719; 1 July 1719 (first page, no gloss) | Wien 132, 128-130 | test, then values |
+| Nymphenburg, 12 [.]ber 1719 | Wien 133, 035-036 | test, then values |
+| Munich, 24, 27 and 31 January 1719, almost all in clear | Wien 131, 040-047 | sense, no gloss |
+
+**The test failed.** It was the second test planned on 23 December; protocol, copies and programs were hashed before the single run. 61 of 82 grade A places have exactly the gloss (0.744); 0.80 was required. Best of 5 times 1,000 permuted keys: 0.122. The 21 misses are in `MESURES.txt`. In about a dozen the clerk wrote the finished word over the first number (*chancelier* over 130 *ch*, *fief* over 262 *fi*), or left out a letter; others are plain disagreements (565 *s* under *de* and *l*). The bar was set for equality and is not moved. The tests passed earlier stand; this one does not add to them.
+
+**Values.** A deduced value (grade C) becomes B or A only when both copies have the same gloss: 38 *al*, 53 *apres*, 89 *autre*, 106 *bon*, 109 *br*, 117 *car*, 146 *comme*, 238 *etat*, 290 *gr*, 423 *nes*, 427 *no*, 432 *nous*, 462 *ou*, 501 *pre*, 553 *ro*, 591 *sont*, 631 *tr*, 642 *va*, 669 *vouloir*. 21 numbers are new, from 33 *ait* to 628 *traité*; each falls in its alphabetical place, which the program does not know. Other glosses that differ from the key are not used (`gloses-1719.tsv`). The copyists saw words and numbers on the same image, and the pencil is very pale, above all on image 130.
+
+**The answer to the minute of 19 January** is de Wilhelm's letter of 24 January 1719 (Wien 131, 040-043): the Elector has seen with pleasure the report on the talk with 761 [Prince Eugene] and with 764 [Count Starhemberg] and awaits the audience; the envoy did well not to give the secret to 785, since "le canal de 784 est bien plus seur"; the Elector is obliged to 780, and "la cheminée" (354 130 206 398 418 206) will leave next week. All of this is in our reading of the minute. The letter of 31 January has it in plain words: "La Cheminée 499 780 part encore cette Semaine", so the chimney-piece for 780 is confirmed. No German fair copy of the minute was found on images 026-047.
+
+**Persons, proposed and not in the key** (no gloss, the sense only):
+
+- 733, the Elector of Bavaria: on 2 June the minister "de 733" at Ratisbon is asked for the marriage treaty, and it is Count Königsfeld who is asked to obtain it "de 733".
+- 757, the King of Poland, Elector of Saxony, and 727, the archduchess he wants for his son: same letter, the minister of 757 at Ratisbon complains of the conditions the Emperor put in the marriage treaty with 727.
+- 784, Countess Prunner: the envoy's own draft in clear (Wien 131, 027 right) says he charged "la Comtesse Prunnerin" with informing the Empress Amalie, which the minutes say of 784.
+- 737, Duke Ferdinand of Bavaria: on 31 January 1719, "la Consumation du mariage se fera le 5 du mois prochain" in a matter touching 737; the draft on 027 right announces the marriage of "S. A. le Duc Ferdinand".
+- 728, 736, 756: nothing new.
+
+The minute of 25 January 1719 (Wien 131, 029 right to 033 left) was copied twice, but only 277 of 361 numbers agree: not read, not published.
+
+**How the images were taken.** On the night of 23 to 24 December 2026 (UTC 01:20 to 01:38 for this series) Claude agents drove Brice Dudout's own Chrome: ordinary browser identity, no login, nothing told the site an agent was at work. One tab, one stream; each image was opened by navigating to its IIIF address (`/full/max/0/default.jpg`), one call per image, then photographed as screenshots. No JavaScript loop, no script, no curl. It was still an automated series: 36 images listed in advance, 39 page loads, at least 17 seconds apart, 28 in the median, nobody watching each one. No refusal. The survey pictures at 900 pixels came from another run, a serial download inside a tab, one image about every 4 seconds.
+
 ## The code
 
 A **one-part code in French alphabetical order**: 23 *a*, 67 *au*, 119 *ce*, 177 *de*, 217 *en*, 354 *la*, 499 *pour*, 522 *que*, 565 *s*, 607 *te*, 649 *ve*, 692 *un*; then a few numerals, and persons and places from 723 on (723 the Emperor, 734 the Electress, 735 the Electoral Prince, 775 Munich; 765, 786 and others have worn glosses). The program that made the key knew nothing of the order: it is a check of its own.
 
-`key.tsv`, 337 lines: 120 of grade A (same gloss in both copies, two places at least), 102 of grade B, **106 of grade C** (deduced from the context and the alphabetical place, or read from a worn gloss) and 9 names (N: 5 from worn glosses, 4 from the clear reply of 1719). It is not the syllabary of 1723 used by the same court in Gesandtschaft Wien 144 (pull request 3366).
+`key.tsv`, 358 lines since 24 Dec 2026 (337 before; the lines changed say "gloss, Wien 132-133"): 123 of grade A (same gloss in both copies, two places at least), 139 of grade B, **87 of grade C** (deduced from the context and the alphabetical place, or read from a worn gloss) and 9 names (N: 5 from worn glosses, 4 from the clear reply of 1719). It is not the syllabary of 1723 used by the same court in Gesandtschaft Wien 144 (pull request 3366).
 
 ## Test
 
@@ -108,10 +148,10 @@ For 1719, searched the same day: this repository, pull requests and issues (only
 
 ## Remaining gaps
 
-- Minute of 19 January 1719: 44 words that rest on a deduced value or on one copy, three not read, persons 727, 742, 780, 784, 785, 787, 789 - blocker: workable; the minutes that follow it in the volume may name them.
-- Minute of 4 January 1719: 40 words that rest on a deduced value, one not read, persons 757, 727, 728, 733, 736 and 756 - blocker: workable; volume 131 holds many more minutes in this code, volumes 132, 133, 140 and 143 have glossed letters.
+- Minute of 19 January 1719: 39 words that rest on a deduced value or on one copy, three not read, persons 727, 742, 780, 784, 785, 787, 789 - blocker: workable; the minutes that follow it in the volume may name them.
+- Minute of 4 January 1719: 34 words that rest on a deduced value, one not read, persons 757, 727, 728, 733, 736 and 756 - blocker: workable; volume 131 holds many more minutes in this code; the glossed letters of volumes 132 and 133 taken on 24 Dec 2026 do not name them; those of volumes 140 and 143 use another table.
 - Persons and places from 723 on - blocker: workable; only a few carry a gloss, mostly worn; other letters of the volume may name them.
-- 11 words not read and 100 that rest on a deduced value - blocker: workable; about 60 more images of the volume carry glossed letters or minutes, not taken at full size.
+- 11 words of 1718 not read and 83 that rest on a deduced value - blocker: workable; about 60 more images of the volume carry glossed letters or minutes, not taken at full size.
 
 ## Escalation
 
