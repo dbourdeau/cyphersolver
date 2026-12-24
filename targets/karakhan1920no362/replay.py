@@ -70,6 +70,9 @@ def measure():
             assert clean == 'x' and ru == ('[x]' if raw != 'x' else '')
         elif status == 'doubtful':
             assert ru.startswith(('[?', '[…]')) or row['received'] == '?'
+            if '?' in raw:
+                counts['no-value'] += 1
+                continue
         elif status == 'corrected':
             assert (raw != clean or '[' in marked) and '[' in ru and ']' in ru
         else:
@@ -109,5 +112,6 @@ if __name__ == '__main__':
         assert hashlib.sha256(text(name).encode('utf-8')).hexdigest() == expected, name
     _, counts = measure()
     print(f"{load_key()['length']} cells re-enciphered. {counts['exact']} exact, "
-          f"{counts['corrected']} corrected, {counts['doubtful']} doubtful, "
-          f"{counts['marker']} markers. Checksums match.")
+          f"{counts['corrected']} corrected, {counts['doubtful']} unread, "
+          f"{counts['no-value']} no-value (missing '?'), {counts['marker']} markers "
+          f"({counts['exact']}/{counts['exact'] + counts['corrected'] + counts['doubtful']} counted). Checksums match.")

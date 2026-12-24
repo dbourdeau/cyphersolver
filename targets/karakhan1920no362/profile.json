@@ -26,7 +26,7 @@
       },
       "length": {
         "tokens": 183,
-        "distinct": 22,
+        "distinct": 23,
         "unit": "letters",
         "measured": true,
         "file": "ciphertext.txt"
@@ -35,7 +35,7 @@
         "by": "llm from images",
         "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=34",
         "image_quality": "good",
-        "notes": "Transcribed verbatim from high-resolution WBH page 34 scan (36 five-letter groups plus 3-letter final group 'tot' = 183 grid cells matching indicator 70183; four unreceived letters in group 21 '----d' recorded as '?'; crossed-out 'rd.' before 'rndup' omitted)."
+        "notes": "Transcribed from WBH page 34 scan and reconciled letter-by-letter against the repository's prior two-pass blind transcription research/hunt_2026-12-22/wbh_a/transcripts/r54.passA.txt, r54.passB.txt, and r54.merged.txt (36 five-letter groups plus 3-letter final group 'tot' = 183 grid cells matching indicator 70183; four unreceived letters in group 21 '----d' recorded as '?'; crossed-out 'rd.' before 'rndup' omitted)."
       }
     }
   ],
@@ -45,7 +45,7 @@
     ],
     "summary": "Single 13-column irregular columnar transposition of Latin-transliterated Russian (SALAMBO 70183, 183 cells, reusing SALAMBO key prefix 70).",
     "symbol_kind": "letters",
-    "distinct_symbols": 22,
+    "distinct_symbols": 23,
     "key_order": "not applicable",
     "word_division": "none",
     "diacritics": {
@@ -66,13 +66,13 @@
       "exists": "no",
       "found": "not found",
       "used": false,
-      "where": "Checked dbourdeau/cyphersolver catalogue.json, SOLVED_CATALOGUE.md, DVP SSSR Vol. III (istmat.org/node/30106), DECODE, Cryptiana, and HistoCrypt proceedings; no prior reading of radiogram 362 (nr. 9104) found. The shared 13-column SALAMBO key prefix 70 was previously recovered by Feng-Yi (Hamilton) Wang (agp1p7) with AI collaboration (Gemini) on sibling telegram kopp1920no642 (Catalogue 11178, SALAMBO 70109)."
+      "where": "Checked dbourdeau/cyphersolver catalogue.json, SOLVED_CATALOGUE.md, research/hunt_2026-12-22/wbh_a/transcripts/r54.* (blind transcription without decipherment), DVP SSSR Vol. III (istmat.org/node/30106), DECODE, Cryptiana, and HistoCrypt proceedings; no prior reading of radiogram 362 (nr. 9104) found. The shared 13-column SALAMBO key prefix 70 was previously recovered by Feng-Yi (Hamilton) Wang (agp1p7) with AI collaboration (Gemini) on sibling telegram kopp1920no642 (Catalogue 11178, SALAMBO 70109)."
     },
     "inputs": [
       "images"
     ],
     "attack": "sibling key",
-    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed sharded archival decipherment and verification; AI collaborator (Gemini) downloaded and inspected the WBH scan, transcribed all 183 cells verbatim distinguishing barred 'u' from 'n', applied SALAMBO key prefix 70, aligned the Russian and English readings, and ran all four validation gates.",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed sharded archival decipherment and verification; AI collaborator (Gemini) inspected the WBH scan, reconciled all 183 cells against the project's prior two-pass blind transcription r54.passA.txt / r54.passB.txt / r54.merged.txt, applied SALAMBO key prefix 70, aligned the Russian and English readings, and ran all four validation gates.",
     "models": [
       "Gemini"
     ],
@@ -82,7 +82,7 @@
       "docs/_check_reading.py",
       "targets/karakhan1920no362/control.py"
     ],
-    "sessions": 1,
+    "sessions": 2,
     "first_date": "2026-12-24",
     "last_date": "2026-12-24"
   },
@@ -90,7 +90,7 @@
     {
       "date": "2026-12-24",
       "kind": "transcription",
-      "what": "Transcribed CAW-WBH I.301.8.660 part 6, PDF p. 34 (folio 614, SALAMBO 362) verbatim from the 2x rendered scan, verifying 183 cells against indicator 70183.",
+      "what": "Transcribed CAW-WBH I.301.8.660 part 6, PDF p. 34 (folio 614, SALAMBO 362) from the scan and reconciled all 21 differing positions against the project's prior two-pass blind transcription r54.passA.txt / r54.passB.txt / r54.merged.txt, adopting 17 readings that match the scan and decode directly into Russian.",
       "result": "worked"
     },
     {
@@ -106,7 +106,7 @@
     {
       "date": "2026-12-24",
       "kind": "reading",
-      "what": "Aligned all 183 cells to Russian and English readings (12/27 exact zero-repair words, 9 bracket-marked single/double-letter Morse repairs, 6 honestly marked doubtful spans).",
+      "what": "Aligned all 183 cells to Russian and English readings (14/24 counted words exact, 9 bracket-marked Morse/transliteration repairs, 1 unread garbled span, plus 3 missing-letter '?' spans classified as no-value and 8 exact proper-noun x markers).",
       "result": "worked"
     },
     {
@@ -115,7 +115,7 @@
       "technique": [
         "statistical test"
       ],
-      "what": "Verified mechanical replay (docs/_replay.py --check, 0.0% unmarked diff) and 5,000-trial non-circular random 13-column permutation control (pure trigram LM z = 6.74, combined z = 16.63, 0/5000 exceedances).",
+      "what": "Verified mechanical replay (docs/_replay.py --check, 14/24 exact, 0.0% unmarked diff) and 5,000-trial non-circular random 13-column permutation control (pure trigram LM z = 7.22, combined z = 18.01, 0/5000 exceedances).",
       "result": "worked"
     }
   ],
@@ -135,7 +135,13 @@
         "who": "agp1p7",
         "role": "solution",
         "date": "2026-12-24",
-        "note": "Transcription of CAW-WBH I.301.8.660 part 6 p. 34, SALAMBO prefix-70 key application, Russian reading, English translation, replay, and 5,000-permutation control, with Gemini"
+        "note": "SALAMBO prefix-70 key application, scan reconciliation, Russian reading, English translation, replay, and 5,000-permutation control, with Gemini"
+      },
+      {
+        "who": "bourdeau",
+        "role": "transcription",
+        "date": "2026-12-22",
+        "note": "Two-pass blind transcription of CAW-WBH I.301.8.660 part 6 p. 34 (research/hunt_2026-12-22/wbh_a/transcripts/r54.passA.txt, r54.passB.txt, r54.merged.txt), from which 17 letter readings were adopted"
       },
       {
         "who": "agp1p7",
@@ -144,10 +150,10 @@
         "note": "SALAMBO prefix-70 13-column transposition order [8,4,5,3,0,7,12,1,6,10,11,9,2] recovered on sibling radiogram kopp1920no642 (Cat. 11178), with Gemini"
       }
     ],
-    "fraction_read": 0.444444,
+    "fraction_read": 0.583333,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "12 of 27 lexical cipher tokens exact under the strict zero-repair word rule; 9 additional tokens read clearly with bracket-marked Morse/typescript repairs (21 of 27 readable in context), and 6 corrupted/illegible segments marked [?…].",
+    "fraction_read_source": "14 of 24 counted words exact (58.3%, matching docs/_replay.py and replay.py); 9 marked Morse/transliteration repairs and 1 unread garbled span ('sizanrshestq') = 10 holes; 3 additional unreadable spans containing missing-transmission dashes ('?' from group 21 '----d') are classified as no-value (open codes) by docs/_replay.py and excluded from the 24-word denominator (8 exact proper-noun x markers also excluded).",
     "verification": [
       "key confirms",
       "statistical test",
@@ -158,29 +164,29 @@
       "model": "Independent Russian Latin-transliteration trigram LM + diplomatic lexicon (control.py)",
       "file": "decryption.txt",
       "tokens": 183,
-      "types": 22,
-      "tokens_per_type": 8.318,
-      "score": -3.228822,
+      "types": 23,
+      "tokens_per_type": 7.957,
+      "score": -3.207823,
       "nulls": {
         "permutation": {
           "n": 5000,
-          "mean": -3.764598,
-          "sd": 0.079475,
-          "max": -3.442543,
-          "z": 6.74,
+          "mean": -3.745293,
+          "sd": 0.074448,
+          "max": -3.47325,
+          "z": 7.22,
           "p": 0.0
         }
       },
       "verdict": "pass",
-      "notes": "5,000-trial non-circular random 13-column permutation control (targets/karakhan1920no362/control.py): pure trigram LM z = 6.74 (0/5000 exceedances); combined trigram + independent diplomatic lexicon z = 16.63 (0/5000 exceedances)."
+      "notes": "5,000-trial non-circular random 13-column permutation control (targets/karakhan1920no362/control.py): pure trigram LM z = 7.22 (0/5000 exceedances); combined trigram + independent diplomatic lexicon z = 18.01 (0/5000 exceedances)."
     },
-    "key_evidence": "Zero-parameter reuse of SALAMBO key prefix 70 ([8, 4, 5, 3, 0, 7, 12, 1, 6, 10, 11, 9, 2]) produces continuous Russian diplomatic prose across row boundaries; pure trigram 5,000-permutation control yields z = 6.74 (0/5000 >= real).",
+    "key_evidence": "Zero-parameter reuse of SALAMBO key prefix 70 ([8, 4, 5, 3, 0, 7, 12, 1, 6, 10, 11, 9, 2]) produces continuous Russian diplomatic prose across row boundaries; pure trigram 5,000-permutation control yields z = 7.22 (0/5000 >= real).",
     "provenance": "contributed",
     "gaps": [
       {
-        "item": "Four missing letters in group 21 ('----d') and Morse reception garbles in courier name, intermediate clause, and alternate recipient name",
+        "item": "Four missing letters in group 21 ('----d') and Morse reception garbles in courier surname and intermediate clause",
         "blocker": "needs-physical-access",
-        "detail": "Recovering the exact courier surname, intermediate clause, and alternate recipient name requires a cleaner archival witness in Moscow (AVP RF) or Berlin/Warsaw duplicate intercept sheets."
+        "detail": "Recovering the exact courier surname and intermediate 35-letter clause requires a cleaner archival witness in Moscow (AVP RF) or Berlin/Warsaw duplicate intercept sheets."
       }
     ],
     "texts": [
@@ -197,18 +203,18 @@
         "decryption": "decryption.txt",
         "reading": "reading_ru.md",
         "translation": "translation_en.md",
-        "summary": "Lev Karakhan (Moscow, nr. 9104, 27 November 1920) instructs Viktor Kopp in Berlin that two valuable packages sent by courier must be handed not to Sokolsky as indicated in the inventory, but to an alternate recipient (garbled in reception), and directs Kopp to correct the inventories and report to Slivkin.",
-        "cipher_words": 27,
-        "holes": 15,
-        "read_share": 0.444444,
-        "note": "12 of 27 cipher tokens stand with zero repaired letters; 9 carry bracket-marked Morse/typescript repairs; 6 corrupted/illegible segments are marked [?…]; proper-name x markers and clear wrapper excluded.",
+        "summary": "Lev Karakhan (Moscow, nr. 9104, 27 November 1920) instructs Viktor Kopp in Berlin that two valuable packages sent by courier must be issued not to Sokolsky as indicated in the inventory, but to Sikorsky, and directs Kopp to correct the inventories and report to Slivkin.",
+        "cipher_words": 24,
+        "holes": 10,
+        "read_share": 0.583333,
+        "note": "14 of 24 counted words exact (58.3%, matching docs/_replay.py); 9 marked Morse/transliteration repairs and 1 unread garbled span ('sizanrshestq') = 10 holes; 3 additional spans containing missing '?' dashes from group 21 are classified as no-value by docs/_replay.py and excluded from the 24-word denominator (8 exact proper-noun x markers also excluded).",
         "reading_review": {
           "grade": "B",
           "by": "Feng-Yi (Hamilton) Wang (agp1p7) with Gemini (AI collaborator)",
           "date": "2026-12-24",
           "reader_kind": "person assisted by model",
           "independent": false,
-          "note": "Zero-parameter reuse of SALAMBO key prefix 70 verified by 183-cell mechanical replay and 5,000-permutation statistical control (z = 6.74 pure trigram, 0/5000); four garbled/missing spans are honestly left doubtful."
+          "note": "Zero-parameter reuse of SALAMBO key prefix 70 reconciled against r54.merged.txt and verified by 183-cell mechanical replay (14/24 exact, 0.0% unmarked diff) and 5,000-permutation statistical control (z = 7.22 pure trigram, 0/5000)."
         }
       }
     ]
