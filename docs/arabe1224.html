@@ -1,0 +1,921 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hidden words in a western Arabic magic book, BnF Arabe 1224 — ciphertext-only break, partial</title><!-- title: Hidden words in a western Arabic magic book, BnF Arabe 1224 #0c6bd8 -->
+<meta name="description" content="A small western Arabic book of prayers and magic, probably of Morisco origin (Bibliothèque nationale de France, Arabe 1224, ff. 142r–241v), writes ingredients, places, names of suras and numbers in&hellip;" data-full="A small western Arabic book of prayers and magic, probably of Morisco origin (Bibliothèque nationale de France, Arabe 1224, ff. 142r–241v), writes ingredients, places, names of suras and numbers in invented signs. The key was recovered from the names of suras; 109 of 145 cipher words come out as they stand.">
+<link rel="stylesheet" href="style.css?v=24d6371d">
+<meta name="date" content="2026-12-23">
+<meta name="last-modified" content="2026-12-23">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<!-- social:start -->
+<link rel="canonical" href="https://cyphersolver.com/arabe1224.html">
+<link rel="alternate" type="application/atom+xml" title="Cyphersolver: new write-ups" href="https://cyphersolver.com/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Cyphersolver">
+<meta property="og:url" content="https://cyphersolver.com/arabe1224.html">
+<meta property="og:title" content="Hidden words in a western Arabic magic book, BnF Arabe 1224 — ciphertext-only break, partial">
+<meta property="og:description" content="A small western Arabic book of prayers and magic, probably of Morisco origin (Bibliothèque nationale de France, Arabe 1224, ff. 142r–241v), writes ingredients, places, names of suras and numbers in&hellip;">
+<meta property="og:image" content="https://cyphersolver.com/arabe1224_lead.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Hidden words in a western Arabic magic book, BnF Arabe 1224","description":"A small western Arabic book of prayers and magic, probably of Morisco origin (Bibliothèque nationale de France, Arabe 1224, ff. 142r–241v), writes ingredients, places, names of suras and numbers in…","url":"https://cyphersolver.com/arabe1224.html","mainEntityOfPage":"https://cyphersolver.com/arabe1224.html","inLanguage":"en","image":["https://cyphersolver.com/arabe1224_lead.jpg"],"isPartOf":{"@type":"WebSite","name":"Cyphersolver","url":"https://cyphersolver.com/"},"author":[{"@type":"Person","name":"Daniel Bourdeau"}],"datePublished":"2026-12-23T16:29:23Z","dateModified":"2026-12-23"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"Write-ups","item":"https://cyphersolver.com/writeups.html"},{"@type":"ListItem","position":3,"name":"Magic book, BnF Arabe 1224","item":"https://cyphersolver.com/arabe1224.html"}]}</script>
+<!-- social:end -->
+</head>
+<body id="top">
+<header class="nav"><a class="skip" href="#content">Skip to content</a><div class="in">
+  <a class="brand" href="index.html"><span class="glyph">972</span><span>Cyphersolver</span></a>
+  <button class="navtoggle" type="button" aria-expanded="false" aria-controls="sitemenu"><span></span><span></span><span></span><i>Menu</i></button>
+  <nav id="sitemenu" class="links" aria-label="Site">
+    <details class="menu"><summary class="active">Write-ups <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
+      <div class="panel wp"><div class="foot"><a class="all" href="writeups.html">All write-ups, with filters &rarr;</a><a href="findings.html">All findings, newest first</a><a href="writeups.html#src=notes">Results only in the notes</a></div></div></details>
+    <details class="menu"><summary>Explore <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
+      <div class="panel ex"><div class="grp"><h4>Start here</h4><ul><li><a href="highlights.html"><b>Highlights</b><span class="d">Twenty favourites: the funny, the historic, the ingenious, the hardest</span></a></li><li><a href="top25.html"><b>Top 25 unsolved ciphers</b><span class="d">Twenty-five ciphers with no accepted reading, ranked</span></a></li><li><a href="iceberg.html"><b>The cipher iceberg</b><span class="d">From Caesar at the tip to the letters no one has read, in 3D</span></a></li></ul></div><div class="grp"><h4>Maps and patterns</h4><ul><li><a href="atlas.html"><b>Atlas</b><span class="d">Every letter drawn on the map, five centuries of it</span></a></li><li><a href="key-evolution.html"><b>How keys changed</b><span class="d">Six centuries of keys in charts, from an Arabic casebook to code books</span></a></li><li><a href="coverage.html"><b>Sweep coverage</b><span class="d">Which archive volumes hold cipher, and which nobody has searched</span></a></li><li><a href="keys.html"><b>Key web</b><span class="d">Which key opened which letter</span></a></li></ul></div><div class="grp"><h4>Try and take part</h4><ul><li><a href="secret.html"><b>Write a secret letter</b><span class="d">Seal a message in a real historical cipher</span></a></li><li><a href="voynich-replicas.html"><b>Voynich replicas</b><span class="d">Twelve modern imitation pages: can you tell them from the real book?</span></a></li><li><a href="historians.html"><b>For historians</b><span class="d">Study a document and publish with us</span></a></li><li><a href="contribute.html"><b>Contribute</b><span class="d">Send a solution, a new cipher or a check of a reading</span></a></li><li><a href="support.html"><b>Support</b><span class="d">Keep the ledger free: any amount, or your logo on the site from $100</span></a></li></ul></div><div class="grp"><h4>Reference</h4><ul><li><a href="glossary.html"><b>Glossary</b><span class="d">How each cipher was solved, and the terms used</span></a></li><li><a href="credits.html"><b>Credits ledger</b><span class="d">Every result: how it was obtained, who solved and checked it</span></a></li><li><a href="corrections.html"><b>Corrections</b><span class="d">What was published and then corrected or withdrawn</span></a></li><li><a href="method.html"><b>Method and review</b><span class="d">How a reading is made, checked and graded, and by whom</span></a></li></ul></div><div class="foot"><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">The code and the working notes on GitHub &#8599;</a></div></div></details>
+    <span class="navlab">Help</span>
+    <a class="navcat" href="catalogue.html"><span class="ncpre">Unsolved </span>catalogue<span class="sticker" aria-hidden="true"><span><b>Help<br>Solve!</b></span></span></a>
+    <a class="navcat" href="further.html">Read further<span class="sticker alt" aria-hidden="true"><span><b>Finish<br>It!</b></span></span></a>
+    <a class="navcat" href="archives.html">To the archive<span class="sticker arc" aria-hidden="true"><span><b>Go<br>Look!</b></span></span></a>
+    <a href="contributors.html">Contributors</a>
+    <a class="navsupport" href="support.html">Support</a>
+    <button class="searchbtn" type="button" aria-label="Search the site" aria-keyshortcuts="/ Control+K"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></button>
+    <button class="theme" type="button" aria-label="Switch between dark and light" title="Dark / light"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg></button>
+  </nav>
+</div><span id="content" tabindex="-1"></span></header>
+<div class="search" id="search" hidden>
+  <div class="sbox" role="dialog" aria-modal="true" aria-label="Search the site">
+    <form class="sform" role="search" onsubmit="return false">
+      <svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <input type="search" id="sq" placeholder="Search names, places, shelfmarks, words of the cipher&hellip;" autocomplete="off" spellcheck="false" aria-label="Search" aria-controls="sres">
+      <button type="button" class="sclose" aria-label="Close search">Esc</button>
+    </form>
+    <div class="sres" id="sres" role="listbox" aria-label="Results"></div>
+    <div class="shint"><span><kbd>&uarr;</kbd><kbd>&darr;</kbd> move</span><span><kbd>&crarr;</kbd> open</span><span><kbd>Esc</kbd> close</span><span class="sn" id="sn"></span></div>
+  </div>
+</div>
+<section class="hero op op-side"><!-- op --><div class="op-lead"><!-- /op -->
+<div class="cipherstrip" translate="no">f. 143r &nbsp;<span lang="ar" dir="rtl" translate="no">الكبرت ... وشعر الشخص</span><br>&ldquo;sulphur ... and the person&rsquo;s hair&rdquo;</div>
+<p class="kicker">Paris, BnF Arabe 1224 &middot; western Arabic book of prayers and magic, signs for letters &middot; 17th century &middot; key recovered from the ciphertext, partial</p>
+<h1>Hidden words in a western Arabic magic book, BnF Arabe 1224</h1><!-- op --><blockquote class="op-quote short" dir="auto" translate="no"><p>Pluck his hair, blacken his luck, crush his bones</p></blockquote><!-- /op -->
+<p class="readjump"><a href="#texts">Go to the full text &darr;</a></p><!-- /readjump -->
+<p class="sub">A pocket book of prayers and magic hides its ingredients, victims, treasure places and numbers in invented signs; the names of suras of the Quran gave the key, and about three quarters of the words come out exactly.</p>
+<!-- op --><p class="op-verdict v-part"><b>Deciphered in part: 75% of the cipher words are sure.</b> <a href="glossary.html#ct">The key was recovered from the ciphertext alone</a>.</p></div><figure class="op-fig"><img class="op-side-img" src="arabe1224_lead.jpg" width="900" height="914" decoding="async" alt="F. 215v: the incense list in signs between clear words" fetchpriority="high"><figcaption><span class="credit">Image: Bibliothèque nationale de France, Arabe 1224 f. 215v, via Gallica (btv1b110011247, view 223).</span></figcaption></figure><div class="op-record"><!-- /op --><p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-12-23">23 December 2026</time></p>
+<p class="outcome">Method: <a href="glossary.html#ct" title="key recovered from ciphertext-only">ciphertext-only break</a> &middot; Extent: partial (75% of cipher words sure, not the sign count)</p><!-- /outcome -->
+<!-- op --></div><!-- /op --></section>
+<main>
+<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#book">The book</a><a href="#key">How the key was found</a><a href="#reading">What the signs hide</a><a href="#tests">How sure this is</a><a href="#open">What remains uncertain</a><a href="#texts">Full texts</a><a href="#sources">Sources</a></nav>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; partial (75% of cipher words sure, not the sign count)</span></p>
+<dl>
+<dt>The document</dt><dd>A small Arabic volume of prayers and magical pieces, in a western hand that the catalogue calls &ldquo;probably of Morisco origin&rdquo;.</dd>
+<dt>Where</dt><dd>Bibliothèque nationale de France, Arabe 1224, ff. 142r&ndash;241v (Gallica btv1b110011247, views 149&ndash;249). Not on DECODE; the catalogue notice does not mention a cipher.</dd>
+<dt>The cipher</dt><dd>One invented sign for each Arabic letter, used for single words inside clear sentences. Single letters also serve as numbers.</dd>
+<dt>How it was read</dt><dd>Signs that follow the word &ldquo;sura&rdquo; were taken as names of suras. They fit, in the order of the Quran, and incense lists and single words gave the remaining letters.</dd>
+<dt>What it says</dt><dd>&ldquo;Pluck his hair, blacken his luck, crush his bones&rdquo;: what to burn, what to slaughter, where treasure lies, on which day.</dd>
+<dt>Still open</dt><dd>11 words not understood, 25 words with corrected spelling, three signs without a value and the letters under a list of ingredients. No person who reads Arabic has checked the readings.</dd>
+</dl>
+</div>
+
+<h2 id="book"><span class="num">01</span> The book</h2>
+<p>The two library descriptions of the volume disagree. Georges Vajda&rsquo;s typed notice dates it to the 17th century and says it came from the library of G. Gaulmin. The online catalogue compares its anchor watermark with paper of the end of the 16th century and gives Thévenot as the former owner. We follow Vajda for the date and leave the owner open. His notice describes the signs only as &ldquo;cabalistic&rdquo;. In the second half of the book, signs stand in the middle of ordinary sentences wherever a user might have something to hide.</p>
+<figure data-credit="Bibliothèque nationale de France, Arabe 1224 f. 215v, via Gallica (btv1b110011247, view 223, right page)"><img src="arabe1224_lead.jpg" width="900" height="914" decoding="async" alt="A page in a western Arabic hand, with whole lines of pale signs like H, 4, 8 and 3 between the black words" loading="lazy"><figcaption>F. 215v. After &ldquo;cense it with the incense, which is&rdquo; the signs run on over five lines: frankincense, aloes-wood, red sandalwood, sandarac and blue bdellium, &ldquo;and seven grains of&rdquo; white pepper. The signs look pale because the scan is from black-and-white microfilm. <span class="credit">Image: Bibliothèque nationale de France, Arabe 1224 f. 215v, via Gallica (btv1b110011247, view 223, right page).</span></figcaption></figure>
+
+<h2 id="key"><span class="num">02</span> How the key was found</h2>
+<p>No key and no decipherment stand in the volume. On the last pages the clear word <span lang="ar" dir="rtl" translate="no">سورت</span>, &ldquo;sura&rdquo;, comes again and again, each time before a run of signs. Taken as the names of suras, the runs give most of the alphabet, and the names fall in the order of the Quran: Ya-Sin, al-Waqi&lsquo;a, al-Hashr, al-Mulk, al-Qadr, al-Zalzala, Quraysh, al-Kafirun, al-Nasr, al-Ikhlas, al-Falaq, al-Nas. Some are given by their opening words, al-Qadr for one by &ldquo;Inna anzalnahu&rdquo;.</p>
+<figure data-credit="Bibliothèque nationale de France, Arabe 1224 f. 241r, via Gallica (btv1b110011247, view 248, left page)"><img src="arabe1224_suras.jpg" width="760" height="1115" decoding="async" alt="Ten lines in which the word for sura is followed each time by pale signs" loading="lazy"><figcaption>F. 241r. The black words repeat &ldquo;and the sura &hellip; to its end&rdquo;. The signs between them are al-Hashr, al-Mulk, &ldquo;Inna anzalnahu&rdquo;, &ldquo;Idha zulzilat&rdquo;, Quraysh and al-Kafirun. <span class="credit">Image: Bibliothèque nationale de France, Arabe 1224 f. 241r, via Gallica (btv1b110011247, view 248, left page).</span></figcaption></figure>
+<p>The incense list of f. 215v and three ingredients supplied four more letters, and two came from single words elsewhere. The key has one sign for each letter; alif, lam, ya, mim and dad have two shapes. A ring crossed by an upright, written twice with a stroke between, is no word: it marks where the name of the person goes.</p>
+<h3 id="atwork">The key at work</h3>
+
+<h2 id="reading"><span class="num">03</span> What the signs hide</h2>
+<ul>
+<li><strong>A curse</strong> (f. 144v): &ldquo;pluck <em>his hair</em>, blacken <em>his luck</em>, crush <em>his bones</em>, split <em>his skin</em>, cut <em>his liver</em>&rdquo;. The words in italics are in signs.</li>
+<li><strong>Where to write a charm</strong> (ff. 142v, 176v): &ldquo;on the shoulder-blade of a dog&rdquo;.</li>
+<li><strong>Against fleas</strong> (f. 177v): a stick of tamarisk smeared with hedgehog fat.</li>
+<li><strong>Treasure</strong> (ff. 230r&ndash;231r): at each place an animal is to be slaughtered, among them a black cat, an owl, a hedgehog, a cow and a white cock with a yellow beak.</li>
+<li><strong>Spirits</strong> (ff. 176r, 224v&ndash;225v): Barqan, Jahmiya&rsquo;il and Khatantish are called on to answer, enter or come down.</li>
+<li><strong>Numbers</strong>: f. 182v names the days for a charm of separation (3, 4 and a blotted 7) and for one of love (5, 6 and 2), each written as one letter with its number value.</li>
+</ul>
+
+<h2 id="tests"><span class="num">04</span> How sure this is</h2>
+<p>Of 145 cipher words, 109 (75.2%) are the key&rsquo;s output with nothing changed, 21 of them single letters used as numbers. Of these 109, 13 are names of spirits or places, which no dictionary can check. The writer often leaves out long vowels, and writes a double letter once; these spellings are kept and not counted as errors. In 25 words a letter had to be corrected and 11 are not understood.</p>
+<p>As a check against chance, the values taken from the sura pages and the list of f. 215v were scored on the other 139 runs. They put 310 letters into common words, against at most 274 for any of 2,000 shuffled keys, and no shuffled key matched them on letter sequences either. This was not a blind test, because those runs had already been looked at when the key was made, and no unread passage is left for one.</p>
+<p>The site&rsquo;s general test came out <em>underdetermined</em>. The reading beats 200 random keys, but on so short a text of drug names, spirit names and single letters the model of Arabic prose cannot tell it from a key fitted to shuffled signs.</p>
+
+<h2 id="open"><span class="num">05</span> What remains uncertain</h2>
+<ul>
+<li>Eleven words are not understood (ff. 142v, 170r, 175v, 176r, 177v, 180r, 182v, 205v, 221v).</li>
+<li>Three signs have no value; each occurs once and may be a mark rather than a letter.</li>
+<li>On f. 187v letters stand under the names of fourteen ingredients. They may be amounts; the text does not say.</li>
+<li>The word taken as frankincense (ff. 215v, 227r) is spelled like the ben tree, <i>al-ban</i>.</li>
+<li>No published reading was found. Georges Vajda&rsquo;s typed notice gives no key or reading. A. Labarta&rsquo;s work on Morisco magic was not seen.</li>
+</ul>
+
+<figure class="creveal" data-src="reveal/arabe1224.json"></figure>
+<!-- texts:start -->
+<h2 id="texts">Full texts</h2>
+<p>The transcription and the decryption of every document on this page, so that the reading can be used and checked. Short files are shown here; all are in the repository.</p>
+<h3>BnF Arabe 1224, ff. 142r-241v: 97 passages <span class="st partial">read in part</span></h3>
+<p>The words a user of the book might want to hide: incense, animals to slaughter, places of treasure, names of spirits and of suras, and the number of days and repetitions.</p>
+<p class="muted">Builds coherent sentences, but under the read bar of 95% of words read as sense (75% of words read sure here); the holes are marked in the reading.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/arabe1224/runs.tsv">runs.tsv</a></p><pre translate="no">view	page	line	words_before	signs_right_to_left	words_after	notes
+149	L	8	فيه يدك وتبخرها	V H 4		goes on at 150R l1; specks above H and 4 are not signs
+150	R	1		SSA W SG 3 H 4 V O BX	وتعزم على الخرقة الذي في	continues 149L l8; black ink; BX drawn as a tall rectangle
+150	R	4	الله تعالى تمت	Y 3 T W EQ		ornament follows
+150	R	5		NY V W	باب تمريض	ornament between signs and next words
+150	R	6	تكتبها	Ws HR ALAd Ws HR 4 V		one blot-like dot stands over the ALA; foot of 4 smudged. 2nd look: draft had two dots, one is seen
+150	R	7	يوم	T	اول ساعة وتعزم عليه	T beside heavy black blots (one or more signs may be struck out)
+150	R	8	اول مرت	HR	مرت وبعد كل صلات	
+150	L	1	صلات	T	مرت وبخورها	black
+150	L	1	مرت وبخورها	H 4		goes on at l2
+150	L	2		HR V | W ALA 8 H 4 S 3 ALA		continues l1; goes on at l3
+150	L	3		ALAd 8 HE Y W H 4 HE 2I NY	وهذه العزيمة تقول	continues l2; mark over first ALA is a blot or dash rather than a clear dot
+152	R	2	على هذه الادمي انتفوا	HE Y W		goes on at l3
+152	R	3		OT	سودوا	continues l2
+152	R	3	سودوا	SSA Y EQ OT		a black ordinary-looking letter د closes the line; goes on at l4
+152	R	4	قد فوا	Y BX K OT	فرقوا	loop of K filled with ink. 2nd look: K? confirmed as K. Words before stand at the end of the line above or start of this line, not certain
+152	R	4	فرقوا	HF 4		goes on at l5; tiny faint stroke at far left, not counted; 4 has a long left arm
+152	R	5		EQ OT	اقطعوا	continues l4
+152	R	5	اقطعوا	HR V EQ OT		
+152	R	6	اشعثوا بها	H 4 W BX	ابن	
+154	R	1	تمريض	PH I PH	منها رادر هيا فهيا	black
+154	R	3	يش بتمريض	PH I PH	تمت	black; flourish after
+177	L	5	محمد	Is?	مرت	black serifed upright with two dots at its right; may be an ordinary repeat mark, not certainly of this alphabet
+181	L	1	الخاتم في فتيلة وتبخرها	V		goes on at l2
+181	L	2		H 4 K O Y | 8 H U? V 3	وتشعلها	continues l1; three-dot ornament at |; U is a small open u raised between H and V (no crossbar). 2nd look: draft had small H here, changed to U
+182	R	1	من نزل مسيرة	O	ايام	
+182	L	2	الما يوم	HF	وتعزم عليها ترا	
+183	R	7	مح	V	ابمج	
+183	R	8	لقوط	V	اغبوش	
+183	L	2	انزل	O Hs V W C Hs 3	ياهل	2nd Hs raised
+183	L	4	يجلب	PH I PH	بحق	
+183	L	4	بحق	EQ K 2I V		
+184	R	7	هذه الخواتم	Ws HR ALA Ws HR 4 V	وهي هذه	ornament after; no dot over ALA
+185	R	5	الله تعالى والبخور	ALA Ws Hs S		ornament before; goes on at l6
+185	R	6		H 4 HF 3 | 8 H 4 HF 8	تمت باب	continues l5; three-dot ornament at |; smudge over the second 4
+185	R	8	للبرغيث تاخذ	Y EQ SG W Ws OT	وتد	Ws sits inside the tail of W; a wiped mark between Y and EQ; a struck word follows
+185	R	9	هنه	V HE S K | H 4 C		three-dot ornament at |; goes on at l10
+185	R	10		3 Ws Hs EQ	وترفيه ٣ مرات بهذه	continues l9
+186	R	3	طلوع الشمس بدم	S K Hs		K written over a wiped sign; Hs pale and low; goes on at l4
+186	R	4		K V O BX	والبخور	continues l3; loop of K filled
+186	R	4	والبخور	S		goes on at l5
+186	R	5		NY 4 V 3	وتدفنه تحت	continues l4
+186	R	7	يابا الوليد شمهورش	PH I PH		
+187	L	9	فيه	SG O	براة بلا خرم وخططه	
+190	R	1	توكلوا	4 8 SSA	عرقا	4 written over a wiped rounded sign. 2nd look: draft read a separate blotted sign before 4, now taken as the wiped one under it
+190	R	2	ومفصل	PH I PH	حتى تجي الى	black
+190	R	2	حتى تجي الى	PH I PH		black
+190	R	5	الا محبت	PH I PH	العجل ٢ الوح ٢	
+190	R	8	يوم	T {blot}	ويوم	black; the blot is a sign overwritten or struck out, perhaps with a loop
+190	R	8	ويوم	HF	ويوم	
+190	R	8	ويوم	EQ		
+190	R	margin	ويوم	V	اول النهار تمت	vertical in left margin near l9, sign lies on its side
+190	R	10	اخل يوم	OT	ويوم	
+190	R	10	ويوم	8?	ويوم	overwritten in black and smeared; loop with a bar to upper right and a short stub, so 8 or SG
+190	L	1	موضع يقال له	M SSA HF		goes on at l2
+190	L	2		EQ H 4 Y V EQ	فاذا	continues l1
+190	L	6	الاولا	V H M H 4 C W {ا} {ن}		C is in black, inserted below the line; last three (و ا ن or ز with a dot) are in the pale ink and look like ordinary letters, so W is doubtful too; goes on at l7
+190	L	7		8 4 M 3 HE W S	والا	continues l6; wiped patch at line start
+190	L	8	خر	H {wiped} 3 H 3 T 4 3 OT		wiped sign has the outline of a 3
+191	R	3	نحاس اذبح عليها	S M K		goes on at l4. 2nd look: last sign was Q (own label) in draft; same build as K
+191	R	4		ALA V O NM	تجد فيها برمتين	continues l3
+191	R	6	موضع يقال له فج	H 4 Y V		goes on at l7
+191	R	7		EQ	فتنضر فيه حجر	continues l6
+195	R	8	(under) حبت	HR OT		small black signs UNDER an ordinary word. 2nd look: first sign HF?/Ws? in draft, now HR
+195	R	8	(under) زنجبيل	OT		small, black, under the word
+195	R	8	(under) قرفه	C		small, black, under the word; squared hook
+195	R	8	(under) دار فلفل	HF		small, black, under the word
+195	R	9	(under) بزر البصل	OT		small, black, under the word
+195	R	9	(under) جوز	HF		small, black, under the word
+195	R	9	(under) كبيبه	HF		small, black, under the word
+195	R	9	(under) مستكه	EQ		small, black, under the word
+195	R	9	(under) زعفران	C		small, black, under the word; squared hook
+195	R	10	(under) ميعه?	OT		small, black; first word of the line hard to read
+195	R	10	(under) خولنجان	HF		small, black, under the word
+195	R	10	(under) كشر	OT		small, black, under the word
+195	R	10	(under) والبلوط	SSA		small, black, under the word; upright short
+195	R	10	(under) والفحم	HE?		small, black; ear + closed loop with only a short stub for a tail
+205	R	8	محبت حامل كتابي هذا	PH I PH		black; first PH blotted
+213	R	10	رب العالمين رب الخلق	SQ?	اجمعين	black; closed square loop on an upright with a short bar low at left; no other example; may be a digit, a mark or a cancelled letter. Added in the full second pass
+216	R	1	لمحبت حامل كتاب هذا	PH I PH		black
+216	L	7	محبت حامل كتاب هذا	PH I PH		black; the upright before the first PH is the end of هذا
+223	R	2	وتبخر بالبخور وهو	H 4 V Hs		Hs raised; goes on at l3
+223	R	3		3 8 H 4 Y Hs EQ 8 NY 3 EQ		continues l2; black speck between 3 and 8; wiped patch after NY; goes on at l4
+223	R	4		H 4 S K W 8 SSA 3 EQ W Hs		continues l3; goes on at l5
+223	R	5		SSA 8 K C 4 H 4 T W		continues l4; goes on at l6
+223	R	6		C	وسبعت حبات	continues l5
+223	R	6	وسبعت حبات	Ws 4 Ws 4		goes on at l7
+223	R	7		H V O BX	فايد الفيت	continues l6; BX rounded like a barred theta
+223	R	9		T	مرات وفي اخر كل مرة	
+223	R	10	عجلو	PH I PH	الى شم بخور	
+225	L	2	صندروش ٢ توكل	O Hs 2I 3 EQ		goes on at l3
+225	L	3		HE	ويا	continues l2. 2nd look: draft had NU (own label); ear, loop and left tail are all there, so HE
+225	L	3	ويا	HF O 4 Y 8 Hs 3	ويا	
+225	L	4	ابوا	H 4 Y HF Hs O V	بحضور	Hs raised over the left end of HF
+225	L	5		PH I PH	بالاسم المكتوب	black
+226	R	8	اجيبوا	PH I PH	وبينوا الحضور	black
+226	L	4	الواح ٢	PH I PH	ايها الاعوان	black
+226	L	10	استعنت بكم على	PH I PH	وهي	black
+228	R	2	شفيع	HF	انصرفوا	
+228	L	8	واكثر ما تعزم	T	مرات لا غير	2nd look: T stands at x about 690-710, after تعزم
+228	L	10	تبطر?	T	نطات كل نطاه	ordinary words around it hard to read
+229	R	7	تتلها	HR H HR	متتم الاسما	first HR very pale
+231	R	8	تمت والبخور	Y 3 V W 2I Hs M 8 M O Y		goes on at l9. 2nd look: supposed extra stroke is part of 2I
+231	R	9		SSA O 4 8 H 4 V 3 8 HF		continues l8; goes on at l10
+231	R	10		8 8 Ws 4 Ws 4 8 M C 4		continues l9; loop of M filled; goes on at 231L l1
+231	L	1		C 4 H T W C 8 C NY		continues 231R l10; goes on at l2
+231	L	2		V BR W W 8 Y EQ C K W	يعجز	continues l1; next word is on l3; the two W are joined by the tail. 2nd look: second one Ws/W? in draft, now W
+232	R	2	اجب ايها الملك	HF OT		goes on at l3
+232	R	3		M O Hs O Os 4	وازجر لي	continues l2
+232	R	9	الملك	2I SG 3 SG Os HE	اجب بحقها	smear at the first sign. 2nd look: HE? confirmed
+232	L	5	ادخل ايها الملك	2I SG		goes on at l6
+232	L	6		3 SG Os HE	بحق	continues l5
+232	L	6	بحق	HF OT M O Hs		loop of M filled; goes on at l7
+232	L	7		O Os 4	اجب	continues l6
+233	R	5	وانزل ايها الملك	HF OT M		goes on at l6
+233	R	6		O Hs O Os 4	بحق اسماء الله	continues l5
+233	R	9	الملك	2I SG 3 SG Os HE	اجب يا	
+233	R	9	اجب يا	2I SG 3		goes on at l10
+233	R	10		SG Os {wiped} HE	الملك وبين واسرع	continues l9; lower part of Os smeared. 2nd look: last sign NU? in draft, now HE
+234	R	9	فانك لا تتم	T	مرات	
+234	L	4	وتبخره	V H 4 V Hs 3	وتعزم	wiped patch before the first V
+236	L	7	بحق يهوه	OT	مرات انطق	يهوه is in the same pale ink but in ordinary letters
+237	L	3	كدية العريس في	SSA		goes on at l4
+237	L	4		W 8 SSA	اذبح عليها	continues l3
+237	L	4	اذبح عليها	C SG		goes on at l5
+237	L	5		H SSA 8 EQ	واحفر تاجد	continues l4
+237	L	8	اذبح عليها	V 8 K OT	واحفر تاجد	words before are at the end of l7
+238	R	1	الطير في	ALA BR C ALA	تاجد	
+238	R	3	عليها	C 3 Ws 8 EQ	واحفر	Ws is large and thick
+238	R	5	موضع يقال له	SG W 8 M		goes on at l6
+238	R	6		3	في الكاف تاجد	continues l5; lower stroke fades out at right. 2nd look: Q? dropped
+238	R	8	اذبح عليها	V C W ALA		
+238	L	3	يقال له	H HE V O Y 3	قبلت	2nd look: HE? confirmed
+238	L	5	اذبح عليها	EQ Os		goes on at l6
+238	L	6		HR H V O NM	اصفر	continues l5
+238	L	6	اصفر	H 4 K		goes on at l7
+238	L	7		3 C W	افرق وتحفر تاجد	continues l6
+245	L	3	وبخرها بحب	H 4 2I W 8 Y 8 H SSA		goes on at l4
+245	L	4		3 V 4 8 H 4 HR V W Os		continues l3; HR is written above the line between 4 and V, its place in the order is not certain; a black speck by the first 4 and a pale one under the second; goes on at l5
+245	L	5		ALA	حتى يقول لك الناضر	continues l4
+245	L	7	اتني	PH I PH	ويقول الناضر	black
+246	R	3	وتبخرها	V H 4 M O Y OT		
+246	R	4	وتعلقها ليلت	EQ	وتعزم	
+246	R	5	بالعزيمت	T	مرات	
+246	L	2	في جلد	ALAd Y 4 V	وتدفنه	one dot over the ALA; 4 has a foot at lower left. 2nd look: draft had two dots, one is seen
+246	L	4	العزيمت	T	مرات ترا عجبا	
+246	L	5	وتبخرها	V H 4 HR V W Os		goes on at l6
+246	L	6		ALA 8 H 4 C SG W Hs 3	وازارت	continues l5; next word is on l7
+246	L	10	اليمنا	T	مرات حتى	
+247	R	5		T	مرات حتى يظهر لك	
+247	L	4	شحم	H 4 S O	وخلطه	
+247	L	5	مع حب	H 4 2I W 8 Y		
+248	R	8	سورت	O SSA	الا ءاخرها	
+248	R	9	وسورت	H 4 8 Hs C		goes on at l10
+248	R	10		ALA	الا ءاخرها وسو	continues l9; the word after it is struck. 2nd look: confirmed
+248	L	1	وسورت	H 4 S HE		goes on at l2. 2nd look: last sign NU in draft, now HE
+248	L	2		W	الا ءاخرها	continues l1
+248	L	2	وسورت	H 4		goes on at l3
+248	L	3		M 4 HR	الا ءاخرها وسورت	continues l2; strokes of M nearly level, loop at right
+248	L	4		H 3 Hs H 3 T 4 3 Hs OT		first Hs sits low at the left end of the 3; second 3 of the pair and the third are thick with ink
+248	L	5	وسورت	H BR		goes on at l6
+248	L	6		T 4 T 4 ALA	الا ءاخرها	continues l5; first 4 has a pale doubled left arm
+248	L	7	وسورت	C W {wiped} O HE	الا	
+248	L	8	وسورت	C 4		goes on at l9
+248	L	9		O Hs H O OT Hs H 4 HR Hs		continues l8; black dot before the first O; last Hs raised beside HR; goes on at l10
+248	L	10		Ws W 8 3	الا ءاخرها وسورت	continues l9; 8 is small, in darker ink, set inside W
+249	R	1	وسورت	H BR HF 3 SSA W H 4x		last sign is a 4 with an extra slanting stroke inside; goes on at l2; وسورت is at the end of 248L
+249	R	2		OT	الا ءاخرها وسورت	continues l1
+249	R	2	وسورت	H 2I		goes on at l3
+249	R	3		4 NY	مرات وسورت	continues l2; after NY pale vertical ordinary-looking letters with black dots, then a blotted-out patch
+249	R	4	وسورت	H 4 Ws 4 C	الا ءاخرها	
+249	R	5	وسورت	H 3 SSA	الا ءاخرها</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/arabe1224/decrypt.txt">decrypt.txt</a></p><pre translate="no"># runs.tsv through the key in decode.py, unedited. View, page (R right, L left) and line. &lt;X&gt; = sign without a value; {} = ordinary letters or damage.
+149L:8+150R:1	بالسرطنالبيض
+150R:4	عنزرد
+150R:5	صبر
+150R:6	فكثفكلب
+150R:7	ز
+150R:8	ك
+150L:1a	ز
+150L:1b+150L:2+150L:3	الكبرتوالحنتثوشعرالشخص
+152R:2+152R:3a	شعره
+152R:3b	سعده
+152R:4a	عضمه
+152R:4b+152R:5a	جلده
+152R:5b	كبده
+152R:6	الرض
+177L:5	&lt;Is&gt;
+181L:1+181L:2	بالميعوا&lt;U&gt;بن
+182R:1	ي
+182L:2	ج
+183R:7	ب
+183R:8	ب
+183L:2	يابرقان
+183L:4	دمخب
+184R:7	فكتفكلب
+185R:5+185R:6	تفاحالجنوالجو
+185R:8	عدطرفه
+185R:9+185R:10	بشحمالقنفاد
+186R:3+186R:4a	حمامبيض
+186R:4b+186R:5	حصلبن
+187L:9	طي
+190R:1	لوس
+190R:8a	ز{blot}
+190R:8b	ج
+190R:8c	د
+190R:margin	ب
+190R:10a	ه
+190R:10b	و
+190L:1+190L:2	مسجدالعبد
+190L:6	بامالقر{ا}{ن}
+190L:7	ولمنشرح
+190L:8	ا{wiped}نانزلنه
+191R:3+191R:4	حممتبيض
+191R:6+191R:7	العبد
+213R:10	&lt;SQ&gt;
+223R:2+223R:3+223R:4+223R:5+223R:6a	البانوالعادوصندالحمروسندراسومقلالزرق
+223R:6b+223R:7	فلفلابيض
+223R:9	ز
+225L:2+225L:3a	ياخندش
+225L:3b	جيلعوان
+225L:4	العجايب
+228R:2	ج
+228L:8	ز
+228L:10	ز
+229R:7	كاك
+231R:8+231R:9+231R:10+231L:1+231L:2	عنبرخاموميعسيلوالبنوجووفلفلومقلقلازرقوقصبذرروعدقمر
+232R:2+232R:3	جهمياييل
+232R:9	خطنطيش
+232L:5+232L:6a	خطنطيش
+232L:6b+232L:7	جهمياييل
+233R:5+233R:6	جهمياييل
+233R:9a	خطنطيش
+233R:9b+233R:10	خطنطي{wiped}ش
+234R:9	ز
+234L:4	بالبان
+236L:7	ه
+237L:3+237L:4a	سروس
+237L:4b+237L:5	قطاسود
+237L:8	بومه
+238R:1	تذقت
+238R:3	قنفود
+238R:5+238R:6	طرومن
+238R:8	بقرت
+238L:3	اشبيعن
+238L:5+238L:6a	ديكابيض
+238L:6b+238L:7	المنقر
+245L:3+245L:4+245L:5	الخروعواسنبلوالكبريت
+246R:3	بالميعه
+246R:4	د
+246R:5	ز
+246L:2	ثعلب
+246L:4	ز
+246L:5+246L:6	بالكبريتوالقطران
+246L:10	ز
+247R:5	ز
+247L:4	الحي
+247L:5	الخروع
+248R:8	يس
+248R:9+248R:10	الواقت
+248L:1+248L:2a	الحشر
+248L:2b+248L:3	الملك
+248L:4	اناانزلناه
+248L:5+248L:6	اذزلزلت
+248L:7	قر{wiped}يش
+248L:8+248L:9+248L:10	قلياايهاالكافرون
+249R:1+249R:2a	اذجنسراله
+249R:2b+249R:3	اخلص
+249R:4	الفلق
+249R:5	انس</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/arabe1224/reading.md">reading.md</a></p><pre translate="no"># BnF Arabe 1224, ff. 142r-241v: the cipher runs as words
+
+Place = Gallica view, page (R right, L left) and line; the left page of view v is f. (v-7)r, the right page f. (v-8)v. The clear words before
+the run are in round brackets. `[word]` = corrected; `[...]` = not understood. Everything unmarked is the key&#x27;s output. Word division is ours. Kept as
+spelled, not marked: long vowels often left out, the article written l- before an initial a, double letters written once. Single letters are numbers.
+
+**149L:8+150R:1** (فيه يدك وتبخرها ...)
+
+بالسرطن البيض
+
+**150R:4** (الله تعالى تمت ...)
+
+[...]
+
+**150R:5** ( ...)
+
+صبر
+
+**150R:6** (تكتبها ...)
+
+[فكتف] كلب
+
+**150R:7** (يوم ...)
+
+ز
+
+**150R:8** (اول مرت ...)
+
+ك
+
+**150L:1a** (صلات ...)
+
+ز
+
+**150L:1b+150L:2+150L:3** (مرت وبخورها ...)
+
+الكبرت [والحلتيت] وشعر الشخص
+
+**152R:2+152R:3a** (على هذه الادمي انتفوا ...)
+
+شعره
+
+**152R:3b** (سودوا ...)
+
+سعده
+
+**152R:4a** (قد فوا ...)
+
+عضمه
+
+**152R:4b+152R:5a** (فرقوا ...)
+
+جلده
+
+**152R:5b** (اقطعوا ...)
+
+كبده
+
+**152R:6** (اشعثوا بها ...)
+
+الرض
+
+**177L:5** (محمد ...)
+
+[...]
+
+**181L:1+181L:2** (الخاتم في فتيلة وتبخرها ...)
+
+[بالميعه] [واللبن]
+
+**182R:1** (من نزل مسيرة ...)
+
+ي
+
+**182L:2** (الما يوم ...)
+
+ج
+
+**183R:7** (مح ...)
+
+[...]
+
+**183R:8** (لقوط ...)
+
+[...]
+
+**183L:2** (انزل ...)
+
+يابرقان
+
+**183L:4** (بحق ...)
+
+[...]
+
+**184R:7** (هذه الخواتم ...)
+
+فكتف كلب
+
+**185R:5+185R:6** (الله تعالى والبخور ...)
+
+تفاح الجن [...]
+
+**185R:8** (للبرغيث تاخذ ...)
+
+عد طرفه
+
+**185R:9+185R:10** (هنه ...)
+
+بشحم [القنفد]
+
+**186R:3+186R:4a** (طلوع الشمس بدم ...)
+
+حمام [ابيض]
+
+**186R:4b+186R:5** (والبخور ...)
+
+حصلبن
+
+**187L:9** (فيه ...)
+
+[...]
+
+**190R:1** (توكلوا ...)
+
+[...]
+
+**190R:8a** (يوم ...)
+
+[...]
+
+**190R:8b** (ويوم ...)
+
+ج
+
+**190R:8c** (ويوم ...)
+
+د
+
+**190R:margin** (ويوم ...)
+
+ب
+
+**190R:10a** (اخل يوم ...)
+
+ه
+
+**190R:10b** (ويوم ...)
+
+و
+
+**190L:1+190L:2** (موضع يقال له ...)
+
+مسجد العبد
+
+**190L:6** (الاولا ...)
+
+بام القران
+
+**190L:7** ( ...)
+
+[والم] نشرح
+
+**190L:8** (خر ...)
+
+انا [انزلنه]
+
+**191R:3+191R:4** (نحاس اذبح عليها ...)
+
+حممت [بيضا]
+
+**191R:6+191R:7** (موضع يقال له فج ...)
+
+العبد
+
+**213R:10** (رب العالمين رب الخلق ...)
+
+[...]
+
+**223R:2+223R:3+223R:4+223R:5+223R:6a** (وتبخر بالبخور وهو ...)
+
+البان [والعود] [وصندل] الحمر [وسندروس] ومقل الزرق
+
+**223R:6b+223R:7** (وسبعت حبات ...)
+
+فلفل ابيض
+
+**223R:9** ( ...)
+
+ز
+
+**225L:2+225L:3a** (صندروش ٢ توكل ...)
+
+ياخندش
+
+**225L:3b** (ويا ...)
+
+جيلعوان
+
+**225L:4** (ابوا ...)
+
+العجايب
+
+**228R:2** (شفيع ...)
+
+ج
+
+**228L:8** (واكثر ما تعزم ...)
+
+ز
+
+**228L:10** (تبطر? ...)
+
+ز
+
+**229R:7** (تتلها ...)
+
+[...]
+
+**231R:8+231R:9+231R:10+231L:1+231L:2** (تمت والبخور ...)
+
+عنبر خام [وميعه] [سايله] والبن [وجاوي] وفلفل [ومقل] ازرق وقصب [ذريره] وعد [قماري]
+
+**232R:2+232R:3** (اجب ايها الملك ...)
+
+جهمياييل
+
+**232R:9** (الملك ...)
+
+خطنطيش
+
+**232L:5+232L:6a** (ادخل ايها الملك ...)
+
+خطنطيش
+
+**232L:6b+232L:7** (بحق ...)
+
+جهمياييل
+
+**233R:5+233R:6** (وانزل ايها الملك ...)
+
+جهمياييل
+
+**233R:9a** (الملك ...)
+
+خطنطيش
+
+**233R:9b+233R:10** (اجب يا ...)
+
+خطنطيش
+
+**234R:9** (فانك لا تتم ...)
+
+ز
+
+**234L:4** (وتبخره ...)
+
+بالبان
+
+**236L:7** (بحق يهوه ...)
+
+ه
+
+**237L:3+237L:4a** (كدية العريس في ...)
+
+سروس
+
+**237L:4b+237L:5** (اذبح عليها ...)
+
+قط اسود
+
+**237L:8** (اذبح عليها ...)
+
+بومه
+
+**238R:1** (الطير في ...)
+
+تذقت
+
+**238R:3** (عليها ...)
+
+قنفود
+
+**238R:5+238R:6** (موضع يقال له ...)
+
+طرومن
+
+**238R:8** (اذبح عليها ...)
+
+بقرت
+
+**238L:3** (يقال له ...)
+
+اشبيعن
+
+**238L:5+238L:6a** (اذبح عليها ...)
+
+ديك ابيض
+
+**238L:6b+238L:7** (اصفر ...)
+
+المنقر
+
+**245L:3+245L:4+245L:5** (وبخرها بحب ...)
+
+الخروع [والسنبل] والكبريت
+
+**246R:3** (وتبخرها ...)
+
+بالميعه
+
+**246R:4** (وتعلقها ليلت ...)
+
+د
+
+**246R:5** (بالعزيمت ...)
+
+ز
+
+**246L:2** (في جلد ...)
+
+ثعلب
+
+**246L:4** (العزيمت ...)
+
+ز
+
+**246L:5+246L:6** (وتبخرها ...)
+
+بالكبريت والقطران
+
+**246L:10** (اليمنا ...)
+
+ز
+
+**247R:5** ( ...)
+
+ز
+
+**247L:4** (شحم ...)
+
+[الحيه]
+
+**247L:5** (مع حب ...)
+
+الخروع
+
+**248R:8** (سورت ...)
+
+يس
+
+**248R:9+248R:10** (وسورت ...)
+
+[الواقعت]
+
+**248L:1+248L:2a** (وسورت ...)
+
+الحشر
+
+**248L:2b+248L:3** (وسورت ...)
+
+الملك
+
+**248L:4** ( ...)
+
+انا انزلناه
+
+**248L:5+248L:6** (وسورت ...)
+
+اذ زلزلت
+
+**248L:7** (وسورت ...)
+
+قريش
+
+**248L:8+248L:9+248L:10** (وسورت ...)
+
+قل ياايها الكافرون
+
+**249R:1+249R:2a** (وسورت ...)
+
+اذ [جا] [نصر] اله
+
+**249R:2b+249R:3** (وسورت ...)
+
+[الاخلاص]
+
+**249R:4** (وسورت ...)
+
+الفلق
+
+**249R:5** (وسورت ...)
+
+[الناس]</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/arabe1224/translation.md">translation.md</a></p><pre translate="no"># BnF Arabe 1224, ff. 142r-241v: English
+
+By Claude (AI model); not checked by a person who reads Arabic. `[ ]` = corrected word, `[...]` = not understood, `( )` = from the clear text around the run.
+
+- 149L:8+150R:1: cense it with the white crab.
+- 150R:4: [sarcocolla?].
+- 150R:5: aloes.
+- 150R:6: (write it) [on the shoulder-blade] of a dog.
+- 150R:7: (on day) 7.
+- 150R:8: (the first time) 20 (times).
+- 150L:1a: (after every prayer) 7 (times).
+- 150L:1b+150L:2+150L:3: (its incense) sulphur and [asafoetida] and the person&#x27;s hair.
+- 152R:2+152R:3a: (pluck) his hair.
+- 152R:3b: (blacken) his luck.
+- 152R:4a: (crush) his bones.
+- 152R:4b+152R:5a: (split) his skin.
+- 152R:5b: (cut) his liver.
+- 152R:6: (...) the earth.
+- 177L:5: (Muhammad) [...] (times).
+- 181L:1+181L:2: (cense it) [with storax and frankincense].
+- 182R:1: (a march of) 10 (days).
+- 182L:2: (on day) 3.
+- 183R:7: [a letter inside a magic word].
+- 183R:8: [a letter inside a magic word].
+- 183L:2: (come down,) O Barqan.
+- 183L:4: (by the right of) [...].
+- 184R:7: (these seals) on the shoulder-blade of a dog.
+- 185R:5+185R:6: (the incense) apple of the jinn (mandrake) and [benzoin?].
+- 185R:8: (for fleas take) a stick of tamarisk.
+- 185R:9+185R:10: (smear it) with fat of the [hedgehog].
+- 186R:3+186R:4a: (with the blood of) a [white] dove.
+- 186R:4b+186R:5: (the incense) rosemary.
+- 187L:9: [...].
+- 190R:1: [...].
+- 190R:8a: (day) 7.
+- 190R:8b: (day) 3.
+- 190R:8c: (day) 4.
+- 190R:margin: (day) 2.
+- 190R:10a: (day) 5.
+- 190R:10b: (day) 6.
+- 190L:1+190L:2: (a place called) the slave&#x27;s mosque.
+- 190L:6: (the first) with the Mother of the Quran.
+- 190L:7: [and A-lam] nashrah.
+- 190L:8: Inna [anzalnahu].
+- 191R:3+191R:4: (slaughter over it) a [white] dove.
+- 191R:6+191R:7: (a place called) the slave&#x27;s (pass).
+- 213R:10: [...].
+- 223R:2+223R:3+223R:4+223R:5+223R:6a: (the incense, which is) frankincense and [aloes-wood] and red [sandalwood] and [sandarac] and blue bdellium.
+- 223R:6b+223R:7: (and seven grains of) white pepper.
+- 223R:9: 7 (times).
+- 225L:2+225L:3a: O Khandash.
+- 225L:3b: (and O) Jil&#x27;awan.
+- 225L:4: (father of) the wonders.
+- 228R:2: (...) 3.
+- 228L:8: 7 (times, no more).
+- 228L:10: 7 (...).
+- 229R:7: (recite) [...].
+- 231R:8+231R:9+231R:10+231L:1+231L:2: (the incense) raw ambergris and [liquid storax] and frankincense and [benzoin] and pepper and blue [bdellium] and calamus and [Qamari] aloes-wood.
+- 232R:2+232R:3: (answer, O king) Jahmiya&#x27;il.
+- 232R:9: (O king) Khatantish.
+- 232L:5+232L:6a: (enter, O king) Khatantish.
+- 232L:6b+232L:7: (by the right of) Jahmiya&#x27;il.
+- 233R:5+233R:6: (come down, O king) Jahmiya&#x27;il.
+- 233R:9a: (O king) Khatantish.
+- 233R:9b+233R:10: (answer, O) Khatantish.
+- 234R:9: 7 (times).
+- 234L:4: (cense it) with frankincense.
+- 236L:7: 5 (times).
+- 237L:3+237L:4a: (the hill of the bride at) Sarus.
+- 237L:4b+237L:5: (slaughter over it) a black cat.
+- 237L:8: (slaughter over it) an owl.
+- 238R:1: (the bird at) Tadhqat (a place-name).
+- 238R:3: (slaughter over it) a hedgehog.
+- 238R:5+238R:6: (a place called) Tarumin.
+- 238R:8: (slaughter over it) a cow.
+- 238L:3: (called) Ishbi&#x27;an.
+- 238L:5+238L:6a: (slaughter over it) a white cock.
+- 238L:6b+238L:7: (yellow in) the beak.
+- 245L:3+245L:4+245L:5: (cense it with seed of) the castor plant and [spikenard] and sulphur.
+- 246R:3: (cense it) with storax.
+- 246R:4: (hang it up on the) 4th (night).
+- 246R:5: 7 (times).
+- 246L:2: (in the skin of) a fox.
+- 246L:4: 7 (times).
+- 246L:5+246L:6: (cense it) with sulphur and tar.
+- 246L:10: 7 (times).
+- 247R:5: 7 (times).
+- 247L:4: (fat of) the [snake].
+- 247L:5: (with seed of) the castor plant.
+- 248R:8: (sura) Ya-Sin.
+- 248R:9+248R:10: (sura) [al-Waqi&#x27;a].
+- 248L:1+248L:2a: (sura) al-Hashr.
+- 248L:2b+248L:3: (sura) al-Mulk.
+- 248L:4: Inna anzalnahu (al-Qadr).
+- 248L:5+248L:6: (sura) Idha zulzilat (al-Zalzala).
+- 248L:7: (sura) Quraysh.
+- 248L:8+248L:9+248L:10: (sura) Qul ya ayyuha l-kafirun.
+- 249R:1+249R:2a: (sura) Idha [ja&#x27;a nasru] llah.
+- 249R:2b+249R:3: (sura) [al-Ikhlas].
+- 249R:4: (sura) al-Falaq.
+- 249R:5: (sura) [al-Nas].</pre></details>
+<p class="ftext">Key: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/arabe1224/key.tsv">key.tsv</a></p>
+<!-- texts:end -->
+<!-- replay:start -->
+<figure class="sreplay" data-src="steps/arabe1224.json"></figure>
+<!-- replay:end -->
+<h2 id="sources"><span class="num">06</span> Sources</h2>
+<ul>
+<li>Bibliothèque nationale de France, Arabe 1224: <a href="https://gallica.bnf.fr/ark:/12148/btv1b110011247/f223.item">Gallica view 223</a> and views 149&ndash;249; notice in BnF Archives et manuscrits.</li>
+<li>Georges Vajda, typed notices of the Arabic manuscripts, <a href="https://gallica.bnf.fr/ark:/12148/btv1b8452660d/f740.item">Gallica view 740</a> (Arabe 1224).</li>
+<li>Signs in another Paris manuscript, BnF Arabe 2357, are a different cipher.</li>
+</ul>
+<p class="muted">The transcription, key, decode, reading and notes are in <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/arabe1224">targets/arabe1224/</a>. AI work, not checked by a person who reads Arabic.</p>
+<!-- cite:start -->
+<details class="cite" id="cite"><summary>Cite this page</summary>
+<p class="citetext">Daniel Bourdeau, “Hidden words in a western Arabic magic book, BnF Arabe 1224”, Cyphersolver, posted 23 December 2026, repository commit 36011cba7c, https://cyphersolver.com/arabe1224.html.</p>
+<p class="citebtns"><button type="button" data-copy="Daniel Bourdeau, “Hidden words in a western Arabic magic book, BnF Arabe 1224”, Cyphersolver, posted 23 December 2026, repository commit 36011cba7c, https://cyphersolver.com/arabe1224.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-arabe1224,
+  author = {Daniel Bourdeau},
+  title = {Hidden words in a western Arabic magic book, BnF Arabe 1224},
+  year = {2026},
+  howpublished = {Cyphersolver},
+  note = {posted 23 December 2026, repository commit 36011cba7c},
+  url = {https://cyphersolver.com/arabe1224.html}
+}">Copy BibTeX</button></p>
+</details>
+<!-- cite:end -->
+</main>
+<footer><div class="in">
+  <span>Daniel Bourdeau, December 2026 &middot; Text released under CC BY 4.0 &middot; Biblioth&egrave;que nationale de France, Arabe 1224 (Gallica btv1b110011247)</span>
+  <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="bongars1597.html" rel="prev">&larr; Bongars at Strasbourg 1597 1597</a><a href="brandenburg1600.html" rel="next">Joachim Friedrich, postscript 1598 or 1603 &rarr;</a><a href="https://github.com/dbourdeau/cyphersolver/issues/new?template=verification.yml&amp;title=Verification%3A+arabe1224&amp;page=https%3A%2F%2Fcyphersolver.com%2Farabe1224.html" rel="noopener">Contest or verify this reading &#8599;</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="support.html">Support &hearts;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
+</div></footer>
+<script src="cipher-reveal.js?v=2ca93935" defer></script>
+<script src="solve-replay.js?v=24d6371d" defer></script>
+<script src="zoom.js?v=24d6371d" defer></script>
+<script src="site.js?v=24d6371d"></script>
+</body>
+</html>

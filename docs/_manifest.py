@@ -5809,6 +5809,7 @@ PAGES = [
          blurb='Philip II discusses Ottoman negotiations, aid to Transylvania and the Emperor, and the conversion of Condé’s mother. An earlier letter reports the capture of Hulst and payments to the army.',
          quote='…que no se les puede dar, y assi sera de la prudencia de S.S. embiar al legado y a Juan Fr',
          author='George Lasry'),
+    dict(slug='arabe1224', footer_date='December 2026', label='Magic book, BnF Arabe 1224', year='17th century', y=1650.5, place='Unknown writer, western Arabic', st='partial', stt='read in part', title='Hidden words in a western Arabic magic book, BnF Arabe 1224', blurb='A pocket book of prayers and magic, probably of Morisco origin, writes its ingredients, victims, treasure places, names of suras and numbers in invented signs. No key stands in the volume. Signs that follow the word &ldquo;sura&rdquo; turned out to be suras in the order of the Quran, and gave most of the alphabet. 109 of 145 cipher words come out exactly; no person who reads Arabic has checked them.', quote='Pluck his hair, blacken his luck, crush his bones', rights='Biblioth&egrave;que nationale de France, Arabe 1224 (Gallica btv1b110011247)'),
     dict(slug='tranchedini1452', label='Nicodemo Tranchedini to Francesco&hellip;', year='1452', y=1452.0, place='BnF Italien 2242', st='partial', stt='read in part',
          title='Nicodemo Tranchedini to Francesco Sforza, 28 June 1452',
          blurb='The 28 June postscript discusses the bishops of Parma and Novara, the pope’s response, and the bishop’s reputation.',
@@ -6885,4 +6886,5 @@ IMAGES['egli1605'] = ('egli1605_f33v.jpg', 'F. 33v, the last lines, with three w
 IMAGES['figaro1893rmay'] = None
 IMAGES['evora1913'] = None
 IMAGES['sudan1914'] = ('sudan1914_groups.jpg', 'The top of telegram 672: the dictionary words Aglossa and fistularia and the five cipher groups', 'Durham University Library, Abbas Hilmi II papers, HIL/65/1122, frame 310, via Durham IIIF (CC BY-NC-ND 4.0)')
+IMAGES['arabe1224'] = ('arabe1224_lead.jpg', 'F. 215v: the incense list in signs between clear words', 'Bibliothèque nationale de France, Arabe 1224 f. 215v, via Gallica (btv1b110011247, view 223)')
 IMAGES['arabe3048'] = ('arabe3048_lead.jpg', 'F. 63r: the incense written as trees', 'Bibliothèque nationale de France, Arabe 3048 f. 63r, via Gallica (btv1b108844973, view 66)')
