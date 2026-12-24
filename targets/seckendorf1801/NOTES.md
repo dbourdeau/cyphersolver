@@ -23,7 +23,8 @@ On three pieces of Bü 707 (Normann, April and May 1801) the same test had passe
 ## Reading
 
 - `decryption.txt` is unedited: *man schlieszt da r aus auf die Friedlich en gesinnungen des Kaiserlich en Hof es*.
-- `avb` (*da*): the mouse pointer of the capture covers the end of this group. The copyist wrote `arb` with `avb` or `arl` as other readings. `arb` is *Abschrift*, `arl` *abweichen*; only `avb` gives a word, *da-r-aus*. This choice was made after the decoded text was seen.
+- `avb` (*da*): in the first capture the mouse pointer covered the end of this group. The copyist wrote `arb` with `avb` or `arl` as other readings. `arb` is *Abschrift*, `arl` *abweichen*; only `avb` gives a word, *da-r-aus*. This choice was made after the decoded text was seen.
+- A second capture of the same view, without the pointer, was looked at on 24 Dec 2026. The group ends in *b*, so `arl` is out, and no figure stands before `53`. The middle letter has the shape of the *v* in `vb` (*auf*) on the same line, not that of the *r* in `rm`. The look was not blind (the key and the text were known) and the capture is small, so *v* against *r* rests on shape and sense together. The frozen copy is left as it was.
 - `apz` is not in the table; the sentence is complete without it, so it is probably a null.
 - `avb` and `asu` come from the supplement of the table (Bild 22-25), which `normann1801` lists as untested. Here it gives a fitting word, once.
 
@@ -35,7 +36,7 @@ Checked on 24 Dec 2026: targets, catalogue, leads and pull requests of this repo
 
 ## Remaining gaps
 
-- First group of line 2 and the one after it: half covered by the pointer; a capture without it would settle them - blocker: not-attempted
+- First group of line 2, `avb` or `arb`: a larger image or a reader without the key would settle the middle letter - blocker: not-attempted
 - Cipher copied once - blocker: not-attempted
 - `apz` not in the table, probably a null - blocker: open-codes
 - Other ciphered reports of Bü 713 (from view 1 to about 165, many with a clear of the time) not copied - blocker: not-attempted
