@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "target": "kopp1920no554",
+  "title": "Viktor Kopp to Georgy Chicherin, SALAMBO dispatch 554, 23 November 1920",
+  "documents": [
+    {
+      "id": "11175",
+      "read": "read in part",
+      "shelfmark": "Central Military Archive of the Military Historical Bureau, Warsaw, Division II, I.301.8.660 part 1, PDF pp. 20-21",
+      "date": "23 November 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Viktor Kopp, Berlin → Georgy Chicherin, Moscow",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian in Latin transliteration",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "The intercept has clear service text only. No clear copy or earlier decipherment of this dispatch was found (PRIOR_ART.md)."
+      },
+      "length": {
+        "tokens": 974,
+        "distinct": 26,
+        "unit": "letters",
+        "measured": true,
+        "file": "ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=20",
+        "image_quality": "fair",
+        "notes": "195 groups. The 999-cell wire has 25 letters lost after group 112. Compared with independent AI readings by the author and with one blind AI reading here; no person has checked it."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Ragged single columnar transposition, width 21, on a 999-cell wire of Latin-script Russian.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 26,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "not applicable",
+    "word_division": "partial"
+  },
+  "conditions": {
+    "first_date": "2026-12-20",
+    "last_date": "2026-12-22",
+    "human_role": "Harumi-Matsuba directed the key recovery and reading with AI. Brice Dudout directed the folder and the second transcription with AI agents.",
+    "models": [
+      "Claude Opus 5",
+      "Claude Opus 5.5",
+      "GPT-6 Astra (via Codex CLI)",
+      "Claude Opus 5.6"
+    ],
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "Repository, GitHub, Cryptiana, two studies of the period and web search. Printed Soviet collections not searched. See PRIOR_ART.md."
+    },
+    "attack": "ciphertext-only",
+    "inputs": [
+      "images",
+      "transcription"
+    ],
+    "tools": [
+      "The annealer and language model of kopp1920no551, an exhaustive search for the place of the lost groups, and a fixed-order replay"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "what": "Harumi-Matsuba: first transcription by Claude, compared with independent Codex readings; 11 groups corrected.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "solver",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring",
+        "exhaustive search"
+      ],
+      "what": "Harumi-Matsuba: widths 15-36 annealed; only width 21 scored above zero. The five lost groups were placed after group 112 by exhaustive search.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "control",
+      "what": "Harumi-Matsuba: none of 1,000 shuffled orders of the 21 columns reached the recovered order (1003.06; best shuffled -426.46).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "reading",
+      "what": "Harumi-Matsuba: Russian word division, 113 changed letters listed one by one, and an English translation.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "transcription",
+      "what": "Dudout: one blind AI transcription of the whole wire. 940 letters are the same; five letters the reading had to change are on the sheet as overtyping.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-22",
+      "verdict": "not applicable",
+      "notes": "A columnar transposition permutes positions; the substitution-pairs test cannot score it. The order is tested by the shuffled orders reported in the source repository, not run again here."
+    },
+    "class": "read in part",
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Scored permutations of the cipher stream, with the lost groups placed under the length given by the indicator. No plaintext or crib entered the search.",
+    "key_file": [
+      "key.json"
+    ],
+    "contribution": [
+      "transcription",
+      "decipherment with ambiguous key",
+      "key recovered"
+    ],
+    "fraction_read": 0.46666667,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "evidence/reading.tsv: 65 words as received and 5 transmitted stops, of 150. The 78 restored and 2 unread words count as holes; the 17 separators are left out.",
+    "verification": [
+      "matched control"
+    ],
+    "credits": [
+      {
+        "who": "harumi-matsuba",
+        "role": "solution",
+        "note": "With AI. Recovered the 21-column order from the ciphertext alone and made the partial reading and translation (issue #2888, CC BY 4.0).",
+        "date": "2026-12-20",
+        "source": "https://github.com/Harumi-Matsuba/kopp1920no554-public"
+      },
+      {
+        "who": "harumi-matsuba",
+        "role": "transcription",
+        "note": "With AI. Transcribed the wire and compared it with independent readings.",
+        "date": "2026-12-20",
+        "source": "https://github.com/Harumi-Matsuba/kopp1920no554-public"
+      },
+      {
+        "who": "bourdeau",
+        "role": "identification",
+        "note": "Catalogued the Polish intercept.",
+        "date": "2026-12-16",
+        "source": "https://cyphersolver.com/solve/11175.html"
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogue 11175.",
+        "date": "2026-12-16",
+        "source": "https://cyphersolver.com/solve/11175.html"
+      },
+      {
+        "who": "ajbeling",
+        "role": "pointer",
+        "note": "The annealer and language model of kopp1920no551, and the ledger and replay form of kopp1920no627.",
+        "date": "2026-12-12",
+        "source": "targets/kopp1920no551/frozen/recovery"
+      },
+      {
+        "who": "dudout",
+        "role": "verification",
+        "note": "With Claude agents. Built this folder, made the blind second transcription and searched for a second copy.",
+        "date": "2026-12-22",
+        "source": "second_transcription/compare.py"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "113 restored letters, 25 of them in the lost groups",
+        "blocker": "needs-physical-access",
+        "detail": "Most are reception errors. A second reception or the outgoing copy could settle them; five are on the sheet as overtyping."
+      },
+      {
+        "item": "Two unread spans",
+        "blocker": "needs-physical-access",
+        "detail": "One letter before Верхней and six before неблагоприятно. The second leaves the direction of the last negation open."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "11175",
+        "transcription": [
+          "ciphertext.txt"
+        ],
+        "decryption": [
+          "decryption.txt"
+        ],
+        "reading": "reading-ru.md",
+        "translation": "translation.md",
+        "state": "read in part",
+        "language": "ru",
+        "summary": "Kopp reports that Piłsudski is on the defensive over Russian policy, that peace will weaken him, and that the Allied decision to settle the German payments only after the plebiscite sharpens the Silesian question.",
+        "cipher_words": 150,
+        "holes": 80,
+        "read_share": 0.46666667,
+        "note": "Every restored word is bracketed in reading-ru.md and every changed letter is listed in evidence/restorations.tsv."
+      }
+    ],
+    "provenance": "contributed"
+  }
+}
