@@ -1,0 +1,191 @@
+{
+ "schema_version": 1,
+ "target": "madrid1698",
+ "title": "Madrid to the Bavarian envoy in Vienna, 9 May 1698 (BayHStA Gesandtschaft Wien 115): letter already known in clear, homophonic key rebuilt from the decipherment of the time and tested on pages kept out",
+ "documents": [
+  {
+   "id": "letter",
+   "read": "read",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 115, images 13-17 left",
+   "date": "9 May 1698",
+   "year": 1698,
+   "country": "Spain",
+   "route": "Bavarian agent, Madrid -> Bavarian envoy, Vienna (both inferred)",
+   "places": {
+    "from": "Madrid",
+    "to": "Vienna"
+   },
+   "language": "French",
+   "pages": 8,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Letters written above the numbers at the time.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 2181,
+    "distinct": 60,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/letter.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images, 4,671 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Copied by a Claude agent; eight of 32 image parts copied again by a second agent without the key: 636 of 642 numbers alike. ? marks a doubtful number."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two-digit numbers for single letters, 24 to 86, in a regular plan: one alphabet in columns of four, the vowels twice, one alphabet in order; a few numbers without a letter.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2",
+   "separation": "dots"
+  },
+  "distinct_symbols": 60,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "notes": "distinct_symbols counts a single 4, a number cut short (40)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Letters written above the numbers on the letter itself.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout chose the archive and set the rules. No person has checked the copies or the reading against the images.",
+  "tools": [
+   "verification/tools/test_key.py",
+   "verification/tools/compare.py",
+   "verification/tools/final_key.py",
+   "verification/tools/check_reading.py"
+  ],
+  "models": [
+   "claude-opus-5-6",
+   "claude-sonnet"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "literature search",
+   "what": "Repository, issues, pull requests, all key files of the repository, two web searches, the lists of DECODE (records starting 1695-1700, Madrid, names; Bavaria in part) and Cryptiana: no edition, reading or key found. Documentos ineditos (Adalbert de Baviera and Maura, 2004), Gaedeke, Heigel and Legrelle not consulted.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "2,181 numbers and the letters above them copied from enlarged images; second agent on eight of 32 parts, 636 of 642 numbers alike.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Key from pages 1, 2, 3, 5 and 6, tested once on pages 4, 7 and 8: 750 of 753 numbers have the letter above them (0.996), best of 200 shuffled keys 0.248; bar 0.85 and 0.30 above.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "what": "Words divided and slips marked; the 460 enciphered words checked letter by letter against the key by program. Values of 37 and 72 corrected to k after the test.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Each value is the letter most often written above the number at the time.",
+  "first_break": false,
+  "key_evidence": "verification/key_tested.tsv on three pages kept out: 750 of 753 numbers (0.996), best of 200 shuffled keys 0.248. The copyist saw the letters above. The values also follow a regular alphabetical plan that the program was not told. Freeze local only.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "matched control",
+   "contemporary decipherment"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-24",
+    "note": "volume found and brought in; copies, key and test by Claude agents run by Brice Dudout"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1698",
+    "note": "letters above the numbers; the key was taken from them"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "35, 68, 78, 83 not seen; 63, 89, 90 seen once",
+    "blocker": "workable",
+    "detail": "other letters from Madrid in the same volume"
+   },
+   {
+    "item": "Documentos ineditos (2004)",
+    "blocker": "not-attempted",
+    "detail": "may print this letter"
+   },
+   {
+    "item": "writer and recipient by name",
+    "blocker": "workable",
+    "detail": "no signature or address on these images"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "letter",
+    "label": "Letter from Madrid with six notes, 9 May 1698: deciphered at the time",
+    "transcription": "transcription/letter.txt",
+    "decryption": "decryption/letter.txt",
+    "contemporary": "reading/letter.md",
+    "language": "fr",
+    "reading": "reading/letter.md",
+    "translation": "reading/letter_en.md",
+    "state": "read",
+    "summary": "A Bavarian agent on the Spanish succession, the plans to take the government of Flanders from the Elector, the 10,500 Bavarian infantry accepted by the King of Spain, and Harrach's secret dealings with the Queen. Deciphered at the time.",
+    "note": "The text is that of 1698, written above the numbers; word division and marks are ours."
+   }
+  ],
+  "key_file": "key.tsv"
+ }
+}
