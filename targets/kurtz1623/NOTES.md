@@ -163,3 +163,27 @@ searched for the word signs above on 11 Dec 2026 (Escalation, siblings).
   aigentlichen; 16231223a passages 26, 28, 22, 31): the sign strings are legible and match the reading's letter counts, but the
   x/y differences are not tied to a sign in the files, so none could be settled and none was regraded. The hook's
   "85 probable words (40 + 45)" is the contributor's count; the count in force is 50 (33 + 17).
+
+## A second copy of the letter of 18 March 1624 (2026-12-23, KubaFracek)
+
+Work by Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek); no person has checked the signs. Files in
+`verification_kubafracek/`. This letter is outside the two documents of this entry (see Remaining gaps, "Outside this target"); the counts, `fraction_read`
+and Jäger's files are not changed.
+
+- **What it is.** `o:kuse.l.hbg.16240318.b` (Kt. 109, Kv. 2, fol. 112r-113v, facs_6-8) is a second copy of Kurtz's letter to Ferdinand II of 18 March
+  1624, enciphered anew. It was not used in this folder before. `transcription_16240318b.txt` has all three passages (1,351 signs);
+  `transcription_16240318_p2-3.txt` has passages 2 and 3 of the first copy (fol. 115r, 275 signs), which Jäger noted but did not transcribe.
+- **No new text.** Jäger read passage 1 from the first copy and showed that the edition prints a decipherment of the time; passages 2 and 3 have
+  one between the lines of fol. 115r.
+- **Test of the key** (`compare.py`, `result.txt`). With `key_system1.tsv` as it stands, passage 1 of the two copies decodes to the same letters at 0.990 (Jäger's x)
+  and 0.989 (y). Where the key offers a choice of sign, the second copy uses another sign in 26% of the places (267 of 1,030), so it was enciphered anew and not copied sign
+  by sign. 100 keys with shuffled values give at most 0.813; that figure is high because three signs in four are the same in both copies.
+- **Points of `lesefassung_16240318.md` it settles** (`variants.tsv`): *gelaistet*, not *gelaist* (the second copy writes 4 2 4, so the 2 5 of the first is e t and not
+  the null 25); *imme* is a slip for *ihme*, *brichten* for *berichten*; *so dan* with o; *befunden* and *referirn* again with 2 7 as two signs. *gnal*
+  stands in both copies, so it is an abbreviation and not a slip.
+- **q.** 72 written as one sign is q in *qualificirten* (passage 2, both copies, under the decipherment of the time). `key_system1.tsv` has no q.
+- **How the signs were read.** The first transcription was made with the key and the decipherments known. A second reading of the second copy and of passages 2 and 3 was made
+  from the images by another agent of the same model without them. It gave 1,406 of 1,627 signs the same. Most differences are its naming of three
+  shapes (4 as Lq, Lq as 9, the i loop as the null loop); with those set equal, 94% agree. Every remaining difference was looked at on the image, and 22 signs of
+  the transcription were changed. No change of sign altered a word except the spellings *weiln* and *ergabige*.
+- **Open:** *einer* in passage 2 and *tractirn* in passage 1 of the second copy; 72 against 7 2, and 27 against 2 7, rest on the spacing.

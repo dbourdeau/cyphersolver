@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "sabugosa1910",
- "title": "Count of Sabugosa to Queen Amélie, four code telegrams of 1903, 1904 and 1910 (ANTT PT/TT/CAM/M14; catalogue 410): three read from decodes of the time, an alphabetical code partly rebuilt",
+ "title": "Count of Sabugosa to Queen Amélie, four code telegrams of 1903, 1904 and 1910 (ANTT PT/TT/CAM/M14; catalogue 410): read in part with a printed code book of 1890 and decodes of the time",
  "documents": [
   {
    "id": "m0010",
@@ -35,9 +35,9 @@
    "transcription": {
     "by": "llm from images",
     "source": "DigitArq image PT-TT-CAM-M14_m0010.jpg (by hand, Modelo 72)",
-    "corrections": 0,
+    "corrections": 1,
     "image_quality": "fair",
-    "notes": "One reading, checked group by group against the decode; the receiver's stroke through each group hides a digit in places (7416?, 21524?, 8175? marked). 16 groups + 5 address words + signature = 22 = the form's word count."
+    "notes": "One reading, checked group by group against the decode; the receiver's stroke through each group hides a digit in places (7716?, first read 7416, 21524?, 8175? marked). 16 groups + 5 address words + signature = 22 = the form's word count."
    }
   },
   {
@@ -72,14 +72,14 @@
    "transcription": {
     "by": "llm from images",
     "source": "DigitArq images PT-TT-CAM-M14_m0012.jpg and _m0013.jpg (by hand, Modelo 72)",
-    "corrections": 0,
+    "corrections": 3,
     "image_quality": "fair",
-    "notes": "One reading, checked group by group against the decode; doubtful digits under the receiver's strokes marked ?. 37 groups + 5 + 1 = 43 = the form's word count."
+    "notes": "Checked group by group against the decode; doubtful digits under the receiver's strokes marked ?. Three groups corrected on the images on 23 Dec 2026 (issue #3315). 37 groups + 5 + 1 = 43 = the form's word count."
    }
   },
   {
    "id": "m0014",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "ANTT, Documentos de D. Carlos, D. Amélia e D. Manuel II, mct. 14 (PT/TT/CAM/M14), image m0014 (back m0015)",
    "date": "13 May 1903 (stamp probable)",
    "year": 1903,
@@ -155,13 +155,13 @@
   "types": [
    "code"
   ],
-  "summary": "One-part (alphabetical) Portuguese telegraph code: five-digit groups 11501-23400 carry words from a to h, four-digit groups 0139-9019 words from i to v; names spelled in pieces (Soveral = So / ver / al).",
+  "summary": "Printed Portuguese code book of 1890 (Diccionario Cryptographico, 100 rows to a page) with the page numbers shifted by 122: five-digit groups 11501-23400 carry words from a to the first words in i (Ignoro, Imprensa), four-digit groups 0139-9019 words from Informar to v; names spelled in pieces (Soveral = So / ver / al).",
   "symbol_kind": "digits",
   "digit_groups": {
    "width": "4-5",
    "separation": "spaces"
   },
-  "distinct_symbols": 52,
+  "distinct_symbols": 89,
   "diacritics": {
    "used": false
   },
@@ -170,22 +170,22 @@
   },
   "nomenclator": {
    "present": true,
-   "entries": 52,
+   "entries": 87,
    "kinds": [
     "common words",
     "syllables",
     "names",
     "phrases"
    ],
-   "unread_groups": 5
+   "unread_groups": 2
   },
   "nulls": {
    "present": "unknown"
   },
   "key_order": "alphabetical",
   "word_division": "none",
-  "sibling_key": "King Carlos's 1903 code (targets/carlos1903) is a different, non-alphabetical code with groups up to 99999.",
-  "notes": "distinct_symbols and nomenclator.entries = the 52 groups with a value from the three decodes (code_values.tsv), not the size of the code. Order test (code.py): among the grade C values, 3 of 406 pairs in the 4-digit series and 0 of 136 in the 5-digit series are out of alphabetical order; 2000 shuffles give at least 117 and 32. The values of 1904 and 1910 fall into one order, and the 1903 telegram shares diz, de and e, so one code served 1903-1910. unread_groups = the five groups the 1910 decoder marked with a question mark."
+  "sibling_key": "The same printed book with other page rules in targets/hintze1903 and targets/evora1913. King Carlos's 1903 code (targets/carlos1903) is a different, non-alphabetical code with groups up to 99999.",
+  "notes": "distinct_symbols = the different groups in the four telegrams; entries = those with a word (book_values.tsv). One rule serves 1903 to 1910."
  },
  "conditions": {
   "prior_solution": {
@@ -198,9 +198,10 @@
    "images",
    "cleartext context"
   ],
-  "attack": "archive decipherment",
-  "human_role": "WAINUT chose the catalogue items and set the rules; AI language-model agents fetched the images, transcribed, paired the decodes with the telegrams, and ran the order test. No hand correction of readings recorded.",
+  "attack": "published key",
+  "human_role": "WAINUT chose the catalogue items and set the rules; AI language-model agents fetched the images, transcribed, paired the decodes with the telegrams, and ran the order test. No hand correction of readings recorded. joaocpst-code directed the work of issue #3315 with Antigravity (Gemini Neon).",
   "tools": [
+   "book.py (page rule of the printed code book)",
    "code.py (values from the aligned decodes, alphabetical-order test with shuffle control, values applied to m0014)"
   ],
   "models": [
@@ -208,7 +209,7 @@
   ],
   "sessions": 1,
   "first_date": "2026-10-27",
-  "last_date": "2026-10-27"
+  "last_date": "2026-12-23"
  },
  "solution": [
   {
@@ -268,17 +269,37 @@
    "kind": "literature search",
    "what": "One web search by the first pass: no printed decipherment of these telegrams. Not checked: biographies of Manuel II and studies of his 1910 marriage project.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "key from source",
+   "technique": ["key matching", "key-structure hypothesis"],
+   "what": "joaocpst-code (issue #3315): the code is the printed Diccionario Cryptographico (Lisbon, 1890) with the pages shifted by 122; found from 4441, the full stop.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "what": "joaocpst-code: m0014 read, 43 of 43 groups; table of the 37 groups of m0012-13, with three figures corrected.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "technique": ["key matching"],
+   "what": "Maintainers' review: every group of the four telegrams looked up on the pages of the book; 104 of 106 have a fitting word. The three corrected figures of m0012-13 seen on the images; tenciona is probably 7716, not 7416.",
+   "result": "worked"
   }
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-23", "verdict": "not applicable", "notes": "every group looked up in the printed code book"}, 
   "class": "read in part",
-  "key": "partial",
+  "key": "recovered",
   "method": "read from existing decipherment",
   "first_break": false,
-  "method_basis": "m0010, m0012-13 and m0016 are read from decodes of the time filed with them (m0008, m0005 + m0004, m0009); 52 code values were then tabulated by pairing groups with those decodes (an extension of the decipherments of the time, not cryptanalysis); m0014 (1903) has no decode and stays unread.",
+  "method_basis": "m0010, m0012-13 and m0016 are read from decodes of the time filed with them (m0008, m0005 + m0004, m0009); the printed code book of 1890, found by joaocpst-code with its page rule, confirms them. m0014 (1903) has no decode and was read with the book.",
   "contribution": [
    "transcription",
-   "key extended or corrected",
+   "key recovered",
    "sender or date identified",
    "catalogue correction"
   ],
@@ -295,30 +316,23 @@
     "records": "m0012",
     "method": "read from existing decipherment",
     "extent": "partial",
-    "basis": "The decoder left two groups blank and marked three words doubtful."
-   },
-   {
-    "label": "Sabugosa's alphabetical code, 52 values",
-    "records": "code_values.tsv",
-    "method": "key recovered based on adjacent plaintext",
-    "extent": "partial",
-    "basis": "Groups paired with the three decodes; alphabetical order confirmed by code.py against shuffles."
+    "basis": "35 of 37 groups; the book confirms the words the decoder marked doubtful, and two groups are garbled."
    },
    {
     "label": "m0014, Lisbon -> Paris, 13 May 1903",
     "records": "m0014",
-    "method": "not solved",
-    "extent": "none",
-    "basis": "No decode; 6 of 43 groups have a value from the other decodes."
+    "method": "read after matching with key from external sources",
+    "extent": "complete",
+    "basis": "43 of 43 groups in the printed code book."
    }
   ],
-  "fraction_read": 0.547,
+  "fraction_read": 0.981,
   "fraction_read_method": "measured",
-  "fraction_read_source": "code groups (documents[].length) given a word in a reading: m0010 16 and m0016 10 in full, m0012-13 32 of 37 (two blank, three doubtful); m0014's 43 open (6 of them take a value from the other decodes but do not read): 58 / 106 = 0.547.",
+  "fraction_read_source": "book.py --check: m0010 16 of 16, m0012-13 35 of 37, m0014 43 of 43, m0016 10 of 10 groups: 104 / 106 = 0.981.",
   "codes_open": {
-   "open": 5,
-   "total": 57,
-   "tokens_open": 5
+   "open": 2,
+   "total": 89,
+   "tokens_open": 2
   },
   "verification": [
    "contemporary decipherment",
@@ -326,6 +340,12 @@
   ],
   "provenance": "contributed",
   "credits": [
+   {
+    "who": "joaocpst-code",
+    "role": "solution",
+    "note": "the printed code book and its page rule; m0014 read, 43 of 43 groups; three figures of m0012-13 corrected (issue #3315)",
+    "date": "2026-12-23"
+   },
    {
     "who": "lccompany",
     "role": "solution",
@@ -353,19 +373,9 @@
   ],
   "gaps": [
    {
-    "item": "m0014, 43 groups (Lisbon -> Paris, 13 May 1903)",
-    "blocker": "no-key-material",
-    "detail": "no decode in M14; 6 groups have a value, the rest only alphabetical bounds; the codebook was not found"
-   },
-   {
-    "item": "m0012-13: 1738 and 3667 (no word), 0539 'va', 17004 'conde', 7114 'socegado' (decoder's doubts)",
-    "blocker": "open-codes",
-    "detail": "single occurrences; the alphabetical bounds (1738 between ir and me, 3667 just after para) do not fix a word"
-   },
-   {
-    "item": "13657, decoder's 'assumpto'",
-    "blocker": "open-codes",
-    "detail": "alphabetical place just after casar 13616 suggests a word in cas- (casamento?); not adopted"
+    "item": "m0012-13: 1738 and 3667",
+    "blocker": "illegible",
+    "detail": "garbled in sending: the receiver marked both and the book gives words without sense (Malaquias, Parallelogrammo)"
    }
   ],
   "texts": [
@@ -393,9 +403,9 @@
     "translation": "m0012_en.md",
     "language": "pt",
     "state": "read in part",
-    "read_share": 0.838,
-    "summary": "Queen Alexandra received Sabugosa with kind words; the King (George V) ended by saying he would see to getting him married; he has not seen the Princess; Soveral will handle the negotiation. The British marriage project for Manuel II in May 1910.",
-    "reading_review": {"grade": "B", "by": "Claude Opus 5.5 (PR review on merge)", "date": "2026-10-27", "note": "Coherent except one phrase of the King's words, where the decoder's own query marks are kept as holes."}
+    "read_share": 0.946,
+    "summary": "Queen Alexandra received Sabugosa with kind words; the King (George V) told him to go at ease, he would see to getting him married; he has not seen the Princess; Soveral will handle the negotiation. The British marriage project for Manuel II in May 1910.",
+    "reading_review": {"grade": "B", "by": "PR review of #3315 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Coherent telegraphic Portuguese. 35 of 37 groups stand with their word in the printed code book; two garbled groups are kept as holes."}
    },
    {
     "doc": "m0016",
@@ -416,12 +426,16 @@
     "label": "m0014, Lisbon -> Paris, 13 May 1903",
     "transcription": "m0014_transcription.txt",
     "decryption": "m0014_decryption.txt",
-    "state": "decoded, not read",
-    "summary": "Duplicate copy ('ampliation') of a 52-word code telegram signed Sabugoso, to Paris, the day after King Carlos's telegram of 12 May 1903 (targets/carlos1903).",
-    "note": "6 of 43 groups take a value from the other decodes (diz, de, e); not read."
+    "reading": "m0014_reading.md",
+    "translation": "m0014_en.md",
+    "language": "pt",
+    "state": "read",
+    "read_share": 1.0,
+    "summary": "The press says a demonstration of sympathy for the Queen is planned in Paris on 17 and 22 May. After Arroio's speech Sabugosa advises her to have any demonstration avoided that could be wrongly understood.",
+    "reading_review": {"grade": "A", "by": "PR review of #3315 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Coherent telegraphic Portuguese. All 43 groups checked in the printed code book; the small words in brackets are supplied."}
    }
   ],
-  "key_file": "code_values.tsv",
-  "notes": "Contributed by WAINUT (catalogue 410). The catalogue dates the unit 1910; it also holds telegrams of 1903 and 1904. The decodes were not noticed in the first pass; they were found while checking the contact sheets for this pull request, and a reviewing agent re-read the decode cards and the 1910 groups against the images once more (it corrected 'Tratar é de' to 'tratar ei de', i.e. tratarei); the pairing is checked by the alphabetical order only. M14 also holds a decode of 22 May 1910 (m0001, probably continued on m0002) whose telegram is not in the file, and the Queen's clear reply of 21 May (m0007); both are transcribed in related_clear.md."
+  "key_file": "book_values.tsv",
+  "notes": "Contributed by WAINUT (catalogue 410). The catalogue dates the unit 1910; it also holds telegrams of 1903 and 1904. The decodes were not noticed in the first pass; they were found while checking the contact sheets for this pull request, and a reviewing agent re-read the decode cards and the 1910 groups against the images once more (it corrected 'Tratar é de' to 'tratar ei de', i.e. tratarei); the printed code book later confirmed the pairing. M14 also holds a decode of 22 May 1910 (m0001, probably continued on m0002) whose telegram is not in the file, and the Queen's clear reply of 21 May (m0007); both are transcribed in related_clear.md."
  }
 }

@@ -6,6 +6,8 @@ A secret resolution, in Dutch, with 410 numbers. Nationaal Archief, The Hague, 1
 
 Hop, envoy extraordinary to the Elector of Brandenburg, is told to steer matters at that court, as well and as secretly as he can, so that the treaty on the Danish disputes is negotiated at Hamburg under the Elector's mediation. He is to report through the Griffier.
 
+The same key, unchanged, also reads a ciphered passage in a letter from Hop to Gaspar Fagel, Berlin, 10 September 1687 (20 of 21 words sure), for which we know no clear text: see "The letter to Fagel" below.
+
 ## System
 
 - Numbers 25 to 96 are letters, 24 letters with three numbers each. A number from 1 to 24 is an indicator and holds until the next one.
@@ -43,9 +45,27 @@ A second check was not planned. The clear has only "Cheurf. Dt. van Brandenb.", 
 
 They agree on every number that both have, but one. In *griffier* the draft has 57 (f), the register copy 51 (h). The numbers of the draft stop at *wat*; the last 37 numbers are only in the register copy. In the draft some groups are struck and written again; the final state is transcribed.
 
+## The letter to Fagel, 10 September 1687: same key
+
+NL-HaNA 3.01.18 inv. 272, scans 37-42: Hop to Gaspar Fagel, Berlin, 31 August / 10 September 1687, on his audience with the Elector of Brandenburg. Only scan 39 has cipher: 119 numbers in three passages. Files in `1687-09-10_fagel/`.
+
+The key above, unchanged, reads it. The Elector says that very many princes of the Empire are Catholic, some without religion, "hinting thereby at the dukes of Brunswick-Lüneburg", and others lukewarm, "such as the House of Saxony"; so he feels all the more bound to stand by the States. 20 of the 21 cipher words are sure, one probable.
+
+| mean log-probability per letter, 103 letters | |
+|---|---|
+| key of the resolution, unchanged | **-2.471** |
+| best of 1,000 shuffled alphabets | -3.250 |
+| best of 1,000 shuffled indicators | -3.046 |
+
+This test was blind: nothing had been decoded when the rule was written and hashed. Two agents copied the numbers independently: 119 of 119 the same.
+
+Indicator 9, not used in the resolution, occurs here on five letters. Of the three settings left free, only B turned 4 gives words (*de hee*-ren hertogen). It is kept in `1687-09-10_fagel/indicator_9.tsv`, not in `key.tsv`.
+
+**No clear text of the passage is known to us; that does not prove there is none.** Opened by eye, most of them at small size: all 240 scans of inv. 272 and all 123 scans of inv. 273 (January to April 1688); none found, and no other ciphered passage seen, so no further example of indicators 1, 2 or 9. A stray number inside a line could have been missed. Not searched: Hop's own papers, his letters to the States General. DECODE, public list, titles read for "1687" (15 records: Florence, Vienna, Brussels): none of Hop or of this archive. Two web searches gave nothing. Printed letters of Fagel or Hop from 1687 were not searched.
+
 ## What is inferred
 
-- 1, 2 and 9 do not occur. Three settings are left over (start B with turn 2 or 4, start A with turn 1); which belongs to which is not known.
+- 1, 2 and 9 do not occur in the resolution (9 occurs in the letter to Fagel, above). Three settings are left over (start B with turn 2 or 4, start A with turn 1); which belongs to which is not known.
 - 22 is known from few letters (ten numbers in all).
 - The places of 69, 80 and 81 follow by elimination, 80 and 81 also by the remainder on division by 6.
 
@@ -60,16 +80,16 @@ They agree on every number that both have, but one. In *griffier* the draft has 
 - This repository, its open pull requests and its issues: nothing on this resolution. `research/sweep_2026-11-11_dutch_oai/na_hits.jsonl` and `research/nationaal_archief/` have no line for inv. 4026 or 4592 of 1.01.02 (the lines with these numbers belong to 2.09.47).
 - N. J. den Tex, *Jacob Hop* (Amsterdam 1861), chapter 2, tells how Hamburg was chosen for the final treaty with Denmark. In the machine text we found neither this resolution nor a mention of its cipher.
 - DECODE, public list: "4592" and "4026" give only the records with those ID numbers, on other pieces; "Jacob Hop" gave nothing when `hop1692` was made. A search for "Brandenburg" showed no text: inconclusive.
-- The HCPortal AI register was searched at the PR review: no record of Hop.
+- The HCPortal AI register was searched at the review of #3393: no record of Hop.
 - **Not searched:** Cryptiana, printed resolutions of the States General.
 
 ## Remaining gaps
 
-- Indicators 1, 2 and 9 do not occur - blocker: no-key-material; another text in this key is needed (see the lead below).
+- Indicators 1 and 2 occur in neither text, and 9 is set from five letters only - blocker: no-key-material; another text in this key is needed (see the lead below).
 
 ## Leads
 
-- A lead: NL-HaNA 3.01.18 inv. 272-273, letters of Hop to Gaspar Fagel from Brunswick, Brandenburg and Hamburg, 1680s, partly in cipher (`na_hits.jsonl`, line 4074). We have not seen them. This key should be tried there.
+- NL-HaNA 3.01.18 inv. 272-273, letters of Hop to Gaspar Fagel (`na_hits.jsonl`, line 4074, a raw hit never made a lead): one ciphered passage read, see "The letter to Fagel" above. The rest of inv. 272 and all of inv. 273 were looked through at small size: no other ciphered passage seen.
 
 ## Images
 

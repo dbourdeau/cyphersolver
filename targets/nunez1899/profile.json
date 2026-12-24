@@ -152,7 +152,8 @@
    "kind": "verification",
    "what": "Review round 22 (PR #3041, AI agent review): the 185-entry table of 1899-1900 taken in as camacho1900/, 183 entries with a definite value, 16 of the 54 words of key.tsv in it; imprimen = hablan seen on 17333. The five transcriptions of issue #2942 and their replay copied from the contributor's commit 834a21c (MIT): 119 of 119 coded units, 26 of 26 occurrences of 1899 words, 117 of 120 coded units with a definite value. The table was made from the same alignments, so the replay tests consistency only. 17334: the open word is cassowary, probably Desde entonces (put to the contributor). Copiadores 1893: seven of about 65 words with a value. The 1900 telegrams are not counted in this profile.",
    "result": "partial"
-  }
+  },
+   {"date": "2026-12-23", "kind": "prediction", "technique": ["plaintext matching", "statistical test"], "what": "Cables of the London agency, 1910 (CDLIV.2a.1910.33): the 1899-1900 tables, frozen, agree with the period clear texts in 245 of 255 occurrences (best of 2,000 shuffled tables 0.157). A table of 993 words built from those cables, frozen, agrees with twelve further cables in 243 of 265 (best shuffled 0.090). Code in alphabetical order on both sides; D- words are dates. Three cables without clear text read or decoded in part. Data in zamacona1910/. Not counted in this profile.", "result": "worked"}
  ],
  "outcome": {
   "class": "read in part",
@@ -205,7 +206,10 @@
    "note": "four press copies of 1893 and 1895 (catalogue 10820, 10823-10825) and the match with the 1899 tables",
    "date": "2026-12-21",
    "source": "https://github.com/dbourdeau/cyphersolver/issues/2976"
-  }
+  },
+   {"who": "dudout", "role": "transcription", "note": "cables and typed texts of 1910 (CDLIV.2a.1910.33), with Claude agents (Opus 5.6)", "date": "2026-12-23"},
+   {"who": "dudout", "role": "solution", "note": "the 1910 code table (927 new words, from period clear texts), the order of the code, and the partial reading of 33.10, 33.229 and 33.230, with Claude agents (Opus 5.6)", "date": "2026-12-23"},
+   {"who": "contemporary", "role": "key or decipherment used", "note": "the typed clear texts and glosses of the 1910 cables", "date": "1910", "source": "CEHM-Carso, CDLIV.2a.1910.33"}
  ],
   "texts": [
    {

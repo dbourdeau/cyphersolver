@@ -1,0 +1,56 @@
+A. Bare runs of f. 23v and f. 23r
+f. 23: blind 130 signs, file 129 signs, same 127 (98.4% of file); same figures but another accent 1
+   replace  blind [23v10:35c]  file [23v.14:35m]
+   replace  blind [23v16:5 23v16:q]  file [23v.18:59]
+B. Glossed runs of ff. 26r-27r (measure/holdout_f26-27.tsv)
+ff. 26-27: blind 413 signs, file 363 signs, same 351 (96.7% of file); same figures but another accent 11
+   replace  blind [26r01:g]  file [26r1b:9]
+   replace  blind [26r05:66]  file [26r4a:66a]
+   delete   blind [26r10:83 26r10:Q 26r10:49m 26r10:77g]  file []
+   replace  blind [26r13:49]  file [26r10a:49m]
+   replace  blind [26r14:61]  file [26r10b:61a]
+   replace  blind [26r15:56g]  file [26r11a:56]
+   replace  blind [26r19:31]  file [26r13a:31g]
+   replace  blind [26r24:66]  file [26r16:66a]
+   replace  blind [26r24:84]  file [26r16:84a]
+   replace  blind [26r26:23 26r26:47 26r26:22]  file [26r18:23g 26r18:47g 26r18:22g]
+   delete   blind [26r27:49 26r28:77g 26v01:83]  file []
+   delete   blind [26v03:95a]  file []
+   delete   blind [26v04:23 26v04:q 26v04:21g 26v04:19 26v04:34g 26v04:x 26v04:23g 26v04:87 26v04:q 26v04:74g 26v04:Q 26v04:52 26v04:117]  file []
+   delete   blind [26v10:a]  file []
+   delete   blind [26v12:61 26v12:31 26v12:59m 26v12:76 26v12:44g 26v12: 26v12:20g]  file []
+   replace  blind [26v14:67]  file [26v8:67a]
+   delete   blind [26v15:57g]  file []
+   delete   blind [27r01:36m 27r01:32g 27r01:34g 27r01:44g 27r01:q 27r01:f 27r01:85 27r01:18 27r01:23g 27r01:18 27r01:28g 27r01:q 27r01:112 27r01:130 27r01:18 27r02:43 27r03:49 27r03:Q]  file []
+   delete   blind [27r04:40 27r05:58g]  file []
+C. key.tsv, as it stood before this work, on ff. 27v-28r (not used by the earlier work)
+signs with a value 98 of 112; runs with all signs in the key 8 of 21
+  fully covered runs: 0.958 on 68 letters; 1000 permuted keys: best 0.485, mean -0.125
+  all scored runs, missing sign = error: 0.582 on 347 letters; 1000 permuted keys: best 0.130, mean -0.018
+   27v01 de|s|ge|n|ti|l|s|<78a>  =  des gentils hommes
+   27v02 b|lu|et  =  bluet
+   27v03 <69g>  =  m le premier president
+   27v07 <27>|<56g>|et|a|la reine  =  au roy et a la reine
+   27v08 a|<79m>  =  a paris
+   27v09 <44>  =  premier president
+   27v10 sonaltesseroyale  =  son altesse royale
+   28r01 na|u|de  =  naude
+   28r02 b|lu|et  =  bluet
+   28r03 la|ma|r|qui|se|de|vi|l|la|r|s|et|m|et|<37m>|de|s|ha|me|au|ho  =  la marquise de villars et m et madame des hameaux
+   28r04 de|be|s|c|he|re|l|les  =  de bescherel
+   28r05 en|b|ri|e  =  en brie
+   28r06 <65g>  =  madame de chevreuse
+   28r07 <58g>  =  son altesse royale
+   28r08 e|l|le  =  elle
+   28r09 <23m>  =  m daiguillon
+   28r10 <33m>  =  euzenat
+   28r12 sonaltesseroyale  =  son altesse royale
+   28r14 re|n|d|re|me|s|re|s|<40>|c|t|s|a|sonaltesseroyale  =  rendre mes respects a son altesse royale
+   28r15 <69g>  =  m le premier president
+   28r16 ce|l|le|s|<118>|n|ou|ge|ra|de|voir|estre|pu|b|li|que|s|li|ha|po|u|voir|faire|i|m|p|ri|me|r  =  celles quon jugera devoir estre publiques pour les pouvoir faire imprimer
+   28r17 <37m>|la|p|ri|n|ce|s|se|pa|la|ti|ne  =  (no old gloss)
+D. Address leaf: 10 14 14 18 40 61 71 67 19 70 = a b b e f o u qu e t ?
+groups after the struck one: [10, 14, 14, 18, 40, 61, 71, 67, 19, 70, 4, 5]
+fits: True 10=a 14=b 18=e 19=e 40=f 61=o 67=qu 70=t 71=u
+the ten numbers in random order: 0 of 1000000 fit; exact 2 of 1814400
+ten-unit stretches of the letter text tried on every ten-number stretch: 0 of 5373 fit

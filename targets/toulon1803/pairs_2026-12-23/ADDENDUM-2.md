@@ -1,0 +1,3 @@
+# Addendum 2, 23/12/2026 à 19:23 CET, avant toute mesure sur le n° 39
+Durcissement : une valeur obtenue par la seule règle (b) est SÛRE uniquement si son code n'apparaît qu'une fois dans les pièces d'entraînement (lectures A ou B). Sinon elle reste PROBABLE. 461= (morceau de « voorstellen ») reste PROBABLE.
+Test : clé publiée + valeurs sûres gelées (valeurs_sures.json), alignement du n° 39 par align() avec la clé PUBLIÉE seule (les valeurs nouvelles n'aident pas à aligner). Pour chaque groupe à valeur nouvelle : juste si le mot attendu se trouve à 4 rangs au plus de la position alignée. n = groupes, k = justes. Témoins : 1000 permutations des valeurs nouvelles entre leurs codes. Seuils inchangés : n >= 10, k/n >= 0,80, p <= 0,01.

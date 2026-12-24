@@ -1,9 +1,9 @@
 # Hintze Ribeiro to Queen Amélie, two code telegrams of April and May 1903 (ANTT PT/TT/CAM/M15, catalogue 406)
 
-Status: contributed by WAINUT (27 Oct 2026). The May telegram is read from a decode made at the time and written on
-the form; the April telegram has no decode, and only one of its 29 groups has a value. Pairing the decode with the
-groups gives 24 values of a code whose order is alphabetical within page blocks, with the lower pages reversed. The
-site page and the ledger rows are left to the maintainer.
+Status: read. Both telegrams are read, 54 of 54 groups. The May telegram was read from a decode made at the time and
+written on the form (WAINUT, 27 Oct 2026). joaocpst-code found the printed code book and its page rule and read the April
+telegram (issue #3314, 23 Dec 2026).
+Key state: recovered (a printed book and a page rule).
 
 Catalogue 406. Contributed by WAINUT (https://github.com/WAINUTAI). The work was done with AI language-model agents;
 the transcriptions were made with a vision-capable language model from the DigitArq images. A reviewing agent checked
@@ -26,7 +26,7 @@ are applied here.
 
 | image | route and date | groups | decode of the time | state |
 |---|---|---|---|---|
-| m0001 (back m0002) | Lisbon -> Naples, "à bord du yacht Amelia", 23 Apr 1903, URGENZA, no. 7325, 75 words | 29 among clear words | none | not read |
+| m0001 (back m0002) | Lisbon -> Naples, "à bord du yacht Amelia", 23 Apr 1903, URGENZA, no. 7325, 75 words | 29 among clear words | none | read (code book) |
 | m0003 (back m0004) | Monte Estoril -> Paris (Hotel Bristol), 11 May 1903, Exprès, no. 12, 46 words | 25 among clear words | under the strips, continued on the back | read |
 
 **Word count** (`code.py`, part 1): with five figures to a word, the address counted and punctuation not, m0001 gives
@@ -38,50 +38,49 @@ group the count would be 76).
 
 **m0003, 11 May 1903** (`m0003_*`). The decode is written in four lines under the strips and continues on the back.
 Split at the clear words, the groups and the decode's units agree segment by segment (1, 3, 5, 4, 8, 1, 1, 2;
-`code.py`, part 2); 43322 stands both times where the decode says "Ministro dos Estrangeiros". Only the split of
-"Camara dos Pares / Arroio / divorciado" over three groups is ours.
+`code.py`, part 2); 43322 stands both times where the decode says "Ministro dos Estrangeiros". The code book later
+confirmed all 25 values and the split of the decode over the groups.
 
 > Hoje, na Camara dos Pares, Arroio, divorciado de todos, [veio] interpellar o Ministro dos Estrangeiros acerca da
-> viagem [de] V. M., fazendo referencia [á] ausencia [das] auctoridades [em] Livorno [?] e [á] falta [de] visita [do]
-> Presidente da Republica Franceza. O Ministro dos Estrangeiros [veio] contestar [?], [ser] falso boato, referindo os
+> viagem [de] V. M., fazendo referencia [á] ausencia [das] auctoridades [em] Livorno e [á] falta [de] visita [do]
+> Presidente da Republica Franceza. O Ministro dos Estrangeiros [veio] contestar, [ser] falso boato, referindo os
 > factos em termos convenientes. Hintze Ribeiro.
 
 "Today in the House of Peers Arroio, at odds with everyone, interpellated the Foreign Minister about Your Majesty's
-journey, pointing to the absence of the authorities at Livorno [?] and to the President of the French Republic not
+journey, pointing to the absence of the authorities at Livorno and to the President of the French Republic not
 having paid a visit. The Foreign Minister answered that it was a false rumour, setting out the facts in suitable
 terms." Arroio is presumably João Arroio, a peer who had broken with Hintze's party [our identification, not checked].
-"Livorno" is a hard reading of a smudged word; the last word on the face is "contestar" or "contestou". The marks
+"Livorno" is smudged and "contestar" could be "contestou" in the decoder's hand; the code book has Livorno (p. 227,
+row 98) and Contestar (p. 59, row 48). The marks
 ". S" around 26541 and the ink number "63276" at the right of line 3 are not explained.
 
-**m0001, 23 Apr 1903** (`m0001_transcription.txt`, `m0001_decryption.txt`). The clear words give the frame: "Agradeço
-muito a carta de Vossa Magestade. No [..] [..] das [..] em [..] parece-me [..] ... mas Vossa Magestade [..] ... e
-muito dedicadamente beijo a sua mão. Hintze Ribeiro." ("I thank Your Majesty very much for your letter ... most
-devotedly I kiss your hand.") **One group is read** from the decoded telegram: 41285 = Vossa Magestade. The first
-pass counted four; the other three (57136 seu, 53803 regresso, 67394 Lisboa, "no seu regresso a Lisboa") are guesses
-from position and the code's order, and are not used in a reading. Its guess "França" for 49638 is dropped: it rested
-on 49641 = franceza, which the page model puts in doubt.
+**m0001, 23 Apr 1903** (`m0001_*`):
 
-## 4. The code (`code_values.tsv`, `python code.py`, output in `code_output.txt`)
+> Agradeço muito a carta de Vossa Magestade. No actual estado das causa[s] em Hespanha parece-me preferivel [Suas] Altezas, no seu regresso a Lisboa, não tocarem em porto hespanhol. Mas Vossa Magestade decidirá com El-rei o que melhor fôr. Vou tratar sem demora das recommendações que Vossa Magestade me faz, e muito dedicadamente beijo a sua mão. Hintze Ribeiro.
 
-- **24 values** from the decode, plus 3 guesses for m0001 marked as such. Groups under 10000 are sent with four
-  figures; all 54 groups lie between 1347 and 67398, so the book probably has fewer than about 70,000 entries.
-- **Order: alphabetical within page blocks (a hypothesis).** The raw rank correlation of group number with the alphabetical order of
-  the value is 0.57. Read each group as page (n // 100) and line (n % 100), and reflect the pages below a split
-  (best at 375) while keeping the lines in order: then 21 of the 24 values fall in alphabetical order (rho 0.957).
-  Shuffling the 24 words and giving chance the same choice of split reaches a median of 0.275 and a maximum of 0.746
-  in 2000 runs, so the model is not a fit to noise (P < 1/2000). The lower, reversed half holds a-h, the upper half
-  i-v; Livorno sits in a high block (67398), perhaps for names. The model was found after the fact on these 24 values,
-  with a fitted split, so it stays a hypothesis; more decoded traffic in this code would test it.
-- **What the model says about the decode.** It supports the doubtful words: divorciado falls among the d-words,
-  contestar among the c-words, Arroio among the a-words (so the encoder used the common noun *arroio* for the name).
-  3707 ("da Rep.") and 49641 ("franceza") are out of order; the model would rather make 3707 = franceza and 49641 a word
-  between ministro and presidente (an unwritten "o" before "Ministro"?). Not adopted; the decode's split is kept.
-- **m0001 under the model** (`code.py`, part 4): every open group but one (35512, below acerca) is bracketed between two decoded values. "No 34648
-  7684 das 22922 em 67033" would be an a-word, an e/f-word, a c-word and a name (for instance "No actual estado das
-  coisas em [place]" [guess]). The brackets are too wide to read the telegram.
-- **Not the code of the sibling folders.** No group is shared with King Carlos's code (`targets/carlos1903`),
-  Sabugosa's (`targets/sabugosa1910`, which is alphabetical but runs differently), Manuel II's of 1910
-  (`targets/manuel1910`) or Venceslau de Lima's two-part code of 1909 (`targets/lima1909`).
+"I thank Your Majesty very much for your letter. In the present state of affairs in Spain it seems to me preferable that [Their] Highnesses, on their return to Lisbon, should not call at a Spanish port. But Your Majesty will decide with the King what is best. I shall attend without delay to the recommendations Your Majesty makes to me, and most devotedly I kiss your hand."
+
+"Suas" is supplied. The code has "causa" where the sense wants "cousas". Endings are added with a syllable or a letter:
+Tocar + em = tocarem, Decidir + a = decidirá, Alteza + s, Recommendação + s. The Highnesses are not named.
+
+## 4. The code (`book_values.tsv`, `python book.py`)
+
+The code is a printed book: *Diccionario Cryptographico especialmente coordenado para a correspondencia official* (Lisbon,
+1890), [on Google Books](https://books.google.com/books?id=zNuWr_gIfCoC), 100 numbered rows on a page, words on pp. 1-214
+and places on pp. 217-238. joaocpst-code found it and the rule for the pages (issue #3314).
+
+- **Rule.** Label = group without its last two figures; row = the last two figures. The labels go up by 3. Labels 1 to 355
+  count the pages 119 to 1 backwards; labels 358 to 706 count the pages 120 to the end forwards. Pages 215-216 are skipped.
+- **Check against the decode of the time.** The 24 values that WAINUT took from the decode of m0003 were looked up in the
+  book. The words agree. Three groups had been divided wrongly: 50554 is Presidente da republica, 3707 is Francez and 49641 is
+  the full stop. Brice Dudout had proposed exactly this on 14 Nov 2026.
+- **m0001.** All 27 different groups were looked up; every entry agrees with the table of joaocpst-code. The three early
+  guesses (seu, regresso, Lisboa) were right.
+- **The first model.** WAINUT's page model of October (pages below about 375 in reverse, lines kept in order; `code.py`,
+  `code_output.txt`, `code_values.tsv`) had the right shape: the turn is at label 355. Those files are kept as the record of
+  the work before the book was found; `book_values.tsv` replaces their values.
+- **Other folders.** Sabugosa (`targets/sabugosa1910`) and the civil governors of 1913 (`targets/evora1913`) used the same
+  book with other page rules. The book has not been tried on `targets/carlos1903` and `targets/lima1909`.
 
 ## 5. Prior work
 
@@ -104,42 +103,39 @@ on 49641 = franceza, which the page model puts in doubt.
 
 Brice Dudout (PR #572, `VERIFY_dudout_20261114.md`, `verify_dudout_20261114.py`) re-read all 54 groups of m0001 and
 m0003 and the decode of the time on the four DigitArq images: no difference from the transcriptions; *divorciado* and
-*contestar* legible, *Livorno* still doubtful. His script re-derives the telegraph word counts (75 and 46), applies
+*contestar* legible, *Livorno* still doubtful. The script re-derives the telegraph word counts (75 and 46), applies
 `code_values.tsv` to m0003 (25 of 25 groups as published) and refits the page model: rho 0.957, 21 of 24 in order, 500
 shuffles at most 0.697. Re-run here: same figures. The images were not fetched again here.
 
-His proposal for the two groups out of order, recorded and not adopted: 50554 = *Presidente da Republica* as one
-phrase, 3707 = *franceza*, and 49641 = the full stop the decoder wrote after *franceza* (a word such as *ponto*, which
-falls between *ministro* and *presidente*). It takes the decode unit for unit, needs no unwritten word, and puts 23 of
-24 values in order (rho 0.969; 23 of 23 without Livorno). It replaces the "unwritten o" idea of section 4 as the
-better guess; the values of `code_values.tsv` are unchanged, since nothing but the page model speaks for it. He also
-notes that the three highest groups (67033, 67394 in m0001 after *em* and *a*, and 67398 Livorno) look like a block of
-place names at the end of the book, which supports 67394 = Lisboa as a guess.
+The proposal of PR #572 for the two groups out of order was 50554 = *Presidente da Republica* as one phrase, 3707 = *franceza*, and
+49641 = the full stop the decoder wrote after *franceza*. The code book confirmed all three on 23 Dec 2026. PR #572 also noted that
+the three highest groups (67033, 67394, 67398) look like a block of place names at the end of the book. That is right too:
+Hespanha, Lisboa and Livorno, pp. 226-227. The script compares `m0003_decryption.txt` with `code_values.tsv` as they stood on
+14 Nov 2026; after the correction of the three groups it reports them as different.
 
-Read share of m0003. All 25 groups have a word in the decode of the time, but two of the 46 words of the telegram are
-doubtful readings of the ink (Livorno, contestar). Counting sure words only, 44 of 46 = 0.957; `read_share` now carries
-that in place of 1.0. It stays read. (`v10_relabel.measure` gives 0.793 on `m0003_reading.md` because it also counts
-the ten articles and prepositions supplied in brackets for the English reader as holes; they are not in the telegram,
-so they are neither read nor unread.)
+Read share: m0003 25 of 25 groups, m0001 29 of 29 (28 of 29 if "causa" for "cousas" is counted as a slip).
 
 ## Remaining gaps
 
-- m0001, 28 of 29 groups (Lisbon -> Naples, 23 Apr 1903) - blocker: no-key-material; no decode in M15, only 41285 recurs in m0003, the page model brackets the others but does not fix them, and the codebook was not found
-- m0003, the split of 24724 29878 11876 and the doubtful words 67398 Livorno and 18148 contestar - blocker: illegible; smudged ink, and the Diário da Câmara dos Pares would decide
+- none
 
 ## Escalation
 
 - [x] siblings: all four images of M15 examined; the only decode is on m0003-m0004
 - [x] clear-pages: m0001's clear words frame its groups; no decode on its back
-- [x] known-keys: the codes of carlos1903, sabugosa1910, manuel1910 and lima1909 compared; no group shared
-- [x] print: one web search; no edition of these telegrams found; the Diário da Câmara dos Pares not consulted
-- [x] key-rebuild: 24 values; page model of the order found and tested against shuffles; m0001 bracketed
-- [x] retry: every m0001 group re-bracketed under the page model (code.py, part 4); none is fixed. More decoded
-  telegrams of Hintze Ribeiro in this code, or the codebook, would read m0001
+- [x] known-keys: the printed code book of 1890 reads both telegrams
+- [x] print: no edition of these telegrams found (one web search); the Diário da Câmara dos Pares not consulted
+- [x] key-rebuild: 24 values and a page model in October; the book and the exact rule in December
+- [x] retry: m0001 read with the book, 29 of 29 groups
 
 ## Files
 
-- `m0001_transcription.txt`, `m0001_decryption.txt` (one value, brackets and guesses)
+- `m0001_transcription.txt`, `m0001_decryption.txt`, `m0001_reading.md`, `m0001_en.md`
 - `m0003_transcription.txt`, `m0003_contemporary.txt` (the decode of the time), `m0003_decryption.txt`,
   `m0003_reading.md`, `m0003_en.md`
-- `code_values.tsv`: 24 values from the decode and 3 guesses; `code.py`, `code_output.txt`
+- `book_values.tsv`: the 50 different groups with page, row and entry of the book; `book.py`: the rule and the count
+- `code_values.tsv`, `code.py`, `code_output.txt`, `verify_dudout_20261114.py`: the work before the book was found
+
+## Provenance and licence
+The key, the reading of m0001 and its translation come from joaocpst-code, issue #3314, CC BY 4.0, made with Antigravity
+(Gemini Neon); the English was lightly edited here.

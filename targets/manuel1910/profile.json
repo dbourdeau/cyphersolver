@@ -134,14 +134,14 @@
    "kinds": [
     "common words"
    ],
-   "unread_groups": 93
+   "unread_groups": 54
   },
   "nulls": {
    "present": "unknown"
   },
-  "key_order": "unknown",
+  "key_order": "alphabetical",
   "word_division": "none",
-  "sibling_key": "Sabugosa's alphabetical code (targets/sabugosa1910): tested, no group matches, also with the struck third digit dropped.",
+  "sibling_key": "Sabugosa's alphabetical code (targets/sabugosa1910): tested, no group matches, also with the struck third digit dropped. The same code is used in telegrams of the King and Soveral of March to May 1910 (PT/TT/CAM/M05, M07, M08).",
   "notes": "distinct_symbols = distinct items over the three telegrams (groups.py). The two long telegrams share 37708, 39644, 93608 and 97183, and open with a parallel run after the same clear words 'Tudo bem tempo lindo': 37708 ... 97183 39644 05/06. The receiver at Pena struck each group through its third digit (m0021-22) or dashed it (m0015); the meaning is unknown."
  },
  "conditions": {
@@ -165,7 +165,7 @@
   ],
   "sessions": 1,
   "first_date": "2026-10-27",
-  "last_date": "2026-10-27"
+  "last_date": "2026-12-23"
  },
  "solution": [
   {
@@ -203,13 +203,27 @@
    "kind": "literature search",
    "what": "Looked through the clear letters of M13 for a decode: none for these telegrams.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "sibling key",
+   "technique": ["plaintext matching", "key matching"],
+   "what": "joaocpst-code (issue #3316): telegrams of March to May 1910 in the same code (PT/TT/CAM/M05, M07, M08) have the words written above the groups; 358 values, of which 29 of the 83 five-figure groups here take one.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "technique": ["key matching"],
+   "what": "Maintainers' review: 17 of the 22 values used here seen on images of M05 and M07. 109 of 113 neighbouring pairs on one page of the table share the first letter, against at most 16 in 300 shuffles. 29773 corrected to 27773.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "not read",
   "key": "partial",
   "method": "not solved",
-  "method_basis": "No decode of these telegrams and no codebook; the groups are transcribed and the repeats listed. Nine values seen on glossed telegrams of May 1910 in the same code (PT/TT/CAM/M05).",
+  "method_basis": "No decode of these telegrams and no codebook; the groups are transcribed and the repeats listed. 29 of 83 five-figure groups have a value from glossed telegrams of 1910 in the same code (PT/TT/CAM/M05, M07, M08), too few for a reading.",
   "contribution": [
    "transcription",
    "sender or date identified",
@@ -217,7 +231,7 @@
   ],
   "fraction_read": 0.0,
   "fraction_read_method": "measured",
-  "fraction_read_source": "documents[].length: no word of the 93 items is counted as read; nine groups have a value from PT/TT/CAM/M05.",
+  "fraction_read_source": "documents[].length: no word of the 93 items is counted as read; 29 of the 83 five-figure groups have a value (apply_values.py).",
   "verification": [
    "none"
   ],
@@ -240,13 +254,19 @@
     "role": "identification",
     "note": "dates and route: Bussaco -> Pena, 2 and 8 Aug 1910 (the catalogue gives 1908-1910)",
     "date": "2026-10-27"
+   },
+   {
+    "who": "joaocpst-code",
+    "role": "key or decipherment used",
+    "note": "358 code values from glossed telegrams of 1910 in PT/TT/CAM/M05, M07 and M08 (issue #3316)",
+    "date": "2026-12-23"
    }
   ],
   "gaps": [
    {
-    "item": "all 93 items of the three telegrams",
+    "item": "the text of the three telegrams",
     "blocker": "workable",
-    "detail": "no decode in M13 and no codebook found; glossed telegrams of May 1910 in the same code (PT/TT/CAM/M05, issue #3316) give nine checked values; more are to be collected"
+    "detail": "no decode in M13 and no codebook found; glossed telegrams of 1910 in the same code (issue #3316) give 29 of 83 five-figure groups; more are to be collected"
    }
   ],
   "notes": "Contributed by WAINUT (catalogue 408). The catalogue's 'some in cipher' concerns only the three telegrams; the letters of M13 are in clear."

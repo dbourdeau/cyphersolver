@@ -1,0 +1,12 @@
+kind	index	key_letter	value	formula	source	confidence
+alphabet	0	-	abcdefghiklmnopqrstuvxyz	24-letter 16th-c. French/Latin alphabet (i/j merged, w omitted; u and v separate, v never used)	ciphertext-only recovery	fixed
+keyword	0	D	4	0-based index 3; cycle position 0 (reset at start of each passage)	ciphertext-only recovery	fixed
+keyword	1	O	14	0-based index 13; cycle position 1	ciphertext-only recovery	fixed
+keyword	2	M	12	0-based index 11; cycle position 2	ciphertext-only recovery	fixed
+keyword	3	I	9	0-based index 8; cycle position 3	ciphertext-only recovery	fixed
+keyword	4	N	13	0-based index 12; cycle position 4	ciphertext-only recovery	fixed
+keyword	5	U	20	0-based index 19; cycle position 5	ciphertext-only recovery	fixed
+keyword	6	S	18	0-based index 17; cycle position 6	ciphertext-only recovery	fixed
+rule	bare	-	n	P = (K[i mod 7] + (n - 1)) mod 24  (forward count from key letter; 1 = key letter itself)	ciphertext-only recovery	fixed
+rule	macron	-	n_	P = (K[i mod 7] - (n - 1)) mod 24  (backward count from key letter; free homophonic sign choice)	ciphertext-only recovery	fixed
+separator	|	-	cycle_end	visual mark after a complete 7-letter DOMINUS cycle (omitted occasionally on pp. 2)	manuscript	fixed

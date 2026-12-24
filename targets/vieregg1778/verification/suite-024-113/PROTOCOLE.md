@@ -1,0 +1,7 @@
+# Protocole 2 : vieregg1778, vues 24 et 113 en pleine taille (Gesandtschaft Wien 713)
+Ecrit le 23/12/2026 23:10:55 CET, avant ouverture des vues en pleine taille par cet agent. Aucun score connu. Deja su, par le dossier publie : vues 24 et 113 vues en 900 pixels par un agent precedent ; une partie de 24 redit la vue 123 ; ces vues etaient tenues a l'ecart de la cle.
+Cle testee : cle-publiee.tsv, grade A seul (57 valeurs), sans retouche. Les grades B et C sont donnes a cote, sans critere.
+Copies : deux agents aveugles (opus), sans cle, sans but, sans l'autre copie. Nombre compte seulement s'il est lu pareil dans les deux. Tout passage dont la suite de nombres figure deja en vue 123 est exclu.
+Test 1 (si gloses ou clair d'epoque) : valeurs A egales a la glose. Reussite : 25 places, 0,80, et 0,30 au-dessus du meilleur de 5000 cles redistribuees.
+Test 2 (sinon), regle 4b du premier protocole, inchangee : un juge aveugle recoit chaque passage rempli par la vraie cle A et par 4 cles redistribuees, ordre tire au hasard (graine 20261223). Un passage = une suite chiffree d'une phrase portant au moins 2 valeurs A. Reussite : au moins 8 passages, et au moins 7 choix justes sur 8 (0,875 si plus de 8). Moins de 8 passages : non mesurable.
+Une seule execution. Echec ou non mesurable : la cle reste « proposed, not validated ». Reussite : « validated on kept-out pages » pour le grade A seulement ; « lu » demande toujours 95 % de mots surs et un second lecteur aveugle.

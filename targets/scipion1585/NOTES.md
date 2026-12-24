@@ -150,3 +150,43 @@ Lasry sent his report on this item as a PDF, extracted with `research/reading_au
 - [x] print: DECODE list searched (no record, 24 Oct 2026); Rosson's README (3 Oct 2026) reports no printed edition of these letters and says the printed BnF catalogue lists the fr. 4702 decipherments as letters of "un agent du duc de Nevers" without linking them (not checked here)
 - [n/a] key-rebuild: the key reconstruction is George Lasry's and Paolo Rosson's, not this project's work
 - [x] retry: his full Readable text (24 Oct 2026) read and measured; holes left as he marks them; not re-run against Rosson's tables
+
+## 23 Dec 2026: blind transcription of fr. 4696 ff. 5r, 62r-v and a key file rebuilt from Lasry's runs (KubaFracek)
+
+Done with Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek). Files in
+`verification_kubafracek/`; nothing earlier in this folder was changed.
+
+- **Blind transcription.** `blind_transcription_fr4696.txt`: every cipher sign of ff. 5r, 62r and 62v (Gallica
+  `btv1b9059540q` views f11, f127, f128; folio numbers 5 and 62 checked on the images), 952 tokens, transcribed by shape
+  from the images before any file of this folder was opened (SHA-256 `020b816d7035e616ffaacee34f385e55d2983bee3e5ebb36393a44040451d230`,
+  recorded at that point). Token names in `sign_list.tsv`. Only the order of the steps rests on our own record. On f. 5r
+  the period interlinear decipherment is on the page and was in view while transcribing; the token names were chosen by
+  shape, not from it.
+- **Key rebuilt from Lasry's runs.** `lasry_runs_alignment.tsv` sets his bold runs on ff. 62r-v (326 tokens) against our
+  transcription; `key_tools.py build` gives `key_from_lasry_runs.tsv` (43 signs; 3 signs have one dissenting vote: E,
+  k, x, from his "e a casa", "leivide", "furieri"). Six nomenclature groups are copied from his key image.
+  `key_tools.py decipher` writes `decipherment_fr4696.txt` (912 of 952 tokens valued). Run twice, same output.
+- **Held-out tests.** f. 5r was left out of the key. Against the period interlinear on f. 5r (read by us from the image,
+  `gloss_alignment_5r.tsv`): 532 of 537 valued signs agree (99.1%); 10,000 matched shuffled keys (same signs, values
+  permuted, seed 1585): median 31, best 151, none reaches 532. Key from the 62r runs alone on the 62v runs: 170/172; from
+  62v alone on 62r: 134/134. The 5 misses on f. 5r: the sharp sign `#` four times (gloss f, Lasry's c) and one `t` read
+  c in "col" (51 other `t` are e).
+- **Values beyond his runs**, each supported at every occurrence (`new_values.tsv`): `#` = f (5 occurrences; corrects
+  his "car?" on 62r to "far"), the dotted lozenge `N` = o (8), `c` = et (5); from the f. 5r gloss only: `j` = a (3),
+  `J` = h (2), `G` = b, the sign `W` = Ginevra, and the groups 73 barred = altro, 44 barred = Re di Francia, 28 barred =
+  Mons.re (one each; the last conflicts with his 28 barred = che and is left open in the key file).
+- **Readings that change his text**: 62r "dovranno far" (his "car?"), "guardar di pigliar gente" (his "guardar di ?");
+  62v "le guide et compagnia pratica" (his "leivide ? compagnia pratica"), "si offerisce", "forieri" (the sign is o),
+  "che tiene la casa con Re di Spagna" (his "e a casa con ?"); 5r "prima ch'io mi doglia" (gloss and cipher; his
+  "risolua"), "et quando non s'accetti" (his "o quando"). Reading and English translation with holes:
+  `reading_fr4696.md`, `translation_fr4696.md`.
+- **Not done.** fr. 4698 ff. 30r-31r and 104r (about 2,100 of the 3,078 groups, mostly marked two-digit code groups)
+  were not transcribed: the numeric marks need more care than this session had. Images are on Gallica `btv1b9058291p`
+  (views f32-f34 for ff. 29v-31r, f106 for f. 104r). The ark `btv1b530546654` is fr. 4702 (the clerk's decipherments,
+  per Rosson), not fr. 4698. Rosson's fr. 4696 glosses (`fr4696/` in his folder) were not compared with our holes.
+  `fraction_read` is not changed.
+- **How the f. 5r alignment was made.** By hand, after the key was built, so it is a held-out test of the key but not a blind reading
+  of the gloss. In line 10 the gloss word *avvertimento* is entered without its first e, because our transcription has no sign for it;
+  whether the clerk or our transcription left it out was not settled. It is one letter and is not counted.
+- **Neighbouring work.** Brice Dudout's pull request 3387 (fr. 4698 no. 92, filed under `fr4696num`) concerns the
+  numeric cipher of fr. 4696 ff. 54r-55r and Nevers key no. 19, not this graphic cipher; nothing from it is used here.

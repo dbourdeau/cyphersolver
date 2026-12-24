@@ -1,8 +1,9 @@
 # King Manuel II to Queen Amélie, three code telegrams from Bussaco, August 1910 (ANTT PT/TT/CAM/M13, catalogue 408)
 
-Status: contributed by WAINUT (27 Oct 2026). The three telegrams are transcribed and dated; they are not read. No
-decode was found in the unit and the code is not Sabugosa's. The site page and the ledger rows are left to the
-maintainer.
+Status: attempted, open. The three telegrams are transcribed and dated; they are not read (WAINUT, 27 Oct 2026). joaocpst-code
+found telegrams of 1910 in the same code with the words written above the groups and made a table of 358 values (issue
+#3316, 23 Dec 2026). 29 of the 83 five-figure groups (34.9%) have a value.
+Key state: partial.
 
 Catalogue 408. Contributed by WAINUT (https://github.com/WAINUTAI). The work was done with AI language-model agents;
 the transcriptions were made with a vision-capable language model from the DigitArq images. One telegram (m0021) was
@@ -51,8 +52,25 @@ writing 9 above the 4; 97183 is also in m0015.
 - m0019 consists of the three groups of m0022 that are underlined in brown (57710 29134 70790). It is probably a
   service repetition of doubtful groups [our inference].
 - Short items 05 and 06 stand between groups, as "03" does in King Carlos's 1903 telegrams.
-- Sabugosa's alphabetical code (`targets/sabugosa1910`, 52 values) does not fit: no group matches, as written or with
-  the struck third digit dropped, and 7 of 79 groups would then fall beyond its last known value (veio 9019).
+- Sabugosa's alphabetical code (`targets/sabugosa1910`) does not fit: none of the 83 five-figure groups matches one of its 87
+  known groups, as written or with the struck third digit dropped, and 67 of the 83 are above 23400, its highest known group.
+  (Counted again on 23 Dec 2026. The first count named "veio 9019" as the last value; veio is 8975, and 9019 is Vista.)
+
+## 3a. Values from other telegrams (`code_values.tsv`, `python apply_values.py`)
+
+- **Source.** Telegrams between the King and Soveral, London and Biarritz, March to May 1910, in PT/TT/CAM/M05, M07 and M08, have the
+  words written above the groups. The table of joaocpst-code gives 358 values with the image of each.
+- **Result.** 29 of 83 five-figure groups (22 different ones) have a value, and 06 is the full stop. The values are in
+  `m0015_decryption.txt` and `m0021_decryption.txt`; m0019 has none. This is not a reading.
+- **Check on the images.** The maintainers' AI agent opened fourteen images of M05 and M07 on 23 Dec 2026 and saw 17 of the 22
+  values there. Not seen: 39134 (o seu) and 71754 (Luiz) from M08, 61538 (se) from M07, 99004 (mais) and 71768
+  (definitivamente) from M05.
+- **Order of the code.** The last three figures behave like a page and the first two like a line. Of 113 neighbouring pairs on
+  one page, 109 begin with the same letter; 300 shuffles of the words gave 16 at most. This supports the table as a whole.
+- **Open points in the table.** On M07 m0009 the word above 60548 looks like "subdividir" (table: dar) and the one above
+  04025 like "talvez conheça" (table: dar a conhecer). On M07 m0001 the first group looks like 35508, with "confidencial"
+  above it; the table has 36508 there. None of this touches a counted value except 36508, which M07 m0007 confirms
+  ("Confid. reservado urgente").
 
 ## 4. Prior work
 
@@ -67,11 +85,8 @@ writing 9 above the 4; 97183 is also in m0015.
 
 ## Remaining gaps
 
-- The text of the three telegrams - blocker: workable. No decode in M13 and no codebook found, but the same code is used in telegrams
-  with the words written above the groups: Soveral, London, to the King, May 1910 (PT/TT/CAM/M05). The link was found by joaocpst-code
-  (issue #3316). A maintainers' AI agent opened ten images of M05 on 23 Dec 2026 and saw nine values there for groups that also stand in M13:
-  V. M. (25753), me (71394), de (05678), do (97183), uma (78133), e (93843), Principes (41877), que (28657) and the full stop (06). The author
-  gives a value to 26 of the 83 five-figure groups; the other values and the code table were not seen here. The text is not read.
+- The text of the three telegrams - blocker: workable. 54 of 83 five-figure groups have no value. No codebook found. More telegrams of
+  1910 with the words written above the groups would give more values (section 3a).
 
 ## Escalation
 
@@ -79,11 +94,16 @@ writing 9 above the 4; 97183 is also in m0015.
 - [x] clear-pages: the clear openings and closings transcribed; M13's letters hold no decode of these telegrams
 - [x] known-keys: Sabugosa's 1903-1910 code tested and ruled out; King Carlos's 1903 code has no values to test
 - [x] print: one web search; nothing found
-- [ ] key-rebuild: started from the glossed telegrams of M05 (issue #3316); the code table is not filed yet
-- [ ] retry: collect the glossed telegrams of M05, M07 and M08 and apply their values. Other CAM units (Manuel II's papers) may hold
+- [x] key-rebuild: 358 values from glossed telegrams of M05, M07 and M08 (issue #3316); 29 of 83 groups
+- [ ] retry: use the page order of the code to limit the missing words, and look for more glossed telegrams. Other CAM units (Manuel II's papers) may hold
   decodes of his telegrams to his mother
 
 ## Files
 
 - `m0015_transcription.txt`, `m0019_transcription.txt`, `m0021_transcription.txt`
 - `groups.py`, `groups_output.txt`: counts, repeats, shared groups, chance control (standard library)
+- `code_values.tsv`: 358 values with their source; `apply_values.py` writes `m0015_decryption.txt`, `m0019_decryption.txt`,
+  `m0021_decryption.txt`
+
+## Provenance and licence
+`code_values.tsv` comes from joaocpst-code, issue #3316, CC BY 4.0, made with Antigravity (Gemini Neon).

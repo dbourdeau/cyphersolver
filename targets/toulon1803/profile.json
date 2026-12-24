@@ -94,7 +94,7 @@
    "known plaintext"
   ],
   "attack": "known plaintext",
-  "human_role": "Project sessions (20-22 Sept 2026) fetched the DECODE scan, transcribed the 110 groups, and identified the offline key shelfmark NA 2.21.045/34313. On 29 Nov 2026, @tttzqw sponsored autonomous Gemini 4 Carbon workflows (with four blind alignment worker agents and an adversarial audit by OpenAI Codex gpt-6.2-astra) that swept Nationaal Archief 2.01.08 inv. 317-318 via public IIIF, located eight same-key St Petersburg cipher/decipherment pairs (3,713 groups), refuted the Berlin R1944-R1946 key hypothesis, validated the conflict-free 7-dispatch HIGH key cold on held-out dispatch 318:0063-0064, and decoded 27 sure HIGH groups (plus 10 probable [?...] groups) of R2034's 67 active groups (recorded as decoded, not read).",
+  "human_role": "Project sessions (20-22 Sept 2026) fetched the DECODE scan, transcribed the 110 groups, and identified the offline key shelfmark NA 2.21.045/34313. On 29 Nov 2026, @tttzqw sponsored autonomous Gemini 4 Carbon workflows (with four blind alignment worker agents and an adversarial audit by OpenAI Codex gpt-6.2-astra) that swept Nationaal Archief 2.01.08 inv. 317-318 via public IIIF, located eight same-key St Petersburg cipher/decipherment pairs (3,713 groups), refuted the Berlin R1944-R1946 key hypothesis, validated the conflict-free 7-dispatch HIGH key cold on held-out dispatch 318:0063-0064, and decoded 27 sure HIGH groups (plus 10 probable [?...] groups) of R2034's 67 active groups (recorded as decoded, not read). On 23 Dec 2026 Claude agents working for Brice Dudout transcribed six more pairs of inv. 318 and added seven groups.",
   "tools": [
    "DECODE authenticated image download",
    "Nationaal Archief CC0 IIIF scan sweep (NA 2.01.08 inv. 214, 317, 318, 328, 347)",
@@ -105,11 +105,12 @@
    "gpt-5",
    "claude-opus-5-5",
    "Gemini 4 Carbon (Google DeepMind; compute and PR via @tttzqw)",
-   "OpenAI Codex (gpt-6.2-astra, adversarial audit)"
+   "OpenAI Codex (gpt-6.2-astra, adversarial audit)",
+   "claude-opus-5-6"
   ],
-  "sessions": 4,
+  "sessions": 5,
   "first_date": "2026-09-20",
-  "last_date": "2026-11-29"
+  "last_date": "2026-12-24"
  },
  "solution": [
   {
@@ -270,26 +271,44 @@
    ],
    "what": "Applied key_item34313_stpetersburg.tsv to R2034: 27 of 67 active cipher groups resolve in the conflict-free HIGH key (0.403 token share; 24/63 = 0.381 standalone whole-word slots in reading.md when [?Staats] and [?gebruiken] are segmented as doubtful compounds), connecting Toulon's 30 July 1803 letter to Hogendorp's 5 July 1803 request (exhibited 28 July 1803) for a new cipher; classed 'decoded, not read' because 30 active groups remain open across every clause.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Six more pairs of NA 2.01.08 inv. 318 (Hogendorp nos. 21, 27, 35, 39 of 1803, April and Sept 1804), read twice; 170 values from five of them tested once on no. 39 (23 of 27 right, permutations 1.46 on average, p = 0.001), then applied to R2034: 34 of 67 groups. Copies were made from 1,000-pixel images; the maintainers found 21 of 377 agreed groups different on the 5,000-pixel scans, and saw the seven values used for R2034 there. The other added values are not checked on the large scans.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The six dispatches copied again from 5,000-pixel scans by two agents without key or clear text, a third settling 11 groups. 132 of the 1,952 groups on which the first two copies agreed were wrong. Same rule and thresholds: 211 values (170 before); second run on no. 39, not blind, 35 of 39 right (permutations 2.17 on average, 7 at most, p = 0.001). R2034: 43~ = correspondentie added, 35 of 67 groups.",
+   "result": "partial"
   }
  ],
  "outcome": {
   "class": "not read",
   "key": "partial",
   "method": "key recovered based on plaintext from external sources",
-  "method_basis": "A conflict-free 457-entry HIGH lexical codebook for Croiset item 34313 was rebuilt from seven St Petersburg dispatches and their contemporary Foreign Ministry decipherments in Nationaal Archief 2.01.08 inv. 317-318 (1801-1803), validated cold on held-out dispatch 318:0063-0064 (LCS 60/89, z = +20.18, p = 0.0010), and applied mechanically to R2034 (27 of 67 active groups = 0.403 HIGH tokens; 24 of 63 whole-word slots = 0.381 under compound segmentation; recorded as decoded, not read because 30 active groups remain open).",
+  "method_basis": "A conflict-free 457-entry HIGH lexical codebook for Croiset item 34313 was rebuilt from seven St Petersburg dispatches and their contemporary Foreign Ministry decipherments in Nationaal Archief 2.01.08 inv. 317-318 (1801-1803), validated cold on held-out dispatch 318:0063-0064 (LCS 60/89, z = +20.18, p = 0.0010), and applied mechanically to R2034 (27 of 67 active groups = 0.403 HIGH tokens; 24 of 63 whole-word slots = 0.381 under compound segmentation; recorded as decoded, not read because 30 active groups remain open). On 23 Dec 2026 six more pairs of inv. 318 added seven sure groups to R2034 (34 of 67), the added values having passed one held-out test on dispatch no. 39 (23 of 27, p = 0.001). On 24 Dec 2026 the six dispatches were copied again from 5,000-pixel scans and the same rule gave one more group (35 of 67); no. 39, run a second time and so not blind, gives 35 of 39.",
   "contribution": [
    "transcription",
    "key recovered",
    "catalogue correction"
   ],
-  "fraction_read": 0.403,
+  "fraction_read": 0.522,
   "fraction_read_unit": "tokens",
   "fraction_read_method": "measured",
-  "fraction_read_source": "decryption.txt & group_table.md: 27 of 67 active cipher groups (positions 2-68 between controls 430~ and 763~) resolve in the conflict-free 7-dispatch HIGH key (27/67 = 0.403 token coverage; in reading.md with clear_markup=⟨⟩, joining [?Staats] and [?gebruiken] as single doubtful compounds gives 24 sure standalone words + 39 holes = 24/63 = 0.381 whole-word share).",
+  "fraction_read_source": "decryption.txt & group_table.md: 35 of 67 active cipher groups (positions 2-68) are sure: 27 HIGH (29 Nov 2026) + 8 SURE of key_additions_2026-12-24.tsv; in reading.md 32 sure words of 63 slots = 0.508.",
   "codes_open": {
-   "open": 40,
+   "open": 32,
    "total": 65,
-   "tokens_open": 40
+   "tokens_open": 32
   },
   "verification": [
    "matched control",
@@ -346,24 +365,24 @@
     "translation": "translation.md",
     "language": "nl",
     "state": "decoded, not read",
-    "read_share": 0.381,
+    "read_share": 0.508,
     "cipher_words": 63,
-    "holes": 39,
+    "holes": 31,
     "clear_markup": "⟨⟩",
-    "summary": "Written on 30 July 1803—two days after Hogendorp's ciphered dispatch of 5 July 1803 (R1942, exhibited 28 July 1803) asked for a replacement cipher via a secure opportunity—cipher clerk Lodewijk van Toulon's partially decoded note names Russia ('Rusland'), a new cipher ('Nieuw Cijffer'), 'secuure ... te maaken', an opportunity ('gelegenheid'), and a cipher between certain recipients ('Cijffer tusschen eenige'); ten unlocked-span proposals (including compounds [?Staats] and [?gebruiken], plus [?Ministers]) are marked doubtful and 30 groups remain open, so the letter stays decoded, not read.",
-    "note": "Decoded, not read (CONTRIBUTING.md): 27 of 67 active cipher groups (0.403) carry conflict-free HIGH values in decryption.txt; in reading.md (clear_markup=⟨⟩), joining the two multi-group doubtful compounds [?Staats] (51-52) and [?gebruiken] (56-59) yields 24 standalone sure HIGH words and 39 holes (9 [?...] doubtful words + 30 [...] open groups) = 24/63 (0.381)."
+    "summary": "Written on 30 July 1803—two days after Hogendorp's ciphered dispatch of 5 July 1803 (R1942, exhibited 28 July 1803) asked for a replacement cipher via a secure opportunity—cipher clerk Lodewijk van Toulon's partially decoded note names Russia ('Rusland'), a new cipher ('Nieuw Cijffer'), 'secuure ... te maaken', an opportunity ('gelegenheid'), and a cipher between certain recipients ('Cijffer tusschen eenige'); seven groups added on 23 Dec 2026 (Berlyn, eene, op, over, zo, geen, te) and one on 24 Dec (correspondentie) bring it to 35 of 67; 9 proposals are marked doubtful and 23 groups remain open, so the letter stays decoded, not read.",
+    "note": "Decoded, not read (CONTRIBUTING.md): 35 of 67 active cipher groups sure (0.522); in reading.md (clear_markup=⟨⟩), joining [?Staats] (51-52) and [?gebruiken] (56-59) leaves 32 sure words and 31 holes (8 doubtful + 23 open) = 32/63 (0.508)."
    }
   ],
   "gaps": [
    {
-    "item": "30 unattested active text groups (30 distinct codes)",
+    "item": "23 open active text groups",
     "blocker": "needs-physical-access",
-    "detail": "non-alphabetical codebook cells unattested in resolved positions across the eight digitized St Petersburg dispatches in NA 2.01.08 inv. 317-318; reading them requires consulting the physical booklet NA 2.21.045 inv. 34313 (or NA 2.21.227/335 / Museum voor Communicatie B1 392)"
+    "detail": "not fixed by the St Petersburg pairs read so far in NA 2.01.08 inv. 317-318; more pairs may give some, the physical booklet NA 2.21.045 inv. 34313 (or NA 2.21.227/335 / Museum voor Communicatie B1 392) all"
    },
    {
-    "item": "10 probable unlocked-span active text groups (739, 37, 194^, 751~, 324-, 824-, 222-, 519~, 924+, 727\"_)",
+    "item": "9 probable active text groups (739, 37, 326-, 461-, 824-, 222-, 519~, 924+, 727\"_)",
     "blocker": "needs-physical-access",
-    "detail": "supported by unlocked spans in NA 2.01.08 inv. 317-318 ([?eene], [?wijze], [?over], [?geen], [?te], [?voor], [?-s], [?ge-], [?-bru-], [?Ministers]), marked [?...] and counted as holes until checked against the physical booklet NA 2.21.045 inv. 34313"
+    "detail": "[?eene], [?wijze], [?tegenwoordige], [?stellen], [?voor], [?-s], [?ge-], [?-bru-], [?Ministers]: counted as holes until checked against more pairs or the physical booklet NA 2.21.045 inv. 34313"
    }
   ],
   "credits": [
@@ -378,8 +397,14 @@
     "role": "solution",
     "note": "located the St Petersburg item-34313 cipher/decipherment pairs in NA 2.01.08 inv. 317-318, refuted the Berlin R1944-R1946 key match, rebuilt key_item34313_stpetersburg.tsv with held-out validation, and decoded 27 sure HIGH groups (+ 10 probable [?...] groups) of R2034's 67 active groups (decoded, not read)",
     "date": "2026-11-29"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "six more cipher and clear pairs of NA 2.01.08 inv. 318 transcribed twice; values drawn from them passed one held-out test (23 of 27) and add seven groups to R2034",
+    "date": "2026-12-23"
    }
   ],
-  "notes": "Key recovered in part (457 conflict-free HIGH lexical entries) from seven same-key St Petersburg dispatches in NA 2.01.08 inv. 317-318 and validated cold on held-out dispatch 318:0063-0064 (LCS z +20.18); applied to R2034, it resolves 27 of 67 active cipher groups (40.3% tokens; 24/63 = 38.1% standalone whole-word slots under compound segmentation; recorded as decoded, not read because 30 groups remain open). The three words previously carried from Berlin R1944/R1946 (handen, brengen, niet) and Sillem's R1942 paraphrase conjecture (907^ 934\" = zoo wonderlijk) are withdrawn (13/14 Berlin mismatch; 907^ 934\" = staat maaken in R1942)."
+  "notes": "Key recovered in part (457 conflict-free HIGH lexical entries) from seven same-key St Petersburg dispatches in NA 2.01.08 inv. 317-318 and validated cold on held-out dispatch 318:0063-0064 (LCS z +20.18); applied to R2034, it resolves 27 of 67 active cipher groups (40.3% tokens; 24/63 = 38.1% standalone whole-word slots under compound segmentation; recorded as decoded, not read because 30 groups remain open). The three words previously carried from Berlin R1944/R1946 (handen, brengen, niet) and Sillem's R1942 paraphrase conjecture (907^ 934\" = zoo wonderlijk) are withdrawn (13/14 Berlin mismatch; 907^ 934\" = staat maaken in R1942). 23 Dec 2026: six more pairs bring R2034 to 34 of 67 groups and 31 of 63 word slots; still decoded, not read."
  }
 }
