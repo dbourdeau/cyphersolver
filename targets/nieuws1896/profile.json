@@ -1,0 +1,170 @@
+{
+ "schema_version": 1,
+ "target": "nieuws1896",
+ "title": "Two coded French notices in Het Nieuws van den Dag, Amsterdam, 11 and 18 September 1896 (contributed)",
+ "documents": [
+  {
+   "id": "nieuws1896",
+   "read": "read in part",
+   "shelfmark": "Het Nieuws van den Dag (Amsterdam), 11 September 1896, p. 10, and 18 September 1896, p. 14 (KB, Delpher)",
+   "year": 1896,
+   "date": "11 and 18 September 1896",
+   "country": "Netherlands",
+   "route": "unknown",
+   "language": "French",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment found with the text."
+   },
+   "length": {
+    "tokens": 389,
+    "distinct": 22,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Typed from the page images on Delpher (ddd:010092505 p. 10, ddd:010092511 p. 14).",
+    "image_quality": "good",
+    "notes": "Typed from the image by an AI model."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Letter shift: each letter printed three steps on (a printed d).",
+  "symbol_kind": "letters",
+  "distinct_symbols": 22,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No earlier reading found by the contributor in web searches and in this repository, nor in the AI Decipherment Register (HCPortal, our copy). ",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Luca Di Santo directed the work and sent it. No person is recorded as having compared the text with the image.",
+  "tools": [
+   "decode.py (this folder)"
+  ],
+  "models": [
+   "Claude (Claude Code), version not stated, for Luca Di Santo",
+   "Claude Opus 5.6 (claude-opus-5-6): the maintainers' review and filing"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "Text typed from the page image by the contributor's AI model.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "hypothesis",
+   "what": "Runs of words that look like no language were searched in the newspaper text and every shift was tried on them.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "repeat/pattern analysis"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Maintainers: key applied again by script (decode.py --check). Both notices were read on the newspaper page next to the transcription; the misprints are in the print. In the first, one letter is damaged. The second stands under the heading \"Drole de composée / DELFT RIJSWIJK\", which the issue does not mention.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Runs of words that look like no language were searched in the newspaper text and every shift was tried on them.",
+  "key_evidence": "One shift gives connected French in both notices; the other letters are single misprints.",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.798,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 71 of 89 words; a word that needs a mended letter, or is doubtful or open, is a hole",
+  "verification": [
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-24",
+   "verdict": "not applicable",
+   "notes": "Fixed rule for the whole alphabet; the check is that the rule gives the reading (decode.py --check)."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "disanto",
+    "role": "new cipher with solution",
+    "date": "2026-12-24",
+    "note": "Luca Di Santo with Claude (Claude Code): finding, transcription, key, reading and translation (issue #3491)"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "the misprinted words in [ ] in reading.md",
+    "blocker": "too-short",
+    "detail": "Each is one or two wrong letters; every notice was printed once, so the text cannot prove the mending (\"rentrer\", \"Betsy\")."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "nieuws1896",
+    "label": "Het Nieuws van den Dag (Amsterdam), 11 September 1896, p. 10, and 18 September 1896, p. 14 (KB, Delpher)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.798,
+    "cipher_words": 89,
+    "holes": 18,
+    "floor_used": false,
+    "summary": "Two notices, probably of one couple: a meeting on Friday, a local train to Utrecht, and somebody (perhaps \"Betsy\") who should not come to stay. Nobody is identified.",
+    "note": "Words are counted as the text divides them; clear words in the coded text are counted with it.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3491 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "Both notices were read on the newspaper page next to the transcription; the misprints are in the print. In the first, one letter is damaged. The second stands under the heading \"Drole de composée / DELFT RIJSWIJK\", which the issue does not mention."
+    }
+   }
+  ]
+ }
+}

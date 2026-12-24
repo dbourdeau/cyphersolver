@@ -1,0 +1,187 @@
+{
+ "schema_version": 1,
+ "target": "ferreiragil1916",
+ "title": "General Ferreira Gil, Palma, to the Ministry of the Colonies, Lisbon, telegram No. 4500, 25 October 1916: an English text in a three-letter Vigenère",
+ "documents": [
+  {
+   "id": "mpr-cx233-0094",
+   "read": "read in part",
+   "shelfmark": "Museu da Presidência da República, Lisbon, PT/MPR/AAJA/CX233/0094",
+   "date": "25 October 1916",
+   "year": 1916,
+   "country": "Portugal",
+   "route": "Palma (Mozambique) -> Lisbon",
+   "places": {
+    "from": "Palma",
+    "to": "Lisbon"
+   },
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "No clear copy found."
+   },
+   "length": {
+    "tokens": 364,
+    "distinct": 26,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.arquivo.museu.presidencia.pt/details?id=168790",
+    "image_quality": "fair",
+    "notes": "73 groups, handwritten copy of the telegraph office. Compared with the scan in the review of issue #3470; one letter changed."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "summary": "Vigenère with the key ZXR (add 1, 3, 9 in turn to decipher).",
+  "symbol_kind": "letters",
+  "word_division": "none",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found: web, DECODE dump, HCPortal register (23-24 Dec 2026).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "joaocpst-code directed the work. No person has compared the groups with the scan.",
+  "tools": [
+   "Python scripts of the contributors",
+   "verify.py"
+  ],
+  "models": [
+   "Antigravity (Gemini Neon), as stated in issue #3470"
+  ],
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "joaocpst-code: 73 groups from the scans; the service telegram of the same day shows that aozsf was sent once.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "solver",
+   "technique": [
+    "frequency analysis",
+    "exhaustive search"
+   ],
+   "what": "joaocpst-code: index of coincidence peaks at period 3; letter frequencies give the shifts 1, 3, 9 and an English text. tonyhdigital-hub found the same key by trying all 17,576 three-letter keys.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Review: periods 1 to 7 with English letter frequencies; period 3 gives 1, 3, 9 at -3.00 per letter, the best of 500 shufflings -3.42.",
+   "result": "worked"
+  },
+  {"date": "2026-12-23", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 356 tokens, 67 types, en-modern order 4: reading -3.08 per letter; random keys -7.739 (z 12.1); key annealed onto shuffled ciphertext best -3.754 (mean -3.873, z 7.8); annealer on the real text -3.323. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-23", "model": "en-modern", "file": "validation.tsv", "tokens": 356, "types": 67, "tokens_per_type": 5.31, "score": -3.08, "nulls": {"random keys": {"n": 200, "mean": -7.739, "sd": 0.385, "max": -6.731, "z": 12.1, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.873, "sd": 0.102, "max": -3.754, "z": 7.8, "p": 0.1429}}, "power": -3.323, "verdict": "pass", "notes": "claimed per-occurrence score -3.08; polyphony 0.0; 2 unread tokens left out; annealer on the real text from random keys reached -3.323"}, 
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Period and shifts come from the letter counts of the telegram alone.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": ["matched control", "statistical test", "independent verification"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 11658: file, record and description.",
+    "date": "2026-12-21"
+   },
+   {
+    "who": "joaocpst-code",
+    "role": "solution",
+    "note": "Issue #3470: transcription, key and reading, first by date; CC BY 4.0.",
+    "date": "2026-12-24"
+   },
+   {
+    "who": "tonyhdigital-hub",
+    "role": "verification",
+    "note": "Issue #3475, 48 minutes later: the same key and text, found separately as far as the issue shows; the reading \"his Political Officer\".",
+    "date": "2026-12-24"
+   }
+  ],
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "32 words with corrected letters",
+    "blocker": "no-key-material",
+    "detail": "The letters are wrong on the form. No second copy and no clear text found."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "mpr-cx233-0094",
+    "label": "Ferreira Gil to the Ministry of the Colonies, 25 October 1916",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "en",
+    "state": "read in part",
+    "read_share": 0.529,
+    "cipher_words": 68,
+    "holes": 32,
+    "summary": "Major Hayes Sadler is sent at the request of the British Government as Political Officer with the general's headquarters, to advise on native administration.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3470 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "Two full English sentences. 32 of 68 words need one or more corrected letters; the sense is not in doubt, except \"his\" or \"as\" before \"Political Officer\"."
+    }
+   }
+  ],
+  "notes": "No image in the repository. The scans are linked; rights remain with the museum.",
+  "key_evidence": "A second person (issue #3475) found the same key; the shifts come out of the letter counts unaided; three shifts read 358 letters.",
+  "fraction_read": 0.529,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "verify.py: 36 of 68 words have no corrected letter. By letters 310 of 358."
+ }
+}

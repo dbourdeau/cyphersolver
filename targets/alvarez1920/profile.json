@@ -1,0 +1,202 @@
+{
+ "schema_version": 1,
+ "target": "alvarez1920",
+ "title": "Colonel Gerónimo G. Álvarez, Iguala, to Trinidad Mastache, cipher telegram no. 4 of 22 April 1920 (FAPECFT, UNM item 5842, p. 49): the table of martinez1920 with a second set of row numbers",
+ "documents": [
+  {
+   "id": "unm-5842-p49",
+   "read": "read in part",
+   "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inv. 66 (2), fol. 129; UNM fapecft item 5842, PDF p. 49",
+   "date": "22 April 1920",
+   "year": 1920,
+   "country": "Mexico",
+   "route": "Iguala -> Ciudad Bravos (Chilpancingo)",
+   "places": {
+    "from": "Iguala",
+    "to": "Ciudad Bravos (Chilpancingo)"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "No clear copy. The answer in clear (fol. 130, PDF p. 50) is \"Puede Ud. esperarme esa Ciudad\"."
+   },
+   "length": {
+    "tokens": 116,
+    "distinct": 21,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/5842/download#page=49",
+    "image_quality": "fair",
+    "notes": "116 two-figure numbers in 22 groups; two last figures are cut off by the edge of the scan. From issue #3464, compared with the scan in the review; one number changed (3311163115)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "polyphonic"
+  ],
+  "summary": "Table of 3 rows and 9 columns (the one of martinez1920, copy to Mastache). Each row has two numbers, 1/3, 2/1, 3/2, so a letter can be written in two ways and a number stands for two letters. 25 is also used for i.",
+  "symbol_kind": "digits",
+  "word_division": "partial",
+  "distinct_symbols": 21,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found (web, HCPortal register, 24 Dec 2026).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Vincent Johansson (OrjanLax345) and tonyhdigital-hub sent the two issues. No person has compared the numbers with the scan.",
+  "tools": [
+   "Python scripts of the contributors",
+   "verify.py"
+  ],
+  "models": [
+   "Google Gemini, as stated in issue #3464"
+  ],
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Issue #3464: the numbers use the table of martinez1920 (copy to Mastache), with the row figure either as in the table or one lower (1 written 3, 2 written 1, 3 written 2). Eleven words found.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "technique": [
+    "key-structure hypothesis",
+    "contextual inference"
+   ],
+   "what": "Issue #3476: each row simply has two numbers and the writer chooses; 25 also stands for i. This gives Club Obregonista, Martín Román and quinientos hombres armados.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Review: every group read again with the two values; 14 of 20 words are spelled by the key. verify.py compares with 300 keys whose letters are permuted.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The table is the one recovered in martinez1920 (telegram of the same day to the same person); the second row numbers and i = 25 were found from this text.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 11827: file, page and description.",
+    "date": "2026-12-21"
+   },
+   {
+    "who": "johansson",
+    "role": "solution",
+    "note": "Issue #3464 (00:01 UTC): transcription, the link with the table of martinez1920, the two row numbers, eleven words; MIT licence.",
+    "date": "2026-12-24"
+   },
+   {
+    "who": "tonyhdigital-hub",
+    "role": "solution",
+    "note": "Issue #3476 (01:30 UTC): the complete reading, with free choice between the two row numbers and i = 25.",
+    "date": "2026-12-24"
+   }
+  ],
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "31253515 above line 1",
+    "blocker": "no-key-material",
+    "detail": "The values give no Spanish word."
+   },
+   {
+    "item": "last figure of lines 2 and 3 (Presidente, Obregonista)",
+    "blocker": "illegible",
+    "detail": "Cut off by the edge of the scan."
+   },
+   {
+    "item": "corrected words: Presidente, Román, Teloloapan, órdenes",
+    "blocker": "no-key-material",
+    "detail": "One number each is wrong or missing on the form."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "unm-5842-p49",
+    "label": "Álvarez to Mastache, 22 April 1920",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.7,
+    "cipher_words": 20,
+    "holes": 6,
+    "summary": "Álvarez has put the matter in the hands of Martín Román, president of the Obregonist Club at Teloloapan; five hundred armed men await orders.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3464 and #3476 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "Two short telegram sentences in Spanish without small words. One group is open; five words need one corrected or cut-off number."
+    }
+   }
+  ],
+  "notes": "No image in the repository. The scans are linked; rights remain with FAPECFT.",
+  "key_evidence": "The table comes from another telegram, martinez1920, of the same day to the same person.",
+  "fraction_read": 0.7,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "verify.py: 14 of 20 words are spelled by values of key.tsv; six are open, corrected or cut off by the edge of the scan."
+ }
+}

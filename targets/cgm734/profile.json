@@ -1,0 +1,164 @@
+{
+ "schema_version": 1,
+ "target": "cgm734",
+ "title": "Coded gunpowder mixtures and recipes in the gunner's book of Martin Merz, Munich, BSB, Cgm 734, ff. 211v-212r, late 15th century (contributed)",
+ "documents": [
+  {
+   "id": "cgm734",
+   "read": "read",
+   "shelfmark": "Munich, Bayerische Staatsbibliothek, Cgm 734, stamped ff. 211v-212r (220v-221r in the catalogue)",
+   "year": 1475,
+   "date": "late 15th century",
+   "country": "Germany",
+   "route": "unknown",
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment found with the text."
+   },
+   "length": {
+    "tokens": 627,
+    "distinct": 19,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BSB scans bsb00036875_00427 and _00428.",
+    "image_quality": "good",
+    "notes": "The abbreviation strokes over kpln and sbfbl are left out here."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Each vowel is replaced by the next letter: a > b, e > f, i > k, o > p, u > x. The letters b, f, k, p and x can also be themselves, and b also stands for w. Figures and the half sign are in clear.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 19,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No earlier reading found by the contributor in web searches and in this repository, nor in the AI Decipherment Register (HCPortal, our copy). The library's catalogue explains the code but does not print the coded words. Schneider 1984 in full and Leng 2002 were not seen.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "published key",
+  "human_role": "Luca Di Santo directed the work and sent it. No person is recorded as having compared the text with the image.",
+  "tools": [
+   "decode.py (this folder)"
+  ],
+  "models": [
+   "Claude (Claude Code), version not stated, for Luca Di Santo",
+   "Claude Opus 5.6 (claude-opus-5-6): the maintainers' review and filing"
+  ],
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Text typed from the page image by the contributor's AI model.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "hypothesis",
+   "what": "The library's catalogue already explains the vowel rule; the contributor applied it and gives the words.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "repeat/pattern analysis"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Maintainers: key applied again by script (decode.py --check). Both pages were opened and the coded lines read next to the transcription: they agree. Clear headings above some recipes (\"Graff ...\") are not in the transcription.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The library's catalogue already explains the vowel rule; the contributor applied it and gives the words.",
+  "key_evidence": "The parts of each powder add up to the figure at the head of the line (5 + ½ + ½ = 6, and so on for 5, 4 and 3).",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.969,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 157 of 162 words; a word that needs a mended letter, or is doubtful or open, is a hole",
+  "verification": [
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-24",
+   "verdict": "not applicable",
+   "notes": "Known vowel rule; no key was fitted."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "disanto",
+    "role": "new cipher with solution",
+    "date": "2026-12-23",
+    "note": "Luca Di Santo with Claude (Claude Code): finding, transcription, key, reading and translation (issue #3457)"
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "cgm734",
+    "label": "Munich, Bayerische Staatsbibliothek, Cgm 734, stamped ff. 211v-212r (220v-221r in the catalogue)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 0.969,
+    "cipher_words": 162,
+    "holes": 5,
+    "floor_used": false,
+    "summary": "Four strengths of gunpowder and a priming powder, a note that willow makes the best charcoal, a treatment for a gunshot wound with holy water and olive oil, a white root against mice, and a heathen's powder of sheep bone for wounds.",
+    "note": "Words are counted as the text divides them; clear words in the coded text are counted with it.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3457 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "Both pages were opened and the coded lines read next to the transcription: they agree. Clear headings above some recipes (\"Graff ...\") are not in the transcription."
+    }
+   }
+  ]
+ }
+}
