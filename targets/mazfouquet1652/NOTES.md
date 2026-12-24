@@ -66,7 +66,7 @@ Also read: f. 27r, "M. le mareschal de l'Hospital", bare on the leaf.
 
 ## Remaining gaps
 - Address leaf: `478 10 14 14 18 40 61 71 67 19 70 4 5` (48 struck), about 13 groups without accents, another system - blocker: no-key-material; too short alone
-- The other ciphered leaves: canvases 3-112 (to f. 63) looked through on 23 Dec 2026 (last section); every bare run found and read there is in Chéruel's print. The leaves after f. 63 were not looked at; they are other letters, not part of this one - blocker: not-attempted
+- The other ciphered leaves: canvases 3-112 (to f. 63) looked through on 23 Dec 2026 (last section); every bare run found and read there is in Chéruel's print. The leaves after f. 63 were not looked at; they are other letters, not part of this one - blocker: workable
 - The copy at Aff. étr., France 887, f. 4 - blocker: needs-physical-access; not seen
 
 ## Escalation

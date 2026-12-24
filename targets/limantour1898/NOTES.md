@@ -49,12 +49,12 @@ The plan, written before the two telegrams were decoded, counts a value taken fr
 - 581 is a ministry: Guerra or Hacienda. 551 is a body that meets in September: Cámara or Congreso. 507 is an infinitive: resolver, tratar, proponer. None is settled.
 
 ## Transcription doubts
-- `45` in 11375 (*dirigir*) - read: 45; checked: image. The clear wants *gi*. The first copy had 115, drawn by the sense; corrected after the second copy. The value *gi* for 115 rests on *urgiendo* (15130) only.
-- `252`, `165`, `295` in 11379 (*resolví*) - read: 252, 165, 295; checked: image; the second reader has 232, 163, 293.
-- `179` in 11383 - read: 179; checked: image, gloss *me*; the second reader has 119.
-- `320` in 11375 (*invitación*) - read: 320; checked: image; the clear wants 326.
-- `248` in 15130 (*los*) - read: 248; checked: image; last figure at a punch hole.
-- "respecto" in 15130, in clear - read: respecto; checked: image; half under the watermark.
+- `45` in 11375 (*dirigir*) - read: 45; checked: image, decode. The clear wants *gi*. The first copy had 115, drawn by the sense; corrected after the second copy. The value *gi* for 115 rests on *urgiendo* (15130) only.
+- `252`, `165`, `295` in 11379 (*resolví*) - read: 252, 165, 295; checked: image, decode; the second reader has 232, 163, 293.
+- `179` in 11383 - read: 179; checked: image, decode, gloss *me*; the second reader has 119.
+- `320` in 11375 (*invitación*) - read: 320; checked: image, decode; the clear wants 326.
+- `248` in 15130 (*los*) - read: 248; checked: image, decode; last figure at a punch hole.
+- "respecto" in 15130, in clear - read: respecto; checked: image, decode; half under the watermark; the word is in clear, and it fits between the deciphered words on both sides.
 
 ## Remaining gaps
 - 581, 551, 507 - blocker: no-key-material; each seen once: a ministry, a body that meets in September, an infinitive.
