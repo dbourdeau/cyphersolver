@@ -126,5 +126,8 @@ R9594 (15 March 1522, CSP 396): 60.9 % of cipher words sure; R9631 (27 August, C
 ## 15. R9616, R9617: test of the sign table — `TABLE-B-TEST-2412.md` (24 Dec 2026)
 The one-value-per-form table passes its pre-registered test on R9616 (26-30 June 1522). It is not applied. R9616 is decoded, not read: 67.2 % of cipher words sure with the repository's table; R9617, its second copy, is copied only.
 
+## 16. The adopted sign table applied — `TABLE-ADOPTED-2412.md`, `Rxxxx_decode.txt`, `R9614_forms_signs.txt`, `R9614_forms_decode.txt`, `R9614_forms_reading.txt` (24 Dec 2026)
+The table passes its test on R9614 against R9613's decipherment of the time (94.5 % of sign letters). The readings of sections 10 to 15 now follow it, with six code values from sense alone; the percentages given there are those of the old table.
+
 ## Not done
-R9624/R9626 and R9632 are triaged, not read. No new key value is applied. A second pass on the image for the † words of R9647, of R9640 ff. 140r-141r (and of R9614's other † classes) is not done; R9640 ff. 139r-139v have an independent second reading by Fable (Anthropic API, 3 Dec 2026, `R9640_signs_pass2_fable.txt`): 19 † words became probable, 15 † words where both passes see the same shape (z/d, xo/x, 3/c) are left as they were.
+R9624/R9626 and R9632 are triaged, not read. The adopted sign table is not applied to R9607, R9610, R9640 and R9647, which would have to be copied again by sign form. A second pass on the image for the † words of R9647, of R9640 ff. 140r-141r (and of R9614's other † classes) is not done; R9640 ff. 139r-139v have an independent second reading by Fable (Anthropic API, 3 Dec 2026, `R9640_signs_pass2_fable.txt`): 19 † words became probable, 15 † words where both passes see the same shape (z/d, xo/x, 3/c) are left as they were.
