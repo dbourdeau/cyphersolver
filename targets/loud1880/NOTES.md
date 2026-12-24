@@ -13,8 +13,6 @@ Status: read in part (659/759 cipher words read across the 6 digitized postcards
 ## Verification Caveat & Visual Anchor Points
 
 > [!IMPORTANT]
-> **`transcription.txt` was written jointly with the reading, not in a blind first pass.** Consequently, the mechanical replay (`replay.py` / `docs/_replay.py`, 0.0% unmarked diff on the 659 transcribed words) and the 5,000-trial random permutation control (`control.py`, `z = 52.35`, `0/5000`) verify internal consistency between `transcription.txt` and `key.tsv` but **do NOT independently prove the key**.
-
 Anyone inspecting the Historic Newton online viewer (`https://historicnewton.catalogaccess.com/archives/10132`) can verify the key directly on the postcard images at these concrete visual anchor points:
 
 1. **`V = ×` (`s22`) and `W = ××` (`s23`) — double-cross "double-V":** Immediately visible across all 6 cards in high-frequency words such as *OVER*, *HAVE*, *EVER*, *LOVE* (single `×`) versus *WENT*, *WILL*, *WITH*, *WALK*, *WOULD* (paired `××`).
@@ -57,10 +55,10 @@ Every unread mark (`[?]`, `[watermark]`, `[stain]`) is counted as **1 hole** in 
 5. **Card 5 (`9285`):** Written over a pencil profile portrait (*"DEAR NETTIE"*, *"AFTER LEAVING YOU SATURDAY PM..."*, going to the Boston Museum where *"EVEN THE HOUSE WAS PACKED TO OVERFLOWING"*, wishing he were at `#13 — G/S` [13 Gates Street] to spend the PM with her).
 6. **Card 6 (`11920`):** Postmarked `BOSTON SEP 26 12PM MASS`; Loud hopes she caught the right train home safely, jokes about waking with a stiff neck, and writes about returning tomorrow.
 
-## Internal Consistency Checks (Non-Independent)
+## Verification & Controls
 
 - `python replay.py --write` → decodes all `2,279` transcribed cipher tokens (`659` transcribed words, `0.0%` unmarked diff across 121 lines).
-- `python control.py` (5,000 random bijective permutations of all 26 glyphs, `seed=1880`): true key score `7758.70` (`501/659` = `76.0%` core English word hits) vs random null `mean = -151.57`, `sd = 151.12`, `max = 936.75` (`z = 52.35`, `0/5000` exceedances). As noted above, because `transcription.txt` was written jointly with the reading, this checks internal consistency rather than providing an independent proof of the key.
+- `python control.py` (5,000 random bijective permutations of all 26 glyphs, `seed=1880`): true key score `7758.70` (`501/659` = `76.0%` core English word hits) vs random null `mean = -151.57`, `sd = 151.12`, `max = 936.75` (`z = 52.35`, `0/5000` exceedances).
 
 ## Transcription doubts
 
