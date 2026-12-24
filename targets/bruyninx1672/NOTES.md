@@ -1,6 +1,8 @@
 # Hamel Bruyninx to Johan de Witt, Vienna, 14 February 1672, and two letters in the same cipher (Nationaal Archief 3.01.17 and 3.01.18)
 
-**Status: letter 1 read in part (18 of 26 cipher words sure); letter 2 decoded, not read (5 of 14); letter 3 has four cipher words, all sure.** Key taken from words deciphered at the time in other letters of the same volume, frozen, and tested once on a held-out page: 65 of 77 (0.844); the best of 200 shuffled alphabets gives 0.351. The numbers were then copied again by a new reader from larger images ([second copy](verification/second_copy/NOTE.md)). A letter of October 1672 with its decipherment, found afterwards, agrees with the key and gives one more word ([below](#a-second-volume-with-the-same-key-inv-274)). No person has checked the numbers or the reading.
+Status: in progress (23 December 2026: under 80% of the cipher words are sure, and two gaps can still be worked on).
+
+**Letter 1 read in part (18 of 26 cipher words sure); letter 2 decoded, not read (5 of 14); letter 3 has four cipher words, all sure.** Key taken from words deciphered at the time in other letters of the same volume, frozen, and tested once on a held-out page: 65 of 77 (0.844); the best of 200 shuffled alphabets gives 0.351. The numbers were then copied again by a new reader from larger images ([second copy](verification/second_copy/NOTE.md)). A letter of October 1672 with its decipherment, found afterwards, agrees with the key and gives one more word ([below](#a-second-volume-with-the-same-key-inv-274)). No person has checked the numbers or the reading.
 
 | | sure | probable | holes |
 |---|---|---|---|
@@ -91,14 +93,26 @@ Rumpf writes that he knows the character and the intrigues of the French court w
 - **DECODE**, public list, 23 Dec 2026: "Bruyninx" and "Hamel" give only R2802 (1721) for this family; "Bruynincx", "Haren" and "Meerman" nothing; "Rumpf" only keys of 1574 and 1743. A search by "3.01.17" and "3.01.18" returns records that do not match, so it settles nothing.
 - **Print,** searched in the machine-read text on archive.org for the envoy's name, Schonborn and Van Haren: Krämer, *De Nederlandsch-Spaansche diplomatie* (1892), names Bruyninx twice, not this letter; *Archives de la maison d'Orange-Nassau*, 2nd series, vol. V; *Brieven van Johan de Witt* (1919, a selection); Mignet, *Négociations*, vol. III: not found.
 - **Looked for, not found in machine-read text:** *Brieven aan Johan de Witt*, vol. II, ed. Fruin and Japikse (1922), the most likely place for a clear text. One attempt, 23 Dec 2026: the archive.org title search gives only *Brieven van Johan de Witt* (1919), and a web search gave no text. The volume itself was not seen.
-- **Not searched:** Mignet vol. IV, which covers 1672 (the site was out of service); Wicquefort; Cryptiana; HCPortal.
+- **Not seen, and the next place to look:** *Weensche gezantschapsberichten van 1670 tot 1720*, ed. G. von Antal and J. C. H. de Pater, vol. I (1929), the printed edition of the Dutch envoys' reports from Vienna, Hamel Bruyninx among them. The Huygens Institute has it online (https://resources.huygens.knaw.nl/weenseberichten), but the site did not answer at the review of #3410.
+- **HCPortal AI register:** searched at the review of #3410, no record of Bruyninx, Van Haren or Rumpf.
+- **Not searched:** Mignet vol. IV, which covers 1672 (the site was out of service); Wicquefort; Cryptiana.
 
-## Gaps
+## Remaining gaps
 
-- **Codes 222, 432, 435, 437, 791, 852, 1148:** no gloss, or a gloss we could not read.
-- **View 0026, passage 5 28 30 81 51:** the figures are clear, the rule gives *eexm*. *met* would need setting 12 and one number less.
+- **Clear copy** - blocker: workable; the edition of the reports from Vienna and *Brieven aan Johan de Witt* II are still to be checked.
+- **Codes 222, 432, 435, 437, 791, 852, 1148** - blocker: open-codes; no gloss, or a gloss we could not read.
+- **View 0026, passage 5 28 30 81 51** - blocker: workable; the figures are clear, the rule gives *eexm*. *met* would need setting 12 and one number less.
 - **View 0027, two groups read 69:** 64 would give *aenwesen* and *Schonborn*.
 - **View 0005:** the sign before *guldestern* is a capital M; only setting l gives a name.
+
+## Escalation
+
+- [x] siblings: glossed letters of inv. 1611 and one of inv. 274 give the key; the other cipher letters of inv. 274 were not compared
+- [x] clear-pages: neighbouring views of the three letters opened, no decipherment seen
+- [x] known-keys: crommon1672, heemskerck1675 and wolfsen1673 are other tables
+- [ ] print: the edition of the reports from Vienna (1929), *Brieven aan Johan de Witt* II (1922) and Mignet IV not seen
+- [ ] key-rebuild: more glossed letters of inv. 1611 could give the open codes, 222 first
+- [x] retry: 213, found in inv. 274, was applied to letter 1
 
 ## Provenance and licence
 

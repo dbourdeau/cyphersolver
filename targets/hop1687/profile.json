@@ -243,6 +243,7 @@
    },
    {
     "doc": "1687-09-10",
+    "reading_review": {"grade": "A", "by": "PR review of #3417 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read as sentences with the clear words around them: one coherent Dutch period, and the English follows it. All 119 numbers compared with the image of scan 39 by the reviewing model: no difference. test.py and nine.py rerun with the same result. One hole: inuerende."},
     "transcription": "1687-09-10_fagel/transcription.txt",
     "decryption": "1687-09-10_fagel/decryption.txt",
     "reading": "1687-09-10_fagel/reading.md",
@@ -256,7 +257,7 @@
     "summary": "The Elector of Brandenburg calls the dukes of Brunswick-Lüneburg princes without religion and the House of Saxony lukewarm, and feels all the more bound to stand by the States."
    }
   ],
-  "key_file": "key.tsv",
+  "key_file": ["key.tsv", "homophones.tsv", "1687-09-10_fagel/indicator_9.tsv"],
   "notes": "No solution is claimed for the resolution of 28 November 1687, known in clear. The passage of the letter of 10 September 1687 is read here with its key; no clear text of it was found, which does not prove that none exists."
  }
 }

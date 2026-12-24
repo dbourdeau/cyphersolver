@@ -1,8 +1,10 @@
 # rusdorf1635: Rusdorf's letters from London, December 1635 to 1636, with number cipher (BSB Clm 10424, f. 219-251)
 
-Status: **decoded, not read; one test failed and one was inconclusive.** The key is proposed, not validated. Counted strictly, 323 of 578 cipher items are sure (55.9%). No second blind reading was made and no human has read the manuscript.
+Status: in progress. **Decoded, not read; one test failed and one was inconclusive.** The key is proposed, not validated. Counted strictly, 323 of 578 cipher items are sure (55.9%). No second blind reading was made and no human has read the manuscript.
 
 Before relying on this, two things were not done: no biography was searched for a clear text of these letters (two printed editions were, by OCR: nothing found, see Prior print), and views 484-491 were not opened for this work (an earlier survey saw no cipher there).
+
+The copies were made from images 800 pixels wide; the library serves 1,868. The review of PR #3402 (an AI agent) compared views 453 and 454 with the large images: all 97 cipher groups agree. The other views were not compared.
 
 Prepared with Claude agents, for Brice Dudout (23 Dec 2026). The working files are in French.
 

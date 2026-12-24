@@ -1,10 +1,10 @@
 # Hop to Fagel, Berlin, 31 August / 10 September 1687: the ciphered passage
 
-Cipher words in italics, the rest is in clear on the page (scan 39).
+Cipher words in italics, the rest is in clear on the page (scan 39). { } marks the one probable word.
 
-Dat particulierlyck in het Duytsche Ryck seer veel Princen waren van Roomsche religie, *eenige sonder religie, inuerende daermede de heeren hertogen van Brunswyck Lunenburgh*, en andere voor de selve niet het allerminste geseleert, *als het huys van Saxen*, en dat sijne C: F: Dt. *oock daerom te meer* sigh verplicht achte om ...
+Dat particulierlyck in het Duytsche Ryck seer veel Princen waren van Roomsche religie, *eenige sonder religie, {inuerende} daermede de heeren hertogen van Brunswyck Lunenburgh*, en andere voor de selve niet het allerminste geseleert, *als het huys van Saxen*, en dat sijne C: F: Dt. *oock daerom te meer* sigh verplicht achte om ...
 
-English, by a Claude agent: "That in the German Empire in particular very many princes were of the Roman religion, *some without religion, hinting thereby at the lords dukes of Brunswick-Lüneburg*, and others not in the least zealous for it, *such as the House of Saxony*, and that His Electoral Highness held himself *all the more, for that reason*, bound to ..."
+English, by a Claude agent: "That in the German Empire in particular very many princes were of the Roman religion, *some without religion, {hinting} thereby at the lords dukes of Brunswick-Lüneburg*, and others not in the least zealous for it, *such as the House of Saxony*, and that His Electoral Highness held himself *all the more, for that reason*, bound to ..."
 
 Count: 21 cipher words, 20 sure. The one probable word is *inuerende*. The letters are certain, the word is not: *innuerende* (hinting) with one n, or a slip for *infererende*. The sense is the same.
 

@@ -57,7 +57,7 @@
     "location": [
      "none"
     ],
-    "source": "None seen; not yet searched for: most of the volume was not opened."
+    "source": "None seen. After the first commit an agent looked through scans 0008-0445 at small size (about 570 pixels) and found none; one may have been missed."
    },
    "length": {
     "tokens": 39,
@@ -91,7 +91,7 @@
     "location": [
      "none"
     ],
-    "source": "None seen; not yet searched for: most of the volume was not opened."
+    "source": "None seen. After the first commit an agent looked through scans 0008-0445 at small size (about 570 pixels) and found none; one may have been missed."
    },
    "length": {
     "tokens": 10,
@@ -125,7 +125,7 @@
     "location": [
      "none"
     ],
-    "source": "None seen; not yet searched for: most of the volume was not opened."
+    "source": "None seen. After the first commit an agent looked through scans 0008-0445 at small size (about 570 pixels) and found none; one may have been missed."
    },
    "length": {
     "tokens": 106,
@@ -158,7 +158,7 @@
     "location": [
      "none"
     ],
-    "source": "None seen; not yet searched for: most of the volume was not opened."
+    "source": "None seen. After the first commit an agent looked through scans 0008-0445 at small size (about 570 pixels) and found none; one may have been missed."
    },
    "length": {
     "tokens": 444,
@@ -191,7 +191,7 @@
     "location": [
      "none"
     ],
-    "source": "None seen; not yet searched for: most of the volume was not opened."
+    "source": "None seen. After the first commit an agent looked through scans 0008-0445 at small size (about 570 pixels) and found none; one may have been missed."
    },
    "length": {
     "tokens": 425,
@@ -277,7 +277,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "Clear text of the time for scans 0006, 0007 and 0004 left (scans 0004-0006), found before the attempt and used for the key; and for scan 0076 (loose leaf on scan 0067), found after the reading. No key and no clear text found for the other pieces on 23 December 2026; most of the volume was not opened. The letters are known to historians: Levillain 2012 (https://journals.openedition.org/mcv/4682) cites and prints in part letters of inv. 417, but none of the cipher words read here.",
+   "where": "Clear text of the time for scans 0006, 0007 and 0004 left (scans 0004-0006), found before the attempt and used for the key; and for scan 0076 (loose leaf on scan 0067), found after the reading. No key and no clear text found for the other pieces on 23 December 2026; most of the volume was seen at small size only. The letters are known to historians: Levillain 2012 (https://journals.openedition.org/mcv/4682) cites and prints in part letters of inv. 417, but none of the cipher words read here.",
    "found": "before attempt",
    "used": true
   },
@@ -406,13 +406,13 @@
    },
    {
     "item": "Clear texts of 0014, 0016-0017, 0029-0030, 0052-0053 and 0074-0075",
-    "blocker": "not-attempted",
-    "detail": "Not yet searched for; scans 0067-0068 hold none of them."
+    "blocker": "workable",
+    "detail": "Scans 0008-0445 looked through once by an agent at small size: none found. A closer look, or another volume, could still give one."
    },
    {
     "item": "Rest of inv. 417",
-    "blocker": "not-attempted",
-    "detail": "Scans 0008-0012, 0020-0028, 0032-0050, 0055-0066, 0069-0072 and 0078 onwards not opened."
+    "blocker": "workable",
+    "detail": "Scans 0008-0012, 0020-0028, 0032-0050, 0055-0066, 0069-0072 and 0078 onwards seen at small size only."
    },
    {
     "item": "Name of the writer",
@@ -469,6 +469,7 @@
    },
    {
     "doc": "1674-07-09",
+    "reading_review": {"grade": "A", "by": "PR review of #3414 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read as sentences with the clear French around the cipher words: coherent, two probable words, and the English follows. Numbers not compared with the image."},
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "reading": "reading_fr.md",
@@ -484,6 +485,7 @@
    },
    {
     "doc": "slip-0052",
+    "reading_review": {"grade": "B", "by": "PR review of #3414 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read as sentences, French mixed with Dutch and some Latin: most items of news make sense, but 28 of 78 cipher words are only probable or not read, and the lines on the Swedish resident and on the design are weak. Raw, not a finished text. Numbers not compared with the image."},
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "reading": "reading_fr.md",
@@ -499,6 +501,7 @@
    },
    {
     "doc": "slip-0074",
+    "reading_review": {"grade": "A", "by": "PR review of #3414 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read as sentences and as a list of garrisons: coherent, with scattered probable words; the place names are towns of one region. The lines of scan 0074 compared with the image by the reviewing model: they agree. Scan 0075 was not compared."},
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "reading": "reading_fr.md",
@@ -514,6 +517,7 @@
    },
    {
     "doc": "slip-0076",
+    "reading_review": {"grade": "A", "by": "PR review of #3414 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read as sentences with the English: coherent, and it agrees with the clear text of the time on scan 0067, from which Comte is taken. Numbers not compared with the image."},
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "reading": "reading_fr.md",

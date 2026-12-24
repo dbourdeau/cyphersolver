@@ -1,6 +1,8 @@
 # Letters from Paris to Fagel's circle, 1674-1675 (Nationaal Archief 3.01.18 inv. 417)
 
-Nationaal Archief, The Hague, archive of the Grand Pensionary Gaspar Fagel, NL-HaNA 3.01.18, inv. 417. A correspondent in Paris writes in French mixed with Dutch and hides words in numbers. His name was not found. Some letters open "Madame", others "Monsieur"; two leaves are addressed to Fagel.
+Status: in progress (23 December 2026: 155 of 208 cipher words are certain, under 80%, and the gaps can still be worked on).
+
+Nationaal Archief, The Hague, archive of the Grand Pensionary Gaspar Fagel, NL-HaNA 3.01.18, inv. 417. A correspondent in Paris writes in French mixed with Dutch and hides words in numbers. The writer's name was not found. Some letters open "Madame", others "Monsieur"; two leaves are addressed to Fagel.
 
 **What is new and what is not**
 
@@ -9,7 +11,7 @@ Nationaal Archief, The Hague, archive of the Grand Pensionary Gaspar Fagel, NL-H
 - **Already known in clear:** scan 0006 (slip), scan 0007 (letter, about 4 May 1674) and four cipher lines on scan 0004 left. The clear text of the time is on scans 0004 right, 0005 and 0006. No solution is claimed for them.
 - **Also known in clear at the time:** the slip on scan 0076. Its clear text, in another hand, is on a loose leaf on scan 0067. We found it after reading the slip. It is no longer counted as a new reading.
 - **The key** is taken from the slip and its clear text. We did not find it published.
-- **Read with that key, no clear text seen:** scans 0014, 0016-0017, 0029-0030, 0052-0053, 0074-0075. **Most of the volume was not opened**, and 0076 shows that a clear text may exist. Of 208 cipher words, 155 are certain (75%), 52 probable, 1 not read.
+- **Read with that key, no clear text seen:** scans 0014, 0016-0017, 0029-0030, 0052-0053, 0074-0075. **Most of the volume was seen at small size only**, and 0076 shows that a clear text may exist. Of 208 cipher words, 155 are certain (75%), 52 probable, 1 not read.
 - **The key passed one test and failed a second** (scan 0019, 83.3% for a threshold of 90%). See "Tests".
 - **0014 and 0016-0017 are "decoded, not read":** fewer than 60% of their cipher words are certain.
 
@@ -146,18 +148,28 @@ Claude Opus agents, from images about 4,400 pixels wide, two blind copies of eve
 - DECODE public list, titles read: "Fagel" (90 records), "3.01.18" (85), "1674" (36), "1675" (4). No record of 3.01.18 inv. 417 or of letters from Paris to Fagel in these years.
 - Literature, searched in part: Levillain 2012 (above), found after the reading was frozen. Ravaisson, *Archives de la Bastille*, vol. 7, Cauzé de Nazelle's memoirs (ed. Daudet, 1899) and L. Matte (1910) were searched as machine-read text for the names in the letters: nothing, inconclusive because the text is poor.
 - **Not seen:** Klaus Malettke, *Opposition und Konspiration unter Ludwig XIV. Studien zu Kritik und Widerstand gegen System und Politik des französischen Königs während der ersten Hälfte seiner persönlichen Regierung*, Göttingen, Vandenhoeck & Ruprecht, 1976 (Veröffentlichungen des Max-Planck-Instituts für Geschichte 49), pp. 360-368. According to Levillain (notes 86 and 90), these pages print two memoirs from another Fagel archive, NA 1.10.29 inv. 447 (nos. 55 and 52), not letters of inv. 417.
-- Not checked: Cryptiana, HCPortal, other studies of the Dutch agents in France in 1674.
-- Views opened: 0004-0007, 0013-0019, 0029-0031, 0051-0054, 0067-0068, 0073-0077. Not opened: 0008-0012, 0020-0028, 0032-0050, 0055-0066, 0069-0072, 0078 onwards.
+- HCPortal AI register: searched at the review of #3414, no record of these letters.
+- Not checked: Cryptiana, other studies of the Dutch agents in France in 1674.
+- Views opened at full size: 0004-0007, 0013-0019, 0029-0031, 0051-0054, 0067-0068, 0073-0077. The others from 0008 to 0445 were looked through once by an agent at small size (about 570 pixels each) after the readings: no clear text of these pieces and no other glossed page seen.
 
 Photographs: Nationaal Archief. No image is copied here.
 
 ## Remaining gaps
 
 - 52 probable words and 1 not read, 0076 left out - blocker: workable; a person could compare the 28 open numbers with the images (36 with 0076).
-- **Clear texts of 0014, 0016-0017, 0029-0030, 0052-0053 and 0074-0075: not yet searched for.** Scans 0067-0068 hold none of them. No other view had been set aside as a possible clear text. Blocker: not-attempted.
+- **Clear texts of 0014, 0016-0017, 0029-0030, 0052-0053 and 0074-0075: none found.** Scans 0008-0445 were looked through once at small size. Blocker: workable; a closer look, or another volume, could still give one.
 - The table has not passed a test since it was extended. Blocker: workable; a clear text of another piece would allow one.
-- The rest of the volume - blocker: not-attempted.
+- The rest of the volume, seen at small size only - blocker: workable.
 - The writer's name - not identified after a partial search of the literature; Levillain 2012 leaves him anonymous. Blocker: workable; compare the hands and look for a signature or receipts in the unopened scans.
+
+## Escalation
+
+- [x] siblings: the cipher pieces on the views opened at full size are copied; whether the look at small size showed others is not recorded
+- [x] clear-pages: scans 0008-0445 looked through once at small size; clear texts found for 0006, 0007, 0004 left and 0076 only
+- [x] known-keys: every key file of the repository compared, none agrees
+- [ ] print: Malettke 1976 not seen; other studies of the Dutch agents not searched
+- [ ] key-rebuild: 154 and 168 are in doubt, and the extended table has not passed a test
+- [ ] retry: 28 open numbers to be compared with the images by a person
 
 ## Files
 

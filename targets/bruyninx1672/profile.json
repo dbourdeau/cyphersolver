@@ -233,12 +233,18 @@
    "transcription",
    "key recovered"
   ],
-  "provenance": "mixed",
+  "provenance": "contributed",
   "verification": [
    "matched control",
    "key confirms"
   ],
   "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-23",
+    "note": "The three letters, found in the volumes of the Nationaal Archief; not in the catalogue, the leads or na_hits.jsonl."
+   },
    {
     "who": "contemporary",
     "role": "key or decipherment used",
@@ -256,6 +262,7 @@
   "texts": [
    {
     "doc": "bruyninx",
+    "reading_review": {"grade": "B", "by": "PR review of #3410 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read as sentences with the clear text around them and with the English: the argument is coherent, but eight of 26 cipher words are holes or only probable and one passage (eexm) gives no word. All numbers on view 0026 compared with the image by the reviewing model: no difference; view 0027 was not compared."},
     "label": "Bruyninx, Vienna, 14 February 1672",
     "language": "nl",
     "state": "read in part",
@@ -286,6 +293,7 @@
    },
    {
     "doc": "rumpf",
+    "reading_review": {"grade": "A", "by": "PR review of #3410 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Four cipher words in clear sentences: they fit, and the opening numbers give them with nothing tried. Images not opened at this review."},
     "label": "Rumpf, Paris, 25 November 1672",
     "language": "nl",
     "state": "read in part",
