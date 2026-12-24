@@ -107,7 +107,7 @@
     {
       "date": "2026-12-22",
       "kind": "sibling key",
-      "what": "Deciphered 864 payload digits via 26-column SWET Order 049 permutation [3, 17, 1, 6, 23, 20, 19, 15, 18, 2, 12, 9, 21, 22, 4, 11, 5, 16, 7, 24, 25, 10, 13, 8, 14, 0] and Craig Vander Galien's unchanged targets/swet1921/key.tsv table, recovering 78/106 exact Russian words (73.58%) and 397/429 exact scored pairs (92.5%).",
+      "what": "Deciphered 864 payload digits via 26-column SWET Order 049 permutation [3, 17, 1, 6, 23, 20, 19, 15, 18, 2, 12, 9, 21, 22, 4, 11, 5, 16, 7, 24, 25, 10, 13, 8, 14, 0] and Craig Vander Galien's unchanged targets/swet1921/key.tsv table, recovering 80/106 exact Russian words (75.47%) and 400/429 exact scored pairs (93.2%).",
       "result": "worked",
       "technique": [
         "key-structure hypothesis"
@@ -127,7 +127,7 @@
     "class": "read in part",
     "key": "not applicable",
     "method": "read with known key",
-    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged together with 26-column SWET Order 049 permutation [3, 17, 1, 6, 23, 20, 19, 15, 18, 2, 12, 9, 21, 22, 4, 11, 5, 16, 7, 24, 25, 10, 13, 8, 14, 0]; 78 of 106 cipher words are exact (73.58%, 397/429 scored pairs exact = 92.5%, 0.0% unmarked differences).",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged together with 26-column SWET Order 049 permutation [3, 17, 1, 6, 23, 20, 19, 15, 18, 2, 12, 9, 21, 22, 4, 11, 5, 16, 7, 24, 25, 10, 13, 8, 14, 0]; 80 of 106 cipher words are exact (75.47%, 400/429 scored pairs exact = 93.2%, 0.0% unmarked differences).",
     "contribution": [
       "transcription",
       "sender or date identified"
@@ -142,7 +142,7 @@
     "validation": {
       "date": "2026-12-22",
       "verdict": "pass",
-      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check via prefix-free reversible Latin encoding (78/106 exact words = 73.6%, 397/429 exact pairs = 92.5%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 7.66 / 11.96 / 11.74, 0/5000 exceedances)."
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check via prefix-free reversible Latin encoding (80/106 exact words = 75.5%, 400/429 exact pairs = 93.2%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 7.66 / 11.96 / 11.74, 0/5000 exceedances)."
     },
     "credits": [
       {
@@ -170,15 +170,15 @@
     ],
     "gaps": [
       {
-        "item": "28 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet",
+        "item": "26 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet",
         "blocker": "illegible",
         "detail": "Single-witness Polish radio-intercept copy in I_301_8_660_5.pdf pp. 15-17 with no parallel NARA M316 or Moscow outgoing copy staged"
       }
     ],
-    "fraction_read": 0.7358,
+    "fraction_read": 0.7547,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 26-column Order 049: 78 of 106 cipher words exact (73.58%), 28 marked/unread, 0 unmarked (397/429 scored pairs exact = 92.5%).",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 26-column Order 049: 80 of 106 cipher words exact (75.47%), 26 marked, 0 unmarked (400/429 scored pairs exact = 93.2%).",
     "key_file": [
       "key.tsv",
       "key.json"
@@ -195,9 +195,9 @@
         "translation": "translation.md",
         "language": "ru",
         "state": "read in part",
-        "read_share": 0.735849,
+        "read_share": 0.754717,
         "cipher_words": 106,
-        "holes": 28,
+        "holes": 26,
         "summary": "Recovers the complete 187-group (864-payload-digit) Polish CAW-WBH witness of Berlin-to-Moscow SWET Radiogram Nr 371 of 13 May 1921 (whose NARA M316 counterpart was previously only an unread 104-digit stub in swet1921/NOTES.md): Yuri Lutovinov reports to Georgy Chicherin on Czech press alarm over Korfanty's Third Silesian Uprising, citing Karel Kramář's Národní listy on fears for Teschen (Cieszyn) Silesia and involvement of the Little Entente, as well as a Polish Foreign Ministry bulletin complaining that Czechoslovak envoys in Berlin and London favor awarding Upper Silesia to Germany."
       }
     ]

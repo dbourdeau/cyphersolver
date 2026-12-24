@@ -1,19 +1,19 @@
 # kopp1921no176: Georgy Chicherin to Viktor Kopp, Moscow to Berlin, 5 May 1921: SWET Radiogram Nr 176 (Moscow Nr 2098/s) from Mikhail Kobetsky to Comrade Thomas conveying the Comintern Small Bureau's decision to convene the Communist Youth International Congress alongside the Third Comintern Congress (CAW-WBH I.301.8.660/4 pp. 71-72, catalogue 9089)
 
-Status: read in part (strict cipher-word share `30 / 54 = 55.56%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 26-column SWET Order `011`; `207 / 238 = 87.0%` exact scored digit pairs).
+Status: read in part (strict cipher-word share `39 / 53 = 73.58%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 26-column SWET Order `011`; `218 / 238 = 91.6%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
 Recorded in `Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF pp. 71-72` (`I_301_8_660_4.pdf`, PDF pp. `71-72`):
 
-- **Clear heading:** `de moscou nr 54 w 118 – berlin massenstrasse 9 – kopp nr 176 swet - kopp - nr 176 swet`
-- **Clear closing:** `tschitscherin 5 mai 1921 nr 2098/s ar`
+- **Clear heading:** `de moscou nr 54 w 118 - berlin massenstrasse 9 - kopp nr 176 swet`
+- **Clear closing:** `5 maj 1921 nr 2098/s tschitscherin ar -`
 
 Relayed via Georgy Chicherin and Viktor Kopp (Nr 176 / 2098-s), Mikhail Kobetsky instructs Comrade Thomas (Jacob Reich) in Berlin to inform the Berlin-based Executive Committee of the Communist Youth International (KIM, led by Willi Münzenberg) that the Comintern Small Bureau regrets their dispute over moving the Youth Congress from Germany to Moscow and advises convening the Second KIM Congress in Moscow concurrently with the Third Comintern Congress.
 
 ### Deciphered Russian Text (`reading.md`)
 
-> От "Кобецко[го]" для "Томаса" Передаите Испо[л]кому м[о]лодежи зпт [что] Малое Б[ю]ро очен[ь] сожалеет создавшемся конф[ли]кте зпт которого И[с]полком Ко[м]интерна отнюд[ь] не и[ск]ал. [В]виду кратко[с]ти сро[ка] Малое Б[ю]ро решается дать Исполкому моло[деж]и совет [на]значить конгресс м[о]лодежи одновременно [с] [Т]ретьим конгрессом Коминтерна. [Малое] Бюро просит п[р]ис[ла]ть срочно одного или двух представителеи д[л]я подго[тов]ки конгресса [нр] [...]
+> От "Кобецко[го]" для "Томаса" Передаите Исполкому молодежи зпт что Малое Бюро очень сожалеет создавшемся конф[ли]кте зпт которого И[с]полком Ко[м]интерна отнюдь не и[ск]ал. Ввиду кратко[с]ти сро[ка] Малое Б[ю]ро решается дать Исполкому моло[деж]и совет [на]значить конгресс молодежи одновременно [с] [Т]ретьим конгрессом Коминтерна. [Малое] Бюро просит прислать срочно одного или двух представителеи д[л]я подго[тов]ки конгресса [нр] ...
 
 ### English Translation (`translation.md`)
 
@@ -35,7 +35,7 @@ Relayed via Georgy Chicherin and Viktor Kopp (Nr 176 / 2098-s), Mikhail Kobetsky
 
 ## Remaining gaps
 
-- 24 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 71-72 with no parallel NARA M316 or Moscow outgoing copy staged
+- 14 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 71-72 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 

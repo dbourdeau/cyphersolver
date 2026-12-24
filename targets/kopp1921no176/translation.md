@@ -1,7 +1,7 @@
 # English Translation: Georgy Chicherin to Viktor Kopp, Moscow to Berlin, 5 May 1921: SWET Radiogram Nr 176 (Moscow Nr 2098/s) from Mikhail Kobetsky to Comrade Thomas conveying the Comintern Small Bureau's decision to convene the Communist Youth International Congress alongside the Third Comintern Congress (CAW-WBH I.301.8.660/4 pp. 71-72, catalogue 9089)
 
-- **Clear heading:** `de moscou nr 54 w 118 – berlin massenstrasse 9 – kopp nr 176 swet - kopp - nr 176 swet`
-- **Clear closing:** `tschitscherin 5 mai 1921 nr 2098/s ar`
+- **Clear heading:** `de moscou nr 54 w 118 - berlin massenstrasse 9 - kopp nr 176 swet`
+- **Clear closing:** `5 maj 1921 nr 2098/s tschitscherin ar -`
 
 ## Translation
 

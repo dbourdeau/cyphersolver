@@ -1,6 +1,6 @@
 # litvinov1921no172: Georgy Chicherin to Maxim Litvinov, Moscow to Berlin, 4 May 1921: SWET Radiogram Nr 172 (Moscow Nr 20/53/s) enquiring after Sheinman and Kopp and relaying an INO-Cheka report barring Engineer Anchits from Soviet missions after criticizing the refusal to greet the Kronstadt rebels (CAW-WBH I.301.8.660/4 p. 73, catalogue 9090)
 
-Status: read in part (strict cipher-word share `31 / 41 = 75.61%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 21-column SWET Order `080`; `166 / 179 = 92.7%` exact scored digit pairs).
+Status: read in part (strict cipher-word share `32 / 41 = 78.05%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 21-column SWET Order `080`; `169 / 179 = 94.4%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -13,7 +13,7 @@ Moscow NKID dispatch Nr 172 (20/53/s) to Maxim Litvinov at Maassenstrasse 9 in B
 
 ### Deciphered Russian Text (`reading.md`)
 
-> Почему нет сведении о приезде Шеин[мана] [и] где Копп. Иновече[к]а сообщает инженер Анчиц на собрании ин[же]неров в Берлине по поводу [Крон]штадтского восстания выражал недовольство вви[д]у [отказа] собрания пос[ла]ть при[ве]тствие [восставшим]. Иновечека указывает на недопустимость дальнеишеи службы инженера Анчица в наших миссиях
+> Почему нет сведении о приезде Шеин[мана] [и] где Копп. Иновече[к]а сообщает инженер Анчиц на собрании ин[же]неров в Берлине по поводу [Крон]штадтского восстания выражал недовольство ввиду [отказа] собрания пос[ла]ть при[ве]тствие [восставшим]. Иновечека указывает на недопустимость дальнеишеи службы инженера Анчица в наших миссиях
 
 ### English Translation (`translation.md`)
 
@@ -36,7 +36,7 @@ Moscow NKID dispatch Nr 172 (20/53/s) to Maxim Litvinov at Maassenstrasse 9 in B
 
 ## Remaining gaps
 
-- 10 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 73 with no parallel NARA M316 or Moscow outgoing copy staged
+- 9 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 73 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 

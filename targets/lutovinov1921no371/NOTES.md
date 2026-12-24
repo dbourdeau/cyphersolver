@@ -1,6 +1,6 @@
 # lutovinov1921no371: Yuri Lutovinov to Georgy Chicherin, Berlin to Moscow, 13 May 1921: Complete 864-digit SWET Radiogram Nr 371 on the Czech press, Karel Kramář's Národní listy, Teschen Silesia, the Little Entente, and Czechoslovak diplomatic backing for Germany during the Third Silesian Uprising (CAW-WBH I.301.8.660/5 pp. 15-17, catalogue 6541)
 
-Status: read in part (strict cipher-word share `78 / 106 = 73.58%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 26-column SWET Order `049`; `397 / 429 = 92.5%` exact scored digit pairs).
+Status: read in part (strict cipher-word share `80 / 106 = 75.47%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 26-column SWET Order `049`; `400 / 429 = 93.2%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -13,7 +13,7 @@ Recovers the complete 187-group (864-payload-digit) Polish CAW-WBH witness of Be
 
 ### Deciphered Russian Text (`reading.md`)
 
-> Прод след номе[р]а три се[м]ь один. Такую же позицию заняла и вся чешская пресса считающая что силе[з]ские события являются угрозою [д]ля безопасности Чехосло[в]акии орган Крамар[ж]а "Народни [листы]" [вы]ражает опасени[е] что в случае удачи [силезского] востания надо ож[и]дать таких же собы[тии] и в Теш[и]нскои Си[ле]зии с поте[р]ею которои Польша до си[х] пор не примирилась. Та же газета полагает [ч]то ра[зре]шение силезс[ко]го вопроса должно быть произведено по соглашению с Малои Антантои. Бюль Польмин [у]казывает на открыт[о] [в]раждебное отношение Чехпра и его [а]ген[то]в за границе[и] особено [п]осланников в Берлин и Лондон высказывающихся за признание Силезии Германии. В настоящии момент [т]ру[д]но пред[ви]деть какои нибудь выход из создавше[го]ся [по]ложения. Прод след[а]
+> Прод след номе[р]а три се[м]ь один. Такую же позицию заняла и вся чешская пресса считающая что силе[з]ские события являются угрозою [д]ля безопасности Чехосло[в]акии орган Крамаржа "Народни [листы]" [вы]ражает опасени[е] что в случае удачи [силезского] востания надо ож[и]дать таких же собы[тии] и в Теш[и]нскои Силезии с поте[р]ею которои Польша до си[х] пор не примирилась. Та же газета полагает [ч]то ра[зре]шение силезс[ко]го вопроса должно быть произведено по соглашению с Малои Антантои. Бюль Польмин [у]казывает на открыт[о] [в]раждебное отношение Чехпра и его [а]ген[то]в за границе[и] особено [п]осланников в Берлин и Лондон высказывающихся за признание Силезии Германии. В настоящии момент [т]ру[д]но пред[ви]деть какои нибудь выход из создавше[го]ся [по]ложения. Прод следа
 
 ### English Translation (`translation.md`)
 
@@ -36,7 +36,7 @@ Recovers the complete 187-group (864-payload-digit) Polish CAW-WBH witness of Be
 
 ## Remaining gaps
 
-- 28 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_5.pdf pp. 15-17 with no parallel NARA M316 or Moscow outgoing copy staged
+- 26 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_5.pdf pp. 15-17 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 

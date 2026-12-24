@@ -1,19 +1,19 @@
 # kopp1921no175: Lev Karakhan to Viktor Kopp, Moscow to Berlin, 5 May 1921: SWET Radiogram Nr 175 (Moscow Nr 2092) from Grigory Zinoviev to Comrade Thomas proposing to withhold Mátyás Rákosi and Gyula Alpári from the Czechoslovak Communist Congress due to tensions with Muna, Hula, and Zápotocký (CAW-WBH I.301.8.660/4 pp. 70-71, catalogue 9088)
 
-Status: read in part (strict cipher-word share `50 / 64 = 78.12%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 22-column SWET Order `090r`; `213 / 236 = 90.3%` exact scored digit pairs).
+Status: read in part (strict cipher-word share `52 / 64 = 81.25%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 22-column SWET Order `090r`; `215 / 236 = 91.1%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
 Recorded in `Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF pp. 70-71` (`I_301_8_660_4.pdf`, PDF pp. `70-71`):
 
-- **Clear heading:** `nr 84 w 114 - berlin maassenstrasse neun - kopp - nr 175 swet`
-- **Clear closing:** `5 maja 1921 nr 2092 - karachan ar`
+- **Clear heading:** `de moscou nr 53 w 116 - berlin massenstrasse 9. kopp nr 175 swet`
+- **Clear closing:** `5 maja 1921 nr 2092 - karachen ar`
 
 Confirmed signed by Lev Karakhan (Nr 2092, resolving the catalogue's tentative attribution), this Moscow-to-Berlin SWET wire relays an urgent Comintern directive from Chairman Grigory Zinoviev to Comrade Thomas (Jacob Reich) ahead of the May 14–16, 1921 Founding Congress of the Communist Party of Czechoslovakia: because Comintern emissaries Mátyás Rákosi and Gyula Alpári had alienated Czech leaders Alois Muna, Břetislav Hula, and Antonín Zápotocký, the Small Bureau proposes keeping Rákosi and Alpári away from Czechoslovakia and sending the Spanish delegate or Paul Werner (Paul Frölich) instead so as to win a congress majority even at the cost of major personal concessions.
 
 ### Deciphered Russian Text (`reading.md`)
 
-> Для [То]маса от Зиновьева. Ввиду [то]го что у Ракоши и Альпари обострились отношения с Мунои зпт Гулои зпт Запотоцким и другими зпт Малое Бюро предлагает Ракоши [и] Аль[п]ари Чехословакию и на сезд не посылать зпт а дать на сезде испанцу [...] или Пау[лю] [Ве]рнеру по сеи обстано[в]ке нам краине важно завоевать бо[ль]шин[ство] на чехословацком сез[де] да[же] [ценои] значительны[х] личных уступок. Нр [сто] три четы[ре]
+> Для Томаса от Зиновьева. Ввиду [то]го что у Ракоши и Альпари обострились отношения с Мунои зпт Гулои зпт Запотоцким и другими зпт Малое Бюро предлагает Ракоши [и] Аль[п]ари Чехословакию и на сезд не посылать зпт а дать на сезде испанцу [...] или Пау[лю] [Ве]рнеру по сеи обстано[в]ке нам краине важно завоевать бо[ль]шин[ство] на чехословацком сез[де] даже [ценои] значительны[х] личных уступок. Нр [сто] три четы[ре]
 
 ### English Translation (`translation.md`)
 
@@ -23,7 +23,7 @@ Confirmed signed by Lev Karakhan (Nr 2092, resolving the catalogue's tentative a
 ## 2. Cryptographic Framing, Dual Indicators, and Statistical Verification
 
 - **Raw token count:** `103` five-digit groups (`515` inked digits, `103` distinct groups), starting with opener `86420` and periodic 25-group counters at zero-based indices `[25, 51, 77]`.
-- **SWET Order `090r` (width `22`):** Column readout permutation `wire_block_to_grid_col_zero_based = [20, 16, 9, 11, 5, 13, 2, 21, 12, 17, 8, 1, 10, 15, 19, 0, 14, 4, 6, 7, 3, 18]` with terminal zero fill `1`, yielding `474` payload digits (`237` digit pairs).
+- **SWET Order `090r` (width `22`, identical to the `090b` order of no. 590 in issue `#3005`):** Column readout permutation `wire_block_to_grid_col_zero_based = [20, 16, 9, 11, 5, 13, 2, 21, 12, 17, 8, 1, 10, 15, 19, 0, 14, 4, 6, 7, 3, 18]` with terminal zero fill `1`, yielding `474` payload digits (`237` digit pairs).
 - **Three 5,000-trial random permutation controls (`control.py`):** Evaluated on a strictly disjoint historical Russian Cyrillic 3-gram corpus (excluding all Batch 56/57 SWET targets and `swet1921`):
   1. 96-cell substitution-table permutation control: `z = 4.43`, `0 / 5000` exceedances.
   2. `22`-column transposition permutation control: `z = 6.65`, `0 / 5000` exceedances.
@@ -31,12 +31,12 @@ Confirmed signed by Lev Karakhan (Nr 2092, resolving the catalogue's tentative a
 
 ## Transcription doubts
 
-- Decoded under refined 22-column Order `090r` (`[20,16,9,11,5,13,2,21,12,17,8,1,10,15,19,0,14,4,6,7,3,18]`, exchanging adjacent columns `3` and `7` relative to July witness `369`, raising the DVP 4-gram score from `-0.4402` to `+0.2245` across `474` payload digits, `fill=1`) — read: as inked on Polish intercept sheet (bracketed in `reading.md`); checked: image, decode.
+- Decoded under 22-column Order `090r` (the `090b` order of no. 590 in issue `#3005`) (`[20,16,9,11,5,13,2,21,12,17,8,1,10,15,19,0,14,4,6,7,3,18]`, exchanging adjacent columns `3` and `7` relative to July witness `369`, raising the DVP 4-gram score from `-0.4402` to `+0.2245` across `474` payload digits, `fill=1`) — read: as inked on Polish intercept sheet (bracketed in `reading.md`); checked: image, decode.
 - Pair `93` hits unassigned code `61` between `Ракоши` and `Аль[п]ари`; pairs `135–140` (`иж.дту`, a proper name or verb after `испанцу`) remain unread `[...]`; 13 words with single-digit wireless slips are bracketed — read: as inked on Polish intercept sheet (bracketed in `reading.md`); checked: image, decode.
 
 ## Remaining gaps
 
-- 14 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 70-71 with no parallel NARA M316 or Moscow outgoing copy staged
+- 12 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 70-71 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 

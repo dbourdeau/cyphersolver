@@ -70,9 +70,9 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
+      "exists": "online",
       "found": "not found",
-      "where": "Checked all 115 dispatches in targets/swet1921/ (NOTES.md, profile.json, catalogue.tsv, wires.json, reserve.json), swet1921_latin, repository PRs/Issues, and DVP SSSR vol. IV; catalogue #9095 is absent from all prior solutions.",
+      "where": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (David Oranchak, 21 December 2026, linked from issue #3005)",
       "used": false
     },
     "inputs": [
@@ -107,7 +107,7 @@
     {
       "date": "2026-12-22",
       "kind": "sibling key",
-      "what": "Deciphered 468 payload digits via 23-column SWET Order 051 permutation [18, 0, 14, 1, 13, 9, 12, 15, 19, 6, 7, 11, 8, 4, 5, 16, 20, 10, 21, 2, 17, 3, 22] and Craig Vander Galien's unchanged targets/swet1921/key.tsv table, recovering 41/55 exact Russian words (74.55%) and 219/234 exact scored pairs (93.6%).",
+      "what": "Deciphered 468 payload digits via 23-column SWET Order 051 permutation [18, 0, 14, 1, 13, 9, 12, 15, 19, 6, 7, 11, 8, 4, 5, 16, 20, 10, 21, 2, 17, 3, 22] and Craig Vander Galien's unchanged targets/swet1921/key.tsv table, recovering 44/55 exact Russian words (80.00%) and 222/234 exact scored pairs (94.9%).",
       "result": "worked",
       "technique": [
         "key-structure hypothesis"
@@ -127,7 +127,7 @@
     "class": "read in part",
     "key": "not applicable",
     "method": "read with known key",
-    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged together with 23-column SWET Order 051 permutation [18, 0, 14, 1, 13, 9, 12, 15, 19, 6, 7, 11, 8, 4, 5, 16, 20, 10, 21, 2, 17, 3, 22]; 41 of 55 cipher words are exact (74.55%, 219/234 scored pairs exact = 93.6%, 0.0% unmarked differences).",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged together with 23-column SWET Order 051 permutation [18, 0, 14, 1, 13, 9, 12, 15, 19, 6, 7, 11, 8, 4, 5, 16, 20, 10, 21, 2, 17, 3, 22]; 44 of 55 cipher words are exact (80.00%, 222/234 scored pairs exact = 94.9%, 0.0% unmarked differences).",
     "contribution": [
       "transcription",
       "sender or date identified"
@@ -142,7 +142,7 @@
     "validation": {
       "date": "2026-12-22",
       "verdict": "pass",
-      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check via prefix-free reversible Latin encoding (41/55 exact words = 74.5%, 219/234 exact pairs = 93.6%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 6.38 / 10.04 / 9.96, 0/5000 exceedances)."
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check via prefix-free reversible Latin encoding (44/55 exact words = 80.0%, 222/234 exact pairs = 94.9%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 6.38 / 10.04 / 9.96, 0/5000 exceedances)."
     },
     "credits": [
       {
@@ -166,19 +166,25 @@
         "role": "solution",
         "date": "2026-12-22",
         "note": "Transcribed 103 groups from I_301_8_660_4.pdf pp. 106-107, aligned SWET counters and dual indicators, applied 23-column SWET Order 051 permutation [18, 0, 14, 1, 13, 9, 12, 15, 19, 6, 7, 11, 8, 4, 5, 16, 20, 10, 21, 2, 17, 3, 22] with frozen swet1921/key.tsv, established the Russian reading and historical context, and built reversible-Latin replay and 5,000-trial controls (with AI assistance (Gemini))"
+      },
+      {
+        "who": "oranchak",
+        "role": "prior solution",
+        "date": "2026-12-21",
+        "note": "David Oranchak published readings, transcripts, and column orders on 21 December 2026 (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen, issue #3005); our independent transcription and solve did not use that page."
       }
     ],
     "gaps": [
       {
-        "item": "14 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet",
+        "item": "11 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet",
         "blocker": "illegible",
         "detail": "Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 106-107 with no parallel NARA M316 or Moscow outgoing copy staged"
       }
     ],
-    "fraction_read": 0.7455,
+    "fraction_read": 0.8,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 23-column Order 051: 41 of 55 cipher words exact (74.55%), 14 marked/unread, 0 unmarked (219/234 scored pairs exact = 93.6%).",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 23-column Order 051: 44 of 55 cipher words exact (80.00%), 11 marked, 0 unmarked (222/234 scored pairs exact = 94.9%).",
     "key_file": [
       "key.tsv",
       "key.json"
@@ -195,9 +201,9 @@
         "translation": "translation.md",
         "language": "ru",
         "state": "read in part",
-        "read_share": 0.745455,
+        "read_share": 0.8,
         "cipher_words": 55,
-        "holes": 14,
+        "holes": 11,
         "summary": "Georgy Chicherin instructs Maxim Litvinov in Berlin to inform Soviet diplomat Stefan Bratman-Brodowski to take the draft Soviet-Norwegian trade treaty (sent by courier) as the model for concluding an analogous agreement with Switzerland, obtain a Swiss visa to open negotiations, and report whether his existing mandate suffices."
       }
     ]

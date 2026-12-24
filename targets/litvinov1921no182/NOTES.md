@@ -1,6 +1,6 @@
 # litvinov1921no182: Georgy Chicherin to Maxim Litvinov, Moscow to Berlin, 7 May 1921: SWET Radiogram Nr 182 (Moscow Nr 2159/s) instructing Stefan Bratman-Brodowski to use the draft treaty with Norway as a model for negotiating a Soviet-Swiss treaty and inquiring whether an additional mandate is needed (CAW-WBH I.301.8.660/4 pp. 106-107, catalogue 9095)
 
-Status: read in part (strict cipher-word share `41 / 55 = 74.55%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 23-column SWET Order `051`; `219 / 234 = 93.6%` exact scored digit pairs).
+Status: read in part (strict cipher-word share `44 / 55 = 80.00%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 23-column SWET Order `051`; `222 / 234 = 94.9%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -13,7 +13,7 @@ Georgy Chicherin instructs Maxim Litvinov in Berlin to inform Soviet diplomat St
 
 ### Deciphered Russian Text (`reading.md`)
 
-> Передаите "Бродовскому["] [п]усть он возьмет за образец [на]ш проект д[о]говора с "Норвегие[и]" посланныи курьером на тех же основаниях на[до] заключ[а]ть догово[р] с[о] Швеицариеи "п[у]сть он пол[у]чит визу руководствуя[с]ь указанными в его письме соображениями и едет в "Швеицари[ю]" д[л]я ведения переговоров о договоре. Сообщите достаточен ли имеющиися у него мандат или надо с к[у]рьером послать дополните[ль]ныи
+> Передаите "Бродовскому" [п]усть он возьмет за образец [на]ш проект д[о]говора с "Норвегиеи" посланныи курьером на тех же основаниях на[до] заключ[а]ть догово[р] с[о] Швеицариеи "п[у]сть он получит визу руководствуясь указанными в его письме соображениями и едет в "Швеицари[ю]" д[л]я ведения переговоров о договоре. Сообщите достаточен ли имеющиися у него мандат или надо с к[у]рьером послать дополните[ль]ныи
 
 ### English Translation (`translation.md`)
 
@@ -36,7 +36,7 @@ Georgy Chicherin instructs Maxim Litvinov in Berlin to inform Soviet diplomat St
 
 ## Remaining gaps
 
-- 14 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 106-107 with no parallel NARA M316 or Moscow outgoing copy staged
+- 11 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 106-107 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 

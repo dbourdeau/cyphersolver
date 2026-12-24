@@ -1,7 +1,7 @@
 # English Translation: Lev Karakhan to Viktor Kopp, Moscow to Berlin, 5 May 1921: SWET Radiogram Nr 175 (Moscow Nr 2092) from Grigory Zinoviev to Comrade Thomas proposing to withhold Mátyás Rákosi and Gyula Alpári from the Czechoslovak Communist Congress due to tensions with Muna, Hula, and Zápotocký (CAW-WBH I.301.8.660/4 pp. 70-71, catalogue 9088)
 
-- **Clear heading:** `nr 84 w 114 - berlin maassenstrasse neun - kopp - nr 175 swet`
-- **Clear closing:** `5 maja 1921 nr 2092 - karachan ar`
+- **Clear heading:** `de moscou nr 53 w 116 - berlin massenstrasse 9. kopp nr 175 swet`
+- **Clear closing:** `5 maja 1921 nr 2092 - karachen ar`
 
 ## Translation
 

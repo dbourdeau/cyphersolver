@@ -1,19 +1,19 @@
 # kopp1921no270: Viktor Kopp (for Fedorovsky) to Georgy Chicherin and Narkomtrud Alexander Shliapnikov/Schmidt, Berlin to Moscow, 19 April 1921: SWET Radiogram Nr 270 on a Reichsauswanderungsamt mission by Langer and 20 named German specialists (63 persons) departing for Russia (CAW-WBH I.301.8.660/4 pp. 17-19, catalogue 9071)
 
-Status: read in part (strict cipher-word share `49 / 74 = 66.22%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 21-column SWET Order `096`; `333 / 380 = 87.6%` exact scored digit pairs).
+Status: read in part (strict cipher-word share `50 / 74 = 67.57%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 21-column SWET Order `096`; `335 / 380 = 88.2%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
 Recorded in `Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF pp. 17-19` (`I_301_8_660_4.pdf`, PDF pp. `17-19`):
 
-- **Clear heading:** `berlin w 180 - tschitscherin moskau - funkspruch nr 270 vom 19 april 1921 swet`
-- **Clear closing:** `kopp ar (Toruń 3172)`
+- **Clear heading:** `nr 306 berlin w 177 - tschitscherin moskau - funkspruch nr 270 vom 19 april 1921 swet`
+- **Clear closing:** `- kopp ar -`
 
 Relayed by Viktor Kopp (Radiogram Nr 270; internal Nr 192 signed by Soviet technical-immigration representative Nikolai Mikhailovich Fedorovsky) to People's Commissar of Labour Vasily Vladimirovich Schmidt: reports that Germany's Reichsauswanderungsamt proposes sending an unofficial representative named Langer to Moscow to inspect living conditions of German immigrant workers and potentially promote German recognition of the RSFSR, and lists 20 German technical specialists departing on 23 April with their families (63 persons total).
 
 ### Deciphered Russian Text (`reading.md`)
 
-> Нар[к]омтру[ду] [Шмид]ту. Реихсаусвандерунгсамт предлагает выслать в Москву своего [не]официального представителя Лангер[а] для ознакомления с [условиями] [в] кои поставлены германские иммигранты и в б[ла]гоп[р]иятном случае содеиствовать признанию Р[СФСР] [в] Ге[р]мании. [С]читаю такую мер[у] желательнои. [Двадцать] [три] [апреля] выез[ж]а[ю]т [в] [Россию] [...] [двадцать] спе[ци]алисто[в] [Бабинскии] [...] Литке Зегерт [...] Гринц. Ердман. Конрад. Горр [и] Бабински[и]. Пчке. Штюбнер. Екгар[дт]. Баске. Янишевскии. [Зеидеман] Франке. [Дзи]бель. Френзель. Карл. Вальтер. Иохум. С семями всего шесть три человека. Нр с[то] девянос[то] два Федоровскии
+> Нар[к]омтру[ду] [Шмид]ту. Реихсаусвандерунгсамт предлагает выслать в Москву своего неофициального представителя Лангер[а] для ознакомления с [условиями] [в] кои поставлены германские иммигранты и в б[ла]гоприятном случае содеиствовать признанию Р[СФСР] [в] Ге[р]мании. [С]читаю такую мер[у] желательнои. [Двадцать] [три] [апреля] выез[ж]а[ю]т [в] [Россию] [...] [двадцать] спе[ци]алисто[в] [Бабинскии] ... Литке Зегерт ... Гринц. Ердман. Конрад. Горр [и] Бабински[и]. Пчке. Штюбнер. Екгар[дт]. Баске. Янишевскии. [Зеидеман] Франке. [Дзи]бель. Френзель. Карл. Вальтер. Иохум. С семями всего шесть три человека. Нр с[то] девянос[то] два Федоровскии
 
 ### English Translation (`translation.md`)
 
@@ -36,7 +36,7 @@ Relayed by Viktor Kopp (Radiogram Nr 270; internal Nr 192 signed by Soviet techn
 
 ## Remaining gaps
 
-- 25 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 17-19 with no parallel NARA M316 or Moscow outgoing copy staged
+- 24 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 17-19 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 

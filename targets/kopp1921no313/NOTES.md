@@ -6,14 +6,14 @@ Status: read in part (strict cipher-word share `43 / 47 = 91.49%` on `docs/_repl
 
 Recorded in `Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF pp. 46-47` (`I_301_8_660_4.pdf`, PDF pp. `46-47`):
 
-- **Clear heading:** `berlin w 102 - tschitscherin moskau - funkspruch nr 313 vom 29 april 1921 swet`
-- **Clear closing:** `kopp ar (Toruń 3278)`
+- **Clear heading:** `berlin 103 30/4 - tschitscherin moskau - funkspruch nummer 313 vom 29 april 1921 swet`
+- **Clear closing:** `= kopp ar.`
 
 Two-part Berlin-to-Moscow SWET dispatch (independently recovered (matching David Oranchak's 21 Dec 2026 order for #9079) 21-column Order 076): (1) Chernyak replies to Mikhail Kobetsky's Nr 109 regarding an unfamiliar surname, noting that if it refers to the comrade who travelled to Moscow on a Luxembourg passport, the envelope handed to him was already forwarded by courier; (2) instructs Moscow to notify David Shternberg at Narkompros that Comrade Umansky will arrive in Moscow around 10 May.
 
 ### Deciphered Russian Text (`reading.md`)
 
-> Кобецкому. [На] сто девять. Товарища по фамилии [Лаоспчеи] не знаю. Если он тождествен с товарищем поехавшим в "[Москву]" по "[лю]ксембургскому" паспор[т]у то я в свое время отправил переданныи мне конверт ближаишим курьером. Черняк. Абзац Передаите в Наркомпрос "Штернбергу" ч[то] тов. "Уманскии" прибудет в Москву приблизительно десятого мая.
+> Кобецкому. [На] сто девять. Товарища по фамилии Лаоспчеи не знаю. Если он тождествен с товарищем поехавшим в "[Москву]" по "[лю]ксембургскому" паспор[т]у то я в свое время отправил переданныи мне конверт ближаишим курьером. Черняк. Абзац Передаите в Наркомпрос "Штернбергу" ч[то] тов. "Уманскии" прибудет в Москву приблизительно десятого мая.
 
 ### English Translation (`translation.md`)
 

@@ -70,9 +70,9 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
+      "exists": "online",
       "found": "not found",
-      "where": "Checked all 115 dispatches in targets/swet1921/ (NOTES.md, profile.json, catalogue.tsv, wires.json, reserve.json), swet1921_latin, repository PRs/Issues, and DVP SSSR vol. IV; catalogue #9090 is absent from all prior solutions.",
+      "where": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (David Oranchak, 21 December 2026, linked from issue #3005)",
       "used": false
     },
     "inputs": [
@@ -107,7 +107,7 @@
     {
       "date": "2026-12-22",
       "kind": "sibling key",
-      "what": "Deciphered 360 payload digits via 21-column SWET Order 080 permutation [12, 10, 9, 11, 8, 13, 7, 2, 6, 15, 19, 0, 1, 18, 16, 5, 17, 20, 3, 14, 4] and Craig Vander Galien's unchanged targets/swet1921/key.tsv table, recovering 31/41 exact Russian words (75.61%) and 166/179 exact scored pairs (92.7%).",
+      "what": "Deciphered 360 payload digits via 21-column SWET Order 080 permutation [12, 10, 9, 11, 8, 13, 7, 2, 6, 15, 19, 0, 1, 18, 16, 5, 17, 20, 3, 14, 4] and Craig Vander Galien's unchanged targets/swet1921/key.tsv table, recovering 32/41 exact Russian words (78.05%) and 169/179 exact scored pairs (94.4%).",
       "result": "worked",
       "technique": [
         "key-structure hypothesis"
@@ -127,7 +127,7 @@
     "class": "read in part",
     "key": "not applicable",
     "method": "read with known key",
-    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged together with 21-column SWET Order 080 permutation [12, 10, 9, 11, 8, 13, 7, 2, 6, 15, 19, 0, 1, 18, 16, 5, 17, 20, 3, 14, 4]; 31 of 41 cipher words are exact (75.61%, 166/179 scored pairs exact = 92.7%, 0.0% unmarked differences).",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged together with 21-column SWET Order 080 permutation [12, 10, 9, 11, 8, 13, 7, 2, 6, 15, 19, 0, 1, 18, 16, 5, 17, 20, 3, 14, 4]; 32 of 41 cipher words are exact (78.05%, 169/179 scored pairs exact = 94.4%, 0.0% unmarked differences).",
     "contribution": [
       "transcription",
       "sender or date identified"
@@ -142,7 +142,7 @@
     "validation": {
       "date": "2026-12-22",
       "verdict": "pass",
-      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check via prefix-free reversible Latin encoding (31/41 exact words = 75.6%, 166/179 exact pairs = 92.7%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 7.33 / 9.25 / 9.40, 0/5000 exceedances)."
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check via prefix-free reversible Latin encoding (32/41 exact words = 78.0%, 169/179 exact pairs = 94.4%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 7.33 / 9.25 / 9.40, 0/5000 exceedances)."
     },
     "credits": [
       {
@@ -166,19 +166,25 @@
         "role": "solution",
         "date": "2026-12-22",
         "note": "Transcribed 80 groups from I_301_8_660_4.pdf pp. 73, aligned SWET counters and dual indicators, applied 21-column SWET Order 080 permutation [12, 10, 9, 11, 8, 13, 7, 2, 6, 15, 19, 0, 1, 18, 16, 5, 17, 20, 3, 14, 4] with frozen swet1921/key.tsv, established the Russian reading and historical context, and built reversible-Latin replay and 5,000-trial controls (with AI assistance (Gemini))"
+      },
+      {
+        "who": "oranchak",
+        "role": "prior solution",
+        "date": "2026-12-21",
+        "note": "David Oranchak published readings, transcripts, and column orders on 21 December 2026 (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen, issue #3005); our independent transcription and solve did not use that page."
       }
     ],
     "gaps": [
       {
-        "item": "10 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet",
+        "item": "9 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet",
         "blocker": "illegible",
         "detail": "Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 73 with no parallel NARA M316 or Moscow outgoing copy staged"
       }
     ],
-    "fraction_read": 0.7561,
+    "fraction_read": 0.7805,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 21-column Order 080: 31 of 41 cipher words exact (75.61%), 10 marked/unread, 0 unmarked (166/179 scored pairs exact = 92.7%).",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 21-column Order 080: 32 of 41 cipher words exact (78.05%), 9 marked, 0 unmarked (169/179 scored pairs exact = 94.4%).",
     "key_file": [
       "key.tsv",
       "key.json"
@@ -195,9 +201,9 @@
         "translation": "translation.md",
         "language": "ru",
         "state": "read in part",
-        "read_share": 0.756098,
+        "read_share": 0.780488,
         "cipher_words": 41,
-        "holes": 10,
+        "holes": 9,
         "summary": "Moscow NKID dispatch Nr 172 (20/53/s) to Maxim Litvinov at Maassenstrasse 9 in Berlin asking why no word has arrived on Aaron Sheinman's arrival and Viktor Kopp's whereabouts, and transmitting an INO-VChK (Foreign Department of the Cheka) intelligence report that Engineer Anchits protested at a Berlin engineers' meeting over its failure to send greetings to the Kronstadt rebels and must be dismissed from Soviet missions abroad."
       }
     ]
