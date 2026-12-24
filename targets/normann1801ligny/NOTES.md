@@ -1,6 +1,6 @@
 # normann1801ligny: Normann to the Duke of Württemberg, Ligny, 28 October 1801: a second Württemberg table, rebuilt from the cipher and its clear copy
 
-Status: read, already known in clear. The dispatch (HStA Stuttgart, A 16 a Bü 710, views 1-3) is followed in the same file by a clear copy of its ciphered passages ("ad No. 1", views 4-5). What is new here is the key: 201 values rebuilt from the pair. It is not the table that reads the same envoy's reports of January 1801 (`targets/normann1801`).
+Status: read, already known in clear. The dispatch (HStA Stuttgart, A 16 a Bü 710, views 1-3) is followed in the same file by a clear copy of its ciphered passages ("ad No. 1", views 4-5). What is new here is the key: 201 values rebuilt from the pair, 518 now with the dispatches of November 1801. It is not the table that reads the same envoy's reports of January 1801 (`targets/normann1801`).
 
 Contributed by Brice Dudout, with Claude Opus 5.6 agents, 24 Dec 2026. No human palaeographer checked the copies.
 
@@ -92,7 +92,7 @@ Limits: this measure was announced in an addendum, after the decoded text and th
 
 - Numbers: 191 of the 207 have a value: 126 letters (108 sure, 7 seen once, 11 open) and 65 nulls. `complete_key.py` gives each number the one value that agrees best over all segments of the four dispatches with a clear (1179 of 1235 letters covered; this is a fit, not a test). Five values of No 1 change: 200 z (was s), 119 s, 112 g, 147 c and 45 t (were nulls). 112, 119, 147 and 200 stay open.
 - Learned on the first half of the new segments, 37 new values were tried on the second half: 63 of 73 occurrences agree.
-- Code words: 132, of which 85 new. `ayf` is *zu*, not *zu kommen*. They were placed from the clears, with the alphabetical order in view, so that order is no independent proof. The two-letter codes now run from *als* to *mein*, the three-letter ones from *mir* to *zur*.
+- Code words: 132, of which 85 new. `ayf` is *zu*, not *zu kommen*, and `vd` is *im*, not *in* (No 1 *im Tractat*, where the clear has *in dem*; No 11 *im Krieg*). They were placed from the clears, with the alphabetical order in view, so that order is no independent proof. The two-letter codes now run from *als* to *mein*, the three-letter ones from *mir* to *zur*.
 - Three-letter codes in ba., ca. and ql.: nulls, very frequent in No 5 and No 11.
 - With it 3123 of the 3603 groups have a value (86.7 %): No 3 388 of 492, No 4 603 of 701, No 5 1251 of 1401, No 11 881 of 1009.
 
@@ -130,17 +130,19 @@ The script and its thresholds were fixed before (`PROTOCOL3.md`); this use of it
 
 **The text.** `reading_nr6.md` gives the whole of No 6 and `translation_nr6.md` an English translation; the unedited decryption is `decryption_nr6.txt`. No 7 is filed as decoded, not read: most of its German in clear was not copied.
 
-**The key now** (`key.tsv`, 517 entries): 204 of the 207 numbers (131 letters, 73 nulls; 115, 183 and 196 are missing), 266 code words, 47 other nulls. `align4.py` lists the clear text left beside each group without a value; the words were then chosen by hand. This is a fit on Nos 3 to 7 and 11, not a test.
+**The key now** (`key.tsv`, 518 entries): 204 of the 207 numbers (131 letters, 73 nulls; 115, 183 and 196 are missing), 267 code words, 47 other nulls. `align4.py` lists the clear text left beside each group without a value; the words were then chosen by hand. This is a fit on Nos 3 to 7 and 11, not a test.
 
 - The ends of the clears of No 4 and No 5 (views 13 and 17) were copied and used.
 - New numbers: 4 and 156 are x, 113, 129 and 143 q.
-- Eighteen words come from the context of No 6 or lean on it; the evidence column says "(context)" or names the speaker.
+- Nineteen words come from the context of No 6 or lean on it; the evidence column says "(context)" or names the speaker.
 - Nearly all code words follow the German alphabet when the codes are sorted by length and then by letter (*Absicht, alle, allgemein ... mein, Minister*, then *Minister, mir ... zwingen, zwischen*). Six readings that broke this order were left out, so the order is no independent proof for the new words.
+- Corrected after publication (first given with 517 entries): `aef` is *Person*, in three clears (No 7 *habende Person, die Höchstdieselbe*, No 5 *alle Personen, welche ich hier*, No 6 *persön-lichen*). *Person* had been put on `afd`, one line lower in No 7; `afd` has no value now. `wv` is *kaiserlich*, from the context of No 6 (*la cour ... de*) and from its place between two codes for *Kaiser*.
+- No 6, page 2: *la cour impériale de Vienne*. The sheet has `awg`, looked at again on the image; that is *wirksam* in No 3 and makes no sense here. `avy`, *Wien* (No 5), is taken to be meant. This is a conjecture; the hashed copy and the unedited decryption keep `awg`.
 - Several codes stand for one name: Talleyrand has five, Württemberg four.
 - Three-letter codes in rs. and bb. are taken as nulls in No 6, where the French is complete without them.
-- Groups with a value now: No 3 459 of 492, No 4 652 of 701, No 5 1303 of 1401, No 6 5469 of 5642, No 7 899 of 992, No 11 909 of 1009. The five lines of No 3 on view 9 are not in this count. `decryption_nr3.txt` to `decryption_nr11.txt` were made again with this key.
+- Groups with a value now: No 3 459 of 492, No 4 652 of 701, No 5 1304 of 1401, No 6 5471 of 5642, No 7 900 of 992, No 11 909 of 1009. The five lines of No 3 on view 9 are not in this count. `decryption_nr3.txt` to `decryption_nr11.txt` were made again with this key.
 
-**Bü 707, April and May 1801: the other table.** Three ciphered pieces of Normann in Bü 707 (22 April, 28 April, 16 May; 328 groups), each followed by a clear of the time, were tried with both tables, the rule being written first (`ADDENDUM3.md`, `measure707.txt`). The table of `normann1801` (Bü 402) reads them: 141 of 144 letters from numbers (97.9 %, best control 61.8 %) and 826 of 882 letters of code words (93.7 %, best control 57.8 %); every group has a value in it. The present table does not: 57 of 79, below the best control. So Normann changed tables between 16 May and 28 October 1801. These pieces and their clears were copied once; the copies are not published here.
+**Bü 707, April and May 1801: the other table.** Three ciphered pieces of Normann in Bü 707 (22 April, 28 April, 16 May; 328 groups), each followed by a clear of the time, were tried with both tables, the rule being written first (`ADDENDUM3.md`, `measure707.txt`). The table of `normann1801` (Bü 402) reads them: 141 of 144 letters from numbers (97.9 %, best control 61.8 %) and 826 of 882 letters of code words (93.7 %, best control 57.8 %); every group has a value in it. The present table does not: 57 of 79, below the best control. So Normann changed tables between 16 May and 28 October 1801. These pieces and their clears were copied once, from the screen; the copies are in `no6_no7/bu707` (`W-all.txt` cipher, `V-all.txt` clear). To run it again, from that folder: `python3 ../../no3_test/measure3.py ../../../../normann1801/key.tsv W-all.txt V-all.txt`. The `key_batz.tsv` of the addendum is that same file `targets/normann1801/key.tsv`.
 
 ## Prior art
 
@@ -150,7 +152,7 @@ Checked on 24 Dec 2026: targets, catalogue and leads of this repository, open an
 
 - Cipher copied once, not second-read; `rd` (Marcoff or geheim), `ro`, `we`, `vd`/`vf`, `vw`/`rw`, `wf`/`wh`/`wk` may be copying slips - blocker: not-attempted
 - 3 numbers between 1 and 207 have no value (115, 183, 196) - blocker: no-key-material
-- 9, 24, 51, 53, 59, 78, 106, 112, 119, 147 and 200 open; about 550 groups of the November dispatches without a value, mostly code words and class nulls - blocker: open-codes
+- 9, 24, 51, 53, 59, 78, 95, 106, 112, 119, 147 and 200 open; about 550 groups of the November dispatches without a value, mostly code words and class nulls - blocker: open-codes
 - November dispatches: ciphers copied once; the clears of No 11 and of the first parts of Nos 4 and 5 copied once; German in clear not copied, so no running text except for No 6 - blocker: not-attempted
 - Views 25 to 29 and 33 onwards (middle of the clear of No 6, rest of that of No 7) not seen - blocker: not-attempted
 - Other ciphered dispatches of Bü 710 (views 34 to 150) not copied; some have a clear copy (ad No. 14, 15, 16, 20, 26, 29) - blocker: not-attempted

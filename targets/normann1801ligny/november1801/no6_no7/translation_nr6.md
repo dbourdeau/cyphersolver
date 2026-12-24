@@ -1,14 +1,14 @@
 # Normann to the Duke of Württemberg, Paris, 4 November 1801, No 6: English translation
 
-<!-- Machine translation of reading_nr6.md, not checked by a historian. <x> = group without a value. -->
+<!-- Machine translation of reading_nr6.md, not checked by a historian. <x> = group without a value; (?) = doubtful. Last paragraph: words in square brackets come from the clear of the time, as in the German. -->
 
-Today's conversation with the Minister Talleyrand, who answered that he would be eager to receive me, deserves because of its important content to be reported in full. After the usual courtesies:
+Today's conversation with the Minister Talleyrand, who answered that he would be eager to receive me, deserves because of its important content to be reported in full. After the personal courtesies that came first:
 
 NORMANN: Citizen Massias has no doubt informed you how his mission was fulfilled in Stuttgart. The readiness of His Highness to meet the wishes of the First Consul is unequivocal proof of the value the Duke of Württemberg sets on the friendship and goodwill of the Government of the French Republic.
 
 TALLEYRAND: The letters I have just received from citizen Massias speak, however, of many restrictions placed on the release of the prisoners.
 
-NORMANN: I know of no restriction. The Duke yielded to the intercession of the First Consul; he accepted the French Government's explanation of the treaty of Lunéville; he even undertook to answer for it to the court of <...>, and the state prisoners were set free on the very day I left Stuttgart.
+NORMANN: I know of no restriction. The Duke yielded to the intercession of the First Consul; he accepted the French Government's explanation of the treaty of Lunéville; he even undertook to answer for it to the imperial court of Vienna(?), and the state prisoners were set free on the very day I left Stuttgart.
 
 TALLEYRAND: But by what he writes there were several restrictions, in particular about a certain Mr de Wolff.
 
@@ -62,6 +62,6 @@ NORMANN: The post I hold in Stuttgart and the trust with which the Duke my maste
 
 TALLEYRAND: Oh, be sure that your person is very agreeable to us. I shall report it to the First Consul without delay.
 
-Whenever I said that there was no longer any apparent obstacle to the presentation, Talleyrand went no further than to say that he would report to the First Consul. Everyone takes it as settled, however, that they want a treaty, and Caillard is already being named as the French plenipotentiary. Bavaria presented its treaty to the Imperial court merely as a development of the peace of Lunéville.
+[Whenever I said] that there was no longer any [apparent] obstacle [to the presentation], Talleyrand went no further than to say that he [would] report [to the First Consul. Everyone takes it as] settled, [however,] that they want a treaty, [and] Caillard [is already] being named as the French [plenipotentiary]. Bavaria presented its treaty to the Imperial court merely as a development of the peace of Lunéville.
 
 I die in deepest reverence. Paris, 4 November 1801. Your Ducal Highness's most humble and most obedient Normann.
