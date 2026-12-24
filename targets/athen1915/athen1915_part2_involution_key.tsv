@@ -1,0 +1,16 @@
+# Complete 12-pair self-reciprocal alphabetical involution key (Tafel eins) applied to targets/athen1915 Part 2 (Roll 854 ff. 443-445, 457, 539)
+# Part 2 attests 6 qe- tokens (5 distinct: qeyte->ino, qetukudu->nahama x2, qelsymosygy->friderici, qeseodyrgk->roemisch, qedeturnys->monastir; 40 cipher letters total, 34 across 5 distinct tokens, across 9/12 pairs). Letters v and x remain unattested as ciphertext.
+# Source comparison: https://ww1ciphers.com/chapter/satzbuch-mackensen-letter-groups (10 pairs published; b<->z and j->v newly attested in Part 1; j->v also re-attested in uncatalogued Roll 854 f.551 qerosjygo->service).
+pair	part2_a_to_b_ink	part2_b_to_a_ink	part2_total_ink	part1_plus_part2_total_ink	bidirectional_part1_plus_part2	ww1ciphers_athens_table	notes
+a<->u	0	7	7	57	true	present	Attested in Part 2 (a->u 0x, u->a 7x); bidirectional in combined Part 1+2
+b<->z	0	0	0	7	true	MISSING_NEWLY_ATTESTED	Not exercised in Part 2 7 frames; confirmed bidirectionally in Part 1
+c<->g	0	2	2	18	true	present	Attested in Part 2 (c->g 0x, g->c 2x); bidirectional in combined Part 1+2
+d<->m	4	1	5	26	true	present	Bidirectional in Part 2 (d->m 4x, m->d 1x) and combined Part 1+2
+e<->o	3	2	5	46	true	present	Bidirectional in Part 2 (e->o 3x, o->e 2x) and combined Part 1+2
+f<->l	0	1	1	23	true	present	Attested in Part 2 (f->l 0x, l->f 1x); bidirectional in combined Part 1+2
+h<->k	0	3	3	25	true	present	Attested in Part 2 (h->k 0x, k->h 3x); bidirectional in combined Part 1+2
+i<->y	0	6	6	34	true	present	Attested in Part 2 (i->y 0x, y->i 6x); bidirectional in combined Part 1+2
+j<->v	0	0	0	4	false	MISSING_NEWLY_ATTESTED	Not exercised in Part 2 7 frames (j->v 4x in Part 1; also j->v in uncatalogued Roll 854 f.551 qerosjygo->service; v->j unattested)
+n<->t	1	4	5	36	true	present	Bidirectional in Part 2 (n->t 1x, t->n 4x) and combined Part 1+2
+p<->w	0	0	0	5	true	present	Not exercised in Part 2 7 frames; confirmed bidirectionally in Part 1
+r<->s	2	4	6	44	true	present	Bidirectional in Part 2 (r->s 2x, s->r 4x) and combined Part 1+2
