@@ -177,6 +177,15 @@
    "kind": "literature search",
    "what": "Two web searches for an edition of this letter: none found. Molini, Serassi, Desjardins, Hook, Sanuto and the Calendar of State Papers, Spain (Oct 1525; page did not load) were not checked, so this is inconclusive.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "technique": [
+    "language-model scoring"
+   ],
+   "what": "Second reading of the shapes of ff. 54r-55v, 56v, 57r and 57v, hashed before the first transcription was opened (George Lasry's key picture had been seen): 2470 of 2503 signs agree (0.987). Of 31 differing places, settled on the images, the first transcription is right in 11, the second in 14, 2 are the same unknown sign, 4 are open. Of 54 probable words 4 become sure (Desidera, sospetti, d'epso, n'e), 49 stay, 1 is weaker; two sure words lose a sign. Grid and context values ranked against all values of equal length in every place: G 5 of 13 and C 10 of 19 at rank 1 (George Lasry's own L 40 of 46, L? 23 of 30). Key, reading and fraction_read unchanged; code signs still open. verification_kubafracek/. Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -229,6 +238,12 @@
     "role": "key corrected",
     "note": "George Lasry's key extended (grid and context, graded in key.tsv), with Claude Opus 5.6; awaiting his yes or no",
     "date": "2026-12-22"
+   },
+   {
+    "who": "kubafracek",
+    "role": "verification",
+    "note": "second reading of the shapes of seven pages, 14 corrections of the transcription, test of the grid and context values; with Claude (Anthropic) through Claude Code",
+    "date": "2026-12-23"
    }
   ],
   "notes": "Key and first pages by George Lasry. ff. 55r-57r transcribed and read in part with his key, extended here (22 Dec 2026). Spot-check 13 Oct 2026 (batch A): partly confirmed. Opening reads \"Rdo Dno Lang. Ptri\" - recipient looks named (Langeac?/Langi?), though he says not established. 704/838 identified, 3/8 pages in part.",
@@ -287,7 +302,7 @@
    {
     "item": "signs without a value or unclear, and scribal slips behind the {probable} words",
     "blocker": "workable",
-    "detail": "a second reading of the shapes of the other pages is the next step"
+    "detail": "a second reading of the shapes of the other pages is the next step; done 23 Dec 2026 (verification_kubafracek/): what is left is lost paper, code signs and the writer's own slips"
    },
    {
     "item": "paper lost or stained (among others f. 56r l. 10-12)",

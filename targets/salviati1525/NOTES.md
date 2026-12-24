@@ -169,3 +169,63 @@ eight pages as shape labels and the extension of his key. His report (`lasry/`) 
 - [x] print: no edition of this letter found; DECODE has no record (24 Oct 2026)
 - [x] key-rebuild: the key is George Lasry's; extended by grid and context on 22 Dec 2026 (`key.tsv`)
 - [x] retry: his full Readable text (24 Oct 2026) read and measured; holes left as he marks them
+
+## Second reading of the shapes of the other seven pages (2026-12-23)
+
+By Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek). Files in `verification_kubafracek/`. The key
+and first reading are George Lasry's, the transcription and extended values Brice Dudout's. `transcription/`, `key.tsv`,
+`reading_it.md` and `fraction_read` are not changed. No human palaeographer has checked this.
+
+**Order of work.** Only f. 56r had a second reading (seen from the file list), so ff. 54r-55v, 56v, 57r and 57v (Gallica canvases
+55-59, BnF image API) were transcribed from the images with the labels of `LEGEND.md`. `blind_transcription.txt`, SHA-256
+`60ad57902dc440917a52bd50cf04b5cb76937eaf0fb23b4aba5b7059931dd8d5`, was hashed at 22:50 UTC, before the first transcription,
+the reading and these notes were opened. Seen before that: `LEGEND.md`, the sign column of `key.tsv`, `FREEZE.txt`, and the picture of George Lasry's key, which
+shows his values beside the signs. So this was not a reading without values; the clear Italian between the cipher runs was in view too.
+The order rests on our own log. No print was searched.
+
+**Result.** 2,470 of 2,503 signs agree (98.7 %; `compare.py`, `comparison.txt`). The 31 places that differ were looked at again
+at higher zoom (`corrections.tsv`): the first transcription is right in 11, the second in 14, 2 are the same unknown sign under
+two names, 4 stay open. That second look was not blind to the reading. `transcription_v2.txt` carries the 14 corrections.
+
+**What changes in the reading**
+- f. 55r l. 19 {Desidera} and f. 57r l. 17 {sospetti}: a missed dot over the 3 gives de-si-de-ra and so-s-pe-tt-i. Both now sure.
+- {d'epso} (f. 54v l. 4) and {n'è} (f. 55v l. 15) are written letter for letter and can count as sure.
+- f. 56v l. 5: *discorso*, not *discorse* (dot over the 3). f. 57r l. 10: *da* Reggio, not *di* (no dot).
+- f. 57v l. 11: {sagillata} is si-g-i-ll-a, *sigillata*, with the end lost.
+- f. 57r l. 9 *possessione*: the page has possess-i-ne. The `hj` (o) of the first transcription is not there.
+- f. 57r l. 12 *diudicata*: the mark over the last sign is lost.
+- f. 55r l. 11 {disporre}: the mark over the m looks like a 2 (pe), not the 5 (po) the word needs. Weaker than before.
+- f. 55v l. 11 {in} {quella}: the signs are ci-n-que-ll and then the hole. *Cinque* needs no slip; open.
+
+All 54 probable words are listed with what the image shows in `probable_words.tsv` (`count_words.py`, `word_count.txt`): 4 become
+sure, 49 stay, 1 is weaker. In 15 the signs are clear and both readers agree, so the slip is the writer's (for example mark
+7 for 5 in {concludino} and {computando}). Taken over, with the two sure words above that lose a sign, the strict count would be 876 of 956
+(91.6 %) in place of 874. It is not taken over here.
+
+**Values set by grid or context** (`test_values.py`, `value_test.tsv`). Each value was put against every other value of the same length
+in all its places, with an Italian letter model (`it-cinquecento`, order 4). Rank 1 means that the key's value scores best:
+
+| grade | signs | rank 1 | rank 1-3 | rank 1 by chance |
+|---|---|---|---|---|
+| L (Lasry) | 46 | 40 | 46 | 1.1 |
+| L? (Lasry, with ?) | 30 | 23 | 27 | 0.8 |
+| G (grid) | 13 | 5 | 8 | 0.3 |
+| C (context) | 19 | 10 | 13 | 0.8 |
+
+- *What was changed after a mismatch.* In the first run a value competed with values of any length (`value_test_run1.tsv`). Short
+  strings win there by their length, and George Lasry's sure syllables lost to bare vowels. The rule was then changed to equal length, and the
+  whole-word codes were left out, because this test cannot judge them. In `compare.py` the lines of f. 57v from 9 on are shifted by one, because
+  the first transcription gives the signature its own line. In `count_words.py` the clause on rank 1 was added after the test; it took
+  back Ippolito and Busbacca, which had been listed as sure.
+- The values were chosen by context on these same pages (f. 56r excepted), so a good rank shows consistency, not independent proof.
+- Not supported by the test: `lr` ba (37 of 81), `fxx` ff (20), `bo.n` za (17), `bo.nd` zi (12), `xg.cd` gi (10), `mx` bb (10), `bo.nx` ze (6),
+  `s2` pp (5), all in one to four places. This does not refute them. No value of the key is changed.
+- `mx`: the sign of f. 56r l. 2 and 4 is an m with the cross joined to its foot, a sign of its own. f. 57v l. 12, which looked like a
+  third case, is an m and `ss` cut by the edge of the old repair.
+- `gg.3xdd` (key: so, once): f. 55r l. 8 has it a second time, where the sense wants *suo*. The shape is su with a cross too many, or so
+  with a dot too many. The model prefers so by 3.7 in log-probability over both places, which decides nothing.
+- Seven values of the grid (al.3, r9.3, ZZ.ndd, bo.nxd, bo.ndd, xg.cdd, SQ.axd) stand nowhere in the letter, so nothing tests them.
+
+**Still open.** The code signs KK.1, KK.6, PP.10, SS.2, SS.3, GG.3 and VV.13: both readings see the same shapes, except the blotted mark
+on f. 54v l. 2, which may or may not be KK.6. No evidence outside the sense was found. Also `pq`, the 3-shape and the plain A of f. 54r l. 6. The gap
+"blind second transcription of the other pages" is done; what is left behind the probable words is lost paper, codes and the writer's slips.
