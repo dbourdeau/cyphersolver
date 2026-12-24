@@ -1,0 +1,278 @@
+{
+ "schema_version": 1,
+ "target": "rechberg1811",
+ "title": "Munich and the Bavarian legation in Vienna, 1811 (BayHStA Gesandtschaft Wien 1625): four-figure code rebuilt and tested; every despatch already known in clear",
+ "documents": [
+  {
+   "id": "interlined",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 1625, images 079-080, 126-129, 153-159, 178-179",
+   "date": "3 May, 30 Aug, 22 Oct and 27 Nov 1811",
+   "year": 1811,
+   "country": "Bavaria",
+   "route": "King of Bavaria and Montgelas, Munich -> Rechberg (Koch), Vienna",
+   "places": {
+    "from": "Munich",
+    "to": "Vienna"
+   },
+   "language": "French",
+   "pages": 23,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Written between the lines at the time.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 4379,
+    "distinct": 1187,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/interlined.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images at full size, seen as screenshots; not in this repository",
+    "image_quality": "good",
+    "notes": "One Claude agent per piece, one copy. tokens and distinct leave out struck figures and doubtful groups."
+   }
+  },
+  {
+   "id": "no 2",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 1625, images 007 right to 008",
+   "date": "1 Jan 1811",
+   "year": 1811,
+   "country": "Bavaria",
+   "route": "Rechberg, Vienna -> King of Bavaria, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "French",
+   "pages": 3,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Minute in clear just before the despatch, images 005-007 left.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 737,
+    "distinct": 379,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/n02_1jan1811.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images at full size, seen as screenshots; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other and to the key: 1,287 of 1,293 groups agree in the two despatches together."
+   }
+  },
+  {
+   "id": "11 jan",
+   "read": "read",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 1625, images 010 right to 012 left",
+   "date": "11 Jan 1811",
+   "year": 1811,
+   "country": "Bavaria",
+   "route": "King of Bavaria, Munich -> Rechberg, Vienna",
+   "places": {
+    "from": "Munich",
+    "to": "Vienna"
+   },
+   "language": "French",
+   "pages": 4,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Minute in clear just after the despatch, images 012 right and 013 left.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 549,
+    "distinct": 318,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/11jan1811.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images at full size, seen as screenshots; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other and to the key."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "nomenclator"
+  ],
+  "summary": "Four-figure groups, about 1000 to 3800, in no alphabetical order, for French words, syllables, endings and a few phrases, with single null figures and runs of filling.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "4",
+   "separation": "mixed"
+  },
+  "distinct_symbols": 1437,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 1321,
+   "kinds": [
+    "syllables",
+    "word parts",
+    "common words",
+    "names",
+    "places",
+    "phrases"
+   ],
+   "unread_groups": "unknown"
+  },
+  "nulls": {
+   "present": true,
+   "count": "unknown"
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "sibling_key": "The Bavarian codes of 1799 (targets/cetto1799) and 1804 (targets/gravenreuth1804) are of the same kind but different.",
+  "notes": "distinct_symbols counts all pages used, misreadings included. entries counts key_all_pages.tsv: 534 grade A, 787 grade B; the tested key.tsv has 457 and 730."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "In the volume itself: clear text between the lines of the despatches from Munich, and minutes in clear of the two despatches without it (images 005-007 and 012-013). No edition found; Eberhard Weis's copies of Montgelas's letters to Rechberg not opened.",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout chose the archive and set the rules. No person has checked the transcriptions against the images.",
+  "tools": [
+   "verification/outils/cle.py (iterated Viterbi alignment)",
+   "verification/outils/mesure.py",
+   "verification/outils/compare_minute.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "27 images: interlined pages copied once, kept-out pages and bare despatches by two blind readers (1,018 of 1,025 and 1,287 of 1,293 groups agree).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "crib",
+   "technique": [
+    "EM alignment",
+    "plaintext matching"
+   ],
+   "what": "Program of cetto1799 on about 4,380 groups and their clear text: 1,187 groups, 457 grade A.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Frozen key on images 173-175 and 190-191, kept out: 367 of 423 grade A values found in place (0.868), best of 200 permuted keys 0.161; bar 0.80.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Despatch of 11 January decoded and hashed, then its minute in clear opened: 182 of 196 grade A values of three letters or more in order in the minute (0.929), best permuted key 0.137. No bar set.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "literature search",
+   "what": "Repository, pull requests, issues and two web searches: no key or edition found. DECODE not searched.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key learned from the clear text written between the lines at the time.",
+  "first_break": false,
+  "key_evidence": "key.tsv: 367 of 423 grade A values found in place on pages kept out (0.868), best of 200 permuted keys 0.161. key_all_pages.tsv was made afterwards and has no test of its own. Freeze local only.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "matched control",
+   "contemporary decipherment"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-24",
+    "note": "volume found and brought in; copies, key and test by Claude agents run by Brice Dudout"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1811",
+    "note": "clear text between the lines and minutes in the same volume; the key was learned from them"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "787 grade B values",
+    "blocker": "workable",
+    "detail": "the minutes of 1 and 11 January could be aligned with their 1,293 groups"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "11 jan",
+    "label": "The King of Bavaria to Rechberg, Munich, 11 Jan 1811",
+    "transcription": "transcription/11jan1811.txt",
+    "decryption": "decryption/11jan1811.txt",
+    "contemporary": "transcription/11jan1811_contemporary_clear.txt",
+    "language": "fr",
+    "reading": "reading/11jan1811.md",
+    "translation": "reading/11jan1811_en.md",
+    "state": "read",
+    "note": "The reading file gives the words of the minute in clear of 1811: nothing is deciphered here.",
+    "summary": "News of Russia, Sweden and the blockade; the King refuses Austrian consulates at Ratisbon and Prague. Clear text of the time."
+   }
+  ],
+  "key_file": "key.tsv"
+ }
+}

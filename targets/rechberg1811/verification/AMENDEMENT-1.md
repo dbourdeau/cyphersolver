@@ -1,0 +1,3 @@
+# Amendement 1, 24/12/2026 04:13 CET, avant d'ouvrir K1 (clair des vues 007 gauche, 009, 012 droite, 013)
+Score du test connu : 367/423, reussi. La lecture a la cle seule gelee est la sortie automatique de decode.py (lecture-cle-seule.txt), groupe par groupe, sans decoupage en mots. Le decoupage en mots ne sera fait que pour ce qui n'a pas de clair d'epoque dans le volume. Le coordinateur a lu la sortie et en a compris le sujet general avant d'ouvrir K1.
+Comparaison annoncee avec K1, descriptive : meme calcul que mesure.py, mais sur le texte continu (pas de lignes communes) : part des valeurs de grade A de trois lettres et plus retrouvees dans l'ordre par la plus longue sous-suite commune, contre 200 cles permutees.
