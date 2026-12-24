@@ -1,4 +1,4 @@
-# Willem Lodewijk of Nassau to his brother Johann VII, cipher letters of spring 1620 (HHStAW Abt. 171 Nr. S 995) — catalogue no. 566
+# Willem Lodewijk of Nassau to his brother Johann VII, cipher letters of late 1619 (HHStAW Abt. 171 Nr. S 995) — catalogue no. 566
 
 Status: read in part (16 Nov 2026, recounted over sure cipher words: 1,184 of 1,430, 82.8%; 19 Nov 2026, after blind sign sheet D on letter 3: 1,192 of 1,430, 83.4%; all four pieces under 95%; the contributor's figures that follow count probable words as read and leave the nomenclator signs out; Brice Dudout, 4 Nov 2026; letters 1 and 5 and the postscript of fol. 53r read, 97.2% or more; letter 3 read in part, 92.6% certain + probable, 96.3% with restored; all four pieces (19 Nov 2026): 1388 cipher words, 1192 certain, 146 probable, 25 restored, 25 unresolved; 96.4% certain + probable, 98.2% with restored; nomenclator signs unresolved, in brackets; prior-work checks still open, see below).
 
@@ -9,13 +9,13 @@ No images are included: the HHStAW scans were used for research only.
 ## Documents
 
 Wiesbaden, Hessisches Hauptstaatsarchiv, Abt. 171 Nr. S 995: letter 1 = fols. 20r–21v; letter 3 = fols. 41r–41v; letter 5 = fols. 44r–44v (cipher part); postscript = fol. 53r. Digitisation on Archivportal-D, not reproduced here.
-Date: spring 1620 (February–May): the neighbouring letter in the file (fols. 22r–23v), same channel, has “1620” in clear and answers a letter of Johann of 23 February; Willem Lodewijk died at the end of May 1620. The dates of the letters are in cipher, with number signs we could not resolve.
+Date: late 1619, as read from the date lines and a docket on 18-24 December 2026 (letter 1 is dated The Hague, 11/1 December 1619; see the section of 18 December below). The date first given here, kept as a record, was: spring 1620 (February–May): the neighbouring letter in the file (fols. 22r–23v), same channel, has “1620” in clear and answers a letter of Johann of 23 February; Willem Lodewijk died at the end of May 1620. The dates of the letters are in cipher, with number signs we could not resolve.
 Sender: Willem Lodewijk of Nassau-Dillenburg (Wilhelm Ludwig), stadtholder of Friesland; signature in clear “E. L. trewer bruder Wilhelm Ludwig graff zu Nassaw”. Recipient: Johann VII of Nassau-Siegen, his brother (“E. L.” = Euer Liebden, Your Dilection; letter 5 says “euch”).
 Letters 2 (fols. 22r-23v, dated 1620 in clear) and 4 (fols. 42-43, La Haye, in clear) of the file are not part of this contribution.
 The 1609 letter of the file (img 00007, grid B) is already deciphered by a contemporary list and printed in clear by Groen van Prinsterer
 (2nd series, vol. II, letter CCCLVI): not counted here.
 
-In the spring of 1620 the Bohemian war was spreading into the Empire. Spinola was gathering in the Netherlands the army that would invade the Palatinate at the end of the summer; the Protestant Union was preparing its defence. Willem Lodewijk of Nassau (1560–1620), stadtholder of Friesland, wrote from Leeuwarden to his brother Johann VII of Nassau-Siegen (1561–1623), the theorist of territorial defence by militia (Landrettungswerk), then commissioned to the defence of the Palatinate. The letters are almost wholly in cipher, in a nine-cell grid with dots whose key survives in a family key book. They carry no contemporary decipherment and, to our knowledge, have not been edited. We publish three letters and a postscript: three pieces read beyond the 95% threshold we hold ourselves to, the fourth (letter 3) only with the restored words, with the reservation on prior work set out below.
+(This paragraph was written with the first dating, spring 1620 and Leeuwarden; the date lines read The Hague and December 1619.) In the spring of 1620 the Bohemian war was spreading into the Empire. Spinola was gathering in the Netherlands the army that would invade the Palatinate at the end of the summer; the Protestant Union was preparing its defence. Willem Lodewijk of Nassau (1560–1620), stadtholder of Friesland, wrote from Leeuwarden to his brother Johann VII of Nassau-Siegen (1561–1623), the theorist of territorial defence by militia (Landrettungswerk), then commissioned to the defence of the Palatinate. The letters are almost wholly in cipher, in a nine-cell grid with dots whose key survives in a family key book. They carry no contemporary decipherment and, to our knowledge, have not been edited. We publish three letters and a postscript: three pieces read beyond the 95% threshold we hold ourselves to, the fourth (letter 3) only with the restored words, with the reservation on prior work set out below.
 
 ## System and key
 
@@ -70,8 +70,8 @@ read `{x}` or the bracketed signs as holes, so the hand count above is the figur
 
 ## Limits
 
-- Nomenclator not resolved. The capitals and symbols ([A], [A̅], [A·], [A°], [As], [Am], [B], [Q], [M], [O], [⊙], [2̲], [∇], [V], [W]) are printed as they stand, with no conjecture in the text. From the sense only: [A] and [B] stand for persons or authorities; [Q] “Lower” occurs twice, feminine, and very probably means the Lower Palatinate (Unterpfalz); [O] and [⊙] seem to be rivers; [∇] precedes a number (“[∇] gulden”) or a rank. The list of capitals (C 667, images 20–54) has not been seen.
-- Capitals and dates. The dates are in cipher (“Datum [D] den [W]/[W] [S]. [y x° w]”) with unresolved number signs; the dating to spring 1620 rests on the context and on the neighbouring letter dated in clear.
+- Nomenclator not resolved. The capitals and symbols ([A], [A̅], [A·], [A°], [As], [Am], [B], [Q], [M], [O], [⊙], [2̲], [∇], [V], [W]) are printed as they stand, with no conjecture in the text. From the sense only: [A] and [B] stand for persons or authorities; [Q] “Lower” occurs twice, feminine, and very probably means the Lower Palatinate (Unterpfalz); [O] and [⊙] seem to be rivers; [∇] precedes a number (“[∇] gulden”) or a rank. The list of capitals (C 667, images 20–54) has not been seen by the contributor of these readings; Kosuke Hatai used images 42–55, see the section of 18 December 2026.
+- Capitals and dates. The dates are in cipher (“Datum [D] den [W]/[W] [S]. [y x° w]”) with unresolved number signs; (superseded, see the section of 18 December 2026) the dating to spring 1620 rests on the context and on the neighbouring letter dated in clear.
 - Word division by sense. The transcription of letter 5 (fols. 44r–44v) does not record the spaces between words: the word division was made from the sense on the decode.
 - Letter 1, fol. 21v, lines 23–24. These two lines were not redone at high magnification; the transcription may contain doubled signs there; “vorzustellen” is restored.
 - Postscript, line 16. The last line runs to the edge of the leaf: “behört zu werden ‹vz› in ‹lsterip…›”; its continuation (verso or a neighbouring leaf) has not been seen.
@@ -90,8 +90,8 @@ Method: (1) the key was not reconstructed: it is written in the family key book 
 
 ## Remaining gaps
 
-- Nomenclator capitals and symbols ([A], [B], [Q], [M], [O], [⊙], [∇], [V], [W] ...); the list of capitals in C 667 images 20-54 has not been seen - blocker: no-key-material; the key book's list was not among the images used, and no copy of it is in hand.
-- Ciphered dates ("Datum [D] den [W]/[W] [S]. [y x° w]"): number signs unresolved, so the letters are dated only by context - blocker: open-codes; the signs occur once per letter and nothing in the text narrows them.
+- Nomenclator capitals and symbols: 41 of 42 have a value from C 667 images 42-55 since 18 December 2026 (Kosuke Hatai); 44v L15 and 53r L03 were not confirmed in a blind check and one sign is blotted - blocker: open-codes; the readings of the four pieces do not use the values yet.
+- Ciphered date of letter 5: read as 13/23 December, but there is no year on the sheet, a pale note beside it is unread, and 23 rests on one small mark - blocker: open-codes; the signs occur once.
 - Postscript fol. 53r, line 16, runs to the edge of the leaf; its continuation has not been seen - blocker: needs-physical-access; verso or a neighbouring leaf not imaged in the digitisation used.
 - 146 probable words ({x}), 25 restored and 25 unresolved words, now counted as holes - blocker: needs-physical-access; the HHStAW scans were used for research only and are not in the repository, and the probable shapes were re-read blind for letter 3 only (21 of 22 confirmed; then sheet D, 19 Nov 2026: 9 more made certain)
 - Prior work in print not seen: K. Wolf (1937), L. Paul (1966), W. Hahlweg (1973), and the origin of the pencil slip on fol. 1 - blocker: needs-physical-access; print copies and an enquiry to the Hessisches Hauptstaatsarchiv.
@@ -104,7 +104,7 @@ Method: (1) the key was not reconstructed: it is written in the family key book 
 - [x] clear-pages: letters 2 and 4 and the glossed words on fols. 25 and 29 checked; none is a decipherment of these letters (the glosses served only to validate the grid)
 - [x] known-keys: the second grid of C 667 img 55 (0.185) and 20 permuted grids (best 0.442) tried against the upper grid (0.860)
 - [x] print: Groen van Prinsterer, Briefe und Akten, editions of Willem Lodewijk's correspondence and the online finding aids searched: no edition of these letters; Wolf, Paul and Hahlweg unseen (see gaps)
-- [n/a] key-rebuild: the key is written in the key book; only the nomenclator is missing, and its list was not seen
+- [n/a] key-rebuild: the key is written in the key book; the lists of names in it were seen on 18 December 2026 and give 41 of the 42 signs
 - [x] retry: letter 3's 22 doubtful shapes re-read blind (21 confirmed, 1 became unresolved); then blind sign sheet D, 19 Nov 2026 (10 signs, controls 2 of 2, 9 probable words made certain); the other pieces had no such re-reading
 
 ## Sign check D, 19 Nov 2026 (letter 3)

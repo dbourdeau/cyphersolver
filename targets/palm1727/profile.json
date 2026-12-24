@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
  "target": "palm1727",
- "title": "Palm (London) to Starhemberg, German letter with ciphered passages, early Feb 1726 (catalogued 1727; BL Add MS 32270 ff. 16-17; DECODE R7927, R7930)",
+ "title": "Palm (London) to Starhemberg, German letter with ciphered passages, after 23 January 1726, probably February (catalogued 1727; BL Add MS 32270 ff. 16-17; DECODE R7927, R7930)",
  "documents": [
   {
    "id": "R7927",
    "read": "read in part",
    "shelfmark": "British Library, Add MS 32270 ff. 16-17; DECODE R7927",
-   "date": "early Feb 1726 (catalogued 1727)",
+   "date": "after 23 January 1726, probably February (catalogued 1727)",
    "year": 1726,
    "country": "Holy Roman Empire",
    "route": "London -> Vienna",
@@ -32,7 +32,7 @@
     "by": "llm from images",
     "source": "Authenticated DECODE images IMG_R7927_I35710_P1-P4 (P1 and P4 show-through only)",
     "image_quality": "good",
-    "notes": "Clear German text in Kurrent script, with 14 ciphered passages; ct.txt keeps the clear context."
+    "notes": "Clear German text in Kurrent script, with 17 ciphered passages; ct.txt keeps the clear context."
    }
   }
  ],
@@ -124,7 +124,7 @@
   {
    "date": "2026-09-21",
    "kind": "transcription",
-   "what": "Transcribed the 14 cipher passages of R7927 with their clear context and the interlinear glosses.",
+   "what": "Transcribed the 17 cipher passages of R7927 with their clear context and the interlinear glosses.",
    "result": "worked"
   },
   {
@@ -199,9 +199,16 @@
    "kind": "verification",
    "what": "Standalone verify_replay.py confirmed 185/185 token parity (ct.txt == groups.txt), 48/48 boustrophedon rule consistency, and exact byte-for-byte replay to decryption.txt.",
    "result": "worked"
-  }
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "An AI agent compared the first three cipher lines of f. 16v on the published crop: all 43 numbers agree with ct.txt; three clear words corrected (seith, hier, kommt). The other 142 numbers were not compared; no person has checked them.",
+   "result": "partial"
+  },
+  {"date": "2026-12-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 181 tokens, 53 types, de-1740s order 4: reading -2.054 per letter; random keys -5.315 (z 9.7); key annealed onto shuffled ciphertext best -2.749 (mean -2.828, z 14.9); annealer on the real text -2.763. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-24", "model": "de-1740s", "file": "validation.tsv", "tokens": 181, "types": 53, "tokens_per_type": 3.42, "score": -2.054, "nulls": {"random keys": {"n": 200, "mean": -5.315, "sd": 0.337, "max": -4.499, "z": 9.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.828, "sd": 0.052, "max": -2.749, "z": 14.9, "p": 0.1429}}, "power": -2.763, "verdict": "pass", "notes": "claimed per-occurrence score -2.054; polyphony 0.0; 4 unread tokens left out; annealer on the real text from random keys reached -2.763"}, 
   "method": "key recovered from ciphertext-only",
   "method_basis": "Parallel Tempering with preserved clear-text 5-gram boundaries and zero gloss pins recovered the 24-letter parity-interleaved boustrophedon key (1-48), extra letter homophones, and 51-79 null band directly from ct.txt.",
   "key": "partial",
@@ -223,10 +230,7 @@
    "tokens_open": 4
   },
   "key_file": "key.tsv",
-  "verification": [
-   "historical consistency",
-   "key confirms"
-  ],
+  "verification": ["historical consistency", "key confirms", "statistical test"],
   "gaps": [
    {
     "item": "Code 474 (line 4, 1 occurrence)",
@@ -252,7 +256,7 @@
   "texts": [
    {
     "doc": "R7927",
-    "label": "R7927 (BL Add MS 32270 ff. 16v-17r, early Feb 1726)",
+    "label": "R7927 (BL Add MS 32270 ff. 16v-17r, after 23 January 1726)",
     "transcription": "ct.txt",
     "decryption": "decryption.txt",
     "reading": "reading.md",
@@ -264,7 +268,7 @@
     "cipher_words": 26,
     "holes": 4,
     "cipher_markup": "«»",
-    "summary": "Palm reports from London (early Feb 1726) that [474] (George I) has been restless and pensive since his perilous sea crossing (3 Jan 1726 Old Style) and the death of Countess Platen at [432] (Hanover, 23 Jan 1726), and relays London rumours that if war breaks out Vienna could entrust the government of the Austrian Netherlands to the Pretender."
+    "summary": "Palm reports from London, after 23 January 1726, that [474] (George I) has been restless and pensive since his perilous sea crossing (3 Jan 1726 Old Style) and the death of Countess Platen at [432] (Hanover, 23 Jan 1726), and relays London rumours that if war breaks out Vienna could entrust the government of the Austrian Netherlands to the Pretender."
    }
   ],
   "notes": "181/185 cipher tokens (97.8%) and 22/26 cipher words (84.6%) read cleanly via the exact 24-letter parity-boustrophedon (1-48), extra letter homophones, and 51-79 null band; only 4 single-occurrence underlined codes remain open. Six earlier glosses proved wrong or shifted, explaining why earlier pinned-gloss runs failed.",
@@ -279,7 +283,7 @@
    {
     "who": "kvant",
     "role": "solution",
-    "note": "Ciphertext-only recovery of the 1-48 parity-boustrophedon key, extra homophones, 51-79 null band, gloss corrections, and Feb 1726 redating (Tydwerk v6, with Gemini)",
+    "note": "Ciphertext-only recovery of the 1-48 parity-boustrophedon key, extra homophones, 51-79 null band, gloss corrections, and redating to early 1726 (Tydwerk v6, with Gemini)",
     "date": "2026-12-24"
    }
   ]

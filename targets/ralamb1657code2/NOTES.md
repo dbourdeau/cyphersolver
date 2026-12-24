@@ -100,10 +100,15 @@ letter (*wij*, *medh*, *uthi*, *ähr*, *hafwe*). The reading is given as sentenc
 - Sign 32, once (52L03, öst[32]rikisk) - blocker: too-short; the word wants e, which is 37 everywhere else, so it is probably a slip. Left open in the key.
 - The clear word written above a struck word at the end of a line on 51 right ("Hwilke [?hwart] dee ähre ansedde") - blocker: illegible; small and blotted.
 - Two places of the gloss, marked [?] in `gloss.txt` (after "uthi stort" on 50 right, and the first letter of "remonstrerat") - blocker: illegible; the signs there are clear, so the reading does not depend on them.
-- An independent reading of signs, gloss and clear text - blocker: not-attempted; one AI reader made all of them.
-- Images 1-39, 73-83, 104 and 112-116 for this code - blocker: not-attempted; earlier descriptions of them in `../ralamb1657` mention numbers only.
-- Print: Callmer's edition of Rålamb's diary (1963) - blocker: not-attempted; not found online, so an appendix with this letter is not ruled out.
-- The enclosed copy of the envoys' reply to Rákóczi and Barcsai - blocker: not-attempted; not looked for in the volume.
+
+## Not checked
+
+Nothing here is an unread piece of the letter.
+
+- An independent reading of signs, gloss and clear text: one AI reader made all of them.
+- Images 1-39, 73-83, 104 and 112-116 for this code: earlier descriptions of them in `../ralamb1657` mention numbers only.
+- Print: Callmer's edition of Rålamb's diary (1963): not found online, so an appendix with this letter is not ruled out.
+- The enclosed copy of the envoys' reply to Rákóczi and Barcsai: not looked for in the volume.
 
 ## Transcription doubts
 
@@ -113,7 +118,7 @@ letter (*wij*, *medh*, *uthi*, *ähr*, *hafwe*). The reading is given as sentenc
 - o? (51L20) - read: o with no dots seen; checked: image, decode; a gloss stroke lies over the place; ö in sökia.
 - ö (51L07, 51L13, 52L06 in ögonen) - read: ö, ö, o?; checked: image, decode; the dots run into the gloss line above.
 - a (50R10 twice, 52L07) - read: a without a mark; checked: image, decode; the gloss of the first has elliest, of the second ähr, of the third wår.
-- L (50R13, hofwet) - read: L; checked: image; in the masked crop it looked like UU, the unmasked scan shows that the right-hand stroke belongs to the gloss.
+- L (50R13, hofwet) - read: L; checked: image, decode (L is e: hofwet); in the masked crop it looked like UU, the unmasked scan shows that the right-hand stroke belongs to the gloss.
 - U (51L17) - read: U; checked: image, decode; the right end is curled in like a 9.
 - 6 with a heavy rising stroke, BX (52L02) - read: a sign of its own; checked: image, decode; x in maximer, once.
 

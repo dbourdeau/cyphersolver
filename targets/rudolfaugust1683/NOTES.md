@@ -43,4 +43,4 @@ None found: the catalogue vetting of 21 December 2026 (DECODE, Cryptiana, Lasry'
 
 ## Provenance and licence
 
-Transcription, key, reading and translation by tox5tox5, with Claude Opus (Claude Code), CC BY 4.0, stated in issue #3339. Filed by the maintainers. The library's images are not covered. Of the second and third readings only the division of the Latin sentence is used here. No person is recorded as having compared the text with the image.
+Transcription, key, reading and translation by tox5tox5, with Claude Opus (Claude Code), CC BY 4.0, stated in issue #3339. Filed by the maintainers. The library's images are not covered. The library publishes images of its own holdings as public domain (http://diglib.hab.de/nutzungshinweise.html, opened 24 December 2026); the page shows a crop of f. 55r. Of the second and third readings only the division of the Latin sentence is used here. No person is recorded as having compared the text with the image.

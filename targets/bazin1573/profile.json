@@ -316,7 +316,7 @@
       {
         "item": "Colbert338_pp191_198 unreadable signs (102 '?' tokens) and first-pass twin-glyph ambiguities across 15,496 tokens",
         "blocker": "illegible",
-        "detail": "Ink blots, inner-binding shadow, and close secretary-hand glyph pairs keep automatic 12-word sentence clean share at 0.167, so Document 2 is recorded as state 'decoded, not read'. Check of 24 Dec 2026 (verification_kubafracek/): twelve cipher lines are missing from pp191_198_transcription.txt, // (G02) is c and not a null, and 21 mixed labels split by shape; not yet in the main files."
+        "detail": "Ink blots, inner-binding shadow, and close secretary-hand glyph pairs keep automatic 12-word sentence clean share at 0.167, so Document 2 is recorded as state 'decoded, not read'. Check of 24 Dec 2026 (verification_kubafracek/): twelve cipher lines are missing from pp191_198_transcription.txt, // (G02) is c and not a null, and 21 mixed labels split by shape; a corrected text of pp. 191-194 is in the same folder; not yet in the main files."
       }
     ],
     "texts": [
@@ -405,7 +405,7 @@
         "date": "2026-12-06"
       },
       {"who": "minimumnz", "role": "verification", "note": "With Gemini 4 Neon (Medium), an AI: blind transcription and decode of p. 189 ll. 15-31 (Document 1) from the Gallica IIIF view f111; agrees with the decryption and with the contemporary marginal decipherment. Not a check of pp. 191-198. No person checked the scans.", "date": "2026-12-14", "source": "https://github.com/dbourdeau/cyphersolver/issues/2422"},
-      {"who": "kubafracek", "role": "verification", "covers": "Colbert338_pp191_198", "note": "With Claude (Anthropic), an AI: new transcription of pp. 191-192 from the images, twelve missing lines, // = c, labels split by shape. No human palaeographer has checked it.", "date": "2026-12-24"}
+      {"who": "kubafracek", "role": "verification", "covers": "Colbert338_pp191_198", "note": "With Claude (Anthropic), an AI: new transcription of pp. 191-194 from the images, twelve missing lines, // = c, labels split by shape, held-out test of the shape values on pp. 193-194 (3,809 of 4,308 letters), corrected text of pp. 191-194. No human palaeographer has checked it.", "date": "2026-12-24"}
     ],
     "notes": "Catalogue 1571. Key broken ciphertext-only on p. 191 and validated on p. 197 L01-L15 (verification/RESULT_v2.json: lex = 0.5034 vs 0.2782 best control, z = +7.46) prior to uncovering p. 189's 32-line inner-gutter marginal decipherment and collating BnF Francais 5806, fols. 87r-89v. Document 1 (pp. 189-190, to Catherine de' Medici) is read in part (114/125 = 0.912); Document 2 (pp. 191-198, to Henri d'Anjou, 15,496 cipher tokens) is mechanically decoded and summarized."
   }

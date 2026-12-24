@@ -1,6 +1,6 @@
 # bulbeck1600: Alexander Bülbeck's recipes partly in cipher, Kassel (catalogue 11859)
 
-Status: read. 251 cipher words in eleven running texts, 7 holes (0.972). The first eight pages have 194 words and 7 holes (0.964,
+Status: read in part: the eleven running texts are read, the list of single words (31 of 35, 88.6%) is under the bar (24 Dec 2026). 251 cipher words in eleven running texts, 7 holes (0.972). The first eight pages have 194 words and 7 holes (0.964,
 measured from the transcription of the scans); the pages added from issue #3527 have 57 words and no hole. 35 single words in other
 recipes are counted apart, 4 of them not sure. Every running text is read, ff. 105r, 114r and 117r by the short-text floor (15 words with 1 hole, 10 with 1, 23 with 1). An independent solution: a key
 and a partial reading of the same folios were published before (Matthew Kennedy, Zenodo, 26 Nov 2026), not known here and not used

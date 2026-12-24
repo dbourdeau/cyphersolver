@@ -1,5 +1,7 @@
 # ahsedena1914: Mexican Army telegrams in four shifted alphabets, each key used by one telegram, 1914-1919
 
+Status: read in part; every gap is blocked from outside.
+
 Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, series XI/481.5.
 A shared folder for telegrams that use the same kind of table, each with starting letters found in no other telegram read so far.
 A key that reads several telegrams gets a folder of its own. File names begin with the volume and the PDF page. Scans are linked, not copied.
@@ -46,15 +48,17 @@ The telegram is of the day after the fight at Carrizal (21 June 1916) between Me
 - "Su mensaje": the message of Estrada that this answers was not found in the volume (66 pages, all looked through).
 
 ## Remaining gaps
-- none
+Both telegrams of the folder. In 73-p047 nothing is open.
+- 316_1-p081, {villistas} and {urge} - blocker: no-key-material; one number gives s for l, and the groups for *rg* stand twice; a slip of the time cannot be settled from the key
+- 316_1-p081, the cut word *gobi*, the end and the signature - blocker: needs-physical-access; the sheet ends there and the next page of the volume is another document
 
 ## Escalation
-- [x] siblings - no other telegram with these starting letters among the 159 documents of the Zenodo record
-- [x] clear-pages - the whole volume (66 pages) was looked through for a draft or translation; none found
+- [x] siblings - no other telegram with the starting letters V O E S among the 159 documents of the Zenodo record; the key of 316_1-p081 reads no other telegram found so far
+- [x] clear-pages - 73-p047: the whole volume (66 pages) was looked through for a draft or translation, none found; 316_1-p081: the letters under the lines were copied and compared, the next page is another document
 - [x] known-keys - same table as carranza1915 and aguilar1915, other starting letters
 - [x] print - no printed copy found in the works named under Prior work; Fabela's Documentos históricos, the most likely place for the telegrams of June 1916, was not consulted
-- [x] key-rebuild - the table is regular and complete
-- [n/a] retry - nothing is open
+- [x] key-rebuild - both tables are regular; in 316_1-p081 the fourth run rests on one group, 88
+- [x] retry - 316_1-p081: the 78 groups compared with the scan again by the contributor and by an AI agent in the review of PR #3509
 
 ## Prior work
 Not found on 23 Dec 2026 in this repository as cloned that day (every targets/*/profile.json and catalogue.json searched for the shelfmark) or in its issues and pull requests through #3261 (copy of 22 Dec), in the online catalogue records of CEHM-Carso, or by keyword in the OCR text of a short list of printed works (the Libro Rojo on Columbus, Barragán's Historia del Ejército y de la Revolución Constitucionalista, Matute, Ulloa). Not checked: DECODE and Cryptiana live, HCPortal, Isidro Fabela's Documentos históricos de la Revolución Mexicana, R. Narváez's articles and book on Mexican keys. No claim of a first reading.
@@ -92,7 +96,7 @@ The letters under the lines were copied from the image and compared with the tab
 - 09 (before 88) - read: 09, with a long pen stroke before it that is not a group; checked: image, decode
 
 ## Limits
-- The groups and the letters were read from the scan by AI models. On 24 Dec 2026 the author compared the 78 groups with the scan, from a list of the numbers (not a blind reading), and differed in one: the last of line 6, which he reads 25. No person has checked the reading, or the period letters except the one under 44.
+- The groups and the letters were read from the scan by AI models. On 24 Dec 2026 the author compared the 78 groups with the scan, from a list of the numbers (not a blind reading), and differed in one: the last of line 6, read there as 25. No person has checked the reading, or the period letters except the one under 44.
 - *Gobierno* is a guess for the cut word *gobi*.
 
 ## Prior work

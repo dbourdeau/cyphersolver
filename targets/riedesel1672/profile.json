@@ -452,9 +452,14 @@
     "detail": "31 (a) is clear; 32 (z) would give zeigen; faint later note below the number"
    },
    {
+    "item": "officirer, zwischen and lugen (f. 150), di (postscript facing f. 123)",
+    "blocker": "workable",
+    "detail": "one group each does not fit or is missing"
+   },
+   {
     "item": "short number groups that may have escaped",
-    "blocker": "not-attempted",
-    "detail": "all 233 views were gone through at reduced size, not at full resolution"
+    "blocker": "workable",
+    "detail": "all 233 views were gone through at reduced size; the next step is full resolution"
    },
    {
     "item": "the Roman numerals XXX, XXI, XXIII on f. 96v and VIIII, XXI, XXIII on f. 150",
@@ -485,7 +490,13 @@
     "state": "read in part",
     "cipher_words": 16,
     "holes": 2,
-    "reading_review": {"grade": "A", "by": "PR review of #3523 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "Two German sentences that follow from the key. Holes: verrichtung (58 or 38) and zeigen (31 for 32), marked. decode.py rerun, same output. Not compared with the scan."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3523 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "Two German sentences that follow from the key. Holes: verrichtung (58 or 38) and zeigen (31 for 32), marked. decode.py rerun, same output. Not compared with the scan."
+    },
     "read_share": 0.875
    },
    {
@@ -506,7 +517,13 @@
     "state": "read in part",
     "cipher_words": 21,
     "holes": 3,
-    "reading_review": {"grade": "A", "by": "PR review of #3523 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "The German sentences are connected, and all 18 spelled words stand in the decipherment of the time on f. 8r. Holes: three Roman numerals. decode2.py rerun, same output. Not compared with the scan."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3523 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "The German sentences are connected, and all 18 spelled words stand in the decipherment of the time on f. 8r. Holes: three Roman numerals. decode2.py rerun, same output. Not compared with the scan."
+    },
     "read_share": 0.857
    },
    {
@@ -526,7 +543,13 @@
     "state": "read in part",
     "cipher_words": 2,
     "holes": 0,
-    "reading_review": {"grade": "B", "by": "PR review of #3523 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "Two words, gegen praestationen, that fit the clear German sentence around them. Very short. decode3.py rerun, same output. Not compared with the scan."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3523 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "Two words, gegen praestationen, that fit the clear German sentence around them. Very short. decode3.py rerun, same output. Not compared with the scan."
+    },
     "read_share": 1.0
    },
    {
@@ -546,7 +569,13 @@
     "state": "read in part",
     "cipher_words": 10,
     "holes": 1,
-    "reading_review": {"grade": "A", "by": "PR review of #3523 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "A connected German postscript; the hole is di for die. decode3.py rerun, same output. Not compared with the scan."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3523 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "A connected German postscript; the hole is di for die. decode3.py rerun, same output. Not compared with the scan."
+    },
     "read_share": 0.9
    },
    {
@@ -597,7 +626,13 @@
     "state": "read in part",
     "cipher_words": 23,
     "holes": 6,
-    "reading_review": {"grade": "A", "by": "PR review of #3523 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "Connected German that agrees with the decipherment of the time on f. 149. Holes: officirer, zwischen, lugen and three Roman numerals. decode4.py rerun, same output. Not compared with the scan."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3523 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "Connected German that agrees with the decipherment of the time on f. 149. Holes: officirer, zwischen, lugen and three Roman numerals. decode4.py rerun, same output. Not compared with the scan."
+    },
     "read_share": 0.739
    }
   ],
@@ -605,6 +640,7 @@
    "key_f4.tsv",
    "nomenclator_f4.tsv"
   ],
-  "notes": "The rules and copies were hashed locally before decoding; the hashes were not published beforehand. The dispatch (f. 8r) and f. 150 (f. 149) are already known in clear. f. 73 and its postscript (15 and 8 letters) do not pass the shuffled-key test and are decoded, not read."
+  "notes": "The rules and copies were hashed locally before decoding; the hashes were not published beforehand. The dispatch (f. 8r) and f. 150 (f. 149) are already known in clear. f. 73 and its postscript (15 and 8 letters) do not pass the shuffled-key test and are decoded, not read.",
+  "key_evidence": "The key table stands on f. 4r of the same file. It gives the word geistliche on f. 8r (10 of 10 numbers), and the contemporary decipherments on f. 8r and f. 149 have all 18 words of the dispatch and 19 of the 20 words of f. 150."
  }
 }

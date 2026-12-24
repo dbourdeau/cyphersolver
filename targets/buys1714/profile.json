@@ -219,21 +219,20 @@
    "kind": "verification",
    "what": "Maintainers' review: the sister table opened on the scan. Counted in the rows that it uses, the shifts are 0 (Emperor, Empire, Cologne), 7 (King of France), 8 (Torcy), 12 (Queen of England), 14 (States General) and 19 (Gelderland, King and Queen of Spain, Parma), as the contributor says. In the small words the syllables stand at the distances the table needs (t 59, te 72, tie 73; da 17, de 18; g 90, ge 92; al 72, an 74; va 91, ve 92).",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 59 tokens, 42 types, nl-modern order 4: reading -1.986 per letter; random keys -2.203 (z 3.5); key annealed onto shuffled ciphertext best -1.805 (mean -1.828, z -8.0); annealer on the real text -1.805. Verdict: underdetermined.", "result": "partial"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-24", "model": "nl-modern", "file": "validation.tsv", "tokens": 59, "types": 42, "tokens_per_type": 1.4, "score": -1.986, "nulls": {"random keys": {"n": 200, "mean": -2.203, "sd": 0.061, "max": -2.06, "z": 3.5, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -1.828, "sd": 0.02, "max": -1.805, "z": -8.0, "p": 1.0}}, "power": -1.805, "verdict": "underdetermined", "notes": "claimed per-occurrence score -1.986; polyphony 0.0; 7 unread tokens left out; annealer on the real text from random keys reached -1.805"}, 
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Seven values are Heinsius's own; the rest come from the clear sentences around the codes and the order of a sister table.",
+  "method_basis": "Five values are Heinsius's own (seven codes he solved, two of them repeats); the rest come from the clear sentences around the codes and the order of a sister table.",
   "key_evidence": "Twelve names fall in line with the sister table, five of them solved by Heinsius. The small words rest on the sentences and the alphabetical order of the columns, and most of them occur once.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "verification": [
-   "historical consistency"
-  ],
+  "verification": ["historical consistency"],
   "provenance": "contributed",
   "key_file": "key.tsv",
   "first_break": true,

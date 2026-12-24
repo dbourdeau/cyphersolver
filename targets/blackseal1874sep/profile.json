@@ -148,6 +148,11 @@
   "verification": [
    "key confirms"
   ],
+  "validation": {
+   "date": "2026-12-24",
+   "verdict": "not applicable",
+   "notes": "docs/_validate.py was not run: the transcription takes the letter that fits the key where the readings of the print differ, so a test on it would favour the key. The contributor of the key reports 19 shuffled refits for each notice, none at the score of the real text (issue #2414, on the OCR)."
+  },
   "provenance": "contributed",
   "method_basis": "Four-letter Vigenere key found on the OCR of the two Black Seal notices (issue #2414); confirmed on readings of the page.",
   "fraction_read": 0.868,

@@ -5,7 +5,7 @@ Status: read in full (6 of 6 enciphered words, 34 of 34 cipher signs; ciphertext
 ## Document
 
 - Repository: Huntington Library, William G. Ritch Papers, WGR R6-D233, digitised in the University of New Mexico Digital Collections (`ritchpapers`, item 1953, https://nmdigital.unm.edu/digital/collection/ritchpapers/id/1953; IIIF image `https://nmdigital.unm.edu/iiif/2/ritchpapers:1953/full/full/0/default.jpg`, viewed 24 Dec 2026).
-- Sender and date: A. C. Sloan, signed `D D G S` (District Deputy Grand Sire of the Independent Order of Odd Fellows, I.O.O.F.), writing from Las Vegas, New Mexico Territory, on 28 December 1883 — three days before the 1 January 1884 password turnover — to an unnamed lodge brother (`Dear Sir & Bro`, preserved among the papers of William G. Ritch, Secretary of the Territory of New Mexico in Santa Fe).
+- Sender and date: A. C. Sloan, signed `D D G S` (District Deputy Grand Sire of the Independent Order of Odd Fellows, I.O.O.F.), writing from Las Vegas, New Mexico Territory, on 28 December 1883 — four days before the 1 January 1884 password turnover — to an unnamed lodge brother (`Dear Sir & Bro`, preserved among the papers of William G. Ritch, Secretary of the Territory of New Mexico in Santa Fe).
 - Content: One clear English letter introducing two confidential Odd Fellows passwords and their accompanying ritual explanations:
   - `A T P W for 1884.` (Annual Traveling Password): two enciphered words (4 and 5 signs).
   - `Explanation`: one enciphered word (7 signs).
@@ -50,6 +50,11 @@ All tests run offline against `lang/lexicons/en.json.gz` (29,657 words):
 4. **Random-key control (10,000 random 16-letter bijections on the real ciphertext):**
    - Exact English lexicon word hits: real **6/6**, null mean **0.0656**, sd **0.2492**, max **2**, **`z = +23.81`**, `0/10,000 >= real`.
    - Word-padded character bigram log-probability per step (trained on `lang/lexicons/en.json.gz`): real **-5.3717**, null mean **-8.3731**, sd **0.6917**, max **-6.3231**, **`z = +4.34`**, `0/10,000 >= real`.
+
+## Transcription doubts
+
+- O (fourth sign of *cheer*, with a small pen tail) - read: O; checked: image, decode; it gives the second e of *cheer*
+- SPIRAL (second sign of *fraternity*, heavy ink in the centre) - read: SPIRAL; checked: image, decode; it gives r, as in the four other places
 
 ## Remaining gaps
 

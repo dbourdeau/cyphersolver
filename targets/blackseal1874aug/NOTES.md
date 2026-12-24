@@ -1,11 +1,11 @@
 # The Times, Black Seal personal notice, 29 August 1874 (catalogue 10607)
 
-Status: read in part, open avenues. 18 of 22 words (81.8%); key RICE recovered from the ciphertext by emelele (issue #2414), notice read from the page by Andrew Sabo (issue #3468). The sense is not in doubt; 4 words hold a letter that no reading of the print shows.
+Status: read in part; every gap is blocked from outside. 18 of 22 words (81.8%); key RICE recovered from the ciphertext by emelele (issue #2414), notice read from the page by Andrew Sabo (issue #3468). The sense is not in doubt; 4 words hold a letter that no reading of the print shows.
 
 ## The notice
 
 The Times (London), Saturday 29 August 1874, p. 1, col. 2, second notice, in the personal column under the heading BLACK-SEAL. The writer reports a death ("Widow dead"), points to The Times of 22 May, and has written to Neuchatel.
-Other notice in the same key: `targets/blackseal1874sep`.
+Other notice in the same key: `targets/blackseal1874sep`. One page covers both: `docs/blackseal1874.html`.
 
 ## The key
 

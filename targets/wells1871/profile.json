@@ -11,6 +11,7 @@
       "year": 1871,
       "country": "United States",
       "route": "Daniel H. Wells (Salt Lake City) -> Brigham Young and George A. Smith (St. George, Utah Territory)",
+      "places": {"from": "Salt Lake City", "to": "St. George, Utah"},
       "language": "English",
       "pages": 6,
       "cleartext_in_document": "mostly clear",
@@ -132,6 +133,7 @@
       "matched control",
       "historical consistency"
     ],
+    "validation": {"date": "2026-12-24", "verdict": "not applicable", "notes": "54 signs are too few for docs/_validate.py. Own controls in scripts/control.py, rerun in the review of PR #3532: one modern solution in the word list, 0 of 1,000 shuffled texts with any solution, page 2 fixes page 3."},
     "provenance": "contributed",
     "key_file": "key.tsv",
     "credits": [
@@ -162,7 +164,7 @@
         "cipher_words": 11,
         "holes": 1,
         "reading_review": {"grade": "A", "by": "PR review of #3532 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "Connected English sentences that follow from the key and join the clear words around them. One hole, W9 (desires, raw tdestrs). Read under the floor for short texts (1 hole in 11 cipher words). The cipher signs were compared with the scans; scripts/decrypt.py and scripts/control.py rerun with the same results."},
-        "summary": "Daniel H. Wells reports to Brigham Young and George A. Smith on the federal polygamy and murder prosecutions, Major Powell's Navajo escort, and Temple stone hauling; in cipher he adds that Sister (Hannah) Grover wants to be sealed to him before going South because her health is poor, and asks whether to keep it an entire secret."
+        "summary": "Daniel H. Wells reports to Brigham Young and George A. Smith on the federal polygamy and murder prosecutions, Major Powell's Navajo escort, and Temple stone hauling; in cipher he adds that Sister Grover wants to be sealed to him before going South because her health is poor, and that it is to be kept an entire secret, and asks what he shall do."
       }
     ],
     "gaps": [

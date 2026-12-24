@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "nassau1620",
- "title": "Willem Lodewijk of Nassau to Johann VII, cipher letters of spring 1620 (S 995): all four pieces read in part (1,192 of 1,430 words, 83.4%, counting only certain words; the contributor counted 96.4%)",
+ "title": "Willem Lodewijk of Nassau to Johann VII, cipher letters of late 1619 (S 995): all four pieces read in part (1,192 of 1,430 words, 83.4%, counting only certain words; the contributor counted 96.4%)",
  "documents": [
   {
    "id": "hhstaw-s995-f20-21",
@@ -10,9 +10,9 @@
    "date": "11/1 December 1619 (new and old style; date in cipher, read with the key book, PR #2678)",
    "year": 1619,
    "country": "Germany",
-   "route": "Willem Lodewijk of Nassau, [Leeuwarden] -> Johann VII of Nassau-Siegen, Heidelberg",
+   "route": "Willem Lodewijk of Nassau, The Hague -> Johann VII of Nassau-Siegen, Heidelberg",
    "places": {
-    "from": "Leeuwarden",
+    "from": "The Hague",
     "to": "Heidelberg"
    },
    "language": "German",
@@ -45,9 +45,9 @@
    "date": "1619 (docket: received at Heidelberg, 30 September; the year is inferred, PR #2678)",
    "year": 1619,
    "country": "Germany",
-   "route": "Willem Lodewijk of Nassau, [Leeuwarden] -> Johann VII of Nassau-Siegen",
+   "route": "Willem Lodewijk of Nassau, [place not given] -> Johann VII of Nassau-Siegen",
    "places": {
-    "from": "Leeuwarden (place sign [D], by the sense)",
+    "from": "not given (docket: received at Heidelberg)",
     "to": "Palatinate (Johann VII)"
    },
    "language": "German",
@@ -80,9 +80,9 @@
    "date": "13/23 December [1619] (proposed reading of the date in cipher; no year on the sheet, PR #2678)",
    "year": 1619,
    "country": "Germany",
-   "route": "Willem Lodewijk of Nassau, [Leeuwarden] -> Johann VII of Nassau-Siegen",
+   "route": "Willem Lodewijk of Nassau, The Hague -> Johann VII of Nassau-Siegen",
    "places": {
-    "from": "Leeuwarden (place sign [D], by the sense)",
+    "from": "The Hague",
     "to": "Palatinate (Johann VII)"
    },
    "language": "German",
@@ -112,12 +112,12 @@
    "id": "hhstaw-s995-f53",
    "read": "read in part",
    "shelfmark": "Wiesbaden, Hessisches Hauptstaatsarchiv, Abt. 171 Nr. S 995, fol. 53r",
-   "date": "spring 1620 (February-May; date in cipher, not broken)",
+   "date": "undated postscript to a letter not identified (the writer died at the end of May 1620)",
    "year": 1620,
    "country": "Germany",
-   "route": "Willem Lodewijk of Nassau, [Leeuwarden] -> Johann VII of Nassau-Siegen (postscript)",
+   "route": "Willem Lodewijk of Nassau, [place not given] -> Johann VII of Nassau-Siegen (postscript)",
    "places": {
-    "from": "Leeuwarden (place sign [D], by the sense)",
+    "from": "not given",
     "to": "Palatinate (Johann VII)"
    },
    "language": "German",
@@ -187,7 +187,7 @@
   ],
   "attack": "key from archive",
   "first_date": "2026-10-27",
-  "last_date": "2026-11-04",
+  "last_date": "2026-12-24",
   "human_role": "Brice Dudout chose the target from the catalogue and set the rules (frozen key before validation, held-out checks, prior-work search the day of publication); AI agents transcribed, solved, checked and wrote up. Doubtful signs were settled by targeted visual review where stated.",
   "models": [
    "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
@@ -240,6 +240,21 @@
    "date": "2026-11-19",
    "kind": "verification",
    "what": "Blind sign sheet D on letter 3 (fols. 41r-41v): ten doubtful signs, each in a probable word whose status rests on that sign alone, chosen by a rule written and hashed before the sheet, plus two controls. Brice Dudout answered; an AI model wrote the rule, cut the thumbnails, built the sheet and scored it. Controls 2 of 2; 9 signs gave the shape of the reading's word (6 corrected, 3 doubts removed), 1 confirmed a slip of the encipherer ('vbereilet' stays probable). Eight probable words become certain: letter 3 348 -> 356 certain of 439 (0.793 -> 0.811); all four pieces 1,184 -> 1,192 of 1,430 (0.828 -> 0.834). Still read in part.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Kosuke Hatai (PR #2678, with Gemini and Claude): the lists of names in key book C 667, images 42-55, give a value for 41 of the 42 name signs of the four pieces ([A] mostly Prince Maurice, [B] the King of Bohemia, [Q] the Palatinate, [O] the Rhine) and the ciphered date lines of letter 1 (The Hague, 11/1 December 1619) and letter 5 (The Hague, 13/23 December as read, no year on the sheet). In Brice Dudout's blind check two of the 42 signs (44v L15, 53r L03) were not confirmed. The readings of the four pieces and their share do not use the values yet.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "reading",
+   "what": "Kosuke Hatai deciphered two more letters of the file with grid H: 24/14 February 1620 (155 of 165 tokens by the contributor's rule; 131 of 166 words sure in two readings) and 22/12 March 1620, fols. 22r-23r (410 of 464 by the contributor's rule; 192 of 206 words sure in two readings on fol. 22r). Kept as reports in followup_2026-12, not counted here.",
    "result": "partial"
   }
  ],
@@ -319,7 +334,7 @@
   "texts": [
    {
     "doc": "hhstaw-s995-f20-21",
-    "label": "Letter 1, fols. 20r-21v, Willem Lodewijk to Johann VII, spring 1620",
+    "label": "Letter 1, fols. 20r-21v, Willem Lodewijk to Johann VII, 11/1 December 1619",
     "transcription": "letter1_transcription.txt",
     "decryption": "letter1_decryption.txt",
     "reading": "letter1_reading.md",
@@ -338,7 +353,7 @@
    },
    {
     "doc": "hhstaw-s995-f41",
-    "label": "Letter 3, fols. 41r-41v, Willem Lodewijk to Johann VII, spring 1620",
+    "label": "Letter 3, fols. 41r-41v, Willem Lodewijk to Johann VII, received 30 September [1619]",
     "transcription": "letter3_transcription.txt",
     "decryption": "letter3_decryption.txt",
     "reading": "letter3_reading.md",
@@ -357,7 +372,7 @@
    },
    {
     "doc": "hhstaw-s995-f44",
-    "label": "Letter 5, fols. 44r-44v (cipher part), Willem Lodewijk to Johann VII, spring 1620",
+    "label": "Letter 5, fols. 44r-44v (cipher part), Willem Lodewijk to Johann VII, 13/23 December [1619], as read",
     "transcription": "letter5_transcription.txt",
     "decryption": "letter5_decryption.txt",
     "reading": "letter5_reading.md",
@@ -376,7 +391,7 @@
    },
    {
     "doc": "hhstaw-s995-f53",
-    "label": "Postscript \"Post dat.\", fol. 53r, Willem Lodewijk to Johann VII, spring 1620",
+    "label": "Postscript \"Post dat.\", fol. 53r, Willem Lodewijk to Johann VII, undated",
     "transcription": "ps_transcription.txt",
     "decryption": "ps_decryption.txt",
     "reading": "ps_reading.md",

@@ -117,13 +117,12 @@ Recorded as corrections to S. Tomokiyo's Nevers-Birago key (1572), each with its
 - additions: dotted delta = questo, fork ψ = si (probable), = sign = f, looped cross and p with a loop = a, m with a tilde = ll.
 
 ## Remaining gaps
-- no. 71 (0.780; 11 holes in 50 measured words): the ends of lines 1, 2, 3 and 5 in the gutter (tengh[...], fa[...], co[se] [...]) - blocker: illegible; hidden in the binding, a photograph of the opened volume or the leaf at the BnF would be needed
-- no. 71: l. 2 sign 14, a cross with four dots, outside the key ([... 2] da 47) - blocker: no-key-material; one occurrence in the nine letters, no value in Tomokiyo's table or on the no. 87 slip
-- no. 71: [...] after "cercare" and the doubtful letters tu[?t]to, natur[?a], fa[?ci] - blocker: not-attempted; to be retried on the image with the corrected key (double cross sorted)
-- no. 85 (0.784; 8 holes in 37 measured words): `+ R # t +` and `ae u L 4 il ni` ("ruinio"?) on f. 168v - blocker: not-attempted; the double crosses are coded `#?` (e|n) and the 4 is g or t: the sort of the double cross and a look at the 4 may give the words
-- no. 85: si[...][?a], avan[z]ato (blot), line ends - blocker: illegible; a blot and the gutter
-- no. 86 (0.834; 36 holes in 217 measured words): seven unread groups ("pceti", "poluti", the lordship after Cordero `R Lk # il #`, "niabenni" = [da] bene?, "nen", the turned barred A on f. 175v, the rubbed sign "poiuti") - blocker: not-attempted; four were on plate 161 and gave no word; the double-cross sort is the next retry
-- no. 86: letters hidden in the gutter ([?res[o]], p[a]tire, gi[un]ta, capitan[i], co[se], mo[do], c[on], pen[a]) - blocker: illegible; in the binding
+- no. 71 (0.860; 7 holes in 50 measured words): the ends of lines 1, 2, 3 and 5 in the gutter (tengh[...], fa[...], co[se] [...]) - blocker: illegible; hidden in the binding, a photograph of the opened volume or the leaf at the BnF would be needed
+- no. 71: l. 2 sign 14, a cross with four dots, outside the key ([...] after "da 47") - blocker: no-key-material; one occurrence in the nine letters, no value in Tomokiyo's table or on the no. 87 slip
+- no. 85 (0.892; 4 holes in 37 measured words): a struck or blotted sign after "sii", the sign before "osa", and "[?servigio]", written "reruigio" - blocker: illegible; looked at again on the image on 24 Dec 2026
+- no. 86 (0.895; 23 holes in 219 measured words): probable words, and letters hidden in the gutter (res[ta], p[a]tire, gi[un]ta, capitan[i], co[se], mo[do], c[on]) - blocker: illegible; in the binding; the other groups were retried on 23-24 Dec 2026 (last section)
+- no. 90 (0.913; 23 holes in 264 measured words): `y`, outside the key (section 6), and the groups after "se mai" (section 2) and "se si" (section 7) - blocker: no-key-material; looked at again, no word
+- no. 90: the blot after "habbi" (section 7) and two signs in the gutter of f. 184v - blocker: illegible
 - code 15 (no. 90 A11) and 3 of the 196 double crosses - blocker: open-codes; the other 193 were sorted on the images on 23 Dec 2026 (one bar = e, two bars = n; `verification_kubafracek/`)
 - no. 73 - blocker: no-key-material; many signs outside the 1572 table
 - codes 53, 58, 67 (no. 90) - blocker: open-codes; not in Tomokiyo's table nor on the no. 87 slip
@@ -235,4 +234,4 @@ The two "servigio" (nos. 87 and 90) are not in the table of `readings_revised.md
 
 The measured total changes because some unread groups are now several words. `fraction_read` is set to 0.907. No. 77 (24 cipher words) now has two holes, which is within the floor for short texts, so it is "read" (decided at the review of PR #3515); the other five stay "read in part". The review grades of the six letters were renewed at that review.
 
-**Still open:** codes 53, 58, 67 and 15; the cross with four dots (no. 71); the blotted sign after "sii", the sign before "osa" and the r of "reruigio" (no. 85); `y` (no. 90 § 6); "se mai ..." (§ 2) and "se si [...]" (§ 7) of no. 90; the blot after "habbi"; the letters in the gutter. These replace the lines on the same places under Remaining gaps ("co[se]" and "[...] after cercare" of no. 71, `+ R # t +` and "ruinio" of no. 85, the unread groups of no. 86).
+**Still open:** codes 53, 58, 67 and 15; the cross with four dots (no. 71); the blotted sign after "sii", the sign before "osa" and the r of "reruigio" (no. 85); `y` (no. 90 § 6); "se mai ..." (§ 2) and "se si [...]" (§ 7) of no. 90; the blot after "habbi"; the letters in the gutter. The lines under Remaining gaps were rewritten to match on 24 Dec 2026.

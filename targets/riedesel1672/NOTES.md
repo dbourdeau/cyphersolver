@@ -1,6 +1,6 @@
 # riedesel1672: number cipher in the file on Riedesel's mission to Sweden, 1672-73 (HStAD D 4 Nr. 309/5)
 
-Status: **five texts read in part with the key of the same file; two short ones decoded, not read.** Counted on the five: 60 of 72 places sure (83.3 %), 71 of 83 with the names, open Roman numerals counted as holes.
+Status: read in part, open avenues. **Five texts read in part with the key of the same file; two short ones decoded, not read.** Counted on the five: 60 of 72 places sure (83.3 %), 71 of 83 with the names, open Roman numerals counted as holes.
 - f. 5r, a loose sheet: 14 of 16 spelled words sure (87.5 %), 2 probable; 16 of 18 sure with the two names. No clear text found, but probably decoded before by a later reader (f. 3, below).
 - ff. 96r-97v, Riedesel's dispatch "N. 4" from Stockholm, February 1673: **already known in clear** (f. 8r is its contemporary decipherment). 18 of 18 spelled words sure; three Roman numerals open, so 18 of 21, and 21 of 24 with the three names.
 - f. 84v, a letter of 25 January 1673: 2 of 2 spelled words sure; and the postscript facing f. 123: 9 of 10 sure, 1 probable, 11 of 12 with the names. No clear text found. Same key.
@@ -56,6 +56,35 @@ To rerun: `python3 decode.py <text file>`, `python3 decode2.py <text file>`, `py
 - f. 8r, line 7: "Holl" (Holland), not "soll"; the dispatch has C, the letter for Holland, at this place.
 - Writer, addressee and date of f. 5r are not given on the leaf.
 - Hashes were kept locally and not published before the run.
+
+## Transcription doubts
+
+The images were seen by the contributor's agents only.
+
+- 38/58 (f. 5r, verrichtung) - read: 58; checked: image, decode, transcription; doubtful in both copies; 58 is u and gives the word. Counted as probable.
+- 31 (f. 5r, last word) - read: 31; checked: image, decode, transcription; clear, gives *aeigen*; 32 would give *zeigen*. Counted as probable.
+- 510/518 (f. 5r) - read: 510; checked: image, decode; neither is in the key.
+- 25/26, 30/70, 61/68 (dispatch) - read: 25, 30, 61; checked: image, decode, transcription; the first two give the words, and 61 and 68 are both e.
+- 75/35, 37/57, 57/51 (f. 84v), 21 and 18/13 (postscript) - read: the first figures; checked: image, decode, transcription; the alternatives give no words.
+- 65/63 (f. 73, regiment) - read: 65; checked: image, decode, transcription; 63 gives the word. The text is not counted.
+- 39 (f. 150, lugen) - read: 39; checked: image, decode; overwritten; 30 would be e. Counted as probable.
+
+## Remaining gaps
+
+- the second u of verrichtung, 58 or 38 (f. 5r) - blocker: illegible; the first figure is doubtful in both copies
+- zeigen (f. 5r), officirer, zwischen and lugen (f. 150), di (postscript) - blocker: workable; one group each does not fit or is missing; compare the leaves at full resolution with other slips of the same clerk
+- Roman numerals XXX, XXI, XXIII (f. 96v) and VIIII, XXI, XXIII (f. 150) - blocker: no-key-material; not in the key, passed over by f. 8r and f. 149
+- f. 73 and its postscript - blocker: too-short; 15 and 8 letters, they do not pass the shuffled-key test
+- short number groups that may have escaped - blocker: workable; all 233 views were gone through at reduced size; the next step is full resolution
+
+## Escalation
+
+- [x] siblings: all 233 views of the file gone through at reduced size; seven number passages found
+- [x] clear-pages: f. 8r is the decipherment of the dispatch, f. 149 of f. 150; none found for the others
+- [x] known-keys: the key of the same file, f. 4r
+- [x] print: DECODE public search, three web searches, and one web and one Google Books search at the review; no edition found
+- [n/a] key-rebuild: the key survives
+- [ ] retry: the doubtful groups at full resolution
 
 ## Prior art (24 Dec 2026)
 The file is listed as a bare key in `research/sweep_2026-11_printed_editions_calendars/README.md`. No target, lead text or open pull request on it; no folder with the same key numbers. DECODE public search for "Riedesel": no record. Three web searches: no edition or decipherment found. Cryptiana's page of unsolved ciphers does not name Riedesel or Darmstadt. Not checked: Cryptiana's other pages, HCPortal, the literature on the Hesse-Darmstadt court, printed Riedesel family histories.

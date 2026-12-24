@@ -1,4 +1,4 @@
-# Palm 1727 (actually early February 1726): BL Add MS 32270, DECODE R7927 / R7930
+# Palm 1727 (written after 23 January 1726, probably in February): BL Add MS 32270, DECODE R7927 / R7930
 
 Status: read in part
 
@@ -10,7 +10,7 @@ Starhemberg, Imperial envoy (d. 1727). Session 21 Sept 2026.
 
 | Record | Folios | Content |
 |---|---|---|
-| R7927 | ff. 16–17 | Docket "Palm & Staremberg / German". A **German letter fragment**, mostly in clear, with 14 ciphered passages (ff. 16v–17r). Images P1 and P4 show only show-through. The Deciphering Branch glossed a few groups interlinearly, some in a second, darker hand. |
+| R7927 | ff. 16–17 | Docket "Palm & Staremberg / German". A **German letter fragment**, mostly in clear, with 17 ciphered passages (ff. 16v–17r; counted in `ct.txt`, 24 Dec 2026, earlier given as 14). Images P1 and P4 show only show-through. The Deciphering Branch glossed a few groups interlinearly, some in a second, darker hand. |
 | R7928 | f. 18 | **Key fragment**, "Count Windischgrätz & Ct Staremberg": numbers 1–50 → letters, about 30 filled. It is **not** Palm's key: 40=r here, but the glosses on Palm give 40=ſ, and 23=u against 23=n. |
 | R7929 | ff. 19–40 | Emperor → Staremberg, 42 pp., "Decrypted", no images on DECODE. |
 | R7930 | f. 41 | Cover "Palm to Visconti 1727 … Visconti to Palm" plus a decipherer's **worksheet**: a 1–500 grid with tallies and partial values (Hollande 109, Italie 120, Traité 215, Addresse 21, syllables mo/pe/ca/pi… in the 300s–400s, several numbers marked zero). This is a French/Italian nomenclator, not the German system in R7927. **Visconti's letter itself is not imaged**, so R7930 has no ciphertext to read. |
@@ -88,16 +88,18 @@ Preserving the surrounding clear German words in `ct.txt` as fixed 5-gram bounda
    - `4 = b` (not `z`; `26 = z`; `380 10 40 8 33 15 4 33 23` reads `verderben`, not `...etzen`)
    - `8 = d` (not `ch`; `8 2 13 24 10 33 15` reads `das meer` after clear `ueber`)
    - `230 = e` (not `der`; the interlinear gloss `der` probably sat over the 3-token sequence `8 230 40 = d e r` in `niderlanden`).
-5. **Historical verification and dating correction (early February 1726):** The decoded text refers to `[474]` (King George I) being *"sehr unruhig und pensif"* after *"seine gefaehrliche passage ueber das meer"* (George I's famous winter-storm landing at Rye on 3 January 1726 Old Style, *Dictionary of National Biography*) and the *"todtfall der graeffin von platten"* at `[432]` (Countess Sophie Caroline von Platen-Hallermund died in Hanover on 23 January 1726, person database of the Leibniz edition; some genealogies give 23 April). It then reports London rumours that, in case of a war (`ruptur`), Vienna might entrust *"den praetendenten das gouvernement deren niderlanden"* (James Francis Edward Stuart as governor of the Austrian Netherlands) to bring `[423]` into *"aeusserste zerrittung und verderben"*. This puts R7927 after 23 January 1726, probably in February 1726, and not in 1727. The letter itself has no date.
+5. **Historical verification and dating correction (after 23 January 1726, probably February):** The decoded text refers to `[474]` (King George I) being *"sehr unruhig und pensif"* after *"seine gefaehrliche passage ueber das meer"* (George I's famous winter-storm landing at Rye on 3 January 1726 Old Style, *Dictionary of National Biography*) and the *"todtfall der graeffin von platten"* at `[432]` (Countess Sophie Caroline von Platen-Hallermund died in Hanover on 23 January 1726, person database of the Leibniz edition; some genealogies give 23 April). It then reports London rumours that, in case of a war (`ruptur`), Vienna might entrust *"den praetendenten das gouvernement deren niderlanden"* (James Francis Edward Stuart as governor of the Austrian Netherlands) to bring `[423]` into *"aeusserste zerrittung und verderben"*. This puts R7927 after 23 January 1726, probably in February 1726, and not in 1727. The letter itself has no date.
 6. **Control (PR review, 24 Dec 2026):** the decode with this key scores −2.05 per letter under the `de-1740s` model (order 4). With the same table and the alphabet shuffled, 2,000 times, the mean is −6.72 and the best −4.67. The rule covers 33 different numbers and 139 of the 185 tokens. The solver itself (Tydwerk v6) is not in the folder.
+7. **Statistical test (24 Dec 2026, `docs/_validate.py`, `validation.tsv`):** pass. The reading scores −2.054 per letter; 200 random keys of the same structure: mean −5.315, best −4.499; keys fitted to the shuffled numbers: best −2.749.
+8. **Partial look at the leaf (24 Dec 2026, an AI agent, on the published crop `docs/palm1727_lead.jpg`, the top of f. 16v):** the 43 cipher numbers of the first three cipher lines (from `53. 474.` to `39.`) agree with `ct.txt`. Three clear words were misread and are corrected in `ct.txt`, `decryption.txt` and `reading.md`: `seith` (was `sich`), `hier` (was `seiner`), `kommt` (was `koennt`). So the sentence runs "[474] selbst ist seith se[799]nr ankunft hier zu land sehr unruhig und pensif", since [799]'s arrival in this country; the sense expects `i` or `ei` for 799, which stays open. The other 142 numbers were not compared, and no person has checked any.
 
 Token counts (`verify_replay.py`): **181 of 185 cipher tokens decoded (`97.8%`)** — 165 letter tokens + 16 nulls — leaving 4 single-occurrence underlined codes open (`474`, `799`, `432`, `423`). Cipher-word share: **22 of 26 cipher words read as sure (`84.6%`)**, 4 open-code holes.
 
 ## Transcription doubts
 
-Note: `ct.txt` was transcribed by an earlier LLM session from DECODE images (`IMG_R7927_I35710_P1-P4`); no new image check was performed in this pass (BL high-res photography was ordered 26 Oct 2026).
+Note: `ct.txt` was transcribed by an earlier LLM session from DECODE images (`IMG_R7927_I35710_P1-P4`); no new image check was performed in the pass of 24 Dec 2026 by the contributor; the first three cipher lines were compared on the published crop afterwards (item 8 above). BL high-res photography was ordered 26 Oct 2026.
 
-- `799` (line 4, `38 33 799 48 40 49 23 20 210 48 35 36`) - read: open (`se[799]nr ankunft`); checked: decode, transcription; underlined 3-digit group sitting inside `se[799]nr ankunft` where German grammar expects `seit seiner ankunft` (clear `sich` before and `seiner` after `ankunft` may also be Kurrent misreadings of `seit` and `hieher`, to be checked once the BL images arrive).
+- `799` (line 4, `38 33 799 48 40 49 23 20 210 48 35 36`) - read: open (`se[799]nr ankunft`); checked: image, decode, transcription; the number is written 799 and underlined on the crop, inside `seith se[799]nr ankunft hier` (seit seiner Ankunft hier); one occurrence, so the value is not fixed.
 - `ms kaui` (line 10, clear text `bey denen ms kaui geringes nachdencken`) - read: clear text left as transcribed; checked: transcription; probable Kurrent misreading of `ministern kein` or `uns kein` in the clear passage.
 
 ## Remaining gaps
@@ -111,6 +113,10 @@ Note: `ct.txt` was transcribed by an earlier LLM session from DECODE images (`IM
 
 - [x] siblings (checked `R7928` Windischgrätz–Starhemberg fragment: shares `40=r`, differs on `23=u` vs `23=n`; checked `R7930` French/Italian worksheet: different system)
 - [x] clear-pages (interspersed clear German passages in `ct.txt` used as 5-gram boundary context; no clear copy of the enciphered words on DECODE)
+- [x] known-keys: R7928 (Windischgrätz and Starhemberg) tested and does not fit; R7930's worksheet is another system; no other key for this letter known on DECODE
+- [x] print: web searches of 21 Sept and 3 Nov 2026 (BHO, Cryptiana, the literature on the Deciphering Branch): no printed decipherment of this letter
+- [x] key-rebuild: the rule gives every number from 1 to 48; the four open codes occur once each and no context fixes them
+- [x] retry: the whole letter was decoded again with the finished key (`verify_replay.py`), 181 of 185 numbers
 - [x] key-structure (24-letter parity-interleaved boustrophedon `1–48` + extra homophones + `51–79` null band completely recovered)
 - [ ] images (waiting on the 26 Oct 2026 BL 300 dpi imaging order for ff. 16v–17r to verify `799` and Kurrent clear passages)
 - [ ] archives (Vienna HHStA England Berichte 1726 or BL Add MS 32270 `R7929` ff. 19–40 not yet inspected for the 4 single-occurrence nomenclator codes)

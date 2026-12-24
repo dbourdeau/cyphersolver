@@ -1,4 +1,4 @@
-# Reading (German, spelling of the manuscript), Daniel Bourdeau's rule — Letter 5, cipher part, fols. 44r-44v: Willem Lodewijk of Nassau to Johann VII, [spring 1620]
+# Reading (German, spelling of the manuscript), Daniel Bourdeau's rule — Letter 5, cipher part, fols. 44r-44v: Willem Lodewijk of Nassau to Johann VII, [dated 13/23 December as read, no year on the sheet]
 
 plain word = certain (the frozen shape transcription decodes it as it stands); {x} = probable (one or two dots or one shape corrected,
 only one word possible); ⟨x⟩ = restored from the sense; ‹…› = unresolved (decoded letters quoted); [X] = nomenclator sign, unresolved;

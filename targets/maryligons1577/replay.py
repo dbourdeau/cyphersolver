@@ -3,10 +3,10 @@ sign 12 to line 25 sign 59, as decode.py counts signs), against the marked text 
 <!-- replay --> comments). Each cipher sign is a unit. The "//" strokes are not word division, so words are counted over
 the words of the reading. Word signs xo and mm have only their first letter in the frozen key (t, o); the reading marks
 the rest ("t[hat]", "o[f]"). Line 24 signs 57 (XO) and 44 (name sign) have no value in the frozen key.
-Known artefact (24 Dec 2026): the replay reports "but" (g8 tt) as one silent word. The cipher gives b u t (g8 tt 8) and
-then t for "that" (xo); the edit-distance aligner breaks a tie by giving sign 8 to "that", so the t of "but" counts as
-an unmarked insertion. Every unit is exact or marked (unmarked units 0); the word row is a tie in the aligner, not an
-unmarked emendation."""
+The stretch is replayed in two pieces, cut after its third sign: g8 tt 8 = "but", then xo = "t[hat]" and the rest. Without
+the cut the edit-distance aligner breaks a tie by giving sign 8 (t) to "that", and "but" looks like an unmarked insertion
+(24 Dec 2026). For the same reason the word sign xo, t[hat] in the reading, is given to the replay as [that], marked
+whole: the aligner would else match its t to the last letter. No sign, value or word is changed."""
 import os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -44,13 +44,17 @@ def _stretch():
     return [t for _, _, t in signs[i0:i1 + 1]]
 
 
+A, B = 'sp531085 line 24, first word', 'sp531085 lines 24-25, the rest'
+
+
 def mechanical():
     k = _key()
-    return [('sp531085 lines 24-25', [[(t, k.get(t) or None)] for t in _stretch()])]
+    u = [(t, k.get(t) or None) for t in _stretch()]
+    return [(A, [u[:3]]), (B, [u[3:]])]
 
 
 def reading():
     s = open(os.path.join(HERE, 'reading.md'), encoding='utf-8').read()
-    t = s.split('<!-- replay -->')[1].split('<!-- /replay -->')[0]
-    return {'sp531085 lines 24-25': ' '.join(t.split())}
+    w = s.split('<!-- replay -->')[1].split('<!-- /replay -->')[0].split()
+    return {A: w[0], B: ' '.join(['[that]'] + w[2:])}
 # AI-checked; no person has checked this by hand.

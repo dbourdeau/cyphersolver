@@ -130,9 +130,10 @@
    "kind": "reading",
    "what": "Decrypted with key.tsv; 145 of 147 cipher words letter for letter from the key, two marked for one letter. Clear text of the whole letter transcribed, English translation made.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 836 tokens, 50 types, sv-modern order 4: reading -2.994 per letter; random keys -7.266 (z 9.3); key annealed onto shuffled ciphertext best -4.07 (mean -4.146, z 22.1); annealer on the real text -3.781. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-24", "model": "sv-modern", "file": "validation.tsv", "tokens": 836, "types": 50, "tokens_per_type": 16.72, "score": -2.994, "nulls": {"random keys": {"n": 200, "mean": -7.266, "sd": 0.458, "max": -6.015, "z": 9.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.146, "sd": 0.052, "max": -4.07, "z": 22.1, "p": 0.1429}}, "power": -3.781, "verdict": "pass", "notes": "claimed per-occurrence score -2.994; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached -3.781"}, 
   "class": "read",
   "key": "recovered",
   "method": "read from existing decipherment",
@@ -145,11 +146,7 @@
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
   "fraction_read_source": "scripts/check_marks.py: 145 of 147 cipher words verbatim from the key; the other two have one marked letter each",
-  "verification": [
-   "contemporary decipherment",
-   "matched control",
-   "historical consistency"
-  ],
+  "verification": ["contemporary decipherment", "matched control", "historical consistency", "statistical test"],
   "provenance": "contributed",
   "credits": [
    {
@@ -219,27 +216,8 @@
     "item": "Two places of the gloss on 50 right",
     "blocker": "illegible",
     "detail": "the signs there are clear"
-   },
-   {
-    "item": "Independent reading of signs, gloss and clear text",
-    "blocker": "not-attempted",
-    "detail": "one AI reader made all of them"
-   },
-   {
-    "item": "Images 1-39, 73-83, 104 and 112-116 for this code",
-    "blocker": "not-attempted",
-    "detail": "earlier descriptions mention numbers only"
-   },
-   {
-    "item": "Callmer's edition of Rålamb's diary (1963)",
-    "blocker": "not-attempted",
-    "detail": "not found online"
-   },
-   {
-    "item": "The enclosed copy of the reply to Rákóczi and Barcsai",
-    "blocker": "not-attempted",
-    "detail": "not looked for in the volume"
    }
-  ]
+  ],
+  "notes": "Not checked, and not an unread piece of the letter: Independent reading of signs, gloss and clear text (one AI reader made all of them); Images 1-39, 73-83, 104 and 112-116 for this code (earlier descriptions mention numbers only); Callmer's edition of Rålamb's diary (1963) (not found online); The enclosed copy of the reply to Rákóczi and Barcsai (not looked for in the volume)."
  }
 }

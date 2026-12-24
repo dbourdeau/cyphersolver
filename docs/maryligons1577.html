@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mary Queen of Scots to Ligons, 3 August 1577: a cipher passage left out of the decipherment</title>
+<meta name="description" content="A letter of Mary Queen of Scots was deciphered in her own time, but 129 signs were left out. With the key taken from the rest of the letter they speak of someone who keeps very quiet at Buxton; 26 of 31 words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">since his parting from Bukstoun r[?] [name] is cum thither<br>cipher lines 24 and 25, missing from the decipherment of the time</div>
+  <p class="kicker">Sheffield &rarr; France &middot; signs for letters and words &middot; 3 August 1577 &middot; key from the deciphered part of the letter, partial</p>
+  <h1>Mary Queen of Scots to Ligons, 3 August 1577: the passage left out</h1>
+  <p class="sub">The letter was deciphered in its own time, except for one sentence of gossip about two men at the baths of Buxton.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key from adjacent plaintext &middot; partial, 26 of 31 words of the passage</span></p>
+<dl>
+  <dt>The letter</dt><dd>Mary Queen of Scots, a prisoner at Sheffield, to Ligons in France, 3 August 1577, in English.</dd>
+  <dt>Where</dt><dd>The National Archives, Kew, SP 53/10 no. 85 (the cipher) and no. 86 (the decipherment of the time); <a href="https://de-crypt.org/decrypt-web/RecordsView/3826" rel="noopener">DECODE record 3826</a>.</dd>
+  <dt>What was known</dt><dd>Nearly all of it. Boyd&rsquo;s calendar printed the decipherment in 1907. It lacks 129 signs of cipher lines 24 and 25, and only these are treated here.</dd>
+  <dt>The cipher</dt><dd>Drawn signs for letters, often several for one letter, and a few for whole words and names.</dd>
+  <dt>How it was deciphered</dt><dd>The key was taken from the rest of the letter by setting its signs against the decipherment, and then applied to the 129 signs.</dd>
+  <dt>What it says</dt><dd>Since one man left Buxton, another has come there and keeps as quiet as the first made a show.</dd>
+  <dt>Still open</dt><dd>The sign for the second man&rsquo;s name, which is on no known key, and the letter r before it.</dd>
+  <dt>Credit</dt><dd>Malcolm McBratney (Brisbane), working with Claude: transcription, key and reading of the passage (<a href="https://github.com/dbourdeau/cyphersolver/pull/3484" rel="noopener">PR #3484</a>; <a href="https://doi.org/10.5281/zenodo.25586182" rel="noopener">Zenodo</a>). The rest of the letter: the decipherer of 1577 and William K. Boyd.</dd>
+</dl>
+</div>
+
+<h2 id="passage"><span class="num">01</span> The missing sentence</h2>
+<figure class="creveal" data-src="reveal/maryligons1577.json"></figure>
+<p>Mary has been writing about a man called only P. He means, she says, &ldquo;to catche two stringes in his bowe&rdquo;, and has never directly asked for her in marriage. The decipherment goes on: &ldquo;And farther can tell you nothing. But to conclude&rdquo;. Between these two sentences the cipher has more:</p>
+<blockquote><p>but that since his parting from Bukstoun r[?] [name] is cum thither, [who] kepeth himself as [quyet] in al sortis as the other did mak [demonstration] every way of his magnificence</p></blockquote>
+<p>In modern English:</p>
+<blockquote><p>except that since his departure from Buxton, [name] has come there, and he keeps himself as quiet in every way as the other made a show of his magnificence in every way.</p></blockquote>
+<p>Words in square brackets do not come straight from the first key, or are not read. For <i>that</i> and <i>of</i> the first key gave only one letter.</p>
+
+<h2 id="who"><span class="num">02</span> Who the two men may be</h2>
+<p>The cipher names neither man, so this is inference.</p>
+<ul>
+<li><b>P.</b> is probably Robert Dudley, Earl of Leicester. He went to the baths of Buxton in the summer of 1577, and there was talk of his marriage plans (Labanoff, vol. IV).</li>
+<li><b>The quiet man</b> is probably William Cecil, Lord Burghley, the Lord Treasurer. On the same day Mary wrote to Morgan: &ldquo;The Lord Great Treasurer is now at Buxton in quiet manner&rdquo; (Boyd, no. 262).</li>
+</ul>
+<p>Why the decipherer left the sentence out is not known. No crossing-out was seen on the cipher sheet.</p>
+
+<h2 id="key"><span class="num">03</span> The key</h2>
+<p>A program matched 2,107 signs of the letter with the decipherment, and 91.3% of them take their main value. The key was fixed without the 129 signs and then applied to them once. This was not a blind test: the program&rsquo;s first output for the passage had been seen before the key was fixed. It gave the right letter, or the start of the right word, for 123 of the 129.</p>
+<p>A key for Mary and Ligons also survives (SP 53/23, <a href="https://de-crypt.org/decrypt-web/RecordsView/4008" rel="noopener">DECODE record 4008</a>). It was compared by eye afterwards. It agrees with every sign used more than twice, and it corrects five values in the passage: <i>who</i>, the <i>q</i> and the <i>u</i> of <i>quyet</i>, and the whole words <i>that</i> and <i>of</i>, where the first key had one letter.</p>
+
+<h2 id="check"><span class="num">04</span> How sure it is</h2>
+<ul>
+<li><b>Words.</b> 26 of 31 are sure. The five others are r, the name, <i>who</i>, <i>quyet</i> and <i>demonstration</i>, where the cipher has <i>demorstration</i>. Without the surviving key the count is 24 of 31.</li>
+<li><b>Chance.</b> A key taken from the first half of the letter was tried on the second half. None of 10,000 shuffled keys came near it.</li>
+<li><b>The signs.</b> A second AI reader copied lines 22 to 28 without the key. In lines 24 and 25, 155 of 161 signs agree. An AI reviewer for this project also compared the two lines with the image. No person has checked the signs.</li>
+</ul>
+
+<h2 id="open"><span class="num">05</span> What is open</h2>
+<ul>
+<li><b>The name sign</b>, a tall ringed 8 with a cross. It occurs once and is on neither key.</li>
+<li><b>The r</b> before it, which makes no word.</li>
+<li><b>One doubtful sign</b> in <i>from</i>. A look at the original would settle it.</li>
+<li><b>Prior work.</b> The missing sentence was not found in Boyd, Thorpe, Labanoff or on Satoshi Tomokiyo&rsquo;s site, which lists the letter, its decipherment and its key. British History Online, Lodge and Leader (1880) were not checked, so no claim of priority is made.</li>
+</ul>
+
+<h2 id="sources"><span class="num">06</span> Sources</h2>
+<ul>
+<li>The National Archives, Kew, SP 53/10 nos. 85 and 86, seen on DECODE, <a href="https://de-crypt.org/decrypt-web/RecordsView/3826" rel="noopener">record 3826</a>; the key, SP 53/23, <a href="https://de-crypt.org/decrypt-web/RecordsView/4008" rel="noopener">record 4008</a>. The images are not shown here.</li>
+<li>William K. Boyd, <i>Calendar of the State Papers relating to Scotland</i>, vol. V, 1907, no. 260, pp. 232&ndash;233, and no. 262.</li>
+<li>A. Labanoff, <i>Lettres de Marie Stuart</i>, vol. IV, pp. 369&ndash;370.</li>
+<li>Satoshi Tomokiyo, <a href="https://cryptiana.web.fc2.com/code/mary.htm" rel="noopener">Ciphers of Mary, Queen of Scots</a>.</li>
+</ul>
+<p class="muted">Transcription, key, tests, prior-art search and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/maryligons1577">targets/maryligons1577</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A. C. Sloan&rsquo;s letter with the Odd Fellows passwords for 1884, Las Vegas, New Mexico, 28 December 1883</title>
+<meta name="description" content="A lodge officer in Las Vegas, New Mexico, sends a brother the Odd Fellows passwords for 1884 in secret signs: &ldquo;what cheer&rdquo; and &ldquo;our great&rdquo;. Key recovered from the ciphertext alone; all 6 cipher words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">A T P W for 1884: WHAT CHEER<br>Explanation: WELCOME<br>words that are in secret signs on the page</div>
+  <p class="kicker">Las Vegas, New Mexico &rarr; a lodge brother &middot; one sign for one letter &middot; 28 December 1883 &middot; key recovered from the ciphertext alone</p>
+  <h1>A. C. Sloan sends the Odd Fellows passwords for 1884</h1>
+  <p class="sub">Four days before the new year, a lodge officer writes out the new passwords in secret signs, each with its explanation.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from the ciphertext alone &middot; complete, 6 of 6 cipher words</span></p>
+<dl>
+  <dt>The letter</dt><dd>One page in English from A. C. Sloan, Las Vegas, New Mexico Territory, 28 December 1883, to a &ldquo;Dear Sir &amp; Bro&rdquo; who is not named. Only the passwords and their explanations are in cipher.</dd>
+  <dt>Where</dt><dd>Huntington Library, William G. Ritch Papers, WGR R6-D233, <a href="https://nmdigital.unm.edu/digital/collection/ritchpapers/id/1953" rel="noopener">online at the University of New Mexico</a>. Formerly our catalogue entry 11893.</dd>
+  <dt>The cipher</dt><dd>One sign for one letter: 34 signs, 16 of them different. The words are kept apart.</dd>
+  <dt>How it was deciphered</dt><dd>By trying every word of an English word list. Only one set of six words fits the signs.</dd>
+  <dt>What it says</dt><dd>The travelling password is &ldquo;what cheer&rdquo;, explained as &ldquo;welcome&rdquo;. The half-yearly password is &ldquo;our great&rdquo;, explained as &ldquo;fraternity&rdquo;.</dd>
+  <dt>Still open</dt><dd>The signs for the ten letters that the letter does not use.</dd>
+  <dt>Credit</dt><dd>Jakub Frąckiewicz, with Gemini: transcription, key and reading (<a href="https://github.com/dbourdeau/cyphersolver/pull/3530" rel="noopener">PR #3530</a>). Daniel Bourdeau: the find.</dd>
+</dl>
+</div>
+
+<h2 id="letter"><span class="num">01</span> The letter</h2>
+<figure class="creveal" data-src="reveal/sloan1883.json"></figure>
+<p>This is the whole text. Words in secret signs are in capitals.</p>
+<blockquote><p>Las Vegas Dec 28, 1883. Dear Sir &amp; Bro. The following is the A T P W for 1884. WHAT CHEER. Explanation WELCOME. The following the S A P W OUR GREAT. Explanation FRATERNITY. Fraternally, A C Sloan, D D G S.</p></blockquote>
+<p>The archive describes the signs as a Masonic secret code. The abbreviations point to another society, the Independent Order of Odd Fellows. <i>A T P W</i> is the Annual Traveling Password and <i>S A P W</i> the Semi-Annual Password. Sloan signs as <i>D D G S</i>, District Deputy Grand Sire.</p>
+<p>The letter is kept among the papers of William G. Ritch, Secretary of the Territory in Santa Fe. It does not name the brother it was sent to.</p>
+
+<h2 id="key"><span class="num">02</span> How the key was found</h2>
+<p>There is no key or decipherment on the page. A program took the 29,657 words of an English word list and looked for six words that fit the signs, with one letter for each sign and a different letter for every sign. No word was guessed beforehand. Only one set came out: <i>what cheer</i>, <i>welcome</i>, <i>our great</i>, <i>fraternity</i>.</p>
+<p>The signs are simple shapes. The letter t is a Z, w is a T, e is a circle, and r is a small spiral.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>The signs were shuffled 1,000 times and searched in the same way. No shuffled copy gave six English words.</li>
+<li>Each half fixes the other. With only the signs of <i>what cheer</i> and <i>welcome</i> known, one solution is left for the rest, and the same holds the other way round.</li>
+<li>Each password fits its explanation in meaning. The search looked only at spelling.</li>
+<li>The text is short, and eight of the 16 signs occur only once.</li>
+<li>An AI reviewer for this project compared all 34 signs with the scan and found no difference, and ran both programs again with the same results. No person has checked the signs.</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> What is open</h2>
+<ul>
+<li>The letters b, d, j, k, p, q, s, v, x and z do not occur. Another letter in the same signs would be needed to find them.</li>
+<li>Web searches found no printed list of the 1884 passwords and no earlier reading. An Odd Fellows journal of the time might confirm them.</li>
+</ul>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>Huntington Library, William G. Ritch Papers, WGR R6-D233: <a href="https://nmdigital.unm.edu/digital/collection/ritchpapers/id/1953" rel="noopener">University of New Mexico Digital Collections, ritchpapers 1953</a>. The scan is linked, not shown.</li>
+</ul>
+<p class="muted">Transcription, key, programs and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/sloan1883">targets/sloan1883</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

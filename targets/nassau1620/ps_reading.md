@@ -1,4 +1,4 @@
-# Reading (German, spelling of the manuscript), Daniel Bourdeau's rule — Postscript "Post dat.", fol. 53r, to a letter not identified [spring 1620]
+# Reading (German, spelling of the manuscript), Daniel Bourdeau's rule — Postscript "Post dat.", fol. 53r, to a letter not identified [undated]
 
 plain word = certain (the frozen shape transcription decodes it as it stands); {x} = probable (one or two dots or one shape corrected,
 only one word possible); ⟨x⟩ = restored from the sense; ‹…› = unresolved (decoded letters quoted); [X] = nomenclator sign, unresolved;

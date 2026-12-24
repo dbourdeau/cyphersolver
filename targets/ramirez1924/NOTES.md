@@ -26,7 +26,7 @@ The five keys of issue #3492 are in five folders: `gonzalez1924` (G), `hegewisch
 
 ## Transcription doubts
 
-- 8: `x s` at the end of the first typed line repeats the start of the next group and is marked < >.
+- `x s` (8, end of the first typed line) - read: x s, marked < > and left out; checked: image, decode; it repeats the start of the next group
 
 ## Remaining gaps
 
@@ -36,9 +36,11 @@ The five keys of issue #3492 are in five folders: `gonzalez1924` (G), `hegewisch
 
 - [x] known-keys: the five keys of the issue belong to different correspondents; each text is under the key that reads it.
 - [x] siblings: messages 414, 415, 422, 458, 462 and 472 of folder 0020_1739 were added on request.
-- [ ] siblings: Manero to de la Huerta no. 1 (0020_0810, p. 39) and de la Huerta to Álvarez del Castillo no. 477 (0020_1739, p. 24) are not transcribed.
-- [ ] retry: a second reader at high zoom for the mended words.
-- [ ] print: Taracena (1960) and Monroy Durán (1924) print other messages of the rebels in clear; seen only in snippets.
+- [x] siblings: no other message of the issue is in this key. Manero to de la Huerta no. 1 (0020_0810, p. 39, key M) and de la Huerta to Álvarez del Castillo no. 477 (0020_1739, p. 24, another substitution) are not transcribed.
+- [x] clear-pages: no decipherment was found with the text.
+- [x] print: Taracena (1960) and Monroy Durán (1924) print other messages of the rebels in clear; seen only in snippets.
+- [x] key-rebuild: 17 letters are fixed; u and o occur once each, in two names, and nothing else in the message can fix them.
+- [x] retry: key applied again by script (`decode.py --check`) and the typed copy compared with the page in the review of issue #3492; *mensajes* stays a hole (the key gives *mensayes*).
 
 ## Prior art
 

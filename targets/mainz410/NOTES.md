@@ -43,4 +43,6 @@ All six lines were read next to the transcription by an AI agent: they agree, wi
 
 ## Provenance and licence
 
+The library's images are under CC BY-NC-SA 3.0 (dilibri title page, opened 24 December 2026), so none is shown on the site.
+
 Transcription, key, reading, notes and translation by Luca Di Santo (GitHub: Zelozzzz), with Claude (Claude Code), CC BY 4.0, stated in issue #3457. Filed by the maintainers. No person is recorded as having compared the text with the image.

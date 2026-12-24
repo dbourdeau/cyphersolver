@@ -25,14 +25,16 @@ The table is made from the same words that it reads. So the count shows that it 
 
 `python decode.py --check`: 45 words, 8 not counted as read.
 
+Statistical test (`docs/_validate.py`, 24 Dec 2026): underdetermined. 59 read pairs over 42 types, 1.4 to a type. The reading scores -1.986 a letter, random keys at best -2.060, keys fitted to shuffled text at best -1.805. With so few repeats the test can neither confirm nor refute the table.
+
 ## Transcription doubts
 
-- 12 November, 68.6 in *opsien* - read: as printed; checked: decode; 68.60 is e.
-- 12 November, 49.19 - read: as printed; checked: decode; the table gives o, the sense wants *of*.
-- 12 November, 70.9 in *interest* - read: as printed; checked: decode; a digit seems to be missing (70.92 would be re).
-- 10 December, 26.73 (*een*) - read: as printed; checked: decode; the table gives li; 27.73 would fit.
-- 10 December, 46.18 46.82 (*defensive*) - read: as printed; checked: decode; no value; 47.18 47.82 would fit.
-- 20.4 and 40.4 - read: King or Queen of England; the reign decides (Queen Anne died on 1 August 1714).
+- 12 November, 68.6 in *opsien* - read: as printed; checked: image (the print, copied twice by the contributor's AI model), decode; 68.60 is e.
+- 12 November, 49.19 - read: as printed; checked: image (the print, copied twice by the contributor's AI model), decode; the table gives o, the sense wants *of*.
+- 12 November, 70.9 in *interest* - read: as printed; checked: image (the print, copied twice by the contributor's AI model), decode; a digit seems to be missing (70.92 would be re).
+- 10 December, 26.73 (*een*) - read: as printed; checked: image (the print, copied twice by the contributor's AI model), decode; the table gives li; 27.73 would fit.
+- 10 December, 46.18 46.82 (*defensive*) - read: as printed; checked: image (the print, copied twice by the contributor's AI model), decode; no value; 47.18 47.82 would fit.
+- 20.4 and 40.4 - read: as printed; checked: image (the print, copied twice by the contributor's AI model), decode; King or Queen of England, the reign decides (Queen Anne died on 1 August 1714).
 
 ## Who read it before
 
@@ -45,8 +47,14 @@ Nobody, as far as found. The editor says that the codes are not solved. No Buys 
 
 ## Escalation
 
-- Siblings: the letter of 15 November 1715 (inv. 1894, vol. 17 no. 626) has Heinsius's own solution in the edition, without the numbers. A scan would give both.
-- Known keys: the key volume has no table with Buys's name (contributor's search). Print: checked.
+- [x] siblings: the letter of 15 November 1715 (inv. 1894, vol. 17 no. 626) has Heinsius's own solution in the edition, without the numbers. A scan would give both.
+- [x] clear-pages: the edition gives no plain text for these four letters; the letters themselves are not scanned.
+- [x] known-keys: the key volume has no table with Buys's name (contributor's search); a French sister table was used.
+- [x] print: the edition and the AI Decipherment Register; no reading.
+- [x] key-rebuild: this is how the table was made.
+- [x] retry: the three open codes compared with the sister table by the contributor; only guesses, not used.
+
+Maintainer review, 24 Dec 2026: the site of the printed edition did not answer, so the numbers were not compared with the print by us.
 
 ## Provenance and licence
 

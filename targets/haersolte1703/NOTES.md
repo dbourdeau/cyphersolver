@@ -21,9 +21,9 @@ Nationaal Archief, The Hague, 1.02.20 (Legation in Turkey), inv. 17, "Sleutels g
 
 ## Transcription doubts
 
-- 11 August, 17 in *comuniceren* - read: 17; checked: decode; the key gives n where u is wanted.
-- 11 August, the first 39 in *comuniceren* - read: 39; checked: decode; the key gives c where n (34) is wanted.
-- 30 March, 198 - read: 198; checked: decode; 148 with the wavy line would be the Cardinal Primate. A guess, not used.
+- 11 August, 17 in *comuniceren* - read: 17; checked: image (the print, copied twice by the contributor's AI model), decode; the key gives n where u is wanted.
+- 11 August, the first 39 in *comuniceren* - read: 39; checked: image (the print, copied twice by the contributor's AI model), decode; the key gives c where n (34) is wanted.
+- 30 March, 198 - read: 198; checked: image (the print, copied twice by the contributor's AI model), decode; 148 with the wavy line would be the Cardinal Primate. A guess, not used.
 
 ## Who read it before
 
@@ -35,7 +35,14 @@ The editor says that the key is not known. No Haersolte in the AI Decipherment R
 
 ## Escalation
 
-- Siblings: his letter of 1 July 1704 (inv. 918) was solved by d'Alonne; the edition gives the plain text and not the numbers. Known keys: found. Print: checked.
+- [x] siblings: his letter of 1 July 1704 (inv. 918) was solved by d'Alonne; the edition gives the plain text and not the numbers.
+- [x] clear-pages: the edition gives no plain text for these two letters; the letters themselves are not scanned.
+- [x] known-keys: his own key found, inv. 17, scans 0102 to 0107.
+- [x] print: the edition, the AI Decipherment Register and web searches; no reading.
+- [n/a] key-rebuild: the key survives, so nothing has to be rebuilt.
+- [x] retry: 198 looked up in all five lists; no person stands there.
+
+Maintainer review, 24 Dec 2026: the site of the printed edition did not answer, so the numbers were not compared with the print by us.
 
 ## Provenance and licence
 

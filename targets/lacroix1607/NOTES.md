@@ -31,7 +31,12 @@ A second reader independently transcribed the two target faces and checked sixte
 
 ## Remaining gaps
 
-*Note of 24 December 2026: of the groups below, 6 are still not read (B04.03, B04.10, M02.08, M03.11, M04.04, M11.06). The rest of this section is the state of 11 December 2026.*
+Since 24 December 2026 six groups are not read:
+
+- B04.03, B04.10, M02.08, M04.04 and M11.06 - blocker: too-short; each group occurs once, so a slip of the writer and a wrong sign cannot be told apart, and the value of 15 is not settled
+- M03.11 (marks at the end of the line) - blocker: illegible; perhaps a filler, and the clear leaf has nothing that must stand there
+
+The rest of this section is the state of 11 December 2026.
 
 The line and group identifiers in the decryption locate every uncredited group. The 86 groups left open fall into four kinds.
 

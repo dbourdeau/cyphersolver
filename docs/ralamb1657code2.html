@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>R&aring;lamb and Vellingk to Charles X Gustav, November 1657: code of numbers and drawn signs</title>
+<meta name="description" content="A Swedish letter from Constantinople, 27 November 1657, partly in a code of numbers and drawn signs. The text comes from the decipherment written above the lines at the time; the key was rebuilt from it and gives 145 of 147 cipher words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">37 &middot; 44 &middot; 17 &middot; 90 &mdash; &#8735; &middot; &#8478; &middot; V &middot; Z<br>e &middot; r &middot; a &middot; t &mdash; e &middot; r &middot; a &middot; t<br>each letter has one number and one drawn sign</div>
+  <p class="kicker">Constantinople &rarr; the King of Sweden &middot; numbers and drawn signs for letters &middot; 1657 &middot; text from the decipherment of the time</p>
+  <h1>R&aring;lamb and Vellingk to Charles X Gustav, November 1657</h1>
+  <p class="sub">Two Swedish envoys at the Porte wait for leave to go home, and plan to put a false early date on a letter to R&aacute;k&oacute;czi.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Existing decipherment &middot; key rebuilt from it &middot; 145 of 147 cipher words</span></p>
+<dl>
+  <dt>The letter</dt><dd>Clas R&aring;lamb and Gotthard Vellingk to King Charles X Gustav, in Swedish, Constantinople, 27 November 1657.</dd>
+  <dt>Where</dt><dd>Riksarkivet, Stockholm, Diplomatica Turcica, SE/RA/2119/2119.1/I/2/2, images 40008933_00049 to _00052.</dd>
+  <dt>The cipher</dt><dd>Letter for letter. Each letter has one number and one drawn sign, and the clerk mixes the two freely.</dd>
+  <dt>How the text is known</dt><dd><strong>A clerk of the time wrote the plain words above the cipher.</strong> The text comes from there, not from breaking the code.</dd>
+  <dt>What is new here</dt><dd>The rebuilt key, a transcription of every sign, the whole letter and an English translation.</dd>
+  <dt>Still open</dt><dd>One number that does not fit, one clear word and two places in the old decipherment.</dd>
+  <dt>Credit</dt><dd>Jakub Frąckiewicz, with Claude, transcribed the letter, rebuilt and tested the key, and translated it (<a href="https://github.com/dbourdeau/cyphersolver/pull/3525" rel="noopener">PR #3525</a>). WAINUT&rsquo;s earlier work on the volume had listed these pages as not yet looked at.</dd>
+</dl>
+</div>
+
+<h2 id="letter"><span class="num">01</span> The letter</h2>
+<p>The letter is signed by both envoys. It has 46 short passages in cipher, 837 signs in all, inside a long clear text. A note on the back says that it was received on 29 April 1658.</p>
+<p>The same volume has letters in <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/ralamb1657">another code of the same envoys</a>, which is a separate target here. That code uses numbers only. Eleven or twelve numbers occur in both keys, and none has the same value.</p>
+
+<h2 id="text"><span class="num">02</span> What it says</h2>
+<figure class="creveal" data-src="reveal/ralamb1657code2.json"></figure>
+<p>The words in cipher are in bold.</p>
+<ul>
+<li><b>No leave to go.</b> The official who was to send the envoys home was deposed. The new one &ldquo;<b>was without both natural understanding and all experience</b>&rdquo;. They fear that if they <b>press too hard</b> for <b>leave</b>, they will be sent off with half an answer.</li>
+<li><b>A false date.</b> Prince R&aacute;k&oacute;czi and his lieutenant &Aacute;kos Barcsai had accused the King <b>rather harshly</b> in their letters. The envoys hold back their answer until they leave, and will then send it with a &ldquo;<b>date as if it had been written earlier</b>&rdquo;.</li>
+<li><b>News.</b> In clear they report that the Estates of Transylvania have deposed R&aacute;k&oacute;czi, and that the Vizier has taken Tenedos and Lemnos.</li>
+</ul>
+<p>On the Vizier they write:</p>
+<blockquote lang="sv" translate="no"><p>doch <b>&auml;r befruchtande</b> det han l&auml;rer <b>g&aring; ifr&aring;n dee</b> gamble <b>porte maximer</b>, ty han har warit <b>alt f&ouml;r godh &ouml;st{e}rikisk</b></p></blockquote>
+<blockquote><p>yet <b>it is to be feared</b> that he will <b>depart from the</b> old <b>maxims of the Porte</b>, for he has been <b>far too good an Austrian</b></p></blockquote>
+
+<h2 id="key"><span class="num">03</span> The rebuilt key</h2>
+<p>The key was fitted by a script from the signs and the old decipherment on images 50 and 52. After the test described below, three signs seen only on image 51 were added and four values were corrected. The final key has 22 numbers and 23 drawn signs with known values; q and x occur only as signs, z only as a number. The letters &aring;, &auml;, &ouml; and sometimes a stand for themselves. There are no empty signs and no signs for whole words.</p>
+<table>
+<tr><th>Letter</th><td>a</td><td>d</td><td>e</td><td>h</td><td>i</td><td>n</td><td>r</td><td>s</td><td>t</td></tr>
+<tr><th>Number</th><td>17</td><td>8</td><td>37</td><td>2</td><td>22</td><td>14</td><td>44</td><td>24</td><td>90</td></tr>
+<tr><th>Drawn sign</th><td>v</td><td>square arch</td><td>right angle</td><td>v upside down</td><td>triangle, point down</td><td>wide arch with a bar</td><td>slanting stroke with hook</td><td>circle with a cross</td><td>z</td></tr>
+</table>
+<p>The full list is under Full texts below.</p>
+
+<h2 id="check"><span class="num">04</span> How sure it is</h2>
+<ul>
+<li><b>Held-out page.</b> The key was fixed first and then tried on image 51, which it had not seen. It agrees with the old decipherment at 0.930, where 1 is perfect. Shuffled keys reach at most 0.231, and keys fitted to shuffled text at most 0.549. The order of the steps rests on the contributor&rsquo;s own record.</li>
+<li><b>Limit of that test.</b> The same AI reader copied the signs and then read the old decipherment. So the test shows that the two fit one fixed key, not that they were taken down independently.</li>
+<li><b>Statistical test.</b> A test made here passes: the text scores &minus;2.994 a letter, and the best key fitted to shuffled signs reaches &minus;4.070.</li>
+<li><b>Words.</b> 145 of 147 cipher words come letter for letter from the final key. The other two each have one marked letter.</li>
+<li><b>Not compared with the scan by us.</b> The image server of Riksarkivet did not answer. No palaeographer has checked the signs, the old decipherment or the clear text.</li>
+</ul>
+
+<h2 id="open"><span class="num">05</span> What is open</h2>
+<ul>
+<li>The number 32 occurs once, in <i>&ouml;st{e}rikisk</i>, where the word wants e, 37. In <i>b&aring;dh{e}</i> the page has 3, w, where the word also wants 37. Both are probably slips.</li>
+<li>One clear word on image 51, read [?hwart], and two places of the old decipherment on image 50 are hard to read.</li>
+<li>Images 1&ndash;39, 73&ndash;83, 104 and 112&ndash;116 of the volume were not searched for this code.</li>
+<li>C. Callmer&rsquo;s edition of R&aring;lamb&rsquo;s diary (1963) was not seen, and DECODE was not searched. So an earlier print of the letter is not ruled out.</li>
+</ul>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li>Riksarkivet, Stockholm, Diplomatica Turcica, SE/RA/2119/2119.1/I/2/2: <a href="https://sok.riksarkivet.se/bildvisning/40008933_00050" rel="noopener">image 50</a> and the images on either side of it.</li>
+<li>Transcription, key, reading and translation: Jakub Frąckiewicz, with Claude through Claude Code.</li>
+</ul>
+<p class="muted">Signs, old decipherment, key, scripts and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/ralamb1657code2">targets/ralamb1657code2</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

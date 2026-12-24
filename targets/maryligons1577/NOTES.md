@@ -1,6 +1,6 @@
 # Mary Queen of Scots to Ligons, Sheffield, 3 August 1577: the cipher passage missing from the period decipherment
 
-Status: in progress. Filed 24 Dec 2026 (Zenodo, then this pull request) on Malcolm McBratney's standing filing say-so: Prof. Megyesi's reply of 23 Dec 2026 allows text results citing DECODE and the archive (no images); TNA's terms allow publishing transcriptions of Crown copyright public records under the Open Government Licence (checked 24 Dec 2026). No site page yet. Reading state: the 129-sign passage is read in part (coherent English, modern English rendering in reading.md, 26/31 words); the rest of the letter is not re-deciphered here and is not claimed.
+Status: read in part; every gap is blocked from outside. Filed 24 Dec 2026 (Zenodo, then this pull request) on Malcolm McBratney's standing filing say-so: Prof. Megyesi's reply of 23 Dec 2026 allows text results citing DECODE and the archive (no images); TNA's terms allow publishing transcriptions of Crown copyright public records under the Open Government Licence (checked 24 Dec 2026). Page: docs/maryligons1577.html. Reading state: the 129-sign passage is read in part (coherent English, modern English rendering in reading.md, 26/31 words); the rest of the letter is not re-deciphered here and is not claimed.
 
 Zenodo deposit: https://doi.org/10.5281/zenodo.25586182 (CC BY-NC 4.0, 24 Dec 2026).
 

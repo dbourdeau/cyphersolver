@@ -1,6 +1,8 @@
 # Brulart de Sillery to the Duke of Nevers, March and July 1593: two letters in Nevers key no. 40
 
-**Status:** both letters read with the period key sheet. The cipher is very short: 50 signs, 18 words, of which 16 are sure and 2 probable. This is not a first break: the key is a sheet of the time, and Satoshi Tomokiyo paired it with these letters and decoded the July cipher sign by sign before this work.
+Status: no write-up. Satoshi Tomokiyo had already paired the key with these letters and given a value for each sign; results record and SOLVED_CATALOGUE row only, no page (24 Dec 2026).
+
+**State:** both letters read with the period key sheet. The cipher is very short: 50 signs, 18 words, of which 16 are sure and 2 probable. This is not a first break: the key is a sheet of the time, and Satoshi Tomokiyo paired it with these letters and decoded the July cipher sign by sign before this work.
 
 | Document | Where | Date | Cipher |
 |---|---|---|---|

@@ -106,9 +106,10 @@
    "technique": [
     "plaintext matching"
    ]
-  }
+  },
+  {"date": "2026-12-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 95 tokens, 13 types, la-letters order 4: reading -2.807 per letter; random keys -5.73 (z 2.3); key annealed onto shuffled ciphertext best -2.857 (mean -2.957, z 2.4); annealer on the real text -2.417. Verdict: underdetermined.", "result": "partial"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-24", "model": "la-letters", "file": "validation.tsv", "tokens": 95, "types": 13, "tokens_per_type": 7.31, "score": -2.807, "nulls": {"random keys": {"n": 200, "mean": -5.73, "sd": 1.281, "max": -2.973, "z": 2.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.957, "sd": 0.063, "max": -2.857, "z": 2.4, "p": 0.1429}}, "power": -2.417, "verdict": "underdetermined", "notes": "claimed per-occurrence score -2.807; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.417"}, 
   "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
@@ -118,10 +119,7 @@
    "transcription",
    "key recovered"
   ],
-  "verification": [
-   "independent clear copy",
-   "historical consistency"
-  ],
+  "verification": ["independent clear copy", "historical consistency"],
   "provenance": "contributed",
   "key_file": "key.tsv",
   "first_break": true,

@@ -1,11 +1,11 @@
 # The Times, Black Seal personal notice, 15 September 1874 (catalogue 10608)
 
-Status: read in part, open avenues. 33 of 38 words (86.8%); key RICE recovered from the ciphertext by emelele (issue #2414), notice read from the page by Andrew Sabo (issue #3468). The sense is not in doubt; 5 words hold a letter that no reading of the print shows.
+Status: read in part; every gap is blocked from outside. 33 of 38 words (86.8%); key RICE recovered from the ciphertext by emelele (issue #2414), notice read from the page by Andrew Sabo (issue #3468). The sense is not in doubt; 5 words hold a letter that no reading of the print shows.
 
 ## The notice
 
 The Times (London), Tuesday 15 September 1874, p. 1, col. 2, fourth notice, in the personal column under the heading BLACK-SEAL. The writer sent a letter to Neuchatel under cover to the postmaster, who has forwarded it to Herr von H. at Beja-Lisbon, and asks for letters as usual until 17 September and then registered to Littlemore, Oxford.
-Other notice in the same key: `targets/blackseal1874aug`.
+Other notice in the same key: `targets/blackseal1874aug`. One page covers both: `docs/blackseal1874.html`.
 
 ## The key
 

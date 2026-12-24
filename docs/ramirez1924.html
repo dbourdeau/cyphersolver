@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adolfo de la Huerta to General Benito Ram&iacute;rez, cipher radio message, 22 February 1924</title>
+<meta name="description" content="A radio message of the Mexican rebel leader Adolfo de la Huerta, taken down by a government station: he asks where two people are. Key recovered from the ciphertext alone; 16 of 19 cipher words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">lxclc dywhs ljpsy<br>insis tomed igado<br>insisto me diga do(nde)</div>
+  <p class="kicker">Frontera &rarr; Tuxpan &middot; simple substitution &middot; 22 February 1924 &middot; key recovered from the ciphertext alone, partial</p>
+  <h1>Adolfo de la Huerta to General Benito Ram&iacute;rez, 22 February 1924</h1>
+  <p class="sub">The leader of a rebellion asks by radio where two people are. A government station is listening.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from the ciphertext alone &middot; partial, 16 of 19 cipher words</span></p>
+<dl>
+  <dt>The message</dt><dd>Radio message no. 133, in Spanish, from Adolfo de la Huerta at Frontera to General Benito Ram&iacute;rez at Tuxpan, 22 February 1924.</dd>
+  <dt>Where</dt><dd>FAPECFT, Archivo Plutarco El&iacute;as Calles, El Colegio de M&eacute;xico, <a href="https://repositorio.colmex.mx/concern/archival_documents/8w32r9319?locale=es" rel="noopener">MX CM_CFCE_0020_0810</a>, PDF p. 27.</dd>
+  <dt>The cipher</dt><dd>One letter for another, 102 letters in groups of five. The heading &ldquo;G 102&rdquo; gives the number of letters.</dd>
+  <dt>How it was deciphered</dt><dd>By computer search, from this message alone.</dd>
+  <dt>What it says</dt><dd>&ldquo;I insist that you tell me where [e?gad] and Villanueva [Gar?a] are.&rdquo;</dd>
+  <dt>Still open</dt><dd>One letter in each of two names.</dd>
+  <dt>Credit</dt><dd>Luca Di Santo, with Claude: transcription, key, reading and translation (<a href="https://github.com/dbourdeau/cyphersolver/issues/3492" rel="noopener">issue #3492</a>, CC BY 4.0). This project&rsquo;s own search of 21 December 2026 had noted the message as read, with the key and a few words but no full text.</dd>
+</dl>
+</div>
+
+<h2 id="message"><span class="num">01</span> The message</h2>
+<figure class="creveal" data-src="reveal/ramirez1924.json"></figure>
+<p>The government radio station at Torre&oacute;n took down messages of the rebels and sent copies to Plutarco El&iacute;as Calles. This is one of them. Only the word STOP is in clear. Words in square brackets are not sure.</p>
+<blockquote lang="es" translate="no"><p>Insisto me diga d&oacute;nde se encuentra [e?gad] y Villanueva [Gar?a]. STOP. Acuse recibo todos mis [mensajes], citando &uacute;nicamente el n&uacute;mero.</p></blockquote>
+<blockquote><p>I insist that you tell me where [e?gad] and Villanueva [Gar?a] are. Stop. Acknowledge receipt of all my [messages], quoting only the number.</p></blockquote>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<p>Each letter always stands for the same other letter: l for i, x for n, h for e, y for o. The search tried many such tables and kept the one whose output looks most like Spanish. It fixes 17 letters.</p>
+<p>Issue #3492 has fifteen messages of these rebels in five different keys. This key is known from this message only. The other messages are not deciphered far enough yet for a page.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>The whole message is connected Spanish. Sixteen of the 19 cipher words come straight from the key.</li>
+<li>For <i>mensajes</i> the key gives <i>mensayes</i>, so we count it as a gap.</li>
+<li>An AI reviewer for this project applied the key again with the same result, and found that the typed copy agrees with the page. No person has compared the two.</li>
+<li>No separate statistical test was made for this message.</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> What is open</h2>
+<ul>
+<li><b>Two names.</b> The cipher letters u and o occur once each, in <i>e?gad</i> and <i>Gar?a</i>. Garza is a likely guess for the second. One message is too short to settle them.</li>
+<li><b>Printed books.</b> Taracena (1960) and Monroy Dur&aacute;n (1924) print other messages of the rebels in clear. They were seen only in snippets.</li>
+</ul>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>FAPECFT, Archivo Plutarco El&iacute;as Calles, El Colegio de M&eacute;xico, <a href="https://repositorio.colmex.mx/concern/archival_documents/8w32r9319?locale=es" rel="noopener">folder MX CM_CFCE_0020_0810</a>. The page is linked, not shown: it carries a watermark, and no open licence was seen.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/ramirez1924">targets/ramirez1924</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

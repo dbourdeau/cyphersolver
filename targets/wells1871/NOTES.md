@@ -45,6 +45,12 @@ All tests run offline against `lang/lexicons/en.json.gz` (29,657 words) on the 7
    - Lexicon word hits: real **7/7**, null mean **0.1131**, sd **0.3402**, max **2**, **`z = +20.25`**, `0/10,000 >= real`.
    - Word-padded character bigram log-probability per step: real **-5.0137**, null mean **-8.3326**, sd **0.9571**, max **-5.7288**, **`z = +3.47`**, `0/10,000 >= real`.
 
+## Transcription doubts
+
+- X (end of W9, start of W11) - read: X; checked: image, decode; the two arcs stand slightly apart and could be taken for 9 and C; it gives s
+- 9 with a vertical stroke (W9, fifth sign) - read: 9; checked: image, decode; t in the key's output; i would give *desires*, so the word stays a hole
+- m under a crossed-out H (W3) - read: m; checked: image, decode; it gives the e of *sealed*
+
 ## Remaining gaps
 
 - `W9` (`9 R m x 9 H X`, raw `tdestrs`, contextually `[desires]`): scribal anomalies (uncancelled leading `9`, vertical stroke through the second `9`, omitted `e` before final `X`) cannot be resolved purely mechanically without a fair copy or sent telegram (`blocker: needs-physical-access`).

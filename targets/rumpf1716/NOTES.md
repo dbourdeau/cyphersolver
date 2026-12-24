@@ -26,10 +26,10 @@ A column number stays in force until the next one. The maintainers' AI agent ope
 
 ## Transcription doubts
 
-- 1716, "25 28 42 72" - read: as printed; checked: decode; row 28 does not exist, 25 18 is *en*: pr[en]dre. Counted as a hole.
-- 1716, "44 55" - read: as printed; checked: decode; it gives *jer*, and 47 55 is *ne*: qu'il [ne] pouvoit. Counted as a hole.
-- 1716, "68 67" near the end - read: as printed; checked: decode; 68 is a column number with nothing after it.
-- 1712, *Freulg* - read: as printed; checked: decode; Rumpf writes "le c.te Freulich" in clear on 4 September 1713 (contributor's note), so Count Fröhlich is likely.
+- 1716, "25 28 42 72" - read: as printed; checked: image (the print, by the first contributor), decode; row 28 does not exist, 25 18 is *en*: pr[en]dre. Counted as a hole.
+- 1716, "44 55" - read: as printed; checked: image (the print, by the first contributor), decode; it gives *jer*, and 47 55 is *ne*: qu'il [ne] pouvoit. Counted as a hole.
+- 1716, "68 67" near the end - read: as printed; checked: image (the print, by the first contributor), decode; 68 is a column number with nothing after it.
+- 1712, *Freulg* - read: as printed; checked: image (the print, by the first contributor), decode; Rumpf writes "le c.te Freulich" in clear on 4 September 1713 (contributor's note), so Count Fröhlich is likely.
 
 ## Who read it before
 
@@ -117,6 +117,8 @@ Both the real ciphertext (`-1.9155`) and synthetic real French homophonic cipher
 ## Escalation
 
 - Siblings: other Rumpf letters in the edition were solved by d'Alonne. Known keys: both found. A later slip of names (scan 0081, right) was not needed.
+
+Maintainer review, 24 Dec 2026: the site of the printed edition did not answer, so the numbers were not compared with the print by us.
 
 ## Provenance and licence
 

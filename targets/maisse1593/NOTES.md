@@ -1,6 +1,6 @@
 # Henri IV to Maisse (Venice), 8 February and 27 April 1593, in Maisse's Cipher (1592-1593) — BnF fr. 16093 ff. 406, 410
 
-Status: in progress. Partial, 0.908 of the cipher (12 Nov 2026): both cipher blocks transcribed sign by sign (6,238 signs, Andrew Beling, `beling/`) and decrypted with a key rebuilt from the clear Brienne 13 copies of the same letters; it gives 0.908 of the decrypted letters as the copy's letters (the strict figure, under the 95% of the cipher that gives sense), 0.894 on 84 lines held out from the rebuild. Tomokiyo's own key failed the same kind of test (0.818 against 0.85, round 1). Method: key recovered from external plaintext (the copy). Next step: a second reading of the cipher lines (one blind reading each).
+Status: in progress. Partial, 0.908 of the cipher (12 Nov 2026): both cipher blocks transcribed sign by sign (6,238 signs, Andrew Beling, `beling/`) and decrypted with a key rebuilt from the clear Brienne 13 copies of the same letters; it gives 0.908 of the decrypted letters as the copy's letters (the strict figure, under the 95% of the cipher that gives sense), 0.894 on 84 lines held out from the rebuild. Tomokiyo's own key failed the same kind of test (0.818 against 0.85, round 1). Method: key recovered from external plaintext (the copy). A second blind reading of the cipher lines was made on 24 Dec 2026 (last section). Next step: put the settled signs and the three new values into the main files and count again.
 
 History: 22 Oct 2026 reading audit, both letters decoded, not read (no text in the repository). 27 Oct 2026 (WAINUT): the Brienne copies transcribed except fol. 173r and most of fol. 194v, Tomokiyo's key applied to six stretches (128 signs), read in part.
 
@@ -52,8 +52,8 @@ text of f. 404 itself, which is why Tomokiyo finds the same cipher in the Savary
 
 ## What is not done
 
-Both cipher blocks are transcribed sign by sign (one blind reader per part) and decrypted (`beling/`). Not done: a
-second reading of the cipher lines; the twins f. 404 and f. 412 (duplicates) are not transcribed past WAINUT's lines;
+Both cipher blocks are transcribed sign by sign (one blind reader per part) and decrypted (`beling/`). A second
+reading of the cipher lines was made on 24 Dec 2026 (last section). Not done: the twins f. 404 and f. 412 (duplicates) are not transcribed past WAINUT's lines;
 the doubtful signs listed under Remaining gaps.
 
 ## Log

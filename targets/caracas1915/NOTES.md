@@ -2,11 +2,11 @@
 
 Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/316, vol. I, PDF p. 60 and 78. Not catalogue entries. The scans are linked, not copied.
 
-**Read.** 10 of 10 cipher words are sure (100 %). **P. 60 is read from an existing decipherment**: the office that received it wrote the letters over the numbers. That gives the key for p. 78, its answer, which has no letters.
+**Read.** 11 of 11 cipher words are sure (100 %). The key was found from the numbers alone. **P. 60 also carries a decipherment of the time**: the office that received it wrote the letters over the numbers, and they agree with the key. P. 78, its answer, has no letters. (Until 24 Dec 2026 this line counted 10 words; *de* in "lista de complicados" had been left out.)
 
 | Text | Groups | Cipher words | Sure | Restored | Not read |
 |---|---|---|---|---|---|
-| Caracas to Aguilar, PDF p. 60: [reading](texts/t1_reading.md), [English](texts/t1_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_316_1.pdf#page=60) | 40 | 6 | 6 | 0 | 0 |
+| Caracas to Aguilar, PDF p. 60: [reading](texts/t1_reading.md), [English](texts/t1_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_316_1.pdf#page=60) | 40 | 7 | 7 | 0 | 0 |
 | Aguilar to Caracas, PDF p. 78: [reading](texts/t2_reading.md), [English](texts/t2_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_316_1.pdf#page=78) | 30 | 4 | 4 | 0 | 0 |
 
 A word is *sure* when every letter comes from the key as written. Both texts have fewer than 40 cipher words.

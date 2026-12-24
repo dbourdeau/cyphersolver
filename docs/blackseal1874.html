@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two Black Seal notices in The Times, 29 August and 15 September 1874</title>
+<meta name="description" content="Two cipher notices under the name Black Seal in the personal column of The Times, 1874: a widow has died, and letters go by way of Neuchatel, Lisbon and Oxford. Vigen&egrave;re key RICE, recovered from the ciphertext alone; 18 of 22 and 33 of 38 words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">Nqfsn lgeu; agi kqoij ucc m.<br>Widow dead; see Times May v.<br>key R I C E &middot; v = 22</div>
+  <p class="kicker">The Times, London &middot; Vigen&egrave;re, four-letter key &middot; 1874 &middot; key recovered from the ciphertext alone, partial</p>
+  <h1>Two Black Seal notices in The Times, 1874</h1>
+  <p class="sub">Someone who signs Black Seal reports a death, and then explains how a letter is being forwarded across Europe and where to write next.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from the ciphertext alone &middot; partial, 18 of 22 and 33 of 38 words</span></p>
+<dl>
+  <dt>The notices</dt><dd>Two short cipher notices in the personal column of The Times, both headed Black Seal: Saturday 29 August and Tuesday 15 September 1874. The writer and the reader are not identified.</dd>
+  <dt>Where</dt><dd>The Times (London), p. 1, col. 2, on both days. Formerly our catalogue entries 10607 and 10608.</dd>
+  <dt>The cipher</dt><dd>Vigen&egrave;re with the key RICE. It runs from the first letter of each notice to the last. Numbers are written as letters, a for 1.</dd>
+  <dt>How it was deciphered</dt><dd>emelele found the key by computer search on a machine transcription. Andrew Sabo then read the notices from a scan of the newspaper.</dd>
+  <dt>What they say</dt><dd>&ldquo;Widow dead; see Times May 22.&rdquo; The second notice names Neuchatel, a Herr von H. at Beja-Lisbon, and Littlemore, Oxford.</dd>
+  <dt>Still open</dt><dd>Nine words, each with at least one letter that no reading of the print shows. Their sense is not in doubt. Who Black Seal was is not known.</dd>
+  <dt>Credit</dt><dd>Key: emelele, with OpenAI Codex (<a href="https://github.com/dbourdeau/cyphersolver/issues/2414" rel="noopener">issue #2414</a>). Reading of the page and full text: Andrew Sabo (Sydney), with Claude (<a href="https://github.com/dbourdeau/cyphersolver/issues/3468" rel="noopener">issue #3468</a>, CC BY 4.0).</dd>
+</dl>
+</div>
+
+<h2 id="reading"><span class="num">01</span> What the notices say</h2>
+<figure class="creveal" data-src="reveal/blackseal1874.json"></figure>
+<p>A word in square brackets has at least one letter that comes from the key and the sense, not from the print. The numbers are given as figures here.</p>
+<h3>29 August 1874</h3>
+<blockquote><p>Widow dead; see Times May 22. Have written you [today] to Neuchatel; if not there, please say where I [shall] [write] [to].</p></blockquote>
+<h3>15 September 1874</h3>
+<blockquote><p>See Times of August 29th. Letter sent to Neuchatel [under] [cover] to Postmaster, who has forwarded it to Herr von H. at Beja-Lisbon. Please [address] as usual till Thursday, [September] 17. After that, registered, to [Littlemore], Oxford.</p></blockquote>
+<p>The second notice points back to the first. Andrew Sabo also found a notice of 30 September 1874, printed in clear, and takes it to be by the same writer.</p>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<p>Each letter is shifted back by the next letter of R, I, C, E, and then the four letters begin again. Numbers are spelled with letters too: <i>v</i>, the 22nd letter, is 22; <i>b i</i> is 29; <i>q</i> is 17.</p>
+<p>The search was hard at first because the machine transcription had wrong and missing letters. Simple substitution and short Vigen&egrave;re keys failed. A search over all four-letter keys that was allowed to start the key again at a cost then gave RICE on both notices.</p>
+<p>Those restarts are not in the cipher. They made up for the errors in the machine transcription. In the letters read from the scan, the key runs through both notices without a break.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li><b>Three readings of the print.</b> Andrew Sabo&rsquo;s AI model read the scan twice, first before any decoding, and then without sight of the key or the first reading. The third is the older machine transcription. The first two come from the same model, so they are not fully independent.</li>
+<li><b>The count.</b> The transcription takes the letter that fits the key if at least one of the three has it. That covers 83 of 88 letters in August and 176 of 181 in September, so the key had a part in the choice. A word with any other letter counts as a hole. That leaves 18 of 22 words and 33 of 38.</li>
+<li><b>The controls.</b> By emelele&rsquo;s account, 19 shuffled copies of each notice did not reach the score of the real text. This was done on the machine transcription. With one of our English models alone, RICE came first for September but only 58th for the shorter August notice.</li>
+<li><b>The page was not seen by us.</b> The Times Digital Archive needs a library login. No person is recorded as having compared the letters with the print.</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> What is open</h2>
+<ul>
+<li><b>August:</b> <i>today</i>, <i>shall</i>, <i>write</i> and <i>to</i>. <b>September:</b> <i>under</i>, <i>cover</i>, <i>address</i>, <i>September</i> and <i>Littlemore</i>. The scan is black and white, with small letters 7 to 8 pixels high. The paper itself or a better scan would settle them.</li>
+<li><b>An earlier solution.</b> Web searches found none. Jean Palmer&rsquo;s book on these notices was not seen by anyone here, so we do not claim that this is the first.</li>
+</ul>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>The Times (London), 29 August 1874, p. 1, col. 2, second notice, and 15 September 1874, p. 1, col. 2, fourth notice. Read by the contributor in the Times Digital Archive; no image is shown here.</li>
+<li>The machine transcription: the Agony Column corpus of <a href="https://libraryponders.github.io/resources.html" rel="noopener">Ciphers of The Times</a>.</li>
+<li>Jean Palmer (Tony Gaffney), <i>The Agony Column Codes &amp; Ciphers</i> (2005). Not seen.</li>
+</ul>
+<p class="muted">Transcriptions, the three readings side by side, key and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/blackseal1874aug">targets/blackseal1874aug</a> and <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/blackseal1874sep">targets/blackseal1874sep</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>
