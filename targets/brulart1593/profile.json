@@ -1,0 +1,248 @@
+{
+ "schema_version": 1,
+ "target": "brulart1593",
+ "title": "Nicolas Brulart de Sillery to the Duke of Nevers, 28 March and 25 July 1593 (BnF fr. 3983 f. 196, fr. 3984 f. 198), Nevers key no. 40",
+ "documents": [
+  {
+   "id": "f198",
+   "read": "read",
+   "shelfmark": "BnF, MS Français 3984, no. 98, f. 198r (Gallica btv1b9060633d f364, address f365)",
+   "date": "25 July 1593",
+   "year": 1593,
+   "country": "France",
+   "route": "Switzerland -> Duke of Nevers",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Tomokiyo (cryptiana, league.htm) gives values for the cipher signs, no running text",
+    "partial": true
+   },
+   "length": {
+    "tokens": 45,
+    "distinct": 25,
+    "unit": "mixed"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BnF openapi IIIF, full resolution",
+    "image_quality": "fair"
+   }
+  },
+  {
+   "id": "f196",
+   "read": "read",
+   "shelfmark": "BnF, MS Français 3983, no. 101, f. 196r (Gallica btv1b9059406b f337)",
+   "date": "28 March 1593",
+   "year": 1593,
+   "country": "France",
+   "route": "Solothurn -> Duke of Nevers",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Tomokiyo (cryptiana, league.htm) gives values for the cipher signs, no running text",
+    "partial": true
+   },
+   "length": {
+    "tokens": 5,
+    "distinct": 5,
+    "unit": "mixed"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BnF openapi IIIF, full resolution",
+    "image_quality": "fair"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Nevers cipher no. 40 (BnF fr. 3995 f. 74-75): letters by 2 to 4 figures or symbols each, ten nulls, Arabic 53-100 for ranks, peoples and provinces, Roman numerals for persons and towns.",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 194,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "names",
+    "places",
+    "titles",
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": true,
+   "count": 10
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "where": "Satoshi Tomokiyo, cryptiana.web.fc2.com/code/nevers.htm (no. 40) and league.htm: pairs the key with f. 198 and prints a value for each sign; for f. 196 five values, called doubtful. The pairing was known and used from the start; his values were seen only after our reading",
+   "found": "after reading",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "key from archive",
+   "cleartext context"
+  ],
+  "attack": "key from archive",
+  "human_role": "Jakub Frackiewicz directed the work.",
+  "models": [
+   "Claude (Anthropic) through Claude Code"
+  ],
+  "tools": [
+   "decode.py",
+   "control.py"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "f. 198 transcribed before the key sheet or any other source on the letter was opened (passes/blind_transcription_f198.txt, hash in NOTES.md).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "what": "Key no. 40 transcribed twice from BnF fr. 3995 f. 75r: 195 entries, all signs agree; 5 values differ, four only in spelling and one in a doubtful ending.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "Key applied by decode.py. Two signs of f. 198 changed after the key was known (a blot read n; 'xx 61' read xxvi, Roy) and marked probable. f. 196, already paired with doubt by Tomokiyo, reads in its sentence.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "control.py: the sheet's key gives 12 of 13 spelled words in the period word list; 20,000 shuffled keys give 0.94 on average and 6 at best. Word limits are those of the reading.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "literature search",
+   "what": "Tomokiyo's pages, project files and one web search: his sign list found, no printed text. Memoires de Nevers (1665) not paged through.",
+   "result": "partial"
+  },
+  {"date": "2026-12-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 50 tokens, 27 types, fr-1600-letters order 4: reading -2.162 per letter; Verdict: too short.", "result": "partial"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-24", "model": "fr-1600-letters", "file": "validation.tsv", "tokens": 50, "types": 27, "tokens_per_type": 1.85, "score": -2.162, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -2.162; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
+  "class": "read",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "Key no. 40 of the Nevers collection, a period sheet, paired with these letters by Tomokiyo; transcribed here from BnF fr. 3995 f. 75r and applied by script.",
+  "first_break": false,
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.889,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "Cipher words read surely: 16 of 18 (f198 13 of 15, f196 3 of 3). The two others, Roy and the second 'en', are probable.",
+  "verification": ["key confirms", "matched control"],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "notes": "Very short cipher (50 signs): the control supports the pairing of key and letters, not each value.",
+  "gaps": [
+   {
+    "item": "f198 l. 16, last word sign (xxvi Roy, or xx 61)",
+    "blocker": "needs-physical-access",
+    "detail": "v or 6 not certain on the microfilm copy"
+   },
+   {
+    "item": "f198 l. 17, blotted sign (n, or e)",
+    "blocker": "illegible",
+    "detail": "ink blot; n from shape and the parallel 'un en Daulfine'"
+   }
+  ],
+  "credits": [
+   {
+    "who": "kubafracek",
+    "role": "solution",
+    "date": "2026-12-24",
+    "note": "Transcription of both letters and of the key sheet, reading and translation, with Claude (Anthropic) through Claude Code."
+   },
+   {
+    "who": "kubafracek",
+    "role": "transcription",
+    "date": "2026-12-24",
+    "note": "Letters and key no. 40."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Nevers key no. 40, BnF fr. 3995 f. 74-75, 1591."
+   },
+   {
+    "who": "tomokiyo",
+    "role": "prior solution",
+    "note": "Paired key no. 40 with f. 198 and printed a value for each sign; gave the five values for f. 196 with doubt.",
+    "source": "cryptiana nevers.htm, league.htm"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f198",
+    "label": "Brulart de Sillery to Nevers, 25 July 1593, BnF fr. 3984 f. 198",
+    "language": "fr",
+    "transcription": "transcription_f198.txt",
+    "decryption": "decryption_f198.txt",
+    "reading": "reading_f198.md",
+    "translation": "translation_f198.md",
+    "state": "read",
+    "floor_used": true,
+    "cipher_words": 15,
+    "holes": 2,
+    "read_share": 0.867,
+    "summary": "Sillery hopes soon to send a Swiss regiment to the King (probable), one to Provence and one to Dauphine, and offers soldiers for the garrison of Nevers.",
+    "note": "No reviewer yet; reading_review is left to the maintainers."
+   },
+   {
+    "doc": "f196",
+    "label": "Brulart de Sillery to Nevers, Solothurn, 28 March 1593, BnF fr. 3983 f. 196",
+    "language": "fr",
+    "transcription": "transcription_f196.txt",
+    "decryption": "decryption_f196.txt",
+    "reading": "reading_f196.md",
+    "translation": "translation_f196.md",
+    "state": "read",
+    "floor_used": true,
+    "cipher_words": 3,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "Sillery warns that Swiss troops are being sought openly for the Duke of Savoy and that he can do little without money.",
+    "note": "No reviewer yet; reading_review is left to the maintainers."
+   }
+  ]
+ }
+}
