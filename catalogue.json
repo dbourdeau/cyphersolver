@@ -87473,7 +87473,7 @@
    "shelfmark": "Durham University Library, Archives and Special Collections, Sudan Archive, Wingate Papers, SAD.250/1/550 (covering letter SAD.250/1/549)",
    "folio_note": "One leaf (SAD.250/1/550): about 14 lines of two-digit Arabic-Indic number groups, roughly 80-95 groups (not counted exactly), a few groups stacked or overwritten as corrections, the addressee and a few words in Arabic script in clear, a date and signature at the foot. The covering letter 549 is a clear English letter",
    "cls": "B",
-   "status": "Attempted 14 Nov 2026 and closed from the evidence (write-up: gordonmudir1884.html, targets/gordonmudir1884/): transcribed (119 groups, 26 distinct values, digits 1-9 in a 7 x 6 grid); the two Arabic columns of the Durham table SAD.250/1/81, as read, do not read it; a letter-substitution attack with controls and crib dragging on the closing groups find nothing. Palmer's covering letter (SAD.250/1/549, 15 Nov 1886) says a Dongola employee, Khalil Ibrahim, 'has the key'. No decipherment is written on the leaf or known; not on DECODE. Left: comparison material that is not digitised (TNA PRO 30/57/4/75-109 at Kew, Durham SAD.101/15), an Arabic reader to check the groups and clear words, a better image of SAD.250/1/81.",
+   "status": "Deciphered in part (write-up: gordonmudir1884.html, targets/gordonmudir1884/). fauxnatty found a French translation of the dispatch printed in Le Bosphore Égyptien no. 923, 20 Nov 1884, and recovered the letter key with it on 20 Dec 2026 (PR #2915): 20 values, 114 of 120 groups, 18 of 24 cipher words (0.75). The table SAD.250/1/81 is not its key. Palmer's covering letter (SAD.250/1/549, 15 Nov 1886) says a Dongola employee, Khalil Ibrahim, 'has the key'. Not on DECODE.",
    "why": "A cipher in Gordon's own hand from the Khartoum siege, in a two-digit numeric code with plain words mixed in (cribs), plus a candidate key table in the same collection; Hansard 14 Nov 1884 records 'four Arabic cipher letters' reaching Debbeh from Gordon.",
    "importance": 4,
    "solvability": 2,
@@ -87527,9 +87527,9 @@
    "ark": "",
    "scored": "vetted",
    "repository": "tna",
-   "outcome": "attempted, open",
-   "known": "targets/gordonmudir1884 (14 Nov 2026, gordonmudir1884.html; closed from the evidence, not read): transcribed (119 groups, 26 distinct values, digits 1-9 in a 7 x 6 grid); the two Arabic columns of the Durham table SAD.250/1/81, as read, do not read it; a letter-substitution attack with controls and crib dragging on the closing groups find nothing. Palmer's covering letter (SAD.250/1/549, 15 Nov 1886) says Khalil Ibrahim of Dongola 'has the key'.",
-   "open": "The whole note. Blocker: no key material (Khalil Ibrahim's key not known to survive). Not digitised comparison material: TNA PRO 30/57/4/75-109 at Kew and Durham SAD.101/15 (needs physical access); a human Arabic reader for the groups and clear words; a better image of SAD.250/1/81.",
+   "outcome": "attempted, open: deciphered in part (targets/gordonmudir1884)",
+   "known": "targets/gordonmudir1884 (gordonmudir1884.html): deciphered in part on 20 Dec 2026 by fauxnatty (PR #2915) with the French translation of the dispatch in Le Bosphore Égyptien no. 923, 20 Nov 1884: a letter-for-letter substitution in Arabic, 20 key values, 114 of 120 groups, 18 of 24 cipher words (0.75). The table SAD.250/1/81, read again on 24 Dec 2026, is not its key.",
+   "open": "Six values that stand once each (blocker: too short), and the letters the note does not use. An Arabic reader's check of the reading is still wanted. The other three copies of the dispatch are not found; TNA PRO 30/57/4/75-109 at Kew and Durham SAD.101/15 are not digitised (needs physical access).",
    "as_of": "2026-11-27"
   },
   {

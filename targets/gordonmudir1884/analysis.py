@@ -3,7 +3,7 @@
     python analysis.py [--null N]
 
 Reads transcription.txt (the note) and table_key.tsv (the table's two Arabic-letter number columns N1 and N2,
-confidence H/M/L per reading; sin not read). The Arabic letter frequencies come from lang/corpora/ar-wikipedia-sample.txt
+confidence H/M/L per reading; re-read 24 Dec 2026, so the table figures differ from the 14 Nov 2026 ones in NOTES.md). The Arabic letter frequencies come from lang/corpora/ar-wikipedia-sample.txt
 (fetch it with `python -m lang.corpora ar-wikipedia-sample`; unigram frequencies of the 28 letters only).
 
 It does not decrypt anything. For each column, as read and with each group's digits reversed, it maps the note's groups
@@ -38,7 +38,8 @@ def arabic_freq():
 
 def key():
     rows = [ln.rstrip('\n').split('\t') for ln in open(os.path.join(HERE, 'table_key.tsv'), encoding='utf-8')][1:]
-    return {r[1]: dict(n1=(r[2], r[3]) if r[2] else None, n2=(r[4], r[5]) if len(r) > 4 and r[4] else None) for r in rows}
+    return {r[1]: dict(n1=(r[2], r[3]) if r[2] else None, n2=(r[4], r[5]) if len(r) > 4 and r[4] else None)
+            for r in rows if r[1] in LETTERS}   # lam-alif and the three extra letters have no unigram frequency
 
 
 def score(g, mapping, lp):
