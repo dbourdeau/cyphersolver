@@ -1,0 +1,145 @@
+{
+ "schema_version": 1,
+ "target": "zaluski1734",
+ "title": "Zaluski 1734: Marcin Zaluski (Gdansk, besieged) to his brother in Rome, 9 June 1734 (BN Warsaw, Rps III.3234/2, f. 138-139): a margin line in the pair-swap alphabet the letter itself explains",
+ "documents": [
+  {
+   "id": "bn3234-2-f138",
+   "read": "not read",
+   "shelfmark": "Biblioteka Narodowa, Warsaw, Rps III.3234/2, f. 138-139 (Polona scans 284-287, counted from 0)",
+   "date": "9 June 1734",
+   "year": 1734,
+   "country": "Poland",
+   "route": "Gdansk -> Rome",
+   "language": "Polish",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 36,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Polona digitisation (images not in the repository)",
+    "image_quality": "good",
+    "notes": "margin line copied twice by AI agents, the second from crops without key or reading; same 36 letters"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Reciprocal swap of neighbouring letters (a-b, c-d, ... y-z; 24 letters without j and v), words run together with a cross-shaped sign between them; the rule is written at the head of the letter",
+  "symbol_kind": "letters",
+  "distinct_symbols": 15,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "separator symbol"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Searched 24 Dec 2026: targets/, catalogue.json, research/ (origin/main 295b73cc), the 48 open pull requests (titles, branches, paths), issues, DECODE public search (Zaluski: no record; 3234: one unrelated record), two web searches, the Cryptiana index page. Printed editions of the Zaluski correspondence were not consulted.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "Brice Dudout runs the project and the agents; an AI screening agent found the passage.",
+  "models": [
+   "Claude Sonnet 5.6 (Anthropic), agent run by Brice Dudout",
+   "Claude Opus (Anthropic), second copies of the margin line and of the header"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "Margin line copied from the full-size image; a second agent copied it from crops without key or reading: identical 36 letters, three word signs.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "what": "Rule stated by the writer at the head of the letter (a for b, b for a, c for d, d for c, and so on; a sign at each word).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "what": "5000 random reciprocal pairings (rule written after the reading was known): the letter's key gives 1 of 4 words present in the targets/forbes1760 Polish lexicon, the random pairings none; same with the lexicon folded to the line's spelling.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "The rule is written in the letter by its author; applying it gives four Polish words. Kept as decoded, not read: text too short for a held-out test, lexicon control weak, no reading review.",
+  "contribution": [
+   "transcription"
+  ],
+  "first_break": false,
+  "verification": [
+   "key confirms",
+   "matched control"
+  ],
+  "provenance": "project",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the writer's own statement of the alphabet at the head of the letter",
+    "date": "1734"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "margin line transcribed and decoded by the writer's rule",
+    "date": "2026-12-24"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "pairs g-h, t-u and w-x do not occur in the line: taken from the writer's 'and so on'",
+    "blocker": "too-short"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "bn3234-2-f138",
+    "label": "Margin line, f. 138",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "language": "pl",
+    "state": "decoded, not read",
+    "summary": "A closing greeting: the writer embraces his brother warmly and sends regards to the friends."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image in the repository."
+ }
+}
