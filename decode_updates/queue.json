@@ -4676,7 +4676,9 @@
   "brulart1615": {
    "writeup": "https://cyphersolver.com/brulart1615.html",
    "key": {
-    "decode": "Tomokiyo's key file on R2785 and R2786 (DOC_2785_2021-Aug-10, DOC_2786_2021-Aug-10, same image: 'Brulart de Leon's Cipher (1615-1618)')"
+    "decode": "Tomokiyo's key file on R2785 and R2786 (DOC_2785_2021-Aug-10, DOC_2786_2021-Aug-10, same image: 'Brulart de Leon's Cipher (1615-1618)')",
+    "file": "targets/brulart1615/texts/key_checked.tsv",
+    "how": "Tomokiyo's table applied sign by sign on 24 Dec 2026; additions here: θ a cancel-between bracket (a judgement from its pairing in R2786), the f-like sign used for both l and t, as in the glossed sibling fr. 18044 f. 20v"
    },
    "cite": "S. Tomokiyo, 'French Ciphers during the Reign of Louis XIII', https://cryptiana.web.fc2.com/code/louisxiii.htm ('Brulart de Leon')",
    "fields": {},
@@ -4684,19 +4686,39 @@
     "R2785": {
      "decode_status": "Partially decrypted",
      "proposed": "Partially decrypted",
-     "note": "Read by Tomokiyo with his reconstructed key (2021); the text page in image 1 also carries a contemporary interlinear decipherment over most cipher runs. Origin Poitiers fits the clear text (the King held in the town by his eldest sister's illness, Sept 1615). Not re-deciphered here; metadata checked, nothing to correct. A different cipher from R2748 (Louis XIII to Sabran, 1631), with which it was grouped in the project's catalogue.",
-     "reading": null,
-     "reading_not_needed": true,
-     "transcription": [],
+     "note": "Louis XIII to Léon Brûlart, Poitiers, 16 Sept 1615 (date line 'le xvi jour de Septembre'; DECODE has 15 Sept, Tomokiyo's page 26 Sept; the docket reads 15 or 25). Clear French with cipher runs and a contemporary interlinear decipherment over most of them; transcribed here and checked run by run against Tomokiyo's key: 128 of 132 cipher words (97.0%); the spaced-sign lines at the foot of f. 83v and the head of f. 84r are nulls; four words open (a gloss cut at the gutter, the name '[?l'Equidray]'). Sibling not on DECODE: fr. 18043 f. 87, a further Louis XIII letter to Léon in the same cipher with a full interlinear decipherment (Poitiers, late Sept 1615).",
+     "reading": [
+      {
+       "file": "targets/brulart1615/texts/R2785_reading.md"
+      },
+      {
+       "file": "targets/brulart1615/texts/R2785_en.md"
+      }
+     ],
+     "reading_not_needed": false,
+     "transcription": [
+      "targets/brulart1615/texts/R2785_transcription.txt",
+      "targets/brulart1615/texts/R2785_align.tsv"
+     ],
      "sent": false
     },
     "R2786": {
      "decode_status": "Partially decrypted",
      "proposed": "Partially decrypted",
-     "note": "Read by Tomokiyo with his reconstructed key (2021); the few unread symbols are probably cancelled signs (his note). Not re-deciphered here; metadata checked, nothing to correct.",
-     "reading": null,
-     "reading_not_needed": true,
-     "transcription": [],
+     "note": "Louis XIII to Léon Brûlart, Paris, 25 July 1617. Clear French with cipher runs, most glossed by a contemporary decipherer; transcribed here and checked against Tomokiyo's key: 43 of 53 cipher words (81.1%). θ comes in pairs and cancels the signs between (f. 109v rows 8-9, 11-12); the last cipher rows of f. 109v and f. 110r row 1 keep signs outside the key, probably nulls (Tomokiyo's note). The decipherer's 'incommoditez', 'l'Intention', 'aulcunement' are 'inconvenients', 'l'entendre', 'autrement' in the figures.",
+     "reading": [
+      {
+       "file": "targets/brulart1615/texts/R2786_reading.md"
+      },
+      {
+       "file": "targets/brulart1615/texts/R2786_en.md"
+      }
+     ],
+     "reading_not_needed": false,
+     "transcription": [
+      "targets/brulart1615/texts/R2786_transcription.txt",
+      "targets/brulart1615/texts/R2786_align.tsv"
+     ],
      "sent": false
     }
    }
