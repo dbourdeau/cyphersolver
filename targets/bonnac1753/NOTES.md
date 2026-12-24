@@ -36,7 +36,11 @@ This folder said that no period clear had been found for the five passages. That
 - Seen before the rule was written: the margins of views 9-15 and 22-29 (numbers, dates, cut line beginnings) and small sheets of views 1-15 and 22-47, too small to read. The published decodes existed; the operating agent had not opened the reading or translation files.
 - The second copies of the clear letters give the same scores (0.944 for N° 65).
 
-**New values.** The letters of N° 43 and 45 give a clear word for 21 codes that had no sure value: `key_additions_2026-12-23.tsv`. They are proposed, not tested: none of them stands in the passage of N° 65. They are not in `key.tsv`. No value was drawn from N° 65. The readings and translations of December were not changed and have not been compared word for word with the clear letters.
+**New values.** The letters of N° 43 and 45 give a clear word for 21 codes that had no sure value: `key_additions_2026-12-23.tsv`. They are proposed, not tested: none of them stands in the passage of N° 65. They are not in `key.tsv`. No value was drawn from N° 65. The readings and translations of December were not changed.
+
+**The readings against the letters, word for word (24 December 2026).** Rule hashed before the clear texts were opened. Of 416 words given without a mark, 20 are wrong (4.8 %, 95 % interval 3.1-7.3); of 39 marked `[?]`, 6 (15.4 %, 7.2-29.7). By letter, unmarked: N° 43 1 of 36, N° 45 7 of 221, N° 65 12 of 159. Main causes: values of the key (13 of the 20), then places where the cipher itself departs from the clear (4); for the marked words, words forced by the context (4 of 6). Three letters of one folder, clear and comparison by AI agents, nobody repeated it, cipher images not seen again: not a general error rate. Table, list and limits: `comparison_2026-12-24/`.
+
+The 21 new values stay untested: we have no other ciphered dispatch of Bonnac with a clear text, apart from those the table was built on. Codes 374, 375 and 564 also stand in N° 42 or 1 December, where the words fit the sense.
 
 **N° 42 and 1 December.** Neighbouring views opened: 88, 89, 91, 92, 120, 125, 126, 290, 291, 294, 295, 330, 331, 334, 335 of inv. 5178; blank or letters of other writers. In the register itself the margins go from 14 August (n° 11) to 28 August (n° 12) and from 29 November (N° 63) to 14 December (N° 64): no letter of 24 August or 1 December. Not opened for this purpose: views 48-87, 93-119, 127-289, 296-329, 336-338, and inv. 5177 outside views 52-65.
 
@@ -373,7 +377,8 @@ means the AI transcribers' look at the scans (two passes, magnification as state
 ## Possible next steps
 
 - Check the transcriptions against the images (a person), beginning with hand B.
-- Look for the period decipherments of N° 42 and 1 December; compare the readings of N° 43, 45 and 65 with their clear letters.
+- Look for the period decipherments of N° 42 and 1 December.
+- Have a second person repeat the comparison of N° 43, 45 and 65, and look at three places on the cipher images: the line end of N° 45, view 122 left, line 2 (83 or 837), view 122 left, line 6 (943), and N° 65, view 332 right, line 3 (488 or 485).
 - Enter the readers' proposals as "probable" only after they are met a second time.
 - Review the 15 codes of the table above against all their occurrences.
 
@@ -385,6 +390,7 @@ means the AI transcribers' look at the scans (two passes, magnification as state
   n42, dec01, n65. The remarks of the transcribers are translated; the groups are those of the frozen files.
 - `cleartext_<piece>.txt` for n43, n45, n59, n60, n61, n61_annex, n62, n63, n65: the period clear texts as transcribed (spelling of
   the copy, line for line).
+- `comparison_2026-12-24/`: the readings of N° 43, 45 and 65 against the clear letters, word for word.
 - `reading_<piece>.md`, `translation_<piece>.md` for n43, n45, n42, dec01, n65.
 - `validation/src/`: the working files, **in French, unchanged byte for byte**, laid out as they were so that the
   paths written in the `.sha256` manifests resolve (run `shasum -a 256 -c` from `validation/src/` for the manifests
