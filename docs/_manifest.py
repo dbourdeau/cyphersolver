@@ -1280,7 +1280,7 @@ PAGES = [
          rights='St&aacute;tn&iacute; oblastn&iacute; archiv v Plzni, via DECODE R3811&ndash;R4736'),
     dict(slug='marburg1635', label='Marburg cipher report', year='1635&ndash;52', y=1635.5, place='Unknown &rarr; Hesse-Kassel', st='partial', stt='read in part',
          title='Cipher report to Hesse-Kassel, Thirty Years&rsquo; War',
-         blurb='An officer writing from a fortress asks to be excused. A second copy of his fourteen lines of cipher (R4536) carries the period alphabet; applied to both copies it reads 79 of 91 cipher words.',
+         blurb='An officer writing from a fortress asks to be excused. A second copy of his fourteen lines of cipher (R4536) carries the period alphabet; applied to both copies it reads 78 of 91 cipher words.',
          quote='&ldquo;die notturft dieser Vestung&rdquo;',
          rights='Hessisches Staatsarchiv Marburg, HStAM 4 d Nr. 1218, via DECODE'),
     dict(slug='malsburg1637', label='Malsburg to Wilhelm V 1637', year='1637', y=1637.1, place='Westphalia &rarr; Kassel', st='partial', stt='read in part',
