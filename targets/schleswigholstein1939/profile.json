@@ -1,0 +1,187 @@
+{
+ "schema_version": 1,
+ "target": "schleswigholstein1939",
+ "title": "Telegrams from the battleship Schleswig-Holstein to a naval officer's family (Dabis) in Kiel, four 55-letter cryptograms (1939; catalogue 647)",
+ "documents": [
+  {
+   "id": "schleswigholstein_tg1_4",
+   "read": "read",
+   "shelfmark": "Private collections: Tobias Schroedel (TG1, no. 1106) and Patrick Hayes (TG2 no. 3248, TG3 no. 14806, TG4 Flensburg no. 36)",
+   "date": "1939-01-05",
+   "year": 1939,
+   "country": "Germany",
+   "route": "Linienschiff Schleswig-Holstein / Flensburg -> Kiel (Gunther Dabis to Kathe Dabis)",
+   "places": {
+    "from": "Schleswig-Holstein",
+    "to": "Kiel"
+   },
+   "language": "German",
+   "pages": 4,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [],
+    "source": "Published online by Ilia Slovesnyi (26 Oct 2026) and Klaus Schmeh (Cipherbrain).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 220,
+    "distinct": 23,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "Verified against Schmeh (2017, 2021, 2026) and Ilia Slovesnyi's telegrams.json (SHA-256 in sources.tsv).",
+    "image_quality": "good",
+    "notes": "Four 55-letter telegrams (220 letters total) with 4 documented transmission slips."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "transposition"
+  ],
+  "summary": "10-row triangular transposition (55 cells) controlled by a 10-digit permutation key: columns are read in digit order 0..9 and rows within each column in left-to-right key digit order.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 23,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "not applicable",
+  "word_division": "none",
+  "notes": "Each telegram uses a slightly modified 10-digit permutation key; TG1 uses trailing padding 'M X'."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "where": "Ilia Slovesnyi (with Claude Opus 5.5), 26 Oct 2026: https://github.com/slovesnij-wq/schleswig-holstein-telegrams and https://klausschmeh.net/schleswig-holstein-telegrams-another-crypto-mystery-solved/",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "transcription",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+  "tools": [
+   "replay.py independent triangular transposition replay",
+   "control.py 5,000-trial random permutation control"
+  ],
+  "models": [
+   "Gemini (Google), 24 Dec 2026: prior-art discovery of Ilia Slovesnyi's 26 Oct 2026 solution, independent replay verification, and 5,000-trial permutation control."
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "access",
+   "what": "Located Ilia Slovesnyi's 26 Oct 2026 public solution via Klaus Schmeh's Cipherbrain post and GitHub repository.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Independently replayed all four 55-letter telegrams (216/220 exact + 4 marked transmission slips, 0.0% unmarked diff).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "5,000-trial random permutation control passed: 0/5000 exceedances, z=12.22.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "Verified Ilia Slovesnyi's 26 Oct 2026 triangular transposition keys across all four 55-letter telegrams (216/220 exact, 4 marked transmission slips, 0.0% unmarked diff, 0/5000 control, z=12.22).",
+  "contribution": [
+   "catalogue correction"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "216/220 exact letters (98.18%), 4 marked transmission slips, 0 open holes, 0.0% unmarked.",
+  "codes_open": {
+   "open": 0,
+   "total": 23,
+   "tokens_open": 0
+  },
+  "verification": [
+   "key confirms",
+   "historical consistency",
+   "statistical test"
+  ],
+  "provenance": "mixed",
+  "first_break": false,
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "Catalogue entry 647 pointing to Schmeh 2017 and 2021 posts",
+    "date": "2026-12-24"
+   },
+   {
+    "who": "slovesnij",
+    "role": "prior solution",
+    "note": "Solved all four 55-letter Schleswig-Holstein telegrams (with Claude Opus 5.5)",
+    "date": "2026-10-26",
+    "source": "https://github.com/slovesnij-wq/schleswig-holstein-telegrams"
+   },
+   {
+    "who": "agp1p7",
+    "role": "verification",
+    "note": "Independent mechanical replay (0.0% unmarked diff) and 5,000-trial permutation control (with AI assistance (Gemini))",
+    "date": "2026-12-24"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "schleswigholstein_tg1_4",
+    "label": "Four 55-letter telegrams from Gunther Dabis to Kathe Dabis, Jan-Mar 1939",
+    "language": "de",
+    "state": "read",
+    "read_share": 1.0,
+    "reading_review": {"grade": "A", "by": "PR review of #3571 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "Four short German telegrams in clear sentences (Zur grossen Stunde Hals- und Beinbruch ...; Libste kleine Frau ...), as in Slovesnyi's repository; replay 216/220 letters, the 4 differences are transmission slips he also lists. Kaethe's own decryptions of Nos. 2-4 survive on the forms (Slovesnyi README)."},
+    "cipher_words": 45,
+    "holes": 0,
+    "summary": "Four personal family telegrams from Gunther Dabis aboard battleship Schleswig-Holstein to his wife Kathe in Kiel celebrating the birth of their child ('Murx').",
+    "transcription": [
+     "transcription.txt"
+    ],
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md"
+   }
+  ],
+  "key_file": [
+   "key.tsv"
+  ],
+  "validation": {
+   "date": "2026-12-24",
+   "verdict": "pass",
+   "notes": "Passed profile schema check (0 unknown fields), mechanical replay (216/220 exact + 4 marked slips, 0.0% unmarked, reproduces), reading coherence check, and 5,000-trial control.py (0/5000, z=12.22)."
+  }
+ }
+}
