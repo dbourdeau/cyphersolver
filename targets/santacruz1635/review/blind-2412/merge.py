@@ -88,7 +88,9 @@ def key(t):
     for a, z in (('/\\', '^'), ('\\/', 'v'), ('<', '<'), ('%', '%'), (':', ':')):
         if b.endswith(a):
             b, s = b[:-len(a)], z
-    if b.endswith('_') and b not in ('y_',):
+    if b == 'y_':
+        b = 'Yunder'  # C.53 D.1 fol. 90 has only uppercase underlined Aunder..Zunder
+    elif b.endswith('_'):
         b = b[:-1] + 'under'
     elif b.startswith('HK') and len(b) == 3:
         b = 'Z' + b[2]

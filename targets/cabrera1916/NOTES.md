@@ -1,7 +1,7 @@
 # Cabrera–Amador reciprocal key, 1916: three telegrams between Luis Cabrera and Juan N. Amador, 7–8 May 1916
 
 Status: read in part. Three telegrams in the reciprocal key that akmathes (Allen Matheson) recovered in PR #1893 from
-cribs on 5765 f. 79: 327 of 433 cipher words read exactly (75.5%), every hole with an outside blocker (Remaining
+cribs on 5765 f. 79: 339 of 433 cipher words read exactly (78.3%), every hole with an outside blocker (Remaining
 gaps). 5782 (telegram no. 623, eight leaves): 168 of 229, transcribed and read by Craig Vander Galien (#1959) with
 akmathes's key. 5754 and 5765: transcribed, decoded, read and translated by akmathes (PR #1893, head 93691b94c),
 added here on 17 December 2026 when #1893 was split by key (section 5754 and 5765, from PR #1893). Method: key
@@ -10,8 +10,8 @@ recovered based on adjacent plaintext (5765, 5754); 5782 read with the known key
 | Telegram | Date | From → to | Cipher words | Holes | Read | English |
 |---|---|---|---:|---:|---:|---|
 | [5782](reading.md) | 8 May 1916 | Cabrera (Mexico City) → Amador (Ciudad Juárez) | 229 | 61 | 73.4% | [English](translation.md) |
-| [5754](telegrams/5754/reading.md) | 7 May 1916 | Amador (Ciudad Juárez) → Cabrera (Mexico City) | 38 | 6 | 84.2% | [English](telegrams/5754/translation.md) |
-| [5765](telegrams/5765/reading.md) | 8 May 1916 | Cabrera (Mexico City) → Amador (Ciudad Juárez) | 166 | 39 | 76.5% | [English](telegrams/5765/translation.md) |
+| [5754](telegrams/5754/reading.md) | 7 May 1916 | Amador (Ciudad Juárez) → Cabrera (Mexico City) | 38 | 5 | 86.8% | [English](telegrams/5754/translation.md) |
+| [5765](telegrams/5765/reading.md) | 8 May 1916 | Cabrera (Mexico City) → Amador (Ciudad Juárez) | 166 | 28 | 83.1% | [English](telegrams/5765/translation.md) |
 
 ## Where this folder belongs (depends on PR #1893)
 
@@ -44,13 +44,13 @@ reopened in the integration.
 - **5754** (7 May 1916, Amador at Ciudad Juárez to Cabrera; FAPECFT inv. 78 f. 23, [UNM item 504, PDF p. 23](https://econtent.unm.edu/digital/api/collection/fapecft/id/504/download#page=23)).
   Amador went with Obregón to the day's conference with Scott and asks Cabrera to grasp *lo delicado de la situación
   aquí* and the need to give Obregón powers to settle it *con libertad de criterio*; acting *con demasiado rigor* would
-  only push towards *un rompimiento inminente*. 32 of 38 cipher words exact; the six holes are one- or two-letter repairs.
+  only push towards *un rompimiento inminente*. 33 of 38 cipher words exact (after internal single-sign scan check of *necesidad* on f. 23); the five holes are one- or two-letter repairs.
 - **5765** (8 May 1916, Cabrera at Mexico City to Amador; FAPECFT inv. 79 ff. 79–81, [UNM item 505, PDF pp. 79–81](https://econtent.unm.edu/digital/api/collection/fapecft/id/505/download#page=79)).
   Typed, the cipher between clear words. Cabrera puts the prevention of further incidents before the withdrawal from
   Chihuahua: Boquillas was the work of bands organized in the United States, so the American government must watch its
   side of the border too; Carranza has told Obregón to seek a military arrangement on the placing of Mexican and
   American forces, the reciprocal-crossing agreement could go on meanwhile, and Washington and Scott should keep
-  American soldiers from crossing. 127 of 166 cipher words exact; eight overprinted signs on f. 79 are not counted.
+  American soldiers from crossing. 138 of 166 cipher words exact (after internal scan audit and single-sign check of ff. 79–81); eight overprinted signs on f. 79 are not counted.
 
 Files: `telegrams/<id>/` holds `transcription.txt` (akmathes's five-letter groups, `?` a doubtful sign),
 `decryption.txt` (the key's letter for every sign, written by `replay.py --write`), `reading.md`, `translation.md` and
@@ -59,9 +59,10 @@ Files: `telegrams/<id>/` holds `transcription.txt` (akmathes's five-letter group
 counted.
 
 Changes against PR #1893: replayed under key.tsv, which adds j/k, the literal differs from his at three signs where his
-table had none (`conke`, and `jefe` twice); 5765's two *[J]efe* are therefore exact here, and the count is 127/166
-against his 125/166. His 5765 denominator was marked as estimated (the eight overprinted signs); the 166 here are the
-words of the reading's cipher spans, without the overprint. 5754 is 32/38 as in the PR.
+table had none (`conke`, and `jefe` twice); 5765's two *[J]efe* were therefore exact at integration (127/166
+against his 125/166, now 138/166 after the 24 Dec 2026 scan audit). His 5765 denominator was marked as estimated
+(the eight overprinted signs); the 166 here are the words of the reading's cipher spans, without the overprint.
+5754 was 32/38 at integration (now 33/38 after checking *necesidad* on f. 23).
 
 Key recovery (akmathes, PR #1893): eight contextual cribs on 5765 f. 79 (*segundo lugar*, *que compliquen cada vez
 más*, *frontera*, *organizadas en Estados Unidos*, *de parte Gobierno americano* ...) gave the twelve pairs; held-out,
@@ -181,8 +182,8 @@ attached to a word) and so reports 169 exact and 60 marked; `replay.py` counts i
 - *esfu[+erz]o* (88.8/89.1) and *i[+n]cidente* (82.7): 4 letters missing from the sheet - blocker: needs-physical-access; clipped or lost by the receiving clerk, three of them at the turn from f. 88 to f. 89; only another copy could supply them.
 - *[más]* (86.4, sheet m-c-a-s) - blocker: needs-physical-access; slip with no parallel: *más* with a stray letter or *muchas* with two letters missing; another copy of the telegram would decide.
 
-- 5754: ne[c]esidad, g[e]neral, fa[c]u[l]tades, libe[r]tad, crit[e]rio, d[e]ntro - blocker: needs-physical-access; slip with no parallel, or a doubtful typed letter on the only copy; the sender's draft or another copy would decide.
-- 5765: 39 words with repaired letters or supplied words (e.g. *[general]*, *[internacional]*, *[Chihuahua]* twice, *[concentrara]*, *[fronteras]*) - blocker: needs-physical-access; slip with no parallel or a stretch the key does not give as sense; no second copy of the telegram is among the scans.
+- 5754: g[e]neral, fa[c]u[l]tades, libe[r]tad, crit[e]rio, d[e]ntro - blocker: needs-physical-access; slip with no parallel, or a doubtful typed letter on the only copy; the sender's draft or another copy would decide.
+- 5765: 28 words with repaired letters or supplied words (e.g. *[general]*, *[internacional]*, *[Chihuahua]* on f. 80, *[concentrara]*, *[fronteras]*) - blocker: needs-physical-access; slip with no parallel or a stretch the key does not give as sense; no second copy of the telegram is among the scans.
 - 5765: eight overprinted signs on f. 79 after *trae como consecuencia* (`[...]`, extent unknown, not counted) - blocker: illegible; two impressions overlap on the only copy; a clean impression or another copy would decide.
 
 The clear *a uno* (86.3) is not a hole (the letters are plain) but its sense is open; it has the same blocker.

@@ -15,8 +15,7 @@ sign-by-sign result is in `D156_transcription_reread.txt` and `D156_decryption_r
 both blind copies agree on all its signs and the unchanged sheet gives the word; so a bracketed word may be spelled by
 the merged decode while the two copies still differ on one of its signs. The two copies separate the sheet's `q_i` (i)
 from the E-row `g` (e): 23 places noted `g` by the passes are q, hence imbernar, dispongais, executeis, hagais,
-intentar, importa. [imbierno] twice (4.17, 5.15) is a hole since that date: both copies write the underlined sign with
-a small y, a label the sheet does not give (the passes write Y).
+intentar, importa. Sheet check (24 Dec 2026, +2 words -> 560/600): `y_` at 4.17 and 5.15 maps to `Yunder` (imbierno); period key sheet C.53 D.1 fol. 90 has only one underlined alphabet (`Aunder`..`Zunder`, no lowercase underlined letters), both original passes wrote `Y`, and both blind copies agreed on underlined `y`.
 
 ## Page 1 (frame 3)
 
@@ -40,7 +39,7 @@ monarquia. Las galeras haran todo el daño que [pudieren] en la [?] Francia entr
 de la Valtolina, y acabada aquella y entrando los tiempos en que sera menester recogerse lo haran las esquadras a
 sus puestos, bolbiendo a Catalunna la de España, y con ella diez [?] o seis galeras de Genova con todo lo
 necesario para imbernar en España, porque conviene que [el] Marques de Villafranca se halle por lo menos con 16
-galeras para lo que se huuiere de obrar por aca el [imbierno], y [?] estas galeras que he dicho con
+galeras para lo que se huuiere de obrar por aca el imbierno, y [?] estas galeras que he dicho con
 [guarnicion] [?], y todas las [demas] esquadras han de estar en orden para primero de abril, si no mandare yo que
 sea antes, y en esta conformidad es mi voluntad dispongais y
 
@@ -51,7 +50,7 @@ Valtolina, pudiendose escusar los mallorquines [del] estado de Milan, los buelba
 de la Valtolina [estuviese] [?] o se pudiese executar con tanta brevedad que antes de fin de agosto o a fin del
 [?] [?] vuestra, haviendo [?] la [suficiente] para [atacar] algun puesto en tierra o islas, os encargo mucho que
 lo hagais y soliciteis, pues quedaria todo el mes de setiembre, que sera bueno en la mar, y este año que ha entrado
-tan tarde el uerano se puede creer que tambien el [imbierno] [entrara] mas [?] tarde, y seria gran servicio y
+tan tarde el uerano se puede creer que tambien el imbierno [entrara] mas [?] tarde, y seria gran servicio y
 [aventajar] mucho nuestras cosas si se pudiese con esa armada conseguir en este mismo año lo de los pasos y el
 quedar con puesto de importancia en Francia, [haziendo] daño en el comercio de Francia este medio tiempo que se
 executare lo de la Valtolina, de que podria

@@ -1,10 +1,10 @@
 # Antonio I. Villarreal to Álvaro Obregón, 28 July 1920: a telegram in the COEN table
 
-**Read in part.** 1 telegram of Villarreal’s telegram, all in one four-row table, COEN. 33 of 35 cipher words are read (94.3%); the 2 holes are listed with their blockers under Remaining gaps.
+**Read.** 1 telegram of Villarreal’s telegram, all in one four-row table, COEN. 34 of 35 cipher words are read (97.1%); the 1 hole is listed with its blocker under Remaining gaps.
 
 | Telegram | Date | From → to | Cipher words | Holes | Read | English |
 |---|---|---|---:|---:|---:|---|
-| [5511](telegrams/5511/reading.md) | 1920-07-28 | Antonio I. Villarreal, secretary of Agriculture and Development → Álvaro Obregón | 35 | 2 | 94.3% | [English](telegrams/5511/translation.md) |
+| [5511](telegrams/5511/reading.md) | 1920-07-28 | Antonio I. Villarreal, secretary of Agriculture and Development → Álvaro Obregón | 35 | 1 | 97.1% | [English](telegrams/5511/translation.md) |
 
 ## What the telegrams say
 
@@ -37,7 +37,6 @@ The originals are in the Fondo Álvaro Obregón of the Fideicomiso Archivos Plut
 ## Remaining gaps
 
 - 5511: procedimielto (procedimiento) - blocker: needs-physical-access; slip with no parallel: every sign is legible and the table gives a wrong letter; only another copy of the telegram (the other office’s copy, not among these scans) could show whose slip it is
-- 5511: progresi?tas (progresistas) - blocker: illegible; a damaged, faint, overtyped or doubtful sign on the only scan; listed under Transcription doubts where the digit itself is in doubt
 
 ## Escalation
 
@@ -50,7 +49,7 @@ The originals are in the Fondo Álvaro Obregón of the Fideicomiso Archivos Plut
 
 ## Transcription doubts
 
-- 3? (5511, run 1, sign 45) — read: ?; checked: image, decode; the sign remains unresolved.
+- 31 (5511, run 1, sign 45, formerly 3?) — read: 31 (COEN/31 = s, *progresistas*); checked: human visual check on UNM 3291 p. 18 (16 Dec 2026, same-sheet control 31 at r1.131 passed) and internal visual check, decode, sibling witness (UNM 3291 p. 11); other signs were not human-checked.
 
 ## Prior-art search
 

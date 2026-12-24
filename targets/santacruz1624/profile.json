@@ -335,10 +335,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.887,
+  "fraction_read": 0.894,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "Cipher words, sure words only: D.114 64 of 66 and D.116 3 of 4 (short-text floor) from each letter's words.tsv, recounted 9 Dec 2026 (round 31); D.94 second paragraph 59 of 72 from reading_D94.md, recounted 9 Dec 2026 (round 32); together 126 of 142. D.28 and D.86 are deciphered at the time and not counted.",
+  "fraction_read_source": "Cipher words, sure words only: D.114 64 of 66 and D.116 4 of 4 (after blind visual confirmation of 19.01:7 D = a in materia) from each letter's words.tsv; D.94 second paragraph 59 of 72 from reading_D94.md; together 127 of 142 (0.894). D.28 and D.86 are deciphered at the time and not counted.",
   "first_break": true,
   "verification": [
    "contemporary decipherment",
@@ -375,11 +375,6 @@
     "item": "D.114 ninguna: the final na unvalued",
     "blocker": "open-codes",
     "detail": "the sign occurs in neither pair"
-   },
-   {
-    "item": "D.116 materia: the final loop unvalued",
-    "blocker": "open-codes",
-    "detail": "the loop occurs in neither pair"
    },
    {
     "item": "D.94 piezas, tiene (9 e/i), embío, recibir (barred p u/b)",
@@ -434,11 +429,11 @@
     "translation": "vandergalien/5453/translation_en.md",
     "language": "es",
     "state": "read",
-    "read_share": 0.75,
-    "floor_used": true,
+    "read_share": 1.0,
+    "floor_used": false,
     "cipher_words": 4,
-    "holes": 1,
-    "summary": "The secretary of state Juan de Ciriza tells Santa Cruz that this courier carries the answer to his letters on the secret [?matter], the only enciphered words, and that the place to beach the Real and the Patrona galleys will be answered soon. Read under the short-text floor: one hole in four cipher words.",
+    "holes": 0,
+    "summary": "The secretary of state Juan de Ciriza tells Santa Cruz that this courier carries the answer to his letters on the secret matter, the only enciphered words, and that the place to beach the Real and the Patrona galleys will be answered soon.",
     "reading_review": {
      "grade": "A",
      "by": "Claude (AI agent), maintainer review round 31",

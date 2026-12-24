@@ -1,10 +1,10 @@
 # Enrique Estrada to Álvaro Obregón, 11 May 1916: a telegram in the RDTU table
 
-**Read in part.** 1 telegram from Estrada to Obregón, all in one four-row table, RDTU. 14 of 26 cipher words are exact under the table (53.8%); the 12 holes are listed with their blockers under Remaining gaps.
+**Read in part.** 1 telegram from Estrada to Obregón, all in one four-row table, RDTU. 17 of 26 cipher words are exact under the table (65.4%); the 9 holes are listed with their blockers under Remaining gaps.
 
 | Telegram | Date | From → to | Cipher words | Holes | Read | English |
 |---|---|---|---:|---:|---:|---|
-| [5784](telegrams/5784/reading.md) | 1916-05-11 | Enrique Estrada → Álvaro Obregón | 26 | 12 | 53.8% | [English](telegrams/5784/translation.md) |
+| [5784](telegrams/5784/reading.md) | 1916-05-11 | Enrique Estrada → Álvaro Obregón | 26 | 9 | 65.4% | [English](telegrams/5784/translation.md) |
 
 ## What the telegrams say
 
@@ -12,7 +12,7 @@
 
 ## Re-read of 15 December 2026
 
-The write-up session (Claude) re-read every digit from the native page image (1275 × 976 px, PDF page 42 of item 508, SHA-256 as frozen). It had seen the first transcription and knew the expected sense, so the re-read is not blind. The first pass had 145 signs; the first of them, 13, is the letters AS of the clear word COMPUESTAS. The new transcription has 144 signs, four of them with a doubtful digit. The frozen transcription and the controls under `telegrams/5784/frozen/` and `control.json` are unchanged and refer to the first pass, on which the key was fitted.
+The write-up session (Claude) re-read every digit from the native page image (1275 × 976 px, PDF page 42 of item 508, SHA-256 as frozen). It had seen the first transcription and knew the expected sense, so the re-read is not blind. The first pass had 145 signs; the first of them, 13, is the letters AS of the clear word COMPUESTAS. The new transcription has 144 signs, three of them with a doubtful digit (after resolving `4?` to `45` on 24 Dec 2026). The frozen transcription and the controls under `telegrams/5784/frozen/` and `control.json` are unchanged and refer to the first pass, on which the key was fitted.
 
 ## The key
 
@@ -36,8 +36,8 @@ The originals are in the Fondo Álvaro Obregón of the Fideicomiso Archivos Plut
 
 ## Remaining gaps
 
-- 5784: z (y), ochn (ocho), trdinta (treinta), ontce (once), quinientns (quinientos), cjento (ciento), cuarensai (cuarenta y) - blocker: needs-physical-access; the digit as read gives a wrong letter; only another copy (the sent form or the copy to Calles) could show whose slip it is
-- 5784: bat?llones (batallones), regimientos?os (regimientos), re?ista (revista), b? (de) - blocker: illegible; one digit too faint to read, or signs repeated, on the only copy
+- 5784: z (y), ochn (ocho), trdinta (treinta), ontce (once), quinientns (quinientos), cuarensa (cuarenta) - blocker: needs-physical-access; the digit as read gives a wrong letter; only another copy (the sent form or the copy to Calles) could show whose slip it is
+- 5784: bat?llones (batallones), regimientos?os (regimientos), b? (de) - blocker: illegible; one digit too faint to read, or signs repeated, on the only copy
 
 ## Escalation
 
@@ -52,7 +52,9 @@ The originals are in the Fondo Álvaro Obregón of the Fideicomiso Archivos Plut
 
 - ?5 (sign 15, in *batallones*) - read: ?; checked: image, decode; 55 or 85, and 85 would give the a the word needs
 - ?3 (in *regimientos*, second repeated group) - read: ?; checked: image, decode; 53 or 63, inside a repeated *-os* group
-- 4? (in *revista*) - read: ?; checked: image, decode; 45 or 46, and 45 would give v
+- 45 (in *revista*, formerly 4?) - read: 45 (RDTU/45 = v); checked: internal green-channel image check (24 Dec 2026, 4/4 controls matched), decode
+- 08 (for *y* after *cuarensa*, formerly 68) - read: 08 (RDTU/08 = y); checked: internal green-channel image check (24 Dec 2026), decode
+- 18 (in *ciento*, formerly 19) - read: 18 (RDTU/18 = i); checked: internal green-channel image check (24 Dec 2026), decode
 - 9? (first sign of the last typed line, in *de*) - read: ?; checked: image, decode; smudged
 - 09 (for *y*) - read: 09; checked: image, decode, transcription; 09 or 08 (the first pass read 08, which would give the *y* the sense needs); read as 09, which gives *z*
 - 21 (in *batallones*) - read: 21; checked: image, decode, transcription; first digit faint (2 or 3), the first pass left it unread
