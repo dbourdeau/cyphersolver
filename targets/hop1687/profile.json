@@ -38,6 +38,42 @@
     "image_quality": "good",
     "notes": "Numbers: one agent, from both copies, knowing the clear text; the copies differ in one number. A second agent copied the register copy blind: 410 of 410 the same. Clear text: a second agent who saw only that page. No person has checked them."
    }
+  },
+  {
+   "id": "1687-09-10",
+   "read": "read",
+   "shelfmark": "Nationaal Archief, The Hague, 3.01.18 (Gaspar Fagel), inv. 272, scan 39 (letter: scans 37-42)",
+   "date": "31 August / 10 September 1687",
+   "year": 1687,
+   "country": "Netherlands",
+   "route": "Jacob Hop, envoy extraordinary, Berlin -> Gaspar Fagel, Grand Pensionary, The Hague",
+   "places": {
+    "from": "Berlin",
+    "to": "The Hague"
+   },
+   "language": "Dutch",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None found in inv. 272 (240 scans) or inv. 273 (123 scans), looked through by eye, most at small size. Hop's own papers and his letters to the States General not searched.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 119,
+    "distinct": 62,
+    "unit": "code groups",
+    "measured": true,
+    "file": "1687-09-10_fagel/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief image, 5000 pixels; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude Opus agents, the second blind: 119 of 119 the same. No person has checked them."
+   }
   }
  ],
  "system": {
@@ -66,7 +102,7 @@
   },
   "key_order": "partly alphabetical",
   "word_division": "kept",
-  "notes": "Indicators 1, 2 and 9 do not occur. The alphabet is taken in columns: aeinrw dhmquz cglpty bfkosx."
+  "notes": "Indicators 1 and 2 do not occur; 9 only in the letter of 10 September 1687. The alphabet is taken in columns: aeinrw dhmquz cglpty bfkosx."
  },
  "conditions": {
   "prior_solution": {
@@ -118,6 +154,12 @@
    "kind": "literature search",
    "what": "Den Tex 1861 gives the background, not this resolution. This repository: nothing. DECODE: no record found under the shelfmarks. Cryptiana, HCPortal and printed resolutions not searched for it.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Unchanged key on Hop's letter to Fagel of 10 September 1687, rule hashed locally before any decoding: -2.471 per letter (103 letters) against -3.250 for the best of 1,000 shuffled alphabets and -3.046 for the best of 1,000 shuffled indicators. Then indicator 9 set from the three free settings (five letters).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -161,13 +203,19 @@
     "role": "transcription",
     "date": "2026-12-23",
     "note": "Brice Dudout, with Claude Opus agents: transcription, and key taken from the clear text."
+   },
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-23",
+    "note": "NL-HaNA 3.01.18 inv. 272, scan 39. The inventory line was a raw hit of the project's harvest of 11 November 2026 (na_hits.jsonl, line 4074), never made a lead."
    }
   ],
   "gaps": [
    {
-    "item": "Indicators 1, 2 and 9",
+    "item": "Indicators 1 and 2",
     "blocker": "no-key-material",
-    "detail": "Not used here. Three settings are left over; which belongs to which is not known."
+    "detail": "Not used in either text. Two settings are left over; which belongs to which is not known. 9 is set from five letters only."
    }
   ],
   "texts": [
@@ -192,9 +240,23 @@
     "holes": 1,
     "note": "The clear text was known at the time. decryption.txt is the unedited output of the key.",
     "summary": "Hop is told to steer matters at the Berlin court, secretly, so that the treaty on the Danish disputes is negotiated at Hamburg under the Elector's mediation."
+   },
+   {
+    "doc": "1687-09-10",
+    "transcription": "1687-09-10_fagel/transcription.txt",
+    "decryption": "1687-09-10_fagel/decryption.txt",
+    "reading": "1687-09-10_fagel/reading.md",
+    "translation": "1687-09-10_fagel/reading.md",
+    "language": "nl",
+    "state": "read",
+    "read_share": 0.952,
+    "cipher_words": 21,
+    "holes": 1,
+    "note": "20 of 21 cipher words sure, inuerende probable. Second reader blind to the page: same word division. No person has checked it.",
+    "summary": "The Elector of Brandenburg calls the dukes of Brunswick-Lüneburg princes without religion and the House of Saxony lukewarm, and feels all the more bound to stand by the States."
    }
   ],
   "key_file": "key.tsv",
-  "notes": "No solution and no reading is claimed."
+  "notes": "No solution is claimed for the resolution of 28 November 1687, known in clear. The passage of the letter of 10 September 1687 is read here with its key; no clear text of it was found, which does not prove that none exists."
  }
 }
