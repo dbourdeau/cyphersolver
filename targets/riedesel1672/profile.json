@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "riedesel1672",
- "title": "Number cipher in the file on Riedesel's mission to Sweden, 1672-73 (HStAD D 4 Nr. 309/5): a sheet and passages in three letters, read in part with the key of the same file",
+ "title": "Number cipher in the file on Riedesel's mission to Sweden, 1672-73 (HStAD D 4 Nr. 309/5): a sheet and passages in letters and postscripts, read in part with the key of the same file",
  "documents": [
   {
    "id": "f5",
@@ -18,7 +18,7 @@
     "location": [
      "none"
     ],
-    "source": "No clear text found on the sheet or in views 000-011, 071-073, 081-086 and 107-109; the other views were not read here.",
+    "source": "No clear text found in the file: all 233 views were gone through at reduced size, and a short note may have escaped.",
     "partial": false
    },
    "length": {
@@ -82,7 +82,7 @@
     "location": [
      "none"
     ],
-    "source": "No clear text found in views 000-011, 071-073, 081-086 and 107-109; the other views were not read here.",
+    "source": "No clear text found in the file: all 233 views were gone through at reduced size, and a short note may have escaped.",
     "partial": false
    },
    "length": {
@@ -114,7 +114,7 @@
     "location": [
      "none"
     ],
-    "source": "No clear text found in views 000-011, 071-073, 081-086 and 107-109; the other views were not read here.",
+    "source": "No clear text found in the file: all 233 views were gone through at reduced size, and a short note may have escaped.",
     "partial": false
    },
    "length": {
@@ -130,6 +130,102 @@
     "image_quality": "fair",
     "notes": "Same images as the other texts. The two copies agree on every first choice."
    }
+  },
+  {
+   "id": "f73",
+   "read": "read in part",
+   "shelfmark": "Hessisches Staatsarchiv Darmstadt, D 4 Nr. 309/5, ff. 72-73 (views 060-061), number passage on f. 73",
+   "date": "30 December 1672",
+   "year": 1672,
+   "country": "Holy Roman Empire",
+   "route": "Johann Riedesel zu Eisenbach, Hamburg -> the Landgrave of Hesse-Darmstadt",
+   "language": "German",
+   "pages": 3,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear text found in the file: all 233 views were gone through at reduced size, and a short note may have escaped.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 16,
+    "distinct": 14,
+    "unit": "symbols",
+    "measured": true,
+    "file": "f73_f150_ciphertext.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Claude (Opus 5.6) for Brice Dudout, 24 Dec 2026; a second agent copied the passages blind (second_copy/copyN4.txt)",
+    "image_quality": "fair",
+    "notes": "Same images as the other texts. The two copies agree on every first choice; 65/63 is doubtful in both."
+   }
+  },
+  {
+   "id": "f73ps",
+   "read": "read in part",
+   "shelfmark": "Hessisches Staatsarchiv Darmstadt, D 4 Nr. 309/5, postscript of the letter of f. 73 (view 062, left page)",
+   "date": "undated; written with the letter of 30 December 1672",
+   "year": 1672,
+   "country": "Holy Roman Empire",
+   "route": "Johann Riedesel zu Eisenbach, Hamburg -> the Landgrave of Hesse-Darmstadt",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear text found in the file: all 233 views were gone through at reduced size, and a short note may have escaped.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 8,
+    "distinct": 8,
+    "unit": "symbols",
+    "measured": true,
+    "file": "f73_f150_ciphertext.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Claude (Opus 5.6) for Brice Dudout, 24 Dec 2026; a second agent copied the passages blind (second_copy/copyN4.txt)",
+    "image_quality": "fair",
+    "notes": "Same images as the other texts. The two copies agree on every group."
+   }
+  },
+  {
+   "id": "f150",
+   "read": "read in part",
+   "shelfmark": "Hessisches Staatsarchiv Darmstadt, D 4 Nr. 309/5, f. 150 (view 134), end of a letter",
+   "date": "16 March 1673 (\"April\" added above in pencil)",
+   "year": 1673,
+   "country": "Sweden",
+   "route": "Johann Riedesel zu Eisenbach, Stockholm -> the Landgrave of Hesse-Darmstadt",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "f. 149 of the same file, a contemporary slip that deciphers the passage and passes over the Roman numerals.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 128,
+    "distinct": 67,
+    "unit": "symbols",
+    "measured": true,
+    "file": "f73_f150_ciphertext.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Claude (Opus 5.6) for Brice Dudout, 24 Dec 2026; a second agent copied the passages blind (second_copy/copyN4.txt)",
+    "image_quality": "fair",
+    "notes": "Same images as the other texts. The two copies agree on every first choice. The small looped x above the first number is a reference mark to f. 149 and is not counted."
+   }
   }
  ],
  "system": {
@@ -143,7 +239,7 @@
    "width": "1-3",
    "separation": "dots"
   },
-  "distinct_symbols": 108,
+  "distinct_symbols": 119,
   "diacritics": {
    "used": false
   },
@@ -160,7 +256,7 @@
     "places",
     "titles"
    ],
-   "unread_groups": 3
+   "unread_groups": 4
   },
   "nulls": {
    "present": true,
@@ -169,12 +265,12 @@
   "key_order": "partly alphabetical",
   "word_division": "separator symbol",
   "doubled_letters": "ff and ss have their own numbers; tt and rr are written with two numbers",
-  "notes": "Numbers above 90 as word dividers are inferred: 13 on f. 5r, 10 in the dispatch and 5 in the postscript, all at a word end; the key does not list them. Three Roman numerals in the dispatch are not in the key."
+  "notes": "Numbers above 90 as word dividers are inferred: 13 on f. 5r, 10 in the dispatch, 5 in the postscript facing f. 123 and 7 on f. 150, all at a word end; the key does not list them. Four Roman numerals (VIIII, XXI, XXIII, XXX) are not in the key."
  },
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "Dispatch: f. 8r of the same file is its contemporary decipherment. f. 5r: no reading found in the views seen, the repository, DECODE or by web search, but f. 3 is an inverse table of the key in a later hand, so someone probably decoded it before. The key is f. 4r. For f. 84v and the postscript no clear text was found in the views seen.",
+   "where": "Dispatch: f. 8r of the same file is its contemporary decipherment. f. 150: f. 149 is its contemporary decipherment. The others: no reading found in the file, the repository, DECODE or by web search, but f. 3 is an inverse table of the key in a later hand, so someone probably decoded f. 5r before. The key is f. 4r.",
    "found": "during attempt",
    "used": true
   },
@@ -185,12 +281,15 @@
   "attack": "key from archive",
   "human_role": "Brice Dudout directs the search in the Hessian archives and set the rules; Claude agents found the file, copied, decoded and read.",
   "tools": [
-   "decode.py"
+   "decode.py",
+   "decode2.py",
+   "decode3.py",
+   "decode4.py"
   ],
   "models": [
    "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout"
   ],
-  "sessions": 3,
+  "sessions": 4,
   "first_date": "2026-12-24",
   "last_date": "2026-12-24"
  },
@@ -281,20 +380,51 @@
    "kind": "reading",
    "what": "f. 84v: 2 of 2 spelled words sure. Postscript: 9 of 10 sure, 1 probable; 11 of 12 with the names.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "Passages of f. 73, its postscript and f. 150 copied twice, the second time blind; both copies hashed before decoding.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Fourth rule hashed, key unchanged, each text alone against 5000 shuffled keys: f. 150 (108 letter groups) -2.396, best shuffled -4.009, none as good. f. 73 (15) and its postscript (8) do not pass: 8 and 11 shuffled keys are as good or better.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "f. 149, a contemporary slip found after the decoding, has 19 of the 20 spelled words of f. 150.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "what": "f. 73: 2 of 3 spelled words sure. Its postscript: 1 of 1. f. 150: 17 of 20, 3 probable; three Roman numerals open.",
+   "result": "partial"
   }
  ],
  "outcome": {
   "class": "read in part",
   "method": "read with known key",
-  "method_basis": "Key on f. 4r of the same file; for the dispatch also its contemporary decipherment on f. 8r.",
+  "method_basis": "Key on f. 4r of the same file; for the dispatch and f. 150 also their contemporary decipherments on f. 8r and f. 149.",
   "key": "recovered",
   "contribution": [
    "transcription"
   ],
-  "fraction_read": 0.878,
+  "fraction_read": 0.829,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading.md, reading_f96.md, reading_f85_f123.md: 43 sure of 49 (16 spelled words on f. 5r, 18 in the dispatch and its 3 open Roman numerals, 2 on f. 84v, 10 in the postscript); with the names 50 of 56",
+  "fraction_read_source": "reading.md, reading_f96.md, reading_f85_f123.md, reading_f73_f150.md: 63 sure of 76 (16 spelled words on f. 5r, 18 in the dispatch, 2 on f. 84v, 10 in the postscript facing f. 123, 3 on f. 73, 1 in its postscript, 20 on f. 150, and 6 places with open Roman numerals); with the names 75 of 88",
   "verification": [
    "key confirms",
    "matched control",
@@ -322,14 +452,14 @@
     "detail": "31 (a) is clear; 32 (z) would give zeigen; faint later note below the number"
    },
    {
-    "item": "other cipher passages in the file",
+    "item": "short number groups that may have escaped",
     "blocker": "not-attempted",
-    "detail": "views 012-070, 074-080, 087-106 and 110-232 of 233 were not read here"
+    "detail": "all 233 views were gone through at reduced size, not at full resolution"
    },
    {
-    "item": "the Roman numerals XXX, XXI, XXIII on f. 96v",
+    "item": "the Roman numerals XXX, XXI, XXIII on f. 96v and VIIII, XXI, XXIII on f. 150",
     "blocker": "no-key-material",
-    "detail": "clear on the leaf, not in the key, passed over by the note on f. 8r"
+    "detail": "clear on the leaves, not in the key, passed over by f. 8r and f. 149; no list of them in the file"
    }
   ],
   "texts": [
@@ -401,12 +531,64 @@
     "summary": "Hearsay that the King of Sweden refused the French subsidy money, although money is very short in Stockholm.",
     "state": "read in part",
     "read_share": 0.9
+   },
+   {
+    "doc": "f73",
+    "label": "Riedesel's letter from Hamburg, 30 December 1672 (HStAD D 4 Nr. 309/5, f. 73), number passage",
+    "transcription": [
+     "f73_f150_ciphertext.txt",
+     "second_copy/copyN4.txt"
+    ],
+    "decryption": [
+     "decryption_f73.txt"
+    ],
+    "language": "de",
+    "reading": "decryption_f73.txt",
+    "translation": "reading_f73_f150.md",
+    "summary": "Hearsay that the prince of Gotha offered the King of Sweden a regiment against payment and then changed his mind.",
+    "state": "read in part",
+    "read_share": 0.667
+   },
+   {
+    "doc": "f73ps",
+    "label": "Postscript to the letter of 30 December 1672 (HStAD D 4 Nr. 309/5, view 062), one word in numbers",
+    "transcription": [
+     "f73_f150_ciphertext.txt",
+     "second_copy/copyN4.txt"
+    ],
+    "decryption": [
+     "decryption_f73ps.txt"
+    ],
+    "language": "de",
+    "reading": "decryption_f73ps.txt",
+    "translation": "reading_f73_f150.md",
+    "summary": "The commander is surely on the spot; Riedesel reminds the Landgrave of a letter to be sent after him.",
+    "state": "read in part",
+    "read_share": 1.0
+   },
+   {
+    "doc": "f150",
+    "label": "Riedesel's letter from Stockholm, 16 March 1673 (HStAD D 4 Nr. 309/5, f. 150), number passages",
+    "transcription": [
+     "f73_f150_ciphertext.txt",
+     "second_copy/copyN4.txt"
+    ],
+    "decryption": [
+     "decryption_f150.txt"
+    ],
+    "contemporary": "f149_note.txt",
+    "language": "de",
+    "reading": "decryption_f150.txt",
+    "translation": "reading_f73_f150.md",
+    "summary": "High officers have left the King of Sweden for the King of Denmark; harsh letters passed between Sulzbach and the Swedish chancellor, and the king steps in.",
+    "state": "read in part",
+    "read_share": 0.739
    }
   ],
   "key_file": [
    "key_f4.tsv",
    "nomenclator_f4.tsv"
   ],
-  "notes": "The rules and copies were hashed locally before decoding; the hashes were not published beforehand. The dispatch is already known in clear (f. 8r)."
+  "notes": "The rules and copies were hashed locally before decoding; the hashes were not published beforehand. The dispatch (f. 8r) and f. 150 (f. 149) are already known in clear. f. 73 and its postscript are too short to pass the shuffled-key test."
  }
 }

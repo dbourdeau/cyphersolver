@@ -1,6 +1,6 @@
 # Letter of January 1673 (f. 84v) and postscript facing f. 123
 
-**Both are read in part, with the unchanged key of f. 4r. No clear text of them was found in the views looked at.** They are short; no person has checked them.
+**Both are read in part, with the unchanged key of f. 4r. No clear text of them was found in the file.** They are short; no person has checked them.
 
 | passage | spelled words sure | with the names |
 |---|---|---|

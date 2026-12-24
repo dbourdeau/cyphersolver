@@ -4,6 +4,8 @@ Status: **read in part with the key of the same file.**
 - f. 5r, a loose sheet: 14 of 16 spelled words sure (87.5 %), 2 probable; 16 of 18 sure with the two names. No clear text found, but probably decoded before by a later reader (f. 3, below).
 - ff. 96r-97v, Riedesel's dispatch "N. 4" from Stockholm, February 1673: **already known in clear** (f. 8r is its contemporary decipherment). 18 of 18 spelled words sure; three Roman numerals open, so 18 of 21, and 21 of 24 with the three names.
 - f. 84v, a letter of 25 January 1673: 2 of 2 spelled words sure; and the postscript facing f. 123: 9 of 10 sure, 1 probable, 11 of 12 with the names. No clear text found. Same key.
+- f. 150, end of a letter of 16 March 1673: **already known in clear** (f. 149 is its contemporary decipherment). 17 of 20 spelled words sure, 3 probable; 17 of 23 with three open Roman numerals, 21 of 27 with the names too.
+- f. 73, a letter from Hamburg of 30 December 1672: 2 of 3 sure, 1 probable; its postscript: 1 of 1. No clear text found. **These two do not pass the shuffled-key test** (15 and 8 letters).
 
 ## Source
 Hessisches Staatsarchiv Darmstadt, D 4 Nr. 309/5. The 19th-century-looking cover reads: "Acten, die Abschickung des Obristlieutenants Johann Riedesel zu Eisenbach aus Schweden und die Herreise der Prinzessin Magdalena Sybille, Landgräfin zu Hessen betr. 1672/1673".
@@ -16,11 +18,15 @@ Hessisches Staatsarchiv Darmstadt, D 4 Nr. 309/5. The 19th-century-looking cover
 | 003 | f. 5r | the cipher sheet, two paragraphs, no clear text |
 | 004 | f. 9, f. 7 | a slip of hasty notes in clear that names Holland, Riedesel and "no more subsidies" (not a decipherment of f. 5r, f. 84v or the postscript as far as we can read it; `RULE.md` calls it f. 6 by mistake); a cover: Riedesel's letter from Sweden, received 1 March 1673 |
 | 005 | f. 8r | the contemporary decipherment of the dispatch of ff. 96-97; its first numeric word, "geistliche", is glossed letter by letter |
+| 061 | f. 73 | end of a letter, Hamburg, 30 December ("Xbris") 1672, with one number passage and two signs for the King of Sweden |
+| 062 | left page | its postscript, with one word in numbers |
 | 072 | f. 84v, f. 85 | end of a letter, Stockholm, 25 January 1673, with one line of numbers |
 | 083-085 | ff. 96r-97v | the dispatch "N. 4", number passages in clear text |
 | 108 | facing f. 123 | an undated postscript with two number passages; it follows a letter of March 1673 (view 107) and faces letter "N. 6" |
+| 133 | f. 149 | slip with the contemporary decipherment of f. 150 |
+| 134 | f. 150 | end of a letter, Stockholm, 16 March 1673 ("April" above in pencil), with a large block of numbers |
 
-Views 000-011, 071-073, 081-086 and 107-109 were looked at (small size, except those above, 006-007 and the right page of 107). The other views were not read here: another agent of ours is going through them, and found the three letters.
+Views 000-011, 060-063, 071-073, 081-086, 107-109 and 133-136 were looked at for this folder (small size, except those above, 006-007 and the right page of 107). Another agent of ours went through all 233 views at reduced size. It found the letters, no other number passage, no clear text of f. 5r, no other slip like f. 149 and no list of the Roman numerals. A short group inside a clear text may have escaped it.
 
 ## What was done, in order (24 Dec 2026)
 1. f. 5r copied and hashed (`f5_ciphertext.txt`).
@@ -34,16 +40,19 @@ Views 000-011, 071-073, 081-086 and 107-109 were looked at (small size, except t
 
 8. f. 84v and postscript (third step, same day): two copies, the second blind, then `RULE3.md`, hashed (`hashes3.txt`) before `decode3.py` was run once. Key unchanged, each letter tested alone: true key above all 5000 shuffled keys (`reading_f85_f123.md`). Three words had been recognised by eye while copying.
 
+9. f. 73, its postscript and f. 150 (fourth step, same day): two copies, the second blind, then `RULE4.md`, hashed (`hashes4.txt`) before `decode4.py` was run once. Key unchanged. f. 150 (108 letter groups): -2.396, best of 5000 shuffled keys -4.009. f. 73 (15): -3.042, 8 shuffled keys as good or better. Postscript (8): -2.309, 11 as good or better. f. 149 was found after the run (`f149_note.txt`, one reader) and has 19 of the 20 words of f. 150.
+
 The clear text around the numbers of the dispatch is in `second_copy/copyT.txt` (one reader; the sentences quoted in `reading_f96.md` were compared with the image by the first reader).
 
-To rerun: `python3 decode.py <text file>`, `python3 decode2.py <text file>`, `python3 decode3.py <text file>`. The score was made with the Wikisource text of Merian's *Topographia Hassiae* (1655), not included; without a file the script only decodes.
+To rerun: `python3 decode.py <text file>`, `python3 decode2.py <text file>`, `python3 decode3.py <text file>`, `python3 decode4.py <text file>`. The score was made with the Wikisource text of Merian's *Topographia Hassiae* (1655), not included; without a file the script only decodes.
 
 ## Not settled
 - "zeigen": the leaf has 31 (a), not 32 (z).
-- Numbers above 90: all 13 on f. 5r stand between words, all 10 in the dispatch and all 5 in the postscript (one is 99) at a word end, so probably word dividers. The key does not say so.
+- Numbers above 90: all 13 on f. 5r stand between words, all 10 in the dispatch all 5 in the postscript facing f. 123 (one is 99) and all 7 on f. 150 at a word end, so probably word dividers. The key does not say so.
 - Some signs of the names list are hard to describe (`[?]` in `nomenclator_f4.tsv`). Two names seem to have the sign N (Mecklenburg, and Wolfenbüttel with a bar or correction).
 - Postscript: "di" for "die".
-- XXX, XXI and XXIII on f. 96v are not in the key.
+- XXX, XXI and XXIII on f. 96v and VIIII, XXI and XXIII on f. 150 are not in the key; f. 8r and f. 149 pass over them. They stand where a person or title is expected (a guess in `reading_f73_f150.md`).
+- f. 73: 63 or 65 in "regiment". f. 150: "officirer", "zwischen" and "lugen" each have one group that does not fit.
 - f. 8r, line 7: "Holl" (Holland), not "soll"; the dispatch has C, the letter for Holland, at this place.
 - Writer, addressee and date of f. 5r are not given on the leaf.
 - Hashes were kept locally and not published before the run.
