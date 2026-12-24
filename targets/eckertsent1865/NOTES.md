@@ -19,7 +19,7 @@ Huntington Library, Thomas T. Eckert Papers. Pages: `https://hdl.huntington.org/
 - T13: 1865-07-22, Townsend to Sheridan, New Orleans, 22 July 1865, 3 pm (mssEC 18 p. 375, item 10041; issue #3453, no. 6)
 - T14: 1865-08-11, Townsend to Canby, 11 Aug 1865, 11 am (mssEC 19 p. 365, item 9259; issue #3453, no. 7)
 - T15: 1865-08-20, Stanton to Sheridan, 20 Aug 1865, 9 pm (mssEC 19 p. 373, item 9267; issue #3453, no. 8)
-- T16: 1865-09-20, T. T. Eckert for the Secretary of War (mssEC 18 p. 388, item 10054; issue #3483, no. B)
+- T16: 1865-09-20, T. T. Eckert to the Secretary of War (mssEC 18 p. 388, item 10054; issue #3483, no. B)
 - T17: 1865-10-13, General Thomas to Colonel Ramsey, Nashville, 13 Oct 1865 (mssEC 18 p. 392, item 10058; issue #3453, no. 9)
 - T18: 1865-10-16, Thomas to Ramsey, 16 Oct 1865, 2.30 pm (mssEC 18 p. 392, item 10058; issue #3453, no. 10)
 - T19: 1865-10-18, Townsend to Sheridan, 18 Oct 1865 (mssEC 18 p. 394, item 10060; issue #3453, no. 11)

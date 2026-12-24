@@ -92,7 +92,7 @@
   {
    "date": "2026-12-24",
    "kind": "solver",
-   "what": "A solver scored letter swaps against Spanish text with the group breaks removed; the three letters that occur once (i, v, f) were settled by the words sírvase and telégrafo.",
+   "what": "A solver scored letter swaps against Spanish text with the group breaks removed; three of the seven letters that occur once (i, v, f) were settled by the words sírvase and telégrafo.",
    "result": "worked",
    "technique": [
     "simulated annealing",
@@ -110,7 +110,7 @@
   "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "A solver scored letter swaps against Spanish text with the group breaks removed; the three letters that occur once (i, v, f) were settled by the words sírvase and telégrafo.",
+  "method_basis": "A solver scored letter swaps against Spanish text with the group breaks removed; three of the seven letters that occur once (i, v, f) were settled by the words sírvase and telégrafo.",
   "key_evidence": "62 letters and a one-to-one key give one correct Spanish sentence with nothing left over.",
   "key_file": "key.tsv",
   "contribution": [

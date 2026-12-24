@@ -1,6 +1,6 @@
 # alvarez1920: Colonel Gerónimo G. Álvarez, Iguala, to Lic. Trinidad Mastache, 22 April 1920
 
-Status: read in part. 14 of 20 words (70%) are spelled by the key; one word is open and five need one number that is wrong, missing or cut off. The sense is complete except for the open word.
+Status: read in part. 14 of 20 words (70%) are spelled by the key; one word is open and five have a number that is wrong, missing or cut off (*Presidente* has two). The sense is complete except for the open word.
 Method: read after matching with key from external sources (the table of [martinez1920](../martinez1920/NOTES.md)).
 Catalogue: 11827.
 

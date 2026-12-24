@@ -12,7 +12,7 @@ Simple substitution, 18 letters with one sign each; e, f, m, n, t and u stand fo
 
 ## How it was found
 
-A solver scored letter swaps against Spanish text with the group breaks removed; the three letters that occur once (i, v, f) were settled by the words sírvase and telégrafo.
+A solver scored letter swaps against Spanish text with the group breaks removed; three of the seven letters that occur once (i, v, f) were settled by the words sírvase and telégrafo.
 
 ## Files
 

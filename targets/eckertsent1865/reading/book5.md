@@ -10,7 +10,7 @@ The President of the U. S. directs that the rebel Senator Johnson of Missouri, s
 
 Your dispatch just received. You are authorized to modify the order of muster out to Slocum according to your own judgment of the necessity of the service in his command, giving notice to the Adjutant General of your order. In regard to the Tortugas prisoners, I have heard with some surprise that Doctor Mudd, one of Mister Lincoln's assassins, imprisoned lately at Tortugas, has been assigned to duty as a surgeon. This is giving honorable employment to a felon and discrediting an honorable branch of service. Please ascertain the fact and have him treated as a felon and murderer. Edwin M. Stanton, Secretary of War.
 
-## T16. T. T. Eckert for the Secretary of War, 1865-09-20 (mssEC 18 p. 388)
+## T16. T. T. Eckert to the Secretary of War, 1865-09-20 (mssEC 18 p. 388)
 
 Washington, September 20th, 3.00. For Secretary of War. Generals Saxton and O. O. Howard recommend the arrest of General Littlefield, who is supposed to be in New York or Saratoga, as a check of his for 30 thousand dollars, money belonging to freedmen and soldiers, has been protested. The President orders his arrest. It is understood indirectly that he has already been arrested in New York, but it is not known by whose order nor for what cause. Please direct me. T. T. Eckert, Acting Assistant Secretary of War.
 
