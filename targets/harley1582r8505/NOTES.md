@@ -1,6 +1,8 @@
 # Duplessis-Mornay to Walsingham, May 1583: "L'Estat du Roy de Navarre et de son party en France" (ff. 263r-264r) and the end of his "Discours" (f. 264v) (BL Harley MS 1582 ff. 263-264; DECODE R8505)
 
-Status: read in part, open avenues (20 Dec 2026, headline figure set 23 Dec 2026: ff. 264r-264v about 590 of 663 cipher words, 0.89; 630 of 663, 0.950, with about 40 words whose look-alike sign only the 1824 print settles; ff. 263r-263v not re-read)
+Status: read in part, open avenues (24 Dec 2026: ff. 264r-264v 632 of 663 cipher words, 0.953, after blind shape tests; ff. 263r-263v not re-read)
+
+**24 Dec 2026, blind shape tests (`blind_shapes/`).** two blind shape tests on the R8010 images (blind_shapes/), each protocol, answer sheet and scoring script hashed before the reading (local hashes only, no outside timestamp; not a held-out test). A fresh AI reader, shown single signs and anonymous shape charts and no key, word or print, read 177/177 and 148/148 control signs; 74 of the 75 tested words that rested on a doubtful shape and 10 former holes came out as the key and the print require; a second test confirmed 44 of 45 further words and withdrew one. Result: 632 of 663 cipher words (0.953) on ff. 264r-264v; ff. 263r-263v not re-read.
 
 **20 Dec 2026, ff. 264r-264v re-read against the print and the images.** Dudout's transcription was decoded and
 aligned clause by clause with the 1824 print (`print_reread/align.py`, `print_xlix.txt`, `print_xlviii.txt`); every
@@ -239,7 +241,7 @@ braces (his 96 probable words; a few braced words also carry a restored letter),
 ## Remaining gaps
 
 - ff. 263r-263v cipher clauses (169 cipher words, not counted) - blocker: workable; not re-read against the print: a word alignment of the b28 decode gives 28 of 83 (263r) and 30 of 86 (263v) words differing from the print before image work; the same pass as 264r-264v would let them be counted
-- about 40 words of ff. 264r-264v read on the first-choice shape, not re-examined on the image (mostly 264v 3.38-3.46), held as holes in the count of about 590/663 (0.89) - blocker: workable; check them in close crops; with them the count is 630/663 (0.950)
+- sauoir 3.48, tenoit 3.11, laissee and traitee 3.39, estats 3.11, armee 3.27, emploie[e] and ai[l]leurs 3.46: holes since 24 Dec 2026 - blocker: workable; the lone-bar sign may be s (conseils, desquels, estats, laisses, traites in the print): a key change suggested by the print, not applied
 - unresolved and probable words of f. 264v (‹exices›, ‹pernumieuq›, ‹Beluevre›, ‹roa›, ‹parta›, ‹eu›, ‹deefie›, ‹aparende›, ‹tau›, ‹suoset›, ‹baones›, ‹simcomoder›, ‹ces›; {desseings}, {armee}, {quand}, {france}, {despende}, {les}) - blocker: workable; most sit in clauses the print omits or rewords (3.1-3.5, 3.24, 3.39-3.47); signs seen, the decode gives no word
 - the x-sign and the writer's slips (perple[x], au[x], ceu[x], eu[x], l'e[x]ecuteur; conseil[s], establi[s], desquel[s], [d]emeure, esloigne[r], [n]e, [d]issuada, [c]este, s[e]ul) - blocker: illegible; slips of the writer and signs lost in the gutter, seen on the image; the x look-alikes cannot be told from Pi or the ne bar at the image's resolution
 - doubtful names and words in the clear text of all four sides, marked [?…] - blocker: illegible; fine secretary hand at the photograph's resolution
