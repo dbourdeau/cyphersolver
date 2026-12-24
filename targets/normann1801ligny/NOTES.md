@@ -16,7 +16,9 @@ The table of `normann1801` (Bü 402), with the scorer of that folder unchanged: 
 
 So Normann changed tables between January and October 1801.
 
-## The key
+## The key as rebuilt from No 1
+
+This section describes the table of 201 entries, now `november1801/frozen/key_9307f2ae.tsv`. The completed table is described below.
 
 `key.tsv`: code, kind, value, grade, evidence.
 
@@ -60,6 +62,50 @@ A second agent copied the clear (views 4-5) from the images without seeing the f
 - With the agreed text (`second_copy/clear_agreed.txt`, `segments_agreed.tsv`) both tests were replayed; the hashed files are unchanged. Test A: again 7 of 103. Test B: 181 of 189 (95.8 %), best control 39.9 %. This is a replay, not a new measure. The rise comes from one word of the training part, which moves the alignment to another optimum; correcting the held-out part alone leaves 89.7 %. **The figure to quote stays 89.7 %** (`second_copy/replay.txt`).
 - In the key, 39 and 46 are now open: one of them is the m of *semblans*, and 39 may be s if the sheet has *mois*.
 
+## November 1801: the same key opens dispatches 3, 4, 5 and 11 (folder `november1801`)
+
+Four more dispatches of Bü 710, all from Paris: No 3 (2 Nov, views 7-8), No 4 (4 Nov, views 11-12), No 5 (6 Nov, views 14-16) and No 11 (16 Nov, views 51-53). 3603 cipher groups were copied by one agent who had neither key nor clear. The clears of the time for No 4, No 5 (its first page) and No 11 (complete) were copied by another agent told to use neither the cipher nor the key; the ciphered page stands beside the clear on some views. All copies were hashed before the key was applied. The text is known in clear. For No 3 no clear is at hand: views 9-10, where one would be expected, were not seen.
+
+**Reading test** (`november1801/frozen/PROTOCOL2.md`, hashed first). The key of commit 9307f2ae, unchanged; letters scored as German or French, against 2000 shuffled keys. Required: above all controls and z of 4 or more.
+
+| dispatch | letter score | best control | lowest z | announced verdict |
+|---|---|---|---|---|
+| No 3 | -2.21 | -3.09 | 4.1 | pass |
+| No 4 | -2.29 | -3.04 | 3.0 | **fail** |
+| No 5 | -2.18 | -3.30 | 3.7 | **fail** |
+| No 11 | -2.29 | -3.24 | 4.3 | pass |
+
+No 4 and No 5 miss the z threshold although no control comes near them; the runs between codes are short and the controls scatter widely. The verdicts are left as announced. The clears settle the question:
+
+**Same key against the clears copied blind.** Letters that agree in order with the clear, among the letters the key gives:
+
+| dispatch | agree | best of 1000 shuffled keys |
+|---|---|---|
+| No 4 | 101 of 113 (89.4 %) | 41.6 % |
+| No 5 | 191 of 204 (93.6 %) | 36.8 % |
+| No 11 | 317 of 340 (93.2 %) | 33.2 % |
+| together | **609 of 657 (92.7 %)** | 33.3 % |
+
+Limits: this measure was announced in an addendum, after the decoded text and the clears had been seen, and the segments were cut knowing both. 34 of the 155 runs of numbers have no sure counterpart in the clear and are left out (99 of 1124 numbers). The key itself was fixed before.
+
+**The key completed.** `key.tsv` is now the completed table; the earlier one is `november1801/frozen/key_9307f2ae.tsv`.
+
+- Numbers: 191 of the 207 have a value: 126 letters (108 sure, 7 seen once, 11 open) and 65 nulls. `complete_key.py` gives each number the one value that agrees best over all segments of the four dispatches with a clear (1179 of 1235 letters covered; this is a fit, not a test). Five values of No 1 change: 200 z (was s), 119 s, 112 g, 147 c and 45 t (were nulls). 112, 119, 147 and 200 stay open.
+- Learned on the first half of the new segments, 37 new values were tried on the second half: 63 of 73 occurrences agree.
+- Code words: 132, of which 85 new. `ayf` is *zu*, not *zu kommen*. They were placed from the clears, with the alphabetical order in view, so that order is no independent proof. The two-letter codes now run from *als* to *mein*, the three-letter ones from *mir* to *zur*.
+- Three-letter codes in ba., ca. and ql.: nulls, very frequent in No 5 and No 11.
+- With it 3123 of the 3603 groups have a value (86.7 %): No 3 388 of 492, No 4 603 of 701, No 5 1251 of 1401, No 11 881 of 1009.
+
+**No 3 without a clear.** What the key gives fits the German in clear on the sheet, for example (capitals: ciphered; spelling normalised):
+
+- und selbst BAYERN HAT KEIN GEHEIMEN [`cv`, perhaps `cr` Artikel]
+- das SCHICKSAL GEISTLICHER CHURFÜRSTEN NICHT ENTSCHIEDEN IST
+- mit dem allgemeinen Ausdruck einer [`atl` `vh`] ET DE FAVORISER EN GÉNÉRAL LES INTÉRÊTS DE LA MAISON DUCALE begnügen müssen
+
+The four decryptions are unedited (`november1801/decryption_nr*.txt`); the German in clear between the groups was not copied. They are filed as decoded, not read.
+
+Notes on the copies: the heading of the hashed copy of No 3 says 2 October; the sheet has "2ten 9bris", 2 November. In `read_test.py` a clear word followed by a number does not end a run; this was seen after the test and left. The scripts in `frozen` expect the lexicons `de` and `fr` of `lang/lexicons` and `rebuild.py` at the paths of the work folder.
+
 ## Prior art
 
 Checked on 24 Dec 2026: targets, catalogue and leads of this repository, open and merged pull requests. Nothing on Bü 710; `normann1801` lists it as not opened. The search for that folder (public DECODE, web) had found no study of the Württemberg ciphers of 1801. Hölzle, *Württemberg im Zeitalter Napoleons* (1937), was not seen.
@@ -67,14 +113,16 @@ Checked on 24 Dec 2026: targets, catalogue and leads of this repository, open an
 ## Remaining gaps
 
 - Cipher copied once, not second-read; `rd` (Marcoff or geheim), `ro`, `we`, `vd`/`vf`, `vw`/`rw`, `wf`/`wh`/`wk` may be copying slips - blocker: not-attempted
-- 62 numbers between 1 and 207 do not occur here; 42 are seen once - blocker: no-key-material
-- 39 and 46 (m, null or s), 55 (a or ai), 59 (m, but unexplained in *Ungewißheit*), 147 (c or null) - blocker: open-codes
-- Other ciphered dispatches of Bü 710 (views 7 to 150) not copied; some have a clear copy (ad No. 11, 14, 15, 16, 20, 26, 29) - blocker: not-attempted
+- 16 numbers between 1 and 207 have no value (4, 63, 86, 87, 95, 113, 115, 129, 132, 137, 139, 143, 156, 183, 196, 206) - blocker: no-key-material
+- 9, 24, 51, 53, 59, 78, 106, 112, 119, 147 and 200 open; 480 groups of the November dispatches without a value, mostly code words - blocker: open-codes
+- November dispatches: cipher copied once; German in clear not copied, so no running text - blocker: not-attempted
+- Views 9-10, 13 and 17 (clear of No 3, ends of the clears of No 4 and No 5) not seen - blocker: not-attempted
+- Other ciphered dispatches of Bü 710 (views 18 to 150) not copied; some have a clear copy (ad No. 14, 15, 16, 20, 26, 29) - blocker: not-attempted
 - E 70 a Bü 469 (cipher of the Paris legation, 1801-1811, named in `abel1797`) may hold the original table - blocker: not-attempted
 
 ## Escalation
 
-- [ ] siblings: other dispatches of Bü 710 not copied
+- [ ] siblings: dispatches 3, 4, 5 and 11 copied and decoded; the others of Bü 710 not copied
 - [x] clear-pages: the clear copy of the time is the source of the key
 - [x] known-keys: the tables of `normann1801` and `abel1797` do not fit
 - [ ] print: Hölzle 1937 not seen
