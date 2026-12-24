@@ -1,0 +1,5 @@
+# records with agreement < 90.0%% (method s.7); near misses (90.0 to 91.0%%) listed as NEAR, not flagged
+record	status	agreement	disagreements	top_lines(blind page line: count)	top_DIFFER_pairs(ours>blind: count)	A_SIGN_cols	agreement_if_sign_equals_2
+R8130	FLAG	527/604 = 87.25%	4	P L13: 2, P L2: 1, P L6: 1	1>2: 1	73	600/604 = 99.34%
+R8140	FLAG	348/408 = 85.29%	3	P1 L2: 1, P1 L7: 1, P2 L3: 1	7>3: 1, 6>5: 1	57	405/408 = 99.26%
+# AI-checked; no person has checked this by hand.

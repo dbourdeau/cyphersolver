@@ -1,0 +1,58 @@
+{
+ "_note": "S2-BC key v1.1 PROPOSAL, 23 Dec 2026. INTERNAL: key values not for disclosure. = frozen key v1.0 (unchanged, sha256 552b06a6750cbae644f78c5f16df4a795fa90e67471ac058988154cf868284e0) + the changes below, proposed AFTER the held-out first-pass decode was stamped and scored. NOT applied to any figure. Needs fresh held-out text, and there is none left in this system (all 8 records are used). AI-derived; no person has checked this by hand.",
+ "base_key_sha256": "552b06a6750cbae644f78c5f16df4a795fa90e67471ac058988154cf868284e0",
+ "structure_note": "The 4-digit groups 6200 to 6507 fall in alphabetical order of their proposed values (G.. at 6201, M at 6240, N at 6250-6294, P at 6300-6332, R at 6340-6370, S at 6393-6413, T at 6447-6472, V at 6507). 6000-6083 looks like a separate short list of common words and endings; 6100-6177 holds C.. to M.. titles and nouns; 67xx and 68xx look like numerals or dates. This bracketing was used for the proposals below.",
+ "changes_to_v1.0": {
+  "6066": {
+   "from": "COTEST",
+   "to": "QUELL",
+   "evidence": "di <6066>i della prefettura, specialmente di <6066>a di .., e di <6066> che si risolvera (held-out R8121), non e <6066> che cerca N.S.; sits between QUANTO 6064 and QUEST 6067"
+  },
+  "6146": {
+   "from": "SU",
+   "to": "COTEST",
+   "evidence": "<6146>a MAESTA x3 and, held-out R8141, impieghi di <6146> ministri togati; C.. range of 61xx"
+  },
+  "6330": {
+   "from": "ISTANZA",
+   "to": "PROPOSIZION",
+   "evidence": "la <6330> formale x2; must fall between POTER 6316 and RAGION 6340"
+  },
+  "6332": {
+   "from": "COMUN",
+   "to": "PUBLIC or PROPRI",
+   "evidence": "al <6332> servizio; alphabetical bracket P-R"
+  },
+  "6244": {
+   "from": "ELLA",
+   "to": "MONSIGNOR NUNZIO or similar M../N.. title of the addressee",
+   "evidence": "between MINISTR 6240 and 6250; dalla lettera di <6244> di <6250>"
+  }
+ },
+ "new_values": {
+  "6691": "DUE (dei <6691> STATOi x2, i <6691> soli ministri) likely",
+  "6033": "ORA (per <6033>, che <6033> mai) likely",
+  "6472": "TROPPO (come pur <6472> minacciano, un <6472> cattivo trattare) likely",
+  "6252": "NECESSITA (next to NECESSARI 6251; sostenere la <6252> di aggiungere) likely",
+  "6250": "NAPOLI (di <6250> x2; N bracket) tentative",
+  "6490": "VOLTA (la seconda <6490>) likely",
+  "6023": "ESSENDO (non <6023> si data) likely",
+  "6027": "FATTO (af<6027>) likely",
+  "6315": "POSSIBIL (l im<6315>ita; between POSS 6314 and POTER 6316) firm",
+  "6031": "SARE or ESSER (<6031>bbe) tentative",
+  "6158": "DISPOSIZION? tentative",
+  "6043": "ONDE or E tentative",
+  "6109": "BISOGN? tentative",
+  "6400": "SENTIMENT or PARI? unresolved (two contexts disagree)",
+  "6339": "PUBLIC? (la <6339>a tranquillita) clashes with 6332, unresolved",
+  "6063": "SE or QUANDO tentative",
+  "6242": "unresolved (quel <6242> prefetto, incaricato <6242> banchieri, trattare <6242> Giraud): MONS.? M bracket",
+  "6177": "unresolved stem ending -vazione / -varla"
+ },
+ "marks": {
+  "4!": "paragraph or section mark? (5 uses at breaks)",
+  "8!": "seen 9 times, mostly inside damaged runs: probably misreads",
+  "2!": "unclear"
+ },
+ "still_unread_training": "6013 6014 6022 6048 6100 6150 6152 6154 6157 6160 6162 6163 6175 6224 6229 6232 6233 6238 6248 6253 6257(LETTER tentative in v1.0) 6258 6298 6321 6324 6328 6331 6384 6388 6403 6407 6411 6591 6612 6640 6670 6701 6710 6734 6812 6813 6814 6833 6839 6843 6844 6079; 2-digit 00 06 23 26 76 86 occur only inside garbled runs and are probably misreads"
+}

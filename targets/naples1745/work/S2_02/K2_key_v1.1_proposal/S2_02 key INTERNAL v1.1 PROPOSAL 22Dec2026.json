@@ -1,0 +1,312 @@
+{
+ "_note": "S2-02 key v1.1 PROPOSAL, 22 Dec 2026. INTERNAL: key values not for disclosure. = S2-01 key v1.0 (unchanged) + the values below, proposed AFTER the S2-02 first-pass decode was stamped. NOT applied to any S2-02 or S2-01 figure. Needs its own held-out letters. AI-derived; no person has checked this by hand.",
+ "_system_additions": [
+  "Mirror rule (proposed): the digit-reversed pair of a single-letter group is a second group for the same letter (04/40 e, 50/05 p, 16/61 o, 17/71 i, 06/60 u, 14/41 r, 13/31 b, 15/51 l). Seen for 8 letters; not yet tested on the rest.",
+  "Lone digit before a terminator = a punctuation or null mark, not a misread: lone 6 (.), lone 8 (:), and now lone 7 (30 uses, mostly after i, a: sia 7, QUESTi 7, colori 7), lone 4 (11 uses, before ma, sicche), lone 1 (5), lone 5 (5), lone 0 (3). Values of 7 and 4 look like a comma or semicolon."
+ ],
+ "base_key_sha256": "a7ba600eaad1ac05c276b688553e57a69d3748418cc727479d32ebd4a1cc3b21",
+ "values": {
+  "03": "t",
+  "04": "e",
+  "06": "u",
+  "07": "to",
+  "08": "m",
+  "13": "b",
+  "14": "r",
+  "15": "l",
+  "16": "o",
+  "17": "i",
+  "18": "qu",
+  "33": "al",
+  "34": "z",
+  "35": "che",
+  "37": "chi",
+  "38": "s",
+  "43": "con",
+  "44": "da",
+  "46": "d",
+  "47": "de",
+  "48": "del",
+  "50": "p",
+  "53": "di",
+  "55": "gli",
+  "58": "c",
+  "63": "il",
+  "65": "in",
+  "66": "n",
+  "67": "g",
+  "68": "io",
+  "70": "la",
+  "73": "f",
+  "74": "ma",
+  "75": "mi",
+  "76": "ne",
+  "77": "a",
+  "78": "nel",
+  "80": "no",
+  "81": "non",
+  "84": "per",
+  "86": "se",
+  "87": "si",
+  "88": "st",
+  "9055": "QUEST",
+  "9057": "TANT",
+  "9014": "FAR",
+  "9007": "COME",
+  "9013": "ESSERE",
+  "9015": "FATT",
+  "9030": "AVRE",
+  "9035": "MENTE",
+  "9056": "QUEL",
+  "9317": "MARCHESE",
+  "9334": "MINISTR",
+  "9336": "MONSIGNOR",
+  "9363": "PAPA",
+  "9405": "RE",
+  "05": "p",
+  "40": "e",
+  "01": "h",
+  "61": "o",
+  "71": "i",
+  "60": "u",
+  "41": "r",
+  "31": "b",
+  "51": "l",
+  "54": "e/ed (the word \"and\")",
+  "45": "da (before l: dall)",
+  "9167": "FRANCIA",
+  "9168": "FRANCES",
+  "9450": "SPAGNOL",
+  "9448": "SPAGNA",
+  "9078": "AUSTRIA",
+  "9313": "LETTER",
+  "9144": "DUCA",
+  "9134": "CORRIERE",
+  "9377": "PRINCIPE",
+  "9050": "QUAL",
+  "9053": "QUANDO",
+  "9054": "QUANTO",
+  "9058": "TUTT",
+  "9041": "ONDE",
+  "9033": "ORA",
+  "9045": "PERO",
+  "9003": "ANCHE",
+  "9476": "TRUPPE",
+  "9473": "TRATTATO",
+  "9181": "GUERRA",
+  "9414": "REGNO",
+  "9504": "VS (Vostra Signoria)",
+  "9457": "SM (Sua Maesta)",
+  "9488": "a capital; VIENNA?",
+  "9485": "VESCOV?",
+  "9108": "CIFRA",
+  "9150": "RE DI SARDEGNA?",
+  "9017": "GRAN"
+ },
+ "new_in_v1.1": {
+  "05": {
+   "value": "p",
+   "confidence": "firm",
+   "evidence": "108 uses in 6 letters: a<05>erta, tem<05>o, sem<05>re, <05>iu, <05>arma, lombardia context; mirror of 50=p"
+  },
+  "40": {
+   "value": "e",
+   "confidence": "firm",
+   "evidence": "52 uses: part<40>nza, sp<40>dito, <40>gli, ben<40>, tri<40>ste; mirror of 04=e"
+  },
+  "01": {
+   "value": "h",
+   "confidence": "firm",
+   "evidence": "15 uses: c<01>iaro x3, <01>a x5, <01>anno, <01>o, <01>uescar (Huescar)"
+  },
+  "61": {
+   "value": "o",
+   "confidence": "likely",
+   "evidence": "19 uses: f<61>gliani, mod<61>, monachism<61>, orl<61>, uer<61>; mirror of 16=o"
+  },
+  "71": {
+   "value": "i",
+   "confidence": "likely",
+   "evidence": "19 uses: p<71>u, sp<40>c<71>, datari<71>, <71>mm<40>diatamente, ab<31><71>amo; mirror of 17=i"
+  },
+  "60": {
+   "value": "u",
+   "confidence": "likely",
+   "evidence": "17 uses: con<60><40>nienz<40> (convenienza), scri<60><61>no (scrivono), dou<40><60>a; mirror of 06=u/v"
+  },
+  "41": {
+   "value": "r",
+   "confidence": "likely",
+   "evidence": "13 uses: p<71>ac<40><41>e (piacere), ter<41>a, sa<41>a, inter<41><40>ssati; mirror of 14=r"
+  },
+  "31": {
+   "value": "b",
+   "confidence": "likely",
+   "evidence": "9 uses: sar<40>b<31>e (sarebbe), ub<31>idire x2, ab<31><71>amo; mirror of 13=b"
+  },
+  "51": {
+   "value": "l",
+   "confidence": "tentative",
+   "evidence": "3 uses, none clean; proposed only from the mirror rule (15=l)"
+  },
+  "54": {
+   "value": "e/ed (the word \"and\")",
+   "confidence": "likely",
+   "evidence": "8 uses standing alone: fogliani <54> imminente, voce <54> autorita, il solo tempo <54> i fatti, in piano <54> ostensibile"
+  },
+  "45": {
+   "value": "da (before l: dall)",
+   "confidence": "likely",
+   "evidence": "3 uses + 1 in S2-01 training: <45>l altro canto x2 (dall altro canto), vedra <45> foglio"
+  },
+  "9167": {
+   "value": "FRANCIA",
+   "confidence": "likely",
+   "evidence": "5 uses: la <9167> ha maneggiato; il Ministro di <9167> entrato in Torino; rotta ogni misura con la <9167>"
+  },
+  "9168": {
+   "value": "FRANCES",
+   "confidence": "likely",
+   "evidence": "3 uses: prigionia de <9168>e (after Asti); i <9168> rivoltati verso la Lombardia; next number after 9167"
+  },
+  "9450": {
+   "value": "SPAGNOL",
+   "confidence": "likely",
+   "evidence": "3 uses: congiungersi con gli <9450>; faranno bene in Lombardia gli <9450> a star sulla difesa"
+  },
+  "9448": {
+   "value": "SPAGNA",
+   "confidence": "tentative",
+   "evidence": "2 uses: buon esito di Noallies in <9448>; just before 9450"
+  },
+  "9078": {
+   "value": "AUSTRIA",
+   "confidence": "likely",
+   "evidence": "3 uses + S2-01 (casa d <9078>): gli <9078>ci (Austriaci) x2"
+  },
+  "9313": {
+   "value": "LETTER",
+   "confidence": "likely",
+   "evidence": "4 uses + S2-01: le <9313> dei .. di Parigi; abbiamo <9313> di Genova; una <9313>a ostensibile"
+  },
+  "9144": {
+   "value": "DUCA",
+   "confidence": "likely",
+   "evidence": "4 uses: il <9144> di Salas x2, il <9144> di Huescar x2"
+  },
+  "9134": {
+   "value": "CORRIERE",
+   "confidence": "likely",
+   "evidence": "2 uses: il <9134> del <9377> d Ardore; il <9134> straordinario di <9488>"
+  },
+  "9377": {
+   "value": "PRINCIPE",
+   "confidence": "tentative",
+   "evidence": "2 uses: <9377> d Ardore; figlio del <9377> di .."
+  },
+  "9050": {
+   "value": "QUAL",
+   "confidence": "likely",
+   "evidence": "5 uses: per i <9050>i x2, nella <9050>, da <9050>; sits before 9055 QUEST and 9056 QUEL"
+  },
+  "9053": {
+   "value": "QUANDO",
+   "confidence": "tentative",
+   "evidence": "2 uses + S2-01; sits between QUAL and 9054"
+  },
+  "9054": {
+   "value": "QUANTO",
+   "confidence": "likely",
+   "evidence": "2 uses + S2-01 al<9054> (alquanto): in <9054>i piedi; QUEL e <9054> posso rispondere"
+  },
+  "9058": {
+   "value": "TUTT",
+   "confidence": "tentative",
+   "evidence": "2 uses: arrischiarebbero <9058> in una giornata; next after 9057 TANT"
+  },
+  "9041": {
+   "value": "ONDE",
+   "confidence": "likely",
+   "evidence": "3 uses: non si sa d <9041> tal mutazione sia provenuta; <9041> aspettiamo"
+  },
+  "9033": {
+   "value": "ORA",
+   "confidence": "likely",
+   "evidence": "2 uses: sino ad <9033>; ma <9033> lo do per sicuro"
+  },
+  "9045": {
+   "value": "PERO",
+   "confidence": "tentative",
+   "evidence": "4 uses + training: aurebbe <9045> dovuto; mi faccia <9045> il favore; senza <9045> che"
+  },
+  "9003": {
+   "value": "ANCHE",
+   "confidence": "tentative",
+   "evidence": "2 uses: sia ito <9003> Parma; parlero <9003> della precauzione"
+  },
+  "9476": {
+   "value": "TRUPPE",
+   "confidence": "likely",
+   "evidence": "3 uses: capitano in codeste <9476>; le sue <9476> prigioniere di <9181>"
+  },
+  "9473": {
+   "value": "TRATTATO",
+   "confidence": "tentative",
+   "evidence": "1 use: dare esecuzione al suo <9473>"
+  },
+  "9181": {
+   "value": "GUERRA",
+   "confidence": "tentative",
+   "evidence": "1 use + S2-01: prigioniere di <9181>"
+  },
+  "9414": {
+   "value": "REGNO",
+   "confidence": "tentative",
+   "evidence": "1 use + S2-01: codesto <9414>; after 9405 RE"
+  },
+  "9504": {
+   "value": "VS (Vostra Signoria)",
+   "confidence": "likely",
+   "evidence": "7 uses: <9504> si regoli con sobrieta; faccia <9504> sentire; riceuera <9504> lettera"
+  },
+  "9457": {
+   "value": "SM (Sua Maesta)",
+   "confidence": "tentative",
+   "evidence": "1 use + S2-01"
+  },
+  "9488": {
+   "value": "a capital; VIENNA?",
+   "confidence": "tentative",
+   "evidence": "2 uses + S2-01: a <9488> cominciano a mormorare; corriere straordinario di <9488>"
+  },
+  "9485": {
+   "value": "VESCOV?",
+   "confidence": "tentative",
+   "evidence": "1 use + S2-01: i <9485>i operano vergognosamente"
+  },
+  "9108": {
+   "value": "CIFRA",
+   "confidence": "tentative",
+   "evidence": "1 use + S2-01: rispondere alla di lei <9108> delli <9540> <9517>"
+  },
+  "9150": {
+   "value": "RE DI SARDEGNA?",
+   "confidence": "tentative",
+   "evidence": "1 use: il <9150> rotta ogni misura con la Francia abbia cominciato le ostilita"
+  },
+  "9017": {
+   "value": "GRAN",
+   "confidence": "tentative",
+   "evidence": "2 uses: ha <9017> vantaggio; piu <9017> incertezza"
+  }
+ },
+ "still_unread": [
+  "2-digit: 30 (6 uses), 10 (3), 11 (3), 57 alone (2), 64, 39, 85, 69, 09, 79 (1 each; some are probably misreads)",
+  "4-digit: 9453 (3), 9004, 9005, 9010, 9037, 9043, 9047, 9080, 9141, 9163, 9305, 9348, 9386, 9467, 9503, 9516, 9517, 9518, 9540, 9541, 9547, 9555 (the 95xx run after 9504 may be numerals or dates)"
+ ],
+ "suspect_v1.0_values": [
+  "67 77 after 06 66 decodes \"unga\" 3 times where \"una\" is meant: either the clerk writes una with an extra group or one value is off",
+  "37 (chi, tentative in v1.0) gives \"achiacile\" twice where \"facile\" is meant in R8131: check 37 and the reading of that pair",
+  "38 34?: \"bifnonn\" (R8131) and \"bifnonnneg\" (R8125) stand where bisogn- is meant: a nomenclator or syllable group is being split wrongly there"
+ ]
+}
