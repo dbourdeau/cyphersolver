@@ -255,3 +255,42 @@ No human palaeographer has checked this.
 - **Still open.** The other 16 pages without a second transcription (ff. 126r-127v, 128v-130r, 135r-136r, 137r-138r, 139r-139v) and the
   reading of all 19 other pages. While checking 93 and the stops we saw decoded fragments of all of them, so a later blind
   transcription should be made by someone who has not. `fraction_read` and the state of the target are unchanged.
+
+## ff. 139r-139v (after the deaths of the Guise brothers, December 1588): second transcription, word division and reading (24 Dec 2026)
+
+Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek). Files in `verification_kubafracek/`. George Lasry's key
+unchanged; the first transcription is Brice Dudout's, left as it is. No human palaeographer has checked this.
+
+- **Why this letter.** The letter that opens on f. 126r runs to the signature and "de Paris le 22 Juin 1588" on f. 130r: nine pages,
+  dated entries in the margins ("despuis 11 de ce mois de Juin" and "despuis le 17" on f. 126r, "du 22 Juin" on f. 129v; two more on ff. 127v and 128r, seen only at low size, read "du 13" or "du 19" and "du 17"?). It is too long for one session and is left
+  as a separate job; a blind transcription of f. 126r was made (sha256 e5b97696..., agreement 0.988 with the first copy) and is kept
+  outside the repository for that job. The letter on ff. 139r-139v opens with "Monseigneur" and closes with the subscription and signature on
+  f. 139v. It has no date; it reports the deaths of the Duke and the Cardinal of Guise (23 and 24 December 1588). These extents were read from
+  the clear text on the images (views 116-120, 129-130) before any transcription was opened.
+- **Second transcription.** From the BnF images (views 129, 130), before the transcriptions or decryptions of the two pages were opened:
+  `blind_transcription_139r.txt` sha256 68b561731eeb2762a6c36180238aa976612b870c9f76136907bf859ba75c2d27, `blind_transcription_139v.txt`
+  sha256 07c66800199e96efe9f92c39cc10c26cfbc59ff27bef18ea520b7982c6f59679. That they came first rests on our own record (a time-stamped step
+  log in the working folder). The transcriber knew the key table and had seen fragments of f. 134r, not of these pages.
+- **Comparison** (`compare_letters.py`: the alignment of `compare.py`, lines matched by their order among the cipher lines).
+  f. 139r: 1,769 and 1,748 signs, 126 differences, **agreement 0.929**; f. 139v: 528 and 526 signs, 45 differences, **0.915**. Both are
+  **below the 0.95** of the December protocol. Leaving out the 38 differences that are only names (the first copy writes 93 as "*g 3" and 25
+  as "2 *s", marks stops and interlinear signs differently), 0.948 and 0.922.
+- **Settled on the image** (`differences_139r.tsv`, `differences_139v.tsv`, crops at about four times the size). The second copy was
+  right in 43 places: these are changed in `transcription_139r_v2.txt` and `transcription_139v_v2.txt`, which also write 93 and 25 as on
+  f. 134r. The first copy was right in 58: among them 28 where the second copy named the script n with an opening hook C2 instead of N,
+  and several bold Ds (null) taken for the open triangle S1. 31 stay open, 12 of them the round closed loop on a stem that the first copy
+  calls Q1 (e) and the chart wording would call F1 (n); Q1 is kept.
+- **Reading** (`reading_139r-139v.txt`, English in `translation_139r-139v_en.md`). `check_letters.py` confirms that the words spell the
+  decoded letters of the v2 files exactly. 546 cipher words: **475 sure, 32 probable, 12 unread**, 27 code numbers (93 six times, 25 six,
+  43 five, 37 four, 10, 38 and 42 twice, 13 once). Probable words are mostly those where one decoded letter does not fit (`word~letters`
+  in the file), so a sign may still be wrong in the v2 copy.
+- **What it says.** Lucinge has had no passport to send a man since the death of Guise. 42 is dead, the cardinal strangled, 37 and 38
+  kept in their room, the Archbishop of Lyon in prison, the Prince of Joinville? at Amboise, Brissac and Bois-Dauphin set free. He weighs
+  what Orléans, Paris and 43 will do. 25 (who has Melun, Charenton and Mantes seized and means to starve Paris; the legate asks whether
+  to excommunicate him for the cardinal's death) is surely the king. The Cardinal of Bourbon is said to be dying, perhaps poisoned.
+  Lucinge says he is of no more use in Paris.
+- **93 = V. A.: one place speaks against it.** In 5 places 93 fits Vostre Altesse: "93 verra" the death of 42 by the earlier letter,
+  "93 ne doibt rien craindre", "93 me laisse", and the clear "ie la supplie" follows. But on f. 139r line 17 both copies have "et 93 se
+  pourroit joindre a 93", two different parties; "qu'elle soit recherchée et qu'il veuille" after it points to one female and one male.
+  Either 93 is not always V. A., or one of the two numbers is a slip of the writer. Left open.
+- **Not done.** No printed edition was searched for this letter. The letter that starts at f. 135r was not begun.
