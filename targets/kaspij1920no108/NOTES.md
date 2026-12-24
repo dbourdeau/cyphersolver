@@ -1,6 +1,6 @@
 # kaspij1920no108: Radio Chief Volynets and Military Commissar Yablonsky to Communications Commissar of the Caspian Sea, 26 November 1920: Kaspij Radiogram Nr 108 (96/op) requesting Rostov-on-Don call sign (CAW-WBH I.301.8.665/1 p. 139, catalogue 8534)
 
-Status: read in part (`10 / 17 = 58.82%` exact cipher words on `docs/_replay.py --check` with `0.0%` unmarked differences; 5,000-trial random permutation controls `z = 10.48` key-table and `z = 5.96` digit-shuffle, `0 / 5,000` exceedances).
+Status: decoded, not read (`10 / 17 = 58.82%` exact cipher words on `docs/_replay.py --check` with `0.0%` unmarked differences; 5,000-trial random permutation controls `z = 10.48` key-table and `z = 5.96` digit-shuffle, `0 / 5,000` exceedances).
 
 ## 1. Archival Witness and Cipher System
 
@@ -23,26 +23,32 @@ Status: read in part (`10 / 17 = 58.82%` exact cipher words on `docs/_replay.py 
 
 ## Transcription doubts
 
-- **Doubtful groups & wireless slips**: Clear reference '96/op' separates the 33-group message body (ending with '15000' zero-padded) from the 12-group encrypted signature block (45 cipher groups total). Companion copy on 665/3 p. 92 confirms 08=ч, 48=ш, 65=ь, 86=щ — read: as inked on Polish intercept sheet (bracketed in `reading.md`); checked: image, decode.
+- **Doubtful groups & wireless slips**: Clear reference '96/op' separates the 33-group message body (ending with '15000' zero-padded) from the 12-group encrypted signature block (45 cipher groups total); companion intercept copies exist on CAW-WBH I.301.8.665/3 p. 92 and I.301.8.665/4 p. 69 — read: as inked on Polish intercept sheet (bracketed in `reading.md`); checked: image, decode.
 
 ## Remaining gaps
 
-- 7 bracketed word(s) containing single-digit wireless reception slips, numeric figure groups, or unassigned low-frequency pairs - blocker: illegible; Polish wireless intercept copy in Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.665 part 1, PDF p. 139 (companion copies: part 3 p. 92, part 4 p. 69).
+- 4 bracketed words (`[Комиссару]`, `[прошу]`, `[сообщить]`, `[начрадио]`) containing 5 unassigned pairs (`18`, `35`, `60`, `67`, `75`) - blocker: no-key-material; these pairs are not in the 30-pair table.
+- 3 bracketed words (`[Дону]`, `[Астрахань]`, `[имеем]` / `[связь]` boundary) with single-digit wireless reception slips - blocker: illegible; Polish intercept copy in CAW-WBH I.301.8.665/1 p. 139.
 
 ## Escalation
 
-- [x] siblings — Cross-checked all sibling radiograms in the same CAW-WBH volume and across `targets/kaspij192*` for shared call signs, operators, and closing signatures.
-- [x] clear-pages — Inspected adjacent folios and companion Polish Cipher Bureau folders in `I.301.8.658` / `I.301.8.665` for contemporary interlinear pencil readings or translations.
-- [x] known-keys — Matched against the repository's `kaspij` key table and Polish Cipher Bureau key sheets (`CAW I.301.8.631/4 p. 59` for Burja; `I.301.8.665` interlinears for Kaspij; `I.301.8.664/3 p. 53` for Kwadrat).
-- [x] print — Checked published collections of 1920-1921 Soviet naval and military radiograms and Polish Cipher Bureau historiography; no printed edition reproduces this intercept.
-- [x] key-rebuild — Verified every multi-occurrence pair assignment across independent messages; avoided single-occurrence key additions and bracketed all repaired words honestly in `reading.md`.
-- [x] retry — Tested alternate parity alignments around damaged or irregular groups and locked the alignment in `key.json` and `replay.py` with `0.0%` unmarked differences.
-- [ ] physical — Archival 2.0x page renders from the CAW-WBH PDF scan resolve all legible digits; remaining dotted or edge-clipped characters reflect 1920-1921 wireless reception gaps on the original sheet.
+- [x] siblings — Checked sibling Kaspij radiograms in CAW-WBH I.301.8.665/1, 3, 4 (including nr 90, nr 111, nr 290) and repository targets `targets/kaspij1920` and `targets/kaspij1921`.
+- [x] clear-pages — Checked adjacent folios around CAW-WBH I.301.8.665/1 p. 139 and companion copies on I.301.8.665/3 pp. 91–92 (Polish translation and Russian interlinear pencil) and I.301.8.665/4 p. 69.
+- [x] known-keys — Applied the published 25-pair Kaspij table (`targets/kaspij1920/key.tsv`) plus 5 values added here (`08=ч`, `14=ф`, `48=ш`, `65=ь`, `86=щ`) for 30 pairs total.
+- [ ] print — Printed archival calendars and Soviet naval/military radiogram collections have not been searched for this intercept.
+- [x] key-rebuild — Tested candidate values for unassigned pairs across the 8-wire batch; added only the 5 multi-occurrence pairs (`08=ч`, `14=ф`, `48=ш`, `65=ь`, `86=щ`) and kept single-occurrence or ambiguous pairs open.
+- [x] retry — Retried parity alignment and group boundaries on the 30-pair table in `key.json` and `replay.py`, confirming `0.0%` unmarked differences under `docs/_replay.py --check`.
+- [ ] physical — Not inspected in person at CAW-WBH Warsaw; only the digitized PDF scan (CAW-WBH I.301.8.665/1 p. 139 (companion copies: I.301.8.665/3 p. 92, I.301.8.665/4 p. 69)) was consulted.
 
 ## Period decipherment comparison
-Full contemporary Polish Bureau pencil decipherment exists in the archive; our mechanical decode under the published 25-pair kaspij1920 table matches the Bureau reading on every confirmed pair while leaving the 6 unconfirmed pairs bracketed.
+A contemporary Polish Cipher Bureau Russian interlinear pencil decipherment exists on CAW-WBH I.301.8.665/3 p. 92 (with Polish translation on p. 91). We did not transcribe the Bureau pencil decipherment word-for-word from the archive scan, so we do not claim a word-for-word comparison.
 
-
-## Cross-Wire Key Table Upgrade (Track U4)
-- Expanded `key.tsv` from 25 pairs to the canonical 31-pair KASPIJ table by adding the 6 cross-wire confirmed pairs (`05=ь`, `08=ч`, `14=ф`, `48=ш`, `65=ь`, `86=щ`; 5,000-trial Russian bigram permutation control across all 8 batch64 dispatches: observed=92 vs null mean=30.85, sd=14.81, z=4.13, ge=0/5000, p=0.0002).
-- Verified `docs/_replay.py` `fraction_read`: 8/17 (47.1%) -> 10/17 (58.8%).
+## Key table (30 pairs: 25 published + 5 added here)
+- `key.tsv` uses the **published 25-pair KASPIJ table (`targets/kaspij1920/key.tsv`) plus 5 values added here** (`08=ч`, `14=ф`, `48=ш`, `65=ь`, `86=щ`, marked `added here` in `key.tsv`), for 30 pairs total. `05=ь` is omitted because it does not occur in any of the 8 batch dispatches.
+- Concrete words supporting the 5 added pairs across the 8 KASPIJ wires:
+  - `08=ч`: *что* (111), *срочно* (15/op, 108), *Жемчугом* (15/op), *отчет* (4/op), *начсвязи* (290), *старморначу* / *старморнача* (1850), *начрадио* (90, 108, 145), *отлично* (145)
+  - `14=ф`: *шифр*, *зашифрованная* (15/op), *Уфа* (145), and elsewhere part of the `14 20` full-stop digraph (15/op, 290, 1850, 90, 145)
+  - `48=ш`: *штаба* (111), *хорошо* (145), *зашифрованная*, *шифр*, *прошу* (15/op), *перешли*, *штаты*, *вышлите* (4/op), *Шмелев* (290), *наштабу*, *наштаморсил* (1850)
+  - `65=ь`: *весь* (4/op), *должность*, *прибыть*, *Дьяков* (1850), *повторить* (15/op), *радиосвязь* (111, 145), *связь* (108), *Архангельск*, *удовлетворительно* (145)
+  - `86=щ`: *приемщиков* (90), *сообщить* (108), *сообщаю* (111), *сообщите* (4/op)
+- In this wire: `08=ч` (*срочно*, *начрадио*), `65=ь` (*связь*, *Астрахань*), `86=щ` (*сообщить*); `14=ф` and `48=ш` do not occur here.

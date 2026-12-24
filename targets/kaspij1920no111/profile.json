@@ -63,7 +63,7 @@
     },
     "key_order": "random",
     "word_division": "none",
-    "sibling_key": "Applies repository kaspij key table (targets/kaspij1920/key.tsv)."
+    "sibling_key": "Applies the published 25-pair KASPIJ table (targets/kaspij1920/key.tsv) plus 5 values added here (08=ч, 14=ф, 48=ш, 65=ь, 86=щ) for 30 pairs total."
   },
   "solution": [
     {
@@ -75,7 +75,7 @@
     {
       "date": "2026-12-23",
       "kind": "sibling key",
-      "what": "Aligned 100 digit pairs and deciphered with Kaspij 1920 2-digit Russian substitution cipher (targets/kaspij1920), reproducing 12/15 exact words (80.00%).",
+      "what": "Aligned 100 digit pairs and deciphered with the published 25-pair KASPIJ table (targets/kaspij1920/key.tsv) plus 5 values added here (08=ч, 14=ф, 48=ш, 65=ь, 86=щ; 30 pairs total), reproducing 12/15 exact words (80.00%).",
       "result": "worked",
       "technique": [
         "key-structure hypothesis"
@@ -119,7 +119,7 @@
       "key.json"
     ],
     "method": "read with known key",
-    "method_basis": "Applied Kaspij 1920 2-digit Russian substitution cipher (targets/kaspij1920) to 42 groups (100 pairs), reproducing 12 of 15 cipher words literally (80.00%, 0.0% unmarked differences).",
+    "method_basis": "Applied the published 25-pair KASPIJ table (targets/kaspij1920/key.tsv) plus 5 values added here (08=ч, 14=ф, 48=ш, 65=ь, 86=щ; 30 pairs total) to 42 groups (100 pairs), reproducing 12 of 15 cipher words literally (80.00%, 0.0% unmarked differences).",
     "contribution": [
       "transcription",
       "sender or date identified"
@@ -139,7 +139,7 @@
     "fraction_read": 0.8,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py over reading.md against key.tsv: 12 of 15 cipher words exact (80.00%), 3 marked, 0 unread, 0 unmarked.",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against the 30-pair key.tsv (published 25-pair KASPIJ table plus 5 values added here): 12 of 15 cipher words exact (80.00%), 3 marked, 0 unread, 0 unmarked.",
     "texts": [
       {
         "doc": "cat8539",
@@ -152,17 +152,22 @@
         "translation": "translation.md",
         "language": "Russian",
         "state": "read in part",
-        "read_share": 0.6,
+        "read_share": 0.8,
         "cipher_words": 15,
-        "holes": 6,
+        "holes": 3,
         "summary": "To the Chief Radio Officer of the Caspian Sea Staff: I report that radio communication has been established with Rostov-on-Don. Radio Chief Volynets, Military Commissar Yablonsky."
       }
     ],
     "gaps": [
       {
-        "item": "6 words containing open pairs from the published 25-pair kaspij1920 table (05, 08, 14, 48, 65, 86 remain unconfirmed) or reception slips",
+        "item": "Bracketed words with damaged digit (0?) at the p. 42-43 page break and wireless reception slips",
+        "blocker": "illegible",
+        "detail": "Damaged digit at page break and single-letter wireless reception slips on CAW-WBH I.301.8.665/4 pp. 42-43."
+      },
+      {
+        "item": "1 bracketed word ([Ростовом]) containing unassigned pair 35",
         "blocker": "no-key-material",
-        "detail": "Uses the published targets/kaspij1920/key.tsv unchanged; unconfirmed pairs are bracketed in reading.md."
+        "detail": "Pair 35 is not assigned in the 30-pair table (published 25-pair KASPIJ table plus 5 values added here)."
       }
     ],
     "credits": [

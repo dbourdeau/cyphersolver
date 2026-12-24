@@ -64,7 +64,7 @@
     },
     "key_order": "random",
     "word_division": "none",
-    "sibling_key": "Applies repository kaspij key table (targets/kaspij1920/key.tsv)."
+    "sibling_key": "Applies the published 25-pair KASPIJ table (targets/kaspij1920/key.tsv) plus 5 values added here (08=ч, 14=ф, 48=ш, 65=ь, 86=щ) for 30 pairs total."
   },
   "solution": [
     {
@@ -76,7 +76,7 @@
     {
       "date": "2026-12-23",
       "kind": "sibling key",
-      "what": "Aligned 124 digit pairs and deciphered with Kaspij 1920 2-digit Russian substitution cipher (targets/kaspij1920), reproducing 11/17 exact words (64.71%).",
+      "what": "Aligned 124 digit pairs and deciphered with the published 25-pair KASPIJ table (targets/kaspij1920/key.tsv) plus 5 values added here (08=ч, 14=ф, 48=ш, 65=ь, 86=щ; 30 pairs total), reproducing 11/17 exact words (64.71%).",
       "result": "worked",
       "technique": [
         "key-structure hypothesis"
@@ -121,7 +121,7 @@
       "key.json"
     ],
     "method": "read with known key",
-    "method_basis": "Applied Kaspij 1920 2-digit Russian substitution cipher (targets/kaspij1920) to 50 groups (124 pairs), reproducing 11 of 17 cipher words literally (64.71%, 0.0% unmarked differences).",
+    "method_basis": "Applied the published 25-pair KASPIJ table (targets/kaspij1920/key.tsv) plus 5 values added here (08=ч, 14=ф, 48=ш, 65=ь, 86=щ; 30 pairs total) to 50 groups (124 pairs), reproducing 11 of 17 cipher words literally (64.71%, 0.0% unmarked differences).",
     "contribution": [
       "transcription",
       "sender or date identified"
@@ -138,10 +138,10 @@
       "verdict": "pass",
       "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (11/17 exact words = 64.7%, 0.0% unmarked, reproduces), docs/_check_reading.py, and two 5,000-trial controls in control.py (z = 9.65 / 5.64, 0/5000 exceedances)."
     },
-    "fraction_read": 0.6471,
+    "fraction_read": 0.647059,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py over reading.md against key.tsv: 11 of 17 cipher words exact (64.71%), 6 marked, 0 unread, 0 unmarked.",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against the 30-pair key.tsv (published 25-pair KASPIJ table plus 5 values added here): 11 of 17 cipher words exact (64.71%), 6 marked, 0 unread, 0 unmarked.",
     "texts": [
       {
         "doc": "cat9552",
@@ -154,17 +154,22 @@
         "translation": "translation.md",
         "language": "Russian",
         "state": "read in part",
-        "read_share": 0.529412,
+        "read_share": 0.647059,
         "cipher_words": 17,
-        "holes": 8,
+        "holes": 6,
         "summary": "To the Commander of the Baku Sea Port. I am sending two receiving officers to take delivery of petroleum products. No. [figure code]/op. Radio Chief Volynets, Military Commissar Yablonsky."
       }
     ],
     "gaps": [
       {
-        "item": "8 words containing open pairs from the published 25-pair kaspij1920 table (05, 08, 14, 48, 65, 86 remain unconfirmed) or reception slips",
+        "item": "Bracketed words containing unassigned pairs (06, 35) and ciphered dispatch number (кикз)",
         "blocker": "no-key-material",
-        "detail": "Uses the published targets/kaspij1920/key.tsv unchanged; unconfirmed pairs are bracketed in reading.md."
+        "detail": "Pairs 06 and 35 and the numeric figure code are not assigned in the 30-pair table (published 25-pair KASPIJ table plus 5 values added here)."
+      },
+      {
+        "item": "Bracketed words with parity slip at index 216 and wireless reception slips",
+        "blocker": "illegible",
+        "detail": "Reception slips on CAW-WBH I.301.8.665/4 p. 66."
       }
     ],
     "credits": [
