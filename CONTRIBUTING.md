@@ -179,6 +179,12 @@ Conventions). In short:
 - Leave the generated files alone (`docs/*.html` built by `docs/_build_site.py`, `docs/search.json`,
   `docs/pages.json`, `docs/writeups.html`). They are rebuilt when the contribution is merged.
 - Say in the description how you want to be credited (full name, initials or a handle, and a link if you like).
+- **World War I messages (1914-1918).** Give the message's page on George Lasry's
+  [WWI Cipher Repository](https://www.ww1ciphers.com/) if it has one. He is told by a comment that mentions him when a World
+  War I result is sent and again when it is merged, so that he can update his site and credit you
+  (`tools/ww1_notify.py`, hourly; the label `ww1ciphers` adds one it missed). Not on GitHub? Copy ww1.ciphers@gmail.com on your
+  e-mail. His terms ask for written permission before any systematic automated retrieval of his pages: do not send an agent
+  through them in bulk.
 
 ## Review and merging
 
