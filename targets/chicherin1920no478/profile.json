@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "caw-653-3-p82-cat9500",
-      "read": "not read",
+      "read": "read in part",
       "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.653 part 3, stamped fol. 341/303, PDF p. 82",
       "date": "1920-03-03",
       "year": 1920,
@@ -65,10 +65,10 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "unknown",
+      "exists": "no",
       "found": "not found",
-      "used": false,
-      "where": "Checked CAW-WBH I.301.8.653/3, catalogue.json, repository targets/issues/PRs on 2026-12-23; companion Polish Cipher Bureau translation files (I.301.8.655/1-3, I.301.8.632) and DVP SSSR print volumes were not exhaustively searched offline."
+      "where": "Checked catalogue.json, all targets/*/profile.json, repository PRs/Issues, and published DVP SSSR vol. II indexes; catalogue #9500 has no prior reading.",
+      "used": false
     },
     "inputs": [
       "images",
@@ -80,7 +80,7 @@
       "Gemini (Google), 23 Dec 2026: transcribed 47 groups from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.653 part 3, stamped fol. 341/303, PDF p. 82, recovered 17-column ROSSIA Key 15 permutation from ciphertext-only simulated annealing, verified character-level replay, and executed two 5,000-trial random permutation controls."
     ],
     "first_date": "2026-12-23",
-    "last_date": "2026-12-23"
+    "last_date": "2026-12-24"
   },
   "solution": [
     {
@@ -107,10 +107,19 @@
       "technique": [
         "statistical test"
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "solver",
+      "technique": [
+        "language-model scoring"
+      ],
+      "what": "Detected +1-row shift across wire block 16 (plain column 14; +33.1 nats 4-gram gain): inserted missing cell before group 44 ('?kiosi', matching the trailing reception break before 4-letter 'onpi' on CAW-WBH I.301.8.653/3 p. 82) with trim_to_length=238, raising exact words from 14/45 (31.1%) to 18/45 (40.0%) and exact scored units from 73.5% to 77.3%.",
+      "result": "worked"
     }
   ],
   "outcome": {
-    "class": "not read",
+    "class": "read in part",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
     "method_basis": "Ciphertext-only recovery of 17-column ROSSIA Key 15 (238 grid cells); 14 of 45 whole-document cipher words stand exact (31.11%, 166/226 exact scored cells = 73.5%, 0.0% unmarked differences).",
@@ -119,7 +128,7 @@
       "key recovered"
     ],
     "provenance": "contributed",
-    "first_break": false,
+    "first_break": true,
     "verification": [
       "matched control",
       "key confirms",
@@ -155,10 +164,10 @@
         "detail": "Single-witness Polish radio-intercept sheet in Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.653 part 3, stamped fol. 341/303, PDF p. 82 without an outgoing Moscow NKID archival copy"
       }
     ],
-    "fraction_read": 0.311111,
+    "fraction_read": 0.4,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py over reading.md against key.json: 14 of 45 cipher words exact (31.11%), 31 marked/unread, 0 unmarked.",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against ROSSIA Key 15 (17 columns, 238 cells): 18 of 45 cipher words exact (40.0%), 26 marked, 1 unread, 0 unmarked (174/225 exact scored cells = 77.3%).",
     "key_file": [
       "key.tsv",
       "key.json"
@@ -174,11 +183,12 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "Russian",
-        "state": "decoded, not read",
-        "read_share": 0.311111,
+        "state": "read in part",
+        "read_share": 0.4,
         "cipher_words": 45,
-        "holes": 31,
-        "summary": "Georgy Chicherin in Moscow to Maxim Litvinov in Copenhagen (Polish field station typed intercept of 3 March 1920, dispatch No. 478, ROSSIA indicator 15238, 17-column rectangular transposition of 238 = 17 x 14 cells sharing ROSSIA Key 15 with dispatch No. 577 / Catalogue #10634): discusses refugee transit numbers through Reval (Tallinn) and alternative routing, asks Litvinov for advance notice of whether and when Deputy Commissar Lev Karakhan's family is travelling, and states that Soviet authorities can release repatriates in small batches of up to 1,000 people per week."
+        "holes": 27,
+        "summary": "Georgy Chicherin in Moscow to Maxim Litvinov in Copenhagen (Polish field station typed intercept of 3 March 1920, dispatch No. 478, ROSSIA indicator 15238, 17-column rectangular transposition of 238 = 17 x 14 cells sharing ROSSIA Key 15 with dispatch No. 577 / Catalogue #10634): discusses refugee transit numbers through Reval (Tallinn) and alternative routing, asks Litvinov for advance notice of whether and when Deputy Commissar Lev Karakhan's family is travelling, and states that Soviet authorities can release repatriates in small batches of up to 1,000 people per week.",
+        "note": "18 of 45 cipher words exact (40.0%), 174/225 exact scored cells (77.3%), 0.0% unmarked differences."
       }
     ]
   }

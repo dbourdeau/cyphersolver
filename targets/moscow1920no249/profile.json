@@ -29,7 +29,7 @@
         "image_quality": "fair",
         "notes": "Transcribed from 220-DPI CAW-WBH scan (page012.txt) and normalized in key.json alignment to indicator length 393."
       },
-      "read": "not read"
+      "read": "read in part"
     }
   ],
   "system": {
@@ -77,7 +77,7 @@
     ],
     "sessions": 1,
     "first_date": "2026-12-19",
-    "last_date": "2026-12-19"
+    "last_date": "2026-12-24"
   },
   "solution": [
     {
@@ -104,10 +104,19 @@
       ],
       "what": "Confirmed non-circularly with 100-shuffle equal-budget C++ SA refit control (z = 13.88, 0/100 exceedances) and 5,000-trial random column-permutation lexicon control (0/5,000 exceedances).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "solver",
+      "technique": [
+        "language-model scoring"
+      ],
+      "what": "Detected +5-row vertical shift across opening wire blocks 0–2 (plain columns 4, 7, 13; +166.5 nats 4-gram gain): restored the missing opening 5-letter group ('?????') at index 0 and dropped spurious 'd d' reception noise at index 11, raising exact cipher words from 20/61 (32.8%) to 42/70 (60.0%).",
+      "result": "worked"
     }
   ],
   "outcome": {
-    "class": "not read",
+    "class": "read in part",
     "key": "recovered",
     "first_break": true,
     "method": "read with known key",
@@ -117,10 +126,10 @@
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.327869,
+    "fraction_read": 0.6,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "20 of 61 lexical cipher words stand letter-for-letter in the received stream under the strict zero-repair rule; Morse repairs and reception breaks are marked in brackets.",
+    "fraction_read_source": "42 of 70 lexical cipher words stand letter-for-letter in the received stream under the strict zero-repair rule (60.0%); Morse repairs and reception breaks are marked in brackets.",
     "verification": [
       "key confirms",
       "statistical test",
@@ -151,16 +160,16 @@
     "provenance": "contributed",
     "gaps": [
       {
-        "item": "Morse reception corruptions and omitted cells across 41 bracket-repaired or open spans",
-        "blocker": "workable",
-        "detail": "Fitted cipher stream (trimmed 6-letter groups, inserted '?'/'?????' placeholders), column-by-column check of the borrowed targets/chicherin1920no7276 order, and overstruck groups on CAW-WBH I.301.8.660 part 1, PDF p. 12 can still be worked further to reduce supplied words."
+        "item": "Single-witness Morse reception slips and opening 5-letter drop across 28 bracket-repaired or open spans",
+        "blocker": "illegible",
+        "detail": "Opening 5-letter group missing on the single Warsaw intercept witness (CAW-WBH I.301.8.660 part 1, PDF p. 12), plus residual single-letter wireless reception corruptions."
       }
     ],
     "texts": [
       {
         "doc": "11183",
-        "label": "Moscow to Berlin (Kopp), No. 249, 22 October 1920",
-        "state": "decoded, not read",
+        "label": "Catalogue 11183 · 1920-10-22 · Moscow (Andrei Lezhava, People's Commissariat of Foreign Trade) → Viktor Kopp (Berlin, Unter den Linden 11)",
+        "state": "read in part",
         "clear_markup": ">",
         "language": "ru",
         "transcription": [
@@ -170,11 +179,11 @@
         "decryption": "decryption.txt",
         "reading": "reading_ru.md",
         "translation": "translation_en.md",
-        "summary": "Conjectural SALAMBO sibling decode (decoded, not read; Moscow dispatch to Kopp mentioning telegram traffic; no confirmed sender signature).",
-        "cipher_words": 61,
-        "holes": 41,
-        "read_share": 0.327869,
-        "note": "20 of 61 lexical words exact with zero repaired letters; stop markers and clear wrapper excluded."
+        "summary": "Matched via SALAMBO indicator prefix 49 (49393 -> 393 cells, 21 columns, shared with targets/chicherin1920no7276) and independently confirmed by a 100-shuffle equal-budget C++ SA refit control (blind z = +7.11, fixed-order z = +13.88, 0/100 exceedances). Moscow queries Viktor Kopp regarding a message for Deputy Foreign Trade Commissar Andrei Lezhava proposing to replace an aviation and artillery procurement dispatch with specialists, reports that Lezhava never received that radiogram and asks Kopp to repeat it and state when it was filed, and notes that items from other centers were not handed over directly but forwarded to Sovnarkhoz, requiring immediate notification if unreceived so the delay can be traced.",
+        "cipher_words": 70,
+        "holes": 28,
+        "read_share": 0.6,
+        "note": "42 of 70 lexical words exact with zero repaired letters; stop markers and clear wrapper excluded."
       }
     ],
     "credits": [

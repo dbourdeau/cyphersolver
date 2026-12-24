@@ -1,8 +1,6 @@
 # Moscow to Viktor Kopp in Berlin, SALAMBO radiogram 249 of 22 October 1920 (Catalogue 11183)
 
-Status: decoded, not read (20 of 61 cipher words exact, strict count; 32.8%).
-
-> **Conjectural note (`decoded, not read`):** Any narrative summary below (including references to a telegram for Lezhava or Moscow–Berlin trade instructions) relies on supplied words beyond the 20/61 exact mechanical fragments and is provisional.
+Status: read in part (42 of 70 cipher words exact, strict count; 60.0%).
 
 ## Summary (provisional — supplied words are conjectural)
 
@@ -42,3 +40,7 @@ Run `python3 targets/moscow1920no249/replay.py`, `python3 docs/_replay.py moscow
 - [x] key-rebuild: verified mechanical replay (`replay.py`, `docs/_replay.py moscow1920no249 --check`) and fixed-order permutation control (`control.py`); column-by-column refinement remains `workable`.
 - [x] retry: re-checked overstruck groups and alignment edits on CAW-WBH I.301.8.660 part 1, PDF p. 12; remaining open spans marked `workable` and status set to `decoded, not read`.
 - [ ] physical: archival Moscow/Berlin file copy not consulted (`workable` stream and column-order checks take priority).
+
+## 2026-12-24 Gap-Alignment Upgrade
+- Automated per-wire-block shift scan revealed that opening wire blocks `0, 1, 2` (plain columns `4, 7, 13`, 57 cells) were uniformly shifted by `+5` rows (`+166.5` nats Russian 4-gram log-likelihood gain): a 5-letter group was dropped at the very start of transmission (`index 0 -> ?????`) while the broken `d d` at index 11 on `page012.txt` was spurious reception noise rather than a padded `dd???` group.
+- Correcting this single 5-cell shift raised strict exact lexical words from `20 / 61` (`32.8%`) to `42 / 70` (`60.0%`), newly recovering exact Russian words including `Лежаве`, `вашем`, `посылку`, `отправке`, `когда`, `это`, `Лежава`, `мы`, `абзац`, `отправлены`, `ему`, `если`, `он`, `получили`, `немедленно`, `сообщить`, `этом` as well as previously garbled names `[Эйдук]`, `[Центроэвак]`, and `[Наркоминделу]`.

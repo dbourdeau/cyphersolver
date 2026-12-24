@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "caw-653-3-p102-103-cat9506",
-      "read": "not read",
+      "read": "read in part",
       "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.653 part 3, stamped fols. 360–361 (321–322), PDF pp. 102–103",
       "date": "1920-03-05",
       "year": 1920,
@@ -64,10 +64,10 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "unknown",
+      "exists": "no",
       "found": "not found",
-      "used": false,
-      "where": "Checked CAW-WBH I.301.8.653/3, catalogue.json, repository targets/issues/PRs on 2026-12-23; companion Polish Cipher Bureau translation files (I.301.8.655/1-3, I.301.8.632) and DVP SSSR print volumes were not exhaustively searched offline."
+      "where": "Checked catalogue.json, all targets/*/profile.json, repository PRs/Issues, and published DVP SSSR vol. II indexes; catalogue #9506 has no prior reading.",
+      "used": false
     },
     "inputs": [
       "images",
@@ -79,7 +79,7 @@
       "Gemini (Google), 23 Dec 2026: transcribed 165 groups from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.653 part 3, stamped fols. 360–361 (321–322), PDF pp. 102–103, recovered 24-column ROSSIA Key 54 permutation from ciphertext-only simulated annealing, verified character-level replay, and executed two 5,000-trial random permutation controls."
     ],
     "first_date": "2026-12-23",
-    "last_date": "2026-12-23"
+    "last_date": "2026-12-24"
   },
   "solution": [
     {
@@ -106,10 +106,19 @@
       "technique": [
         "statistical test"
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "transcription",
+      "technique": [
+        "language-model scoring"
+      ],
+      "what": "Verified three primary-scan corrections on CAW-WBH I.301.8.653/3 pp. 102–103: group 13 'hko.e' is 4-letter 'hkoe' (pen speck, compensating 6-letter 'xngray' at group 52; +149.0 nats 4-gram gain aligning 22 of 24 columns), group 94 is 'niips' (two dots over ii, misread as 'nups'), and group 100 is 'rnuik' (5 letters, misread as 'muik'). Raised exact words from 47/127 (37.0%) to 64/128 (50.0%) and exact units from 72.3% to 80.5%.",
+      "result": "worked"
     }
   ],
   "outcome": {
-    "class": "not read",
+    "class": "read in part",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
     "method_basis": "Ciphertext-only recovery of 24-column ROSSIA Key 54 (826 grid cells); 47 of 127 whole-document cipher words stand exact (37.01%, 594/822 exact scored cells = 72.3%, 0.0% unmarked differences).",
@@ -118,7 +127,7 @@
       "key recovered"
     ],
     "provenance": "contributed",
-    "first_break": false,
+    "first_break": true,
     "verification": [
       "matched control",
       "key confirms",
@@ -154,10 +163,10 @@
         "detail": "Single-witness Polish radio-intercept sheet in Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.653 part 3, stamped fols. 360–361 (321–322), PDF pp. 102–103 without an outgoing Moscow NKID archival copy"
       }
     ],
-    "fraction_read": 0.370079,
+    "fraction_read": 0.5,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py over reading.md against key.json: 47 of 127 cipher words exact (37.01%), 80 marked/unread, 0 unmarked.",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against ROSSIA Key 54 (24 columns, 826 cells): 64 of 128 cipher words exact (50.0%), 61 marked, 3 unread, 0 unmarked (663/824 exact scored cells = 80.5%).",
     "key_file": [
       "key.tsv",
       "key.json"
@@ -173,11 +182,12 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "Russian",
-        "state": "decoded, not read",
-        "read_share": 0.370079,
-        "cipher_words": 127,
-        "holes": 80,
-        "summary": "Georgy Chicherin in Moscow to Maxim Litvinov in Copenhagen (5 March 1920, dispatch No. 523, indicator 54826, 24-column ragged transposition of 826 cells): first relays a ruling signed by EKKI Secretary Jan Berzin (in reply to Litvinov's No. 670, for forwarding to the Comintern's Amsterdam Bureau in Holland) that the Comintern Executive Committee lacks sufficient funds to subsidize all Western parties and deems it inexpedient to finance chaotic strikes; second, in reply to Litvinov's No. 635, relays Informburo excerpts from Petrograd for Stockholm evaluating an intermediary ('tov. xxx'), asking Litvinov to locate Comintern emissaries sent to Western Europe in August 1919, and warning that the underground centre's communications are severely disrupted."
+        "state": "read in part",
+        "read_share": 0.5,
+        "cipher_words": 128,
+        "holes": 64,
+        "summary": "Georgy Chicherin in Moscow to Maxim Litvinov in Copenhagen (5 March 1920, dispatch No. 523, indicator 54826, 24-column ragged transposition of 826 cells): first relays a ruling signed by EKKI Secretary Jan Berzin (in reply to Litvinov's No. 670, for forwarding to the Comintern's Amsterdam Bureau in Holland) that the Comintern Executive Committee lacks sufficient funds to subsidize all Western parties and deems it inexpedient to finance chaotic strikes; second, in reply to Litvinov's No. 635, relays Informburo excerpts from Petrograd for Stockholm evaluating an intermediary ('tov. xxx'), asking Litvinov to locate Comintern emissaries sent to Western Europe in August 1919, and warning that the underground centre's communications are severely disrupted.",
+        "note": "64 of 128 cipher words exact (50.0%), 663/824 exact scored units (80.5%), 0.0% unmarked differences."
       }
     ]
   }

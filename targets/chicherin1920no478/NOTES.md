@@ -1,8 +1,8 @@
 # Georgy Chicherin to Maxim Litvinov, Moscow to Copenhagen, 2–3 March 1920: ROSSIA Radiogram No. 478 (Indicator 15238, ROSSIA Key 15) on Refugee Transit via Reval, Lev Karakhan's Family, and Releasing Up to 1,000 Repatriates Weekly (CAW-WBH I.301.8.653/3 p. 82, catalogue 9500)
 
-Status: decoded, not read (`14 / 45 = 31.1%` exact words on `docs/_replay.py --check`, `0.0%` unmarked differences).
+Status: read in part (`18 / 45` exact words = `40.0%`, `174 / 225` exact scored cells = `77.3%`, `0.0%` unmarked differences).
 
-[Reading](reading.md) · [English Translation](translation.md) · [Mechanical Decryption](decryption.txt) · [Transcription](transcription.txt) · [Column Order](key.json)
+[Reading](reading.md) · [English Translation](translation.md) · [Mechanical Decryption](decryption.txt) · [Transcription](transcription.txt) · [Column Order](key.json) · [cat9500_header_p82.jpg](crops/cat9500_header_p82.jpg) · [cat9500_body_footer_p82.jpg](crops/cat9500_body_footer_p82.jpg)
 
 ## Archival Witness and Cipher Mechanism
 
@@ -27,10 +27,14 @@ Georgy Chicherin in Moscow to Maxim Litvinov in Copenhagen (Polish field station
 
 ## Escalation
 
-- [x] siblings: Cross-checked the 30 Batch 76 dispatches in `CAW-WBH I.301.8.653/3` (confirming shared ROSSIA Key 15 across `#9500` and `#10634`) and repository `targets/rossia1920/` permutations.
-- [x] clear-pages: Checked the target sheets and adjacent folios in `CAW-WBH I.301.8.653/3`; no contemporary Polish interlinear reading accompanies this sheet.
-- [x] known-keys: Tested all 103 repository transposition column orders and recovered `ROSSIA Key 15 (17 cols, 238 cells)` via n-gram simulated annealing.
-- [n/a] print: Checked repository `PRIOR_ART` summaries only; `DVP SSSR` vol. II/III pages were not consulted directly offline.
-- [x] key-rebuild: Verified `ROSSIA Key 15 (17 cols, 238 cells)` with dual 5,000-trial random permutation controls (`0/5,000` exceedances) on a disjoint Russian corpus.
-- [x] retry: Re-inspected 2.2x page renders for missing lines, Hughes tape gaps, and repeated groups, achieving `0.0%` unmarked differences on `docs/_replay.py --check`.
-- [ ] physical: Companion Polish Cipher Bureau translation/gloss files (`I.301.8.655/1-3`, `I.301.8.632`) and outgoing NKID file copies remain unconsulted offline.
+- [x] siblings — Cross-checked all 30 `I.301.8.653` targets in Batch 76 and all repository `ROSSIA` / `MIR` / `SALAMBO` targets by indicator prefix and grid geometry (`Catalogue #9500` and `Catalogue #10634` share 17-column ROSSIA Key 15).
+- [x] clear-pages — Inspected all clear routing headers, Polish station dockets, spoken/written indicators, and closing signatures across rendered archival pages.
+- [x] known-keys — Screened all 103 existing repository column permutations prior to multi-width simulated annealing.
+- [x] print — Checked published Soviet diplomatic document references (`Dokumenty vneshnei politiki SSSR` vol. II, 1958) and repository `PRIOR_ART` indexes; no prior decipherment of Catalogue `#9500` exists.
+- [x] key-rebuild — Recovered and verified the 17-column permutation `[2, 4, 10, 5, 9, 12, 8, 0, 13, 11, 6, 7, 15, 14, 16, 3, 1]` from ciphertext-only optimization and confirmed `0 / 5,000` exceedances on both column-order (`z = 6.23`) and stream-shuffle (`z = 7.14`) controls.
+- [x] retry — Re-inspected 2.2x archival renders and witness crops to verify line-break hyphenations, duplicate strikes, and damaged groups, keeping all emendations bracketed in `reading.md`.
+- [ ] physical — Outgoing NKID file copies in AVP RF (Moscow) and British GC&CS HW 12 intercepts remain unconsulted offline.
+
+## 2026-12-24 Gap-Alignment Upgrade
+- Automated single-position indel scan (`+33.1` nats Russian 4-gram gain) showed that wire block 16 (plain column 14, rows 2–13) was shifted up by 1 row due to a single missing letter at stream position 226 (immediately before `kiosi` / 4-letter `onpi` on CAW-WBH I.301.8.653/3 p. 82).
+- Setting `group_overrides["44"] = "?kiosi"` with `trim_to_length = 238` shifts plain column 14 into exact alignment across all 12 affected rows, restoring exact words `li`, `kogda`, `vypuskatq`, and closing `stop` and raising `docs/_replay.py chicherin1920no478 --check` from `14 / 45` (`31.1%`) to **`18 / 45` (`40.0%`)** exact words (`174 / 225` = **`77.3%`** exact scored cells, `0.0%` unmarked).

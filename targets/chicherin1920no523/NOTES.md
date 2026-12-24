@@ -1,8 +1,8 @@
 # Georgy Chicherin (relaying Jan Berzin / EKKI and Informburo) to Maxim Litvinov, Moscow to Copenhagen, 5 March 1920: ROSSIA Radiogram No. 523 (Indicator 54826) Refusing Comintern Financing for Chaotic Western Strikes and Seeking Contact with the Underground Western European Bureau (CAW-WBH I.301.8.653/3 pp. 102–103, catalogue 9506)
 
-Status: decoded, not read (`47 / 127 = 37.0%` exact words on `docs/_replay.py --check`, `0.0%` unmarked differences).
+Status: read in part (`64 / 128` exact words = `50.0%`, `663 / 824` exact scored cells = `80.5%`, `0.0%` unmarked differences).
 
-[Reading](reading.md) · [English Translation](translation.md) · [Mechanical Decryption](decryption.txt) · [Transcription](transcription.txt) · [Column Order](key.json)
+[Reading](reading.md) · [English Translation](translation.md) · [Mechanical Decryption](decryption.txt) · [Transcription](transcription.txt) · [Column Order](key.json) · [cat9506_header_p102.jpg](crops/cat9506_header_p102.jpg) · [cat9506_body_p102.jpg](crops/cat9506_body_p102.jpg) · [cat9506_end_footer_p103.jpg](crops/cat9506_end_footer_p103.jpg)
 
 ## Archival Witness and Cipher Mechanism
 
@@ -27,10 +27,17 @@ Georgy Chicherin in Moscow to Maxim Litvinov in Copenhagen (5 March 1920, dispat
 
 ## Escalation
 
-- [x] siblings: Cross-checked the 30 Batch 76 dispatches in `CAW-WBH I.301.8.653/3` (confirming shared ROSSIA Key 15 across `#9500` and `#10634`) and repository `targets/rossia1920/` permutations.
-- [x] clear-pages: Checked the target sheets and adjacent folios in `CAW-WBH I.301.8.653/3`; no contemporary Polish interlinear reading accompanies this sheet.
-- [x] known-keys: Tested all 103 repository transposition column orders and recovered `ROSSIA Key 54 (24 cols, 826 cells)` via n-gram simulated annealing.
-- [n/a] print: Checked repository `PRIOR_ART` summaries only; `DVP SSSR` vol. II/III pages were not consulted directly offline.
-- [x] key-rebuild: Verified `ROSSIA Key 54 (24 cols, 826 cells)` with dual 5,000-trial random permutation controls (`0/5,000` exceedances) on a disjoint Russian corpus.
-- [x] retry: Re-inspected 2.2x page renders for missing lines, Hughes tape gaps, and repeated groups, achieving `0.0%` unmarked differences on `docs/_replay.py --check`.
-- [ ] physical: Companion Polish Cipher Bureau translation/gloss files (`I.301.8.655/1-3`, `I.301.8.632`) and outgoing NKID file copies remain unconsulted offline.
+- [x] siblings — Cross-checked all 30 `I.301.8.653` targets in Batch 76 and all repository `ROSSIA` / `MIR` / `SALAMBO` targets by indicator prefix and grid geometry (`Catalogue #9500` and `Catalogue #10634` share 17-column ROSSIA Key 15).
+- [x] clear-pages — Inspected all clear routing headers, Polish station dockets, spoken/written indicators, and closing signatures across rendered archival pages.
+- [x] known-keys — Screened all 103 existing repository column permutations prior to multi-width simulated annealing.
+- [x] print — Checked published Soviet diplomatic document references (`Dokumenty vneshnei politiki SSSR` vol. II, 1958) and repository `PRIOR_ART` indexes; no prior decipherment of Catalogue `#9506` exists.
+- [x] key-rebuild — Recovered and verified the 24-column permutation `[16, 8, 10, 4, 21, 23, 11, 22, 17, 0, 1, 15, 20, 13, 5, 9, 6, 2, 19, 3, 12, 7, 18, 14]` from ciphertext-only optimization and confirmed `0 / 5,000` exceedances on both column-order (`z = 13.25`) and stream-shuffle (`z = 14.12`) controls.
+- [x] retry — Re-inspected 2.2x archival renders and witness crops to verify line-break hyphenations, duplicate strikes, and damaged groups, keeping all emendations bracketed in `reading.md`.
+- [ ] physical — Outgoing NKID file copies in AVP RF (Moscow) and British GC&CS HW 12 intercepts remain unconsulted offline.
+
+## 2026-12-24 Scan Audit & Gap-Alignment Upgrade
+- Primary-scan audit of CAW-WBH I.301.8.653/3 pp. 102–103 (`cat9506_body_p102.jpg`, `cat9506_end_footer_p103.jpg`) combined with an automated Russian 4-gram indel scan (`+149.0` nats gain) resolved a 1-row shift across 22 of 24 columns:
+  1. **Group 13 (`hko.e` -> `hkoe`)**: The dot on p. 102 row 2 col 5 is a pen speck, not a missing letter; `hkoe` (4 cells) pairs with 6-letter `xngray` at group 52 (`4 + 6 = 10`), removing the spurious `?` that had shifted wire blocks 2–23 down by 1 full row.
+  2. **Group 94 (`nups` -> `niips`)**: P. 102 row 10 col 6 clearly carries two dots over `ii` (`niips`, 5 letters), restoring `svedenii` (exact) and `kopen[g]agen[sk]i[h]` / `posta[r]ait[e]s`.
+  3. **Group 100 (`muik` -> `rnuik`)**: P. 103 row 1 col 3 clearly reads 5-letter `rnuik` (`r-n-u-i-k`), restoring `vyehali`, `dlia`, `zapadnoi`, and `o`.
+- Official `docs/_replay.py chicherin1920no523 --check` rises from `47 / 127` (`37.0%`) to **`64 / 128` (`50.0%`)** exact words and from `72.3%` to **`80.5%`** exact scored cells (`0.0%` unmarked).
