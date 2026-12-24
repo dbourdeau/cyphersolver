@@ -193,3 +193,16 @@ session, then the rows of paragraphs 1-2 transcribed in the sign names already u
 - [x] print: Láng (dissertation, Aetas 2014) identifies the letter, prints no text
 - [x] key-rebuild: alphabet rebuilt from the interlinear and written out with its evidence (`texts/mnl-g15-d80-f38_key.tsv`, 24 Dec 2026)
 - [x] retry: paragraphs 3-4 re-read 23 Oct 2026 and again 24 Dec 2026 (four [?] words settled); paragraphs 1-2 decoded sign by sign 24 Dec 2026
+
+## Maintainer decisions, 24 Dec 2026
+
+Daniel Bourdeau delegated these decisions to the session on 20 Dec 2026 and asked that no one be contacted.
+- The four paragraph 3-4 words settled on 24 Dec (tiszteket, valtoztatni, pedig, fiam) are transcription
+  corrections read on the full-resolution R496 scan, not sign-check calls: the 25 Nov 2026 rule in README
+  Conventions (the read share moves only where a blind human call removes a `[?]`) belongs to sign-check sheets
+  and is not applied to them. Under the stricter reading paragraphs 3-4 would be 62 of 66. No person has yet
+  checked the new rows against the image without AI help, and no held-out test was run.
+- Claims review of the page (24 Dec 2026) applied: sign notation of the hero and section 03, the R533 control
+  (one sibling, not two), the gaps belong to the 20 Sept normalisation, "his own captive son", and Hentér
+  "writing from Constantinople" (the envoy title was not checked against Láng). Left as is: "Extent: complete"
+  (generated from the class) and the profile's nomenclator field (it rests on the sibling letters, not re-checked).

@@ -212,3 +212,15 @@ record is corrected downwards by the strict word rule instead.
   338/409 = 0.826 before the supplied letters and open codes; passing 0.95 needs the 1761 key or several more glossed
   letters of the same code. Next steps: browser sweep of C8 A 63-64 and C8 A 65 for "(chiffrée)" letters with
   interlinear decipherments; MAR/G/178 and COL B 113/114 in the reading room.
+
+## Maintainer decisions, 24 Dec 2026
+
+Daniel Bourdeau delegated these decisions to the session on 20 Dec 2026 and asked that no one be contacted.
+- The strict word count is the figure of record: 186 of 409 cipher words (0.455), replacing 92.2% of tokens.
+  Brice Dudout's note had left this change to the maintainer; it follows the README word rule.
+- Claims review of the page (24 Dec 2026) applied: lede, the C-grade example list (193 is graded B in
+  key1761.tsv; it stays in the list of 37 above only if it carries a [?] mark in the reading), the history of
+  Dominica and Martinique cut back to what the sources carry, "physiocrat" cut, "almost certainly" two-part,
+  the bills of exchange, the unread word before "à nourir", the two word segmentations (384 and 409), the
+  sibling value counts, the A/B grade in the rule, the glance box, the [?] in the hero quote, the sibling
+  summary, and Dudout's recount of 16 Dec named on the page.
