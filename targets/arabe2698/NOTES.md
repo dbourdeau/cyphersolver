@@ -1,6 +1,6 @@
 # Paris, BnF Arabe 2698, f. 75v: the message in "the Rayhan script"
 
-Status: read in part (key recovered with the help of the treatise's clear pages; every gap is blocked from outside the page). First worked 23 Dec 2026.
+Status: decoded, not read (key recovered in part, and only with the help of the treatise's clear pages; every gap is blocked from outside the page). First worked 23 Dec 2026; state changed from "read in part" on 24 Dec 2026 after Brice Dudout's review (PR 3504).
 
 **Model reading. No reader of Arabic has checked it.**
 
@@ -26,9 +26,11 @@ Status: read in part (key recovered with the help of the treatise's clear pages;
 
 ## Tests
 
-- **Blind phrases** (`solver/blind_test.py`, `blind_test.log`): the key fitted on some of the 11 phrases and used unchanged on the others. Score on the unseen phrases, and the best of 12 shuffled texts treated the same way: phrases 1, 3, 5, 7, 9, 11: -2.47 against -3.26; 2, 4, 6, 8, 10: -2.96 against -3.25; 1-6: -3.05 against -3.22; 7-11: -2.42 against -3.39.
+- **Blind phrases** (`solver/blind_test.py`, `blind_test.log`): the key fitted on some of the 11 phrases and used unchanged on the others. Score on the unseen phrases, and the best of 12 shuffled texts treated the same way: phrases 1, 3, 5, 7, 9, 11: -2.47 against -3.26; 2, 4, 6, 8, 10: -2.96 against -3.25; 1-6: -3.05 against -3.22; 7-11: -2.42 against -3.39. Unseen signs that get the main letter of `key.tsv`, in the same order: 99 of 113 (88 %), 96 of 134 (72 %), 57 of 102 (56 %), 129 of 145 (89 %) (`outside_text.log`; Brice Dudout counted the same). **Fitted on phrases 1-6, the unseen text is not readable.**
 - **Weight of the author's wording:** the same reading at 25, 50 and 75 %; at 10 % a few words spoil, the set phrases hold (blind_test.log).
-- **Second copy of the signs** (`transcription_second.txt`, made in another session before the key was known; `solver/check_second_copy.py`): with the main letters of `key.tsv` and no repair, 91 of 246 signs fall inside words of a list drawn from the reading and the clear pages; the best of 20,000 shuffled keys covers 24 (`second_copy.log`). An early form of the key, with F as t and K as l, gave 102 against 22.
+- **Second copy of the signs (not independent evidence for the words)** (`transcription_second.txt`, made in another session before the key was known; `solver/check_second_copy.py`): with the main letters of `key.tsv` and no repair, 91 of 246 signs fall inside words of a list drawn from the reading and the clear pages; the best of 20,000 shuffled keys covers 24 (`second_copy.log`). An early form of the key, with F as t and K as l, gave 102 against 22. The word list comes from the reading itself and the two copies differ very little, so this shows that the copies agree, not that the words are right.
+- **Other texts in place of the clear pages** (24 Dec 2026, asked for by Brice Dudout; `solver/outside_text.py`, `outside_text.log`): the same solver with Ibn Arabi on letters, or random pages of his, instead of this treatise. **The key does not come back and no text appears.** Seven passages of the same length: 19 to 84 of the 247 signs get the main letter of `key.tsv` (221 with the treatise). Forty passages on letters together (193,587 letters): 141. Five short books on letters: 60. The treatise with the main words it shares with the message taken out: 60. In every case the solver finds another key that scores better than `key.tsv` does under that model (-2.58 to -2.68; `key.tsv` -2.88 to -2.98 under the four checked).
+- **What that test can show** (`solver/outside_control.py`, `outside_control.log`): on four passages of the clear pages enciphered here, the same outside texts give back 35 to 100 % of the letters when the signs are clean, and 28 to 94 % when they are damaged like the message (11 % wrong signs, 16 letters left out). So a failure on this message does not refute the key, but the key rests on the treatise's own set phrases and has no support independent of them except the marginal *y*.
 - A looser solver that lets many signs share a letter reaches a slightly higher score (-2.32) with nonsense. Scores alone do not prove the reading.
 - **Limits.** The message repeats set phrases of the clear pages ("fire, air, water and earth"), and the model was given those pages. The shuffles face the same model. There is no frozen held-out test (`tools/holdout`): the whole message had been read before one could be set up, and no unread passage in this script is left.
 - `docs/_validate.py` does not apply: more than 10 % of the signs carry a second letter or a correction.
@@ -36,7 +38,7 @@ Status: read in part (key recovered with the help of the treatise's clear pages;
 ## How much is read
 
 63 words. **28 are sure** (44 %): the main letters of the key give every letter. 12 need only the choice of a sign's second letter; 16 have a letter supplied that the page lacks; 4 have a sign corrected; 2 rest on a sign that occurs once; 1 (*fa-sunhu*, "so guard it") is a guess. Counted by signs: 219 main letter, 20 second letter, 8 corrected; 16 letters supplied (`build.py`).
-The sentences build throughout, but the first and the last lines lean most on repairs. "The name of the one ..." has no end on the page, and after "four others, fire" the other three elements may have been left out by the copyist.
+Every sentence has holes: sure words by sentence, in order, 3 of 15, 8 of 13, 5 of 8, 6 of 9, 6 of 11 and 0 of 7. The last one has none, and its wording follows the clear pages closely. By the rule in README Conventions (holes in most sentences) the text is *decoded, not read*. The only review of the reading is by the model that made it. "The name of the one ..." has no end on the page, and after "four others, fire" the other three elements may have been left out by the copyist.
 
 ## Already published?
 
@@ -71,4 +73,4 @@ Searched 23 Dec 2026: no earlier reading and no mention of the secret script fou
 
 ## Files
 
-`transcription.txt` (signs; {} = marginal insertions), `transcription_first.txt` and `transcription_second.txt` (the two earlier copies), `key.tsv`, `alignment.txt` (each sign with its letter), `build.py` (writes `decryption.txt`, `reading.md`, `validation.tsv` and the counts), `translation_en.md`, `replay.py`, `solver/` with its logs (`baseline_cribs.py`: a first search for set phrases with the general model, which found none). Images: BnF / Gallica; crops on the site page.
+`transcription.txt` (signs; {} = marginal insertions), `transcription_first.txt` and `transcription_second.txt` (the two earlier copies), `key.tsv`, `alignment.txt` (each sign with its letter), `build.py` (writes `decryption.txt`, `reading.md`, `validation.tsv` and the counts), `translation_en.md`, `replay.py`, `outside_text.log`, `outside_control.log` (24 Dec 2026), `solver/` (`baseline_cribs.py`: a first search for set phrases with the general model, which found none). Images: BnF / Gallica; crops on the site page.
