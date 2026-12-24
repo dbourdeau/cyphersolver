@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "target": "boreel1672",
- "title": "Johan Boreel, Dutch ambassador in London, to the States General, May-June 1672: cipher passages decoded, not read (Nationaal Archief 1.01.02, inv. 11670)",
+ "title": "Johan Boreel, Dutch ambassador in London, to the States General, May-June 1672 (Nationaal Archief 1.01.02, inv. 11670), and Johan Meerman to Johan de Witt, 5 April 1672 (3.01.17, inv. 1769)",
  "documents": [
   {
    "id": "register",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "Nationaal Archief, The Hague, 1.01.02 (States General), inv. 11670, views 0154-0164 (register copies)",
    "date": "late May - June 1672 (double dates, e.g. London 7 June / 28 May 1672, received 18 June)",
    "year": 1672,
@@ -36,6 +36,40 @@
     "image_quality": "good",
     "notes": "Two AI readers, each without sight of the other, the machine-read text or a key: 2,576 numbers each, no number different; 22 places marked doubtful by one or both. One of them, the first 12 of view 0155 left, line 20, is a plain figure (pointed out by ajbeling, checked on the image): 2,575 cipher numbers."
    }
+  },
+  {
+   "id": "meerman",
+   "read": "read",
+   "shelfmark": "Nationaal Archief, The Hague, 3.01.17 (Grand Pensionary Johan de Witt), inv. 1769, scan 5, right page (original letter)",
+   "date": "5 April 1672",
+   "year": 1672,
+   "country": "Netherlands",
+   "route": "London -> The Hague",
+   "places": {
+    "from": "London",
+    "to": "The Hague"
+   },
+   "language": "Dutch",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 106,
+    "distinct": 20,
+    "unit": "code groups",
+    "measured": true,
+    "file": "addition_2026-12-24/transcription_meerman.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief scan, 5,000 px wide",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions, the second blind: no number different."
+   }
   }
  ],
  "system": {
@@ -43,7 +77,7 @@
    "monoalphabetic",
    "nomenclator"
   ],
-  "summary": "A 23-letter alphabet in order, 10 = a ... 32 = z (no j, k, v), one number per letter; three-figure numbers are code words. One passage on view 0163 uses the same alphabet from 78 = a.",
+  "summary": "A 23-letter alphabet in order, 10 = a ... 32 = z (no j, k, v), one number per letter; three-figure numbers are code words. The second letter of 14 June (view 0163) uses the same alphabet from 78 = a.",
   "symbol_kind": "digits and letters",
   "distinct_symbols": 63,
   "homophones": {
@@ -61,30 +95,34 @@
   "key_order": "alphabetical",
   "word_division": "none",
   "doubled_letters": "written twice",
-  "notes": "Clear words and cipher alternate within sentences; 19 code numbers (54 occurrences) have no value."
+  "notes": "Clear words and cipher alternate within sentences. 20 code numbers (55 occurrences): 11 have a value from decipherments of the time on other letters, nine (17 occurrences) have none. The alphabet from 10 equals table A of the Paets key (paets1673_feb); the code list differs."
  },
  "conditions": {
   "prior_solution": {
    "exists": "unknown",
    "found": "not found",
    "used": false,
-   "where": "No clear copy found in 347 of 987 pages of inv. 11670 (machine-read text, all of Boreel's letters included) or by 10 full-text searches of the 1672 records on Open Archieven; neighbouring views opened (0152, 0153, 0165, 0166), none found; secret resolutions inv. 3920-3922 and the bundles not read. Nothing in this repository, DECODE or Cryptiana unsolved.htm. ajbeling reports (PR #3340) period decipherments on other letters of Boreel in the same cipher (to De Witt, NA 3.01.17 inv. 1723-1725); not seen by us."
+   "where": "No clear copy found in 347 of 987 pages of inv. 11670 (machine-read text, all of Boreel's letters included) or by 10 full-text searches of the 1672 records on Open Archieven; neighbouring views opened (0152, 0153, 0165, 0166), none found; secret resolutions inv. 3920-3922 and the bundles not read. Nothing in this repository, DECODE or Cryptiana unsolved.htm. ajbeling reports (PR #3340) period decipherments on other letters of Boreel in the same cipher (to De Witt, NA 3.01.17 inv. 1723-1725); not seen by us. Added 24 December 2026: those decipherments, seen by ajbeling, give the code words used in the reading. They stand on other letters; none is known for the letters read here."
   },
   "inputs": [
    "images"
   ],
   "attack": "ciphertext-only",
-  "human_role": "Brice Dudout set the task. AI agents found the pages, transcribed, decoded, tested and read. No person has checked the transcription or the reading.",
+  "human_role": "Brice Dudout set the task. AI agents found the pages, transcribed, decoded, tested and read. No person has checked the transcription or the reading. Addition: Andrew Beling set the task and its rules; AI agents found the decipherments of the time, transcribed, read, translated and checked.",
   "tools": [
    "measurement/measure.py",
-   "count_words.py"
+   "count_words.py",
+   "replay.py",
+   "docs/_validate.py",
+   "addition_2026-12-24/count.py",
+   "addition_2026-12-24/compare_transcriptions.py"
   ],
   "models": [
    "Claude Opus 5.6",
    "Claude Opus 5.5"
   ],
   "first_date": "2026-12-23",
-  "last_date": "2026-12-23"
+  "last_date": "2026-12-24"
  },
  "solution": [
   {
@@ -116,22 +154,43 @@
    "kind": "reading",
    "what": "Two blind AI readers divided the letter strings into words: 359 of 454 cipher words alike without repair, 19 with a one-letter repair; 54 code occurrences without value. Decoded, not read.",
    "result": "partial"
-  }
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "ajbeling: the register pages transcribed without sight of the first transcription; 2,564 of 2,575 numbers the same, the rest at cut or blotted figures. Both alphabets confirmed by decipherments of the time on Boreel's letters to De Witt (3.01.17 inv. 1724, scans 2, 14, 26).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "what": "ajbeling: 22 code words taken from decipherments of the time on other letters (3.01.17 inv. 1723-1725 and 1770); 11 of them occur here, 38 times. Nine code numbers stay without a value.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "what": "ajbeling: Boreel's four letters read as sentences and translated, 394 of 452 cipher words; Meerman's passage of 5 April 1672, in the same cipher, 21 of 21. Doubtful figures looked at again on the image; those not settled are holes.",
+   "result": "partial"
+  },
+  {"date": "2026-12-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 2606 tokens, 42 types, nl-modern order 4: reading -3.262 per letter; random keys -7.022 (z 5.5); key annealed onto shuffled ciphertext best -3.969 (mean -4.008, z 26.1); annealer on the real text -2.834. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {
-  "class": "not read",
+ "outcome": {"validation": {"date": "2026-12-24", "model": "nl-modern", "file": "validation.tsv", "tokens": 2606, "types": 42, "tokens_per_type": 62.05, "score": -3.262, "nulls": {"random keys": {"n": 200, "mean": -7.022, "sd": 0.684, "max": -5.323, "z": 5.5, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.008, "sd": 0.029, "max": -3.969, "z": 26.1, "p": 0.1429}}, "power": -2.834, "verdict": "pass", "notes": "claimed per-occurrence score -3.262; polyphony 0.0; 75 unread tokens left out; annealer on the real text from random keys reached -2.834"}, 
+  "class": "read in part",
   "key": "partial",
-  "key_file": "key.tsv",
+  "key_file": [
+   "key.tsv",
+   "addition_2026-12-24/key_codes.tsv"
+  ],
   "method": "key recovered from ciphertext-only",
-  "method_basis": "The letter alphabet was read off the ciphertext (machine-read text, then the image transcriptions); its pre-registered test failed, so it is proposed, not validated. Code numbers have no value.",
-  "key_evidence": "Proposed, not validated: the pre-registered test on view 0162 failed (0.953 against best permuted key 0.728; margin 0.225 < 0.30). Two blind readers agree on 359 of 454 words. After submission ajbeling reported that decipherments of the time on other letters of Boreel (NA 3.01.17 inv. 1723-1725) confirm both alphabets; we have not seen them.",
+  "method_basis": "The letter alphabets were read off the ciphertext (machine-read text, then the image transcriptions). Their pre-registered test failed; decipherments of the time on other letters of Boreel confirm them. The code words come only from those decipherments.",
+  "key_evidence": "Decipherments of the time written over the numbers in Boreel's letters to De Witt (NA 3.01.17 inv. 1723-1725) spell words in both alphabets, for example 'ten huyse' and 'geadmitteert' (inv. 1724, scan 2) and 'animositeyt' (scans 14 and 26); seen by ajbeling, scans 2 and 14 also by the maintainers. The same key reads Meerman's letter unchanged. The pre-registered test on view 0162 failed (0.953 against best permuted key 0.728; margin 0.225 < 0.30) and stays recorded.",
   "contribution": [
-   "transcription"
+   "transcription",
+   "key recovered"
   ],
   "provenance": "mixed",
-  "verification": [
-   "none"
-  ],
+  "verification": ["contemporary decipherment", "statistical test"],
   "credits": [
    {
     "who": "dudout",
@@ -141,43 +200,129 @@
    },
    {
     "who": "ajbeling",
-    "role": "transcription",
-    "date": "2026-12-23",
-    "note": "Pointed out in PR #3340 that the first 12 of view 0155 left, line 20, is a plain figure; reported that period decipherments on Boreel's letters to De Witt (NA 3.01.17 inv. 1723-1725) confirm the key (not seen by us). With AI agents."
+    "role": "verification",
+    "date": "2026-12-24",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/3340",
+    "note": "Andrew Beling, with AI agents: confirmed both alphabets from decipherments of the time on Boreel's letters to De Witt (NA 3.01.17 inv. 1723-1725); compared an independent transcription (2,564 of 2,575 numbers the same) and pointed out that the 12 of view 0155 left, line 20, is a plain figure; added the code words, the reading, the translation and Meerman's letter."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1672",
+    "source": "Nationaal Archief 3.01.17, inv. 1723-1725 and 1770",
+    "note": "decipherments written at the time over the numbers in other letters of Boreel and in one of Halewijn; the only source of the code words"
    }
   ],
   "texts": [
    {
     "doc": "register",
-    "label": "Boreel, London, May-June 1672 (views 0154-0164)",
+    "label": "Boreel, London, 3 June 1672",
+    "language": "nl",
+    "state": "read in part",
+    "transcription": "transcription.txt",
+    "decryption": "addition_2026-12-24/decryption_0603.txt",
+    "reading": "addition_2026-12-24/reading_0603.md",
+    "translation": "addition_2026-12-24/translation_0603.md",
+    "summary": "Sick men and deserters from the English fleet, the Spanish ambassador on English jealousy of France, the English plan to wear out the Dutch State and France alike, and Colbert pressing Boreel to leave.",
+    "cipher_words": 248,
+    "holes": 31,
+    "read_share": 0.875,
+    "clear_markup": "{}"
+   },
+   {
+    "doc": "register",
+    "label": "Boreel, London, 10 June 1672",
+    "language": "nl",
+    "state": "read in part",
+    "transcription": "transcription.txt",
+    "decryption": "addition_2026-12-24/decryption_0610.txt",
+    "reading": "addition_2026-12-24/reading_0610.md",
+    "translation": "addition_2026-12-24/translation_0610.md",
+    "summary": "Three days after Solebay: no more use in his staying, and a court whose 'very great reserve, without the least gladness' suggests heavier English losses than it admits.",
+    "cipher_words": 89,
+    "holes": 13,
+    "read_share": 0.854,
+    "clear_markup": "{}"
+   },
+   {
+    "doc": "register",
+    "label": "Boreel, London, 14 June 1672, first letter",
+    "language": "nl",
+    "state": "read in part",
+    "transcription": "transcription.txt",
+    "decryption": "addition_2026-12-24/decryption_0614.txt",
+    "reading": "addition_2026-12-24/reading_0614.md",
+    "translation": "addition_2026-12-24/translation_0614.md",
+    "summary": "The French admiral is said to have excused himself from the battle; England is satisfied all the same, so there must be a close bond and a great design; look to Schenkenschans and Nijmegen.",
+    "cipher_words": 95,
+    "holes": 12,
+    "read_share": 0.874,
+    "clear_markup": "{}"
+   },
+   {
+    "doc": "register",
+    "label": "Boreel, London, 14 June 1672, second letter",
+    "language": "nl",
+    "state": "read in part",
+    "transcription": "transcription.txt",
+    "decryption": "addition_2026-12-24/decryption_0614b.txt",
+    "reading": "addition_2026-12-24/reading_0614b.md",
+    "translation": "addition_2026-12-24/translation_0614b.md",
+    "summary": "Whether the King might return to the old alliance: he says outwardly that the French have done well, and does not move.",
+    "cipher_words": 20,
+    "holes": 2,
+    "read_share": 0.9,
+    "clear_markup": "{}"
+   },
+   {
+    "doc": "meerman",
+    "label": "Meerman, London, 5 April 1672, to Johan de Witt",
+    "language": "nl",
+    "state": "read",
+    "transcription": "addition_2026-12-24/transcription_meerman.txt",
+    "decryption": "addition_2026-12-24/decryption_0405.txt",
+    "reading": "addition_2026-12-24/reading_0405.md",
+    "translation": "addition_2026-12-24/translation_0405.md",
+    "summary": "The King has lifted the seizure of Dutch ships, not out of justice but because only one little ship was found on the river.",
+    "cipher_words": 21,
+    "holes": 0,
+    "read_share": 1.0,
+    "clear_markup": "{}",
+    "floor_used": true,
+    "note": "Short text: 21 cipher words, no hole; one is a code word (155) valued by a decipherment of the time on another letter."
+   },
+   {
+    "doc": "register",
+    "label": "Boreel, London, May-June 1672 (views 0154-0164): division into words by two blind readers, before the code values",
     "language": "nl",
     "state": "decoded, not read",
     "transcription": "cipher_numbers.txt",
     "decryption": "decryption.txt",
     "reading": "reading.txt",
-    "summary": "Draft only: the English refuse the Dutch proposal on prisoners; sick men landed at Harwich; provisions to Yarmouth to wait for the East India and Smyrna ships; jealousy between English and French; designs on Liège, Cologne, Maastricht; after Solebay the French did not fight well; see to Schenkenschans and Nijmegen.",
-    "note": "Excluded from any reading total: the pre-registered test failed. No human has checked it.",
-    "cipher_words": 454,
-    "holes": 76,
-    "read_share": 0.7907
+    "summary": "The draft of 23 December 2026: the English refuse the Dutch proposal on prisoners; sick men landed at Harwich; provisions to Yarmouth to wait for the East India and Smyrna ships; jealousy between English and French; designs on Liège, Cologne, Maastricht; after Solebay the French did not fight well; see to Schenkenschans and Nijmegen.",
+    "note": "Brice Dudout's record of 23 December 2026, kept as published: of 454 words 359 alike in both readings, 19 more with a one-letter repair, 76 holes (COUNTS.json). The pre-registered test failed. Superseded as a reading by the four letters above."
    }
   ],
   "gaps": [
    {
-    "item": "Code numbers (19, 54 occurrences)",
+    "item": "21 words with a slip in the cipher, a letter missing, or a word cut short",
+    "blocker": "needs-physical-access",
+    "detail": "The register is a copy and no original of the four letters is known: not in the digitised letters from England (1.01.02 inv. 5909). The secret letters of 1672, inv. 12589.148, are not digitised; the inventory dates them 1 January to 24 May."
+   },
+   {
+    "item": "20 words with a figure cut by the fold or not settled on the image",
+    "blocker": "needs-physical-access",
+    "detail": "The register itself, or a new photograph of the inner margins."
+   },
+   {
+    "item": "Nine code numbers in 17 places: 299, 381, 399, 407, 415, 424, 450, 473, 483",
     "blocker": "no-key-material",
-    "detail": "No clear copy or code list seen by us. ajbeling reports (PR #3340) values for ten of the codes from deciphered letters in NA 3.01.17 inv. 1723-1725, to be added by ajbeling; not used here. Other lead: inv. 12589.148, six letters of Boreel, January-May 1672, in cipher with duplicates without cipher; not digitised when last checked (27 October 2026)."
-   },
-   {
-    "item": "Validation of the key",
-    "blocker": "workable",
-    "detail": "Our test failed on a blunt lexicon criterion and stays recorded as failed. ajbeling reports confirmation by period decipherments (NA 3.01.17 inv. 1723-1725), which we have not seen."
-   },
-   {
-    "item": "Human check of transcription and reading",
-    "blocker": "workable",
-    "detail": "Images in open viewing at the Nationaal Archief."
+    "detail": "No decipherment over them found in 3.01.17 inv. 1709-1726 and 1766-1770 (machine text, which can miss a page with a line or two of cipher). The code book is not known to survive. The clear duplicates of inv. 12589.148 are the likeliest source; not digitised."
    }
-  ]
+  ],
+  "fraction_read": 0.877,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "415 of 473 cipher words over the five letters by addition_2026-12-24/count.py: Boreel 394 of 452, Meerman 21 of 21; without the code words 377 of 473 (0.797). No value was guessed."
  }
 }
