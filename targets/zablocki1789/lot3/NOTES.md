@@ -1,6 +1,10 @@
 # Lot 3: two published keys tested on earlier despatches, 1787-1789
 
-**Status: decoded, not read, all five passages.** P1 and P2d are **already known in clear**: Warsaw clear copies are in ZbPop 423. The keys are Malcolm McBratney's,
+> **Correction, 24 December 2026 (after the readings).** P2c too is **already known in clear**: a Warsaw clear copy of the despatch of 30 December 1788, received 5 January 1789, is in ZbPop 423,
+> scans 566-567, at the end of the volume and out of date order. `PROTOCOL.md` (frozen, unchanged) says that ZbPop 423 begins on 10 January 1789 and that no clear copy was found: wrong for P2c.
+> All 573 scan headings of ZbPop 423 have now been looked at. The only other Berlin despatches there outside 1-340 are 6 January 1789 (568-571) and a letter of 10 January 1789 (572). None is of 1787, and none of 1788 but this one.
+
+**Status: decoded, not read, all five passages.** P1, P2c and P2d are **already known in clear**: Warsaw clear copies are in ZbPop 423. The keys are Malcolm McBratney's,
 unchanged: key v8 (`zablocki1780`) and key B v3 (`jablonowski1791`). No value was added. All copyists and readers are AI agents; no person has checked anything.
 
 ## The freeze was published first
@@ -18,7 +22,7 @@ groups on scans 12-15, 22-23, 36-38, 48, 52, 54, 65-66, 74, 78-82, 87-88, 115, 1
 | P1 (Sept.-Oct. 1789) | v8 | 353-354, 363-364, 373-374 | 1750 | 0.1543 | 0.0237 | pass | **1357/1645 = 82.5 %, pass**, rank 1 of 5,001 |
 | P2a (June 1787) | B v3 | 57-58 | 427 | 0.1196 | 0.0510 | pass | none found |
 | P2b (March 1788) | B v3 | 108-109 | 466 | 0.1184 | 0.0484 | pass | none found |
-| P2c (30 Dec. 1788) | B v3 | 189-190 | 610 | 0.1470 | 0.0427 | pass | none found |
+| P2c (30 Dec. 1788) | B v3 | 189-190 | 610 | 0.1470 | 0.0427 | pass | exists, found later; not a frozen test: 361 of 585 groups (61.7 %) in `lot4/PREPARE.txt` |
 | P2d (June 1789) | B v3 | 300-301 | 592 | 0.1235 | 0.0403 | pass | **317/566 = 56.0 %, FAIL**, rank 1 of 5,001 |
 
 * **P2d fails its frozen line.** By the protocol it stays "decoded, not read (test failed)". Counted afterwards, not a frozen figure: key B v3 gives an S or P value to only 337 of the 566 groups, and
@@ -54,7 +58,7 @@ was not changed; this is for its author.
 ## Limits
 * Differences between the two blind copies were not settled on the image: they are `?` (31 of 1750 groups in P1, 20 of 2095 in P2).
 * The clear text used for P1 and P2d covers whole despatches, the cipher only parts of them.
-* No search in ZbPop 19 and 20, in Kucharski (2000), nor a new search of DECODE or the web for these dates.
+* No search in ZbPop 19 and 20, in Kucharski (2000), nor by us in DECODE. A colleague's search of 24 December 2026 found no record in DECODE ("Zablocki", "Popiel", "AGAD") and no edition in two web searches.
 * The briefs name the image tool as `<python>`: a local path was taken out before the freeze.
 
 ## Files
