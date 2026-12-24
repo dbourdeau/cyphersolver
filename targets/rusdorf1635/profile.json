@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "target": "rusdorf1635",
+  "title": "Rusdorf's letters from London, December 1635 to 1636 (BSB Clm 10424, f. 219-251): letter key and code list proposed; decoded, not read",
+  "documents": [
+    {
+      "id": "R1",
+      "read": "not read",
+      "shelfmark": "Munich, Bayerische Staatsbibliothek, Clm 10424, f. 219-251 (scans 445-479, 507-512)",
+      "date": "9/19 December 1635 to 1636",
+      "year": 1635,
+      "country": "England",
+      "route": "Johann Joachim von Rusdorf, London -> probably Theobald Maurice (not established)",
+      "language": "French, Latin and German",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment of the time on these leaves. The key comes from the clear sentences around the numbers."
+      },
+      "length": {
+        "tokens": 966,
+        "distinct": 325,
+        "unit": "mixed",
+        "measured": true,
+        "file": "decryption.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "MDZ images of the microfilm bsb00116472, scans 445-512, 800 px wide",
+        "image_quality": "good",
+        "notes": "Scans 445-507: one AI reader, who also made the key. Scans 508-518: two blind AI copies, 60 of 60 groups identical. No human reader."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "nomenclator"
+    ],
+    "summary": "Numbers 20-97 stand for letters in blocks of two to four consecutive numbers; numbers under 20 are nulls; numbers from about 100 to 3200 are a code list in French alphabetical order. Cipher is mixed with clear text.",
+    "symbol_kind": "digits",
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "key_order": "unknown",
+    "distinct_symbols": 325,
+    "diacritics": {
+      "used": false
+    },
+    "nulls": {
+      "present": true
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "No earlier publication found. Searched 23 Dec 2026: this repository, its pull requests and issues, DECODE by the words Rusdorf and Rusdorff (R4333-R4337, other letters) and by 10424 (no text returned), two web searches, and the public OCR of Loen 1725 and Cuhn 1789 vol. I-II (other letters only). Not searched: Loen's 1727 issue, biographies.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Brice Dudout directed the work; Claude agents transcribed, built the key, ran the tests and counted. No human read the manuscript.",
+    "models": [
+      "Claude Opus 5.6",
+      "Claude Opus (three blind sub-agents; exact version not recorded)"
+    ],
+    "first_date": "2026-12-23",
+    "last_date": "2026-12-23"
+  },
+  "solution": [
+    {
+      "date": "2026-12-23",
+      "kind": "reading",
+      "technique": [
+        "contextual inference"
+      ],
+      "what": "Letter key and code values read off the clear sentences around the numbers in scans 445-507, by one reader; then frozen and hashed.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "transcription",
+      "what": "Two blind copies of the held-out scans 508-518, chosen by scan number only: 60 of 60 groups identical.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "control",
+      "what": "Test 1, letters of the held-out copy with the frozen key: 32 letters where 40 were required, so inconclusive. 0 of 5,000 value permutations and 2 of 5,000 block permutations score as well.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "control",
+      "what": "Test 2a, blind guesses for the 33 held-out codes against alphabetical order: rho -0.10, 3,291 of 5,000 permutations do as well. Failed.",
+      "result": "failed"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "partial",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "Values come from the clear passages in the same sentences and from the alphabetical order of the code list. Proposed, not validated.",
+    "contribution": [
+      "transcription"
+    ],
+    "fraction_read": 0.5588,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "counts.json: 323 of 578 cipher items (65 of 85 spelled groups, 258 of 493 code occurrences); proposed codes are holes.",
+    "verification": [
+      "none"
+    ],
+    "provenance": "project",
+    "credits": [
+      {
+        "who": "dudout",
+        "role": "transcription",
+        "note": "cipher passages of scans 445-512, by Claude agents; key proposed, not validated",
+        "date": "2026-12-23"
+      },
+      {
+        "who": "dudout",
+        "role": "new cipher",
+        "date": "2026-12-23",
+        "note": "No entry for Clm 10424 in this repository, its pull requests or DECODE (word search)."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "128 open and 107 proposed code occurrences",
+        "blocker": "workable",
+        "detail": "a second blind reader and the alphabetical order of the list"
+      },
+      {
+        "item": "second transcription of scans 445-507 and a blind reading",
+        "blocker": "not-attempted"
+      },
+      {
+        "item": "prior print",
+        "blocker": "not-attempted",
+        "detail": "Loen 1725 and Cuhn 1789 searched by OCR, nothing found; Loen's 1727 issue and biographies not searched"
+      },
+      {
+        "item": "20 spelled groups not clean as written",
+        "blocker": "workable",
+        "detail": "scribal slips, doubtful figures, abbreviated names"
+      }
+    ],
+    "key_file": "key.tsv",
+    "key_evidence": "Spelled words fit the surrounding sentence in French, Latin and German; two code values are supported by clear passages. The held-out letter test was inconclusive and the code test failed.",
+    "texts": [
+      {
+        "doc": "R1",
+        "label": "Letters from London, 1635-1636, cipher passages",
+        "transcription": [
+          "verification/frozen/transcription-travail.txt",
+          "verification/frozen/copie-A.txt"
+        ],
+        "decryption": "decryption.txt",
+        "language": "fr",
+        "state": "decoded, not read",
+        "summary": "Decoded, not read: 323 of 578 cipher items sure. The letters discuss whether England should join France, the Dutch and the Swedes, an embassy to the Emperor, and the restitution of the Palatinate."
+      }
+    ],
+    "validation": {
+      "date": "2026-12-23",
+      "verdict": "weak",
+      "notes": "docs/_validate.py: z 6.6 against random keys, 1.5 against a key refitted to shuffled text; mostly on the text the key was made from."
+    }
+  }
+}
