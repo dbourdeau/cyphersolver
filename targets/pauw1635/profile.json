@@ -38,6 +38,42 @@
     "image_quality": "good",
     "notes": "Two blind transcriptions by two Claude Opus agents: all numbers the same. No person has checked them."
    }
+  },
+  {
+   "id": "1635-06-19",
+   "read": "read in part",
+   "shelfmark": "Nationaal Archief (The Hague), States General, NL-HaNA 1.01.02 inv. 4563, scans 0355 (right) - 0357 (left)",
+   "date": "19 Jun 1635, postscript 21 Jun 1635",
+   "year": 1635,
+   "country": "Netherlands",
+   "route": "States General -> the Prince of Orange (Frederick Henry)",
+   "places": {
+    "from": "The Hague",
+    "to": "unknown"
+   },
+   "language": "Dutch",
+   "pages": 4,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "margin"
+    ],
+    "source": "The register has the whole letter in clear; the passages to be ciphered are underlined and their cipher stands in the margin or between the lines. The letter of De Knuyt of 17 June 1635 that it answers is in clear just before it (scans 0354-0355).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 870,
+    "distinct": 121,
+    "unit": "mixed",
+    "measured": true,
+    "file": "letter_1635-06-19/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief images, 5000 px wide",
+    "image_quality": "good",
+    "notes": "Two copies by two Claude Opus agents without key or clear text; they differ only in signs that one or both marked as doubtful. No person has checked them."
+   }
   }
  ],
  "system": {
@@ -71,7 +107,7 @@
   },
   "key_order": "alphabetical",
   "word_division": "kept",
-  "notes": "distinct_symbols counts the long French text only."
+  "notes": "distinct_symbols counts the long French text only. The letter of 19 June 1635 also uses single letters inside words (r = e, s = n, x = t and others) and 81 = z."
  },
  "conditions": {
   "prior_solution": {
@@ -95,9 +131,9 @@
   "models": [
    "Claude Opus 5.6"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-12-23",
-  "last_date": "2026-12-23"
+  "last_date": "2026-12-24"
  },
  "solution": [
   {
@@ -138,6 +174,21 @@
    "kind": "literature search",
    "what": "Repository, DECODE, web, machine text of Du Mont VI. The treaty in print has nearly all of the text.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Letter of 19 June 1635: letter signs and word codes read off scan 0355 beside the clear text, frozen, then scored once on scans 0356-0357 (not blind: the images had been seen).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "what": "63 spelled words of scans 0356-0357: 0.951 of the letters (425 of 447) with the frozen key, 0.763 with the numbers of pauw1635 alone; best of 400 shuffled keys 0.403. Exact words 143 of 195.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -147,7 +198,8 @@
   "method_basis": "Interlinear decipherment of the time in a letter of 10 December 1634 by the same ambassadors, applied unchanged to the long text.",
   "contribution": [
    "transcription",
-   "key recovered"
+   "key recovered",
+   "key extended or corrected"
   ],
   "verification": [
    "matched control",
@@ -179,9 +231,29 @@
     "reading_review": {"grade": "A", "by": "PR review of #3341 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read the French as sentences with its English: connected throughout, and it agrees with the treaty text of the time and the print of 1726-31. The 21 clerk's slips are marked. 25 lines of inv. 4563 scan 268 (left) compared with the image: no difference."},
     "note": "Frozen key alone: 21 words with a slip of the clerk and 23 signs or number codes without a value count as holes. The clear copies of the time settle all of them. No person has read it against the image.",
     "summary": "Draft articles of the Franco-Dutch alliance of 1635: two armies of 25,000 foot and 5,000 horse, their joint command and watchword, and no peace or truce with Spain except together."
+   },
+   {
+    "doc": "1635-06-19",
+    "label": "19 June 1635, States General to the Prince of Orange",
+    "transcription": "letter_1635-06-19/transcription.txt",
+    "decryption": "letter_1635-06-19/decryption.txt",
+    "reading": "letter_1635-06-19/reading_nl.md",
+    "translation": "letter_1635-06-19/translation_en.md",
+    "language": "nl",
+    "state": "read in part",
+    "read_share": 0.733,
+    "cipher_words": 195,
+    "holes": 52,
+    "reading_review": {"grade": "B", "by": "PR review of #3543 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "Connected Dutch that agrees with the clear text of the register. Values known only from the clear text are marked with a plus sign. score.py rerun, same output: 143 of 195 words exact with the frozen key. Scan 0357 left compared with the transcription: no difference seen."},
+    "cipher_markup": "*",
+    "note": "Already known in clear: the register has the whole text beside the cipher. Count of the frozen key on scans 0356-0357 only, strict: a code without a value, a value contradicted by the clear text, a slip and a difference of spelling are all holes. The clear text settles every one of them.",
+    "summary": "Thirty companies of Count Willem of Nassau are to go down to the Vlack before Rammekens to open the Scheldt for the \"second design\"; a postscript of 21 June revokes the order because De Knuyt and Hauterive report the design is not feasible."
    }
   ],
-  "key_file": "key.tsv",
+  "key_file": [
+   "key.tsv",
+   "letter_1635-06-19/key_extension.tsv"
+  ],
   "credits": [
    {
     "who": "dudout",
@@ -202,6 +274,19 @@
     "date": "1634",
     "note": "Interlinear decipherment of the letter of 10 December 1634, inv. 4563 scans 0164-0166.",
     "published": false
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1635",
+    "note": "Letter of 19 June 1635: clear text beside the cipher, inv. 4563 scans 0355-0357.",
+    "published": false
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-24",
+    "note": "Letter of 19 June 1635: transcription and values added to the key, Brice Dudout with Claude Opus agents."
    },
    {
     "who": "dudout",
