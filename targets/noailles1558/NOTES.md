@@ -160,9 +160,19 @@ sentence quoting block C now gives the key's forms after the quotation. `brackx/
 spelling is the decode's", was left as contributed. `research/reading_audit/v2_score.py` on `reading.md` (fr): hole
 rate 0.268, the same before and after.
 
+## 24 Dec 2026: the f. 60v gaps C2, C3 and C5 (Brice Dudout, with Claude agents, `dudout/`)
+
+Two firm values of key r5 were wrong: `7` is c, not t (conduicte, prouffict, charitables, d'accumul-), and `y` is *de*, not v (peu
+de conduicte, ilz ne deuiennent). With five tentative values (`qx` b, `+` a, `Ob` c, `ag` m, `lp` est) block C reads "... prouffict
+qu'ilz ont d'a{ccumul}[er l]es richesses, ilz ne deuiennent [...] ny plus hardiz ny [...] {charitables} qu'ilz ont {est}é aux
+aultres [...] passees tant en Hongrie". "Ravitailles" falls, and with it Beling's `Ob` = r and `lp` = ost (`+o` = z stays open).
+Tests, the two values that failed them, and three signs of f. 60r to look at again: `dudout/RESULTS.md`; key `dudout/key_r6.tsv`; reading
+`dudout/reading_r6.md`, strict share 0.576 against 0.548. Block C was not seen on an image. Brackx's and Beling's files,
+`reading.md`, the class and `fraction_read` are unchanged; the public page still quotes the older reading of block C.
+
 ## Remaining gaps
 - start of each marginal gloss line on f. 60r, and with it the five large signs that open block B and the four after "affaires" in block A - blocker: needs-physical-access; swallowed by the binding; needs the page opened flat
-- f. 60v C2, C4, C5 unread groups: Beling's cribs from the outer gloss (11 Nov 2026, `beling/README.md` section 5) give tentative `+o` z, `Ob` r, `lp` ost, but C2 "u l", C4 "e r o" and C5 "t h ?" do not meet the gloss as read - blocker: open-codes; open work, not only an image limit: the cribs exist and the decode does not yet meet them; next is a re-reading of gloss lines 4-8 (soft at Gallica's native resolution; a sharper image from the BnF would help) together with a re-look at the signs of those three stretches
+- f. 60v C4 `e r o +o a r d`, the two `zb` signs before *charitables*, C6 `o u e r des` (C2 and C5 read with tentative values, 24 Dec 2026) - blocker: open-codes; next is a re-reading of gloss lines 4-9 on the image with the new words in hand
 - 16 sign tokens of 15 labels without a value, and 12 tokens on tentative values (11 labels) - blocker: too-short; each open label occurs once (zb twice) and each tentative value rests on one context; 272 signs give no second occurrence to test them
 
 ## Escalation
