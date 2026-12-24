@@ -109,3 +109,10 @@ The letter key was found from the scans of roll 854 before the contributor knew 
   - [SB Punkt 25742 (Athen) — published Rolls 694/695 messages](https://ww1ciphers.com/messages/sb-mackensen/x-sb-punkt-25742-athen)
 - AI assistance credit: **Google Gemini (via Google Antigravity)**.
 - **License:** MIT License — Copyright (c) 2026. Free to use, modify, and distribute with attribution.
+
+## Part 2 Extension & Erratum (then1915-06 through then1915-12)
+
+- **Part 2 files:** NOTES_part2.md, 
+eading_part2.md, then1915_part2_messages.tsv, then1915_part2_key_attested.tsv, then1915_part2_involution_key.tsv, then1915_part2_verified.json, 
+eplay_athen1915_part2.py, and erify_athen1915_part2.py decode the remaining seven catalogued Roll 854 frames (f. 280-281, 410, 443-445, 457, 477, 521, 539; 256/287 = 89.2% exact ciphered groups, then1915-09 read in full at 100.0%).
+- **Part 1 erratum (then1915-02, f. 438-439):** Bold 37153 on .477 (then1915-10), 34253 on uncatalogued .482, and native-resolution re-inspection of .438/439 (30753, 36553, 38453, flat-top 3) correct Part 1's Athens 538 = Bukarest 538 to **Athens 533 = Bukarest 538** (directly preceding published Athens 534 = Bukarest 539). Part 1's TSVs and erify_athen1915.py are left unchanged here so Part 1 verification remains intact.
