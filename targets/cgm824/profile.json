@@ -87,12 +87,11 @@
   },
   {
    "date": "2026-12-24",
-   "kind": "hypothesis",
+   "kind": "key from source",
    "what": "The library's catalogue (Schneider) already explains the figures; the contributor applied them.",
    "result": "worked",
    "technique": [
-    "exhaustive search",
-    "repeat/pattern analysis"
+    "key matching"
    ]
   },
   {
@@ -105,13 +104,12 @@
  "outcome": {
   "class": "read",
   "key": "recovered",
-  "method": "read after matching with key from external sources",
+  "method": "read with known key",
   "method_basis": "The library's catalogue (Schneider) already explains the figures; the contributor applied them.",
   "key_evidence": "The key is in the catalogue, and the words complete the clear Latin around them.",
   "key_file": "key.tsv",
   "contribution": [
-   "transcription",
-   "key recovered"
+   "transcription"
   ],
   "fraction_read": 1.0,
   "fraction_read_method": "measured",
@@ -127,6 +125,11 @@
   },
   "provenance": "contributed",
   "credits": [
+   {
+    "who": "bsb-catalogue",
+    "role": "key or decipherment used",
+    "note": "Schneider’s description explains the vowel figures; gives no text"
+   },
    {
     "who": "disanto",
     "role": "new cipher with solution",

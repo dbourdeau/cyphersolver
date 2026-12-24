@@ -1,6 +1,6 @@
 # "Iacomina de lue bela dona": a lady's name in vowel code in a law book, Munich, BSB, Clm 28178, 15th century (contributed)
 
-Status: read (14 of 15 words, 93.3%, short-text floor); key recovered from ciphertext-only.
+Status: no write-up (read, 14 of 15 words, 93.3%, short-text floor; key recovered from ciphertext-only). A hand in the book already solved the name Jacomina and the catalogue says so; five copies of one phrase get a results record and no page.
 
 Munich, Bayerische Staatsbibliothek, Clm 28178, ff. 48v, 51r, 103v, 126v, 148v. BSB scan bsb00105141 (f. 51r: image 105).
 
@@ -20,7 +20,8 @@ The vowel rule, common in medieval books, was tried directly and fits every word
 
 ## Transcription doubts
 
-The r at the end of "lxfr" on f. 103v is not explained. The catalogue prints "Ixb" for the third word; the page has lxf.
+- the r at the end of lxfr (f. 103v) - read: lue(r); checked: image (by the contributor's AI model), decode; not explained, a hole
+- lxf (third word) - read: lue; checked: image (by the contributor's AI model), decode; the catalogue prints "Ixb", the page has lxf (compared with the scan of f. 51r in the review)
 
 ## Remaining gaps
 

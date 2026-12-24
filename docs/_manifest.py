@@ -647,6 +647,11 @@ PAGES = [
          blurb='A young man&rsquo;s letter home, its dangerous passages in a cipher from the Bavarian chancery&rsquo;s own key register (R9423, block &ldquo;H. Wilh. 1525&rdquo;), applied once its signs were matched by shape: he was questioned about strange arts and denied everything, fears for his person, and reports the Turks coming up. About half of the cipher words are deciphered.',
          quote='&ldquo;seltsam khinst gefragt, ich hab aber a[ll]es verlaugnet&rdquo;',
          rights='Manuscript: Bayerisches Hauptstaatsarchiv, Munich, via DECODE'),
+    dict(slug='marburg22', footer_date='December 2026', label='A sister&rsquo;s cloth, Marburg Ms. 22', year='Whitsun, probably 1535', y=1535.4, place='Marburg, Universit&auml;tsbibliothek', st='solved', stt='key recovered from the ciphertext alone',
+         title='A note on a sister&rsquo;s cloth, Marburg Ms. 22, Whitsun [15]35',
+         blurb='The catalogue lists two recipes in secret writing. The page is a German note on money: what the writer&rsquo;s sister took for two cloths, and the writer&rsquo;s doubts about the sums. Each vowel is written as the next letter; 52 of 54 words sure. Found and contributed by Luca Di Santo.',
+         quote='&ldquo;min schwester hat ein tuchli verkoft mit der goeglin&rdquo;',
+         rights='Text only: the scan of the Universit&auml;tsbibliothek Marburg is linked, not reproduced; transcription, key and reading by Luca Di Santo, with Claude (issue #3457, CC BY 4.0)'),
     dict(slug='ewsum1535', label='Ewsum register c. 1535', year='c. 1533&ndash;36', y=1535.5, place='Groningen Ommelanden', st='partial', stt='read in part',
          title='A letter and a note in Johan van Ewsum&rsquo;s register, probably 1533&ndash;1536',
          blurb='One opening of a register of land rents in the Ewsum family archive has a page and a half of symbol cipher with the writer&rsquo;s own alphabet at its head. Listed as recipes, it is a letter on the soldiers&rsquo; pay, a note on a truce extended by a month with the cities of the Sticht, and an address to Hackfort and Meynert van Ham. Read with that alphabet, 116 of 119 words, 94.3% with four struck-out groups counted as holes; the date and the names are the contributor&rsquo;s inference, not checked here.',
@@ -678,6 +683,11 @@ PAGES = [
          quote='&ldquo;Ochocientos de cavallo, en que havr&aacute; ciento hombres de armas&rdquo;',
          rights='Biblioteca Nacional de Espa&ntilde;a, BNE Digital (CC BY 4.0).'),
 
+    dict(slug='cgm734', footer_date='December 2026', label='Martin Merz&rsquo;s coded recipes', year='late 15th century', y=1475, place='Bayerische Staatsbibliothek, Munich', st='solved', stt='external key applied',
+         title='Coded gunpowder recipes in Martin Merz&rsquo;s gunner&rsquo;s book, Munich Cgm 734',
+         blurb='Two coded pages in a late 15th-century gunner&rsquo;s book: four strengths of gunpowder, a priming powder and a cure for a gunshot wound. The library&rsquo;s catalogue already explains the code, in which each vowel is written as the next letter; the coded words are given here, 157 of 162 sure. Contributed by Luca Di Santo.',
+         quote='&ldquo;so nim felbrein holcz czum koln das ist dass pesst holcz&rdquo;',
+         rights='Text only: the scans of the Bayerische Staatsbibliothek are linked, not reproduced; transcription and reading by Luca Di Santo, with Claude (issue #3457, CC BY 4.0)'),
     dict(slug='beatrice1482', label='Beatrice and Matthias 1482', year='1482', y=1482.4, place='Pozsony &rarr; Ferrara', st='found', stt='earlier readings found',
          title='Beatrice d&rsquo;Aragona to Eleonora and Matthias Corvinus to Ercole I d&rsquo;Este, Pozsony, May&ndash;June 1482',
          blurb='Two letters of the Queen of Hungary to her sister at Ferrara and one of King Matthias to Duke Ercole I (DECODE R1140, R1141, R1156), in one cipher, whose cipher passages were printed deciphered in Magyar Diplom&aacute;cziai Eml&eacute;kek III (1877); the prints were matched to the manuscript images, and the key was rebuilt from the queen&rsquo;s letter of 31 May, its clear copy of the time and the print by Brice Dudout. Its values for d and g were then confirmed on the king&rsquo;s letter, which was read again from its signs against a clear copy of the time. Matthias offers Swiss and cavalry against Venice if the league pays at Milan.',
@@ -1789,6 +1799,11 @@ PAGES = [
          blurb='Seven cipher passages in six German despatches from the Swedish resident in Poland, from 6 December 1682 to 14 February 1690, deciphered with D&ouml;rffler&rsquo;s own key sheet (Riksarkivet, Chifferklaver vol. 3, III:20) as transcribed by Mike German, with 223 and 225 found exchanged: 663 of 696 cipher words read; the despatches of 17 May and 22 July 1689 stay under the 95% bar on their own. Oxenstierna reports from Vienna that a triple alliance of the Emperor, Sweden and Poland was given out as concluded, and D&ouml;rffler guesses that Austria and Poland stirred up the rumour of a Swedish-Polish alliance; in June 1683 a plan to march Swedish troops through Lithuania under the pretext of helping Poland against the Turk; in December 1684 why the Lemberg post day is held to have been moved; in May 1689 Warsaw whispers of a quarrel between the King and Queen over the treasure at Marienburg; in July the Altona treaty lifts the suspicion over Brandenburg; in February 1690 a league against the King at the Diet. Added on 18 December 2026 and counted on its own, the page of 5 March 1683 (image 326 right, 197 of 202 cipher words): the Crown Treasurer&rsquo;s wife says she burned a cipher the King asked for. The rest of the cipher of 6 December 1682 and 5 March 1683, added on 22 December 2026 by Brice Dudout, is hidden in part by the binding (307 of 373 and 193 of 224 words). A contemporary decipherment above the lines agrees where compared. Image 304 and the 17 May 1689 despatch by minimumnz, the other five passages and image 326 by Andrew Aymeloglu, all with AI sessions; no person has checked all the digits against the images.',
          quote='&ldquo;wann dieser Hof tout de bon verlangte, mit E. K. Mt. eine Alliance zu schl&uuml;ssen&rdquo;',
          rights='Riksarkivet, Stockholm (Public Domain Mark); key transcription by Mike German (Steps Ventures), CC BY 4.0'),
+    dict(slug='coron1685', footer_date='December 2026', label='Siege of Coron 1685', year='1 September 1685', y=1685.67, place='Coron &rarr; probably Bernardo Trevisan', st='partial', stt='key recovered from the ciphertext alone &middot; partial',
+         title='A letter from the siege of Coron, 1 September 1685',
+         blurb='An Italian letter on the Venetian siege of Coron (Dresden, Mscr.Dresd.F.42) puts its criticism of the commanders in cipher, and asks if the last fight began by chance or by order of the Captain General. One sign for one letter; key recovered from the ciphertext alone, 22 of 28 cipher words sure. Found and contributed by Luca Di Santo.',
+         quote='&ldquo;fosse, caso, o, ordine, del Cap: Gen:&rdquo;',
+         rights='Text only: the scan of the SLUB Dresden is linked, not reproduced; transcription, key and reading by Luca Di Santo, with Claude (issue #3454, CC BY 4.0)'),
     dict(slug='battier1686', label='Battier to Fagel', year='1686&ndash;1688', y=1686, place='Madrid &rarr; Gaspar Fagel', st='partial', stt='read with known key, partial',
          title='Battier to Fagel: a court divided',
          blurb='The named Battier key in NA 1.10.29 inv. 1209 reads Dutch reports from Madrid. Three letters validate the key, including 19 December 1686: four passages, 186 tokens, compared with the contemporary decipherment on 32R. Two letters pass the strict sense screen without a known contemporary decipherment: 24 April 1687, conservatively 230/235 (97.9%), and 8 April 1688, 313/323 (96.9%), conservatively 312/323 (96.6%). The volume remains partial; the earlier estimate was roughly 55%, with no revised denominator for the 235-token addition.',
@@ -1929,6 +1944,11 @@ PAGES = [
          blurb='Seven words added to a manuscript in the fifteenth century, printed by Bernhard Bischoff in 1954 as unread. Eight pairs of letters exchange places (a/h, c/q, d/t, e/i, f/s, g/r, m/n, o/u), and the line is the opening of Psalm 50 in the Vulgate: five words as the key gives them, two with the writer&rsquo;s slips. Contributed by William L. L. Williams V.',
          quote='Miserere mei, Deus, secundum magnam misericordiam tuam',
          rights='Text from Bernhard Bischoff, MI&Ouml;G 62 (1954), p. 6, &sect;16c (no image of the leaf online); key and reading contributed by William L. L. Williams V (PR #2714)'),
+    dict(slug='lichtenthal77', footer_date='December 2026', label='Lichtenthal 77, two coded lines', year='15th century', y=1450, place='Badische Landesbibliothek, Karlsruhe', st='partial', stt='key recovered from the ciphertext alone &middot; partial',
+         title='Two coded lines in Cod. Lichtenthal 77, Karlsruhe, 15th century',
+         blurb='Under a proverb on the last page of a Karlsruhe book stand two coded lines in German. The second writes each vowel as the next letter and asks God&rsquo;s mercy from house to house. The first, 26 invented signs, is too short to settle. Found and contributed by Luca Di Santo.',
+         quote='&ldquo;das muies got er barmen uon hu&szlig; zu hu&szlig;&rdquo;',
+         rights='Text only: the scan of the Badische Landesbibliothek is linked, not reproduced; transcription, key and reading by Luca Di Santo, with Claude (issue #3486, CC BY 4.0)'),
     dict(slug='wolfenbuettel80', label='Wolfenb&uuml;ttel alchemical note', year='Undated note in a 15th-century volume', y=1450, place='Herzog August Bibliothek, Wolfenb&uuml;ttel', st='partial', stt='read in part',
          title='The Wolfenb&uuml;ttel alchemical manuscript',
          blurb='Four ciphered lines beneath a recipe give a reader&rsquo;s judgment in German. Other annotations in the volume help identify the word for &ldquo;way.&rdquo; Four sign values remain provisional, so three of the eleven words carry supplied letters: read in part.',
@@ -6885,6 +6905,10 @@ IMAGES['kassel1586'] = ('kassel1586_f39v.jpg', 'F. 39v: &ldquo;drei theil kopfer
 IMAGES['egli1605'] = ('egli1605_f33v.jpg', 'F. 33v, the last lines, with three words in cipher', 'Universit&auml;tsbibliothek Kassel, 4&deg; Ms. chem. 58, f. 33v (image 70), via ORKA, Public Domain Mark 1.0')
 IMAGES['figaro1893rmay'] = None
 IMAGES['evora1913'] = None
+IMAGES['coron1685'] = None
+IMAGES['lichtenthal77'] = None
+IMAGES['cgm734'] = None
+IMAGES['marburg22'] = None
 IMAGES['sudan1914'] = ('sudan1914_groups.jpg', 'The top of telegram 672: the dictionary words Aglossa and fistularia and the five cipher groups', 'Durham University Library, Abbas Hilmi II papers, HIL/65/1122, frame 310, via Durham IIIF (CC BY-NC-ND 4.0)')
 IMAGES['arabe1224'] = ('arabe1224_lead.jpg', 'F. 215v: the incense list in signs between clear words', 'Bibliothèque nationale de France, Arabe 1224 f. 215v, via Gallica (btv1b110011247, view 223)')
 IMAGES['arabe3048'] = ('arabe3048_lead.jpg', 'F. 63r: the incense written as trees', 'Bibliothèque nationale de France, Arabe 3048 f. 63r, via Gallica (btv1b108844973, view 66)')

@@ -1,6 +1,6 @@
 # Coded gunpowder mixtures and recipes in the gunner's book of Martin Merz, Munich, BSB, Cgm 734, ff. 211v-212r, late 15th century (contributed)
 
-Status: read (157 of 162 words, 96.9%); read after matching with key from external sources.
+Status: read (157 of 162 words, 96.9%); read with known key.
 
 Munich, Bayerische Staatsbibliothek, Cgm 734, stamped ff. 211v-212r (220v-221r in the catalogue). BSB scans bsb00036875_00427 and _00428.
 
@@ -20,7 +20,11 @@ The library's catalogue already explains the vowel rule; the contributor applied
 
 ## Transcription doubts
 
-One word on f. 212r (k..n) is not legible; "skchfkn" and "fss xfrczfftt" are as typed and not understood with certainty; the crossed last strokes of ij and iij may mean 1½ and 2½.
+- k..n (f. 212r, gunshot) - read: not legible, "kain" (no) would suit the sense; checked: image (by the contributor's AI model), decode; stays open, counted as a hole
+- skchfkn (f. 212r, gunshot) - read: sichein; checked: image (by the contributor's AI model), decode; not understood, counted as a hole
+- fss xfrczfftt (f. 212r, gunshot) - read: ess verczeett; checked: image (by the contributor's AI model), decode; meaning probable only, two holes
+- pbss (f. 212r, heathen) - read: bass (better), b for the written p; checked: image (by the contributor's AI model), decode; the key gives oass, a hole
+- the last strokes of ij and iij (priming powder) - read: 2 and 3; checked: image (by the contributor's AI model), decode; both strokes are crossed, so 1½ and 2½ are possible
 
 ## Remaining gaps
 

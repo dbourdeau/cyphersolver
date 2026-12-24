@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two coded lines in Cod. Lichtenthal 77, Karlsruhe, 15th century</title>
+<meta name="description" content="Two coded lines under a proverb on the last page of a Karlsruhe manuscript. The second asks God&rsquo;s mercy from house to house; the first, in 26 invented signs, is too short to settle. 9 of 16 words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">dbs mxkfs gpt fr bbrmfn xpn hx&szlig; zx hx&szlig;<br>das muies got er barmen uon hu&szlig; zu hu&szlig;<br>a = b &middot; e = f &middot; i = k &middot; o = p &middot; u = x</div>
+  <p class="kicker">Karlsruhe, Cod. Lichtenthal 77 &middot; two small codes &middot; 15th century &middot; key of one line recovered from the ciphertext alone</p>
+  <h1>Two coded lines in Cod. Lichtenthal 77</h1>
+  <p class="sub">Someone wrote two coded lines on the last page of a book. One asks God for mercy from house to house. The other is still open.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; partial (9 of 16 words)</span></p>
+<dl>
+  <dt>The text</dt><dd>Two lines in German under a proverb in clear, 15th century. The book is of about 1430. The writer is not known.</dd>
+  <dt>Where</dt><dd>Karlsruhe, Badische Landesbibliothek, Cod. Lichtenthal 77, f. 246v, the last page (<a href="https://digital.blb-karlsruhe.de/download/webcache/1000/1248267" rel="noopener">scan</a>).</dd>
+  <dt>The cipher</dt><dd>Line 2 writes each vowel as the next letter of the alphabet. Line 1 is in invented signs, with a different key.</dd>
+  <dt>How the key was found</dt><dd>The vowel rule, common in medieval books, was tried on line 2 and fits every word.</dd>
+  <dt>What it says</dt><dd>Line 2: &ldquo;May God have mercy on it, from house to house.&rdquo;</dd>
+  <dt>Still open</dt><dd>All seven words of line 1.</dd>
+  <dt>Credit</dt><dd>Find, transcription, key and translation: Luca Di Santo, with Claude (<a href="https://github.com/dbourdeau/cyphersolver/issues/3486" rel="noopener">issue #3486</a>, CC BY 4.0).</dd>
+</dl>
+</div>
+
+<h2 id="lines"><span class="num">01</span> The second line</h2>
+<blockquote lang="de" translate="no"><p>das muies got er barmen uon hu&szlig; zu hu&szlig;</p></blockquote>
+<blockquote><p>May God have mercy on it, from house to house.</p></blockquote>
+<p>The letter b is an a in <i>dbs</i>. In <i>bbrmfn</i> it is first itself and then an a. The word decides.</p>
+<div class="tw"><table>
+<thead><tr><th>Plain</th><th>a</th><th>e</th><th>i</th><th>o</th><th>u</th></tr></thead>
+<tbody><tr><td>Cipher</td><td>b</td><td>f</td><td>k</td><td>p</td><td>x</td></tr></tbody>
+</table></div>
+<p>All nine words come out with no letter mended. An AI agent for this project compared the line with the scan, and it agrees. No person is recorded as having compared the text with the image. The page is linked and not shown here.</p>
+
+<h2 id="open"><span class="num">02</span> The first line</h2>
+<p>The first line has seven words in 26 signs of about 13 kinds. Here each sign is a letter in the order of its first appearance, and ? is a sign that matches no other:</p>
+<p translate="no"><code>ab &middot; cdefegh &middot; idj &middot; bka &middot; adj &middot; ?dk &middot; mkaej</code></p>
+<p>The pattern suggests <i lang="de">du &hellip; mir und dir &hellip; ander</i>, &ldquo;you &hellip; me and to you another &hellip;&rdquo;. This is a proposal, not a decipherment. The contributor tested the pattern against a list of modern German words. It fits in 54 ways, which agree only in <i lang="de">du</i>, <i lang="de">und dir</i> and <i lang="de">ander</i>. So few signs cannot decide between them.</p>
+<p>Which signs are the same is also a judgement on the scan. It was not settled sign by sign. More writing in the same signs would be needed.</p>
+
+<h2 id="known"><span class="num">03</span> What was known</h2>
+<p>Heinzer and Stamm (1987, p. 191) say only that the page is partly in secret writing. The contributor found no earlier reading in web searches, in this repository or in the AI Decipherment Register.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li>Karlsruhe, Badische Landesbibliothek, Cod. Lichtenthal 77, <a href="https://digital.blb-karlsruhe.de/download/webcache/1000/1248267" rel="noopener">f. 246v</a>; <a href="https://nbn-resolving.de/urn:nbn:de:bsz:31-35836" rel="noopener">whole book</a>.</li>
+<li>Heinzer and Stamm 1987, p. 191, as reported by the contributor.</li>
+<li>Luca Di Santo, with Claude (Claude Code): transcription, key, reading and translation, <a href="https://github.com/dbourdeau/cyphersolver/issues/3486" rel="noopener">issue #3486</a>, CC BY 4.0.</li>
+</ul>
+<p class="muted">Transcription, key and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/lichtenthal77">targets/lichtenthal77</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

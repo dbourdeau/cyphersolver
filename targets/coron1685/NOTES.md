@@ -20,7 +20,12 @@ A solver with Italian letter statistics on 139 signs, without a crib; the contri
 
 ## Transcription doubts
 
-The blotted signs (*) in San, avvanzato, inetto and capi; the second r of "ristreto" is written over another sign.
+- the middle sign of San (f. 94r; f. 95r) - read: a, from the sense; checked: image (by the contributor's AI model), decode; the sign is I on f. 94r and blotted on f. 95r, and San Polo is named in clear on f. 98v; two holes
+- the first sign of avvanzato (f. 94r) - read: a, from the sense; checked: image (by the contributor's AI model), decode; under a blot, a hole
+- the last sign of inetto (f. 94r) - read: o; checked: image (by the contributor's AI model), decode; half blotted, its comma is clear, a hole
+- the first and third signs of capi (f. 94v) - read: c and p, from the sense; checked: image (by the contributor's AI model), decode; the first has the wrong corner, the third is blotted, a hole
+- 7> and 7? (f. 98v) - read: not read; checked: image (by the contributor's AI model), decode; found once each, a hole
+- the second r of ristreto (f. 94r) - read: r; checked: image (by the contributor's AI model), decode; written over another sign, the word is sure
 
 ## Remaining gaps
 
@@ -28,11 +33,16 @@ The blotted signs (*) in San, avvanzato, inetto and capi; the second r of "ristr
 
 ## Escalation
 
-The key was applied to the whole text. What is open cannot be settled from the text itself (see Remaining gaps). No clear copy is known.
+- [n/a] siblings: the other letters of the volume were not searched for this cipher; the library site showed a bot check during the review
+- [n/a] clear-pages: the clear text of the letter runs on around the hidden words and is no decipherment; the library's description names none
+- [n/a] known-keys: no other key of this writer or recipient is known to the notes
+- [x] print: web searches in Italian, German and English and two more on 24 December 2026 found no reading; the offprint seen of the SLUB volume of 2020 gives its list of contents, with no title on Trevisan or Coron
+- [x] key-rebuild: the key was found from 139 signs and read the two readable signs of f. 98v afterwards
+- [x] retry: the finished key was applied again to all 147 entries in the review; five words with a blotted or wrong sign are supplied from the sense and one stays open
 
 ## Prior art
 
-No earlier reading found by the contributor in web searches and in this repository, nor in the AI Decipherment Register (HCPortal, our copy). The description of the library does not mention a decipherment. Not seen: the 2016 article on Trevisan's manuscripts in the Festschrift for Maria Lieber, the SLUB volume of 2020 on its Italian manuscripts, printed histories of the Morean War.
+No earlier reading found by the contributor in web searches and in this repository, nor in the AI Decipherment Register (HCPortal, our copy). The description of the library does not mention a decipherment. Not seen: the 2016 article on Trevisan's manuscripts in the Festschrift for Maria Lieber, the SLUB volume of 2020 on its Italian manuscripts (only its list of contents and one chapter, on F.107), printed histories of the Morean War.
 
 ## Images checked
 

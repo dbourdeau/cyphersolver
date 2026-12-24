@@ -1,6 +1,6 @@
 # The coded end of a charm to become invisible, in the book of Jakob Kebicz, Munich, BSB, Cgm 811, f. 35r, 15th century (contributed)
 
-Status: read (5 of 5 words, 100.0%); read after matching with key from external sources.
+Status: no write-up (read, 5 of 5 words, 100.0%; read with known key). Keinz printed the key in 1891, so this is not a first solution of the key; five words get a results record and no page.
 
 Munich, Bayerische Staatsbibliothek, Cgm 811, f. 35r. BSB scan, https://www.digitale-sammlungen.de/en/view/bsb00103129?page=76.
 
@@ -20,7 +20,7 @@ F. Keinz explained the code in 1891 (Sitzungsberichte, Munich, p. 643); the cont
 
 ## Transcription doubts
 
-None known.
+- none: the five coded words were compared with the scan in the review and agree, and the key gives plain Latin
 
 ## Remaining gaps
 

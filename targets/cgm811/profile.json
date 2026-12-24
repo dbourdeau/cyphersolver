@@ -87,12 +87,11 @@
   },
   {
    "date": "2026-12-23",
-   "kind": "hypothesis",
+   "kind": "key from source",
    "what": "F. Keinz explained the code in 1891 (Sitzungsberichte, Munich, p. 643); the contributor applied it.",
    "result": "worked",
    "technique": [
-    "exhaustive search",
-    "repeat/pattern analysis"
+    "key matching"
    ]
   },
   {
@@ -105,13 +104,12 @@
  "outcome": {
   "class": "read",
   "key": "recovered",
-  "method": "read after matching with key from external sources",
+  "method": "read with known key",
   "method_basis": "F. Keinz explained the code in 1891 (Sitzungsberichte, Munich, p. 643); the contributor applied it.",
   "key_evidence": "Keinz's key gives correct Latin that completes the clear sentence before it.",
   "key_file": "key.tsv",
   "contribution": [
-   "transcription",
-   "key recovered"
+   "transcription"
   ],
   "fraction_read": 1.0,
   "fraction_read_method": "measured",
@@ -127,6 +125,12 @@
   },
   "provenance": "contributed",
   "credits": [
+   {
+    "who": "keinz",
+    "role": "key or decipherment used",
+    "date": "1891",
+    "note": "Sitzungsberichte, Munich 1891, p. 643: explains the code; pp. 668-669 list the charm without the coded words"
+   },
    {
     "who": "disanto",
     "role": "new cipher with solution",

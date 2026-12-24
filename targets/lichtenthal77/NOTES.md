@@ -8,7 +8,7 @@ Under a proverb in clear stand two coded lines. The second asks God's mercy "fro
 
 ## The key
 
-Line 2: each vowel is replaced by the next letter (a > b, e > f, i > k, o > p, u > x). Line 1 is in about 13 invented signs, a different key; its signs are given as letters in order of first appearance. The table is `key.tsv`. Line 2 is a German sentence with the plain vowel rule. For line 1 there is no evidence outside its 25 signs.
+Line 2: each vowel is replaced by the next letter (a > b, e > f, i > k, o > p, u > x). Line 1 is in about 13 invented signs, a different key; its signs are given as letters in order of first appearance. The table is `key.tsv`. Line 2 is a German sentence with the plain vowel rule. For line 1 there is no evidence outside its 26 signs.
 
 ## How it was found
 
@@ -20,15 +20,20 @@ The vowel rule was tried directly on line 2 and fits every word. Line 1 was work
 
 ## Transcription doubts
 
-Line 1: which signs are the same is a judgement on the scan.
+- line 1, all signs - read: 26 signs of about 13 kinds, given as letters in order of first appearance; checked: image (by the contributor's AI model), decode; which signs are the same is a judgement on the scan, and the review did not settle it sign by sign
 
 ## Remaining gaps
 
-- **line 1, seven words in invented signs** (blocker: too-short). 25 signs of about 13 kinds, each word pattern allowing several German words; the contributor found 54 fits, which agree only in "du", "und dir" and "ander".
+- **line 1, seven words in invented signs** (blocker: too-short). 26 signs of about 13 kinds, each word pattern allowing several German words; the contributor found 54 fits, which agree only in "du", "und dir" and "ander".
 
 ## Escalation
 
-The key was applied to the whole text. What is open cannot be settled from the text itself (see Remaining gaps). No clear copy is known.
+- [n/a] siblings: two lines on the last page of a book; no other coded leaf is recorded, and whether the rest of the book was searched is not stated
+- [x] clear-pages: the clear text recorded on the page is a proverb above the lines; it is not a decipherment
+- [x] known-keys: the vowel rule of line 2 was tried; it does not apply to line 1, which has invented signs
+- [x] print: Heinzer and Stamm 1987 (p. 191) say only that the page is partly in secret writing; web searches found no reading
+- [x] key-rebuild: line 1 worked by hand from its word pattern and tested against 20,166 modern German words; 54 fits (contributor's test)
+- [x] retry: the 54 fits agree only in "du", "und dir" and "ander", so no key is accepted
 
 ## Prior art
 

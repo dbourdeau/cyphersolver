@@ -14,6 +14,38 @@
    ],
    "rows": [
     {
+     "target": "**Letter from the siege of Coron → probably Bernardo Trevisan**, signed Lorenzo Renier in the library’s reading, Dresden, SLUB, Mscr.Dresd.F.42, ff. 93r–99v (found and contributed by Luca Di Santo, issue #3454; not a catalogue entry)",
+     "date": "1 September 1685",
+     "landed": "24 Dec 2026",
+     "extent": "partial (22 of 28 cipher words, 78.6%)",
+     "result": "**Key recovered from ciphertext-only** by a solver with Italian letter statistics on 139 signs: one sign for one letter, 18 signs, a corner shape with a mark inside. The clear letter hides its criticism: San Polo too old and feeble of mind, the lines too wide for so few men, and at the storming of the town whether the fight among the Venetians was *caso o ordine* of the Captain General. It is one writer’s doubt, not proof of an order. Open: six words with blotted, wrong or unread signs, five of them supplied from the sense. The solver runs (89 of 100 alike) were not repeated. An AI agent compared ff. 94r and 98r with the scan, not ff. 94v, 95r and 98v. No person is recorded as having compared the text with the image.",
+     "where": "[`targets/coron1685/`](targets/coron1685/) · [write-up](https://cyphersolver.com/coron1685.html)"
+    },
+    {
+     "target": "**Two coded lines in Cod. Lichtenthal 77**, Karlsruhe, Badische Landesbibliothek, f. 246v (found and contributed by Luca Di Santo, issue #3486; not a catalogue entry)",
+     "date": "15th century",
+     "landed": "24 Dec 2026",
+     "extent": "partial (9 of 16 words, 56.2%)",
+     "result": "**Key recovered from ciphertext-only** for the second line: each vowel is written as the next letter, the common medieval rule, and all nine words come out: *das muies got er barmen uon huß zu huß*, “May God have mercy on it, from house to house”. The first line, seven words in 26 invented signs of about 13 kinds, is not deciphered: the contributor’s pattern test leaves 54 fits, which agree only in *du*, *und dir* and *ander*. An AI agent compared line 2 with the scan; the signs of line 1 were not settled one by one.",
+     "where": "[`targets/lichtenthal77/`](targets/lichtenthal77/) · [write-up](https://cyphersolver.com/lichtenthal77.html)"
+    },
+    {
+     "target": "**“Iacomina de lue bela dona”**, a lady’s name written in a law book, Munich, Bayerische Staatsbibliothek, Clm 28178, ff. 48v, 51r, 103v, 126v, 148v (contributed by Luca Di Santo, issue #3486; not a catalogue entry)",
+     "date": "15th century",
+     "landed": "24 Dec 2026",
+     "extent": "complete (14 of 15 words, short-text floor)",
+     "result": "**Key recovered from ciphertext-only**: each vowel is written as the next letter; the common medieval rule was tried directly and fits. The name Jacomina was already known: a hand on f. 229v of the book partly solves the words, and the library’s catalogue notes it. For *de lue, bela dona* the contributor found no earlier reading. Open: the last letter of *lxfr* on f. 103v, and whether “de Lue” is a family or a place. An AI agent compared f. 51r with the scan; the other four copies were not opened. One phrase in five copies: notes only, no page.",
+     "where": "[`targets/clm28178/`](targets/clm28178/)"
+    },
+    {
+     "target": "**A note on a sister’s cloth**, Marburg, Universitätsbibliothek, Ms. 22, f. 106v (found and contributed by Luca Di Santo, issue #3457; not a catalogue entry)",
+     "date": "Whitsun “anno xxxv”, probably 1535",
+     "landed": "24 Dec 2026",
+     "extent": "complete (52 of 54 words, 96.3%)",
+     "result": "**Key recovered from ciphertext-only**: each vowel is written as the next letter, a well-known medieval rule, found by scoring all ways of letting five letters stand for the vowels (contributor’s test, not repeated). The library’s catalogue lists “2 Rezepte in Geheimschrift”; the text is a German note on what the writer’s sister took for cloth, 16 shillings and about 21½ guilders, with doubts about both sums. Open: two words. An AI agent compared the coded words with the scan. No person is recorded as having compared the text with the image.",
+     "where": "[`targets/marburg22/`](targets/marburg22/) · [write-up](https://cyphersolver.com/marburg22.html)"
+    },
+    {
      "target": "**Unknown writer, western Arabic book of prayers and magic**, ingredients, sura names, places and numbers in a sign alphabet, Bibliothèque nationale de France, Arabe 1224, ff. 142r–241v (not a catalogue entry; not on DECODE)",
      "date": "undated; copy 17th century (Vajda)",
      "landed": "24 Dec 2026",
@@ -6505,6 +6537,30 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**A trick to make parsley grow at once**, Munich, Bayerische Staatsbibliothek, Cgm 824, f. 66r (contributed by Luca Di Santo, issue #3486; not a catalogue entry)",
+     "date": "about 1400",
+     "landed": "24 Dec 2026",
+     "extent": "complete (8 of 8 coded words)",
+     "result": "**Read with known key**: the library’s catalogue (Schneider) already explains that the vowels are figures, 1 to 5 for a, e, i, o, u, so this is not a first solution of the key; it gives no text. The coded words of the Latin recipe are *cor caprinum et sagwinem eius simul*, *petrosilium* and *et*: a goat’s heart and blood, and parsley. Ploss 1962 and Eis 1960, which use this manuscript, were not checked. Eight words: notes only, no page. An AI agent compared them with the scan. No person is recorded as having compared the text with the image.",
+     "where": "[`targets/cgm824/`](targets/cgm824/)"
+    },
+    {
+     "target": "**The coded end of a charm to become invisible**, book of Jakob Kebicz, Munich, Bayerische Staatsbibliothek, Cgm 811, f. 35r (contributed by Luca Di Santo, issue #3457; not a catalogue entry)",
+     "date": "15th century",
+     "landed": "24 Dec 2026",
+     "extent": "complete (5 of 5 coded words)",
+     "result": "**Read with known key**: F. Keinz explained the code in 1891 (p. 643), each vowel a p with one to five cross-strokes, so this is not a first solution of the key; he prints only the opening words of the charm (pp. 668–669). The coded words are *quando tu vis transire invisibiliter*, “when you want to pass by invisible”. Five words: notes only, no page. An AI agent saw the coded words on the scan. No person is recorded as having compared the text with the image.",
+     "where": "[`targets/cgm811/`](targets/cgm811/)"
+    },
+    {
+     "target": "**Coded recipes in the gunner’s book of Martin Merz**, Munich, Bayerische Staatsbibliothek, Cgm 734, stamped ff. 211v–212r, 220v–221r in the catalogue (contributed by Luca Di Santo, issue #3457; not a catalogue entry)",
+     "date": "late 15th century",
+     "landed": "24 Dec 2026",
+     "extent": "complete (157 of 162 words, 96.9%)",
+     "result": "**Read with known key**: the library’s catalogue already explains the rule, each vowel written as the next letter, so this is not a first solution of the key; it does not print the coded words. Four strengths of gunpowder and a priming powder, willow for the charcoal, a treatment for a gunshot wound, a white root against mice and a powder of sheep bone for wounds. The parts of the four powders add up to the figure at the head of each line. Open: five words. An AI agent compared the coded lines with both scans. No person is recorded as having compared the text with the image.",
+     "where": "[`targets/cgm734/`](targets/cgm734/) · [write-up](https://cyphersolver.com/cgm734.html)"
+    },
     {
      "target": "**Jacob Hop (Berlin) → Gaspar Fagel, Grand Pensionary (The Hague)**, ciphered passage of one letter, Nationaal Archief, The Hague, 3.01.18 inv. 272, scan 39 (contributed by Brice Dudout, PR #3417; not a catalogue entry)",
      "date": "31 Aug / 10 Sept 1687",

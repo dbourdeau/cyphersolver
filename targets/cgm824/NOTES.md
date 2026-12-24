@@ -1,6 +1,6 @@
 # A trick to make parsley grow at once, vowels as figures, Munich, BSB, Cgm 824, f. 66r, about 1400 (contributed)
 
-Status: read (8 of 8 words, 100.0%); read after matching with key from external sources.
+Status: no write-up (read, 8 of 8 words, 100.0%; read with known key). The library's catalogue gives the key, so this is not a first solution of the key; eight words get a results record and no page.
 
 Munich, Bayerische Staatsbibliothek, Cgm 824, f. 66r. BSB scan bsb00128092_00136.
 
@@ -20,7 +20,9 @@ The library's catalogue (Schneider) already explains the figures; the contributo
 
 ## Transcription doubts
 
-In the clear text "cultellam" (scutellam, a dish, would make sense), "pone" and the second "intus" are doubtful. "sagwinem" stands without its first n on the page.
+- none: the eight coded words are clear on the scan and agree with the transcription
+
+In the clear text, which is not cipher, "cultellam" (scutellam, a dish, would make sense), "pone" and the second "intus" are doubtful. "sagwinem" stands without its first n on the page.
 
 ## Remaining gaps
 

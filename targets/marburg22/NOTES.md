@@ -20,7 +20,9 @@ All ways of letting five letters stand for the five vowels were scored against e
 
 ## Transcription doubts
 
-"xnsfr" has one or two more strokes at the end; "tzkknfn" (the name or trade of the second woman) is not understood; the last stroke of xxij is crossed, taken as a half.
+- xnsfr (above the second struck word) - read: unser, with one or two more strokes at the end; checked: image (by the contributor's AI model), decode; the ending stays open, counted as a hole
+- tzkknfn (second item) - read: tz..nen, the name or trade of the second woman; checked: image (by the contributor's AI model), decode; not understood, counted as a hole
+- the last stroke of xxij - read: a half (21½), because the stroke is crossed; checked: image (by the contributor's AI model), decode; the text does not settle it
 
 ## Remaining gaps
 
