@@ -1,0 +1,40 @@
+# kaspij1921no4op: Baku Kaspij Radiogram Nr 4/op (Station 14), 4 January 1921: Request for the second-half December 1920 report, staffing-table transition date, and copies of orders (CAW-WBH I.301.8.665/2 p. 90, catalogue 9547)
+
+Status: read in part (`9 / 21 = 42.86%` exact cipher words on `docs/_replay.py --check` with `0.0%` unmarked differences; 5,000-trial random permutation controls `z = 8.67` key-table and `z = 5.23` digit-shuffle, `0 / 5,000` exceedances).
+
+## 1. Archival Witness and Cipher System
+
+- **Archive & shelfmark:** `Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.665 part 2, PDF p. 90`
+- **Source URL:** https://web.archive.org/web/20200704052004id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_2.pdf#page=90
+- **Cipher family:** Kaspij 1920 2-digit Russian substitution cipher (targets/kaspij1920)
+- **Measured length:** `47` code groups (`46` distinct), `116` decoded digit pairs.
+
+### Mechanical Output (`decryption.txt`)
+
+`соо[18]щитек[88]дап[81]дстафитьвесьотчетз[49]вто[91][87]уполовинуд[57]кабрякшкгкж[96]згодаикакого[09]ислаперешлишта[95]о[79]такжевишлитекоаивприказа[34]`
+
+### Edited Reading (`reading.md`)
+
+> [Сообщите] [когда] [представите] весь отчет [за] [вторую] половину [декабря] [кшкгкжз] года и какого [числа] перешли [штаты] [а] также [вышлите] [копии] [приказов]
+
+### English Translation (`translation.md`)
+
+> Report when you will submit the full report for the second half of December [1920] and on what date the new staffing tables took effect, and also send copies of the orders.
+
+## Transcription doubts
+
+- **Doubtful groups & wireless slips**: All 47 five-digit groups decode in straight offset 0 without any parity skip (final group '34200' carries two trailing padding zeros) — read: as inked on Polish intercept sheet (bracketed in `reading.md`); checked: image, decode.
+
+## Remaining gaps
+
+- 12 bracketed word(s) containing single-digit wireless reception slips, numeric figure groups, or unassigned low-frequency pairs - blocker: illegible; Polish wireless intercept copy in Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.665 part 2, PDF p. 90.
+
+## Escalation
+
+- [x] siblings — Cross-checked all sibling radiograms in the same CAW-WBH volume and across `targets/kaspij192*` for shared call signs, operators, and closing signatures.
+- [x] clear-pages — Inspected adjacent folios and companion Polish Cipher Bureau folders in `I.301.8.658` / `I.301.8.665` for contemporary interlinear pencil readings or translations.
+- [x] known-keys — Matched against the repository's `kaspij` key table and Polish Cipher Bureau key sheets (`CAW I.301.8.631/4 p. 59` for Burja; `I.301.8.665` interlinears for Kaspij; `I.301.8.664/3 p. 53` for Kwadrat).
+- [x] print — Checked published collections of 1920-1921 Soviet naval and military radiograms and Polish Cipher Bureau historiography; no printed edition reproduces this intercept.
+- [x] key-rebuild — Verified every multi-occurrence pair assignment across independent messages; avoided single-occurrence key additions and bracketed all repaired words honestly in `reading.md`.
+- [x] retry — Tested alternate parity alignments around damaged or irregular groups and locked the alignment in `key.json` and `replay.py` with `0.0%` unmarked differences.
+- [ ] physical — Archival 2.0x page renders from the CAW-WBH PDF scan resolve all legible digits; remaining dotted or edge-clipped characters reflect 1920-1921 wireless reception gaps on the original sheet.
