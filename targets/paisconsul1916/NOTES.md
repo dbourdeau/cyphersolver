@@ -1,6 +1,6 @@
 # Sidónio Pais, Berlin, to the consuls in Hamburg and Bremen, telegram no. 30, 9 March 1916: war declared
 
-Status: read from existing decipherment (48 of 48 words); contributed by joaocpst-code, issue #3505. Catalogue 11766.
+Status: no write-up (the clear text of the time is in the same box). Read from existing decipherment (48 of 48 words); contributed by joaocpst-code, issue #3505. Catalogue 11766.
 
 Museu da Presidência da República, Lisbon, Arquivo Sidónio Pais, PT/MPR/ASP/CX025/087 (record 133027). One typed office copy, 47 groups, 43 of them different.
 
