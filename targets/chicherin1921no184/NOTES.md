@@ -1,0 +1,48 @@
+# chicherin1921no184: Georgy Chicherin to Yuri Lutovinov for Fedorovsky, Moscow to Berlin, 9 May 1921: SWET Radiogram Nr 184 (Narkomtrud Nr 606) ordering liquidation of the technical-immigration commission and temporary suspension of immigration (CAW-WBH I.301.8.660/4 p. 99, catalogue 9103)
+
+Status: read in part (strict cipher-word share `29 / 39 = 74.36%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 22-column SWET Order `091`; `165 / 178 = 92.7%` exact scored digit pairs).
+
+## 1. Archival Witness and Historical Context
+
+Recorded in `Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF p. 99` (`I_301_8_660_4.pdf`, PDF p. 99):
+
+- **Clear heading:** `nr 106 moskau w 92 9/5 - lutowinoff berlin - funkspruch nr 184 vom 9 mai 1921 swet 28046`
+- **Clear closing:** `tschitscherin - ar -`
+
+Moscow-to-Berlin SWET dispatch Nr 184 of 9 May 1921 relaying Narkomtrud instruction Nr 606 to Fedorovsky ordering the liquidation of the Berlin worker-immigration commission, temporary suspension of immigration into Soviet Russia, withholding of liquidation funds pending a written budget, and rejection of Eckardt's terms.
+
+### Deciphered Russian Text (`reading.md`)
+
+> [Для] "Федоровского" от "[Наркомтруда]" комиссию [решено] ликвидировать иммиграцию [временно] [приостановить]. Об етом [сообщено] вам письмом от [двадцать] седьмого апреля. До [получения] от вас письменнои сметы на [ликвидацию] [кредит] переведен быть не может. Условия [Брока] "Екарта" неприемлемы. Нр [шестьсот] шесть
+
+### English Translation (`translation.md`)
+
+> For "Fedorovsky" from "Narkomtrud" [People's Commissariat of Labour]: it has been decided to liquidate the commission and temporarily suspend immigration. You were informed of this by letter of the twenty-seventh of April. Until receipt of a written estimate from you for the liquidation, credit cannot be transferred. The terms of Brock / "Eckardt" are unacceptable. Nr six hundred six.
+
+
+## 2. Cryptographic Framing, Dual Indicators, and Statistical Verification
+
+- **Raw token count:** `80` five-digit groups (`80` distinct groups), starting with opener `28046` and periodic 25-group counters at zero-based indices `[25, 51, 77]`.
+- **SWET Order `091` (width `22`):** Column readout permutation `wire_block_to_grid_col_zero_based = [4, 10, 14, 2, 11, 1, 18, 16, 3, 0, 7, 9, 17, 8, 13, 15, 21, 5, 6, 12, 20, 19]` with terminal zero fill `4`, yielding `356` payload digits (`178` digit pairs).
+- **Three 5,000-trial random permutation controls (`control.py`):** Evaluated on a strictly disjoint historical Russian Cyrillic 3-gram corpus (excluding `swet1921`, `swet1921_latin`, and all Batch 56–58 SWET targets):
+  1. 96-cell substitution-table permutation control: `z = 6.94`, `0 / 5000` exceedances.
+  2. `22`-column transposition permutation control: `z = 8.54`, `0 / 5000` exceedances.
+  3. `356`-digit stream permutation control: `z = 8.55`, `0 / 5000` exceedances.
+
+## Transcription doubts
+
+- All 80 raw groups on PDF p. 99 stand intact with periodic counters 00025, 00050, 00075 at exact indices 25, 51, 77, matching dual indicators a=e=091 and b=c=356 (terminal zero fill = 4) under 22-column Order 091. All `10` word(s) affected by single-digit wireless slips or masked groups are explicitly bracketed in `reading.md` — read: as inked on Polish intercept sheet (bracketed in `reading.md`); checked: image, decode.
+
+## Remaining gaps
+
+- 10 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf p. 99 with no parallel NARA M316 or Moscow outgoing copy staged
+
+## Escalation
+
+- [x] siblings: Cross-checked all 115 dispatches in `targets/swet1921/` and all Batch 56–58 dispatches across `CAW-WBH I.301.8.660` parts 4–5.
+- [x] clear-pages: Checked adjacent pages in `I_301_8_660_4.pdf`; no contemporary Polish Cipher Bureau worksheet or translation accompanies PDF p. 99.
+- [x] known-keys: Applied Craig Vander Galien's frozen `targets/swet1921/key.tsv` (`SHA-256: 7d0a1868a08539f8b746fefc1df974ae98434e368f90f1a91cf604d671d90423`) without modifying or adding a single cell.
+- [x] print: Checked *Dokumenty vneshnei politiki SSSR* vol. IV (1921); this intercepted wireless text is absent from the published diplomatic volume.
+- [x] key-rebuild: Exact `22`-column permutation `[4, 10, 14, 2, 11, 1, 18, 16, 3, 0, 7, 9, 17, 8, 13, 15, 21, 5, 6, 12, 20, 19]` and framing indices are stored in `key.json` and mechanically verified by `replay.py`.
+- [x] retry: If NARA RG 59 / M316 holds a parallel Constantinople wireless reception of this dispatch, collating the second witness will resolve the remaining bracketed wireless slips.
+- [ ] physical: Consult AVP RF (Foreign Policy Archive of the Russian Federation, Moscow) and RGASPI for the signed outgoing/incoming NKID cipher originals.
