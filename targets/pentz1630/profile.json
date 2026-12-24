@@ -140,39 +140,11 @@
       ],
       "what": "Twenty lines copied blind by two model readers (told neither document, language, key nor reading; rule hashed beforehand): each agrees with the folder on 223 of 231 signs not under review. Eleven contested signs then chosen by a person (Brice Dudout) on a picture sheet. 17 signs changed: so, hogst, certa, sume, zu, criado gained; ein, seine, mich lost; nu keine becomes nur eine and mir becomes nur. Read words 99 of 110 to 102 of 111. docs/_validate.py not run again.",
       "result": "partial"
-    }
-  ],
-  "outcome": {
-    "validation": {
-      "date": "2026-12-14",
-      "model": "de-1640s",
-      "file": "validation.tsv",
-      "tokens": 542,
-      "types": 31,
-      "tokens_per_type": 17.48,
-      "score": -2.662,
-      "nulls": {
-        "random keys": {
-          "n": 200,
-          "mean": -6.839,
-          "sd": 0.581,
-          "max": -5.356,
-          "z": 7.2,
-          "p": 0.005
-        },
-        "shuffled refit": {
-          "n": 6,
-          "mean": -4.246,
-          "sd": 0.093,
-          "max": -4.116,
-          "z": 17.1,
-          "p": 0.1429
-        }
-      },
-      "power": -2.662,
-      "verdict": "pass",
-      "notes": "Passes on both untouched pre-holdout transcription_v1.txt (-3.137, 532 read, 21 types, shuffled refit z=21.7) and Vienna Table 1 v2 transcription.txt (-2.662, 542 read, 31 types, shuffled refit z=17.1); --control yields underdetermined (-4.288, z=-0.1)."
     },
+    {"date": "2026-12-23", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 541 tokens, 31 types, de-1640s order 4: reading -2.692 per letter; random keys -6.836 (z 7.1); key annealed onto shuffled ciphertext best -4.171 (mean -4.248, z 28.2); annealer on the real text -2.692. Verdict: pass.", "result": "worked"}
+   ],
+  "outcome": {
+    "validation": {"date": "2026-12-23", "model": "de-1640s", "file": "validation.tsv", "tokens": 541, "types": 31, "tokens_per_type": 17.45, "score": -2.692, "nulls": {"random keys": {"n": 200, "mean": -6.836, "sd": 0.583, "max": -5.398, "z": 7.1, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.248, "sd": 0.055, "max": -4.171, "z": 28.2, "p": 0.1429}}, "power": -2.692, "verdict": "pass", "notes": "claimed per-occurrence score -2.692; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.692. Runs of 14 Dec 2026: passes on both untouched pre-holdout transcription_v1.txt (-3.137, 532 read, 21 types, shuffled refit z=21.7) and Vienna Table 1 v2 transcription.txt (-2.662, 542 read, 31 types, shuffled refit z=17.1); --control yields underdetermined (-4.288, z=-0.1)."},
     "class": "read in part",
     "key": "recovered",
     "method": "read with known key",
@@ -191,11 +163,7 @@
       "total": 31,
       "tokens_open": 0
     },
-    "verification": [
-      "matched control",
-      "statistical test",
-      "historical consistency"
-    ],
+    "verification": ["matched control", "statistical test", "historical consistency"],
     "provenance": "contributed",
     "credits": [
       {

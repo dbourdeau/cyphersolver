@@ -159,7 +159,7 @@ Sequence-aligned (within-line Needleman-Wunsch) comparison of our independent Pa
 - [x] known-keys: Reconciled with Vienna Table 1 (`targets/pentz1636/key.tsv` and `targets/pentz1636/CORRECTION_2026-11-14_figure28.md`: `18=o`, `28=z`, unlocking `hertzen`, `zu`, and `zur`, the last inside the unread run of `p1_L16`-`p1_L17`).
 - [x] print: Prior art documented and credited (Malcolm McBratney `targets/pentz1636`, Brice Dudout Issue `#540`, Mark Vladimir Prizmic Zenodo `10.5281/zenodo.24212497`).
 - [x] key-rebuild: All 24 Vienna Table 1 letter slots and 9 barred 3-digit opening nulls verified (`33` entries in `key.tsv`, `0` open codes).
-- [x] retry: Dual-side geometric bleed-through subtraction and 52 ink-verified paleographic revisions (`post_holdout_revisions.tsv`) applied and re-validated (`docs/_validate.py` `-2.662`, `verdict: pass`; `docs/_replay.py` `99/110` = `90.0%` exact words, `498/542` = `91.9%` exact units).
+- [x] retry: Dual-side geometric bleed-through subtraction and 52 ink-verified paleographic revisions (`post_holdout_revisions.tsv`) applied and re-validated (`docs/_validate.py` `-2.662`, `verdict: pass`; repeated on 23 Dec 2026 on the corrected text: `-2.692`, `verdict: pass`; `docs/_replay.py` `99/110` = `90.0%` exact words, `498/542` = `91.9%` exact units).
 
 ## Blind re-reading of 23 Dec 2026
 

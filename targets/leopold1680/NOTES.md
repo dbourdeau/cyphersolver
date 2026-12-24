@@ -162,7 +162,7 @@ Files: `key.tsv` (75 numbers), `decode.py` (regenerates the interlinear), `readi
 ## Files
 
 `transcription.txt`, `key.tsv`, `decode.py`, `reading.md`, `profile.json`, `WORKLOG.md`, `solve_homophonic.py`, `check_candidates.py` and `key_search.md` (11 Dec 2026, PR #1783), `img/` (images, git-ignored).
-Catalogue 1599 and the DECODE queue (skip: no record) were updated the same day. `validation.tsv` is the reading aligned with the key; `python docs/_validate.py leopold1680 --write` gave a pass on 16 Dec 2026 (-1.91 per letter against -3.29 for random keys, best fit on shuffled text -2.10). No replay.py yet.
+Catalogue 1599 and the DECODE queue (skip: no record) were updated the same day. `validation.tsv` is the reading aligned with the key; `python docs/_validate.py leopold1680 --write` gave a pass on 16 Dec 2026 (-1.91 per letter against -3.29 for random keys, best fit on shuffled text -2.10), and again on 23 Dec 2026 on the corrected text (236 tokens: -1.93 against -3.27, best fit on shuffled text -2.10). No replay.py yet.
 
 ## 11 Dec 2026 — the 1664 Grana excerpt, two Spanish general codes and the Vienna key collection
 

@@ -196,7 +196,7 @@
    "what": "PR review (an AI agent): key.tsv and decode.py written from the issue's key table; applied to transcription.txt they reproduce all 20 interlinear rows of the issue. 236 of 250 groups carry a key value (94.4 percent); 14 unkeyed groups (224 x4; the unbarred 36 at line 2 group 4; 154, 181, 72, 202, 48, 119, 150, 139, 44). The BNE image was not opened; the five transcription doubts (181?, 75?, 45?, 104?, 120?) and position 214 are unresolved.",
    "result": "worked"
   },
-  {"date": "2026-12-16", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 235 tokens, 73 types, es-golden-age-nospace order 4: reading -1.91 per letter; random keys -3.288 (z 9.9); key annealed onto shuffled ciphertext best -2.097 (mean -2.127, z 8.7); annealer on the real text -2.094. Verdict: pass.", "result": "worked"},
+  {"date": "2026-12-23", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 236 tokens, 73 types, es-golden-age-nospace order 4: reading -1.934 per letter; random keys -3.272 (z 9.4); key annealed onto shuffled ciphertext best -2.099 (mean -2.121, z 8.8); annealer on the real text -2.088. Verdict: pass.", "result": "worked"},
   {
    "date": "2026-12-14",
    "kind": "verification",
@@ -218,7 +218,7 @@
    "result": "partial"
   }
  ],
- "outcome": {"validation": {"date": "2026-12-16", "model": "es-golden-age-nospace", "file": "validation.tsv", "tokens": 235, "types": 73, "tokens_per_type": 3.22, "score": -1.91, "nulls": {"random keys": {"n": 200, "mean": -3.288, "sd": 0.14, "max": -2.887, "z": 9.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.127, "sd": 0.025, "max": -2.097, "z": 8.7, "p": 0.1429}}, "power": -2.094, "verdict": "pass", "notes": "claimed per-occurrence score -1.91; polyphony 0.0; 15 unread tokens left out; annealer on the real text from random keys reached -2.094"}, 
+ "outcome": {"validation": {"date": "2026-12-23", "model": "es-golden-age-nospace", "file": "validation.tsv", "tokens": 236, "types": 73, "tokens_per_type": 3.23, "score": -1.934, "nulls": {"random keys": {"n": 200, "mean": -3.272, "sd": 0.143, "max": -2.962, "z": 9.4, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.121, "sd": 0.021, "max": -2.099, "z": 8.8, "p": 0.1429}}, "power": -2.088, "verdict": "pass", "notes": "claimed per-occurrence score -1.934; polyphony 0.0; 14 unread tokens left out; annealer on the real text from random keys reached -2.088"}, 
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The submitter's form chose 'from plaintext beside the ciphertext': exact for 37 = G, 126 = AR and 44 in the clear closing; most of the key came from the syllable-block structure and Spanish statistics (the project's own annealer had failed, 4 Nov 2026). The conservative category is kept; a stricter reading would be ciphertext-only with a crib. Daniel Bourdeau decides.",
   "contribution": [
