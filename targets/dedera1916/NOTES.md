@@ -4,7 +4,7 @@
 A registered postcard from Počátky (south Bohemia) to Res. Vormeister Anton Dedera, Ersatzkader of Gebirgsartillerie Nr. 8, Brixen (Tyrol), and a continuation sheet in the same hand, signed Antonie. Austro-Hungarian military censorship held both as suspicious because of the digits and strokes mixed into the words. The images are the two appendices of a University of South Bohemia thesis (PDF p. 105).
 
 ## The system
-Most letters are written in clear. Eleven letters are, often but not always, written as other signs (key.tsv): 2 a, 3 e, 4 r, 5 s, 6 d or b, a plain 8 h, an 8 with a crossbar k (sometimes g), an upright or slanted stroke for l, two minims for n, three minims for m. One sign covers d and b; the crossed 8 covers k and g (both declared as POLYPHONY in replay.py). The language is spoken Bohemian Czech with the writer's own spelling (votebe, vobzela, snat, uš, patnác, sladkej), kept as written.
+Most letters are written in clear. Twelve letters are, often but not always, written with ten other signs (key.tsv): 2 a, 3 e, 4 r, 5 s, 6 d or b, a plain 8 h, an 8 with a crossbar k (sometimes g), an upright or slanted stroke for l, two minims for n, three minims for m. One sign covers d and b; the crossed 8 covers k and g (both declared as POLYPHONY in replay.py). The language is spoken Bohemian Czech with the writer's own spelling (votebe, vobzela, snat, uš, patnác, sladkej), kept as written.
 
 ## Date
 The letter gives no date, and none could be read on the postmark of the 5 heller card. The catalogue has "1914–1918, exact date unread", and this folder follows it. 1916 in the folder name and in the profile's year field is only the catalogue's placeholder year, not a finding.
