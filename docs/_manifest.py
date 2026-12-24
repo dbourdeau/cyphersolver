@@ -759,6 +759,11 @@ PAGES = [
          blurb='Three cipher letters and a postscript of Willem Lodewijk of Nassau, stadtholder of Friesland, to his brother Johann VII on the defence of the Palatinate, in a nine-cell shape grid whose key sits in the family key book. Brice Dudout transcribed and read them: 96.4% of 1,388 cipher words by his count, 82.8% with only certain words counted and the nomenclator signs as unread.',
          quote='&ldquo;nicht practicabel vnd gantz immature&rdquo;',
          rights='Letters: Hessisches Hauptstaatsarchiv Wiesbaden, Abt. 171 Nr. S 995; key: Abt. 171 Nr. C 667; reading by Brice Dudout, Europe chiffr&eacute;e'),
+    dict(slug='arabe2698', footer_date='December 2026', label='Al-Shabramallisi&rsquo;s secret script', year='early 17th century', y=1620, place='Arabic treatise on names and letters (origin unknown)', st='partial', stt='key from the clear pages, read in part',
+         title='Al-Shabramallisi&rsquo;s secret script, BnF Arabe 2698 (f. 75v)',
+         blurb='A writer on letter magic hid his real method of composing names in ten lines of invented signs, and cursed anyone who taught the script to wrongdoers. The key was recovered here with the help of the wording of his own clear pages, and three corrections in the scribe&rsquo;s margin fit it. The message is read in part: 28 of 63 words are sure. No reader of Arabic has checked it.',
+         quote='and a letter of air, and a letter of water &hellip;',
+         rights='Biblioth&egrave;que nationale de France, Arabe 2698 (Gallica btv1b11001880k)'),
     dict(slug='haga1620', label='Haga at the Porte', year='1620', y=1620.3, place='Constantinople &rarr; The Hague', st='solved', stt='key from the ciphertext',
          title='Cornelis Haga at Constantinople to the States General, 1620',
          blurb='Two ciphered despatches of the first Dutch ambassador at the Porte, listed on DECODE as non-decrypted (R2113, R2115). The key filed in the same archival series, DECODE R2118, a simple substitution with a numbered nomenclator, was applied; the one alphabet letter cut off in its photograph was recovered from the text. The records hold four letters, bound out of order, with Haga&rsquo;s advice on the Bohemian revolt and the Porte&rsquo;s questions about the truce with Spain.',
@@ -6888,3 +6893,4 @@ IMAGES['evora1913'] = None
 IMAGES['sudan1914'] = ('sudan1914_groups.jpg', 'The top of telegram 672: the dictionary words Aglossa and fistularia and the five cipher groups', 'Durham University Library, Abbas Hilmi II papers, HIL/65/1122, frame 310, via Durham IIIF (CC BY-NC-ND 4.0)')
 IMAGES['arabe2357'] = ('arabe2357_lead.jpg', 'F. 32r: two lines of signs with Arabic letters written over them by an unidentified hand', 'Bibliothèque nationale de France, Arabe 2357 f. 32r, via Gallica (btv1b52506742m, view 71)')
 IMAGES['arabe3048'] = ('arabe3048_lead.jpg', 'F. 63r: the incense written as trees', 'Bibliothèque nationale de France, Arabe 3048 f. 63r, via Gallica (btv1b108844973, view 66)')
+IMAGES['arabe2698'] = ('arabe2698_lead.jpg', 'F. 75v: the message in invented signs', 'Bibliothèque nationale de France, Arabe 2698 f. 75v, via Gallica (btv1b11001880k, view 78)')

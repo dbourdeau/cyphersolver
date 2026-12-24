@@ -1,5 +1,13 @@
 {
  "keys": [
+  {
+   "id": "k-arabe2698",
+   "label": "Key to the script called Rayhan by al-Shabramallisi, BnF Arabe 2698 f. 75v (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Daniel Bourdeau, with Claude",
+   "year": null,
+   "note": "23 signs, five of them shared by two or three letters, five that occur once; found with a letter model that included the treatise's own clear pages. targets/arabe2698/key.tsv."
+  },
   {"id": "k-austria1752-r1698", "label": "Austrian key book of 1752, Clavis Prima and Secunda (DECODE R1695, R1698)", "kind": "DECODE key record", "by": "Austrian state chancery; matched to the letter by Andrew Aymeloglu", "year": 1752, "note": "Two tables of two- and five-figure numbers, with alphabetical lists for enciphering; instructions and worked examples in R1696 and R1697. Described from the contributor’s notes; the records need a login and were not opened here. targets/starhemberg1758/aaymeloglu/key.tsv."},
   {"id": "k-stenbock-k255", "label": "Swedish chancery cipher of Magnus Stenbock, 1714 (K 255)", "kind": "rebuilt here", "by": "Viktor Kvant (with AI agents)", "year": 1714, "note": "Alphabetical nomenclator of letters, syllables, endings and words, 673 values. Rebuilt from Stenbock’s letters to Princess Ulrika Eleonora (Riksarkivet K 255), which carry a decipherment of the time. The training script is not in the folder. targets/stenbock1713/key_k255_v4.tsv."},
   {"id": "k-kassel1719", "label": "Hesse-Kassel cipher for Queen Ulrika Eleonora, June 1719", "kind": "rebuilt here", "by": "Viktor Kvant (with AI agents)", "year": 1719, "note": "Alphabetical table of letters, syllables, words and names, numbers 1-637, 201 values known. From four glossed leaves, extended blind and then corrected on clear copies. targets/kassel1719/key_june1719.tsv."},
@@ -10095,6 +10103,12 @@
   }
  ],
  "links": [
+  {
+   "key": "k-arabe2698",
+   "target": "arabe2698",
+   "how": "rebuilt from",
+   "note": "simulated annealing on the message, with the wording of the clear pages around it"
+  },
   {"key": "k-austria1752-r1698", "target": "starhemberg1758", "how": "partial", "note": "176 of 190 cipher words; 182 with six words from the lists in R1698, not seen here."},
   {"key": "k-stenbock-k255", "target": "stenbock1713", "how": "partial", "note": "417 of 471 cipher words sure, together with Erlund’s partial words and two sibling keys."},
   {"key": "k-dudout-k1710", "target": "stenbock1713", "how": "partial", "note": "Sibling Swedish chancery key of 1710, used to confirm values."},
@@ -17019,6 +17033,10 @@
   }
  ],
  "source_links": [
+  {
+   "source": "s-cyphersolver",
+   "key": "k-arabe2698"
+  },
   {"source": "s-cyphersolver", "key": "k-stenbock-k255"},
   {"source": "s-cyphersolver", "key": "k-kassel1719"},
   {"source": "s-cyphersolver", "key": "k-dedera1916"},
