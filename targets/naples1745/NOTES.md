@@ -4,6 +4,8 @@ Status: in progress. Keys partly recovered from the ciphertext; all 56 documents
 
 Zenodo deposit: https://doi.org/10.5281/zenodo.25585652 (CC BY-NC 4.0, 24 Dec 2026).
 
+Licence of the files in this repository: CC BY 4.0 for text and MIT for code (Malcolm McBratney, 24 Dec 2026). The Zenodo copy stays CC BY-NC 4.0.
+
 Prepared 24 Dec 2026 (FILE-NAPLES-PREP) from the stamped package PKG-NAPLES (23 Dec 2026, manifest ea3a6732...2536ede). This is a lead, not a find. Every figure here comes from a stamped file in `work/`, by the rule stated beside it.
 
 Contributed by Malcolm McBratney (Brisbane), working with AI agents (Anthropic Claude). AI tools: Anthropic Claude agents transcribed the DECODE images, built the keys, wrote and ran the decoders, scorers and controls, and made the blind second readings; OpenAI ChatGPT made one independent (non-Anthropic) publication search. No person has transcribed, decoded or checked any reading by hand. Verified and tentative are kept apart: figures marked [measured] come from scripts; key values marked tentative in `keys/` and every name or historical identification in the gists are [unverified].
