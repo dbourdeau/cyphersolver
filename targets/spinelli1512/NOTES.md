@@ -148,7 +148,7 @@ decisions by Daniel Bourdeau, 3 Dec 2026.
 
 ## Further work, 24 Dec 2026 (escalation pass)
 
-By an AI agent (Claude Opus 5.5) for this project, aiming at the 95% read bar. No count changed: 141 of 163 (0.865)
+By an AI agent for this project, aiming at the 95% read bar. No count changed: 141 of 163 (0.865)
 before and after; A 72 R, 3 P, 8 H of 83; B 69 R, 5 P, 6 H of 80. Credits above are unchanged.
 
 - **Strict recount.** `reading_words.tsv` recounted by the README word rule (probable, supplied and marked words are
