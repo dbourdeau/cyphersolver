@@ -47,6 +47,10 @@ clear copy, and the first readings of them. The readings are being finished: the
   35 measured pieces clear 0.65 (0.745 to 0.922), none reaches 0.95, the slip to No 298 fails (0.622), and Nos 271, 272, 289 and 291 fail the lint and
   count as not read. Eight decoys scored 0.000 to 0.619, so the share overstates understanding. The contributor withdraws the pooled 0.796 and 0.773.
   The state of every piece stays `decoded, not read` until the maintainers rule. See section Near-miss pass.
+- **Key v9.6 released** (25 Dec 2026, `key/v9_6/`): the refinement of v8 built after the v7/v8 pre-registration,
+  withheld on Zenodo 10.5281/zenodo.25448421 v1.0 (hashes only) and now filed byte for byte; its SHA-256 matches the
+  committed hash (`scripts/check_v9_6_hashes.py`). It fails the contributor's own 65% line: fresh test of v9.4, J2
+  62.43%; leave-one-letter-out of v9.6, J2 63.45%. See section Key v9.6.
 - No person has checked any passage against the images yet. Everything here is AI work.
 
 ## Scope and claim
@@ -521,6 +525,33 @@ Open doubts:
 - 90 differing groups between first and blind second transcriptions (Nos 248, 258, 289, 301, 309, 70) - read: first transcription kept, difference open; checked: transcription (blind second: 4,323 of 4,413 groups agree, 98.0%: No 248 992/993, 258 508/510, 289 540/547, 301 431/433, 309 728/755, 70 1124/1175); image not yet checked; `transcriptions/blind_comparisons/`
 - Transcription doubts listed in each training pair's NOTES (`transcriptions/training/pairs/P*/NOTES.md`) and in `OTHER_DOUBTS_v5.tsv` - read: as listed there; checked: transcription, decode; not settled on the image.
 
+## Key v9.6 (released 25 Dec 2026)
+
+- **What it is.** Keys v9 to v9.6 refine key v8 (19 and 20 Dec 2026, Claude Opus 5.5 and Fable 5.2 agents for Malcolm
+  McBratney). They were built after the v7/v8 pre-registration, which allowed no further key (section Key v7), so they
+  sit outside that protocol and have no held-out test under it. Their own tests are in Zenodo 10.5281/zenodo.25448421.
+- **Files** (`key/v9_6/`, its `README.md`): `key_v9_6.tsv` (figure of record), `key_v9_6r.tsv` (reading-led variant) and
+  `key_v9_4.tsv` (the key of the fresh test), as frozen on 20 Dec 2026 (10:15:48Z and 05:44:00Z); `key_v9_6_evidence.tsv`,
+  one row per code with an evidence summary and a `since_v8` column (`scripts/make_evidence_tsv.py`). Decoder:
+  `scripts/decode_v9.py` (no fallback for lettered numbers; 3377 and 3378 take the key's sign).
+- **Counts.** v9.6: 2,530 codes, S 402, P 1,001, T 850, N 277. Against v8: 50 codes changed, 19 new, 2,461 as v8
+  (2,461 + 50 + 19 = 2,530). v9.4 to v9.6: 17 codes changed (13 + 4). v9.6r: 1 code changed and 3 added.
+- **Commitment.** Zenodo v1.0 (20 Dec 2026) gave only the SHA-256 of the three keys, with RFC 3161 tokens from four
+  services. The filed files give the same values: 0e6d9dd8...e178 (v9.6), beea9961...f8ff (v9.6r), 8a71fe83...e1d0
+  (v9.4); `python3 -I scripts/check_v9_6_hashes.py` prints `result: all match`. The tokens are on Zenodo, not here.
+- **Figures** (as published, unchanged). Fresh test of v9.4 on 10 letters of 1790 to January 1792 (Nos 73, 81, 114,
+  118, 159, 175, 177, 182, 197, 244): J2, the figure of record, 1,346 / 2,156 = 62.43%, 56 hits short of 65%: **fail**
+  against the contributor's own line. J4 alongside 1,866 / 2,778 = 67.17%. Rank 1 of 5,001 random keys at seeds
+  20261112 and 7; shuffled ciphertext 28.65% and 26.39% J2. Leave-one-letter-out on 49 training pieces: v9.4 62.49%,
+  v9.5 63.23%, v9.6 5,795 / 9,133 = 63.45% (142 hits short), v9.6r 63.19%. v9.6 has had no fresh test of its own.
+  J2 and J4 are language-model plausibility scores, not the R rule of the held-out tests above, so the two sets of
+  figures are not comparable.
+- **Seal.** A separate blind test holds some 1792 material under seal. No decode is filed with this key. The evidence
+  columns of the three keys cite no position in Nos 266, 267 or 270 and none in the 11 FRESH2 letters (0 references,
+  by script); the key was not run on them for this release.
+- **Reuse.** Text CC BY 4.0, scripts MIT. Issue 1023 builds on keys v8 and key B v3; anyone may build on v9.6 with credit.
+- The 1792 readings and every profile state are unchanged by this release: the 37 stay `decoded, not read`.
+
 ## Remaining gaps
 
 Every gap below is open; most have no outside blocker yet, which is why the target is in progress.
@@ -595,7 +626,7 @@ the script as filed; on the same 270 files turned to CRLF: 269 MISMATCH, each wi
 
 ## Folder map
 
-- `key/`: KEY.tsv, frozen keys v6.2, v6.3, v6.4 with evidence, earlier keys; `key/v7/` and `key/v8/` (with the v8 gate).
+- `key/`: KEY.tsv, frozen keys v6.2, v6.3, v6.4 with evidence, earlier keys; `key/v7/` and `key/v8/` (with the v8 gate). `key/v9_6/`: keys v9.4, v9.6, v9.6r as frozen, with the evidence table (released 25 Dec 2026).
 - `prereg_v7/`: the pre-registration of keys v7 and v8 and of the H1/H2 draw.
 - `transcription/`: blind copies for keys v7 and v8 (`blind_T1T2/`, `blind_T3T4/`) and for H1 and H2 (`blind_H1/`,
   `blind_H2/` with briefs and pack notes).
