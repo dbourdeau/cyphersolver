@@ -163,3 +163,15 @@ An escalation pass by this project; the credits above (bourdeau, the pencil of t
 The telegrams follow day by day the Juárez end of the rising of June-July 1908 on the Chihuahua border: arrests in El Paso,
 the attack on the customs post at Palomas, rumours of a thousand men against Juárez, troops and prisoners moved by the
 Sierra Madre railway to and from Casas Grandes. "Sr. Creel" is presumably the governor of Chihuahua, Enrique C. Creel.
+
+## Maintainer decisions, 24 Dec 2026
+
+Daniel Bourdeau delegated these decisions to the session on 20 Dec 2026 and asked that no one be contacted.
+- Written up in the "read in part, open avenues" tier at 280 of 298 (0.940). The `{-e}` treatment of the doubled e
+  in escribió and verbalmente is accepted as marked; the names Gaudencio, Maese and Pavía count as read because
+  the key gives every letter.
+- No crop of the Memórica scans on the page ("Uso educativo no comercial").
+- Claims review of the page (24 Dec 2026) applied: the 24 Dec pass credited beside Brice Dudout's first readings
+  (page and footer), the B02 quote completed, "note of the time" (not "in pencil") for p. 88, the 8 July telegram
+  of pp. 68-69 named, "Mexico City" dropped from the archive line. Stale in the sources, left for the next edit:
+  "The other sixteen telegrams have no decipherment" (Prior art; p. 98 now has one) and "y 61-63" in the key list.
