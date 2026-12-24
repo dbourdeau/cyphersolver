@@ -294,6 +294,27 @@
       "kind": "verification",
       "what": "Brice Dudout (issue #2512): recount of the 818 groups by the source of each key value: sure (gloss of the time) 494/818 = 0.604; with context-only values of grade A 0.749, grade B 0.878, grade C 0.943 (= valued); 415/818 = 0.507 if two attestations are required; 208 sure words = 0.493 by his segmentation (indicative). Five values (438, 496, 541, 125, 514) and one occurrence of 553 rest less firmly on the sibling than their grade. No change to the reading; not a measurement. Recorded in NOTES; read_share 0.922 (read as sense) kept pending a maintainer decision.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "verification",
+      "what": "Escalation pass by this project. Strict word recount with strict_count.py (new): the key applied to transcription.txt in group order, its letters aligned with the cipher words of decipherment.txt by difflib (clear text left out); a word is read only when every group under it is A/B from the sibling's interlinear decipherment and nothing is marked. 409 cipher words: 186 sure (0.455); 115 rest on a context-only value (cumulative 0.736); 37 C-grade or [?] (0.826); 29 with a supplied or corrected letter (0.897); 42 with an unvalued group. Agrees with Brice Dudout's indicative 208 sure words (0.493), which counted C and marked words less strictly. fraction_read and read_share set to 0.455 (was 0.922 tokens read as sense).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "sibling key",
+      "what": "Looked for new key material: (1) every key table in the repository (all targets' .tsv and key .json files, including champigny1744's 1744 Windward Islands Navy code, kerlerec1759, tremais1759, vaudreuil1760, montcalm1757w/1758b/1758i, d'Ennery 1765) compared with the 97 sibling-attested values: best agreement 2 of 20 (chance); no repository key is this code. (2) sibling178_pairs.txt rechecked: no context-only group occurs in the sibling, so it gives nothing more. (3) ANOM/FranceArchives for the image sweep of C8 A 63-64: hosts francearchives.gouv.fr, recherche-anom.culture.gouv.fr, anom.archivesnationales.culture.gouv.fr and www.siv.archives-nationales.culture.gouv.fr refused by this environment's network allowlist; DECODE (de-crypt.org) redirects to its records list (login); Gallica 403. research known.py on Martinique and C8 A: no other glossed 1755-1765 letter in catalogue or leads.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "hypothesis",
+      "what": "Retry of the open single-use groups in context (408/451, 339/75, 100/511, 173, 17+357 'dix mille [..]nes', 138, 413 ...): no group gets a single word its context forces, and any value set from context would be a hole under the strict rule, so none was entered. The strict share cannot pass 0.95 without outside key material: even every context and C value confirmed would give 338/409 = 0.826 before supplied letters and open codes.",
+      "result": "failed",
+      "technique": [
+        "crib testing"
+      ]
     }
   ],
   "outcome": {
@@ -328,33 +349,38 @@
       "notes": "claimed per-occurrence score -1.971; polyphony 0.0; 47 unread tokens left out; annealer on the real text from random keys reached -2.187"
     },
     "method": "key recovered based on adjacent plaintext",
-    "method_basis": "Key rebuilt from the contemporary interlinear decipherment of sibling letter C8 A 63 f° 208 (same file series, same correspondents, 1761), extended from context in the target. 94.3% of tokens valued, 92.2% read as sense (measure_sense.py); about 40 single-use groups, mostly occurring once, still open.",
+    "method_basis": "Key rebuilt from the contemporary interlinear decipherment of sibling letter C8 A 63 f° 208 (same file series, same correspondents, 1761), extended from context in the target. 94.3% of code tokens valued; by the strict word count (24 Dec 2026) 186 of 409 cipher words (45.5%) rest on sibling-attested values with nothing marked, 301 of 409 (73.6%) on A/B values of the key file including context-only ones; about 40 single-use groups still open.",
     "contribution": [
       "transcription",
       "key recovered"
     ],
     "class": "read in part",
     "key": "partial",
-    "fraction_read": 0.922,
+    "fraction_read": 0.455,
     "verification": [
       "statistical test"
     ],
-    "notes": "Written up 27 Oct 2026 as read in part (92.2%). Leads: COL B 113/114 and MAR/G/178 offline; image sweep of C8 A 63-64 not done.",
+    "notes": "Written up 27 Oct 2026 as read in part (92.2% of tokens read as sense). Strict word recount 24 Dec 2026: 186/409 = 0.455 (context-only values are holes under the 19 Nov 2026 rule). Leads: COL B 113/114 and MAR/G/178 offline; image sweep of C8 A 63-64 not done (ANOM/FranceArchives hosts not reachable from this environment).",
     "gaps": [
       {
-        "item": "about 40 single-use word codes (47 tokens)",
+        "item": "115 cipher words resting on values taken from context in this letter (source L in key1761.tsv: 491 vo, 340 so, 667 tion, 234 i, 306 an, 357 é, 535 ant, 128 mo, 15 ge, 482 ar, 123 cha, 315 mille, 534 attaqué ...)",
         "blocker": "no-key-material",
-        "detail": "one occurrence each, context admits several words; 1761 key not online"
+        "detail": "each value is consistent over the letter's repeats, but the strict rule counts a context value as a hole; the only glossed sibling (C8 A 63 f. 208) has been used in full (no L group occurs in it); the 1761 key and other glossed letters are not reachable (MAR/G/178 and COL B 113/114 offline; ANOM image sweep blocked, hosts francearchives.gouv.fr, recherche-anom.culture.gouv.fr and anom.archivesnationales.culture.gouv.fr refused by this environment's network)"
       },
       {
-        "item": "C-grade values resting on one context",
+        "item": "about 40 single-use word codes (47 tokens, 42 words)",
         "blocker": "no-key-material",
-        "detail": "no second occurrence to confirm"
+        "detail": "one occurrence each, context admits several words; retried 24 Dec 2026; a fill would be a context value and so a hole under the strict rule anyway; 1761 key not online"
       },
       {
-        "item": "encipherer slips 'à r-ro-i-s livres', 'nous [16]frons'",
+        "item": "C-grade values resting on one context (37 words with a C value or a [?])",
         "blocker": "no-key-material",
-        "detail": "groups clear but wrong as written; read by sense, [?]"
+        "detail": "no second occurrence in the two letters to confirm"
+      },
+      {
+        "item": "29 words with a letter supplied or corrected (single consonants, endings, encipherer slips 'à r-ro-i-s livres', 'nous [16]frons')",
+        "blocker": "no-key-material",
+        "detail": "groups clear but the cipher spells or writes otherwise; marked in decipherment.txt"
       },
       {
         "item": "1761 key; COL B 113/114; MAR/G/178",
@@ -376,10 +402,12 @@
           "grade": "A",
           "by": "Claude Opus 5.5 (model reader)",
           "date": "2026-10-27",
-          "note": "reading.txt read as sentences: every sentence is coherent French with its subject and verb; the holes are single unread code words (about 40 single-use groups), never a whole clause. _check_reading.py scores 53% of sentences clean because several sentences hold two holes; not checked by a person."
+          "note": "reading.txt read as sentences: every sentence is coherent French with its subject and verb; the holes are single unread code words (about 40 single-use groups), never a whole clause. _check_reading.py scores 53% of sentences clean because several sentences hold two holes; not checked by a person. Strict word recount 24 Dec 2026 (strict_count.py): 186 of 409 cipher words read; the sentences are unchanged."
         },
-        "read_share": 0.922,
-        "state": "read in part"
+        "read_share": 0.455,
+        "state": "read in part",
+        "cipher_words": 409,
+        "holes": 223
       },
       {
         "doc": "C8A63-f208",
@@ -417,6 +445,8 @@
         "source": "research/dudout_2026-10-29/martinique1765-note.txt"
       }
     ],
-    "key_file": "key1761.tsv"
+    "key_file": "key1761.tsv",
+    "fraction_read_source": "strict_count.py over decipherment.txt: 409 cipher words (clear text left out); a word is read only when every group under it is valued A/B from the sibling's interlinear decipherment (source s or s+L) and nothing is marked on it; 186 read, 223 holes (115 resting on a context-only value, 37 C-grade or [?], 29 with a supplied or corrected letter, 42 with an unvalued group). Recount of 24 Dec 2026; the earlier 0.922 was tokens read as sense (measure_sense.py), not words.",
+    "fraction_read_unit": "words"
   }
 }
