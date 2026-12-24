@@ -30,7 +30,7 @@ Status: **read** under the short-text floor (3 of 5 cipher words exact, 2 holes:
 - Two holes in five cipher words, both slips on the only copy (blocker: illegible): token 12 (28 = a, Broasvill for Brownsville) and token 32 (26, no value in the sibling telegrams; final z or s of Gonzalez). The text is read under the short-text floor.
 
 ## Escalation
-- [x] Checked `dbourdeau/cyphersolver` `catalogue.json`, PRs, and issues (no prior solution).
+- [x] Checked `dbourdeau/cyphersolver` `catalogue.json`, PRs, and issues (no prior solution found; see PRIOR_ART.md for the earlier reading in this project's own hunt file, pointed out by Brice Dudout).
 - [x] Checked AHSEDENA `XI/481.4/11632` p. 24 and adjacent folios for any contemporary decipherment (none; only 6 faint aborted pencil marks above the first 6 numbers).
 - [x] Located independent clear+cipher sibling telegrams of Gen. Carlos Fuero in `AHSEDENA XI/481.4/11510` (pp. 2–5, 20–22) and `XI/481.4/11631` (p. 16) and recorded SHA-256 hashes in `sources.tsv`.
 - [x] Verified blind replay (`docs/_replay.py --check`, `0.0%` unmarked diff) and 5,000-trial Spanish trigram permutation control (`Z = +5.42`, `0/5000`).
