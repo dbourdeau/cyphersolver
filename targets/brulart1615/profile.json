@@ -299,12 +299,12 @@
   "verification": [
    "none"
   ],
-  "notes": "Tomokiyo leaves some symbols undeciphered (probably nulls or cancelled signs, per his DECODE notes); not re-checked here. Nothing new about the text. Catalogue entry 191 removed 21 Sept 2026. 22 Oct 2026, reading audit: no plaintext of either letter exists in the repository or on Tomokiyo's page; both decoded, not read; class already solved -> not read, method -> not solved. 22 Oct 2026, re-read (b17): both letters read from their contemporary interlinear decipherments, checked against Tomokiyo's key (texts/); θ is a null; R2785 is dated 16 Sept 1615.",
+  "notes": "Tomokiyo leaves some symbols undeciphered (probably nulls or cancelled signs, per his DECODE notes); not re-checked here. Nothing new about the text. Catalogue entry 191 removed 21 Sept 2026. 22 Oct 2026, reading audit: no plaintext of either letter exists in the repository or on Tomokiyo's page; both decoded, not read; class already solved -> not read, method -> not solved. 22 Oct 2026, re-read (b17): both letters read from their contemporary interlinear decipherments, checked against Tomokiyo's key (texts/); θ was taken as a null (revised 24 Dec 2026: paired θ read as a cancelling bracket); R2785 is dated 16 Sept 1615.",
   "credits": [
    {
     "who": "tomokiyo",
     "role": "prior solution",
-    "note": "key of the Brulart de Leon cipher (1615-18) reconstructed; R2785 and R2786 read with it, residue probably nulls",
+    "note": "key of the Brulart de Leon cipher (1615-18) reconstructed; R2785 and R2786 checked with it against the contemporary decipherment, residue probably nulls",
     "date": "2021",
     "source": "DECODE R2785, R2786; cryptiana louisxiii.htm",
     "published": true
@@ -389,6 +389,7 @@
   "fraction_read_source": "22 Oct 2026, re-read (b17): both documents of outcome.texts read (2 of 2). The unread pieces inside them (R2785's three spaced-sign lines, about 60 signs, probably nulls; parts of R2786 f. 109v rows 9-11) are named in gaps. 23 Oct 2026 (siblings pass): R2785's spaced-sign lines judged nulls and left out of the reading; read_share by v10_relabel.share 0.971 (R2785) and 0.961 (R2786). 23 Oct 2026 (cl): the 1.0 counts documents whose sentences read; it is not a share of signs: both documents stay read in part (documents[].read) because of those passages, so the class is read in part. 16 Nov 2026 (read share over cipher words only, README Conventions): fraction_read 1.0 -> 0.88, the share of cipher words read over both letters, 168 of 191 (R2785 122 of 132, R2786 46 of 59), counted by hand on the bold cipher runs of the two reading files; it is a word share, not a count of cipher signs (no transcription of the signs exists); both documents are read in part. 24 Dec 2026 (escalation pass, Gallica images re-read against the glosses and Tomokiyo's key table): R2785 122 of 132 -> 128 of 132 (0.970, read); R2786 unchanged 46 of 59 (0.780); fraction_read 0.88 -> 0.911, 174 of 191. The class stays read in part because R2786 is under the bar. 24 Dec 2026, second part of the pass (R2786 rows 8-12, 21-23 and f. 110r r1 re-read sign by sign on the Gallica image; θ bracket): R2786 46 of 59 -> 43 of 53 (0.811); fraction_read 0.911 -> 0.924, 171 of 185 (R2785 128 of 132, R2786 43 of 53). R2786 is under the bar, so the class stays read in part.",
   "key_file": "texts/key_checked.tsv",
   "key_evidence": "Satoshi Tomokiyo's key table for the Brulart de Leon cipher (1615-18), reconstructed from other letters of fr. 18043/18044 (cryptiana louisxiii.htm; DECODE DOC_2785), and the contemporary interlinear decipherments on both letters and on the sibling letter fr. 18043 f. 87.",
-  "fraction_read_method": "measured"
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words"
  }
 }

@@ -216,3 +216,16 @@ Closed 24 Dec 2026: R2785 "autre", "[et]", "ceste", "m'est possible ... de propo
   align files do not agree and are kept as made: "est" is given for both 30 and 31, and 6 appears as "a" (R2786
   run 3) and as "autre" (R2785 run 4, citing the key).
 - No reading, state or figure changed.
+
+## Maintainer decisions, 24 Dec 2026
+
+Daniel Bourdeau delegated these decisions to the session on 20 Dec 2026 and asked that no one be contacted.
+- The paired-θ "cancel what stands between" reading is accepted as disclosed: a judgement from the pattern
+  (Tomokiyo's note on Sancy's ciphers), not tested on a held-out passage. The count 171 of 185 rests on it.
+- The day of R2785 stays open: written "x6", taken here as the 16th; Tomokiyo's page has the 26th, the docket
+  15 or 25. The profile's "15 Sep 1615" title and date are the catalogue's and were not changed.
+- Claims review of the page (24 Dec 2026) applied: θ wording in the glance box, the date line, credits
+  (Tomokiyo: key; the contemporary decipherment: reading), the treatise remark marked unchecked, "probably made
+  in the embassy" and Sancy's office cut, the quoted "nul", where the ten holes lie and why the four are open,
+  "probably nulls", the sabran1633 link, the 22 Oct θ sentence pointed at its revision, the extent chip
+  (fraction_read_unit words) and the card blurb in docs/_manifest.py.
