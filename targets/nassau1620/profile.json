@@ -7,8 +7,8 @@
    "id": "hhstaw-s995-f20-21",
    "read": "read in part",
    "shelfmark": "Wiesbaden, Hessisches Hauptstaatsarchiv, Abt. 171 Nr. S 995, fols. 20r-21v",
-   "date": "spring 1620 (February-May; date in cipher, not broken)",
-   "year": 1620,
+   "date": "11/1 December 1619 (new and old style; date in cipher, read with the key book, PR #2678)",
+   "year": 1619,
    "country": "Germany",
    "route": "Willem Lodewijk of Nassau, [Leeuwarden] -> Johann VII of Nassau-Siegen, Heidelberg",
    "places": {
@@ -42,8 +42,8 @@
    "id": "hhstaw-s995-f41",
    "read": "read in part",
    "shelfmark": "Wiesbaden, Hessisches Hauptstaatsarchiv, Abt. 171 Nr. S 995, fols. 41r-41v",
-   "date": "spring 1620 (February-May; date in cipher, not broken)",
-   "year": 1620,
+   "date": "1619 (docket: received at Heidelberg, 30 September; the year is inferred, PR #2678)",
+   "year": 1619,
    "country": "Germany",
    "route": "Willem Lodewijk of Nassau, [Leeuwarden] -> Johann VII of Nassau-Siegen",
    "places": {
@@ -77,8 +77,8 @@
    "id": "hhstaw-s995-f44",
    "read": "read in part",
    "shelfmark": "Wiesbaden, Hessisches Hauptstaatsarchiv, Abt. 171 Nr. S 995, fols. 44r-44v (cipher part)",
-   "date": "spring 1620 (February-May; date in cipher, not broken)",
-   "year": 1620,
+   "date": "13/23 December [1619] (proposed reading of the date in cipher; no year on the sheet, PR #2678)",
+   "year": 1619,
    "country": "Germany",
    "route": "Willem Lodewijk of Nassau, [Leeuwarden] -> Johann VII of Nassau-Siegen",
    "places": {
@@ -273,6 +273,13 @@
     "date": "2026-11-04"
    },
    {
+    "who": "hatai",
+    "role": "key corrected",
+    "date": "2026-12-24",
+    "note": "name signs (41 of 42) and dates of letters 1, 3 and 5 from the key book C 667; first decryption of the letters of 14/24 February and 12/22 March 1620 (followup_2026-12), with Gemini and Claude",
+    "source": "PR #2678"
+   },
+   {
     "who": "bourdeau",
     "role": "pointer",
     "note": "Catalogue entry no. 566 (Archivportal-D sweep) and the reading rule.",
@@ -288,11 +295,11 @@
   ],
   "gaps": [
    {
-    "item": "nomenclator capitals and symbols ([A], [B], [Q], [M], [O], [⊙], [∇], [V], [W] ...); list of capitals in C 667 images 20-54 not seen",
-    "blocker": "no-key-material"
+    "item": "nomenclator signs: 41 of 42 now have a value from C 667 images 42-55 (followup_2026-12); 44v L15 and 53r L03 were not confirmed in a blind check, one sign is blotted; the readings of the four pieces do not use the values yet",
+    "blocker": "open-codes"
    },
    {
-    "item": "ciphered dates (\"Datum [D] den [W]/[W] [S]. [y x° w]\"): number signs unresolved",
+    "item": "ciphered date of letter 5: no year on the sheet, a pale note beside it is unread, and 23 rests on one small mark",
     "blocker": "open-codes"
    },
    {
