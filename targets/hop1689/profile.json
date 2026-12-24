@@ -1,0 +1,215 @@
+{
+ "schema_version": 1,
+ "target": "hop1689",
+ "title": "The States General to Jacob Hop at Vienna, 11 April 1689 (Nationaal Archief 1.01.02 inv. 4033): key from the clear text in the same volume, proposed, not validated",
+ "documents": [
+  {
+   "id": "1689-04-11",
+   "read": "not read",
+   "shelfmark": "Nationaal Archief, The Hague, 1.01.02 (Staten-Generaal), inv. 4033, scans 0179-0184 (register extract in cipher); clear minute and articles on scans 0166-0173",
+   "date": "11 April 1689",
+   "year": 1689,
+   "country": "Netherlands",
+   "route": "States General, The Hague -> Jacob Hop, envoy extraordinary, Vienna",
+   "places": {
+    "from": "The Hague",
+    "to": "Vienna"
+   },
+   "language": "Dutch",
+   "pages": 8,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Minute of the resolution (scans 0167 right to 0169 left) and the articles (scans 0169 right to 0173 left), in clear, in the same volume.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 1882,
+    "distinct": 414,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief images, 5000 pixels; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents copied the numbers blind to each other and to the clear; four disagreements settled at the image. Two other agents copied the clear text without seeing the cipher; their disagreements were not reviewed at the image. No person has checked them."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "nomenclator",
+   "homophonic"
+  ],
+  "summary": "Numbers 1-99 for letters, several per letter; numbers 100-999 for words and syllables; groups with a prefix a, b, c, d or f for words and names.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "dots"
+  },
+  "distinct_symbols": 414,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": false
+  },
+  "word_division": "kept",
+  "notes": "On scan 0179 the letters q, l and h stand among the numbers as letter signs.",
+  "key_order": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Clear minute and articles, NL-HaNA 1.01.02 inv. 4033 scans 0166-0173. The treaty signed on 12 May 1689 is printed in Latin in Dumont, Corps universel diplomatique, VII/2, no. CXII, pp. 229-230; compared in NOTES.md. No key found.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Brice Dudout directed the work. Claude Opus agents copied the pages, aligned cipher and clear, made the key and ran the test. No person has checked the numbers, the clear text or the key.",
+  "tools": [
+   "Nationaal Archief images",
+   "verification/scripts/align.py",
+   "verification/scripts/measure.py"
+  ],
+  "models": [
+   "claude-opus-5-5",
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "1,882 groups copied twice, blind; clear text copied twice, without the cipher.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Key of 380 groups from the body and annexes A-C aligned with the clear text by hard EM; annex D held out.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "what": "Frozen key on annex D (171 groups): 116 of 154 groups equal to the clear (0.753), best of 1,000 shuffled keys 0.292. Criterion 0.85 not met. The clear file began two words early; corrected after the measure: 0.773.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "literature search",
+   "what": "This repository, its pull requests and issues, na_hits.jsonl, DECODE: nothing on inv. 4033. Cryptiana, HCPortal and printed resolutions not searched.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Second key (verification/v2/key_v2.tsv, 414 groups) from the whole clear text, annex D included, corrected by hand. UNTESTED: nothing in this document is left to test it.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "literature search",
+   "what": "Machine transcriptions of 1.01.02 searched for another document in this cipher, for a new test: none found. The printed treaty (Dumont VII/2 no. CXII) compared with the articles.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "key_file": "key.tsv",
+  "key_evidence": "Proposed, not validated: the held-out test on annex D failed (0.753 against best shuffled key 0.292; criterion 0.85). key.tsv is the tested key. The second key in verification/v2 is untested.",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key taken from the clear minute and articles in the same volume, aligned with the cipher.",
+  "first_break": false,
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-24",
+    "note": "NL-HaNA 1.01.02 inv. 4033, found in our own search of the Nationaal Archief. Not 'with solution': the text was known in clear."
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1689",
+    "note": "Clear minute and articles in the same volume.",
+    "published": false
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1689",
+    "note": "The same clear text, from which the key was taken.",
+    "published": false
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-24",
+    "note": "Brice Dudout, with Claude Opus agents: transcriptions, key proposed from the clear text, failed held-out test."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "35 groups with no value",
+    "blocker": "no-key-material",
+    "detail": "Counted in key.tsv, the tested key. The second, untested key gives them a value from the clear text."
+   },
+   {
+    "item": "Groups shifted in training",
+    "blocker": "workable",
+    "detail": "Some values of key.tsv are shifted by one word (for example b169 d130 b21 for heeren Staten Generael). Corrected only in the second, untested key."
+   },
+   {
+    "item": "No test of the second key",
+    "blocker": "no-key-material",
+    "detail": "Needs another document in the same cipher with a clear text; none found in the machine transcriptions of 1.01.02."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1689-04-11",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "contemporary": "clear_text.txt",
+    "language": "nl",
+    "state": "decoded, not read",
+    "cipher_words": 1882,
+    "note": "The clear text was known at the time. decryption.txt is the unedited output of a key whose held-out test failed.",
+    "summary": "Hop is to offer the Emperor an offensive and defensive alliance against France, and a perpetual defensive one after the war, to press for peace with the Turks, and to keep the election of the King of the Romans and the Spanish succession in separate secret articles; annexes A-D are the articles."
+   }
+  ],
+  "notes": "No solution and no reading is claimed. Test failed."
+ }
+}

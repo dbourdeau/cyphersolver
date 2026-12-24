@@ -11,6 +11,8 @@ targets/holbeck1551/second-test-frozen/lecteurs/*.txt whitespace=-trailing-space
 
 # kasuga1904: rule, key, words and score of the 23 December 2026 test stay byte for byte; words.tsv has rows ending in tabs
 targets/kasuga1904/test-frozen/** -text -whitespace
+targets/hop1689/verification/test-frozen/** -text -whitespace
+targets/hop1689/verification/v2/** -text -whitespace
 targets/kasuga1904/test-1899/** -text -whitespace
 targets/kasuga1904/test-2/** -text -whitespace
 targets/kasuga1904/test-3/** -text -whitespace
@@ -560,6 +562,8 @@ targets/hesse1620/verification/blind_letter/* -text
 targets/hesse1620/verification/key_readings/* -text
 targets/hill1893/verification/* -text
 targets/hofkriegsrat1629/* -text
+targets/hop1689/verification/v2/* -text
+targets/hop1689/verification/v2/scripts/* -text
 targets/hopken1739/* -text
 targets/hopken1739_2241/addendum_0381/verification/* -text
 targets/hopken1739_2241/verification/* -text
