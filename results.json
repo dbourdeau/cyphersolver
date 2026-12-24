@@ -14,6 +14,14 @@
    ],
    "rows": [
     {
+     "target": "**Unknown writer, western Arabic book of prayers and magic**, ingredients, sura names, places and numbers in a sign alphabet, Bibliothèque nationale de France, Arabe 1224, ff. 142r–241v (not a catalogue entry; not on DECODE)",
+     "date": "undated; copy 17th century (Vajda)",
+     "landed": "24 Dec 2026",
+     "extent": "partial (109 of 145 cipher words, 75.2%)",
+     "result": "**Key recovered from ciphertext-only**: runs after the clear word “sura” taken as names of suras, which fall in the order of the Quran; an incense list gave most of the rest. A curse, incense, animals to slaughter, treasure places, spirits, days and repetitions. 21 of the 109 words are single letters used as numbers. Values from the sura and incense pages beat all 2,000 shuffled keys on the other 139 runs, not a blind test; the general test is underdetermined. Open: 25 words with corrected spelling, 11 not understood. AI reading, not checked by a person who reads Arabic.",
+     "where": "[`targets/arabe1224/`](targets/arabe1224/) · [write-up](https://cyphersolver.com/arabe1224.html)"
+    },
+    {
      "target": "**Antonie Dederová (Počátky, Bohemia) → Anton Dedera (Brixen, Tyrol)**, intercepted letter in two parts, reproduced in T. Koutský’s thesis (University of South Bohemia, 2016), p. 105 (catalogue 7128; contributed by William L. L. Williams V, PR #2574)",
      "date": "1914–1918",
      "landed": "23 Dec 2026",
@@ -2796,6 +2804,14 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "Gordon's two-digit numeral note to the Mudir of Dongola, Khartoum → Dongola, Durham Sudan Archive, Wingate Papers SAD.250/1/550 (catalogue 2939, B; key and reading by fauxnatty, PR #2915)",
+     "date": "1884",
+     "landed": "20 Dec 2026",
+     "extent": "partial (18 of 24 cipher words, 75%)",
+     "result": "A letter-for-letter substitution in Arabic (120 groups). fauxnatty found a French translation of the dispatch in *Le Bosphore Égyptien* of 20 Nov 1884 and recovered 20 key values with it. Khartoum is well; the Mudir is to consider himself at the rank of Liwa and to keep sending news. Six values stand once and are inferred. The Durham table SAD.250/1/81 is not its key.",
+     "where": "[`targets/gordonmudir1884/`](targets/gordonmudir1884/) · [write-up](https://cyphersolver.com/gordonmudir1884.html)"
+    },
     {
      "target": "**R. E. Enríquez (Tapachula) → General Plutarco Elías Calles**, cipher telegram, FAPECFT, Archivo Fernando Torreblanca, Fondo Plutarco Elías Calles, inv. 567 (5), fol. 555; UNM item 8189, PDF p. 75 (catalogue 11830, removed; contributed by Andrew Aymeloglu, PR #3400; no DECODE record found)",
      "date": "30 December 1932",
@@ -8281,6 +8297,14 @@
    ],
    "rows": [
     {
+     "target": "Alonso Sánchez (Venice) → Charles V, and Lope Hurtado de Mendoza, 1522, RAH Salazar 9/23–9/26 (DECODE R9593–R9657, 29 records \"non-decrypted\"; catalogue Tomokiyo list, class B)",
+     "date": "1522",
+     "landed": "20 Sept 2026",
+     "extent": "partial",
+     "result": "**Reading audit, 22–23 Oct 2026** (George Lasry: a reading must build coherent sentences): read in part, read from existing decipherment (was read with known key). R9635, R9613 and R9641 read on 23 Oct from contemporary decipherments found on their own DECODE images (ff. 22r, 206r–207v, 187r–188r; R9642 is R9641's duplicate cipher); R9653 and R9593 are decoded, not read. **20 Dec 2026**: R9621 read from the decipherment under its cipher; R9637 decoded, not read; 27 code values entered from R9614 aligned with R9613's decipherment and an alphabetical-slot check (not covered by the held-out test), filling 46 holes in R9607, R9610, R9640 and R9647; R9614 counted once with R9613; R9655 (13 Nov) transcribed sign by sign and read in part (91 of 146 cipher words sure), the copy of R9651's cipher postscript, whose clear phrase gives `tac` = *escrive*; later the same day the six records with images at hand were transcribed sign by sign by AI agents and read: **R9636** (30 Sept–3 Oct) 63.2% sure, **R9639** (15 Oct) 60.6% and **R9651** (8 Nov) 62.3% read in part; **R9638** (11 Oct, cipher letter) 61.1%, **R9643** (23 Oct, the duplicate of R9640) 59.3% and **R9633** (undated) 58.8% decoded, not read; R9637 is a copy of R9636's postscript. Measured over the cipher words of the counted letters, 14,864 of 22,164 read (0.671, strict), with twelve letters added by Brice Dudout on 24 Dec 2026 (60.9 to 68.4% each; R9616 and R9628 decoded, not read); 18 Sánchez records not worked. Solved earlier by **Reconstructed and published by Satoshi Tomokiyo, [*Correspondence in Cipher of Imperial Ambassadors Alonso Sanchez and Juan Manuel (1522)*](https://cryptiana.web.fc2.com/code/AlonsoSanchez.htm), 6 Sept 2025** — alphabet, ~177 code groups and the opening lines of R9593–R9632, from the contemporary decipherment on R9605. Added here: the catalogue entry corrected (the run spans 9/23–9/26 not 9/24; every record is dated **1522**, so the July 1523 treaty is not in it; ten records are **Lope Hurtado de Mendoza**; DECODE's \"Inline Cleartext\" flag marks clear paragraphs, and a contemporary decipherment is imaged only for R9605, R9613, R9621, R9635 and R9641). The nomenclator is alphabetically ordered (C1×V×C3, sorted by C1,C3,V), which fills the numeral run: `cab` = xv, `cef` = xxvi and `cif` = xxvii predicted and then **confirmed in text**, resolving Tomokiyo's uncertain \"[xxviii?]\" as `cof`. Two letters outside his coverage worked first, in September: **R9653** (20 Nov 1522), decoded, not read — the siege of Rhodes in clear, the foot cipher \"cartas de Francia de xxvi y xxvii del passado\"; and **R9635** (16 Sept 1522), read since 23 Oct from its full contemporary decipherment on f. 22r — a whole page of cipher with interlinear glosses, \"los de esta republica\", \"del señor infante\", \"ducados allende de los otros xviii mil\", \"mas de xv mil ducados\", glossed *fuessen restituydas sus tierras*. Lope Hurtado's groups take finals (`tep`, `tap`, -z) absent from Sánchez's key — a third cipher, its key rebuilt in part in `targets/lopehurtado/`. Open: 18 Sánchez records not worked, R9653's second paragraph, the code groups absent from the key, and the look-alike signs of the AI transcriptions, which wait for a person's check. **12 Nov 2026 (Brice Dudout):** the key, unchanged, passed one pre-registered test on a held-out passage of R9632 (z = 5.68 against 400 controls); **R9607** (14 May 1522, uncalendared, no decipherment imaged) read in part, 1,121 of 1,555 words sure (72.1%; 79.9% in his count with look-alike signs resolved by sense, after a frozen re-check); a second batch the same day, key unchanged: **R9610** (2 June) 60.8% sure, **R9614** (18 June, a second copy of R9613; 85.9% of its sure words equal that letter's contemporary decipherment) 62.4%, **R9640** (22 Oct) 58.4% (19 words moved to probable by a second reading by Fable, Anthropic API, 3 Dec 2026), **R9647** (7 Nov) 60.9%, all read in part (his sure + probable count 73-84%); a second pre-registered measure, of four proposed code values on R9647 f. 257r, **failed**, so none was added; the other lot 1 and lot 2 records are triaged, not read.",
+     "where": "[`targets/sanchez1522/`](targets/sanchez1522/) · [write-up](https://cyphersolver.com/sanchez1522.html)"
+    },
+    {
      "target": "**Landgrave Carl of Hesse-Kassel → Queen Ulrika Eleonora of Sweden, and Lord Stanhope → Baron von Boyneburg**, five cipher dispatches, Riksarkivet Stockholm, SE/RA/710003/02/007/d/2/K 238 (contributed by Viktor Kvant, PR #3139; not a catalogue entry)",
      "date": "June 1719",
      "landed": "23 Dec 2026",
@@ -8303,14 +8327,6 @@
      "extent": "partial (98 of 104 cipher words, 94.2%; every hole blocked from outside)",
      "result": "**Read from existing decipherment**: a simple substitution of letters by about 30 numeral-like and geometric signs, Polish and French, run on; the key was rebuilt here from the decipherment written above every line at the time, frozen on C01–C07 and time-stamped (RFC 3161), and reproduced C08–C13 (S 0.881 against at most 0.276 for permuted keys); an image re-check (19 Dec 2026) split off signs for g, a and ż and settled eight signs (not covered by the test); statistical test pass. *Il est trop honnet ome pour ne pas wous le dire*: a journey abroad, a place near the border (Wro:, Gdańsk, Królewiec), Zamoyski's advice, no word of Repnin, Saldern's arrival awaited. Open: four words with a sign seen once, one under a blot, the unglossed last mark; the year.",
      "where": "[`targets/sanguszko1771/`](targets/sanguszko1771/) · [write-up](https://cyphersolver.com/sanguszko1771.html)"
-    },
-    {
-     "target": "Alonso Sánchez (Venice) → Charles V, and Lope Hurtado de Mendoza, 1522, RAH Salazar 9/23–9/26 (DECODE R9593–R9657, 29 records \"non-decrypted\"; catalogue Tomokiyo list, class B)",
-     "date": "1522",
-     "landed": "20 Sept 2026",
-     "extent": "partial",
-     "result": "**Reading audit, 22–23 Oct 2026** (George Lasry: a reading must build coherent sentences): read in part, read from existing decipherment (was read with known key). R9635, R9613 and R9641 read on 23 Oct from contemporary decipherments found on their own DECODE images (ff. 22r, 206r–207v, 187r–188r; R9642 is R9641's duplicate cipher); R9653 and R9593 are decoded, not read. **20 Dec 2026**: R9621 read from the decipherment under its cipher; R9637 decoded, not read; 27 code values entered from R9614 aligned with R9613's decipherment and an alphabetical-slot check (not covered by the held-out test), filling 46 holes in R9607, R9610, R9640 and R9647; R9614 counted once with R9613; R9655 (13 Nov) transcribed sign by sign and read in part (91 of 146 cipher words sure), the copy of R9651's cipher postscript, whose clear phrase gives `tac` = *escrive*; later the same day the six records with images at hand were transcribed sign by sign by AI agents and read: **R9636** (30 Sept–3 Oct) 63.2% sure, **R9639** (15 Oct) 60.6% and **R9651** (8 Nov) 62.3% read in part; **R9638** (11 Oct, cipher letter) 61.1%, **R9643** (23 Oct, the duplicate of R9640) 59.3% and **R9633** (undated) 58.8% decoded, not read; R9637 is a copy of R9636's postscript. Measured over the cipher words of the counted letters, 8,087 of 11,643 read (0.695, strict); 33 Sánchez records not worked, none with images at hand. Solved earlier by **Reconstructed and published by Satoshi Tomokiyo, [*Correspondence in Cipher of Imperial Ambassadors Alonso Sanchez and Juan Manuel (1522)*](https://cryptiana.web.fc2.com/code/AlonsoSanchez.htm), 6 Sept 2025** — alphabet, ~177 code groups and the opening lines of R9593–R9632, from the contemporary decipherment on R9605. Added here: the catalogue entry corrected (the run spans 9/23–9/26 not 9/24; every record is dated **1522**, so the July 1523 treaty is not in it; ten records are **Lope Hurtado de Mendoza**; DECODE's \"Inline Cleartext\" flag marks clear paragraphs, and a contemporary decipherment is imaged only for R9605, R9613, R9621, R9635 and R9641). The nomenclator is alphabetically ordered (C1×V×C3, sorted by C1,C3,V), which fills the numeral run: `cab` = xv, `cef` = xxvi and `cif` = xxvii predicted and then **confirmed in text**, resolving Tomokiyo's uncertain \"[xxviii?]\" as `cof`. Two letters outside his coverage worked first, in September: **R9653** (20 Nov 1522), decoded, not read — the siege of Rhodes in clear, the foot cipher \"cartas de Francia de xxvi y xxvii del passado\"; and **R9635** (16 Sept 1522), read since 23 Oct from its full contemporary decipherment on f. 22r — a whole page of cipher with interlinear glosses, \"los de esta republica\", \"del señor infante\", \"ducados allende de los otros xviii mil\", \"mas de xv mil ducados\", glossed *fuessen restituydas sus tierras*. Lope Hurtado's groups take finals (`tep`, `tap`, -z) absent from Sánchez's key — a third cipher, its key rebuilt in part in `targets/lopehurtado/`. Open: 33 Sánchez records not worked, R9653's second paragraph, the code groups absent from the key, and the look-alike signs of the AI transcriptions, which wait for a person's check. **12 Nov 2026 (Brice Dudout):** the key, unchanged, passed one pre-registered test on a held-out passage of R9632 (z = 5.68 against 400 controls); **R9607** (14 May 1522, uncalendared, no decipherment imaged) read in part, 1,121 of 1,555 words sure (72.1%; 79.9% in his count with look-alike signs resolved by sense, after a frozen re-check); a second batch the same day, key unchanged: **R9610** (2 June) 60.8% sure, **R9614** (18 June, a second copy of R9613; 85.9% of its sure words equal that letter's contemporary decipherment) 62.4%, **R9640** (22 Oct) 58.4% (19 words moved to probable by a second reading by Fable, Anthropic API, 3 Dec 2026), **R9647** (7 Nov) 60.9%, all read in part (his sure + probable count 73-84%); a second pre-registered measure, of four proposed code values on R9647 f. 257r, **failed**, so none was added; the other lot 1 and lot 2 records are triaged, not read.",
-     "where": "[`targets/sanchez1522/`](targets/sanchez1522/) · [write-up](https://cyphersolver.com/sanchez1522.html)"
     },
     {
      "target": "*Alchymey teuczsch*, Heidelberg Cod. Pal. germ. 597, **key B**, stroke and figure signs (f. 6v invocation; f. 91v in abc order; the box on f. 7r) (DECODE R2876)",
@@ -11726,14 +11742,6 @@
      "extent": "meaning open",
      "result": "The seven signs above the pencilled shelfmark on image 1 agree with Gideon Bohak’s published letters **ת ר ה ו נ ת ר**. The line immediately above appears to open Genesis 11:9, the naming of Babel. On image 2 the petitioner asks the angels for help. The word division and meaning of the seven signs remain unknown.",
      "where": "[Annotated readings and photographs](research/sweep_2026-11_hebrew/misc22218/READING.md)"
-    },
-    {
-     "target": "Gordon's two-digit numeral note to the Mudir of Dongola, Khartoum → Dongola, Durham Sudan Archive, Wingate Papers SAD.250/1/550 (catalogue 2939, B)",
-     "date": "1884",
-     "landed": "14 Nov 2026",
-     "extent": "&mdash;",
-     "result": "**Not solved.** 119 groups transcribed (26 distinct values; a 7 × 6 digit grid; clear Arabic words between groups). Both Arabic columns of the Durham table SAD.250/1/81, as read, do not read it; a letter-substitution attack with controls and crib dragging find nothing. Left: Kitchener's Arabic-script telegrams at Kew and Durham SAD.101/15 (not digitised), an Arabic reader.",
-     "where": "[`targets/gordonmudir1884/`](targets/gordonmudir1884/) · [write-up](https://cyphersolver.com/gordonmudir1884.html)"
     },
     {
      "target": "Cambridge University Library, T-S AS 187.240 (PGPID 42435)",

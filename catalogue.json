@@ -7032,7 +7032,7 @@
    "shelfmark": "AGAD Warszawa, Zbiór Popielów (zesp. 12), sygn. 13",
    "folio_note": "161 pieces (1786: 11, 1787: 20, 1788: 39, 1789: 91), k. 387",
    "cls": "B",
-   "status": "AGAD inventory: \"Korespondencja polityczna tajna (pismo cyfrowe) przesyłana z Berlina ... Listy zapisane szyfrem\"; no decipherment noted. Keys in the same fonds: ZbPop 445/452 \"Chiffre François ancien avec Mr. Kwilecki ... allant a Berlin\" 1772, 453-454. No scan album found on agadd2. Not on DECODE; not in repo. Update 2026-11-30 (issue #1098, Andrew Aymeloglu with Claude agents): Online since AGAD scanned it in May-June 2025 (after the entry was vetted): ZbPop 13, 428 scans on szukajwarchiwach.gov.pl, free to view with no login. Cipher on the sampled scans (scan 200 (some groups circled in a later hand)), no decipherment seen on the pages checked. Images link directly (photos.szukajwarchiwach.gov.pl/<hash>_max, about 2800-3500 px); the record pages block scripts; rights field 'Brak danych', so keep any copies git-ignored. Oct-Dec 1789 (ZbPop 13, scans 377-425): sixteen despatches in the later Berlin code, decrypted with McBratney's key v8, decoded, not read (PR #3364, targets/zablocki1789). No 65 of 26 Dec 1789 has a Warsaw clear copy (ZbPop 372, scans 310-311). The earlier despatches are in other codes and stay open.",
+   "status": "AGAD inventory: \"Korespondencja polityczna tajna (pismo cyfrowe) przesyłana z Berlina ... Listy zapisane szyfrem\"; no decipherment noted. Keys in the same fonds: ZbPop 445/452 \"Chiffre François ancien avec Mr. Kwilecki ... allant a Berlin\" 1772, 453-454. No scan album found on agadd2. Not on DECODE; not in repo. Update 2026-11-30 (issue #1098, Andrew Aymeloglu with Claude agents): Online since AGAD scanned it in May-June 2025 (after the entry was vetted): ZbPop 13, 428 scans on szukajwarchiwach.gov.pl, free to view with no login. Cipher on the sampled scans (scan 200 (some groups circled in a later hand)), no decipherment seen on the pages checked. Images link directly (photos.szukajwarchiwach.gov.pl/<hash>_max, about 2800-3500 px); the record pages block scripts; rights field 'Brak danych', so keep any copies git-ignored. Oct-Dec 1789 (ZbPop 13, scans 377-425): sixteen despatches in the later Berlin code, decrypted with McBratney's key v8, decoded, not read (PR #3364, targets/zablocki1789). No 65 of 26 Dec 1789 has a Warsaw clear copy (ZbPop 372, scans 310-311). The earlier despatches are in other codes and stay open. Update 24 Dec 2026 (Brice Dudout, PR #3495): Warsaw clear copies exist for Nos 48 and 50-64 (ZbPop 423, scans 246-340, with copies of Nos 16, 17, 38, 39, 43, 46 and 47) and for No 65 (ZbPop 372).",
    "why": "Polish reports from Frederick II's and Frederick William II's court, through the Prussian alliance of 1790 and the Second Partition.",
    "importance": 4,
    "solvability": 2,
@@ -20605,7 +20605,7 @@
    "shelfmark": "AGS, EST,LEG,1402-1420: EST,LEG,1402,259; EST,LEG,1410,134; EST,LEG,1410,138; EST,LEG,1414,101; EST,LEG,1415,43; EST,LEG,1415,44; EST,LEG,1415,58; EST,LEG,1415,59; EST,LEG,1415,61; EST,LEG,1415,62; EST,LEG,1415,65; EST,LEG,1415,77; EST,LEG,1415,83; EST,LEG,1415,87; EST,LEG,1415,113; EST,LEG,1416,183; EST,LEG,1416,190; EST,LEG,1416,191; EST,LEG,1416,218; EST,LEG,1416,219; EST,LEG,1416,220; EST,LEG,1416,221; EST,LEG,1416,225; EST,LEG,1418,46; EST,LEG,1418,77; EST,LEG,1418,79; EST,LEG,1418,80; EST,LEG,1418,83; EST,LEG,1418,145; EST,LEG,1420,213",
    "folio_note": "30 items; images online",
    "cls": "C",
-   "status": "PARES hits (27 Oct 2026, \"carta cifrada\"/\"cifrada\"/\"en cifra\"; EST,LEG,1410,134 also \"no descifrada\"). PARES full-text search matches words, not the phrase, so a term hit is a pointer; the hit-list title says the letter is in cipher, not whether a decipherment is filed with it. Not in the repo (known.py: no hits for the legajos or Sfondrato; Olivares's 1592-93 cipher is cited in targets/sessa1593).",
+   "status": "PARES hits (27 Oct 2026, \"carta cifrada\"/\"cifrada\"/\"en cifra\"; EST,LEG,1410,134 also \"no descifrada\"). PARES full-text search matches words, not the phrase, so a term hit is a pointer; the hit-list title says the letter is in cipher, not whether a decipherment is filed with it. Not in the repo (known.py: no hits for the legajos or Sfondrato; Olivares's 1592-93 cipher is cited in targets/sessa1593). Update 24 Dec 2026 (Brice Dudout, PR #3477, targets/sfondrato1582): four of the 30 items, EST,LEG,1416,218 to 221, are worked with known keys and are at 59 to 76% of their words, in progress; the other 26 stay open.",
    "why": "Admiral Doria's galley and Mediterranean reports and Sfondrato's Milanese letters in cipher; a different set of cipher users from the ambassadors.",
    "importance": 3,
    "solvability": 3,
@@ -22056,7 +22056,8 @@
    "ark": "",
    "scored": "sweep",
    "access": "archive",
-   "repository": "marshall"
+   "repository": "marshall",
+   "known": "Livingston to Jay, 16 April 1782, is printed from Jay's own deciphered copy: Correspondence and Public Papers of John Jay II, pp. 187-190."
   },
   {
    "id": 785,
@@ -27738,7 +27739,8 @@
     "duplicates": "known.py 'John Lee', 'Westmoreland', 'Prestall': only these leads (and a Lee-to-Burghley 'whole letter in cipher' lead outside this batch); lee1526 is Edward Lee, unrelated. Other items of the same series are separate letters.",
     "verdict": "open"
    },
-   "repository": "tna"
+   "repository": "tna",
+   "known": "An extract is printed, marked as partly in cipher: Kervyn de Lettenhove, Relations politiques VI, pp. 362-363 (Antwerp, 2 April 1572)."
   },
   {
    "id": 953,
@@ -37532,7 +37534,8 @@
     "duplicates": "known.py run on the shelfmark and correspondents (29 Oct 2026): hits only research/leads.json, research/calames_biblissima/candidates.json and research/archive_sweep_2026-10/access_uncertain.md; no target, DECODE record, ledger or queue entry. Other Godefroy leads in the batch (1185-1194) are different letters.",
     "verdict": "open"
    },
-   "repository": "institut"
+   "repository": "institut",
+   "outcome": "read elsewhere: Griselle, Documents d'histoire III (1912), pp. 238-241"
   },
   {
    "id": 1192,
@@ -47995,7 +47998,8 @@
     "duplicates": "known.py run on the correspondents, shelfmark and place names: no catalogue, target, DECODE-harvest or Cryptoole hit other than the lead itself.",
     "verdict": "open"
    },
-   "repository": "bnf"
+   "repository": "bnf",
+   "known": "One of the two letters is printed in English, with its ciphered passage marked: Arthur Lee to Beaumarchais, London, 14 June 1776, Wharton, Revolutionary Diplomatic Correspondence II, p. 97."
   },
   {
    "id": 1580,
@@ -83442,7 +83446,8 @@
     "duplicates": "known.py 'Beverning', 'SP 46/97', 'Nieupoort' (15 Nov 2026): the thurloe family is a different letter and recipient.",
     "verdict": "open"
    },
-   "repository": "tna"
+   "repository": "tna",
+   "known": "Printed in English, with the cipher numbers left unread: Thurloe State Papers I, p. 418 (Westminster, 22 August 1653 New Style)."
   },
   {
    "id": 2808,
@@ -117412,7 +117417,8 @@
     ]
    },
    "repository": "asf",
-   "scored": "vetted"
+   "scored": "vetted",
+   "known": "The memorandum is printed, with places left unread in cipher: Desjardins, Négociations diplomatiques V, pp. 173-176."
   },
   {
    "id": 3834,
@@ -191963,7 +191969,8 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "outcome": "read elsewhere: Documentos históricos de la Revolución Mexicana XI, p. 104"
   },
   {
    "id": 5174,
@@ -192032,7 +192039,8 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "outcome": "read elsewhere: Documentos históricos de la Revolución Mexicana XI, p. 99"
   },
   {
    "id": 5175,
@@ -205590,7 +205598,7 @@
    "shelfmark": "AHNOB SANTA CRUZ,C.51,D.156, PARES 12878189",
    "folio_note": "PARES gallery images 3–7, stamped original SANTA CRUZ,C.51,D.156. Four cipher pages with sporadic clear wording. The final page names the marqués de Villafranca and establishes the Madrid date. D.157 is a separate signed letter of the same date with a distinct opening sequence.",
    "cls": "B",
-   "status": "PARES calls D.156 and D.157 undeciphered. No matching complete reading was located in the checked sources.",
+   "status": "Read in part (24 Dec 2026, Brice Dudout, targets/santacruz1635): 558 of 600 cipher words (93.0%). PARES calls D.156 and D.157 undeciphered.",
    "why": "The original preserves secret correspondence in the Marquis of Santa Cruz’s archive during Philip IV’s reign.",
    "importance": 3,
    "solvability": 3,
@@ -205900,7 +205908,7 @@
    "shelfmark": "AHNOB SANTA CRUZ,C.51,D.164, PARES 12878189",
    "folio_note": "PARES gallery images 24–30, stamped original SANTA CRUZ,C.51,D.164. Mixed clear and cipher text has scattered glosses such as del estado de Milan over the sample sequence. The ensuing cipher-heavy pages contain long unglossed runs. The physical closing date reads 14 August. The parent description gives conflicting July and August dates.",
    "cls": "B",
-   "status": "PARES calls this dispatch undeciphered. It is a residual target because the original preserves scattered interlinear readings. No matching complete reading was located in the checked sources.",
+   "status": "Read (24 Dec 2026, Brice Dudout, targets/santacruz1635): 474 of 495 cipher words (95.8%). PARES calls this dispatch undeciphered. It is a residual target because the original preserves scattered interlinear readings.",
    "why": "The original preserves secret correspondence in the Marquis of Santa Cruz’s archive during Philip IV’s reign.",
    "importance": 3,
    "solvability": 3,
@@ -205957,7 +205965,8 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "outcome": "read here: targets/santacruz1635 (474 of 495 cipher words)"
   },
   {
    "id": 5445,
@@ -310559,7 +310568,7 @@
    "seen": "transcription",
    "source": "WWI Cipher Repository",
    "access": "online",
-   "status": "Listed as undeciphered by the WWI Cipher Repository. The code is known in part: joaocpst-code (issue #3320, December 2026) matched it to the deciphered telegrams of 1914-1916 in the Arquivo Sidónio Pais; 464 of the 951 groups of catalogue 7440-7449 have a value. Work in progress.",
+   "status": "Listed as undeciphered by the WWI Cipher Repository. The code is known in part: joaocpst-code (issue #3320, December 2026) matched it to the deciphered telegrams of 1914-1916 in the Arquivo Sidónio Pais; 464 of the 951 groups of catalogue 7440-7449 have a value. Work in progress (targets/pais1915, PR #3473).",
    "why": "Communication · 108 codegroups · 5-figure",
    "repository": "paaa",
    "links": [
@@ -310593,7 +310602,7 @@
    "seen": "transcription",
    "source": "WWI Cipher Repository",
    "access": "online",
-   "status": "Listed as undeciphered by the WWI Cipher Repository. The code is known in part: joaocpst-code (issue #3320, December 2026) matched it to the deciphered telegrams of 1914-1916 in the Arquivo Sidónio Pais; 464 of the 951 groups of catalogue 7440-7449 have a value. Work in progress.",
+   "status": "Listed as undeciphered by the WWI Cipher Repository. The code is known in part: joaocpst-code (issue #3320, December 2026) matched it to the deciphered telegrams of 1914-1916 in the Arquivo Sidónio Pais; 464 of the 951 groups of catalogue 7440-7449 have a value. Work in progress (targets/pais1915, PR #3473).",
    "why": "Communication · 15 codegroups · 5-figure",
    "repository": "paaa",
    "links": [
@@ -310627,7 +310636,7 @@
    "seen": "transcription",
    "source": "WWI Cipher Repository",
    "access": "online",
-   "status": "Listed as undeciphered by the WWI Cipher Repository. Incomplete ciphertext. The code is known in part: joaocpst-code (issue #3320, December 2026) matched it to the deciphered telegrams of 1914-1916 in the Arquivo Sidónio Pais; 464 of the 951 groups of catalogue 7440-7449 have a value. Work in progress.",
+   "status": "Listed as undeciphered by the WWI Cipher Repository. Incomplete ciphertext. The code is known in part: joaocpst-code (issue #3320, December 2026) matched it to the deciphered telegrams of 1914-1916 in the Arquivo Sidónio Pais; 464 of the 951 groups of catalogue 7440-7449 have a value. Work in progress (targets/pais1915, PR #3473).",
    "why": "Telegram quoted in a letter · 24 codegroups · 5-figure",
    "repository": "paaa",
    "links": [
@@ -310661,7 +310670,7 @@
    "seen": "transcription",
    "source": "WWI Cipher Repository",
    "access": "online",
-   "status": "Listed as undeciphered by the WWI Cipher Repository. Incomplete ciphertext. The code is known in part: joaocpst-code (issue #3320, December 2026) matched it to the deciphered telegrams of 1914-1916 in the Arquivo Sidónio Pais; 464 of the 951 groups of catalogue 7440-7449 have a value. Work in progress.",
+   "status": "Listed as undeciphered by the WWI Cipher Repository. Incomplete ciphertext. The code is known in part: joaocpst-code (issue #3320, December 2026) matched it to the deciphered telegrams of 1914-1916 in the Arquivo Sidónio Pais; 464 of the 951 groups of catalogue 7440-7449 have a value. Work in progress (targets/pais1915, PR #3473).",
    "why": "Opening of a telegram quoted in a letter · 6 codegroups · 5-figure",
    "repository": "paaa",
    "links": [
@@ -310695,7 +310704,7 @@
    "seen": "transcription",
    "source": "WWI Cipher Repository",
    "access": "online",
-   "status": "Listed as undeciphered by the WWI Cipher Repository. The code is known in part: joaocpst-code (issue #3320, December 2026) matched it to the deciphered telegrams of 1914-1916 in the Arquivo Sidónio Pais; 464 of the 951 groups of catalogue 7440-7449 have a value. Work in progress.",
+   "status": "Listed as undeciphered by the WWI Cipher Repository. The code is known in part: joaocpst-code (issue #3320, December 2026) matched it to the deciphered telegrams of 1914-1916 in the Arquivo Sidónio Pais; 464 of the 951 groups of catalogue 7440-7449 have a value. Work in progress (targets/pais1915, PR #3473).",
    "why": "Telegram · 76 codegroups · 5-figure",
    "repository": "paaa",
    "links": [
@@ -310729,7 +310738,7 @@
    "seen": "transcription",
    "source": "WWI Cipher Repository",
    "access": "online",
-   "status": "Listed as undeciphered by the WWI Cipher Repository. The code is known in part: joaocpst-code (issue #3320, December 2026) matched it to the deciphered telegrams of 1914-1916 in the Arquivo Sidónio Pais; 464 of the 951 groups of catalogue 7440-7449 have a value. Work in progress.",
+   "status": "Listed as undeciphered by the WWI Cipher Repository. The code is known in part: joaocpst-code (issue #3320, December 2026) matched it to the deciphered telegrams of 1914-1916 in the Arquivo Sidónio Pais; 464 of the 951 groups of catalogue 7440-7449 have a value. Work in progress (targets/pais1915, PR #3473).",
    "why": "Telegram · 105 codegroups · 5-figure",
    "repository": "paaa",
    "links": [
@@ -310763,7 +310772,7 @@
    "seen": "transcription",
    "source": "WWI Cipher Repository",
    "access": "online",
-   "status": "Listed as undeciphered by the WWI Cipher Repository. The code is known in part: joaocpst-code (issue #3320, December 2026) matched it to the deciphered telegrams of 1914-1916 in the Arquivo Sidónio Pais; 464 of the 951 groups of catalogue 7440-7449 have a value. Work in progress.",
+   "status": "Listed as undeciphered by the WWI Cipher Repository. The code is known in part: joaocpst-code (issue #3320, December 2026) matched it to the deciphered telegrams of 1914-1916 in the Arquivo Sidónio Pais; 464 of the 951 groups of catalogue 7440-7449 have a value. Work in progress (targets/pais1915, PR #3473).",
    "why": "Letter and enclosed telegram · 225 codegroups · Ciphertext",
    "repository": "paaa",
    "links": [
@@ -310797,7 +310806,7 @@
    "seen": "transcription",
    "source": "WWI Cipher Repository",
    "access": "online",
-   "status": "Listed as undeciphered by the WWI Cipher Repository. The code is known in part: joaocpst-code (issue #3320, December 2026) matched it to the deciphered telegrams of 1914-1916 in the Arquivo Sidónio Pais; 464 of the 951 groups of catalogue 7440-7449 have a value. Work in progress.",
+   "status": "Listed as undeciphered by the WWI Cipher Repository. The code is known in part: joaocpst-code (issue #3320, December 2026) matched it to the deciphered telegrams of 1914-1916 in the Arquivo Sidónio Pais; 464 of the 951 groups of catalogue 7440-7449 have a value. Work in progress (targets/pais1915, PR #3473).",
    "why": "Telegram · 244 codegroups · 5-figure",
    "repository": "paaa",
    "links": [
@@ -310831,7 +310840,7 @@
    "seen": "transcription",
    "source": "WWI Cipher Repository",
    "access": "online",
-   "status": "Listed as undeciphered by the WWI Cipher Repository. The code is known in part: joaocpst-code (issue #3320, December 2026) matched it to the deciphered telegrams of 1914-1916 in the Arquivo Sidónio Pais; 464 of the 951 groups of catalogue 7440-7449 have a value. Work in progress.",
+   "status": "Listed as undeciphered by the WWI Cipher Repository. The code is known in part: joaocpst-code (issue #3320, December 2026) matched it to the deciphered telegrams of 1914-1916 in the Arquivo Sidónio Pais; 464 of the 951 groups of catalogue 7440-7449 have a value. Work in progress (targets/pais1915, PR #3473).",
    "why": "Letter partly in code · 109 codegroups · Ciphertext",
    "repository": "paaa",
    "links": [
@@ -310865,7 +310874,7 @@
    "seen": "transcription",
    "source": "WWI Cipher Repository",
    "access": "online",
-   "status": "Listed as undeciphered by the WWI Cipher Repository. The code is known in part: joaocpst-code (issue #3320, December 2026) matched it to the deciphered telegrams of 1914-1916 in the Arquivo Sidónio Pais; 464 of the 951 groups of catalogue 7440-7449 have a value. Work in progress.",
+   "status": "Listed as undeciphered by the WWI Cipher Repository. The code is known in part: joaocpst-code (issue #3320, December 2026) matched it to the deciphered telegrams of 1914-1916 in the Arquivo Sidónio Pais; 464 of the 951 groups of catalogue 7440-7449 have a value. Work in progress (targets/pais1915, PR #3473).",
    "why": "Telegram · 39 codegroups · 5-figure",
    "repository": "paaa",
    "links": [
@@ -409249,14 +409258,15 @@
     ]
    },
    "repository": "bl",
-   "scored": "vetted"
+   "scored": "vetted",
+   "outcome": "read elsewhere: Epistolario del III Duque de Alba II, no. 806, p. 103"
   },
   {
    "id": 8696,
    "counted": true,
-   "year": 1569,
-   "date": "23 December 1569",
-   "title": "Alba’s report on funding and the archduke’s reply, 23 December 1569",
+   "year": 1568,
+   "date": "23 December 1568",
+   "title": "Alba’s report on funding and the archduke’s reply, 23 December 1568",
    "correspondents": "Duke of Alba to Diego de Espinosa",
    "place": "Brussels",
    "language": "Spanish expected",
@@ -409337,7 +409347,8 @@
     ]
    },
    "repository": "bl",
-   "scored": "vetted"
+   "scored": "vetted",
+   "outcome": "read elsewhere: Epistolario del III Duque de Alba II, p. 131"
   },
   {
    "id": 8697,
@@ -530308,7 +530319,8 @@
     ]
    },
    "hunt_lane": "france_depts",
-   "repository": "an"
+   "repository": "an",
+   "outcome": "read elsewhere: Grimoard, Lettres et mémoires de Turenne I, pp. 139-143"
   },
   {
    "id": 11574,
@@ -543164,7 +543176,9 @@
     ]
    },
    "hunt_lane": "movements",
-   "repository": "iisg"
+   "repository": "iisg",
+   "known": "Two letters read (No. 1/1 of 4/III and \"Въ питеръ\" No. 1 of 25/IV 1911) by Jacob Houtrouw, issue #3481, targets/psrtransport1911: a book cipher (line and letter) on a page of A. Niemojewski, \"Письма ненормальнаго человѣка\" (Moscow, Польза), page 10 for the first letter and page 25 for the second.",
+   "open": "No. 3 of 8/IV, Nos. 8 and 9 of May 1911, No. 45 of 10/X and No. 3 of 9/XII 1910. Jacob Houtrouw is working on them (issue #3466)."
   },
   {
    "id": 11854,
@@ -544142,7 +544156,7 @@
    "status": "Code groups of four and five digits mixed with clear Greek. No decipherment on the three images or in the museum record.",
    "why": "A partly clear telegram on the postal administration of Western Macedonia during the Asia Minor war. The clear words give context for the code groups.",
    "score_note": "Seen at 700 px. About 40 groups in two forms, several repeated (1370, 5780, 90383, 1651, 67823). Shares the key name with Ε17-166.",
-   "verify": "Transcribe from the full image, pool with Ε17-166 and test against the 1925 key work and the 1937 dictionary.",
+   "verify": "Transcribe from the full image, pool with Ε17-166 and test against the 1925 key work and the 1937 dictionary. A clear draft exists for 11880 in the same key.",
    "source": "Repository of the Philatelic and Postal Museum, object 45306.",
    "links": [
     {
@@ -544192,7 +544206,7 @@
    "id": 11880,
    "title": "Minister P. Tsaldaris to the Governorate-General of Thrace at Adrianople: urgent telegram in the code \"Διοικητικόν 1922\"",
    "year": 1922,
-   "date": "undated, 1922 or shortly after (key name; neighbouring receipt of 20 January 1922)",
+   "date": "20 January 1922 (Julian)",
    "correspondents": "Minister P. Tsaldaris to Governorate-General of Thrace, TTT Directorate, Adrianople",
    "place": "Athens",
    "language": "Greek",
@@ -544204,11 +544218,11 @@
    "importance": 3,
    "solvability": 3,
    "difficulty": 3,
-   "status": "Draft of a code telegram with about 20 groups and no reading on it or in the record.",
-   "why": "An order that follows confidential document 3378 of the War Ministry, sent to the Greek administration in Adrianople.",
+   "status": "Code telegram of 20 groups, not read. The office's clear draft of the same telegram survives (Ε17-164): replace Nik. Kontos, head of the Soufli office.",
+   "why": "An order that follows confidential document 3378 of the War Ministry, sent to the Greek administration in Adrianople. The clear draft gives a crib for the key Διοικητικόν 1922, also used in 11879.",
    "score_note": "Seen at 700 px. Short text, but it shares group 6785 with Ε19-84, which names the same key.",
-   "verify": "Pool with Ε19-84; look for the War Ministry document 3378 and the reply from Adrianople.",
-   "source": "Repository of the Philatelic and Postal Museum, object 43994.",
+   "verify": "Align the 20 groups with the draft Ε17-164; pool with Ε19-84. Group 20 is 79368 or 72368.",
+   "source": "Repository of the Philatelic and Postal Museum, object 43994. Draft found by Vincent Johansson, issue #3479.",
    "links": [
     {
      "label": "Museum repository, object 43994",
@@ -544217,6 +544231,10 @@
     {
      "label": "Receipt Ε17-165, object 43993",
      "href": "https://repository.ft-museum.gr/index.php/Detail/objects/43993"
+    },
+    {
+     "label": "Clear draft Ε17-164, object 43992",
+     "href": "https://repository.ft-museum.gr/index.php/Detail/objects/43992"
     }
    ],
    "access": "image",
