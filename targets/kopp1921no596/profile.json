@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "target": "kopp1921no596",
+  "title": "Berlin Plenipotentiary Representative (via Viktor Kopp) to Georgy Chicherin, Berlin to Moscow, 4 July 1921: SWET Radiogram Nr 596 on returning from Giessen, notifying Gustav Hilger and Adolf vonfeldt/Wiedenfeld, reception by Friedrich Rosen, and Politburo terms of appointment (CAW-WBH I.301.8.660/2 pp. 41-42, catalogue 9003)",
+  "documents": [
+    {
+      "id": "caw-660-2-p41-42-cat9003",
+      "read": "read in part",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 2, PDF pp. 41-42",
+      "date": "1921-07-04",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin -> Moscow",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "No contemporary decipherment or Polish Cipher Bureau worksheet accompanies PDF pp. 41-42 in I_301_8_660_2.pdf."
+      },
+      "length": {
+        "tokens": 162,
+        "distinct": 162,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704063402id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_2.pdf#page=41",
+        "image_quality": "good",
+        "notes": "Transcribed directly from archival renders of Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 2, PDF pp. 41-42, preserving all 162 groups verbatim including opener 02864 and periodic 25-group counters."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "transposition",
+      "superencipherment"
+    ],
+    "summary": "Soviet NKID SWET 2-digit substitution table (frozen SHA-256 7d0a1868a085... from targets/swet1921/key.tsv) superenciphered by 21-column SWET Order 096 permutation [7, 9, 8, 11, 14, 19, 16, 13, 18, 0, 12, 15, 1, 5, 6, 10, 3, 20, 4, 17, 2] over 756 payload digits (378 pairs), framed with opener 02864, 25-group counters, 10 early indicator digits (digit 3 of body groups 1-10), 2 late indicator groups, and 4 terminal zero fill digit(s).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged (zero cells modified) together with 21-column SWET Order 096 permutation [7, 9, 8, 11, 14, 19, 16, 13, 18, 0, 12, 15, 1, 5, 6, 10, 3, 20, 4, 17, 2]."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "not found",
+      "where": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (David Oranchak, 21 December 2026, linked from issue #3005)",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 22 Dec 2026: transcribed 162 groups from I_301_8_660_2.pdf pp. 41-42, aligned 25-group counters and dual SWET decimal indicators, applied 21-column SWET Order 096 permutation [7, 9, 8, 11, 14, 19, 16, 13, 18, 0, 12, 15, 1, 5, 6, 10, 3, 20, 4, 17, 2] with unchanged targets/swet1921/key.tsv, and executed three 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-22",
+    "last_date": "2026-12-22"
+  },
+  "solution": [
+    {
+      "date": "2026-12-22",
+      "kind": "transcription",
+      "what": "Transcribed all 162 5-digit groups and clear radio dockets from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 2, PDF pp. 41-42.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "hypothesis",
+      "what": "Verified SWET 25-group counter intervals and dual decimal indicators identifying Order 096 (width 21) and 756 payload digits (378 pairs, terminal zero fill = 4).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "sibling key",
+      "what": "Deciphered 756 payload digits via 21-column SWET Order 096 permutation [7, 9, 8, 11, 14, 19, 16, 13, 18, 0, 12, 15, 1, 5, 6, 10, 3, 20, 4, 17, 2] and Craig Vander Galien's unchanged targets/swet1921/key.tsv table, recovering 48/81 exact words (59.26%) and 336/374 exact scored pairs (89.8%).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "control",
+      "what": "Three 5,000-trial random permutation controls: table permutation (z = 7.06, 0/5000 exceedances), 21-column transposition permutation (z = 11.69, 0/5000 exceedances), and 756-digit stream permutation (z = 11.51, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "not applicable",
+    "method": "read with known key",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 21-column SWET Order 096 permutation [7, 9, 8, 11, 14, 19, 16, 13, 18, 0, 12, 15, 1, 5, 6, 10, 3, 20, 4, 17, 2]; 48 of 81 cipher words are exact (59.26%, 336/374 scored pairs exact = 89.8%, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "sender or date identified"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-22",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (48/81 exact words = 59.3%, 336/374 exact pairs = 89.8%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 7.06 / 11.69 / 11.51, 0/5000 exceedances)."
+    },
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-14",
+        "note": "Frozen SWET substitution table (targets/swet1921/key.tsv, SHA-256 7d0a1868a085...) and SWET framing/indicator specification plus SWET Order 096 permutation"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 2, PDF pp. 41-42"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #9003"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-22",
+        "note": "Transcribed 162 groups from I_301_8_660_2.pdf pp. 41-42, aligned SWET counters and dual indicators, applied 21-column SWET Order 096 permutation [7, 9, 8, 11, 14, 19, 16, 13, 18, 0, 12, 15, 1, 5, 6, 10, 3, 20, 4, 17, 2] with frozen targets/swet1921/key.tsv, established the reading and historical context, and built replay and 5,000-trial controls (with AI assistance (Gemini))"
+      },
+      {
+        "who": "oranchak",
+        "role": "prior solution",
+        "date": "2026-12-21",
+        "note": "David Oranchak published readings, transcripts, and column orders on 21 December 2026 (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen, issue #3005); our independent transcription and solve did not use that page."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "33 bracketed word(s) affected by single-digit wireless reception slips, dropped groups, or mid-grid table transition in Polish intercept sheet",
+        "blocker": "illegible",
+        "detail": "Polish radio-intercept copy in I_301_8_660_2.pdf pp. 41-42 with no parallel NARA M316 or Moscow outgoing copy staged"
+      }
+    ],
+    "fraction_read": 0.6049,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 21-column Order 096: 48 of 81 cipher words exact (59.26%), 33 marked, 0 unread, 0 unmarked (336/374 scored pairs exact = 89.8%).",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "texts": [
+      {
+        "doc": "caw-660-2-p41-42-cat9003",
+        "label": "Berlin Plenipotentiary Representative (via Viktor Kopp) to Georgy Chicherin, Berlin to Moscow, 4 July 1921: SWET Radiogram Nr 596 on returning from Giessen, notifying Gustav Hilger and Adolf vonfeldt/Wiedenfeld, reception by Friedrich Rosen, and Politburo terms of appointment (CAW-WBH I.301.8.660/2 pp. 41-42, catalogue 9003)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian",
+        "state": "read in part",
+        "read_share": 0.604938,
+        "cipher_words": 81,
+        "holes": 32,
+        "summary": "Berlin-to-Moscow SWET Radiogram Nr 596 of 4 July 1921 (dated 3 July 1921; 21-column Order `096`, `756` payload digits): replying to Moscow Nr 300/3889 of 20 June, the newly arrived Soviet representative in Berlin (Stefan Brodowski / Nikolay Krestinsky's mission transition under the 6 May 1921 German-Soviet Provisional Agreement) reports assuming duties upon arriving from Hesse, asks NKID to formally notify Gustav Hilger of his appointment simultaneously with Moscow's agrément reply for German representative Kurt Wiedenfeld so he can secure reception by German Foreign Minister Friedrich Rosen, and requests clarification on the Politburo resolution characterizing his appointment as temporary."
+      }
+    ]
+  }
+}

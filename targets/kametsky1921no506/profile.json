@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "target": "kametsky1921no506",
+  "title": "Kametsky (via Yuri Lutovinov) to Tsentroevak Moscow, Berlin to Moscow, 11 June 1921: SWET Radiogram Nr 506 on barring American and other emigrants and curbing abuses at the Altdamm POW transit camp (CAW-WBH I.301.8.660/2 pp. 84-85, catalogue 9150)",
+  "documents": [
+    {
+      "id": "caw-660-2-p84-85-cat9150",
+      "read": "read in part",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 2, PDF pp. 84-85",
+      "date": "1921-06-11",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin -> Moscow",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "No contemporary decipherment or Polish Cipher Bureau worksheet accompanies PDF pp. 84-85 in I_301_8_660_2.pdf."
+      },
+      "length": {
+        "tokens": 84,
+        "distinct": 84,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704063402id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_2.pdf#page=84",
+        "image_quality": "good",
+        "notes": "Transcribed directly from archival renders of Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 2, PDF pp. 84-85, preserving all 84 groups verbatim including opener 26840 and periodic 25-group counters."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "transposition",
+      "superencipherment"
+    ],
+    "summary": "Soviet NKID SWET 2-digit substitution table (frozen SHA-256 7d0a1868a085... from targets/swet1921/key.tsv) superenciphered by 20-column SWET Order 073a permutation [0, 10, 4, 6, 14, 2, 12, 9, 8, 3, 13, 15, 1, 11, 16, 5, 17, 18, 19, 7] over 380 payload digits (190 pairs), framed with opener 26840, 25-group counters, 10 early indicator digits (digit 3 of body groups 1-10), 2 late indicator groups, and 0 terminal zero fill digit(s).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged (zero cells modified) together with 20-column SWET Order 073a permutation [0, 10, 4, 6, 14, 2, 12, 9, 8, 3, 13, 15, 1, 11, 16, 5, 17, 18, 19, 7]."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "not found",
+      "where": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (David Oranchak, 21 December 2026, linked from issue #3005)",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 22 Dec 2026: transcribed 84 groups from I_301_8_660_2.pdf pp. 84-85, aligned 25-group counters and dual SWET decimal indicators, applied 20-column SWET Order 073a permutation [0, 10, 4, 6, 14, 2, 12, 9, 8, 3, 13, 15, 1, 11, 16, 5, 17, 18, 19, 7] with unchanged targets/swet1921/key.tsv, and executed three 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-22",
+    "last_date": "2026-12-22"
+  },
+  "solution": [
+    {
+      "date": "2026-12-22",
+      "kind": "transcription",
+      "what": "Transcribed all 84 5-digit groups and clear radio dockets from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 2, PDF pp. 84-85.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "hypothesis",
+      "what": "Verified SWET 25-group counter intervals and dual decimal indicators identifying Order 073a (width 20) and 380 payload digits (190 pairs, terminal zero fill = 0).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "sibling key",
+      "what": "Deciphered 380 payload digits via 20-column SWET Order 073a permutation [0, 10, 4, 6, 14, 2, 12, 9, 8, 3, 13, 15, 1, 11, 16, 5, 17, 18, 19, 7] and Craig Vander Galien's unchanged targets/swet1921/key.tsv table, recovering 29/40 exact words (72.50%) and 176/186 exact scored pairs (94.6%).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "control",
+      "what": "Three 5,000-trial random permutation controls: table permutation (z = 6.04, 0/5000 exceedances), 20-column transposition permutation (z = 7.77, 0/5000 exceedances), and 380-digit stream permutation (z = 7.97, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "not applicable",
+    "method": "read with known key",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 20-column SWET Order 073a permutation [0, 10, 4, 6, 14, 2, 12, 9, 8, 3, 13, 15, 1, 11, 16, 5, 17, 18, 19, 7]; 29 of 40 cipher words are exact (72.50%, 176/186 scored pairs exact = 94.6%, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "sender or date identified",
+      "key extended or corrected"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-22",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (29/40 exact words = 72.5%, 176/186 exact pairs = 94.6%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 6.04 / 7.77 / 7.97, 0/5000 exceedances)."
+    },
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-14",
+        "note": "Frozen SWET substitution table (targets/swet1921/key.tsv, SHA-256 7d0a1868a085...) and SWET framing/indicator specification"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 2, PDF pp. 84-85"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #9150"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-22",
+        "note": "Transcribed 84 groups from I_301_8_660_2.pdf pp. 84-85, aligned SWET counters and dual indicators, recovered 20-column SWET Order 073a permutation [0, 10, 4, 6, 14, 2, 12, 9, 8, 3, 13, 15, 1, 11, 16, 5, 17, 18, 19, 7] from ciphertext alone with frozen targets/swet1921/key.tsv, established the reading and historical context, and built replay and 5,000-trial controls (with AI assistance (Gemini))"
+      },
+      {
+        "who": "oranchak",
+        "role": "prior solution",
+        "date": "2026-12-21",
+        "note": "David Oranchak published readings, transcripts, and column orders on 21 December 2026 (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen, issue #3005); our independent transcription and solve did not use that page."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "11 bracketed word(s) affected by single-digit wireless reception slips, dropped groups, or mid-grid table transition in Polish intercept sheet",
+        "blocker": "illegible",
+        "detail": "Polish radio-intercept copy in I_301_8_660_2.pdf pp. 84-85 with no parallel NARA M316 or Moscow outgoing copy staged"
+      }
+    ],
+    "fraction_read": 0.725,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 20-column Order 073a: 29 of 40 cipher words exact (72.50%), 11 marked, 0 unread, 0 unmarked (176/186 scored pairs exact = 94.6%).",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "texts": [
+      {
+        "doc": "caw-660-2-p84-85-cat9150",
+        "label": "Kametsky (via Yuri Lutovinov) to Tsentroevak Moscow, Berlin to Moscow, 11 June 1921: SWET Radiogram Nr 506 on barring American and other emigrants and curbing abuses at the Altdamm POW transit camp (CAW-WBH I.301.8.660/2 pp. 84-85, catalogue 9150)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian",
+        "state": "read in part",
+        "read_share": 0.725,
+        "cipher_words": 40,
+        "holes": 11,
+        "summary": "Berlin-to-Moscow SWET Radiogram Nr 506 of 11 June 1921 (dated 10 June, No. 3421, relayed via Yuri Lutovinov; independently recovered (matching David Oranchak's 21 Dec 2026 order) 20-column Order `073a`, `380` payload digits): Head of the Soviet POW Bureau in Germany Kametsky reports to Tsentroevak in Moscow (replying to its 1 June telegram) that strict measures have been enacted to block American and other re-emigrants from infiltrating repatriation transports and to halt abuses at the Altdamm (Dąbie near Stettin) POW assembly camp."
+      }
+    ]
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "target": "kopp1921no693",
+  "title": "Viktor Kopp to Georgy Chicherin, Berlin to Moscow, 23 July 1921: SWET Radiogram Nr 693 on Oberleutnant Guenther Voigt's recruitment for service in Afghanistan and salary terms (CAW-WBH I.301.8.660/2 pp. 11-12, catalogue 6335)",
+  "documents": [
+    {
+      "id": "caw-660-2-p11-12-cat6335",
+      "read": "read in part",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 2, PDF pp. 11-12",
+      "date": "1921-07-23",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin -> Moscow",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "No contemporary decipherment or Polish Cipher Bureau worksheet accompanies PDF pp. 11-12 in I_301_8_660_2.pdf."
+      },
+      "length": {
+        "tokens": 122,
+        "distinct": 122,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704063402id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_2.pdf#page=11",
+        "image_quality": "good",
+        "notes": "Transcribed directly from archival renders of Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 2, PDF pp. 11-12, preserving all 122 groups verbatim including opener 62840 and periodic 25-group counters."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "transposition",
+      "superencipherment"
+    ],
+    "summary": "Soviet NKID SWET 2-digit substitution table (frozen SHA-256 7d0a1868a085... from targets/swet1921/key.tsv) superenciphered by 21-column SWET Order 078 permutation [6, 20, 4, 2, 18, 11, 5, 10, 1, 3, 9, 12, 0, 13, 16, 8, 14, 17, 19, 15, 7] over 568 payload digits (284 pairs), framed with opener 62840, 25-group counters, 10 early indicator digits (digit 3 of body groups 1-10), 2 late indicator groups, and 2 terminal zero fill digit(s).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged (zero cells modified) together with 21-column SWET Order 078 permutation [6, 20, 4, 2, 18, 11, 5, 10, 1, 3, 9, 12, 0, 13, 16, 8, 14, 17, 19, 15, 7]."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "not found",
+      "where": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (David Oranchak, 21 December 2026, linked from issue #3005)",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 22 Dec 2026: transcribed 122 groups from I_301_8_660_2.pdf pp. 11-12, aligned 25-group counters and dual SWET decimal indicators, applied 21-column SWET Order 078 permutation [6, 20, 4, 2, 18, 11, 5, 10, 1, 3, 9, 12, 0, 13, 16, 8, 14, 17, 19, 15, 7] with unchanged targets/swet1921/key.tsv, and executed three 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-22",
+    "last_date": "2026-12-22"
+  },
+  "solution": [
+    {
+      "date": "2026-12-22",
+      "kind": "transcription",
+      "what": "Transcribed all 122 5-digit groups and clear radio dockets from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 2, PDF pp. 11-12.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "hypothesis",
+      "what": "Verified SWET 25-group counter intervals and dual decimal indicators identifying Order 078 (width 21) and 568 payload digits (284 pairs, terminal zero fill = 2).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "sibling key",
+      "what": "Deciphered 568 payload digits via 21-column SWET Order 078 permutation [6, 20, 4, 2, 18, 11, 5, 10, 1, 3, 9, 12, 0, 13, 16, 8, 14, 17, 19, 15, 7] and Craig Vander Galien's unchanged targets/swet1921/key.tsv table, recovering 51/74 exact words (68.92%) and 260/277 exact scored pairs (93.9%).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "control",
+      "what": "Three 5,000-trial random permutation controls: table permutation (z = 7.15, 0/5000 exceedances), 21-column transposition permutation (z = 10.01, 0/5000 exceedances), and 568-digit stream permutation (z = 9.89, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "not applicable",
+    "method": "read with known key",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 21-column SWET Order 078 permutation [6, 20, 4, 2, 18, 11, 5, 10, 1, 3, 9, 12, 0, 13, 16, 8, 14, 17, 19, 15, 7]; 51 of 74 cipher words are exact (68.92%, 260/277 scored pairs exact = 93.9%, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "sender or date identified",
+      "key extended or corrected"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-22",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (51/74 exact words = 68.9%, 260/277 exact pairs = 93.9%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 7.15 / 10.01 / 9.89, 0/5000 exceedances)."
+    },
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-14",
+        "note": "Frozen SWET substitution table (targets/swet1921/key.tsv, SHA-256 7d0a1868a085...) and SWET framing/indicator specification"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 2, PDF pp. 11-12"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #6335"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-22",
+        "note": "Transcribed 122 groups from I_301_8_660_2.pdf pp. 11-12, aligned SWET counters and dual indicators, recovered 21-column SWET Order 078 permutation [6, 20, 4, 2, 18, 11, 5, 10, 1, 3, 9, 12, 0, 13, 16, 8, 14, 17, 19, 15, 7] from ciphertext alone with frozen targets/swet1921/key.tsv, established the reading and historical context, and built replay and 5,000-trial controls (with AI assistance (Gemini))"
+      },
+      {
+        "who": "oranchak",
+        "role": "prior solution",
+        "date": "2026-12-21",
+        "note": "David Oranchak published readings, transcripts, and column orders on 21 December 2026 (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen, issue #3005); our independent transcription and solve did not use that page."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "23 bracketed word(s) affected by single-digit wireless reception slips, dropped groups, or mid-grid table transition in Polish intercept sheet",
+        "blocker": "illegible",
+        "detail": "Polish radio-intercept copy in I_301_8_660_2.pdf pp. 11-12 with no parallel NARA M316 or Moscow outgoing copy staged"
+      }
+    ],
+    "fraction_read": 0.6892,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 21-column Order 078: 51 of 74 cipher words exact (68.92%), 23 marked, 0 unread, 0 unmarked (260/277 scored pairs exact = 93.9%).",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "texts": [
+      {
+        "doc": "caw-660-2-p11-12-cat6335",
+        "label": "Viktor Kopp to Georgy Chicherin, Berlin to Moscow, 23 July 1921: SWET Radiogram Nr 693 on Oberleutnant Guenther Voigt's recruitment for service in Afghanistan and salary terms (CAW-WBH I.301.8.660/2 pp. 11-12, catalogue 6335)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian",
+        "state": "read in part",
+        "read_share": 0.689189,
+        "cipher_words": 74,
+        "holes": 23,
+        "summary": "Berlin-to-Moscow SWET Radiogram Nr 693 of 23 July 1921 from Plenipotentiary Representative Viktor Kopp to Georgy Chicherin (preserved in two Polish intercepts on PDF pp. 11–12): reports interviewing German officer Oberleutnant Guenther Voigt (recommended by Neumann) for Soviet service in Afghanistan at 2,500 German marks per month plus travel expenses, and requests repetition of the garbled tail of Voikov's Vneshtorg message Nr 1670 inside Moscow dispatch Nr 331/4261 of 12 July. Recovers previously unrecovered 21-column SWET Order `078` from ciphertext alone."
+      }
+    ]
+  }
+}
