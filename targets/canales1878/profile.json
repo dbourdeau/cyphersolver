@@ -333,6 +333,37 @@
    "kind": "reading",
    "what": "Readings and counts made again on the corrected transcription (word_table.tsv): 177 of 215 cipher words sure, 34 probable, 4 holes. Held-out telegram: 44 of 55 sure, 11 probable, unchanged.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "what": "Escalation pass by this project: strict recount on word_table.tsv (scripts/c_words.py) and the two decipherments of the time: 187 of 215 cipher words read (177 by the key alone; +9 in S29 and +1 in S46 from the decipherments of p. 27 and 45). Holes per document: A 8 of 39, S14 5 of 32, S29 1 of 39, S42 3 of 24, S46 0 of 26, H 11 of 55. The figure stands.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "access",
+   "what": "Tried to download exp. 9921 (to re-check the slips on the scan) and exp. 9925 (the Canales telegrams still to be tried) from memoricamexico.gob.mx, and Narváez 2015 (Historia Mexicana 65/2) from historiamexicana.colmex.mx: both hosts refused by this session's network allowlist (proxy 403, connect_rejected). No local copy of either PDF exists.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "literature search",
+   "technique": [
+    "other"
+   ],
+   "what": "Web search for a printed or online text of the Canales telegrams of 1878 (Canales, Naranjo, Piedras Negras, Zamacona; Narváez's article on Mexican military cryptography 1860-1879): FRUS 1878 and the UNAM Porfirio Díaz archive volumes quote other Canales telegrams in clear; nothing found that gives these six. Narváez's article could not be opened (host blocked), so whether it prints exp. 9921 is not checked.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "hypothesis",
+   "technique": [
+    "exhaustive search",
+    "contextual inference"
+   ],
+   "what": "scripts/c_holes.py: every regrouping of the digits, every one-group substitution and every one-group drop of the four unread runs, decoded with key.tsv and looked up in the Spanish lexicon. 64 5 7 regrouped as 6 45 7 gives 'a la' ('ayudarles a la operación de la Sierrita'); 4 5 9 as 45 9 gives 'le' (already noted); 2 33 13 and 8 18 2 17 3 6 2 23 26 give nothing that fits the context. Both fits change the groups as written, so they stay probable (holes on the strict count); no count moves.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -384,12 +415,12 @@
    {
     "item": "Runs not read (A: 'edocoaoln'; S14: 'oti' and '64 5 7'; S29: 'uae')",
     "blocker": "workable",
-    "detail": "The figures were checked on the scan and are as written, so these are slips of the cipher clerk; a second reader may see the word."
+    "detail": "The figures were checked on the scan and are as written, so these are slips of the cipher clerk; a second reader may see the word. 24 Dec 2026: every regrouping, one-group substitution and drop tried (scripts/c_holes.py); '64 5 7' fits 'a la' as 6 45 7 and '4 5 9' fits 'le' as 45 9, both changes to the groups, so probable; the other two give nothing in context."
    },
    {
     "item": "Other Canales telegrams in exp. 9925 (PDF p. 2-4, 15-16, 25, 33-34, 40, 47)",
     "blocker": "workable",
-    "detail": "Not yet tried with this key."
+    "detail": "Not yet tried with this key. The escalation pass of 24 Dec 2026 could not fetch exp. 9925: memoricamexico.gob.mx is refused by that session's network allowlist; a session that can reach the host (or a browser) can do it."
    }
   ],
   "notes": "Read in part: 187 of 215 cipher words (87.0%), counting the decipherments of the time beside the telegrams of 14 and 21 June. By the key alone 82.3% of the cipher words are sure and 98.1% sure or probable (word_table.tsv); the pre-registered test failed its absolute bar (0.811 < 0.85) and is reported as such.",
@@ -412,7 +443,13 @@
     "cipher_words": 39,
     "holes": 8,
     "read_share": 0.795,
-    "reading_review": {"grade": "B", "by": "PR review of #3082 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read the Spanish as sentences with its English. The message follows (men crossing, Reynosa threatened, fifty dragoons sent); one run has no reading and seven words are probable."}
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3082 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Read the Spanish as sentences with its English. The message follows (men crossing, Reynosa threatened, fifty dragoons sent); one run has no reading and seven words are probable."
+    }
    },
    {
     "doc": "9921-S14",
@@ -427,7 +464,13 @@
     "cipher_words": 32,
     "holes": 5,
     "read_share": 0.844,
-    "reading_review": {"grade": "B", "by": "PR review of #3082 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read the Spanish as sentences with its English. The warning follows; two runs have no reading, and the sentence with \"su convinaciones, darte un golpe\" stays rough."}
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3082 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Read the Spanish as sentences with its English. The warning follows; two runs have no reading, and the sentence with \"su convinaciones, darte un golpe\" stays rough."
+    }
    },
    {
     "doc": "9921-S29",
@@ -442,7 +485,13 @@
     "cipher_words": 39,
     "holes": 1,
     "read_share": 0.974,
-    "reading_review": {"grade": "A", "by": "PR review of #3082 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read the Spanish with its English against the decipherment of the time on PDF p. 27: one connected request for money. Counted with that decipherment beside the cipher; only the run \"uae\" has no counterpart in it. By the key alone 29 of 39 words are sure."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3082 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Read the Spanish with its English against the decipherment of the time on PDF p. 27: one connected request for money. Counted with that decipherment beside the cipher; only the run \"uae\" has no counterpart in it. By the key alone 29 of 39 words are sure."
+    },
     "contemporary": "texts/contemporary_S29.txt"
    },
    {
@@ -458,7 +507,13 @@
     "cipher_words": 24,
     "holes": 3,
     "read_share": 0.875,
-    "reading_review": {"grade": "A", "by": "PR review of #3082 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read the Spanish as sentences with its English: connected, three probable words that fit the clear text around them."}
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3082 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Read the Spanish as sentences with its English: connected, three probable words that fit the clear text around them."
+    }
    },
    {
     "doc": "9921-S46",
@@ -473,7 +528,13 @@
     "cipher_words": 26,
     "holes": 0,
     "read_share": 1.0,
-    "reading_review": {"grade": "A", "by": "PR review of #3082 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read the Spanish with its English against the decipherment of the time on PDF p. 45: connected throughout. By the key alone 25 of 26 words are sure."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3082 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Read the Spanish with its English against the decipherment of the time on PDF p. 45: connected throughout. By the key alone 25 of 26 words are sure."
+    },
     "contemporary": "texts/contemporary_S46.txt"
    },
    {
@@ -489,7 +550,13 @@
     "cipher_words": 55,
     "holes": 11,
     "read_share": 0.8,
-    "reading_review": {"grade": "B", "by": "PR review of #3082 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read the Spanish as sentences with its English: connected and clear in sense, but eleven words rest on corrected slips of the cipher clerk."}
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3082 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Read the Spanish as sentences with its English: connected and clear in sense, but eleven words rest on corrected slips of the cipher clerk."
+    }
    }
   ],
   "parts": [
