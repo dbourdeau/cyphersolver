@@ -480,6 +480,14 @@
    "note": "Each letter has one to three numbers in a row, letters in a mixed order (s 1-3, e 8-10, a 37-39); 79 Regimiento. targets/gonzalezcosio1908/key.tsv."
   },
   {
+   "id": "k-mierteran1879",
+   "label": "Mier y Terán to the Minister of War, Feb-Apr 1879: rows by tens figure, units in the order 2 8 3 9 1 5 7 0 6 4",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout (with a Claude agent); table by this project",
+   "year": 1879,
+   "note": "Tens 6/7/8 a to j, 2/3/9 k to r, 1/4/5 s to z; from the decipherment of the time of 8 Apr 1879 (exp. 9925 p. 32). targets/mierteran1879/key_K2.tsv."
+  },
+  {
    "id": "k-enriquez1879",
    "label": "Enríquez to the Minister of War, 1879: rows by tens figure, units in the order 2 4 6 8 1 3 5 7 9 0",
    "kind": "rebuilt here",
@@ -10522,6 +10530,12 @@
    "note": "Key recovered from the ciphertext alone; 149 of 180 word places; a period decipherment of one telegram agrees."
   },
   {
+   "key": "k-mierteran1879",
+   "target": "mierteran1879",
+   "how": "rebuilt from",
+   "note": "Key recovered from a telegram of the same sender deciphered at the time; 159 of 197 cipher words; the held-out test missed its absolute bar (0.806 < 0.85)."
+  },
+  {
    "key": "k-enriquez1879",
    "target": "enriquez1879",
    "how": "rebuilt from",
@@ -17265,6 +17279,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-enriquez1879"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-mierteran1879"
   },
   {
    "source": "s-cyphersolver",

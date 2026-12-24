@@ -5061,6 +5061,11 @@ PAGES = [
          blurb='Two telegrams from Puebla (SEDENA XI/481.4/9925; catalogue 11487): three hundred men are ready to leave, but there is no money for their pay. A table of letters by tens and units, recovered from the ciphertext alone; 28 of 31 words sure, 8 of 10 on the telegram kept aside as a test. The minister&rsquo;s draft answer in clear agrees. Contributed by Brice Dudout.',
          quote='&ldquo;no lo han verificado por falta de dinero hasta para un d&iacute;a de socorro&rdquo;',
          rights='Text only: the SEDENA scan (Mem&oacute;rica M&eacute;xico) is linked, not reproduced; transcription, key, reading and translation by Brice Dudout with Claude Opus 5.6 agents (PR #3207)'),
+    dict(slug='mierteran1879', footer_date='December 2026', label='Mier y Ter&aacute;n to the Minister of War 1879', year='27 February&ndash;16 April 1879', y=1879.2, place='Veracruz &rarr; Mexico City', st='partial', stt='key from adjacent plaintext, in part',
+         title='Luis Mier y Ter&aacute;n to the Minister of War, February to April 1879',
+         blurb='Four cipher telegrams of the governor of Veracruz (SEDENA XI/481.4/9925; catalogue 11486): the steamer Independencia without pay while its paymaster is on leave, the officers of the 18th shared out among three battalions, clothing for the garrison. The key comes from another of his telegrams deciphered at the time in the same file; a table of three alphabetical rows. 159 of 197 cipher words sure; the pre-registered test on the telegram kept out missed its bar.',
+         quote='&ldquo;Es indispensable que esta misma noche salga de esa para este puerto&rdquo;',
+         rights='Text only: the SEDENA scan (Mem&oacute;rica M&eacute;xico) is linked, not reproduced; transcription, key, test and readings by Brice Dudout with a Claude agent; recount and key table by this project'),
     dict(slug='ballesteros1908', footer_date='December 2026', label='Ballesteros to de la Vega 1908', year='17 June&ndash;12 July 1908', y=1908.49, place='Ciudad Ju&aacute;rez &rarr; General de la Vega', st='partial', stt='key from adjacent plaintext, in part',
          title='Luis Ballesteros to General de la Vega, Ciudad Ju&aacute;rez, 1908 (SEDENA XI/481.4/14710)',
          blurb='Nineteen cipher telegrams from Ciudad Ju&aacute;rez to the commander of the 2nd Military Zone during the border rising of June and July 1908 (catalogue 11489): arrests in El Paso, the attack on the customs post at Palomas, rumours of a thousand men against Ju&aacute;rez, prisoners brought in from Casas Grandes. The key comes from three telegrams deciphered in pencil at the time. 280 of 298 cipher words.',
@@ -6843,6 +6848,7 @@ IMAGES['ballesteros1908'] = None
 IMAGES['canales1878'] = None
 IMAGES['diezgutierrez1878'] = None
 IMAGES['enriquez1879'] = None
+IMAGES['mierteran1879'] = None
 IMAGES['gonzalezcosio1908'] = None
 IMAGES['ibarra1592'] = ('ibarra1592_no48.jpg', 'No. 48, cipher lines 1 to 6: numbers for syllables, with <i>sol</i> for &ldquo;enemy&rdquo; and <i>gom</i> for &ldquo;fort&rdquo;', 'Biblioth&egrave;que nationale de France, Fran&ccedil;ais 3641 f. 105r, via Gallica (btv1b52508089f, view 227)')
 IMAGES['ibarra1592doria'] = ('ibarra1592doria_no47.jpg', 'No. 47, lines 20 and 21, with the decipherment of the time above the cipher', 'Biblioth&egrave;que nationale de France, Fran&ccedil;ais 3641 f. 103v, via Gallica (btv1b52508089f, view 224)')
