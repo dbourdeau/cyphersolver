@@ -79,7 +79,7 @@ The cipher and the clear differ in small ways: *seggen* and one *is* (T7) have n
 
 ## Transcription doubts
 
-- 52 (T2.38) - read: 6, 52; checked: image, decode; written "6,52" with a comma between. Two of three readers who did not know the text took it as 652. Kept as 6, 52: *persoonen* needs r and s there, and T0 has "9,12" written the same way.
+- 52 (T2.38) - read: 6, 52; checked: image, decode; written "6,52" with a comma between. **A difference between copies:** two of three readers who did not know the text took it as 652. Kept as 6, 52: *persoonen* needs r and s there, and T0 has "9,12" written the same way.
 - 172^ (T0.10) - read: 172^; checked: image, decode; a small sign like a slanting cross touches the clear text above; one reader without the text read a cross. The clear has *Dauphine*. Not counted in the key or the test.
 - 65 (T9.11) - read: 65; checked: image, decode; no bar on the page, but the clear has *sullen* (65^); the bar was probably left out.
 - 30, 7 (T0.4, T0.5) - read: 30, 7; checked: image, decode; could be taken as 307 by the spacing alone.
@@ -117,7 +117,7 @@ The figures of `maurienne` and `resolution1706` had one reading only, by an agen
 The first copy came from images 2,000 pixels wide, scans 403-404 only. The four scans 402-405 were taken again at 5,000 pixels.
 
 - **Readers.** Two agents copied the rows of figures, each alone, without key, clear text or earlier copy. The clear text between the lines was masked; a few syllables stayed visible, and the readers said so. They are of the same model as the first copyist; no person has checked.
-- **The 306 groups of T1-T8:** both readers have the same groups as the first copy, every one, except for the "6,52" of T2.38 (see "Transcription doubts").
+- **The 306 groups of T1-T8:** both readers have the same groups as the first copy, with one difference: at T2.38 the first copy has two groups, 6, 52, and they have one, 652 (see "Transcription doubts").
 - **55 new groups**, on which the two readers agree (the sign on 172 excepted): T0 on scan 402 (20 groups), the end of T8 (7) and T9 (28) on scan 405.
 - **Test.** The published key, unchanged (`verification/key_1706_1710_frozen.tsv`), on T0 and T9, which have their own clear text and had never been copied: it covers 45 of 48 groups, and **64 of 65 letters of its values are found in order (0.985)**. Best of 200 keys with the values exchanged 0.431, mean 0.295. The bar was: above all 200, by 0.15 or more. The one letter that does not fit is 35 = t: the clear has *opstand*, the cipher *opstant*. The operator had seen the page small, with cipher and clear, before writing the protocol; the readers had not.
 - Second measure: only the values met in 1706 or 1708, on T1-T8: 329 of 350 letters (0.940), best control 0.409. Not independent, since those values were set by an agent who knew the key of 1710.
