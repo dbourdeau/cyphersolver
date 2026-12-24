@@ -1,6 +1,6 @@
 # sanchez1522 — dudout/ (Brice Dudout, 12 Nov 2026)
 
-Status: read in part, five letters. By the README rule (sure words only; the contributor's sure + probable in brackets):
+Status: read in part, seventeen letters: the five below, and since 24 Dec 2026 R9608, R9603, R9604, R9609, R9611, R9612, R9618, R9620, R9623, R9630, R9594, R9631 (sections 10 to 14). By the README rule (sure words only; the contributor's sure + probable in brackets):
 R9607 (14 May 1522) 72.1 % (79.9 % after the frozen re-check); R9610 (2 June) 60.8 % (82.2 % after the second pass);
 R9614 (18 June, a second copy of R9613) 62.9 % (84.4 %, after the sign plates of 25 Nov 2026, `PROPOSAL-2511.md`; was 62.4 % (77.3 %)); R9640 (22 Oct) 58.4 % (73.1 %, after the independent second reading of ff. 139r-139v by Fable, 3 Dec 2026; was 71.5 %); R9647 (7 Nov) 60.9 % (75.6 %).
 Key unchanged throughout: the lot-3 measure of four proposed code values FAILED, so none is added. The figures in
@@ -104,6 +104,27 @@ word it cannot spell is marked by hand). Markup as R9610. Counts (`scripts/count
   A second plate (2511b) settled the closed figure-eight sign written `oo`: it is the bold `OO` (g) at 22 places (*tregua*, *engaño*
   at 208v.27 instead of *danyo*, ...); the open `oo` (d) is kept at 208r.07. Again, words on agent-only places (12 of 22) are probable.
 
+## 10. R9608 — `R9608_signs.txt`, `R9608_decode_A.txt`, `R9608_reading.txt`, `R9608_text_es.md`, `R9608_en.md`, `R9608_notes.md` (24 Dec 2026)
+Alonso Sánchez to Charles V, Venice, 21 May 1522 (9/24 ff. 96r-97r). Two blind copies, one pre-registered measure (PASS), two blind readers:
+486 of 724 cipher words sure (67.1 %), read in part. `R9608_decode_B.txt` and `R9608_reading_forms.txt` use one value per sign form
+(90.2 %): a proposal, set out in `R9608_notes.md`.
+
+## 11. R9603, R9604, R9609, R9611 — `R96xx_signs.txt`, `_decode_A.txt`, `_reading.txt`, `_text_es.md`, `_en.md`; `LOT-2412_notes.md` (24 Dec 2026)
+Four uncalendared letters of 2 May - 4 June 1522, same method as R9608: 67.9, 67.4, 68.0 and 62.8 % of cipher words sure, all read in part.
+The table by sign form, fixed on R9608, holds on all four (89.6 %): still a proposal. Six code values to look at are listed there.
+
+## 12. R9612, R9618, R9620, R9623 — same file names; `LOT2-2412_notes.md` (24 Dec 2026)
+Letters of 11 June - 8 August 1522, two of them to the Grand Chancellor: 63.8, 68.4, 67.0 and 63.7 % of cipher words sure, read in part.
+R9623 repeats a cipher paragraph in clear: the two agree, and show `paf` = manda-.
+
+## 13. R9630, R9628 — same file names; `LOT3-2412_notes.md` (24 Dec 2026)
+R9630 (27 August 1522, to the Grand Chancellor): 63.4 % of cipher words sure, read in part. R9628 (15 August, a leaf with holes): 59.9 %, deciphered, not read.
+
+## 14. R9594, R9631 — same file names; `LOT4-2412_notes.md` (24 Dec 2026)
+R9594 (15 March 1522, CSP 396): 60.9 % of cipher words sure; R9631 (27 August, CSP 470, Richard Pace's reception): 62.1 %. Both read in part.
+
+## 15. R9616, R9617: test of the sign table — `TABLE-B-TEST-2412.md` (24 Dec 2026)
+The one-value-per-form table passes its pre-registered test on R9616 (26-30 June 1522). It is not applied. R9616 is decoded, not read: 67.2 % of cipher words sure with the repository's table; R9617, its second copy, is copied only.
+
 ## Not done
-R9603, R9604, R9608, R9609, R9611, R9612, R9618, R9620, R9623, R9628, R9630 are triaged, not read;
-so are the ten lot-1 records other than R9607. No new key value is applied. A second pass on the image for the † words of R9647, of R9640 ff. 140r-141r (and of R9614's other † classes) is not done; R9640 ff. 139r-139v have an independent second reading by Fable (Anthropic API, 3 Dec 2026, `R9640_signs_pass2_fable.txt`): 19 † words became probable, 15 † words where both passes see the same shape (z/d, xo/x, 3/c) are left as they were.
+R9624/R9626 and R9632 are triaged, not read. No new key value is applied. A second pass on the image for the † words of R9647, of R9640 ff. 140r-141r (and of R9614's other † classes) is not done; R9640 ff. 139r-139v have an independent second reading by Fable (Anthropic API, 3 Dec 2026, `R9640_signs_pass2_fable.txt`): 19 † words became probable, 15 † words where both passes see the same shape (z/d, xo/x, 3/c) are left as they were.
