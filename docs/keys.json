@@ -10119,6 +10119,14 @@
    "by": "Claude (AI model) for Daniel Bourdeau",
    "year": null,
    "note": "31 signs, one letter each, a few letters with two shapes. targets/arabe1224/key.tsv."
+  },
+  {
+   "id": "k-arabe2357",
+   "label": "Key to the signs of the treasure tract in BnF Arabe 2357, ff. 12r-58v (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Claude (AI model) for Daniel Bourdeau",
+   "year": null,
+   "note": "41 signs; 19 values from letters written over the signs on f. 32r by an unidentified hand, the rest from repeated words; three signs have a second or third letter. targets/arabe2357/key.tsv."
   }
  ],
  "links": [
@@ -17042,6 +17050,12 @@
    "target": "arabe1224",
    "how": "rebuilt from",
    "note": "rebuilt from the names of suras on ff. 240v-241v and the incense list of f. 215v"
+  },
+  {
+   "key": "k-arabe2357",
+   "target": "arabe2357",
+   "how": "rebuilt from",
+   "note": "rebuilt from the clear lists of the tract and the letters over the signs on f. 32r"
   }
  ],
  "sources": [
@@ -20266,6 +20280,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-arabe1224"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-arabe2357"
   }
  ],
  "unlinked": {

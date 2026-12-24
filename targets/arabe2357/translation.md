@@ -1,0 +1,121 @@
+# BnF Arabe 2357, ff. 1v and 12r-58v: English
+
+By Claude (AI model); not checked by a person who reads Arabic. `[ ]` = corrected word, `[...]` = not understood, `( )` = from the clear text around the
+run. "kundur" is frankincense; "labakh" is a tree of Egypt.
+
+- 10:1000,1065: black [cumin] and kundur and sandarac and giant fennel (kalkh).
+- 10:1230: [...] (you go down on your right; then a passage twenty cubits long).
+- 31:1480,1543: kundur and sandarac and blue bdellium [and] nigella and [...] hoopoe's feathers.
+- 32:797: kundur and sandarac.
+- 32:987: kundur and sandarac.
+- 33:292: kundur and sandarac.
+- 33:585: with kundur and sandarac and giant fennel (kalkh).
+- 33:903,968: kundur and sandarac and blue bdellium and the two storaxes and a [pig]'s hair and labakh kernels.
+- 34:1078: (a black cat, an eagle's feathers and) sandarac.
+- 35:1478,1543: with kundur and sandarac and labakh kernels.
+- 37:305: with pigeon [dung] and sandarac and male kundur.
+- 38:1160: blue bdellium and black cumin and kundur and sandarac and giant fennel.
+- 39:1543: an ape's hair.
+- 40:180: (hair of) a black gazelle.
+- 42:815: kundur and sandarac.
+- 42:1190a: (a rod of) chinaberry wood.
+- 42:1190b,1240: [...] and a hoopoe's [leg] and eyes and coriander.
+- 43:1385: (a crocodile's skin and bones) and bay leaves and [sandarac] and [kundur].
+- 45:320,375: kundur and sandarac and aloes-wood and grape seed.
+- 45:560,618: (kundur) and sandarac and labakh seed and [blue] bdellium.
+- 45:1243,1303: (onion skin, garlic skin) and cow's [bone] [and] an eagle's feathers.
+- 46:1405,1460: with [the two storaxes] and kundur and sandarac and blue bdellium and labakh [kernels] and pig's hair.
+- 48:1545: (galbanum) and wild rue.
+- 51:560: vine wood.
+- 51:1235: kundur and sandarac and blue bdellium and the two storaxes.
+- 52:690,745: with kundur and sandarac.
+- 53:493: with myrrh and aloes and Indian hempseed and [...].
+- 53:610: (turn the ring) five [turns] to [the right].
+- 53:915: male kundur and sandarac.
+- 54:255: with frankincense and aloes-wood and galbanum.
+- 54:738: kundur and galbanum(?) wood.
+- 54:1115,1175: a gazelle's hair and a black cat's hair and a red lion's hair and sandarac.
+- 55:255,318: kundur and [sandarac] and blue bdellium and the two storaxes.
+- 55:1420,1482: incense, [church] incense.
+- 56:385,460: [church] incense.
+- 56:690: church incense.
+- 56:1180,1243: blue bdellium and sandarac or a goat's hair and old [date] stones and old [wheat].
+- 56:1420: (from the western door to the middle of the house) ten feet to the north.
+- 57:235,295: blood of a [black] [slave], dragon's [blood], [pig]'s hair, kundur and sandarac and storax.
+- 57:985: kundur and sandarac.
+- 58:305,370: kundur [and] sandarac.
+- 58:1100: storax and asafoetida and labakh [seed] and the hair of a (black) cat.
+- 61:450,512: kundur and [sandarac] and [blue] bdellium and the two storaxes.
+- 65:345,425: (labdanum) and nigella and hare's droppings.
+- 66:1215,1260: kundur and blue bdellium and the two storaxes and sandarac.
+- 67:990: kundur and [sandarac] and liquid storax.
+- 69:345,408: (Iraqi malachite and blue bdellium) and sandarac and kundur.
+- 69:968: (the blood of a black "sakrawan", which is) a hedgehog.
+- 70:965: (knead them with the blood of) a black [hen].
+- 71:1135,1190: old wheat and [hempseed] and wild lupin and kundur and sandarac and blue [bdellium] and old date [stones].
+- 73:1055: (kundur and) wild rue and storax.
+- 73:1245a: (raw ambergris) and saffron threads and [male] frankincense.
+- 73:1245b,1300: (blue bdellium) and Mary's hand and sandarac and labakh kernels.
+- 75:315,378: kundur and sandarac and blue bdellium [and] a slave's [hair] and the two storaxes.
+- 77:290: church incense.
+- 77:525: church incense.
+- 77:1018,1080a: blood of a black slave and hair of a black dog (from its left shoulder).
+- 77:1080b,1135a: ostrich egg shell and a black [billy-goat]'s hair and male [frankincense].
+- 77:1135b: (sandarac and) [liquid] (storax) and wild lupin.
+- 77:1255,1315: kundur and sandarac.
+- 78:1085: kundur and sandarac.
+- 78:1330,1375: kundur and sandarac.
+- 80:805: hair of seven [yellow] cows (and seven piebald cows).
+- 82:685a: (kundur) and [sandarac].
+- 82:685b: (blue bdellium) and the two storaxes and [labakh] seed.
+- 84:210: [a goat]'s hair and a black dog's hair and a crow's feathers.
+- 84:265: with (Indian Qaqulli) aloes-wood.
+- 84:1185: kundur and [mastic].
+- 85:578,635a: (mahaleb) and [sal ammoniac] and [sandarac] and [kundur].
+- 85:635b: (opopanax,) [blue] bdellium and [white] bdellium.
+- 86:600,655a: with kundur and sandarac and liquid storax and (yellow) sulphur.
+- 86:655b: asafoetida.
+- 86:1268,1325: gum ammoniac and blue bdellium and sandarac and storax and kundur.
+- 88:405,465: with kundur and sandarac and blue bdellium and the hair of a fair-haired man [...].
+- 89:1090: with blue bdellium and shell (of ...).
+- 90:1585: [catchword, cut short: "hair"].
+- 93:430: [black] cumin and a hoopoe's feathers.
+- 93:1475,1535: kundur and sandarac and black cumin and the head (of a kite).
+- 94:310,375: kundur and sandarac and [black] seed and a kite's feathers.
+- 94:740: kundur [and] sandarac.
+- 94:1295a: with kundur and [costus] and blue bdellium; and measure (from the column).
+- 94:1295b,1350: to its [qibla] side seven [cubits, and stretch] (a thread to) its qibla side.
+- 94:1550: [ostrich] egg and a [kite]'s feathers and carob [stones].
+- 96:180,240: (one of them hunchbacked, chained:) [slit open] his [belly], (you will find) [in it] (a wayba of money).
+- 96:437: kundur [and] sandarac.
+- 96:815,868: (fat of ...) and a kite's [feathers] and wild rue.
+- 96:1475,1530: (church incense, and with it) a kite's feathers and an eagle's feathers.
+- 97:795,850: a black billy-goat's hair and old wheat and labakh kernels and [blue] bdellium.
+- 97:1270: a black billy-goat's [hair] and old wheat and labakh kernels and [blue] bdellium.
+- 98:772,858: Qamari aloes-wood and Qaqulli aloes-wood and benzoin and sandalwood [and] raw ambergris and labdanum.
+- 98:1265,1340: (church incense) and a [kite]'s feathers and an eagle's feathers.
+- 99:195: male [frankincense] and a (red) lion's hair.
+- 99:880: (do nothing in it until you slaughter in it) a lamb (more than a year old).
+- 99:1000,1060: [blue] bdellium and the lamb's [liver] and its lung and [...] and its [hair] and its hair and [...].
+- 99:1180: dig along the foot of the eastern [side] half a man's height.
+- 99:1240: male [kundur].
+- 99:1360: kundur and blue bdellium.
+- 105:1120,1185: kundur and [sandarac] and [blue] bdellium, the two storaxes and mahaleb shells and labakh kernels.
+- 107:1045,1105: with [crocodile] skin and the liver of [...] a turtle, [and] gum ammoniac, and a chameleon.
+- 108:1345,1380: [rosemary] and sandarac and [blue] bdellium and Mary's [hand] and [asafoetida] and ostrich egg shell.
+- 111:1395: kundur and sandarac.
+- 112:850,905: kundur and sandarac and blue bdellium and [red sandalwood].
+- 112:1165: kundur and [sandarac].
+- 113:1385: (feathers of a black cock) and [sandarac] and blue bdellium.
+- 114:215: kundur and sandarac and [blue] bdellium.
+- 114:635: kundur and sandarac and blue bdellium and dry storax.
+- 114:690: (church incense and wild lupin) and a black cat's hair.
+- 114:945: a (red) lion's hair and aloes-wood (steeped in rose-water).
+- 114:1130: (dig beneath) the horse's mouth.
+- 114:1440,1500: ostrich egg shell and labakh kernels and [poppy] seed (?).
+- 117:1205,1260: kundur and [sandarac] and blue bdellium.
+- 118:330: kundur and [sandarac] and blue bdellium and [ostrich] marrow.
+- 119:520: with kundur and storax.
+- 119:1005,1065: kundur and [sandarac] and blue bdellium [and] the two storaxes and (raw) [ambergris].
+- 120:460,515: (carob stones) and kundur and blue bdellium and dry [lentils].
+- 123:640: (mastic) and aloes-wood and melon kernels.
