@@ -19,7 +19,7 @@ The table is the one of martinez1920, in the copy addressed to Mastache on the s
 
 ## Transcription doubts
 - `3311163115` - read: 33 11 16 31 15; checked: image, decode; the third 1 is faint. Issue #3464 has 3314163115
-- last figure of lines 2 and 3 - read: ?; checked: image; cut off by the edge of the scan
+- last figure of lines 2 and 3 - read: ?; checked: image, decode (12 or 22 wanted in *Presidente*, 31 or 11 in *Obregonista*); cut off by the edge of the scan
 - `31253515` - read: 31 25 35 15; checked: image, decode; clear on the form
 
 ## Limits
@@ -40,4 +40,4 @@ The table is the one of martinez1920, in the copy addressed to Mastache on the s
 - [x] retry - every misfit looked at again on the scan
 
 ## Credit
-Vincent Johansson (OrjanLax345), issue #3464, 24 December 2026, 00:01 UTC, MIT licence: transcription, the link with martinez1920, the two row numbers, and eleven words. tonyhdigital-hub, issue #3476, 01:30 UTC: the complete reading. That issue has no licence and its text is cut off, so nothing is copied from it; the reading here was made again from the numbers in the review. Lead: catalogue 11827.
+Vincent Johansson (OrjanLax345), issue #3464, 24 December 2026, 00:01 UTC, MIT licence: transcription, the link with martinez1920, the two row numbers, and eleven words. tonyhdigital-hub, issue #3476, 01:30 UTC: the complete reading. That issue has no licence and its text is cut off, so nothing is copied from it; the reading here was made again from the numbers in the review. The table: William L. L. Williams V, martinez1920. Lead: catalogue 11827.

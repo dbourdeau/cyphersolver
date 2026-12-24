@@ -18,9 +18,9 @@ One sign for each letter: figures, + for i, - for n, and a few drawn signs. The 
 `python verify.py`: 63 signs, every letter of the reading is a value of the key. There are few signs for the number of values: six signs of the key occur once, and v stands for l once. What supports it is the clear text. The groups fit after *Viele*, after *Von* and before *habe ich auch eine Karte bekomen*, and *und* joins the two towns that stand on the postmark and in the address. No name or word was put in from outside. No statistical test was made: the text is too short.
 
 ## Transcription doubts
-- C3, last sign - read: 2; checked: image; on the clover leaf at the edge of the envelope, not clear
+- C3, last sign - read: 2; checked: image, decode (it would be e, and no word follows from it); on the clover leaf at the edge of the envelope, not clear
 - C3, fifth sign - read: 5; checked: image, decode; clear, gives the s in *Hälfste*
-- C8 - the contributor reads `!` before it; checked: image; the review sees only the dot that ends *Weiden*
+- mark before C8 - read: no sign of its own, only the dot that ends *Weiden*; checked: image, decode; the contributor reads `!` there
 
 ## Limits
 - All readers are AI models. No person has compared the signs with the scan.

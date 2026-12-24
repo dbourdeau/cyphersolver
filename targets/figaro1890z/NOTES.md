@@ -21,6 +21,9 @@ Müller published this key for the later notices headed "Z 139", the first of th
 ## Check
 `python verify.py`: the five words come from the key with no error. The figures are printed without a mark between numbers, so a group can be cut in more than one way; `decryption.tsv` gives the number of possible cuts. The text is too short for a statistical test. The key was fixed beforehand by other notices, which is the main support.
 
+## Transcription doubts
+- none: the notice is printed, and the review found the text on the crop exactly as in the issue
+
 ## Limits
 - Read on Müller's crop. The page on Gallica was not opened.
 - All readers are AI models. No person has compared the figures with the print.

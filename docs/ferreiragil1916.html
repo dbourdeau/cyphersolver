@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>General Ferreira Gil, Palma, to Lisbon, 25 October 1916</title>
+<meta name="description" content="An English text in letter cipher, telegraphed from General Ferreira Gil&rsquo;s headquarters at Palma, Mozambique, to Lisbon on 25 October 1916, presenting the British officer Major Hayes Sadler. Key recovered from the ciphertext alone; 36 of 68 words exact, sense complete.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">xllqb obbcd rexxr sergb<br>Your Excellency, at the request&hellip;<br>key ZXR: add 1, 3 and 9 letters in turn</div>
+  <p class="kicker">Palma, Mozambique &rarr; Lisbon &middot; three-letter Vigen&egrave;re &middot; 25 October 1916 &middot; key recovered from the ciphertext alone, partial</p>
+  <h1>General Ferreira Gil to the Ministry of the Colonies, 25 October 1916</h1>
+  <p class="sub">A Portuguese general at war in East Africa is sent a British officer to advise him on native administration. The telegram about it is in English, and badly garbled.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; partial &middot; 36 of 68 words exact</span></p>
+<dl>
+  <dt>The telegram</dt><dd>No. 4500, signed &ldquo;General&rdquo;, from General Ferreira Gil at Palma to the Ministry of the Colonies, Lisbon, 25 October 1916. Two sheets, in English, all in cipher. It is not stated who wrote the English text.</dd>
+  <dt>Where</dt><dd>Museu da Presid&ecirc;ncia da Rep&uacute;blica, Lisbon, PT/MPR/AAJA/CX233/0094 (<a href="https://www.arquivo.museu.presidencia.pt/details?id=168790" rel="noopener">record 168790</a>). Catalogue number 11658.</dd>
+  <dt>The cipher</dt><dd>A Vigen&egrave;re with a key of three letters: every letter is moved by 1, 3 or 9 places in turn.</dd>
+  <dt>How the key was found</dt><dd>From the letter counts of this telegram alone.</dd>
+  <dt>What it says</dt><dd>Major Hayes Sadler is sent, at the request of the British Government, as Political Officer with the general&rsquo;s headquarters.</dd>
+  <dt>How much is deciphered</dt><dd>36 of 68 words, and 310 of 358 letters, are exactly what the key gives. The other 32 words need one or more corrected letters. The sense is complete.</dd>
+  <dt>Still open</dt><dd>Two letters of <i>Africa</i>, and what stood in the garbled places.</dd>
+  <dt>Credit</dt><dd>Transcription, key and reading: joaocpst-code, with Antigravity (<a href="https://github.com/dbourdeau/cyphersolver/issues/3470" rel="noopener">issue #3470</a>, CC BY 4.0). A second, matching solution: tonyhdigital-hub (<a href="https://github.com/dbourdeau/cyphersolver/issues/3475" rel="noopener">issue #3475</a>). Catalogue entry: Daniel Bourdeau.</dd>
+</dl>
+</div>
+
+<h2 id="message"><span class="num">01</span> What it says</h2>
+<figure class="creveal" data-src="reveal/ferreiragil1916.json"></figure>
+<p>A letter in square brackets is not what the key gives for the letter on the form. <code>[+r]</code> is a letter the telegram does not have. Word breaks, capitals and punctuation are ours.</p>
+<blockquote translate="no"><p>Your Excele[n][c]y, a[t] th[e] [r]equest of th[e] British Governm[e]n[t], who I understand have mad[e] th[e] n[e]cessar[y] [a]rra[n]gments wi[t]h th[e] Portuguese Governm[e]n[t], I take the [l]iberty to s[e]nd to [y]o[u] Major Hayes Sadle[+r], his Political [o]fficer wi[t]h you[r] G[e][n]eral H[e]adquar[t][e][r]s. As an expiere[n]ced native adm[i]nist[r]ator in British East [a][f]rica, h[e] [w]il[l] b[e] able to give [y]ou[r] [e]xc[e]lenc[y] valuable advice and assistance in [r][e]gard to all maters of nat[i]ve administration.</p></blockquote>
+<p>With the spelling corrected:</p>
+<blockquote><p>Your Excellency, at the request of the British Government, who I understand have made the necessary arrangements with the Portuguese Government, I take the liberty to send to you Major Hayes Sadler, his Political Officer with your General Headquarters. As an experienced native administrator in British East Africa, he will be able to give Your Excellency valuable advice and assistance in regard to all matters of native administration.</p></blockquote>
+<p>The spellings <i>Excelency</i>, <i>arrangments</i>, <i>expierenced</i> and <i>maters</i> are the sender&rsquo;s. This is the only telegram in letter cipher among some seventy in the file. The others use the Portuguese number code.</p>
+<p>The scans are linked and not shown here.</p>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<p>Add 1, then 3, then 9 to the letters of the cipher, and begin again: x becomes y, l becomes o, l becomes u, and so <i>xllq</i> is <i>your</i>. As a Vigen&egrave;re key this is ZXR. The clerk may have used the numbers 1, 3 and 9. The form does not say.</p>
+<p>The group <i>aozsf</i> stands twice on the form. A <a href="https://www.arquivo.museu.presidencia.pt/details?id=168789" rel="noopener">service telegram from Durban</a> of the same day corrects the line and gives it once.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>Two contributors found the same key. The second issue came 48 minutes after the first, and the two copies of the letters differ in 23 groups, so they were made separately.</li>
+<li>In the review, a program tried every shift for key lengths of 1 to 7, with English letter counts only. Length 3 gave 1, 3 and 9, and scored better than the best of 500 shuffled copies (-3.00 against -3.42 per letter).</li>
+<li>The project&rsquo;s statistical test also passes: -3.080 per letter, against -7.739 on average for random keys and -3.754 for the best key fitted to shuffled text.</li>
+<li>Of the 48 letters that differ from the reading, 15 are an r where v is wanted and 8 a g where q is wanted. That is what badly read handwriting gives.</li>
+<li>An AI agent for this project compared all 73 groups with the scans and changed one letter. No person has compared them.</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> What is open</h2>
+<ul>
+<li>The 32 words with corrected letters. The letters are wrong on the form, and no second copy or clear text is in the file as far as it was seen.</li>
+<li><i>Africa</i>: the group <i>xjsait</i> has six letters for five, and the first two letters of the word rest on the sense.</li>
+<li><i>His Political Officer</i> is what the key gives. The first contributor reads <i>as Political Officer</i>, which needs two more changed letters.</li>
+</ul>
+<p>No earlier reading or printed edition was found on the web, in the DECODE records held here or in the HCPortal register.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li>Museu da Presid&ecirc;ncia da Rep&uacute;blica, Lisbon, PT/MPR/AAJA/CX233/0094, <a href="https://www.arquivo.museu.presidencia.pt/details?id=168790" rel="noopener">record 168790</a>; the service telegram, CX233/0093, <a href="https://www.arquivo.museu.presidencia.pt/details?id=168789" rel="noopener">record 168789</a>.</li>
+<li>joaocpst-code, <a href="https://github.com/dbourdeau/cyphersolver/issues/3470" rel="noopener">issue #3470</a>, CC BY 4.0.</li>
+<li>tonyhdigital-hub, <a href="https://github.com/dbourdeau/cyphersolver/issues/3475" rel="noopener">issue #3475</a>.</li>
+</ul>
+<p class="muted">Transcription, key, test and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/ferreiragil1916">targets/ferreiragil1916</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

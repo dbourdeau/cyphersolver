@@ -20,7 +20,7 @@ A solver scored letter swaps against Spanish text with the group breaks removed;
 
 ## Transcription doubts
 
-None: every letter is clear on the copy.
+- none: every letter is clear on the copy
 
 ## Remaining gaps
 

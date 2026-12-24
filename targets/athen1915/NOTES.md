@@ -71,6 +71,18 @@ All nine frames were transcribed directly from native-resolution TIFF crops and 
 - 42 groups on 38 lines of the book - blocker: open-codes; the lines have no published value
 - two groups with exchanged figures, `88513` and `21438` - blocker: open-codes; read as `88531` and `21348`
 
+## Transcription doubts
+
+The checks are the contributor's, on the scans of roll 854. The review of PR #3490 did not see the scans.
+
+- `athen1915-01`, "88513" - read: `88513`; checked: image, repeat of the telegram, decode; figures exchanged for `88531` (*ist*)
+- `athen1915-03`, "21438" - read: `21438`; checked: image, repeat of the figures, decode; figures exchanged for `21348` (*sofort*)
+- `athen1915-02`, "qewysuor" - read: `qewysuor`; checked: image, decode; gives *piraes*, a letter is missing
+- `athen1915-02`, "qehsytcz" - read: `qehsytcz`; checked: image, decode; gives *kringb*
+- `athen1915-03`, "gehekf" - read: `gehekf`; checked: image, repeat on f. 448 (`qehekf`), decode; gives *kohl*
+- figures 3 and 8 on the tape (ff. 438, 439, 447) - read: as in `athen1915_messages.tsv`; checked: image, decode; the two look alike
+
+## Notes on the open groups
 
 - **38 unique unpublished Mackensen lines** (`42/367` tokens, `11.4%`): all fall on valid Bukarest pages (`102..844`) and are alphabetically bracketed between neighboring published `ww1ciphers.com` entries; `37/38` are strongly constrained by German syntax and alphabetical position, while **`56284` (`b844-62`, between `Salonik` and `Saß-`) + `15308` (`drop last 3 letters`)** in `athen1915-05` before `, Symi und Budrum besetzt?` remains genuinely open.
 - **Unattested involution letters:** Ciphertext letters `v` and `x` do not occur in these five telegrams (`j -> v` is verified `4x` in ink; `v -> j` and `x`'s partner remain unattested).

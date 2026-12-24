@@ -1495,6 +1495,11 @@ PAGES = [
          blurb='London tells the Governor General of Canada that talks with Washington on the Bering Sea seal fishery can begin. The text was printed in Ottawa in 1891, and it gives all 14 code words; nine more telegrams bring the list to 90. Contributed by Vincent Johansson.',
          quote='&ldquo;instructions commence negotiations for close season&rdquo;',
          rights='Library and Archives Canada, RG 7 G21, vol. 49, via Canadiana H&eacute;ritage (crop on the page); transcriptions and list of code words by Vincent Johansson (OrjanLax345), MIT License (issue #3109)'),
+    dict(slug='figaro1890z', footer_date='December 2026', label='Z. in Le Figaro 1890', year='24 July 1890', y=1890.56, place='Paris', st='solved', stt='external key matched',
+         title='Z.: a love message in Le Figaro, 24 July 1890',
+         blurb='A one-line personal notice in numbers, headed Z. The key Didier M&uuml;ller published for the later notices headed Z 139 gives all five cipher words. Contributed by Vincent Johansson.',
+         quote='&ldquo;Peux pas vivre sans toi.&rdquo;',
+         rights='Text only: Le Figaro, Paris, 24 July 1890, via Gallica (BnF), and Didier M&uuml;ller&rsquo;s crop are linked, not reproduced; key by Didier M&uuml;ller; reading by Vincent Johansson (OrjanLax345), MIT licence (issue #3480)'),
     dict(slug='reyes1890', label='Reyes to Lojero and Garc&iacute;a 1890&ndash;91', year='1890&ndash;1891', y=1890.7, place='Monterrey &rarr; Matamoros', st='solved', stt='read', title='General Bernardo Reyes to Generals Lojero and Garc&iacute;a, 1890&ndash;1891', blurb='Four letterbook letters with short runs of two-digit cipher inside clear Spanish. A key of 48 numbers, rebuilt from the surrounding text, gives 21 of the 22 cipher words: spies among Santiago Montemayor&rsquo;s rebels, an armed band of nearly seventy men crossing the border, a lieutenant who knows bandits across the river.', quote='&ldquo;gavilla tiene cerca de setenta hombres&rdquo;', rights='Sources: CEHM-Carso, Fondo DLI-1, via visor.cehm.org.mx (no image reproduced); transcription, key and reading directed by Craig Vander Galien'),
     dict(slug='figaro1894eet', label='E.e.t. notice in Le Figaro 1894', year='26 August 1894', footer_date='December 2026', y=1894.65, place='Paris', st='partial', stt='known key applied, in part', title='E.e.t.: a request for money in Le Figaro, 1894', blurb='A one-line personal notice in Le Figaro read across five columns, with the route Andrew Epstein published for three other notices. It appears to ask for two hundred francs urgently; three of five words are exact and three letters are conjectural repairs.', quote='&ldquo;Envoie 2 cents fra[n]cs. Urge[nc]e. Ennuy&eacute;e.&rdquo;', rights='Le Figaro, Paris, 1894, via Gallica (BnF); crop and index by Didier M&uuml;ller; route by Andrew Epstein; reading contributed by Craig Vander Galien'),
     dict(slug='redcode1898', label='State Department Red Code telegrams 1896&ndash;98', year='1896&ndash;1898', footer_date='December 2026', y=1898.05, place='Havana, Madrid, Kingston &rarr; Washington', st='solved', stt='existing decipherment',
@@ -2975,6 +2980,11 @@ PAGES = [
          blurb='Hungarian communists to go by sea, Kharkov for talks with Romania, foreign workers, and a message in English taken as John Reed&rsquo;s, in a radio telegram copied by Polish station 9. A columnar transposition of 25 columns, whose order was found from the ciphertext alone; 109 of 185 cipher words are exact. Contributed by Feng-Yi (Hamilton) Wang.',
          quote='&ldquo;For [negotiations] with Romania we propose [Kharkov].&rdquo;',
          rights='Text only: public PDF of the Central Military Archive, Warsaw (CAW-WBH), I.301.8.653, linked, not reproduced; transcription, column order and reading by Feng-Yi (Hamilton) Wang with AI tools (PR #3351)'),
+    dict(slug='alvarez1920', footer_date='December 2026', label='&Aacute;lvarez to Mastache 1920', year='22 April 1920', y=1920.305, place='Iguala &rarr; Chilpancingo', st='partial', stt='external key matched, partial',
+         title='Colonel Ger&oacute;nimo G. &Aacute;lvarez to Trinidad Mastache, 22 April 1920',
+         blurb='On the eve of the rising against President Carranza, a colonel at Iguala wires that five hundred armed men are at Mastache&rsquo;s orders. Deciphered with the table of another telegram of the same day and a second number for each row: 14 of 20 words, one word open. Contributed by Vincent Johansson and tonyhdigital-hub.',
+         quote='&ldquo;Est&aacute;n &oacute;rdenes Vd. quinientos hombres armados.&rdquo;',
+         rights='Text only: the FAPECFT scans (University of New Mexico) are linked, not reproduced; transcription by Vincent Johansson (OrjanLax345), MIT licence (issue #3464); complete reading by tonyhdigital-hub (issue #3476)'),
     dict(slug='tamez1920', footer_date='December 2026', label='Tamez to Calles 1920', year='April [1920]', y=1920.3, place='Nogales &rarr; General Calles', st='partial', stt='external key matched, in part',
          title='E. Tamez to General Plutarco El&iacute;as Calles, Nogales, April [1920]',
          blurb='A telegram in faint pencil, mostly in clear, warning of federal troops sent against General &Aacute;ngel Flores. Only the source of the news is in cipher: the head of a department in Nogales, probably Intelligence, who asked not to be named. Deciphered in part with the typed key sheet filed for the two men; 18 of 22 cipher words sure. Contributed by Andrew Aymeloglu.',
@@ -3293,6 +3303,11 @@ PAGES = [
          blurb='F.-M. Delastelle closed his brochure of 1893 with two sentences in his trifid with two key rounds, the first translated in print, and claimed that the second could not be read from it. Brice Dudout, with Claude Opus 5.5 agents, recovered the whole alphabet and both groupings from the first sentence alone, by treating the two rounds as one shuffle of digits; the key re-enciphers it exactly. The second sentence reads in full, 18 of 18 words: Delastelle&rsquo;s answer to Poe&rsquo;s maxim in The Gold-Bug.',
          quote='&ldquo;La cryptographie nouvelle me semble donner un d&eacute;menti &agrave; cette assertion de l&rsquo;auteur du Scarab&eacute;e d&rsquo;or&rdquo;',
          rights='Images: Biblioth&egrave;que Sainte-Genevi&egrave;ve copy of Cryptographie nouvelle (1893), via the Internet Archive (BR43743), public domain; transcription, key and reading by Brice Dudout with Claude Opus 5.5 agents'),
+    dict(slug='limantour1894', footer_date='December 2026', label='Limantour to Barrera 1894', year='18 January 1894', y=1894.05, place='Mexico City &rarr; Chihuahua', st='solved', stt='key from the ciphertext',
+         title='Limantour to Ventura Barrera, 18 January 1894',
+         blurb='Mexico&rsquo;s finance minister asks Ventura Barrera at Chihuahua to telegraph whatever he learns about the bandits. One letter stands for another, and the nine groups hide the word breaks. Key recovered from the ciphertext alone, all 13 words. Contributed by Luca Di Santo.',
+         quote='&ldquo;S&iacute;rvase tenerme al tanto por tel&eacute;grafo de lo que sepa sobre los bandoleros.&rdquo;',
+         rights='Text only: the CEHM-Carso scan is linked, not reproduced; key and reading by Luca Di Santo with Claude (issue #3487, CC BY 4.0)'),
     dict(slug='ito1894', label='It&ocirc; Miyoji to It&ocirc; Hirobumi 1894&ndash;95', year='1894&ndash;1895', footer_date='December 2026', y=1894.9, place='Japan', st='solved', stt='key from a clear copy in the same file',
          title='It&ocirc; Miyoji to Prime Minister It&ocirc; Hirobumi, telegrams of 20 November 1894 and 14 February 1895',
          blurb='Two cipher telegrams from It&ocirc; Miyoji to the Prime Minister, in the National Diet Library&rsquo;s It&ocirc; Hirobumi Papers (344-5 and 344-7), in a reciprocal substitution of katakana. The table was rebuilt from the clear and cipher copies of Sameshima&rsquo;s telegram of 23 August 1896 filed in the same folder; two entries (&#12501; and &#12511;) were fixed from the telegrams themselves. Both read as continuous Japanese: a draft ordinance on the costs of civil administration, and an opinion on an ordinance for occupied territory. Contributed by Craig Vander Galien with AI tools.',
@@ -4245,6 +4260,11 @@ PAGES = [
          blurb='Fifty-nine telegrams from a ledger of the War Department telegraph office: arrests before the election of 1864, arms for Indiana in a New York store, the search for Booth&rsquo;s papers, Dr. Mudd&rsquo;s attempt to escape. Andrew Beling deciphered them with the department&rsquo;s own code books: 960 of 963 code words. No printed text was found, but the Papers of Grant and of Andrew Johnson were not searched.',
          quote='&ldquo;Send any secret ciphers or other suspicious papers you may find&rdquo;',
          rights='Huntington Library, San Marino, Thomas T. Eckert Papers, mssEC 19, via the Huntington Digital Library (crop on the page); ledger transcription by the volunteers of Decoding the Civil War; decipherment by Andrew Beling with AI agents (PR #3302)'),
+    dict(slug='eckertsent1865', footer_date='December 2026', label='War Department 1863&ndash;65', year='May 1863 to October 1865', y=1865.1, place='Washington &rarr; New York, New Orleans and elsewhere', st='partial', stt='known key, partial',
+         title='Twenty-four War Department telegrams, 1863&ndash;1865',
+         blurb='The cipher found among Booth&rsquo;s papers, Doctor Mudd at Tortugas, a hunt for Surratt, and arrests after the Civil War. Deciphered with the War Department&rsquo;s own code books, 481 of 500 code words. Contributed by Luca Di Santo.',
+         quote='&ldquo;Spires might be put under careful surveillance but not arrested at present, as he may be useful.&rdquo;',
+         rights='Text only: the ledger pages (Huntington Library, Thomas T. Eckert Papers) are linked, not reproduced; ledger text by the volunteers of Decoding the Civil War; Book No. 5 by Brice Dudout; readings and Book No. 4 by Luca Di Santo with Claude (CC BY 4.0)'),
     dict(slug='becker1865', footer_date='December 2026', label='Schoolgirls&rsquo; club statutes 1865', year='1865', y=1865.0, place='Darmstadt (Stadtarchiv)', st='solved', stt='key from the ciphertext',
          title='Statutes of a schoolgirls&rsquo; club, Darmstadt, 1865',
          blurb='Catalogued as a letter in Geheimschrift, the sheet is the playful statutes of a schoolgirls&rsquo; club, signed by seven members. Brice Dudout, with Claude agents, recovered the private sign alphabet from the ciphertext, froze the key and measured it once on a held-out passage (0.8533 against 0.4348 for the best of 200 controls). 101 of 106 words are sure (95.3%); the five others are slips of the writer&rsquo;s pen. The photographs are not reproduced.',
@@ -5176,6 +5196,11 @@ PAGES = [
          title='The Swatow telegram to Sun Yat-sen, 1916',
          blurb='A telegram intercepted by the Japanese Foreign Ministry, in the Chinese telegraph code through a letter condenser. The condenser table was recovered from the ciphertext alone by testing every table of the systematic family known from Yamada&rsquo;s condensers. 41 of about 44 characters are decoded; they report Mo Qingyu&rsquo;s rising at Chaozhou.',
          quote='潮城由莫擎宇獨立。我軍亦光復汕頭。後莫率大隊來，令我退出鎮守府&hellip;'),
+    dict(slug='athen1915', footer_date='December 2026', label='Berlin to Athens 1915&ndash;16', year='November 1915 to January 1916', y=1915.86, place='Berlin &rarr; Athens', st='partial', stt='external key matched, partial',
+         title='Berlin to the military attach&eacute; at Athens, 1915&ndash;1916',
+         blurb='Five telegrams of the German General Staff to neutral Greece: watch the coasts, prepare agents for Syria and Egypt, pass two agents to Sofia. Deciphered with the Mackensen code book published by George Lasry, 367 of 411 groups. Contributed by Vincent Johansson.',
+         quote='&ldquo;Entsendung von Agenten erst auf besonderen Befehl.&rdquo;',
+         rights='Text only: no scan is reproduced; US National Archives, RG 242, T1022, roll 854; code book by George Lasry; transcription and readings by Vincent Johansson (OrjanLax345), MIT licence (PR #3490)'),
     dict(slug='rosamonde1915', label='Rosamonde telegrams', year='1915&ndash;16', y=1915.4, place='Tokyo &harr; Shanghai', st='partial', stt='read in part',
          title='The Rosamonde telegrams: Sun Yat-sen and Soong Ching-ling, 1915&ndash;16',
          blurb='Twenty-two English telegrams between Sun Yat-sen and Soong Ching-ling (&ldquo;Rosamonde&rdquo;), copied for the Japanese Foreign Ministry and never translated. Brice Dudout found them in the JACAR volumes and, with Claude, recovered the key from the cipher alone: a reciprocal letter substitution, twelve swapped pairs with d and p unchanged, used from February 1915 to May 1916. Three telegrams were re-deciphered here from the scans; one group of 9 March 1915, whose middle is partly probable or supplied, and two short groups do not decipher.',
@@ -5248,6 +5273,11 @@ PAGES = [
          blurb='A seven-line message in handwritten symbols, said to come from the Austro-Hungarian Legation in Mexico City for Joe Bolner in San Antonio, seized when Henry Kolbeck and Olga de Visser were detained at Laredo on 14 February 1917; it survives with a torn key strip in Bureau of Investigation case OG 2889 (NARA M1085 roll 302). The Bureau read it in Spanish in 1917, but only one word of that reading is known, and Kolbeck confessed he wrote it himself. A sealed substitution attempt in November 2026 missed: the strip disagrees with the best Spanish key.',
          quote='&ldquo;avantaceran&rdquo;, for abastecer&aacute;n, &ldquo;will supply&rdquo;',
          rights='National Archives (US), RG 65, M1085, via the National Archives Catalog'),
+    dict(slug='ferreiragil1916', footer_date='December 2026', label='Ferreira Gil to Lisbon 1916', year='25 October 1916', y=1916.82, place='Palma, Mozambique &rarr; Lisbon', st='partial', stt='key from the ciphertext, partial',
+         title='General Ferreira Gil to the Ministry of the Colonies, 25 October 1916',
+         blurb='A telegram in English, the only letter cipher among some seventy in its file, presents Major Hayes Sadler as Political Officer with the Portuguese headquarters in East Africa. A Vigen&egrave;re with three letters, recovered from the ciphertext alone. The form is garbled: 36 of 68 words are exact, the sense is complete. Contributed by joaocpst-code, with a second, matching solution by tonyhdigital-hub.',
+         quote='&ldquo;he will be able to give Your Excellency valuable advice and assistance&rdquo;',
+         rights='Text only: the scans of the Museu da Presid&ecirc;ncia da Rep&uacute;blica are linked, not reproduced; transcription, key and reading by joaocpst-code (issue #3470, CC BY 4.0)'),
     dict(slug='damasco1917', footer_date='December 2026', label='Clave Damasco to Di&eacute;guez 1917', year='5 March 1917', y=1917.18, place='Mexico City &rarr; Guadalajara', st='partial', stt='key recovered from the ciphertext alone, partial',
          title='Clave Damasco: a telegram to General Di&eacute;guez, 5 March 1917',
          blurb='The Under-Secretary in charge of the Interior asks General Manuel M. Di&eacute;guez, Governor of Jalisco, to stop the authorities of the sixteenth electoral district from working against a candidate called Joaqu&iacute;n. The 687 numbers use a seven-letter key word that starts again at each passage. Brice Dudout, with Claude, recovered it from the ciphertext alone, and it is DAMASCO, the word in the telegram&rsquo;s own heading. 112 of 119 cipher words are sure; one, perhaps a name, is unresolved.',
@@ -5262,6 +5292,11 @@ PAGES = [
          title='Twenty-two garbled ADFGVX messages of November 1918',
          blurb='German radio messages from the Eastern Front on Schmeh&rsquo;s list of ADFGVX messages that would not decrypt. The keys were published in 2017; the messages fail because letters were lost in transmission. The known keys were applied with a search for up to two garbled blocks: nine messages decrypt (as in the 2017 comment thread), three in part, and ten give nothing under any of the fifteen keys.',
          quote='9 solved &middot; 3 partial &middot; 10 open &middot; best open score &minus;6.9 against &minus;4.4 to &minus;6.0 solved'),
+    dict(slug='weiden1918', footer_date='December 2026', label='Postcard to Betty K&ouml;gner 1918', year='20 May 1918', y=1918.38, place='Weiden &rarr; Mitterteich', st='solved', stt='key from the ciphertext',
+         title='A cipher postcard to Betty K&ouml;gner, Weiden to Mitterteich, 20 May 1918',
+         blurb='A postcard in plain German with nine groups in figures and signs. They hide greetings, the name Anton and a cheer for the towns of Mitterteich and Weiden. Key recovered from the ciphertext alone, 11 of 12 cipher words. Contributed by Vincent Johansson.',
+         quote='&ldquo;Dan la&szlig;en wir Mitterteig und Weiden hogleben.&rdquo;',
+         rights='Text only: the scans of the card (HCPortal 1064, Tobias Schr&ouml;del collection) are linked, not reproduced; transcription, key and reading by Vincent Johansson (OrjanLax345), MIT licence (issue #3463)'),
     dict(slug='kobe1918', label='State Department and Kobe 1918', year='30 Jan&ndash;9 Feb 1918', footer_date='December 2026', y=1918.09, place='Washington &harr; Kobe', st='solved', stt='known key',
          title='The State Department and the consul at Kobe, Red Code telegrams, January&ndash;February 1918',
          blurb='Five numerical telegrams between the Department of State and Robert Frazer Jr., consul at Kobe, on a Japan Chronicle article about a German named August Thyssen. Brice Dudout found them in a sweep of the NARA microfilm and identified the code from the &ldquo;Red&rdquo; marks as the Department&rsquo;s Red Code of 1876; with the codebook and the clerks&rsquo; clear copies 109 of 111 code words read, and two spelled words of the short correction K3 stay open.',
@@ -6840,6 +6875,13 @@ IMAGES['ahsedena1914'] = None
 IMAGES['diaz1911'] = None
 IMAGES['laubenstein1908'] = None
 IMAGES['limantour1898'] = None
+IMAGES['eckertsent1865'] = None
+IMAGES['athen1915'] = None
+IMAGES['alvarez1920'] = None
+IMAGES['ferreiragil1916'] = None
+IMAGES['figaro1890z'] = None
+IMAGES['weiden1918'] = None
+IMAGES['limantour1894'] = None
 IMAGES['cervantes1885'] = None
 IMAGES['chateauneuf1699'] = None
 IMAGES['condestable1675'] = None

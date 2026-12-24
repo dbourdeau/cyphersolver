@@ -55,8 +55,13 @@ Three telegrams of October 1865 (T21-T23) follow a Surratt who had been in Washi
 
 ## Transcription doubts
 
-- The text is that of the volunteers. T11 has "E W Clark" with the page as the contributor reads it; the volunteers have "C W".
-- T09: the volunteers have "where" for "when" in "when & how this is delivered".
+The ledger text is that of the volunteers. The maintainers compared two pages with the images: mssEC 19 p. 373 (T15) and mssEC 18 p. 395 (T20, T21).
+
+- T11, "E W" before Clark - read: `E W`; the volunteers have `C W`; checked: image, decode (by the contributor's AI model)
+- T09, "when" in "when & how this is delivered" - read: `when`; the volunteers have `where`; checked: image, decode (by the contributor's AI model)
+
+## Notes on two readings
+
 - T04: "wells" is Right in the book; numbers written as two code words (harrow pledge = 20 and 6) are given apart in the decoded text.
 - T16: "Please end me" is read with the book, end = direct: "Please direct me".
 
@@ -68,7 +73,12 @@ Three telegrams of October 1865 (T21-T23) follow a Surratt who had been in Washi
 
 ## Escalation
 
-The open words were looked up in the book of their telegram, which has no fitting value. Clear copies may lie in the War Department's press copies (National Archives, RG 107, M473), which were not seen.
+- [x] siblings - the ledgers' other telegrams (`eckertsent1864`): "Albany" is open there too, as a cover name at Baltimore (T48)
+- [x] clear-pages - T17 and T18 have clear copies in print; an answer in clear to T09 (mssEC 12 p. 278, item 7936) is cited in issue #3485. Not opened: the answer to T16 (item 8002) and the War Department's press copies (National Archives, RG 107, M473, roll 90)
+- [x] known-keys - every open word looked up in Books Nos. 1, 2, 4, 5 and 9: Siberia, Topry, stick, Julip, sulton and pause are in none; Salmon (Ferry, Officer), house (Smithfield, light), pump (inflict), Yard (14) and Albany (Beatty J, 4th, 27th) have values that do not fit
+- [x] print - about 450 stored volumes, mostly Official Records, and web searches by the contributor
+- [x] key-rebuild - not needed: the values are written in the books
+- [x] retry - "Yardstick" is Period in Book No. 2, so Yard and stick in T09 may be its two halves; the book does not prove it, and they stay open
 
 ## Prior art
 

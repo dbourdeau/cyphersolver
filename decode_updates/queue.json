@@ -1,6 +1,41 @@
 {
  "_about": "Queue of pending DECODE edits. Add entries via the /writeup skill; build with decode_updates/build.py; set sent:true once edited on DECODE. Brice Dudout agreed on 23 Dec 2026 (issue #3450) that his own transcriptions, keys and readings may go (no images; not geheimschrift1932; breves1610 waits for George Lasry). In shared folders a HOLD that names other people stays until they agree too.",
  "targets": {
+  "eckertsent1865": {
+   "writeup": "https://cyphersolver.com/eckertsent1865.html",
+   "skip": "No DECODE record is named in the notes for the Eckert Papers ledgers.",
+   "hold": "Do not send until the contributor agrees (Luca Di Santo, issues #3453, #3483 and #3485, CC BY 4.0)."
+  },
+  "athen1915": {
+   "writeup": "https://cyphersolver.com/athen1915.html",
+   "skip": "No DECODE record is named in the notes for T1022 roll 854.",
+   "consent": "OrjanLax345 allows DECODE use of the transcriptions and key, MIT License (issue #3427, standing consent of issue #3041)"
+  },
+  "alvarez1920": {
+   "writeup": "https://cyphersolver.com/alvarez1920.html",
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live.",
+   "hold": "Do not send until the contributors agree (Vincent Johansson, issue #3464, MIT licence; tonyhdigital-hub, issue #3476, no licence stated)."
+  },
+  "ferreiragil1916": {
+   "writeup": "https://cyphersolver.com/ferreiragil1916.html",
+   "skip": "No DECODE record found (catalogue vetting, December 2026).",
+   "hold": "Do not send until the contributors agree (joaocpst-code, issue #3470, CC BY 4.0; tonyhdigital-hub, issue #3475)."
+  },
+  "figaro1890z": {
+   "writeup": "https://cyphersolver.com/figaro1890z.html",
+   "skip": "Not a DECODE record: a Le Figaro notice from Müller's archive (catalogue item 8417); no DECODE record to correct.",
+   "hold": "Do not send until the contributor agrees (Vincent Johansson, issue #3480, MIT licence)."
+  },
+  "weiden1918": {
+   "writeup": "https://cyphersolver.com/weiden1918.html",
+   "skip": "On HCPortal (1064); no DECODE record is named in the notes.",
+   "hold": "Do not send until the contributor agrees (Vincent Johansson, issue #3463, MIT licence)."
+  },
+  "limantour1894": {
+   "writeup": "https://cyphersolver.com/limantour1894.html",
+   "skip": "No DECODE record: none for CEHM, Condumex or Limantour in the local DECODE dumps (catalogue vetting, 21-22 Dec 2026).",
+   "hold": "Do not send until the contributor agrees (Luca Di Santo, issue #3487, CC BY 4.0)."
+  },
   "coron1685": {
    "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Luca Di Santo, issue #3454)."
   },
