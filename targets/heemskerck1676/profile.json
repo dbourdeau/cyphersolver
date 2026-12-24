@@ -75,6 +75,42 @@
     "image_quality": "good",
     "notes": "Two transcriptions by two Claude Opus agents, the second blind: 476 of 478 groups the same. No person has checked the numbers."
    }
+  },
+  {
+   "id": "1675-11-25",
+   "read": "read in part",
+   "shelfmark": "Nationaal Archief (The Hague), Staten-Generaal, NL-HaNA 1.01.02 inv. 3950, scan 72 (right page), first page of a piece that runs to scan 80 left",
+   "date": "1675-11-25",
+   "year": 1675,
+   "country": "Netherlands",
+   "route": "States General (The Hague) -> Coenraad van Heemskerck, envoy to Madrid",
+   "places": {
+    "from": "The Hague",
+    "to": "Madrid"
+   },
+   "language": "Dutch",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Already known in clear: the instruction in clear is in the same bundle, scans 61 right to 70 left; found on 23 Dec 2026, after the page had been decoded.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 1017,
+    "distinct": 86,
+    "unit": "code groups",
+    "measured": true,
+    "file": "1675-11-25_instruction/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief image, default size, crops enlarged",
+    "image_quality": "good",
+    "notes": "One transcription by one Claude Opus agent. No person has checked the numbers."
+   }
   }
  ],
  "system": {
@@ -188,6 +224,12 @@
    "kind": "verification",
    "what": "Blind second transcription: 476 of 478 groups. Clear copy found after the freeze (1.01.02 inv. 8585, no. 103), itself transcribed twice: it agrees but for copying slips and small variants (verification/1676-04-06/clear_copy_comparison.md).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Instruction for Heemskerck, inv. 3950, scan 72 right: key.tsv unchanged gives 935 of 955 numbers a value; 95.2% of the decoded letters stand in order in the clear text of scans 61-62 (bar 90%), best of 1,000 shuffled keys 62.6%. Clear text copied by two agents blind to the cipher. 21 three-digit codes and four numbers (25 = w, 28-30 = k) read against it, not tested on another page.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -210,6 +252,11 @@
     "item": "Three-digit codes of the Dutch letters in inv. 387 (scan 0053) and inv. 388",
     "blocker": "not-attempted",
     "detail": "Outside these two documents. All 226 scans of inv. 388 were looked at small: the other cipher passages seen have decipherments of the time."
+   },
+   {
+    "item": "Inv. 3950, scans 73-80: rest of the instruction in cipher",
+    "blocker": "not-attempted",
+    "detail": "The clear text is on scans 62-70. Scan 76 was set aside to test the codes of 1675-11-25_instruction/codes.tsv."
    }
   ],
   "texts": [
@@ -242,6 +289,15 @@
     "holes": 8,
     "note": "Cipher words are the 108 groups of numbers between stops. The eight holes are copying slips, one code outside the key and two disputed numbers; the clear copy of 1676 settles all eight. No person has read it against the image.",
     "summary": "Chièze tells the King that the 40,000 florins a month cover only the bread wagons, that the States cannot carry more, and that delay over the eight regiments asked for by Villahermosa will leave affairs in an inextricable perplexity."
+   },
+   {
+    "doc": "1675-11-25",
+    "transcription": "1675-11-25_instruction/transcription.txt",
+    "decryption": "1675-11-25_instruction/decryption.txt",
+    "contemporary": "1675-11-25_instruction/clear_copy_A.txt",
+    "language": "nl",
+    "state": "decoded, not read",
+    "note": "Mechanical decode of one page; the text is that of the clear copy in the same bundle. No reading or translation was made."
    }
   ],
   "key_file": "key.tsv",
@@ -284,8 +340,15 @@
     "role": "transcription",
     "date": "2026-12-23",
     "note": "Brice Dudout, with Claude Opus agents: transcriptions, and key rebuilt from the glossed sibling."
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1675",
+    "note": "The instruction of 25 November 1675 in clear, NL-HaNA 1.01.02 inv. 3950, scans 61-70.",
+    "published": false
    }
   ],
-  "notes": "No first reading is claimed: both texts were already in clear in the States General archive. This folder adds the key and the transcriptions."
+  "notes": "No first reading is claimed: all three texts were already in clear in the States General archive. This folder adds the key and the transcriptions."
  }
 }

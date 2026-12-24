@@ -1,5 +1,24 @@
 {
  "keys": [
+  {"id": "k-kassel1503", "label": "Kassel 4° Ms. chem. 93: runes for letters", "kind": "rebuilt here", "by": "Jacob Houtrouw (with Claude)", "year": 1503, "note": "20 signs for 18 letters; an early reader’s notes give most values. targets/kassel1503/key.tsv."},
+  {"id": "k-mainz310", "label": "Mainz Hs I 310: vowels and consonants moved one place", "kind": "rebuilt here", "by": "Jacob Houtrouw (with Claude)", "year": 1550, "note": "To read, take the next vowel in a e i o u or the next consonant in b c d f g l m n p r s t. targets/mainz310/key.tsv."},
+  {"id": "k-kassel1548", "label": "Kassel 4° Ms. chem. 30, f. 63r: key of the hidden writing", "kind": "contemporary key", "by": "The key page of the volume", "year": 1548, "note": "In a copy of the early 17th century of a text dated 1548. One sign for one letter, 22 in use; headed “Der Schlussell und Alphabett der verborgenen schrifft”. targets/kassel1548/key.tsv."},
+  {"id": "k-nieuws1896", "label": "Het Nieuws van den Dag, 1896: each letter three steps on", "kind": "rebuilt here", "by": "Luca Di Santo (with Claude)", "year": 1896, "note": "To read, go three letters back: d = a. targets/nieuws1896/key.tsv."},
+  {"id": "k-nieuws1880", "label": "Het Nieuws van den Dag, 1880: alphabet reversed", "kind": "rebuilt here", "by": "Luca Di Santo (with Claude)", "year": 1880, "note": "z = a, y = b, and so on. targets/nieuws1880/key.tsv."},
+  {"id": "k-aftonbladet1873", "label": "Aftonbladet, 1873: each letter one step on, Swedish alphabet", "kind": "rebuilt here", "by": "Luca Di Santo (with Claude)", "year": 1873, "note": "To read, take the letter before in a–v, x, y, z, å, ä, ö; a is ö. targets/aftonbladet1873/key.tsv."},
+  {"id": "k-wolhouden1879", "label": "WOLHOUDEN notices, Rotterdam, 1879–1880: shift of 13", "kind": "rebuilt here", "by": "Luca Di Santo (with Claude)", "year": 1879, "note": "d and k are not moved; the printed ij is one letter and stands for l. targets/wolhouden1879/key.tsv."},
+  {"id": "k-linz1877", "label": "Tages-Post, Linz, 1877: each letter one step back", "kind": "rebuilt here", "by": "Luca Di Santo (with Claude)", "year": 1877, "note": "To read, take the next letter; z is a. ü is written ui. targets/linz1877/key.tsv."},
+  {"id": "k-eckert-book4", "label": "War Department Cipher Book No. 4 (George C. Marshall Foundation, Friedman papers, item 187, section 3)", "kind": "archive key", "by": "US War Department telegraph office", "year": 1865, "note": "Printed list of code words with the meanings written in by hand; typed from the scan by Luca Di Santo’s AI model, about ten entries compared with the scan here. targets/eckertsent1865/work/key_no4.tsv."},
+  {"id": "k-lasry-mackensen", "label": "“Mackensen” Satzbuch, German General Staff code, with its Athens page order (Lasry’s reconstruction, WWI Cipher Repository)", "kind": "scholar's key", "by": "George Lasry", "year": 1915, "note": "Five figures; in the Athens order the last two and the first give the page, the second and third the line. Names in letters exchanged in pairs. Published at ww1ciphers.com/chapter/satzbuch-mackensen."},
+  {"id": "k-martinez1920", "label": "Martínez to Obregón and Mastache, April 1920: table of three rows, 11 to 38", "kind": "rebuilt here", "by": "William L. L. Williams V (with Anthropic Claude)", "year": 1920, "note": "Second figure the column, first the row: a d g j n p s v z / b e h k m q t x / c f i l o r u y. The copies to Obregón and Mastache exchange m and n. targets/martinez1920/key.tsv."},
+  {"id": "k-ferreiragil1916", "label": "Ferreira Gil’s English telegram, October 1916: Vigenère ZXR", "kind": "rebuilt here", "by": "joaocpst-code (with Antigravity); the same key found separately by tonyhdigital-hub", "year": 1916, "note": "Add 1, 3 and 9 to the cipher letters in turn. targets/ferreiragil1916/key.tsv."},
+  {"id": "k-muller-z139", "label": "Didier Müller's table Z139 [2302] (Le Figaro archive): letters without w numbered from l = 1 to k = 25", "kind": "scholar's key", "by": "Didier Müller", "year": 1890, "note": "Published at apprendre-en-ligne.net/crypto/Figaro/codes.php for the notices headed Z 139, from 5 October 1890."},
+  {"id": "k-weiden1918", "label": "Postcard to Betty Kögner, 1918: figures and signs for letters", "kind": "rebuilt here", "by": "Vincent Johansson (with Google Gemini)", "year": 1918, "note": "17 signs; 2 = e, + = i, - = n; the root sign stands for t, h and l. targets/weiden1918/key.tsv."},
+  {"id": "k-limantour1894", "label": "Limantour to Ventura Barrera, January 1894: 18 letters for 18 letters", "kind": "rebuilt here", "by": "Luca Di Santo (with Claude)", "year": 1894, "note": "Simple substitution; e, f, m, n, t and u stand for themselves. The key agreed in August 1893 was not found. targets/limantour1894/key.tsv."},
+  {"id": "k-coron1685", "label": "Letter from the siege of Coron, 1685: corner shapes with marks", "kind": "rebuilt here", "by": "Luca Di Santo (with Claude)", "year": 1685, "note": "One sign for one letter, 18 signs: four corner positions with a mark inside. Recovered from 139 signs without a crib. targets/coron1685/key.tsv."},
+  {"id": "k-lichtenthal77", "label": "Karlsruhe Lichtenthal 77 f. 246v, line 2: vowel shift a→b e→f i→k o→p u→x", "kind": "rebuilt here", "by": "Luca Di Santo (with Claude)", "year": null, "note": "15th century. Line 2 only; line 1 is in invented signs with another key, not recovered. targets/lichtenthal77/key.tsv."},
+  {"id": "k-cgm734", "label": "Munich Cgm 734 ff. 211v–212r: vowel shift a→b e→f i→k o→p u→x", "kind": "archive key", "by": "Catalogue of the Bayerische Staatsbibliothek", "year": 1475, "note": "Late 15th century. Rule explained in the library’s catalogue; b also stands for w. targets/cgm734/key.tsv."},
+  {"id": "k-marburg22", "label": "Marburg Ms. 22 f. 106v: vowel shift a→b e→f i→k o→p u→x", "kind": "rebuilt here", "by": "Luca Di Santo (with Claude)", "year": 1535, "note": "Year probable. The other letters stand for themselves; b, f, k, p and x also. targets/marburg22/key.tsv."},
   {
    "id": "k-arabe2698",
    "label": "Key to the script called Rayhan by al-Shabramallisi, BnF Arabe 2698 f. 75v (key.tsv)",
@@ -10094,6 +10113,14 @@
    "note": "The ordinary Arabic letter-number table (alif 1 to ghayn 1000). A digit gives the figure and the loops at its foot the power of ten: none, one, two or three. The letter values are common knowledge; the meaning of the loops was worked out here with an early reader's glosses in the manuscript in view, so the key counts as recovered from adjacent plaintext. The year is that of the copy. targets/ljs441/key.tsv."
   },
   {
+   "id": "k-arabe1224",
+   "label": "Key to the signs of BnF Arabe 1224, ff. 142r-241v (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Claude (AI model) for Daniel Bourdeau",
+   "year": null,
+   "note": "31 signs, one letter each, a few letters with two shapes. targets/arabe1224/key.tsv."
+  },
+  {
    "id": "k-arabe2357",
    "label": "Key to the signs of the treasure tract in BnF Arabe 2357, ff. 12r-58v (key.tsv)",
    "kind": "rebuilt here",
@@ -10103,6 +10130,29 @@
   }
  ],
  "links": [
+  {"key": "k-kassel1503", "target": "kassel1503", "how": "rebuilt from", "note": "Values from the early notes and the clear Latin; 51 of 55 cipher words."},
+  {"key": "k-mainz310", "target": "mainz310", "how": "rebuilt from", "note": "Key recovered from the ciphertext alone; 18 of 19 words."},
+  {"key": "k-kassel1548", "target": "kassel1548", "how": "read unchanged", "note": "195 of 200 cipher words."},
+  {"key": "k-nieuws1896", "target": "nieuws1896", "how": "rebuilt from", "note": "Key recovered from the ciphertext alone; 71 of 89 words."},
+  {"key": "k-nieuws1880", "target": "nieuws1880", "how": "rebuilt from", "note": "Key recovered from the ciphertext alone; 9 of 11 words as printed."},
+  {"key": "k-aftonbladet1873", "target": "aftonbladet1873", "how": "rebuilt from", "note": "Key recovered from the ciphertext alone; all 15 coded words."},
+  {"key": "k-wolhouden1879", "target": "wolhouden1879", "how": "rebuilt from", "note": "Key recovered from the ciphertext alone; 391 of 429 words."},
+  {"key": "k-linz1877", "target": "linz1877", "how": "rebuilt from", "note": "Key recovered from the ciphertext alone; 423 of 431 words."},
+  {"key": "k-eckert-book1", "target": "eckertsent1865", "how": "read unchanged", "note": "5 telegrams, 80 of 84 code words."},
+  {"key": "k-eckert-book2", "target": "eckertsent1865", "how": "read unchanged", "note": "3 telegrams, 49 of 56 code words."},
+  {"key": "k-eckert-book4", "target": "eckertsent1865", "how": "read unchanged", "note": "3 telegrams, 71 of 78 code words."},
+  {"key": "k-eckert-book5", "target": "eckertsent1865", "how": "read unchanged", "note": "9 telegrams, 251 of 252 code words."},
+  {"key": "k-eckert-book9", "target": "eckertsent1865", "how": "read unchanged", "note": "4 telegrams, 30 of 30 code words."},
+  {"key": "k-lasry-mackensen", "target": "athen1915", "how": "partial", "note": "Athens page order; 367 of 411 groups in five telegrams; two pages and two letter pairs added by the contributor"},
+  {"key": "k-martinez1920", "target": "alvarez1920", "how": "adapted", "note": "copy to Mastache, with a second number for each row and 25 also for i; 14 of 20 words"},
+  {"key": "k-ferreiragil1916", "target": "ferreiragil1916", "how": "rebuilt from", "note": "Key recovered from the ciphertext alone; 36 of 68 words and 310 of 358 letters exact."},
+  {"key": "k-muller-z139", "target": "figaro1890z", "how": "read unchanged", "note": "notice of 24 July 1890, headed only Z.; 5 of 5 cipher words"},
+  {"key": "k-weiden1918", "target": "weiden1918", "how": "rebuilt from", "note": "Key recovered from the ciphertext alone; 11 of 12 cipher words."},
+  {"key": "k-limantour1894", "target": "limantour1894", "how": "rebuilt from", "note": "Key recovered from the ciphertext alone; 13 of 13 words."},
+  {"key": "k-coron1685", "target": "coron1685", "how": "rebuilt from", "note": "Key recovered from the ciphertext alone; 22 of 28 cipher words."},
+  {"key": "k-lichtenthal77", "target": "lichtenthal77", "how": "rebuilt from", "note": "Line 2 only, nine words; line 1 is open."},
+  {"key": "k-cgm734", "target": "cgm734", "how": "read unchanged", "note": "The rule of the library’s catalogue; 157 of 162 words."},
+  {"key": "k-marburg22", "target": "marburg22", "how": "rebuilt from", "note": "Key recovered from the ciphertext alone; 52 of 54 words."},
   {
    "key": "k-arabe2698",
    "target": "arabe2698",
@@ -16996,6 +17046,12 @@
    "note": "93 of 99 coded words; the second alphabet of ff. 20r and 21r is a different key, not recovered."
   },
   {
+   "key": "k-arabe1224",
+   "target": "arabe1224",
+   "how": "rebuilt from",
+   "note": "rebuilt from the names of suras on ff. 240v-241v and the incense list of f. 215v"
+  },
+  {
    "key": "k-arabe2357",
    "target": "arabe2357",
    "how": "rebuilt from",
@@ -17033,6 +17089,21 @@
   }
  ],
  "source_links": [
+  {"source": "s-cyphersolver", "key": "k-kassel1503"},
+  {"source": "s-cyphersolver", "key": "k-mainz310"},
+  {"source": "s-cyphersolver", "key": "k-nieuws1896"},
+  {"source": "s-cyphersolver", "key": "k-nieuws1880"},
+  {"source": "s-cyphersolver", "key": "k-aftonbladet1873"},
+  {"source": "s-cyphersolver", "key": "k-wolhouden1879"},
+  {"source": "s-cyphersolver", "key": "k-linz1877"},
+  {"source": "s-lasry", "key": "k-lasry-mackensen"},
+  {"source": "s-cyphersolver", "key": "k-martinez1920"},
+  {"source": "s-cyphersolver", "key": "k-ferreiragil1916"},
+  {"source": "s-cyphersolver", "key": "k-weiden1918"},
+  {"source": "s-cyphersolver", "key": "k-limantour1894"},
+  {"source": "s-cyphersolver", "key": "k-coron1685"},
+  {"source": "s-cyphersolver", "key": "k-lichtenthal77"},
+  {"source": "s-cyphersolver", "key": "k-marburg22"},
   {
    "source": "s-cyphersolver",
    "key": "k-arabe2698"
@@ -20205,6 +20276,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-ljs441"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-arabe1224"
   },
   {
    "source": "s-cyphersolver",

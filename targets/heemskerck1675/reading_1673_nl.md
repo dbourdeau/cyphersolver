@@ -2,7 +2,7 @@
 
 Cipher words between asterisks; the rest is in clear on the sheet. Numbers in square brackets are open codes. [113] is the Emperor and [121] the Elector of Brandenburg, by glosses of the time (see NOTES.md). (?) = a doubtful number.
 
-T'geen de *Baron de Goes* hier ten hove van gelycke heeft geadverteert, aengaende de goede inclinatie die deselve was bespeurende *in de* [121], om *wederom in de partye*(?) *van* [113] te komen.
+T'geen de *Baron de Goes* hier ten hove van gelycke heeft geadverteert, aengaende de goede inclinatie die deselve was bespeurende *in de* [121], om *wederom in de partye van* [113] te komen.
 
 [...] sodaenigh een gedeelte *in de subsidien*, als men soude mogen overeen komen.
 

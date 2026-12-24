@@ -44,7 +44,7 @@ Transcription by Anthropic Claude from the PDF at 300 dpi. One reader, not blind
 
 ## Escalation
 
-- [x] siblings -; the two copies were read against each other; 11827 on PDF 49 uses another system
+- [x] siblings -; the two copies were read against each other; 11827 on PDF 49 uses the table of the copy to Mastache, with two numbers for each row ([alvarez1920](../alvarez1920/NOTES.md), issue #3464)
 - [x] clear-pages -; PDF 45-50 looked at, no decipherment
 - [x] known-keys -; not needed, the key comes out of the text
 - [x] print -; see PRIOR_ART.md

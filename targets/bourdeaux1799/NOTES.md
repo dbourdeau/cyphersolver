@@ -149,7 +149,7 @@ Re-checked in the maintainer review of 8 Dec 2026 (issue #1516): inv. 363 and in
 
 - 0224R, second part (42 groups) builds no sentence: blocker `too-short` (no clear copy, 78 groups, many codes absent from the key).
 - 0224R sure-word count: settled 6 Dec 2026 at 15 of about 67 word units (0.22, not the 0.09 of review round 10). The nine words behind `fable-HIGH` labels (zyn, met, geschreven, ik, dezelve, te, ter, van, der) use codes that also stand with the same value in `validation/TABLE-entrainement-v3.tsv` (aligned from the clear copies, rule H), so the key gives them. Still below the read bar. Blocker for more: `no-key-material` (more aligned pairs to test codes that rest on one occurrence).
-- The key is validated on one short letter (L0198, 171 groups, passed barely). A second held-out test with the extended Berlin table (`dudout/berlin-table/`, N° 26 of inv. 256, 7 Dec 2026) also passed barely (40 words, at the minimum). A longer held-out letter would make it firmer.
+- The key is validated on one short letter (L0198, 171 groups, passed barely). A second held-out test with the extended Berlin table (`dudout/berlin-table/`, N° 26 of inv. 256, 7 Dec 2026) also passed barely (40 words, at the minimum). A longer held-out passage, the end of N° 27 of inv. 256 (scans 0325R-0327L), was measured on 23 December 2026 when its clear copy was found next to it: 0.848 on the main part (bar 0.85, failed by one word), 0.885 on the whole (122 words).
 - The physical check (do the inner faces of the sheet show browned lemon-juice writing?) needs the original: blocker `physical-access`.
 - The 0224R scan has 3 groups with the double-stroke mark that the measuring script skips (78 counted, 81 in the file).
 

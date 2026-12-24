@@ -168,7 +168,7 @@ words, at most 2 holes) once the scan is checked.
 ## Escalation
 
 - [x] siblings: the glossed folios 139r and 139v of the same volume give du, moufty, qui, de (contributor); the rest of the volume's cipher not worked
-- [x] clear-pages: 1699, the period decipherment stands on the leaf itself; 1693, the machine-read text of inv. 11691 searched, none (beling/NOTES.md). The received originals (Correspondance politique, Turquie) not looked for
+- [x] clear-pages: 1699, the period decipherment stands on the leaf itself; 1693, the machine-read text of inv. 11691 searched, none (beling/NOTES.md); neighbouring views opened on 23 Dec 2026 (0242, 0243, 0250, 0251), none found. A postscript on 0243 right announces these copies, passed on by the English minister. The received originals (Correspondance politique, Turquie) not looked for
 - [n/a] known-keys: the period decipherment is on the page; not the 1691-94 code of chateauneuf1691
 - [x] print: catalogue 7127 vetting found no edition of the passage
 - [n/a] key-rebuild: the reading is the period gloss, not a rebuilt key

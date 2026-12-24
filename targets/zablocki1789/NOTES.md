@@ -1,8 +1,21 @@
 # Zabłocki 1789: sixteen despatches from Berlin, 17 October to 22 December 1789
 
+> **Correction, 24 December 2026.** All sixteen despatches were **already known in clear**. Warsaw clear copies of the time are in ZbPop 423,
+> scans 246-340: No 48 on 246-247, No 50 (dated 24 October, no number) 255-256, 51 on 268-271, 52 on 272-275, 53 on 276-278, 54 on 282-285, 55 on 288-290,
+> 56 on 291-295, 57 on 297-301, 58 on 306-307, 59 on 308-310, 60 on 315-318, 61 on 321-322, 62 on 323-325, 63 on 326-329, 64 on 339-340.
+> We had opened that unit only from scan 517 on, for the King's letters, and wrote that a clear copy existed for No 65 alone. That was wrong.
+> Headings agree for all sixteen. The bodies were compared too: one AI copyist transcribed the first and last scan of each copy, and a script set them
+> against our decryptions (`verification/clear423/BODIES.txt`). Fifteen agree on at least one scan (best scan of each: 0.69 to 0.94 of the letters, against at most 0.28 with any other
+> despatch). The scans that do not agree are the beginning of No 48, which we never transcribed, the first scan of No 53, and both scans of No 57, whose cipher text begins after a
+> passage in ordinary script; for No 57 scans 298-299 were read by eye and follow our reading. No published reading was changed.
+> **Full comparison, same day** (`verification/clear423/RESULTS_16.md`): the clear copies are now transcribed in full by two blind copyists. All sixteen despatches pass the 65 % line, with 80.1 to 87.2 % of the groups matched.
+> About 94 % of the words our readers left unmarked are right. The states stay as they are. **Erratum, 24 December 2026:** the shares of Nos 59 and 63 were published as 0.854 and 0.833.
+> A line of reader H's notes had been counted as text. They are 0.843 and 0.831, and the words common to both readers are 0.780 and 0.786, not 0.674 and 0.734. The table below, `profile.json` and `READ_SHARE.tsv` are corrected; no state changes.
+> They correct details: No 57 has "en uniformes" where the key gave "en Turcs".
+
 **Status: decoded, not read (all sixteen).** The key is not ours: it is Malcolm McBratney's
-key v8 (`targets/zablocki1780/key/v8`), used unchanged. What is new here is the transcription of these despatches, their decryption
-with that key, and AI working readings. No person has checked any of it.
+key v8 (`targets/zablocki1780/key/v8`), used unchanged. What is ours is the transcription of the cipher, its decryption
+with that key, and AI working readings; the text itself was deciphered at Warsaw at the time. No person has checked any of it.
 
 * Correspondents: Bernard Zabłocki, Polish resident at Berlin, to King Stanisław August. Catalogue 424.
 * Source: AGAD Warsaw, Zbiór Popielów 13, scans 377-427 (IMAGES.md). Before October 1789 the volume uses other codes.
@@ -11,6 +24,9 @@ with that key, and AI working readings. No person has checked any of it.
 * Prior work not consulted: Maciej Kucharski, *Działalność dyplomacji polskiej w Berlinie w latach 1788-1792* (Katowice 2000),
   known to us only through Zbigniew Anusik's review (*Przegląd Nauk Historycznych* 2/1, 2003, pp. 207-233), which discusses Zabłocki.
   It may use these despatches. Also open: Szachno 1937, Dembiński 1902, Kalinka. So nothing here is called unpublished.
+* Lot 3 (24 December 2026): five test passages of 1787-1789 from the scans before 377. See `lot3/NOTES.md`.
+* Lot 4 (24 December 2026): Malcolm McBratney's key B completed from Zabłocki's despatches of 1788-1789 and their Warsaw clear copies; test passages of 1787-1788 frozen, not decoded. See `lot4/NOTES.md`.
+* Searches of 24 December 2026, by a colleague of this project: DECODE has no record for "Zablocki", "Popiel" or "AGAD"; two web searches found no edition of these despatches. Łojek (*Przegląd Historyczny*, 1962) names him Bernard (Bernhard) Zabłocki, minister resident at Berlin in 1789, as reported to us; not checked in the article.
 
 ## Results
 
@@ -30,11 +46,11 @@ give it alike and unmarked.
 | No 56 | 11-21 | 399-403 | 1495 | 0.1609 | 0.0190 | 0.793 | 0.834 | 0.744 | **0.793** |
 | No 57 | 11-24 | 404-408 | 1075 | 0.1555 | 0.0212 | 0.835 | 0.847 | 0.778 | **0.835** |
 | No 58 | 12-01 | 410-411 | 438 | 0.1962 | 0.0348 | 0.83 | 0.862 | 0.793 | **0.830** |
-| No 59 | 12-05 | 412-413 | 746 | 0.1978 | 0.0300 | 0.861 | 0.854 | 0.674 | **0.854** |
+| No 59 | 12-05 | 412-413 | 746 | 0.1978 | 0.0300 | 0.861 | 0.843 | 0.780 | **0.843** |
 | No 60 | 12-08 | 414-415 | 915 | 0.1868 | 0.0255 | 0.832 | 0.845 | 0.797 | **0.832** |
 | No 61 | 12-12 | 416-417 | 599 | 0.2088 | 0.0340 | 0.848 | 0.852 | 0.794 | **0.848** |
 | No 62 | 12-15 | 418-419 | 694 | 0.1806 | 0.0364 | 0.848 | 0.866 | 0.820 | **0.848** |
-| No 63 | 12-19 | 420-423 | 1420 | 0.1690 | 0.0262 | 0.848 | 0.833 | 0.734 | **0.833** |
+| No 63 | 12-19 | 420-423 | 1420 | 0.1690 | 0.0262 | 0.848 | 0.831 | 0.786 | **0.831** |
 | No 64 | 12-22 | 424-425 | 672 | 0.1883 | 0.0315 | 0.838 | 0.868 | 0.805 | **0.838** |
 | No 65 | 26 Dec | 426-427 | 407 | (char) 0.9140 | 0.2645 | | | | control, already in clear |
 
@@ -112,7 +128,7 @@ his brother-in-law Prince Jabłonowski. Zabłocki was the King's own corresponde
 ## Remaining gaps
 
 * Holes are mostly codes with no value in key v8 and guesses by the readers. The pairs of the King's letters were not used to add values.
-* Clear French passages inside Nos 53, 54, 56, 57 and 59 to 64 are marked, not transcribed.
+* Clear French passages inside Nos 53, 54, 56, 57 and 59 to 64 are marked, not transcribed from the original; the whole text is in the Warsaw clear copies (`verification/clear423/clear_No*.txt`).
 * Scan 376, the beginning of No 48, was not transcribed. The King's letters on scans 545-550, 552, 555 and 557 were seen as thumbnails
   only, 558-573 not opened.
 * No human check, no `reading_review`. The two raw readings of each piece were not merged.

@@ -1,0 +1,50 @@
+{
+ "key": "../../jablonowski1791/key/key_B_v3.tsv",
+ "tx": "scorer_P2d_tx.txt",
+ "clear_letters": 4965,
+ "groups_all": 592,
+ "groups_scored": 566,
+ "SP_min1": {
+  "hits": 317,
+  "scored": 566,
+  "R": 0.5601,
+  "matched_letters": 775
+ },
+ "SP_min3": {
+  "hits": 118,
+  "scored": 356,
+  "R": 0.3315,
+  "matched_letters": 429
+ },
+ "SPT_min1": {
+  "hits": 387,
+  "scored": 566,
+  "R": 0.6837,
+  "matched_letters": 974
+ },
+ "SPT_min3": {
+  "hits": 154,
+  "scored": 311,
+  "R": 0.4952,
+  "matched_letters": 577
+ },
+ "valued_SP": 337,
+ "controls_seed20261112": {
+  "real_hits": 317,
+  "key_shuffle_max": 166,
+  "key_shuffle_mean": 130.5,
+  "key_rank": 1,
+  "cipher_shuffle_max": 193,
+  "cipher_shuffle_mean": 179.94,
+  "cipher_rank": 1
+ },
+ "controls_seed7": {
+  "real_hits": 317,
+  "key_shuffle_max": 164,
+  "key_shuffle_mean": 130.54,
+  "key_rank": 1,
+  "cipher_shuffle_max": 193,
+  "cipher_shuffle_mean": 179.96,
+  "cipher_rank": 1
+ }
+}

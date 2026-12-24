@@ -6,11 +6,11 @@
   {
    "id": "turin",
    "read": "read",
-   "shelfmark": "Nationaal Archief, The Hague, 1.01.02 (Staten-Generaal), inv. 11718, scans 403-404",
+   "shelfmark": "Nationaal Archief, The Hague, 1.01.02 (Staten-Generaal), inv. 11718, scans 402-405",
    "date": "24 May 1710",
    "year": 1710,
    "country": "Netherlands",
-   "route": "Vander Meer, Turin -> States General, The Hague",
+   "route": "Vander Meer, Turin -> a \"Wel Edele Gestrenge Heer\" (not named), The Hague",
    "places": {
     "from": "Turin",
     "to": "The Hague"
@@ -26,17 +26,17 @@
     "partial": false
    },
    "length": {
-    "tokens": 306,
-    "distinct": 169,
+    "tokens": 361,
+    "distinct": 179,
     "unit": "code groups",
     "measured": true,
     "file": "transcription/turin.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "Nationaal Archief images, 2000 pixels; not in this repository",
+    "source": "Nationaal Archief images, 5000 pixels; not in this repository",
     "image_quality": "good",
-    "notes": "One reading, by an agent who knew the clear text. Scans 402 and 405 of the same letter not included."
+    "notes": "First copy (scans 403-404, 2000 pixels) by an agent who knew the clear text; read again on 24 Dec 2026 at 5000 pixels by two agents without key or clear: the 306 groups confirmed (6,52 at T2.38 open to doubt), 55 groups added from scans 402 and 405."
    }
   },
   {
@@ -122,24 +122,24 @@
    "width": "1-3",
    "separation": "spaces"
   },
-  "distinct_symbols": 291,
+  "distinct_symbols": 294,
   "homophones": {
    "used": true
   },
   "nomenclator": {
    "present": true,
-   "entries": 288,
+   "entries": 293,
    "kinds": [
     "common words",
     "syllables",
     "names"
    ],
-   "unread_groups": 3
+   "unread_groups": 1
   },
   "key_order": "partly alphabetical",
   "word_division": "none",
   "sibling_key": "All three documents use the same table: the key of 1710 covers 157 of the 220 groups of 1708, 154 fit the clear text; the key of 1708-1710 gives 356 of 387 letters in order in the clear text of 1706. DECODE record 2804 (key, van der Meer 1723) not compared.",
-  "notes": "entries counts 181 sure and 107 probable values, single letters included.",
+  "notes": "entries counts 187 sure and 106 probable values, single letters included.",
   "diacritics": {
    "used": true
   },
@@ -163,13 +163,14 @@
   "tools": [
    "verification/align.cpp",
    "verification/check_key.py",
-   "verification/check_1706.py"
+   "verification/check_1706.py",
+   "verification/check_1710_new.py"
   ],
   "models": [
    "claude-opus-5-6"
   ],
   "first_date": "2026-12-22",
-  "last_date": "2026-12-23"
+  "last_date": "2026-12-24"
  },
  "solution": [
   {
@@ -251,6 +252,22 @@
    "kind": "literature search",
    "what": "DECODE public list (Meer, 4151, Savoy): only record 2804, already named; the search for 11711 gave an empty page. Hill, Diplomatic Correspondence (1845), machine text: no copy of the resolution found; the accounts name the credit at Geneva.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "Letter of 1710 read again on 5000-pixel scans by two agents without key or clear text: the 306 groups confirmed; 55 groups added from scans 402 and 405, so that the letter is complete.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Published key, unchanged, on the two passages of 1710 never copied before: 64 of 65 letters in order in the clear text (0.985), best of 200 permuted keys 0.431, mean 0.295. Afterwards 38, 170, 177, 179 and 216 given a value: 294 groups, 187 sure, 106 probable, 1 without a value.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -259,7 +276,7 @@
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Key rebuilt from the clear text of the time: between the lines for 1708 and 1710, in the minute on the page before for 1706; the texts come from there, not from the key.",
   "first_break": false,
-  "key_evidence": "Constant values under the clear text, against 200 shuffled controls; the key of 1710 fits the letter of 1708, and the key of both fits the resolution of 1706; alphabetical order of the words.",
+  "key_evidence": "Constant values under the clear text, against 200 shuffled controls; the key of 1710 fits the letter of 1708, and the key of both fits the resolution of 1706, and the key of all three fits two passages of 1710 not copied before; alphabetical order of the words.",
   "contribution": [
    "transcription",
    "key recovered"
@@ -290,9 +307,9 @@
   ],
   "gaps": [
    {
-    "item": "48, 170 and 179",
+    "item": "48",
     "blocker": "no-key-material",
-    "detail": "value not settled by the clear text of these three documents; the letter of 1707 (inv. 11713) may give them"
+    "detail": "value not settled by the clear text of these three documents; the letter of 1707 (inv. 11713) may give it"
    },
    {
     "item": "157, 175 and 72^; 192 at T2.22, 119 at M4.20, 88 at M2.1; 3, 6, 7, 61, 102 once each in 1706",
@@ -309,10 +326,10 @@
     "contemporary": "transcription/turin_contemporary_clear.txt",
     "language": "nl",
     "state": "read",
-    "summary": "Vander Meer reports on a plan for a rising in Dauphiné: an agent to go back to Geneva, money for arms and powder, and how long the people there could hold out. Clear text of the time.",
+    "summary": "Vander Meer reports on an officer's proposal to stir up a rising in Dauphiné: an agent to go back to Geneva, money for arms and powder, how long the people there could hold out, and what order to keep among those who take up arms. Clear text of the time.",
     "reading": "reading/turin.md",
     "translation": "reading/turin_en.md",
-    "reading_review": {"grade": "A", "by": "PR review of #3129 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Continuous, sensible Dutch and a faithful English translation. The text is the clear text of the time, not a reading from the rebuilt key. Turin letter: register scan 403 opened; the groups and clear words of the passages on it agree with the transcription."},
+    "reading_review": {"grade": "A", "by": "PR review of #3461 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "The whole letter, with the passages T0 and T9 added in #3461: continuous, sensible Dutch and a faithful English translation. The text is the clear text of the time, not a reading from the rebuilt key. Scans 402 (right page) and 405 (left page) opened: all 55 new groups and the clear words above them agree with the transcription; scan 403 was opened for #3129."},
     "note": "The reading file gives the clear text of the time: already solved then, not read here. The decryption file is the unedited output of a key taken from the same text."
    },
    {
