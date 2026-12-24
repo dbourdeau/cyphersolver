@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "target": "brodowski1921no570",
+  "title": "Stefan Brodowski and Viktor Kopp to Georgy Chicherin and Maxim Litvinov, Berlin to Moscow, 24 June 1921: SWET Radiogram Nr 570 on diplomatic courier Theodor Nette's departure via Reval and visas for Italian delegates Maffi, Riboldi, and Lazzari (CAW-WBH I.301.8.660/3 pp. 89-90, catalogue 9060)",
+  "documents": [
+    {
+      "id": "caw-660-3-p89-90-cat9060",
+      "read": "read in part",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 89-90",
+      "date": "1921-06-24",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin -> Moscow",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "No contemporary decipherment or Polish Cipher Bureau worksheet accompanies PDF pp. 89-90 in I_301_8_660_3.pdf."
+      },
+      "length": {
+        "tokens": 94,
+        "distinct": 94,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703190748id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_3.pdf#page=89",
+        "image_quality": "good",
+        "notes": "Transcribed directly from archival renders of Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 89-90, preserving all 94 groups verbatim including opener 28446 and periodic 25-group counters."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "transposition",
+      "superencipherment"
+    ],
+    "summary": "Soviet NKID SWET 2-digit substitution table (frozen SHA-256 7d0a1868a085... from targets/swet1921/key.tsv) superenciphered by 19-column SWET Order 082 permutation [5, 0, 2, 6, 17, 18, 3, 10, 11, 14, 9, 15, 1, 7, 8, 13, 16, 12, 4] over 430 payload digits (215 pairs), framed with opener 28446, 25-group counters, 10 early indicator digits (digit 3 of body groups 1-10), 2 late indicator groups, and 0 terminal zero fill digit(s).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged (zero cells modified) together with 19-column SWET Order 082 permutation [5, 0, 2, 6, 17, 18, 3, 10, 11, 14, 9, 15, 1, 7, 8, 13, 16, 12, 4]."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "not found",
+      "where": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (David Oranchak, 21 December 2026, linked from issue #3005)",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 22 Dec 2026: transcribed 94 groups from I_301_8_660_3.pdf pp. 89-90, aligned 25-group counters and dual SWET decimal indicators, applied 19-column SWET Order 082 permutation [5, 0, 2, 6, 17, 18, 3, 10, 11, 14, 9, 15, 1, 7, 8, 13, 16, 12, 4] with unchanged targets/swet1921/key.tsv, and executed three 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-22",
+    "last_date": "2026-12-22"
+  },
+  "solution": [
+    {
+      "date": "2026-12-22",
+      "kind": "transcription",
+      "what": "Transcribed all 94 5-digit groups and clear radio dockets from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 89-90.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "hypothesis",
+      "what": "Verified SWET 25-group counter intervals and dual decimal indicators identifying Order 082 (width 19) and 430 payload digits (215 pairs, terminal zero fill = 0).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "sibling key",
+      "what": "Deciphered 430 payload digits via 19-column SWET Order 082 permutation [5, 0, 2, 6, 17, 18, 3, 10, 11, 14, 9, 15, 1, 7, 8, 13, 16, 12, 4] and Craig Vander Galien's unchanged targets/swet1921/key.tsv table, recovering 39/51 exact words (76.47%) and 203/215 exact scored pairs (94.4%).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "control",
+      "what": "Three 5,000-trial random permutation controls: table permutation/redeal (z = 4.29, 0/5000 exceedances), 19-column transposition permutation (z = 7.28, 0/5000 exceedances), and 430-digit stream permutation (z = 7.36, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "not applicable",
+    "method": "read with known key",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 19-column SWET Order 082 permutation [5, 0, 2, 6, 17, 18, 3, 10, 11, 14, 9, 15, 1, 7, 8, 13, 16, 12, 4]; 39 of 51 cipher words are exact (76.47%, 203/215 scored pairs exact = 94.4%, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "sender or date identified"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-22",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (39/51 exact words = 76.5%, 203/215 exact pairs = 94.4%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 4.29 / 7.28 / 7.36, 0/5000 exceedances)."
+    },
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-14",
+        "note": "Frozen SWET substitution table (targets/swet1921/key.tsv, SHA-256 7d0a1868a085...) and SWET framing/indicator specification plus SWET Order 082 permutation"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 89-90"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #9060"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-22",
+        "note": "Transcribed 94 groups from I_301_8_660_3.pdf pp. 89-90, aligned SWET counters and dual indicators, applied 19-column SWET Order 082 permutation [5, 0, 2, 6, 17, 18, 3, 10, 11, 14, 9, 15, 1, 7, 8, 13, 16, 12, 4] with frozen targets/swet1921/key.tsv, established the reading and historical context, and built replay and 5,000-trial controls (with AI assistance (Gemini))"
+      },
+      {
+        "who": "oranchak",
+        "role": "prior solution",
+        "date": "2026-12-21",
+        "note": "David Oranchak published readings, transcripts, and column orders on 21 December 2026 (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen, issue #3005); our independent transcription and solve did not use that page."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "12 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness Polish intercept sheet",
+        "blocker": "illegible",
+        "detail": "Single-witness Polish radio-intercept copy in I_301_8_660_3.pdf pp. 89-90 with no parallel NARA M316 or Moscow outgoing copy staged"
+      }
+    ],
+    "fraction_read": 0.7843,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 19-column Order 082: 39 of 51 cipher words exact (76.47%), 12 marked, 0 unread, 0 unmarked (203/215 scored pairs exact = 94.4%).",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "texts": [
+      {
+        "doc": "caw-660-3-p89-90-cat9060",
+        "label": "Stefan Brodowski and Viktor Kopp to Georgy Chicherin and Maxim Litvinov, Berlin to Moscow, 24 June 1921: SWET Radiogram Nr 570 on diplomatic courier Theodor Nette's departure via Reval and visas for Italian delegates Maffi, Riboldi, and Lazzari (CAW-WBH I.301.8.660/3 pp. 89-90, catalogue 9060)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian",
+        "state": "read in part",
+        "read_share": 0.784314,
+        "cipher_words": 51,
+        "holes": 11,
+        "summary": "Two-part Berlin-to-Moscow SWET radiogram Nr 570 of 24 June 1921: (1) Stefan Brodowski informs Georgy Chicherin (replying to No. 290/3732) that Delibey left Berlin on 18 June via Tallinn (Reval) accompanied by Soviet diplomatic courier Theodor Nette; and (2) Viktor Kopp informs Maxim Litvinov (replying to No. 277/3634 of 19 June) that Italian Socialist delegates Fabrizio Maffi, Ezio Riboldi, and Costantino Lazzari received group visas and departed for Moscow (cross-confirming catalogue #9043)."
+      }
+    ]
+  }
+}
