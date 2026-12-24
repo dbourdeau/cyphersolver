@@ -1,0 +1,5 @@
+# AGS Estado 1416,220: summary in English
+A summary of the content on which both readers agree, not a translation word for word. Names in [ ] are supplied.
+
+Letter of 27 November 1582 (Genoa), images 2-5. Mostly a letter of the Duke of Savoy to Sfondrato, which Sfondrato says he has "translated word for word".
+La Valette has gone off plotting against the Duke; the Genevans committed their excess with outside connivance; at Carmagnola the Duke's mule-drivers were held and beaten, to frighten him, as if he were already married in Spain or to "la de Bearne". If the marriage with the Infanta goes ahead, troops will be needed in the State of Milan. A "Sicilian Vespers" is said to be planned against the Guises; a new fleet of Catherine de' Medici; Biron to fall on Burgundy; Toulon to be fortified in spring; M. de Vins's offers in Provence; a sure plot at Carmagnola; the marquisate of Saluzzo. Then Sfondrato's own comments (image 4 poorly read): on de Vins, on the Carmagnola plot, a memorial of the admiral's widow; image 5, a Burgundian who offers his service. Clear close "De Genoua, a 27. de Nov.e 1582".

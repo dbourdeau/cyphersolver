@@ -22,6 +22,15 @@ targets/deboli1786/k4/tools/*.py whitespace=-trailing-space
 targets/deboli1786/k4/lecture/*.tsv whitespace=-trailing-space
 targets/deboli1786/k4/*265*.txt whitespace=-trailing-space
 
+# sfondrato1582: files hashed in FREEZE-*.txt and page1/GEL-*.txt keep their bytes (two frozen scripts end lines with a space)
+targets/sfondrato1582/scripts/*.py -text whitespace=-trailing-space
+targets/sfondrato1582/page1/** -text whitespace=-trailing-space
+targets/sfondrato1582/copies/** -text
+targets/sfondrato1582/PROTOCOL.md -text
+targets/sfondrato1582/SIGNES-2.md -text
+targets/sfondrato1582/AMENDMENT-1.md -text
+targets/sfondrato1582/CALIBRATION.txt -text
+targets/sfondrato1582/MEASURE.txt -text
 # hashed:start (tools/frozen_attributes.py --write; do not edit by hand)
 lang/* -text
 lang/lexicons/* -text
