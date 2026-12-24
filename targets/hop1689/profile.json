@@ -71,7 +71,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "Clear minute and articles, NL-HaNA 1.01.02 inv. 4033 scans 0166-0173. The treaty of 12 May 1689 is printed; not compared. No key found.",
+   "where": "Clear minute and articles, NL-HaNA 1.01.02 inv. 4033 scans 0166-0173. The treaty signed on 12 May 1689 is printed in Latin in Dumont, Corps universel diplomatique, VII/2, no. CXII, pp. 229-230; compared in NOTES.md. No key found.",
    "found": "before attempt",
    "used": true
   },
@@ -118,7 +118,22 @@
   {
    "date": "2026-12-24",
    "kind": "literature search",
-   "what": "This repository, its pull requests and issues, na_hits.jsonl: nothing on inv. 4033. DECODE, Cryptiana, HCPortal and printed resolutions not searched.",
+   "what": "This repository, its pull requests and issues, na_hits.jsonl, DECODE: nothing on inv. 4033. Cryptiana, HCPortal and printed resolutions not searched.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Second key (verification/v2/key_v2.tsv, 414 groups) from the whole clear text, annex D included, corrected by hand. UNTESTED: nothing in this document is left to test it.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "literature search",
+   "what": "Machine transcriptions of 1.01.02 searched for another document in this cipher, for a new test: none found. The printed treaty (Dumont VII/2 no. CXII) compared with the articles.",
    "result": "partial"
   }
  ],
@@ -126,7 +141,7 @@
   "class": "already solved",
   "key": "partial",
   "key_file": "key.tsv",
-  "key_evidence": "Proposed, not validated: the held-out test on annex D failed (0.753 against best shuffled key 0.292; criterion 0.85).",
+  "key_evidence": "Proposed, not validated: the held-out test on annex D failed (0.753 against best shuffled key 0.292; criterion 0.85). key.tsv is the tested key. The second key in verification/v2 is untested.",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Key taken from the clear minute and articles in the same volume, aligned with the cipher.",
   "first_break": false,
@@ -169,12 +184,17 @@
    {
     "item": "35 groups with no value",
     "blocker": "no-key-material",
-    "detail": "Seen once or in annex D only; the clear text gives most of them, not added after the test."
+    "detail": "Counted in key.tsv, the tested key. The second, untested key gives them a value from the clear text."
    },
    {
     "item": "Groups shifted in training",
     "blocker": "workable",
-    "detail": "Some values are shifted by one word (for example b169 d130 b21 for heeren Staten Generael). Not corrected after the test."
+    "detail": "Some values of key.tsv are shifted by one word (for example b169 d130 b21 for heeren Staten Generael). Corrected only in the second, untested key."
+   },
+   {
+    "item": "No test of the second key",
+    "blocker": "no-key-material",
+    "detail": "Needs another document in the same cipher with a clear text; none found in the machine transcriptions of 1.01.02."
    }
   ],
   "texts": [
