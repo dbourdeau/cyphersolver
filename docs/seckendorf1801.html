@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A cipher sentence in a W&uuml;rttemberg report from Paris, 22 July 1801</title>
+<meta name="description" content="Four ciphered lines in report No 94 to the Duke of W&uuml;rttemberg, Paris, 22 July 1801: people conclude that the Imperial court wants peace. Deciphered with a table from another file of the same archive, 9 of 10 cipher words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">ktz &middot; 77 27 114 33 107 134 180 189 31<br>man &middot; s c h l i e s z t<br>man schlie&szlig;t (people conclude)</div>
+  <p class="kicker">Paris &rarr; Stuttgart &middot; code words and number letters &middot; 22 July 1801 &middot; key from another file of the archive</p>
+  <h1>A W&uuml;rttemberg report from Paris, 22 July 1801</h1>
+  <p class="sub">Austria has named a new envoy to Paris. One sentence in cipher tells the Duke of W&uuml;rttemberg what people make of it.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key from another file &middot; 9 of 10 cipher words</span></p>
+<dl>
+  <dt>The report</dt><dd>Report No 94 to the Duke of W&uuml;rttemberg, in German, mostly in clear, with four ciphered lines. A survey of the bundle gives the number, the date and the writer, the charg&eacute; d&rsquo;affaires Seckendorf. They do not stand on the page that was copied.</dd>
+  <dt>Where</dt><dd>Hauptstaatsarchiv Stuttgart, A 16 a B&uuml; 713, view 31, right-hand page.</dd>
+  <dt>The cipher</dt><dd>Groups of letters stand for words, numbers for single letters. Many groups mean nothing.</dd>
+  <dt>How it was deciphered</dt><dd>With the table kept in B&uuml; 402 of the same series, filed with the instruction of another envoy, Batz. Two other W&uuml;rttemberg tables were tried and do not fit.</dd>
+  <dt>What it says</dt><dd>&ldquo;From this people conclude that the Imperial court has peaceful intentions.&rdquo;</dd>
+  <dt>Still open</dt><dd>One group in <i>daraus</i>, and one group that is not in the table.</dd>
+  <dt>Credit</dt><dd>Brice Dudout, with Claude agents: copy, test and reading (<a href="https://github.com/dbourdeau/cyphersolver/pull/3603" rel="noopener">PR #3603</a>).</dd>
+</dl>
+</div>
+
+<h2 id="message"><span class="num">01</span> The sentence</h2>
+<figure class="creveal" data-src="reveal/seckendorf1801.json"></figure>
+<p>The words from the cipher are in bold. The rest is in clear on the sheet.</p>
+<blockquote lang="de" translate="no"><p>Herr Graf von Cobenzl hat gestern von seinem Hofe einen Courier mit der Euerer Herzoglichen Durchlaucht wahrscheinlich schon von Wien aus bekannten Nachricht erhalten, da&szlig; Graf Philipp von Cobenzl zum Gesandten nach Paris ernannt worden seye. <b>Man schlie&szlig;t daraus(?) auf die friedlichen Gesinnungen des Kaiserlichen Hofes.</b> Der Erste Consul gab gestern dem Corps diplomatique Audienz &hellip;</p></blockquote>
+<blockquote><p>Count Cobenzl yesterday received a courier from his court with the news, probably already known to Your Ducal Highness from Vienna, that Count Philipp von Cobenzl has been appointed envoy to Paris. <b>From this(?) people conclude that the Imperial court has peaceful intentions.</b> The First Consul gave audience to the diplomatic corps yesterday &hellip;</p></blockquote>
+
+<h2 id="key"><span class="num">02</span> The table</h2>
+<p>The table is in the file of the instruction for the envoy Batz, dated Stuttgart, 26 November 1801. It is older than that file: the envoy Normann used it from Lun&eacute;ville and Paris in January 1801. This report shows it still in use in July. The full table, and Normann&rsquo;s reports, are in the repository folder <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/normann1801">normann1801</a>.</p>
+<p>Three W&uuml;rttemberg tables were tried. The rule was fixed, and its hash taken, before the copy was opened. The agent who copied the cipher saw no key. To pass, a table had to know 90% of the groups, and its letters had to look more like German or French than those of 10,000 shuffled tables.</p>
+<div class="tw"><table>
+<thead><tr><th>Table</th><th>Groups it knows</th><th>Letter score</th><th>Best shuffled table</th><th>Result</th></tr></thead>
+<tbody>
+<tr><td>B&uuml; 402, filed with the Batz instruction</td><td>98%</td><td>&minus;2.37</td><td>&minus;2.64</td><td>pass</td></tr>
+<tr><td>Normann, autumn 1801</td><td>81%</td><td>&minus;6.64</td><td>&minus;1.38</td><td>fail</td></tr>
+<tr><td>Abel, 1797&ndash;1799</td><td>62%</td><td>&minus;3.00</td><td>&minus;0.09</td><td>fail</td></tr>
+</tbody>
+</table></div>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>51 of the 52 groups have a value in the table. They give <i>man schlieszt da r aus auf die Friedlich en gesinnungen des Kaiserlich en Hof es</i>, with nothing changed.</li>
+<li>The sentence is good German and follows from the clear sentence before it.</li>
+<li>An AI reviewer for this project ran the decoder again, with the same result. The reviewer did not repeat the test with shuffled tables and did not open the scan.</li>
+<li>The cipher was copied once, from a small image, by an AI agent. No person trained in old handwriting has checked it.</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> What is open</h2>
+<ul>
+<li><b><i>daraus</i>.</b> The mouse pointer covered part of the first group in the first image. A second image shows that it ends in b. It is <i>avb</i> (<i>da</i>) or <i>arb</i> (<i>Abschrift</i>, copy). The shape and the sense are for <i>avb</i>, but the reader already knew the text. The word is therefore counted as open. By our rule for very short texts, a text with no more than two gaps still counts as read.</li>
+<li><b><i>apz</i></b> is not in the table. The sentence is complete without it, so it is probably a group without meaning.</li>
+<li>No clear text was seen beside these lines. Other reports in the bundle have one, and the bundle was not read through, so an old decipherment may exist. H&ouml;lzle&rsquo;s book on W&uuml;rttemberg in the age of Napoleon (1937) was not seen. No first reading is claimed.</li>
+</ul>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>Hauptstaatsarchiv Stuttgart, A 16 a (Gesandtschaftsberichte) B&uuml; 713, view 31 right: the report. The image is not shown here.</li>
+<li>The same series, <a href="http://www.landesarchiv-bw.de/plink/?f=1-514740" rel="noopener">B&uuml; 402</a>, images 12&ndash;25: the table.</li>
+</ul>
+<p class="muted">Copy, table, test and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/seckendorf1801">targets/seckendorf1801</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

@@ -23,7 +23,7 @@ On three pieces of Bü 707 (Normann, April and May 1801) the same test had passe
 ## Reading
 
 - `decryption.txt` is unedited: *man schlieszt da r aus auf die Friedlich en gesinnungen des Kaiserlich en Hof es*.
-- `avb` (*da*): in the first capture the mouse pointer covered the end of this group. The copyist wrote `arb` with `avb` or `arl` as other readings. `arb` is *Abschrift*, `arl` *abweichen*; only `avb` gives a word, *da-r-aus*. This choice was made after the decoded text was seen. The text of PR #3603 says that a second capture without the pointer shows `avb`; that capture is not recorded in this folder.
+- `avb` (*da*): in the first capture the mouse pointer covered the end of this group. The copyist wrote `arb` with `avb` or `arl` as other readings. `arb` is *Abschrift*, `arl` *abweichen*; only `avb` gives a word, *da-r-aus*. This choice was made after the decoded text was seen.
 - A second capture of the same view, without the pointer, was looked at on 24 Dec 2026. The group ends in *b*, so `arl` is out, and no figure stands before `53`. The middle letter has the shape of the *v* in `vb` (*auf*) on the same line, not that of the *r* in `rm`. The look was not blind (the key and the text were known) and the capture is small, so *v* against *r* rests on shape and sense together. The frozen copy is left as it was.
 - `apz` is not in the table; the sentence is complete without it, so it is probably a null.
 - `avb` and `asu` come from the supplement of the table (Bild 22-25), which `normann1801` lists as untested. Here it gives a fitting word, once.
@@ -36,10 +36,22 @@ Checked on 24 Dec 2026: targets, catalogue, leads and pull requests of this repo
 
 ## Remaining gaps
 
-- First group of line 2, `avb` or `arb`: a larger image or a reader without the key would settle the middle letter - blocker: not-attempted
-- Cipher copied once - blocker: not-attempted
-- `apz` not in the table, probably a null - blocker: open-codes
-- Other ciphered reports of Bü 713 (from view 1 to about 165, many with a clear of the time) not copied - blocker: not-attempted
+- First group of line 2, `avb` or `arb` (*daraus*, 1 word) - blocker: illegible; the middle letter cannot be told apart on the small captures seen. A larger image, or a reader without the key, may settle it
+- `apz` not in the table, probably a null - blocker: open-codes; it occurs once and the sentence is complete without it
+
+## Limits
+
+- The cipher was copied once, by one agent. There is no second copy.
+- Other ciphered reports of Bü 713 (from view 1 to about 165, many with a clear of the time) were not copied. They are other texts and are not counted here.
+
+## Transcription doubts
+
+- avb (line 2, group 1) - read: avb; checked: image, decode; final b seen on the second capture, middle letter like the v of `vb` on the same line; `arb` not excluded, so *daraus* is counted as a hole
+- ktz (line 1, group 1) - read: ktz, `htz` possible; checked: image, decode; `ktz` is *man*, as the sentence needs
+- aov (line 1, last group) - read: aov, `aor` possible; checked: image, decode; both are nulls in the table, so the text does not depend on it
+- asu (line 2) - read: asu, `aru` possible; checked: image, decode; `asu` is *aus*, as the sentence needs
+- vb (line 2) - read: vb, `rb` possible; checked: image, decode; `vb` is *auf*, as the sentence needs
+- kd (line 4) - read: kd, `hd` possible; checked: image, decode; `kd` is *Kaiserlich*, as the sentence needs
 
 ## Escalation
 
