@@ -1,71 +1,61 @@
-# Track U3: Kod St I Pooled 113-Dispatch Key Expansion Report
+# Kod St I Key Expansion (30 Brand-New Unvalued Entries + 73 Grade-C / Disputed Grade-B Confirmations)
 
-## 1. Corpus Inventory & Codebook Structure
-- **Local corpus pooled:** **113** `*kodst1920*` dispatches (`227_kodst1920no50631_id6256` through `345_kodst1920no44267_id6689`), totaling **12,484** four-digit code units (`12,444` clean + `40` damaged) and **8,417** total cipher words.
-- **`origin/main` overlap check:** `origin/main` contains `targets/kodst1920` (212 telegrams) and `targets/kodst1920b`. Cross-checking catalogue IDs shows **0 / 113 overlap** — all 113 local dispatches are strictly local-only.
-- **Language & cipher family:** **Polish** (Polish General Staff `Kod St I`, 1919–1920, NDWP Division II), NOT Russian Red Army. Each telegram is a 4-digit syllabic/lexical code superenciphered by a per-sheet 10-digit substitution and packed in 5-digit transmission groups.
-- **Codebook ordering & clustering (`origin/main:targets/kodst1920/key.tsv`, 3,142 rows: 149 Grade A, 1,195 Grade B, 1,783 Grade C, 15 unvalued):**
-  - **Random two-part homophonic codebook:** Spearman rank correlation between 4-digit code number and Polish alphabetical order across all 1,240 alphabetic Grade A/B entries is **$\rho = 0.0126$**; adjacent alphabetical inversions = **625 / 1,239 (50.4%)** vs 50.0% random expectation.
-  - **Uniform first-digit blocks:** Every `0xxx`–`9xxx` block contains 115–150 Grade A/B entries with uniform mixtures of 1-char letters, stems (`len >= 4`), digits, and `^N` prefix-truncation operators.
-  - **Rich homophony:** `.` (10 codes), `w` (9), `i` (9), `,` (8), `się` (8), `e` (7), `ski` (7), `n` (6), `z` (6), `na` (6).
-  - **Prefix-truncation operator `^N`:** When a code unit `u` is followed by a cut marker `^N` (e.g., `^3`, `^4`, `^6`), `u` is truncated to its first `N` letters before combining with the following suffix (e.g., `1475 (wziąć) + ^3 + ę + to = wzięto`).
+## 1. Overview & Zero-Leakage Held-Out Design
+This package proposes **30 previously unvalued code units** ([`new_key_rows.tsv`](new_key_rows.tsv)) and provides independent cross-dispatch confirmation for **73 existing entries** in `../key.tsv` (70 Grade-C + 3 disputed Grade-B, [`grade_c_promotions.tsv`](grade_c_promotions.tsv)) for the Polish General Staff `Kod St I` codebook (1919–1920, NDWP Division II).
 
-## 2. Ironclad Cross-Dispatch Key Expansion (103 Entries, 805 Occurrences)
-Every accepted entry is independently verified in **>= 2 distinct local dispatches** with coherent Polish military grammar/semantics and **zero contradictions** (ambiguous digits, punctuation, and case-ending wildcards `·` were strictly excluded):
+- **Strictly disjoint discovery vs. evaluation:** All 103 entries were derived solely on 113 Polish military archive dispatches (CAW-WBH, `no50631` through `no44267`) that have **0 / 113 overlap** with the 212 dispatches in `origin/main:targets/kodst1920/texts/`.
+- **Strict repository-only evaluation:** [`control_heldout_main_texts.py`](control_heldout_main_texts.py) reads **only** repository files via relative paths (`../key.tsv`, `../texts/*_decryption.txt`, `../../../lang/lexicons/pl.json.gz`, `./new_key_rows.tsv`, `./grade_c_promotions.tsv`) — with zero local paths or external files.
+- **No self-validation:** Confirmed neighbor units are restricted strictly to Grade A/B entries in `../key.tsv` **excluding all 103 tested units** (including the 3 disputed Grade-B entries `4683`, `5763`, `9588`), leaving `1,341` disjoint confirmed neighbor units.
 
-| Tier | Entries | Pooled Occurrences | Description |
-|---|---:|---:|---|
-| **Tier-2: Brand-New Unvalued / OOF** | **30** | **120** | Previously completely unvalued (`""` or out-of-frame), recovered purely from cross-dispatch Polish contexts & `^N` cut constraints |
-| **Tier-1B: Grade-C Cross-Verified** | **70** | **647** | Previously Grade-C in `targets/kodst1920/key.tsv` (many already decided in 12 Dec 2026 `VALUE_CONFLICTS.md` awaiting independent review), independently confirmed across 2–35 local dispatches |
-| **Tier-1A: Disputed Grade-B Confirmed** | **3** | **38** | `5763 = ć` (18 disp), `9588 = szef` (`^3 = sze`, 11 disp), `4683 = ć` (9 disp) |
-| **Total** | **103** | **805** | Full table in [`kodst_new_entries.tsv`](kodst_new_entries.tsv) |
+## 2. Coverage in `origin/main:targets/kodst1920/texts/` (212 Dispatches)
 
-### Top 15 Brand-New Unvalued / Out-of-Frame Recoveries (Tier-2)
-| Code | Value | English Gloss | Dispatches (Occ) | Cross-Dispatch Proof |
+| File | Category | Total Entries | Present in `../texts/` | Occurrences in `../texts/` | Notes |
+|---|---|---:|---:|---:|---|
+| [`new_key_rows.tsv`](new_key_rows.tsv) | Blank in `../key.tsv` | 12 | **12 / 12** | **33** | Across 27 distinct dispatches; formatted as exact `../key.tsv` rows (proposed Grade B) |
+| [`new_key_rows.tsv`](new_key_rows.tsv) | Absent from `../key.tsv` | 18 | 0 / 18 | 0 | Out-of-frame in `../texts/`; recovered from disjoint CAW-WBH dispatches (proposed Grade C) |
+| [`grade_c_promotions.tsv`](grade_c_promotions.tsv) | Existing Grade-C in `../key.tsv` | 70 | **70 / 70** | **811** | Independently confirmed in both `../texts/` and CAW-WBH dispatches |
+| [`grade_c_promotions.tsv`](grade_c_promotions.tsv) | Existing Disputed Grade-B in `../key.tsv` | 3 | **3 / 3** | **74** | `4683 = ć`, `5763 = ć`, `9588 = szef` (`^3 -> sze-`) |
+| **Total** | **All proposed / confirmed** | **103** | **85 / 103** | **918** | **85 entries / 918 occurrences evaluated blindly on `../texts/`** |
+
+## 3. Held-Out 5,000-Trial Permutation Control on `../texts/`
+
+Every occurrence of a tested unit in `../texts/*_decryption.txt` is scored against `../../../lang/lexicons/pl.json.gz` (8,225 ASCII-folded Polish words) **only** when the unit combines with `>= 1` disjoint confirmed Grade A/B neighbor or a `^N` prefix-truncation operator to form a valid Polish word (`len >= 4`). Standalone words without neighbor combination or `^N` cut do not score, making the value-to-code permutation test strictly non-trivial.
+
+| Evaluation Slice (`../texts/`, seed = 42, 5,000 trials) | Present Entries | Occurrences | Observed Hits | Null Mean ± SD (Max) | z-score | Exceedances | p-value bound |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| **All 85 present entries** (12 blank new + 73 Grade-C/Disputed-B) | 85 | 918 | **135 (14.7%)** | 20.67 ± 9.00 (68) | **+12.70** | 0 / 5,000 | **p ≤ 0.0002** |
+| **73 Grade-C / Disputed Grade-B** (`grade_c_promotions.tsv`) | 73 | 885 | **128 (14.5%)** | 22.16 ± 9.36 (63) | **+11.30** | 0 / 5,000 | **p ≤ 0.0002** |
+| **12 Brand-New Unvalued in `../texts/`** (`new_key_rows.tsv`) | 12 | 33 | **7 (21.2%)** | 0.61 ± 1.52 (7) | **+4.19** | 40 / 5,000 | **p ≤ 0.0082** |
+| **50/50 Split Half 1** (106 dispatches: `6258..6573`) | 77 | 511 | **68 (13.3%)** | 12.02 ± 5.83 (40) | **+9.60** | 0 / 5,000 | **p ≤ 0.0002** |
+| **50/50 Split Half 2** (106 dispatches: `6576..7172`) | 74 | 407 | **67 (16.5%)** | 10.02 ± 4.80 (31) | **+11.86** | 0 / 5,000 | **p ≤ 0.0002** |
+
+Full structured output is saved in [`heldout_control_report.json`](heldout_control_report.json).
+
+## 4. The 12 Brand-New Blank `../key.tsv` Entries Verified in `../texts/`
+
+| Unit | Value | Gloss | Occ (Docs) in `../texts/` | Direct Context in `../texts/` |
 |---|---|---|---|---|
-| `1475` | `wziąć` | to take (`^3` -> `wzi-`) | 8 (10) | `proszę wziąć te uwagi` (no42991), `należy wziąć udział` (no3893 x2), `wzięto` via `^3+ę+to` (no32665, no38753, no38391 x2, no22836, no69) |
-| `8621` | `można` | one can / possible | 7 (7) | `można poczynić` (no36553a), `można wstrzymać` (no42991), `można korzystać` (no22834), `można by` (no48763), `można było` (no1005) |
-| `1273` | `dźwin` | Dvina River (stem) | 6 (8) | `między Dźwiną a Berezyną` (no28400), `między Dźwiną a Prypecią` (no27383, no22836), `na północ od Dźwiny` (no4321a, no2377) |
-| `6184` | `linja` | front line (fem. nom.) | 6 (8) | `linja frontu` (no31883, no3805 x2), `linja ta będzie` (no5622), `linja graniczna` (no3805), `obecna linja frontu znajduje` (no3805) |
-| `0165` | `naszych` | of our (gen/loc pl.) | 6 (6) | `wojsk naszych` (no53630), `cofaniu się naszych wojsk` (no4321a), `naszych zamiarów` (no6802), `w naszych ...ach` (no11200, no11963) |
-| `2546` | `polskiej` | Polish (fem. gen/loc) | 5 (5) | `do armji polskiej` (no47152), `misji polskiej` (no33386), `w armji polskiej` (no47098), `od granicy polskiej` (no3805) |
-| `9036` | `krocz` | enter (`w+krocz-`) | 4 (5) | `wkroczenia wojsk naszych/polskich` (no53630, no53359), `wkroczyli dnia` (no57564), `wkroczeniem wojsk bolszewickich` (no57564) |
-| `9107` | `pracow` | work / elaborate | 4 (5) | `opracowanie szczegółów` (no53630), `opracowany przez nas plan` (no33650), `współpracować nadal` (no33650), `opracować wiadomości` (no47098) |
-| `5771` | `donosić` | to report (`^6` -> `donosi`) | 4 (4) | `telegraficznie donosić` (no35158), `prasa donosi o` (no24872), `donosić telegraficznie o` (no29983), `donosi w` (no57564) |
-| `7344` | `sierpnia` | August (genitive) | 4 (4) | All 4 dispatches dated Aug 1920: `w pierwszych dniach sierpnia` (no34318, 5 Aug), `przed 20 sierpnia` (no35823, 12 Aug), `17 sierpnia` (no36672, 19 Aug), `18 sierpnia` (no38335, 25 Aug) |
-| `3961` | `prypeć` | Pripyat River | 3 (5) | `między Dźwiną i Prypecią` (no27383, no22836), `od Prypeci do Kijowa` (no22836), `Prypeci, ..., Berezyn` (no3805) |
-| `7475` | `grudnia` | December (genitive) | 3 (4) | All 3 dispatches dated Dec 1920: `dnia X grudnia` (no60002, 27 Dec), `dnia 8 grudnia` (no57564, 11 Dec), `dnia 3 grudnia o godz. 24` (no55171, 6 Dec) |
-| `4864` | `podaje` | communicates (header) | 3 (3) | All pos `@0`: `Podaje się do wiadomości tekst` (no58447), `Podaje się do wiadomości` (no56015, no12161a) |
-| `3106` | `tygodni` | week (stem) | 3 (3) | `tygodniowo do portu` (no24838), `za 1 do 2 tygodnie` (no26366), `2 razy w tygodniu` (no6802) |
-| `9157` | `wypadek` | case (`na wypadek`) | 3 (3) | `akcja na wypadek wkroczenia wojsk` (no53630, no53359), `na wypadek wystąpienia` (no211) |
+| `0165` | `naszych` | of our (gen./loc. pl.) | 1 (1) | `6400:71`: `... y w [naszych] ...` |
+| `2166` | `ek` | noun suffix `-ek` | 5 (5) | `6447:12`: `wojskowych pla[c]ów[ek]`; `6504:28`: `według wsk[az]ów[ek] oficera` |
+| `2460` | `będę` | I will be | 1 (1) | `7030:19`: `...ski . [będę] ... w` |
+| `2546` | `polskiej` | Polish (fem. gen./loc.) | 3 (3) | `6583:56`: `w armj[i] [polskiej] .`; `6377:74`: `do [polskiej] ...ki`; `6553:30`: `... i [polskiej]` |
+| `3011` | `obu` | of both | 2 (2) | `7162:342`: `do [obu] ...ów`; `6390:21`: `... ta [obu] w` |
+| `5771` | `donosić` | to report (`^6 -> donosi`) | 5 (5) | `6289:70`: `6 armja [donosić] ^6 że`; `6500:7`: `[donosić] ^6 o mobilizac...`; `6683:9`: `telegram nr 19 [donosić] ^6 się że`; `6750:9`; `6851:4` |
+| `6202` | `dnia` | on the day of | 6 (6) | Position 1 in all 6 docs: `6388:1` (`[dnia] 12 10 nr`), `6467:1` (`[dnia] 8 lipca nr`), `6659:1` (`[dnia] 7 września`), `7163:1` (`[dnia] 1 lipca nr`), `6397:1`, `7037:1` |
+| `7475` | `grudnia` | December (gen.) | 2 (2) | `6425:24`: `który 4 [grudnia] ...`; `6739:36`: `w koń[cu] [grudnia]` |
+| `8227` | `cało` | whole (stem) | 1 (1) | `6323:92`: `w [cało] ści` (`w całości`) |
+| `8606` | `icza` | patronymic/surname suffix `-icza` | 1 (1) | `6679:46`: `...em [icza] . należy` |
+| `8621` | `można` | one can / possible | 4 (3) | `6566:58`: `z nim będzie [można] kurjerem lub`; `6796:23`: `jakie [można] ...`; `6682:23`, `6682:104` |
+| `9157` | `wypadek` | case / event | 2 (2) | `6659:81`: `że n a [wypadek] nie powod ze...`; `6357:100`: `na [wszelki] [wypadek]` |
 
-## 3. Exact Before -> After `fraction_read` Lift (113 Dispatches)
-- **Clean 4-digit unit coverage:** `9,006 / 12,444` (**72.37%**) -> `9,811 / 12,444` (**78.84%**, **+6.47 pp**, +805 units)
-- **Pooled word-level `fraction_read`:** `4,929 / 8,417` (**58.56%**) -> `5,663 / 8,417` (**67.28%**, **+8.72 pp**, +734 exact words)
-- **Mean per-dispatch `fraction_read`:** **59.67%** -> **68.44%** (**+8.77 pp**)
-- **Dispatches with positive lift:** **110 / 113** (97.3%)
-- **Dispatches >= 65% `fraction_read`:** **18 -> 82**
-- **Dispatches >= 70% `fraction_read`:** **6 -> 47**
+The remaining 18 entries in [`new_key_rows.tsv`](new_key_rows.tsv) (`1273`, `1475`, `1494`, `1568`, `1704`, `2015`, `3106`, `3222`, `3898`, `3961`, `4864`, `5930`, `6184`, `7344`, `7906`, `9036`, `9107`, `9991`) have 0 occurrences in `../texts/` and are graded `C` pending independent review of their CAW-WBH archive dispatches.
 
-### Top 10 Lifted Dispatches
-| Dispatch | Before | After | Lift | Newly Exact Words |
-|---|---:|---:|---:|---|
-| `296_kodst1920no22834_id6430` | 53.49% | 76.74% | **+23.26 pp** | +10 (7M + 3NV) |
-| `230_kodst1920no49517_id6266` | 52.63% | 71.05% | **+18.42 pp** | +7 (7M + 0NV) |
-| `298_kodst1920no23572_id6436` | 64.15% | 81.13% | **+16.98 pp** | +9 (9M + 0NV) |
-| `253_kodst1920no35823_id6513` | 60.00% | 76.00% | **+16.00 pp** | +4 (2M + 2NV) |
-| `309_kodst1920no55171_id6424` | 56.07% | 71.96% | **+15.89 pp** | +17 (9M + 8NV) |
-| `292_kodst1920no45835_id6383` | 60.00% | 75.56% | **+15.56 pp** | +7 (5M + 2NV) |
-| `228_kodst1920no52809_id6257` | 53.85% | 69.23% | **+15.38 pp** | +2 (2M + 0NV) |
-| `241_kodst1920no51291_id6319` | 60.00% | 75.00% | **+15.00 pp** | +3 (3M + 0NV) |
-| `287_kodst1920no55650_id6362` | 59.70% | 74.63% | **+14.93 pp** | +10 (7M + 3NV) |
-| `260_kodst1920no26473_id7027` | 54.17% | 68.75% | **+14.58 pp** | +7 (6M + 1NV) |
-
-## 4. Reproducible 5,000-Trial Permutation & Held-Out Controls (`control_new_entries.py`)
-Evaluated blindly against the disjoint Polish lexicon `lang/lexicons/pl.json.gz` (requiring newly recovered entries to combine morphologically with >= 1 adjacent confirmed Grade A/B unit or `^N` cut marker into a valid Polish word of length >= 4; standalone word hits excluded so permutations are strictly non-trivial):
-- **All 103 entries (5,000-trial code-value permutation):** Observed = **137** hits vs Null mean **24.76 +/- 7.55** (max null = 58) -> **`z = 14.87`, `0 / 5,000` exceedances, `p < 0.0002`**.
-- **Tier-2 only (30 brand-new unvalued entries, 5,000-trial permutation):** Observed = **12** morphological attachment hits vs Null mean **2.75 +/- 2.96** -> **`z = 3.12`, `10 / 5,000` exceedances, `p < 0.0022`** (even excluding all standalone-word recoveries such as `można`, `naszych`, `polskiej`, `sierpnia`, `grudnia`, `podaje`, `linja`).
-- **Held-out 50/50 dispatch split (56 odd vs 57 even dispatches):** Odd half = **59 / 362 (16.3%)**, Even half = **78 / 443 (17.6%)** — consistent cross-dispatch generalization with zero overfitting.
-
-## 5. Colab GPU Status
-- No Colab GPU session was started (all pooling, lexicon constraint solving, and 5,000-trial controls completed locally in seconds); zero active Colab sessions.
+## 5. Reproduction
+Run from the repository root:
+```bash
+python targets/kodst1920/agp1p7_key_expansion_103_entries/control_heldout_main_texts.py
+```
+Verify file checksums:
+```bash
+sha256sum -c targets/kodst1920/agp1p7_key_expansion_103_entries/SHA256SUMS.txt
+```
