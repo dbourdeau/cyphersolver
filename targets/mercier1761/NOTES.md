@@ -229,8 +229,8 @@ record is corrected downwards by the strict word rule instead.
   target (64, images 0001-0005).
 - **Found: C8 A 62 image 0345 (f° 192), Beauharnais, governor general, to the minister, "Martinique 2 8bre 1759".** A
   clear paragraph, then eight code lines with a contemporary decipherment written above each in a second hand.
-  Transcription and alignment in `sibling1759_pairs.txt`. It is the same code: about 30 groups it shares with the
-  sibling-attested values all agree (614 de, 674 s, 458 la, 490 est, 286 je, 423 le, 218 que, 569 les, 591 vous, 602
+  Transcription and alignment in `sibling1759_pairs.txt`. It is the same code: 29 of the 31 groups it shares with the
+  sibling-attested values agree (614 de, 674 s, 458 la, 490 est, 286 je, 423 le, 218 que, 569 les, 591 vous, 602
   partie, 272 na, 125 ti, 143 on ...), so the code was the governor's code of the Windward Islands from 1759 at the
   latest, not a 1761 issue. The verso (image 0346) carries more code lines (they show through) but is not served:
   needs a browser.
