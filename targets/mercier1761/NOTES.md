@@ -1,6 +1,6 @@
 # La Touche and Le Mercier de La Rivière to the minister, Martinique, 12 June 1761 (ANOM C8 A 64 f° 1)
 
-Status: read in part (92.2% of tokens read as sense, measured 27 Oct 2026; key recovered from adjacent plaintext; write-up mercier1761.html, 27 Oct 2026)
+Status: read in part (strict word count 186 of 409 cipher words, 45.5%, recount of 24 Dec 2026; the earlier 92.2% was code tokens read as sense, 27 Oct 2026; key recovered from adjacent plaintext; write-up mercier1761.html, 27 Oct 2026)
 
 Unsolved Catalogue no. 542 (research/central_archives sweep, Oct 2026).
 
@@ -133,18 +133,23 @@ replay now finds every difference marked. `reading.txt` (the prose version) is n
 
 ## Remaining gaps
 
-- About 40 single-use word codes (47 of 818 tokens): 408/451 ("ni en [408] ni [451] dans la colonie"), 339 and 75 ("en [339] une révolution … qui nous arrive en [75]"), 100 and 511 ("l'[100]ce[511] est à notre porte"), 183, 403, 154, 110, 138, 413, 459, 638, 82, 173, 199, 245, 223, 600, 267, 670, 161, 462, 317, 404, 195, 516, 180, 685, 232, 336, 44, 449, 264, 327, 439, 523, 345, 480 - blocker: no-key-material; each occurs once, in a context that admits several words, and the 1761 key is not online (sibling and context exhausted)
-- C-grade values resting on one context (441, 273, 145, 463, 303, 642, 525, 193, 657, 409, 394, 581, 11, 60, 664, 430, 30, 515, 509, 85, 330, 527, 20, 146, 675, 88, 540, 392, 122) - blocker: no-key-material; no second occurrence in the two letters to confirm them
-- Two encipherer slips, checked on the image: "à r-ro-i-s livres" (321 where t is meant) and "nous [16]frons" (offrons) - blocker: no-key-material; the groups are clear but wrong as written; read by sense, marked [?]
+Counted by the strict word count of 24 Dec 2026 (`strict_count.py`, 409 cipher words, 223 holes):
+
+- 115 words resting on values taken from context in this letter (source `L` in key1761.tsv: 491 vo, 340 so, 667 tion, 234 i, 306 an, 357 é, 535 ant, 128 mo, 15 ge, 482 ar, 123 cha, 315 mille, 534 attaqué ...) - blocker: no-key-material; each value is consistent over the letter's repeats, but a context value is a hole under the 19 Nov 2026 rule; the only glossed sibling (C8 A 63 f° 208) is used in full (no `L` group occurs in it); the 1761 key and other glossed letters are not reachable (MAR/G/178 and COL B 113/114 offline; the ANOM image sweep is blocked here: francearchives.gouv.fr, recherche-anom.culture.gouv.fr, anom.archivesnationales.culture.gouv.fr refused by this environment's network, and the images sit behind a proof-of-work page that needs a browser)
+- About 40 single-use word codes (47 of 818 tokens, 42 words): 408/451 ("ni en [408] ni [451] dans la colonie"), 339 and 75 ("en [339] une révolution … qui nous arrive en [75]"), 100 and 511 ("l'[100]ce[511] est à notre porte"), 183, 403, 154, 110, 138, 413, 459, 638, 82, 173, 199, 245, 223, 600, 267, 670, 161, 462, 317, 404, 195, 516, 180, 685, 232, 336, 44, 449, 264, 327, 439, 523, 345, 480 - blocker: no-key-material; each occurs once, in a context that admits several words, and the 1761 key is not online (sibling and context exhausted; retried 24 Dec 2026, and a fill from context would stay a hole under the strict rule)
+- 37 words with a C-grade value or a [?] mark (441, 273, 145, 463, 303, 642, 525, 193, 657, 409, 394, 581, 11, 60, 664, 430, 30, 515, 509, 85, 330, 527, 20, 146, 675, 88, 540, 392, 122) - blocker: no-key-material; no second occurrence in the two letters to confirm them
+- 29 words with a letter supplied or corrected (single consonants the cipher writes once, endings, and two encipherer slips checked on the image: "à r-ro-i-s livres", 321 where t is meant, and "nous [16]frons", offrons) - blocker: no-key-material; the groups are clear but the cipher spells or writes otherwise; marked in decipherment.txt
 - The 1761 key itself, COL B 113/114, MAR/G/178 - blocker: needs-physical-access; not digitised
 
 ## Escalation
 
 - [x] siblings: the seven 1761 joint letters listed; C8 A 64 f° 4 opened (clear); inventory search of C8 A 62-65 found C8 A 63 f° 208 with interlinear decipherment, transcribed and aligned. Image-by-image sweep of C8 A 63 (831 images) and 64 (601) not done.
 - [x] clear-pages: the clear passages of the letter (images 1-5, P.S.) checked: the letter's own clear text, not a decipherment; the margin note says the decipherment went to Accaron and is not filed here.
+- [x] known-keys (24 Dec 2026): every key table in the repository compared with the 97 sibling-attested values (champigny1744's 1744 Windward Islands code, kerlerec1759, tremais1759, vaudreuil1760, montcalm1757w/1758b/1758i, d'Ennery 1765 and all other targets): best 2 of 20, chance; none is this code.
 - [x] known-keys: 1765 Martinique key (C8 A 67 f° 178) tested and ruled out (614 = voisins, values to 800); no other colonial key of 1755-1765 online; MAR/G/178 (1758/1766/1771 keys) offline.
 - [x] print: web search on shelfmark, correspondents, date and "chiffre" + Martinique 1761; FranceArchives; nothing printed.
 - [x] key-rebuild: key rebuilt from the sibling's interlinear decipherment (~110 values) and extended from context in three rounds with kwic.py (89.1% valued, 81.5% sense measured); ciphertext-only annealing tried first and failed its control.
+- [x] retry (24 Dec 2026, this project): every open single-use group retried in context; none forced to one word, none entered (a context value would be a hole under the strict rule).
 - [x] retry: the three odd spots re-checked on the images (two encipherer slips, one confirmed); every open group dumped with kwic.py and retried in context; 22 values added; re-measured 93.0% valued, 86.7% sense; a final pass added attaqué/mille/voi and C-grade values: 94.3% valued, 92.2% sense. Single-occurrence word codes remain, not filled to avoid guesses.
 
 ## Brice Dudout: recount by the source of each value (issue #2512, 16 Dec 2026)
@@ -182,3 +187,28 @@ confirmed on the enciphering table (413 leur, 535 ba, 89 xu, 235 ol, 349 i, 679 
 table on d'Ennery's glossed letter of 16 Nov 1770 (C8 A 69 f. 354): 0.924 characters and 0.823 words, against 200
 shuffled keys at most 0.322 and 0.210. Note: `research/dudout_2026-10-29/martinique1765-note.txt`. Credited `dudout`,
 role "key corrected". The ANOM images were used for study only and are not copied here.
+
+## Escalation pass by this project (24 Dec 2026)
+
+Goal set: push the reading past the 95% read bar. Result: not possible from the evidence reachable here; the figure of
+record is corrected downwards by the strict word rule instead.
+
+- **Strict recount (new `strict_count.py`).** The key is applied to `transcription.txt` in group order and its letters
+  aligned (difflib) with the cipher words of `decipherment.txt`, clear text left out. A word is read only when every
+  group under it is A/B from the sibling's interlinear decipherment (source `s` or `s+L`) and nothing is marked on it.
+  409 cipher words: **186 sure (0.455)**; 115 rest on a context-only value (cumulative 0.736); 37 C-grade or [?]
+  (0.826); 29 with a supplied or corrected letter (0.897); 42 with an unvalued group. This agrees with Brice Dudout's
+  indicative 208 sure words (0.493, issue #2512), which counted C-grade and marked words less strictly. The 92.2% of
+  27 Oct was code tokens read as sense (`measure_sense.py`), not words, and counted context values as read.
+  `fraction_read` and `read_share` are now 0.455; the class stays read in part (every gap blocked from outside).
+- **New key material.** No repository key table matches (see Escalation). The sibling gives nothing more: no
+  context-only group occurs in it. The image-by-image sweep of C8 A 63 (831 images) and C8 A 64 (601) for further
+  glossed letters could not be run: the ANOM and FranceArchives hosts are refused by this environment's network
+  (francearchives.gouv.fr, recherche-anom.culture.gouv.fr, anom.archivesnationales.culture.gouv.fr,
+  www.siv.archives-nationales.culture.gouv.fr), and the images need a browser (proof-of-work page). DECODE
+  (de-crypt.org) redirects a script to its records list (login); Gallica answers 403. `known.py` on Martinique and
+  C8 A finds no other glossed letter of 1755-1765 in the catalogue or the leads.
+- **Ceiling.** Even with every context and C value confirmed by a future glossed letter, the strict share would be
+  338/409 = 0.826 before the supplied letters and open codes; passing 0.95 needs the 1761 key or several more glossed
+  letters of the same code. Next steps: browser sweep of C8 A 63-64 and C8 A 65 for "(chiffrée)" letters with
+  interlinear decipherments; MAR/G/178 and COL B 113/114 in the reading room.
