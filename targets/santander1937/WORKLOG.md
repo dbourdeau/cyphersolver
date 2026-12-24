@@ -54,7 +54,7 @@
   variable-length code groups (Feb 1938) plus correspondence on setting
   up a deciphering section. 010: CTV intercepts, Feb 1938 — "Clave 15"
   letter cipher with interlinear decipherment, C. Aviación "Sur" and Red
-  Alarma Aérea codes, plaintext bulletins only. No further "clave Ñ"
+  Alarma Aérea codes, plaintext bulletins only. No further "clave É"
   ciphertext, no sibling in this table, no key sheet. The whole
   published A00122 series (004–011) has now been read. Note: the
   historiatelefonia editors reproduced only a sample of similar
@@ -64,3 +64,20 @@
 - 2026-12-21 — A00122 sweep posted as a supplementary comment on GitHub
   issue #2743 (00:21 CET, as mikaelhammarlind-spec), text verified
   verbatim against the draft. Issue body untouched, issue left open.
+
+- 2026-12-24 — PR #3545 review update prepared (maintainers' comments
+  of 2026-12-24): the special letter is renamed Ñ → É throughout the
+  target, following the leaf's own note ("Todas las É acentuadas"); the
+  scripts' stream placeholder N was renamed É to match. L1 group 6
+  corrected 6517 → 6317 after a fresh image check (digit-shape
+  comparison against secure 3s and 5s on the leaf; medium confidence);
+  group 7 = 6497 confirmed. L4 ending: the letter after V is a B, not
+  an E, and no stop is visible between V and B — the reading is
+  corrected from "V.B.-" to "VB.-" (medium confidence). Scripts were
+  not re-run: pattern_search.py already used 6317, the other scripts
+  and the stored results used 6517; NOTES.md records the split.
+  scripts/round2.py (Clave Lealtad and Clave F tests, run 2026-12-18)
+  added to the target — it had existed only as a work file. NOTES.md
+  gained the status line "Status: attempted, open" and lost the
+  superseded sentence claiming the AHEA batches beyond AHEA004 were
+  not exhausted (the full sweep was completed 2026-12-21).

@@ -4,20 +4,29 @@ Scan AHEA004 (ahea004-A00122.pdf), page 7. Transcribed from the 400 dpi render.
 Sender SR (Santander) -> EDV 1 (Valencia), transmitted 16:00, 17-5-937.
 
 Preamble (clear, as typed on the leaf; faint line, uncertain letters in [?]):
-ALBACETE DE ALBERICIAS3.- el 6 al 7.- Clave S[?].- Ñ.- 8.- numero
+ALBACETE DE ALBERICIAS3.- el 6 al 7.- Clave S[?].- É.- 8.- numero
 
-Ciphertext, line by line as typed (groups of four figures; the letter Ñ
+Ciphertext, line by line as typed (groups of four figures; the letter É
 occurs as a cipher symbol in line 3):
-L1: 4957 6802 9878 6207 0497 6517 6497 8795 4930 7649
+L1: 4957 6802 9878 6207 0497 6317 6497 8795 4930 7649
 L2: 7659 4076 5940 7621 8701 6254 8754 9281 8767 5131
-L3: 4957 5487 6951 Ñ82 Ñ 3875 4097 8828 7129 8176
-L4: 4028 3075 16 V.B.- (Todas las Ñ acentuadas)
+L3: 4957 5487 6951 É82 É 3875 4097 8828 7129 8176
+L4: 4028 3075 16 VB.- (Todas las É acentuadas)
 
 Notes:
-- L1 group 6 reads 6517 and group 7 reads 6497 at 400 dpi (the project
-  page snippet gives 6317/6437; the image shows 6517/6497).
+- L1 group 6 reads 6317 and group 7 reads 6497 at 400 dpi. Group 6 was
+  first read 6517; a re-check of the enlarged image on 2026-12-24
+  supports 6317 (the digit has the rounded top and the diagonal
+  lower-left tail of this typeface's 3, as in 4930/5131/3075, not the
+  flat top bar and bowl of its 5, as in 4957/7659/8795). The project
+  page snippet also gives 6317. Group 7 = 6497 confirmed (the 9 has a
+  closed loop and a descender); the snippet's 6437 is not supported.
 - L3: the group written "8 8 28" is spaced in the original; read as 8828.
-- L3: counting Ñ as one symbol, the line has 36 symbols = 9 four-symbol
-  groups if "Ñ82" + "Ñ" form one group Ñ82Ñ.
-- L4 ends with the incomplete group "16", then "V.B.-" in clear.
+- L3: counting É as one symbol, the line has 36 symbols = 9 four-symbol
+  groups if "É82" + "É" form one group É82É.
+- L4 ends with the incomplete group "16", then "VB.-" in clear.
+  Image check 2026-12-24: the letter after V is a B (two enclosed
+  counters), not an E; a full stop is visible after the B only - no
+  stop between V and B at this resolution. An earlier reading "V.B."
+  is corrected accordingly.
 - Total: 126 cipher symbols = 63 two-symbol groups.
