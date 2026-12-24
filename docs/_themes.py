@@ -6,7 +6,7 @@ makes no new claim. check() drops nothing silently: a slug that is not a listed 
 """
 COLLECTIONS = [       # key, title, one line, slugs (the first with a picture of its own gives the card its image)
     ('love', 'Love in code', 'Notices in the newspapers, postcards, a binding spell and a royal bride on offer.',
-     '''philadelphia10a132 siena12 tsnsj479 timesfanny1853 timesaibara1854 times1874kate figaro1882linette figaro1887polyphone figaro1893rmay
+     '''philadelphia10a132 siena12 tsnsj479 timesfanny1853 timesaibara1854 times1874kate blackseal1874 figaro1882linette figaro1887polyphone figaro1893rmay
         benedictsson1887 jessze1900 kottler1900 schnaitheim1902 berlinpostcard1902 ticha1903 dederding1903'''),
     ('spies', 'Spies and informers', 'Reports from people who could not sign their names.',
      '''behn1666 nicolobologna1472 sarzana1477 ferducci1532 chauni1567 letellier1644 beuningen1676 schoning1783 jordan1861 greenhow1861 reyes1890'''),

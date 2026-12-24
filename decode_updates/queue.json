@@ -1,6 +1,73 @@
 {
  "_about": "Queue of pending DECODE edits. Add entries via the /writeup skill; build with decode_updates/build.py; set sent:true once edited on DECODE. Brice Dudout agreed on 23 Dec 2026 (issue #3450) that his own transcriptions, keys and readings may go (no images; not geheimschrift1932; breves1610 waits for George Lasry). In shared folders a HOLD that names other people stays until they agree too.",
  "targets": {
+  "ralamb1657code2": {
+   "skip": "DECODE was not searched. Could be sent: key (51 signs), transcription and old decipherment. HOLD: do not send until the contributor agrees (Jakub Frąckiewicz, PR #3525).",
+   "writeup": "https://cyphersolver.com/ralamb1657code2.html"
+  },
+  "riedesel1672": {
+   "skip": "A public DECODE search for Riedesel found no record (contributor, 24 Dec 2026). CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked.",
+   "writeup": "https://cyphersolver.com/riedesel1672.html"
+  },
+  "panchaud1794": {
+   "skip": "No DECODE record of these letters according to the contributor; no DECODE search by the maintainers. HOLD: do not send until the contributor agrees (Team CIARA, issue #3501).",
+   "writeup": "https://cyphersolver.com/panchaud1794.html"
+  },
+  "buys1714": {
+   "skip": "No DECODE record in the local dump of 21 Dec 2026 (catalogue vetting). HOLD: do not send until the contributor agrees (Tarruck Wheeler, issue #3541).",
+   "writeup": "https://cyphersolver.com/buys1714.html"
+  },
+  "haersolte1703": {
+   "skip": "No DECODE record in the local dump of 21 Dec 2026 (catalogue vetting). HOLD: do not send until the contributor agrees (Tarruck Wheeler, issue #3539).",
+   "writeup": "https://cyphersolver.com/haersolte1703.html"
+  },
+  "rumpf1716": {
+   "skip": "No DECODE record in the local dump of 21 Dec 2026 (catalogue vetting). HOLD: do not send until the contributors agree (Tarruck Wheeler, issue #3538; Jakub Frąckiewicz, PR #3533).",
+   "writeup": "https://cyphersolver.com/rumpf1716.html"
+  },
+  "rudolfaugust1683": {
+   "skip": "No DECODE record for this slip in the stored DECODE lists (catalogue vetting, 21 Dec 2026; the live site was not searched). HOLD: do not send until the contributor agrees (tox5tox5, issue #3339).",
+   "writeup": "https://cyphersolver.com/rudolfaugust1683.html"
+  },
+  "mainz410": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Luca Di Santo, issue #3457).",
+   "writeup": "https://cyphersolver.com/mainz410.html"
+  },
+  "bulbeck1600": {
+   "skip": "No DECODE record for this manuscript in the stored DECODE lists (catalogue vetting, 21 Dec 2026; the live site was not searched). HOLD: do not send until the contributors agree (twocool, PR #3317; Tarruck Wheeler, issue #3527).",
+   "writeup": "https://cyphersolver.com/bulbeck1600.html"
+  },
+  "kassel1600": {
+   "skip": "No DECODE record is named in the notes; no live DECODE search is recorded there. HOLD: do not send until the contributor agrees (Tarruck Wheeler, issue #3542).",
+   "writeup": "https://cyphersolver.com/kassel1600.html"
+  },
+  "kassel1606": {
+   "skip": "No DECODE record is named in the notes; no live DECODE search is recorded there. HOLD: do not send until the contributor agrees (Tarruck Wheeler, issue #3527).",
+   "writeup": "https://cyphersolver.com/kassel1606.html"
+  },
+  "kassel1590": {
+   "skip": "No DECODE record is named in the notes; no live DECODE search is recorded there. HOLD: do not send until the contributor agrees (Tarruck Wheeler, issue #3526).",
+   "writeup": "https://cyphersolver.com/kassel1590.html"
+  },
+  "caracas1915": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Bernardo Montalvo, issue #3265).",
+   "writeup": "https://cyphersolver.com/caracas1915.html"
+  },
+  "ramirez1924": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Luca Di Santo, issue #3492).",
+   "writeup": "https://cyphersolver.com/ramirez1924.html"
+  },
+  "wells1871": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Jakub Frąckiewicz, PR #3532).",
+   "writeup": "https://cyphersolver.com/wells1871.html"
+  },
+  "sloan1883": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Jakub Frąckiewicz, PR #3530).",
+   "writeup": "https://cyphersolver.com/sloan1883.html"
+  },
+  "brulart1593": {
+   "skip": "DECODE was not searched for these two letters or for the key sheet. If records exist or are opened, they would take the key sheet BnF fr. 3995 no. 40, f. 75r (targets/brulart1593/key.tsv, 195 entries) and the transcriptions of fr. 3984 f. 198r and fr. 3983 f. 196r, with Satoshi Tomokiyo named for the pairing and the earlier sign values. HOLD: do not send until the contributor agrees (Jakub Frąckiewicz, PR #3520)."
+  },
   "naples1745": {
    "hold": "HOLD: contributed work (mmcbratney, PR #3482). R8090-R8145: dates, writer and recipient, transcriptions, two keys. Do not send the transcriptions, keys or decodes until the contributor agrees; metadata corrections may go.",
    "skip": "R8090 to R8145 (56 records, BL Add MS 20620): decoded, not read. Proposed metadata: sender Secretariat of State (Cardinal Silvio Valenti Gonzaga), receiver Luigi Gualterio, nuncio at Naples, 1745-1753; the dates per record are in targets/naples1745/profile.json. To be made into record entries when the contributor agrees."
@@ -132,7 +199,7 @@
    "hold": "HOLD: contributed transcription, key and reading (William L. L. Williams V, PR #2574). Do not send them until the contributor agrees."
   },
   "ahsedena1914": {
-   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Bernardo Montalvo, issue #3298)."
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Bernardo Montalvo, issues #3298 and #3265)."
   },
   "diaz1911": {
    "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Bernardo Montalvo, issue #3298)."
@@ -287,7 +354,8 @@
   "limantour1898": {
    "writeup": "https://cyphersolver.com/limantour1898.html",
    "skip": "Not on DECODE (CEHM-Carso, Mexico): a public search found no record for Limantour, Reyes or CDLIV, so there is no record to edit.",
-   "consent": "Brice Dudout agreed on 23 December 2026 (issue #3450) that transcriptions, keys and readings of their own may go to DECODE; no images"
+   "consent": "Brice Dudout agreed on 23 December 2026 (issue #3450) that transcriptions, keys and readings of their own may go to DECODE; no images",
+   "hold": "HOLD for the three telegrams of 1906 (2a.1906.3.98, .99, .101): do not send until the contributor agrees (tox5tox5, issue #3445)."
   },
   "evora1913": {
    "writeup": "https://cyphersolver.com/evora1913.html",
@@ -7823,14 +7891,16 @@
   "palm1727": {
    "writeup": "https://cyphersolver.com/palm1727.html",
    "key": {
-    "decode": "none: no key found (metadata correction only); R7928 (Windischgraetz) tested, does not fit"
+    "file": "targets/palm1727/key.tsv",
+    "lang": "DE",
+    "how": "Key recovered from the ciphertext alone by Viktor Kvant (PR #3529, 24 Dec 2026), Tydwerk v6 with Gemini; R7928 tested, does not fit"
    },
    "cite": null,
    "fields": {
     "cleartext_lang": "German",
     "plaintext_lang": "German",
     "cipher_types": "homophonic, nomenclator",
-    "start_year": "1727",
+    "start_year": "1726",
     "receiver": "Count Starhemberg",
     "origin_city": "London"
    },
@@ -7838,10 +7908,16 @@
     "R7927": {
      "decode_status": "Partially decrypted",
      "proposed": "Partially decrypted",
-     "note": "German letter of Karl Joseph von Palm, Imperial resident in London, 1727, mostly clear; 14 ciphered passages, a few groups glossed at the time (33=e 23=n 10=d 15=t 40=long s 230=der). Not read: no key found. R7930 (f.41) holds only a cover and a French/Italian decipherer worksheet, no ciphertext.",
-     "reading": null,
+     "note": "HOLD: do not send until the contributor agrees (Viktor Kvant, PR #3529). German letter of Karl Joseph von Palm, Imperial resident in London, mostly clear, 17 ciphered passages; written after 23 January 1726 (death of Countess Platen; George I landed at Rye on 3 January 1726 Old Style), not 1727. Key recovered from the ciphertext alone; 22 of 26 cipher words deciphered, codes 474, 799, 432, 423 open. The values 10=d, 15=t, 40=long s, 230=der noted earlier from the glosses were wrong: 10=e, 15=r, 40=r, 230=e. R7930 (f. 41) holds only a cover and a worksheet for a French/Italian code, no ciphertext.",
+     "reading": [
+      {
+       "file": "targets/palm1727/reading.md"
+      }
+     ],
      "sent": false,
-     "reading_not_needed": true
+     "transcription": [
+      "targets/palm1727/ct.txt"
+     ]
     }
    }
   },
@@ -20366,10 +20442,12 @@
    "skip": "Not a DECODE record: FAPECFT, Archivo Plutarco Elías Calles, El Colegio de México CM_CFCE_0020_1919, scan tt44ps16j, pp. 1-2 (catalogue 10815, no decode_ids); the catalogue vetting of 16 Dec 2026 searched the DECODE list for Damasco and Diéguez and found no record, so there is nothing to correct. The transcription, key (DAMASCO) and reading are in targets/damasco1917. A second AI transcription by Ben Hammersley (issue #3047) agrees at 685 of 687 positions. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "blackseal1874aug": {
-   "skip": "Not on DECODE: no record for The Times (London), 29 August 1874, Black Seal personal notice (catalogue 10607); DECODE, HCPortal and Cryptoole searched in the catalogue vetting of 13 Dec 2026, so there is no record to correct. Candidate new record (English newspaper notice, repeating Vigenere RICE with fitted phase breaks, decoded, not read, attempted and open; OCR text from the Ciphers of the Times corpus, Newspapers/0FFO-1874-AUG29-001.txt, lines 4-6; targets/blackseal1874aug/ciphertext.txt and key.tsv). The print is in the Times Digital Archive (Gale), held material, not seen. Hold: emelele has not been asked about DECODE use of his key and segment starts."
+   "skip": "Not on DECODE: no record for The Times (London), 29 August 1874, Black Seal personal notice (catalogue 10607); DECODE, HCPortal and Cryptoole searched in the catalogue vetting of 13 Dec 2026, so there is no record to correct. Candidate new record (English newspaper notice, Vigenere key RICE without a restart, read in part; targets/blackseal1874aug/transcription.txt, key.tsv, reading.md). HOLD: do not send until the contributors agree (emelele, issue #2414; Andrew Sabo, issue #3468).",
+   "writeup": "https://cyphersolver.com/blackseal1874.html"
   },
   "blackseal1874sep": {
-   "skip": "Not on DECODE: no record for The Times (London), 15 September 1874, Black Seal personal notice (catalogue 10608); DECODE, HCPortal and Cryptoole searched in the catalogue vetting of 13 Dec 2026, so there is no record to correct. Candidate new record (English newspaper notice, repeating Vigenere RICE with fitted phase breaks, decoded, not read, attempted and open; OCR text from the Ciphers of the Times corpus, Newspapers/0FFO-1874-SEP15-001.txt, lines 13-17; targets/blackseal1874sep/ciphertext.txt and key.tsv). The print is in the Times Digital Archive (Gale), held material, not seen. Hold: emelele has not been asked about DECODE use of his key and segment starts."
+   "skip": "Not on DECODE: no record for The Times (London), 15 September 1874, Black Seal personal notice (catalogue 10608); DECODE, HCPortal and Cryptoole searched in the catalogue vetting of 13 Dec 2026, so there is no record to correct. Candidate new record (English newspaper notice, Vigenere key RICE without a restart, read in part; targets/blackseal1874sep/transcription.txt, key.tsv, reading.md). HOLD: do not send until the contributors agree (emelele, issue #2414; Andrew Sabo, issue #3468).",
+   "writeup": "https://cyphersolver.com/blackseal1874.html"
   },
   "ewsum1593": {
    "skip": "Not on DECODE: the repository index holds no Groninger Archieven record (as for ewsum1535; the live database was not queried); the seven letters (catalogue 8924-8930, inv. 696/201), key 26 (KHA A23-311) transcriptions and reading are in targets/ewsum1593/ (Craig Vander Galien, PR #2229). No page yet: to be joined with nassaugrol1606 (same key)."
