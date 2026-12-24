@@ -1,0 +1,56 @@
+[
+ {
+  "title": "Cornelis Moeringh to Gaspar Fagel, Copenhagen, 1681-1684: number cipher with switch signs, key rebuilt; the unglossed run of September 1684 read",
+  "shelfmark": "Nationaal Archief, 3.01.18 (Fagel), inv. 355 (scans 2, 6, 19, 33, 98, 101, 103), inv. 356 (scans 22, 24, 102), inv. 358 (scan 64 left)",
+  "link": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/358/file/NL-HaNA_3.01.18_358_0064",
+  "reason": "Read here, so not a lead. Key recovered from the readings Fagel's office wrote over the runs of 1681-82 (moeringh_key.py): letters are the numbers 9-38 in several alphabets, and 20, 21 and 25 switch between them; a word list in rough alphabetical order starts at 39. It reads runs not used to build it. Inv. 356 scan 102, glossed: 'Carelskroon' (sign 24 opens a further alphabet there). Inv. 355 scan 2, no gloss: 'heer graef Alefelt', the minister said to dislike the clearing of Wismar. Inv. 355 scan 101, gloss hard to read: 'tot Weenen'. Inv. 358 scan 64, 13/23 September 1684, no gloss, 62 64 373 82 25 27 37 11 20 13 33 23 31 9 91: 'dat den Coninck [geen] geweten [heeft]', what the Elector of Brandenburg told the Danish Queen's preacher, 'that the King has no conscience'; Moeringh calls the words too strong for a minister's report. In that run 'dat den Coninck' and 'gewet-' come from the key; '-en' (after a switch sign 23 seen nowhere else), 82 'geen' and 91 'heeft' are inferred from sense and the order of the word list. Open: 267 and 392."
+ },
+ {
+  "title": "Johan Ham to Gaspar Fagel, Berlin, 22 May 1685: two short letter-cipher runs",
+  "shelfmark": "Nationaal Archief, 3.01.18 (Fagel), inv. 344, scans 15-16",
+  "link": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/344/file/NL-HaNA_3.01.18_344_0015",
+  "reason": "Read between the lines at the time, and under the length bar. Simple letter substitution: 'm x d r . t c e(?) b t r x o' is glossed 'syne hoogheyt' and 'i k l d b r' is glossed 'france', which gives m=s x=y d=n r=e t=h o=t i=f k=r l=a. The letter read as b stands for g in one run and c in the other, so one of the two is probably misread; c and e(?) both stand for o."
+ },
+ {
+  "title": "Coenraad van Beuningen to Gaspar Fagel, London and Westminster, November 1674",
+  "shelfmark": "Nationaal Archief, 3.01.18 (Fagel), inv. 247, scans 78-80 (letter dated 27 November in pencil) and 82-84",
+  "link": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/247/file/NL-HaNA_3.01.18_247_0079",
+  "reason": "Both ciphered letters have the reading of the time between the lines. Same type as targets/beuningen1676 (homophonic numbers, colon-marked words, letter-prefixed nomenclator); inv. 247 is not among the volumes from which that key was rebuilt (248-250), so these pages are extra key material: o243 oorlog, v511 Vranckryck, s472 Sweden, m119 Majesteyt, m159 mediatie, r433 resolutie, g120 geen, v475 voorcomen."
+ },
+ {
+  "title": "Cederhielm to Count Horn, St Petersburg, 1726: numeric code with three unglossed passages marked B, BB and AA",
+  "shelfmark": "Riksarkivet, Diplomatica Muscovitica 2113.1/1/55/157, R0003201, images 256, 257, 259, 268, 269",
+  "link": "https://sok.riksarkivet.se/bildvisning/R0003201_00269",
+  "reason": "Three-figure code groups with a few three-letter codes for names (lrk Wien, Zph Preussen, hmg Engelland, dmk Dannemark, pmg minister, lcg alliance, bmd Bassewitz, 618 Swerige); the reading of the time stands between the lines. Three passages have no reading, each at the end of a cipher stretch. Marked BB (257): 58434756890106858. Marked B (268): 58405621025683567789015789 43890. Marked AA (269, letter of 7 October 1726): 445 278 lmg 192 443 377 629 531 854 967 srk 620 9 / 552 955 627 444 137 895 954 352. In the two B passages neighbouring figures go up by one two to four times as often as in the read passages (cederhielm_blind_test.py; at most 1 in 100 control windows do so), as in made-up filler. The AA passage does not show this and the clerk divided it into groups; it is either filler too or about 20 groups never read. Not promoted because the letter is read around it and the passage may be filler. The earlier sampling note 'no cipher seen' for R0003201 (sweep_2026-11_riksarkivet_west) is wrong."
+ },
+ {
+  "title": "Willem van Haren to Gaspar Fagel, Stockholm, August 1672: number substitution, read at the time",
+  "shelfmark": "Nationaal Archief, 3.01.18 (Fagel), inv. 364, scan 1",
+  "link": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/364/file/NL-HaNA_3.01.18_364_0001",
+  "reason": "Two runs of about 90 numbers with the reading in the margin and between the lines ('dispariteyt van sentimenten onder de Ryckraden van Sweeden is oorsaecke dat den uytslach ... in onseeckerheyt fluctueert'). It gives the letters 9 t, 10 u, 12 k, 13 l, 14 m, 15 n, 16 o, 17 p, 19 r, 20 s, 21 i, 22 h, 24 f, 25 e, 26 d, 27 c, 28 a, 30 y; 43 and 70 are words. May bear on catalogue 4411 (Fagel to Van Haren, 1672, Tresoar 786 Hs, not online): same two men and same year, so this key is the first to try there. Not attached, because that letter has not been seen."
+ },
+ {
+  "title": "Consul Venture de Paradis, Crimea, to Höpken and Carleson, December 1741 - spring 1742: French four-digit code, read at the time",
+  "shelfmark": "Riksarkivet, Diplomatica Turcica, Tatarica, R0003209, images 336-338, 342-345, 348-351 (enclosures of the envoys' despatches to the chancery president)",
+  "link": "https://sok.riksarkivet.se/bildvisning/R0003209_00343",
+  "reason": "French extracts with groups of 1000-1999 struck through and the reading written above them; every group seen on images 336, 343 and 351 (the ones opened at full size) has a reading. Not the envoys' own code (there 1450 is 'sta', here 'la'). Values: 1354 le, 1913 Chan, 1443 de, 1450 la, 1516 Porte, 1832 Prince, 1010 Constantinople, 1631 Suede part. Useful for the French extracts in the sibling volumes: catalogue 2244 (R0003637, image 227) and 2248 (R0003636); not compared with them."
+ },
+ {
+  "title": "Two Latin letters from Khmelnytsky's court, 1655 and 16 November 1656 (old style): number cipher, read at the time, in the key of targets/lilliecrona1657",
+  "shelfmark": "Riksarkivet, Diplomatica Muscovitica, Cosacica 1a, SE/RA/2113/2113.2/1a, R0000480, images 220-225 and 235",
+  "link": "https://sok.riksarkivet.se/bildvisning/R0000480_00221",
+  "reason": "(1) Copy of a letter of Stephanovicz, Boguslaw Radziwill's envoy to Khmelnytsky (images 221-222; '1655' is a later pencil note); its passages A, B, C are written out in clear on image 235. (2) Letter of 16 November 1656 to the Swedish king (images 224-225, no signature on the copy); its passages A, B are written out on image 220. Both use the letter key that Viktor Kvant recovered blind from Lilliecrona's Swedish letters of 1657: 678 groups in 31 runs, 97.5% of the clear letters matched in order, against a best of 31.1% for 1000 shuffled keys (cosacica_key_check.py; one reader, one pass). So the key is confirmed from outside the text. Changes it suggests to key.tsv: 75 = m (key has å), 61 = q and 62 = x (not in the key), 26 is a filler at its only place here (key has c), 20 = b but also a filler at the end of a name."
+ },
+ {
+  "title": "Coenraad van Heemskerck to Grand Pensionary Gaspar Fagel, Madrid, 24 June 1683 (Dutch, 1,588 numbers)",
+  "shelfmark": "Nationaal Archief, NL-HaNA 3.01.18 inv. 398, scans 78 (right) to 81 (right)",
+  "link": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/398/file/NL-HaNA_3.01.18_398_0078",
+  "reason": "Read here, so not staged; the best candidate of this lane for a target folder. No decipherment on the pages or on scans 82-83. Key recovered from the ciphertext alone (heemskerck1683_solve.py): the numbers 6-85 are the alphabet in order, a 6-7, b 8-9, c 10-11, d 12-13, e 14-17, f 18-21, g 22-25, h 26-29, i 30-33, k 34-37, l 38-41, m 42-45, n 46-49, o 50-53, p 54-56, q 57-59, r 60-62, s 63-65, t 66-67, u/v 68-71, w 72-75, x 76-79, y 80-83, z 84-85 (borders of p, q and r set by hand from words; 58 does not occur). It is not the key of heemskerck1676 or heemskerck1675. Transcription heemskerck1683.txt, one reader, no second reading. The whole text reads as Dutch sentences with a few slips (54 for o once, partifuliere, houcen, grnnts). 66% of the 191 cipher words of 4 or more letters stand in a list of old Dutch prose, against 1.6% for the best of 1,000 shuffled keys (heemskerck1683_check.py). Content: Spain cannot pay; laying hands on the fleet and galleons, cutting the mercedes and taking the church silver are weighed and found hopeless; without England the Republic cannot fight France; he is persuaded that all the King's offices and coffers do not hold ten thousand rixdollars. His clear letter of the same day to the States of Holland (inv. 393, scans 30-33) is about trade at Cadiz and is not a copy; no cipher or copy was seen in the rest of inv. 393 at sheet size. Not checked: the States General's registers, Heemskerck's own papers (1.02.01), the literature beyond one web search, which found nothing on this letter. known.py has no hit on the shelfmark."
+ },
+ {
+  "title": "Coenraad van Heemskerck to Grand Pensionary Gaspar Fagel, Madrid, three letters of June to August 1681 in a number code",
+  "shelfmark": "Nationaal Archief, NL-HaNA 3.01.18 inv. 397, scans 82 and 85; 87-88; 91-92",
+  "link": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/397/file/NL-HaNA_3.01.18_397_0082",
+  "reason": "Deciphered at the time: between the lines on scans 82 and 85, on a separate sheet at scan 88 right for the letter on 87-88 (dated 24-7-1681 in pencil), and in the margin on 91-92 (7 August 1681). System: numbers to 100 are letters (22-24 o, 26-29 e, 42-45 s, 80-83 n), about 100-235 common words in alphabetical order (108 als, 123 dat, 142 ende, 155 het, 206 te, 212 van), and the letters a, b, c, d or f with a number are further words (c 86 oorlog, c 386 pretensie, d 141 stellen). Those three glossed texts would allow a partial key; it was not built here. It is written differently from Battier's code of 1686 (battier1686), and it was not compared with that key table. Not checked: whether an open Dutch entry of 1675-1685 (such as catalogue 378, Van Beuningen) uses this code."
+ }
+]

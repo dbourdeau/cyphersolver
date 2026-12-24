@@ -8,6 +8,8 @@ have lifted since. A sweep that closes a gap removes its row here.
 "Swept" mostly means catalogue level: few sweeps looked at pages, and a catalogue that does not note cipher hides its
 ciphers from any term search.
 
+**Archivi Nazionali and the Estense library: closed to scripts (23 Dec 2026).** The terms of the Archivi Nazionali portal bar robots and mass extraction, which covers the JSON search and manifest route used by `sweep_2026-11_an_digitised` and `sweep_2026-12-02_an_paging`; the Estense platform policy bars scraping. Do not use those routes. The whole Venice, Genoa and Milan series need permission from the Istituto centrale per gli Archivi or a person opening them by hand: ranked list in `hunt_2026-12-23/italy_whole/README.md`.
+
 ## Never swept
 
 No sweep is named for these. This list is an absence, found on 2 Nov 2026 by keyword search of the sweep notes,
@@ -557,3 +559,15 @@ ONB (leads 2832-2837), retry 15 Nov: api.onb.ac.at manifests 504 and the new vie
   volumes of inventories, editions and journals by pattern search; CAW-WBH I.301.8.660 complete.
 - **Sampled, not closed:** BnF ambassadors' volumes and Riksarkivet diplomats' letters (many views not looked at).
 - **Not done:** about 40 CAW-WBH PDFs, 760 Lisbon records, 9,000 avr.org.ua records, 51 printed volumes; Dupuy 263, 264, 269 have no scan online.
+
+## Hunt of 23 Dec 2026 (`hunt_2026-12-23`)
+
+61 promoted (53 scan, 8 not online), one entry per key. Each lane's README lists what it searched, what refused it and what is left.
+
+- **Paged:** the Polish General Staff intercept files (CAW-WBH I.301.8, every PDF that could be found); German Foreign Office cipher volumes (`paaa`, `paaa2`); Penn Codex and LJS manuscripts
+  (`penn`, `penn2`, `penn3`, `penn4`); Mexican army, Escobedo and Felix Diaz papers (`mexico` to `mexico5`); Fagel papers at the Nationaal Archief and
+  Riksarkivet volumes (`nordic`, `nordic2`); Romanian archives online, Risorgimento museum, Czartoryski volumes (`southeast`).
+- **Sampled, not closed:** CEHM-Carso cards that do not mention cipher (about 1% of the XXI cards opened hide one; confirmation letters from consuls and agents are the best vein, `cehm5`);
+  the 413 consul and agent cards gave none (`mexico5`). Nationaal Archief 2.01.08 inv. 301, 315, 326 and 358 were viewed at every fourth scan.
+- **Left, listed in the lane READMEs:** 20 Penn volumes (`penn4`); about 17 Fagel numbers and most of 2.01.08 (`nordic2`); DCXXI boxes 11-17 (`mexico5`).
+- **Not done:** US newspapers (Library of Congress refusals); the Italian state archives (closed to scripts).

@@ -1,0 +1,64 @@
+[
+ {
+  "title": "\"Tiburcio\", Durango, to General Mariano Escobedo, four lines in figures and signs, October 1879",
+  "year": 1879,
+  "date": "28 October 1879 (month written as an abbreviation, 8bre or Obre)",
+  "correspondents": "\"Tiburcio\" (surname not given) → Gen. Mariano Escobedo",
+  "place": "Durango",
+  "language": "Spanish",
+  "region": "Americas",
+  "period": "1801-1900",
+  "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/14609 (private correspondence of General Mariano Escobedo), vol. 19, PDF p. 89-94 (cipher p. 94)",
+  "folio_note": "68 cipher units (two-digit numbers and single signs, 52 different) in 12 words separated by commas, on four lines. Read twice on the scan at 1500-2200 px. The first count, 116, counted every figure singly.",
+  "cls": "B",
+  "importance": 3,
+  "solvability": 1,
+  "difficulty": 5,
+  "status": "Open as far as checked. No reading between the lines or on pp. 89-95; seven keys from the same papers and a word-pattern search tried, not deciphered.",
+  "why": "A friend in Durango writes to Escobedo in the months when Escobedo was in touch with opponents of Díaz; the lines are introduced as news \"para que V. se ría\".",
+  "score_note": "68 cipher units (two-digit numbers and single signs, 52 different) in 12 words separated by commas, on four lines. Read twice on the scan at 1500-2200 px. The first count, 116, counted every figure singly.",
+  "verify": "Too short for a solution from the text alone: find another letter of Tiburcio or his key in vols. 25-27 and 31-42 of exp. 14609, not looked at.",
+  "source": "Memórica México (scans of the Archivo Histórico de la Secretaría de la Defensa Nacional)",
+  "links": [
+   {
+    "label": "Scan, exp. 14609 vol. 19, PDF page 94",
+    "href": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_14609_19.pdf#page=94"
+   }
+  ],
+  "access": "online",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-23",
+   "by": "Claude Opus 5.6 swarm, lane mexico2; second reader lane mexico3",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_14609_19.pdf#page=94",
+    "extent": "68 cipher units (two-digit numbers and single signs, 52 different) in 12 words separated by commas, on four lines. Read twice on the scan at 1500-2200 px. The first count, 116, counted every figure singly.",
+    "cipher": "* 99 ∧ 10 33 17 70 × , 55 69 , 53 35 72 11 42 92 34 , / 64 88 58 97 67 77 36 , 55 * , % 25 ✗ 48 73 × 88 89 34 , / 13 84 59 ♁ , 55 86 , 44 90 43 × 16 # 29 , / * = ✗ 17 40 53 , 86 28 76 67 , H ÷ φ 30 70 ⊙ ♁ ∧ 15 ∩"
+   },
+   "prior_art": {
+    "decode": "Not checked for this item beyond the project's catalogue and leads.",
+    "tomokiyo": "Not checked.",
+    "lasry": "Not checked.",
+    "edition": "No printed edition of Escobedo's private papers was identified. The biographies found by the search (UANL; INEHRM 2026) were not opened.",
+    "literature": "Narváez 2015 (Historia Mexicana 65/2) prints telegrams from exps. 9288, 11632 and 9924 according to the notes of lane digital, 21 Dec 2026; exp. 14609 is not named there. The article was not reopened. Narváez's book of 2019 was not seen."
+   },
+   "key_check": "Units compared by script with the numeric keys from the same papers (3rd Division, Cabañas, Zenea, Palacios, Ceballos) and with the number keys of targets trevino1878, trevino1879, mierteran1879, diezgutierrez1878, diezgutierrez1878b, enriquez1879, garciaguerra1871, taulet1866, arroyo1865: no words. The Hernández and Revueltas keys use letters and cannot apply. The 'cifra del N' (Monroy) was not run by script; its values are not listed. A word-pattern search with a Spanish word list gave 548 different fillings with nearly equal scores, so the text does not fix its own key.",
+   "duplicates": "Nothing from exp. 14609 in catalogue.json or leads.json (known.py and grep, 23 Dec 2026).",
+   "searches": [
+    {
+     "query": "Web search: Roberto Narváez criptografía militar mexicana Mariano Escobedo correspondencia cifrada 1868 1871 1879 AHSEDENA XI/481.4/14609",
+     "result": "Narváez 2015 and unrelated items; nothing on this file."
+    },
+    {
+     "query": "grep of catalogue.json for Escobedo, Corella, Cortina, Cabañas, Monroy; known.py for the shelfmark",
+     "result": "Entries 11474-11486 and 11497-11503 only, all telegrams from other files; nothing from exp. 14609."
+    }
+   ]
+  }
+ }
+]

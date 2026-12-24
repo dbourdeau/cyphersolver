@@ -1,0 +1,92 @@
+[
+ {
+  "title": "Arabic alchemical recipes with a passage in invented signs and separated letters, Fawāʾid al-ḥabīb of Ibn al-Bahāʾ, probably Egypt, about 1400",
+  "year": 1400,
+  "date": "about 1400 (Penn's dating of the paper)",
+  "correspondents": "None: a treatise. Author Ibn al-Bahāʾ (Abū ʿAbd Allāh Muḥammad); scribe ʿAlī ibn ʿAbd Allāh al-Anṣārī",
+  "place": "Egypt (probable, Penn's record)",
+  "language": "Arabic probable (the text around it is Arabic; no reading)",
+  "region": "Middle East",
+  "period": "before 1497",
+  "shelfmark": "University of Pennsylvania, Kislak Center, LJS 455, ff. 60v-61r",
+  "folio_note": "F. 60v lines 6-25 and f. 61r lines 1-4: 18 lines wholly or partly in cipher, about 335 signs (337 in the first copy, 334 in the second), inside clear recipes. Signs are separated Arabic letter shapes, digit shapes and invented signs (cross, T-bar, V and inverted V, arches, angles). Red on f. 60v line 16: 'bayāḍ' (blank) and five filler marks, so the scribe's exemplar probably had a gap there. In the margins: rotated strokes and hooks on f. 60v, cut by the binder, and two short groups in a thicker ink on f. 61r. After the passage f. 61r goes on in clear with a remark, 'I have not seen [word doubtful] in the world anyone more foolish of mind than the one who tarjama this waḍʿ; let it be looked into'. Tarjama may mean 'enciphered', but also 'rendered' or 'set down' (not checked by an Arabist). The margin beside it has 'qābil' (collate). Other short coded words in the volume, not counted: f. 1r (upside down, two trimmed lines), f. 54r line 17 (digits), f. 58r (digits), ff. 166v-167r, f. 181r (three signs, with a small word above them).",
+  "cls": "A",
+  "importance": 3,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "Unread as far as checked. Second reader, 23 December 2026: no key, sign table or decipherment in the volume (all 477 images seen again on contact sheets). Held and common keys and a computer solving attempt gave no reading.",
+  "why": "About 335 signs of continuous cipher in an Arabic alchemical book of about 1400, with clear recipe text on both sides of each run to supply cribs, and a remark in the text itself, just after it, scorning whoever wrote it in this form. Penn's record does not mention it.",
+  "score_note": "Two copies agree on 317 of 338 aligned positions (93.8%, after matching sign names, so an upper figure). About 36 sign classes. The upright stroke is 100 of 334 signs (30%); no stretch of the surrounding recipes of that length has a letter above 20.4%, so it is not a plain one-sign-one-letter text with the stroke as a letter. The stroke is followed by hah 21 times (about 10 expected by chance). It may be a null, a divider or half of a two-stroke sign. The solver's best score beat 5 shuffled copies in each of five arrangements, by small margins, and gave no sense; on recipe text enciphered with homophones to the same length it recovered only 31-67% of letters, so the failure does not rule out a substitution. The scribe may have copied signs he did not understand, so miscopying is likely.",
+  "verify": "Copies: research/hunt_2026-12-23/penn3/ljs455_f60v_f61r.txt and ljs455_second_copy.txt (with sign list and doubts). Scripts and logs: ljs455_compare.py, ljs455_keytests.py, ljs455_solve.py, ljs455_mono.py. Next: another copy of the Fawāʾid al-ḥabīb, where the signs may be better copied or the passage in clear; an Arabist's reading of the remark on f. 61r.",
+  "source": "OPenn, LJS 455, images 0294_0123 and 0294_0124, viewed 23 December 2026; description from Penn's TEI record.",
+  "links": [
+   {
+    "label": "OPenn image f. 60v",
+    "href": "https://openn.library.upenn.edu/Data/0001/ljs455/data/web/0294_0123_web.jpg"
+   },
+   {
+    "label": "OPenn image f. 61r",
+    "href": "https://openn.library.upenn.edu/Data/0001/ljs455/data/web/0294_0124_web.jpg"
+   },
+   {
+    "label": "OPenn LJS 455",
+    "href": "https://openn.library.upenn.edu/Data/0001/html/ljs455.html"
+   },
+   {
+    "label": "Schoenberg Institute, Manuscript Monday: LJS 455",
+    "href": "https://schoenberginstitute.org/2024/09/02/manuscript-monday-penn-librarys-ljs-455-fawa%CA%BCid-al-%E1%B8%A5abib-zinjar-al-%E1%B8%A5ukama%CA%BC-video-orientation/"
+   }
+  ],
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-23",
+   "by": "Claude Opus 5.6 swarm, lane penn3",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://openn.library.upenn.edu/Data/0001/ljs455/data/web/0294_0123_web.jpg, 0294_0124_web.jpg",
+    "extent": "18 lines on two facing pages, about 335 signs; second copy made from the master images 0294_0123.tif and 0294_0124.tif at about 3x",
+    "cipher": "separated Arabic letter shapes, digit shapes and invented signs in runs within clear Arabic; no interlinear reading"
+   },
+   "prior_art": {
+    "decode": "Local DECODE list.json (10,106 records) searched for Arab, Schoenberg, Pennsylv, alchem and LJS: no match. The live database was not queried.",
+    "tomokiyo": "Web search limited to cryptiana.web.fc2.com and other cipher sites: nothing on this manuscript.",
+    "lasry": "Web search limited to tandfonline.com, de-crypt.org and cipher sites: nothing on this manuscript.",
+    "edition": "No printed edition and no second copy of the Fawāʾid al-ḥabīb found in three web searches in Arabic and transliteration (23 December 2026). Printed catalogues and handbooks (Ullmann, Sezgin) not checked.",
+    "literature": "Penn's TEI record, read in full text search, has no mention of a cipher. Web searches found the Penn, Internet Archive and DLME records, a Schoenberg Institute post of 2 September 2024 and studies of the seals; no result mentions a cipher. The post's address now redirects to a page that returned 404, and its video was not watched. The studies were not opened."
+   },
+   "key_check": "No key or sign table in LJS 455 (images 0-476, two readers, contact sheets). Run on the text, 23 December 2026: letters and digits at face value, the partial Arabe 2562 key (two variants), and 676 regular substitutions (shifts and affine maps, reversal, half swap, neighbour swap, in abjad and alphabetical order), with and without the upright stroke, against 60 shuffled copies: none reads, best scores within the shuffled range. Compared by sign shape only: LJS 456 (29 invented shapes) and LJS 441 (digits with loops): no match. LJS 51 (Ibn al-Durayhim): its 209 by-eye key files, each with its own alphabet, were searched by script for sign names; none names more than 12 of 20 of the common shapes here, and none was run as a key. Not run: LJS 382 (Latin), Ibn Waḥshiyya's alphabets (none held), LJS 441's unread second alphabet. The other Arabic entries in the catalogue and leads were compared by their descriptions only.",
+   "duplicates": "catalogue.json, leads.json, targets/ and the hunt lanes searched for LJS 455, Zinjar, Fawa'id al-habib and image prefix 0294: only the hunt's own list of unread LJS numbers. Searched again by the second reader for the shelfmark, titles and image prefix: the same result.",
+   "searches": [
+    {
+     "query": "Fawa'id al-habib Ibn al-Baha' alchemy manuscript LJS 455 cipher passage Zinjar al-hukama' (upenn, schoenberginstitute, academia, jstor, brill, wikimedia)",
+     "result": "Penn and Schoenberg Institute records; no mention of a cipher"
+    },
+    {
+     "query": "undeciphered Arabic alchemical manuscript cipher signs Lasry Tomokiyo Penn Schoenberg LJS 455 (cryptiana, de-crypt, scienceblogs, ciphermysteries, tandfonline)",
+     "result": "nothing on this manuscript"
+    },
+    {
+     "query": "\"فوائد الحبيب\" ابن البهاء الكيمياء مخطوط",
+     "result": "only the Penn manuscript (DLME, Internet Archive); no other copy"
+    },
+    {
+     "query": "\"زنجار الحكماء\" الهاشمي مخطوط نسخة كيمياء OR صنعة",
+     "result": "no other copy; nothing on a cipher"
+    },
+    {
+     "query": "ابن البهاء أبو عبد الله محمد \"الفوائد\" صنعة الكيمياء مخطوط نسخة أحمد بن سعد الله الهاشمي زنجار",
+     "result": "no other copy; a differently titled alchemical Fawāʾid (al-Fawāʾid al-ṣināʿiyya) appears without author, not opened"
+    },
+    {
+     "query": "LJS 455 Arabic alchemical manuscript cipher undeciphered Fawa'id al-habib (cryptiana, de-crypt.org, tandfonline, ciphermysteries, scienceblogs.de)",
+     "result": "nothing on this manuscript"
+    }
+   ]
+  }
+ }
+]

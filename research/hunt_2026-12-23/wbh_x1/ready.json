@@ -1,0 +1,467 @@
+[
+ {
+  "counted": true,
+  "region": "Scandinavia",
+  "period": "1901-1950",
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "source": "Central Military Archive, Military Historical Bureau, Warsaw (CAW-WBH), fonds I.301.8, Second Department of the Polish High Command, radio and cipher files.",
+  "links": [
+   {
+    "label": "CAW-WBH I.301.8.653 part 3, PDF p. 10",
+    "href": "https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=10"
+   }
+  ],
+  "status": "Open as far as checked. No reading on the sheets or in the project; print and the web not searched.",
+  "title": "Chicherin to Litvinov in Copenhagen, cipher dispatch no. 367, series 251, 20 February 1920",
+  "year": 1920,
+  "date": "20 February 1920 (radio no. 1420, 22 February)",
+  "correspondents": "To Maxim Litvinov; sender not named: the place of the signature after 'nr 367' reads 'loilin' (garbled), Chicherin inferred from the series",
+  "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.653, part 3, PDF p. 10, dispatch 367, radio 1420, indicator 22910",
+  "folio_note": "Part 3, PDF p. 10. Kraków station, Rad 132, received 23.2.20 at 02:48, 'oxe de msk'. Heading 'Nr 1420 w 215 le 22/2', address to Litvinov at Copenhagen, extremely urgent, 'number two hundred fifty one', ROSSIA 'dva dva deviat odin nol' (22910), repeated at the end before 'february twenty 1920 nr 367 loilin'. About 183 groups (916 letters as transcribed against 910 given by the indicator, so a few groups carry an extra letter). Opens soxio ponimo voaus ampld; ends rirus mardi zmimo ogssx. The next number after 6280 (no. 366, series 250).",
+  "solvability": 3,
+  "why": "A whole dispatch of about 910 letters with its indicator at both ends, from a series in which some thirty dispatches have been read.",
+  "score_note": "Complete text of one reception; several groups have four or six letters. Counted as its own key because the dispatches read in targets/rossia1920 change column order from one to the next, often within a day; that no unread neighbour shares this order was not shown.",
+  "verify": "Collate the doubtful groups, then search the column order from the text itself.",
+  "language": "Russian probable, in Latin letters (inferred from the family; not read)",
+  "place": "Moscow ('msk') to Copenhagen (radio, received by the Polish station at Kraków)",
+  "cls": "C",
+  "importance": 2,
+  "difficulty": 3,
+  "vetting": {
+   "date": "2026-12-23",
+   "by": "Claude Opus 5.6 swarm, lane wbh_x1",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=10",
+    "extent": "PDF p. 10 read and transcribed in full by one reader (transcriptions.py, 367).",
+    "cipher": "Opens soxio ponimo voaus ampld avici ciais ocyec nuxll. Ends pdlmd rjlso keadn rirus mardi zmimo ogssx."
+   },
+   "prior_art": {
+    "decode": "The repository's harvested DECODE digests (research/catalogue_harvest/decode) searched on 23 December 2026 for the fonds number and the correspondents: no record. The live site was not consulted (no network).",
+    "tomokiyo": "Not checked (no network in this lane).",
+    "lasry": "Not checked (no network in this lane).",
+    "edition": "Dokumenty vneshnei politiki SSSR and the Admiralty releases of August 1920 not checked for this dispatch.",
+    "literature": "Not searched (no network). The project's rossia1920 PRIOR_ART.md was not found to name this dispatch number."
+   },
+   "key_check": "Letter transposition judged from the letter frequencies of plain Russian in Latin letters and from the family. Tested on 23 December 2026 against all 172 column orders (86 held in targets/*/key*.json and their inverses) with the drift-fitting bigram scorer of wbh_b, two restarts, over a range of lengths, against as many shuffled orders. The control dispatches 6608 and 9497 read at 165 and 210 against shuffled maxima of 33 and 20, and their first 45% at 35.5 and 41.2 against 27.9 and 29.2. Best held order 1.2, below the shuffled maximum of 12.3 (lengths 906 to 976); refit at 910 letters, 36.0 against 41.7; front gaps of 0 to 252 letters, nothing high. None reads it. Second reader (23 December 2026): all 64 distinct held column orders re-run with a chain fit of column offsets at 910 letters (tests/second_reader/dp4.py): best trigram score -2.86 per letter, inside the range of 40 shuffled orders (best -2.84 in the same run; a read ROSSIA telegram scores about -2.4). No held order reads it.",
+   "duplicates": "No catalogue entry, lead or target has dispatch 367, series 251 or indicator 22910 for Litvinov; the 22910 hit is a Berlin SALAMBO message of December 1920 (12116). Second reader: the five Copenhagen texts were searched as 10-letter strings against every text file, JSON and transcription in targets/, research/ and catalogue.json (tests/second_reader/match.py): no shared string with any other message, so none is another reception of a transcribed message. Numbers, dates and indicators were compared with the 115 catalogue entries and leads that cite I.301.8.653.",
+   "searches": [
+    {
+     "query": "known.py \"dispatch no. 367\"",
+     "result": "no hits"
+    },
+    {
+     "query": "known.py \"22910\"",
+     "result": "only catalogue 12116 (SALAMBO, December 1920) and its lane notes"
+    },
+    {
+     "query": "Group lookup of the transcribed groups against the group index built from the catalogue entries, research files and target transcriptions that cite I.301.8",
+     "result": "no matching source"
+    }
+   ],
+   "literature": "One web search (23 December 2026, second reader) for the dispatch and correspondents: no publication of it found."
+  }
+ },
+ {
+  "counted": true,
+  "region": "Scandinavia",
+  "period": "1901-1950",
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "source": "Central Military Archive, Military Historical Bureau, Warsaw (CAW-WBH), fonds I.301.8, Second Department of the Polish High Command, radio and cipher files.",
+  "links": [
+   {
+    "label": "CAW-WBH I.301.8.653 part 3, PDF p. 26",
+    "href": "https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=26"
+   },
+   {
+    "label": "CAW-WBH I.301.8.653 part 3, PDF p. 27",
+    "href": "https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=27"
+   }
+  ],
+  "status": "Open as far as checked. No reading on the sheets or in the project; print and the web not searched.",
+  "title": "To Litvinov in Copenhagen through Reval, cipher series 254, indicator 25840, received 23 February 1920, end missing",
+  "year": 1920,
+  "date": "Received 23 February 1920 (03:40 as written)",
+  "correspondents": "Chicherin's office (sender inferred from the series) to Maxim Litvinov; the address reads 'Rewel Bratman comisl general for representant russi Litvinoff copenhagen', i.e. through Bratman at Reval",
+  "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.653, part 3, PDF pp. 26-27, series 254, indicator 25840, station 10 log 64",
+  "folio_note": "Part 3, PDF pp. 26-27, station 10 log 64/N, PTG to ELN, 'numero 254'. ROSSIA 25840. About 152 groups in seven columns with several gaps. Opens aeote vpatx oiieo uhvog; ends vsusv eyzig ldnrs ovtlx, then the start of the indicator and 'brak konca' (end missing).",
+  "solvability": 2,
+  "why": "About 750 letters with the indicator, sent on the Reval route.",
+  "score_note": "Gaps marked by the operator and an uncertain length. Counted as its own key because the dispatches read in targets/rossia1920 change column order from one to the next, often within a day; that no unread neighbour shares this order was not shown.",
+  "verify": "Look for a second reception; then search the order.",
+  "language": "Russian probable, in Latin letters (inferred from the family; not read)",
+  "place": "Moscow or Petrograd to Copenhagen (radio, received by Polish field stations)",
+  "cls": "C",
+  "importance": 2,
+  "difficulty": 3,
+  "vetting": {
+   "date": "2026-12-23",
+   "by": "Claude Opus 5.6 swarm, lane wbh_x1",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=26",
+    "extent": "PDF pp. 26-27 read and transcribed in full by one reader (transcriptions.py, 254).",
+    "cipher": "Opens aeote vpatx oiieo uhvog vimom kovku msvse. Ends ovato lsvsv vsusv eyzig ldnrs ovtlx."
+   },
+   "prior_art": {
+    "decode": "The repository's harvested DECODE digests (research/catalogue_harvest/decode) searched on 23 December 2026 for the fonds number and the correspondents: no record. The live site was not consulted (no network).",
+    "tomokiyo": "Not checked (no network in this lane).",
+    "lasry": "Not checked (no network in this lane).",
+    "edition": "Dokumenty vneshnei politiki SSSR and the Admiralty releases of August 1920 not checked for this dispatch.",
+    "literature": "Not searched (no network). The project's rossia1920 PRIOR_ART.md was not found to name this dispatch number."
+   },
+   "key_check": "Letter transposition judged from the letter frequencies of plain Russian in Latin letters and from the family. Tested on 23 December 2026 against all 172 column orders (86 held in targets/*/key*.json and their inverses) with the drift-fitting bigram scorer of wbh_b, two restarts, over a range of lengths, against as many shuffled orders. The control dispatches 6608 and 9497 read at 165 and 210 against shuffled maxima of 33 and 20, and their first 45% at 35.5 and 41.2 against 27.9 and 29.2. Best held order 29.0, below the shuffled maximum of 37.0 (lengths 740 to 956); refit at 840 letters, 44.0 against 51.1; front gaps of 0 to 252 letters, nothing high. None reads it. Second reader: chain fit at 840 letters (the indicator's last three figures) over 64 held orders: best is the 6276 order at -3.244 (bigram) against -3.284 for the best of 40 shuffled orders, too small a margin to count; no reading.",
+   "duplicates": "Series 255 and 256 are catalogue 9489 and 9490. Series 254 and indicator 25840 were not found. Second reader: the five Copenhagen texts were searched as 10-letter strings against every text file, JSON and transcription in targets/, research/ and catalogue.json (tests/second_reader/match.py): no shared string with any other message, so none is another reception of a transcribed message. Numbers, dates and indicators were compared with the 115 catalogue entries and leads that cite I.301.8.653.",
+   "searches": [
+    {
+     "query": "known.py \"25840\"",
+     "result": "no Soviet message; only number coincidences"
+    },
+    {
+     "query": "Group lookup of the transcribed groups against the group index built from the catalogue entries, research files and target transcriptions that cite I.301.8",
+     "result": "single-group coincidences only"
+    }
+   ],
+   "literature": "One web search (23 December 2026, second reader) for the dispatch and correspondents: no publication of it found."
+  }
+ },
+ {
+  "counted": true,
+  "region": "Scandinavia",
+  "period": "1901-1950",
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "source": "Central Military Archive, Military Historical Bureau, Warsaw (CAW-WBH), fonds I.301.8, Second Department of the Polish High Command, radio and cipher files.",
+  "links": [
+   {
+    "label": "CAW-WBH I.301.8.653 part 3, PDF p. 106",
+    "href": "https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=106"
+   }
+  ],
+  "status": "Open as far as checked. No reading on the sheets or in the project; print and the web not searched.",
+  "title": "Chicherin to Litvinov in Copenhagen, radio no. 376, 7 March 1920, first half only",
+  "year": 1920,
+  "date": "7 March 1920, 14:15 (received 9 March, 05:25)",
+  "correspondents": "Georgy Chicherin to Maxim Litvinov",
+  "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.653, part 3, PDF p. 106, radio 376, station 9",
+  "folio_note": "Part 3, PDF p. 106, station 9, received 9/3 at 05:25, 'Ilość grup 100', note 'powt. pierwszej połowy' (repetition of the first half). Heading 'nr 376 w 221 wds 7/3 1415 litvinoff repr. russe'. 95 groups on the sheet, ending 'iimit baaex 7/3/20 tchitcherine'. Opens ievab byvht zairn coino; no indicator or dispatch number.",
+  "solvability": 2,
+  "why": "A clean half of one dispatch, possibly the missing first half of catalogue 9486 (see duplicates). Radio 377 of the same day is 6219 and has been read.",
+  "score_note": "Only about 475 of some 1,050 letters. Counted as its own key because the dispatches read in targets/rossia1920 change column order from one to the next, often within a day; that no unread neighbour shares this order was not shown.",
+  "verify": "Test whether this is the first half of 9486 (dispatch 550, end only, received 8 March 03:40): transcribe 9486 and test the two together under one order; search 653 parts 1 and 2 for the rest.",
+  "language": "Russian probable, in Latin letters (inferred from the family; not read)",
+  "place": "Moscow or Petrograd to Copenhagen (radio, received by Polish field stations)",
+  "cls": "C",
+  "importance": 2,
+  "difficulty": 3,
+  "vetting": {
+   "date": "2026-12-23",
+   "by": "Claude Opus 5.6 swarm, lane wbh_x1",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=106",
+    "extent": "PDF p. 106 read and transcribed in full by one reader (transcriptions.py, r376).",
+    "cipher": "Opens ievab byvht zairn coino rppip dilon iinio odahs. Ends kattd eovoe envyo tinsg iimit baaex."
+   },
+   "prior_art": {
+    "decode": "The repository's harvested DECODE digests (research/catalogue_harvest/decode) searched on 23 December 2026 for the fonds number and the correspondents: no record. The live site was not consulted (no network).",
+    "tomokiyo": "Not checked (no network in this lane).",
+    "lasry": "Not checked (no network in this lane).",
+    "edition": "Dokumenty vneshnei politiki SSSR and the Admiralty releases of August 1920 not checked for this dispatch.",
+    "literature": "Not searched (no network). The project's rossia1920 PRIOR_ART.md was not found to name this dispatch number."
+   },
+   "key_check": "Letter transposition judged from the letter frequencies of plain Russian in Latin letters and from the family. Tested on 23 December 2026 against all 172 column orders (86 held in targets/*/key*.json and their inverses) with the drift-fitting bigram scorer of wbh_b, two restarts, over a range of lengths, against as many shuffled orders. The control dispatches 6608 and 9497 read at 165 and 210 against shuffled maxima of 33 and 20, and their first 45% at 35.5 and 41.2 against 27.9 and 29.2. Scanned over full lengths 970 to 1,095. Best held order 29.4 against 26.6; with longer fitting it falls inside the shuffled range (26.8 against 35.5). A half text is a weak test: a held order cannot be fully excluded.",
+   "duplicates": "Radio 377 (6219, dispatch 552) and 378 (9502, dispatch 549) are different texts by their opening groups. Second reader: catalogue 9486 (653/1 p. 61) is the end of dispatch 550, 'początek brakuje', 77 words, received 8 March 03:40, ending 'dwa dewiat ... 1920 numero 550 tschitscherin'. A dispatch of 7 March whose beginning was lost on the first night and whose first half was repeated on 9 March fits that sheet, and 550 lies between 549 and 552; the texts cannot overlap (95 + 77 groups of 221), so the join is not proved. If it is proved, this becomes an attach to 9486. Second reader: the five Copenhagen texts were searched as 10-letter strings against every text file, JSON and transcription in targets/, research/ and catalogue.json (tests/second_reader/match.py): no shared string with any other message, so none is another reception of a transcribed message. Numbers, dates and indicators were compared with the 115 catalogue entries and leads that cite I.301.8.653.",
+   "searches": [
+    {
+     "query": "known.py \"radio 376\"",
+     "result": "no hits"
+    },
+    {
+     "query": "Group lookup of the transcribed groups against the group index built from the catalogue entries, research files and target transcriptions that cite I.301.8",
+     "result": "no matching source"
+    }
+   ],
+   "literature": "One web search (23 December 2026, second reader) for the dispatch and correspondents: no publication of it found."
+  }
+ },
+ {
+  "counted": true,
+  "region": "Scandinavia",
+  "period": "1901-1950",
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "source": "Central Military Archive, Military Historical Bureau, Warsaw (CAW-WBH), fonds I.301.8, Second Department of the Polish High Command, radio and cipher files.",
+  "links": [
+   {
+    "label": "CAW-WBH I.301.8.653 part 3, PDF p. 99",
+    "href": "https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=99"
+   },
+   {
+    "label": "CAW-WBH I.301.8.653 part 3, PDF p. 100",
+    "href": "https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=100"
+   },
+   {
+    "label": "CAW-WBH I.301.8.653 part 3, PDF p. 101",
+    "href": "https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=101"
+   }
+  ],
+  "status": "Open as far as checked. No reading on the sheets or in the project; print and the web not searched.",
+  "title": "PTG to Copenhagen, letter dispatch sent as a 'repetition', received 11 March 1920, end missing",
+  "year": 1920,
+  "date": "Received 11 March 1920, 06:55",
+  "correspondents": "Not named on the sheets; Chicherin to Litvinov probable from the PTG to OXE circuit",
+  "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.653, part 3, PDF pp. 99-101, station 3 log 1513",
+  "folio_note": "Part 3, PDF pp. 99-101, station 3, three sheets. Heading 'axe de ptg = repeation number onehumberd nicas regue stop nine five', which gives no sure number. About 165 groups with six blanks. Opens rbnoo ... idviz mnvc ttecm ymarg; ends ietbe daito krter orgeu cunne, where station PSO broke in and about 10 groups were lost. PDF p. 98 before it is a Lwów typescript of dispatch 607 (the 6284 traffic); p. 102 after it is a separate station 9 reception, 'nr 349 w 180 9/3', not this text.",
+  "solvability": 2,
+  "why": "About 800 letters of one dispatch in a series partly read.",
+  "score_note": "No indicator, number or signature. Counted as its own key because the dispatches read in targets/rossia1920 change column order from one to the next, often within a day; that no unread neighbour shares this order was not shown.",
+  "verify": "Compare with the later parts of dispatches received 7 to 10 March, then search the order.",
+  "language": "Russian probable, in Latin letters (inferred from the family; not read)",
+  "place": "Moscow or Petrograd to Copenhagen (radio, received by Polish field stations)",
+  "cls": "C",
+  "importance": 2,
+  "difficulty": 3,
+  "vetting": {
+   "date": "2026-12-23",
+   "by": "Claude Opus 5.6 swarm, lane wbh_x1",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=99",
+    "extent": "PDF pp. 99-101 read and transcribed in full by one reader (transcriptions.py, rep11mar).",
+    "cipher": "Opens rbnoo ..... ..... idviz mnvc. ttecm ymarg rpspo idegv. Ends ietbe daito krter orgeu cunne."
+   },
+   "prior_art": {
+    "decode": "The repository's harvested DECODE digests (research/catalogue_harvest/decode) searched on 23 December 2026 for the fonds number and the correspondents: no record. The live site was not consulted (no network).",
+    "tomokiyo": "Not checked (no network in this lane).",
+    "lasry": "Not checked (no network in this lane).",
+    "edition": "Dokumenty vneshnei politiki SSSR and the Admiralty releases of August 1920 not checked for this dispatch.",
+    "literature": "Not searched (no network). The project's rossia1920 PRIOR_ART.md was not found to name this dispatch number."
+   },
+   "key_check": "Letter transposition judged from the letter frequencies of plain Russian in Latin letters and from the family. Tested on 23 December 2026 against all 172 column orders (86 held in targets/*/key*.json and their inverses) with the drift-fitting bigram scorer of wbh_b, two restarts, over a range of lengths, against as many shuffled orders. The control dispatches 6608 and 9497 read at 165 and 210 against shuffled maxima of 33 and 20, and their first 45% at 35.5 and 41.2 against 27.9 and 29.2. Best held order 35.6 against 29.3 in the scan; with longer fitting it falls inside the shuffled range (44.8 against 63.7). Front gaps of 0 to 252 letters gave nothing high.",
+   "duplicates": "The opening rows of 9503, 9507, 10632, 10633 and 10634 were compared on the scans and differ. The other entries were compared only through their quoted groups, so an earlier copy under another number is possible. Second reader: the five Copenhagen texts were searched as 10-letter strings against every text file, JSON and transcription in targets/, research/ and catalogue.json (tests/second_reader/match.py): no shared string with any other message, so none is another reception of a transcribed message. Numbers, dates and indicators were compared with the 115 catalogue entries and leads that cite I.301.8.653.",
+   "searches": [
+    {
+     "query": "Group lookup of the transcribed groups against the group index built from the catalogue entries, research files and target transcriptions that cite I.301.8",
+     "result": "two-group coincidence with rossia1920/9496 only (eiiid, speor); no matching run"
+    }
+   ],
+   "literature": "One web search (23 December 2026, second reader) for the dispatch and correspondents: no publication of it found."
+  }
+ },
+ {
+  "counted": true,
+  "region": "Central Europe",
+  "period": "1901-1950",
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "source": "Central Military Archive, Military Historical Bureau, Warsaw (CAW-WBH), fonds I.301.8, Second Department of the Polish High Command, radio and cipher files.",
+  "links": [
+   {
+    "label": "CAW-WBH I.301.8.654 part 4, PDF p. 36",
+    "href": "https://web.archive.org/web/20200703134450id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_654_4.pdf#page=36"
+   },
+   {
+    "label": "CAW-WBH I.301.8.654 part 4, PDF p. 63",
+    "href": "https://web.archive.org/web/20200703134450id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_654_4.pdf#page=63"
+   }
+  ],
+  "status": "Open as far as checked. No reading on the sheets or in the project; print and the web not searched.",
+  "title": "ATH station to 3IR and 4CO, digit-pair cipher in zero-padded five-figure groups: 3 radiograms, 27 January to 1 February 1920",
+  "year": 1920,
+  "date": "27 January to 1 February 1920",
+  "correspondents": "Soviet station ATH to stations 3IR and 4CO (not identified)",
+  "place": "Soviet radio stations (not identified); received by the Lwów station and field station 7",
+  "language": "Russian (clear words tochka, zapyataya, kavychki, naradio)",
+  "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.654, part 4, PDF pp. 36 and 63, ATH five-figure messages nos. 56, 65 and one without opening",
+  "folio_note": "Part 4. PDF p. 36: no. 65, 1 February, 66 groups, station 7. PDF p. 63 (Lwów report 90 of 29 January, typescript): no. 59 without its opening (the call-up '18 nr 59 - 3 ir a ath' precedes it, and the report ends 'nr 59, 53 gr ... (już odebrana poprzednio)', already received), then no. 56 of 27 January, 36 groups. Punctuation, quotation marks and numbers stand in clear between runs of five-figure groups, and each run is filled up with zeros. Nos. 57 and 58 on p. 63 are in the station's four-digit code, which the bureau glossed; these three carry no gloss. No. 65 ends 'dwie grupy niejasne' (two groups unclear).",
+  "cls": "B",
+  "importance": 2,
+  "solvability": 3,
+  "difficulty": 3,
+  "why": "The cleartext punctuation cuts the text into a dozen runs, each starting at a known point, so the pairs line up; the same station used a four-digit code already glossed by the bureau.",
+  "score_note": "Judged a digit-pair cipher: read in pairs from the start of each run the index of coincidence is 1.55 (times 100, 276 pairs), against 1.24 in the other phase and at most 1.33 in 500 shuffles. Three messages are counted as one key on the shared station, days and layout, not on repeats.",
+  "verify": "Transcribe from a sharper image, look for more ATH messages in 654/1-3, then solve with the clear words around the quotation marks.",
+  "vetting": {
+   "date": "2026-12-23",
+   "by": "Claude Opus 5.6 swarm, lane wbh_x1",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200703134450id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_654_4.pdf#page=36",
+    "extent": "PDF pp. 36 and 63 read at 1,300 px and transcribed in full (tests/ath.py).",
+    "cipher": "No. 65: 03000 naradio 3ir = 90770 12095 88096 16518 28041 92720 36300 tochka 14618 ... 02943 52700 0818. No. 56: 01650 50292 59202 09703 68272 ... 78822 26308 80000."
+   },
+   "prior_art": {
+    "decode": "The repository's harvested DECODE digests (research/catalogue_harvest/decode) searched on 23 December 2026 for the fonds number and the correspondents: no record. The live site was not consulted (no network).",
+    "tomokiyo": "Not checked (no network in this lane).",
+    "lasry": "Not checked (no network in this lane).",
+    "edition": "No edition known to the lane; none checked.",
+    "literature": "Not searched (no network)."
+   },
+   "key_check": "Tested on 23 December 2026 against 280 digit-pair tables harvested from the project's JSON files (targets and hunt lanes), each with 100 additives in two ways, 8,892 trials with enough coverage. The best score (-3.67) belongs to a Spanish 1677 table and gives no Russian; shuffled tables reach -3.71 and Russian scores -3.30. Tables kept only in prose were not in the test. The Sudzhuk table of wbh_rest was compared by hand: it has no code beginning with 0 or 9, which are common here.",
+   "duplicates": "No group run matches a catalogue entry. 654/1 pp. 27-28 (ATH, 25 January) has no padding and is held by wbh_rest.",
+   "searches": [
+    {
+     "query": "known.py \"90770 12095\" \"01650 50292\" \"naöradio\"",
+     "result": "no hits"
+    },
+    {
+     "query": "Group lookup of the transcribed groups against the group index built from the catalogue entries, research files and target transcriptions that cite I.301.8",
+     "result": "single-group coincidences only"
+    }
+   ],
+   "literature": "One web search was not made for this record (no searchable name or number); not checked."
+  }
+ },
+ {
+  "counted": true,
+  "region": "Central Europe",
+  "period": "1901-1950",
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "source": "Central Military Archive, Military Historical Bureau, Warsaw (CAW-WBH), fonds I.301.8, Second Department of the Polish High Command, radio and cipher files.",
+  "links": [
+   {
+    "label": "CAW-WBH I.301.8.653 part 4, PDF p. 51",
+    "href": "https://web.archive.org/web/20200703192750id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_4.pdf#page=51"
+   },
+   {
+    "label": "CAW-WBH I.301.8.653 part 4, PDF p. 53",
+    "href": "https://web.archive.org/web/20200703192750id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_4.pdf#page=53"
+   }
+  ],
+  "status": "Open as far as checked. No reading on the sheets or in the project; print and the web not searched.",
+  "title": "Red Army operations staff, Grishin, five-figure cipher no. 5527, mid-November 1922, parts III and IV",
+  "year": 1922,
+  "date": "About 14 to 15 November 1922 (the next messages on the tape are of 14 and 15 November; the year follows the Kremenitskii message no. 2064)",
+  "correspondents": "Chief of operations Grishin ('nachoper grichin'), enciphered by Arkhangelskij; recipient on a missing part",
+  "place": "Not shown; Soviet radio, received by a Polish station",
+  "language": "Russian expected",
+  "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.653, part 4, PDF pp. 51 and 53, no. 5527, docket 127 parts III and IV",
+  "folio_note": "Part 4, PDF pp. 53 ('III st. 127') and 51 ('IV 127'), tape strips pasted on forms. About 110 of 210 groups. Part III opens 66688 20562 1055. 53569 31549 and has gaps of about 10 and 60 groups; part IV opens 07955 57817 17477 73948 and ends 52003 14318 12936 '= 210 grupp nr 5527 ... nachoper grichin zachifrowal arhangelskij'. Parts I and II were not found in this file. The part IV tape runs on into the next message, '= nr 1244 w 167 le 15/11 r 0400'.",
+  "cls": "B",
+  "importance": 3,
+  "solvability": 1,
+  "difficulty": 4,
+  "why": "A signed Soviet staff message of 1922, a year for which the file is otherwise mostly diplomatic.",
+  "score_note": "One incomplete message. Kept as a separate system because sender and layout differ from the Angora traffic around it; the code itself is not identified.",
+  "verify": "Look for parts I and II (docket 127) in 653/5 and 653/6 and for other messages signed Grishin.",
+  "vetting": {
+   "date": "2026-12-23",
+   "by": "Claude Opus 5.6 swarm, lane wbh_x1",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200703192750id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_4.pdf#page=51",
+    "extent": "PDF pp. 51 and 53 read at 1,000 px or more; the tape print is blurred and digits are provisional.",
+    "cipher": "66688 20562 1055. 53569 31549 39154 03687 40592 ... 07955 57817 17477 73948 72131 40679 ... 78229 52003 14318 12936 = 210 groups, no. 5527."
+   },
+   "prior_art": {
+    "decode": "The repository's harvested DECODE digests (research/catalogue_harvest/decode) searched on 23 December 2026 for the fonds number and the correspondents: no record. The live site was not consulted (no network).",
+    "tomokiyo": "Not checked (no network in this lane).",
+    "lasry": "Not checked (no network in this lane).",
+    "edition": "No edition known to the lane; none checked.",
+    "literature": "Not searched (no network)."
+   },
+   "key_check": "Not tested against any key. No other message signed Grishin is held in the project.",
+   "duplicates": "Grishin and no. 5527 not found for this fonds.",
+   "searches": [
+    {
+     "query": "known.py \"Grishin\"",
+     "result": "no hits"
+    },
+    {
+     "query": "known.py \"5527\"",
+     "result": "unrelated DECODE and PARES numbers only"
+    },
+    {
+     "query": "Group lookup of the transcribed groups against the group index built from the catalogue entries, research files and target transcriptions that cite I.301.8",
+     "result": "no matching source"
+    }
+   ],
+   "literature": "One web search (23 December 2026, second reader) for Grishin and no. 5527: nothing found."
+  }
+ },
+ {
+  "counted": true,
+  "region": "Central Europe",
+  "period": "1901-1950",
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "source": "Central Military Archive, Military Historical Bureau, Warsaw (CAW-WBH), fonds I.301.8, Second Department of the Polish High Command, radio and cipher files.",
+  "links": [
+   {
+    "label": "CAW-WBH I.301.8.654 part 4, PDF p. 10",
+    "href": "https://web.archive.org/web/20200703134450id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_654_4.pdf#page=10"
+   }
+  ],
+  "status": "Open as far as checked. No reading on the sheets or in the project; print and the web not searched.",
+  "title": "Soviet five-figure cipher telegram no. 558, Yakovlev, taken from the Rowno-Zwiahel telephone line, 19 June 1922",
+  "year": 1922,
+  "date": "19 June 1922",
+  "correspondents": "Signed Jakovlev; recipient not named",
+  "place": "Taken in Poland on the Rowno-Zwiahel (Novohrad-Volynskyi) line",
+  "language": "Russian expected",
+  "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.654, part 4, PDF p. 10, no. 558, Jakovlev",
+  "folio_note": "Part 4, PDF p. 10 (f. 425), docket '19/6 Wrokee(?)', 'Depesza ... 4'. Polish note: a Soviet cipher message picked up on the telephone line while it was joined with the Kharkov-Warsaw telegraph wire, Rowno-Zwiahel. 21 groups in ink: 73541 (or 23541: the first figure is written over) 92844 52757 (last figure corrected) 62358 65826 63169 20539 86810 63169 46942 89658 28525 42623 72351 (last figure corrected) 89333 92549 94563 46195 65430 26835 28596, 'No 558 19/6 Jakovlev, pierwaja kontrolnaja'; 'dobrze' in the margin. The papers around it (p. 11, 19/6-22) concern the border talks at Rowno in June 1922.",
+  "cls": "C",
+  "importance": 1,
+  "solvability": 1,
+  "difficulty": 4,
+  "why": "A complete short message with an unusual origin: overheard on a landline, not by radio.",
+  "score_note": "21 groups with one repeat (63169) are too few for an attack alone. Counted as a system of its own only because nothing links it to another.",
+  "verify": "Look for the same groups in Soviet railway or border-commission traffic of 1922.",
+  "vetting": {
+   "date": "2026-12-23",
+   "by": "Claude Opus 5.6 swarm, lane wbh_x1",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200703134450id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_654_4.pdf#page=10",
+    "extent": "PDF p. 10 read at 1,300 px, all 21 groups.",
+    "cipher": "73541 (or 23541) 92844 52757 62358 65826 63169 20539 86810 63169 46942 89658 28525 42623 72351 89333 92549 94563 46195 65430 26835 28596"
+   },
+   "prior_art": {
+    "decode": "The repository's harvested DECODE digests (research/catalogue_harvest/decode) searched on 23 December 2026 for the fonds number and the correspondents: no record. The live site was not consulted (no network).",
+    "tomokiyo": "Not checked (no network in this lane).",
+    "lasry": "Not checked (no network in this lane).",
+    "edition": "No edition known to the lane; none checked.",
+    "literature": "Not searched (no network)."
+   },
+   "key_check": "Not tested against any key.",
+   "duplicates": "Not found by its groups or number.",
+   "searches": [
+    {
+     "query": "known.py \"73541 92844\"",
+     "result": "no hits"
+    },
+    {
+     "query": "Group lookup of the transcribed groups against the group index built from the catalogue entries, research files and target transcriptions that cite I.301.8",
+     "result": "single-group coincidences only"
+    }
+   ],
+   "literature": "Not checked (no searchable name beyond 'Jakovlev')."
+  }
+ }
+]

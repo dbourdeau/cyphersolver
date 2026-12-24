@@ -1,0 +1,294 @@
+[
+ {
+  "title": "Emperor Paul I to Count S. R. Vorontsov, Gatchina, 26 November 1799: letter wholly in code",
+  "year": 1799,
+  "date": "26 November 1799",
+  "correspondents": "Paul I, Emperor of Russia → Count Semyon Romanovich Vorontsov, ambassador in London",
+  "place": "Gatchina → London",
+  "language": "Russian (code; language of the plaintext not known)",
+  "region": "Russia",
+  "period": "1701-1800",
+  "shelfmark": "Arkhiv knyazya Vorontsova, kn. 28 (Moscow 1883), no. 29, pp. 207-208 (original in the Vorontsov archive; manuscript shelfmark not given in the print)",
+  "folio_note": "Whole body in code between the clear address 'Графъ Семенъ Романовичъ' and the close 'Пребываемъ вамъ благосклонны. Павелъ.' 393 groups (transcription in messages.json; 212 are plain numbers): four-figure numbers, two- and three-letter groups, some with a raised figure, some set in italic.",
+  "cls": "A",
+  "importance": 4,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "Printed in code with no decipherment, note or key in the volume.",
+  "why": "A personal letter of the Emperor to his ambassador in London in the last weeks of the Second Coalition, when Paul was breaking with Austria and turning against Britain; Vorontsov was recalled in 1800.",
+  "score_note": "Long, and a code of mixed figures and letter groups with raised indices; the italic setting may mark one of two tables. Needs a Russian code of 1799 or a clear minute.",
+  "verify": "Look for the clear minute in the Collegium of Foreign Affairs papers (AVPRI, fond Snosheniya Rossii s Angliei, 1799) and for Vorontsov's own decipherment among his papers. Check whether italic and roman groups belong to different tables. A web search result (the RGADA guide on guides.eastview.com; the page itself was not opened) mentions Rostopchin's notes to S. R. Vorontsov with 'цифровой шифр и русский текст' and Paul's rescripts to Vorontsov of 1799: possible key material, not checked.",
+  "source": "Arkhiv knyazya Vorontsova, kn. 28 (1883), pp. 207-208",
+  "links": [
+   {
+    "label": "Arkhiv Vorontsova kn. 28, p. 207 (scan)",
+    "href": "https://archive.org/details/arhivknjazjavorontsovakn28pismarussk69/page/n228/mode/1up"
+   },
+   {
+    "label": "p. 208",
+    "href": "https://archive.org/details/arhivknjazjavorontsovakn28pismarussk69/page/n229/mode/1up"
+   }
+  ],
+  "access": "online",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-23",
+   "by": "Claude Opus 5.6 swarm, lane print_runs",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "Page images n228 and n229 (pp. 207-208) opened 23 Dec 2026",
+    "extent": "Two printed pages, 393 groups (counted by script from the transcription in messages.json)",
+    "cipher": "First line: '7260. BC². 76. 2310. 8627. DZL. RN³. 210. 91. 4467. 5730. 2981. 1809. D⁴.'; last: 'B³. 1216. 5406. 8245. ND². OF. 1219.'"
+   },
+   "prior_art": {
+    "decode": "known.py (catalogue, leads, notes, DECODE dumps) on Vorontsov, Woronzow, Gatchina, 26 Nov 1799, Paul I: no record of this letter (DECODE has only Add MS 32292 Woronzow letters of 1763-64).",
+    "tomokiyo": "The cached Cryptiana pages in the repo do not mention it; the site was not queried.",
+    "lasry": "Not found in the repo's Lasry material; not checked further.",
+    "edition": "The volume text was searched for 'шифр', 'ключ', 'цифр' and 'chiffre': the only hit is an unrelated letter of 1774; no note on this letter. Second reader, 23 Dec 2026: pages 207-208 have no footnote; nos. 28 and 30 beside it are clear letters with no stated relation to it. The OCR of kn. 8, 11, 14, 18 and 20 shows no other text in this mixed code; other volumes not checked.",
+    "literature": "Three web searches (Russian) found nothing on this letter or its decipherment. Milyutin and Russkii arkhiv were not opened."
+   },
+   "key_check": "No Russian diplomatic key of 1799 is held in the project. Not tested.",
+   "duplicates": "known.py: catalogue 1283 (Bestuzhev 1744) is a different Vorontsov item. Earlier print lanes (hunt_2026-12-21/print, 2026-12-22/print) read Arkhiv Vorontsova for the Chétardie letters only.",
+   "searches": [
+    {
+     "query": "known.py (catalogue, leads, notes, DECODE dumps) on Vorontsov / Woronzow / Gatchina / 26 Nov 1799",
+     "result": "no hit on this letter"
+    },
+    {
+     "query": "Web: Павел I рескрипт графу С. Р. Воронцову 26 ноября 1799 Гатчина шифр Архив князя Воронцова расшифровка",
+     "result": "nothing on this letter"
+    },
+    {
+     "query": "Volume full text: шифр, цифр, ключ, chiffre",
+     "result": "one unrelated hit (1774)"
+    },
+    {
+     "query": "Web (second reader, two searches): Paul I rescript to Vorontsov, November 1799, code, Milyutin",
+     "result": "nothing on this letter"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Count A. I. Morkov to Count S. R. Vorontsov, Paris, 11 November 1803: tail of 81 code groups printed without decipherment",
+  "year": 1803,
+  "date": "30 October (11 November) 1803",
+  "correspondents": "Count Arkadii Ivanovich Morkov, Russian ambassador in Paris → Count Semyon Romanovich Vorontsov, ambassador in London (inferred: the letter itself says only \"monsieur le comte\")",
+  "place": "Paris → London",
+  "language": "French (code)",
+  "region": "Russia",
+  "period": "1801-1900",
+  "shelfmark": "Arkhiv knyazya Vorontsova, kn. 20, no. 80, 'Apostille', pp. 176-180 (tail on p. 180)",
+  "folio_note": "Four-figure code with the French decipherment printed above each row, from p. 176 to 'de cette correspondance' on p. 180 (623 groups); then 81 more groups (7623 ... 1262) with nothing above them.",
+  "cls": "C",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 3,
+  "status": "The tail is printed undeciphered; the editor gives no reason.",
+  "why": "One of Morkov's last letters from Paris, after his clash with Bonaparte. The deciphered text ends with a complete sentence, on 'la copie littérale de cette correspondance'; the tail follows it.",
+  "score_note": "The body gives a partial key, but only 19 of the 81 groups recur in it, and several of those stand over unrelated words. No reading was obtained. The tail may be padding: a sibling letter in the same code has whole rows with no decipherment while the text runs on across them. Not proven.",
+  "verify": "Build the table from the body (pp. 176-180) and from D. P. Tatishchev to S. R. Vorontsov, summer 1805, kn. 18 no. 60, pp. 401-402 (224 groups, same code, interlined), then decide whether the tail is nulls.",
+  "source": "Arkhiv knyazya Vorontsova, kn. 20, no. 80, pp. 176-180",
+  "links": [
+   {
+    "label": "Arkhiv Vorontsova kn. 20, p. 180 (scan)",
+    "href": "https://archive.org/details/arhivknjazjavorontsovakn20bumagigrafo65/page/n189/mode/1up"
+   },
+   {
+    "label": "p. 179",
+    "href": "https://archive.org/details/arhivknjazjavorontsovakn20bumagigrafo65/page/n188/mode/1up"
+   }
+  ],
+  "access": "online",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-23",
+   "by": "Claude Opus 5.6 swarm, lane print_runs",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "Page images n185-n190 (pp. 176-181) opened 23 Dec 2026",
+    "extent": "81 groups at the foot of p. 180",
+    "cipher": "'7623. 8540. 9100. 2064. 6967 ... 8365. 5494. 9956. 5631. 1262.' (the row before, 5623 ... 5679, stands under 'de cette correspondance')"
+   },
+   "prior_art": {
+    "decode": "known.py (catalogue, leads, notes, DECODE dumps) on Morkov, Vorontsov: no record.",
+    "tomokiyo": "Not on Cryptiana as far as the cached pages show; site not queried.",
+    "lasry": "Not checked.",
+    "edition": "The edition deciphers the body interlinearly and leaves the tail bare; no note found on pp. 176-181.",
+    "literature": "One web search (SIRIO vol. 77, the edition of the Paris embassy papers) did not find this letter; the volume itself was not opened."
+   },
+   "key_check": "Partial key in the same letter and in kn. 18 no. 60 (Tatishchev, 1805). 19 of the 81 groups recur in the body and 7 in Tatishchev; the values of the recurring groups are inconsistent (2159, 5737, 5312, 2432, 2568 stand over unrelated words), and the tail was not read. Windows of 81 groups inside the body share 14-32 groups with the rest, so the tail looks like the same code.",
+   "duplicates": "known.py: no Morkov item. Kn. 18 no. 60 (Tatishchev, 1805) is in the same code, with 8 rows (72 groups) printed without gloss.",
+   "searches": [
+    {
+     "query": "known.py (catalogue, leads, notes, DECODE dumps) on Morkov, Vorontsov",
+     "result": "no hit"
+    },
+    {
+     "query": "Pages 176-181 read for an editor's note",
+     "result": "none"
+    },
+    {
+     "query": "Web: Morkov, Paris, November 1803, SIRIO 77",
+     "result": "this letter not found"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Richelieu to the baron du Tour, 1 March 1617: two lines of figures undeciphered in Avenel",
+  "year": 1617,
+  "date": "1 March 1617",
+  "correspondents": "Armand-Jean du Plessis, bishop of Luçon (Richelieu), secretary of state → Baron du Tour, ambassador in England (probably Charles Cauchon de Maupas, baron du Tour, envoy to Scotland in 1602-03; Avenel VII does not give his name)",
+  "place": "Paris → London",
+  "language": "French (figures)",
+  "region": "France",
+  "period": "1611-1650",
+  "shelfmark": "BnF, Français 20651, f. 101v (original); printed in Avenel, Lettres ... du cardinal de Richelieu VII, no. XXVIII, pp. 355-357",
+  "folio_note": "42 printed figures between 'Et sera bon, si vous pouvés,' and 'Au reste'. Avenel's note 3 on p. 356: 'Je n'ai point trouvé le chiffre de Richelieu avec le baron du Tour.'",
+  "cls": "B",
+  "importance": 3,
+  "solvability": 3,
+  "difficulty": 2,
+  "status": "Printed as figures with the note that the key was not found; the manuscript has no gloss (lane bnf_whole).",
+  "why": "Richelieu's first ministry: instructions to the ambassador in England in the weeks before Concini's fall.",
+  "score_note": "Short: 42 figures over 22 values, all from 2 to 64, too few for a solution from the ciphertext alone. The name codes Avenel VII gives on pp. 391-393 belong to a later system (Déageant, May 1617).",
+  "verify": "Look for du Tour's own letters of early 1617 with a decipherment, and for Richelieu's 1616-17 tables.",
+  "source": "Avenel VII (1874), pp. 355-357; BnF fr. 20651 f. 101v",
+  "links": [
+   {
+    "label": "Avenel VII, p. 356 (scan)",
+    "href": "https://archive.org/details/lettresinstructi07richuoft/page/n363/mode/1up"
+   },
+   {
+    "label": "Gallica, fr. 20651 view 123",
+    "href": "https://gallica.bnf.fr/ark:/12148/btv1b9062224p/f123.item"
+   }
+  ],
+  "access": "online",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-23",
+   "by": "Claude Opus 5.6 swarm, lane print_runs",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "Avenel VII page images n362-n364 (pp. 355-357) opened 23 Dec 2026; the manuscript view was seen by lane bnf_whole only",
+    "extent": "42 figures in two printed lines inside a clear letter of about one page",
+    "cipher": "'Et sera bon, si vous pouvés, 10 59 2 44 61 64 13 16 31 63 42 28 40 3 8 28 16 64 8 30 47 4 10 28 13 16 38 44 19 10 13 54 13 47 11 8 64 4 13 44 63 54.'"
+   },
+   "prior_art": {
+    "decode": "known.py (catalogue, leads, notes, DECODE dumps) on du Tour 1617: none apart from the bnf_whole hold of this letter.",
+    "tomokiyo": "Cryptiana's Henri IV page (henryiv.htm, opened 23 Dec 2026) has two du Tour ciphers, both of 1602-03 (fr. 15972, fr. 15975); nothing on 1617.",
+    "lasry": "Not checked.",
+    "edition": "Avenel VII prints it with note 3 saying the key was not found; the VII index entries for du Tour (339, 343, 348, 355, 369, 918, 922) were followed. The general errata in vol. VIII (OCR read) have no entry for VII pp. 355-357.",
+    "literature": "Two web searches found nothing."
+   },
+   "key_check": "Tomokiyo's du Tour key of 1602-03 (fr. 15972) does not fit: its vowels are nearly all signs, not figures, several of the 1617 figures (28, 30, 31, 38) are not in it, and the rest give no words. The Beaumont-du Tour key (fr. 15975) is also mostly signs and was not applied. Lane bnf_whole tried the Du Maurier key of 1616: no words.",
+   "duplicates": "Same letter as the bnf_whole PENDING hold; this record answers that hold. No catalogue entry.",
+   "searches": [
+    {
+     "query": "known.py (catalogue, leads, notes, DECODE dumps) on du Tour, 1617",
+     "result": "bnf_whole hold only"
+    },
+    {
+     "query": "Web: Richelieu lettre au baron du Tour 1er mars 1617 chiffre déchiffrement Avenel fr. 20651",
+     "result": "nothing on this letter"
+    },
+    {
+     "query": "Avenel VII index: du Tour",
+     "result": "pp. 339-369 read; no decipherment"
+    },
+    {
+     "query": "Cryptiana henryiv.htm: du Tour",
+     "result": "keys of 1602-03 only"
+    },
+    {
+     "query": "Avenel VIII, additions and errata (OCR): entries for VII pp. 355-357, du Tour, chiffre",
+     "result": "none on this letter"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Prince Maurice to Prince Rupert, Worcester, 7 July 1645: three cipher passages, 93 figures",
+  "year": 1645,
+  "date": "7 July 1645",
+  "correspondents": "Prince Maurice → Prince Rupert",
+  "place": "Worcester → Bristol",
+  "language": "English (figures)",
+  "region": "England",
+  "period": "1611-1650",
+  "shelfmark": "Printed in Warburton, Memoirs of Prince Rupert and the Cavaliers III (1849), p. 133 (original not located: not itemised in BL Add MS 18982)",
+  "folio_note": "Three cipher passages in a clear letter: 58 figures after 'By your cipher, you may observe, that', 24 after 'Garrison,' and 11 after 'Accordingly,'; highest 398.",
+  "cls": "B",
+  "importance": 4,
+  "solvability": 2,
+  "difficulty": 3,
+  "status": "Printed undeciphered; on Cryptiana's list of unsolved items (#5). The project tried it in targets/rupert and did not read it.",
+  "why": "Maurice's answer on why he could not bring his regiments to Rupert at Bristol, three weeks after Naseby.",
+  "score_note": "93 groups, figures to 398 (letters below about 100, words above). The project's Royalist keys were tried without success; needs Maurice's own table.",
+  "verify": "Find the original (Add MS 18980-18983 or the Bodleian Rupert transcripts) and any Maurice key; try the 1645 tables captured with Digby's papers.",
+  "source": "Warburton III, p. 133; targets/rupert NOTES #5",
+  "links": [
+   {
+    "label": "Warburton III, p. 133 (scan)",
+    "href": "https://archive.org/details/memoirsofprincer03warbuoft/page/n148/mode/1up"
+   }
+  ],
+  "access": "online",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-23",
+   "by": "Claude Opus 5.6 swarm, lane print_runs",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "Page images n148-n149 (pp. 133-134) of memoirsofprincer03warbuoft opened 23 Dec 2026; the letter is wholly on p. 133",
+    "extent": "93 figures (58 + 24 + 11)",
+    "cipher": "'By your cipher, you may observe, that 15, 26, 342, 148, 136, 13, 325, 162, 84, 212, 26, 334 ... Garrison, 6, 15, 148, 64, 229 ... Accordingly, 151, 244, 229, 149, 213, 324, 239, 274, 185, 12, 15.'"
+   },
+   "prior_art": {
+    "decode": "known.py (catalogue, leads, notes, DECODE dumps) on Prince Maurice: only other items (the 1645 Maurice-Digby letter, 8841 etc.).",
+    "tomokiyo": "Cryptiana lists it among unsolved items (#5), per targets/rupert NOTES.",
+    "lasry": "Lasry's SP 106 keys tried by the project on it, 22 Oct 2026: gibberish.",
+    "edition": "Warburton prints it bare, with no note.",
+    "literature": "Three web searches found no decipherment. A Zenodo working paper (Prizmic, 14 Nov 2026, 10.5281/zenodo.24233649) reads part of Nicholas to Rupert, 21 July 1645, in another key; it does not mention this letter."
+   },
+   "key_check": "Keys 118, 123, 125, Digby-Walsingham, R8744/R8745, R8741 and SP106-2/-3/-5/-8 failed on it (targets/rupert NOTES). The Nicholas-Rupert key of July 1645, with Tomokiyo's and Prizmic's values, gives no words either; its second word series (427-616) is absent here.",
+   "duplicates": "No catalogue entry for this letter; targets/rupert covers it as an unread part. Different from 8841 (Digby 1644) and 865 (Rupert, Aug 1645).",
+   "searches": [
+    {
+     "query": "known.py (catalogue, leads, notes, DECODE dumps) on Prince Maurice / Prince Rupert / Warburton",
+     "result": "targets/rupert #5 only"
+    },
+    {
+     "query": "Web: Prince Maurice letter to Prince Rupert Worcester 7 July 1645 cipher numbers deciphered Warburton",
+     "result": "no decipherment"
+    },
+    {
+     "query": "Web: Prince Rupert cipher key 1645 royalist cipher ... Prince Maurice",
+     "result": "no Maurice key"
+    },
+    {
+     "query": "Web (second reader): Prince Maurice / Prince Rupert, July 1645, Worcester, cipher letter, Add MS 18982",
+     "result": "no decipherment; Prizmic paper on another letter"
+    }
+   ]
+  }
+ }
+]

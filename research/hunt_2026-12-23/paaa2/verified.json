@@ -1,0 +1,45 @@
+[
+ {
+  "n": 0,
+  "title": "New York to Rome for the German Admiralty Staff: two telegrams in open language, Nos. 4 and 5, January 1915",
+  "verdict": "corrected",
+  "changes": [
+   "sender: probably the naval attaché",
+   "word counts of 30 and 25 and the vowel pattern added",
+   "limit of the evidence stated",
+   "web searches for DECODE and Cryptiana recorded"
+  ],
+  "evidence": "Images 172-190 of RZ 201/19946 and 108-120 of RZ 201/19947 opened. Text agrees word for word with both copies. No gloss or explanation; the slip on image 184 is only about the telegram number. The Admiralty Staff's letter of 22 January 1915 (19947/115) orders \"Satztelegramme in offener Sprache nach Rom\" to be written as commercial telegrams: open-language messages with a second meaning did run on this route. The vowel pattern of the two openings (9 of 10 equal, p about 0.0002, or 0.002 if \"machine\" is restored; several counts tried) points the same way. Two web searches gave no explanation in print."
+ },
+ {
+  "n": 1,
+  "title": "German General Staff to the military attaché in Rome and to von der Goltz in Constantinople, mixed four- and five-figure code opening 94038, January 1915",
+  "verdict": "corrected",
+  "changes": [
+   "date of the second telegram 28, not 26, January",
+   "letter word is qecitgovbouw",
+   "probable structure added, solvability 2 to 3",
+   "search claims made exact"
+  ],
+  "evidence": "RZ 201/19948 images 160-176 and 19949 images 060-072 opened; both telegrams transcribed before comparison, all 82 figure groups agree. No clear draft or reading. One code: same first group, same last four in order, seven shared groups. Not the known Satzbuch key (0 of 31 and 1 of 51), not another catalogued or staged message."
+ },
+ {
+  "n": "claim",
+  "title": "30 of 32 Ottoman telegrams in the book of catalogue 4083",
+  "verdict": "ok",
+  "changes": [],
+  "evidence": "Second test (scr/ottctl.py): each of the 30 shares 14-56% of its groups with the 1918 set and 46-100% with the other 29; at the three wrong cuts at most 4 groups with the 1918 set. Controls: 7297 and 7370 2% and 0%; telegrams of the other Ottoman books 0 to 3 groups; 27 non-Ottoman messages 0 to 5. The two Madrid telegrams of February 1918 (catalogue 4082) are in the same book (9 of 28 and 14 of 56). 7297 and 7362 read again on the image: transcriptions agree."
+ },
+ {
+  "n": "attach",
+  "title": "Attachments spot-checked",
+  "verdict": "ok",
+  "changes": [],
+  "evidence": "Satzbuch (12075): 27-51% of the groups of all eight in the key, against 4-6% with shuffled endings; the shortest (19953/051) 6 of 15 against 0.7. Holy See 7425/7427: address and route checked on images 025 and 055; the link of four shared groups stays \"probable\". The other attachments were not opened again."
+ },
+ {
+  "title": "New York to Rome for the German Admiralty Staff: two telegrams in open language, Nos. 4 and 5, January 1915",
+  "verdict": "moved to held by the coordinator",
+  "note": "Moved from ready.json by the coordinator, 23 Dec 2026: open-language text. An Admiralty Staff letter of 22 January 1915 (19947 image 115) shows that hidden-meaning telegrams went by this route, but it does not name these two and no concealment is shown, so they do not count as ciphertext."
+ }
+]
