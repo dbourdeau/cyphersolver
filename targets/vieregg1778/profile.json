@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "vieregg1778",
- "title": "Vieregg (Munich) and Ritter (Vienna), 1778 (BayHStA Gesandtschaft Wien 713): the undated P.S. already known in clear (clear text of the time on image 74); five other pieces decoded, not read",
+ "title": "Vieregg (Munich) and Ritter (Vienna), 1778 (BayHStA Gesandtschaft Wien 713 and 714): the undated P.S. and the letter of 24 January already known in clear (clear text of the time); five other pieces decoded, not read",
  "documents": [
   {
    "id": "PS before 11 Dec",
@@ -219,6 +219,42 @@
     "image_quality": "good",
     "notes": "Two Claude agents, blind to each other: every number agrees; one of them left open the letters before 320 and 401."
    }
+  },
+  {
+   "id": "24 Jan",
+   "read": "read",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 714, images 26 left and 27 right (letter on images 25 right to 28 left)",
+   "date": "24 Jan 1778",
+   "year": 1778,
+   "country": "Bavaria",
+   "route": "Vieregg, Munich -> Ritter, Vienna",
+   "places": {
+    "from": "Munich",
+    "to": "Vienna"
+   },
+   "language": "French",
+   "pages": 6,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Clear text of the time above all the coded words.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 40,
+    "distinct": 31,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/letter_24jan1778.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images, 4,687 and 4,671 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Numbers copied by two blind Claude agents with the words above them masked: they agree on 39 of 40, the last, struck out, settled by a third. The words above copied apart by two others: no disagreement on them. Only the lines with numbers were copied twice."
+   }
   }
  ],
  "system": {
@@ -232,7 +268,7 @@
    "width": "variable",
    "separation": "dots"
   },
-  "distinct_symbols": 162,
+  "distinct_symbols": 181,
   "diacritics": {
    "used": true,
    "note": "one to five strokes under the last figure of some numbers, always as many for the same number; perhaps the number of letters dropped from the word, not established"
@@ -242,26 +278,26 @@
   },
   "nomenclator": {
    "present": true,
-   "entries": 117,
+   "entries": 138,
    "kinds": [
     "syllables",
     "word parts",
     "common words",
     "names"
    ],
-   "unread_groups": 45
+   "unread_groups": 43
   },
   "nulls": {
    "present": false
   },
   "key_order": "random",
   "word_division": "separator symbol",
-  "notes": "A dot separates words, a dash joins the parts of one word. entries counts 94 grade A, 19 grade B and 4 grade C values."
+  "notes": "A dot separates words, a dash joins the parts of one word. entries counts 114 grade A, 20 grade B and 4 grade C values."
  },
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "Undated P.S.: clear text of the time above 42 groups, and on image 74 right for all the rest, found only after the key was made. For the correspondence, nothing found in DECODE (keys R9035, R9036 and R9037 compared: different; R2345 set aside on its size, image not seen), on Cryptiana (index and German page) or by web search; Kramer 1997 (ZBLG 60) not read.",
+   "where": "Letter of 24 January 1778: clear text of the time above all its numbers. Undated P.S.: clear text of the time above 42 groups, and on image 74 right for all the rest, found only after the key was made. For the correspondence, nothing found in DECODE (keys R9035, R9036 and R9037 compared: different; R2345 set aside on its size, image not seen), on Cryptiana (index and German page) or by web search; Kramer 1997 (ZBLG 60) not read.",
    "found": "after reading",
    "used": true
   },
@@ -276,12 +312,13 @@
    "verification/outils/controle5.py",
    "verification/suite-118/outils/compte118.py",
    "verification/suite-066-123/outils/erratum.py",
-   "verification/suite-074/outils/comparer.py"
+   "verification/suite-074/outils/comparer.py",
+   "verification/suite-w714/outils/mesure.py"
   ],
   "models": [
    "claude-opus-5-6"
   ],
-  "sessions": 5,
+  "sessions": 6,
   "first_date": "2026-12-23",
   "last_date": "2026-12-24"
  },
@@ -386,26 +423,51 @@
    "kind": "literature search",
    "what": "Clear text of the time sought for the five other pieces on the neighbouring images 25, 65, 67, 112, 114, 117, 119, 122 and 124: none. Rules and key hashed first; no measure made, key unchanged.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "40 numbers of the letter of 24 January 1778 (Gesandtschaft Wien 714, images 26 and 27) copied blind with the words above them masked; those words copied apart by other agents.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "First measure on pages kept out of the key: 13 of 15 places right (0.867) for grades A and B, best of 5,000 shuffled keys 0.600. The rule, hashed before the images were opened, asked for 25 places, 0.85 and 0.30 above the shuffled keys: too few places, margin 0.267. The key is not validated.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "After the test: 21 values added from the words above the numbers, two raised from B to A, none changed.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Values first proposed from the clear text above 42 groups and from context, then corrected on the clear text of image 74. The undated P.S. is known in clear from the time; the other pieces are decoded, not read.",
+  "method_basis": "Values first proposed from the clear text above 42 groups and from context, then corrected on the clear text of image 74, then completed from the clear text above the numbers of the letter of 24 January. These two pieces are known in clear from the time; the other pieces are decoded, not read.",
   "first_break": false,
-  "key_evidence": "On the undated P.S. only: 60 of 63 context values right against the clear text of the time (shuffled keys at most 0.190), not a held-out test. On the other pieces: not validated, images 24, 113 and 118 gave 5 passages of the 8 required. Freeze local only.",
+  "key_evidence": "Not validated. On pages kept out (letter of 24 January 1778): 13 of 15 places right, shuffled keys at most 0.600; too few places (25 required) and margin 0.267 for 0.30. On the undated P.S.: 60 of 63 context values right (shuffled keys at most 0.190), not a held-out test. Images 24, 113 and 118 gave 5 passages of the 8 required. Freeze local only.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.759,
+  "fraction_read": 0.794,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "Six pieces, 237 coded words: 134 with clear text of the time (undated P.S.) and 46 of the other 103 resting on grade A values only (verification/suite-074/COMPTE-PIECES.txt).",
+  "fraction_read_source": "Seven pieces, 272 coded words: 169 with clear text of the time (undated P.S., letter of 24 January) and 47 of the other 103 resting on grade A values only (verification/suite-w714/APRES-LE-TEST.txt).",
   "codes_open": {
-   "open": 45,
-   "total": 162
+   "open": 43,
+   "total": 181
   },
   "verification": [
    "contemporary decipherment",
@@ -429,17 +491,17 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "date": "1778",
-    "note": "clear text between the lines of images 72 and 73, and on image 74 right for the whole coded passage"
+    "note": "clear text between the lines of images 72 and 73, on image 74 right for the whole coded passage, and above all the numbers of the letter of 24 January 1778"
    }
   ],
   "gaps": [
    {
-    "item": "a test of the key outside the undated P.S.",
+    "item": "a test of the key that reaches the size required",
     "blocker": "workable",
-    "detail": "images 24, 113 and 118, copied at full size, give 5 passages for the 8 required; new cipher pages are needed, elsewhere in the volume (surveyed on small images only) or in Gesandtschaft Wien 715 (Ritter with Vieregg and others), not looked at"
+    "detail": "images 24, 113 and 118 give 5 passages for the 8 required, the letter of 24 January 15 places for the 25 required; new cipher pages are needed, elsewhere in volumes 713 and 714 (surveyed on small images only) or in Gesandtschaft Wien 715 (Ritter with Vieregg and others), not looked at"
    },
    {
-    "item": "45 numbers without a value, among them eight letter-and-number names",
+    "item": "43 numbers without a value, among them eight letter-and-number names",
     "blocker": "too-short",
     "detail": "nearly all occur once or twice"
    }
@@ -454,6 +516,16 @@
     "translation": "reading/PS_undated_en.md",
     "state": "read",
     "summary": "Munich's plan of cession to the Imperial Court in the Upper Palatinate and the Duchy of Sulzbach, to be held back until the plan of the mediating Powers is known; if a part of the states must go to Austria by exchange, insist on the return of twenty-one bailiwicks left out of the partition of 1353. Clear text of the time."
+   },
+   {
+    "doc": "24 Jan",
+    "label": "Vieregg to Ritter, 24 January 1778, coded passages (already known in clear)",
+    "transcription": "transcription/letter_24jan1778.txt",
+    "language": "fr",
+    "reading": "reading/letter_24jan1778.md",
+    "translation": "reading/letter_24jan1778_en.md",
+    "state": "read",
+    "summary": "Vieregg, in despair at the occupation of Sulzbach, comes near to doubting the sentiments of the Emperor and the Empress; Vienna had Munich sign a deed giving it a real right; Munich cannot yet repel acts of force by the ways of law. Clear text of the time."
    },
    {
     "doc": "PS before 11 Dec",
