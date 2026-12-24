@@ -1,0 +1,573 @@
+# Independently recovered Swedish Chancery key from Riksarkivet K 255 (A0073659, Magnus Stenbock to Ulrika Eleonora, 1714)
+# Trained 100% blind on Swedish K 255 pages (excluding French enclosures and held-out pages 178V/192H; never exposed to stenbock1713)
+# Cross-checked against sibling key K1710 (targets/stade1710/key.tsv).
+code	value_k255	freq_k255	conf_k255	value_k1710	band
+0	f	2	1.000		letter
+2	reläre	6	0.167		letter
+3	å	15	0.200		letter
+4	l	10	0.300		letter
+5	g	17	0.176		letter
+6	ä	8	0.375		letter
+7	cksäge	6	0.167		letter
+8	underd	4	0.250		letter
+9	hosberä	6	0.167		letter
+10	nd	3	0.333		letter
+11	de	2	0.500		letter
+12	a	2	0.500		letter
+13	bästain	5	0.200		letter
+15	nlandär	4	0.250		letter
+16	re	5	0.200		letter
+19	edderig	4	0.250		letter
+21	hag	3	0.333		letter
+22	d	3	0.333		letter
+23	n	5	0.200		letter
+25	såtagas	2	0.500		letter
+26	r	5	0.400		letter
+27	ste	8	0.125		letter
+28	brutit	4	0.250		letter
+29	ö	161	0.596		letter
+30	ö	50	0.680		letter
+31	a	141	0.695	a	letter
+32	ä	167	0.485	ä	letter
+33	å	239	0.502	å	letter
+34	b	17	0.588	b	letter
+35	c	34	0.500	c	letter
+36	ch	34	0.559	ch	letter
+37	ck	31	0.355	ck	letter
+38	d	97	0.670	d	letter
+39	e	175	0.487	e	letter
+40	f	154	0.578	f	letter
+41	g	98	0.612	g	letter
+42	h	103	0.602	h	letter
+43	i	155	0.677	i	letter
+44	k	16	0.437	k	letter
+45	l	239	0.607	l	letter
+46	m	100	0.570	m	letter
+47	n	248	0.734	n	letter
+48	o	69	0.560	o	letter
+49	p	120	0.508	p	letter
+50	demför	3	0.333	q	letter
+51	ath	3	0.333		letter
+52	r	195	0.595	r	letter
+53	s	216	0.537	s	letter
+54	sk	23	0.217	sk	letter
+55	sch	7	0.429	sch	letter
+56	sp	6	0.333	sp	letter
+57	st	54	0.444	st	letter
+58	str	4	0.500		letter
+59	t	224	0.665	t	letter
+60	u	92	0.444	u	letter
+61	w	58	0.517	w	letter
+62	aglide	6	0.167	x	letter
+63	y	41	0.366	y	letter
+64	s	21	0.381	z	letter
+65	a	67	0.597	a	letter
+66	ä	219	0.438	ä	letter
+67	å	51	0.529	å	letter
+68	b	22	0.364	b	letter
+69	ö	6	0.333	c	letter
+70	ch	1	1.000	ch	letter
+71	ch	12	0.333	ck	letter
+72	d	42	0.643	d	letter
+73	e	30	0.433	e	letter
+74	f	14	0.214	f	letter
+75	g	93	0.753	g	letter
+76	h	65	0.508	h	letter
+77	i	25	0.400	i	letter
+78	majtafd	4	0.250	k	letter
+79	l	107	0.617	l	letter
+80	m	13	0.403	m	letter
+81	n	279	0.721	n	letter
+82	taga	3	0.333	o	letter
+83	p	30	0.467	p	letter
+84	swerige	2	0.500	q	letter
+86	r	321	0.638	r	letter
+87	s	144	0.569	s	letter
+88	t	12	0.250	sk	letter
+89	sssid	3	0.333	sch	letter
+90	nkomstm	2	0.500	sp	letter
+91	st	22	0.591	st	letter
+92	draskök	2	0.500		letter
+93	t	99	0.656	t	letter
+94	dettaaf	4	0.250	u	letter
+95	w	8	0.375	w	letter
+96	x	8	0.500	x	letter
+97	u	85	0.212	y	letter
+98	s	28	0.500	z	letter
+99	ba	10	0.600	ba	syllable_grid
+100	be	89	0.517	be	syllable_grid
+101	bi	7	0.429	bi	syllable_grid
+102	bo	18	0.667	bo	syllable_grid
+103	u	4	0.500	bu	syllable_grid
+104	c	11	0.273	ca	syllable_grid
+105	ce	14	0.500	ce	syllable_grid
+106	raavanc	2	0.500	ci	syllable_grid
+107	co	23	0.565	co	syllable_grid
+108	cu	5	0.800	cu	syllable_grid
+109	da	28	0.622	da	syllable_grid
+110	de	123	0.658	de	syllable_grid
+111	di	30	0.667	di	syllable_grid
+112	s	3	0.333	do	syllable_grid
+113	duct	1	1.000	du	syllable_grid
+114	fa	15	0.400	fa	syllable_grid
+115	slutab	6	0.167	fe	syllable_grid
+116	fi	9	0.556	fi	syllable_grid
+117	fo	12	0.500	fo	syllable_grid
+118	fu	12	0.250	fu	syllable_grid
+119	ga	40	0.600	ga	syllable_grid
+120	ge	44	0.429	ge	syllable_grid
+121	g	62	0.290	gi	syllable_grid
+122	go	11	0.636	go	syllable_grid
+123	i	4	0.250	gu	syllable_grid
+124	ha	51	0.510	ha	syllable_grid
+125	he	19	0.160	he	syllable_grid
+126	hi	8	0.250	hi	syllable_grid
+127	ho	6	0.667	ho	syllable_grid
+128	iegshuj	2	0.500	hu	syllable_grid
+129	a	15	0.200	ja	syllable_grid
+130	je	11	0.273	je	syllable_grid
+131		0	0.000	jo	syllable_grid
+132	å	9	0.222	ju	syllable_grid
+133	a	19	0.263	ka	syllable_grid
+134	ke	21	0.422	ke	syllable_grid
+135	willigä	3	0.333	ki	syllable_grid
+136	ko	18	0.556	ko	syllable_grid
+137	ku	24	0.583	ku	syllable_grid
+138	la	48	0.375	la	syllable_grid
+139	le	74	0.270	le	syllable_grid
+140	li	40	0.425	li	syllable_grid
+141	lo	15	0.533	lo	syllable_grid
+142	stortgö	7	0.143	lu	syllable_grid
+143	ma	27	0.519	ma	syllable_grid
+144	me	26	0.462	me	syllable_grid
+145	mi	17	0.412	mi	syllable_grid
+146	mo	9	0.444	mo	syllable_grid
+147	me	1	1.000	mu	syllable_grid
+148	na	80	0.393	na	syllable_grid
+149	ne	70	0.284	ne	syllable_grid
+150	ni	18	0.500	ni	syllable_grid
+151	no	6	0.167	no	syllable_grid
+152	nu	34	0.441	nu	syllable_grid
+153	pa	22	0.682	pa	syllable_grid
+154	pe	24	0.458	pe	syllable_grid
+155	api	3	0.667	pi	syllable_grid
+156	po	14	0.641	po	syllable_grid
+157	pu	2	1.000	pu	syllable_grid
+158	ca	1	1.000	qa	syllable_grid
+159		0	0.000	qe	syllable_grid
+160	qui	7	0.286	qi	syllable_grid
+161		0	0.000	qo	syllable_grid
+162	s	1	1.000	qu	syllable_grid
+163	ra	85	0.553	ra	syllable_grid
+164	re	125	0.382	re	syllable_grid
+165	ri	52	0.574	ri	syllable_grid
+166	ro	12	0.667	ro	syllable_grid
+167	somdeg	5	0.200	ru	syllable_grid
+168	sa	38	0.237	sa	syllable_grid
+169	se	44	0.325	se	syllable_grid
+170	si	31	0.419	si	syllable_grid
+171	so	12	0.333	so	syllable_grid
+172	redfu	9	0.111	su	syllable_grid
+173	ta	60	0.517	ta	syllable_grid
+174	te	47	0.569	te	syllable_grid
+175	ti	21	0.476	ti	syllable_grid
+176	to	6	0.333	to	syllable_grid
+177	tu	6	0.667	tu	syllable_grid
+178	wa	43	0.459	wa	syllable_grid
+179	we	68	0.441	we	syllable_grid
+180	wi	34	0.324	wi	syllable_grid
+181	wo	31	0.581	wo	syllable_grid
+182	atdetwu	2	0.500	wu	syllable_grid
+183	en	51	0.451	en	ending_syllable
+184	twå	1	1.000	2	ending_syllable
+185	mwidli	5	0.200	3	ending_syllable
+186	fyra	2	0.500	4	ending_syllable
+187	rigså	2	0.500	5	ending_syllable
+188	nu	1	1.000	6	ending_syllable
+189	l	10	0.202	7	ending_syllable
+190	ni	1	1.000	8	ending_syllable
+191	gkr	1	1.000	9	ending_syllable
+192	järjagg	2	0.500	10	ending_syllable
+193		0	0.000	11	ending_syllable
+194		0	0.000	12	ending_syllable
+196	j	8	0.500	14	ending_syllable
+198	städesm	2	0.500		ending_syllable
+202	ten	1	1.000	20	ending_syllable
+203		0	0.000	30	ending_syllable
+205		0	0.000	50	ending_syllable
+206	der	1	1.000	60	ending_syllable
+210	i	8	0.750	hundra	ending_syllable
+211	a	9	0.333	tusen	ending_syllable
+213	rand	6	0.333	ade	ending_syllable
+216	ande	22	0.200		ending_syllable
+217	ande	12	0.250		ending_syllable
+218		0	0.000	änd	ending_syllable
+220	an	34	0.618		ending_syllable
+222	en	10	0.600		ending_syllable
+223	arne	8	0.750		ending_syllable
+224	as	15	0.333	are	ending_syllable
+225	ast	2	0.500		ending_syllable
+227		0	0.000	ble	ending_syllable
+228	ce	6	0.500		ending_syllable
+231	dan	30	0.300	dan	ending_syllable
+232	de	98	0.467	de	ending_syllable
+234	den	53	0.452	den	ending_syllable
+236	der	49	0.490	der	ending_syllable
+237	dess	28	0.321	es	ending_syllable
+238	det	50	0.380		ending_syllable
+239	dig	38	0.658	dig	ending_syllable
+240	ler	39	0.384	dra	ending_syllable
+241	sfredfr	6	0.167		ending_syllable
+243	e	10	0.600	else	ending_syllable
+245	en	84	0.615	en	ending_syllable
+246	weriget	1	1.000	enz	ending_syllable
+248	era	5	0.400	era	ending_syllable
+249		0	0.000	irung	ending_syllable
+250	erar	2	0.500		ending_syllable
+251	erat	6	0.667		ending_syllable
+253	er	16	0.250	er	ending_syllable
+254	erna	2	0.500		ending_syllable
+257	förmajo	2	0.500		ending_syllable
+258	e	10	0.337		ending_syllable
+259	rängsin	7	0.143	ge	ending_syllable
+260	gen	17	0.353	gen	ending_syllable
+261	het	75	0.680	het	ending_syllable
+262		0	0.000	heter	ending_syllable
+263	a	8	0.375		ending_syllable
+266	ig	15	0.800		ending_syllable
+267	ing	11	0.727	ing	ending_syllable
+268	tas	3	0.333		ending_syllable
+269	igsåu	4	0.250	ion	ending_syllable
+271	glkon	2	0.500		ending_syllable
+272	alliera	6	0.167	leda	ending_syllable
+274	ngl	110	0.436	lig	ending_syllable
+275	ligen	14	0.268		ending_syllable
+276	liga	6	0.667		ending_syllable
+278	ment	2	0.500	ment	ending_syllable
+279	mit	5	0.400	mitt	ending_syllable
+280	d	8	0.375		ending_syllable
+281	chhöref	4	0.250	ner	ending_syllable
+282	ning	31	0.742	ning	ending_syllable
+284	rat	6	0.667		ending_syllable
+285	ra	11	0.536	ra	ending_syllable
+286	r	12	0.417	ren	ending_syllable
+287	s	4	0.250		ending_syllable
+288	rit	6	0.667		ending_syllable
+289	sitésom	4	0.250	sam	ending_syllable
+290	samt	5	0.600		ending_syllable
+291	s	2	0.500		ending_syllable
+292	ska	31	0.419	ska	ending_syllable
+293	skap	4	0.500	skap	ending_syllable
+294	ske	11	0.273	sta	ending_syllable
+295	sta	18	0.389		ending_syllable
+296	sänpåsk	2	0.500		ending_syllable
+297	ste	62	0.628		ending_syllable
+298	nstenal	4	0.250	sten	ending_syllable
+299	t	1	1.000	stig	ending_syllable
+300	tet	13	0.385	tit	ending_syllable
+301	telig	8	0.500		ending_syllable
+302	ter	12	0.333	ter	ending_syllable
+303	tig	26	0.731	tig	ending_syllable
+304	tion	14	0.710	tion	ending_syllable
+309	t	24	0.625		ending_syllable
+310	wit	6	0.333		ending_syllable
+311	k	7	0.714		ending_syllable
+312		0	0.000	er	ending_syllable
+313	acc	2	0.500		ending_syllable
+319	af	79	0.620	af	word
+320	affaire	1	1.000	Affair	word
+323	afton	2	1.000		word
+326	nudetf	4	0.250		word
+328	ldeles	2	0.500		word
+329	aldrig	9	0.667		word
+330	alliera	3	0.333		word
+332		0	0.000	Allian	word
+333	alla	15	0.333	all	word
+334	allenas	9	0.444		word
+336	lierade	9	0.444	Alliert	word
+337	ett	20	0.200		word
+339	ambass	2	0.500		word
+345	andra	9	0.556		word
+346	ulatio	2	0.500		word
+347	annatsl	2	0.500		word
+349	ansök	3	0.333		word
+350	örauppå	4	0.250		word
+357		0	0.000	Arme	word
+358	las	1	1.000	arm	word
+362	brytes	1	1.000	Artillerie	word
+365		0	0.000	att	word
+366	at	157	0.611		word
+367	föresät	2	0.500		word
+373	är	33	0.273		word
+374	ållär	3	0.333		word
+383	ud	1	1.000	barm	word
+392	billig	3	1.000	billig	word
+395	blifwa	25	0.240	blifw	word
+400	högh	2	0.500		word
+404	bref	13	0.462		word
+406	edenr	2	0.500		word
+408	de	2	0.500		word
+409	bröd	3	0.667		word
+414	äämnetm	2	0.500		word
+416	antzlie	3	0.667		word
+417	wit	3	0.333		word
+424	ssardet	3	0.333	Cavallerie	word
+441	nmedco	2	0.500		word
+450		0	0.000	Commando	word
+455	erwägen	1	0.500	conserv	word
+461	copi	2	0.500		word
+465	respond	3	0.667		word
+468	onscouv	2	0.500		word
+470	credit	2	1.000		word
+471	dag	12	0.833		word
+472		0	0.000	dal	word
+473	dansk	12	0.417		word
+475	del	9	0.556		word
+477	dem	16	0.437	dem	word
+478	den	36	0.472	den	word
+479	deputer	3	0.333		word
+480	deras	19	0.526		word
+481	dess	4	0.500	dess	word
+484	det	57	0.509	det	word
+486	discour	3	1.000		word
+488	d	10	0.400		word
+493	ratsig	2	0.500		word
+495		0	0.000	Drottning	word
+499	eder	48	0.641	eder	word
+500		0	0.000	Eders	word
+504	efter	16	0.250		word
+506	egen	2	0.500		word
+507	rnulik	2	0.500		word
+508	eller	8	0.375	eller	word
+510	medande	3	0.333		word
+511	emellan	2	1.000		word
+512	emot	8	0.375		word
+517	u	2	0.500		word
+528	expres	2	1.000		word
+530		0	0.000	Fader	word
+531	fall	7	0.286	fall	word
+533	fast	9	0.222		word
+534	faveur	2	0.500		word
+537		0	0.000	felt	word
+540	förun	5	0.200	Feind	word
+545	flotta	2	1.000	Flotta	word
+547	folkti	2	0.500		word
+549	först	5	0.600		word
+550	för	148	0.662	för	word
+552	fred	13	0.769	fred	word
+554	fri	5	0.200	fri	word
+555	h	1	1.000	frisk	word
+557	e	2	0.500		word
+559	för	2	0.500		word
+562		0	0.000	Garnison	word
+565	enh	1	1.000	General	word
+568	genom	20	0.750		word
+572	god	4	1.000		word
+577	grefwe	5	0.600		word
+578		0	0.000	Grentz	word
+581	nfö	1	1.000	Grund	word
+583	gud	31	0.419	Gud	word
+585	gunst	2	1.000		word
+586	hafw	3	0.426		word
+587	hafwa	8	0.500	hafwa	word
+588	han	25	0.440		word
+589	hand	11	0.455	hand	word
+590	czaren	4	0.250	Hannover	word
+591	somtyck	6	0.167	Hans	word
+592	försor	19	0.263		word
+594	färma	5	0.200		word
+596	ke	17	0.588	Herr	word
+597	w	7	0.286	Hertzog	word
+598	hielp	6	0.833		word
+604	honom	8	0.250		word
+605	hos	17	0.294		word
+611	hunger	1	1.000	Hunger	word
+612	tjaggär	5	0.200	huru	word
+614	hwad	27	0.556		word
+615	hwar	7	0.661	hwar	word
+617	hwilken	2	1.000		word
+618	jag	130	0.592		word
+620	icke	3	0.333	icke	word
+621	ifrån	11	0.455		word
+624	ionhåll	5	0.200		word
+628		0	0.000	Infanterie	word
+629	onungme	3	0.333		word
+630	ingen	9	0.556		word
+631	inne	1	1.000	inner	word
+635	erdeti	2	0.500	intent	word
+636	t	4	0.250	Interesse	word
+637	intet	18	0.500	intet	word
+645	kan	20	0.600	kan	word
+647	drad	2	0.500		word
+648		0	0.000	Kayser	word
+649	rättiga	4	0.250		word
+652	kom	19	0.579	kom	word
+653	konung	33	0.787	Konung	word
+654	fkraft	1	1.000	Kraft	word
+655	krig	2	1.000	Kriegs	word
+662	ko	77	0.677		word
+663	glmajts	5	0.200		word
+666	lands	16	0.187	Land	word
+670		0	0.000	led	word
+671	läyrmes	1	1.000	lägenhet	word
+672		0	0.000	läng	word
+673	länge	2	1.000		word
+676		0	0.000	Lieutenant	word
+677	llägg	1	1.000	lid	word
+678	l	5	0.200		word
+687	dlöft	3	0.333		word
+689	eranno	1	1.000	Macht	word
+690	tillöga	2	0.500		word
+692		0	0.000	makt	word
+694	tönning	3	0.333		word
+695	man	20	0.650	man	word
+696	mång	6	0.333		word
+698	märk	4	1.000		word
+699	arche	3	0.333		word
+703		0	0.000	med	word
+705	med	65	0.538	med	word
+706		0	0.000	med	word
+707	mera	14	0.214		word
+710	men	17	0.299	men	word
+712	ochnyad	2	0.500		word
+714	mig	68	0.662		word
+715	me	2	1.000		word
+716		0	0.000	Miliz	word
+717	min	27	0.706	minder	word
+718	mindre	3	0.667	mindre	word
+720	minist	9	0.444	Minist	word
+721	tsochde	2	0.500		word
+723	nfirma	2	0.500		word
+724	modoch	3	0.333		word
+726	satkonu	2	0.500		word
+728	mot	2	0.500		word
+732	mycket	11	0.455		word
+738	när	9	0.667		word
+739	widall	2	0.500		word
+741	natione	2	1.000		word
+745		0	0.000	Negot	word
+749	jagtro	3	0.333		word
+750		0	0.000	Neutral	word
+753		0	0.000	nog	word
+754	nordi	3	1.000		word
+755		0	0.000	not	word
+758	nytt	3	0.667		word
+759	något	7	0.429		word
+760	några	2	1.000		word
+763	tzliets	2	0.500		word
+764	och	196	0.622	och	word
+766	e	6	0.167		word
+768	ofwan	2	1.000		word
+769	om	39	0.410	om	word
+772	nburgc	2	0.500	ond	word
+776	ordre	7	0.429	Ordre	word
+778		0	0.000	orsak	word
+781		0	0.000	Öfwerste	word
+783	öfwer	20	0.750	öfwer	word
+796		0	0.000	på	word
+800	part	2	1.000		word
+801	pass	4	0.500		word
+802	person	4	0.500		word
+814	detkunn	3	0.333		word
+821	försk	2	0.500		word
+824	princ	3	1.000		word
+834	propo	1	1.000	propo	word
+838	måteats	1	1.000	Provinz	word
+841	public	3	0.333		word
+846	gwar	6	0.667		word
+851		0	0.000	Rath	word
+853	r	2	0.500		word
+860		0	0.000	recrut	word
+864	sattova	2	0.500		word
+867		0	0.000	Regemente	word
+868	ufö	1	1.000	Relat	word
+880	tide	2	0.500	Reich	word
+881	ringa	8	0.625	ring	word
+883	isjönry	4	0.250		word
+884	zintief	4	0.250		word
+886	samma	8	0.875	samma	word
+890	så	69	0.551	så	word
+891		0	0.000	såsom	word
+892	sätt	7	0.429		word
+893	döf	2	0.500		word
+897	secrete	3	0.667		word
+898	rigewa	2	0.500		word
+900	senat	23	0.507		word
+901	sedan	4	1.000		word
+905	sägels	3	1.000		word
+906	sertens	1	1.000	Senat	word
+907	b	7	0.143	sielf	word
+908	sig	39	0.487	sig	word
+910	sin	15	0.333	sin	word
+911	sidst	3	0.667		word
+912	sitt	3	0.333	sina	word
+913	sjö	3	0.333	Sjö	word
+914	skade	8	0.250		word
+915		0	0.000	skaf	word
+916	skal	14	0.429		word
+917	gaänigä	2	0.500		word
+919	allaewi	8	0.125		word
+921	jfw	2	0.500		word
+922	fik	3	0.333		word
+923	skyld	4	0.250		word
+924	skepp	2	0.500		word
+925	utwäxli	4	0.250		word
+926	skrifwa	7	0.429		word
+928	b	2	0.500		word
+934	ut	4	0.750		word
+939	som	62	0.694	som	word
+940	d	2	0.500		word
+949	warasw	3	0.333		word
+950	stånd	10	0.600	stand	word
+951	udgifw	1	1.000	stärk	word
+954	s	2	0.500		word
+955	mbättre	3	0.333		word
+956	still	2	1.000	stille	word
+957	stor	14	0.714		word
+962	etröng	2	0.500		word
+964	lleroch	2	0.500		word
+968	stund	8	0.250		word
+971	öningfö	4	0.250		word
+972	nasumma	1	1.000	summ	word
+975		0	0.000	swag	word
+976	n	6	0.167		word
+977	syft	2	0.500		word
+982	sconser	5	0.200	tag	word
+983	tal	7	0.429		word
+984	rkhålle	3	0.333	tanka	word
+986		0	0.000	tar	word
+993	tid	12	0.917	tid	word
+995	ti	5	0.400		word
+997	tie	109	0.466	till	word
+999	swerige	16	0.625		word
+1002	tskull	5	0.200		word
+1003	tract	3	0.667	tract	word
+1008	tro	28	0.679	tro	word
+1010		0	0.000	Truppen	word
+1014	mhetlär	3	0.333		word
+1015	konnanm	2	0.500		word
+1020	underdå	14	0.499		word
+1021	under	40	0.700	under	word
+1022	åstunda	4	0.250		word
+1023	uppå	8	0.375		word
+1024	ut	42	0.643	ut	word
+1025	utan	13	0.385		word
+1026	uti	19	0.632	ut	word
+1033		0	0.000	wapen	word
+1034	war	6	0.500	war	word
+1041	wet	9	0.333		word
+1042	njagswa	2	0.500		word
+1045	wid	25	0.360		word
+1049	n	10	0.200		word
+1050	wilia	12	0.250		word
+1054		0	0.000	Winter	word
+1055	wi	4	0.250	wijs	word
+1056	t	5	0.600		word
+1062	ytter	5	0.800		word
+1063	änoch	3	0.333		word
+1064		0	0.000	Wismar	word
+1076	augustu	4	0.495	August	word
+1080	campred	3	0.667		word
+1083		0	0.000	‹1083›	word
+1087	görtz	2	0.500		word
+1125	stenboc	3	0.333		word
