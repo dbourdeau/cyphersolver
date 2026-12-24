@@ -14,6 +14,30 @@
    ],
    "rows": [
     {
+     "target": "**La Garde (Walhain) → William of Orange**, six passages in numbers, Koninklijk Huisarchief, The Hague, A 11/XIV C/G-1, WVO 6179 (catalogue 11564; contributed by Jakub Frąckiewicz, PR #3434; no DECODE record in the stored list, live site not queried)",
+     "date": "28 Nov 1577",
+     "landed": "23 Dec 2026",
+     "extent": "complete (35 of 37 cipher words, 186 numbers; short-text floor)",
+     "result": "**Key recovered from ciphertext-only**: numbers 1 to 24 counted from the letters of the key word DOMINUS, forward, or backward if barred; the period of seven came from the numbers. The army's commanders give no cause for distrust, and Orange should write to Lalaing in his own hand. A search without known words, run again here, finds exactly *dominus*: -1.79 a letter against -3.87 for the best of 12 shuffled texts. The standard flat test is weak (2.9 against a limit of 3.0). *D'occ[a]sion* and *lettre[s]* need a supplied letter. Nobody on our side has checked the transcription against the scan: the WVO server did not answer. Groen (1839) prints the clear text and leaves the six gaps.",
+     "where": "[`targets/lagarde1577/`](targets/lagarde1577/) · [write-up](https://cyphersolver.com/lagarde1577.html)"
+    },
+    {
+     "target": "**A struck-out experiment in cipher, Kassel**, six lines in Latin, Universitätsbibliothek Kassel, 4° Ms. chem. 60[1,2, f. 86v (catalogue 11862; contributed by Tarruck Wheeler, issue #3383; separate second solution by Jacob Houtrouw; not on DECODE as far as checked)",
+     "date": "early 17th century",
+     "landed": "23 Dec 2026",
+     "extent": "complete (27 of 29 cipher words, 149 signs; short-text floor)",
+     "result": "**Key recovered from ciphertext-only**: 17 signs for 18 letters (one sign for p and q), entered through the pattern of *magnesia* and *marcasita*. The writer claims to have made gold from magnesia, marcasite and raw mercury, not yet fixed, and the note was then crossed out. The same alphabet was afterwards found written out in 4° Ms. chem. 72, f. 4v. Tarruck Wheeler was first; Jacob Houtrouw's separate solution gives the same letter for all 149 signs. In *nondum* and *calaminari* the writer drew u for n, so they are not counted. An AI reviewer compared all six lines with the scan; no person has.",
+     "where": "[`targets/kassel1625/`](targets/kassel1625/) · [write-up](https://cyphersolver.com/kassel1625.html)"
+    },
+    {
+     "target": "**The herb Lunaria, Kassel**, two pages with words in numbers, Universitätsbibliothek Kassel, 4° Ms. chem. 84, ff. 34v and 35v (not in the catalogue; contributed by Jacob Houtrouw, issue #3428; not on DECODE as far as checked)",
+     "date": "1583 (the library's date for the volume)",
+     "landed": "23 Dec 2026",
+     "extent": "complete (31 of 31 cipher words, 155 numbers)",
+     "result": "**Key recovered from ciphertext-only**: each letter is its place in the Latin alphabet of 23 letters (a = 1 to z = 23). Only the places and times are in numbers: the herb grows in high mountains, on rocks and by water, and is to be picked at sunrise under a full moon. The clear text goes on to turn lead into gold with it. Statistical test passed. An AI reviewer compared both pages with the scan and changed one clear word; no person has. Schmitz and Winkelmann (1961), who print Kassel alphabets, were not seen.",
+     "where": "[`targets/kassel1583/`](targets/kassel1583/) · [write-up](https://cyphersolver.com/kassel1583.html)"
+    },
+    {
      "target": "**Private list of 53 alchemical signs, names in cipher, Kassel**, Universitätsbibliothek Kassel, 2° Ms. chem. 15, ff. 58r, 59r, 311r (not a catalogue entry; found and contributed by Jacob Houtrouw, issue #3426; not on DECODE as far as checked)",
      "date": "before about 1637 (volume dated 1580–1637)",
      "landed": "23 Dec 2026",
@@ -6393,6 +6417,14 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**Alchemical recipes with their key on the page, Kassel**, Universitätsbibliothek Kassel, 4° Ms. chem. 60[9,2, ff. 46r, 52v, 54r and 55r (catalogue 11860; contributed by Tarruck Wheeler, issue #3374; separate second reading by Jacob Houtrouw; not on DECODE as far as checked)",
+     "date": "1604 or later",
+     "landed": "23 Dec 2026",
+     "extent": "complete (130 of 134 words)",
+     "result": "**Read with known key**: the writer's own row of 23 planet, zodiac and other signs, in the order of the alphabet, stands at the head of f. 46r. The recipes draw the \"essence\" out of gold, turn silver into gold and treat epilepsy. F. 52v hides German words in Hebrew letters. F. 46r 102 of 103 words, f. 52v 23 of 25, ff. 54r and 55r (found by Jacob Houtrouw) 5 of 6. Tarruck Wheeler was first; the second reading has the same signs and corrected four clear words. Open: *scht*, *pfun*, *flammer*, *vint:*. An AI reviewer compared the key row and samples with the scan; the Hebrew letters were not checked one by one.",
+     "where": "[`targets/kassel1604/`](targets/kassel1604/) · [write-up](https://cyphersolver.com/kassel1604.html)"
+    },
     {
      "target": "Count Leopold Viktorin von Windischgrätz, Brussels → his brother Count Ernst Friedrich von Windischgrätz (DECODE's direction, confirmed 20 Dec 2026), SOA Plzeň RA Windischgrätz inv. 1433 karton 202 (DECODE R5029, \"non-decrypted\"; catalogue item 68, class A)",
      "date": "18 Nov 1721",

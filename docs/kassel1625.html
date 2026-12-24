@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A struck-out gold experiment in cipher, Kassel, early 17th century</title>
+<meta name="description" content="Six crossed-out lines in a Kassel alchemical manuscript (4&deg; Ms. chem. 60[1,2, f. 86v), early 17th century: a Latin note on an experiment that made gold. Key recovered from the ciphertext alone and confirmed by an alphabet in another manuscript; 27 of 29 words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">7- z &#8848; &#305; &nbsp; &#955; &#652; &#658; &#652; w<br>feci aurum<br>&ldquo;I made gold&rdquo;</div>
+  <p class="kicker">Kassel, alchemical papers &middot; one sign for one letter &middot; early 17th century &middot; key recovered from the ciphertext alone</p>
+  <h1>A struck-out experiment: &ldquo;through which I made gold&rdquo;</h1>
+  <p class="sub">An alchemist noted in secret signs, in Latin, an experiment that had given gold. Then the whole note was crossed out.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; 27 of 29 cipher words</span></p>
+<dl>
+  <dt>The text</dt><dd>Six lines at the foot of a page, in Latin. A few words are in clear, the rest in cipher.</dd>
+  <dt>Where</dt><dd>Universit&auml;tsbibliothek Kassel, 4&deg; Ms. chem. 60[1,2, f. 86v (<a href="https://orka.bibliothek.uni-kassel.de/viewer/image/1542106315858/176/" rel="noopener">scan, image 176</a>). Catalogue 11862.</dd>
+  <dt>The writer</dt><dd>Not known. The library catalogue gives ff. 85r to 100v to Johann Steitz of Schmalkalden. Whether this note is in his hand was not checked.</dd>
+  <dt>The cipher</dt><dd>One sign for one letter: 17 signs for 18 letters, since p and q share a sign. Words are kept apart.</dd>
+  <dt>How the key was found</dt><dd>From the cipher itself, starting with <i>magnesia</i> and <i>marcasita</i>. The same alphabet was then found in another Kassel manuscript.</dd>
+  <dt>What it says</dt><dd>Magnesia and marcasite with raw mercury gave gold, but it did not yet stand the fire; a part of it did.</dd>
+  <dt>Still open</dt><dd>Two words in which the writer drew u for n. The meaning is clear.</dd>
+  <dt>Credit</dt><dd>First solution: Tarruck Wheeler, with Claude Opus 5.6 (<a href="https://github.com/dbourdeau/cyphersolver/issues/3383" rel="noopener">issue #3383</a>). Separate second solution: Jacob Houtrouw, also with Claude Opus 5.6.</dd>
+</dl>
+</div>
+
+<h2 id="document"><span class="num">01</span> The page</h2>
+<figure data-credit="Universit&auml;tsbibliothek Kassel, 4&deg; Ms. chem. 60[1,2, f. 86v, via ORKA, image 176 (Public Domain Mark 1.0)"><img src="kassel1625_f86v.jpg" alt="Six lines of angular signs with a few Latin words, crossed out with long slanting strokes" width="1100" height="452" loading="lazy"><figcaption>The note at the foot of f. 86v. The first words in clear are <i>Hic Nota Experimentum De</i>, &ldquo;Note here the experiment of&rdquo;.</figcaption></figure>
+<p>The six lines stand under a German text on the highest secret of medicine, &ldquo;nach alberti Meinung&rdquo; (in the opinion of Albertus). The library catalogue (Broszinski, 2011) mentions the secret writing and gives no reading.</p>
+
+<h2 id="reading"><span class="num">02</span> What it says</h2>
+<p>Between the marks &#10214; &#10215; the words are in cipher.</p>
+<blockquote lang="la" translate="no"><p>Hic nota experimentum de &#10214;magnesia et marcasita cum mercurio crudo, per que feci aurum. Sed [n]o[n]dum fuit fixum; sed tamen in separatione pars quedam fuit fixa.&#10215;</p><p>Et notandum est, quod &#10214;potest collegi de lapide calami[n]ari. Lavatur aqua.&#10215;</p></blockquote>
+<blockquote><p>Note here the experiment of magnesia and marcasite with raw mercury, through which I made gold. But it was not yet fixed; still, in the parting, a certain part was fixed.</p><p>And it is to be noted that it can be gathered from calamine stone. It is washed with water.</p></blockquote>
+<p>&ldquo;Fixed&rdquo; means that the metal stands the fire. The claim to have made gold is the writer&rsquo;s.</p>
+
+<h2 id="key"><span class="num">03</span> How the key was found</h2>
+<p>After &ldquo;Experimentum De&rdquo; come two long words that begin with the same two signs and end with the same sign. They are <i>magnesia</i> and <i>marcasita</i>. The other words followed from these letters.</p>
+<p>Most signs are ordinary letters turned round, mirrored or drawn with corners. The sign for p is q when it stands before u.</p>
+
+<h2 id="check"><span class="num">04</span> How sure it is</h2>
+<ul>
+<li><b>The alphabet exists elsewhere.</b> It is written out in another manuscript of the same library, 4&deg; Ms. chem. 72, <a href="https://orka.bibliothek.uni-kassel.de/viewer/image/1493107578880/10/" rel="noopener">f. 4v</a>, along the bottom edge and up the right margin. Tarruck Wheeler found it after the key had been worked out. An AI reviewer looked at it: the signs agree.</li>
+<li><b>Two solutions agree.</b> Jacob Houtrouw&rsquo;s gives the same letter for all 149 signs. Both were made with the same AI model.</li>
+<li><b>Test on words kept back.</b> Jacob Houtrouw&rsquo;s solver saw only the first 22 words. Its key gave 37 of 37 signs right in the last seven. This rests on the contributor&rsquo;s report; we did not repeat it.</li>
+<li><b>Statistical test.</b> The key scores &minus;2.49 a letter. Random keys average &minus;6.11, and the best key fitted to shuffled signs reaches &minus;3.66.</li>
+<li>The AI reviewer compared all six lines with the scan and they agree. No person who reads old Latin handwriting has checked them.</li>
+</ul>
+
+<h2 id="open"><span class="num">05</span> What is open</h2>
+<p>In <i>nondum</i> (&ldquo;not yet&rdquo;) and <i>calaminari</i> the writer drew the sign for u, which is the sign for n upside down: twice in the first word, once in the second. These two words are not counted, which leaves 27 of 29 (93.1%). For a text this short, our rules still call that complete.</p>
+<p>In line 4 two or three signs were wiped out by the writer and are not read. The rest of the volume was not searched for the same signs. No earlier reading was found. One article was not seen: R. Schmitz and A. Winkelmann, <i>Pharmazeutische Zeitung</i> 106 (1961), which prints cipher alphabets from Kassel.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li>Universit&auml;tsbibliothek Kassel, 4&deg; Ms. chem. 60[1,2, f. 86v: <a href="https://orka.bibliothek.uni-kassel.de/viewer/image/1542106315858/176/" rel="noopener">ORKA, image 176</a>; 4&deg; Ms. chem. 72, f. 4v: <a href="https://orka.bibliothek.uni-kassel.de/viewer/image/1493107578880/10/" rel="noopener">ORKA, image 10</a>.</li>
+<li>Hartmut Broszinski, <i>Manuscripta chemica in quarto</i> (2011), through the <a href="https://resolver.staatsbibliothek-berlin.de/HSP0003C04200000000" rel="noopener">Handschriftenportal</a>.</li>
+<li>Transcriptions, readings and translations: Tarruck Wheeler and Jacob Houtrouw, both <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>.</li>
+</ul>
+<p class="muted">Transcription, key, decoder, test and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/kassel1625">targets/kassel1625</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

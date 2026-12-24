@@ -36,8 +36,8 @@ All six lines were compared with the scan in the maintainers' review.
 ## Transcription doubts
 
 - Line 3, *nondum* (twice), and line 6, *calaminari* (once) - read: u for n; checked: image, decode; the signs are clear, and the writer drew the u, which is the n upside down. These two words are not counted as read.
-- Line 5, *collegi* - as written; one expects *colligi*.
-- Line 4: two or three signs wiped out by the writer are not read and not counted.
+- Line 5, *collegi* - read: as written; checked: image, decode; one expects *colligi*.
+- Line 4, two or three signs wiped out by the writer - read: nothing; checked: image, decode (the sentence is complete without them); not counted.
 
 ## Who read it before
 

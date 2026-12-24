@@ -1,6 +1,22 @@
 {
  "_about": "Queue of pending DECODE edits. Add entries via the /writeup skill; build with decode_updates/build.py; set sent:true once edited on DECODE. Brice Dudout agreed on 23 Dec 2026 (issue #3450) that his own transcriptions, keys and readings may go (no images; not geheimschrift1932; breves1610 waits for George Lasry). In shared folders a HOLD that names other people stays until they agree too.",
  "targets": {
+  "lagarde1577": {
+   "skip": "No DECODE record for this letter in the harvested DECODE dump (catalogue vetting, 21 Dec 2026; the live site was not queried). HOLD: do not send until the contributor agrees (Jakub Frąckiewicz, PR #3434).",
+   "writeup": "https://cyphersolver.com/lagarde1577.html"
+  },
+  "kassel1625": {
+   "skip": "No DECODE record names this manuscript (stored DECODE lists, catalogue vetting of 21 Dec 2026; live list searched by Tarruck Wheeler, 23 Dec 2026, as reported). HOLD: do not send until the contributors agree (Tarruck Wheeler and Jacob Houtrouw, issue #3383).",
+   "writeup": "https://cyphersolver.com/kassel1625.html"
+  },
+  "kassel1604": {
+   "skip": "No DECODE record names this manuscript (stored DECODE lists, catalogue vetting of 21 Dec 2026; live list searched by Tarruck Wheeler, 23 Dec 2026, as reported). HOLD: do not send until the contributors agree (Tarruck Wheeler and Jacob Houtrouw, issue #3374).",
+   "writeup": "https://cyphersolver.com/kassel1604.html"
+  },
+  "kassel1583": {
+   "skip": "No DECODE record names this manuscript (live list searched by Tarruck Wheeler, 23 Dec 2026, as reported). HOLD: do not send until the contributor agrees (Jacob Houtrouw, issue #3428).",
+   "writeup": "https://cyphersolver.com/kassel1583.html"
+  },
   "kassel1637": {
    "writeup": "https://cyphersolver.com/kassel1637.html",
    "skip": "No DECODE record for Kassel 2° Ms. chem. 15 (issue #3426). If proposed as a new record: list of 53 alchemical signs with names in German and Latin, before about 1637, simple substitution, 153 of 154 words; scans public on ORKA.",

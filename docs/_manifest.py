@@ -652,6 +652,11 @@ PAGES = [
          blurb='A German letter of the Cologne war, written three weeks after Ernst of Bavaria&rsquo;s election by someone at his court, with long runs in a cipher of Latin letters. Ryan Xu recovered the key from our transcription alone (a simple substitution, a slash doubling the letter before it, nulls at word edges); re-read here on the images, 92.8% of the words read. It reports rivalry among the councillors, Si. ruling alone at court, and a plan to bring &ldquo;Susanna&rdquo; down to Cologne or Li&egrave;ge.',
          quote='&ldquo;ich findt den gresten mangel an guetten treuen leuthen&rdquo;',
          rights='Manuscript: Bayerisches Hauptstaatsarchiv, Munich, via DECODE'),
+    dict(slug='kassel1583', footer_date='December 2026', label='The herb Lunaria, Kassel 1583', year='1583', y=1583.0, place='Universit&auml;tsbibliothek Kassel', st='solved', stt='key recovered from the ciphertext alone',
+         title='Where and when to pick the herb Lunaria, Kassel, 1583',
+         blurb='Two pages of an alchemical manuscript (4&deg; Ms. chem. 84, ff. 34v and 35v) describe a herb that follows the moon. Where it grows and when to pick it are in numbers, each letter being its place in the alphabet. Key recovered from the ciphertext alone; 31 of 31 cipher words. Contributed by Jacob Houtrouw.',
+         quote='&ldquo;so soll er es abbrechen als die sonne aufghet&rdquo;',
+         rights='Text only: the scan of the Universit&auml;tsbibliothek Kassel (ORKA, Public Domain Mark 1.0) is linked, not reproduced; transcription, key, reading and translation by Jacob Houtrouw with Claude (issue #3428, CC BY 4.0)'),
     dict(slug='r9319', label='Ernst of Bavaria 1583', year='1583', y=1583.3, place='Cologne &rarr; Munich', st='found', stt='earlier decipherment found',
          title='Duke Ernst of Bavaria to Wilhelm V: the &ldquo;Post Scripta&rdquo; dot cipher of 1583',
          blurb='Seventeen squared sheets of dots in the Munich key volume, sent from Cologne in April and May 1583 by Ernst of Bavaria, candidate for the archbishopric, to his brother Duke Wilhelm V. We had taken them for grilles over lost cover letters; Albert C. Leighton showed in 1974 that the dots are the cipher itself, read with key strips bound in the same volume, and printed the whole text.',
@@ -795,6 +800,11 @@ PAGES = [
          blurb='A report to the exiled King of Bohemia on Colonel Fuchs&rsquo;s recruiting in W&uuml;rttemberg, its cipher deciphered between the lines at the time. Brice Dudout found that its letter cipher is the alphabet of the Johann Casimir&ndash;Camerarius letters moved by three, fitted the shift on one page and tested it on the next (13 of 13 letters). The content is the period decipherment; the key and the family of keys are the new part. A bare Latin dispatch of Gustav II Adolf to Christoph Ludwig Rasche of 5 July 1628, added by Viktor Kvant, decodes with the key unchanged (6 of 6 cipher words).',
          quote='the casimir1629 alphabet, every number minus three',
          rights='Letter: Bayerische Staatsbibliothek M&uuml;nchen, Clm 10382 n. 46 (MDZ bsb00112117); key by Brice Dudout, Europe chiffr&eacute;e'),
+    dict(slug='kassel1625', footer_date='December 2026', label='Struck-out experiment, Kassel', year='Early 17th century', y=1625.0, place='Universit&auml;tsbibliothek Kassel', st='solved', stt='key recovered from the ciphertext alone',
+         title='A struck-out gold experiment in cipher, Kassel, early 17th century',
+         blurb='Six crossed-out lines at the foot of a page of alchemical papers (4&deg; Ms. chem. 60[1,2, f. 86v; catalogue 11862). In Latin, the writer claims to have made gold from magnesia, marcasite and mercury. Key recovered from the ciphertext alone, then found written out in another Kassel manuscript; 27 of 29 words. First solution by Tarruck Wheeler, separate second solution by Jacob Houtrouw.',
+         quote='&ldquo;per que feci aurum&rdquo;',
+         rights='Image: Universit&auml;tsbibliothek Kassel, ORKA (Public Domain Mark 1.0); transcriptions, keys, readings and translations by Tarruck Wheeler and Jacob Houtrouw with Claude (issue #3383, CC BY 4.0)'),
     dict(slug='rusdorff1625', label='Rusdorff to Oxenstierna 1625', year='1625', y=1625.15, place='London &rarr; Axel Oxenstierna', st='solved', stt='key recovered from ciphertext-only',
          title='Rusdorff to Oxenstierna: London, February 1625',
          blurb='Two Latin letters of the Palatine envoy Johann Joachim von Rusdorff to Axel Oxenstierna, London, February 1625 (Riksarkivet E 701, DECODE R4336&ndash;R4337, catalogued The Hague 1628). George Lasry recovered the key from the cipher alone: a homophonic table with numbers 24 apart and an alphabetical three-digit nomenclator. The King of Denmark&rsquo;s proposals for the Palatinate, the French marriage and a French subsidy; two codes open. A French letter of April 1625 in the same cipher is deciphered in part.',
@@ -2369,6 +2379,11 @@ PAGES = [
          blurb='Twelve ciphered royal letters to the ambassador at the Porte (BnF fr. 3541), listed with no known decipherment. Their text was printed by Berger de Xivrey in 1853 from a contemporary clear copy, three in full and nine as summaries, and the office key survives in BnF fr. 3462 f. 103. The ciphertext is not online, so the letters have not been decrypted with the key.',
          quote='&ldquo;mais ils doivent plustost craindre les armes du revolteur d&rsquo;Asie que celles des autres&rdquo; &middot; 18 February 1603',
          rights='Manuscript images: Biblioth&egrave;que nationale de France'),
+    dict(slug='kassel1604', footer_date='December 2026', label='Recipes in planet signs, Kassel', year='1604 or later', y=1604.0, place='Universit&auml;tsbibliothek Kassel', st='solved', stt='known key applied',
+         title='Alchemical recipes with their key on the page, Kassel, 1604 or later',
+         blurb='A collector of alchemical recipes wrote parts of them in signs of the planets and the zodiac (4&deg; Ms. chem. 60[9,2; catalogue 11860). The writer&rsquo;s own alphabet stands at the head of f. 46r. How to draw the essence out of gold, and gold out of silver; 130 of 134 words. Deciphered first by Tarruck Wheeler; separate second reading by Jacob Houtrouw.',
+         quote='&ldquo;Aber das gold, davon die essentia ausgezogen, wurt gar blach und weislecht&rdquo;',
+         rights='Image: Universit&auml;tsbibliothek Kassel, ORKA (Public Domain Mark 1.0); transcriptions, readings and translations by Tarruck Wheeler and Jacob Houtrouw with Claude (issue #3374, CC BY 4.0)'),
     dict(slug='sirtori1604', label='Sirtori cipher letters 1604', year='1604', y=1604.77, place='Valladolid &rarr; Andr&eacute;s de Prada, J. B. de Tassis', st='stuck', stt='not solved',
          title='Two letters in Girolamo Sirtori&rsquo;s cipher, Valladolid 1604',
          blurb='Two letters in invented cursive signs, one marked for Andr&eacute;s de Prada and one for Juan Baptista de Tassis, kept with Luis Valle de la Cerda&rsquo;s papers on a cipher Sirtori offered to the king as his own (BNE Mss/994). The signs stand in groups of one to four, each with a dot or comma: too short for words, shaped like syllables but with no vowel signs. A substitution solver fails in Spanish, Italian and Latin where its controls succeed. Not solved; the marks need sharper scans.',
@@ -5333,6 +5348,11 @@ PAGES = [
          blurb='Four letters of October&ndash;December 1577 from Guillaume Ancel, French resident at the Imperial court, carry cipher passages with no contemporary decipherment (BnF Cinq Cents de Colbert 398). Harumi-Matsuba transcribed them with AI and applied Satoshi Tomokiyo&rsquo;s reconstructed Vulcob&ndash;Ancel key; the text reports Matthias&rsquo;s flight to the Low Countries and the Emperor&rsquo;s double game with Spain. Measured here: 98.4% of tokens take a value and the decode scores as French; three lines agree with the images, but no person has checked the whole transcription.',
          quote='&ldquo;&hellip;a peine pouvoit il faire un pas hors de sa chambre sans le cong&eacute; d&rsquo;iceluy seigneur [l&rsquo;Empereur] son frere&rdquo; &middot; p. 525',
          rights='Biblioth&egrave;que nationale de France, Cinq Cents de Colbert 398, via Gallica'),
+    dict(slug='lagarde1577', footer_date='December 2026', label='La Garde to William of Orange 1577', year='28 November 1577', y=1577.91, place='Walhain &rarr; William of Orange', st='solved', stt='key recovered from the ciphertext alone',
+         title='La Garde to William of Orange, 28 November 1577',
+         blurb='A field report from Walhain with six passages in numbers (WVO 6179; catalogue 11564), left blank in the edition of 1839. The numbers are counted forward or backward from the key word DOMINUS, recovered from the ciphertext alone. The commanders can be trusted; Lalaing needs a letter in Orange&rsquo;s own hand. 35 of 37 cipher words. Transcription not checked on the scan. Contributed by Jakub Fr&#261;ckiewicz.',
+         quote='&ldquo;de sa main quelque bonne leitre&rdquo;',
+         rights='Text only: the scan of the Koninklijk Huisarchief (WVO 6179) is linked, not reproduced; transcription, key, reading and translation by Jakub Fr&#261;ckiewicz with Gemini (PR #3434)'),
     dict(slug='perez1578', label='Antonio P&eacute;rez to Don John of Austria 1578', year='1578', y=1578.63, place='Madrid &rarr; Netherlands', st='partial', stt='known key, in part',
          title='Antonio P&eacute;rez to Don John of Austria, Madrid, 19 August 1578',
          blurb='An autograph letter of Philip II&rsquo;s Secretary of State to his half-brother in the Netherlands, with four cipher passages (RAH, Fern&aacute;ndez San Rom&aacute;n collection). Brice Dudout recognised the numerical syllabary of the Spanish chancery of 1577, adapted the key of the Genoa embassy to P&eacute;rez&rsquo;s variant, tested it on a fresh cipher and decipherment pair, and read 62 of the 70 cipher words with certainty and eight more as probable (88.6% sure): the Council of Finance has &ldquo;not a single real&rdquo;.',
@@ -6789,6 +6809,10 @@ IMAGES['enriquez1932'] = None
 IMAGES['tamez1920'] = None
 IMAGES['aguilar1915b'] = None
 IMAGES['kassel1594'] = None
+IMAGES['lagarde1577'] = None
+IMAGES['kassel1625'] = ('kassel1625_f86v.jpg', 'The six crossed-out lines at the foot of f. 86v', 'Universitätsbibliothek Kassel, 4° Ms. chem. 60[1,2, f. 86v, via ORKA, image 176 (Public Domain Mark 1.0)')
+IMAGES['kassel1604'] = ('kassel1604_f46r.jpg', 'The head of f. 46r: the row of 23 signs that is the key, and the start of the first recipe', 'Universitätsbibliothek Kassel, 4° Ms. chem. 60[9,2, f. 46r, via ORKA, image 91 (Public Domain Mark 1.0)')
+IMAGES['kassel1583'] = None
 IMAGES['kassel1637'] = ('kassel1637_f58r.jpg', 'F. 58r, rows 1 to 13 and 38 to 50 of the list', 'Universit&auml;tsbibliothek Kassel, 2&deg; Ms. chem. 15, f. 58r (image 121), via ORKA, Public Domain Mark 1.0')
 IMAGES['kassel1610'] = ('kassel1610_f69v.jpg', 'F. 69v: how to make oil of vitriol sweet', 'Universit&auml;tsbibliothek Kassel, 4&deg; Ms. chem. 31, f. 69v (image 142), via ORKA, Public Domain Mark 1.0')
 IMAGES['kassel1586'] = ('kassel1586_f39v.jpg', 'F. 39v: &ldquo;drei theil kopfer, ein theil &hellip;&rdquo;', 'Universit&auml;tsbibliothek Kassel, 4&deg; Ms. chem. 60[3,3, f. 39v (image 84), via ORKA, Public Domain Mark 1.0')

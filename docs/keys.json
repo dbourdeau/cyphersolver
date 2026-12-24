@@ -1,5 +1,9 @@
 {
  "keys": [
+  {"id": "k-lagarde1577", "label": "La Garde to Orange 1577: numbers counted from DOMINUS", "kind": "rebuilt here", "by": "Jakub Frąckiewicz (with Gemini)", "year": 1577, "note": "Period 7; numbers 1 to 24 count forward from the key letter, barred numbers backward. targets/lagarde1577/key.tsv."},
+  {"id": "k-kassel1625", "label": "Struck-out experiment, Kassel 4° Ms. chem. 60[1,2 f. 86v: 17 signs for 18 letters", "kind": "rebuilt here", "by": "Tarruck Wheeler (with Claude)", "year": 1625, "note": "Letters turned round, mirrored or drawn with corners; one sign for p and q. The same alphabet is written out in 4° Ms. chem. 72, f. 4v. Year approximate. targets/kassel1625/key.tsv."},
+  {"id": "k-kassel1604", "label": "Kassel recipes, 4° Ms. chem. 60[9,2 f. 46r: 23 planet and zodiac signs", "kind": "contemporary key", "by": "The unknown writer of the recipes; matched by Tarruck Wheeler (with Claude)", "year": 1604, "note": "A row of 23 signs under \"A b c\", in the order of the alphabet, without letters beside them. targets/kassel1604/key.tsv."},
+  {"id": "k-kassel1583", "label": "Lunaria, Kassel 4° Ms. chem. 84: a = 1 to z = 23", "kind": "rebuilt here", "by": "Jacob Houtrouw (with Claude)", "year": 1583, "note": "The Latin alphabet of 23 letters numbered in its order. targets/kassel1583/key.tsv."},
   {"id": "k-kassel1637", "label": "Kassel list of alchemical signs, 2° Ms. chem. 15: twelve pairs of letters", "kind": "rebuilt here", "by": "Jacob Houtrouw (with Claude Opus 5.6)", "year": 1637, "note": "Substitution that works both ways. The year is the latest date of the volume. targets/kassel1637/key.tsv."},
   {"id": "k-kassel1610", "label": "Kassel recipes, 4° Ms. chem. 31 and the cover of 4° Ms. chem. 52: 25 signs", "kind": "rebuilt here", "by": "Jacob Houtrouw (with Claude Opus 5.6)", "year": 1610, "note": "Simple substitution in figures and signs; one sign is g on f. 45v and m on the later leaves. targets/kassel1610/key.tsv."},
   {"id": "k-kassel1586", "label": "Kassel alchemist’s notes, 4° Ms. chem. 60[3,3: 19 signs for 19 letters", "kind": "rebuilt here", "by": "Jacob Houtrouw (with Claude Opus 5.6)", "year": 1586, "note": "Simple substitution, 14 of the signs Greek letters. A separate second reading by Jakub Frąckiewicz has nearly the same key. targets/kassel1586/key.tsv."},
@@ -10069,6 +10073,10 @@
   }
  ],
  "links": [
+  {"key": "k-lagarde1577", "target": "lagarde1577", "how": "rebuilt from", "note": "Key recovered from the ciphertext alone; 35 of 37 cipher words."},
+  {"key": "k-kassel1625", "target": "kassel1625", "how": "rebuilt from", "note": "Key recovered from the ciphertext alone and confirmed by the alphabet in 4° Ms. chem. 72; 27 of 29 cipher words."},
+  {"key": "k-kassel1604", "target": "kassel1604", "how": "read unchanged", "note": "The writer's own row of signs on f. 46r; 130 of 134 words (f. 52v is mostly in Hebrew letters, not in this key)."},
+  {"key": "k-kassel1583", "target": "kassel1583", "how": "rebuilt from", "note": "Key recovered from the ciphertext alone; 31 of 31 cipher words."},
   {"key": "k-kassel1637", "target": "kassel1637", "how": "rebuilt from", "note": "Key recovered from the ciphertext alone; 153 of 154 cipher words."},
   {"key": "k-kassel1610", "target": "kassel1610", "how": "rebuilt from", "note": "Key from the clear words of f. 45v; it also gives the cover of 4° Ms. chem. 52."},
   {"key": "k-kassel1586", "target": "kassel1586", "how": "rebuilt from", "note": "Key recovered from the ciphertext alone; 30 of 31 cipher words."},
@@ -16966,6 +16974,9 @@
   }
  ],
  "source_links": [
+  {"source": "s-cyphersolver", "key": "k-lagarde1577"},
+  {"source": "s-cyphersolver", "key": "k-kassel1625"},
+  {"source": "s-cyphersolver", "key": "k-kassel1583"},
   {"source": "s-cyphersolver", "key": "k-kassel1637"},
   {"source": "s-cyphersolver", "key": "k-kassel1610"},
   {"source": "s-cyphersolver", "key": "k-kassel1586"},

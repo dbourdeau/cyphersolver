@@ -25,15 +25,15 @@ Every passage integrates grammatically and semantically with the surrounding cle
 
 ## How the cipher works
 
-This is a **period-7 bidirectional polyalphabetic substitution** using the Latin keyword **`DOMINUS`** on the standard 24-letter 16th-century French/Latin alphabet (`i/j` and `u/v` merged, `w` omitted):
+This is a **period-7 bidirectional polyalphabetic substitution** using the Latin keyword **`DOMINUS`** on the standard 24-letter 16th-century French/Latin alphabet (`i/j` merged, `w` omitted; `u` and `v` have separate places, but the letter never uses `v`):
 
 ```
-Alphabet (0..23):  a b c d e f g h i k l m n o p q r s t u x y z
+Alphabet (0..23):  a b c d e f g h i k l m n o p q r s t u v x y z
 1-based value:     1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24
 Keyword DOMINUS:   D(3) O(13) M(11) I(8) N(12) U(19) S(17)
 ```
 
-*Note: the letter `v` in `lever` (P4) is enciphered as `u` (confirming `u/v` merged).*
+*Note: the letter `v` in `lever` (P4) is enciphered as `u`; the place of `v` is never used.*
 
 The keyword cycle **resets at the beginning of each cipher passage** (`pos = 0, 1, 2, ...` from the first number after the preceding clear French). Each plaintext letter is represented by a number `n` in `1..24`, optionally topped by a horizontal bar (**macron**, transcribed `n_`):
 
@@ -67,14 +67,17 @@ Tall vertical marks sit between complete 7-letter `DOMINUS` cycles (`|` in `tran
 
 ## Transcription doubts
 
-1. **P1, token 10 (cycle 2, `M`):** transcribed `18` (`e` in *et*). The `8` is partially intersected by the descending loop of `q` in *harquebusiers* on the line above, making it resemble `10` at lower zoom. At 1200 DPI a dark curved loop rises right from the oval (matching `18` elsewhere), and `18` yields *et*, whereas bare `10` yields `v` (*vt chefz*).
-2. **P2, token 21 (cycle 3, `S`):** transcribed `1` (`s`), giving raw `doccsion` (*d'occ[a]sion*). The `1` is unambiguously clear on the scan; the writer omitted the vowel `a` before enciphering (or skipped its number when copying).
-3. **P3, token 7 (cycle 1, `S`):** transcribed bare `3` (`u` in *continue*). At lower zoom the dark stroke near the right margin looked like a macron, but at 1200 DPI `3` is bare and gives `u` cleanly (`3_` would give `q`).
-4. **P3, token 22 (cycle 4, `D`):** transcribed `12_` (`r` in *entretenir*). At 1200 DPI the horizontal crossbar of the preceding cycle-boundary mark runs directly above `12`, either doubling as or merging with the macron; `12_` decodes to `r` (identical to P3 token 43, `12_` → `r` in *lettres*), whereas bare `12` would decode to `p`.
-5. **P3, token 45 (cycle 7, `M`):** transcribed `10_` (`c`), giving raw `lettrec` (*lettre[s]*). At 1200 DPI `10_` is unambiguously a closed oval `0` under a macron — not `19_` (`s`). Genuine encipherer slip (or copyist error `10_` for `19_`).
-6. **P4, token 15 (cycle 3, `D`) and P5, token 15 (cycle 3, `D`):** both initially looked like `12`, but 1200 DPI crops prove the left vertical stroke is the descending stem of the preceding ornamental cycle-boundary mark sitting immediately before `2` (`e` in *defiance* and *quelque*).
-7. **P5, token 23 (cycle 4, `O`):** transcribed `20` (`i`), giving `leitre` (*lettre*), printed as it stands. At 1200 DPI `20` is unambiguous (whereas `e` would be `16` or `10_`). Either a scribal slip or a phonetic/dialectal spelling *leitre*.
-8. **Clear text crossing-out on p. 3:** after *telle vigeur*, a word/phrase is heavily crossed out before *Et je ne doubte poinct*. Groen VI omits it silently; it is clear text, not cipher.
+All image checks below are the contributor's. The project has not compared the numbers with the scan.
+
+- **P1, token 10 (cycle 2, `M`)** - read: `18` (`e` in *et*); checked: image (1200 DPI crop, by the contributor's model), decode; The `8` is partially intersected by the descending loop of `q` in *harquebusiers* on the line above, making it resemble `10` at lower zoom. At 1200 DPI a dark curved loop rises right from the oval (matching `18` elsewhere), and `18` yields *et*, whereas bare `10` yields `v` (*vt chefz*).
+- **P2, token 21 (cycle 3, `S`)** - read: `1` (`s`); checked: image (1200 DPI crop, by the contributor's model), decode; giving raw `doccsion` (*d'occ[a]sion*). The `1` is unambiguously clear on the scan; the writer omitted the vowel `a` before enciphering (or skipped its number when copying).
+- **P3, token 7 (cycle 1, `S`)** - read: bare `3` (`u` in *continue*); checked: image (1200 DPI crop, by the contributor's model), decode; At lower zoom the dark stroke near the right margin looked like a macron, but at 1200 DPI `3` is bare and gives `u` cleanly (`3_` would give `q`).
+- **P3, token 22 (cycle 4, `D`)** - read: `12_` (`r` in *entretenir*); checked: image (1200 DPI crop, by the contributor's model), decode; At 1200 DPI the horizontal crossbar of the preceding cycle-boundary mark runs directly above `12`, either doubling as or merging with the macron; `12_` decodes to `r` (identical to P3 token 43, `12_` → `r` in *lettres*), whereas bare `12` would decode to `p`.
+- **P3, token 45 (cycle 7, `M`)** - read: `10_` (`c`); checked: image (1200 DPI crop, by the contributor's model), decode; giving raw `lettrec` (*lettre[s]*). At 1200 DPI `10_` is unambiguously a closed oval `0` under a macron — not `19_` (`s`). Genuine encipherer slip (or copyist error `10_` for `19_`).
+- **P4, token 15 (cycle 3, `D`) and P5, token 15 (cycle 3, `D`)** - read: `2` (`e`); checked: image (1200 DPI crop, by the contributor's model), decode; both initially looked like `12`, but 1200 DPI crops prove the left vertical stroke is the descending stem of the preceding ornamental cycle-boundary mark sitting immediately before `2` (`e` in *defiance* and *quelque*).
+- **P5, token 23 (cycle 4, `O`)** - read: `20` (`i`); checked: image (1200 DPI crop, by the contributor's model), decode; giving `leitre` (*lettre*), printed as it stands. At 1200 DPI `20` is unambiguous (whereas `e` would be `16` or `10_`). Either a scribal slip or a phonetic/dialectal spelling *leitre*.
+
+Clear text crossing-out on p. 3: after *telle vigeur*, a word/phrase is heavily crossed out before *Et je ne doubte poinct*. Groen VI omits it silently; it is clear text, not cipher.
 
 ## Prior art and sibling keys
 

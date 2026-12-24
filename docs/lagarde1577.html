@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Garde to William of Orange in the DOMINUS cipher, 28 November 1577</title>
+<meta name="description" content="La Garde to William of Orange, Walhain, 28 November 1577 (Koninklijk Huisarchief, A 11/XIV C/G-1, WVO 6179): six passages in numbers on the army&rsquo;s commanders and the distrust of Lalaing. Key word DOMINUS recovered from the ciphertext alone; 35 of 37 cipher words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">15 16 22 23 1 10 3<br>D O M I N U S<br>s e i g n e u(rs)</div>
+  <p class="kicker">Walhain &rarr; William of Orange &middot; numbers counted from a key word &middot; 28 November 1577 &middot; key recovered from the ciphertext alone</p>
+  <h1>La Garde to William of Orange, 28 November 1577</h1>
+  <p class="sub">La Garde tells the Prince of Orange, in six passages of numbers, that the army&rsquo;s commanders seem loyal and how to win back Lalaing.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; 35 of 37 cipher words</span></p>
+<dl>
+  <dt>The letter</dt><dd>La Garde to William of Orange, from Walhain in Brabant, 28 November 1577. It is in French, with six short passages in cipher.</dd>
+  <dt>Where</dt><dd>Koninklijk Huisarchief, The Hague, A 11/XIV C/G-1; <a href="https://resources.huygens.knaw.nl/wvo/app/brief?nr=6179" rel="noopener">no. 6179</a> in the online inventory of Orange&rsquo;s letters (WVO). Catalogue 11564.</dd>
+  <dt>The cipher</dt><dd>186 numbers from 1 to 24. Each is counted from a letter of the key word <i>DOMINUS</i>, forward, or backward if it has a bar on top.</dd>
+  <dt>How the key was found</dt><dd>From the numbers alone. They repeat their pattern every seven places.</dd>
+  <dt>What it says</dt><dd>The army&rsquo;s commanders give no cause for distrust. Orange should write to Lalaing in his own hand, with something that pleases him.</dd>
+  <dt>Still open</dt><dd>Nobody on our side has checked the numbers against the scan. Two words need a supplied letter.</dd>
+  <dt>Credit</dt><dd>Jakub Fr&#261;ckiewicz: transcription, key, reading, translation and test, with Gemini (<a href="https://github.com/dbourdeau/cyphersolver/pull/3434" rel="noopener">pull request #3434</a>).</dd>
+</dl>
+</div>
+
+<h2 id="document"><span class="num">01</span> The letter</h2>
+<p>La Garde reports on the forces near Namur and Dinant, the lack of cavalry and unpaid wages. WVO calls the sender superintendent of Schoonhoven, and notes that the letter is partly in &ldquo;onopgelost cijferschrift&rdquo;, cipher without a solution.</p>
+<p>Groen van Prinsterer printed the clear text in 1839. He left the six passages blank, with a note that the gaps are in cipher.</p>
+
+<h2 id="reading"><span class="num">02</span> What it says</h2>
+<p>The words from the cipher are in bold.</p>
+<blockquote lang="fr" translate="no"><p>Quant aux <b>seigneurs et chefz du camp</b>, je n&rsquo;y ay remarqu&eacute; aultre intention sinon de bien faire la guerre et <b>n&rsquo;y aperceoy poinct d&rsquo;occ[a]sion de defiance</b>. [&hellip;] il est necessaire qu&rsquo;elle <b>continue a les entretenir des plus honnestes lettre[s] qu&rsquo;elle pourra</b>.</p><p>Il me semble, Monseigneur, que ung bon moyen de <b>lever la defiance audict sieur de Lalaing</b> de votre Excellence, seroit bon de luy escripre <b>de sa main quelque bonne leitre</b> ou il y eust quelque chose <b>qui luy gouste</b>.</p></blockquote>
+<blockquote><p>As for the <b>lords and commanders of the camp</b>, I have observed in them no other intention than to wage the war well, and <b>I perceive therein no occasion for distrust</b>. [&hellip;] it is necessary that you <b>continue to keep them engaged with the most courteous letters that you can</b>.</p><p>It seems to me, Monseigneur, that a good means to <b>remove the distrust in the said Sieur de Lalaing</b> towards your Excellency would be to write to him <b>in your own hand some good letter</b> in which there were something <b>that appeals to him</b>.</p></blockquote>
+<p>The clear text just before the last three passages explains the advice. The Sieur de Floyon had written letters that attacked the lords, and Lalaing above all. Lalaing is Count Philippe de Lalaing.</p>
+
+<h2 id="key"><span class="num">03</span> How the cipher works</h2>
+<p>The key word <i>DOMINUS</i> (&ldquo;Lord&rdquo;) runs along the numbers again and again, and starts afresh in each passage. The alphabet has 24 places: i and j share one, and there is no w. U and v each have a place, but the writer uses only u. The number 1 is the key letter itself, 2 is the next letter, and so on.</p>
+<p>A bar over a number means: count backward. So under D both 8 and a barred 18 give the letter l. The writer could choose, which hides repeated letters. Of the 186 numbers, 43 have a bar. The numbers 1 and 13 never have one, because there both directions lead to the same letter.</p>
+<p>The solver looked for a period and found seven. Marks between the numbers pointed the same way: they stand only after multiples of seven. Letter counts at each of the seven places then gave pieces of French, and the barred numbers fell into place once they were counted backward.</p>
+
+<h2 id="check"><span class="num">04</span> How sure it is</h2>
+<ul>
+<li><b>Nobody on our side opened the scan to check this reading.</b> The WVO server did not answer on 23 December 2026, so the numbers rest on the contributor&rsquo;s transcription alone, made with an AI model. The contributor looked at some signs again after the key was known. Nobody else has compared the numbers with the letter. The scan was looked at when the letter was listed in our catalogue on 21 December, only to see that it holds numbers with bars.</li>
+<li><b>The key is short and the text is long enough.</b> Seven letters turn 186 numbers into six pieces of French that join the clear text on both sides. We compared that clear text with Groen&rsquo;s print.</li>
+<li><b>A search without known words</b> finds exactly <i>dominus</i>. We ran it again with the same result. The reading scores &minus;1.79 a letter. Twelve shuffled texts, searched in the same way, reach &minus;3.87 at best, and no other period from 1 to 10 does better than &minus;3.89.</li>
+<li><b>One test is weak.</b> Our standard test treats the cipher as 117 separate signs. That is the wrong model for a key of seven letters, and the result (2.9) falls just short of its limit of 3.0. The search above is the fitting test.</li>
+</ul>
+
+<h2 id="open"><span class="num">05</span> What is open</h2>
+<ul>
+<li><i>d&rsquo;occ[a]sion</i>: the number for a is missing. <i>lettre[s]</i>: the key gives c, not s. With these two not counted, 35 of 37 words remain (94.6%). For a text this short, our rules still call that complete.</li>
+<li><i>leitre</i>, for <i>lettre</i>, is printed as the key gives it.</li>
+<li>A second transcription from the scan, by someone who does not use the key, would make the result stronger.</li>
+</ul>
+<p>No earlier solution was found in WVO, Groen, Cryptiana or a web search. For DECODE only a stored copy of its list was searched, which has no record of this letter; the live site was not queried. The numbered cipher of <a href="nassau1574.html">Louis of Nassau&rsquo;s letters to Orange</a> is a different one, with its own page.</p>
+<p>No picture is shown, because the terms of reuse of the scan were not confirmed.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li>Koninklijk Huisarchief, The Hague, A 11/XIV C/G-1: <a href="https://resources.huygens.knaw.nl/wvo/app/brief?nr=6179" rel="noopener">WVO, letter 6179</a>.</li>
+<li>G. Groen van Prinsterer, <i>Archives ou correspondance in&eacute;dite de la maison d&rsquo;Orange-Nassau</i>, first series, VI (1839), pp. 249&ndash;251, no. DCCLXXXIX: <a href="https://www.dbnl.org/tekst/groe009arch06_01/groe009arch06_01_0095.php" rel="noopener">DBNL</a>.</li>
+</ul>
+<p class="muted">Transcription, key, decoder, tests and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/lagarde1577">targets/lagarde1577</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

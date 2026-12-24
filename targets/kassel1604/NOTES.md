@@ -51,7 +51,7 @@ Statistical test (`docs/_validate.py`, model de-1500s): pass. The key scores -2.
 
 - F. 46r, line 9, *scht* - read: s, c, h, t; checked: image, decode; a blot covers part of the c, and no vowel is written (*sch[ü]t*). Not counted as read.
 - F. 52v, heading, *pfun* - read: p, f, u, n and a stroke; checked: image, decode; shortened for *pfunt*. Not counted as read.
-- F. 52v, *flammer* and f. 54r, *vint:* - the signs are clear, the words are not explained. Not counted as read.
+- F. 52v, *flammer* and f. 54r, *vint:* - read: as the key gives them; checked: image, decode; the signs are clear, the words are not explained. Not counted as read.
 
 A note in the margin of f. 54r, level with *vint:*, seems to say "vitriol vel ✢ vini"; it may explain the word. It is hard to read and was not used.
 

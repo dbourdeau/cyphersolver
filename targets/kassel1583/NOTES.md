@@ -33,7 +33,7 @@ The maintainers' AI agent read both pages on the scan on 23 Dec 2026. The number
 
 - F. 35v, line 2, *dauf* - read: 20; checked: image, decode; the tail of a p from the line above runs into the 0, which looks like a 6. *Dauf* is short for *da auf*.
 - F. 35v, line 3, last number - read: 2; checked: image, decode; written above a blot.
-- F. 34v, *wecset* and f. 35v, *aufghet* - as written; one letter is missing in each (*wechset*, *aufgehet*).
+- F. 34v, *wecset* and f. 35v, *aufghet* - read: as written; checked: image, decode; one letter is missing in each (*wechset*, *aufgehet*).
 
 ## Who read it before
 
