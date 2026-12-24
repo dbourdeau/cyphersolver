@@ -47,7 +47,13 @@ Part of a letter with clear and coded words mixed. On 058 right the decipherment
 
 ## Prior art (24 Dec 2026)
 
-No key and no edition found. Searched: this repository, pull requests and issues ("Törring", "Gesandtschaft Wien 14"); one web search. **Not done:** DECODE's public search, Cryptiana, HCPortal, printed studies.
+No key and no edition found on 24 Dec 2026. Searched: this repository, pull requests and issues ("Törring", "Gesandtschaft Wien 14"); one web search. **Not done:** printed studies.
+
+Searched later the same day:
+
+- DECODE, public search without an account: no record for "Törring", "Max Emanuel", "Bayerisches Hauptstaatsarchiv" or "Gesandtschaft Wien". "Bavaria" gives 154 records. The archive stands there as "Bavaria Main State Archive"; sorted by place, its records are all from one volume, Kurbayern Äußeres Archiv 4591 (1475-1625). Others that are Bavarian: a key in Brussels (R940, 1553-1729) and keys in British Library Add MS 32270, the earliest dated 1741 (R7998); R8003 carries only the dates of the whole volume, 1719-1839. Judged by their dates and titles: **not compared with this key**.
+- Cryptiana (its index, read in a saved copy, and the pages "Some German Ciphers: 1540-1815" and "Habsburg Codes and Ciphers", read online; the other pages not one by one): nothing on Törring or on 1721.
+- HCPortal (our copy of 23 Sept 2026: metadata of 1,493 cryptograms and an index of keys, not the live site): nothing on Törring, Max Emanuel or this archive.
 
 ## Remaining gaps
 
