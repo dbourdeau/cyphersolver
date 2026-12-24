@@ -1,10 +1,37 @@
 # Lane us_papers2: ciphers in American newspapers, loc.gov JSON service
 
-**Result: 0 ready, 0 held, 0 attached. 124 newspaper pages were read by script before the Library's search service failed with 503 and the lane
-stopped. This is a small trial of query shapes, not a sweep: it says nothing about whether these papers hold unsolved ciphers.**
-No page image was opened, because no suspect came up in the text.
+**Result: 0 ready, 0 held, 0 attached. Lane closed. 124 newspaper pages were read by script on 23 Dec before the Library's search service failed with 503;
+the one agreed retry on 24 Dec brought 5 New York Herald front pages and ended at a broken connection. This is a small trial, not a sweep: it says nothing
+about whether these papers hold unsolved ciphers.**
 
-## Requests (23 Dec 2026, 07:55 to 08:33 CST, User-Agent `newspaper-research/1.0`, one at a time)
+## Retry of 24 Dec 2026 (the only one allowed; it is used up)
+`retry_run.py` was started once, by the command in `RETRY_PLAN.md`, and ran from 05:17:33 to 05:20:14 CST. 11 requests, one at a time: 6 for issue JSON on www.loc.gov,
+5 for page texts on tile.loc.gov. The first ten answered 200. The eleventh took 52.5 s and broke off:
+
+`IncompleteRead(7608 bytes read, 73736 more expected) https://www.loc.gov/resource/sn83030313/1874-04-20/ed-1/?fo=json&sp=1`
+
+By the stop rules that ended the run. Nothing was sent afterwards, no image was asked for, and STOP files stand here, in the scratch folder and in its `retry_24dec/`.
+
+| New York Herald, page 1 | Read by eye (OCR text) | Personal notices |
+|---|---|---|
+| 1866-02-04 | first 1,500 characters | none there; the page opens with news |
+| 1866-04-02 | first 1,500 characters | none there; the page opens with news |
+| 1866-04-18 | first 9,000 characters | none there; the page opens with news |
+| 1866-10-05 | first 9,500 characters | whole column, at the head of the page: all in plain English |
+| 1874-03-22 | from the heading "PERSONAL" to the end of the column | whole column: all in plain English, some under assumed names (Napoleon and Josephine, Magenta and Solferino) |
+
+`detect.py` gave 13 hits on the five pages. All were looked at: prices, display lettering and OCR noise. The words cipher and cryptogram do not occur. No suspect.
+
+What it settled:
+- **The Herald's personal advertisements do stand on the front page**, in 1874 under the heading "PERSONAL" (columns 1 and 2, by the paper's own index), and on 5 Oct 1866 at the top of the page.
+- The heading finder missed the 1866 column, because the OCR has no legible heading there. Reading the head of each front page is the safer way.
+- `columns.txt` keeps 3,500 characters, less than the whole 1874 column; the cached page text has the rest.
+- The issue JSON for sn83030313 has the expected shape, and its text link works.
+
+Not covered: 7 of the 12 sample issues (1874-04-20, 08-12, 11-13 and all four of 1878) and all of steps B to G, so practically the whole plan.
+No page image was opened on either day, because no suspect came up in the text.
+
+## First trial: requests (23 Dec 2026, 07:55 to 08:33 CST, User-Agent `newspaper-research/1.0`, one at a time)
 `requests.log` lists every one: 151 answered 200 (12 on www.loc.gov, 139 page texts on tile.loc.gov), 3 answered 503, 1 abandoned.
 Pause from the end of one request to the start of the next: 6.5 s up to 08:19, then 9 s.
 
@@ -17,7 +44,7 @@ Pause from the end of one request to the start of the next: 6.5 s up to 08:19, t
 
 The saved error page is the Library's own notice: "We're swamped and our servers are down ... Please try again in a few minutes". No 403, 429, CAPTCHA
 or challenge page was met in this lane. Daniel has since allowed one
-more try on 24 Dec 2026: see `RETRY_PLAN.md`. Until then both STOP files (here and in the scratch folder) stay in place.
+more try on 24 Dec 2026: see the section above. The two STOP files of 23 Dec were renamed `STOP.23dec` for it.
 
 The page texts came from the word-coordinates URL that each search result gives, with `&full_text=1` added. That form is what the resource JSON lists as
 `fulltext_service`; it was read there for one page and applied to the others. Without it the service drops one- and two-letter words.
@@ -61,4 +88,5 @@ Two general web searches (Herald cipher personals; cryptograms in American murde
 looked for on loc.gov or vetted here.
 
 ## Left: nearly everything
-All personal columns; spy, prisoner, murder and robbery cryptograms; unread cipher telegrams. The next step is `RETRY_PLAN.md`: Herald issues by date, with no searches. `jobs3.json` is superseded.
+All personal columns; spy, prisoner, murder and robbery cryptograms; unread cipher telegrams. `RETRY_PLAN.md` was tried and is closed; no further request is to be made for this lane without
+a new decision by Daniel. `jobs3.json` is superseded.

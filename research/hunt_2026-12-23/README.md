@@ -69,7 +69,7 @@ All first readings by one reader unless the lane says otherwise; none has been c
 
 - Sources were read by script although some robots.txt files disallow it (Daniel Bourdeau's decision, 21 Dec 2026). El Colegio de México is closed unless it gives permission:
   its terms bar AI use, and some pages had been read before that was seen.
-- The Library of Congress refused the first pass; its data service was then used and gave 503 errors. One later retry was allowed, and had not run when this was written (`us_papers2/RETRY_PLAN.md`).
+- The Library of Congress refused the first pass; its data service was then used and gave 503 errors. The one later retry (24 Dec, 05:17) ended at its first error, a broken connection, after 11 requests and five New York Herald front pages; no cipher seen (`us_papers2/README.md`).
 - Small breaches of the brief (overlapping requests, a request after a refusal) are listed in the lane READMEs.
 
 Not entered: 475 newspaper cryptograms (458 L'Echo de Paris, 17 The Times), parked for a decision.
