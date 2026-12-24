@@ -126,6 +126,8 @@ No 6 (4 Nov, views 18 right to 23, about 5600 groups) reports, mostly in French,
 
 The script and its thresholds were fixed before (`PROTOCOL3.md`); this use of it was not announced. The ciphers were cut by eye where the clears start and stop, after the decoded text had been seen.
 
+**Second copy of the clears** (`no6_no7/second_copy`). A new agent, without access to the first copy, the ciphers or the key, copied again the clears that the new key values lean on: all of No 3, the ends of Nos 4 and 5, and the parts at hand of Nos 6 and 7. At most 42 of 1364 words differ (`differences.txt`), nearly all in spelling or endings; the ends of No 4 and No 6 agree word for word. Where the sense was at stake the image was looked at: *besten Satz* (No 3), *da Herzog* and *erkennet man des* (No 7) follow the second copy, *Louis Cobenzl* (No 5) the first. No key value changes. With the second copy the same measure gives 304 of 315 for No 3, 380 of 410 and 113 of 122 for No 6 and 108 of 113 for No 7 (`replay.txt`); this is a replay, and the figures above stand.
+
 **The text.** `reading_nr6.md` gives the whole of No 6 and `translation_nr6.md` an English translation; the unedited decryption is `decryption_nr6.txt`. No 7 is filed as decoded, not read: most of its German in clear was not copied.
 
 **The key now** (`key.tsv`, 517 entries): 204 of the 207 numbers (131 letters, 73 nulls; 115, 183 and 196 are missing), 266 code words, 47 other nulls. `align4.py` lists the clear text left beside each group without a value; the words were then chosen by hand. This is a fit on Nos 3 to 7 and 11, not a test.
@@ -138,7 +140,7 @@ The script and its thresholds were fixed before (`PROTOCOL3.md`); this use of it
 - Three-letter codes in rs. and bb. are taken as nulls in No 6, where the French is complete without them.
 - Groups with a value now: No 3 459 of 492, No 4 652 of 701, No 5 1303 of 1401, No 6 5469 of 5642, No 7 899 of 992, No 11 909 of 1009. The five lines of No 3 on view 9 are not in this count. `decryption_nr3.txt` to `decryption_nr11.txt` were made again with this key.
 
-**Bü 707, April and May 1801: the other table.** Three ciphered pieces of Normann in Bü 707 (22 April, 28 April, 16 May; 328 groups), each followed by a clear of the time, were tried with both tables, the rule being written first (`ADDENDUM3.md`, `measure707.txt`). The table of `normann1801` (Bü 402) reads them: 141 of 144 letters from numbers (97.9 %, best control 61.8 %) and 826 of 882 letters of code words (93.7 %, best control 57.8 %); every group has a value in it. The present table does not: 57 of 79, below the best control. So the change of table falls between 16 May and 28 October 1801. The copies of these pieces are not published here.
+**Bü 707, April and May 1801: the other table.** Three ciphered pieces of Normann in Bü 707 (22 April, 28 April, 16 May; 328 groups), each followed by a clear of the time, were tried with both tables, the rule being written first (`ADDENDUM3.md`, `measure707.txt`). The table of `normann1801` (Bü 402) reads them: 141 of 144 letters from numbers (97.9 %, best control 61.8 %) and 826 of 882 letters of code words (93.7 %, best control 57.8 %); every group has a value in it. The present table does not: 57 of 79, below the best control. So Normann changed tables between 16 May and 28 October 1801. These pieces and their clears were copied once; the copies are not published here.
 
 ## Prior art
 
@@ -149,7 +151,7 @@ Checked on 24 Dec 2026: targets, catalogue and leads of this repository, open an
 - Cipher copied once, not second-read; `rd` (Marcoff or geheim), `ro`, `we`, `vd`/`vf`, `vw`/`rw`, `wf`/`wh`/`wk` may be copying slips - blocker: not-attempted
 - 3 numbers between 1 and 207 have no value (115, 183, 196) - blocker: no-key-material
 - 9, 24, 51, 53, 59, 78, 106, 112, 119, 147 and 200 open; about 550 groups of the November dispatches without a value, mostly code words and class nulls - blocker: open-codes
-- November dispatches: ciphers copied once, and the clears of Nos 3 to 11 copied once; German in clear not copied, so no running text except for No 6 - blocker: not-attempted
+- November dispatches: ciphers copied once; the clears of No 11 and of the first parts of Nos 4 and 5 copied once; German in clear not copied, so no running text except for No 6 - blocker: not-attempted
 - Views 25 to 29 and 33 onwards (middle of the clear of No 6, rest of that of No 7) not seen - blocker: not-attempted
 - Other ciphered dispatches of Bü 710 (views 34 to 150) not copied; some have a clear copy (ad No. 14, 15, 16, 20, 26, 29) - blocker: not-attempted
 - E 70 a Bü 469 (cipher of the Paris legation, 1801-1811, named in `abel1797`) may hold the original table - blocker: not-attempted
