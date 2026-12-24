@@ -74,7 +74,7 @@ Checked on 23 December 2026.
 - **This repository**: the CEHM sweep in `research/hunt_2026-12-21/cehm/` (Daniel Bourdeau) had seen that the key could be rebuilt from DLI.28.5406.1. It gave 16 values and the general sense of 15130 and 15131, and held 462 as without clear. Its clear is on the back of 11381. No folder has this key. DLI.28.5406.1 itself was transcribed in PR #2588 (Feng-Yi (Hamilton) Wang, 17 December 2026) and set aside as a telegram of Díaz in another system (`research/issue_leads_2026-12-17_diaz1886_altkeys/`); the clear text shows that it is from Limantour.
 - **DECODE**, public search: no record for Limantour, Reyes or CDLIV. Cryptiana, the pages on Mexico and unsolved ciphers: nothing.
 - **Web searches** on the content of 15130: inconclusive.
-- **Not checked**: the biographies of Reyes (Niemeyer) and Limantour, Narváez's work of 2019 and 2025, HCPortal, and the Reyes papers (Fondo DLI) for the form received on 14 August 1900.
+- **Not checked**: the biographies of Reyes (Niemeyer) and Limantour, Narváez's work of 2019 and 2025, and the Reyes papers (Fondo DLI) for the form received on 14 August 1900. The HCPortal AI register was searched at the review of PR #3405 (Limantour, Bernardo Reyes): nothing.
 
 No claim of priority.
 
