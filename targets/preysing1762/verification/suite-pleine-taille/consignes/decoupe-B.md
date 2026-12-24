@@ -1,0 +1,1 @@
+- cle.tsv : valeurs deja connues du meme code, tirees d'autres lettres (grade A = sure, B = vue une fois ou incertaine). Pose-les d'abord, puis donne aux nombres restants ce qui reste du texte entre deux reperes. Si le clair contredit cle.tsv a une place, ecris ce que dit le clair.

@@ -2,12 +2,19 @@
 
 47 groups with no clear text above them. The rest of the letter is in clear.
 
-Marks: plain = every group has a value in `key.tsv` and the sense follows; _word_ = the value fits only roughly; {word} = restored for a group without a value; [304] = open; / = group without letters.
+Marks: plain = every group has a grade A value in `key.tsv` and the sense follows; _word_ = probable: it rests on a grade B value, or the value fits only roughly; {word} = restored, at least in part, for a group without a value; / = group without letters.
 
-/ l'article de ce qu'il vous en _coute_ pour vous _mettre_ en {état} de nous bien {instruire} de tout ce qui se passe dans les {cabinets} de France et de [304] {relativement} à la négociation /
+/ l'_article_ de ce qu'il vous en _coute_ pour vous _mettre_ en {état} de nous bien _instruire_ de tout ce qui se passe dans les {cabinets} de France et de _Londres_ _relativement_ à la négociation /
 
-35 words: **28 sure**, 2 probable (*coute* = *cour-te*; *mettre*, a group read *mettra* in January), 4 restored, 1 open. 26 were sure in both blind readings. The other two, *vous* (249) and *qui* (321), had been restored from the context; the clear text of images 35 and 37, copied later, gives exactly these two values. Of the 28, 23 rest on grade A values only; the other five (*article, vous, qui, se, négociation*) rest on a value seen once in the glossed letters.
+35 words: **27 sure**, 6 probable, 2 restored. Two blind readers gave the same words and the same marks.
 
-*{instruire}*: one reader restored it, the other left 252 and 835 open; *informer* fitted as well, but the later pages give 835 *re*, which speaks for *instrui-re*; 252 still has no value. [304] is a court or a country; the passage does not say which. *Cabinets* and *relativement* are part key (*ca-bi-ne-*, *re-la-..-..-ment*), part context.
+- _article_: 407, seen once.
+- _coute_: 730 558, *cour-te* by the usual values; 730 is *cou* once.
+- _mettre_: 578, *mettra* twice and *mettre* once.
+- _instruire_: 252 835, *instru* and *ire*, both grade B.
+- _Londres_: 304, seen once, in a letter of 1761 (*la Cour de Londres*).
+- _relativement_: 507 498 1034 563 298, only the last, *ment*, is grade B.
+- {état}: 134 has no value; *en mesure de* or *en situation de* would fit too.
+- {cabinets}: *ca-bi-ne-* and 889, which has no value.
 
 Struck out before the figures, in clear: "et il ne lui a pas laissé ignorer, non plus qu'à moi".
