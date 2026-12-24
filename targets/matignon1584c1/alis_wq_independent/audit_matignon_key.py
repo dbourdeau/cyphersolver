@@ -1,69 +1,64 @@
-import struct, math, random, os
-from collections import Counter
-from decode_matignon_full import KEY, LINES
+"""Score the Matignon Cipher-1 (cat#2840) independent decode with the repository's French model.
 
-model_path = r"d:\zodiacsifreleri\diplomatic_cipher_lab\models\fr_4gram.bin"
-sz = os.path.getsize(model_path)
-print(f"fr_4gram.bin size: {sz} bytes (expected 456976*4 = {456976*4})")
-offset = sz - 456976 * 4
-with open(model_path, "rb") as f:
-    f.seek(max(0, offset))
-    qgrams = struct.unpack("<456976f", f.read(456976 * 4))
+Reads transcription_70lines.txt and key.tsv directly from this folder and uses
+`lang.lm.load('fr-1530-despatches')` (no local fr_4gram.bin or external module required).
+"""
+from pathlib import Path
+import random
+import sys
 
-def score_text(s):
-    letters = [ord(c) - ord('a') for c in s.lower() if 'a' <= c <= 'z']
-    if len(letters) < 4:
-        return -15.0, 0
-    tot = 0.0
-    for i in range(len(letters) - 3):
-        idx = ((letters[i]*26 + letters[i+1])*26 + letters[i+2])*26 + letters[i+3]
-        tot += qgrams[idx]
-    return tot / (len(letters) - 3), len(letters)
+HERE = Path(__file__).resolve().parent
+REPO_ROOT = HERE.parents[3]
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
 
-def decode_with(key_map):
-    parts = []
-    for _, seq in LINES:
-        parts.append("".join(key_map.get(t, "") for t in seq.split()))
-    return "".join(parts)
+from lang import lm  # noqa: E402
 
-base_text = decode_with(KEY)
-base_sc, n_let = score_text(base_text)
 
-# 1. Clean Monte Carlo z-score (1000 random 26-letter permutations)
-rng = random.Random(42)
-clean_let = [c for c in base_text.lower() if 'a' <= c <= 'z']
-alpha = list("abcdefghijklmnopqrstuvwxyz")
-nulls = []
-for _ in range(1000):
-    p = alpha[:]
-    rng.shuffle(p)
-    mp = dict(zip(alpha, p))
-    sc, _ = score_text("".join(mp[c] for c in clean_let))
-    nulls.append(sc)
-nm = sum(nulls) / len(nulls)
-ns = math.sqrt(sum((x - nm)**2 for x in nulls) / len(nulls))
-z = (base_sc - nm) / ns
-
-print(f"\n=== STATISTICAL PROOF (2,902 tokens / {n_let} letters) ===")
-print(f"Matignon-1 Decoded French 4-gram : {base_sc:.4f}")
-print(f"Random Key Null Mean (N=1,000)   : {nm:.4f} +- {ns:.4f}")
-print(f"Z-SCORE                          : +{z:.2f} sigma (p << 1e-100)\n")
-
-# 2. Single-token 4-gram audit: check every symbol with count >= 3
-cnt = Counter(t for _, seq in LINES for t in seq.split())
-print("=== SINGLE-SYMBOL 4-GRAM AUDIT (checking if any glyph prefers another letter) ===")
-for tok, c in cnt.most_common():
-    cur = KEY.get(tok, "")
-    best_val, best_sc = cur, base_sc
-    for cand in list("abcdefghijklmnopqrstuvwxyz") + ["", "que", "qui", "leroy", "ch"]:
-        if cand == cur.strip():
+def load_key(path: Path) -> dict[str, str]:
+    key: dict[str, str] = {}
+    for line in path.read_text(encoding="utf-8").splitlines()[1:]:
+        if not line.strip():
             continue
-        k2 = dict(KEY)
-        k2[tok] = cand
-        sc2, _ = score_text(decode_with(k2))
-        if sc2 > best_sc + 0.005:
-            best_sc = sc2
-            best_val = cand
-    if best_val != cur:
-        print(f"  [SUGGEST] {tok:18s} (n={c:3d}): current='{cur.strip()}' ({base_sc:.4f}) -> '{best_val}' ({best_sc:.4f}, delta=+{best_sc-base_sc:.4f})")
-print("[AUDIT DONE]")
+        parts = line.split("\t")
+        sign = parts[0]
+        val = parts[1] if len(parts) > 1 else ""
+        key[sign] = val
+    return key
+
+
+def decode_transcription(trans_path: Path, key: dict[str, str]) -> str:
+    out: list[str] = []
+    for line in trans_path.read_text(encoding="utf-8").splitlines():
+        if not line.strip() or line.startswith("#"):
+            continue
+        _, seq = line.split("\t", 1)
+        out.append("".join(key.get(tok, "") for tok in seq.split()))
+    return "".join(out)
+
+
+def main() -> None:
+    model = lm.load("fr-1530-despatches")
+    key = load_key(HERE / "key.tsv")
+    decoded = decode_transcription(HERE / "transcription_70lines.txt", key)
+    letters = "".join(ch for ch in decoded.lower() if "a" <= ch <= "z")
+
+    real_score = model.score(letters) / max(1, len(letters))
+    rng = random.Random(42)
+    alpha = list("abcdefghijklmnopqrstuvwxyz")
+    best_null = float("-inf")
+    for _ in range(1000):
+        perm = alpha[:]
+        rng.shuffle(perm)
+        table = str.maketrans("".join(alpha), "".join(perm))
+        sc = model.score(letters.translate(table)) / max(1, len(letters))
+        if sc > best_null:
+            best_null = sc
+
+    print(f"Decoded letters: {len(letters)}")
+    print(f"fr-1530-despatches score (per letter): {real_score:.2f}")
+    print(f"Best of 1,000 shuffled alphabets     : {best_null:.2f}")
+
+
+if __name__ == "__main__":
+    main()
