@@ -295,7 +295,7 @@
       "result": "worked"
     }
   ],
-  "outcome": {
+  "outcome": {"validation": {"date": "2026-12-23", "verdict": "not applicable", "notes": "Nomenclator of letters, syllables and whole words: the group table gives a reading per word, not per group, and lang/ has no Swedish model of the period. The contributor's shuffled-key test (verify_replay.py, replayed on review: similarity 0.8049 against at most 0.1972 for 200 shuffled keys) stands in its place."}, 
     "method": "key recovered based on adjacent plaintext",
     "method_basis": "Petition ([1 May] 1714): Most sure groups rest on C. C. Erlund's 1732 interlinear partial glosses (Brice Dudout's PR #645 v2 reading: 59.7-60.4% sure), extended to 88.5% sure cipher words (417/471 excluding clear words; 1,118/1,190 = 93.9% sure groups, 98.2% sure+probable; 91.0% sure groups on held-out p. 705) via the independently recovered K 255 key (key_k255_v4.tsv, trained blind on 11,922 Swedish tokens of Riksarkivet A0073659 via Tydwerk v4 banded Semi-Markov EM; the external training script is not in this folder, while the blind cross-volume test z = +24.76 overall / z = +15.17 on p. 705 replays via verify_replay.py), sibling keys K1710 (stade1710) and bender1712, and a visual digit audit of R0000422 IIIF images 305-309 (petition_transcription_v3.txt). Lit. L: Erlund's period decipherment checked with Lit. F. E 4698 and Ericsberg 005/52 remain undigitised.",
     "contribution": [
@@ -305,6 +305,7 @@
     "class": "read in part",
     "first_break": false,
     "fraction_read": 0.885,
+    "key": "partial",
     "key_file": "key_k255_v4.tsv",
     "verification": [
       "contemporary decipherment",

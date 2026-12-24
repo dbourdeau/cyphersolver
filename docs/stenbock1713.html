@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Magnus Stenbock to Charles XII, a petition from captivity, 1714</title>
+<meta name="description" content="The Swedish field marshal Magnus Stenbock, a prisoner in Copenhagen, asks Charles XII for mercy in a long petition in number cipher. A Danish postal official copied it and deciphered part of it. With a key rebuilt from other letters by Stenbock, 417 of 471 cipher words now have a sure value.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">717 &middot; 911-65 &middot; 397-64 &middot; 38-166-49-153<br>min &middot; sista &middot; blods &middot; droppa<br>38 = d &middot; 166 = ro &middot; 717 = min</div>
+  <p class="kicker">Copenhagen &rarr; Charles XII &middot; Swedish chancery number cipher &middot; 1 May 1714 &middot; deciphered in part</p>
+  <h1>Magnus Stenbock to Charles XII, from captivity, 1714</h1>
+  <p class="sub">A captured field marshal defends himself to his king, blames Baron G&ouml;rtz, and explains why he does not try to escape.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from adjacent plaintext &middot; partial, 417 of 471 cipher words</span></p>
+<dl>
+  <dt>The letter</dt><dd>A petition in Swedish from Field Marshal Magnus Stenbock, prisoner of the Danes in Copenhagen, to King Charles XII. The copy has no date; quotations printed in 1901 give 1 May 1714.</dd>
+  <dt>Where</dt><dd>Riksarkivet, Stockholm, Manuskriptsamlingen, SE/RA/760004/42, pp. 697&ndash;707: a copy made by the Danish postal controller C. C. Erlund, bound in 1732.</dd>
+  <dt>The cipher</dt><dd>Numbers for letters, syllables, words and names, mixed with clear words. Doubled or tripled letters stand for places, such as <i>dd</i> for Denmark.</dd>
+  <dt>How it was deciphered</dt><dd>From the words Erlund wrote under the numbers, then with a key rebuilt from other letters by Stenbock in the same cipher.</dd>
+  <dt>Still open</dt><dd>21 number groups without a value and 51 with a probable one, many of them copying slips.</dd>
+  <dt>Credit</dt><dd>Brice Dudout found the manuscript, transcribed the petition and made the first partial reading (<a href="https://github.com/dbourdeau/cyphersolver/pull/645" rel="noopener">PR #645</a>). Viktor Kvant rebuilt the key from the other letters and made the present reading and translation (<a href="https://github.com/dbourdeau/cyphersolver/pull/3348" rel="noopener">PR #3348</a>). Both worked with AI.</dd>
+</dl>
+</div>
+
+<h2 id="background"><span class="num">01</span> The prisoner and the postal spy</h2>
+<p>Stenbock surrendered to the Danes at T&ouml;nning in May 1713 and was taken to Copenhagen. He kept writing in secret, and planned an escape by ship. The postal controller Christian Erlund opened his letters, broke their cipher and told the King of Denmark. In November 1714 Stenbock was locked up in the citadel, where he died in 1717.</p>
+<p>Those letters, to Peter Malmberg, use a simple alphabet of signs. Erlund&rsquo;s key and his decipherment survive in his book. Brice Dudout checked them on two lines: 62 of 63 clear signs agree.</p>
+<p>The petition to the King is in a different and much larger cipher. Erlund took it from Stenbock&rsquo;s drafts and says at the end that he had deciphered it. In fact his copy has whole lines of dots where he had no answer.</p>
+
+<h2 id="petition"><span class="num">02</span> What the petition says</h2>
+<p>Stenbock complains that the Danes break their word, and that captured Swedes are starved and flogged until they enter Danish service. He himself is &ldquo;guarded like the worst spy&rdquo;. Then he turns to the man he blames:</p>
+<ul>
+<li>Baron G&ouml;rtz, minister of Holstein, has blackened him before the King. G&ouml;rtz did not keep his promises when the army surrendered, and T&ouml;nning is now razed.</li>
+<li>The Senate had told him to sound out Denmark about peace. He did not, because &ldquo;to beg for peace is shameful&rdquo;.</li>
+<li>The French minister in Copenhagen has shown him a letter from Torcy: France does not want to see Sweden crushed.</li>
+<li>The Danes mean to move against Wismar and Stettin.</li>
+</ul>
+<p>He could perhaps get away, he writes, but fears that this would harm the King&rsquo;s rights. So he will stay, although captivity may be his coffin. We know from Erlund&rsquo;s other papers that a contract for his escape was drawn up two months later.</p>
+<figure data-credit="Riksarkivet, Stockholm, Manuskriptsamlingen, SE/RA/760004/42, image R0000422_00309, public domain"><img src="stenbock1713_p706.jpg" alt="Two rows of numbers in brown ink, each with a few Swedish words and dots written below it" loading="lazy"><figcaption>Page 706. Erlund&rsquo;s words stand under the numbers: <i>upsath</i>, <i>lata runna</i>, <i>blods droppa</i>. The dots stand for what he left out.</figcaption></figure>
+<blockquote lang="sv" translate="no"><p>i det fasta ups&aring;th at willia l&aring;ta rinna min sista blods droppa f&ouml;r Eders Kongl. Maj:tts tienst</p></blockquote>
+<blockquote><p>in the firm purpose of wishing to shed my last drop of blood in Your Royal Majesty&rsquo;s service</p></blockquote>
+<p>He ends by asking the King not to let his enemies take their delight over him, his poor wife and his children.</p>
+<figure data-credit="Riksarkivet, Stockholm, Manuskriptsamlingen, SE/RA/760004/42, image R0000422_00309, public domain"><img src="stenbock1713_p707.jpg" alt="Three rows of numbers with Swedish words between them" loading="lazy"><figcaption>Page 707: &ldquo;my poor wife and children&rdquo;. The group 128-87-59-167 is <i>hustru</i>, wife, and 384 is <i>barn</i>, children.</figcaption></figure>
+
+<h2 id="key"><span class="num">03</span> Rebuilding the key</h2>
+<p>Brice Dudout started from Erlund&rsquo;s words. They showed that the word numbers run in alphabetical order, as in <i>danske</i> 473, <i>Konung</i> 653, <i>Wismar</i> 1064. This gave sure values for about 60% of the groups.</p>
+<p>In the same year Stenbock wrote to Princess Ulrika Eleonora, the King&rsquo;s sister. Those letters, also in the Riksarkivet, use the same cipher, and someone at the time wrote the decipherment between the lines. Viktor Kvant built a key from them alone, without looking at the petition. Set against the values Dudout already held as sure, it scored 0.80 for likeness; 200 shuffled keys never passed 0.20.</p>
+<p>With that key, two related Swedish keys and a new look at the images, sure groups rose to 1,118 of 1,190. The new look also corrected about twenty numbers.</p>
+
+<h2 id="check"><span class="num">04</span> How sure it is</h2>
+<div class="tw"><table>
+<thead><tr><th>Counted</th><th>Sure</th><th>Sure or probable</th></tr></thead>
+<tbody>
+<tr><td>Words in cipher</td><td>417 of 471 (88.5%)</td><td>461 of 471 (97.9%)</td></tr>
+<tr><td>Number groups</td><td>1,118 of 1,190 (93.9%)</td><td>1,169 of 1,190 (98.2%)</td></tr>
+<tr><td>Groups on p. 705, held back as a test by Brice Dudout</td><td>162 of 178 (91.0%)</td><td>168 of 178 (94.4%)</td></tr>
+</tbody>
+</table></div>
+<p>We count only sure words, so the petition is deciphered in part. Most pages give connected Swedish. On pages 703 to 705 several sentences do not close. The later corrections to the numbers were made by AI on enlarged images; an AI reviewer for this project compared some of them, on images 308 and 309.</p>
+<p>This is not the first sight of the text. Oscar Malmstr&ouml;m quoted about 12% of it in 1901 from a Danish copy.</p>
+
+<h2 id="open"><span class="num">05</span> What is still open</h2>
+<ul>
+<li>The unread groups are mostly slips in Erlund&rsquo;s copy. Stenbock&rsquo;s own draft, or the Danish copy that Malmstr&ouml;m used in Copenhagen, would settle them. We have seen neither.</li>
+<li>The original letters between Stenbock and Malmberg, and Malmberg&rsquo;s key, are in the Riksarkivet but not online.</li>
+</ul>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li>Riksarkivet, Stockholm, Manuskriptsamlingen, SE/RA/760004/42: C. C. Erlund, <i>Geheime Nachrichten von dem Schwedischen Grafen M. Stenbock</i>, 1732 (<a href="https://lbiiif.riksarkivet.se/arkis!R0000422/manifest" rel="noopener">images R0000422</a>, 305&ndash;309, public domain).</li>
+<li>Riksarkivet, Kungliga arkiv, Skrivelser till Ulrika Eleonora d.y., K 255 (<a href="https://lbiiif.riksarkivet.se/arkis!A0073659/manifest" rel="noopener">images A0073659</a>): Stenbock&rsquo;s letters to the Princess, 1714.</li>
+<li>Oscar Malmstr&ouml;m, <i>Magnus Stenbock i f&aring;ngenskapen</i>, 1901, as quoted in Brice Dudout&rsquo;s files.</li>
+<li>Brice Dudout, <a href="https://bdudout.github.io/europe-chiffree/en/copenhague-1714.html" rel="noopener">Copenhagen, 1714: Stenbock&rsquo;s failed escape</a>, 2026, for the captivity, the escape contract and Erlund.</li>
+<li>A related key: <a href="stade1710.html">Charles XII to the Council of the Realm, 1710</a>.</li>
+</ul>
+<p class="muted">Transcription, key, group table, reading, full translation and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/stenbock1713">targets/stenbock1713</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

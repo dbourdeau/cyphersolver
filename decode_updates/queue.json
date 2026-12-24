@@ -1,6 +1,32 @@
 {
  "_about": "Queue of pending DECODE edits. Add entries via the /writeup skill; build with decode_updates/build.py; set sent:true once edited on DECODE. Brice Dudout agreed on 23 Dec 2026 (issue #3450) that his own transcriptions, keys and readings may go (no images; not geheimschrift1932; breves1610 waits for George Lasry). In shared folders a HOLD that names other people stays until they agree too.",
  "targets": {
+  "starhemberg1758": {
+   "writeup": "https://cyphersolver.com/starhemberg1758.html",
+   "skip": "The letter has no DECODE record named in the target files. Possible note for the key records R1695 and R1698: the key was used in Starhemberg’s letter from Paris of 23 May 1758. A person with a login should first open R1698 pages 2 and 4 and check es 31211, s 31168, sich 30073 and en 55.",
+   "hold": "HOLD: contributed reading and key table (Andrew Aymeloglu, issue #555, PR #3444) and Satoshi Tomokiyo’s transcription. Do not send them until they agree. The photographs are private and never go."
+  },
+  "stenbock1713": {
+   "writeup": "https://cyphersolver.com/stenbock1713.html",
+   "skip": "No DECODE record is named in the target files (Riksarkivet SE/RA/760004/42); DECODE was not searched again for this write-up, so there is nothing to correct yet.",
+   "hold": "HOLD: contributed key and reading (Viktor Kvant, PR #3348). Do not send them until the contributor agrees. Brice Dudout agreed on 23 Dec 2026 (issue #3450) for his own transcription and reading (PR #645)."
+  },
+  "kassel1719": {
+   "writeup": "https://cyphersolver.com/kassel1719.html",
+   "skip": "No DECODE record of Riksarkivet K 238 was found in public listings (NOTES, 23 Dec 2026); DECODE behind its login was not searched, so there is nothing to correct yet.",
+   "hold": "HOLD: contributed transcriptions, keys and readings (Viktor Kvant, PR #3139). Do not send them until the contributor agrees."
+  },
+  "dedera1916": {
+   "writeup": "https://cyphersolver.com/dedera1916.html",
+   "skip": "No DECODE record was found in the catalogue vetting of 7128 (8 Dec 2026), so there is nothing to correct.",
+   "hold": "HOLD: contributed transcription, key and reading (William L. L. Williams V, PR #2574). Do not send them until the contributor agrees."
+  },
+  "ahsedena1914": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Bernardo Montalvo, issue #3298)."
+  },
+  "diaz1911": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Bernardo Montalvo, issue #3298)."
+  },
   "r5457": {
    "writeup": "https://cyphersolver.com/r5457.html",
    "key": {

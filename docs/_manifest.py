@@ -2917,6 +2917,11 @@ PAGES = [
          blurb='Five cipher telegrams between General Jacinto B. Trevi&ntilde;o and General &Aacute;lvaro Obreg&oacute;n on moving Trevi&ntilde;o&rsquo;s troops to Chihuahua: his report that he can concentrate 10,582 men there in ten days, his question whether the enemy is Villa or the Americans, and Obreg&oacute;n&rsquo;s orders about the garrisons, the railways and the purpose of the movement. The four start letters of the digit table (RBHD) were found from the longest telegram and tested on the other four; 81 of 96 cipher words are deciphered.',
          quote='Trevi&ntilde;o: infantry will begin leaving tomorrow for Chihuahua',
          rights='Fideicomiso Archivos Plutarco El&iacute;as Calles y Fernando Torreblanca, Fondo &Aacute;lvaro Obreg&oacute;n, via the University of New Mexico (CC BY-NC-ND 4.0); transcriptions, table and readings by Craig Vander Galien with AI tools (PR #1861)'),
+    dict(slug='dedera1916', footer_date='December 2026', label='Antonie Dederov&aacute; to Anton Dedera, 1914&ndash;1918', year='1914&ndash;1918', y=1916.355, place='Po&ccaron;&aacute;tky &rarr; Brixen', st='solved', stt='key recovered from the ciphertext alone',
+         title='Antonie Dederov&aacute; to Anton Dedera, a wife&rsquo;s letter in cipher, 1914&ndash;1918',
+         blurb='A postcard and a sheet from a Bohemian woman to her husband in the mountain artillery, held by the Austro-Hungarian censors. Digits and strokes stand for some of the letters. She prays for him, asks after money and a parcel, and promises her photograph. Key recovered from the ciphertext alone, 221 of 227 words. Contributed by William L. L. Williams V.',
+         quote='&ldquo;kera na tebe vzpomina ve d ne vnoci&rdquo;',
+         rights='Text only: the images in T. Koutsk&yacute;&rsquo;s thesis (University of South Bohemia, 2016) are linked, not reproduced; transcription, key, reading and translation by William L. L. Williams V with Google Gemini and Anthropic Claude (PR #2574)'),
     dict(slug='estrada1916', label='Estrada and Obreg&oacute;n 1916', year='11 May 1916', footer_date='December 2026', y=1916.36, place='Empalme &rarr; Ciudad Ju&aacute;rez', st='partial', stt='key recovered from the ciphertext alone', title='Estrada to Obreg&oacute;n: the Yaqui columns, 11 May 1916', blurb='General Enrique Estrada reports the make-up of the Yaqui columns in figures, under what the telegram calls Clave Di&eacute;guez. A table of four alphabets starting at R, D, T and U was recovered from the ciphertext alone; a re-reading of the digits makes the message run through as a strength return. 14 of 26 cipher words are exact; the others are wrong or faint digits whose sense is clear.', quote='veinticinco [batallones] [y] [ocho] [regimientos] pasaron [revista]', rights='Fondo &Aacute;lvaro Obreg&oacute;n, Archivo Fernando Torreblanca, FAPECFT, via the University of New Mexico Digital Repository (item 508, CC BY-NC-ND 4.0); transcription, key and readings by Craig Vander Galien with OpenAI Codex and Anthropic Claude (PR #1883); digits re-read from the images in the write-up session'),
     dict(slug='obregon1916_calles', footer_date='December 2026', label='Obreg&oacute;n to Calles 1916', year='10 May 1916', y=1916.36, place='Ciudad Ju&aacute;rez &rarr; Agua Prieta', st='solved', stt='known key applied',
          title='Obreg&oacute;n to Calles, the &ldquo;falta de parque&rdquo; telegram, 10 May 1916',
@@ -3509,6 +3514,11 @@ PAGES = [
          blurb='Eleven despatches to Madrid during the 1736 rupture over Spanish recruiting in Rome. George Lasry recovered the key and deciphered them in 2020 but left all 166 four-digit code groups without a value. 46 were recovered here from context, raising the share of the text with a value from 90.6 to 95.3 per cent.',
          quote='&ldquo;N.S. &egrave; rimasto sommamente amareggiato nell&rsquo;udire che codesto [&hellip;] Molina, scordatosi degli obblighi di Vescovo&hellip;&rdquo;',
          rights='Manuscript: Archivio Apostolico Vaticano; details reproduced with credit'),
+    dict(slug='kassel1719', footer_date='December 2026', label='Hesse-Kassel to the Queen of Sweden 1719', year='June 1719', y=1719.48, place='Weissenstein &rarr; Stockholm', st='partial', stt='from the clear copies',
+         title='Landgrave Carl of Hesse-Kassel to Queen Ulrika Eleonora of Sweden, June 1719',
+         blurb='Five dispatches in number cipher (Riksarkivet, K 238). Sweden offers Verden for a British fleet against Russia, and Lord Stanhope sends the offer back. The key was built from glossed leaves and tested on clear copies in the same volume; 557 of 652 cipher words follow from it. Some words are references to a printed book, now found. Contributed by Viktor Kvant.',
+         quote='&ldquo;je n&rsquo;ay eu garde de me charger d&rsquo;en faire la communication au Roy&rdquo;',
+         rights='Images: Riksarkivet, Stockholm, SE/RA/710003/02/007/d/2/K 238, Public Domain Mark 1.0; transcription, keys, readings and translations by Viktor Kvant with AI agents (PR #3139)'),
     dict(slug='windischgraetz1720', label='Windischgr&auml;tz 1720', year='1720', y=1720.09, place='Vienna &rarr; The Hague', st='solved', stt='key from the ciphertext',
          title='Charles VI to Count Windischgr&auml;tz, 3 February 1720',
          blurb='The Emperor&rsquo;s autograph letter to his envoy at The Hague, catalogued on DECODE with no decipherment. The Court Chancellery key named on the record (R5017) was transcribed and applied, with two key slips corrected, and all 26 passages decrypt: Alberoni&rsquo;s fall, the fear of a French separate peace with Philip V, Sardinia for Lorraine. The letter announces a new private key, used for the later letters.',
@@ -3644,6 +3654,11 @@ PAGES = [
          blurb='The French Marine ministry&rsquo;s deciphering table for its 1758 code with the marquis de Montcalm, a 700-cell sheet photographed by Library and Archives Canada (e001295272) that nobody had identified. Andrew Beling, with AI agents, transcribed it in two blind passes and matched it to the four letters to Montcalm in that code (three from Massiac, one from Belle-Isle) that Casgrain printed with their clear text in 1890, which is the text here. The table alone gives 67 to 74% of their words whole; close-ups of a second copy in the L&eacute;vis papers later supported 158 of 161 missing or doubtful cells.',
          quote='&ldquo;Les nouvelles d&rsquo;Angleterre nous annoncent la prise de l&rsquo;Isle Royale&rdquo; &middot; Massiac to Montcalm, 26 August 1758',
          rights='Table: Archives nationales d&rsquo;outre-mer, COL C11E 10 f.&nbsp;288 (not reproduced); letters: Casgrain 1890'),
+    dict(slug='starhemberg1758', footer_date='December 2026', label='Starhemberg to Madrid 1758', year='1758', y=1758.39, place='Paris &rarr; Madrid', st='partial', stt='external key matched',
+         title='Starhemberg to the Austrian envoy in Madrid, 23 May 1758',
+         blurb='The Austrian ambassador in Paris hopes that Minorca will bring Spain into the war. Deciphered with the surviving Austrian key book of 1752: 176 of 190 cipher words, or 182 with six words from a part of the key book that nobody on our side could open. Contributed by Andrew Aymeloglu.',
+         quote='&ldquo;da&szlig; schon Minorca an Spanien &uuml;berla&szlig;en w&uuml;rde&rdquo;',
+         rights='No image: the photographs are private (Alexandre Pillon). Transcription by Satoshi Tomokiyo; reading and translation by Andrew Aymeloglu with AI (CC0)'),
     dict(slug='montcalm1758c', label='Montcalm to the Marine minister 1758', year='1758', y=1758.67, place='Carillon &rarr; Versailles', st='found', stt='read at the time',
          title='Montcalm to the Marine minister, Carillon, 1 September 1758: the figures and a blind test of code I',
          blurb='Montcalm&rsquo;s enciphered letter from the camp at Carillon (ANOM COL F3 15 f.&nbsp;194), with the decipherment of the time written above every line of figures: the colony most critical, peace necessary or Canada lost, the English at Frontenac. The text was already known from that decipherment and from a later transcript; what is new is the transcription of its 311 groups and a blind test of the frozen table of Montcalm&rsquo;s 1758 Marine code on them. The pre-registered test did not confirm the code: 0.8465 agreement with the decipherment, under the 0.85 fixed in advance, though far above the shuffled tables. Contributed by Brice Dudout, with AI agents.',
@@ -3664,6 +3679,11 @@ PAGES = [
          blurb='The ministerial rescript sent to Michell the same day as the King&rsquo;s own letter, intercepted and copied at The Hague (DECODE R1955), not in print. It is in the code of Michell&rsquo;s own reports, not the cabinet code. WAINUT built a table from the contemporary Dutch decipherments of two of those reports (R1050, R1051) and decoded 95 of the 360 groups (26.4%): fragments about Dutch affairs and a negotiation with Vienna.',
          quote='&ldquo;cet avis et &hellip; depuis avis est &hellip; ce projet&rdquo; &middot; fragments decoded by WAINUT',
          rights='Manuscript images: Koninklijk Huisarchief, The Hague, via DECODE'),
+    dict(slug='stenbock1713', footer_date='December 2026', label='Stenbock to Charles XII 1714', year='1714', y=1714.33, place='Copenhagen &rarr; Charles XII', st='partial', stt='key from adjacent plaintext',
+         title='Magnus Stenbock to Charles XII, a petition from captivity, 1714',
+         blurb='A captured Swedish field marshal defends himself to his king, in a copy made by the Danish official who spied on his post. The key comes from the words written under the numbers and from other letters by Stenbock in the same cipher; 417 of 471 cipher words are sure. Contributed by Brice Dudout and Viktor Kvant.',
+         quote='&ldquo;at willia l&aring;ta rinna min sista blods droppa f&ouml;r Eders Kongl. Maj:tts tienst&rdquo;',
+         rights='Images: Riksarkivet, Stockholm, SE/RA/760004/42, public domain; transcription by Brice Dudout, revised by Viktor Kvant; key, reading and translation by Viktor Kvant with AI (PRs #645 and #3348)'),
     dict(slug='mniszech1714', label='Mniszech to Dunin 1714', year='1714', y=1714.21, place='Dukla &rarr; Jakub Dunin', st='stuck', stt='not solved',
          title='J&oacute;zef Mniszech to Jakub Dunin, 18 March 1714',
          blurb='A letter of the Grand Marshal of the Crown in the Sanguszko archive, clear Polish and Latin with 232 cipher figures in 77 values, word-divided. Homophonic annealing with modern and period Polish models, cribs and a dictionary gave no stable key, and the same solver also fails a synthetic control of this size, so the result is inconclusive. Barbara Potocka&rsquo;s letters to Dunin are in a different cipher, with their own page.',
@@ -4971,6 +4991,11 @@ PAGES = [
          blurb='Three telegrams King Manuel II sent his mother from Bussaco to the Pena palace on 2 and 8 August 1910, two months before the revolution: clear greetings (&ldquo;Querida m&atilde;e &hellip; Tudo bem tempo lindo&rdquo;) around 93 code items, 83 of them five-figure groups. The telegrams share four groups and an opening run after the same clear words, so they are one code with a stock phrase. Count Sabugosa&rsquo;s code does not fit, and no codebook has been found. Other telegrams of 1910 in the same code give a value for 29 of 83 five-figure groups, too few for a reading.',
          quote='&ldquo;Querida m&atilde;e Tudo bem Tempo lindo veio Sabugosa hoje&rdquo; &middot; 49105 37708 89864 97183 39644 06 93608',
          rights='Arquivo Nacional Torre do Tombo, PT/TT/CAM/M13, via DigitArq'),
+    dict(slug='diaz1911', footer_date='December 2026', label='D&iacute;az to Hern&aacute;ndez 1911', year='3 January 1911', y=1911.01, place='Mexico City &rarr; Chihuahua', st='solved', stt='key recovered from the ciphertext alone',
+         title='President Porfirio D&iacute;az to General Juan A. Hern&aacute;ndez, 3 January 1911',
+         blurb='A handwritten telegram (SEDENA XI/481.5/59, p. 2): press correspondents are reporting troop movements and must not go with the columns. Two figures for one letter, three rows of the alphabet; key recovered from the ciphertext alone, 34 of 35 cipher words sure. Found and contributed by Bernardo Montalvo.',
+         quote='&ldquo;Vigile que no se permitan corresponsales acompa&ntilde;ando dichas columnas.&rdquo;',
+         rights='Text only: the SEDENA scan (Mem&oacute;rica M&eacute;xico) is linked, not reproduced; transcription, key and reading by Bernardo Montalvo (doi 10.5281/zenodo.25546103, CC BY 4.0)'),
     dict(slug='hernandez1911', label='Villarreal telegram 1911', year='1911', y=1911.23, place='El Paso &rarr; Presidio', st='solved', stt='known key',
          title='A telegram from Gonz&aacute;lez Garza to Braulio Hern&aacute;ndez, 27 March 1911',
          blurb='A Spanish telegram of the Maderista junta with four coded words, listed as coded with no decipherment. Read with the five swapped pairs of letters on the recipient&rsquo;s key card in the same fonds, found by William Echols: Villarreal will leave Wednesday or Thursday, taking a cannon.',
@@ -5163,6 +5188,11 @@ PAGES = [
          title='Huang Xing&rsquo;s 辰密 telegrams, June 1916',
          blurb='Four telegrams of 3 to 13 June 1916 from Huang Xing&rsquo;s household in Tokyo to the Hunanese group in Shanghai, headed 6591 1378 = 辰密 in clear. Brice Dudout recovered the key from the ciphertext alone with Claude (published 19 October 2026): the telegraph code with its pages counted backwards over numbers without a zero. Satoshi Tomokiyo identified it as a renumbered 明密 code book. All 239 groups read as sense, 232 without doubt.',
          quote='日態度頗觀望，滬同人宜表示強硬主張 &middot; Huang Xing, 9 June 1916', rights='Telegram forms: Diplomatic Archives of the Ministry of Foreign Affairs of Japan, via JACAR'),
+    dict(slug='ahsedena1914', footer_date='December 2026', label='Mexican Army telegrams, one key each', year='1916', y=1916.47, place='Guadalajara &rarr; Empalme', st='solved', stt='key recovered from the ciphertext alone',
+         title='Mexican Army telegrams, each with a cipher key of its own: Di&eacute;guez to Estrada, 1916',
+         blurb='Telegrams in the archive of the Mexican Ministry of Defence that use four numbered alphabets, each with starting letters of its own. For now one: on 22 June 1916 General Di&eacute;guez says who will command if war with the United States comes. Key recovered from the ciphertext alone, 20 of 20 cipher words. Found and contributed by Bernardo Montalvo.',
+         quote='&ldquo;en caso de guerra con Estados Unidos yo asumir&eacute; el mando de las fuerzas&rdquo;',
+         rights='Text only: the SEDENA scan (Mem&oacute;rica M&eacute;xico) is linked, not reproduced; transcription, key and reading by Bernardo Montalvo (doi 10.5281/zenodo.25549248, CC BY 4.0)'),
     dict(slug='huangxing', label='Huang Xing three-kana', year='1916', y=1916.4, place='Tokyo &harr; Zhaoqing', st='solved', stt='known key applied',
          title='Huang Xing&rsquo;s three-kana telegrams, May 1916',
          blurb='Four telegrams between Huang Xing or Wang Kan in Japan and the anti-Yuan leaders at Zhaoqing, relayed by the Japanese Foreign Ministry, in which each telegraph-code number is written as three romanised kana. Satoshi Tomokiyo found the rule in September 2026. Huang Xing&rsquo;s reply of 25 May decodes from this project&rsquo;s own transcription and corrects the decode filed in 1916; the two telegrams of 20 May were read by Harumi-Matsuba, with 86 of 229 groups needing a spelling correction, and checked here; Wang Kan&rsquo;s telegram of 23 May (Brice Dudout) was read after a pre-registered test of the code had failed.',
@@ -6781,6 +6811,12 @@ IMAGES['aliprandis1473'] = None
 IMAGES['barragan1920'] = None
 IMAGES['bavariaparis1870'] = None
 IMAGES['breen1907'] = None
+IMAGES['starhemberg1758'] = None
+IMAGES['stenbock1713'] = ('stenbock1713_p706.jpg', 'Stenbock&rsquo;s petition of 1714 in Erlund&rsquo;s copy, p. 706: his &ldquo;last drop of blood&rdquo; in numbers', 'Riksarkivet, Stockholm, Manuskriptsamlingen, SE/RA/760004/42, image R0000422_00309, public domain')
+IMAGES['kassel1719'] = ('kassel1719_f101.jpg', 'Stanhope&rsquo;s answer to Boyneburg, 25 June 1719, half in clear French and half in numbers', 'Riksarkivet, Stockholm, Kungliga arkiv, K 238, image A0073642_00101, Public Domain Mark 1.0')
+IMAGES['dedera1916'] = None
+IMAGES['ahsedena1914'] = None
+IMAGES['diaz1911'] = None
 IMAGES['laubenstein1908'] = None
 IMAGES['limantour1898'] = None
 IMAGES['cervantes1885'] = None

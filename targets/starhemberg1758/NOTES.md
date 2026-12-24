@@ -108,8 +108,9 @@ State stays read in part (0.904). Nothing was checked on the photographs or on t
 - The four list entries of R1698 and the five digits from the photographs, not checked by a person or by the project - blocker: needs-physical-access; DECODE needs a login, and the photographs are Pillon's and not shareable.
 
 ## Escalation
-- [ ] siblings: other Starhemberg-Madrid letters of 1757-58 in the 1752 key (HHStA Staatskanzlei; not searched).
+- [x] siblings: looked up 23 Dec 2026 in the repository's archive sweeps. HHStA Spanien Varia 58-1-1 holds letters to Count Orsini-Rosenberg, 1757-1764, partly in cipher (lead 1713), and Frankreich Varia 27-17 and 31-5 hold partly ciphered letters to Starhemberg, 1757 and 1761 (catalogue 508). None is online, so none could be tried with this key. No other target uses the 1752 tables.
 - [x] clear-pages: the clear opening and closing are read.
+- [n/a] key-rebuild: the key book survives; every group but 119 has a value in it.
 - [x] known-keys: both copies of the 1752 key, DECODE R1695 and R1698.
-- [ ] print: the Starhemberg-Kaunitz-Madrid correspondence of 1758 in print (not searched here).
+- [x] print: Arneth, *Geschichte Maria Theresias*, vol. 5 (Internet Archive text, poor Fraktur OCR) searched on 23 Dec 2026 for Rosenberg, Farinelli, Wall, Madrid and Minorca, and one web search: this letter not found. Juretschke and Kleinmann, *Berichte der diplomatischen Vertreter des Wiener Hofes aus Spanien*, prints reports from Madrid, not letters to it; snippet view only, volume for 1758 not seen.
 - [x] retry: every group looked up again on the DECODE images, 23 Dec 2026.

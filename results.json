@@ -14,6 +14,30 @@
    ],
    "rows": [
     {
+     "target": "**Antonie Dederová (Počátky, Bohemia) → Anton Dedera (Brixen, Tyrol)**, intercepted letter in two parts, reproduced in T. Koutský’s thesis (University of South Bohemia, 2016), p. 105 (catalogue 7128; contributed by William L. L. Williams V, PR #2574)",
+     "date": "1914–1918",
+     "landed": "23 Dec 2026",
+     "extent": "complete (221 of 227 words, 97.4%)",
+     "result": "**Key recovered from ciphertext-only**: Czech with ten signs, digits and strokes, put for some of the letters; 6 is d or b, a crossed 8 is k or g. A wife thanks her husband for his cards, prays that God keeps him alive, asks after 10 crowns and a parcel, and promises her photograph. All 181 words with a sign match the reading under the key; the best of 2,000 random keys matches 75. Every 8 was read for its crossbar by the contributor by eye, and 46 of 48 are settled. Six holes: three words not read, three with a supplied letter. No independent transcription. Catalogue 7128 removed.",
+     "where": "[`targets/dedera1916/`](targets/dedera1916/) · [write-up](https://cyphersolver.com/dedera1916.html)"
+    },
+    {
+     "target": "**General M. M. Diéguez (Guadalajara) → General Enrique Estrada (Empalme)**, cipher telegram, SEDENA, Operaciones Militares, XI/481.5/73, PDF p. 47; first telegram of the shared folder `ahsedena1914` (found and contributed by Bernardo Montalvo, issue #3298, PR #3438; not a catalogue entry)",
+     "date": "22 June 1916",
+     "landed": "23 Dec 2026",
+     "extent": "complete (20 of 20 cipher words)",
+     "result": "**Key recovered from ciphertext-only** by a search for the starting letters of four runs of the alphabet over the numbers 1–100: 1 = v, 27 = o, 53 = e, 79 = s. By the contributor’s test, the search on the first 42 numbers alone gives the same letters, and the other 42 score −1.632 a letter against −5.831 for the best of 2,000 keys with random starting letters. Diéguez tells Estrada that, by word from the Ministry of War, he will take command of the forces in Estrada’s State in case of war with the United States. An AI agent decoded the text again and compared the numbers with the scan; no person has. Fabela and Narváez not checked, no claim to a first reading. The folder and page are for telegrams of 1914–1919 in tables of this kind whose key reads one telegram only.",
+     "where": "[`targets/ahsedena1914/`](targets/ahsedena1914/) · [write-up](https://cyphersolver.com/ahsedena1914.html)"
+    },
+    {
+     "target": "**President Porfirio Díaz (Mexico City) → General Juan A. Hernández (Chihuahua)**, cipher telegram no. 254, SEDENA, Operaciones Militares, XI/481.5/59, PDF p. 2 (found and contributed by Bernardo Montalvo, issue #3298, PR #3438; not a catalogue entry)",
+     "date": "3 January 1911",
+     "landed": "23 Dec 2026",
+     "extent": "complete (34 of 35 cipher words, 97.1%)",
+     "result": "**Key recovered from ciphertext-only** by a search over tables of three alphabetical rows, on this telegram alone: the first figure names the row, the second the letter. Díaz writes that press correspondents follow the columns in operations and report troop movements in detail, and orders Hernández not to let them go with the columns. By the contributor’s comparison with three sibling telegrams that carry period letters, 60 of the 61 numbers that can be compared agree. Open: *conviene*, a slip on the form (40 78). An AI agent decoded all 225 numbers again and compared them with the scan; no person has. Fabela and Narváez not checked, no claim to a first reading.",
+     "where": "[`targets/diaz1911/`](targets/diaz1911/) · [write-up](https://cyphersolver.com/diaz1911.html)"
+    },
+    {
      "target": "**An unnamed writer → “la Signoria Vostra”, on a truce or peace**, ASMi Carteggio Visconteo-Sforzesco cart. 1597 no. 157 (DECODE R5457, catalogue 2413; contributed by Mikael Hammarlind, issue #3333)",
      "date": "undated (15th century in the catalogue)",
      "landed": "23 Dec 2026",
@@ -3316,6 +3340,14 @@
    ],
    "rows": [
     {
+     "target": "**Field Marshal Magnus Stenbock, prisoner in Copenhagen → King Charles XII of Sweden**, petition in the Swedish chancery cipher, copied by the Danish postal controller C. C. Erlund, Riksarkivet Stockholm, SE/RA/760004/42 pp. 697-707 (contributed by Brice Dudout, PR #645, and Viktor Kvant, PR #3348; catalogue item 455)",
+     "date": "1 May 1714 (date from Malmström)",
+     "landed": "23 Dec 2026",
+     "extent": "partial (417 of 471 cipher words, 88.5%)",
+     "result": "**Key recovered based on adjacent plaintext, in part**: 417 of 471 cipher words sure (88.5%), 461 with the probable ones; 1,118 of 1,190 groups. Brice Dudout found Erlund’s manuscript, transcribed the petition and rebuilt about 60% of the groups from Erlund’s partial words under the numbers. Viktor Kvant rebuilt the key separately from Stenbock’s letters of 1714 to Princess Ulrika Eleonora (K 255), which have a decipherment of the time; it agrees with Dudout’s sure values at 0.80 against at most 0.20 for 200 shuffled keys. Stenbock blames Baron Görtz, reports French support and explains why he does not escape. Malmström printed about 12% of the text in 1901 from a Danish copy, not seen. Open: 21 groups without a value and 51 probable ones, mostly copying slips. The letters to Peter Malmberg were deciphered by Erlund in 1714; the originals are not online.",
+     "where": "[`targets/stenbock1713/`](targets/stenbock1713/) · [write-up](https://cyphersolver.com/stenbock1713.html)"
+    },
+    {
      "target": "**General Bernardo Reyes (Tehuacán) ↔ José Y. Limantour (Mexico City)**, two cipher telegrams, CEHM-Carso, Fondo CDLIV, CDLIV.2a.1900.3.15130 and 15131 (contributed by Brice Dudout, PR #3405; found by Daniel Bourdeau; not catalogue entries)",
      "date": "12 and 14 Aug 1900",
      "landed": "23 Dec 2026",
@@ -5442,6 +5474,14 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**Georg Adam, Count Starhemberg (Paris) → the Austrian envoy at Madrid [Rosenberg?]**, German letter in the Austrian code of 1752, collection of Alexandre Pillon, published by Tomokiyo as not deciphered (contributed by Andrew Aymeloglu, issue #555 and PR #3444; not a catalogue entry)",
+     "date": "23 May 1758",
+     "landed": "23 Dec 2026",
+     "extent": "partial (176 of 190 cipher words, 92.6%)",
+     "result": "**Read after matching with key from external sources, in part**: 176 of 190 cipher words (92.6%). Andrew Aymeloglu matched the surviving Austrian key book of 1752 (DECODE R1695, R1698) to the numbers transcribed by Satoshi Tomokiyo; no digit is changed. Six more words come from the alphabetical lists in DECODE R1698, which nobody on our side could open; with them it would be 182 (95.8%). Starhemberg hopes that the cession of Minorca will bring Spain into the war against England and Prussia, on the word of Farinelli and of the minister Wall. Open: the six words, and eight others where the numbers do not give the word. The photographs are private and were not seen here.",
+     "where": "[`targets/starhemberg1758/`](targets/starhemberg1758/) · [write-up](https://cyphersolver.com/starhemberg1758.html)"
+    },
     {
      "target": "**Unknown writer, Arabic book of recipes and charms**, incense in tree script, Bibliothèque nationale de France, Arabe 3048, ff. 63r, 64r (not a catalogue entry; not on DECODE)",
      "date": "1 July 1785 (copy)",
@@ -8240,6 +8280,14 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**Landgrave Carl of Hesse-Kassel → Queen Ulrika Eleonora of Sweden, and Lord Stanhope → Baron von Boyneburg**, five cipher dispatches, Riksarkivet Stockholm, SE/RA/710003/02/007/d/2/K 238 (contributed by Viktor Kvant, PR #3139; not a catalogue entry)",
+     "date": "June 1719",
+     "landed": "23 Dec 2026",
+     "extent": "partial (557 of 652 cipher words, 85.4%; open avenues)",
+     "result": "**Read from existing decipherment**: clear copies of the time lie in the same volume. Before opening them the contributor built the key from four glossed leaves and by the order of the alphabet; the copies confirmed 74 of the 89 values worked out that way. With the finished key (201 entries) 557 of 652 cipher words follow from the numbers alone (85.4%): Stanhope’s French letter 42 of 43, the four German texts 515 of 609, the weakest 68.1%. Sweden offers Verden and the Altes Land for a British fleet in the Baltic; Stanhope sends the offer back. Some words are given by page, line and word of a printed book, found by the contributor: Lünig’s Teutsche Reichs-Cantzley, part 2, Leipzig 1714. Open: damaged numbers with cleaner copies still to be transcribed, and 55 of 76 references in a letter of 1 October. Readings by AI; no person has checked the scans.",
+     "where": "[`targets/kassel1719/`](targets/kassel1719/) · [write-up](https://cyphersolver.com/kassel1719.html)"
+    },
     {
      "target": "**Lope de Soria (Mirandola) → Charles V**, RAH Salazar y Castro 9/17 ff. 31-34 (DECODE R9487, dated there 13 Dec 1517); contemporary decipherment \"Claro\" bound as f. 34r",
      "date": "13 Dec 1527",

@@ -10,6 +10,7 @@
    "year": 1758,
    "country": "Austria",
    "route": "Georg Adam Starhemberg (Paris) -> Austrian envoy at Madrid [Rosenberg?]",
+   "places": {"from": "Paris", "to": "Madrid"},
    "language": "German",
    "cleartext_in_document": "separate passages",
    "plaintext": {
@@ -137,7 +138,8 @@
    "result": "worked"
   },
   {"date": "2026-12-23", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 365 tokens, 232 types, de-1740s order 4: reading -1.84 per letter; random keys -2.443 (z 13.6); key annealed onto shuffled ciphertext best -1.828 (mean -1.846, z 0.5); annealer on the real text -1.801. Verdict: underdetermined.", "result": "partial"},
-  {"date": "2026-12-23", "kind": "verification", "what": "Maintainers' review of PR #3444: counts reproduced. DECODE R1698 could not be opened (login), so the six words that rest on its alphabetical lists are entered as holes: 176 of 190 = 92.6%, read in part.", "result": "partial"}
+  {"date": "2026-12-23", "kind": "verification", "what": "Maintainers' review of PR #3444: counts reproduced. DECODE R1698 could not be opened (login), so the six words that rest on its alphabetical lists are entered as holes: 176 of 190 = 92.6%, read in part.", "result": "partial"},
+  {"date": "2026-12-23", "kind": "literature search", "what": "Siblings and print: partly ciphered letters to Orsini-Rosenberg (HHStA Spanien Varia 58-1-1) and to Starhemberg (Frankreich Varia 27-17, 31-5) are not online; Arneth, Geschichte Maria Theresias, vol. 5 (OCR text) and one web search: this letter not found in print.", "result": "failed"}
  ],
  "outcome": {"validation": {"date": "2026-12-23", "model": "de-1740s", "file": "validation.tsv", "tokens": 365, "types": 232, "tokens_per_type": 1.57, "score": -1.84, "nulls": {"random keys": {"n": 200, "mean": -2.443, "sd": 0.044, "max": -2.342, "z": 13.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -1.846, "sd": 0.013, "max": -1.828, "z": 0.5, "p": 0.5714}}, "power": -1.801, "verdict": "underdetermined", "notes": "claimed per-occurrence score -1.791; polyphony 0.052; 6 unread tokens left out; annealer on the real text from random keys reached -1.801"}, 
   "method": "read after matching with key from external sources",

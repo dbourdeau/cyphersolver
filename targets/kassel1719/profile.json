@@ -173,6 +173,12 @@
     },
     {
       "date": "2026-12-23",
+      "kind": "literature search",
+      "what": "For the write-up: full text of J. F. Chance, George I and the Northern War (1909), and of Historiska handlingar (two 1861 scans, vols. 21 and 24) on the Internet Archive searched for Pyrmont, Boyneburg and Stanhope; these letters and their keys are not printed there. docs/keys.json has no other Hesse-Kassel key of 1700-1730.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-23",
       "kind": "key from source",
       "what": "Added full dual-reader transcriptions of all 96 book-cipher references across L41 (12), L46 (4), L47 (4), and L50 (76 on image 00165) in book_cipher_references.tsv and book_cipher_L50_transcription.txt, together with the identified printed codebook: Johann Christian Lünig, Die Teutsche Reichs-Cantzley, Anderer Theil (Leipzig: J. F. Gleditsch und Sohn, 1714; BSB/IA 11442628bsb, offset +49; lin. 1 = running header), verified 29/29 (27/27 search constraints + 2/2 pre-registered sealed blind checks, seed 20261204) plus all 20 embedded L41/L46/L47 references.",
       "technique": [
@@ -188,6 +194,7 @@
     "method": "read from existing decipherment",
     "method_basis": "Complete contemporary clear copies of all five bare June 1719 dispatches survive in A0073642 (00102, 00110-00114, 00124-00125, 00137-00138, 00146-00147) and were collated to produce key_june1719.tsv (201 entries) and the established readings. The prior blind alphabetical key (key_june1719_dg.tsv -> key_june1719_blind.tsv, 74/89 = 83.1% blind deductions confirmed exact) and blind decodes remain on record as the independent test of the key.",
     "first_break": false,
+    "key_evidence": "Contemporary clear copies of all five dispatches in the same volume, and four glossed leaves of the same month. Of 89 values worked out before any clear copy was opened, the copies confirmed 74.",
     "contribution": [
       "transcription",
       "key recovered",
@@ -251,6 +258,8 @@
         "language": "fr",
         "state": "read",
         "clear_markup": "⟨⟩",
+        "cipher_words": 43,
+        "holes": 1,
         "read_share": 0.977,
         "reading_review": {"grade": "A", "by": "PR review of #3139 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Connected French. Compared word by word with the clear copy on image 00102: it agrees, apart from the one marked group and words the copy leaves out."},
         "summary": "British Secretary of State Lord Stanhope returns Sweden's partial peace propositions unread to Baron von Boyneburg, declaring that he took care not to lay them before King George I and sees not the slightest ray of hope for an accommodation at present through Landgrave Carl."
@@ -265,6 +274,8 @@
         "language": "de",
         "state": "read in part",
         "clear_markup": "⟨⟩",
+        "cipher_words": 609,
+        "holes": 94,
         "read_share": 0.846,
         "reading_review": {"grade": "B", "by": "PR review of #3139 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "L41 and L46 read as connected German; the first page of the clear copy of L41 (image 00146) agrees in sense. L43 and L44 have many bracketed words and unread clear words, so several sentences there do not close."},
         "summary": "Landgrave Carl transmits the Swedish peace propositions offering Verden, the Altes Land (excluding Stade), and Ottersberg for immediate dispatch of the British fleet against Russia and Denmark (L41: 196/212 = 92.5%), writes regarding Prince Fredrik (L43: 32/47 = 68.1%), and reports bitterly via Adjutant-General Sicre and Major-General von Boyneburg (L44: 102/146 = 69.9%; L46: 185/204 = 90.7%) that Britain/Hanover rejected partial offers after Colonel von Bassewitz prematurely leaked from Stockholm that Queen Ulrika Eleonora was willing to cede both Bremen and Verden completely."

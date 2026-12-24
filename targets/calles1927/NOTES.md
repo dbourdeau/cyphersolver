@@ -1,6 +1,6 @@
 # calles1927: President Calles to Arturo M. Elías, New York, 29 January 1927
 
-Status: already solved. The clear text stands in the same file, as Calles's pencil draft; the key was rebuilt from it here.
+Status: no write-up. Already solved: the clear text stands in the same file, as Calles's pencil draft; the key was rebuilt from it here.
 
 FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, [UNM item 7084, PDF p. 21](https://econtent.unm.edu/digital/api/collection/fapecft/id/7084/download#page=21) (catalogue 11831). File copy of telegram SPA-1027. The scans are linked, not copied.
 
