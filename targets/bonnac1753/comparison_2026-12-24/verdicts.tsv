@@ -1,5 +1,5 @@
 # Verdicts for every read item that align.py does not find EQUAL (RULE.md, section 5) and main cause of each deviation (section 9). Made by one AI agent; not checked by a person.
-# verdict: SPELLING (counted right), INFLECTION, WRONG, ADDED. cause: KEY, COPY? (copy, suspected: cipher image not seen), CONTEXT, READER, CLEAR; second cause after « / ».
+# verdict: SPELLING (counted right), INFLECTION, WRONG, ADDED. cause: KEY, COPY (checked on the image), CONTEXT, READER, CLEAR; second cause after « / ».
 piece	item	grade	read	clear	verdict	cause	groups and reason
 n43	1	sure	république		ADDED	KEY	18 1 108 1001: code 1 (republique) stands inside the opening filler; the word is not in the letter
 n45	19	sure	le	Pol	WRONG	KEY / READER	968·348 = po·l' (Pol). Our value for 968 is « posé »; the key's own note already said it « seems to be po ». The reader took l' for an article
@@ -12,17 +12,17 @@ n45	99	sure	un	une	INFLECTION	KEY	67 = un and une; the noun (374, Justice) was u
 n45	106	sure	fort	forte	INFLECTION	KEY	86 = fort and forte
 n45	116	probable	même	maintenant	WRONG	CONTEXT / KEY	943, valued « maine », is « main » (semaine, lendemain); the reader made « même » of it. The cipher as copied has nothing for « tenant »
 n45	136	sure	la	le	INFLECTION	CLEAR	13 = la, 20 places: the cipher says « la laisser », as the sense wants (« cette affaire »)
-n45	143	probable	avis	Zêle	WRONG	COPY? / CONTEXT	83 (avoit) copied at the line end, in the fold; 837 = ze. The first copy, at 2000 px, noted there « 83 followed by a descending stroke (837?) » and its reader had « [?zèle] ». The second copy dropped the doubt; the reader then forced « avis »
+n45	143	probable	avis	Zêle	WRONG	COPY / CONTEXT	copied 83 (avoit); the image (view 122 left, line 2, in the fold) shows 83 and the tail of a 7: 837 = ze. The first copy, at 2000 px, had noted « 837? » and its reader had « [?zèle] »; the second dropped the doubt and the reader forced « avis »
 n45	175	probable	même	osent	WRONG	CONTEXT / KEY	441·943: 441 without value, 943 = main or a misread group; « même » supplied
 n45	176	sure	parlé	parler	INFLECTION	KEY	143 = é, er, r
 n45	177	sure	insolemment	insolamment	SPELLING	-	period spelling
 n45	194	probable	Messieurs	mes	WRONG	CONTEXT / CLEAR	414·992 = mes·par: the cipher stops there and the clear completes « Par(tisans) » in brackets; the reader changed it to the frequent « Messieurs d'Amsterdam »
 n45	244	probable	ostensible	Ostensif	WRONG	CONTEXT	1091·849·579·577 = os·ten·si·f(i): the decoding gave « ostensif », the reader modernised it
-n65	17	sure	d	vend	WRONG	KEY	691·332 = ven·d: 691 without value, its last letter left standing alone
+n65	17	sure	d	vend	WRONG	COPY / KEY	copied 691; the image (view 332 right, line 2) has 591 = vent, same shape as 591 on the next line: 591·332 = ven·d. The copyist had noted « or 591 »
 n65	18	sure	quatre	deux	WRONG	KEY	500 valued « quatre » from one place; N° 63 had already faced it with « deux » (note in key.tsv)
 n65	19	sure	mais	Maisons	WRONG	KEY	14·631 = mai·sons: 631 without value, the beginning of the word read as « mais »
-n65	25	sure	y		ADDED	COPY? / CLEAR	488 = il y a; 485 = il would give the clear's « il a le dessein ». Copyist's slip or clerk's: not settled without the image
-n65	27	sure	à		ADDED	COPY? / CLEAR	same place: 488·31 gives one verb too many
+n65	25	sure	y		ADDED	CLEAR	488 = il y a stands plainly on the image: the slip, if any (485 = il would suit), is in the manuscript cipher, not in our copy
+n65	27	sure	à		ADDED	CLEAR	same place, 488·31
 n65	36	sure	acheté	achetté	SPELLING	-	period spelling
 n65	61	sure	eue	eu	INFLECTION	READER	127 = eu; the reader made the modern agreement
 n65	99	sure	autres	autre	INFLECTION	KEY	462 = autres and autre

@@ -15,29 +15,31 @@ Of the 501 words of the clear, the readings give 396 rightly and unmarked (79.0 
 
 | cause | unmarked | marked |
 |---|---|---|
-| value of the key: false, too narrow, or one of several endings | 13 | 1 |
-| the cipher itself says something other than the clear | 4 | 0 |
-| copy of the number (suspected) | 2 | 1 |
+| value of the key: false, too narrow, or one of several endings | 12 | 1 |
+| the cipher itself says something other than the clear | 6 | 0 |
+| copy of the number (seen on the image) | 1 | 1 |
 | word forced by the context | 0 | 4 |
 | the reader's tidying | 1 | 0 |
 
-- **Key.** Values resting on one place failed: 500 « quatre » is « deux » here, 968 « posé » is « po » (Pol), 475 « imaginés ». A piece of a word next to an unread group was taken for a word: « d' » (vend), « mais » (Maisons).
+- **Key.** Values resting on one place failed: 500 « quatre » is « deux » here, 968 « posé » is « po » (Pol), 475 « imaginés ». A piece of a word next to an unread group was taken for a word: « mais » (Maisons).
 - **Context.** Four of the six wrong marked words are smooth French that the cipher does not carry: « même » twice, « Messieurs », « ostensible ».
-- **Copy.** « avis » for « zèle »: 83 copied at a line end in the fold, where 837 (ze) is wanted. The first copy had noted the doubt (« 837? ») and its reader had « zèle »; the later copy, from larger images, dropped the doubt.
-- **Clear.** « toute la vivacité » (clear: sa), « la laisser » (le), « envoyée » (presenté), « et mais » (mais). Our reading follows the cipher there; the rule still counts it wrong.
+- **Copy.** « d' » for « vend » (N° 65): 691 copied, the image has 591 (vent). « avis » for « zèle » (N° 45): 83 copied at a line end, the image shows the tail of a 7 in the fold, so 837 (ze). The first copy had noted the doubt (« 837? ») and its reader had « zèle »; the later copy, from larger images, dropped the doubt.
+- **Clear.** « toute la vivacité » (clear: sa), « la laisser » (le), « envoyée » (presenté), « et mais » (mais), « il y a à le » (il a le: 488 is plain on the image). Our reading follows the cipher there; the rule still counts it wrong.
 - Of the 20 wrong unmarked words, 7 are named in the reader's own notes as odd or given « as decoded » (et; d', quatre; y, à; Cruningens twice), but carry no mark in the text.
 
 ## Limits
 
 - Three letters of one correspondent, one code, one folder, and one reader model: this is not an error rate for our partial readings in general. N° 45 and 65 make 91 % of the unmarked words.
-- The clear was copied by AI agents of the same family as the reader. The two copies agree word for word. The agent of this comparison saw the images of views 15 and 23 (N° 43 and 65: same words), not view 16 (most of N° 45).
+- The clear was copied by AI agents of the same family as the reader. The two copies agree word for word. The agent of this comparison saw the images of views 15, 16 and 23: same words, except the last lines of N° 45 (from « parler »), not looked at.
 - One agent wrote the rule, paired the words, gave the verdicts and named the causes; nobody repeated it. The rule was hashed (local hash, no third-party timestamp) before the clear texts were opened, but after the readings had been read.
 - The clear is itself a decipherment of 1753, not the original letter; some of its words are underlined and one is completed in brackets, perhaps guesses.
 - The intervals assume independent words; errors come in groups (five in the first lines of N° 65), so the true ones are wider.
-- The cipher images were not at hand: the three copy errors are suspected from the two transcriptions and the key, not seen.
+- Of the cipher images, only N° 45 view 122 left (first nine lines) and N° 65 view 332 right were looked at again, at the places of the deviations. Holes and right words were not checked.
 - Accents are ignored by the rule, in our favour: « à souffert » (N° 43) for « a souffert » is counted right.
 
 ## Departures from the rule
+
+0. The causes were first given without the cipher images; four were changed once these were found, the same night (« avis », « d' », « y », « à »). No verdict and no rate changed. `transcription_n45.txt` and `transcription_n65.txt` are left as they were.
 
 1. After the first run, equal pairings were settled by giving the words to the hole (« n'est [...] [...] qu'il »). No verdict changed; with point 2, the words left out without a sign fell from 8 to 3.
 2. « vertus de [...] »: « de » was paired by hand with « du », against us (reason in `align.py`).

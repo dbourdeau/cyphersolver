@@ -38,7 +38,9 @@ This folder said that no period clear had been found for the five passages. That
 
 **New values.** The letters of N° 43 and 45 give a clear word for 21 codes that had no sure value: `key_additions_2026-12-23.tsv`. They are proposed, not tested: none of them stands in the passage of N° 65. They are not in `key.tsv`. No value was drawn from N° 65. The readings and translations of December were not changed.
 
-**The readings against the letters, word for word (24 December 2026).** Rule hashed before the clear texts were opened. Of 416 words given without a mark, 20 are wrong (4.8 %, 95 % interval 3.1-7.3); of 39 marked `[?]`, 6 (15.4 %, 7.2-29.7). By letter, unmarked: N° 43 1 of 36, N° 45 7 of 221, N° 65 12 of 159. Main causes: values of the key (13 of the 20), then places where the cipher itself departs from the clear (4); for the marked words, words forced by the context (4 of 6). Three letters of one folder, clear and comparison by AI agents, nobody repeated it, cipher images not seen again: not a general error rate. Table, list and limits: `comparison_2026-12-24/`.
+**The readings against the letters, word for word (24 December 2026).** Rule hashed before the clear texts were opened. Of 416 words given without a mark, 20 are wrong (4.8 %, 95 % interval 3.1-7.3); of 39 marked `[?]`, 6 (15.4 %, 7.2-29.7). By letter, unmarked: N° 43 1 of 36, N° 45 7 of 221, N° 65 12 of 159. Main causes: values of the key (12 of the 20), then places where the cipher itself departs from the clear (6); for the marked words, words forced by the context (4 of 6). Three letters of one folder, clear and comparison by AI agents, nobody repeated it: not a general error rate. Table, list and limits: `comparison_2026-12-24/`.
+
+Two groups were miscopied, as the images show: N° 45, view 122 left, end of line 2, 837 and not 83 (« zèle »); N° 65, view 332 right, line 2, 591 and not 691 (« vend »). The transcription files are not corrected.
 
 The 21 new values stay untested: we have no other ciphered dispatch of Bonnac with a clear text, apart from those the table was built on. Codes 374, 375 and 564 also stand in N° 42 or 1 December, where the words fit the sense.
 
@@ -378,7 +380,7 @@ means the AI transcribers' look at the scans (two passes, magnification as state
 
 - Check the transcriptions against the images (a person), beginning with hand B.
 - Look for the period decipherments of N° 42 and 1 December.
-- Have a second person repeat the comparison of N° 43, 45 and 65, and look at three places on the cipher images: the line end of N° 45, view 122 left, line 2 (83 or 837), view 122 left, line 6 (943), and N° 65, view 332 right, line 3 (488 or 485).
+- Have a second person repeat the comparison of N° 43, 45 and 65 and check the two miscopied groups.
 - Enter the readers' proposals as "probable" only after they are met a second time.
 - Review the 15 codes of the table above against all their occurrences.
 
