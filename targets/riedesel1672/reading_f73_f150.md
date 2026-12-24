@@ -1,25 +1,25 @@
-# f. 73, its postscript, and f. 150: reading of the number passages
+# f. 150: reading of the number passages; f. 73 and its postscript: decoded, not read
 
 **f. 150 is already known in clear: f. 149 of the same file is its contemporary decipherment.** No clear text was found for f. 73 and its postscript.
 
-**All three are read in part with the unchanged key of f. 4r, but f. 73 and its postscript do not pass the shuffled-key test.** They have 15 and 8 letters. Their reading rests on the key and the sense alone.
+**f. 150 is read in part with the unchanged key of f. 4r. f. 73 and its postscript are decoded, not read.** They have 15 and 8 letters and do not pass the shuffled-key test. The text proposed for them rests on the key and the sense alone, and they are left out of the counts.
 
 | text | words sure | with the names | three Roman numerals as holes |
 |---|---|---|---|
-| f. 73, Hamburg, 30 December ("Xbris") 1672 | 2 of 3, 1 probable | 3 of 4 | |
-| its postscript | 1 of 1 | no name | |
 | f. 150, Stockholm, 16 March 1673 ("April" added above in pencil) | 17 of 20, 3 probable | 21 of 24 | 17 of 23; 21 of 27 with the names |
 
 Bold = in numbers on the leaf; < > = name written by one sign; { } = probable; ‹ › = open. The clear text around the numbers comes from the second copy, compared with the image.
 
-## f. 73
+## f. 73, decoded, not read: proposed text
+Hamburg, 30 December ("Xbris") 1672.
+
 > [...] ob hette S. Fstl. Dhl. zu **gota** dem <König in Schweden> **ein {regiment}** gegen zahlung offerirt, nun mehr aber die resolution geendert, so bey <König in Schweden> nicht wohl genommen würde.
 
 "... that His Princely Highness of Gotha is said to have offered the King of Sweden a regiment against payment, but has now changed his mind, which would not be well taken by the King of Sweden."
 
 Riedesel had it "from a sure hand". We have not checked it against other sources. The second name stands in the clear text and is not counted.
 
-## Postscript of f. 73
+## Postscript of f. 73, decoded, not read: proposed text
 > Weillen der **feldherr** gewis in loco [...]
 
 "Because the commander is surely on the spot ..." He is not named.
@@ -33,7 +33,7 @@ Riedesel had it "from a sure hand". We have not checked it against other sources
 f. 149 (`f149_note.txt`) has 19 of the 20 words in the same order, with "vom" and "zum" for "von" and "zu". It leaves out the "von" before Sulzbach. It was found after the decoding. It begins with a small looped x; the same sign stands above the first number of f. 150. So that sign is a reference mark, not cipher.
 
 ## Probable words
-- **regiment**: 63 (n) gives the word, 65 (o) does not. Both copies put 65 first with 63 as the alternative.
+- **regiment** (f. 73, proposed text): 63 (n) gives the word, 65 (o) does not. Both copies put 65 first with 63 as the alternative.
 - **officirer**: the numbers give one *ff* too many (20, 51).
 - **zwischen**: the last n is not written.
 - **lugen**: the leaf has 39 (s), overwritten; 30 is e.

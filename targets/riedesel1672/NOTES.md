@@ -1,11 +1,11 @@
 # riedesel1672: number cipher in the file on Riedesel's mission to Sweden, 1672-73 (HStAD D 4 Nr. 309/5)
 
-Status: **read in part with the key of the same file.**
+Status: **five texts read in part with the key of the same file; two short ones decoded, not read.** Counted on the five: 60 of 72 places sure (83.3 %), 71 of 83 with the names, open Roman numerals counted as holes.
 - f. 5r, a loose sheet: 14 of 16 spelled words sure (87.5 %), 2 probable; 16 of 18 sure with the two names. No clear text found, but probably decoded before by a later reader (f. 3, below).
 - ff. 96r-97v, Riedesel's dispatch "N. 4" from Stockholm, February 1673: **already known in clear** (f. 8r is its contemporary decipherment). 18 of 18 spelled words sure; three Roman numerals open, so 18 of 21, and 21 of 24 with the three names.
 - f. 84v, a letter of 25 January 1673: 2 of 2 spelled words sure; and the postscript facing f. 123: 9 of 10 sure, 1 probable, 11 of 12 with the names. No clear text found. Same key.
 - f. 150, end of a letter of 16 March 1673: **already known in clear** (f. 149 is its contemporary decipherment). 17 of 20 spelled words sure, 3 probable; 17 of 23 with three open Roman numerals, 21 of 27 with the names too.
-- f. 73, a letter from Hamburg of 30 December 1672: 2 of 3 sure, 1 probable; its postscript: 1 of 1. No clear text found. **These two do not pass the shuffled-key test** (15 and 8 letters).
+- f. 73, a letter from Hamburg of 30 December 1672, and its postscript: **decoded, not read.** They have 15 and 8 letters and do not pass the shuffled-key test, so they are left out of the counts. The proposed text is in `reading_f73_f150.md`. No clear text found.
 
 ## Source
 Hessisches Staatsarchiv Darmstadt, D 4 Nr. 309/5. The 19th-century-looking cover reads: "Acten, die Abschickung des Obristlieutenants Johann Riedesel zu Eisenbach aus Schweden und die Herreise der Prinzessin Magdalena Sybille, Landgräfin zu Hessen betr. 1672/1673".
@@ -48,7 +48,7 @@ To rerun: `python3 decode.py <text file>`, `python3 decode2.py <text file>`, `py
 
 ## Not settled
 - "zeigen": the leaf has 31 (a), not 32 (z).
-- Numbers above 90: all 13 on f. 5r stand between words, all 10 in the dispatch all 5 in the postscript facing f. 123 (one is 99) and all 7 on f. 150 at a word end, so probably word dividers. The key does not say so.
+- Numbers above 90: all 13 on f. 5r stand between words, all 10 in the dispatch, all 5 in the postscript facing f. 123 (one is 99) and all 7 on f. 150 at a word end, so probably word dividers. The key does not say so.
 - Some signs of the names list are hard to describe (`[?]` in `nomenclator_f4.tsv`). Two names seem to have the sign N (Mecklenburg, and Wolfenbüttel with a bar or correction).
 - Postscript: "di" for "die".
 - XXX, XXI and XXIII on f. 96v and VIIII, XXI and XXIII on f. 150 are not in the key; f. 8r and f. 149 pass over them. They stand where a person or title is expected (a guess in `reading_f73_f150.md`).

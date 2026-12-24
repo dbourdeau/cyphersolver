@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "riedesel1672",
- "title": "Number cipher in the file on Riedesel's mission to Sweden, 1672-73 (HStAD D 4 Nr. 309/5): a sheet and passages in letters and postscripts, read in part with the key of the same file",
+ "title": "Number cipher in the file on Riedesel's mission to Sweden, 1672-73 (HStAD D 4 Nr. 309/5): a sheet and passages in letters and postscripts: five texts read in part with the key of the same file, two short ones decoded, not read",
  "documents": [
   {
    "id": "f5",
@@ -133,7 +133,7 @@
   },
   {
    "id": "f73",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Hessisches Staatsarchiv Darmstadt, D 4 Nr. 309/5, ff. 72-73 (views 060-061), number passage on f. 73",
    "date": "30 December 1672",
    "year": 1672,
@@ -165,7 +165,7 @@
   },
   {
    "id": "f73ps",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Hessisches Staatsarchiv Darmstadt, D 4 Nr. 309/5, postscript of the letter of f. 73 (view 062, left page)",
    "date": "undated; written with the letter of 30 December 1672",
    "year": 1672,
@@ -409,7 +409,7 @@
   {
    "date": "2026-12-24",
    "kind": "reading",
-   "what": "f. 73: 2 of 3 spelled words sure. Its postscript: 1 of 1. f. 150: 17 of 20, 3 probable; three Roman numerals open.",
+   "what": "f. 150: 17 of 20 spelled words sure, 3 probable; three Roman numerals open. f. 73 and its postscript: decoded, not read, because they do not pass the control.",
    "result": "partial"
   }
  ],
@@ -421,10 +421,10 @@
   "contribution": [
    "transcription"
   ],
-  "fraction_read": 0.829,
+  "fraction_read": 0.833,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading.md, reading_f96.md, reading_f85_f123.md, reading_f73_f150.md: 63 sure of 76 (16 spelled words on f. 5r, 18 in the dispatch, 2 on f. 84v, 10 in the postscript facing f. 123, 3 on f. 73, 1 in its postscript, 20 on f. 150, and 6 places with open Roman numerals); with the names 75 of 88",
+  "fraction_read_source": "reading.md, reading_f96.md, reading_f85_f123.md, reading_f73_f150.md: 60 sure of 72 (16 spelled words on f. 5r, 18 in the dispatch, 2 on f. 84v, 10 in the postscript facing f. 123, 20 on f. 150, and 6 places with open Roman numerals); with the names 71 of 83. f. 73 and its postscript are decoded, not read, and not counted.",
   "verification": [
    "key confirms",
    "matched control",
@@ -460,6 +460,11 @@
     "item": "the Roman numerals XXX, XXI, XXIII on f. 96v and VIIII, XXI, XXIII on f. 150",
     "blocker": "no-key-material",
     "detail": "clear on the leaves, not in the key, passed over by f. 8r and f. 149; no list of them in the file"
+   },
+   {
+    "item": "f. 73 and its postscript",
+    "blocker": "too-short",
+    "detail": "15 and 8 letters; the key gives German words but the shuffled-key test does not separate it from chance"
    }
   ],
   "texts": [
@@ -543,11 +548,9 @@
      "decryption_f73.txt"
     ],
     "language": "de",
-    "reading": "decryption_f73.txt",
-    "translation": "reading_f73_f150.md",
-    "summary": "Hearsay that the prince of Gotha offered the King of Sweden a regiment against payment and then changed his mind.",
-    "state": "read in part",
-    "read_share": 0.667
+    "summary": "Proposed: Hearsay that the prince of Gotha offered the King of Sweden a regiment against payment and then changed his mind.",
+    "state": "decoded, not read",
+    "note": "15 letters; does not pass the shuffled-key test. The proposed text rests on the key and the sense alone (reading_f73_f150.md)."
    },
    {
     "doc": "f73ps",
@@ -560,11 +563,9 @@
      "decryption_f73ps.txt"
     ],
     "language": "de",
-    "reading": "decryption_f73ps.txt",
-    "translation": "reading_f73_f150.md",
-    "summary": "The commander is surely on the spot; Riedesel reminds the Landgrave of a letter to be sent after him.",
-    "state": "read in part",
-    "read_share": 1.0
+    "summary": "Proposed: The commander is surely on the spot; Riedesel reminds the Landgrave of a letter to be sent after him.",
+    "state": "decoded, not read",
+    "note": "8 letters; does not pass the shuffled-key test. The proposed text rests on the key and the sense alone (reading_f73_f150.md)."
    },
    {
     "doc": "f150",
@@ -589,6 +590,6 @@
    "key_f4.tsv",
    "nomenclator_f4.tsv"
   ],
-  "notes": "The rules and copies were hashed locally before decoding; the hashes were not published beforehand. The dispatch (f. 8r) and f. 150 (f. 149) are already known in clear. f. 73 and its postscript are too short to pass the shuffled-key test."
+  "notes": "The rules and copies were hashed locally before decoding; the hashes were not published beforehand. The dispatch (f. 8r) and f. 150 (f. 149) are already known in clear. f. 73 and its postscript (15 and 8 letters) do not pass the shuffled-key test and are decoded, not read."
  }
 }
