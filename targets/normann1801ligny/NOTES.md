@@ -1,6 +1,6 @@
 # normann1801ligny: Normann to the Duke of Württemberg, Ligny, 28 October 1801: a second Württemberg table, rebuilt from the cipher and its clear copy
 
-Status: read, already known in clear. The dispatch (HStA Stuttgart, A 16 a Bü 710, views 1-3) is followed in the same file by a clear copy of its ciphered passages ("ad No. 1", views 4-5). What is new here is the key: 201 values rebuilt from the pair. It is not the table that reads the same envoy's reports of January 1801 (`targets/normann1801`).
+Status: read, already known in clear. The dispatch (HStA Stuttgart, A 16 a Bü 710, views 1-3) is followed in the same file by a clear copy of its ciphered passages ("ad No. 1", views 4-5). What is new here is the key: 201 values rebuilt from the pair, 370 after dispatches 3, 4, 5 and 11. It is not the table that reads the same envoy's reports of January 1801 (`targets/normann1801`).
 
 Contributed by Brice Dudout, with Claude Opus 5.6 agents, 24 Dec 2026. No human palaeographer checked the copies.
 
@@ -92,7 +92,7 @@ Limits: this measure was announced in an addendum, after the decoded text and th
 
 - Numbers: 191 of the 207 have a value: 126 letters (108 sure, 7 seen once, 11 open) and 65 nulls. `complete_key.py` gives each number the one value that agrees best over all segments of the four dispatches with a clear (1179 of 1235 letters covered; this is a fit, not a test). Five values of No 1 change: 200 z (was s), 119 s, 112 g, 147 c and 45 t (were nulls). 112, 119, 147 and 200 stay open.
 - Learned on the first half of the new segments, 37 new values were tried on the second half: 63 of 73 occurrences agree.
-- Code words: 132, of which 85 new. `ayf` is *zu*, not *zu kommen*. They were placed from the clears, with the alphabetical order in view, so that order is no independent proof. The two-letter codes now run from *als* to *mein*, the three-letter ones from *mir* to *zur*.
+- Code words: 132, of which 85 new. `ayf` is *zu*, not *zu kommen*, and `vd` is *im*, not *in* (No 1 *im Tractat*, where the clear has *in dem*; No 11 *im Krieg*). They were placed from the clears, with the alphabetical order in view, so that order is no independent proof. The two-letter codes now run from *als* to *mein*, the three-letter ones from *mir* to *zur*.
 - Three-letter codes in ba., ca. and ql.: nulls, very frequent in No 5 and No 11.
 - With it 3123 of the 3603 groups have a value (86.7 %): No 3 388 of 492, No 4 603 of 701, No 5 1251 of 1401, No 11 881 of 1009.
 

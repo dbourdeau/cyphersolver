@@ -1,8 +1,8 @@
 # Normann to the Duke of Württemberg, Ligny, 28 October 1801: English translation of the ciphered passages
 
-<!-- [In square brackets]: in clear on the sheet. (?) as in reading.md. -->
+<!-- [In square brackets]: in clear on the sheet. (?) and {+..} as in reading.md. -->
 
-[... the circumstance that this afternoon at three o'clock, not far from here, I] met the envoy Kalichev. He [had his carriage] stop [and asked me] to come into it. [After he had enquired about the reason for] my(?) journey [and I had explained it to him, I added:] my negotiation will no doubt be made much easier by the secret articles of your court's treaty, and the hands of the Government will surely already be tied in this respect.
+[... the circumstance that this afternoon at three o'clock, not far from here, I] met the envoy Kalichev. He [had his carriage] stop [and asked me] to {+come} into it. [After he had enquired about the reason for] my(?) journey [and I had explained it to him, I added:] my negotiation will no doubt be made much easier by the secret articles of your court's treaty, and the hands of the Government will surely already be tied in this respect.
 
 Kalichev answered: care has been taken of the interests of [His Serene Highness, and] a full and entire indemnity [for his] losses [has been] formally stipulated [by the] secret articles, [as] Markov(?) [will not fail to tell you] in Paris. [For the rest, you will not let it] appear that you know it, [because it is] as a friend [and] very confidentially [that I] tell you.
 
