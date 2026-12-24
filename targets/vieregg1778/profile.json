@@ -182,6 +182,42 @@
     "image_quality": "good",
     "notes": "Two Claude agents, blind to each other: every group agrees."
    }
+  },
+  {
+   "id": "7 Mar",
+   "read": "not read",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 713, image 118 right",
+   "date": "7 Mar 1778",
+   "year": 1778,
+   "country": "Bavaria",
+   "route": "Ritter, Vienna -> Vieregg, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None found.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 16,
+    "distinct": 15,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/letter_7mar1778.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 4,687 pixels wide, fetched by a declared program; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other: every number agrees; one of them left open the letters before 320 and 401."
+   }
   }
  ],
  "system": {
@@ -195,7 +231,7 @@
    "width": "variable",
    "separation": "dots"
   },
-  "distinct_symbols": 155,
+  "distinct_symbols": 162,
   "diacritics": {
    "used": true,
    "note": "two to four strokes under the last figure of some numbers; meaning not established"
@@ -212,7 +248,7 @@
     "common words",
     "names"
    ],
-   "unread_groups": 45
+   "unread_groups": 52
   },
   "nulls": {
    "present": false
@@ -236,14 +272,15 @@
   "human_role": "Brice Dudout chose the archive and set the rules. No person has checked the copies or the reading against the images.",
   "tools": [
    "verification/outils/voisines.py",
-   "verification/outils/controle5.py"
+   "verification/outils/controle5.py",
+   "verification/suite-118/outils/compte118.py"
   ],
   "models": [
    "claude-opus-5-6"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-12-23",
-  "last_date": "2026-12-23"
+  "last_date": "2026-12-24"
  },
  "solution": [
   {
@@ -303,6 +340,15 @@
    ],
    "what": "The kept-out test again, with images 24 and 113 at full size: not measurable. No clear text above the numbers; 44 new groups give 4 passages with two grade A values, 8 required. The judge was not called, no score taken.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "The kept-out test completed with image 118 at full size, same key, rule and threshold: not measurable. No clear text above the numbers; 16 numbers give 1 passage with two grade A values, 5 with images 24 and 113, 8 required. The judge was not called, no score taken.",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -311,7 +357,7 @@
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Values from the clear text of the time above 42 groups, extended by context. The key is partial and proposed only; with it the text does not read: decoded, not read.",
   "first_break": "unknown",
-  "key_evidence": "Proposed, not validated: no part kept out could be tested, even with images 24 and 113 at full size (4 passages of the 8 required). Two blind solvers agree on 45 of 55 context values (verification/CONTROLE5.txt). Freeze local only.",
+  "key_evidence": "Proposed, not validated: no part kept out could be tested, even with images 24, 113 and 118 at full size (5 passages of the 8 required). Two blind solvers agree on 45 of 55 context values (verification/CONTROLE5.txt). Freeze local only.",
   "contribution": [
    "transcription"
   ],
@@ -320,8 +366,8 @@
   "fraction_read_method": "measured",
   "fraction_read_source": "In the first three pieces (images 66, 72-73, 123): 79 of 147 coded words without a gloss rest on grade A values only; the 23 with a grade B value, the 26 with a grade C value and the 19 open are not counted (verification/COMPTE-MOTS.txt).",
   "codes_open": {
-   "open": 45,
-   "total": 155
+   "open": 52,
+   "total": 162
   },
   "verification": [
    "matched control"
@@ -351,12 +397,12 @@
    {
     "item": "a test of the key",
     "blocker": "workable",
-    "detail": "images 24 and 113, copied at full size, give 4 passages for the 8 required; image 118 of the same volume and Gesandtschaft Wien 715 (Ritter with Vieregg and others) not looked at"
+    "detail": "images 24, 113 and 118, copied at full size, give 5 passages for the 8 required; new cipher pages are needed, elsewhere in the volume (surveyed on small images only) or in Gesandtschaft Wien 715 (Ritter with Vieregg and others), not looked at"
    },
    {
-    "item": "45 numbers without a value, among them seven letter-and-number names",
+    "item": "52 numbers without a value, among them nine letter-and-number names",
     "blocker": "too-short",
-    "detail": "each occurs once or twice"
+    "detail": "nearly all occur once or twice"
    }
   ],
   "texts": [

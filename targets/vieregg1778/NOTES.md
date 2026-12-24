@@ -2,7 +2,7 @@
 
 Status: in progress. **Decoded, not read; key proposed, not validated** (no test was possible). Someone at the time wrote the clear text above 42 of 221 numbers. From those, and from context, we propose values for 110 of the 130 different numbers. Of the 147 coded words with no clear text above them, **79 rest on grade A values only** (0.537).
 
-**Added: images 24 and 113 at full size. The test of the key still cannot be made**: they bear no clear text above the numbers and give 4 usable passages for the 8 required. The key stays proposed, not validated.
+**The planned test of the key, on images 24, 113 and 118 at full size, cannot be made**: none bears clear text above its numbers, and the three give 5 usable passages for the 8 required (4 from images 24 and 113, 1 from image 118). No score was taken. The key stays proposed, not validated.
 
 Contributed by Brice Dudout, with Claude agents. No person has checked the copies or the reading against the images.
 
@@ -17,6 +17,7 @@ Bayerisches Hauptstaatsarchiv (BayHStA), München, **Gesandtschaft Wien 713**, l
 | 123 right | Ritter's draft no. 29, Vienna, 18 March 1778 | 28 | none found |
 | 24 left | a letter to Ritter, before 18 March 1778; end cites the words Ritter answers on image 123 | 35 | none |
 | 113 left | P.S. of Ritter, entered before no. 23, Vienna, 1 February 1778 | 19 | none |
+| 118 right | Ritter to Vieregg, continuation "ad Num 26", Vienna, 7 March 1778 | 16 | none |
 
 That the two P.S. are from Vieregg to Ritter comes from the archive's title and our earlier survey; they are not signed on these images.
 
@@ -42,12 +43,16 @@ Some fit without help from the clear words: *au-tri-che* (923-867-674), *du-ché
 - **Test inside the glosses**: not possible, too few numbers come back.
 - **Test on images 24, 113 and 118**, kept out: not possible the first time. We had them only 900 pixels wide, they gave fewer than the eight passages required, and part of image 24 repeats image 123.
 - **The same test with images 24 and 113 at full size** (`verification/suite-024-113/`): **not measurable**. The protocol, hashed before the images were opened, allowed two ways. With clear text of the time above the numbers: there is none. Without it: a blind judge must pick the true key among shuffled ones on at least 8 passages carrying two grade A values each. Two blind copies agree on all 54 groups. Ten groups of image 24 repeat image 123 and are left out. The 44 new ones hold 13 grade A values and give **4 such passages**, on the division most favourable to us, made after the copies were read. The judge was not called and no score was taken. This says nothing for or against the key.
+- **The last kept-out image, 118, at full size** (`verification/suite-118/`): **the test is not measurable**. Same key, same rule and same threshold, over the three images together; the division into passages was done by a program hashed before the image was opened. Two blind copies agree on all 16 numbers (one left open the letters before 320 and 401). They hold 4 grade A values (10 twice, 992, 266) and give **1 passage**, so 5 in all. With 4 values image 118 could give 2 passages at most, so no other division reaches 8. The judge was not called. This says nothing for or against the key.
+- Word count of image 118: of 15 coded words, 4 rest on grade A values only (0.267); leaving out the three letter-and-number names, 4 of 12 (0.333).
+- What fits on image 118, seen after the count and not a test: "contre [595] [1206] de [952] à crain- dans ces circonstances" (834, grade B; 266, grade A) and "un [336-1156] suffisant de *troupes*" (936, grade C). *Contre tout coup de main à craindre* would suit the first. *Tout* also suits 595 on image 66 ("[595] [438] doit nous ouvrir un peu les [yeux]"), and *main* suits 952 on image 113 ("de le [952-664] dans tous ses [1129]", *de le main-tenir*). These are guesses of one solver who knew the key, for a later worker to try; they are not entered in `key.tsv`.
 - What fits, without being a test: "ni faire [1308] *des troupes*" (1173, 936, both grade C, image 24).
 - **Second solver**, added after the first two failed and fixed before it ran: same value for 19 of 20 context values fitting two places or more (14 required) and 26 of 35 fitting one. Shuffled values give 4 and 5 at most. It worked on the same text and is the same model, so this does not validate the key.
 
 ## Limits
 
 - The coordinator saw the images reduced before writing the protocol.
+- Image 118 (4,687 x 3,423 pixels) was fetched by a declared program, not by the agent who ran the test. The two copyists were not shown the first five lines of its left page (a misplaced crop); the coordinator opened them: clear text, no number. Images 117 and 119 were not looked at.
 - All copyists and solvers are Claude agents. Hashes are local only.
 - In `verification/`, local folder names were taken out of the two instruction files and of `voisines.py`; the hashes in `GEL.txt` are those of the originals.
 - The second solver listed the file names of the working folder, without opening any file but its own.
@@ -68,8 +73,8 @@ Some fit without help from the clear words: *au-tri-che* (923-867-674), *du-ché
 
 ## Remaining gaps
 
-- A test of the key - blocker: workable; images 24 and 113, now copied at about 4,670 pixels, are not enough (4 passages of 8). Image 118 of the same volume, not opened at full size, or Gesandtschaft Wien 715, not looked at, may give the rest.
-- 45 numbers without a value (20 in the first three pieces, 25 more in images 24 and 113), among them seven letter-and-number names - blocker: too-short; each occurs once or twice in these five pieces.
+- A test of the key - blocker: workable; the three images kept out are used up and not enough (5 passages of 8). It needs new cipher pages: elsewhere in this volume, surveyed on small images only, or Gesandtschaft Wien 715, not looked at.
+- 52 numbers without a value (20 in the first three pieces, 25 more in images 24 and 113, 7 more in image 118), among them nine letter-and-number names - blocker: too-short; nearly all occur once or twice in these six pieces.
 
 ## Escalation
 
@@ -78,7 +83,7 @@ Some fit without help from the clear words: *au-tri-che* (923-867-674), *du-ché
 - [x] known-keys - the Bavarian keys in the repository and DECODE R9035-R9037 compared; none applies.
 - [ ] print - no edition found; Kramer 1997 not seen.
 - [x] key-rebuild - from the clear words of the time and from context.
-- [ ] retry - done with images 24 and 113, too few passages; image 118 remains.
+- [x] retry - done with images 24, 113 and 118 at full size: too few passages.
 
 ## Files
 
