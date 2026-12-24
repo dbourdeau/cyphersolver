@@ -4,7 +4,7 @@ Nationaal Archief, NL-HaNA 3.01.18 (papers of Grand Pensionary Gaspar Fagel) inv
 
 - **Report of the conference of 15 February 1675**, in French, sent from Vienna on 17 February and signed by Count Waldeck, Heemskerck and Hamel Bruyninx (scans 0203-0205): 701 numbers. Read: 146 of 151 cipher words. **Already known: printed in clear in 1867.**
 - **The Emperor to Count de Souches, Vienna, 20 July 1674**, extract in German (scans 0132-0134): 748 numbers. Read: 127 of 145. **Already known: a Dutch translation of the time lies next to it** (scans 0131-0132).
-- **Heemskerck, Graz, dated 2 October 1673**, in Dutch (scans 0055-0057): 93 numbers. Read in part: 14 of 21.
+- **Heemskerck, Graz, dated 2 October 1673**, in Dutch (scans 0055-0057): 93 numbers. Read in part: 15 of 21.
 
 The report sets out the allies' war plan for 1675: 155,000 men in five armies, three against France and two against Sweden. The count of what each ally had promised comes to 114,000, so 41,000 are missing, or 13,666 and a third for each of the three powers. The envoys think that neither the Emperor nor Spain can supply them.
 
@@ -52,7 +52,7 @@ The share is the longest common run of letters between decode and gloss, over th
 - Report, 151 cipher words, frozen key, no correction. Five are slips of the cipher clerk and count as holes: *separie* (separée), *vinnent* (viennent), *concq* (cincq), *quasante* (quarante), *empreur* (empereur). *Susmantionés* counts as a spelling. The sums in the report agree with one another: 30 + 30 + 45 + 50 = 155 thousand; 155,000 less 114,000 (in clear in the table) is 41,000; a third of that is 13,666 1/3 (the third is in clear).
 - German extract, 145 cipher words, same key, unchanged: 127 read. The holes are 6 name codes, 4 words where 81 has to be z (the frozen key had x), 6 clerk's slips (such as *itehen* for stehen) and 2 doubtful words. This was not a blind test: the key was known while copying, and the Dutch translation had been read. The check is the translation, which follows the reading sentence by sentence as far as it goes (it stops at "uijt mancquement").
 - The same translation gives four codes: 112 the Empire, 121 Lüneburg, 129 Münster, 201 Swedes. For 121 see "The same key in inv. 275". 120, a place or river, stays open.
-- Graz letter, 21 cipher words: 14 read. The holes are the codes 121, 113 (twice), 108, 82, 96 and the word *partye*, which has a blotted number.
+- Graz letter, 21 cipher words: 15 read. The holes are the codes 121, 113 (twice), 108, 82 and 96. The word *partye*, with an overwritten number, was a hole until 24 December 2026: see "Transcription doubts". With the glosses of inv. 275 for 113 and 121 it would be 18 of 21; 108, 82 and 96 stay open, so the letter is still read in part.
 - Second Claude agents transcribed all three pieces blind: all numbers the same (one deleted number on scan 0132 was read as valid).
 
 ## The same key in inv. 275
@@ -90,7 +90,7 @@ One detail does not fit well, and we leave it open: the neighbouring scans 0058-
 
 ## Transcription doubts
 
-- 57 (scan 0055, "partye", overwritten) - read: 57; checked: image, transcription; the second reader hesitates with 87. Left as a hole.
+- 57 (scan 0055, "partye", overwritten) - read: 57; checked: image, transcription; the second reader hesitates with 87. On 24 December 2026 two more Claude agents, without the key or any text, read this strip of the 5000 px image: both give 57 first (60 and 65%) and 87 second. The rule, hashed before (locally), was to accept 57 if both chose it. 87 is also above the letters of this key, which stop at 81. Now counted as read. Their copies, and the same check for `wolfsen1673` and `wijngaerden1673`, are in `verification/blind_2026-12-24/`.
 - 4 (scan 0204, "dannemarcq", blotted) - read: 4; checked: image, decode, transcription.
 - 56 (scan 0204, last number of "dannemarcq") - read: 56; checked: image, decode, transcription.
 - 51 (scan 0204, "corps") - read: 51; checked: image, decode, transcription; 57 is possible.

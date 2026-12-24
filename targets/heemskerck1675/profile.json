@@ -227,6 +227,12 @@
    "kind": "verification",
    "what": "Four letters of Hamel Bruyninx in the same key found in inv. 275 (1675-76), all deciphered at the time. They give 81 = z, 113 the Emperor, 121 the Elector of Brandenburg and ten more names. Counts not changed.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Overwritten number of the Graz letter (scan 0055) read blind by two more Claude agents on the 5000 px image: 57 first for both, 87 second. The word partye now counts: 15 of 21.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -250,7 +256,7 @@
   "fraction_read": 0.91,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "NOTES.md: 287 of 317 cipher words over the three pieces (146 of 151; 127 of 145; 14 of 21).",
+  "fraction_read_source": "NOTES.md: 288 of 317 cipher words over the three pieces (146 of 151; 127 of 145; 15 of 21).",
   "codes_open": {
    "open": 4,
    "total": 9,
@@ -298,18 +304,18 @@
    },
    {
     "doc": "1673-11-02",
-    "reading_review": {"grade": "B", "by": "PR review of #3308 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read the Dutch with its English: short pieces inside clear sentences; they construe, but three codes and one blotted word stay open. No clear text to check against. Image not opened in this review."},
+    "reading_review": {"grade": "B", "by": "PR review of #3500 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "Read the Dutch with its English: short pieces inside clear sentences; they construe (in de ..., om wederom in de partye van ... te komen), but three codes and two glossed ones stay open. No clear text to check against. The line with partye compared with the image of scan 0055: the overwritten number is best read 57."},
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "reading": "reading_1673_nl.md",
     "translation": "translation_en.md",
     "language": "nl",
     "state": "read in part",
-    "read_share": 0.667,
+    "read_share": 0.714,
     "cipher_words": 21,
-    "holes": 7,
+    "holes": 6,
     "cipher_markup": "*",
-    "note": "Six holes are name codes, one is a word with a blotted number.",
+    "note": "The six holes are codes (121, 113 twice, 108, 82, 96).",
     "summary": "Baron de Goes reports that the Elector of Brandenburg is inclined to return to the side of the Emperor; the Spaniards are wanted to break in earnest."
    }
   ],
