@@ -1,6 +1,6 @@
-# kopp1921no277: Viktor Kopp (Boris Stomonyakov) to Georgy Chicherin for Andrei Lezhava, Berlin to Moscow, 21 April 1921: SWET Radiogram Nr 277 on Swedish pilot Hultberg's Daimler aero-engine offer at 6,800 Swedish kronor versus Daimler's 68% cheaper direct offer of 65,000 marks (CAW-WBH I.301.8.660/4 pp. 3-4, catalogue 11261)
+# kopp1921no277: Viktor Kopp (Boris Stomonyakov) to Georgy Chicherin for Andrei Lezhava, Berlin to Moscow, 21 April 1921: SWET Radiogram Nr 277 on Swedish pilot Hultberg's Daimler aero-engine offer at 6,800 Swedish kronor versus Daimler's 68% cheaper direct offer of 6,500 marks (CAW-WBH I.301.8.660/4 pp. 3-4, catalogue 11261)
 
-Status: read in part (strict cipher-word share `47 / 70 = 67.14%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 21-column SWET Order `080`; `266 / 298 = 89.3%` exact scored digit pairs).
+Status: read in part (strict cipher-word share `48 / 70 = 68.57%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 21-column SWET Order `080`; `267 / 298 = 89.6%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -9,15 +9,15 @@ Recorded in `Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw)
 - **Clear heading:** `Berlin nr 338 w 140 21/4 - tschitscherin moskau - funkspruch nr 277 vom 21 april 1921 swet 40682`
 - **Clear closing:** `kopp - ar`
 
-Soviet Berlin trade representative Boris Stomonyakov (via Viktor Kopp) reports to Deputy Foreign Trade Commissar Andrei Lezhava that Platon Kerzhentsev in Stockholm relayed an offer from Swedish aviator Hultberg to supply 200-hp Daimler engines at 6,800 Swedish kronor, whereas Daimler directly quoted Berlin 65,000 German marks (68% cheaper), refuting Hultberg's claim of Moscow authorization and insisting German goods be procured directly through the Berlin mission.
+Soviet Berlin trade representative Boris Stomonyakov (via Viktor Kopp) reports to Deputy Foreign Trade Commissar Andrei Lezhava that Platon Kerzhentsev in Stockholm relayed an offer from Swedish aviator Hultberg to supply 200-hp Daimler engines at 6,800 Swedish kronor, whereas Daimler directly quoted Berlin 6,500 German marks (68% cheaper), refuting Hultberg's claim of Moscow authorization and insisting German goods be procured directly through the Berlin mission.
 
 ### Deciphered Russian Text (`reading.md`)
 
-> [Для] Лежавы. [Керженцев] сообщает будто [шведскии] [летчик] [Гульберг] получил согласие [Москвы] на покупку моторов и [предлагает] [даимлеровские] в [двести] [сил] по [шесть] [восемь] нуль [нуль] шведкрон. [Сам] Даимлер предложил их мне [в] шесть [пять] нуль нуль марок или на шесть [восемь] [процентов] дешевле. Я сообщил [Керженцеву] что по [словам] [фирмы] утверждения Гульберга не [соответствуют] [деиствительности] и что германские товары необходимо в интересах дела закупать в Германии непосредственно чрез нас. [Стомоняков].
+> [Для] Лежавы. [Керженцев] сообщает будто [шведскии] [летчик] [Гульберг] получил согласие [Москвы] на покупку моторов и [предлагает] [даимлеровские] в [двести] [сил] по [шесть] [восемь] нуль [нуль] шведкрон. [Сам] Даимлер предложил их мне [в] шесть [пять] нуль нуль марок или на шесть [восемь] [процентов] дешевле. Я сообщил [Керженцеву] что по [словам] [фирмы] утверждения Гульберга не [соответствуют] деиствительности и что германские товары необходимо в интересах дела закупать в Германии непосредственно чрез нас. [Стомоняков].
 
 ### English Translation (`translation.md`)
 
-> For Lezhava. Kerzhentsev reports that the Swedish pilot Hultberg allegedly received Moscow's agreement for the purchase of engines and is offering 200-horsepower Daimler engines at 6,800 Swedish kronor. Daimler itself offered them to me at 65,000 marks, or sixty-eight percent cheaper. I informed Kerzhentsev that according to the firm's statement Hultberg's assertions do not correspond to reality and that in the interests of the business German goods must be purchased in Germany directly through us. Stomonyakov.
+> For Lezhava. Kerzhentsev reports that the Swedish pilot Hultberg allegedly received Moscow's agreement for the purchase of engines and is offering 200-horsepower Daimler engines at 6,800 Swedish kronor. Daimler itself offered them to me at 6,500 marks, or sixty-eight percent cheaper. I informed Kerzhentsev that according to the firm's statement Hultberg's assertions do not correspond to reality and that in the interests of the business German goods must be purchased in Germany directly through us. Stomonyakov.
 
 
 ## 2. Cryptographic Framing, Dual Indicators, and Statistical Verification
@@ -35,7 +35,7 @@ Soviet Berlin trade representative Boris Stomonyakov (via Viktor Kopp) reports t
 
 ## Remaining gaps
 
-- 23 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 3-4 with no parallel NARA M316 or Moscow outgoing copy staged
+- 22 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 3-4 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 

@@ -1,6 +1,6 @@
 # lenin1921no183: Vladimir Lenin (via Georgy Chicherin) to Viktor Kopp and Yuri Lutovinov, Moscow to Berlin, 7 May 1921: SWET Radiogram Nr 183 ordering a visa for Grigory Shklovsky, rebuking Lutovinov for opposing a Politburo resolution, and instructing Kopp secretly to deliver Lenin's letter to Paul Levi and Clara Zetkin via Thomas (CAW-WBH I.301.8.660/4 pp. 104-105, catalogue 9094)
 
-Status: read in part (strict cipher-word share `52 / 79 = 65.82%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 20-column SWET Order `058`; `260 / 290 = 89.7%` exact scored digit pairs).
+Status: read in part (strict cipher-word share `56 / 79 = 70.89%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 20-column SWET Order `058`; `267 / 290 = 92.1%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -13,7 +13,7 @@ Personal secret telegram signed by Vladimir Lenin (transmitted via Chicherin as 
 
 ### Deciphered Russian Text (`reading.md`)
 
-> Прошу [немедленно] выдать [визу] [зампредставительства] [для] [Шкловского] прошу [Лутовинова] [прекратить] свою оппозицию которая и [незаконна] ибо есть решение [Политбюро] никем не [опротестованное] и неправильна по существу ибо никто не [выдвигает] Шкловского на высокие посты [но] [речь] идет [только] о [помощи] его семье и [использовании] [работника] [Абзац] [Прошу] Коппа спешно и секретно передать [Томасу] что [прошу] его мое [письмо] к Леви [и] [Цеткин] передать немедленно адресатам [причем] я просил бы [снять] с етого [письма] [копию] и [прислать] ее мне. [Ленин]
+> Прошу [немед]ле[нно] выдать ви[з]у [за]мпредстави[те]льства д[л]я [Ш]к[ло]вского прошу Луто[ви]нова пре[к]ратить свою оппозицию которая и незак[он]на ибо есть решение Политбюро никем не опротестова[нно]е и неправильна по существу ибо никто не выд[ви]гает Шкловского на высокие посты а ре[ч]ь идет то[лько] о по[мо]щи его семье и [и]спользовании [ра]ботника Абзац П[ро]шу Коппа спешно и секретно передать Томасу что прошу его мое [пи]сьмо к Леви и Цетки[н] передать немедленно адресатам при[ч]ем я просил бы с[н]ять с етого письм[а] копи[ю] и прис[лать] ее мне. Лени[н]
 
 ### English Translation (`translation.md`)
 
@@ -35,7 +35,7 @@ Personal secret telegram signed by Vladimir Lenin (transmitted via Chicherin as 
 
 ## Remaining gaps
 
-- 27 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 104-105 with no parallel NARA M316 or Moscow outgoing copy staged
+- 23 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 104-105 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 

@@ -107,7 +107,7 @@
     {
       "date": "2026-12-22",
       "kind": "sibling key",
-      "what": "Deciphered 506 payload digits via newly recovered 23-column SWET Order 073 permutation [7, 22, 1, 14, 18, 9, 15, 8, 0, 6, 4, 10, 11, 3, 17, 19, 21, 2, 16, 20, 13, 12, 5] (independently fitted via simulated annealing) and Craig Vander Galien's unchanged targets/swet1921/key.tsv table, recovering 33/47 exact Russian words (70.21%) and 231/253 exact scored pairs (91.3%).",
+      "what": "Deciphered 506 payload digits via newly recovered 23-column SWET Order 073 permutation [7, 22, 1, 14, 18, 9, 15, 8, 0, 6, 4, 10, 11, 3, 17, 19, 21, 2, 16, 20, 13, 12, 5] (independently fitted via simulated annealing) and Craig Vander Galien's unchanged targets/swet1921/key.tsv table, recovering 36/47 exact Russian words (76.60%) and 235/253 exact scored pairs (92.9%).",
       "result": "worked",
       "technique": [
         "simulated annealing",
@@ -128,7 +128,7 @@
     "class": "read in part",
     "key": "recovered",
     "method": "read with known key",
-    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged together with newly recovered 23-column SWET Order 073 permutation [7, 22, 1, 14, 18, 9, 15, 8, 0, 6, 4, 10, 11, 3, 17, 19, 21, 2, 16, 20, 13, 12, 5] (independently fitted via simulated annealing); 33 of 47 cipher words are exact (70.21%, 231/253 scored pairs exact = 91.3%, 0.0% unmarked differences).",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged together with newly recovered 23-column SWET Order 073 permutation [7, 22, 1, 14, 18, 9, 15, 8, 0, 6, 4, 10, 11, 3, 17, 19, 21, 2, 16, 20, 13, 12, 5] (independently fitted via simulated annealing); 36 of 47 cipher words are exact (76.60%, 235/253 scored pairs exact = 92.9%, 0.0% unmarked differences).",
     "contribution": [
       "transcription",
       "key recovered",
@@ -144,7 +144,7 @@
     "validation": {
       "date": "2026-12-22",
       "verdict": "pass",
-      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check via prefix-free reversible Latin encoding (33/47 exact words = 70.2%, 231/253 exact pairs = 91.3%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 8.00 / 10.06 / 10.20, 0/5000 exceedances)."
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check via prefix-free reversible Latin encoding (36/47 exact words = 76.6%, 235/253 exact pairs = 92.9%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 8.00 / 10.06 / 10.20, 0/5000 exceedances)."
     },
     "credits": [
       {
@@ -170,10 +170,10 @@
         "note": "Transcribed 112 groups from I_301_8_660_4.pdf pp. 4-6, aligned SWET counters and dual indicators, applied newly recovered 23-column SWET Order 073 permutation [7, 22, 1, 14, 18, 9, 15, 8, 0, 6, 4, 10, 11, 3, 17, 19, 21, 2, 16, 20, 13, 12, 5] (independently fitted via simulated annealing) with frozen swet1921/key.tsv, established the Russian reading and historical context, and built reversible-Latin replay and 5,000-trial controls (with AI assistance (Gemini))"
       }
     ],
-    "fraction_read": 0.7021,
+    "fraction_read": 0.766,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 23-column Order 073: 33 of 47 cipher words exact (70.21%), 14 marked/unread, 0 unmarked (231/253 scored pairs exact = 91.3%).",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 23-column Order 073: 36 of 47 cipher words exact (76.60%), 11 marked, 0 unmarked (235/253 scored pairs exact = 92.9%).",
     "key_file": [
       "key.tsv",
       "key.json"
@@ -190,15 +190,15 @@
         "translation": "translation.md",
         "language": "ru",
         "state": "read in part",
-        "read_share": 0.702128,
+        "read_share": 0.765957,
         "cipher_words": 47,
-        "holes": 14,
+        "holes": 11,
         "summary": "Deciphered via newly recovered 23-column SWET Order 073: Boris Stomonyakov writes personally to Andrei Lezhava complaining that telegrams enciphered by Narkomvneshtorg's cipher office suffer an unusually high rate of undecipherable groups due to the inexperience or carelessness of its cipher clerks and demanding strict instructions; a second paragraph from Mironov notifies Kantorovich and Sokolsky of a courier delivery on 23 April."
       }
     ],
     "gaps": [
       {
-        "item": "14 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet",
+        "item": "11 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet",
         "blocker": "illegible",
         "detail": "Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 4-6 with no parallel NARA M316 or Moscow outgoing copy staged"
       }

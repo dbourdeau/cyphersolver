@@ -1,19 +1,19 @@
 # lutovinov1921no349: Yuri Lutovinov to Georgy Chicherin, Berlin to Moscow, 10 May 1921: SWET Radiogram Nr 349 continuing Nr 348 on the Polish Government's staged Upper Silesian uprising, plan to proclaim a Polish-Silesian Republic east of the Oder with French and PPS (Biniszkiewicz) support, and Ambassador Wróblewski's London report (CAW-WBH I.301.8.660/4 pp. 118-120, catalogue 9100)
 
-Status: read in part (strict cipher-word share `60 / 87 = 68.97%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 23-column SWET Order `077`; `370 / 404 = 91.6%` exact scored digit pairs).
+Status: read in part (strict cipher-word share `62 / 87 = 71.26%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 23-column SWET Order `077`; `375 / 404 = 92.8%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
 Recorded in `Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF pp. 118-120` (`I_301_8_660_4.pdf`, PDF pp. 118-120):
 
-- **Clear heading:** `nr 182 berlin w 185 11/5 - tschitscherin moskau - funkspruch nr 349 vom 10 mai 1921 swet 04962`
-- **Clear closing:** `lutowinoff - ar`
+- **Clear heading:** `nr 102 berlin w 183 - tschitscherin moskau - funkspruch nr 349 vom 7 mai 1921 swet`
+- **Clear closing:** `- lutowinoff - ar`
 
 Deciphered across three archival pages (PDF pp. 118-120) via independently recovered (009 is in swet1921_latin/orders.tsv; 063 and 077 match Oranchak's 21 Dec 2026 orders) 23-column SWET Order 077: Yuri Lutovinov's dispatch Nr 349 of 10 May 1921 (continuing Nr 348 during the Third Silesian Uprising) reports intelligence that Warsaw staged the Upper Silesian insurrection to proclaim an independent Polish-Silesian Republic east of the Oder with conditional French backing and support from Polish Socialist Party Silesian leader Józef Biniszkiewicz after Polish envoy Władysław Wróblewski reported from London that the Allied Supreme Council was expected to award most of Upper Silesia to Germany.
 
 ### Deciphered Russian Text (`reading.md`)
 
-> Прод нмра три [четыре] восемь. Польпра [готово] за [всякую] цену не допустить к [возвращению] Германии восточного берега Одера и потому на [случаи] [неблагоприятного] [решения] [силезского] вопроса Польпра [решило] посредством инсценизации [национального] [восстания] [верхнесилезцев] [захватить] власть в [Версил] и прокламировать на [восточном] [берегу] Одера независимую [Польско] [Силезскую] республику. [Франпра] поддерживает при [некоторых] [условиях] етот план. П.П.С. имеющая в Версилезии сильные организации на месте со [своим] [лидером] [Биншкевичем] поддерживает ети [планы]. По [последним] сведениям лондонского посла Врублевского следует ожидать что Верховныи Совет [присудит] Германии громадную [часть] Версил. Прод след
+> Прод нмра три [четыре] восемь. Польпра [готово] за [всякую] цену не допустить к [возвращению] Германии восточного берега Одера и потому на [случаи] [неблагоприятного] решения [силезского] вопроса Польпра [решило] посредством инсценизации [национального] [восстания] верхнесилезцев [захватить] власть в [Версил] и прокламировать на [восточном] [берегу] Одера независимую [Польско] [Силезскую] республику. [Франпра] поддерживает при [некоторых] условиях етот план. П.П.С. имеющая в Версилезии сильные организации на месте со [своим] [лидером] [Биншкевичем] поддерживает ети [планы]. По [последним] сведениям лондонского посла Врублевского следует ожидать что Верховныи Совет [присудит] Германии громадную [часть] Версил. Прод след
 
 ### English Translation (`translation.md`)
 
@@ -35,7 +35,7 @@ Deciphered across three archival pages (PDF pp. 118-120) via independently recov
 
 ## Remaining gaps
 
-- 27 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 118-120 with no parallel NARA M316 or Moscow outgoing copy staged
+- 25 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 118-120 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 

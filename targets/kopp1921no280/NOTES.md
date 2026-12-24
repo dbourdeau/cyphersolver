@@ -1,6 +1,6 @@
 # kopp1921no280: Viktor Kopp (Boris Stomonyakov and Mironov) to Georgy Chicherin for Andrei Lezhava, Berlin to Moscow, 22 April 1921: SWET Radiogram Nr 280 rebuking Narkomvneshtorg's cipher department for careless encipherment errors and adding Mironov's courier dispatch notice (CAW-WBH I.301.8.660/4 pp. 4-6, catalogue 11262)
 
-Status: read in part (strict cipher-word share `33 / 47 = 70.21%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 23-column SWET Order `073`; `231 / 253 = 91.3%` exact scored digit pairs).
+Status: read in part (strict cipher-word share `36 / 47 = 76.60%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 23-column SWET Order `073`; `235 / 253 = 92.9%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -13,7 +13,7 @@ Deciphered via newly recovered 23-column SWET Order 073: Boris Stomonyakov write
 
 ### Deciphered Russian Text (`reading.md`)
 
-> Для [Лежавы] лично. Телеграммы зашифрованные шифротделом Наркомвнешторга дают необычаино высокии процент [нерасшифровывающихся] [групп] " что приходится отнести за счет [неопытности] или даже [небрежности] шифровальщиков. [Прошу] [настоятельно] дать вашему шифротделу самые [строгие] указания. Стомоняков. Абзац Канторовичу " [копия] Сокольскому [передаите] [Александре] [сапоги] высылаются [двадцать] третьяго [шофером]. Все в порядке. [Миронов].
+> Для Лежавы лично. Телеграммы зашифрованные шифротделом Наркомвнешторга дают необычаино высокии процент [нерасшифровывающихся] [групп] " что приходится отнести за счет [неопытности] или даже [небрежности] шифровальщиков. [Прошу] [настоятельно] дать вашему шифротделу самые строгие указания. Стомоняков. Абзац Канторовичу " [копия] Сокольскому [передаите] [Александре] сапоги высылаются [двадцать] третьяго [шофером]. Все в порядке. [Миронов].
 
 ### English Translation (`translation.md`)
 
@@ -35,7 +35,7 @@ Deciphered via newly recovered 23-column SWET Order 073: Boris Stomonyakov write
 
 ## Remaining gaps
 
-- 14 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 4-6 with no parallel NARA M316 or Moscow outgoing copy staged
+- 11 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 4-6 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 

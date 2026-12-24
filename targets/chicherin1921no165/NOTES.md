@@ -6,8 +6,8 @@ Status: read in part (strict cipher-word share `29 / 35 = 82.86%` on `docs/_repl
 
 Recorded in `Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF p. 87` (`I_301_8_660_4.pdf`, PDF p. 87):
 
-- **Clear heading:** `nr 13 moskau w 66 2/5 - kopp berlin - funkspruch nr 165 vom 2 mai 1921 swet 40682`
-- **Clear closing:** `tschitscherin - ar -`
+- **Clear heading:** `nr. 15 w 70 2/5 r. 17.50 kopp berlin maasen strasse neun - no 165 swet -`
+- **Clear closing:** `2/5 1921 no 2024/c - tschitscherin ar.`
 
 Foreign Commissar Georgy Chicherin wires Berlin (Nr 165 of 2 May 1921) for Soviet financier/diplomat Aaron Sheinman, complaining of having received no report since Sheinman's assumed arrival in Berlin and demanding immediate word on Viktor Kopp's recall departure and whether negotiations on the Soviet counter-draft agreement have opened.
 

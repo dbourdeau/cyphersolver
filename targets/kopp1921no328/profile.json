@@ -70,9 +70,9 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
+      "exists": "online",
       "found": "not found",
-      "where": "Checked all 115 dispatches in targets/swet1921/ (NOTES.md, profile.json, catalogue.tsv, wires.json, reserve.json), swet1921_latin, repository PRs/Issues, and DVP SSSR vol. IV; catalogue #9091 is absent from all prior solutions.",
+      "where": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (David Oranchak, 21 December 2026, linked from issue #3005)",
       "used": false
     },
     "inputs": [
@@ -107,7 +107,7 @@
     {
       "date": "2026-12-22",
       "kind": "sibling key",
-      "what": "Deciphered 462 payload digits via independently recovered (009 is in swet1921_latin/orders.tsv; 063 and 077 match Oranchak's 21 Dec 2026 orders) 21-column SWET Order 063 permutation [11, 18, 20, 10, 3, 9, 14, 15, 6, 19, 2, 5, 7, 8, 0, 16, 1, 4, 12, 17, 13] (independently fitted via simulated annealing) and Craig Vander Galien's unchanged targets/swet1921/key.tsv table, recovering 54/63 exact Russian words (85.71%) and 219/230 exact scored pairs (95.2%).",
+      "what": "Deciphered 462 payload digits via independently recovered (009 is in swet1921_latin/orders.tsv; 063 and 077 match Oranchak's 21 Dec 2026 orders) 21-column SWET Order 063 permutation [11, 18, 20, 10, 3, 9, 14, 15, 6, 19, 2, 5, 7, 8, 0, 16, 1, 4, 12, 17, 13] (independently fitted via simulated annealing) and Craig Vander Galien's unchanged targets/swet1921/key.tsv table, recovering 54/63 exact Russian words (85.71%) and 220/230 exact scored pairs (95.7%).",
       "result": "worked",
       "technique": [
         "simulated annealing",
@@ -128,7 +128,7 @@
     "class": "read in part",
     "key": "recovered",
     "method": "read with known key",
-    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged together with independently recovered (009 is in swet1921_latin/orders.tsv; 063 and 077 match Oranchak's 21 Dec 2026 orders) 21-column SWET Order 063 permutation [11, 18, 20, 10, 3, 9, 14, 15, 6, 19, 2, 5, 7, 8, 0, 16, 1, 4, 12, 17, 13] (independently fitted via simulated annealing); 54 of 63 cipher words are exact (85.71%, 219/230 scored pairs exact = 95.2%, 0.0% unmarked differences).",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged together with independently recovered (009 is in swet1921_latin/orders.tsv; 063 and 077 match Oranchak's 21 Dec 2026 orders) 21-column SWET Order 063 permutation [11, 18, 20, 10, 3, 9, 14, 15, 6, 19, 2, 5, 7, 8, 0, 16, 1, 4, 12, 17, 13] (independently fitted via simulated annealing); 54 of 63 cipher words are exact (85.71%, 220/230 scored pairs exact = 95.7%, 0.0% unmarked differences).",
     "contribution": [
       "transcription",
       "key recovered",
@@ -144,7 +144,7 @@
     "validation": {
       "date": "2026-12-22",
       "verdict": "pass",
-      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check via prefix-free reversible Latin encoding (54/63 exact words = 85.7%, 219/230 exact pairs = 95.2%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 6.28 / 8.44 / 8.24, 0/5000 exceedances)."
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check via prefix-free reversible Latin encoding (54/63 exact words = 85.7%, 220/230 exact pairs = 95.7%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 6.28 / 8.44 / 8.24, 0/5000 exceedances)."
     },
     "credits": [
       {
@@ -168,12 +168,18 @@
         "role": "solution",
         "date": "2026-12-22",
         "note": "Transcribed 101 groups from I_301_8_660_4.pdf pp. 75-76, aligned SWET counters and dual indicators, applied independently recovered (009 is in swet1921_latin/orders.tsv; 063 and 077 match Oranchak's 21 Dec 2026 orders) 21-column SWET Order 063 permutation [11, 18, 20, 10, 3, 9, 14, 15, 6, 19, 2, 5, 7, 8, 0, 16, 1, 4, 12, 17, 13] (independently fitted via simulated annealing) with frozen swet1921/key.tsv, established the Russian reading and historical context, and built reversible-Latin replay and 5,000-trial controls (with AI assistance (Gemini))"
+      },
+      {
+        "who": "oranchak",
+        "role": "prior solution",
+        "date": "2026-12-21",
+        "note": "David Oranchak published readings, transcripts, and column orders on 21 December 2026 (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen, issue #3005); our independent transcription and solve did not use that page."
       }
     ],
     "fraction_read": 0.8571,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 21-column Order 063: 54 of 63 cipher words exact (85.71%), 9 marked/unread, 0 unmarked (219/230 scored pairs exact = 95.2%).",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 21-column Order 063: 54 of 63 cipher words exact (85.71%), 9 marked, 0 unmarked (220/230 scored pairs exact = 95.7%).",
     "key_file": [
       "key.tsv",
       "key.json"

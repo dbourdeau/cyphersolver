@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "kopp1921no277",
-  "title": "Viktor Kopp (Boris Stomonyakov) to Georgy Chicherin for Andrei Lezhava, Berlin to Moscow, 21 April 1921: SWET Radiogram Nr 277 on Swedish pilot Hultberg's Daimler aero-engine offer at 6,800 Swedish kronor versus Daimler's 68% cheaper direct offer of 65,000 marks (CAW-WBH I.301.8.660/4 pp. 3-4, catalogue 11261)",
+  "title": "Viktor Kopp (Boris Stomonyakov) to Georgy Chicherin for Andrei Lezhava, Berlin to Moscow, 21 April 1921: SWET Radiogram Nr 277 on Swedish pilot Hultberg's Daimler aero-engine offer at 6,800 Swedish kronor versus Daimler's 68% cheaper direct offer of 6,500 marks (CAW-WBH I.301.8.660/4 pp. 3-4, catalogue 11261)",
   "documents": [
     {
       "id": "caw-660-4-p3-4",
@@ -70,9 +70,9 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
+      "exists": "online",
       "found": "not found",
-      "where": "Checked all 115 dispatches in targets/swet1921/ (NOTES.md, profile.json, catalogue.tsv, wires.json, reserve.json), swet1921_latin, repository PRs/Issues, and DVP SSSR vol. IV; catalogue #11261 is absent from all prior solutions.",
+      "where": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (David Oranchak, 21 December 2026, linked from issue #3005)",
       "used": false
     },
     "inputs": [
@@ -107,7 +107,7 @@
     {
       "date": "2026-12-22",
       "kind": "sibling key",
-      "what": "Deciphered 606 payload digits via 21-column SWET Order 080 permutation [12, 10, 9, 11, 8, 13, 7, 2, 6, 15, 19, 0, 1, 18, 16, 5, 17, 20, 3, 14, 4] and Craig Vander Galien's unchanged targets/swet1921/key.tsv table, recovering 47/70 exact Russian words (67.14%) and 266/298 exact scored pairs (89.3%).",
+      "what": "Deciphered 606 payload digits via 21-column SWET Order 080 permutation [12, 10, 9, 11, 8, 13, 7, 2, 6, 15, 19, 0, 1, 18, 16, 5, 17, 20, 3, 14, 4] and Craig Vander Galien's unchanged targets/swet1921/key.tsv table, recovering 48/70 exact Russian words (68.57%) and 267/298 exact scored pairs (89.6%).",
       "result": "worked",
       "technique": [
         "key-structure hypothesis"
@@ -127,7 +127,7 @@
     "class": "read in part",
     "key": "not applicable",
     "method": "read with known key",
-    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged together with 21-column SWET Order 080 permutation [12, 10, 9, 11, 8, 13, 7, 2, 6, 15, 19, 0, 1, 18, 16, 5, 17, 20, 3, 14, 4]; 47 of 70 cipher words are exact (67.14%, 266/298 scored pairs exact = 89.3%, 0.0% unmarked differences).",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged together with 21-column SWET Order 080 permutation [12, 10, 9, 11, 8, 13, 7, 2, 6, 15, 19, 0, 1, 18, 16, 5, 17, 20, 3, 14, 4]; 48 of 70 cipher words are exact (68.57%, 267/298 scored pairs exact = 89.6%, 0.0% unmarked differences).",
     "contribution": [
       "transcription",
       "sender or date identified"
@@ -142,7 +142,7 @@
     "validation": {
       "date": "2026-12-22",
       "verdict": "pass",
-      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check via prefix-free reversible Latin encoding (47/70 exact words = 67.1%, 266/298 exact pairs = 89.3%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 6.10 / 9.23 / 9.32, 0/5000 exceedances)."
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check via prefix-free reversible Latin encoding (48/70 exact words = 68.6%, 267/298 exact pairs = 89.6%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 6.10 / 9.23 / 9.32, 0/5000 exceedances)."
     },
     "credits": [
       {
@@ -166,12 +166,18 @@
         "role": "solution",
         "date": "2026-12-22",
         "note": "Transcribed 130 groups from I_301_8_660_4.pdf pp. 3-4, aligned SWET counters and dual indicators, applied 21-column SWET Order 080 permutation [12, 10, 9, 11, 8, 13, 7, 2, 6, 15, 19, 0, 1, 18, 16, 5, 17, 20, 3, 14, 4] with frozen swet1921/key.tsv, established the Russian reading and historical context, and built reversible-Latin replay and 5,000-trial controls (with AI assistance (Gemini))"
+      },
+      {
+        "who": "oranchak",
+        "role": "prior solution",
+        "date": "2026-12-21",
+        "note": "David Oranchak published readings, transcripts, and column orders on 21 December 2026 (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen, issue #3005); our independent transcription and solve did not use that page."
       }
     ],
-    "fraction_read": 0.6714,
+    "fraction_read": 0.6857,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 21-column Order 080: 47 of 70 cipher words exact (67.14%), 23 marked/unread, 0 unmarked (266/298 scored pairs exact = 89.3%).",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 21-column Order 080: 48 of 70 cipher words exact (68.57%), 22 marked, 0 unmarked (267/298 scored pairs exact = 89.6%).",
     "key_file": [
       "key.tsv",
       "key.json"
@@ -179,7 +185,7 @@
     "texts": [
       {
         "doc": "caw-660-4-p3-4",
-        "label": "Viktor Kopp (Boris Stomonyakov) to Georgy Chicherin for Andrei Lezhava, Berlin to Moscow, 21 April 1921: SWET Radiogram Nr 277 on Swedish pilot Hultberg's Daimler aero-engine offer at 6,800 Swedish kronor versus Daimler's 68% cheaper direct offer of 65,000 marks (CAW-WBH I.301.8.660/4 pp. 3-4, catalogue 11261)",
+        "label": "Viktor Kopp (Boris Stomonyakov) to Georgy Chicherin for Andrei Lezhava, Berlin to Moscow, 21 April 1921: SWET Radiogram Nr 277 on Swedish pilot Hultberg's Daimler aero-engine offer at 6,800 Swedish kronor versus Daimler's 68% cheaper direct offer of 6,500 marks (CAW-WBH I.301.8.660/4 pp. 3-4, catalogue 11261)",
         "transcription": [
           "transcription.txt"
         ],
@@ -188,15 +194,15 @@
         "translation": "translation.md",
         "language": "ru",
         "state": "read in part",
-        "read_share": 0.671429,
+        "read_share": 0.685714,
         "cipher_words": 70,
-        "holes": 23,
-        "summary": "Soviet Berlin trade representative Boris Stomonyakov (via Viktor Kopp) reports to Deputy Foreign Trade Commissar Andrei Lezhava that Platon Kerzhentsev in Stockholm relayed an offer from Swedish aviator Hultberg to supply 200-hp Daimler engines at 6,800 Swedish kronor, whereas Daimler directly quoted Berlin 65,000 German marks (68% cheaper), refuting Hultberg's claim of Moscow authorization and insisting German goods be procured directly through the Berlin mission."
+        "holes": 22,
+        "summary": "Soviet Berlin trade representative Boris Stomonyakov (via Viktor Kopp) reports to Deputy Foreign Trade Commissar Andrei Lezhava that Platon Kerzhentsev in Stockholm relayed an offer from Swedish aviator Hultberg to supply 200-hp Daimler engines at 6,800 Swedish kronor, whereas Daimler directly quoted Berlin 6,500 German marks (68% cheaper), refuting Hultberg's claim of Moscow authorization and insisting German goods be procured directly through the Berlin mission."
       }
     ],
     "gaps": [
       {
-        "item": "23 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet",
+        "item": "22 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet",
         "blocker": "illegible",
         "detail": "Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 3-4 with no parallel NARA M316 or Moscow outgoing copy staged"
       }

@@ -1,19 +1,19 @@
 # chicherin1921no184: Georgy Chicherin to Yuri Lutovinov for Fedorovsky, Moscow to Berlin, 9 May 1921: SWET Radiogram Nr 184 (Narkomtrud Nr 606) ordering liquidation of the technical-immigration commission and temporary suspension of immigration (CAW-WBH I.301.8.660/4 p. 99, catalogue 9103)
 
-Status: read in part (strict cipher-word share `29 / 39 = 74.36%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 22-column SWET Order `091`; `165 / 178 = 92.7%` exact scored digit pairs).
+Status: read in part (strict cipher-word share `31 / 39 = 79.49%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 22-column SWET Order `091`; `167 / 178 = 93.8%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
 Recorded in `Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF p. 99` (`I_301_8_660_4.pdf`, PDF p. 99):
 
-- **Clear heading:** `nr 106 moskau w 92 9/5 - lutowinoff berlin - funkspruch nr 184 vom 9 mai 1921 swet 28046`
-- **Clear closing:** `tschitscherin - ar -`
+- **Clear heading:** `nr 115 w 94 - berlin maassenstrasse neun lutowinov - nr 184 swet`
+- **Clear closing:** `- tschitscherin 8 mai 1921 nr 2184/s poz msp sk 0255`
 
 Moscow-to-Berlin SWET dispatch Nr 184 of 9 May 1921 relaying Narkomtrud instruction Nr 606 to Fedorovsky ordering the liquidation of the Berlin worker-immigration commission, temporary suspension of immigration into Soviet Russia, withholding of liquidation funds pending a written budget, and rejection of Eckardt's terms.
 
 ### Deciphered Russian Text (`reading.md`)
 
-> [Для] "Федоровского" от "[Наркомтруда]" комиссию [решено] ликвидировать иммиграцию [временно] [приостановить]. Об етом [сообщено] вам письмом от [двадцать] седьмого апреля. До [получения] от вас письменнои сметы на [ликвидацию] [кредит] переведен быть не может. Условия [Брока] "Екарта" неприемлемы. Нр [шестьсот] шесть
+> [Для] "Федоровского" от "[Наркомтруда]" комиссию [решено] ликвидировать иммиграцию [временно] [приостановить]. Об етом сообщено вам письмом от [двадцать] седьмого апреля. До [получения] от вас письменнои сметы на ликвидацию [кредит] переведен быть не может. Условия [Брока] "Екарта" неприемлемы. Нр [шестьсот] шесть
 
 ### English Translation (`translation.md`)
 
@@ -31,11 +31,13 @@ Moscow-to-Berlin SWET dispatch Nr 184 of 9 May 1921 relaying Narkomtrud instruct
 
 ## Transcription doubts
 
+- Re-checked disputed groups on p. 99: corrected joined `5`+`1` readings `57832 -> 51832` and `35770 -> 35170` (no crossbar on `1`), whereas `94388` (row 3, col. 2) and `80990` (row 7, col. 6) clearly ink `8` on the sheet (not `94308` or `00990`) and are retained as inked — read: as inked; checked: image, decode.
+
 - All 80 raw groups on PDF p. 99 stand intact with periodic counters 00025, 00050, 00075 at exact indices 25, 51, 77, matching dual indicators a=e=091 and b=c=356 (terminal zero fill = 4) under 22-column Order 091. All `10` word(s) affected by single-digit wireless slips or masked groups are explicitly bracketed in `reading.md` — read: as inked on Polish intercept sheet (bracketed in `reading.md`); checked: image, decode.
 
 ## Remaining gaps
 
-- 10 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf p. 99 with no parallel NARA M316 or Moscow outgoing copy staged
+- 8 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf p. 99 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 

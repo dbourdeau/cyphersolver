@@ -70,9 +70,9 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
+      "exists": "online",
       "found": "not found",
-      "where": "Checked all 115 dispatches in targets/swet1921/ (NOTES.md, profile.json, catalogue.tsv, wires.json, reserve.json), swet1921_latin, repository PRs/Issues, and DVP SSSR vol. IV; catalogue #9092 is absent from all prior solutions.",
+      "where": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (David Oranchak, 21 December 2026, linked from issue #3005)",
       "used": false
     },
     "inputs": [
@@ -166,12 +166,18 @@
         "role": "solution",
         "date": "2026-12-22",
         "note": "Transcribed 100 groups from I_301_8_660_4.pdf pp. 78-79, aligned SWET counters and dual indicators, applied 19-column SWET Order 053 permutation [1, 8, 4, 6, 12, 7, 13, 16, 0, 9, 10, 3, 2, 5, 14, 11, 15, 17, 18] with frozen swet1921/key.tsv, established the Russian reading and historical context, and built reversible-Latin replay and 5,000-trial controls (with AI assistance (Gemini))"
+      },
+      {
+        "who": "oranchak",
+        "role": "prior solution",
+        "date": "2026-12-21",
+        "note": "David Oranchak published readings, transcripts, and column orders on 21 December 2026 (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen, issue #3005); our independent transcription and solve did not use that page."
       }
     ],
     "fraction_read": 0.9545,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 19-column Order 053: 42 of 44 cipher words exact (95.45%), 2 marked/unread, 0 unmarked (227/230 scored pairs exact = 98.7%).",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 19-column Order 053: 42 of 44 cipher words exact (95.45%), 2 marked, 0 unmarked (227/230 scored pairs exact = 98.7%).",
     "key_file": [
       "key.tsv",
       "key.json"

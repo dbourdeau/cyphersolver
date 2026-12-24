@@ -1,19 +1,19 @@
 # kopp1921no292: Viktor Kopp (Mikhalsky) to Georgy Chicherin, Berlin to Moscow, 25 April 1921: SWET Radiogram Nr 292 (Mikhalsky Nr 97) on Polish War Minister Sosnkowski's resignation, General Sikorski's planned army reorganization, and Lithuanian instructions for the Brussels Conference (CAW-WBH I.301.8.660/4 pp. 59-60, catalogue 9086)
 
-Status: read in part (strict cipher-word share `45 / 66 = 68.18%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 28-column SWET Order `009`; `295 / 314 = 93.9%` exact scored digit pairs).
+Status: read in part (strict cipher-word share `50 / 66 = 75.76%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 28-column SWET Order `009`; `301 / 314 = 95.9%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
 Recorded in `Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF pp. 59-60` (`I_301_8_660_4.pdf`, PDF pp. 59-60):
 
-- **Clear heading:** `nr 362 berlin w 149 26/4 - tschitscherin moskau - funkspruch nr 292 25/4 swet 84622`
+- **Clear heading:** `nr 373 berlin w 149 - tschitscherin moskau - funkspruch nummer 292 - vom 25 april 1921 swet`
 - **Clear closing:** `kopp - ar -`
 
 Deciphered via independently recovered (009 is in swet1921_latin/orders.tsv; 063 and 077 match Oranchak's 21 Dec 2026 orders) 28-column SWET Order 009: Mikhalsky's intelligence report Nr 97 relayed by Kopp to Chicherin on 25 April 1921 detailing Polish War Minister Kazimierz Sosnkowski's impending resignation, French support for General Władysław Sikorski to reorganize the Polish Army along French General Staff plans, a Polish general's Paris credit mission, and pessimistic Polish Foreign Ministry intelligence on Lithuanian instructions for the League of Nations Brussels talks.
 
 ### Deciphered Russian Text (`reading.md`)
 
-> Нр. девяносто [семь] [Михальского]. По [сообщению] бюль Польминодела [военмин] "Сосновскии" подает [в] [отставку] на его место [французские] сферы [намечают] генерала "Сикорского" которому [будет] поручено [окончательно] реорганизовать Польармию по планам [фргенштаба]. [Генерал] "[Модель]" [на] днях [отправляется] в [Париж] чтобы там получить кредиты на [реорганизацию] Польармии. Дословно по [сведениям] [Минодела] [в] инструкции [литовскои] делегации отправившеися в Брюссель такого рода что нельзя ожидать положительных [результатов] от "[Брюсельскои]" конференции. Прод след.
+> Нр. девяносто [семь] Михальского. По [сообщению] бюль Польминодела [военмин] "Сосновскии" подает в [отставку] на его место [французские] сферы [намечают] генерала "Сикорского" которому [будет] поручено [окончательно] реорганизовать Польармию по планам [фргенштаба]. Генерал "[Модель]" на днях отправляется в [Париж] чтобы там получить кредиты на [реорганизацию] Польармии. Дословно по [сведениям] [Минодела] в инструкции [литовскои] делегации отправившеися в Брюссель такого рода что нельзя ожидать положительных [результатов] от "[Брюсельскои]" конференции. Прод след.
 
 ### English Translation (`translation.md`)
 
@@ -35,7 +35,7 @@ Deciphered via independently recovered (009 is in swet1921_latin/orders.tsv; 063
 
 ## Remaining gaps
 
-- 21 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 59-60 with no parallel NARA M316 or Moscow outgoing copy staged
+- 16 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 59-60 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 

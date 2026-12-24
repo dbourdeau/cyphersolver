@@ -6,8 +6,8 @@ Status: read in part (strict cipher-word share `49 / 57 = 85.96%` on `docs/_repl
 
 Recorded in `Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF pp. 125-126` (`I_301_8_660_4.pdf`, PDF pp. 125-126):
 
-- **Clear heading:** `nr 197 berlin w 125 13/5 - tschitscherin moskau - funkspruch nr 364 vom 12 mai 1921 swet 02084`
-- **Clear closing:** `lutowinoff - ar -`
+- **Clear heading:** `nr 170 berlin w 125 - čičerin moskau - funkspruch 364 vom 12 mai 1921 swet`
+- **Clear closing:** `- lutowinow ar -`
 
 Boris Stomonyakov (transmitted via Lutovinov as Berlin-Moscow SWET Nr 364 on 12 May 1921, cross-referencing his 3 May dispatch Nr 329, catalogue #6483) urgently asks Foreign Trade Commissar Leonid Krasin for the categories and approximate quantities of Russian export commodities available over the coming months ahead of an upcoming conference with German industrialists.
 

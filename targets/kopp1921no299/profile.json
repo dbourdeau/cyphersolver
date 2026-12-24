@@ -70,9 +70,9 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
+      "exists": "online",
       "found": "not found",
-      "where": "Checked all 115 dispatches in targets/swet1921/ (NOTES.md, profile.json, catalogue.tsv, wires.json, reserve.json), swet1921_latin, repository PRs/Issues, and DVP SSSR vol. IV; catalogue #9083 is absent from all prior solutions.",
+      "where": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (David Oranchak, 21 December 2026, linked from issue #3005)",
       "used": false
     },
     "inputs": [
@@ -166,12 +166,18 @@
         "role": "solution",
         "date": "2026-12-22",
         "note": "Transcribed 200 groups from I_301_8_660_4.pdf pp. 53-55, aligned SWET counters and dual indicators, applied 30-column SWET Order 040 permutation [3, 8, 26, 15, 4, 6, 11, 19, 27, 29, 20, 7, 14, 17, 2, 25, 12, 18, 21, 1, 16, 22, 24, 0, 23, 9, 10, 13, 5, 28] with frozen swet1921/key.tsv, established the Russian reading and historical context, and built reversible-Latin replay and 5,000-trial controls (with AI assistance (Gemini))"
+      },
+      {
+        "who": "oranchak",
+        "role": "prior solution",
+        "date": "2026-12-21",
+        "note": "David Oranchak published readings, transcripts, and column orders on 21 December 2026 (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen, issue #3005); our independent transcription and solve did not use that page."
       }
     ],
     "fraction_read": 0.7156,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 30-column Order 040: 78 of 109 cipher words exact (71.56%), 31 marked/unread, 0 unmarked (434/463 scored pairs exact = 93.7%).",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 30-column Order 040: 78 of 109 cipher words exact (71.56%), 31 marked, 0 unmarked (434/463 scored pairs exact = 93.7%).",
     "key_file": [
       "key.tsv",
       "key.json"

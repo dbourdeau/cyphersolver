@@ -70,9 +70,9 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
+      "exists": "online",
       "found": "not found",
-      "where": "Checked all 115 dispatches in targets/swet1921/ (NOTES.md, profile.json, catalogue.tsv, wires.json, reserve.json), swet1921_latin, repository PRs/Issues, and DVP SSSR vol. IV; catalogue #9100 is absent from all prior solutions.",
+      "where": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (David Oranchak, 21 December 2026, linked from issue #3005)",
       "used": false
     },
     "inputs": [
@@ -107,7 +107,7 @@
     {
       "date": "2026-12-22",
       "kind": "sibling key",
-      "what": "Deciphered 810 payload digits via independently recovered (009 is in swet1921_latin/orders.tsv; 063 and 077 match Oranchak's 21 Dec 2026 orders) 23-column SWET Order 077 permutation [5, 11, 0, 19, 12, 7, 9, 21, 15, 14, 2, 4, 6, 10, 16, 8, 18, 3, 20, 13, 17, 22, 1] (independently fitted via simulated annealing) and Craig Vander Galien's unchanged targets/swet1921/key.tsv table, recovering 60/87 exact Russian words (68.97%) and 370/404 exact scored pairs (91.6%).",
+      "what": "Deciphered 810 payload digits via independently recovered (009 is in swet1921_latin/orders.tsv; 063 and 077 match Oranchak's 21 Dec 2026 orders) 23-column SWET Order 077 permutation [5, 11, 0, 19, 12, 7, 9, 21, 15, 14, 2, 4, 6, 10, 16, 8, 18, 3, 20, 13, 17, 22, 1] (independently fitted via simulated annealing) and Craig Vander Galien's unchanged targets/swet1921/key.tsv table, recovering 62/87 exact Russian words (71.26%) and 375/404 exact scored pairs (92.8%).",
       "result": "worked",
       "technique": [
         "simulated annealing",
@@ -128,7 +128,7 @@
     "class": "read in part",
     "key": "recovered",
     "method": "read with known key",
-    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged together with independently recovered (009 is in swet1921_latin/orders.tsv; 063 and 077 match Oranchak's 21 Dec 2026 orders) 23-column SWET Order 077 permutation [5, 11, 0, 19, 12, 7, 9, 21, 15, 14, 2, 4, 6, 10, 16, 8, 18, 3, 20, 13, 17, 22, 1] (independently fitted via simulated annealing); 60 of 87 cipher words are exact (68.97%, 370/404 scored pairs exact = 91.6%, 0.0% unmarked differences).",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged together with independently recovered (009 is in swet1921_latin/orders.tsv; 063 and 077 match Oranchak's 21 Dec 2026 orders) 23-column SWET Order 077 permutation [5, 11, 0, 19, 12, 7, 9, 21, 15, 14, 2, 4, 6, 10, 16, 8, 18, 3, 20, 13, 17, 22, 1] (independently fitted via simulated annealing); 62 of 87 cipher words are exact (71.26%, 375/404 scored pairs exact = 92.8%, 0.0% unmarked differences).",
     "contribution": [
       "transcription",
       "key recovered",
@@ -144,7 +144,7 @@
     "validation": {
       "date": "2026-12-22",
       "verdict": "pass",
-      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check via prefix-free reversible Latin encoding (60/87 exact words = 69.0%, 370/404 exact pairs = 91.6%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 8.21 / 12.90 / 12.96, 0/5000 exceedances)."
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check via prefix-free reversible Latin encoding (62/87 exact words = 71.3%, 375/404 exact pairs = 92.8%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 8.21 / 12.90 / 12.96, 0/5000 exceedances)."
     },
     "credits": [
       {
@@ -168,12 +168,18 @@
         "role": "solution",
         "date": "2026-12-22",
         "note": "Transcribed 175 groups from I_301_8_660_4.pdf pp. 118-120, aligned SWET counters and dual indicators, applied independently recovered (009 is in swet1921_latin/orders.tsv; 063 and 077 match Oranchak's 21 Dec 2026 orders) 23-column SWET Order 077 permutation [5, 11, 0, 19, 12, 7, 9, 21, 15, 14, 2, 4, 6, 10, 16, 8, 18, 3, 20, 13, 17, 22, 1] (independently fitted via simulated annealing) with frozen swet1921/key.tsv, established the Russian reading and historical context, and built reversible-Latin replay and 5,000-trial controls (with AI assistance (Gemini))"
+      },
+      {
+        "who": "oranchak",
+        "role": "prior solution",
+        "date": "2026-12-21",
+        "note": "David Oranchak published readings, transcripts, and column orders on 21 December 2026 (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen, issue #3005); our independent transcription and solve did not use that page."
       }
     ],
-    "fraction_read": 0.6897,
+    "fraction_read": 0.7126,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 23-column Order 077: 60 of 87 cipher words exact (68.97%), 27 marked/unread, 0 unmarked (370/404 scored pairs exact = 91.6%).",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 23-column Order 077: 62 of 87 cipher words exact (71.26%), 25 marked, 0 unmarked (375/404 scored pairs exact = 92.8%).",
     "key_file": [
       "key.tsv",
       "key.json"
@@ -190,15 +196,15 @@
         "translation": "translation.md",
         "language": "ru",
         "state": "read in part",
-        "read_share": 0.689655,
+        "read_share": 0.712644,
         "cipher_words": 87,
-        "holes": 27,
+        "holes": 25,
         "summary": "Deciphered across three archival pages (PDF pp. 118-120) via independently recovered (009 is in swet1921_latin/orders.tsv; 063 and 077 match Oranchak's 21 Dec 2026 orders) 23-column SWET Order 077: Yuri Lutovinov's dispatch Nr 349 of 10 May 1921 (continuing Nr 348 during the Third Silesian Uprising) reports intelligence that Warsaw staged the Upper Silesian insurrection to proclaim an independent Polish-Silesian Republic east of the Oder with conditional French backing and support from Polish Socialist Party Silesian leader Józef Biniszkiewicz after Polish envoy Władysław Wróblewski reported from London that the Allied Supreme Council was expected to award most of Upper Silesia to Germany."
       }
     ],
     "gaps": [
       {
-        "item": "27 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet",
+        "item": "25 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet",
         "blocker": "illegible",
         "detail": "Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 118-120 with no parallel NARA M316 or Moscow outgoing copy staged"
       }
