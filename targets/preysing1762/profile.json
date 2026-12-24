@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "preysing1762",
- "title": "Munich to the Bavarian envoy in Paris, 1762 (BayHStA Gesandtschaft Paris 21): two letters deciphered at the time, key rebuilt from them and tested twice; a passage of 11 September without clear text decoded, not read",
+ "title": "Munich to the Bavarian envoy in Paris, 1762 (BayHStA Gesandtschaft Paris 21): two letters deciphered at the time, key rebuilt from them and tested, also on letters of 1761; a passage of 11 September without clear text decoded, not read",
  "documents": [
   {
    "id": "16 Jan",
@@ -202,14 +202,15 @@
   "tools": [
    "verification/outils/choix.py",
    "verification/outils/cle.py",
-   "verification/outils/mesure2.py"
+   "verification/outils/mesure2.py",
+   "verification/suite-paris20/outils/croise.py"
   ],
   "models": [
    "claude-opus-5-6"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-12-23",
-  "last_date": "2026-12-23"
+  "last_date": "2026-12-24"
  },
  "solution": [
   {
@@ -280,6 +281,35 @@
    ],
    "what": "Key extended with images 35 and 37 (131 grade A, 137 grade B values). Two values proposed from the context for 11 September, 249 and 321, are confirmed by the clear text of the time; 134, 889, 1034 and 563 do not occur there. 28 of 35 words sure: still decoded, not read.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "key.tsv, unchanged, on ten pages of five letters of June to October 1761 in the volume before (BayHStA, Gesandtschaft Paris 20), clear text between the lines, measured once: 89 of 107 grade A values of two letters or more in place (0.832), best of 5,000 permuted keys 0.402; same bar. Images only 900 pixels wide: 266 of 764 numbers copied alike without a doubtful figure.",
+   "result": "worked"
+  },
+{
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "The same key on a letter of November 1756 (Gesandtschaft Paris 15, images 300 right and 301 left): 17 of 26 (0.654), best permuted key 0.538. Bar not met: no claim that this letter uses the same code.",
+   "result": "failed"
+  },
+{
+   "date": "2026-12-24",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Two blind agents shared the clear text of 1761 among its numbers. Both give 252 instructions, 1034 ti, 134 co; one only gives 304 Londres and 563 ue. Images too small: provisional values kept apart, key.tsv and the count for 11 September unchanged.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -288,7 +318,7 @@
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Values cut from the clear text written between the lines of two letters, tested on one of them kept out, then applied to a passage without clear text.",
   "first_break": "unknown",
-  "key_evidence": "Tested key (verification/cle-test.tsv, letter of 26 February only): 35 of 39 grade A values in place on the letter of 16 January (0.897), best of 5,000 permuted keys 0.564. Key with both letters (verification/suite-035-037/cle-testee.tsv) on images 35 and 37, not used for it: 77 of 84 (0.917), best permuted key 0.393. Freeze local only. key.tsv adds images 35 and 37 and has no test of its own.",
+  "key_evidence": "Tested key (verification/cle-test.tsv, letter of 26 February only): 35 of 39 grade A values in place on the letter of 16 January (0.897), best of 5,000 permuted keys 0.564. Key with both letters (verification/suite-035-037/cle-testee.tsv) on images 35 and 37, not used for it: 77 of 84 (0.917), best permuted key 0.393. key.tsv, which adds images 35 and 37, on ten pages of 1761 from Gesandtschaft Paris 20, 900-pixel images: 89 of 107 (0.832), best permuted key 0.402; on a letter of 1756 from Paris 15 it failed, 17 of 26 (0.654) against 0.538. Freeze local only.",
   "contribution": [
    "transcription",
    "key recovered"
@@ -322,12 +352,22 @@
    {
     "item": "number 304 (a court or country) and the other 40 numbers without a value",
     "blocker": "workable",
-    "detail": "another glossed letter is needed; the rest of the volume was seen on small images only"
+    "detail": "glossed letters of 1761 in Gesandtschaft Paris 20 hold 252, 304, 563 and 1034, seen on 900-pixel images only; full-size images of 115, 165, 166 and 198 are needed"
    },
    {
     "item": "image 119, November 1762, another cipher",
     "blocker": "too-short",
     "detail": "43 numbers, clear text above three lines; too short for a key that can be tested"
+   },
+   {
+    "item": "Paris 20, images 220 right and 221 left, October 1761",
+    "blocker": "not-attempted",
+    "detail": "copied from small images, neither measured nor shared out; kept to test the longer key on full-size images"
+   },
+   {
+    "item": "Paris 15 (1756): letter of images 300-301, and Preysing's private letters in numbers up to 999",
+    "blocker": "workable",
+    "detail": "test failed on the first (17 of 26); on the second, two blind copies agree on 518 of 930 numbers only, under the bar set for trying a key; full-size images needed"
    },
    {
     "item": "strokes under the numbers",
