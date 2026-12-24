@@ -21028,6 +21028,40 @@
   },
   "puente1832": {
    "skip": "Not a DECODE record: CEHM-Carso I-2.5.340.1 has no DECODE or HCPortal record (searched 9 Nov 2026, known.py); nothing to correct. A new DECODE record with the 20 Dec 2026 reading (131 of 133 enciphered words) could be proposed when records can be added."
+  },
+  "henter1707": {
+   "writeup": "https://cyphersolver.com/henter1707.html",
+   "key": {
+    "file": "targets/henter1707/texts/mnl-g15-d80-f38_key.tsv",
+    "lang": "HU",
+    "how": "alphabet fixed by the contemporary interlinear decipherment on the leaf, checked on the sibling letters R533/R534"
+   },
+   "cite": "Benedek Láng, doctoral dissertation (C.Hen.01-03), https://real-d.mtak.hu/922/7/dc_758_13_doktori_mu.pdf",
+   "fields": {},
+   "records": {
+    "R496": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Decrypted",
+     "fields": {
+      "date": "8 July 1707",
+      "inline_plaintext": true,
+      "place": "Constantinople",
+      "sender": "Mihály Hentér",
+      "receiver": "Ferenc Rákóczi II"
+     },
+     "note": "A contemporary Hungarian decipherment is written between the cipher lines (inline plaintext, not flagged). Dated Constantinople, 8 July 1707 (not 1 January). One folio: letter on the recto, address on the verso. Same system as R533 (fol. 40) and R534 (fol. 46). The cipher was decoded sign by sign with the interlinear's alphabet (24 Dec 2026): 126 of 128 cipher words.",
+     "reading": [
+      {
+       "file": "decode_updates/decryptions/R496.txt"
+      }
+     ],
+     "transcription": [
+      "targets/henter1707/texts/mnl-g15-d80-f38_p1-2_cipher.tsv",
+      "targets/henter1707/texts/mnl-g15-d80-f38_p3-4_cipher.tsv"
+     ],
+     "sent": false
+    }
+   }
   }
  }
 }

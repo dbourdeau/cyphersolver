@@ -6,6 +6,9 @@
 # [x] (added 1 Dec 2026) = letters the reading gives where the key gives other letters or none, or beside a group the
 # reading leaves out (python docs/_replay.py mercier1761 lists each against the key; [n] and [?] are as above).
 # Measured: 771/818 code tokens valued (94.3%), 754/818 read as sense (92.2%, measure_sense.py).
+# Strict word count (24 Dec 2026, strict_count.py): 409 cipher words; 186 read (45.5%), i.e. every group under the word
+# valued A/B from the sibling's interlinear decipherment and nothing marked. Values taken from context in this letter
+# (source L in key1761.tsv) are not marked word by word here; strict_count.py counts each word that uses one as a hole.
 
 [img2]
 l1   Les vaisseaux[?] espagnols que vous nous aviés an-

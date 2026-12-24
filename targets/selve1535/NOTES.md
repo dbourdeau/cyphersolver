@@ -1,6 +1,6 @@
 # Georges de Selve (Venice) to Francis I, 1535–1536 — catalogue 178
 
-Status: read in part (strict word count, 20 Dec 2026: R4232 313 of 323 cipher words read, 96.9%, read; R3697 192 of 249, 77.1%, read in part; both 505 of 572, 88.3%; every open gap blocked from outside: illegible on the only film scan, or too short)
+Status: read in part (strict word count, 20 Dec 2026: R4232 313 of 323 cipher words read, 96.9%, read; R3697 192 of 249, 77.1%, read in part; both 505 of 572, 88.3%; every open gap blocked from outside: illegible on the only film scan, or too short; escalation pass 24 Dec 2026 moved nothing)
 
 22 Oct 2026, reading audit (George Lasry's test: can sentences be built and translated?): **read in part**. R4232
 reads as continuous French; R3697's unstruck cipher (f. 25r r03-r16, f. 25v L1-L5) reads with scattered holes.
@@ -159,6 +159,25 @@ unstruck part and decoded struck parts.
   Lemaitre's CTHS chapter studies Georges de Selve's Rome letters of 1537-38 to Georges d'Armagnac, outside these
   dates; web search finds no edition of the Venice letters of 1535-36. Scheurer's *Correspondance du cardinal Jean
   du Bellay* II (1535-36) is not online and was not seen.
+- [x] retry (24 Dec 2026, escalation pass by this project, push to 95%): recount first: no change to the word
+  rule's figures (R4232 313/323, R3697 192/249, both 505/572 = 0.883); 95% needs 544 words, 39 more, and the whole
+  unglossed struck block (about 32 words) would give only 537 (93.9%), so the bar cannot be reached without also
+  closing nearly every short gap. Imaging: the Gallica IIIF manifest of fr. 3091 (openapi.bnf.fr, 105 views) says
+  "Numérisation effectuée à partir d'un document de substitution", i.e. the microfilm: no colour image exists online.
+  The image server gives native pixels only for an explicit region size (`.../x,y,w,h/w,h/0/default.jpg`); `max`
+  and `pct:100` return half resolution. Re-read at native size: the C1 gloss after "amys" ("[..] [..] est grand du
+  Turq": "est" is visible, the group before it is not secured); the f. 25v margin lines 6-7 ("en luy on fait s[u?]
+  fond[..]", "contre ses ad[..]rs[..]", adversaires? cut by the next paragraph's flourish); f. 25r r05, r07, r11 and
+  f. 25v L5 end. Key rebuild by language model: every value set the key allows for the transcribed struck signs
+  enumerated and scored with `lang` fr-1530-despatches (no spaces): C2 tail (`W ɦ ‡ ot ω ot x z q ꝏ ot ‡ / ꝏ ʒ 7 ‡
+  ot ꝏ L 4 p / / ω ot`, about 62,000 combinations, between "ses amis et gran" and "avoit") and T3 after "la" (12
+  signs, between "on fait sus fond.. la" and "contre ses"): the best strings score about -2.6 a letter (French reads
+  -1.1 to -1.8) and make no words ("ddesesuairsecritesrcolles", "halecloelala"); the sign strings read under the
+  strike are not reliable enough to carry a reading. Print: web search again finds no edition of the Venice letters
+  of 1535; Hervey, *Holbein's Ambassadors* (1900), has a Selve chapter but its Heidelberg OCR host
+  (digi.ub.uni-heidelberg.de) is refused by this session's network allowlist (not seen; a biography, unlikely to
+  print these letters). No sign moved; figures unchanged. Blocker unchanged: the struck runs need a colour or
+  multispectral image of fr. 3091 f. 25 or the original (needs-physical-access).
 - [x] known-keys (20 Dec 2026): no other target in the repository uses Selve's cipher or has Selve as a
   correspondent (grep of targets/*/NOTES.md for Selve, Lavaur; rome1536, rangone1530 and the du Bellay targets use
   other ciphers).
