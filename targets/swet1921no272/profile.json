@@ -1,0 +1,160 @@
+{
+  "target": "swet1921no272",
+  "schema_version": 1,
+  "title": "Berlin–Moscow Swet radiogram 272 to Chicherin (1921-04-21)",
+  "documents": [
+    {
+      "id": "6457",
+      "read": "read in part",
+      "shelfmark": "CAW-WBH I.301.8.660 part 4, PDF p. 1, dispatch 272",
+      "date": "1921-04-21",
+      "year": 1921,
+      "country": "Germany",
+      "route": "Viktor Kopp (Berlin/Nauen) → Georgy Chicherin (Moscow)",
+      "language": "Russian",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 72,
+        "unit": "code groups"
+      },
+      "transcription": {
+        "by": "mixed"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "transposition"
+    ],
+    "summary": "SWET 1921 Russian dinome substitution table followed by irregular columnar transposition (order 090b, width 22, fill 1, 72 dinomes), identical to targets/swet1921/.",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "5",
+      "separation": "spaces"
+    },
+    "distinct_symbols": 100,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "Absent from targets/swet1921/catalogue.tsv, wires.json, and texts/."
+    },
+    "inputs": [
+      "images",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "tools": [
+      "Python (replay.py, control.py)"
+    ],
+    "models": [
+      "Google Gemini"
+    ],
+    "first_date": "2026-12-24",
+    "last_date": "2026-12-24"
+  },
+  "solution": [
+    {
+      "date": "2026-12-24",
+      "kind": "access",
+      "what": "Retrieved CAW-WBH I.301.8.660 part 4, PDF p. 1 via Wayback Machine.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "transcription",
+      "what": "Transcribed all 33 five-digit groups visually from high-resolution zoom of folio 420; identified 1 dropped group before the 25-group counter 00025.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "sibling key",
+      "what": "Decoded late indicator (090, 144), verified early indicator alignment with missing group at body position 3, and applied frozen swet1921 order 090b and dinome table unchanged.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "provenance": "contributed",
+    "class": "read in part",
+    "key": "recovered",
+    "method": "read with known key",
+    "method_basis": "Applied the published swet1921 decimal indicator table, transposition order 090b (width 22, fill 1), and fixed 100-entry Russian dinome table verbatim with zero refitting.",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "contribution": [
+      "transcription"
+    ],
+    "verification": [
+      "key confirms",
+      "statistical test",
+      "historical consistency"
+    ],
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-25",
+        "note": "Transcription of CAW-WBH I.301.8.660 part 4 p. 1 (folio 420), dropped-group g3 recovery, indicator verification, Russian reading, English translation, replay, and 5,000-permutation control, with Gemini"
+      },
+      {
+        "who": "bourdeau",
+        "role": "key or decipherment used",
+        "date": "2026-12-25",
+        "note": "Frozen SWET 1921 100-entry Russian dinome table (targets/swet1921/key.tsv) and transposition order 090b (targets/swet1921/wires.json)"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Four payload digits from one dropped 5-digit group at body position g3 (between 90711 and 60064) and one clerk/radio dinome slip (07->l in [va]mi)",
+        "blocker": "needs-physical-access",
+        "detail": "The Polish Torun intercept omits 1 of the 25 groups before counter 00025; recovering the dropped group literally requires a duplicate intercept sheet or Moscow NKID archive copy."
+      }
+    ],
+    "fraction_read": 0.705882,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "12 of 17 cipher words literal in reading_ru.md; 4 bracketed letters arise from the single dropped 5-digit group g3, and 1 dinome (лми for [ва]ми) is a reception/clerk slip.",
+    "texts": [
+      {
+        "doc": "6457",
+        "label": "Berlin–Moscow Swet radiogram 272 to Chicherin (1921-04-21)",
+        "state": "read in part",
+        "language": "ru",
+        "transcription": "ciphertext.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading_ru.md",
+        "translation": "translation_en.md",
+        "summary": "Kopp asks Chicherin whether Gustav Hilger pays for radiotelegrams sent from Moscow and how much, noting that Berlin pays around 100,000 per month.",
+        "cipher_words": 17,
+        "holes": 5,
+        "read_share": 0.705882
+      }
+    ],
+    "first_break": false
+  }
+}
