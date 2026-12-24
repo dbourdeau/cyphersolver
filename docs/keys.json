@@ -1,5 +1,22 @@
 {
  "keys": [
+  {"id": "k-ubermann1558", "label": "Barber surgeons’ sign alphabet, Heidelberg Cod. Pal. germ. 541, 556, 755", "kind": "rebuilt here", "by": "Tarruck Wheeler (with Claude Opus 5.6)", "year": 1558, "note": "23 signs, one for each letter, and a second alphabet from a 3 by 3 grid with dots. targets/ubermann1558/key.tsv."},
+  {"id": "k-shiba1900", "label": "Kana table of the Japanese military attaché at Peking, 1900: the iroha in columns of ten", "kind": "rebuilt here", "by": "Andrew Sabo (with Claude)", "year": 1900, "note": "Two figures for one kana, 69 signs from 02 to 88, 60 ends the message; 48 signs occur, 21 come from the rule only. targets/shiba1900/key.tsv."},
+  {"id": "k-wuerttemberg-batz1801", "label": "Württemberg diplomatic table filed with the Batz instruction, in use 1801", "kind": "archive key", "by": "Stuttgart chancery; copied in full by Brice Dudout", "year": 1801, "note": "HStA Stuttgart A 16 a Bü 402, images 12-25: code words of one and two letters, numbers 1-205 for letters and nulls, codes of three letters for names. targets/normann1801/key.tsv."},
+  {"id": "k-mazzini-cinquemaggio", "label": "Mazzini's verse key for Giuseppe Petroni, 1871: Manzoni, Il cinque maggio, lines 1-14 (line, letter)", "kind": "rebuilt here", "by": "warrofua with Claude", "year": 1871, "note": "No source names a key for this letter. warrofua found that a printed poem, Manzoni's Il cinque maggio, reads it; control.py tests the match. (issue #3602). targets/mazzini1871petroni/key.tsv."},
+  {"id": "k-mazzini-marco", "label": "Mazzini's number key for Raffaele Petroni ('Marco'), 1871: 26 letters of an unidentified text (number, letter)", "kind": "rebuilt here", "by": "warrofua with Claude", "year": 1871, "note": "Mazzini gave the same address in clear to G. Libertini on 25 December 1870 (vol. XC p. 204). warrofua set groups 1-7 against it and so recovered 24 key letters. (issue #3605). targets/mazzini1871marco/key.tsv."},
+  {"id": "k-mazzini-carmagnola", "label": "Mazzini's verse key: Manzoni, Il Conte di Carmagnola, chorus 'S'ode a destra', lines 1-6 (line, letter)", "kind": "contemporary key", "by": "Giuseppe Mazzini", "year": 1869, "note": "The key was known for other correspondents (Mario 1859, Venturini 1867, and the letter of issue #2778). warrofua found that it also reads this letter, for which no source names a key. (issue #3610). targets/mazzini1869bertani/key.tsv."},
+  {"id": "k-mazzini-ariosto41", "label": "Mazzini's verse key for Felice Dagnino, 1868-1869: Ariosto, Orlando furioso XLI 8 (line, letter)", "kind": "rebuilt here", "by": "warrofua with Claude", "year": 1868, "note": "No source names a key for these letters. warrofua found that one stanza of Ariosto reads them; control.py tests the match on the first letter and the second. (issue #3609). targets/mazzini1868dagnino/key.tsv."},
+  {"id": "k-mazzini-hawkes-letter", "label": "Mazzini's key for Emilie Hawkes, June 1856: the opening lines of the letter itself (line, letter)", "kind": "rebuilt here", "by": "warrofua with Claude", "year": 1856, "note": "The key text is the clear text of the same letter. warrofua found the line starts by testing where each line must begin for its numbers to give words; no other source was used for the key. (issue #3600). targets/mazzini1856hawkes/key.tsv."},
+  {"id": "k-huerta1901", "label": "Number key of Bernardo Reyes with Colonel Merodio, May 1901", "kind": "rebuilt here", "by": "Tarruck Wheeler (with Claude)", "year": 1901, "note": "Up to three neighbouring numbers for each letter; 73 is a word code, probably a rank. targets/huerta1901/key.tsv."},
+  {"id": "k-heidelberg844", "label": "Heidelberg Cod. Pal. germ. 844, f. 11r: signs of the oracle question", "kind": "rebuilt here", "by": "Tarruck Wheeler (with Claude Opus 5.6)", "year": 1550, "note": "15 signs, one for each letter; t and z rest on the sense. Year approximate (16th century). targets/heidelberg844/key.tsv."},
+  {"id": "k-guerra1911", "label": "Mexican War Ministry to Chihuahua, 1911 (“clave 2”): syllabary of 160 numbers", "kind": "rebuilt here", "by": "Bernardo Montalvo (with Claude)", "year": 1911, "note": "Letters, syllables and some words; 135 of 160 values known. targets/guerra1911/key.tsv."},
+  {"id": "k-fuero1876", "label": "Number key of Gen. Carlos Fuero with the Ministry of War, 1876", "kind": "rebuilt here", "by": "Feng-Yi (Hamilton) Wang (with Gemini)", "year": 1876, "note": "26 values, one number for each letter, 33 for ll. targets/fuero1876/key.tsv."},
+  {"id": "k-escudero1890", "label": "Clave nº 2 of Ignacio M. Escudero with Gen. Reyes, June 1890", "kind": "rebuilt here", "by": "Tarruck Wheeler (with Claude)", "year": 1890, "note": "28 values from DLI.12.2267.1 and its clear copy, four by the last-digit rule, one by the sense. targets/escudero1890/key.tsv."},
+  {"id": "k-colet1842", "label": "Page numbers of Louise Colet’s Poésies, 1842", "kind": "rebuilt here", "by": "Tarruck Wheeler (with Claude)", "year": 1842, "note": "Eleven page numbers of the same book; the small capital at the foot of the page is the letter. targets/colet1842/key.tsv."},
+  {"id": "k-cardenas1903", "label": "Number key of Bernardo Reyes with Governor Cárdenas, May 1903", "kind": "rebuilt here", "by": "Tarruck Wheeler (with Claude)", "year": 1903, "note": "13 letters known, from one sentence of 26 numbers; three rest on the sense. targets/cardenas1903/key.tsv."},
+  {"id": "k-canales1879", "label": "General Canales to the War Ministry, 1879: three rows of letters", "kind": "rebuilt here", "by": "Pablo Martínez Bernal (with Claude Opus 5.6)", "year": 1879, "note": "First figure 1, 3, 6: f h d i e a j g c b; 2, 4, 5: y ? v q x s ? z u t; 7, 8, 9: ? p m ? n ? r o ll l. targets/canales1879/key.tsv."},
+  {"id": "k-berriozabal1896", "label": "Number key of Gen. Berriozábal with Gen. Reyes, September 1896", "kind": "rebuilt here", "by": "Tarruck Wheeler (with Claude)", "year": 1896, "note": "34 numbers for 20 letters, up to three neighbouring numbers for each letter. targets/berriozabal1896/key.tsv."},
   {"id": "k-ralamb1657code2", "label": "Rålamb and Vellingk, 1657: code of numbers and drawn signs", "kind": "rebuilt here", "by": "Jakub Frąckiewicz, with Claude", "year": 1657, "note": "One number and one drawn sign for each letter; 22 numbers and 23 signs known. Rebuilt from the decipherment above the lines. The key fixed on images 50 and 52 scored 0.930 on image 51; three signs were then added and four values corrected. targets/ralamb1657code2/key.tsv."},
   {"id": "k-riedesel1672", "label": "Key on f. 4r of HStA Darmstadt D 4 Nr. 309/5", "kind": "contemporary key", "by": "unknown", "year": 1672, "note": "Numbers 1-90 for letters, three to five each; capital letters and signs for 27 names; six nulls. targets/riedesel1672/key_f4.tsv and nomenclator_f4.tsv."},
   {"id": "k-kroll785", "label": "Kroll's codebook of the Constantinople legation, NL-HaNA 1.02.20 inv. 785", "kind": "archive key", "by": "The Dutch legation at Constantinople", "year": 1785, "note": "About 3,945 numbers for words, syllables and letters, with blank entries as nulls. A second copy, without 1001-2000, is inv. 164. Values used: targets/dedem1788/key/kroll785_values.tsv and targets/panchaud1794/key.tsv."},
@@ -54,7 +71,7 @@
   {"id": "k-lunig1714-kassel", "label": "Lünig, Die Teutsche Reichs-Cantzley, part 2 (Leipzig 1714), as a book-cipher key", "kind": "contemporary key", "by": "Hesse-Kassel chancery; book identified by Viktor Kvant", "year": 1719, "note": "References by page, line, word and letter. The running header counts as line 1. targets/kassel1719/book_cipher_references.tsv."},
   {"id": "k-dedera1916", "label": "Antonie Dederová’s digits and strokes, 1914–1918", "kind": "rebuilt here", "by": "William L. L. Williams V (with Google Gemini and Anthropic Claude)", "year": 1916, "note": "Ten signs in clear Czech: 2 a, 3 e, 4 r, 5 s, 6 d or b, 8 h, crossed 8 k or g, strokes for l, n and m. Year uncertain, 1914-1918. targets/dedera1916/key.tsv."},
   {"id": "k-ahsedena1914-73p047", "label": "Diéguez–Estrada, 22 June 1916: four alphabets starting V, O, E, S", "kind": "rebuilt here", "by": "Bernardo Montalvo (with Claude)", "year": 1916, "note": "Numbers 1-26, 27-52, 53-78 and 79-100 (00 = 100), each a to z in order. Same build as aguilar1915b, other starting letters. targets/ahsedena1914/keys/73-p047.tsv."},
-  {"id": "k-diaz1911", "label": "Díaz and the War Ministry to General Hernández, 1910–1911 (“clave 1”): three rows of the alphabet", "kind": "rebuilt here", "by": "Bernardo Montalvo (with Claude)", "year": 1911, "note": "First figure 2, 6, 7: a to i; 3, 8, 9: j to q; 1, 4, 5: r to z; second figure the letter. ch, ll, ñ and rr are letters. targets/diaz1911/key.tsv."},
+  {"id": "k-diaz1911", "label": "President Díaz and General Hernández, 1910–1911 (“clave 1”): three rows of the alphabet", "kind": "rebuilt here", "by": "Bernardo Montalvo (with Claude)", "year": 1911, "note": "First figure 2, 6, 7: a to i; 3, 8, 9: j to q; 1, 4, 5: r to z; second figure the letter. ch, ll, ñ and rr are letters. targets/diaz1911/key.tsv."},
   {"id": "k-r5457", "label": "Letter on a truce or peace, very probably Gian Filippo Fieschi, 1455 or later (R5457)", "kind": "rebuilt here", "by": "Mikael Hammarlind (with Claude)", "year": 1455, "note": "58 geometric signs: two or three for most letters, word signs and nulls. Recovered from the ciphertext alone; the contemporary key sheet, found afterwards, has 40 of its 42 letter signs with the same letter. targets/r5457/key.tsv."},
   {"id": "k-albertoni97-fieschi1455", "label": "Cipher key with Gian Filippo Fieschi, 21 May 1455, Cremona, ms. Albertoni 97 (DECODE R2853, image P72 left)", "kind": "archive key", "by": "Milanese ducal chancery (register of keys, 1444-1466)", "year": 1455, "note": "Heading '1455 die 21 maij Mli / Cum M.co d. Johannephilippo de Flisco'. One to three signs a letter, signs for et, che, qua, como, non, per, nuy, vuy and la S. V.ra, a line of nulls and 17 names. Matched to R5457 by Mikael Hammarlind (issue #3333); the values of the signs used there are in targets/r5457/key_sheet.tsv."},
   {"id": "k-savona1478", "label": "Castellans of Savona, 1478 (R5549, R5544, slip of R5547)", "kind": "rebuilt here", "by": "Mikael Hammarlind (with Grok and Claude)", "year": 1478, "note": "One or two signs a letter, signs for et and per, and six signs for persons and things (m with a mark above) without a value. targets/savona1478/key.tsv."},
@@ -1159,7 +1176,7 @@
    "kind": "rebuilt here",
    "by": "Viktor Kvant, with AI agents",
    "year": 1645,
-   "note": "Recovered by annealing with a 17th-century German model on 1,838 groups of Riksarkivet R0001382 images 83R-84L and 63L-63R, no cribs; extended on the treaty pages 35 and 37 to 111 of 115 figures. Two held-out tests (RFC 3161): German 84R 0.808, Latin 79R 0.632, both validated. targets/torstenson1645/key.tsv."
+   "note": "Recovered by annealing with a 17th-century German model on 1,838 groups of Riksarkivet R0001382 images 83R-84L and 63L-63R, no cribs; extended on the treaty pages 35 and 37 to 111 of 115 figures. Two held-out tests (RFC 3161): German 84R 0.808, Latin 79R 0.632, both validated. Proposed on 24 Dec 2026, not in key.tsv: 3 = x, 102 = y instead of j, 219 = France, 900 = the Prince (key_additions_2026-12-24.tsv). targets/torstenson1645/key.tsv."
   },
   {
    "id": "k-horn1630",
@@ -8706,7 +8723,7 @@
    "kind": "rebuilt here",
    "by": "Craig Vander Galien with Claude, OpenAI Codex and Google Gemini",
    "year": 1723,
-   "note": "Letters, numbers, syllables and whole-word values; alphabet fitted on the first two pages of Azul 592 ff. 306-307, syllable and word values added from context and sealed before the glossed sheet f. 312 was consulted (46 of 56 predictions agree), then corrected from that gloss. Counts use the pre-gloss table (keys/592_PREGLOSS_KEY.json). targets/infantemanuel1723/keys/EXTENDED_STRICT_KEY.json."
+   "note": "Letters, numbers, syllables and whole-word values; alphabet fitted on the first two pages of Azul 592 ff. 306-307, syllable and word values added from context and sealed before the glossed sheet f. 312 was consulted (46 of 56 predictions agree), then corrected from that gloss. Counts use the table with the gloss values (keys/SHEET_D_VERIFIED_KEY.json) since 24 Dec 2026; before that the pre-gloss table (keys/592_PREGLOSS_KEY.json). targets/infantemanuel1723/keys/EXTENDED_STRICT_KEY.json."
   },
   {
    "id": "k-muller-ariste",
@@ -8738,7 +8755,7 @@
    "kind": "rebuilt here",
    "by": "Craig Vander Galien with AI tools",
    "year": 1537,
-   "note": "The 16-value core was rebuilt from seven figure strings with their Italian that Francesco Caglioti printed (Prospettiva 145, 2012, n. 165) from Serristori's dispatch of 16 Oct 1537; six fit exactly one of the 1,024 possible sets of single figures. Seven values added from the recto of the dispatch of 23 March 1538 (four editorial) and three tentative; the barred 49 and seven other groups have no value. The mission's own key sheet (ASF Cifrari II vol. III no. 455r) was not used. targets/serristori1538/key.tsv."
+   "note": "The 16-value core was rebuilt from seven figure strings with their Italian that Francesco Caglioti printed (Prospettiva 145, 2012, n. 165) from Serristori's dispatch of 16 Oct 1537; six fit exactly one of the 1,024 possible sets of single figures. Seven values added from the recto of the dispatch of 23 March 1538 (four editorial) and three tentative; the barred 49, five other barred groups and five groups without a bar have no value. The mission's own key sheet (ASF Cifrari II vol. III no. 455r) was not used. targets/serristori1538/key.tsv."
   },
   {
    "id": "k-niccolini-r4033",
@@ -10159,6 +10176,24 @@
   }
  ],
  "links": [
+  {"key": "k-ubermann1558", "target": "ubermann1558", "how": "rebuilt from", "note": "Key recovered from two words written in clear and three printed headings; 281 of 284 hidden words in three books."},
+  {"key": "k-swet1921", "target": "swet1921no272", "how": "read unchanged", "note": "Table and column order 090b unchanged; 13 of 17 cipher words."},
+  {"key": "k-shiba1900", "target": "shiba1900", "how": "rebuilt from", "note": "Key recovered from the ciphertext of the two telegrams alone; 58 of 60 cipher words."},
+  {"key": "k-wuerttemberg-batz1801", "target": "seckendorf1801", "how": "read unchanged", "note": "51 of 52 groups in the table; two other Württemberg tables (Normann autumn 1801, Abel 1797-99) tried and ruled out."},
+  {"key": "k-mazzini-cinquemaggio", "target": "mazzini1871petroni", "how": "rebuilt from", "note": "6 of 7 cipher words"},
+  {"key": "k-mazzini-marco", "target": "mazzini1871marco", "how": "rebuilt from", "note": "8 of 9 cipher words"},
+  {"key": "k-mazzini-carmagnola", "target": "mazzini1869bertani", "how": "read unchanged", "note": "6 of 6 cipher words"},
+  {"key": "k-mazzini-ariosto41", "target": "mazzini1868dagnino", "how": "rebuilt from", "note": "10 of 14 cipher words"},
+  {"key": "k-mazzini-hawkes-letter", "target": "mazzini1856hawkes", "how": "rebuilt from", "note": "7 of 7 cipher words"},
+  {"key": "k-huerta1901", "target": "huerta1901", "how": "rebuilt from", "note": "Key recovered from the ciphertext alone, partial; 16 of 23 cipher words."},
+  {"key": "k-heidelberg844", "target": "heidelberg844", "how": "rebuilt from", "note": "Key recovered from the ciphertext alone; 6 of 7 words."},
+  {"key": "k-guerra1911", "target": "guerra1911", "how": "rebuilt from", "note": "Key recovered from six other telegrams with their clear text; 303 of 314 cipher words."},
+  {"key": "k-fuero1876", "target": "fuero1876", "how": "rebuilt from", "note": "Values from three sibling telegrams with clear text; 3 of 5 cipher words exact, 31 of 32 numbers."},
+  {"key": "k-escudero1890", "target": "escudero1890", "how": "rebuilt from", "note": "Values from a sibling telegram with its clear copy; 3 of 6 cipher words."},
+  {"key": "k-colet1842", "target": "colet1842", "how": "rebuilt from", "note": "Key recovered from the ciphertext alone; 11 of 11 letters."},
+  {"key": "k-cardenas1903", "target": "cardenas1903", "how": "rebuilt from", "note": "Key recovered from the ciphertext alone, partial; 3 of 6 cipher words."},
+  {"key": "k-canales1879", "target": "canales1879", "how": "rebuilt from", "note": "Key recovered from two telegrams and their decipherments of the time; 75 of 76 cipher words."},
+  {"key": "k-berriozabal1896", "target": "berriozabal1896", "how": "rebuilt from", "note": "Key recovered from the ciphertext alone; 27 of 28 cipher words."},
   {"key": "k-ralamb1657code2", "target": "ralamb1657code2", "how": "rebuilt from", "note": "145 of 147 cipher words."},
   {"key": "k-riedesel1672", "target": "riedesel1672", "how": "read unchanged", "note": "60 of 72 places in five texts."},
   {"key": "k-kroll785", "target": "panchaud1794", "how": "read unchanged", "note": "93 of 95 words."},
@@ -10194,7 +10229,7 @@
   {"key": "k-eckert-book4", "target": "eckertsent1865", "how": "read unchanged", "note": "3 telegrams, 71 of 78 code words."},
   {"key": "k-eckert-book5", "target": "eckertsent1865", "how": "read unchanged", "note": "9 telegrams, 251 of 252 code words."},
   {"key": "k-eckert-book9", "target": "eckertsent1865", "how": "read unchanged", "note": "4 telegrams, 30 of 30 code words."},
-  {"key": "k-lasry-mackensen", "target": "athen1915", "how": "partial", "note": "Athens page order; 367 of 411 groups in five telegrams; two pages and two letter pairs added by the contributor"},
+  {"key": "k-lasry-mackensen", "target": "athen1915", "how": "partial", "note": "Athens page order; 624 of 698 groups in twelve telegrams; three pages and two letter pairs added by the contributor"},
   {"key": "k-martinez1920", "target": "alvarez1920", "how": "adapted", "note": "copy to Mastache, with a second number for each row and 25 also for i; 14 of 20 words"},
   {"key": "k-ferreiragil1916", "target": "ferreiragil1916", "how": "rebuilt from", "note": "Key recovered from the ciphertext alone; 36 of 68 words and 310 of 358 letters exact."},
   {"key": "k-muller-z139", "target": "figaro1890z", "how": "read unchanged", "note": "notice of 24 July 1890, headed only Z.; 5 of 5 cipher words"},
@@ -10217,7 +10252,7 @@
   {"key": "k-lunig1714-kassel", "target": "kassel1719", "how": "partial", "note": "41 of 96 references looked up; 55 of the letter of 1 October 1719 remain."},
   {"key": "k-dedera1916", "target": "dedera1916", "how": "rebuilt from", "note": "Key recovered from the ciphertext alone; 221 of 227 words."},
   {"key": "k-ahsedena1914-73p047", "target": "ahsedena1914", "how": "rebuilt from", "note": "Telegram of 22 June 1916: key recovered from the ciphertext alone; 20 of 20 cipher words."},
-  {"key": "k-diaz1911", "target": "diaz1911", "how": "rebuilt from", "note": "Key recovered from the ciphertext alone; 34 of 35 cipher words."},
+  {"key": "k-diaz1911", "target": "diaz1911", "how": "rebuilt from", "note": "Key recovered from the ciphertext of one telegram alone; 310 of 315 cipher words in nine telegrams."},
   {"key": "k-r5457", "target": "r5457", "how": "rebuilt from", "note": "Recovered from the ciphertext alone, before the key sheet was found; 113 of 127 cipher words."},
   {"key": "k-albertoni97-fieschi1455", "target": "r5457", "how": "read unchanged", "note": "Found after the key had been recovered; 112 of 117 cipher words with the values of the sheet."},
   {"key": "k-savona1478", "target": "savona1478", "how": "rebuilt from", "note": "Recovered from R5549 alone; gives R5544 and the slip without change. 401 of 442 cipher words."},
@@ -11094,7 +11129,7 @@
    "key": "k-torstenson1645",
    "target": "torstenson1645",
    "how": "rebuilt from",
-   "note": "6,338 of 6,358 groups in six enclosures of July 1645, German and Latin"
+   "note": "6,338 of 6,358 groups, German and Latin, July 1645; four further texts read with the key unchanged on 24 Dec 2026 (689 of 703 words)"
   },
   {
    "key": "k-horn1630",
@@ -17058,7 +17093,7 @@
    "key": "k-mazzini-adelchi3",
    "target": "mazzini1868lemmi",
    "how": "read unchanged",
-   "note": "Sinagra's 15 lines, matched to six letters of 1868-1872: 57 of 72 cipher words"
+   "note": "Sinagra's 15 lines, matched to eight letters of 1868-1872: 67 of 84 cipher words"
   },
   {
    "key": "k-mazzini-clarina",
@@ -17146,6 +17181,21 @@
   }
  ],
  "source_links": [
+  {"source": "s-cyphersolver", "key": "k-ubermann1558"},
+  {"source": "s-cyphersolver", "key": "k-shiba1900"},
+  {"source": "s-cyphersolver", "key": "k-mazzini-cinquemaggio"},
+  {"source": "s-cyphersolver", "key": "k-mazzini-marco"},
+  {"source": "s-cyphersolver", "key": "k-mazzini-ariosto41"},
+  {"source": "s-cyphersolver", "key": "k-mazzini-hawkes-letter"},
+  {"source": "s-cyphersolver", "key": "k-huerta1901"},
+  {"source": "s-cyphersolver", "key": "k-heidelberg844"},
+  {"source": "s-cyphersolver", "key": "k-guerra1911"},
+  {"source": "s-cyphersolver", "key": "k-fuero1876"},
+  {"source": "s-cyphersolver", "key": "k-escudero1890"},
+  {"source": "s-cyphersolver", "key": "k-colet1842"},
+  {"source": "s-cyphersolver", "key": "k-cardenas1903"},
+  {"source": "s-cyphersolver", "key": "k-canales1879"},
+  {"source": "s-cyphersolver", "key": "k-berriozabal1896"},
   {"source": "s-cyphersolver", "key": "k-ralamb1657code2"},
   {"source": "s-cyphersolver", "key": "k-buys1714"},
   {"source": "s-cyphersolver", "key": "k-rudolfaugust1683"},
@@ -20363,6 +20413,7 @@
   }
  ],
  "unlinked": {
+  "burtsev1900": "A number puzzle: the letters count as Church Slavonic numerals, and there is no key sheet (24 Dec 2026).",
   "wissbier1405": "Not a cipher: the row is the solution of the Josephus problem for thirty men counted by tens; no key exists.",
   "ernestomadero1911": "Read from the contemporary decipherment filed with the tape (CEHM-Carso CDLIV.2a.1910.19.89); the code book is not held and the aligned code values are taken from that decipherment. Only the signature, a Caesar shift of ten, was decoded from the tape.",
   "oddfellows1908": "A first-letter code: each letter is the initial of a word of the Odd Fellows degree names; there is no key table beyond the words themselves.",
@@ -20381,7 +20432,7 @@
   "milroy": "Stager Cipher No. 7 route grid published by Richard Bean (cryptiana, 2026); two runs checked here, no key file rebuilt or reused",
   "duben1764": "Not read: no key found for the May 1764 letter. Key table 219 (targets/duben1764/payne2026/key219.txt) is not this letter's key; it decodes the cipher groups of Schück's printed letter 143 (February 1771), see payne2026/KEY219_PROVENANCE.md (PR #185).",
   "carlos1903": "deciphered from the decodes of the time (the card m0060 and the ink decode on m0058); no key: only four group values follow from the repeats, and the codebook was not found",
-  "deboli1791": "Read from the contemporary decipherments (AGAD Zbiór Popielów 421); the code tables in targets/deboli1791/align are partial by-products of the alignment, and the keys (Zbiór Popielów 444, 451, 453, 454) are not online.",
+  "deboli1791": "Read from the contemporary decipherments (AGAD Zbiór Popielów 421), except despatch 019, read from the cipher with the partial 1791 table and key K4 of deboli1788; the code tables in targets/deboli1791/align are partial by-products of the alignment, and the keys (Zbiór Popielów 444, 451, 453, 454) are not online.",
   "smallwood1777": "Not a cipher: erased words marked with printer’s symbols; no key exists.",
   "garcilaso1498": "Not solved: no key fits the Garcilaso-cipher passages; the probable key (Garcilaso's 1496 letters, RAH Salazar A-11) is not online.",
   "reede1796": "Not solved: the 1796 Chiffre Litteral is a book code keyed to an unnamed printed text; no key read the passages.",
@@ -20479,6 +20530,8 @@
   "bourdeaux1806": "Read from the ministry's French clear copies, not by a key: no Berlin key of 1806-07 was recovered or rebuilt, and Dudout's St Petersburg table of 1808 (k-bourdeaux1808) reads isolated groups only (0.8302 and 0.8065, under 0.85)."
  },
  "tried": [
+  {"key": "k-diaz1911", "target": "guerra1911", "note": "Not the units table that President Díaz used with the same general (“clave 1”)."},
+  {"key": "k-canales1878", "target": "canales1879", "note": "Canales’s own key of 1878 does not fit the telegrams of 1879."},
   {"key": "k-ljs51-trees", "target": "arabe3048", "note": "The tree rule of LJS 51 applied to the 43 trees: no words."},
   {"key": "k-entick1776", "target": "carleton1782", "note": "Entick's dictionary (as for the Lees and for haldimand1783) screened against the 1782 word codes: excluded, the first number is not alphabetical inside a letter and the second is the first letter (key/books_tried.tsv)"},
   {
