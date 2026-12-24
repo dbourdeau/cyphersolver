@@ -1,0 +1,212 @@
+{
+ "schema_version": 1,
+ "target": "riedesel1672",
+ "title": "Number cipher sheet in the file on Riedesel's mission to Sweden, 1672-73 (HStAD D 4 Nr. 309/5), read in part with the key of the same file",
+ "documents": [
+  {
+   "id": "f5",
+   "read": "read in part",
+   "shelfmark": "Hessisches Staatsarchiv Darmstadt, D 4 Nr. 309/5, f. 5r (view 003)",
+   "date": "undated; file 1672-1673",
+   "year": 1672,
+   "country": "Holy Roman Empire",
+   "route": "unnamed writer -> unnamed addressee (file on Riedesel's mission to Sweden)",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear text found on the sheet or in views 000-011; the other views were not read here.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 98,
+    "distinct": 67,
+    "unit": "symbols",
+    "measured": true,
+    "file": "f5_ciphertext.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Claude (Opus 5.6) for Brice Dudout, 24 Dec 2026; a second agent copied the sheet blind (second_copy/copyA.txt)",
+    "image_quality": "good",
+    "notes": "Images 3500 x 2713 px. The two copies agree on every group; four signs are marked doubtful in one or both."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Numbers 1-90 for 23 letters and the doubles ff and ss, three to five numbers each, written in descending and ascending runs; capital letters and signs for 27 rulers, offices and states; six null signs; three-digit numbers, not in the key, stand between words.",
+  "symbol_kind": "digits and symbols",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "dots"
+  },
+  "distinct_symbols": 67,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true,
+   "max_per_vowel": 5,
+   "max_per_consonant": 5
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 27,
+   "kinds": [
+    "names",
+    "places",
+    "titles"
+   ],
+   "unread_groups": 0
+  },
+  "nulls": {
+   "present": true,
+   "count": 6
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "separator symbol",
+  "doubled_letters": "ff and ss have their own numbers; tt and rr are written with two numbers",
+  "notes": "The three-digit numbers as word dividers are inferred from f. 5r (13 of 13 between words) and f. 8r (150), not stated in the key."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The key is f. 4r of the same file; f. 3 is an inverse table of the same key in a later hand, so someone probably decoded the sheet before. No reading was found in the views seen, in the repository, in DECODE or by web search.",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "Brice Dudout directs the search in the Hessian archives and set the rules; Claude agents found the file, copied, decoded and read.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "f. 5r copied and hashed before the key was read in detail; then the key of f. 4r.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "what": "Key of f. 4r checked on the glossed word of f. 8r: 10 of 10 numbers agree (geistliche).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Rule hashed before decoding; 5000 shuffled keys: true key -2.524 per letter, best shuffled -4.027, none as good.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Blind second copy of f. 5r by another agent: same groups; the one sign that matters (58/38) is doubtful in both copies.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "what": "16 spelled words: 14 sure, 2 probable. With the two names written by one sign: 16 of 18 sure.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "literature search",
+   "what": "Repository, open pull requests, DECODE public search (Riedesel: no record), three web searches: no reading or edition found.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "method": "read with known key",
+  "method_basis": "Key on f. 4r of the same file.",
+  "key": "recovered",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.875,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md: 14 sure of 16 spelled words; 16 of 18 with the two names written by one sign",
+  "verification": [
+   "key confirms",
+   "matched control",
+   "contemporary decipherment"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "File found, key and sheet copied, decoded and read (Claude agents for Brice Dudout). The key itself is the archive's. Images: Hessisches Staatsarchiv Darmstadt.",
+    "date": "2026-12-24",
+    "source": "this folder"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "the second u of verrichtung (58 or 38)",
+    "blocker": "illegible",
+    "detail": "first figure doubtful on the 3500 px image; 58 gives the word"
+   },
+   {
+    "item": "the last word, written aeigen",
+    "blocker": "workable",
+    "detail": "31 (a) is clear; 32 (z) would give zeigen; faint later note below the number"
+   },
+   {
+    "item": "other cipher passages in the file",
+    "blocker": "not-attempted",
+    "detail": "only views 000-011 of 233 were looked at here; f. 8r decodes a letter that should be in the file"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f5",
+    "label": "Short message on the mission to Sweden (HStAD D 4 Nr. 309/5, f. 5r)",
+    "transcription": [
+     "f5_ciphertext.txt",
+     "second_copy/copyA.txt"
+    ],
+    "decryption": [
+     "decryption.txt"
+    ],
+    "language": "de",
+    "reading": "decryption.txt",
+    "translation": "reading.md",
+    "summary": "The writer wishes success with the King of Sweden, says the Chancellor of the Realm will help, and asks to be shown the way in a kind reply.",
+    "state": "read in part",
+    "read_share": 0.875
+   }
+  ],
+  "key_file": [
+   "key_f4.tsv",
+   "nomenclator_f4.tsv"
+  ],
+  "notes": "The rule and copies were hashed locally before decoding; the hashes were not published beforehand."
+ }
+}

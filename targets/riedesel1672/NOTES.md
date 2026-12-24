@@ -1,0 +1,37 @@
+# riedesel1672: number cipher in the file on Riedesel's mission to Sweden, 1672-73 (HStAD D 4 Nr. 309/5)
+
+Status: **read in part with the key of the same file**: 14 of 16 spelled words sure (87.5 %), 2 probable; 16 of 18 sure with the two names written by one sign. Not known in clear as far as we looked, but probably decoded before by a later reader (f. 3, below).
+
+## Source
+Hessisches Staatsarchiv Darmstadt, D 4 Nr. 309/5. The 19th-century-looking cover reads: "Acten, die Abschickung des Obristlieutenants Johann Riedesel zu Eisenbach aus Schweden und die Herreise der Prinzessin Magdalena Sybille, Landgräfin zu Hessen betr. 1672/1673".
+233 views on digitalisate-he.arcinsys.de. The images used here were taken on 24 Dec 2026 by another agent of ours with a declared program (`private-research-fetch/1.0`, 12 s or more between requests); this work made no request of its own. Size 3500 x 2713 px. No image is in this folder.
+
+| view | leaf | content |
+|---|---|---|
+| 001 | f. 3 | inverse table of the key, 1 z ... 90 n, in a later hand; some slips (33-36 are shifted by one against f. 4r) |
+| 002 | f. 4r | the key: letters, names, "Otiosa" (nulls) |
+| 003 | f. 5r | the cipher sheet, two paragraphs, no clear text |
+| 004 | f. 6, f. 7 | a slip of notes in clear on subsidies and Riedesel (not the clear of f. 5r); a cover: Riedesel's letter from Sweden, received 1 March 1673 |
+| 005 | f. 8r | a note decoding signs and one numeric word: 19 22 17 39 6 46 29 24 18 68 150 = "geistliche", glossed letter by letter |
+
+Views 000 to 011 were looked at (small size, except those above and 006-007). Views 012-232 were not read here: another agent is going through them.
+
+## What was done, in order (24 Dec 2026)
+1. f. 5r copied and hashed (`f5_ciphertext.txt`).
+2. Key and names of f. 4r copied (`key_f4.tsv`, `nomenclator_f4.tsv`). The 90 numbers are each used once.
+3. Rule written and hashed (`RULE.md`, `hashes.txt`), then `decode.py` run once. The words "Gott gebe" and "-verrichtung" had been recognised by eye before the rule was written; the test is not blind for them.
+4. f. 8r: 10 of 10 numbers agree with the key.
+5. 5000 shuffled keys: true key -2.524 per letter, best shuffled -4.027, mean -5.018 (sd 0.287).
+6. Another agent copied f. 5r, f. 8r and f. 4r without seeing our copies (`second_copy/`). f. 5r: same groups everywhere; the 58/38 of "verrichtung" is doubtful in both, with opposite first choices. f. 4r: same first choices everywhere. f. 8r: one difference in the clear words ("Holl" or "soll", line 7) and some signs left open. That agent says its copies of f. 8r and f. 4r may have been helped by the word "Geistliche" and by the number runs.
+
+To rerun: `python3 decode.py <text file>`. The score was made with the Wikisource text of Merian's *Topographia Hassiae* (1655), not included; without a file the script only decodes.
+
+## Not settled
+- "zeigen": the leaf has 31 (a), not 32 (z).
+- Three-digit numbers: all 13 stand between words, so probably word dividers. The key does not say so.
+- Some signs of the names list are hard to describe (`[?]` in `nomenclator_f4.tsv`). Two names seem to have the sign N (Mecklenburg, and Wolfenbüttel with a bar or correction).
+- Writer, addressee and date of f. 5r are not given on the leaf.
+- Hashes were kept locally and not published before the run.
+
+## Prior art (24 Dec 2026)
+The file is listed as a bare key in `research/sweep_2026-11_printed_editions_calendars/README.md`. No target, lead text or open pull request on it; no folder with the same key numbers. DECODE public search for "Riedesel": no record. Three web searches: no edition or decipherment found. Cryptiana's page of unsolved ciphers does not name Riedesel or Darmstadt. Not checked: Cryptiana's other pages, HCPortal, the literature on the Hesse-Darmstadt court, printed Riedesel family histories.
