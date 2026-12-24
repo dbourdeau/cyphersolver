@@ -1,0 +1,60 @@
+# NAP-CMP-23 step 3 controls v1.0. Metric as in every stage: mean log-prob per character of the decoded cipher words under lang model it-cinquecento.
+# Blind words are rebuilt from the stamped S3_decode files (blind_tokenised_A_v1.0.txt through the record's frozen decoder; blind_rawformat_v1.0.txt digits through common2.parse for B/C).
+# 5,000 class-preserving key shuffles (values permuted among 2-digit groups and among 4-digit groups) at seed 20261112 and at seed 7, on the blind decode.
+# Our first-pass true score is given beside it (same metric, frozen transcription). python3 -I controls_v1.0.py
+import sys, os, re, json, random, importlib.util
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, '..', 'S1_align')); import nap
+sys.path.insert(0, '/home/claude/cyphersolver'); from lang import lm
+os.chdir(HERE)
+m = lm.load('it-cinquecento')
+def load(path, keypath, name):
+    sys.argv = [path, keypath]; sys.path.insert(0, os.path.dirname(path))
+    spec = importlib.util.spec_from_file_location(name, path); mm = importlib.util.module_from_spec(spec); spec.loader.exec_module(mm)
+    sys.path.pop(0); return mm
+DEC = {}
+def decoder(rec):
+    s, key, raw, dec, tx, role = nap.REC[rec]
+    if dec not in DEC: DEC[dec] = load(dec, nap.KEYS[key], 'dec%d' % len(DEC))
+    return DEC[dec]
+SD = os.path.join(HERE, '..', 'S3_decode')
+def blind_tok_file(rec):
+    out = []; on = False
+    for ln in open(os.path.join(SD, 'blind_tokenised_A_v1.0.txt'), encoding='utf-8'):
+        if ln.startswith('#'): continue
+        if ln.startswith('['): on = ln[1:].split()[0] == rec
+        if on: out.append(ln)
+    p = os.path.join(os.environ.get('TMPDIR', '/tmp'), 'napctl_%s.txt' % rec); open(p, 'w').write(''.join(out)); return p
+def blind_bc_digits(rec):
+    pages = []; on = False
+    for ln in open(os.path.join(SD, 'blind_rawformat_v1.0.txt'), encoding='utf-8'):
+        if ln.startswith('#'): continue
+        if ln.startswith('['): on = ln[1:].split()[0] == rec; pages.append('') if on else None; continue
+        if on: pages[-1] += re.sub(r'[^0-9]', '', re.sub(r'\{[^}]*\}', '', ln))
+    return pages
+def text(ws, k): return ' '.join(x for x in (''.join((k.get(c) or '') for c in w).lower() for w in ws) if x)
+def score(ws, k):
+    t = lm.norm(text(ws, k), 'early'); return m.per_char(t) if len(t) > 3 else -9
+def shuffled_key(key, rng):
+    k2 = [c for c in key if len(c) == 2]; k4 = [c for c in key if len(c) == 4]
+    v2 = [key[c] for c in k2]; v4 = [key[c] for c in k4]; rng.shuffle(v2); rng.shuffle(v4)
+    k = dict(zip(k2, v2)); k.update(zip(k4, v4)); return k
+res = {}
+for rec in nap.ORDER:
+    s, key, raw, decp, tx, role = nap.REC[rec]
+    d = decoder(rec); K = d.key
+    if s == 'A':
+        p = blind_tok_file(rec)
+        wb = [[c[1] for c in x[1]] for h, u in d.parse(p) for x in d.words(u) if x[0] == 'w']; os.remove(p)
+        wo = [[c[1] for c in x[1]] for h, u in d.parse(tx) if h[1:].split()[0] == rec for x in d.words(u) if x[0] == 'w']
+    else:
+        import common2
+        wb = [[g for g in w if '!' not in g] for pg in blind_bc_digits(rec) for w in common2.parse(pg)]; wb = [w for w in wb if w]
+        wo = [[g for g, v in w if '!' not in g] for w in d.units(rec, skip_damaged=False)]; wo = [w for w in wo if w]
+    tb = score(wb, K); to = score(wo, K)
+    out = {'role': role, 'key': key, 'blind_true': round(tb, 4), 'ours_true': round(to, 4), 'blind_units': sum(len(w) for w in wb)}
+    for seed in (20261112, 7):
+        rng = random.Random(seed); sc = [score(wb, shuffled_key(K, rng)) for _ in range(5000)]
+        out['key_shuffle_seed_%d' % seed] = {'n': 5000, 'max': round(max(sc), 4), 'mean': round(sum(sc) / len(sc), 4), 'n_ge_true': sum(1 for x in sc if x >= tb), 'rank_of_true': 1 + sum(1 for x in sc if x > tb)}
+    res[rec] = out; print(rec, json.dumps(out), flush=True)
+json.dump(res, open('controls_v1.0.json', 'w'), indent=1)
