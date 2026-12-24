@@ -6,7 +6,7 @@
 Mj: Darauff geuß das ⟦leimen wasser⟧. Welches
 
 ## f117r.2
-Vor ⟦aufgangh der sonnen geschöpfet⟧ werden, Unnd sich
+Vor ⟦aufgangh der sonnen geschöpfet⟧ worden, Vndersich,
 
 ## f117r.2a
 (above line 3, over the blotted words) ⟦nicht gegen⟧
@@ -18,7 +18,7 @@ Das ist (blotted out) ⟦dem stram⟧. Sondern darvon. Und
 Der ⟦leimen [..]⟧ Wie auch das angeregte Wasser, unnd
 
 ## f117r.4a
-(above line 5, over the looped stretch) ⟦ihn [..]⟧
+(above line 5, over the looped stretch) ⟦ihn deme⟧
 
 ## f117r.5
 (overwritten with loops) ⟦zunemenden mon⟧. gesamlet werden. 3 Tage

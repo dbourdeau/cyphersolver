@@ -6,7 +6,7 @@
 ⟦mirren, safran⟧, Und ⟦aloepatico⟧. Und vonn
 
 ## f114r.2
-⟦zimetrinden⟧, außerab(?) Kraft nun ein solches Kompt, folgen wir De eorum generatione. …
+⟦zimetrinden⟧, auß was Kraft nun ein solches Kompt, setzen wir De eorum generatione, Und Signieren hie an Den Process. Und Lassen also
 
 ## f114r.3
 auß seinem anfang. R. ⟦mirre, aloepatico⟧.
@@ -15,4 +15,4 @@ auß seinem anfang. R. ⟦mirre, aloepatico⟧.
 ⟦croci, cinamomi⟧. Ana j. quart. Thue es in
 
 ## f114r.5
-ein ⟦pellican⟧, in ⟦arena⟧, Las ascendire(n?) ein auf dz wenigst zwen monat, …
+ein ⟦[p]ellican⟧, in ⟦arena⟧, Las ascendire(n?) ein auf dz wenigst zwen monat, …

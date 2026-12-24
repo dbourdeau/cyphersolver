@@ -12,7 +12,7 @@
 Las also ⟦diegeriren⟧ in ⟦fimo. equino⟧
 
 ## f114v.5
-auf ein monat, so wirt ein ⟦wasser⟧ darauß, das …
+auf ein monat, so wirt ein ⟦wasser⟧ darauß, dasselbig Separir purum ab Impuro, Dan nim dz purum, und
 
 ## f114v.7
 ⟦coagulirs, in, lapidem⟧, dem selben
@@ -24,7 +24,7 @@ auf ein monat, so wirt ein ⟦wasser⟧ darauß, das …
 scheidt im widerumb darvon, Und las ⟦solviren⟧
 
 ## f114v.10
-Super ⟦marmor⟧, so wirst ein ⟦liquor⟧ darauß, In dem alle Zeichen geschehen. …
+Super ⟦marmor⟧, so wirst ein ⟦liquor⟧ darauß, In dem alle Zeichen gesehen. …
 
 ## f114v.15
 R. Smaragd Klein geriben ʒ 1 calcinirt ⟦in. sale⟧
@@ -39,7 +39,7 @@ R. Smaragd Klein geriben ʒ 1 calcinirt ⟦in. sale⟧
 hermetis, setz in dz blos Δ, mit ⟦blossen. glas⟧, Die
 
 ## f114v.19
-materia in den ⟦hohe⟧. (struck through by the writer:) ⟦schben⟧ ⟦schweben⟧,
+materia in der ⟦hohe⟧. (struck through by the writer:) ⟦schben⟧ ⟦schweben⟧,
 
 ## f114v.20
-⟦und. nicht den boden⟧ berüren, also lang bis es von den Spiritualischen art, zu boden felt.
+⟦und. nicht den boden⟧ berüren, also lang bis es von der Spiritualischen art, zu boden felt, In ein Corpus, …

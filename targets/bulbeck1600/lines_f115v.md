@@ -15,13 +15,13 @@ darnach setz die ⟦addizion. monarchie. in equali⟧
 ⟦pondere⟧, las also diegeriren, In ⟦einem. auf, den⟧
 
 ## f115v.5
-⟦andern monat⟧, nach disem nim die materiam distilir auß dem Vass herüber, …
+⟦andern monat⟧, nach disem nim die materiam distilir eß per Vass herüber, …
 
 ## f115v.6
 R. Im namen des herren iij, Und separier darvon, ⟦purum⟧
 
 ## f115v.7
-⟦ab, impuro⟧, Denselbigen nach las. ⟦reverberire⟧
+⟦ab, impuro⟧, Demselbigen nach las. ⟦reverberire⟧
 
 ## f115v.8
 ⟦usque, in albedinem, die. sublimier⟧ durch
@@ -30,7 +30,7 @@ R. Im namen des herren iij, Und separier darvon, ⟦purum⟧
 den ⟦salmiac⟧, so lang biß. ⟦resolviert⟧ wirt,
 
 ## f115v.10
-Dz ⟦coagulir⟧ und ⟦resolviers⟧ wider, Darnach setz
+Dz ⟦coagulir⟧ und ⟦resolviers⟧ wider, Demnach setz
 
 ## f115v.11
 in ein ⟦pellican⟧. Las ⟦diegeriren⟧ auf ein ⟦mona[t]⟧

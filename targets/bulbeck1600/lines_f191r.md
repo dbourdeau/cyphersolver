@@ -6,10 +6,10 @@
 Nim C: ⟦vitriol⟧, geuß so darüber so viel
 
 ## f191r.2
-⟦gebrandten wein⟧, Vitriol, bis es …
+⟦gebrandten wein⟧, Vitriol, bis er bedeckt würdt, Darnach distilier es … bis alles herauß geflossen ist. Demnach zeuch dz Öll, von
 
 ## f191r.3
-dem ⟦gebranden wein⟧, Durch AB: Unnd distilier …
+dem ⟦gebranden wein⟧, Durch MB: Unnd distilier Das Öll noch ein mal, … Stelle dz Öll
 
 ## f191r.4
-Stelle dz Oel ⟦an die sonnen⟧, Wol zusammen vermacht …
+⟦an die sonnen⟧, Wol zusammen vermacht …

@@ -3,7 +3,7 @@
 <!-- One block per line of transcription.txt that has cipher words. A word that runs on into the next line is given whole on the line where it begins. -->
 
 ## f118r.1
-… Oder ⟦drei tage⟧ (ta- ends the row; -ge. begins the next)
+Der Kranke soll diß ⟦drei tage⟧ (ta- ends the row; -ge. begins the next)
 
 ## f118r.2
 ⟦nach dem⟧

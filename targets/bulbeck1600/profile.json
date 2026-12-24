@@ -201,7 +201,7 @@
     "source": "No decipherment on or with the page; the catalogue (Broszinski 2011, via the Handschriftenportal) gives none."
    },
    "length": {
-    "tokens": 124,
+    "tokens": 123,
     "unit": "symbols",
     "file": "transcription.txt",
     "measured": true
@@ -268,10 +268,10 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "found": "not found",
+   "exists": "online",
+   "found": "after reading",
    "used": false,
-   "where": "Catalogue 11859 vetting (21 Dec 2026): DECODE harvest, Cryptiana, GL.htm, Broszinski 2011 and the HistoCrypt survey of alchemical cryptography give no reading. No key on the pages. F. 212r (named in the catalogue note) carries two rows of a different sign alphabet with no letter values; it is not this cipher and was not used."
+   "where": "Matthew Kennedy, \"Paleographic Cryptanalysis, Diplomatic Edition, and Cross-Codex Key Analysis of Early Modern Hessen-Kassel Alchemical Ciphers\" (preprint, Zenodo, 26 Nov 2026, https://doi.org/10.5281/zenodo.24574566, CC BY 4.0): a key of 17 sign classes found from the signs of the same eight folios, and a partial reading. Not known here and not used: the maintainers pointed to it in their second review of PR #3317 (23 Dec 2026), after this key and reading were made; the catalogue vetting of 21 Dec 2026 (DECODE harvest, Cryptiana, GL.htm, Broszinski 2011, the HistoCrypt survey of alchemical cryptography) had found no reading. Compared in NOTES.md, \"Earlier work\". F. 212r (named in the catalogue note) carries two rows of a different sign alphabet with no letter values; it is not this cipher and was not used."
   },
   "inputs": [
    "images",
@@ -288,7 +288,7 @@
    "Anthropic Claude (agent): transcription, solve, reading, this folder"
   ],
   "first_date": "2026-12-22",
-  "last_date": "2026-12-23"
+  "last_date": "2026-12-24"
  },
  "solution": [
   {
@@ -348,13 +348,22 @@
    "result": "worked"
   },
   {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "After the maintainers' second review: at the scans, the first sign of pellican (f. 114r) is the m-sign, so the key gives mellican, a slip of the writer, read [p]ellican; the correction above f. 117r line 5 has four signs, deme, which closes a hole (ihn deme zunemenden mon); the sign after leimen (f. 117r line 4) has the 4-head of l with a second bar and stays a hole. The clear text the reviewer named was checked at the scans and corrected (ff. 105r, 114r, 114v, 115v, 117r, 118r, 191r), the English changed to match, and the count, replay and validation rerun. Matthew Kennedy's earlier preprint is named and compared (NOTES.md).",
+   "result": "worked"
+  },
+  {
    "date": "2026-12-23",
    "kind": "verification",
    "technique": [
     "statistical test",
     "language-model scoring"
    ],
-   "what": "Statistical validation (docs/_validate.py): 1011 tokens, 27 types, de-1500s order 4: reading -2.516 per letter; random keys -7.295 (z 6.7); key annealed onto shuffled ciphertext best -4.182 (mean -4.229, z 46.3); annealer on the real text -2.5. Verdict: pass.",
+   "what": "Statistical validation (docs/_validate.py): 1015 tokens, 27 types, de-1500s order 4: reading -2.511 per letter; random keys -7.296 (z 6.7); key annealed onto shuffled ciphertext best -4.136 (mean -4.214, z 31.3); annealer on the real text -2.496. Verdict: pass.",
    "result": "worked"
   }
  ],
@@ -363,36 +372,37 @@
    "date": "2026-12-23",
    "model": "de-1500s",
    "file": "validation.tsv",
-   "tokens": 1011,
+   "tokens": 1015,
    "types": 27,
-   "tokens_per_type": 37.44,
-   "score": -2.516,
+   "tokens_per_type": 37.59,
+   "score": -2.511,
    "nulls": {
     "random keys": {
      "n": 200,
-     "mean": -7.295,
-     "sd": 0.71,
+     "mean": -7.296,
+     "sd": 0.709,
      "max": -5.344,
      "z": 6.7,
      "p": 0.005
     },
     "shuffled refit": {
      "n": 6,
-     "mean": -4.229,
-     "sd": 0.037,
-     "max": -4.182,
-     "z": 46.3,
+     "mean": -4.214,
+     "sd": 0.054,
+     "max": -4.136,
+     "z": 31.3,
      "p": 0.1429
     }
    },
-   "power": -2.5,
+   "power": -2.496,
    "verdict": "pass",
-   "notes": "claimed per-occurrence score -2.516; polyphony 0.0; 18 unread tokens left out; annealer on the real text from random keys reached -2.5. The de-1500s corpus (de-dta-1470-1610) could not be fetched from deutschestextarchiv.de in the sandbox; the model was built from 87 of its 145 DTA texts taken from the DTA CSV mirror in github.com/alexanderboxer/voynich-attack (corpora/german/DTA), so the scores may differ slightly from a run with the full corpus. Variant shapes (Θ, ● for h; ɥ for a; b for b) are their own rows of key.tsv and so their own types here; two dots over a sign are left out."
+   "notes": "claimed per-occurrence score -2.511; polyphony 0.0; 13 unread tokens left out; annealer on the real text from random keys reached -2.496. The de-1500s corpus could not be fetched from deutschestextarchiv.de in the sandbox, so the model was built from 87 of its 145 DTA texts (DTA CSV mirror in github.com/alexanderboxer/voynich-attack); validation.tsv strips the two dots and keeps the variant shapes of the key as their own types."
   },
+  "first_break": false,
   "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "No key or decipherment exists for these pages; the key came from the f. 115r signs alone with a language model (solve/), and was then corrected by hand at the scan.",
+  "method_basis": "The key came from the f. 115r signs alone with a language model (solve/), and was then corrected by hand at the scan. An earlier key and partial reading of the same folios (Matthew Kennedy, Zenodo preprint, 26 Nov 2026) was not known here and was not used, so this is an independent solution.",
   "key_evidence": "The key, fixed on f. 115r, reads six other pages in two volumes without change, including words it was never fitted to (salormoniack, aloepatico, zunemenden mon, gebrandten wein); shuffled controls score far below.",
   "verification": [
    "statistical test",
@@ -404,8 +414,15 @@
     "who": "two-cool",
     "role": "solution",
     "date": "2026-12-23",
-    "note": "twocool (GitHub: two-cool), with Anthropic Claude (transcription, solve, reading, this folder).",
+    "note": "twocool (GitHub: two-cool), with Anthropic Claude (transcription, solve, reading, this folder). Independent of the earlier preprint, which was not used.",
     "source": "pull request (this folder)"
+   },
+   {
+    "who": "dragstripfarm",
+    "role": "prior solution",
+    "date": "2026-11-26",
+    "note": "Matthew Kennedy: key from the signs and a partial reading of the same eight folios, Zenodo preprint of 26 Nov 2026 (https://doi.org/10.5281/zenodo.24574566). Credited as dragstripfarm on the maintainers' word that the preprint's author is the contributor of that name; not used here.",
+    "source": "https://doi.org/10.5281/zenodo.24574566"
    }
   ],
   "contribution": [
@@ -436,12 +453,12 @@
    {
     "item": "f. 117r line 4, ɋ: (key: l:)",
     "blocker": "too-short",
-    "detail": "a one-sign abbreviation after \"Der leimen\", not resolved."
+    "detail": "a one-sign abbreviation after \"Der leimen\": the 4-head of l with a second bar below it (the crossbar of the m-sign); l or m, not resolved."
    },
    {
-    "item": "f. 117r line 4a, ⟜ɔ♀ɔ7 (key: demen)",
+    "item": "f. 114r line 5, ♀ɔɋɋƨɛħ7 (key: mellican)",
     "blocker": "too-short",
-    "detail": "the end of the writer's correction above line 5; the last sign may be ⊏; not resolved."
+    "detail": "the writer wrote the m-sign for p; read [p]ellican, counted as a hole."
    },
    {
     "item": "f. 115v line 11, mona[t]",
@@ -471,7 +488,7 @@
     "reading_review": {
      "grade": "A",
      "by": "Anthropic Claude Opus 5.5 (the model that made the reading, same session)",
-     "date": "2026-12-23",
+     "date": "2026-12-24",
      "reader_kind": "model",
      "independent": false,
      "note": "Read as sentences against the clear German around each cipher word; the holes are single words."
@@ -489,18 +506,19 @@
     "state": "read",
     "cipher_markup": "⟦⟧",
     "cipher_words": 10,
-    "holes": 0,
-    "read_share": 1.0,
+    "holes": 1,
+    "read_share": 0.9,
     "summary": "A balsam recipe: the ingredients myrrh, saffron, hepatic aloe and cinnamon, and the vessel, in cipher.",
     "reading_review": {
      "grade": "A",
      "by": "Anthropic Claude Opus 5.5 (the model that made the reading, same session)",
-     "date": "2026-12-23",
+     "date": "2026-12-24",
      "reader_kind": "model",
      "independent": false,
      "note": "Read as sentences against the clear German around each cipher word; the holes are single words."
     },
-    "floor_used": false
+    "floor_used": true,
+    "note": "Read by the short-text floor: 10 cipher words, 1 hole."
    },
    {
     "doc": "f114v",
@@ -518,7 +536,7 @@
     "reading_review": {
      "grade": "A",
      "by": "Anthropic Claude Opus 5.5 (the model that made the reading, same session)",
-     "date": "2026-12-23",
+     "date": "2026-12-24",
      "reader_kind": "model",
      "independent": false,
      "note": "Read as sentences against the clear German around each cipher word; the holes are single words."
@@ -541,7 +559,7 @@
     "reading_review": {
      "grade": "A",
      "by": "Anthropic Claude Opus 5.5 (the model that made the reading, same session)",
-     "date": "2026-12-23",
+     "date": "2026-12-24",
      "reader_kind": "model",
      "independent": false,
      "note": "Read as sentences against the clear German around each cipher word; the holes are single words."
@@ -563,7 +581,7 @@
     "reading_review": {
      "grade": "A",
      "by": "Anthropic Claude Opus 5.5 (the model that made the reading, same session)",
-     "date": "2026-12-23",
+     "date": "2026-12-24",
      "reader_kind": "model",
      "independent": false,
      "note": "Read as sentences against the clear German around each cipher word; the holes are single words."
@@ -586,7 +604,7 @@
     "reading_review": {
      "grade": "A",
      "by": "Anthropic Claude Opus 5.5 (the model that made the reading, same session)",
-     "date": "2026-12-23",
+     "date": "2026-12-24",
      "reader_kind": "model",
      "independent": false,
      "note": "Read as sentences against the clear German around each cipher word; the holes are single words."
@@ -603,19 +621,18 @@
     "state": "read",
     "cipher_markup": "⟦⟧",
     "cipher_words": 23,
-    "holes": 2,
-    "read_share": 0.913,
+    "holes": 1,
+    "read_share": 0.957,
     "summary": "Water for a remedy: loam water drawn before sunrise, away from the stream, gathered in the waxing moon; with the writer's corrections above the lines.",
     "reading_review": {
      "grade": "A",
      "by": "Anthropic Claude Opus 5.5 (the model that made the reading, same session)",
-     "date": "2026-12-23",
+     "date": "2026-12-24",
      "reader_kind": "model",
      "independent": false,
      "note": "Read as sentences against the clear German around each cipher word; the holes are single words."
     },
-    "floor_used": true,
-    "note": "Read by the short-text floor: 23 cipher words, 2 holes."
+    "floor_used": false
    },
    {
     "doc": "f118r",
@@ -633,7 +650,7 @@
     "reading_review": {
      "grade": "A",
      "by": "Anthropic Claude Opus 5.5 (the model that made the reading, same session)",
-     "date": "2026-12-23",
+     "date": "2026-12-24",
      "reader_kind": "model",
      "independent": false,
      "note": "Read as sentences against the clear German around each cipher word; the holes are single words."
