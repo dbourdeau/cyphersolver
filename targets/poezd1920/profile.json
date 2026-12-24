@@ -1,0 +1,189 @@
+{
+ "schema_version": 1,
+ "target": "poezd1920",
+ "title": "Lwów reception 1651 of 23 December 1920, RAK and 1 RV, keyword ПОЕЗД with the Kursk additives (CAW-WBH, catalogue 9603)",
+ "documents": [
+  {
+   "id": "9603",
+   "read": "read in part",
+   "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.664, part 2, PDF p. 54 (typed copy) and part 1, PDF p. 120 (station 11 pencil reception)",
+   "date": "23 December 1920",
+   "year": 1920,
+   "country": "Soviet Russia",
+   "route": "RAK to 1 RV (start missing)",
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 32,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "CAW-WBH public scans (wbh-wyszukiwarka.wp.mil.pl; Internet Archive copies of wbh.wp.mil.pl)",
+    "image_quality": "fair",
+    "notes": "Transcribed by the contributor's Claude agent (issue #3608)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "superencipherment"
+  ],
+  "summary": "Russian letters as pairs 01-29 from a keyword table (Polish bureau's rule: columns numbered alternately from the left downwards and from the right upwards), three pairs to a group, then two six-figure additives added in turn.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 10,
+  "digit_groups": {
+   "separation": "spaces"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "keyword-derived",
+  "word_division": "none"
+ },
+ "conditions": {
+  "first_date": "2026-12-24",
+  "prior_solution": {
+   "exists": "no",
+   "where": "No reading on the sheets and none found in the catalogue, issues or web searches (contributor) or in the repository and the HCPortal AI register (review, 24 Dec 2026)."
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "key from archive"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "None: the contributor states that no person has checked the reading.",
+  "models": [
+   "Claude (Anthropic)"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "Contributor's agent copied 32 group positions from the scans.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "what": "Additives and the table rule taken from the Polish bureau's sheets.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "solver",
+   "what": "Every keyword of a Russian word list (505,930) tried with the table rule, scored with a 4-gram model.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "what": "Keyword control: every Russian word form of 4-12 letters in the repository's Russian texts (26,834 forms) tried as keyword with the same additives and table rule, scored with a 4-gram model built from the same texts. The claimed keyword ranks 1st (-10.731); mean -14.420, sd 0.281; runner-up роезд -11.224. Shuffled pairs: best keyword about -13.5.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Review re-implemented the table rule and the additives from the issue text and reproduced the contributor's decryption exactly; the rule also gives the bureau's Kursk table.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Additives 245013/310542 from the bureau's Kursk sheets; keyword ПОЕЗД found by a lexicon search on this fragment.",
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "verification": [
+   "key confirms",
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "tarruckwheeler",
+    "role": "solution",
+    "date": "2026-12-24",
+    "note": "Keyword, transcription and reading (issue #3608, CC BY 4.0).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3608"
+   },
+   {
+    "who": "polish-cipher-bureau-1920",
+    "role": "key or decipherment used",
+    "date": "1920",
+    "note": "Additives and the keyword-table rule from the bureau's sheets (CAW-WBH I.301.8.631/1 p. 80; the Kursk sheets)."
+   },
+   {
+    "who": "bourdeau",
+    "role": "identification",
+    "date": "2026-12",
+    "note": "Catalogued the message (catalogue survey of CAW-WBH I.301.8)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": [
+     "9603"
+    ],
+    "label": "catalogue 9603",
+    "language": "ru",
+    "transcription": "transcription.tsv",
+    "decryption": "decryption.txt",
+    "state": "read in part",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "cipher_words": 21,
+    "holes": 10,
+    "read_share": 0.52381,
+    "summary": "End of a message: the guard of the sugar factories unchanged; signed by the chief of staff of the 60th Division (Pomazkin); enciphered by Karpenko.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Issue review of #3608 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "Short but clearly Russian: декабря сг, охрана сахзаводов без изменении, наштадив шесть …, помазкину врид военко[м], карпенко. 11 of 21 words read as the figures stand; the start is lost."
+    },
+    "note": "Counted on reading.md: a word with any bracketed letter, a lost group or a garbled stretch is a hole; тчк and тире count as words; clear words are left out."
+   }
+  ],
+  "key_file": "key.json",
+  "gaps": [
+   {
+    "item": "Garbled and lost groups",
+    "blocker": "workable",
+    "detail": "Other receptions of the same message in I.301.8.664/665 not yet collated; corrected figures count as holes because the keyword is rebuilt here."
+   }
+  ],
+  "fraction_read": 0.52381,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "11 of 21 cipher words in reading.md read as the figures stand (review count, 24 Dec 2026; garbled stretches in brackets count as one hole each; тчк counts as a word)."
+ }
+}

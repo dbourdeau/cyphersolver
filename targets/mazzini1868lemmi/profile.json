@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "mazzini1868lemmi",
- "title": "Six Mazzini letters of 1868-1872 in one key, Manzoni's Adelchi chorus of Act III (not catalogued): to Adriano Lemmi on money for a rising in the South, to Federico Campanella (twice), to the Messina committee, to the Palermo Nucleo Dirigente and to Rosario Bagnasco on a rising in Sicily",
+ "title": "Eight Mazzini letters of 1868-1872 in one key, Manzoni's Adelchi chorus of Act III (not catalogued): to Adriano Lemmi on money for a rising in the South, to Federico Campanella (four), to the Messina committee, to the Palermo Nucleo Dirigente and to Rosario Bagnasco on a rising in Sicily",
  "documents": [
   {
    "id": "lemmi1868",
@@ -190,6 +190,70 @@
     "from": "Pisa",
     "to": "Palermo"
    }
+  },
+  {
+   "id": "campanella1868",
+   "read": "read",
+   "shelfmark": "Mazzini, Scritti, Ed. Naz. LXXXVII, letter VMMMDCCCII, pp. 202-203 (autograph: Istituto Mazziniano, Genoa)",
+   "date": "[Lugano], 6 November [1868]",
+   "year": 1868,
+   "country": "Italy",
+   "route": "Giuseppe Mazzini to Federico Campanella (Florence)",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 9,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/scrittieditiedin87mazz",
+    "notes": "Transcribed by warrofua with Claude (issue #3613); compared with the page images, p. 203 (n200), in the review: no difference."
+   },
+   "places": {
+    "from": "Lugano",
+    "to": "Florence"
+   }
+  },
+  {
+   "id": "campanella1869c",
+   "read": "read",
+   "shelfmark": "Mazzini, Scritti, Ed. Naz. LXXXVIII, letter VMMMDCCCCXC, pp. 170-172 (autograph: Istituto Mazziniano, Genoa)",
+   "date": "[Lugano], 8 September [1869]",
+   "year": 1869,
+   "country": "Italy",
+   "route": "Giuseppe Mazzini to Federico Campanella (Florence)",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 55,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/scrittieditiedin88mazz",
+    "notes": "Transcribed by warrofua with Claude (issue #3613); compared with the page images, pp. 171-172 (n184-n185), in the review: no difference."
+   },
+   "places": {
+    "from": "Lugano",
+    "to": "Florence"
+   }
   }
  ],
  "system": {
@@ -219,13 +283,13 @@
    "exists": "in print",
    "found": "after reading",
    "used": false,
-   "where": "The key: Filippo Sinagra, I cifrari di Giuseppe Mazzini, prints 'Dagli atrii muscosi' as Mazzini's key for the correspondence with G. Riccioli Romano (15 lines; sample Bagnasco). Whether the Gemini agent had it when it found the key on the Lemmi letter is not recorded. Readings: only the Messina letter has a contemporary partial decipherment (Saffi's glosses); the other five are printed bare (PRIOR_ART.md). The three letters added on 18 Dec (VMMMMXII, VMMMMDCXLIX, VMMMMDCLXXVII) were decoded with Sinagra's 15-line key at hand: its lines XIII-XV come from him, so 'found: after reading' and 'used: false' hold for the Lemmi, Campanella and Messina letters only."
+   "where": "The key: Filippo Sinagra, I cifrari di Giuseppe Mazzini, prints 'Dagli atrii muscosi' as Mazzini's key for the correspondence with G. Riccioli Romano (15 lines; sample Bagnasco). Whether the Gemini agent had it when it found the key on the Lemmi letter is not recorded. Readings: only the Messina letter has a contemporary partial decipherment (Saffi's glosses); the other seven are printed bare (PRIOR_ART.md). The three letters added on 18 Dec (VMMMMXII, VMMMMDCXLIX, VMMMMDCLXXVII) were decoded with Sinagra's 15-line key at hand: its lines XIII-XV come from him, so 'found: after reading' and 'used: false' hold for the Lemmi, Campanella and Messina letters only. The two Campanella letters added on 24 Dec (VMMMDCCCII, VMMMDCCCCXC) were matched with the key of this folder."
   },
   "inputs": [
    "images"
   ],
   "attack": "crib",
-  "human_role": "William L. L. Williams V directed the work and approved the submission. No blind sheet: the transcription is of clean printed type, read by two independent readers on the page images.",
+  "human_role": "William L. L. Williams V directed the work and approved the submission. No blind sheet: the transcription is of clean printed type, read by two independent readers on the page images. warrofua directed Claude on the two Campanella letters added on 24 December 2026 (issue #3613).",
   "tools": [
    "Python (replay.py, control.py)"
   ],
@@ -234,7 +298,7 @@
    "Anthropic Claude Opus 5.5 (independent transcription from the page images, key checked, this folder)"
   ],
   "first_date": "2026-12-17",
-  "last_date": "2026-12-17"
+  "last_date": "2026-12-24"
  },
  "solution": [
   {
@@ -282,6 +346,24 @@
    ],
    "what": "control.py rerun at write-up over all six letters: 57/57 checkable words with the real key; 2000 line-wise shuffles mean 0.07, max 2. docs/_replay.py: 57 of 72 cipher words and 292 of 366 numbers give the reading, every difference marked.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "warrofua, with Claude, tried the known Mazzini keys on 144 passages that the edition prints as bare numbers. This key reads two more letters to Campanella (6 Nov 1868, 8 Sept 1869), which our sweep of vols. LXXX-XCIV of 18 Dec had missed (issue #3613).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "control.py rerun over all eight letters: 67/67 checkable words with the real key; 2000 line-wise shuffles mean 0.08, max 3. docs/_replay.py: 67 of 84 cipher words and 354 of 430 numbers give the reading, every difference marked.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -296,8 +378,8 @@
   "class": "read in part",
   "key": "recovered",
   "method": "read after matching with key from external sources",
-  "method_basis": "The key is printed by Sinagra for Mazzini's correspondence with G. Riccioli Romano; it was matched to these six letters, which no source deciphers (except Saffi's glosses on Messina).",
-  "key_evidence": "Adelchi III 1-15 gives 57 whole words over six letters; in Lemmi 31 whole Italian words that fit the clear text around them: iniziativa, in pugno nel sud, immediato, mi manca una .. mila franchi, riescito il moto rendere cento mila franchi, tre quattro cinque di prima avvertire, speculare su fondi che naturalmente ribassano; 'atrii' in line I is fixed by MANCA, RIESCITO and MOTO. The same key gives elem. milit. in Milano and tumulti (Campanella) and seguir. italiano, moto general. nell'isola, mess., animi, altrove (Messina, matching Saffi's glosses). Later letters: milano, tumulti; nord, azione; seguir. italiano, isola, general.; lavoro, tenda a inisiativa, mess.; moto vostro sara seguito immediatamente da continente.",
+  "method_basis": "The key is printed by Sinagra for Mazzini's correspondence with G. Riccioli Romano; it was matched to these eight letters, which no source deciphers (except Saffi's glosses on Messina).",
+  "key_evidence": "Adelchi III 1-15 gives 67 whole words over eight letters; in Lemmi 31 whole Italian words that fit the clear text around them: iniziativa, in pugno nel sud, immediato, mi manca una .. mila franchi, riescito il moto rendere cento mila franchi, tre quattro cinque di prima avvertire, speculare su fondi che naturalmente ribassano; 'atrii' in line I is fixed by MANCA, RIESCITO and MOTO. The same key gives elem. milit. in Milano and tumulti (Campanella) and seguir. italiano, moto general. nell'isola, mess., animi, altrove (Messina, matching Saffi's glosses). Later letters: milano, tumulti; nord, azione; seguir. italiano, isola, general.; lavoro, tenda a inisiativa, mess.; moto vostro sara seguito immediatamente da continente. Campanella, Nov 1868 and Sept 1869: sic., cat., pal.; ottavio, luigi bessi, di cambio, accademia albertina.",
   "verification": [
    "key confirms",
    "matched control"
@@ -311,6 +393,13 @@
     "note": "William L. L. Williams V, with Google Gemini (key matched on the Lemmi letter) and Anthropic Claude (transcription, the three added letters, checks)."
    },
    {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "date": "2026-12-24",
+    "note": "warrofua, with Claude: the letters to Campanella of 6 November 1868 and 8 September 1869 matched with this key, transcription, reading and translation (issue #3613; CC BY 4.0).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3613"
+   },
+   {
     "who": "contemporary",
     "role": "prior solution",
     "date": "1869",
@@ -322,10 +411,10 @@
    "transcription"
   ],
   "key_file": "key.tsv",
-  "fraction_read": 0.792,
+  "fraction_read": 0.798,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "57 of 72 cipher words read with nothing supplied; 3 with one supplied letter (que[s]ta, avertir[e], vost[r]o); 12 not read. Mazzini's own ', etc.' abbreviations count as read.",
+  "fraction_read_source": "67 of 84 cipher words read with nothing supplied; 5 with one supplied or corrected letter (que[s]ta, avertir[e], vost[r]o, min[o]li, agent[e]); 12 not read. Mazzini's own ', etc.' abbreviations count as read.",
   "gaps": [
    {
     "item": "lemmi g11 (atcv; moto if line I), g15 (sprd), g20 (sn)",
@@ -351,6 +440,11 @@
     "item": "palermo g03 (mutaesentorichiesto), g07 (duntio), g08 (trimo)",
     "blocker": "needs-physical-access",
     "detail": "g03 is probably 'mutamento richiesto' with two letters wrong; the autograph in the Museo del Risorgimento, Rome (fondo E. Nathan), would show whether the numbers are misprinted."
+   },
+   {
+    "item": "campanella4 g02 (minrli, read min[o]li), g05 (agents, read agent[e])",
+    "blocker": "needs-physical-access",
+    "detail": "Each has 23 where 22 gives the letter. warrofua reports the same numbers in Mazzatinti's printing of 1905, so the slips may be Mazzini's; the autograph is in the Istituto Mazziniano, Genoa."
    }
   ],
   "texts": [
@@ -491,6 +585,51 @@
     },
     "summary": "Mazzini will not risk the Sicilians without absolute certainty that their rising will be followed at once by the mainland.",
     "note": "0 holes in 7 cipher words."
+   },
+   {
+    "doc": "campanella1868",
+    "label": "VMMMDCCCII to Federico Campanella (Florence), [Lugano], 6 November [1868]",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "read",
+    "cipher_words": 3,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "In Sicily things would go well if Catania did not break a promise made to Palermo; Mazzini says he is rolling the stone of Sisyphus.",
+    "note": "0 holes in 3 cipher words.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3613 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "In Sicily all would go well if Catania did not break a promise made to Palermo. 3 of 3 words."
+    }
+   },
+   {
+    "doc": "campanella1869c",
+    "label": "VMMMDCCCCXC to Federico Campanella (Florence), [Lugano], 8 September [1869]",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "read",
+    "cipher_words": 9,
+    "holes": 2,
+    "read_share": 0.778,
+    "summary": "Ottavio Minoli offers a share worth 10,000 lire as security for a loan; whoever wants to deal with Minoli should write to Luigi Bessi, stockbroker, Via Accademia Albertina.",
+    "note": "2 holes in 9 cipher words. Read under the short-text floor.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3613 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "A security offered by Ottavio Minoli, and the address of Luigi Bessi, stockbroker, Via Accademia Albertina: reads with the clear text. Two marked letters in 9 words."
+    },
+    "floor_used": true
    }
   ]
  }

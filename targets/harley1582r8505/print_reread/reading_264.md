@@ -19,10 +19,10 @@ Words whose only doubt was between two look-alike shapes (`Eb/d?`, `E3/E?`, `b/T
 the reader had seen as more likely gives the printed word count as read (grade C, the print as known plaintext):
 about forty of them were looked at in close crops and every one showed that shape (for instance `Eb` in "petit",
 "et", "s'adressent", "tout"; `E3` then `E` in "s'adressent"; the straight-legged Π of `Br` in "besoing" against the
-curved π of `Pi`). About forty more (some 19 on 264r and 21 on 264v, mostly 264v ll. 3.38-3.46) were not
-re-examined on the image in this pass: they count as read because the reader's first-choice shape gives the printed
-word. Held as holes instead, they would bring the count to about 590 of 663 (0.89); that floor is stated with the
-figure, and checking them in close crops is the first open avenue.
+curved π of `Pi`). About forty more (some 19 on 264r and 21 on 264v) were not
+re-examined in that pass. **24 Dec 2026:** words resting on a doubtful or changed shape were put to two blind shape
+tests (`../blind_shapes/`); the marks below carry the result: **632 of 663 cipher words** (264r 254/259, 264v 378/404).
+Beyond the tests, emploie[e] and ai[l]leurs (3.46) are marked as holes because one letter is not in the signs.
 
 Marks: plain = read; `[x]` a letter the signs as written do not give (a slip of the writer, a sign lost in the
 gutter, or a second value for a look-alike sign); `‹x›` unresolved; `{x}` probable. All three are holes. Code
@@ -34,7 +34,7 @@ numbers are left out, as in Dudout's count.
     2.2 plus secrete et n'i a petit coin ou il n'i ait quelque gentilhome capable
     2.3 et signalle auquel s'adressent les affaires qui en un besoing seroit
     2.4 suiui et obei des autres
-    2.5 ia conseil[s] establi[s] | les
+    2.5 ia conseil[s] establis | les
     2.6 quels raportent tout au
     2.7 perple[x]
     2.8 en cest affaire | les causes de deffiance durent
@@ -53,7 +53,7 @@ numbers are left out, as in Dudout's count.
     2.21 resoudra | puis qu'il ne
     2.22 la peut retenir par plus fortes et asseurees
     2.23 si les moiens luy sont refuses par ceus pour la conservation desquel[s]
-    2.24 il ne trauaille gueres moings que pour la sienne et qui en la siene [n]e sont
+    2.24 il ne trauaille gueres moings que pour la sienne et qui en la siene ne sont
     2.25 gueres moins interesses que luy
 
 ## f. 264v
@@ -61,12 +61,12 @@ numbers are left out, as in Dudout's count.
     3.1 soit en leur entretenant e suscitant des ‹exices› et trauaus qui diuertissent
     3.2 leur esprit et leurs moiens aleurs | comme le
     3.4 et espousera les affections e factions du pape qui doresenauant le fera son bras
-    3.5 droict et l'e[x]ecuteur de ses plus ‹pernumieuq› {desseings}
+    3.5 droict et l'e[x]ecuteur de ses plus ‹pernumieuq› desseings
     3.7 cest de se rendre
     3.8 ou chef ou instrument principal de la ruine de ceus de la religion come ainsi soit quil ne
     3.9 peut desguiser ce faict danuers autrement
     3.10 de monsieur de ‹Beluevre› il aloit traiter
-    3.11 auec le prince de parme pour lui rendre les places qu'il tenoit au[x] estats ‹ces› qu'il lui
+    3.11 auec le prince de parme pour lui rendre les places qu'il {tenoit} au[x] {estats} ‹ces› qu'il lui
     3.12 [d]issuada
     3.16 ou sans doute le ‹roa› son frere craindra quil ne releue
     3.17 contre lui un ‹parta› de malcontens
@@ -74,31 +74,31 @@ numbers are left out, as in Dudout's count.
     3.19 et escosse
     3.20 italien qui sert dingenieur a lisbone dont
     3.21 les letres me sont uenues es mains
-    3.22 pour le reioindre auec [c]este maison ennemie de la chrestiente ‹eu› particulierement
+    3.22 pour le reioindre auec ceste maison ennemie de la chrestiente ‹eu› particulierement
     3.23 de lestat dangleterre a quoi ueu les pratiques ordinaires de ceu[x] de guise en escose
     3.24 doit remedier
     3.25 chef de la guere contre ceus de la religion en le son frere a
     3.26 ‹deefie› tant du roi son frere
-    3.27 quil | la charge dune armee | a sa deuotion ce qui lui a ‹aparende› que le
+    3.27 quil | la charge dune {armee} | a sa deuotion ce qui lui a ‹aparende› que le
     3.28 roi lui permete
     3.29 scai ie bien | le s[e]ul mariage de
     3.30 cest ‹tau› reste un prince
     3.31 qui
-    3.32 sortir de la une {armee} de reistres pour la ieter et espandre sur le
+    3.32 sortir de la une armee de reistres pour la ieter et espandre sur le
     3.33 pais de celui qui
     3.34 tandis que le party de ceus de la religion demeurera ferme en et
     3.35 es les auront peu de moien de lui malfaire et pourtant ele a interest a ne les laisser perdre
     3.36 et pour les
-    3.37 {quand} a la {france}
+    3.37 quand a la france
     3.38 et qu'ele a la verite n'a traites ni selon sa qualite ni selon la leur ele les a abandonnes en leur
-    3.39 besoin les a laissee en tant qu'en ele a esté et en risee et en proie a leurs ennemis les a mesmes traitee
+    3.39 besoin les a {laissee} en tant qu'en ele a esté et en risee et en proie a leurs ennemis les a mesmes {traitee}
     3.40 indignement en leurs personnes et des leurs | enuers tous autres et non de tele
     3.41 qualite qu'eus | ‹suoset› plus atendre a son amitie qu'ils ont tant recherchee en uain et ne
     3.42 sauent s'il lui font plaisir de luy ofrir leur seruice
-    3.43 ele n'a pas {despende} un denier pour eu[x] encor
+    3.43 ele n'a pas despende un denier pour eux encor
     3.44 que | moiennant certaines ‹baones›
-    3.46 qui peut estre eussent bien este aussi utilement emploiee ailleurs si est ce que {les}
-    3.48 a sauoir les moiens qu'ele peut tenir et pour se renforcer daliances
+    3.46 qui peut estre eussent bien este aussi utilement emploie[e] ai[l]leurs si est ce qu'ele a
+    3.48 a {sauoir} les moiens qu'ele peut tenir et pour se renforcer daliances
     3.49 et pour diuertir les eforts de ses ennemis sans beaucoup ‹simcomoder›
 
 ## What changed against Dudout's reading (29 Oct 2026)

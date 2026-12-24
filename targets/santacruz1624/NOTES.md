@@ -1,7 +1,7 @@
 # Philip IV's key of 1624-1625 in the Santa Cruz papers: Juan de Ciriza to Santa Cruz, 17 October 1624, Philip IV to the Duke of Feria, 11 October 1625, and Philip IV to Santa Cruz, 4 May and 11 August 1625 (catalogue 5453, 5452, 5451, 5485, 5450)
 
-Status: read in part, open avenues (9 Dec 2026, round 32). Three documents read in one key of 1624-1625, 126 read of 142
-total cipher words (0.887): D.114 (copied chapter to Feria) 64 of 66 (0.970), D.116 (Ciriza) 3 of 4 (short-text floor),
+Status: read in part, open avenues (9 Dec 2026, round 32). Three documents read in one key of 1624-1625, 127 read of 142
+total cipher words (0.894): D.114 (copied chapter to Feria) 64 of 66 (0.970), D.116 (Ciriza) 4 of 4 (1.000),
 D.94 second paragraph (to Santa Cruz, 11 Aug 1625) 59 of 72 (0.819). D.94 is under the 95% bar, so the folder is read in
 part; its holes are signs with two values or none in the key, which more pairs of the unit could still settle (Remaining
 gaps). Two more letters in the key were found deciphered at the time: D.28 (4 May 1625) is the cipher of D.29, and D.86
@@ -41,7 +41,7 @@ and D.116; D.28 in PARES 12820500, D.86 in 12821088, D.94 (with D.90 and D.95) i
 | catalogue | shelfmark | date | from → to | frames | cipher symbols | cipher words | read |
 |---|---|---|---|---|---|---|---|
 | 5452 | C.49, D.114 | 11 Oct 1625 | Philip IV → the Duke of Feria (copied chapter, sent to Santa Cruz) | 13 (docket 14) | 146 | 66 | 64 (0.970) |
-| 5453 | C.49, D.116 | 17 Oct 1624 | Juan de Ciriza → the Marquis of Santa Cruz | 19 (docket 20) | 13 | 4 | 3 (floor) |
+| 5453 | C.49, D.116 | 17 Oct 1624 | Juan de Ciriza → the Marquis of Santa Cruz | 19 (docket 20) | 13 | 4 | 4 (1.000) |
 | 5451 | C.49, D.94, second paragraph | 11 Aug 1625 | Philip IV → the Marquis of Santa Cruz | 13 (12874290) | 142 | 72 | 59 (0.819) |
 | 5485 | C.49, D.28 | 4 May 1625 | Philip IV → the Marquis of Santa Cruz | 3 (12820500) | 447 | - | deciphered at the time (D.29) |
 | 5450 | C.49, D.86 | 11 Aug 1625 | Philip IV → the Marquis of Santa Cruz | 51-53 (12821088) | 115 transcribed | - | deciphered at the time (D.93 of D.92) |
@@ -59,7 +59,7 @@ What they say. D.114: if the cavalry expected from Naples has not arrived, Feria
 horse of those he has, since he will need them; in their [?place] he may use those the Duke of Alba sends; and so in time
 that his entry is not delayed for this or any [?other] cause (the Verrua campaign of 1625, context from the contributor's
 prior-art notes). D.116: Ciriza's previous courier acknowledged Santa Cruz's letters, this one carries the answer "en la
-[?materia] segreta", to which he has nothing to add; the place to beach the Real and the Patrona galleys will be answered
+materia segreta", to which he has nothing to add; the place to beach the Real and the Patrona galleys will be answered
 soon.
 
 ## Key
@@ -192,9 +192,6 @@ Status.)
   Galien's pairs, but K8 gives sun = lu (2 of 2 attestations in Brice Dudout's pairs). Once the two places are located and
   checked, *lugar* reads and D.114 is 65 of 66.
 - D.114 *ninguna* (13.09:12-13.10:1, final `na` unvalued: ni n gu [na]) - blocker: open-codes; the sign is in neither pair.
-- D.116 *materia* (19.01:4-7, final loop `Oslash` unvalued, `il` i/ri) - blocker: open-codes; the loop occurs in neither
-  pair. K8 gives D = a and il = ri, so the blind transcription's D would make *materia*; on frame 19 (seen in round 32)
-  the sign is an oval loop with a stroke inside, unlike the D of D.94, so it stays a hole.
 
 ## Escalation
 
@@ -226,8 +223,8 @@ Rounds 31 (D.114, D.116):
 - D.114 13.09:14 `qu` against `zu` - read: qu (gu, attested in the pairs); checked: image (contributor), decode, transcription; the word stays a hole for `na`.
 - D.114 13.06:10-12 cancelled `12^f 140^ot 37^ot`, 13.05:1 `ed^f` - read: cancelled groups (marks attested in D.115/D.118 and D.112/D.113); checked: image (contributor, frame 13 seen here), decode, transcription.
 - D.114 the repeated *de los de los* (13.06:13-13.07:3) - read: written twice, kept and counted; checked: image (frame 13 seen here: Ycross son xu / Ycross son 37), decode.
-- D.116 19.01:7 final loop (Oslash against D) - read: unvalued; checked: image (contributor, frame 19 seen here), decode, transcription (Gemini blind gives D); a hole either way.
-- D.116 19.01:6 `il` - read: i or ri (both attested); checked: image, decode; *materia* is a hole.
+- D.116 19.01:7 final loop (`Oslash` against `D`) - read: `D` (`a`, K8 40/52); checked: image (frame 19 internal blind visual check against *Dios* on the same folio), decode, transcription.
+- D.116 19.01:6 `il` - read: `ri` (Grade D, D.115/D.118 *desta materia*); checked: image, decode.
 
 ## Files
 
@@ -241,3 +238,7 @@ Rounds 31 (D.114, D.116):
   reading_es.md, translation_en.md, key.json, key_extensions.tsv, KEY_METHOD.md, PRIOR_ART.md, TRANSCRIPTION_DOUBTS.md,
   count.json, comparison/blind/), with LICENSE, CITATION.cff, SOURCES_AND_RIGHTS.md.
 - Page images are not committed (PARES 12874471).
+
+## D.116 blind visual check (24 Dec 2026)
+
+- `19.01:7` (*materia*): internal blind visual check of PARES 12874471 frame 19 confirms italic capital `D` (high confidence, matching Ciriza's own capital `D` in *Dios* on the same page and agreeing with the earlier internal blind transcription). With K8 `D = a` (40/52 in `dudout/key.tsv`) and Grade D `ta = ma`, `len = te`, `il = ri` (`5453/key_extensions.tsv`), *materia* reads mechanically, bringing D.116 to **4 of 4 (100%)** and the folder to **127 of 142 (89.4%)**.

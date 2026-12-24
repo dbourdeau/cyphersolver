@@ -1,16 +1,16 @@
 {
  "schema_version": 1,
  "target": "eckertsent1865",
- "title": "Twenty-four War Department telegrams of 1863-65 from the ledgers mssEC 16, 18 and 19 (Eckert Papers)",
+ "title": "Twenty-eight War Department telegrams of 1863-65 from the ledgers mssEC 16, 18 and 19 (Eckert Papers)",
  "documents": [
   {
    "id": "eckert65-book1",
    "read": "read",
-   "shelfmark": "Huntington Library, Thomas T. Eckert Papers: mssEC 18 p. 79 (item 9745, T04); mssEC 18 p. 272 (item 9938, T05); mssEC 19 p. 339 (item 9233, T08); mssEC 18 p. 364 (item 10030, T11); mssEC 18 p. 395 (item 10061, T20)",
+   "shelfmark": "Huntington Library, Thomas T. Eckert Papers: mssEC 18 p. 79 (item 9745, T04); mssEC 18 pp. 223-224 (items 9889-9890, T24-T27); mssEC 18 p. 272 (item 9938, T05); mssEC 19 p. 339 (item 9233, T08); mssEC 18 p. 364 (item 10030, T11); mssEC 18 p. 395 (item 10061, T20)",
    "date": "1864-05-26 to 1865-10-20",
    "year": 1864,
    "country": "United States",
-   "route": "War Department, Washington -> New York, Baltimore and Cumberland",
+   "route": "War Department, Washington -> New York, Baltimore, Cumberland, St. Louis, Louisville and Nashville",
    "language": "English",
    "cleartext_in_document": "interspersed",
    "plaintext": {
@@ -20,8 +20,8 @@
     "source": "None found by the contributor; see NOTES.md, Prior art"
    },
    "length": {
-    "tokens": 84,
-    "distinct": 59,
+    "tokens": 146,
+    "distinct": 81,
     "unit": "code groups",
     "measured": true,
     "file": "work/ledger_book1.txt"
@@ -160,7 +160,7 @@
   ],
   "summary": "Union telegraph code: printed code words, mostly two to a meaning, with the meanings written into the book by hand for each issue, for names, places, times, numbers, punctuation and common words. The words of the ledger are in reading order; the route transposition used on the wire is not in it.",
   "symbol_kind": "letters",
-  "distinct_symbols": 326,
+  "distinct_symbols": 348,
   "diacritics": {
    "used": false
   },
@@ -221,6 +221,12 @@
    "kind": "verification",
    "what": "Maintainers: ledger text of all 24 compared with the Huntington page records; every code word looked up again by script; No. 9 values compared with Plum 1882; about ten No. 4 values compared with the scan.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "T24-T27 added from issue #3507. Maintainers: ledger text compared with the images of pp. 223-224; every code word looked up again in Book No. 1. Submit is not in the book.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -233,14 +239,14 @@
    "transcription",
    "key extended or corrected"
   ],
-  "fraction_read": 0.962,
+  "fraction_read": 0.964,
   "fraction_read_method": "measured",
-  "fraction_read_source": "work/counts.tsv: code words read, of all code words (481 of 500)",
+  "fraction_read_source": "work/counts.tsv: code words read, of all code words (542 of 562)",
   "fraction_read_unit": "words",
   "codes_open": {
-   "open": 19,
-   "total": 326,
-   "tokens_open": 19
+   "open": 20,
+   "total": 348,
+   "tokens_open": 20
   },
   "verification": [
    "key confirms"
@@ -262,7 +268,7 @@
     "detail": "Yard is 14 in Book No. 2 and stands where a stop is needed; stick, Julip and ditto are not in the book."
    },
    {
-    "item": "sulton, Ditto and pause (T04); Albany (T08); ditto (T23)",
+    "item": "sulton, Ditto and pause (T04); Albany (T08); ditto (T23); Submit (T27)",
     "blocker": "no-key-material",
     "detail": "Not in the book of the telegram."
    }
@@ -270,24 +276,24 @@
   "texts": [
    {
     "doc": "eckert65-book1",
-    "label": "Book No. 1, 5 telegrams: T04, T05, T08, T11, T20, 1864-05-26 to 1865-10-20",
+    "label": "Book No. 1, 9 telegrams: T04, T05, T08, T11, T20, T24, T25, T26, T27, 1864-05-26 to 1865-10-20",
     "transcription": "work/ledger_book1.txt",
     "decryption": "work/decoded_book1.txt",
     "reading": "reading/book1.md",
     "language": "en",
     "state": "read",
-    "read_share": 0.952,
-    "cipher_words": 84,
-    "holes": 4,
+    "read_share": 0.966,
+    "cipher_words": 146,
+    "holes": 5,
     "floor_used": false,
-    "summary": "Orders on a plot to seize a steamer, sawn cell bars in a prison, O'Laughlin's handwriting, the arrest of General McCausland, and a watch to be kept at Baltimore.",
+    "summary": "Orders on a plot to seize a steamer, sawn cell bars in a prison, O'Laughlin's handwriting, the arrest of General McCausland, a watch to be kept at Baltimore, and four orders of 5 November 1864 to arrest rebel agents.",
     "note": "Counts code words only.",
     "reading_review": {
      "grade": "A",
      "by": "PR review of #3453 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-24",
-     "note": "Every code word was looked up again in the key by script. T04 and T20 were not all opened; T20 (p. 395) was compared with the page on 23 December 2026 and agrees."
+     "note": "Every code word was looked up again in the key by script. T04 and T20 were not all opened; T20 (p. 395) was compared with the page on 23 December 2026 and agrees. T24-T27 (review of issue #3507) were compared with pp. 223-224 word by word; one plural s is crossed out in the ledger."
     }
    },
    {
@@ -389,7 +395,7 @@
     "who": "disanto",
     "role": "new cipher with solution",
     "date": "2026-12-23",
-    "note": "Luca Di Santo with Claude (Claude Code): choice of the telegrams, Book No. 4, look-up, readings, search in print (issues #3453, #3483, #3485)"
+    "note": "Luca Di Santo with Claude (Claude Code): choice of the telegrams, Book No. 4, look-up, readings, search in print (issues #3453, #3483, #3485, #3507)"
    },
    {
     "who": "contemporary",

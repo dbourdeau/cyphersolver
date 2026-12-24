@@ -59,16 +59,86 @@ All transcriptions were made by AI language-model readers viewing full-resolutio
 - `088R` `P88R_L13` (`106` in `bleicen`), `P88R_L16` (`32` in `anregunh`), `P88R_L17` (`82` in `uerhorfe`), `P88R_L19` (`87` in `gebusendt`), `P88R_L22` (`98` in `eienotturfft`), `P88R_L30` (`58.97` in `amth`) — read: kept verbatim in `transcription_086R_088R.txt`, likely clerk slips for *bleiben*, *anregung*, *verhoffe*, *gebürendt*, *die notturfft*, *auch*; checked: image, decode.
 
 ## Remaining gaps
-- Four unseen codes in `1..115` (`3, 5, 49, 103`, belonging to rare letters `k, x, y`) - blocker: open-codes; need additional bare pages (`039`, `058`, `060`, `064`, `087`, `088L`) to attest them.
-- Three context-only 3-digit nomenclator codes (`219` on `063R`, `900` on `063R`, `800` on `086R`, proposed from context as *Fürst Rákóczi*, *Frankreich / Gallus*, and *Ottoman/Turkish Porte*) - blocker: too-short; each rests on `1–4` occurrences.
-- Remaining bare cipher pages in `R0001382` (`039–041`, `058`, `060`, `064`, `080`, `087L–088L`) - blocker: workable; continuation pages of the same 1645 dossiers in this key, outside the eight documents counted here, left for follow-up (marked not-attempted until 18 Dec 2026).
-- Prior art in print (Sándor Szilágyi, *Actes et documents pour servir à l'histoire de l'alliance de George Rákóczy...*, Budapest 1874, p. 319 — referenced by a 19th-century pencil note on `R0001382_00065`) - blocker: workable; the volume is online (MEK 08524, MTAK REAL-EOD 769) but was not opened, so a 19th-century print of part or all of this dossier or its key is not ruled out and was not used here.
+- Two unseen codes in `1..115` (`49`, `103`; `k` and `x` proposed) - blocker: open-codes. `3` = x, `5` = y and `102` = y (not j) are proposed from the pages read on 24 December 2026 (`key_additions_2026-12-24.tsv`) and are not in `key.tsv`.
+- Name codes read from context: `219` France or the French envoy, `900` Prince Rákóczi (once), `200` the King of France, `273` d'Avaugour; `800` the Turk or the Porte (five places); `4300` open - blocker: too-short; few occurrences each. Until 24 December 2026 `219` and `900` were taken the other way round.
+- Remaining bare cipher pages in `R0001382` (`038–040`, articles of the treaty) - blocker: workable; same key, not transcribed. The other continuation pages (`057R–060R`, `064L`, `080L–080R`, `087L–088L`) were read on 24 December 2026 (last section).
+- Prior art in print (Sándor Szilágyi, *Actes et documents pour servir à l'histoire de l'alliance de George Rákóczy...*, Budapest 1874, p. 319 — referenced by a 19th-century pencil note on `R0001382_00065`) - blocker: workable; searched on 24 December 2026 in its machine-read text (MEK 08524): none of the four new texts was found, but two letters of Croissy with cipher in this key and the instruction behind Bil. N:o 23 (no. CLVIII) are printed there. The texts of 14 December 2026 were not searched for one by one, and other editions were not searched.
 - Human palaeographic verification of the signs - blocker: workable; all transcriptions are AI-reader passes from Riksarkivet IIIF scans (with dual blind AI agreement `99.57%` on `084R` and `100.00%` on `079R`).
 
 ## Escalation
 - [x] siblings: All 5 enclosures (`Bil. N:o 5` treaty `035/037`, `Bil. N:o 15` Erskein `063L/R`, `Bil. N:o 23` Sigismund `079R`, `Bil. N:o 26` Torstenson `083R–084R`, `Bil. N:o 29–30` Holíč `086R`/`088R`) proven to share the exact same `1..115` homophonic key across German and Latin, with two independent DigiCert RFC 3161 holdouts (`084R z = +23.38`, `079R z = +23.86`).
 - [x] clear-pages: Cleartext headers, dates, and framing on `00003`, `00035`, `00057`, `00063–00064`, `00079`, `00083–00084`, `00086–00088` read to establish dates, senders, and historical continuity; pencil glosses on `00057R` (3 words) were NOT used in the blind solve.
 - [x] known-keys: Checked against `targets/rakoczi1644` (`R0003533`, different system) and `targets/transylvania1645` (different system).
-- [ ] print: Sándor Szilágyi (1874), *Actes et documents* (Budapest, MHH Diplomataria XXI), referenced on `R0001382_00065` ("sid. 319"), was not opened.
+- [x] print: Sándor Szilágyi (1874), *Actes et documents* (Budapest, MHH Diplomataria XXI), referenced on `R0001382_00065` ("sid. 319"), searched on 24 December 2026 in its machine-read text (last section); the texts of 14 December were not searched for one by one.
 - [x] key-rebuild: Zero-anchor blind simulated annealing (`de17` 4-gram) recovered the `1..115` homophonic table directly from ciphertext only; Latin treaty `035/037` extended coverage to `111/115` (`96.5%`) and revealed word-dividing nulls and nomenclator codes `209/220/6300/8500`.
-- [ ] retry: Remaining continuation pages (`039–041`, `058`, `060`, `064`, `080`, `087L–088L`) left for follow-up.
+- [ ] retry: continuation pages `057R–060R`, `064L`, `080L–080R` and `087L–088L` read with the unchanged key on 24 December 2026; the treaty articles on `038–040` are left.
+
+## Further enclosures in the same key, 24 December 2026
+
+Work by KubaFracek (Jakub Frackiewicz) with Claude (Anthropic) through Claude Code. It rests on kvant's key and readings above. `key.tsv`, the earlier files and all earlier figures are unchanged; where something above is now out of date, it is said here.
+
+### What was added
+
+| Enclosure | Images | Cipher signs | Files |
+|---|---|---|---|
+| Bil. 15, Erskein, 1 July 1645, German, whole letter | 57R–61L | 885 | `*_057R_060R.txt`, `reading_057R_061L_erskein_bil15.md` |
+| Bil. 16, Erskein, 2 July 1645, German, one page | 64L | 669 | `*_064L.txt`, `reading_064L_erskein_bil16.md` |
+| Bil. 23, Sigismund Rákóczi, Latin, rest of the text | 80L–80R | 1,102 | `*_080L_080R.txt`, `reading_080L_080R_sigismund_bil23.md` |
+| Bil. 29, George I Rákóczi, 28 July 1645, Latin, rest of the letter | 87L–88L | 1,718 and 137 null letters | `*_087L_088L.txt`, `reading_087L_088L_holic_bil29.md` |
+
+Each has an English translation. Words other than bare codes and numerals: 689 sure, 13 probable, 1 unread (lists in `verification_kubafracek/words_bil*.txt`, counted by `check.py`). Sure means sure in the opinion of the AI reader who made them.
+
+### Order of work
+
+1. The signs were transcribed from the scans and hashed before each group was decoded. This is not fully blind. The key values in these notes and in the first 16 lines of `key.tsv`, and the pencil glosses on 57R, had been seen before; and Bil. 23 and 29 were transcribed after Bil. 15 and 16 had been decoded.
+2. A second pass by the same reader on other enlargements, one spread or page per group: 058L and 064L 1,018 of 1,019 signs, 080R 444 of 445, 087R 719 of 720 (rows P58L_L11 and P80R_L05 are missing from the second pass). The three differences were settled on the image. All other pages were read once.
+3. Decoding by `scripts/decrypt.py` with the unchanged `key.tsv`.
+4. The word lists and the proposed values were hashed at 16:23, and Szilágyi was opened at 16:25. The reading and translation files were written out after that, from the word lists.
+
+That order rests on our own record. SHA-256: blind Bil. 15/16 `9f08dfd30435b4185b65d3ff13b6b5a9a29dd9f85d65b073801bb8c23f4c8105`, Bil. 23 `9ddc05e27a1ec2f0598482d37104444692af9d47cb7d715b272d9956f5656691`, Bil. 29 `7441c50b3c965d8ec1725e12da20d70dd8f34066d09047f731d3288801211b1e`; words Bil. 15 `2df08dc0d5cc11a26da371bb4bc6e4685486e153deddd4910e68d60031b90cac`, 16 `4d7b7e38fe220d83c6fba48e86d58af4f724b5e3ec04d97f472c9d3fd7a7a6f1`, 23 `c164e9fd7f20ea9229a5f2275f8fa1d53b9dd9e1f5a4c84832b56bd5b3fe2cde`, 29 `81cbfc2b0d699db8b486b711c476aa2806f257b525cdad6f54fa49f180d4e2d2`; `key_additions_2026-12-24.tsv` `bbb81b5e67709009e92c8f800aa8f828111a361247ac797dc35f22e3f3530d73`.
+
+### Shuffled-key control
+
+`control.py`, 1,000 keys with the same letters dealt at random over the codes; share of letters covered by lexicon words of four letters or more. No threshold was set beforehand.
+
+| Text | `key.tsv` | shuffled mean | shuffled best | as good |
+|---|---|---|---|---|
+| 057R–060R (German) | 0.841 | 0.063 | 0.145 | 0 |
+| 064L (German) | 0.863 | 0.064 | 0.155 | 0 |
+| 080L–080R (Latin) | 0.684 | 0.015 | 0.059 | 0 |
+| 087L–088L (Latin) | 0.692 | 0.015 | 0.043 | 0 |
+
+### Key
+
+In `key_additions_2026-12-24.tsv`, apart from `key.tsv`:
+
+- **3 = x**, five places on 87L–88L (*iuxta* four times, *auxilio*).
+- **102 = y**, not j: *Transylvania* is written with 102 three times and with 104 = y twice; also *Croissy*, *kayser*.
+- **800 = the Turk (the Porte)**, now in five places.
+- **219 = France or the French side**, not Prince Rákóczi as proposed above. In 64L `Legatus [219]` leaves the Prince a free hand. Then **900**, seen once on 63R, is probably Prince Rákóczi, so in `reading_063_erskein.md` the two names change places.
+- Proposed only: 200 = King of France, 273 = d'Avaugour, 5 = y, 49 = k, 103 = x. Open: 4300.
+
+If 102 and 5 are y, 3 and 103 x and 49 k, all 23 letters have exactly five codes. 49 and 103 have still not been seen.
+
+### Corrections to the sections above
+
+- 57R–61L is Bil. N:o 15. The header *Bil. N:o 16* stands on 61R, so 63L, 63R and 64 belong to Bil. N:o 16, not 15.
+- The place read *Drnfa [Tyrnau]* on 64R is *Strasa*, the same as on 61L.
+
+### Szilágyi 1874
+
+The volume (MEK 08524) was searched in its machine-read text; a few pages were read as images. That can miss things.
+
+- **The key is confirmed from print.** Szilágyi prints cipher groups with their plaintext from two letters of Croissy to George Rákóczi: 14 January 1645 (p. 232) and 22 May 1645 (pp. 313–314). With the unchanged `key.tsv`, 108 of the 121 letters compared agree. Several of the rest look like the printer's or the editor's slips: he has *suitate praeant* where the groups give *qui tute praeant*, which makes sense. Two damaged strings on p. 313 were left out. So the same key was in use by January 1645, by the French envoy too.
+- **Bil. 23 is confirmed in content.** No. CLVIII (pp. 325–328), George Rákóczi's Hungarian instruction to Sigismund of 13 July 1645, has the same points, with 100,000, 37,500, about 39,000, 1,500 and 500. See `reading_080L_080R_sigismund_bil23.md`.
+- P. 315 prints the deed on 48,000 imperials for 1,500 foot, agreed with the royal French envoy. This agrees with 219 = France.
+- None of the four texts themselves was found there.
+
+### Not done
+
+- The treaty articles on images 38–40 are not transcribed.
+- Other editions of Rákóczi letters, *Rikskansleren Axel Oxenstiernas skrifter* and Chemnitz were not searched, so "not found in print" holds for Szilágyi 1874 only.
+- The clear text of 61R–62R and 64R is not transcribed.
+- No human palaeographer has checked the signs, and the clear text was read once.
+
+Scripts: `python verification_kubafracek/check.py` and `python verification_kubafracek/control.py 1000`.

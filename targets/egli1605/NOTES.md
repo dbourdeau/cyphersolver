@@ -33,6 +33,16 @@ The rule has nothing to tune. It was seen on the first word and then read the ot
 
 The maintainers' AI agent compared the two lines with the scan on 23 Dec 2026: all 24 letters that count agree.
 
+## Support from Egli's own notes (issue #3550, 24 Dec 2026)
+
+Tarruck Wheeler, with Claude Opus 5.6, read the three words separately on 23 December with the same result, and found the sense in clear in the same volume. As reported; the maintainers have not opened these pages:
+
+- f. 134v, note at the foot, given to Egli's hand by the library: oil of sulphur made under the bell gives, with twice as much spring water, vitriol of iron ("generat Vitriolum ♂"). Those are the three hidden words.
+- f. 117v, a motto in large letters: "IGNIS ET AZOTH TIBI sufficiunt. SOLVE ET COAGULA."
+- Reading every second letter is a method printed in Trithemius' *Steganographia* (Frankfurt 1606).
+
+This supports the meaning, not the rule: no second text written this way was found. Both readings were made with a Claude model.
+
 ## Transcription doubts
 
 - A tall flourish stands before p at the head of the last line - read: a sign that the word goes on; checked: image, decode. If it is a letter, it is more padding.
@@ -48,7 +58,7 @@ None.
 
 ## Escalation
 
-- The rest of the handbook was not searched for more words written this way.
+- [x] siblings: Tarruck Wheeler looked through ff. 1r-11v and 71v-138v at small size and found no second text of this kind (issue #3550); ff. 12r-71r were not searched, except f. 33v
 
 ## Provenance and licence
 

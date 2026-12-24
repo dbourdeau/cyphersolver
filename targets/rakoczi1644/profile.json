@@ -232,9 +232,9 @@
         "detail": "possibly slips of the enciphering or differences between the surviving codebook and the despatch"
       },
       {
-        "item": "fold damage at 659 and 895, the digit 20 or 50 before 'exclusi' and the sign D before 1756^i",
+        "item": "fold damage at 659, 895 and 1220, and the sign D before 1756^i",
         "blocker": "needs-physical-access",
-        "detail": "the images at full size, by a person. A third, AI look on 10 Dec 2026 agrees with PR #1435 on the endings of 659 and 895 and on a clear 'D.', and leans to 20 (not 50) for the faded digit; a person's look stays open"
+        "detail": "the images at full size, by a person. Internal image checks agree on the endings of 659 and 895, on a clear 'D.', and (24 Dec 2026) on 50 (nosque) in L28; fold-crease blotting over 1220 (read es, ordines, in PR #3447) and a person's look remain open"
       },
       {
         "item": "the same-day letter to Axel Oxenstierna (Riksarkivet E 692 item 3) as a parallel text",
@@ -261,7 +261,7 @@
         "read_share": 0.864,
         "cipher_words": 118,
         "holes": 16,
-        "note": "Since 23 Dec 2026: 16 holes, 102 of 118 (86.4%), because 1220 is read ordines (PR #3447). Measured 10 Dec 2026, before that: the 13 cipher runs of the letter mapped word by word from decryption_f08.txt to reading_f08.md give 118 cipher words (15+2+4+1+14+5+27+1+2+18+6+5+18; each Latin word of a multi-word code counted). 17 holes by the strict word count (11 guessed words [?...], the two unread words of [... 2], dili{+g}ente{+r}, req{+u}irimus, imperi{+a}libus and {+u}t, each a whole hole): 101 of 118 (85.6%). Issue #1407 counts 91 sure of 120 by its own rule. The PR's own class was 'read'. 1994 for 1944 and 439/1562 are codes for whole words, so the one-digit rule does not close them.",
+        "note": "Since 23 Dec 2026: 16 holes, 102 of 118 (86.4%), because 1220 is read ordines (PR #3447). Measured 10 Dec 2026, before that: the 13 cipher runs of the letter mapped word by word from decryption_f08.txt to reading_f08.md give 118 cipher words (15+2+4+1+14+5+27+1+2+18+6+5+18; each Latin word of a multi-word code counted). 17 holes by the strict word count (11 guessed words [?...], the two unread words of [... 2], dili{+g}ente{+r}, req{+u}irimus, imperi{+a}libus and {+u}t, each a whole hole): 101 of 118 (85.6%). Issue #1407 counts 91 sure of 120 by its own rule. The PR's own class was 'read'. 1994 for 1944 and 439/1562 are codes for whole words, so the one-digit rule does not close them. On 24 Dec 2026 an internal single-sign visual check resolved L28 from 20 (nosqae) to 50 (nosque; already counted as read, so 102 of 118 / 86.4% is unchanged); L21 1220^es (ordines) stays open for human review.",
         "reading_review": {"grade": "B", "by": "PR review of #3447 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Coherent Latin letter with 16 holes in 118 cipher words; ordines confoederatos (the confederate Estates) replaces a guessed word and reads naturally with deliberant. The pair after defectum aliquem stays unread."}
       }
     ],

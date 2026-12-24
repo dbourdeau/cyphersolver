@@ -184,6 +184,16 @@
    "kind": "verification",
    "what": "Blind human check of 19 proposed sign corrections (PR #2317, William L. L. Williams V with two unnamed family readers; sheets and keys built by Claude, proposals by Google Gemini from the public Estense images): forced-choice on one boxed sign each, controls all as expected. 17 applied to transcription.txt; A15 (T to 7) rejected 3-0; A18 upheld 2-1; A16 notation only, skipped. Words that change: speranza (closes a hole) and el martes o el miércoles. Count 27 holes in 534 words (0.949), still read in part. A17: only the superscript 13 was asked; the bare 2 that follows is the contributor's reading, not checked. Maintainers opened A09 and A15 on the Estense images and agree. The answer keys were committed after the answers, with no hashes. Gemini's key additions (3^1 = l, 18 = u) not applied.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "technique": [
+    "contextual inference",
+    "plaintext matching"
+   ],
+   "what": "Two proposals on Sourvillo's reading, not applied (NOTES, 24 Dec): [?Augusta] spelled sign by sign (T 20 6° 17 17^), and [...] in line 25 as 'él posa' if 3^1 = l (value proposed by Google Gemini in PR #2317). Model reader, not blind, no image opened. By the profile's word rule 508 and 510 words would be read (0.951, 0.953); by v10_relabel.measure_text on reading.md 0.944 and 0.946. Reading, key and figure of record unchanged.",
+   "result": "partial"
   }
  ],
  "outcome": {

@@ -50,7 +50,7 @@ All work was done on 14 Dec 2026 by AI agents (Claude Opus 5.5) run by Andrew Be
 
 ## Escalation
 
-- [x] siblings: the other intercepts in this file were looked at: p. 94 (Dec 1921) holds a 34-letter police cipher from Mitchelstown (missed T1 and T2 of the same plan) and a 105-letter message to POLAD Dublin that is a transposition (a frozen single-columnar test missed); p. 104 (Dec 1921) holds military messages of the Oxfordshire Regiment (digraphic, not this system).
+- [x] siblings: the other intercepts in this file were looked at: p. 94 (Dec 1921) holds a 34-letter police cipher from Mitchelstown (missed T1 and T2 of the same plan; MICHAEL gives CVS NOSAHNNGLISHLOCAFNXINGALBALY VXO, and the ending IN GALBALY is the station of the addressee, pointed out by Andrew Sabo, issue #3573, 24 Dec 2026: the key is probably right, the text is decoded, not read) and a 105-letter message to POLAD Dublin that is a transposition (a frozen single-columnar test missed); p. 104 (Dec 1921) holds military messages of the Oxfordshire Regiment (digraphic, not this system).
 - [x] clear-pages: the clear messages in the same paragraph were read for context.
 - [x] known-keys: PORTSAID, PERSIAN GULF, CUMBERLAND, SICAMORE, PASTURE, INTERVAL are not this key.
 - [x] print: Archer (BMH WS 819 pp. 18-19), Sharkey (WS 1100 pp. 9-11) and Mulcahy (WS 1468 p. 8) describe the system; none gives this message.

@@ -47,6 +47,29 @@ def _load_key():
     return k
 
 
+# Added 24 Dec 2026: BnF Arabe 2728 (paris/), the volume of the Paris part that writes its dots. Arabe 2718 leaves many dots
+# out and Arabe 2702 all of them, so there the key does not give one letter per digit; they are compared digit by digit in
+# paris/check_2718.py and paris/check_2702.py instead.
+def _paris_rows():
+    for line in open(os.path.join(HERE, "paris", "words_2728.tsv"), encoding="utf-8").read().splitlines()[1:]:
+        yield line.split("\t")
+
+
+def _paris_mechanical():
+    key = {}
+    for line in open(os.path.join(HERE, "paris", "key_dots.tsv"), encoding="utf-8").read().splitlines()[1:]:
+        c = line.split("\t")
+        for dots, letter in enumerate(c[1:]):
+            if letter:
+                key["%s.%d" % (c[0], dots)] = AR_TO_ASCII[letter]
+    return [("2728", [[(None, AR_TO_ASCII[x[1:]]) if x[0] == "'" else (x, key[x]) for x in r[1].split()] for r in _paris_rows()])]
+
+
+def _paris_reading():
+    # "egg" (view 69) is the one entry corrected: the scribe wrote one digit too many. The correction is marked with [ ].
+    return {"2728": " ".join("[" + _tr(r[3]) + "]" if r[2] != r[3] else _tr(r[3]) for r in _paris_rows())}
+
+
 def mechanical():
     key = _load_key()
     units = []
@@ -56,7 +79,7 @@ def mechanical():
         _, toks = line.rstrip("\n").split(": ", 1)
         for t in toks.split():
             units.append((t, key.get(t, None)))
-    return [("f1a", [units])]
+    return [("f1a", [units])] + _paris_mechanical()
 
 
 def reading():
@@ -69,4 +92,4 @@ def reading():
         if ": " in line:
             _, val = line.split(": ", 1)
             words.append(_tr(val.strip()))
-    return {"f1a": " ".join(words)}
+    return {"f1a": " ".join(words), **_paris_reading()}

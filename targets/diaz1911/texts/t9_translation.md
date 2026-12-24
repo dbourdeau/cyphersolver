@@ -1,0 +1,3 @@
+# 3 February 1911, no. 1, XI/481.5/62, part 1, PDF pp. 336, 337, 339, 340 and 341
+
+I refer to your telegram of yesterday. The train that is to carry General Navarro's forces must go well provided and supplied, with two repair gangs and everything necessary, one of them with hand-cars, so that on reaching the first bridge one gang makes the repair and the other goes on in its hand-cars at once to the next bridge, making the temporary repairs with crates in turn, the troops helping in that work. If there are not gangs enough, let the Engineer officers with Colonel Cuéllar and Major Alesio and troops see to these repairs at once, marching together with Navarro's column, as ordered.

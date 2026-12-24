@@ -351,6 +351,7 @@ targets/courtin1657/dudout/plate-0312/* -text
 targets/courtin1657/dudout/plate-0312/scripts/* -text
 targets/courtin1657/dudout/tools/* -text
 targets/courtin1657/dudout/transcription/* -text
+targets/cpa1920/title_list/* -text
 targets/croissy1660/readers/* -text
 targets/croissy1666/readers/* -text
 targets/crommon1672/settings_test/* -text
@@ -556,6 +557,10 @@ targets/haia1907/evidence/cold/* -text
 targets/haia1907/evidence/initial/* -text
 targets/haia1907/evidence/no3-complete/* -text
 targets/hamel1737/contributor_oranchak/* -text
+targets/harley1582r8505/blind_shapes/* -text
+targets/harley1582r8505/blind_shapes/aveugle/* -text
+targets/harley1582r8505/blind_shapes/complement/* -text
+targets/harley1582r8505/blind_shapes/complement/aveugle/* -text
 targets/hautefort1584/protocol/* -text
 targets/hebreu881-882/h1294_validation/* -text
 targets/heespen1676/* -text
@@ -860,6 +865,9 @@ targets/monterrey1675/verification/heldout_readings/* -text
 targets/monterrey1675/verification/training/* -text
 targets/morier1808/* -text
 targets/morillon1566/* -text
+targets/morkov1803/copie1/* -text
+targets/morkov1803/copie2/* -text
+targets/morkov1803/protocole/* -text
 targets/mornay1593/dudout_keytest_1595_1598/gel/* -text
 targets/moscow1658/work/* -text
 targets/moscow1920no356/* -text
@@ -889,6 +897,10 @@ targets/noetzlin1907/telegrams_1904/second_copy/* -text
 targets/noriega1908/* -text
 targets/noriega1908/texts/* -text
 targets/noriega1908/verification/* -text
+targets/normann1801ligny/november1801/no3_test/* -text
+targets/normann1801ligny/november1801/no6_no7/bu707/* -text
+targets/normann1801ligny/november1801/no6_no7/second_copy/* -text
+targets/normann1801ligny/second_copy/* -text
 targets/nunez1899/zamacona1910/verification/* -text
 targets/nyconsulate1903/* -text
 targets/nyconsulate1903/blind/* -text
@@ -994,6 +1006,7 @@ targets/ross1570/validation/v2-not-measured/* -text
 targets/ross1570/validation/v3/* -text
 targets/rossi1537/dudout/* -text
 targets/rossi1537/dudout/sign_check_2511/* -text
+targets/rossia1920no367/verification/* -text
 targets/ruggieri1543/verification/* -text
 targets/rupert/carte194/* -text
 targets/rupert/carte194/texts/* -text
@@ -1228,19 +1241,15 @@ targets/malcolm1810/verification/p0007/PREREG.md -whitespace
 
 # lorenzo1488: frozen scripts, kept byte for byte; two lines end with a space
 targets/lorenzo1488/frozen/scripts/*.py -whitespace
-||||||| af3a072de33
 
 # camerarius1621: protocol, data and scripts kept as hashed
 targets/camerarius1621/n59-60/frozen/** -text -whitespace
-||||||| af3a072de33
 
 # warck1585: protocol, data and scripts kept as hashed
 targets/warck1585/verification/frozen/** -text -whitespace
-||||||| af3a072de33
 
 # cosimo1550: protocol, data and scripts kept as hashed
 targets/cosimo1550/verification/frozen/** -text -whitespace
-||||||| af3a072de33
 
 # lodron1549: protocol, data and scripts kept as hashed
 targets/lodron1549/verification/frozen/** -text -whitespace
@@ -1252,16 +1261,13 @@ targets/camerarius1621/clm10421/C-lecture/* whitespace=-blank-at-eol,-blank-at-e
 targets/camerarius1621/clm10421/D-departage/* whitespace=-blank-at-eol,-blank-at-eof
 targets/camerarius1621/clm10421/redecode/*.tsr binary
 targets/camerarius1621/clm10421/redecode/*.tsq binary
-||||||| 78750f71fa0
 
 # sobieski1675: protocol, data and scripts kept as hashed
 targets/sobieski1675/verification/frozen/** -text -whitespace
-||||||| 78750f71fa0
 
 # beldi1674: frozen scripts whose hashes were taken with a trailing space on one line
 targets/beldi1674/frozen/solve.py -whitespace
 targets/beldi1674/frozen/solve2.py -whitespace
-||||||| 78750f71fa0
 
 # costabili1491: test files kept as hashed (empty last columns)
 targets/costabili1491/test/* -whitespace
@@ -1290,5 +1296,22 @@ targets/rusdorf1635/verification/frozen/** -text -whitespace
 targets/torring1718/verification/wien131-19jan1719/** -whitespace
 # normann1801: protocol, table, copies and scorer kept as hashed
 targets/normann1801/frozen/** -text -whitespace
+
+# seckendorf1801: protocol, tables, copy and scripts kept as hashed
+targets/seckendorf1801/frozen/** -text -whitespace
 # pauw1635, letter of 19 June 1635: hashed copies, pairs, key and script stay as hashed
 targets/pauw1635/letter_1635-06-19/** -text -whitespace
+# normann1801ligny: protocol, segments, copies and script kept as hashed
+targets/normann1801ligny/frozen/** -text -whitespace
+targets/normann1801ligny/second_copy/** -text -whitespace
+targets/normann1801ligny/november1801/frozen/** -text -whitespace
+targets/normann1801ligny/november1801/no3_test/** -text -whitespace
+targets/normann1801ligny/november1801/no6_no7/frozen/** -text -whitespace
+targets/normann1801ligny/november1801/no6_no7/second_copy/** -text -whitespace
+targets/normann1801ligny/november1801/no6_no7/bu707/** -text -whitespace
+# madrid1698: hashed protocol, copies, programs and results stay as hashed
+targets/madrid1698/transcription/** -text -whitespace
+targets/madrid1698/verification/** -text -whitespace
+
+# rossia1920no367: protocol, ciphertext, program and outputs of the test of 24 December 2026 are hashed; they stay byte for byte
+targets/rossia1920no367/verification/** -text -whitespace
