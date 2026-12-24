@@ -306,6 +306,34 @@
    ],
    "what": "Print and known keys re-checked: Ribier, Lettres et mémoires d’estat, starts in 1537 (after both letters); the Lefèvre-Pontalis edition of 1888 is the correspondence of Odet de Selve in London (1546-49), not Georges; Lemaitre (CTHS) studies Georges de Selve’s Rome letters of 1537-38 to Armagnac, outside these dates; web search finds no edition of the Venice letters of 1535-36. No other target in the repository uses Selve’s cipher or names Selve as a correspondent (grep of targets/*/NOTES.md).",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Escalation pass by this project: Gallica IIIF manifest of fr. 3091 checked (digitised from a substitute document, the microfilm; no colour image online); native-size regions of views 27-28 re-read (C1 gloss after 'amys', f. 25v margin lines 6-7, r05, r07, r11, L5 end).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ],
+   "what": "Every value set the key allows enumerated for the transcribed struck signs of C2 tail (about 62,000 combinations) and T3 after 'la' (12 signs), scored with lang fr-1530-despatches without spaces between the read context words; best about -2.6 a letter, no French words; the sign strings under the strike do not carry a reading.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "literature search",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Web search for an edition of Georges de Selve's Venice letters of 1535 again finds none; Hervey, Holbein's Ambassadors (1900), Heidelberg OCR host refused by the session network, not seen.",
+   "result": "failed"
   }
  ],
  "outcome": {

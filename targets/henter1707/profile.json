@@ -30,7 +30,7 @@
     "by": "llm from images",
     "source": "Authenticated DECODE full-resolution images IMG_R496_I3689_P1.png and IMG_R496_I3690_P2.png",
     "image_quality": "good",
-    "notes": "The interlinear plaintext recovers the substantive message. Some middle clauses remain palaeographically uncertain where the plaintext hand overlaps cipher characters. Archive rights prohibit republishing the scans."
+    "notes": "Paragraphs 3-4 transcribed sign by sign 23 Oct 2026 (b28), corrected at four words 24 Dec 2026; paragraphs 1-2 transcribed sign by sign 24 Dec 2026 from IMG_R496_I3689_P1 (2304 x 3072, served without a login that day). Archive rights prohibit republishing the scans."
    }
   }
  ],
@@ -96,7 +96,7 @@
   ],
   "sessions": 1,
   "first_date": "2026-09-20",
-  "last_date": "2026-09-20"
+  "last_date": "2026-12-24"
  },
  "solution": [
   {
@@ -177,6 +177,47 @@
    "kind": "access",
    "what": "Looked for a transcription of the cipher signs of paragraphs 1-2: none in the folder (the sign file covers paragraphs 3-4), none on DECODE R496 (public API: no transcription, private_ciphertext true). Tried the image anonymously (decrypt-custom/filesrv, IMG_R496_I3689_P1.png): the server returns an 'Insufficient permissions to see the full image' placeholder. Recorded as transcription_missing with the blocker (DECODE login).",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "access",
+   "what": "Escalation pass (this project). Fetched DECODE R496's full image IMG_R496_I3689_P1.png anonymously from decrypt-custom/filesrv: on 24 Dec 2026 the server returned the full 2304 x 3072 scan (9.9 MB), not the 14 Nov placeholder. Kept in the session scratchpad, not republished.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "Paragraphs 1-2 (8 rows, from 'Az landor' to 'solicitaltuk ismet es izene hogy let volna') transcribed sign by sign at 3-5x crops in the sign names of the paragraphs 3-4 file, with the interlinear read above each row (texts/mnl-g15-d80-f38_p1-2_cipher.tsv); alphabet written out with its evidence (texts/mnl-g15-d80-f38_key.tsv); decode column = the key applied by script, unedited.",
+   "result": "worked",
+   "technique": [
+    "manual reconstruction",
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "what": "Paragraphs 1-2 read from the figures (texts/mnl-g15-d80-f38_p1-2_reading.md): the two holes of the 20 Sept normalization are 'Csak a raczokot veszthetnek el' (the bracketed 'sentence on the kuruc envoys') and 'audentiat szerezen' (for '[kihallgatást nyerjen / bővebben meghallgattassék]'); the figures also correct 'gabonával' to golyobissal, add titkon, and give 'Skellet uramhoz el mentünk es kertük' and 'melyben idö solicitaltuk ismet' where the normalization had other words. 62 cipher words, 2 holes (p[o]rral: o not written; [?segeltene]): 0.943 (50 of 53) -> 0.968 (60 of 62).",
+   "result": "worked",
+   "technique": [
+    "plaintext matching",
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Paragraphs 3-4: the four [?] words of 23 Oct re-read on the image at 4-5x. tiszteket: second sign n (i) under the interlinear's T stroke; valtoztatni: w π w 8 n, no t-a doubling; pedig: б0 '' 4 n 2, e-strokes under the interlinear d; 'uram' is fiam (Λ n π 9; the curl read as ↓ is the interlinear F's descender; the interlinear also reads Fiam). Also corrected in the tsv: segednek (one e fewer), Mihaly (9 n C π б 11). 62 of 66 -> 66 of 66.",
+   "result": "worked",
+   "technique": [
+    "manual reconstruction"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Recount over cipher words, holes by words, sure words only: paragraphs 1-2 60 of 62 (0.968), paragraphs 3-4 66 of 66 (1.0), letter 126 of 128 = 0.984 (was 112 of 119 = 0.941). Both documents over the 95% read bar; the two holes are on the leaf (an unwritten letter, a blotted sign): class read in part -> read.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -186,11 +227,11 @@
    "sender or date identified",
    "catalogue correction"
   ],
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
-  "fraction_read": 0.941,
+  "fraction_read": 0.984,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Reading audit 22 Oct 2026: share of the interlinear that reads as sentences, paragraphs 1-2, about 9 of 17 lines of the normalized text (no cipher transcription, so no token count; estimated). Withdrawn: 0.8, the share of the interlinear read at all, words between holes included. 23 Oct 2026 (b28): paragraphs 3-4 now read from the interlinear checked against the figures, so both parts of the letter read (1.0). 16 Nov 2026, read share over cipher words only (the whole letter is cipher): paragraphs 1-2 50 of 53 words, paragraphs 3-4 62 of 66 words, so 112 of 119 = 0.941, and both parts are read in part (under 95%).",
+  "fraction_read_source": "Reading audit 22 Oct 2026: share of the interlinear that reads as sentences, paragraphs 1-2, about 9 of 17 lines of the normalized text (no cipher transcription, so no token count; estimated). Withdrawn: 0.8, the share of the interlinear read at all, words between holes included. 23 Oct 2026 (b28): paragraphs 3-4 now read from the interlinear checked against the figures, so both parts of the letter read (1.0). 16 Nov 2026, read share over cipher words only (the whole letter is cipher): paragraphs 1-2 50 of 53 words, paragraphs 3-4 62 of 66 words, so 112 of 119 = 0.941, and both parts are read in part (under 95%). 24 Dec 2026 escalation pass (this project): paragraphs 1-2 decoded sign by sign from the full-resolution image, 60 of 62 cipher words (holes p[o]rral, [?segeltene]); paragraphs 3-4 66 of 66 after the four [?] words were settled on the image. 126 of 128 = 0.984; both documents over 95%: read.",
   "verification": [
    "contemporary decipherment",
    "key confirms",
@@ -198,17 +239,17 @@
   ],
   "gaps": [
    {
-    "item": "paragraph 2: the short sentence on the kuruc envoys and the phrase [kihallgatást nyerjen / bővebben meghallgattassék]",
+    "item": "paragraph 1: p[o]rral, the o not written (б0 ↓ ↓ π 6)",
     "blocker": "illegible",
-    "detail": "the interlinear hand overlaps the cipher there; paragraphs 1-2 were not decoded sign by sign under it"
+    "detail": "a writer's omission: the sign is not on the leaf; read on the full-resolution image at 4x (24 Dec 2026)"
    },
    {
-    "item": "paragraphs 3-4: four words [?] on look-alike signs (tiszteket, valtoztatni, uram, pedig)",
+    "item": "paragraph 1: [?segeltene], the key gives l where the interlinear has segetené (segítené), and the last sign is blotted",
     "blocker": "illegible",
-    "detail": "read on the DECODE image at 2-3x; the signs do not settle"
+    "detail": "read on the full-resolution image at 4x (24 Dec 2026); the sense, 'would help', is given by the interlinear"
    }
   ],
-  "notes": "The historical decipherment covers the full cipher and makes the message's substance clear. About one fifth of a publication-quality diplomatic transcription remains uncertain because the interlinear hand overlaps the cipher, not because the cryptographic values are unknown.",
+  "notes": "The historical decipherment covers the full cipher. 24 Dec 2026: the whole letter is now transcribed sign by sign and decoded with the interlinear's alphabet; 2 of 128 cipher words stay holes.",
   "credits": [
    {
     "who": "contemporary",
@@ -220,56 +261,47 @@
    {
     "doc": "mnl-g15-d80-f38",
     "label": "R496, Hentér to Rákóczi, Constantinople 8 July 1707: paragraphs 1-2",
-    "decryption": "texts/mnl-g15-d80-f38_decryption.md",
-    "summary": "Mihály Hentér, Rákóczi's envoy at Constantinople, to Ferenc Rákóczi II, 8 July 1707: the pasha of Belgrade received Rákóczi's gift favourably and offered troops, gunpowder and grain if Rákóczi sent six or seven thousand men against the Serbs; Hentér pressed for the deputation to be heard by the grand vizier, whose audience was delayed amid confusion in the capital; he closes with a request about the liberation of a captive.",
-    "note": "Decryption = the interlinear Hungarian, normalized, copied from NOTES.md; some middle clauses are uncertain or unread (need a Hungarian palaeographer). No transcription of the cipher signs (project work); the archive does not allow the scans to be republished. This entry: paragraphs 1-2 (the Belgrade pasha's offer, the audience sought for the deputation). 16 Nov 2026, read share over cipher words only (README Conventions): the whole letter is in cipher and the blockquote is the normalized interlinear, so all its words count. This entry is paragraphs 1-2 up to 'melyre ígérte magát'; the sentence after it ('[Közvetítője] azt izené ... de a magyar […]') is the start of the paragraphs 3-4 reading, which re-reads it from the figures. 53 words, 50 read; holes: the unread sentence on the kuruc envoys, given only as a bracketed description (one word, extent unknown), and '[kihallgatást nyerjen / bővebben meghallgattassék]' (two words, the least the alternatives show). 0.98 -> 0.943 (50 of 53), under 95%: read in part. With the overlapping sentence in its old normalized form it would be 0.922 (59 of 64). cipher_markup '>' declared; v10_relabel.py measures the whole blockquote, paragraphs 3-4 in their old normalized form included, and gives 0.912: it cannot take paragraphs 1-2 alone.",
-    "language": "hu",
-    "reading_review": {
-     "grade": "B",
-     "by": "Claude (reading audit)",
-     "date": "2026-10-22",
-     "note": "Paragraphs 1-2 of the normalized interlinear read as Hungarian sentences (the pasha received the gift and offers help with troops, powder and grain; Hentér sought an audience for the deputation before the grand vizier) with two bracketed uncertain phrases. Paragraphs 3-4 are mostly [...] and are split off as decoded, not read."
-    },
+    "transcription": "texts/mnl-g15-d80-f38_p1-2_cipher.tsv",
+    "decryption": "texts/mnl-g15-d80-f38_p1-2_decryption.md",
+    "contemporary": "texts/mnl-g15-d80-f38_decryption.md",
     "translation": "texts/mnl-g15-d80-f38_p1-2_en.md",
-    "read_share": 0.943,
-    "state": "read in part",
-    "cipher_markup": ">"
+    "language": "hu",
+    "summary": "Mihály Hentér, Rákóczi's envoy at Constantinople, to Ferenc Rákóczi II, 8 July 1707: the pasha of Belgrade received Rákóczi's gift kindly and said that if Rákóczi sent six or seven thousand men against the Serbs he would secretly help those troops with troops, powder and cannonballs; if only they could destroy the Serbs. Hentér went to a Mr Skellet and asked him to obtain an audience before the grand vizier, which he promised; in the meantime they solicited it again.",
+    "state": "read",
+    "cipher_words": 62,
+    "holes": 2,
+    "read_share": 0.968,
+    "reading_review": {
+     "grade": "A",
+     "by": "this project (escalation pass)",
+     "date": "2026-12-24",
+     "note": "Cipher of paragraphs 1-2 transcribed sign by sign on the full-resolution DECODE image (8 rows) and decoded with the alphabet fixed by the interlinear (texts/mnl-g15-d80-f38_key.tsv); every word checked against the interlinear above it. Two sentences that build in Hungarian; holes p[o]rral (o not written) and [?segeltene] (l where the interlinear has segetené, last sign blotted). The figures correct the 20 Sept normalization at six places (golyobissal, titkon, the Serbs sentence, Skellet uramhoz el mentünk, audentiat szerezen, melyben idö solicitaltuk ismet)."
+    },
+    "note": "24 Dec 2026 escalation pass: replaces the 20 Sept 2026 normalized interlinear (kept as the contemporary text, texts/mnl-g15-d80-f38_decryption.md) as this entry's reading. 62 cipher words from 'Az landor' to 'solicitaltuk ismet'; 'Es izene, hogy let volna' starts the paragraphs 3-4 entry. The decode column of the tsv is the key applied unedited; the reading marks the two places where it departs.",
+    "reading": "texts/mnl-g15-d80-f38_p1-2_reading.md"
    },
    {
     "doc": "mnl-g15-d80-f38",
     "label": "R496, paragraphs 3-4 (the delayed audience, the captive, the closing)",
     "decryption": "texts/mnl-g15-d80-f38_p3-4_reading.md",
     "language": "hu",
-    "state": "read in part",
+    "state": "read",
     "translation": "texts/mnl-g15-d80-f38_p3-4_en.md",
     "transcription": "texts/mnl-g15-d80-f38_p3-4_cipher.tsv",
     "summary": "The audience would have been granted, but a disturbance (turbatio) broke out among the Janissaries; as the chief officials are being changed, Hentér must wait until matters settle; the audience was solicited twice more and the answer was 'habeant patientiam, vocabuntur ad praesentandas literas'; he is hopeful about the liberation of Rákóczi's captive and closes as his humble servant.",
     "reading_review": {
      "grade": "A",
-     "by": "Claude Opus 5.5",
-     "date": "2026-10-23",
-     "note": "Contemporary interlinear decipherment read on the DECODE image at 2-3x and checked word by word against the cipher decoded with the alphabet fixed by paragraphs 1-2 (cipher tsv); the figures correct the interlinear at four places (jancsarsag, turbatio, componalodnak, remenkedem). 6 letters on look-alike signs, 4 words [?]. Clean share 0.000 on the modern Hungarian list, 0.833 explicit holes (b17_score.py HOLES=1); the sentences hold."
+     "by": "this project (escalation pass)",
+     "date": "2026-12-24",
+     "note": "23 Oct 2026 reading (b28) re-read on the full-resolution image at 4-5x: the four [?] words are transcription misreadings corrected in the tsv (tiszteket: the second sign is n, crossed by the interlinear T; valtoztatni: w π w 8 n, no doubling; pedig: б0 '' 4 n 2; 'uram' is fiam, Λ n π 9, the interlinear also reads Fiam). No [?] left; 66 of 66 words. The 23 Oct review graded A with 4 [?] and 6 look-alike letters."
     },
-    "read_share": 0.939,
-    "note": "24 Oct 2026: 93.9% of the words of texts/mnl-g15-d80-f38_p3-4_reading.md read as sense (v2_score explicit holes); coherent sentences but under the 95% read bar, so read in part."
-   },
-   {
-    "doc": "mnl-g15-d80-f38",
-    "label": "R496, Hentér to Rákóczi, Constantinople 8 July 1707: paragraphs 1-2",
-    "decryption": "texts/mnl-g15-d80-f38_decryption.md",
-    "summary": "Mihály Hentér, Rákóczi's envoy at Constantinople, to Ferenc Rákóczi II, 8 July 1707: the pasha of Belgrade received Rákóczi's gift favourably and offered troops, gunpowder and grain if Rákóczi sent six or seven thousand men against the Serbs; Hentér pressed for the deputation to be heard by the grand vizier, whose audience was delayed amid confusion in the capital; he closes with a request about the liberation of a captive.",
-    "note": "Decryption = the interlinear Hungarian, normalized, copied from NOTES.md; some middle clauses are uncertain or unread (need a Hungarian palaeographer). No transcription of the cipher signs (project work); the archive does not allow the scans to be republished. This entry: paragraphs 1-2 (the Belgrade pasha's offer, the audience sought for the deputation), which read.",
-    "language": "hu",
-    "reading_review": {
-     "grade": "B",
-     "by": "Claude (reading audit)",
-     "date": "2026-10-22",
-     "note": "Paragraphs 1-2 of the normalized interlinear read as Hungarian sentences (the pasha received the gift and offers help with troops, powder and grain; Hentér sought an audience for the deputation before the grand vizier) with two bracketed uncertain phrases. Paragraphs 3-4 are mostly [...] and are split off as decoded, not read."
-    },
-    "translation": "texts/mnl-g15-d80-f38_p1-2_en.md",
-    "read_share": 0.98,
-    "transcription_missing": "The cipher signs of paragraphs 1-2 were never transcribed (only paragraphs 3-4 and the end of paragraph 2 were, in texts/mnl-g15-d80-f38_p3-4_cipher.tsv), and the image cannot be reached from a session without the DECODE login: on 14 Nov 2026 the anonymous file server returned its 'Insufficient permissions to see the full image' placeholder for IMG_R496_I3689_P1.png, and the public API record R496 carries no transcription (private_ciphertext true). To unblock: a logged-in DECODE session (the project cookie), then transcribe the rows of paragraphs 1-2 in the sign names of the paragraphs 3-4 file."
+    "read_share": 1.0,
+    "note": "24 Oct 2026: 93.9% (62 of 66), read in part. 24 Dec 2026: 66 of 66 after the four [?] words were settled on the image (signs corrected in the transcription; none takes a second value for a sign): read.",
+    "cipher_words": 66,
+    "holes": 0
    }
-  ]
+  ],
+  "key_file": "texts/mnl-g15-d80-f38_key.tsv",
+  "key_evidence": "The alphabet is fixed by the contemporary interlinear decipherment over every line of the letter and agrees with the closing formula of the sibling letter R533 (wi6xi2i4 = Felséged); the key file lists each value with words that fix it."
  }
 }
