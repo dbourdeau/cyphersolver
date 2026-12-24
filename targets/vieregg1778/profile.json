@@ -234,7 +234,7 @@
   "distinct_symbols": 162,
   "diacritics": {
    "used": true,
-   "note": "two to four strokes under the last figure of some numbers; meaning not established"
+   "note": "one to five strokes under the last figure of some numbers, always as many for the same number; perhaps the number of letters dropped from the word, not established"
   },
   "homophones": {
    "used": true
@@ -255,7 +255,7 @@
   },
   "key_order": "random",
   "word_division": "separator symbol",
-  "notes": "A dot separates words, a dash joins the parts of one word. entries counts 57 grade A, 26 grade B and 27 grade C values, all proposed."
+  "notes": "A dot separates words, a dash joins the parts of one word. entries counts 57 grade A, 28 grade B and 25 grade C values, all proposed."
  },
  "conditions": {
   "prior_solution": {
@@ -273,12 +273,13 @@
   "tools": [
    "verification/outils/voisines.py",
    "verification/outils/controle5.py",
-   "verification/suite-118/outils/compte118.py"
+   "verification/suite-118/outils/compte118.py",
+   "verification/suite-066-123/outils/erratum.py"
   ],
   "models": [
    "claude-opus-5-6"
   ],
-  "sessions": 2,
+  "sessions": 3,
   "first_date": "2026-12-23",
   "last_date": "2026-12-24"
  },
@@ -349,6 +350,15 @@
    ],
    "what": "The kept-out test completed with image 118 at full size, same key, rule and threshold: not measurable. No clear text above the numbers; 16 numbers give 1 passage with two grade A values, 5 with images 24 and 113, 8 required. The judge was not called, no score taken.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "The pages the key was made from (images 66, 72, 73, 123) copied again in full by two blind agents: all 221 numbers stand. Their other halves are in clear, so nothing new to test. Two new blind solvers, rules fixed beforehand: one value reworded, one lowered, three raised from C to B, none added. Not a held-out test.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -364,7 +374,7 @@
   "fraction_read": 0.537,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "In the first three pieces (images 66, 72-73, 123): 79 of 147 coded words without a gloss rest on grade A values only; the 23 with a grade B value, the 26 with a grade C value and the 19 open are not counted (verification/COMPTE-MOTS.txt).",
+  "fraction_read_source": "In the first three pieces (images 66, 72-73, 123): 79 of 147 coded words without a gloss rest on grade A values only; the 27 with a grade B value, the 22 with a grade C value and the 19 open are not counted (verification/COMPTE-MOTS.txt; grades B and C after the erratum in verification/suite-066-123/).",
   "codes_open": {
    "open": 52,
    "total": 162

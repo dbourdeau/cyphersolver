@@ -2,7 +2,7 @@
 
 Status: in progress. **Decoded, not read; key proposed, not validated** (no test was possible). Someone at the time wrote the clear text above 42 of 221 numbers. From those, and from context, we propose values for 110 of the 130 different numbers. Of the 147 coded words with no clear text above them, **79 rest on grade A values only** (0.537).
 
-**The planned test of the key, on images 24, 113 and 118 at full size, cannot be made**: none bears clear text above its numbers, and the three give 5 usable passages for the 8 required (4 from images 24 and 113, 1 from image 118). No score was taken. The key stays proposed, not validated.
+**The planned test of the key, on images 24, 113 and 118 at full size, cannot be made**: none bears clear text above its numbers, and the three give 5 usable passages for the 8 required (4 from images 24 and 113, 1 from image 118). Images 66, 72, 73 and 123 at full size bring nothing new to test: their cipher made the key, and their other halves are in clear. No score was taken. The key stays proposed, not validated.
 
 Contributed by Brice Dudout, with Claude agents. No person has checked the copies or the reading against the images.
 
@@ -29,11 +29,23 @@ The code spells out a year after the word *partage* (partition): [1322] three [1
 
 ## Key
 
-`key.tsv`: 57 values of grade A (38 written above the numbers at the time, 19 from context), 26 of grade B, 27 of grade C.
+`key.tsv`: 57 values of grade A (38 written above the numbers at the time, 19 from context), 28 of grade B, 25 of grade C (corrected on 24 December 2026, see the erratum below).
 
 - **A**: written at the time, or found from context by two solvers blind to each other and fitting two places or more.
 - **B**: found by both, one place only.
 - **C**: the solvers differ, or only one proposes it.
+
+**Erratum, 24 December 2026** (`verification/suite-066-123/`, rules hashed before the images were opened). Two new solvers, blind to the key and to each other, had the full text of images 66, 72, 73 and 123, the pages the key was made from. **This is not a test.**
+
+| Number | Before | Now |
+|---|---|---|
+| 1001 | *d'*, A | *de*, A (written *d'* before a vowel) |
+| 834 | *contre*, B | *contre*, C (both say *pour*, weakly) |
+| 477 | *nos*, C | *nos*, B |
+| 581 | *pri*, C | *pri*, B (*pris*, *prie*) |
+| 1173 | *des*, C | *des*, B, so *in-qui-e-tu-des*, plural (image 123) |
+
+No number gained a value. These solvers were more cautious than the first: of the 19 grade A values from context, both found 11 and at least one found 16; of the 26 of grade B, 9 and 21. A later test on kept-out pages must use the key as it was, `verification/suite-118/cle-publiee.tsv`, or a new freeze.
 
 Some fit without help from the clear words: *au-tri-che* (923-867-674), *du-ché* (722-674), *du-pe* (722-1049), *au de-là* (923 992-750). *Mediating courts* (1304, 860-621-146) is disputed: the other solver read "deux Impératrices".
 
@@ -45,16 +57,20 @@ Some fit without help from the clear words: *au-tri-che* (923-867-674), *du-ché
 - **The same test with images 24 and 113 at full size** (`verification/suite-024-113/`): **not measurable**. The protocol, hashed before the images were opened, allowed two ways. With clear text of the time above the numbers: there is none. Without it: a blind judge must pick the true key among shuffled ones on at least 8 passages carrying two grade A values each. Two blind copies agree on all 54 groups. Ten groups of image 24 repeat image 123 and are left out. The 44 new ones hold 13 grade A values and give **4 such passages**, on the division most favourable to us, made after the copies were read. The judge was not called and no score was taken. This says nothing for or against the key.
 - **The last kept-out image, 118, at full size** (`verification/suite-118/`): **the test is not measurable**. Same key, same rule and same threshold, over the three images together; the division into passages was done by a program hashed before the image was opened. Two blind copies agree on all 16 numbers (one left open the letters before 320 and 401). They hold 4 grade A values (10 twice, 992, 266) and give **1 passage**, so 5 in all. With 4 values image 118 could give 2 passages at most, so no other division reaches 8. The judge was not called. This says nothing for or against the key.
 - Word count of image 118: of 15 coded words, 4 rest on grade A values only (0.267); leaving out the three letter-and-number names, 4 of 12 (0.333).
-- What fits on image 118, seen after the count and not a test: "contre [595] [1206] de [952] à crain- dans ces circonstances" (834, grade B; 266, grade A) and "un [336-1156] suffisant de *troupes*" (936, grade C). *Contre tout coup de main à craindre* would suit the first. *Tout* also suits 595 on image 66 ("[595] [438] doit nous ouvrir un peu les [yeux]"), and *main* suits 952 on image 113 ("de le [952-664] dans tous ses [1129]", *de le main-tenir*). These are guesses of one solver who knew the key, for a later worker to try; they are not entered in `key.tsv`.
-- What fits, without being a test: "ni faire [1308] *des troupes*" (1173, 936, both grade C, image 24).
+- What fits on image 118, seen after the count and not a test: "contre [595] [1206] de [952] à crain- dans ces circonstances" (834, now grade C; 266, grade A) and "un [336-1156] suffisant de *troupes*" (936, grade C). *Contre tout coup de main à craindre* would suit the first. *Tout* also suits 595 on image 66 ("[595] [438] doit nous ouvrir un peu les [yeux]"), and *main* suits 952 on image 113 ("de le [952-664] dans tous ses [1129]", *de le main-tenir*). These are guesses of one solver who knew the key, for a later worker to try; they are not entered in `key.tsv`.
+- What fits, without being a test: "ni faire [1308] *des troupes*" (1173, now grade B; 936, grade C; image 24).
+- **Pages of the key copied again in full** (images 66 left, 72 right, 73, 123 right; two blind copies): the 221 numbers stand. Four were doubtful to a copyist and were settled on the enlarged image: the first 1314, 832 (or 892), B97, Q376. The clear text around the numbers is now complete (`verification/suite-066-123/texte.txt`).
+- **Strokes under the last figure**: always the same count for the same number: 735 five (three times), 976 two (twice), 860 three, 896 two, 266 one (image 72). A guess, made after the fact: the word is cut short, and each stroke stands for a letter dropped: *occup(ation)*, *pla(ce)*, *médiat(ion)*, *doi(ve)*. It would favour *médiatrices* over *Impératrices*. Against it: 266, without a stroke on image 118, seems to be *craindre* whole, and one stroke does not give *crain*.
+- **Clear words near by**: the undated P.S. says *mettre cette affaire sur le tapis* in clear further on, as we read 1284-1151-s; the P.S. of 11 December 1778 (image 66 right) speaks in clear of *la restitution entière* and *la restitution des Districts occupés*, as we read 1250 721-e, 25-867-100-34-s and 735. This was noticed afterwards and not measured; whoever made the first key had seen these pages whole, reduced.
 - **Second solver**, added after the first two failed and fixed before it ran: same value for 19 of 20 context values fitting two places or more (14 required) and 26 of 35 fitting one. Shuffled values give 4 and 5 at most. It worked on the same text and is the same model, so this does not validate the key.
 
 ## Limits
 
 - The coordinator saw the images reduced before writing the protocol.
-- Image 118 (4,687 x 3,423 pixels) was fetched by a declared program, not by the agent who ran the test. The two copyists were not shown the first five lines of its left page (a misplaced crop); the coordinator opened them: clear text, no number. Images 117 and 119 were not looked at.
+- Image 118 (4,687 x 3,423 pixels) was fetched by a declared program, not by the agent who ran the test. The two copyists were not shown the first five lines of its left page (a misplaced crop); the coordinator opened them: clear text, no number. Images 117 and 119 have since been seen at full size by our survey: no cipher.
 - All copyists and solvers are Claude agents. Hashes are local only.
 - In `verification/`, local folder names were taken out of the two instruction files and of `voisines.py`; the hashes in `GEL.txt` are those of the originals.
+- The undated P.S. goes on after image 73, on a page seen at 900 pixels only.
 - The second solver listed the file names of the working folder, without opening any file but its own.
 - The rest of the volume (227 images) was surveyed at 900 pixels only: a clear copy could be there. Gesandtschaft Wien 715 was not looked at.
 
