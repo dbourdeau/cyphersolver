@@ -1,6 +1,6 @@
 # Translation: ten cipher telegrams of the Secretaría de Guerra y Marina to the commander of the 2nd Military Zone, Chihuahua, 1908
 
-Free English rendering of reading.md. Words in ( ) are supplied for sense;  [code] marks a code number whose meaning is not known.
+Free English rendering of reading.md. Words in ( ) are supplied for sense; [code] marks a code number whose meaning is not known.
 
 ## j27a — 27 June 1908, G. Cosío (urgent)
 
@@ -18,7 +18,7 @@ You are authorised to order [code] by railway to that place the first cadre (cua
 
 Please inquire into the source of the report of an attack on Ciudad Juárez by a thousand men, which this Ministry thinks unbelievable, and report by this channel.
 
-## jl03 — 3 July 1908, José Mier
+## jl03 — 5 July 1908, José Mier
 
 Today twenty-four packages with eighteen thousand cartridges are being loaded on the railway for the Third Regiment in that place, and eleven packages with eight thousand cartridges for the first cadre (cuadro) of the Regiment in Durango. I refer to the cipher message on this.
 
@@ -32,7 +32,7 @@ Please order a sufficient escort to go to Casas Grandes for fifty prisoners who 
 
 ## jl09 — 9 July 1908, José M. Mier
 
-Please say by this channel what opinion you have formed of the record of Santana Pérez, who is in the village of Yepómera, district of Guerrero, in that State.
+Please say by this channel what opinion you have formed, and the record of Santana Pérez, who is in the village of Yepómera, district of Guerrero, in that State.
 
 ## jl10 — 10 July 1908, G. Cosío
 
