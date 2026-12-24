@@ -1,0 +1,386 @@
+{
+ "schema_version": 1,
+ "target": "maryligons1577",
+ "title": "Mary Queen of Scots to Ligons, Sheffield, 3 August 1577: the cipher passage missing from the period decipherment",
+ "documents": [
+  {
+   "id": "sp531085",
+   "shelfmark": "TNA, SP 53/10 no. 85 (cipher leaf; ink folio 13); decipherment no. 86 (ink folios 15-16); DECODE R3826",
+   "date": "3 August 1577",
+   "year": 1577,
+   "country": "England",
+   "route": "Sheffield -> France (Ligons)",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate folio",
+     "printed edition"
+    ],
+    "source": "Period decipherment on a separate leaf (SP 53/10 no. 86, same head mark as the cipher leaf), printed nearly in full in Boyd, Calendar of State Papers Scotland V (1907), no. 260, pp. 232-233. Neither has the 129 signs of cipher lines 24-25.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 499,
+    "distinct": 64,
+    "unit": "symbols",
+    "measured": true,
+    "file": "cipher_signs.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DECODE R3826 images (signed-in access), transcribed by Claude in MQS-04 Part A, frozen and stamped 2026-12-23T04:18Z. Blind second reading of lines 22-28 (BLIND-6, Claude Opus 5.6, images only, no key).",
+    "image_quality": "good",
+    "notes": "499 signs in lines 22-28 measured with docs/_check_profile.py --measure cipher_signs.txt --drop-first; the whole leaf has 2,236 signs and 73 sign labels with the MQS-04 parser (not re-measured here). Known fault kept as frozen: the closed-box and open double-cross forms were merged as '#' in about 30 places; the held key leaf shows them as two signs (a, n)."
+   },
+   "read": "read in part"
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Hand-drawn sign substitution: several signs for common letters (e has at least four), word signs for common words (and, for, shall, that, which, you, of) and null signs.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 64,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": "unknown",
+   "kinds": [
+    "common words"
+   ],
+   "unread_groups": 1
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "unknown",
+  "notes": "distinct_symbols counts lines 22-28 only (64 labels). One sign in line 24 (tall ringed eight with a cross) is on neither the alignment key nor the held key leaf R4008; it stands where a person is wanted."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Period decipherment SP 53/10 no. 86 covers the whole letter except the 129 signs of lines 24-25; Boyd V no. 260 prints that decipherment nearly in full; Thorpe 1858 p. 924 summarises it; Labanoff V p. 86 mentions the letter. No reading of the 129 signs was found in the sources checked (PRIOR_ART.md).",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "key from archive"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "The project owner supplied signed-in DECODE access and chose the volume. No person checked signs, key or reading by hand.",
+  "tools": [
+   "EM alignment of cipher signs to the decipherment (align2.py)",
+   "simulated annealing (sa.c, runsa.py)",
+   "trigram LM scoring on Thorpe 1858 OCR text (decode_once.py)",
+   "single frozen decode (decode.py)",
+   "Cyphersolver checkers: _check_profile, _check_terms, _check_reading, _check_writeup, _validate (en-1640s), _replay",
+   "ChatGPT (OpenAI) non-Anthropic prior-art search, no decipherment"
+  ],
+  "models": [
+   "Claude (Anthropic); exact model of the MQS-04 run not recorded",
+   "claude-opus-5-6 (BLIND-6 blind reader)",
+   "claude-opus-5-5 (this package)"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "access",
+   "what": "Viewed DECODE R3826 images: cipher leaf no. 85, decipherment leaf no. 86, docket and neighbour papers; folio table written before any print was opened.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Transcribed the 28 cipher lines with a shape-only sign list and the decipherment leaf; frozen and stamped 04:18Z (manifest fdc52b15...). Box and open double-cross forms merged as one sign in about 30 places (known fault, not corrected in the freeze).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "solver",
+   "technique": [
+    "EM alignment"
+   ],
+   "what": "First alignment build: hard EM from a flat start (align.py).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing"
+   ],
+   "what": "Second build: quenched known-plaintext annealer (sa_v1_failed.c).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "solver",
+   "technique": [
+    "EM alignment",
+    "simulated annealing",
+    "plaintext matching"
+   ],
+   "what": "Aligned the cipher with the decipherment leaf: 2,107 signs aligned, 71 sign types, 91.3% of signs take their main value. A stretch of 129 signs in lines 24-25 has no counterpart on the leaf. The aligner output, including that stretch, was seen before the key freeze.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "EM alignment"
+   ],
+   "what": "Same aligner on reversed plaintext: 34.1% of signs take their main value; on shuffled ciphertext: 32.1% (real 91.3%).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "key from source",
+   "what": "Froze the key from the alignment with the 129-sign stretch left out, and a second key from cipher lines 1-14 only; stamped 04:24:17Z (manifest 9fa53755...).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "what": "Single decode of the 129 signs with the frozen key: S 123, E 4, N 2 (95.3% S); stamped 04:24:49Z (manifest a69b32d3...).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Stretch decode scores -2.6525 per letter (trigram LM). 5,000 key shuffles (letter values permuted among one-letter signs; nulls and word signs fixed): best -4.0700 at seed 20261112, -3.9322 at seed 7; none at or above the real score.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Held-out half: key from lines 1-14 used on lines 15-28 (1,073 signs, 8 without value) scores -2.6736; best of 5,000 shuffles -4.1771 (seed 20261112) and -4.1020 (seed 7); none at or above. The first-half annealer used n-gram statistics from the first half of the decipherment only.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "First look, after the decode stamp, at the held key leaf R4008 (SP 53/23, Somer no. 41, 'Alphabeth betwene the said Queene and Ligons', August 1577), compared by eye: every sign used more than twice has a counterpart at the same or a compatible value; corrections 7 = q, lam = u, mm = of, xo = that, XO = who, '#' two signs. The sign in line 24 position 44 is not on the leaf. Not scored by script.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "literature search",
+   "what": "Thorpe 1858, Boyd V (archive.org OCR), Labanoff IV-VII, Cyphersolver leads and catalogue: the 129-sign passage not found. British History Online paywalled.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "BLIND-6: an isolated agent re-transcribed lines 22-28 from the images with no key (499 signs, identical per-line counts).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "BLIND-6 comparison: label map learnt from lines 22, 23, 26-28 applied to lines 24-25: 155 of 161 signs agree (96.3%); one true difference (line 24 sign 33). No crossing-out seen in lines 23-26.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Re-ran the frozen control script unchanged: output identical to the stamped output. Package decoder reproduces the frozen per-sign decode exactly.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "literature search",
+   "what": "Six web calls for sources not yet checked: BHO Calendar of Scottish Papers vol. 5 pp. 231-242 (paywalled, entry text not seen); Tomokiyo, Leader 1880 and a phrase search found nothing relevant. Lodge and Lasry not searched.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 127 tokens, 45 types, en-1640s order 4: reading -2.358 per letter; random keys -5.653 (z 9.1); key annealed onto shuffled ciphertext best -2.586 (mean -2.647, z 3.6); annealer on the real text -2.719. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "literature search",
+   "what": "Prior art re-checked for filing (PRIOR_ART.md, 24 Dec 2026): Cyphersolver fresh shallow clone (HEAD 4b896345) targets, catalogue, leads and SOLVED_CATALOGUE; Zenodo API with explicit AND queries and a positive control; DECODE record page R3826; Boyd V no. 260 from the archive.org OCR; web search for Tomokiyo. No source mentions or prints the 129 signs of cipher lines 24-25.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Key replay (docs/_replay.py, replay.py): frozen key.tsv applied to the 129-sign stretch of cipher.txt against the marked replay text in reading.md: 127 units with a value, 124 exact, 3 marked, 0 unmarked; 2 signs with no value. One word ('but') reports silent from a tie in the edit-distance aligner (sign 8 given to 'that'), not an unmarked emendation.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "literature search",
+   "what": "Non-Anthropic prior-art check (ChatGPT, X-GPT-PA-01 item 2): Boyd V no. 260 pp. 232-233 inspected, Buxton passage absent; Tomokiyo cryptiana lists the letter, decipherment no. 86 and key SP 53/23 no. 41, nothing on Buxton; Lasry, Biermann and Tomokiyo 2023 and HistoCrypt 2024 searched, nothing. Verdict: RISK for the rest of the letter, NOT FOUND for the Buxton passage.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-24",
+   "model": "en-1640s",
+   "file": "validation.tsv",
+   "tokens": 127,
+   "types": 45,
+   "tokens_per_type": 2.82,
+   "score": -2.358,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -5.653,
+     "sd": 0.362,
+     "max": -4.835,
+     "z": 9.1,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.647,
+     "sd": 0.08,
+     "max": -2.586,
+     "z": 3.6,
+     "p": 0.1429
+    }
+   },
+   "power": -2.719,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.358; polyphony 0.0; 2 unread tokens left out; annealer on the real text from random keys reached -2.719"
+  },
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key values taken by alignment from the period decipherment (SP 53/10 no. 86) of the rest of the same letter, frozen, applied once to the 129 signs that the decipherment lacks, then confirmed by eye against the held key leaf R4008.",
+  "key_evidence": "Held key leaf R4008 (SP 53/23, Somer no. 41) agrees by eye with every sign used more than twice, with listed corrections; held-out half (key from lines 1-14 on lines 15-28) beats all 10,000 shuffles.",
+  "parts": [
+   {
+    "label": "Cipher lines 24-25, the 129 signs missing from the period decipherment",
+    "method": "key recovered based on adjacent plaintext",
+    "extent": "partial"
+   },
+   {
+    "label": "Rest of the letter",
+    "method": "read from existing decipherment",
+    "extent": "complete"
+   }
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "catalogue correction"
+  ],
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read": 0.9845,
+  "fraction_coherent": 0.9535,
+  "fraction_read_source": "decode_stretch.tsv, the 129-sign stretch only: 127 of 129 signs have a value in the frozen key (fraction_read); 123 of 129 give the right letter or the start of the right word (fraction_coherent). Word count (strict): 26 of 31 words read without emendation or hole.",
+  "codes_open": {
+   "open": 1,
+   "total": 1,
+   "tokens_open": 1
+  },
+  "verification": [
+   "contemporary decipherment",
+   "key confirms",
+   "historical consistency",
+   "statistical test"
+  ],
+  "provenance": "project",
+  "credits": [
+   {
+    "who": "mcbratney",
+    "role": "solution",
+    "note": "PR #3484, with Claude: transcription, key values and reading of the cipher passage.",
+    "date": "2026-12-24"
+   },
+   {
+    "who": "decode",
+    "role": "pointer",
+    "note": "DECODE record R3826 images (cipher and decipherment leaves) and R4008 (held key leaf). Images not reproduced here."
+   },
+   {
+    "who": "boyd",
+    "role": "historical research",
+    "note": "Calendar V nos. 260, 262 and 275 (1907): the printed decipherment and the same-day letter to Morgan that puts the Lord Treasurer at Buxton."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Line 24 sign 44 (tall ringed eight with a cross), once: a person, probably the Lord Treasurer (inference)",
+    "blocker": "no-key-material",
+    "detail": "Not on the alignment key or the held key leaf R4008; occurs once."
+   },
+   {
+    "item": "Line 24 sign 43, read r, directly before that sign",
+    "blocker": "too-short",
+    "detail": "Value r is well attested for the sign, but r makes no word here; one occurrence in this position."
+   },
+   {
+    "item": "Line 24 sign 33, read o (\"from\"); the blind reader marked it doubtful",
+    "blocker": "needs-physical-access",
+    "detail": "Only a person's look at the original or a better image than the DECODE scan can settle it; one of three signs (33, 43, 44) flagged for a person's look."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "sp531085",
+    "label": "Cipher lines 24-25: the 129 signs missing from the period decipherment",
+    "language": "en",
+    "transcription": "cipher.txt",
+    "decryption": "decode_stretch.txt",
+    "reading": "reading.md",
+    "contemporary": "decipherment_leaf.txt",
+    "state": "read in part",
+    "cipher_words": 31,
+    "holes": 5,
+    "read_share": 0.8387,
+    "summary": "Mary tells Ligons that since 'his' (P's) parting from Buxton someone else has come there and keeps very quiet, where the other made a show of his magnificence. Leicester had been at Buxton that summer; Boyd no. 262, the same day, has 'The Lord Great Treasurer is now at Buxton in quiet manner.' The names are inference.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3484 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "One coherent sentence with two holes (the name sign and the letter before it) and three emended words (who, quyet, demonstration). Cipher lines 24-25 compared with the DECODE image."
+    },
+    "translation": "reading.md",
+    "note": "Modern English rendering in reading.md section 4. reading_review is an AI review (not a person); the maintainers' review is owed. The rest of the letter (cipher lines 1-23, 26-28) is not re-deciphered here: its reading is the period decipherment (decipherment_leaf.txt, Boyd V no. 260), and it is not claimed."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "'Read in part' because the strict word count of the stretch is 26/31 = 83.9%. Burghley and Leicester are inferences: neither name is in the cipher. Why the passage is missing from the decipherment leaf is not known; an eye-skip from 'but' to 'but' is a guess. The leaf comparison was by eye and was done by the same agent that froze the key. AI-checked; no person has checked this by hand."
+ }
+}
