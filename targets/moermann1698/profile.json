@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "moermann1698",
- "title": "Mörmann, Bavarian resident in Vienna, to Brussels, 12 April 1698 and 10 January 1699 (BayHStA Gesandtschaft Wien 115): a reversed number alphabet with nulls and a small list of names, tested on the second report",
+ "title": "Mörmann, Bavarian resident in Vienna, 12 April 1698, 10 January and 16-17 February 1699 (BayHStA Gesandtschaft Wien 115): a reversed number alphabet with nulls and a small list of names, tested on the second report and on a third paper",
  "documents": [
   {
    "id": "report-1698",
@@ -74,6 +74,42 @@
     "image_quality": "good",
     "notes": "Only the sentences with cipher. Made by a Claude agent that knew the key; two blind copies from 900-pixel images are in verification/."
    }
+  },
+  {
+   "id": "letter-feb1699",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 115, images 199-204",
+   "date": "16-17 February 1699",
+   "year": 1699,
+   "country": "Austria",
+   "route": "Mörmann, Bavarian resident in Vienna -> a minister of the Elector, Brussels (recipient inferred)",
+   "places": {
+    "from": "Vienna",
+    "to": "Brussels"
+   },
+   "language": "German",
+   "pages": 10,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "margin"
+    ],
+    "source": "Decipherment of the time in pale ink, opposite nearly every line with cipher; partly covered by later replies.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 114,
+    "distinct": 45,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/letter-feb1699.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images, about 4,670 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Only the sentences with cipher. Two copies by Claude agents made before the key was opened; both saw the marginal decipherment."
+   }
   }
  ],
  "system": {
@@ -87,7 +123,7 @@
    "width": "variable",
    "separation": "dots"
   },
-  "distinct_symbols": 90,
+  "distinct_symbols": 94,
   "diacritics": {
    "used": false
   },
@@ -103,19 +139,19 @@
     "titles",
     "common words"
    ],
-   "unread_groups": 58
+   "unread_groups": 49
   },
   "nulls": {
    "present": true
   },
   "key_order": "alphabetical",
   "word_division": "partial",
-  "notes": "unread_groups counts the 58 places left open, not distinct signs. key_order is for the spelling alphabet."
+  "notes": "unread_groups counts the 49 places left open, not distinct signs. key_order is for the spelling alphabet."
  },
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "Slip of the time laid in the 1699 report (image 169 right); it covers part of one page.",
+   "where": "Slip of the time laid in the 1699 report (image 169 right); it covers part of one page. The February 1699 letter is deciphered in its margin (images 199-203).",
    "found": "during attempt",
    "used": true
   },
@@ -128,12 +164,14 @@
   "human_role": "Brice Dudout chose the archive and set the rules. No person has checked the copies or the reading against the images.",
   "tools": [
    "verification/tools/test_alphabet.py",
-   "verification/tools/decode.py"
+   "verification/tools/decode.py",
+   "verification/feb1699/test_feb1699.py",
+   "verification/feb1699/decode_feb1699.py"
   ],
   "models": [
    "claude-opus-5-6"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-12-24",
   "last_date": "2026-12-24"
  },
@@ -181,18 +219,38 @@
    ],
    "what": "Sentences with cipher copied from full-size images: 32 spelled words, 128 signs fixed by the slip, 65 probable from context, 58 open.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Unchanged alphabet on the two spelled words of the February 1699 letter, against the marginal decipherment: 14 of 14 letters; best of 10,000 shuffled keys 8 of 14.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Signs of the list paired with the marginal decipherment of February 1699: 16 signs fixed, 4 probable; B2 corrected from Bavaria to the Elector. Put back in the two reports: open places 58 to 47, probable 65 to 13.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "partial",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "The spelling alphabet was guessed from the numbers in their clear context; nine signs of the list were then taken from the slip of the time, the others from context.",
+  "method_basis": "The spelling alphabet was guessed from the numbers in their clear context; nine signs of the list were then taken from the slip of the time, sixteen from the marginal decipherment of February 1699, the others from context.",
   "first_break": false,
-  "key_evidence": "Spelling alphabet, unchanged, on two blind copies of a report kept out: -3.415 and -2.912, above all 247 control alphabets (best -3.622 and -3.988); then confirmed by a slip of the time. Copy A is weak and few of its words read as they stand. Freeze local only. The list of names: nine signs from the slip, the rest probable or open, not tested.",
+  "key_evidence": "Spelling alphabet, unchanged, on two blind copies of a report kept out: -3.415 and -2.912, above all 247 control alphabets (best -3.622 and -3.988); then confirmed by a slip of the time. Copy A is weak and few of its words read as they stand. Freeze local only. On the February 1699 letter it gives 14 of 14 letters of the marginal decipherment (best of 10,000 shuffled keys 8). The list of names: 25 signs from decipherments of the time, the rest probable or open.",
   "contribution": [
    "transcription",
-   "key recovered"
+   "key recovered",
+   "key extended or corrected"
   ],
   "verification": [
    "matched control",
@@ -210,12 +268,12 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "date": "1699",
-    "note": "slip laid in the 1699 report"
+    "note": "slip laid in the 1699 report; marginal decipherment of the February 1699 letter"
    }
   ],
   "gaps": [
    {
-    "item": "58 places with open signs (A, V, 139, 137, 130 and others)",
+    "item": "49 places with open signs (A, V, 137, 130 and others)",
     "blocker": "open-codes",
     "detail": "other reports by the same writer in the Vienna legation volumes may hold more slips"
    },
@@ -241,10 +299,10 @@
     "language": "de",
     "state": "read in part",
     "cipher_words": 76,
-    "holes": 42,
-    "read_share": 0.447,
+    "holes": 15,
+    "read_share": 0.803,
     "summary": "The Spanish envoy in Vienna on the Spanish succession: what France intends in Spain, and how Bavaria might gain as the third party.",
-    "note": "holes counts 30 probable and 12 open signs."
+    "note": "holes counts 6 probable and 9 open signs."
    },
    {
     "doc": "report-1699",
@@ -257,10 +315,26 @@
     "language": "de",
     "state": "read in part",
     "cipher_words": 207,
-    "holes": 81,
-    "read_share": 0.609,
+    "holes": 45,
+    "read_share": 0.783,
     "summary": "A courier has reached Vienna with news that the King of Spain names the Bavarian Electoral Prince his heir; how the Emperor, the Empress and the envoys took it.",
-    "note": "Part of one page was already known in clear, from the slip. holes counts 35 probable and 46 open signs."
+    "note": "Part of one page was already known in clear, from the slip. holes counts 7 probable and 38 open signs."
+   },
+   {
+    "doc": "letter-feb1699",
+    "label": "Postscripts from Vienna, 16-17 February 1699: passages in cipher",
+    "transcription": "transcription/letter-feb1699.txt",
+    "decryption": "decryption/letter-feb1699.txt",
+    "contemporary": "transcription/letter-feb1699.txt",
+    "reading": "decryption/letter-feb1699.txt",
+    "translation": "reading/letter-feb1699_en.md",
+    "language": "de",
+    "state": "read in part",
+    "cipher_words": 93,
+    "holes": 8,
+    "read_share": 0.914,
+    "summary": "How the envoys in Vienna took the death of the Bavarian Electoral Prince, and who may now have Spain; the Duke of Savoy as the third party.",
+    "note": "Already deciphered at the time in the margin. holes counts 6 probable and 2 open signs."
    }
   ],
   "key_file": "key.tsv"
