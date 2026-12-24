@@ -149,23 +149,28 @@ reached the same pairing independently. Its `targets/deboli1790/NOTES.md` adds f
 
 ## Remaining gaps
 
-- Despatches other than the five of the sample (100 items, about 440 cipher images) - blocker: not-attempted; their
-  decipherments exist in ZbPop 421 and the pairing is established, but the cipher was not transcribed or checked
+- Despatches other than the five of the sample and 019 (99 items) - blocker: not-attempted; their
+  decipherments exist in ZbPop 421 for all but 014 and the pairing is established, but the cipher was not transcribed or checked
   against them in this session.
 - Despatch 001 (4 Jan, 2,202 groups transcribed) and 003 (first page transcribed) - blocker: not-attempted; the ZbPop
-  421 item for 4 Jan (088, k. 297, 301) is short for 2,202 groups and was not checked.
-- Despatches 014 (18 Feb) and 019 (8 Mar) - blocker: not-attempted; no ZbPop 421 partner found; items 003 and 039 of
-  ZbPop 421 are undated and may be them.
+  421 item for 4 Jan (088, k. 297, 301) is short for 2,202 groups; its continuation is the undated item 039 (matched by
+  reading on 24 Dec 2026, not yet aligned group by group).
+- Despatch 014 (18 Feb) - blocker: not-attempted; no ZbPop 421 partner found. The undated item 039 belongs to 001, and
+  item 003 has only an envelope and scraps.
+- Despatch 019 (8 Mar): 40 unread and 80 probable words of 1,285 - blocker: open-codes; read from the cipher on 24 Dec
+  2026 without a clear copy (last section). Aligning 001 with item 039 would give more paired values.
 - 34 groups of the sample have no place in the decipherment - blocker: open-codes; listed as "?" in `align/`.
 
 ## Escalation
 
 - [x] siblings: the 1792 Danzig letters (ZbPop 415) have clear copies filed with them; their code is code B, which 1791 also uses.
 - [x] clear-pages: done. This is how the decipherments were found (ZbPop 421).
-- [x] known-keys: ZbPop 444/451/453/454 not online; not needed with the decipherments in hand.
+- [x] known-keys: ZbPop 444/451/453/454 not online; not needed with the decipherments in hand. For 019, which has none,
+  `key_K4.tsv` of deboli1788 was used with the key of this folder.
 - [x] print: Zielińska & Danilczyk edit only 1780–1782; Szczygielski 2014 cites only the King's clear letters (ZbPop 420); nothing for 1791 in print.
 - [n/a] key-rebuild: the text comes from the contemporary decipherment; the partial code tables are a by-product.
-- [n/a] retry: the doubtful cipher readings of the sample were resolved against the decipherment.
+- [n/a] retry: the doubtful cipher readings of the sample were resolved against the decipherment. In 019, 20 values were
+  added in a separate file (`key_additions_019.tsv`).
 
 ## Prior work
 

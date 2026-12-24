@@ -62,17 +62,21 @@ A syllabary of two- and three-letter groups (`tin`, `cel`, `pan`, `ton`), number
 signs (`Xeq`, `Punder` = e, `DEL`), with word codes (`Cshape` = cardenal) and marks. Not key B of 1632
 (`targets/santacruz1632/`: `42` = de, `16` = y there; en and r here).
 
-`vandergalien/4401/key.json`: 191 signs, each with its evidence, every counted value graded D (aligned with a period
-decipherment): D.96 (marginal decipherment, PARES 12877555 frame 37), D.101/102, D.103/104 (frames 49-56), D.108/110,
-D.111/112, D.114/115 and D.121/122 (PARES 12877672). D.113 itself is not among the sources (checked: no evidence line cites D.113 or frame 29).
+`vandergalien/4401/key.json`: 193 signs since 24 Dec 2026 (191 before), each with its evidence, every counted value
+graded D (aligned with a period decipherment) except `135+` = socorra (P, probable): D.96 (marginal decipherment, PARES 12877555 frame 37), D.101/102, D.103/104 (frames 49-56), D.108/110,
+D.111/112, D.114/115 and D.121/122 (PARES 12877672). On 9 Dec 2026 no evidence line cited D.113 or frame 29; the two signs added
+on 24 Dec, `DEL+` (also from D.134/135) and `135+`, name the word of D.113 as support as well.
 
 Outcome method: key recovered based on plaintext from external sources (decipherments of other letters of the same
 correspondence). No held-out test.
 
 **DEL+.** In D.108 the group `42 DEL+ 16` stands where D.112 (the decipherment of D.111, a re-encipherment of the same
 dispatch) reads *encargar*; but D.111's own cipher spells *encaminar* syllable by syllable (frame 22). The contributor
-rejects the value *carga* and leaves DEL+ unvalued (`rejected_value.json`); *encaminar* in D.113 is a hole. We agree:
-the group has two candidate values and no clean pair.
+rejected the value *carga* (`rejected_value.json`), and until 24 Dec 2026 DEL+ had no value and *encaminar* in D.113 was a
+hole. Since then D.134/135, where `42 DEL+ DEL ho` stands for *encaminando*, gives DEL+ = *camina* (grade D in
+`4401/key.json`), and *encaminar* is counted. `5484/key.json` (D.118) still has the old value *carga* (grade E); no word uses
+it there. The six keys therefore disagree on DEL+, and also on plain `193`: *voluntad* in `4403/key.json` (D.145, from
+D.124/125, told apart from primed `19'3` = *avise*), *avise* in the other five, where no counted word uses it.
 
 ## Check made here (9 Dec 2026, maintainer review)
 
@@ -130,7 +134,7 @@ more alignments on D.108, D.111/112, D.114/115. Our checks:
 
 - [x] siblings: D.96, D.101/102, D.103/104, D.108/110, D.111/112, D.114/115, D.121/122, D.124/125, D.134/135, D.148/149
   aligned for the key; the undeciphered siblings D.99, D.107, D.118 (and D.117), D.143, D.145 are now read with it. None
-  of them carries a decipherment, so they value no open code; the codes open in D.113 (`88`, `135+`) are open in them too.
+  of them carries a decipherment, so they value no open code; `88` is open in D.113 and D.107, `38~` in D.143 and D.145.
 - [x] clear-pages: D.117 is the other copy of D.118 and writes part of the cipher passage in clear; used for the sense of
   D.118's holes, not counted. No other clear copy; the dockets (frames 4, 37, 43, 46) are clear summaries only.
 - [x] known-keys: key B of 1632 and key A of 1629-1632 differ (see above); the 1635 general cipher
@@ -138,27 +142,27 @@ more alignments on D.108, D.111/112, D.114/115. Our checks:
 - [x] print: CCE III (Lonchay-Cuvelier) has no entry for 24 July 1634; Tomokiyo has no table of this key; contributor's
   phrase searches found no text.
 - [x] key-rebuild: every aligned sibling pair in the units D.85-105, D.106-116, D.117-130 and D.133-150 used by the
-  contributor; DEL+ examined and left open.
+  contributor; DEL+ valued *camina* from D.134/135 and `135+` *socorra* on 24 Dec 2026.
 - [x] retry: every hole retried against the merged keys of the six letters; none of the open codes has a value in any.
 
 ## Transcription doubts
 
-- `DEL+` (29.07) - read: a taller outline triangle with an attached +, kept apart from DEL; checked: image (here), decode, transcription (the second transcript agrees); a hole.
+- `DEL+` (29.07) - read: a taller outline triangle with an attached +, kept apart from DEL; checked: image (here), decode, transcription (the second transcript agrees); *camina* from D.134/135, *encaminar* counted since 24 Dec 2026.
 - `han~` / `han^` (29.08) - read: the forked mark over han; checked: image, decode, transcription (the two transcripts name the mark differently); a hole.
 - `33E'`, `49'` (29.05) - read: raised marks kept, not normalised; checked: image (here), decode; `49'` is a hole, `33E'` gives a sure word.
 - `puz3` (29.08, 29.10), `Lloop` (29.02, 29.04) - read: one label each, compared with the sibling instances; checked: image (contributor), decode; words sure.
 - the one sign on which the two blind transcripts of D.113 differ (216 of 217 agree, `vandergalien/4401/sign_comparison.json`) - read: as in the published transcription; checked: image (contributor), decode, transcription; it falls in a word that is already a hole.
 - `67` (D.99 45.14:5) - read: 67 (blind: 63); checked: image (here, frame 45: the same 7 as `71` at 45.15), decode, transcription; gives *persona*, sure.
-- `tic` (D.99 45.16:14) - read: tic, not tt; checked: image (contributor), decode; the word *podáis* is a hole either way.
+- `tic` (D.99 45.16:14) - read: tic, not tt; checked: image (contributor), decode; *hazer*, and *podáis hazer* is counted since 24 Dec 2026.
 - `?ink`, `?p ?ten` (D.99 45.08-45.09) - read: blot and stain; checked: image (here), decode; holes.
-- `Ploop` (D.107 3.11:7) - read: Ploop, not L (the second transcriber's `g L`); checked: image (contributor), decode, transcription (blind Gemini reading); a hole by the unchanged-key ruling.
-- `0` (D.107 3.02:14) - read: small 0, not O; checked: image (contributor), decode, transcription; a hole either way.
+- `Ploop` (D.107 3.11:7) - read: Ploop, not L (the second transcriber's `g L`); checked: image (contributor), decode, transcription (blind Gemini reading); *cuidado*, counted since 24 Dec 2026 (a hole before, by the unchanged-key ruling).
+- `0` (D.107 3.02:14) - read: small 0, not O; checked: image (contributor), decode, transcription; `0` = c (grade P), *con* counted since 24 Dec 2026.
 - `Sbox7` against `Sbox lparen` (D.143 36.07:5-6) - read: unresolved segmentation; checked: image (contributor), decode, transcription (Opus blind); *comunicando* a hole either way.
 - `39~` / `38~` (D.143 36.12:9) - read: undecidable, the signature crosses the second digit; checked: image (contributor), decode, transcription; a hole.
-- `g^loop` (D.143 36.09:1) - read: g with a raised loop, unvalued; checked: image (contributor), decode, transcription; hole ([?9]).
+- `g^loop` (D.143 36.09:1) - read: g with a raised loop, now written `9^loop` (36.08:1 in `words.tsv`); checked: image (contributor), decode, transcription; the figure 9 (grade P), counted since 24 Dec 2026.
 - the nine D.145 signs on which the blind Opus transcription and Codex differed (`vandergalien/4403/TRANSCRIPTION_DOUBTS.md`) - read: as tabled there (eight conceded to the image, `20` kept); checked: image (contributor), decode, transcription; no count change except the sure words named there.
 - `bri` (D.145 41.16:1) - read: `ton` (`ro`, Grade D) on 24 Dec 2026 scan re-inspection; resolves *prontitud*; checked: image, decode, transcription (`bri` in the first one).
-- `?L/Punder` (D.118 3.02, 3.05) - read: unresolved between two signs; checked: image (contributor), decode, transcription (Opus blind); holes.
+- `?L/Punder` (D.118 3.02, 3.05) - read: unresolved between two signs; checked: image (contributor), decode, transcription (Opus blind); since 24 Dec 2026 taken as boundary marks (`qBoundary`) and left out of the word count.
 
 ## Files
 

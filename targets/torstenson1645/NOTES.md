@@ -59,19 +59,19 @@ All transcriptions were made by AI language-model readers viewing full-resolutio
 - `088R` `P88R_L13` (`106` in `bleicen`), `P88R_L16` (`32` in `anregunh`), `P88R_L17` (`82` in `uerhorfe`), `P88R_L19` (`87` in `gebusendt`), `P88R_L22` (`98` in `eienotturfft`), `P88R_L30` (`58.97` in `amth`) — read: kept verbatim in `transcription_086R_088R.txt`, likely clerk slips for *bleiben*, *anregung*, *verhoffe*, *gebürendt*, *die notturfft*, *auch*; checked: image, decode.
 
 ## Remaining gaps
-- Four unseen codes in `1..115` (`3, 5, 49, 103`, belonging to rare letters `k, x, y`) - blocker: open-codes; need additional bare pages (`039`, `058`, `060`, `064`, `087`, `088L`) to attest them.
-- Three context-only 3-digit nomenclator codes (`219` on `063R`, `900` on `063R`, `800` on `086R`, proposed from context as *Fürst Rákóczi*, *Frankreich / Gallus*, and *Ottoman/Turkish Porte*) - blocker: too-short; each rests on `1–4` occurrences.
-- Remaining bare cipher pages in `R0001382` (`039–041`, `058`, `060`, `064`, `080`, `087L–088L`) - blocker: workable; continuation pages of the same 1645 dossiers in this key, outside the eight documents counted here, left for follow-up (marked not-attempted until 18 Dec 2026).
-- Prior art in print (Sándor Szilágyi, *Actes et documents pour servir à l'histoire de l'alliance de George Rákóczy...*, Budapest 1874, p. 319 — referenced by a 19th-century pencil note on `R0001382_00065`) - blocker: workable; the volume is online (MEK 08524, MTAK REAL-EOD 769) but was not opened, so a 19th-century print of part or all of this dossier or its key is not ruled out and was not used here.
+- Two unseen codes in `1..115` (`49`, `103`; `k` and `x` proposed) - blocker: open-codes. `3` = x, `5` = y and `102` = y (not j) are proposed from the pages read on 24 December 2026 (`key_additions_2026-12-24.tsv`) and are not in `key.tsv`.
+- Name codes read from context: `219` France or the French envoy, `900` Prince Rákóczi (once), `200` the King of France, `273` d'Avaugour; `800` the Turk or the Porte (five places); `4300` open - blocker: too-short; few occurrences each. Until 24 December 2026 `219` and `900` were taken the other way round.
+- Remaining bare cipher pages in `R0001382` (`038–040`, articles of the treaty) - blocker: workable; same key, not transcribed. The other continuation pages (`057R–060R`, `064L`, `080L–080R`, `087L–088L`) were read on 24 December 2026 (last section).
+- Prior art in print (Sándor Szilágyi, *Actes et documents pour servir à l'histoire de l'alliance de George Rákóczy...*, Budapest 1874, p. 319 — referenced by a 19th-century pencil note on `R0001382_00065`) - blocker: workable; searched on 24 December 2026 in its machine-read text (MEK 08524): none of the four new texts was found, but two letters of Croissy with cipher in this key and the instruction behind Bil. N:o 23 (no. CLVIII) are printed there. The texts of 14 December 2026 were not searched for one by one, and other editions were not searched.
 - Human palaeographic verification of the signs - blocker: workable; all transcriptions are AI-reader passes from Riksarkivet IIIF scans (with dual blind AI agreement `99.57%` on `084R` and `100.00%` on `079R`).
 
 ## Escalation
 - [x] siblings: All 5 enclosures (`Bil. N:o 5` treaty `035/037`, `Bil. N:o 15` Erskein `063L/R`, `Bil. N:o 23` Sigismund `079R`, `Bil. N:o 26` Torstenson `083R–084R`, `Bil. N:o 29–30` Holíč `086R`/`088R`) proven to share the exact same `1..115` homophonic key across German and Latin, with two independent DigiCert RFC 3161 holdouts (`084R z = +23.38`, `079R z = +23.86`).
 - [x] clear-pages: Cleartext headers, dates, and framing on `00003`, `00035`, `00057`, `00063–00064`, `00079`, `00083–00084`, `00086–00088` read to establish dates, senders, and historical continuity; pencil glosses on `00057R` (3 words) were NOT used in the blind solve.
 - [x] known-keys: Checked against `targets/rakoczi1644` (`R0003533`, different system) and `targets/transylvania1645` (different system).
-- [ ] print: Sándor Szilágyi (1874), *Actes et documents* (Budapest, MHH Diplomataria XXI), referenced on `R0001382_00065` ("sid. 319"), was not opened.
+- [x] print: Sándor Szilágyi (1874), *Actes et documents* (Budapest, MHH Diplomataria XXI), referenced on `R0001382_00065` ("sid. 319"), searched on 24 December 2026 in its machine-read text (last section); the texts of 14 December were not searched for one by one.
 - [x] key-rebuild: Zero-anchor blind simulated annealing (`de17` 4-gram) recovered the `1..115` homophonic table directly from ciphertext only; Latin treaty `035/037` extended coverage to `111/115` (`96.5%`) and revealed word-dividing nulls and nomenclator codes `209/220/6300/8500`.
-- [ ] retry: Remaining continuation pages (`039–041`, `058`, `060`, `064`, `080`, `087L–088L`) left for follow-up.
+- [ ] retry: continuation pages `057R–060R`, `064L`, `080L–080R` and `087L–088L` read with the unchanged key on 24 December 2026; the treaty articles on `038–040` are left.
 
 ## Further enclosures in the same key, 24 December 2026
 

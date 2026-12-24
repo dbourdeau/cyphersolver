@@ -450,12 +450,12 @@
     },
     "key_order": "partly alphabetical",
     "word_division": "partial",
-    "notes": "Mirrored odd/even low-high pairing across 1..115 (a: 7,9,111,113,115; z: 6,8,10,112,114; ...; p: 46,48,50,77,79; q: 31,35,38,72,74). 102 codes recovered strictly from bare German training pages (frozen in key_v1.tsv), 35=q post-holdout on 084R, and 8 rare codes (16,20,31,38,48,72,74,104) attested on Latin treaty 035/037 (frozen in key_v2.tsv, validated out-of-sample on Latin 079R at z=+23.86). Only 4 rare codes (3, 5, 49, 103) remain unseen in 1..115."
+    "notes": "Mirrored odd/even low-high pairing across 1..115 (a: 7,9,111,113,115; z: 6,8,10,112,114; ...; p: 46,48,50,77,79; q: 31,35,38,72,74). 102 codes recovered strictly from bare German training pages (frozen in key_v1.tsv), 35=q post-holdout on 084R, and 8 rare codes (16,20,31,38,48,72,74,104) attested on Latin treaty 035/037 (frozen in key_v2.tsv, validated out-of-sample on Latin 079R at z=+23.86). 49 and 103 remain unseen in 1..115; 3 (x) and 5 (probably y) were first seen on the pages read on 24 Dec 2026 and are not in key.tsv."
   },
   "conditions": {
     "prior_solution": {
       "exists": "unknown",
-      "where": "A 19th-century pencil note on R0001382_00065 cites Sándor Szilágyi, Actes et documents pour servir à l'histoire de l'alliance de George Rákóczy... (Budapest 1874), p. 319, and three opening cipher words on 00057R bear faint pencil glosses (warumb dieser gesandter). Szilágyi (1874) was not opened; neither Szilágyi nor the 00057R pencil glosses were used in the blind solve.",
+      "where": "A 19th-century pencil note on R0001382_00065 cites Sándor Szilágyi, Actes et documents pour servir à l'histoire de l'alliance de George Rákóczy... (Budapest 1874), p. 319, and three opening cipher words on 00057R bear faint pencil glosses (warumb dieser gesandter). Szilágyi (1874) was first opened on 24 Dec 2026, after the further texts had been read: it prints two letters of Croissy with cipher in this key (pp. 232, 313-314), and none of the four texts added that day was found in it. Neither Szilágyi nor the 00057R pencil glosses were used in the blind solve.",
       "found": "not found",
       "used": false
     },
@@ -595,7 +595,7 @@
     },
     "class": "read",
     "key": "recovered",
-    "key_evidence": "111 of 115 homophonic codes recovered (all 20 common letters 5/5 complete = 100 codes; only 4 rare codes 3, 5, 49, 103 unseen) plus 4 confirmed nomenclator codes (209=Austria, 220=Suecia, 6300=Hungaria, 8500=Corona) and word/phrase-dividing nulls. Validated on two independent pre-registered DigiCert RFC 3161 holdouts: (1) untouched German 084R (464 groups, frozen 102-code key_v1.tsv): lex = 0.8082 vs 200 controls mean 0.1062, z = +23.38, 0/200 -> VALIDATED; (2) untouched Latin 079R (383 groups, dual blind 100% agreement, frozen 111-code key_v2.tsv): lex = 0.6324 vs 200 controls mean 0.0388, z = +23.86, 0/200 -> VALIDATED.",
+    "key_evidence": "111 of 115 homophonic codes recovered (all 20 common letters 5/5 complete = 100 codes; 49 and 103 unseen; 3 = x and 5 = y proposed on 24 Dec 2026, not in key.tsv) plus 4 confirmed nomenclator codes (209=Austria, 220=Suecia, 6300=Hungaria, 8500=Corona) and word/phrase-dividing nulls. Validated on two independent pre-registered DigiCert RFC 3161 holdouts: (1) untouched German 084R (464 groups, frozen 102-code key_v1.tsv): lex = 0.8082 vs 200 controls mean 0.1062, z = +23.38, 0/200 -> VALIDATED; (2) untouched Latin 079R (383 groups, dual blind 100% agreement, frozen 111-code key_v2.tsv): lex = 0.6324 vs 200 controls mean 0.0388, z = +23.86, 0/200 -> VALIDATED.",
     "method": "key recovered from ciphertext-only",
     "method_basis": "Zero-anchor simulated annealing on 1,838 bare German cipher tokens (083R-084L, 063L/R) using a 17th-century German 3-gram/4-gram model, validated via two independent pre-registered DigiCert RFC 3161 holdouts (German 084R at z=+23.38 and Latin 079R at z=+23.86).",
     "contribution": [

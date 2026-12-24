@@ -566,14 +566,14 @@
   ],
   "gaps": [
    {
-    "item": "Despatches 004-105 other than 032, 037, 039, 045 (98 items)",
+    "item": "Despatches 004-105 other than 014, 019, 032, 037, 039, 045 (96 items)",
     "blocker": "not-attempted",
     "detail": "decipherments exist in ZbPop 421 and the pairing is established; cipher and decipherment not transcribed in this session"
    },
    {
     "item": "Despatches 001 and 003 (cipher transcribed in full / first page only)",
     "blocker": "not-attempted",
-    "detail": "ZbPop 421 item 088 for 4 Jan looks short for 2,202 groups; 003's decipherment (item 091) not transcribed"
+    "detail": "ZbPop 421 item 088 for 4 Jan is short for 2,202 groups; its continuation is the undated item 039 (matched by reading on 24 Dec 2026, not yet aligned group by group); 003's decipherment (item 091) not transcribed"
    },
    {
     "item": "Despatch 014 (18 Feb)",
@@ -592,7 +592,7 @@
    }
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "27 Oct 2026: cipher groups of the five aligned despatches (002, 032, 037, 039, 045) that take a value from the contemporary decipherment, counted in align/*.tsv: 3,044 values + 4 indicators of 3,082 groups (groups_NNN.txt, measured with docs/_check_profile.py --measure). Despatches 001 (2,202 groups) and 003 (first page, 214) are transcribed but not checked against a decipherment and are left out of the documents; the other 100 despatches are listed as a gap.",
+  "fraction_read_source": "27 Oct 2026: cipher groups of the five aligned despatches (002, 032, 037, 039, 045) that take a value from the contemporary decipherment, counted in align/*.tsv: 3,044 values + 4 indicators of 3,082 groups (groups_NNN.txt, measured with docs/_check_profile.py --measure). Despatches 001 (2,202 groups) and 003 (first page, 214) are transcribed but not checked against a decipherment and are left out of the documents; the other 100 despatches were listed as a gap. Despatch 019 was read from the cipher on 24 Dec 2026 (1,165 of 1,285 words marked sure) and is not in this count.",
   "parts": [
    {
     "label": "1791 cipher despatches: 5 of 105 transcribed and aligned with the contemporary decipherment (3,048 of 3,082 groups)",

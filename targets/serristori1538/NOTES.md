@@ -2,7 +2,7 @@
 
 Status: read in part
 
-Serristori, Cosimo I's envoy at the court of Charles V, reports in cipher that he told Granvelle that Cosimo had heard, through a man of the papal nuncio and from elsewhere, that the Emperor had resolved to spare the life of a person written as the barred group 49. Granvelle flew into a rage and began to say that the nuncio's man and the others [were lying] that [64] had taken any decision; the damaged verb is probably *mentiuano*. The last cipher passage, on the verso, says Serristori will not fail to remind the Emperor, in the city's name, of "the matters of the wife and of the fortresses". The barred 49 is probably Filippo Strozzi, the exiles' leader captured at Montemurlo in August 1537, but this is not proven.
+Serristori, Cosimo I's envoy at the court of Charles V, reports in cipher that he told Granvelle that Cosimo had heard, through a man of the papal nuncio and from elsewhere, that the Emperor had resolved to spare the life of a person written as the barred group 49. Granvelle flew into a rage and began to say that the nuncio's man and the others were lying (*mentiuano*) that [64] had taken any decision. The last cipher passage, on the verso, says Serristori will not fail to remind the Emperor, in the city's name, of "the matters of the wife and of the fortresses" and of the matter of Fatio. The barred 49 is probably Filippo Strozzi, the exiles' leader captured at Montemurlo in August 1537, but this is not proven.
 
 The figure key comes from outside the letter. Francesco Caglioti (2012, note 165) prints seven figure strings with their Italian from Serristori's dispatch of 16 October 1537 and its copy. Six of them fit one table and only one: the figures 0, 1 and 2 stand alone and every other leading figure takes a second figure, giving 16 letters. That table alone turns long runs of both pages into Italian, for example *s'era resoluta di saluare la uita a* [49]. Seven more values were added from repeated contexts on the recto, and three single-context values are marked as tentative.
 
@@ -47,7 +47,7 @@ Cautious verso counts:
 
 - Fixed key, letter order: the verso decode was compared with 999 surrogates that shuffle the valued groups within each line (unread places fixed), scored by an Italian character model of order five. None of the 999 reaches the manuscript with the grade A table (−2.061 against a best shuffle of −3.165) or with the recto values added (−2.097 against −3.487).
 - Refits: automatic fits of the remaining groups on the recto, with the grade A values locked, scored on the verso, beat all 19 refits to shuffled recto signs in three model variants (control_results.json). The planted test (a passage encrypted with the same grammar) used clean synthetic figures and adds little.
-- Repository validation (docs/_validate.py, it-cinquecento, the whole text with grades A and B): −1.947 per letter; random keys −4.166 (z 7.1); best key annealed onto shuffled ciphertext −2.935 (rerun 24 Dec 2026); verdict pass. This test covers the recto from which the B values were taken, so it is not a held-out test.
+- Repository validation (docs/_validate.py, it-cinquecento, the whole text with grades A and B): −1.930 per letter; random keys −4.203 (z 7.1); best key annealed onto shuffled ciphertext −2.936 (rerun 24 Dec 2026); verdict pass. This test covers the recto from which the B values were taken, so it is not a held-out test.
 - Other tables, no fit: the table of Serristori's glossed 1552 insert, Cosimo's earlier key for Agnolo Niccolini (DECODE R4033) and his later key, and the Nucci, Farnese, Griffoli, Babbi, Baldovino del Monte, Pagni 444 and Mediceo 407 tables give no sustained Italian on the recto.
 
 ## The barred 49
@@ -63,11 +63,11 @@ reading_it.md prints consonantal u as v and expands the clear abbreviations (S. 
 - *[?forteze]* (r01, v04): *forte-e* with 36 = z, a single-context value. *[?lei]* and *[?quiete]* (r08) rest on 96 = i and 73 = q, also single-context values.
 - *mala volonta* (r07): *mala uolonta* (`59 = n` confirmed at `r07:29` beneath the descending loop from the line above, giving *mala volontà*, "ill will"). *mala* stands next to a tear, so its division is less certain than the rest.
 - *[?deliberatione]* (r09): *deli[7]* and *[4?]atione* on either side of the tear; the same word is read in full at r13 to v01.
-- *[?aprova]* (r10): *aprou[9?]*; the second figure is 4 or 7, so 94 = a (*aprova*, "approves") or 97 = o (*aprovò*, "approved").
-- *[?mentivano]* (r13): *[4?]entiuano*; the group begins with 4 and its second figure is 3 or 5, so it is 43 = m (*mentivano*, "were lying") or the unvalued 45. It cannot be 34 = s. *[?havese]* (r13): *h[7]*, tear, *uese*; the same word is read in full at r07.
+- *aprova* (r10): the second figure of the last group is 4 (settled on the scan, 24 Dec 2026), so 94 = a (*aprova*, "approves"), not 97 = o (*aprovò*, "approved").
+- *mentivano* (r13): the second figure of the first group is 3 (settled on the scan, 24 Dec 2026), so it is 43 = m (*mentivano*, "were lying"). *[?havese]* (r13): *h[7]*, tear, *uese*; the same word is read in full at r07.
 - *[?destramente]* (v03): *de[35]tramente*; 35 has no value, and *destramente*, "deftly", would make it a second s.
 - *co[…] […] come* (v02): the figure at `v02:33` reads `7` (`75 0 43 95` = *come*, eliminating the single unvalued `50`, matching the second verso transcription); the damaged words before *come* stay unread.
-- *[?Fatio]* (v05): *fatio* reads from the key, but the word, possibly a name, is not identified; it counts as unread.
+- *Fatio* (v05): identified on 24 Dec 2026 as *Cap.no Fatio* of the Livorno fortress, named three times in the deciphered dispatch of 28 March 1538 (ASF MdP 1a, c. 248r); it counts as read.
 - *per parte di lei* (v05): *lei* may be Cosimo addressed in the third person ("on Your Excellency's behalf") or a woman named earlier.
 - The clear passage on c. 132v ("Farò intendere … non mancherò di") was read from the archive image for context; the tear removes letters in *Rub[erto Stro]zzi* and *pr[ovedere]*, supplied in brackets. The clear words framing the other passages are those of transcription.txt.
 
@@ -80,9 +80,10 @@ reading_it.md prints consonantal u as v and expands the clear abbreviations (S. 
 - 4 or 7 before the barred 49 (r06:49) - read: 4; checked: image, decode, transcription; 94 = a gives *la uita a*.
 - 3 or 9 before the tear (r07:13) - read: ?; checked: image, decode, transcription; damaged and overwritten. (At r07:29, `5` is confirmed on the native ASF image, giving `59 = n`, *uolonta*.)
 - mark at the right lip of the tear (r08:24) - read: ?; checked: image, decode; no secure value or width.
-- 4 or 5 (r09:6), 3 or 2 after the tear (r09:28) and 4 or 7 (r10:34) - read: ?; checked: image, decode, transcription; damaged or overwritten.
+- 4 or 5 (r09:6) and 3 or 2 after the tear (r09:28) - read: ?; checked: image, decode, transcription; damaged or overwritten.
+- 4 or 7 (r10:34) - read: 4; checked: image, decode, transcription; settled on the scan on 24 Dec 2026, 94 = a gives *aprova*.
 - 1 ? 7 (r11:19–21) - read: 1 ?7; checked: image, decode, transcription; across the tear and a dark stain.
-- 3 or 5 (r13:4) - read: ?; checked: image, decode, transcription.
+- 3 or 5 (r13:4) - read: 3; checked: image, decode, transcription; settled on the scan on 24 Dec 2026, 43 = m gives *mentivano*.
 - 5 with an upper trace (v02:18) - read: 5; checked: image, decode, transcription; the trace may be the following figure.
 - 3 or 8 (v02:23) - read: ?; checked: image, decode, transcription; the independent transcription reads 3; no counted word depends on it.
 - 2 or 7 after the tear (v02:33) - read: 7; checked: image, decode, transcription; confirmed on the native ASF image (straight diagonal `7` over faint recto bleed-through), giving `75 0 43 95` (*come*), matching the second verso transcription.
@@ -96,11 +97,11 @@ The independent transcription of the verso (second_verso.txt) was made blind and
 ## Remaining gaps
 
 - Barred 49 (r01, r06, r08) - blocker: needs-physical-access; a codeword; Serristori's key, ASF Cifrari, series II, vol. III, no. 455r (issued 23 July 1537), and the copies of the mission's letters in Mediceo del Principato 4296 are held only at the archive.
-- Groups 45 and 64 (twice each) and 35, 47, 50, 82, 87 (once each) - blocker: needs-physical-access; one or two occurrences are too few to fix a value from the letter; the key sheet would.
+- Unbarred groups 45 and 64 (twice each) and 35, 47, 87 (once each), and the barred pairs ~14~, ~17~, ~28~, ~29~, ~3?~ - blocker: needs-physical-access; one or two occurrences are too few to fix a value from the letter; the key sheet would.
 - Tentative values 36 = z, 73 = q, 96 = i - blocker: needs-physical-access; one context each; the words that need them stay unread until the key sheet confirms them.
 - Ten tears and losses of unknown extent (r01–v02) - blocker: illegible; the paper is lost and the archive's 2000 px image is the best available.
 - Damaged, overwritten and smeared figures (the doubts above) - blocker: illegible; checked at full size by two transcribers; an inspection of the original might settle some.
-- *fatio* (v05), spelled by the key but not identified, possibly a name - blocker: no-key-material; no second occurrence, and the clear text that follows does not explain it.
+- *per parte di lei* (v05): whether *lei* is Cosimo or a woman named earlier - blocker: no-key-material; the words are read, and the clear text that follows does not explain them. *Fatio*, open here before, was identified on 24 Dec 2026.
 
 ## Escalation
 
