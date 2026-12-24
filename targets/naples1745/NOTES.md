@@ -2,6 +2,8 @@
 
 Status: in progress. Keys partly recovered from the ciphertext; all 56 documents decoded, not read (24 Dec 2026: no document yet reads as coherent sentences with an English translation; `docs/_check_reading.py` last line below). Filed with the keys on Malcolm McBratney's decision (23 Dec 2026: file the full package with keys once every letter had a blind reader; done 24 Dec 2026). Not finished under the read bar: some gaps are workable (Remaining gaps), so no site page yet.
 
+Zenodo deposit: https://doi.org/10.5281/zenodo.25585652 (CC BY-NC 4.0, 24 Dec 2026).
+
 Prepared 24 Dec 2026 (FILE-NAPLES-PREP) from the stamped package PKG-NAPLES (23 Dec 2026, manifest ea3a6732...2536ede). This is a lead, not a find. Every figure here comes from a stamped file in `work/`, by the rule stated beside it.
 
 Contributed by Malcolm McBratney (Brisbane), working with AI agents (Anthropic Claude). AI tools: Anthropic Claude agents transcribed the DECODE images, built the keys, wrote and ran the decoders, scorers and controls, and made the blind second readings; OpenAI ChatGPT made one independent (non-Anthropic) publication search. No person has transcribed, decoded or checked any reading by hand. Verified and tentative are kept apart: figures marked [measured] come from scripts; key values marked tentative in `keys/` and every name or historical identification in the gists are [unverified].
@@ -153,7 +155,7 @@ Gists in `translations/summaries_en_v1.0.md` (one per record, made by script fro
 
 ## Prior art
 
-See PRIOR_ART.md. NOT FOUND as far as checked, including the filing-day re-check of 24 Dec 2026 (fresh Cyphersolver clone, GitHub, DECODE), a non-Anthropic check (ChatGPT, X-GPT-PA-01 v1.0 and v2.0) and a full reading of Lasry, Megyesi and Kopal (2021), whose corpus has no Naples nunciature and nothing from 1744 to 1753. Not checked on filing day: Zenodo (the API was blocked from this workspace; last checked 23 Dec 2026 in Chrome, 0 hits, control 111).
+See PRIOR_ART.md. NOT FOUND as far as checked, including the filing-day re-check of 24 Dec 2026 (fresh Cyphersolver clone, GitHub, DECODE), a non-Anthropic check (ChatGPT, X-GPT-PA-01 v1.0 and v2.0) and a full reading of Lasry, Megyesi and Kopal (2021), whose corpus has no Naples nunciature and nothing from 1744 to 1753. Zenodo re-checked on filing day in Malcolm's Chrome (Gualterio: 3 unrelated hits; "Valenti Gonzaga" 0; nuncio AND Naples AND cipher 0).
 
 ## Remaining gaps
 
