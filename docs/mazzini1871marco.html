@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mazzini to &ldquo;Marco&rdquo;, 20 November 1871: a pharmacy in Milan</title>
+<meta name="description" content="Mazzini had written the same address in clear eleven months earlier. That was enough to read the cipher, although the text he used as key is still unknown.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">9.15.2.32.33.39.36.15.<br>f a r m a c i a</div>
+  <p class="kicker">Lugano &rarr; Raffaele Petroni, Rome &middot; one number, one letter &middot; 20 November 1871 &middot; key recovered from external plaintext</p>
+  <h1>Mazzini to &ldquo;Marco&rdquo;, 20 November 1871: a pharmacy in Milan</h1>
+  <p class="sub">Mazzini had written the same address in clear eleven months earlier. That was enough to read the cipher, although the text he used as key is still unknown.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from external plaintext &middot; 8 of 9 words</span></p>
+<dl>
+  <dt>The letter</dt><dd>Giuseppe Mazzini to Raffaele Petroni (&ldquo;Marco&rdquo;), Rome, [Lugano], 20 November 1871. In Italian.</dd>
+  <dt>Where</dt><dd>Mazzini, <i>Scritti editi ed inediti</i>, Edizione Nazionale. Letter VMMMMDCXVII, vol. XCI pp. 275&ndash;276; autograph: Fratini family, Terni, according to the edition. The edition prints the cipher as bare numbers. Formerly our catalogue entry 11067.</dd>
+  <dt>The cipher</dt><dd>Each number is the place of a letter in a running text that is not identified.</dd>
+  <dt>What it says</dt><dd>Write to Giuseppe Pozzi, pharmacy at the Porta Venezia bridge, Milan. In Sicily things are moving quickly towards deeds.</dd>
+  <dt>Still open</dt><dd>The key text. 26 of its letters are known. One letter in <i>Venezia</i> does not fit the table.</dd>
+  <dt>Credit</dt><dd>warrofua, with Claude: key, transcription, reading and translation (<a href="https://github.com/dbourdeau/cyphersolver/issues/3605" rel="noopener">issue #3605</a>, CC BY 4.0).</dd>
+</dl>
+</div>
+
+<h2 id="letter"><span class="num">01</span> The letter</h2>
+<p>Raffaele Petroni, whose name in the conspiracy was Marco (edition&rsquo;s note), is addressed in Rome. In the clear text Mazzini asks the republicans to close ranks around their programme, and says that the initiative can come only from them, not from the International. This is not the verse cipher with line numerals: every number from 1 to 60 is a place in one running text.</p>
+<p>A Milanese pharmacist Giuseppe Pozzi is known to the editors too: a note in vol. XC p. 90 says that Mazzini gives the address of the man&rsquo;s house in the letter to Libertini of December 1870.</p>
+<figure data-credit="Mazzini, Scritti editi ed inediti, Edizione Nazionale vol. XCI, via the Internet Archive (scrittieditiedin91mazz)"><img src="mazzini1871marco_p275.jpg" width="1100" height="224" alt="Printed Italian text with cipher groups from 60.28.4.29. to 32.36.26.15.14., etc." loading="lazy">
+<figcaption>The address, p. 275: from <b>60.28.4.29.</b> (<i>gius[eppe]</i>) to <b>32.36.26.15.14., etc.</b> (<i>milan[o]</i>).</figcaption></figure>
+
+<h2 id="key"><span class="num">02</span> The cipher and the key</h2>
+<p>There are no Roman numerals here. One number stands for one letter: its place in a running text of at least 60 letters. That text is not identified. The reading gives 26 of its places:</p>
+<blockquote translate="no"><p>or.un..ef..o.na.ep..te...l.is.sma..i..c....t...tiv.........g</p></blockquote>
+<p>A dot is a place not known. 24 of the letters come from the address, and two (44 t, 49 i) from the sense of the last word, <i>fatti</i>. The contributor searched about 4.9 million lines of verse for a text with these letters and found none.</p>
+<p>Mazzini adds in clear: &ldquo;Where you meet a double =, put a double Z.&rdquo; In group 2 the table gives <i>possi</i>, with a double s, so the name is Pozzi.</p>
+
+<h2 id="method"><span class="num">03</span> How it was found, and how sure it is</h2>
+<p>warrofua, with Claude, found the address in clear in another letter and set groups 1-7 against it (<a href="https://github.com/dbourdeau/cyphersolver/issues/3605" rel="noopener">issue #3605</a>, 24 Dec 2026). An earlier attempt with four known Mazzini keys had failed (PR #2606).</p>
+<ul>
+<li>In groups 1 to 7 a number comes back 15 times, and 14 times it has the same letter. With 200,000 random sets of words of the same lengths, at most 8 agree.</li>
+<li>Groups 8 and 9 are not part of the address. <i>Sic[ilia]</i> comes only from letters that the address fixes. In <i>fatti</i>, three of five letters are fixed.</li>
+<li>An AI reviewer for this project compared all 47 numbers with the page images and decoded them again. No person has checked them.</li>
+</ul>
+
+<h2 id="reading"><span class="num">04</span> What the letter says</h2>
+<figure class="creveal" data-src="reveal/mazzini1871marco.json"></figure>
+<p>Cipher words are in bold. A letter in brackets inside a cipher word is not given by the key; the brackets in the translation fill out abbreviations. [&hellip;] marks clear text left out.</p>
+<blockquote translate="no"><p>Se avete voi e gli amici cose che importi da scrivermi, fatelo a <b>gius.</b> &mdash; <b>possi</b> &mdash; <b>farmacia</b> &mdash; del &mdash; <b>ponte</b> &mdash; <b>porta</b> &mdash; <b>vene[z]ia</b> &mdash; <b>milan.</b>, etc. Dove incontrate una doppia = sostituite una doppia Z. [&hellip;] E l&rsquo;unit&agrave; importa per altro. In <b>sic.</b>, etc. si progredisce rapidamente verso <b>fatti</b> ai quali, se l&rsquo;ipotesi si verificasse, bisognerebbe rispondere.</p></blockquote>
+<p>&ldquo;If you and the friends have things worth writing to me, write to <b>Gius[eppe] Pozzi</b>, <b>pharmacy</b> at the <b>bridge</b> of <b>Porta Vene[z]ia</b>, <b>Milan</b>. Where you meet a double =, put a double Z. [&hellip;] And unity matters for another reason too. In <b>Sic[ily]</b> things are moving quickly towards <b>deeds</b>, to which, if that should happen, we would have to respond.&rdquo;</p>
+
+<h2 id="uncertain"><span class="num">05</span> What remains uncertain</h2>
+<ul>
+<li>The key text (26 of at least 60 letters known): or.un..ef..o.na.ep..te...l.is.sma..i..c....t...tiv.........g: no text with these letters was found (warrofua, 4.9 million lines of verse). The letter can be deciphered without it.</li>
+<li>Group 6 (veneria, read vene[z]ia): 17-2 gives r in farmacia and porta; the autograph (Fratini family, Terni) would show whose slip it is.</li>
+</ul>
+
+
+<h2 id="sources"><span class="num">06</span> Sources</h2>
+<ul>
+<li>Mazzini, <i>Scritti editi ed inediti</i>, Edizione Nazionale vol. XCI, letter VMMMMDCXVII: <a href="https://archive.org/details/scrittieditiedin91mazz" rel="noopener">Internet Archive scrittieditiedin91mazz</a> (n288&ndash;n289).</li>
+<li>The same, vol. XC p. 204: the address in clear, to G. Libertini, 25 December 1870 (archive text).</li>
+<li>Other Mazzini keys on this site: <a href="mazzini1864brusco.html">Dante, <i>Inferno</i> XX</a>; <a href="mazzini1868lemmi.html">Manzoni, <i>Adelchi</i></a>; <a href="mazzini1870.html">Byron</a>.</li>
+<li>Searches for earlier readings: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/mazzini1871marco/PRIOR_ART.md">PRIOR_ART.md</a>. None was found. DECODE was not searched again.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/mazzini1871marco">targets/mazzini1871marco</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

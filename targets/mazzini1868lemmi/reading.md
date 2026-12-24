@@ -1,4 +1,4 @@
-# Reading, six Mazzini letters 1868-1872 (Lemmi, Campanella x2, Messina, Palermo, Bagnasco), key Manzoni Adelchi III chorus
+# Reading, eight Mazzini letters 1868-1872 (Lemmi, Campanella x4, Messina, Palermo, Bagnasco), key Manzoni Adelchi III chorus
 #
 # The passage with the cipher words in bold and the clear text as printed, then the cipher words in order (the line
 # replay.py checks). Conventions: a cipher word is given as the key spells it; a final '.' marks a word Mazzini
@@ -47,3 +47,15 @@ Se credete — Dio lo voglia — la cosa fattibile, usate — ho potenti ragioni
 Consegnate, vi prego, l'unita senza indugio agli amici **lup.**, etc. e **nap.**, etc. [..] Accetto la vostra dichiarazione e fo calcolo su voi, come Siciliani e patrioti. Vivete certi ch'io non avventurerò mai voi e il paese a meno di sicurezza assoluta che **moto** — **vostro** — **sara** — **seguito** — immediatamente da **continente**. [..]
 
 ⟦lup. nap. moto vostro sara seguito continente⟧
+
+## campanella1868: VMMMDCCCII, to Federico Campanella, Florence, [Lugano], 6 November [1868] (pp. 202-203)
+
+[..] In **sic.**, etc. andrebbe a dovere, se **cat.**, etc. non intorbidasse, fallendo a una promessa fatta a **pal.**, etc. In verità, rotolo il sasso di Sisifo. [..]
+
+⟦sic. cat. pal.⟧
+
+## campanella1869c: VMMMDCCCCXC, to Federico Campanella, Florence, [Lugano], 8 September [1869] (pp. 170-172)
+
+[..] **ottavio** — **min[o]li** che per diverse ragioni ora non può disporre di danaro contante, mette a disposizione mia un documento o azione [..]: valore 10,000 lire. Questo sarebbe pegno a chi versasse le 10,000 lire a me. [..] S'ei volesse intendersi col proprietario del titolo, lo faccia, ma all'indirizzo seguente: **luigi** — **bessi** — **agent[e]** — **di** — **cambio** — Via **accademia** — **albertina** — mettendo in una sottofascia il nome dell'amico dal titolo. [..]
+
+⟦ottavio min[o]li luigi bessi agent[e] di cambio accademia albertina⟧

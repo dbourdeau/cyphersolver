@@ -1,0 +1,177 @@
+{
+ "schema_version": 1,
+ "target": "mazzini1869bertani",
+ "title": "Giuseppe Mazzini to Agostino Bertani, 26 August 1869 (not catalogued): Manzoni's Carmagnola chorus as key; the initiative of the South",
+ "documents": [
+  {
+   "id": "bertani1869",
+   "read": "read",
+   "shelfmark": "Mazzini, Scritti, Ed. Naz. LXXXVIII, letter VMMMDCCCCLXXIX, pp. 144-149 (autograph: Museo del Risorgimento, Rome, fondo E. Nathan)",
+   "date": "[Zurich], 26 August [1869]",
+   "year": 1869,
+   "country": "Italy",
+   "route": "Giuseppe Mazzini (Zurich) to Agostino Bertani",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 23,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/scrittieditiedin88mazz",
+    "notes": "Transcribed from the page images by warrofua with Claude (issue #3610); compared with the page images (n161) in the review: no difference."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Mazzini's verse-index cipher: a Roman numeral picks a line of a text, each Arabic number a letter of that line (letters only, counted from 1); the line holds until the next numeral. Key: Manzoni, Il Conte di Carmagnola, chorus, lines 1-6.",
+  "symbol_kind": "digits",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "kept",
+  "distinct_symbols": 23
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "The edition prints the numbers without a reading (PRIOR_ART.md)."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "published key",
+  "human_role": "warrofua directed Claude and submitted the solution. The review for the maintainers was done by an AI agent.",
+  "tools": [
+   "Python (replay.py, control.py)"
+  ],
+  "models": [
+   "Anthropic Claude (contributor; model version not stated)",
+   "Anthropic Claude Opus 5.6 (review, this folder)"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "warrofua, with Claude, tried the known Mazzini keys on 144 passages that the edition prints as bare numbers; this one read at once (issue #3610, 24 Dec 2026).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Review: 23 numbers compared with the page images, no difference; decoded again with a separate script.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "6 of 6 checkable words with the real key; 2,000 shuffles of the letters inside each key line give at most 1.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-24",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 23,
+   "verdict": "not applicable",
+   "notes": "Short text; control.py is the test"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The key was known for other correspondents (Mario 1859, Venturini 1867, and the letter of issue #2778). warrofua found that it also reads this letter, for which no source names a key.",
+  "key_evidence": "The chorus gives six words that complete the clear sentence, with nothing supplied. Mazzini writes about the same plan in clear in October 1869: 'Fra cinque giorni io saprò se la Sicilia persiste nell'iniziativa promessa' (to D. Narratone, vol. LXXXVIII p. 211, cited by warrofua, not checked here).",
+  "verification": [
+   "matched control",
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "date": "2026-12-24",
+    "note": "warrofua, with Claude: key, transcription, reading and translation (issue #3610; CC BY 4.0).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3610"
+   },
+   {
+    "who": "marabunta159",
+    "role": "pointer",
+    "date": "2026-12-19",
+    "note": "Hasan Aktürk: the same key used on a letter of 20 July 1866 (issue #2778)."
+   }
+  ],
+  "contribution": [
+   "transcription"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "6 of 6 cipher words read with nothing supplied; 0 with a marked letter. Mazzini's own abbreviations count as read.",
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "bertani1869",
+    "label": "VMMMDCCCCLXXIX to Agostino Bertani, [Zurich], 26 August [1869]",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "read",
+    "cipher_words": 6,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "Mazzini tells Bertani that with 30,000 francs he would by now have the initiative of the South: all Sicily and the Neapolitan provinces.",
+    "note": "0 marked letter(s) in 6 cipher words.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3610 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "The initiative of the South, meaning all Sicily and the Neapolitan provinces: fits the clear sentence. 6 of 6 words, nothing supplied."
+    }
+   }
+  ]
+ }
+}

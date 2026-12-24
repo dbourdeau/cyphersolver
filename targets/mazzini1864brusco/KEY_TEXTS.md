@@ -2,7 +2,7 @@
 
 Letters only are counted (accents dropped, è = e). Positions are 1-based.
 
-## D: Dante, Inferno XX, lines 1-11 (19th-century text: nuova, materia, letanie, Come il)
+## D: Dante, Inferno XX, lines 1-12 (19th-century text: nuova, materia, letanie, Come il)
 
 1. Di nuova pena mi convien far versi  (28 letters)
 2. E dar materia al ventesimo canto  (27 letters)
