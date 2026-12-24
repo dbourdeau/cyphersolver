@@ -4,7 +4,7 @@
 
 [... der Umstand, daß ich heute Nachmittag um drey Uhr unweit von hier den] Gesandten von Kalitscheff angetroffen. Derselbe [ließ] halten [und bat mich,] in seinen Wagen zu kommen. [Nachdem er sich um die Veranlassung] meiner(?) Reise [erkundiget, und ich ihm solche erklärt hatte, setzte ich hinzu:] ma négociation sera sans doute beaucoup facilitée par les articles secrets du traité de votre cour, et les mains du Gouvernement ne manqueront pas d'être déjà liées à cet égard.
 
-Kalitscheff antwortete hierauf: on a eu soin des intérêts de [S.A.S. et il a été] formellement stipulé [par les] articles secrets [une] indemnisation pleine et entière [de ses] pertes, [comme] Marcoff(?) ne [manquera pas de vous le dire] à Paris. [Vous ne ferés pas au reste] les semblans de le savoir, [parce que c'est] en ami [et] très co{+nf}identie{+ll}ement [que je] vous le dis.
+Kalitscheff antwortete hierauf: on a eu soin des intérêts de [S.A.S. et il a été] formellement stipulé [par les] articles secrets [une] indemnisation pleine et entière [de ses] pertes, [comme] Marcoff(?) ne [manquera pas de vous le dire] à Paris. [Vous ne ferés pas au reste] les semblans de le savoir, [parce que c'est] en ami [et] très {+c}onfidenti{+ell}ement [que je] vous le dis.
 
 [Und ich bemerkte, que je ne doutois pas que les intérêts de S.A.S. n'eussent pas été bien soignés, parceque lui,] Kalitscheff, [avoit] rédigé le traité, [antwortete er: oui, cela est vrai, j'aurois aussi pu] le signer, [mais je n'osois pas] le prendre sur moi, wegen der Veränderungen in Russland.
 

@@ -67,7 +67,7 @@ Checked on 24 Dec 2026: targets, catalogue and leads of this repository, open an
 ## Remaining gaps
 
 - Cipher copied once, not second-read; `rd` (Marcoff or geheim), `ro`, `we`, `vd`/`vf`, `vw`/`rw`, `wf`/`wh`/`wk` may be copying slips - blocker: not-attempted
-- 62 numbers between 1 and 207 do not occur here; 42 are seen once - blocker: no-key-material
+- 61 numbers between 1 and 207 do not occur here; 41 are seen once (one of them, 77, has no value; 46 and 55 are graded open, the 38 others single) - blocker: no-key-material
 - 39 and 46 (m, null or s), 55 (a or ai), 59 (m, but unexplained in *Ungewißheit*), 147 (c or null) - blocker: open-codes
 - Other ciphered dispatches of Bü 710 (views 7 to 150) not copied; some have a clear copy (ad No. 11, 14, 15, 16, 20, 26, 29) - blocker: not-attempted
 - E 70 a Bü 469 (cipher of the Paris legation, 1801-1811, named in `abel1797`) may hold the original table - blocker: not-attempted
