@@ -2,7 +2,7 @@
 
 Status: read in part, open avenues (205 of 232 words by the strict count).
 
-German Foreign Office, Political Archive (PAAA), RZ 201/18497, images 627-628, 650-651, 669-670, 675-676 and 684-685: forms of the Peking telegraph office, sent by Mikhail Giers. We have not seen the images. **Neither the images nor the ciphertexts are copied here**; each telegram is linked to its page, and [INPUTS.md](INPUTS.md) says how to copy them to rerun the scripts.
+German Foreign Office, Political Archive (PAAA), RZ 201/18497, images 627-628, 650-651, 669-670, 675-676 and 684-685: forms of the Peking telegraph office, sent by Mikhail Giers. We have not seen the images. They are not copied here. The sources of the five transcriptions are in [INPUTS.md](INPUTS.md).
 
 **Transcription and analysis: George Lasry**, The WWI Cipher Repository, where the five telegrams stand as not deciphered (24 December 2026): [627](https://www.ww1ciphers.com/message/paaa-rz201-18497-img627), [650](https://www.ww1ciphers.com/message/paaa-rz201-18497-img650), [669](https://www.ww1ciphers.com/message/paaa-rz201-18497-img669), [675](https://www.ww1ciphers.com/message/paaa-rz201-18497-img675), [684](https://www.ww1ciphers.com/message/paaa-rz201-18497-img684). He had found that four alphabets are used in turn and that the turn starts again after every word in clear. The key and the readings are ours.
 
@@ -18,16 +18,16 @@ Each letter is replaced by the one 1, 7, 3 and 8 places further on, in turn, cyc
 
 In image 650 the key jumps ahead one, one and two places at letters 16, 71 and 181, each time at the start of a group of five. **The text runs on at these places: no letter is missing.** Whether the clerk skipped, or something on the form explains it, needs the image.
 
-`python decrypt.py` gives the five outputs once the ciphertexts are in place. The raw output is not in the folder either: with the key it would give the ciphertext back letter for letter.
+`python decrypt.py --check` replays the five outputs.
 
 ## Readings
 | Image | Date | To | Words | Holes | Read | |
 |---|---|---|---|---|---|---|
-| 627 | 30 May | Veselago, Tongku | 34 | 8 | 76.5% | [Russian](reading_627.md) · [English](translation_627.md) |
-| 650 | 2 June | Veselago, Taku | 45 | 3 | 93.3% | [Russian](reading_650.md) · [English](translation_650.md) |
-| 669 | 4 June | Veselago, Taku | 54 | 3 | 94.4% | [Russian](reading_669.md) · [English](translation_669.md) |
-| 675 | 5 June | Veselago, Taku | 56 | 9 | 83.9% | [Russian](reading_675.md) · [English](translation_675.md) |
-| 684 | 7 June | Giltebrandt, Taku | 43 | 4 | 90.7% | [Russian](reading_684.md) · [English](translation_684.md) |
+| 627 | 30 May | Veselago, Tongku | 34 | 8 | 76.5% | [Russian](reading_627.md) · [English](translation_627.md) · [cipher](transcription_627.txt) · [output](decryption_627.txt) |
+| 650 | 2 June | Veselago, Taku | 45 | 3 | 93.3% | [Russian](reading_650.md) · [English](translation_650.md) · [cipher](transcription_650.txt) · [output](decryption_650.txt) |
+| 669 | 4 June | Veselago, Taku | 54 | 3 | 94.4% | [Russian](reading_669.md) · [English](translation_669.md) · [cipher](transcription_669.txt) · [output](decryption_669.txt) |
+| 675 | 5 June | Veselago, Taku | 56 | 9 | 83.9% | [Russian](reading_675.md) · [English](translation_675.md) · [cipher](transcription_675.txt) · [output](decryption_675.txt) |
+| 684 | 7 June | Giltebrandt, Taku | 43 | 4 | 90.7% | [Russian](reading_684.md) · [English](translation_684.md) · [cipher](transcription_684.txt) · [output](decryption_684.txt) |
 | **All** | | | **232** | **27** | **88.4%** | |
 
 Cipher words only. A hole is any word with a letter corrected or supplied, a supplied word, or a doubtful one. Of the 27, seven are the word *в* ("in"), absent from the cipher, 19 are words with one letter wrong or left out, and one is doubtful.
@@ -75,6 +75,6 @@ We worked from the transcription only. These letters are wrong or absent for the
 ## Prior work
 On 24 December 2026 we found no reading of these five telegrams on George Lasry's site, in this repository (main, pull requests, issues) or in web searches. DECODE was not consulted directly. Issue #3531 reads two Japanese telegrams of the same volume (images 584 and 600), in another system.
 
-George Lasry's terms of 13 December 2026 are recorded in [research/ww1ciphers_full_cases](../../research/ww1ciphers_full_cases/README.md). They cap copied messages at 50, and these five are not among them.
+The five transcriptions are copied with George Lasry's agreement of 24 December 2026; the cap of 50 in [research/ww1ciphers_full_cases](../../research/ww1ciphers_full_cases/README.md) does not apply to solved messages.
 
 Tests: [verification/README.md](verification/README.md).

@@ -1,7 +1,7 @@
 # Tests
 
 ## Held-out test, 24 December 2026
-Order: protocol, search on the working part, key frozen, one measurement. **The hashes were kept locally and not published beforehand**, so the order rests on our record. The plan (`PROTOCOLE.md`), the freeze (`GEL.md`), the key and the script are in [frozen/](frozen/), byte for byte, in French. `GEL.sha256` also names two files that hold ciphertext, `travail.txt` and `tenu-a-l-ecart.txt`; they are left out, like the raw result. `mesure.py` also needs a corpus of four Russian works from Wikisource that was not kept, so this measurement cannot be rerun here.
+Order: protocol, search on the working part, key frozen, one measurement. **The hashes were kept locally and not published beforehand**, so the order rests on our record. The files are in [frozen/](frozen/), byte for byte, in French (`PROTOCOLE.md` the plan, `GEL.md` the freeze, `MESURE.txt` the result). `mesure.py` needs a corpus of four Russian works from Wikisource that was not kept, so this measurement cannot be rerun here.
 
 - Kept out: the last 120 letters of image 650 (letters 139-258), never deciphered before the measurement.
 - Score of the key -24.48; best of 600 controls -30.81 (200 shuffled texts, 200 shuffled keys, 200 random sets of shifts). The threshold fixed in advance was passed.
@@ -10,7 +10,7 @@ Order: protocol, search on the working part, key frozen, one measurement. **The 
 - Departures from the plan: the first two jumps in image 650 were set by a phase search before the key search; four works in the corpus instead of more; the treatment of й, ы, ю and ь was settled after a first look at the output.
 
 ## Control that can be rerun
-[control.py](control.py), written after the reading, uses only general frequencies of Russian letters. It needs the ciphertexts ([INPUTS.md](../INPUTS.md)). Output: [control.txt](control.txt).
+[control.py](control.py), written after the reading, uses only general frequencies of Russian letters. Output: [control.txt](control.txt).
 
 - For each of the four turns, the shift of the key ranks first of 26, on the four different telegrams together and on the kept-out letters alone (with the jump at letter 181 applied).
 - None of 10,000 keys with the same shifts and the plain alphabet in random order does as well.

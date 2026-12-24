@@ -1,13 +1,14 @@
 """Apply key.tsv to the five telegrams.
 
-The ciphertexts are not in this folder. INPUTS.md says how to copy them from George Lasry's pages into
-transcription_<image>.txt, beside this file; .gitignore keeps them and the output out of the repository.
+The ciphertexts, transcription_<image>.txt, are George Lasry's transcriptions (sources in INPUTS.md).
+decryption_<image>.txt is the unedited output of the key.
 
 Rule: plain letter = the letter 1, 7, 3, 8 places (in turn) before the cipher letter in the order of key.tsv, cyclically.
 The turn starts again after each run of clear words. SKIPS: in image 650 the turn jumps ahead at three letters
 (counted from 1); no letter of the text is missing there.
 
-    python decrypt.py            check each copy against its fingerprint and write decryption_<image>.txt
+    python decrypt.py            check each transcription against its fingerprint and write decryption_<image>.txt
+    python decrypt.py --check    compare with the files in the folder instead
 """
 import hashlib, pathlib, re, sys
 
@@ -37,7 +38,7 @@ def runs(image):
 
 
 def matches(image):
-    """Does the copy of this telegram have the expected letters, with the clear words in the right places?"""
+    """Does the transcription have the expected letters, with the clear words in the right places?"""
     text = ''.join('|' if kind == 'clear' else t for line in runs(image) for kind, t in line)
     text = re.sub(r'\|+', '|', text).strip('|')
     return (len(text.replace('|', '')), hashlib.sha256(text.encode()).hexdigest()) == FINGERPRINTS[image]
@@ -69,12 +70,16 @@ def decrypt(image, shifts=SHIFTS, skips=True):
 def main():
     bad = 0
     for image in IMAGES:
-        if not (HERE / f'transcription_{image}.txt').exists():
-            print(image, 'no copy of the ciphertext: see INPUTS.md'); bad += 1; continue
         if not matches(image):
-            print(image, 'the copy differs from the text used here'); bad += 1; continue
-        (HERE / f'decryption_{image}.txt').write_text('\n'.join(decrypt(image)) + '\n', encoding='utf-8')
-        print(image, 'copy as expected; output written')
+            print(image, 'the transcription differs from the text used here'); bad += 1; continue
+        text = f'# Image {image}: unedited output of the key, line by line against transcription_{image}.txt\n' + '\n'.join(decrypt(image)) + '\n'
+        path = HERE / f'decryption_{image}.txt'
+        if '--check' in sys.argv:
+            same = path.read_text(encoding='utf-8') == text
+            bad += not same
+            print(image, 'same' if same else 'DIFFERENT')
+        else:
+            path.write_text(text, encoding='utf-8')
     sys.exit(bool(bad))
 
 

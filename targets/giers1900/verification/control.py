@@ -6,8 +6,6 @@ C. A and B again on the 120 letters of image 650 that were kept out of the searc
 D. Image 650 with and without the three jumps of the key.
 Image 675 is left out of A and B because it largely repeats 669.
 
-It needs the five ciphertexts: see ../INPUTS.md.
-
     python verification/control.py
 """
 import math, pathlib, random, sys

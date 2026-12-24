@@ -29,7 +29,7 @@
     "distinct": 26,
     "unit": "letters",
     "measured": true,
-    "file": "withheld:transcription_627.txt"
+    "file": "transcription_627.txt"
    },
    "transcription": {
     "by": "published",
@@ -64,7 +64,7 @@
     "distinct": 26,
     "unit": "letters",
     "measured": true,
-    "file": "withheld:transcription_650.txt"
+    "file": "transcription_650.txt"
    },
    "transcription": {
     "by": "published",
@@ -99,7 +99,7 @@
     "distinct": 26,
     "unit": "letters",
     "measured": true,
-    "file": "withheld:transcription_669.txt"
+    "file": "transcription_669.txt"
    },
    "transcription": {
     "by": "published",
@@ -134,7 +134,7 @@
     "distinct": 26,
     "unit": "letters",
     "measured": true,
-    "file": "withheld:transcription_675.txt"
+    "file": "transcription_675.txt"
    },
    "transcription": {
     "by": "published",
@@ -169,7 +169,7 @@
     "distinct": 25,
     "unit": "letters",
     "measured": true,
-    "file": "withheld:transcription_684.txt"
+    "file": "transcription_684.txt"
    },
    "transcription": {
     "by": "published",
@@ -335,7 +335,7 @@
    {
     "doc": "img627",
     "label": "30 May 1900, to Veselago",
-    "transcription": "https://www.ww1ciphers.com/message/paaa-rz201-18497-img627",
+    "transcription": "transcription_627.txt",
     "reading": "reading_627.md",
     "translation": "translation_627.md",
     "language": "ru",
@@ -345,12 +345,13 @@
     "holes": 8,
     "cipher_markup": "⟦⟧",
     "summary": "Giers asks the admiral not to leave before the landing parties have reached Peking; the ministers have told the Chinese government that the train must be ready.",
-    "note": "Strict count: every word with a letter corrected or supplied is a hole. Ciphertext linked, not copied; the raw output of the key is left out because with the key it gives the ciphertext back."
+    "note": "Strict count: every word with a letter corrected or supplied is a hole.",
+    "decryption": "decryption_627.txt"
    },
    {
     "doc": "img650",
     "label": "2 June 1900, to Veselago",
-    "transcription": "https://www.ww1ciphers.com/message/paaa-rz201-18497-img650",
+    "transcription": "transcription_650.txt",
     "reading": "reading_650.md",
     "translation": "translation_650.md",
     "language": "ru",
@@ -360,12 +361,13 @@
     "holes": 3,
     "cipher_markup": "⟦⟧",
     "summary": "At the request of the Belgian minister Giers asks for Cossacks to rescue thirty Europeans who have fled from Paotingfu.",
-    "note": "Strict count: every word with a letter corrected or supplied is a hole. Ciphertext linked, not copied; the raw output of the key is left out because with the key it gives the ciphertext back."
+    "note": "Strict count: every word with a letter corrected or supplied is a hole.",
+    "decryption": "decryption_650.txt"
    },
    {
     "doc": "img669",
     "label": "4 June 1900, to Veselago",
-    "transcription": "https://www.ww1ciphers.com/message/paaa-rz201-18497-img669",
+    "transcription": "transcription_669.txt",
     "reading": "reading_669.md",
     "translation": "translation_669.md",
     "language": "ru",
@@ -375,12 +377,13 @@
     "holes": 3,
     "cipher_markup": "⟦⟧",
     "summary": "The telegram the ministers agreed to send to their governments: Peking may be cut off, and the admirals should have instructions to relieve it.",
-    "note": "Strict count: every word with a letter corrected or supplied is a hole. Ciphertext linked, not copied; the raw output of the key is left out because with the key it gives the ciphertext back."
+    "note": "Strict count: every word with a letter corrected or supplied is a hole.",
+    "decryption": "decryption_669.txt"
    },
    {
     "doc": "img675",
     "label": "5 June 1900, to Veselago",
-    "transcription": "https://www.ww1ciphers.com/message/paaa-rz201-18497-img675",
+    "transcription": "transcription_675.txt",
     "reading": "reading_675.md",
     "translation": "translation_675.md",
     "language": "ru",
@@ -390,12 +393,13 @@
     "holes": 9,
     "cipher_markup": "⟦⟧",
     "summary": "The same telegram as on 4 June, in a slightly different wording.",
-    "note": "Strict count: every word with a letter corrected or supplied is a hole. Ciphertext linked, not copied; the raw output of the key is left out because with the key it gives the ciphertext back."
+    "note": "Strict count: every word with a letter corrected or supplied is a hole.",
+    "decryption": "decryption_675.txt"
    },
    {
     "doc": "img684",
     "label": "7 June 1900, to Giltebrandt",
-    "transcription": "https://www.ww1ciphers.com/message/paaa-rz201-18497-img684",
+    "transcription": "transcription_684.txt",
     "reading": "reading_684.md",
     "translation": "translation_684.md",
     "language": "ru",
@@ -405,10 +409,11 @@
     "holes": 4,
     "cipher_markup": "⟦⟧",
     "summary": "Giers asks for seventy-five more Russian sailors, the gun left at Tientsin, and a detachment for the Tientsin colony.",
-    "note": "Strict count: every word with a letter corrected or supplied is a hole. Ciphertext linked, not copied; the raw output of the key is left out because with the key it gives the ciphertext back."
+    "note": "Strict count: every word with a letter corrected or supplied is a hole.",
+    "decryption": "decryption_684.txt"
    }
   ],
   "key_file": "key.tsv",
-  "notes": "No image, ciphertext or raw output in the folder (George Lasry's terms cap copied messages at 50); INPUTS.md says how to rebuild the inputs. reading_review is left for the reviewer."
+  "notes": "No image in the folder. Transcriptions copied with George Lasry's agreement of 24 December 2026. reading_review is left for the reviewer."
  }
 }
