@@ -72,6 +72,41 @@
         "from": "Martinique",
         "to": "Versailles"
       }
+    },
+    {
+      "id": "C8A62-0345",
+      "shelfmark": "Archives nationales d'outre-mer, COL C8 A 62 f° 192 (image 0345)",
+      "date": "2 Oct 1759",
+      "year": 1759,
+      "country": "France",
+      "route": "Martinique -> Versailles",
+      "language": "French",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "Contemporary decipherment written above each of the eight code lines, in a second hand."
+      },
+      "length": {
+        "tokens": "unknown",
+        "distinct": "unknown",
+        "unit": "code groups",
+        "measured": false,
+        "file": "sibling1759_pairs.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "ANOM IIIF image server FRANOM23_C8A_062_0345 (found 24 Dec 2026 in this project's script sweep, anom_sweep_2026-12-24.txt)",
+        "image_quality": "good",
+        "notes": "Beauharnais to the minister; second sibling used as key source and held-out check; 9 gloss|code pairs. The verso (image 0346) carries more code lines but is not served to scripts."
+      },
+      "read": "not applicable",
+      "places": {
+        "from": "Martinique",
+        "to": "Versailles"
+      }
     }
   ],
   "system": {
@@ -382,7 +417,7 @@
       "notes": "claimed per-occurrence score -1.971; polyphony 0.0; 47 unread tokens left out; annealer on the real text from random keys reached -2.187"
     },
     "method": "key recovered based on adjacent plaintext",
-    "method_basis": "Key rebuilt from the contemporary interlinear decipherments of two sibling letters in the same code: C8 A 63 f° 208 (La Rivière, 1761) and C8 A 62 image 0345 (Beauharnais, 2 Oct 1759, found 24 Dec 2026), extended from context in the target. 94.3% of code tokens valued; by the strict word count (24 Dec 2026) 206 of 410 cipher words (50.2%) rest on values attested by a gloss of the time with nothing marked, 305 of 410 (74.4%) on A/B values of the key file including context-only ones; about 40 single-use groups still open.",
+    "method_basis": "Key rebuilt from the contemporary interlinear decipherments of two sibling letters in the same code: C8 A 63 f° 208 (La Rivière, 1761) and C8 A 62 image 0345 (Beauharnais, 2 Oct 1759, found 24 Dec 2026), extended from context in the target. 773 of 818 code tokens valued (94.5%); by the strict word count (24 Dec 2026) 206 of 410 cipher words (50.2%) rest on values attested by a gloss of the time with nothing marked, 305 of 410 (74.4%) on A/B values of the key file including context-only ones; 39 code groups have no value (45 of 818 tokens, 33 of them used once).",
     "contribution": [
       "transcription",
       "key recovered"
@@ -393,17 +428,17 @@
     "verification": [
       "statistical test"
     ],
-    "notes": "Written up 27 Oct 2026 as read in part (92.2% of tokens read as sense). Strict word recount 24 Dec 2026: 186/409 = 0.455 (context-only values are holes under the 19 Nov 2026 rule); the same day the ANOM image sweep by script found the 1759 glossed sibling, which confirmed 12 context values and corrected 2: 206/410 = 0.502. Leads: the images of C8 A 61-64 not served to scripts (about two thirds, the verso of the 1759 letter among them) need a browser; COL B 113/114 and MAR/G/178 offline.",
+    "notes": "Written up 27 Oct 2026 as read in part (92.2% of tokens read as sense). Strict word recount 24 Dec 2026: 186/409 = 0.455 (context-only values are holes under the 19 Nov 2026 rule); the same day the ANOM image sweep by script found the 1759 glossed sibling, which confirmed 12 context values (one of them, 642, with its value corrected), corrected 576 and added 100: 206/410 = 0.502. Leads: the images of C8 A 61-64 not served to scripts (about three quarters, 678 of about 2,648 served; the verso of the 1759 letter among them) need a browser; COL B 113/114 and MAR/G/178 offline.",
     "gaps": [
       {
         "item": "99 cipher words resting on values taken from context in this letter (source L in key1761.tsv: 491 vo, 340 so, 667 tion, 306 an, 357 é, 535 ant, 128 mo, 54 g, 87 d, 634 ra, 315 mille, 534 attaqué ...)",
         "blocker": "no-key-material",
-        "detail": "each value is consistent over the letter's repeats, but the strict rule counts a context value as a hole; both glossed letters in this code (C8 A 63 f. 208; C8 A 62 image 0345) are used in full; the script sweep of C8 A 61-64 found no third, and about two thirds of those images (the verso of the 1759 letter among them) are not served to scripts and need a browser; MAR/G/178 and COL B 113/114 offline"
+        "detail": "each value is consistent over the letter's repeats, but the strict rule counts a context value as a hole; both glossed letters in this code (C8 A 63 f. 208; C8 A 62 image 0345) are used in full; the script sweep of C8 A 61-64 found no third, and about three quarters of those images (678 of about 2,648 served; the verso of the 1759 letter among them) are not served to scripts and need a browser; MAR/G/178 and COL B 113/114 offline"
       },
       {
-        "item": "about 40 single-use word codes (41 words)",
+        "item": "39 word codes with no value (45 groups, 33 of them used once; 41 words)",
         "blocker": "no-key-material",
-        "detail": "none occurs in either glossed letter; one occurrence each, context admits several words; retried 24 Dec 2026; a fill would be a context value and so a hole under the strict rule anyway; 1761 key not online"
+        "detail": "only 199 occurs in a glossed letter (the 1761 one, in a stretch the gloss does not align); none occurs in the 1759 letter; most occur once, context admits several words; retried 24 Dec 2026; a fill would be a context value and so a hole under the strict rule anyway; 1761 key not online"
       },
       {
         "item": "C-grade values resting on one context (36 words with a C value or a [?])",
@@ -456,6 +491,21 @@
           "date": "2026-10-27",
           "note": "The 1761 interlinear decipherment, transcribed: coherent sentences, a few words unsure in the transcription."
         }
+      },
+      {
+        "doc": "C8A62-0345",
+        "label": "C8 A 62 image 0345 (f° 192), 2 Oct 1759 (key source, held-out check)",
+        "transcription": "sibling1759_code.txt",
+        "contemporary": "sibling1759_decipherment.txt",
+        "decryption": "sibling1759_decipherment.txt",
+        "summary": "Beauharnais to the minister: what he fears most is the bad part of the inhabitants, should the enemy come before the help he hopes for arrives; most colonists owe more than they have and imagine they can only gain by a change of rule. Eight code lines with the decipherment of the time above them (alignment in sibling1759_pairs.txt).",
+        "translation": "sibling1759_translation.txt",
+        "reading_review": {
+          "grade": "A",
+          "by": "model reader",
+          "date": "2026-12-24",
+          "note": "The 1759 interlinear decipherment, transcribed: one coherent sentence over the eight code lines; one digit unsure in the code (52?), and the verso (image 0346) not served, so the letter continues unread there. Not checked by a person."
+        }
       }
     ],
     "codes_open": {
@@ -467,7 +517,7 @@
       {
         "who": "contemporary",
         "role": "key or decipherment used",
-        "note": "the colonies bureau's 1761 decipherment written above La Rivière's letter of 21 Aug 1761 (ANOM C8 A 63 f. 208)",
+        "note": "the colonies bureau's 1761 decipherment written above La Rivière's letter of 21 Aug 1761 (ANOM C8 A 63 f. 208), and the decipherment written above Beauharnais's letter of 2 Oct 1759 (ANOM C8 A 62 image 0345)",
         "date": "1761"
       },
       {

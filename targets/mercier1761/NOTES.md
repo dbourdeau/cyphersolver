@@ -136,8 +136,8 @@ replay now finds every difference marked. `reading.txt` (the prose version) is n
 Counted by the strict word count of 24 Dec 2026 after the 1759 sibling (`strict_count.py`, 410 cipher words, 204 holes;
 the reading "l'[100]ce[511]" is now two words, "l'ennemi ce[511]"):
 
-- 99 words resting on values taken from context in this letter (source `L` in key1761.tsv: 491 vo, 340 so, 667 tion, 306 an, 357 é, 535 ant, 128 mo, 54 g, 87 d, 634 ra, 315 mille, 534 attaqué ...) - blocker: no-key-material; each value is consistent over the letter's repeats, but a context value is a hole under the 19 Nov 2026 rule; both glossed letters in this code (C8 A 63 f° 208, 1761; C8 A 62 image 0345, 1759) are used in full; the script sweep of C8 A 61-64 found no third (anom_sweep_2026-12-24.txt), and about two thirds of those images, the verso of the 1759 letter (image 0346) among them, are not served to scripts (IIIF 404; the original-file route is behind ANOM's proof-of-work page and needs a browser); MAR/G/178 and COL B 113/114 offline
-- About 40 single-use word codes (41 words): 408/451 ("ni en [408] ni [451] dans la colonie"), 339 and 75 ("en [339] une révolution … qui nous arrive en [75]"), 511 ("l'ennemi ce[511] est à notre porte"), 183, 403, 154, 110, 138, 413, 459, 638, 82, 173, 199, 245, 223, 600, 267, 670, 161, 462, 317, 404, 195, 516, 180, 685, 232, 336, 44, 449, 264, 327, 439, 523, 345, 480 - blocker: no-key-material; none occurs in either glossed letter; each occurs once here, in a context that admits several words (retried 24 Dec 2026; a fill from context would stay a hole under the strict rule); the 1761 key is not online
+- 99 words resting on values taken from context in this letter (source `L` in key1761.tsv: 491 vo, 340 so, 667 tion, 306 an, 357 é, 535 ant, 128 mo, 54 g, 87 d, 634 ra, 315 mille, 534 attaqué ...) - blocker: no-key-material; each value is consistent over the letter's repeats, but a context value is a hole under the 19 Nov 2026 rule; both glossed letters in this code (C8 A 63 f° 208, 1761; C8 A 62 image 0345, 1759) are used in full; the script sweep of C8 A 61-64 found no third (anom_sweep_2026-12-24.txt), and about three quarters of those images (678 of about 2,648 served), the verso of the 1759 letter (image 0346) among them, are not served to scripts (IIIF 404; the original-file route is behind ANOM's proof-of-work page and needs a browser); MAR/G/178 and COL B 113/114 offline
+- 39 word codes with no value (45 groups, 33 of them used once; 41 words): 408/451 ("ni en [408] ni [451] dans la colonie"), 339 and 75 ("en [339] une révolution … qui nous arrive en [75]"), 511 ("l'ennemi ce[511] est à notre porte"), 183, 403, 154, 110, 138, 413, 459, 638, 82, 173, 199, 245, 223, 600, 267, 670, 161, 462, 317, 404, 195, 516, 180, 685, 232, 336, 44, 449, 264, 327, 439, 523, 345, 480 - blocker: no-key-material; only 199 occurs in a glossed letter (the 1761 one, sibling178_pairs.txt, in a stretch the gloss does not align); none occurs in the 1759 letter; most occur once here, each in a context that admits several words (retried 24 Dec 2026; a fill from context would stay a hole under the strict rule); the 1761 key is not online
 - 36 words with a C-grade value or a [?] mark (C values 441, 273, 145, 463, 525, 657, 394, 581, 588, 542, 664, 430, 30, 515, 509, 85, 330, 527, 20, 146, 675, 88, 540, 392, 122, 160) - blocker: no-key-material; no occurrence in the two glossed letters to confirm them (515 doi and 85 secours have other homophones there: 369 doi, 409 secours)
 - 28 words with a letter supplied or corrected (single consonants the cipher writes once, endings, "moin[s] qu'il" now that 642 is known to be qu'il, and two encipherer slips checked on the image: "à r-ro-i-s livres", 321 where t is meant, and "nous [16]frons", offrons) - blocker: no-key-material; the groups are clear but the cipher spells or writes otherwise; marked in decipherment.txt
 - 142 (er): the 1759 gloss "espérer" (466 17 142) would make it "rer", against "proposer à" and "milliers" here; left as a context value - blocker: no-key-material
@@ -221,7 +221,7 @@ record is corrected downwards by the strict word rule instead.
   and the IIIF image server (`/iiif/MINISTERES/SEM/C8/C8_A/C8A_0NN//FRANOM23_C8A_0NN_NNNN.jpg/<region>/<size>/0/default.jpg`)
   answer a script with no Anubis page; everything else on recherche-anom (search, viewer, `/archive/download`) and
   francearchives.gouv.fr (cookie redirect) needs a browser. robots.txt asks a 5 s crawl delay, which was kept (one
-  request at a time). About two thirds of the images return 404 from the image server ("can't write cache"): those need
+  request at a time). About three quarters of the images (all but 678 of about 2,648) return 404 from the image server ("can't write cache"): those need
   a browser. historiamexicana.colmex.mx is behind a Cloudflare bot check (needs a browser; not tried here).
 - **Sweep.** 221-px thumbnails of every served image of C8 A 61 (1756-1758; 109 served), C8 A 62 (1759; 140 of about
   700), C8 A 63 (258 of about 716) and C8 A 64 (171 of about 606), checked on contact sheets for code lines; image lists
@@ -243,8 +243,8 @@ record is corrected downwards by the strict word rule instead.
   Strict word count: **206 of 410 cipher words sure (0.502)**, from 186 of 409 (0.455); context 99, doubtful 36,
   supplied 28, open 41. `docs/_replay.py mercier1761`: reproduces, every difference marked.
 - **Held-out test.** The 1759 letter is fresh material that the key was not built from: of the groups it shares with
-  the key's sibling-attested (`s`) values (31), 29 agree; the two that do not are the second 466 in "m'envoyez" (the gloss does not fit *es*: a slip or a misreading) and "280 52?" for "n'ont" (last digit unclear; 520 is *ment*); of the twelve context values it covers, one (576 nos) was
-  wrong. The key file has been extended after that comparison (576, 642, 100), so those three are not covered by it.
+  the key's sibling-attested (`s`) values (31), 29 agree; the two that do not are the second 466 in "m'envoyez" (the gloss does not fit *es*: a slip or a misreading) and "280 52?" for "n'ont" (last digit unclear; 520 is *ment*); of the fourteen context values it covers, eleven agree as they stood,
+  642 agrees once its s is dropped, 576 was wrong (*nos*; the gloss gives *des*), and 142 is unsettled (the gloss would make it *rer*). The key file has been extended after that comparison (576, 642, 100), so those three are not covered by it.
 - **Still short of the read bar.** Passing 0.95 needs the 1761 key or several more glossed letters; the next step is a
   browser sweep of the unserved images of C8 A 61-64 (Beauharnais 1757-1761 and La Touche/La Rivière 1761), the verso
   of the 1759 letter first.
@@ -252,7 +252,7 @@ record is corrected downwards by the strict word rule instead.
 ## Maintainer decisions, 24 Dec 2026
 
 Daniel Bourdeau delegated these decisions to the session on 20 Dec 2026 and asked that no one be contacted.
-- The strict word count is the figure of record: 186 of 409 cipher words (0.455), replacing 92.2% of tokens.
+- The strict word count is the figure of record: 186 of 409 cipher words (0.455) (206 of 410, 0.502, after the 1759 sibling), replacing 92.2% of tokens.
   Brice Dudout's note had left this change to the maintainer; it follows the README word rule.
 - Claims review of the page (24 Dec 2026) applied: lede, the C-grade example list (193 is graded B in
   key1761.tsv; it stays in the list of 37 above only if it carries a [?] mark in the reading), the history of
