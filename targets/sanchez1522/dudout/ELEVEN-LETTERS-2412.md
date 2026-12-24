@@ -2,6 +2,8 @@
 
 `TABLE-ADOPTED-2412.md` left eleven letters unconverted, because their transcriptions merge look-alike signs. Eight of them were copied again from the images and decoded with `../sign_table_forms.tsv` and `../key_codes.tsv`. **No sign or code value was changed.** R9638, R9643 and R9655 are not converted: we hold no image of them, and none was requested.
 
+**Later the same day:** the images of these three were taken and the letters copied and read in the same way (`THREE-LETTERS-2412.md`). The figures below do not change.
+
 ## Method
 Same as for the earlier letters (`protocol/eleven-letters-2412/PROTOCOL.md`, in French, written before the copies):
 1. Two AI agents copied every line by sign form, without the key, the repository, the earlier transcription or each other's work. They agree on 97.2 % (R9647, mostly `ql` against `qp`) to 99.7 % of the signs.

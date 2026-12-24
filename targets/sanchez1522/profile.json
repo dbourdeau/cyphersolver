@@ -814,12 +814,12 @@
         "by": "llm from images",
         "source": "DECODE full-size image fetched 2026-10-23 (main checkout img/); DECODE served only its forbidden placeholder to a script on 2026-12-20",
         "image_quality": "good",
-        "notes": "17 cipher lines transcribed sign by sign from 1:1-3x crops before decoding; not frozen. Second copy of the same text: the cipher postscript of R9651 f. 278r-v, compared afterwards (R9655_vs_R9651.md)"
+        "notes": "17 cipher lines transcribed sign by sign from 1:1-3x crops before decoding; not frozen. Second copy of the same text: the cipher postscript of R9651 f. 278r-v, compared afterwards (R9655_vs_R9651.md). 24 Dec 2026: copied again by sign form, twice, by two AI agents blind to the key, differences settled on the image by a third; frozen before decoding (dudout/R9655_forms_signs.txt). Images taken again that day in a browser with a DECODE account."
       }
     },
     {
       "id": "R9643",
-      "read": "not read",
+      "read": "read in part",
       "shelfmark": "RAH, Signatura 9/26, f. 189-191 (DECODE R9643)",
       "date": "23 Oct 1522",
       "year": 1522,
@@ -844,7 +844,7 @@
         "by": "llm from images",
         "source": "DECODE full-size images fetched 2026-10-23 (main checkout img/); DECODE served only its forbidden placeholder to a script on 2026-12-20",
         "image_quality": "good",
-        "notes": "134 cipher lines (ff. 189r-191r) transcribed sign by sign by an AI agent from 1:1 strips before decoding; not frozen. Clear date 'en venecia a xxiij de otubre de dxxij' and postscript 'Somos a xxviij del dicho y es treslado de otra embiada por via de genoua' (R9643_clear.txt). Duplicate of R9640 (22 Oct, ff. 139r-141r): the same text."
+        "notes": "134 cipher lines (ff. 189r-191r) transcribed sign by sign by an AI agent from 1:1 strips before decoding; not frozen. Clear date 'en venecia a xxiij de otubre de dxxij' and postscript 'Somos a xxviij del dicho y es treslado de otra embiada por via de genoua' (R9643_clear.txt). Duplicate of R9640 (22 Oct, ff. 139r-141r): the same text. 24 Dec 2026: copied again by sign form, twice, by two AI agents blind to the key, differences settled on the image by a third; frozen before decoding (dudout/R9643_forms_signs.txt). Images taken again that day in a browser with a DECODE account."
       }
     },
     {
@@ -934,7 +934,7 @@
         "by": "llm from images",
         "source": "DECODE full-size images fetched 2026-10-23 (main checkout img/); DECODE served only its forbidden placeholder to a script on 2026-12-20",
         "image_quality": "good",
-        "notes": "76 cipher lines (ff. 107r-108r) transcribed sign by sign by an AI sub-agent from 1:1 strips before decoding; not frozen. ff. 105r-105v are a separate letter in clear of the same date, not transcribed (first and last lines and its postscript in R9638_clear.txt); clear date and postscript of the cipher letter there too. Code groups with a closed-bowl b written bum, buc, beg ... (decoded as v, marked)"
+        "notes": "76 cipher lines (ff. 107r-108r) transcribed sign by sign by an AI sub-agent from 1:1 strips before decoding; not frozen. ff. 105r-105v are a separate letter in clear of the same date, not transcribed (first and last lines and its postscript in R9638_clear.txt); clear date and postscript of the cipher letter there too. Code groups with a closed-bowl b written bum, buc, beg ... (decoded as v, marked). 24 Dec 2026: copied again by sign form, twice, by two AI agents blind to the key, differences settled on the image by a third; frozen before decoding (dudout/R9638_forms_signs.txt). Images taken again that day in a browser with a DECODE account."
       }
     },
     {
@@ -2027,6 +2027,33 @@
       "technique": [
         "other"
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "transcription",
+      "result": "worked",
+      "what": "Brice Dudout (Claude Opus 5.6): R9638 (ff. 107r-108r), R9643 and R9655 copied again by sign form, twice, by AI agents blind to the key (99.2 to 99.7 % of signs alike), differences settled on the image by a third agent; frozen before decoding.",
+      "technique": [
+        "other"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "reading",
+      "result": "partial",
+      "what": "Adopted sign table, unchanged, applied to the three letters: R9638 639 of 726 cipher words sure (88.0 %), R9643 1,071 of 1,190 (90.0 %), R9655 131 of 149 (87.9 %). fraction_read stays 0.904: R9643 and R9655 are second copies, R9638 stays decoded, not read.",
+      "technique": [
+        "manual reconstruction"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "verification",
+      "result": "worked",
+      "what": "Announced check on two pairs of copies, aligned on sign labels alone: where a single sign faces a different single sign, the adopted table gives the same letter at 198 of 199 places (R9640/R9643) and 19 of 20 (R9651 postscript/R9655). It shows equivalence of signs, not their value.",
+      "technique": [
+        "other"
+      ]
     }
   ],
   "outcome": {
@@ -2041,14 +2068,14 @@
     "class": "read in part",
     "fraction_read": 0.904,
     "fraction_read_method": "measured",
-    "fraction_read_source": "24 Dec 2026, eight more letters copied by sign form and read with the adopted table (dudout/ELEVEN-LETTERS-2412.md): R9607 (1,336/1,492), R9610 (1,044/1,133), R9633 (1,559/1,734), R9636 (1,081/1,190), R9639 (2,023/2,234), R9640 (1,079/1,199), R9647 (1,007/1,121), R9651's postscript, same text as R9655 (127/138), with the twelve below (9,335/10,519) and the four read from decipherments of the time, R9635 292/296, R9613 1,254/1,258, R9641 414/416, R9621 45/45: 20,596 of 22,775 = 0.904, strict (sure words only). R9651's letter of 8 Nov (996/1,129) is a second copy of R9647 and is counted once with it; counting both gives 21,592 of 23,904 = 0.903. R9640 is counted once with R9643. Before: 24 Dec 2026, sign table by form adopted by the maintainer (#3488) and applied to the twelve letters copied by form: R9594 (1,130/1,304), R9603 (888/971), R9604 (551/607), R9608 (653/723), R9609 (996/1,124), R9611 (415/479), R9612 (758/850), R9618 (267/288), R9620 (353/418), R9623 (384/444), R9630 (294/331), R9631 (2,646/2,980): 17,422 of 22,162 = 0.786, strict (sure words only). The other counted letters keep the old table, their transcriptions merge look-alike forms. R9628 (364/461) and R9616 (1,950/2,167) are decoded, not read, and not counted (dudout/TABLE-ADOPTED-2412.md). Before, with the old table: 24 Dec 2026: R9608 (486/724), R9603 (659/971), R9604 (409/607), R9609 (764/1,124), R9611 (301/479), R9612 (543/851), R9618 (197/288), R9620 (280/418), R9623 (283/444), R9630 (210/331), R9594 (794/1,304) and R9631 (1,851/2,980) added: 14,864 of 22,164 = 0.671; R9628 (276/461, 59.9 %) and R9616 (1,456/2,167, 67.2 %, test letter, whole-letter measure not run) are decoded, not read, and not counted. Before: 20 Dec 2026 (end of day), measured, strict (sure words only; dec2026/count_strict.py, lone punctuation not counted), over the cipher words of the counted texts: R9635 292/296, R9613 1,254/1,258 (with R9614, its second cipher copy, counted once), R9641 414/416, R9621 45/45, R9607 1,132/1,554, R9610 693/1,137, R9640 712/1,200 (with R9643, its duplicate, counted once), R9647 666/1,072, R9655 91/146 (with R9651's postscript counted once; was 102/157, eleven lone punctuation marks had been counted as words), R9636 754/1,193, R9639 1,349/2,227, R9651 letter of 8 Nov 685/1,099 = 8,087/11,643 = 0.695. R9593, R9653, R9637, R9633 (58.8%), R9643 (59.3%, R9640's duplicate) and, since 23 Dec 2026, R9638's cipher letter (441/722, 61.1%; grade C in the review of PR #2838) are decoded, not read, and not counted; with R9638 the figure was 8,528/12,365 = 0.690. Earlier the same day: 5,310/7,135 = 0.744 (before R9636, R9639, R9638 and R9651's letter were added and R9655 recounted); 5,206/6,978 = 0.746; 5,995/8,232 = 0.728 with R9614 apart; 0.722 before the day's work. Not a share of the whole group: 18 Sánchez records are triaged but not decoded (outcome.gaps, dec2026/TRIAGE_40.md).",
+    "fraction_read_source": "24 Dec 2026 (later): R9638 (639/726), R9643 (1,071/1,190) and R9655 (131/149) copied by sign form and read with the adopted table; the figure does not change (dudout/THREE-LETTERS-2412.md). R9643 is counted once with R9640 and R9655 once with R9651's postscript, by those copies; R9638 stays decoded, not read, and is not counted (review of PR #2838); with it, 21,235 of 23,501 = 0.904. The figure: 24 Dec 2026, eight more letters copied by sign form and read with the adopted table (dudout/ELEVEN-LETTERS-2412.md): R9607 (1,336/1,492), R9610 (1,044/1,133), R9633 (1,559/1,734), R9636 (1,081/1,190), R9639 (2,023/2,234), R9640 (1,079/1,199), R9647 (1,007/1,121), R9651's postscript, same text as R9655 (127/138), with the twelve below (9,335/10,519) and the four read from decipherments of the time, R9635 292/296, R9613 1,254/1,258, R9641 414/416, R9621 45/45: 20,596 of 22,775 = 0.904, strict (sure words only). R9651's letter of 8 Nov (996/1,129) is a second copy of R9647 and is counted once with it; counting both gives 21,592 of 23,904 = 0.903. R9640 is counted once with R9643. Before: 24 Dec 2026, sign table by form adopted by the maintainer (#3488) and applied to the twelve letters copied by form: R9594 (1,130/1,304), R9603 (888/971), R9604 (551/607), R9608 (653/723), R9609 (996/1,124), R9611 (415/479), R9612 (758/850), R9618 (267/288), R9620 (353/418), R9623 (384/444), R9630 (294/331), R9631 (2,646/2,980): 17,422 of 22,162 = 0.786, strict (sure words only). The other counted letters keep the old table, their transcriptions merge look-alike forms. R9628 (364/461) and R9616 (1,950/2,167) are decoded, not read, and not counted (dudout/TABLE-ADOPTED-2412.md). Before, with the old table: 24 Dec 2026: R9608 (486/724), R9603 (659/971), R9604 (409/607), R9609 (764/1,124), R9611 (301/479), R9612 (543/851), R9618 (197/288), R9620 (280/418), R9623 (283/444), R9630 (210/331), R9594 (794/1,304) and R9631 (1,851/2,980) added: 14,864 of 22,164 = 0.671; R9628 (276/461, 59.9 %) and R9616 (1,456/2,167, 67.2 %, test letter, whole-letter measure not run) are decoded, not read, and not counted. Before: 20 Dec 2026 (end of day), measured, strict (sure words only; dec2026/count_strict.py, lone punctuation not counted), over the cipher words of the counted texts: R9635 292/296, R9613 1,254/1,258 (with R9614, its second cipher copy, counted once), R9641 414/416, R9621 45/45, R9607 1,132/1,554, R9610 693/1,137, R9640 712/1,200 (with R9643, its duplicate, counted once), R9647 666/1,072, R9655 91/146 (with R9651's postscript counted once; was 102/157, eleven lone punctuation marks had been counted as words), R9636 754/1,193, R9639 1,349/2,227, R9651 letter of 8 Nov 685/1,099 = 8,087/11,643 = 0.695. R9593, R9653, R9637, R9633 (58.8%), R9643 (59.3%, R9640's duplicate) and, since 23 Dec 2026, R9638's cipher letter (441/722, 61.1%; grade C in the review of PR #2838) are decoded, not read, and not counted; with R9638 the figure was 8,528/12,365 = 0.690. Earlier the same day: 5,310/7,135 = 0.744 (before R9636, R9639, R9638 and R9651's letter were added and R9655 recounted); 5,206/6,978 = 0.746; 5,995/8,232 = 0.728 with R9614 apart; 0.722 before the day's work. Not a share of the whole group: 18 Sánchez records are triaged but not decoded (outcome.gaps, dec2026/TRIAGE_40.md).",
     "key": "partial",
     "verification": [
       "key confirms",
       "contemporary decipherment",
       "historical consistency"
     ],
-    "notes": "The cipher itself was already solved and published by Tomokiyo in September 2025, so this is not a break. Added here: the catalogue entry's shelfmark, date range and authorship corrected; the ordering rule of the nomenclator, and from it a c-block numeral series of which cab = xv, cef = xxvi and cif = xxvii are confirmed in text and were not in the published key. Four letters (R9635, R9613, R9641, R9621) are read from contemporary decipherments imaged on DECODE and checked against the cipher; twenty-one are deciphered in part with the key, all with the adopted sign table (R9608, R9603, R9604, R9609, R9611, R9612, R9618, R9620, R9623, R9630, R9594, R9631, added 24 Dec 2026; R9607, R9610, R9640, R9647, R9655 with R9651's postscript, R9636, R9639, R9633; R9614 counted once with R9613, R9651's letter of 8 November with R9647); R9653, R9593, R9637, R9643, R9638's cipher letter, R9628 and R9616 are decoded, not read. fraction_read is the share of sure cipher words over the counted texts, measured strict (20,596 of 22,775; fraction_read_source), not a share of the whole group: 18 Sánchez records are triaged but not worked. The ten Lope Hurtado de Mendoza records in the group are in a third, related cipher, whose key is rebuilt in part from the clear versions bound with R9644 and R9650 in targets/lopehurtado. The look-alike signs of the AI transcriptions count as holes until a person checks them on the images (rule of #917).",
+    "notes": "The cipher itself was already solved and published by Tomokiyo in September 2025, so this is not a break. Added here: the catalogue entry's shelfmark, date range and authorship corrected; the ordering rule of the nomenclator, and from it a c-block numeral series of which cab = xv, cef = xxvi and cif = xxvii are confirmed in text and were not in the published key. Four letters (R9635, R9613, R9641, R9621) are read from contemporary decipherments imaged on DECODE and checked against the cipher; twenty-one are deciphered in part with the key, all with the adopted sign table (R9608, R9603, R9604, R9609, R9611, R9612, R9618, R9620, R9623, R9630, R9594, R9631, added 24 Dec 2026; R9607, R9610, R9640 with R9643, R9647, R9655 with R9651's postscript, R9636, R9639, R9633; R9614 counted once with R9613, R9651's letter of 8 November with R9647); R9653, R9593, R9637, R9638's cipher letter, R9628 and R9616 are decoded, not read. fraction_read is the share of sure cipher words over the counted texts, measured strict (20,596 of 22,775; fraction_read_source), not a share of the whole group: 18 Sánchez records are triaged but not worked. The ten Lope Hurtado de Mendoza records in the group are in a third, related cipher, whose key is rebuilt in part from the clear versions bound with R9644 and R9650 in targets/lopehurtado. The look-alike signs of the AI transcriptions count as holes until a person checks them on the images (rule of #917).",
     "gaps": [
       {
         "item": "R9653 cipher, second paragraph (f. 299v ll. 7-12: Adorno, the protonotary, Juan Manuel) and single groups of the first",
@@ -2134,11 +2161,6 @@
         "item": "R9616: 217 probable, corrected or doubtful words",
         "blocker": "not-attempted",
         "detail": "90.0 % sure with the adopted sign table (67.2 % with the old one); decoded, not read, by the maintainers' decision on #3488. Needs a person's sign check"
-      },
-      {
-        "item": "R9638, R9643, R9655: adopted sign table not applied",
-        "blocker": "not-attempted",
-        "detail": "their transcriptions merge look-alike sign forms and we hold no image of them; each would have to be copied again by form (dudout/ELEVEN-LETTERS-2412.md)"
       }
     ],
     "credits": [
@@ -2855,11 +2877,14 @@
         "label": "R9655, Venice, 13 Nov 1522 (RAH Salazar 9/26 f. 303r), \"es treslado de otra\" (= the postscript of R9651)",
         "transcription": [
           "dudout/R9651_forms_signs.txt",
+          "dudout/R9655_forms_signs.txt",
           "R9655_signs.txt"
         ],
         "decryption": [
           "dudout/R9651_13nov_forms_decode.txt",
           "dudout/R9651_13nov_forms_reading.txt",
+          "dudout/R9655_forms_decode.txt",
+          "dudout/R9655_forms_reading.txt",
           "R9655_decode.txt"
         ],
         "reading": "dudout/R9651_13nov_forms_text_es.md",
@@ -2879,26 +2904,29 @@
           "independent": false,
           "note": "R9655_reading.txt read as Spanish sentences line by line from a sign transcription decoded with key_codes.tsv (tac = escrive entered this day from R9651's clear copy of the same sentence): 91 sure, 38 probable, 6 probable after one relabelled sign, 2 restored, 9 unresolved of 146 cipher words = 62.3% sure (recounted 20 Dec 2026 with lone punctuation not counted; was 102/157). Every sentence builds ('que mudasen este nuncio y que verna en su lugar un Albergate'; 'por aqui dizen muy publicamente este embaxador de Francia y los que son de aquella parte que antes de fiestas de Navidad seran franceses en Italia'); the holes are look-alike spelled words, five open code groups (lud, tab, yob, nag, zub) and three short runs. Checked against the second copy in R9651 f. 278r-v (R9655_vs_R9651.md) and Bergenroth's abstract (CSP 500)."
         },
-        "note": "Counted as one text with R9651's postscript (the same text in two copies, counted once, as R9614 with R9613). R9651's 8 November letter itself is not read. Image from the main checkout's img/ (fetched 23 Oct 2026); on 20 Dec 2026 DECODE's filesrv returned its forbidden placeholder to a script. 24 Dec 2026: counted on R9651's copy of the same text (f. 278r l. 14 to 278v l. 4), copied by sign form and read with the adopted table: 127 of 138 cipher words sure (92.0 %); before, 91 of 146. No image of R9655 is at hand."
+        "note": "Counted as one text with R9651's postscript (the same text in two copies, counted once, as R9614 with R9613). R9651's 8 November letter itself is not read. Image from the main checkout's img/ (fetched 23 Oct 2026); on 20 Dec 2026 DECODE's filesrv returned its forbidden placeholder to a script. 24 Dec 2026: counted on R9651's copy of the same text (f. 278r l. 14 to 278v l. 4), copied by sign form and read with the adopted table: 127 of 138 cipher words sure (92.0 %); before, 91 of 146. R9655 itself: copied again by sign form and read with the adopted sign table: 131 of 149 cipher words sure (87.9 %; without names 125 of 143, 87.4 %); before, 91 of 146 (dudout/THREE-LETTERS-2412.md). The figure counted stays that of R9651's copy."
       },
       {
         "doc": "R9643",
         "label": "R9643, Venice, 23 Oct 1522, postscript 28 Oct (RAH Salazar 9/26 ff. 189r-191r; = R9640)",
         "transcription": [
+          "dudout/R9643_forms_signs.txt",
           "R9643_signs.txt",
           "R9643_clear.txt"
         ],
         "decryption": [
+          "dudout/R9643_forms_decode.txt",
+          "dudout/R9643_forms_reading.txt",
           "R9643_decode.txt"
         ],
-        "reading": "R9643_reading.txt",
+        "reading": "dudout/R9643_forms_text_es.md",
         "translation": "R9643_en.md",
-        "state": "decoded, not read",
+        "state": "read in part",
         "language": "es",
         "summary": "Sánchez to Charles V: the Venetian galleys held in England, the French party's majority at Venice, the English ambassador's complaint to the Signory and its answer; the Venetians' letter to the Pope about the imperial troops in the Ghiara d'Adda; Geronimo Adorno's plan brought by Geronimo Centurione (an army in Italy of 15,000 foot, 5,000 each Spaniards, Germans and Italians, under Pescara or Prospero, England to pay 150,000 ducats, to invade Provence and take Lyon) and the talks with the English ambassador; Hesdin, the Turk and Rhodes. The duplicate of R9640 (22 Oct); CSP Spain 2 no. 491 has the gist.",
-        "cipher_words": 1186,
-        "holes": 483,
-        "read_share": 0.593,
+        "cipher_words": 1190,
+        "holes": 119,
+        "read_share": 0.9,
         "reading_review": {
           "grade": "B",
           "by": "Claude (AI agent)",
@@ -2907,7 +2935,7 @@
           "independent": false,
           "note": "R9643_reading.txt read line by line from R9643_decode.txt (dec2026/decode_signs2.py, key_codes.tsv of 20 Dec 2026): 703 sure, 125 probable, 190 probable after one relabelled sign, 3 restored, 165 unresolved of 1,186 cipher words = 59.3% sure. Most sentences build (the galleys in England, the English ambassador and the Signory, Adorno's plan, the 15,000 infantry); 189r.17-18, .22-23, .26-27, 189v.09-13, 190v.26-191r.01 do not. The relabel classes (9 as y, q as l, t4 as a, cf as e, p= as o, b= as x) are systematic and point at the transcription's labels, which need a person's sign check. Under 60% sure: decoded, not read, and not counted; in any case the duplicate of R9640, which is counted once for the letter. R9640's reading was used only to choose between values the signs allow. Checked against Bergenroth's abstract (CSP 491) for sense only."
         },
-        "note": "Counted once with R9640 (two copies of one letter; R9640's figure is the one counted). R9643 alone is under 60% sure, so it would not be counted in any case."
+        "note": "Counted once with R9640 (two copies of one letter, 97.9 % of letters align; R9640's figure is the one counted). 24 Dec 2026: copied again by sign form and read with the adopted sign table: 1,071 of 1,190 cipher words sure (90.0 %; without names 1,040 of 1,151, 90.4 %); before, 703 of 1,186 (dudout/THREE-LETTERS-2412.md). The translation and the reading review follow the older reading."
       },
       {
         "doc": "R9636",
@@ -2975,21 +3003,24 @@
         "doc": "R9638",
         "label": "R9638, Venice, 11 Oct 1522, the cipher letter (RAH Salazar 9/26 ff. 107r-108r)",
         "transcription": [
+          "dudout/R9638_forms_signs.txt",
           "R9638_signs.txt",
           "R9638_clear.txt"
         ],
         "decryption": [
+          "dudout/R9638_forms_decode.txt",
+          "dudout/R9638_forms_reading.txt",
           "R9638_decode.txt"
         ],
-        "reading": "R9638_reading.txt",
+        "reading": "dudout/R9638_forms_text_es.md",
         "translation": "R9638_en.md",
         "state": "decoded, not read",
         "language": "es",
         "summary": "Sánchez to Charles V (cipher letter of 11 Oct): the Signory's draft reply on the Turk (they will not be the last to help); the alarm at the imperial troops in the Ghiara d'Adda and the levy of 3,000 foot, held off after the duke's letter; French letters of the 20th received at Venice (he has asked the Duke of Milan to seize such despatches) on Picardy against the news that the Emperor's and the King of England's army burned Hesdin; the Scots; Venetian anger at England over the galleys and merchandise; Rhodes rumoured lost; two galleasses gone to Alexandria. CSP Spain 2 no. 487 has the gist.",
-        "cipher_words": 722,
-        "holes": 281,
-        "read_share": 0.611,
-        "note": "Not counted since 23 Dec 2026: 441 of 722 cipher words sure (61.1%), but the sense depends on the probable words (reading review, grade C); the clear letter ff. 105r-105v is not counted either."
+        "cipher_words": 726,
+        "holes": 87,
+        "read_share": 0.88,
+        "note": "Not counted since 23 Dec 2026: 441 of 722 cipher words sure (61.1%), but the sense depends on the probable words (reading review, grade C); the clear letter ff. 105r-105v is not counted either. 24 Dec 2026: copied again by sign form and read with the adopted sign table: 639 of 726 cipher words sure (88.0 %; without names 629 of 710, 88.6 %); before, 441 of 722 (dudout/THREE-LETTERS-2412.md). The state follows the review of PR #2838 and is left to the maintainers. The translation follows the older reading."
       },
       {
         "doc": "R9633",
@@ -3134,14 +3165,14 @@
         "records": "DECODE R9655, R9651",
         "method": "read with known key",
         "extent": "partial",
-        "basis": "17 cipher lines transcribed sign by sign (20 Dec 2026) and decoded with the folder key; 91 of 146 cipher words sure (62.3%; recounted, was 102/157 with punctuation counted); checked against the second copy of the same postscript in R9651 f. 278r-v, whose clear 'el qual me escrive' gave tac = escrive."
+        "basis": "17 cipher lines transcribed sign by sign (20 Dec 2026) and decoded with the folder key; 91 of 146 cipher words sure (62.3%; recounted, was 102/157 with punctuation counted); checked against the second copy of the same postscript in R9651 f. 278r-v, whose clear 'el qual me escrive' gave tac = escrive. 24 Dec 2026: R9655 copied again by sign form, adopted sign table: 131 of 149 sure (87.9 %)."
       },
       {
-        "label": "R9643 (= R9640; key applied; decoded, not read)",
+        "label": "R9643 (= R9640; key applied; read in part)",
         "records": "DECODE R9643",
         "method": "read with known key",
         "extent": "partial",
-        "basis": "Blind AI transcription of 134 lines (20 Dec 2026) decoded with the folder key and dec2026/decode_signs2.py; 703 of 1,186 words sure (59.3%); the duplicate of R9640, counted once with it."
+        "basis": "Blind AI transcription of 134 lines (20 Dec 2026) decoded with the folder key and dec2026/decode_signs2.py; 703 of 1,186 words sure (59.3%); the duplicate of R9640, counted once with it. 24 Dec 2026: copied again by sign form, adopted sign table: 1,071 of 1,190 sure (90.0 %)."
       },
       {
         "label": "R9636 (key applied; read in part)",
@@ -3162,7 +3193,7 @@
         "records": "DECODE R9638",
         "method": "read with known key",
         "extent": "partial",
-        "basis": "Blind AI transcription of the 76 cipher lines of ff. 107r-108r (20 Dec 2026) decoded with the folder key and dec2026/decode_signs2.py; 441 of 722 words sure (61.1%); the clear letter ff. 105r-v not counted."
+        "basis": "Blind AI transcription of the 76 cipher lines of ff. 107r-108r (20 Dec 2026) decoded with the folder key and dec2026/decode_signs2.py; 441 of 722 words sure (61.1%); the clear letter ff. 105r-v not counted. 24 Dec 2026: copied again by sign form, adopted sign table: 639 of 726 sure (88.0 %)."
       },
       {
         "label": "R9633 (key applied; read in part)",
