@@ -50,12 +50,37 @@ A second agent, without key or first copy, copied eight of the 32 image parts, t
 
 Open words: *parrer des troupes* (*passer* or *parer*), and *noitre a renouvellé*, a word in cipher that we take for "nostre".
 
+## Second letter: Madrid, 5 June 1698 (images 112-116 left), also already known in clear
+
+Same writer ("ma precedente du 9. du mois dernier"), same cipher, same recipient ("la cour de Vienne ... ou vous estes"). Letters of the time stand above the numbers here too, in ink on images 112-114 left and, it seems, in pencil and in another hand from 114 right on. **No new decipherment is claimed.** The letter serves as an outside test of the May key.
+
+**Test.** The May `key.tsv`, unchanged, was applied once to the June numbers. One agent copied the numbers, another the letters above them, neither with the key, the May letter or the other's copy. Rule, copies and program were hashed before the run (`verification/june/`, local hashes only; the freeze lists name the copies `copyA` and `copyB`, here `copy_numbers.txt` and `copy_letters.txt`).
+
+| Page | Right |
+|---|---|
+| image 112 | 203 of 213 |
+| 113 left, right | 255 of 258; 307 of 310 |
+| 114 left, right | 177 of 180; 217 of 225 |
+| 115 left, right | 70 of 73; 230 of 236 |
+| 116 left | 117 of 130 |
+| **All** | **1,576 of 1,625 (0.970)**; best of 200 shuffled keys 620 (0.390); required 0.85 and 0.30 above |
+
+The rule counts as wrong every number whose letter the copyist marked doubtful. With all letters counted, and the three new numbers given their values (after the test), 1,610 of 1,625 agree. The 15 others: ten times 65 and once 32 (*c*) under a letter copied as *e* (the decipherer's *c* often looks like an *e*, and *c* is the letter the words need), and four faint pencil letters.
+
+**New numbers** (`key_june.tsv`, `key.tsv` left as it was): 68 *f* (twice) and 78 *q* (once), both where the plan of the key puts them; 62 has a dash above it, in *fran-ois*.
+
+**Reading.** `reading/june.md`, `reading/june_en.md`. 314 enciphered words, elisions counted apart: 311 sure, 3 with letters supplied (*u{+n}{+e}*, *fran{+c}ois*, *s{+i}*), none open. `verification/june/tools/build_june.py` checks every letter in italics against the key. Slips kept: *eraint*, *resfources*, *folble*, *nuoisin*, *postirieur*, *connuenience*, *piefereront*, *du dudit*, *cette cette*, *icu*, *incorpoter*, *electiur*, *emperaeur*, *suuccession*. Open in the clear text: *jnucation* (invention?), *sort souhaitable*. The two copies of the clear text differ at 10 places in some 5,560 letters; those were settled by the sense and, for some, on the image. No person has checked the copies.
+
+The letter describes a divided and inactive court; the right of the Electoral Prince, whose mother's renunciation is called an illusion; the French offer of ships and troops for Ceuta, declined; Harrach's claim to the credit for it; and advice to cultivate the "ministre mitre" and Hop. A postscript in clear treats the rank of envoys and ambassadors.
+
+**Limits.** The copyist of the numbers could not avoid seeing the letters above them, nor the copyist of the letters the numbers below. The coordinating agent had the May key and saw small images of all pages before writing the rule. *Documentos inéditos* (2004) was not consulted and may print this letter too.
+
 ## Prior art (24 Dec 2026)
 
 No edition, reading or key found. Searched: this repository (files, issues, pull requests: Mörmann, Gesandtschaft Wien, BayHStA, Bertier, Baumgarten); all key files of this repository, by program, for sixteen of the values, none fits; two web searches; and, after this folder was first written, the public lists of DECODE and the site and blog of Cryptiana. In DECODE the 170 records that start in 1695-1700 and the 329 records for Madrid were looked through: none is Bavarian; nothing comes up for Mörmann, Moermann, "Wien 115", Bertier or Baumgarten. The records for Bavaria were looked through in part, and no image was opened. Cryptiana has no article on this correspondence; three of its longer pages were not opened. **Not consulted:** Adalbert de Baviera and G. Maura, *Documentos inéditos referentes a las postrimerías de la Casa de Austria en España* (2004 edition), which prints Bavarian letters from Madrid of these years and may hold this one; Gaedeke, Heigel and Legrelle.
 
 ## Remaining gaps
 
-- 35, 68, 78 and 83, not seen in this letter, and 63, 89, 90, seen once - blocker: workable; other letters from Madrid in the same volume, not searched for this folder.
+- 35 and 83, not seen in either letter, and 62, 63, 78, 89, 90, seen once - blocker: workable; other letters from Madrid in the same volume, not searched for this folder.
 - Comparison with *Documentos inéditos* - blocker: not attempted.
 - Writer and recipient by name - blocker: workable; other letters of the volume in the same hand.
