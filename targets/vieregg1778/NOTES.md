@@ -17,7 +17,7 @@ Bayerisches Hauptstaatsarchiv (BayHStA), München, **Gesandtschaft Wien 713**, l
 | 66 left | end of a P.S., bound before a P.S. of 11 December 1778 | 23 | none found |
 | 72 right, 73 (end, in clear, on 74 left) | undated P.S. | 170 | **all**: above 42 on the page, the other 128 on image 74 right |
 | 123 right | Ritter's draft no. 29, Vienna, 18 March 1778 | 28 | none found |
-| 24 left | a letter to Ritter, before 18 March 1778; end cites the words Ritter answers on image 123 | 35 | none |
+| 24 left | Vieregg to Ritter, signed on image 25 left; probably 13 March 1778; its end cites the words Ritter answers on image 123 | 35 | none |
 | 113 left | P.S. of Ritter, entered before no. 23, Vienna, 1 February 1778 | 19 | none |
 | 118 right | Ritter to Vieregg, continuation "ad Num 26", Vienna, 7 March 1778 | 16 | none |
 
@@ -76,6 +76,9 @@ Some fit without help from the clear words: *au-tri-che* (923-867-674), *du-ché
 - **Clear words near by**: the undated P.S. says *mettre cette affaire sur le tapis* in clear further on, as we read 1284-1151-s; the P.S. of 11 December 1778 (image 66 right) speaks in clear of *la restitution entière* and *la restitution des Districts occupés*, as we read 1250 721-e, 25-867-100-34-s and 735. This was noticed afterwards and not measured; whoever made the first key had seen these pages whole, reduced.
 - **Second solver**, added after the first two failed and fixed before it ran: same value for 19 of 20 context values fitting two places or more (14 required) and 26 of 35 fitting one. Shuffled values give 4 and 5 at most. It worked on the same text and is the same model, so this does not validate the key.
 
+- **Clear text of the time for the five other pieces: none found next to them** (`verification/suite-voisines/`). Images 25, 65, 67, 112, 114, 117, 119, 122 and 124, and images 24 and 113 whole, were read at 2,000 pixels wide, by one agent. All are in clear, with no number in cipher beyond the known passages and no copy of a coded passage. Key, rules and program were hashed first; with nothing to compare, no measure was made and the key is unchanged. The circle with a stroke also stands on images 112 and 114, where it only refers to a P.S. written in the margin of the same page.
+- **Date of the letter of image 24**: it announces the will opened the day before, Unger's protest and a hundred ducats for the Prussian commissioner at Aix-la-Chapelle. Ritter answers these points on 18 March (images 123 and 124), acknowledging a letter "du 13". So probably 13 March 1778; the dated page was not seen.
+
 ## Limits
 
 - The coordinator saw the images reduced before writing the protocol.
@@ -106,7 +109,7 @@ Some fit without help from the clear words: *au-tri-che* (923-867-674), *du-ché
 ## Escalation
 
 - [ ] siblings - the rest of the volume was surveyed on small images only; Gesandtschaft Wien 715 not looked at.
-- [ ] clear-pages - found for the undated P.S. (image 74 right); the pages next to the other pieces were not searched at full size.
+- [ ] clear-pages - found for the undated P.S. (image 74 right); none on the pages next to the five other pieces (images 25, 65, 67, 112, 114, 117, 119, 122, 124). The rest of the volume was seen on small images only.
 - [x] known-keys - the Bavarian keys in the repository and DECODE R9035-R9037 compared; none applies.
 - [ ] print - no edition found; Kramer 1997 not seen.
 - [x] key-rebuild - from the clear words of the time and from context.
