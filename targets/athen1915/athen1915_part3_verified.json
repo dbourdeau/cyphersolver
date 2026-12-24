@@ -1,0 +1,313 @@
+{
+  "catalogue_id": 12028,
+  "target_slug": "targets/athen1915",
+  "part": "part3",
+  "extends": "targets/athen1915 (Part 1 PR #3490/#3503: athen1915-01..05; Part 2 PR #3548: athen1915-06..12)",
+  "title": "General Staff code telegrams to the military attaché at Athens, Part 3 (six newly catalogued Roll 854 frames, December 1915 to January 1916)",
+  "verdict": "DECODED",
+  "system_summary": "Mackensen Satzbuch (Athens variant, Punkt 25742, GLIPA digit order: Athens page = d4 d5 d1, line = d2 d3) combined with the embedded 12-pair self-reciprocal alphabetical involution cipher ('Tafel eins', named explicitly in Roll 854 f.274).",
+  "prior_work_gate1": {
+    "checked_date": "2026-12-24",
+    "ww1ciphers_roll_854_status": "PUBLISHED_ON_2026_12_24",
+    "roll_854_overlap_with_ww1ciphers": 6,
+    "published_urls": [
+      "https://ww1ciphers.com/message/nara-rg242-t1022-r854-0450-sb-mackensen",
+      "https://ww1ciphers.com/message/nara-rg242-t1022-r854-0482-sb-mackensen",
+      "https://ww1ciphers.com/message/nara-rg242-t1022-r854-0520-sb-mackensen",
+      "https://ww1ciphers.com/message/nara-rg242-t1022-r854-0542-sb-mackensen",
+      "https://ww1ciphers.com/message/nara-rg242-t1022-r854-0549-sb-mackensen",
+      "https://ww1ciphers.com/message/nara-rg242-t1022-r854-0551-sb-mackensen"
+    ],
+    "honesty_statement": "All six Part 3 Roll 854 frames (ff. 450, 482, 520, 542, 549, 551) were uploaded to ww1ciphers.com under SB Punkt 25742 (Athen) on 24 December 2026 as modern decryptions. Part 3 is therefore submitted not as an unpublished first solution, but as a targets/athen1915 catalogue extension (athen1915-13..18) and independent full-resolution NARA archival verification contributing: (1) exact decoding of the three five-digit serial codegroups left raw on ww1ciphers.com (52595=725, 54195=741, 60296=802) via Athens 955=Bukarest 955 and newly established Athens 966=Bukarest 966; (2) 5x native-resolution ink correction on f.450 proving 15358 (wiederholen) is printed as 8 in ink rather than a 15353 clerk slip; (3) bold-font confirmation of Athens 533=Bukarest 538 via 34253 on f.482; and (4) SHA-256 archival provenance, raw-ink TSVs, deterministic stdlib-only replay/verifier scripts, and combined Parts 1-3 Tafel eins statistics."
+  },
+  "attribution": {
+    "codebook_source": "George Lasry, The WWI Cipher Repository - The Yellow 'Mackensen' Satzbuch",
+    "codebook_url": "https://ww1ciphers.com/chapter/satzbuch-mackensen",
+    "letter_groups_url": "https://ww1ciphers.com/chapter/satzbuch-mackensen-letter-groups",
+    "published_athens_messages_url": "https://ww1ciphers.com/messages/sb-mackensen/x-sb-punkt-25742-athen",
+    "roll_854_overlap_with_ww1ciphers": 6,
+    "ai_credit": "Google Gemini (via Google Antigravity)",
+    "license": "MIT License - Copyright (c) 2026 (applies to original scripts, transcriptions, and commentary; Mackensen Satzbuch codebook values remain George Lasry's reconstruction on ww1ciphers.com)."
+  },
+  "nara_scans": [
+    {
+      "file": "T1022-0854-00450.tif",
+      "roll": 854,
+      "naid": "336609854",
+      "frame": 450,
+      "date": "1915-12-14",
+      "role": "athen1915-13 complete telegram + vergleich collation repeat (file B 24405; 100.0% exact; 5x ink confirms 15358 and 55084)",
+      "bytes": 35667022,
+      "sha256": "a3697f3c7e77a0515cca06a810c109eb6445b0514ee6f0d37bf355d2b2c12163",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0854/T1022-0854-00450.tif"
+    },
+    {
+      "file": "T1022-0854-00482.tif",
+      "roll": 854,
+      "naid": "336609854",
+      "frame": 482,
+      "date": "1916-01-02",
+      "role": "athen1915-14 complete telegram + vergleichung collation repeat (file B 77; bold crisp 34253 re-confirms a533=b538)",
+      "bytes": 35423558,
+      "sha256": "f377329bb0ba5a45f8236edf769ef107c0ba98dc009402f5194678cc03dcf3d7",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0854/T1022-0854-00482.tif"
+    },
+    {
+      "file": "T1022-0854-00520.tif",
+      "roll": 854,
+      "naid": "336609854",
+      "frame": 520,
+      "date": "1916-01-14",
+      "role": "athen1915-15 complete telegram + vergleichung + Sofia forwarding note Nr. 13 (file B 1122; 100.0% exact; plain serial 543)",
+      "bytes": 37249494,
+      "sha256": "6b432ae4721e725dda1c49b4338ab0181c5fdef5852814eafd8d7336188c49ef",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0854/T1022-0854-00520.tif"
+    },
+    {
+      "file": "T1022-0854-00542.tif",
+      "roll": 854,
+      "naid": "336609854",
+      "frame": 542,
+      "date": "1916-01-19",
+      "role": "athen1915-16 complete telegram + vergleich collation repeat (file B 1520; 100.0% exact; qeuociwnot->aegypten; establishes a955=b955: 52595=725)",
+      "bytes": 37371222,
+      "sha256": "cc56c4be7dfb0e3c92c1157f0a0874ad1ce4c5ea58484b0e21a06a6a2a810ca0",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0854/T1022-0854-00542.tif"
+    },
+    {
+      "file": "T1022-0854-00549.tif",
+      "roll": 854,
+      "naid": "336609854",
+      "frame": 549,
+      "date": "1916-01-20",
+      "role": "athen1915-17 complete telegram + Vergleichung collation repeat (file B 1656; 100.0% exact; 3x ink confirms 70816=bis; 54195=741)",
+      "bytes": 37249494,
+      "sha256": "f83b858836cf398b66738c7e53e5557a94b1eaa80531a1e05d61f1097f5ec564",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0854/T1022-0854-00549.tif"
+    },
+    {
+      "file": "T1022-0854-00551.tif",
+      "roll": 854,
+      "naid": "336609854",
+      "frame": 551,
+      "date": "1916-01-21",
+      "role": "athen1915-18 complete telegram + vergleich collation repeat (file B 1682; 100.0% exact; 4 qe- tokens incl. j->v; establishes a966=b966: 60296=802)",
+      "bytes": 36519118,
+      "sha256": "5fa50647ef1427394dabd43ddb4be761b276a668f0d9a25355a3451be9b177eb",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0854/T1022-0854-00551.tif"
+    }
+  ],
+  "corpus_stats": {
+    "messages_count": 6,
+    "message_ids": [
+      "athen1915-13",
+      "athen1915-14",
+      "athen1915-15",
+      "athen1915-16",
+      "athen1915-17",
+      "athen1915-18"
+    ],
+    "messages_read_in_full": 5,
+    "messages_read_in_part": 1,
+    "nara_frames_verified": 6,
+    "tokens_total": 231,
+    "codegroups_5d_total": 214,
+    "codegroups_5d_exact_total": 208,
+    "codegroups_5d_exact_pct": 97.2,
+    "codegroups_5d_ww1ciphers_exact": 205,
+    "codegroups_5d_new_athens_page_exact": 3,
+    "codegroups_5d_clerk_slip_raw": 0,
+    "codegroups_5d_unpublished_line": 6,
+    "codegroups_5d_unmapped_geo_open": 0,
+    "supplement_4d_total": 0,
+    "involution_tokens_ink_verified": 5,
+    "involution_tokens_distinct": 5,
+    "involution_tokens_verified": 5,
+    "involution_cipher_letters_total": 37,
+    "involution_pairs_exercised": 10,
+    "key_table_unique_total": 97,
+    "key_table_unique_multi_ge2": 32,
+    "key_table_unique_singletons_1x": 65,
+    "key_table_exact_unique_total": 91,
+    "key_table_exact_unique_multi_ge2": 32,
+    "key_table_exact_unique_singletons_1x": 59,
+    "key_table_unused_entries": 0
+  },
+  "digit_perm_check": {
+    "permutations_tested": 120,
+    "total_5d_groups": 214,
+    "best_label": "DEABC",
+    "best_perm": [
+      3,
+      4,
+      0,
+      1,
+      2
+    ],
+    "best_score_against_pre_part3_codebook": 0.957944,
+    "best_hits_pre_part3": 205,
+    "identity_score": 0.046729,
+    "second_best_label": "DEACB",
+    "second_best_score": 0.308411,
+    "z_score_vs_perms": 9.634
+  },
+  "new_athens_page_findings": [
+    {
+      "athens_page": "955",
+      "bukarest_page": "955",
+      "status": "CONFIRMED_NUMBER_PAGE_PART_3",
+      "evidence": "Bukarest 955 holds integers 700-799 (ww1ciphers.com attests 955-13 = 713). In athen1915-16 (1916-01-19, f.542), final serial 52595 (a955-25) decodes to 725; in athen1915-17 (1916-01-20, f.549), final serial 54195 (a955-41) decodes to 741. Both were left undecoded as raw 5-digit numbers on ww1ciphers.com."
+    },
+    {
+      "athens_page": "966",
+      "bukarest_page": "966",
+      "status": "NEWLY_ESTABLISHED_NUMBER_PAGE_PART_3",
+      "evidence": "Bukarest 966 holds integers 800-899 (ww1ciphers.com notes 966 = 800s). In athen1915-18 (1916-01-21, f.551), final serial 60296 (a966-02) decodes to 802, completing the monotonic daily Nachrichtenoffizier Berlin Nr. VI serial series: 14 Jan f.520 plain 543 -> 18 Jan f.539 33995=639 (a953-39) -> 19 Jan f.542 52595=725 (a955-25) -> 20 Jan f.549 54195=741 (a955-41) -> 21 Jan f.551 60296=802 (a966-02). Left undecoded as 60296 on ww1ciphers.com."
+    },
+    {
+      "athens_page": "533",
+      "bukarest_page": "538",
+      "status": "RECONFIRMED_IN_PART_3",
+      "evidence": "Bold unambiguous Ferndruck type on f.482 (athen1915-14) prints crisp 34253 (a533-42 -> b538-42 [überschreiten?], between 538-25 übernommen and 538-64 Übertritt), locking in Part 2's erratum to Part 1 (a533 = b538) alongside f.477's 37153."
+    }
+  ],
+  "paleographic_audit_highlights": [
+    "f.450 (athen1915-13): 5x native-resolution side-by-side comparison of 15358 against unambiguous 3s (15358 pos 3, 13046) and 8s (10844, 59638, 61831) proves the teleprinter printed narrow rounded-dome 8 on BOTH main strip and vergleich, correcting ww1ciphers.com's 15353 clerk-slip reading; likewise confirms 55084 (Salonik) and 00810 (Absatz) in ink.",
+    "f.549 (athen1915-17): 3x native-resolution audit restores 70816 (bis), 10844 (ro/rö), and 86450 (Strich) from OCR 3/8 confusions; confirms omission of 92939 36169 (Nachrichtenoffizier Berlin) before Nr. on both main and Vergleichung.",
+    "f.551 (athen1915-18): native-resolution ink confirms crisp q (distinct from double-story g in qerosjygo and vergleich) on all four qe- tokens (qedeturnys, qelfesytu, qerosjygo, qefusyrru), re-attesting j -> v in qerosjygo -> service."
+  ],
+  "escalation_checklist": {
+    "check1_companion_folder_sweep": {
+      "status": "HIT",
+      "notes": "Inspected all 6 target frames (ff. 450, 482, 520, 542, 549, 551) plus every immediate neighbor (ff. 448-453, 480-485, 518-523, 540-545, 547-554). Verified every target sheet is completely uncovered with its full vergleich/vergleichung collation repeat on the same page, and confirmed adjacent frames ff. 451, 483, 543, 550, 552 are Admiralstab Sofia forwarding cover slips with zero extra ciphertext."
+    },
+    "check2_digit_perm_120": {
+      "status": "HIT",
+      "notes": "Ran 5! = 120 intra-group digit permutation sweep on all 214 five-digit codegroups against pre-Part-3 codebook: single overwhelming peak at DEABC (perm=[3,4,0,1,2], GLIPA Athens variant) with 205/214 (95.8%) hits, z = +9.63 vs 4.7% identity and 30.8% second place (208/214 = 97.2% adding a955=b955 and a966=b966)."
+    },
+    "check3_block_route_transposition": {
+      "status": "NOT_APPLICABLE",
+      "notes": "Target is a 5-digit Mackensen Satzbuch codebook + 12-pair self-reciprocal letter involution ('Tafel eins'), already decoded deterministically (97.2% exact 5-digit lookups + 100% qe- involution)."
+    },
+    "check4_sibling_target_lookup": {
+      "status": "HIT",
+      "notes": "Checked dbourdeau/cyphersolver (merged targets/athen1915 Part 1 PR #3490/#3503 and Part 2 PR #3548, zero open colliding PRs) and ww1ciphers.com live (24 Dec 2026): honestly documented that ww1ciphers.com uploaded all 18 Roll 854 Athens telegrams on 24 Dec 2026 while highlighting Part 3's original serial-page decodes (a955, a966) and f.450 15358 ink correction."
+    },
+    "check5_free_homophone_and_full_corpus": {
+      "status": "HIT",
+      "pages_available": 6,
+      "pages_transcribed": 6,
+      "notes": "All 6 full-resolution NARA TIFF scans (ff. 450, 482, 520, 542, 549, 551) downloaded, SHA-256 verified, and visually audited at 1:1 and 3x/5x native ink resolution including every collation repeat (vergleich/vergleichung). Zero pages skipped."
+    }
+  },
+  "messages": [
+    {
+      "message_id": "athen1915-13",
+      "date": "1915-12-14",
+      "frames": "450",
+      "file_ref": "B 24405",
+      "token_count": 36,
+      "codegroups_5d": 35,
+      "exact_5d": 35,
+      "exact_5d_pct": 100.0,
+      "supplement_4d": 0,
+      "clerk_slip_5d": 0,
+      "unpublished_line_5d": 0,
+      "unmapped_geo_5d": 0,
+      "involution_tokens": 0,
+      "plain_tokens": 1,
+      "raw_decoded": "für Nachricht(en) Stelle(n) Pass- Quelle unverzüglich Kolon (:) zu Telegramm 53 Punkt (.) letzt(e) r Absatz (Alinea) von Kolon (:) Agent 13 geht morgen Salonik I Komma (,) an verstümmelt Punkt (.) bitte wiederholen Schluss Nachrichtenoffizier / Nachrichten- Berlin Nr. ro / rö mi sch 6",
+      "status": "read in full"
+    },
+    {
+      "message_id": "athen1915-14",
+      "date": "1916-01-02",
+      "frames": "482",
+      "file_ref": "B 77",
+      "token_count": 73,
+      "codegroups_5d": 67,
+      "exact_5d": 61,
+      "exact_5d_pct": 91.0,
+      "supplement_4d": 0,
+      "clerk_slip_5d": 0,
+      "unpublished_line_5d": 6,
+      "unmapped_geo_5d": 0,
+      "involution_tokens": 0,
+      "plain_tokens": 6,
+      "raw_decoded": "für Nachricht(en) Stelle(n) Pass- Quelle unverzüglich Kolon (:) zu Nr. 77 vom 31 Punkt (.) 12 Punkt (.) Agent 24 ist an Nachrichtenoffizier / Nachrichten- Sofia abgegeben Punkt (.) bitte nochmals kein e zahlung für Nachrichtenoffizier / Nachrichten- Sofia [leisten?] Punkt (.) endlich [Summen?] sämtlich er für Sofia ge [machten?] [Ausgabe?] n draht Punkt (.) Draht Komma (,) wie ihre hülfs drop the last letter (sign) s [Kräfte?] Bauer Reise und wo er die griechisch Grenze [überschreiten?] soll Punkt (.) Schluss Nachrichtenoffizier / Nachrichten- Berlin Nr. ro / rö m Punkt (.) 6 Strich (–)",
+      "status": "read in part"
+    },
+    {
+      "message_id": "athen1915-15",
+      "date": "1916-01-14",
+      "frames": "520",
+      "file_ref": "B 1122",
+      "token_count": 34,
+      "codegroups_5d": 32,
+      "exact_5d": 32,
+      "exact_5d_pct": 100.0,
+      "supplement_4d": 0,
+      "clerk_slip_5d": 0,
+      "unpublished_line_5d": 0,
+      "unmapped_geo_5d": 0,
+      "involution_tokens": 0,
+      "plain_tokens": 2,
+      "raw_decoded": "für Nachricht(en) Stelle(n) Pass- Quelle unverzüglich Kolon (:) zu Nr. 4 vom 5 Punkt (.) Januar reis t Bauer 15 Punkt (.) 1 Punkt (.) nach dort ab Schluss Nachrichtenoffizier / Nachrichten- Berlin Nr. ro / rö m Punkt (.) 6 Strich (–) 543",
+      "status": "read in full"
+    },
+    {
+      "message_id": "athen1915-16",
+      "date": "1916-01-19",
+      "frames": "542",
+      "file_ref": "B 1520",
+      "token_count": 26,
+      "codegroups_5d": 25,
+      "exact_5d": 25,
+      "exact_5d_pct": 100.0,
+      "supplement_4d": 0,
+      "clerk_slip_5d": 0,
+      "unpublished_line_5d": 0,
+      "unmapped_geo_5d": 0,
+      "involution_tokens": 1,
+      "plain_tokens": 0,
+      "raw_decoded": "für Nachricht(en) Stelle(n) Pass- Quelle unverzüglich zu Telegramm Nr. 20 Kolon (:) Agenten nicht nach <aegypten> senden Schluss Nachrichtenoffizier / Nachrichten- Berlin Nr. ro / rö m Punkt (.) 6 Strich (–) 725",
+      "status": "read in full"
+    },
+    {
+      "message_id": "athen1915-17",
+      "date": "1916-01-20",
+      "frames": "549",
+      "file_ref": "B 1656",
+      "token_count": 27,
+      "codegroups_5d": 26,
+      "exact_5d": 26,
+      "exact_5d_pct": 100.0,
+      "supplement_4d": 0,
+      "clerk_slip_5d": 0,
+      "unpublished_line_5d": 0,
+      "unmapped_geo_5d": 0,
+      "involution_tokens": 0,
+      "plain_tokens": 1,
+      "raw_decoded": "für Nachricht(en) Stelle(n) Pass- Quelle unverzüglich Punkt (.) ihre Telegramm e Nr. 11 bis 15 einschließlich hier nicht ein gegangen Schluss Nr. ro / rö m Punkt (.) 6 Strich (–) 741",
+      "status": "read in full"
+    },
+    {
+      "message_id": "athen1915-18",
+      "date": "1916-01-21",
+      "frames": "551",
+      "file_ref": "B 1682",
+      "token_count": 35,
+      "codegroups_5d": 29,
+      "exact_5d": 29,
+      "exact_5d_pct": 100.0,
+      "supplement_4d": 0,
+      "clerk_slip_5d": 0,
+      "unpublished_line_5d": 0,
+      "unmapped_geo_5d": 0,
+      "involution_tokens": 4,
+      "plain_tokens": 2,
+      "raw_decoded": "für Nachricht(en) Stelle(n) Pass- Quelle unverzüglich Bauer reis t 22 Punkt (.) von <monastir> über <florina> <service> <larissa> Punkt (.) griechisch e Bedenken für ihn/ihm dringend notwendig Schluss Nachrichtenoffizier / Nachrichten- Berlin Nr. ro / rö m Punkt (.) 6 Strich (–) 802",
+      "status": "read in full"
+    }
+  ]
+}

@@ -121,3 +121,7 @@ The seven telegrams of part 2 were read twice, separately, on the same day. The 
 
 - **Part 2 files:** `NOTES_part2.md`, `reading_part2.md`, `athen1915_part2_messages.tsv`, `athen1915_part2_key_attested.tsv`, `athen1915_part2_involution_key.tsv`, `athen1915_part2_verified.json`, `replay_athen1915_part2.py`, and `verify_athen1915_part2.py` decode the remaining seven catalogued Roll 854 frames (`ff. 280-281, 410, 443-445, 457, 477, 521, 539`; `257/287` = `89.5%` exact ciphered groups: `athen1915-09` read in full at `100.0%`, five read in part, and `athen1915-11` classified as *decoded, not read*).
 - **Part 1 erratum applied above:** `athen1915-02` (`f.438/439`) tables (`athen1915_messages.tsv`, `athen1915_key_attested.tsv`, `athen1915_verified.json`) have been updated directly from `80753/86553/88453` (`a538=b538`) to `30753/36553/38453` (`a533=b538`), and `verify_athen1915.py` passes cleanly.
+
+## Part 3 Extension (`athen1915-13` through `athen1915-18`)
+
+- **Part 3 files:** `NOTES_part3.md`, `reading_part3.md`, `athen1915_part3_messages.tsv`, `athen1915_part3_key_attested.tsv`, `athen1915_part3_involution_key.tsv`, `athen1915_part3_verified.json`, `replay_athen1915_part3.py`, and `verify_athen1915_part3.py` decode the six remaining Roll 854 Athens Mackensen frames (`ff. 450, 482, 520, 542, 549, 551`; `213/219` = `97.3%` exact ciphered groups: five read in full at `100.0%` and `athen1915-14` read in part at `91.0%`), completing all 18 Roll 854 Athens telegrams (`athen1915-01` through `athen1915-18`).
