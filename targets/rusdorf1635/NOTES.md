@@ -32,9 +32,21 @@ Two printed letters support Maurice as the recipient, without proving it:
 Rusdorf's other ciphers in this repository use another key: [`rusdorff1625`](../rusdorff1625/NOTES.md) (letters 16-87 with homophones 24 apart, codes 187-760, Latin) and [`rusdorff1628`](../rusdorff1628/NOTES.md) (R4334-R4335 are a one-letter shift; R4333 is unread, so its key is not known).
 
 ## The cipher
-- **Numbers 20 to 97 are letters, in blocks of consecutive numbers**: 20 f, 23-25 m, 26-28 s, 29 z, 34-35 y, 36-38 r, 40-41 l, 42-45 e, 46-47 d, 49 k, 52 q, 55 x, 61-63 p, 64-67 i, 69-70 c, 71-72 b, 74-76 h, 77-80 o, 81-84 u/v, 85-87 t, 88-90 n, 93 g, 94-97 a. Numbers under 20 mean nothing.
+- **Numbers 20 to 97 are letters, in blocks of consecutive numbers**: 20 f, 23-25 m, 26-28 s, 29 z, 34-35 y, 36-38 r, 40-41 l, 42-45 e, 46-47 d, 49 k, 52 q, 55 x, 61-63 p, 64-67 i, 69-70 c, 71-72 b, 74-76 h, 77-80 o, 81-84 u/v, 85-87 t, 88-90 n, 93 g, 94-97 a. Numbers under 20 mean nothing, unless they have a stroke above (see "Numbers with a stroke").
 - **Numbers from about 100 to 3200 are words and names, in the alphabetical order of the French** as far as the proposed values go: 214 Allemagne, 226 ambassadeur, 1109 Espagne, 1269 France, 1719 main, 2100 Palatinat, 2473 Roy, 2755 teste. Several numbers can share one value (2502-2507 are the writer).
 - A clear ending can follow a code: 574 + "ain" = chapelain, 668 + "oit" = conseilloit.
+
+### Numbers with a stroke (24 December 2026, after the tests)
+
+The review of #3402 noticed a stroke above the 19 of `46.77.19.45` on view 453. We looked again at the enlarged strips kept from the first copy (from the 800-pixel images; not every cipher line has a strip). Three numbers have a stroke; our transcription had left it out:
+
+| View | Numbers | Unmarked value | Proposed | Ground |
+|---|---|---|---|---|
+| 453 | 46, 77, **19**, 45 | null: *doe* | nn: *donne* | the review's reading; "ou au moins donne de 1912 pour faire de 1622" |
+| 451 | 26, 44, 70, 42, **37**, 81 | r: *seceru* | ss: *secessu* | "Quis mihi vitio igitur vertere potest si cogito de secessu": good Latin, a withdrawal |
+| 450 | 2443, **2308** (stroke above the 8) | open code | - | "de leurs 2443, 2308, et maximes"; not explained |
+
+So a stroke may give a number a second value, a double letter, and a marked number under 20 need not be a null. The unmarked numbers under 20 on the strips still read as nulls (*sed*, *train*, *froid*). **Two words are not a proof.** Nothing is added to the key, both words stay holes, and the count is unchanged. The frozen transcription is left as made. Next step: look for strokes on every cipher line of the 1,868-pixel images.
 
 No key file of this repository matches (script over 7,217 key-like files; best agreement 27% on shared numbers).
 
@@ -79,4 +91,4 @@ On test 2a: the blind reader answered with full titles ("Prince Electeur", "Roy 
 ## Files
 `key.tsv` letters, `codes.tsv` code values with their status and basis, `decryption.txt` and `counts.json` (from `build.py`), `validation.tsv` (from `make_validation.py`), `verification/frozen/` protocol, copies, tests and hashes as made. Hashes were made on one machine, with no outside timestamp.
 
-`test1.py`, the script of test 1, is listed in `verification/frozen/GEL-3.sha256` but is **not published**: it holds a path of the author's machine and reads language corpora stored there. The hashed list is left as made; the file is kept by the author, unchanged, and its output is `resultat-test1.json`. `tools/frozen_attributes.py --verify` skips listed files that are absent.
+`verification/test1_portable/`: the script of test 1 (added 24 December 2026). The hashed `test1.py` (listed in `verification/frozen/GEL-3.sha256`, kept by the author unchanged) holds a path of the author's machine and reads two private corpora, so it is not published. This version has the same key, copies, scoring and seed, and reads the letter counts of the same corpora from `fr_la_counts.json.gz` (runs of one to four letters; French diplomatic letters of about 1700-1710 and printed Latin documents, largely medieval charters). `python test1.py` prints the figures and compares them with `frozen/resultat-test1.json`: **the same**, so test 1 stays inconclusive (32 letters, 40 required). `tools/frozen_attributes.py --verify` skips the absent hashed file.
