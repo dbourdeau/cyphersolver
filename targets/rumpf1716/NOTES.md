@@ -1,14 +1,45 @@
-# H.W. Rumpf to Abel Tassin d'Alonne (1716-11-14 and 1712-03-16) — Investigation Notes
+# H.W. Rumpf to Abel Tassin d'Alonne, Stockholm, 14 November 1716 and 16 March 1712
 
-Catalogue entry `#11836`. Status: **not solved** (`not read`, `key: none`).
+Status: read. 1716: 54 of 56 cipher words (96.4%). 1712: both names.
+Key state: recovered. Both tables survive in The Hague.
 
-## Sources and verification
+Catalogue 11836. Transcribed first by Jakub Frąckiewicz with Gemini (PR #3533, 24 Dec 2026, 12:51 UTC). Keys found and letters read by Tarruck Wheeler with Claude Opus 5.6 (issue #3538, 24 Dec 2026, 13:17 UTC). The two copies of the numbers were made separately and are the same.
 
-- **14 November 1716**: H.W. Rumpf (Stockholm) to Abel Tassin d'Alonne (The Hague), Nationaal Archief, 3.01.19 (Heinsius), inv. 1969; printed in *De briefwisseling van Anthonie Heinsius 1702–1720*, vol. 18, no. 142, pp. 94–95. Footnote 3: *"Het cijferschrift is door d'Alonne niet opgelost."*
-- **16 March 1712**: H.W. Rumpf (Stockholm) to Abel Tassin d'Alonne (The Hague), Nationaal Archief, 3.01.19 (Heinsius), inv. 1725; printed in *Briefwisseling Anthonie Heinsius*, vol. 13, no. 219, pp. 155–156. Footnote 1: *"De brief is gericht aan d'Alonne, die tegen zijn gewoonte, de passages in het cijfer niet heeft opgelost."*
-- Every printed cipher number was checked directly against enlarged crops of the Huygens ING page scans (`vol18_p104.jpg`, `vol13_p164.jpg`). Superscript footnote marker `70^3` in 1716 is `70` with footnote 3. Zero OCR discrepancies remained in the 208 (1716) + 27 (1712) = 235 code groups.
+Letters: Nationaal Archief, The Hague, 3.01.19 (Heinsius), inv. 1969 and 1725, printed in Briefwisseling Heinsius [18 no. 142](https://resources.huygens.knaw.nl/retroboeken/heinsius/#source=18&page=104&view=imagePane) and [13 no. 219](https://resources.huygens.knaw.nl/retroboeken/heinsius/#source=13&page=163&view=imagePane). The numbers come from the print; nobody here has seen the letters.
 
-## Archival findings in Heinsius vols. 12, 13, and 18
+## What it says
+
+1716: Rumpf and the English resident Jackson have complained about their opened mail. Rumpf thinks that the Swedish side may decide not to answer at all, as it has long done with all complaints. He also wrote to the Prince of Hesse-Cassel, who answered politely that he could not get involved. 1712: two Swedish counts, Strumberg and "Freulg", want to borrow money in Holland.
+
+## The keys
+
+Both are in Nationaal Archief, The Hague, 1.02.20 (Legation in Turkey), inv. 17, "Sleutels geheimschrift".
+
+- **1716: the French table**, [scan 0080](https://www.nationaalarchief.nl/onderzoeken/archief/1.02.20/invnr/17/file/NL-HaNA_1.02.20_17_0080). 12 columns with three numbers each, 43 rows. The title is on the back, [scan 0081](https://www.nationaalarchief.nl/onderzoeken/archief/1.02.20/invnr/17/file/NL-HaNA_1.02.20_17_0081): "Nouveau Chiffre avec Mons.r le Resident Rümpff". On the sheet two head numbers are corrected, 62 to 68 and 6[?] to 70. On 16 June 1712 Rumpf wrote that he sent d'Alonne a new cipher for French; the edition found no enclosure. This sheet fits that letter.
+- **1712: the older Dutch table**, [scan 0125](https://www.nationaalarchief.nl/onderzoeken/archief/1.02.20/invnr/17/file/NL-HaNA_1.02.20_17_0125), "Cijfer om met den Heer Rumpf tot Stockholm te Corresponderen". Only the ten cells used here are in `key_1712.tsv`.
+
+A column number stays in force until the next one. The maintainers' AI agent opened both tables and the title: the 90 cells used in 1716 and the ten used in 1712 agree.
+
+## Count
+
+`python decode.py --check` reproduces the decryption. Counted in words of the reading: 56 in 1716 (the prince's name is one code and one word), 2 names in 1712.
+
+## Transcription doubts
+
+- 1716, "25 28 42 72" - read: as printed; checked: decode; row 28 does not exist, 25 18 is *en*: pr[en]dre. Counted as a hole.
+- 1716, "44 55" - read: as printed; checked: decode; it gives *jer*, and 47 55 is *ne*: qu'il [ne] pouvoit. Counted as a hole.
+- 1716, "68 67" near the end - read: as printed; checked: decode; 68 is a column number with nothing after it.
+- 1712, *Freulg* - read: as printed; checked: decode; Rumpf writes "le c.te Freulich" in clear on 4 September 1713 (contributor's note), so Count Fröhlich is likely.
+
+## Who read it before
+
+The edition says of both letters that d'Alonne did not solve them. No Rumpf in the AI Decipherment Register (HCPortal copy). De Leeuw's chapter on the Dutch Black Chamber was searched for the name for the catalogue entry: no mention.
+
+## Before the key was found (Jakub Frąckiewicz, PR #3533)
+
+This work was done without the table. Its idea of two different ciphers was right, and so was its warning that 208 numbers are too few for a solver.
+
+### Archival findings in Heinsius vols. 12, 13, and 18
 
 A targeted survey of Rumpf's printed letters in Heinsius vol. 12 (`#10, #34, #93, #393, #848, #1025, #1042, #1053`), vol. 13 (`#219, #333, #425, #689, #690, #891, #1055, #1128`), and vol. 18 (`#142, #202, #233, #322, #347, #376, #397, #531, #545, #652, #743, #756`) yielded four relevant findings:
 
@@ -19,7 +50,7 @@ A targeted survey of Rumpf's printed letters in Heinsius vol. 12 (`#10, #34, #93
 
 The two Swedish counts mentioned in 16 March 1712 (`#219`) asking to borrow money in Holland on the same security (*"celle que le c.te ... avoit pronée il y a quelques mois et dont j'eus l'honneur de vous entretenir"*) were not identified in the printed Heinsius vol. 12–13 letters. A pattern check against Swedish count surnames (with common French and Swedish given names and `de`/`dela` prefixes) found no consistent pair of lengths 15 and 12 under strict homophonic equality constraints.
 
-## Structural analysis
+### Structural analysis
 
 Reproducible via `python targets/rumpf1716/control_test.py`:
 
@@ -48,7 +79,7 @@ Key structural observations:
     - `b`: `15 42    [25 47] 14 35      [28 59 19] 45    [15 52]` (12 groups)
     Nine of 15 groups in `a` and 8 of 12 in `b` come from just 7 values (`15, 19, 25, 28, 47, 52, 59`), including shared `25 47` (×3), trigram `28 59 19` (×2), and identical ending `15 52` (×2).
 
-## Cryptanalytic tests and matched controls
+### Cryptanalytic tests and matched controls
 
 Pure French order-4 no-space early-modern LM (`3,377,760` chars from verified French Project Gutenberg texts: Boileau, Baudelaire, Musset, Molière/La Fontaine/Racine, Voltaire, Chénier, Dumas; Rumpf clear text scores `-1.7567`, random letters `-8.7615`). All SA runs used matched restarts and steps on 6 shuffled controls preserving exact symbol frequencies and segment lengths.
 
@@ -78,9 +109,15 @@ True plaintext scored `-1.6815`. Under identical SA settings (`24×12k`, no cont
 
 Both the real ciphertext (`-1.9155`) and synthetic real French homophonic ciphertexts sit in the same overfitting plateau: **208 tokens over 64 distinct numbers (`3.25 tokens/type`) is below the reliable recovery threshold for blind ciphertext-only homophonic annealing.**
 
-## Next leads
+## Remaining gaps
 
-1. **Locate the missing June 1712 key sheet**: Check Nationaal Archief 3.01.19 (Heinsius) adjacent inventories (d'Alonne's cipher papers, if filed separately) and 1.01.02 (States General diplomatic cipher series for Stockholm, 1712–1718). Note that Rumpf's father C.C. Rumpf's 1675 cipher (`targets/rumpf1675`) used alphabetical blocks `8..83` + nomenclator `>100`, which did *not* match `rumpf1716` (`z = -0.71`).
-2. **Check the original manuscripts** of H.A. 1969 (1716) and H.A. 1725 (1712) for any marginalia, pencil trials by d'Alonne, or cipher dots/underlines omitted by the printed edition.
-3. **Identify the two Swedish counts from late 1711 / early 1712**: Check the omitted postscripts and private letters of H.W. Rumpf to d'Alonne (H.A. 1633, 1725) and Swedish Riksarkivet / *Rådsprotokoll* for counts seeking a Dutch loan in late 1711 – March 1712.
-4. **Additional ciphertexts**: Look for any unpublished cipher letters in H.A. 1969/2002 (1716–1717) or the Nationaal Archief States General secret files from Rumpf in Stockholm during 1712–1718 to raise the token count well above 208.
+- Two numbers of 1716 with one wrong digit (blocker: needs-physical-access; inv. 1969 is not scanned).
+- The letter of 23 March 1718, inv. 2030 (blocker: needs-physical-access): the edition does not print its numbers.
+
+## Escalation
+
+- Siblings: other Rumpf letters in the edition were solved by d'Alonne. Known keys: both found. A later slip of names (scan 0081, right) was not needed.
+
+## Provenance and licence
+
+Licence: Tarruck Wheeler's transcription, reading and translation are under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), stated in issue #3538. This does not cover the images of the archive or of the edition; none are in this folder.

@@ -1,8 +1,3 @@
-# Repeating Vigenere, A=0, plain = cipher - key; body letters counted from 1 (ASCII letters only, heading and signature excluded).
-# Key RICE (17 8 2 4); CERI, ICER, ERIC are rotations of the same cycle. Segment starts are the contributor's estimates (fitted by dynamic programming), not verified.
-start	key_rotation
-1	CERI
-35	ICER
-48	ERIC
-118	CERI
-144	ERIC
+# Repeating Vigenere, A=0, plain = cipher - key, over the letters of the notice from the first to the last. No restart.
+start	key
+1	RICE

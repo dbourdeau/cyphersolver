@@ -12,7 +12,7 @@ out = ['# Bülbeck cipher (catalogue 11859): unedited output of key.tsv on trans
        '# Cipher words in the key\'s letters (u for u/v, i for i/j, nn for 7̄, ? for a sign with no value); clear text in [ ] as transcribed.',
        '# A word that runs on into the next line is given whole on its first line; notes (#) of the transcription are left out.']
 for line in open(os.path.join(HERE, 'transcription.txt'), encoding='utf-8'):
-    if line.startswith('# f') and ':' in line and 'ORKA' in line:
+    if re.match(r'# (f|c8|v2|words)', line) and ':' in line and 'ORKA' in line:
         out.append(''); out.append(line.rstrip('\n'))
     if line.startswith('#') or ': ' not in line:
         continue

@@ -1,7 +1,8 @@
 # bulbeck1600: Alexander Bülbeck's recipes partly in cipher, Kassel (catalogue 11859)
 
-Status: read. 194 cipher words on eight pages, 7 holes (0.964 read, measured from the transcription of the scans); every page is
-read, ff. 105r, 114r and 117r by the short-text floor (15 words with 1 hole, 10 with 1, 23 with 1). An independent solution: a key
+Status: read. 251 cipher words in eleven running texts, 7 holes (0.972). The first eight pages have 194 words and 7 holes (0.964,
+measured from the transcription of the scans); the pages added from issue #3527 have 57 words and no hole. 35 single words in other
+recipes are counted apart, 4 of them not sure. Every running text is read, ff. 105r, 114r and 117r by the short-text floor (15 words with 1 hole, 10 with 1, 23 with 1). An independent solution: a key
 and a partial reading of the same folios were published before (Matthew Kennedy, Zenodo, 26 Nov 2026), not known here and not used
 (see "Earlier work").
 
@@ -27,6 +28,24 @@ below was made afterwards, from the edition file of the preprint, on 24 Dec 2026
 - **Where they meet.** Both read f. 114r's ingredients and vessel (mirre, croci, cinamomi, mellican, arena) and the Paracelsian
   procedures of ff. 114v-115v. The preprint reads mellican on both pages because its m class takes in ρ; on f. 114r the writer did
   write the m-sign (see "The writer's slips"), on f. 115v the p-sign.
+
+## More pages in the same alphabet (issue #3527, 24 Dec 2026)
+
+Tarruck Wheeler, with Claude Opus 5.6, found the alphabet on more pages and read them with the key as it stands, no value changed.
+The issue says that the key was found first by Matthew Kennedy and twocool. Text under CC BY 4.0
+(https://creativecommons.org/licenses/by/4.0/). The maintainers wrote the signs in the notation of key.tsv and ran the key; they
+did not compare them with the scan (the library's site shows a bot check).
+
+- c8f370v: 4° Ms. chem. 8, ff. 370v to 371v (ORKA 1463471191467, images 742 to 744). Secret urine tests for five diseases, "to be hidden
+  from all doctors". 27 words, all read. Sudhoff (1899) printed the opening line and noted the cipher, without a reading (as reported). In one line two words
+  are written backwards in ordinary letters: gesodene milch.
+- c8f360v: the same volume, f. 360v (image 722). An oil against contracture. 12 words, all read.
+- v2f129r: 60[8,2, ff. 129r, 129v and 131r (images 257, 258, 261). Four notes on spirits and vitriol. 18 words, all read.
+- words: single words in recipes on eleven pages of 4° Ms. chem. 8, ff. 174v to 207r, and one on f. 32v of 60[8,1. 35 words, 4 not sure. They
+  are no running text and are left out of the share.
+
+The library gives ff. 174r to 217r of chem. 8 to Bülbeck and names no writer for ff. 360v and 370v to 371v. The other cipher of the
+issue, turned capitals on ff. 56r to 58r of chem. 8, is another system and has its own folder, `targets/kassel1606`.
 
 ## What changed after the second review (24 Dec 2026)
 
@@ -138,12 +157,11 @@ corrected key was then applied unchanged to the other seven pages, including the
 Control (solve/control_shuffle.py): the same solver on 20 shuffles of the f. 115r signs with the word lengths kept scores
 -1216 to -1341 (median -1300) and produces nothing German.
 
-Validation (docs/_validate.py, model de-1500s, validation.tsv: 1015 read signs of all eight pages, written by
-make_validation.py from transcription.txt): the key scores -2.511 against random keys -7.296 (sd 0.709, max -5.344, z 6.7)
-and a key refitted to shuffled text -4.214 (max -4.136, z 31.3); the annealer started from random keys on the real text
-reaches -2.496 (rerun 24 Dec 2026 after the second review). Verdict: pass. The de-1500s corpus could not be fetched from deutschestextarchiv.de in the sandbox, so the
-model was built from 87 of its 145 DTA texts taken from the DTA CSV mirror in github.com/alexanderboxer/voynich-attack; a
-run with the full corpus may give slightly different scores.
+Validation (docs/_validate.py, model de-1500s, validation.tsv: 1,558 read signs of all pages, written by make_validation.py from
+transcription.txt): the key scores -2.445 against random keys -6.955 (sd 0.617, max -5.162, z 7.3) and a key refitted to shuffled
+text -4.234 (max -4.175, z 53.5); the annealer started from random keys on the real text reaches the same -2.445. Verdict: pass. Run
+by the maintainers on 24 Dec 2026 with the full de-1500s model, after the pages of issue #3527 were added. On the first eight pages
+alone twocool had -2.511, with a model from 87 of its 145 texts.
 
 ## Reading conventions
 
@@ -170,7 +188,11 @@ word in the same place of lines_<page>.md and counts the holes; make_profile.py 
 | f191r | 8 | 0 | 1.000 |
 | f117r | 23 | 1 | 0.957 (short-text floor) |
 | f118r | 12 | 0 | 1.000 |
-| all | 194 | 7 | 0.964 |
+| c8f370v | 27 | 0 | 1.000 |
+| c8f360v | 12 | 0 | 1.000 |
+| v2f129r | 18 | 0 | 1.000 |
+| all running texts | 251 | 7 | 0.972 |
+| words (single words, apart) | 35 | 4 | 0.886 |
 
 The holes: f. 105r ρʃ; f. 114r [p]ellican; f. 115r [?dem], [?spissuni], schw[e]ben; f. 115v mona[t]; f. 117r ɋ:. The struck word
 schben (f. 114v) is counted, read as written.
@@ -204,6 +226,11 @@ schben (f. 114v) is counted, read as written.
 - ƨ written as 2, ff. 117r, 118r, 191r - read: i; checked: image, decode (leimen, wein, die, drei).
 - two dots (f. 114v hohe, f. 117r geschöpfet, f. 118r tage and neüen) - read: diacritics, not signs; checked: image, decode (hohe, geschopfet, tage, neuen without them).
 
+- Ↄ in ⊏⊙Ↄ7 (chem. 8, f. 191r) - read: nothing, [?thon]; checked: image, decode (contributor); neither the tail of e nor the dot of o.
+- S at the end of bolus and armenus (chem. 8, f. 191r) - read: nothing, s supplied; checked: image, decode (contributor); like a plain S or the f-sign.
+- fourth sign of geples (60[8,1, f. 32v) - read: l, supplied from the sense; checked: image, decode (contributor); small.
+- last b-sign of schwebel (chem. 8, f. 370v line 21) - read: b; checked: image, decode (contributor); it could be f, schwefel; the sense is the same.
+
 ## The writer's slips
 
 - schwben (f. 115r L10): e left out; the reading supplies it (schw[e]ben, a hole).
@@ -230,6 +257,9 @@ schben (f. 114v) is counted, read as written.
 - f. 117r, three stretches cancelled by the writer (blotted, or overwritten with loops) - blocker: illegible; not transcribed and
   not counted. The words written above them replace them and are read.
 
+- chem. 8, f. 191r (thon, bolus, armenus) and 60[8,1, f. 32v (geples) - blocker: illegible; one sign each.
+- chem. 8, f. 179r, right edge - blocker: illegible; about five signs, half covered by the next leaf.
+
 ## Escalation
 
 - [x] siblings: the catalogue's other Kassel entries (11858, 11860-11864) use other sign sets; f. 212r of the first volume, named in the catalogue note, has two rows of a different alphabet with no letter values (not this cipher, not used).
@@ -241,6 +271,8 @@ schben (f. 114v) is counted, read as written.
 
 ## Images
 
+The record of 4° Ms. chem. 8 (1463471191467) also has the Public Domain Mark 1.0, as the contributor of issue #3527 reports.
+
 ORKA, the digital collections of the Universitätsbibliothek Kassel (viewer links in profile.json). Both volumes, 60[8,1
 (record 1549361605629, "Chemische Rezepte. Alchemische Traktate und Lehrgedichte") and 60[8,2 (record 1548932034848,
 "Chemische Kurztraktate und Rezepte. Lehrgedichte"), show the licence of use "Public Domain Mark 1.0" in the viewer (checked
@@ -249,7 +281,7 @@ ORKA, the digital collections of the Universitätsbibliothek Kassel (viewer link
 ## Checks
 
 - `python3 targets/bulbeck1600/decode.py` (writes decryption.txt from transcription.txt and key.tsv)
-- `python3 docs/_replay.py bulbeck1600 --check` (194 words: 188 exact, 4 marked, 2 unread; every difference marked)
+- `python3 docs/_replay.py bulbeck1600 --check` (286 words: 277 exact, 7 marked, 2 unread; every difference marked)
 - `python3 targets/bulbeck1600/make_validation.py` then `python3 docs/_validate.py bulbeck1600` (pass)
 - `python3 targets/bulbeck1600/make_profile.py` (counts and profile.json; keeps the validation block)
 - `solve/`: see solve/README.md for the solve and the shuffle control.

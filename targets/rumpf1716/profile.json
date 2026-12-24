@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
  "target": "rumpf1716",
- "title": "H.W. Rumpf to Abel Tassin d'Alonne, cipher left unread, Stockholm, 14 November 1716, with letter of 16 March 1712 (Nationaal Archief 3.01.19 inv. 1969 and 1725)",
+ "title": "H.W. Rumpf to Abel Tassin d'Alonne, Stockholm, 14 November 1716 and 16 March 1712 (catalogue 11836)",
  "documents": [
   {
    "id": "1716-11-14",
-   "read": "not read",
-   "shelfmark": "Nationaal Archief, The Hague, 3.01.19 (Heinsius), inv. 1969; printed in Briefwisseling Anthonie Heinsius, vol. 18, no. 142, pp. 94-95",
+   "read": "read",
+   "shelfmark": "Nationaal Archief, The Hague, 3.01.19 (Heinsius), inv. 1969; printed in Briefwisseling Anthonie Heinsius, vol. 18, no. 142, pp. 94-95; key 1.02.20, inv. 17, scan 0080",
    "date": "14 November 1716",
    "year": 1716,
    "country": "Netherlands",
@@ -41,8 +41,8 @@
   },
   {
    "id": "1712-03-16",
-   "read": "not read",
-   "shelfmark": "Nationaal Archief, The Hague, 3.01.19 (Heinsius), inv. 1725; printed in Briefwisseling Anthonie Heinsius, vol. 13, no. 219, pp. 155-156",
+   "read": "read",
+   "shelfmark": "Nationaal Archief, The Hague, 3.01.19 (Heinsius), inv. 1725; printed in Briefwisseling Anthonie Heinsius, vol. 13, no. 219, pp. 155-156; key 1.02.20, inv. 17, scan 0125",
    "date": "16 March 1712",
    "year": 1712,
    "country": "Netherlands",
@@ -78,9 +78,9 @@
  ],
  "system": {
   "types": [
-   "undetermined"
+   "nomenclator"
   ],
-  "summary": "Numerical code groups 1-77 (64 distinct in 1716, IC 0.01863, strong bigram repeats z=+8.44) and 11-60 in 1712 (27 groups, 17 distinct); likely homophonic or nomenclator, key not recovered.",
+  "summary": "Tables of letters, syllables, words and names. A column number (three for each column in the French table, two in the Dutch one) stays in force until the next; the numbers after it are rows.",
   "symbol_kind": "digits",
   "digit_groups": {
    "width": "1-2",
@@ -91,39 +91,48 @@
    "used": false
   },
   "homophones": {
-   "used": "unknown"
+   "used": true
   },
   "nomenclator": {
-   "present": "unknown"
+   "present": true,
+   "kinds": [
+    "syllables",
+    "word parts",
+    "common words",
+    "names",
+    "places",
+    "titles"
+   ]
   },
   "nulls": {
-   "present": "unknown"
+   "present": true
   },
-  "key_order": "unknown",
+  "key_order": "alphabetical",
   "word_division": "none",
-  "notes": "1716 uses 1..77 (64 distinct, 208 groups, lag-1 repeats = 0); 1712 uses only 11..60 (17 distinct, 27 groups). Heinsius vol. 13 no. 690 (16 June 1712) notes that Rumpf sent d'Alonne a new cipher specifically for French correspondence, whose enclosure is missing from H.A. 1725."
+  "notes": "1716: French table, 12 columns, 43 rows. 1712: older Dutch table, 11 columns."
  },
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "Briefwisseling Anthonie Heinsius vol. 18 no. 142 fn. 3 and vol. 13 no. 219 fn. 1 state d'Alonne did not solve either passage. No key sheet found in printed vols. 12, 13, or 18 (vol. 13 no. 690 notes missing enclosure).",
    "found": "not found",
+   "where": "The edition says of both letters that d'Alonne did not solve the cipher (vol. 18 no. 142 note 3; vol. 13 no. 219 note 1) and gives no reading. No Rumpf in the AI Decipherment Register (HCPortal copy). The key volume was known here from entry 7133 and issue #1656, without these tables.",
    "used": false
   },
   "inputs": [
    "images",
-   "transcription",
-   "cleartext context"
+   "cleartext context",
+   "key from archive"
   ],
-  "attack": "ciphertext-only",
-  "human_role": "Jakub Frąckiewicz (kubafracek) directed the submission workflow; Gemini verified scans, surveyed Heinsius vols. 12/13/18, built the pure-French LM, ran all structural and matched-control SA tests, and prepared the files. No human has checked the numbers yet.",
+  "attack": "key from archive",
+  "human_role": "Tarruck Wheeler directed the work that found the keys (issue #3538); Jakub Frąckiewicz directed the first transcription and tests (PR #3533). No person has checked the tables or the reading.",
   "tools": [
    "Huygens ING Heinsius scans",
    "control_test.py",
    "pure-French order-4 DenseLM (lang/lm.py)"
   ],
   "models": [
-   "Gemini"
+   "Gemini, Dec 2026: transcription, search of the edition, tests without a key, for Jakub Frąckiewicz",
+   "Claude Opus 5.6, Dec 2026: keys, second transcription, reading, translation, for Tarruck Wheeler"
   ],
   "first_date": "2026-12-24",
   "last_date": "2026-12-24"
@@ -181,27 +190,131 @@
    ],
    "what": "Synthetic power benchmark on pure French Dumas prose (same 6 segment lengths, 208 tokens, true o4 score -1.6815): hom77 unif reached -1.8221 (1.9% acc), hom64 unif -1.9597 (18.3% acc), hom77 bias=0.6 -1.8997 (0.5% acc). Blind SA cannot recover 64 types from 208 tokens.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Tarruck Wheeler with Claude: both tables found in Nationaal Archief, The Hague, 1.02.20 (Legation in Turkey), inv. 17, \"Sleutels geheimschrift\", scans 0080 (title on the back, 0081) and 0125.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "what": "Both letters read with the tables; two numbers of 1716 need one digit corrected.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Maintainers' review: both tables and the title opened on the archive's scans; the 90 cells used in 1716 and the ten used in 1712 agree. The numbers of the two contributors are the same.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "not read",
-  "key": "none",
-  "method": "not solved",
-  "method_basis": "No key sheet found (June 1712 enclosure missing in H.A. 1725) and all blind SA models stayed inside matched shuffled controls (z <= +2.11) on 208 tokens across 64 distinct types.",
+  "class": "read",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "Both keys lie in the key volume of the legation in Turkey, with Rumpf's name on them.",
+  "key_evidence": "The French sheet is titled \"Nouveau Chiffre avec Mons.r le Resident Rümpff\", the Dutch one \"Cijfer om met den Heer Rumpf tot Stockholm te Corresponderen\". They turn the numbers into connected French and into the name Strumberg, which the French table also has.",
   "contribution": [
    "transcription"
   ],
   "verification": [
-   "matched control"
+   "key confirms",
+   "historical consistency"
   ],
-  "provenance": "project",
-  "notes": "No plaintext reading is claimed. Catalogue entry #11836 remains unsolved pending discovery of the missing June 1712 cipher sheet, marginalia on the original manuscripts, or additional H.W. Rumpf cipher letters.",
+  "provenance": "contributed",
+  "key_file": "key_1716.tsv",
+  "first_break": true,
+  "fraction_read": 0.966,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "58 cipher words (56 in 1716, 2 names in 1712), 2 with a corrected number",
   "credits": [
+   {
+    "who": "tarruckwheeler",
+    "role": "solution",
+    "note": "Both keys found and matched; second transcription, reading and translation, with Claude Opus 5.6 (issue #3538, 24 Dec 2026, 13:17 UTC)",
+    "date": "2026-12-24"
+   },
    {
     "who": "kubafracek",
     "role": "transcription",
-    "date": "2026-12-24",
-    "note": "With Gemini: scan verification of both Heinsius printed cipher passages, archival survey of vols. 12/13/18, structural analysis, and matched-control cryptanalysis."
+    "note": "First transcription of both letters, with Gemini (PR #3533, 24 Dec 2026, 12:51 UTC)",
+    "date": "2026-12-24"
+   },
+   {
+    "who": "kubafracek",
+    "role": "pointer",
+    "note": "The letter of 16 June 1712 that sends a new French cipher (vol. 13 no. 690)",
+    "date": "2026-12-24"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 11836.",
+    "date": "2026-12-21"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "1716: pr[en]dre (25 28 for 25 18) and [ne] (44 55 for 47 55)",
+    "blocker": "needs-physical-access",
+    "detail": "one digit each, a slip of the writer or of the print; inv. 1969 is not scanned"
+   },
+   {
+    "item": "Letter of 23 March 1718 (inv. 2030)",
+    "blocker": "needs-physical-access",
+    "detail": "the edition does not print its numbers; the French table should open it"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1716-11-14",
+    "label": "14 November 1716",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_1716.md",
+    "translation": "translation_1716.md",
+    "language": "fr",
+    "state": "read",
+    "read_share": 0.964,
+    "cipher_words": 56,
+    "holes": 2,
+    "cipher_markup": "⟦⟧",
+    "summary": "The Swedish court will probably not answer the complaints about the opened mail; the Prince of Hesse-Cassel cannot help.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3538 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "Connected French that continues the clear sentences around it; 54 of 56 words straight from the table. Table cells compared with the scan."
+    }
+   },
+   {
+    "doc": "1712-03-16",
+    "label": "16 March 1712",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_1712.md",
+    "translation": "translation_1712.md",
+    "language": "fr",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 2,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "summary": "Counts Strumberg and Freulg ask for money in Holland.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3538 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "Two names spelled out by the table in a clear French sentence. Table cells compared with the scan."
+    }
    }
   ]
  }

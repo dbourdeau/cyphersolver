@@ -1,0 +1,53 @@
+# Willem Buys to Anthonie Heinsius, Paris, 1714 and 1715
+
+Status: read in part. 37 of 45 cipher words (82.2%): 4 of 5 (31 July 1714), 24 of 28 (12 November 1714), 7 of 9 (10 December 1714), 2 of 3 (16 December 1715).
+Key state: partial. The table is rebuilt; no copy of it was found.
+
+Catalogue 11835. Solved in part by Tarruck Wheeler with Claude Opus 5.6 (issue #3541, 24 Dec 2026, 13:30 UTC).
+
+Nationaal Archief, The Hague, 3.01.19 (Heinsius), inv. 1837 and 1894, printed in Briefwisseling Heinsius 16 nos. 247, [557](https://resources.huygens.knaw.nl/retroboeken/heinsius/#source=16&page=308&view=imagePane) and 630 and 17 no. 719. The numbers come from the print; the letters are not scanned.
+
+## What it says
+
+July 1714: Buys sees no safe way to go with the Queen of England, and would like a settlement with the Emperor. November: it would make a stir if the States General took the matter up in earnest, but he doubts that it is in their interest. December: the Elector of Cologne had thought of offering the States General an alliance in secret, and did not dare. December 1715: the Regent says that some people, above all in Gelderland, would like to see a stadholder.
+
+## The key, and what it rests on
+
+Pairs column.row. Three column numbers share one column. `key.tsv` marks the values that Heinsius solved.
+
+1. Heinsius solved seven codes on the letter of 14 January 1715 (vol. 16 no. 751, p. 418).
+2. Buys says that the cipher is d'Alonne's. D'Alonne's key volume (Nationaal Archief, The Hague, 1.02.20 (Legation in Turkey), inv. 17, "Sleutels geheimschrift") has a French sister table with the same column heads, [scan 0068](https://www.nationaalarchief.nl/onderzoeken/archief/1.02.20/invnr/17/file/NL-HaNA_1.02.20_17_0068). Its names come in the same order, and the shift only grows: 0, 7, 8, 12, 14, 19 rows. The maintainers' AI agent counted this again on the scan.
+3. The small words have no such outside proof. They fit the sentences, and within a column they stand in the order of the alphabet, at the distances that rows of syllables need (t 59, te 72, tie 73; da 17, de 18; g 90, ge 92; al 72, an 74).
+
+The table is made from the same words that it reads. So the count shows that it holds together, not that every value is right.
+
+## Count
+
+`python decode.py --check`: 45 words, 8 not counted as read.
+
+## Transcription doubts
+
+- 12 November, 68.6 in *opsien* - read: as printed; checked: decode; 68.60 is e.
+- 12 November, 49.19 - read: as printed; checked: decode; the table gives o, the sense wants *of*.
+- 12 November, 70.9 in *interest* - read: as printed; checked: decode; a digit seems to be missing (70.92 would be re).
+- 10 December, 26.73 (*een*) - read: as printed; checked: decode; the table gives li; 27.73 would fit.
+- 10 December, 46.18 46.82 (*defensive*) - read: as printed; checked: decode; no value; 47.18 47.82 would fit.
+- 20.4 and 40.4 - read: King or Queen of England; the reign decides (Queen Anne died on 1 August 1714).
+
+## Who read it before
+
+Nobody, as far as found. The editor says that the codes are not solved. No Buys in the AI Decipherment Register (HCPortal copy).
+
+## Remaining gaps
+
+- 25.74, 22.73 and 29.91 are open, and five words need a corrected number (blocker: needs-physical-access; inv. 1837 and 1894).
+- Three figure codes of 10 May and 19 August 1715 are another cipher (blocker: no-key-material).
+
+## Escalation
+
+- Siblings: the letter of 15 November 1715 (inv. 1894, vol. 17 no. 626) has Heinsius's own solution in the edition, without the numbers. A scan would give both.
+- Known keys: the key volume has no table with Buys's name (contributor's search). Print: checked.
+
+## Provenance and licence
+
+Licence: Tarruck Wheeler's transcription, key table, reading and translation are under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), stated in issue #3541. This does not cover the images; none are in this folder. The work was made with Claude (Anthropic, Opus 5.6). No person has checked it.

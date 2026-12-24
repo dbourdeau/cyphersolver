@@ -29,6 +29,7 @@ Statistical test (`docs/_validate.py`, model la-letters, 96 letters): pass. The 
 - letter 4 of cilema (line 4) - read: e; checked: image, decode; both first readings had i (*domone*). The letter has a separate hook like the e in *em* and *efmal*; the maintainers' review of the scan agrees.
 - letter 8 of npirnapupa (line 4) - read: u; checked: image, decode; both first readings had "on". The hook that marks u stands above it; the review agrees.
 - p in vliper (line 3) - read: one p; checked: image, decode, transcription; the second reading had two. The catalogue has one; the review agrees.
+- e in vliper (line 3) - read: e; checked: image, decode; a thick stem with a small separate head, like the e of *Vame* in line 1. A first reading without the published copy had o (issue #3510). Probable, not certain
 - middle letter of aor (line 3) - read: o; checked: image, decode, transcription; it gives *eus* where the sense wants *eis*. Under an ink blot. Kept as a hole.
 
 ## Remaining gaps

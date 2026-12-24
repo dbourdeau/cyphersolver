@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "bulbeck1600",
- "title": "Alexander Bülbeck's recipes partly in cipher, Kassel UB 4° Ms. chem. 60[8,1 and 60[8,2 (catalogue 11859): a simple substitution in planet signs, digits and invented signs, German",
+ "title": "Alexander Bülbeck's recipes partly in cipher, Kassel UB 4° Ms. chem. 60[8,1, 60[8,2 and chem. 8 (catalogue 11859): a simple substitution in planet signs, digits and invented signs, German",
  "documents": [
   {
    "id": "f105r",
@@ -242,6 +242,126 @@
     "image_quality": "good",
     "notes": "Signs written down from the ORKA viewer images (IIIF crops, about 2x per line, 3-8x for doubtful signs) by an AI agent on 23 Dec 2026, page by page; the doubtful signs and what they look like are noted under each line of transcription.txt. No second human reader."
    }
+  },
+  {
+   "id": "c8f370v",
+   "read": "read",
+   "shelfmark": "Kassel UB 4° Ms. chem. 8, ff. 370v to 371v",
+   "date": "about 1600 (the volumes run from 1552 to about 1620)",
+   "year": 1600,
+   "country": "Germany",
+   "route": "recipe book",
+   "language": "German",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on or with the page; the catalogue (Broszinski 2011, via the Handschriftenportal) gives none."
+   },
+   "length": {
+    "tokens": 153,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://orka.bibliothek.uni-kassel.de/viewer/image/1463471191467/742/",
+    "image_quality": "good",
+    "notes": "Signs as given in issue #3527 (Tarruck Wheeler with Claude Opus 5.6), written in the notation of key.tsv; not compared with the scan by the maintainers."
+   }
+  },
+  {
+   "id": "c8f360v",
+   "read": "read",
+   "shelfmark": "Kassel UB 4° Ms. chem. 8, f. 360v",
+   "date": "about 1600 (the volumes run from 1552 to about 1620)",
+   "year": 1600,
+   "country": "Germany",
+   "route": "recipe book",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on or with the page; the catalogue (Broszinski 2011, via the Handschriftenportal) gives none."
+   },
+   "length": {
+    "tokens": 66,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://orka.bibliothek.uni-kassel.de/viewer/image/1463471191467/722/",
+    "image_quality": "good",
+    "notes": "Signs as given in issue #3527 (Tarruck Wheeler with Claude Opus 5.6), written in the notation of key.tsv; not compared with the scan by the maintainers."
+   }
+  },
+  {
+   "id": "v2f129r",
+   "read": "read",
+   "shelfmark": "Kassel UB 4° Ms. chem. 60[8,2, ff. 129r, 129v and 131r",
+   "date": "about 1600 (the volumes run from 1552 to about 1620)",
+   "year": 1600,
+   "country": "Germany",
+   "route": "recipe book",
+   "language": "German",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on or with the page; the catalogue (Broszinski 2011, via the Handschriftenportal) gives none."
+   },
+   "length": {
+    "tokens": 115,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://orka.bibliothek.uni-kassel.de/viewer/image/1548932034848/257/",
+    "image_quality": "good",
+    "notes": "Signs as given in issue #3527 (Tarruck Wheeler with Claude Opus 5.6), written in the notation of key.tsv; not compared with the scan by the maintainers."
+   }
+  },
+  {
+   "id": "words",
+   "read": "read in part",
+   "shelfmark": "Kassel UB 4° Ms. chem. 8, ff. 174v to 207r, and 60[8,1, f. 32v",
+   "date": "about 1600 (the volumes run from 1552 to about 1620)",
+   "year": 1600,
+   "country": "Germany",
+   "route": "recipe book",
+   "language": "German",
+   "pages": 11,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on or with the page; the catalogue (Broszinski 2011, via the Handschriftenportal) gives none."
+   },
+   "length": {
+    "tokens": 215,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://orka.bibliothek.uni-kassel.de/viewer/image/1463471191467/350/",
+    "image_quality": "good",
+    "notes": "Signs as given in issue #3527 (Tarruck Wheeler with Claude Opus 5.6), written in the notation of key.tsv; not compared with the scan by the maintainers."
+   }
   }
  ],
  "system": {
@@ -365,45 +485,64 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 1015 tokens, 27 types, de-1500s order 4: reading -2.511 per letter; random keys -7.296 (z 6.7); key annealed onto shuffled ciphertext best -4.136 (mean -4.214, z 31.3); annealer on the real text -2.496. Verdict: pass.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Tarruck Wheeler with Claude (issue #3527): the unchanged key reads 27 words on ff. 370v to 371v and 12 on f. 360v of 4° Ms. chem. 8, 18 on ff. 129r to 131r of 60[8,2, and 31 of 35 single words in other recipes.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 1558 tokens, 27 types, de-1500s order 4: reading -2.445 per letter; random keys -6.955 (z 7.3); key annealed onto shuffled ciphertext best -4.175 (mean -4.234, z 53.5); annealer on the real text -2.445. Verdict: pass.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "validation": {
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "model": "de-1500s",
    "file": "validation.tsv",
-   "tokens": 1015,
+   "tokens": 1558,
    "types": 27,
-   "tokens_per_type": 37.59,
-   "score": -2.511,
+   "tokens_per_type": 57.7,
+   "score": -2.445,
    "nulls": {
     "random keys": {
      "n": 200,
-     "mean": -7.296,
-     "sd": 0.709,
-     "max": -5.344,
-     "z": 6.7,
+     "mean": -6.955,
+     "sd": 0.617,
+     "max": -5.162,
+     "z": 7.3,
      "p": 0.005
     },
     "shuffled refit": {
      "n": 6,
-     "mean": -4.214,
-     "sd": 0.054,
-     "max": -4.136,
-     "z": 31.3,
+     "mean": -4.234,
+     "sd": 0.033,
+     "max": -4.175,
+     "z": 53.5,
      "p": 0.1429
     }
    },
-   "power": -2.496,
+   "power": -2.445,
    "verdict": "pass",
-   "notes": "claimed per-occurrence score -2.511; polyphony 0.0; 13 unread tokens left out; annealer on the real text from random keys reached -2.496. The de-1500s corpus could not be fetched from deutschestextarchiv.de in the sandbox, so the model was built from 87 of its 145 DTA texts (DTA CSV mirror in github.com/alexanderboxer/voynich-attack); validation.tsv strips the two dots and keeps the variant shapes of the key as their own types."
+   "notes": "claimed per-occurrence score -2.445; polyphony 0.0; 19 unread tokens left out; annealer on the real text from random keys reached -2.445"
   },
   "first_break": false,
   "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "The key came from the f. 115r signs alone with a language model (solve/), and was then corrected by hand at the scan. An earlier key and partial reading of the same folios (Matthew Kennedy, Zenodo preprint, 26 Nov 2026) was not known here and was not used, so this is an independent solution.",
-  "key_evidence": "The key, fixed on f. 115r, reads six other pages in two volumes without change, including words it was never fitted to (salormoniack, aloepatico, zunemenden mon, gebrandten wein); shuffled controls score far below.",
+  "key_evidence": "The key, fixed on f. 115r, reads the other seven pages, and more pages in a third volume, without change, including words it was never fitted to (salormoniack, aloepatico, zunemenden mon, gebrandten wein); shuffled controls score far below.",
   "verification": [
    "statistical test",
    "historical consistency"
@@ -424,17 +563,28 @@
     "note": "Matthew Kennedy: key from the signs and a partial reading of the same eight folios, Zenodo preprint of 26 Nov 2026 (https://doi.org/10.5281/zenodo.24574566). Credited as dragstripfarm on the maintainers' word that the preprint's author is the contributor of that name; not used here.",
     "source": "https://doi.org/10.5281/zenodo.24574566"
    },
-    {"who": "bourdeau", "role": "new cipher", "date": "2026-12-21", "note": "Catalogue entry 11859."}
-   ],
+   {
+    "who": "tarruckwheeler",
+    "role": "new cipher with solution",
+    "date": "2026-12-24",
+    "note": "Found the same alphabet in 4° Ms. chem. 8 and on more pages of 60[8,1 and 60[8,2; transcription, reading and translation of those pages, with Claude Opus 5.6 (issue #3527). The key was already public."
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-21",
+    "note": "Catalogue entry 11859."
+   }
+  ],
   "contribution": [
    "transcription",
    "key recovered"
   ],
   "key_file": "key.tsv",
-  "fraction_read": 0.964,
+  "fraction_read": 0.972,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "194 cipher words over eight pages, 7 holes (unread [..], guessed [?x], or with a supplied letter), counted by replay.counts() from transcription.txt and lines_<page>.md; clear words not counted. A word that runs on into the next line counts once.",
+  "fraction_read_source": "251 cipher words in the eleven running texts, 7 holes (unread [..], guessed [?x], or with a supplied letter), counted by replay.counts() from transcription.txt and lines_<page>.md; clear words not counted. A word that runs on into the next line counts once. The single words in other recipes are counted apart: 35 words, 4 not sure.",
   "gaps": [
    {
     "item": "f. 105r line 1, ρʃ (key: pf)",
@@ -467,6 +617,16 @@
     "detail": "the last sign is in the gutter; only a faint upright shows."
    },
    {
+    "item": "4° Ms. chem. 8, f. 191r: thon, bolus, armenus; 60[8,1, f. 32v: geples",
+    "blocker": "illegible",
+    "detail": "one sign in each word does not match the key table, or is too small; the sense gives the letter."
+   },
+   {
+    "item": "4° Ms. chem. 8, f. 179r, right edge",
+    "blocker": "illegible",
+    "detail": "about five signs, half covered by the next leaf on the scan."
+   },
+   {
     "item": "f. 117r, cancelled stretches",
     "blocker": "illegible",
     "detail": "three stretches cancelled by the writer (blotted, or overwritten with loops) are not transcribed; the words written above them replace them and are read."
@@ -486,7 +646,13 @@
     "holes": 1,
     "read_share": 0.933,
     "summary": "Two recipes (Aqua cinamomi, Oleum croci) with single cipher words.",
-    "reading_review": {"grade": "A", "by": "PR review of #3317 (AI agent, for the maintainers); not a person", "date": "2026-12-24", "reader_kind": "model", "note": "German recipe sentences with recipe Latin; the cipher words fit the clear text. The scans were opened in the earlier rounds."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3317 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-24",
+     "reader_kind": "model",
+     "note": "German recipe sentences with recipe Latin; the cipher words fit the clear text. The scans were opened in the earlier rounds."
+    },
     "floor_used": true,
     "note": "Read by the short-text floor: 15 cipher words, 1 hole."
    },
@@ -503,7 +669,13 @@
     "holes": 1,
     "read_share": 0.9,
     "summary": "A balsam recipe: the ingredients myrrh, saffron, hepatic aloe and cinnamon, and the vessel, in cipher.",
-    "reading_review": {"grade": "A", "by": "PR review of #3317 (AI agent, for the maintainers); not a person", "date": "2026-12-24", "reader_kind": "model", "note": "German recipe sentences with recipe Latin; the cipher words fit the clear text. The scans were opened in the earlier rounds."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3317 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-24",
+     "reader_kind": "model",
+     "note": "German recipe sentences with recipe Latin; the cipher words fit the clear text. The scans were opened in the earlier rounds."
+    },
     "floor_used": true,
     "note": "Read by the short-text floor: 10 cipher words, 1 hole."
    },
@@ -520,7 +692,13 @@
     "holes": 0,
     "read_share": 1.0,
     "summary": "Primum ens of minerals and of gems (Paracelsian): the key materials and operations in cipher.",
-    "reading_review": {"grade": "A", "by": "PR review of #3317 (AI agent, for the maintainers); not a person", "date": "2026-12-24", "reader_kind": "model", "note": "German recipe sentences with recipe Latin; the cipher words fit the clear text. The scans were opened in the earlier rounds."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3317 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-24",
+     "reader_kind": "model",
+     "note": "German recipe sentences with recipe Latin; the cipher words fit the clear text. The scans were opened in the earlier rounds."
+    },
     "floor_used": false
    },
    {
@@ -536,7 +714,13 @@
     "holes": 3,
     "read_share": 0.953,
     "summary": "Primum ens from herbs (celandine or melissa): almost the whole procedure is in cipher.",
-    "reading_review": {"grade": "A", "by": "PR review of #3317 (AI agent, for the maintainers); not a person", "date": "2026-12-24", "reader_kind": "model", "note": "German recipe sentences with recipe Latin; the cipher words fit the clear text. The scans were opened in the earlier rounds."}
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3317 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-24",
+     "reader_kind": "model",
+     "note": "German recipe sentences with recipe Latin; the cipher words fit the clear text. The scans were opened in the earlier rounds."
+    }
    },
    {
     "doc": "f115v",
@@ -551,7 +735,13 @@
     "holes": 1,
     "read_share": 0.97,
     "summary": "On the arcanum of the first matter and of the philosophers' stone: the operations in cipher.",
-    "reading_review": {"grade": "A", "by": "PR review of #3317 (AI agent, for the maintainers); not a person", "date": "2026-12-24", "reader_kind": "model", "note": "German recipe sentences with recipe Latin; the cipher words fit the clear text. The scans were opened in the earlier rounds."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3317 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-24",
+     "reader_kind": "model",
+     "note": "German recipe sentences with recipe Latin; the cipher words fit the clear text. The scans were opened in the earlier rounds."
+    },
     "floor_used": false
    },
    {
@@ -567,7 +757,13 @@
     "holes": 0,
     "read_share": 1.0,
     "summary": "Oil of vitriol: vitriol, burnt wine (brandy) and setting it in the sun, in cipher.",
-    "reading_review": {"grade": "A", "by": "PR review of #3317 (AI agent, for the maintainers); not a person", "date": "2026-12-24", "reader_kind": "model", "note": "German recipe sentences with recipe Latin; the cipher words fit the clear text. The scans were opened in the earlier rounds."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3317 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-24",
+     "reader_kind": "model",
+     "note": "German recipe sentences with recipe Latin; the cipher words fit the clear text. The scans were opened in the earlier rounds."
+    },
     "floor_used": false
    },
    {
@@ -583,7 +779,13 @@
     "holes": 1,
     "read_share": 0.957,
     "summary": "Water for a remedy: loam water drawn before sunrise, away from the stream, gathered in the waxing moon; with the writer's corrections above the lines.",
-    "reading_review": {"grade": "A", "by": "PR review of #3317 (AI agent, for the maintainers); not a person", "date": "2026-12-24", "reader_kind": "model", "note": "German recipe sentences with recipe Latin; the cipher words fit the clear text. The scans were opened in the earlier rounds."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3317 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-24",
+     "reader_kind": "model",
+     "note": "German recipe sentences with recipe Latin; the cipher words fit the clear text. The scans were opened in the earlier rounds."
+    },
     "floor_used": false
    },
    {
@@ -599,8 +801,95 @@
     "holes": 0,
     "read_share": 1.0,
     "summary": "Two marginal notes: use it three days after the full moon; purge three days before the new moon.",
-    "reading_review": {"grade": "A", "by": "PR review of #3317 (AI agent, for the maintainers); not a person", "date": "2026-12-24", "reader_kind": "model", "note": "German recipe sentences with recipe Latin; the cipher words fit the clear text. The scans were opened in the earlier rounds."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3317 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-24",
+     "reader_kind": "model",
+     "note": "German recipe sentences with recipe Latin; the cipher words fit the clear text. The scans were opened in the earlier rounds."
+    },
     "floor_used": false
+   },
+   {
+    "doc": "c8f370v",
+    "label": "Kassel UB 4° Ms. chem. 8, ff. 370v to 371v (ORKA 1463471191467, image 742)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_c8f370v.md",
+    "translation": "translation_c8f370v.md",
+    "state": "read",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 27,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "Secret urine tests for dropsy, jaundice, epilepsy, syphilis and leprosy; the things to throw in are in cipher.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3527 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-24",
+     "reader_kind": "model",
+     "note": "German sentences; every cipher word fits the clear words around it. Signs not compared with the scan."
+    },
+    "floor_used": false
+   },
+   {
+    "doc": "c8f360v",
+    "label": "Kassel UB 4° Ms. chem. 8, f. 360v (ORKA 1463471191467, image 722)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_c8f360v.md",
+    "translation": "translation_c8f360v.md",
+    "state": "read",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 12,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "An oil against contracture from juniper, beech, savin and larch wood.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3527 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-24",
+     "reader_kind": "model",
+     "note": "German sentences; every cipher word fits the clear words around it. Signs not compared with the scan."
+    },
+    "floor_used": false
+   },
+   {
+    "doc": "v2f129r",
+    "label": "Kassel UB 4° Ms. chem. 60[8,2, ff. 129r, 129v and 131r (ORKA 1548932034848, image 257)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_v2f129r.md",
+    "translation": "translation_v2f129r.md",
+    "state": "read",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 18,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "Four notes: the spirits of amber, oak and guaiacum wood, and how to sweeten vitriol.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3527 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-24",
+     "reader_kind": "model",
+     "note": "German sentences; every cipher word fits the clear words around it. Signs not compared with the scan."
+    },
+    "floor_used": false
+   },
+   {
+    "doc": "words",
+    "label": "Kassel UB 4° Ms. chem. 8, ff. 174v to 207r, and 60[8,1, f. 32v (ORKA 1463471191467, image 350)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_words.md",
+    "translation": "translation_words.md",
+    "state": "not prose",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 35,
+    "holes": 4,
+    "read_share": 0.886,
+    "summary": "Single words in twelve recipes and a charm: antimony, salt, sulphur, tartar, saltpetre.",
+    "note": "Single words in other recipes, not a running text: 35 words, 4 not sure."
    }
   ]
  }

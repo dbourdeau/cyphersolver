@@ -9,7 +9,7 @@ DIVIDED = True
 POLYPHONY = {}
 SOURCES = {'key': 'key.tsv', 'transcription': 'transcription.txt (signs from the scans)',
            'reading': 'lines_<page>.md (the reading line by line; the ⟦ ⟧ words of each line)'}
-DOCS = ['f105r', 'f114r', 'f114v', 'f115r', 'f115v', 'f191r', 'f117r', 'f118r']
+DOCS = ['f105r', 'f114r', 'f114v', 'f115r', 'f115v', 'f191r', 'f117r', 'f118r', 'c8f370v', 'c8f360v', 'v2f129r', 'words']
 DIVIDERS = ',.:'
 RUN_ON = '=-'          # a word ending so runs on into the first cipher word of the next line
 

@@ -232,6 +232,12 @@
    "kind": "reading",
    "what": "Readings with every slip marked. Telegram of 16 Apr (held out, decoded after the measurement): 24 of 27 cipher words sure, 3 probable. 27 Feb (1.40 p.m.): 25/33 sure, 7 probable, 1 hole; 27 Feb (2.10 p.m.): 17/23 sure, 4 probable, 2 holes; 20 Mar: 83/114 sure, 23 probable, 8 holes.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "what": "24 Dec 2026: T3 corrected on the scan after issues #3198 and #3534 (Caro García, subtenientes, y = 45, José Suárez Agüero, igualándolos con los). Recount of T3: 77 sure, 29 probable, 3 holes of 109 cipher words.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -284,16 +290,22 @@
     "role": "verification",
     "note": "Comment on issue #3198: own transcription of the telegrams of 27 February and 16 April and own key; read *de aquel* in the first telegram.",
     "date": "2026-12-23"
+   },
+   {
+    "who": "pablomartinezbernal",
+    "role": "identification",
+    "note": "Issue #3534: José Suárez Agüero, igualándolos con los, the crossed-out groups as marks of the decipherer, and the link with the officers of the 25th Battalion shot in June 1879. Made with Claude.",
+    "date": "2026-12-24"
    }
   ],
   "gaps": [
    {
-    "item": "20 Mar 1879 (hand B): 83 of 114 cipher words sure; 8 holes, mostly names",
+    "item": "20 Mar 1879 (hand B): 83 of 114 cipher words sure on 22 December; after the corrections of 24 December three words are unread (group 77, the captain of the 17th, Salas)",
     "blocker": "workable",
     "detail": "A second, blind transcription against the scan at the doubtful figures (8/2, 1/7, 4/9) should turn most probable words into sure ones."
    },
    {
-    "item": "Groups 25, 55, 77, 45, 74 and the lone 7? not in the key",
+    "item": "Groups 25, 55, 77 and the lone 7? not in the key",
     "blocker": "workable",
     "detail": "One or two occurrences each; other enciphered telegrams of Mier y Terán in AHSEDENA files would settle them."
    }

@@ -102,9 +102,32 @@ By that comment 463 of 471 groups agree with the transcription in issue #3198. I
 may be our misreadings of the scan rather than errors on the form. 17 = z in *fuerza*, *diez*; the 17 transcribed in
 *vino* is 19 (v) on the scan. Batallón diez y siete: *jiez* (84 for d), *shete* (60 for i). capitán *cbpitan*; Juan *ruan* (24 for j).
 veintitrés: 84 for t. Flores: *ilores*. Atanasio Salas: *atana* + clear SI + *osa* + clear LAS (split inferred).
-ayudante: 63 for u. [?Carogaria] and [?Suárez] [?Agüero]: struck groups, unread. Gutiérrez: *gubierrez*.
+ayudante: 63 for u in the frozen transcription. Gutiérrez: *gubierrez*. For Caro García, Suárez Agüero and the plural *subtenientes* see the
+corrections of 24 December below.
 oficiales *oficaales*, mismo *mdsmo*, Nación *nacbnn*, Jefatura with 65 (f) written above. The run
-`62 91 98 37 38 97 42 63 37 31 98 97 52` after *igual* decodes *anloloscon los*: not understood.
+`62 91 98 37 38 97 42 63 37 31 98 97 52` after *igual* decodes *anloloscon los*: *igualándolos con los*, with 98 (l) for 89 (d).
+
+**Corrections to T3 (24 Dec 2026).** The frozen transcription is not changed; these were checked on the scan by an AI agent.
+
+- p. 29 lines 1-2, `83 62 24 27 | 87 62 24 63 76 62`: *Caro García*, every group at its key value. marcelolacanna proposed the name in issue
+  #3198; pablomartinezbernal confirmed it in issue #3534.
+- p. 28 line 2 and p. 29 line 3 have 45: *diez y ocho*, *Pedraza y José*. So 45 = y (two places; 45 on p. 28, not the 46 transcribed). First given in #3198.
+- p. 29 line 2 has 12 (s) before *Lorenzo*, not 19: *subtenientes*. The word still has 89 (d) for b. The 12 was first given in #3198.
+- p. 29 lines 5-6: `72 74 37 se` ends *Ruvalcaba* and begins *José* (74 for 84); then `52 53 62 34 61 47 | 62 67 53 71 34 37` = *Suárez Agüero*
+  (47 = z), every group at its key value. pablomartinezbernal, #3534.
+- p. 30 lines 5-6: *igualándolos con los* (98 for 89). pablomartinezbernal, #3534.
+- The crossed-out groups are not deletions. On p. 57 almost every cipher group is crossed out and p. 59 has the decipherment; the struck groups of
+  T3 are all needed by their words (63 in *García*, 47 in *Suárez*). pablomartinezbernal, #3534.
+- p. 28 line 10, `13 82 42 18 94 91`: *Castro* is only a guess, because it needs two wrong groups. The name stays unread.
+
+Three words of T3 are still unread: group 77 after *refundirse*, the captain of the 17th, and *Salas* (supplied). The table above keeps the count of 22 December. A
+recount after these corrections, with every mended or supplied word outside "sure", gives 77 sure, 29 probable and 3 holes of 109 cipher words (70.6% sure).
+T3 stays *decoded, not read*.
+
+**The officers of the 25th Battalion.** Tello Díaz ("Mátalos en caliente", Letras Libres, October 2018) names Lieutenant Juan Caro and Second Lieutenant Antonio
+Rubalcaba of the 25th as shot at Veracruz on 25 June 1879 under Mier y Terán, and Captain Antonio Loredo as arrested with them and spared. The preliminary
+note to vol. 25 of the Archivo del General Porfirio Díaz (UNAM) has the forms "J. A. Rubalcaba" and "Juan Caro y García". They match the names, ranks and battalion of
+T3. The link was found by pablomartinezbernal (#3534).
 
 **T4** (16 Apr). ordenar: last group 23 (ll) for r. batallones: `batall-25-es`, 25 not in the key. Arroyo: `72 94 24`,
 torn corner, `55 27`; 55 taken as y by analogy with 15.
@@ -120,7 +143,7 @@ torn corner, `55 27`; 55 taken as y by analogy with 15.
 ## Remaining gaps
 
 - T3 (hand B): a blind second transcription against the scan at the doubtful figures. Blocker: workable.
-- Groups 25, 55, 77, 45, 74: other cipher telegrams of Mier y Terán in AHSEDENA files. Blocker: workable.
+- Groups 25, 55, 77: other cipher telegrams of Mier y Terán in AHSEDENA files. Blocker: workable.
 - The same file holds other cipher telegrams (Canales, Matamoros, 1878, p. 2-4; others p. 15-16, 25, 33-34, 40, 47) not
   tried here.
 
@@ -128,4 +151,5 @@ torn corner, `55 27`; 55 taken as y by analogy with 15.
 
 Daniel Bourdeau found and vetted the entry (catalogue 11486, hunt of 21 Dec 2026) and pointed to the pair on p. 31-32.
 The key comes from the decipherment of the time on p. 32. Transcription, key extension, test and readings: Brice Dudout
-with a Claude agent (Opus 5.5), 22 Dec 2026. Independent checks: marcelolacanna (issue #3198) and two-cool (comment there). `reading_review` is left to the reviewer.
+with a Claude agent (Opus 5.5), 22 Dec 2026. Independent checks: marcelolacanna (issue #3198) and two-cool (comment there). Corrections
+to T3 and the link with the officers shot in June 1879: pablomartinezbernal with Claude (issue #3534), 24 December 2026. `reading_review` is left to the reviewer.

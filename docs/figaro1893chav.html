@@ -89,7 +89,7 @@
 <pre translate="no">cipher  A B C D E F G H I L M   N O P Q R S T U V X Z
 plain   M L I H G F E D C B A   Z X V U T S R Q P O N</pre>
 <p>All 13 letter assignments in the original May table satisfy the rule. Of the 14,950 ways to omit four letters, only this omission gives all 13 under a two-reversal assumption. The later reading of l (as b) and h (as d) add two more pairs, and the unobserved pairs are predictions. The choice of family was made after the failed test, so it is retrospective: the key counts as recovered from the ciphertext alone, not as validated. The repository&rsquo;s French statistical test calls the notices &ldquo;too short&rdquo; (71 signs).</p>
-<p>Figures: 1 = M, 3 = C and 4 = X agree with replacing A, I and O by their vowel numbers; the same idea applied to 2 predicts G for E, which fails in JAM, PEN and BIEN. The replay table (<a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/figaro1893chav/key.tsv">key.tsv</a>) therefore keeps the May value 2 = J on both dates. The replay (<code translate="no">python docs/_replay.py figaro1893chav --check</code>) reproduces 8 of 22 cipher words as the key&rsquo;s output; the other 14 differ with a mark, none without.</p>
+<p>Figures: 1 = M, 3 = C and 4 = X agree with replacing A, I and O by their vowel numbers; the same idea applied to 2 predicts G for E, which fails in JAM, PEN and BIEN. It would give ELOIG, the start of <em>&eacute;loign&eacute;s</em>, but no single value of 2 fits every place. The replay table (<a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/figaro1893chav/key.tsv">key.tsv</a>) therefore keeps the May value 2 = J on both dates. The replay (<code translate="no">python docs/_replay.py figaro1893chav --check</code>) reproduces 8 of 22 cipher words as the key&rsquo;s output; the other 14 differ with a mark, none without.</p>
 
 <h2 id="reading"><span class="num">03</span> The notice of 30 May</h2>
 <figure class="creveal" data-src="reveal/figaro1893chav.json"></figure>
@@ -110,9 +110,10 @@ plain   M L I H G F E D C B A   Z X V U T S R Q P O N</pre>
 <li><strong>June COM SOM, the word with ELOI, PE, S, CES, BIE, DOU and BAI.</strong> Blocker: too short. The clear echo of 6 June supplies no complete parallel.</li>
 <li><strong>The figure 3</strong> (C in CARE, COM and CES) was not fixed before the failed test. The raised m and the thin stem before <code translate="no">^mcs</code> were taken as m and l; stems and crosses of the June notice were checked on the image and separate the two forms (Eppie distinguishes them too).</li>
 <li><strong>Share read:</strong> 5 of 22 cipher words (22.7%) without a bracket; on this strict measure even a clear abbreviation with supplied letters counts as a hole. May reads 4 of 12 and June 1 of 10 (the one June group without a bracket is A, <em>&agrave;</em>).</li>
+<li>Brice Dudout&rsquo;s AI agent copied the notice of 2 June again without seeing our copy (<a href="https://github.com/dbourdeau/cyphersolver/issues/3510" rel="noopener">issue #3510</a>): all 29 signs agree.</li>
 <li>No person has compared the readings with the images; all image checks were by models. The reading grade in the full text for the May notice is by an AI agent.</li>
 </ul>
-<p>Escalation, all recorded in the notes: the three Chav notices were compared; the clear text of the clippings was compared (Gallica refused the full-issue request, so the edges of the notices could not be checked there); M&uuml;ller&rsquo;s register and the &Eacute;toile alphabet do not give this table; all four-letter omissions were enumerated.</p>
+<p>Escalation, all recorded in the notes: the three Chav notices were compared; the clear text of the clippings was compared (the full page of 2 June was opened later and nothing is missing at the edges of that notice; the edges of the notice of 30 May were not checked); M&uuml;ller&rsquo;s register and the &Eacute;toile alphabet do not give this table; all four-letter omissions were enumerated.</p>
 
 <!-- texts:start -->
 <h2 id="texts">Full texts</h2>

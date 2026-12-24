@@ -295729,7 +295729,7 @@
    "access": "image",
    "needs_archive_scan": "no",
    "seen": "image",
-   "status": "Open residual as far as checked. The earliest preserved digits have isolated letter annotations.",
+   "status": "Open residual as far as checked. The earliest preserved digits have isolated letter annotations. Issue #3502 (24 Dec 2026, Vincent Johansson) proposes that the middle digit of each group is added to the two pairs beside it; taken off, 88 pairs give 43 different values. Our control over 800 similar rules gives p = 0.016 for this, so it is a hypothesis; no word is read.",
    "why": "The first two surviving cipher strips have a few small red letter annotations. This target covers the two following full lines, without interlinear. They start `23787 06629 10950 48316 21094 17710 34143 91143 97773` and `24033 48730 34117 20647 10529 29425 49120 27336 39514`.",
    "verify": "Compare the date, serial and extended cipher groups against other contemporary copies, readings and keys.",
    "links": [
@@ -524156,10 +524156,10 @@
    "importance": 3,
    "solvability": 3,
    "difficulty": 3,
-   "status": "Open as far as checked. Five-letter groups between the clear words \"principia\" and \"termina\"; not read on the page.",
+   "status": "Open. Five-letter groups between the clear words \"principia\" and \"termina\"; not read on the page. Key found by Zelozzzz (issue #3492, 24 Dec 2026): targets/pardio1924. 15 of 29 cipher words come straight from the key; three stretches unread.",
    "why": "Radio traffic of the de la Huerta rebels, taken down for General Calles by F. L. Pineda, head of the federal radio station at Torreón. Other messages in the file sent through Hegewisch fall to a simple substitution; this one does not.",
    "score_note": "About 180 letters, including a few clear numbers.",
-   "verify": "A simple-substitution search gave no Spanish. The high share of vowels suggests transposition, which was not tested. The Hegewisch key derived from the neighbouring messages was not the key here. The key files in the same archive (0020_1061 to 0020_1067, about 1919-1924) were found but not compared. Compare with other traffic of the same office in the FAPECFT papers.",
+   "verify": "Corrected 24 Dec 2026: it is a simple substitution with letters swapped in pairs, not a transposition. The Hegewisch key derived from the neighbouring messages was not the key here. The key files in the same archive (0020_1061 to 0020_1067, about 1919-1924) were found but not compared. Compare with other traffic of the same office in the FAPECFT papers.",
    "source": "Colecciones Digitales de El Colegio de México, Archivo Plutarco Elías Calles, MX CM_CFCE_0020_0810 (Boletín de Radio)",
    "links": [
     {
@@ -525218,7 +525218,7 @@
    "importance": 5,
    "solvability": 5,
    "difficulty": 1,
-   "status": "Open as far as checked. Two-digit groups with a few clear words; no decipherment filed for these four. Worked 22 Dec 2026 (PR #3059): targets/mierteran1879. A key was recovered from adjacent plaintext; 149 of 198 cipher words sure; decoded, not read. Key found independently by marcelolacanna and two-cool (issue #3198).",
+   "status": "Open as far as checked. Two-digit groups with a few clear words; no decipherment filed for these four. Worked 22 Dec 2026 (PR #3059): targets/mierteran1879. A key was recovered from adjacent plaintext; 149 of 198 cipher words sure; decoded, not read. Key found independently by marcelolacanna and two-cool (issue #3198). Names in the telegram of 20 March corrected 24 Dec 2026 (issue #3534).",
    "why": "They come from the months before the executions of 25 June 1879 in Veracruz, and from the governor who ordered them.",
    "score_note": "Four telegrams on eight pages; the one of 20 March fills three forms. Roughly 900 groups in all, estimated by eye.",
    "verify": "No decipherment was attempted in this pass. Transcribe from the PDF and test the key material named above.",
