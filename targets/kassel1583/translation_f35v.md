@@ -1,0 +1,3 @@
+# The herb Lunaria, f. 35v. English translation.
+
+Note that the lunaria usually grows ON MOUNTAINS, THERE ON HIGH ROCKS, AND BY THE SPRINGS AND BY WATERFALLS. It has a red stem and grows straight up. Its leaves are as round as pennies, stand low on the stem and are sky-blue, and they grow with the MOON. When the MOON IS FULL it has 15 leaves, and when the MOON wanes it loses leaves too; so it grows and follows the MOON AS IT WAXES. Whoever wants to look for it should look when the MOON WAXES. When he finds it he will know it, and he should wait until THE MOON IS FULL, for then it is at its greatest worth. Then he should break it off as THE SUN RISES, and let the leaves [f. 36r] grow dry ...

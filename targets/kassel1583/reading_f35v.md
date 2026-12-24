@@ -1,0 +1,5 @@
+# The herb Lunaria, Kassel, 4° Ms. chem. 84, f. 35v. German.
+
+Words in numbers are in capitals; u, v and w are set as the word wants. Spelling as written. (?) marks a doubtful word of the clear text.
+
+Item mercke das die lunaria gerundt pflegett zu wachsen AUF BERGEN, DAUF HOHEN STEINEN, VND BEI DEN BORNEN VND BEI WASSERGEFELLEN. Vnd hatt einen rotten stengel vnd wechst gerichts vber sich auf, vnd hatt bletter die seindt rundt als pfennige, vnd stehen im(?) vnden an dem stengel, vnd seindt himelfarbe gestalt, vnd wachsen mitt dem MONDEN, vnd wan der MONDE VOL IST so hatt sie 15 bletter, vnd wan der MONDE abgehett so gehett ir(?) auch ab an den bletern; also wechset es vnd volgett mitt dem MONDEN ZU GEHET. Vnnd wan man es suchen will, der soll es suchen wan dem MONAT ZUGEHET, vnd wan er es findet, mag er es erkenen, vnd soll seiner erwartten bis DER MONDE VOL WIRT, so ist es an seinem hochsten werte(?); so soll er es abbrechen als die SONNE AUFGHET, vnnd die bletter las [f. 36r] dürr werden ...

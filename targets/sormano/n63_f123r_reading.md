@@ -32,7 +32,7 @@ plain    : *quello disegno che di sua santita sera {f}ato*   (37 glyphs incl. 2 
 ## Run 4 (line 5, after "et che vra Mta sa")
 
 L5 glyphs: Q ⊙ ϐ V B υ | p π | x y x ϭ | ꜿ k ⊐ 7 Q x ϭ   [clear: , pur s'andera ...]
-plain    : *rima{s}a in tuto deserto*   (19 glyphs; 18 sure)
+plain    : *rimarra in tuto deserto*   (19 glyphs; corrected 23 Dec 2026, PR #3446: the plain capital B is rr; the note below gives the older reading rima{s}a)
    note: the 5th sign is a plain capital B, not in Lasry's table and not the ϐ (m) form, which stands two
    signs earlier with its own looped descender. Read as s (the B/ƶ-like s sign of "sen{ƶ}a" in run 5) from
    "rimasa"; flagged. Clear "sa" before the run is probably "sa[ra]" = sarà: "V. M.tà sarà rimasa in tutto deserta".
@@ -79,7 +79,7 @@ plain    : *decedese*   (8 glyphs, all read) = decedesse
 [f. 116v: ... difficilmente crederemo] *a l'impresa de Napoli, ne anche al capitaneato, mediante il quale quando
 l'havese accetato o accetase* per auentura si sarebbe intertenuta, o, forsi in qualche modo *conduta la pratica
 de la*/, noi dubitiamo, anzi teniamo che *quello disegno che di sua santita sera fato* et che vra Mta sa
-*rima{s}a in tuto deserto*, pur s'andera uedendo et intertenendo la cosa tanto uiua quanto sara possibile tenerla
+*rimarra in tuto deserto*, pur s'andera uedendo et intertenendo la cosa tanto uiua quanto sara possibile tenerla
 et de cio che seguira a di per di vra Mta sara auertita, il che apresso gli hauer con ogni reuerenza et
 humilissimamente basiato la sua man sera il fin di questa. / Da Ferr.a penultimo de febraro MDXXVIIII
 
@@ -104,6 +104,6 @@ per il novo papa, inteso che 'l presente de questa sua ricaduta*, come le sopras
 | 7 (P8) | 8 | 8 | 0 |
 | total | ~389 | ~386 (7 nulls) | 3 |
 
-Uncertain points: B in "rima{s}a" (sign not in the table); ℓ f/d in "sera {f}ato"; the three signs before
+Uncertain points: ℓ f/d in "sera {f}ato"; the three signs before
 "ricaduto" (V 7 4 = a e i, no word; "ch'era/ch'è ricaduto" is a context guess only, not supported); whether
 run 2 ends "de la" deliberately. The subject of "ricaduto" (the Pope, Clement VII) is inferred from run 6 ("novo papa", "sua ricaduta"), not given by run 5.

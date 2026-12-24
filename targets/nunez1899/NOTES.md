@@ -193,6 +193,14 @@ Limantour from Karlsbad with a coded second part); images were fetched for 9906-
 only add values to words the translation already values. The five words the translator supplied are counted as not
 read in the strict share (above).
 
+## 1910 cables of the London agency (added 23 Dec 2026)
+
+CDLIV.2a.1910.33, Camacho and Zamacona to the Minister of Finance, January to July 1910, in the same code. Nearly all have a
+typed clear text of the time in the same file. They give a table of 993 code words, 927 of them new, and show that the code
+is in alphabetical order on both sides. Three cables have no clear text and are read or decoded in part. **Data, tests and
+limits in [zamacona1910/](zamacona1910/README.md).** None of this is counted in the figures for 9926. The new table was not
+applied to 9926 or to the copiadores of 1893.
+
 ## Escalation
 
 - [x] siblings: the other telegrams of the code opened: 9922, 9929 and 9930 (the frozen key), and the translation

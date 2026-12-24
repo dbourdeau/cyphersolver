@@ -15,6 +15,12 @@ ATLAS = ROOT / 'docs' / 'atlas.json'
 
 # places added with the 25 Oct 2026 backfill (lat, lon); names are what the atlas shows
 NEW_PLACES = {
+    'Počátky': [49.260, 15.240],  # dedera1916
+    'Brixen': [46.716, 11.657],  # dedera1916
+    'Savona': [44.309, 8.477],  # fregoso1478, savona1478
+    'Tehuacán': [18.462, -97.393],  # limantour1898
+    'Beja': [38.015, -7.863],  # evora1913
+    'Santarém': [39.236, -8.685],  # evora1913
     'Nogales': [31.308, -110.942],  # tamez1920 (Nogales, Sonora)
     'Marion, Wisconsin': [44.671, -88.889],  # laubenstein1908
     'Appleton, Wisconsin': [44.262, -88.415],  # laubenstein1908

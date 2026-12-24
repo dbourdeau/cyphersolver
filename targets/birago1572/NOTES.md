@@ -122,7 +122,7 @@ Recorded as corrections to S. Tomokiyo's Nevers-Birago key (1572), each with its
 - no. 85: si[...][?a], avan[z]ato (blot), line ends - blocker: illegible; a blot and the gutter
 - no. 86 (0.834; 36 holes in 217 measured words): seven unread groups ("pceti", "poluti", the lordship after Cordero `R Lk # il #`, "niabenni" = [da] bene?, "nen", the turned barred A on f. 175v, the rubbed sign "poiuti") - blocker: not-attempted; four were on plate 161 and gave no word; the double-cross sort is the next retry
 - no. 86: letters hidden in the gutter ([?res[o]], p[a]tire, gi[un]ta, capitan[i], co[se], mo[do], c[on], pen[a]) - blocker: illegible; in the binding
-- the 196 double crosses coded `#?` (e|n) in all letters except no. 87 - blocker: not-attempted; plate 162 (8 of 8) justifies sorting them on the images; both values are the key's, so the sort would not move the read share
+- code 15 (no. 90 A11) and 3 of the 196 double crosses - blocker: open-codes; the other 193 were sorted on the images on 23 Dec 2026 (one bar = e, two bars = n; `verification_kubafracek/`)
 - no. 73 - blocker: no-key-material; many signs outside the 1572 table
 - codes 53, 58, 67 (no. 90) - blocker: open-codes; not in Tomokiyo's table nor on the no. 87 slip
 
@@ -133,7 +133,7 @@ Recorded as corrections to S. Tomokiyo's Nevers-Birago key (1572), each with its
 - [x] print: no edition of these letters found; Tomokiyo's and Lasry's lists checked (see Earlier work)
 - [x] key-rebuild: key corrected (o-sign, double cross, barred b, new word signs; section above), each from occurrences in the letters
 - [x] retry: nos. 71, 85, 86 re-read after the inventory of forms (1 Dec 2026) and blind plates 161 and 162; the readings above are the result
-- [ ] retry: the sort of the 196 double crosses on the images, and a new look at the holes listed as not-attempted above
+- [x] retry: 23 Dec 2026 (KubaFracek, last section): the 196 double crosses sorted on the images and the holes looked at again; f. 166 corrected in `texts/`, the other changed passages stand in `verification_kubafracek/readings_revised.md` and are not counted yet
 
 ## Review
 
@@ -153,3 +153,32 @@ On 30 Nov 2026 an independent Claude agent, which had not written the readings, 
 - Decipherment of the time on no. 87 (BnF fr. 3251 f. 179r).
 - George Lasry, for the 1571 sibling (fr. 3252, `targets/birago1571`).
 - Transcription, key corrections, readings: Brice Dudout with Claude.
+
+## Second transcription and sort of the double cross (23 Dec 2026, KubaFracek)
+
+Work by Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek), on the BnF images (`btv1b9060248g`). It takes up the open "retry" line of the Escalation list. All files are in `verification_kubafracek/`; no earlier file, reading, key or figure is changed.
+
+**Blind transcription.** Nos. 71, 85 (f. 168r), 86, 87 (f. 178r-v) and 90 (ff. 184r-185r) were transcribed by shape before the sign files, decryptions and readings were opened (only the code column of `key.tsv` and folio numbers from these notes had been seen). SHA-256 of `blind_transcription.txt`, recorded at that point: `7ecda0f5a8115a7ec0d67ef656b564a2b97d09d160bf99f2d3e39a9769c822f3`. The order rests on our own record. ff. 168v and 185v and nos. 73, 77, 82 and f. 166 were looked at later, with the files open: not blind.
+- `compare.py`: 2,625 signs paired, 2,585 the same (98.48%), 40 different; 24 only in the blind text, 10 only in the files.
+- Of the 40, 19 are corrected in `corrections.tsv` after a second look at the image; the other 21 are errors or doubts of the blind text, or edge marks named differently, and change nothing. `corrections.tsv` has 42 lines: the rest are omitted or doubled signs, signs our first comparison counted as the same form, and signs from the leaves read with the files open. Most of these second looks were made knowing the reading; each line says what the shape is.
+
+**Double cross.** The clearest description of the two forms is the number of bars: two uprights crossed by ONE bar = e, by TWO bars = n (the notes above say thin / thick, the same split). Of the 196 `#?`, 161 have a blind form, 32 a form read later; 3 are no double cross or cannot be told (no. 86 V3.27 is the word sign di; V13.14 does not exist; V8 end is in the gutter). `test_double_cross.py`:
+- against the letter the older readings chose by sense: 147 of 150 blind forms agree (98.0%). Best constant guess 76; forms shuffled inside each letter: mean 75.3, best of 20,000 runs 99. This value is not independent of the text, but it was chosen without the form.
+- the three exceptions: no. 86 V18.20 (the reading "ni" should be "ei"), no. 90 B1.1 (our blind form was wrong, the sign has two bars), no. 90 B9.9 (an unread word).
+- no. 87, against the H / # coding of the file: 82 of 85.
+- without the older readings, letter trigrams of no. 87 only: log-likelihood -5701.7 with the forms as found, -5990.2 (sd 30.2) shuffled, best of 2,000 runs -5865.7.
+- forms read later: 27 of 28 agree; the exception, f. 166, is a misreading (below).
+
+**Changes to the key** (`key_additions.tsv`, used only in that folder):
+- theta crossed by TWO bars = **da** (3 cases: no. 86 V13, no. 90 A2 and B6); it had been coded as the theta with one bar, a;
+- the **4 is g** in all 8 cases; t is impossible in agiutto, megio, sogetto. This closes "g or t: open";
+- two small rings one above the other = c or cc (4 cases);
+- 15 is one more open code (no. 90 A11, "sogetto del 15").
+
+**Readings that change** (`readings_revised.md`, from `signs_v2/`, written by `build_v2.py`):
+- no. 71: "f[a]vore et agiutto da [47]", "tutto", "facci del servitore";
+- no. 86: "li huomini da beni et [cattolici]", "con Costanzo Cordero, di manie[ra] che" (no lordship after the name), "il servigio del [Re] io non aquisti la mala gratia" (not "di Dio ... acquistarsi"); the turned barred A of f. 175v is an opening mark;
+- no. 90: "prattica" and "effetto" (the clerk made no slip), "sopraintendente, meno venutone" (not "temeno"), "né altri de soi habbi", "depende da la casa di Memoransi e favorise li [Ugonotti] a ogni suo potere", "sogetto del [15]" (the z3 conflict is gone: ring with an s-tail = tt);
+- f. 166: "il castello non vale nulla" (not "e va annulla").
+
+**Not solved:** codes 53, 58, 67, 15 (one case each, no evidence); the cross with four dots (no. 71); `y` (no. 90 A11); "sedisprgnasino" (no. 90 B9); "se mai e e n saranno" (no. 90 s2); "[?]ruigio" on f. 168v (the first sign is r where the sense wants s); all letters in the gutter. No read share was counted again and `fraction_read` is unchanged; the word classes of the new readings are for the review. No. 82 stands on the leaf with the modern number 162r, the notes say f. 160r; not settled here.

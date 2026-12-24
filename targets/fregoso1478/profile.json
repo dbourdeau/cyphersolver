@@ -1,0 +1,248 @@
+{
+ "schema_version": 1,
+ "target": "fregoso1478",
+ "title": "Letter of a Sforza agent at Savona on Battista Fregoso and Genoa, 24 October 1478 (ASMi cart. 1598 no. 73, DECODE R5547; from catalogue 2645), key recovered from the ciphertext (contributed)",
+ "documents": [
+  {
+   "id": "r5547",
+   "read": "read",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, Potenze sovrane, Cancelleria segreta, Chiavi e cifrari, cart. 1598, no. 73 (main leaf) (DECODE R5547)",
+   "year": 1478,
+   "date": "24 October 1478; the day is crossed by a stroke, and 23 is possible",
+   "country": "Italy",
+   "route": "an unnamed agent at Savona -> the dukes of Milan (inferred from the address Ill.mi principes)",
+   "places": {"from": "Savona", "to": "Milan"},
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment found on or with the leaf."
+   },
+   "length": {
+    "tokens": 1849,
+    "distinct": 38,
+    "unit": "symbols",
+    "measured": true,
+    "file": "r5547_signs.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DECODE R5547 image; sign list by Mikael Hammarlind with an AI assistant",
+    "image_quality": "good",
+    "notes": "The contributor looked at the image again after the solution; the maintainers compared zoomed samples, not every sign. No blind second transcription."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Homophonic substitution with signs for doubled letters, word signs for et, che and re, and a few open signs.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 37,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "names"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "unknown",
+  "word_division": "kept",
+  "notes": "The key is not that of the slip pasted under the same leaf (targets/savona1478)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "where": "DECODE records without a decipherment (status N/A); no reading in this repository's targets and issues, the AI Decipherment Register (HCPortal, copy of 23 Dec 2026) or, by the contributor's report, Tomokiyo's Cryptiana and phrase searches. Cerioni (1970) edits keys and was not seen.",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Mikael Hammarlind directed the work and sent it (issue #3344). No person is recorded as having compared the signs with the image.",
+  "tools": [
+   "decode.py (this folder)",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "Claude (Anthropic), version not stated, for Mikael Hammarlind",
+   "Claude Opus 5.6 (claude-opus-5-6): the maintainers' review and filing"
+  ],
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Mikael Hammarlind: the main leaf, corrected on the image after the solution.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "solver",
+   "what": "Letters solved from the ciphertext with an Italian letter model, no crib and no key; contributor's score -16,240 against -18,111 and -18,208 for two shuffled texts.",
+   "result": "worked",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Maintainers: zoomed samples compared with the DECODE image; decode.py --check reproduces the decryption and compares the reading with the key.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "docs/_validate.py: 1,838 read signs, 33 types; key -2.192 a letter, random keys -5.054 (z 6.3), shuffled refit -3.314 (best -3.284). Verdict: pass.",
+   "result": "worked",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Events checked by the contributor against the Dizionario Biografico degli Italiani, Fregoso, Battista (1998): pacts of Milan with Battista Fregoso on 4 and 12 October 1478 and the move on Luccoli in the night of 22-23 October.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "key from source",
+   "what": "Alphabet rows of the key sheets of cart. 1597 (115) and cart. 1598 (93) looked at on contact sheets: no match seen. A quick look, not a sign-by-sign comparison; about a dozen sideways sheets of cart. 1598 were too small to read.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-23",
+   "model": "it-cinquecento",
+   "file": "validation.tsv",
+   "tokens": 1838,
+   "types": 33,
+   "tokens_per_type": 55.7,
+   "score": -2.192,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -5.054,
+     "sd": 0.458,
+     "max": -3.87,
+     "z": 6.3,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.314,
+     "sd": 0.017,
+     "max": -3.284,
+     "z": 67.2,
+     "p": 0.1429
+    }
+   },
+   "power": -2.173,
+   "verdict": "pass"
+  },
+  "class": "read",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Solved from the signs with a language model; no key sheet or clear copy.",
+  "key": "partial",
+  "key_evidence": "The letter names the pact with Battista Fregoso and his entry into Luccoli, which the Dizionario Biografico dates to October 1478; the date on the leaf is 24 October 1478. These facts were not used to find the key.",
+  "key_file": "key.tsv",
+  "first_break": true,
+  "fraction_read": 0.964,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 427 of 443 cipher words; supplied and corrected letters and unread signs are holes.",
+  "codes_open": {
+   "open": 4,
+   "total": 37,
+   "tokens_open": 7
+  },
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "historical consistency",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "hammarlind",
+    "role": "solution",
+    "date": "2026-12-23",
+    "note": "Sign list, key, reading and translation (issue #3344), with Claude"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-11-14",
+    "note": "Catalogue entry 2645."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "four open signs: R with a raised o (the Pope?), p with a raised o (letters or notes?), I, and a B-like sign with R; also the opening sign",
+    "blocker": "open-codes",
+    "detail": "the sentence does not settle them"
+   },
+   {
+    "item": "eight words with a letter supplied or corrected",
+    "blocker": "illegible",
+    "detail": "clerk's slips; marked one by one in reading.md"
+   },
+   {
+    "item": "one sign list for each text, made and corrected by one AI-assisted reader",
+    "blocker": "workable",
+    "detail": "a blind second transcription of a sample"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "r5547",
+    "label": "Letter from Savona, 24 October 1478",
+    "transcription": "r5547_signs.txt",
+    "decryption": "r5547_decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "cipher_markup": "**",
+    "state": "read",
+    "read_share": 0.964,
+    "cipher_words": 443,
+    "holes": 16,
+    "summary": "Battista Fregoso has entered Luccoli in Genoa, and a prisoner says he had a pact with Milan. The great bombard Alfonsina is coming to Savona, unpaid men flee the castle of San Giorgio, and the Abbot of Casanova brings money to d. Roberto and d. Bieto, to make trouble in Lombardy.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3344 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Long connected Italian sentences throughout, with a Latin quotation from Genesis that comes out letter by letter. The holes are scattered word signs and single letters."
+    }
+   }
+  ],
+  "notes": "The slip pasted under this leaf is in another cipher: targets/savona1478."
+ }
+}

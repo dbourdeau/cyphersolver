@@ -1,0 +1,5 @@
+# Protocole 2 : preysing1762, vues 35 et 37 en pleine taille (Gesandtschaft Paris 21)
+Ecrit le 23/12/2026 23:10:55 CET, avant ouverture des vues par cet agent. Aucun score connu. Deja su : ces vues portent le reste de la lettre de fevrier, probablement avec clair entre les lignes.
+Copies : nombres par deux agents aveugles ; clair par deux agents, le second sur images aux lignes de nombres masquees si la mise en page le permet.
+Mesure, avant toute extension de la cle : cle-publiee.tsv grade A (deux lettres au moins), programme mesure2.py du dossier publie, memes criteres : 25 places, 0,80, 0,30 au-dessus du meilleur de 5000 cles redistribuees. Une seule execution. Sans clair : pas de mesure, copie seule.
+Ensuite seulement : extension de la cle. Les valeurs proposees pour le 11 septembre (249 vous, 134 etat, 321 qui, 889 ts, 1034 ti, 563 ve) sont confirmees ou contredites par les gloses de 35 et 37, et le resultat est dit dans les deux cas. Le passage du 11 septembre n'est « lu » qu'avec 95 % de mots surs et un second lecteur aveugle.

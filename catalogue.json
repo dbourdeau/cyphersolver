@@ -2704,7 +2704,7 @@
    "shelfmark": "NA The Hague, 1.02.13, (Legatie Rusland), inventory number 208",
    "folio_note": "",
    "cls": "C",
-   "status": "DECODE R2034: Non-decrypted. Attempted here 20-22 Sept 2026 (targets/toulon1803/): 110 groups transcribed; code = Croiset's six-series Correspondentiecijffer (NA 2.21.045/34313, physical only). Same-key 1801 solutions targets/R1944/R1946 fix 3 of 67 words (394 handen, 58 brengen, 222= niet); R1035, R1038, R1891 do not fit. Needs a scan of the key.",
+   "status": "DECODE R2034: Non-decrypted. Attempted here (targets/toulon1803/, page toulon1803.html): 110 groups transcribed; code = Croiset's six-series Correspondentiecijffer (NA 2.21.045 inv. 34313, booklet not digitised), rebuilt in part from St Petersburg dispatches with decipherments of the time (NA 2.01.08 inv. 317-318; PR #1106 and PR #3399). 35 of 67 text groups sure, 9 proposed, 23 open (24 Dec 2026): decoded, not read. The three values once taken from the Berlin letters R1944/R1946 (handen, brengen, niet) are withdrawn; R1035, R1038, R1891 do not fit.",
    "why": "Ciphered letter of Lodewijk van Toulon (1767-1840) to Dirk van Hogendorp (1761-1822), ambassador of the Batavian Re[ublic in Russia, 30 Jul 1803; what the cipher hides is not known.",
    "importance": 3,
    "solvability": 1,
@@ -2725,9 +2725,9 @@
    ],
    "scored": "rule",
    "outcome": "attempted, open",
-   "known": "Code identified as Croiset's six-series Correspondentiecijffer; the same-key 1801 letters R1944/R1946 are read from their contemporary clear copy (r1944), which fixes 3 of 67 words of R2034 (394 handen, 58 brengen, 222 niet).",
-   "open": "64 of the 67 text groups of R2034 not deciphered: the key survives only as a physical booklet (NA 2.21.045/34313), not digitised (toulon1803).",
-   "as_of": "2026-10-21",
+   "known": "Code identified as Croiset's six-series Correspondentiecijffer. 35 of 67 text groups (32 of 63 words) have a sure value from the St Petersburg dispatches of 1801-1804 in NA 2.01.08 inv. 317-318: Rusland, Berlyn, a new cipher, something to be sent over securely, an opportunity. The Berlin letters R1944/R1946 are in another code.",
+   "open": "23 of the 67 text groups of R2034 without a value and 9 only proposed. More deciphered dispatches of inv. 318 may settle some; the booklet NA 2.21.045 inv. 34313, not digitised, would settle all (toulon1803).",
+   "as_of": "2026-12-24",
    "vetting": {
     "date": "2026-11-02",
     "by": "claude vetting batch L08",
@@ -2744,7 +2744,7 @@
      "edition": "No edition found; search surfaced a paper on a Croiset cipher system (intro signed S. E. Croiset, The Hague, 5 Aug 1803, dspace.ut.ee) but the fetch of it failed (ECONNRESET), so it was not read.",
      "literature": "Searches (Toulon Hogendorp cijferbrief, Croiset correspondentiecijfer) found nothing on this letter."
     },
-    "key_check": "Key = Correspondentiecijffer NA 2.21.045 inv. 34313 (physical booklet, photocopy at NA, not digitised); R1944/R1946 fix 3 of 67 words; R1035, R1038, R1891 do not fit (toulon1803 NOTES, not re-run).",
+    "key_check": "Key = Correspondentiecijffer NA 2.21.045 inv. 34313 (physical booklet, photocopy at NA, not digitised); rebuilt in part from St Petersburg dispatches (NA 2.01.08 inv. 317-318), 35 of 67 groups. The Berlin letters R1944/R1946 are in another code; R1035, R1038, R1891 do not fit (toulon1803 NOTES, not re-run).",
     "duplicates": "known.py \"R2034\", \"Toulon\", \"Hogendorp\": catalogue 230, targets/toulon1803; R1942 is another letter in the same key.",
     "verdict": "open"
    },
@@ -6566,75 +6566,6 @@
    "repository": "antt"
   },
   {
-   "id": 406,
-   "counted": true,
-   "year": 1903,
-   "date": "23 Apr 1903",
-   "title": "Hintze Ribeiro → Queen Amélia, code telegram of 23 Apr 1903 (Lisbon → Naples, yacht Amélia), no decode",
-   "correspondents": "Ernesto Hintze Ribeiro → Queen Amélia",
-   "place": "Lisbon → Naples",
-   "language": "Portuguese",
-   "region": "Portugal",
-   "period": "1901-1950",
-   "shelfmark": "ANTT, Documentos de D. Carlos, D. Amélia e D. Manuel II, mct. 15 (PT/TT/CAM/M15)",
-   "folio_note": "mct. 15; two telegrams, 'os documentos estão escritos em cifra'; scans online",
-   "cls": "C",
-   "status": "27 Oct 2026 (WAINUT, PR #105; targets/hintze1903/): the telegram of 11 May 1903 (Monte Estoril → Paris) was read from the decode of the time on the form and is written up; pairing gave 24 values of a code ordered alphabetically within page blocks. This April telegram (29 groups) has no decode; only one group has a value.",
-   "why": "Prime minister to the queen during her Mediterranean journey of spring 1903.",
-   "importance": 2,
-   "solvability": 2,
-   "difficulty": 3,
-   "score_note": "Scored from the archive description during the Oct 2026 Torre do Tombo sweep (research/torre_do_tombo/); not viewed",
-   "verify": "View the scans.",
-   "links": [
-    {
-     "label": "DigitArq PT/TT/CAM/M15",
-     "href": "https://digitarq.arquivos.pt/documentDetails/70a181c91c944a74bed573252735928b"
-    }
-   ],
-   "seen": "catalogue",
-   "source": "Arquivo Nacional Torre do Tombo (DigitArq) sweep",
-   "prior_art": "open (checked 26 Oct 2026: known.py (repo, DECODE, Cryptoole: no hit), web search).",
-   "ark": "",
-   "scored": "sweep",
-   "outcome": "attempted, open",
-   "known": "The sibling telegram of 11 May 1903 (Monte Estoril to Paris, m0003) is read from the decode of the time on the form and written up in targets/hintze1903 (hintze1903.html, read in part as a target, 26 of 54 groups given a word, 48.1%; WAINUT, PR #105). Pairing it with its decode gave 24 values of Hintze Ribeiro's code, ordered alphabetically within page blocks. This April telegram (m0001, Lisbon to Naples, 29 groups) has no decode; 1 of its 29 groups (41285) has a value.",
-   "open": "m0001, 28 of 29 groups: blocked, no key material (no decode in the file, the code book not found; the page model of the code brackets the groups but fixes none). The codes of carlos1903, sabugosa1910, manuel1910 and lima1909 share no group with it.",
-   "as_of": "2026-11-27",
-   "access": "online",
-   "access_note": "online (backfilled 28 Oct 2026 from the entry: ...15; two telegrams, 'os documentos estão escritos em cifra'; scans online 27 Oct 2026 (WAINUT, PR #105; targets/hintze1903/): the tel...)",
-   "frame_check": {
-    "result": "confirmed",
-    "href": "https://digitarq.arquivos.pt/fileViewer/70a181c91c944a74bed573252735928b?isRepresentation=false&selectedFile=77220803&fileType=IMAGE",
-    "frame": "M15 m0001 (PT-TT-CAM-M15_m0001.jpg; unit has 4 files)",
-    "saw": "Telegram form addressed 'S. Maj.te la Reine de Portugal, a/bord du yacht Amelia, Naples', stamped URGENZA / Naples; body is 5-digit numeric code groups (about 6 lines visible, e.g. 80272 32840 65354), signed Hintze Ribeiro. No decode on the page. Portuguese/French service text.",
-    "note": "Only image 1 viewed; the 4 files of M15 were not all opened.",
-    "date": "2026-10-30",
-    "by": "claude frame check 02"
-   },
-   "vetting": {
-    "date": "2026-11-02",
-    "by": "claude vetting batch L02",
-    "seen": {
-     "kind": "scan",
-     "where": "https://digitarq.arquivos.pt/fileViewer/70a181c91c944a74bed573252735928b image m0001 (PT-TT-CAM-M15); opened by frame check 02, 30 Oct 2026; transcription in targets/hintze1903",
-     "extent": "29 five-digit groups on a stamped URGENZA telegram form, Lisbon to Naples, signed Hintze Ribeiro",
-     "cipher": "Numeric code telegram to the Queen on the yacht Amelia; the 11 May telegram of the same unit has its decode on the form, this 23 Apr one has none."
-    },
-    "prior_art": {
-     "decode": "Not on DECODE: known.py PT/TT/CAM, carlos1903, hintze1903, sabugosa1910 finds only the repo's targets.",
-     "tomokiyo": "Tomokiyo's Unsolved Historical Ciphers page (local copy unsolved.htm in the repo) grepped 2 Nov 2026: nothing Portuguese or on the Casa Real telegrams.",
-     "lasry": "No Lasry/GL.htm entry on Portuguese royal telegram codes found; web search (Portuguese) found no decipherment.",
-     "edition": "Web searches in Portuguese (Hintze Ribeiro Amelia 1903 with cifra/telegrama/codigo) returned no edition or study of these telegrams; DigitArq describes the unit as 'alguns documentos estao escritos em cifra' with no decode.",
-     "literature": "No literature on the Casa Real telegraph code found in four Portuguese searches (cifra Amelia 1903, Hintze/Sabugosa telegrama cifrado, Manuel II 1910 Bussaco codigo)."
-    },
-    "key_check": "targets/hintze1903: 24 values of a code ordered alphabetically within page blocks recovered from the 11 May telegram; only one group of the April telegram has a value, no group shared with Carlos's code. Applied there, reads nothing.",
-    "duplicates": "known.py PT/TT/CAM, Hintze, hintze1903 (2 Nov): the 11 May 1903 telegram (m0003) is written up separately; this April telegram is a different one.",
-    "verdict": "open"
-   },
-   "repository": "antt"
-  },
-  {
    "id": 407,
    "counted": true,
    "year": 1906,
@@ -6704,7 +6635,7 @@
    "shelfmark": "ANTT, Documentos de D. Carlos, D. Amélia e D. Manuel II, mct. 13 (PT/TT/CAM/M13)",
    "folio_note": "mct. 13; 4 letters, 3 telegrams; some in cipher; scans online",
    "cls": "C",
-   "status": "DigitArq: some documents in cipher; no decipherment noted. Digitised; not on DECODE. 27 Oct 2026 (WAINUT, PR #105; targets/manuel1910/): the three code telegrams are of 2 and 8 Aug 1910, Bussaco → Pena (Sintra) (m0015+m0017, m0019, m0021+m0022, 93 items); transcribed and dated, not read. No decode in M13, no codebook found; the code is not Sabugosa's. 23 Dec 2026: glossed telegrams in the same code in PT/TT/CAM/M05 (May 1910; joaocpst-code, issue #3316) give values for part of the groups; more glossed telegrams or the code book needed.",
+   "status": "DigitArq: some documents in cipher; no decipherment noted. Digitised; not on DECODE. 27 Oct 2026 (WAINUT, PR #105; targets/manuel1910/): the three code telegrams are of 2 and 8 Aug 1910, Bussaco → Pena (Sintra) (m0015+m0017, m0019, m0021+m0022, 93 items); transcribed and dated, not read. No decode in M13, no codebook found; the code is not Sabugosa's. 23 Dec 2026: glossed telegrams of March to May 1910 in the same code in PT/TT/CAM/M05, M07 and M08 (joaocpst-code, issue #3316) give a value for 29 of 83 five-figure groups; more glossed telegrams or the code book needed.",
    "why": "The young king's private cipher to his mother in the last years of the monarchy.",
    "importance": 3,
    "solvability": 4,
@@ -6724,8 +6655,8 @@
    "scored": "sweep",
    "as_of": "2026-11-27",
    "outcome": "attempted, open",
-   "known": "targets/manuel1910/ (WAINUT, PR #105, 27 Oct 2026; page manuel1910.html), class not read, 0 of 93 items: the cipher of this entry is only the three code telegrams of 2 and 8 Aug 1910, Bussaco to Pena (Sintra), 93 items, transcribed and dated; the four letters are in clear. No decode in M13 and no codebook found; Sabugosa's code does not fit.",
-   "open": "All 93 items of the three telegrams: blocker no key material (no decode in M13, no codebook found).",
+   "known": "targets/manuel1910/ (WAINUT, PR #105, 27 Oct 2026; page manuel1910.html), class not read; 29 of 83 five-figure groups have a value from other telegrams in the same code (joaocpst-code, issue #3316): the cipher of this entry is only the three code telegrams of 2 and 8 Aug 1910, Bussaco to Pena (Sintra), 93 items, transcribed and dated; the four letters are in clear. No decode in M13 and no codebook found; Sabugosa's code does not fit.",
+   "open": "The text of the three telegrams: 54 of 83 five-figure groups have no value. More telegrams of 1910 with the words written above the groups, or the code book, are needed.",
    "access": "online",
    "access_note": "online (backfilled 28 Oct 2026 from the entry: mct. 13; 4 letters, 3 telegrams; some in cipher; scans online DigitArq: some documents in cipher; no decipherment noted....)",
    "frame_check": {
@@ -6755,76 +6686,6 @@
     },
     "key_check": "targets/manuel1910: the code is not Sabugosa's (checked against the sabugosa1910 values, 52 values of a one-part code) and no codebook is held; no key applies.",
     "duplicates": "known.py PT/TT/CAM, manuel1910 (2 Nov): one unit, three telegrams; Sabugosa's May 1910 telegrams (M14) are in another unit, already read.",
-    "verdict": "open"
-   },
-   "repository": "antt"
-  },
-  {
-   "id": 410,
-   "counted": true,
-   "year": 1903,
-   "date": "13 May 1903",
-   "title": "Conde de Sabugosa → Queen Amélia, code telegram of 13 May 1903 (Lisbon → Paris), no decode",
-   "correspondents": "Conde de Sabugosa (Paris) -> Lisbon (header reads PARIS LISBOA)",
-   "place": "Lisbon → Paris",
-   "language": "Portuguese",
-   "region": "Portugal",
-   "period": "1901-1950",
-   "shelfmark": "ANTT, Documentos de D. Carlos, D. Amélia e D. Manuel II, mct. 14 (PT/TT/CAM/M14)",
-   "folio_note": "mct. 14; 4 letters, 4 telegrams; some in cipher; scans online",
-   "cls": "C",
-   "status": "27 Oct 2026 (WAINUT, PR #105; targets/sabugosa1910/): the unit holds telegrams of 13 May 1903, 24 Apr 1904 and 21 and 24 May 1910. The last three were read from decodes of the time in the same unit (m0008, m0005+m0004, m0009) and are written up; pairing gave 52 values of a one-part code. This one (m0014, 43 groups) has no decode; 6 groups have a value.",
-   "why": "The queen's household during the October 1910 revolution.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 2,
-   "score_note": "Scored from the archive description during the Oct 2026 Torre do Tombo sweep (research/torre_do_tombo/); not viewed",
-   "verify": "View the scans.",
-   "links": [
-    {
-     "label": "DigitArq PT/TT/CAM/M14",
-     "href": "https://digitarq.arquivos.pt/documentDetails/a71061e2ccac4d0db94101fcb8dfa192"
-    }
-   ],
-   "seen": "catalogue",
-   "source": "Arquivo Nacional Torre do Tombo (DigitArq) sweep",
-   "prior_art": "open (checked 26 Oct 2026: known.py (repo, DECODE, Cryptoole: no hit), web search).",
-   "ark": "",
-   "scored": "sweep",
-   "outcome": "attempted, open",
-   "known": "The unit's other telegrams (24 Apr 1904, 21 and 24 May 1910) are read from decodes of the time in targets/sabugosa1910/ (sabugosa1910.html, read in part, read from existing decipherment); pairing them gave 52 values of Sabugosa's alphabetical one-part code. In this telegram (m0014, 43 groups) 6 groups have a value from those decodes.",
-   "open": "m0014, 13 May 1903: 37 of 43 groups have no value; blocker: no key material (no decode in the unit, codebook not found, the alphabetical bounds do not fix a word).",
-   "as_of": "2026-11-27",
-   "access": "online",
-   "access_note": "online (backfilled 28 Oct 2026 from the entry: mct. 14; 4 letters, 4 telegrams; some in cipher; scans online 27 Oct 2026 (WAINUT, PR #105; targets/sabugosa1910/): the u...)",
-   "frame_check": {
-    "result": "confirmed",
-    "href": "https://digitarq.arquivos.pt/fileViewer/a71061e2ccac4d0db94101fcb8dfa192?isRepresentation=false&selectedFile=77220758&fileType=IMAGE",
-    "frame": "M14 m0014 (viewer has 17 files)",
-    "saw": "French-style telegram form on blue paper, 'S PARIS LISBOA 42 - 52 - 13 - 5 - 20 - HSR - AMPLIATION', then 5 lines of 5-digit code groups (23400 19482 20922 4978 12248 ...). No decipherment on the page. Language of text: numeric code.",
-    "note": "DIRECTION: this telegram reads PARIS to LISBOA, whereas the entry says Lisbon to Paris; date (13 May?) is only in the header numbers '13 - 5', not otherwise read. Other cipher frames in M14: m0010, m0012 (London to Nice, 24 May 1910, no. 160, stamped 24 MAI 1910) and m0013 are Portuguese telegram forms with 5-digit groups (1910 ones).",
-    "date": "2026-10-30",
-    "by": "claude frame check 02"
-   },
-   "note": "direction per the telegram header",
-   "vetting": {
-    "date": "2026-11-02",
-    "by": "claude vetting batch L02",
-    "seen": {
-     "kind": "scan",
-     "where": "https://digitarq.arquivos.pt/fileViewer/a71061e2ccac4d0db94101fcb8dfa192 image m0014 (PT-TT-CAM-M14); opened by frame check 02, 30 Oct 2026; transcription in targets/sabugosa1910",
-     "extent": "43 five-digit groups on 5 lines of a French-style telegram form headed 'S PARIS LISBOA 42 - 52 - 13 - 5 - 20'",
-     "cipher": "Numeric code telegram; the header reads Paris to Lisboa, 13 May, so the direction in the entry is reversed; no decode on the sheet."
-    },
-    "prior_art": {
-     "decode": "Not on DECODE: known.py PT/TT/CAM, carlos1903, hintze1903, sabugosa1910 finds only the repo's targets.",
-     "tomokiyo": "Tomokiyo's Unsolved Historical Ciphers page (local copy unsolved.htm in the repo) grepped 2 Nov 2026: nothing Portuguese or on the Casa Real telegrams.",
-     "lasry": "No Lasry/GL.htm entry on Portuguese royal telegram codes found; web search (Portuguese) found no decipherment.",
-     "edition": "Web searches in Portuguese (Sabugosa Amelia 1903 with cifra/telegrama/codigo) returned no edition or study of these telegrams; DigitArq describes the unit as 'alguns documentos estao escritos em cifra' with no decode.",
-     "literature": "No literature on the Casa Real telegraph code found in four Portuguese searches (cifra Amelia 1903, Hintze/Sabugosa telegrama cifrado, Manuel II 1910 Bussaco codigo)."
-    },
-    "key_check": "targets/sabugosa1910: 52 values of a one-part code from the three decoded Sabugosa telegrams of 1904 and 1910; only 6 groups of this 1903 telegram have a value, so it does not read. Codes of Carlos/Hintze/Manuel share no groups.",
-    "duplicates": "known.py PT/TT/CAM, Sabugosa, sabugosa1910 (2 Nov): the 1904 and May 1910 telegrams of the same unit are already read; this is a different telegram.",
     "verdict": "open"
    },
    "repository": "antt"
@@ -43490,7 +43351,7 @@
    "shelfmark": "CEHM-Carso, Fondo DLI (Archivo del General Bernardo Reyes), e.g. DLI.2.397.1 (26 Nov 1885), DLI.4.771.1 (17 Jul 1886), DLI.5.907.1-5.950.1 (eight, Oct 1886), DLI.10.1881.1, 10.1904.1, 10.1945.1 (1889), DLI.11.2057.1, DLI.12.2279.1-2399.1 (six, Jun-Jul 1890), DLI.13.2446.1-2466.1 (1890), DLI.14.2648.1 (1891), DLI.15.2807.1, 15.2821.1 (1891), DLI.19.3627.1 (1893), DLI.24.4649.1 (1895), DLI.26.5126.1 (1897), DLI.27.5326.1, 28.5445.1 (1898), DLI.29.5621.1 (1899), DLI.31.6043.1-6066.1 (Escudero 1891-92), DLI.35.6948.1, 35.6966.1 (1904), DLI.39.7706.1, 39.7720.1 (Jul 1909)",
    "folio_note": "One telegram each; the catalogue lists 52 untranslated cipher records in fondo DLI (list in cehm_sintraduccion.json), about 2,100 records typed \"telegrama cifrado\" in all, most with summaries",
    "cls": "A",
-   "status": "Nine telegrams of 1886 (DLI.4.771.1, DLI.5.907.1-950.1) worked in targets/diaz1886 (15 Dec 2026): a partial key rebuilt from related telegrams; 950 read, 907 in part, the other seven only in fragments. 17 Dec 2026 (PR #2588, Feng-Yi (Hamilton) Wang, agp1p7): 25 telegrams of 1889-1909 (DLI.10.1881.1 to DLI.39.7720.1) decoded with the same table, 1,234 of 1,495 groups, 1,321 with 61 proposed values; draft readings, strict count 676 of 904 cipher words (a word resting on a proposed value is a hole), no reading review yet, so none is counted as read (targets/diaz1886/agp1p7_extension_1889_1909/). Four telegrams of the run in other tables (DLI.25.4925.1, 28.5406.1, 34.6603.1, 34.6727.1) moved to a separate lead under the one-key rule (research/issue_leads_2026-12-17_diaz1886_altkeys/). The rest of the run (Escudero 1891-92, 1897-1899 and others) untouched; DLI.2.397.1 (1885) has Houtrouw's pilot only. CEHM records them 'Sin traducción'.",
+   "status": "Nine telegrams of 1886 (DLI.4.771.1, DLI.5.907.1-950.1) worked in targets/diaz1886 (15 Dec 2026): a partial key rebuilt from related telegrams; 950 read, 907 in part, the other seven only in fragments. 17 Dec 2026 (PR #2588, Feng-Yi (Hamilton) Wang, agp1p7): 25 telegrams of 1889-1909 (DLI.10.1881.1 to DLI.39.7720.1) decoded with the same table, 1,234 of 1,495 groups, 1,321 with 61 proposed values; draft readings, strict count 676 of 904 cipher words (a word resting on a proposed value is a hole), no reading review yet, so none is counted as read (targets/diaz1886/agp1p7_extension_1889_1909/). Four telegrams of the run in other tables (DLI.25.4925.1, 28.5406.1, 34.6603.1, 34.6727.1) moved to a separate lead under the one-key rule (research/issue_leads_2026-12-17_diaz1886_altkeys/). The rest of the run (Escudero 1891-92, 1897-1899 and others) untouched; DLI.2.397.1 (1885) has Houtrouw's pilot only. CEHM records them 'Sin traducción'. DLI.28.5406.1 is Limantour's telegram of 7 December 1898, not one of Díaz: its clear text is on file (DLI.28.5409.1; CDLIV.1a.1883.43.11371), and its key is rebuilt in targets/limantour1898 (PR #3405).",
    "why": "Díaz's direct orders to his northern proconsul across 25 years (Coahuila 1885-86, the Garza revolt 1891-92, the Reyes crisis of July 1909); the untranslated ones are exactly those whose content is unknown.",
    "importance": 3,
    "solvability": 4,
@@ -73492,68 +73353,6 @@
    "scored": "vetted"
   },
   {
-   "id": 2413,
-   "counted": true,
-   "year": 1450,
-   "date": "15th century (DECODE gives the placeholder 1450)",
-   "title": "Sforza chancery letters in cipher, ASMi Carteggio Sforzesco cart. 1597, sign family E3 (R5457)",
-   "correspondents": "unknown (Sforza ambassadors and agents → the Duke of Milan, to be identified from addresses)",
-   "place": "unknown",
-   "language": "Italian",
-   "region": "Italy",
-   "period": "15th century",
-   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 (Chiavi e cifrari), nos. 157 (DECODE R5457)",
-   "folio_note": "One letter (about 500 signs) in geometric signs with clear Italian words between the runs, its own alphabet within the old family E.",
-   "cls": "A",
-   "status": "Split from 2403 on 7 Nov 2026 after the sign reader (targets/sforza1597/signreader.py v2) clustered the glyphs of R5433, R5435, R5437, R5443, R5444, R5445, R5457 and R5467 together: cluster-share cosines R5437/R5443/R5444/R5467 0.79-0.89 (R5445 0.64-0.77), R5433/R5435 0.73, R5457 0.37-0.59 with all others. Three alphabets, taken as three keys; clustering evidence only. Solver test on the first group (about 1,800 signs incl. clear-text handwriting, CTTS Italian, period corpus): 10.64 M against 10.99 M shuffled, no signal. Split from catalogue 1310 on 6 Nov 2026 (targets/sforza1597/): the 59 cart. 1597 cipher records are not one cipher. Grouped here by sign hand on the full-page DECODE PDFs; the groups are a proxy for keys, not proven keys, and may split further once a key sheet is matched. DECODE: status N/A, no metadata, no decipherment on the leaves.",
-   "why": "A large body of unread 15th-century Milanese diplomatic ciphers filed with the keys that should read them.",
-   "importance": 4,
-   "solvability": 4,
-   "difficulty": 3,
-   "score_note": "Scored from full-page PDFs of every record in the family, viewed 6 Nov 2026 (targets/sforza1597/)",
-   "verify": "Compare with the geometric key sheets in nos. 1-114 (Cosimo, Antonio, Lancelotto, Raphael de Pugnellis and others); the clear words are cribs. Sibling pool: catalogue 1311 (cart. 1598 and 1591).",
-   "links": [
-    {
-     "label": "DECODE R5457",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/5457"
-    }
-   ],
-   "seen": "image",
-   "source": "DECODE Venice/Milan sweep",
-   "prior_art": "open (checked 6 Nov 2026: DECODE N/A, no reading found in web search, Cerioni 1970 edits the keys only; the Milan inventory was not retrievable)",
-   "decode_ids": [
-    5457
-   ],
-   "needs_archive_scan": "no",
-   "access_note": "scans on DECODE (free login)",
-   "ark": "",
-   "access": "online",
-   "vetting_note": "Vetted 6 Nov 2026 on full DECODE PDFs (account cookie): ciphertext seen, all 115 cart. 1597 key sheets viewed, prior art searched; no key matched to this family yet.",
-   "vetting": {
-    "date": "2026-11-06",
-    "by": "claude, split of catalogue 1310 and vetting pass",
-    "seen": {
-     "kind": "scan",
-     "where": "DECODE R5457: full-resolution PDFs viewed and processed 6-7 Nov 2026",
-     "extent": "One letter (about 500 signs) in geometric signs with clear Italian words between the runs, its own alphabet within the old family E.",
-     "cipher": "Sign-cipher text on the leaf; no decipherment written on or with it (the clear-text leaves in the box, R5421, R5423, R5468, are letters, not decipherments)."
-    },
-    "prior_art": {
-     "decode": "DECODE R5380-R5474 (owner Mark Knowles): status N/A, no metadata, no decipherment on the leaves or records; opened 6 Nov 2026 with the account cookie. Not Decrypted or Partially decrypted.",
-     "tomokiyo": "Not found: web searches of 6 Nov 2026 (Sforza cart. 1597, Chiavi e cifrari; Tomokiyo, Sforza, Simonetta) returned only Simonetta's rules, the Tranchedino codex and Cipher Mysteries pages; no reading of these letters.",
-     "lasry": "No Lasry reading of cart. 1597 letters found (web search 6 Nov 2026; his Sforza work is on BnF ital. 1583, repo targets/it1583, a different box).",
-     "edition": "Cerioni, La diplomazia sforzesca nella seconda meta del Quattrocento e i suoi cifrari segreti (1970), edits the keys and uses the 'Chiavi e cifrari' series (scatt. 1591, 1597-1598); no edition or reading of these cipher letters known. Not seen here.",
-     "literature": "Pelling, Cipher Mysteries 28 Jun 2011 ('Milanese enciphered letters: call for help') names scatt. 1597-1598 as a possible home of Sforza cipher letters, unconfirmed, and reports no reading; Meister 1902 cites 'Pot. Est. Cifre' bundles, not these. The Archivio di Stato di Milano inventory (Potenze sovrane e altre voci, VS 2-1) could not be fetched on 6 Nov 2026 (connection reset), so its description of cart. 1597 is unchecked."
-    },
-    "key_check": "All 115 key sheets of the same cartella (DECODE R5301-R5414, R5469-R5471) fetched and viewed as contact sheets (headers and alphabets) on 6 Nov 2026. They are copies of Sforza chancery keys of the 1450s-1480s headed with correspondent names (Cosimo de Medici, Ottone del Carretto, Bartolomeo da Recanati, Matteo di Capua 1461, Prothonotario Trincio, Francesco Tranchedino and others): a letter alphabet with homophones, doubled letters, nulls, a nomenclator list and in places a syllable table, all in geometric bar-and-cross signs. None uses the Greek-looking signs of the R5425-R5430 and cursive-letter families; for the geometric families a shape-by-shape match to a named key has not been made, so none is claimed.",
-    "duplicates": "Split from catalogue 1310 (retired). DECODE R5380-R5474 are in no other entry; known.py not rerun for the split. Sforza ciphers of BnF ital. 1583 (targets/it1583, visconti1446, tranchedini1446) use different alphabets and are separate entries.",
-    "verdict": "open",
-    "key_in_volume": "cart. 1597 nos. 1-114 and 169-171 (DECODE R5301-R5414, R5469-R5471); all viewed, none matched or tested against these letters yet."
-   },
-   "repository": "asmi",
-   "scored": "vetted"
-  },
-  {
    "id": 2415,
    "counted": true,
    "region": "Low Countries",
@@ -78588,7 +78387,7 @@
    "scored": "vetted",
    "repository": "rigsarkivet",
    "outcome": "attempted, open: deciphered in part (targets/juel1647)",
-   "known": "targets/juel1647/ (juel1647.html, read in part, key recovered based on adjacent plaintext): the p. 5 entries in the 8-64 table read in part, 17 of 37 = 45.9% with codes as holes; the p. 115 entry in Vibe's old cipher moved to targets/vibejuel1649/ (vibejuel1649.html, read in part, 76.7%). The p. 6 entry was first tested against Vibe's old cipher and new alphabet, the 8-64 table with shifts and plain rank ciphers: none gives Danish. On 22 Dec 2026 Hannibal Sehested's key (PR #3063) gave 5 of its 7 words and codes (71.4%).",
+   "known": "targets/juel1647/ (juel1647.html, read in part, key recovered based on adjacent plaintext): the p. 5 entries in the 8-64 table read in part, 21 of 37 = 56.8% with codes as holes (corrected key of three alphabets, PR #3403, 23 Dec 2026; 26 of 44 = 59.1% with p. 6); the p. 115 entry in Vibe's old cipher moved to targets/vibejuel1649/ (vibejuel1649.html, read in part, 76.7%). The p. 6 entry was first tested against Vibe's old cipher and new alphabet, the 8-64 table with shifts and plain rank ciphers: none gives Danish. On 22 Dec 2026 Hannibal Sehested's key (PR #3063) gave 5 of its 7 words and codes (71.4%).",
    "open": "Codes 66 and 60 of p. 6, whose figures could be the letters bb and bo (targets/juel1647).",
    "as_of": "2026-11-27"
   },
@@ -80889,13 +80688,13 @@
    "counted": true,
    "year": 1450,
    "date": "15th century (DECODE placeholder 1450)",
-   "title": "Sforza chancery letters in cipher, ASMi Carteggio Sforzesco cart. 1598, sign family Z (38 records)",
+   "title": "Sforza chancery letters in cipher, ASMi Carteggio Sforzesco cart. 1598, sign family Z (35 records)",
    "correspondents": "unknown",
    "place": "unknown",
    "language": "Italian",
    "region": "Italy",
    "period": "15th century",
-   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 (cart. 1591 where marked), nos. 1591 no. 63, 1591 no. 64, 2, 6, 27, 58, 59, 10, 15, 18, 34, 35, 36, 52, 53, 57, 60, 62, 64, 65, 66, 69, 70, 71, 72, 73, 74, 75, 76, 80, 84, 86, 93, 96, 97, 106, 111, 113 (DECODE R5297, R5298, R5476, R5480, R5501, R5532, R5533, R5484, R5489, R5492, R5508, R5509, R5510, R5526, R5527, R5531, R5534, R5536, R5538, R5539, R5540, R5543, R5544, R5545, R5546, R5547, R5548, R5549, R5550, R5554, R5558, R5560, R5567, R5570, R5571, R5580, R5585, R5587)",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 (cart. 1591 where marked), nos. 1591 no. 63, 1591 no. 64, 2, 6, 27, 58, 59, 10, 15, 18, 34, 35, 36, 52, 53, 57, 60, 62, 64, 65, 66, 69, 71, 72, 74, 76, 80, 84, 86, 93, 96, 97, 106, 111, 113 (DECODE R5297, R5298, R5476, R5480, R5501, R5532, R5533, R5484, R5489, R5492, R5508, R5509, R5510, R5526, R5527, R5531, R5534, R5536, R5538, R5539, R5540, R5543, R5545, R5546, R5548, R5550, R5554, R5558, R5560, R5567, R5570, R5571, R5580, R5585, R5587)",
    "folio_note": "Sign hand: single letters each in a sign hand not matched to another letter of the box (numerals, Greek-like, geometric and pseudo-Latin hands). Many interleave clear Italian or Latin with cipher runs (R5297, R5510, R5531, R5534, R5536, R5543, R5567).",
    "cls": "A",
    "status": "Split from catalogue 1311 on 14 Nov 2026 (targets/sforza1598/): the 110 cart. 1598/1591 cipher records are not one cipher. Grouped here by sign hand on 110-dpi text strips of the DECODE PDFs; R5481, R5483, R5494, R5525, R5552, R5557, R5566, R5569, R5578 are clear or nearly clear leaves and are left out; the groups are a proxy for keys, not proven keys, and may split further once a key sheet is matched. DECODE: status N/A, no metadata, no decipherment on the leaves.",
@@ -80949,12 +80748,9 @@
     5539,
     5540,
     5543,
-    5544,
     5545,
     5546,
-    5547,
     5548,
-    5549,
     5550,
     5554,
     5558,
@@ -80969,9 +80765,9 @@
    "needs_archive_scan": "no",
    "access_note": "scans on DECODE (free login)",
    "ark": "",
-   "known": "Nothing read. prabal-rje recovered keys from the ciphertext alone and decoded R5297 pp. 1-2, R5480, R5509, R5533 pp. 1-2 and R5543 p. 2 (PR #825, 20 Nov 2026; targets/sforza1598/outside_prabal-rje_2026-11-19/): decoded, not read. Our own decoder reproduces his decodes; no key sheet or clear text checks the keys. The key table of R5297 p. 1 is taken from his own frozen read, so its agreement with it does not test the key.",
-   "open": "A reading in sentences (the decodes have no word division). The other 33 records of this group are not covered. His rows were not compared with the images. His French for R5533 and R5543 is not checked.",
-   "as_of": "2026-11-20",
+   "known": "Nothing read. prabal-rje recovered keys from the ciphertext alone and decoded R5297 pp. 1-2, R5480, R5509, R5533 pp. 1-2 and R5543 p. 2 (PR #825, 20 Nov 2026; targets/sforza1598/outside_prabal-rje_2026-11-19/): decoded, not read. Our own decoder reproduces his decodes; no key sheet or clear text checks the keys. The key table of R5297 p. 1 is taken from his own frozen read, so its agreement with it does not test the key. R5544, R5547 and R5549 were taken out on 23 Dec 2026: deciphered by Mikael Hammarlind (targets/savona1478 and targets/fregoso1478). They are in two different ciphers, so the group is not one key.",
+   "open": "A reading in sentences (the decodes have no word division). The other 30 records of this group are not covered. His rows were not compared with the images. His French for R5533 and R5543 is not checked.",
+   "as_of": "2026-12-23",
    "access": "online",
    "vetting_note": "Blocked: DECODE records (cart. 1598/1591) need login; no other image source. 'Da cifra' leaf unverified.",
    "vetting": {
@@ -80979,8 +80775,8 @@
     "by": "claude, split of catalogue 1311",
     "seen": {
      "kind": "scan",
-     "where": "DECODE R5297, R5298, R5476, R5480, R5501, R5532, R5533, R5484, R5489, R5492, R5508, R5509, R5510, R5526, R5527, R5531, R5534, R5536, R5538, R5539, R5540, R5543, R5544, R5545, R5546, R5547, R5548, R5549, R5550, R5554, R5558, R5560, R5567, R5570, R5571, R5580, R5585, R5587: full-resolution PDFs fetched and viewed 14 Nov 2026 (login cookie)",
-     "extent": "38 records, 38 letters or slips of 1-4 pp.; single letters each in a sign hand not matched to another letter of the box (numerals, Greek-like, geometric and pseudo-Latin hands)",
+     "where": "DECODE R5297, R5298, R5476, R5480, R5501, R5532, R5533, R5484, R5489, R5492, R5508, R5509, R5510, R5526, R5527, R5531, R5534, R5536, R5538, R5539, R5540, R5543, R5545, R5546, R5548, R5550, R5554, R5558, R5560, R5567, R5570, R5571, R5580, R5585, R5587: full-resolution PDFs fetched and viewed 14 Nov 2026 (login cookie)",
+     "extent": "35 records, 35 letters or slips of 1-4 pp.; single letters each in a sign hand not matched to another letter of the box (numerals, Greek-like, geometric and pseudo-Latin hands)",
      "cipher": "Sign-cipher text on the leaf; no decipherment written on or with it (the clear leaves in the box are letters, not decipherments; the Da cifra reading of the vetting note was not confirmed)."
     },
     "prior_art": {
@@ -85873,6 +85669,9 @@
   },
   {
    "id": 2884,
+   "outcome": "closed, not a cipher: a tally of sums in Coptic numerals, read by Alan Elbaum (PGP 33913, 2026; targets/tsk2424/)",
+   "known": "Alan Elbaum's digital edition on the Princeton Geniza Project (2026) reads the leaf as ten rows of amounts in Coptic numerals with their sums in the margin; the photograph is upside down. Checked 23 Dec 2026: all ten rows add up exactly.",
+   "open": "Nothing.",
    "counted": true,
    "year": 1200,
    "date": "undated Geniza fragment (PGP gives no date; paper)",
@@ -118724,6 +118523,9 @@
   },
   {
    "id": 3855,
+   "outcome": "not a cipher: Hebrew letters seen turned top to bottom (23 Dec 2026, targets/tsk2437/)",
+   "known": "Flipped top to bottom the signs are semi-square Hebrew read right to left, as the Princeton Geniza Project had suspected (mirror-image Hebrew). Single words only: Israel, 'from their limbs', 'the plague of the Egyptians', perhaps 'their lips'. Two model readers without our words agree on the script and on 'Israel'; no Hebraist has checked it.",
+   "open": "The running text and its source: a reader of Geniza Hebrew.",
    "counted": true,
    "seen": "image",
    "source": "Thorough Geniza sweep 25 Nov 2026 (PGP metadata dump + CUDL IIIF)",
@@ -147712,834 +147514,6 @@
    "ark": "",
    "scored": "vetted",
    "repository": "bl"
-  },
-  {
-   "id": 4509,
-   "counted": true,
-   "year": 1913,
-   "date": "24 February 1913",
-   "title": "Costa Cabral, Governador Civil de Évora, numeric cipher telegram to the Interior Minister, 24 February 1913",
-   "correspondents": "Costa Cabral, Governador Civil de Évora → Ministro do Interior, Lisbon",
-   "place": "Évora",
-   "language": "Portuguese",
-   "region": "Portugal",
-   "period": "1901-1950",
-   "shelfmark": "FMSMB / Casa Comum, Arquivo Rodrigo José Rodrigues, 09515.007.003",
-   "folio_note": "All 4 viewer pages examined, including continuations and reverses. Two handwritten fronts with many five-digit groups mixed with Portuguese, about thirteen body lines in all; Costa Cabral signature. Both reverses lack a decipherment; one has address and docket, the other is blank.",
-   "cls": "C",
-   "status": "Substantial numeric code groups remain without an accompanying reading in the inspected telegram. No complete published reading was identified in the recorded searches.",
-   "why": "A precisely dated Portuguese governmental telegram with directly visible numeric code passages amid clear text.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Readable public scans, clear connecting text and related same-office telegrams support comparison; no assigned codebook has been located.",
-   "verify": "Transcribe the numeric groups and compare Interior Ministry and civil-governor codebooks, neighboring telegrams and any separate decipherment files. Check the date figures against the docket where qualified.",
-   "access": "online",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "source": "FMSMB / Casa Comum public viewer and item metadata, 09515.007.003",
-   "links": [
-    {
-     "label": "Original telegram, all pages",
-     "href": "https://casacomum.org/visualizador?cota=09515.007.003"
-    },
-    {
-     "label": "Archive cipher search and item metadata",
-     "href": "https://casacomum.org/pesqArquivo?termo=cifrado&nResult=100&pag=1"
-    }
-   ],
-   "vetting": {
-    "date": "2026-12-06",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://casacomum.org/visualizador?cota=09515.007.003",
-     "extent": "All 4 viewer pages examined, including continuations and reverses. Two handwritten fronts with many five-digit groups mixed with Portuguese, about thirteen body lines in all; Costa Cabral signature. Both reverses lack a decipherment; one has address and docket, the other is blank.",
-     "cipher": "Five-digit numeric groups mixed with clear Portuguese. No continuous or interlinear decipherment of the target groups appears on the inspected pages. Two handwritten fronts with many five-digit groups mixed with Portuguese, about thirteen body lines in all; Costa Cabral signature. Both reverses lack a decipherment; one has address and docket, the other is blank."
-    },
-    "prior_art": {
-     "decode": "Public DECODE searches by Costa Cabral and the 1913 Portuguese telegram context did not identify an exact target witness or reading.",
-     "tomokiyo": "Cryptiana searches by Rodrigo José Rodrigues, 1913 and Portuguese governor telegrams found no exact reading of this series.",
-     "lasry": "Searches combining Rodrigues, 1913, cipher and Lasry, and correspondent cipher queries, returned no exact complete reading.",
-     "edition": "Public searches by the Rodrigo José Rodrigues archive, the 09515.007 shelfmark stem, Costa Cabral, João Maria da Costa, Vilhena, 1913 and the rural congress located archive descriptions and historical context, but no complete reading of the target numeric passages. No complete edition of this telegram series was identified; unindexed publications remain a limitation.",
-     "literature": "Public searches by the Rodrigo José Rodrigues archive, the 09515.007 shelfmark stem, Costa Cabral, João Maria da Costa, Vilhena, 1913 and the rural congress located archive descriptions and historical context, but no complete reading of the target numeric passages. No complete edition of this telegram series was identified; unindexed publications remain a limitation."
-    },
-    "key_check": "No codebook assigned to this specific 1913 governor-to-Interior route was located. The five-digit groups suggest a code vocabulary, but the exact system has not been established or tested. Clear words and repeated groups are research aids, not a decipherment.",
-    "duplicates": "No Casa Comum cota or Rodrigo José Rodrigues 09515.007 witness existed in the catalogue or leads before this pass. The twelve inspected telegrams differ in date, sender, clear clauses or numeric payload; continuation sheets and reverses count together as one case. Porto police wire 09516.022.001 was held for its extensive glosses.",
-    "searches": [
-     {
-      "query": "\"09515.007\" tradução decifração; \"Rodrigo José Rodrigues\" telegramas cifrados",
-      "result": "Public searches by the Rodrigo José Rodrigues archive, the 09515.007 shelfmark stem, Costa Cabral, João Maria da Costa, Vilhena, 1913 and the rural congress located archive descriptions and historical context, but no complete reading of the target numeric passages. No complete edition of this telegram series was identified; unindexed publications remain a limitation."
-     },
-     {
-      "query": "\"Costa Cabral\" \"1913\" cifra; \"João Maria da Costa\" cifra decifração; Vilhena Beja 1913 telegrama",
-      "result": "Archive descriptions and unrelated historical results; no complete reading of the inspected numeric passages identified."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
-   "id": 4510,
-   "counted": true,
-   "year": 1913,
-   "date": "26 March 1913",
-   "title": "Costa Cabral, Governador Civil de Évora, numeric cipher telegram to the Interior Minister, 26 March 1913",
-   "correspondents": "Costa Cabral, Governador Civil de Évora → Ministro do Interior, Lisbon",
-   "place": "Évora",
-   "language": "Portuguese",
-   "region": "Portugal",
-   "period": "1901-1950",
-   "shelfmark": "FMSMB / Casa Comum, Arquivo Rodrigo José Rodrigues, 09515.007.004",
-   "folio_note": "All 3 viewer pages examined, including continuations and reverses. Numerous five-digit groups on first front followed by a clear report on a Borba arrest. Second scan is the final clear continuation and Costa Cabral signature; third scan has only the postal reverse. No decipherment accompanies the groups.",
-   "cls": "C",
-   "status": "Substantial numeric code groups remain without an accompanying reading in the inspected telegram. No complete published reading was identified in the recorded searches.",
-   "why": "A precisely dated Portuguese governmental telegram with directly visible numeric code passages amid clear text.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Readable public scans, clear connecting text and related same-office telegrams support comparison; no assigned codebook has been located.",
-   "verify": "Transcribe the numeric groups and compare Interior Ministry and civil-governor codebooks, neighboring telegrams and any separate decipherment files. Check the date figures against the docket where qualified.",
-   "access": "online",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "source": "FMSMB / Casa Comum public viewer and item metadata, 09515.007.004",
-   "links": [
-    {
-     "label": "Original telegram, all pages",
-     "href": "https://casacomum.org/visualizador?cota=09515.007.004"
-    },
-    {
-     "label": "Archive cipher search and item metadata",
-     "href": "https://casacomum.org/pesqArquivo?termo=cifrado&nResult=100&pag=1"
-    }
-   ],
-   "vetting": {
-    "date": "2026-12-06",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://casacomum.org/visualizador?cota=09515.007.004",
-     "extent": "All 3 viewer pages examined, including continuations and reverses. Numerous five-digit groups on first front followed by a clear report on a Borba arrest. Second scan is the final clear continuation and Costa Cabral signature; third scan has only the postal reverse. No decipherment accompanies the groups.",
-     "cipher": "Five-digit numeric groups mixed with clear Portuguese. No continuous or interlinear decipherment of the target groups appears on the inspected pages. Numerous five-digit groups on first front followed by a clear report on a Borba arrest. Second scan is the final clear continuation and Costa Cabral signature; third scan has only the postal reverse. No decipherment accompanies the groups."
-    },
-    "prior_art": {
-     "decode": "Public DECODE searches by Costa Cabral and the 1913 Portuguese telegram context did not identify an exact target witness or reading.",
-     "tomokiyo": "Cryptiana searches by Rodrigo José Rodrigues, 1913 and Portuguese governor telegrams found no exact reading of this series.",
-     "lasry": "Searches combining Rodrigues, 1913, cipher and Lasry, and correspondent cipher queries, returned no exact complete reading.",
-     "edition": "Public searches by the Rodrigo José Rodrigues archive, the 09515.007 shelfmark stem, Costa Cabral, João Maria da Costa, Vilhena, 1913 and the rural congress located archive descriptions and historical context, but no complete reading of the target numeric passages. No complete edition of this telegram series was identified; unindexed publications remain a limitation.",
-     "literature": "Public searches by the Rodrigo José Rodrigues archive, the 09515.007 shelfmark stem, Costa Cabral, João Maria da Costa, Vilhena, 1913 and the rural congress located archive descriptions and historical context, but no complete reading of the target numeric passages. No complete edition of this telegram series was identified; unindexed publications remain a limitation."
-    },
-    "key_check": "No codebook assigned to this specific 1913 governor-to-Interior route was located. The five-digit groups suggest a code vocabulary, but the exact system has not been established or tested. Clear words and repeated groups are research aids, not a decipherment.",
-    "duplicates": "No Casa Comum cota or Rodrigo José Rodrigues 09515.007 witness existed in the catalogue or leads before this pass. The twelve inspected telegrams differ in date, sender, clear clauses or numeric payload; continuation sheets and reverses count together as one case. Porto police wire 09516.022.001 was held for its extensive glosses.",
-    "searches": [
-     {
-      "query": "\"09515.007\" tradução decifração; \"Rodrigo José Rodrigues\" telegramas cifrados",
-      "result": "Public searches by the Rodrigo José Rodrigues archive, the 09515.007 shelfmark stem, Costa Cabral, João Maria da Costa, Vilhena, 1913 and the rural congress located archive descriptions and historical context, but no complete reading of the target numeric passages. No complete edition of this telegram series was identified; unindexed publications remain a limitation."
-     },
-     {
-      "query": "\"Costa Cabral\" \"1913\" cifra; \"João Maria da Costa\" cifra decifração; Vilhena Beja 1913 telegrama",
-      "result": "Archive descriptions and unrelated historical results; no complete reading of the inspected numeric passages identified."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
-   "id": 4511,
-   "counted": true,
-   "year": 1913,
-   "date": "27 March 1913",
-   "title": "José de Vilhena, Governador Civil de Beja, numeric cipher telegram to the Interior Minister, 27 March 1913",
-   "correspondents": "José de Vilhena, Governador Civil de Beja → Ministro do Interior, Lisbon",
-   "place": "Beja",
-   "language": "Portuguese",
-   "region": "Portugal",
-   "period": "1901-1950",
-   "shelfmark": "FMSMB / Casa Comum, Arquivo Rodrigo José Rodrigues, 09515.007.006",
-   "folio_note": "All 2 viewer pages examined, including continuations and reverses. About six lines of five-digit groups mixed with clear connecting words, signed José Gomes de Vilhena. Verso blank except docket and stamps.",
-   "cls": "C",
-   "status": "Substantial numeric code groups remain without an accompanying reading in the inspected telegram. No complete published reading was identified in the recorded searches.",
-   "why": "A precisely dated Portuguese governmental telegram with directly visible numeric code passages amid clear text.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Readable public scans, clear connecting text and related same-office telegrams support comparison; no assigned codebook has been located.",
-   "verify": "Transcribe the numeric groups and compare Interior Ministry and civil-governor codebooks, neighboring telegrams and any separate decipherment files. Check the date figures against the docket where qualified.",
-   "access": "online",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "source": "FMSMB / Casa Comum public viewer and item metadata, 09515.007.006",
-   "links": [
-    {
-     "label": "Original telegram, all pages",
-     "href": "https://casacomum.org/visualizador?cota=09515.007.006"
-    },
-    {
-     "label": "Archive cipher search and item metadata",
-     "href": "https://casacomum.org/pesqArquivo?termo=cifrado&nResult=100&pag=1"
-    }
-   ],
-   "vetting": {
-    "date": "2026-12-06",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://casacomum.org/visualizador?cota=09515.007.006",
-     "extent": "All 2 viewer pages examined, including continuations and reverses. About six lines of five-digit groups mixed with clear connecting words, signed José Gomes de Vilhena. Verso blank except docket and stamps.",
-     "cipher": "Five-digit numeric groups mixed with clear Portuguese. No continuous or interlinear decipherment of the target groups appears on the inspected pages. About six lines of five-digit groups mixed with clear connecting words, signed José Gomes de Vilhena. Verso blank except docket and stamps."
-    },
-    "prior_art": {
-     "decode": "Public DECODE searches by Costa Cabral and the 1913 Portuguese telegram context did not identify an exact target witness or reading.",
-     "tomokiyo": "Cryptiana searches by Rodrigo José Rodrigues, 1913 and Portuguese governor telegrams found no exact reading of this series.",
-     "lasry": "Searches combining Rodrigues, 1913, cipher and Lasry, and correspondent cipher queries, returned no exact complete reading.",
-     "edition": "Public searches by the Rodrigo José Rodrigues archive, the 09515.007 shelfmark stem, Costa Cabral, João Maria da Costa, Vilhena, 1913 and the rural congress located archive descriptions and historical context, but no complete reading of the target numeric passages. No complete edition of this telegram series was identified; unindexed publications remain a limitation.",
-     "literature": "Public searches by the Rodrigo José Rodrigues archive, the 09515.007 shelfmark stem, Costa Cabral, João Maria da Costa, Vilhena, 1913 and the rural congress located archive descriptions and historical context, but no complete reading of the target numeric passages. No complete edition of this telegram series was identified; unindexed publications remain a limitation."
-    },
-    "key_check": "No codebook assigned to this specific 1913 governor-to-Interior route was located. The five-digit groups suggest a code vocabulary, but the exact system has not been established or tested. Clear words and repeated groups are research aids, not a decipherment.",
-    "duplicates": "No Casa Comum cota or Rodrigo José Rodrigues 09515.007 witness existed in the catalogue or leads before this pass. The twelve inspected telegrams differ in date, sender, clear clauses or numeric payload; continuation sheets and reverses count together as one case. Porto police wire 09516.022.001 was held for its extensive glosses.",
-    "searches": [
-     {
-      "query": "\"09515.007\" tradução decifração; \"Rodrigo José Rodrigues\" telegramas cifrados",
-      "result": "Public searches by the Rodrigo José Rodrigues archive, the 09515.007 shelfmark stem, Costa Cabral, João Maria da Costa, Vilhena, 1913 and the rural congress located archive descriptions and historical context, but no complete reading of the target numeric passages. No complete edition of this telegram series was identified; unindexed publications remain a limitation."
-     },
-     {
-      "query": "\"Costa Cabral\" \"1913\" cifra; \"João Maria da Costa\" cifra decifração; Vilhena Beja 1913 telegrama",
-      "result": "Archive descriptions and unrelated historical results; no complete reading of the inspected numeric passages identified."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
-   "id": 4512,
-   "counted": true,
-   "year": 1913,
-   "date": "27 March 1913",
-   "title": "João Maria da Costa, Governador Civil de Santarém, numeric cipher telegram to the Interior Minister, 27 March 1913",
-   "correspondents": "João Maria da Costa, Governador Civil de Santarém → Ministro do Interior, Lisbon",
-   "place": "Santarém",
-   "language": "Portuguese",
-   "region": "Portugal",
-   "period": "1901-1950",
-   "shelfmark": "FMSMB / Casa Comum, Arquivo Rodrigo José Rodrigues, 09515.007.007",
-   "folio_note": "All 2 viewer pages examined, including continuations and reverses. About eleven ticker-tape lines densely mixing five-digit code groups with clear Portuguese. João Maria da Costa signature; reverse only address, docket and stamp.",
-   "cls": "C",
-   "status": "Substantial numeric code groups remain without an accompanying reading in the inspected telegram. No complete published reading was identified in the recorded searches.",
-   "why": "A precisely dated Portuguese governmental telegram with directly visible numeric code passages amid clear text.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Readable public scans, clear connecting text and related same-office telegrams support comparison; no assigned codebook has been located.",
-   "verify": "Transcribe the numeric groups and compare Interior Ministry and civil-governor codebooks, neighboring telegrams and any separate decipherment files. Check the date figures against the docket where qualified.",
-   "access": "online",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "source": "FMSMB / Casa Comum public viewer and item metadata, 09515.007.007",
-   "links": [
-    {
-     "label": "Original telegram, all pages",
-     "href": "https://casacomum.org/visualizador?cota=09515.007.007"
-    },
-    {
-     "label": "Archive cipher search and item metadata",
-     "href": "https://casacomum.org/pesqArquivo?termo=cifrado&nResult=100&pag=1"
-    }
-   ],
-   "vetting": {
-    "date": "2026-12-06",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://casacomum.org/visualizador?cota=09515.007.007",
-     "extent": "All 2 viewer pages examined, including continuations and reverses. About eleven ticker-tape lines densely mixing five-digit code groups with clear Portuguese. João Maria da Costa signature; reverse only address, docket and stamp.",
-     "cipher": "Five-digit numeric groups mixed with clear Portuguese. No continuous or interlinear decipherment of the target groups appears on the inspected pages. About eleven ticker-tape lines densely mixing five-digit code groups with clear Portuguese. João Maria da Costa signature; reverse only address, docket and stamp."
-    },
-    "prior_art": {
-     "decode": "Public DECODE searches by Costa Cabral and the 1913 Portuguese telegram context did not identify an exact target witness or reading.",
-     "tomokiyo": "Cryptiana searches by Rodrigo José Rodrigues, 1913 and Portuguese governor telegrams found no exact reading of this series.",
-     "lasry": "Searches combining Rodrigues, 1913, cipher and Lasry, and correspondent cipher queries, returned no exact complete reading.",
-     "edition": "Public searches by the Rodrigo José Rodrigues archive, the 09515.007 shelfmark stem, Costa Cabral, João Maria da Costa, Vilhena, 1913 and the rural congress located archive descriptions and historical context, but no complete reading of the target numeric passages. No complete edition of this telegram series was identified; unindexed publications remain a limitation.",
-     "literature": "Public searches by the Rodrigo José Rodrigues archive, the 09515.007 shelfmark stem, Costa Cabral, João Maria da Costa, Vilhena, 1913 and the rural congress located archive descriptions and historical context, but no complete reading of the target numeric passages. No complete edition of this telegram series was identified; unindexed publications remain a limitation."
-    },
-    "key_check": "No codebook assigned to this specific 1913 governor-to-Interior route was located. The five-digit groups suggest a code vocabulary, but the exact system has not been established or tested. Clear words and repeated groups are research aids, not a decipherment.",
-    "duplicates": "No Casa Comum cota or Rodrigo José Rodrigues 09515.007 witness existed in the catalogue or leads before this pass. The twelve inspected telegrams differ in date, sender, clear clauses or numeric payload; continuation sheets and reverses count together as one case. Porto police wire 09516.022.001 was held for its extensive glosses.",
-    "searches": [
-     {
-      "query": "\"09515.007\" tradução decifração; \"Rodrigo José Rodrigues\" telegramas cifrados",
-      "result": "Public searches by the Rodrigo José Rodrigues archive, the 09515.007 shelfmark stem, Costa Cabral, João Maria da Costa, Vilhena, 1913 and the rural congress located archive descriptions and historical context, but no complete reading of the target numeric passages. No complete edition of this telegram series was identified; unindexed publications remain a limitation."
-     },
-     {
-      "query": "\"Costa Cabral\" \"1913\" cifra; \"João Maria da Costa\" cifra decifração; Vilhena Beja 1913 telegrama",
-      "result": "Archive descriptions and unrelated historical results; no complete reading of the inspected numeric passages identified."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
-   "id": 4513,
-   "counted": true,
-   "year": 1913,
-   "date": "28 March 1913",
-   "title": "Costa Cabral, Governador Civil de Évora, numeric cipher telegram to the Interior Minister, 28 March 1913",
-   "correspondents": "Costa Cabral, Governador Civil de Évora → Ministro do Interior, Lisbon",
-   "place": "Évora",
-   "language": "Portuguese",
-   "region": "Portugal",
-   "period": "1901-1950",
-   "shelfmark": "FMSMB / Casa Comum, Arquivo Rodrigo José Rodrigues, 09515.007.008",
-   "folio_note": "All 2 viewer pages examined, including continuations and reverses. Five ticker-tape body lines with numerous five-digit groups amid clear Portuguese; clear Costa Cabral signature and a separate administrative note below. Reverse has only stamps, addressee and docket.",
-   "cls": "C",
-   "status": "Substantial numeric code groups remain without an accompanying reading in the inspected telegram. No complete published reading was identified in the recorded searches.",
-   "why": "A precisely dated Portuguese governmental telegram with directly visible numeric code passages amid clear text.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Readable public scans, clear connecting text and related same-office telegrams support comparison; no assigned codebook has been located.",
-   "verify": "Transcribe the numeric groups and compare Interior Ministry and civil-governor codebooks, neighboring telegrams and any separate decipherment files. Check the date figures against the docket where qualified.",
-   "access": "online",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "source": "FMSMB / Casa Comum public viewer and item metadata, 09515.007.008",
-   "links": [
-    {
-     "label": "Original telegram, all pages",
-     "href": "https://casacomum.org/visualizador?cota=09515.007.008"
-    },
-    {
-     "label": "Archive cipher search and item metadata",
-     "href": "https://casacomum.org/pesqArquivo?termo=cifrado&nResult=100&pag=1"
-    }
-   ],
-   "vetting": {
-    "date": "2026-12-06",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://casacomum.org/visualizador?cota=09515.007.008",
-     "extent": "All 2 viewer pages examined, including continuations and reverses. Five ticker-tape body lines with numerous five-digit groups amid clear Portuguese; clear Costa Cabral signature and a separate administrative note below. Reverse has only stamps, addressee and docket.",
-     "cipher": "Five-digit numeric groups mixed with clear Portuguese. No continuous or interlinear decipherment of the target groups appears on the inspected pages. Five ticker-tape body lines with numerous five-digit groups amid clear Portuguese; clear Costa Cabral signature and a separate administrative note below. Reverse has only stamps, addressee and docket."
-    },
-    "prior_art": {
-     "decode": "Public DECODE searches by Costa Cabral and the 1913 Portuguese telegram context did not identify an exact target witness or reading.",
-     "tomokiyo": "Cryptiana searches by Rodrigo José Rodrigues, 1913 and Portuguese governor telegrams found no exact reading of this series.",
-     "lasry": "Searches combining Rodrigues, 1913, cipher and Lasry, and correspondent cipher queries, returned no exact complete reading.",
-     "edition": "Public searches by the Rodrigo José Rodrigues archive, the 09515.007 shelfmark stem, Costa Cabral, João Maria da Costa, Vilhena, 1913 and the rural congress located archive descriptions and historical context, but no complete reading of the target numeric passages. No complete edition of this telegram series was identified; unindexed publications remain a limitation.",
-     "literature": "Public searches by the Rodrigo José Rodrigues archive, the 09515.007 shelfmark stem, Costa Cabral, João Maria da Costa, Vilhena, 1913 and the rural congress located archive descriptions and historical context, but no complete reading of the target numeric passages. No complete edition of this telegram series was identified; unindexed publications remain a limitation."
-    },
-    "key_check": "No codebook assigned to this specific 1913 governor-to-Interior route was located. The five-digit groups suggest a code vocabulary, but the exact system has not been established or tested. Clear words and repeated groups are research aids, not a decipherment.",
-    "duplicates": "No Casa Comum cota or Rodrigo José Rodrigues 09515.007 witness existed in the catalogue or leads before this pass. The twelve inspected telegrams differ in date, sender, clear clauses or numeric payload; continuation sheets and reverses count together as one case. Porto police wire 09516.022.001 was held for its extensive glosses.",
-    "searches": [
-     {
-      "query": "\"09515.007\" tradução decifração; \"Rodrigo José Rodrigues\" telegramas cifrados",
-      "result": "Public searches by the Rodrigo José Rodrigues archive, the 09515.007 shelfmark stem, Costa Cabral, João Maria da Costa, Vilhena, 1913 and the rural congress located archive descriptions and historical context, but no complete reading of the target numeric passages. No complete edition of this telegram series was identified; unindexed publications remain a limitation."
-     },
-     {
-      "query": "\"Costa Cabral\" \"1913\" cifra; \"João Maria da Costa\" cifra decifração; Vilhena Beja 1913 telegrama",
-      "result": "Archive descriptions and unrelated historical results; no complete reading of the inspected numeric passages identified."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
-   "id": 4514,
-   "counted": true,
-   "year": 1913,
-   "date": "29 March 1913",
-   "title": "Costa Cabral, Governador Civil de Évora, numeric cipher telegram to the Interior Minister, 29 March 1913",
-   "correspondents": "Costa Cabral, Governador Civil de Évora → Ministro do Interior, Lisbon",
-   "place": "Évora",
-   "language": "Portuguese",
-   "region": "Portugal",
-   "period": "1901-1950",
-   "shelfmark": "FMSMB / Casa Comum, Arquivo Rodrigo José Rodrigues, 09515.007.009",
-   "folio_note": "All 2 viewer pages examined, including continuations and reverses. About five body lines mixing five-digit groups with clear Portuguese; Costa Cabral signature. Reverse blank apart from postal and docket marks.",
-   "cls": "C",
-   "status": "Substantial numeric code groups remain without an accompanying reading in the inspected telegram. No complete published reading was identified in the recorded searches.",
-   "why": "A precisely dated Portuguese governmental telegram with directly visible numeric code passages amid clear text.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Readable public scans, clear connecting text and related same-office telegrams support comparison; no assigned codebook has been located.",
-   "verify": "Transcribe the numeric groups and compare Interior Ministry and civil-governor codebooks, neighboring telegrams and any separate decipherment files. Check the date figures against the docket where qualified.",
-   "access": "online",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "source": "FMSMB / Casa Comum public viewer and item metadata, 09515.007.009",
-   "links": [
-    {
-     "label": "Original telegram, all pages",
-     "href": "https://casacomum.org/visualizador?cota=09515.007.009"
-    },
-    {
-     "label": "Archive cipher search and item metadata",
-     "href": "https://casacomum.org/pesqArquivo?termo=cifrado&nResult=100&pag=1"
-    }
-   ],
-   "vetting": {
-    "date": "2026-12-06",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://casacomum.org/visualizador?cota=09515.007.009",
-     "extent": "All 2 viewer pages examined, including continuations and reverses. About five body lines mixing five-digit groups with clear Portuguese; Costa Cabral signature. Reverse blank apart from postal and docket marks.",
-     "cipher": "Five-digit numeric groups mixed with clear Portuguese. No continuous or interlinear decipherment of the target groups appears on the inspected pages. About five body lines mixing five-digit groups with clear Portuguese; Costa Cabral signature. Reverse blank apart from postal and docket marks."
-    },
-    "prior_art": {
-     "decode": "Public DECODE searches by Costa Cabral and the 1913 Portuguese telegram context did not identify an exact target witness or reading.",
-     "tomokiyo": "Cryptiana searches by Rodrigo José Rodrigues, 1913 and Portuguese governor telegrams found no exact reading of this series.",
-     "lasry": "Searches combining Rodrigues, 1913, cipher and Lasry, and correspondent cipher queries, returned no exact complete reading.",
-     "edition": "Public searches by the Rodrigo José Rodrigues archive, the 09515.007 shelfmark stem, Costa Cabral, João Maria da Costa, Vilhena, 1913 and the rural congress located archive descriptions and historical context, but no complete reading of the target numeric passages. No complete edition of this telegram series was identified; unindexed publications remain a limitation.",
-     "literature": "Public searches by the Rodrigo José Rodrigues archive, the 09515.007 shelfmark stem, Costa Cabral, João Maria da Costa, Vilhena, 1913 and the rural congress located archive descriptions and historical context, but no complete reading of the target numeric passages. No complete edition of this telegram series was identified; unindexed publications remain a limitation."
-    },
-    "key_check": "No codebook assigned to this specific 1913 governor-to-Interior route was located. The five-digit groups suggest a code vocabulary, but the exact system has not been established or tested. Clear words and repeated groups are research aids, not a decipherment.",
-    "duplicates": "No Casa Comum cota or Rodrigo José Rodrigues 09515.007 witness existed in the catalogue or leads before this pass. The twelve inspected telegrams differ in date, sender, clear clauses or numeric payload; continuation sheets and reverses count together as one case. Porto police wire 09516.022.001 was held for its extensive glosses.",
-    "searches": [
-     {
-      "query": "\"09515.007\" tradução decifração; \"Rodrigo José Rodrigues\" telegramas cifrados",
-      "result": "Public searches by the Rodrigo José Rodrigues archive, the 09515.007 shelfmark stem, Costa Cabral, João Maria da Costa, Vilhena, 1913 and the rural congress located archive descriptions and historical context, but no complete reading of the target numeric passages. No complete edition of this telegram series was identified; unindexed publications remain a limitation."
-     },
-     {
-      "query": "\"Costa Cabral\" \"1913\" cifra; \"João Maria da Costa\" cifra decifração; Vilhena Beja 1913 telegrama",
-      "result": "Archive descriptions and unrelated historical results; no complete reading of the inspected numeric passages identified."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
-   "id": 4515,
-   "counted": true,
-   "year": 1913,
-   "date": "30 March 1913",
-   "title": "Costa Cabral, Governador Civil de Évora, numeric cipher telegram to the Interior Minister, 30 March 1913",
-   "correspondents": "Costa Cabral, Governador Civil de Évora → Ministro do Interior, Lisbon",
-   "place": "Évora",
-   "language": "Portuguese",
-   "region": "Portugal",
-   "period": "1901-1950",
-   "shelfmark": "FMSMB / Casa Comum, Arquivo Rodrigo José Rodrigues, 09515.007.010",
-   "folio_note": "All 2 viewer pages examined, including continuations and reverses. About six body lines mixing five-digit groups and clear Portuguese, signed Costa Cabral; no interlinear reading. Reverse blank except address, docket and stamps.",
-   "cls": "C",
-   "status": "Substantial numeric code groups remain without an accompanying reading in the inspected telegram. No complete published reading was identified in the recorded searches.",
-   "why": "A precisely dated Portuguese governmental telegram with directly visible numeric code passages amid clear text.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Readable public scans, clear connecting text and related same-office telegrams support comparison; no assigned codebook has been located.",
-   "verify": "Transcribe the numeric groups and compare Interior Ministry and civil-governor codebooks, neighboring telegrams and any separate decipherment files. Check the date figures against the docket where qualified.",
-   "access": "online",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "source": "FMSMB / Casa Comum public viewer and item metadata, 09515.007.010",
-   "links": [
-    {
-     "label": "Original telegram, all pages",
-     "href": "https://casacomum.org/visualizador?cota=09515.007.010"
-    },
-    {
-     "label": "Archive cipher search and item metadata",
-     "href": "https://casacomum.org/pesqArquivo?termo=cifrado&nResult=100&pag=1"
-    }
-   ],
-   "vetting": {
-    "date": "2026-12-06",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://casacomum.org/visualizador?cota=09515.007.010",
-     "extent": "All 2 viewer pages examined, including continuations and reverses. About six body lines mixing five-digit groups and clear Portuguese, signed Costa Cabral; no interlinear reading. Reverse blank except address, docket and stamps.",
-     "cipher": "Five-digit numeric groups mixed with clear Portuguese. No continuous or interlinear decipherment of the target groups appears on the inspected pages. About six body lines mixing five-digit groups and clear Portuguese, signed Costa Cabral; no interlinear reading. Reverse blank except address, docket and stamps."
-    },
-    "prior_art": {
-     "decode": "Public DECODE searches by Costa Cabral and the 1913 Portuguese telegram context did not identify an exact target witness or reading.",
-     "tomokiyo": "Cryptiana searches by Rodrigo José Rodrigues, 1913 and Portuguese governor telegrams found no exact reading of this series.",
-     "lasry": "Searches combining Rodrigues, 1913, cipher and Lasry, and correspondent cipher queries, returned no exact complete reading.",
-     "edition": "Public searches by the Rodrigo José Rodrigues archive, the 09515.007 shelfmark stem, Costa Cabral, João Maria da Costa, Vilhena, 1913 and the rural congress located archive descriptions and historical context, but no complete reading of the target numeric passages. No complete edition of this telegram series was identified; unindexed publications remain a limitation.",
-     "literature": "Public searches by the Rodrigo José Rodrigues archive, the 09515.007 shelfmark stem, Costa Cabral, João Maria da Costa, Vilhena, 1913 and the rural congress located archive descriptions and historical context, but no complete reading of the target numeric passages. No complete edition of this telegram series was identified; unindexed publications remain a limitation."
-    },
-    "key_check": "No codebook assigned to this specific 1913 governor-to-Interior route was located. The five-digit groups suggest a code vocabulary, but the exact system has not been established or tested. Clear words and repeated groups are research aids, not a decipherment.",
-    "duplicates": "No Casa Comum cota or Rodrigo José Rodrigues 09515.007 witness existed in the catalogue or leads before this pass. The twelve inspected telegrams differ in date, sender, clear clauses or numeric payload; continuation sheets and reverses count together as one case. Porto police wire 09516.022.001 was held for its extensive glosses.",
-    "searches": [
-     {
-      "query": "\"09515.007\" tradução decifração; \"Rodrigo José Rodrigues\" telegramas cifrados",
-      "result": "Public searches by the Rodrigo José Rodrigues archive, the 09515.007 shelfmark stem, Costa Cabral, João Maria da Costa, Vilhena, 1913 and the rural congress located archive descriptions and historical context, but no complete reading of the target numeric passages. No complete edition of this telegram series was identified; unindexed publications remain a limitation."
-     },
-     {
-      "query": "\"Costa Cabral\" \"1913\" cifra; \"João Maria da Costa\" cifra decifração; Vilhena Beja 1913 telegrama",
-      "result": "Archive descriptions and unrelated historical results; no complete reading of the inspected numeric passages identified."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
-   "id": 4516,
-   "counted": true,
-   "year": 1913,
-   "date": "1 April 1913 (catalogue/receipt date)",
-   "title": "João Maria da Costa, Governador Civil de Santarém, numeric cipher telegram to the Interior Minister, 1 April 1913 (catalogue/receipt date)",
-   "correspondents": "João Maria da Costa, Governador Civil de Santarém → Ministro do Interior, Lisbon",
-   "place": "Santarém",
-   "language": "Portuguese",
-   "region": "Portugal",
-   "period": "1901-1950",
-   "shelfmark": "FMSMB / Casa Comum, Arquivo Rodrigo José Rodrigues, 09515.007.011",
-   "folio_note": "All 2 viewer pages examined, including continuations and reverses. Two ticker-tape body lines with roughly nine numeric code groups amid clear text; João Maria da Costa signature. Reverse only routing, docket and stamp. The routing/date figures need transcription before fixing a transmission day.",
-   "cls": "C",
-   "status": "Substantial numeric code groups remain without an accompanying reading in the inspected telegram. No complete published reading was identified in the recorded searches.",
-   "why": "A precisely dated Portuguese governmental telegram with directly visible numeric code passages amid clear text.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Readable public scans, clear connecting text and related same-office telegrams support comparison; no assigned codebook has been located.",
-   "verify": "Transcribe the numeric groups and compare Interior Ministry and civil-governor codebooks, neighboring telegrams and any separate decipherment files. Check the date figures against the docket where qualified.",
-   "access": "online",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "source": "FMSMB / Casa Comum public viewer and item metadata, 09515.007.011",
-   "links": [
-    {
-     "label": "Original telegram, all pages",
-     "href": "https://casacomum.org/visualizador?cota=09515.007.011"
-    },
-    {
-     "label": "Archive cipher search and item metadata",
-     "href": "https://casacomum.org/pesqArquivo?termo=cifrado&nResult=100&pag=1"
-    }
-   ],
-   "vetting": {
-    "date": "2026-12-06",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://casacomum.org/visualizador?cota=09515.007.011",
-     "extent": "All 2 viewer pages examined, including continuations and reverses. Two ticker-tape body lines with roughly nine numeric code groups amid clear text; João Maria da Costa signature. Reverse only routing, docket and stamp. The routing/date figures need transcription before fixing a transmission day.",
-     "cipher": "Five-digit numeric groups mixed with clear Portuguese. No continuous or interlinear decipherment of the target groups appears on the inspected pages. Two ticker-tape body lines with roughly nine numeric code groups amid clear text; João Maria da Costa signature. Reverse only routing, docket and stamp. The routing/date figures need transcription before fixing a transmission day."
-    },
-    "prior_art": {
-     "decode": "Public DECODE searches by Costa Cabral and the 1913 Portuguese telegram context did not identify an exact target witness or reading.",
-     "tomokiyo": "Cryptiana searches by Rodrigo José Rodrigues, 1913 and Portuguese governor telegrams found no exact reading of this series.",
-     "lasry": "Searches combining Rodrigues, 1913, cipher and Lasry, and correspondent cipher queries, returned no exact complete reading.",
-     "edition": "Public searches by the Rodrigo José Rodrigues archive, the 09515.007 shelfmark stem, Costa Cabral, João Maria da Costa, Vilhena, 1913 and the rural congress located archive descriptions and historical context, but no complete reading of the target numeric passages. No complete edition of this telegram series was identified; unindexed publications remain a limitation.",
-     "literature": "Public searches by the Rodrigo José Rodrigues archive, the 09515.007 shelfmark stem, Costa Cabral, João Maria da Costa, Vilhena, 1913 and the rural congress located archive descriptions and historical context, but no complete reading of the target numeric passages. No complete edition of this telegram series was identified; unindexed publications remain a limitation."
-    },
-    "key_check": "No codebook assigned to this specific 1913 governor-to-Interior route was located. The five-digit groups suggest a code vocabulary, but the exact system has not been established or tested. Clear words and repeated groups are research aids, not a decipherment.",
-    "duplicates": "No Casa Comum cota or Rodrigo José Rodrigues 09515.007 witness existed in the catalogue or leads before this pass. The twelve inspected telegrams differ in date, sender, clear clauses or numeric payload; continuation sheets and reverses count together as one case. Porto police wire 09516.022.001 was held for its extensive glosses.",
-    "searches": [
-     {
-      "query": "\"09515.007\" tradução decifração; \"Rodrigo José Rodrigues\" telegramas cifrados",
-      "result": "Public searches by the Rodrigo José Rodrigues archive, the 09515.007 shelfmark stem, Costa Cabral, João Maria da Costa, Vilhena, 1913 and the rural congress located archive descriptions and historical context, but no complete reading of the target numeric passages. No complete edition of this telegram series was identified; unindexed publications remain a limitation."
-     },
-     {
-      "query": "\"Costa Cabral\" \"1913\" cifra; \"João Maria da Costa\" cifra decifração; Vilhena Beja 1913 telegrama",
-      "result": "Archive descriptions and unrelated historical results; no complete reading of the inspected numeric passages identified."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
-   "id": 4517,
-   "counted": true,
-   "year": 1913,
-   "date": "1 April 1913",
-   "title": "Costa Cabral, Governador Civil de Évora, numeric cipher telegram to the Interior Minister, 1 April 1913",
-   "correspondents": "Costa Cabral, Governador Civil de Évora → Ministro do Interior, Lisbon",
-   "place": "Évora",
-   "language": "Portuguese",
-   "region": "Portugal",
-   "period": "1901-1950",
-   "shelfmark": "FMSMB / Casa Comum, Arquivo Rodrigo José Rodrigues, 09515.007.012",
-   "folio_note": "All 4 viewer pages examined, including continuations and reverses. Mixed clear text and numerous five-digit groups on p.1; short coded continuation and Costa Cabral signature on p.3. Red instruction Para decifrar on first front; no continuous reading. Reverses p.2 and p.4 blank except docket and stamps.",
-   "cls": "C",
-   "status": "Substantial numeric code groups remain without an accompanying reading in the inspected telegram. No complete published reading was identified in the recorded searches.",
-   "why": "A precisely dated Portuguese governmental telegram with directly visible numeric code passages amid clear text.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Readable public scans, clear connecting text and related same-office telegrams support comparison; no assigned codebook has been located.",
-   "verify": "Transcribe the numeric groups and compare Interior Ministry and civil-governor codebooks, neighboring telegrams and any separate decipherment files. Check the date figures against the docket where qualified.",
-   "access": "online",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "source": "FMSMB / Casa Comum public viewer and item metadata, 09515.007.012",
-   "links": [
-    {
-     "label": "Original telegram, all pages",
-     "href": "https://casacomum.org/visualizador?cota=09515.007.012"
-    },
-    {
-     "label": "Archive cipher search and item metadata",
-     "href": "https://casacomum.org/pesqArquivo?termo=cifrado&nResult=100&pag=1"
-    }
-   ],
-   "vetting": {
-    "date": "2026-12-06",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://casacomum.org/visualizador?cota=09515.007.012",
-     "extent": "All 4 viewer pages examined, including continuations and reverses. Mixed clear text and numerous five-digit groups on p.1; short coded continuation and Costa Cabral signature on p.3. Red instruction Para decifrar on first front; no continuous reading. Reverses p.2 and p.4 blank except docket and stamps.",
-     "cipher": "Five-digit numeric groups mixed with clear Portuguese. No continuous or interlinear decipherment of the target groups appears on the inspected pages. Mixed clear text and numerous five-digit groups on p.1; short coded continuation and Costa Cabral signature on p.3. Red instruction Para decifrar on first front; no continuous reading. Reverses p.2 and p.4 blank except docket and stamps."
-    },
-    "prior_art": {
-     "decode": "Public DECODE searches by Costa Cabral and the 1913 Portuguese telegram context did not identify an exact target witness or reading.",
-     "tomokiyo": "Cryptiana searches by Rodrigo José Rodrigues, 1913 and Portuguese governor telegrams found no exact reading of this series.",
-     "lasry": "Searches combining Rodrigues, 1913, cipher and Lasry, and correspondent cipher queries, returned no exact complete reading.",
-     "edition": "Public searches by the Rodrigo José Rodrigues archive, the 09515.007 shelfmark stem, Costa Cabral, João Maria da Costa, Vilhena, 1913 and the rural congress located archive descriptions and historical context, but no complete reading of the target numeric passages. No complete edition of this telegram series was identified; unindexed publications remain a limitation.",
-     "literature": "Public searches by the Rodrigo José Rodrigues archive, the 09515.007 shelfmark stem, Costa Cabral, João Maria da Costa, Vilhena, 1913 and the rural congress located archive descriptions and historical context, but no complete reading of the target numeric passages. No complete edition of this telegram series was identified; unindexed publications remain a limitation."
-    },
-    "key_check": "No codebook assigned to this specific 1913 governor-to-Interior route was located. The five-digit groups suggest a code vocabulary, but the exact system has not been established or tested. Clear words and repeated groups are research aids, not a decipherment.",
-    "duplicates": "No Casa Comum cota or Rodrigo José Rodrigues 09515.007 witness existed in the catalogue or leads before this pass. The twelve inspected telegrams differ in date, sender, clear clauses or numeric payload; continuation sheets and reverses count together as one case. Porto police wire 09516.022.001 was held for its extensive glosses.",
-    "searches": [
-     {
-      "query": "\"09515.007\" tradução decifração; \"Rodrigo José Rodrigues\" telegramas cifrados",
-      "result": "Public searches by the Rodrigo José Rodrigues archive, the 09515.007 shelfmark stem, Costa Cabral, João Maria da Costa, Vilhena, 1913 and the rural congress located archive descriptions and historical context, but no complete reading of the target numeric passages. No complete edition of this telegram series was identified; unindexed publications remain a limitation."
-     },
-     {
-      "query": "\"Costa Cabral\" \"1913\" cifra; \"João Maria da Costa\" cifra decifração; Vilhena Beja 1913 telegrama",
-      "result": "Archive descriptions and unrelated historical results; no complete reading of the inspected numeric passages identified."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
-   "id": 4518,
-   "counted": true,
-   "year": 1913,
-   "date": "2 April 1913",
-   "title": "José Joaquim Gomes de Vilhena, Governador Civil de Beja, numeric cipher telegram to the Interior Minister, 2 April 1913",
-   "correspondents": "José Joaquim Gomes de Vilhena, Governador Civil de Beja → Ministro do Interior, Lisbon",
-   "place": "Beja",
-   "language": "Portuguese",
-   "region": "Portugal",
-   "period": "1901-1950",
-   "shelfmark": "FMSMB / Casa Comum, Arquivo Rodrigo José Rodrigues, 09515.007.013",
-   "folio_note": "All 4 viewer pages examined, including continuations and reverses. Two fronts with extensive five-digit code groups among clear Portuguese, about thirteen body lines in total; numbered continuation signed by the substitute Beja governor José Joaquim Gomes de Vilhena. Both reverses blank except address, docket and stamps.",
-   "cls": "C",
-   "status": "Substantial numeric code groups remain without an accompanying reading in the inspected telegram. No complete published reading was identified in the recorded searches.",
-   "why": "A precisely dated Portuguese governmental telegram with directly visible numeric code passages amid clear text.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Readable public scans, clear connecting text and related same-office telegrams support comparison; no assigned codebook has been located.",
-   "verify": "Transcribe the numeric groups and compare Interior Ministry and civil-governor codebooks, neighboring telegrams and any separate decipherment files. Check the date figures against the docket where qualified.",
-   "access": "online",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "source": "FMSMB / Casa Comum public viewer and item metadata, 09515.007.013",
-   "links": [
-    {
-     "label": "Original telegram, all pages",
-     "href": "https://casacomum.org/visualizador?cota=09515.007.013"
-    },
-    {
-     "label": "Archive cipher search and item metadata",
-     "href": "https://casacomum.org/pesqArquivo?termo=cifrado&nResult=100&pag=1"
-    }
-   ],
-   "vetting": {
-    "date": "2026-12-06",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://casacomum.org/visualizador?cota=09515.007.013",
-     "extent": "All 4 viewer pages examined, including continuations and reverses. Two fronts with extensive five-digit code groups among clear Portuguese, about thirteen body lines in total; numbered continuation signed by the substitute Beja governor José Joaquim Gomes de Vilhena. Both reverses blank except address, docket and stamps.",
-     "cipher": "Five-digit numeric groups mixed with clear Portuguese. No continuous or interlinear decipherment of the target groups appears on the inspected pages. Two fronts with extensive five-digit code groups among clear Portuguese, about thirteen body lines in total; numbered continuation signed by the substitute Beja governor José Joaquim Gomes de Vilhena. Both reverses blank except address, docket and stamps."
-    },
-    "prior_art": {
-     "decode": "Public DECODE searches by Costa Cabral and the 1913 Portuguese telegram context did not identify an exact target witness or reading.",
-     "tomokiyo": "Cryptiana searches by Rodrigo José Rodrigues, 1913 and Portuguese governor telegrams found no exact reading of this series.",
-     "lasry": "Searches combining Rodrigues, 1913, cipher and Lasry, and correspondent cipher queries, returned no exact complete reading.",
-     "edition": "Public searches by the Rodrigo José Rodrigues archive, the 09515.007 shelfmark stem, Costa Cabral, João Maria da Costa, Vilhena, 1913 and the rural congress located archive descriptions and historical context, but no complete reading of the target numeric passages. No complete edition of this telegram series was identified; unindexed publications remain a limitation.",
-     "literature": "Public searches by the Rodrigo José Rodrigues archive, the 09515.007 shelfmark stem, Costa Cabral, João Maria da Costa, Vilhena, 1913 and the rural congress located archive descriptions and historical context, but no complete reading of the target numeric passages. No complete edition of this telegram series was identified; unindexed publications remain a limitation."
-    },
-    "key_check": "No codebook assigned to this specific 1913 governor-to-Interior route was located. The five-digit groups suggest a code vocabulary, but the exact system has not been established or tested. Clear words and repeated groups are research aids, not a decipherment.",
-    "duplicates": "No Casa Comum cota or Rodrigo José Rodrigues 09515.007 witness existed in the catalogue or leads before this pass. The twelve inspected telegrams differ in date, sender, clear clauses or numeric payload; continuation sheets and reverses count together as one case. Porto police wire 09516.022.001 was held for its extensive glosses.",
-    "searches": [
-     {
-      "query": "\"09515.007\" tradução decifração; \"Rodrigo José Rodrigues\" telegramas cifrados",
-      "result": "Public searches by the Rodrigo José Rodrigues archive, the 09515.007 shelfmark stem, Costa Cabral, João Maria da Costa, Vilhena, 1913 and the rural congress located archive descriptions and historical context, but no complete reading of the target numeric passages. No complete edition of this telegram series was identified; unindexed publications remain a limitation."
-     },
-     {
-      "query": "\"Costa Cabral\" \"1913\" cifra; \"João Maria da Costa\" cifra decifração; Vilhena Beja 1913 telegrama",
-      "result": "Archive descriptions and unrelated historical results; no complete reading of the inspected numeric passages identified."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
-   "id": 4519,
-   "counted": true,
-   "year": 1913,
-   "date": "4 April 1913",
-   "title": "Costa Cabral, Governador Civil de Évora, numeric cipher telegram to the Interior Minister, 4 April 1913",
-   "correspondents": "Costa Cabral, Governador Civil de Évora → Ministro do Interior, Lisbon",
-   "place": "Évora",
-   "language": "Portuguese",
-   "region": "Portugal",
-   "period": "1901-1950",
-   "shelfmark": "FMSMB / Casa Comum, Arquivo Rodrigo José Rodrigues, 09515.007.018",
-   "folio_note": "All 2 viewer pages examined, including continuations and reverses. About four lines of five-digit groups mixed with clear Portuguese, signed Costa Cabral. Verso blank except docket and stamps.",
-   "cls": "C",
-   "status": "Substantial numeric code groups remain without an accompanying reading in the inspected telegram. No complete published reading was identified in the recorded searches.",
-   "why": "A precisely dated Portuguese governmental telegram with directly visible numeric code passages amid clear text.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Readable public scans, clear connecting text and related same-office telegrams support comparison; no assigned codebook has been located.",
-   "verify": "Transcribe the numeric groups and compare Interior Ministry and civil-governor codebooks, neighboring telegrams and any separate decipherment files. Check the date figures against the docket where qualified.",
-   "access": "online",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "source": "FMSMB / Casa Comum public viewer and item metadata, 09515.007.018",
-   "links": [
-    {
-     "label": "Original telegram, all pages",
-     "href": "https://casacomum.org/visualizador?cota=09515.007.018"
-    },
-    {
-     "label": "Archive cipher search and item metadata",
-     "href": "https://casacomum.org/pesqArquivo?termo=cifrado&nResult=100&pag=1"
-    }
-   ],
-   "vetting": {
-    "date": "2026-12-06",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://casacomum.org/visualizador?cota=09515.007.018",
-     "extent": "All 2 viewer pages examined, including continuations and reverses. About four lines of five-digit groups mixed with clear Portuguese, signed Costa Cabral. Verso blank except docket and stamps.",
-     "cipher": "Five-digit numeric groups mixed with clear Portuguese. No continuous or interlinear decipherment of the target groups appears on the inspected pages. About four lines of five-digit groups mixed with clear Portuguese, signed Costa Cabral. Verso blank except docket and stamps."
-    },
-    "prior_art": {
-     "decode": "Public DECODE searches by Costa Cabral and the 1913 Portuguese telegram context did not identify an exact target witness or reading.",
-     "tomokiyo": "Cryptiana searches by Rodrigo José Rodrigues, 1913 and Portuguese governor telegrams found no exact reading of this series.",
-     "lasry": "Searches combining Rodrigues, 1913, cipher and Lasry, and correspondent cipher queries, returned no exact complete reading.",
-     "edition": "Public searches by the Rodrigo José Rodrigues archive, the 09515.007 shelfmark stem, Costa Cabral, João Maria da Costa, Vilhena, 1913 and the rural congress located archive descriptions and historical context, but no complete reading of the target numeric passages. No complete edition of this telegram series was identified; unindexed publications remain a limitation.",
-     "literature": "Public searches by the Rodrigo José Rodrigues archive, the 09515.007 shelfmark stem, Costa Cabral, João Maria da Costa, Vilhena, 1913 and the rural congress located archive descriptions and historical context, but no complete reading of the target numeric passages. No complete edition of this telegram series was identified; unindexed publications remain a limitation."
-    },
-    "key_check": "No codebook assigned to this specific 1913 governor-to-Interior route was located. The five-digit groups suggest a code vocabulary, but the exact system has not been established or tested. Clear words and repeated groups are research aids, not a decipherment.",
-    "duplicates": "No Casa Comum cota or Rodrigo José Rodrigues 09515.007 witness existed in the catalogue or leads before this pass. The twelve inspected telegrams differ in date, sender, clear clauses or numeric payload; continuation sheets and reverses count together as one case. Porto police wire 09516.022.001 was held for its extensive glosses.",
-    "searches": [
-     {
-      "query": "\"09515.007\" tradução decifração; \"Rodrigo José Rodrigues\" telegramas cifrados",
-      "result": "Public searches by the Rodrigo José Rodrigues archive, the 09515.007 shelfmark stem, Costa Cabral, João Maria da Costa, Vilhena, 1913 and the rural congress located archive descriptions and historical context, but no complete reading of the target numeric passages. No complete edition of this telegram series was identified; unindexed publications remain a limitation."
-     },
-     {
-      "query": "\"Costa Cabral\" \"1913\" cifra; \"João Maria da Costa\" cifra decifração; Vilhena Beja 1913 telegrama",
-      "result": "Archive descriptions and unrelated historical results; no complete reading of the inspected numeric passages identified."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
-   "id": 4520,
-   "counted": true,
-   "year": 1913,
-   "date": "5 April 1913",
-   "title": "Costa Cabral, Governador Civil de Évora, numeric cipher telegram to the Interior Minister, 5 April 1913",
-   "correspondents": "Costa Cabral, Governador Civil de Évora → Ministro do Interior, Lisbon",
-   "place": "Évora",
-   "language": "Portuguese",
-   "region": "Portugal",
-   "period": "1901-1950",
-   "shelfmark": "FMSMB / Casa Comum, Arquivo Rodrigo José Rodrigues, 09515.007.015",
-   "folio_note": "All 6 viewer pages examined, including continuations and reverses. One three-sheet telegram: mixed five-digit code and clear Portuguese on fronts p.1 and p.3, signature-only final front p.5. Reverses p.2, p.4 and p.6 have no reading; only docket, address and stamps on first reverse.",
-   "cls": "C",
-   "status": "Substantial numeric code groups remain without an accompanying reading in the inspected telegram. No complete published reading was identified in the recorded searches.",
-   "why": "A precisely dated Portuguese governmental telegram with directly visible numeric code passages amid clear text.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Readable public scans, clear connecting text and related same-office telegrams support comparison; no assigned codebook has been located.",
-   "verify": "Transcribe the numeric groups and compare Interior Ministry and civil-governor codebooks, neighboring telegrams and any separate decipherment files. Check the date figures against the docket where qualified.",
-   "access": "online",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "source": "FMSMB / Casa Comum public viewer and item metadata, 09515.007.015",
-   "links": [
-    {
-     "label": "Original telegram, all pages",
-     "href": "https://casacomum.org/visualizador?cota=09515.007.015"
-    },
-    {
-     "label": "Archive cipher search and item metadata",
-     "href": "https://casacomum.org/pesqArquivo?termo=cifrado&nResult=100&pag=1"
-    }
-   ],
-   "vetting": {
-    "date": "2026-12-06",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://casacomum.org/visualizador?cota=09515.007.015",
-     "extent": "All 6 viewer pages examined, including continuations and reverses. One three-sheet telegram: mixed five-digit code and clear Portuguese on fronts p.1 and p.3, signature-only final front p.5. Reverses p.2, p.4 and p.6 have no reading; only docket, address and stamps on first reverse.",
-     "cipher": "Five-digit numeric groups mixed with clear Portuguese. No continuous or interlinear decipherment of the target groups appears on the inspected pages. One three-sheet telegram: mixed five-digit code and clear Portuguese on fronts p.1 and p.3, signature-only final front p.5. Reverses p.2, p.4 and p.6 have no reading; only docket, address and stamps on first reverse."
-    },
-    "prior_art": {
-     "decode": "Public DECODE searches by Costa Cabral and the 1913 Portuguese telegram context did not identify an exact target witness or reading.",
-     "tomokiyo": "Cryptiana searches by Rodrigo José Rodrigues, 1913 and Portuguese governor telegrams found no exact reading of this series.",
-     "lasry": "Searches combining Rodrigues, 1913, cipher and Lasry, and correspondent cipher queries, returned no exact complete reading.",
-     "edition": "Public searches by the Rodrigo José Rodrigues archive, the 09515.007 shelfmark stem, Costa Cabral, João Maria da Costa, Vilhena, 1913 and the rural congress located archive descriptions and historical context, but no complete reading of the target numeric passages. No complete edition of this telegram series was identified; unindexed publications remain a limitation.",
-     "literature": "Public searches by the Rodrigo José Rodrigues archive, the 09515.007 shelfmark stem, Costa Cabral, João Maria da Costa, Vilhena, 1913 and the rural congress located archive descriptions and historical context, but no complete reading of the target numeric passages. No complete edition of this telegram series was identified; unindexed publications remain a limitation."
-    },
-    "key_check": "No codebook assigned to this specific 1913 governor-to-Interior route was located. The five-digit groups suggest a code vocabulary, but the exact system has not been established or tested. Clear words and repeated groups are research aids, not a decipherment.",
-    "duplicates": "No Casa Comum cota or Rodrigo José Rodrigues 09515.007 witness existed in the catalogue or leads before this pass. The twelve inspected telegrams differ in date, sender, clear clauses or numeric payload; continuation sheets and reverses count together as one case. Porto police wire 09516.022.001 was held for its extensive glosses.",
-    "searches": [
-     {
-      "query": "\"09515.007\" tradução decifração; \"Rodrigo José Rodrigues\" telegramas cifrados",
-      "result": "Public searches by the Rodrigo José Rodrigues archive, the 09515.007 shelfmark stem, Costa Cabral, João Maria da Costa, Vilhena, 1913 and the rural congress located archive descriptions and historical context, but no complete reading of the target numeric passages. No complete edition of this telegram series was identified; unindexed publications remain a limitation."
-     },
-     {
-      "query": "\"Costa Cabral\" \"1913\" cifra; \"João Maria da Costa\" cifra decifração; Vilhena Beja 1913 telegrama",
-      "result": "Archive descriptions and unrelated historical results; no complete reading of the inspected numeric passages identified."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
   },
   {
    "id": 4525,
@@ -207688,9 +206662,9 @@
    "folio_note": "The lower part of original folio 111r has a long block of uninterrupted glyph cipher. The archival duplicate’s facs_6–8 also retain long cipher lines, including the continuation in facs_7.",
    "cls": "B",
    "status": "Original ciphertext scan visually verified. QhoD omits the glyph passage in diplomatic transcription. It provides a subject summary, but the visually checked same-letter duplicate retains the cipher, with no interlinear reading across the main blocks. The three other QhoD Kurtz cases previously tracked in the catalogue have different dates or recipients.",
-   "known": "The QhoD edition prints a contemporary decipherment of the cipher passage: on a later leaf of 16240318 (facs_10, after a docket) page 6 is in clear and begins 'Unndt gebuert mir zu e. May. gnugsamben information ...' about Ahmet Begh and Ofen, while page 2 is marked [chiffre]. Read from existing decipherment, not by this project; the contributor's description of the opening and the closing (information, a promise to report in person) agrees with it. Pointer from issue #2459, Craig Vander Galien, 16 Dec 2026 (no solve credit asked); the TEI text was read, the facsimiles were not viewed. See also catalogue 5466, 1227 and targets/kurtz1623.",
-   "as_of": "2026-12-16",
-   "open": "A line-by-line reading of the cipher blocks against the contemporary decipherment (not made here).",
+   "known": "The QhoD edition prints a contemporary decipherment of the cipher passage: on a later leaf of 16240318 (facs_10, after a docket) page 6 is in clear and begins 'Unndt gebuert mir zu e. May. gnugsamben information ...' about Ahmet Begh and Ofen, while page 2 is marked [chiffre]. Read from existing decipherment, not by this project; the contributor's description of the opening and the closing (information, a promise to report in person) agrees with it. Pointer from issue #2459, Craig Vander Galien, 16 Dec 2026 (no solve credit asked); the TEI text was read, the facsimiles were not viewed. See also catalogue 5466, 1227 and targets/kurtz1623. The second copy (16240318.b) is transcribed and compared with the first in targets/kurtz1623/verification_kubafracek (PR #3439).",
+   "as_of": "2026-12-23",
+   "open": "Nothing: passage 1 read by Andreas Jäger, all three passages of the second copy transcribed and compared (PR #3439, 23 Dec 2026); the text is that of the decipherment of the time.",
    "why": "The lower part of original folio 111r has a long block of uninterrupted glyph cipher. The archival duplicate’s facs_6–8 also retain long cipher lines, including the continuation in facs_7.",
    "importance": 2,
    "solvability": 3,
@@ -298986,79 +297960,6 @@
    "repository": "amae"
   },
   {
-   "id": 7128,
-   "counted": true,
-   "year": 1916,
-   "date": "1914–1918, exact date unread",
-   "title": "Antonie Dederová to Anton Dedera, intercepted two-part letter to Brixen",
-   "correspondents": "Antonie Dederová, Počátky → reserve soldier Anton Dedera, replacement cadre no. 8, Brixen, Tirol",
-   "place": "Počátky, Bohemia → Brixen, Austrian Tirol (now Bressanone, Italy)",
-   "language": "Czech with alphanumeric ciphertext, German postal address",
-   "region": "Other",
-   "period": "1901-1950",
-   "shelfmark": "National Archives, Prague, Policejní ředitelství Praha I. – obranné zpravodajství, as reproduced in Tomáš Koutský (2016), p. 105, appendices 3–4. Počátky registered mailing 33. Exact archival signature unconfirmed.",
-   "folio_note": "PDF and printed p. 105, appendices 3 and 4, explicitly labelled first and second parts of one intercepted cipher letter. The first piece is postally marked Počátky 33, with sender and recipient named in the margin and address. The continuation has over twenty lines.",
-   "cls": "B",
-   "status": "Visual inspection confirms one substantial alphanumeric ciphertext with some clear Czech. No exact running decipherment identified in the sources checked.",
-   "why": "A rare named example of a civilian alphanumeric cipher seized by Austro-Hungarian counterintelligence, with a postally registered initial piece and its continuation.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Personal communication with Czech cribs. Many lines mix written numerals and letters. Exact date and underlying carton remain unconfirmed. The 1916 sort year is the midpoint of the stated wartime date range.",
-   "verify": "Use both photographs on p. 105, check the inverted sender's name and card registration label, and read the continuation together with the first piece.",
-   "source": "Tomáš Koutský, Informační síť hlavního představitele protirakouského odboje T. G. Masaryka v době první světové války (University of South Bohemia, 2016), p. 105.",
-   "links": [
-    {
-     "label": "Original postcard and continuation, appendices 3–4",
-     "href": "https://dspace.jcu.cz/server/api/core/bitstreams/ee01b5f9-0a5b-46c5-8db2-7f640bfd3ca9/content#page=105"
-    },
-    {
-     "label": "University repository record",
-     "href": "https://dspace.jcu.cz/items/6372f14a-3b79-4af0-ad5a-0e09fa3382c9"
-    },
-    {
-     "label": "Thesis discussion of a separate Adamec–Kauerová letter",
-     "href": "https://dspace.jcu.cz/server/api/core/bitstreams/ee01b5f9-0a5b-46c5-8db2-7f640bfd3ca9/content#page=58"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://dspace.jcu.cz/server/api/core/bitstreams/ee01b5f9-0a5b-46c5-8db2-7f640bfd3ca9/content#page=105",
-     "extent": "Appendix 3, a named registered postal piece with a dozen lines and marginal additions. Appendix 4, a longer continuation of the same message. One count.",
-     "cipher": "Embedded handwritten numeric symbols and letter groups across much of both panels. No separate running plaintext is present."
-    },
-    "prior_art": {
-     "decode": "Targeted indexed DECODE and project searches by names, route and thesis witness found no exact record.",
-     "tomokiyo": "No exact running reading returned by indexed names and route searches.",
-     "lasry": "No exact running reading returned by indexed names and route searches.",
-     "edition": "Koutský p. 105 reproduces both pieces and gives no reading. His p. 58 reports the successful contemporary reading of a different ciphertext intercepted at Pardubice, a letter from Jan Adamec in Sezemice to Emilie Kauerová.",
-     "literature": "The contemporaneously reconstructed Maffie Vigenère example and the July Beneš ciphertext both comprise continuous alphabetic text and concern unrelated correspondents."
-    },
-    "key_check": "No applicable key in the linked facsimiles. The numerical symbols interleaved with Czech text distinguish this personal letter from the letter-only Maffie Vigenère specimens. Police seized the letter. An exact decipherment has not been located, and the original police packet has not been inspected.",
-    "duplicates": "Checked the local working catalogue, local research leads and origin/main for Anton Dedera, Antonie Dederová and Koutský's item identifier. Count both appended facsimiles as one letter.",
-    "searches": [
-     {
-      "query": "\"Antonie Dederová\" \"Počátky\" šifrovaný dopis",
-      "result": "No reading or duplicate found."
-     },
-     {
-      "query": "\"Anton Dedera\" \"Brixen Tirol\" \"Antonie\" postcard",
-      "result": "No exact published reading or duplicate found."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
    "id": 7135,
    "counted": true,
    "year": 1913,
@@ -311658,7 +310559,7 @@
    "seen": "transcription",
    "source": "WWI Cipher Repository",
    "access": "online",
-   "status": "Listed as undeciphered by the WWI Cipher Repository.",
+   "status": "Listed as undeciphered by the WWI Cipher Repository. The code is known in part: joaocpst-code (issue #3320, December 2026) matched it to the deciphered telegrams of 1914-1916 in the Arquivo Sidónio Pais; 464 of the 951 groups of catalogue 7440-7449 have a value. Work in progress.",
    "why": "Communication · 108 codegroups · 5-figure",
    "repository": "paaa",
    "links": [
@@ -311692,7 +310593,7 @@
    "seen": "transcription",
    "source": "WWI Cipher Repository",
    "access": "online",
-   "status": "Listed as undeciphered by the WWI Cipher Repository.",
+   "status": "Listed as undeciphered by the WWI Cipher Repository. The code is known in part: joaocpst-code (issue #3320, December 2026) matched it to the deciphered telegrams of 1914-1916 in the Arquivo Sidónio Pais; 464 of the 951 groups of catalogue 7440-7449 have a value. Work in progress.",
    "why": "Communication · 15 codegroups · 5-figure",
    "repository": "paaa",
    "links": [
@@ -311726,7 +310627,7 @@
    "seen": "transcription",
    "source": "WWI Cipher Repository",
    "access": "online",
-   "status": "Listed as undeciphered by the WWI Cipher Repository. Incomplete ciphertext.",
+   "status": "Listed as undeciphered by the WWI Cipher Repository. Incomplete ciphertext. The code is known in part: joaocpst-code (issue #3320, December 2026) matched it to the deciphered telegrams of 1914-1916 in the Arquivo Sidónio Pais; 464 of the 951 groups of catalogue 7440-7449 have a value. Work in progress.",
    "why": "Telegram quoted in a letter · 24 codegroups · 5-figure",
    "repository": "paaa",
    "links": [
@@ -311760,7 +310661,7 @@
    "seen": "transcription",
    "source": "WWI Cipher Repository",
    "access": "online",
-   "status": "Listed as undeciphered by the WWI Cipher Repository. Incomplete ciphertext.",
+   "status": "Listed as undeciphered by the WWI Cipher Repository. Incomplete ciphertext. The code is known in part: joaocpst-code (issue #3320, December 2026) matched it to the deciphered telegrams of 1914-1916 in the Arquivo Sidónio Pais; 464 of the 951 groups of catalogue 7440-7449 have a value. Work in progress.",
    "why": "Opening of a telegram quoted in a letter · 6 codegroups · 5-figure",
    "repository": "paaa",
    "links": [
@@ -311794,7 +310695,7 @@
    "seen": "transcription",
    "source": "WWI Cipher Repository",
    "access": "online",
-   "status": "Listed as undeciphered by the WWI Cipher Repository.",
+   "status": "Listed as undeciphered by the WWI Cipher Repository. The code is known in part: joaocpst-code (issue #3320, December 2026) matched it to the deciphered telegrams of 1914-1916 in the Arquivo Sidónio Pais; 464 of the 951 groups of catalogue 7440-7449 have a value. Work in progress.",
    "why": "Telegram · 76 codegroups · 5-figure",
    "repository": "paaa",
    "links": [
@@ -311828,7 +310729,7 @@
    "seen": "transcription",
    "source": "WWI Cipher Repository",
    "access": "online",
-   "status": "Listed as undeciphered by the WWI Cipher Repository.",
+   "status": "Listed as undeciphered by the WWI Cipher Repository. The code is known in part: joaocpst-code (issue #3320, December 2026) matched it to the deciphered telegrams of 1914-1916 in the Arquivo Sidónio Pais; 464 of the 951 groups of catalogue 7440-7449 have a value. Work in progress.",
    "why": "Telegram · 105 codegroups · 5-figure",
    "repository": "paaa",
    "links": [
@@ -311862,7 +310763,7 @@
    "seen": "transcription",
    "source": "WWI Cipher Repository",
    "access": "online",
-   "status": "Listed as undeciphered by the WWI Cipher Repository.",
+   "status": "Listed as undeciphered by the WWI Cipher Repository. The code is known in part: joaocpst-code (issue #3320, December 2026) matched it to the deciphered telegrams of 1914-1916 in the Arquivo Sidónio Pais; 464 of the 951 groups of catalogue 7440-7449 have a value. Work in progress.",
    "why": "Letter and enclosed telegram · 225 codegroups · Ciphertext",
    "repository": "paaa",
    "links": [
@@ -311896,7 +310797,7 @@
    "seen": "transcription",
    "source": "WWI Cipher Repository",
    "access": "online",
-   "status": "Listed as undeciphered by the WWI Cipher Repository.",
+   "status": "Listed as undeciphered by the WWI Cipher Repository. The code is known in part: joaocpst-code (issue #3320, December 2026) matched it to the deciphered telegrams of 1914-1916 in the Arquivo Sidónio Pais; 464 of the 951 groups of catalogue 7440-7449 have a value. Work in progress.",
    "why": "Telegram · 244 codegroups · 5-figure",
    "repository": "paaa",
    "links": [
@@ -311930,7 +310831,7 @@
    "seen": "transcription",
    "source": "WWI Cipher Repository",
    "access": "online",
-   "status": "Listed as undeciphered by the WWI Cipher Repository.",
+   "status": "Listed as undeciphered by the WWI Cipher Repository. The code is known in part: joaocpst-code (issue #3320, December 2026) matched it to the deciphered telegrams of 1914-1916 in the Arquivo Sidónio Pais; 464 of the 951 groups of catalogue 7440-7449 have a value. Work in progress.",
    "why": "Letter partly in code · 109 codegroups · Ciphertext",
    "repository": "paaa",
    "links": [
@@ -311964,7 +310865,7 @@
    "seen": "transcription",
    "source": "WWI Cipher Repository",
    "access": "online",
-   "status": "Listed as undeciphered by the WWI Cipher Repository.",
+   "status": "Listed as undeciphered by the WWI Cipher Repository. The code is known in part: joaocpst-code (issue #3320, December 2026) matched it to the deciphered telegrams of 1914-1916 in the Arquivo Sidónio Pais; 464 of the 951 groups of catalogue 7440-7449 have a value. Work in progress.",
    "why": "Telegram · 39 codegroups · 5-figure",
    "repository": "paaa",
    "links": [
@@ -519218,7 +518119,7 @@
    "year": 1896,
    "date": "9 Sep 1896 - 28 Jan 1902",
    "title": "Gen. Felipe Berriozabal to the General Jefe 3a Zona, 9 Sept 1896 (DLI.25.4925.1): two-figure cipher groups, bare (narrowed from four telegrams)",
-   "correspondents": "Gen. Felipe Berriozábal -> Gral. Jefe 3a Zona (DLI.25.4925.1); [Porfirio Díaz] -> Gen. Bernardo Reyes (DLI.28.5406.1); Porfirio Díaz -> Gen. Bernardo Reyes (DLI.34.6603.1); Blas Escontría -> the Minister of War (DLI.34.6727.1)",
+   "correspondents": "Gen. Felipe Berriozábal -> Gral. Jefe 3a Zona (DLI.25.4925.1); José Y. Limantour -> Gen. Bernardo Reyes (DLI.28.5406.1); Porfirio Díaz -> Gen. Bernardo Reyes (DLI.34.6603.1); Blas Escontría -> the Minister of War (DLI.34.6727.1)",
    "place": "Mexico City -> Monterrey (4925, 5406); Cuernavaca -> Mexico City (6603); San Luis Potosí -> Mexico City (6727)",
    "language": "Spanish",
    "region": "Americas",
@@ -530932,79 +529833,6 @@
      {
       "query": "WVO search: sleutel",
       "result": "10 hits read; the new key itself is not among them."
-     }
-    ]
-   },
-   "hunt_lane": "fr_nl_de",
-   "repository": "kha"
-  },
-  {
-   "id": 11564,
-   "title": "La Garde to William of Orange, 28 November 1577, unsolved cipher passages",
-   "year": 1577,
-   "date": "28 November 1577",
-   "correspondents": "De la Garde → William of Orange",
-   "place": "Walhain",
-   "language": "French",
-   "region": "Netherlands",
-   "period": "1560-1589",
-   "shelfmark": "Koninklijk Huisarchief, The Hague, A 11/XIV C/G-1 (WVO nr. 6179)",
-   "folio_note": "About eight lines of barred numbers in a French letter.",
-   "cls": "A",
-   "importance": 3,
-   "solvability": 2,
-   "difficulty": 4,
-   "status": "WVO itself calls the cipher unsolved; the 1839 edition leaves the passages blank.",
-   "why": "A field report on troop strengths round Namur two months before Gembloux.",
-   "score_note": "Short, but the clear text gives the subject.",
-   "verify": "Transcribe the numbers and bars; compare with other Orange number ciphers of 1577.",
-   "source": "WVO; Groen van Prinsterer, Archives VI no. 789",
-   "links": [
-    {
-     "label": "WVO letter 6179",
-     "href": "https://resources.huygens.knaw.nl/wvo/app/brief?nr=6179"
-    },
-    {
-     "label": "Scan of letter 6179",
-     "href": "https://resources.huygens.knaw.nl/media/wvo/images/06000-06999/06179.pdf"
-    },
-    {
-     "label": "Groen, Archives VI (dbnl)",
-     "href": "https://www.dbnl.org/tekst/groe009arch06_01/groe009arch06_01_0095.php"
-    }
-   ],
-   "access": "image",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "scored": "vetted",
-   "counted": true,
-   "vetting": {
-    "date": "2026-12-21",
-    "by": "Claude Opus 5.6 swarm, lane fr_nl_de",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "WVO scan, viewed 21 Dec 2026",
-     "extent": "About eight lines",
-     "cipher": "Viewed: numbers, some barred. WVO: \"Gedeeltelijk in onopgelost cijferschrift.\""
-    },
-    "prior_art": {
-     "decode": "known.py run on the harvested DECODE dumps for the correspondents, \"A 11/XIV\" and \"Koninklijk Huisarchief\": no record of this letter. The live DECODE site was not queried.",
-     "tomokiyo": "known.py also greps the cached Cryptiana pages: no page names this correspondence.",
-     "lasry": "No Lasry item for this correspondence in the cached list searched by known.py.",
-     "edition": "Groen van Prinsterer, Archives VI pp. 249-251 no. DCCLXXXIX, checked in the archive.org text: incomplete, cipher passages omitted.",
-     "literature": "Web search for La Garde, Walhain, 28 November 1577 led back to Groen VI only; nothing on the cipher."
-    },
-    "key_check": "No key for La Garde found in WVO. Marnix used a cipher with Orange the same month (nr. 6467); not compared.",
-    "duplicates": "known.py: no La Garde entry of 1577.",
-    "searches": [
-     {
-      "query": "La Garde 28 novembre 1577 Walhain lettre au prince d'Orange chiffre Groen van Prinsterer Archives \"La Garde\"",
-      "result": "Groen VI prints the letter; no solution of the cipher."
-     },
-     {
-      "query": "WVO search: onopgelost / cijferschrift",
-      "result": "6179 is described as unsolved."
      }
     ]
    },
@@ -542906,6 +541734,7 @@
   },
   {
    "id": 11831,
+   "outcome": "contemporary translation found: Calles's clear draft, PDF p. 18; key rebuilt from it (23 Dec 2026, targets/calles1927/, issue #3420)",
    "title": "President Calles to Arturo M. Elías, New York, cipher telegram SPA-1027, 29 January 1927",
    "year": 1927,
    "date": "29 January 1927",
@@ -544605,339 +543434,6 @@
      {
       "query": "Alexander Bülbeck Alchemist Landgraf Moritz Kassel Rezepte Geheimschrift 4° Ms. chem. 60 entziffert",
       "result": "One library record on Bülbeck's ownership of 4° Ms. chem. 96; nothing on a decipherment."
-     }
-    ]
-   },
-   "hunt_lane": "mss_museums",
-   "repository": "ubkassel"
-  },
-  {
-   "id": 11860,
-   "title": "Full page of recipes in cipher and a two-line cipher note, Kassel alchemical miscellany, c. 1600",
-   "year": 1604,
-   "date": "c. 1585-1625 (a heading on f. 39r is dated 1604)",
-   "correspondents": "Unknown compiler",
-   "place": "Unknown (Hesse-Kassel collection)",
-   "language": "German likely; the note on f. 52v follows Italian text",
-   "region": "Germany",
-   "period": "1598-1610",
-   "shelfmark": "Kassel, Universitätsbibliothek, 4° Ms. chem. 60[9,2, ff. 46r and 52v",
-   "folio_note": "F. 46r: about 20 lines mostly in cipher with short German links; f. 52v: two short lines and some words in a different-looking script.",
-   "cls": "A",
-   "importance": 2,
-   "solvability": 5,
-   "difficulty": 2,
-   "status": "Ciphertext seen on the scan; the catalogue gives no reading and none stands on the page seen.",
-   "why": "The longest cipher page met in this sweep of the Kassel alchemica, with German words left in clear between the enciphered ones.",
-   "score_note": "Scored from the scan.",
-   "verify": "Transcribe f. 46r; it is long enough for a simple substitution attack in German.",
-   "source": "Handschriftenportal full-text sweep, 21 Dec 2026",
-   "links": [
-    {
-     "label": "ORKA scan, image 91 (f. 46r)",
-     "href": "https://orka.bibliothek.uni-kassel.de/viewer/image/1549892393676/91/"
-    },
-    {
-     "label": "ORKA scan, image 104 (f. 52v)",
-     "href": "https://orka.bibliothek.uni-kassel.de/viewer/image/1549892393676/104/"
-    },
-    {
-     "label": "Handschriftenportal record",
-     "href": "https://resolver.staatsbibliothek-berlin.de/HSP0003C06200000000"
-    }
-   ],
-   "access": "image",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "scored": "vetted",
-   "counted": true,
-   "vetting": {
-    "date": "2026-12-21",
-    "by": "Claude Opus 5.6 swarm, lane mss_museums",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "ORKA Kassel, images 91 and 104, opened 21 Dec 2026",
-     "extent": "About 450 signs on f. 46r and about 50 on f. 52v, estimated by eye.",
-     "cipher": "F. 46r: planet and invented signs grouped as words, with \"a b c\" above the heading and clear phrases such as \"Nota ich hab auss dem\". F. 52v: small Hebrew-like signs. No reading on either page."
-    },
-    "prior_art": {
-     "decode": "DECODE metadata harvest stored in the repository (list.json, 10,106 rows, and 2,444 detailed views; rerun 21 Dec after the full dump arrived) searched for Kassel: Kassel, 3 mentions, none this manuscript. The live DECODE site was not queried.",
-     "tomokiyo": "Cached copies of the Cryptiana unsolved pages searched for Kassel: no entry for this item. Other Cryptiana pages were not checked.",
-     "lasry": "Cached copy of GL.htm searched for Kassel: no entry for this item.",
-     "edition": "Broszinski, Manuscripta chemica in quarto (2011), as carried by the Handschriftenportal, says only \"46r, 52v Geheimschrift\".",
-     "literature": "The HistoCrypt survey \"Sources of Alchemical Cryptography\" (Lang, Zotov, Piorko) was opened: its Kassel section lists only 2° Ms. chem. 4, 2° Ms. chem. 19 and 4° Ms. philol. 10. This miscellany is not in it."
-    },
-    "key_check": "\"A b c\" stands above the first signs of f. 46r and may be the start of a key. Not tested. R. Schmitz and A. Winkelmann (Pharmazeutische Zeitung 106, 1961) print the Kassel alphabets A-H; their tables were not at hand and were not tested.",
-    "duplicates": "known.py on the shelfmark found no entry for this item.",
-    "searches": [
-     {
-      "query": "Kassel \"4° Ms. chem. 60\" alchemistische Rezepte Geheimschrift Handschrift ORKA Rezept entschlüsselt",
-      "result": "Library records for other parts of Ms. chem. 60; one mentions recipes partly in cipher without a reading."
-     }
-    ]
-   },
-   "hunt_lane": "mss_museums",
-   "repository": "ubkassel"
-  },
-  {
-   "id": 11861,
-   "title": "Cipher notes in the margins of an alchemical notebook with Severin Alantsee's tracts, Kassel, late 16th century",
-   "year": 1586,
-   "date": "late 16th century (a library record dates it 1586)",
-   "correspondents": "Unknown annotator",
-   "place": "Unknown (Hesse-Kassel collection)",
-   "language": "German likely",
-   "region": "Germany",
-   "period": "1560-1589",
-   "shelfmark": "Kassel, Universitätsbibliothek, 4° Ms. chem. 60[3,3, ff. *1r, 22r, 39v and 43r",
-   "folio_note": "Two lines on f. *1r, a three-line marginal note on f. 22r, three lines on f. 39v and a four-line marginal note on f. 43r.",
-   "cls": "B",
-   "importance": 2,
-   "solvability": 4,
-   "difficulty": 3,
-   "status": "Ciphertext seen on the scan; the catalogue gives no reading and none stands on the page seen.",
-   "why": "Four short notes in one invented script beside recipes in clear, so each note has a subject.",
-   "score_note": "Scored from the scan.",
-   "verify": "Transcribe the passage from the scan and count the signs.",
-   "source": "Handschriftenportal full-text sweep, 21 Dec 2026",
-   "links": [
-    {
-     "label": "ORKA scan, image 84 (f. 39v)",
-     "href": "https://orka.bibliothek.uni-kassel.de/viewer/image/1542707700419/84/"
-    },
-    {
-     "label": "ORKA scan, image 3 (f. *1r)",
-     "href": "https://orka.bibliothek.uni-kassel.de/viewer/image/1542707700419/3/"
-    },
-    {
-     "label": "Handschriftenportal record",
-     "href": "https://resolver.staatsbibliothek-berlin.de/HSP0003C05000000000"
-    }
-   ],
-   "access": "image",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "scored": "vetted",
-   "counted": true,
-   "vetting": {
-    "date": "2026-12-21",
-    "by": "Claude Opus 5.6 swarm, lane mss_museums",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "ORKA Kassel, images 3, 49, 84 and 91, opened 21 Dec 2026",
-     "extent": "About 130 signs over the four pages, estimated by eye.",
-     "cipher": "Cursive invented signs, partly Greek-looking, in word groups; no gloss."
-    },
-    "prior_art": {
-     "decode": "DECODE metadata harvest stored in the repository (list.json, 10,106 rows, and 2,444 detailed views; rerun 21 Dec after the full dump arrived) searched for Kassel, \"Alantsee\": Kassel, 3 mentions, none this manuscript. The live DECODE site was not queried.",
-     "tomokiyo": "Cached copies of the Cryptiana unsolved pages searched for Kassel, \"Alantsee\": no entry for this item. Other Cryptiana pages were not checked.",
-     "lasry": "Cached copy of GL.htm searched for Kassel, \"Alantsee\": no entry for this item.",
-     "edition": "Broszinski, Manuscripta chemica in quarto (2011), as carried by the Handschriftenportal, lists the four places as Geheimschrift without a reading.",
-     "literature": "The HistoCrypt survey \"Sources of Alchemical Cryptography\" (Lang, Zotov, Piorko) was opened: its Kassel section lists only 2° Ms. chem. 4, 2° Ms. chem. 19 and 4° Ms. philol. 10. This notebook is not in it."
-    },
-    "key_check": "No key seen on the four pages; the rest of the volume was not checked. R. Schmitz and A. Winkelmann (Pharmazeutische Zeitung 106, 1961) print the Kassel alphabets A-H; their tables were not at hand and were not tested.",
-    "duplicates": "known.py on the shelfmark found no entry for this item.",
-    "searches": [
-     {
-      "query": "Severin Alantsee Lenhart Krehoff alchemistische Handschrift Kassel Geheimschrift 16. Jahrhundert",
-      "result": "A Deutsche Digitale Bibliothek record lists \"Kurzes Notat in Geheimschrift\" for this volume; no reading."
-     }
-    ]
-   },
-   "hunt_lane": "mss_museums",
-   "repository": "ubkassel"
-  },
-  {
-   "id": 11862,
-   "title": "Struck-out \"Experimentum\" in cipher under a note on Albertus, Kassel alchemical papers of Johann Steitz, early 17th century",
-   "year": 1625,
-   "date": "first quarter of the 17th century",
-   "correspondents": "Unknown writer; papers connected with Johann Steitz of Schmalkalden",
-   "place": "Unknown (Hesse-Kassel collection)",
-   "language": "Latin or German",
-   "region": "Germany",
-   "period": "1611-1650",
-   "shelfmark": "Kassel, Universitätsbibliothek, 4° Ms. chem. 60[1,2, f. 86v",
-   "folio_note": "Six lines at the foot of f. 86v, about 150 signs, cancelled with crossed strokes but legible.",
-   "cls": "B",
-   "importance": 2,
-   "solvability": 4,
-   "difficulty": 2,
-   "status": "Ciphertext seen on the scan; the catalogue gives no reading and none stands on the page seen.",
-   "why": "The writer announced an experiment in cipher and then cancelled it. The clear Latin openings give the context.",
-   "score_note": "Scored from the scan.",
-   "verify": "Transcribe the passage from the scan and count the signs.",
-   "source": "Handschriftenportal full-text sweep, 21 Dec 2026",
-   "links": [
-    {
-     "label": "ORKA scan, image 176 (f. 86v)",
-     "href": "https://orka.bibliothek.uni-kassel.de/viewer/image/1542106315858/176/"
-    },
-    {
-     "label": "Handschriftenportal record",
-     "href": "https://resolver.staatsbibliothek-berlin.de/HSP0003C04200000000"
-    }
-   ],
-   "access": "image",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "scored": "vetted",
-   "counted": true,
-   "vetting": {
-    "date": "2026-12-21",
-    "by": "Claude Opus 5.6 swarm, lane mss_museums",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "ORKA Kassel, image 176, opened 21 Dec 2026",
-     "extent": "Six lines, about 150 signs, estimated by eye.",
-     "cipher": "Pigpen-like angular signs after the clear words \"Hic Nota Experimentum De\" and \"Et notandum est quod\"; no gloss."
-    },
-    "prior_art": {
-     "decode": "DECODE metadata harvest stored in the repository (list.json, 10,106 rows, and 2,444 detailed views; rerun 21 Dec after the full dump arrived) searched for Kassel, \"Steitz\": Kassel, 3 mentions, none this manuscript. The live DECODE site was not queried.",
-     "tomokiyo": "Cached copies of the Cryptiana unsolved pages searched for Kassel, \"Steitz\": no entry for this item. Other Cryptiana pages were not checked.",
-     "lasry": "Cached copy of GL.htm searched for Kassel, \"Steitz\": no entry for this item.",
-     "edition": "Broszinski, Manuscripta chemica in quarto (2011), as carried by the Handschriftenportal, says \"Johannes Albertus, darunter Geheimschrift\" and gives no reading.",
-     "literature": "The HistoCrypt survey \"Sources of Alchemical Cryptography\" (Lang, Zotov, Piorko) was opened: its Kassel section lists only 2° Ms. chem. 4, 2° Ms. chem. 19 and 4° Ms. philol. 10. These papers are not in it."
-    },
-    "key_check": "No key seen on the page. R. Schmitz and A. Winkelmann (Pharmazeutische Zeitung 106, 1961) print the Kassel alphabets A-H; their tables were not at hand and were not tested.",
-    "duplicates": "known.py on the shelfmark found no entry for this item.",
-    "searches": [
-     {
-      "query": "Johann Steitz Schmalkalden Alchemist Landgraf Moritz Johannes Albertus Tabula smaragdina Hortulanus Kassel Handschrift Geheimschrift",
-      "result": "A library record for the volume and general articles on the Kassel court; nothing on the cipher lines."
-     }
-    ]
-   },
-   "hunt_lane": "mss_museums",
-   "repository": "ubkassel"
-  },
-  {
-   "id": 11863,
-   "title": "Title in cipher on the cover of an alchemical volume, Kassel, about 1610",
-   "year": 1610,
-   "date": "about 1610",
-   "correspondents": "Unknown owner",
-   "place": "Hesse-Kassel (?)",
-   "language": "Unknown",
-   "region": "Germany",
-   "period": "1598-1610",
-   "shelfmark": "Kassel, Universitätsbibliothek, 4° Ms. chem. 52, front cover",
-   "folio_note": "Two short lines on the parchment cover, about 25 signs, a few rubbed.",
-   "cls": "C",
-   "importance": 2,
-   "solvability": 2,
-   "difficulty": 4,
-   "status": "Ciphertext seen on the scan; the catalogue gives no reading and none stands on the page seen.",
-   "why": "The cataloguer compared it with the published Kassel alphabets and found none that fits.",
-   "score_note": "Scored from the scan; the text is very short, but the contents of the volume are a possible crib.",
-   "verify": "Transcribe the passage from the scan and count the signs.",
-   "source": "Handschriftenportal full-text sweep, 21 Dec 2026",
-   "links": [
-    {
-     "label": "ORKA scan, image 1 (cover)",
-     "href": "https://orka.bibliothek.uni-kassel.de/viewer/image/1541078273008/1/"
-    },
-    {
-     "label": "Handschriftenportal record",
-     "href": "https://resolver.staatsbibliothek-berlin.de/HSP0003C03900000000"
-    }
-   ],
-   "access": "image",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "scored": "vetted",
-   "counted": true,
-   "vetting": {
-    "date": "2026-12-21",
-    "by": "Claude Opus 5.6 swarm, lane mss_museums",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "ORKA Kassel, image 1, opened 21 Dec 2026",
-     "extent": "About 25 signs in two lines, estimated by eye.",
-     "cipher": "Digits, reversed letters and invented signs, underlined, with a colon after each line; no gloss."
-    },
-    "prior_art": {
-     "decode": "DECODE metadata harvest stored in the repository (list.json, 10,106 rows, and 2,444 detailed views; rerun 21 Dec after the full dump arrived) searched for Kassel: Kassel, 3 mentions, none this manuscript. The live DECODE site was not queried.",
-     "tomokiyo": "Cached copies of the Cryptiana unsolved pages searched for Kassel: no entry for this item. Other Cryptiana pages were not checked.",
-     "lasry": "Cached copy of GL.htm searched for Kassel: no entry for this item.",
-     "edition": "Broszinski, Manuscripta chemica in quarto (2011), as carried by the Handschriftenportal, mentions the cipher title and gives no reading.",
-     "literature": "The HistoCrypt survey \"Sources of Alchemical Cryptography\" (Lang, Zotov, Piorko) was opened: its Kassel section lists only 2° Ms. chem. 4, 2° Ms. chem. 19 and 4° Ms. philol. 10. This volume is not in it."
-    },
-    "key_check": "The catalogue states that the script is \"nicht mit einer der von Schmitz/Winkelmann mitgeteilten identisch\". No other key was tested.",
-    "duplicates": "known.py on the shelfmark found no entry for this item.",
-    "searches": [
-     {
-      "query": "\"4° Ms. chem. 52\" Kassel alchemische Traktate Einband Titel in Geheimschrift Broszinski",
-      "result": "The library record for the volume, without mention of the cipher title."
-     }
-    ]
-   },
-   "hunt_lane": "mss_museums",
-   "repository": "ubkassel"
-  },
-  {
-   "id": 11864,
-   "title": "Raphael Egli's closing remark partly in cipher in his alchemical handbook, 1605-1621",
-   "year": 1605,
-   "date": "1605-1621",
-   "correspondents": "Raphael Egli (Eglinus Iconius), own handbook",
-   "place": "Marburg or Kassel (not stated for the note)",
-   "language": "Latin or German",
-   "region": "Germany",
-   "period": "1598-1610",
-   "shelfmark": "Kassel, Universitätsbibliothek, 4° Ms. chem. 58, f. 33v",
-   "folio_note": "The last lines of f. 33v, about 80 cipher letters mixed with clear words.",
-   "cls": "B",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "status": "Ciphertext seen on the scan; the catalogue gives no reading and none stands on the page seen.",
-   "why": "Egli, theologian and alchemist at the court of Landgrave Moritz, veils the key substance of the work in his own copy of Basilius Valentinus.",
-   "score_note": "Scored from the scan.",
-   "verify": "Transcribe the passage from the scan and count the signs.",
-   "source": "Handschriftenportal full-text sweep, 21 Dec 2026",
-   "links": [
-    {
-     "label": "ORKA scan, image 70 (f. 33v)",
-     "href": "https://orka.bibliothek.uni-kassel.de/viewer/image/1535097025823/70/"
-    },
-    {
-     "label": "Handschriftenportal record",
-     "href": "https://resolver.staatsbibliothek-berlin.de/HSP0003C03F00000000"
-    }
-   ],
-   "access": "image",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "scored": "vetted",
-   "counted": true,
-   "vetting": {
-    "date": "2026-12-21",
-    "by": "Claude Opus 5.6 swarm, lane mss_museums",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "ORKA Kassel, image 70, opened 21 Dec 2026",
-     "extent": "Three runs, about 80 letters, estimated by eye.",
-     "cipher": "Greek-looking and Latin letters in long groups after \"Ignis ist allein\" and before \"Solve coagula\"; no gloss."
-    },
-    "prior_art": {
-     "decode": "DECODE metadata harvest stored in the repository (list.json, 10,106 rows, and 2,444 detailed views; rerun 21 Dec after the full dump arrived) searched for Kassel, \"Eglin\": Kassel, 3 mentions, none this manuscript. The live DECODE site was not queried.",
-     "tomokiyo": "Cached copies of the Cryptiana unsolved pages searched for Kassel, \"Eglin\": no entry for this item. Other Cryptiana pages were not checked.",
-     "lasry": "Cached copy of GL.htm searched for Kassel, \"Eglin\": no entry for this item.",
-     "edition": "Broszinski, Manuscripta chemica in quarto (2011), as carried by the Handschriftenportal, says \"Schlußbemerkung des Egli, z. T. in Geheimschrift\" and gives no reading.",
-     "literature": "The HistoCrypt survey \"Sources of Alchemical Cryptography\" (Lang, Zotov, Piorko) was opened: its Kassel section lists only 2° Ms. chem. 4, 2° Ms. chem. 19 and 4° Ms. philol. 10. The handbook is not in it."
-    },
-    "key_check": "No key seen on the page; the rest of the handbook was not checked. R. Schmitz and A. Winkelmann (Pharmazeutische Zeitung 106, 1961) print the Kassel alphabets A-H; their tables were not at hand and were not tested.",
-    "duplicates": "known.py on the shelfmark found no entry for this item.",
-    "searches": [
-     {
-      "query": "Raphael Eglinus Iconius alchemical manuscript Kassel 4° Ms. chem. 58 Handtbuch Basilius Valentinus Geheimschrift",
-      "result": "Library records that link Egli with the Basilius Valentinus texts; nothing on a cipher."
      }
     ]
    },
@@ -556435,7 +554931,7 @@
    "importance": 3,
    "solvability": 4,
    "difficulty": 3,
-   "status": "No reading on the sheets viewed, and no clear copy recognised in the machine text of the rolls. Code not established.",
+   "status": "Code identified on 23 Dec 2026: the Mackensen Satzbuch of the General Staff, published by George Lasry in The WWI Cipher Repository (https://www.ww1ciphers.com/chapter/satzbuch-mackensen), with the key of the letter groups that begin with qe. The telegrams of rolls 694, 695 and 759 in this entry are deciphered there (November 2026). Those of roll 854 were not found there and are still open; the published book should read them. Vincent Johansson recovered the letter key and the numbers page separately (issue #3427).",
    "why": "A long run of one code, with clear words between the groups, on Greece, Turkey and Bulgaria in the winter of 1915-16.",
    "score_note": "19 telegrams or sheets; 460 groups transcribed from the image.",
    "verify": "Compare with the Satzbuch and attaché pages of the WWI Cipher Repository and with the paper by Lasry and Lang-Valchs, neither of which was consulted. Read the frames known only by machine.",
@@ -556562,6 +555058,7 @@
   },
   {
    "id": 12029,
+   "outcome": "read elsewhere: George Lasry, The WWI Cipher Repository, November 2026 (Falkenhayn Satzbuch), https://www.ww1ciphers.com/chapter/satzbuch-falkenhayn; pointed out by Vincent Johansson, issue #3425",
    "title": "Code telegrams from Pless to Colonel von Lossow and Marshal Liman von Sanders, Constantinople, 7 and 16 November 1915",
    "year": 1915,
    "date": "7 and 16 November 1915",
@@ -556662,6 +555159,7 @@
   },
   {
    "id": 12030,
+   "outcome": "read elsewhere: George Lasry, The WWI Cipher Repository, November 2026, in part (46 of 76 groups; Mackensen Satzbuch), https://www.ww1ciphers.com/message/nara-rg242-t1022-r759-0669-unidentified",
    "title": "General Staff code telegram to the military attaché at Constantinople, 14 November 1915",
    "year": 1915,
    "date": "14 November 1915",

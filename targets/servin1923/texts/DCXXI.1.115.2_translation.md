@@ -7,7 +7,7 @@
 | p1.01 | chief |
 | p1.02 | a grain of sand in the |
 | p1.03 | (comple)tion of the great work undertaken |
-| p1.04 | [you?] |
+| p1.04 | you |
 | p1.05 | of Pearson |
 | p1.06 | the letter for |
 | p1.07 | for Puebla |
@@ -18,7 +18,7 @@
 | p1.12 | the letter of |
 | p1.13 | (introduc)tion, given the |
 | p1.14 | identification of |
-| p1.15 | [you?] |
+| p1.15 | you |
 | p1.16 | the nephew might be afraid (to hand me that) |
 | p1.17 | letter |
 | p1.18 | of a violation |

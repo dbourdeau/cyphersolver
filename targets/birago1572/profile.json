@@ -430,6 +430,12 @@
    "kind": "transcription",
    "what": "Inventory of every distinct sign form in the nine letters (100 forms, 2-3 located examples each), made after the plate showed missing options. It splits the barred b into a round-bowl form (p) and a flat-headed form (e|et, 13 cases), finds the fork psi = si (2 cases), the dotted delta = questo under three codes, the hooked h under one z3 (no. 90 'Cenchio'), di under two 'qual' of no. 71; key.tsv and transcriptions recoded, decryptions regenerated. Read shares before/after: no. 90 0.870/0.889, no. 71 0.760/0.780, no. 85 0.757/0.784, no. 77 0.848/0.879, f. 166 0.667/1.0, nos. 86 and 87 unchanged.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Second transcription by shape (KubaFracek with Claude) of nos. 71, 85 (f. 168r), 86, 87 (f. 178r-v) and 90 (ff. 184r-185r), made before the sign files were opened (SHA-256 7ecda0f5..., own record): 2,585 of 2,625 paired signs the same (98.48%); 19 of the 40 differences corrected in new files, earlier files unchanged. Double cross sorted on the images: one bar = e, two bars = n; 147 of 150 blind forms agree with the letter the older readings chose by sense (shuffled forms: mean 75.3, best of 20,000 runs 99). Key additions: theta with two bars = da (3 cases), 4 = g (8 cases). Passages of nos. 71, 85, 86, 90 and f. 166 read anew in verification_kubafracek/readings_revised.md; codes 53, 58, 67 and 15 stay open. Read share not counted again.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -458,6 +464,7 @@
   "key_file": "key.tsv",
   "provenance": "contributed",
   "credits": [
+   {"who": "kubafracek", "role": "verification", "note": "second transcription made before the files were opened (nos. 71, 85, 86, 87, 90), the 196 double crosses sorted on the images, f. 166 and passages of other letters corrected, 4 = g; with Claude", "date": "2026-12-23", "source": "https://github.com/dbourdeau/cyphersolver/pull/3441"},
    {
     "who": "tomokiyo",
     "role": "key or decipherment used",
@@ -518,7 +525,7 @@
    {
     "item": "nos. 71, 85, 86: unread groups and doubtful letters not in the gutter",
     "blocker": "not-attempted",
-    "detail": "listed in NOTES.md; next retry on the images after the double-cross sort"
+    "detail": "looked at again on the images on 23 Dec 2026 (verification_kubafracek/readings_revised.md); the changed passages are not yet carried into texts/*_reading.md and the words not counted again"
    },
    {
     "item": "no. 86: letters hidden in the gutter",
@@ -526,9 +533,9 @@
     "detail": "in the binding of the volume"
    },
    {
-    "item": "196 double crosses coded #? (e|n)",
-    "blocker": "not-attempted",
-    "detail": "plate 162 (8 of 8) justifies the sort on the images; both values are the key's, so the read share would not move"
+    "item": "code 15 (no. 90, 'sogetto del 15') and 3 of the 196 double crosses",
+    "blocker": "open-codes",
+    "detail": "193 of the 196 double crosses sorted on the images on 23 Dec 2026 (one bar = e, two bars = n; verification_kubafracek/); the other 3 are no double cross or cannot be told. Code 15 occurs once and has no value"
    }
   ],
   "texts": [
@@ -677,23 +684,24 @@
    {
     "doc": "f166",
     "label": "f. 166r, 2 Jul 1572 (probably no. 84)",
-    "transcription": "texts/f166_signs.txt",
-    "decryption": "texts/f166_decryption.txt",
+    "transcription": "verification_kubafracek/signs_v2/f166_signs.txt",
+    "decryption": "verification_kubafracek/signs_v2/f166_decryption.txt",
     "reading": "texts/f166_reading.md",
     "translation": "texts/f166_reading.md",
     "language": "it",
     "state": "read",
     "clear_markup": "⟨⟩",
     "read_share": 1.0,
-    "summary": "The castle goes to nothing.",
-    "note": "6 cipher words, no hole (the two e are the flat-headed barred b, e|et in key.tsv).",
+    "summary": "The castle is worth nothing.",
+    "note": "6 cipher words, no hole. Corrected 23 Dec 2026 (PR #3441): 'non vale nulla', not 'e va annulla'.",
     "cipher_words": 6,
     "holes": 0,
     "reading_review": {
      "grade": "A",
-     "by": "Claude Opus 5.5 (independent text review, fresh agent that did not write the readings; for Brice Dudout)",
-     "date": "2026-11-30",
-     "note": "A single short clause, 'il castello va a nulla' (ciphered annulla), read."
+     "by": "PR review of #3441 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "A single short clause, 'e il castello non vale nulla'; every sign seen on Gallica view 169. It fits the clear text before it (the place cannot be defended). Replaces the grade of 30 Nov 2026, given to the misread 'e va annulla'."
     }
    },
    {

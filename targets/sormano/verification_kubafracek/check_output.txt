@@ -1,0 +1,35 @@
+1. signs, lines 2-23: 750  lines 24-27: 137
+   words spell the decode exactly: yes; words 149 {'sure': 139, 'probable': 8, 'unread': 1, 'restored': 1} sure 93.3%; sure+probable 98.7%
+2. against dudout/no63_signs_2411_95b.txt (nulls left out, his z and s taken as one class):
+  line 24 44/46 [(['V'], ['u']), (['4'], ['Y'])]
+  line 25 14/14 []
+  line 26 34/36 [(['n', 'To'], ['p', 'T'])]
+  line 27 32/37 [(['U'], ['i']), (['L'], ['dl']), (['n'], ['Gm']), (['L'], ['dl']), (['n'], [])]
+   total 124 / 133
+3. against no63_reading.md:
+   efficacissime -> eficacisime
+   [?molte] -> iolte
+   - -> <tun> oltra ne
+   - -> mo
+   essendo -> esendo
+   [?già] -> gia
+   capitaneato -> cipitaneato
+   esser -> esere
+   excelenza -> escelenza
+   - -> o fosi
+   accettarlo -> accetarlo
+   suasione -> suasiin
+   capitaneato -> capinaneani
+   habia mo[s]tro -> habiamo trouata
+   [?et] -> et
+   già -> gia
+4. coverage 0.925; permuted keys median 0.084 max 0.358; shuffled signs median 0.247 max 0.383
+5. look-alike families, lines 2-23. "words": lexicon score of the words that hold a family sign
+   T/tau {'T': 7, 'tau': 4}: words in lexicon 6/11; best other shuffle 6; shuffles scoring as high 27/2000; per sign: only the shape value gives a word 5, only the other value 0, both 1, neither 5
+   To/tau {'To': 27, 'tau': 4}: words in lexicon 18/28; best other shuffle 18; shuffles scoring as high 2/2000; per sign: only the shape value gives a word 19, only the other value 0, both 0, neither 12
+   pi/n {'pi': 53, 'n': 17}: words in lexicon 31/48; best other shuffle 27; shuffles scoring as high 0/2000; per sign: only the shape value gives a word 32, only the other value 0, both 7, neither 25
+   pi/PI {'pi': 53, 'PI': 14}: words in lexicon 33/50; best other shuffle 29; shuffles scoring as high 0/2000; per sign: only the shape value gives a word 35, only the other value 0, both 5, neither 21
+   Y/y {'Y': 15, 'y': 10}: words in lexicon 15/20; best other shuffle 15; shuffles scoring as high 1/2000; per sign: only the shape value gives a word 16, only the other value 0, both 1, neither 5
+6. two B signs, form against value (chance that a random split of the same sizes separates them so)
+   all: {('plain', 'rr'): 12, ('ornate', 'z'): 23} 1 in 834,451,800
+   value already given in this folder before the forms were sorted: {('plain', 'rr'): 8, ('ornate', 'z'): 18} 1 in 1,562,275

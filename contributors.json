@@ -9,7 +9,7 @@
     "Tarrucks"
    ],
    "url": "https://github.com/Tarrucks",
-   "note": "Issue #3274 (23 Dec 2026): separate reading of the cipher postcards to Hermann Rech, a seventh card, and the original key in Rech's own hand (rech1913), with Claude."
+   "note": "Issue #3274 (23 Dec 2026): separate reading of the cipher postcards to Hermann Rech, a seventh card, and the original key in Rech's own hand (rech1913), with Claude. Issues #3374 and #3383 (23 Dec 2026), with Claude: two Kassel alchemical manuscripts, the recipes of 4° Ms. chem. 60[9,2 with the key on the page (kassel1604) and the struck-out experiment of 60[1,2, key recovered from the ciphertext (kassel1625)."
   },
   {
    "id": "fagerlind",
@@ -688,7 +688,7 @@
    "github": [
     "fauxnatty"
    ],
-   "note": "With OpenAI Codex, transcribed the Falces dispatches and reconstructed a partial table from the April 1680 letter (PR #2410). Matched Gabbrielli key 24 to MAP LXXII doc. 216 and made two AI-assisted partial readings (catalogue 2324, PR #2837). Dated Mirabeau's despatch X to 12 Aug [1786] from his itinerary and gave the archive concordance of 53MD/1884 and 40MD/14 (catalogue 717, issue #2831). Sweeps of ASNa Arianna4View, Archivio Farnese b. 254 (PR #2832) and of manuscripta.at and the ÖNB (PR #2833). Hyde de Neuville's dispatches of 9 November and 6 December 1818 (catalogue 6153, 6154, hyde1818b, PR #3039): transcription, a key of 573 groups and proposed texts; decoded, not read."
+   "note": "With OpenAI Codex, transcribed the Falces dispatches and reconstructed a partial table from the April 1680 letter (PR #2410). Matched Gabbrielli key 24 to MAP LXXII doc. 216 and made two AI-assisted partial readings (catalogue 2324, PR #2837). Dated Mirabeau's despatch X to 12 Aug [1786] from his itinerary and gave the archive concordance of 53MD/1884 and 40MD/14 (catalogue 717, issue #2831). Sweeps of ASNa Arianna4View, Archivio Farnese b. 254 (PR #2832) and of manuscripta.at and the ÖNB (PR #2833). Hyde de Neuville's dispatches of 9 November and 6 December 1818 (catalogue 6153, 6154, hyde1818b, PR #3039): transcription, a key of 573 groups and proposed texts; decoded, not read. With Claude and OpenAI Codex: a second transcription of all fifteen pages of Villeroy and Henri IV to Jeannin, 1607, and English translations of both letters (jeannin1607, PR #3411, 23 Dec 2026)."
   },
   {
    "id": "contemporary",
@@ -1628,7 +1628,7 @@
     "0xmontalvo"
    ],
    "url": "https://doi.org/10.5281/zenodo.25546104",
-   "note": "Issue #3246 (22 Dec 2026): read Gerónimo Treviño's telegram of 10 June 1878 (trevino1878) independently, with the same key as PR #3213; worked with an AI model. Issues #3249, #3263 and #3264: independent readings of aguilar1915, diezgutierrez1878b and trevino1879. Issues #3250 and #3265: key and first text of galindo1915; aguilar1915b found and read."
+   "note": "Issue #3246 (22 Dec 2026): read Gerónimo Treviño's telegram of 10 June 1878 (trevino1878) independently, with the same key as PR #3213; worked with an AI model. Issues #3249, #3263 and #3264: independent readings of aguilar1915, diezgutierrez1878b and trevino1879. Issues #3250 and #3265: key and first text of galindo1915; aguilar1915b found and read. Issue #3298 and PR #3438: diaz1911 and the Diéguez telegram of 1916 (ahsedena1914) found and read."
   },
   {
    "id": "ajbeling",
@@ -2246,7 +2246,7 @@
     "Jake Tschakka",
     "TheLightningCount"
    ],
-   "note": "Found the 1915 Mauborgne key text and plaintext with an AI model working at his direction (11 Nov 2026) and sent them as issue #487; may be named publicly (his comment of 12 Nov 2026). Writes as Jake Tschakka. Also the keys of nineteen more days of the 1940 Flak radio messages (flak1940, issue #602, 14 Nov 2026), with AI models at his direction."
+   "note": "Found the 1915 Mauborgne key text and plaintext with an AI model working at his direction (11 Nov 2026) and sent them as issue #487; may be named publicly (his comment of 12 Nov 2026). Writes as Jake Tschakka. Also the keys of nineteen more days of the 1940 Flak radio messages (flak1940, issue #602, 14 Nov 2026), with AI models at his direction. Issues #3421-#3424, #3426, #3428 (23 Dec 2026), with Claude: cipher texts in Kassel alchemical manuscripts, keys and readings (kassel1586, kassel1610, egli1605, kassel1637, kassel1583); second readings of kassel1594 (#3432), kassel1604 (#3374, with the words on ff. 54r and 55r added) and kassel1625 (#3383)."
   },
   {
    "id": "kruh",
@@ -3486,15 +3486,16 @@
  },
  {
   "id": "hammarlind",
-  "name": "mikaelhammarlind-spec",
-  "bio": "Collated the Desmarets cipher letter of 1710 (DECODE R10198) with its 1904 print.",
+  "name": "Mikael Hammarlind",
+  "bio": "Recovered the keys of cipher letters of 1478 from Savona and of an undated Sforza letter; collated the Desmarets cipher letter of 1710 (DECODE R10198) with its 1904 print.",
   "kind": "person",
   "url": "https://github.com/mikaelhammarlind-spec",
   "github": [
+   "mikaelhammarlind",
    "mikaelhammarlind-spec"
   ],
-  "aliases": [],
-  "note": "GitHub contributor. Issue #1840 (11 Dec 2026): collated DECODE R10198 (Desmarets, Marly, 4 June 1710; desmarets1710) with the print in L'Intermediaire des chercheurs et curieux 50 (1904), col. 835-836; two corrections adopted (189 -> 489, 1 -> 4); also alignment and frequency tests."
+  "aliases": ["mikaelhammarlind-spec"],
+  "note": "GitHub contributor. Issue #1840 (11 Dec 2026): collated DECODE R10198 (Desmarets, Marly, 4 June 1710; desmarets1710) with the print in L'Intermediaire des chercheurs et curieux 50 (1904), col. 835-836; two corrections adopted (189 -> 489, 1 -> 4); also alignment and frequency tests. Issues #3333, #3344, #3370 and #3408 (23 Dec 2026, from the account mikaelhammarlind): transcriptions, keys, readings and translations of DECODE R5457 (r5457), R5547 (fregoso1478), and R5549, R5544 and the slip of R5547 (savona1478), CC BY 4.0."
  },
  {
   "id": "caglioti",
@@ -3802,7 +3803,7 @@
     "KubaFracek"
    ],
    "bio": "Reads Sforza chancery cipher letters with the keys of the Cremona register (Albertoni 97) and of Milan, with an AI assistant (Claude): letters of Federico da Montefeltro, of Francesco Sforza to Otto del Carretto, of Nicodemo Tranchedini and of Blasio de Gradi (Dec 2026); earlier AI-assisted image checks (with OpenAI Codex) of Machiavelli I/3 and of R5464; a Polish letter in a two-digit homophonic cipher, key recovered from the ciphertext alone with OpenAI Codex (Dec 2026).",
-   "note": "Issue #2520 (16 Dec 2026): partial check of 131 cipher groups on BNCF Carte Machiavelli I/3, done with the print known (luppi1510). Issue #2521 (16 Dec 2026): image check of the 24 places where s07 is followed by s15 in R5464 (sforza1597). Worked with OpenAI Codex; AI-assisted, no person has checked either. Issues #2567-#2580 (17 Dec 2026): sign lists and readings of the Federico da Montefeltro, Otto del Carretto, Tranchedini and Blasio de Gradi letters (montefeltro1458, ottocarretto1458, tranchedini1451, gradi1461), with Claude; one AI-assisted reader, no blind second transcription. Issue #2603 (17 Dec 2026): sign list, key recovered from the ciphertext alone, reading and translation of the Sforza cipher letter R5462 (cart. 1597 no. 162; r5462), with Claude; one AI-assisted reader. Issue #2611 (17 Dec 2026): sign lists, key recovered from the ciphertext alone with a held-out test, readings and translations of five cipher slips of a Sforza agent in Genoa (cart. 1598 nos. 90, 91, 108, 109, 110; genova1458), with Claude; one AI-assisted reader. Issues #2688 and #2689 (18 Dec 2026): working keys, rows, sign tables and counted segmentations for Sforza family B (R5466 decoded in part, R5420 and R5441 transcribed; sforza1597) and family H (R5551, R5561, decoded, not read; sforza1598), with OpenAI Codex; not counted as read. Issue #2716 (18 Dec 2026): transcriptions of three Home Army cipher slips of 1944 (AP Częstochowa; czestochowa1944) and four negative tests, with Grok 4.7. Issue #2710 (18 Dec 2026): transcription, key recovered from the ciphertext alone, reading and translation of the Polish letter to Barbara Sanguszkowa (?) about an audience in Potsdam (catalogue 445, DECODE R7531; sanguszko445), with OpenAI Codex (GPT-6) and earlier GPT-6.2-Sol passes; one AI-assisted submission, no independent human check. Issue #2736 and PRs #2986, #2987, #2992 and #2993 (18-21 Dec 2026), with OpenAI Codex and Gemini: the Aliprandi letter of 1473 (DECODE R5512; aliprandis1473), the 17-line collation of Carte Machiavelli V/125 with the printed text (machiavelli1510v134), key version 4 for bianco1466, and f. 392 decoded with the Cremona sheet and the Di Maio summary found (trezzo1464). PR #3390 (23 Dec 2026), with Gemini: the cipher heading of a Kassel alchemical notebook (catalogue 11858; kassel1594), key recovered from the ciphertext alone, 26 of 26 words (credited, solution)."
+   "note": "Issue #2520 (16 Dec 2026): partial check of 131 cipher groups on BNCF Carte Machiavelli I/3, done with the print known (luppi1510). Issue #2521 (16 Dec 2026): image check of the 24 places where s07 is followed by s15 in R5464 (sforza1597). Worked with OpenAI Codex; AI-assisted, no person has checked either. Issues #2567-#2580 (17 Dec 2026): sign lists and readings of the Federico da Montefeltro, Otto del Carretto, Tranchedini and Blasio de Gradi letters (montefeltro1458, ottocarretto1458, tranchedini1451, gradi1461), with Claude; one AI-assisted reader, no blind second transcription. Issue #2603 (17 Dec 2026): sign list, key recovered from the ciphertext alone, reading and translation of the Sforza cipher letter R5462 (cart. 1597 no. 162; r5462), with Claude; one AI-assisted reader. Issue #2611 (17 Dec 2026): sign lists, key recovered from the ciphertext alone with a held-out test, readings and translations of five cipher slips of a Sforza agent in Genoa (cart. 1598 nos. 90, 91, 108, 109, 110; genova1458), with Claude; one AI-assisted reader. Issues #2688 and #2689 (18 Dec 2026): working keys, rows, sign tables and counted segmentations for Sforza family B (R5466 decoded in part, R5420 and R5441 transcribed; sforza1597) and family H (R5551, R5561, decoded, not read; sforza1598), with OpenAI Codex; not counted as read. Issue #2716 (18 Dec 2026): transcriptions of three Home Army cipher slips of 1944 (AP Częstochowa; czestochowa1944) and four negative tests, with Grok 4.7. Issue #2710 (18 Dec 2026): transcription, key recovered from the ciphertext alone, reading and translation of the Polish letter to Barbara Sanguszkowa (?) about an audience in Potsdam (catalogue 445, DECODE R7531; sanguszko445), with OpenAI Codex (GPT-6) and earlier GPT-6.2-Sol passes; one AI-assisted submission, no independent human check. Issue #2736 and PRs #2986, #2987, #2992 and #2993 (18-21 Dec 2026), with OpenAI Codex and Gemini: the Aliprandi letter of 1473 (DECODE R5512; aliprandis1473), the 17-line collation of Carte Machiavelli V/125 with the printed text (machiavelli1510v134), key version 4 for bianco1466, and f. 392 decoded with the Cremona sheet and the Di Maio summary found (trezzo1464). PR #3390 (23 Dec 2026), with Gemini: the cipher heading of a Kassel alchemical notebook (catalogue 11858; kassel1594), key recovered from the ciphertext alone, 26 of 26 words (credited, solution). PR #3434 (23 Dec 2026), with Gemini: La Garde to William of Orange, 28 November 1577 (catalogue 11564; lagarde1577), key word DOMINUS recovered from the ciphertext alone, 35 of 37 words (credited, solution). PR #3433 (23 Dec 2026), with Gemini: separate second reading of the Kassel notes of catalogue 11861 (kassel1586)."
   },
  {
   "id": "bauchau",
@@ -3849,6 +3850,16 @@
   "bio": "Worked out part of the key to Lord Digby's two cipher letters of 1645 and printed it in 1894.",
   "kind": "historical",
   "note": "HMC Portland III (1894), pp. xi-xiii: partial key and partial reading of the letters of 4 July and 12 August 1645 (digby1645)."
+ },
+ {
+  "id": "joaocpst-code",
+  "name": "joaocpst-code",
+  "kind": "person",
+  "url": "https://github.com/joaocpst-code",
+  "github": [
+   "joaocpst-code"
+  ],
+  "note": "Issues #3314, #3315, #3316 and #3318 (23 Dec 2026): found the page rules of the printed Portuguese code book of 1890 for hintze1903, sabugosa1910 and evora1913, and the table of Manuel II's code of 1910 (manuel1910). Works with Antigravity (Gemini Neon), as stated in the issues. Text and data under CC BY 4.0."
  },
  {
   "id": "johansson",
@@ -4030,6 +4041,16 @@
    "parithosh"
   ],
   "note": "Issue #3385 (23 Dec 2026): blind copy of all 21 cipher lines of texeira1670, with Claude in the Amp coding agent."
+ },
+ {
+  "id": "levillain",
+  "name": "Charles-Édouard Levillain",
+  "kind": "person",
+  "url": "https://journals.openedition.org/mcv/4682",
+  "aliases": [
+   "C.-É. Levillain"
+  ],
+  "note": "Historian. Cites and prints in part letters of Nationaal Archief 3.01.18 inv. 417 (paris1674): Mélanges de la Casa de Velázquez 42-2 (2012)."
  }
 ]
 }

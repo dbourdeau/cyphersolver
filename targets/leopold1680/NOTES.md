@@ -1,8 +1,8 @@
 # leopold1680: Emperor Leopold I to Charles II of Spain, Prague, 14 April 1680 (catalogue 1599)
 
-**Outcome (16 Dec 2026): read in part, open avenues. A key for about 94 percent of the groups (a syllabary with homophones and a separate unbarred series) was proposed by prinz-ai with GPT-6.3 Astra (issue #2501), from this project's transcription; the reading is continuous seventeenth-century Spanish. Nine unbarred word codes (seven guessed from context, two open), four silent signs and three cancellations are conjectural or inferred; the five transcription doubts below are unresolved. Earlier outcome (4 Nov 2026): not solved; transcribed, one control failed.**
+**Outcome (16 Dec 2026): read in part, open avenues. A key for about 94 percent of the groups (a syllabary with homophones and a separate unbarred series) was proposed by prinz-ai with GPT-6.3 Astra (issue #2501), from this project's transcription; the reading is continuous seventeenth-century Spanish. Nine unbarred word codes (seven guessed from context, two open), four silent signs and three cancellations are conjectural or inferred; three transcription doubts (181, 104, 120) are unresolved; the others were settled on the BNE image on 23 Dec 2026 (last section). Earlier outcome (4 Nov 2026): not solved; transcribed, one control failed.**
 
-Status: read in part, open avenues (16 Dec 2026). Was "attempted, open"; page docs/leopold1680.html rewritten 16 Dec 2026 (claims review owed).
+Status: read in part, open avenues (95 of 107 word slots, 88.8%, since the blind re-reading of 23 Dec 2026, last section; 94 of 107 before it) (16 Dec 2026). Was "attempted, open"; page docs/leopold1680.html rewritten 16 Dec 2026 (claims review owed).
 
 ## Source
 
@@ -51,11 +51,13 @@ English, Spanish and German. A Huntington record that surfaced in the vetting se
 
 Checked 7 Dec 2026 on the 1654-px scan, enlarged, and against the decode of 16 Dec 2026 (`key.tsv`, `decode.py`); all five stay marked.
 - 181? (line 6, group 4) - read: 181; checked: image, decode; heavy stroke through the group, 181 or 111 possible; the key has no value for 181 and treats the group as cancelled (x); unresolved
-- 75? (line 11, last group) - read: 75; checked: image, decode; struck through at the line end; 75 = O gives MIO, which fits; unresolved
-- 45? (line 14, group 6) - read: 45; checked: image, decode; 45 or 40; 45 = Q gives QUIEN, which fits; unresolved
-- 104? (line 15, group 3) - read: 104; checked: image, decode; overwritten by the stroke; the key treats the group as cancelled (x); unresolved
+- 45 (line 11, last group) - read: 45; checked: image (two blind copies, 23 Dec 2026), decode, independent transcription (full_page.tsv); read 75? before, struck through at the line end; the only group of its value, O in MIO, so key.tsv follows the sign
+- 46 (line 14, group 6) - read: 46; checked: image (two blind copies, 23 Dec 2026), decode, independent transcription (full_page.tsv); read 45? before; the only group of its value, Q in QUIEN, so key.tsv follows the sign
+- 104? (line 15, group 3) - read: 104; checked: image, decode; overwritten by the stroke; the key treats the group as cancelled (x); the blind copies of 23 Dec 2026 give 141 and 101, so the word around it (semeiante) is counted a hole; unresolved
 - 120? (line 19, group 2) - read: 120; checked: image, decode; the middle figure is blotted; 120 = RI fits CONCURIR; unresolved
-- 13? (line 17, group 11, position 214) - read: 13; checked: image (two full-page model passes, fauxnatty), decode, independent transcription (full_page.tsv); both passes give 43, the submitter proposes 43 = R, decode.py keeps 13; unresolved
+- 43 (line 17, group 11, position 214) - read: 43; checked: image (two full-page model passes, fauxnatty; two blind copies and a person, 23 Dec 2026), decode, independent transcription (full_page.tsv; hammarlind's reading, issue #2686, kept 13); read 13 before; 43 = R gives YR
+- 123 (line 13, group 14, position 162) - read: 123; checked: image (two blind copies and a person, 23 Dec 2026), decode; copy A and the person 123, copy B, full_page.tsv and the earlier transcription 128; 123 = RE gives NEGOCIARE
+- 104 (line 18, group 3) - read: 104; checked: image (two blind copies and a person, 23 Dec 2026), decode; copy A and the person 104, copy B 124; unchanged
 
 ### Full-page comparison, 14 December 2026
 
@@ -110,7 +112,7 @@ checks alignment and counts. It cannot decide which digit was written.
 
 - Unbarred word codes 36 (line 2.4), 44, 48, 72, 119, 139, 150, 154, 202: nine distinct expansions are conjecture from context or open (72 and 154 have no value). Blocker: no-key-material (no nomenclator sheet; [three candidate sheets and places to seek copies](key_search.md)).
 - The unbarred 224, four times: treated as silent; function unknown. Blocker: no-key-material.
-- Three cancellations (181? line 6.4, 104? line 15.3, 14 line 19.10), position 214 (13 or 43), and the open 83, 128, 120?: need the BNE image. Blocker: workable (open viewer page 5 and look at the five doubts and 214; the BNE Digital image route exists).
+- Three cancellations (181? line 6.4, 104? line 15.3, 14 line 19.10), and the open 83 and 120? (one use each): 15.3 was re-read on the BNE image on 23 Dec 2026 and stays unsettled. Blocker: no-key-material (83, 120), illegible (15.3).
 
 ## Escalation
 
@@ -121,7 +123,7 @@ The November leads record the starting position; the [December checks](key_searc
 - [x] known-keys: the 1664 Grana excerpt, the Spanish general codes Cg.51/52, the Dörffler and Charles XI keys and the Balbases margins were tested and fail (11-12 Dec 2026, key_search.md, check_candidates.py); the Reichskanzlei tables of 1668 are untested (no table online).
 - [x] print: Tomokiyo habsburg.htm, the DECODE ledgers and web searches found no decipherment (4 Nov 2026); Auer's chapter and the Spain chapter (Kryptologie im fruehneuzeitlichen Europa) were not seen.
 - [x] key-rebuild: a key for the letter, syllable and homophone series was proposed by prinz-ai with GPT-6.3 Astra (16 Dec 2026, issue #2501); what remains is the nomenclator series (nine codes) and the function of 224, for which a nomenclator sheet of the imperial court or a second letter in the same cipher (OeStA Spanien, AHN Estado) would be needed.
-- [ ] retry: the five transcription doubts, position 214 and the three cancellations are not retried on the BNE image.
+- [x] retry: the five transcription doubts, position 214 and the three cancellations were re-read blind on the BNE image on 23 Dec 2026 (last section): 11.14, 14.6, 13.14 and 17.11 changed, 6.4, 19.2 and 19.10 copied again as they stood, 15.3 open.
 
 ## 16 Dec 2026: the key of prinz-ai (issue #2501)
 
@@ -160,7 +162,7 @@ Files: `key.tsv` (75 numbers), `decode.py` (regenerates the interlinear), `readi
 ## Files
 
 `transcription.txt`, `key.tsv`, `decode.py`, `reading.md`, `profile.json`, `WORKLOG.md`, `solve_homophonic.py`, `check_candidates.py` and `key_search.md` (11 Dec 2026, PR #1783), `img/` (images, git-ignored).
-Catalogue 1599 and the DECODE queue (skip: no record) were updated the same day. `validation.tsv` is the reading aligned with the key; `python docs/_validate.py leopold1680 --write` gave a pass on 16 Dec 2026 (-1.91 per letter against -3.29 for random keys, best fit on shuffled text -2.10). No replay.py yet.
+Catalogue 1599 and the DECODE queue (skip: no record) were updated the same day. `validation.tsv` is the reading aligned with the key; `python docs/_validate.py leopold1680 --write` gave a pass on 16 Dec 2026 (-1.91 per letter against -3.29 for random keys, best fit on shuffled text -2.10), and again on 23 Dec 2026 on the corrected text (236 tokens: -1.93 against -3.27, best fit on shuffled text -2.10). No replay.py yet.
 
 ## 11 Dec 2026 — the 1664 Grana excerpt, two Spanish general codes and the Vienna key collection
 
@@ -1312,3 +1314,35 @@ for first, second in ((5, 5), (5, 6), (6, 5), (5, 7), (7, 5), (6, 6)):
             ):
                 print(rows[i][:2], rows[j][:2], a, b, left_values, right_values)
 ~~~
+
+## Blind re-reading of 23 Dec 2026
+
+By Claude Opus 5.6 (AI agent) for Brice Dudout, who read three contested signs himself (column "Person").
+
+- **Method.** Eleven lines (3, 6, 10, 11 and 13 to 19) were cut from the BNE page image, enlarged, shuffled under neutral names and
+  copied whole by two new model readers (Claude Opus 5.6). They were told neither the document, the language, the key, the reading nor
+  which groups were in doubt, and did not see each other. The rule was hashed before the strips were made: a value both copies give is
+  kept, even against this folder; a word is read only if the key gives it whole; read words can become holes.
+- **Control.** On the 134 groups not under review both copies agree with `transcription.txt` on 134.
+- **Picture sheet.** Brice Dudout then chose, among example signs from the same hand, the one matching each contested sign, without
+  seeing the wanted reading. The sheet mixed signs of three letters; its four counted control signs were all right. When the copies
+  differ, his answer decides if it equals one of them.
+
+| Line.group | Before | Copy A | Copy B | Person | Now | Effect |
+|---|---|---|---|---|---|---|
+| 11.14 | 75? | 45 | 45 | - | 45 | key row follows the sign (O, "mio"); no gain |
+| 13.14 | 128 | 123 | 128 | 123 | 123 | "negociare" read |
+| 14.6 | 45? | 46 | 46 | - | 46 | key row follows the sign (Q, "quien"); no gain |
+| 15.3 | 104? | 141 | 101 | - | open | "semeiante" becomes a hole |
+| 17.11 | 13 | 43 | 43 | 43 | 43 | "yr" read |
+| 18.3 | 104 | 104 | 124 | 104 | 104 | unchanged ("cierto") |
+
+- **Result: 94 to 95 of 107 word slots (88.8%), 12 holes.** Two gained, one lost. The loss follows from the rule: a group inside the word,
+  which the key treats as cancelled, was read three ways. If a cancelled group is held to be outside the word, the count is 96 of 107 (89.7%).
+- **Not counted.** 83 ("cuio") and 120 ("concurir") are copied again as they stand, but each value rests on its single use.
+- **Limits.** The two copies come from the same model, so they are not fully independent. 13.14 is divided: copy A and the person 123; copy B,
+  both passes of `full_page.tsv` and the earlier transcription 128. "negociare" is counted by the rule fixed in advance; with 128 it is a hole.
+- **What this changes elsewhere.** The counts in the December sections above (pairs, bands, single-omission tests) were made on the earlier
+  digits; `check_pairs.py` now gives a band discrepancy of 17.857 (2209 of 10,000 shuffles) instead of 14.911 (4301), still no structure.
+  `validation.tsv` follows the new digits, but `docs/_validate.py` was not run again: the score in `profile.json` is that of 16 Dec.
+- **Files.** `review/blind2/copy_a.txt`, `copy_b.txt`.

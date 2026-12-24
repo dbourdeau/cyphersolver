@@ -1,6 +1,8 @@
 # kassel1594: Alchemical cipher heading on f. 1r of Kassel, UB, 4° Ms. chem. 60[5,2 (Catalogue #11858)
 
-Status: read (26 of 26 cipher words read, 100.0%; plus 3 clear Arabic numerals `10`, `100`, `1000` in the same sentence).
+Status: read (25 of 26 cipher words, 96.2%; the hole is the p of *lapitem*). Three clear numbers stand in the same sentence: `100`, `100`, `1000`.
+
+Corrected on 23 Dec 2026 after a second, separate reading by Jacob Houtrouw with Claude Opus 5.6 (issue #3432), checked on the scan: the number in line 4 is 100, not 10, and the third sign of *lapitem* is the sign for o with a longer stem. The two readings agree on 108 of 110 signs (the others are this p and the first sign of *Ein*, which the second reading left open as [z]in).
 
 Catalogue #11858 (Class B, first break).
 
@@ -18,16 +20,16 @@ Catalogue #11858 (Class B, first break).
 
 The six ciphered lines at the head of f. 1r are not a standalone recipe, as the catalogue note ("(1r) Rezept in Geheimschrift") briefly summarised, but the **encrypted title and projection statement** introducing the clear German transmutation recipes directly below on the same page (*"Erstlich so mach ein Laug, Wie her nach folgen wirdt, darin du alle metal so du zu Tingiren begehrst zuvor Reinigen solt..."*, followed by *"Das Fyra wasser, zu bereiten, darin man die metal so man zu Tingiren begert ableschen sol"*).
 
-The heading states the purpose of the process: how to use the philosophers' stone (*lapitem*, Early New High German fortition of Latin *lapidem*) and project (*werffen*) it onto base metals, giving a two-stage multiplication/projection ratio (1 part to 10, and of 100 parts one part yielding 1,000 parts of good gold).
+The heading states the purpose of the process: how to use the philosophers' stone (*lapitem*, Early New High German fortition of Latin *lapidem*) and project (*werffen*) it onto base metals, giving a two-stage multiplication/projection ratio (1 part to 100, and of these 100 parts one part yielding 1,000 parts of good gold).
 
 ## Cipher system & key
 
-A **1:1 monoalphabetic substitution cipher** in invented and alchemical-looking signs (110 cipher signs, 19 base letters plus 2 distinct capital forms `[BOX_L]` = `D` and `[EPS_CAP]` = `E`, giving 21 sign shapes; index of coincidence `0.0724`), written with clear manuscript word spacing, clear Arabic numerals (`10`, `100`, `1000`), a line-wrap colon (`:` after `an` in Line 2 for `an-der`), and two periods (`.`). As normal in 16th-century German orthography, a single sign `[PI_BAR]` serves for both `u` and `v` (`du`, `und`, `auf`, `uon`, `gut`, `brauchen`).
+A **1:1 monoalphabetic substitution cipher** in invented and alchemical-looking signs (110 cipher signs, 19 base letters plus 2 distinct capital forms `[BOX_L]` = `D` and `[EPS_CAP]` = `E`, giving 21 sign shapes; index of coincidence `0.0724`), written with clear manuscript word spacing, clear Arabic numerals (`100`, `100`, `1000`), a line-wrap colon (`:` after `an` in Line 2 for `an-der`), and two periods (`.`). As normal in 16th-century German orthography, a single sign `[PI_BAR]` serves for both `u` and `v` (`du`, `und`, `auf`, `uon`, `gut`, `brauchen`).
 
 The complete key table is in [`key.tsv`](key.tsv). Notably:
 - `[SUN]` (circled dot, standard alchemical symbol for *Sol*/gold) stands for `f` (`auf`, `werffen`).
 - `[OMEGA]` stands for `t` (with a consistent left baseline loop and right curl, seen across `lapitem`, `metal`, `solt`, `theil`, `theilen`, `gut`, `golt`, `gibt`).
-- `[O_STEM]` (`o`, bowl with tall stem and no descender) and `[P_STEM]` (`p`, bowl pierced vertically with a descender below the loop) are visually distinct.
+- `[P_STEM]` (`p`, once) is the ring with a stem that stands for `o` (`[O_STEM]`), with a longer stem: 123 pixels against 89 to 100 in the four certain o (measured in issue #3432). It has no descender. The key alone gives o or p here; *lapitem* comes from the sense, so the word is a hole.
 
 ### Check of the key table on f. 125v
 
@@ -36,8 +38,8 @@ Catalogue #11858 noted a cipher table on f. 125v (ORKA image 258, `00000258.tif`
 ## Cryptanalysis & statistical control
 
 The key was recovered **ciphertext-only** directly from the high-resolution ORKA scan of f. 1r without any external key or plaintext:
-1. The clear Arabic numerals `10`, `100`, and `1000` on Lines 4–5 immediately anchored the surrounding five- and seven-letter words (`[OMEGA][H_BAR][C_REV][Y_DESC][V_TICK]` = *theil*, `[OMEGA][H_BAR][C_REV][Y_DESC][V_TICK][C_REV][Z_FLAT]` = *theilen*, and `[C_REV][Y_DESC][Z_FLAT]` = *ein*).
-2. Propagating those six values (`t, h, e, i, l, n`) resolved the grammatical frame across all six lines (`wie du den`, `und auf Ein oder an-der metal werffen solt`, `Das ein theil 10 und uon den 100 theilen ein theil 1000 thei-len gut golt gibt`).
+1. The clear Arabic numerals on Lines 4–5 (the first was then read as `10`; it is `100`) immediately anchored the surrounding five- and seven-letter words (`[OMEGA][H_BAR][C_REV][Y_DESC][V_TICK]` = *theil*, `[OMEGA][H_BAR][C_REV][Y_DESC][V_TICK][C_REV][Z_FLAT]` = *theilen*, and `[C_REV][Y_DESC][Z_FLAT]` = *ein*).
+2. Propagating those six values (`t, h, e, i, l, n`) resolved the grammatical frame across all six lines (`wie du den`, `und auf Ein oder an-der metal werffen solt`, `Das ein theil 100 und uon den 100 theilen ein theil 1000 thei-len gut golt gibt`).
 3. Contrast and `(R - B)` blue-channel enhancement of the faded right corner of Line 1 confirmed the six signs of `brauc?h?` (continuing to `en` on Line 2 = `brauchen`).
 
 ### Reproducible offline control (`control_test.py`)
@@ -70,7 +72,7 @@ Running `python targets/kassel1594/control_test.py` against `lang/lexicons/de.js
 
 ## Remaining gaps
 
-- none: all 6 cipher lines (110 cipher signs, 26 cipher words plus 3 clear numerals) on f. 1r are read. The remaining alphabet letters (`j/k/q/x/y/z`) do not occur in this six-line heading.
+- *la[p]item* (Line 1): one example cannot show whether the longer stem is a sign for p or a slip (too short). The other 25 of 26 cipher words are read. The remaining alphabet letters (`j/k/q/x/y/z`) do not occur in this six-line heading.
 
 ## Escalation
 
@@ -80,4 +82,5 @@ Running `python targets/kassel1594/control_test.py` against `lang/lexicons/de.js
 ## Credits
 
 - **Jakub Frąckiewicz (`kubafracek`)**: transcription from ORKA native IIIF scan, ciphertext-only key recovery, statistical control script, reading, and English translation (23 Dec 2026), assisted by **Gemini** (Google DeepMind) for image inspection, script drafting, and verification.
+- **Jacob Houtrouw (`houtrouw`)**: second, separate reading with Claude Opus 5.6, and the correction of the number in line 4 (issue #3432, 23 Dec 2026).
 - **Universitätsbibliothek Kassel (ORKA)** and **Hartmut Broszinski / Handschriftenportal**: digitisation and catalogue record.

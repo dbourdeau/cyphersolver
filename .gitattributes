@@ -22,6 +22,9 @@ targets/deboli1786/k4/tools/*.py whitespace=-trailing-space
 targets/deboli1786/k4/lecture/*.tsv whitespace=-trailing-space
 targets/deboli1786/k4/*265*.txt whitespace=-trailing-space
 
+# juel1647: hashed blind copies and measurements of the 1645 letters have rows ending in a tab or a space
+targets/juel1647/christianopel_1645/** -whitespace
+
 # hashed:start (tools/frozen_attributes.py --write; do not edit by hand)
 lang/* -text
 lang/lexicons/* -text
@@ -202,6 +205,10 @@ targets/bourdeaux1808/dudout/inv319-fr/transcriptions/fusion/* -text
 targets/bourdeaux1808/dudout/inv319-fr/transcriptions/passeA/* -text
 targets/bourdeaux1808/dudout/inv319-fr/transcriptions/passeB/* -text
 targets/breant1673/c170-1/* -text
+targets/bruyninx1672/verification/* -text
+targets/bruyninx1672/verification/inv274/* -text
+targets/bruyninx1672/verification/readers/* -text
+targets/bruyninx1672/verification/second_copy/* -text
 targets/bunkerhill1899/verification/* -text
 targets/buys1800/validation/* -text
 targets/cabrera1916/* -text
@@ -434,6 +441,7 @@ targets/ericsberg289-1674/measurement_P112_inconclusive/* -text
 targets/ericsberg289-1674/measurement_P112_inconclusive/inputs/* -text
 targets/ericsberg289-1674/measurement_P112_inconclusive/sortie/* -text
 targets/escudero1891/* -text
+targets/exiles1736/verification_kubafracek/* -text
 targets/fec1955/verification/* -text
 targets/felicista1922/* -text
 targets/ferdinand1552/dudout/controls/* -text
@@ -605,6 +613,12 @@ targets/juanmanuel1521/records/round2/* -text
 targets/juanmanuel1521/records/round2/tests/* -text
 targets/juanmanuel1521/records/verification/* -text
 targets/juanmanuel1521/records/verification/tests/* -text
+targets/juel1647/christianopel_1645/* -text
+targets/juel1647/christianopel_1645/copies/* -text
+targets/juel1647/christianopel_1645/measure/* -text
+targets/juel1647/christianopel_1645/protocol/* -text
+targets/juel1647/christianopel_1645/sheet149/* -text
+targets/juel1647/christianopel_1645/tools/* -text
 targets/kain1915/verification/* -text
 targets/kain1915/verification/earlier_plan/* -text
 targets/kaliningrad/contributor_craigvg/heldout/* -text
@@ -669,6 +683,7 @@ targets/kopp1920no627/evidence/* -text
 targets/kopp1920no627/recovery/* -text
 targets/krag1660/verification/* -text
 targets/kun1919/* -text
+targets/lacroix1607/verification_kubafracek/* -text
 targets/law-lauriston-c2-099-1767/* -text
 targets/law-lauriston-c2-099-1767/verification/* -text
 targets/law-lauriston-c2-099-1767/verification/consolidation/* -text
@@ -760,6 +775,7 @@ targets/maximiliana1510/protocol_deburgo1514/* -text
 targets/mayenne1586c2/dudout/sign_check_2511/* -text
 targets/mayenne1586c2/dudout/sign_check_2511/scripts/* -text
 targets/mazfouquet1652/measure/* -text
+targets/mazfouquet1652/verification_kubafracek/* -text
 targets/medici1460_2353/verification/* -text
 targets/medici_2310/verification/* -text
 targets/mendoza1549/dudout/sign_check_2311/* -text
@@ -843,6 +859,7 @@ targets/noetzlin1907/telegrams_1904/second_copy/* -text
 targets/noriega1908/* -text
 targets/noriega1908/texts/* -text
 targets/noriega1908/verification/* -text
+targets/nunez1899/zamacona1910/verification/* -text
 targets/nyconsulate1903/* -text
 targets/nyconsulate1903/blind/* -text
 targets/nyconsulate1903/mesure530/* -text
@@ -973,6 +990,7 @@ targets/servin1923/* -text
 targets/servin1923/scripts/* -text
 targets/servin1923/texts/* -text
 targets/servin1923/verification/* -text
+targets/servin1923/verification/letters_1923-1926/* -text
 targets/servin1923/verification/period_clear/* -text
 targets/servin1923/verification/sheet_1.73.2/* -text
 targets/servin1923/verification/six_letters/* -text
@@ -1054,6 +1072,10 @@ targets/toreno1897/verification/* -text
 targets/torstenson1645/* -text
 targets/torstenson1645/verification/* -text
 targets/torstenson1645/verification_079R/* -text
+targets/toulon1803/pairs_2026-12-23/* -text
+targets/toulon1803/pairs_2026-12-24/* -text
+targets/toulon1803/pairs_2026-12-24/readers/* -text
+targets/toulon1803/pairs_2026-12-24/transcriptions/* -text
 targets/trevino1878/verification/heldout/cible1/* -text
 targets/trevino1878/verification/heldout/cible2/* -text
 targets/trevino1878/verification/heldout/gel1/* -text
@@ -1132,6 +1154,9 @@ targets/wellington1922b/T1/* -text
 targets/wellington1922b/T2/* -text
 targets/wellington1922b/protocol/* -text
 targets/wellington1922b/settle/* -text
+targets/wolfsen1673/bruyninx1675/verification/* -text
+targets/wolfsen1673/conference1673/verification/* -text
+targets/wolfsen1673/haren1672/verification/* -text
 targets/wulf1765/reading/* -text
 targets/wulf1765/verification/* -text
 targets/zablocki1780/key/v8/* -text
@@ -1211,3 +1236,8 @@ targets/trevino1878b/verification/** -text -whitespace
 
 # vieregg1778: protocol, data and scripts kept as hashed
 targets/vieregg1778/verification/** -whitespace
+
+# rusdorf1635: protocol, data and scripts kept as hashed
+targets/rusdorf1635/verification/frozen/** -text -whitespace
+# torring1718, 19 January 1719: protocol, copies and results kept as hashed
+targets/torring1718/verification/wien131-19jan1719/** -whitespace

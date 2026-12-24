@@ -2032,3 +2032,24 @@ a tall straight shaft beside the loops. The first pass also labels
 None of those three contexts independently supplies *vous*. I would
 keep the two proposed expansions marked, without changing the key
 for `Sz`, `3h`, `CG` or `C3` generally.
+
+## An independent second transcription (23 December 2026)
+
+alis-wq transcribed the 70 lines from the Gallica images and Tomokiyo's
+table, by their own statement without having seen this folder, issue
+#1721 or PR #2033 (issue #2982, PR #3406, `alis_wq_independent/`):
+2,902 tokens. Their key applied to their signs gives their decode on all
+70 lines. They reach z, the diagonal *qui* and the 6-like x separately.
+
+An AI agent for the maintainers compared their signs with our bracketed
+words on views 159 and 160. Six brackets are taken out of
+`texts/working_reading.md`, because their sign and the image agree with
+the letter: *gens* (R12.6), *metre* (R13.41), *tres mary* (R25.18),
+*n'a rien* (V25.23), *suire* (V30.21, blotted) and *des* (H3.1).
+
+These stay as they were. *[p|m]in* (V17.35): the image favours p, but
+their sign 6 stands for p and for m alike. *a[x]ces* (V22): the same
+sign, so it does not decide. *[s]olic[i]ter* (H6): their signs give the
+word, but the s is at the library stamp. *tro[u]ez* (H3): they read y
+there, not u. The words were not counted again, and the shares above are
+unchanged.

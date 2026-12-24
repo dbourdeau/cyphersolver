@@ -61,8 +61,8 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "No reading found: Princeton Geniza Project record read 24 Nov 2026 (no transcription, translation or bibliography; input by Alan Elbaum 2021); 25 Nov 2026 Geniza literature survey and thorough sweep (PGP dump, Bohak 2010, Cambridge Genizah blog, Elbaum 2022 Q&A) name no reading; web search 24 Nov 2026 finds no record; DECODE harvest in the repository has no entry. Bohak, Elbaum and Zinger not asked.",
+   "exists": "online",
+   "where": "Princeton Geniza Project 33913, transcription and description by Alan Elbaum (2026); found 23 Dec 2026, after our attempts of November 2026.",
    "found": "not found",
    "used": false
   },
@@ -222,21 +222,39 @@
    ],
    "what": "Shape resemblance noted, not tested: several classes look like Hebrew semi-cursive letters (HC like bet, HK like he, PI like het or tav, Z7 like dalet or resh, RO like samekh, LS and LT like lamed ascenders), but a bet-like HB+HC at 14 percent of the signs and the SB/WV bigram do not fit plain Hebrew; the sign set may be a substitution over a Hebrew-shaped alphabet. The verso is Arabic script, so Judaeo-Arabic is the natural plaintext to try with the new tokens.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "literature search",
+   "technique": [
+    "other"
+   ],
+   "what": "Princeton Geniza Project record 33913 re-read: Alan Elbaum (2026) has read the leaf as a tally of sums in Coptic numerals, with the image turned by 180 degrees.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Elbaum's figures added up: all ten rows equal the sums read in the margin (check_sums.py).",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "method": "not solved",
-  "method_basis": "No reading: the transcription is a first pass at shape-class level, the system is not identified, and the monoalphabetic language-model attacks scored at the level of shuffled controls.",
+  "method": "not applicable",
+  "method_basis": "Not a cipher: an account in Coptic numerals, read by Alan Elbaum (PGP 33913, 2026); the ten row sums were checked here and all agree.",
   "contribution": [
    "transcription"
   ],
-  "class": "not read",
+  "class": "not a cipher",
   "fraction_read": 0,
   "verification": [
-   "none"
+   "independent verification"
   ],
-  "key": "none",
-  "notes": "In progress. No sign-level transcription yet; the next step is a human or high-resolution per-sign contact-sheet transcription, then a sign-by-sign comparison with the zimam numeral chart.",
+  "key": "not applicable",
+  "notes": "Read by Alan Elbaum, not by this project. Our numeral hypothesis was recorded in November but not tested.",
   "gaps": []
  }
 }

@@ -43,8 +43,8 @@ R08 ce[?] ou ilz ne surpreignent des places car ilz ne taschent
 R09 que a [s] metre ceste prouince aussi mal ou pis que le [?] et toute
 R10 ‹[e]n praguerie› et se sentent tant suportez que enfin ilz oze
 R11 ront entreprendre toutes choses ie recongnoy que la plus
-R12 part des [g]ens ont tres mariz dont aucuns m'ont parle et di
-R13 ct que s'ilz uoyoient qu'il pleust a sa maieste y faire m[e]tre
+R12 part des gens ont tres mariz dont aucuns m'ont parle et di
+R13 ct que s'ilz uoyoient qu'il pleust a sa maieste y faire metre
 R14 la main a bon essient ilz s'i employeroient ensemble a les
 R15 ruyner et qu'il fault ‹ne craindre que a ses uoleurs la ilz›
 R16 ‹ueul antreprendre› les armes et rentrer a la guerre ‹lao›
@@ -69,7 +69,7 @@ R21 au pris du ‹g[e][n]aral› de ce royaume et sur ce leroy hl me dis
 R22 t qu'il me prioit qu'encores que ie usse plus particulier et expr
 R23 es comand[e]ment du leroy ie n'entreprince rien contre le ca
 R24 le ou aultrement ie m'ataquerois a luy ie luy feis resp
-R25 ponce que ie seroys tre[s] mary qu'il eust ceste opinion m
+R25 ponce que ie seroys tres mary qu'il eust ceste opinion m
 R26 ais que ie ne debuoys seruice que au leroy seul et que quand le
 R27 ciel et la terre se deburoiet renuersar sur mes es
 R28 paules ie ne failirois iamais d'entreprendre et
@@ -133,12 +133,12 @@ V21 ‹des est estat› le sieur de sai[n]t suplice m'a mande le
 V22 s courses et a[x]ces dont usent ceulx qui se sont
 V23 saisiz de sa maison de comiac en quercy i'en feiz insan
 V24 ze au leroy hl qui m'asseura auoir escript [a] les faire
-V25 cesser toutefoys de cela il [n]'a rien este faict car
+V25 cesser toutefoys de cela il n'a rien este faict car
 V26 presentement ie uiens de receuoir lres de saint su
 V27 plice par ou il me mande que au lien de trente qu'ilz estoi
 V28 ent ilz sont a present plus de six uingtz dans
 V29 sa maison le sieur de la rochefoucault est arriu
-V30 e pres du leroy hl delibere de [s]uire du tout son parti
+V30 e pres du leroy hl delibere de suire du tout son parti
 ~~~
 
 ## Bayonne and the Boucau
@@ -151,7 +151,7 @@ the project remains uncertain.
 ~~~
 H1 leroy hl m'a dict que leroy luy a parmis de bastir au boucault qu'il
 H2 pretend s'estre ‹oprert› dans ses terres i'ay parle a
-H3 [d]es habitans de bayonne que i'ay tro[u]ez en uolonte de s'o
+H3 des habitans de bayonne que i'ay tro[u]ez en uolonte de s'o
 H4 poser si ie uoy [q] ce soict a bon e[ss]ient qui y ueuile faire
 H5 trauailer ie ne faudray soubz main a les en faire
 H6 [s]olic[i]ter me semblant que c'est le plus doulx

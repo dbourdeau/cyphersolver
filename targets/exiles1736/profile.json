@@ -134,6 +134,12 @@
    "kind": "verification",
    "what": "Decrypt audit, marking: 11 places marked in reading.md with no letter changed: the case endings supplied on code-group names (Stanisław[a] 5 times, Stanisław[em], August[a], Warszaw[y], Warszaw[ie]), z[e], and two whole words where the key gives other letters ([repliką] for reppliką, [W.] for wo). The header now states the spelling convention of the cipher passages (diacritics added, u and v for w, aż for asz) and names decryption.txt as the mechanical text. Hole rate by research/reading_audit/v2_score.py 0.018 before, 0.026 after; read_share, state and class left as they were.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Independent blind transcription of all 139 cipher rows from the AGAD scans by Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek), then compared with transcription.txt by prabal: 2,843 of 2,844 signs and 2,661 of 2,673 word divisions equal. The one sign difference, settled on the scan, is code group 156 (not 136) in p5.22, so 156 occurs twice; Warsaw or the court there is proposed for both places from context. 11 word divisions corrected, one open. Changes are in verification_kubafracek/transcription_v2.txt; the main files and fraction_read are unchanged. AI-assisted, no human palaeographer.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -161,6 +167,12 @@
     "role": "solution",
     "note": "key, transcription and reading of AGAD 1401; issue #320; repository prabal-rje/branicki-1757, CC BY 4.0",
     "date": "2026-11-07"
+   },
+   {
+    "who": "kubafracek",
+    "role": "verification",
+    "note": "blind transcription of the whole cipher text from the scans, compared with the contributor's; code group 156 for 136 in p5.22; AI-assisted (Claude)",
+    "date": "2026-12-23"
    }
   ],
   "gaps": [

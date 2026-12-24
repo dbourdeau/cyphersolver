@@ -1,6 +1,224 @@
 {
- "_about": "Queue of pending DECODE edits. Add entries via the /writeup skill; build with decode_updates/build.py; set sent:true once edited on DECODE.",
+ "_about": "Queue of pending DECODE edits. Add entries via the /writeup skill; build with decode_updates/build.py; set sent:true once edited on DECODE. Brice Dudout agreed on 23 Dec 2026 (issue #3450) that his own transcriptions, keys and readings may go (no images; not geheimschrift1932; breves1610 waits for George Lasry). In shared folders a HOLD that names other people stays until they agree too.",
  "targets": {
+  "starhemberg1758": {
+   "writeup": "https://cyphersolver.com/starhemberg1758.html",
+   "skip": "The letter has no DECODE record named in the target files. Possible note for the key records R1695 and R1698: the key was used in Starhemberg’s letter from Paris of 23 May 1758. A person with a login should first open R1698 pages 2 and 4 and check es 31211, s 31168, sich 30073 and en 55.",
+   "hold": "HOLD: contributed reading and key table (Andrew Aymeloglu, issue #555, PR #3444) and Satoshi Tomokiyo’s transcription. Do not send them until they agree. The photographs are private and never go."
+  },
+  "stenbock1713": {
+   "writeup": "https://cyphersolver.com/stenbock1713.html",
+   "skip": "No DECODE record is named in the target files (Riksarkivet SE/RA/760004/42); DECODE was not searched again for this write-up, so there is nothing to correct yet.",
+   "hold": "HOLD: contributed key and reading (Viktor Kvant, PR #3348). Do not send them until the contributor agrees. Brice Dudout agreed on 23 Dec 2026 (issue #3450) for his own transcription and reading (PR #645)."
+  },
+  "kassel1719": {
+   "writeup": "https://cyphersolver.com/kassel1719.html",
+   "skip": "No DECODE record of Riksarkivet K 238 was found in public listings (NOTES, 23 Dec 2026); DECODE behind its login was not searched, so there is nothing to correct yet.",
+   "hold": "HOLD: contributed transcriptions, keys and readings (Viktor Kvant, PR #3139). Do not send them until the contributor agrees."
+  },
+  "dedera1916": {
+   "writeup": "https://cyphersolver.com/dedera1916.html",
+   "skip": "No DECODE record was found in the catalogue vetting of 7128 (8 Dec 2026), so there is nothing to correct.",
+   "hold": "HOLD: contributed transcription, key and reading (William L. L. Williams V, PR #2574). Do not send them until the contributor agrees."
+  },
+  "ahsedena1914": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Bernardo Montalvo, issue #3298)."
+  },
+  "diaz1911": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Bernardo Montalvo, issue #3298)."
+  },
+  "r5457": {
+   "writeup": "https://cyphersolver.com/r5457.html",
+   "key": {
+    "file": "targets/r5457/key.tsv",
+    "lang": "IT",
+    "how": "recovered from the ciphertext alone by Mikael Hammarlind (issue #3333). The contemporary key sheet is on DECODE R2853, image P72, left page; targets/r5457/key_sheet.tsv has its values, which replace those of key.tsv for the triangle (h, not l) and 22 (null) and fill the open signs"
+   },
+   "cite": "Mikael Hammarlind, issue #3333 of dbourdeau/cyphersolver (23 and 24 Dec 2026), CC BY 4.0.",
+   "hold": "HOLD: contributed work (Mikael Hammarlind, issue #3333, CC BY 4.0). Do not send the transcription, key or reading until the contributor agrees to DECODE use; metadata corrections may go.",
+   "fields": {},
+   "records": {
+    "R5457": {
+     "decode_status": "N/A",
+     "proposed": "Decrypted",
+     "fields": {
+      "plaintext_lang": "Italian",
+      "cleartext_lang": "Italian"
+     },
+     "note": "Undated letter on a truce or peace; the leaf names no writer, reader or place. The year 1450 on the record is a placeholder. The key sheet is DECODE R2853, image P72, left page (Cremona, Albertoni 97, 21 May 1455, Gian Filippo Fieschi), so sender Gian Filippo Fieschi, receiver Francesco Sforza and a date after 21 May 1455 are very probable. That identification is the contributor's: send it only when the contributor agrees. 112 of 117 cipher words. Two signs open; words in braces in the reading are probable values, not read.",
+     "reading": [
+      {
+       "file": "targets/r5457/reading.md"
+      },
+      {
+       "file": "targets/r5457/translation.md"
+      }
+     ],
+     "sent": false,
+     "transcription": [
+      "targets/r5457/r5457_signs.txt"
+     ]
+    }
+   },
+   "note": "Written up 23 Dec 2026. Metadata may go; transcription, key and reading held."
+  },
+  "savona1478": {
+   "writeup": "https://cyphersolver.com/savona1478.html",
+   "key": {
+    "file": "targets/savona1478/key.tsv",
+    "lang": "IT",
+    "how": "recovered from R5549 alone by Mikael Hammarlind (issue #3370)"
+   },
+   "cite": "Mikael Hammarlind, issues #3370, #3408 and #3344 of dbourdeau/cyphersolver (23 Dec 2026), CC BY 4.0.",
+   "hold": "HOLD: contributed work (Mikael Hammarlind, issues #3370, #3408 and #3344, CC BY 4.0). Do not send the transcription, key or reading until the contributor agrees to DECODE use; metadata corrections may go.",
+   "fields": {},
+   "records": {
+    "R5549": {
+     "decode_status": "N/A",
+     "proposed": "Partially decrypted",
+     "fields": {
+      "start_year": "1478",
+      "start_month": "9",
+      "start_day": "1",
+      "end_year": "1478",
+      "origin_city": "Savona",
+      "sender": "Ambrosius Mirabalia, castellan, and the other officials of Savona",
+      "receiver": "The dukes of Milan (inferred)",
+      "plaintext_lang": "Italian"
+     },
+     "note": "Ambrosius Mirabalia, castellan, and the other officials of Savona to the dukes of Milan (inferred from the address), 1 September 1478. 296 of 329 cipher words. Same cipher as R5544 and the slip pasted under R5547.",
+     "reading": [
+      {
+       "file": "targets/savona1478/reading.md",
+       "section": "## R5549"
+      },
+      {
+       "file": "targets/savona1478/translation.md",
+       "section": "## R5549"
+      }
+     ],
+     "sent": false,
+     "transcription": [
+      "targets/savona1478/r5549_signs.txt"
+     ]
+    },
+    "R5544": {
+     "decode_status": "N/A",
+     "proposed": "Decrypted",
+     "fields": {
+      "sender": "Ambrosius (Mirabalia, by the signature of R5549)",
+      "receiver": "The dukes of Milan (inferred)",
+      "plaintext_lang": "Italian"
+     },
+     "note": "Undated postscript (Data ut in litteris) signed Ambrosius, in the cipher and the hand of R5549 (Savona, 1 September 1478). 67 of 70 cipher words with the key of R5549, no value changed.",
+     "reading": [
+      {
+       "file": "targets/savona1478/reading.md",
+       "section": "## R5544"
+      },
+      {
+       "file": "targets/savona1478/translation.md",
+       "section": "## R5544"
+      }
+     ],
+     "sent": false,
+     "transcription": [
+      "targets/savona1478/r5544_signs.txt"
+     ]
+    }
+   },
+   "note": "Written up 23 Dec 2026. Metadata may go; transcription, key and reading held. R5547 (the slip) is queued under fregoso1478."
+  },
+  "fregoso1478": {
+   "writeup": "https://cyphersolver.com/fregoso1478.html",
+   "key": {
+    "file": "targets/fregoso1478/key.tsv",
+    "lang": "IT",
+    "how": "recovered from the ciphertext alone by Mikael Hammarlind (issue #3344); the slip is in another key, targets/savona1478/key.tsv"
+   },
+   "cite": "Mikael Hammarlind, issue #3344 of dbourdeau/cyphersolver (23 Dec 2026), CC BY 4.0.",
+   "hold": "HOLD: contributed work (Mikael Hammarlind, issue #3344, CC BY 4.0). Do not send the transcription, key or reading until the contributor agrees to DECODE use; metadata corrections may go.",
+   "fields": {},
+   "records": {
+    "R5547": {
+     "decode_status": "N/A",
+     "proposed": "Partially decrypted",
+     "fields": {
+      "start_year": "1478",
+      "start_month": "10",
+      "start_day": "24",
+      "end_year": "1478",
+      "origin_city": "Savona",
+      "receiver": "The dukes of Milan (inferred)",
+      "plaintext_lang": "Italian"
+     },
+     "note": "Two texts in two ciphers. Main leaf: an unnamed agent at Savona to the dukes of Milan (inferred from the address), 24 October 1478 (a stroke crosses the day; 23 is possible), 427 of 443 cipher words. The slip pasted below it, by a writer named Andreas, undated, is in the cipher of R5549 and R5544: 38 of 43 cipher words (key: targets/savona1478/key.tsv).",
+     "reading": [
+      {
+       "file": "targets/fregoso1478/reading.md"
+      },
+      {
+       "file": "targets/fregoso1478/translation.md"
+      },
+      {
+       "file": "targets/savona1478/reading.md",
+       "section": "## SLIP"
+      }
+     ],
+     "sent": false,
+     "transcription": [
+      "targets/fregoso1478/r5547_signs.txt",
+      "targets/savona1478/slip_signs.txt"
+     ]
+    }
+   },
+   "note": "Written up 23 Dec 2026. Metadata may go; transcription, key and reading held."
+  },
+  "limantour1898": {
+   "writeup": "https://cyphersolver.com/limantour1898.html",
+   "skip": "Not on DECODE (CEHM-Carso, Mexico): a public search found no record for Limantour, Reyes or CDLIV, so there is no record to edit.",
+   "consent": "Brice Dudout agreed on 23 December 2026 (issue #3450) that transcriptions, keys and readings of their own may go to DECODE; no images"
+  },
+  "evora1913": {
+   "writeup": "https://cyphersolver.com/evora1913.html",
+   "skip": "No DECODE record is named in the notes; the catalogue vetting of 6 Dec 2026 found no matching record in public DECODE searches. HOLD: do not send until the contributor agrees (joaocpst-code, issue #3318)."
+  },
+  "lagarde1577": {
+   "skip": "No DECODE record for this letter in the harvested DECODE dump (catalogue vetting, 21 Dec 2026; the live site was not queried). HOLD: do not send until the contributor agrees (Jakub Frąckiewicz, PR #3434).",
+   "writeup": "https://cyphersolver.com/lagarde1577.html"
+  },
+  "kassel1625": {
+   "skip": "No DECODE record names this manuscript (stored DECODE lists, catalogue vetting of 21 Dec 2026; live list searched by Tarruck Wheeler, 23 Dec 2026, as reported). HOLD: do not send until the contributors agree (Tarruck Wheeler and Jacob Houtrouw, issue #3383).",
+   "writeup": "https://cyphersolver.com/kassel1625.html"
+  },
+  "kassel1604": {
+   "skip": "No DECODE record names this manuscript (stored DECODE lists, catalogue vetting of 21 Dec 2026; live list searched by Tarruck Wheeler, 23 Dec 2026, as reported). HOLD: do not send until the contributors agree (Tarruck Wheeler and Jacob Houtrouw, issue #3374).",
+   "writeup": "https://cyphersolver.com/kassel1604.html"
+  },
+  "kassel1583": {
+   "skip": "No DECODE record names this manuscript (live list searched by Tarruck Wheeler, 23 Dec 2026, as reported). HOLD: do not send until the contributor agrees (Jacob Houtrouw, issue #3428).",
+   "writeup": "https://cyphersolver.com/kassel1583.html"
+  },
+  "kassel1637": {
+   "writeup": "https://cyphersolver.com/kassel1637.html",
+   "skip": "No DECODE record for Kassel 2° Ms. chem. 15 (issue #3426). If proposed as a new record: list of 53 alchemical signs with names in German and Latin, before about 1637, simple substitution, 153 of 154 words; scans public on ORKA.",
+   "hold": "HOLD: contributed transcription, key and reading (Jacob Houtrouw, issue #3426, CC BY 4.0). Do not send them until the contributor agrees to DECODE use."
+  },
+  "kassel1610": {
+   "writeup": "https://cyphersolver.com/kassel1610.html",
+   "skip": "No DECODE record for Kassel 4° Ms. chem. 31 or 52 (catalogue vetting, 21 Dec 2026, and issues #3422, #3423). If proposed as new records: German recipes, early 17th century, simple substitution, 40 of 40 words; cover label, 1 of 3 words sure; scans public on ORKA.",
+   "hold": "HOLD: contributed transcription, key and reading (Jacob Houtrouw, issue #3422, #3423, CC BY 4.0). Do not send them until the contributor agrees to DECODE use."
+  },
+  "kassel1586": {
+   "writeup": "https://cyphersolver.com/kassel1586.html",
+   "skip": "No DECODE record for Kassel 4° Ms. chem. 60[3,3 (catalogue vetting, 21 Dec 2026, and issue #3421). If proposed as a new record: four German notes, about 1586, simple substitution, 30 of 31 words; scans public on ORKA.",
+   "hold": "HOLD: contributed transcription, key and reading (Jacob Houtrouw, issue #3421, CC BY 4.0). Do not send them until the contributor agrees to DECODE use."
+  },
+  "egli1605": {
+   "writeup": "https://cyphersolver.com/egli1605.html",
+   "skip": "No DECODE record for Kassel 4° Ms. chem. 58 (catalogue vetting, 21 Dec 2026, and issue #3424). If proposed as a new record: Raphael Egli, Latin remark, 1605-1621, null cipher, 3 of 3 words; scan public on ORKA.",
+   "hold": "HOLD: contributed transcription, key and reading (Jacob Houtrouw, issue #3424, CC BY 4.0). Do not send them until the contributor agrees to DECODE use."
+  },
   "enriquez1932": {
    "skip": "No DECODE record found (catalogue vetting of 21 Dec 2026, full DECODE dump), so there is nothing to correct. HOLD: do not send the transcription, key or reading until the contributor agrees (Andrew Aymeloglu, PR #3400).",
    "writeup": "https://cyphersolver.com/enriquez1932.html"
@@ -30,112 +248,112 @@
    "skip": "No DECODE record is known for this letter (Forum Polizeigeschichte Sachsen, inv. 14-20); the stored DECODE lists were searched on 21 Dec 2026, the live site was not. HOLD: private letter, deciphered with the key completed by Brice Dudout (PR #3177); do not send until the contributor agrees."
   },
   "trevino1878": {
-   "skip": "Not on DECODE (SEDENA, Mexico City, Operaciones Militares XI/481.4; no record found), so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PRs #3213, #3327); do not send until the contributor agrees."
+   "skip": "Not on DECODE (SEDENA, Mexico City, Operaciones Militares XI/481.4; no record found), so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "servin1923": {
-   "skip": "No DECODE record for these letters (CEHM-Carso DCXXI; the public list was searched on 23 Dec 2026), so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PR #3299); do not send until the contributor agrees."
+   "skip": "No DECODE record for these letters (CEHM-Carso DCXXI; the public list was searched on 23 Dec 2026), so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "sapien1908": {
    "skip": "Not on DECODE (SEDENA, Mexico City, Operaciones Militares XI/481.4; no record found), so there is no edit to send. HOLD: contributed transcription (Viktor Kvant, PR #3112); do not send until the contributor agrees."
   },
   "perez1923": {
-   "skip": "No DECODE record for these letters (CEHM-Carso DCXXI; the public list was searched on 23 Dec 2026), so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PR #3299); do not send until the contributor agrees."
+   "skip": "No DECODE record for these letters (CEHM-Carso DCXXI; the public list was searched on 23 Dec 2026), so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "mariscal1922": {
-   "skip": "No DECODE record for these letters (CEHM-Carso DCXXI; the public list was searched on 23 Dec 2026), so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PR #3299); do not send until the contributor agrees."
+   "skip": "No DECODE record for these letters (CEHM-Carso DCXXI; the public list was searched on 23 Dec 2026), so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "duhart1926": {
-   "skip": "No DECODE record for these letters (CEHM-Carso DCXXI; the public list was searched on 23 Dec 2026), so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PR #3299); do not send until the contributor agrees."
+   "skip": "No DECODE record for these letters (CEHM-Carso DCXXI; the public list was searched on 23 Dec 2026), so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "corona1871": {
    "skip": "Not on DECODE (SEDENA, Mexico City, Operaciones Militares XI/481.4; no record found), so there is no edit to send. HOLD: contributed transcription (Viktor Kvant, PR #3116); do not send until the contributor agrees."
   },
   "charles1878": {
-   "skip": "Not on DECODE (SEDENA, Mexico City, Operaciones Militares XI/481.4; no record found), so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PR #3328); do not send until the contributor agrees."
+   "skip": "Not on DECODE (SEDENA, Mexico City, Operaciones Militares XI/481.4; no record found), so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "bender1712": {
    "skip": "No DECODE record on the public listings; the signed-in area was not looked at. Nothing to send. HOLD: contributed transcription (Viktor Kvant, PR #3126); do not send until the contributor agrees."
   },
   "rumpf1675": {
-   "skip": "No DECODE record for this letter; the repository's list of Dutch records has only R2818, a cipher of Rumpf of 1743. Nothing to send. HOLD: contributed transcription (Brice Dudout, PR #3322); do not send until the contributor agrees."
+   "skip": "No DECODE record for this letter; the repository's list of Dutch records has only R2818, a cipher of Rumpf of 1743. Nothing to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "fersen1676": {
    "skip": "In progress (no page yet). No DECODE record is named in the notes for the letters of July 1676 in Riksarkivet R0003389. HOLD: contributed transcriptions, key and readings (Gustav Fagerlind, PR #3324; key Viktor Kvant), do not send until both contributors agree."
   },
   "vandermeer1710": {
-   "skip": "No DECODE record for these letters was found. R2804 is a key 'van der Meer 1723' (Nationaal Archief) and has not been compared with this one. Nothing to send. HOLD: contributed transcription (Brice Dudout, PR #3330); do not send until the contributor agrees."
+   "skip": "No DECODE record for these letters was found. R2804 is a key 'van der Meer 1723' (Nationaal Archief) and has not been compared with this one. Nothing to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "paets1673_dec": {
-   "skip": "No DECODE record for these letters was found (public list, 23 Dec 2026), so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PR #3332); do not send until the contributor agrees."
+   "skip": "No DECODE record for these letters was found (public list, 23 Dec 2026), so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "camargo1908": {
-   "skip": "No DECODE record for these letters was found (public list, 23 Dec 2026), so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PR #3335); do not send until the contributor agrees."
+   "skip": "No DECODE record for these letters was found (public list, 23 Dec 2026), so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "reyes1901": {
-   "skip": "No DECODE record for these letters was found (public list, 23 Dec 2026), so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PR #3337); do not send until the contributor agrees."
+   "skip": "No DECODE record for these letters was found (public list, 23 Dec 2026), so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "spens1626": {
    "skip": "No DECODE record for Riksarkivet R0002227 or a James Spens cipher of 1626 (searched 14 Dec 2026), so there is no edit to send. HOLD: contributed transcription (Viktor Kvant, PR #3338); do not send until the contributor agrees."
   },
   "boreel1672": {
-   "skip": "No DECODE record for these letters was found (public list, 23 Dec 2026), so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PR #3340); do not send until the contributor agrees."
+   "skip": "No DECODE record for these letters was found (public list, 23 Dec 2026), so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "pauw1635": {
-   "skip": "No DECODE record for these letters was found (public list, 23 Dec 2026), so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PR #3341); do not send until the contributor agrees."
+   "skip": "No DECODE record for these letters was found (public list, 23 Dec 2026), so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "hop1692": {
-   "skip": "No DECODE record for these letters was found (public list, 23 Dec 2026), so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PR #3342); do not send until the contributor agrees."
+   "skip": "No DECODE record for these letters was found (public list, 23 Dec 2026), so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "chicherin1920no6985": {
    "skip": "No DECODE record is named in the notes, and DECODE was not searched; nothing to send yet. HOLD: contributed transcription (Andrew Beling, PR #3346); do not send until the contributor agrees."
   },
   "kasuga1904": {
-   "skip": "No DECODE record for these letters was found (public list, 23 Dec 2026), so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PR #3350); do not send until the contributor agrees."
+   "skip": "No DECODE record for these letters was found (public list, 23 Dec 2026), so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "costabili1491": {
-   "skip": "R1167 is Vestigia V3005 (DF 295963), and its clear copy of the time is V4065. The key, rebuilt from the two, is targets/costabili1491/key.tsv; it could go on R1167. V2998 has no DECODE record. The pointer to V4065 may go once the status shown on R1167 has been looked at (not checked here). HOLD: contributed transcription and key (Brice Dudout, PR #3352); do not send until the contributor agrees."
+   "skip": "R1167 is Vestigia V3005 (DF 295963), and its clear copy of the time is V4065. The key, rebuilt from the two, is targets/costabili1491/key.tsv; it could go on R1167. V2998 has no DECODE record. The pointer to V4065 may go once the status shown on R1167 has been looked at (not checked here). CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "vonigel1916": {
-   "skip": "No DECODE record for these letters was found (public list, 23 Dec 2026), so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PR #3354); do not send until the contributor agrees."
+   "skip": "No DECODE record for these letters was found (public list, 23 Dec 2026), so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "wolfsen1673": {
-   "skip": "No DECODE record (searched signed in, 23 Dec 2026), so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PR #3357); do not send until the contributor agrees."
+   "skip": "No DECODE record (searched signed in, 23 Dec 2026), so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "gatico1582": {
-   "skip": "No DECODE record for Gatico or Pomponazzi (public search, 23 Dec 2026), so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PR #3360); do not send until the contributor agrees."
+   "skip": "No DECODE record for Gatico or Pomponazzi (public search, 23 Dec 2026), so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "sligo1921": {
-   "skip": "No DECODE record is named in the notes, and DECODE was not searched; nothing to send yet. HOLD: contributed transcription (Brice Dudout, PR #3361); do not send until the contributor agrees."
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched; nothing to send yet. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "zablocki1789": {
-   "skip": "No DECODE record is named in the notes, and DECODE was not searched; nothing to send yet. HOLD: contributed transcription (Brice Dudout, PR #3364); do not send until the contributor agrees."
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched; nothing to send yet. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "aguilar1864": {
    "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. HOLD: contributed transcription (Andrew Beling, PR #3232); do not send until the contributor agrees."
   },
   "albornoz1646": {
-   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PR #3258); do not send until the contributor agrees."
+   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "bavarialondon1863": {
-   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PR #3125); do not send until the contributor agrees."
+   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "bavariaparis1870": {
-   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PR #3168); do not send until the contributor agrees."
+   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "canales1878": {
-   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PR #3082); do not send until the contributor agrees."
+   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "caracena1664": {
-   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PR #3262); do not send until the contributor agrees."
+   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "cetto1799": {
-   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PRs #3281 and #3362); do not send until the contributor agrees."
+   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "chateauneuf1699": {
    "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. HOLD: contributed transcription (Youngwoo Yoon, issue #1743, and Andrew Beling, PR #3305); do not send until the contributor agrees."
   },
   "crawford1813": {
-   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PR #3247); do not send until the contributor agrees."
+   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "eckertdana1864": {
    "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. HOLD: contributed transcription (Andrew Beling, PR #3305); do not send until the contributor agrees."
@@ -144,67 +362,67 @@
    "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. HOLD: contributed transcription (lccompany and Andrew Beling, PR #3253); do not send until the contributor agrees."
   },
   "figueroa1534": {
-   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PR #3267); do not send until the contributor agrees."
+   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "fuentes1605": {
-   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PRs #3292 and #3365); do not send until the contributor agrees."
+   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "guastalla1683": {
-   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PR #3266); do not send until the contributor agrees."
+   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "heemskerck1675": {
-   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PR #3308); do not send until the contributor agrees."
+   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "heemskerck1676": {
-   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PR #3293); do not send until the contributor agrees."
+   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "heemskerck1694": {
-   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PR #3313); do not send until the contributor agrees."
+   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "ibarra1922": {
-   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PR #3239); do not send until the contributor agrees."
+   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "lizaso1937b": {
    "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. HOLD: contributed transcription (Andrew Beling, PR #3221); do not send until the contributor agrees."
   },
   "marie1550": {
-   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PR #3288); do not send until the contributor agrees."
+   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "mazzini1861petrarca": {
-   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PR #3269); do not send until the contributor agrees."
+   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "mazzini1864brusco": {
-   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PR #3269); do not send until the contributor agrees."
+   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "michelozzi1490": {
-   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PR #3259); do not send until the contributor agrees."
+   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "montauti1696": {
    "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. HOLD: contributed transcription (Andrew Beling, PR #3305); do not send until the contributor agrees."
   },
   "odonnell1839": {
-   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PR #3268); do not send until the contributor agrees."
+   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "oxenstierna1644": {
-   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PR #3251); do not send until the contributor agrees."
+   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "perez1578": {
-   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PR #3242); do not send until the contributor agrees."
+   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "ronquillo1646": {
-   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PR #3257); do not send until the contributor agrees."
+   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "sobieski1675": {
-   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PR #3290); do not send until the contributor agrees."
+   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "vivas1603": {
-   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PRs #3291 and #3297); do not send until the contributor agrees."
+   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "vivas1610": {
-   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PR #3283); do not send until the contributor agrees."
+   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "wijngaerden1673": {
-   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. HOLD: contributed transcription (Brice Dudout, PR #3307); do not send until the contributor agrees."
+   "skip": "No DECODE record for these letters is named in the notes, so there is no edit to send. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "kaspij1920no126": {
    "skip": "No DECODE record is named in the notes. HOLD: contributed transcription (agp1p7, PR #3187); do not send until the contributor agrees."
@@ -222,7 +440,7 @@
   },
   "linhares1811": {
    "writeup": "https://cyphersolver.com/linhares1811.html",
-   "skip": "Not on DECODE: the public search gave 0 results for Linhares and Tombo (22 Dec 2026). HOLD: contributed transcription, key and reading (Brice Dudout, PR #3271), do not send until the contributor agrees."
+   "skip": "Not on DECODE: the public search gave 0 results for Linhares and Tombo (22 Dec 2026). CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "idiaquez1577": {
    "writeup": "https://cyphersolver.com/idiaquez1577.html",
@@ -232,7 +450,7 @@
    "writeup": "https://cyphersolver.com/forli1492.html",
    "key": null,
    "cite": "Transcription, key and identification of the clears: Brice Dudout, with Claude Opus 5.6 agents, PR #3282 (23 Dec 2026).",
-   "hold": "HOLD: contributed transcriptions, key and reading (Brice Dudout, PR #3282). Do not send them until the contributor agrees; metadata corrections may go.",
+   "cleared": "CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked.",
    "records": {
     "R1149": {
      "decode_status": "Decrypted",
@@ -303,7 +521,7 @@
    "writeup": "https://cyphersolver.com/beldi1674.html",
    "key": null,
    "cite": "Transcription, key and reading: Brice Dudout, with Claude Opus 5.6 agents, PR #3241 (22 Dec 2026).",
-   "hold": "HOLD: contributed transcription, key and reading (Brice Dudout, PR #3241). Do not send them until the contributor agrees; metadata corrections may go.",
+   "cleared": "CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked.",
    "records": {
     "R4943": {
      "decode_status": "N/A",
@@ -597,13 +815,13 @@
   "meyerfeldt1713": {
    "writeup": null,
    "skip": "Not on DECODE: Riksarkivet, Pommeranica vol. 149 (SE/RA/2404/I A 2/149; catalogue 451). If proposed as a new record: J. A. Meyerfeldt to Charles XII, 1712-1714, German, joined-sign simple substitution, key of the time in the same volume. No image may be sent (supplied by the archive for research, no reuse licence).",
-   "hold": "HOLD: contributed work (Brice Dudout, PRs #960 and #2997) not cleared for DECODE. Do not send the transcriptions, key or decodes until the contributor agrees; metadata corrections may go. The modern clear copies are withheld by the author."
+   "cleared": "CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked. The modern clear copies are withheld by the author."
   },
   "law-lauriston-c2-099-1767": {
    "writeup": null,
    "key": null,
    "cite": "Brice Dudout, PR #2960 (21 Dec 2026).",
-   "hold": "HOLD: contributed work (Brice Dudout, PR #2960) not cleared for DECODE. Do not send the transcription or partial key until the contributor agrees; metadata corrections may go.",
+   "cleared": "CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked.",
    "records": {},
    "note": "Metadata only. Not on DECODE (search 'Lauriston', 21 Dec 2026: no record).",
    "new_records": [
@@ -4557,7 +4775,7 @@
   },
   "sadoleto1482": {
    "writeup": "https://cyphersolver.com/sadoleto1482.html",
-   "hold": "HOLD: contributed work (Brice Dudout, PR #3273) not cleared for DECODE. Do not send the transcription or decode of V1302 and V1404 until the contributor agrees; metadata corrections may go.",
+   "cleared": "CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked.",
    "cite": "Brice Dudout, with Claude Opus 5.6, PR #3273 (23 Dec 2026): transcription and decode of V1302 and V1404 with the 1482 key (targets/sadoleto1482/dudout/v1302_v1404/).",
    "records": {
     "R1105": {
@@ -8530,7 +8748,7 @@
      "proposed": "Non-decrypted",
      "sent": false,
      "reading_not_needed": true,
-     "note": "Attempted; key recovered in part, text not read. Numerical word code in six series (unmarked, wave, caret, double stroke, overbar, plus; values 1-992): Croiset's Correspondentiecijffer (NA 2.21.045 inv. 34313), the code of Hogendorp's R1942 and of the St Petersburg dispatches of 1801-1803 in NA 2.01.08 inv. 317-318, whose Foreign Ministry decipherments give 457 entries (PR #1106). 430~ = start control, 763~ (group 69) = end control, groups 70-110 padding. 27 of the 67 text groups decode (Rusland, Nieuw Cijffer, secuure ... te maaken, gelegenheid, Cijffer tusschen eenige); 30 occur in no deciphered dispatch. Not the code of the Berlin dispatches R1944-R1946 (the values handen, brengen, niet once taken from them are withdrawn); not R1035 (5 Aug 1803 book), R1038 or R1891. Full transcription attached.",
+     "note": "Attempted; key recovered in part, text not read. Numerical word code in six series (unmarked, wave, caret, double stroke, overbar, plus; values 1-992): Croiset's Correspondentiecijffer (NA 2.21.045 inv. 34313), the code of Hogendorp's R1942 and of the St Petersburg dispatches of 1801-1803 in NA 2.01.08 inv. 317-318, whose Foreign Ministry decipherments give 457 entries (PR #1106). 430~ = start control, 763~ (group 69) = end control, groups 70-110 padding. 35 of the 67 text groups decode (Rusland, Berlyn, eene Nieuw Cijffer, secuure ... over te maaken, gelegenheid, correspondentie, Cijffer tusschen eenige), eight of them from six more dispatches of inv. 318 (PR #3399, Dec 2026); 9 are proposed and 23 stay open. Not the code of the Berlin dispatches R1944-R1946 (the values handen, brengen, niet once taken from them are withdrawn); not R1035 (5 Aug 1803 book), R1038 or R1891. Full transcription attached.",
      "transcription": [
       "targets/toulon1803/ciphertext.txt"
      ]
@@ -13551,8 +13769,8 @@
    "records": {
     "R2075": {
      "decode_status": "Not decrypted",
-     "proposed": "Partially decrypted",
-     "note": "Deciphered by Brice Dudout (Oct 2026) with the Henri IV-Brèves key, BnF fr. 3462 view 112; checked by cyphersolver 20 Oct 2026. Two passages, f. 17r ll. 22-24; acompagnez/acompagnee one sign undecided; barred 86/90/72 values from S. Tomokiyo.",
+     "proposed": "Decrypted",
+     "note": "Deciphered by Brice Dudout (Oct 2026) with the Henri IV-Brèves key, BnF fr. 3462 view 112; checked by cyphersolver 20 Oct 2026. Two passages, f. 17r ll. 22-24, complete since 23 Dec 2026 (acompagnee and de settled, PR #3418); barred 86/90/72 values from S. Tomokiyo.",
      "reading": [
       {
        "file": "decode_updates/decryptions/R2075.txt"
@@ -13574,7 +13792,7 @@
     "R2077": {
      "decode_status": "Decrypted",
      "proposed": "Decrypted",
-     "note": "Correction to the note: the key is in BnF Français 3462 (Gallica btv1b9058227h view 112), not 3642; confirmed by S. Tomokiyo to B. Dudout, Oct 2026. The same key deciphers R2075/R2076. Folios (Brice Dudout, BnF reproduction of fr. 3541, 16 Dec 2026, issue #2293): the letter runs ff. 4-6; Lasry's pages b1/b2 are ff. 5r-5v (the cipher is on 5r and 5v; f. 6r carries no cipher). HOLD: send only after George Lasry confirms the match (two lead-ins and the folio numbers have been put to him, no images); check DECODE's own view labels (P3/P4) for a wrong folio statement first.",
+     "note": "Correction to the note: the key is in BnF Français 3462 (Gallica btv1b9058227h view 112), not 3642; confirmed by S. Tomokiyo to B. Dudout, Oct 2026. The same key deciphers R2075/R2076. Folios (Brice Dudout, BnF reproduction of fr. 3541, 16 Dec 2026, issue #2293): corrected 23 Dec 2026 (PR #3418): ff. 4r-5v are a letter of Marie de Médicis as regent to Brèves, after 14 May 1610, its end missing; f. 6r is a separate letter of Henri IV, 5 Jan 1610, without cipher. The record's sender and date fit f. 6r only. Lasry's pages b1/b2 are ff. 5r-5v. HOLD: send only after George Lasry confirms the match (two lead-ins and the folio numbers have been put to him, no images); check DECODE's own view labels (P3/P4) for a wrong folio statement first.",
      "reading": null,
      "reading_not_needed": true,
      "sent": false
@@ -16003,7 +16221,7 @@
    "skip": "No DECODE record for BnF Fr. 13020 f. 297 (profile names none, not in the catalogue); nothing on DECODE to correct."
   },
   "leopold1680": {
-   "skip": "No DECODE record for BNE RES/261/58 (Leopold I to Charles II, Prague 14 Apr 1680; catalogue 1599, known.py checked 4 Nov 2026); nothing on DECODE to correct. A transcription (targets/leopold1680/transcription.txt, 250 groups) could go with a new record if Daniel wants one. Since 16 Dec 2026 a key (key.tsv, prinz-ai, issue #2501) and a reading of 94 of 107 word slots exist; a new DECODE record with transcription, key and the partial reading would be a separate proposal to George Lasry and Beata Megyesi."
+   "skip": "No DECODE record for BNE RES/261/58 (Leopold I to Charles II, Prague 14 Apr 1680; catalogue 1599, known.py checked 4 Nov 2026); nothing on DECODE to correct. A transcription (targets/leopold1680/transcription.txt, 250 groups) could go with a new record if Daniel wants one. Since 16 Dec 2026 a key (key.tsv, prinz-ai, issue #2501) and a reading of 95 of 107 word slots exist; a new DECODE record with transcription, key and the partial reading would be a separate proposal to George Lasry and Beata Megyesi."
   },
   "vaudreuil1760": {
    "skip": "Not on DECODE: no record for catalogue 1391 or for 1388-1390, which were merged into this target on 25 Nov 2026 (checked 28 Oct and 4 Nov 2026, vetting and web search); nothing to correct or transcribe for DECODE."
@@ -20010,10 +20228,10 @@
    "skip": "Not a DECODE record: NLA Osnabrück Rep 100 Abschnitt 1 Nr. 43 fol. 493 (catalogue 601, no decode_ids; the folder's prior-art check of 16 Dec 2026 found no publication of a reading), so there is no DECODE record to correct."
   },
   "agad130": {
-   "skip": "Not on DECODE: AGAD 1/338/0/1/130 (catalogue 1580, no decode_ids; the 1580 vetting grepped the DECODE harvest for Betan, Branicki, AGAD and found no record), so there is no record to correct. Two turning-grille blocks are transcribed and read in part in targets/agad130 (scans 5-6, 18 x 18 grille from the verso; scans 2-3, 17 x 17 grille from sister letter 129). Hold: Brice Dudout has not yet agreed to DECODE use of the transcriptions and readings; nothing is sent until he does."
+   "skip": "Not on DECODE: AGAD 1/338/0/1/130 (catalogue 1580, no decode_ids; the 1580 vetting grepped the DECODE harvest for Betan, Branicki, AGAD and found no record), so there is no record to correct. Two turning-grille blocks are transcribed and read in part in targets/agad130 (scans 5-6, 18 x 18 grille from the verso; scans 2-3, 17 x 17 grille from sister letter 129). CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "damasco1917": {
-   "skip": "Not a DECODE record: FAPECFT, Archivo Plutarco Elías Calles, El Colegio de México CM_CFCE_0020_1919, scan tt44ps16j, pp. 1-2 (catalogue 10815, no decode_ids); the catalogue vetting of 16 Dec 2026 searched the DECODE list for Damasco and Diéguez and found no record, so there is nothing to correct. The transcription, key (DAMASCO) and reading are in targets/damasco1917. A second AI transcription by Ben Hammersley (issue #3047) agrees at 685 of 687 positions. Hold: Brice Dudout has not yet agreed to DECODE use of the transcription and reading; nothing is sent without that agreement."
+   "skip": "Not a DECODE record: FAPECFT, Archivo Plutarco Elías Calles, El Colegio de México CM_CFCE_0020_1919, scan tt44ps16j, pp. 1-2 (catalogue 10815, no decode_ids); the catalogue vetting of 16 Dec 2026 searched the DECODE list for Damasco and Diéguez and found no record, so there is nothing to correct. The transcription, key (DAMASCO) and reading are in targets/damasco1917. A second AI transcription by Ben Hammersley (issue #3047) agrees at 685 of 687 positions. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "blackseal1874aug": {
    "skip": "Not on DECODE: no record for The Times (London), 29 August 1874, Black Seal personal notice (catalogue 10607); DECODE, HCPortal and Cryptoole searched in the catalogue vetting of 13 Dec 2026, so there is no record to correct. Candidate new record (English newspaper notice, repeating Vigenere RICE with fitted phase breaks, decoded, not read, attempted and open; OCR text from the Ciphers of the Times corpus, Newspapers/0FFO-1874-AUG29-001.txt, lines 4-6; targets/blackseal1874aug/ciphertext.txt and key.tsv). The print is in the Times Digital Archive (Gale), held material, not seen. Hold: emelele has not been asked about DECODE use of his key and segment starts."
@@ -20039,12 +20257,12 @@
   "acciaiuoli1513sep": {
    "writeup": "https://cyphersolver.com/acciaiuoli1513sep.html",
    "skip": "Not a DECODE record: BNCF Ginori Conti 29.79, cc. 1r-2v; the search of 18 Dec 2026 (Acciaiuoli, Capponi, Amiens, Ginori Conti) found no record for it, so there is nothing on DECODE to correct. The key record R5807 (Gabbrielli no. 120) needs no change from this work. Read with known key, written up 21 Dec 2026.",
-   "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+   "cleared": "CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "agsgym461552": {
    "writeup": null,
    "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: in progress. Partial strict readings, below the 95% bar, with a key validated by a pre-registered, timestamped test. Class: not read (decoded, not read) for each of the three letters; method: read after matching with key from external ... No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
-   "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+   "cleared": "CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "b5652": {
    "writeup": null,
@@ -20225,7 +20443,7 @@
   "costarica1919tinoco": {
    "writeup": null,
    "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: in progress. Key only, no new reading: the plaintext is the cipher clerk's own working sheets. Class: not read (decoded, not read). Method: key recovered based on adjacent plaintext (the Spanish plaintext written on the same sheets by the ... No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
-   "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+   "cleared": "CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "cotta1453": {
    "writeup": "https://cyphersolver.com/cotta1453.html",
@@ -20265,11 +20483,11 @@
   "fuente1645": {
    "writeup": null,
    "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: in progress, files filed (20 Dec 2026, from issue #1635 by bdudout, Brice Dudout). The contributor's transcription of the cipher, the 1645 key with its freeze, the blind reading and the transcription of folio 10 are now in this folder ... No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
-   "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+   "cleared": "CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "ericsberg289-1674": {
    "writeup": "https://cyphersolver.com/ericsberg289-1674.html",
-   "hold": "HOLD: contributed work (Brice Dudout, PR #2974) not cleared for DECODE. Do not send the transcription, key or reading until the contributor agrees; metadata may go.",
+   "cleared": "CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked.",
    "cite": "Brice Dudout, PR #2974 (22 Dec 2026): transcription by two AI readers, the interlinear decipherment of 1674 re-read, partial number table.",
    "new_records": [
     {
@@ -20296,7 +20514,7 @@
   },
   "orleans1706": {
    "writeup": "https://cyphersolver.com/orleans1706.html",
-   "hold": "HOLD: contributed work (Brice Dudout, PR #2996) not cleared for DECODE. Do not send the transcription, key or reading until the contributor agrees; metadata may go. The images were obtained privately and may not be published.",
+   "cleared": "CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked. The images were obtained privately and may not be published.",
    "cite": "Brice Dudout, PR #2996 (22 Dec 2026).",
    "new_records": [
     {
@@ -20308,7 +20526,7 @@
   },
   "lionne1670": {
    "writeup": "https://cyphersolver.com/lionne1670.html",
-   "hold": "HOLD: contributed work (Brice Dudout, PR #2996) not cleared for DECODE. Do not send the transcription, key or reading until the contributor agrees; metadata may go. The images were obtained privately and may not be published.",
+   "cleared": "CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked. The images were obtained privately and may not be published.",
    "cite": "Brice Dudout, PR #2996 (22 Dec 2026).",
    "new_records": [
     {
@@ -20320,7 +20538,7 @@
   },
   "iberville1717": {
    "writeup": null,
-   "hold": "HOLD: contributed work (Brice Dudout, PR #3022) not cleared for DECODE. Do not send the transcription, key or reading until the contributor agrees; metadata may go.",
+   "cleared": "CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked.",
    "cite": "Brice Dudout, PR #3022 (22 Dec 2026): transcriptions and a partial table of 63 values from the interlinear decipherment.",
    "records": {
     "R8071": {
@@ -20382,22 +20600,22 @@
   "malcolm1810": {
    "writeup": null,
    "skip": "No DECODE record is named in the target files and DECODE was not searched for IOR/L/PS/9/67/88. In progress (554 of 848 cipher words sure). Search DECODE before proposing a new record.",
-   "hold": "HOLD: contributed work (Brice Dudout, PR #3020) not cleared for DECODE. Do not send the transcription, key or reading until the contributor agrees; metadata may go."
+   "cleared": "CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "gravenreuth1804": {
    "writeup": null,
    "skip": "No DECODE record: public search of 22 Dec 2026 for Gravenreuth, Montgelas and Hauptstaatsarchiv gave none (BayHStA, Bayerische Gesandtschaft Wien 777). All seven despatches have a clear text of the time; the key is new. A new record can be proposed when nos 8 to 12 are translated.",
-   "hold": "HOLD: contributed work (Brice Dudout, PR #3037) not cleared for DECODE. Do not send the transcription, key or reading until the contributor agrees; metadata may go."
+   "cleared": "CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "ridolfi1508": {
    "writeup": null,
    "skip": "No DECODE record: search of 18 Dec 2026 for Ridolfi, Soderini and Blois 1507 gave none (BNCF, Ginori Conti 29.111). The target letter cc. 3r-4r is decoded, not read, so nothing is proposed yet.",
-   "hold": "HOLD: contributed work (Brice Dudout, PRs #2789 and #3031) not cleared for DECODE. Do not send the transcription, key or reading until the contributor agrees; metadata may go."
+   "cleared": "CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "germigny1580": {
    "writeup": null,
    "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: in progress. Key partial, not validated; nothing read. Class: not read (decoded, not read). The sign table is S. Tomokiyo's (Cryptiana); the plaintexts exist already (decipherments of the time in the manuscript, and 17 letters printed by ... No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
-   "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+   "cleared": "CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "gordonmudir1884": {
    "writeup": "https://cyphersolver.com/gordonmudir1884.html",
@@ -20422,7 +20640,7 @@
   "matignon1585c2": {
    "writeup": null,
    "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: in progress. Contemporary decipherment (f. 133); table checked against Tomokiyo, not validated by our own bar. Class: not read (decoded, not read). Method: key recovered based on adjacent plaintext (the contemporary decipherment on ff ... No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
-   "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+   "cleared": "CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "mirabeau1786": {
    "writeup": null,
@@ -20432,12 +20650,12 @@
   "moderados1856": {
    "writeup": null,
    "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: decoded, not read. The key is partial. It comes from the recipient's own glosses (Baracaldo) and from a key sheet of the time (Remisa, Carriquiri). Its one pre-registered held-out test gave PARTIAL: 0.411 against a bar of 0.85, with the ... No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
-   "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+   "cleared": "CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "morillon1566": {
    "writeup": null,
    "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: in progress. Key only, no new reading: the plaintext is the contemporary interlinear decipherment (or Poullet's print). Class: not read (decoded, not read). Method: read with known key (the key sheet kept in the same volume, transcribed ... No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
-   "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+   "cleared": "CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "noetzlin1907": {
    "writeup": null,
@@ -20447,7 +20665,7 @@
   "nyconsulate1903": {
    "writeup": null,
    "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: no write-up (contemporary glosses; nothing new beyond the key identification; 20 Dec 2026). Key identified and tested once, no new reading: the plaintext is the pencil gloss written on the letter at the time. Class: not read (decoded, not ... No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
-   "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+   "cleared": "CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "orpo1942": {
    "writeup": "https://cyphersolver.com/orpo1942.html",
@@ -20457,17 +20675,17 @@
   "osuna1617": {
    "writeup": null,
    "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: in progress. Key partial, not validated; no reading claimed. Class: not read (\"decoded, not read\" is not even claimed: only a small part of the key is shown to decode). The plaintext of every letter is the decipherment of the time filed in ... No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
-   "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+   "cleared": "CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "penaranda1649": {
    "writeup": null,
    "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: in progress. Key extension, frozen and measured once, not read: every letter used in the measure already carries its decipherment of the time. One letter that has none, letter E of PARES 3939339, is read in part (850 of 897 sure words, 94.76 %, on 23 Dec 2026; under the 95 % bar). No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
-   "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+   "cleared": "CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "pondichery1759": {
    "writeup": null,
    "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: in progress. Not read. Key partial, not validated. 67 pairs sure or human-confirmed (36 + 16 + 11 + 4); held-out test v1 inconclusive. The interlinear glosses of the time give 36 sure gloss occurrences on files 092-094 (mechanical recount ... No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
-   "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+   "cleared": "CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "sartine1775": {
    "writeup": null,
@@ -20492,12 +20710,12 @@
   "terlon1671": {
    "writeup": null,
    "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: decoded, not read. The key is not validated: it was rebuilt from the two sibling despatches A and C and their period clears, and its one held-out test failed (0.740 against a bar of 0.85). Despatch B has no clear. 98 cipher words: 69 sure ... No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
-   "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+   "cleared": "CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "timor1703": {
    "writeup": null,
    "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: in progress. Key only, no new reading: the plaintext is the contemporary clear copy filed with the letter. Class: not read (decoded, not read). Method: key recovered based on adjacent plaintext (the clear copy \"Copia da carta q escrevo a ... No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
-   "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+   "cleared": "CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "urquhart": {
    "writeup": "https://cyphersolver.com/urquhart.html",
@@ -20507,17 +20725,17 @@
   "vindob6736": {
    "writeup": null,
    "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: no write-up (closed, not a cipher; 19 Dec 2026): an amulet. Read in small part (about 4 probable words, none sure). No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
-   "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+   "cleared": "CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "martelli1496": {
    "writeup": null,
    "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: decoded, not read (21 Dec 2026, PR #2926): key recovered from the decipherment of the time on c. 64r and the glosses on c. 54r, one pre-registered held-out test passed on c. 62r, 50% of cipher words strict (73% with probable); siblings c. 49r (catalogue 11350) and c. 60r (11352) decoded in part. Earlier: attempted, open (20 Dec 2026), attempt notes by Brice Dudout (issue #2794, 19 Dec 2026), filed here by the round-18 intake so that the transcription and the held-out lines are kept in the repository ... No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
-   "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+   "cleared": "CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "aubeterre1584": {
    "writeup": null,
    "skip": "No DECODE record: BnF fr. 15568 ff. 68v-70r (catalogue 11373); the catalogue vetting and the target's prior-art search (21 Dec 2026) found no DECODE record, so there is nothing to correct. If it is proposed as a new record: letter of d'Aubeterre to Villeroy, 5 May 1584, French, bare sign cipher with Tomokiyo's table; deciphered at the time on f. 69r of the same volume; transcriptions (two passes) and decode in targets/aubeterre1584 (Brice Dudout, PR #2925). Status: decoded, not read.",
-   "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+   "cleared": "CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "valliere1767": {
    "writeup": null,
@@ -20527,12 +20745,12 @@
   "rucellai1487": {
    "writeup": null,
    "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: attempted, open (20 Dec 2026). No letter key found and nothing is read. Attempt notes by Brice Dudout (issue #2800, 19 Dec 2026), filed here by the round-18 intake so that the transcription and the held-out run R03 are kept in the ... No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
-   "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+   "cleared": "CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "dacolle1491": {
    "writeup": null,
    "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: attempted, open (20 Dec 2026). No key found and nothing is read. Attempt notes by Brice Dudout (issue #2801, 19 Dec 2026), filed here by the round-18 intake so that his three transcriptions are kept in the repository. Three period key ... No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
-   "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+   "cleared": "CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "adolfjohan1657": {
    "skip": "Not a DECODE record: Riksarkivet, De la Gardieska samlingen, SE/RA/720222/01/C/I/E 1329 (R7000017), images 00178-00181 and 00293-00294; the contributor checked DECODE and found no record of the volume, and it is not in the catalogue, so there is no record to correct. The transcription, key and readings are in targets/adolfjohan1657 and docs/adolfjohan1657.html. Hold: Viktor Kvant has not yet agreed to DECODE use of the transcription and readings; nothing is sent until he does."
@@ -20810,13 +21028,13 @@
    "skip": "Not a DECODE record: Milan, Biblioteca Ambrosiana A 118 inf. f. 154r (catalogue 1347, no decode_ids); nothing to queue."
   },
   "targets/aguilar1915": {
-   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Brice Dudout)."
+   "skip": "No DECODE record is named in the notes. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "targets/barragan1920": {
    "skip": "No DECODE record is named in the notes. HOLD: do not send the folder transcription until Brice Dudout agrees; Vincent Johansson’s own transcription (issue #3179) is under the MIT licence stated there."
   },
   "targets/bavariaparis1870": {
-   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Brice Dudout)."
+   "skip": "No DECODE record is named in the notes. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "targets/brasser1672": {
    "skip": "No DECODE record is named in the target's notes for NA 3.01.17 inv. 1624. Write-up https://cyphersolver.com/brasser1672.html. HOLD: do not send until the contributor agrees (Andrew Beling, PR #3054)."
@@ -20825,7 +21043,7 @@
    "skip": "Known only from print (O'Leary, Memorias XI, 1883, p. 521); no DECODE record is named in the target's notes. Write-up https://cyphersolver.com/canterac1824.html. HOLD: do not send until the contributor agrees (Andrew Beling, PR #3226)."
   },
   "targets/chateauneuf1699": {
-   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Brice Dudout)."
+   "skip": "No DECODE record is named in the notes. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "targets/coruna1937": {
    "skip": "No DECODE record for Arquivo do Reino de Galicia 32551-116 (DECODE dump searched 21 Dec 2026, catalogue vetting). Write-up https://cyphersolver.com/coruna1937.html. HOLD: do not send until the contributor agrees (Andrew Beling, PR #3237)."
@@ -20837,13 +21055,13 @@
    "skip": "Library of Congress MSS16550 reel 9, images 97 and 102; no DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Andrew Beling, PR #3060)."
   },
   "targets/diaz1901": {
-   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Brice Dudout)."
+   "skip": "No DECODE record is named in the notes. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "targets/dioikitikon1925": {
    "skip": "No DECODE record is named in the target's notes for the Venizelos archive telegrams (Benaki 173.103-173.106). Write-up https://cyphersolver.com/dioikitikon1925.html. HOLD: do not send until the contributor agrees (Andrew Beling, PR #3224); a new record from the contributed transcriptions needs that agreement first."
   },
   "targets/enriquez1879": {
-   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Brice Dudout)."
+   "skip": "No DECODE record is named in the notes. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "targets/gonzalezcosio1908": {
    "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (William L. L. Williams V)."
@@ -20855,10 +21073,10 @@
    "skip": "Library of Congress mal0748200 (Lincoln Papers); no DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Andrew Beling, PR #3058)."
   },
   "targets/lorenzo1488": {
-   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Brice Dudout)."
+   "skip": "No DECODE record is named in the notes. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "targets/mazfouquet1652": {
-   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Brice Dudout)."
+   "skip": "No DECODE record is named in the notes. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "targets/mcclellan1861": {
    "skip": "Library of Congress mss31898, reels 6-10, thirty-one telegrams; no DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Andrew Beling, PR #3219)."
@@ -20870,28 +21088,28 @@
    "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (impossiblebearclaw)."
   },
   "targets/noriega1908": {
-   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Brice Dudout)."
+   "skip": "No DECODE record is named in the notes. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "targets/north1863": {
    "skip": "Official Records of the Navies, series II, vol. 2; printed text, no DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Andrew Beling, PR #3061)."
   },
   "targets/otalora1921": {
-   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Brice Dudout)."
+   "skip": "No DECODE record is named in the notes. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "targets/pinkerton1861": {
    "skip": "Not on DECODE by the notes; a code list with its meanings, nothing deciphered. HOLD: do not send until the contributor agrees (Andrew Beling, PR #3222)."
   },
   "targets/rech1913": {
-   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Brice Dudout)."
+   "skip": "No DECODE record is named in the notes. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "targets/ritthaler1681": {
-   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Brice Dudout)."
+   "skip": "No DECODE record is named in the notes. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "targets/rivera1908": {
    "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (William L. L. Williams V)."
   },
   "targets/saccharin1918": {
-   "skip": "No DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Brice Dudout)."
+   "skip": "No DECODE record is named in the notes. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "targets/statecode1867": {
    "skip": "National Archives RG 59, cables of 1867-1873 on microfilm; no DECODE record is named in the notes. HOLD: do not send until the contributor agrees (Andrew Beling, PR #3216)."
@@ -20909,10 +21127,10 @@
    "skip": "No DECODE record is known for this item (Military Archives, Collins Papers IE-MA-CP-04-36 p. 26); DECODE itself was not searched for it here. HOLD: a DECODE record from this contributed transcription needs Andrew Beling’s agreement first."
   },
   "gobernacion1873dec10": {
-   "skip": "No DECODE record for this telegram (known.py and the DECODE dumps, 15 Nov 2026). HOLD: do not send until the contributor agrees (Brice Dudout)."
+   "skip": "No DECODE record for this telegram (known.py and the DECODE dumps, 15 Nov 2026). CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "leon1922": {
-   "skip": "No DECODE record for these letters (CEHM-Carso DCXXI). HOLD: do not send until the contributor agrees (Brice Dudout)."
+   "skip": "No DECODE record for these letters (CEHM-Carso DCXXI). CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "lizaso1937": {
    "skip": "No DECODE record is known for these telegrams (Archivo Histórico de Euskadi, legajo 256-01); DECODE itself was not searched for them here. HOLD: a DECODE record from this contributed transcription needs Andrew Beling’s agreement first."

@@ -1,0 +1,58 @@
+signs: 2139 (ff. 34v-35r 229, ff. 50r-52r 1470, f. 63r-v 440)
+pass 1, key.tsv unchanged: 1982 signs have a value (92.7%), 1877 of them exactly as written
+pass 2, new_values.tsv added: 2014 signs (94.2%)
+words ff. 34v-35r: 93; A 72; B 4; C 6; D 8; E 3 ; A+B 81.7%, A+B+C 88.2%
+words ff. 50r-52r: 671; A 511; B 18; C 88; D 29; E 25 ; A+B 78.8%, A+B+C 92.0%
+words f. 63r-v: 182; A 130; B 1; C 30; D 7; E 14 ; A+B 72.0%, A+B+C 88.5%
+words all: 946; A 713; B 23; C 124; D 44; E 42 ; A+B 77.8%, A+B+C 90.9%
+    A key.tsv alone
+    B with new_values.tsv
+    C with a context value seen in two or more places
+    D probable: one-place value, missing or upright tick settled by sense, or a sign that differs
+    E unread
+LM trained on 5969 letters of clear text
+pass 1, mean log-probability per letter: key.tsv -2.316; 1000 permuted keys: best -2.519, mean -2.909
+context values: rank of the chosen value among 162 values put in the same places (trigram score of the four signs on each side, per letter)
+   72    di             m  places 10  rank 54
+   78    fo             m  places 6  rank 4
+   28    x              m  places 2  rank 41
+   29g   ie             m  places 12  rank 17
+   63a   donner         m  places 3  rank 16
+   62a   dit            m  places 6  rank 78
+   67    ci             m  places 3  rank 67
+   77    fi             m  places 4  rank 4
+   121   re             m  places 5  rank 6
+   111   pe             m  places 6  rank 16
+   99a   plus           m  places 4  rank 15
+   94a   ou             m  places 3  rank 6
+   56m   car            m  places 5  rank 78
+   58m   com            m  places 3  rank 54
+   59g   M. le Prince   m  places 9  rank 116
+   72g   M. le Cardinal m  places 4  rank 139
+   52m   autre          m  places 3  rank 4
+   82    gi             m  places 2  rank 110
+   76    fe             m  places 2  rank 53
+   75    fa             m  places 3  rank 7
+   134   tu             m  places 2  rank 42
+   64    bu             m  places 2  rank 123
+   86a   mais           m  places 3  rank 47
+   65a   est            m  places 6  rank 19
+   s     q              m  places 2  rank 22
+   38    ne             m  places 2  rank 8
+   84    gu             s  places 3  rank 155
+   63    bo             s  places 1  rank 13
+   96    le             s  places 1  rank 3
+   96c   rien           s  places 1  rank 3
+   75g   fa             s  places 1  rank 143
+   80a   ga             s  places 1  rank 136
+   44a   re             s  places 1  rank 78
+   81g   Parlement      s  places 1  rank 1
+   92a   nous           s  places 1  rank 29
+   101   me             s  places 1  rank 37
+   104   mu             s  places 1  rank 132
+   108   no             s  places 1  rank 105
+   54m   bon            s  places 1  rank 5
+   68a   eux            s  places 1  rank 14
+   98g   par            s  places 1  rank 7
+   39c   sans           s  places 1  rank 8
+class m: 7 of 26 in the first ten; class s: 6 of 16
