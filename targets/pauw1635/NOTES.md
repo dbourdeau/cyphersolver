@@ -71,7 +71,56 @@ Two Claude agents copied the numbers blind, without the key: the same on all 3,3
 ## Remaining gaps
 
 - Inv. 3907 was not collated number by number.
-- The same key serves in other letters of the register: Pauw, 8 September 1634 (scans 0123-0126); January and February 1635 (scans 0258, 0262, 0272-0275). They were looked at in reduced images: every cipher group seen has its gloss. A letter of the States to the Prince, 19 June 1635 (scans 0355-0357), has its cipher in the margin beside the clear text, with several of the same word codes; it is not analysed here.
+- The same key serves in other letters of the register: Pauw, 8 September 1634 (scans 0123-0126); January and February 1635 (scans 0258, 0262, 0272-0275). They were looked at in reduced images: every cipher group seen has its gloss. The letter of the States to the Prince of 19 June 1635 (scans 0355-0357) is treated in the section below.
 - The search for more cipher used machine transcriptions, which miss pages.
 
 No image is copied here.
+
+# Letter of the States General to the Prince of Orange, 19 June 1635 (added 24 December 2026)
+
+Inv. 4563, scans 0355 (right) to 0357 (left), with a postscript of 21 June. Files in `letter_1635-06-19/`.
+
+**Already known in clear.** The register has the whole letter in clear. The passages to be ciphered are underlined, and their cipher stands beside them in the margin or above the words. The letter of De Knuyt of 17 June that it answers is in clear just before it (scans 0354-0355). No first reading is claimed; what is added is the key.
+
+## What the key gains
+
+- The numbers 10-78 follow the rule above, unchanged. 81 is z.
+- Inside words, single letters stand for other letters: r = e, s = n, x = t, p = r, d = l, m = d, b = a, k = o, q = m, a = i or y, z = s, f = g, h = c, w = p. The French text of January does not use them.
+- 51 word codes and signs (`key_extension.tsv`), 26 of them seen once, among them 344 *Landt van Waes*, 393 *Middelburch*, 414 *Nassau*, 499 *Riviere de Schelde*, 119 *Arnhem*, 252 *Emmerick*, 312 *Haulterives*.
+- Two codes disagree with the letter of 10 December 1634: 95 is *worden* here (five times) and *sijn* there (once); 68 is *om* here (three times) and *onsen* there (once). *Sijn* is 98 here. We do not know whether the code changed or the clerk of 1634 slipped, and `key.tsv` is left as it was.
+
+## Test
+
+Protocol hashed locally before any transcription; pairs, key and script hashed before the one run (`hashes.txt`). Nothing was registered in public. The test is **not blind**: the same agent had seen all three scans in reduced size, and paired cipher and clear words itself. Letter signs and codes were read off scan 0355; scans 0356-0357 were scored.
+
+| scans 0356-0357, 63 spelled words, 447 letters | share of letters |
+|---|---|
+| numbers of `key.tsv` alone | 0.763 |
+| with the letter signs of scan 0355 | 0.951 |
+| best of 200 shuffled keys, seed 1635 / 24121 | 0.345 / 0.403 |
+
+Words, with the frozen key: 143 of 195 ciphered words exact (73.3%). The other 52 are 35 codes or signs that scan 0355 does not have, 6 places where 95 or 68 has the older value, and 11 spelled words that differ from the clear text (6 only in spelling or abbreviation, such as *zeusche* for *Zeeusche*; 5 through a slip or an unread sign). Without the 35 codes, 143 of 160 (89.4%); without only the four place and person names among them, 143 of 191 (74.9%). So the profile says "read in part" for the decode. The clear text settles all of it.
+
+The rule for b and 6, which look alike, was made while settling the copies: where the digits between two letters or dots would be odd in number, the sign is taken as the letter b.
+
+## Copies
+
+- Cipher: two Claude agents, without key or clear text. The copies differ only at signs that one or both marked as doubtful (b or 6, z or 2, f, 5, a or 1).
+- Clear text: two copies made separately, 120 lines. Three words differ: *offe* / *ofte* (twice), settled as *ofte* on the image, and *worden* / *werden* (scan 0357), which stays open. One copy was made by the agent who knew the key.
+- No person has checked any of this.
+
+Signs in doubt:
+
+- 5 (scan 0356 left, "compagnien") - read: 5, inked over; checked: image, decode, transcription.
+- 20 (scan 0356 left, "cdmmando") - read: 20; checked: image, decode, transcription; 20 is d, the word needs o.
+- 434 (scan 0355) and 444 (scan 0357), both in "commando" - read: as given; checked: image, transcription; one digit is missing after the first m.
+- 260 (scan 0356 right, "waertgelders") - read: 260; checked: image, transcription; the t is missing.
+- 1 (scan 0356 right, "rendevous") - read: 1; checked: image, transcription; the word needs v.
+- f8 (scan 0357, "genoomen") - read: f8; checked: image, transcription; perhaps 48, n.
+- 617 (scan 0356 right, "alsdan") - read: 617; checked: image, transcription; the middle sign may be a.
+
+## Prior art, 24 December 2026
+
+- This repository, issues and pull requests: only this folder. HCPortal register: nothing on this shelfmark, Knuyt or Vosbergen. DECODE was not searched again; see 23 December above.
+- Web search: no print of this letter found. The second series of Groen van Prinsterer's *Archives*, volume III (1625-1642), Aitzema and the printed letters of Constantijn Huygens were not opened. They may print it or speak of it.
+- Images: Nationaal Archief, downloaded one by one by a declared script on 24 December 2026; robots.txt read first. None is copied here.

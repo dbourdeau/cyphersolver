@@ -1,41 +1,55 @@
 # The Times, Black Seal personal notice, 29 August 1874 (catalogue 10607)
 
-Status: in progress (18 Dec 2026). Decoded, not read: a shared Vigenere key recovered from the ciphertext, with fitted phase breaks, by emelele (issue #2414, with OpenAI Codex); the text is read in fragments only (6 of 21 words as sense, the contributor's count). Not written up yet, because workable steps remain: the sibling Black Seal notices (30 Sept, 29 Jan and 23 Jan 1875, as the contributor cites them) are in the same public OCR corpus and were not opened, and the key-rebuild (refitting the phase breaks on all notices together) and retry steps were not done. The share is under the 80% of the open-avenues tier, and the OCR gaps alone do not block those steps (write-up review, 18 Dec 2026).
+Status: read in part; every gap is blocked from outside. 18 of 22 words (81.8%); key RICE recovered from the ciphertext by emelele (issue #2414), notice read from the page by Andrew Sabo (issue #3468). The sense is not in doubt; 4 words hold a letter that no reading of the print shows.
 
 ## The notice
 
-A short cipher notice under the heading BLACK-SEAL, in the Agony Column of The Times. RICE decodes the body to English: TO NEUCHATEL IF (letters 41 to 53, exact) and SAY WHERE; the rest is OCR noise. Source: the Ciphers of the Times OCR corpus (libraryponders/ciphersofthetimes), file Newspapers/0FFO-1874-AUG29-001.txt, lines 4-6, following PARADOX. The page images are in the Times Digital Archive (Gale), held material: not downloaded, copied or republished here. The text here is the contributor's quotation of the OCR; the corpus file itself was not downloaded.
+The Times (London), Saturday 29 August 1874, p. 1, col. 2, second notice, in the personal column under the heading BLACK-SEAL. The writer reports a death ("Widow dead"), points to The Times of 22 May, and has written to Neuchatel.
+Other notice in the same key: `targets/blackseal1874sep`. One page covers both: `docs/blackseal1874.html`.
 
 ## The key
 
-Repeating Vigenere, A = 0, subtract R I C E (17, 8, 2, 4) over the ASCII letters of the body (heading and signature excluded). The original keyword spelling is unknown; CERI, ERIC and ICER are rotations of the same cycle. Segment starts in `key.tsv` are the contributor's estimates: phase breaks are fitted (180 score units charged per change), and the break at letter 35 of September is one letter late for NEUCHATEL.
+Repeating Vigenere, A = 0, key RICE, from the first letter to the last without a restart. The earlier version of this folder had fitted restarts: they came from letters lost or wrong in the OCR. Numbers are written as letters, a = 1 (v = 22).
 
-## What was checked here (15 Dec 2026, integration agent for the maintainers)
+## The letters
 
-- `replay.py` applies key.tsv to the quoted OCR body (86 letters) and gives exactly the issue's mechanical line (`decryption.txt`).
-- The English in the output is not chance: runs such as TO NEUCHATEL IF come from a period-4 key. The rest is OCR noise.
-- Not checked: the print (Gale), the OCR file against the corpus zip, the contributor's model runs (en-modern ranking, controls LAMP and FROG, shuffled refits), the September 30 cross-reference and the January notices he cites, and Jean Palmer, The Agony Column Codes and Ciphers, which was not consulted by either of us.
-- The contributor's own count (v10_relabel.measure_text, not reproduced here): 6 of 21 words counted as sense, 15 holes. No clean sentence under the project's test; so decoded, not read.
+Three readings are in `witnesses.tsv`:
+- reading A, 23 December 2026, made from the Times Digital Archive scan before decoding;
+- reading B, 24 December 2026, made from the same scan without sight of the key, the text or reading A;
+- the OCR of the Ciphers of the Times corpus, as quoted in issue #2414 (`ciphertext.txt`).
 
-## Model disagreement, as disclosed by the contributor
+A and B are by the same AI model, so they are not fully independent. The scan is black and white, with small letters 7 to 8 pixels high. `transcription.txt` takes the letter that fits the key if one of the three has it, and marks the others with [ ]: 5 of 88 letters. So the key had a part in the choice of the letters.
 
-With the project's en-modern model alone, RICE ranks 58th on the August text and first on September; the sum of both ranks first. Both texts were used in discovery: exploratory, no hold-out. The two notices are two catalogue entries and two folders, because their segment starts differ.
+## How much is read
+
+`python decode.py --check`: 18 of 22 words. Holes: today, shall, write, to.
+The earlier count was 6 of 21 (18 December 2026, from the OCR alone).
+
+## Not checked
+
+No image of the page was seen for this project: the Times Digital Archive needs a library login. No person is recorded as having compared the letters with the print. Jean Palmer (Tony Gaffney), The Agony Column Codes & Ciphers (2005), was not seen by anyone here, so no claim to be first is made.
+
+## Transcription doubts
+
+- today - read: the letter in [ ] in `transcription.txt` is supplied; checked: image, decode; the readings of the scan show another letter
+- shall - read: the letter in [ ] in `transcription.txt` is supplied; checked: image, decode; the readings of the scan show another letter
+- write - read: the letter in [ ] in `transcription.txt` is supplied; checked: image, decode; the readings of the scan show another letter
+- to - read: the letter in [ ] in `transcription.txt` is supplied; checked: image, decode; the readings of the scan show another letter
 
 ## Remaining gaps
 
-- the OCR itself against the print (letters wrong in the OCR) - blocker: needs-physical-access; the Times Digital Archive (Gale) is held material and was not opened
-- the phase breaks (segment starts) - blocker: illegible; fitted to noisy OCR, cannot be fixed without the print
-- the words marked [?] in the reading - blocker: illegible; depends on the print
+- today, shall, write, to: one or more letters in each - blocker: needs-physical-access; the scan is too coarse, the original paper or a greyscale scan would settle them
+- Palmer 2005 may hold a reading - blocker: needs-physical-access; printed book, not seen
 
 ## Escalation
 
-- [ ] siblings: the other Black Seal notices (30 Sept, 29 Jan, 23 Jan 1875) are cited by the contributor; not opened here (workable: they are in the same OCR corpus)
-- [n/a] clear-pages: newspaper notice, no clear copy exists
-- [x] known-keys: RICE is the key; no earlier solution found in the contributor's searches
-- [x] print: Palmer's Agony Column not consulted; the web search of the review found nothing but the issue
-- [ ] key-rebuild: not done here
-- [ ] retry: not done here
+- [x] siblings - `blackseal1874sep` has the same key and was read together with this notice; the notice of 30 September 1874 is in clear and by the same writer, according to Andrew Sabo
+- [x] clear-pages - none belongs to the notice
+- [x] known-keys - RICE, no earlier solution found
+- [x] print - web searches found nothing; Palmer 2005 not seen
+- [x] key-rebuild - done: one key, no restart
+- [x] retry - a second reading of the scan was made without sight of the first
 
 ## Credit
 
-emelele with OpenAI Codex (issue #2414): the key, the segments, the proposed reading and the model tests. Catalogue entry and the Agony Column OCR survey: the maintainers' sweep of 13 Dec 2026 (research/sweep_2026-12-13_blackseal). Replay by the integration agent for the maintainers; no person has checked a letter against the print.
+emelele, with OpenAI Codex (issue #2414): the key. Andrew Sabo (Sydney), with Claude (issue #3468, CC BY 4.0, code MIT): the readings of the page, the key without restarts and the full text. Catalogue entry: the maintainers' sweep of 13 December 2026.

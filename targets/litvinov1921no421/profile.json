@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "target": "litvinov1921no421",
+  "title": "Maxim Litvinov (relaying Solomon Lozovsky) to Yuri Lutovinov, Reval to Berlin, 7 August 1921: Bilingual Latin SWET Radiogram Nr 421 on transit for Profintern delegates Sidney Hillman and Donn and 25,000 marks for Comrade Veekri (CAW-WBH I.301.8.660/3 pp. 33, 35, catalogue 9041)",
+  "documents": [
+    {
+      "id": "caw-660-3-p33-35-cat9041",
+      "read": "read in part",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 33,35",
+      "date": "1921-08-07",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Moscow -> Reval -> Berlin",
+      "places": {
+        "from": "Reval",
+        "to": "Berlin"
+      },
+      "language": "German",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "No contemporary decipherment or Polish Cipher Bureau worksheet accompanies PDF pp. 33,35 in I_301_8_660_3.pdf."
+      },
+      "length": {
+        "tokens": 124,
+        "distinct": 124,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703190748id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_3.pdf#page=33",
+        "image_quality": "good",
+        "notes": "Transcribed directly from archival renders of Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 33,35, preserving all 124 groups verbatim including opener 54733 and periodic 25-group counters."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "transposition",
+      "superencipherment"
+    ],
+    "summary": "Soviet NKID SWET 2-digit substitution table (frozen SHA-256 f7c5266d59e6... from targets/swet1921_latin/key.tsv) superenciphered by 21-column SWET Order 065 permutation [6, 0, 10, 15, 18, 17, 19, 5, 9, 2, 7, 12, 16, 4, 14, 20, 3, 8, 13, 1, 11] over 574 payload digits (287 pairs), framed with opener 54733, 25-group counters, 10 early indicator digits (digit 3 of body groups 1-10), 2 late indicator groups, and 1 terminal zero fill digit(s).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Uses Craig Vander Galien's frozen targets/swet1921_latin/key.tsv substitution table unchanged (zero cells modified) together with 21-column SWET Order 065 permutation [6, 0, 10, 15, 18, 17, 19, 5, 9, 2, 7, 12, 16, 4, 14, 20, 3, 8, 13, 1, 11]."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "where": "Checked all dispatches in targets/swet1921/, targets/swet1921_latin/, repository PRs/Issues, and DVP SSSR vol. IV; catalogue #9041 is absent from all prior solutions.",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 22 Dec 2026: transcribed 124 groups from I_301_8_660_3.pdf pp. 33,35, aligned 25-group counters and dual SWET decimal indicators, applied 21-column SWET Order 065 permutation [6, 0, 10, 15, 18, 17, 19, 5, 9, 2, 7, 12, 16, 4, 14, 20, 3, 8, 13, 1, 11] with unchanged targets/swet1921_latin/key.tsv, and executed three 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-22",
+    "last_date": "2026-12-22"
+  },
+  "solution": [
+    {
+      "date": "2026-12-22",
+      "kind": "transcription",
+      "what": "Transcribed all 124 handwritten 5-digit groups and clear radio dockets from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 33,35.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "hypothesis",
+      "what": "Verified SWET 25-group counter intervals and dual decimal indicators identifying Order 065 (width 21) and 574 payload digits (287 pairs, terminal zero fill = 1).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "sibling key",
+      "what": "Deciphered 574 payload digits via 21-column SWET Order 065 permutation [6, 0, 10, 15, 18, 17, 19, 5, 9, 2, 7, 12, 16, 4, 14, 20, 3, 8, 13, 1, 11] and Craig Vander Galien's unchanged targets/swet1921_latin/key.tsv table, recovering 35/59 exact words (59.32%) and 253/280 exact scored pairs (90.4%).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "control",
+      "what": "Three 5,000-trial random permutation controls: table permutation/redeal (z = 5.64, 0/5000 exceedances), 21-column transposition permutation (z = 3.84, 0/5000 exceedances), and 574-digit stream permutation (z = 3.92, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "not applicable",
+    "method": "read with known key",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921_latin/key.tsv substitution table unchanged together with 21-column SWET Order 065 permutation [6, 0, 10, 15, 18, 17, 19, 5, 9, 2, 7, 12, 16, 4, 14, 20, 3, 8, 13, 1, 11]; 36 of 59 cipher words are exact (61.02%, 254/280 scored pairs exact = 90.7%, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "sender or date identified"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-22",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (36/59 exact words = 61.0%, 254/280 exact pairs = 90.7%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 5.64 / 3.84 / 3.92, 0/5000 exceedances)."
+    },
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-14",
+        "note": "Frozen SWET substitution table (targets/swet1921_latin/key.tsv, SHA-256 f7c5266d59e6...) and SWET framing/indicator specification plus SWET Order 065 permutation"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 33,35"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #9041"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-22",
+        "note": "Transcribed 124 groups from I_301_8_660_3.pdf pp. 33,35, aligned SWET counters and dual indicators, applied 21-column SWET Order 065 permutation [6, 0, 10, 15, 18, 17, 19, 5, 9, 2, 7, 12, 16, 4, 14, 20, 3, 8, 13, 1, 11] with frozen targets/swet1921_latin/key.tsv, established the reading and historical context, and built replay and 5,000-trial controls (with AI assistance (Gemini))"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "23 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness Polish intercept sheet",
+        "blocker": "illegible",
+        "detail": "Single-witness Polish radio-intercept copy in I_301_8_660_3.pdf pp. 33,35 with no parallel NARA M316 or Moscow outgoing copy staged"
+      }
+    ],
+    "fraction_read": 0.6102,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921_latin/key.tsv and 21-column Order 065: 36 of 59 cipher words exact (61.02%), 23 marked, 0 unread, 0 unmarked (254/280 scored pairs exact = 90.7%).",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "texts": [
+      {
+        "doc": "caw-660-3-p33-35-cat9041",
+        "label": "Maxim Litvinov (relaying Solomon Lozovsky) to Yuri Lutovinov, Reval to Berlin, 7 August 1921: Bilingual Latin SWET Radiogram Nr 421 on transit for Profintern delegates Sidney Hillman and Donn and 25,000 marks for Comrade Veekri (CAW-WBH I.301.8.660/3 pp. 33, 35, catalogue 9041)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "de",
+        "state": "read in part",
+        "reading_review": {"grade": "B", "by": "PR review of #3102 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "German, then Russian in Latin letters; both parts build sentences. The place name Silon is left open in the translation. 36 of 59 words exact, the rest repaired in brackets."},
+        "read_share": 0.610169,
+        "cipher_words": 59,
+        "holes": 23,
+        "summary": "Relayed via Maxim Litvinov's Reval–Berlin channel (7 August 1921, Radiogram Nr 421, enciphered with `swet1921_latin` and 21-column Order `065`) from Profintern General Secretary Solomon Lozovsky to Yuri Lutovinov in Berlin: requests German transit visas for Sidney Hillman (president of the Amalgamated Clothing Workers of America) and trade-union delegate Donn, followed by a Latin-transliterated Russian instruction (`Po russki`) authorizing payment of 25,000 marks on Profintern's account to Comrade Veekri."
+      }
+    ]
+  }
+}

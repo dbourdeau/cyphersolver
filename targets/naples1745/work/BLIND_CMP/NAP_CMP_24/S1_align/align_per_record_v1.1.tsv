@@ -1,0 +1,21 @@
+# NAP-CMP-24 step 1 v1.1. agreement = (AGREE + AGREE_AB) / columns_compared. Every record, then the total (not a headline).
+record	role	alignment_unit	ours_figures	blind_figures	columns_compared	AGREE	AGREE_AB	DIFFER	ONLY_OURS	ONLY_BLIND	UNREAD	A_SIGN	cols_in_doubled_runs	agreement
+R8090	held-out	per page	191	191	191	188	1	2	0	0	0	0	0	189/191 = 98.95%
+R8091	held-out	per page	1470	1460	1480	1358	21	63	20	10	8	0	0	1379/1480 = 93.18%
+R8092	held-out	per page	519	520	536	446	3	45	16	17	9	0	0	449/536 = 83.77%
+R8093	training	per page	2109	2137	2139	2094	4	7	2	30	2	0	0	2098/2139 = 98.08%
+R8094	held-out	per page	1050	1025	1061	978	6	27	36	11	3	0	0	984/1061 = 92.74%
+R8095	held-out	per page	902	894	927	828	15	25	33	25	1	0	0	843/927 = 90.94%
+R8096	held-out	per page	836	793	844	764	2	18	51	8	1	0	0	766/844 = 90.76%
+R8097	training	per page	760	759	760	758	0	1	1	0	0	0	0	758/760 = 99.74%
+R8098	held-out	per page	682	676	689	658	2	9	13	7	0	0	0	660/689 = 95.79%
+R8099	held-out	per page	1416	1409	1441	1321	12	49	32	25	2	0	0	1333/1441 = 92.51%
+R8100	training	per page	859	860	860	857	1	1	0	1	0	0	0	858/860 = 99.77%
+R8101	held-out	per page	1262	1269	1283	1199	10	32	14	21	7	0	0	1209/1283 = 94.23%
+R8103	held-out	per page	1076	1062	1082	1021	10	19	20	6	6	0	0	1031/1082 = 95.29%
+R8104	held-out	per page	1262	1278	1302	1185	7	40	24	40	6	0	3	1192/1302 = 91.55%
+R8105	held-out	per page	1072	1067	1073	933	3	129	6	1	1	0	0	936/1073 = 87.23%
+R8106	training	per page	2623	2628	2629	2616	3	3	1	6	0	0	0	2619/2629 = 99.62%
+R8107	held-out	per page	572	597	601	511	5	45	4	29	7	0	3	516/601 = 85.86%
+TOTAL			18661	18625	18898	17715	105	515	273	237	53	0	6	17820/18898 = 94.30%
+# check (asserted in the script): every figure of each side sits in exactly one column. AI-checked; no person has checked this by hand.

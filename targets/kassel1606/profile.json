@@ -1,0 +1,176 @@
+{
+ "schema_version": 1,
+ "target": "kassel1606",
+ "title": "The hidden name of antimony in a tract on the philosophers' stone, Kassel, 4° Ms. chem. 8, ff. 56r to 58v, after 1604",
+ "documents": [
+  {
+   "id": "ff57r58r",
+   "read": "read",
+   "shelfmark": "Universitätsbibliothek Kassel, 4° Ms. chem. 8, ff. 57r to 58r (ORKA record 1463471191467, images 115 to 117)",
+   "year": 1606,
+   "date": "probably 1604 or later",
+   "country": "Holy Roman Empire",
+   "language": "German",
+   "pages": 3,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "separate collection"
+    ],
+    "source": "A copy of the tract in 4° Ms. chem. 86, ff. 4r to 6r has antimony, as a word or sign, at the places it shares (as reported in issue #3527).",
+    "partial": true
+   },
+   "length": {
+    "tokens": 95,
+    "distinct": 13,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "ORKA scan (Universitätsbibliothek Kassel), read by the contributor's model",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Latin capitals turned upside down, sideways or round; some words also run backwards.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 12,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "where": "Broszinski (2011) prints the first sentence of the second copy with the word antimony and names no reading of the hidden words. Not in Broszinski's catalogue (Manuscripta chemica in quarto, 2011) beyond the note of secret writing, the AI Decipherment Register (HCPortal copy), or this repository. Not seen: Schmitz and Winkelmann, Pharmazeutische Zeitung 106 (1961), which prints Kassel cipher alphabets.",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Tarruck Wheeler directed the work and sent it (issue #3527); no person compared the signs with the images.",
+  "models": [
+   "Claude Opus 5.6, Dec 2026: transcription, reading, translation"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "Tarruck Wheeler with Claude: 16 words in turned capitals.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "what": "ANTIMONIVM on f. 57r comes out when the letters are turned round; the same letters read the other words.",
+   "result": "worked",
+   "technique": [
+    "manual reconstruction",
+    "repeat/pattern analysis"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Maintainers' review: the key was applied again to the signs as given; every output word agrees. Signs not compared with the scan (the library's site shows a bot check).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Tarruck Wheeler: a second copy of the tract (4° Ms. chem. 86) has antimony in plain writing at the places it shares.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {"date": "2026-12-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 95 tokens, 13 types, la-letters order 4: reading -2.807 per letter; random keys -5.73 (z 2.3); key annealed onto shuffled ciphertext best -2.857 (mean -2.957, z 2.4); annealer on the real text -2.417. Verdict: underdetermined.", "result": "partial"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-24", "model": "la-letters", "file": "validation.tsv", "tokens": 95, "types": 13, "tokens_per_type": 7.31, "score": -2.807, "nulls": {"random keys": {"n": 200, "mean": -5.73, "sd": 1.281, "max": -2.973, "z": 2.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.957, "sd": 0.063, "max": -2.857, "z": 2.4, "p": 0.1429}}, "power": -2.417, "verdict": "underdetermined", "notes": "claimed per-occurrence score -2.807; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.417"}, 
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The letters are capitals turned round; the second copy was found afterwards.",
+  "key_evidence": "ANTIMONIVM and SBISGLAS (Spiessglas, antimony ore) use nearly every letter, and the text gives the orb and cross, the sign of antimony, as the sign of Asinat.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": ["independent clear copy", "historical consistency"],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "first_break": true,
+  "fraction_read": 0.938,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 16 words, 1 not counted as read (short-text floor)",
+  "credits": [
+   {
+    "who": "tarruckwheeler",
+    "role": "new cipher with solution",
+    "note": "Found the words; transcription, reading, translation and the second copy, with Claude Opus 5.6 (issue #3527)",
+    "date": "2026-12-24"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "f. 58r, line 24, TA?",
+    "blocker": "illegible",
+    "detail": "the third letter is written over; perhaps TAR for tartari"
+   },
+   {
+    "item": "f. 56r, line 3, struck word",
+    "blocker": "illegible",
+    "detail": "read as Omnes or Omets; not counted"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "ff57r58r",
+    "label": "Ff. 57r to 58r",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 0.938,
+    "floor_used": true,
+    "cipher_words": 16,
+    "holes": 1,
+    "cipher_markup": "⟦⟧",
+    "summary": "The philosophers' stone is made of antimony; its name is hidden as Asinat.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3527 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "Connected German sentences; the hidden words fit them and the second copy. Signs not compared with the scan."
+    }
+   }
+  ]
+ }
+}

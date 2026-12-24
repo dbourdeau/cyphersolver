@@ -1,0 +1,2 @@
+# Consigne d'arbitre
+Deux copies d'une meme serie de lignes different. Pour chaque ligne de la liste, ouvre l'image (agrandis-la si besoin, dans un nouveau fichier) et ecris la ligne entiere telle qu'elle est sur la feuille, au format des copies. Si l'image ne tranche pas : "?" a la place du chiffre, {?} a la place du mot. Ne devine rien d'apres le sens. N'ouvre aucun autre fichier que ceux donnes. Ne cite aucun mot dans ton rapport : seulement le nombre de lignes tranchees et de « ? ».

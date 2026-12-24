@@ -24,8 +24,11 @@ A solver with Italian letter statistics on 139 signs, without a crib; the contri
 - the first sign of avvanzato (f. 94r) - read: a, from the sense; checked: image (by the contributor's AI model), decode; under a blot, a hole
 - the last sign of inetto (f. 94r) - read: o; checked: image (by the contributor's AI model), decode; half blotted, its comma is clear, a hole
 - the first and third signs of capi (f. 94v) - read: c and p, from the sense; checked: image (by the contributor's AI model), decode; the first has the wrong corner, the third is blotted, a hole
+- the c of cap (f. 94v) - read: c; checked: image (by Brice Dudout's AI agent, issue #3510), decode; the lower part is scratched or written over, b is possible on this image alone; cap gen is clear on f. 98r
 - 7> and 7? (f. 98v) - read: not read; checked: image (by the contributor's AI model), decode; found once each, a hole
 - the second r of ristreto (f. 94r) - read: r; checked: image (by the contributor's AI model), decode; written over another sign, the word is sure
+
+Added from the check in issue #3510 (Brice Dudout's AI agent, 24 December 2026; the scan was not opened again by the maintainers): the sign on f. 95r is compatible with the same I as on f. 94r, so the writer may have spelled SIN POLO twice on purpose, and *San* is an interpretation. On f. 98v there is a comma after 7> and after 7?, which suggests three groups where we count one word.
 
 ## Remaining gaps
 
@@ -46,7 +49,7 @@ No earlier reading found by the contributor in web searches and in this reposito
 
 ## Images checked
 
-ff. 94r and 98r were compared with the scan on 23 December 2026 where the signs could be followed, and agree; ff. 94v, 95r and 98v were not compared (the site then showed a bot check). The key applied again gives every word stated.
+ff. 94r and 98r were compared with the scan on 23 December 2026 where the signs could be followed, and agree; ff. 94v, 95r and 98v were not compared by us (the site then showed a bot check). Brice Dudout's AI agent read ff. 94r, 94v and 95r on 24 December 2026 without the published copy: 98 of 101 signs agree. Two of the three differences were its own errors; the third is the c of cap. It compared ff. 98r and 98v with the published copy in view. The key applied again gives every word stated.
 
 ## Provenance and licence
 

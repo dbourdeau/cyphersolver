@@ -2,6 +2,8 @@
 
 Status: read in part (30 Nov 2026). Nine cipher letters of 1572 read with S. Tomokiyo's published Nevers-Birago key, corrected here. By the README read bar (sure words only, 19 Nov 2026), measured with `research/reading_audit/v10_relabel.py`: no. 87 0.900 (it has a decipherment of the time, so this is the check of the key), no. 90 0.889, no. 86 0.834, no. 77 0.879, no. 71 0.780, no. 85 0.784; no. 82 and f. 166 read (no hole); no. 73 decoded, not read. Whole target 721 of 831 measured words (0.868). Figures after the blind shape plate 161 (30 Nov) and the inventory of forms (1 Dec 2026); before them, see the solution steps in profile.json.
 
+Recount of 24 Dec 2026, after corrected passages were carried into `texts/*_reading.md` (last section): 758 of 836 measured words (0.907). The figures above and in the table below are those of 1 Dec 2026.
+
 Contributed by Brice Dudout (L'Europe chiffrée), with Claude Opus 5.5 agents. **The key is Tomokiyo's**, not ours: Satoshi Tomokiyo, Cryptiana, `nevers.htm`, "Nevers-Birago Cipher (1572)", reconstructed from the decipherment attached to no. 87. What is ours: the transcription, the corrections to the key listed below, and the readings of the letters no one had read.
 
 ## Documents
@@ -115,13 +117,12 @@ Recorded as corrections to S. Tomokiyo's Nevers-Birago key (1572), each with its
 - additions: dotted delta = questo, fork ψ = si (probable), = sign = f, looped cross and p with a loop = a, m with a tilde = ll.
 
 ## Remaining gaps
-- no. 71 (0.780; 11 holes in 50 measured words): the ends of lines 1, 2, 3 and 5 in the gutter (tengh[...], fa[...], co[se] [...]) - blocker: illegible; hidden in the binding, a photograph of the opened volume or the leaf at the BnF would be needed
-- no. 71: l. 2 sign 14, a cross with four dots, outside the key ([... 2] da 47) - blocker: no-key-material; one occurrence in the nine letters, no value in Tomokiyo's table or on the no. 87 slip
-- no. 71: [...] after "cercare" and the doubtful letters tu[?t]to, natur[?a], fa[?ci] - blocker: not-attempted; to be retried on the image with the corrected key (double cross sorted)
-- no. 85 (0.784; 8 holes in 37 measured words): `+ R # t +` and `ae u L 4 il ni` ("ruinio"?) on f. 168v - blocker: not-attempted; the double crosses are coded `#?` (e|n) and the 4 is g or t: the sort of the double cross and a look at the 4 may give the words
-- no. 85: si[...][?a], avan[z]ato (blot), line ends - blocker: illegible; a blot and the gutter
-- no. 86 (0.834; 36 holes in 217 measured words): seven unread groups ("pceti", "poluti", the lordship after Cordero `R Lk # il #`, "niabenni" = [da] bene?, "nen", the turned barred A on f. 175v, the rubbed sign "poiuti") - blocker: not-attempted; four were on plate 161 and gave no word; the double-cross sort is the next retry
-- no. 86: letters hidden in the gutter ([?res[o]], p[a]tire, gi[un]ta, capitan[i], co[se], mo[do], c[on], pen[a]) - blocker: illegible; in the binding
+- no. 71 (0.860; 7 holes in 50 measured words): the ends of lines 1, 2, 3 and 5 in the gutter (tengh[...], fa[...], co[se] [...]) - blocker: illegible; hidden in the binding, a photograph of the opened volume or the leaf at the BnF would be needed
+- no. 71: l. 2 sign 14, a cross with four dots, outside the key ([...] after "da 47") - blocker: no-key-material; one occurrence in the nine letters, no value in Tomokiyo's table or on the no. 87 slip
+- no. 85 (0.892; 4 holes in 37 measured words): a struck or blotted sign after "sii", the sign before "osa", and "[?servigio]", written "reruigio" - blocker: illegible; looked at again on the image on 24 Dec 2026
+- no. 86 (0.895; 23 holes in 219 measured words): probable words, and letters hidden in the gutter (res[ta], p[a]tire, gi[un]ta, capitan[i], co[se], mo[do], c[on]) - blocker: illegible; in the binding; the other groups were retried on 23-24 Dec 2026 (last section)
+- no. 90 (0.913; 23 holes in 264 measured words): `y`, outside the key (section 6), and the groups after "se mai" (section 2) and "se si" (section 7) - blocker: no-key-material; looked at again, no word
+- no. 90: the blot after "habbi" (section 7) and two signs in the gutter of f. 184v - blocker: illegible
 - code 15 (no. 90 A11) and 3 of the 196 double crosses - blocker: open-codes; the other 193 were sorted on the images on 23 Dec 2026 (one bar = e, two bars = n; `verification_kubafracek/`)
 - no. 73 - blocker: no-key-material; many signs outside the 1572 table
 - codes 53, 58, 67 (no. 90) - blocker: open-codes; not in Tomokiyo's table nor on the no. 87 slip
@@ -133,7 +134,7 @@ Recorded as corrections to S. Tomokiyo's Nevers-Birago key (1572), each with its
 - [x] print: no edition of these letters found; Tomokiyo's and Lasry's lists checked (see Earlier work)
 - [x] key-rebuild: key corrected (o-sign, double cross, barred b, new word signs; section above), each from occurrences in the letters
 - [x] retry: nos. 71, 85, 86 re-read after the inventory of forms (1 Dec 2026) and blind plates 161 and 162; the readings above are the result
-- [x] retry: 23 Dec 2026 (KubaFracek, last section): the 196 double crosses sorted on the images and the holes looked at again; f. 166 corrected in `texts/`, the other changed passages stand in `verification_kubafracek/readings_revised.md` and are not counted yet
+- [x] retry: 23 Dec 2026 (KubaFracek, last section): the 196 double crosses sorted on the images and the holes looked at again; f. 166 corrected in `texts/`, the other changed passages stand in `verification_kubafracek/readings_revised.md` and are not counted yet (carried over and counted on 24 Dec 2026, last section)
 
 ## Review
 
@@ -182,3 +183,55 @@ Work by Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (K
 - f. 166: "il castello non vale nulla" (not "e va annulla").
 
 **Not solved:** codes 53, 58, 67, 15 (one case each, no evidence); the cross with four dots (no. 71); `y` (no. 90 A11); "sedisprgnasino" (no. 90 B9); "se mai e e n saranno" (no. 90 s2); "[?]ruigio" on f. 168v (the first sign is r where the sense wants s); all letters in the gutter. No read share was counted again and `fraction_read` is unchanged; the word classes of the new readings are for the review. No. 82 stands on the leaf with the modern number 162r, the notes say f. 160r; not settled here.
+
+## Corrected passages carried into the main reading files (24 Dec 2026, KubaFracek)
+
+Follows the comment on PR #3441. Work by Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek); no human palaeographer has checked it. The sign and decryption files of 1 Dec 2026 in `texts/` are unchanged; the readings of nos. 71, 77, 85, 86, 87 and 90 now follow `verification_kubafracek/signs_v2/`, and `profile.json` points there, as it already did for f. 166.
+
+**Second look.** Every sign behind a changed word was looked at again on the images (`btv1b9060248g`, views 141, 154, 171, 172, 178, 179, 181, 182, 188, 189), nos. 71 and 85 and f. 185r, which the review of PR #3441 had not checked, included. This look was made knowing the reading: it is not blind. No correction was refused by the image. Two words are carried over only as probable: no. 85 "servigio" and no. 86 "è" (below). F. 166 was already corrected; no. 82 does not change.
+
+| letter, place | old | new | reason (what the image shows) |
+|---|---|---|---|
+| 71 f. 139v l. 1-2 | cercare [...] / [... 2] da [47] qual contrapesarn[e] | cercare f[a]vore / et agiutto da [47] [...] contrapesare | f at the gutter; 4 = g; ring with s-tail = tt; the cross with four dots has no value ("qual" was no reading of it); q with a foot = e |
+| 71 f. 139v l. 4 | tu[?t]to | tutto | ring with s-tail = tt |
+| 71 f. 139v l. 5 | fa[?ci] | facci | two small rings = c or cc, then D = i |
+| 77 f. 152r l. 2 | sen[?z]a alcuna o[?c]casione | senza alcuna occasione | open cup = z; two small rings = c or cc |
+| 85 f. 168r l. 1 | avan[z]ato | avanzato | the sign is filled with ink, but its outline is the open cup |
+| 85 f. 168v l. 2-3 | si[...][?a] tanto fastidio da [... 2] da [?c]osa al re [...] loro | sii [...] tanto fastidio dà a me, ma da [?c]osa al [?servigio] loro | crosses sorted by bars; one struck or blotted sign after "sii"; "ma" clear; the last word is written "reruigio", r where the sense wants s |
+| 86 f. 174v V3-V4 | E [...] già ... [?n'è restato] travagliati | et di già ... ne restano travagliati | two uprights with outer stubs and no bar = di; plain 9 = n |
+| 86 f. 174v V10-V13 | lui [?res[o]] domestico loro [...]; Ugonotti sono [...] con [?Costanzo] [?Cordero] di [...], che li huomini [...] et [88] | lui res[ta] domestico loro; et deti Ugonotti sono poi u[ni]ti con Costanzo Cordero, di manie[ra] che li huomini da beni et [88] | ring with inner upright = d; crosses sorted; p with one bar = a; theta with two bars = da; one cross after "be", not two |
+| 86 f. 174v V16 | nome di baron | nome del baron | box sign = del |
+| 86 f. 174v V17-V18 | [8 = Re] [...] [?malvoluto], quanto a me ni si | [8 = Re] ne [?è] malvolsuto; quanto a me ei si | crosses sorted; the last cross of V17 runs into the gutter |
+| 86 f. 174v V22, f. 175r | il servigio di [?Dio], non [?acquistarsi] / la mala gratia | il servigio del [8 = Re] io non / aquisti la mala gratia | box sign = del, figure 8 = Re, then i, o, non; "aquisti" is clear on f. 175r |
+| 86 f. 175v | [...] pratica | pratica | the first sign is an opening mark (turned barred A) |
+| 87 f. 178r l. 3 | [licentia] | licen[tia] | q with a foot = e, then n; the two last signs do not fit, still a hole |
+| 87 f. 178v l. 12 | [?necessario] | necesario | three crosses: one, two, one bar |
+| 87 f. 178v l. 19 | [?servitio] | servigio | the 4 with a slanted foot = g; the slip has "serviggio" |
+| 87 f. 178v l. 20 | [?contenerne] | contenere | q with a foot = e |
+| 90 § 1, f. 184r | pra[?t]ica; effe[tt]o | prattica; effetto | ring with s-tail = tt |
+| 90 § 5, f. 185r | a di qua | da di qua | theta with two bars = da |
+| 90 § 5, f. 185r | sopraintendeno; [?temeno] venutone scritto mi | sopraintendente, meno venutone, scrittomi | after t: e, m, e (one bar), n (two bars), o; one sign too many in the older file |
+| 90 § 6, f. 185r | concentimento | consentimento | plain omega = s |
+| 90 § 6, f. 185r | sendo [?soggetto] | sendo sogetto del [...15] | 4 = g; tt; box sign = del, then 15, left out before |
+| 90 § 7, f. 185r | ha [...] acuna autto[rità in] | habbi [...] acuna auttorità in | crossed hatch = bb; a blot; the end of the added line is smudged but legible |
+| 90 § 7, f. 185r | servitio | servigio | 4 = g |
+| 90 § 7, f. 185r | a la casa; favorise [...] ogni | da la casa; favorise li [89 = Ugonotti] a ogni | theta with two bars = da; p with two bars = l; 8 and 9 are one code |
+
+The two "servigio" (nos. 87 and 90) are not in the table of `readings_revised.md`; they follow from its correction 4 = g (`key_additions.tsv`). Translations were changed where the sense changes (all six letters except no. 77).
+
+**Count.** `verification_kubafracek/count_words.py` calls the project's `v10_relabel.py`: a probable word, a word with a supplied letter, an unread word and an unvalued code are holes. On the files before this change (`--rev 6c195f5a5b`) it gives the published 721 of 831 and all the published shares. On the new files:
+
+| letter | before (read / measured) | share | now | share |
+|---|---|---|---|---|
+| no. 71 | 39 / 50 | 0.780 | 43 / 50 | 0.860 |
+| no. 77 | 29 / 33 | 0.879 | 31 / 33 | 0.939 |
+| no. 85 | 29 / 37 | 0.784 | 33 / 37 | 0.892 |
+| no. 86 | 181 / 217 | 0.834 | 196 / 219 | 0.895 |
+| no. 87 | 199 / 221 | 0.900 | 202 / 221 | 0.914 |
+| no. 90 | 232 / 261 | 0.889 | 241 / 264 | 0.913 |
+| no. 82, f. 166 | 6 / 6 each | 1.000 | the same | 1.000 |
+| all | 721 / 831 | 0.868 | 758 / 836 | 0.907 |
+
+The measured total changes because some unread groups are now several words. `fraction_read` is set to 0.907. No. 77 (24 cipher words) now has two holes, which is within the floor for short texts, so it is "read" (decided at the review of PR #3515); the other five stay "read in part". The review grades of the six letters were renewed at that review.
+
+**Still open:** codes 53, 58, 67 and 15; the cross with four dots (no. 71); the blotted sign after "sii", the sign before "osa" and the r of "reruigio" (no. 85); `y` (no. 90 § 6); "se mai ..." (§ 2) and "se si [...]" (§ 7) of no. 90; the blot after "habbi"; the letters in the gutter. The lines under Remaining gaps were rewritten to match on 24 Dec 2026.

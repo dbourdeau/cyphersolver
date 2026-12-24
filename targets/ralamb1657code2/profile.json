@@ -1,0 +1,223 @@
+{
+ "schema_version": 1,
+ "target": "ralamb1657code2",
+ "title": "Clas Rålamb and Gotthard Vellingk, Constantinople, to Charles X Gustav, 27 November 1657 (catalogue 2258): a second code, of numbers and geometric signs, rebuilt from the decipherment written above it",
+ "documents": [
+  {
+   "id": "ralamb_1657-11-27",
+   "read": "read",
+   "shelfmark": "Stockholm, Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/2/2 (image series 40008933), images 49 right to 52 left; cipher on 50, 51 and 52",
+   "date": "1657-11-27",
+   "year": 1657,
+   "country": "Sweden",
+   "route": "Clas Rålamb and Gotthard Vellingk, Constantinople -> Charles X Gustav",
+   "places": {
+    "from": "Constantinople",
+    "to": "unknown"
+   },
+   "language": "Swedish",
+   "cleartext_in_document": "interspersed",
+   "pages": 6,
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Decipherment of the time in brown ink above every cipher passage. It gives the reading; the key was rebuilt from it."
+   },
+   "length": {
+    "tokens": 837,
+    "distinct": 50,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Riksarkivet IIIF images 40008933_00049 to _00053 at full size",
+    "image_quality": "good",
+    "notes": "Signs copied from crops with the gloss masked by colour; the whole pages had been seen before at small size. Second pass by the same reader over 51 left. No human palaeographer checked the signs."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Swedish letter with passages in cipher. Each letter has one number and one drawn sign (e = 37 or a right angle, a = 17 or V), and the clerk mixes the two sets freely; å, ä, ö and sometimes a stand as themselves. No nulls and no code words seen.",
+  "symbol_kind": "digits and symbols",
+  "digit_groups": {
+   "width": "1-2",
+   "separation": "dots"
+  },
+  "distinct_symbols": 50,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "notes": "q and x were met only as signs, z only as a number. Sign 32 is open (once, probably a slip for 37). None of the numbers shared with the key of ralamb1657 has the same value."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Decipherment written above the lines at the time. No print of the letter found; Callmer's edition of Rålamb's diary (1963) not seen.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Jakub Frackiewicz directed the work; signs, gloss, key, reading and translation are by the AI model. No human palaeographer checked them.",
+  "tools": [
+   "Riksarkivet IIIF images",
+   "scripts in this folder"
+  ],
+  "models": [
+   "Claude (Anthropic) through Claude Code"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "access",
+   "what": "Images 49-53 at full size and 40-72, 84-103, 105-111 and 117-132 at 1000 px from the Riksarkivet IIIF service, one at a time. Drawn signs show only on 50-52.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "837 signs on 62 cipher lines copied with the gloss masked, then the gloss (46 runs) on its own. Second pass over 51 left, 291 signs, same reader: one place differs.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "what": "Key fitted by automatic alignment of signs and gloss on images 50 and 52 (29 runs, 487 signs) and frozen by hash (FROZEN.sha256).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "EM alignment"
+   ],
+   "what": "Frozen key on held-out image 51 (17 runs, 350 signs) against its gloss: 0.930 by edit distance. Values shuffled among signs, 1,000 times: best 0.231. Key fitted again on shuffled glosses, 100 times: best 0.549.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "literature search",
+   "what": "Two web searches and the text of Forss 2021 (Legatio 5): no print of this letter found. Callmer 1963 not seen.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "what": "Decrypted with key.tsv; 145 of 147 cipher words letter for letter from the key, two marked for one letter. Clear text of the whole letter transcribed, English translation made.",
+   "result": "worked"
+  },
+  {"date": "2026-12-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 836 tokens, 50 types, sv-modern order 4: reading -2.994 per letter; random keys -7.266 (z 9.3); key annealed onto shuffled ciphertext best -4.07 (mean -4.146, z 22.1); annealer on the real text -3.781. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-24", "model": "sv-modern", "file": "validation.tsv", "tokens": 836, "types": 50, "tokens_per_type": 16.72, "score": -2.994, "nulls": {"random keys": {"n": 200, "mean": -7.266, "sd": 0.458, "max": -6.015, "z": 9.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.146, "sd": 0.052, "max": -4.07, "z": 22.1, "p": 0.1429}}, "power": -3.781, "verdict": "pass", "notes": "claimed per-occurrence score -2.994; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached -3.781"}, 
+  "class": "read",
+  "key": "recovered",
+  "method": "read from existing decipherment",
+  "method_basis": "The decipherment written above the cipher at the time covers every passage. The key was rebuilt from it and tested on a held-out image.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.986,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "scripts/check_marks.py: 145 of 147 cipher words verbatim from the key; the other two have one marked letter each",
+  "verification": ["contemporary decipherment", "matched control", "historical consistency", "statistical test"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the decipherment written above the cipher on images 50-52; it gives the reading",
+    "date": "1657",
+    "source": "Riksarkivet images 40008933_00050 to _00052"
+   },
+   {
+    "who": "kubafracek",
+    "role": "solution",
+    "note": "key of numbers and drawn signs rebuilt from the gloss and tested on a held-out image, reading and English translation; with Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz",
+    "date": "2026-12-24"
+   },
+   {
+    "who": "kubafracek",
+    "role": "transcription",
+    "note": "all signs, the gloss and the clear text of the letter, from the Riksarkivet images; no human palaeographer",
+    "date": "2026-12-24"
+   },
+   {
+    "who": "lccompany",
+    "role": "pointer",
+    "note": "earlier work on the other code in the same volume (ralamb1657, PR 300), which listed images 49-72 as not inspected",
+    "date": "2026-11-06"
+   }
+  ],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "ralamb_1657-11-27",
+    "label": "Letter of 27 November 1657",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "sv",
+    "state": "read",
+    "cipher_words": 147,
+    "holes": 2,
+    "read_share": 0.986,
+    "cipher_markup": "**",
+    "summary": "The envoys have no leave to go yet. The new Kaimakam lacks understanding and experience; they have written to the Vizier himself. They hold back their answer to Rákóczi and Barcsai until they leave, and will put an earlier date on it. They fear that the Vizier will leave the old maxims of the Porte. News of Rákóczi's deposition and the fall of Tenedos and Lemnos.",
+    "note": "The reading comes from the decipherment of the time. 145 of 147 cipher words follow letter for letter from the rebuilt key; two have one marked letter.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3525 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "Read as Swedish against the English: a complete, coherent diplomatic letter; the cipher passages finish the clear sentences around them. The automatic score is low only because its word list is of 1800-1920. The key was run again on the transcription and gives 145 of 147 words unmarked. The signs were not compared with the scan in this review (the image server did not answer)."
+    }
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Sign 32, once (52L03)",
+    "blocker": "too-short",
+    "detail": "the word wants e (37); probably a slip"
+   },
+   {
+    "item": "One clear word above a struck word on 51 right",
+    "blocker": "illegible",
+    "detail": "read [?hwart]"
+   },
+   {
+    "item": "Two places of the gloss on 50 right",
+    "blocker": "illegible",
+    "detail": "the signs there are clear"
+   }
+  ],
+  "notes": "Not checked, and not an unread piece of the letter: Independent reading of signs, gloss and clear text (one AI reader made all of them); Images 1-39, 73-83, 104 and 112-116 for this code (earlier descriptions mention numbers only); Callmer's edition of Rålamb's diary (1963) (not found online); The enclosed copy of the reply to Rákóczi and Barcsai (not looked for in the volume)."
+ }
+}

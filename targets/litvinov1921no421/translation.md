@@ -1,0 +1,3 @@
+# Translation: Maxim Litvinov (relaying Solomon Lozovsky) to Yuri Lutovinov, Reval to Berlin, 7 August 1921: Bilingual Latin SWET Radiogram Nr 421 on transit for Profintern delegates Sidney Hillman and Donn and 25,000 marks for Comrade Veekri (CAW-WBH I.301.8.660/3 pp. 33, 35, catalogue 9041)
+
+From Lozovsky. Please arrange free transit New York–Russia and back for Comrade Hillman, delegate of the Committee of the Clothing Workers' Union. Paragraph. Please arrange free transit to and in Russia for Comrade Donn, delegate of the Building Workers' Union and of the Workers' Council in Ceylon [or Sydney]. Paragraph. For Lutovinov from Lozovsky. In Russian: We ask you to pay on our account twenty-five thousand marks to Comrade Veekri upon presentation of proper credentials.

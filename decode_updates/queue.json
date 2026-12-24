@@ -1,6 +1,77 @@
 {
  "_about": "Queue of pending DECODE edits. Add entries via the /writeup skill; build with decode_updates/build.py; set sent:true once edited on DECODE. Brice Dudout agreed on 23 Dec 2026 (issue #3450) that his own transcriptions, keys and readings may go (no images; not geheimschrift1932; breves1610 waits for George Lasry). In shared folders a HOLD that names other people stays until they agree too.",
  "targets": {
+  "ralamb1657code2": {
+   "skip": "DECODE was not searched. Could be sent: key (51 signs), transcription and old decipherment. HOLD: do not send until the contributor agrees (Jakub Frąckiewicz, PR #3525).",
+   "writeup": "https://cyphersolver.com/ralamb1657code2.html"
+  },
+  "riedesel1672": {
+   "skip": "A public DECODE search for Riedesel found no record (contributor, 24 Dec 2026). CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked.",
+   "writeup": "https://cyphersolver.com/riedesel1672.html"
+  },
+  "panchaud1794": {
+   "skip": "No DECODE record of these letters according to the contributor; no DECODE search by the maintainers. HOLD: do not send until the contributor agrees (Team CIARA, issue #3501).",
+   "writeup": "https://cyphersolver.com/panchaud1794.html"
+  },
+  "buys1714": {
+   "skip": "No DECODE record in the local dump of 21 Dec 2026 (catalogue vetting). HOLD: do not send until the contributor agrees (Tarruck Wheeler, issue #3541).",
+   "writeup": "https://cyphersolver.com/buys1714.html"
+  },
+  "haersolte1703": {
+   "skip": "No DECODE record in the local dump of 21 Dec 2026 (catalogue vetting). HOLD: do not send until the contributor agrees (Tarruck Wheeler, issue #3539).",
+   "writeup": "https://cyphersolver.com/haersolte1703.html"
+  },
+  "rumpf1716": {
+   "skip": "No DECODE record in the local dump of 21 Dec 2026 (catalogue vetting). HOLD: do not send until the contributors agree (Tarruck Wheeler, issue #3538; Jakub Frąckiewicz, PR #3533).",
+   "writeup": "https://cyphersolver.com/rumpf1716.html"
+  },
+  "rudolfaugust1683": {
+   "skip": "No DECODE record for this slip in the stored DECODE lists (catalogue vetting, 21 Dec 2026; the live site was not searched). HOLD: do not send until the contributor agrees (tox5tox5, issue #3339).",
+   "writeup": "https://cyphersolver.com/rudolfaugust1683.html"
+  },
+  "mainz410": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Luca Di Santo, issue #3457).",
+   "writeup": "https://cyphersolver.com/mainz410.html"
+  },
+  "bulbeck1600": {
+   "skip": "No DECODE record for this manuscript in the stored DECODE lists (catalogue vetting, 21 Dec 2026; the live site was not searched). HOLD: do not send until the contributors agree (twocool, PR #3317; Tarruck Wheeler, issue #3527).",
+   "writeup": "https://cyphersolver.com/bulbeck1600.html"
+  },
+  "kassel1600": {
+   "skip": "No DECODE record is named in the notes; no live DECODE search is recorded there. HOLD: do not send until the contributor agrees (Tarruck Wheeler, issue #3542).",
+   "writeup": "https://cyphersolver.com/kassel1600.html"
+  },
+  "kassel1606": {
+   "skip": "No DECODE record is named in the notes; no live DECODE search is recorded there. HOLD: do not send until the contributor agrees (Tarruck Wheeler, issue #3527).",
+   "writeup": "https://cyphersolver.com/kassel1606.html"
+  },
+  "kassel1590": {
+   "skip": "No DECODE record is named in the notes; no live DECODE search is recorded there. HOLD: do not send until the contributor agrees (Tarruck Wheeler, issue #3526).",
+   "writeup": "https://cyphersolver.com/kassel1590.html"
+  },
+  "caracas1915": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Bernardo Montalvo, issue #3265).",
+   "writeup": "https://cyphersolver.com/caracas1915.html"
+  },
+  "ramirez1924": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Luca Di Santo, issue #3492).",
+   "writeup": "https://cyphersolver.com/ramirez1924.html"
+  },
+  "wells1871": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Jakub Frąckiewicz, PR #3532).",
+   "writeup": "https://cyphersolver.com/wells1871.html"
+  },
+  "sloan1883": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Jakub Frąckiewicz, PR #3530).",
+   "writeup": "https://cyphersolver.com/sloan1883.html"
+  },
+  "brulart1593": {
+   "skip": "DECODE was not searched for these two letters or for the key sheet. If records exist or are opened, they would take the key sheet BnF fr. 3995 no. 40, f. 75r (targets/brulart1593/key.tsv, 195 entries) and the transcriptions of fr. 3984 f. 198r and fr. 3983 f. 196r, with Satoshi Tomokiyo named for the pairing and the earlier sign values. HOLD: do not send until the contributor agrees (Jakub Frąckiewicz, PR #3520)."
+  },
+  "naples1745": {
+   "hold": "HOLD: contributed work (mmcbratney, PR #3482). R8090-R8145: dates, writer and recipient, transcriptions, two keys. Do not send the transcriptions, keys or decodes until the contributor agrees; metadata corrections may go.",
+   "skip": "R8090 to R8145 (56 records, BL Add MS 20620): decoded, not read. Proposed metadata: sender Secretariat of State (Cardinal Silvio Valenti Gonzaga), receiver Luigi Gualterio, nuncio at Naples, 1745-1753; the dates per record are in targets/naples1745/profile.json. To be made into record entries when the contributor agrees."
+  },
   "kassel1503": {
    "skip": "No DECODE record is named in the notes; no live DECODE search is recorded there. HOLD: do not send until the contributor agrees (Jacob Houtrouw, issue #3431).",
    "writeup": "https://cyphersolver.com/kassel1503.html"
@@ -128,7 +199,7 @@
    "hold": "HOLD: contributed transcription, key and reading (William L. L. Williams V, PR #2574). Do not send them until the contributor agrees."
   },
   "ahsedena1914": {
-   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Bernardo Montalvo, issue #3298)."
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Bernardo Montalvo, issues #3298 and #3265)."
   },
   "diaz1911": {
    "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Bernardo Montalvo, issue #3298)."
@@ -141,7 +212,7 @@
     "how": "recovered from the ciphertext alone by Mikael Hammarlind (issue #3333). The contemporary key sheet is on DECODE R2853, image P72, left page; targets/r5457/key_sheet.tsv has its values, which replace those of key.tsv for the triangle (h, not l) and 22 (null) and fill the open signs"
    },
    "cite": "Mikael Hammarlind, issue #3333 of dbourdeau/cyphersolver (23 and 24 Dec 2026), CC BY 4.0.",
-   "hold": "HOLD: contributed work (Mikael Hammarlind, issue #3333, CC BY 4.0). Do not send the transcription, key or reading until the contributor agrees to DECODE use; metadata corrections may go.",
+   "consent": "Mikael Hammarlind agreed on issue #3333 (24 Dec 2026): transcription, key and reading of R5457 may go to DECODE, credited to Mikael Hammarlind.",
    "fields": {},
    "records": {
     "R5457": {
@@ -151,7 +222,7 @@
       "plaintext_lang": "Italian",
       "cleartext_lang": "Italian"
      },
-     "note": "Undated letter on a truce or peace; the leaf names no writer, reader or place. The year 1450 on the record is a placeholder. The key sheet is DECODE R2853, image P72, left page (Cremona, Albertoni 97, 21 May 1455, Gian Filippo Fieschi), so sender Gian Filippo Fieschi, receiver Francesco Sforza and a date after 21 May 1455 are very probable. That identification is the contributor's: send it only when the contributor agrees. 112 of 117 cipher words. Two signs open; words in braces in the reading are probable values, not read.",
+     "note": "Undated letter on a truce or peace; the leaf names no writer, reader or place. The year 1450 on the record is a placeholder. The key sheet is DECODE R2853, image P72, left page (Cremona, Albertoni 97, 21 May 1455, Gian Filippo Fieschi), so sender Gian Filippo Fieschi, receiver Francesco Sforza and a date after 21 May 1455 are very probable. That identification is the contributor's (Mikael Hammarlind) and goes with that credit. 112 of 117 cipher words. Two signs open; words in braces in the reading are probable values, not read.",
      "reading": [
       {
        "file": "targets/r5457/reading.md"
@@ -166,7 +237,7 @@
      ]
     }
    },
-   "note": "Written up 23 Dec 2026. Metadata may go; transcription, key and reading held."
+   "note": "Written up 23 Dec 2026. Metadata may go; transcription, key and reading cleared 24 Dec 2026."
   },
   "savona1478": {
    "writeup": "https://cyphersolver.com/savona1478.html",
@@ -283,7 +354,8 @@
   "limantour1898": {
    "writeup": "https://cyphersolver.com/limantour1898.html",
    "skip": "Not on DECODE (CEHM-Carso, Mexico): a public search found no record for Limantour, Reyes or CDLIV, so there is no record to edit.",
-   "consent": "Brice Dudout agreed on 23 December 2026 (issue #3450) that transcriptions, keys and readings of their own may go to DECODE; no images"
+   "consent": "Brice Dudout agreed on 23 December 2026 (issue #3450) that transcriptions, keys and readings of their own may go to DECODE; no images",
+   "hold": "HOLD for the three telegrams of 1906 (2a.1906.3.98, .99, .101): do not send until the contributor agrees (tox5tox5, issue #3445)."
   },
   "evora1913": {
    "writeup": "https://cyphersolver.com/evora1913.html",
@@ -3463,7 +3535,7 @@
    "key": {
     "file": "targets/sanchez1522/key_codes.tsv",
     "lang": "ES",
-    "how": "Tomokiyo's key plus c-block numerals and values from contemporary decipherments added here (R9635, R9641; 20 Dec 2026: 27 values from R9614 aligned with R9613's decipherment, tag dec2026 in the key file)"
+    "how": "Tomokiyo's key plus c-block numerals and values from contemporary decipherments added here (R9635, R9641; 20 Dec 2026: 27 values from R9614 aligned with R9613's decipherment, tag dec2026 in the key file); signs read with targets/sanchez1522/sign_table_forms.tsv, one value for each sign form (Brice Dudout, 24 Dec 2026)"
    },
    "cite": "Tomokiyo, cryptiana, Sept 2025",
    "fields": {
@@ -3568,21 +3640,35 @@
     },
     "R9594": {
      "decode_status": "Non-decrypted",
-     "proposed": "(no change)",
-     "note": "23 Oct 2026 (reading audit): = CSP Spain 2 no. 396 (15 March 1522, to the Emperor). Bergenroth's contemporary decipherment is in the Gayangos papers ('M. D. Pasc. d. G.'); he called the cipher not extant: it is this record (RAH 9/23 ff. 73-75v).",
-     "reading": null,
+     "proposed": "Partially decrypted",
+     "note": "24 Dec 2026: Alonso Sánchez to Charles V, Venice, 15 March 1522; = CSP Spain 2 no. 396. Bergenroth abstracted it from a contemporary decipherment in the Gayangos papers ('M. D. Pasc. d. G.') and called the cipher not extant: it is this record (RAH 9/23 ff. 73-75v). Read in part with Tomokiyo's key (credit his key) and the sign table by form of 24 Dec 2026 (Brice Dudout, sign_table_forms.tsv): 1,130 of 1,304 (86.7%) cipher words sure. Signs copied from the images by AI agents, not checked by a person.",
+     "reading": [
+      {
+       "file": "targets/sanchez1522/dudout/R9594_text_es.md"
+      }
+     ],
      "sent": false,
-     "reading_not_needed": true
+     "transcription": [
+      "targets/sanchez1522/dudout/R9594_signs.txt"
+     ],
+     "fields": {
+      "start_year": 1522,
+      "start_month": 3,
+      "start_day": 15
+     }
     },
     "R9614": {
      "decode_status": "Non-decrypted",
      "proposed": "Partially decrypted",
-     "note": "Venice, 18 June 1522, ff. 208r-210v: a second copy ('treslado', sent by Genoa) of R9613, whose contemporary decipherment is already imaged (ff. 206r-207v of R9613). Read in part with Tomokiyo's key unchanged, 789 of 1,254 words sure (62.9%), 84.4% with probable words (Brice Dudout, sign plates of 25 Nov 2026, PR #1204); 682 of the 789 sure words equal the decipherment of R9613. Transcription attached; the cleaned reading is not queued yet because dudout/R9614_text_es.md was not regenerated after the plates.",
-     "reading": null,
-     "reading_not_needed": true,
+     "note": "Venice, 18 June 1522, ff. 208r-210v: a second copy ('treslado', sent by Genoa) of R9613, whose contemporary decipherment is imaged on R9613 (ff. 206r-207v); suggest a link. Copied again by sign form on 24 Dec 2026; its signs agree with that decipherment at 1,721 of 1,821 letters (94.5%). Read in part with Tomokiyo's key (credit his key) and the sign table by form of 24 Dec 2026 (Brice Dudout, sign_table_forms.tsv): 1,140 of 1,267 (90.0%) cipher words sure. Signs copied from the images by AI agents, not checked by a person.",
+     "reading": [
+      {
+       "file": "targets/sanchez1522/dudout/R9614_forms_text_es.md"
+      }
+     ],
      "sent": false,
      "transcription": [
-      "targets/sanchez1522/dudout/R9614_signs.txt"
+      "targets/sanchez1522/dudout/R9614_forms_signs.txt"
      ],
      "fields": {
       "start_year": 1522,
@@ -3593,18 +3679,20 @@
     "R9640": {
      "decode_status": "Non-decrypted",
      "proposed": "Partially decrypted",
-     "note": "Venice, 22 Oct 1522, ff. 139r-141r: England's detention of Venetian goods, the French ambassador's threats, Geronimo Adorno's plan, Rhodes. No decipherment imaged. Read in part with Tomokiyo's key unchanged, 702 of 1,203 words sure (58.4%), 73.1% with probable words (Brice Dudout; second reading of ff. 139r-139v by Fable, Anthropic API, probable at most). Transcriptions attached; the cleaned reading is not queued yet because dudout/R9640_text_es.md predates the second reading. 20 Dec 2026: R9643 (23 Oct) is its duplicate; suggest a link.",
-     "reading": null,
-     "reading_not_needed": true,
+     "note": "Venice, 23 Oct 1522 (clear date 'a xxiij de otubre', f. 141r), ff. 139r-141r: England's detention of Venetian goods, Geronimo Adorno's plan, Rhodes. No decipherment imaged. R9643 is its duplicate; suggest a link. Read in part with Tomokiyo's key (credit his key) and the sign table by form of 24 Dec 2026 (Brice Dudout, sign_table_forms.tsv): 1,079 of 1,199 (90.0%) cipher words sure. Signs copied from the images by AI agents, not checked by a person.",
+     "reading": [
+      {
+       "file": "targets/sanchez1522/dudout/R9640_forms_text_es.md"
+      }
+     ],
      "sent": false,
      "transcription": [
-      "targets/sanchez1522/dudout/R9640_signs.txt",
-      "targets/sanchez1522/dudout/R9640_signs_pass2_fable.txt"
+      "targets/sanchez1522/dudout/R9640_forms_signs.txt"
      ],
      "fields": {
       "start_year": 1522,
       "start_month": 10,
-      "start_day": 22
+      "start_day": 23
      }
     },
     "R9621": {
@@ -3648,14 +3736,14 @@
     "R9655": {
      "decode_status": "Non-decrypted",
      "proposed": "Partially decrypted",
-     "note": "20 Dec 2026: Alonso Sánchez to Charles V, Venice, 13 Nov 1522 (clear date 'en venecia a xiij de nobienbre 1522'; clear note 'es treslado de otra'). It is the copy of the cipher postscript of 13 Nov that closes R9651 (f. 278r-v), whose clear opening gives the sentence 'al duq de Sessa el qual me escrive' (the rest in cipher). Transcribed sign by sign and read in part with Tomokiyo's key (credit his key) plus tac = escrive: 91 of 146 cipher words sure (62.3%, recounted 20 Dec 2026). The Pope to change the nuncio at Venice and send one Albergate, formerly in Spain for Pope Leo (CSP Spain 2 no. 500); the French party saying the French will be in Italy before Christmas. Suggest a link to R9651 (same text).",
+     "note": "Alonso Sánchez to Charles V, Venice, 13 Nov 1522 (clear date 'en venecia a xiij de nobienbre 1522'; clear note 'es treslado de otra'). It is the copy of the cipher postscript of 13 Nov that closes R9651 (f. 278r-v): suggest a link. The Pope to change the nuncio at Venice and send one Albergate, formerly in Spain for Pope Leo (CSP Spain 2 no. 500); the French party saying the French will be in Italy before Christmas. Read in part with Tomokiyo's key (credit his key) and the sign table by form of 24 Dec 2026 (Brice Dudout, sign_table_forms.tsv): 131 of 149 (87.9%) cipher words sure. Signs copied from the images by AI agents, not checked by a person.",
      "reading": [
       {
-       "file": "targets/sanchez1522/R9655_reading.txt"
+       "file": "targets/sanchez1522/dudout/R9655_forms_text_es.md"
       }
      ],
      "transcription": [
-      "targets/sanchez1522/R9655_signs.txt"
+      "targets/sanchez1522/dudout/R9655_forms_signs.txt"
      ],
      "sent": false,
      "fields": {
@@ -3668,11 +3756,15 @@
     },
     "R9643": {
      "decode_status": "Non-decrypted",
-     "proposed": "Non-decrypted",
-     "note": "20 Dec 2026: Alonso Sánchez to Charles V, Venice, 23 Oct 1522 (clear date 'en venecia a xxiij de otubre de dxxij'), clear postscript 'Somos a xxviij del dicho y es treslado de otra embiada por via de genoua'; CSP Spain 2 no. 491. The duplicate of R9640 (22 Oct): suggest a link. Transcribed sign by sign (AI, not checked by a person) and decoded with Tomokiyo's key (credit his key); 59.3% of words sure, decoded, not read; offered as transcription and decode only.",
-     "reading": null,
+     "proposed": "Partially decrypted",
+     "note": "Alonso Sánchez to Charles V, Venice, 23 Oct 1522 (clear date 'en venecia a xxiij de otubre de dxxij'), clear postscript 'Somos a xxviij del dicho y es treslado de otra embiada por via de genoua'; CSP Spain 2 no. 491. The duplicate of R9640 (same date): suggest a link. Read in part with Tomokiyo's key (credit his key) and the sign table by form of 24 Dec 2026 (Brice Dudout, sign_table_forms.tsv): 1,071 of 1,190 (90.0%) cipher words sure. Signs copied from the images by AI agents, not checked by a person.",
+     "reading": [
+      {
+       "file": "targets/sanchez1522/dudout/R9643_forms_text_es.md"
+      }
+     ],
      "transcription": [
-      "targets/sanchez1522/R9643_signs.txt",
+      "targets/sanchez1522/dudout/R9643_forms_signs.txt",
       "targets/sanchez1522/R9643_clear.txt"
      ],
      "sent": false,
@@ -3682,20 +3774,19 @@
       "start_year": 1522,
       "start_month": 10,
       "start_day": 23
-     },
-     "reading_not_needed": true
+     }
     },
     "R9636": {
      "decode_status": "Non-decrypted",
      "proposed": "Partially decrypted",
-     "note": "20 Dec 2026: Alonso Sánchez to Charles V, Venice, 30 Sept 1522 (copy of the letter sent by Genoa, ff. 68r-69r) continued 3 Oct (ff. 69v-70v); CSP Spain 2 no. 482. Transcribed sign by sign (AI) and read in part with Tomokiyo's key (credit his key): 754 of 1,193 cipher words sure (63.2%). R9637 is a copy of its postscript of 3 Oct (f. 70v): suggest a link.",
+     "note": "Alonso Sánchez to Charles V, Venice, 30 Sept 1522 (copy of the letter sent by Genoa, ff. 68r-69r) continued 3 Oct (ff. 69v-70v); CSP Spain 2 no. 482. R9637 is a copy of its postscript of 3 Oct (f. 70v): suggest a link. Read in part with Tomokiyo's key (credit his key) and the sign table by form of 24 Dec 2026 (Brice Dudout, sign_table_forms.tsv): 1,081 of 1,190 (90.8%) cipher words sure. Signs copied from the images by AI agents, not checked by a person.",
      "reading": [
       {
-       "file": "targets/sanchez1522/R9636_reading.txt"
+       "file": "targets/sanchez1522/dudout/R9636_forms_text_es.md"
       }
      ],
      "transcription": [
-      "targets/sanchez1522/R9636_signs.txt",
+      "targets/sanchez1522/dudout/R9636_forms_signs.txt",
       "targets/sanchez1522/R9636_clear.txt"
      ],
      "sent": false,
@@ -3710,14 +3801,14 @@
     "R9639": {
      "decode_status": "Non-decrypted",
      "proposed": "Partially decrypted",
-     "note": "20 Dec 2026: Alonso Sánchez to Charles V, Venice, 15 Oct 1522 (clear date 'a xv de octubre de .D. xxij'); CSP Spain 2 no. 488 (no. 489 is its cipher duplicate, A.26 f. 116). Transcribed sign by sign (AI) and read in part with Tomokiyo's key (credit his key): 1,349 of 2,227 cipher words sure (60.6%).",
+     "note": "Alonso Sánchez to Charles V, Venice, 15 Oct 1522 (clear date 'a xv de octubre de .D. xxij'); CSP Spain 2 no. 488 (no. 489 is its cipher duplicate, A.26 f. 116). Read in part with Tomokiyo's key (credit his key) and the sign table by form of 24 Dec 2026 (Brice Dudout, sign_table_forms.tsv): 2,023 of 2,234 (90.6%) cipher words sure. Signs copied from the images by AI agents, not checked by a person.",
      "reading": [
       {
-       "file": "targets/sanchez1522/R9639_reading.txt"
+       "file": "targets/sanchez1522/dudout/R9639_forms_text_es.md"
       }
      ],
      "transcription": [
-      "targets/sanchez1522/R9639_signs.txt",
+      "targets/sanchez1522/dudout/R9639_forms_signs.txt",
       "targets/sanchez1522/R9639_clear.txt"
      ],
      "sent": false,
@@ -3732,14 +3823,14 @@
     "R9638": {
      "decode_status": "Non-decrypted",
      "proposed": "Partially decrypted",
-     "note": "20 Dec 2026: two letters of Alonso Sánchez to Charles V, Venice, 11 Oct 1522: one in clear (ff. 105r-105v) and one in cipher (ff. 107r-108r, clear postscript 'Somos a xv? del dicho y es treslado de otra'); DECODE's folio range 104-108; CSP Spain 2 no. 487. The cipher letter transcribed sign by sign (AI) and decoded with Tomokiyo's key (credit his key), 441 of 722 cipher words sure (61.1%); decoded, not yet a connected reading.",
+     "note": "Two letters of Alonso Sánchez to Charles V, Venice, 11 Oct 1522: one in clear (ff. 105r-105v) and one in cipher (ff. 107r-108r, clear postscript 'Somos a xv? del dicho y es treslado de otra'); DECODE's folio range 104-108; CSP Spain 2 no. 487. The cipher letter: Read in part with Tomokiyo's key (credit his key) and the sign table by form of 24 Dec 2026 (Brice Dudout, sign_table_forms.tsv): 639 of 726 (88.0%) cipher words sure. Signs copied from the images by AI agents, not checked by a person.",
      "reading": [
       {
-       "file": "targets/sanchez1522/R9638_reading.txt"
+       "file": "targets/sanchez1522/dudout/R9638_forms_text_es.md"
       }
      ],
      "transcription": [
-      "targets/sanchez1522/R9638_signs.txt",
+      "targets/sanchez1522/dudout/R9638_forms_signs.txt",
       "targets/sanchez1522/R9638_clear.txt"
      ],
      "sent": false,
@@ -3753,11 +3844,15 @@
     },
     "R9633": {
      "decode_status": "Non-decrypted",
-     "proposed": "Non-decrypted",
-     "note": "20 Dec 2026: Alonso Sánchez to Charles V, Venice, 1522, ff. 4r-7v; clear postscripts 'somos a iiij del dicho y esta es treslado de otras embiadas por genova y por inglaterra' and 'Cerrada a v del dicho' (month not named; the content suggests early September 1522, not checked). Not in CSP Spain 2. Transcribed sign by sign (AI) and decoded with Tomokiyo's key (credit his key) (58.8% of words sure, decoded, not read); offered as transcription and decode only.",
-     "reading": null,
+     "proposed": "Partially decrypted",
+     "note": "Alonso Sánchez to Charles V, Venice, 1522, ff. 4r-7v; clear postscripts 'somos a iiij del dicho y esta es treslado de otras embiadas por genova y por inglaterra' and 'Cerrada a v del dicho' (month not named; the content suggests early September 1522, not checked). Not in CSP Spain 2. Read in part with Tomokiyo's key (credit his key) and the sign table by form of 24 Dec 2026 (Brice Dudout, sign_table_forms.tsv): 1,559 of 1,734 (89.9%) cipher words sure. Signs copied from the images by AI agents, not checked by a person.",
+     "reading": [
+      {
+       "file": "targets/sanchez1522/dudout/R9633_forms_text_es.md"
+      }
+     ],
      "transcription": [
-      "targets/sanchez1522/R9633_signs.txt",
+      "targets/sanchez1522/dudout/R9633_forms_signs.txt",
       "targets/sanchez1522/R9633_clear.txt"
      ],
      "sent": false,
@@ -3765,21 +3860,356 @@
       "sender": "Alonso Sánchez",
       "recipient": "Charles V",
       "start_year": 1522
-     },
-     "reading_not_needed": true
+     }
     },
     "R9651": {
      "decode_status": "Non-decrypted",
      "proposed": "Partially decrypted",
-     "note": "20 Dec 2026: Alonso Sánchez to Charles V, Venice, letter of 8 Nov 1522 (clear date 'en venecia a viij de nouiembre de D xxij', ff. 276r-278r) with a cipher postscript of 13 Nov (f. 278r-v) of which R9655 is the copy (suggest a link); CSP Spain 2 no. 500. The 8 Nov letter transcribed sign by sign (AI) and read in part with Tomokiyo's key (credit his key): 685 of 1,099 cipher words sure (62.3%); the postscript is read with R9655.",
+     "note": "Alonso Sánchez to Charles V, Venice, letter of 8 Nov 1522 (clear date 'en venecia a viij de nouiembre de D xxij', ff. 276r-278r) with a cipher postscript of 13 Nov (f. 278r-v, 127 of 138 words sure) of which R9655 is the copy; CSP Spain 2 no. 500. The letter is a second copy of R9647: suggest links to both. The letter of 8 Nov: Read in part with Tomokiyo's key (credit his key) and the sign table by form of 24 Dec 2026 (Brice Dudout, sign_table_forms.tsv): 996 of 1,129 (88.2%) cipher words sure. Signs copied from the images by AI agents, not checked by a person.",
      "reading": [
       {
-       "file": "targets/sanchez1522/R9651_8nov_reading.txt"
+       "file": "targets/sanchez1522/dudout/R9651_8nov_forms_text_es.md"
+      },
+      {
+       "file": "targets/sanchez1522/dudout/R9651_13nov_forms_text_es.md"
       }
      ],
      "transcription": [
-      "targets/sanchez1522/R9651_signs.txt",
+      "targets/sanchez1522/dudout/R9651_forms_signs.txt",
       "targets/sanchez1522/R9651_clear.txt"
+     ],
+     "sent": false,
+     "fields": {
+      "sender": "Alonso Sánchez",
+      "recipient": "Charles V",
+      "start_year": 1522,
+      "start_month": 11,
+      "start_day": 8
+     }
+    },
+    "R9603": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Partially decrypted",
+     "note": "24 Dec 2026: Alonso Sánchez to Charles V, Venice, 2 May 1522, RAH Salazar 9/24 ff. 13r-14v. Read in part with Tomokiyo's key (credit his key) and the sign table by form of 24 Dec 2026 (Brice Dudout, sign_table_forms.tsv): 888 of 971 (91.5%) cipher words sure. Signs copied from the images by AI agents, not checked by a person.",
+     "reading": [
+      {
+       "file": "targets/sanchez1522/dudout/R9603_text_es.md"
+      }
+     ],
+     "transcription": [
+      "targets/sanchez1522/dudout/R9603_signs.txt"
+     ],
+     "sent": false,
+     "fields": {
+      "sender": "Alonso Sánchez",
+      "recipient": "Charles V",
+      "start_year": 1522,
+      "start_month": 5,
+      "start_day": 2
+     }
+    },
+    "R9604": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Partially decrypted",
+     "note": "24 Dec 2026: Alonso Sánchez to Charles V, Venice, 3 May 1522, RAH Salazar 9/24 ff. 18r-19r. Read in part with Tomokiyo's key (credit his key) and the sign table by form of 24 Dec 2026 (Brice Dudout, sign_table_forms.tsv): 551 of 607 (90.8%) cipher words sure. Signs copied from the images by AI agents, not checked by a person.",
+     "reading": [
+      {
+       "file": "targets/sanchez1522/dudout/R9604_text_es.md"
+      }
+     ],
+     "transcription": [
+      "targets/sanchez1522/dudout/R9604_signs.txt"
+     ],
+     "sent": false,
+     "fields": {
+      "sender": "Alonso Sánchez",
+      "recipient": "Charles V",
+      "start_year": 1522,
+      "start_month": 5,
+      "start_day": 3
+     }
+    },
+    "R9607": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Partially decrypted",
+     "note": "24 Dec 2026: Alonso Sánchez to Charles V, Venice, 14 May 1522, RAH Salazar 9/24 ff. 65r-67v. Not in CSP Spain 2. Read in part with Tomokiyo's key (credit his key) and the sign table by form of 24 Dec 2026 (Brice Dudout, sign_table_forms.tsv): 1,336 of 1,492 (89.5%) cipher words sure. Signs copied from the images by AI agents, not checked by a person.",
+     "reading": [
+      {
+       "file": "targets/sanchez1522/dudout/R9607_forms_text_es.md"
+      }
+     ],
+     "transcription": [
+      "targets/sanchez1522/dudout/R9607_forms_signs.txt"
+     ],
+     "sent": false,
+     "fields": {
+      "sender": "Alonso Sánchez",
+      "recipient": "Charles V",
+      "start_year": 1522,
+      "start_month": 5,
+      "start_day": 14
+     }
+    },
+    "R9608": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Partially decrypted",
+     "note": "24 Dec 2026: Alonso Sánchez to Charles V, Venice, 21 May 1522, RAH Salazar 9/24 ff. 96r-97r. Read in part with Tomokiyo's key (credit his key) and the sign table by form of 24 Dec 2026 (Brice Dudout, sign_table_forms.tsv): 653 of 723 (90.3%) cipher words sure. Signs copied from the images by AI agents, not checked by a person.",
+     "reading": [
+      {
+       "file": "targets/sanchez1522/dudout/R9608_text_es.md"
+      }
+     ],
+     "transcription": [
+      "targets/sanchez1522/dudout/R9608_signs.txt"
+     ],
+     "sent": false,
+     "fields": {
+      "sender": "Alonso Sánchez",
+      "recipient": "Charles V",
+      "start_year": 1522,
+      "start_month": 5,
+      "start_day": 21
+     }
+    },
+    "R9609": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Partially decrypted",
+     "note": "24 Dec 2026: Alonso Sánchez to Charles V, Venice, 26 May 1522, RAH Salazar 9/24 ff. 107r-108v. Read in part with Tomokiyo's key (credit his key) and the sign table by form of 24 Dec 2026 (Brice Dudout, sign_table_forms.tsv): 996 of 1,124 (88.6%) cipher words sure. Signs copied from the images by AI agents, not checked by a person.",
+     "reading": [
+      {
+       "file": "targets/sanchez1522/dudout/R9609_text_es.md"
+      }
+     ],
+     "transcription": [
+      "targets/sanchez1522/dudout/R9609_signs.txt"
+     ],
+     "sent": false,
+     "fields": {
+      "sender": "Alonso Sánchez",
+      "recipient": "Charles V",
+      "start_year": 1522,
+      "start_month": 5,
+      "start_day": 26
+     }
+    },
+    "R9610": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Partially decrypted",
+     "note": "24 Dec 2026: Alonso Sánchez to Charles V, Venice, 2 June 1522, RAH Salazar 9/24 ff. 132r-134r. Not in CSP Spain 2. Read in part with Tomokiyo's key (credit his key) and the sign table by form of 24 Dec 2026 (Brice Dudout, sign_table_forms.tsv): 1,044 of 1,133 (92.1%) cipher words sure. Signs copied from the images by AI agents, not checked by a person.",
+     "reading": [
+      {
+       "file": "targets/sanchez1522/dudout/R9610_forms_text_es.md"
+      }
+     ],
+     "transcription": [
+      "targets/sanchez1522/dudout/R9610_forms_signs.txt"
+     ],
+     "sent": false,
+     "fields": {
+      "sender": "Alonso Sánchez",
+      "recipient": "Charles V",
+      "start_year": 1522,
+      "start_month": 6,
+      "start_day": 2
+     }
+    },
+    "R9611": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Partially decrypted",
+     "note": "24 Dec 2026: Alonso Sánchez to Charles V, Venice, 4 June 1522, RAH Salazar 9/24 f. 139r-v. Read in part with Tomokiyo's key (credit his key) and the sign table by form of 24 Dec 2026 (Brice Dudout, sign_table_forms.tsv): 415 of 479 (86.6%) cipher words sure. Signs copied from the images by AI agents, not checked by a person.",
+     "reading": [
+      {
+       "file": "targets/sanchez1522/dudout/R9611_text_es.md"
+      }
+     ],
+     "transcription": [
+      "targets/sanchez1522/dudout/R9611_signs.txt"
+     ],
+     "sent": false,
+     "fields": {
+      "sender": "Alonso Sánchez",
+      "recipient": "Charles V",
+      "start_year": 1522,
+      "start_month": 6,
+      "start_day": 4
+     }
+    },
+    "R9612": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Partially decrypted",
+     "note": "24 Dec 2026: Alonso Sánchez to Charles V, Venice, 11 June 1522, RAH Salazar 9/24 ff. 167r-169r. Partly in clear. Read in part with Tomokiyo's key (credit his key) and the sign table by form of 24 Dec 2026 (Brice Dudout, sign_table_forms.tsv): 758 of 850 (89.2%) cipher words sure. Signs copied from the images by AI agents, not checked by a person.",
+     "reading": [
+      {
+       "file": "targets/sanchez1522/dudout/R9612_text_es.md"
+      }
+     ],
+     "transcription": [
+      "targets/sanchez1522/dudout/R9612_signs.txt"
+     ],
+     "sent": false,
+     "fields": {
+      "sender": "Alonso Sánchez",
+      "recipient": "Charles V",
+      "start_year": 1522,
+      "start_month": 6,
+      "start_day": 11
+     }
+    },
+    "R9616": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Partially decrypted",
+     "note": "24 Dec 2026: Alonso Sánchez to Charles V, Venice, 26-30 June 1522, RAH Salazar 9/24 ff. 224r-228r. CSP Spain 2 nos. 439-440. The leaves are bound out of order. R9617 is a second copy: suggest a link. Read in part with Tomokiyo's key (credit his key) and the sign table by form of 24 Dec 2026 (Brice Dudout, sign_table_forms.tsv): 1,950 of 2,167 (90.0%) cipher words sure. Signs copied from the images by AI agents, not checked by a person.",
+     "reading": [
+      {
+       "file": "targets/sanchez1522/dudout/R9616_text_es.md"
+      }
+     ],
+     "transcription": [
+      "targets/sanchez1522/dudout/R9616_signs.txt"
+     ],
+     "sent": false,
+     "fields": {
+      "sender": "Alonso Sánchez",
+      "recipient": "Charles V",
+      "start_year": 1522,
+      "start_month": 6,
+      "start_day": 26
+     }
+    },
+    "R9618": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Partially decrypted",
+     "note": "24 Dec 2026: Alonso Sánchez to the Grand Chancellor, Venice, 26-30 June 1522, RAH Salazar 9/24 f. 246r-v. Read in part with Tomokiyo's key (credit his key) and the sign table by form of 24 Dec 2026 (Brice Dudout, sign_table_forms.tsv): 267 of 288 (92.7%) cipher words sure. Signs copied from the images by AI agents, not checked by a person.",
+     "reading": [
+      {
+       "file": "targets/sanchez1522/dudout/R9618_text_es.md"
+      }
+     ],
+     "transcription": [
+      "targets/sanchez1522/dudout/R9618_signs.txt"
+     ],
+     "sent": false,
+     "fields": {
+      "sender": "Alonso Sánchez",
+      "recipient": "Mercurino di Gattinara (Grand Chancellor)",
+      "start_year": 1522,
+      "start_month": 6,
+      "start_day": 26
+     }
+    },
+    "R9620": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Partially decrypted",
+     "note": "24 Dec 2026: Alonso Sánchez to the Grand Chancellor, Venice, 10 July 1522, RAH Salazar 9/25 f. 24r-v. Read in part with Tomokiyo's key (credit his key) and the sign table by form of 24 Dec 2026 (Brice Dudout, sign_table_forms.tsv): 353 of 418 (84.4%) cipher words sure. Signs copied from the images by AI agents, not checked by a person.",
+     "reading": [
+      {
+       "file": "targets/sanchez1522/dudout/R9620_text_es.md"
+      }
+     ],
+     "transcription": [
+      "targets/sanchez1522/dudout/R9620_signs.txt"
+     ],
+     "sent": false,
+     "fields": {
+      "sender": "Alonso Sánchez",
+      "recipient": "Mercurino di Gattinara (Grand Chancellor)",
+      "start_year": 1522,
+      "start_month": 7,
+      "start_day": 10
+     }
+    },
+    "R9623": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Partially decrypted",
+     "note": "24 Dec 2026: Alonso Sánchez to Charles V, Venice, 7-8 August 1522 (DECODE has 19 July), RAH Salazar 9/25 ff. 133r-134r. Read in part with Tomokiyo's key (credit his key) and the sign table by form of 24 Dec 2026 (Brice Dudout, sign_table_forms.tsv): 384 of 444 (86.5%) cipher words sure. Signs copied from the images by AI agents, not checked by a person.",
+     "reading": [
+      {
+       "file": "targets/sanchez1522/dudout/R9623_text_es.md"
+      }
+     ],
+     "transcription": [
+      "targets/sanchez1522/dudout/R9623_signs.txt"
+     ],
+     "sent": false,
+     "fields": {
+      "sender": "Alonso Sánchez",
+      "recipient": "Charles V",
+      "start_year": 1522,
+      "start_month": 8,
+      "start_day": 7
+     }
+    },
+    "R9628": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Partially decrypted",
+     "note": "24 Dec 2026: Alonso Sánchez to Charles V, Venice, 15-18 August 1522, RAH Salazar 9/25 ff. 156r-157r. R9629 is a second copy: suggest a link. Decoded, not yet a connected reading, with Tomokiyo's key (credit his key) and the sign table by form of 24 Dec 2026 (Brice Dudout, sign_table_forms.tsv): 364 of 461 (79.0%) cipher words sure. Signs copied from the images by AI agents, not checked by a person. Offered as a transcription.",
+     "reading": null,
+     "transcription": [
+      "targets/sanchez1522/dudout/R9628_signs.txt"
+     ],
+     "sent": false,
+     "fields": {
+      "sender": "Alonso Sánchez",
+      "recipient": "Charles V",
+      "start_year": 1522,
+      "start_month": 8,
+      "start_day": 15
+     },
+     "reading_not_needed": true
+    },
+    "R9630": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Partially decrypted",
+     "note": "24 Dec 2026: Alonso Sánchez to the Grand Chancellor, Venice, 27 August - 2 September 1522, RAH Salazar 9/25 f. 180r-v. Read in part with Tomokiyo's key (credit his key) and the sign table by form of 24 Dec 2026 (Brice Dudout, sign_table_forms.tsv): 294 of 331 (88.8%) cipher words sure. Signs copied from the images by AI agents, not checked by a person.",
+     "reading": [
+      {
+       "file": "targets/sanchez1522/dudout/R9630_text_es.md"
+      }
+     ],
+     "transcription": [
+      "targets/sanchez1522/dudout/R9630_signs.txt"
+     ],
+     "sent": false,
+     "fields": {
+      "sender": "Alonso Sánchez",
+      "recipient": "Mercurino di Gattinara (Grand Chancellor)",
+      "start_year": 1522,
+      "start_month": 8,
+      "start_day": 27
+     }
+    },
+    "R9631": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Partially decrypted",
+     "note": "24 Dec 2026: Alonso Sánchez to Charles V, Venice, 27 August - 1 September 1522, RAH Salazar 9/25 ff. 182r-189r. CSP Spain 2 no. 470. Read in part with Tomokiyo's key (credit his key) and the sign table by form of 24 Dec 2026 (Brice Dudout, sign_table_forms.tsv): 2,646 of 2,980 (88.8%) cipher words sure. Signs copied from the images by AI agents, not checked by a person.",
+     "reading": [
+      {
+       "file": "targets/sanchez1522/dudout/R9631_text_es.md"
+      }
+     ],
+     "transcription": [
+      "targets/sanchez1522/dudout/R9631_signs.txt"
+     ],
+     "sent": false,
+     "fields": {
+      "sender": "Alonso Sánchez",
+      "recipient": "Charles V",
+      "start_year": 1522,
+      "start_month": 8,
+      "start_day": 27
+     }
+    },
+    "R9647": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Partially decrypted",
+     "note": "24 Dec 2026: Alonso Sánchez to Charles V, Venice, 8 November 1522 (clear date 'a viij° de nouiembre', f. 258v; DECODE has 6 Nov), RAH Salazar 9/26 ff. 257r-258v. R9651's letter of 8 Nov is a second copy (CSP Spain 2 no. 500): suggest a link. Read in part with Tomokiyo's key (credit his key) and the sign table by form of 24 Dec 2026 (Brice Dudout, sign_table_forms.tsv): 1,007 of 1,121 (89.8%) cipher words sure. Signs copied from the images by AI agents, not checked by a person.",
+     "reading": [
+      {
+       "file": "targets/sanchez1522/dudout/R9647_forms_text_es.md"
+      }
+     ],
+     "transcription": [
+      "targets/sanchez1522/dudout/R9647_forms_signs.txt"
      ],
      "sent": false,
      "fields": {
@@ -7819,14 +8249,16 @@
   "palm1727": {
    "writeup": "https://cyphersolver.com/palm1727.html",
    "key": {
-    "decode": "none: no key found (metadata correction only); R7928 (Windischgraetz) tested, does not fit"
+    "file": "targets/palm1727/key.tsv",
+    "lang": "DE",
+    "how": "Key recovered from the ciphertext alone by Viktor Kvant (PR #3529, 24 Dec 2026), Tydwerk v6 with Gemini; R7928 tested, does not fit"
    },
    "cite": null,
    "fields": {
     "cleartext_lang": "German",
     "plaintext_lang": "German",
     "cipher_types": "homophonic, nomenclator",
-    "start_year": "1727",
+    "start_year": "1726",
     "receiver": "Count Starhemberg",
     "origin_city": "London"
    },
@@ -7834,10 +8266,16 @@
     "R7927": {
      "decode_status": "Partially decrypted",
      "proposed": "Partially decrypted",
-     "note": "German letter of Karl Joseph von Palm, Imperial resident in London, 1727, mostly clear; 14 ciphered passages, a few groups glossed at the time (33=e 23=n 10=d 15=t 40=long s 230=der). Not read: no key found. R7930 (f.41) holds only a cover and a French/Italian decipherer worksheet, no ciphertext.",
-     "reading": null,
+     "note": "HOLD: do not send until the contributor agrees (Viktor Kvant, PR #3529). German letter of Karl Joseph von Palm, Imperial resident in London, mostly clear, 17 ciphered passages; written after 23 January 1726 (death of Countess Platen; George I landed at Rye on 3 January 1726 Old Style), not 1727. Key recovered from the ciphertext alone; 22 of 26 cipher words deciphered, codes 474, 799, 432, 423 open. The values 10=d, 15=t, 40=long s, 230=der noted earlier from the glosses were wrong: 10=e, 15=r, 40=r, 230=e. R7930 (f. 41) holds only a cover and a worksheet for a French/Italian code, no ciphertext.",
+     "reading": [
+      {
+       "file": "targets/palm1727/reading.md"
+      }
+     ],
      "sent": false,
-     "reading_not_needed": true
+     "transcription": [
+      "targets/palm1727/ct.txt"
+     ]
     }
    }
   },
@@ -20362,10 +20800,12 @@
    "skip": "Not a DECODE record: FAPECFT, Archivo Plutarco Elías Calles, El Colegio de México CM_CFCE_0020_1919, scan tt44ps16j, pp. 1-2 (catalogue 10815, no decode_ids); the catalogue vetting of 16 Dec 2026 searched the DECODE list for Damasco and Diéguez and found no record, so there is nothing to correct. The transcription, key (DAMASCO) and reading are in targets/damasco1917. A second AI transcription by Ben Hammersley (issue #3047) agrees at 685 of 687 positions. CLEARED by Brice Dudout for DECODE (issue #3450, 23 Dec 2026): transcription, key and reading may go, no images; credit \"Brice Dudout, with Claude agents\", and state how far the result is checked."
   },
   "blackseal1874aug": {
-   "skip": "Not on DECODE: no record for The Times (London), 29 August 1874, Black Seal personal notice (catalogue 10607); DECODE, HCPortal and Cryptoole searched in the catalogue vetting of 13 Dec 2026, so there is no record to correct. Candidate new record (English newspaper notice, repeating Vigenere RICE with fitted phase breaks, decoded, not read, attempted and open; OCR text from the Ciphers of the Times corpus, Newspapers/0FFO-1874-AUG29-001.txt, lines 4-6; targets/blackseal1874aug/ciphertext.txt and key.tsv). The print is in the Times Digital Archive (Gale), held material, not seen. Hold: emelele has not been asked about DECODE use of his key and segment starts."
+   "skip": "Not on DECODE: no record for The Times (London), 29 August 1874, Black Seal personal notice (catalogue 10607); DECODE, HCPortal and Cryptoole searched in the catalogue vetting of 13 Dec 2026, so there is no record to correct. Candidate new record (English newspaper notice, Vigenere key RICE without a restart, read in part; targets/blackseal1874aug/transcription.txt, key.tsv, reading.md). HOLD: do not send until the contributors agree (emelele, issue #2414; Andrew Sabo, issue #3468).",
+   "writeup": "https://cyphersolver.com/blackseal1874.html"
   },
   "blackseal1874sep": {
-   "skip": "Not on DECODE: no record for The Times (London), 15 September 1874, Black Seal personal notice (catalogue 10608); DECODE, HCPortal and Cryptoole searched in the catalogue vetting of 13 Dec 2026, so there is no record to correct. Candidate new record (English newspaper notice, repeating Vigenere RICE with fitted phase breaks, decoded, not read, attempted and open; OCR text from the Ciphers of the Times corpus, Newspapers/0FFO-1874-SEP15-001.txt, lines 13-17; targets/blackseal1874sep/ciphertext.txt and key.tsv). The print is in the Times Digital Archive (Gale), held material, not seen. Hold: emelele has not been asked about DECODE use of his key and segment starts."
+   "skip": "Not on DECODE: no record for The Times (London), 15 September 1874, Black Seal personal notice (catalogue 10608); DECODE, HCPortal and Cryptoole searched in the catalogue vetting of 13 Dec 2026, so there is no record to correct. Candidate new record (English newspaper notice, Vigenere key RICE without a restart, read in part; targets/blackseal1874sep/transcription.txt, key.tsv, reading.md). HOLD: do not send until the contributors agree (emelele, issue #2414; Andrew Sabo, issue #3468).",
+   "writeup": "https://cyphersolver.com/blackseal1874.html"
   },
   "ewsum1593": {
    "skip": "Not on DECODE: the repository index holds no Groninger Archieven record (as for ewsum1535; the live database was not queried); the seven letters (catalogue 8924-8930, inv. 696/201), key 26 (KHA A23-311) transcriptions and reading are in targets/ewsum1593/ (Craig Vander Galien, PR #2229). No page yet: to be joined with nassaugrol1606 (same key)."
@@ -21374,6 +21814,24 @@
   },
   "puente1832": {
    "skip": "Not a DECODE record: CEHM-Carso I-2.5.340.1 has no DECODE or HCPortal record (searched 9 Nov 2026, known.py); nothing to correct. A new DECODE record with the 20 Dec 2026 reading (131 of 133 enciphered words) could be proposed when records can be added."
+  },
+  "maryligons1577": {
+   "writeup": "https://cyphersolver.com/maryligons1577.html",
+   "key": {
+    "none": "key recovered here from the adjacent period decipherment (SP 53/10 no. 86), checked by eye against the held key leaf DECODE R4008 (SP 53/23); targets/maryligons1577/key.tsv",
+    "lang": "EN"
+   },
+   "cite": "Boyd, Calendar of State Papers relating to Scotland, vol. V (1907), no. 260, pp. 232-233 (prints the period decipherment, which lacks the passage)",
+   "fields": {},
+   "records": {
+    "R3826": {
+     "decode_status": "N/A",
+     "proposed": "Decrypted (at the time)",
+     "note": "Mary Queen of Scots to Ligons, Sheffield, 3 Aug 1577 (TNA SP 53/10 no. 85, cipher; no. 86, period decipherment). The period decipherment lacks 129 cipher signs at cipher lines 24-25 (after 'And farther can tell you nothing'); deciphered here with a key recovered from the rest of the letter: 123 of 129 signs give the right letter (single frozen decode), one name sign on no key. Status seen on the record page 24 Dec 2026: N/A. Checks done with AI tools; no person has checked each sign by hand.",
+     "reading": "targets/maryligons1577/reading.md",
+     "sent": false
+    }
+   }
   },
   "henter1707": {
    "writeup": "https://cyphersolver.com/henter1707.html",

@@ -72,6 +72,37 @@
     "image_quality": "good",
     "notes": "Two Claude Opus agents, without key or clear text: 6 of the 1,027 numbers of both pieces differ. No person has checked them."
    }
+  },
+  {
+   "id": "1671-12_1672-11",
+   "read": "read in part",
+   "shelfmark": "Nationaal Archief (The Hague), States General, NL-HaNA 1.01.02 inv. 8563 scans 87, 121-122, 270-271, 282-283, 295-297, 326-328, and inv. 8564 scans 171, 214, 352-355 (nine pieces)",
+   "date": "11 Dec 1671 - 7 Nov 1672",
+   "year": 1672,
+   "country": "Netherlands",
+   "route": "States General, Gaspar Fagel and H. Fagel (The Hague) -> Amerongen (Dutch envoy to Brandenburg)",
+   "language": "Dutch",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio",
+     "margin"
+    ],
+    "partial": false,
+    "source": "Clear texts of the time in the same two volumes, listed piece by piece in addition_2026-12-24/NOTES.md."
+   },
+   "length": {
+    "tokens": 1170,
+    "unit": "mixed",
+    "measured": true,
+    "file": "addition_2026-12-24/verification/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief images, 5000 px wide",
+    "image_quality": "good",
+    "notes": "Two copies by two pairs of Claude Opus agents, without key or clear text; 39 of 370 lines differed in some way and were settled on the image. No person has checked them. The length counts cipher words (count.py), because the numbers of a word often run together."
+   }
   }
  ],
  "system": {
@@ -129,9 +160,9 @@
   "models": [
    "Claude Opus 5.6"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-12-23",
-  "last_date": "2026-12-23"
+  "last_date": "2026-12-24"
  },
  "solution": [
   {
@@ -166,6 +197,12 @@
    "kind": "literature search",
    "what": "Repository, DECODE public search and web search: nothing. Cryptiana, HCPortal and printed editions not searched.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Key unchanged on nine more pieces of the embassy, December 1671 to November 1672 (addition_2026-12-24), all known in clear at the time: 517 of 685 cipher words of three or more letters found in order in the clear copies of seven of them; 400 shuffled keys find 9 at most. 28 word codes added from the clear copies.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -201,6 +238,24 @@
    }
   ],
   "texts": [
+   {
+    "doc": "1671-12_1672-11",
+    "label": "Nine earlier pieces of the embassy, 11 December 1671 to 7 November 1672",
+    "transcription": "addition_2026-12-24/verification/transcription.txt",
+    "decryption": "addition_2026-12-24/decryption.txt",
+    "contemporary": "addition_2026-12-24/verification/copies/clear_C.txt",
+    "reading": "addition_2026-12-24/reading_nl.md",
+    "translation": "addition_2026-12-24/translation_en.md",
+    "language": "nl",
+    "state": "read in part",
+    "cipher_markup": "*",
+    "read_share": 0.868,
+    "cipher_words": 1170,
+    "holes": 154,
+    "note": "Known in clear at the time; not a reading of ours. 1,016 of 1,170 cipher words come from the numbers and the key of 1673 unchanged; the 154 others are 95 word codes, 37 doubtful or cut numbers and 22 slips. By piece the share runs from 0.696 (23 words) to 0.944 (18 words).",
+    "summary": "Orders and news from The Hague to Amerongen: help for Cologne, the evacuation of Orsoy, the Brandenburg treaty and the toll at Gennep, Spanish troops under Monterey, and terms for the Duke in a peace.",
+    "reading_review": {"grade": "A", "by": "PR review of #3544 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "Connected Dutch in all nine pieces, in agreement with the clear texts of the time; word codes and mended places are marked. count.py and measure.py rerun, same output (1,016 of 1,170; 517 of 685). Inv. 8564 scan 214 compared with the transcription: no difference seen."}
+   },
    {
     "doc": "1673-04-01",
     "transcription": "transcription.txt",
@@ -242,7 +297,7 @@
     "who": "dudout",
     "role": "new cipher",
     "date": "2026-12-23",
-    "note": "both pieces found in inv. 8564 and brought in"
+    "note": "both pieces of 1673 found in inv. 8564, and nine earlier pieces in inv. 8563 and 8564 (24 Dec 2026)"
    },
    {
     "who": "contemporary",

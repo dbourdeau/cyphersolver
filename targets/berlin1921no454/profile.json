@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "target": "berlin1921no454",
+  "title": "Berlin Mission (for Lutovinov from Michalski) to Georgy Chicherin, Berlin to Moscow, 30 May 1921: SWET Radiogram Nr 454 on Polish foreign policy, the Treaty of Riga, and the Upper Silesia crisis (CAW-WBH I.301.8.660/2 p. 81, catalogue 9191)",
+  "documents": [
+    {
+      "id": "caw-660-2-p81-cat9191",
+      "read": "read in part",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 2, PDF p. 81",
+      "date": "1921-05-30",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin -> Moscow",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "No contemporary decipherment or Polish Cipher Bureau worksheet accompanies PDF pp. 81 in I_301_8_660_2.pdf."
+      },
+      "length": {
+        "tokens": 204,
+        "distinct": 204,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704063402id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_2.pdf#page=81",
+        "image_quality": "good",
+        "notes": "Transcribed directly from archival renders of Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 2, PDF p. 81, preserving all 204 groups verbatim including opener 02862 and periodic 25-group counters."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "transposition",
+      "superencipherment"
+    ],
+    "summary": "Soviet NKID SWET 2-digit substitution table (frozen SHA-256 7d0a1868a085... from targets/swet1921/key.tsv) superenciphered by 30-column SWET Order 007 permutation [1, 6, 12, 9, 11, 23, 25, 7, 0, 2, 15, 22, 24, 26, 27, 4, 14, 17, 20, 8, 16, 21, 5, 10, 19, 3, 13, 29, 28, 18] over 960 payload digits (480 pairs), framed with opener 02862, 25-group counters, 10 early indicator digits (digit 3 of body groups 1-10), 2 late indicator groups, and 0 terminal zero fill digit(s).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged (zero cells modified) together with 30-column SWET Order 007 permutation [1, 6, 12, 9, 11, 23, 25, 7, 0, 2, 15, 22, 24, 26, 27, 4, 14, 17, 20, 8, 16, 21, 5, 10, 19, 3, 13, 29, 28, 18]."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "not found",
+      "where": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (David Oranchak, 21 December 2026, linked from issue #3005)",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 23 Dec 2026: transcribed 204 groups from I_301_8_660_2.pdf pp. 81, aligned 25-group counters and dual SWET decimal indicators, applied 30-column SWET Order 007 permutation [1, 6, 12, 9, 11, 23, 25, 7, 0, 2, 15, 22, 24, 26, 27, 4, 14, 17, 20, 8, 16, 21, 5, 10, 19, 3, 13, 29, 28, 18] with unchanged targets/swet1921/key.tsv, and executed three 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-23",
+    "last_date": "2026-12-23"
+  },
+  "solution": [
+    {
+      "date": "2026-12-23",
+      "kind": "transcription",
+      "what": "Transcribed all 204 5-digit groups and clear radio dockets from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 2, PDF p. 81.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "hypothesis",
+      "what": "Verified SWET 25-group counter intervals and dual decimal indicators identifying Order 007 (width 30) and 960 payload digits (480 pairs, terminal zero fill = 0).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "sibling key",
+      "what": "Deciphered 960 payload digits via 30-column SWET Order 007 permutation [1, 6, 12, 9, 11, 23, 25, 7, 0, 2, 15, 22, 24, 26, 27, 4, 14, 17, 20, 8, 16, 21, 5, 10, 19, 3, 13, 29, 28, 18] and Craig Vander Galien's unchanged targets/swet1921/key.tsv table, recovering 74/116 exact words (63.79%) and 414/480 exact scored pairs (86.2%).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "control",
+      "what": "Three 5,000-trial random permutation controls: table permutation (z = 6.63, 0/5000 exceedances), 30-column transposition permutation (z = 12.11, 0/5000 exceedances), and 960-digit stream permutation (z = 12.23, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "not applicable",
+    "method": "read with known key",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 30-column SWET Order 007 permutation [1, 6, 12, 9, 11, 23, 25, 7, 0, 2, 15, 22, 24, 26, 27, 4, 14, 17, 20, 8, 16, 21, 5, 10, 19, 3, 13, 29, 28, 18]; 75 of 116 cipher words are exact (64.66%, 416/480 scored pairs exact = 86.7%, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "sender or date identified"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-23",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (75/116 exact words = 64.7%, 416/480 exact pairs = 86.7%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 6.63 / 12.11 / 12.23, 0/5000 exceedances)."
+    },
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-14",
+        "note": "Frozen SWET substitution table (targets/swet1921/key.tsv, SHA-256 7d0a1868a085...) and SWET framing/indicator specification plus SWET Order 007 permutation"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 2, PDF p. 81"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #9191"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-23",
+        "note": "Transcribed 204 groups from I_301_8_660_2.pdf pp. 81, aligned SWET counters and dual indicators, applied 30-column SWET Order 007 permutation [1, 6, 12, 9, 11, 23, 25, 7, 0, 2, 15, 22, 24, 26, 27, 4, 14, 17, 20, 8, 16, 21, 5, 10, 19, 3, 13, 29, 28, 18] with frozen targets/swet1921/key.tsv, established the reading and historical context, and built replay and 5,000-trial controls (with AI assistance (Gemini))"
+      },
+      {
+        "who": "oranchak",
+        "role": "prior solution",
+        "date": "2026-12-21",
+        "note": "David Oranchak published readings, transcripts, and column orders on 21 December 2026 (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen, issue #3005); the transcription and the solution were made without that page; some groups were corrected on 24 December 2026 after the maintainers compared the transcription with the one on that page."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "41 bracketed word(s) affected by single-digit wireless reception slips, dropped groups, or mid-grid table transition in Polish intercept sheet",
+        "blocker": "illegible",
+        "detail": "Polish radio-intercept copy in I_301_8_660_2.pdf pp. 81 with no parallel NARA M316 or Moscow outgoing copy staged"
+      }
+    ],
+    "fraction_read": 0.6466,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 30-column Order 007: 75 of 116 cipher words exact (64.66%), 41 marked, 0 unread, 0 unmarked (416/480 scored pairs exact = 86.7%).",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "texts": [
+      {
+        "doc": "caw-660-2-p81-cat9191",
+        "label": "Berlin Mission (for Lutovinov from Michalski) to Georgy Chicherin, Berlin to Moscow, 30 May 1921: SWET Radiogram Nr 454 on Polish foreign policy, the Treaty of Riga, and the Upper Silesia crisis (CAW-WBH I.301.8.660/2 p. 81, catalogue 9191)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian",
+        "state": "read in part",
+        "reading_review": {"grade": "B", "by": "PR review of #3153 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "Connected Russian on Polish policy and Upper Silesia; the last sentence is raw. 75 of 116 words exact, the rest repaired in brackets."},
+        "read_share": 0.646552,
+        "cipher_words": 116,
+        "holes": 41,
+        "summary": "Berlin-to-Moscow SWET Radiogram Nr 454 of 30 May 1921 (retransmitted 10 June 1921, CAW-WBH I.301.8.660/2 p. 81): relays report No. 107 from Soviet Warsaw informant 'Michalski' to Berlin deputy envoy Yuri Lutovinov (No. 2), analyzing how the Third Silesian Uprising has overshadowed Polish-Soviet tensions, consolidated acceptance of the Treaty of Riga, quieted Ukrainian federalist schemes, kept Polish business circles interested in Russian trade, and left only the NPR and PPS agitating over potential conflict with Germany."
+      }
+    ]
+  }
+}

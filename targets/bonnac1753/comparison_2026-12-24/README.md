@@ -39,7 +39,7 @@ Of the 501 words of the clear, the readings give 396 rightly and unmarked (79.0 
 
 ## Departures from the rule
 
-0. The causes were first given without the cipher images; four were changed once these were found, the same night (« avis », « d' », « y », « à »). No verdict and no rate changed. `transcription_n45.txt` and `transcription_n65.txt` are left as they were.
+0. The causes were first given without the cipher images; four were changed once these were found, the same night (« avis », « d' », « y », « à »). No verdict and no rate changed. `transcription_n45.txt` and `transcription_n65.txt` were left as they were; the two groups were corrected there later the same day (`../NOTES.md`). The readings, and so this count, are unchanged.
 
 1. After the first run, equal pairings were settled by giving the words to the hole (« n'est [...] [...] qu'il »). No verdict changed; with point 2, the words left out without a sign fell from 8 to 3.
 2. « vertus de [...] »: « de » was paired by hand with « du », against us (reason in `align.py`).

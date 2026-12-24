@@ -54,7 +54,7 @@ TWICE = {'B10': 1}  # B10 has two cover words inside one stretch of clear script
 
 def theirs():
     out = {}
-    with (HERE.parent / 'transcription.tsv').open(encoding='utf-8') as f:
+    with (HERE.parent / 'main_20261211' / 'transcription.tsv').open(encoding='utf-8') as f:
         for r in csv.DictReader(f, delimiter='\t'):
             sig = []
             for g in r['groups'].split('|'):

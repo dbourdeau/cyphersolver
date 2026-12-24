@@ -1,0 +1,200 @@
+{
+ "schema_version": 1,
+ "target": "paisconsul1916",
+ "title": "Sidónio Pais, Berlin, to the consuls in Hamburg and Bremen, telegram no. 30, 9 March 1916 (catalogue 11766; contributed)",
+ "documents": [
+  {
+   "id": "paisconsul1916",
+   "read": "read",
+   "shelfmark": "Museu da Presidência da República, Lisbon, PT/MPR/ASP/CX025/087 (record 133027)",
+   "date": "9 March 1916 (written 1915)",
+   "year": 1916,
+   "country": "Portugal",
+   "route": "Sidónio Pais, Berlin -> the Portuguese consuls in Hamburg and Bremen",
+   "places": {
+    "from": "Berlin",
+    "to": "Hamburg"
+   },
+   "language": "Portuguese",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Letters nos. 27 and 28 of the same day to the two consuls, PT/MPR/ASP/CX025/070 and 071, which quote the telegram in clear."
+   },
+   "length": {
+    "tokens": 47,
+    "distinct": 43,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "The museum's scan, typed by the contributor's AI model",
+    "image_quality": "good",
+    "notes": "Compared with the scan in the maintainers' review: no difference; the last figure of 36613 is struck over."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Codebook of five-figure groups, apparently three figures for the page and two for the place on it, with two-figure marks for stops (\"Cifra 1903\").",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "5",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 43,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": "unknown",
+   "kinds": [
+    "common words",
+    "names",
+    "places",
+    "phrases"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "kept",
+  "notes": "Not the code of pais1915."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The clear text stands in two letters of the same day in the same box (records 132992 and 132997).",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "joaocpst-code directed the work and sent it. No person is recorded as having compared the text with the scan.",
+  "tools": [
+   "decode.py (this folder)"
+  ],
+  "models": [
+   "Antigravity (Gemini Neon), for joaocpst-code",
+   "Claude Opus 5.6 (claude-opus-5-6): the maintainers' review and filing"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "47 groups typed from the scan by the contributor's AI model.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "crib",
+   "what": "The clear text found in two confirmation letters of the same day; the groups set against its words. Stops, date and repeated groups fall in place.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Maintainers: groups and both letters compared with the scans; 88320, 19495, 30182 and 78558 fit the clear words around them in records 133008, 133006 and 133017.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "partial",
+  "method": "read from existing decipherment",
+  "method_basis": "The sender's own letters of the same day give the telegram in clear; 43 different groups were matched to its words.",
+  "key_evidence": "The three stops, the date and two repeated groups fall in place, and four values fit the clear words around them in other letters.",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "sender or date identified"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 48 of 48 words from the clear text of the time; 41 of 47 groups have a value of their own, 6 stand in two runs",
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "validation": {
+   "date": "2026-12-24",
+   "verdict": "not applicable",
+   "notes": "The text comes from the sender's letters, not from a fitted key."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "joaocpst-code",
+    "role": "solution",
+    "date": "2026-12-24",
+    "note": "Found the two letters with the clear text, settled the year, and matched the groups (issue #3505)"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "source": "https://www.arquivo.museu.presidencia.pt/details?id=132992",
+    "note": "Sidónio Pais's letters nos. 27 and 28 of 9 March 1916"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-21",
+    "note": "Catalogue entry 11766"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "the division of two runs of groups (26594 58215; 24612 36613 79230 33094)",
+    "blocker": "no-key-material",
+    "detail": "The words are known; the codebook was not found."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "paisconsul1916",
+    "label": "Telegram no. 30, 9 March 1916, CX025/087",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "contemporary": "contemporary.md",
+    "language": "pt",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 48,
+    "holes": 0,
+    "floor_used": false,
+    "summary": "Germany has declared war: the consuls must hand over to the consul of Brazil, ask for passports and leave. Pais goes the next evening through Switzerland.",
+    "note": "The words come from the sender's clear letters; 6 of 47 groups stand in two runs that are not divided.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3505 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "The clear text was read on the scans of both letters and is complete Portuguese. All 47 groups were compared with the scan."
+    }
+   }
+  ]
+ }
+}

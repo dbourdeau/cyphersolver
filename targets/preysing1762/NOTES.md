@@ -6,7 +6,7 @@ Contributed by Brice Dudout, with Claude agents. No person has checked the copie
 
 ## Documents
 
-Bayerisches Hauptstaatsarchiv (BayHStA), München, **Gesandtschaft Paris 21**: https://www.gda.bayern.de/mets/55f1bd40-3be4-43f5-b3da-065564881407 . No image is copied here.
+Bayerisches Hauptstaatsarchiv (BayHStA), München, **Gesandtschaft Paris 21**: https://www.gda.bayern.de/mets/55f1bd40-3be4-43f5-b3da-065564881407 . The letters of 1761 are in the volume before, **Gesandtschaft Paris 20**: https://www.gda.bayern.de/mets/e000b315-5e50-4878-83af-8abba12a05b1 (address from our record of the images, not opened again). No image is copied here.
 
 | Image | Letter | Numbers | Clear text |
 |---|---|---|---|

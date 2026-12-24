@@ -638,89 +638,6 @@
    "repository": "bl"
   },
   {
-   "id": 74,
-   "access": "archive",
-   "counted": true,
-   "year": 1727,
-   "date": "14 Mar 1727",
-   "title": "Palm (London) to Starhemberg, German letter with ciphered passages, 1727",
-   "correspondents": "Palm → Visconti / Staremberg",
-   "place": "Germany",
-   "language": "German",
-   "region": "England",
-   "period": "1701-1800",
-   "shelfmark": "BL, Add MS 32270 (2 items)",
-   "folio_note": "",
-   "cls": "A",
-   "status": "DECODE R7927-R7930 viewed 21 Sept 2026 (targets/palm1727/). R7927 ff.16-17: German letter, mostly clear, 14 passages in a homophonic cipher (2-79) with 3-figure codes; a few groups glossed at the time (33=e 23=n 10=d 15=t 40=long s 230=der). R7928 = Windischgrätz-Starhemberg letter key, does not fit. R7930 f.41 = cover of a Palm-Visconti letter + French/Italian 1-500 worksheet; that letter not imaged. 162 letter tokens: 5-gram annealing failed. Needs Palm's key or the Deciphering Branch clear copy. Narrowed to the unread part and restored 2 Nov 2026.",
-   "why": "Ciphered despatches of Palm to Visconti / Staremberg, 14 Mar 1727; what the cipher hides is not known.",
-   "importance": 2,
-   "solvability": 4,
-   "difficulty": 3,
-   "score_note": "Scored by rule from DECODE metadata (class from key signals, solvability from key, length and language, importance from the correspondents); not yet reviewed by hand.",
-   "verify": "Search the same volume and the Calendars for the contemporary decipherment first. Fetch the images and the key record(s); test the key on the first lines.",
-   "ark": "",
-   "links": [
-    {
-     "label": "DECODE R7927",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/7927"
-    },
-    {
-     "label": "DECODE R7930",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/7930"
-    }
-   ],
-   "seen": "image",
-   "source": "DECODE",
-   "decode_ids": [
-    7927,
-    7930
-   ],
-   "scored": "vetted",
-   "outcome": "attempted, open",
-   "known": "A few groups glossed at the time (33=e, 23=n, 10=d, 15=t, 40=long s, 230=der); R7928 shown not to be Palm's key (palm1727.html). PR #21 (Feyseel): a word solver that recovers synthetic texts finds no German in R7927, pointing to the transcription.",
-   "open": "The 14 cipher passages of R7927 (162 letter tokens plus 3-figure codes); the Palm-Visconti letter behind R7930's cover is not imaged. Needs Palm's key, the Deciphering Branch clear copy, or a re-transcription.",
-   "as_of": "2026-10-21",
-   "vetting": {
-    "seen": {
-     "kind": "scan",
-     "where": "DECODE R7927 (4 images fetched 3 Nov 2026 to scratch; page 2 viewed full-size), BL Add MS 32270 ff. 16-17",
-     "extent": "Page 2 shows a German letter in clear with about 14 dot-separated numeric runs (e.g. 53.474, 38.33.799.48.40.49, 9.23.40.34.39.41.37) of 2-79 plus 3-digit codes (230, 432, 423, 380); roughly 160 letter tokens plus codes.",
-     "cipher": "Homophonic number cipher inside a German letter; a few numbers carry small letters or words written over them by the contemporary reader ('n' over 23 and 33, 'der' over 230, a long-s sign over 40). These are scattered value glosses, not a decipherment of the passages; DECODE status 'Partially decrypted'."
-    },
-    "prior_art": {
-     "decode": "DECODE R7927 'Partially decrypted' (Author Palm, receiver Staremberg, BL Add MS 32270 ff. 16-17); R7928 is the Windischgraetz-Starhemberg key sheet, R7930 the cover of a Palm-Visconti letter; no decryption attached (record page and known.py over the harvested dump).",
-     "tomokiyo": "Tomokiyo unsolved.htm in the repo and the cryptiana.blogspot 2025 index: no Palm or Starhemberg 1727 item (only an unsolved Adam Starhemberg 1758).",
-     "lasry": "No Lasry paper or GL.htm entry on Palm 1727; PR #21 (Feyseel) word-solver result in the repo finds no German, pointing to the transcription.",
-     "edition": "Searched Palm/Starhemberg 14 March 1727: only the printed Sinzendorf letter to Palm of 20 Feb 1727 and Palm's memorial of 2 March (BHO Letters relating to the Treaty of Vienna) turn up, plain texts, not this cipher; Add MS 32270 is catalogued as cipher keys and deciphers of German States despatches, and no Calendar covers 1727 foreign papers.",
-     "literature": "Searches on Deciphering Branch, Walpole/Townshend and Palm's intercepted correspondence found no HistoCrypt or Cryptologia article on this letter."
-    },
-    "key_check": "R7928 (Windischgraetz-Starhemberg key) does not fit; values glossed on the leaf (33=e, 23=n, 10=d, 15=t, 40=long s, 230=der) are the only values; 5-gram annealing on 162 tokens failed. Palm's own key not held.",
-    "key_in_volume": "Add MS 32270 is the Deciphering Branch's volume of keys and deciphers; the clear copy of this letter was not located online.",
-    "duplicates": "known.py 'Palm' 'Add MS 32270' 'R7927' (3 Nov 2026): this lead, targets/palm1727 and visconti1727 (R7930/R7931 keys and covers); the other Palm hits (Palmela, Las Palmas) are unrelated.",
-    "searches": [
-     {
-      "query": "Palm Starhemberg 14 March 1727 London letter cipher Add MS 32270 Deciphering Branch Visconti",
-      "result": "BL catalogue gives Add MS 32270 as cipher keys; nothing on the letter; Visconti hits were Milanese 15th c."
-     },
-     {
-      "query": "Karl Josef Palm Imperial resident London 1727 intercepted letter Starhemberg deciphered Walpole Townshend Deciphering Branch",
-      "result": "Only the printed Sinzendorf letter, Palm's memorial and his dismissal of 1727 (BHO); no intercept or decipherment."
-     },
-     {
-      "query": "cryptiana Palm 1727 Austrian cipher Starhemberg Vienna letters British Library Add MS 32270 decipher DECODE",
-      "result": "Cryptiana 2025 has only Starhemberg 1758; HistoCrypt Austrian items concern Maximilian II 1575; nothing on Palm."
-     }
-    ],
-    "verdict": "open",
-    "date": "2026-11-03",
-    "by": "claude leads review batch b56"
-   },
-   "restored_from": "removed_2026-11-02 #74",
-   "needs": "A real literature search, and a re-transcription: small letters are written over many numbers, and how far they reach was never measured.",
-   "repository": "bl"
-  },
-  {
    "id": 75,
    "counted": false,
    "year": 1770,
@@ -2687,7 +2604,13 @@
     "duplicates": "known.py \"R1941\", \"Spaen\": catalogue 226 and targets/spaen1808.",
     "verdict": "open"
    },
-   "repository": "nanl"
+   "repository": "nanl",
+   "reserved": {
+    "by": "Team CIARA",
+    "since": "2026-12-24",
+    "until": "2027-01-07",
+    "kind": "claim"
+   }
   },
   {
    "id": 230,
@@ -13640,7 +13563,7 @@
    "counted": true,
    "year": 1610,
    "date": "1605-1620",
-   "title": "Count Willem Lodewijk of Nassau-Dillenburg (stadtholder of Friesland) ↔ his brothers Johann VII and Georg, correspondence mostly in cipher (the letters other than the four 1620 pieces deciphered in targets/nassau1620)",
+   "title": "Count Willem Lodewijk of Nassau-Dillenburg (stadtholder of Friesland) ↔ his brothers Johann VII and Georg, correspondence mostly in cipher (the letters other than the pieces deciphered in targets/nassau1620)",
    "correspondents": "Willem Lodewijk of Nassau ↔ Johann VII of Nassau-Siegen, Georg of Nassau-Dillenburg",
    "place": "Leeuwarden / Siegen / Dillenburg",
    "language": "German / Dutch",
@@ -13649,7 +13572,7 @@
    "shelfmark": "Hessisches Hauptstaatsarchiv Wiesbaden, Abt. 171 Nr. S 995 (keys: Abt. 171 Nr. C 667, K 569, Z 1807)",
    "folio_note": "one file 'zumeist verschlüsselt'; key files: 'Schlüssel zu chiffrierten Schreiben' 1559-1650, 'Chiffren des nassauischen Schriftverkehrs', 'Chiffren und Entschlüsselungen ... Johann VI' (all digitised)",
    "cls": "A",
-   "status": "Narrowed 5 Nov 2026: letters 1, 3, 5 and the postscript of fol. 53r (spring 1620) were deciphered in part with the upper grid of key book C 667 (targets/nassau1620, nassau1620.html, Brice Dudout); the 1609 letter is printed in clear by Groen van Prinsterer. Still open: the other cipher letters of S 995, the nomenclator capitals and the ciphered dates. Earlier note: Finding aid as quoted; Nassau keys in the same Bestand, digitised. Not on DECODE. Digitised: images in the Archivportal-D/DDB viewer. 27 Oct 2026, Brice Dudout (email): the key is in key book C 667 (image 55); the 1620 letters are limited by the microfilm. Work in progress.",
+   "status": "Narrowed 5 Nov 2026: letters 1, 3, 5 and the postscript of fol. 53r (spring 1620) were deciphered in part with the upper grid of key book C 667 (targets/nassau1620, nassau1620.html, Brice Dudout); the 1609 letter is printed in clear by Groen van Prinsterer. Still open: the other cipher letters of S 995, the nomenclator capitals and the ciphered dates. Earlier note: Finding aid as quoted; Nassau keys in the same Bestand, digitised. Not on DECODE. Digitised: images in the Archivportal-D/DDB viewer. 27 Oct 2026, Brice Dudout (email): the key is in key book C 667 (image 55); the 1620 letters are limited by the microfilm. Work in progress. 24 Dec 2026: Kosuke Hatai (PR #2678) read the date lines with key book C 667 and gave values for 41 of 42 name signs: two of the 1620 pieces are dated 11/1 and 13/23 December (late 1619), from The Hague; the letters of 14/24 February and 12/22 March 1620 are deciphered in part too.",
    "why": "Private channel of the Orange-Nassau military reformers during the Twelve Years' Truce and the Jülich crisis.",
    "importance": 4,
    "solvability": 4,
@@ -13709,8 +13632,8 @@
    },
    "repository": "hhstaw",
    "outcome": "attempted, open",
-   "known": "targets/nassau1620/ (nassau1620.html, read in part, read with known key, Brice Dudout): letters 1, 3 and 5 and the postscript of fol. 53r (spring 1620) deciphered with the upper grid of key book C 667, image 55; recount of 16 Nov 2026 over sure cipher words 1,184 of 1,430 (82.8%), every piece under 95%. The 1609 letter is printed in clear by Groen van Prinsterer.",
-   "open": "The other cipher letters of S 995 (not worked); the nomenclator capitals and symbols (no key material: the list of capitals in C 667 images 20-54 not seen); the ciphered dates (open codes); the end of fol. 53r line 16, which runs off the leaf (needs physical access); prior work in print not seen (Wolf 1937, Paul 1966, Hahlweg 1973)."
+   "known": "targets/nassau1620/ (nassau1620.html, read in part, read with known key, Brice Dudout; dates and name signs by Kosuke Hatai): letters 1, 3 and 5 and the postscript of fol. 53r (late 1619 as read from the ciphered dates) deciphered with the upper grid of key book C 667, image 55; 1,192 of 1,430 sure cipher words (83.4%), every piece under 95%. Two more letters of early 1620 deciphered in part. The 1609 letter is printed in clear by Groen van Prinsterer.",
+   "open": "The other cipher letters of S 995 (not worked); name signs with proposed values not confirmed; the end of fol. 53r line 16, which runs off the leaf (needs physical access); prior work in print not seen (Wolf 1937, Paul 1966, Hahlweg 1973)."
   },
   {
    "id": 567,
@@ -66279,7 +66202,7 @@
    "shelfmark": "Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/2/2 (E.o. ablegaterna Clas Rålamb och Gotthard Vellingk, 1657)",
    "folio_note": "132 images (series 40008933). Cipher at image 23 (two pages of number runs with Swedish between the lines) and image 88 (letter of 12 June 1657 signed Clas Rålamb).",
    "cls": "A",
-   "status": "Images 104 and 114 belong to the duplicate series (Brice Dudout, 6 Nov 2026): image 100 is a folder titled 'Dupl. ... Cl. Rålambs o. Gotth. Vellings bref t. Kongl. Maj:t 1657' and images 101-132 are cipher duplicates of the letters on 5-99. 114 duplicates Rålamb's letter of 12 June 1657 (87-88, glossed); 104 duplicates the letter on 18 (glossed; its only run reads 'romerske keiserlige residentens tålk'); 102 duplicates the letter on 12, whose ciphered passages are written out in clear and underlined. Code: homophonic letter substitution 1-110 in Swedish, nomenclator/null groups from 105 and 109/309/320/692/905/1070/800. A key rebuilt from glosses on 18, 22, 23, 74 scored 0.850 on the held-out glosses of 87-88 (best of 200 shuffled keys 0.209). Suggested status: read (contemporary decipherment in the volume). WAINUT's targets/ralamb1657 treats 104 and 114 as bare; they are copies of glossed originals. Images: Public Domain Mark 1.0 per the IIIF manifest. Earlier note: Catalogue: the volume title only. Vetting 5 Nov 2026: bare number runs with no decipherment on images 104 and 114; other letters (18, 22-23, 74, 77, 87-88) carry a decipherment written over the numbers, so the code can be rebuilt from those pairs and applied to the bare passages.",
+   "status": "Images 104 and 114 belong to the duplicate series (Brice Dudout, 6 Nov 2026): image 100 is a folder titled 'Dupl. ... Cl. Rålambs o. Gotth. Vellings bref t. Kongl. Maj:t 1657' and images 101-132 are cipher duplicates of the letters on 5-99. 114 duplicates Rålamb's letter of 12 June 1657 (87-88, glossed); 104 duplicates the letter on 18 (glossed; its only run reads 'romerske keiserlige residentens tålk'); 102 duplicates the letter on 12, whose ciphered passages are written out in clear and underlined. Code: homophonic letter substitution 1-110 in Swedish, nomenclator/null groups from 105 and 109/309/320/692/905/1070/800. A key rebuilt from glosses on 18, 22, 23, 74 scored 0.850 on the held-out glosses of 87-88 (best of 200 shuffled keys 0.209). Suggested status: read (contemporary decipherment in the volume). WAINUT's targets/ralamb1657 treats 104 and 114 as bare; they are copies of glossed originals. Images: Public Domain Mark 1.0 per the IIIF manifest. Earlier note: Catalogue: the volume title only. Vetting 5 Nov 2026: bare number runs with no decipherment on images 104 and 114; other letters (18, 22-23, 74, 77, 87-88) carry a decipherment written over the numbers, so the code can be rebuilt from those pairs and applied to the bare passages. Images 49-52 (27 Nov 1657) are in a second code of numbers and drawn signs, now in targets/ralamb1657code2 (KubaFracek, PR #3525).",
    "why": "The Swedish embassy to Mehmed IV in 1657-58, sent to bind Transylvania into Charles X's Polish war; its ciphered reports and their decipherments give a dated 1650s Swedish chancery code.",
    "importance": 3,
    "solvability": 5,
@@ -71645,7 +71568,8 @@
   },
   {
    "id": 2387,
-   "counted": true,
+   "outcome": "closed, not a cipher: an ordinary Italian letter in a hard hand (issue #3511)",
+   "counted": false,
    "year": 1494,
    "date": "29 Jan 1494 (as in the inventory; year style not checked)",
    "title": "Letter from Zanobi di Bastiano, apothecary, Empoli, to Piero de' Medici, 29 Jan 1494: five lines of dot-separated words in ordinary letters (possible letter cipher), unglossed",
@@ -71657,7 +71581,7 @@
    "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza LXXIII, doc. 3",
    "folio_note": "Recto: clear head and signature; 5 lines of words separated by dots, a few apparently Italian (\"sono\", \"tre\", \"perche\"), most not; verso address only.",
    "cls": "C",
-   "status": "Unsure (1272 px): could be a hard hand or a substitution in Latin letters; no gloss, no clear copy beside it.",
+   "status": "Unsure (1272 px): could be a hard hand or a substitution in Latin letters; no gloss, no clear copy beside it. Closed 24 Dec 2026: both scans opened, ordinary mercantesca with dots between the words; line 4 reads \"mi rachomando che idio vi mantengha\". Reported by Feng-Yi (Hamilton) Wang (agp1p7, issue #3511).",
    "why": "Short; listed so that it is not paged again.",
    "importance": 1,
    "solvability": 2,
@@ -87904,7 +87828,7 @@
    "shelfmark": "ASF, Mediceo avanti il Principato, filza XI, c. 563 (old 574)",
    "folio_note": "MAP viewer image(s) 1125",
    "cls": "A",
-   "status": "About 15 cipher runs inside Italian; year from a later pencil '1438'; misfiled among 1460s letters.",
+   "status": "About 15 cipher runs inside Italian; year from a later pencil '1438'; misfiled among 1460s letters. 24 Dec 2026, negative checks by roiponn (issue #2690, not repeated by us): no key among BAV Urb. lat. 998, Gabbrielli vol. 1 (13 keys before 1460), MAP key sheets LXXII 178-189 bis, CXIX 115 and LXXXII 72; the other 13 Guidantonio letters in MAP are in clear. About 268 signs in 19 runs, 37 different: solver runs without a key gave no text, and controls of the same size failed too. Needs a key sheet or a second letter.",
    "why": "Early Montefeltro cipher with clear context for cribs.",
    "importance": 4,
    "solvability": 3,
@@ -87941,13 +87865,7 @@
     "duplicates": "known.py run on 'Guidantonio', 'Montefeltro', 'MAP XI', 'MAP V', 'Mediceo avanti il Principato, V', 'filza XI': no hit in catalogue.json, leads.json, decode_updates or the targets beyond targets/pucci1438 (where they were found; folder not yet on main); unrelated: Guidantonio Vespucci lead 2383, Federico da Montefeltro 1447 lead.",
     "verdict": "open"
    },
-   "repository": "asf",
-   "reserved": {
-    "by": "roiponn",
-    "since": "2026-12-18",
-    "until": "2027-01-01",
-    "kind": "claim"
-   }
+   "repository": "asf"
   },
   {
    "id": 2959,
@@ -243317,6 +243235,7 @@
   },
   {
    "id": 6255,
+   "outcome": "attempted, open: decoded in part, not read (targets/lutovinov1921no430)",
    "counted": true,
    "year": 1921,
    "date": "1921-05-26",
@@ -244515,6 +244434,7 @@
   },
   {
    "id": 6274,
+   "outcome": "attempted, open: decoded in part, in progress (targets/kopp1921no203)",
    "counted": true,
    "year": 1921,
    "date": "1921-04-09",
@@ -271815,6 +271735,7 @@
   },
   {
    "id": 6720,
+   "outcome": "attempted, open: decoded in part, not read (targets/kopp1920no796)",
    "counted": true,
    "title": "Viktor Kopp to Georgy Chicherin, cipher radiogram 796, 20 December 1920",
    "date": "1920-12-20",
@@ -281619,6 +281540,7 @@
   },
   {
    "id": 6863,
+   "outcome": "attempted, open: decoded in part, not read (targets/kopp1920no480)",
    "counted": true,
    "title": "Viktor Kopp to Georgy Chicherin, cipher radiogram 480, 12 November 1920",
    "date": "1920-11-12",
@@ -295729,7 +295651,7 @@
    "access": "image",
    "needs_archive_scan": "no",
    "seen": "image",
-   "status": "Open residual as far as checked. The earliest preserved digits have isolated letter annotations.",
+   "status": "Open residual as far as checked. The earliest preserved digits have isolated letter annotations. Issue #3502 (24 Dec 2026, Vincent Johansson) proposes that the middle digit of each group is added to the two pairs beside it; taken off, 88 pairs give 43 different values. Our control over 800 similar rules gives p = 0.016 for this, so it is a hypothesis; no word is read.",
    "why": "The first two surviving cipher strips have a few small red letter annotations. This target covers the two following full lines, without interlinear. They start `23787 06629 10950 48316 21094 17710 34143 91143 97773` and `24033 48730 34117 20647 10529 29425 49120 27336 39514`.",
    "verify": "Compare the date, serial and extended cipher groups against other contemporary copies, readings and keys.",
    "links": [
@@ -434311,6 +434233,7 @@
   },
   {
    "id": 9010,
+   "outcome": "attempted, open: decoded in part, not read (targets/kopp1921no644)",
    "counted": true,
    "year": 1921,
    "date": "13 July 1921",
@@ -434515,6 +434438,7 @@
   },
   {
    "id": 9013,
+   "outcome": "attempted, open: deciphered in part (targets/brodowski1921no580)",
    "counted": true,
    "year": 1921,
    "date": "29 June 1921",
@@ -434623,6 +434547,7 @@
   },
   {
    "id": 9014,
+   "outcome": "attempted, open: deciphered in part (targets/brodowski1921no585)",
    "counted": true,
    "year": 1921,
    "date": "29 June 1921 (probable)",
@@ -434949,6 +434874,7 @@
   },
   {
    "id": 9017,
+   "outcome": "attempted, open: decoded in part, not read (targets/brodowski1921no581)",
    "counted": true,
    "year": 1921,
    "date": "29 June 1921",
@@ -435406,6 +435332,7 @@
   },
   {
    "id": 9021,
+   "outcome": "attempted, open: deciphered in part (targets/kopp1921no631)",
    "counted": true,
    "year": 1921,
    "date": "13 July 1921 (relay date)",
@@ -435506,6 +435433,7 @@
   },
   {
    "id": 9022,
+   "outcome": "attempted, open: deciphered in part (targets/kopp1921no634)",
    "counted": true,
    "year": 1921,
    "date": "12 July 1921",
@@ -436208,6 +436136,7 @@
   },
   {
    "id": 9033,
+   "outcome": "attempted, open: decoded in part, in progress (targets/chicherin1921no335)",
    "counted": true,
    "year": 1921,
    "date": "14 July 1921",
@@ -436604,6 +436533,7 @@
   },
   {
    "id": 9041,
+   "outcome": "attempted, open: deciphered in part (targets/litvinov1921no421)",
    "counted": true,
    "year": 1921,
    "date": "7 August 1921",
@@ -448254,6 +448184,7 @@
   },
   {
    "id": 9160,
+   "outcome": "attempted, open: deciphered in part (targets/chicherin1921no324)",
    "counted": true,
    "year": 1921,
    "date": "10 July 1921",
@@ -450086,6 +450017,7 @@
   },
   {
    "id": 9180,
+   "outcome": "attempted, open: deciphered in part (targets/litvinov1921no312)",
    "counted": true,
    "year": 1921,
    "date": "6 July 1921",
@@ -450378,6 +450310,7 @@
   },
   {
    "id": 9183,
+   "outcome": "attempted, open: deciphered in part (targets/kopp1921count168)",
    "counted": true,
    "year": 1921,
    "date": "2 August 1921",
@@ -450582,6 +450515,7 @@
   },
   {
    "id": 9189,
+   "outcome": "read with known key (targets/brodowski1921no572)",
    "counted": true,
    "year": 1921,
    "date": "27 June 1921",
@@ -450678,6 +450612,7 @@
   },
   {
    "id": 9191,
+   "outcome": "attempted, open: deciphered in part (targets/berlin1921no454)",
    "counted": true,
    "year": 1921,
    "date": "30 May 1921",
@@ -450774,6 +450709,7 @@
   },
   {
    "id": 9192,
+   "outcome": "attempted, open: deciphered in part (targets/fedorovsky1921no498)",
    "counted": true,
    "year": 1921,
    "date": "9 June 1921",
@@ -450890,6 +450826,7 @@
   },
   {
    "id": 9193,
+   "outcome": "attempted, open: deciphered in part (targets/krestinsky1921no499)",
    "counted": true,
    "year": 1921,
    "date": "9 June 1921",
@@ -471004,196 +470941,6 @@
      {
       "query": "\"REFRAISJAM\" \"Standard\" cryptography key 1879 1880 1881 Palmer",
       "result": "No additional published reading located for Ten million in the results."
-     }
-    ]
-   },
-   "repository": "unidentified",
-   "scored": "vetted"
-  },
-  {
-   "id": 10607,
-   "counted": true,
-   "year": 1874,
-   "date": "1874-08-29",
-   "title": "The Times, Black Seal personal notice, 1874-08-29",
-   "correspondents": "Unidentified correspondents (Black Seal, printed or OCR label)",
-   "place": "London, England (publication)",
-   "language": "English context",
-   "region": "United Kingdom",
-   "period": "1801-1900",
-   "shelfmark": "The Times (London), 1874-08-29, personal notices, Black Seal",
-   "folio_note": "Newspapers/0FFO-1874-AUG29-001.txt, lines 4–6, OCR markers pilkjekmn and xuirag.",
-   "cls": "C",
-   "status": "The name frames both ends of three lines. The September 30 reply points back to August 29 and September 15. The short August body lacks the compound and terminal groups in September. The machine transcription preserves no explicit reading in this span. The dated searches and checked literature indexes yielded no matching solution for pilkjekmn and xuirag. The original issue and Palmer anthology still need comparison.",
-   "known": "key RICE (four letters, A=0) recovered from the ciphertext, emelele, issue #2414; targets/blackseal1874aug, decoded, not read; print (Gale) not seen.",
-   "as_of": "2026-12-15",
-   "open": "The Gale print and Palmer's book are not checked; no reading of the letters yet.",
-   "why": "No matching register or issue entry located for pilkjekmn or xuirag. The name frames both ends of three lines. The September 30 reply points back to August 29 and September 15. The short August body lacks the compound and terminal groups in September.",
-   "importance": 2,
-   "solvability": 2,
-   "difficulty": 3,
-   "score_note": "The original spelling and line divisions could affect any proposed reading.",
-   "verify": "Check the print image for misread letters and line breaks. Look for replies and repetitions under the same heading.",
-   "source": "The Times (London), 1874-08-29, personal notices, Black Seal, Ciphers of The Times, Agony Column corpus",
-   "links": [
-    {
-     "label": "Agony Column corpus, ZIP",
-     "href": "https://github.com/libraryponders/ciphersofthetimes/blob/main/corpora/Newspapers.zip?raw=true"
-    },
-    {
-     "label": "Corpus description",
-     "href": "https://libraryponders.github.io/resources.html"
-    }
-   ],
-   "seen": "transcription",
-   "access": "online",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-13",
-    "by": "dbourdeau with Codex (GPT-6)",
-    "verdict": "open",
-    "seen": {
-     "kind": "transcription",
-     "where": "https://github.com/libraryponders/ciphersofthetimes/blob/main/corpora/Newspapers.zip?raw=true",
-     "extent": "Newspapers/0FFO-1874-AUG29-001.txt, lines 4–6, OCR markers pilkjekmn and xuirag.",
-     "cipher": "The name frames both ends of three lines. The September 30 reply points back to August 29 and September 15. The short August body lacks the compound and terminal groups in September. The machine transcription preserves no explicit reading in this span."
-    },
-    "prior_art": {
-     "decode": "No matching DECODE, HCPortal or Cryptoole item for pilkjekmn xuirag.",
-     "tomokiyo": "No Cryptiana correspondence found for pilkjekmn xuirag.",
-     "lasry": "No Lasry key match located for pilkjekmn xuirag.",
-     "edition": "Inspected the Gale-derived Agony Column transcription in Ciphers of The Times, Newspapers/0FFO-1874-AUG29-001.txt, lines 4–6, OCR markers pilkjekmn and xuirag. The name frames both ends of three lines. The September 30 reply points back to August 29 and September 15. The short August body lacks the compound and terminal groups in September.",
-     "literature": "The dated searches and checked literature indexes yielded no matching solution for pilkjekmn and xuirag. The original issue and Palmer anthology still need comparison."
-    },
-    "key_check": "No working key for pilkjekmn found in the notice or in the checked key indexes. A personal heading alone cannot establish the system.",
-    "duplicates": "No matching register or issue entry located for pilkjekmn or xuirag. The name frames both ends of three lines. The September 30 reply points back to August 29 and September 15. The short August body lacks the compound and terminal groups in September.",
-    "searches": [
-     {
-      "query": "The Times (London), 1874-08-29, personal notices, Black Seal",
-      "result": "The name frames both ends of three lines. The September 30 reply points back to August 29 and September 15. The short August body lacks the compound and terminal groups in September. The machine transcription preserves no explicit reading in this span."
-     },
-     {
-      "query": "DECODE, HCPortal and Cryptoole | pilkjekmn xuirag",
-      "result": "No matching DECODE, HCPortal or Cryptoole item for pilkjekmn xuirag."
-     },
-     {
-      "query": "Cryptiana and Lasry | pilkjekmn xuirag",
-      "result": "No Cryptiana correspondence found for pilkjekmn xuirag. No Lasry key match located for pilkjekmn xuirag."
-     },
-     {
-      "query": "Newspapers/0FFO-1874-AUG29-001.txt, lines 4–6, OCR markers pilkjekmn and xuirag.",
-      "result": "Inspected the Gale-derived Agony Column transcription in Ciphers of The Times, Newspapers/0FFO-1874-AUG29-001.txt, lines 4–6, OCR markers pilkjekmn and xuirag. The name frames both ends of three lines. The September 30 reply points back to August 29 and September 15. The short August body lacks the compound and terminal groups in September."
-     },
-     {
-      "query": "Registers and issues | pilkjekmn xuirag",
-      "result": "No matching register or issue entry located for pilkjekmn or xuirag. The name frames both ends of three lines. The September 30 reply points back to August 29 and September 15. The short August body lacks the compound and terminal groups in September."
-     },
-     {
-      "query": "\"BLACK-SEAL\" \"29 August 1874\" Times encrypted advertisement key cipher",
-      "result": "No matching published reading located for Black Seal on 1874-08-29."
-     },
-     {
-      "query": "\"Nofan\" \"pilkjekmn\" cryptography deciphered",
-      "result": "No matching published reading located for Black Seal on 1874-08-29."
-     },
-     {
-      "query": "\"Black Seal\" \"August 29\" 1874 London Times agony column Gaffney solution code",
-      "result": "No matching published reading located for Black Seal on 1874-08-29."
-     }
-    ]
-   },
-   "repository": "unidentified",
-   "scored": "vetted"
-  },
-  {
-   "id": 10608,
-   "counted": true,
-   "year": 1874,
-   "date": "1874-09-15",
-   "title": "The Times, Black Seal personal notice, 1874-09-15",
-   "correspondents": "Unidentified correspondents (Black Seal, printed or OCR label)",
-   "place": "London, England (publication)",
-   "language": "English context",
-   "region": "United Kingdom",
-   "period": "1801-1900",
-   "shelfmark": "The Times (London), 1874-09-15, personal notices, Black Seal",
-   "folio_note": "Newspapers/0FFO-1874-SEP15-001.txt, lines 13–17, OCR markers xqukncwkmt and Taxktgnfzy.",
-   "cls": "C",
-   "status": "The opening label reads ALACK SEAL in OCR but the closing signature is clear. The text has a hyphenated group and several clauses absent on August 29. The September 30 reply names both dates. The machine transcription preserves no explicit reading in this span. The dated searches and checked literature indexes yielded no matching solution for xqukncwkmt and Taxktgnfzy. The original issue and Palmer anthology still need comparison.",
-   "known": "same key with five fitted phase starts; targets/blackseal1874sep, decoded, not read.",
-   "as_of": "2026-12-15",
-   "open": "The Gale print is not checked; no reading of the letters yet.",
-   "why": "No matching register or issue entry located for xqukncwkmt or Taxktgnfzy. The opening label reads ALACK SEAL in OCR but the closing signature is clear. The text has a hyphenated group and several clauses absent on August 29. The September 30 reply names both dates.",
-   "importance": 2,
-   "solvability": 2,
-   "difficulty": 3,
-   "score_note": "The original spelling and line divisions could affect any proposed reading.",
-   "verify": "Check the print image for misread letters and line breaks. Look for replies and repetitions under the same heading.",
-   "source": "The Times (London), 1874-09-15, personal notices, Black Seal, Ciphers of The Times, Agony Column corpus",
-   "links": [
-    {
-     "label": "Agony Column corpus, ZIP",
-     "href": "https://github.com/libraryponders/ciphersofthetimes/blob/main/corpora/Newspapers.zip?raw=true"
-    },
-    {
-     "label": "Corpus description",
-     "href": "https://libraryponders.github.io/resources.html"
-    }
-   ],
-   "seen": "transcription",
-   "access": "online",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-13",
-    "by": "dbourdeau with Codex (GPT-6)",
-    "verdict": "open",
-    "seen": {
-     "kind": "transcription",
-     "where": "https://github.com/libraryponders/ciphersofthetimes/blob/main/corpora/Newspapers.zip?raw=true",
-     "extent": "Newspapers/0FFO-1874-SEP15-001.txt, lines 13–17, OCR markers xqukncwkmt and Taxktgnfzy.",
-     "cipher": "The opening label reads ALACK SEAL in OCR but the closing signature is clear. The text has a hyphenated group and several clauses absent on August 29. The September 30 reply names both dates. The machine transcription preserves no explicit reading in this span."
-    },
-    "prior_art": {
-     "decode": "No matching DECODE, HCPortal or Cryptoole item for xqukncwkmt Taxktgnfzy.",
-     "tomokiyo": "No Cryptiana correspondence found for xqukncwkmt Taxktgnfzy.",
-     "lasry": "No Lasry key match located for xqukncwkmt Taxktgnfzy.",
-     "edition": "Inspected the Gale-derived Agony Column transcription in Ciphers of The Times, Newspapers/0FFO-1874-SEP15-001.txt, lines 13–17, OCR markers xqukncwkmt and Taxktgnfzy. The opening label reads ALACK SEAL in OCR but the closing signature is clear. The text has a hyphenated group and several clauses absent on August 29. The September 30 reply names both dates.",
-     "literature": "The dated searches and checked literature indexes yielded no matching solution for xqukncwkmt and Taxktgnfzy. The original issue and Palmer anthology still need comparison."
-    },
-    "key_check": "No working key for xqukncwkmt found in the notice or in the checked key indexes. A personal heading alone cannot establish the system.",
-    "duplicates": "No matching register or issue entry located for xqukncwkmt or Taxktgnfzy. The opening label reads ALACK SEAL in OCR but the closing signature is clear. The text has a hyphenated group and several clauses absent on August 29. The September 30 reply names both dates.",
-    "searches": [
-     {
-      "query": "The Times (London), 1874-09-15, personal notices, Black Seal",
-      "result": "The opening label reads ALACK SEAL in OCR but the closing signature is clear. The text has a hyphenated group and several clauses absent on August 29. The September 30 reply names both dates. The machine transcription preserves no explicit reading in this span."
-     },
-     {
-      "query": "DECODE, HCPortal and Cryptoole | xqukncwkmt Taxktgnfzy",
-      "result": "No matching DECODE, HCPortal or Cryptoole item for xqukncwkmt Taxktgnfzy."
-     },
-     {
-      "query": "Cryptiana and Lasry | xqukncwkmt Taxktgnfzy",
-      "result": "No Cryptiana correspondence found for xqukncwkmt Taxktgnfzy. No Lasry key match located for xqukncwkmt Taxktgnfzy."
-     },
-     {
-      "query": "Newspapers/0FFO-1874-SEP15-001.txt, lines 13–17, OCR markers xqukncwkmt and Taxktgnfzy.",
-      "result": "Inspected the Gale-derived Agony Column transcription in Ciphers of The Times, Newspapers/0FFO-1874-SEP15-001.txt, lines 13–17, OCR markers xqukncwkmt and Taxktgnfzy. The opening label reads ALACK SEAL in OCR but the closing signature is clear. The text has a hyphenated group and several clauses absent on August 29. The September 30 reply names both dates."
-     },
-     {
-      "query": "Registers and issues | xqukncwkmt Taxktgnfzy",
-      "result": "No matching register or issue entry located for xqukncwkmt or Taxktgnfzy. The opening label reads ALACK SEAL in OCR but the closing signature is clear. The text has a hyphenated group and several clauses absent on August 29. The September 30 reply names both dates."
-     },
-     {
-      "query": "\"Black Seal\" \"September 15\" 1874 Times encrypted advertisement solution Gaffney",
-      "result": "No matching published reading located for Black Seal on 1874-09-15."
-     },
-     {
-      "query": "\"Taxktgnfzy\" \"Sonqvu\" Times plaintext cipher",
-      "result": "No matching published reading located for Black Seal on 1874-09-15."
-     },
-     {
-      "query": "\"15 September 1874\" Black Seal cryptogram Times London key agony column Palmer",
-      "result": "No matching published reading located for Black Seal on 1874-09-15."
      }
     ]
    },
@@ -509533,6 +509280,7 @@
   },
   {
    "id": 11176,
+   "outcome": "attempted, open: deciphered in part (targets/bronski1920no160)",
    "counted": true,
    "year": 1920,
    "date": "1920-11-19",
@@ -509655,6 +509403,7 @@
   },
   {
    "id": 11178,
+   "outcome": "attempted, open: deciphered in part (targets/kopp1920no642)",
    "counted": true,
    "year": 1920,
    "date": "1920-12-03",
@@ -509716,6 +509465,7 @@
   },
   {
    "id": 11179,
+   "outcome": "attempted, open: deciphered in part (targets/kopp1920no643)",
    "counted": true,
    "year": 1920,
    "date": "1920-12-03",
@@ -509838,6 +509588,7 @@
   },
   {
    "id": 11181,
+   "outcome": "attempted, open: deciphered in part (targets/kopp1920no590)",
    "counted": true,
    "year": 1920,
    "date": "1920-11-27",
@@ -509960,6 +509711,7 @@
   },
   {
    "id": 11183,
+   "outcome": "attempted, open: decoded in part, not read (targets/moscow1920no249)",
    "counted": true,
    "year": 1920,
    "date": "1920-10-22",
@@ -510143,6 +509895,7 @@
   },
   {
    "id": 11186,
+   "outcome": "attempted, open: deciphered in part (targets/kopp1920no436)",
    "counted": true,
    "year": 1920,
    "date": "1920-11-05",
@@ -510204,6 +509957,7 @@
   },
   {
    "id": 11187,
+   "outcome": "attempted, open: decoded in part, not read (targets/kopp1920no667)",
    "counted": true,
    "year": 1920,
    "date": "1920-12-06",
@@ -510387,6 +510141,7 @@
   },
   {
    "id": 11190,
+   "outcome": "attempted, open: decoded in part, not read (targets/kopp1920no560)",
    "counted": true,
    "year": 1920,
    "date": "1920-11-24",
@@ -514595,6 +514350,7 @@
   },
   {
    "id": 11252,
+   "outcome": "attempted, open: deciphered in part (targets/brodowski1921no576)",
    "counted": true,
    "year": 1921,
    "date": "28 June 1921",
@@ -514687,6 +514443,7 @@
   },
   {
    "id": 11253,
+   "outcome": "attempted, open: deciphered in part (targets/kopp1921no603)",
    "counted": true,
    "year": 1921,
    "date": "4 July 1921",
@@ -514783,6 +514540,7 @@
   },
   {
    "id": 11254,
+   "outcome": "attempted, open: deciphered in part (targets/kopp1921no602)",
    "counted": true,
    "year": 1921,
    "date": "4 July 1921",
@@ -515155,6 +514913,7 @@
   },
   {
    "id": 11258,
+   "outcome": "attempted, open: deciphered in part (targets/gorbunov1921no325)",
    "counted": true,
    "year": 1921,
    "date": "10 July 1921",
@@ -522335,225 +522094,6 @@
    "hunt_lane": "cehm"
   },
   {
-   "id": 11441,
-   "year": 1906,
-   "date": "19 March 1906",
-   "title": "Olegario Molina to Limantour, number groups, 19 March 1906 (2a.1906.3.98)",
-   "correspondents": "Olegario Molina to José Yves Limantour",
-   "place": "Mérida to Mexico City",
-   "language": "Spanish",
-   "region": "Americas",
-   "period": "1901-1950",
-   "shelfmark": "CEHM-Carso, CDLIV.2a.1906.3.98",
-   "folio_note": "One image, all viewed",
-   "cls": "B",
-   "importance": 3,
-   "solvability": 4,
-   "difficulty": 2,
-   "status": "Unread as far as checked. No decipherment on the scan of 2a.1906.3.98.",
-   "why": "Governor of Yucatán to the Finance Minister, with a partial key from a deciphered sibling.",
-   "score_note": "Coded text seen on the scan: numbers in short runs, struck through in pencil.",
-   "verify": "Transcription made from the scan by one reader; check doubtful letters or digits at full size.",
-   "source": "Centro de Estudios de Historia de México Carso, Colección José Y. Limantour, CDLIV.2a.1906.3.98, record 231940",
-   "links": [
-    {
-     "href": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1906/3/98/CDLIV.2a.1906.3.98.0001.jpg",
-     "label": "CEHM scan, page 1"
-    },
-    {
-     "href": "https://www.cehm.org.mx/Buscador/FichaBasica/231940?Tipo=A",
-     "label": "CEHM catalogue 231940"
-    }
-   ],
-   "access": "online",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "repository": "cehm",
-   "scored": "vetted",
-   "counted": true,
-   "vetting": {
-    "date": "2026-12-21",
-    "by": "Claude Opus 5.6 swarm, lane cehm",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1906/3/98/CDLIV.2a.1906.3.98.0001.jpg",
-     "extent": "One image viewed, 19 March 1906.",
-     "cipher": "Number groups, bare: numbers in short runs, struck through in pencil."
-    },
-    "prior_art": {
-     "decode": "No CEHM, Condumex or Limantour record in the local DECODE dumps (text search of research/catalogue_harvest/decode).",
-     "tomokiyo": "Not checked page by page for 2a.1906.3.98; no Mexican item in the one cached Cryptiana text searched.",
-     "lasry": "No Limantour, Carranza, Zamacona or other Mexican entry in the cached GL.htm.",
-     "edition": "No printed edition of 2a.1906.3.98 found; the CEHM catalogue card gives no reading.",
-     "literature": "Returned works on Molina and Yucatán; no cipher telegram of March or April 1906."
-    },
-    "key_check": "No key held. The telegram of 4 April 1906 in the same syllabic number code (CDLIV.2a.1906.3.100) carries its decipherment and gives a few values (85 = de, 271 = se, 216 = o, 303 = un), a start on the key.",
-    "duplicates": "Numbers 97 to 102 of the dossier were viewed: only number 100 has a decipherment, and it belongs to another message. known.py finds no other record with this shelfmark.",
-    "searches": [
-     {
-      "query": "Olegario Molina Limantour marzo 1906 telegrama cifrado",
-      "result": "Returned works on Molina and Yucatán; no cipher telegram of March or April 1906."
-     },
-     {
-      "query": "known.py \"CDLIV.2a.1906.3.98\"",
-      "result": "No hit in the catalogue, the leads or the target folders."
-     },
-     {
-      "query": "CEHM Buscador, card and neighbours of CDLIV.2a.1906.3.98",
-      "result": "Numbers 97 to 102 of the dossier were viewed: only number 100 has a decipherment, and it belongs to another message."
-     }
-    ]
-   },
-   "hunt_lane": "cehm"
-  },
-  {
-   "id": 11442,
-   "year": 1906,
-   "date": "31 March 1906",
-   "title": "Olegario Molina to Limantour, number groups, 31 March 1906 (2a.1906.3.99)",
-   "correspondents": "Olegario Molina to José Yves Limantour",
-   "place": "Mérida to Mexico City",
-   "language": "Spanish",
-   "region": "Americas",
-   "period": "1901-1950",
-   "shelfmark": "CEHM-Carso, CDLIV.2a.1906.3.99",
-   "folio_note": "2 images, all viewed",
-   "cls": "B",
-   "importance": 3,
-   "solvability": 4,
-   "difficulty": 2,
-   "status": "Unread as far as checked. No decipherment on the scan of 2a.1906.3.99.",
-   "why": "Governor of Yucatán to the Finance Minister, with a partial key from a deciphered sibling.",
-   "score_note": "Coded text seen on the scan: numbers in short runs, struck through in pencil.",
-   "verify": "Transcription made from the scan by one reader; check doubtful letters or digits at full size.",
-   "source": "Centro de Estudios de Historia de México Carso, Colección José Y. Limantour, CDLIV.2a.1906.3.99, record 231941",
-   "links": [
-    {
-     "href": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1906/3/99/CDLIV.2a.1906.3.99.0001.jpg",
-     "label": "CEHM scan, page 1"
-    },
-    {
-     "href": "https://www.cehm.org.mx/Buscador/FichaBasica/231941?Tipo=A",
-     "label": "CEHM catalogue 231941"
-    }
-   ],
-   "access": "online",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "repository": "cehm",
-   "scored": "vetted",
-   "counted": true,
-   "vetting": {
-    "date": "2026-12-21",
-    "by": "Claude Opus 5.6 swarm, lane cehm",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1906/3/99/CDLIV.2a.1906.3.99.0001.jpg",
-     "extent": "2 images viewed, 31 March 1906.",
-     "cipher": "Number groups, bare: numbers in short runs, struck through in pencil."
-    },
-    "prior_art": {
-     "decode": "No CEHM, Condumex or Limantour record in the local DECODE dumps (text search of research/catalogue_harvest/decode).",
-     "tomokiyo": "Not checked page by page for 2a.1906.3.99; no Mexican item in the one cached Cryptiana text searched.",
-     "lasry": "No Limantour, Carranza, Zamacona or other Mexican entry in the cached GL.htm.",
-     "edition": "No printed edition of 2a.1906.3.99 found; the CEHM catalogue card gives no reading.",
-     "literature": "Returned works on Molina and Yucatán; no cipher telegram of March or April 1906."
-    },
-    "key_check": "No key held. The telegram of 4 April 1906 in the same syllabic number code (CDLIV.2a.1906.3.100) carries its decipherment and gives a few values (85 = de, 271 = se, 216 = o, 303 = un), a start on the key.",
-    "duplicates": "Numbers 97 to 102 of the dossier were viewed: only number 100 has a decipherment, and it belongs to another message. known.py finds no other record with this shelfmark.",
-    "searches": [
-     {
-      "query": "Olegario Molina Limantour marzo 1906 telegrama cifrado",
-      "result": "Returned works on Molina and Yucatán; no cipher telegram of March or April 1906."
-     },
-     {
-      "query": "known.py \"CDLIV.2a.1906.3.99\"",
-      "result": "No hit in the catalogue, the leads or the target folders."
-     },
-     {
-      "query": "CEHM Buscador, card and neighbours of CDLIV.2a.1906.3.99",
-      "result": "Numbers 97 to 102 of the dossier were viewed: only number 100 has a decipherment, and it belongs to another message."
-     }
-    ]
-   },
-   "hunt_lane": "cehm"
-  },
-  {
-   "id": 11443,
-   "year": 1906,
-   "date": "5 April 1906",
-   "title": "Olegario Molina to Limantour, number groups, 5 April 1906 (2a.1906.3.101)",
-   "correspondents": "Olegario Molina to José Yves Limantour",
-   "place": "Mérida to Mexico City",
-   "language": "Spanish",
-   "region": "Americas",
-   "period": "1901-1950",
-   "shelfmark": "CEHM-Carso, CDLIV.2a.1906.3.101",
-   "folio_note": "One image, all viewed",
-   "cls": "B",
-   "importance": 3,
-   "solvability": 4,
-   "difficulty": 2,
-   "status": "Unread as far as checked. No decipherment on the scan of 2a.1906.3.101.",
-   "why": "Governor of Yucatán to the Finance Minister, with a partial key from a deciphered sibling.",
-   "score_note": "Coded text seen on the scan: numbers in short runs, struck through in pencil.",
-   "verify": "Transcription made from the scan by one reader; check doubtful letters or digits at full size.",
-   "source": "Centro de Estudios de Historia de México Carso, Colección José Y. Limantour, CDLIV.2a.1906.3.101, record 231943",
-   "links": [
-    {
-     "href": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1906/3/101/CDLIV.2a.1906.3.101.0001.jpg",
-     "label": "CEHM scan, page 1"
-    },
-    {
-     "href": "https://www.cehm.org.mx/Buscador/FichaBasica/231943?Tipo=A",
-     "label": "CEHM catalogue 231943"
-    }
-   ],
-   "access": "online",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "repository": "cehm",
-   "scored": "vetted",
-   "counted": true,
-   "vetting": {
-    "date": "2026-12-21",
-    "by": "Claude Opus 5.6 swarm, lane cehm",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1906/3/101/CDLIV.2a.1906.3.101.0001.jpg",
-     "extent": "One image viewed, 5 April 1906.",
-     "cipher": "Number groups, bare: numbers in short runs, struck through in pencil."
-    },
-    "prior_art": {
-     "decode": "No CEHM, Condumex or Limantour record in the local DECODE dumps (text search of research/catalogue_harvest/decode).",
-     "tomokiyo": "Not checked page by page for 2a.1906.3.101; no Mexican item in the one cached Cryptiana text searched.",
-     "lasry": "No Limantour, Carranza, Zamacona or other Mexican entry in the cached GL.htm.",
-     "edition": "No printed edition of 2a.1906.3.101 found; the CEHM catalogue card gives no reading.",
-     "literature": "Returned works on Molina and Yucatán; no cipher telegram of March or April 1906."
-    },
-    "key_check": "No key held. The telegram of 4 April 1906 in the same syllabic number code (CDLIV.2a.1906.3.100) carries its decipherment and gives a few values (85 = de, 271 = se, 216 = o, 303 = un), a start on the key.",
-    "duplicates": "Numbers 97 to 102 of the dossier were viewed: only number 100 has a decipherment, and it belongs to another message. known.py finds no other record with this shelfmark.",
-    "searches": [
-     {
-      "query": "Olegario Molina Limantour marzo 1906 telegrama cifrado",
-      "result": "Returned works on Molina and Yucatán; no cipher telegram of March or April 1906."
-     },
-     {
-      "query": "known.py \"CDLIV.2a.1906.3.101\"",
-      "result": "No hit in the catalogue, the leads or the target folders."
-     },
-     {
-      "query": "CEHM Buscador, card and neighbours of CDLIV.2a.1906.3.101",
-      "result": "Numbers 97 to 102 of the dossier were viewed: only number 100 has a decipherment, and it belongs to another message."
-     }
-    ]
-   },
-   "hunt_lane": "cehm"
-  },
-  {
    "id": 11445,
    "year": 1913,
    "date": "20 June 1913 (No. 0120, 11.4)",
@@ -524156,10 +523696,10 @@
    "importance": 3,
    "solvability": 3,
    "difficulty": 3,
-   "status": "Open as far as checked. Five-letter groups between the clear words \"principia\" and \"termina\"; not read on the page.",
+   "status": "Open. Five-letter groups between the clear words \"principia\" and \"termina\"; not read on the page. Key found by Zelozzzz (issue #3492, 24 Dec 2026): targets/pardio1924. 15 of 29 cipher words come straight from the key; three stretches unread.",
    "why": "Radio traffic of the de la Huerta rebels, taken down for General Calles by F. L. Pineda, head of the federal radio station at Torreón. Other messages in the file sent through Hegewisch fall to a simple substitution; this one does not.",
    "score_note": "About 180 letters, including a few clear numbers.",
-   "verify": "A simple-substitution search gave no Spanish. The high share of vowels suggests transposition, which was not tested. The Hegewisch key derived from the neighbouring messages was not the key here. The key files in the same archive (0020_1061 to 0020_1067, about 1919-1924) were found but not compared. Compare with other traffic of the same office in the FAPECFT papers.",
+   "verify": "Corrected 24 Dec 2026: it is a simple substitution with letters swapped in pairs, not a transposition. The Hegewisch key derived from the neighbouring messages was not the key here. The key files in the same archive (0020_1061 to 0020_1067, about 1919-1924) were found but not compared. Compare with other traffic of the same office in the FAPECFT papers.",
    "source": "Colecciones Digitales de El Colegio de México, Archivo Plutarco Elías Calles, MX CM_CFCE_0020_0810 (Boletín de Radio)",
    "links": [
     {
@@ -525218,7 +524758,7 @@
    "importance": 5,
    "solvability": 5,
    "difficulty": 1,
-   "status": "Open as far as checked. Two-digit groups with a few clear words; no decipherment filed for these four. Worked 22 Dec 2026 (PR #3059): targets/mierteran1879. A key was recovered from adjacent plaintext; 149 of 198 cipher words sure; decoded, not read. Key found independently by marcelolacanna and two-cool (issue #3198).",
+   "status": "Open as far as checked. Two-digit groups with a few clear words; no decipherment filed for these four. Worked 22 Dec 2026 (PR #3059): targets/mierteran1879. A key was recovered from adjacent plaintext; 149 of 198 cipher words sure; decoded, not read. Key found independently by marcelolacanna and two-cool (issue #3198). Names in the telegram of 20 March corrected 24 Dec 2026 (issue #3534).",
    "why": "They come from the months before the executions of 25 June 1879 in Veracruz, and from the governor who ordered them.",
    "score_note": "Four telegrams on eight pages; the one of 20 March fills three forms. Roughly 900 groups in all, estimated by eye.",
    "verify": "No decipherment was attempted in this pass. Transcribe from the PDF and test the key material named above.",
@@ -525636,7 +525176,7 @@
    "importance": 2,
    "solvability": 4,
    "difficulty": 2,
-   "status": "Open as far as checked. Mixes numbers for letters, code numbers (1706, 1941, 1568, 801, 507) and code words (centavos, aldama, quintar, cimbra) with clear Spanish. It is the only cipher telegram in the folder without a slip.",
+   "status": "Open as far as checked. Mixes numbers for letters, code numbers (1706, 1941, 1568, 801, 507) and code words (centavos, aldama, quintar, cimbra) with clear Spanish. It is the only cipher telegram in the folder without a slip. 24 Dec 2026: a key of 251 entries is in targets/plata1879 (KubaFracek, PR #3436); 8 of the 12 cipher words are decoded, four groups stay open.",
    "why": "A test of how far one sender's deciphered telegrams carry over to another.",
    "score_note": "About 30 cipher elements.",
    "verify": "No decipherment was attempted in this pass. Transcribe from the PDF and test the key material named above.",
@@ -537287,9 +536827,10 @@
   },
   {
    "id": 11766,
-   "title": "Sidónio Pais, Berlin, telegram No. 30 to the consuls in Hamburg and Bremen, 9 March (1916?)",
+   "outcome": "read from existing decipherment (issue #3505): targets/paisconsul1916",
+   "title": "Sidónio Pais, Berlin, telegram No. 30 to the consuls in Hamburg and Bremen, 9 March 1916",
    "year": 1916,
-   "date": "9 March, probably 1916",
+   "date": "9 March 1916 (the copy has 1915)",
    "correspondents": "Sidónio Pais, Portuguese minister in Berlin → the Portuguese consuls in Hamburg and Bremen",
    "place": "Berlin",
    "language": "Portuguese, five-digit code",
@@ -537301,7 +536842,7 @@
    "importance": 4,
    "solvability": 3,
    "difficulty": 3,
-   "status": "Typed copy with no reading written on it and no decipherment noted in the archive description. The year is inferred.",
+   "status": "24 Dec 2026 (issue #3505): 48 of 48 words, from clear texts of the time.",
    "why": "Probably the order to the consuls on the day war was declared.",
    "score_note": "Short, in the separate consular code.",
    "verify": "Settle the year first. Then compare with the glossed consular letter, record 133123.",
@@ -537320,7 +536861,7 @@
    "seen": "image",
    "needs_archive_scan": "no",
    "scored": "vetted",
-   "counted": true,
+   "counted": false,
    "vetting": {
     "date": "2026-12-21",
     "by": "Claude Opus 5.6 swarm, lane iberia_latam",
@@ -541639,197 +541180,6 @@
    "repository": "bodleian"
   },
   {
-   "id": 11835,
-   "title": "Willem Buys to Anthonie Heinsius, unread cipher from Paris, 12 November 1714, with codes in letters of 1715",
-   "year": 1714,
-   "date": "12 November 1714 to 16 December 1715",
-   "correspondents": "Willem Buys → Anthonie Heinsius",
-   "place": "Paris",
-   "language": "Dutch",
-   "region": "Low Countries",
-   "period": "1701-1800",
-   "shelfmark": "Nationaal Archief, The Hague, 3.01.19 Heinsius, inv. 1837 and 1894; printed in Briefwisseling Heinsius 16 no. 557, 17 nos. 22, 334, 719",
-   "folio_note": "About 45 printed number pairs in 1714, three pairs in December 1715, and a few three-figure codes in May and August 1715.",
-   "cls": "B",
-   "importance": 4,
-   "solvability": 2,
-   "difficulty": 4,
-   "status": "The editor printed the numbers and reports that no key was found. No reading was found in the sources checked.",
-   "why": "The Dutch ambassador in Paris writing to the grand pensionary in the last year of Louis XIV.",
-   "score_note": "Forty-five pairs are short, and a second code is used in 1715.",
-   "verify": "Search the ambassador's letters to the griffier Fagel for the same pairs; vol. 16 p. 511 and vol. 17 pp. 426 and 458 discuss which cipher he used.",
-   "source": "Briefwisseling Anthonie Heinsius, Huygens retroboeken",
-   "links": [
-    {
-     "label": "Vol. 16 p. 299 (12 Nov 1714)",
-     "href": "https://resources.huygens.knaw.nl/retroboeken/heinsius/#source=16&page=308&view=imagePane"
-    },
-    {
-     "label": "Vol. 17 p. 256 (19 Aug 1715)",
-     "href": "https://resources.huygens.knaw.nl/retroboeken/heinsius/#source=17&page=266&view=imagePane"
-    }
-   ],
-   "access": "image",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "scored": "vetted",
-   "counted": true,
-   "vetting": {
-    "date": "2026-12-21",
-    "by": "Claude Opus 5.6 swarm, lane letter_dbs",
-    "verdict": "open",
-    "seen": {
-     "kind": "transcription",
-     "where": "Huygens page images of vol. 16 p. 299 and vol. 17 pp. 15, 255-256 and 526, opened 21 Dec 2026; manuscripts not seen",
-     "extent": "About 45 printed number pairs in 1714, three pairs in December 1715, and a few three-figure codes in May and August 1715.",
-     "cipher": "Printed: \"26.32. 29.33. 20.4. 24.82.\" and on. Note: \"Het door Buys gebruikte geheimschrift is niet opgelost; een sleutel is niet gevonden.\""
-    },
-    "prior_art": {
-     "decode": "Rerun 21 Dec 2026 on the full local dump (list.json and views) for the names or shelfmark (Buys, Heinsius and the inventory numbers): no record of this item. Live site not queried.",
-     "tomokiyo": "Cached Cryptiana material searched with known.py (Buys, Heinsius and the inventory numbers): no mention of this item. Live pages not opened.",
-     "lasry": "Repository copy of his results searched with known.py (Buys, Heinsius and the inventory numbers): no reading of this item.",
-     "edition": "The edition is the source and prints the numbers unresolved. The answer of Heinsius (vol. 17 no. 33) was not read.",
-     "literature": "One web search found no reading. De Leeuw's Black Chamber chapter was text-searched for the name: Buys occurs only for letters of 1706."
-    },
-    "key_check": "No key known. In no. 22 the editor suggests 315 may mean the defensive alliance. DECODE R2805 is a cipher of Buys dated 1724 (Fagel papers, inv. 1220); not opened or tried.",
-    "duplicates": "One entry for this pair. No record of these letters (known.py).",
-    "searches": [
-     {
-      "query": "Willem Buys Heinsius 1714 1715 Paris cipher letters geheimschrift opgelost",
-      "result": "De Leeuw on the Dutch Black Chamber and the Heinsius inventory; no reading."
-     }
-    ]
-   },
-   "hunt_lane": "letter_dbs",
-   "repository": "nanl"
-  },
-  {
-   "id": 11836,
-   "title": "H.W. Rumpf to Abel Tassin d'Alonne, cipher left unread, Stockholm, 14 November 1716, with letters of 1712 and 1718",
-   "year": 1716,
-   "date": "16 March 1712 to 23 March 1718",
-   "correspondents": "Hendrik Willem Rumpf → Abel Tassin d'Alonne",
-   "place": "Stockholm",
-   "language": "French",
-   "region": "Sweden",
-   "period": "1701-1800",
-   "shelfmark": "Nationaal Archief, The Hague, 3.01.19 Heinsius, inv. 1969, 1725 and 2030; printed in Briefwisseling Heinsius 18 no. 142, 13 no. 219, 18 no. 309",
-   "folio_note": "208 printed number groups in 1716 (64 values, 1 to 77) and 27 in 1712; the letter of 1718 is not printed.",
-   "cls": "A",
-   "importance": 4,
-   "solvability": 4,
-   "difficulty": 2,
-   "status": "D'Alonne normally wrote the solution on these letters and here did not. No reading was found in the sources checked.",
-   "why": "The Dutch resident in Stockholm on his opened mail and the Swedish court under Charles XII.",
-   "score_note": "Enough printed text to try at once, in French with clear words around it; other letters of the pair were resolved.",
-   "verify": "Compare with Rumpf letters that d'Alonne resolved, such as vol. 15 no. 261 (18 July 1713), and solve the 1716 text from the print.",
-   "source": "Briefwisseling Anthonie Heinsius, Huygens retroboeken",
-   "links": [
-    {
-     "label": "Vol. 18 p. 95 (14 Nov 1716)",
-     "href": "https://resources.huygens.knaw.nl/retroboeken/heinsius/#source=18&page=104&view=imagePane"
-    },
-    {
-     "label": "Vol. 13 p. 155 (16 March 1712)",
-     "href": "https://resources.huygens.knaw.nl/retroboeken/heinsius/#source=13&page=163&view=imagePane"
-    }
-   ],
-   "access": "image",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "scored": "vetted",
-   "counted": true,
-   "vetting": {
-    "date": "2026-12-21",
-    "by": "Claude Opus 5.6 swarm, lane letter_dbs",
-    "verdict": "open",
-    "seen": {
-     "kind": "transcription",
-     "where": "Huygens page images of vol. 18 pp. 94-95 and 555 and vol. 13 pp. 155-156, opened 21 Dec 2026; manuscripts not seen",
-     "extent": "208 printed number groups in 1716 (64 values, 1 to 77) and 27 in 1712; the letter of 1718 is not printed.",
-     "cipher": "Printed: \"70 33 67 17 31 19 49 39 46 16\" and on. Note: \"Het cijferschrift is door d'Alonne niet opgelost.\""
-    },
-    "prior_art": {
-     "decode": "Rerun 21 Dec 2026 on the full local dump (list.json and views) for the names or shelfmark (Rumpf, d'Alonne and the inventory numbers): no record of this item. Live site not queried.",
-     "tomokiyo": "Cached Cryptiana material searched with known.py (Rumpf, d'Alonne and the inventory numbers): no mention of this item. Live pages not opened.",
-     "lasry": "Repository copy of his results searched with known.py (Rumpf, d'Alonne and the inventory numbers): no reading of this item.",
-     "edition": "The edition prints the numbers and gives no plaintext for the three letters.",
-     "literature": "One web search found nothing on Rumpf's cipher. De Leeuw's Black Chamber chapter was text-searched for the name: no mention."
-    },
-    "key_check": "No key held. D'Alonne's solutions on other Rumpf letters are known plaintext; whether the key is the same was not tested. DECODE R2818 is a cipher of Rumpf dated 1743 (Fagel papers, inv. 1233); not opened or tried.",
-    "duplicates": "One entry for this pair; the few omitted figures in a Rumpf letter of June 1719 belong here. No record (known.py).",
-    "searches": [
-     {
-      "query": "Rumpf Stockholm resident d'Alonne cipher letter 1716 1718 cijferschrift deciphered",
-      "result": "Nothing on Rumpf's letters."
-     }
-    ]
-   },
-   "hunt_lane": "letter_dbs",
-   "repository": "nanl"
-  },
-  {
-   "id": 11837,
-   "title": "Van Haersolte to Anthonie Heinsius, passages in an unidentified cipher, Warsaw, 11 August 1703",
-   "year": 1703,
-   "date": "11 August 1703",
-   "correspondents": "Van Haersolte → Anthonie Heinsius",
-   "place": "Warsaw",
-   "language": "Dutch",
-   "region": "Poland-Lithuania",
-   "period": "1701-1800",
-   "shelfmark": "Nationaal Archief, The Hague, 3.01.19 Heinsius, inv. 841, letter of 11 August 1703; printed in Briefwisseling Heinsius 2 no. 1017",
-   "folio_note": "22 printed number groups in the letter; two more codes in a letter of 30 March 1703.",
-   "cls": "C",
-   "importance": 3,
-   "solvability": 2,
-   "difficulty": 3,
-   "status": "The editor printed the numbers and found no key. No reading was found in the sources checked.",
-   "why": "The Dutch envoy in Poland on the peace talks with Charles XII.",
-   "score_note": "Very short; it depends on finding the key or resolved letters.",
-   "verify": "His letter of 1 July 1704 (inv. 918) was resolved by d'Alonne: read the numbers there and apply them here.",
-   "source": "Briefwisseling Anthonie Heinsius, Huygens retroboeken",
-   "links": [
-    {
-     "label": "Vol. 2 p. 398",
-     "href": "https://resources.huygens.knaw.nl/retroboeken/heinsius/#source=2&page=405&view=imagePane"
-    }
-   ],
-   "access": "image",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "scored": "vetted",
-   "counted": true,
-   "vetting": {
-    "date": "2026-12-21",
-    "by": "Claude Opus 5.6 swarm, lane letter_dbs",
-    "verdict": "open",
-    "seen": {
-     "kind": "transcription",
-     "where": "Huygens page images of vol. 2 pp. 397-398 and vol. 3 p. 208, opened 21 Dec 2026; manuscript not seen",
-     "extent": "22 printed number groups in the letter; two more codes in a letter of 30 March 1703.",
-     "cipher": "Printed: \"178 32 30 1 7 15 14\" and \"29 4 18 17 39 26 39 36 5 1 70\". Note: \"De sleutel van dit cijferschrift is niet gevonden.\""
-    },
-    "prior_art": {
-     "decode": "Rerun 21 Dec 2026 on the full local dump (list.json and views) for the names or shelfmark (Haersolte): no record of this item. Live site not queried.",
-     "tomokiyo": "Cached Cryptiana material searched with known.py (Haersolte): no mention of this item. Live pages not opened.",
-     "lasry": "Repository copy of his results searched with known.py (Haersolte): no reading of this item.",
-     "edition": "The edition is the source. It gives plaintext for a cipher letter of July 1704 and none for this one.",
-     "literature": "One web search on the envoy and Warsaw found no source. De Leeuw's Black Chamber chapter was text-searched for the name: one footnote on a letter from Leipzig, 1707."
-    },
-    "key_check": "No key held. The resolved letter of 1704 may use the same cipher; not compared.",
-    "duplicates": "Not in the catalogue or leads (known.py on the name).",
-    "searches": [
-     {
-      "query": "Haersolte envoy Warsaw Poland 1703 letters Heinsius cipher cijferschrift",
-      "result": "No source on his letters."
-     }
-    ]
-   },
-   "hunt_lane": "letter_dbs",
-   "repository": "nanl"
-  },
-  {
    "id": 11838,
    "title": "De Bie to Anthonie Heinsius, lines of unread cipher, Stockholm, 15 August 1719",
    "year": 1719,
@@ -543014,140 +542364,6 @@
    },
    "hunt_lane": "mss_museums",
    "repository": "hab"
-  },
-  {
-   "id": 11856,
-   "title": "Duke Rudolf August of Brunswick-Wolfenbüttel to Frandorff at Quedlinburg, slip in cipher, Hedwigsburg, May 1683",
-   "year": 1683,
-   "date": "23 May 1683 (day and month as read on the slip; the catalogue gives 1683)",
-   "correspondents": "Rudolf August, Duke of Brunswick-Wolfenbüttel → Frandorff (\"Hn Frandorffen\")",
-   "place": "Hedwigsburg",
-   "language": "Unknown (German likely)",
-   "region": "Germany",
-   "period": "1651-1700",
-   "shelfmark": "Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 236.10 Extrav., f. 55r",
-   "folio_note": "One slip: two blocks of four lines, about 220 letters, signed and dated in the duke's hand.",
-   "cls": "A",
-   "importance": 4,
-   "solvability": 4,
-   "difficulty": 3,
-   "status": "Ciphertext seen on the scan; the catalogue gives no reading and none stands on the page seen.",
-   "why": "A ruling duke's private note, complete and short, wholly in cipher, with place, year and addressee known.",
-   "score_note": "Scored from the scan.",
-   "verify": "Transcribe the slip from the scan, check the date, and test columnar transpositions of German text first.",
-   "source": "Handschriftenportal full-text sweep, 21 Dec 2026",
-   "links": [
-    {
-     "label": "HAB scan, image 129 (f. 55r)",
-     "href": "https://diglib.hab.de/mss/236-10-extrav/start.htm?image=00129"
-    },
-    {
-     "label": "Handschriftenportal record",
-     "href": "https://resolver.staatsbibliothek-berlin.de/HSP0004FCAC00000000"
-    }
-   ],
-   "access": "image",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "scored": "vetted",
-   "counted": true,
-   "vetting": {
-    "date": "2026-12-21",
-    "by": "Claude Opus 5.6 swarm, lane mss_museums",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "HAB Digital Library, image 00129, opened 21 Dec 2026",
-     "extent": "Eight lines, about 220 letters, estimated by eye.",
-     "cipher": "Ordinary letters in groups without sense (\"ddeskccrnoc sünörnebeü gainsfhictsn ...\"), with a few special signs. Vowels are frequent, which points to transposition. Below the date stands \"47\", underlined."
-    },
-    "prior_art": {
-     "decode": "DECODE metadata harvest stored in the repository (list.json, 10,106 rows, and 2,444 detailed views; rerun 21 Dec after the full dump arrived) searched for Wolfenbüttel, Guelf, \"Rudolf August\": no match. The live DECODE site was not queried.",
-     "tomokiyo": "Cached copies of the Cryptiana unsolved pages searched for Wolfenbüttel, Guelf, \"Rudolf August\": no entry for this item. Other Cryptiana pages were not checked.",
-     "lasry": "Cached copy of GL.htm searched for Wolfenbüttel, Guelf, \"Rudolf August\": no entry for this item.",
-     "edition": "The Handschriftenportal text (1993 catalogue) describes the slip and gives no reading.",
-     "literature": "Strasser's 2017 article on Wolfenbüttel cryptology reproduces a 1683 nomenclator of Rudolf August and Anton Ulrich for Präsident von Heimburg; this slip is not mentioned in the text searched."
-    },
-    "key_check": "The volume also holds slips describing cipher systems (ff. 2r-4r, a Vigenère-type instrument and numbered alphabets, seen on the scan) tied to Duke August and J. V. Andreä. None tested. The \"47\" may be a key or a number of the letter.",
-    "duplicates": "known.py on the shelfmark found no entry for this item.",
-    "searches": [
-     {
-      "query": "Herzog Rudolf August Geheimschrift 1683 Hedwigsburg Frandorff Quedlinburg Cod. Guelf. 236.10 Extrav. entziffert",
-      "result": "Other volumes of the 236 Extrav. series and general cryptography pages; nothing on this slip."
-     }
-    ]
-   },
-   "hunt_lane": "mss_museums",
-   "repository": "hab"
-  },
-  {
-   "id": 11859,
-   "title": "Alexander Bülbeck's medical and alchemical recipes partly in cipher, Kassel (group, two volumes)",
-   "year": 1600,
-   "date": "c. 1600 (the volumes run from 1552 to about 1620)",
-   "correspondents": "Alexander Bülbeck (compiler)",
-   "place": "Unknown (Hesse-Kassel collection)",
-   "language": "German",
-   "region": "Germany",
-   "period": "1598-1610",
-   "shelfmark": "Kassel, Universitätsbibliothek, 4° Ms. chem. 60[8,1, ff. 105r, 114r-115v, 191r, and 4° Ms. chem. 60[8,2, ff. 117r-118r",
-   "folio_note": "Cipher words and runs inside German recipes: about 15 lines on f. 115r, scattered words on ff. 105r, 114r and 191r, and about 8 runs on f. 117r of the second volume. Ff. 114v, 115v, 117v, 118r and 212r not opened.",
-   "cls": "B",
-   "importance": 2,
-   "solvability": 5,
-   "difficulty": 2,
-   "status": "Ciphertext seen on the scan; the catalogue gives no reading and none stands on the page seen.",
-   "why": "Several hundred signs in what looks like one alphabet, inside readable German recipes that give context for every gap.",
-   "score_note": "Scored from the scan.",
-   "verify": "Transcribe the passage from the scan and count the signs.",
-   "source": "Handschriftenportal full-text sweep, 21 Dec 2026",
-   "links": [
-    {
-     "label": "ORKA scan, 60[8,1 image 229 (f. 115r)",
-     "href": "https://orka.bibliothek.uni-kassel.de/viewer/image/1549361605629/229/"
-    },
-    {
-     "label": "ORKA scan, 60[8,2 image 233 (f. 117r)",
-     "href": "https://orka.bibliothek.uni-kassel.de/viewer/image/1548932034848/233/"
-    },
-    {
-     "label": "Handschriftenportal record",
-     "href": "https://resolver.staatsbibliothek-berlin.de/HSP0003C05F00000000"
-    }
-   ],
-   "access": "image",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "scored": "vetted",
-   "counted": true,
-   "vetting": {
-    "date": "2026-12-21",
-    "by": "Claude Opus 5.6 swarm, lane mss_museums",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "ORKA Kassel, 60[8,1 images 209, 227, 229 and 381, and 60[8,2 image 233, opened 21 Dec 2026",
-     "extent": "Several hundred signs over five pages seen, estimated by eye.",
-     "cipher": "Digits, planet signs and a few invented signs written as words. On f. 117r some cipher words are struck out and replaced by others above the line; no clear reading was seen."
-    },
-    "prior_art": {
-     "decode": "DECODE metadata harvest stored in the repository (list.json, 10,106 rows, and 2,444 detailed views; rerun 21 Dec after the full dump arrived) searched for Kassel, \"Bülbeck\": Kassel, 3 mentions, none this manuscript. The live DECODE site was not queried.",
-     "tomokiyo": "Cached copies of the Cryptiana unsolved pages searched for Kassel, \"Bülbeck\": no entry for this item. Other Cryptiana pages were not checked.",
-     "lasry": "Cached copy of GL.htm searched for Kassel, \"Bülbeck\": no entry for this item.",
-     "edition": "Broszinski, Manuscripta chemica in quarto (2011), as carried by the Handschriftenportal, marks the folios as Geheimschrift and gives no reading. It attributes ff. 117r-118r to Bülbeck; for the first volume it names him for other leaves, and the shared alphabet is this lane's comparison by eye.",
-     "literature": "The HistoCrypt survey \"Sources of Alchemical Cryptography\" (Lang, Zotov, Piorko) was opened: its Kassel section lists only 2° Ms. chem. 4, 2° Ms. chem. 19 and 4° Ms. philol. 10. Neither volume is in it. A library record names Bülbeck as an owner of 4° Ms. chem. 96 (1576); no study of his cipher came up."
-    },
-    "key_check": "No key found in the pages seen; 4° Ms. chem. 96, his other book, was not checked for one. R. Schmitz and A. Winkelmann (Pharmazeutische Zeitung 106, 1961) print the Kassel alphabets A-H; their tables were not at hand and were not tested.",
-    "duplicates": "known.py on the shelfmark found no entry for this item.",
-    "searches": [
-     {
-      "query": "Alexander Bülbeck Alchemist Landgraf Moritz Kassel Rezepte Geheimschrift 4° Ms. chem. 60 entziffert",
-      "result": "One library record on Bülbeck's ownership of 4° Ms. chem. 96; nothing on a decipherment."
-     }
-    ]
-   },
-   "hunt_lane": "mss_museums",
-   "repository": "ubkassel"
   },
   {
    "id": 11865,
@@ -544475,75 +543691,6 @@
    "repository": "chl"
   },
   {
-   "id": 11890,
-   "title": "Daniel H. Wells to Brigham Young and George A. Smith, telegram of 9 November 1871, partly in cipher",
-   "year": 1871,
-   "date": "9 November 1871",
-   "correspondents": "Daniel H. Wells to Brigham Young and George A. Smith",
-   "place": "Salt Lake City to southern Utah",
-   "language": "English",
-   "region": "Americas",
-   "period": "1801-1900",
-   "shelfmark": "Church History Library, Salt Lake City, CR 1234 1, box 43 folder 17, Daniel H. Wells telegram of 9 November 1871",
-   "folio_note": "Six images; cipher on the second and third sheets",
-   "cls": "B",
-   "importance": 3,
-   "solvability": 2,
-   "difficulty": 4,
-   "status": "Open as far as checked: the ciphered passages carry no gloss.",
-   "why": "Sent during the 1871 prosecutions, when Wells himself was on bail on a murder charge. Clear text runs into passages of separate letters, figures and signs at the sensitive points.",
-   "score_note": "Short passages, roughly 80 signs in all by eye, with the clear text around them as context. Repeated X, H, m and 9 suggest few distinct signs, possibly an operator's or Morse-based disguise; not tested.",
-   "verify": "Enlarge images 2 and 3 and settle the sign list before anything else. The letter substitution used by Young on 14 December 1871 is a different system.",
-   "source": "Church History Catalog, Brigham Young office files (CR 1234 1)",
-   "links": [
-    {
-     "label": "Wells telegram, 9 Nov 1871 (scan)",
-     "href": "https://catalog.churchofjesuschrist.org/assets/b4359ca5-f567-4396-b3cc-58f311772850/0/0?lang=eng"
-    }
-   ],
-   "access": "online",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "scored": "vetted",
-   "counted": true,
-   "vetting": {
-    "date": "2026-12-21",
-    "by": "Claude Opus 5.6 swarm, lane north_america",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://catalog.churchofjesuschrist.org/assets/b4359ca5-f567-4396-b3cc-58f311772850/0/0?lang=eng, all six images viewed 21 Dec 2026",
-     "extent": "Six images, cipher in two passages of two to four lines",
-     "cipher": "Catalogue: 'Some of the telegram is in cipher.' On the page, runs such as 'X H X 9 m H W H E' and 'X o m 9 R m X 9 H' stand inside clear English, with no reading written above or below."
-    },
-    "prior_art": {
-     "decode": "Local DECODE dumps grepped for Daniel H. Wells: no file matches.",
-     "tomokiyo": "No Tomokiyo page naming Daniel H. Wells found in the repo's files; the live Cryptiana site was not searched for it.",
-     "lasry": "No Lasry reading or key naming Daniel H. Wells found in the repo's files.",
-     "edition": "The Brigham Young Center site publishes letters of 1871; this telegram did not come up there in the web search, and the site was not searched directly.",
-     "literature": "Ardis Parshall's posts on Mormon codes and the Juvenile Instructor post on the 1874 telegrams (keyword Wednesday) were read for Wells and 1871: neither mentions this telegram. Parshall's series has three parts; parts 1 and 2 were not read, and keepapitchinin.org refused the request for part 3 (403)."
-    },
-    "key_check": "The 1871-73 letter substitution (from the glossed telegram of 15 September 1872) does not fit, since this cipher mixes figures and signs. The keyword ciphers of 1874 and 1879-85 were not tried.",
-    "duplicates": "known.py on CR 1234 1, Daniel H. Wells and 1871-11-09: no hits. Wells's other telegrams of October-December 1871 seen in this pass are in clear. Rerun 21 Dec 2026 with the full DECODE dump on Daniel H. Wells and CR 1234 1: no hits outside this hunt's own README.",
-    "searches": [
-     {
-      "query": "Church History Catalog: in cipher",
-      "result": "45 records, this telegram among them"
-     },
-     {
-      "query": "Daniel H. Wells telegram Brigham Young November 9 1871 cipher telegram decoded",
-      "result": "No reading; background on the Deseret Telegraph only"
-     },
-     {
-      "query": "Second, longer web search on the telegram, Wells and the 1871 cipher",
-      "result": "No reading"
-     }
-    ]
-   },
-   "hunt_lane": "north_america",
-   "repository": "chl"
-  },
-  {
    "id": 11891,
    "title": "Edison to Insull, coded cable on share dealings, 28 July 1880",
    "year": 1880,
@@ -544680,79 +543827,6 @@
    },
    "hunt_lane": "north_america",
    "repository": "chl"
-  },
-  {
-   "id": 11893,
-   "title": "A. C. Sloan to a lodge brother, the 1884 passwords and their explanations in cipher, 28 December 1883",
-   "year": 1883,
-   "date": "28 December 1883",
-   "correspondents": "A. C. Sloan, D.D.G.S., to an unnamed brother (William G. Ritch?)",
-   "place": "Las Vegas, New Mexico",
-   "language": "English",
-   "region": "Americas",
-   "period": "1801-1900",
-   "shelfmark": "Huntington Library, William G. Ritch Papers, WGR R6-D233 (UNM digital collection ritchpapers 1953)",
-   "folio_note": "One page",
-   "cls": "B",
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 3,
-   "status": "Open as far as checked: the catalogue describes the cipher and gives no reading.",
-   "why": "The letter sends 'the A T P W for 1884' and 'the S A P W', each with an 'Explanation', in signs. The catalogue calls it Masonic; the initials fit the annual travelling and semi-annual passwords of the Odd Fellows.",
-   "score_note": "About 40 signs in four short groups, with strong context: two passwords, two explanations. The signs are not the ordinary pigpen.",
-   "verify": "Compare the signs with an Odd Fellows cipher key of the 1880s. The order's annual password for 1884 may also be recorded in lodge papers.",
-   "source": "University of New Mexico Digital Collections, from Huntington microfilm",
-   "links": [
-    {
-     "label": "UNM record and scan",
-     "href": "https://nmdigital.unm.edu/digital/collection/ritchpapers/id/1953"
-    }
-   ],
-   "access": "online",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "scored": "vetted",
-   "counted": true,
-   "vetting": {
-    "date": "2026-12-21",
-    "by": "Claude Opus 5.6 swarm, lane north_america",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://nmdigital.unm.edu/digital/collection/ritchpapers/id/1953, the single page viewed 21 Dec 2026",
-     "extent": "One page, four groups of signs, about 40 signs",
-     "cipher": "Signs such as T, X, spirals, squares and triangles follow 'A T P W for 1884', 'S A P W' and 'Explanation' twice; no plaintext on the page. Catalogue: 'written in Free Masons, Masonic secret code'."
-    },
-    "prior_art": {
-     "decode": "Local DECODE dumps grepped for A. C. Sloan: no file matches.",
-     "tomokiyo": "No Tomokiyo page naming A. C. Sloan found in the repo's files; the live Cryptiana site was not searched for it.",
-     "lasry": "No Lasry reading or key naming A. C. Sloan found in the repo's files.",
-     "edition": "No edition of the Ritch papers letter found; not checked beyond the UNM catalogue.",
-     "literature": "One web search on the Odd Fellows password and Sloan found general accounts of the order and a 1914 key card, no reading."
-    },
-    "key_check": "None held. Odd Fellows cipher key cards survive (one of 1914 appears in the web results) but none was compared.",
-    "duplicates": "known.py on WGR R6-D233, A. C. Sloan and 1883-12-28: no hits. The UNM Calles, Obregon and Torreblanca telegrams were swept earlier (sweep_2026-12-08_scans1000_unm01). Rerun 21 Dec 2026 with the full DECODE dump on A. C. Sloan, WGR R6-D233, ritchpapers and Odd Fellow: no hits on the letter; catalogue 3643, an Odd Fellows booklet of 1908, is a different item.",
-    "searches": [
-     {
-      "query": "UNM Digital Collections, description field: cipher",
-      "result": "1 record, this letter"
-     },
-     {
-      "query": "UNM Digital Collections, description field: secret code",
-      "result": "1 record, the same"
-     },
-     {
-      "query": "Odd Fellows A.T.P.W. 1884 annual traveling password cipher characters A. C. Sloan",
-      "result": "No reading"
-     },
-     {
-      "query": "Second, longer web search for an 1884 Odd Fellows password list or cipher key",
-      "result": "None found. Davis Lodge pages describe a telegraphic word code, not this alphabet"
-     }
-    ]
-   },
-   "hunt_lane": "north_america",
-   "repository": "huntington"
   },
   {
    "id": 11894,

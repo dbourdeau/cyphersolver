@@ -5,7 +5,7 @@ Finished (maintainer review, 8 Dec 2026, round 24): read in part, 20 of 25 ciphe
 Contributed by impossiblebearclaw (PR #1495, 8 Dec 2026): transcription, decode, translation and validation.
 
 **Extended 24 Dec 2026** with three Paris manuscripts in the same key (decision of the repository owner: one key, one entry). Two parts, counted apart:
-1. Wellcome MS Arabic 449, f. 1a: solution and transcription by impossiblebearclaw. 20 of 25 cipher words. Unchanged (`translation.md` still glosses the unidentified *rziqm* as "alchemical amalgam" and runs the blot together with *kuzut*; the page and `reading.md` give both as unread). `SHA256SUMS.txt` is the contributor's list for the files of PR #1495.
+1. Wellcome MS Arabic 449, f. 1a: solution and transcription by impossiblebearclaw. 20 of 25 cipher words. Unchanged (`translation.md` still glosses the unidentified *rziqm* as "alchemical amalgam" and runs the blot together with *kuzut*; the page and `reading.md` give both as unread). `SHA256SUMS.txt` lists the current files of this part (NOTES, profile and replay refreshed 24 Dec 2026).
 2. BnF Arabe 2728, 2718 and 2702: read here with the known key. 151 of 193 cipher words. Section "Paris volumes" below; files in `paris/`.
 Together 171 of 218 cipher words (0.784).
 

@@ -60,6 +60,10 @@ The clear extract of the letter has an empty space after "ende dat wy met" (scan
 - The words in clear between the cipher passages were not transcribed with care and are left out of `transcription.txt`. In `verification/copies/` they are guesses and should not be quoted.
 - No person has checked any of this.
 
+## Nine earlier pieces, 24 December 2026
+
+The key, unchanged, reads nine more pieces of the embassy (inv. 8563 and 8564, December 1671 to November 1672), all already known in clear at the time: 517 of 685 test words found in the clear copies, 9 at most with 400 shuffled keys. 28 word codes were added to `key.tsv` from those clear copies. See `addition_2026-12-24/NOTES.md` (Brice Dudout, 24 Dec 2026).
+
 ## Prior art, 23 December 2026
 
 - This repository, its issues and pull requests: nothing on inv. 8564 or on Amerongen in 1672-1673. `research/sweep_2026-11-11_dutch_oai/na_hits.jsonl` has no line for inv. 8564.

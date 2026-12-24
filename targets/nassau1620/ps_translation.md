@@ -1,4 +1,4 @@
-# English translation — Postscript "Post dat.", fol. 53r, to a letter not identified [spring 1620]
+# English translation — Postscript "Post dat.", fol. 53r, to a letter not identified [undated]
 
 Working translation, close to the text; […] = unresolved word; nomenclator signs stay in brackets.
 

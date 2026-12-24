@@ -1024,6 +1024,14 @@
    "kind": "edited-after-hashing",
    "matches_commit": null,
    "reason": "credit for an independent second reading (issue #3264) added by the maintainers after hashing"
+  },
+  {
+   "manifest": "targets/ralamb1657code2/FROZEN.sha256",
+   "file": "targets/ralamb1657code2/scripts/fit_key.py",
+   "sha256": "cfd058016f09023ab1721fe62437f8ccd0ec77c10c93dfccbca638f8ce99cf1a",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "one line changed by the contributor after hashing (a control stopped with an error), declared in NOTES.md; the script still writes the frozen key byte for byte (review of PR #3525)"
   }
  ]
 }

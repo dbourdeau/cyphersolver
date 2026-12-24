@@ -1,6 +1,8 @@
 
 # bosch1622: the hashed gloss table has rows ending in a tab
 targets/bosch1622/H-bosch/releve-gloses.tsv whitespace=-blank-at-eol
+# munich1757: two programs hashed before the test have trailing spaces; the bytes stay
+targets/munich1757/verification/tools/*.py whitespace=-trailing-space
 # law-lauriston-c2-099-1767: frozen key tables end their rows with a tab; their SHA-256 is recorded, so the bytes stay and git diff --check is told to skip them
 targets/law-lauriston-c2-099-1767/verification/keys/*.tsv whitespace=-trailing-space
 targets/law-lauriston-c2-099-1767/verification/consolidation/em_runs/*.tsv whitespace=-trailing-space
@@ -729,6 +731,8 @@ targets/lewenhaupt1706/protocol/* -text
 targets/lewenhaupt1707/verification/* -text
 targets/lewenhaupt1707/verification/gloss_v1/* -text
 targets/lewenhaupt1707/verification/gloss_v2/* -text
+targets/lichtenberg1801/* -text
+targets/lichtenberg1801/verification/* -text
 targets/lindenow1675/verification/* -text
 targets/lionne1670/alignment/* -text
 targets/ljs382/evidence/new/* -text
@@ -861,6 +865,15 @@ targets/moscow1658/work/* -text
 targets/moscow1920no356/* -text
 targets/moscow1920no356/evidence/* -text
 targets/moscow1920no356/recovery/* -text
+targets/munich1757/* -text
+targets/munich1757/verification/* -text
+targets/munich1757/verification/copies/* -text
+targets/munich1757/verification/fullsize/copies/* -text
+targets/munich1757/verification/fullsize/tools/* -text
+targets/munich1757/verification/heldout2/* -text
+targets/munich1757/verification/heldout2/copies/* -text
+targets/munich1757/verification/heldout2/tools/* -text
+targets/munich1757/verification/tools/* -text
 targets/musty1864/verification/* -text
 targets/musty1864/verification/doubt_review_2026-12-20/* -text
 targets/nauplion1825/verification/* -text
@@ -947,6 +960,8 @@ targets/qingwu1909/item10_k4/freeze/* -text
 targets/rakovsky1919/* -text
 targets/ralamb1657/* -text
 targets/ralamb1657/verification_063/* -text
+targets/ralamb1657code2/* -text
+targets/ralamb1657code2/scripts/* -text
 targets/receptari1687/evidence/* -text
 targets/reyes1886/* -text
 targets/reyes1890/* -text
@@ -961,6 +976,7 @@ targets/ridolfi1508/h3/transcription/* -text
 targets/ridolfi1508/key/* -text
 targets/ridolfi1508/protocol/* -text
 targets/ridolfi1508/transcription/* -text
+targets/ridolfi1508/transcription2026/* -text
 targets/riga1709/verification/* -text
 targets/rigsarkivet_6163/verification/* -text
 targets/rome1455/test/* -text
@@ -1203,6 +1219,7 @@ targets/zablocki1789/transcription/lot1/* -text
 targets/zablocki1789/transcription/lot2/* -text
 targets/zablocki1789/transcription/record/* -text
 targets/zablocki1789/verification/* -text
+targets/zaluski1734/* -text
 tools/holdout/* -text
 # hashed:end
 
@@ -1271,3 +1288,7 @@ targets/vieregg1778/verification/** -whitespace
 targets/rusdorf1635/verification/frozen/** -text -whitespace
 # torring1718, 19 January 1719: protocol, copies and results kept as hashed
 targets/torring1718/verification/wien131-19jan1719/** -whitespace
+# normann1801: protocol, table, copies and scorer kept as hashed
+targets/normann1801/frozen/** -text -whitespace
+# pauw1635, letter of 19 June 1635: hashed copies, pairs, key and script stay as hashed
+targets/pauw1635/letter_1635-06-19/** -text -whitespace

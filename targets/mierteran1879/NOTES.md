@@ -179,6 +179,18 @@ Made by this project (an AI agent), 24 Dec 2026; no contributor's work is re-cre
    es-modern: nothing settles (*uastrn* best *uastre*; the 19 before Lorenzo best d, perhaps D. for Don; 25 in
    *batall-25-es* best p or n). No variant is counted.
 
+## Points from issue #3534 (pablomartinezbernal with Claude), 24 Dec 2026
+
+Checked on the scan by an AI agent in the review; no count above is changed by them.
+
+- p. 29 lines 1-2, `83 62 24 27 | 87 62 24 63 76 62` = *Caro García*, every group at its key value. First proposed by marcelolacanna (#3198).
+- p. 29 lines 5-6: *José* is `74 37 se`; then `52 53 62 34 61 47 | 62 67 53 71 34 37` = *Suárez Agüero* (47 = z).
+- p. 30 lines 5-6, `62 91 98 37 38 97 42 63 37 31 98 97 52` after *igual*: *igualándolos con los*, with 98 (l) for 89 (d). It explains the unread run *anlolos*; the word stays a hole.
+- p. 29 line 2 may have 12 (s) before *Lorenzo*, not 19: *subtenientes*. The 12 was first given in #3198.
+- The crossed-out groups are not deletions: on p. 57 almost every cipher group is crossed out and p. 59 has the decipherment.
+- **The officers of the 25th Battalion.** Tello Díaz ("Mátalos en caliente", Letras Libres, October 2018) names Lieutenant Juan Caro and Second Lieutenant Antonio Rubalcaba of the 25th as shot at Veracruz on 25 June 1879 under Mier y Terán, and Captain Antonio Loredo as arrested with them and spared. The preliminary note to vol. 25 of the Archivo del General Porfirio Díaz (UNAM) has "J. A. Rubalcaba" and "Juan Caro y García". They match the names, ranks and battalion of T3.
+- The telegram of Canales, 13 June 1879 (p. 56, decipherment on p. 35), is in another key and needs its own folder.
+
 ## Remaining gaps
 
 - 20 Mar 1879 (hand B): 33 holes in 112 cipher words, mostly single slips on the form in names and common words - blocker: workable; a person reading the scan blind at Flores, García, Ruvalcaba, and a second hand-B telegram in this key; slips on the form stay holes under a rebuilt key

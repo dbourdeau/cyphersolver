@@ -261,7 +261,7 @@
    },
    "length": {
     "tokens": 370,
-    "distinct": 234,
+    "distinct": 233,
     "unit": "code groups",
     "measured": true,
     "file": "transcription_n45.txt"
@@ -321,7 +321,7 @@
    },
    "length": {
     "tokens": 265,
-    "distinct": 181,
+    "distinct": 180,
     "unit": "code groups",
     "measured": true,
     "file": "transcription_n65.txt"
@@ -478,7 +478,7 @@
   {
    "date": "2026-12-24",
    "kind": "verification",
-   "what": "The readings of N° 43, 45 and 65, made before the clear letters were found, compared with them word for word; rule hashed locally before the clear texts were opened. Unmarked words: 20 of 416 wrong (4.8 %, 95 % interval 3.1-7.3); marked words: 6 of 39 (15.4 %, 7.2-29.7). Main causes: key values, then the cipher departing from the clear; for marked words, words forced by the context. Two groups found miscopied on the images (N° 45: 837, not 83; N° 65: 591, not 691). One AI agent, not repeated; three letters of one folder. The 21 values of key_additions_2026-12-23.tsv stay untested: no other ciphered dispatch with a clear text at hand.",
+   "what": "The readings of N° 43, 45 and 65, made before the clear letters were found, compared with them word for word; rule hashed locally before the clear texts were opened. Unmarked words: 20 of 416 wrong (4.8 %, 95 % interval 3.1-7.3); marked words: 6 of 39 (15.4 %, 7.2-29.7). Main causes: key values, then the cipher departing from the clear; for marked words, words forced by the context. Two groups found miscopied on the images (N° 45: 837, not 83; N° 65: 591, not 691); both corrected in the transcription and decryption files later the same day. One AI agent, not repeated; three letters of one folder. The 21 values of key_additions_2026-12-23.tsv stay untested: no other ciphered dispatch with a clear text at hand.",
    "result": "partial"
   }
  ],
@@ -495,9 +495,9 @@
   "fraction_read": 0.825,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "Re-based in the maintainer review of 8 Dec 2026 on the reading files: 513 of 622 items unmarked over the five passages (reading_n42, n43, n45, dec01, n65; the readers' counts); the six dispatches with a period clear are 'decoded, not read' and not counted. Contributor's figure, kept for reference: decode_key.py over the twelve transcription files less the second copy of N° 43: 4 563 of 4 825 groups carry a sure value of key.tsv. Most of it is fit, not reading: the six pieces with a period clear (3 763 of 3 927, 0.958) are the ones the table was built on. On the five passages of inv. 5178 (clear letters of three of them found later, 23 Dec 2026): 800 of 898 groups (0.891); the independent readers left 513 of 622 items unmarked (0.82).",
+  "fraction_read_source": "Re-based in the maintainer review of 8 Dec 2026 on the reading files: 513 of 622 items unmarked over the five passages (reading_n42, n43, n45, dec01, n65; the readers' counts); the six dispatches with a period clear are 'decoded, not read' and not counted. Contributor's figure, kept for reference: decode_key.py over the twelve transcription files less the second copy of N° 43: 4 564 of 4 825 groups carry a sure value of key.tsv. Most of it is fit, not reading: the six pieces with a period clear (3 763 of 3 927, 0.958) are the ones the table was built on. On the five passages of inv. 5178 (clear letters of three of them found later, 23 Dec 2026): 801 of 898 groups (0.892); the independent readers left 513 of 622 items unmarked (0.82).",
   "codes_open": {
-   "tokens_open": 262
+   "tokens_open": 261
   },
   "verification": [
    "contemporary decipherment"
@@ -641,7 +641,7 @@
     "state": "read in part",
     "read_share": 0.85,
     "summary": "On the affair of the chevalier de la Rochegira[...] and a bailiff who showed vivacity in it; the gentlemen of Amsterdam may think they have done enough against makers of libels; the writer asks Saint-Contest to prescribe whether to pursue the affair or let it drop, and whether to send something that can be shown to the gentlemen of Amsterdam.",
-    "note": "Reader's count: 218 unmarked, 21 marked, 17 unread (256 items). 338 of 370 groups carry a sure value (0.9135). From the 5000 px transcription, made outside the pre-registration; the 2000 px version gave 209 / 34 / 21. Key partial. AI transcription, decoding and reading, not checked by a person. Already known in clear: the period clear letter was found on 23 Dec 2026 (cleartext_n45.txt); this reading was made before. Compared with it word for word on 24 Dec 2026: 7 of 221 unmarked and 6 of 21 marked words wrong (comparison_2026-12-24/).",
+    "note": "Reader's count: 218 unmarked, 21 marked, 17 unread (256 items). 338 of 370 groups carry a sure value (0.9135; 83 corrected to 837 on 24 Dec 2026, after this reading). From the 5000 px transcription, made outside the pre-registration; the 2000 px version gave 209 / 34 / 21. Key partial. AI transcription, decoding and reading, not checked by a person. Already known in clear: the period clear letter was found on 23 Dec 2026 (cleartext_n45.txt); this reading was made before. Compared with it word for word on 24 Dec 2026: 7 of 221 unmarked and 6 of 21 marked words wrong (comparison_2026-12-24/).",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #3462 (AI agent, for the maintainers); not a person",
@@ -674,7 +674,7 @@
     "state": "read in part",
     "read_share": 0.8,
     "summary": "Berkenroode is at Amsterdam; his friends believe he means to place funds in France; the journey of a general has no object but a visit to his regiment; the sieur de Cruningens has praised someone in a piece of verse. Fragments, with unread stretches.",
-    "note": "Reader's count: 159 unmarked, 12 marked, 27 unread (198 items). 234 of 265 groups carry a sure value (0.8830). The working summary calls this passage fragments: may be better recorded as 'decoded, not read'. Key partial. AI transcription, decoding and reading, not checked by a person. Already known in clear: the period clear letter was found on 23 Dec 2026 (cleartext_n65.txt); this reading was made before. Compared with it word for word on 24 Dec 2026: 12 of 159 unmarked and 0 of 12 marked words wrong (comparison_2026-12-24/).",
+    "note": "Reader's count: 159 unmarked, 12 marked, 27 unread (198 items). 235 of 265 groups carry a sure value (0.8868; 234 before 691 was corrected to 591 on 24 Dec 2026, after this reading). The working summary calls this passage fragments: may be better recorded as 'decoded, not read'. Key partial. AI transcription, decoding and reading, not checked by a person. Already known in clear: the period clear letter was found on 23 Dec 2026 (cleartext_n65.txt); this reading was made before. Compared with it word for word on 24 Dec 2026: 12 of 159 unmarked and 0 of 12 marked words wrong (comparison_2026-12-24/).",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #3462 (AI agent, for the maintainers); not a person",

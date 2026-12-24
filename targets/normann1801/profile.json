@@ -1,0 +1,275 @@
+{
+ "schema_version": 1,
+ "target": "normann1801",
+ "title": "Normann to the Duke of Württemberg, Lunéville and Paris, January 1801 (HStA Stuttgart A 16 a Bü 706): read with the table filed with the Batz instruction (Bü 402), already known in clear",
+ "documents": [
+  {
+   "id": "report2",
+   "read": "read",
+   "shelfmark": "HStA Stuttgart, A 16 a Bü 706, Bild 7-8 (report II)",
+   "date": "19 Jan 1801",
+   "year": 1801,
+   "country": "Germany",
+   "route": "Normann, envoy of Württemberg -> Duke of Württemberg",
+   "places": {
+    "from": "Paris",
+    "to": "Stuttgart"
+   },
+   "language": "German",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "clear copy of the time (Copia), Bild 9-10 of the same bundle"
+   },
+   "length": {
+    "tokens": 301,
+    "unit": "mixed",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Landesarchiv Baden-Württemberg viewer, Public Domain Mark 1.0",
+    "image_quality": "good",
+    "notes": "301 cipher groups in two independent AI copies, 300 agree"
+   }
+  },
+  {
+   "id": "report1",
+   "read": "read",
+   "shelfmark": "HStA Stuttgart, A 16 a Bü 706, Bild 3-5 (report I)",
+   "date": "9 Jan 1801",
+   "year": 1801,
+   "country": "Germany",
+   "route": "Normann, envoy of Württemberg -> Duke of Württemberg",
+   "places": {
+    "from": "Lunéville",
+    "to": "Stuttgart"
+   },
+   "language": "German",
+   "pages": 4,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear",
+     "margin"
+    ],
+    "source": "decipherment of the time above the cipher and in the margin"
+   },
+   "length": {
+    "tokens": 317,
+    "unit": "mixed",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Landesarchiv Baden-Württemberg viewer, Public Domain Mark 1.0",
+    "image_quality": "good",
+    "notes": "317 cipher groups in two AI copies, 313 agree; the gloss was in sight"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "nomenclator",
+   "homophonic"
+  ],
+  "summary": "Codes of one and two letters for words, numbers 1-205 for letters (homophones) and nulls, codes of three letters for names and frequent terms, with a supplement of words.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 1508,
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "dots"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 1271,
+   "kinds": [
+    "common words",
+    "names",
+    "places",
+    "titles"
+   ],
+   "unread_groups": 1
+  },
+  "nulls": {
+   "present": true,
+   "count": 141
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "written once or twice",
+  "sibling_key": "Not the table of Abel, 1797-1799 (abel1797): none of eight codes known there agrees."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Clear copy of report II (Bü 706 Bild 9-10) and decipherment of the time on report I. The key is in Bü 402 of the same series. No edition or study found (24 Dec 2026); Hölzle 1937 not seen.",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "Brice Dudout set the task and the rules (table frozen and rule hashed before the test, one measure, 200 controls). AI agents found, copied, measured and read. No human palaeographer checked the copies.",
+  "models": [
+   "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "what": "Table of Bü 402 Bild 13-25 copied (1508 entries) and frozen; the enciphering and deciphering sides agree for 96 of 96 letters and 328 of 329 names.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Applied to eight codes of Abel's reports (1797-1799) known from glosses: 0 of 8 agree. Not the same table.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Report II, held out, no gloss: 88 of 97 decoded words found in order in the clear copy transcribed by a second agent (90.7 %); best of 200 shuffled tables 17.3 %. Rule and thresholds hashed beforehand.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Report I, glossed, not blind: 125 of 152 decoded words found in order in the gloss (82.2 %); best control 10.1 %.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Second copy of both ciphers by shape alone: 300 of 301 and 313 of 317 groups agree; three groups corrected after the score was known, two stay doubtful.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The key filed with the instruction of another envoy (Batz, Bü 402) of the same archive series was found to fit Normann's reports and applied.",
+  "contribution": [
+   "transcription"
+  ],
+  "validation": {
+   "date": "2026-12-24",
+   "verdict": "pass",
+   "file": "score.txt",
+   "notes": "Report II 0.907 against 0.173 for the best of 200 shuffled tables (thresholds: 0.75 and 0.30 over the best control). Report I 0.822 against 0.101."
+  },
+  "verification": [
+   "independent clear copy",
+   "contemporary decipherment",
+   "key confirms",
+   "statistical test"
+  ],
+  "fraction_read": 0.99,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "report1_decryption.txt and report2_decryption.txt: 248 of 249 decoded units have a value (aps is open). Found in the texts of the time by the announced rule: 213 of 249.",
+  "codes_open": {
+   "open": 1,
+   "total": 290,
+   "tokens_open": 1
+  },
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "key of the Stuttgart chancery (Bü 402); clear copy and glosses of Bü 706",
+    "date": "1801"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "table copied and matched to Normann's reports; both reports copied and read with it",
+    "date": "2026-12-24"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "group aps in report I, not in the table (probably a null)",
+    "blocker": "open-codes"
+   },
+   {
+    "item": "gh and anw in report I, corrected on the sheet",
+    "blocker": "illegible"
+   },
+   {
+    "item": "supplement of the table copied once from smaller images and untested",
+    "blocker": "not-attempted"
+   },
+   {
+    "item": "A 16 a Bü 405, 707, 710, 711, 713, 715, 716 not opened",
+    "blocker": "not-attempted"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "report2",
+    "label": "Report II, Paris, 19 Jan 1801",
+    "transcription": "report2_cipher.tsv",
+    "decryption": "report2_decryption.txt",
+    "reading": "report2_reading.md",
+    "translation": "report2_translation.md",
+    "contemporary": "frozen/bu706_report2_clear.txt",
+    "language": "de",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 97,
+    "holes": 0,
+    "reading_review": {"grade": "A", "by": "PR review of #3540 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "Connected German that agrees with the clear copy of the time in all but its wording. The table gives dictionary forms; endings are supplied, as the header says. decode.py rerun, same output. Not compared with the scan."},
+    "summary": "Normann reports his first talks in Paris. Sprengporten is glad he has come before the matter ends. Lucchesini approves of closer contact with the French government and passes on the French reproach that Württemberg, unlike Bavaria, had already concluded a peace. Both expect no general peace congress.",
+    "note": "Already known in clear: copy of the time in the same bundle."
+   },
+   {
+    "doc": "report1",
+    "label": "Report I, Lunéville, 9 Jan 1801, ciphered passages",
+    "transcription": "report1_cipher.tsv",
+    "decryption": "report1_decryption.txt",
+    "reading": "report1_reading.md",
+    "translation": "report1_translation.md",
+    "contemporary": "frozen/bu706_report1_gloss.txt",
+    "language": "de",
+    "state": "read",
+    "read_share": 0.987,
+    "cipher_words": 152,
+    "holes": 2,
+    "reading_review": {"grade": "B", "by": "PR review of #3540 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "The ciphered passages complete the clear German around them and agree with the decipherment of the time. Endings are supplied, as the header says. Holes: aps (not in the table) and gh (so), written over on the sheet. decode.py rerun, same output. Not compared with the scan."},
+    "summary": "Normann reports a conversation at Lunéville on the Emperor's intentions towards Württemberg: French claims are great, the talks are not far advanced, and only an exchange of full powers is on record. He asks for advice and for joint negotiation with the Emperor.",
+    "note": "Already known in clear: decipherment of the time on the sheet."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image is reproduced."
+ }
+}

@@ -1,4 +1,4 @@
-# Reading (German, spelling of the manuscript), Daniel Bourdeau's rule — Letter 3, fols. 41r-41v: Willem Lodewijk of Nassau to Johann VII, [spring 1620]
+# Reading (German, spelling of the manuscript), Daniel Bourdeau's rule — Letter 3, fols. 41r-41v: Willem Lodewijk of Nassau to Johann VII, [received 30 September, year 1619 inferred]
 
 plain word = certain (the frozen transcription or the documented sign check supports the reading); {x} = probable (one or two dots or one shape corrected,
 only one word possible); ⟨x⟩ = restored from the sense; ‹…› = unresolved (decoded letters quoted); [X] = nomenclator sign, unresolved;
