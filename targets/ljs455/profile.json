@@ -136,7 +136,7 @@
     "simulated annealing",
     "language-model scoring"
    ],
-   "what": "Upright and hook kept in place, the rest shuffled (decide.py): the real text ranks 14th of 31, controls first in 11 of 12. One sign for one Arabic letter very unlikely.",
+   "what": "Upright and hook kept in place, the rest shuffled (decide.py): the real text ranks 14th of 31, controls first in 11 of 12. One sign for one Arabic letter unlikely.",
    "result": "ruled out"
   },
   {
@@ -145,7 +145,7 @@
    "technique": [
     "key-structure hypothesis"
    ],
-   "what": "Upright as a null: ruled out by the same test (17th of 21, controls 6 of 6). Upright joined to a neighbour: not decided, too many classes (decide2.py).",
+   "what": "Upright as a null: unlikely by the same test (17th of 21, controls 6 of 6). Upright joined to a neighbour: not decided, too many classes (decide2.py).",
    "result": "ruled out"
   }
  ],
@@ -169,6 +169,15 @@
    }
   ],
   "notes": "Attempted, open, 24 Dec 2026. Catalogue 12202 stays in the catalogue.",
-  "credits": []
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "note": "First note on the signs in the repository, with two copies and tests of his own (PR #3455); the project's own hunt found them separately the same day (catalogue 12202)",
+    "date": "2026-12-23",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/3455"
+   }
+  ],
+  "provenance": "project"
  }
 }
