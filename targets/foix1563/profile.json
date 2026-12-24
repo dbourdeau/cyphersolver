@@ -6,8 +6,8 @@
   {
    "id": "R9241",
    "shelfmark": "BL Add MS 4136 ff. 148v-149 (DECODE R9241)",
-   "date": "15 Jan 1563",
-   "year": 1563,
+   "date": "15 Jan 1564 (headed 1563, old style)",
+   "year": 1564,
    "country": "France",
    "route": "Catherine de' Medici to Paul de Foix, French ambassador in London (intercepted)",
    "language": "unknown",
@@ -17,7 +17,7 @@
     "location": [
      "none"
     ],
-    "source": "not in Forbes ii, CSP Foreign vi, or La Ferrière, Lettres de Catherine de Médicis i-ii",
+    "source": "ciphered passages: not in La Ferrière ii pp. 139-141, which prints only the letter's clear text; reconstructed by D. Potter, Camden Fifth Series 58 (2019) no. 65, as reported by L. Beck (not opened here)",
     "partial": false
    },
    "length": {
@@ -64,7 +64,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "in print",
-   "where": "Stevenson, Calendar of State Papers, Foreign Series, Elizabeth, vol. VII (1870), p. 16, no. 47: the intercepted copy, 'Passages in cipher, now first deciphered'; an English summary of the deciphered passages (the garden conversation with Throckmorton, the four French hostages), with gaps, no French text, no key, decipherer not named (as reported by Larry Beck, PR #27, 20 Nov 2026; the page was not opened here). A summary, not a text. The earlier searches covered Forbes ii, CSP Foreign vi and La Ferrière i-ii, not CSP Foreign vii. No clear copy known; the key is Tomokiyo's reconstruction from other de Foix letters.",
+   "where": "David Potter, The Correspondence of Paul de Foix, Camden Fifth Series 58 (2019), no. 65: substantially reconstructed text of the ciphered passages (reported by Larry Beck in beck-preliminary/CURRENT_STATUS.md, 4 Oct 2026; not opened here). Stevenson, CSP Foreign Eliz. vol. VII (1870), p. 16, no. 47: English summary of the intercepted copy, 'Passages in cipher, now first deciphered' (found by Beck; opened 24 Dec 2026). La Ferrière, Lettres de Catherine de Médicis ii (1885) pp. 139-141: the letter's clear French text, without the ciphered passages (24 Dec 2026).",
    "found": "after reading",
    "used": false
   },
@@ -86,7 +86,7 @@
   ],
   "sessions": 1,
   "first_date": "2026-09-21",
-  "last_date": "2026-10-23"
+  "last_date": "2026-12-24"
  },
  "solution": [
   {
@@ -285,7 +285,8 @@
    "kind": "literature search",
    "what": "Prior art found by Larry Beck (PR #27, 20 Nov 2026; recorded here 1 Dec 2026): Stevenson, CSP Foreign Eliz. vol. VII (1870), p. 16 no. 47, 'Passages in cipher, now first deciphered', an English summary of the deciphered passages with gaps, no French and no key. Found after the Oct 2026 readings and not used for them; the earlier print search had covered vol. VI only. prior_solution set to 'in print'. The summary is not yet compared with passages (1)-(4); the page was not opened here (archive.org unreachable from this session). His June/July 1562 evidence for plain 3 = s and single l recorded in NOTES as his, not checked; the letter's date left unchanged.",
    "result": "partial"
-  }
+  },
+  {"date": "2026-12-24", "kind": "literature search", "technique": ["plaintext matching"], "what": "Protocol fixed first (stevenson/PROTOCOL.md). La Ferrière, Lettres de Catherine de Médicis ii pp. 139-141, prints the clear text of this letter dated 15 Jan 1563 (1564); the ciphered passages are not in it (M1: 0.00-0.11 window hits, controls up to 0.11, positive control 1.00). Stevenson vii no. 47 opened: by reading, one sentence answers passage (1); the blind stem count (M2) does not single it out. No new sign value and no new word read. Potter 2019 no. 65 (Beck's report) added as prior art for the ciphered passages.", "result": "partial"}
  ],
  "outcome": {
   "method": "read after matching with key from external sources",
