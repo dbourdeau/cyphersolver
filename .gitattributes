@@ -1006,6 +1006,7 @@ targets/ross1570/validation/v2-not-measured/* -text
 targets/ross1570/validation/v3/* -text
 targets/rossi1537/dudout/* -text
 targets/rossi1537/dudout/sign_check_2511/* -text
+targets/rossia1920no367/verification/* -text
 targets/ruggieri1543/verification/* -text
 targets/rupert/carte194/* -text
 targets/rupert/carte194/texts/* -text
@@ -1319,3 +1320,6 @@ targets/normann1801ligny/november1801/no6_no7/bu707/** -text -whitespace
 # madrid1698: hashed protocol, copies, programs and results stay as hashed
 targets/madrid1698/transcription/** -text -whitespace
 targets/madrid1698/verification/** -text -whitespace
+
+# rossia1920no367: protocol, ciphertext, program and outputs of the test of 24 December 2026 are hashed; they stay byte for byte
+targets/rossia1920no367/verification/** -text -whitespace
