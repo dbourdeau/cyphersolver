@@ -1,0 +1,2 @@
+# Consigne d'arbitre
+Deux copies d'une meme page different sur certaines lignes. Pour chaque ligne de la liste, ouvre l'image (agrandis-la dans un nouveau fichier de ton dossier, avec sips et --out) et ecris la ligne entiere telle qu'elle est sur la feuille, au format des copies. Si l'image ne tranche pas : "?" a la place du chiffre ou du mot. Ne devine rien d'apres le sens. N'ouvre aucun autre fichier que ceux donnes ; ne supprime rien ; aucune requete reseau, aucun sous-agent. Rends seulement le nombre de lignes tranchees et de "?".

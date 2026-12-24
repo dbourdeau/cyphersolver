@@ -1,0 +1,4 @@
+# Consigne de deduction
+Le fichier texte.txt donne des lettres francaises de 1778 entre un ministre de Baviere (Munich) et son envoye a Vienne. Des mots y sont remplaces par des nombres. Un point separe deux mots ; un tiret joint les parties d'un meme mot (12-s = mot finissant par s) ; une lettre et un nombre (A12) = un nom. {mot} = clair ecrit a l'epoque au-dessus des nombres qui precedent. Un meme nombre a partout la meme valeur. Deux nombres differents peuvent avoir la meme valeur.
+Deduis la valeur de chaque nombre, d'apres les {mots} et le contexte seulement. N'ouvre aucun autre fichier, ne liste aucun dossier, aucune requete reseau, aucun sous-agent, ne supprime rien.
+Sortie, un nombre par ligne, separe par des tabulations : nombre, valeur (ou "?" si rien ne s'impose), sur|probable|faible, raison en quelques mots. Tous les nombres du texte doivent y figurer. Prefere "?" a une invention.
