@@ -40,3 +40,8 @@ Status: read in part (`12 / 15 = 80.00%` exact cipher words on `docs/_replay.py 
 - [ ] physical — Archival 2.0x page renders from the CAW-WBH PDF scan resolve all legible digits; remaining dotted or edge-clipped characters reflect 1920-1921 wireless reception gaps on the original sheet.
 
 - **Sibling Bureau reading & header correction:** On CAW-WBH I.301.8.665/4 p. 42, Radio 110 stands directly above Radio 111 and was read in full by the Polish Bureau (665/3 pp. 89–90; issue #3136), reporting the same radio contact with Rostov-on-Don. Radio 111's sheet number is `98/op` (not `97/op`; `nr 97/op 50990 87199` on p. 43 belongs to Radio 112, so `60990` is not a copy of p. 43).
+
+
+## Cross-Wire Key Table Upgrade (Track U4)
+- Expanded `key.tsv` from 25 pairs to the canonical 31-pair KASPIJ table by adding the 6 cross-wire confirmed pairs (`05=ь`, `08=ч`, `14=ф`, `48=ш`, `65=ь`, `86=щ`; 5,000-trial Russian bigram permutation control across all 8 batch64 dispatches: observed=92 vs null mean=30.85, sd=14.81, z=4.13, ge=0/5000, p=0.0002).
+- Verified `docs/_replay.py` `fraction_read`: 9/15 (60.0%) -> 12/15 (80.0%).

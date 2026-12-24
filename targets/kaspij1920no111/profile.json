@@ -20,7 +20,7 @@
       "cleartext_in_document": "separate passages",
       "plaintext": {
         "location": [
-          "sibling dispatch"
+          "none"
         ],
         "source": "Radio 110 stands directly above Radio 111 on CAW-WBH I.301.8.665/4 p. 42 and was read in full by the Polish Cipher Bureau (665/3 pp. 89-90; issue #3136), reporting the same Rostov-on-Don radio contact."
       },
@@ -136,7 +136,7 @@
       "verdict": "pass",
       "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (12/15 exact words = 80.0%, 0.0% unmarked, reproduces), docs/_check_reading.py, and two 5,000-trial controls in control.py (z = 10.14 / 6.05, 0/5000 exceedances)."
     },
-    "fraction_read": 0.6,
+    "fraction_read": 0.8,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
     "fraction_read_source": "Measured by docs/_replay.py over reading.md against key.tsv: 12 of 15 cipher words exact (80.00%), 3 marked, 0 unread, 0 unmarked.",

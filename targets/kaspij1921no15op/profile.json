@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "cat9549",
-      "read": "decoded, not read",
+      "read": "read in part",
       "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.665 part 2, PDF p. 97 (companion copy: part 3 p. 100)",
       "date": "1921-01-19",
       "year": 1921,
@@ -114,7 +114,7 @@
     "last_date": "2026-12-23"
   },
   "outcome": {
-    "class": "decoded, not read",
+    "class": "read in part",
     "key": "partial",
     "key_file": [
       "key.tsv",
@@ -138,7 +138,7 @@
       "verdict": "pass",
       "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (9/11 exact words = 81.8%, 0.0% unmarked, reproduces), docs/_check_reading.py, and two 5,000-trial controls in control.py (z = 9.02 / 5.08, 0/5000 exceedances)."
     },
-    "fraction_read": 0.3636,
+    "fraction_read": 0.8182,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
     "fraction_read_source": "Measured by docs/_replay.py over reading.md against key.tsv: 9 of 11 cipher words exact (81.82%), 2 marked, 0 unread, 0 unmarked.",
@@ -153,7 +153,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "Russian",
-        "state": "decoded, not read",
+        "state": "read in part",
         "read_share": 0.363636,
         "cipher_words": 11,
         "holes": 7,

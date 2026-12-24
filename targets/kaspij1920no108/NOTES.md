@@ -41,3 +41,8 @@ Status: read in part (`10 / 17 = 58.82%` exact cipher words on `docs/_replay.py 
 
 ## Period decipherment comparison
 Full contemporary Polish Bureau pencil decipherment exists in the archive; our mechanical decode under the published 25-pair kaspij1920 table matches the Bureau reading on every confirmed pair while leaving the 6 unconfirmed pairs bracketed.
+
+
+## Cross-Wire Key Table Upgrade (Track U4)
+- Expanded `key.tsv` from 25 pairs to the canonical 31-pair KASPIJ table by adding the 6 cross-wire confirmed pairs (`05=ь`, `08=ч`, `14=ф`, `48=ш`, `65=ь`, `86=щ`; 5,000-trial Russian bigram permutation control across all 8 batch64 dispatches: observed=92 vs null mean=30.85, sd=14.81, z=4.13, ge=0/5000, p=0.0002).
+- Verified `docs/_replay.py` `fraction_read`: 8/17 (47.1%) -> 10/17 (58.8%).
