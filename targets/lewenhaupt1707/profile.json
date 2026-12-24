@@ -351,10 +351,10 @@
       "transcription",
       "key extended or corrected"
     ],
-    "fraction_read": 0.9374,
+    "fraction_read": 0.9305,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "24 December 2026: 674 of 719 cipher words over six files: 450 of 467 on 00182, 00183 and 00185, and 224 of 252 on 00184 (141/157), 00186 (55/64) and the postscript 00187L (28/31); a word that needs a value outside key.tsv counts as a hole. Before, three reading files: 450 of 467 cipher words read without holes (152/153 on 00182, 166/167 on 00183, 132/147 on 00185). On 17 December 2026, eight holed words were promoted because the blind-read contemporary gloss of the duplicate (00188-00191) gave exactly the values fixed in advance. This followed a pre-registered v2 measurement (NOTES.md section 5). The key file is unchanged.",
+    "fraction_read_source": "24 December 2026: 669 of 719 cipher words over six files: 450 of 467 on 00182, 00183 and 00185, and 219 of 252 on 00184 (138/157), 00186 (53/64) and the postscript 00187L (28/31); a word that needs a value outside key.tsv, or that drops or changes a letter of the key output, counts as a hole (five words recounted after Brice Dudout's review of PR #3554; the first three files were not recounted by that rule). Before, three reading files: 450 of 467 cipher words read without holes (152/153 on 00182, 166/167 on 00183, 132/147 on 00185). On 17 December 2026, eight holed words were promoted because the blind-read contemporary gloss of the duplicate (00188-00191) gave exactly the values fixed in advance. This followed a pre-registered v2 measurement (NOTES.md section 5). The key file is unchanged.",
     "gaps": [
       {
         "item": "00185: 15 holes in 147 words",
@@ -367,7 +367,7 @@
         "detail": "The gloss on 00188 reads 'zwantzig tausend Mann', and the new page 00184 has 289 under the gloss 'hundert': 290 = tausend is proposed (NOTES.md section 6.4), not in key.tsv yet, not counted."
       },
       {
-        "item": "00184, 00186 and 00187L: 28 of 252 words need a value outside the key",
+        "item": "00184, 00186 and 00187L: 33 of 252 words need a value outside the key, a corrected slip or a letter the key does not give",
         "blocker": "workable",
         "detail": "23 values are proposed in verification_kubafracek/proposed_values.tsv; none is in key.tsv."
       },
@@ -485,15 +485,15 @@
         "translation": "translation_00184.md",
         "language": "de",
         "state": "read in part",
-        "read_share": 0.8981,
+        "read_share": 0.879,
         "cipher_words": 157,
-        "holes": 16,
+        "holes": 19,
         "reading_review": {
           "grade": "B",
           "by": "PR review of #3554 (AI agent, for the maintainers); not a person",
           "reader_kind": "model",
           "date": "2026-12-24",
-          "note": "Coherent German chancery prose through both pages; 16 of 157 cipher words need a value outside the key or a corrected slip, and the gloss of the duplicate gives most of them."
+          "note": "Coherent German chancery prose through both pages; 19 of 157 cipher words need a value outside the key, a corrected slip or a letter the key does not give, and the gloss of the duplicate gives most of them."
         },
         "summary": "Lewenhaupt complains that he gets only assignments on ruined Lithuania and Courland, that there is no fodder at Riga for a hundred horses, and that the Riga magistrate and the provincial governors refuse him help."
       },
@@ -506,15 +506,15 @@
         "translation": "translation_00186.md",
         "language": "de",
         "state": "read in part",
-        "read_share": 0.8594,
+        "read_share": 0.8281,
         "cipher_words": 64,
-        "holes": 9,
+        "holes": 11,
         "reading_review": {
           "grade": "B",
           "by": "PR review of #3554 (AI agent, for the maintainers); not a person",
           "reader_kind": "model",
           "date": "2026-12-24",
-          "note": "One long, complete German sentence of petition and the close; 9 of 64 cipher words need a value outside the key or a corrected slip."
+          "note": "One long, complete German sentence of petition and the close; 11 of 64 cipher words need a value outside the key, a corrected slip or a letter the key does not give."
         },
         "summary": "He begs the King for timely relief of the hard-pressed province and signs, Riga, 7 April 1707."
       },

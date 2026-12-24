@@ -393,7 +393,7 @@
    "technique": [
     "contextual inference"
    ],
-   "what": "Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek): transcribed despatch 019 (8 Mar 1791, 2,439 groups) and decoded it with the 1791 key of this folder and key_K4.tsv of deboli1788, both unchanged: 82.1% of groups in the 1791 key, 98.3% with a value from both. 20 values added in a separate file. 1,285 words: 1,165 marked sure, 80 probable, 40 unread. No clear copy known.",
+   "what": "Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek): transcribed despatch 019 (8 Mar 1791, 2,439 groups) and decoded it with the 1791 key of this folder and key_K4.tsv of deboli1788, both unchanged: 82.1% of groups in the 1791 key, 98.3% with a value from both. 20 values added in a separate file. 1,285 words: 1,165 marked sure, 80 probable, 40 unread. No clear copy known. After Brice Dudout's review of PR #3555, 17 sure words that the decode does not give were marked probable: 1,148 sure (89.3%), 97 probable, 40 unread.",
    "result": "partial"
   },
   {
@@ -550,17 +550,18 @@
     "state": "read in part",
     "language": "pl",
     "transcription": "transcription/zbpop5_019.txt",
-    "decryption": "texts/019_pl.txt",
+    "decryption": "verification_kubafracek/decoded_019.txt",
+    "reading": "texts/019_pl.txt",
     "translation": "texts/019_en.md",
-    "read_share": 0.907,
+    "read_share": 0.893,
     "cipher_words": 1285,
-    "holes": 120,
+    "holes": 137,
     "reading_review": {
      "grade": "B",
      "by": "PR review of #3555 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-24",
-     "note": "Read as Polish: a long, connected political despatch in six numbered points; the argument can be followed throughout, but 40 words are unread and 80 only probable, several of them names. No clear copy to compare with."
+     "note": "Read as Polish: a long, connected political despatch in six numbered points; the argument can be followed throughout, but 40 words are unread and 97 only probable, several of them names. No clear copy to compare with."
     }
    }
   ],
@@ -586,13 +587,13 @@
     "detail": "marked ? in align/; mostly single groups where cipher and decipherment differ"
    },
    {
-    "item": "Despatch 019 (8 Mar): 40 unread and 80 probable words",
+    "item": "Despatch 019 (8 Mar): 40 unread and 97 probable words",
     "blocker": "open-codes",
     "detail": "read on 24 Dec 2026 without a clear copy; aligning despatch 001 with ZbPop 421 item 039 would give more paired values"
    }
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "27 Oct 2026: cipher groups of the five aligned despatches (002, 032, 037, 039, 045) that take a value from the contemporary decipherment, counted in align/*.tsv: 3,044 values + 4 indicators of 3,082 groups (groups_NNN.txt, measured with docs/_check_profile.py --measure). Despatches 001 (2,202 groups) and 003 (first page, 214) are transcribed but not checked against a decipherment and are left out of the documents; the other 100 despatches were listed as a gap. Despatch 019 was read from the cipher on 24 Dec 2026 (1,165 of 1,285 words marked sure) and is not in this count.",
+  "fraction_read_source": "27 Oct 2026: cipher groups of the five aligned despatches (002, 032, 037, 039, 045) that take a value from the contemporary decipherment, counted in align/*.tsv: 3,044 values + 4 indicators of 3,082 groups (groups_NNN.txt, measured with docs/_check_profile.py --measure). Despatches 001 (2,202 groups) and 003 (first page, 214) are transcribed but not checked against a decipherment and are left out of the documents; the other 100 despatches were listed as a gap. Despatch 019 was read from the cipher on 24 Dec 2026 (1,148 of 1,285 words sure) and is not in this count.",
   "parts": [
    {
     "label": "1791 cipher despatches: 5 of 105 transcribed and aligned with the contemporary decipherment (3,048 of 3,082 groups)",

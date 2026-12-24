@@ -157,7 +157,7 @@ reached the same pairing independently. Its `targets/deboli1790/NOTES.md` adds f
   reading on 24 Dec 2026, not yet aligned group by group).
 - Despatch 014 (18 Feb) - blocker: not-attempted; no ZbPop 421 partner found. The undated item 039 belongs to 001, and
   item 003 has only an envelope and scraps.
-- Despatch 019 (8 Mar): 40 unread and 80 probable words of 1,285 - blocker: open-codes; read from the cipher on 24 Dec
+- Despatch 019 (8 Mar): 40 unread and 97 probable words of 1,285 - blocker: open-codes; read from the cipher on 24 Dec
   2026 without a clear copy (last section). Aligning 001 with item 039 would give more paired values.
 - 34 groups of the sample have no place in the decipherment - blocker: open-codes; listed as "?" in `align/`.
 
@@ -191,9 +191,18 @@ Work by Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (K
 pairing with ZbPop 421, both from the work of Oct 2026 above, and `key_K4.tsv` of target `deboli1788` (Brice Dudout), which itself
 extends the key of `deboli1789` (Daniel Bourdeau). Those files are unchanged. No human palaeographer has checked the new reading.
 
-**Result.** The despatch of 8 March 1791 (ZbPop 5, img 0101-0106, code A throughout) is read in substance: 1,285 words, of which 1,165
-are given as sure (90.7%), 80 as probable and 40 are unread. "Sure" is this reader's own mark. No clear copy was found, so the
+**Result.** The despatch of 8 March 1791 (ZbPop 5, img 0101-0106, code A throughout) is read in substance: 1,285 words, of which 1,148
+are given as sure (89.3%), 97 as probable and 40 are unread. "Sure" is this reader's own mark, corrected in review (below). No clear copy was found, so the
 reading has no outside check. Polish text `texts/019_pl.txt`, English `texts/019_en.md`.
+
+**Words marked down in review** (maintainers, 24 Dec 2026, after Brice Dudout's review of PR #3555). The reading had 1,165 sure words (90.7%).
+Seventeen of them are now probable, because the decode does not give them: *woyska*; *Rozenkrantz* (4 places) and the first *Goltz*; *prawa*,
+*prawo*, *Polszcze* and one *Krol*; *1ma*, *2do*, *3tio*, *6to*; *y* twice and *a* once. They are listed with the decode in
+`reading_changes_019.tsv`. The two names have support in the keys: 483 is *kra* in key K4 (12 of 13 places) and 1490 is *tz* at five places
+of the pairs 032, 039 and 045, but the script takes the other values, *iednak* and *by*. Of the 1,148 words left as sure, 1,008 have every
+letter in the decode; in most of the others the code gives the stem or another form and the ending is the reader's (*Pol* for *Polski*, *sposo*
+for *sposobem*, *Dwo* for *Dworem*, *w szawie* for *w Warszawie*). By a strict count, where every supplied letter makes a hole, the share is
+1,008 of 1,285 (78.4%).
 
 **Order of work** (our own record, `verification_kubafracek/hash_log.txt`; SHA-256 there). This NOTES.md, with the values it prints, was
 read first. Image 0101 was transcribed and hashed (6bf33ba5...) before the key tables were opened, then decoded. Images 0102-0106 were

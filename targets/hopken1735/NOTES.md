@@ -107,7 +107,7 @@ His file `hopken_1735_00110_00112L_bare131.tsv` gives, for 22 spans, the groups,
   5 unread. Most probable words need one of the long fitted values again: 1615 *ssadeurs* standing for *ssa* in *dessa* and
   *mesurer*, 1559 as a null inside *emellertid*, *ändskaam* in an unclear word twice. This confirms round 31: the long
   values must be split before bare passages can be counted.
-- Not done: the right page of 00171 and image 00172, the other bare pages (364-365, 370-373).
+- Not done in this round: the right page of 00171 and image 00172, the other bare pages (364-365, 370-373). Done on 24 Dec 2026 (last section).
 
 ## What stays open
 
@@ -134,7 +134,7 @@ two folders stay separate. Revisit if a revised key shows the disagreements are 
 - Image 00170 (3 March 1736): 93 of 101 cipher words read with the frozen key, 6 words each with one code first met there, 2 holes - blocker: open-codes
 - Code values he marks by context only (rare codes shown in brackets in `avkodning_1735_nov17.txt`) - blocker: open-codes
 - Image 00171 left page (round 37): 44 read of 61 cipher words with the frozen key, 12 probable (long fitted values), 5 unread (3 codes not in the key) - blocker: open-codes
-- The rest of volume I/9/20: paged in round 37 (glossed and bare pages listed there); 00171R, 00172, 00364-365, 00370-373 bare and not transcribed, the glossed pages not used to extend the key - blocker: not-attempted
+- The rest of volume I/9/20: paged in round 37 (glossed and bare pages listed there); 00171R, 00172, 00364-365 and 00370R-372L were transcribed and decoded on 24 Dec 2026 (last section); still not done: the clear pages of letter B, the other glossed pages, and a trial of the 100 added values on another page - blocker: not-attempted
 - Whether the key of this volume continues into R0003582 (58 of 122 shared groups agree) - blocker: no-key-material
 - Transcription not compared with the images by a person - blocker: needs-physical-access
 
@@ -207,8 +207,9 @@ B +5.60). The letters model is a small one built from the clear Swedish of these
   later suggestion 1684 = fred (round 28) falls with it: on 170 the gloss has "perpetuelle alliancen".
 - The same reader read the gloss, knowing the reading, so a doubtful gloss word may have been seen as agreeing.
 
-**Additions** (`additions.py`, `key_additions.tsv`; the frozen key file is untouched): 101 values, 62 for codes not in the key, 39 changed or
-shortened (1615 ss, 1616 rt, 1675 am ...). 42 are used in at least two different words under the gloss, 57 in one, and 1 (1361) has
+**Additions** (`additions.py`, `key_additions.tsv`; the frozen key file is untouched): 100 values, 61 for codes not in the key, 39 changed or
+shortened (1615 ss, 1616 rt, 1675 am ...). (The script
+prints 101 and 62: it also counts 1014 = tt, which no word of the reading uses.) 42 are used in at least two different words under the gloss, 57 in one, and 1 (1361) has
 no gloss. Of the 507 words of the corrected reading (`reading_v2.txt`):
 
 | | words | frozen key | with additions | irregular |
@@ -220,6 +221,12 @@ no gloss. Of the 507 words of the corrected reading (`reading_v2.txt`):
 The additions were made from these pages, so the last figures are no test. The same values shuffled among their codes give 1.1 further words
 on average (at most 12 in 200 shuffles), against 140. The irregular words are abbreviations (*ambassadeur* as 1675 1457 1615), letters
 behind a group, and slips that both copies share (*obligera* with 1118 *wi*, *till* with 1338 *ker*).
+
+**Check against `hopken1739/key.tsv`** (maintainers, 24 Dec 2026, proposed by Brice Dudout in the review of PR #3553). That table comes from
+the French gloss of another volume (R0003582). It has 47 of the 100 codes, and 27 of these have exactly the same value (1684 = *alliance*
+among them); the same values shuffled among the 47 codes agree at most 5 times in 1,000 shuffles (mean 0.7). Of the 20 codes marked *confirmed*
+there, 17 agree; 1656 (*fri*, there *le*), 1674 (*tret*, there *tre*) and 1695 (*sy*, there *fi*) do not. So the additions as a whole have
+support from outside these pages; it does not prove each single value.
 
 **Texts.** `letter_A_1736_sv.txt` and `_en.txt`: letter A whole; 170 and 171L there come from the gloss and clear text of the glossed copy, read
 once. It fills the holes of rounds 28 and 37 (170: *wördnad*, *hyser*, *bedt*;

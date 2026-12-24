@@ -466,10 +466,10 @@
   "verification": [
    "key confirms"
   ],
-  "fraction_read": 0.388889,
+  "fraction_read": 0.37963,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "12 notices, 42 of 108 cipher words exact in the replay (391/396 units, 7 open codes). 5568, 5574 and 5577 (#3558) are decoded, not read (2/10, 1/9, 1/9 exact); in them the M.B. initials are bracketed. Each bracketed word counts as a hole, except the `M.B.` signature initials, which the replay counts as read (9 words; 25/80 if they are counted as holes).",
+  "fraction_read_source": "12 notices, 41 of 108 cipher words exact in the replay (390/396 units, 7 open codes). 5568, 5574 and 5577 (#3558) are decoded, not read (2/10, 1/9, 0/9 exact); in them the M.B. initials are bracketed. Each bracketed word counts as a hole, except the `M.B.` signature initials, which the replay counts as read (9 words; 25/80 if they are counted as holes).",
   "key_file": "key.tsv",
   "key_evidence": "Published tables linked in NOTES.md. The key file lists only the signs encountered.",
   "provenance": "mixed",
@@ -733,9 +733,9 @@
     "language": "fr",
     "state": "decoded, not read",
     "cipher_words": 9,
-    "holes": 8,
-    "read_share": 0.111111,
-    "summary": "Still [open word] long week; adore you [deeply?]; received letter; M. B. M. B."
+    "holes": 9,
+    "read_share": 0.0,
+    "summary": "Another [open word] long week; adore you [deeply?]; received letter; M. B. M. B."
    }
   ],
   "gaps": [
@@ -752,7 +752,7 @@
    {
     "item": "1880 notices (5568, 5574, 5577): open signs i and l plus telegraphic expansions",
     "blocker": "open-codes",
-    "detail": "Signs i (5x across 5568/5574/5577, contextually consistent with o in mois/toujours/fort) and l (1x in 5577) are left open in key.tsv and bracketed in reading.txt alongside abbreviated expansions."
+    "detail": "Signs i (6x: three in 5568, two in 5574, one in 5577; o would fit mois, toujours, noms and fort) and l (1x in 5577) are left open in key.tsv, against Reinhard's i = g and l = h, which give no French, and bracketed in reading.txt alongside abbreviated expansions."
    }
   ]
  }

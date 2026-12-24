@@ -86,7 +86,7 @@
     "source": "The report quoted in the telegram stands in clear on f. 364 (contributor)."
    },
    "length": {
-    "tokens": 21,
+    "tokens": 22,
     "distinct": "unknown",
     "unit": "code groups",
     "measured": true,
@@ -203,7 +203,7 @@
   "summary": "Code 2500 of the German Foreign Office, a five-figure code book without encipherment, used inside clear German; a leading zero is dropped.",
   "symbol_kind": "digits",
   "word_division": "none",
-  "distinct_symbols": 86,
+  "distinct_symbols": 87,
   "diacritics": {
    "used": false
   },
@@ -265,7 +265,7 @@
    "technique": [
     "other"
    ],
-   "what": "Review: script rerun, four published values compared with the cited pages (all agree), groups recounted by the read bar: 100 of 123.",
+   "what": "Review: script rerun, four published values compared with the cited pages (all agree), groups recounted by the read bar: 100 of 123. After Brice Dudout's review the seven groups whose digits were changed to fit the expected text count as open, and group 37435 (f. 377) was added to the transcription: 93 of 124.",
    "result": "worked"
   }
  ],
@@ -286,13 +286,13 @@
    {
     "who": "bourdeau",
     "role": "new cipher",
-    "note": "Catalogue entry 12025 and the first transcription.",
+    "note": "Catalogue entry 12025 and the first transcription of the 123 groups (research/hunt_2026-12-22/nara_242/messages.json, copied in msgs_12025.json).",
     "date": "2026-12-22"
    },
    {
     "who": "lasry",
     "role": "key or decipherment used",
-    "note": "Code 2500 and Code 18470, The WWI Cipher Repository."
+    "note": "The published values of Code 2500 and Code 18470, The WWI Cipher Repository (ww1ciphers.com)."
    },
    {
     "who": "hatai",
@@ -304,9 +304,14 @@
   "key_file": "confirmed_vocab_12025.json",
   "gaps": [
    {
-    "item": "23 groups without a sure published value",
+    "item": "24 groups without a sure published value",
     "blocker": "open-codes",
-    "detail": "14 have a proposed word, 4 are garbles, 5 are not read."
+    "detail": "15 have a proposed word (one of them 37435), 4 are garbles, 5 are not read."
+   },
+   {
+    "item": "7 groups whose digits were changed on a second look at the film (5805, 1507?, 10436?, 36713?, 35423, 21842, 26721)",
+    "blocker": "workable",
+    "detail": "Changed with the expected text in view; to be read on frames 377 and 384 by someone who does not have that text in view."
    }
   ],
   "texts": [
@@ -366,16 +371,16 @@
     "translation": "translation.md",
     "language": "de",
     "state": "read in part",
-    "read_share": 0.714,
-    "cipher_words": 21,
-    "holes": 6,
+    "read_share": 0.591,
+    "cipher_words": 22,
+    "holes": 9,
     "summary": "A mine plan was lost with an aircraft near Cape Fener and has not fallen into enemy hands.",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #3568 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-24",
-     "note": "The sense holds with the clear German around it; 6 of 21 groups are open or garbled and are marked."
+     "note": "The sense holds with the clear German around it; 9 of 22 groups are open, garbled or read with changed digits, and are marked."
     }
    },
    {
@@ -388,16 +393,16 @@
     "translation": "translation.md",
     "language": "de",
     "state": "read in part",
-    "read_share": 0.704,
+    "read_share": 0.519,
     "cipher_words": 27,
-    "holes": 8,
+    "holes": 13,
     "summary": "The air station at Xanthi reports a mine barrier found between Cape Fener and the Apostoli Rocks.",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #3568 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-24",
-     "note": "The sense holds with the clear German around it; 8 of 27 groups are open or garbled and are marked."
+     "note": "The sense holds with the clear German around it; 13 of 27 groups are open, garbled or read with changed digits, and are marked; the clear copy on f. 362 confirms the sense."
     }
    },
    {
@@ -448,9 +453,9 @@
   ],
   "notes": "No image in the repository.",
   "key_evidence": "The code is published from other telegrams; the same values give a telegram whose clear copy survives.",
-  "fraction_read": 0.813,
+  "fraction_read": 0.75,
   "fraction_read_method": "measured",
   "fraction_read_unit": "tokens",
-  "fraction_read_source": "decryption.txt: 100 of 123 groups have a published value."
+  "fraction_read_source": "decryption.txt: 93 of 124 groups have a published value for the digits as first transcribed; seven more have one only after their digits were changed."
  }
 }

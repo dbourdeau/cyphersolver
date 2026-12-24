@@ -2,6 +2,7 @@
 """Independent mechanical replay of the four 55-letter Schleswig-Holstein triangular transposition telegrams (cat. 647)."""
 import json
 import os
+import re
 
 DIVIDED = False
 POLYPHONY = {}
@@ -11,12 +12,29 @@ SOURCES = {
     "reading": "reading.md",
 }
 
-CASES = [
-    ("TG1", "0931276845", "ZASUGRNGSELNHETNLLUITDSEEOCBAUAMTXUDBNANNEUFXSPSRRUDLTH", "ZURGROSSENSTUNDEHALSUNDBEINBRUCHUNDXGLATTENSTAPELLAUFMX", set()),
-    ("TG2", "1093276548", "BXLTULBEEILRKSHGUNRINLSAEDIAKNRLTUUAMMBCEEIKOBIUEEDUIFS", "LIBSTEKLEINEFRAUBINSOGLUKLICHUDANKBARESLEBEMURXUDIEMUTI", {42, 43}),
-    ("TG3", "2193076458", "RSLONZESPHGSGFTHIAABSANSSEUTALILRRFATFHEUEELDAURFHUSSEO", "BISHERAHNUNGSLOSFEINDASSALLESGUTSEHRSTOLZAUFTAPFEREFRAU", {49}),
-    ("TG4", "1590276348", "CETJNRFLUUKIEIBDIHVDAARDVEIMENRNMLLEINRRHVOIHOROXEIEOFE", "KLEINEBLONDEFRAUNOCHVILEJAHREMITDIRVILEFROHEMURXEVONDIR", {36}),
-]
+HERE = os.path.dirname(os.path.abspath(__file__))
+
+
+def _tagged(name):
+    """{telegram: letters} from the lines "TGn: ..." of a text file."""
+    with open(os.path.join(HERE, name), encoding="utf-8") as f:
+        return {m[1]: m[2].replace(" ", "") for m in re.finditer(r"^(TG\d): (.+?)\s*$", f.read(), re.M)}
+
+
+def _cases():
+    """(telegram, key, letters sent, plaintext, marked positions), read from transcription.txt, key.tsv and decryption.txt."""
+    sent, plain = _tagged("transcription.txt"), _tagged("decryption.txt")
+    out = []
+    with open(os.path.join(HERE, "key.tsv"), encoding="utf-8") as f:
+        for line in f.read().splitlines()[1:]:
+            tid, _date, key, _algorithm, errors = line.split("\t")
+            m = re.match(r"pos (\d+)(?:-(\d+))?", errors)
+            marked = set(range(int(m[1]), int(m[2] or m[1]) + 1)) if m else set()
+            out.append((tid, key, sent[tid], plain[tid], marked))
+    return out
+
+
+CASES = _cases()
 
 
 def _order_coords(key_str):

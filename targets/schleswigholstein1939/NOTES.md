@@ -7,6 +7,10 @@ Status: no write-up (already solved by Ilia Slovesnyi, 26 Oct 2026; nothing adde
 - **Cipher System**: 10-row triangular transposition (55 cells) keyed by a 10-digit permutation (`0..9`): columns are read in digit order `0->9` and rows within each column in left-to-right key digit order.
 - **Replay Result**: Independent implementation in `replay.py` reproduces 216/220 letters exactly (TG1: 55/55; TG2: 53/55; TG3: 54/55; TG4: 54/55) with 0.0% unmarked diff once the 4 documented transmission errors are marked.
 
+- **Period decryptions**: Kathe Dabis's handwritten plaintexts of telegrams 2, 3 and 4 survive on the forms, according to Slovesnyi's README; for telegram 1 there is none, and it was first read by Slovesnyi. We did not see the forms.
+- **Words**: the four plaintexts have 50 groups between spaces (12, 14, 11 and 13); without the separator `X` and the final `M X` of telegram 1 they are 47 words.
+- `replay.py` reads the key, the telegrams and the plaintexts from `key.tsv`, `transcription.txt` and `decryption.txt` since the review of PR #3571 (Brice Dudout); before, they were written in the script. The result is the same. `SHA256SUMS.txt` is the contributor's list and was not changed; `NOTES.md`, `profile.json`, `replay.py` and `translation.md` were edited after it.
+
 ## 2. Control Test
 - `control.py` (5,000 random 10-digit key permutations across all 4 telegrams): `5000-trial random permutation control: real=60.83, mean=18.41, sd=3.47, beats=0/5000, z=12.22`.
 

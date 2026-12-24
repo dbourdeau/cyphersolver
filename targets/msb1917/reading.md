@@ -1,6 +1,6 @@
 # Reading
 
-From PR #3568 (roiponn). The groups are set into the clear German of the telegrams. [?x] = no published value: from the alphabetical place, the clear copy or the context. [x] in no. 105 = lost in the binding and supplied from the clear copy on frame 362. A number in brackets = a group not read.
+From PR #3568 (roiponn). The groups are set into the clear German of the telegrams. [?x] = no published value: from the alphabetical place, the clear copy or the context. [x] in no. 105 = lost in the binding and supplied from the clear copy on frame 362. A number in brackets = a group not read. {x} = a published value, but for a group whose digits were changed on a second look at the film with the expected text in view (seven groups; counted as open).
 
 ## nara242-102: No. 383, 13 April 1917, f. 345
 
@@ -12,11 +12,11 @@ Telegramm 30/III.17. An Marineattaché Sofia. I. Erbitte Auskunft über Standort
 
 ## nara242-104: No. 315, 29 March 1917, f. 377
 
-An Marine-Attaché Sofia. Für Admiralstab, S.K. Türkei und V.O. II. bulg. Armee. Minenplan Dedeagatsch und [?Porto] [?Lagos] mit Flugzeug verloren. Flugstation drahtet: "[?Trümmer], Flugmaschine bei Kap Fener [04263] [11453]. Minenplan also keineswegs in Feindes Hand geraten." X. bulg. Division benachrichtigt: beabsichtige Minen [03172] [39296] legen, wenn kein Gegenbefehl. — M.S.B. Nr. 315.
+An Marine-Attaché Sofia. Für Admiralstab, S.K. Türkei und V.O. II. bulg. Armee. Minenplan {Dedeagatsch} und [?Porto] [?Lagos] mit Flugzeug verloren. Flugstation drahtet: "[?Trümmer], Flugmaschine bei Kap Fener [04263] [11453]. Minenplan also {keineswegs} in Feindes Hand geraten." X. bulg. Division benachrichtigt: beabsichtige Minen [03172] [39296] legen, wenn kein Gegenbefehl. — M.S.B. Nr. 315.
 
 ## nara242-105: T. 1102, received 24 March 1917, f. 384
 
-Sonderkommando Türkei teleg.: Die Flugstation [Xanthi] meldet: Zwischen Kap Fener und [...] [?stol]i [?rock(s)] Minen[sperre] in [cirka ← garbled 41919] eine halbe [Seemeile ← garbled 14178] [Ausdehnung] [?parallel] der Küste gefunden, ungefähr [durch] Flugmaschine festgestellt: Lage 40 [Grad] 55 [?Minuten] Nord und [25] Grad 15 [?Minuten] [Ost ← garbled 38694]. — Arnim T. 1102.
+Sonderkommando Türkei teleg.: Die Flugstation [Xanthi] meldet: Zwischen {Kap} {Fen}er und [...] [?stol]i [?rock(s)] Minen[sperre] in [cirka ← garbled 41919] {eine} {halbe} [Seemeile ← garbled 14178] [Ausdehnung] [?parallel] der Küste gefunden, ungefähr [durch] Flugmaschine {festgestellt}: Lage 40 [Grad] 55 [?Minuten] Nord und [25] Grad 15 [?Minuten] [Ost ← garbled 38694]. — Arnim T. 1102.
 
 ## nara242-106: T. 949, 11 March 1917, f. 399
 

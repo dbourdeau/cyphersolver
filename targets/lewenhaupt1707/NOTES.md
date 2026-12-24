@@ -1,6 +1,6 @@
 # Paleographic, Structural, and Cryptographic Notes (`lewenhaupt1707`)
 
-Status: read in part, open avenues (674/719 cipher words read, 93.7 %, on 24 December 2026: 450/467 on 00182, 00183 and 00185 after the gloss pass of 17 December, and 224/252 on 00184, 00186 and the postscript 00187L, section 6).
+Status: read in part, open avenues (669/719 cipher words read, 93.0 %, on 24 December 2026: 450/467 on 00182, 00183 and 00185 after the gloss pass of 17 December, and 219/252 on 00184, 00186 and the postscript 00187L, section 6).
 
 ## 1. Archival Context and Transparency on `00187R`–`00190`
 
@@ -96,7 +96,7 @@ The blind gloss readings of the duplicate contradict three probable values of se
 
 - 00185: 15 holes in 147 words after the gloss pass of 17 December 2026 (section 5); section 6 proposes `682` = will, `442` = allezeit and `632` = printz (this last against section 5.4) and closes every hole but `57` - blocker: workable; the values are not in `key.tsv`, and the decision is left to the original contributor and the maintainers.
 - 00183: unattested code 290 (gloss on `00188`: `zwantzig tausend Mann`; section 6.4 proposes *tausend*; not in `key.tsv`, so not counted). The blotted group is resolved (section 5.3) - blocker: workable.
-- 00184 (16 of 157 words), 00186 (9 of 64) and the postscript 00187L (3 of 31): 28 words need a value outside the key or a corrected slip - blocker: workable; 23 values are proposed in `verification_kubafracek/proposed_values.tsv` (section 6.4).
+- 00184 (19 of 157 words), 00186 (11 of 64) and the postscript 00187L (3 of 31): 33 words need a value outside the key, a corrected slip, or a letter the key does not give - blocker: workable; 23 values are proposed in `verification_kubafracek/proposed_values.tsv` (section 6.4).
 - Human check of the digits of all six files against the scan - blocker: workable; all transcribers were AI sessions (98.82% agreement on 00185, 6 positions masked `?`).
 
 ## Escalation
@@ -127,13 +127,17 @@ Added by KubaFracek with Claude (Anthropic) through Claude Code, directed by Jak
 
 | Page | Groups | In the frozen key | Words sure | Words probable | Unread |
 |---|---:|---:|---:|---:|---:|
-| 00184 | 532 | 518 (97.4%) | 141 | 16 | 0 |
-| 00186 | 231 | 224 (97.0%) | 55 | 9 | 0 |
+| 00184 | 532 | 518 (97.4%) | 138 | 19 | 0 |
+| 00186 | 231 | 224 (97.0%) | 53 | 11 | 0 |
 | 00187 left | 89 | 87 (97.8%) | 28 | 3 | 0 |
 
-"Sure" = the frozen key alone gives the word. "Probable" = the word needs a value from `proposed_values.tsv` or a clerk's slip put right, even where the gloss gives the word. Word by word: `words.tsv`. Word division is ours.
+"Sure" = the frozen key alone gives the word, apart from spelling (umlaut, u/v, i/j and ij, one or two consonants, word division). "Probable" = the word needs a value from `proposed_values.tsv` or a clerk's slip put right, even where the gloss gives the word, or the key gives other letters than the word. Word by word: `words.tsv`. Word division is ours.
 
 Control: the share of decoded letters covered by words of five or more letters from `verification/lexicon_de_v1.txt` is 0.6301 with the frozen key; 200 shuffled keys (seed 20261224) reach at most 0.5426, mean 0.3735, 0/200 at or above. The gap is small because the values are syllables and whole words, so shuffled keys also make German words. The measure was chosen after the text had been read.
+
+Recount after Brice Dudout's review of PR #3554 (24 December 2026, maintainers): five words counted as sure differ from the key output by a dropped or changed letter and are now probable: *aller* (`440 32` = allen-r), *difficultät* (`89` = chu) and *gleicher* (`16 20 12 18 44 32` = g-l-e-i-ch-r) on 00184, *allergnädigsten* and *allerdemütigst* (allen-r again) on 00186. Before: 141 and 55 sure, 224 of 252 with the postscript; now 138 and 53, 219 of 252. Four readings now keep the spelling of the cipher (*hiher*, *hisiger*, *völlich*, *noth*); they had *hieher*, *hiesiger*, *völlig*, *noht*.
+
+`440` is probably *alle*, not *allen*: it stands before `59` (n) in *allen*, before `32` (r) in *aller*, and alone for *alle* on 00185 (line 14, "alle übrige Regimenter"). The key is not changed. The older files 00182, 00183 and 00185 were not recounted by this rule; at least *alle* on 00185 would become a hole there.
 
 ### 6.3 Collation with the duplicate (00189-00191)
 Script: `check.py`; all differences with a verdict from both images: `collation.tsv`.

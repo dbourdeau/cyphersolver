@@ -5,6 +5,6 @@ Brackets as in `reading_00184.md`.
 
 ## Reading
 
-*P. S. auß Obigen können Ewr. Königl. Maytt. also allergnädigst ersehen, daß* die {höchste} noht {mich} bisher in Riga aufgehalten; nunmehro aber werde ich, sobald die Düna *vom* eise rein und passabel sein wird, in wenig tagen {mich} zu die feldtrouppen wieder verfügen.
+*P. S. auß Obigen können Ewr. Königl. Maytt. also allergnädigst ersehen, daß* die {höchste} noth {mich} bisher in Riga aufgehalten; nunmehro aber werde ich, sobald die Düna *vom* eise rein und passabel sein wird, in wenig tagen {mich} zu die feldtrouppen wieder verfügen.
 
 *Adam Lewenhaupt*

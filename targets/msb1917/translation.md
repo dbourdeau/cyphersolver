@@ -1,6 +1,6 @@
 # English translation
 
-From PR #3568 (roiponn). [?x] and numbers in brackets as in reading.md.
+From PR #3568 (roiponn). [?x], {x} and numbers in brackets as in reading.md.
 
 ## nara242-102: No. 383, 13 April 1917, f. 345
 
@@ -12,11 +12,11 @@ Telegram 30 March 1917. To Naval Attaché Sofia. I. Request information on the l
 
 ## nara242-104: No. 315, 29 March 1917, f. 377
 
-To Naval Attaché Sofia. For Admiralty Staff, Special Detachment Turkey and Liaison Officer II Bulgarian Army. Mine plan for Dedeagatsch and [?Porto] [?Lagos] lost with aircraft. Air station wires: "[?Wreckage], aircraft [04263] [11453] near Cape Fener. Mine plan therefore in no way fallen into enemy hands." X Bulgarian Division notified: intend to lay mines [03172] [39296], if no counter-order. — M.S.B. No. 315.
+To Naval Attaché Sofia. For Admiralty Staff, Special Detachment Turkey and Liaison Officer II Bulgarian Army. Mine plan for {Dedeagatsch} and [?Porto] [?Lagos] lost with aircraft. Air station wires: "[?Wreckage], aircraft [04263] [11453] near Cape Fener. Mine plan therefore {in no way} fallen into enemy hands." X Bulgarian Division notified: intend to lay mines [03172] [39296], if no counter-order. — M.S.B. No. 315.
 
 ## nara242-105: T. 1102, received 24 March 1917, f. 384
 
-Special Detachment Turkey telegraphs: Air station [Xanthi] reports: Between Cape Fener and [...] [?Apostoli] [?Rocks] a mine [barrage] of [about ← garbled 41919] one half [nautical mile ← garbled 14178] [extent] found [?parallel] to the coast; approximate position established [by] aircraft: 40° 55' North and [25]° 15' [East ← garbled 38694]. — Arnim T. 1102.
+Special Detachment Turkey telegraphs: Air station [Xanthi] reports: Between {Cape} {Fen}er and [...] [?Apostoli] [?Rocks] a mine [barrage] of [about ← garbled 41919] {one} {half} [nautical mile ← garbled 14178] [extent] found [?parallel] to the coast; approximate position {established} [by] aircraft: 40° 55' North and [25]° 15' [East ← garbled 38694]. — Arnim T. 1102.
 
 ## nara242-106: T. 949, 11 March 1917, f. 399
 

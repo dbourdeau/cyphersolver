@@ -1,6 +1,6 @@
 # Minensonderkommando Bulgarien — Six Mixed Telegrams (January–April 1917, Catalogue #12025)
 
-Status: in progress. By the published code values 100 of 123 groups (81.3%) are read. Nos. 383, 319 and 60 are read (two, one and two groups open, under the floor for short texts); Nos. 315, T. 1102 and T. 949 are read in part. T. 1102 also survives in clear on frame 362.
+Status: in progress. 93 of 124 groups (75.0%) are read: they have a published value for the digits as first transcribed. Nos. 383, 319 and 60 are read (two, one and two groups open, under the floor for short texts); Nos. 315, T. 1102 and T. 949 are read in part. T. 1102 also survives in clear on frame 362.
 Method: read after matching with key from external sources (Code 2500, published by George Lasry on ww1ciphers.com).
 Catalogue: 12025.
 
@@ -10,8 +10,10 @@ Catalogue: 12025.
 
 - `verify_12025.py` runs and gives the counts below.
 - Four of the 64 published values were compared with the message pages they cite (01168, 15075, 26729 and, through Code 18470, 01470): all four agree.
-- A group is read here only when the published book gives its value. The groups marked BRACKETED, PT_CORROB, GARBLE_CORR and UNRESOLVED (23 of 123) are open; their words in the reading are marked. So the "TOTAL SOLVED" line of the table below is an upper figure, not the share read.
-- Seven groups were read again on the film with the code or the clear copy in view (see Transcription doubts); without them 93 groups are read.
+- A group is read here only when the published book gives its value for the digits on the film. The groups marked BRACKETED, PT_CORROB, GARBLE_CORR and UNRESOLVED (23 of 123) are open; their words in the reading are marked. So the "TOTAL SOLVED" line of the table below is an upper figure, not the share read.
+- Seven groups marked CONFIRMED had their digits changed on a second look at the film, with the code or the clear copy in view: 5805 and 1507? in No. 315; 10436?, 36713?, 35423, 21842 and 26721 in T. 1102 (10436 to 10925 changes three digits). They were chosen to fit the expected text, so they count as open until someone reads them on the frames without that text (changed after Brice Dudout's review of PR #3568; before, 100 of 123 groups were counted). Their words stand in { } in the reading.
+- Group 37435 (f. 377, line 4), used for *Porto*, was missing from the transcription. It is now in `transcription.txt` and counts as open: no message page is cited for its value. `msgs_12025.json` and the script keep the 123 groups of the first transcription.
+- Groups read: No. 383 20 of 22, No. 319 11 of 12, No. 315 13 of 22, T. 1102 14 of 27, T. 949 14 of 18, No. 60 21 of 23.
 - Nineteen groups of T. 1102 have a published value, and each fits the clear copy as the contributor gives it. Five of them were read again on the film with that copy in view, so 14 are an independent check of the key.
 - Not checked: the film frames.
 
@@ -108,12 +110,12 @@ False-friend dictionary collisions from telegraph garbles (`09470`, `41919`) and
 
 ---
 
-### 3. `nara242-104` — No. 315 (29 March 1917, Frame 377) — **Read in part (15/21 groups)**
+### 3. `nara242-104` — No. 315 (29 March 1917, Frame 377) — **Read in part (13/22 groups)**
 - **Source**: [NARA NAID 336084781, frame 377](https://catalog.archives.gov/id/336084781?objectPage=377) (*M.S.B. to Marine-Attaché Sofia, for Admiralstab, S.K. Türkei & V.O. II. bulg. Armee*)
 - **German Reading**:
-  > An Marine-Attaché Sofia. Für Admiralstab, S.K. Türkei und V.O. II. bulg. Armee. Minenplan Dedeagatsch und [?Porto] [?Lagos] mit Flugzeug verloren. Flugstation drahtet: "[?Trümmer], Flugmaschine bei Kap Fener [04263] [11453]. Minenplan also keineswegs in Feindes Hand geraten." X. bulg. Division benachrichtigt: beabsichtige Minen [03172] [39296] legen, wenn kein Gegenbefehl. — M.S.B. Nr. 315.
+  > An Marine-Attaché Sofia. Für Admiralstab, S.K. Türkei und V.O. II. bulg. Armee. Minenplan {Dedeagatsch} und [?Porto] [?Lagos] mit Flugzeug verloren. Flugstation drahtet: "[?Trümmer], Flugmaschine bei Kap Fener [04263] [11453]. Minenplan also {keineswegs} in Feindes Hand geraten." X. bulg. Division benachrichtigt: beabsichtige Minen [03172] [39296] legen, wenn kein Gegenbefehl. — M.S.B. Nr. 315.
 - **English Translation**:
-  > To Naval Attaché Sofia. For Admiralty Staff, Special Detachment Turkey and Liaison Officer II Bulgarian Army. Mine plan for Dedeagatsch and [?Porto] [?Lagos] lost with aircraft. Air station wires: "[?Wreckage], aircraft [04263] [11453] near Cape Fener. Mine plan therefore in no way fallen into enemy hands." X Bulgarian Division notified: intend to lay mines [03172] [39296], if no counter-order. — M.S.B. No. 315.
+  > To Naval Attaché Sofia. For Admiralty Staff, Special Detachment Turkey and Liaison Officer II Bulgarian Army. Mine plan for {Dedeagatsch} and [?Porto] [?Lagos] lost with aircraft. Air station wires: "[?Wreckage], aircraft [04263] [11453] near Cape Fener. Mine plan therefore {in no way} fallen into enemy hands." X Bulgarian Division notified: intend to lay mines [03172] [39296], if no counter-order. — M.S.B. No. 315.
 - **Historical & Archival Note**: On the right-hand page of frame 377 (*Seeflugstation Xanthi N 264 / 311, 28.III.17*) and on frame 364 (*p. 70*), the quoted plaintext reads: *"Trümmer des vermissten Flugzeuges bei Kap Fener angetrieben, Minenplan also auf keinen Fall in Feindeshand geraten"* (noting tests showed the chart sank within 30 minutes and its ink blurred). On frame 377 line 4, HD contrast enhancement reveals faint `37435` (`Porto`, via `18470:01815`) between `und` and `43608` (`Lagos`), omitted from the initial transcription. Reply on frame 369 (*Arnim T. 1213*) leaves laying to the X Bulgarian Division / II Army as a tactical matter.
 - **Line-by-Line Decryption (Unedited Key Output)**:
 
@@ -143,14 +145,14 @@ False-friend dictionary collisions from telegraph garbles (`09470`, `41919`) and
 
 ---
 
-### 4. `nara242-105` — T. 1102 (received 24 March 1917, Frame 384) — **Read in part (19/27 groups); clear copy on frame 362**
+### 4. `nara242-105` — T. 1102 (received 24 March 1917, Frame 384) — **Read in part (14/27 groups); clear copy on frame 362**
 - **Source**: [NARA NAID 336084781, frame 384](https://catalog.archives.gov/id/336084781?objectPage=384) (*Arnim, Sofia, relaying Sonderkommando Türkei telegram to M.S.B.*)
 - **Archival Plaintext Counterpart (Frame 362, *Konstantinopel, 21.III.1917, B.Nr. 1646, p. 72*)**:
   > *"Für M.S.B. Seflugstation Xanthi meldet: Zwischen Kap Fener und Apostoli Rocks Minensperre in cirka 1/2 sm Ausdehnung parallel der Küste gefunden. Ungefähr durch Flugzeug festgestellte Lage 40.55 nord und 25.15 ost. Sonderkommando"*
 - **German Reading** *(left-margin binding-occluded groups restored from visible digits + f362 plaintext shown in brackets)*:
-  > Sonderkommando Türkei teleg.: Die Flugstation [Xanthi] meldet: Zwischen Kap Fener und [...] [?stol]i [?rock(s)] Minen[sperre] in [cirka ← garbled 41919] eine halbe [Seemeile ← garbled 14178] [Ausdehnung] [?parallel] der Küste gefunden, ungefähr [durch] Flugmaschine festgestellt: Lage 40 [Grad] 55 [?Minuten] Nord und [25] Grad 15 [?Minuten] [Ost ← garbled 38694]. — Arnim T. 1102.
+  > Sonderkommando Türkei teleg.: Die Flugstation [Xanthi] meldet: Zwischen {Kap} {Fen}er und [...] [?stol]i [?rock(s)] Minen[sperre] in [cirka ← garbled 41919] {eine} {halbe} [Seemeile ← garbled 14178] [Ausdehnung] [?parallel] der Küste gefunden, ungefähr [durch] Flugmaschine {festgestellt}: Lage 40 [Grad] 55 [?Minuten] Nord und [25] Grad 15 [?Minuten] [Ost ← garbled 38694]. — Arnim T. 1102.
 - **English Translation**:
-  > Special Detachment Turkey telegraphs: Air station [Xanthi] reports: Between Cape Fener and [...] [?Apostoli] [?Rocks] a mine [barrage] of [about ← garbled 41919] one half [nautical mile ← garbled 14178] [extent] found [?parallel] to the coast; approximate position established [by] aircraft: 40° 55' North and [25]° 15' [East ← garbled 38694]. — Arnim T. 1102.
+  > Special Detachment Turkey telegraphs: Air station [Xanthi] reports: Between {Cape} {Fen}er and [...] [?Apostoli] [?Rocks] a mine [barrage] of [about ← garbled 41919] {one} {half} [nautical mile ← garbled 14178] [extent] found [?parallel] to the coast; approximate position {established} [by] aircraft: 40° 55' North and [25]° 15' [East ← garbled 38694]. — Arnim T. 1102.
 - **Line-by-Line Decryption (Unedited Key Output)**:
 
 | Raw group | Checked code | 18470 | Key output (unedited) | Tier |
@@ -278,6 +280,8 @@ False-friend dictionary collisions from telegraph garbles (`09470`, `41919`) and
 - 03172 and 39296 (frame 377) - blocker: open-codes; no published value
 - 09470 (frame 399) - blocker: open-codes; the value *wunderlich* makes no sense where a number of mines is needed
 - 14 groups with a proposed word (42025, 15881, 16005, 43608, 19451, 31530, 01351, 03433, 35006 twice, 36202, 29054, 26696, 02776) - blocker: open-codes; the words come from the alphabet, the clear copy or the file index
+- 5805, 1507? (frame 377, lines 4 and 7), 10436?, 36713?, 35423, 21842, 26721 (frame 384, lines 3, 5 and 7) - blocker: workable; digits changed to fit the expected text; they need a reading on the frames by someone who does not have that text in view
+- 37435 (frame 377, line 4) - blocker: workable; faint; *Porto* is proposed through Code 18470 group 01815, with no message page cited
 - 14178, 41919, 37292 and 38694 - blocker: open-codes; garbled in the telegram
 
 ## Escalation
@@ -295,7 +299,7 @@ False-friend dictionary collisions from telegraph garbles (`09470`, `41919`) and
 
 ## Credit
 
-Kosuke Hatai (roiponn), with Gemini models: identification of the code, second look at the film, reading and translation, PR #3568 and issue #3563. George Lasry: Code 2500 and Code 18470, [The WWI Cipher Repository](https://www.ww1ciphers.com/code/2500). Catalogue entry and first transcription: the maintainers' sweep of December 2026.
+Kosuke Hatai (roiponn), with Gemini models: identification of the code, second look at the film, reading and translation, PR #3568 and issue #3563. George Lasry: Code 2500 and Code 18470, [The WWI Cipher Repository](https://www.ww1ciphers.com/code/2500). Catalogue entry and first transcription of the 123 groups: Daniel Bourdeau, sweep of December 2026 (`research/hunt_2026-12-22/nara_242/messages.json`; `msgs_12025.json` is an exact copy of six of its records).
 
 ## Tools & Independent Audit
 - **Tools used**: AI assistance (Gemini models for cryptanalysis, manuscript inspection, and independent adversarial audit), pure Python 3 standard library (`verify_12025.py`), and macOS `sips` for lossless HD crop and gamma contrast enhancement of NARA TIF scans.
