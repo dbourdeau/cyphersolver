@@ -14,7 +14,7 @@ Status: read in part (59 of 124 cipher words exact, strict count; 47.6%).
 - **Morse reception and typescript corruptions in 65 bracket-repaired words plus omitted intercept cells restored by context** (`blocker: needs-physical-access`): All repaired words are uniquely determined by Russian grammar and historical context, but verifying verbatim transmitted letters requires an archival Moscow/Berlin file copy.
 
 ## Transcription doubts
-- Scan inspection: read: no overstrikes on the page; checked: image, decode.
+- Scan inspection (p. 22): overtyped letters appear in `nvkew`, `sasrq`, `exviy`, `oetdn`, `sepzk`, `yrrlp`, `ranve`, `luhdo`, `otkrr`, and `sprawq`; four `q` tails (`egeqi`, `quter`, `ooqqa`, `seqtd`) verified at high zoom; checked: image, decode.
 - `bercas` (group 44) - read: `berca`; checked: image, decode (alignment edit in `key.json` to match indicator length 872).
 - `vqbo` (group 102) - read: `?vqbo`; checked: image, decode (alignment edit in `key.json` to match indicator length 872).
 - `astnr` (group 116) - read: `(dropped)`; checked: image, decode (alignment edit in `key.json` to match indicator length 872).

@@ -14,7 +14,7 @@ Status: read in part (28 of 56 cipher words exact, strict count; 50.0%).
 - **Morse reception and typescript corruptions in 28 bracket-repaired words plus omitted intercept cells restored by context** (`blocker: needs-physical-access`): All repaired words are uniquely determined by Russian grammar and historical context, but verifying verbatim transmitted letters requires an archival Moscow/Berlin file copy.
 
 ## Transcription doubts
-- Scan inspection: read: no overstrikes on the page; checked: image, decode.
+- Scan inspection (p. 21): overtyped letters appear in `aueht`, `bctan`, `wmztd`, `enkdk`, `wgeog`, and `aeaei`; checked: image, decode.
 - `(none)` (group 4) - read: `????? ?????`; checked: image, decode (alignment edit in `key.json` to match indicator length 391).
 - `aeaeeiisnken` (group 68) - read: `aeaei snken`; checked: image, decode (alignment edit in `key.json` to match indicator length 391).
 - `?????` (ciphertext line 2) - read: `?????` (illegible/dropped cell on WBH scan); checked: image, decode.

@@ -14,7 +14,7 @@ Status: read in part (30 of 41 cipher words exact, strict count; 73.2%).
 - **Morse reception and typescript corruptions in 11 bracket-repaired words** (`blocker: needs-physical-access`): All repaired words are uniquely determined by Russian grammar and historical context, but verifying verbatim transmitted letters requires an archival Moscow/Berlin file copy.
 
 ## Transcription doubts
-- Scan inspection: read: no overstrikes on the page; checked: image, decode.
+- Scan inspection (p. 15): a blacked-out word appears after `salembo`; `prish` and `lissp` are marked by hand; checked: image, decode.
 - none: all groups in `kopp1920no436` match the WBH scan directly with zero alignment edits or `?` cells; checked: image, decode.
 
 ## Escalation
