@@ -1,8 +1,18 @@
 # Zabłocki 1789: sixteen despatches from Berlin, 17 October to 22 December 1789
 
+> **Correction, 24 December 2026.** All sixteen despatches were **already known in clear**. Warsaw clear copies of the time are in ZbPop 423,
+> scans 246-340: No 48 on 246-247, No 50 (dated 24 October, no number) 255-256, 51 on 268-271, 52 on 272-275, 53 on 276-278, 54 on 282-285, 55 on 288-290,
+> 56 on 291-295, 57 on 297-301, 58 on 306-307, 59 on 308-310, 60 on 315-318, 61 on 321-322, 62 on 323-325, 63 on 326-329, 64 on 339-340.
+> We had opened that unit only from scan 517 on, for the King's letters, and wrote that a clear copy existed for No 65 alone. That was wrong.
+> Headings agree for all sixteen. The bodies were compared too: one AI copyist transcribed the first and last scan of each copy, and a script set them
+> against our decryptions (`verification/clear423/BODIES.txt`). Fifteen agree on at least one scan (best scan of each: 0.69 to 0.94 of the letters, against at most 0.28 with any other
+> despatch). The scans that do not agree are the beginning of No 48, which we never transcribed, the first scan of No 53, and both scans of No 57, whose cipher text begins after a
+> passage in ordinary script; for No 57 scans 298-299 were read by eye and follow our reading. The clear copies are **not** transcribed in full, and no
+> published reading or share was changed. They correct details: No 57 has "en uniformes" where the key gave "en Turcs".
+
 **Status: decoded, not read (all sixteen).** The key is not ours: it is Malcolm McBratney's
-key v8 (`targets/zablocki1780/key/v8`), used unchanged. What is new here is the transcription of these despatches, their decryption
-with that key, and AI working readings. No person has checked any of it.
+key v8 (`targets/zablocki1780/key/v8`), used unchanged. What is ours is the transcription of the cipher, its decryption
+with that key, and AI working readings; the text itself was deciphered at Warsaw at the time. No person has checked any of it.
 
 * Correspondents: Bernard Zabłocki, Polish resident at Berlin, to King Stanisław August. Catalogue 424.
 * Source: AGAD Warsaw, Zbiór Popielów 13, scans 377-427 (IMAGES.md). Before October 1789 the volume uses other codes.
@@ -11,6 +21,7 @@ with that key, and AI working readings. No person has checked any of it.
 * Prior work not consulted: Maciej Kucharski, *Działalność dyplomacji polskiej w Berlinie w latach 1788-1792* (Katowice 2000),
   known to us only through Zbigniew Anusik's review (*Przegląd Nauk Historycznych* 2/1, 2003, pp. 207-233), which discusses Zabłocki.
   It may use these despatches. Also open: Szachno 1937, Dembiński 1902, Kalinka. So nothing here is called unpublished.
+* Lot 3 (24 December 2026): five test passages of 1787-1789 from the scans before 377. See `lot3/NOTES.md`.
 
 ## Results
 
