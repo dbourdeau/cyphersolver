@@ -52,7 +52,7 @@ Open words: *parrer des troupes* (*passer* or *parer*), and *noitre a renouvell�
 
 ## Prior art (24 Dec 2026)
 
-No edition, reading or key found. Searched: this repository (files, issues, pull requests: Mörmann, Gesandtschaft Wien, BayHStA, Bertier, Baumgarten); all key files of this repository, by program, for sixteen of the values, none fits; two web searches. **Not consulted:** Adalbert de Baviera and G. Maura, *Documentos inéditos referentes a las postrimerías de la Casa de Austria en España* (2004 edition), which prints Bavarian letters from Madrid of these years and may hold this one; DECODE and Cryptiana.
+No edition, reading or key found. Searched: this repository (files, issues, pull requests: Mörmann, Gesandtschaft Wien, BayHStA, Bertier, Baumgarten); all key files of this repository, by program, for sixteen of the values, none fits; two web searches; and, after this folder was first written, the public lists of DECODE and the site and blog of Cryptiana. In DECODE the 170 records that start in 1695-1700 and the 329 records for Madrid were looked through: none is Bavarian; nothing comes up for Mörmann, Moermann, "Wien 115", Bertier or Baumgarten. The records for Bavaria were looked through in part, and no image was opened. Cryptiana has no article on this correspondence; three of its longer pages were not opened. **Not consulted:** Adalbert de Baviera and G. Maura, *Documentos inéditos referentes a las postrimerías de la Casa de Austria en España* (2004 edition), which prints Bavarian letters from Madrid of these years and may hold this one; Gaedeke, Heigel and Legrelle.
 
 ## Remaining gaps
 
