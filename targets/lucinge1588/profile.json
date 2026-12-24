@@ -141,6 +141,24 @@
    "kind": "literature search",
    "what": "Not done for ff. 126r-139v: James J. Supple's edition of Lucinge's letters of 1588 (Droz, 2006) was not opened; these passages may be in print. Inconclusive.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "f. 134r (Paris, 16 August 1588; 1,232 signs) transcribed a second time from the BnF image before the first transcription was opened: agreement 0.956 (54 differences, 12 of them only names), settled on the image, one sign open. Divided into words with George Lasry's key unchanged: 251 cipher words, 242 sure, 3 probable, 6 times the number 93, 0 unread; English translation added. 93 proposed as V. A. (Vostre Altesse). The null and a bold B stand at clause ends. Control: words of 4 letters or more from George Lasry's pages cover 0.531 of the letters with his key, at most 0.030 with 1,000 shuffled keys. By Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "literature search",
+   "what": "f. 134r in print: inconclusive. Of J. J. Supple's edition (Lettres de 1588, Droz, 2006) only the publisher's sample (introduction, list of headings) was seen; no heading names the abbe or Beaujeu, the letters themselves were not seen.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Letter ff. 139r-139v (after the deaths of the Guise brothers, December 1588; 2,297 cipher signs in the first transcription) transcribed a second time from the BnF images before the first transcription was opened. Agreement 0.929 (139r, 1,769 signs) and 0.915 (139v, 528 signs), below the 0.95 of the December protocol; without differences that are only names 0.948 and 0.922. Differences settled on the image: 43 changes to the first copy (transcription_139r_v2.txt, transcription_139v_v2.txt), 31 places open. Divided into words with George Lasry's key unchanged: 546 cipher words, 475 sure, 32 probable, 12 unread, 27 code numbers; English translation added. 93 (6 times) fits V. A. in 5 places; on 139r line 17 'et 93 se pourroit joindre a 93' names two different parties, which speaks against 93 always being V. A. By Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek).",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -177,6 +195,13 @@
     "note": "with Claude Opus agents: shape transcription of ff. 126r-139v, blind second transcription of three pages, held-out test; George Lasry's key used unchanged",
     "date": "2026-12-22",
     "source": "targets/lucinge1588/NOTES.md"
+   },
+   {
+    "who": "kubafracek",
+    "role": "verification",
+    "note": "with Claude (Anthropic) through Claude Code: second transcription, word division, reading and translation of f. 134r; George Lasry's key unchanged",
+    "date": "2026-12-23",
+    "source": "targets/lucinge1588/verification_kubafracek/"
    }
   ],
   "notes": "Result by George Lasry, not by this project. Spot-check 13 Oct 2026 (batch A): partly confirmed. Only 7/30 cipher pages deciphered (+1 in part); 19 numerical codes unidentified. Lucinge-Savoy dispatches 1588 are partly printed (Lucinge, Lettres sur la cour d Henri III, ed. Dufour 1964-) - worth checking for overlap. 22 Dec 2026: ff. 126r-139v transcribed and decoded with his key (held-out test passed), not read: blind second transcription below 0.95 agreement.",
@@ -208,6 +233,50 @@
     "language": "fr",
     "state": "decoded, not read",
     "note": "Held-out test passed on ff. 128r, 136v, 138v; blind second transcription agrees on 0.929-0.946 of signs, below the 0.95 set beforehand. Letters run together, no word division; [n] = number without value; clear text in < >. Second transcription decoded: rest/decryption_B.txt."
+   },
+   {
+    "doc": "lucinge1588",
+    "label": "f. 134r, Paris, 16 August 1588 (word division and reading, 23 Dec 2026)",
+    "transcription": "verification_kubafracek/transcription_134r_v2.txt",
+    "decryption": "verification_kubafracek/reading_134r.txt",
+    "reading": "verification_kubafracek/reading_134r.txt",
+    "translation": "verification_kubafracek/translation_134r_en.md",
+    "language": "fr",
+    "state": "read",
+    "cipher_words": 251,
+    "holes": 9,
+    "read_share": 0.964,
+    "summary": "An abbe who promises rare secrets and the sieur de Beaujeu ask leave to go to the Duke, and Lucinge cannot hold them much longer.",
+    "note": "242 of 251 cipher words sure, 3 probable, 6 times the number 93 (no value). George Lasry's key, unchanged; check_reading.py checks that the words spell the decoded letters.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3517 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "Read as French against the English: complete, coherent letter. Only the number 93 and three probable words are open. The first five cipher lines were compared with the image (Gallica view 124) and agree."
+    }
+   },
+   {
+    "doc": "lucinge1588",
+    "label": "ff. 139r-139v, after 24 December 1588 (word division and reading, 24 Dec 2026)",
+    "transcription": ["verification_kubafracek/transcription_139r_v2.txt", "verification_kubafracek/transcription_139v_v2.txt"],
+    "decryption": "verification_kubafracek/reading_139r-139v.txt",
+    "reading": "verification_kubafracek/reading_139r-139v.txt",
+    "translation": "verification_kubafracek/translation_139r-139v_en.md",
+    "language": "fr",
+    "state": "read in part",
+    "cipher_words": 546,
+    "holes": 71,
+    "read_share": 0.87,
+    "summary": "News after the killings at Blois: who is in prison, what Orleans and Paris may do, the King starving Paris, the Cardinal of Bourbon ill.",
+    "note": "475 of 546 cipher words sure, 32 probable, 12 unread, 27 code numbers. George Lasry's key, unchanged. The two transcriptions agree on 0.929 and 0.915 of the signs.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3517 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-24",
+     "note": "Read as French against the English: coherent news letter; 12 words are unread and many probable words have one letter that does not fit. Signs of these pages not compared with the image in this review."
+    }
    }
   ],
   "fraction_read": 0.93,
@@ -220,9 +289,9 @@
     "detail": "left as George Lasry marks them; no other key or plaintext known; his decipherment is the only one"
    },
    {
-    "item": "ff. 126r-139v (20 pages): transcribed and decoded, not read",
+    "item": "ff. 126r-130r and 135r-138v (17 pages): transcribed and decoded, not read",
     "blocker": "workable",
-    "detail": "second transcription of the other 17 pages, word division and reading; agreement 0.93-0.95 on the three pages read twice"
+    "detail": "f. 134r is read and ff. 139r-139v are read in part (verification_kubafracek/); the other pages need a second transcription (14 of them have none), word division and reading"
    },
    {
     "item": "numbers 25, 42, 93 and others on ff. 126r-139v",
