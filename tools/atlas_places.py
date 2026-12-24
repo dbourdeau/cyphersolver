@@ -67,6 +67,7 @@ NEW_PLACES = {
     'Sevastopol': [44.62, 33.53],  # karmen1922
     'Novorossiysk': [44.72, 37.77],  # karmen1922
     'Chihuahua': [28.635, -106.089],  # pesqueira1917
+    'Ciudad Juárez': [31.739, -106.487],  # ballesteros1908: Ciudad Juárez, Chihuahua, on the border
     'Puebla': [19.04, -98.2],  # melendez1912
     'Zamora, Michoacán': [19.99, -102.28],  # felicista1922
     'León, Guanajuato': [21.12, -101.68],  # felicista1922

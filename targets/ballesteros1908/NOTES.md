@@ -100,7 +100,7 @@ All transcriptions are one pass by a model. Probable words, by telegram (state o
 Spellings of the cipher kept: *hullendo*, *dirijense*, *Ascención*.
 
 
-## Escalation pass, 24 Dec 2026 (this project)
+## The pass of 24 Dec 2026 (an escalation by this project)
 
 An escalation pass by this project; the credits above (bourdeau, the pencil of the time, Brice Dudout) are unchanged.
 
@@ -140,7 +140,7 @@ An escalation pass by this project; the credits above (bourdeau, the pencil of t
 - 27? (B70, gente) - read: 27 = i for g; checked: image, decode; 21 would give the word; not settled
 - ?? (B70, encuéntranse) - read: one struck group, illegible; checked: image, decode; not settled
 - 74? (B54, before Pavía) - read: 74, outside the table (7 4?); checked: image (24 Dec 2026, "74.43" with no clear space), decode; not settled
-- 5? 3? 4? 84? (B88) - read: as written; checked: image (24 Dec 2026), the pencil of the time and the note at the foot; the words come from the note
+- 5? 3? 4? 84? (B88) - read: as written; checked: image (24 Dec 2026), decode (o n c b r e i n t c, 84 outside the table), the pencil of the time and the note at the foot; the words come from the note
 - 37 (HOLD, pequeños) - read: 37; checked: image, decode; value seen once, not in K1
 
 ## Remaining gaps

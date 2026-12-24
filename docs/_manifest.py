@@ -5061,6 +5061,11 @@ PAGES = [
          blurb='Two telegrams from Puebla (SEDENA XI/481.4/9925; catalogue 11487): three hundred men are ready to leave, but there is no money for their pay. A table of letters by tens and units, recovered from the ciphertext alone; 28 of 31 words sure, 8 of 10 on the telegram kept aside as a test. The minister&rsquo;s draft answer in clear agrees. Contributed by Brice Dudout.',
          quote='&ldquo;no lo han verificado por falta de dinero hasta para un d&iacute;a de socorro&rdquo;',
          rights='Text only: the SEDENA scan (Mem&oacute;rica M&eacute;xico) is linked, not reproduced; transcription, key, reading and translation by Brice Dudout with Claude Opus 5.6 agents (PR #3207)'),
+    dict(slug='ballesteros1908', footer_date='December 2026', label='Ballesteros to de la Vega 1908', year='17 June&ndash;12 July 1908', y=1908.49, place='Ciudad Ju&aacute;rez &rarr; General de la Vega', st='partial', stt='key from adjacent plaintext, in part',
+         title='Luis Ballesteros to General de la Vega, Ciudad Ju&aacute;rez, 1908 (SEDENA XI/481.4/14710)',
+         blurb='Nineteen cipher telegrams from Ciudad Ju&aacute;rez to the commander of the 2nd Military Zone during the border rising of June and July 1908 (catalogue 11489): arrests in El Paso, the attack on the customs post at Palomas, rumours of a thousand men against Ju&aacute;rez, prisoners brought in from Casas Grandes. The key comes from three telegrams deciphered in pencil at the time. 280 of 298 cipher words.',
+         quote='&ldquo;proceder&eacute; conforme se sirva ordenarme en caso de necesidad&rdquo;',
+         rights='Text only: the SEDENA scan (Mem&oacute;rica M&eacute;xico) is linked, not reproduced; transcription, key, test and readings by Brice Dudout with a Claude agent'),
     dict(slug='gonzalezcosio1908', footer_date='December 2026', label='Ministry of War to Chihuahua 1908', year='27 June&ndash;13 July 1908', y=1908.5, place='Mexico City &rarr; Chihuahua', st='partial', stt='key recovered from the ciphertext alone',
          title='The Mexican Ministry of War to the commander at Chihuahua, June and July 1908',
          blurb='Ten telegrams of the Ministry of War during the Palomas rising (SEDENA XI/481.4/14710; catalogue 11488): troops to Casas Grandes, cartridges by rail, a report of a thousand men attacking Ciudad Ju&aacute;rez that the ministry does not believe. Key recovered from the ciphertext alone; a pencil decipherment on one telegram agrees on all 46 letter numbers. 149 of 180 word places read. Contributed by William L. L. Williams V.',
@@ -6834,6 +6839,7 @@ IMAGES['charles1878'] = None
 IMAGES['corona1871'] = None
 IMAGES['sapien1908'] = None
 IMAGES['trevino1878'] = None
+IMAGES['ballesteros1908'] = None
 IMAGES['canales1878'] = None
 IMAGES['diezgutierrez1878'] = None
 IMAGES['enriquez1879'] = None

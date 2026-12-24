@@ -56,6 +56,14 @@
    "note": "26 signs, one for each letter, single signs for ch, sch and st; i and j share a sign. targets/geheimschrift1932/key.tsv."
   },
   {
+   "id": "k-ballesteros1908",
+   "label": "Ciudad Juárez telegraph cipher of Luis Ballesteros, 1908",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout, with a Claude agent",
+   "year": 1908,
+   "note": "Numbers 1–65, two or three for each letter in near-alphabetical blocks (b 1–3, c 4–6, a 7–9, ch 10–11, d 13–15, e 16–18 ... z 64–65); 33 values from the pencil decipherments of the time on three telegrams of 10–11 July 1908, the rest from the other telegrams; 37, 12, 25, 46, 50 open. targets/ballesteros1908/key.tsv."
+  },
+  {
    "id": "k-canales1878",
    "label": "Matamoros telegraph cipher of Servando Canales, 1878",
    "kind": "rebuilt here",
@@ -10154,6 +10162,12 @@
    "note": "The key written on the board, with t added and another shape for v; 308 of 317 words."
   },
   {
+   "key": "k-ballesteros1908",
+   "target": "ballesteros1908",
+   "how": "rebuilt from",
+   "note": "Nineteen telegrams, 280 of 298 cipher words; a fourth pencil decipherment of the time (p. 98) agrees; the held-out test missed its bar (0.840 < 0.85)."
+  },
+  {
    "key": "k-canales1878",
    "target": "canales1878",
    "how": "rebuilt from",
@@ -17059,6 +17073,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-trevino1878"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-ballesteros1908"
   },
   {
    "source": "s-cyphersolver",
