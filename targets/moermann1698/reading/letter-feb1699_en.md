@@ -1,6 +1,6 @@
 # Postscripts from Vienna, 16 and 17 February 1699: the passages in cipher, in English
 
-Working translation of the sentences that hold cipher. The whole was already deciphered at the time, in the margin; this is not a first reading. **Bold** = spelled in numbers. *(x?)* = probable. [n] = open. [...] = not read. The news is the death of the Electoral Prince, Joseph Ferdinand of Bavaria, on 6 February 1699.
+Working translation of the sentences that hold cipher. Written by Mörmann (unsigned; inferred, see `NOTES.md`). Nearly all of the cipher was already deciphered in the margin. Heigel (1879) summarises a report by Mörmann on the same event. **Bold** = spelled in numbers. *(x?)* = probable. [n] = open. [...] = not read. The news is the death of the Electoral Prince, Joseph Ferdinand of Bavaria, on 6 February 1699.
 
 - The envoy of Hanover, whom I met *(at court?)* the day before yesterday, showed much sympathy at this death.
 - It will still have to be arranged that the Netherlands **remain** with the Elector; which would have its difficulties.
@@ -13,7 +13,7 @@ Working translation of the sentences that hold cipher. The whole was already dec
 - How is Mörmann to bear himself towards the ministers of Spain, France, England and Holland, and above all if the Emperor's ministers come to him, as Kinski has already done?
 - I should like to know whether the Elector will now come to *(Bavaria?)*.
 
-Replies in the margin, from the Elector's side:
+Replies in the margin, from the addressee:
 
 - This deserves reflection, and others too have thought of it; but with France, Holland and England he will meet many objections.
 - The envoy of France is to be told that the *(Elector?)* remembers the friendship he showed him before this, holds him in all esteem, and thanks him for his kind remembrance; "and similar generalities".
