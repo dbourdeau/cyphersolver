@@ -233,6 +233,58 @@ Because shuffling a word-level codebook permutes real Dutch words (`staat`, `maa
 
 On code-group tokens (`decryption.txt`, `validation.tsv`), **`27` of `67` active cipher groups (`0.403`, `25` distinct codes)** resolve in the conflict-free `HIGH` key. Ten additional active groups of `R2034` (`739 = [?eene]`, `37 = [?wijze]`, `194^ = [?over]`, `751~ = [?geen]`, `324- = [?te]`, `824- = [?voor]`, `222- = [?-s]`, `519~ = [?ge-]`, `924+ = [?-bru-]`, `727"_ = [?Ministers]`) recur in `LOW`/unlocked spans of the St Petersburg dispatches—including the exact consecutive three-group sequence `519~ 924+ 304~` inside the six-word span `voorzichtigheid en bedaardheid gebruik gemaakt van` (`318_Buys_Jan1802@44–46`) and the consecutive two-group sequence `907^ 222=` (`907^ = staat`) at `317_N30_Aug1801@600–601`. In `reading.md` and `translation.md`, joining the two multi-group compounds `51–52` (`[?Staats]`) and `56–59` (`[?gebruiken]`) leaves `24` standalone sure `HIGH` words and `39` holes (`9` `[?...]` doubtful words + `30` `[...]` open groups) = `24 / 63` (`0.381`) sure whole-word slots. Because `30` open groups interrupt every sentence, `R2034` is recorded as `decoded, not read` (`CONTRIBUTING.md`). Also noted: comparing `ciphertext.txt` (`22 Sept 2026`) with `ciphertext_2026-09-20.txt` shows an eleventh change at padding position `82` (`739~` -> `739`) beyond the ten listed in the `ciphertext.txt` header.
 
+## Six more pairs of inv. 318 (23 Dec 2026)
+
+**State: still decoded, not read.** Sure groups go from 27 to **34 of 67** (31 of 63 word slots, 0.492); 9 probable, 24 open. The counts above this section describe 29 Nov 2026 and are left as they were; `decode_r2034.py` and `verify_item34313.py` reproduce that earlier stage.
+
+Material: six dispatches of Hogendorp's legation in NA 2.01.08 inv. 318 that `stpetersburg_alignments.tsv` does not use, each followed by the Ministry's decipherment: nos. 21, 27, 35 and 39 (1803), April 1804, September 1804. Scan numbers: see the table below. Files in `pairs_2026-12-23/` (notes there in French). The key is Croiset's item 34313 as rebuilt on 29 Nov 2026 (work brought by @tttzqw); it is unchanged, and the new values are in `key_additions_2026-12-23.tsv`.
+
+Scans of inv. 318 (viewer number; L and R are the left and right halves of the double page):
+
+| Dispatch | Cipher | Clear |
+| --- | --- | --- |
+| no. 21, 19 Aug 1803 | 0413 R, 0414 L, 0416 R | 0414 R, 0415, 0416 L |
+| no. 27, 27 Sept 1803 | 0429 R, 0430 L | 0430 R, 0431 L |
+| no. 35, 25 Oct 1803 | 0453 R, 0454 L | 0454 R, 0455 L |
+| no. 39, 15 Nov 1803 | 0465 R, 0466 L | 0466 R, 0467 L |
+| April 1804 | 0528 R | 0529, 0530 |
+| no. 81, Sept 1804 | 0594 R | 0595 |
+
+1. **Two readers.** Cipher and clear were each transcribed twice from the images, the second time by an agent that had not seen the first. The two cipher readings agree on 83 to 96% of groups; a group counts only where both agree. The two clear readings differ in 23 places, nearly all spelling (`clairs/` and `clairsB_*.txt`).
+2. **Same code?** The published key alone, in word order, against 1,000 shuffled keys: z = 33.9 (no. 21), 17.2 (27), 23.8 (35), 29.8 (39), 20.7 (April 1804), 17.3 (Sept 1804), p = 0.001 each. The 1804 dispatches still use this code.
+3. **Values.** Five pieces gave 170 values by a rule set in advance: the same word at two places or more, or one place between two known words with equal numbers of groups and words. The protocol was hashed before transcription. Two addenda, written after the training values and the places of the target's codes in the training pieces had been seen, but before no. 39 was aligned, made rule (a) mechanical and rule (b) stricter.
+4. **Held-out test, run once on no. 39.** 27 groups carry a new value; **23 fall on the right word (0.852)**; 1,000 permutations of the new values give 1.46 on average, 6 at most, p = 0.001. Thresholds set in advance: at least 10 groups, 0.80, p at most 0.01. Passed. With the second reader's clear text instead (a check made afterwards, not a new test): 21 of 24, p = 0.001, and the same seven values for R2034. Expect about one new value in seven to be wrong.
+5. **R2034.** Applied as they stand: `394` Berlyn, `526^` eene, `670` op, `194^` over, `58` zo, `751~` geen, `324-` te. `194^`, `751~` and `324-` confirm proposals of 29 Nov. `394` and `526^` rest on a single place each. `461-` [?stellen] and `326-` [?tegenwoordige] are probable only. `727"_` = Minister also comes out of no. 39 but was never tested, so it stays [?Ministers]. `43~` stays open: the pairs disagree.
+
+After the test no. 39 joined the other pairs and gave the untested STAGE2 values. Eight earlier values were not confirmed at that point and are marked CONFLICT.
+
+**Correction after review (23 Dec 2026, PR #3399).** Our two copies of the cipher were both made from images 1,000 pixels wide per double page. The archive gives these scans at 5,000 pixels. The maintainers compared parts of nos. 21 and 27 with the large scans (0413, 0416, 0430): **where our two copies agree, 21 of 377 groups are different on the image** (5.6%). Agreement between the two copies is therefore not enough: both can make the same mistake.
+
+- The seven values used for R2034 (`394`, `526^`, `670`, `194^`, `58`, `751~`, `324=`) were each seen by the maintainers on the large scans and are right. They are the only ones still marked SURE in `key_additions_2026-12-23.tsv`. All the others are marked "not checked on the large scans"; the tier they had before is kept in the column `tier_first_test`.
+- Three codes are corrected in that file from the maintainers' reading: `808^` (nog) is `308^` on scan 0430, which the key of 29 Nov 2026 already has as *noch*; `836=` (heb) is `836~` and `85` (nota) is `85^`, both on scan 0413. We looked again at our own 1,000-pixel images: the first figure of `308^` can be read as a 3 there; the marks over `836` and `85` are too small to decide. We have not seen the large scans ourselves.
+- The files in `pairs_2026-12-23/` are unchanged and still hold the uncorrected codes: they are the record of the first test. The 170 values and the score of 23 of 27 on no. 39 belong to that record. The test was not run again.
+- The maintainers did not check nos. 35 and 39 or the two dispatches of 1804 on the images. The six dispatches had not been copied again from the large scans when this was written; see the next section.
+
+R2034 stays at 34 of 67 groups at this stage.
+
+## The six dispatches copied again from the 5,000-pixel scans (24 Dec 2026)
+
+**State: still decoded, not read.** R2034 goes from 34 to **35 of 67** sure groups (32 of 63 word slots, 0.508); 9 probable, 23 open. Where this section and the one above differ, this one is right.
+
+1. **Readers.** The eleven scans in the table above were taken at 5,000 pixels. Two agents copied all 2,204 groups, each alone, without key, clear text, earlier copy or purpose. They differ on 3 groups and share 8 doubts; a third agent, who did not know their answers, looked at those enlarged, and two readings out of three were kept (`pairs_2026-12-24/readers/`). The readers are AI agents of one model; no person has checked. The clear texts are those of 23 December.
+2. **What was wrong in the first copies.** Our two copies of 23 December agreed on 1,952 of these groups: **132 of them (6.8%) are different on the large scans**. The maintainers had found 21 of 377 (5.6%) on part of them. Their three corrections (`308^`, `836~`, `85^`) come out the same here.
+3. **Same rule.** Scripts, rule and thresholds of 23 December, unchanged; protocol hashed before the readers started (`pairs_2026-12-24/PROTOCOLE.md`, French, the whole file as hashed; part A is this folder; no outside time stamp). The published key fits every dispatch better than before (z = 17.6 to 40.0; it was 17.2 to 33.9).
+4. **Values.** The five training dispatches give 211 values (170 before): 150 of the old ones with the same word, 61 new, 20 gone, none with another word (`751~` is now spelled *geene*, before *geen*: the clear has both).
+5. **No. 39 again: a second run, not blind.** It was already used on 23 December, and we knew its result. 39 groups carry a new value and **35 fall on the right word (0.897)**; 1,000 permutations give 2.17 on average, 7 at most, p = 0.001. The thresholds (10 groups, 0.80, p 0.01) are met. It was 23 of 27. This shows that the rule holds on the corrected copy; it is not a new held-out test.
+6. **List.** `key_additions_2026-12-24.tsv` replaces the list of 23 December: 201 SURE, 40 STAGE2 (untested), 7 PROBABLE, 10 CONFLICT. About one SURE value in ten may be wrong.
+7. **R2034.** The seven groups added on 23 December stay (`751~` is left as *geen*). New: **`43~` = correspondentie** (position 53). It had stayed open because two places disagreed; at n27@16 (*Courier*) the group is `45~` on the large scan. The value rests on one place (April 1804, group 90: "de correspondentie van den Engelschen Minister"). Seen afterwards: it fits the order of the wave series, `30~` Conferentie, `43~`, `44~` Cour, `45~` Courier, `51~` Cyffer. The maintainers have not seen this group.
+
+To run it again: put the scripts and `clairs/` of `pairs_2026-12-23/` beside `pairs_2026-12-24/transcriptions/` in one folder inside this target, then `test_code.py n21 n27 n35 avr04 sep04 n39`, `geler.py`, `test_n39.py`, `geler_e2.py`, `cible.py`.
+
+Not done: W. Buys's dispatch of April 1803 (clear text in French) was not read; inv. 318 was not searched in full for other cipher pages; no edition was searched for these six dispatches, and nothing is claimed about their being known.
+
+Prior art checked 23 Dec 2026: DECODE's public list (search "Hogendorp") shows R2034 and R1942 as non-decrypted; no open pull request touches this folder; `na_hits.jsonl` has no line for 2.01.08 inv. 318 or 1.02.13 inv. 208 (line 4108 is 1.02.13 inv. 226).
+
 ## Transcription doubts
 - `120^` (`ciphertext.txt` line 1, group 7) - read: `120^`; checked: image, decode; enlarged inspection of `R2034` shows a pointed caret `^` distinct from the rounded wave of `120~` (`dus` on `318_0369_L` line 11 group 1), so `120^` is kept open rather than decoded as `dus`
 - `528-` (`ciphertext.txt` line 3, group 6) - read: `528-`; checked: image, decode; horizontal overbar confirmed at zoom against `22 Sept 2026` correction (`320-` -> `528-`), matching `528=` = `er` (`318_R1942@264`) in `wanneer er [...] is`
