@@ -1,0 +1,308 @@
+{
+  "schema_version": 1,
+  "target": "plata1879",
+  "title": "Abraham Plata, Morelia, to the Secretary of War, 13 February 1879 (AHSEDENA exp. XI/481.4/11959, PDF p. 21): mixed letter, number and code-word cipher recovered from companion slips (catalogue 11499)",
+  "documents": [
+    {
+      "id": "11959-p21",
+      "read": "not read",
+      "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11959, PDF p. 21 (red pencil folio 19)",
+      "date": "13 February 1879 (received 14 February, 1 p.m., marked Duplicado)",
+      "year": 1879,
+      "country": "Mexico",
+      "route": "Morelia -> Mexico City",
+      "places": {
+        "from": "Morelia",
+        "to": "Mexico City"
+      },
+      "language": "Spanish",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment slip for PDF p. 21 in the file. Key evidence comes from ~20 companion Abraham Plata telegrams with contemporary decipherment slips in the same folder (exp. XI/481.4/11959).",
+        "partial": false
+      },
+      "length": {
+        "tokens": 28,
+        "distinct": 22,
+        "unit": "mixed",
+        "measured": false,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11959.pdf#page=21",
+        "image_quality": "good",
+        "notes": "Single AI-assisted pass (Gemini, Antigravity) from 250-700 dpi renders of the Memórica PDF; no blind second reader or human check."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "code",
+      "nomenclator"
+    ],
+    "summary": "Mixed three-layer system: (1) Spanish letters shifted to numbers 132-160, (2) reversed letter-for-letter substitution (ll=r, ch=e, y=c, ...), and (3) alphabetically ordered 71-1975 code numbers, Spanish code words, and ending signs (arrobas, quintales, <n> centavos).",
+    "symbol_kind": "digits and letters",
+    "digit_groups": {
+      "width": "variable",
+      "separation": "dots"
+    },
+    "distinct_symbols": 251,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true,
+      "entries": 188,
+      "kinds": [
+        "common words",
+        "names",
+        "places",
+        "titles"
+      ],
+      "unread_groups": 4
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "partial",
+    "notes": "Number-for-letter layer runs 132-160 with c=132, ch=133, a=134, b=135, f-z=136-158, d=159, e=160. The 22 code numbers confirmed by two or more telegrams follow Spanish initial-letter order without exception (concordance 0.9783, z=6.24, p=0.00010 vs 10,000 permutations); of all 74, three probable ones break it (131, 380, 932). Short words stand at the end of letter blocks. Code words nearly always share the initial letter of their meaning (111 of 113)."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "Catalogue entry #11499 vetting (21 Dec 2026) found no DECODE record, nothing on Tomokiyo/Lasry, not in UNAM Archivo del General Porfirio Díaz vol. 30, and not in Narváez 2015. Web searches on 23 Dec 2026 for code words (deshacer, gabilan, aldama, cimbra) and Narváez found no published codebook.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "known plaintext"
+    ],
+    "attack": "known plaintext",
+    "human_role": "Jakub Frąckiewicz (kubafracek) coordinated the work via AI assistant; no manual human check of the transcription or key yet.",
+    "tools": [
+      "PyMuPDF (PDF rendering)",
+      "Python decoder and permutation test (targets/plata1879/decode.py)",
+      "docs/_validate.py"
+    ],
+    "models": [
+      "Gemini (Antigravity agent)",
+      "Claude (Anthropic) through Claude Code"
+    ],
+    "sessions": 2,
+    "first_date": "2026-12-23",
+    "last_date": "2026-12-24"
+  },
+  "solution": [
+    {
+      "date": "2026-12-23",
+      "kind": "sibling key",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Checked all 1878-1879 AHSEDENA Mexican targets in upstream/main (canales1878, diezgutierrez1878, diezgutierrez1878b, enriquez1879, mierteran1879, patino1878, trevino1878, trevino1879).",
+      "result": "ruled out"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "access",
+      "technique": [
+        "other"
+      ],
+      "what": "Downloaded SEDENA_AH_XI_481_4_11959.pdf (179 pages) from Memórica México and generated contact sheets of all pages; rendered PDF p. 21 at 250-700 dpi and 62 companion pages.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "transcription",
+      "technique": [
+        "manual reconstruction"
+      ],
+      "what": "Transcribed PDF p. 21 diplomatically (6 clear words, 27 cipher tokens across letter numbers, cipher letters, code words, and code numbers) and verified doubtful glyphs at 400-700 dpi.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "key from source",
+      "technique": [
+        "plaintext matching",
+        "manual reconstruction"
+      ],
+      "what": "Aligned ~20 companion Abraham Plata telegrams in exp. XI/481.4/11959 against their 1879 War Ministry decipherment slips, recovering the 132-160 number-for-letter table (26 entries), the reversed letter-for-letter table (23 entries incl. variant u=i), 55 code words (47 words + 8 tentative unit/inflection markers), and 35 alphabetical code numbers.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "literature search",
+      "technique": [
+        "other"
+      ],
+      "what": "Searched the web for Abraham Plata's code words (deshacer, gabilan, aldama, cimbra) and Narváez's publications on 1879 Mexican military ciphers to see if the printed codebook was published.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Tested Spanish alphabetical ordering of the 23 confirmed word-code numbers (excluding 2a, 6o, Ud.) against 10,000 random permutations in decode.py: pairwise concordance 0.9444 vs null mean 0.5002 (SD 0.0751, max 0.7698), z=5.92, p=0.00010; all 14 inversions occur within the same initial letter block (D, E, H).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "reading",
+      "technique": [
+        "contextual inference",
+        "manual reconstruction"
+      ],
+      "what": "Applied key.tsv deterministically to p. 21 via decode.py: decoded 20/27 cipher tokens (74.1%; 22/27 incl. tentative '15 centavos') and 6/11 cipher words (que, remitió, Coronel, los, Distritos, recorrió). Identified p. 20 (9 Feb 1879, Col. J. Garibay) as immediate context for open code 801 (between 779=Gobernador and 822=hoy).",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "verification",
+      "technique": [
+        "plaintext matching",
+        "manual reconstruction"
+      ],
+      "what": "After the maintainer's review of the pull request: checked `de hacer` (= deshacer, de), 1568 (p. 121, before 1368) and 1807 (p. 127, before 1907) on the scan, then compared all 24 telegram and slip pairs again (Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek)). Key 139 to 251 entries; further misread numbers and wrong values corrected; 1706, 1941, aldama and 801 occur in no other telegram of the folder.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Alphabetical order test on the corrected key without exclusions, 10,000 shuffles: 22 confirmed numbers 0.9783 vs mean 0.4997 (SD 0.0767, max 0.7783), z=6.24, p=0.00010; all 74 numbers 0.9473 vs 0.5003 (SD 0.0400, max 0.6433), z=11.17, p=0.00010. Between initial letters only 131=Gefe, 380=para and 932=de break the order, all from one slip.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "reading",
+      "technique": [
+        "manual reconstruction"
+      ],
+      "what": "Corrected key applied to p. 21 by decode.py: 23 of 28 cipher tokens confirmed (24 with 1568, which rests on one slip) and 8 of 12 cipher words (recibió, que, remitió, Coronel, de, los, Distritos, recorrió). These figures replace those of 2026-12-23.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "partial",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "All three cipher layers (132-160 letters, reversed letters, alphabetical code numbers and Spanish code words) were reconstructed from 24 companion Abraham Plata telegrams with contemporary decipherment slips in exp. XI/481.4/11959; four unattested codebook items on p. 21 remain open.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "verification": [
+      "contemporary decipherment",
+      "matched control",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-24",
+      "verdict": "too short",
+      "file": "validation.tsv",
+      "model": "es-modern",
+      "tokens": 28,
+      "types": 22,
+      "notes": "PDF p. 21 has 28 cipher tokens (23 confirmed), below docs/_validate.py MIN_TOKENS=40. Independent permutation control in decode.py on the corrected key: concordance 0.9783 for the 22 confirmed code numbers (null 0.4997, z=6.24, p=0.00010) and 0.9473 for all 74 (null 0.5003, z=11.17, p=0.00010)."
+    },
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogue entry 11499 (hunt of 21 Dec 2026, lane digital).",
+        "date": "2026-12-21"
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "1879 War Ministry decipherment slips for companion Abraham Plata telegrams in exp. XI/481.4/11959 (no slip for p. 21 itself).",
+        "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11959.pdf"
+      },
+      {
+        "who": "kubafracek",
+        "role": "solution",
+        "note": "Jakub Frąckiewicz with AI assistance (Gemini, Antigravity): transcription of p. 21, three-layer key recovery from companion slips, decoder, statistical controls, and partial reading. No human check yet.",
+        "date": "2026-12-23"
+      },
+      {
+        "who": "bourdeau",
+        "role": "verification",
+        "note": "Repository review of the pull request (AI-assisted): de hacer = deshacer, 1568, 1807, and several values missing from the key.",
+        "date": "2026-12-24"
+      },
+      {
+        "who": "kubafracek",
+        "role": "verification",
+        "note": "Revision made with Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek): all slip pairs compared again, key, decoder and texts corrected. No palaeographer has checked the scans.",
+        "date": "2026-12-24"
+      }
+    ],
+    "fraction_read": 0.821,
+    "fraction_read_unit": "tokens",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "targets/plata1879/decode.py on transcription.txt: 23 of 28 cipher tokens have a value found in at least two telegrams (24/28 = 0.857 with 1568, one slip); 8 of 12 cipher words have a value (0.667), 7 of them confirmed.",
+    "codes_open": {
+      "open": 4,
+      "total": 12,
+      "tokens_open": 4
+    },
+    "key_file": "key.tsv",
+    "gaps": [
+      {
+        "item": "1706 (line 1)",
+        "blocker": "no-key-material",
+        "detail": "In no other telegram of exp. XI/481.4/11959. Next to 1705 = sin (p. 133); no slip gives a value."
+      },
+      {
+        "item": "1941 (line 1)",
+        "blocker": "no-key-material",
+        "detail": "In no other telegram of the folder. Between 1915 = violent- (p. 39) and 1975 = Zitácuaro (pp. 40, 57)."
+      },
+      {
+        "item": "aldama (line 2)",
+        "blocker": "no-key-material",
+        "detail": "Code word found in no other telegram; probably a word in a-."
+      },
+      {
+        "item": "801 (line 3)",
+        "blocker": "no-key-material",
+        "detail": "Between 779 (Gobernador) and 822 (hoy), probably a name; context points to Col. J. Garibay (p. 20) but no slip confirms it."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "11959-p21",
+        "label": "13 February 1879, Morelia (PDF p. 21, folio 19)",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation_en.md",
+        "language": "es",
+        "state": "decoded, not read",
+        "read_share": 0.667,
+        "cipher_words": 12,
+        "holes": 4,
+        "summary": "Abraham Plata asks the Secretary of War about the receipt of something sent by Colonel [801] from the districts he toured. Eight of twelve cipher words have a value from the slips; four codebook entries remain open."
+      }
+    ],
+    "notes": "No images committed; scans linked to Memórica México. Single AI-assisted pass, no blind second reader."
+  }
+}
