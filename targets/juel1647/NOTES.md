@@ -5,6 +5,22 @@ signs or the readings. An independent AI language-model agent that took no part 
 (it copied the cipher signs of pp. 5 and 115 from its own crops before opening the transcriptions); the changes made
 after that review are listed under "Changes after the independent review".
 
+**23 Dec 2026: the 8-64 cipher has three tables, and 8-13 and 62-64 are index numbers, not nulls** (Brice Dudout, with Claude Opus 5.6 agents).
+Seen on glossed letters of the Danish commissioners at Christianopel, March-April 1645, already read at the time, in the same cipher.
+**This key is not new**: the three alphabets and the nine index numbers were already in [`../pentz1636/`](../pentz1636/), on the chancery sheet found and
+identified by Malcolm McBratney (unit 260610, image 150, PR #974), whose `COMPARISON.md` also describes the sister sheet, image 149, with the
+index numbers placed as in 1645; and in key v3 of that target (PR #545). We had first written the contrary, before looking there. New here: its
+use by Juel and the commissioners, the test, and p. 5. A blind copy of image 149 agrees with the key of 1645 on 9 of 9 index numbers and 72 of 72
+letters. Its name list was copied blind twice; it fits 13 of 13 legible glossed codes of 1645, and both copies agree on the six codes of p. 5 (83 Queen in Sweden,
+84 Government in Sweden, 123 Gustaf Horn, 124 Torstensson, 129 Oxenstierna, 158 Germany). These are now **read with the list of sheet 149**, a chancery
+sheet; not proven for 1647, since Juel's letters of 1648 use another list. See
+`christianopel_1645/README.md` for the key, the tests (first one inconclusive, second one passed: 0.9158 against 0.2551) and the limits.
+Applied to p. 5, it reads "krigsrad", "gierne", "til" and "tilsagn", which were open (`reading_chancellor_v2.md`). Count of p. 5: 21 of 37 (king 3 of 7,
+chancellor 18 of 26 words, 4 codes as holes), was 17 of 37; with p. 6 (5 of 7) the target stands at **26 of 44 = 59.1%**, the figure of record, still read in part.
+With the six codes read with the list of sheet 149 it would be 34 of 44 = 77.3% (king 7 of 7, chancellor 22 of 30, p. 6 5 of 7); they count as holes until the list is proven for 1647.
+The entries under "Remaining gaps" that call these codes and 11, 12, 13 open are of 12 November.
+The "System" section below, `key.tsv`, `key_frozen.tsv` and `validation.tsv` describe the single table of 12 November and are kept as they were.
+
 Read in part, 12 Nov 2026 (PR #457, integrated the same day; written up on the site as juel1647.html): the chancellor
 entry (p. 5) and the short run to the King above it are read in part with the 8-64 table; the p. 6 entry to Hannibal
 Sehested was deciphered in part on 22 Dec 2026 with his own key, found in the archive (see "p. 6"). **The p. 115 entry to Peder Vibe is not in this key**: it is in Peder Vibe's old cipher and was
