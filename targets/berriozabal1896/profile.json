@@ -112,7 +112,8 @@
     "key matching"
    ]
   },
-  {"date": "2026-12-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 125 tokens, 34 types, es-modern order 4: reading -2.139 per letter; random keys -5.939 (z 7.4); key annealed onto shuffled ciphertext best -2.662 (mean -2.759, z 7.9); annealer on the real text -2.664. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 125 tokens, 34 types, es-modern order 4: reading -2.139 per letter; random keys -5.939 (z 7.4); key annealed onto shuffled ciphertext best -2.662 (mean -2.759, z 7.9); annealer on the real text -2.664. Verdict: pass.", "result": "worked"},
+  {"date": "2026-12-24", "kind": "sibling key", "technique": ["key matching"], "what": "Write-up check: the held keys reyes1886, reyes1890, reyes1902, escontria1902 and escudero1891, and the new ones of huerta1901, cardenas1903 and escudero1890, applied to the numbers. None gives Spanish.", "result": "failed"}
  ],
  "outcome": {"validation": {"date": "2026-12-24", "model": "es-modern", "file": "validation.tsv", "tokens": 125, "types": 34, "tokens_per_type": 3.68, "score": -2.139, "nulls": {"random keys": {"n": 200, "mean": -5.939, "sd": 0.515, "max": -4.755, "z": 7.4, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.759, "sd": 0.079, "max": -2.662, "z": 7.9, "p": 0.1429}}, "power": -2.664, "verdict": "pass", "notes": "claimed per-occurrence score -2.139; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.664"}, 
   "class": "read",

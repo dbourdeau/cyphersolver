@@ -117,14 +117,13 @@ more alignments on D.108, D.111/112, D.114/115. Our checks:
 
 ## Remaining gaps
 
-- D.113: codes `49'` (priesa), `han~` (os), `135+` (socorráis), `88` (particular) - blocker: open-codes; never in an aligned sibling pair; the readings are from context only.
-- D.113: `DEL+` (encaminar) - blocker: open-codes; the only pair contradicts itself (D.112 *encargar* against D.111's spelled *encaminar*).
-- D.99: `36~`, `44~` (twice, leva), `tec`, `tun`, `0`, `tic`, `cel+`, the opening `L`, and the marked numbers `1500^up`, `500^loop`, `1500^down` (12 words) - blocker: open-codes; no aligned pair values them; the marked numbers are figures whose raised marks have no value.
+- D.113: codes `49'` (priesa), `han~` (os), `88` (particular) (3 words) - blocker: open-codes; never in an aligned sibling pair; the readings are from context only.
+- D.99: `44~` (twice, leva) and the opening `L` (3 words) - blocker: open-codes; no aligned pair values them.
 - D.99: *referidos* (45.10-11, `ten ec tin ho tt` = re-es-ri-do-s) - blocker: open-codes; the groups do not spell the word, and no pair shows `ec` = fe.
 - D.99: `?ink` (45.08) and `?p ?ten` (45.09) - blocker: illegible; an ink blot and a stain on frame 45, no other copy.
-- D.107: `0`, `s`, `hol`, `52~`, `um`, `88`, `ir s`, `137`, `17'`, `52 ten`, `Ploop` (11 words) - blocker: open-codes; unvalued or (Ploop) kept out by the contributor's unchanged-key ruling.
-- D.118: `L ?L/Punder` (entry framing span), `18 6 tt` and `Vplain` (vuestras cartas), `117` (relacion, valued only from the letter's own other copy) - 3 holes (closing `3.05:3` `qBoundary` before clear *haveis* is a nonlexical separator matching D.111 f.22).
-- D.143: `rat`, `1603`, `Sbox7`, `Darc tun`, `Lloop` (as a), `g^loop`, `bro`, `37'`, `38~` (9 words) - blocker: open-codes; unvalued signs, or groups whose values do not spell the word the sentence needs (*apruebo*, *haberse*).
+- D.107: `s` (*o* and in *fío*, `ir s`), `hol`, `52` (*ordenare*, twice), `88`, `17'` (7 words) - blocker: open-codes; unvalued.
+- D.118: `18 6 tt` and `Vplain` (vuestras cartas), `117` (relacion, valued only from the letter's own other copy) (3 words) - blocker: open-codes; the closing `3.05:3` `qBoundary` before clear *haveis* is a nonlexical separator matching D.111 f.22.
+- D.143: `rat`, `Sbox7` (*comunicando*), `Lloop` (as a, *haberse*), `37'` (*Alemania*), `38~` (5 words) - blocker: open-codes; unvalued signs, or groups whose values do not spell the word the sentence needs.
 - D.145: `gal`, `192`, `53`, `38~`, `ux`, `teX`, `hal`, `socoxer` (emended to *socorrer*), `mesmas` (conflicting plural `tt` at `41.17:1`) and others (13 holes; 11 formerly open words resolved, 2 doubtful readings withdrawn and the word total corrected from 182 to 181 on 24 Dec 2026) - blocker: open-codes; unvalued signs, or values that do not spell the word (`53` otro for *otros*, `for` co for *con*).
 
 ## Escalation
@@ -158,7 +157,7 @@ more alignments on D.108, D.111/112, D.114/115. Our checks:
 - `39~` / `38~` (D.143 36.12:9) - read: undecidable, the signature crosses the second digit; checked: image (contributor), decode, transcription; a hole.
 - `g^loop` (D.143 36.09:1) - read: g with a raised loop, unvalued; checked: image (contributor), decode, transcription; hole ([?9]).
 - the nine D.145 signs on which the blind Opus transcription and Codex differed (`vandergalien/4403/TRANSCRIPTION_DOUBTS.md`) - read: as tabled there (eight conceded to the image, `20` kept); checked: image (contributor), decode, transcription; no count change except the sure words named there.
-- `bri` (D.145 41.16:1) - read: `ton` (`ro`, Grade D) on 24 Dec 2026 scan re-inspection; resolves *prontitud*.
+- `bri` (D.145 41.16:1) - read: `ton` (`ro`, Grade D) on 24 Dec 2026 scan re-inspection; resolves *prontitud*; checked: image, decode, transcription (`bri` in the first one).
 - `?L/Punder` (D.118 3.02, 3.05) - read: unresolved between two signs; checked: image (contributor), decode, transcription (Opus blind); holes.
 
 ## Files

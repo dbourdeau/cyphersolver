@@ -23,8 +23,8 @@ Status: **read** under the short-text floor (3 of 5 cipher words exact, 2 holes:
 - 5,000 random permutations of the 26 plaintext values in `key.tsv` evaluated on the 31 mapped tokens of `#11500` under `lang/lexicons/es.json.gz` Spanish character-trigram log-likelihood: real = `-8.7977`, null = `-12.4230 ± 0.6691` (max `-9.6409`), **`Z = +5.42`**, **`0/5000`** hits (`p < 0.0002`).
 
 ## Transcription doubts
-- **Token 12 (`28` → `a` in `broasvill`):** Clearly written `28` on p. 24; 1-digit tens-place telegraph/clerk slip for `98` (`n`, *Bronsvill* / *Brownsville*).
-- **Token 32 (`26` → `[z]` in `gonzale[z]`):** Clearly written `26` on p. 24; absent from the independent sibling clear-text pairs and left unmapped in `key.tsv` (1-digit clerk slip for `20`=`s` or `10`=`z`).
+- **Token 12, `28`** (`a` in `broasvill`) - read: 28; checked: image, decode; clearly written on p. 24; probably a 1-digit tens-place telegraph/clerk slip for `98` (`n`, *Bronsvill* / *Brownsville*).
+- **Token 32, `26`** (`[z]` in `gonzale[z]`) - read: 26; checked: image, decode; clearly written on p. 24; absent from the independent sibling clear-text pairs and left unmapped in `key.tsv` (1-digit clerk slip for `20`=`s` or `10`=`z`).
 
 ## Remaining gaps
 - Two holes in five cipher words, both slips on the only copy (blocker: illegible): token 12 (28 = a, Broasvill for Brownsville) and token 32 (26, no value in the sibling telegrams; final z or s of Gonzalez). The text is read under the short-text floor.

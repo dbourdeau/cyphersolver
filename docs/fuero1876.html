@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>General Carlos Fuero to the Minister of War, part-cipher telegram, 1 January 1876</title>
+<meta name="description" content="General Fuero reports in number cipher that Porfirio D&iacute;az and Manuel Gonz&aacute;lez have arrived at Brownsville. The key comes from his other telegrams, which have old translations; 3 of 5 cipher words are exact.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">33 18 44 28 71 4 98 28<br>ll e g a r o n a<br>llegaron &aacute; (arrived at)</div>
+  <p class="kicker">Monterrey &rarr; Mexico City &middot; number substitution &middot; 1 January 1876 &middot; key from sibling telegrams</p>
+  <h1>General Carlos Fuero to the Minister of War, 1 January 1876</h1>
+  <p class="sub">A telegram about unpaid troops hides one line of news: Porfirio D&iacute;az has arrived across the border.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key from the general&rsquo;s other telegrams &middot; 3 of 5 cipher words exact</span></p>
+<dl>
+  <dt>The telegram</dt><dd>In Spanish, from General Carlos Fuero at Monterrey to the Minister of War, Ignacio Mej&iacute;a. Most of it is in clear. One passage has 32 numbers.</dd>
+  <dt>Where</dt><dd>Archivo Hist&oacute;rico de la Secretar&iacute;a de la Defensa Nacional, Operaciones Militares, <a href="https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11632.pdf#page=24" rel="noopener">exp. XI/481.4/11632, PDF p. 24</a> (f. 21), via Mem&oacute;rica M&eacute;xico. Formerly our catalogue entry 11500.</dd>
+  <dt>The cipher</dt><dd>One number for each letter, without word breaks. 33 stands for ll.</dd>
+  <dt>How it was deciphered</dt><dd>With the values of three other telegrams of Fuero, which can be set against their clear text.</dd>
+  <dt>What it says</dt><dd>Yesterday Porfirio [D&iacute;az] and [Manuel] Gonz&aacute;lez arrived at Brownsville.</dd>
+  <dt>Still open</dt><dd>Two of the five cipher words have a slip: <i>Broasvill</i>, and the last letter of <i>Gonz&aacute;lez</i>.</dd>
+  <dt>Credit</dt><dd>Feng-Yi (Hamilton) Wang, with Gemini: transcription, key, reading and translation (<a href="https://github.com/dbourdeau/cyphersolver/pull/3582" rel="noopener">PR #3582</a>). Daniel Bourdeau: catalogue entry and the list of sibling telegrams.</dd>
+</dl>
+</div>
+
+<h2 id="message"><span class="num">01</span> The telegram</h2>
+<figure class="creveal" data-src="reveal/fuero1876.json"></figure>
+<p>The words from the cipher are in bold. Square brackets mark what the numbers do not give.</p>
+<blockquote lang="es" translate="no"><p>En nada ha mejorado situacion de estas fuerzas, los pesos once mil que mand&oacute; Hacienda el 25, se emplearon en pagar una parte de lo que se debia y se remiti&oacute; otra peque&ntilde;a &aacute; las fuerzas que se hallan fuera. Ayer <b>llegaron &aacute; Bro[wn]svill[e] Porfirio</b> [y] <b>Gonz&aacute;le[z]</b>, recomiendo mucho se cumpla con lo mandado. Suplico &aacute; U. ordene se me remitan recursos.</p></blockquote>
+<blockquote><p>The situation of these forces has not improved at all; the eleven thousand pesos that the Treasury sent on the 25th were used to pay part of what was owed, and another small portion was remitted to the forces stationed outside. Yesterday <b>Porfirio [D&iacute;az] and [Manuel] Gonz&aacute;lez arrived in Brownsville</b>; I strongly recommend that what has been ordered be carried out. I beg you to order that funds be remitted to me.</p></blockquote>
+<p>Brownsville is in Texas, across the river from Mexico. Nine days after this telegram the Plan of Tuxtepec was proclaimed, the start of D&iacute;az&rsquo;s revolt against the government that Fuero served.</p>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<p>Three other telegrams of Fuero use the same numbers and can be set against their clear text. They are of 8 January 1876 and 11 March 1876 (<a href="https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11510.pdf#page=2" rel="noopener">exp. 11510</a>, pp. 2&ndash;5 and 20&ndash;22) and of 20 February 1876 (<a href="https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11631.pdf#page=16" rel="noopener">exp. 11631</a>, p. 16). Together they give 26 values. The key was then applied to this telegram without any change.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>31 of the 32 numbers have a value in the key. They give <i>llegaronabroasvillporfiriogonzale</i>.</li>
+<li>An AI reviewer for this project compared all 32 numbers with the scan and found no difference. The reviewer also opened one page of the sibling telegram of 8 January: <i>presencia de D&iacute;az</i> comes out with the same values. The other sibling pages were not opened.</li>
+<li>In the contributor&rsquo;s test none of 5,000 shuffled keys did as well. The passage is short, so the sibling telegrams are the stronger evidence.</li>
+<li>No person has checked the work.</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> What is open</h2>
+<ul>
+<li><b><i>Broasvill</i>.</b> The form has 28, which is a, where 98 would give n. This is probably a slip for <i>Bronsvill</i>.</li>
+<li><b>The last number, 26,</b> is in none of the other telegrams. It should be the z or s of <i>Gonz&aacute;lez</i>.</li>
+<li>So 3 of 5 cipher words are exact. By our rule for very short texts, a text with no more than two gaps still counts as read.</li>
+<li>The value 33 for ll rests on the telegram of 20 February alone.</li>
+</ul>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>AHSEDENA, Fondo Operaciones Militares, exp. XI/481.4/11632, 11510 and 11631, via Mem&oacute;rica M&eacute;xico. The scans are for educational, non-commercial use; they are linked, not shown.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/fuero1876">targets/fuero1876</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

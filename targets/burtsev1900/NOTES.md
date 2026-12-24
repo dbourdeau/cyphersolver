@@ -29,7 +29,7 @@ The contributor's lists come from the russiannames package; those runs were not 
 
 ## Transcription doubts
 
-- total, 7334 - read: 7334; checked: transcription; in all three prints according to the contributor, but not the sum of the parts.
+- total, 7334 - read: 7334; checked: decode, transcription (no image is online); in all three prints according to the contributor, but not the sum of the parts.
 
 ## Who read it before
 
@@ -41,7 +41,12 @@ Butskikh lists the puzzle as not deciphered (2024, p. 368, contributor's report)
 
 ## Escalation
 
-- Siblings: the puzzle in the Life of Nikon shows the method. Print: Podkovyrova 2005 and 2016, Butskikh 2024 (contributor).
+- [x] siblings: the puzzle in the Life of Nikon shows the method
+- [n/a] clear-pages: the manuscript is not online
+- [x] known-keys: the Church Slavonic numerals; no other key is involved
+- [x] print: Podkovyrova 2005 and 2016, Butskikh 2024 (contributor); no solution
+- [n/a] key-rebuild: the values of the letters are fixed
+- [x] retry: the contributor ran 212,015 surnames; 21 fit, and Спиридоновъ is by far the most common of them
 
 ## Provenance and licence
 

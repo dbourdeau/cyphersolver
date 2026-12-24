@@ -49,7 +49,7 @@ The originals are in the Fondo Álvaro Obregón of the Fideicomiso Archivos Plut
 
 ## Transcription doubts
 
-- 31 (5511, run 1, sign 45, formerly 3?) — read: 31 (COEN/31 = s, *progresistas*); checked: human visual check on UNM 3291 p. 18 (16 Dec 2026, same-sheet control 31 at r1.131 passed) and internal visual check, decode, sibling witness (UNM 3291 p. 11); other signs were not human-checked.
+- 31 (5511, run 1, sign 45, formerly 3?) — read: 31 (COEN/31 = s, *progresistas*); checked: image, decode; human visual check on UNM 3291 p. 18 (16 Dec 2026, same-sheet control 31 at r1.131 passed) and internal visual check, decode, sibling witness (UNM 3291 p. 11); other signs were not human-checked.
 
 ## Prior-art search
 

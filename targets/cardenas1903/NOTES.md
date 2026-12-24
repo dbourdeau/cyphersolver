@@ -27,9 +27,9 @@ The key is not that of catalogue 11952 (targets/huerta1901), targets/reyes1902 o
 
 ## Transcription doubts
 
-- l1, 35 - read: 35; checked: image; the first digit is worn, 55 is possible.
-- l1, 52 - read: 52; checked: image; worn, 50 or 59 is possible.
-- l2, 45 - read: 45; checked: image; 43 or 48 is possible. 45 shares a box with 44, which is n in *Pineda*.
+- l1, 35 - read: 35; checked: image, decode; the first digit is worn, 55 is possible, but 55 is s in *apoderarse* and gives no word here.
+- l1, 52 - read: 52; checked: image, decode; worn, 50 or 59 is possible; no other number in the letter tests it.
+- l2, 45 - read: 45; checked: image, decode; 43 or 48 is possible, but 48 is p in *Pineda* and gives no word here. 45 shares a box with 44, which is n in *Pineda*.
 
 The other 23 numbers agree with the scan and with the copy in the catalogue entry.
 
@@ -44,7 +44,12 @@ No reading found. The archive's card says only *Mensaje en clave al final* (cont
 
 ## Escalation
 
-- Siblings: none known in this key. Known keys: No. 11 and the Reyes keys held here fail. Print: Narváez 2019 not seen.
+- [n/a] siblings: no other text in this key is known; the letterbook was not searched page by page
+- [x] clear-pages: one page, no decipherment on it
+- [x] known-keys: the held keys of the same circle (reyes1886, reyes1890, reyes1902, escontria1902, escudero1891, and the new ones of berriozabal1896, huerta1901 and escudero1890) applied on 24 Dec 2026: none gives Spanish
+- [x] print: nothing found on the web or in this repository; Narváez 2019 not seen
+- [n/a] key-rebuild: the open numbers stand once
+- [x] retry: the contributor's word search tried the open words; *alguna* and *carta* stay the best fit, not proven
 
 ## Provenance and licence
 

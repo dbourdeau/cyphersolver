@@ -192,7 +192,6 @@ Status.)
   Galien's pairs, but K8 gives sun = lu (2 of 2 attestations in Brice Dudout's pairs). Once the two places are located and
   checked, *lugar* reads and D.114 is 65 of 66.
 - D.114 *ninguna* (13.09:12-13.10:1, final `na` unvalued: ni n gu [na]) - blocker: open-codes; the sign is in neither pair.
-- D.116 *materia* (19.01:4-7): resolved on 24 Dec 2026 (`19.01:7` confirmed as italic capital `D = a`, bringing D.116 to 4 of 4; see below).
 
 ## Escalation
 

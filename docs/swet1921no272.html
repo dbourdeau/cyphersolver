@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kopp to Chicherin: SWET radiogram filed as No. 272, Berlin, 21 April 1921</title>
+<meta name="description" content="A Soviet radiogram from Berlin asks whether &ldquo;Hilger&rdquo; pays for radio messages, and how much. Deciphered with the known SWET table; 13 of 17 cipher words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">сообщите платит ли<br>Please report whether &hellip; pays</div>
+  <p class="kicker">Berlin &rarr; Moscow &middot; SWET, digit pairs in mixed columns &middot; 21 April 1921 &middot; known key applied, partial</p>
+  <h1>Kopp to Chicherin: SWET radiogram filed as No. 272, 21 April 1921</h1>
+  <p class="sub">The Soviet representative in Berlin asks who pays for the radio messages. His own cost about a hundred thousand a month.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Known key applied &middot; 13 of 17 cipher words</span></p>
+<dl>
+  <dt>The radiogram</dt><dd>In Russian, from Viktor Kopp in Berlin to Georgy Chicherin in Moscow, marked <i>swet</i>. The Polish radio station at Toru&#324; took it down on 24 April 1921.</dd>
+  <dt>Where</dt><dd>Central Military Archive (CAW-WBH), Warsaw, I.301.8.660 part 4, <a href="https://web.archive.org/web/20200704084659/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_4.pdf#page=1" rel="noopener">PDF p. 1</a> (143 MB). Formerly our catalogue entry 6457.</dd>
+  <dt>The cipher</dt><dd>Pairs of digits stand for letters and syllables. The digits were then written in columns and sent in a mixed order.</dd>
+  <dt>How it was deciphered</dt><dd>With the table and the column order already known from the <a href="swet1921.html">SWET messages</a>. Nothing was changed for this message.</dd>
+  <dt>What it says</dt><dd>Does &ldquo;Hilger&rdquo; pay for the radio messages they send, and how much? We have to pay about a hundred thousand a month.</dd>
+  <dt>Still open</dt><dd>Four of the 17 words miss a letter or two. The Polish operator lost one group of five digits.</dd>
+  <dt>Credit</dt><dd>Feng-Yi (Hamilton) Wang, with Gemini: transcription, decipherment, reading and translation (<a href="https://github.com/dbourdeau/cyphersolver/pull/3584" rel="noopener">PR #3584</a>). Craig Vander Galien: the table. David Oranchak: the column order (<a href="https://github.com/dbourdeau/cyphersolver/issues/3005" rel="noopener">issue #3005</a>). Daniel Bourdeau: catalogue entry.</dd>
+</dl>
+</div>
+
+<h2 id="reading"><span class="num">01</span> The message</h2>
+<figure class="creveal" data-src="reveal/swet1921no272.json"></figure>
+<p>Letters in square brackets were lost by radio and are supplied from the sense.</p>
+<blockquote lang="ru" translate="no"><p>Сообщите, платит ли &laquo;Хильгер&raquo; за радиотелеграммы, вы[с]ылаемые ими, ско[ль]ко. Нам приходи[т]ся платить около сто [т]ысяч в месяц.</p></blockquote>
+<blockquote><p>Please report whether &ldquo;Hilger&rdquo; pays for the radiotelegrams se[n]t by them, and how m[uc]h. We ha[v]e to pay about one hundred [th]ousand a month.</p></blockquote>
+<p>The contributor takes &ldquo;Hilger&rdquo; to be Gustav Hilger, the German representative in Moscow. The message does not say so, and it does not name the currency.</p>
+<p>The message is filed as No. 272, and we keep that name. But the number on the form looks more like 277. The next message on the same sheet is No. 278.</p>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<p>Craig Vander Galien recovered the SWET table from the intercepted messages, as the <a href="swet1921.html">SWET page</a> explains. Digits hidden in each message tell which column order was used and how long the text is. Here they point to order 090 and 144 digits. The variant that works is 090b, in which two columns are exchanged. David Oranchak found it on message No. 590.</p>
+<p>The sheet has only 140 digits of text, so one group of five is missing. The running count <i>00025</i> on the form also comes one group too early. With a gap put in as the third group, the hidden digits agree at both ends of the message, and Russian appears.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>The table and the order were fixed before this message was tried.</li>
+<li>The columns were shuffled 5,000 times. No shuffled order came near the real one.</li>
+<li>An AI agent compared the groups with the scan for this page and corrected one digit: 55136 for 55736. The operator puts a dot over every 1, and this digit has one. The text then gives <span lang="ru" translate="no">ими</span>, &ldquo;by them&rdquo;. Before, the word had been taken for a damaged <span lang="ru" translate="no">вами</span>, &ldquo;by you&rdquo;.</li>
+<li>No person has checked the work.</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> What is open</h2>
+<ul>
+<li><b>The lost group.</b> It takes a letter or a syllable from four words: <span lang="ru" translate="no">вы[с]ылаемые, ско[ль]ко, приходи[т]ся, [т]ысяч</span>. Each pair hit by the gap still has its second digit, and it fits the supplied letter every time.</li>
+<li>Another copy of the message would fill the gap. None is known.</li>
+</ul>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>Central Military Archive (CAW-WBH), Warsaw, I.301.8.660 part 4, PDF p. 1, via the Internet Archive copy of wbh.wp.mil.pl. The scan is linked, not shown.</li>
+<li>Other single messages in the same system: <a href="swet1921no185.html">No. 185</a> and <a href="swet1921no187.html">No. 187</a>.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/swet1921no272">targets/swet1921no272</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

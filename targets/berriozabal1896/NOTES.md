@@ -43,7 +43,12 @@ No reading found. The archive's card says *Legajo sin traducción* (contributor'
 
 ## Escalation
 
-- Siblings: the repeat in key No. 11 was looked for among the neighbouring records by Brice Dudout and not found. Known keys: No. 11 fails.
+- [x] siblings: the repeat in key No. 11 was looked for among the neighbouring records by Brice Dudout and not found
+- [x] clear-pages: the back of the form has only the note quoted above
+- [x] known-keys: No. 11 fails (Brice Dudout); the held keys of the same circle (reyes1886, reyes1890, reyes1902, escontria1902, escudero1891, and the new ones of huerta1901, cardenas1903 and escudero1890) applied on 24 Dec 2026: none gives Spanish
+- [x] print: nothing found on the web or in this repository; Narváez 2019 not seen
+- [n/a] key-rebuild: every number has a value
+- [n/a] retry: no word is unread
 
 ## Provenance and licence
 

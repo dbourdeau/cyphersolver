@@ -27,8 +27,15 @@ The key is not that of catalogue 11953 (targets/cardenas1903), targets/reyes1902
 
 ## Transcription doubts
 
-- The pages are pale. In review, lines 1 to 3 of page 1 and line 2 of page 2 were compared with the enlarged scan and agree with the copy wherever a digit can be made out; 3 and 8 are often not told apart. Lines 4 and 5 are only partly legible. The end of page 2, line 1 lies under the archive's watermark and was not confirmed.
-- 31 numbers differ from the copy in the catalogue entry of 22 December 2026. The contributor knew the likely text when changing them.
+- 48 (page 1, line 2, *dable*) - read: 48; checked: image, decode; the second digit could be 3, but 43 is d elsewhere and gives no word.
+- 30 (page 1, line 3, *mejor*) - read: 30; checked: image, decode; stands once, m by the sense.
+- 41 (page 2, line 1, *mayor*) - read: 41; checked: image, decode; clear, gives n; taken as a slip for m.
+- 3[.] and 1[.] (page 2, line 1, *operaciones*) - read: second digit not legible; checked: image, decode; counted as a hole.
+- 43, 9, 26 (page 2, line 1, *discreción*) - read: 43 9 26; checked: image, decode; under the watermark, not confirmed in review; the values give *dis*, which the next line continues.
+
+The pages are pale. In review, lines 1 to 3 of page 1 and line 2 of page 2 were compared with the enlarged scan and agree with the copy wherever a digit can be made out; 3 and 8 are often not told apart. Lines 4 and 5 are only partly legible. The end of page 2, line 1 lies under the archive's watermark and was not confirmed.
+
+31 numbers differ from the copy in the catalogue entry of 22 December 2026. The contributor knew the likely text when changing them.
 
 ## Who read it before
 
@@ -42,7 +49,12 @@ No reading found. The archive's card says only that the telegram is in cipher (c
 
 ## Escalation
 
-- Siblings: no other letter in this key is known. Known keys: No. 11 and the Reyes keys held here fail. Print: Narváez 2019 not seen.
+- [x] siblings: of nine cards for letters from Reyes to Huerta of 1901 only this one speaks of cipher (contributor); no other letter in this key is known
+- [x] clear-pages: no decipherment on the two pages
+- [x] known-keys: the held keys of the same circle (reyes1886, reyes1890, reyes1902, escontria1902, escudero1891, and the new ones of berriozabal1896, cardenas1903 and escudero1890) applied on 24 Dec 2026: none gives Spanish
+- [x] print: nothing found on the web or in this repository; Narváez 2019 not seen
+- [n/a] key-rebuild: the open numbers stand once or have an illegible digit
+- [x] retry: the whole passage was decoded again with the final key (replay.py); the doubtful words stay open
 
 ## Provenance and licence
 

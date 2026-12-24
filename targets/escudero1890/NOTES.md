@@ -21,8 +21,8 @@ DLI.12.2267.1 ([form](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/12/22
 
 ## Transcription doubts
 
-- l3, 81 in *García* - read: 81; checked: image; 84 is possible.
-- l4, 26 in *grave* - read: 26; checked: image; clear.
+- l3, 81 in *García* - read: 81; checked: image, decode; 84 is possible; 81 gives r by the last-digit rule and the name García, 84 has no value.
+- l4, 26 in *grave* - read: 26; checked: image, decode; clear; stands once, v by the sense.
 
 ## Who read it before
 
@@ -34,7 +34,12 @@ No reading found. The archive's card says *telegrama sin traducción* (contribut
 
 ## Escalation
 
-- Siblings: 2293, 2381 and 2490 of the same months are in other tables (targets/escudero1891). Clear pages: 2267 used in full.
+- [x] siblings: 2293, 2381 and 2490 of the same months are in other tables (targets/escudero1891)
+- [x] clear-pages: 2267 used in full; 2285 itself has no clear copy
+- [x] known-keys: the held keys of the same circle (reyes1886, reyes1890, reyes1902, escontria1902, escudero1891, and the new ones of berriozabal1896, huerta1901 and cardenas1903) applied on 24 Dec 2026: none gives Spanish
+- [x] print: nothing found on the web or in this repository; Narváez 2019 not seen
+- [x] key-rebuild: four values added by the last-digit rule
+- [x] retry: the whole passage was decoded again with the final key (replay.py); *que*, *García* and *grave* still each need a corrected or supplied letter
 
 ## Provenance and licence
 

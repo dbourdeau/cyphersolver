@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The publisher&rsquo;s number riddle in Louise Colet&rsquo;s Po&eacute;sies, Paris, 1842</title>
+<meta name="description" content="Two lines of figures at the end of Louise Colet&rsquo;s Po&eacute;sies (1842) are page numbers of the same book. A small letter at the foot of each page spells the hidden publisher&rsquo;s name: Quesneville.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">177 83 65 530 160 49 33 521 225 129 285<br>Q U E S N E V I L L E</div>
+  <p class="kicker">Paris &middot; the book is the key &middot; 1842 &middot; key recovered from the ciphertext alone</p>
+  <h1>The publisher&rsquo;s riddle in Louise Colet&rsquo;s <i>Po&eacute;sies</i>, 1842</h1>
+  <p class="sub">A man paid for a luxury edition of a poet&rsquo;s work and hid his name in it. The figures on the last leaf say on which pages to look.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from the ciphertext alone &middot; 11 of 11 letters</span></p>
+<dl>
+  <dt>The riddle</dt><dd>Two lines of figures, 58 digits, on the back of the last leaf of the <i>Po&eacute;sies</i> of Louise Colet. Only 25 copies were printed.</dd>
+  <dt>Where</dt><dd><i>&OElig;uvre de Mme Louise Colet, n&eacute;e R&eacute;voil, 1re partie, Po&eacute;sies</i> (Paris, Lacrampe, 1842), copy of the Biblioth&egrave;que nationale de France, <a href="https://gallica.bnf.fr/ark:/12148/bpt6k54037484/f551.item" rel="noopener">Gallica, view 551</a>. Formerly our catalogue entry 12206.</dd>
+  <dt>The cipher</dt><dd>The figures are page numbers of the same book. At the foot of each page stands one small capital letter.</dd>
+  <dt>How it was solved</dt><dd>Both lines divide into the same eleven page numbers. The second line has them in the order of the name.</dd>
+  <dt>What it says</dt><dd>Quesneville, the name of the publisher.</dd>
+  <dt>Still open</dt><dd>Nothing in the name. Two of the figures miss their page.</dd>
+  <dt>Credit</dt><dd>Tarruck Wheeler, with Claude Opus 5.6: solution (<a href="https://github.com/dbourdeau/cyphersolver/issues/3579" rel="noopener">issue #3579</a>, CC BY 4.0). Daniel Bourdeau: catalogue entry; its second reader had suggested page numbers. The name itself has been in print since 1919.</dd>
+</dl>
+</div>
+
+<h2 id="message"><span class="num">01</span> The riddle</h2>
+<figure class="creveal" data-src="reveal/colet1842.json"></figure>
+<figure data-credit="Biblioth&egrave;que nationale de France, bpt6k54037484, view 551, via Gallica; contrast raised"><img src="colet1842_figures.jpg" width="1100" height="655" alt="Two printed lines of figures between short rules: 33496583. 129160177225285521530. and 17783655301604933521225129285." loading="lazy">
+<figcaption>The figures as printed in 1842, on the back of the last leaf.</figcaption></figure>
+<p>On page 535 the unnamed publisher answers the author in verse. His name is written in this book, he says, and its meaning is hidden among her verses. The figures on the last leaf show where.</p>
+
+<h2 id="key"><span class="num">02</span> How the figures work</h2>
+<p>The first line is eleven page numbers in rising order: 33, 49, 65, 83, 129, 160, 177, 225, 285, 521, 530. The second line has the same eleven in another order. At the foot of each page the printer set one small capital, mostly after the number of the gathering, where it looks like a printer&rsquo;s mark.</p>
+<p>Taken in the order of the second line, the letters are: 177 Q, 83 U, 65 E, 530 S, 160 N, 49 E, 33 V, 521 I, 225 L, 129 L, 285 E.</p>
+<p><b>Two figures miss their page.</b> The S is on page 529, but the figure is 530, the back of the same leaf. The N is on page 153, but the figure is 160, the last page of the same gathering. The contributor saw no letter on pages 530 and 160. We did not open those two pages.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>We tested the division by program. The first line can be cut into rising page numbers up to 535 in only one way, and the second line then divides into the same eleven.</li>
+<li>An AI reviewer for this project saw the figures and all eleven letters on Gallica&rsquo;s images. No person has checked them.</li>
+<li>The name agrees with a source outside the book. In 1919 the journal <i>L&rsquo;Interm&eacute;diaire des chercheurs et curieux</i> named the publisher as Dr Quesneville.</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> What was known before</h2>
+<p>In 1919 that journal printed the figures and said that no solution was known (<a href="https://archive.org/details/lintermediairedeschercheursetcu79/page/n122/mode/1up" rel="noopener">vol. 79, cols. 224&ndash;225</a>). Its reprint has three changes that hide the pattern. A later note (<a href="https://archive.org/details/lintermediairedeschercheursetcu79/page/n239/mode/1up" rel="noopener">col. 459</a>) quoted a letter of Quesneville from 1842: the figures only give the name. How they give it was not explained, and we found no explanation elsewhere. Older notes in the same journal (vols. XVI, XVIII and XIX) were not checked.</p>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>Louise Colet, <i>Po&eacute;sies</i> (Paris, Lacrampe, 1842), <a href="https://gallica.bnf.fr/ark:/12148/bpt6k54037484" rel="noopener">Gallica bpt6k54037484</a>.</li>
+<li><i>L&rsquo;Interm&eacute;diaire des chercheurs et curieux</i>, vol. 79 (1919), cols. 224&ndash;225 and 459, via the Internet Archive.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/colet1842">targets/colet1842</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

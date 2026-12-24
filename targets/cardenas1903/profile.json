@@ -111,9 +111,11 @@
    "technique": [
     "key matching"
    ]
-  }
+  },
+  {"date": "2026-12-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 26 tokens, 20 types, es-modern order 4: reading -2.597 per letter; Verdict: too short.", "result": "partial"},
+  {"date": "2026-12-24", "kind": "sibling key", "technique": ["key matching"], "what": "Write-up check: the held keys reyes1886, reyes1890, reyes1902, escontria1902 and escudero1891, and the new ones of berriozabal1896, huerta1901 and escudero1890, applied to the numbers. None gives Spanish.", "result": "failed"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-24", "model": "es-modern", "file": "validation.tsv", "tokens": 26, "types": 20, "tokens_per_type": 1.3, "score": -2.597, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -2.597; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
   "class": "read in part",
   "key": "partial",
   "method": "key recovered from ciphertext-only",
@@ -123,9 +125,7 @@
    "transcription",
    "key recovered"
   ],
-  "verification": [
-   "historical consistency"
-  ],
+  "verification": ["historical consistency"],
   "provenance": "contributed",
   "key_file": "key.tsv",
   "first_break": true,

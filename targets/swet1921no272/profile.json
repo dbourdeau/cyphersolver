@@ -10,7 +10,7 @@
       "date": "1921-04-21",
       "year": 1921,
       "country": "Germany",
-      "route": "Viktor Kopp (Berlin/Nauen) → Georgy Chicherin (Moscow)",
+      "route": "Viktor Kopp (Berlin/Nauen) → Georgy Chicherin (Moscow)", "places": {"from": "Berlin", "to": "Moscow"},
       "language": "Russian",
       "pages": 1,
       "cleartext_in_document": "separate passages",
@@ -94,7 +94,8 @@
       "kind": "sibling key",
       "what": "Decoded late indicator (090, 144), verified early indicator alignment with missing group at body position 3, and applied frozen swet1921 order 090b and dinome table unchanged.",
       "result": "worked"
-    }
+    },
+    {"date": "2026-12-24", "kind": "transcription", "what": "Write-up check on the scan (AI): one digit corrected, 55736 to 55136 (the 1 is dotted). The unchanged key then gives 'imi' (by them) in place of the assumed '[va]mi' (by you). Header number looks like 277, not 272.", "result": "worked"}
   ],
   "outcome": {
     "provenance": "contributed",
@@ -115,25 +116,25 @@
       "historical consistency"
     ],
     "validation": {
-      "date": "2026-12-25",
+      "date": "2026-12-24",
       "model": "Frozen swet1921 pair-bigram log-likelihood permutation control (control.py)",
       "file": "decryption.txt",
       "tokens": 72,
-      "types": 42,
-      "tokens_per_type": 1.714,
-      "score": 0.24234,
+      "types": 40,
+      "tokens_per_type": 1.8,
+      "score": 0.26821,
       "nulls": {
         "permutation": {
           "n": 5000,
-          "mean": -0.6205,
-          "sd": 0.12339,
-          "max": -0.19526,
-          "z": 6.99,
+          "mean": -0.62284,
+          "sd": 0.12399,
+          "max": -0.19485,
+          "z": 7.19,
           "p": 0.0002
         }
       },
       "verdict": "pass",
-      "notes": "5,000 shuffled 22-column permutations under frozen swet1921 pair-bigram log-likelihood: z = 6.99, 0/5000 exceedances."
+      "notes": "5,000 shuffled 22-column permutations under frozen swet1921 pair-bigram log-likelihood: z = 7.19, 0/5000 exceedances."
     },
     "credits": [
       {
@@ -164,15 +165,15 @@
     ],
     "gaps": [
       {
-        "item": "Four payload digits from one dropped 5-digit group at body position g3 (between 90711 and 60064) and one clerk/radio dinome slip (07->l in [va]mi)",
+        "item": "Four payload digits from one dropped 5-digit group at body position g3 (between 90711 and 60064)",
         "blocker": "needs-physical-access",
         "detail": "The Polish Torun intercept omits 1 of the 25 groups before counter 00025; recovering the dropped group literally requires a duplicate intercept sheet or Moscow NKID archive copy."
       }
     ],
-    "fraction_read": 0.705882,
+    "fraction_read": 0.764706,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "12 of 17 cipher words literal in reading_ru.md; 4 bracketed letters arise from the single dropped 5-digit group g3, and 1 dinome (лми for [ва]ми) is a reception/clerk slip.",
+    "fraction_read_source": "13 of 17 cipher words literal in reading_ru.md; the 4 bracketed letters arise from the single dropped 5-digit group g3.",
     "texts": [
       {
         "doc": "6457",
@@ -183,11 +184,11 @@
         "decryption": "decryption.txt",
         "reading": "reading_ru.md",
         "translation": "translation_en.md",
-        "summary": "Kopp asks Chicherin whether Gustav Hilger pays for radiotelegrams sent from Moscow and how much, noting that Berlin pays around 100,000 per month.",
-        "reading_review": {"grade": "B", "by": "PR review of #3584 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "Two connected Russian sentences: whether Hilger pays for the radiograms sent by Moscow, and that Berlin pays about a hundred thousand a month. The four letters lost with the dropped group and the slip in [va]mi are bracketed; 12 of 17 words exact."},
+        "summary": "Kopp asks Chicherin whether Gustav Hilger pays for the radiotelegrams that they send and how much, noting that Berlin pays around 100,000 per month.",
+        "reading_review": {"grade": "B", "by": "PR review of #3584 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "Two connected Russian sentences: whether Hilger pays for the radiograms, and that Berlin pays about a hundred thousand a month. The four letters lost with the dropped group are bracketed. One word was corrected after this review (imi for [va]mi, 24 Dec 2026): 13 of 17 words exact."},
         "cipher_words": 17,
-        "holes": 5,
-        "read_share": 0.705882
+        "holes": 4,
+        "read_share": 0.764706
       }
     ],
     "first_break": false
