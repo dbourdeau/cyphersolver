@@ -315,6 +315,33 @@
       "technique": [
         "crib testing"
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "access",
+      "what": "Worked out a script route to the ANOM images: the item IIIF manifest (recherche-anom.culture.gouv.fr/ark:/61561/<id>/manifest) and the IIIF image server (/iiif/MINISTERES/SEM/C8/C8_A/C8A_0NN//FRANOM23_C8A_0NN_NNNN.jpg/...) answer scripts without the Anubis proof-of-work page; robots.txt crawl-delay 5 s kept. About two thirds of the images return 404 ('can't write cache'); those, and the original-file route (/archive/download, behind Anubis), need a browser.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "sibling key",
+      "what": "Thumbnail sweep (221 px, contact sheets checked by eye) of C8 A 63 (258 of about 716 images served), C8 A 64 (171 of about 606) and C8 A 62 (served images of about 700) for coded letters with an interlinear decipherment. C8 A 63 and 64: only the known target (C8 A 64 images 0001-0005) and sibling (C8 A 63 images 0374-0375). C8 A 62 image 0345: Beauharnais to the minister, Martinique 2 Oct 1759, eight code lines with a contemporary decipherment above each.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "sibling key",
+      "what": "Transcribed and aligned the 1759 glossed letter (sibling1759_pairs.txt). Same code: about 30 shared groups agree with the sibling-attested values (614 de, 674 s, 458 la, 490 est, 286 je, 423 le, 218 que, 569 les, 591 vous, 602 partie, 272 na, 125 ti, 143 on ...). Context-only values confirmed: 389 si, 378 no, 234 i, 482 ar, 51 lo, 123 cha, 15 ge, 294 do, 437 mi, 409 secour, 159 cé, 642 qu'il (value corrected from 's qu'il', so 'moin[s]' is now marked). Context value 576 nos corrected to des (partie des habitants). New: 100 ennemi (l'ennemi ... est à notre porte). 142 left unconfirmed (espérer would make it 'rer', against proposer/milliers in the target). Verso (image 0346) not served: needs a browser.",
+      "result": "worked",
+      "technique": [
+        "crib testing"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "verification",
+      "what": "strict_count.py re-run after the key and reading changes: 206 of 410 cipher words sure (0.502; the l'[100]ce[511] word split into 'ennemi' and 'ce[511]'), context 99, doubtful 36, supplied 28, open 41. docs/_replay.py: reproduces, every difference marked.",
+      "result": "worked"
     }
   ],
   "outcome": {
