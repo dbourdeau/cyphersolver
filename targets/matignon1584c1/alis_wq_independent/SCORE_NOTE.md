@@ -1,15 +1,22 @@
-# Score Note — Matignon Cipher-1 (`cat#2840`)
 
-## Repository Model Verification (`fr-1530-despatches`)
-Using the repository's own French language model (`lang.lm.load('fr-1530-despatches')`) as reported by the maintainers on this decode:
-- **Matignon decode (`cat#2840`):** **`−3.04` per letter**
-- **Best of 1,000 shuffled alphabets:** **`−4.58` per letter**
+# Independent Decode — Hautefort 1584 (`cat#2841`, BnF fr. 15568 ff. 207r–209v)
 
-`audit_matignon_key.py` has been updated to read `transcription_70lines.txt` and `key.tsv` directly from this folder and call `from lang import lm; lm.load('fr-1530-despatches')` instead of referencing a local `fr_4gram.bin` or `decode_matignon_full.py`.
+- **Status:** Submitted as an **independent decode** (not a sign-level transcription).
+- **Scope:** Separate subfolder only; no shared files touched (respecting `minimumnz`'s reservation through 25 December).
+- **Independence:** Prepared independently from Gallica `ark:/12148/btv1b9063927n` (views 215–218) and Satoshi Tomokiyo's public Hautefort key image, without having seen `targets/hautefort1584/` or PR #2496.
 
-## Note on Earlier Scores
-- The earlier **`−6.5025` / `0.05 sigma`** header came from a byte-offset bug in an early local script (`fr_4gram.bin` read from offset `0` instead of `sz - 456976 * 4`).
-- The earlier **`−5.2519` / `+19.51 sigma`** figure came from that local `fr_4gram.bin` file (not distributed in this repo), so we use the maintainers' reproducible **`−3.04` vs `−4.58`** result as the canonical figure here.
+## Honest Scope Notes
+1. **No saved raw-sign file:** I did **not** save a separate sign-by-sign raw token file for these six pages, so `raw_decode_by_folio_line.tsv` should be treated as a **decode**, not a transcription.
+2. **Line count corrected:** `raw_decode_by_folio_line.tsv` has **70 wrapped decode rows** (the earlier script header mistakenly said "136 lines"). `verify_hautefort_6pages.py` has been updated to match and to use the repository's `fr-1530-despatches` model.
+3. **Key table scope:** `key.tsv` lists the **9 additions/proposals and nomenclators** we tracked explicitly on top of Satoshi Tomokiyo's published Hautefort key image (`henryiii.htm`); I did not encode the full base key table as a separate TSV.
+4. **Verification score (`fr-1530-despatches`, maintainer run):** **`−2.66` per letter** vs **`−4.40`** for the best of 1,000 shuffled alphabets.
 
-## Note on Sign `6` (`p` vs `m`)
-In `transcription_70lines.txt`, `6` and `6bar` were pooled under `p` (with `m` assigned separately to `I`, `8`, and `lam2`). I did not separate a `p` form from an `m` form of sign `6` reliably on the scans I used, so `pin` (V17) and `axces` (V22) remain open.
+## Oval Sign (`mm` vs `m`) — `omis` and `personaige`
+- **`dommaige`** is on **f. 209v, line 9** on the scan (confirmed by maintainers; wrapped row 5 in our TSV).
+- **`omis` (f. 207r, line 1):** Raw decode reads `idcure auoir l m s n o u` — not cleanly resolved.
+- **`personaige` (f. 208r):** Raw decode reads `perso ngise` (wrapped row 3) — no barred-circle `mm` glyph recorded there.
+
+## Files
+- `raw_decode_by_folio_line.tsv` — 70 wrapped decode rows indexed by folio
+- `key.tsv` — 9 non-standard/proposed/nomenclator additions over Tomokiyo's published key
+- `verify_hautefort_6pages.py` — scoring script using `lang.lm.load('fr-1530-despatches')`
