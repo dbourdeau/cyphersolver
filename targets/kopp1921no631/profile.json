@@ -86,7 +86,7 @@
       "Gemini (Google), 22 Dec 2026: transcribed 190 groups from I_301_8_660_3.pdf pp. 48-49, aligned 25-group counters and dual SWET decimal indicators, applied 27-column SWET Order 031 permutation [4, 19, 23, 14, 24, 2, 3, 6, 12, 15, 17, 5, 9, 0, 25, 11, 18, 1, 22, 7, 8, 13, 21, 10, 16, 20, 26] with unchanged targets/swet1921/key.tsv, and executed three 5,000-trial random permutation controls."
     ],
     "first_date": "2026-12-22",
-    "last_date": "2026-12-22"
+    "last_date": "2026-12-25"
   },
   "solution": [
     {
@@ -121,13 +121,19 @@
       "technique": [
         "statistical test"
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "Scan-verification pass (25 Dec 2026, 220 DPI crop of p. 48): corrected `12476→12470` (clearly `0` on the typescript), resolving `сове[р]шенно` → `совершенно` (73/100 exact words = 73.0%, 414/435 exact pairs = 95.2%) — read: verified against 220 DPI scan; checked: image, decode.",
+      "result": "worked"
     }
   ],
   "outcome": {
     "class": "read in part",
     "key": "not applicable",
     "method": "read with known key",
-    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 27-column SWET Order 031 permutation [4, 19, 23, 14, 24, 2, 3, 6, 12, 15, 17, 5, 9, 0, 25, 11, 18, 1, 22, 7, 8, 13, 21, 10, 16, 20, 26]; 72 of 100 cipher words are exact (72.00%, 413/435 scored pairs exact = 94.9%, 0.0% unmarked differences).",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 27-column SWET Order 031 permutation [4, 19, 23, 14, 24, 2, 3, 6, 12, 15, 17, 5, 9, 0, 25, 11, 18, 1, 22, 7, 8, 13, 21, 10, 16, 20, 26]; 73 of 100 cipher words are exact (73.00%, 414/435 scored pairs exact = 95.2%, 0.0% unmarked differences).",
     "contribution": [
       "transcription",
       "sender or date identified"
@@ -140,9 +146,9 @@
       "historical consistency"
     ],
     "validation": {
-      "date": "2026-12-22",
+      "date": "2026-12-25",
       "verdict": "pass",
-      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (72/100 exact words = 72.0%, 413/435 exact pairs = 94.9%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 6.78 / 12.90 / 12.77, 0/5000 exceedances)."
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (73/100 exact words = 73.0%, 414/435 exact pairs = 95.2%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 6.78 / 12.90 / 12.77, 0/5000 exceedances)."
     },
     "credits": [
       {
@@ -170,15 +176,15 @@
     ],
     "gaps": [
       {
-        "item": "28 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness Polish intercept sheet",
+        "item": "27 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness Polish intercept sheet",
         "blocker": "illegible",
         "detail": "Single-witness Polish radio-intercept copy in I_301_8_660_3.pdf pp. 48-49 with no parallel NARA M316 or Moscow outgoing copy staged"
       }
     ],
-    "fraction_read": 0.72,
+    "fraction_read": 0.73,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 27-column Order 031: 72 of 100 cipher words exact (72.00%), 28 marked, 0 unread, 0 unmarked (413/435 scored pairs exact = 94.9%).",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 27-column Order 031: 73 of 100 cipher words exact (73.00%), 27 marked, 0 unread, 0 unmarked (414/435 scored pairs exact = 95.2%).",
     "key_file": [
       "key.tsv",
       "key.json"
@@ -195,10 +201,16 @@
         "translation": "translation.md",
         "language": "ru",
         "state": "read in part",
-        "reading_review": {"grade": "B", "by": "PR review of #3102 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "Connected Russian on Grabski's and Pilsudski's statements, with the commas spelled out; small repairs. 72 of 100 words exact, the rest repaired in brackets."},
-        "read_share": 0.72,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3102 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-24",
+          "note": "Connected Russian on Grabski's and Pilsudski's statements, with the commas spelled out; small repairs. 72 of 100 words exact, the rest repaired in brackets."
+        },
+        "read_share": 0.73,
         "cipher_words": 100,
-        "holes": 28,
+        "holes": 27,
         "summary": "Relayed by Viktor Kopp (repeat transmission of SWET Radiogram Nr 631 on 13 July 1921, continuing Nr 630 / catalogue #9011): reports Sejm Foreign Affairs Commission chairman Stanisław Grabski agreeing not to block Foreign Minister Skirmunt's program while favoring rapprochement only with Czechoslovakia rather than Kaunas Lithuania, and Józef Piłsudski declaring the Little Entente irrelevant to Poland following the Romanian alliance."
       }
     ]

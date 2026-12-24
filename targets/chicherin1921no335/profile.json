@@ -86,7 +86,7 @@
       "Gemini (Google), 22 Dec 2026: transcribed 142 groups from I_301_8_660_3.pdf pp. 5-6, aligned 25-group counters and dual SWET decimal indicators, applied 22-column SWET Order 098 permutation [8, 20, 17, 10, 13, 3, 4, 18, 15, 7, 5, 2, 6, 14, 0, 19, 16, 1, 11, 12, 9, 21] with unchanged targets/swet1921/key.tsv, and executed three 5,000-trial random permutation controls."
     ],
     "first_date": "2026-12-22",
-    "last_date": "2026-12-22"
+    "last_date": "2026-12-25"
   },
   "solution": [
     {
@@ -121,13 +121,19 @@
       "technique": [
         "statistical test"
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "All 142 groups on CAW-WBH I.301.8.660/3 pp. 5–6 were re-verified at 220 DPI on 25 Dec 2026, confirming all 3 maintainer-flagged `7`/`2` groups on p. 6 plus 3 additional `7`/`1`/`2` misreadings (`91701→91101`, `902220→902270` normalized in `key.json` as `90270`, `21271→71271`, `28775→78775`, `39279→39779`, `61287→61787`), raising exact words from 43/64 (67.2%) to 48/63 (76.2%; removing the spurious `[или]` formerly spanning unmapped pair `61` plus `42→47=в`) and exact scored pairs from 301/328 (91.8%) to 307/328 (93.6%) with 0.0% unmarked differences.",
+      "result": "worked"
     }
   ],
   "outcome": {
     "class": "read in part",
     "key": "not applicable",
     "method": "read with known key",
-    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 22-column SWET Order 098 permutation [8, 20, 17, 10, 13, 3, 4, 18, 15, 7, 5, 2, 6, 14, 0, 19, 16, 1, 11, 12, 9, 21]; 43 of 64 cipher words are exact (67.19%, 301/328 scored pairs exact = 91.8%, 0.0% unmarked differences).",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 22-column SWET Order 098 permutation [8, 20, 17, 10, 13, 3, 4, 18, 15, 7, 5, 2, 6, 14, 0, 19, 16, 1, 11, 12, 9, 21]; 48 of 63 cipher words are exact (76.19%, 307/328 scored pairs exact = 93.6%, 0.0% unmarked differences).",
     "contribution": [
       "transcription",
       "sender or date identified",
@@ -141,9 +147,9 @@
       "historical consistency"
     ],
     "validation": {
-      "date": "2026-12-22",
+      "date": "2026-12-25",
       "verdict": "pass",
-      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (43/64 exact words = 67.2%, 301/328 exact pairs = 91.8%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 7.50 / 12.06 / 11.66, 0/5000 exceedances)."
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (48/63 exact words = 76.2%, 307/328 exact pairs = 93.6%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 7.50 / 12.06 / 11.66, 0/5000 exceedances)."
     },
     "credits": [
       {
@@ -177,15 +183,15 @@
     ],
     "gaps": [
       {
-        "item": "21 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness Polish intercept sheet",
+        "item": "15 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness Polish intercept sheet",
         "blocker": "workable",
         "detail": "Single-witness Polish radio-intercept copy in I_301_8_660_3.pdf pp. 5-6 with no parallel NARA M316 or Moscow outgoing copy staged"
       }
     ],
-    "fraction_read": 0.6719,
+    "fraction_read": 0.7619,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 22-column Order 098: 43 of 64 cipher words exact (67.19%), 21 marked, 0 unread, 0 unmarked (301/328 scored pairs exact = 91.8%).",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 22-column Order 098: 48 of 63 cipher words exact (76.19%), 15 marked, 0 unread, 0 unmarked (307/328 scored pairs exact = 93.6%).",
     "key_file": [
       "key.tsv",
       "key.json"
@@ -202,10 +208,16 @@
         "translation": "translation.md",
         "language": "ru",
         "state": "read in part",
-        "reading_review": {"grade": "B", "by": "PR review of #3102 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "Connected Russian: points four and five on the Petrograd works, Motovilikha and Tsaritsyn; the start of point four is raw. 43 of 64 words exact, the rest repaired in brackets."},
-        "read_share": 0.671875,
-        "cipher_words": 64,
-        "holes": 21,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3102 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-24",
+          "note": "Connected Russian: points four and five on the Petrograd works, Motovilikha and Tsaritsyn; the start of point four is raw. 43 of 64 words exact, the rest repaired in brackets."
+        },
+        "read_share": 0.761905,
+        "cipher_words": 63,
+        "holes": 15,
         "summary": "Sent by Georgy Chicherin in Moscow (`Sehr dringend`, 14 July 1921, NKID Nr 4295, Radiogram Nr 335) to Soviet envoy Viktor Kopp in Berlin using newly recovered 22-column SWET Order `098`: sets out urgent negotiation points 4 and 5 regarding a German industrial consortium's secret talks to revive Soviet defense industry, asking whether production will stay in Petrograd or involve re-equipping the Motovilikha (Perm) and Tsaritsyn artillery plants by transferring machinery from the Putilov and Obukhov works."
       }
     ]

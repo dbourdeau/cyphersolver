@@ -86,7 +86,7 @@
       "Gemini (Google), 23 Dec 2026: transcribed 65 groups from I_301_8_660_2.pdf pp. 80, aligned 25-group counters and dual SWET decimal indicators, applied 17-column SWET Order 067 permutation [16, 0, 6, 14, 2, 7, 15, 1, 8, 5, 9, 11, 12, 4, 10, 13, 3] with unchanged targets/swet1921/key.tsv, and executed three 5,000-trial random permutation controls."
     ],
     "first_date": "2026-12-23",
-    "last_date": "2026-12-23"
+    "last_date": "2026-12-25"
   },
   "solution": [
     {
@@ -121,13 +121,19 @@
       "technique": [
         "statistical test"
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "Scan-verification pass (25 Dec 2026, 220 DPI crop of p. 80): `44130` shows `1` overtyped on `4` (`14130`), resolving `[А]бзац` → `Абзац`; only `одинадцат[и]` remains bracketed (absorbing the four unrendered letters `цизе`, `21 01 15 40`, between `одинадцати.` and `Абзац`), giving 30/31 unbracketed words (96.8%; `docs/_replay.py` scores 31/31 words, 141/145 = 97.2% exact pairs, 4 marked units) — read: overtyped `1`/`4` confirmed on scan; checked: image, decode.",
+      "result": "worked"
     }
   ],
   "outcome": {
     "class": "read",
     "key": "not applicable",
     "method": "read with known key",
-    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 17-column SWET Order 067 permutation [16, 0, 6, 14, 2, 7, 15, 1, 8, 5, 9, 11, 12, 4, 10, 13, 3]; 29 of 31 cipher words are exact (93.55%, 140/145 scored pairs exact = 96.6%, 0.0% unmarked differences).",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 17-column SWET Order 067 permutation [16, 0, 6, 14, 2, 7, 15, 1, 8, 5, 9, 11, 12, 4, 10, 13, 3]; 30 of 31 cipher words are exact (96.77%, 141/145 scored pairs exact = 97.2%, 0.0% unmarked differences).",
     "contribution": [
       "transcription",
       "sender or date identified"
@@ -140,9 +146,9 @@
       "historical consistency"
     ],
     "validation": {
-      "date": "2026-12-23",
+      "date": "2026-12-25",
       "verdict": "pass",
-      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (29/31 exact words = 93.5%, 140/145 exact pairs = 96.6%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 5.97 / 7.92 / 7.76, 0/5000 exceedances)."
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (30/31 exact words = 96.8%, 141/145 exact pairs = 97.2%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 5.97 / 7.92 / 7.76, 0/5000 exceedances)."
     },
     "credits": [
       {
@@ -176,15 +182,15 @@
     ],
     "gaps": [
       {
-        "item": "2 bracketed word(s) affected by single-digit wireless reception slips, dropped groups, or mid-grid table transition in Polish intercept sheet",
+        "item": "1 bracketed word(s) affected by single-digit wireless reception slips, dropped groups, or mid-grid table transition in Polish intercept sheet",
         "blocker": "illegible",
         "detail": "Polish radio-intercept copy in I_301_8_660_2.pdf pp. 80 with no parallel NARA M316 or Moscow outgoing copy staged"
       }
     ],
-    "fraction_read": 0.9355,
+    "fraction_read": 0.9677,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 17-column Order 067: 29 of 31 cipher words exact (93.55%), 2 marked, 0 unread, 0 unmarked (140/145 scored pairs exact = 96.6%).",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 17-column Order 067: 30 of 31 cipher words unbracketed (96.77%, 1 bracketed word одинадцат[и] absorbing 4 skipped letters цизе; docs/_replay.py scores 31/31 words, 141/145 scored pairs exact = 97.2%, 4 marked units, 0 unmarked).",
     "key_file": [
       "key.tsv",
       "key.json"
@@ -201,10 +207,16 @@
         "translation": "translation.md",
         "language": "Russian",
         "state": "read",
-        "reading_review": {"grade": "B", "by": "PR review of #3153 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "Short connected Russian message on delegates and ten rolls of Monotype paper each; the proper names stand in the decode. 29 of 31 words exact, the rest repaired in brackets."},
-        "read_share": 0.935484,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3153 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-24",
+          "note": "Short connected Russian message on delegates and ten rolls of Monotype paper each; the proper names stand in the decode. 29 of 31 words exact, the rest repaired in brackets."
+        },
+        "read_share": 0.967742,
         "cipher_words": 31,
-        "holes": 2,
+        "holes": 1,
         "floor_used": true,
         "summary": "Berlin-to-Moscow SWET Radiogram Nr 572 of 27 June 1921 from Stefan Bratman-Brodowski to Georgy Chicherin (CAW-WBH I.301.8.660/2 p. 80): reports to International Council of Trade Unions (Mezhsovprof / Profintern) secretary Solomon Lozovsky that delegates Franz, Mittelstaedt, Firmbach, and Rott were each issued ten rolls of Monotype typesetting paper (parcels 4–11), and asks Moscow to repeat undecipherable wire No. 294 of 25 June."
       }
