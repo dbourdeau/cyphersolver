@@ -1,8 +1,31 @@
-# Vieregg (Munich) and Ritter (Vienna), 1778 (BayHStA, Gesandtschaft Wien 713 and 714): the undated P.S. and the letter of 24 January already known in clear; the other pieces decoded, not read
+# Vieregg (Munich) and Ritter (Vienna), 1778 (BayHStA, Gesandtschaft Wien 713 and 714): key checked twice on pages kept out; four pieces already known in clear, five decoded, not read
 
-Status: read in part. **The undated P.S. (images 72 and 73, 134 of the 272 coded words) and the letter of 24 January 1778 (volume 714, 35 words) are already known in clear**: the clear text of the P.S., written at the time, is on the next image, 74 right; that of the letter stands above its numbers. **PR #3396 and earlier versions of these notes were wrong to say that it had no clear text beyond the 42 numbers glossed between the lines.** The five other pieces stay **decoded, not read**: of their 103 coded words, 47 rest on grade A values only (0.456). Unless volume 714 is named, image numbers are those of volume 713.
+Status: read in part. **The key passed two tests on pages kept out of it** (24 December 2026), each on a long coded P.S. whose clear text of the time stands on the next pages of Gesandtschaft Wien 714. Protocol, key, instructions and programs were hashed before the images were opened; the numbers were copied twice and a full reading was proposed, hashed and committed before anyone in the test opened the clear text.
 
-**First measure on pages kept out, 24 December 2026: not enough to validate the key** (`verification/suite-w714/`). The letter of 24 January 1778, images 26 and 27 of volume 714, has numbers of the same code with their clear text above. Key, rule and program were hashed before these images were opened for the test; agents copied the numbers with those words masked, and others copied the words apart. **13 of 15 places right (0.867); best of 5,000 shuffled keys 0.600.** The rule asked for at least 25 places, 0.85, and 0.30 above the shuffled keys: there were too few places, and the margin (0.267) also falls short. The key stays **proposed, not validated**. Our research thread had seen these images when it surveyed the volume, and pointed them out; it passed on no number and no word.
+| Test | Key | Places right, grades A and B | Best of 5,000 shuffled keys |
+|---|---|---|---|
+| undated P.S., images 127 and 128 (`verification/suite-w714b/`) | 138 values | **67 of 75 (0.893)** | 0.333 |
+| P.S. of 13 November 1778, images 138 and 139 (`verification/suite-w714c/`) | 200 values | **85 of 93 (0.914)** | 0.194 |
+| the same, beside it, without a say | the 138 values | 70 of 77 (0.909) | 0.260 |
+
+The rule, the same for both: at least 25 places, 0.85, and 0.30 above the best shuffled key. An earlier test, on the letter of 24 January, had failed for want of places: 13 of 15 (`verification/suite-w714/`).
+
+**What the tests do not say.** They bear on the values the key had before each of them, and only on those that occur there. The 57 values added and 7 changed after the second test are untested. The five pieces without a clear text of the time stay **decoded, not read**: 66 of their 103 coded words rest on grade A values (0.641); without the letter-and-number names, 60 of 88 (0.682).
+
+**Four pieces are already known in clear**, 400 of the 503 coded words: the undated P.S. of volume 713 (clear text on image 74 right), the letter of 24 January 1778 (above its numbers), and the two P.S. above. None is a decipherment of ours. **PR #3396 and earlier versions of these notes were wrong to say that the first had no clear text beyond the 42 numbers glossed between the lines.** Unless volume 714 is named, image numbers are those of volume 713.
+
+**The readings proposed before the clear text was opened**, scored apart; they validate nothing:
+
+| Coded words wholly right | Marked sure | Marked probable | Open | All |
+|---|---|---|---|---|
+| images 127 and 128 | 53 of 57 (0.930) | 25 of 45 (0.556) | 0 of 12 | 78 of 114 (0.684) |
+| images 138 and 139 | 62 of 65 (0.954) | 42 of 49 (0.857) | 0 of 3 | 104 of 117 (0.889) |
+
+In the first, words that fitted the sentence well were wrong: *preuves effectives de cette reconnoissance* is *assurances positives de concours efficace*. A word guessed from context alone is not a reading.
+
+**The misses.** Of the 16 places that failed, 15 are neighbouring forms (*l'Impe* for *l'Impératrice*, *traités* for *traité*, *craindre* for *crain*...) and one is a wrong value (376, *eux*, is *eu*). **Three places of the second test count as right though the word was wrongly divided**: 1215 is *tion*, not *on* (twice), and 883 *propos*, not *proposi*. Counted as wrong, they leave 82 of 93 (0.882), still above the threshold.
+
+Our research thread had seen these pages, clear text included, before the tests, and pointed them out; it passed on no number and no word of them.
 
 **The key against that clear text** (`verification/suite-074/`). Our research thread had already seen image 74: small, with the whole volume, on 23 and 24 December, then at full size on 24 December, when it noticed the likeness with our published summary. The notes of the agents who made the key do not list image 74 among the images they opened, and the solvers were given only typed text without it; that rests on their notes. **So this is not a test on a page kept out**: the key was made on these very numbers, and the measure only says whether the values guessed for this P.S. were right. Keys, rule and program were hashed before image 74 was copied. The key as it stood before 24 December: **60 of 63 places right (0.952)** for the values found from context, grades A and B; best of 5,000 shuffled keys 0.190. Grade A 42 of 42, grade B 18 of 21; grade C, outside the measure, 15 of 22.
 
@@ -23,8 +46,10 @@ Bayerisches Hauptstaatsarchiv (BayHStA), München, **Gesandtschaft Wien 713**, l
 | 113 left | P.S. of Ritter, entered before no. 23, Vienna, 1 February 1778 | 19 | none |
 | 118 right | Ritter to Vieregg, continuation "ad Num 26", Vienna, 7 March 1778 | 16 | none |
 | **volume 714**, 26 left and 27 right | Vieregg to Ritter, Munich, 24 January 1778, received in Vienna on the 30th (date and signature on images 25 right and 28 left, seen on small images only) | 40, one struck out | **all**, above the numbers |
+| **volume 714**, 127 right and 128 left | P.S. of Vieregg to Ritter, no date on these pages | 149 | **all**, images 128 right and 129 left |
+| **volume 714**, 138 right and 139 left | P.S. of Vieregg to Ritter, 13 November 1778 | 160 | **all**, images 140 right and 141 left |
 
-That the two P.S. are from Vieregg to Ritter comes from the archive's title and our earlier survey; they are not signed on these images.
+That the P.S. of images 66 and 72 are from Vieregg to Ritter comes from the archive's title and our earlier survey; they are not signed on these images.
 
 ## What the undated P.S. says (clear text of the time)
 
@@ -40,13 +65,26 @@ What we had got wrong: *Straubing* (the word is *partage*), *plan of the mediati
 
 Three passages, in a letter of protest at the Austrian occupation of Sulzbach. Vieregg doubts, in his despair, *the sentiments of the Emperor and of the Empress*. The Court of Vienna *had us sign a deed* which *gives it a real right*, whereas the right it first relied on *was not quite such*. And until Munich can *repel acts of force by the ways of law*, the troops advance. Text: `reading/letter_24jan1778.md`.
 
+## What the two P.S. of volume 714 hide (clear text of the time)
+
+- **Images 127 and 128, undated.** Munich reads Prince Kaunitz's words to Ritter much as he does. It is embarrassed: how can it promise effective support for the success of the Empress's declaration in favour of the Palatine House without being treated as an enemy by the Imperial army, if, as is to be feared, Vienna's proposals are rejected? Ritter must skilfully turn aside any proposal that would lead to that. A letter from the Elector to the Empress would be no trouble, but such assurances are. Baron Groschlag is to be sent back to the Directory. Text: `reading/PS_w714_127.md`.
+- **13 November 1778.** Any decisive course would drag Munich into a war of which it would be the sacrifice, and its only reason for the convention with the Imperial Court had been to avoid a war. Vienna wants the Estates of the Empire to adopt a conclusum; the King of Prussia seems to want the same from the Protestant party and may get the majority. He will never give up the reunion of the Margraviates of Franconia, and France is persuaded of it. Text: `reading/PS_13nov1778.md`.
+
 ## Key
 
-`key.tsv`: 138 values, 114 of grade A (56 written above the numbers at the time, 18 of them in the letter of 24 January; 39 more given by the clear text of image 74; 18 from context and confirmed by it; 1 from context only), 20 of grade B, 4 of grade C.
+`key.tsv`: 257 values, 213 of grade A, 43 of grade B, 1 of grade C. The keys as tested are `verification/suite-w714b/cle-138.tsv` and `verification/suite-w714c/cle-200.tsv`.
 
-- **A**: written at the time above the numbers, or given by the clear text of image 74, or found from context by two solvers blind to each other and fitting two places or more.
+- **A**: written at the time above the numbers, or given by a clear text of the time, or found from context by two solvers blind to each other and fitting two places or more.
 - **B**: the clear text gives the word but not how the numbers share it; or found by both solvers, one place only.
 - **C**: the solvers differ, or only one proposes it.
+
+**Added after the second test, from images 140 and 141** (`verification/suite-w714c/APRES-LE-TEST.txt`): 57 values, 8 raised to A, 7 changed:
+
+- 800 *i* (was *ti*), 1215 *tion* (*on*), 883 *propos* (*proposi*), 847 *sit* (*si*), 878 *tes* (*te*): wrong divisions of ours, from the first test, put right by *a-bout-i-roit*, *con-ven-tion*, *propos-i-tions*, *sui-tes*;
+- 376 *eu* (was *eux*, from context): so *yeux* on image 66 is written *y-eu*;
+- 1149 *engager* (was *engagemens*, grade C); on image 123 the noun still fits.
+
+**Added after the first test, from images 128 and 129** (`verification/suite-w714b/APRES-LE-TEST.txt`): 62 values, 4 raised from B to A (1209 *pour*, 139 *roit*, 866-922 *dou-ter*), none changed. The letter before 313 (*Prince de Kaunitz*) may be P or L.
 
 **Added after the test, from the letter of 24 January** (`verification/suite-w714/APRES-LE-TEST.txt`). No value was changed.
 
@@ -56,6 +94,8 @@ Three passages, in a letter of protest at the Austrian occupation of Sulzbach. V
 - 1104 may be 104: a letter crosses its first figure.
 
 One more word of the five other pieces now rests on a grade A value: "dans tous ses [1129]" is *dans tous ses droits* (image 113).
+
+**What the five other pieces gain**: "nous ne [909-191] *plus avoir la même* [1127]" (image 66); "pour ne pas *donner de l'*[53] *au Roi de Prusse*" and "si *ce Prince* [138-356]" (image 24); "doit avoir *dit que le* [L202] a eu [145] *au Roi de Prusse*" (image 113). For a later worker to try, not in the key: *ombrage* for 53, *alloit* for 138-356.
 
 **Erratum from the clear text of image 74** (`verification/suite-074/ERRATUM.txt`), made after the measure:
 
@@ -103,17 +143,21 @@ Some fit without help from the clear words: *au-tri-che* (923-867-674), *du-ché
 
 ## Limits
 
+- In the two tests of volume 714 the freeze did not leave the machine before the measure: hashes and commits are local. The words are placed at best for the key under test; the shuffled keys have the same favour. The two P.S. share 38 distinct numbers.
+- The clear text of images 127-128 goes on to image 129, which was obtained at full size after the copy of image 128 and before the measure; the protocol provided for it. One accent there was not sent to an arbiter.
+- In the second test the question mark of *aboutiroit-il?* was taken by the program for a copyist's doubt: three places left out. The end of that P.S., in clear after image 139, is not copied.
 - The coordinator saw the images reduced before writing the protocol.
 - Image 118 (4,687 x 3,423 pixels) was fetched by a declared program, not by the agent who ran the test. The two copyists were not shown the first five lines of its left page (a misplaced crop); the coordinator opened them: clear text, no number. Images 117 and 119 have since been seen at full size by our survey: no cipher.
 - All copyists and solvers are Claude agents. Hashes are local only.
 - In `verification/`, local folder names were taken out of the two instruction files and of `voisines.py`; the hashes in `GEL.txt` are those of the originals.
 - The second solver listed the file names of the working folder, without opening any file but its own.
-- The two pages of volume 714 are now used in the key and cannot test it again. The rest of that volume was only surveyed by our research thread, on small images; the four images next to the letter (24, 25, 28, 29) show no cipher at that size.
+- The pages of volume 714 used here (26, 27, 127 to 129, 138 to 141) are now in the key and cannot test it again. The rest of that volume was only surveyed by our research thread, on small images; the four images next to the letter (24, 25, 28, 29) show no cipher at that size.
 - The agent who masked the words above the numbers saw them; it reported none. A stroke of one of them stayed visible on 1104.
 - The rest of volume 713 (227 images) was surveyed at 900 pixels only: the clear text on image 74 was missed that way, and others could be. Gesandtschaft Wien 715 was not looked at.
 
 ## Prior art (23 Dec 2026)
 
+- **The two P.S. of volume 714** (24 Dec 2026): not searched again in DECODE, Cryptiana or the web.
 - **Letter of 24 January 1778** (24 Dec 2026): "Gesandtschaft Wien 714" is not in this repository (main at 295b73cc573) and a search of its pull requests for "vieregg" gives only ours. DECODE, Cryptiana and the web were not searched again for this letter.
 - **This repository**, its pull requests and issues: nothing on this correspondence. `vieregg1798` (PR #3366) is another piece in another cipher.
 - **DECODE**, public search: nothing for "Vieregg" or "Bayerisches"; "Ritter" gives only an American postcard; "Gesandtschaft" only Saxon records. None of the period keys we checked is ours:
@@ -128,12 +172,11 @@ Some fit without help from the clear words: *au-tri-che* (923-867-674), *du-ché
 
 ## Remaining gaps
 
-- A test of the key - blocker: workable; the pages kept out are used up and not enough (5 passages of 8 in volume 713, 15 places of 25 in volume 714). It needs new cipher pages: elsewhere in these two volumes, surveyed on small images only, or Gesandtschaft Wien 715, not looked at.
-- 43 numbers without a value, among them eight letter-and-number names, all in the five pieces without a clear text - blocker: too-short; nearly all occur once or twice.
+- 32 numbers without a value, among them seven letter-and-number names, all in the five pieces without a clear text - blocker: workable; other coded letters with a clear text of the time may lie elsewhere in volumes 713 and 714 (surveyed on small images only) or in Gesandtschaft Wien 715 (not looked at).
 
 ## Escalation
 
-- [ ] siblings - one letter of Gesandtschaft Wien 714 added; the rest of both volumes was surveyed on small images only; Gesandtschaft Wien 715 not looked at.
+- [ ] siblings - one letter and two P.S. of Gesandtschaft Wien 714 added; the rest of both volumes was surveyed on small images only; Gesandtschaft Wien 715 not looked at.
 - [ ] clear-pages - found for the undated P.S. (image 74 right); none on the pages next to the five other pieces (images 25, 65, 67, 112, 114, 117, 119, 122, 124). The rest of the volume was seen on small images only.
 - [x] known-keys - the Bavarian keys in the repository and DECODE R9035-R9037 compared; none applies.
 - [ ] print - no edition found; Kramer 1997 not seen.

@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "vieregg1778",
- "title": "Vieregg (Munich) and Ritter (Vienna), 1778 (BayHStA Gesandtschaft Wien 713 and 714): the undated P.S. and the letter of 24 January already known in clear (clear text of the time); five other pieces decoded, not read",
+ "title": "Vieregg (Munich) and Ritter (Vienna), 1778 (BayHStA Gesandtschaft Wien 713 and 714): key checked twice on pages kept out; four pieces already known in clear (clear text of the time), five decoded, not read",
  "documents": [
   {
    "id": "PS before 11 Dec",
@@ -255,6 +255,78 @@
     "image_quality": "good",
     "notes": "Numbers copied by two blind Claude agents with the words above them masked: they agree on 39 of 40, the last, struck out, settled by a third. The words above copied apart by two others: no disagreement on them. Only the lines with numbers were copied twice."
    }
+  },
+  {
+   "id": "PS Wien 714, 127",
+   "read": "read",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 714, images 127 right and 128 left",
+   "date": "undated, 1778-1779",
+   "year": 1778,
+   "country": "Bavaria",
+   "route": "Vieregg, Munich -> Ritter, Vienna",
+   "places": {
+    "from": "Munich",
+    "to": "Vienna"
+   },
+   "language": "French",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear text of the time of the whole P.S., images 128 right and 129 left.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 149,
+    "distinct": 98,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/PS_w714_127.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images, about 4,670 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Two blind Claude agents agree on all 149 numbers; the letter before 313 may be P or L. Clear text copied by two others, after the reading was committed: two accents differ."
+   }
+  },
+  {
+   "id": "PS 13 Nov",
+   "read": "read",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 714, images 138 right and 139 left",
+   "date": "13 Nov 1778",
+   "year": 1778,
+   "country": "Bavaria",
+   "route": "Vieregg, Munich -> Ritter, Vienna",
+   "places": {
+    "from": "Munich",
+    "to": "Vienna"
+   },
+   "language": "French",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear text of the time of the whole coded part, images 140 right and 141 left.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 160,
+    "distinct": 115,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/PS_13nov1778.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images, about 4,670 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Two blind Claude agents agree on every number. Clear text copied by two others, after the reading was committed: four accents and the closing sign differ."
+   }
   }
  ],
  "system": {
@@ -268,7 +340,7 @@
    "width": "variable",
    "separation": "dots"
   },
-  "distinct_symbols": 181,
+  "distinct_symbols": 289,
   "diacritics": {
    "used": true,
    "note": "one to five strokes under the last figure of some numbers, always as many for the same number; perhaps the number of letters dropped from the word, not established"
@@ -278,26 +350,26 @@
   },
   "nomenclator": {
    "present": true,
-   "entries": 138,
+   "entries": 257,
    "kinds": [
     "syllables",
     "word parts",
     "common words",
     "names"
    ],
-   "unread_groups": 43
+   "unread_groups": 32
   },
   "nulls": {
    "present": false
   },
   "key_order": "random",
   "word_division": "separator symbol",
-  "notes": "A dot separates words, a dash joins the parts of one word. entries counts 114 grade A, 20 grade B and 4 grade C values."
+  "notes": "A dot separates words, a dash joins the parts of one word. entries counts 213 grade A, 43 grade B and 1 grade C values."
  },
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "Letter of 24 January 1778: clear text of the time above all its numbers. Undated P.S.: clear text of the time above 42 groups, and on image 74 right for all the rest, found only after the key was made. For the correspondence, nothing found in DECODE (keys R9035, R9036 and R9037 compared: different; R2345 set aside on its size, image not seen), on Cryptiana (index and German page) or by web search; Kramer 1997 (ZBLG 60) not read.",
+   "where": "Two P.S. of Gesandtschaft Wien 714 (images 127-128 and 138-139): clear text of the time on the next pages, opened only after the numbers and a proposed reading were committed. Letter of 24 January 1778: clear text of the time above all its numbers. Undated P.S.: clear text of the time above 42 groups, and on image 74 right for all the rest, found only after the key was made. For the correspondence, nothing found in DECODE (keys R9035, R9036 and R9037 compared: different; R2345 set aside on its size, image not seen), on Cryptiana (index and German page) or by web search; Kramer 1997 (ZBLG 60) not read.",
    "found": "after reading",
    "used": true
   },
@@ -313,12 +385,15 @@
    "verification/suite-118/outils/compte118.py",
    "verification/suite-066-123/outils/erratum.py",
    "verification/suite-074/outils/comparer.py",
-   "verification/suite-w714/outils/mesure.py"
+   "verification/suite-w714/outils/mesure.py",
+   "verification/suite-w714b/outils/aligner.c",
+   "verification/suite-w714b/outils/mesure2.py",
+   "verification/suite-w714c/outils/mesure2.py"
   ],
   "models": [
    "claude-opus-5-6"
   ],
-  "sessions": 6,
+  "sessions": 7,
   "first_date": "2026-12-23",
   "last_date": "2026-12-24"
  },
@@ -448,26 +523,79 @@
    ],
    "what": "After the test: 21 values added from the words above the numbers, two raised from B to A, none changed.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "Two coded P.S. of Gesandtschaft Wien 714 (images 127-128 and 138-139, 309 numbers) copied by two blind agents each: they agree on every number.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "First full test on pages kept out: P.S. of images 127-128 against its clear text of the time. 138 values, frozen before the images were opened: 67 of 75 places right (0.893), best of 5,000 shuffled keys 0.333. The rule (25 places, 0.85, 0.30 above the shuffled keys) is met.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "After that test: 62 values added from the clear text, 4 raised from B to A, none changed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Second test on pages kept out: P.S. of 13 November 1778 against its clear text of the time, same rule. 200 values: 85 of 93 places right (0.914), best of 5,000 shuffled keys 0.194; three places counted right rest on a wrong division of the word, 82 of 93 without them. The 138 values alone: 70 of 77.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Readings proposed by a blind solver before the clear text was opened, scored apart: 78 of 114 coded words wholly right (images 127-128), 104 of 117 (images 138-139).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "After the second test: 57 values added, 8 raised to A, 7 changed (5 of them wrong divisions made after the first test).",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Values first proposed from the clear text above 42 groups and from context, then corrected on the clear text of image 74, then completed from the clear text above the numbers of the letter of 24 January. These two pieces are known in clear from the time; the other pieces are decoded, not read.",
+  "method_basis": "Values first proposed from the clear text above 42 groups and from context, then corrected and completed on four clear texts of the time (image 74; above the letter of 24 January; images 128-129 and 140-141 of volume 714). These four pieces are known in clear from the time; the other five are decoded, not read.",
   "first_break": false,
-  "key_evidence": "Not validated. On pages kept out (letter of 24 January 1778): 13 of 15 places right, shuffled keys at most 0.600; too few places (25 required) and margin 0.267 for 0.30. On the undated P.S.: 60 of 63 context values right (shuffled keys at most 0.190), not a held-out test. Images 24, 113 and 118 gave 5 passages of the 8 required. Freeze local only.",
+  "key_evidence": "Two tests on pages kept out of the key, same rule (25 places, 0.85, 0.30 above the best of 5,000 shuffled keys): 67 of 75 places (0.893, shuffled at most 0.333) with 138 values, 85 of 93 (0.914, shuffled at most 0.194) with 200. An earlier test had too few places (13 of 15). The values added or changed after the second test are untested. Freeze local only.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.794,
+  "fraction_read": 0.926,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "Seven pieces, 272 coded words: 169 with clear text of the time (undated P.S., letter of 24 January) and 47 of the other 103 resting on grade A values only (verification/suite-w714/APRES-LE-TEST.txt).",
+  "fraction_read_source": "Nine pieces, 503 coded words: 400 with clear text of the time and 66 of the other 103 resting on grade A values only (verification/suite-w714c/COMPTE.txt).",
   "codes_open": {
-   "open": 43,
-   "total": 181
+   "open": 32,
+   "total": 289
   },
   "verification": [
    "contemporary decipherment",
@@ -491,19 +619,14 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "date": "1778",
-    "note": "clear text between the lines of images 72 and 73, on image 74 right for the whole coded passage, and above all the numbers of the letter of 24 January 1778"
+    "note": "clear text between the lines of images 72 and 73, on image 74 right, above the numbers of the letter of 24 January 1778, and on images 128-129 and 140-141 of volume 714"
    }
   ],
   "gaps": [
    {
-    "item": "a test of the key that reaches the size required",
+    "item": "32 numbers without a value, among them seven letter-and-number names, all in the five pieces without a clear text",
     "blocker": "workable",
-    "detail": "images 24, 113 and 118 give 5 passages for the 8 required, the letter of 24 January 15 places for the 25 required; new cipher pages are needed, elsewhere in volumes 713 and 714 (surveyed on small images only) or in Gesandtschaft Wien 715 (Ritter with Vieregg and others), not looked at"
-   },
-   {
-    "item": "43 numbers without a value, among them eight letter-and-number names",
-    "blocker": "too-short",
-    "detail": "nearly all occur once or twice"
+    "detail": "nearly all occur once or twice; other coded letters with a clear text may lie elsewhere in volumes 713 and 714 (surveyed on small images only) or in Gesandtschaft Wien 715, not looked at"
    }
   ],
   "texts": [
@@ -526,6 +649,26 @@
     "translation": "reading/letter_24jan1778_en.md",
     "state": "read",
     "summary": "Vieregg, in despair at the occupation of Sulzbach, comes near to doubting the sentiments of the Emperor and the Empress; Vienna had Munich sign a deed giving it a real right; Munich cannot yet repel acts of force by the ways of law. Clear text of the time."
+   },
+   {
+    "doc": "PS Wien 714, 127",
+    "label": "Vieregg to Ritter, undated P.S., volume 714 (already known in clear)",
+    "transcription": "transcription/PS_w714_127.txt",
+    "language": "fr",
+    "reading": "reading/PS_w714_127.md",
+    "translation": "reading/PS_w714_127_en.md",
+    "state": "read",
+    "summary": "Munich cannot promise effective support for the success of the Empress's declaration in favour of the Palatine House without risking being treated as an enemy by the Imperial army; Ritter must turn aside any proposal leading to it. Clear text of the time."
+   },
+   {
+    "doc": "PS 13 Nov",
+    "label": "Vieregg to Ritter, P.S. of 13 November 1778 (already known in clear)",
+    "transcription": "transcription/PS_13nov1778.txt",
+    "language": "fr",
+    "reading": "reading/PS_13nov1778.md",
+    "translation": "reading/PS_13nov1778_en.md",
+    "state": "read",
+    "summary": "A decisive course would drag Munich into a war of which it would be the sacrifice; Vienna and the King of Prussia each seek the votes of the Estates of the Empire; he will never give up the Margraviates of Franconia. Clear text of the time."
    },
    {
     "doc": "PS before 11 Dec",
