@@ -159,7 +159,7 @@ def main(argv: list[str] | None = None) -> int:
     print(
         f"TOTAL: {s['codegroups_5d_exact']}/{s['codegroups_5d_total']} ({s['codegroups_5d_exact_pct']:.1f}%) "
         f"exact 5-digit Mackensen lookups; {s['tier_totals'].get('ww1ciphers_exact_4d', 0)} 4-digit supplements; "
-        f"{s['involution_roundtrip_ok']}/{s['involution_tokens_total']} involution tokens round-trip exact; "
+        f"{s['involution_roundtrip_ok']}/{s['involution_tokens_total']} qe- involution tokens verified against involution table; "
         f"{s['unique_codegroups_used']} unique codebook entries used."
     )
     return 0

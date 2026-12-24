@@ -13,7 +13,7 @@
     "published_athens_messages_url": "https://ww1ciphers.com/messages/sb-mackensen/x-sb-punkt-25742-athen",
     "roll_854_overlap_with_ww1ciphers": 0,
     "ai_credit": "Google Gemini (via Google Antigravity)",
-    "license": "MIT"
+    "license": "MIT (original scripts, transcriptions, and commentary only; Mackensen codebook values remain George Lasry's reconstruction on ww1ciphers.com)"
   },
   "nara_scans": [
     {
@@ -77,7 +77,7 @@
       "naid": "336609854",
       "frame": 445,
       "date": "1915-12-13",
-      "role": "athen1915-08 complete Vergleich collation repeat (confirms 68811 raw slip, 73084, 67533, qe- tokens)",
+      "role": "athen1915-08 complete Vergleich collation repeat (confirms 68811 raw slip, 78084, 67533, qe- tokens)",
       "bytes": 35301830,
       "sha256": "2fb75f9529959e04ffff31e7b4abd50ee4e0e733f57df1917a21ca7a7bd46626",
       "url": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-0854/T1022-0854-00445.tif"
@@ -141,12 +141,12 @@
     "nara_frames_verified": 10,
     "tokens_total": 300,
     "codegroups_5d_total": 279,
-    "codegroups_5d_exact_total": 248,
-    "codegroups_5d_exact_pct": 88.9,
-    "codegroups_5d_ww1ciphers_exact": 245,
+    "codegroups_5d_exact_total": 249,
+    "codegroups_5d_exact_pct": 89.2,
+    "codegroups_5d_ww1ciphers_exact": 246,
     "codegroups_5d_new_athens_page_exact": 3,
     "codegroups_5d_clerk_slip_raw": 2,
-    "codegroups_5d_unpublished_line": 27,
+    "codegroups_5d_unpublished_line": 26,
     "codegroups_5d_unmapped_geo_open": 2,
     "supplement_4d_total": 2,
     "involution_tokens_ink_verified": 6,
@@ -155,9 +155,9 @@
     "key_table_unique_total": 161,
     "key_table_unique_multi_ge2": 43,
     "key_table_unique_singletons_1x": 118,
-    "key_table_exact_unique_total": 134,
+    "key_table_exact_unique_total": 135,
     "key_table_exact_unique_multi_ge2": 41,
-    "key_table_exact_unique_singletons_1x": 93,
+    "key_table_exact_unique_singletons_1x": 94,
     "key_table_unused_entries": 0
   },
   "digit_perm_check": {
@@ -171,11 +171,11 @@
       1,
       2
     ],
-    "best_score_against_pre_part2_codebook": 0.885305,
+    "best_score_against_pre_part2_codebook": 0.888889,
     "identity_score": 0.035842,
     "second_best_label": "DEACB",
     "second_best_score": 0.293907,
-    "z_score_vs_perms": 9.816
+    "z_score_vs_perms": 9.8
   },
   "new_athens_page_findings": [
     {
@@ -215,11 +215,11 @@
     },
     "check2_digit_perm_120": {
       "status": "HIT",
-      "notes": "Ran 5! = 120 intra-group digit permutation sweep on all 279 five-digit codegroups against canonical PAGLI codebook: single overwhelming peak at DEABC (perm=[3,4,0,1,2], GLIPA Athens variant) with 88.5% hits (247/279 against pre-Part-2 table, 248/279 = 88.9% with a953=b953), z = +9.82 vs 3.6% identity. All 7 frames verified as Athens station (zero Constantinople/Sofia/Bucharest digit orders)."
+      "notes": "Ran 5! = 120 intra-group digit permutation sweep on all 279 five-digit codegroups against canonical PAGLI codebook: single overwhelming peak at DEABC (perm=[3,4,0,1,2], GLIPA Athens variant) with 88.9% hits (248/279 against pre-Part-2 table, 249/279 = 89.2% with a953=b953), z = +9.80 vs 3.6% identity. All 7 frames verified as Athens station (zero Constantinople/Sofia/Bucharest digit orders)."
     },
     "check3_block_route_transposition": {
       "status": "NOT_APPLICABLE",
-      "notes": "Target is a 5-digit Mackensen Satzbuch codebook + 12-pair self-reciprocal letter involution ('Tafel eins'), already broken deterministically (88.9% exact 5-digit lookups + 100% 4-digit supplements + 100% qe- involution)."
+      "notes": "Target is a 5-digit Mackensen Satzbuch codebook + 12-pair self-reciprocal letter involution ('Tafel eins'), already broken deterministically (89.2% exact 5-digit lookups + 100% 4-digit supplements + 6/6 qe- involution tokens)."
     },
     "check4_sibling_target_lookup": {
       "status": "HIT",
@@ -274,15 +274,15 @@
       "file_ref": "B 24300",
       "token_count": 90,
       "codegroups_5d": 82,
-      "exact_5d": 75,
-      "exact_5d_pct": 91.5,
+      "exact_5d": 76,
+      "exact_5d_pct": 92.7,
       "supplement_4d": 0,
       "clerk_slip_5d": 1,
-      "unpublished_line_5d": 6,
+      "unpublished_line_5d": 5,
       "unmapped_geo_5d": 0,
       "involution_tokens": 4,
       "plain_tokens": 4,
-      "raw_decoded": "Agent Nr. 2 der Nachricht(en) Stelle(n) [slip:68841=Pass-] Quelle unverzüglich Komma (,) <ino> <nahama> Komma (,) ist bereit s von Pass- Quelle unverzüglich auf Schiff und in Italien als Spion a gen drop the last letter (sign) [verdächtig?] [behandelt?] Komma (,) meldet aus [open:geo Sch..?] Komma (,) dass in [Räumen?] der Gesandtschaft oder unter im Nachrichtendienst Bescheid [Verrät?] er sein müssen drop the last letter (sign) Komma (,) da nur so Italien von seinen / seiner sendung Kenntnis haben [konnte/könnte?] Komma (,) <nahama> wird zu Nachrichtenoffizier / Nachrichten- Berlin beordert und dann voraussichtlich Major <friderici> Nachrichtenoffizier / Nachrichten- Sofia zu genutzt drop the last letter (sign) werden Schluss Nachrichtenoffizier / Nachrichten- Berlin Nr. ro / rö mi sch 6 7746"
+      "raw_decoded": "Agent Nr. 2 der Nachricht(en) Stelle(n) [slip:68841=Pass-] Quelle unverzüglich Komma (,) <ino> <nahama> Komma (,) ist bereit s von Pass- Quelle unverzüglich auf Schiff und in Italien als Spion a gen drop the last letter (sign) [verdächtig?] [behandelt?] Komma (,) meldet aus Schweiz Komma (,) dass in [Räumen?] der Gesandtschaft oder unter im Nachrichtendienst Bescheid [Verrät?] er sein müssen drop the last letter (sign) Komma (,) da nur so Italien von seinen / seiner sendung Kenntnis haben [konnte/könnte?] Komma (,) <nahama> wird zu Nachrichtenoffizier / Nachrichten- Berlin beordert und dann voraussichtlich Major <friderici> Nachrichtenoffizier / Nachrichten- Sofia zu genutzt drop the last letter (sign) werden Schluss Nachrichtenoffizier / Nachrichten- Berlin Nr. ro / rö mi sch 6 7746"
     },
     {
       "message_id": "athen1915-09",
@@ -333,7 +333,8 @@
       "unmapped_geo_5d": 0,
       "involution_tokens": 0,
       "plain_tokens": 0,
-      "raw_decoded": "bitte Auto in [Servis/Servie?] drop the last letter (sign) [ce?] für [Bauer?] [bereitstellen/bereithalten?] Nachrichtenoffizier / Nachrichten- Berlin der [obersten?] [Heeresleitung?]"
+      "raw_decoded": "bitte Auto in [Servis/Servie?] drop the last letter (sign) [ce?] für [Bauer?] [bereitstellen/bereithalten?] Nachrichtenoffizier / Nachrichten- Berlin der [obersten?] [Heeresleitung?]",
+      "reading_status": "decoded, not read"
     },
     {
       "message_id": "athen1915-12",

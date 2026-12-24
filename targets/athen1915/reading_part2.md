@@ -61,16 +61,16 @@ This file pairs the **unedited deterministic decode** of each of the seven remai
 ## 8. `athen1915-08` — 13 December 1915 (Roll 854, ff. 443–445, File B 24300)
 
 **Header:** `+ berlindreibe 13/12 1915 = an adm . dezernat b 3 = mit der bitte um weitergabe - militaerattachee deutsche gesandtschaft athen =`
-**Coverage:** `75/82` (91.5%) exact 5-digit Mackensen + `4/4` `qe-` letter involution (`1` raw-ink clerk slip `68811 -> 68841 = Pass-`, `6` unpublished lines).
+**Coverage:** `76/82` (92.7%) exact 5-digit Mackensen + `4/4` `qe-` letter involution (`1` raw-ink clerk slip `68811 -> 68841 = Pass-`, `5` unpublished lines).
 
 **Raw unedited decode:**
-> Agent Nr. 2 der Nachricht(en) Stelle(n) `[slip:68841=Pass-]` Quelle unverzüglich Komma (,) `<ino>` `<nahama>` Komma (,) ist bereit s von Pass- Quelle unverzüglich auf Schiff und in Italien als Spion a gen drop the last letter (sign) `[verdächtig?]` `[behandelt?]` Komma (,) meldet aus `[open:geo Sch..?]` Komma (,) dass in `[Räumen?]` der Gesandtschaft oder unter im Nachrichtendienst Bescheid `[Verrät?]` er sein müssen drop the last letter (sign) Komma (,) da nur so Italien von seinen / seiner sendung Kenntnis haben `[konnte/könnte?]` Komma (,) `<nahama>` wird zu Nachrichtenoffizier / Nachrichten- Berlin beordert und dann voraussichtlich Major `<friderici>` Nachrichtenoffizier / Nachrichten- Sofia zu genutzt drop the last letter (sign) werden Schluss Nachrichtenoffizier / Nachrichten- Berlin Nr. ro / rö mi sch 6 7746
+> Agent Nr. 2 der Nachricht(en) Stelle(n) `[slip:68841=Pass-]` Quelle unverzüglich Komma (,) `<ino>` `<nahama>` Komma (,) ist bereit s von Pass- Quelle unverzüglich auf Schiff und in Italien als Spion a gen drop the last letter (sign) `[verdächtig?]` `[behandelt?]` Komma (,) meldet aus Schweiz Komma (,) dass in `[Räumen?]` der Gesandtschaft oder unter im Nachrichtendienst Bescheid `[Verrät?]` er sein müssen drop the last letter (sign) Komma (,) da nur so Italien von seinen / seiner sendung Kenntnis haben `[konnte/könnte?]` Komma (,) `<nahama>` wird zu Nachrichtenoffizier / Nachrichten- Berlin beordert und dann voraussichtlich Major `<friderici>` Nachrichtenoffizier / Nachrichten- Sofia zu genutzt drop the last letter (sign) werden Schluss Nachrichtenoffizier / Nachrichten- Berlin Nr. ro / rö mi sch 6 7746
 
 **Cleaned German reading:**
-> Agent Nr. 2 der Nachrichtenstelle `[Pass-]`Quelle unverzüglich, Ino Nahama, ist bereits von Paß-Quelle unverzüglich auf Schiff und in Italien als Spionage`[verdächtig?]` `[behandelt?]` worden, meldet aus `[open:geo Sch..?]`, dass in `[Räumen?]` der Gesandtschaft oder unter im Nachrichtendienst Bescheid [Wissenden] ein `[Verrät]`er sein müsse, da nur so Italien von seiner Sendung Kenntnis haben `[konnte/könnte]`. Nahama wird zu Nachrichtenoffizier Berlin beordert und dann voraussichtlich Major Friderici, Nachrichtenoffizier Sofia, zu`genutzt`[vgl. b277-74: `gesandte` minus 1 Buchstabe = `gesandt`?] werden. Schluss Nachrichtenoffizier Berlin Nr. römisch 6 7746.
+> Agent Nr. 2 der Nachrichtenstelle `[Pass-]`Quelle unverzüglich, Ino Nahama, ist bereits von Paß-Quelle unverzüglich auf Schiff und in Italien als Spionage`[verdächtig?]` `[behandelt?]` worden, meldet aus [der] Schweiz, dass in `[Räumen?]` der Gesandtschaft oder unter im Nachrichtendienst Bescheid [Wissenden] ein `[Verrät]`er sein müsse, da nur so Italien von seiner Sendung Kenntnis haben `[konnte/könnte]`. Nahama wird zu Nachrichtenoffizier Berlin beordert und dann voraussichtlich Major Friderici, Nachrichtenoffizier Sofia, zu`genutzt`[vgl. b277-74: `gesandte` minus 1 Buchstabe = `gesandt`?] werden. Schluss Nachrichtenoffizier Berlin Nr. römisch 6 7746.
 
 **English translation:**
-> Agent No. 2 of Intelligence Station `[Pass-]`Quelle urgent, Ino Nahama, was already `[treated?]` as a `[suspected?]` spy on board ship from Pass-Quelle urgent and in Italy; he reports from `[open:geo Sch..?]` that there must be a `[traitor]` within the `[premises?]` of the Legation or among those knowledgeable in the intelligence service, as that is the only way Italy `[could]` have had knowledge of his mission. Nahama is being ordered to the Intelligence Officer Berlin and will then probably be `[assigned/sent — note on 67427 = b277-74]` to Major Friderici, Intelligence Officer Sofia. End. Intelligence Officer Berlin No. Roman VI 7746.
+> Agent No. 2 of Intelligence Station `[Pass-]`Quelle urgent, Ino Nahama, was already `[treated?]` as a `[suspected?]` spy on board ship from Pass-Quelle urgent and in Italy; he reports from Switzerland that there must be a `[traitor]` within the `[premises?]` of the Legation or among those knowledgeable in the intelligence service, as that is the only way Italy `[could]` have had knowledge of his mission. Nahama is being ordered to the Intelligence Officer Berlin and will then probably be `[assigned/sent — note on 67427 = b277-74]` to Major Friderici, Intelligence Officer Sofia. End. Intelligence Officer Berlin No. Roman VI 7746.
 
 ---
 
@@ -109,7 +109,7 @@ This file pairs the **unedited deterministic decode** of each of the seven remai
 ## 11. `athen1915-11` — 14 January 1916 (Roll 854, f. 521, File B 1123)
 
 **Header:** `+ berlin dreibe , 14.1.1916 = an admiralstab der marine dezernat b 3 mit der bitte um weitergabe an " militaerattachee deutsche gesandtschaft athen "-`
-**Coverage:** `8/14` (57.1%) exact 5-digit Mackensen (`0` clerk slips, `6` unpublished lines all tightly bracketed alphabetically, `0` involution tokens).
+**Status:** *decoded, not read* (both sentences rely on unpublished Mackensen lines). **Coverage:** `8/14` (57.1%) exact 5-digit Mackensen (`0` clerk slips, `6` unpublished lines all tightly bracketed alphabetically, `0` involution tokens).
 
 **Raw unedited decode:**
 > bitte Auto in `[Servis/Servie?]` drop the last letter (sign) `[ce?]` für `[Bauer?]` `[bereitstellen/bereithalten?]` Nachrichtenoffizier / Nachrichten- Berlin der `[obersten?]` `[Heeresleitung?]`
@@ -142,4 +142,4 @@ This file pairs the **unedited deterministic decode** of each of the seven remai
 
 - **Codebook & Involution Reference:** George Lasry, *The WWI Cipher Repository* (https://ww1ciphers.com/chapter/satzbuch-mackensen and https://ww1ciphers.com/chapter/satzbuch-mackensen-letter-groups).
 - **AI Assistance Credit:** Google Gemini (via Google Antigravity).
-- **License:** MIT License — Copyright (c) 2026. Free to use, modify, and distribute with attribution.
+- **License:** MIT License — Copyright (c) 2026 (applies to original scripts, transcriptions, and commentary; Mackensen Satzbuch codebook values remain George Lasry's reconstruction on `ww1ciphers.com`).

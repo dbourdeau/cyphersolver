@@ -179,7 +179,7 @@ def main() -> int:
         f"{rs['codegroups_5d_exact']}/{rs['codegroups_5d_total']} ({rs['codegroups_5d_exact_pct']:.1f}%) exact 5-digit Mackensen, "
         f"{rs['tier_totals'].get('ww1ciphers_exact_4d', 0)} 4-digit supplements, "
         f"{len(key_rows)} unique attested codegroups (0 unused), "
-        f"{rs['involution_roundtrip_ok']}/{rs['involution_tokens_total']} qe- involution tokens round-trip exact, "
+        f"{rs['involution_roundtrip_ok']}/{rs['involution_tokens_total']} qe- involution tokens verified against involution table, "
         f"scans_checked={scans_checked}/{len(vj['nara_scans'])}"
     )
     return 0
