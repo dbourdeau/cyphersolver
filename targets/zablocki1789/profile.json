@@ -556,7 +556,7 @@
     "location": [
      "none"
     ],
-    "source": "No clear copy found on the drawn scans; ZbPop 423 begins on 10 January 1789. ZbPop 19 and 20 not searched."
+    "source": "No clear copy found on the drawn scans; ZbPop 423 holds none of this date (all 573 scan headings looked at). ZbPop 19 and 20 not searched."
    },
    "length": {
     "tokens": 424,
@@ -586,7 +586,7 @@
     "location": [
      "none"
     ],
-    "source": "No clear copy found on the drawn scans; ZbPop 423 begins on 10 January 1789. ZbPop 19 and 20 not searched."
+    "source": "No clear copy found on the drawn scans; ZbPop 423 holds none of this date (all 573 scan headings looked at). ZbPop 19 and 20 not searched."
    },
    "length": {
     "tokens": 465,
@@ -614,9 +614,9 @@
    "cleartext_in_document": "none",
    "plaintext": {
     "location": [
-     "none"
+     "separate collection"
     ],
-    "source": "No clear copy found on the drawn scans; ZbPop 423 begins on 10 January 1789. ZbPop 19 and 20 not searched."
+    "source": "Warsaw clear copy, AGAD Zbiór Popielów 423, scans 566-567 (30 December 1788, received 5 January 1789), at the end of the volume, out of date order; found after the lot 3 readings."
    },
    "length": {
     "tokens": 600,
@@ -697,7 +697,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "Every piece of 1789 here was deciphered at Warsaw at the time. No 65: ZbPop 372 scans 310-311. Nos 48 and 50-64: clear copies in ZbPop 423 scans 246-340, found only on 24 December 2026, after our readings were published. Lot 3, P1 and P2d: ZbPop 423 scans 120-124 and 209-238. For the lot 3 passages of 1787 and 1788 none was found. Not consulted: M. Kucharski, Działalność dyplomacji polskiej w Berlinie w latach 1788-1792 (Katowice 2000), known only through Z. Anusik's review (Przegląd Nauk Historycznych 2/1, 2003), and Szachno 1937.",
+   "where": "Every piece of 1789 here was deciphered at Warsaw at the time. No 65: ZbPop 372 scans 310-311. Nos 48 and 50-64: clear copies in ZbPop 423 scans 246-340, found only on 24 December 2026, after our readings were published. Lot 3, P1, P2d and P2c (30 December 1788): ZbPop 423 scans 120-124, 209-238 and 566-567. For P2a (1787) and P2b (March 1788) none was found. Not consulted: M. Kucharski, Działalność dyplomacji polskiej w Berlinie w latach 1788-1792 (Katowice 2000), known only through Z. Anusik's review (Przegląd Nauk Historycznych 2/1, 2003), and Szachno 1937.",
    "found": "before attempt",
    "used": true
   },
@@ -763,7 +763,7 @@
    "technique": [
     "contextual inference"
    ],
-   "what": "Two blind AI readings of each piece, mixed with five shuffled-key decoys. Lower share 0.775 to 0.854, words common to both readers 0.674 to 0.820; none reaches 0.95. All filed as decoded, not read. Readers said of every decoy that it gives no sense.",
+   "what": "Two blind AI readings of each piece, mixed with five shuffled-key decoys. Lower share 0.775 to 0.848, words common to both readers 0.714 to 0.820 (corrected 24 December 2026, Nos 59 and 63); none reaches 0.95. All filed as decoded, not read. Readers said of every decoy that it gives no sense.",
    "result": "partial"
   },
   {
@@ -856,7 +856,7 @@
    {
     "who": "mcbratney",
     "role": "key or decipherment used",
-    "note": "Key B v3 (targets/jablonowski1791), used unchanged on lot 3 P2a-d, with his scorer_B.py.",
+    "note": "Key B v3 (targets/jablonowski1791), used unchanged on lot 3 P2a-d, with his scorer_B.py; completed for lot 4 with his scripts and training files (lot4/key/key_B_v4.tsv, frozen, not yet tested).",
     "date": "2026-12-04"
    }
   ],
@@ -912,7 +912,7 @@
     "detail": "Codes without a value in key v8, readers' guesses, doubtful digits."
    },
    {
-    "item": "No 59: 97 holes against 566 words read",
+    "item": "No 59: 92 holes against 493 words read",
     "blocker": "open-codes",
     "detail": "Codes without a value in key v8, readers' guesses, doubtful digits."
    },
@@ -932,7 +932,7 @@
     "detail": "Codes without a value in key v8, readers' guesses, doubtful digits."
    },
    {
-    "item": "No 63: 205 holes against 1023 words read",
+    "item": "No 63: 194 holes against 956 words read",
     "blocker": "open-codes",
     "detail": "Codes without a value in key v8, readers' guesses, doubtful digits."
    },
@@ -1152,8 +1152,8 @@
     "decryption": "decryptions/lot2/DECODE_No59.txt",
     "reading": "readings/No59.fr.md",
     "translation": "readings/No59.en.md",
-    "read_share": 0.854,
-    "note": "Two blind AI readings, 0.861 and 0.854; the lower is the reading of record. Words both readers give alike and unmarked: 0.674. Share counted with research/reading_audit/v10_relabel.py. No human check; reading_review not recorded.",
+    "read_share": 0.843,
+    "note": "Two blind AI readings, 0.861 and 0.843; the lower is the reading of record. Words both readers give alike and unmarked: 0.780. Erratum 24 December 2026: published as 0.854 and 0.674; a line of reader notes had been counted as text. Share counted with research/reading_audit/v10_relabel.py. No human check; reading_review not recorded.",
     "language": "fr",
     "state": "decoded, not read",
     "summary": "Working gist: The new channel to Bischofswerder is named: Goldbeck; the project of the civil and military commissions; Schlieffen has broken his leg; Lucchesini and the ambassador; Nesselrode's courier."
@@ -1204,8 +1204,8 @@
     "decryption": "decryptions/lot2/DECODE_No63.txt",
     "reading": "readings/No63.fr.md",
     "translation": "readings/No63.en.md",
-    "read_share": 0.833,
-    "note": "Two blind AI readings, 0.848 and 0.833; the lower is the reading of record. Words both readers give alike and unmarked: 0.734. Share counted with research/reading_audit/v10_relabel.py. No human check; reading_review not recorded.",
+    "read_share": 0.831,
+    "note": "Two blind AI readings, 0.848 and 0.831; the lower is the reading of record. Words both readers give alike and unmarked: 0.786. Erratum 24 December 2026: published as 0.833 and 0.734; a line of reader notes had been counted as text. Share counted with research/reading_audit/v10_relabel.py. No human check; reading_review not recorded.",
     "language": "fr",
     "state": "decoded, not read",
     "summary": "Working gist: Unrest at Magdeburg calmed by General Langefeld; a Russian squadron from Archangel said to have passed Gibraltar; a letter ascribed to Hertzberg; the letter on the alliance read at the Diet on Thursday the 10th."
@@ -1358,7 +1358,7 @@
     "reading": "lot3/readings/reader2/READING_R81.md",
     "translation": "lot3/readings/reader2/READING_R81.md",
     "read_share": 0.559,
-    "note": "Two blind AI readings, 0.561 and 0.559; the lower is the reading of record. Without proper names: 0.564. Words both readers give alike and unmarked: 0.502. No clear copy found. No human check; reading_review not recorded.",
+    "note": "Two blind AI readings, 0.561 and 0.559; the lower is the reading of record. Without proper names: 0.564. Words both readers give alike and unmarked: 0.502. Already known in clear: ZbPop 423 scans 566-567. No human check; reading_review not recorded.",
     "language": "fr",
     "state": "decoded, not read",
     "summary": "Working gist: Nesselrode's conference with Hertzberg, a rumour of negotiations broken off, and talk of a separate peace with the Porte."
