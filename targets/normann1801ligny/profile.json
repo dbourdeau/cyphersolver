@@ -1,0 +1,217 @@
+{
+ "schema_version": 1,
+ "target": "normann1801ligny",
+ "title": "Normann to the Duke of Württemberg, Ligny, 28 October 1801 (HStA Stuttgart A 16 a Bü 710): key rebuilt from the clear copy of the time, already known in clear",
+ "documents": [
+  {
+   "id": "dispatch1",
+   "read": "read",
+   "shelfmark": "HStA Stuttgart, A 16 a Bü 710, views 1-3 (No 1)",
+   "date": "28 Oct 1801",
+   "year": 1801,
+   "country": "Germany",
+   "route": "Normann, envoy of Württemberg -> Duke of Württemberg",
+   "places": {
+    "from": "Ligny",
+    "to": "Stuttgart"
+   },
+   "language": "German and French",
+   "pages": 5,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "clear copy of the ciphered passages (ad No. 1), views 4-5 of the same bundle"
+   },
+   "length": {
+    "tokens": 633,
+    "unit": "mixed",
+    "measured": true,
+    "file": "cipher.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Landesarchiv Baden-Württemberg viewer",
+    "image_quality": "good",
+    "notes": "cipher: one AI copy from the screen, clear copy in view, not second-read; clear: two AI copies, the second blind, 6 differences in 346 words, settled on the image"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "nomenclator",
+   "homophonic"
+  ],
+  "summary": "Numbers 1-207 for letters (many homophones) and nulls; codes of one to three letters for words, in German alphabetical order; some three-letter nulls.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 204,
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "dots"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 47,
+   "kinds": [
+    "common words",
+    "names",
+    "places",
+    "titles"
+   ],
+   "unread_groups": 2
+  },
+  "nulls": {
+   "present": true,
+   "count": 55
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "written once or twice",
+  "sibling_key": "Not the table of normann1801 (Bü 402), January 1801: 0 of 99 letters and 0 of 47 words agree. Not the table of abel1797."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Clear copy of the ciphered passages (ad No. 1), Bü 710 views 4-5. No edition or study found (24 Dec 2026); Hölzle 1937 not seen.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout set the task and the rules (rule hashed before any program was run, one measure, 200 controls). AI agents copied, aligned, measured and read. No human palaeographer checked the copies.",
+  "models": [
+   "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "crib",
+   "technique": [
+    "EM alignment",
+    "plaintext matching"
+   ],
+   "what": "Number table rebuilt by alignment of the cipher with the clear copy of the time, on view 1 and view 2 left.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Table of normann1801 (Bü 402) applied: 7 of 103 words (6.8 %), best of 200 shuffled tables 10.4 %. Not the same table.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Held-out part (view 2 right, view 3): 174 of 194 letters agree with the clear copy (89.7 %); best of 200 permuted tables 39.4 %. Rule, segments and script hashed beforehand; not blind for the copyist.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Second, blind copy of the clear: 6 differences in 346 words, all settled for the second copy on the image. Tests replayed with the agreed text: A 7 of 103, B 181 of 189 (95.8 %); the announced 89.7 % stands.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The clear copy of the time in the same bundle was aligned with the cipher.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "validation": {
+   "date": "2026-12-24",
+   "verdict": "pass",
+   "file": "score.txt",
+   "notes": "0.897 against 0.394 for the best of 200 permuted tables (thresholds: 0.85 and 0.30 over the best control)."
+  },
+  "verification": [
+   "independent clear copy",
+   "statistical test"
+  ],
+  "fraction_read": 0.99,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "decryption.txt: 630 of 633 groups have a value in key.tsv (77, ro and we are open). The values come from the clear copy.",
+  "codes_open": {
+   "open": 3,
+   "total": 204,
+   "tokens_open": 3
+  },
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "clear copy of the time (ad No. 1), Bü 710",
+    "date": "1801"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "cipher and clear copied; key rebuilt and tested",
+    "date": "2026-12-24"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "cipher copied once, not second-read",
+    "blocker": "not-attempted"
+   },
+   {
+    "item": "61 numbers between 1 and 207 not attested, 41 seen once",
+    "blocker": "no-key-material"
+   },
+   {
+    "item": "39, 46, 55, 59 and 147 open",
+    "blocker": "open-codes"
+   },
+   {
+    "item": "other ciphered dispatches of Bü 710 not copied",
+    "blocker": "not-attempted"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "dispatch1",
+    "label": "Dispatch No 1, Ligny, 28 Oct 1801, ciphered passages",
+    "transcription": "cipher.tsv",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "contemporary": "second_copy/clear_agreed.txt",
+    "language": "de",
+    "state": "read",
+    "read_share": 0.99,
+    "holes": 3,
+    "summary": "On the road to Paris Normann meets the Russian envoy Kalichev, who tells him in confidence that secret articles promise Württemberg a full indemnity, that the Emperor of Russia will support the electoral dignity, and that Bavaria's example will oblige Württemberg to make a separate treaty.",
+    "note": "Already known in clear: copy of the time in the same bundle, used to rebuild the key."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image is reproduced."
+ }
+}
