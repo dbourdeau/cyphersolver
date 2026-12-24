@@ -47,7 +47,7 @@ The unused gaps (`2–4`, `7–8`, `11`, `21–22`, `24`, `29`, `31–34`, `40�
 ## Negative Test on the Other Three Alt-Key Reyes Telegrams
 Per the one-key rule, the recovered 1902 table was tested mechanically on the three other alt-key telegrams split from catalogue 1460:
 - `DLI.25.4925.1` (catalogue `11290`, Berriozábal, 9 Sep 1896, range `3–62`): 0% Spanish words; uses codes `3, 4, 8, 11, 24, 29, 31, 42, 47, 58, 59` absent from Escontría's table.
-- `DLI.28.5406.1` (catalogue `11345`, Díaz, 7 Dec 1898, range `0–584`): 3-digit system, 0% Spanish words.
+- `DLI.28.5406.1` (catalogue `11345`, from Limantour, not Díaz, 7 Dec 1898, range `0–584`; key rebuilt in `targets/limantour1898`): 3-digit system, 0% Spanish words.
 - `DLI.34.6603.1` (catalogue `11346`, Díaz, 17 Mar 1901, range `10–99`): 0% Spanish words; heavy use of `65–99`.
 
 ## Transcription doubts

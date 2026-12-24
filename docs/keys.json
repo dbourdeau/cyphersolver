@@ -1,5 +1,6 @@
 {
  "keys": [
+  {"id": "k-limantour1898", "label": "Number table of José Y. Limantour and Bernardo Reyes, 1898-1900", "kind": "rebuilt here", "by": "Brice Dudout (with Claude agents)", "year": 1898, "note": "140 numbers in alphabetical order: 102 from telegrams of December 1898 with their clear text, 32 from the context of two telegrams of August 1900, 3 probable, 3 without a value. The key sheet has not been found. targets/limantour1898/key.tsv."},
   {"id": "k-diccionario-1890", "label": "Diccionario Cryptographico (Lisbon, 1890)", "kind": "contemporary key", "by": "Printed for Portuguese official correspondence; matched to the telegrams by joaocpst-code", "year": 1890, "note": "Printed code book, 100 numbered rows to a page, words on pp. 1-214 and places on pp. 217-238 (Google Books zNuWr_gIfCoC). Each user had a rule that changes the page numbers."},
   {"id": "k-manuel1910", "label": "Manuel II's code of 1910 (358 values from glossed telegrams)", "kind": "rebuilt here", "by": "joaocpst-code", "year": 1910, "note": "Values from telegrams of March to May 1910 with the words written above the groups (PT/TT/CAM/M05, M07, M08). targets/manuel1910/code_values.tsv."},
   {"id": "k-lagarde1577", "label": "La Garde to Orange 1577: numbers counted from DOMINUS", "kind": "rebuilt here", "by": "Jakub Frąckiewicz (with Gemini)", "year": 1577, "note": "Period 7; numbers 1 to 24 count forward from the key letter, barred numbers backward. targets/lagarde1577/key.tsv."},
@@ -53,7 +54,7 @@
   },
   {
    "id": "k-servin1923",
-   "label": "Clave E of the Félix Díaz papers, 1917–1923: two-figure numbers for letters, syllables and words",
+   "label": "Clave E of the Félix Díaz papers, 1917–1926: two-figure numbers for letters, syllables and words",
    "kind": "rebuilt here",
    "by": "Brice Dudout (with Claude Opus 5.6 agents)",
    "year": 1923,
@@ -1951,7 +1952,7 @@
    "kind": "archive key",
    "by": "French royal chancery",
    "year": 1610,
-   "note": "Broken on R2077 by George Lasry with Biermann and Tomokiyo (2021); table found by Camille Desenclos in fr. 3462 (R2077 says 3642); Lasry's CTTS key adds a repeat sign (PR #61)."
+   "note": "Broken on R2077 by George Lasry with Biermann and Tomokiyo (2021); table found by Camille Desenclos in fr. 3462 (R2077 says 3642); Lasry's CTTS key adds a repeat sign (PR #61). The ciphered leaves of R2077 (BnF fr. 3541 ff. 4r-5v) are by the regent Marie de Médicis, not Henri IV, by Brice Dudout's correction (PR #3418); the name is a label."
   },
   {
    "id": "k-r9424-ryxu",
@@ -6463,11 +6464,11 @@
   },
   {
    "id": "k-juel1647",
-   "label": "Peder Juel's 8-64 number table (letters to the chancellor, 1647-48), key rebuilt from glossed letters of 1648",
+   "label": "Peder Juel's number alphabets (letters to the chancellor, 1647-48), key rebuilt from glossed letters of 1645 and 1648",
    "kind": "rebuilt here",
    "by": "WAINUT",
    "year": 1647,
-   "note": "Four alphabetical runs of numbers, most letters with two numbers, six null numbers, a three-digit nomenclator; built from 82 gloss pairs of two letters of 1648, frozen, 23 of 25 numbers of a third glossed letter right; 11, 12 and 13 have no value."
+   "note": "Three number alphabets (14-61) chosen by index numbers: 8-10 the first, 11-13 the second, 62-64 the third; numbers above 64 are codes. Rebuilt by Brice Dudout (PR #3403) from glossed letters of 1645, 91.6% of 99 letters on glossed letters of 1648-53; the same alphabets as the chancery sheet of targets/pentz1636. A first single table (WAINUT, PR #457) came from two letters of 1648."
   },
   {
    "id": "k-duron1911-shift",
@@ -10075,6 +10076,7 @@
   }
  ],
  "links": [
+  {"key": "k-limantour1898", "target": "limantour1898", "how": "rebuilt from", "note": "Rebuilt from seven telegrams of 1898 deciphered at the time; 35 of 67 cipher words of August 1900, 60 with values from the context."},
   {"key": "k-diccionario-1890", "target": "evora1913", "how": "adapted", "note": "page = 476 - 9 x (10 x d4 + d3) - d2, row = 10 x d1 + d5; 226 of 230 groups"},
   {"key": "k-diccionario-1890", "target": "hintze1903", "how": "adapted", "note": "page labels go up by 3, pages 119 to 1 backwards, then 120 onwards; 54 of 54 groups"},
   {"key": "k-diccionario-1890", "target": "sabugosa1910", "how": "adapted", "note": "page = label + 122, starting again after 236; 104 of 106 groups"},
@@ -10130,7 +10132,7 @@
    "key": "k-servin1923",
    "target": "servin1923",
    "how": "rebuilt from",
-   "note": "rebuilt from DCXXI.8.743.1, whose text is typed in clear on the same sheet; 351 of 373 cipher words in eight letters"
+   "note": "rebuilt from DCXXI.8.743.1, whose text is typed in clear on the same sheet; 465 of 491 cipher words in eleven letters, two more only decoded"
   },
   {
    "key": "k-sapien1908",
@@ -11570,7 +11572,7 @@
    "key": "k-breves1610-henri4",
    "target": "breves1610",
    "how": "read unchanged",
-   "note": "Brice Dudout matched the key to Marie de Médicis's 1610 passages; two signs conflict with the table."
+   "note": "Brice Dudout matched the key to Marie de Médicis's 1610 passages; one sign conflicts with the table."
   },
   {
    "key": "k-vanreede1793-wainut",
@@ -14300,7 +14302,7 @@
    "key": "k-pentz-vienna1636",
    "target": "pentz1630",
    "how": "read unchanged",
-   "note": "24 letter values applied unchanged to a fresh transcription, nine barred opening nulls identified; 99 of 110 cipher words"
+   "note": "24 letter values applied unchanged to a fresh transcription, nine barred opening nulls identified; 102 of 111 cipher words"
   },
   {
    "key": "k-zobel1629",
@@ -14336,7 +14338,7 @@
    "key": "k-juel1647",
    "target": "juel1647",
    "how": "rebuilt from",
-   "note": "rebuilt from the glosses on Juel's letters of 1648 (images 117, 121), tested on image 118 and applied to register p. 5"
+   "note": "rebuilt from glosses on letters of 1645 and 1648 (unit 261575), tested on Juel's glossed letters and applied to register p. 5"
   },
   {
    "key": "k-hopken1740",
@@ -15956,7 +15958,7 @@
    "key": "k-leopold1680",
    "target": "leopold1680",
    "how": "rebuilt from",
-   "note": "syllable blocks and Spanish statistics, with 37 = G and 126 = AR fixed by the clear closing; 236 of 250 groups, 94 of 107 word slots by the submitter's count"
+   "note": "syllable blocks and Spanish statistics, with 37 = G and 126 = AR fixed by the clear closing; 236 of 250 groups, 95 of 107 word slots"
   },
   {
    "key": "k-asf-map49-228-gloss",
@@ -16980,6 +16982,7 @@
   }
  ],
  "source_links": [
+  {"source": "s-cyphersolver", "key": "k-limantour1898"},
   {"source": "s-cyphersolver", "key": "k-manuel1910"},
   {"source": "s-cyphersolver", "key": "k-lagarde1577"},
   {"source": "s-cyphersolver", "key": "k-kassel1625"},
@@ -20232,7 +20235,7 @@
   "bayard1526": "no key read it; Calvimont and Raince 1526 keys tested and ruled out",
   "r688": "Not a cipher: clear Serbian in Cyrillic script; no key involved.",
   "r7707": "not read; no key known (contemporary worksheets stop at frequency analysis)",
-  "toulon1803": "key identified (Croiset Correspondentiecijffer, NA 2.21.045/34313) but not digitised; three values from the same-key 1801 solutions targets/R1944/R1946, no key record read it",
+  "toulon1803": "key identified (Croiset Correspondentiecijffer, NA 2.21.045/34313) but not digitised; rebuilt in part from St Petersburg dispatches of 1801-1804 with decipherments of the time (NA 2.01.08 inv. 317-318), 35 of 67 groups",
   "mellon29": "not read; no key known (Alberti's published ring tested and rejected)",
   "r8364": "place name read from five copies across four letters and an archive catalogue entry; the Walsingham key of 1571 (SP 106/2 f. 141A) not consulted",
   "nevers1595": "not read: key not identified; fr. 3995 no. 76 shares the sign family but not the values",

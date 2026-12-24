@@ -3269,11 +3269,11 @@
      "where": "[`targets/maisse1593/`](targets/maisse1593/) · [write-up](https://cyphersolver.com/maisse1593.html)"
     },
     {
-     "target": "Lodewijk van Toulon → Dirk van Hogendorp, The Hague → St Petersburg, NA 1.02.13 Legatie Rusland inv. 208 (DECODE R2034; catalogue 230, C; key rebuilt by tttzqw with Gemini 4 Carbon, PR #1106)",
+     "target": "Lodewijk van Toulon → Dirk van Hogendorp, The Hague → St Petersburg, NA 1.02.13 Legatie Rusland inv. 208 (DECODE R2034; catalogue 230, C; key rebuilt by tttzqw with Gemini 4 Carbon, PR #1106; six more dispatches by Brice Dudout, PR #3399)",
      "date": "30 Jul 1803",
      "landed": "20–22 Sept 2026; key 29 Nov 2026",
      "extent": "none (key obtained in part, text not read)",
-     "result": "**Key recovered in part from the decipherments of same-key dispatches**: Croiset's six-series *Correspondentiecijffer* (NA 2.21.045 inv. 34313, not digitised); 457 entries rebuilt from seven St Petersburg dispatches of 1801-1803 with the ministry's decipherments (NA 2.01.08 inv. 317-318); on an eighth kept apart, 60 of 89 decoded words in order against at most 25 for 1,000 shuffled keys (order of events by the contributor's record). R2034: 27 of 67 text groups (0.403; 24 of 63 words), *Rusland*, *Nieuw Cijffer*, *secuure ... te maaken*, *gelegenheid*; 10 groups proposed, 30 open; decoded, not read. The Berlin R1944-R1946 values (*handen*, *brengen*, *niet*) withdrawn: another code (13 of 14 shared groups disagree). R1035, R1038, R1891 ruled out.",
+     "result": "**Key recovered in part from the decipherments of same-key dispatches**: Croiset's six-series *Correspondentiecijffer* (NA 2.21.045 inv. 34313, not digitised); 457 entries rebuilt from seven St Petersburg dispatches of 1801-1803 with the ministry's decipherments (NA 2.01.08 inv. 317-318); on an eighth kept apart, 60 of 89 decoded words in order against at most 25 for 1,000 shuffled keys (order of events by the contributor's record). R2034: 35 of 67 text groups (0.522; 32 of 63 words), *Rusland*, *Berlyn*, *Nieuw Cijffer*, *secuure ... over te maaken*, *gelegenheid*; 9 groups proposed, 23 open; decoded, not read. Eight of the 35 come from six more dispatches of 1803-1804 (Brice Dudout, 23-24 Dec 2026); on one of them, tested once, 23 of 27 new values fell on the right word. The Berlin R1944-R1946 values (*handen*, *brengen*, *niet*) withdrawn: another code (13 of 14 shared groups disagree). R1035, R1038, R1891 ruled out.",
      "where": "[`targets/toulon1803/`](targets/toulon1803/) · [write-up](https://cyphersolver.com/toulon1803.html)"
     }
    ]
@@ -3291,6 +3291,14 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**General Bernardo Reyes (Tehuacán) ↔ José Y. Limantour (Mexico City)**, two cipher telegrams, CEHM-Carso, Fondo CDLIV, CDLIV.2a.1900.3.15130 and 15131 (contributed by Brice Dudout, PR #3405; found by Daniel Bourdeau; not catalogue entries)",
+     "date": "12 and 14 Aug 1900",
+     "landed": "23 Dec 2026",
+     "extent": "partial (35 of 67 cipher words from the telegrams of 1898 alone; 60 of 67 with values from the context)",
+     "result": "**Key recovered based on adjacent plaintext**: the number table (letters and syllables 0–309, endings 319–349, common words 374–498, persons and offices 536–584, in alphabetical order) was rebuilt from seven telegrams of December 1898 between the same two men, whose clear text of the time survives; the 1898 texts are not claimed as new. A key from one of them, frozen, placed 58 of 59 groups of three others in order (best of 2,000 shuffled keys 0.288; not blind, the clear text shows through the paper). By document 20 of 35 words (12 Aug) and 15 of 32 (14 Aug); 25 more words use values taken from the context, which fit the alphabetical order and are counted as gaps. Reyes, Minister of War, presses for an answer on importing horses for the army and on 500,000 pesos more for the budget; Limantour has settled the horses, and the budget must wait for September. An AI reviewer compared 15131 and two of the four pages of 15130 with the scans; no person has. Open: code numbers 581, 551 and 507, and four words that are only likely; every gap needs key material that has not been found.",
+     "where": "[`targets/limantour1898/`](targets/limantour1898/) · [write-up](https://cyphersolver.com/limantour1898.html)"
+    },
     {
      "target": "**One cipher in two alchemical volumes, Kassel**, Universitätsbibliothek Kassel, 4° Ms. chem. 31, ff. 45v, 69r, 69v, 74r, and the cover of 4° Ms. chem. 52 (catalogue 11863, the cover; contributed by Jacob Houtrouw, issues #3422 and #3423; not on DECODE as far as checked)",
      "date": "early 17th century (cover about 1610)",
@@ -3380,11 +3388,11 @@
      "where": "[`targets/trevino1878/`](targets/trevino1878/) · [write-up](https://cyphersolver.com/trevino1878.html)"
     },
     {
-     "target": "**Antonio Escobar, José María Servín and others → Félix Díaz, Guillermo Rosas and Julio García**, eight letters in “Clave E”, CEHM-Carso, Fondo DCXXI, DCXXI.1.115.2, 2.144.1, 2.175.1, 2.206.1, 2.213.1, 3.238.2, 5.489.1, 10.954.1 (not a catalogue entry; contributed by Brice Dudout, PR #3299; not on DECODE)",
-     "date": "9 Jan 1917 – 30 Oct 1923",
+     "target": "**Antonio Escobar, José María Servín and others → Félix Díaz, Guillermo Rosas and Julio García**, thirteen letters in “Clave E”, CEHM-Carso, Fondo DCXXI, DCXXI.1.115.2, 2.144.1, 2.175.1, 2.206.1, 2.213.1, 3.238.2, 5.489.1, 8.825.1, 9.875.2, 9.915.1, 10.954.1, 10.980.1, 13.1278.2 (not a catalogue entry; contributed by Brice Dudout, PRs #3299 and #3407; not on DECODE)",
+     "date": "9 Jan 1917 – 2 Oct 1926",
      "landed": "23 Dec 2026",
-     "extent": "partial (351 of 373 cipher words, 94.1%; open avenues)",
-     "result": "**Key recovered based on adjacent plaintext**: two-figure numbers for letters, syllables and some words, rebuilt from DCXXI.8.743.1, a letter with its own text typed in clear on the same sheet (451 of 492 numbers agree). Tested once on the unseen part of DCXXI.10.954.1: 327 numbers, -3.461 against -4.001 for the best of 1,000 shuffled keys, 76 of 91 words; then on six more letters, 214 of 246 words, two of the six below the bar of 80%. Five of the eight letters were wholly or mostly deciphered at the time; those of January 1917 and October 1923 have no notes. Rifles for Campeche, a ship with arms under the Dutch flag, the price of recognition in 1923. Open: 99 is *usted* by DCXXI.10.961.2 and its clear text 10.962.2, found at the write-up and not yet applied; DCXXI.2.175.2, 10.961.2 and 10.980.1, same key, not transcribed; 98. Checked by an AI review, not a person.",
+     "extent": "partial (465 of 491 cipher words, 94.7%; open avenues)",
+     "result": "**Key recovered based on adjacent plaintext**: two-figure numbers for letters, syllables and some words, rebuilt from DCXXI.8.743.1, a letter with its own text typed in clear on the same sheet (451 of 492 numbers agree). Tested once on the unseen part of DCXXI.10.954.1: 327 numbers, -3.461 against -4.001 for the best of 1,000 shuffled keys, 76 of 91 words; then on six more letters, 214 of 246 words, two of the six below the bar of 80%; then on 21 letters of 1923-1926 with a clear text of the time, 266 of 387 words, against 1.6% for the best of 2,000 shuffled tables. Six of the thirteen letters were wholly or mostly deciphered at the time; those of January 1917, August and October 1923 and October 1926 have no notes. Two (9.875.2 and 10.980.1) missed their control and are decoded, not read; they are not in the count. Rifles for Campeche, a ship with arms under the Dutch flag, rival agents in New York, the price of recognition in 1923, a rising at Texcoco in 1926. Open: DCXXI.2.175.2 and 10.961.2, same key, not transcribed; the values 84 and 98. Checked by an AI review, not a person.",
      "where": "[`targets/servin1923/`](targets/servin1923/) · [write-up](https://cyphersolver.com/servin1923.html)"
     },
     {
@@ -3687,8 +3695,8 @@
      "target": "Emperor Leopold I → Charles II of Spain, Prague, autograph cipher letter, BNE RES/261/58 (catalogue 1599, removed; key and reading proposed by prinz-ai with GPT-6.3 Astra, issue #2501; not on DECODE)",
      "date": "14 Apr 1680",
      "landed": "16 Dec 2026",
-     "extent": "partial (94 of 107 word slots by the submitter's count; 236 of 250 groups carry a key value; read in part, open avenues)",
-     "result": "**Key recovered based on adjacent plaintext** (the form's choice; the clear closing fixes 37 = G and 126 = AR, the rest comes from the syllable blocks and Spanish statistics; a stricter reading would be ciphertext-only with a crib): a syllabary with homophones and word codes on this project's transcription. Leopold thanks Charles for his letter of 8 February and asks him to have his ambassador in Venice inform the imperial ambassador of what is negotiated on the affairs of Italy. Statistical test passed (-1.91 per letter against -3.29 for random keys, best fit on shuffled text -2.10); graded B by an AI reviewer; no person has checked it and the BNE image was not reopened. Open: nine word codes (seven guessed from context), four silent 224, three cancellations, five transcription doubts.",
+     "extent": "partial (95 of 107 word slots; 236 of 250 groups carry a key value; read in part, open avenues)",
+     "result": "**Key recovered based on adjacent plaintext** (the form's choice; the clear closing fixes 37 = G and 126 = AR, the rest comes from the syllable blocks and Spanish statistics; a stricter reading would be ciphertext-only with a crib): a syllabary with homophones and word codes on this project's transcription. Leopold thanks Charles for his letter of 8 February and asks him to have his ambassador in Venice inform the imperial ambassador of what is negotiated on the affairs of Italy. Statistical test passed (-1.91 per letter against -3.29 for random keys, best fit on shuffled text -2.10); graded B by an AI reviewer; no person has checked the whole letter; the BNE image was reopened at the doubtful places on 23 Dec 2026 (Brice Dudout, with AI readers, PR #3416), which changed four groups. Open: nine word codes (seven guessed from context), four silent 224, three cancellations, three transcription doubts.",
      "where": "[`targets/leopold1680/`](targets/leopold1680/) · [write-up](https://cyphersolver.com/leopold1680.html)"
     },
     {
@@ -5284,11 +5292,11 @@
      "where": "[`targets/blaufeldt1646/`](targets/blaufeldt1646/) · [write-up](https://cyphersolver.com/blaufeldt1646.html)"
     },
     {
-     "target": "**Peder Juel (Stockholm) → King Christian IV and → the chancellor Christen Thomesen Sehested, entries of the register of his outgoing letters**, Rigsarkivet, TKUA, Speciel del, Sverige, Ekstraktprotokol 1647–49, Arkivalieronline unit 261585, pp. 5 and 6 (catalogue 2553; contributed by WAINUT, PR #457, and Brice Dudout, PR #3063)",
+     "target": "**Peder Juel (Stockholm) → King Christian IV and → the chancellor Christen Thomesen Sehested, entries of the register of his outgoing letters**, Rigsarkivet, TKUA, Speciel del, Sverige, Ekstraktprotokol 1647–49, Arkivalieronline unit 261585, pp. 5 and 6 (catalogue 2553; contributed by WAINUT, PR #457, and Brice Dudout, PRs #3063 and #3403)",
      "date": "20 Nov 1647",
      "landed": "12 Nov 2026",
-     "extent": "partial (22 of 44 tokens: p. 5 17 of 37, p. 6 5 of 7)",
-     "result": "**Key recovered based on adjacent plaintext** (WAINUT, with AI agents): a homophonic table of the numbers 8-64 for Danish in four alphabetical runs, with six null numbers and a nomenclator, rebuilt from the interlinear glosses of the time on Juel's own letters of 1648 and frozen; on another glossed letter 23 of 25 numbers agree, against at most 7 for 2,000 shuffled keys (not blind: that letter was seen before the freeze; order by the contributor's record). Strict count with the eight code tokens as holes: 17 of 37 (45.9%; 58.6% on the 29 cipher words alone), so read in part. A strong war council is held, they would gladly have a named man as general, he could become General of the Realm; the last two sentences do not read. Open: 11, 12, 13, eight codes, six signs. **Added 22 Dec 2026:** the p. 6 entry to Hannibal Sehested, deciphered in part (5 of 7) with his own key, which Brice Dudout found in the Danish chancery's key register (Rigsarkivet unit 260610, image 181): the Swedes have bad tidings from General Wrangel and would gladly have Torstenson; codes 66 and 60 doubtful. The entry to Peder Vibe on p. 115 is in Vibe's old cipher and is read on `vibejuel1649`.",
+     "extent": "partial (26 of 44 tokens: p. 5 21 of 37, p. 6 5 of 7)",
+     "result": "**Key recovered based on adjacent plaintext** (WAINUT, with AI agents): a table of the numbers 8-64 for Danish, rebuilt from the interlinear glosses of the time on Juel's own letters of 1648 and frozen; on another glossed letter 23 of 25 numbers agree, against at most 7 for 2,000 shuffled keys (not blind: that letter was seen before the freeze; order by the contributor's record). **Corrected 23 Dec 2026** (Brice Dudout, with AI agents): three number alphabets with nine index numbers that choose between them, and a code list, rebuilt from glossed letters of 1645; on Juel's glossed letters of 1648-53 91.6% of 99 letters agree, against 25.5% for the best of 5,000 shuffled keys; the alphabets were already known from a chancery key sheet identified by Malcolm McBratney (`pentz1636`). Strict count of p. 5 with the eight code tokens as holes: 21 of 37 (56.8%; 72.4% on the 29 cipher words alone), so read in part. A strong war council is held, they would gladly have a named man as general; with a promise to become Marshal of the Realm it would happen; the last two sentences are mostly holes. Open: eight codes (a chancery list gives names, Torstensson among them, not proven for 1647), six signs. **Added 22 Dec 2026:** the p. 6 entry to Hannibal Sehested, deciphered in part (5 of 7) with his own key, which Brice Dudout found in the Danish chancery's key register (Rigsarkivet unit 260610, image 181): the Swedes have bad tidings from General Wrangel and would gladly have Torstenson; codes 66 and 60 doubtful. The entry to Peder Vibe on p. 115 is in Vibe's old cipher and is read on `vibejuel1649`.",
      "where": "[`targets/juel1647/`](targets/juel1647/) · [write-up](https://cyphersolver.com/juel1647.html)"
     },
     {
@@ -6119,7 +6127,7 @@
      "date": "Sept–Nov 1610",
      "landed": "20 Oct 2026",
      "extent": "partial",
-     "result": "**Deciphered by Brice Dudout (with Claude and Codex)** with Henri IV's 1610 key for Brèves, BnF fr. 3462 view 112 (R2077's \"3642\" is a mistyping, confirmed by Tomokiyo, who corroborated barred 72/79/86/90); [his dossier](https://bdudout.github.io/europe-chiffree/en/marie-de-medicis.html), emails 16 and 19 Oct 2026; contributed. Checked here sign by sign: 96 of 98 glyphs supported; re[c]ognoissant has a b sign, acompagne[z]/acompagnee undecided. *que le pape recognoissant leurs arogance et sentant sa timidite*. Counted over the cipher words only (16 Nov 2026), 15 Sept gives 13 of 15 words and 10 Nov 9 of 10, both under the read bar. This project's 21 Sept attempt had closed it unread. (21 Oct 2026) George Lasry (PR #61): his 2022 CTTS key (improved with Opus 5.5) with a repeat sign, which explains the s that had no S cell; barred 72/79/86/90 agree with Tomokiyo; a second document in the key (766 cipher signs, 3 unresolved; shelfmark and date not established) read and translated; his decryption of 10 Nov agrees with Dudout's",
+     "result": "**Deciphered by Brice Dudout (with Claude and Codex)** with Henri IV's 1610 key for Brèves, BnF fr. 3462 view 112 (R2077's \"3642\" is a mistyping, confirmed by Tomokiyo, who corroborated barred 72/79/86/90); [his dossier](https://bdudout.github.io/europe-chiffree/en/marie-de-medicis.html), emails 16 and 19 Oct 2026; contributed. Checked here sign by sign: 97 of 98 glyphs supported; re[c]ognoissant has a b sign. *que le pape recognoissant leurs arogance et sentant sa timidite*. Counted over the cipher words only (16 Nov 2026), 15 Sept gives 15 of 15 words (complete since 23 Dec 2026, PR #3418) and 10 Nov 9 of 10. This project's 21 Sept attempt had closed it unread. (21 Oct 2026) George Lasry (PR #61): his 2022 CTTS key (improved with Opus 5.5) with a repeat sign, which explains the s that had no S cell; barred 72/79/86/90 agree with Tomokiyo; a second document in the key (766 cipher signs, 3 unresolved; shelfmark and date not established) read and translated; his decryption of 10 Nov agrees with Dudout's",
      "where": "[`targets/breves1610/`](targets/breves1610/) · [write-up](https://cyphersolver.com/breves1610.html)"
     },
     {
@@ -6417,6 +6425,14 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**Jacob Hop (Berlin) → Gaspar Fagel, Grand Pensionary (The Hague)**, ciphered passage of one letter, Nationaal Archief, The Hague, 3.01.18 inv. 272, scan 39 (contributed by Brice Dudout, PR #3417; not a catalogue entry)",
+     "date": "31 Aug / 10 Sept 1687",
+     "landed": "23 Dec 2026",
+     "extent": "complete (20 of 21 cipher words)",
+     "result": "**Read with known key**: the table, unchanged, of the secret resolution of the States General to Hop of 28 November 1687 (1.01.02 inv. 4026 and 4592). That key was itself taken from a text known in clear, which stands beside the numbers of the draft; no solution is claimed for the resolution (71 of 72 words). Numbers 25–96 are letters, and a number from 1 to 24 changes the alphabet. Test fixed before decoding: −2.471 a letter on 103 letters, best of 1,000 shuffled alphabets −3.250. Indicator 9, absent from the resolution, was then set by sense from three free settings (five letters). The Elector of Brandenburg says some princes of the Empire are without religion, “hinting thereby at the dukes of Brunswick-Lüneburg”, and others not zealous, “such as the House of Saxony”, and so feels all the more bound to the States. An AI reviewer compared all 119 numbers with the scan; no person has. No clear text of the passage is known to us; Hop’s own papers, his letters to the States General and printed letters were not searched. Open: one probable word, *inuerende*.",
+     "where": "[`targets/hop1687/`](targets/hop1687/)"
+    },
     {
      "target": "**Alchemical recipes with their key on the page, Kassel**, Universitätsbibliothek Kassel, 4° Ms. chem. 60[9,2, ff. 46r, 52v, 54r and 55r (catalogue 11860; contributed by Tarruck Wheeler, issue #3374; separate second reading by Jacob Houtrouw; not on DECODE as far as checked)",
      "date": "1604 or later",
@@ -6821,8 +6837,8 @@
      "target": "**Christian von Pentz (Glückstadt) → King Christian IV**, Rigsarkivet SHLK A IV 89, Arkivalieronline unit 274999 images 2-4 (catalogue 2565; contributed by impossiblebearclaw, PR #2300)",
      "date": "14/24 Feb, no year (1644 inferred; filed c. 1630)",
      "landed": "14 Dec 2026",
-     "extent": "partial (99 of 110 cipher words, 90.0%)",
-     "result": "**Read with known key**: Malcolm McBratney's Vienna Table 1 (37-29 = a-i, 14-28 = k-z) applied unchanged to a fresh transcription of both pages, with nine barred opening nulls identified; replay 99 of 110 words, every difference marked; key test passed. Asks for an admiral, Norwegian timber, provisions and gunners. An independent reading of the same letter (Dan Stinga, PR #2391) differs at 26 letters, not settled. Open: eight words lost to show-through and fading on the microfilm, three single-letter slips; no person has checked the signs against the scan.",
+     "extent": "partial (102 of 111 cipher words, 91.9%)",
+     "result": "**Read with known key**: Malcolm McBratney's Vienna Table 1 (37-29 = a-i, 14-28 = k-z) applied unchanged to a fresh transcription of both pages, with nine barred opening nulls identified; replay 102 of 111 words, every difference marked; key test passed. Asks for an admiral, Norwegian timber, provisions and gunners. An independent reading of the same letter (Dan Stinga, PR #2391) had differed at 26 letters; on 23 Dec 2026 Brice Dudout, with AI agents, read the disputed signs again (PR #3415) and 17 signs changed, 13 of them to that reading. Open: three unread words and six with a supplied or corrected letter; no person has checked the whole transcription against the scan.",
      "where": "[`targets/pentz1630/`](targets/pentz1630/) · [write-up](https://cyphersolver.com/pentz1630.html)"
     },
     {

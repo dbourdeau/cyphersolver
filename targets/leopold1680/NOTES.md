@@ -1,6 +1,6 @@
 # leopold1680: Emperor Leopold I to Charles II of Spain, Prague, 14 April 1680 (catalogue 1599)
 
-**Outcome (16 Dec 2026): read in part, open avenues. A key for about 94 percent of the groups (a syllabary with homophones and a separate unbarred series) was proposed by prinz-ai with GPT-6.3 Astra (issue #2501), from this project's transcription; the reading is continuous seventeenth-century Spanish. Nine unbarred word codes (seven guessed from context, two open), four silent signs and three cancellations are conjectural or inferred; the five transcription doubts below are unresolved. Earlier outcome (4 Nov 2026): not solved; transcribed, one control failed.**
+**Outcome (16 Dec 2026): read in part, open avenues. A key for about 94 percent of the groups (a syllabary with homophones and a separate unbarred series) was proposed by prinz-ai with GPT-6.3 Astra (issue #2501), from this project's transcription; the reading is continuous seventeenth-century Spanish. Nine unbarred word codes (seven guessed from context, two open), four silent signs and three cancellations are conjectural or inferred; three transcription doubts (181, 104, 120) are unresolved; the others were settled on the BNE image on 23 Dec 2026 (last section). Earlier outcome (4 Nov 2026): not solved; transcribed, one control failed.**
 
 Status: read in part, open avenues (95 of 107 word slots, 88.8%, since the blind re-reading of 23 Dec 2026, last section; 94 of 107 before it) (16 Dec 2026). Was "attempted, open"; page docs/leopold1680.html rewritten 16 Dec 2026 (claims review owed).
 

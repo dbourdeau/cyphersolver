@@ -175,9 +175,6 @@ advised against identifying the codes 124 and 158 without proof; they are left o
 
 ## Remaining gaps
 
-- 11, 12, 13 in the 8-64 table - blocker: no-key-material; no gloss in images 117-121; they stand in "12 19 37 27" and
-  "13 19 37 27 20 29 44 61" (p. 5), which do not read, and in the chancellor repair `giern{[11]c/e}`, where two signs
-  (11 unglossed, 35 = c) are replaced by one letter; the word is certain from context, the signs are not explained.
 - 50 in "sterk" (p. 5, line 2, `50|56`) - blocker: illegible; a flourish from the line above crosses the digit where a
   6's ascender would be. Read as 56 the word is verbatim; read as 50 it decodes z by the run. With "holsten" now read as
   56, any claim that 50 = s rests on this one doubtful place.

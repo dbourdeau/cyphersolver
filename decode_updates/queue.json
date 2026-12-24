@@ -1,6 +1,11 @@
 {
  "_about": "Queue of pending DECODE edits. Add entries via the /writeup skill; build with decode_updates/build.py; set sent:true once edited on DECODE. Brice Dudout agreed on 23 Dec 2026 (issue #3450) that his own transcriptions, keys and readings may go (no images; not geheimschrift1932; breves1610 waits for George Lasry). In shared folders a HOLD that names other people stays until they agree too.",
  "targets": {
+  "limantour1898": {
+   "writeup": "https://cyphersolver.com/limantour1898.html",
+   "skip": "Not on DECODE (CEHM-Carso, Mexico): a public search found no record for Limantour, Reyes or CDLIV, so there is no record to edit.",
+   "consent": "Brice Dudout agreed on 23 December 2026 (issue #3450) that transcriptions, keys and readings of their own may go to DECODE; no images"
+  },
   "evora1913": {
    "writeup": "https://cyphersolver.com/evora1913.html",
    "skip": "No DECODE record is named in the notes; the catalogue vetting of 6 Dec 2026 found no matching record in public DECODE searches. HOLD: do not send until the contributor agrees (joaocpst-code, issue #3318)."
@@ -8570,7 +8575,7 @@
      "proposed": "Non-decrypted",
      "sent": false,
      "reading_not_needed": true,
-     "note": "Attempted; key recovered in part, text not read. Numerical word code in six series (unmarked, wave, caret, double stroke, overbar, plus; values 1-992): Croiset's Correspondentiecijffer (NA 2.21.045 inv. 34313), the code of Hogendorp's R1942 and of the St Petersburg dispatches of 1801-1803 in NA 2.01.08 inv. 317-318, whose Foreign Ministry decipherments give 457 entries (PR #1106). 430~ = start control, 763~ (group 69) = end control, groups 70-110 padding. 27 of the 67 text groups decode (Rusland, Nieuw Cijffer, secuure ... te maaken, gelegenheid, Cijffer tusschen eenige); 30 occur in no deciphered dispatch. Not the code of the Berlin dispatches R1944-R1946 (the values handen, brengen, niet once taken from them are withdrawn); not R1035 (5 Aug 1803 book), R1038 or R1891. Full transcription attached.",
+     "note": "Attempted; key recovered in part, text not read. Numerical word code in six series (unmarked, wave, caret, double stroke, overbar, plus; values 1-992): Croiset's Correspondentiecijffer (NA 2.21.045 inv. 34313), the code of Hogendorp's R1942 and of the St Petersburg dispatches of 1801-1803 in NA 2.01.08 inv. 317-318, whose Foreign Ministry decipherments give 457 entries (PR #1106). 430~ = start control, 763~ (group 69) = end control, groups 70-110 padding. 35 of the 67 text groups decode (Rusland, Berlyn, eene Nieuw Cijffer, secuure ... over te maaken, gelegenheid, correspondentie, Cijffer tusschen eenige), eight of them from six more dispatches of inv. 318 (PR #3399, Dec 2026); 9 are proposed and 23 stay open. Not the code of the Berlin dispatches R1944-R1946 (the values handen, brengen, niet once taken from them are withdrawn); not R1035 (5 Aug 1803 book), R1038 or R1891. Full transcription attached.",
      "transcription": [
       "targets/toulon1803/ciphertext.txt"
      ]
@@ -16043,7 +16048,7 @@
    "skip": "No DECODE record for BnF Fr. 13020 f. 297 (profile names none, not in the catalogue); nothing on DECODE to correct."
   },
   "leopold1680": {
-   "skip": "No DECODE record for BNE RES/261/58 (Leopold I to Charles II, Prague 14 Apr 1680; catalogue 1599, known.py checked 4 Nov 2026); nothing on DECODE to correct. A transcription (targets/leopold1680/transcription.txt, 250 groups) could go with a new record if Daniel wants one. Since 16 Dec 2026 a key (key.tsv, prinz-ai, issue #2501) and a reading of 94 of 107 word slots exist; a new DECODE record with transcription, key and the partial reading would be a separate proposal to George Lasry and Beata Megyesi."
+   "skip": "No DECODE record for BNE RES/261/58 (Leopold I to Charles II, Prague 14 Apr 1680; catalogue 1599, known.py checked 4 Nov 2026); nothing on DECODE to correct. A transcription (targets/leopold1680/transcription.txt, 250 groups) could go with a new record if Daniel wants one. Since 16 Dec 2026 a key (key.tsv, prinz-ai, issue #2501) and a reading of 95 of 107 word slots exist; a new DECODE record with transcription, key and the partial reading would be a separate proposal to George Lasry and Beata Megyesi."
   },
   "vaudreuil1760": {
    "skip": "Not on DECODE: no record for catalogue 1391 or for 1388-1390, which were merged into this target on 25 Nov 2026 (checked 28 Oct and 4 Nov 2026, vetting and web search); nothing to correct or transcribe for DECODE."
