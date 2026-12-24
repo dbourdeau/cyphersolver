@@ -1,16 +1,16 @@
 {
  "schema_version": 1,
  "target": "r5457",
- "title": "Letter on a truce or peace, undated, Sforza chancery (ASMi cart. 1597 no. 157, DECODE R5457, catalogue 2413), key recovered from the ciphertext (contributed)",
+ "title": "Letter on a truce or peace, very probably Gian Filippo Fieschi to the Duke of Milan, 1455 or later (ASMi cart. 1597 no. 157, DECODE R5457, catalogue 2413), key recovered from the ciphertext (contributed)",
  "documents": [
   {
    "id": "r5457",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, Potenze sovrane, Cancelleria segreta, Chiavi e cifrari, cart. 1597, no. 157 (DECODE R5457)",
    "year": "unknown",
-   "date": "undated; DECODE's 1450 is a placeholder",
+   "date": "undated; very probably after 21 May 1455, the date of the key sheet; DECODE's 1450 is a placeholder",
    "country": "Italy",
-   "route": "an unnamed writer -> a person addressed as Vostra Signoria",
+   "route": "very probably Gian Filippo Fieschi -> very probably Francesco Sforza, Duke of Milan (from the heading of the key sheet; the leaf names neither)",
    "language": "Italian",
    "pages": 1,
    "cleartext_in_document": "interspersed",
@@ -31,7 +31,7 @@
     "by": "llm from images",
     "source": "DECODE R5457 image; sign list by Mikael Hammarlind with an AI assistant",
     "image_quality": "good",
-    "notes": "The contributor looked at the image again after the solution; the maintainers compared zoomed samples, not every sign. No blind second transcription."
+    "notes": "The contributor looked at the image again after the solution; the maintainers compared zoomed samples and every doubtful sign, not every sign. No blind second transcription."
    }
   }
  ],
@@ -40,7 +40,7 @@
    "homophonic",
    "nomenclator"
   ],
-  "summary": "Homophonic substitution with two or three signs for most letters, word signs (che, como, non, per, et, quello) and a few nulls.",
+  "summary": "Homophonic substitution with two or three signs for most letters, signs for che, como, non, per and la S.V., name signs and nulls.",
   "symbol_kind": "letters and symbols",
   "distinct_symbols": 58,
   "diacritics": {
@@ -52,7 +52,8 @@
   "nomenclator": {
    "present": true,
    "kinds": [
-    "common words"
+    "common words",
+    "names"
    ]
   },
   "nulls": {
@@ -60,7 +61,7 @@
   },
   "key_order": "unknown",
   "word_division": "none",
-  "notes": "Three signs with a barred or raised q are open; two have a probable value."
+  "notes": "The contemporary key sheet is Cremona, Biblioteca Statale, ms. Albertoni 97 (DECODE R2853, image P72, left page), 21 May 1455. Two q signs with a raised mark are open."
  },
  "conditions": {
   "prior_solution": {
@@ -83,7 +84,7 @@
    "Claude Opus 5.6 (claude-opus-5-6): the maintainers' review and filing"
   ],
   "first_date": "2026-12-23",
-  "last_date": "2026-12-23"
+  "last_date": "2026-12-24"
  },
  "solution": [
   {
@@ -130,32 +131,109 @@
    "what": "Alphabet rows of the key sheets of cart. 1597 (115) and cart. 1598 (93) looked at on contact sheets: no match seen. A quick look, not a sign-by-sign comparison; about a dozen sideways sheets of cart. 1598 were too small to read.",
    "result": "failed"
   },
-  {"date": "2026-12-23", "kind": "transcription", "what": "Maintainers: five doubtful places looked at enlarged on the DECODE image. Row 4, sign 2 changed from CT (u) to Cb (b), so obligar needs no correction: 113 of 127 words, not 112. The other four stay open.", "result": "worked"},
-  {"date": "2026-12-23", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 401 tokens, 52 types, it-cinquecento order 4: reading -2.022 per letter; random keys -4.219 (z 10.1); key annealed onto shuffled ciphertext best -2.676 (mean -2.737, z 16.9); annealer on the real text -2.485. Verdict: pass.", "result": "worked"}
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Maintainers: five doubtful places looked at enlarged on the DECODE image. Row 4, sign 2 changed from CT (u) to Cb (b), so obligar needs no correction: 113 of 127 words, not 112. The other four stay open.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 409 tokens, 56 types, it-cinquecento order 4: reading -2.091 per letter; random keys -4.433 (z 10.1); key annealed onto shuffled ciphertext best -2.761 (mean -2.84, z 15.0); annealer on the real text -2.527. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Mikael Hammarlind found the contemporary key sheet after the key had been recovered and posted: Cremona, Biblioteca Statale, ms. Albertoni 97 (DECODE R2853, image P72, left page), 21 May 1455, Gian Filippo Fieschi.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainers (AI agent): the key compared with a copy of image P72 held since 17 Dec 2026. 40 of the 42 letter signs of the first key have the same letter on the sheet; the triangle is h, not l; the dotted pi is not there. New: v with dots = q; ff, S, 22 null; q with a raised a = la S. V.ra; barred q with a raised a = Dux Janue. Not blind.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "Row 9, sign 19 changed from + (c) to the dotted t on the enlarged image; the contributor reports the same.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "what": "Text made again with the values of the sheet (key_sheet.tsv): 112 of 117 cipher words, 95.7 %. Open: a person sign (Rex Aragonum by sense), a sign for the reader (la S.V. or vuy), one letter under a blot.",
+   "result": "worked"
+  }
  ],
  "outcome": {
-  "validation": {"date": "2026-12-23", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 401, "types": 52, "tokens_per_type": 7.71, "score": -2.022, "nulls": {"random keys": {"n": 200, "mean": -4.219, "sd": 0.218, "max": -3.691, "z": 10.1, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.737, "sd": 0.042, "max": -2.676, "z": 16.9, "p": 0.1429}}, "power": -2.485, "verdict": "pass", "notes": "claimed per-occurrence score -2.022; polyphony 0.0; 14 unread tokens left out; annealer on the real text from random keys reached -2.485"},
-  "class": "read in part",
+  "validation": {
+   "date": "2026-12-23",
+   "model": "it-cinquecento",
+   "file": "validation.tsv",
+   "tokens": 409,
+   "types": 56,
+   "tokens_per_type": 7.3,
+   "score": -2.091,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -4.433,
+     "sd": 0.232,
+     "max": -3.91,
+     "z": 10.1,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.84,
+     "sd": 0.05,
+     "max": -2.761,
+     "z": 15.0,
+     "p": 0.1429
+    }
+   },
+   "power": -2.527,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.091; polyphony 0.0; 6 unread tokens left out; annealer on the real text from random keys reached -2.527"
+  },
+  "class": "read",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "Solved from the signs with a language model; no key sheet or clear copy.",
-  "key": "partial",
-  "key_evidence": "The clear words on the leaf (Io non so, me pare habiate a pensar qualche cosa, Questo dico, como per Magnifico domino fu la S.V. informata, sono intrato, saluo) join the deciphered runs into whole sentences; they were not used to find the key.",
-  "key_file": "key.tsv",
+  "method_basis": "Solved from the signs with a language model, before any key sheet was known. The contemporary key sheet was found afterwards; it confirmed 40 of 42 letter signs and gave the values of the signs that had been open or wrong.",
+  "key": "recovered",
+  "key_evidence": "The contemporary key sheet (Cremona, Albertoni 97, DECODE R2853 image P72, 21 May 1455) has 40 of the 42 letter signs of the first key with the same letter, and the same signs for che, como, non and per. The clear words on the leaf join the deciphered runs into whole sentences; they were not used to find the key.",
+  "key_file": "key_sheet.tsv",
   "first_break": true,
-  "fraction_read": 0.89,
+  "fraction_read": 0.957,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --check: 113 of 127 cipher words; probable values, supplied and corrected letters and unread signs are holes.",
+  "fraction_read_source": "decode.py --check: 112 of 117 cipher words; probable values, supplied letters and unread signs are holes.",
   "codes_open": {
-   "open": 6,
+   "open": 2,
    "total": 58,
-   "tokens_open": 12
+   "tokens_open": 4
   },
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "verification": ["matched control", "statistical test"],
+  "verification": [
+   "key confirms",
+   "matched control",
+   "statistical test"
+  ],
   "provenance": "contributed",
   "credits": [
    {
@@ -163,6 +241,12 @@
     "role": "solution",
     "date": "2026-12-23",
     "note": "Sign list, key, reading and translation (issue #3333), with Claude"
+   },
+   {
+    "who": "hammarlind",
+    "role": "identification",
+    "date": "2026-12-24",
+    "note": "The key sheet in Albertoni 97, and from it the probable writer and reader (issue #3333)"
    },
    {
     "who": "bourdeau",
@@ -173,45 +257,45 @@
   ],
   "gaps": [
    {
-    "item": "six open signs; q with a raised a (quella?), v with a dot (q?) and barred q with a raised a (quale?) have a probable value",
-    "blocker": "workable",
-    "detail": "no matching sheet seen in cart. 1597 and 1598; compare Albertoni 97 (DECODE R2853) and the Tranchedino codex"
+    "item": "the person sign, barred q with a raised mark like n or u (2 places)",
+    "blocker": "open-codes",
+    "detail": "Rex Aragonum, Veneti or Florentini on the sheet; Rex Aragonum by sense"
    },
    {
-    "item": "two letters supplied or corrected",
+    "item": "q with a raised mark like n (2 places)",
+    "blocker": "open-codes",
+    "detail": "la S. V.ra or vuy on the sheet; both address the reader"
+   },
+   {
+    "item": "one letter under a blot (desidero)",
     "blocker": "illegible",
-    "detail": "marked one by one in reading.md"
-   },
-   {
-    "item": "one sign list for each text, made and corrected by one AI-assisted reader",
-    "blocker": "workable",
-    "detail": "a blind second transcription"
+    "detail": "r from the word"
    }
   ],
   "texts": [
    {
     "doc": "r5457",
-    "label": "Letter on a truce or peace",
+    "label": "Letter on a truce or peace, very probably Gian Filippo Fieschi to the Duke of Milan",
     "transcription": "r5457_signs.txt",
     "decryption": "r5457_decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "it",
     "cipher_markup": "**",
-    "state": "read in part",
-    "read_share": 0.89,
-    "cipher_words": 127,
-    "holes": 14,
-    "summary": "The writer refused to bind himself to a truce or peace, was told that there was no hope of it, and then saw it concluded all at once. He asks for advice and for secrecy.",
+    "state": "read",
+    "read_share": 0.957,
+    "cipher_words": 117,
+    "holes": 5,
+    "summary": "The writer refused to bind himself to a person who is probably the King of Aragon, was told by the Doge of Genoa that there was no hope of a truce or peace, and then saw it concluded all at once. He asks for advice and for secrecy.",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #3333 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-23",
-     "note": "The deciphered runs and the clear words make connected Italian sentences. The names of the persons and the end of the last sentence are open."
+     "note": "The deciphered runs and the clear words make connected Italian sentences. One person sign is open. Read again with the values of the key sheet by the write-up agent (AI), also not a person."
     }
    }
   ],
-  "notes": "Writer, place and year are not known."
+  "notes": "The leaf names neither writer, reader, place nor year; writer and reader are very probable from the key sheet."
  }
 }

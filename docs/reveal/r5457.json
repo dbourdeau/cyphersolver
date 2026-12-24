@@ -2,9 +2,9 @@
  "slug": "r5457",
  "anchor": "letter",
  "title": "How the truce was concluded, sign by sign",
- "caption": "Rows 4 to 7, from the end of the clear words in row 4. The labels are the contributor’s names for the signs, as in key.tsv: T is a T, 6 an o with an ascender, qp a word sign for “che”. The leaf has no word division; the spaces are ours. Signs with no letter are nulls, inferred from the sense.",
+ "caption": "Rows 4 to 7, from the end of the clear words in row 4. The labels are the contributor’s names for the signs, as in key.tsv: T is a T, 6 an o with an ascender, v7 a triangle, qp a word sign for “che”. The leaf has no word division; the spaces are ours. Signs with no letter are nulls.",
  "unit": "signs",
- "key_note": "targets/r5457/key.tsv, recovered from this letter alone. The signs q-a and qa have no value in the key; “quale” and “quella” are proposals.",
+ "key_note": "targets/r5457/key_sheet.tsv: the key recovered from this letter alone, with the values of the contemporary key sheet of 21 May 1455. From the sheet come h for the triangle (v7), “Dux Janue” (q-a), “la S.V.” (qa) and the null 22.",
  "tokens": [
   {
    "g": "bz",
@@ -24,15 +24,14 @@
   },
   {
    "g": "v7",
-   "p": "l",
+   "p": "h",
    "cls": "",
    "w": 1
   },
   {
    "g": "L.",
    "p": "e",
-   "cls": "",
-   "w": 1
+   "cls": ""
   },
   {
    "g": "o",
@@ -173,8 +172,8 @@
   },
   {
    "g": "q-a",
-   "p": "?",
-   "cls": "unk",
+   "p": "Dux Janue",
+   "cls": "code",
    "w": 1
   },
   {
@@ -470,15 +469,14 @@
   },
   {
    "g": "v7",
-   "p": "l",
+   "p": "h",
    "cls": "",
    "w": 1
   },
   {
    "g": "D",
    "p": "e",
-   "cls": "",
-   "w": 1
+   "cls": ""
   },
   {
    "g": "L",
@@ -523,9 +521,8 @@
   },
   {
    "g": "22",
-   "p": "et",
-   "cls": "code",
-   "w": 1
+   "p": "",
+   "cls": "null"
   },
   {
    "g": "o",
@@ -566,8 +563,8 @@
   },
   {
    "g": "qa",
-   "p": "?",
-   "cls": "unk",
+   "p": "la S.V.",
+   "cls": "code",
    "w": 1
   },
   {

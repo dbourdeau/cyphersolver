@@ -1,4 +1,4 @@
-"""Apply key.tsv to the sign lists, nothing corrected, and check the reading against the result.
+"""Apply the key (key_sheet.tsv if there is one, else key.tsv) to the sign lists, nothing corrected, and check the reading against the result.
     python decode.py            write <doc>_decryption.txt and validation.tsv
     python decode.py --check    exit 1 unless the filed decryptions are what the key gives and every difference between
                                 reading and key output is marked; prints signs, cipher words and holes for each text
@@ -12,7 +12,8 @@ import re, sys
 from pathlib import Path
 H = Path(__file__).resolve().parent
 KEY = {}
-for ln in (H / 'key.tsv').read_text(encoding='utf-8').splitlines():
+KF = 'key_sheet.tsv' if (H / 'key_sheet.tsv').exists() else 'key.tsv'
+for ln in (H / KF).read_text(encoding='utf-8').splitlines():
     if ln.strip() and not ln.startswith('//') and not ln.startswith('sign\t'):
         s, v = ln.split('\t')[:2]
         KEY[s] = v
@@ -33,7 +34,7 @@ def value(t):
     v = KEY.get(t, '?')
     if v == '-': return '', ''
     if v == '?': return ('?' if t == '?' else t if t.startswith('<') else '<' + t + '>'), '#'
-    return (' ' + v.upper() + ' ' if len(v) > 1 and v.islower() and (SPACED or t.isalpha() or t in '9~') and v not in DOUBLE else v), v
+    return (' ' + v.upper() + ' ' if ' ' in v or len(v) > 1 and v.islower() and (SPACED or t.isalpha() or t in '9~') and v not in DOUBLE else v), re.sub('[^a-z]', '', v.lower())
 
 
 DOUBLE = {'ll', 'nn', 'ss', 'tt', 'mm', 'rr'}
@@ -57,6 +58,8 @@ def reading(doc):
     t = (H / 'reading.md').read_text(encoding='utf-8').split('\n## ' + doc.upper() + '\n')[1].split('\n## ')[0]
     bold = ' '.join(re.findall(r'\*\*(.+?)\*\*', t, re.S))
     bold = re.sub(r'\{[^}]*\}', lambda m: m[0].replace(' ', '_'), bold).replace("'", ' ')
+    for v in KEY.values():  # a name of two words is one sign and one word
+        if ' ' in v: bold = bold.replace(v, v.replace(' ', '_'))
     words = [w for w in bold.split() if re.search(r'[\w\[{]', w)]
     holes = [w for w in words if '[' in w or '{' in w]
     s = re.sub(r'\{[^}]*\}|\[\.\.\.\]', '#', bold)
@@ -71,7 +74,7 @@ for p in sorted(H.glob('*_signs.txt')):
     doc = p.name[:-10]
     out, stream, pairs = run(doc)
     allpairs += pairs + [('gap', '?')]
-    text = '# ' + p.name + ' with key.tsv applied by decode.py, nothing corrected. [..] clear text, <..> a sign without a key value, ? an unread sign, CAPITALS a word sign.\n' + '\n'.join(out) + '\n'
+    text = '# ' + p.name + ' with ' + KF + ' applied by decode.py, nothing corrected. [..] clear text, <..> a sign without a key value, ? an unread sign, CAPITALS a word sign.\n' + '\n'.join(out) + '\n'
     q = H / (doc + '_decryption.txt')
     if '--check' not in sys.argv: q.write_text(text, encoding='utf-8', newline='\n')
     same = q.read_text(encoding='utf-8') == text
@@ -86,4 +89,4 @@ for p in sorted(H.glob('*_signs.txt')):
     print('   holes:', ' | '.join(holes))
 print('total: %d of %d cipher words' % (total[0] - total[1], total[0]))
 if '--check' in sys.argv: sys.exit(0 if ok else 1)
-(H / 'validation.tsv').write_text('# model: it-cinquecento\n# source: the sign lists with key.tsv (decode.py)\n' + ''.join('%s\t%s\n' % (a, b or '?') for a, b in allpairs), encoding='utf-8', newline='\n')
+(H / 'validation.tsv').write_text('# model: it-cinquecento\n# source: the sign lists with ' + KF + ' (decode.py)\n' + ''.join('%s\t%s\n' % (a, b or '?') for a, b in allpairs), encoding='utf-8', newline='\n')
