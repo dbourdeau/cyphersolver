@@ -29,6 +29,8 @@ The words of that key stand roughly in the order of the alphabet. The new words 
 
 No reading found: the calendar prints the numbers bare, and the contributor did not find the letter in Carte (1739) or the Nicholas Papers I.
 
+**Correction by the contributor (issue #3569, 24 Dec 2026, 21:09 UTC).** The key of 1649 groups its words by first letter, but inside a letter they are often out of order (95 *before* after 90 *but*; 476 *thei* before 477 *that*). So the list supports the first letter of a new word and no more; which word it is rests on the sense or on the letters next to it. *Men* rests on the sense alone. The count does not change.
+
 ## Remaining gaps
 
 - 15 words chosen by sense, and 480, 489, 522 (blocker: workable). British Library, Egerton MS 2550, f. 31 (DECODE R3071) is a key of the King and Nicholas with Ormonde. Nobody has compared it with this letter. It may be the same key and would then settle all of them.
