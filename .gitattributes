@@ -1,6 +1,8 @@
 
 # bosch1622: the hashed gloss table has rows ending in a tab
 targets/bosch1622/H-bosch/releve-gloses.tsv whitespace=-blank-at-eol
+# munich1757: two programs hashed before the test have trailing spaces; the bytes stay
+targets/munich1757/verification/tools/*.py whitespace=-trailing-space
 # law-lauriston-c2-099-1767: frozen key tables end their rows with a tab; their SHA-256 is recorded, so the bytes stay and git diff --check is told to skip them
 targets/law-lauriston-c2-099-1767/verification/keys/*.tsv whitespace=-trailing-space
 targets/law-lauriston-c2-099-1767/verification/consolidation/em_runs/*.tsv whitespace=-trailing-space
@@ -861,6 +863,15 @@ targets/moscow1658/work/* -text
 targets/moscow1920no356/* -text
 targets/moscow1920no356/evidence/* -text
 targets/moscow1920no356/recovery/* -text
+targets/munich1757/* -text
+targets/munich1757/verification/* -text
+targets/munich1757/verification/copies/* -text
+targets/munich1757/verification/fullsize/copies/* -text
+targets/munich1757/verification/fullsize/tools/* -text
+targets/munich1757/verification/heldout2/* -text
+targets/munich1757/verification/heldout2/copies/* -text
+targets/munich1757/verification/heldout2/tools/* -text
+targets/munich1757/verification/tools/* -text
 targets/musty1864/verification/* -text
 targets/musty1864/verification/doubt_review_2026-12-20/* -text
 targets/nauplion1825/verification/* -text
