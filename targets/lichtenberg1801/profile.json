@@ -1,0 +1,180 @@
+{
+ "schema_version": 1,
+ "target": "lichtenberg1801",
+ "title": "Lichtenberg, Berlin, to the Landgrave of Hesse-Darmstadt, 7 July 1801 (HStAD D 12 Nr. 30/41): part of a French code, from the glosses of the time",
+ "documents": [
+  {
+   "id": "1801-07-07",
+   "read": "read",
+   "shelfmark": "Hessisches Staatsarchiv Darmstadt, D 12 Nr. 30/41, views 194-197 (fol. 151-152)",
+   "date": "7 July 1801",
+   "year": 1801,
+   "country": "Germany",
+   "route": "Lichtenberg, Berlin -> the Landgrave of Hesse-Darmstadt (Ludwig X, inferred)",
+   "places": {
+    "from": "Berlin",
+    "to": "unknown"
+   },
+   "language": "French",
+   "pages": 4,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "French glosses of the time above every number.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 47,
+    "distinct": 41,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Hessisches Staatsarchiv Darmstadt images, about 950 x 1581 pixels, seen as screenshots; not in this repository",
+    "image_quality": "good",
+    "notes": "Two agents of the same model: 44 of 47 numbers agree. The German text has one reader. No person has checked them."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "French code, numbers up to at least 4402, one per word, names spelt with several numbers; a raised b often marks the plural.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "3-4",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 41,
+  "diacritics": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "key_order": "random",
+  "word_division": "kept",
+  "notes": "The order is judged on 26 values only.",
+  "homophones": {
+   "used": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Interlinear glosses on the letter itself. No key found.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Brice Dudout directed the work. Claude Opus agents opened the pages, transcribed them, took the values from the glosses and wrote the files. No person has checked them.",
+  "tools": [
+   "Arcinsys Hessen images",
+   "verification/make_key.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Numbers matched with the glosses above them: 22 sure values, 4 probable, 15 numbers in passages whose cut is not known. No held-out test: every number is glossed.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Second copy by another agent from the images alone: 44 of 47 numbers agree, glosses the same. Four numbers that come back have the same gloss word each time.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "literature search",
+   "what": "No key or edition in this repository, on DECODE's public list (Lichtenberg, Darmstadt) or in two web searches. Cryptiana, HCPortal and printed works not consulted.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "key_evidence": "Values read from the interlinear glosses; 761, 1047, 1158 and 3513 come back with the same word. Not tested on unglossed text: there is none.",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Glosses of the time above the numbers.",
+  "first_break": false,
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1801",
+    "note": "The glosses above the numbers. Their hand is not identified; the date is that of the letter.",
+    "published": false
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1801",
+    "note": "The same glosses, from which the values were taken.",
+    "published": false
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-24",
+    "note": "Brice Dudout, with Claude Opus agents: transcription, and values taken from the glosses."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Fifteen numbers without a value of their own",
+    "blocker": "no-key-material",
+    "detail": "The names Weger and Bombardier, the middle of 'toutes choses secretes sous ses mains', and 'de l'année passée': the glosses do not show the cut. Another letter in this code would be needed."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1801-07-07",
+    "transcription": "transcription.tsv",
+    "decryption": "decryption.txt",
+    "contemporary": "clear_text.txt",
+    "reading": "reading/letter_de_fr.md",
+    "translation": "reading/letter_en.md",
+    "language": "fr",
+    "state": "read",
+    "read_share": 0.951,
+    "cipher_words": 41,
+    "holes": 2,
+    "note": "Read from the glosses of the time, not from the key. The two holes are the blotted 'et' and the noun missing after 'du'. The German around the cipher is one model's reading. decryption.txt is the unedited output of the partial key.",
+    "summary": "Lichtenberg has found Weger, first bombardier in Berlin, who made the papers on manoeuvres that the late Privy Councillor Reckert (name doubtful) sold to several courts, and who offers to go on."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No solution is claimed: the letter was deciphered at the time, between the lines."
+ }
+}
