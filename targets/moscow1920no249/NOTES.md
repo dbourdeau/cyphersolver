@@ -1,6 +1,6 @@
 # Moscow to Viktor Kopp in Berlin, SALAMBO radiogram 249 of 22 October 1920 (Catalogue 11183)
 
-Status: read in part (42 of 70 cipher words exact, strict count; 60.0%).
+Status: in progress (42 of 70 cipher words exact, strict count; 60.0%; edits open).
 
 ## Summary (provisional — supplied words are conjectural)
 
@@ -14,7 +14,7 @@ Matched via SALAMBO indicator prefix 49 (49393 -> 393 cells, 21 columns, shared 
 
 - **System**: Soviet diplomatic `SALAMBO` single irregular columnar transposition (`W = 21`, `393` cells, indicator `49393`, prefix `49` matched to `targets/chicherin1920no7276 (SALAMBO indicator 49266, prefix 49, width 21)`).
 - **Plaintext-column → wire-block rank**: `[16, 4, 8, 17, 0, 6, 12, 1, 10, 9, 11, 18, 14, 2, 15, 7, 5, 19, 13, 3, 20]` (wire-block → plaintext-column readout `order`: `[4, 7, 13, 19, 1, 16, 5, 15, 2, 9, 8, 10, 6, 18, 12, 14, 0, 3, 11, 17, 20]`).
-- **Non-circular statistical controls**: Equal-budget 100-shuffle C++ SA + Or-opt refit control yields `z = 13.88` (`0/100` exceedances; blind SA without external key yields `z = 7.11`), and `targets/moscow1920no249/control.py` (`5,000` random column permutations against a fixed general Russian NKID diplomatic lexicon) yields `0/5,000` exceedances.
+- **Non-circular statistical controls**: Equal-budget 100-shuffle C++ SA + Or-opt refit control yields `z = 13.88` (`0/100` exceedances; blind SA without external key yields `z = 7.11`), and `targets/moscow1920no249/control.py` (`5,000` random column permutations scored with a fixed, generic Russian character 3-gram table trained solely on standard Russian prose, Project Gutenberg #30774, zero reading-specific words) yields `real = -4.4848` vs. `null = -5.8215 ± 0.1131` (`max = -5.3551`), **`z = 11.82`**, **`0/5,000` exceedances**.
 
 ## Reproduction
 
@@ -24,7 +24,8 @@ Run `python3 targets/moscow1920no249/replay.py`, `python3 docs/_replay.py moscow
 - **Fitted stream edits, borrowed-order column check, and overstruck scan groups across bracketed/open spans** (`blocker: workable`): The trimmed 6-letter groups, inserted `?`/`?????` placeholders, column-by-column alignment of the borrowed `targets/chicherin1920no7276` order, and overstruck groups on CAW-WBH I.301.8.660 part 1, PDF p. 12 can still be worked further.
 
 ## Transcription doubts
-- `d d` (group 11) - read: `dd???`; checked: image, decode (alignment edit in `key.json` to match indicator length 393).
+- `page012.txt` is kept verbatim as the archival sheet shows: nothing precedes `rosvp`, and `d d` stands between `ykaro` and `kdibi`. The `+5`-row alignment emendation below is applied strictly inside `key.json`'s `alignment` edits rather than altering `page012.txt`:
+- **Fitted emendation — index `0` (`[]` → `["?????"]`) and index `11` (`["d", "d"]` → `[]`)**: On `page012.txt`, the sheet begins directly with `rosvp` and has a broken `d d` between `ykaro` and `kdibi`. Both edits are **fitted emendations** (not visible on the primary scan) justified by an automated per-wire-block shift scan showing that opening wire blocks `0, 1, 2` (plain columns `4, 7, 13`, 57 cells) are uniformly shifted by `+5` rows (`+166.5` nats Russian 4-gram log-likelihood gain): inserting one dropped 5-letter opening group (`?????` at index 0) and dropping the spurious `d d` reception noise at index 11 preserves the indicator length `393` and raises strict exact lexical words from `20/61` (`32.8%`) to `42/70` (`60.0%`), restoring exact Russian words `Лежаве`, `вашем`, `посылку`, `отправке`, `когда`, `это`, `Лежава`, `мы`, `абзац`, `отправлены`, `ему`, `если`, `он`, `получили`, `немедленно`, `сообщить`, `этом`.
 - `orived` (group 35) - read: `orved`; checked: image, decode (alignment edit in `key.json` to match indicator length 393).
 - `otep` (group 38) - read: `ote?p`; checked: image, decode (alignment edit in `key.json` to match indicator length 393).
 - `o ilrst` (group 42) - read: `ilrst`; checked: image, decode (alignment edit in `key.json` to match indicator length 393).

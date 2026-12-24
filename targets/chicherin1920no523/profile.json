@@ -64,9 +64,9 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
+      "exists": "unknown",
       "found": "not found",
-      "where": "Checked catalogue.json, all targets/*/profile.json, repository PRs/Issues, and published DVP SSSR vol. II indexes; catalogue #9506 has no prior reading.",
+      "where": "Checked CAW-WBH I.301.8.653/3, catalogue.json, repository targets/issues/PRs on 2026-12-23; companion Polish Cipher Bureau translation files (I.301.8.655/1-3, I.301.8.632) and DVP SSSR print volumes were not exhaustively searched offline.",
       "used": false
     },
     "inputs": [
@@ -121,22 +121,22 @@
     "class": "read in part",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
-    "method_basis": "Ciphertext-only recovery of 24-column ROSSIA Key 54 (826 grid cells); 47 of 127 whole-document cipher words stand exact (37.01%, 594/822 exact scored cells = 72.3%, 0.0% unmarked differences).",
+    "method_basis": "Ciphertext-only recovery of 24-column ROSSIA Key 54 (826 grid cells); 64 of 128 whole-document cipher words stand exact (50.0%, 663/824 exact scored cells = 80.5%, 0.0% unmarked differences).",
     "contribution": [
       "transcription",
       "key recovered"
     ],
     "provenance": "contributed",
-    "first_break": true,
+    "first_break": false,
     "verification": [
       "matched control",
       "key confirms",
       "historical consistency"
     ],
     "validation": {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "verdict": "pass",
-      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (47/127 exact transposition words, 594/822 exact cells = 72.3%, 0.0% unmarked, reproduces), docs/_check_reading.py, and two 5,000-trial controls in control.py (z = 13.25 / 14.12, 0/5000 exceedances)."
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (64/128 exact transposition words = 50.0%, 663/824 exact cells = 80.5%, 0.0% unmarked, reproduces), docs/_check_reading.py, and two 5,000-trial controls in control.py (z = 13.25 / 14.12, 0/5000 exceedances)."
     },
     "credits": [
       {

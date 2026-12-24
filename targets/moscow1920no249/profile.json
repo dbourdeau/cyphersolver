@@ -65,7 +65,7 @@
       "images"
     ],
     "attack": "sibling key",
-    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) launched parallel Batch-3 cryptanalysis; AI agent transcribed primary CAW-WBH scans, identified SALAMBO two-digit indicator-prefix key reuse across dispatches, aligned irregular Polish reception groups and breaks, and verified with 100-shuffle C++ SA refit and 5,000-permutation lexicon controls.",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) launched parallel Batch-3 cryptanalysis; AI agent transcribed primary CAW-WBH scans, identified SALAMBO two-digit indicator-prefix key reuse across dispatches, aligned irregular Polish reception groups and breaks, and verified with 100-shuffle C++ SA refit and 5,000-permutation generic Russian 3-gram LM controls.",
     "models": [
       "Gemini"
     ],
@@ -102,7 +102,7 @@
       "technique": [
         "statistical test"
       ],
-      "what": "Confirmed non-circularly with 100-shuffle equal-budget C++ SA refit control (z = 13.88, 0/100 exceedances) and 5,000-trial random column-permutation lexicon control (0/5,000 exceedances).",
+      "what": "Confirmed non-circularly with 100-shuffle equal-budget C++ SA refit control (z = 13.88, 0/100 exceedances) and 5,000-trial random column-permutation generic Russian 3-gram LM control (control.py, real = -4.4848 vs null = -5.8215 +/- 0.1131, max = -5.3551, z = 11.82, 0/5,000 exceedances).",
       "result": "worked"
     },
     {
@@ -136,14 +136,22 @@
       "historical consistency"
     ],
     "validation": {
-      "date": "2026-12-19",
-      "model": "Morse-robust Russian Latin-transliteration 4-gram LM (fit_plus.cpp) + 5,000-permutation NKID lexicon control",
+      "date": "2026-12-24",
+      "model": "Fixed generic Russian character 3-gram LM (trained solely on standard Russian prose, Project Gutenberg #30774; zero reading-specific words) in control.py + Morse-robust 4-gram LM SA refit",
       "file": "decryption.txt",
       "tokens": 393,
       "types": 25,
       "tokens_per_type": 15.72,
-      "score": 0.0209,
+      "score": -4.4848,
       "nulls": {
+        "column_permutation_3gram": {
+          "n": 5000,
+          "mean": -5.8215,
+          "sd": 0.1131,
+          "max": -5.3551,
+          "z": 11.82,
+          "p": 0.0
+        },
         "refit": {
           "n": 100,
           "mean": -0.25411,
@@ -154,9 +162,9 @@
         }
       },
       "verdict": "pass",
-      "notes": "100-trial equal-budget SA refit control (z = 13.88, 0/100 exceedances) plus 5,000-permutation lexicon control (targets/moscow1920no249/control.py, 0/5,000)."
+      "notes": "5,000-trial random column-permutation control with fixed generic Russian prose 3-gram LM (targets/moscow1920no249/control.py: real = -4.4848 vs null = -5.8215 +/- 0.1131, max = -5.3551, z = 11.82, 0/5,000 exceedances) plus 100-trial equal-budget SA refit control (z = 13.88, 0/100)."
     },
-    "key_evidence": "Continuous Russian prose crosses every row boundary of the 21-column grid under the external prefix-49 order; 5,000 random permutations produce 0 exceedances.",
+    "key_evidence": "Continuous Russian prose crosses every row boundary of the 21-column grid under the external prefix-49 order; 5,000 random column permutations scored by a generic Russian prose 3-gram LM yield z = 11.82 with 0/5,000 exceedances.",
     "provenance": "contributed",
     "gaps": [
       {
