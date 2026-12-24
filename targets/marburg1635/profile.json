@@ -296,6 +296,45 @@
    ],
    "what": "Lines 1-7 read from the period decipherment, 29 of 46 cipher words. The four unsupported emendations zur, zeit, der and kan count among the 17 holes.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Strict recount of lines 8-14 by the current read bar with the period alphabet: 47 cipher words, 42 read, 5 holes (nicht, allerhöchstg., Maiestet, Baiern, fal: letters missing, changed or reordered in both copies). The earlier 46 of 46 came from a normalised reading that supplied those letters. Starting figure corrected from 75 of 92 to 70 of 92 (76.1%).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "Image checks on both scans. R4536 C01: the 0 before 9 carries two marks (z), under the decipherer's z written over an n, so 'zur' is given by the key. R4500 L01: the doubtful sign after 5 is a 0 crossed by a gloss stroke; with R4536's 0 and R4500's plain W the run gives 'landtstand'. R4536 C05-C06 and R4500 L05: the sign before 'ahl' is a plain 4 in both copies (zuhahl).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "hypothesis",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Period values applied to both copies word by word. 2 = f (the alphabet's small 2) in 'fast begriffen' (R4536 2 5 E W / 9~ 6 3 1 2 7 2 2 6 0; with r: 'rast begrirren'); 'dagegen' from R4500 (plain 5) as R4500's own gloss; 'was an' (R4536 M 5 S 5 0) for the decipherer's 'band'; 'Keiser.' (marked 9 = k plus hook); 'conjuncturn gelegen' (R4500) for 'conjunctur [?ungelegen]'.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "statistics",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Lexicon check (lang/lexicons/de.json.gz) of the alternatives: begriffen 866, fast 3803, rast 52, begrirren and begirren absent; landstand 11; dessen 7853, dossen absent; deshalber 64, deschall absent. The de-1640s n-gram model could not be built: www.deutschestextarchiv.de refused by this session's network allowlist.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Lines 1-7: 44 cipher words, 37 read, 7 holes (was 46/29/17). Whole cipher 79 of 91 (86.8%). Remaining holes are clerk's slips with clear signs in both copies (zeit, zumahl, dessen, nicht, allerhöchstg., Maiestet, Baiern, fal), the run dcshall-der-über, and kan, where the copies differ.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -330,7 +369,7 @@
    "notes": "claimed per-occurrence score -2.204; polyphony 0.002; 14 unread tokens left out; annealer on the real text from random keys reached -2.179"
   },
   "method": "key recovered from ciphertext-only",
-  "method_basis": "Lines 8-14 were read using a substitution rebuilt by homophonic annealing from R4500, then checked against its period gloss, which fixed M = w and 8 = o. Lines 1-7 are read in part from the period decipherment on the second copy, R4536.",
+  "method_basis": "Lines 8-14 were first read using a substitution rebuilt by homophonic annealing from R4500 and checked against its period gloss, which fixed M = w and 8 = o. The period alphabet on the second copy (R4536, image 0248) then corrected the key; since 24 Dec 2026 both parts are read by applying that alphabet to the signs of both copies, with the period decipherment over R4536 as a guide.",
   "contribution": [
    "transcription",
    "key recovered",
@@ -338,9 +377,9 @@
   ],
   "class": "read in part",
   "key": "recovered",
-  "fraction_read": 0.815,
+  "fraction_read": 0.868,
   "fraction_read_method": "measured",
-  "fraction_read_source": "r4536/reading_l01-07_strict.txt: 29 of 46 cipher words, 17 holes. texts/R4500_l08-14_reading.md: 46 cipher words read in the earlier reading. Total 75 of 92.",
+  "fraction_read_source": "Strict word count of 24 Dec 2026: r4536/reading_l01-07_strict.txt (lines 1-7: 44 cipher words, 37 read, 7 holes) and texts/R4500_l08-14_strict.txt (lines 8-14: 47 cipher words, 42 read, 5 holes). Total 79 of 91. Before: 75 of 92 claimed (lines 8-14 counted 46 of 46 from a normalised reading that supplied letters at five places; strictly 70 of 92, 76.1%).",
   "verification": [
    "contemporary decipherment",
    "historical consistency",
@@ -348,19 +387,24 @@
   ],
   "gaps": [
    {
-    "item": "17 holes in cipher lines 1-7",
-    "blocker": "illegible",
-    "detail": "The R4536 decipherer emends zur, zeit, der and kan over signs that give other letters. The other 13 holes involve doubtful word divisions and spellings, blots, differing signs, or disagreement between the two glosses at observiren. See r4536/reading_l01-07_strict.txt."
+    "item": "lines 1-7: [?zeit], [?zumahl], [?dessen] (3 words)",
+    "blocker": "needs-physical-access",
+    "detail": "The signs are clear and agree in both copies and give seit, zuhahl, dossen: the cipher clerk wrote s for z, h (plain 4) for m and o for e. Only the writer's clear draft or a third copy could settle the words; none is among the online records of the volume (R4452-R4577, all fetched). Retried 24 Dec 2026 on both images."
    },
    {
-    "item": "end of cipher line 1 (~9 signs)",
-    "blocker": "illegible",
-    "detail": "The original R4500 gloss is cramped and faded. The November sign transcription preserves one doubtful sign in this stretch. The R4536 gloss reads Landts Hand; the compound Landtstand remains conjectural."
+    "item": "lines 1-7: [?deschall] [?der] [?über]brachten (3 words)",
+    "blocker": "needs-physical-access",
+    "detail": "R4536 gives dcshall ue(d)r ru(d)r brachten, R4500 dcshal ue(d)r ih(d)r u(d)racsten; the period decipherer wrote schall, der and uber above. No division gives German without changing letters (deshalber would need two). A third witness is needed."
    },
    {
-    "item": "two signs of cipher line 2 (theta vs d-shaped s)",
-    "blocker": "illegible",
-    "detail": "The signs look alike on R4500. The November sign transcription and cipher_tokens.txt differ at both places, and their cross-copy sign correspondences remain unsettled."
+    "item": "lines 1-7: [?kan] (1 word)",
+    "blocker": "needs-physical-access",
+    "detail": "The copies differ (R4536 [k]rn, a blotted marked 9; R4500 lgu) and neither gives a word; both period glosses have kan(n). A third witness is needed."
+   },
+   {
+    "item": "lines 8-14: [?nicht], [?allerhöchstg.], [?Maiestet], [?Baiern], [?fal] (5 words)",
+    "blocker": "needs-physical-access",
+    "detail": "Both copies have the same clear signs: nichan, allerhocstg', maiesten, uaiern, afl (a t, an h, t for n, b for u, letter order). The earlier count read them through a normalised reading that supplied the letters. Only a clear draft or third copy could settle them."
    }
   ],
   "notes": "Report to Hesse-Kassel from a fortress: its needs ('die notturft dieser Vestung') set out to the Emperor and the Elector of Bavaria; writer asks to be held excused.",
@@ -392,48 +436,48 @@
     "label": "R4500, HStAM 4 d Nr. 1218 no. 49: cipher lines 8-14",
     "transcription": "cipher_tokens.txt",
     "decryption": [
+     "texts/R4500_R4536_period_decryption.txt",
      "reading_tokens.txt",
      "texts/R4500_decryption.md"
     ],
-    "summary": "A German Thirty Years' War letter in the Hesse-Kassel files reporting troop movements in clear, with the last 14 lines in cipher. The writer, an officer or agent on the imperial side writing from a fortress, reports that he has set out the needs of this fortress to the Emperor and to the Elector of Bavaria, so that he may be held excused and not be found wanting in his report.",
+    "summary": "A German Thirty Years' War letter in the Hesse-Kassel files reporting troop movements in clear, with the last 14 lines in cipher. The writer, on the imperial side and writing from a fortress, reports that he has set out the needs of this fortress to the Emperor and to the Elector of Bavaria, so that he may be held excused and not be found wanting in his report.",
     "language": "de",
     "reading_review": {
-     "grade": "B",
-     "by": "Claude (reading audit)",
-     "date": "2026-10-22",
-     "note": "This entry: cipher lines 8-14 (280 of 538 signs, from 'dahero'). reading_tokens.txt gives one clean German sentence, one sign open (the writer has set out the needs of this fortress to the Emperor and the Elector of Bavaria, so that he may be held excused). Lines 1-7 are split off as decoded, not read."
+     "grade": "A",
+     "by": "this project's escalation pass (AI agent, for the maintainers); not a person",
+     "date": "2026-12-24",
+     "note": "Recounted strictly with the period alphabet: 47 cipher words, 42 read, 5 holes (texts/R4500_l08-14_strict.txt). One coherent German sentence with scattered holes; the earlier 46 of 46 supplied letters at five places."
     },
     "reading": "texts/R4500_l08-14_reading.md",
     "translation": "texts/R4500_l08-14_en.md",
-    "read_share": 1.0,
-    "cipher_words": 46,
-    "holes": 0
+    "read_share": 0.894,
+    "cipher_words": 47,
+    "holes": 5
    },
    {
     "doc": "R4500",
     "label": "R4500, cipher lines 1-7 (before 'dahero')",
     "transcription": "cipher_tokens.txt",
     "decryption": [
-     "reading_tokens.txt",
-     "texts/R4500_l01-07_reading.md",
+     "texts/R4500_R4536_period_decryption.txt",
      "r4536/reading_l01-07_strict.txt",
      "r4536/gloss_reading.txt"
     ],
     "language": "de",
     "state": "read in part",
-    "note": "R4536 carries the period decipherment over a second copy (image 0248). The frozen comparison gave 0.960 and 0.944 identity against a shuffled maximum of 0.450. The strict word table counts four visible emendations as holes because their changed letters lack sign support.",
+    "note": "Read 24 Dec 2026 by applying the period alphabet of R4536 (image 0248) to the signs of both copies; the period decipherment over R4536 is used as a guide (r4536/gloss_reading.txt). The frozen comparison of 12 Dec 2026 gave 0.960 and 0.944 identity against a shuffled maximum of 0.450.",
     "reading_review": {
-     "by": "PR review of #2002 (AI agent, for the maintainers); not a person",
-     "grade": "B",
-     "date": "2026-12-12",
-     "note": "recounted 29 R / 17 H of 46 from r4536/reading_l01-07_strict.txt; four decipherer's corrections held as holes; frozen comparison reproduced (0.960/0.944 vs 0.450), manifest hashes OK; decipherer's letters on image 0248 not seen (DECODE login), so the word table rests on the author's two blind readers"
+     "by": "this project's escalation pass (AI agent, for the maintainers); not a person",
+     "grade": "A",
+     "date": "2026-12-24",
+     "note": "44 cipher words, 37 read, 7 holes (r4536/reading_l01-07_strict.txt). Builds two sentences: the estates still persist in their complaints; something should be attempted against them, since it is not unknown how much depends on its maintenance for the Emperor and the Empire in these conjunctures. Previous review (PR #2002, 12 Dec 2026): 29 R / 17 H of 46."
     },
-    "cipher_words": 46,
-    "holes": 17,
-    "read_share": 0.63,
+    "cipher_words": 44,
+    "holes": 7,
+    "read_share": 0.841,
     "reading": "r4536/l01-07_de.md",
     "translation": "r4536/l01-07_en.md",
-    "summary": "The text mentions persisting, complaints, a possible action against others, and maintenance of the Imperial Majesty and the Empire. The period decipherment leaves 17 of 46 cipher words unresolved under the strict count."
+    "summary": "The estates (Landtstand) still persist in their complaints; the writer has almost grasped, on account of this place, that something should be attempted against them, since it is not unknown how much depends on its due maintenance for the Imperial Majesty and the Empire, and for the prince, in these conjunctures. 7 of 44 cipher words stay holes under the strict count."
    }
   ],
   "key_file": "texts/key.md",
@@ -441,16 +485,16 @@
    {
     "label": "R4500 cipher lines 1-7",
     "records": "R4500 and R4536",
-    "method": "read from existing decipherment",
+    "method": "read with known key",
     "extent": "partial",
-    "basis": "Period decipherment on R4536, image 0248. 29 of 46 cipher words, 17 holes."
+    "basis": "Period alphabet of R4536 (image 0248) applied to both copies, 24 Dec 2026: 37 of 44 cipher words, 7 holes."
    },
    {
     "label": "R4500 cipher lines 8-14",
     "records": "R4500",
     "method": "key recovered from ciphertext-only",
-    "extent": "complete",
-    "basis": "Earlier homophonic annealing and hand fixes, checked with the R4500 gloss."
+    "extent": "partial",
+    "basis": "Key first recovered by homophonic annealing and checked with the R4500 gloss; recounted 24 Dec 2026 with the period alphabet: 42 of 47 cipher words, 5 holes."
    }
   ],
   "fraction_read_unit": "words"

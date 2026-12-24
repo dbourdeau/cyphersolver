@@ -1,6 +1,36 @@
 # Marburg 1635: cipher passage in a Thirty Years' War letter (DECODE R4500)
 
-Status: read in part (75 of 92 cipher words, 81.5%).
+Status: read in part (79 of 91 cipher words, 86.8%, strict count of 24 Dec 2026).
+
+24 Dec 2026, escalation pass of this project (period alphabet applied to both copies; strict recount).
+- **Strict recount first.** Lines 8-14 had been counted 46 of 46 from the normalised reading of the rebuilt key,
+  which supplied letters at five places. With the period alphabet (`texts/key.md`) applied sign by sign
+  (`decode_period.py`, `texts/R4500_R4536_period_decryption.txt`) the signs of both copies give "nichan" (nicht),
+  "allerhocstg'" (allerhöchstg.), "maiesten" (Maiestet), "uaiern" (Baiern) and "afl" (fal): five holes. They also give
+  "auf" (2 = f) and "und es an" where the old reading had "aus" and "dessen". Word table `texts/R4500_l08-14_strict.txt`:
+  47 words, 42 read. The starting figure was therefore 70 of 92 (76.1%), not 75 of 92.
+- **Lines 1-7 re-read from the signs of both copies**, with the period decipherment as a guide only
+  (`r4536/reading_l01-07_strict.txt`): 44 words, 37 read, 7 holes (was 46/29/17). What moved:
+  - "zur": R4536's 0 carries two marks (z in the alphabet), seen on image 0248 under the decipherer's z, which he wrote
+    over an n. R4500 has a plain 0.
+  - "Landtstand" (the estates): R4500 gives W = t where R4536's W carries two dots (no value; the decipherer wrote H),
+    and R4536 gives a clear 0 where R4500's sign is a 0 crossed by a stroke of the gloss above.
+  - "fast begriffen": 2 = f (the alphabet's small 2) for three of the 2s; with r the run gives "rast begrirren", no
+    German (lexicon check). Replaces "[?das] [?begehren]".
+  - "dagegen": R4500's signs (plain 5) and R4500's own gloss; it replaces "[?Stände] gegen", whose "ren" belongs to
+    begriffen.
+  - "was an [?dessen]": R4536's M 5 S 5 0 1 8 E 6 0 = "was an doßen"; replaces "[?was] [?und] [?ob] [?en]".
+  - "Keiser.": marked 9 = k (as in unbekandt) and a hook for the abbreviation.
+  - "conjuncturn gelegen": R4500's signs; the old "[?ungelegen]" rested on a blot over the decipherer's letter.
+    "was an dessen ... gelegen" = how much depends on it.
+- **Total: 79 of 91 cipher words (86.8%).** Not the read bar. Every hole that remains is a word whose letters the signs
+  of both copies do not give: clerk's slips on clear signs (seit, zuhahl, dossen, nichan, allerhocstg', maiesten,
+  uaiern, afl), the run "dcshall ue(d)r ru(d)r" before brachten, and "kan", where the copies differ (R4536 [k]rn, R4500
+  lgu). Under the strict rule an emendation stays a hole whatever its likelihood, so only a third witness (the clear
+  draft, a further copy) can turn them; none is among the online records R4452-R4577 of the volume.
+- **Not run:** the `de-1640s` n-gram model (its corpus host www.deutschestextarchiv.de is refused by this session's
+  network allowlist); the lexicon `lang/lexicons/de.json.gz` was used instead. DECODE was not re-opened (no login
+  needed: both images were already at hand).
 
 12 Dec 2026, a second copy with a period decipherment; lines 1-7 recounted from it (Andrew Beling, with AI agents; files in `r4536/`). HStAM 4 d Nr. 1218, image 0248 (Arcinsys hstam_4_d_nr_1218_0248.jpg; DECODE R4536, "Decrypted", listed under "Series" below but not compared before) carries the same cipher text in 17 lines, with German letters written by a decipherer over every sign, the alphabet at the foot, and a French note in the left margin. Two blind AI readers (Claude Opus 5.5) transcribed it one after the other (`r4536/blind/`). A comparison frozen and time-stamped by DigiCert (RFC 3161, 04:52:01 GMT, `r4536/freeze/`) before it was run: the two readers' signs align with `cipher_tokens.txt` at 0.960 and 0.944 identity, against at most 0.450 for 1,000 shuffled sequences (pass mark 0.70 and above every shuffle).
 - **Lines 1-7 are read in part from the period decipherment.** 29 of 46 cipher words read, 17 holes (63.0%). The [strict German reading](r4536/l01-07_de.md), [English translation](r4536/l01-07_en.md) and [word table](r4536/reading_l01-07_strict.txt) mark the gaps. The decipherer wrote the corrected forms `zur`, `zeit`, `der` and `kan` above or over his letters. Their changed letters lack support from the corresponding signs, so all four words count as holes. R4500’s own gloss gives `kann`. The parallel decipherment writes `über` over signs that R4500 does not share, and the two glosses disagree at `observiren`. The marked 9 in `unbekandt` has an attested value of k in the period alphabet and margin note.
@@ -154,21 +184,24 @@ overlay-free crop of the line band, against the decode, and against `cipher_toke
 
 ## Remaining gaps
 
-- 17 holes in cipher lines 1-7 (blocker: illegible). The R4536 decipherer emends zur, zeit, der and kan over signs that give other letters. The other 13 holes involve doubtful word divisions and spellings, blots, differing signs, or disagreement between the two glosses at observiren. See r4536/reading_l01-07_strict.txt.
-- R4500 end of cipher line 1 (~9 signs) (blocker: illegible). The original R4500 gloss is cramped and faded. The November sign transcription preserves one doubtful sign in this stretch. The R4536 gloss reads Landts Hand; the compound Landtstand remains conjectural.
-- R4500 two signs of cipher line 2 (theta vs d-shaped s) (blocker: illegible). The signs look alike on R4500. The November sign transcription and cipher_tokens.txt differ at both places, and their cross-copy sign correspondences remain unsettled.
+Strict count of 24 Dec 2026: 12 holes in 91 cipher words (`r4536/reading_l01-07_strict.txt`,
+`texts/R4500_l08-14_strict.txt`).
 
-The hand and date of R4536 and its note are undetermined. The relationship between the copy's crossed 4 for m
-and R4500's long-bar 4 at `zu?ahl` and `de? Reich` remains unverified on the R4500 scan.
+- Lines 1-7, [?zeit], [?zumahl], [?dessen] - blocker: needs-physical-access; the signs are clear and agree in both copies (seit, zuhahl, dossen: s for z, a plain 4 for m, o for e). Only the writer's clear draft or a third copy could settle them; none is among the online records R4452-R4577.
+- Lines 1-7, [?deschall] [?der] [?über]brachten - blocker: needs-physical-access; R4536 gives dcshall ue(d)r ru(d)r brachten, R4500 dcshal ue(d)r ih(d)r u(d)racsten. No division gives German without changing letters (deshalber would need two). The period decipherer wrote schall, der and uber above.
+- Lines 1-7, [?kan] - blocker: needs-physical-access; the copies differ (R4536 [k]rn, a blotted marked 9; R4500 lgu), neither gives a word. Both period glosses have kan(n).
+- Lines 8-14, [?nicht], [?allerhöchstg.], [?Maiestet], [?Baiern], [?fal] - blocker: needs-physical-access; the same clear signs in both copies give nichan, allerhocstg', maiesten, uaiern, afl (a letter missing, changed or out of order).
+
+The hand and date of R4536 and its note are undetermined.
 
 ## Escalation
 
-- [x] siblings — identified R4536 as a second copy, with a period decipherment and its alphabet (12 Dec 2026).
-- [x] clear-pages — compared R4500's gloss on lines 1-4 with the parallel decipherment. The witnesses disagree at `observiren`.
+- [x] siblings — identified R4536 as a second copy, with a period decipherment and its alphabet (12 Dec 2026); its signs read against R4500's word by word (24 Dec 2026).
+- [x] clear-pages — compared R4500's gloss on lines 1-4 with the parallel decipherment. The witnesses disagree at `observiren`; R4500's gloss supports "dagegen" (24 Dec 2026).
 - [x] known-keys — compared four nearby alphabets (R4467, R4491, R4520, R4525) and the period alphabet on R4536.
 - [x] print — no printed edition of this letter found in the earlier search.
-- [x] key-rebuild — original annealing on de-1500s with hand fixes yielded the reading of lines 8-14.
-- [x] retry — reread the R4500 gloss, repeated the sign transcription, then compared the parallel decipherment word by word. The strict count leaves 17 holes.
+- [x] key-rebuild — original annealing on de-1500s with hand fixes; 24 Dec 2026: the period alphabet applied to both copies (`decode_period.py`), 2 = r/f and the marked-sign variants stated in `texts/key.md`.
+- [x] retry — every hole retried 24 Dec 2026 on both images and both decryptions, with a lexicon check of the alternatives; 10 of 17 holes in lines 1-7 closed, lines 8-14 recounted strictly (5 holes). The de-1640s n-gram model could not be built here (corpus host refused).
 - [ ] Independent maintainer reading review of lines 1-7 against R4536.
 
 ## Corrections
