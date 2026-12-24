@@ -89,6 +89,7 @@ minimumnz, with Gemini 4 Neon (Medium) as an AI tool, made a blind transcription
 - `Colbert338_pp189_190` (`11` holes counted by the measure, `114/125 = 0.912`; the reading itself marks ten bracketed holes, and the eleventh is not identified in the sources) - blocker: illegible; one heavily blotted stroke (`?` on `p189.23`) and `9` bracketed cipher words with single-sign omissions, abbreviations, or garbles on `f111` (`[seigneurs]`, `[de]`, `[deçà]`, `[fille]`, `[n'y]`, `[vienne]`, `[faict]`, `[cela]`, `[seront]`) remain below `0.95` under the strict no-supplied-letter rule even after collating both `p. 189`'s margin and `BnF Français 5806, fols. 87r–89v`.
 - `Colbert338_pp191_198` (`8` cover-word tokens across `6` spellings: `<mars>`, `<vel>`, `<Juillet>`, `<Juing>`, `<juing>`, `<nil>`) - blocker: open-codes; the printed text (Noailles, 1867) gives values for `11` of the `17` spellings open before, `6` of them on one or two places only; at these six it gives nothing consistent.
 - `Colbert338_pp191_198` (`102` unreadable `?` signs from ink blots and binding shadow, plus first-pass twin-glyph confusions across `15,496` tokens) - blocker: illegible; blot damage and inner-gutter curvature in `Cinq cents de Colbert 338` prevent full sign resolution from the Gallica scans (`state: "decoded, not read"`). The printed text shows which letter is meant at most of them; the signs whose label mixes two shapes (`print_check/letter_signs.tsv`) are still to be split on the images.
+- `Colbert338_pp191_198`: twelve cipher lines missing from `pp191_198_transcription.txt`, `//` (`G02`) = c, and the labels split by shape (last section, 24 Dec 2026) - blocker: workable; not yet in the transcription, key and reading.
 
 ## Escalation
 
@@ -98,3 +99,40 @@ minimumnz, with Gemini 4 Neon (Medium) as an AI tool, made a blind transcription
 - [x] print — Searched Marquis de Noailles (*Henri de Valois et la Pologne en 1572*, 1867), Pierre Champion, Jean Choisnin's *Mémoires*, Catherine de' Medici's *Lettres* (la Ferrière), and recent Polish-embassy historiography. Corrected 23 Dec 2026: `pp. 191–198` are printed in deciphered form in Noailles, t. III, pp. 475–484 (see the correction at the top); `pp. 189–190` were not found in print.
 - [x] key-rebuild — Rebuilt all `51` occurring homophonic/null cipher signs (`key_bazin1573.tsv`, covering `100%` of non-`?` glyph tokens across both dispatches) via regularised 5-gram simulated annealing on `p. 191`, pre-measurement held-out validation on `p. 197` (`RESULT_v2.json`), and collation against `p. 189` and `BnF Français 5806`, plus `4` glossed nomenclator items and `11` null Latin chaff words attested on `p. 189`.
 - [x] retry — Retried both dispatches with `key_bazin1573.tsv` (including `p189.16` `G35=p` `peu de`, the `G51` `o=f` vs `G34` `σ=p` split, `c+ʒ` `qu` ligature disambiguation, and all `11` clear-script cover words on `p197.01–15`) and re-measured with `v10_relabel.py` and `docs/_validate.py`.
+
+## Pages 191 and 192 read again from the images (24 Dec 2026, KubaFracek)
+
+Files: `verification_kubafracek/`. The work was done by Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek). No human palaeographer has checked it. The transcription, key and readings above are unchanged; what follows are proposals for them.
+
+**Order of work (our own record, no outside proof).** Pp. 191 and 192 were transcribed whole from Gallica views f112 and f113 with an own list of shapes (`signlist_v2.txt`) and hashed (`blind_transcription_p191.txt` aa15c5aff1c7..., `blind_transcription_p192.txt` a478948a06ca...) before the transcription, readings, `NOTES.md` or `print_check/` were opened. Seen by accident before that: the header remarks of the key file (o = f, horned sigma = p), one key row (G01) and `shape_guide.md`. After the pages were hashed, the existing transcription, key and these notes were read, so the remarks here on G16, G19, G50 and the mixed labels were known when values were given to the shapes. The values (`shape_values.tsv`) and the decode (`decode_own.txt`) were hashed before `print_check/` was opened. That `//` stands where a c is missing was seen in that decode and logged before the print was opened.
+
+**1. Twelve cipher lines are missing from `pp191_198_transcription.txt`.** P. 192 has 52 lines, the file 45. Missing: page lines 19, 21, 32, 36, 43, 47, 52. On the other pages the line beginnings were compared with the file by eye: also missing are p. 193 lines 38 and 42, p. 194 line 49, p. 195 line 9, p. 198 line 12 (counted on the image); none on pp. 191, 196, 197. The seven of p. 192 were part of the blind transcription and agree with the 1867 print at 307 of 324 letters. The other five were transcribed later, knowing the key. All twelve, with their places, are in `missing_lines.tsv`.
+
+**2. `//` (G02) is the letter c, not a null.** Test with the existing transcription and key on all eight pages, slashes left out of the alignment (`slash_test.py`): where the signs before and after `//` both agree with the print, the printed letter between them is c at 198 of 251 places (nothing at 21, t at 6). Between neighbouring signs with no slash it is c at 6 of 8,533. In the new transcription of pp. 191-192 it is c at 80 of 100. `/` (G01) is a null: nothing stands there at 100 of 115 places (154 of 160 in the new transcription). The margin of p. 189, which is not the print, agrees: `// 7 2 3 e` at p189.16 and p189.28 is *comme* (m.04, m.30), that is c, o, mm, e with one sign for mm, so no numeric group 723 is needed; `di // te` at p189.23 is *dicte* (m.19 *lad[icte]*). At p189.20 `h // n +` would give *ccla* for *cela*; that place is left open.
+
+**3. Agreement of the two transcriptions** (`compare.py`, `pairs.tsv`). On the 44 lines of p. 191 and the 45 lines of p. 192 that both have, 4,063 signs pair as usual and 453 do not; 160 stand only in the new one and 80 only in the old. 426 of the 453 are clear cipher signs on both sides. The print as referee, each letter taken from the neighbours only (`differences.tsv`; the alignment itself uses the new decode): new right 272, old right 0, both 38 (two signs for one letter), neither 35, not testable 81. A random sample of 60 (seed 338) was looked at again on the image by the same reader, writing down the sign before seeing the two candidates: the new sign at 55, open 5, the old sign at none (`sample_on_image.tsv`). The other 366 were not looked at a second time. No sign was changed after the comparison.
+
+**4. Mixed labels.** `crosstab.tsv` counts the shapes under each label, `print_split.tsv` tests them against the print. For 21 of 23 labels with two or more shapes, giving each shape its own letter fits better than any of 10,000 shuffles of the shapes within the label; G33 and G42 are not split by the test. The main ones on pp. 191-192:
+
+| label | shapes, signs, letter |
+|---|---|
+| G11 | heavy long s 253 = e; thin long s 110 = i; pound-like sign 17 = o; `/` 12 = null; 3-shape 9 = y |
+| G25 | double-barred cross 65 = l; double-barred p 19 = m; F 5 = n |
+| G27 | y with n-stroke 33 = u; plain y 31 = m |
+| G29 | 9-shape = n; g with bar = a; h 4 = c |
+| G45 | tau 86 = u; straight T 18 = f |
+| G05 | w-like curl 22 = a; two forms of 8: 8b 12 = g, 8 11 = a |
+| G50 | looped d 15 = ll; theta 13 = y |
+| G46 | y with n-stroke 64 = u; 3-shape 9 = y; h 4 = c |
+| G35 | B 49 = p; b 12 = p; backslash 7 = s; small 8 7 = i |
+| G24, G32 | n = l; m = o; n with left tail = q |
+
+Part of this is one label for two signs, part is single misreadings. The values come from the ciphertext and a French 5-gram model, starting from the existing key (`shape_values.py`); 4,430 of 4,724 letters so decoded agree with the print. Five rare shapes got a value the print does not support (dn, bD, sq, 2L, kl in `print_shapes.tsv`, 3 to 7 testable places each); they were left as they were.
+
+**5. The `?` signs.** P. 191 has none, p. 192 has 20. Six are now read from the shape alone (p192.24, four at p192.25, p192.44); 14 stay open, 13 at the fold and one blot (`question_marks.tsv`). The 82 on pp. 193-198 were not worked on.
+
+**6. Cover words.** At p198.05 the image has `maia`, not `mars` (at p191.12 `mars` is right). `maia` already has the value Vostre, and the print has *Vostre Majesté* there, so seven of the eight open places remain. The missing line 32 of p. 192 has a cover word not listed before, `Coram`; the 1867 edition prints only dots there, so it is open.
+
+**Change made to a comparison after a mismatch.** The first version of `compare.py` paired the lines of p. 192 by number and gave nonsense from line 19 on, which is how the missing lines were found. It now learns the pairing on p. 191 and places each line of p. 192 by its content. In `shape_values.py` a fault in the choice of the starting value and a too small French text were corrected before the values were hashed and before the print was opened. No transcription was changed for either.
+
+Still open: a corrected transcription of pp. 193-198 with split labels, and with it a new reading; `fraction_read` and all states are unchanged.
