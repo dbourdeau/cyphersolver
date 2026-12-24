@@ -33,7 +33,7 @@ Floor of the word count, against the clear copy of another despatch: 0.036 to 0.
 * `BODIES.txt` had already shown that the first and last scans agree, so a high rate was expected.
 
 ## A fault found in our counts
-Reader H closes Nos 59 and 63 with a line "Notes on the layout", which the share counter took for text. Without it the share of record is **0.843 instead of 0.854 (No 59)** and **0.831 instead of 0.833 (No 63)**; no state changes.
+Reader H closes Nos 59 and 63 with a line "Notes on the layout", which the share counter took for text. Without it the share of record is **0.843 instead of 0.854 (No 59)** and **0.831 instead of 0.833 (No 63)**; no state changes. Corrected the same day in `NOTES.md`, `profile.json` and `READ_SHARE.tsv`.
 `WORDS_16.tsv` is the raw run and has the same fault (No 59: 384 of 481; No 63: 783 of 885); the table above uses the count without that line (`recount_notes.py`, written afterwards).
 
 ## Values to look at in key v8

@@ -9,7 +9,8 @@
 > despatch). The scans that do not agree are the beginning of No 48, which we never transcribed, the first scan of No 53, and both scans of No 57, whose cipher text begins after a
 > passage in ordinary script; for No 57 scans 298-299 were read by eye and follow our reading. No published reading was changed.
 > **Full comparison, same day** (`verification/clear423/RESULTS_16.md`): the clear copies are now transcribed in full by two blind copyists. All sixteen despatches pass the 65 % line, with 80.1 to 87.2 % of the groups matched.
-> About 94 % of the words our readers left unmarked are right. The states stay as they are. The shares of Nos 59 and 63 below are slightly too high, because a line of notes was counted: 0.843 and 0.831 are right.
+> About 94 % of the words our readers left unmarked are right. The states stay as they are. **Erratum, 24 December 2026:** the shares of Nos 59 and 63 were published as 0.854 and 0.833.
+> A line of reader H's notes had been counted as text. They are 0.843 and 0.831, and the words common to both readers are 0.780 and 0.786, not 0.674 and 0.734. The table below, `profile.json` and `READ_SHARE.tsv` are corrected; no state changes.
 > They correct details: No 57 has "en uniformes" where the key gave "en Turcs".
 
 **Status: decoded, not read (all sixteen).** The key is not ours: it is Malcolm McBratney's
@@ -45,11 +46,11 @@ give it alike and unmarked.
 | No 56 | 11-21 | 399-403 | 1495 | 0.1609 | 0.0190 | 0.793 | 0.834 | 0.744 | **0.793** |
 | No 57 | 11-24 | 404-408 | 1075 | 0.1555 | 0.0212 | 0.835 | 0.847 | 0.778 | **0.835** |
 | No 58 | 12-01 | 410-411 | 438 | 0.1962 | 0.0348 | 0.83 | 0.862 | 0.793 | **0.830** |
-| No 59 | 12-05 | 412-413 | 746 | 0.1978 | 0.0300 | 0.861 | 0.854 | 0.674 | **0.854** |
+| No 59 | 12-05 | 412-413 | 746 | 0.1978 | 0.0300 | 0.861 | 0.843 | 0.780 | **0.843** |
 | No 60 | 12-08 | 414-415 | 915 | 0.1868 | 0.0255 | 0.832 | 0.845 | 0.797 | **0.832** |
 | No 61 | 12-12 | 416-417 | 599 | 0.2088 | 0.0340 | 0.848 | 0.852 | 0.794 | **0.848** |
 | No 62 | 12-15 | 418-419 | 694 | 0.1806 | 0.0364 | 0.848 | 0.866 | 0.820 | **0.848** |
-| No 63 | 12-19 | 420-423 | 1420 | 0.1690 | 0.0262 | 0.848 | 0.833 | 0.734 | **0.833** |
+| No 63 | 12-19 | 420-423 | 1420 | 0.1690 | 0.0262 | 0.848 | 0.831 | 0.786 | **0.831** |
 | No 64 | 12-22 | 424-425 | 672 | 0.1883 | 0.0315 | 0.838 | 0.868 | 0.805 | **0.838** |
 | No 65 | 26 Dec | 426-427 | 407 | (char) 0.9140 | 0.2645 | | | | control, already in clear |
 
