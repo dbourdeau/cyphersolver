@@ -364,6 +364,42 @@
    ],
    "what": "scripts/c_holes.py: every regrouping of the digits, every one-group substitution and every one-group drop of the four unread runs, decoded with key.tsv and looked up in the Spanish lexicon. 64 5 7 regrouped as 6 45 7 gives 'a la' ('ayudarles a la operación de la Sierrita'); 4 5 9 as 45 9 gives 'le' (already noted); 2 33 13 and 8 18 2 17 3 6 2 23 26 give nothing that fits the context. Both fits change the groups as written, so they stay probable (holes on the strict count); no count moves.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "access",
+   "technique": [
+    "other"
+   ],
+   "what": "Rerun of the escalation pass: memoricamexico.gob.mx now reachable. Exp. 9921 downloaded again (SHA-256 a265c7e3..., unchanged) and exp. 9925 (59 PDF pages, SHA-256 97eaca87...). historiamexicana.colmex.mx answers with a Cloudflare bot check (HTTP 403); revistas.colmex.mx, redib.org, doaj.org and www.scielo.org.mx refused by the session's network allowlist, so Narváez 2015 could not be read.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Every Canales telegram of exp. 9925 looked at for this key: 9 Apr 1879 (PDF p. 2-4, decipherment of the time p. 5), 5 Apr 1879 (p. 33-34, decipherment p. 35-36), 12 Apr 1879 (p. 10, in clear), 13 Jun 1879 (p. 56). All are of 1879 and use numbers up to 97 (77, 87, 94, 97 ...), outside key.tsv's 1-59: another table, so none is a sibling in this key and none is counted. No Canales telegram of July-August 1878, so the rectified telegram of 13 July 1878 is not there.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Figures re-checked at 300 dpi on the scan: p. 40 (H) lines 2-4 and 7-8, holding seven of its 11 probable words (americanrr, baaotante, territoro, nacinal, pob, me encuentro), and p. 13 (A) lines 3 and 9-11 (utro, ludo, cincuenta, the unread run). All figures as transcribed; the 4s of utro and ludo are 4s. No count moves. The unread run of A (18 2 17 3 6 2 23 26) is underlined like Reynosa and may be a place name; none found that fits.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "technique": [
+    "other"
+   ],
+   "what": "Strict recount by the read bar: 187 of 215 cipher words (A 31/39, S14 27/32, S29 38/39 with the decipherment of p. 27, S42 21/24, S46 26/26 with that of p. 45, H 44/55). Unchanged. Status set to read in part, open avenues (87.0% overall, no counted telegram under 60%, key evidence from four pairs not used to build the key); write-up drafted.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -415,15 +451,20 @@
    {
     "item": "Runs not read (A: 'edocoaoln'; S14: 'oti' and '64 5 7'; S29: 'uae')",
     "blocker": "workable",
-    "detail": "The figures were checked on the scan and are as written, so these are slips of the cipher clerk; a second reader may see the word. 24 Dec 2026: every regrouping, one-group substitution and drop tried (scripts/c_holes.py); '64 5 7' fits 'a la' as 6 45 7 and '4 5 9' fits 'le' as 45 9, both changes to the groups, so probable; the other two give nothing in context."
+    "detail": "The figures were checked on the scan and are as written, so these are slips of the cipher clerk; a second reader may see the word. 24 Dec 2026: every regrouping, one-group substitution and drop tried (scripts/c_holes.py); '64 5 7' fits 'a la' as 6 45 7 and '4 5 9' fits 'le' as 45 9, both changes to the groups, so probable; the other two give nothing in context. 24 Dec 2026 rerun: the run of A re-checked on the scan, as transcribed; it is underlined, like Reynosa, and may be a place name."
    },
    {
-    "item": "Other Canales telegrams in exp. 9925 (PDF p. 2-4, 15-16, 25, 33-34, 40, 47)",
+    "item": "13 probable words in A, S14 and S42",
     "blocker": "workable",
-    "detail": "Not yet tried with this key. The escalation pass of 24 Dec 2026 could not fetch exp. 9925: memoricamexico.gob.mx is refused by that session's network allowlist; a session that can reach the host (or a browser) can do it."
+    "detail": "Slips of the clerk of 1878 (a wrong number, a dropped or doubled letter) that the key alone does not settle; the figures are as written on the scan."
+   },
+   {
+    "item": "The 11 probable words of H (13 July 1878)",
+    "blocker": "workable",
+    "detail": "The figures are as written (re-checked 23 and 24 Dec 2026); the ministry asked Canales on 22 July 1878 to rectify the telegram. The rectified copy is not in exp. 9921 or 9925; another file of series XI/481.4 for July-August 1878 may hold it. H alone has more holes than the 10 the target may have at 95%."
    }
   ],
-  "notes": "Read in part: 187 of 215 cipher words (87.0%), counting the decipherments of the time beside the telegrams of 14 and 21 June. By the key alone 82.3% of the cipher words are sure and 98.1% sure or probable (word_table.tsv); the pre-registered test failed its absolute bar (0.811 < 0.85) and is reported as such.",
+  "notes": "Read in part, open avenues: 187 of 215 cipher words (87.0%), counting the decipherments of the time beside the telegrams of 14 and 21 June. By the key alone 82.3% of the cipher words are sure and 98.1% sure or probable (word_table.tsv); the pre-registered test failed its absolute bar (0.811 < 0.85) and is reported as such. The Canales telegrams of exp. 9925 (1879) are in another table.",
   "fraction_read": 0.87,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",

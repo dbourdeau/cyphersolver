@@ -56,6 +56,14 @@
    "note": "26 signs, one for each letter, single signs for ch, sch and st; i and j share a sign. targets/geheimschrift1932/key.tsv."
   },
   {
+   "id": "k-canales1878",
+   "label": "Matamoros telegraph cipher of Servando Canales, 1878",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout, with a Claude agent",
+   "year": 1878,
+   "note": "Numbers 1–59, one letter each: 1–15 the vowels (o o o u a a a e e e i i i u u), 16–37 and 38–59 the consonants b to z in alphabetical order, twice. 46 values from the telegram of 30 April 1878 and its decipherment of the time, the rest from the order. targets/canales1878/key.tsv."
+  },
+  {
    "id": "k-trevino1878",
    "label": "Monterrey telegraph cipher of Treviño and Naranjo, 1878",
    "kind": "rebuilt here",
@@ -10146,6 +10154,12 @@
    "note": "The key written on the board, with t added and another shape for v; 308 of 317 words."
   },
   {
+   "key": "k-canales1878",
+   "target": "canales1878",
+   "how": "rebuilt from",
+   "note": "Six telegrams, 187 of 215 cipher words; four more telegrams with decipherments of the time bear out 47 of the 59 values."
+  },
+  {
    "key": "k-trevino1878",
    "target": "trevino1878",
    "how": "rebuilt from",
@@ -17045,6 +17059,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-trevino1878"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-canales1878"
   },
   {
    "source": "s-cyphersolver",
