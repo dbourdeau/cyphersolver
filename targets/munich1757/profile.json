@@ -27,16 +27,16 @@
    },
    "length": {
     "tokens": 221,
-    "distinct": 176,
+    "distinct": 144,
     "unit": "code groups",
     "measured": true,
     "file": "transcription/24jan.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "BayHStA image, 900 pixels wide for two pages; not in this repository",
-    "image_quality": "poor",
-    "notes": "Two Claude agents, blind to each other, on the same small image: the same number for 172 of 221 groups; the others are written a|b, which raises the count of distinct symbols."
+    "source": "BayHStA image, 4,703 pixels wide for two pages; not in this repository",
+    "image_quality": "good",
+    "notes": "Copied twice by Claude agents on the full-size images: 1,207 of 1,216 numbers alike over the three letters. Doubtful figures are marked ~."
    }
   },
   {
@@ -63,16 +63,16 @@
    },
    "length": {
     "tokens": 73,
-    "distinct": 66,
+    "distinct": 57,
     "unit": "code groups",
     "measured": true,
     "file": "transcription/25jan.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "BayHStA image, 900 pixels wide for two pages; not in this repository",
-    "image_quality": "poor",
-    "notes": "Two Claude agents, blind to each other, on the same small image: the same number for 57 of 73 groups; the others are written a|b, which raises the count of distinct symbols."
+    "source": "BayHStA image, 4,703 pixels wide for two pages; not in this repository",
+    "image_quality": "good",
+    "notes": "Copied twice by Claude agents on the full-size images: 1,207 of 1,216 numbers alike over the three letters. Doubtful figures are marked ~."
    }
   },
   {
@@ -95,20 +95,20 @@
      "interlinear"
     ],
     "source": "Clear text written above the numbers by the recipient at the time.",
-    "partial": true
+    "partial": false
    },
    "length": {
-    "tokens": 917,
-    "distinct": 536,
+    "tokens": 922,
+    "distinct": 340,
     "unit": "code groups",
     "measured": true,
     "file": "transcription/26jan.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "BayHStA image, 900 pixels wide for two pages; not in this repository",
-    "image_quality": "poor",
-    "notes": "Two Claude agents, blind to each other, on the same small image: the same number for 672 of 917 groups; the others are written a|b, which raises the count of distinct symbols."
+    "source": "BayHStA image, 4,703 pixels wide for two pages; not in this repository",
+    "image_quality": "good",
+    "notes": "Copied twice by Claude agents on the full-size images: 1,207 of 1,216 numbers alike over the three letters. Doubtful figures are marked ~."
    }
   }
  ],
@@ -117,13 +117,13 @@
    "code",
    "nomenclator"
   ],
-  "summary": "Numbers from 5 to about 1284, in no alphabetical order, for French words, syllables, letters and names; several numbers for the commonest words.",
+  "summary": "Numbers from 3 to 1284, in no alphabetical order, for French words, syllables, letters and names; several numbers for the commonest words.",
   "symbol_kind": "digits",
   "digit_groups": {
    "width": "variable",
    "separation": "dots"
   },
-  "distinct_symbols": 512,
+  "distinct_symbols": 380,
   "diacritics": {
    "used": "unknown"
   },
@@ -132,7 +132,7 @@
   },
   "nomenclator": {
    "present": true,
-   "entries": 192,
+   "entries": 362,
    "kinds": [
     "syllables",
     "word parts",
@@ -145,12 +145,12 @@
   },
   "key_order": "random",
   "word_division": "none",
-  "notes": "distinct_symbols is the count in copy 1 (490 in copy 2) and includes misread numbers. entries counts 64 grade A and 128 grade B values of key.tsv."
+  "notes": "entries counts 220 grade A and 142 grade B values of key.tsv; 18 numbers have no value we trust."
  },
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "Clear text of the time above the numbers; almost no number is without it.",
+   "where": "Clear text of the time above the numbers; only a few single numbers are without it.",
    "found": "before attempt",
    "used": true
   },
@@ -163,7 +163,9 @@
   "tools": [
    "verification/tools/mesure.py",
    "verification/tools/finalkey.py",
-   "verification/tools/transcribe.py"
+   "verification/tools/transcribe.py",
+   "verification/fullsize/tools/build.py",
+   "verification/fullsize/tools/compare_small.py"
   ],
   "models": [
    "claude-opus-5-6"
@@ -176,7 +178,7 @@
   {
    "date": "2026-12-24",
    "kind": "literature search",
-   "what": "Repository, pull requests, issues, keys of this repository: nothing on this volume and no key with these values. Live DECODE site, printed editions and Cryptiana not searched.",
+   "what": "Repository, pull requests, issues, keys of this repository: nothing on this volume and no key with these values. Live DECODE site searched on 24 December 2026: no record of this volume; its record R8000 (Haslang, 1757, BL Add MS 32270 f. 185) not yet compared with this key. Printed editions and Cryptiana not searched.",
    "result": "partial"
   },
   {
@@ -210,17 +212,32 @@
    "technique": [
     "plaintext matching"
    ],
-   "what": "Final key: 26 values set or changed after the two images were opened, four entries dropped; not tested itself.",
+   "what": "First final key, on small images: 26 values set or changed after the two images were opened, four entries dropped; not tested itself; replaced the same day.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "All ten images copied again twice at 4,703 pixels: 1,207 of 1,216 numbers alike. Of 901 numbers on which the two small-image copies agreed, 176 were wrong.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Key made again from the new copies: 362 values. Of 182 values of the tested key 133 stand, 23 are replaced, 26 belong to misread numbers. No new test: no page left for one.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "already solved",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Values cut from the clear text written above the numbers in 1757, tested on two images kept out.",
+  "method_basis": "Values cut from the clear text written above the numbers in 1757. A first form of the key, from small images, was tested on two images kept out; the present one is not tested.",
   "first_break": "unknown",
-  "key_evidence": "verification/cle-test.tsv on images 15 and 25: 22 of 57 and 21 of 54 values in place (0.386, 0.389), best of 600 shuffled keys 0.259. key.tsv adds or changes 26 values after the test. Freeze local only.",
+  "key_evidence": "First key, verification/cle-test.tsv, on images 15 and 25: 22 of 57 and 21 of 54 values in place (0.386, 0.389), best of 600 shuffled keys 0.259. key.tsv was made again from full-size images of all ten pages and has no test of its own; its value is found in the clear text of the place for 1,174 of 1,216 numbers, which is consistency, not a test. Freeze local only.",
   "contribution": [
    "transcription",
    "key recovered"
@@ -246,14 +263,24 @@
   ],
   "gaps": [
    {
-    "item": "doubtful figures and unread words of the clear text",
+    "item": "a few doubtful figures and words of the clear text",
     "blocker": "workable",
-    "detail": "images of 900 pixels for two pages; full-size images of 13-15 and 22-28 are needed"
+    "detail": "marked ~, ? and [?]; nobody has checked them against the images"
    },
    {
-    "item": "numbers without a value, about 480 of 1,211 places",
-    "blocker": "workable",
-    "detail": "the same full-size images; many are misread figures"
+    "item": "18 numbers without a value we trust, 20 of 1,216 places",
+    "blocker": "too-short",
+    "detail": "613, 154 and 635 have no word in the clear text; the others are doubtful cuts or figures"
+   },
+   {
+    "item": "test of the present key",
+    "blocker": "not-attempted",
+    "detail": "needs another letter in this code at full size"
+   },
+   {
+    "item": "DECODE record R8000 (Haslang, 1757, BL Add MS 32270 f. 185)",
+    "blocker": "not-attempted",
+    "detail": "to be compared with this key"
    },
    {
     "item": "images 41 and 42, official letters with numbers and clear text",
@@ -274,7 +301,7 @@
   "texts": [
    {
     "doc": "24 Jan",
-    "label": "B. de Schroff [?] to the envoy in Paris, 24 Jan 1757: deciphered at the time",
+    "label": "B. de Schroff to the envoy in Paris, 24 Jan 1757: deciphered at the time",
     "transcription": "transcription/24jan.txt",
     "decryption": "decryption/24jan.txt",
     "contemporary": "reading/24jan.md",
@@ -282,7 +309,7 @@
     "reading": "reading/24jan.md",
     "translation": "reading/24jan_en.md",
     "state": "read in part",
-    "summary": "The Elector is surprised that a quarter of the subsidies is overdue, asks whether the event of 5 January is the only cause, and wants the bills of exchange sent to Count Preysing. Deciphered at the time.",
+    "summary": "The Elector asks what became of the military arrangement planned with Folard, is surprised that a quarter of the subsidies is overdue, asks whether the event of 5 January is the only cause, and wants the bills of exchange sent to Count Preysing. Deciphered at the time.",
     "note": "The reading is the clear text of 1757: nothing is deciphered here."
    },
    {
@@ -295,7 +322,7 @@
     "reading": "reading/25jan.md",
     "translation": "reading/25jan_en.md",
     "state": "read in part",
-    "summary": "A short private note: the letter for showing missed the post, and a fuller one will follow the next day. Deciphered at the time.",
+    "summary": "A short private note: stand firm with me; the letter for showing missed the post, and a fuller one will follow the next day. Deciphered at the time.",
     "note": "The reading is the clear text of 1757: nothing is deciphered here."
    },
    {
@@ -308,8 +335,8 @@
     "reading": "reading/26jan.md",
     "translation": "reading/26jan_en.md",
     "state": "read in part",
-    "summary": "Folard told the writer that France wishes the Elector to give a corps of troops to the service of Vienna; the writer suspects Vienna of the idea and asks for discretion. Extracts only. Deciphered at the time.",
-    "note": "The reading is the clear text of 1757, extracts only: nothing is deciphered here."
+    "summary": "France wishes the Elector to give troops to the service of Vienna, says Folard; the writer suspects Vienna. The Elector would borrow the Count of Saint Germain. Branca, Praitlon and perhaps Seinsheim are said to work for a treaty with Vienna. Deciphered at the time.",
+    "note": "The reading is the clear text of 1757: nothing is deciphered here."
    }
   ],
   "key_file": "key.tsv"
