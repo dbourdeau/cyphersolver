@@ -1,19 +1,19 @@
 # lutovinov1921no566: Yuri Lutovinov to Georgy Chicherin, Berlin to Moscow, 24 June 1921: SWET Radiogram Nr 566 (continuing Nr 565) on Polish National Democratic coalition pressure on Wincenty Witos and strife in the Popular National Union (CAW-WBH I.301.8.660/3 pp. 90-92, catalogue 9061)
 
-Status: read in part (strict cipher-word share `68 / 110 = 61.82%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 26-column SWET Order `006p`; `442 / 490 = 90.2%` exact scored digit pairs).
+Status: read in part (strict cipher-word share `79 / 110 = 71.82%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 26-column SWET Order `006p`; `457 / 490 = 93.3%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
 Recorded in `Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 90-92` (`I_301_8_660_3.pdf`, PDF pp. `90-92`; witness crops: `archive scans (not redistributed): page_090_dispatch.jpg`, `archive scans (not redistributed): page_091_dispatch.jpg`, `archive scans (not redistributed): page_092_dispatch.jpg`):
 
-- **Clear heading / docket:** `Berlin nr 280 w 222 25/6 3,10 Tschitscherin Moskau - funkspruch no. 566 24. Juni 1921 swet -`
+- **Clear heading / docket:** `Berlin nr 280 w 222 25/6 3,50 Tschitscherin Moskau - funkspruch no. 566 24. Juni 1921 swet -`
 - **Dual SWET decimal indicators:** early `8078620508`, late `2076892486` (`988` payload digits = `494` digit pairs, terminal zero fill `2`).
 
 Berlin-to-Moscow SWET radiogram Nr 566 of 24 June 1921 from Yuri Lutovinov to Georgy Chicherin (continuing Nr 565): analyzes the Polish cabinet crisis, reporting how the National Democrats (Endecja) and the French legation in Warsaw pressed for early elections and issued an ultimatum to Prime Minister Wincenty Witos to broaden the cabinet, how Witos survived as Finance Minister Jan Kanty Steczkowski withdrew his resignation, and how internal conflict intensified within the Popular National Union against former Premier Leopold Skulski's left faction.
 
 ### Deciphered Text (`reading.md`)
 
-> П[ро]д нр. пя[ть] шесть пять. На[ц]иона[л] демок[рата]м [п]равому крылу нацио[на]льно на[р]о[д]ного [об]единени[я] [п]риходится начать от[к]р[ы]тую борь[бу] чтобы обезпечить за со[бо]ю участье во власти во время выбо[ро]в но в ос[об]енности спас[ти] фра[н]ко п[о]льскии союз как реальную основу польскои [по]литики. Безотрадное финан[сово]е положение в послед[не]е время несколь[ко] уси[ли]ло в[ли]яние [п]равых партии которые те[п]ерь [в]месте с фра[н]ц посольс[т]вом домогаются ускорения выбо[р]ов. Вос[п]ользо[вав]шис[ь] [у]ход[о]м ряда минист[ро]в национал демократы увлекли за собою ряд мелких [п]равых п[а]ртии и наци[о]на[ль]но народное [об]еди[не]ние поставившее Витосу ультимативное требование расширения базы коалиции. На етот раз [Ви]тосу с т[р]удом удалось спасти положение. В результате Стечковскии взял отставку обратно а в национ на[ро]дном обединении обострилас[ь] бор[ь]ба ме[ж]ду левои фракциеи Скульского [п]род сл
+> Прод нр. пять шесть пять. На[ц]иона[л] демок[ратам] правому крылу нацио[на]льно на[р]о[д]ного [об]единени[я] [п]риходится начать от[к]р[ы]тую борь[бу] чтобы обезпечить за со[бо]ю участье во власти во время выбо[ро]в но в ос[об]енности спас[ти] франко польскии союз как реальную основу польскои [по]литики. Безотрадное финан[сово]е положение в послед[не]е время несколько уси[ли]ло в[ли]яние [п]равых партии которые те[п]ерь [в]месте с франц посольс[т]вом домогаются ускорения выбо[р]ов. Воспользо[вав]шис[ь] [у]ходом ряда минист[ро]в национал демократы увлекли за собою ряд мелких [п]равых п[а]ртии и наци[о]нально народное [об]еди[не]ние поставившее Витосу ультимативное требование расширения базы коалиции. На етот раз [Ви]тосу с трудом удалось спасти положение. В результате Стечковскии взял отставку обратно а в национ на[ро]дном обединении обострилась бор[ь]ба между левои фракциеи Скульского прод сл
 
 ### English Translation (`translation.md`)
 
@@ -34,7 +34,7 @@ Berlin-to-Moscow SWET radiogram Nr 566 of 24 June 1921 from Yuri Lutovinov to Ge
 
 ## Remaining gaps
 
-- 42 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_3.pdf pp. 90-92 with no parallel NARA M316 or Moscow outgoing copy staged
+- 31 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_3.pdf pp. 90-92 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 

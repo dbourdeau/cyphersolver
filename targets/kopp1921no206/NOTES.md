@@ -1,6 +1,6 @@
 # kopp1921no206: Viktor Kopp (relaying Mikhalsky Nr 92 continuation) to Georgy Chicherin, Berlin to Moscow, 9 April 1921: SWET Radiogram Nr 206 on Polish Centrolew strength, Jan Dabski's bid to replace Sapieha, and failed Polish loan talks in Washington (CAW-WBH I.301.8.660/3 pp. 113-114, catalogue 11260)
 
-Status: read in part (strict cipher-word share `30 / 45 = 66.67%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 21-column SWET Order `094`; `175 / 193 = 90.7%` exact scored digit pairs).
+Status: read in part (strict cipher-word share `32 / 45 = 71.11%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 21-column SWET Order `094`; `177 / 193 = 91.7%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -13,7 +13,7 @@ Relayed by Viktor Kopp in Berlin (SWET Radiogram Nr 206 of 9 April 1921; conclud
 
 ### Deciphered Text (`reading.md`)
 
-> Прод след нр девяносто два все же комб[и]нац[и]я центролева чувств[у]ет себя все силь[не]е партия Витоса все более склоняется влево Домбскии стремится занять ме[с]то С[а]пег[и]. [Не] удалос[ь] убедить [Ва]шинг[то]н [да]ть заем Польше закл[ю]чение мира с Ро[с]сие[и] и принятие де[мо]кр конституц[ии] произвело в Вашингтоне благоприятное в[пе]чатление. Мих[а]льскии.
+> Прод след нр девяносто два все же комб[и]нац[и]я центролева чувств[у]ет себя все силь[не]е партия Витоса все более склоняется влево Домбскии стремится занять ме[с]то С[а]пег[и]. [Не] удалос[ь] убедить [Ва]шинг[то]н [да]ть заем Польше заключение мира с Ро[с]сие[и] и принятие де[мо]кр конституц[ии] произвело в Вашингтоне благоприятное в[пе]чатление. Михальскии.
 
 ### English Translation (`translation.md`)
 
@@ -33,7 +33,7 @@ Relayed by Viktor Kopp in Berlin (SWET Radiogram Nr 206 of 9 April 1921; conclud
 
 ## Remaining gaps
 
-- 15 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_3.pdf pp. 113-114 with no parallel NARA M316 or Moscow outgoing copy staged
+- 13 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_3.pdf pp. 113-114 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 

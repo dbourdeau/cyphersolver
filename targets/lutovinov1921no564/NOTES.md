@@ -1,6 +1,6 @@
 # lutovinov1921no564: Yuri Lutovinov to Georgy Chicherin, Berlin to Moscow, 24 June 1921: SWET Radiogram Nr 564 (continuing Nr 563) on German Foreign Minister Rosen's Neue Freie Presse interview and Franco-Polish strains over loans, oil treaties, Silesia, and Vilna (CAW-WBH I.301.8.660/3 pp. 79-81, catalogue 9055)
 
-Status: read in part (strict cipher-word share `73 / 119 = 61.34%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 26-column SWET Order `011`; `423 / 480 = 88.1%` exact scored digit pairs).
+Status: read in part (strict cipher-word share `81 / 119 = 68.07%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 26-column SWET Order `011`; `432 / 480 = 90.0%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -13,7 +13,7 @@ Berlin-to-Moscow SWET radiogram Nr 564 of 24 June 1921 from Yuri Lutovinov to Ge
 
 ### Deciphered Text (`reading.md`)
 
-> Про[д] [пять] шес[ть] [т]р[и]. Новыи минин[дел] [Розен] явно склоняется в ту же сторону [и] [п]роезд[о]м [в] Вене дал Не[и]е Фре[и]е Прессе германофильскии интервью. П[о]льпра краине запу[г]ано примирите[ль]нои [п]олитикои Бриа[на] по отношению к Гер[ма]нии у[ч]итывает что ета политика меня[ет] все п[о]ложение разочаровано упорным отка[з]ом Франции дать [По]льше крупныи заем что и послужило однои из [п]ричин отста[в]ки Стеч[ко]вскаго. Вы[со]ко показательно что Франц[п]ра нео[ж]иданно стало [от]тягивать п[о]дписание [у]же за[клю]ченных договоров с По[ль]шеи в том чи[с]ле [не]фт[я]ного которыи [по]ляки сами [со]гласились [по]дписать только под давлением [си]лезских событии после долгих колебании. В[с]е же на одном из заседании Со[ве]та Министров было [ре]шено в точности подч[ин]иться указаниям Франции зпт в [ча]стно[сти] и в [силез]ском и виленском вопросе. В обоих вопросах победило [по]ка мирное те[ч]е[ние]. [Про]д след.
+> Прод [пять] шес[ть] [т]р[и]. Новыи минин[дел] [Розен] явно склоняется в ту же сторону [и] [п]роезд[о]м [в] Вене дал Не[и]е Фре[и]е Прессе германофильскии интервью. П[о]льпра краине запу[г]ано примирите[ль]нои [п]олитикои Бриа[на] по отношению к Гер[ма]нии у[ч]итывает что ета политика меняет все п[о]ложение разочаровано упорным отка[з]ом Франции дать [По]льше крупныи заем что и послужило однои из причин отставки Стеч[ко]вскаго. Высоко показательно что Франц[п]ра нео[ж]иданно стало [от]тягивать п[о]дписание уже за[клю]ченных договоров с Польшеи в том чи[с]ле [не]фт[я]ного которыи [по]ляки сами согласились [по]дписать только под давлением [си]лезских событии после долгих колебании. Все же на одном из заседании Со[ве]та Министров было [ре]шено в точности подч[ин]иться указаниям Франции зпт в [ча]стно[сти] и в [силез]ском и виленском вопросе. В обоих вопросах победило [по]ка мирное те[ч]е[ние]. [Про]д след.
 
 ### English Translation (`translation.md`)
 
@@ -34,7 +34,7 @@ Berlin-to-Moscow SWET radiogram Nr 564 of 24 June 1921 from Yuri Lutovinov to Ge
 
 ## Remaining gaps
 
-- 46 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_3.pdf pp. 79-81 with no parallel NARA M316 or Moscow outgoing copy staged
+- 38 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_3.pdf pp. 79-81 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 

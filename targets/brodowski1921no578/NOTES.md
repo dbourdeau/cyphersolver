@@ -1,6 +1,6 @@
 # brodowski1921no578: Stefan Brodowski (relaying VKPD Zentrale) to Wilhelm Koenen at Comintern Moscow, Berlin to Moscow, 29 June 1921: SWET-Latin Radiogram Nr 578 protesting Curt Stroemer's reports on Comintern disavowal of the March Action (CAW-WBH I.301.8.660/3 pp. 76, 73, catalogue 9050)
 
-Status: read in part (strict cipher-word share `58 / 81 = 71.60%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921_latin/key.tsv` table and 26-column SWET Order `045`; `422 / 445 = 94.8%` exact scored digit pairs).
+Status: read in part (strict cipher-word share `61 / 81 = 75.31%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921_latin/key.tsv` table and 26-column SWET Order `045`; `426 / 445 = 95.7%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -13,7 +13,7 @@ Relayed by Stefan Brodowski in Berlin (SWET-Latin Radiogram Nr 578 of 29 June 19
 
 ### Deciphered Text (`reading.md`)
 
-> Komintern an Koenen. Stroemer verbreitet Mitteilungen [Ex]ekutive und Kongre[s]s mi[s]sbilligen M[a]erzak[t]i[on] deutsche Delegation habe Verteidigung Maerzaktion aufgegeben. [W]irkung dieser Mittei[l]ung [sch]on jetzt schwere Gefahr. Bisher alle deutschen Organisationen zuletzt Ostpreu[s]sen Komma Thueringen [v]olle [Bi]lligung unserer Haltung. Desa[vo]u[ie]rung jetzt bedeutet Verwirrung und [L]aehmung fuer Zukunft. Rueckwirkung einer auch nur indirekten Des[avou]ierung fuer alle Sektionen Mittel und [We]steuropas katastr[oph]al. Levi Opposition organisiert sich [Pa]rteidisziplin gebrochen. Schwanken d[er] E[x]eku[t]ive wird Opportunismus erneu[t] [st]aerken und [K]ommunistische Ar[be]iterpartei rechtfertigen. Zentrale. Nome[r] piat sem dewjat [pe]redaetsia Mogilewskomu
+> Komintern an Koenen. Stroemer verbreitet Mitteilungen [Ex]ekutive und Kongress mi[s]sbilligen M[a]erzak[t]i[on] deutsche Delegation habe Verteidigung Maerzaktion aufgegeben. [W]irkung dieser Mittei[l]ung [sch]on jetzt schwere Gefahr. Bisher alle deutschen Organisationen zuletzt Ostpreu[s]sen Komma Thueringen [v]olle [Bi]lligung unserer Haltung. Desa[vo]u[ie]rung jetzt bedeutet Verwirrung und Laehmung fuer Zukunft. Rueckwirkung einer auch nur indirekten Des[avou]ierung fuer alle Sektionen Mittel und [We]steuropas katastr[oph]al. Levi Opposition organisiert sich [Pa]rteidisziplin gebrochen. Schwanken d[er] E[x]eku[t]ive wird Opportunismus erneu[t] staerken und [K]ommunistische Ar[be]iterpartei rechtfertigen. Zentrale. Nome[r] piat sem dewjat [pe]redaetsia Mogilewskomu
 
 ### English Translation (`translation.md`)
 
@@ -34,7 +34,7 @@ Relayed by Stefan Brodowski in Berlin (SWET-Latin Radiogram Nr 578 of 29 June 19
 
 ## Remaining gaps
 
-- 23 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_3.pdf pp. 76,73 with no parallel NARA M316 or Moscow outgoing copy staged
+- 20 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_3.pdf pp. 76,73 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 

@@ -1,6 +1,6 @@
 # brodowski1921no569: Stefan Brodowski (and Boris Stomonyakov) to Andrei Lezhava and Vyacheslav Molotov, Berlin to Moscow, 24 June 1921: SWET Radiogram Nr 569 on Reval trade shipments and inability to leave Berlin upon Lutovinov's departure (CAW-WBH I.301.8.660/3 pp. 88-89, catalogue 9059)
 
-Status: read in part (strict cipher-word share `42 / 63 = 66.67%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 28-column SWET Order `048`; `228 / 251 = 90.8%` exact scored digit pairs).
+Status: read in part (strict cipher-word share `47 / 63 = 74.60%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 28-column SWET Order `048`; `232 / 251 = 92.4%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -13,7 +13,7 @@ Two-part Berlin-to-Moscow SWET radiogram Nr 569 of 24 June 1921: (1) Trade Repre
 
 ### Deciphered Text (`reading.md`)
 
-> Ле[ж]ав[е]. Ваша нр. два один [че]тыре пять тире три четыре семь [ш]есть от один четыре июня командировали Ревель тов. Кр[о]л[и]ка для [вы]яснения прибытия товаров теле[г]рафиро[ва]ли ему выслать вам [ко]пии догово[ро]в счетов. Н[р]. о[д]ин шесть восемь тире а Стомоняков. А[б]зац. [М]олотову. На ваш нр. три три два во[се]мь фамили[я] адреса[та] неразборчива до[га]дываюсь что телеграмма Да[уге] назначена мне [у]ехать не могу ввид[у] от[ь]езда [Л]утовинова. Бро[до]вскии.
+> Ле[ж]ав[е]. Ваша нр. два один [че]тыре пять тире три четыре семь [ш]есть от один четыре июня командировали Ревель тов. Кр[оли]ка для [вы]яснения прибытия товаров теле[г]рафиро[ва]ли ему выслать вам копии догово[ро]в счетов. Н[р]. о[д]ин шесть восемь тире а Стомоняков. А[б]зац. [М]олотову. На ваш нр. три три два восемь фамилия адреса[та] неразборчива догадываюсь что телеграмма Да[уге] назначена мне [у]ехать не могу ввид[у] от[ь]езда Лутовинова. Бро[до]вскии.
 
 ### English Translation (`translation.md`)
 
@@ -33,7 +33,7 @@ Two-part Berlin-to-Moscow SWET radiogram Nr 569 of 24 June 1921: (1) Trade Repre
 
 ## Remaining gaps
 
-- 21 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_3.pdf pp. 88-89 with no parallel NARA M316 or Moscow outgoing copy staged
+- 16 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_3.pdf pp. 88-89 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 

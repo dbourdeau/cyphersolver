@@ -107,7 +107,7 @@
     {
       "date": "2026-12-22",
       "kind": "sibling key",
-      "what": "Deciphered 988 payload digits via 26-column SWET Order 006p permutation [1, 2, 9, 22, 4, 16, 8, 12, 11, 6, 23, 13, 21, 14, 3, 20, 18, 15, 17, 19, 0, 5, 7, 10, 24, 25] and Craig Vander Galien's unchanged targets/swet1921/key.tsv table, recovering 68/110 exact words (61.82%) and 442/490 exact scored pairs (90.2%).",
+      "what": "Deciphered 988 payload digits via 26-column SWET Order 006p permutation [1, 2, 9, 22, 4, 16, 8, 12, 11, 6, 23, 13, 21, 14, 3, 20, 18, 15, 17, 19, 0, 5, 7, 10, 24, 25] and Craig Vander Galien's unchanged targets/swet1921/key.tsv table, recovering 79/110 exact words (71.82%) and 457/490 exact scored pairs (93.3%).",
       "result": "worked",
       "technique": [
         "key-structure hypothesis"
@@ -127,7 +127,7 @@
     "class": "read in part",
     "key": "not applicable",
     "method": "read with known key",
-    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 26-column SWET Order 006p permutation [1, 2, 9, 22, 4, 16, 8, 12, 11, 6, 23, 13, 21, 14, 3, 20, 18, 15, 17, 19, 0, 5, 7, 10, 24, 25]; 68 of 110 cipher words are exact (61.82%, 442/490 scored pairs exact = 90.2%, 0.0% unmarked differences).",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 26-column SWET Order 006p permutation [1, 2, 9, 22, 4, 16, 8, 12, 11, 6, 23, 13, 21, 14, 3, 20, 18, 15, 17, 19, 0, 5, 7, 10, 24, 25]; 79 of 110 cipher words are exact (71.82%, 457/490 scored pairs exact = 93.3%, 0.0% unmarked differences).",
     "contribution": [
       "transcription",
       "sender or date identified"
@@ -142,7 +142,7 @@
     "validation": {
       "date": "2026-12-22",
       "verdict": "pass",
-      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (68/110 exact words = 61.8%, 442/490 exact pairs = 90.2%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 5.98 / 11.00 / 11.12, 0/5000 exceedances)."
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (79/110 exact words = 71.8%, 457/490 exact pairs = 93.3%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 5.98 / 11.00 / 11.12, 0/5000 exceedances)."
     },
     "credits": [
       {
@@ -176,15 +176,15 @@
     ],
     "gaps": [
       {
-        "item": "42 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness Polish intercept sheet",
+        "item": "31 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness Polish intercept sheet",
         "blocker": "illegible",
         "detail": "Single-witness Polish radio-intercept copy in I_301_8_660_3.pdf pp. 90-92 with no parallel NARA M316 or Moscow outgoing copy staged"
       }
     ],
-    "fraction_read": 0.7,
+    "fraction_read": 0.7182,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 26-column Order 006p: 68 of 110 cipher words exact (61.82%), 42 marked, 0 unread, 0 unmarked (442/490 scored pairs exact = 90.2%).",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 26-column Order 006p: 79 of 110 cipher words exact (71.82%), 31 marked, 0 unread, 0 unmarked (457/490 scored pairs exact = 93.3%).",
     "key_file": [
       "key.tsv",
       "key.json"
@@ -201,9 +201,9 @@
         "translation": "translation.md",
         "language": "Russian",
         "state": "read in part",
-        "read_share": 0.7,
+        "read_share": 0.718182,
         "cipher_words": 110,
-        "holes": 33,
+        "holes": 31,
         "summary": "Berlin-to-Moscow SWET radiogram Nr 566 of 24 June 1921 from Yuri Lutovinov to Georgy Chicherin (continuing Nr 565): analyzes the Polish cabinet crisis, reporting how the National Democrats (Endecja) and the French legation in Warsaw pressed for early elections and issued an ultimatum to Prime Minister Wincenty Witos to broaden the cabinet, how Witos survived as Finance Minister Jan Kanty Steczkowski withdrew his resignation, and how internal conflict intensified within the Popular National Union against former Premier Leopold Skulski's left faction."
       }
     ]

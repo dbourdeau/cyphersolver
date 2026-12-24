@@ -1,6 +1,6 @@
 # litvinov1921no300: Maxim Litvinov to Viktor Kopp, Moscow to Berlin, 29 June 1921: SWET Radiogram Nr 300 transmitting verbatim the RCP(b) Politburo decree appointing Kopp Plenipotentiary Representative in Berlin over Yuri Lutovinov's objections (CAW-WBH I.301.8.660/3 pp. 61-62, catalogue 9051)
 
-Status: read in part (strict cipher-word share `22 / 65 = 33.85%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 28-column SWET Order `030`; `196 / 267 = 73.4%` exact scored digit pairs).
+Status: read in part (strict cipher-word share `24 / 64 = 37.50%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 28-column SWET Order `030`; `215 / 267 = 80.5%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -13,7 +13,7 @@ Outgoing Moscow SWET radiogram Nr 300 of 29 June 1921 from Deputy Foreign Commis
 
 ### Deciphered Text (`reading.md`)
 
-> [Со]обща[ю] вам те[к]ст[у]ально [по]становление Поли[т]б[юро] ка[в]ычки в[вид]у того что в ответ на зап[росы] Ц. К. Л[у]товинов не пре[д]ставил ни[ка]ких сер[ь]ез[н]ых данны[х] могущих [пос]лужи[ть] [к] отводу Ко[п]п[а] назна[чить] Ко[п]па време[н]но пол[номоч]ным по[ли]тиче[с]ким пре[дст]авителем в Бе[р]лине с вы[де]лением то[р]гово[и] части [в] [в]е[дени]е [С]то[мо]н[яко]в[а] кавы[ч]к[и]. [Лу]товино[в] [по] [п]риезде сю[да] наверно в[н]ов[ь] [п]одниме[т] [вопр]о[с] [о] вас [в] ЦК. Тем не ме[не]е [пр]е[д]л[а]гаем вам не[ме]д[лен]но всту[пи]ть в отправ[ле]ни[е] своих [о]бязанност[еи].
+> [Со]обща[ю] вам те[к]стуально [по]становление Поли[т]б[юро] кавычки в[вид]у того что в ответ на зап[росы] Ц. К. Л[у]товинов не пре[д]ставил ни[ка]ких серьез[н]ых данны[х] могущих [пос]лужи[ть] [к] отводу Копп[а] назна[чить] Коппа време[н]но пол[номоч]ным политиче[с]ким пре[дст]авителем в Бе[р]лине с вы[деле]нием торгово[и] части [в] [в]е[дени]е [С]то[мо]н[яко]в[а] кавычки. [Лу]товинов [по] [п]риезде сю[да] наверно [в]новь подниме[т] воп[рос] [о] [вас] [в] ЦК. Тем не ме[не]е п[ре]дл[а]гаем вам не[ме]д[лен]но всту[пи]ть в отправ[ле]ни[е] своих [о]бязанност[еи].
 
 ### English Translation (`translation.md`)
 
@@ -34,7 +34,7 @@ Outgoing Moscow SWET radiogram Nr 300 of 29 June 1921 from Deputy Foreign Commis
 
 ## Remaining gaps
 
-- 43 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_3.pdf pp. 61-62 with no parallel NARA M316 or Moscow outgoing copy staged
+- 40 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_3.pdf pp. 61-62 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 

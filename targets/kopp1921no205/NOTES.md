@@ -1,6 +1,6 @@
 # kopp1921no205: Viktor Kopp (relaying Jacob Reich 'Thomas') to Georgy Chicherin / Comintern Moscow, Berlin to Moscow, 9 April 1921: SWET-Latin Radiogram Nr 205 reporting roll-call votes of the VKPD Central Committee on Clara Zetkin's resolution and Paul Levi after the March Action (CAW-WBH I.301.8.660/3 pp. 112-113, catalogue 11259)
 
-Status: read in part (strict cipher-word share `30 / 57 = 52.63%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921_latin/key.tsv` table and 22-column SWET Order `081`; `271 / 286 = 94.8%` exact scored digit pairs).
+Status: read in part (strict cipher-word share `30 / 57 = 52.63%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921_latin/key.tsv` table and 22-column SWET Order `081`; `274 / 287 = 95.5%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -13,7 +13,7 @@ Relayed by Viktor Kopp in Berlin (SWET-Latin Radiogram Nr 205 of 9 April 1921, s
 
 ### Deciphered Text (`reading.md`)
 
-> F[o]rts[etzung]. [Z]e[tkin] sprach schw[ae]cher als i[h]re [Re]solution und zeigte merkliche Tendenzen des Abru[e]ckens von Levi. Kein ein[z]iger Disku[s]s[io]nsredner sprach fu[e]r [C]laras Resol[u]tion. Namentliche Abst[im]mung. Resolut[i]on [C]lara sechs fu[e]r dreiund[v]ierzig gegen drei Enthaltu[n]gen. [Re]solution Zentrale sechsundzwanzig fu[e]r vierzehn gegen ei[n] [Vert]rauen[s]v[o]tum [der] Zentrale neun St[im]menthaltung. Sof[o]rt[i]ge Einberufung Parteitag mit allen gegen elf St[im]men abgelehnt. Bitte Empf[an]g besta[e]tigen Thomas
+> F[o]rts[etzung]. [Z]e[tkin] sprach schw[ae]cher als i[h]re [Re]solution und zeigte merkliche Tendenzen des Abru[e]ckens von Levi. Kein ein[z]iger Disku[s]s[io]nsredner sprach fu[e]r [C]laras Resol[u]tion. Namentliche Abst[im]mung. Resolut[i]on [C]lara sechs fu[e]r dreiund[v]ierzig gegen drei Enthaltu[n]gen. [Re]solution Zentrale sechsundzwanzig fu[e]r vierzehn gegen ei[n] Vertrauen[s]v[o]tum [der] Zentrale neun St[im]menthaltung. Sof[o]rt[i]ge Einberufung Parteitag mit allen gegen elf St[im]men abgelehnt. Bitte Empf[an]g besta[e]tigen Thomas
 
 ### English Translation (`translation.md`)
 

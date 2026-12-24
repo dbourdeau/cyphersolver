@@ -1,6 +1,6 @@
 # kopp1921no130: Viktor Kopp (relaying Starkov and Boris Stomonyakov) to Andrei Lezhava, Berlin to Moscow, 22 March 1921 (repeat intercepted 10 April 1921): SWET Radiogram Nr 130 on Auergesellschaft notification of Schwartz's Moscow electric-lamp factory concession talks (CAW-WBH I.301.8.660/3 pp. 119-120, catalogue 9066)
 
-Status: read in part (strict cipher-word share `59 / 81 = 72.84%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 25-column SWET Order `049a`; `347 / 371 = 93.5%` exact scored digit pairs).
+Status: read in part (strict cipher-word share `60 / 81 = 74.07%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 25-column SWET Order `049a`; `348 / 371 = 93.8%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -13,7 +13,7 @@ Relayed by Viktor Kopp in Berlin (SWET Radiogram Nr 130 of 22 March 1921, Wieder
 
 ### Deciphered Text (`reading.md`)
 
-> Для Лежавы. А[уе]ровское общество сообщило нам следующее. Германское правительство [у]ведомило общество о получении им телеграммы Шварц ведет переговоры [с] советским пр[а]вительством [отн]осительно долгосро[ч]ного договора на постро[и]ку ф[а]брики елек[тр]ических ламп в Москве без затраты [ка]питала с уплатои лицен[з]а [с] каждои ламп[ы]. Проект без об[яз]ательства и оче[н]ь выгоден для нас. Швар[ц] просит снабд[и]ть его формальными полномоч[и]ями при посредс[т]ве министерства иностранных дел. Место переговоров Шварца в теле[г]рамме не указано. Немецкое правительство указ[ы]ва[л]о обществу несомненн[у]ю важ[н]ость вопроса и пре[д]лага[ло] бы дать Шварцу полномочия. Старков Стомоняков
+> Для Лежавы. А[уе]ровское общество сообщило нам следующее. Германское правительство [у]ведомило общество о получении им телеграммы Шварц ведет переговоры [с] советским пр[а]вительством [отн]осительно долгосро[ч]ного договора на постро[и]ку ф[а]брики елек[тр]ических ламп в Москве без затраты капитала с уплатои лицен[з]а [с] каждои ламп[ы]. Проект без об[яз]ательства и оче[н]ь выгоден для нас. Швар[ц] просит снабд[и]ть его формальными полномоч[и]ями при посредс[т]ве министерства иностранных дел. Место переговоров Шварца в теле[г]рамме не указано. Немецкое правительство указ[ы]ва[л]о обществу несомненн[у]ю важ[н]ость вопроса и пре[д]лага[ло] бы дать Шварцу полномочия. Старков Стомоняков
 
 ### English Translation (`translation.md`)
 
@@ -34,7 +34,7 @@ Relayed by Viktor Kopp in Berlin (SWET Radiogram Nr 130 of 22 March 1921, Wieder
 
 ## Remaining gaps
 
-- 22 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_3.pdf pp. 119-120 with no parallel NARA M316 or Moscow outgoing copy staged
+- 21 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_3.pdf pp. 119-120 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 

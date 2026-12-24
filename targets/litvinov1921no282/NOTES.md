@@ -1,6 +1,6 @@
 # litvinov1921no282: Maxim Litvinov to Yuri Lutovinov, Moscow to Berlin, 21 June 1921: SWET Radiogram Nr 282 Repeat (Relay 426 / Nr 3900) rejecting resettlement of Montenegrins to Soviet Russia and visas for delegate Jovicevic (CAW-WBH I.301.8.660/3 p. 63, catalogue 9053)
 
-Status: read in part (strict cipher-word share `17 / 33 = 51.52%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 25-column SWET Order `097`; `119 / 136 = 87.5%` exact scored digit pairs).
+Status: read in part (strict cipher-word share `18 / 33 = 54.55%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 25-column SWET Order `097`; `120 / 136 = 88.2%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -13,7 +13,7 @@ Outgoing Moscow SWET radiogram Nr 282 repeat (wireless nr 426, internal nr 3900 
 
 ### Deciphered Text (`reading.md`)
 
-> Ваша пять д[в]а ше[с]ть. Мы уже несколько [ра]з теле[г]рафи[рова]ли Воро[в]ско[му] что во[п]рос о пе[ре]селении черногорцев [в] Россию око[н]чательно [ре]шен отрицательно. [В]виду етого приез[д] сюда их деле[га]та Иовичевича соверш[е]нно излишен пре[д]ла[га]е[м] п[а]спорта не визи[рова]ть
+> Ваша пять д[в]а ше[с]ть. Мы уже несколько [ра]з теле[г]рафи[рова]ли Воро[в]ско[му] что вопрос о пе[ре]селении черногорцев [в] Россию око[н]чательно [ре]шен отрицательно. [В]виду етого приез[д] сюда их деле[га]та Иовичевича соверш[е]нно излишен пре[д]ла[га]е[м] п[а]спорта не визи[рова]ть
 
 ### English Translation (`translation.md`)
 
@@ -34,7 +34,7 @@ Outgoing Moscow SWET radiogram Nr 282 repeat (wireless nr 426, internal nr 3900 
 
 ## Remaining gaps
 
-- 16 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_3.pdf pp. 63 with no parallel NARA M316 or Moscow outgoing copy staged
+- 15 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_3.pdf pp. 63 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 

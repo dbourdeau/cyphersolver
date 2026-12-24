@@ -1,6 +1,6 @@
 # brodowski1921no570: Stefan Brodowski and Viktor Kopp to Georgy Chicherin and Maxim Litvinov, Berlin to Moscow, 24 June 1921: SWET Radiogram Nr 570 on diplomatic courier Theodor Nette's departure via Reval and visas for Italian delegates Maffi, Riboldi, and Lazzari (CAW-WBH I.301.8.660/3 pp. 89-90, catalogue 9060)
 
-Status: read in part (strict cipher-word share `39 / 51 = 76.47%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 19-column SWET Order `082`; `203 / 215 = 94.4%` exact scored digit pairs).
+Status: read in part (strict cipher-word share `40 / 51 = 78.43%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 19-column SWET Order `082`; `204 / 215 = 94.9%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -13,7 +13,7 @@ Two-part Berlin-to-Moscow SWET radiogram Nr 570 of 24 June 1921: (1) Stefan Brod
 
 ### Deciphered Text (`reading.md`)
 
-> Для Чичерина. Ваш номер два девять нуль дробь три сем[ь] [тр]и два Делибеи уеха[л] восемнадца[то]го с дипкурьером Нетте через Ревель. Бродовскии. Абзац. [Ли]твинову. Ваш номе[р] два сем[ь] сем[ь] дробь три шесть три четыре от девят[н]адцатого июня итальянцы Ма[ф]фи запятая Рибольди и Лазари [по]лучили уже [гр]у[п]п[ов]ы[е] визы и вые[х]али в Москву. Копп.
+> Для Чичерина. Ваш номер два девять нуль дробь три сем[ь] три два Делибеи уеха[л] восемнадца[то]го с дипкурьером Нетте через Ревель. Бродовскии. Абзац. [Ли]твинову. Ваш номе[р] два сем[ь] сем[ь] дробь три шесть три четыре от девят[н]адцатого июня итальянцы Ма[ф]фи запятая Рибольди и Лазари [по]лучили уже [гр]у[п]п[ов]ы[е] визы и вые[х]али в Москву. Копп.
 
 ### English Translation (`translation.md`)
 
@@ -33,7 +33,7 @@ Two-part Berlin-to-Moscow SWET radiogram Nr 570 of 24 June 1921: (1) Stefan Brod
 
 ## Remaining gaps
 
-- 12 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_3.pdf pp. 89-90 with no parallel NARA M316 or Moscow outgoing copy staged
+- 11 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_3.pdf pp. 89-90 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 

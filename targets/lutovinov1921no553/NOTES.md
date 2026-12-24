@@ -1,4 +1,4 @@
-# lutovinov1921no553: Yuri Lutovinov (relaying Karl Schroeder and Jacob Reich 'Thomas') to Adolf Kobetsky, Grigory Zinoviev, Karl Radek, and Maxim Litvinov, Berlin to Moscow, 21 June 1921: SWET-Latin Radiogram Nr 553 on KAPD and Italian PSI delegates to the Third Comintern Congress (CAW-WBH I.301.8.660/3 pp. 21-22, catalogue 9043)
+# lutovinov1921no553: Yuri Lutovinov (relaying Karl Schroeder and Jacob Reich 'Thomas') to Mikhail Kobetsky, Grigory Zinoviev, Karl Radek, and Maxim Litvinov, Berlin to Moscow, 21 June 1921: SWET-Latin Radiogram Nr 553 on KAPD and Italian PSI delegates to the Third Comintern Congress (CAW-WBH I.301.8.660/3 pp. 21-22, catalogue 9043)
 
 Status: read in part (strict cipher-word share `59 / 72 = 81.94%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921_latin/key.tsv` table and 25-column SWET Order `049a`; `317 / 320 = 99.1%` exact scored digit pairs).
 
@@ -9,7 +9,7 @@ Recorded in `Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw)
 - **Clear heading / docket:** `berlin rpt nr 246. 4753. 22 6. 2130 pm - tschitscherin moskau - funkspruch nr 553. vom 21. juni 1921. swet. (p021 top-right pencil: '300', bottom-right: '224'; p022 top-right: '301'; signature at end: 'lutowinow. / Magdziarz plut.')`
 - **Dual SWET decimal indicators:** early `6544914380`, late `3095092869` (`660` payload digits = `330` digit pairs, terminal zero fill `0`).
 
-Three-part Berlin-to-Moscow SWET-Latin radiogram Nr 553 of 21 June 1921 signed by Yuri Lutovinov: (1) Karl Schroeder (KAPD Managing Executive Committee) notifies Adolf Kobetsky of special mandates for KAPD delegates Alexander Schwab, Louis, and Jan Appel to the Third Comintern Congress; (2) 'Thomas' (Jacob Reich) informs Zinoviev, Radek, and Kobetsky of the arrival in Berlin of Italian Socialist Party (PSI) delegates Fabrizio Maffi, Ezio Riboldi, and Costantino Lazzari; and (3) Lutovinov confirms in Latin-transliterated Russian receipt of Moscow No. 13441 of 20 June for Maxim Litvinov.
+Three-part Berlin-to-Moscow SWET-Latin radiogram Nr 553 of 21 June 1921 signed by Yuri Lutovinov: (1) Karl Schroeder (KAPD Managing Executive Committee) notifies Mikhail Kobetsky of special mandates for KAPD delegates Alexander Schwab, Louis, and Jan Appel to the Third Comintern Congress; (2) 'Thomas' (Jacob Reich) informs Zinoviev, Radek, and Kobetsky of the arrival in Berlin of Italian Socialist Party (PSI) delegates Fabrizio Maffi, Ezio Riboldi, and Costantino Lazzari; and (3) Lutovinov confirms in Latin-transliterated Russian receipt of Moscow No. 13441 of 20 June for Maxim Litvinov.
 
 ### Deciphered Text (`reading.md`)
 

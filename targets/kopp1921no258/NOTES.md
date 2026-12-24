@@ -1,6 +1,6 @@
-# kopp1921no258: Viktor Kopp to Grigory Zinoviev, Adolf Kobetsky, and Karl Radek, Berlin to Moscow, 19 April 1921: SWET Radiogram Nr 258 relaying American Bureau New York reports on unification of the Communist Party of America and United Communist Party (CAW-WBH I.301.8.660/3 pp. 135-137, catalogue 9067)
+# kopp1921no258: Viktor Kopp to Grigory Zinoviev, Mikhail Kobetsky, and Karl Radek, Berlin to Moscow, 19 April 1921: SWET Radiogram Nr 258 relaying American Bureau New York reports on unification of the Communist Party of America and United Communist Party (CAW-WBH I.301.8.660/3 pp. 135-137, catalogue 9067)
 
-Status: read in part (strict cipher-word share `85 / 99 = 85.86%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 30-column SWET Order `007`; `392 / 407 = 96.3%` exact scored digit pairs).
+Status: read in part (strict cipher-word share `87 / 99 = 87.88%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 30-column SWET Order `007`; `395 / 407 = 97.1%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -9,11 +9,11 @@ Recorded in `Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw)
 - **Clear heading / docket:** `p135 [I. 414, blue 3151/3157]: Radjotelegram. z poz do msp, odebrano dnia 22. 4. 1921 09 godz. 25 min. przez Heidrich, przep. Zymarski. Text header: 'nr 289 berlin w 185 - tschitscherin moskau - funkspruch nr 258 vom 19 april 1921 - swet'. p136 [II. 415, blue 3151/3157]: ciąg dalszy. p137 [III. 416, blue 3151/3157]: ciąg dalszy. Trailer on p137 L2: '- kopp - ar -'.`
 - **Dual SWET decimal indicators:** early `3783716064`, late `3943427857` (`814` payload digits = `407` digit pairs, terminal zero fill `1`).
 
-Relayed via Viktor Kopp in Berlin (SWET Radiogram Nr 258 of 19 April 1921) to Comintern leaders Grigory Zinoviev, Adolf Kobetsky, and Karl Radek: transmits an urgent transatlantic cable from the Comintern's American Agency/Bureau in New York ahead of the May 1921 Woodstock unity convention, reporting that the United Communist Party (UCP) accepted the full unification plan while the Communist Party of America (CPA) accepted only convention parity and protested to Moscow that the Bureau exceeded its mandate, requesting immediate telegraphic ECCI endorsement.
+Relayed via Viktor Kopp in Berlin (SWET Radiogram Nr 258 of 19 April 1921) to Comintern leaders Grigory Zinoviev, Mikhail Kobetsky, and Karl Radek: transmits an urgent transatlantic cable from the Comintern's American Agency/Bureau in New York ahead of the May 1921 Woodstock unity convention, reporting that the United Communist Party (UCP) accepted the full unification plan while the Communist Party of America (CPA) accepted only convention parity and protested to Moscow that the Bureau exceeded its mandate, requesting immediate telegraphic ECCI endorsement.
 
 ### Deciphered Text (`reading.md`)
 
-> З[и]новьеву. Кобецкому. Радеку. [Я] послал вам два доклада и о[д]ну телеграмму относительно обед[и]нения п[а]ртии в Соед. Штат. Другая телеграмма от [А]мериканского бюро в Нью Иорке извещает меня что Коммунистическая пар[ти]я приняла часть плана обединения касающуюся равного представительства пар[т]ии на обе[д]и[не]нном конгрессе. Краине необходимо чтобы наш план был приня[т] целиком. Обединенная ком. партия прин[я]ла етот план Ком. же партия обратилась к вам с протестом что бюро вышло из границ прав данных ему вами. Я получил по кабелю инструкции запросить вашего одобрения нашему п[ла]ну по телеграфу так чтобы ваш ответ можно было протелег[ра]фировать в Нью Иорк [е]то ускорит обединение про[д] след.
+> З[и]новьеву. Кобецкому. Радеку. [Я] послал вам два доклада и о[д]ну телеграмму относительно обединения п[а]ртии в Соед. Штат. Другая телеграмма от [А]мериканского бюро в Нью Иорке извещает меня что Коммунистическая пар[ти]я приняла часть плана обединения касающуюся равного представительства пар[т]ии на обе[д]иненном конгрессе. Краине необходимо чтобы наш план был принят целиком. Обединенная ком. партия прин[я]ла етот план Ком. же партия обратилась к вам с протестом что бюро вышло из границ прав данных ему вами. Я получил по кабелю инструкции запросить вашего одобрения нашему п[ла]ну по телеграфу так чтобы ваш ответ можно было протелег[ра]фировать в Нью Иорк [е]то ускорит обединение про[д] след.
 
 ### English Translation (`translation.md`)
 
@@ -34,7 +34,7 @@ Relayed via Viktor Kopp in Berlin (SWET Radiogram Nr 258 of 19 April 1921) to Co
 
 ## Remaining gaps
 
-- 14 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_3.pdf pp. 135-137 with no parallel NARA M316 or Moscow outgoing copy staged
+- 12 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness Polish intercept sheet - blocker: illegible; Single-witness Polish radio-intercept copy in I_301_8_660_3.pdf pp. 135-137 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 
