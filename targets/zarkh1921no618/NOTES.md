@@ -1,6 +1,6 @@
 # zarkh1921no618: Zarkh and Jacob Reich ('Thomas') via Viktor Kopp to Moscow NKID and Mikhail Kobetsky, Berlin to Moscow, 8 July 1921: Bilingual SWET Radiogram Nr 618 on Sonnenbrenner airfield searchlight samples and Comintern delegation notices (CAW-WBH I.301.8.660/2 p. 65, catalogue 6343)
 
-Status: read in part (strict cipher-word share `33 / 41 = 80.49%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `22`-column SWET Order `098` permutation `[8, 20, 17, 10, 13, 3, 4, 18, 15, 7, 5, 2, 6, 14, 0, 19, 16, 1, 11, 12, 9, 21]`; `244 / 252 = 96.8%` exact scored digit pairs).
+Status: read in part (strict cipher-word share `41 / 64 = 64.1%` on `docs/_replay.py --check` with `0.0%` unmarked differences across both halves — Russian `L01`: `25 / 33 = 75.8%` using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv`, German `L02`: `16 / 31 = 51.6%` using frozen `targets/swet1921_latin/key.tsv`, both under `22`-column SWET Order `098` permutation `[8, 20, 17, 10, 13, 3, 4, 18, 15, 7, 5, 2, 6, 14, 0, 19, 16, 1, 11, 12, 9, 21]`; `236 / 253 = 93.3%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -13,7 +13,9 @@ Bilingual single-grid SWET Radiogram Nr 618 of 8 July 1921 from Viktor Kopp's Be
 
 ### Deciphered Text (`reading.md`)
 
-> Ва[ш] номер один дев[я]ть шесть шесть дробь три девять семь один от второго июля. [С]онненбреннеры Крача куплены как об[р]азцы. Ето прожек[то]ры для освещения [а]еродромов. Номер один девять четыре [н]о[ль]. Зарх абзац по не[ме]цки цуаннмывеьтедеповеинтибетемынато щемымцребыщвачменыпитезасьягощанмломытащцсщцвя мывтьсабаннысасаумиумтещеьмбыобтода бсалецуаннмыток темудобеанзачевете вачедоотщликанбеми ватемытитеюватекова упицвыкиьтьночтодащебса
+> Ва[ш] номер один дев[я]ть шесть шесть дробь три девять семь один от второго июля. [С]онненбреннеры Крача куплены как об[р]азцы. Ето прожек[то]ры для освещения [а]еродромов. Номер один девять четыре [н]о[ль]. Зарх абзац по не[ме]цки
+>
+> [An] Kobecki deutsche Delegation. [Be]zirk Muenchen bi[t]tet Frau Eisenber[ge]r wegen Krankhei[t] ihres Ma[n]nes so[f]ort zurue[ck]. Th[o]mas an Kobecki. D[mi]trowa befindet [si]ch in Wien und beab[si]chtigt nicht nach [M]o[s]kau [z]u reisen. Th[o]mas
 
 ### English Translation (`translation.md`)
 
@@ -30,11 +32,11 @@ Bilingual single-grid SWET Radiogram Nr 618 of 8 July 1921 from Viktor Kopp's Be
 ## Transcription doubts
 
 - Block 1 (`00025..00050`) has `24` body groups (`1` dropped group before `00050`), while counter `00100` at raw index 96 was inserted `6` groups early (`19 + 15 = 34 = 25 + 9` groups across the final two blocks, matching both early and late `520`-digit indicators with zero missing groups in Blocks 2–4) — read: as inked on Polish intercept sheet (bracketed in `reading.md`); checked: image, decode.
-- Because the dispatch switches from `swet1921/key.tsv` (Russian) to `swet1921_latin/key.tsv` (German) mid-grid after `абзац по немецки`, `replay.py` scores the Russian primary table verbatim while `NOTES.md` and `translation.md` document the exact SWET-Latin decoding of Thomas's German Comintern notices — read: as inked on Polish intercept sheet (bracketed in `reading.md`); checked: image, decode.
+- Because the dispatch switches from `swet1921/key.tsv` (Russian, pairs `0..126`, `L01`) to `swet1921_latin/key.tsv` (German, pairs `127..259`, `L02`) mid-grid after `абзац по немецки`, `replay.py` scores `L01` against `key.tsv` (`25 / 33 = 75.8%` exact) and `L02` against `../swet1921_latin/key.tsv` (`16 / 31 = 51.6%` exact), giving `41 / 64 = 64.1%` exact words (`236 / 253 = 93.3%` exact scored digit pairs) with `0` unmarked differences — read: as inked on Polish intercept sheet (bracketed in `reading.md`); checked: image, decode.
 
 ## Remaining gaps
 
-- 8 bracketed word(s) affected by single-digit wireless reception slips, dropped groups, or mid-grid table transition in Polish intercept sheet - blocker: illegible; Polish radio-intercept copy in I_301_8_660_2.pdf pp. 65 with no parallel NARA M316 or Moscow outgoing copy staged
+- 23 bracketed word(s) (`8` in Russian `L01`, `15` in German `L02`) affected by single-digit wireless reception slips or the dropped group in Block 1 on the Polish intercept sheet - blocker: illegible; Polish radio-intercept copy in I_301_8_660_2.pdf pp. 65 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 

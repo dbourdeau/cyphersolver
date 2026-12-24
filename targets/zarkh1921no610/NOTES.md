@@ -1,6 +1,6 @@
 # zarkh1921no610: Zarkh and Rubinstein (via Viktor Kopp) to Andrey Lezhava, Narkomzdrav, and Boris Stomoniakov, Berlin to Moscow, 6 July 1921: SWET Radiogram Nr 610 on surgical needles procurement and Chinese banknote quotations (CAW-WBH I.301.8.660/2 pp. 28, 31, catalogue 8996)
 
-Status: read in part (strict cipher-word share `60 / 72 = 83.33%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `29`-column SWET Order `010` permutation `[11, 14, 19, 26, 16, 3, 8, 15, 23, 9, 17, 20, 12, 6, 13, 10, 2, 21, 5, 22, 28, 0, 1, 25, 18, 24, 7, 27, 4]`; `287 / 299 = 96.0%` exact scored digit pairs).
+Status: read in part (strict cipher-word share `64 / 72 = 88.89%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `29`-column SWET Order `010` permutation `[11, 14, 19, 26, 16, 3, 8, 15, 23, 9, 17, 20, 12, 6, 13, 10, 2, 21, 5, 22, 28, 0, 1, 25, 18, 24, 7, 27, 4]`; `293 / 299 = 98.0%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -13,7 +13,7 @@ Two-part Berlin-to-Moscow SWET Radiogram Nr 610 of 6 July 1921 signed by Zarkh (
 
 ### Deciphered Text (`reading.md`)
 
-> Д[л]я Лежавы. Копия Нар[ко]мздраву. Наряд один [де]вять н[о]ль тире пять семь иглы ваша шифровка от второго июля. Приступили к немедленнои закупке вышлем пе[р]вым курь[е]ро[м]. Шестого июля. Номер [о]дин восемь восемь дробь а. [А]бзац. Стомонякову. [К]итаики с номерами до [п]ятидесяти тысяч проданы быть не могут. Остальные по цене пятьсот пятьдесят до пятьсот семьдесят пять процентов н[о]минальнои [ст]оимости при курсе фунта двадцать марок сорок пфеннигов Рубинштеин. Шест[о]го июля номер один восемь [де]вя[ть] а. Зарх
+> Д[л]я Лежавы. Копия Нар[ко]мздраву. Наряд один [де]вять ноль тире пять семь иглы ваша шифровка от второго июля. Приступили к немедленнои закупке вышлем первым курь[е]ром. Шестого июля. Номер один восемь восемь дробь а. [А]бзац. Стомонякову. [К]итаики с номерами до [п]ятидесяти тысяч проданы быть не могут. Остальные по цене пятьсот пятьдесят до пятьсот семьдесят пять процентов номинальнои [ст]оимости при курсе фунта двадцать марок сорок пфеннигов Рубинштеин. Шестого июля номер один восемь [де]вя[ть] а. Зарх
 
 ### English Translation (`translation.md`)
 
@@ -31,10 +31,11 @@ Two-part Berlin-to-Moscow SWET Radiogram Nr 610 of 6 July 1921 signed by Zarkh (
 
 - On repeat copy `rpt nr 58` (PDF p. 31), Block 2 contains an aborted partial repeat `47563 115??` (`58–59`) immediately before `47563 11485` (`60–61`), and omits group `70677` before index 74 (preserved intact on the p. 28 partial intercept `Nr 57`) — read: as inked on Polish intercept sheet (bracketed in `reading.md`); checked: image, decode.
 - Both early (`010`, `608`) and late (`608`, `010`) decimal indicators match 29-column Order `010` and `608` payload digits (`304` pairs, terminal zero fill `2` from `50800`) — read: as inked on Polish intercept sheet (bracketed in `reading.md`); checked: image, decode.
+- Group `35458` is kept verbatim in `transcription.txt` because the archival Polish intercept sheet shows those digits — read: as inked on Polish intercept sheet; checked: image.
 
 ## Remaining gaps
 
-- 12 bracketed word(s) affected by single-digit wireless reception slips, dropped groups, or mid-grid table transition in Polish intercept sheet - blocker: illegible; Polish radio-intercept copy in I_301_8_660_2.pdf pp. 28,31 with no parallel NARA M316 or Moscow outgoing copy staged
+- 8 bracketed word(s) affected by single-digit wireless reception slips, dropped groups, or mid-grid table transition in Polish intercept sheet - blocker: illegible; Polish radio-intercept copy in I_301_8_660_2.pdf pp. 28,31 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 

@@ -107,7 +107,7 @@
     {
       "date": "2026-12-22",
       "kind": "sibling key",
-      "what": "Deciphered 520 payload digits via 22-column SWET Order 098 permutation [8, 20, 17, 10, 13, 3, 4, 18, 15, 7, 5, 2, 6, 14, 0, 19, 16, 1, 11, 12, 9, 21] and Craig Vander Galien's unchanged targets/swet1921/key.tsv table, recovering 33/41 exact words (80.49%) and 244/252 exact scored pairs (96.8%).",
+      "what": "Deciphered 520 payload digits via 22-column SWET Order 098 permutation [8, 20, 17, 10, 13, 3, 4, 18, 15, 7, 5, 2, 6, 14, 0, 19, 16, 1, 11, 12, 9, 21] using Craig Vander Galien's unchanged targets/swet1921/key.tsv (L01 Russian: 25/33 exact) and targets/swet1921_latin/key.tsv (L02 German: 16/31 exact), recovering 41/64 exact words (64.1%) and 236/253 exact scored pairs (93.3%).",
       "result": "worked",
       "technique": [
         "key-structure hypothesis"
@@ -127,7 +127,7 @@
     "class": "read in part",
     "key": "not applicable",
     "method": "read with known key",
-    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 22-column SWET Order 098 permutation [8, 20, 17, 10, 13, 3, 4, 18, 15, 7, 5, 2, 6, 14, 0, 19, 16, 1, 11, 12, 9, 21]; 33 of 41 cipher words are exact (80.49%, 244/252 scored pairs exact = 96.8%, 0.0% unmarked differences).",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv (L01 Russian: 25/33 exact) and targets/swet1921_latin/key.tsv (L02 German: 16/31 exact) unchanged together with 22-column SWET Order 098 permutation [8, 20, 17, 10, 13, 3, 4, 18, 15, 7, 5, 2, 6, 14, 0, 19, 16, 1, 11, 12, 9, 21]; 41 of 64 cipher words are exact (64.1%, 236/253 scored pairs exact = 93.3%, 0.0% unmarked differences).",
     "contribution": [
       "transcription",
       "sender or date identified"
@@ -142,7 +142,7 @@
     "validation": {
       "date": "2026-12-22",
       "verdict": "pass",
-      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (33/41 exact words = 80.5%, 244/252 exact pairs = 96.8%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 3.58 / 4.63 / 4.61, 0/5000 exceedances)."
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (41/64 exact words = 64.1% [Russian L01 25/33 + German L02 16/31], 236/253 exact pairs = 93.3%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 3.58 / 4.63 / 4.61, 0/5000 exceedances)."
     },
     "credits": [
       {
@@ -170,15 +170,15 @@
     ],
     "gaps": [
       {
-        "item": "8 bracketed word(s) affected by single-digit wireless reception slips, dropped groups, or mid-grid table transition in Polish intercept sheet",
+        "item": "23 bracketed word(s) (8 in Russian L01, 15 in German L02) affected by single-digit wireless reception slips or the dropped group in Block 1 on the Polish intercept sheet",
         "blocker": "illegible",
         "detail": "Polish radio-intercept copy in I_301_8_660_2.pdf pp. 65 with no parallel NARA M316 or Moscow outgoing copy staged"
       }
     ],
-    "fraction_read": 0.8049,
+    "fraction_read": 0.6406,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 22-column Order 098: 33 of 41 cipher words exact (80.49%), 8 marked, 0 unread, 0 unmarked (244/252 scored pairs exact = 96.8%).",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv (L01 Russian: 25/33) and targets/swet1921_latin/key.tsv (L02 German: 16/31) with 22-column Order 098: 41 of 64 cipher words exact (64.1%), 23 marked, 0 unread, 0 unmarked (236/253 scored pairs exact = 93.3%).",
     "key_file": [
       "key.tsv",
       "key.json"
@@ -195,9 +195,9 @@
         "translation": "translation.md",
         "language": "Russian",
         "state": "read in part",
-        "read_share": 0.804878,
-        "cipher_words": 41,
-        "holes": 8,
+        "read_share": 0.640625,
+        "cipher_words": 64,
+        "holes": 23,
         "summary": "Bilingual single-grid SWET Radiogram Nr 618 of 8 July 1921 from Viktor Kopp's Berlin mission (22-column Order `098`, `520` payload digits): the first half (in `swet1921/key.tsv` Russian, signed Zarkh, internal Nr 1940 replying to Moscow Nr 1966/3971 of 2 July) reports purchasing Krach 'Sonnenbrenner' airfield illumination searchlights as samples, explicitly announcing `абзац по немецки` ('paragraph in German'), after which the second half switches mid-grid to `swet1921_latin/key.tsv` German for two Comintern messages from 'Thomas' (Jacob Reich) to Mikhail Kobetsky regarding Mrs. Eisenberger (Munich) and Dmitrova (Vienna)."
       }
     ]

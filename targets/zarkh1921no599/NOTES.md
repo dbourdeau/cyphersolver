@@ -1,6 +1,6 @@
 # zarkh1921no599: Zarkh (via Viktor Kopp) to Andrey Lezhava and Boris Stomoniakov, Berlin to Moscow, 4 July 1921: SWET Radiogram Nr 599 on illicit sales of Soviet santonin in Reval, Riga, and Stockholm depressing export prices (CAW-WBH I.301.8.660/2 pp. 38-39, catalogue 9001)
 
-Status: read in part (strict cipher-word share `27 / 52 = 51.92%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `26`-column SWET Order `011` permutation `[4, 12, 19, 23, 25, 10, 0, 14, 21, 1, 15, 7, 18, 24, 3, 11, 8, 9, 22, 6, 17, 16, 2, 5, 13, 20]`; `184 / 221 = 83.3%` exact scored digit pairs).
+Status: read in part (strict cipher-word share `28 / 52 = 53.85%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `26`-column SWET Order `011` permutation `[4, 12, 19, 23, 25, 10, 0, 14, 21, 1, 15, 7, 18, 24, 3, 11, 8, 9, 22, 6, 17, 16, 2, 5, 13, 20]`; `188 / 221 = 85.1%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -13,7 +13,7 @@ Berlin-to-Moscow SWET Radiogram Nr 599 of 4 July 1921 (internal Berlin Vneshtorg
 
 ### Deciphered Text (`reading.md`)
 
-> Для [Ле]жавы копия Стомон[я]ко[в]у. [По] имеющимся достовер[ны]м сведениям в Ревеле [и] Риге [п]родается [р]е[г]улярно наш сантонин. В Стокголь[м]е тоже по[лу]чаю[т] рег[у]лярн[о] сантонин из Ревеля. Ето пони[ж]ает цены исключает во[з]можность правильнои выгод[но]и продажи [т]о[вара] [з]а[гр]а[ниц]е[и]. Предпо[ла]гаем [си]стема[т]ичес[ко]е [х]ищение с на[ших] складов просим принять срочн[ы]е [м]еры второг[о] ию[л]я нр сто восем[ьдеся]т [три] а Зарх
+> Для [Ле]жавы копия Стомон[я]ко[в]у. [По] имеющимся достовер[ны]м сведениям в Ревеле [и] Риге [п]родается [р]е[г]улярно наш сантонин. В Стокгольме тоже получаю[т] рег[у]лярн[о] сантонин из Ревеля. Ето пони[ж]ает цены исключает во[з]можность правильнои выгод[но]и продажи [т]о[вара] [з]а[гр]а[ниц]е[и]. Предпо[ла]гаем [си]стематичес[ко]е [х]ищение с на[ших] складов просим принять срочн[ы]е [м]еры второг[о] ию[л]я нр сто восем[ьдеся]т [три] а Зарх
 
 ### English Translation (`translation.md`)
 
@@ -34,7 +34,7 @@ Berlin-to-Moscow SWET Radiogram Nr 599 of 4 July 1921 (internal Berlin Vneshtorg
 
 ## Remaining gaps
 
-- 25 bracketed word(s) affected by single-digit wireless reception slips, dropped groups, or mid-grid table transition in Polish intercept sheet - blocker: illegible; Polish radio-intercept copy in I_301_8_660_2.pdf pp. 38-39 with no parallel NARA M316 or Moscow outgoing copy staged
+- 24 bracketed word(s) affected by single-digit wireless reception slips, dropped groups, or mid-grid table transition in Polish intercept sheet - blocker: illegible; Polish radio-intercept copy in I_301_8_660_2.pdf pp. 38-39 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 

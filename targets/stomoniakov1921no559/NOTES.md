@@ -1,6 +1,6 @@
 # stomoniakov1921no559: Boris Stomoniakov (via Berlin Mission) to Andrey Lezhava and Stanislav Mogilevsky, Berlin to Moscow, 23 June 1921: SWET Radiogram Nr 559 on founding the Russo-German Transport Company with HAPAG (Hamburg-America Line) for a bilateral freight monopoly (CAW-WBH I.301.8.660/2 pp. 102-103, catalogue 9155)
 
-Status: read in part (strict cipher-word share `30 / 88 = 34.09%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `26`-column SWET Order `045` permutation `[18, 25, 3, 2, 15, 12, 19, 24, 8, 6, 9, 14, 16, 21, 23, 5, 13, 20, 1, 17, 22, 0, 10, 11, 7, 4]`; `260 / 319 = 81.5%` exact scored digit pairs).
+Status: read in part (strict cipher-word share `31 / 88 = 35.23%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `26`-column SWET Order `045` permutation `[18, 25, 3, 2, 15, 12, 19, 24, 8, 6, 9, 14, 16, 21, 23, 5, 13, 20, 1, 17, 22, 0, 10, 11, 7, 4]`; `261 / 319 = 81.8%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -13,7 +13,7 @@ Three-part Berlin-to-Moscow SWET Radiogram Nr 559 of 23 June 1921 (26-column Ord
 
 ### Deciphered Text (`reading.md`)
 
-> Д[л]я Лежавы. [Р]усс[ко] Г[е]рманское Тран[спо]р[т]но[е] Общество основа[но] [сов]местно с Гамбург [Аме]р[ика]н[скои] [Ли]ни[е]и [с] [со]г[ла]сия полпреда для [мон]о[по]л[ии] все[х] наших [т]ра[н]спортов между Ро[с]си[е]и и Германиеи в [об]о[и]х направлени[я]х. [У]с[ло]вия для нас [вы]год[ны]е [в] управлении общест[во]м [и] при решени[и] все[х] во[п]росов мы имеем реша[ю]щ[ии] голос. Высылаю [до]г[ов]о[р] первым ку[рь]еро[м] и[ли] [п]ривезу [с]ам но[ме]р один шест[ь] тр[и] [а] Стомон[я]ко[в]. А[б]за[ц] [в] шифротдел ко[пи]и [но]меров четыре [де]вя[ть] но[ль] четыре девя[ть] пя[ть] п[я]ть ноль во[с]емь [п]ять [ст]о о[д]ин пять о[д]ин во[семь] пять од[ин] де[в]ять с [ку]рь[еро]м. А[б]зац [но]ме[р] пя[ть] п[я]ть восе[м]ь [пе]ре[да]ется [Мог]илевскому
+> Д[л]я Лежавы. [Р]усс[ко] Г[е]рманское Тран[спо]р[т]но[е] Общество основа[но] [сов]местно с Гамбург [Аме]р[ика]н[скои] [Ли]ни[е]и [с] [со]г[ла]сия полпреда для [мон]о[по]л[ии] все[х] наших [т]ра[н]спортов между Ро[с]си[е]и и Германиеи в [об]о[и]х направлени[я]х. [У]с[ло]вия для нас [вы]год[ны]е [в] управлении общест[во]м [и] при решени[и] все[х] во[п]росов мы имеем реша[ю]щ[ии] голос. Высылаю [до]г[ов]о[р] первым ку[рь]еро[м] и[ли] [п]ривезу [с]ам но[ме]р один шест[ь] тр[и] а Стомон[я]ко[в]. А[б]за[ц] [в] шифротдел ко[пи]и [но]меров четыре [де]вя[ть] но[ль] четыре девя[ть] пя[ть] п[я]ть ноль во[с]емь [п]ять [ст]о о[д]ин пять о[д]ин во[семь] пять од[ин] де[в]ять с [ку]рь[еро]м. А[б]зац [но]ме[р] пя[ть] п[я]ть восе[м]ь [пе]ре[да]ется [Мог]илевскому
 
 ### English Translation (`translation.md`)
 
@@ -34,7 +34,7 @@ Three-part Berlin-to-Moscow SWET Radiogram Nr 559 of 23 June 1921 (26-column Ord
 
 ## Remaining gaps
 
-- 58 bracketed word(s) affected by single-digit wireless reception slips, dropped groups, or mid-grid table transition in Polish intercept sheet - blocker: illegible; Polish radio-intercept copy in I_301_8_660_2.pdf pp. 102-103 with no parallel NARA M316 or Moscow outgoing copy staged
+- 57 bracketed word(s) affected by single-digit wireless reception slips, dropped groups, or mid-grid table transition in Polish intercept sheet - blocker: illegible; Polish radio-intercept copy in I_301_8_660_2.pdf pp. 102-103 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 

@@ -107,7 +107,7 @@
     {
       "date": "2026-12-22",
       "kind": "sibling key",
-      "what": "Deciphered 842 payload digits via 30-column SWET Order 050 permutation [15, 0, 11, 4, 12, 21, 6, 29, 13, 28, 9, 16, 26, 19, 23, 3, 22, 1, 2, 5, 14, 18, 20, 25, 27, 17, 7, 8, 10, 24] and Craig Vander Galien's unchanged targets/swet1921/key.tsv table, recovering 89/97 exact words (91.75%) and 413/421 exact scored pairs (98.1%).",
+      "what": "Deciphered 842 payload digits via 30-column SWET Order 050 permutation [15, 0, 11, 4, 12, 21, 6, 29, 13, 28, 9, 16, 26, 19, 23, 3, 22, 1, 2, 5, 14, 18, 20, 25, 27, 17, 7, 8, 10, 24] and Craig Vander Galien's unchanged targets/swet1921/key.tsv table, recovering 90/97 exact words (92.78%) and 414/421 exact scored pairs (98.3%).",
       "result": "worked",
       "technique": [
         "key-structure hypothesis"
@@ -127,7 +127,7 @@
     "class": "read in part",
     "key": "not applicable",
     "method": "read with known key",
-    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 30-column SWET Order 050 permutation [15, 0, 11, 4, 12, 21, 6, 29, 13, 28, 9, 16, 26, 19, 23, 3, 22, 1, 2, 5, 14, 18, 20, 25, 27, 17, 7, 8, 10, 24]; 89 of 97 cipher words are exact (91.75%, 413/421 scored pairs exact = 98.1%, 0.0% unmarked differences).",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 30-column SWET Order 050 permutation [15, 0, 11, 4, 12, 21, 6, 29, 13, 28, 9, 16, 26, 19, 23, 3, 22, 1, 2, 5, 14, 18, 20, 25, 27, 17, 7, 8, 10, 24]; 90 of 97 cipher words are exact (92.78%, 414/421 scored pairs exact = 98.3%, 0.0% unmarked differences).",
     "contribution": [
       "transcription",
       "sender or date identified"
@@ -142,7 +142,7 @@
     "validation": {
       "date": "2026-12-22",
       "verdict": "pass",
-      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (89/97 exact words = 91.8%, 413/421 exact pairs = 98.1%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 9.18 / 14.98 / 15.03, 0/5000 exceedances)."
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (90/97 exact words = 92.8%, 414/421 exact pairs = 98.3%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 9.18 / 14.98 / 15.03, 0/5000 exceedances)."
     },
     "credits": [
       {
@@ -176,7 +176,7 @@
     ],
     "gaps": [
       {
-        "item": "8 bracketed word(s) affected by single-digit wireless reception slips, dropped groups, or mid-grid table transition in Polish intercept sheet",
+        "item": "7 bracketed word(s) affected by single-digit wireless reception slips, dropped groups, or mid-grid table transition in Polish intercept sheet",
         "blocker": "illegible",
         "detail": "Polish radio-intercept copy in I_301_8_660_2.pdf pp. 30 with no parallel NARA M316 or Moscow outgoing copy staged"
       }
@@ -184,7 +184,7 @@
     "fraction_read": 0.9278,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 30-column Order 050: 89 of 97 cipher words exact (91.75%), 8 marked, 0 unread, 0 unmarked (413/421 scored pairs exact = 98.1%).",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 30-column Order 050: 90 of 97 cipher words exact (92.78%), 7 marked, 0 unread, 0 unmarked (414/421 scored pairs exact = 98.3%).",
     "key_file": [
       "key.tsv",
       "key.json"

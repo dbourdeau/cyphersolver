@@ -1,6 +1,6 @@
 # stomoniakov1921no226: Boris Stomoniakov (via Viktor Kopp) to Andrey Lezhava, Berlin to Moscow, 13 April 1921: SWET Radiogram Nr 226 on the German paper-market crisis and preventing competing Soviet trade missions from inflating prices (CAW-WBH I.301.8.660/3 pp. 128-129, catalogue 9199)
 
-Status: read in part (strict cipher-word share `58 / 77 = 75.32%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `24`-column SWET Order `060` permutation `[5, 7, 21, 14, 1, 11, 12, 18, 20, 0, 10, 13, 15, 17, 19, 16, 4, 2, 8, 3, 23, 6, 9, 22]`; `351 / 374 = 93.9%` exact scored digit pairs).
+Status: read in part (strict cipher-word share `59 / 77 = 76.62%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `24`-column SWET Order `060` permutation `[5, 7, 21, 14, 1, 11, 12, 18, 20, 0, 10, 13, 15, 17, 19, 16, 4, 2, 8, 3, 23, 6, 9, 22]`; `352 / 374 = 94.1%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -13,7 +13,7 @@ Relayed via Viktor Kopp in Berlin (SWET Radiogram Nr 226 of 13 April 1921) from 
 
 ### Deciphered Text (`reading.md`)
 
-> Лежаве лично вследствие острого кризиса на германском бу[мажно]м рынке разсчитываю п[о]луч[и]ть бу[ма]гу при большом заказе [де]шевле указанных цен. За последнее время ге[р]манские бумажные фабрики засыпаю[т]ся запросами из заграницы главно Шве[ц]ии на большие количества бумаг[и] для Росии. Прошу настоятельно [ва]ших самых енергичных распоряжени[и] чтобы наши другие торговые миссии не запраши[ва]ли ни прямо ни косвенно герман[с]ких това[ро]в. Если вами запрашивается бумага Финл[янд]ии Швеции или Естляндии [п]рошу одновременно запра[ши]вать нас дабы воспрепятствовать [в]ключению посредников меж[д]у нами и ге[р]манскои промышленностью. Стомоняков
+> Лежаве лично вследствие острого кризиса на германском бу[мажно]м рынке разсчитываю п[о]луч[и]ть бу[ма]гу при большом заказе [де]шевле указанных цен. За последнее время ге[р]манские бумажные фабрики засыпаю[т]ся запросами из заграницы главно Шве[ц]ии на большие количества бумаг[и] для Росии. Прошу настоятельно [ва]ших самых енергичных распоряжени[и] чтобы наши другие торговые миссии не запраши[ва]ли ни прямо ни косвенно герман[с]ких това[ро]в. Если вами запрашивается бумага Финл[янд]ии Швеции или Естляндии [п]рошу одновременно запра[ши]вать нас дабы воспрепятствовать [в]ключению посредников между нами и ге[р]манскои промышленностью. Стомоняков
 
 ### English Translation (`translation.md`)
 
@@ -34,7 +34,7 @@ Relayed via Viktor Kopp in Berlin (SWET Radiogram Nr 226 of 13 April 1921) from 
 
 ## Remaining gaps
 
-- 19 bracketed word(s) affected by single-digit wireless reception slips, dropped groups, or mid-grid table transition in Polish intercept sheet - blocker: illegible; Polish radio-intercept copy in I_301_8_660_3.pdf pp. 128-129 with no parallel NARA M316 or Moscow outgoing copy staged
+- 18 bracketed word(s) affected by single-digit wireless reception slips, dropped groups, or mid-grid table transition in Polish intercept sheet - blocker: illegible; Polish radio-intercept copy in I_301_8_660_3.pdf pp. 128-129 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 

@@ -1,9 +1,9 @@
 """Adapter for docs/_replay.py: zarkh1921no618 (Catalogue #6343).
 
-Applies an exact prefix-free 1-to-1 reversible Latin encoding over {a..z}\{j,v,y}
-so every Cyrillic letter and bracketed single-digit repair in reading.md is verified
-character-for-character against the mechanical SWET decryption (frozen swet1921/key.tsv
-+ 22-column Order 098).
+Bilingual single-grid SWET dispatch (22-column Order 098, 520 payload digits = 260 pairs):
+- L01 (pairs 0..126): Russian half decoded with frozen swet1921/key.tsv, mapped through an
+  exact prefix-free 1-to-1 reversible Latin encoding over {a..z}\{j,v,y}.
+- L02 (pairs 127..259): German half decoded with frozen targets/swet1921_latin/key.tsv.
 """
 import collections
 import json
@@ -13,7 +13,13 @@ import re
 HERE = os.path.dirname(os.path.abspath(__file__))
 DIVIDED = False
 POLYPHONY = {}
-SOURCES = {"key": "key.tsv", "transcription": "transcription.txt", "reading": "reading.md"}
+SOURCES = {
+    "key": "key.tsv",
+    "latin_key": "../swet1921_latin/key.tsv",
+    "transcription": "transcription.txt",
+    "reading": "reading.md",
+}
+GERMAN_START_PAIR = 127
 
 _CYR_TO_LAT = {
     "а": "a", "б": "b", "в": "w", "г": "g", "д": "d", "е": "e", "ё": "e",
@@ -28,9 +34,9 @@ def _encode_rev(s):
     return "".join(_CYR_TO_LAT.get(ch.lower(), ch) for ch in s)
 
 
-def _load_key():
+def _load_key(path):
     key = {}
-    with open(os.path.join(HERE, SOURCES["key"]), encoding="utf-8") as fh:
+    with open(path, encoding="utf-8") as fh:
         for line in fh:
             parts = line.rstrip("\n").split("\t")
             if not parts or parts[0].strip() in ("", "pair") or parts[0].startswith("#"):
@@ -40,7 +46,8 @@ def _load_key():
 
 
 def mechanical():
-    key = _load_key()
+    key_cyr = _load_key(os.path.join(HERE, SOURCES["key"]))
+    key_lat = _load_key(os.path.join(HERE, "..", "swet1921_latin", "key.tsv"))
     with open(os.path.join(HERE, "key.json"), encoding="utf-8") as fh:
         meta = json.load(fh)
     groups = []
@@ -93,21 +100,34 @@ def mechanical():
             row[idx] = stream[pos]
             pos += 1
 
-    units = []
-    for i in range(0, n, 2):
+    units_cyr = []
+    units_lat = []
+    for pair_idx, i in enumerate(range(0, n, 2)):
         p = row[i] + row[i + 1]
-        if "?" in p:
-            units.append((p, None))
-            continue
-        val = key.get(p, "?")
-        if val in ("?", ".", "\""):
-            if val in (".", "\""):
-                units.append((p, val))
+        if pair_idx < GERMAN_START_PAIR:
+            if "?" in p:
+                units_cyr.append((p, None))
+                continue
+            val = key_cyr.get(p, "?")
+            if val in ("?", ".", "\""):
+                if val in (".", "\""):
+                    units_cyr.append((p, val))
+                else:
+                    units_cyr.append((p, None))
             else:
-                units.append((p, None))
+                units_cyr.append((p, _encode_rev(val)))
         else:
-            units.append((p, _encode_rev(val)))
-    return [("L01", [units])]
+            if "?" in p:
+                units_lat.append((p, None))
+                continue
+            val = key_lat.get(p, "?")
+            if val == "?":
+                units_lat.append((p, None))
+            elif val == ".":
+                units_lat.append((p, "."))
+            else:
+                units_lat.append((p, val.lower()))
+    return [("L01", [units_cyr]), ("L02", [units_lat])]
 
 
 def reading():
@@ -117,5 +137,6 @@ def reading():
             line = line.strip()
             m = re.match(r"^#\s*@(L\d+)\s*:\s*(.+)$", line)
             if m:
-                out[m.group(1)] = _encode_rev(m.group(2).strip())
+                label, text = m.group(1), m.group(2).strip()
+                out[label] = _encode_rev(text) if label == "L01" else text
     return out

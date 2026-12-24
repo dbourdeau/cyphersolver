@@ -1,6 +1,6 @@
 # kopp1921no615: Viktor Kopp to Georgy Chicherin and Maxim Litvinov, Berlin to Moscow, 7 July 1921: SWET Radiogram Nr 615 warning against sending former German prize vessels to German ports and regulating Comintern diplomatic courier travel via Abramov (CAW-WBH I.301.8.660/2 p. 30, catalogue 8999)
 
-Status: read in part (strict cipher-word share `89 / 97 = 91.75%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `30`-column SWET Order `050` permutation `[15, 0, 11, 4, 12, 21, 6, 29, 13, 28, 9, 16, 26, 19, 23, 3, 22, 1, 2, 5, 14, 18, 20, 25, 27, 17, 7, 8, 10, 24]`; `413 / 421 = 98.1%` exact scored digit pairs).
+Status: read in part (strict cipher-word share `90 / 97 = 92.78%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `30`-column SWET Order `050` permutation `[15, 0, 11, 4, 12, 21, 6, 29, 13, 28, 9, 16, 26, 19, 23, 3, 22, 1, 2, 5, 14, 18, 20, 25, 27, 17, 7, 8, 10, 24]`; `414 / 421 = 98.3%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -13,7 +13,7 @@ Two-part Berlin-to-Moscow SWET Radiogram Nr 615 of 7 July 1921 from Viktor Kopp 
 
 ### Deciphered Text (`reading.md`)
 
-> Повторяю свое предостережение не отправлять в Германию пока не [со]стоялось соглашение с [г]ермпра[в] бывшие немецкие [с]уда и распространяю его даже на те относительно которых состоялось призовое решение. Имею сведения что бывшие владельцы возбудят по прибытии етих судов в герм порты иски об аресте успех которых весьма возможен. Абзац. Для Литвинова. Ваш номер три один один дробь четыре ноль пять семь дробь с. Прошу подт[в]ердить соответствующим приказом по дипкуротделу мое распоряжение Абрамову чтобы им отп[ра]влялись без запроса в Моск[ву] толь[к]о те лица относительно которы[х] имеется постановление ответственных органов Коминтерна. Все прочие лица отправляются через полпреда в обычном порядке.
+> Повторяю свое предостережение не отправлять в Германию пока не [со]стоялось соглашение с [г]ермпра[в] бывшие немецкие [с]уда и распространяю его даже на те относительно которых состоялось призовое решение. Имею сведения что бывшие владельцы возбудят по прибытии етих судов в герм порты иски об аресте успех которых весьма возможен. Абзац. Для Литвинова. Ваш номер три один один дробь четыре ноль пять семь дробь с. Прошу подт[в]ердить соответствующим приказом по дипкуротделу мое распоряжение Абрамову чтобы им отправлялись без запроса в Моск[ву] толь[к]о те лица относительно которы[х] имеется постановление ответственных органов Коминтерна. Все прочие лица отправляются через полпреда в обычном порядке.
 
 ### English Translation (`translation.md`)
 
@@ -34,7 +34,7 @@ Two-part Berlin-to-Moscow SWET Radiogram Nr 615 of 7 July 1921 from Viktor Kopp 
 
 ## Remaining gaps
 
-- 8 bracketed word(s) affected by single-digit wireless reception slips, dropped groups, or mid-grid table transition in Polish intercept sheet - blocker: illegible; Polish radio-intercept copy in I_301_8_660_2.pdf pp. 30 with no parallel NARA M316 or Moscow outgoing copy staged
+- 7 bracketed word(s) affected by single-digit wireless reception slips, dropped groups, or mid-grid table transition in Polish intercept sheet - blocker: illegible; Polish radio-intercept copy in I_301_8_660_2.pdf pp. 30 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 

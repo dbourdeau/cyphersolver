@@ -1,6 +1,6 @@
 # kopp1921no596: Berlin Plenipotentiary Representative (via Viktor Kopp) to Georgy Chicherin, Berlin to Moscow, 4 July 1921: SWET Radiogram Nr 596 on returning from Giessen, notifying Gustav Hilger and Adolf vonfeldt/Wiedenfeld, reception by Friedrich Rosen, and Politburo terms of appointment (CAW-WBH I.301.8.660/2 pp. 41-42, catalogue 9003)
 
-Status: read in part (strict cipher-word share `48 / 81 = 59.26%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `21`-column SWET Order `096` permutation `[7, 9, 8, 11, 14, 19, 16, 13, 18, 0, 12, 15, 1, 5, 6, 10, 3, 20, 4, 17, 2]`; `336 / 374 = 89.8%` exact scored digit pairs).
+Status: read in part (strict cipher-word share `49 / 81 = 60.49%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `21`-column SWET Order `096` permutation `[7, 9, 8, 11, 14, 19, 16, 13, 18, 0, 12, 15, 1, 5, 6, 10, 3, 20, 4, 17, 2]`; `337 / 374 = 90.1%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -13,7 +13,7 @@ Berlin-to-Moscow SWET Radiogram Nr 596 of 4 July 1921 (dated 3 July 1921; 21-col
 
 ### Deciphered Text (`reading.md`)
 
-> Ваш номе[р] три ноль ноль дроб[ь] три восемь восе[м]ь девять от д[в]ад[ца]ти июня. Сег[о]дн[я] по приезде из [Г]ессена вступил [в] исполне[ни]е свои[х] обязанностеи. [В]виду созда[н]н[ы]х последним дого[во]ром новых формаль[ны]х условии прошу нотифицировать оффициально мое назначение Гильгеру одно[в]ременно с ответом о Виде[н]фельде. Необхо[ди]мо срочное уре[г]улирование етих формальностеи ибо иначе нель[з]я приступить к решению ва[ж]неи[ш]их очередны[х] [во]просов дипломатичес[к]ои работы [и] нельзя даже определенно рассчитывать на п[р]ием у Роз[е]на. По поводу [ре]шени[я] Политбюро про[ш]у [ра]зяснения [от]носи[те]льно временно[го] х[а]рактера назна[че]ния [т]ри июля [д]ва один года
+> Ваш номе[р] три ноль ноль дроб[ь] три восемь восе[м]ь девять от д[в]ад[ца]ти июня. Сег[о]дн[я] по приезде из [Г]ессена вступил [в] исполне[ни]е свои[х] обязанностеи. [В]виду созда[н]н[ы]х последним дого[во]ром новых формаль[ны]х условии прошу нотифицировать оффициально мое назначение Гильгеру одновременно с ответом о Виде[н]фельде. Необхо[ди]мо срочное уре[г]улирование етих формальностеи ибо иначе нель[з]я приступить к решению ва[ж]неи[ш]их очередны[х] [во]просов дипломатичес[к]ои работы [и] нельзя даже определенно рассчитывать на п[р]ием у Роз[е]на. По поводу [ре]шени[я] Политбюро про[ш]у [ра]зяснения [от]носи[те]льно временно[го] х[а]рактера назна[че]ния [т]ри июля [д]ва один года
 
 ### English Translation (`translation.md`)
 
@@ -34,7 +34,7 @@ Berlin-to-Moscow SWET Radiogram Nr 596 of 4 July 1921 (dated 3 July 1921; 21-col
 
 ## Remaining gaps
 
-- 33 bracketed word(s) affected by single-digit wireless reception slips, dropped groups, or mid-grid table transition in Polish intercept sheet - blocker: illegible; Polish radio-intercept copy in I_301_8_660_2.pdf pp. 41-42 with no parallel NARA M316 or Moscow outgoing copy staged
+- 32 bracketed word(s) affected by single-digit wireless reception slips, dropped groups, or mid-grid table transition in Polish intercept sheet - blocker: illegible; Polish radio-intercept copy in I_301_8_660_2.pdf pp. 41-42 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 

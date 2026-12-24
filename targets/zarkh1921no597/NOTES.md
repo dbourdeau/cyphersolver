@@ -1,6 +1,6 @@
 # zarkh1921no597: Zarkh (via Viktor Kopp) to Andrey Lezhava, Berlin to Moscow, 4 July 1921: SWET Radiogram Nr 597 urgently requesting 80 million German marks for impending industrial and agricultural machinery order payments (CAW-WBH I.301.8.660/2 pp. 36-37, catalogue 9000)
 
-Status: read in part (strict cipher-word share `42 / 104 = 40.38%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `25`-column SWET Order `097` permutation `[1, 10, 16, 21, 2, 12, 4, 23, 11, 15, 24, 18, 3, 0, 5, 6, 13, 22, 7, 14, 17, 20, 8, 9, 19]`; `322 / 431 = 74.7%` exact scored digit pairs).
+Status: read in part (strict cipher-word share `45 / 104 = 43.27%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `25`-column SWET Order `097` permutation `[1, 10, 16, 21, 2, 12, 4, 23, 11, 15, 24, 18, 3, 0, 5, 6, 13, 22, 7, 14, 17, 20, 8, 9, 19]`; `331 / 431 = 76.8%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -13,7 +13,7 @@ Berlin-to-Moscow SWET Radiogram Nr 597 of 4 July 1921 (internal Berlin Vneshtorg
 
 ### Deciphered Text (`reading.md`)
 
-> [Для] Лежавы. Ввид[у] [п]редсто[я]щих сро[чны]х крупных плате[же]и [по] нарядам пятьдеся[т] [четыре] зпт [ш]естьде[сят] во[сем]ь зпт семьде[сят] [чет]ыре зпт девяно[ст]о [се]мь зпт восемь[деся]т двадцать восе[м]ь черта девяносто [шесть] черта ш[е]сть з[п]т ст[о] девять зпт сто [ч]е[ты]ре [з]пт сто [т]ринад[ц]а[ть] зпт сто чет[ыр]на[дца]ть зп[т] сто два[дц]а[ть] т[р]и зп[т] сто д[вадца]ть дев[я]ть зпт ст[о] [пя]тьдесят один зп[т] ст[о] [т]рид[ца]ть один [тире] [д]вадц[а]ть [ш]есть [запя]тая также по стар[ы]м [нар]яд[а]м на се[ль]ско[хоз]яиствен[н]ые маши[ны] просим дать распо[ряже]ние о срочном пе[рев]о[де] нам вось[м]идесяти ми[ллио]нов маро[к]. [С] перево[д]ом [не]обходимо поспешить [ин]аче приостано[ви]т[ся] отпра[в]ка товаров [и] [вы]растут крупны[е] по[ртов]ые зпт за[фрахто]ван[н]ые п[аро]хо[ды] [принес]ут убытки. Те[легра]фируите. Два [и]юл[я]. Номер один восе[м]ь два а. Зарх.
+> [Для] Лежавы. Ввид[у] [п]редсто[я]щих сро[чны]х крупных плате[же]и [по] нарядам пятьдеся[т] [четыре] зпт шестьде[сят] во[сем]ь зпт семьде[сят] [чет]ыре зпт девяно[ст]о семь зпт восемь[деся]т двадцать восе[м]ь черта девяносто [шесть] черта ш[е]сть зпт ст[о] девять зпт сто [ч]е[ты]ре [з]пт сто [т]ринад[ц]а[ть] зпт сто четырна[дца]ть зпт сто два[дц]а[ть] т[р]и зп[т] сто д[вадца]ть дев[я]ть зпт ст[о] [пя]тьдесят один зп[т] ст[о] [т]ридцать один [тире] [д]вадц[а]ть [ш]есть [запя]тая также по стар[ы]м [нар]яд[а]м на се[ль]ско[хоз]яиствен[н]ые маши[ны] просим дать распо[ряже]ние о срочном пе[рев]о[де] нам вось[м]идесяти ми[ллио]нов маро[к]. [С] перево[д]ом [не]обходимо поспешить [ин]аче приостано[ви]т[ся] отпра[в]ка товаров [и] [вы]растут крупны[е] по[ртов]ые зпт за[фрахто]ван[н]ые п[аро]хо[ды] [принес]ут убытки. Те[легра]фируите. Два [и]юл[я]. Номер один восе[м]ь два а. Зарх.
 
 ### English Translation (`translation.md`)
 
@@ -31,10 +31,11 @@ Berlin-to-Moscow SWET Radiogram Nr 597 of 4 July 1921 (internal Berlin Vneshtorg
 
 - Block 0 contains an inline correction pair `55806 54806` (`24–25`, dropping `24`), Block 2 contains an exact duplicate `38146 38146` (`73–74`, dropping `73`), and between `00025` (`26`) and `00075` (`71`) the Polish scribe recorded `44` groups with counter `00050` and `6` cipher groups omitted during wireless reception (`50` body groups expected) — read: as inked on Polish intercept sheet (bracketed in `reading.md`); checked: image, decode.
 - Inserting `6` masked groups at raw index `50` aligns both early (`097`, `924`) and late (`924`, `097`) decimal indicators (`924` payload digits = `462` pairs, terminal zero fill `1` from `80390`) — read: as inked on Polish intercept sheet (bracketed in `reading.md`); checked: image, decode.
+- Group `68356` is kept verbatim in `transcription.txt` because the archival Polish intercept sheet shows those digits — read: as inked on Polish intercept sheet; checked: image.
 
 ## Remaining gaps
 
-- 62 bracketed word(s) affected by single-digit wireless reception slips, dropped groups, or mid-grid table transition in Polish intercept sheet - blocker: illegible; Polish radio-intercept copy in I_301_8_660_2.pdf pp. 36-37 with no parallel NARA M316 or Moscow outgoing copy staged
+- 59 bracketed word(s) affected by single-digit wireless reception slips, dropped groups, or mid-grid table transition in Polish intercept sheet - blocker: illegible; Polish radio-intercept copy in I_301_8_660_2.pdf pp. 36-37 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 
