@@ -1,5 +1,9 @@
 {
  "keys": [
+  {"id": "k-kassel1637", "label": "Kassel list of alchemical signs, 2° Ms. chem. 15: twelve pairs of letters", "kind": "rebuilt here", "by": "Jacob Houtrouw (with Claude Opus 5.6)", "year": 1637, "note": "Substitution that works both ways. The year is the latest date of the volume. targets/kassel1637/key.tsv."},
+  {"id": "k-kassel1610", "label": "Kassel recipes, 4° Ms. chem. 31 and the cover of 4° Ms. chem. 52: 25 signs", "kind": "rebuilt here", "by": "Jacob Houtrouw (with Claude Opus 5.6)", "year": 1610, "note": "Simple substitution in figures and signs; one sign is g on f. 45v and m on the later leaves. targets/kassel1610/key.tsv."},
+  {"id": "k-kassel1586", "label": "Kassel alchemist’s notes, 4° Ms. chem. 60[3,3: 19 signs for 19 letters", "kind": "rebuilt here", "by": "Jacob Houtrouw (with Claude Opus 5.6)", "year": 1586, "note": "Simple substitution, 14 of the signs Greek letters. A separate second reading by Jakub Frąckiewicz has nearly the same key. targets/kassel1586/key.tsv."},
+  {"id": "k-egli1605", "label": "Raphael Egli’s remark, 4° Ms. chem. 58 f. 33v: every second letter", "kind": "rebuilt here", "by": "Jacob Houtrouw (with Claude Opus 5.6)", "year": 1605, "note": "Null cipher: a padding letter before every real one. A rule, no table."},
   {"id": "k-enriquez1932", "label": "Enríquez-Calles, 1932: 16 signs from the telegram of 30 April", "kind": "rebuilt here", "by": "Andrew Aymeloglu (with AI models)", "year": 1932, "note": "From the cipher copy MX CM_CFCE_0020_0560_9, PDF p. 112, and the clear copy MX CM_CFCE_0020_2298, PDF p. 43. CH is one sign; U stands for X and J. targets/enriquez1932/key.tsv."},
   {"id": "k-tamez-calles", "label": "Key sheet “Sr. E. Tamez con el Sr. Gral Calles. Exclusiva” (MX CM_CFCE_0020_1065, PDF p. 36)", "kind": "archive key", "by": "maker not recorded", "year": 1920, "note": "One letter for one letter, 26 values. The year is that of the telegram, which is probable only; the archive dates the file to 1923-1924. targets/tamez1920/key.tsv."},
   {"id": "k-laubenstein1908", "label": "Signs of the postcard to Guinevere Laubenstein, 1908", "kind": "rebuilt here", "by": "Vincent Johansson (OrjanLax345)", "year": 1908, "note": "22 signs for 22 letters: A to I are the figures 1 to 9, the rest punctuation marks and small signs. targets/laubenstein1908/key.tsv."},
@@ -7556,7 +7560,7 @@
    "by": "not stated in the notes (a Swedish-Transylvanian Latin nomenclator; maker and archive copy not checked here)",
    "year": null,
    "found": 2026,
-   "note": "Alphabet table with five homophones per letter on p. 14 (right) and an alphabetical nomenclator numbered 115-1995 on pp. 2-10 and 13-14. Held as a key by the catalogue vetting of 6 Dec 2026 (60.42.63 = cum, 1954 = litterae plenipotentiales) and applied by two readers to the letter of 22 Feb 1644; 170 entries in targets/rakoczi1644/key.tsv. The PDF could not be fetched during the review, so key.tsv was not compared with it."
+   "note": "Alphabet table with five homophones per letter on p. 14 (right) and an alphabetical nomenclator numbered 115-1995 on pp. 2-10 and 13-14. Held as a key by the catalogue vetting of 6 Dec 2026 (60.42.63 = cum, 1954 = litterae plenipotentiales) and applied by two readers to the letter of 22 Feb 1644; 170 entries in targets/rakoczi1644/key.tsv. key.tsv was compared with the PDF on 23 Dec 2026 (Jakub Frąckiewicz): 49 of 50 words and 114 of 120 letter signs agree; the six signs come from three slips in the copy."
   },
   {
    "id": "k-paets1673-feb",
@@ -8556,7 +8560,7 @@
    "kind": "rebuilt here",
    "by": "Craig Vander Galien with AI tools",
    "year": 1607,
-   "note": "From the clerk's French above the cipher of the dispatch signed 11 May (canvases 526-532), with the 13 May (canvas 518) and 7 June (canvases 500-501) glosses added after a frozen test (28 of 78 groups exact on 13 May). Eight signs carry a second value on 13 May (declared polyphony). 85 of 171 groups of the 6 May ending are credited; 50 groups have signs with no value. targets/lacroix1607/key.tsv."
+   "note": "From the clerk's French above the cipher of the dispatch signed 11 May (canvases 526-532), with the 13 May (canvas 518) and 7 June (canvases 500-501) glosses added after a frozen test (28 of 78 groups exact on 13 May). Eight signs carry a second value on 13 May (declared polyphony). 85 of 171 groups of the 6 May ending are credited in the main files; more glosses and a clear copy on f. 62 (Jakub Frąckiewicz, 23 Dec 2026) bring the readable groups to 164 of 170. targets/lacroix1607/key.tsv."
   },
   {
    "id": "k-gueffier1610",
@@ -10065,6 +10069,10 @@
   }
  ],
  "links": [
+  {"key": "k-kassel1637", "target": "kassel1637", "how": "rebuilt from", "note": "Key recovered from the ciphertext alone; 153 of 154 cipher words."},
+  {"key": "k-kassel1610", "target": "kassel1610", "how": "rebuilt from", "note": "Key from the clear words of f. 45v; it also gives the cover of 4° Ms. chem. 52."},
+  {"key": "k-kassel1586", "target": "kassel1586", "how": "rebuilt from", "note": "Key recovered from the ciphertext alone; 30 of 31 cipher words."},
+  {"key": "k-egli1605", "target": "egli1605", "how": "rebuilt from", "note": "Rule recovered from the first cipher word; 3 of 3 words."},
   {
    "key": "k-tree-groups",
    "target": "arabe3048",
@@ -15082,7 +15090,7 @@
    "key": "k-racozy-transsylvanica",
    "target": "rakoczi1644",
    "how": "read unchanged",
-   "note": "the facsimile's table and 50 nomenclator entries applied to the letter by two readers; key.tsv not compared with the facsimile here"
+   "note": "the facsimile's table and 50 nomenclator entries applied to the letter by two readers; key.tsv compared with the facsimile on 23 Dec 2026"
   },
   {
    "key": "k-paets1673-feb",
@@ -15844,7 +15852,7 @@
    "key": "k-lacroix1607",
    "target": "lacroix1607",
    "how": "rebuilt from",
-   "note": "85 of 171 cipher groups credited; 50 groups have no key value"
+   "note": "85 of 171 cipher groups credited in the main files; 164 of 170 readable with the clear copy found 23 Dec 2026"
   },
   {
    "key": "k-noceto1537",
@@ -16958,6 +16966,10 @@
   }
  ],
  "source_links": [
+  {"source": "s-cyphersolver", "key": "k-kassel1637"},
+  {"source": "s-cyphersolver", "key": "k-kassel1610"},
+  {"source": "s-cyphersolver", "key": "k-kassel1586"},
+  {"source": "s-cyphersolver", "key": "k-egli1605"},
   {"source": "s-cyphersolver", "key": "k-enriquez1932"},
   {"source": "s-cyphersolver", "key": "k-laubenstein1908"},
   {"source": "s-cyphersolver", "key": "k-aguilar1915b"},

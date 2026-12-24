@@ -45,7 +45,7 @@ The maintainers' AI agent read all three leaves on the scan on 23 Dec 2026. The 
 
 - F. 59r, row 2 - read: H for K; checked: image, decode; the key gives *uercurius*. The writer made the same slip on f. 311r and corrected it there. Counted as a hole.
 - F. 58r, rows 39, 40, 42, 45 and 46: single letters written over others - read: as filed; checked: image, decode.
-- F. 58r, rows 46 and 50: *rectiuicirten*, *stratiuiciren* - as written, with u where one expects f.
+- F. 58r, rows 46 and 50: *rectiuicirten*, *stratiuiciren* - read: u; checked: image, decode; as written, with u where one expects f.
 
 ## Who read it before
 

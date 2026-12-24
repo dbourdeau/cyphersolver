@@ -206721,9 +206721,9 @@
    "folio_note": "The lower part of original folio 111r has a long block of uninterrupted glyph cipher. The archival duplicate’s facs_6–8 also retain long cipher lines, including the continuation in facs_7.",
    "cls": "B",
    "status": "Original ciphertext scan visually verified. QhoD omits the glyph passage in diplomatic transcription. It provides a subject summary, but the visually checked same-letter duplicate retains the cipher, with no interlinear reading across the main blocks. The three other QhoD Kurtz cases previously tracked in the catalogue have different dates or recipients.",
-   "known": "The QhoD edition prints a contemporary decipherment of the cipher passage: on a later leaf of 16240318 (facs_10, after a docket) page 6 is in clear and begins 'Unndt gebuert mir zu e. May. gnugsamben information ...' about Ahmet Begh and Ofen, while page 2 is marked [chiffre]. Read from existing decipherment, not by this project; the contributor's description of the opening and the closing (information, a promise to report in person) agrees with it. Pointer from issue #2459, Craig Vander Galien, 16 Dec 2026 (no solve credit asked); the TEI text was read, the facsimiles were not viewed. See also catalogue 5466, 1227 and targets/kurtz1623.",
-   "as_of": "2026-12-16",
-   "open": "A line-by-line reading of the cipher blocks against the contemporary decipherment (not made here).",
+   "known": "The QhoD edition prints a contemporary decipherment of the cipher passage: on a later leaf of 16240318 (facs_10, after a docket) page 6 is in clear and begins 'Unndt gebuert mir zu e. May. gnugsamben information ...' about Ahmet Begh and Ofen, while page 2 is marked [chiffre]. Read from existing decipherment, not by this project; the contributor's description of the opening and the closing (information, a promise to report in person) agrees with it. Pointer from issue #2459, Craig Vander Galien, 16 Dec 2026 (no solve credit asked); the TEI text was read, the facsimiles were not viewed. See also catalogue 5466, 1227 and targets/kurtz1623. The second copy (16240318.b) is transcribed and compared with the first in targets/kurtz1623/verification_kubafracek (PR #3439).",
+   "as_of": "2026-12-23",
+   "open": "Nothing: passage 1 read by Andreas Jäger, all three passages of the second copy transcribed and compared (PR #3439, 23 Dec 2026); the text is that of the decipherment of the time.",
    "why": "The lower part of original folio 111r has a long block of uninterrupted glyph cipher. The archival duplicate’s facs_6–8 also retain long cipher lines, including the continuation in facs_7.",
    "importance": 2,
    "solvability": 3,
@@ -543714,75 +543714,6 @@
    "repository": "ubkassel"
   },
   {
-   "id": 11861,
-   "title": "Cipher notes in the margins of an alchemical notebook with Severin Alantsee's tracts, Kassel, late 16th century",
-   "year": 1586,
-   "date": "late 16th century (a library record dates it 1586)",
-   "correspondents": "Unknown annotator",
-   "place": "Unknown (Hesse-Kassel collection)",
-   "language": "German likely",
-   "region": "Germany",
-   "period": "1560-1589",
-   "shelfmark": "Kassel, Universitätsbibliothek, 4° Ms. chem. 60[3,3, ff. *1r, 22r, 39v and 43r",
-   "folio_note": "Two lines on f. *1r, a three-line marginal note on f. 22r, three lines on f. 39v and a four-line marginal note on f. 43r.",
-   "cls": "B",
-   "importance": 2,
-   "solvability": 4,
-   "difficulty": 3,
-   "status": "Ciphertext seen on the scan; the catalogue gives no reading and none stands on the page seen.",
-   "why": "Four short notes in one invented script beside recipes in clear, so each note has a subject.",
-   "score_note": "Scored from the scan.",
-   "verify": "Transcribe the passage from the scan and count the signs.",
-   "source": "Handschriftenportal full-text sweep, 21 Dec 2026",
-   "links": [
-    {
-     "label": "ORKA scan, image 84 (f. 39v)",
-     "href": "https://orka.bibliothek.uni-kassel.de/viewer/image/1542707700419/84/"
-    },
-    {
-     "label": "ORKA scan, image 3 (f. *1r)",
-     "href": "https://orka.bibliothek.uni-kassel.de/viewer/image/1542707700419/3/"
-    },
-    {
-     "label": "Handschriftenportal record",
-     "href": "https://resolver.staatsbibliothek-berlin.de/HSP0003C05000000000"
-    }
-   ],
-   "access": "image",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "scored": "vetted",
-   "counted": true,
-   "vetting": {
-    "date": "2026-12-21",
-    "by": "Claude Opus 5.6 swarm, lane mss_museums",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "ORKA Kassel, images 3, 49, 84 and 91, opened 21 Dec 2026",
-     "extent": "About 130 signs over the four pages, estimated by eye.",
-     "cipher": "Cursive invented signs, partly Greek-looking, in word groups; no gloss."
-    },
-    "prior_art": {
-     "decode": "DECODE metadata harvest stored in the repository (list.json, 10,106 rows, and 2,444 detailed views; rerun 21 Dec after the full dump arrived) searched for Kassel, \"Alantsee\": Kassel, 3 mentions, none this manuscript. The live DECODE site was not queried.",
-     "tomokiyo": "Cached copies of the Cryptiana unsolved pages searched for Kassel, \"Alantsee\": no entry for this item. Other Cryptiana pages were not checked.",
-     "lasry": "Cached copy of GL.htm searched for Kassel, \"Alantsee\": no entry for this item.",
-     "edition": "Broszinski, Manuscripta chemica in quarto (2011), as carried by the Handschriftenportal, lists the four places as Geheimschrift without a reading.",
-     "literature": "The HistoCrypt survey \"Sources of Alchemical Cryptography\" (Lang, Zotov, Piorko) was opened: its Kassel section lists only 2° Ms. chem. 4, 2° Ms. chem. 19 and 4° Ms. philol. 10. This notebook is not in it."
-    },
-    "key_check": "No key seen on the four pages; the rest of the volume was not checked. R. Schmitz and A. Winkelmann (Pharmazeutische Zeitung 106, 1961) print the Kassel alphabets A-H; their tables were not at hand and were not tested.",
-    "duplicates": "known.py on the shelfmark found no entry for this item.",
-    "searches": [
-     {
-      "query": "Severin Alantsee Lenhart Krehoff alchemistische Handschrift Kassel Geheimschrift 16. Jahrhundert",
-      "result": "A Deutsche Digitale Bibliothek record lists \"Kurzes Notat in Geheimschrift\" for this volume; no reading."
-     }
-    ]
-   },
-   "hunt_lane": "mss_museums",
-   "repository": "ubkassel"
-  },
-  {
    "id": 11862,
    "title": "Struck-out \"Experimentum\" in cipher under a note on Albertus, Kassel alchemical papers of Johann Steitz, early 17th century",
    "year": 1625,
@@ -543841,136 +543772,6 @@
      {
       "query": "Johann Steitz Schmalkalden Alchemist Landgraf Moritz Johannes Albertus Tabula smaragdina Hortulanus Kassel Handschrift Geheimschrift",
       "result": "A library record for the volume and general articles on the Kassel court; nothing on the cipher lines."
-     }
-    ]
-   },
-   "hunt_lane": "mss_museums",
-   "repository": "ubkassel"
-  },
-  {
-   "id": 11863,
-   "title": "Title in cipher on the cover of an alchemical volume, Kassel, about 1610",
-   "year": 1610,
-   "date": "about 1610",
-   "correspondents": "Unknown owner",
-   "place": "Hesse-Kassel (?)",
-   "language": "Unknown",
-   "region": "Germany",
-   "period": "1598-1610",
-   "shelfmark": "Kassel, Universitätsbibliothek, 4° Ms. chem. 52, front cover",
-   "folio_note": "Two short lines on the parchment cover, about 25 signs, a few rubbed.",
-   "cls": "C",
-   "importance": 2,
-   "solvability": 2,
-   "difficulty": 4,
-   "status": "Ciphertext seen on the scan; the catalogue gives no reading and none stands on the page seen.",
-   "why": "The cataloguer compared it with the published Kassel alphabets and found none that fits.",
-   "score_note": "Scored from the scan; the text is very short, but the contents of the volume are a possible crib.",
-   "verify": "Transcribe the passage from the scan and count the signs.",
-   "source": "Handschriftenportal full-text sweep, 21 Dec 2026",
-   "links": [
-    {
-     "label": "ORKA scan, image 1 (cover)",
-     "href": "https://orka.bibliothek.uni-kassel.de/viewer/image/1541078273008/1/"
-    },
-    {
-     "label": "Handschriftenportal record",
-     "href": "https://resolver.staatsbibliothek-berlin.de/HSP0003C03900000000"
-    }
-   ],
-   "access": "image",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "scored": "vetted",
-   "counted": true,
-   "vetting": {
-    "date": "2026-12-21",
-    "by": "Claude Opus 5.6 swarm, lane mss_museums",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "ORKA Kassel, image 1, opened 21 Dec 2026",
-     "extent": "About 25 signs in two lines, estimated by eye.",
-     "cipher": "Digits, reversed letters and invented signs, underlined, with a colon after each line; no gloss."
-    },
-    "prior_art": {
-     "decode": "DECODE metadata harvest stored in the repository (list.json, 10,106 rows, and 2,444 detailed views; rerun 21 Dec after the full dump arrived) searched for Kassel: Kassel, 3 mentions, none this manuscript. The live DECODE site was not queried.",
-     "tomokiyo": "Cached copies of the Cryptiana unsolved pages searched for Kassel: no entry for this item. Other Cryptiana pages were not checked.",
-     "lasry": "Cached copy of GL.htm searched for Kassel: no entry for this item.",
-     "edition": "Broszinski, Manuscripta chemica in quarto (2011), as carried by the Handschriftenportal, mentions the cipher title and gives no reading.",
-     "literature": "The HistoCrypt survey \"Sources of Alchemical Cryptography\" (Lang, Zotov, Piorko) was opened: its Kassel section lists only 2° Ms. chem. 4, 2° Ms. chem. 19 and 4° Ms. philol. 10. This volume is not in it."
-    },
-    "key_check": "The catalogue states that the script is \"nicht mit einer der von Schmitz/Winkelmann mitgeteilten identisch\". No other key was tested.",
-    "duplicates": "known.py on the shelfmark found no entry for this item.",
-    "searches": [
-     {
-      "query": "\"4° Ms. chem. 52\" Kassel alchemische Traktate Einband Titel in Geheimschrift Broszinski",
-      "result": "The library record for the volume, without mention of the cipher title."
-     }
-    ]
-   },
-   "hunt_lane": "mss_museums",
-   "repository": "ubkassel"
-  },
-  {
-   "id": 11864,
-   "title": "Raphael Egli's closing remark partly in cipher in his alchemical handbook, 1605-1621",
-   "year": 1605,
-   "date": "1605-1621",
-   "correspondents": "Raphael Egli (Eglinus Iconius), own handbook",
-   "place": "Marburg or Kassel (not stated for the note)",
-   "language": "Latin or German",
-   "region": "Germany",
-   "period": "1598-1610",
-   "shelfmark": "Kassel, Universitätsbibliothek, 4° Ms. chem. 58, f. 33v",
-   "folio_note": "The last lines of f. 33v, about 80 cipher letters mixed with clear words.",
-   "cls": "B",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "status": "Ciphertext seen on the scan; the catalogue gives no reading and none stands on the page seen.",
-   "why": "Egli, theologian and alchemist at the court of Landgrave Moritz, veils the key substance of the work in his own copy of Basilius Valentinus.",
-   "score_note": "Scored from the scan.",
-   "verify": "Transcribe the passage from the scan and count the signs.",
-   "source": "Handschriftenportal full-text sweep, 21 Dec 2026",
-   "links": [
-    {
-     "label": "ORKA scan, image 70 (f. 33v)",
-     "href": "https://orka.bibliothek.uni-kassel.de/viewer/image/1535097025823/70/"
-    },
-    {
-     "label": "Handschriftenportal record",
-     "href": "https://resolver.staatsbibliothek-berlin.de/HSP0003C03F00000000"
-    }
-   ],
-   "access": "image",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "scored": "vetted",
-   "counted": true,
-   "vetting": {
-    "date": "2026-12-21",
-    "by": "Claude Opus 5.6 swarm, lane mss_museums",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "ORKA Kassel, image 70, opened 21 Dec 2026",
-     "extent": "Three runs, about 80 letters, estimated by eye.",
-     "cipher": "Greek-looking and Latin letters in long groups after \"Ignis ist allein\" and before \"Solve coagula\"; no gloss."
-    },
-    "prior_art": {
-     "decode": "DECODE metadata harvest stored in the repository (list.json, 10,106 rows, and 2,444 detailed views; rerun 21 Dec after the full dump arrived) searched for Kassel, \"Eglin\": Kassel, 3 mentions, none this manuscript. The live DECODE site was not queried.",
-     "tomokiyo": "Cached copies of the Cryptiana unsolved pages searched for Kassel, \"Eglin\": no entry for this item. Other Cryptiana pages were not checked.",
-     "lasry": "Cached copy of GL.htm searched for Kassel, \"Eglin\": no entry for this item.",
-     "edition": "Broszinski, Manuscripta chemica in quarto (2011), as carried by the Handschriftenportal, says \"Schlußbemerkung des Egli, z. T. in Geheimschrift\" and gives no reading.",
-     "literature": "The HistoCrypt survey \"Sources of Alchemical Cryptography\" (Lang, Zotov, Piorko) was opened: its Kassel section lists only 2° Ms. chem. 4, 2° Ms. chem. 19 and 4° Ms. philol. 10. The handbook is not in it."
-    },
-    "key_check": "No key seen on the page; the rest of the handbook was not checked. R. Schmitz and A. Winkelmann (Pharmazeutische Zeitung 106, 1961) print the Kassel alphabets A-H; their tables were not at hand and were not tested.",
-    "duplicates": "known.py on the shelfmark found no entry for this item.",
-    "searches": [
-     {
-      "query": "Raphael Eglinus Iconius alchemical manuscript Kassel 4° Ms. chem. 58 Handtbuch Basilius Valentinus Geheimschrift",
-      "result": "Library records that link Egli with the Basilius Valentinus texts; nothing on a cipher."
      }
     ]
    },

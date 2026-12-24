@@ -55,7 +55,7 @@ Statistical test (`docs/_validate.py`, model de-1500s): pass. The key scores -2.
 - F. 22r, fourth sign of the first word - read: d; checked: image, decode; it runs into the foot of the l and could be a c.
 - F. 39v, *geus* - read: g, e, u, s; checked: image, decode; the first two signs are joined.
 - F. 39v, *kopfer* - read: k, o, p; checked: image, decode; these three signs occur once each, as does the g of *geus*. The recipe above has *kopper* and *geus*.
-- F. 43r, *mach* - as written; one expects *machen*.
+- F. 43r, *mach* - read: m, a, c, h; checked: image, decode; as written, where one expects *machen*.
 
 ## Who read it before
 

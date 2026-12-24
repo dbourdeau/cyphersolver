@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Four cipher notes in an alchemist&rsquo;s notebook, Kassel, about 1586</title>
+<meta name="description" content="Four short notes in secret signs beside the recipes of an alchemical notebook in Kassel (4&deg; Ms. chem. 60[3,3), about 1586: copper, tin, quicksilver and a tincture. Key recovered from the ciphertext alone; 30 of 31 cipher words read.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">&tau;&chi;&epsilon;&iota;&lambda; &middot; &upsilon;&epsilon;&nu;&upsilon;&sigmaf; &middot; &epsilon;&iota;&nu;8&nu;&part;&epsilon;&rho;<br>theil &middot; venus &middot; einander<br>8 = a &middot; &part; = d &middot; &chi; = h &middot; &xi; = z</div>
+  <p class="kicker">Kassel, alchemical notebook &middot; simple substitution, mostly Greek letters &middot; about 1586 &middot; key recovered from the ciphertext alone</p>
+  <h1>Four cipher notes in an alchemist&rsquo;s notebook, about 1586</h1>
+  <p class="sub">Someone wrote four short notes in secret signs beside the recipes of a notebook. They name the metals and say how to melt them together.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; 30 of 31 cipher words</span></p>
+<dl>
+  <dt>The text</dt><dd>Four notes in German, 140 signs in all, in a notebook with tracts of Severin Alantsee and recipes in clear German. The writer of the notes is not known.</dd>
+  <dt>Where</dt><dd>Universit&auml;tsbibliothek Kassel, 4&deg; Ms. chem. 60[3,3, ff. *1r, 22r, 39v and 43r. Catalogue 11861. No DECODE record was found.</dd>
+  <dt>The date</dt><dd>The library dates the notebook to 1586.</dd>
+  <dt>The cipher</dt><dd>One sign for one letter: 19 signs, 14 of them Greek letters. Words are kept apart.</dd>
+  <dt>How the key was found</dt><dd>From the cipher itself. Words such as <i>theil</i>, <i>ein</i> and <i>venus</i> show at sight, and the other signs follow from the words they stand in.</dd>
+  <dt>What it says</dt><dd>Proportions of copper, tin, quicksilver and a tincture; salt out of the metals; quicksilver that stays in the fire.</dd>
+  <dt>Still open</dt><dd>One doubtful sign in the first word of f. 22r. The word is <i>salt</i> either way.</dd>
+  <dt>Credit</dt><dd>Transcription, key, reading and translation: Jacob Houtrouw, with Claude Opus 5.6 (<a href="https://github.com/dbourdeau/cyphersolver/issues/3421" rel="noopener">issue #3421</a>). Separate second reading: Jakub Fr&#261;ckiewicz, with Gemini (<a href="https://github.com/dbourdeau/cyphersolver/pull/3433" rel="noopener">pull request #3433</a>).</dd>
+</dl>
+</div>
+
+<h2 id="notes"><span class="num">01</span> The notes</h2>
+<figure data-credit="Universit&auml;tsbibliothek Kassel, 4&deg; Ms. chem. 60[3,3, f. 39v (image 84), via ORKA, Public Domain Mark 1.0"><img src="kassel1586_f39v.jpg" alt="Three lines of cursive cipher signs in dark ink at the foot of a page, with a smear of ink at the right" loading="lazy"><figcaption>The note at the foot of f. 39v. It begins &ldquo;drei theil kopfer, ein theil&rdquo;; the signs for quicksilver and tin end the first line.</figcaption></figure>
+<p>One note stands alone on the first leaf. The other three stand beside or below recipes in clear German. The library catalogue (Broszinski, 2011) lists the four places as secret writing and gives no reading.</p>
+
+<h2 id="reading"><span class="num">02</span> What they say</h2>
+<table>
+<thead><tr><th>Leaf</th><th>German</th><th>English</th></tr></thead>
+<tbody>
+<tr><td>f. *1r</td><td lang="de">Tintura 2 theil, venus 3 theil.</td><td>Tincture, 2 parts; copper, 3 parts.</td></tr>
+<tr><td>f. 22r</td><td lang="de">Sal[d]tz aus den metalen.</td><td>Salt out of the metals.</td></tr>
+<tr><td>f. 39v</td><td lang="de">Drei theil kopfer, ein theil &#9791; et &#9795;. Las venus flissen, das ander auch. Geus under einander.</td><td>Three parts copper, one part quicksilver and tin. Let the copper melt, the other as well. Pour them together.</td></tr>
+<tr><td>f. 43r</td><td lang="de">&#9791; zu mach, das er das feur nimer fleucht.</td><td>To make quicksilver so that it never again flees the fire.</td></tr>
+</tbody></table>
+<p>Venus is the alchemists&rsquo; name for copper. The figures and the metal signs &#9791; and &#9795; stand in clear.</p>
+<p>Three of the notes repeat briefly what the recipe beside them says. On f. 22r the recipe has &ldquo;also hastu ein salz aus den Metalen&rdquo;. On f. 39v it tells the reader to melt the copper and pour in the tin and the quicksilver. On f. 43r it promises a lump that &ldquo;fleucht nicht das feuer&rdquo;.</p>
+
+<h2 id="key"><span class="num">03</span> How the key was found</h2>
+<p>Twelve of the Greek letters have their own sound. Chi is h and xi is z. The signs for a, c, d and m are not Greek: a looks like an 8, and c is a c turned round.</p>
+<p>The key came from the notes alone. The clear recipes beside them were looked at afterwards, so they are a check and not the way in.</p>
+
+<h2 id="check"><span class="num">04</span> How sure it is</h2>
+<ul>
+<li><b>Two separate readings.</b> Jacob Houtrouw&rsquo;s came first, on 23 December 2026 at 21:45 UTC. Jakub Fr&#261;ckiewicz&rsquo;s followed at 22:02 with nearly the same key. They agree on 27 of the 31 words.</li>
+<li><b>The four other words.</b> An AI agent for this project compared both readings with the scan. In each place it supports Jacob Houtrouw&rsquo;s: <i>sal[d]tz</i>, <i>aus</i> (not <i>auf</i>), <i>auch</i> and <i>geus</i>.</li>
+<li><b>Statistical test: passed.</b> The key scores &minus;2.199 a letter as German. The best key fitted to the same signs in shuffled order reaches &minus;3.397.</li>
+<li><b>A solver without hints.</b> Given the signs as random numbers, it found 134 of 140 letters as in the reading. This is as the contributor reports it; it was not run again here.</li>
+<li><b>Weak points.</b> The signs for g, k, o and p occur once each. No person has compared the signs with the images.</li>
+</ul>
+<p>No earlier reading was found. One article was not seen: R. Schmitz and A. Winkelmann, <i>Pharmazeutische Zeitung</i> 106 (1961), which prints cipher alphabets from Kassel. The other leaves of the notebook were not searched for more notes in these signs.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li>Universit&auml;tsbibliothek Kassel, 4&deg; Ms. chem. 60[3,3, on ORKA: <a href="https://orka.bibliothek.uni-kassel.de/viewer/image/1542707700419/3/" rel="noopener">f. *1r (image 3)</a>, <a href="https://orka.bibliothek.uni-kassel.de/viewer/image/1542707700419/49/" rel="noopener">f. 22r (image 49)</a>, <a href="https://orka.bibliothek.uni-kassel.de/viewer/image/1542707700419/84/" rel="noopener">f. 39v (image 84)</a>, <a href="https://orka.bibliothek.uni-kassel.de/viewer/image/1542707700419/91/" rel="noopener">f. 43r (image 91)</a>.</li>
+<li>Hartmut Broszinski, <i>Manuscripta chemica in quarto</i> (2011), through the <a href="https://resolver.staatsbibliothek-berlin.de/HSP0003C05000000000" rel="noopener">Handschriftenportal</a>.</li>
+<li>Jacob Houtrouw, issue #3421: transcription, reading and translation under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>.</li>
+</ul>
+<p class="muted">Transcriptions, key, decoder, test and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/kassel1586">targets/kassel1586</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

@@ -1,6 +1,26 @@
 {
  "_about": "Queue of pending DECODE edits. Add entries via the /writeup skill; build with decode_updates/build.py; set sent:true once edited on DECODE. Brice Dudout agreed on 23 Dec 2026 (issue #3450) that his own transcriptions, keys and readings may go (no images; not geheimschrift1932; breves1610 waits for George Lasry). In shared folders a HOLD that names other people stays until they agree too.",
  "targets": {
+  "kassel1637": {
+   "writeup": "https://cyphersolver.com/kassel1637.html",
+   "skip": "No DECODE record for Kassel 2° Ms. chem. 15 (issue #3426). If proposed as a new record: list of 53 alchemical signs with names in German and Latin, before about 1637, simple substitution, 153 of 154 words; scans public on ORKA.",
+   "hold": "HOLD: contributed transcription, key and reading (Jacob Houtrouw, issue #3426, CC BY 4.0). Do not send them until the contributor agrees to DECODE use."
+  },
+  "kassel1610": {
+   "writeup": "https://cyphersolver.com/kassel1610.html",
+   "skip": "No DECODE record for Kassel 4° Ms. chem. 31 or 52 (catalogue vetting, 21 Dec 2026, and issues #3422, #3423). If proposed as new records: German recipes, early 17th century, simple substitution, 40 of 40 words; cover label, 1 of 3 words sure; scans public on ORKA.",
+   "hold": "HOLD: contributed transcription, key and reading (Jacob Houtrouw, issue #3422, #3423, CC BY 4.0). Do not send them until the contributor agrees to DECODE use."
+  },
+  "kassel1586": {
+   "writeup": "https://cyphersolver.com/kassel1586.html",
+   "skip": "No DECODE record for Kassel 4° Ms. chem. 60[3,3 (catalogue vetting, 21 Dec 2026, and issue #3421). If proposed as a new record: four German notes, about 1586, simple substitution, 30 of 31 words; scans public on ORKA.",
+   "hold": "HOLD: contributed transcription, key and reading (Jacob Houtrouw, issue #3421, CC BY 4.0). Do not send them until the contributor agrees to DECODE use."
+  },
+  "egli1605": {
+   "writeup": "https://cyphersolver.com/egli1605.html",
+   "skip": "No DECODE record for Kassel 4° Ms. chem. 58 (catalogue vetting, 21 Dec 2026, and issue #3424). If proposed as a new record: Raphael Egli, Latin remark, 1605-1621, null cipher, 3 of 3 words; scan public on ORKA.",
+   "hold": "HOLD: contributed transcription, key and reading (Jacob Houtrouw, issue #3424, CC BY 4.0). Do not send them until the contributor agrees to DECODE use."
+  },
   "enriquez1932": {
    "skip": "No DECODE record found (catalogue vetting of 21 Dec 2026, full DECODE dump), so there is nothing to correct. HOLD: do not send the transcription, key or reading until the contributor agrees (Andrew Aymeloglu, PR #3400).",
    "writeup": "https://cyphersolver.com/enriquez1932.html"

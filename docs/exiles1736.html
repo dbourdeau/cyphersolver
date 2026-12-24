@@ -77,8 +77,8 @@
   <dt>The cipher</dt><dd>One number for each letter (30 signs), a dash between words, and a few code groups for names. A different cipher from the three French letters of the same catalogue entry, which have their own page (<a href="branicki1757.html">branicki1757</a>).</dd>
   <dt>How it was deciphered</dt><dd>Prabal Gupta reports that he found the key from this letter alone with a count-matching algorithm on Polish next-letter counts (98.2% of the letter tokens), then settled the rare signs by reading the numbers against the Polish. Checked here: the key is one-to-one, and the decrypted words are 31% in a word list against at most 6% for any of 300 shuffled keys.</dd>
   <dt>What it says</dt><dd>France has agreed preliminary articles with Vienna and an armistice, and says it cannot keep Stanis&#x142;aw on the throne; the courier Orlik brings it as good news and the exiles are in despair; they answer that Europe must first recognise Stanis&#x142;aw as lawful king for life, and that he must call a Diet and abdicate only there.</dd>
-  <dt>Still open</dt><dd>Nine code groups, the guessed name Monti, the signature, and a check of the transcription against the AGAD scans, which the project could not reach.</dd>
-  <dt>Credit</dt><dd>The key, transcription and reading are Prabal Gupta&rsquo;s, the transcription made with AI models reading the scans (issue #320; <a href="https://github.com/prabal-rje/branicki-1757">repository</a>, CC BY 4.0). The scans were not seen here and are not reproduced.</dd>
+  <dt>Still open</dt><dd>Nine code groups (for one of them, 156, Warsaw is proposed from context), the guessed name Monti, the signature, and a check of the scans by a person.</dd>
+  <dt>Credit</dt><dd>The key, transcription and reading are Prabal Gupta&rsquo;s, the transcription made with AI models reading the scans (issue #320; <a href="https://github.com/prabal-rje/branicki-1757">repository</a>, CC BY 4.0). Jakub Fr&#261;ckiewicz (PR #3437), with Claude, transcribed the whole cipher again from the scans without seeing the first transcription: 2,843 of 2,844 signs agree. The scans were not seen by the project and are not reproduced.</dd>
 </dl>
 </div>
 
@@ -87,7 +87,7 @@
 
 <h2 id="the-key"><span class="num">02</span> The key and its test</h2>
 <figure class="creveal" data-src="reveal/exiles1736.json"></figure>
-<p>Each letter is one number, and words are separated by dashes: 3 is a, 1 is e, 45 is n, 101 is t, 100 is r, 79 is y, 120 is z, with Polish &#x142;, &#x105;, &#x119; and the Latin &aelig; and &oelig; as signs of their own. A few undotted groups stand for names: 125 for Stanis&#x142;aw (twelve uses, every one fitting), 455 for Augustus III, 136 and 142 for Warsaw, where the clear text beside them names Warsaw. The contributor reports that his count-matching algorithm reached the key from this letter alone and that a solver on a Polish letter model agrees on 93.1% of the tokens; he also notes that his Polish model is of modern text (a wrong key can outscore the true one on it), that the letter has long Latin stretches, that no held-out half was run, and that he changed the model once after a first look.</p>
+<p>Each letter is one number, and words are separated by dashes: 3 is a, 1 is e, 45 is n, 101 is t, 100 is r, 79 is y, 120 is z, with Polish &#x142;, &#x105;, &#x119; and the Latin &aelig; and &oelig; as signs of their own. A few undotted groups stand for names: 125 for Stanis&#x142;aw (twelve uses, every one fitting), 455 for Augustus III, and two groups for Warsaw, where the clear text beside them names Warsaw: 142, and the group in line p5.22, first transcribed 136 and corrected to 156 by the check of 23 December 2026. The value of 142 rests on one place. The contributor reports that his count-matching algorithm reached the key from this letter alone and that a solver on a Polish letter model agrees on 93.1% of the tokens; he also notes that his Polish model is of modern text (a wrong key can outscore the true one on it), that the letter has long Latin stretches, that no held-out half was run, and that he changed the model once after a first look.</p>
 <p>Check made here, with the scans out of reach: the 30-sign key is one-to-one, and the 491 dotted words of the cipher, decrypted with it, are 31.2% in a word list made of the letter&rsquo;s own clear words and about 90 common Polish and Latin function words, against 5.7% at most for any of 300 shuffled keys. That shows the key makes words of this letter; it is not an independent measure of correctness, since the clear words share the vocabulary. A Polish language model could not be built from this environment, so the project&rsquo;s n-gram validation is not applicable.</p>
 
 <h2 id="the-reading"><span class="num">03</span> The reading</h2>
@@ -95,12 +95,13 @@
 
 <h2 id="uncertain"><span class="num">04</span> What remains uncertain</h2>
 <ul>
-<li>No transcription was compared with a scan by the project, and the transcription passes were AI readings of the scans. The contributor&rsquo;s two passes agree on 99.1% of 2,844 tokens, and he settled each of the 23 differences on the scan.</li>
-<li>Nine code groups are unread (145, 156, 175, 195, 289, 505, 613, 715, 5455) and 675, read as [?Monti], the minister named to the confederated estates, is a guess; the contributor found no text that names him so in 1736.</li>
+<li>The transcription was checked on the scans by a second contributor, with an AI model and without seeing the first transcription (23 December 2026): one sign and 12 word divisions of 2,673 differ. No person has compared it with the scans. Prabal Gupta&rsquo;s own two passes agree on 99.1% of 2,844 tokens, and he settled each of the 23 differences on the scan.</li>
+<li>Nine code groups are unread (145, 156, 175, 195, 289, 505, 613, 715, 5455; 156 occurs twice, and Warsaw or the court there is proposed for it) and 675, read as [?Monti], the minister named to the confederated estates, is a guess; the contributor found no text that names him so in 1736.</li>
 <li>The signature is a flourish: the writer and the addressee are unknown, and the year is inferred.</li>
 <li>The clear Polish and Latin parts are the contributor&rsquo;s working reading, not an edition, and no historian has checked the reading.</li>
 </ul>
 
+<p>In the full texts below, line p5.22 still has the group 136; the scan has 156 (<code translate="no">verification_kubafracek/corrections.tsv</code>).</p>
 <!-- texts:start -->
 <h2 id="texts">Full texts</h2>
 <p>The transcription and the decryption of every document on this page, so that the reading can be used and checked. Short files are shown here; all are in the repository.</p>

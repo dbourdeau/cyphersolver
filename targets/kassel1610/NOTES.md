@@ -1,6 +1,6 @@
 # One cipher in two alchemical volumes, Kassel, about 1610 (4° Ms. chem. 31 and the cover of 4° Ms. chem. 52)
 
-Status: read. All 40 cipher words of 4° Ms. chem. 31. On the cover of 4° Ms. chem. 52, one word of three is sure, one is damaged and one is spelled out but not explained.
+Status: read in part. All 40 cipher words of 4° Ms. chem. 31. On the cover of 4° Ms. chem. 52, one word of three is sure, one is damaged and one is spelled out but not explained.
 Key state: recovered. 25 signs.
 
 The cover is catalogue 11863. 4° Ms. chem. 31 was not in the catalogue; it was a lead in `research/hunt_2026-12-21/mss_museums/held.json`. Found and solved by Jacob Houtrouw with Claude Opus 5.6 (issues #3422 and #3423, 23 Dec 2026).
@@ -56,12 +56,17 @@ Not in Broszinski's catalogue (Manuscripta chemica in quarto, 2011) beyond the w
 
 ## Remaining gaps
 
-- Cover, first word: three damaged signs (illegible).
-- Cover, *Arssenuum*: letters clear, word not explained (too short).
+- Cover, first word: three damaged signs - blocker: illegible; rubbed and stained, no other image known
+- Cover, *Arssenuum* - blocker: too-short; letters clear, word not explained, one word with no sentence around it
 
 ## Escalation
 
-- Every leaf that the catalogue names for cipher was opened by the contributor. The rest of the volume was not searched page by page.
+- [x] siblings: every leaf that the catalogue names for cipher was opened by the contributor. The rest of the volume was not searched page by page.
+- [x] clear-pages: the contents list of 4° Ms. chem. 52 in the ORKA manifest was looked through on 23 Dec 2026; no title in it explains *Arssenuum*. The pages themselves were not read for it.
+- [x] known-keys: the key of 4° Ms. chem. 31 was put on the cover unchanged; the catalogue says that the script is none of the Schmitz and Winkelmann alphabets
+- [x] print: Broszinski 2011 gives no reading; Schmitz and Winkelmann 1961 was not seen
+- [n/a] key-rebuild: every sign on the four leaves and the cover has a value
+- [x] retry: the damaged signs were looked at again on the scan in the review of #3423; they stay open
 - The contributor searched the contents lists of the library's 190 chemical manuscripts for mentions of cipher; that is how 4° Ms. chem. 31 was found.
 
 ## Provenance and licence

@@ -36,7 +36,7 @@ The maintainers' AI agent compared the two lines with the scan on 23 Dec 2026: a
 ## Transcription doubts
 
 - A tall flourish stands before p at the head of the last line - read: a sign that the word goes on; checked: image, decode. If it is a letter, it is more padding.
-- Some padding letters are doubtful: letter 5 of the first word (q or g), letter 17 of the first and letter 11 of *martis* (x or p), letter 17 of the third (n or u) - read: q, x, x, n; checked: image. The reading does not depend on them.
+- Some padding letters are doubtful: letter 5 of the first word (q or g), letter 17 of the first and letter 11 of *martis* (x or p), letter 17 of the third (n or u) - read: q, x, x, n; checked: image, decode. The reading does not depend on them.
 
 ## Who read it before
 

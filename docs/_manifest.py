@@ -327,7 +327,7 @@ PAGES = [
          rights='Archivo General de Simancas (PARES), Estado, legajo 1424; transcription, key and reading by Brice Dudout with Claude'),
     dict(slug='lacroix1607', label='La Croix to Henri IV 1607', year='6 May 1607', footer_date='December 2026', y=1607.34, place='Turin &rarr; Henri IV', st='partial', stt='key from external plaintext',
          title='Jean de La Croix de Chevri&egrave;res to Henri IV, Turin, 6 May 1607',
-         blurb='The cipher ending of a dispatch from the ambassador in Turin to Henri IV, with signs, syllables, short numbers and ordinary words used as cover names. A clerk wrote the French over the cipher of the dispatch signed 11 May; Craig Vander Galien, with AI tools, rebuilt the key from those glosses and tested it on a dispatch of 13 May (28 of 78 groups exact). 85 of 171 cipher groups are credited: a design concerning Geneva, the peace of Italy, L&eacute;opold&rsquo;s marriage, the Marquis of Castillon. The other 86 have no key; the only key in the volume is Gueffier&rsquo;s of 1610.',
+         blurb='The cipher ending of a dispatch from the ambassador in Turin to Henri IV, with signs, syllables, short numbers and ordinary words used as cover names. A clerk wrote the French over the cipher of the dispatch signed 11 May; Craig Vander Galien, with AI tools, rebuilt the key from those glosses and tested it on a dispatch of 13 May (28 of 78 groups exact). 85 of 171 cipher groups are credited: a design concerning Geneva, the peace of Italy, L&eacute;opold&rsquo;s marriage, the Marquis of Castillon. A clear copy of the passage, found in the same volume on 23 December 2026, brings the readable groups to 164 of 170.',
          quote='&ldquo;l&rsquo;attribue au dessein de Gen&egrave;ve&rdquo;',
          rights='Biblioth&egrave;que nationale de France, Fran&ccedil;ais 16913, via Gallica (rights statement: No Copyright &ndash; Non-Commercial Use Only); key and reading by Craig Vander Galien with AI tools'),
     dict(slug='davaux1638', footer_date='December 2026', label='d&rsquo;Avaux, Hamburg 1638', year='21 September 1638 &ndash; 25 August 1640', y=1638.72, place='Hamburg &harr; the French court', st='read', stt='known key applied',
@@ -342,7 +342,7 @@ PAGES = [
          rights='Rigsarkivet, Copenhagen, SHLK A IV 89 (Arkivalieronline unit 274999, images 2&ndash;4); transcription and reading by impossiblebearclaw with AI agents (PR #2300); key by Malcolm McBratney'),
     dict(slug='rakoczi1644', label='R&aacute;k&oacute;czi to Christina 1644', year='1644', y=1644.14, place='S&aacute;rospatak &rarr; Stockholm', st='partial', stt='read in part',
          title='George I R&aacute;k&oacute;czi to Queen Christina of Sweden, 22 February 1644',
-         blurb='A Latin letter of the Prince of Transylvania to the Queen of Sweden at the opening of his 1644 campaign, in a 24-letter homophonic cipher with a numbered nomenclator. Two contributors, working apart, read it with the facsimile of the Swedish&ndash;Transylvanian codebook, and their transcriptions agree on every group but one digit. The Prince reports the land beyond the Tisza taken without bloodshed but for one fortress, asks for 136,000 imperial thalers and 3,000 infantry, and asks that Transylvania not be excluded from the general peace. Read in part: 17 holes in 118 cipher words (101 of 118).',
+         blurb='A Latin letter of the Prince of Transylvania to the Queen of Sweden at the opening of his 1644 campaign, in a 24-letter homophonic cipher with a numbered nomenclator. Two contributors, working apart, read it with the facsimile of the Swedish&ndash;Transylvanian codebook, and their transcriptions agree on every group but one digit. The Prince reports the land beyond the Tisza taken without bloodshed but for one fortress, asks for 136,000 imperial thalers and 3,000 infantry, and asks that Transylvania not be excluded from the general peace. Read in part: 16 holes in 118 cipher words (102 of 118).',
          quote='&ldquo;sine guttula sanguinis&rdquo;',
          rights='Riksarkivet, Stockholm, Diplomatica Transsylvanica, SE/RA/2119/2119.5/4 item 3 (R0003533_00008-00009), via Riksarkivet IIIF; key facsimile on Wikimedia Commons; transcriptions and readings by minimumnz (PR #1435) and Craig Vander Galien (issue #1407)'),
     dict(slug='rakoczi1659', label='R&aacute;k&oacute;czi to Charles X Gustav 1659', year='1659', y=1659.99, place='Camp before Sibiu &rarr; Sweden', st='partial', stt='read in part',
@@ -446,6 +446,11 @@ PAGES = [
          blurb='A letter of the marquis of Finale to his agents in Milan, its first eleven lines in a homophonic cipher with no decipherment of the time. Brice Dudout broke the key on eight lines and validated it on the other three (0.961 against 0.263): 91.3% of 184 cipher words sure, on Count Spinola and a man sent to His Majesty as trustworthy.',
          quote='&ldquo;neither he nor the one behind him will reach his aim&rdquo;',
          rights='Letter: Biblioteca Estense Universitaria, Modena, Autografoteca Campori; key and reading by Brice Dudout, Europe chiffr&eacute;e'),
+    dict(slug='kassel1586', footer_date='December 2026', label='Kassel alchemist&rsquo;s notes 1586', year='about 1586', y=1586.0, place='Universit&auml;tsbibliothek Kassel', st='solved', stt='key from the ciphertext',
+         title='Four cipher notes in an alchemist&rsquo;s notebook, Kassel, about 1586',
+         blurb='Four short notes in signs, most of them Greek letters, beside the recipes of an alchemical notebook (4&deg; Ms. chem. 60[3,3; catalogue 11861). They name copper, tin and quicksilver and say how to melt them together. Key recovered from the ciphertext alone; 30 of 31 words. Contributed by Jacob Houtrouw; separate second reading by Jakub Fr&#261;ckiewicz.',
+         quote='&ldquo;Las venus flissen, das ander auch. Geus under einander.&rdquo;',
+         rights='Images: Universit&auml;tsbibliothek Kassel, via ORKA, Public Domain Mark 1.0; transcription, key, reading and translation by Jacob Houtrouw with Claude Opus 5.6 (issue #3421), CC BY 4.0'),
     dict(slug='mercoeur1586', label='&ldquo;MR&rdquo; to Merc&oelig;ur 1586', year='[1586]', y=1586.48, place='? &rarr; Merc&oelig;ur, Brittany', st='stuck', stt='too short, no key',
          title='&ldquo;MR&rdquo; to the Duke of Merc&oelig;ur, 26 June [1586]',
          blurb='A slip in clear French with six cipher runs, 217 symbols of 55 kinds. Lasry&rsquo;s key for the volume and two other League keys of 1586 share no symbols with it, and a ciphertext-only solver scores the text no better than a shuffled copy; the cipher is not deciphered.',
@@ -1283,6 +1288,11 @@ PAGES = [
          blurb='An officer writing from a fortress asks to be excused. The key recovered from his fourteen lines of cipher at Marburg (R4500) reads the closing sentence. A second copy (R4536) carries a period decipherment that brings the total to 75 of 92 cipher words.',
          quote='&ldquo;damit ich aus allen fall entschuldigt sein&rdquo;',
          rights='Hessisches Staatsarchiv Marburg, HStAM 4 d Nr. 1218, via DECODE'),
+    dict(slug='kassel1637', footer_date='December 2026', label='Private list of alchemical signs', year='before about 1637', y=1637.0, place='Universit&auml;tsbibliothek Kassel', st='solved', stt='key from the ciphertext',
+         title='A private list of alchemical signs with their names in cipher, Kassel, before about 1637',
+         blurb='Fifty-three alchemical signs, each with its name in cipher, on three leaves of a Kassel volume (2&deg; Ms. chem. 15). The first 13 are not in their usual sense: the Sun means sal ammoniac. Key recovered from the ciphertext alone; 153 of 154 words. Found and contributed by Jacob Houtrouw.',
+         quote='Sun sign: &ldquo;Salarmoniac&rdquo;',
+         rights='Images: Universit&auml;tsbibliothek Kassel, via ORKA, Public Domain Mark 1.0; transcription, key, reading and translation by Jacob Houtrouw with Claude Opus 5.6 (issue #3426), CC BY 4.0'),
     dict(slug='malsburg1637', label='Malsburg to Wilhelm V 1637', year='1637', y=1637.1, place='Westphalia &rarr; Kassel', st='partial', stt='read in part',
          title='Otto von der Malsburg&rsquo;s cipher letters to Landgrave Wilhelm V, 1637',
          blurb='Ten letters of January to March 1637 from Hesse-Kassel&rsquo;s general war commissary in Westphalia, catalogued on HCPortal as unsolved. No fitting key was found among the Hesse-Kassel key sheets inspected; the homophonic two-digit table was recovered from the ciphertext alone, with digraph signs and a small code. 95.9% of 9,736 cipher groups decipher: unpaid garrisons, Ehrenbreitstein, the refused safe-conducts for the Cologne peace talks, the Dutch alliance. Larry Beck with ChatGPT recovered the second, alphabetic cipher on f. 12 as a period-five shift system and supplied a partial critical reading. Its three exceptional labels and local sign readings remain open, as do about forty numerical codes; the percentage covers the numerical cipher only.',
@@ -1794,6 +1804,11 @@ PAGES = [
          blurb='The one letter in a series of about thirty (BnF fr. 3669 no. 25) catalogued without a decipherment. No. 26 is the same despatch with a contemporary interlinear decipherment, and the text was transcribed from it. It covers the Valtelline, the reason for the Huguenot peace, and Savoy&rsquo;s push to draw France into war with Spain.',
          quote='&ldquo;principallement sy le Pape entroit dans la partialit&eacute;&rdquo;',
          rights='Manuscript rights: Biblioth&egrave;que nationale de France'),
+    dict(slug='egli1605', footer_date='December 2026', label='Raphael Egli&rsquo;s closing remark', year='1605&ndash;1621', y=1605.0, place='Universit&auml;tsbibliothek Kassel', st='solved', stt='key from the ciphertext',
+         title='Raphael Egli&rsquo;s closing remark, partly in cipher, 1605&ndash;1621',
+         blurb='Two lines at the end of an alchemical handbook (4&deg; Ms. chem. 58, f. 33v; catalogue 11864) say what fire and azoth are, and hide the names of the substances. A padding letter stands before every real one. All three words, from the ciphertext alone. Contributed by Jacob Houtrouw.',
+         quote='&ldquo;Ignis ist oleum SULPHURIS per se.&rdquo;',
+         rights='Images: Universit&auml;tsbibliothek Kassel, via ORKA, Public Domain Mark 1.0; transcription, key, reading and translation by Jacob Houtrouw with Claude Opus 5.6 (issue #3424), CC BY 4.0'),
     dict(slug='senisteros1605', label='Gara de Senisteros 1605', year='1605', y=1605.97, place='Alcal&aacute; &rarr; Juan de la Pe&ntilde;a', st='solved', stt='key from the ciphertext',
          title='Juan Gara de Senisteros to Juan de la Pe&ntilde;a, Alcal&aacute;, 23 December 1605',
          blurb='A Spanish churchman&rsquo;s private letter, copied into Oldenbarnevelt&rsquo;s papers (Nationaal Archief 3.01.14 inv. 2442), hides its secrets by writing the vowels as digits. The key came off the first cipher line and about 97% of 1,447 cipher words read. They tell how the writer forged his patron&rsquo;s signature to win a canonry and rectorship, and pass on a rumour about the Inquisitor Salcedo&rsquo;s ancestry.',
@@ -5447,6 +5462,11 @@ PAGES = [
          blurb='Three unsigned letters from the court at Prague to Archduke Ferdinand of Inner Austria during the quarrel of Rudolf II and Matthias, in a reciprocal letter-swap alphabet with code numbers for the Emperor, the King and others. Each carries its decipherment of the time; Hurter printed the first two in 1853. Andrew Beling transcribed the cipher, rebuilt and tested the table, and transcribed the third letter&rsquo;s decipherment, not found in print: 343 of 360 cipher words read, 15 doubtful words of letter 3 still open.',
          quote='&ldquo;malitia vel imprudentia in causa est&rdquo; &middot; letter 3, on the Emperor&rsquo;s ministers',
          rights='&Ouml;sterreichisches Staatsarchiv, HHStA, Hausarchiv, Familienakten 2-3; letters 1 and 2 printed by Hurter (1853)'),
+    dict(slug='kassel1610', footer_date='December 2026', label='Kassel recipes in cipher 1610', year='about 1610', y=1610.0, place='Universit&auml;tsbibliothek Kassel', st='partial', stt='key from adjacent plaintext, partial',
+         title='One cipher in two alchemical volumes, Kassel, about 1610',
+         blurb='The writer of a volume of recipes (4&deg; Ms. chem. 31) hid the drugs, the gold and the solvents in secret signs. The same key gives a Hebrew greeting on the cover of 4&deg; Ms. chem. 52 (catalogue 11863). Key from the clear words around the cipher; all 40 words of the recipes, one of three on the cover. Contributed by Jacob Houtrouw.',
+         quote='&ldquo;mit reinen EISEN BLECHEN NIDER GESCHLAGEN&rdquo;',
+         rights='Images: Universit&auml;tsbibliothek Kassel, via ORKA, Public Domain Mark 1.0; transcription, key, reading and translation by Jacob Houtrouw with Claude Opus 5.6 (issue #3422, #3423), CC BY 4.0'),
     dict(slug='bianchi', label='Antonio Bianchi', year='1610', y=1610.0, place='BnF Italien 2061', st='solved', stt='key from the ciphertext',
          title='Antonio Bianchi',
          blurb='Italian diplomatic correspondence on Spanish funds and troops, papal involvement, France and Venice, ambassadors, and the Duke of Savoy.',
@@ -6769,6 +6789,10 @@ IMAGES['enriquez1932'] = None
 IMAGES['tamez1920'] = None
 IMAGES['aguilar1915b'] = None
 IMAGES['kassel1594'] = None
+IMAGES['kassel1637'] = ('kassel1637_f58r.jpg', 'F. 58r, rows 1 to 13 and 38 to 50 of the list', 'Universit&auml;tsbibliothek Kassel, 2&deg; Ms. chem. 15, f. 58r (image 121), via ORKA, Public Domain Mark 1.0')
+IMAGES['kassel1610'] = ('kassel1610_f69v.jpg', 'F. 69v: how to make oil of vitriol sweet', 'Universit&auml;tsbibliothek Kassel, 4&deg; Ms. chem. 31, f. 69v (image 142), via ORKA, Public Domain Mark 1.0')
+IMAGES['kassel1586'] = ('kassel1586_f39v.jpg', 'F. 39v: &ldquo;drei theil kopfer, ein theil &hellip;&rdquo;', 'Universit&auml;tsbibliothek Kassel, 4&deg; Ms. chem. 60[3,3, f. 39v (image 84), via ORKA, Public Domain Mark 1.0')
+IMAGES['egli1605'] = ('egli1605_f33v.jpg', 'F. 33v, the last lines, with three words in cipher', 'Universit&auml;tsbibliothek Kassel, 4&deg; Ms. chem. 58, f. 33v (image 70), via ORKA, Public Domain Mark 1.0')
 IMAGES['figaro1893rmay'] = None
 IMAGES['sudan1914'] = ('sudan1914_groups.jpg', 'The top of telegram 672: the dictionary words Aglossa and fistularia and the five cipher groups', 'Durham University Library, Abbas Hilmi II papers, HIL/65/1122, frame 310, via Durham IIIF (CC BY-NC-ND 4.0)')
 IMAGES['arabe3048'] = ('arabe3048_lead.jpg', 'F. 63r: the incense written as trees', 'Bibliothèque nationale de France, Arabe 3048 f. 63r, via Gallica (btv1b108844973, view 66)')
