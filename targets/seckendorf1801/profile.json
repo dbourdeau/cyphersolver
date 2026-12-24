@@ -1,0 +1,184 @@
+{
+ "schema_version": 1,
+ "target": "seckendorf1801",
+ "title": "Report No 94 to the Duke of Württemberg, Paris, 22 July 1801 (HStA Stuttgart A 16 a Bü 713): ciphered sentence read with the Batz table",
+ "documents": [
+  {
+   "id": "report94",
+   "read": "read",
+   "shelfmark": "HStA Stuttgart, A 16 a Bü 713, view 31 right (report No 94)",
+   "date": "22 Jul 1801",
+   "year": 1801,
+   "country": "Germany",
+   "route": "Seckendorf, chargé d'affaires of Württemberg in Paris -> Duke of Württemberg",
+   "places": {
+    "from": "Paris",
+    "to": "Stuttgart"
+   },
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "none seen beside the passage; the bundle has clears of the time for other reports and was not read through"
+   },
+   "length": {
+    "tokens": 52,
+    "unit": "mixed",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Landesarchiv Baden-Württemberg viewer",
+    "image_quality": "poor",
+    "notes": "one AI copy without key; small capture, one group half covered by the mouse pointer"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "nomenclator",
+   "homophonic"
+  ],
+  "summary": "Codes of one and two letters for words, numbers 1-205 for letters (homophones) and nulls, codes of three letters for names and frequent terms, with a supplement of words.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 1508,
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "dots"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 1271,
+   "kinds": [
+    "common words",
+    "names",
+    "places",
+    "titles"
+   ],
+   "unread_groups": 1
+  },
+  "nulls": {
+   "present": true,
+   "count": 141
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "written once or twice",
+  "sibling_key": "The table of normann1801 (Bü 402); not that of normann1801ligny nor that of abel1797."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found: no clear seen beside the passage, but the bundle, which has clears of the time for other reports, was not read through. No edition or study found (24 Dec 2026); Hölzle 1937 not seen.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "Brice Dudout set the task and the rules (tables frozen and rule hashed before the test). AI agents found, copied, tested and read. No human palaeographer checked the copy.",
+  "models": [
+   "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Three Württemberg tables tried by a rule hashed beforehand, 10000 shuffled tables each: the table of normann1801 passes (98 % of the groups, score above every control); those of normann1801ligny and abel1797 fail.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The table filed with the instruction of the envoy Batz (Bü 402) of the same archive series was found to fit and applied.",
+  "contribution": [
+   "transcription"
+  ],
+  "validation": {
+   "date": "2026-12-24",
+   "verdict": "pass",
+   "file": "score.txt",
+   "notes": "Letter score -2.37 against -2.64 for the best of 10000 shuffled tables; the two other tables fail. No clear to compare with."
+  },
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "fraction_read": 0.98,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "decryption.txt: 51 of 52 groups have a value (apz is open)",
+  "codes_open": {
+   "open": 1,
+   "total": 47,
+   "tokens_open": 1
+  },
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "key of the Stuttgart chancery (Bü 402)",
+    "date": "1801"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "passage copied and read with the table published in normann1801",
+    "date": "2026-12-24"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "first group of line 2 half covered in the capture; cipher copied once",
+    "blocker": "not-attempted"
+   },
+   {
+    "item": "group apz, not in the table (probably a null)",
+    "blocker": "open-codes"
+   },
+   {
+    "item": "other ciphered reports of Bü 713 not copied",
+    "blocker": "not-attempted"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "report94",
+    "label": "Report No 94, Paris, 22 Jul 1801, ciphered sentence",
+    "transcription": "cipher.tsv",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 0.98,
+    "holes": 0,
+    "summary": "From the appointment of Count Philipp von Cobenzl as envoy to Paris people conclude that the Imperial court has peaceful intentions.",
+    "note": "No clear seen beside the passage; not claimed as a first reading."
+   }
+  ],
+  "key_file": "frozen/key_batz.tsv",
+  "notes": "No image is reproduced."
+ }
+}
