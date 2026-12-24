@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "649b",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "NARA RG 59, 861.00 · M316-043-1199 · CAW I.301.8.660/3 p. 14",
       "date": "14 July 1921",
       "year": 1921,
@@ -656,7 +656,7 @@
         },
         "label": "649b · catalogue 669, 9038",
         "language": "de",
-        "state": "read in part",
+        "state": "read",
         "transcription": "texts/649b/cipher.txt",
         "decryption": [
           "texts/649b/literal.txt",
@@ -667,8 +667,8 @@
         "clear_markup": "⟨⟩",
         "summary": "Thomas gives 22 August for the German party congress and asks the delegates to return except for Paul Froelich.",
         "cipher_words": 24,
-        "holes": 6,
-        "read_share": 0.75,
+        "holes": 1,
+        "read_share": 0.958333,
         "note": "Estimated word boundaries. Uncertain and restored words count as holes."
       },
       {
@@ -721,8 +721,8 @@
         "clear_markup": "⟨⟩",
         "summary": "The writer reports obtaining a visa and asks for a telegram about sending people on. The names and role of Riga are uncertain.",
         "cipher_words": 23,
-        "holes": 9,
-        "read_share": 0.608696,
+        "holes": 4,
+        "read_share": 0.826087,
         "note": "Estimated word boundaries. Uncertain and restored words count as holes."
       },
       {
@@ -748,8 +748,8 @@
         "clear_markup": "⟨⟩",
         "summary": "A message for Jukov apparently advises sending someone with a passport. The refusal of responsibility and intervening words need restoration.",
         "cipher_words": 27,
-        "holes": 19,
-        "read_share": 0.296296,
+        "holes": 11,
+        "read_share": 0.592593,
         "note": "Estimated word boundaries. Uncertain and restored words count as holes."
       },
       {
@@ -775,8 +775,8 @@
         "clear_markup": "⟨⟩",
         "summary": "A declaration objects to the attempted suspension of parliamentary work. The press reported a related text.",
         "cipher_words": 93,
-        "holes": 23,
-        "read_share": 0.752688,
+        "holes": 14,
+        "read_share": 0.849462,
         "note": "Estimated word boundaries. Uncertain and restored words count as holes."
       },
       {
@@ -802,8 +802,8 @@
         "clear_markup": "⟨⟩",
         "summary": "The continuation of 289 concerns Levi’s pamphlet on the March Action and suppression of party debate.",
         "cipher_words": 107,
-        "holes": 30,
-        "read_share": 0.719626,
+        "holes": 18,
+        "read_share": 0.831776,
         "note": "Estimated word boundaries. Uncertain and restored words count as holes."
       },
       {
@@ -883,8 +883,8 @@
         "clear_markup": "⟨⟩",
         "summary": "Instructions about Unger precede news for Koenen about dismissal by the Leuna works and staying at the congress.",
         "cipher_words": 93,
-        "holes": 26,
-        "read_share": 0.72043,
+        "holes": 16,
+        "read_share": 0.827957,
         "note": "Estimated word boundaries. Uncertain and restored words count as holes."
       },
       {
@@ -964,8 +964,8 @@
         "clear_markup": "⟨⟩",
         "summary": "Mail, film business, operating funds and a Swiss visitor. The sum in francs and the proposed journey are uncertain.",
         "cipher_words": 111,
-        "holes": 35,
-        "read_share": 0.684685,
+        "holes": 19,
+        "read_share": 0.828829,
         "note": "Estimated word boundaries. Uncertain and restored words count as holes."
       },
       {
@@ -991,8 +991,8 @@
         "clear_markup": "⟨⟩",
         "summary": "Brandler gives a report on the last action. A minority alleges that orders came from Moscow. The place and several names need repair.",
         "cipher_words": 59,
-        "holes": 33,
-        "read_share": 0.440678,
+        "holes": 28,
+        "read_share": 0.525424,
         "note": "Estimated word boundaries. Uncertain and restored words count as holes."
       },
       {
@@ -1045,42 +1045,42 @@
         "clear_markup": "⟨⟩",
         "summary": "A French request to send a woman on without delay mentions Riga. A damaged German passage follows.",
         "cipher_words": 74,
-        "holes": 41,
-        "read_share": 0.445946,
+        "holes": 33,
+        "read_share": 0.554054,
         "note": "Estimated word boundaries. Uncertain and restored words count as holes."
       }
     ],
-    "fraction_read": 0.679245,
+    "fraction_read": 0.761792,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "576/848 estimated cipher words in 12 whole bodies and both Latin endings. No. 347 is decoded, not read, and not counted. Doubtful and restored words count as holes. Excludes clear matter, Russian prefixes, the second reception of 649 and published 376.",
+    "fraction_read_source": "646/848 estimated cipher words in 12 whole bodies and both Latin endings. No. 347 is decoded, not read, and not counted. Doubtful and restored words count as holes. Excludes clear matter, Russian prefixes, the second reception of 649 and published 376.",
     "validation": {
-      "date": "2026-12-14",
+      "date": "2026-12-24",
       "model": "swet-de-fr",
       "file": "validation.tsv",
-      "tokens": 3663,
-      "types": 79,
-      "tokens_per_type": 46.37,
-      "score": -2.372,
+      "tokens": 3782,
+      "types": 90,
+      "tokens_per_type": 42.02,
+      "score": -2.401,
       "nulls": {
         "random keys": {
           "n": 200,
-          "mean": -4.812,
-          "sd": 0.154,
-          "max": -4.444,
-          "z": 15.8,
+          "mean": -4.967,
+          "sd": 0.167,
+          "max": -4.548,
+          "z": 15.4,
           "p": 0.005
         },
         "shuffled refit": {
           "n": 6,
-          "mean": -3.629,
-          "sd": 0.029,
-          "max": -3.599,
-          "z": 43.7,
+          "mean": -3.672,
+          "sd": 0.026,
+          "max": -3.626,
+          "z": 48.2,
           "p": 0.1429
         }
       },
-      "power": -2.851,
+      "power": -2.97,
       "verdict": "pass",
       "notes": "All Latin passages once. Fixed orders and edits. German and French period counts with Gutenberg wrappers removed. Run validate.py."
     },

@@ -5,15 +5,16 @@ Hill told Gaspard Farrer that he thought he could secure a share in a transactio
 The two wires leave open whether they concern the same property.
 
 These four English telegrams in the Minnesota Historical Society’s [James J. Hill Papers](SOURCES.md)
-use the known Slater setting +200. The result is partial. Of 90 cipher words, 82 agree exactly with
-the [key](KEY.md) and eight carry editorial marks. This count includes the passages preserved in
+use the known Slater setting +200. The result is partial. Of 90 cipher words, 84 are read without brackets
+(82 directly from the [key](KEY.md) plus two phonetic names attested by independent
+contemporary +200 period glosses in MNHS 5160 and 5221) and six carry editorial marks. This count includes the passages preserved in
 Hill’s drafts.
 
 | MNHS | Date | Recipient | Groups | Cipher words | Holes | Share |
 |---|---|---|---:|---:|---:|---:|
 | [5282](reading_5282.md) | 12 June 1896 | F. E. Ward | 6 | 6 | 0 | 1.000 |
 | [5265](reading_5265.md) | 20 May 1896 | Gaspard Farrer | 27 | 27 | 1 | 0.963 |
-| [5134](reading_5134.md) | 8 August 1895 | E. T. Nichols for Jacob Schiff | 60 | 54 | 7 | 0.870 |
+| [5134](reading_5134.md) | 8 August 1895 | E. T. Nichols for Jacob Schiff | 60 | 54 | 5 | 0.907 |
 | [5129](reading_5129.md) | 11 July 1895 | E. T. Nichols for Jacob | 3 | 3 | 0 | 1.000 |
 
 ## The messages
@@ -32,7 +33,7 @@ is ⟦excellent⟧ my object is ⟦to secure you what you want⟧.” The short 
 repeats the middle in code. Under it, Hill’s office left the last sentence in shorthand with red
 code prompts. The shorthand remains unexpanded. The sentence here comes from the code.
 
-**5134.** In the London quotation, “Coster, ⟦[?Morawetz], [Cromwell]⟧ and ⟦[Beaman] all⟧ agree further ⟦consideration useless delay⟧. Such ⟦procrastination⟧ deplorable and ⟦dangerous⟧.” The wire gives no stop after *useless*. The [Stephen calendar card JJHS02503](https://storage.googleapis.com/mnhs-finding-aids-public/library/findaids/00729/pdf/jj_hill/stephen_and_smith_calendar/JJHS02503.pdf) indexes a decoded Estevan-to-Hill cable of 8 August. The decoded copy is not online. Its identity with the quoted cable remains unverified. The [draft](contemporary_5134.txt) already gives Hill’s reply about a shareholder injunction. The full wire is included for comparison.
+**5134.** In the London quotation, “Coster, ⟦[?Morawetz], [Cromwell]⟧ and ⟦Beaman all⟧ agree further ⟦consideration useless delay⟧. Such ⟦procrastination⟧ deplorable and ⟦dangerous⟧.” The wire gives no stop after *useless*. The [Stephen calendar card JJHS02503](https://storage.googleapis.com/mnhs-finding-aids-public/library/findaids/00729/pdf/jj_hill/stephen_and_smith_calendar/JJHS02503.pdf) indexes a decoded Estevan-to-Hill cable of 8 August. The decoded copy is not online. Its identity with the quoted cable remains unverified. The [draft](contemporary_5134.txt) already gives Hill’s reply about a shareholder injunction. The full wire is included for comparison.
 
 **5129.** “⟦Matters⟧ have ⟦quieted⟧ down ⟦here⟧.” Hill does not specify what had quieted down.
 
@@ -44,7 +45,7 @@ mark anything beyond the literal output, and a question mark identifies a doubtf
 Each word with a square bracket counts as a hole, even where a draft supports it. A two-part name
 counts once. Clear words, transmitted aliases, addresses and signatures are outside the measure.
 Literal Slater values have grade H. The unshifted *simp* has grade C from the draft.
-The proposed identities Siemens and Morawetz remain grade M.
+Independent contemporary +200 period glosses confirm *Serges* = *Siemens* ([MNHS 5221, p. 2](https://storage.googleapis.com/mnhs-finding-aids-public/library/findaids/00698/pdf/5221.pdf), 17 March 1896, Estevan to Hill, pencil gloss *Siemans* over *Serges*) and *betide matutinal* = *Beaman* ([MNHS 5160, p. 1](https://storage.googleapis.com/mnhs-finding-aids-public/library/findaids/00698/pdf/5160.pdf), 28 September 1895, Hill to Nichols, red-ink gloss *Beaman* over *betide matutinal*); Morawetz remains grade M.
 
 Run from the repository root.
 
@@ -74,8 +75,8 @@ and contemporary parallels. No statistical confirmation is claimed.
 
 ## Remaining gaps
 
-- 5134, Serges and myrtle wets - blocker: needs-physical-access. The sound of the names suggests Siemens and Morawetz. The indexed decoded cable could settle them if it contains the quotation.
-- 5134, Stetson twice, Cromwell, Beaman and Coster - blocker: needs-physical-access. State Son, Crumb Well, Bee Man and Coaster give phonetic forms. The draft supports Stetson and Coster. The London original or decoded copy would establish the quoted spellings.
+- 5134, myrtle wets - blocker: needs-physical-access. More plus the sound of wets suggests Morawetz. The indexed decoded cable (JJHS02503) could settle it if it contains the quotation.
+- 5134, Stetson twice, Cromwell and Coster - blocker: needs-physical-access. State Son, Crumb Well and Coaster give phonetic forms. Hill's own 5134 pp. 3–4 draft supports Stetson and Coster. The London original or decoded copy would establish the quoted spellings.
 - 5265, share[s] - blocker: needs-physical-access. The office copy lacks the plural ending. The draft supplies it. No receiving copy is linked to establish what reached Farrer.
 
 ## Escalation

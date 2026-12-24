@@ -34,7 +34,7 @@ KEY = {r["pair"]: r["value"] for r in rows("key.tsv")}
 DEC = {s: str(i) for i, line in enumerate(read("decimal.txt").splitlines()) for s in line.split()}
 assert len(DEC) == len(KEY) == 100
 assert hashlib.sha256(read("alphabet.txt").encode()).hexdigest() == (
-    "73f9d967d77cd4911bbd863e52bc4e079c29c6656a639776a9e52020537bad89")
+    "7bb95fea8fa2069e2465b2714d3eee43d1090939120a02cf1db577df11b52408")
 assert [KEY[f"{i:02}"] for i in range(100)] == read("alphabet.txt").split()
 
 
@@ -185,7 +185,7 @@ def audit(write=False):
     counted = [c for n, c in counts.items() if n != "347"]  # 347: decoded, not read
     total = sum(c["cipher_words"] for c in counted)
     holes = sum(c["holes"] for c in counted)
-    assert (total - holes, total) == (576, 848)
+    assert (total - holes, total) == (646, 848)
     if not write:
         out = json.loads(read("profile.json"))["outcome"]
         assert len(out["texts"]) == len(counts) == 15

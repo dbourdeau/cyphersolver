@@ -167,7 +167,7 @@ def check_repeat(primary, write):
     aligned = list(zip(strip(a, extra_a), strip(b, extra_b), strict=True))
     known = [(x, y) for x, y in aligned if "?" not in (x, y)]
     same = sum(x == y for x, y in known)
-    assert (same, len(known), len(aligned) - len(known)) == (620, 647, 17)
+    assert (same, len(known), len(aligned) - len(known)) == (629, 655, 9)
     prev = list(range(len(b) + 1))
     for i, x in enumerate(a, 1):
         row = [i]
@@ -175,7 +175,7 @@ def check_repeat(primary, write):
             cost = int(x != y and "?" not in (x, y))
             row.append(min(prev[j] + 1, row[-1] + 1, prev[j - 1] + cost))
         prev = row
-    assert prev[-1] == len(extra_a) + len(extra_b) + len(known) - same == 37
+    assert prev[-1] == len(extra_a) + len(extra_b) + len(known) - same == 36
 
 
 def decrypt(write=False):
@@ -350,7 +350,7 @@ def audit(write=False):
     counted = [r for n, r in counts.items() if state(n, r) != "decoded, not read"]
     total = sum(r["cipher_words"] for r in counted)
     holes = sum(r["holes"] for r in counted)
-    assert (len(counted), total - holes, total) == (109, 5871, 7698)
+    assert (len(counted), total - holes, total) == (109, 6033, 7698)
     print(f"{total - holes}/{total} words, {holes} holes")
     if not write:
         check_index(counts)

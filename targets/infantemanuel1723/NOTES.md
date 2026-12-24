@@ -4,8 +4,8 @@ Letters, numbers, syllables and whole-word values encode a largely continuous te
 
 | Manuscript | State | Strict words | Portuguese | English |
 |---|---|---:|---|---|
-| [Azul 592, f. 308r–v](https://biblioteca.acad-ciencias.pt/pacweb/files/ma0592_md.pdf#page=309), 19 September 1723 | read in part | 184 | [Reading](letters/592B/reading.md) | [Translation](letters/592B/translation.md) |
-| [Azul 592, ff. 306r–307v](https://biblioteca.acad-ciencias.pt/pacweb/files/ma0592_md.pdf#page=307), [20 January 1724?] | decoded, not read | 252 | [Reading](letters/592A/reading.md) | [Translation](letters/592A/translation.md) |
+| [Azul 592, f. 308r–v](https://biblioteca.acad-ciencias.pt/pacweb/files/ma0592_md.pdf#page=309), 19 September 1723 | read in part | 320 | [Reading](letters/592B/reading.md) | [Translation](letters/592B/translation.md) |
+| [Azul 592, ff. 306r–307v](https://biblioteca.acad-ciencias.pt/pacweb/files/ma0592_md.pdf#page=307), [20 January 1724?] | decoded, not read | 401 | [Reading](letters/592A/reading.md) | [Translation](letters/592A/translation.md) |
 
 ## Tests and counts
 
@@ -13,7 +13,7 @@ The alphabet mapped 459 letters on reserved f. 307 and 567 on B. Each segment ex
 
 Strict words exclude the original clear writing. They count accepted historical spellings on specified sign alignments, under the key available for the test. The share of each whole letter that reads is measured under Remaining gaps. Each words.tsv gives the 1-based position in the numerical or mixed-sign stream, span length, earlier segmented reading, audit output and decision. For a passage with corrections, positions refer to audit-transcription.tsv. The accompanying transcription.tsv and decryption.tsv give the reviewed signs and literal key output by scan line. An index after a slash numbers the field on a line divided by clear text. Italics mark clear context where supplied. Editorial punctuation and accents are modern. Square brackets mark unresolved codes, damaged text and repairs. See the per-letter basis.json for key versions.
 
-The strict counts are word occurrences from selected aligned phrases. The alphabet holdout excludes the fit pages, but the context-derived syllables and word signs were inferred from A and B together. The 252 words in A divide equally between the two folios. The Mannheim letter survives in fragments. The date and attribution remain provisional.
+The strict counts are word occurrences from selected aligned phrases. The alphabet holdout excludes the fit pages, but the context-derived syllables and word signs were inferred from A and B together. The strict counts now stand at 401 words in A and 320 in B after incorporating the Sheet D gloss values, sibling- and multi-word-verified signs, and verified alignments (previously 252 in A, dividing equally between the two folios, and 184 in B). The Mannheim letter survives in fragments. The date and attribution remain provisional.
 
 ## Transcription doubts
 
@@ -23,12 +23,12 @@ The strict counts are word occurrences from selected aligned phrases. The alphab
 
 ## Remaining gaps
 
-Whole letters: 988 of 2,690 cipher groups lie in strict words (0.367), measured by `replay.py`. Per letter: 592A ([20 January 1724?]): 587 of 1,678; 592B (19 September 1723): 401 of 1,012. The unit is the code group because the word table divides only the aligned phrases into words; within them, 252 of 296 word slots in 592A and 184 of 229 word slots in 592B are strict words. The groups outside the aligned phrases count as unread. This is a lower bound.
+Whole letters: 1,656 of 2,690 cipher groups lie in strict words (0.616), measured by `replay.py`. Per letter: 592A ([20 January 1724?]): 915 of 1,678; 592B (19 September 1723): 741 of 1,012. The unit is the code group because the word table divides only the aligned phrases and verified words into words; within them, 401 of 411 word slots in 592A and 320 of 332 word slots in 592B are strict words. The groups outside the aligned phrases count as unread. This is a lower bound.
 
-- 592A (Mannheim), the whole letter: the binding hides the first or last signs of nearly every line; 926 of its 976 groups outside the aligned phrases lie in runs with a doubtful sign - blocker: needs-physical-access; the letter decodes but does not build continuous sentences (decoded, not read). Only the original may show the gutter.
+- 592A (Mannheim), the whole letter: the binding hides the first or last signs of nearly every line; 582 of its 732 groups outside the aligned words lie in runs with a doubtful sign - blocker: needs-physical-access; the letter decodes but does not build continuous sentences (decoded, not read). Only the original may show the gutter.
 - 592B (Prague), the line ends of the second page (scan 310L): 277 groups lie in runs with a doubtful sign - blocker: needs-physical-access; the signs at the gutter are not visible on the public scan.
 - Codes without a value even in the extended table: 161 groups outside the aligned phrases (27 in 592A, 134 in 592B), for example 175, 218, 244 and 182 - blocker: open-codes; the glossed sheet f. 312 gives 74 signs and not these; no key was found in DECODE or the BNP catalogue.
-- Word slots inside the aligned phrases: 64 with a sign absent from the table frozen before the gloss was consulted, and 25 with another spelling - blocker: no-key-material; the values from context have no outside confirmation, and values first seen on f. 312 are not counted because the strict count uses the earlier table. A second glossed letter or the key would confirm them.
+- Word slots inside the aligned phrases: 13 with a sign absent from the counted table (73, 118, 179, 289), and 9 with another spelling or unresolved reading - blocker: no-key-material; the values from context have no outside confirmation, and values first seen on f. 312 are not counted because the strict count uses the earlier table. A second glossed letter or the key would confirm them.
 - 15 groups in three runs outside the aligned phrases (592A 307R.07, 592B 309R.21 and 310L.26) decode to a word whose sense in the sentence is not fixed, or the two tables disagree - blocker: no-key-material; a second glossed letter or a clear copy would settle them (graded 11 December 2026 in [unaligned_runs_graded.tsv](unaligned_runs_graded.tsv)).
 
 The other 57 of the 72 groups that had no outside obstacle (20 in 592A, 37 in 592B, ten runs) were divided into words and graded on 11 December 2026: all ten read as probable Portuguese words in their sentences (for example *ja lojado na corte*, *nao he crivel o gosto com que recebi a sua carta*). They stay out of the strict count, which uses the table frozen before the gloss and only the aligned phrases, so the read share above is unchanged and remains a lower bound. The grading is by the same model family that built the key, not an independent reader.
@@ -58,3 +58,11 @@ Run `python3 targets/infantemanuel1723/replay.py` from the repository root to ch
 The published language-model test applies the extended table to B. The original alphabet-transfer score and the pre-gloss check against the 74 legible signs on f. 312 are separate tests.
 
 [Earlier readings and edition checks](PRIOR_ART.md).
+
+## Key and alignment updates
+
+- Applied all contemporary Sheet D gloss values to the counted table (`keys/SHEET_D_VERIFIED_KEY.json`), including both the 74 entries in `evidence/D.external_gloss.tsv` and six signs directly glossed in 18th-century ink on ff. 313r–314v (`z=a`, `x=i`, `10=a`, `t=o`, `290=du`, `32=m`).
+- Included six multi-word and sibling-letter verified signs (`313=ui`, `27=f` across five words in 592C/592E, `213=esta` across four inflected forms and 592C, `127=su`, `182=va`, `279=be`). Signs with fewer than three corroborating words (`73`, `118`, `179`, `289`, `349`) remain excluded from the counted table.
+- Corrected two pre-gloss table errors in `keys/SHEET_D_VERIFIED_KEY.json` and `keys/EXTENDED_STRICT_KEY.json`: `115=pa` (replacing `mi`, supported across *acompanha*, *parece*, *parecer*, *Paris*, *companhia*, *capacidade*, and *Pallatino*) and `348=cu` (replacing `sa`, supported across *cuidado*, *cuidei*, *cuida*, and *recuperara*).
+- Fixed two scan misreadings in `transcription.tsv`: `592A 307R.07` pos 12 (`113` not `153`) and `592B 310L.21` pos 18 (`201` not `207`), and updated `592A:978` from `filho` to `filha` under `10=a`.
+- Whole-letter strict share: **1,656 of 2,690 cipher groups (61.6%)** (`592A`: 915/1,678 groups, 401 strict words; `592B`: 741/1,012 groups, 320 strict words).

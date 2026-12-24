@@ -21,7 +21,7 @@ Restored: ella (39r:05), apparenza (39v:06), lei (40r:03), causa (40v:02), non (
 39r:06   consorte~
 39r:07   [?ceno] [?ere] che non [?ene] [?paraaria] con [?ma] per~ far~
 39r:08   [?chasea] sapendo~ che non la compiaceria se non parlasse~ col
-39r:09   suo~ consorte ci a far satisfar detti soi
+39r:09   suo consorte ci a far satisfar detti soi
 39r:10   debiti non delli censi a venire~ ma delli passati
 39r:11   [?oo]
 39r:12   dire~ quello che
@@ -37,13 +37,13 @@ Restored: ella (39r:05), apparenza (39v:06), lei (40r:03), causa (40v:02), non (
 39v:01   li restituissimo il suo
 39v:02   ritenire~ detti censi per poterne disporre~
 39v:03   secondo~ [?al] voler~ da lei delli quali
-39v:04   per noi debiti di Sua Signoria ella
+39v:04   per noi debiti di Sua Signoria [?ela]
 39v:05   egli fatto~ far~ contro di noi tante~ false~ querele in corte di
 39v:06   qualche apparenza! d'honesto~ prefata~ signora
 39v:07   contessa
 39v:08   alla~ quale~ [?omel]
 39v:09   figliolo~
-40r:01   la contessa et d'essersi~
+40r:01   la contessa [?et] d'essersi~
 40r:02   doluta de~ mali portamenti~ usateli~ dal suo consorte
 40r:03   verso~ lei! ma anco~ del~ figliolo~
 40r:04   dubita d'esser [?sorrata] a~ venir~ presto~ a lite seco
@@ -59,14 +59,14 @@ Restored: ella (39r:05), apparenza (39v:06), lei (40r:03), causa (40v:02), non (
 40r:16   noi facessimo~ [?safsfa] [?rosso] i
 40r:17   debiti delli censi passati
 40r:19   che li censi scorsi
-40r:20   della ribellione~ del suo consorte~
+40r:20   della ribellione del suo consorte~
 40r:22   come [?datio] se ne a mostrar
-40v:01   haverne~ commissione~ da noi è scorso sino al
+40v:01   haverne~ commissione da noi è [?scorso] sino al
 40v:02   tempo [?o] ella [?restisuti] se non è~ suo ma a causa! della sua
 40v:03   ribellione non! s'ha~ da~ haver~ nulla
 40v:04   su li [?eo] censi passati in pagar~ [?osso] i debiti
 40v:05   su li futuri~ esser~ certo!
-40v:06   che li pagaremo~ a satisfattione~ sua~ che
+40v:06   che li pagaremo a satisfattione~ sua~ che
 40v:07   del suo consorte resti~ capa-
 40v:08   ce da pagare li sudetti censi   (H)
 40v:09   restar~ malcontenta da noi fuor~ di proposito contro   (H)
@@ -104,7 +104,7 @@ suo. Ma che, quanto {25}{27} alli censi passati, che no sappiamo di quai censi e
 haver da noi censo alcuno, se non […] che li restituissimo il suo.
 **39v.** Et per detta causa vi scrivessimo a dì passati che facessimo ritenire detti censi per poterne disporre secondo [il] voler
 da lei, delli quali, quando si volesse far satisfare per noi debiti di Sua Signoria, ella po ben pensare che, havendo egli fatto far
-contro di noi tante false querele in corte di {23}, [non vi è] qualche apparenza d'honesto ; siché dite alla prefata signora
+contro di noi tante false querele in corte di [omitted clear line: non mancarìa di far questa che harria [?fors] …] {23}, [non vi è] qualche apparenza d'honesto ; siché dite alla prefata signora
 contessa che, considerato quello che potiamo fare, che lo faremo più che volentieri per satisfattion di S. S. {23}, alla quale […]
 figliolo desideramo.
 **40r (Post.).** Et perché ci scrivete che detta […] la contessa, doppo d'essersi doluta de' infiniti mali portamenti usateli dal suo

@@ -22,7 +22,7 @@ relieved, or other actions [important] to my monarchy carried out. The galleys s
 [can] in [?] France while the Valtellina action is carried out; and when that is finished and the season comes in
 which they must withdraw, the squadrons shall do so to their stations, the Spanish one returning to Catalonia,
 and with it ten [?] or six galleys of Genoa with everything needed to winter in Spain, for the Marquis of
-Villafranca should have at least 16 galleys for what is to be done here in the [winter]; and [?] these galleys I
+Villafranca should have at least 16 galleys for what is to be done here in the winter; and [?] these galleys I
 have mentioned with [garrison] [?], and all the [other] squadrons are to be ready by the first of April, unless I
 order it earlier. In this conformity it is my will that you arrange and carry out what concerns you. I also
 advise the Marquis of [Villafranca] that once the Valtellina action is over, if the Majorcans can be spared
@@ -30,7 +30,7 @@ advise the Marquis of [Villafranca] that once the Valtellina action is over, if 
 carried out so quickly that before the end of August or at the end of [?] [?] your ..., having [?] the [sufficient]
 [men] to [attack] some post on land or islands, I charge you to do it and press for it, since the whole month of
 September would remain, which will be good at sea; and since summer came so late this year, it may be believed
-that [winter] too [will come] [?] later. It would be a great service and would [advance] our affairs greatly if this
+that winter too [will come] [?] later. It would be a great service and would [advance] our affairs greatly if this
 same year, with that fleet, the matter of the passes could be achieved and a post of importance held in France,
 [doing] damage to the commerce of France in the meantime while the Valtellina business is carried out, from which
 it could follow that the French would be assured that you do not intend anything else [?] a post [on] land, so

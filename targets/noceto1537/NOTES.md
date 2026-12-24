@@ -2,7 +2,7 @@
 
 An unsigned informant writes that help for the Florentine exiles will come *freddamente*. The parties are reluctant to spend before they see *il Turcho in essere*. Which Ottoman undertaking was meant remains unclear. Noceto forwarded the enclosure to Francesco Campana. The date and place belong to Noceto’s covering letter.
 
-**Read in part: 158 of 171 words (92.4%)**, measured by the README word rule. Of the 13 holes, six are the name codes 21, 22 and 35. The other seven are four letters the writer wrote wrong or left out, one group under a blot, one group with no secure value and one doubtful sign. [Reading](reading_it.md) · [English](translation_en.md)
+**Read in part: 159 of 171 words (93.0%)**, measured by the README word rule. Of the 12 holes, six are the name codes 21, 22 and 35. The other six are four letters the writer wrote wrong or left out, one group under a blot and one group with no secure value. [Reading](reading_it.md) · [English](translation_en.md)
 
 ## Key and reading
 
@@ -18,11 +18,11 @@ A second transcription of the reserve supports 35 words in grammatical runs (165
 
 ## Transcription
 
-[transcription.txt](transcription.txt) is the corrected copy; the first copy is kept as [transcription_first.txt](transcription_first.txt). [editorial_collation.tsv](editorial_collation.tsv) lists each line that differs, with both copies and the reason. Lines 1, 6 and 12 were re-read on the image after the fit. Nine groups in lines 2, 3, 7, 13, 15 and 18 were corrected on 11 December 2026 on the archive's full-size image (2,000 px), enlarged, at every place where the first copy, the key and the sense disagreed. In four places a faint 6 after 8 had been read as 0, 20 had been read as 30, and 46 had been read as 40. At 13.11, 15.3 and 18.25 the second independent transcription already had the corrected figure. In five other places the image confirms the first copy, and the reading marks the difference.
+[transcription.txt](transcription.txt) is the corrected copy; the first copy is kept as [transcription_first.txt](transcription_first.txt). [editorial_collation.tsv](editorial_collation.tsv) lists each line that differs, with both copies and the reason. Lines 1, 6 and 12 were re-read on the image after the fit. Eight groups in lines 2, 3, 7, 15 and 18 remain corrected from the first copy (initially nine on 11 December 2026 on the archive's full-size 2,000 px image; line 13 group 11 was restored to the first copy's `90` on 24 December 2026 after a blind single-sign visual check). In four places a faint 6 after 8 had been read as 0, 20 had been read as 30, and 46 had been read as 40. At 15.3 and 18.25 the second independent transcription already had the corrected figure. In five other places the image confirms the first copy, and the reading marks the difference.
 
 ## Transcription doubts
 
-- 13.11 — read: 70. Checked: image, decode, independent transcription; the image and the second transcription show 70, which gives *guono*. The sense wants 90 (*buono*), marked [b]uono and counted as a hole.
+- 13.11 — read: 90. Checked: image, decode, blind single-sign visual check (medium confidence; 2/2 high-confidence controls on 70 and 90); restores the first copy's 90 (*buono*), which removes the hole.
 - 15.3 — read: 21. Checked: image, decode, independent transcription; the first copy had 22. The image and the second transcription show 21, without the underline of the 22 at 3.26. It is a name code either way.
 - 16.11 — read: 30. Checked: image, decode, independent transcription; at higher magnification the second reader accepted the tailed 3 (*intendere*).
 - 18.25 — read: 50. Checked: image, decode, independent transcription; the first copy had 30. The image and the second transcription show 50 (*mezo*).
@@ -34,7 +34,6 @@ A second transcription of the reserve supports 35 words in grammatical runs (165
 
 - Name codes 21 (9.27, 15.3), 22 (3.26, 12.35, 13.25) and 35 (15.19) - blocker: no-key-material; no key of this cipher is known, and the enclosure and Noceto's covering letter name no one who fits.
 - Four letters the writer wrote wrong or left out: mancher[ò], sia[t]ene, piglie[r]à, in[t]endere - blocker: too-short; each figure is clear on the full-size image, and no second copy of the enclosure exists to show the writer's intent.
-- [b]uono (13.11, written 70) - blocker: too-short; one place, perhaps a misformed 9, and nothing else in the text decides it.
 - im[b?]archarli (9.5, group 96) - blocker: too-short; one occurrence, b by sense only.
 - sta[…]to (10.30) - blocker: illegible; an ink blot covers the group on the full-size image, the largest the archive serves.
 

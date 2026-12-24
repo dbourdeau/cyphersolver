@@ -11,7 +11,10 @@
       "year": 1921,
       "country": "Soviet Russia",
       "route": "Moscow to Berlin",
-      "places": {"from": "Moscow", "to": "Berlin"},
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
       "language": "Russian",
       "cleartext_in_document": "separate passages",
       "plaintext": {
@@ -41,7 +44,10 @@
       "year": 1921,
       "country": "Soviet Russia",
       "route": "Moscow to Berlin",
-      "places": {"from": "Moscow", "to": "Berlin"},
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
       "language": "Russian",
       "cleartext_in_document": "separate passages",
       "plaintext": {
@@ -71,7 +77,10 @@
       "year": 1921,
       "country": "Soviet Russia",
       "route": "Moscow to Berlin",
-      "places": {"from": "Moscow", "to": "Berlin"},
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
       "language": "Russian",
       "cleartext_in_document": "separate passages",
       "plaintext": {
@@ -101,7 +110,10 @@
       "year": 1921,
       "country": "Soviet Russia",
       "route": "Moscow to Berlin",
-      "places": {"from": "Moscow", "to": "Berlin"},
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
       "language": "Russian",
       "cleartext_in_document": "separate passages",
       "plaintext": {
@@ -131,7 +143,10 @@
       "year": 1921,
       "country": "Soviet Russia",
       "route": "Berlin to Moscow",
-      "places": {"from": "Berlin", "to": "Moscow"},
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
       "language": "Russian",
       "cleartext_in_document": "separate passages",
       "plaintext": {
@@ -161,7 +176,10 @@
       "year": 1921,
       "country": "Soviet Russia",
       "route": "Moscow to Berlin",
-      "places": {"from": "Moscow", "to": "Berlin"},
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
       "language": "Russian",
       "cleartext_in_document": "separate passages",
       "plaintext": {
@@ -191,7 +209,10 @@
       "year": 1921,
       "country": "Soviet Russia",
       "route": "Moscow to Berlin",
-      "places": {"from": "Moscow", "to": "Berlin"},
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
       "language": "Russian",
       "cleartext_in_document": "separate passages",
       "plaintext": {
@@ -221,7 +242,10 @@
       "year": 1921,
       "country": "Soviet Russia",
       "route": "Moscow to Berlin",
-      "places": {"from": "Moscow", "to": "Berlin"},
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
       "language": "Russian",
       "cleartext_in_document": "separate passages",
       "plaintext": {
@@ -251,7 +275,10 @@
       "year": 1921,
       "country": "Soviet Russia",
       "route": "Berlin to Moscow",
-      "places": {"from": "Berlin", "to": "Moscow"},
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
       "language": "Russian",
       "cleartext_in_document": "separate passages",
       "plaintext": {
@@ -281,7 +308,10 @@
       "year": 1921,
       "country": "Soviet Russia",
       "route": "Berlin to Moscow",
-      "places": {"from": "Berlin", "to": "Moscow"},
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
       "language": "Russian",
       "cleartext_in_document": "separate passages",
       "plaintext": {
@@ -311,7 +341,10 @@
       "year": 1921,
       "country": "Soviet Russia",
       "route": "Moscow to Berlin",
-      "places": {"from": "Moscow", "to": "Berlin"},
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
       "language": "Russian",
       "cleartext_in_document": "separate passages",
       "plaintext": {
@@ -595,8 +628,8 @@
         "summary": "A demand for accounts of the sale of Soviet notes, with a warning about personal responsibility.",
         "note": "Estimated word divisions. Each bracketed word counts as one hole. See division.txt.",
         "cipher_words": 39,
-        "holes": 17,
-        "read_share": 0.564103,
+        "holes": 13,
+        "read_share": 0.666667,
         "state": "read in part"
       },
       {
@@ -715,8 +748,8 @@
         "summary": "Litvinov calls for press coverage and demonstrations over a French note to Poland.",
         "note": "Estimated word divisions. Each bracketed word counts as one hole. See division.txt.",
         "cipher_words": 71,
-        "holes": 17,
-        "read_share": 0.760563,
+        "holes": 16,
+        "read_share": 0.774648,
         "state": "read in part"
       },
       {
@@ -744,9 +777,9 @@
         "clear_markup": "⟨⟩",
         "summary": "A circular disputes allegations in a British note. Several names and the handover date are damaged.",
         "note": "Estimated word divisions. Each bracketed word counts as one hole. See division.txt.",
-        "cipher_words": 53,
-        "holes": 33,
-        "read_share": 0.377358,
+        "cipher_words": 50,
+        "holes": 17,
+        "read_share": 0.66,
         "state": "read in part"
       },
       {
@@ -941,37 +974,37 @@
       }
     ],
     "class": "read in part",
-    "fraction_read": 0.685805,
+    "fraction_read": 0.717949,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "430/627 estimated cipher words across eleven dispatches. Bracketed repairs and unknowns count as holes. Clear headings, additional receptions and the unheaded fragment excluded. See extent.tsv.",
+    "fraction_read_source": "448/624 estimated cipher words across eleven dispatches (upstream total was 627; 3 of those words never existed because of a wrong gap split in N534d46; share over the old total is 448/627). Bracketed repairs and unknowns count as holes. Clear headings and the unheaded fragment excluded. See extent.tsv.",
     "validation": {
-      "date": "2026-12-14",
+      "date": "2026-12-24",
       "model": "ru-dvp-vi",
       "file": "validation.tsv",
-      "tokens": 2752,
+      "tokens": 2758,
       "types": 95,
-      "tokens_per_type": 28.97,
-      "score": -2.366,
+      "tokens_per_type": 29.03,
+      "score": -2.312,
       "nulls": {
         "random keys": {
           "n": 200,
-          "mean": -4.401,
-          "sd": 0.045,
-          "max": -4.24,
-          "z": 45.4,
+          "mean": -4.4,
+          "sd": 0.046,
+          "max": -4.233,
+          "z": 45.8,
           "p": 0.005
         },
         "shuffled refit": {
           "n": 6,
-          "mean": -3.827,
-          "sd": 0.026,
-          "max": -3.8,
-          "z": 57.2,
+          "mean": -3.82,
+          "sd": 0.024,
+          "max": -3.79,
+          "z": 62.6,
           "p": 0.1429
         }
       },
-      "power": -3.632,
+      "power": -3.647,
       "verdict": "pass",
       "notes": "All twelve primary streams at fixed orders, including the unheaded fragment. DVP VI only. Unknowns, quotation marks and boundaries break windows. No duplicate mask, digit swap or editorial words enter validation.tsv."
     }

@@ -258,7 +258,7 @@
    "Python scripts"
   ],
   "first_date": "2026-12-09",
-  "last_date": "2026-12-12"
+  "last_date": "2026-12-24"
  },
  "solution": [
   {
@@ -454,6 +454,12 @@
    "kind": "verification",
    "what": "Review round 18 (PR #2907, AI agent review): beling_2026-12-20/check.py rerun (1,689 of 1,842, 0.9169; 72 unvalued groups at 101 places; supplement replay as stated); SHA256SUMS.txt checks; the diplomatic French read as sentences and graded B (replaces the #2428 review of the earlier file); 170 = mon cross-checked against Brice Dudout's key for catalogue 540 (#2819, same code); NOTES status kept at in progress.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Combined supplement_2026-12-24/: period-key reconciliation (313 = able, 261 = gre, 337 = a, 431_// = mal resolving malgre, 118 = verit, 556_/ = sembl, 665 = ger), 1756 witness 22PO/A/3 f.132r (349 = os, 450 = reponse), high-confidence AI single-sign checks (532 = dont and six June places), 30 internally reviewed readings, four split fragments joined, and disputed f.147r.2:11 marked doubtful. Count moves from 1,689/1,842 (153 holes) to 1,716/1,832 (116 holes, 93.7%).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -490,7 +496,7 @@
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Key rebuilt from the period decipherments of two other letters in the same code in the same volume (24 Oct 1774, f. 103r; 14 Aug 1775, ff. 158r-159v); 88.8% of the target's groups have a value witnessed by them, 94.6% with 42 values inferred from context, 95.4% with 16 more inferred after the 1758 test. The registered held-out test of the training key missed (0.657 and 0.677 against 0.70); the merged key passed a registered, time-stamped held-out test on the 1758 letters of the same consulate (0.216 against 0.20; controls 0.138, 0.117). On 12 Dec 2026 key_v3 adds a third period decipherment in the same code, Choiseul's 1762 cipher with its decipherment (22PO/A/5; transcribed by Craig Vander Galien, PR #1889, and read a second time blind): 387 = im and four more values corrected, 29 values added; 96.6% of the 26 June groups have a value. The 20 December supplement uses the 1762 period reading for mon and two independent checks of the disputed digits. Context-only values 183 and 442 remain holes.",
+  "method_basis": "Key rebuilt from the period decipherments of two other letters in the same code in the same volume (24 Oct 1774, f. 103r; 14 Aug 1775, ff. 158r-159v); 88.8% of the target's groups have a value witnessed by them, 94.6% with 42 values inferred from context, 95.4% with 16 more inferred after the 1758 test. The registered held-out test of the training key missed (0.657 and 0.677 against 0.70); the merged key passed a registered, time-stamped held-out test on the 1758 letters of the same consulate (0.216 against 0.20; controls 0.138, 0.117). On 12 Dec 2026 key_v3 adds a third period decipherment in the same code, Choiseul's 1762 cipher with its decipherment (22PO/A/5; transcribed by Craig Vander Galien, PR #1889, and read a second time blind): 387 = im and four more values corrected, 29 values added; 96.6% of the 26 June groups have a value. The 20 December supplement uses the 1762 period reading for mon and two independent checks of the disputed digits. Context-only values 183 and 442 remain holes. The 24 December supplement (supplement_2026-12-24/) reconciles period-decipherment key segmentations (313 = able, 261 = gre, 337 = a, 431_// = mal resolving malgre, 118 = verit, 556_/ = sembl, 665 = ger, declared sequence alternatives on 676 and 264), adds the 1756 marginal decipherment 22PO/A/3 f.132r (349 = os for d'Ossun; 450 = reponse), applies high-confidence AI single-sign image checks (no human palaeographer; 11/11 controls right at high confidence) on 532 = dont and six June places, joins three split half-word fragments, marks disputed f.147r.2:11 (des) doubtful, and adds 30 internally reviewed readings. Medium checks (menuisier, exactement) and modern-only inferences (138, 152_/, 228, 442) remain holes.",
   "first_break": true,
   "contribution": [
    "transcription",
@@ -499,13 +505,13 @@
    "key extended or corrected"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "beling_2026-12-20/reading_fr_diplomatic.md",
+  "fraction_read_source": "supplement_2026-12-24/reading_fr_diplomatic.md",
   "fraction_read_unit": "words",
-  "fraction_read": 0.9169,
+  "fraction_read": 0.9481,
   "codes_open": {
-   "open": 72,
-   "total": 427,
-   "tokens_open": 101
+   "open": 56,
+   "total": 426,
+   "tokens_open": 68
   },
   "verification": [
    "contemporary decipherment",
@@ -543,24 +549,36 @@
     "role": "key corrected",
     "date": "2026-12-11",
     "note": "Craig Vander Galien (with AI tools under his direction; issue #1877, PR #1889): transcribed Choiseul's 1762 cipher and its period decipherment in 22PO/A/5, showed it is the same code, gave 387 = im (not peu) and about twenty values new to the key, and tested key_v2 on the pair. He also directed the collation of the 26 June 1775 French reading against key v3 and the revision of the English translation with Codex (12 Dec 2026)."
+   },
+   {
+    "who": "ajbeling",
+    "role": "key corrected",
+    "date": "2026-12-20",
+    "note": "Andrew Beling (PR #2907, beling_2026-12-20/): confirmed 170 = mon from the 1762 period decipherment, resolved f.143r.9 = 341 (Castejon) and f.147r.14 = 237 (apportassies) with human image checks, fixed comma-adjacent doubt counts (1,689 of 1,842, 153 holes), and proposed 442 = jo (held probable)."
+   },
+   {
+    "who": "dudout",
+    "role": "pointer",
+    "date": "2026-12-21",
+    "note": "Brice Dudout (issue #2819, PR #2927, targets/valliere1767/): transcribed and decoded the 30 Dec 1767 Algiers dispatch (AN AE/B/I/133 ff. 119r-135r) in the same code (no period decipherment), supplying cross-letter parallels for 313 = able, 261 = gre, 337 = a (20 places), 431'' = mal (4 places), 305 = e (21 places), 54 = laisse (f.121v, f.125v), 579_/ = effet (f.121v), 166/3 = for (5 places), 138 = premier (4 places), 152 = desire (f.119v, f.121v), and 228 = ayant (3 places)."
    }
   ],
-  "key_file": "beling_2026-12-20/key.tsv",
+  "key_file": "supplement_2026-12-24/key.tsv",
   "texts": [
    {
     "doc": "1775-06-26",
     "label": "Sartine to La Vallée, Versailles, 26 June 1775",
-    "transcription": "beling_2026-12-20/cipher.txt",
-    "decryption": "beling_2026-12-20/decode.txt",
+    "transcription": "supplement_2026-12-24/cipher.txt",
+    "decryption": "supplement_2026-12-24/decode.txt",
     "state": "read in part",
     "language": "fr",
     "summary": "Madrid has told Ossun nothing of the Carthagena armament (400 transports, 40 warships, 20,000 infantry, 2,000 cavalry, 4,000 mules; O'Reilly commanding the landing troops); Spain is probably aiming at Morocco or a foothold near Algiers; two armed tartanes are put at La Vallée's orders, and he is to keep wholly clear of the Spaniards.",
-    "read_share": 0.9169,
-    "note": "20 December. 1,689 of 1,842, updated with the new key and corrected punctuation handling. Tentative 183 and 442 are holes. Of the 427 different group labels in the June text, 72 lack any value. Earlier review concerns the earlier edition only. The v3 text under the corrected convention gives 1,685 of 1,841.",
-    "reading": "beling_2026-12-20/reading_fr_diplomatic.md",
-    "translation": "beling_2026-12-20/reading_en_diplomatic.md",
-    "cipher_words": 1842,
-    "holes": 153,
+    "read_share": 0.9481,
+    "note": "24 December supplement: 1,735 of 1,830 cipher words (94.8%, 95 holes), building on beling_2026-12-20/ with period-key reconciliation (including 305 = e and 372 = pouvoir), the 1756 witness 22PO/A/3 f.132r, high-confidence AI single-sign image checks (no human palaeographer; 11/11 controls right), and internally reviewed June readings checked directly on archive scans. Of 426 distinct group labels in the June text, 56 lack a value (68 occurrences). The recorded reading_review covers the 20 December edition; this supplement has not yet been reviewed by a human reader.",
+    "reading": "supplement_2026-12-24/reading_fr_diplomatic.md",
+    "translation": "supplement_2026-12-24/reading_en_diplomatic.md",
+    "cipher_words": 1830,
+    "holes": 95,
     "reading_review": {
      "grade": "B",
      "by": "PR review of #2907 (AI agent, for the maintainers); not a person",
@@ -571,7 +589,7 @@
   ],
   "gaps": [
    {
-    "item": "72 distinct groups without values (101 occurrences), uncertain extensions and editorial restorations in the June text",
+    "item": "56 distinct groups without values (68 occurrences), uncertain extensions and editorial restorations in the June text",
     "blocker": "open-codes",
     "detail": "Every occurrence of an open group is indexed in beling_2026-12-20/contexts.tsv. The doubtful forms, including 183 and 442, require a glossed use, a duplicate or a code table. See the tentative proposals in NOTES."
    },
@@ -591,6 +609,7 @@
     "detail": "The old copy is nearly two-tone. A better exposure or the original is needed."
    }
   ],
-  "key_evidence": "Held-out: the merged key, unchanged, passed a pre-registered test on the 1758 letters of the Algiers consulate (22PO/A/4, catalogue 7109, 7110), which it was not built from and which have no period decipherment: S = 0.216 against a bar of 0.20 set by judgment (a narrow pass), best of 1,000 value-shuffled keys 0.138, best of 1,000 order shuffles 0.117 (RFC 3161 stamp 10 Dec 2026 04:33:42 GMT; verification/heldout_1758/). The key's witnessed values come from two period decipherments of sibling letters in the same volume. Craig Vander Galien tested key_v2 on the 1762 pair after reading it (not pre-registered): 476 of 503 checkable places agree with the period decipherment; 485 of 509 on the settled transcription."
+  "key_evidence": "Held-out: the merged key, unchanged, passed a pre-registered test on the 1758 letters of the Algiers consulate (22PO/A/4, catalogue 7109, 7110), which it was not built from and which have no period decipherment: S = 0.216 against a bar of 0.20 set by judgment (a narrow pass), best of 1,000 value-shuffled keys 0.138, best of 1,000 order shuffles 0.117 (RFC 3161 stamp 10 Dec 2026 04:33:42 GMT; verification/heldout_1758/). The key's witnessed values come from two period decipherments of sibling letters in the same volume. Craig Vander Galien tested key_v2 on the 1762 pair after reading it (not pre-registered): 476 of 503 checkable places agree with the period decipherment; 485 of 509 on the settled transcription.",
+  "notes": "24 December supplement: 1,735 of 1,830 cipher words (94.8%, 95 holes) in the 26 June 1775 dispatch. Reconciles period-deciphered key values across 1762, 1774, and 14 August 1775 (313 = able, 261 = gre, 337 = a, 431_// = mal resolving malgre, 118 = verit, 556_/ = sembl, 665 = ger, 305 = e from 1762 representee with 447 = present, 372 = pouvoir / 372_// = pouvo, declared sequence alternatives on 676 and 264), adds the 1756 marginal decipherment 22PO/A/3 f.132r (349 = os for d'Ossun; 450 = reponse), applies high-confidence AI single-sign image checks (no human palaeographer; 11/11 controls right at high confidence) on 532 = dont and six June places, joins four split half-word fragments, marks disputed f.147r.2:11 (des) doubtful, and adds internally reviewed readings checked directly on archive scans (including 54 = laisse, 188 = paix, 591 = ns, 138 = premier with 1774 f.099v.4 138_4 = pre, 152_/ = desir, 228 = ayant with 1758 f.78v.1 228_/// = ay, and remaining occurrences of 613, 579_/, 631, 315, 166_/, 434, u/v-folded convenues and devroit). Two disputed scan places (menuisier, exactement), 304 = voi at f.140r.10 (devoit, 1 other word), avisons cu (?), and 442 = jo remain open."
  }
 }

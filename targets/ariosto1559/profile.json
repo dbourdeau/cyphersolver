@@ -13,7 +13,7 @@
    "route": "Ercole II d'Este, duke of Ferrara -> his secretary Claudio Ariosto",
    "places": {
     "from": "Ferrara",
-    "to": "Claudio Ariosto (place not stated on the leaves)"
+    "to": "Claudio Ariosto (Milano, archival annotation on 39v)"
    },
    "language": "Italian",
    "pages": 5,
@@ -211,7 +211,14 @@
    "kind": "verification",
    "what": "Second transcription of July c. 1r by Jakub Frąckiewicz (KubaFracek, with Gemini Helium High orchestrated by Gemini Neon): frozen file SHA-256 5b0d0d9b0d2277e40ba424975fabf1791d710b0cf4b6087b47249e16197c98d3 (blind order rests on our own record, since the hash was first published with the result). Matches july_transcription.txt at 52/58 aligned base positions (52/60 raw marks): on 1r:2 after 'ambassat', raised 3, 6 and 9 sit over sigma, theta and alpha instead of theta, pi and nu (a transcription slip in the frozen file; on the Estense scan they stand where july_transcription.txt has them). Decoding with key.tsv unchanged gives 1r:1 and 1r:3 exact, and on 1r:2 yields 'alesandrogoneagaalllambassatoridamnottamadice' instead of 'alesandrogoneagaalllambassatordimantotamadice' (9/12 draft words match). Post-freeze native spot check of April 39v:06 and 40r:22 gives two clear cases (40r:22 'senza mostrar', 1r:2 'Gonzaga') and one possible case (39v:06 gives 'apparesza' with apparent s^7) for B = z. See verification_kubafracek.md and compare_blind_kubafracek.py.",
    "result": "partial"
-  }
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Re-inspection of Estense Digital Library scans (cc. 39r-41r and 1r) added a parallel revised edition (review_key.tsv, review.tsv, review_april.md, review_july.md) leaving Brice Dudout's key.tsv unchanged; the corrected signs also edit transcription.txt, decryption.txt, reading.md and the July files, with SHA256SUMS.txt refreshed. Separated round U (u/v) from pointed u (t) (20 build, 4 held-out H, 1 July Mantoua), ligated 13 = a (confirmed by contemporary interlinear gloss 'alla' on 39v:08 plus H alla and July all'ambassator), and square B = z (apparenza, forzata, senza, July Gonzaga); preserved scan-confirmed ribellione, commissione, pagaremo, and July ma; kept 39r:08 [?asoa], 39r:13 [?per] (pointed u), 39r:14 [?havesse], 40r:05 [?il], 40r:08 [?questa] (i=s), di. ([?detti]) and code numbers {22}-{27} open. Replay: 345/408 April (0.8456, 63 holes), 11/12 July (0.9167, 1 hole).",
+   "result": "worked"
+  },
+  {"date": "2026-12-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1849 tokens, 36 types, it-cinquecento order 4: reading -2.151 per letter; random keys -4.013 (z 8.2); key annealed onto shuffled ciphertext best -3.072 (mean -3.089, z 66.5); annealer on the real text -2.325. Verdict: pass.", "result": "worked"}
  ],
  "outcome": {
   "class": "read in part",
@@ -223,43 +230,11 @@
    "key recovered",
    "decipherment with ambiguous key"
   ],
-  "fraction_read": 0.6275,
+  "fraction_read": 0.8456,
   "fraction_read_method": "measured",
-  "fraction_read_source": "April only, 256 of 408 cipher words. replay.py word_counts() includes the six code occurrences as holes. The July draft is excluded.",
-  "verification": [
-   "statistical test",
-   "historical consistency"
-  ],
-  "validation": {
-   "date": "2026-12-13",
-   "model": "it-cinquecento",
-   "file": "validation.tsv",
-   "tokens": 1889,
-   "types": 47,
-   "tokens_per_type": 40.19,
-   "score": -2.404,
-   "nulls": {
-    "random keys": {
-     "n": 200,
-     "mean": -3.924,
-     "sd": 0.244,
-     "max": -3.392,
-     "z": 6.2,
-     "p": 0.005
-    },
-    "shuffled refit": {
-     "n": 6,
-     "mean": -2.952,
-     "sd": 0.019,
-     "max": -2.93,
-     "z": 28.4,
-     "p": 0.1429
-    }
-   },
-   "power": -2.582,
-   "verdict": "pass",
-   "notes": "All cipher tokens of both letters, dominated by April. No separate July statistical pass. Dudout’s original April result and two unsuccessful July tests are preserved in validation.txt."
-  },
+  "fraction_read_source": "targets/ariosto1559/replay.py on review.tsv and review_key.tsv (Brice Dudout's key.tsv is unchanged and gives 257/408 April, 8/12 July): April campori-e-39-41 has 345 of 408 cipher words sure (63 holes, 0.8456); July campori-a-1 has 11 of 12 cipher words sure (1 hole [?S], 0.9167).",
+  "verification": ["statistical test", "historical consistency"],
+  "validation": {"date": "2026-12-24", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 1849, "types": 36, "tokens_per_type": 51.36, "score": -2.151, "nulls": {"random keys": {"n": 200, "mean": -4.013, "sd": 0.227, "max": -3.492, "z": 8.2, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.089, "sd": 0.014, "max": -3.072, "z": 66.5, "p": 0.1429}}, "power": -2.325, "verdict": "pass", "notes": "claimed per-occurrence score -2.023; polyphony 0.023; 21 unread tokens left out; annealer on the real text from random keys reached -2.325. All cipher tokens of both letters, dominated by April. No separate July statistical pass. Dudout’s original April result and two unsuccessful July tests are preserved in validation.txt."},
   "provenance": "contributed",
   "credits": [
    {
@@ -336,9 +311,9 @@
     "detail": "Archivio di Stato di Modena (Cancelleria, Ambasciatori) not searched; four web searches found nothing decisive"
    },
    {
-    "item": "July c. 1r, slash by i and upper mark over final pi",
+    "item": "July c. 1r, slash by i",
     "blocker": "illegible",
-    "detail": "The raised stroke may abbreviate the title. The pi mark looks like 5 but 3 remains possible. No clear copy on the verso."
+    "detail": "The raised stroke may abbreviate the title (the upper mark over final pi was confirmed as ^5 on 24 Dec 2026). No clear copy on the verso."
    },
    {
     "item": "July c. 1r, square, third l and rounded u",
@@ -356,11 +331,11 @@
     "label": "cc. 39-41 (39r, 39v, postscript 40r-41r): cipher runs in a clear letter",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
-    "reading": "reading.md",
+    "reading": "review_april.md",
     "translation": "translation.md",
     "language": "it",
     "state": "read in part",
-    "read_share": 0.6275,
+    "read_share": 0.8456,
     "summary": "A countess claims arrears of censi owed by the duke; he refuses those due at the time of her husband's rebellion and offers to pay the future ones to her rather than to the husband, who had false complaints made against him at Philip II's court; she thinks of suing her husband; a favourite, Iacomo, is to have 4,000 ducats; the peace lessens the husband's credit.",
     "reading_review": {
      "grade": "B",
@@ -369,7 +344,7 @@
      "note": "Read as sentences 5 Nov 2026 by one AI reader; Brice Dudout answered the shape sheet only, not the reading. The cipher words construe as Italian sentences inside the clear letter, with gaps: 262 certain, 95 probable, 6 restored, 39 unresolved of 402 (88.8% without restorations), so read in part."
     },
     "cipher_words": 408,
-    "holes": 152,
+    "holes": 63,
     "note": "November’s review used certain plus probable words. The current strict recount in replay.py counts certain words only, includes the six code occurrences and excludes six doubtful bare words. The original edition and grade are unchanged."
    },
    {
@@ -377,16 +352,16 @@
     "label": "15 July 1559, Milan, c. 1r (catalogue 1566)",
     "transcription": "july_transcription.txt",
     "decryption": "july_decryption.txt",
-    "reading": "july_reading.md",
+    "reading": "review_july.md",
     "translation": "july_translation.md",
     "language": "it",
     "state": "decoded, not read",
     "cipher_markup": "**",
     "summary": "The tentative decode suggests a report about an ambassador. The clause about the peace and the next king is in clear.",
-    "note": "Method: read with known key. The word count describes the draft only. Five words have marked doubts. On 21 Dec 2026 a second transcription matched 52/58 aligned positions (52/60 raw marks; 6 shifted superscript positions on 1r:2 after 'ambassat', verification_kubafracek.md and compare_blind_kubafracek.py); the five Italian/scribal doubts remain open.",
+    "note": "Method: read with known key. The word count describes the draft only. Four words have marked doubts (p ^5 confirmed as ma). On 21 Dec 2026 a second transcription matched 52/58 aligned positions (52/60 raw marks; 6 shifted superscript positions on 1r:2 after 'ambassat', verification_kubafracek.md and compare_blind_kubafracek.py); four Italian/scribal doubts remain open (p ^5 confirmed as ma).",
     "cipher_words": 12,
-    "holes": 5,
-    "read_share": 0.5833
+    "holes": 1,
+    "read_share": 0.9167
    }
   ],
   "key_file": "key.tsv",

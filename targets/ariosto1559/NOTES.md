@@ -128,7 +128,7 @@ and [last line](https://edl-jarvis.cultura.gov.it/images/iiif/db/107b5235-ccea-4
 - Square (1r:2, 23) - read: B. Checked: image, decode, transcription. The key gives *Goneaga*. A proposed z also turns *seneamostrar* into *senza mostrar* at 40r:22. At 39v:06 z alone does not recover *apparenza*. The square remains e in the decryption.
 - Ring and figures (1r:2, 28–31) - read: 8 ^0 1 3. Checked: image, decode, transcription. WAINUT also saw separate baseline figures. The ring doubles l and 1 adds another l. All three survive in the reading, the third marked.
 - Pointed and rounded bases (1r:2, 46–49) - read: u ^9 u ^5. Checked: image, decode, transcription. WAINUT writes v then u. The first is pointed and the second is round, without the long stem of Q. The table maps both to t, giving *Mantota*. Reading u for the second is a proposal.
-- Last pi (1r:2, 50–53) - read: p ^5? q ^3. Checked: image, decode, transcription. WAINUT has 3 above pi. The stroke resembles the 5 immediately to its left, unlike the 3 above theta to its right. This gives *ma dice*. Only the alternative 3 gives *mi dice*.
+- Last pi (1r:2, 50–53) - read: p ^5 q ^3 (re-inspection of the Estense scan confirmed ^5 = a, giving *ma*). Checked: image, decode, transcription. WAINUT has 3 above pi. The stroke resembles the 5 immediately to its left, unlike the 3 above theta to its right. This gives *ma dice*. Only the alternative 3 gives *mi dice*.
 
 ## Reproduction and extent
 
@@ -156,15 +156,15 @@ word count, `word_counts()` uses the April list’s bare words, joins split word
 counts the six occurrences of codes separately as holes of at least one word each.
 It withholds *satisfare* as flagged above, and *se* (39r:08), *consorte* (39r:14),
 *ch’ella* (40r:11 and 40vB:02) and *i* (40v:04) where the mechanical text differs.
-Only April counts toward the reading total, **256 of 408** cipher words. The April edition
-and its original review are unchanged.
+The edition with Brice Dudout’s April key gives **257 of 408** cipher words for April (256 before 24 December 2026, +4 confirmed words `39r:09 suo`, `40r:20 ribellione`, `40v:01 commissione`, `40v:06 pagaremo`, -3 withdrawals `39v:04 [?ela]`, `40r:01 [?et]`, `40v:01 [?scorso]`). The revised edition of 24 December 2026
+(`review_april.md`, last section below) gives **345 of 408**, the figure in `profile.json`. The original review predates both changes.
 
 ## Remaining gaps
 
 - 39 unresolved cipher words (39r:07-08, 39r:19-21, 40r:12-16, 40v:02-04, 40v:12-13) - blocker: illegible; read the same in both blind passes, a third human reading at full resolution or a clear minute is needed.
 - Code numbers {22}, {24}, {25}{27} - blocker: open-codes; one place each, no defensible value ({23} restored by sense).
 - Identity of the countess, her husband and the count - blocker: needs-physical-access; Archivio di Stato di Modena not searched.
-- July c. 1r, stroke after i and mark above pi - blocker: illegible. The image does not settle the abbreviation or the vowel.
+- July c. 1r, stroke after i - blocker: illegible. The image does not settle the abbreviation (the mark above final pi was confirmed as `^5` on 24 Dec 2026).
 - July c. 1r, square, third l and rounded u - blocker: too-short. Each occurs once in this setting. A contemporary table or a clear copy could decide.
 - Catalogue 2160 - blocker: too-short; about 180 training signs in another table, no key frozen.
 
@@ -218,3 +218,18 @@ A post-freeze native spot check of `campori-e-39-41` `39v:06` and `40r:22` notes
 `key.tsv` (CC BY 4.0), `validation.txt`, `reading.md`, `translation.md`, `profile.json`.
 
 The files prefixed `july_` cover c. 1. See also `PRIOR_ART.md`, `replay.py`, `replay.json`, `replay.tsv`, `validation.tsv` and `SHA256SUMS.txt`.
+
+## Scan re-inspection and review updates (24 Dec 2026)
+
+- Re-inspection of Estense Digital Library crops without changing `key.tsv` (Brice Dudout's April key remains untouched) confirmed five sign readings: April `39r:09` `l ^1 e` (*suo*), `40r:20` `8 ^0` (*ribellione*), `40v:01` `p ^0` (*commissione*), `40v:06` `f ^5` (*pagaremo*), and July `1r:2` `p ^5` (*ma*, updating `july_reading.md` to 8 of 12 draft words).
+- Three April words were withdrawn to holes on re-inspection: `39v:04` `ella` -> `[?ela]` (missing ring over `8` before `13`), `40r:01` `et` -> `[?et]` (unique crossed tall loop `j ^+`), and `40v:01` `scorso` -> `[?scorso]` (open curve `^e?`). April strict count via `replay.py`: **257 of 408** (62.99%, 151 holes).
+- Three clear-text and archival corrections on cc. 39r–39v: `39r:06` *detta S.ra* (“the lady”, not “His Holiness”); an omitted plaintext line between `in corte di` (`39v:05`) and `{23}` (`39v:06`); and the archival annotation `Milano` in a separate hand on `39v`.
+
+## Revised glyph separation and parallel edition (24 Dec 2026)
+
+- Brice Dudout's `key.tsv` is unchanged. The sign corrections above edit `transcription.txt`, `decryption.txt`, `reading.md`, `july_transcription.txt`, `july_reading.md` and `july_translation.md`, so their hashes in `SHA256SUMS.txt` were refreshed on 24 December 2026; the earlier versions are in the Git history (`prior_counts()` = 257/408 April, 8/12 July). A parallel revised edition (`review_key.tsv`, `review.tsv`, `review_april.md`, `review_july.md`) records three glyph separations verified on the Estense Digital Library scans (`cc. 39r–41r` and `1r`), all corroborated across the build lines, held-out `H`, and the separate July letter:
+  - Round cup `U` = `u`/`v` distinct from sharp pointed `u` = `t` (20 build occurrences, 4 in held-out `H`: *favorito*, *Guastalla*, *ufficio*, *via*, and 1 in July: *Mantoua*, where pointed `u` and round `U` sit side by side).
+  - Ligated `13` = `a` replacing split `1` (`l`) + `3` (`a`) (confirmed by the contemporary interlinear gloss *alla qle et al figl* over `39v:08–09`, plus `39r:19` *alli*, held-out `H` `41r:01` *alla*, and July `1r:2` *all'ambassator*).
+  - Small square `B` = `z` (4 distinct words across both letters: *apparenza*, *forzata*, *senza*, and July *Gonzaga*).
+- Previously scan-confirmed readings (*ribellione*, *commissione*, *pagaremo*, July *ma*) are preserved. Unresolved or ambiguous items stay holes: `39r:08` `[?asoa]`, `39r:13` `[?per]` (scan shows pointed `u`, not `s`), `39r:14` `[?havesse]` (blotted bowl), `40r:05` `[?il]` (rubbed ends after `{24} R`), `40r:08` `[?questa]` (`i = s` has no other sure words), `di.`/`da.`/`do.` (`[?detti]`/`[?detta]`/`[?detto]`), `R` (`[?et]`), and nomenclator numbers `{22}`–`{27}`.
+- Verified via `targets/ariosto1559/replay.py`: **345 of 408** sure cipher words in April (`84.56%`, 63 holes) and **11 of 12** in July (`91.67%`, 1 hole `[?S]`).
