@@ -1,5 +1,7 @@
 # Jean de La Croix de Chevrières to Henri IV, Turin, 6 May 1607
 
+*Note of 24 December 2026: the main files now have the reading of 23 December. 150 of 170 cipher groups are spelled by the clerk's glosses alone, 164 of 170 with the clear leaf f. 62. The text from here to the section on the clear slip describes the state of 11 December 2026, whose files are in `main_20261211/`. See the last section.*
+
 The closing passage attributes an unidentified matter to a design concerning Geneva (*l’attribue au dessein de Genève*). On the verso, La Croix names Léopold, speaks of his marriage, and writes that the Marquis of Castillon has spoken for someone. The proposed spouse remains unidentified. [Recto, canvas 536](https://gallica.bnf.fr/ark:/12148/btv1b90573494/f536.item) · [Verso, canvas 535](https://gallica.bnf.fr/ark:/12148/btv1b90573494/f535.item)
 
 The reading covers 85 of 171 cipher groups. These groups can represent word parts, words or phrases. The count excludes all 22 stretches of ordinary script. It includes only groups with both a determinate key value and a defensible reading in context. The French retains the manuscript divisions. For example, *de Italie* reads *d’Italie*. Italics identify clear script, including expressions that may themselves be cover names. The marks in the English have the same scope. [French reading](reading_fr.md) · [English translation](translation_en.md) · [Group-by-group evidence](decryption.tsv)
@@ -28,6 +30,8 @@ A second reader independently transcribed the two target faces and checked sixte
 - M08 (Fornement) and M02 (vrte) - read: *Fornement* as an uncertain ordinary-script word, *vrte* unexpanded; checked: image, decode (ordinary script, nothing to decode); neither counts as a decipherment.
 
 ## Remaining gaps
+
+*Note of 24 December 2026: of the groups below, 6 are still not read (B04.03, B04.10, M02.08, M03.11, M04.04, M11.06). The rest of this section is the state of 11 December 2026.*
 
 The line and group identifiers in the decryption locate every uncredited group. The 86 groups left open fall into four kinds.
 
@@ -70,3 +74,135 @@ Craig Vander Galien directed the work and takes responsibility for this contribu
 The main files, the count of 85 of 171 and the review grade are unchanged, because `replay.py` is tied to them. Whether to move to the new count is left to the maintainers. If they do, the reading rests partly on a contemporary clear copy.
 
 Work of Jakub Frąckiewicz (KubaFracek) with Claude (Anthropic) through Claude Code. It builds on the transcription, key and gloss table directed by Craig Vander Galien. Checks: `python verification_kubafracek/compare.py` and `python verification_kubafracek/check_v2.py`.
+
+## Main files moved to the new reading, 24 December 2026
+
+The maintainers asked for this in the review of pull request 3440. The corrections come from `verification_kubafracek/`. The signs, readings and values are those of the section above; what is new here is their place in the main files.
+
+**Count.** 150 of 170 cipher groups (88.2%) are spelled by values from the clerk's glosses alone. This is the share in `profile.json`. With the clear leaf f. 62 it is 164 of 170 (96.5%). 6 groups are not read: B04.03, B04.10, M02.08, M03.11, M04.04, M11.06. `python replay.py` counts these from `decryption.tsv`.
+
+**The 14 words that rest on the leaf** stand in braces in [decryption.tsv](decryption.tsv), [reading_fr.md](reading_fr.md) and [translation_en.md](translation_en.md): B02.05 mais, B02.11 naissent, B03.02 discours, B04.02 mais, B07.06 ha, B07.12 opinion, B07.13 que, B08.04 frere, B09.05 c’est, B10.07 advis, M01.03 dehors, M02.03 car, M03.09 tient, M11.01 c’est. In [key.tsv](key.tsv) their values have the grade *clear leaf f. 62 only*, no glosses, and refs that begin with `leaf:`. The English marks 13 places, because *ha* (B07.06) has no word of its own there. The 14 words are left out of `validation.tsv`, and `replay.tsv` lists each of these words as marked or as a sign with no value.
+
+**Limits.** The gloss values were not written to a file before the leaf was seen, so the leaf is no blind test of them. Of the 150 groups, 50 contain a sign with competing glosses. The replay now takes the commonest value of such a sign (before, a sign whose 11 May glosses disagreed had no value). One group needs another attested value: B08.03 *Léopold*, where the free-standing q is *le* and not *q* (`CHOICE` in `replay.py`). 14 keeps the value *et* from two places of the 13 May letter (518.I.07, 518.K.06), which were not looked at again. The meanings of the cover names in brackets in the French are not counted groups; apart from Fuentes, the Archduke and the Queen of Spain they too rest on the leaf.
+
+**Signs left as they were.** B08.03 (last sign), B09.02, M03.11 and M05.03 are open in `differences.tsv` and keep the signs of 11 December. M07.02 keeps `Gq`, where `differences.tsv` prefers a crossed eta: *marquis* needs q there, and `groups_v2.tsv` kept it too. None of these changes a reading.
+
+**The earlier files.** The transcription, key, group table, French and English of 11 December 2026 are kept unchanged in `main_20261211/`. `compare.py` and `check_v2.py` now read the transcription and key there, and give the same figures as before. `may13.tsv`, `june7.tsv` and the frozen test of 28 in 78 are unchanged. `june7.tsv` still has the group of 501.02 as first seen.
+
+**Statistical test.** `_validate.py` was run again on the 150 groups and passes. It scores 386 signs of 72 types at -1.940 per letter, against -3.598 for random keys (z 7.7) and at best -2.239 for keys refitted to shuffled text (z 10.9). On 11 December it scored 236 signs of 56 types at -1.933, against -3.763 (z 6.9) and -2.119 (z 6.3).
+
+**The French text** is the one of `reading_v2.md`, letter for letter. `replay.py` checks it against the groups. It departs from the signs in the places listed under `SPELLING`: three elisions (B05.03, B09.09, M01.05), *l'eslection* for *leslecion* (B06.09), *escus* for *écus* (M04.06), *ville* for *vtre* (M02.12) and *foulle* for *foule* (M04.13).
+
+**Credit.** The solution is Craig Vander Galien's: the transcription, the key and the gloss table that he directed are the base of every file here. Corrections: Jakub Frąckiewicz (KubaFracek) with Claude (Anthropic) through Claude Code. No palaeographer has checked the leaf or the new glosses.
+
+### Changed lines
+
+Signs and clear words in `transcription.tsv` (32 places; the same lines change in `decryption.tsv` and `validation.tsv`):
+
+| Group | Before | Now | Reason |
+|---|---|---|---|
+| B02.01 | `=cependant_la_frescheur` | `=cependant_le_fresne` | image: *le fresne* |
+| B02.03 | `6d Eplus Y FF LLx R` | `6dd Eplus Y FF LLx R` | two points on the image |
+| B02.06 | `BigE ?R K FF X Iplus D` | `BigE Rtail K FF X Iplus D` | looped a, not R |
+| B02.08 | `@fagnea` | `@fagara` | the word is *fagara* |
+| B02.09 | `6d` | `6dd` | two points on the image |
+| B03.02 | `TallS I E ?H K Cplus FF Eplus` | `TallS I E tt= k Cplus FF Eplus` | double t with bars and a letter k |
+| B03.07 | `6d` | `6dd` | two points on the image |
+| B04.02 | `Rcomma` | `Rdot` | same sign as B02.05 |
+| B05.03 | `6d` | `6dd` | two points on the image |
+| B06.09 | `Mplus R E Mplus R H I Mbar` | `Mplus R E Mplus R K I Mbar` | t-h ligature (K), not H |
+| B06.10 | `6d` | `6dd` | two points on the image |
+| B08.05 | `=de_la_poste` | `=de_la_poiste` | image: *poiste* |
+| B09.03 | `SS Y nbar Y N TallS` | `SS Y nbar Y N 1dd` | 1 with two points |
+| B09.04 | `Rlongbar` | `Rbar` | same sign as Rbar |
+| B10.03 | `E H R Cplus Rhash` | `BigE K R Cplus Rhash` | E and t-h ligature (K), not E and H |
+| B10.07 | `@avoine` | `@anauu` | the word is *anauu* |
+| B11.02 | `TallSbar Iplus` | `TallSbar Mplus` | low m with crossed tail; the tail is not certain |
+| B11.06 | `6d` | `6dd` | two points on the image |
+| B11.08 | `@fagnea` | `@fagara` | the word is *fagara* |
+| M01.01 | `=daultre` | `=demeurer` | image: *demeurer* |
+| M02.02 | `6dd ?11dd N Eplus` | `6dd 11dd N Eplus` | the sign is clear |
+| M02.05 | `@padda` | `@pabila` | the word is *pabila* |
+| M02.08 | `Gqplus C H F E` | `Iplus C H F E` | crossed eta; the group stays unread |
+| M02.12 | `=vrte` | `=vtre` | image: *vtre*; on view 529 the clerk writes *villes* and *ville* over the same word |
+| M04.13 | `(none)` | `=oultre_la_foule` | words in the margin, with a mark that puts them after M04.08; given at the line end so that no id moves |
+| M06.07 | `=le_mois_doctobre_advise_quen_haye` | `=le_mois_doctobre_encore_que_on_haye` | image: *encore que on haye* |
+| M07.01 | `=aussi_venant_que_le` | `=aussi_opinion_que_le` | image: *aussi opinion que le* |
+| M08.01 | `=Fornement_et_jeune_gentilhomme_qui_est` | `=fourniment_et_quung_gentilhomme_qui_est` | image: *fourniment et qu’ung gentilhomme* |
+| M08.05 | `hash` | `11` | number 11 |
+| M09.06 | `O Y` | `=on_croit_que_on_attend_la_cafaru` | ordinary word *on*, not cipher: it belongs to the clear stretch that follows, which moves from M09.07 to M09.06; there the image has *la cafaru* |
+| M10.03 | `=du_mois_doctobre_qui_est_fera` | `=du_mois_doctobre_qui_est_fort` | image: *qui est fort* |
+| M11.08 | `1dd Mplus Cplus ?Lam` | `1dd Mplus Cplus A` | crossed y sign, not lambda |
+
+Readings in `decryption.tsv` that were strict and change:
+
+| Group | Before | Now |
+|---|---|---|
+| B02.08 | frais | forces (strict) |
+| B08.04 | forces | {frere} (leaf) |
+| B11.08 | frais | forces (strict) |
+| M02.05 | Espagnols | pays (strict) |
+
+Groups in `decryption.tsv` that were open and are now read from gloss values (66): B02.06 s’acroit; B02.09 de; B03.03 qui; B04.08 qui; B04.09 a; B05.01 les; B05.04 Espagne; B05.07 qui; B06.01 qui; B06.02 a; B06.05 contre; B06.06 la Republicque de Venize; B06.07 qui; B06.08 a; B06.09 l’eslecion; B06.10 de; B07.01 a; B07.02 la; B07.03 diette; B07.09 faire; B07.10 avec; B07.14 ce; B07.15 sera; B08.01 pour; B08.03 Léopold; B09.03 d’aparance; B09.04 que; B09.06 parce que; B10.03 sceue; B10.05 Espagne; B11.01 ce; B11.02 qu’il; B11.03 aura; B11.04 a; B11.05 faire; B11.10 souspeson; M01.02 au; M02.01 au; M02.02 dedans; M02.04 le; M02.06 en; M02.07 est; M02.10 et; M02.11 la; M03.01 qui; M03.02 veoid; M03.03 et; M03.04 dict; M03.08 on; M03.10 la; M04.01 despence; M04.02 estre; M04.06 écus; M04.09 ce; M04.10 la; M04.11 ha; M04.12 esté dict; M05.01 par; M08.05 sa; M09.02 en; M09.03 continue; M10.04 louee; M11.03 pour; M11.07 faire; M11.08 celuy; M11.10 avec.
+
+Groups that were open and are now read with the leaf (13): B02.05 mais; B02.11 naissent; B03.02 discours; B04.02 mais; B07.06 ha; B07.12 opinion; B07.13 que; B09.05 c’est; B10.07 advis; M01.03 dehors; M02.03 car; M03.09 tient; M11.01 c’est.
+
+Rows of `glosses.tsv` corrected (6; `key.tsv` is built from this file):
+
+| Ref | Before | Now |
+|---|---|---|
+| 530.30 | `@fasara` = forces | `@fagara` = forces |
+| 529.09 | `@fagnea` = frais | `@fagara` = forces |
+| 527.09 | `@fagnea` = frais | `@fagara` = forces |
+| 518.F.02 | `14` = et | `14dd` = et |
+| 518.I.03 | `16` = estre | `16dd` = estre |
+| 501.02 | `TallSbar Iplus` = qu'il | `TallSbar Mplus` = qui l |
+
+Rows added to `glosses.tsv` (15, of now 255), each with its place in the note column: 518.N.01, 518.N.02, 526.N.01, 528.N.01, 528.N.02, 529.N.01, 529.N.02, 530.N.01, 530.N.02, 530.N.03, 530.N.04, 531.N.01, 531.N.02, 531.N.03, 532.N.01.
+
+Rows of `key.tsv` (40):
+
+| Sign | Value | Row | Grade | Refs |
+|---|---|---|---|---|
+| `10` | se | new | from 10E = ses with E = s | 528.56, 530.07, 530.21, 530.23, 530.31, 530.32, 527.05 |
+| `10bar` | la Republicque de Venize | new | twice | 529.N.01, 532.N.01 |
+| `11dd` | da | new | single | 528.N.02 |
+| `14` | et | changed | twice; competing values | 2 occurrences, was 3 |
+| `14dd` | et | new | repeated (3+) | 518.F.02, 530.N.02, 530.N.03 |
+| `15` | sent | new | clear leaf f. 62 only | leaf:B02.11 |
+| `15dd` | est | new | single | 518.N.02 |
+| `16` | estre | removed |  | 518.I.03 |
+| `16dd` | estre | new | single | 518.I.03 |
+| `19` | tient | new | clear leaf f. 62 only; the glosses give another value | leaf:M03.09 |
+| `1dd` | ce | new | twice | 526.N.01, 530.N.01 |
+| `20dd` | faire | changed | repeated (3+); competing values | 3 occurrences, was 1 |
+| `26` | car | new | clear leaf f. 62 only | leaf:M02.03 |
+| `2dd` | cest | new | clear leaf f. 62 only | leaf:B09.05, M11.01 |
+| `3dd` | con | new | single | 531.N.03 |
+| `6dd` | que | new | clear leaf f. 62 only; the glosses give another value | leaf:B07.13 |
+| `@anauu` | advis | new | clear leaf f. 62 only | leaf:B10.07 |
+| `@fagara` | forces | new | repeated (3+) | 530.30, 529.09, 527.09 |
+| `@fagnea` | frais | removed |  | 529.09, 527.09 |
+| `@fasara` | forces | removed |  | 530.30 |
+| `@fasara` | frere | new | clear leaf f. 62 only | leaf:B08.04 |
+| `@ocara` | opinion | new | clear leaf f. 62 only | leaf:B07.12 |
+| `BigE` | s | new | same letter as E | 518, 527, 530 |
+| `E` | s | changed | repeated (3+) | 23 occurrences, was 22 |
+| `Gq` | le | new | q as a word or word beginning; the free-standing q of Gqcomma | 528.35, 528.41, 528.46 |
+| `Gqbar` | or | new | clear leaf f. 62 only | leaf:M01.03 |
+| `I` | i | changed | repeated (3+); competing values | 26 occurrences, was 25 |
+| `Mplus` | l | changed | twice | 2 occurrences, was 1 |
+| `N` | n | changed | repeated (3+) | 29 occurrences, was 28 |
+| `Oplus` | h | new | clear leaf f. 62 only | leaf:B07.06 |
+| `Rdot` | mais | new | clear leaf f. 62 only | leaf:B02.05, B04.02 |
+| `Rtail` | a | new | same shape as Y (mariage, Madame, Naples) | 518, 531 |
+| `T` | t | changed | repeated (3+) | 18 occurrences, was 17 |
+| `TallS` | d | new | clear leaf f. 62 only | leaf:B03.02 |
+| `TallSbar` | qui | new | repeated (3+) | 501.02, 518.N.01, 528.N.01 |
+| `TallSbar Iplus` | qu'il | removed |  | 501.02 |
+| `TallScomma` | les | new | twice | 531.N.01, 531.N.02 |
+| `X` | o | changed | repeated (3+) | 27 occurrences, was 26 |
+| `k` | o | new | clear leaf f. 62 only | leaf:B03.02 |
+| `tt=` | c | new | clear leaf f. 62 only | leaf:B03.02 |
+
+Other files: `replay.py` (leaf state, commonest value, checks of the French and English, new counts), `replay.json`, `replay.tsv` and `validation.tsv` (rebuilt), `reading_fr.md` and `translation_en.md` (replaced), `profile.json` (count, gaps, summary, length, prior solution, statistical test, one new step). The review grade in `profile.json` was given to the reading of 11 December and is left as it is, for the maintainers to renew.

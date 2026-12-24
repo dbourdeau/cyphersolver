@@ -50,7 +50,7 @@ def lcs(a, b):
 
 def main():
     gloss, slip, often = defaultdict(set), defaultdict(set), {}
-    for r in rows(HERE.parent / 'key.tsv'):
+    for r in rows(HERE.parent / 'main_20261211' / 'key.tsv'):
         gloss[r['sign']].add(fold(r['value']))
         if int(r['occurrences']) > often.get(r['sign'], (0,))[0]:
             often[r['sign']] = (int(r['occurrences']), fold(r['value']))
