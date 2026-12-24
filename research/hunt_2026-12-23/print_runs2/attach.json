@@ -1,0 +1,28 @@
+[
+ {
+  "catalogue_id": 2797,
+  "system": "Beverningk and Nieupoort - De Witt, 1653 (same key as catalogue 11842)",
+  "note": "The letter is in print: Thurloe State Papers I, p. 418 (Vol. v p. 123), 'Beverning to Newport at the Hague', dated Westminster 22 Aug. 1653 [N.S.], which is 12 Aug. Old Style, the date of SP 46/97 f. 47. Birch prints an English translation with the cipher groups left bare. The key recovered by lane print_runs from Birch's gloss on p. 309 reads the two letter-cipher passages that matter: 51 16 12 58 29 26 52 17 64 53 = 'securiteyt' (29 stands where the key has 49 = r; misprint or copying slip) and 66 63 38 17 61 = 'zyn ex' (zijn Excellentie, i.e. Cromwell). A third passage, 66 63 37 15 6 26 16, begins 'zyne' and is then doubtful. Against targets/beuningen1653/key.tsv, 61 = x and 63 = ij were known already; 64 = y and 66 = z are new. The nomenclature codes 296, 297, 298, 329, 369, 373 and 434 are not glossed: by context 297 is Cromwell; the rest are open. That SP 46/97 f. 47 is a copy of this same letter rests on writer, addressee, date, place and content; the manuscript was not seen. Second reader, 23 Dec 2026: page 418 opened, all groups agree; Birch prints no key for them.",
+  "messages": [
+   {
+    "where": "Thurloe I p. 418, page image n447 of collectionofstat01thur opened 23 Dec 2026",
+    "groups": "297; 369; 66 63 37 15 6 26 16; 51 16 12 58 29 26 52 17 64 53; 298; 66 63 38 17 61; 373; 296; 434; 329",
+    "reading": "letters read as above; seven code numbers open"
+   }
+  ],
+  "suggested_change": "Entry 2797 should be revised: ciphertext printed, letter passages read, only name codes open."
+ },
+ {
+  "catalogue_id": 1991,
+  "system": "Francis Drake - Lord Grenville numerical code, 1794-95 (possibly also catalogue 1992, Drake to 'My Lord', 1796)",
+  "note": "Key material in print. HMC Fortescue (Dropmore) II, pp. 523-525, prints Drake (Leghorn) to Grenville, 10 March 1794, 'Most private and most secret', and its enclosure, Lord Hood to Drake, 3 March 1794, with the code group lines set under the clear text: several hundred groups of a numerical code up to about 3,950, with their plaintext. Aligning them gives a partial code book for Drake's correspondence with Grenville. Whether the 1795 Genoa letters (D572/17/53, /56, /159) use the same code was not tested: those letters are not online. The groups do not stand exactly under their words, so the alignment has to be worked out. Second reader, 23 Dec 2026: p. 523 opened: figures and clear text as described. That it is the code of 1991 or 1992 is a guess until tested.",
+  "messages": [
+   {
+    "where": "HMC Fortescue II pp. 523-524, page images n534 and n535 of manuscriptsjbfo00manugoog opened 23 Dec 2026; the end on p. 525 seen in OCR only",
+    "groups": "3297 2107 1290 26 3857 189 185 3455 2618 / 12 430 2143 235 777 2511 3163 1887 2009 ...",
+    "reading": "It was with extreme mortification that I received a letter from Lord Hood, on Saturday last ..."
+   }
+  ],
+  "suggested_change": "Add the printed crib to 1991 as key material and test it on 1992."
+ }
+]

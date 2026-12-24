@@ -1,0 +1,65 @@
+[
+ {
+  "n": 0,
+  "title": "Two six-figure radiograms with 'r' after each group, call signs 3lv and 5og, 'tnoi', intercepted 16 August 1920 (CAW-WBH I.301.8.630, part 2)",
+  "verdict": "corrected",
+  "changes": "Preamble 0516→0816 (both wires), first wire has '71r' between 149221 and 436431; second wire's preamble given in full; 38 six-figure groups counted (not 'about'); the shared run is 13 groups with four variants, and the claimed variant 436402 for 436432 is wrong (both read 436432); 008401 for the record's implicit 008403 not quoted; the p. 40 slip is no longer called a translation of these wires; p. 38 (show-through of a typed partial translation, unread) and p. 39 (typed translation of another 4th Army message) added; key_check rewritten with the tests run; place 'translation names Pułtusk' removed.",
+  "evidence": "630/2 p. 37 at 1,500 px and crops at 1,600 px; pp. 34-43 at 1,000 px; pp. 38-39 contrast-enhanced and mirrored at 1,800-2,400 px. Key tests: verify/t1.py (no period-1/2 additive puts all pairs in 01-33: 0 candidates at every position), verify/t2.py (Sevastopol 128732/237821 + МОРЕ, Kaspij 1920/1921 tables, Sixteenth Army drop-a-digit rule with xviarmy1921 key.json; no words). Unread as far as checked, but p. 38 could be its partial translation: the record says so."
+ },
+ {
+  "n": "attach-12099",
+  "title": "Two German wires Hilger to the Auswärtiges Amt, 25 February 1921 (641/2 p. 27)",
+  "verdict": "ok",
+  "changes": "Group counts and repeats added to the evidence; no correction.",
+  "evidence": "641/2 p. 27 at 1,400 px, groups at 2,000 px: openings, closings, signatures 4414 4669 and 4402 4668 25/2 as recorded; 09823 reads so."
+ },
+ {
+  "n": "held-kowno",
+  "title": "Kowno agent report of 18 February 1920 (630/1 p. 67)",
+  "verdict": "ok",
+  "changes": "Second-reader check appended to the reason: independent transcription, one sheet slip (ONAKU for ONAXU), shuffle control, share read.",
+  "evidence": "630/1 p. 67 at 2,000 px; pp. 65-66, 68-69 at 700 px. verify/kd.py: order 2,7,9,3,1,6,5,0,8,4 scores -2.67/letter against max -5.19 over 2,000 shuffled orders; about 97% of words read as Polish sense from start to end."
+ },
+ {
+  "n": "crib-8533",
+  "title": "Crib 8533 (632/9 p. 33)",
+  "verdict": "corrected",
+  "changes": "'Probable' → confirmed: the held decode is the same text; key values added.",
+  "evidence": "632/9 p. 33 at 1,300 px; targets/kaspij1920/8533-14-raw.tsv, 8533-14-words.tsv."
+ },
+ {
+  "n": "crib-9547",
+  "title": "Crib 9547 (632/9 p. 13)",
+  "verdict": "corrected",
+  "changes": "Summary was wrong: 'dokąd' = where, not when; 'odpis rozkazu' = a copy of the order, not a distribution list; the bureau's own gap noted. Decipherment with the held table added (96/117 pairs, matches the Polish).",
+  "evidence": "632/9 p. 13 and 665/2 p. 90 at 1,300-2,000 px; verify/d47.py."
+ },
+ {
+  "n": "crib-9564",
+  "title": "Crib 9564 (632/8 p. 53)",
+  "verdict": "corrected",
+  "changes": "Summary completed (subordination clause, January 1921).",
+  "evidence": "632/8 p. 53 at 1,300 px. Ciphertext not held in full; not deciphered."
+ },
+ {
+  "n": "crib-9549",
+  "title": "Crib 9549 (632/8 p. 70)",
+  "verdict": "corrected",
+  "changes": "Noted that the catalogue entry already points (issue #2243) to another translation at 665/3 p. 100.",
+  "evidence": "632/8 p. 70 at 1,300 px; catalogue.json 9549 status."
+ },
+ {
+  "n": "crib-9580",
+  "title": "Crib 9580 (632/9 p. 20)",
+  "verdict": "corrected",
+  "changes": "'Permanent' contact; place name marked illegible.",
+  "evidence": "632/9 p. 20 at 1,300 px."
+ },
+ {
+  "n": "632/9 pp. 73-177",
+  "title": "Header read of 632/9 pp. 73-177",
+  "verdict": "ok",
+  "changes": "No new crib.",
+  "evidence": "632/9 pp. 73-177, headers read one by one at 640 px per page (scratch v_y1/h/m*.png): 73 Drak 1135 Nikolaev 22.XI.20 to Southern Front staff, Nr 2323/op 793/sz; 74 [1137] Klimin(?); 75 Wint. 1122 to Caucasian Front communications chief Krasnoshchekov, Nr 39, station 'ksza'; 76 and 80 Krym 665 Odessa 26/VIII/1920 Nr 3743/335 (two copies); 77 and 152 Natisk 15/VII Słuck Nr 717, Janson (two copies); 78-79 Drak 664 5/IX Nikolaev Gub. Cheka, Nr 901/tajn, Gurow; 81 radio Tver 28/7, centr. radio chief; 82 Krym 646 Odessa 24 Aug, 63 bryg. Tabolin; 83 Odessa 25 Aug 1920, Pawłow, Riaboj; 84 Krym 510-511 Odessa Aug 1920 Nr 259/2907 and 7/VIII; 85 Krym 509 12/VIII Nr 277/2994; 86 Krym 508 Nr 278/op; 87 Krym 505-506 Nr 282; 88 Krym 503-504 Nr 281/op and 11/VIII Nr 274/2979; 89 Rew. 448 XII Army 14/VIII; 90 Nr 0769/op 10 div.; 91 and 140 '905'/305 Berdichev 1st Cavalry Army 3/VIII; 92 Mińsk 26 IV 1920 Volga-Caspian flotilla Stolarski No. 132; 93 Pol. st. 16, 6 XII 1919, Lithuanian C-in-C Nr 255; 94 Brzeżany 16/IX/19 to 44th div., Fed'ko; 95-105 name lists (1-744); 106 RVSR op. report 18/V.20; 107 Lwów 2 V 1920, op. report 1/V; 108 r.st. No. 10, 27 IV, Tashkent Regional Communist Committee No. 1210; 109-116 Moscow op. reports 18-20/IV, 11/IV, 7/III 1920, Smolensk 15 IV; 117 Sarny 11/2/20; 118 Mińsk 8/2 circular; 119 Wilno 10/I; 120 Kraków 22 X 1919; 121 [Ross.] 946 Kiev 20/X/1920 Nr 290 Dnieper flotilla; 122 Kod. 942 Nr 7 Iljin; 123-124 Kod. 922/921 Nr 333/334 station 418, Osokin, Kabuckij; 125 Bajk. 813 5/X XV Army sanitary, Mołdawski; 126-131 Rew. 561, 560, 550, 480, 473 (Brest 16/VIII); 132-138 N. 376-360 (Zambrów 7/VIII Chrulew; Nr 2120/op Piechajew; Nr 656 Przasnysz 8 Aug; XII Army Nr 63 7/VIII); 139 309; 141-142 fragments 3-5/VIII, Krauklis; 143-144, 149-151 Natisk 171a, 161, 109, 187, 101 (Herzberg, Oszlej; Baranowicze); 145-147 Nr 203 June, Nr 0880/op Kislow; 148 12/VI Nr 30; 153-156 June 1920 (Nr 030 Dnieper flotilla); 157 1/V gunboats; 158 XV Army radio Nr 03 Stolarenko; 159 7th Army 18 V No. 605 Mosiagin; 160-162 Pol. Nr 21 / Polowa Nr 24 9-13 V 1920 (Nr 160, Dudolew, Korszunow); 163 29 IV 20 correction of N. 17919 of 28/IV; 164 Łuniniec 20 III No. 388; 165 Wilno 20 III Estonian station to XV Army; 166 Mińsk 26/2; 167-176 Oct-Nov 1919 Dnieper flotilla (Łuniniec, Brzeżany, Mińsk; 'Wojewoda', 'Oster', Rychłow, Korsak, Tatarnow, Ryłskij, Nr 196, 1893, 357, 263, 216); 177 cover. Every page is a Polish translation; no ciphertext. Compared with catalogue.json open I.301.8 entries of 1919-1920 by names, places, numbers and system labels (scratch query): the only near hits, NATISK 7077 (3 July 1920, Mińsk relay 62) and 7079 (4 July 1920), and the Odesa Cheka ZARNICA 9582 (3 May 1920), differ in date and number. No new match; cribs.json unchanged for this range."
+ }
+]

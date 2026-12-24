@@ -1,0 +1,8 @@
+== as written 679 keys; best (np.float32(-3.5209966), 'alphabetical affine 15x+0')
+   [(np.float32(-3.6880772), 'letters as themselves, digits by abjad value'), (np.float32(-3.5494628), 'Arabe 2562 key'), (np.float32(-3.7340524), 'Arabe 2562 key, ring=b')]
+   best key on 60 shuffles: mean -3.655 max -3.452; share of shuffles at or above the text 0.07
+   first three keys, share of shuffles at or above: [0.07, 0.03, 0.1]
+== alif dropped 679 keys; best (np.float32(-3.8372612), 'abjad affine 27x+19')
+   [(np.float32(-4.7832932), 'letters as themselves, digits by abjad value'), (-9, 'Arabe 2562 key'), (-9, 'Arabe 2562 key, ring=b')]
+   best key on 60 shuffles: mean -3.820 max -3.447; share of shuffles at or above the text 0.55
+   first three keys, share of shuffles at or above: [0.95, 1.0, 1.0]

@@ -1,0 +1,26 @@
+[
+ {
+  "title": "Kowno agent report of 18 February 1920, 597 letters in five-letter groups (630/1 p. 67)",
+  "shelfmark": "CAW-WBH I.301.8.630, part 1, PDF p. 67",
+  "link": "https://web.archive.org/web/20200705000000id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_630_1.pdf#page=67",
+  "reason": "Deciphered here (no reading on the sheet; not in the catalogue): a 10-column columnar transposition, X = space, figures written as figures; columns read in the order 2,7,9,3,1,6,5,0,8,4 (score -2.67 per letter with the lang/ pl-modern model, against -3.3 or worse for every other width). Opens KXPDO NGCEN RIRNA. Polish text: 'nikt sie nie [NIF on the sheet] meldowal, pieniedzy dosc, lacznosci z Wilnem nie moge nawiazac, otrzymalem tylko mniejsza kartke; na Zielonej Gorze stoi zenitowa armata 9 ... Litwini mieli po uzupelnieniu 350 koni w kawalerji i 250 ludzi w artyl. i 8000 piechocie; Niemcow prawie niema; bron szmuglem z Prus; naboi karabinowych niemieckich l 3500000 (l as read), rosyjskich 6500000; nastroj wojska dobry, dowodztwo oprzytomnialo, licza na pomoc Lotyszy; ludnosc zapalu do wojny nie okazuje; dezercja dosc znaczna; ochotnikow niewiele, zapisuja sie do strzelcow dla rabunku; w razie ofensywy cofna [CONA on the sheet] sie na Jurborg, decydujaca walka na fortach Kowna.' A Polish agent's report on the Lithuanian army. Script: scratch h3_wbh_y1/ct.py; ciphertext kowno.txt. Worth a target folder. Second reader (23 Dec 2026): retranscribed from 630/1 p. 67 at 2,000 px independently; agrees with kowno.txt in all 597 letters except group ONAXU (row 6), which reads ONAKU on the sheet, where the plaintext ('pomoc Lotyszy') needs X: a typing slip. The same column order (2,7,9,3,1,6,5,0,8,4, columns written in that order, short columns last) gives -2.67 per letter with pl-modern; 2,000 random shuffles of the order give at most -5.19 (median -6.58). Read from start to end: of about 96 words, all but '9O IO' (after 'armata'), the 'L' before 3500000 and the slips NIF (nie), CONA (cofna), UZUPELNIENINIU read as Polish sense (about 97%). The bureau's red running letter counts (5 to 585) and pencil strokes are on the strip; no reading on it, none on pp. 65-66 or 68 (office files). Scripts: wbh_y1/verify/kd.py, kct.txt."
+ },
+ {
+  "title": "Myszkowski (Riga) no. 174, 12 January 1920, four-figure tail of Riga bulletin 105 (628/2 pp. 76-77)",
+  "shelfmark": "CAW-WBH I.301.8.628, part 2, PDF pp. 76-78",
+  "link": "https://web.archive.org/web/20200705000000id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_628_2.pdf#page=76",
+  "reason": "The plaintext draft of the coded part is on the next leaf (p. 78), so the message is read; not open."
+ },
+ {
+  "title": "NATISK radiograms, I.301.8.648 part 4, pp. 1-70",
+  "shelfmark": "CAW-WBH I.301.8.648, part 4, PDF pp. 1-70",
+  "link": "https://web.archive.org/web/20200705000000id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_648_4.pdf#page=1",
+  "reason": "NATISK system, key held (targets/natisk1920); every cipher sheet carries the bureau's gloss except p. 12, the tail of p. 11, whose text p. 36 repeats with its gloss."
+ },
+ {
+  "title": "NATISK radiograms nr 35 (226 groups) and a second of 126 groups, 630/2 pp. 35-36",
+  "shelfmark": "CAW-WBH I.301.8.630, part 2, PDF pp. 35-36",
+  "link": "https://web.archive.org/web/20200705000000id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_630_2.pdf#page=35",
+  "reason": "Headed 'natisk' ('2ch a 6ur nr35 226 gr natisk'); partly glossed in Russian on the sheet and the key is held in targets/natisk1920, so it is not an open target. Not decrypted with the held key in this lane."
+ }
+]

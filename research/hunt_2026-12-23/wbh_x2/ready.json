@@ -1,0 +1,266 @@
+[
+ {
+  "counted": true,
+  "language": "Russian expected",
+  "region": "Central Europe",
+  "period": "1901-1950",
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "source": "Central Military Archive, Military Historical Bureau, Warsaw (CAW-WBH), fonds I.301.8, Second Department of the Polish High Command, radio and cipher files.",
+  "links": [
+   {
+    "label": "CAW-WBH I.301.8.664 part 3, PDF p. 112",
+    "href": "https://web.archive.org/web/20200703162619id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_3.pdf#page=112"
+   },
+   {
+    "label": "CAW-WBH I.301.8.664 part 3, PDF p. 113",
+    "href": "https://web.archive.org/web/20200703162619id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_3.pdf#page=113"
+   }
+  ],
+  "title": "Soviet six-figure radiogram RAK to 5SN no. 8302 ('sledite'), Lwów reception 1511 of 27 November 1921",
+  "year": 1921,
+  "date": "27 November 1921 (Lwów reception 1511, 15:45; closing note 'rdt lwcw da 26/7 godz 8:08')",
+  "correspondents": "RAK to 5SN, 'sledite' multi-address no. 8302 (Lwów reception 1511, 27 November, plut. Heidrich), sent on to the General Staff, Warsaw",
+  "place": "Soviet Ukrainian radio network (RAK = Kharkov, probable); Polish station at Lwów",
+  "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.664, part 3, PDF pp. 112-113",
+  "folio_note": "Typed strips pasted on printed 'Adnotacje' forms, in the Kwadrat volume, sheet I and II ('II do N 1511' on p. 113), about 120 groups. Top right of p. 112 the bureau's pencil: a date (27/XI 21?), a line read as 'nie Szyfr... 389' and 'Kwadr.', not read with certainty. Under the first five groups of p. 112 and the first two of row 2 the bureau pencilled digit pairs (02 18 under 226324, 04 72 under 004720, 69 80 under 954755): these are the Kwadrat rule (first and last digits subtracted from the inner pairs). So the bureau began working it as Kwadrat and stopped; no letters are written. No gloss, translation or clear copy on pp. 110-115.",
+  "cls": "B",
+  "importance": 3,
+  "solvability": 3,
+  "difficulty": 3,
+  "status": "Open as far as checked. The bureau began the Kwadrat working on the first seven groups and wrote no letters; the held Kwadrat table and Series G square do not read it.",
+  "why": "About 120 six-figure groups of the RAK network in the weeks of the Kwadrat system, which the bureau broke; the bureau tried this message as Kwadrat and left it.",
+  "score_note": "Separated from Second Army relay 987 of 13 November (664/3 p. 106), which the lane had joined to it on the evidence that both fail the same tests. Second reader, 23 Dec: the two differ in digit use. On p. 106 (42 legible groups, 252 digits) 0 occurs 4 times and 9 5 times, and no group begins with 0; on pp. 112-113 (99 groups transcribed) 0 occurs 46 and 9 47 times of 594 digits. They are not one system. Kwadrat-rule pair IC on 99 groups is 1.14 (random 1.0), so the Kwadrat rule itself fails, not only its table.",
+  "verify": "Transcribe both messages in full from the 1,600 px images; look in I.301.8.631 (the bureau's key notebooks) for a table of late November 1921; try the bureau's other six-figure keys of 1921.",
+  "vetting": {
+   "date": "2026-12-23",
+   "by": "Claude Opus 5.6 swarm, lane wbh_x2",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200703162619id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_3.pdf#page=112",
+    "extent": "664/3 pp. 112-113, one message of about 120 groups, viewed at 1,000-1,400 px across (second reader).",
+    "cipher": "p. 112: rak de 5 sn nr 8302 + oastx = 079495 226324 328547 004720 954755 662420 644504 280675 629566 477567 ... p. 113 ends 375366 784823 615255 046368 853643 9.87703 288920 087474 088551 356461 = d 08 na 2 oastx stop nr 1568 stop rdt lwcw da 267 godz 8:08 stop plut heidrich."
+   },
+   "prior_art": {
+    "decode": "Repository copy of the DECODE harvest (research/catalogue_harvest/decode/) holds no I.301 record; nothing for this message.",
+    "tomokiyo": "Not checked: this lane had no network; the repository's cached notes name no such message.",
+    "lasry": "Not checked beyond the repository (no network); no match in the repository notes.",
+    "edition": "No printed edition of these intercepts is known in the repository notes; not searched further.",
+    "literature": "Not checked: no network. The Polish literature on the 1921 radio intelligence was not consulted."
+   },
+   "key_check": "Kwadrat (targets/kwadrat1921): the held table with its rule gives no Russian; Kwadrat-rule pair IC 1.14 on 99 groups (second reader; the lane found 1.1 on 69), against 4.6 on the readable Kwadrat message of p. 104. The lane's 1,440 variants of the rule stay at 1.8 or below. Series G square (targets/seriesg1922), the Kubaniec (164320/023461), Kuzniec/Kursk (310542/245013) and Kawalerja (034251/015243) additives: pair IC 1.1-1.2, no reading (lane). The bureau's own Kwadrat pairs on p. 112 show it was tried that way.",
+   "duplicates": "Not cited by any catalogue entry or lead (the cited pages of 664/3 are 53-61, 70-78, 86-92, 109, 128-140). research/audit_2026-12-13_wbh664_kwadrat lists radios 599, 600, 602, 606 and 607, not nr 8302. Its groups share nothing with p. 106 or pp. 114-115.",
+   "searches": [
+    {
+     "query": "group lookup over the catalogue, the leads, the target folders and the other hunt lanes (local index, lk.py): 079495 226324 328547 004720 954755 356461 088551 and 824167 724778 705146 635791 241672 883151",
+     "result": "no source with these groups"
+    },
+    {
+     "query": "known.py \"I.301.8.664\" \"8302\" \"27 November 1921\"",
+     "result": "no record of this message (hits only for an unrelated POLKA no. 8302)"
+    }
+   ]
+  }
+ },
+ {
+  "counted": true,
+  "language": "Russian expected",
+  "region": "Central Europe",
+  "period": "1901-1950",
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "source": "Central Military Archive, Military Historical Bureau, Warsaw (CAW-WBH), fonds I.301.8, Second Department of the Polish High Command, radio and cipher files.",
+  "links": [
+   {
+    "label": "CAW-WBH I.301.8.664 part 3, PDF p. 106",
+    "href": "https://web.archive.org/web/20200703162619id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_3.pdf#page=106"
+   }
+  ],
+  "title": "Soviet six-figure radiogram relayed by the Polish Second Army as no. 987, 13 November 1921 (start and end lost to interference)",
+  "year": 1921,
+  "date": "13 November 1921, 18:10 (Second Army relay 987; footer 'pol 28 stop 13/11 stop 0129')",
+  "correspondents": "Unnamed Soviet station (heading lost: 'przeszkoda z poczatku'); relayed by the Polish Second Army command (frdow 2 ej arm) to the radio intelligence section of the General Staff, Warsaw (L.dz. 2511/W); operator plut. Smigla(?)",
+  "place": "Soviet western network, intercepted by the Polish Second Army",
+  "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.664, part 3, PDF p. 106",
+  "folio_note": "Typed strips pasted on a sheet in the Kwadrat volume; pencil heading 'Dow. 2 Armii 13/XI 23 ...' and '365'. About 45 legible groups and many damaged ones; the beginning and the end are lost to interference. No gloss, no pair working, no translation on pp. 104-108. The digits 0 and 9 are almost absent (4 and 5 of 252 legible digits), and groups repeat (615817 four times, 527427 twice; many groups begin 515 or 751).",
+  "cls": "B",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 3,
+  "status": "Open as far as checked: no gloss, and the held Kwadrat and Series G keys do not read it. A short, damaged text in a system not identified.",
+  "why": "A six-figure system of November 1921 whose digit use (0 and 9 nearly absent, frequent repeats such as 615817) differs from the Kwadrat traffic around it; short and damaged.",
+  "score_note": "Split from the RAK no. 8302 record by the second reader (23 Dec): the digit distributions differ (see that record). Only about 45 groups are clean, so solvability is low.",
+  "verify": "Transcribe both messages in full from the 1,600 px images; look in I.301.8.631 (the bureau's key notebooks) for a table of late November 1921; try the bureau's other six-figure keys of 1921.",
+  "vetting": {
+   "date": "2026-12-23",
+   "by": "Claude Opus 5.6 swarm, lane wbh_x2",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200703162619id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_3.pdf#page=112",
+    "extent": "664/3 p. 106, one message of about 70 groups (about 45 clean), viewed at 1,000 px across (second reader) and by the lane at 1,100-1,250 px.",
+    "cipher": "frdow 2 ejarm 987 13/11 18 10 = przeszkoda z poczatku = .6466 824167 724778 705146 635791 49327 241672 355615 417172 ... 817.15 751817 615817 456572 516536 .4695 .71..5 672672 527427 69.... przeszkoda do konca stop pol 28 stop 13/11 stop 0129."
+   },
+   "prior_art": {
+    "decode": "Repository copy of the DECODE harvest (research/catalogue_harvest/decode/) holds no I.301 record; nothing for this message.",
+    "tomokiyo": "Not checked: this lane had no network; the repository's cached notes name no such message.",
+    "lasry": "Not checked beyond the repository (no network); no match in the repository notes.",
+    "edition": "No printed edition of these intercepts is known in the repository notes; not searched further.",
+    "literature": "Not checked: no network. The Polish literature on the 1921 radio intelligence was not consulted."
+   },
+   "key_check": "Kwadrat table and rule (targets/kwadrat1921): no reading on 36 groups, pair IC 1.0 (lane). Series G square: the second reader decoded all 42 clean groups as three-digit halves: no Russian (e.g. 'юоес щгью шпдь'). Kubaniec, Kuzniec/Kursk and Kawalerja additives: pair IC 1.1-1.2 (lane). The near-absence of 0 and 9 points to a system other than Kwadrat; not identified.",
+   "duplicates": "Not cited by any catalogue entry or lead. Group lookup over the catalogue, leads, targets and the hunt lanes: 615817 515817 751817 672672 527427 occur only in this lane.",
+   "searches": [
+    {
+     "query": "group lookup over the catalogue, the leads, the target folders and the other hunt lanes (local index, lk.py): 079495 226324 328547 004720 954755 356461 088551 and 824167 724778 705146 635791 241672 883151",
+     "result": "no source with these groups"
+    },
+    {
+     "query": "known.py \"I.301.8.664\" \"987\" \"13 November 1921\"",
+     "result": "no record of this message (hits for unrelated 13 November 1921 Lwów radios)"
+    },
+    {
+     "query": "group lookup (second reader's index, lk.py): 615817 515817 751817 672672 527427",
+     "result": "only this lane's own record"
+    }
+   ]
+  }
+ },
+ {
+  "counted": true,
+  "language": "Russian expected",
+  "region": "Central Europe",
+  "period": "1901-1950",
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "source": "Central Military Archive, Military Historical Bureau, Warsaw (CAW-WBH), fonds I.301.8, Second Department of the Polish High Command, radio and cipher files.",
+  "links": [
+   {
+    "label": "CAW-WBH I.301.8.664 part 3, PDF p. 114",
+    "href": "https://web.archive.org/web/20200703162619id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_3.pdf#page=114"
+   },
+   {
+    "label": "CAW-WBH I.301.8.664 part 3, PDF p. 115",
+    "href": "https://web.archive.org/web/20200703162619id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_3.pdf#page=115"
+   }
+  ],
+  "title": "Soviet six-figure radiogram RAK to 6HG ('sledite', section 2), Brest reception 14 December 1921, relayed as Brest no. 98 on 17 December",
+  "year": 1921,
+  "date": "received 14 December 1921, 08:30; relayed from Brest 17 December 13:53; received in Warsaw 18 December 02:45",
+  "correspondents": "RAK to 6HG ('sledite 2 oast'; closing call signs 'u 22 a rak'); Polish station at Brest (dok brzesc 98; receipt by Rozanowski, station commander Goniok, no. 68/p) to the radio intelligence section, Warsaw",
+  "place": "Soviet Ukrainian radio network; Polish station at Brest",
+  "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.664, part 3, PDF pp. 114-115",
+  "folio_note": "Two sheets of ONE relay, numbered 'I. 98' (p. 114) and 'II. 98' (p. 115) in the bureau's hand; pasted strips on 'Depesza' forms, about 180 groups. The bureau wrote 'Kwadrat' beside the heading of p. 114. No gloss, no pair working, no translation on pp. 112-117. Many groups are preceded by the typist's tick marks.",
+  "cls": "B",
+  "importance": 3,
+  "solvability": 3,
+  "difficulty": 3,
+  "status": "Open as far as checked: no gloss, and the held Kwadrat and Series G keys do not read it.",
+  "why": "About 180 groups in a system the bureau filed as Kwadrat but which does not read with the Kwadrat table or rule.",
+  "score_note": "One message, not two: the sheets are numbered I and II of relay 98, p. 115 carries the only closing and the only reception note, and p. 114 the only heading (second reader, 23 Dec). The repeat of 693623 is inside one text. Separate from the RAK no. 8302 record: pair IC of the raw digit pairs in positions 1-2, 3-4, 5-6 is 3.37 here (77 groups of p. 114, 42 distinct pairs) against 1.53 on no. 8302; the lane's figure of 3.3 was given for positions 2-3 and 4-5, where it is in fact 1.32.",
+  "verify": "Transcribe both receptions in full; tabulate positional digit frequencies; compare with the bureau's December 1921 tables in I.301.8.631.",
+  "vetting": {
+   "date": "2026-12-23",
+   "by": "Claude Opus 5.6 swarm, lane wbh_x2",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200703162619id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_3.pdf#page=114",
+    "extent": "664/3 pp. 114-115, sheets I and II of one typed relay, about 180 groups, viewed at 1,000 px across (second reader).",
+    "cipher": "p. 114: dok brzesc 98 17/12 21 1353 = 6 hg rak = sledite 2 oast = 063661 590685 633611 569337 854485 ... 107885 076978 522726 884427 073611 933656. p. 115: 633785 594481 781455 279906 892303 ... 448178 996399 551169 789577 998127 9503.. 219989 693623 = u 22 a rak stop przyjal rozanowski stop dn 14/12 21 r o godz 0830 stop dow st goniok stop nr 68/p."
+   },
+   "prior_art": {
+    "decode": "Repository copy of the DECODE harvest (research/catalogue_harvest/decode/) holds no I.301 record; nothing for this message.",
+    "tomokiyo": "Not checked: this lane had no network; the repository's cached notes name no such message.",
+    "lasry": "Not checked beyond the repository (no network); no match in the repository notes.",
+    "edition": "No printed edition of these intercepts is known in the repository notes; not searched further.",
+    "literature": "Not checked: no network."
+   },
+   "key_check": "Kwadrat table and rule (targets/kwadrat1921): no reading, pair IC 1.0 (4.6 on the readable Kwadrat message p. 104); the best of 1,440 variants of the rule reaches 1.2. Series G square: no reading on the first 16 groups of each. Kubaniec, Kuzniec/Kursk and Kawalerja additives: pair IC 1.4-1.6. Raw digit pairs in positions 1-2, 3-4, 5-6 give IC 3.37 with 42 distinct values in 231 (second reader; positions 2-3 and 4-5 give 1.32), so the digits are not uniform; no system identified. Kwadrat-rule pair IC rechecked by the second reader on 77 groups: 1.01.",
+   "duplicates": "Not cited by any catalogue entry or lead. Group 693623 occurs twice within this one message (p. 114 row 9 and the end of p. 115). No shared groups with the November records.",
+   "searches": [
+    {
+     "query": "group lookup over the catalogue, the leads, the target folders and the other hunt lanes (local index, lk.py): 063661 590685 633611 569337 693623 279989 633785 594481 219989",
+     "result": "no source with these groups"
+    },
+    {
+     "query": "known.py \"I.301.8.664\" \"6hg\" \"December 1921\"",
+     "result": "no record of this message"
+    }
+   ]
+  }
+ },
+ {
+  "counted": true,
+  "language": "Russian expected",
+  "region": "Central Europe",
+  "period": "1901-1950",
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "source": "Central Military Archive, Military Historical Bureau, Warsaw (CAW-WBH), fonds I.301.8, Second Department of the Polish High Command, radio and cipher files.",
+  "links": [
+   {
+    "label": "CAW-WBH I.301.8.665 part 1, PDF p. 71",
+    "href": "https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=71"
+   }
+  ],
+  "title": "'Kursk' system: Soviet six-figure radiogram 9 DR to 9 ZZ, copied by the Polish Third Army, 5-6 December 1920",
+  "year": 1920,
+  "date": "received 5 December 1920 at 10:10; forwarded 6 December (Third Army no. 585)",
+  "correspondents": "Soviet station 9DR to 9ZZ ('9 dr a 9zz', the address of the bureau's 'Kursk' folder); Polish station A6, Third Army cipher section (telegraphist Sgt Herbst?)",
+  "place": "Soviet western front; Polish Third Army",
+  "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.665, part 1, PDF p. 71",
+  "folio_note": "Handwritten on squared paper by the telegraphist, 68 groups announced, about 66 complete; two gaps marked 'przeszkoda' (after 510859 and after 551062). No gloss or pencil reading on the sheet (only large pencil strokes and file numbers); pp. 70 and 72 carry nothing for it. The bureau's glossed Kursk sheets are in 664/4 pp. 54 and 60.",
+  "cls": "B",
+  "importance": 3,
+  "solvability": 4,
+  "difficulty": 2,
+  "status": "Open, read only in fragments. The bureau's Kursk sheets in 664/4 give the additives and a pair table; the additives fit this message, the table does not. A hill-climb gives a few words (see key_check); most of the message is unread.",
+  "why": "A message in a system broken by the Polish bureau whose key survives in the same collection, but which nobody has read.",
+  "score_note": "Its own record, separate from wbh_rest's Kuzniec (held) and from the two glossed Kursk messages of 9 December: all use the additives 310542/245013, but the pair tables differ. Kuzniec has 03 и, 27 о, 29 н; the bureau's Kursk table on 664/4 pp. 54, 60 has 03 д, 04 и, 05 о, 22 ь, 29 р; neither reads this message.",
+  "verify": "Rebuild the Kursk pair table from the glossed groups on 664/4 pp. 54 and 60 (and the Kuzniec sheet p. 51), then decipher this message.",
+  "vetting": {
+   "date": "2026-12-23",
+   "by": "Claude Opus 5.6 swarm, lane wbh_x2",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=71",
+    "extent": "665/1 p. 71, one handwritten copy of 68 groups, viewed at 1,100-1,400 px across (second reader) and by the lane at 800 px.",
+    "cipher": "z Dow. 3 Armji nr 585 dn 6/XII; L.dz. 1493; 9 dr a 9 pz = ..... 482748 415535 553071 466695 510157 535742 332156 418916 472544 446622 ... 452956 53722 451300 325237 453464 485871 343466 125022 602770 567924 332470 26 (przeszkoda) = stop slychac dobrze A6 dnia 5/XII godz 10.10 grup 68."
+   },
+   "prior_art": {
+    "decode": "Repository copy of the DECODE harvest (research/catalogue_harvest/decode/) holds no I.301 record; nothing for this message.",
+    "tomokiyo": "Not checked: this lane had no network; the repository's cached notes name no such message.",
+    "lasry": "Not checked beyond the repository (no network); no match in the repository notes.",
+    "edition": "No printed edition of these intercepts is known in the repository notes; not searched further.",
+    "literature": "Not checked: no network."
+   },
+   "key_check": "Key in the collection: the bureau's 'Kursk' sheets (664/4 pp. 54 and 60) subtract 310542 and 245013 alternately and write out the pairs and letters; the second reader rebuilt that table (01 к, 02 а, 03 д, 04 и, 05 о, 08 я, 10 ш, 12 н, 13 з, 14 г, 15 с, 16 у, 17 б, 18 е, 19 л, 20 п, 21 ц, 22 ь, 23 ы, 24 ч, 25 т, 26 м, 28 в, 29 р) and it gives no Russian here. With the same additives every difference here falls in 00-31 when the additive order is 310542 first, so the additive is right and the pair table is a third one. A 4-gram hill-climb on the 183 pairs, with a cross-check on the bureau-read message of p. 60 (which it reads in large part), gives repeatable fragments: '...четыре декабря ради[о]...' (the message is of 5 December), 'карта', 'продолжают осмотр', 'отраз...'; about a quarter to a third of the text, the rest gibberish, and the solutions differ from run to run. Score -2.80 to -2.90 per 4-gram against -3.02 to -3.11 for three shuffles of the same pairs. Not read; table not recovered.",
+   "duplicates": "Not cited by any catalogue entry or lead (the cited pages of 665/1 include 7-8, 15-35, 40-70, 73-74, 77 and 92-128, not 71). Different from the two glossed Kursk messages of 9 December (they open 395115 600745 and 365529 561476).",
+   "searches": [
+    {
+     "query": "group lookup over the catalogue, the leads, the target folders and the other hunt lanes (local index, lk.py): 482748 415535 553071 510157 535742 527241 510859 550855 447416",
+     "result": "no source with these groups"
+    },
+    {
+     "query": "catalogue and targets searched for \"Kursk\"",
+     "result": "no entry or target for the Kursk system; the 664/4 folder is uncited"
+    },
+    {
+     "query": "second reader: Kursk table (664/4 pp. 54, 60) and Kuzniec table (wbh_rest held) applied with additives 310542/245013 at both phases; hill-climb with shuffled controls",
+     "result": "tables do not read; fragments only, as in key_check"
+    }
+   ]
+  }
+ }
+]

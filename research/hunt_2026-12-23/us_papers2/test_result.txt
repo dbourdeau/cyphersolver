@@ -1,0 +1,35 @@
+
+OLD ana2.py  [test: 62 pages, 16 Herald]  false alarms per page mean/median/max: all 25.1 / 11 / 236  Herald 45.4 / 29 / 166
+  type (noise 0, 4, 10, 18 per cent)  
+  Times letters, spaced                 12/24    13/24    14/24    13/24 
+  Times no vowels, respaced             12/12    12/12    12/12    10/12 
+  Echo alphabetic (28 signs)             7/72     6/72     9/72     4/72 
+  Echo alphanumeric (28 signs)           0/78     0/78     0/78     0/78 
+  Times FIDES (4 pairs only)             0/48     0/48     1/48     1/48 
+  Atbash                                36/36    36/36    36/36    36/36 
+  keyed substitution, spaced            36/36    36/36    36/36    34/36 
+  digits, letter numbers                36/36    36/36    30/36    12/36 
+  digits, 4-5 figure groups              1/36     4/36     2/36     0/36 
+  code words (real words)                0/6      0/6      2/6      2/6  
+  ALL REAL                              13%      13%      15%      12%   
+  ALL MADE-UP                           73%      75%      71%      56%   
+  Herald pages only, noise 10: 38% (code words left out)
+  three letter-cipher notices in a row, noise 10: 60/60 groups found
+
+NEW detect.py  [test: 62 pages, 16 Herald]  false alarms per page mean/median/max: all 3.1 / 2 / 56  Herald 1.7 / 2 / 5
+  type (noise 0, 4, 10, 18 per cent)  
+  Times letters, spaced                 21/24    21/24    20/24    20/24 
+  Times no vowels, respaced              6/12     7/12    10/12     8/12 
+  Echo alphabetic (28 signs)            72/72    72/72    70/72    66/72 
+  Echo alphanumeric (28 signs)          78/78    77/78    76/78    70/78 
+  Times FIDES (4 pairs only)            45/48    44/48    45/48    42/48 
+  Atbash                                36/36    36/36    36/36    36/36 
+  keyed substitution, spaced            36/36    35/36    36/36    36/36 
+  digits, letter numbers                35/36    35/36    35/36    34/36 
+  digits, 4-5 figure groups             33/36    33/36    33/36    32/36 
+  code words (real words)                0/6      0/6      0/6      0/6  
+  ALL REAL                              95%      94%      94%      88%   
+  ALL MADE-UP                           93%      93%      93%      92%   
+  false alarms by kind Counter({'L': 90, 'M': 75, 'D': 30})  on Herald Counter({'L': 23, 'M': 3, 'D': 1})  by year {'1866': '2.0', '1874': '2.0', '1878': '1.0'}
+  Herald pages only, noise 10: 94% (code words left out)
+  three letter-cipher notices in a row, noise 10: 60/60 groups found

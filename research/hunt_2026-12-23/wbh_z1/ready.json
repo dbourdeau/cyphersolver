@@ -1,0 +1,72 @@
+[
+ {
+  "counted": true,
+  "language": "Russian expected",
+  "region": "Central Europe",
+  "period": "1901-1950",
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "source": "Central Military Archive, Military Historical Bureau, Warsaw (CAW-WBH), fonds I.301.8, Second Department of the Polish High Command, radio and cipher files.",
+  "links": [
+   {
+    "label": "CAW-WBH I.301.8.649 part 4, PDF p. 98",
+    "href": "https://web.archive.org/web/20200705000000id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_649_4.pdf#page=98"
+   },
+   {
+    "label": "CAW-WBH I.301.8.649 part 4, PDF p. 99",
+    "href": "https://web.archive.org/web/20200705000000id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_649_4.pdf#page=99"
+   }
+  ],
+  "title": "MLAWA cipher radiogram, Chicherin to Mostovenko in Prague, no. 966, 23 November 1921",
+  "year": 1921,
+  "date": "23 November 1921 (sent 01:40), received 24 November at 06:20. The year is not on this strip. The strip above it, by the same operator on 24 November at 04:15, is BULBA no. 46, whose copy on p. 100 is dated 10 November 1921",
+  "correspondents": "Georgy Chicherin (signature tchitcherin), Moscow, to Pavel Mostovenko, Russian representative in Prague; received by Cpl Olczak",
+  "place": "Moscow to Prague; Polish intercept station",
+  "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.649, part 4, PDF pp. 98 (last two strips)-99 (radiogram 2895, no. 165 MLAWA)",
+  "folio_note": "Teleprinter strips on a leaf numbered 485-486, in the folder labelled Bulba (p. 95). Heading 'prg v msk - nr 2895 w 114 23/11 1.40 representant russe mostowenko prague - nr 165 mlawa'. 98 cipher groups and the position markers 00025, 00050 and 00075 (101 fields; the operator counted 111); closes '6400- nr 966 tchitcherin - gr. 111'. No gloss, worked figures or translation on pp. 94-101.",
+  "cls": "B",
+  "importance": 3,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "Open as far as checked. One message; no gloss or translation on the sheets around it.",
+  "why": "Chicherin's cipher wire to the Soviet mission in Prague, under a code word that no other entry carries.",
+  "score_note": "The code word is read mlawa on the strip at 1,900 px (the m is that of mostowenko and msk); a garbled slawa cannot be excluded. The markers every 25 fields are also used by BULBA (12067), SWET and other Soviet diplomatic wires of 1921, so they do not show a common key. No five-figure group is shared with BULBA 709 or 710.",
+  "verify": "Look for other MLAWA wires (Moscow-Prague, autumn 1921) in NARA M316 rolls 046-048 and in I.301.8.660-663; compare with Mostovenko's wire in 12100, the KHMARA wires for Prague (12058) and Chicherin's no. 7877/S to Prague of 15 September 1921 (M316 frame 045-0628).",
+  "vetting": {
+   "date": "2026-12-23",
+   "by": "Claude Opus 5.6 swarm, lane wbh_z1",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200705000000id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_649_4.pdf#page=98",
+    "extent": "649/4 pp. 94-100 at 1,300-1,900 px; all groups transcribed (transcriptions.py, mlawa2895).",
+    "cipher": "Opens 18312 37742 20743 10902 10332 29281 33502 88823 01167 64378; closes 60822 59241 60932 42448 52310 6400."
+   },
+   "prior_art": {
+    "decode": "The repository copy of the DECODE harvest (research/catalogue_harvest/decode/) was grepped for 301.8 and CAW: no record.",
+    "tomokiyo": "Not checked: no network in this lane.",
+    "lasry": "Not checked beyond the repository (no network).",
+    "edition": "Not checked: no network in this lane.",
+    "literature": "Not checked: no network in this lane."
+   },
+   "key_check": "Tests of 23 Dec 2026 (swet_test.py, key_tests.py): digits flat (chi-square 9.2, 9 df), pair index of coincidence 0.98 against a maximum of 1.19 for the same digits shuffled, so no plain pair table fits (Kaspij, Karabin, Kwadrat, Trud, NATISK, ATH, ZARNICA are not excluded one by one, but as a class). The held six-figure additives 128732, 237821 and 015243, all phases, both signs, give at most 1.12 (shuffled 1.20). The SWET indicators give no order number followed by a fitting length, and none of the SWET bank orders lifts the pair index (best 1.19, shuffled 1.33; the same script finds the right order of SWET 411 and 305 at 1.85 and 1.81). Second reader, 23 Dec 2026 (verify_orders.py): the 35 column orders held in the project's key files (the Rossia, Violet, Kopp and Chicherin families included), each with its inverse, by columns and by rows, give a best pair index of 1.24 against 1.26 for shuffled digits. The Sixteenth Army rule (drop one figure of each six, or here of each five, then its pair table) gives no Russian: best letter score -11.69 against -11.31 for shuffled digits. No wider transposition search was made.",
+   "duplicates": "No catalogue entry names MLAWA as a code word. No pair of adjacent groups occurs in the 1919-1921 targets, the hunt lanes, the catalogue or the leads. The message is not in the lists of nara_other or wbh_a (first and last groups searched).",
+   "searches": [
+    {
+     "query": "known.py \"MLAWA\"",
+     "result": "only the unrelated German file at Mlawa (sweep_2026-12-08_next500_mlawa)"
+    },
+    {
+     "query": "known.py \"I.301.8.649\" \"Mostovenko\" \"1921-11-23\"",
+     "result": "no hit for the shelfmark or date; Mostovenko only in 12100 and in edition notes of the SWET entries"
+    },
+    {
+     "query": "wbh_d/lookup.py on the first six and last five groups",
+     "result": "one single-group hit (60932 in 11192, a German wire), chance"
+    }
+   ]
+  }
+ }
+]
