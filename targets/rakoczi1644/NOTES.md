@@ -1,6 +1,6 @@
 # George I Rákóczi to Queen Christina of Sweden, Sárospatak, 22 February 1644 (catalogue 4022)
 
-Status: read in part, open avenues (101 of 118 cipher words, 85.6%, measured 10 Dec 2026: 17 holes, under the 0.95 bar; the PR called it read; workable gaps: the codebook comparison and the letter to Axel Oxenstierna, both blocked only by this session's network). Two independent readings agree: this folder's (PR #1435) and CraigVG's (issue #1407), see `COMPARISON_issue1407.md`.
+Status: read in part (102 of 118 cipher words, 86.4%: 16 holes, under the 0.95 bar; measured 10 Dec 2026 and changed on 23 Dec 2026, when *ordines* closed one hole; the PR called it read). Every gap left has an outside blocker. Two independent readings agree: this folder's (PR #1435) and CraigVG's (issue #1407), see `COMPARISON_issue1407.md`.
 
 Contributed by **minimumnz** (https://github.com/minimumnz), 7 December 2026; primary transcription and decryption by an AI session, independently blind-verified on fresh manuscript strips + codebook pages by an independent AI session (see `VERIFY.md`). No human palaeographer checked the text.
 
@@ -48,16 +48,15 @@ Written from Sárospatak at the exact opening of George I Rákóczi's 1644 campa
 
 - `20` or `50` (L28, 5th group before `45.70.47`) - read: 20 (a), literally *nosqae*, taken as a slip for *nosque*; checked: image (hard to call at 2400 px, a looped 2 or a 5, and at the third look at full resolution, 10 Dec 2026, a faded first digit with a low horizontal stroke, a small hook and no flag of a 5, so nearer 2), decode (50 gives *nosque*); the PR's blind pass also read 20, issue #1407 reads 50; unresolved, a one-digit slip at worst
 - `D.` (L25, before 1756^i) - read: clear *Domino*; checked: image (third look, 10 Dec 2026: a capital D with a full stop in the hand and size of the clear words *etiam juxta*, not the cipher hand), decode (issue #1407 takes it as a cipher sign, `[+a]`); unresolved until a person looks
-- endings of 659, 895, 1220 (L21, under the fold) - read: `659^mur`, `895^ntes`, `1220^ii`; checked: image (third look, 10 Dec 2026: the fold runs through the superscripts, '...mur' legible with its first letters smeared, 'ntes' fits, 'ii' clear), decode; agrees with this folder's transcription
+- endings of 659, 895, 1220 (L21, under the fold) - read: `659^mur`, `895^ntes`, `1220^es`; checked: image, decode. 1220 was read `ii` until 23 Dec 2026; KubaFracek (PR #3447) read *es*, and the review saw the same shape over 895 and over 1220 on the full-size image
 
 ## Remaining gaps
 
 - The pair after *defectum aliquem* (L20-L21; decodes `enabsenniawsd`, perhaps *in absentia* and a short run) - blocker: no-key-material (letters only, no codebook entry, no parallel text found; see the two Oxenstierna letters below)
 - The 1 March 1645 letter to Johan Oxenstierna (2119.5/1 item 49, with a period decipherment) - blocker: needs-physical-access (volume 2119.5/1 is not digitized: its Riksarkivet IIIF collection `8RuzF2M0wAN2DzAOJyd2R7` lists no images, checked 10 Dec 2026)
-- The same-day letter to Axel Oxenstierna (Riksarkivet E 692 item 3) - blocker: workable (its scan series can only be found through sok.riksarkivet.se or data.riksarkivet.se, both refused by this session's network on 10 Dec 2026; whether it is digitized is not known)
-- Codes whose entry gives no sense here or a word family only: 694 (*exercitu*), 199, 1037, 1994 for 1944 (*pacem tractare*), 439 and 1562 (*debito tempore*), the run `IIT`/`ita`, 1220 and the endings of 659 and 895 - blocker: open-codes (possibly slips of the enciphering or differences between the surviving codebook and the despatch)
-- Fold damage at 659, 895, 1220; the digit 20 or 50 before *exclusi*; the sign `D` before 1756^i (clear *Domino* or cipher) - blocker: needs-physical-access (the images at full size, by a person; the two readers differ; a third, AI look on 10 Dec 2026 agrees with this folder on all but leans only weakly to 20, see Transcription doubts)
-- `key.tsv` was not compared with the codebook facsimile by anyone here - blocker: workable (the PDF is public on Wikimedia Commons; it answered HTTP 429, Wikimedia's own rate limit on this session's shared egress, on 7 Dec and three times on 10 Dec 2026; the comparison of every key row and of the three ambiguous p. 14 numerals 26/28, 70/76, 55/15 is owed from another network)
+- The same-day letter to Axel Oxenstierna (Riksarkivet E 692 item 3) - blocker: needs-physical-access (Riksarkivet's catalogue lists E 692 as not digitised, 23 Dec 2026)
+- Codes whose entry gives no sense here or a word family only: 694 (*exercitu*), 199, 1037, 1994 for 1944 (*pacem tractare*), 439 and 1562 (*debito tempore*), the run `IIT`/`ita`, and the endings of 659 and 895 - blocker: open-codes (possibly slips of the enciphering or differences between the surviving codebook and the despatch)
+- Fold damage at 659 and 895; the digit 20 or 50 before *exclusi*; the sign `D` before 1756^i (clear *Domino* or cipher) - blocker: needs-physical-access (the images at full size, by a person; the two readers differ; a third, AI look on 10 Dec 2026 agrees with this folder on all but leans only weakly to 20, see Transcription doubts)
 - Ágoston Ötvös's 1848 cipher edition, not seen here (issue #1407 checked it and found no continuous decipherment) - blocker: needs-physical-access (not online)
 
 ## Comparison with the independent reading in issue #1407 (round 20 review, 7 Dec 2026)
@@ -86,3 +85,43 @@ Craig Vander Galien (CraigVG) filed a full reading of the same letter in issue #
 ## Credits
 
 Transcription, key table, decipherment, Latin reading and translation: minimumnz with AI sessions (PR #1435). An independent transcription, decipherment, reading and translation of the whole letter: Craig Vander Galien (CraigVG), with AI tools (issue #1407).
+
+## Check against the codebook facsimile and the letter's image (KubaFracek, 23 Dec 2026)
+
+Work by Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek). No human palaeographer has checked it. Files in `verification_kubafracek/`; `python verification_kubafracek/compare.py` prints every number below. The main transcription, key, reading and count are unchanged.
+
+**Blind transcription of the letter.** Made from R0003533_00008 before the existing transcription, key or reading was opened, and hashed then (`blind_transcription.txt`, SHA-256 `1aaa38088afdbd70931eeddfe8f1c6dfad12ba0a7ce98163b7173fcdf22d4be2`). Seen before it: the header and first three clear lines of `transcription_f08.txt`, and a list of the codes reported as open. The order rests on our own record. The sign names were matched to the existing ones afterwards. Against `transcription_f08.txt`: 348 of 349 groups the same (the other is a second name for the same sign Q), 43 of 48 endings. Of the five endings, three were errors or loose readings in the blind file (252, 895, 649), one is the smeared letter before *mur* over 659, and one is a correction to the main file (1220). Each is settled in `corrections.tsv`.
+
+**`key.tsv` against the facsimile** (the Commons PDF answered at the first request, 23 Dec 2026). The 50 word codes were read on the facsimile before `key.tsv` was opened (`codebook_reading.tsv`, SHA-256 `617ff70b95419affd69e5ec5711b980f67fdf0efb2443fe9befb8588054ba379`): 49 agree in entry and page. Different: 454 is *Defectio* (p. 4), not *Defectus*; the reading *defectum* does not change. In the letter table (p. 14) 114 of 120 values agree; the other six come from the three numbers already noted above as ambiguous (26/28, 70/76, 55/15). On the facsimile they are clear, and `key.tsv` has the corrected values:
+
+| Letter | Facsimile | `key.tsv` | In the letter |
+|---|---|---|---|
+| a | 12, 20, **26** | 28 | 28 is used 4 times, always a |
+| c | 60, 68, **70** | 76 | 76 is used 3 times, always c |
+| k | **55**, 23, 31 | 15 | not used |
+
+26, 70 and 55 stand a second time under t, i and l, and the rows go up by 8, so these are slips of the surviving copy, and the letter confirms 28 and 76. The writer's own table was therefore better than this copy in at least two places. One 26 in the letter does want a (*imperi-26-libus*, L19); by the table as it is written, 26 may be a, so *imperialibus* needs no added letter. Whether that closes the hole is left to the maintainers.
+
+**The surviving copy is known to have faults.** It counts 635 twice and has no 634, has no 1035, and gives *Dux* the number 599 between 568 and 570. A note in German beside 506-508 (p. 4) belongs to the bracketed words opposite, *Dissimulatio, Dissipare, Dissolvere* (540-542, each with a 6 over the 4); I read it as "In diesen 3 worten ist befunden worden 560. 561. 562 so villeicht ex errore geschehen": in these three words 560, 561, 562 were found, perhaps by mistake. So a user of the book had already met codes that were one digit off. This supports reading the open codes below as slips. It does not say which.
+
+**Changes proposed** (in `transcription_f08_v2.txt`):
+
+- L21, 1220: the ending is *es*, not *ii*. It has the same shape as the *es* at the end of the superscript of 895 in the same line. *Ordin-es* gives *ordines confoederatos*, "the confederate Estates", where the reading has [?ordinarios]. This differs from the third look of 10 Dec, which called *ii* clear.
+- L22, first sign (`curl?`): the sign for o (as in L25) with its stem bent; *confoederat-o-s* is then complete.
+
+**Open codes**
+
+- 694^u: 694 and 649 differ by two digits swapped, and 649 is used in L28 for *exercit-* (*exercitium*). Of the 29 codes one slip away from 694, only 649 gives a word with *u* that fits. *Exercitu* is well supported; the slip itself cannot be shown.
+- 199^ros: 50 codes are one slip away (`one_slip_neighbours.tsv`). Six give a Latin word with *ros*; the best in sense is 1099 *motus*, *motu-ros*: "cum iusto exercitu contra Imperatorem Romanorum moturos". It keeps to the way endings are joined, which *processuros* does not. With so many neighbours some fit is expected by chance, so this is a conjecture and 199 stays open.
+- 1037^e: 30 neighbours, four give a word; the best is 1137 *nominare*, *nomin-e*: "quae nomine eiusdem tractata". *Mediatione* is not in the book. Also a conjecture, for the same reason; open.
+- 1994: the facsimile has *November*, its last digit written over another. 1944 *pacem tractare*, one digit away, would also explain the *et* that follows: "eandem universalem pacem tractare et concludere", as in L22 *de tractanda et concludenda universali pace*. The entry is confirmed; the slip is still a conjecture.
+- 439^ito and 1562^ore: 438 *Debere* and 1564 *tempus* are confirmed on the facsimile. Nothing new.
+- 20 or 50 (L28): nearer 20 in my blind reading and at higher zoom; open.
+- D before 1756^i: 64 pixels high, like the clear D of *Dnum* and *Deo* (64 each); the only certain cipher D (L20) is 49. As a cipher sign it is w, which gives nothing. *Domino* is now the better supported reading, on one comparison sign.
+- *enabsenniawsd* (L20-L21): every sign and value is confirmed on both images. Open.
+
+**The same-day letter to Axel Oxenstierna is not online.** Riksarkivet's catalogue API gives E 692 (*Rademacher-Rattke*, SE/RA/720701/II/01/B/I/E 692, id `8jzgGACfBg3R1OZjnoNNC7`) as not digitised, and its IIIF collection is empty; as a control, the collection of 2119.5/4 lists its manifest R0003533. The parallel text needs an order from the archive. `sok.riksarkivet.se` answered 403 and was not tried again.
+
+**What the PDF holds.** P. 1 is a cover, "Rakocÿ Clavis". Pp. 11-12 are another key with other numbers; its cover (p. 15) says, as I read it, that it is for use between Field Marshal Torstensson and Rákóczi, presented in Stockholm on 6 October 1644, so after this letter. P. 18 is a third key with the stamps "Ridderstolpe" and "RA 8/1938". The papers are therefore, at least in part, Riksarkivet's; the shelfmark is not given.
+
+State of the two workable gaps: the comparison of the codebook is done for every row of `key.tsv`; the Oxenstierna letter needs physical access. The maintainers accepted *ordines* and the sign for o at the merge (PR #3447): the main transcription, decryption, reading and translation are changed, 102 of 118 words (0.864). The numbers above compare with the main transcription as it was before; run now, `compare.py` finds 44 of 48 endings the same. *Imperialibus* is still counted as a hole.
