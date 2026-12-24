@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "vieregg1778",
- "title": "Vieregg (Munich) and Ritter (Vienna), 1778 (BayHStA Gesandtschaft Wien 713): key proposed from a few lines of clear text of the time and from context, no test possible; decoded, not read",
+ "title": "Vieregg (Munich) and Ritter (Vienna), 1778 (BayHStA Gesandtschaft Wien 713): the undated P.S. already known in clear (clear text of the time on image 74); five other pieces decoded, not read",
  "documents": [
   {
    "id": "PS before 11 Dec",
@@ -41,8 +41,8 @@
   },
   {
    "id": "PS undated",
-   "read": "not read",
-   "shelfmark": "BayHStA, Gesandtschaft Wien 713, images 72 right and 73",
+   "read": "read",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 713, images 72 right, 73 and 74 left",
    "date": "undated, 1778-1779",
    "year": 1778,
    "country": "Bavaria",
@@ -52,14 +52,15 @@
     "to": "Vienna"
    },
    "language": "French",
-   "pages": 3,
+   "pages": 4,
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
-     "interlinear"
+     "interlinear",
+     "separate folio"
     ],
-    "source": "Clear text of the time above 42 of the 170 groups; none found for the rest.",
-    "partial": true
+    "source": "Clear text of the time: above 42 groups on images 72 and 73, and for the other 128 on a separate sheet, image 74 right. PR #3396 wrongly said there was none for the rest.",
+    "partial": false
    },
    "length": {
     "tokens": 170,
@@ -241,27 +242,27 @@
   },
   "nomenclator": {
    "present": true,
-   "entries": 110,
+   "entries": 117,
    "kinds": [
     "syllables",
     "word parts",
     "common words",
     "names"
    ],
-   "unread_groups": 52
+   "unread_groups": 45
   },
   "nulls": {
    "present": false
   },
   "key_order": "random",
   "word_division": "separator symbol",
-  "notes": "A dot separates words, a dash joins the parts of one word. entries counts 57 grade A, 28 grade B and 25 grade C values, all proposed."
+  "notes": "A dot separates words, a dash joins the parts of one word. entries counts 94 grade A, 19 grade B and 4 grade C values."
  },
  "conditions": {
   "prior_solution": {
-   "exists": "partial",
-   "where": "Clear text of the time above 42 groups of images 72 and 73. None found in DECODE (keys R9035, R9036 and R9037 compared: different; R2345 set aside on its size, image not seen), on Cryptiana (index and German page) or by web search; Kramer 1997 (ZBLG 60) not read.",
-   "found": "before attempt",
+   "exists": "in archive",
+   "where": "Undated P.S.: clear text of the time above 42 groups, and on image 74 right for all the rest, found only after the key was made. For the correspondence, nothing found in DECODE (keys R9035, R9036 and R9037 compared: different; R2345 set aside on its size, image not seen), on Cryptiana (index and German page) or by web search; Kramer 1997 (ZBLG 60) not read.",
+   "found": "after reading",
    "used": true
   },
   "inputs": [
@@ -274,12 +275,13 @@
    "verification/outils/voisines.py",
    "verification/outils/controle5.py",
    "verification/suite-118/outils/compte118.py",
-   "verification/suite-066-123/outils/erratum.py"
+   "verification/suite-066-123/outils/erratum.py",
+   "verification/suite-074/outils/comparer.py"
   ],
   "models": [
    "claude-opus-5-6"
   ],
-  "sessions": 3,
+  "sessions": 4,
   "first_date": "2026-12-23",
   "last_date": "2026-12-24"
  },
@@ -359,27 +361,48 @@
    ],
    "what": "The pages the key was made from (images 66, 72, 73, 123) copied again in full by two blind agents: all 221 numbers stand. Their other halves are in clear, so nothing new to test. Two new blind solvers, rules fixed beforehand: one value reworded, one lowered, three raised from C to B, none added. Not a held-out test.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Clear text of the time found on image 74 right for the coded passage of the undated P.S. (74 of 75 clear words in the same order). The key made before, frozen before image 74 was copied: 60 of 63 places right (0.952) for context values of grades A and B; best of 5,000 shuffled keys 0.190. Not a held-out test: the key was made on these numbers.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Key corrected from that clear text: 9 values changed, 7 added, 34 confirmed.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "not read",
+  "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Values from the clear text of the time above 42 groups, extended by context. The key is partial and proposed only; with it the text does not read: decoded, not read.",
-  "first_break": "unknown",
-  "key_evidence": "Proposed, not validated: no part kept out could be tested, even with images 24, 113 and 118 at full size (5 passages of the 8 required). Two blind solvers agree on 45 of 55 context values (verification/CONTROLE5.txt). Freeze local only.",
+  "method_basis": "Values first proposed from the clear text above 42 groups and from context, then corrected on the clear text of image 74. The undated P.S. is known in clear from the time; the other pieces are decoded, not read.",
+  "first_break": false,
+  "key_evidence": "On the undated P.S. only: 60 of 63 context values right against the clear text of the time (shuffled keys at most 0.190), not a held-out test. On the other pieces: not validated, images 24, 113 and 118 gave 5 passages of the 8 required. Freeze local only.",
   "contribution": [
-   "transcription"
+   "transcription",
+   "key recovered"
   ],
-  "fraction_read": 0.537,
+  "fraction_read": 0.759,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "In the first three pieces (images 66, 72-73, 123): 79 of 147 coded words without a gloss rest on grade A values only; the 27 with a grade B value, the 22 with a grade C value and the 19 open are not counted (verification/COMPTE-MOTS.txt; grades B and C after the erratum in verification/suite-066-123/).",
+  "fraction_read_source": "Six pieces, 237 coded words: 134 with clear text of the time (undated P.S.) and 46 of the other 103 resting on grade A values only (verification/suite-074/COMPTE-PIECES.txt).",
   "codes_open": {
-   "open": 52,
+   "open": 45,
    "total": 162
   },
   "verification": [
+   "contemporary decipherment",
    "matched control"
   ],
   "provenance": "mixed",
@@ -400,17 +423,17 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "date": "1778",
-    "note": "clear text between the lines of images 72 and 73"
+    "note": "clear text between the lines of images 72 and 73, and on image 74 right for the whole coded passage"
    }
   ],
   "gaps": [
    {
-    "item": "a test of the key",
+    "item": "a test of the key outside the undated P.S.",
     "blocker": "workable",
     "detail": "images 24, 113 and 118, copied at full size, give 5 passages for the 8 required; new cipher pages are needed, elsewhere in the volume (surveyed on small images only) or in Gesandtschaft Wien 715 (Ritter with Vieregg and others), not looked at"
    },
    {
-    "item": "52 numbers without a value, among them nine letter-and-number names",
+    "item": "45 numbers without a value, among them eight letter-and-number names",
     "blocker": "too-short",
     "detail": "nearly all occur once or twice"
    }
@@ -418,13 +441,13 @@
   "texts": [
    {
     "doc": "PS undated",
-    "label": "Vieregg to Ritter, undated P.S.",
+    "label": "Vieregg to Ritter, undated P.S. (already known in clear)",
     "transcription": "transcription/PS_undated.txt",
     "language": "fr",
     "reading": "reading/PS_undated.md",
     "translation": "reading/PS_undated_en.md",
-    "state": "decoded, not read",
-    "summary": "Munich's plan of cession to the Imperial Court, to be held back until the plan of the mediating courts (proposed) is known; if a part of the states must go to Austria, by barter or exchange, insist on the return of twenty-one bailiwicks."
+    "state": "read",
+    "summary": "Munich's plan of cession to the Imperial Court in the Upper Palatinate and the Duchy of Sulzbach, to be held back until the plan of the mediating Powers is known; if a part of the states must go to Austria by exchange, insist on the return of twenty-one bailiwicks left out of the partition of 1353. Clear text of the time."
    },
    {
     "doc": "PS before 11 Dec",

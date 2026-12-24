@@ -1,8 +1,10 @@
-# Vieregg (Munich) and Ritter (Vienna), 1778 (BayHStA, Gesandtschaft Wien 713): decoded, not read
+# Vieregg (Munich) and Ritter (Vienna), 1778 (BayHStA, Gesandtschaft Wien 713): the undated P.S. already known in clear; the other pieces decoded, not read
 
-Status: in progress. **Decoded, not read; key proposed, not validated** (no test was possible). Someone at the time wrote the clear text above 42 of 221 numbers. From those, and from context, we propose values for 110 of the 130 different numbers. Of the 147 coded words with no clear text above them, **79 rest on grade A values only** (0.537).
+Status: read in part. **The undated P.S. (images 72 and 73, 134 of the 237 coded words) is already known in clear**: its clear text, written at the time, is on the next image, 74 right. **PR #3396 and earlier versions of these notes were wrong to say that it had no clear text beyond the 42 numbers glossed between the lines.** The five other pieces stay **decoded, not read**: of their 103 coded words, 46 rest on grade A values only (0.447).
 
-**The planned test of the key, on images 24, 113 and 118 at full size, cannot be made**: none bears clear text above its numbers, and the three give 5 usable passages for the 8 required (4 from images 24 and 113, 1 from image 118). Images 66, 72, 73 and 123 at full size bring nothing new to test: their cipher made the key, and their other halves are in clear. No score was taken. The key stays proposed, not validated.
+**The key against that clear text** (`verification/suite-074/`). Our research thread had already seen image 74: small, with the whole volume, on 23 and 24 December, then at full size on 24 December, when it noticed the likeness with our published summary. The notes of the agents who made the key do not list image 74 among the images they opened, and the solvers were given only typed text without it; that rests on their notes. **So this is not a test on a page kept out**: the key was made on these very numbers, and the measure only says whether the values guessed for this P.S. were right. Keys, rule and program were hashed before image 74 was copied. The key as it stood before 24 December: **60 of 63 places right (0.952)** for the values found from context, grades A and B; best of 5,000 shuffled keys 0.190. Grade A 42 of 42, grade B 18 of 21; grade C, outside the measure, 15 of 22.
+
+**The planned test of the key, on images 24, 113 and 118 at full size, cannot be made**: none bears clear text above its numbers, and the three give 5 usable passages for the 8 required (4 from images 24 and 113, 1 from image 118). Images 66, 72, 73 and 123 at full size bring nothing new to test: their cipher made the key, and their other halves are in clear. No score was taken on them: outside the undated P.S. the key is not validated.
 
 Contributed by Brice Dudout, with Claude agents. No person has checked the copies or the reading against the images.
 
@@ -13,7 +15,7 @@ Bayerisches Hauptstaatsarchiv (BayHStA), München, **Gesandtschaft Wien 713**, l
 | Image | Piece | Numbers | Clear text of the time |
 |---|---|---|---|
 | 66 left | end of a P.S., bound before a P.S. of 11 December 1778 | 23 | none found |
-| 72 right, 73 | undated P.S. | 170 | above 42 |
+| 72 right, 73 (end, in clear, on 74 left) | undated P.S. | 170 | **all**: above 42 on the page, the other 128 on image 74 right |
 | 123 right | Ritter's draft no. 29, Vienna, 18 March 1778 | 28 | none found |
 | 24 left | a letter to Ritter, before 18 March 1778; end cites the words Ritter answers on image 123 | 35 | none |
 | 113 left | P.S. of Ritter, entered before no. 23, Vienna, 1 February 1778 | 19 | none |
@@ -21,21 +23,31 @@ Bayerisches Hauptstaatsarchiv (BayHStA), München, **Gesandtschaft Wien 713**, l
 
 That the two P.S. are from Vieregg to Ritter comes from the archive's title and our earlier survey; they are not signed on these images.
 
-## What the undated P.S. seems to say
+## What the undated P.S. says (clear text of the time)
 
-Munich is working on the plan Ritter asked for, on what it would cede to the Imperial Court. He must say nothing until another plan is known; Munich's own is a last resort. If some part of the states must go to the house of Austria, by barter or by exchange for the districts it occupies in Lower Bavaria, he must insist on the return of twenty-one bailiwicks.
+Munich is working on the plan Ritter asked for, on what it could cede to the Imperial Court in the Upper Palatinate and the Duchy of Sulzbach, beyond the Naab. He must say nothing until the plan of the mediating Powers is known; Munich's own is a last resort. If some part of the states must go to the house of Austria, outright (*en bloc*) or by exchange for the districts it occupies in Lower Bavaria, he must, in the second case, insist on the return of twenty-one bailiwicks, not included in the treaty of partition of 1353 and occupied all the same by the Imperial troops.
 
-The code spells out a year after the word *partage* (partition): [1322] three [1315] [1324] three. Both solvers took it as **1353**, and one read *Straubing* before it. The Bavarian dukes did divide Lower Bavaria in 1353, which fits, but we say so from general knowledge, and 1322, 1315 and 1324 are guesses.
+The rest is in clear: the affair of Jülich and Berg, and the engagements the Duke of Zweibrücken may have entered into with Prussia.
+
+The sheet of image 74 is headed by a circle with a stroke through it, the sign that stands in the margin of image 72 where the passage starts. It follows the letter word for word: 74 of the 75 words the letter has in clear there come back in the same order (0.987; 0.257 with its lines shuffled).
+
+What we had got wrong: *Straubing* (the word is *partage*), *plan of the mediating courts* (*Puissances*), *a full restitution* (*générale*), *in barter* (*en bloc*), *Austrian troops* (*Impériales*). The year 1353 was right.
 
 ## Key
 
-`key.tsv`: 57 values of grade A (38 written above the numbers at the time, 19 from context), 28 of grade B, 25 of grade C (corrected on 24 December 2026, see the erratum below).
+`key.tsv`: 117 values, 94 of grade A (38 written above the numbers at the time, 37 more given by the clear text of image 74, 18 from context and confirmed by it, 1 from context only), 19 of grade B, 4 of grade C.
 
-- **A**: written at the time, or found from context by two solvers blind to each other and fitting two places or more.
-- **B**: found by both, one place only.
+- **A**: written at the time above the numbers, or given by the clear text of image 74, or found from context by two solvers blind to each other and fitting two places or more.
+- **B**: the clear text gives the word but not how the numbers share it; or found by both solvers, one place only.
 - **C**: the solvers differ, or only one proposes it.
 
-**Erratum, 24 December 2026** (`verification/suite-066-123/`, rules hashed before the images were opened). Two new solvers, blind to the key and to each other, had the full text of images 66, 72, 73 and 123, the pages the key was made from. **This is not a test.**
+**Erratum from the clear text of image 74** (`verification/suite-074/ERRATUM.txt`), made after the measure:
+
+- changed, 9: 1304 *Puissances* (was *cours*), 851 *traité* (*partage*), 1290 *partage* (*Straubing*), 721 *général* (*entier*), 585 *blo* (*tro*), 1209-139 *pour-roit* (*con-siste*), 469 *be* (*ab*), 493 *Impérial* (*autrichienn*);
+- added, 7: 1033 *consister*, 488 *celles*, 763 *sont*, 557 *guerre*, 582 *jusqu'ici*, 964 *par*, R410 *Sultzbach*;
+- 34 others confirmed, 834 *contre* among them: **the first erratum, below, was wrong to lower it**.
+
+**First erratum, 24 December 2026, before image 74 was opened** (`verification/suite-066-123/`, rules hashed before the images were opened). Two new solvers, blind to the key and to each other, had the full text of images 66, 72, 73 and 123, the pages the key was made from. **This is not a test.**
 
 | Number | Before | Now |
 |---|---|---|
@@ -47,7 +59,7 @@ The code spells out a year after the word *partage* (partition): [1322] three [1
 
 No number gained a value. These solvers were more cautious than the first: of the 19 grade A values from context, both found 11 and at least one found 16; of the 26 of grade B, 9 and 21. A later test on kept-out pages must use the key as it was, `verification/suite-118/cle-publiee.tsv`, or a new freeze.
 
-Some fit without help from the clear words: *au-tri-che* (923-867-674), *du-ché* (722-674), *du-pe* (722-1049), *au de-là* (923 992-750). *Mediating courts* (1304, 860-621-146) is disputed: the other solver read "deux Impératrices".
+Some fit without help from the clear words: *au-tri-che* (923-867-674), *du-ché* (722-674), *du-pe* (722-1049), *au de-là* (923 992-750). The clear text settles 1304, 860-621-146: *Puissances Médiatrices*; one solver had read "deux Impératrices".
 
 ## Checks
 
@@ -57,10 +69,10 @@ Some fit without help from the clear words: *au-tri-che* (923-867-674), *du-ché
 - **The same test with images 24 and 113 at full size** (`verification/suite-024-113/`): **not measurable**. The protocol, hashed before the images were opened, allowed two ways. With clear text of the time above the numbers: there is none. Without it: a blind judge must pick the true key among shuffled ones on at least 8 passages carrying two grade A values each. Two blind copies agree on all 54 groups. Ten groups of image 24 repeat image 123 and are left out. The 44 new ones hold 13 grade A values and give **4 such passages**, on the division most favourable to us, made after the copies were read. The judge was not called and no score was taken. This says nothing for or against the key.
 - **The last kept-out image, 118, at full size** (`verification/suite-118/`): **the test is not measurable**. Same key, same rule and same threshold, over the three images together; the division into passages was done by a program hashed before the image was opened. Two blind copies agree on all 16 numbers (one left open the letters before 320 and 401). They hold 4 grade A values (10 twice, 992, 266) and give **1 passage**, so 5 in all. With 4 values image 118 could give 2 passages at most, so no other division reaches 8. The judge was not called. This says nothing for or against the key.
 - Word count of image 118: of 15 coded words, 4 rest on grade A values only (0.267); leaving out the three letter-and-number names, 4 of 12 (0.333).
-- What fits on image 118, seen after the count and not a test: "contre [595] [1206] de [952] à crain- dans ces circonstances" (834, now grade C; 266, grade A) and "un [336-1156] suffisant de *troupes*" (936, grade C). *Contre tout coup de main à craindre* would suit the first. *Tout* also suits 595 on image 66 ("[595] [438] doit nous ouvrir un peu les [yeux]"), and *main* suits 952 on image 113 ("de le [952-664] dans tous ses [1129]", *de le main-tenir*). These are guesses of one solver who knew the key, for a later worker to try; they are not entered in `key.tsv`.
-- What fits, without being a test: "ni faire [1308] *des troupes*" (1173, now grade B; 936, grade C; image 24).
+- What fits on image 118, seen after the count and not a test: "contre [595] [1206] de [952] à crain- dans ces circonstances" (834 and 266, grade A) and "un [336-1156] suffisant de *troupes*" (936, now grade A). *Contre tout coup de main à craindre* would suit the first. *Tout* also suits 595 on image 66 ("[595] [438] doit nous ouvrir un peu les [yeux]"), and *main* suits 952 on image 113 ("de le [952-664] dans tous ses [1129]", *de le main-tenir*). These are guesses of one solver who knew the key, for a later worker to try; they are not entered in `key.tsv`.
+- What fits, without being a test: "ni faire [1308] *des troupes*" (1173 and 936, now grade A; image 24).
 - **Pages of the key copied again in full** (images 66 left, 72 right, 73, 123 right; two blind copies): the 221 numbers stand. Four were doubtful to a copyist and were settled on the enlarged image: the first 1314, 832 (or 892), B97, Q376. The clear text around the numbers is now complete (`verification/suite-066-123/texte.txt`).
-- **Strokes under the last figure**: always the same count for the same number: 735 five (three times), 976 two (twice), 860 three, 896 two, 266 one (image 72). A guess, made after the fact: the word is cut short, and each stroke stands for a letter dropped: *occup(ation)*, *pla(ce)*, *médiat(ion)*, *doi(ve)*. It would favour *médiatrices* over *Impératrices*. Against it: 266, without a stroke on image 118, seems to be *craindre* whole, and one stroke does not give *crain*.
+- **Strokes under the last figure**: always the same count for the same number: 735 five (three times), 976 two (twice), 860 three, 896 two, 266 one (image 72). A guess, made after the fact: the word is cut short, and each stroke stands for a letter dropped: *occup(ation)*, *pla(ce)*, *médiat(ion)*, *doi(ve)*. *Médiatrices* is now confirmed. Against it: 266, without a stroke on image 118, seems to be *craindre* whole, and one stroke does not give *crain*.
 - **Clear words near by**: the undated P.S. says *mettre cette affaire sur le tapis* in clear further on, as we read 1284-1151-s; the P.S. of 11 December 1778 (image 66 right) speaks in clear of *la restitution entière* and *la restitution des Districts occupés*, as we read 1250 721-e, 25-867-100-34-s and 735. This was noticed afterwards and not measured; whoever made the first key had seen these pages whole, reduced.
 - **Second solver**, added after the first two failed and fixed before it ran: same value for 19 of 20 context values fitting two places or more (14 required) and 26 of 35 fitting one. Shuffled values give 4 and 5 at most. It worked on the same text and is the same model, so this does not validate the key.
 
@@ -70,9 +82,8 @@ Some fit without help from the clear words: *au-tri-che* (923-867-674), *du-ché
 - Image 118 (4,687 x 3,423 pixels) was fetched by a declared program, not by the agent who ran the test. The two copyists were not shown the first five lines of its left page (a misplaced crop); the coordinator opened them: clear text, no number. Images 117 and 119 have since been seen at full size by our survey: no cipher.
 - All copyists and solvers are Claude agents. Hashes are local only.
 - In `verification/`, local folder names were taken out of the two instruction files and of `voisines.py`; the hashes in `GEL.txt` are those of the originals.
-- The undated P.S. goes on after image 73, on a page seen at 900 pixels only.
 - The second solver listed the file names of the working folder, without opening any file but its own.
-- The rest of the volume (227 images) was surveyed at 900 pixels only: a clear copy could be there. Gesandtschaft Wien 715 was not looked at.
+- The rest of the volume (227 images) was surveyed at 900 pixels only: the clear text on image 74 was missed that way, and others could be. Gesandtschaft Wien 715 was not looked at.
 
 ## Prior art (23 Dec 2026)
 
@@ -90,12 +101,12 @@ Some fit without help from the clear words: *au-tri-che* (923-867-674), *du-ché
 ## Remaining gaps
 
 - A test of the key - blocker: workable; the three images kept out are used up and not enough (5 passages of 8). It needs new cipher pages: elsewhere in this volume, surveyed on small images only, or Gesandtschaft Wien 715, not looked at.
-- 52 numbers without a value (20 in the first three pieces, 25 more in images 24 and 113, 7 more in image 118), among them nine letter-and-number names - blocker: too-short; nearly all occur once or twice in these six pieces.
+- 45 numbers without a value (13 in the first three pieces, 25 more in images 24 and 113, 7 more in image 118), among them eight letter-and-number names - blocker: too-short; nearly all occur once or twice in these six pieces.
 
 ## Escalation
 
 - [ ] siblings - the rest of the volume was surveyed on small images only; Gesandtschaft Wien 715 not looked at.
-- [ ] clear-pages - a clear copy may be elsewhere in the volume; not searched at full size.
+- [ ] clear-pages - found for the undated P.S. (image 74 right); the pages next to the other pieces were not searched at full size.
 - [x] known-keys - the Bavarian keys in the repository and DECODE R9035-R9037 compared; none applies.
 - [ ] print - no edition found; Kramer 1997 not seen.
 - [x] key-rebuild - from the clear words of the time and from context.
