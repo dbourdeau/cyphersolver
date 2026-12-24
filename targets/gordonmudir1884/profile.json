@@ -64,7 +64,7 @@
   },
   "key_order": "random",
   "word_division": "none",
-  "sibling_key": "The Arabic-alphabet columns N1 and N2 of Durham SAD.250/1/81 are the same kind of key (two-digit values for letters) but not this one: of 19 letters in both, N1 agrees with the recovered key on none and N2 on two. Tested on 14 Nov 2026, compared on 20 Dec 2026; not used.",
+  "sibling_key": "The Arabic-alphabet columns N1 and N2 of Durham SAD.250/1/81 are the same kind of key (two-digit values for letters) but not this one: of 19 letters in both, N1 agrees with the recovered key on none and N2 on two. Tested on 14 Nov 2026, compared on 20 Dec 2026; not used. Table re-read on 24 Dec 2026: of 20 signs in both, N1 agrees on none and N2 on one (kaf 54).",
   "notes": "Coincidence index 0.065 (uniform over 28 symbols: 0.036); 20 of the 26 values lie in a 7 x 6 digit grid. Some groups are struck under a bar and corrected above it. 20 Dec 2026: 120 groups after one cell was re-read; the 20 core values lie in the grid of first digits 1,2,3,5,6,7,8 and second digits 2,4,5,7,8,9 in no alphabetical order (neither hijāʾī nor abjad)."
  },
  "conditions": {
@@ -97,7 +97,7 @@
   ],
   "sessions": "unknown",
   "first_date": "2026-11-14",
-  "last_date": "2026-12-20"
+  "last_date": "2026-12-24"
  },
  "solution": [
   {
@@ -254,6 +254,16 @@
    "kind": "reading",
    "what": "The note read as sentences against the 1884 translation (reading.md, with an English translation): 18 of the 24 cipher words are given whole by the core key; 6 carry one letter from a group that stands once and are counted as holes. Three clear words of the 14 Nov reading were corrected (عشره, ومن, وحيث ان). Model reading; no Arabic reader has checked it.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "SAD.250/1/81 re-read from a larger colour view by two blind model copyists (56 of 58 cells agree; sin, lam-alif and three extra letters added; table_key.tsv replaced). One comparison with the recovered key, rule hashed before the reading: N1 gives the letter of the key for 0 of 120 groups, N2 for 1 (kaf 54), against 20,000 shuffles of each column. Not this key.",
+   "result": "ruled out"
   }
  ],
  "outcome": {
