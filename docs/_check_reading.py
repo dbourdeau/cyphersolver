@@ -91,6 +91,16 @@ def lexicon(lang):
     return _LEX[lang]
 
 
+def borrowed(lang):
+    """The list a sentence may borrow from a language that is not the file's. Where a list has been enlarged, the
+    former one stays in lang/lexicons/borrowed/, so that the enlargement cannot move another language's verdict."""
+    if ('borrowed', lang) not in _LEX:
+        import gzip
+        path = LEXICONS / 'borrowed' / f'{lang}.json.gz'
+        _LEX['borrowed', lang] = json.load(gzip.open(path, 'rt', encoding='utf-8')) if path.exists() else lexicon(lang)
+    return _LEX['borrowed', lang]
+
+
 def languages():
     have = {p.name.split('.')[0] for p in LEXICONS.glob('*.json.gz')}
     return sorted(have | {os.path.basename(f).split('-')[0] for d in CORPORA for f in glob.glob(str(d / '*-*.txt'))})
@@ -213,7 +223,7 @@ def score_text(raw, lang=None):
     sents = sentences(re.sub(r'\|[^|\n]*\|', ' [?] ', text))
     # each sentence is judged in its own language: a file often mixes an English header, clear text in one language
     # and a reading in another (the file's main language comes first, then the others only if they do better)
-    others = [lexicon(lg) for lg in languages() if lg != lang] if fixed is None else []
+    others = [borrowed(lg) for lg in languages() if lg != lang] if fixed is None else []
     clean = holes = nwords = 0
     for s in sents:
         ws = [(w, gap) for tok in s for w, gap in words_of(tok)]
