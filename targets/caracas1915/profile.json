@@ -1,0 +1,219 @@
+{
+ "schema_version": 1,
+ "target": "caracas1915",
+ "title": "Colonel Ramón Caracas, Orizaba, and General Cándido Aguilar, Veracruz, 31 January 1915 (AHSEDENA, exp. XI/481.5/316, vol. I, PDF pp. 60 and 78): two-figure cipher, read",
+ "documents": [
+  {
+   "id": "t1",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/316, vol. I, PDF p. 60",
+   "date": "31 January 1915",
+   "year": 1915,
+   "country": "Mexico",
+   "route": "Orizaba -> Veracruz",
+   "places": {
+    "from": "Orizaba",
+    "to": "Veracruz"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 40,
+    "distinct": 24,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/t1.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_316_1.pdf#page=60",
+    "image_quality": "good",
+    "notes": "Pencil on a telegraph form. The office that received it wrote the letters over the numbers in ink."
+   }
+  },
+  {
+   "id": "t2",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/316, vol. I, PDF p. 78",
+   "date": "31 January 1915",
+   "year": 1915,
+   "country": "Mexico",
+   "route": "Veracruz -> Orizaba",
+   "places": {
+    "from": "Veracruz",
+    "to": "Orizaba"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 30,
+    "distinct": 23,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/t2.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_316_1.pdf#page=78",
+    "image_quality": "good",
+    "notes": "Typed copy. No letters over or under the numbers. One group overtyped before 45 in the first line is not counted."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Four runs of the alphabet a to z over 1-26, 27-52, 53-78 and 79-100, starting at 1 = m, 27 = i, 53 = v; no group of the last run occurs.",
+  "symbol_kind": "digits",
+  "word_division": "none",
+  "distinct_symbols": 29,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The letters written over the numbers of p. 60 by the office that received it are a decipherment of that telegram. For p. 78: Searched on 24 Dec 2026: the shelfmark in every targets/*/profile.json of this repository and its open pull requests; nothing on these telegrams besides issue #3265. Not checked: DECODE and Cryptiana live, HCPortal, Isidro Fabela's Documentos históricos de la Revolución Mexicana, R. Narváez's articles and book on Mexican keys.",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Bernardo Montalvo directed the work and, on 24 Dec 2026, compared the numbers with the scans (see outcome.human_check). No person other than the author has checked them.",
+  "tools": [
+   "Node.js search over the four starting letters, scored with Spanish quadgrams"
+  ],
+  "models": [
+   "Claude Fable 5.2 and Claude Opus 5.6, run by Bernardo Montalvo"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-24"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "solver",
+   "technique": [
+    "hill climbing",
+    "key-structure hypothesis",
+    "language-model scoring"
+   ],
+   "what": "Search over the starting letters of the table, scored with Spanish quadgrams.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "key matching",
+    "plaintext matching"
+   ],
+   "what": "The letters over the numbers of p. 60, copied from the image, are those of the table wherever they can be read; the table then reads p. 78, which has no letters.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The starting letters were found by a search on 22 Dec 2026, before the letters written over the numbers of p. 60 were noticed. Those letters are a decipherment of the time; they agree with the table, which also reads p. 78.",
+  "contribution": [
+   "none"
+  ],
+  "fraction_read": 1,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "10 of 10 cipher words with every letter from the key as written.",
+  "verification": [
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-24",
+   "verdict": "pass",
+   "notes": "Contributor check, not docs/_validate.py: see verification/WITNESS.txt."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "montalvo",
+    "role": "new cipher with solution",
+    "note": "Issue #3265: found the telegrams; transcription, key and reading, made with Claude. Zenodo 10.5281/zenodo.25546103, CC BY 4.0.",
+    "date": "2026-12-22"
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "t1",
+    "label": "Caracas to Aguilar, PDF p. 60",
+    "transcription": "transcriptions/t1.txt",
+    "decryption": "texts/t1_decryption.txt",
+    "reading": "texts/t1_reading.md",
+    "translation": "texts/t1_translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 1,
+    "cipher_words": 6,
+    "reading_review": {"grade": "A", "by": "PR review of #3509 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "Connected Spanish that joins the clear words. The numbers and the letters written over them were compared with the scan of p. 60 and agree with the key."},
+    "holes": 0,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "Caracas asks Aguilar which list of implicated persons he means, and reminds him that Lieutenant Colonel Rivas was removed by his order on the word of the administrator of the Hacienda of Tocuila."
+   },
+   {
+    "doc": "t2",
+    "label": "Aguilar to Caracas, PDF p. 78",
+    "transcription": "transcriptions/t2.txt",
+    "decryption": "texts/t2_decryption.txt",
+    "reading": "texts/t2_reading.md",
+    "translation": "texts/t2_translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 1,
+    "cipher_words": 4,
+    "reading_review": {"grade": "A", "by": "PR review of #3509 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "Four words (lista, Tocuila, complicados, Orizaba) that complete the clear Spanish sentence. All 30 groups were compared with the scan of p. 78."},
+    "holes": 0,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "Aguilar answers that it is the list the administrator of Tocuila offered on the persons implicated in Orizaba."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image in the repository. The scan is linked.",
+  "human_check": {
+   "date": "2026-12-24",
+   "by": "montalvo",
+   "passage": "the numbers of both telegrams, 40 and 30 groups, against the scans",
+   "result": "confirmed",
+   "note": "Bernardo Montalvo compared the list of numbers with the page images and found no difference. Not a blind reading. The reading and the letters written over the numbers of p. 60 were not part of the check."
+  }
+ }
+}
