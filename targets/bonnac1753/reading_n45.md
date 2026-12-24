@@ -7,8 +7,8 @@ that do not make a word). Lines are those of the manuscript; a line beginning wi
 left a hole, the hole stays.
 The reading is that of an independent model reader (Claude Opus 5.5) who saw only the decoded strings of the passages, not the images
 or the table (validation/src/lecteur-hd/LECTURE-P2.md, French, unchanged). The key is partial; the passage is decoded in part, not
-read. AI work throughout, not checked by a person. No period clear text of this passage was found in the views
-examined; one may exist elsewhere (other Fagel registers, the French foreign-affairs archives).
+read. AI work throughout, not checked by a person. Added 23 December 2026: the period clear letter has since
+been found (`cleartext_n45.txt`). The reading below was made without it and is left as it was.
 
 ```
 . . l'affaire du chevalier

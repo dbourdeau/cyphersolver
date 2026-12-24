@@ -22,7 +22,7 @@
     "location": [
      "none"
     ],
-    "source": "No clear copy of this letter in the volume. Scan 0225 is a separate letter in French in invisible ink (lemon), which mentions Lombard and Haugwitz; a link to 0224R is a hypothesis only.",
+    "source": "No clear copy of this letter in the volume (scans 0223 and 0225 opened; the rest seen as thumbnails, 0100-0232). Scan 0225 is a separate letter in French in invisible ink (lemon), which mentions Lombard and Haugwitz; a link to 0224R is a hypothesis only.",
     "partial": false
    },
    "length": {
@@ -274,6 +274,12 @@
    "kind": "verification",
    "what": "Maintainer review (round 22) of the inv. 252-254 identity tests: the table tested is TABLE-BERLIN-H.tsv (sha256 c6d91053...), the same file in every freeze list, not key.tsv; built on 1799-1800 letters, so the 1796-1798 letters are out of its training data. All 21 RFC 3161 imprints match the stamped files (TSA chain not verified). tools/holdout/check.py does not cover these tests (0 results); the order rests on the tokens, which precede the freezes by 1 to 9 minutes (so 'before any transcription' is the contributor's declaration), and the N° 13 and N° 3 results are not stamped. N° 78 was a second draw after N° 34 missed the bar. The four measurements replay to the stated figures (scores 0.7647, 0.8701, 0.9208, 0.8861). Not checked: the images and the transcriptions.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "The passage set aside on 7 Dec (inv. 256, 0325R-0327L) is the end of N° 27, 8 March 1800, already known in clear: the period clear copy is on 0323R-0325L. Table HIGH unchanged, transcription of 7 Dec unchanged. Main part, scan 0326: 0.848 (67/79), best of 200 controls 0.368: below the 0.85 bar by one word, failed. Whole passage (secondary): 0.885 (108/122), controls 0.325. The clear copy had been seen before the rule was written. dudout/berlin-table/verification_2026-12-23/.",
+   "result": "partial"
   }
  ],
  "outcome": {

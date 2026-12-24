@@ -10,6 +10,10 @@ Contributed by Brice Dudout, with Claude agents (claude-opus-5-6). No person has
 
 The pack holds 23 scans; scans 2-17 were taken. The leaf numbers are the pencilled ones.
 
+Scans 2-17 were collected on 22 December 2026 by our agents, by automated clicks in a browser, before we had read the site's robots.txt, which disallows the viewer to robots. We have stopped. The images are not published; they are used for local work only.
+
+**Scans 1 and 18-23 were not opened by us**, so "no clear copy found" for leaves 6 and 8 holds for scans 2-17 only. On 23 December 2026 the `robots.txt` of the viewer (archieven.nl) disallowed automated access to it, and we stopped there. The vetting note of lead 1947 (3 November 2026) describes scan 1 as the wrapper and scans 18-20 and 21-23 as "clear Latin and other clear text". Nobody has compared that text with leaves 6 and 8, as far as we know.
+
 | Leaves | Content | State |
 |---|---|---|
 | 2, 5, 10, 11, 15 | other letters of the pack | gloss of the time over the figures; leaf 11 is also in print (below) |
@@ -74,4 +78,5 @@ Raw files, in `verification/frozen/`: `bare_6.txt` and `bare_8.txt` (first reade
 
 - 311, 300, 171, 491, 137 (leaf 8); 384, 485, 341 (leaf 6): no value from a gloss
 - leaves 2 and 5, glossed, not transcribed: new values and a fresh test portion
+- scans 1 and 18-23 of the pack: open; Brice Dudout will open them by hand, to see whether the clear text there is that of leaf 6 or 8
 - the printed edition, full text, for 13 June and 4 July 1585

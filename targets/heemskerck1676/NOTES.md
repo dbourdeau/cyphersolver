@@ -62,9 +62,26 @@ True key -7.563 per letter on Spanish trigrams, best of 200 shuffled keys -9.877
 
 What it adds to the key: 76 = z ("hazer"), one group only, so not put in `key.tsv`. 47 = x is now confirmed by the clear copy ("inextricable", "perplexidad"). 62 = y ("veinte y dos mil") still rests on sense, since the clear copy has "22.^m".
 
+## Third piece: the States General's instruction for Heemskerck, 25 November 1675
+
+NL-HaNA 1.01.02 inv. 3950, scans 72 right to 80 left: the instruction for his mission to Madrid, in Dutch, almost wholly in cipher, in the same key plus three-digit codes. Files in `1675-11-25_instruction/`.
+
+**Already known in clear.** The clear text is in the same bundle, just before: "Instructie", dated in the margin 25 November 1675, from scan 61 right to scan 70 left. The end of another copy of it is on scan 60. We found it on 23 December 2026 by opening the neighbouring scans. Only scan 72 right is transcribed here (one reader), with the clear text of scans 61 right and 62 left (two readers, blind to the cipher and to each other).
+
+| scan 72 right, `key.tsv` unchanged | result |
+|---|---|
+| numbers of one or two digits with a value | 935 of 955 |
+| decoded letters found in order in the clear text | 95.2% (bar 90%) |
+| best of 1,000 shuffled keys | 62.6% |
+
+The page had been decoded before the clear text was found, and one scan of the clear text (69) had been looked through, so only the two copyists were blind. Rule and script were hashed locally before the copies were made.
+
+What it adds: 21 three-digit codes for names, titles and small words (119 their High Mightinesses, 178 Spain, 280 Heer, 348 *ende* ...), in `codes.tsv`, and four numbers outside `key.tsv`: 25 = w, 28, 29 and 30 = k. They come from this page alone and are not tested on another, so `key.tsv` is left as it is. Scan 76 was set aside for such a test and has not been transcribed.
+
 ## Remaining gaps
 
-- The other cipher passages of inv. 387 have period decipherments and are not transcribed here, scans 0045 (right) and 0048 aside. The Dutch letters of April 1676 (scan 0053) add three-digit codes; not studied.
+- The other cipher passages of inv. 387 have period decipherments and are not transcribed here, scans 0045 (right) and 0048 aside. The Dutch letters of April 1676 (scan 0053) add three-digit codes; not studied, but `1675-11-25_instruction/codes.tsv` may open them.
+- Inv. 3950: scans 73-80 in cipher, and the rest of the clear text (scans 62-70), are not transcribed. DECODE was not searched for this piece.
 - Inv. 388 (Chièze, 1676-1679, 226 scans): all scans were looked at, small (900 px). Every other cipher passage we saw has its decipherment of the time, between the lines or in the margin; short undeciphered groups could have escaped us. Those passages are not transcribed here. Letters of 1677 add three-digit codes; not studied.
 - DECODE's public search for Chieze was made for the first document and not repeated.
 
