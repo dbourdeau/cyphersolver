@@ -31,3 +31,22 @@ Known weak points: 620 = votre stands at only 26 of 52 places, because the clear
 * ZbPop 402 (Petersburg papers of 1780-1785, 228 scans; tops of all scans), 63 (1791-1792) and 429 (Dresden, 1791-1792) are other correspondences, looked at by an earlier session, not again for this.
 * **Not seen at all**: ZbPop 19 and 20 (Berlin, 1780-1785 by the inventory) and every unit we do not hold. No volume was read in full, page by page.
 So a Warsaw clear copy of T1-T4 may well exist: the cabinet deciphered such despatches, and those of 1789 are kept.
+
+## Reading: one reader only, no figure of record
+The protocol asks for two blind readers. **The first was stopped by a safety filter of the AI provider before it wrote any reading; it was not run again and nobody took its place.** So there is one reading, no figure of record, and no state above "decoded, not read".
+Counter: `v10_relabel.measure_text`, on that one reading (`READ_SHARE_ONE_READER.tsv`).
+
+| Test | Scan | Content, from the one reading | Words | Holes | Share | Without names |
+|---|---|---|---|---|---|---|
+| T1 | 68 | The King of Sweden honours his minister Carisien; a princess knights him with three strokes of the sword | 82 | 29 | 0.739 | 0.757 |
+| T1 | 69 | Foreign ministers shocked by Hertzberg's memoirs read at the Academy; a pamphlet in reply is suggested | 164 | 43 | 0.792 | 0.792 |
+| T2 | 96-97 | Prince Antoine's loan and the favour his wife enjoys with the queen; a supposed Russian loan called unfounded | 356 | 118 | 0.751 | 0.786 |
+| T3 | 132 | Marshal Potocki awaited; Count Brühl's loan; the salt convention; Czartoryski leaves for Pyrmont | 257 | 71 | 0.784 | 0.801 |
+| T3 | 133 | A former Prussian colonel recruits in Poland for Duke Frederick of Brunswick | 171 | 51 | 0.770 | 0.781 |
+| T4 | 166-167 | A proposal of mediation; Möllendorf and the Duke of Brunswick named to commands; the corps for Holstein; an armistice | 285 | 118 | 0.707 | 0.745 |
+| T5 | 227-228 | A go-between and Bischofswerder; General Schlichting comes for the former directors of the dissidents. Already known in clear | 465 | 185 | 0.715 | 0.782 |
+| decoy | - | shuffled key: the reader wrote every group as a hole | 27 | 332 | 0.075 | 0.076 |
+
+* On T5, 376 of the 399 words this reader left unmarked stand in the Warsaw clear copy at their place (94.2 %).
+* Names in the summaries are partly the reader's guesses; in the reading they carry `[?]` or brackets.
+* The decoy was weak: groups without a value keep their number in it, and the reader noticed the same run of numbers as in another piece. It says it used this for nothing.
