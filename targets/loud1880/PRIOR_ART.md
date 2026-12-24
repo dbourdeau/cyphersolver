@@ -13,4 +13,4 @@ Checked on **24 December 2026**:
    - Web searches for `"Charles H. Loud"` + `"Annette"` / `"Nettie"` + `"Carruth"` + `"cipher"` / `"postcard"` / `"Historic Newton"` / `"JHA-1809"` returned zero published decipherments, keys, or blog discussions.
    - Not present on DECODE, Klaus Schmeh's *Cipherbrain* encrypted-postcard series, Satoshi Tomokiyo's *Cryptiana*, or George Lasry's historical cipher corpus.
 
-**Verdict:** Open prior to this work; this package provides the first public key recovery and scan-verified decipherment of the digitized Historic Newton postcards.
+**Verdict:** Open prior to this work; this package provides the first public key recovery and partial reading of the six digitized Historic Newton postcards.
