@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "munich1757",
- "title": "Munich to the Bavarian envoy in Paris, January 1757 (BayHStA Gesandtschaft Paris 16): three letters already known in clear, key rebuilt from the clear text of the time and tested",
+ "title": "Munich to the Bavarian envoy in Paris, January to April 1757 (BayHStA Gesandtschaft Paris 16): six pieces already known in clear, key rebuilt from the clear text of the time and tested on later letters",
  "documents": [
   {
    "id": "24 Jan",
@@ -110,6 +110,114 @@
     "image_quality": "good",
     "notes": "Copied twice by Claude agents on the full-size images: 1,207 of 1,216 numbers alike over the three letters. Doubtful figures are marked ~."
    }
+  },
+  {
+   "id": "1 Apr",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Paris 16, images 90 right to 92 left",
+   "date": "1 Apr 1757",
+   "year": 1757,
+   "country": "Bavaria",
+   "route": "Munich -> Bavarian envoy, Paris (recipient inferred)",
+   "places": {
+    "from": "Munich",
+    "to": "Paris"
+   },
+   "language": "French",
+   "pages": 4,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Clear text written above the numbers by the recipient at the time.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 18,
+    "distinct": 16,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/01apr.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 4,703 pixels wide for two pages; not in this repository",
+    "image_quality": "good",
+    "notes": "Numbers copied twice by Claude agents from cut lines with the clear text painted white: 376 of 376 alike over the three pieces. Doubtful figures are marked ~."
+   }
+  },
+  {
+   "id": "P.S. Apr",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Paris 16, images 92 right to 94 left",
+   "date": "about 1 Apr 1757 (undated postscript)",
+   "year": 1757,
+   "country": "Bavaria",
+   "route": "Munich -> Bavarian envoy, Paris (recipient inferred)",
+   "places": {
+    "from": "Munich",
+    "to": "Paris"
+   },
+   "language": "French",
+   "pages": 4,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Clear text written above the numbers by the recipient at the time.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 115,
+    "distinct": 81,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/ps-apr.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 4,703 pixels wide for two pages; not in this repository",
+    "image_quality": "good",
+    "notes": "Numbers copied twice by Claude agents from cut lines with the clear text painted white: 376 of 376 alike over the three pieces. Doubtful figures are marked ~."
+   }
+  },
+  {
+   "id": "5 Apr",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Paris 16, images 103 right to 105 left",
+   "date": "5 Apr 1757",
+   "year": 1757,
+   "country": "Bavaria",
+   "route": "Munich -> Bavarian envoy, Paris (recipient inferred)",
+   "places": {
+    "from": "Munich",
+    "to": "Paris"
+   },
+   "language": "French",
+   "pages": 4,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Clear text written above the numbers by the recipient at the time.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 243,
+    "distinct": 149,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/05apr.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 4,703 pixels wide for two pages; not in this repository",
+    "image_quality": "good",
+    "notes": "Numbers copied twice by Claude agents from cut lines with the clear text painted white: 376 of 376 alike over the three pieces. Doubtful figures are marked ~."
+   }
   }
  ],
  "system": {
@@ -123,7 +231,7 @@
    "width": "variable",
    "separation": "dots"
   },
-  "distinct_symbols": 380,
+  "distinct_symbols": 450,
   "diacritics": {
    "used": "unknown"
   },
@@ -132,7 +240,7 @@
   },
   "nomenclator": {
    "present": true,
-   "entries": 362,
+   "entries": 429,
    "kinds": [
     "syllables",
     "word parts",
@@ -145,7 +253,7 @@
   },
   "key_order": "random",
   "word_division": "none",
-  "notes": "entries counts 220 grade A and 142 grade B values of key.tsv; 18 numbers have no value we trust."
+  "notes": "entries counts 266 grade A and 163 grade B values of key-extended.tsv (made after the second test); the tested key.tsv has 362. 21 numbers have no value we trust."
  },
  "conditions": {
   "prior_solution": {
@@ -165,7 +273,10 @@
    "verification/tools/finalkey.py",
    "verification/tools/transcribe.py",
    "verification/fullsize/tools/build.py",
-   "verification/fullsize/tools/compare_small.py"
+   "verification/fullsize/tools/compare_small.py",
+   "verification/heldout2/tools/mask.py",
+   "verification/heldout2/tools/measure2.py",
+   "verification/heldout2/tools/build_after.py"
   ],
   "models": [
    "claude-opus-5-6"
@@ -229,15 +340,40 @@
    ],
    "what": "Key made again from the new copies: 362 values. Of 182 values of the tested key 133 stand, 23 are replaced, 26 belong to misread numbers. No new test: no page left for one.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "Images 90-94 and 103-105, never used before: 64 lines of numbers cut out with the clear text above them painted white, copied twice by agents who saw only the cuts (376 of 376 alike); clear text copied twice apart (spelling differences only).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "key.tsv unchanged, measured once on these pages; rule, program, key and image hashes committed locally before the images were looked at. Letters of the predicted values in place: 717 of 795 (0.902); best of 600 keys with shuffled values 0.134. Bar 0.85 and 0.30 above the best shuffled key: passed. 279 of 376 numbers have a value; 156 of 287 words covered in full (146 of 249 without names).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "After the test: 70 values added and 7 changed from the same pages (key-extended.tsv, 429 values), not tested. Two values of the tested key were wrong: 926 is quatre, 598 is mille.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "already solved",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Values cut from the clear text written above the numbers in 1757. A first form of the key, from small images, was tested on two images kept out; the present one is not tested.",
+  "method_basis": "Values cut from the clear text written above the numbers in 1757. key.tsv, made on images 13-15 and 22-28, was then tested unchanged on images 90-94 and 103-105; key-extended.tsv adds values from those pages after the test.",
   "first_break": "unknown",
-  "key_evidence": "First key, verification/cle-test.tsv, on images 15 and 25: 22 of 57 and 21 of 54 values in place (0.386, 0.389), best of 600 shuffled keys 0.259. key.tsv was made again from full-size images of all ten pages and has no test of its own; its value is found in the clear text of the place for 1,174 of 1,216 numbers, which is consistency, not a test. Freeze local only.",
+  "key_evidence": "key.tsv, unchanged, on images 90-94 and 103-105 (376 numbers, later letters, not used for the key), one run: 717 of 795 letters of the predicted values in place (0.902), 259 of 279 values, best of 600 shuffled keys 0.134; coverage 0.742. Numbers copied without sight of the clear text above them. Freeze local only. The values added afterwards in key-extended.tsv are not tested. An earlier key from small images had 0.386 and 0.389 on images 15 and 25.",
   "contribution": [
    "transcription",
    "key recovered"
@@ -268,14 +404,14 @@
     "detail": "marked ~, ? and [?]; nobody has checked them against the images"
    },
    {
-    "item": "18 numbers without a value we trust, 20 of 1,216 places",
+    "item": "21 numbers without a value we trust, 23 of 1,592 places",
     "blocker": "too-short",
-    "detail": "613, 154 and 635 have no word in the clear text; the others are doubtful cuts or figures"
+    "detail": "613, 154 and 635 have no word in the clear text; 701, 469 and 700 on the April pages; the others are doubtful cuts or figures"
    },
    {
-    "item": "test of the present key",
+    "item": "test of the 77 values added or changed after the second test",
     "blocker": "not-attempted",
-    "detail": "needs another letter in this code at full size"
+    "detail": "needs another page in this code at full size"
    },
    {
     "item": "DECODE record R8000 (Haslang, 1757, BL Add MS 32270 f. 185)",
@@ -293,9 +429,9 @@
     "detail": "the two copies agree on 9 numbers"
    },
    {
-    "item": "images 84 to 233 of the volume",
+    "item": "images 84-89, 95-102 and 106-233 of the volume",
     "blocker": "not-attempted",
-    "detail": "not seen"
+    "detail": "not seen for this folder"
    }
   ],
   "texts": [
@@ -337,8 +473,47 @@
     "state": "read in part",
     "summary": "France wishes the Elector to give troops to the service of Vienna, says Folard; the writer suspects Vienna. The Elector would borrow the Count of Saint Germain. Branca, Praitlon and perhaps Seinsheim are said to work for a treaty with Vienna. Deciphered at the time.",
     "note": "The reading is the clear text of 1757: nothing is deciphered here."
+   },
+   {
+    "doc": "1 Apr",
+    "label": "Private letter from Munich, 1 Apr 1757: deciphered at the time",
+    "transcription": "transcription/01apr.txt",
+    "decryption": "decryption/01apr.txt",
+    "contemporary": "reading/01apr.md",
+    "language": "fr",
+    "reading": "reading/01apr.md",
+    "translation": "reading/01apr_en.md",
+    "state": "read in part",
+    "summary": "Troops for France, bills of exchange by Augsburg, the writer's appointment as minister of the Duke of Zweibruecken, a plan for M. Rouille to approve. The Elector says the matter of the Count of Saint Germain and the four thousand men can wait. Deciphered at the time.",
+    "note": "The reading is the clear text of 1757: nothing is deciphered here."
+   },
+   {
+    "doc": "P.S. Apr",
+    "label": "Postscript from Munich, about 1 Apr 1757: deciphered at the time",
+    "transcription": "transcription/ps-apr.txt",
+    "decryption": "decryption/ps-apr.txt",
+    "contemporary": "reading/ps-apr.md",
+    "language": "fr",
+    "reading": "reading/ps-apr.md",
+    "translation": "reading/ps-apr_en.md",
+    "state": "read in part",
+    "summary": "Two talks with \"Mr. Burisch\", probably the British minister Burrish, who wishes the war to stop and the Elector to be the way to an accommodation; the writer answers that England began it, and offers Rouille to draw more from him. Deciphered at the time.",
+    "note": "The reading is the clear text of 1757: nothing is deciphered here."
+   },
+   {
+    "doc": "5 Apr",
+    "label": "Baron de Schroff to the envoy in Paris, 5 Apr 1757: deciphered at the time",
+    "transcription": "transcription/05apr.txt",
+    "decryption": "decryption/05apr.txt",
+    "contemporary": "reading/05apr.md",
+    "language": "fr",
+    "reading": "reading/05apr.md",
+    "translation": "reading/05apr_en.md",
+    "state": "read in part",
+    "summary": "Schroff asks for more money from the Court of France to keep up his rank, his overdue pension, a bill of exchange for 2,000 florins, a gold snuffbox with the portrait of the Dauphin, and wine for Father Stadler. Deciphered at the time.",
+    "note": "The reading is the clear text of 1757: nothing is deciphered here."
    }
   ],
-  "key_file": "key.tsv"
+  "key_file": "key-extended.tsv"
  }
 }
