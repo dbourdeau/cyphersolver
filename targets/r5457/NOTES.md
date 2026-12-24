@@ -30,7 +30,7 @@ The sheet was read with the first key already known, so this comparison is not b
 
 The contributor's held-out test of the first key gives 312 of 357 letter signs in agreement (87 %), and none of 8,000 shuffled keys reached the real score. It was not run again here.
 
-The count was 113 of 127 with the first key. The total fell because three signs taken as *et* and four unread signs are nulls, and because three single letters l became the h of *he* and *ho*. A sign for a name or for *la S.V.* counts as one word. The count depends on *la S.V.* for the four signs with a raised a; without them it would be 108 of 117 (92.3 %).
+The count was 113 of 127 with the first key. The total fell because three signs taken as *et* and four unread signs are nulls, and because three single letters l became the h of *he* and *ho*. A sign for a name or for *la S.V.* counts as one word. The count depends on *la S.V.* for the four signs with a raised a; without them it would be 108 of 117 (92.3 %). One more hole would give 111 of 117 (94.9 %), under the bar; *stato* (row 9) and *intender* (row 5, the dotted pi) each rest on one doubtful sign.
 
 ## Transcription doubts
 
@@ -38,7 +38,7 @@ The count was 113 of 127 with the first key. The total fell because three signs 
 - `.l` (row 9, *stato*) - read: t; checked: image, decode, key sheet; the first list had + (c). Enlarged, the short left arm is a dot run into the stem; the c in *cosa* (row 8) has two long arms. The contributor reports the same with medium confidence.
 - `?` (row 8, *desidero*) - read: open; checked: image, decode; a blot covers all but a stem, a short bar and a dot. The word needs r, and the dotted T of the sheet would fit. Kept as a hole.
 - `V.` (row 12, *quela*) - read: q; checked: image, decode, key sheet; v with dots on both.
-- `qa` (rows 7, 9, 11, 12) - read: la S.V.; checked: image, decode, key sheet; no bar, and the raised mark is an a, as over *la S. V.ra* on the sheet.
+- `qa` (rows 7, 9, 11, 12) - read: la S.V.; checked: image, decode, key sheet; no bar, and the raised mark is a clear a. On the sheet the mark over *la S. V.ra* is small and blurred, not a clear a like the one of *Dux Janue*. The value rests on the missing bar, on the flat mark of *vuy* (the only other unbarred q with a letter above), and on the words around it (*dia*, *suo*, *quela*).
 - `q~` (rows 2, 13) - read: open; checked: image, decode, key sheet; no bar, and the raised mark is like an n. It may be a quick *la S. V.ra* or the sheet's *vuy*.
 - `q"` (rows 2, 4) - read: open; checked: image, decode, key sheet; a barred q with a mark like n in row 2 and like two short strokes in row 4.
 
