@@ -245,6 +245,45 @@
    ],
    "what": "Retry with key_v2.tsv (decryption_v2_reader2.txt) and re-division: nostre, cossi, confortata, co, three lo papa codes and ad read; A2.04 'confortata [la S.] ad dare'; B1.01-02 'et [?pensa] de andare'; B3.02-03 '[?alcune] [terre]'; B1.04 #6 added as a hole. Strict count A 72 of 83 (was 65), B 69 of 80 (was 71 of 81), together 141 of 163 (0.865, was 0.829). Still under the 95% bar in both letters.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "what": "Escalation pass (AI agent for this project): strict recount of reading_words.tsv by the README word rule: A 72 R, 3 P, 8 H of 83; B 69 R, 5 P, 6 H of 80; 141 of 163 (0.865), unchanged.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "access",
+   "what": "Page images sought again for the hole places: dara.aragon.es and opacaraimagenes.aragon.es refused by this session's network allowlist (proxy 403); de-crypt.org answered with a 302 to its login (cookie expired), so no new DECODE search.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "hypothesis",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Key rebuild from the readings: no sign of key_v2.tsv gives b, so the three b places (dubitando, dubito, delibera), all transcribed o, most likely carry a b sign close to o in shape; lamf at B2.01 fits a doubled-letter sign lamf = tt like 5slash = ll (gives tutto); sign e (terre) and 6bar (stato) each at one place. No value entered the key: o = b is a second value for a transcribed sign until a person compares the shapes, and the others rest on one place.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "statistics",
+   "technique": [
+    "language-model scoring"
+   ],
+   "what": "Language-model check (lang it-modern; it-cinquecento could not be built, archive.org refused) of each disputed place: the sense reading scores best per letter at every place (e.g. che -4.62 vs cfe -6.11, stato -4.74 vs gtato -5.70, pensa -4.24 vs pgnsa -4.72). A score is not a sign call: the eight probable words stay probable (#1021 rule).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Retry of every hole in context: B1.04 #6 stands before per while the gloss puts le S. after per che (with the first reader's ptop it would be no word); B3.04 restituire has one sign struck by the writer and one blotted; A2.07 coe gives no sure word. No word moved; the 95% bar (155 of 163) is out of reach without a person's sign check: with all eight probable words 149 (0.914).",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -272,7 +311,7 @@
   "fraction_read": 0.865,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading_words.tsv: cipher words only, 141 of 163 sure (A 72/83, B 69/80) after the swarm round of 20 Dec 2026 (was 136 of 164 on 2 Dec 2026); key_v2.tsv adds three values read off the period glosses at two or more places, not covered by the held-out test.",
+  "fraction_read_source": "reading_words.tsv: cipher words only, 141 of 163 sure (A 72/83, B 69/80) after the swarm round of 20 Dec 2026 (was 136 of 164 on 2 Dec 2026); key_v2.tsv adds three values read off the period glosses at two or more places, not covered by the held-out test. Strict recount of 24 Dec 2026: unchanged.",
   "codes_open": {
    "open": 0,
    "total": 1,
@@ -361,7 +400,7 @@
    {
     "item": "sign o in letter A (dubito, dubitando, delibera)",
     "blocker": "no-key-material",
-    "detail": "the key gives c; b wanted where the glosses write these words; a separate tailless shape could only be settled by a person"
+    "detail": "the key gives c; b wanted where the glosses write these words; a separate tailless shape could only be settled by a person; 24 Dec 2026: no sign of the key gives b, which points to a b sign like o; images refused from the session (dara.aragon.es, opacaraimagenes.aragon.es)"
    },
    {
     "item": "lone p where the glosses have la S. (A2.04, A2.10, B1.04 #6)",
@@ -371,7 +410,7 @@
    {
     "item": "B2.01 tutto (lamf)",
     "blocker": "too-short",
-    "detail": "one occurrence; the gloss value t has no second place to check it"
+    "detail": "one occurrence; the gloss value t has no second place to check it; lamf = tt would fit the doubled-letter pattern of 5slash = ll, still one place"
    },
    {
     "item": "A2.07 milia, coe; A2.09 pagheno; B3.01-02 contrario; B3.03 stato, terre; B3.04 restituire",
@@ -381,7 +420,7 @@
    {
     "item": "A1.02 timore, A2.08 spagnioli, A2.09 se, B1.01 pensa, B1.02 de, B1.04 che e, B3.02-03 alcune",
     "blocker": "illegible",
-    "detail": "a sign the readers disagree on, settled only by model readers on the image: probable"
+    "detail": "a sign the readers disagree on, settled only by model readers on the image: probable; a language-model check (24 Dec 2026) favours each sense reading but is not a sign call; a person's blind sign check would move them"
    }
   ]
  }
