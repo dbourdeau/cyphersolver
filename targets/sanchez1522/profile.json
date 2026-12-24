@@ -337,6 +337,126 @@
       }
     },
     {
+      "id": "R9612",
+      "read": "read in part",
+      "shelfmark": "RAH, Signatura 9/24, f. 167-169 (DECODE R9612)",
+      "date": "11 June 1522",
+      "year": 1522,
+      "country": "Spain",
+      "route": "Venice -> imperial court",
+      "language": "Spanish",
+      "pages": 5,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 1998,
+        "unit": "mixed",
+        "measured": true,
+        "file": "dudout/R9612_signs.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "DECODE images collected 2026-11-12 (lot 2)",
+        "image_quality": "good",
+        "notes": "dudout: 120 lines copied by sign shape by two AI agents blind to the key (2,318 of 2,359 tokens agree, 98.3 %, clear words included), differences settled on the image by a third; frozen before decoding (dudout/LOT2-2412_notes.md). Tokens counted on the sign lines; nulls, clear words and unread signs excluded."
+      }
+    },
+    {
+      "id": "R9618",
+      "read": "read in part",
+      "shelfmark": "RAH, Signatura 9/24, f. 246 (DECODE R9618)",
+      "date": "26-30 June 1522",
+      "year": 1522,
+      "country": "Spain",
+      "route": "Venice -> imperial court",
+      "language": "Spanish",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 636,
+        "unit": "mixed",
+        "measured": true,
+        "file": "dudout/R9618_signs.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "DECODE images collected 2026-11-12 (lot 2)",
+        "image_quality": "good",
+        "notes": "dudout: 40 lines copied by sign shape by two AI agents blind to the key (749 of 786 tokens agree, 95.3 %, clear words included), differences settled on the image by a third; frozen before decoding (dudout/LOT2-2412_notes.md). Tokens counted on the sign lines; nulls, clear words and unread signs excluded."
+      }
+    },
+    {
+      "id": "R9620",
+      "read": "read in part",
+      "shelfmark": "RAH, Signatura 9/25, f. 24-25 (DECODE R9620)",
+      "date": "10 July 1522",
+      "year": 1522,
+      "country": "Spain",
+      "route": "Venice -> imperial court",
+      "language": "Spanish",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 893,
+        "unit": "mixed",
+        "measured": true,
+        "file": "dudout/R9620_signs.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "DECODE images collected 2026-11-12 (lot 2)",
+        "image_quality": "good",
+        "notes": "dudout: 46 lines copied by sign shape by two AI agents blind to the key (885 of 947 tokens agree, 93.5 %, clear words included), differences settled on the image by a third; frozen before decoding (dudout/LOT2-2412_notes.md). Tokens counted on the sign lines; nulls, clear words and unread signs excluded. Line ends of f. 24v lost in the binding."
+      }
+    },
+    {
+      "id": "R9623",
+      "read": "read in part",
+      "shelfmark": "RAH, Signatura 9/25, f. 133-134 (DECODE R9623)",
+      "date": "7-8 August 1522",
+      "year": 1522,
+      "country": "Spain",
+      "route": "Venice -> imperial court",
+      "language": "Spanish",
+      "pages": 3,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 980,
+        "unit": "mixed",
+        "measured": true,
+        "file": "dudout/R9623_signs.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "DECODE images collected 2026-11-12 (lot 2)",
+        "image_quality": "good",
+        "notes": "dudout: 67 lines copied by sign shape by two AI agents blind to the key (1,089 of 1,161 tokens agree, 93.8 %, clear words included), differences settled on the image by a third; frozen before decoding (dudout/LOT2-2412_notes.md). Tokens counted on the sign lines; nulls, clear words and unread signs excluded."
+      }
+    },
+    {
       "id": "R9610",
       "read": "read in part",
       "shelfmark": "RAH, Signatura 9/24, f. 132-134 (DECODE R9610)",
@@ -1604,6 +1724,33 @@
       "technique": [
         "manual reconstruction"
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "transcription",
+      "result": "worked",
+      "what": "Brice Dudout (Claude Opus 5.6): R9612, R9618, R9620, R9623 (June-August 1522, 9/24 and 9/25) copied by sign shape by two AI agents each, blind to the key, 5,041 of 5,253 tokens alike (96.0 %); 183 places settled on the image by a third agent; frozen before decoding.",
+      "technique": [
+        "other"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "verification",
+      "result": "worked",
+      "what": "One pre-registered measure of the unchanged key on each whole letter (400 controls): PASS, z 8.09, 7.76, 7.97, 7.29. With the one-value-per-form table: 14 of 16 exchanges support it, two do not (isolated looped g = q by 0.0005; crossed looped x = x, where the modern-spelling comparison text has almost no x). R9623's last cipher paragraph against its clear repetition: 67 of 75 words sure with the form table, differing from the clear only in spelling and one word.",
+      "technique": [
+        "other"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "reading",
+      "result": "partial",
+      "what": "R9612, R9618, R9620, R9623 each read by two agents blind to each other: 543/851, 197/288, 280/418, 283/444 cipher words sure (63.8, 68.4, 67.0, 63.7 %), read in part. paf = manda- shown by the clear text of R9623, not applied. Overall 12,009 of 17,549 = 0.684 (was 0.689).",
+      "technique": [
+        "manual reconstruction"
+      ]
     }
   ],
   "outcome": {
@@ -1616,16 +1763,16 @@
       "catalogue correction"
     ],
     "class": "read in part",
-    "fraction_read": 0.689,
+    "fraction_read": 0.684,
     "fraction_read_method": "measured",
-    "fraction_read_source": "24 Dec 2026: R9608 (486/724), R9603 (659/971), R9604 (409/607), R9609 (764/1,124) and R9611 (301/479) added: 10,706 of 15,548 = 0.689. Before: 20 Dec 2026 (end of day), measured, strict (sure words only; dec2026/count_strict.py, lone punctuation not counted), over the cipher words of the counted texts: R9635 292/296, R9613 1,254/1,258 (with R9614, its second cipher copy, counted once), R9641 414/416, R9621 45/45, R9607 1,132/1,554, R9610 693/1,137, R9640 712/1,200 (with R9643, its duplicate, counted once), R9647 666/1,072, R9655 91/146 (with R9651's postscript counted once; was 102/157, eleven lone punctuation marks had been counted as words), R9636 754/1,193, R9639 1,349/2,227, R9651 letter of 8 Nov 685/1,099 = 8,087/11,643 = 0.695. R9593, R9653, R9637, R9633 (58.8%), R9643 (59.3%, R9640's duplicate) and, since 23 Dec 2026, R9638's cipher letter (441/722, 61.1%; grade C in the review of PR #2838) are decoded, not read, and not counted; with R9638 the figure was 8,528/12,365 = 0.690. Earlier the same day: 5,310/7,135 = 0.744 (before R9636, R9639, R9638 and R9651's letter were added and R9655 recounted); 5,206/6,978 = 0.746; 5,995/8,232 = 0.728 with R9614 apart; 0.722 before the day's work. Not a share of the whole group: 28 Sánchez records are triaged but not decoded (outcome.gaps, dec2026/TRIAGE_40.md).",
+    "fraction_read_source": "24 Dec 2026: R9608 (486/724), R9603 (659/971), R9604 (409/607), R9609 (764/1,124) R9611 (301/479), R9612 (543/851), R9618 (197/288), R9620 (280/418) and R9623 (283/444) added: 12,009 of 17,549 = 0.684. Before: 20 Dec 2026 (end of day), measured, strict (sure words only; dec2026/count_strict.py, lone punctuation not counted), over the cipher words of the counted texts: R9635 292/296, R9613 1,254/1,258 (with R9614, its second cipher copy, counted once), R9641 414/416, R9621 45/45, R9607 1,132/1,554, R9610 693/1,137, R9640 712/1,200 (with R9643, its duplicate, counted once), R9647 666/1,072, R9655 91/146 (with R9651's postscript counted once; was 102/157, eleven lone punctuation marks had been counted as words), R9636 754/1,193, R9639 1,349/2,227, R9651 letter of 8 Nov 685/1,099 = 8,087/11,643 = 0.695. R9593, R9653, R9637, R9633 (58.8%), R9643 (59.3%, R9640's duplicate) and, since 23 Dec 2026, R9638's cipher letter (441/722, 61.1%; grade C in the review of PR #2838) are decoded, not read, and not counted; with R9638 the figure was 8,528/12,365 = 0.690. Earlier the same day: 5,310/7,135 = 0.744 (before R9636, R9639, R9638 and R9651's letter were added and R9655 recounted); 5,206/6,978 = 0.746; 5,995/8,232 = 0.728 with R9614 apart; 0.722 before the day's work. Not a share of the whole group: 24 Sánchez records are triaged but not decoded (outcome.gaps, dec2026/TRIAGE_40.md).",
     "key": "partial",
     "verification": [
       "key confirms",
       "contemporary decipherment",
       "historical consistency"
     ],
-    "notes": "The cipher itself was already solved and published by Tomokiyo in September 2025, so this is not a break. Added here: the catalogue entry's shelfmark, date range and authorship corrected; the ordering rule of the nomenclator, and from it a c-block numeral series of which cab = xv, cef = xxvi and cif = xxvii are confirmed in text and were not in the published key. Four letters (R9635, R9613, R9641, R9621) are read from contemporary decipherments imaged on DECODE and checked against the cipher; fourteen are deciphered in part with the key (R9608, R9603, R9604, R9609, R9611, added 24 Dec 2026; R9607, R9610, R9640, R9647, R9655 with R9651's postscript, R9636, R9639, R9651's letter of 8 November; R9614 counted once with R9613); R9653, R9593, R9637, R9633, R9643 and R9638's cipher letter are decoded, not read. fraction_read is the share of sure cipher words over the counted texts, measured strict (8,087 of 11,643; fraction_read_source), not a share of the whole group: 33 Sánchez records are triaged but not worked. The ten Lope Hurtado de Mendoza records in the group are in a third, related cipher, whose key is rebuilt in part from the clear versions bound with R9644 and R9650 in targets/lopehurtado. The look-alike signs of the AI transcriptions count as holes until a person checks them on the images (rule of #917).",
+    "notes": "The cipher itself was already solved and published by Tomokiyo in September 2025, so this is not a break. Added here: the catalogue entry's shelfmark, date range and authorship corrected; the ordering rule of the nomenclator, and from it a c-block numeral series of which cab = xv, cef = xxvi and cif = xxvii are confirmed in text and were not in the published key. Four letters (R9635, R9613, R9641, R9621) are read from contemporary decipherments imaged on DECODE and checked against the cipher; eighteen are deciphered in part with the key (R9608, R9603, R9604, R9609, R9611, R9612, R9618, R9620, R9623, added 24 Dec 2026; R9607, R9610, R9640, R9647, R9655 with R9651's postscript, R9636, R9639, R9651's letter of 8 November; R9614 counted once with R9613); R9653, R9593, R9637, R9633, R9643 and R9638's cipher letter are decoded, not read. fraction_read is the share of sure cipher words over the counted texts, measured strict (8,087 of 11,643; fraction_read_source), not a share of the whole group: 33 Sánchez records are triaged but not worked. The ten Lope Hurtado de Mendoza records in the group are in a third, related cipher, whose key is rebuilt in part from the clear versions bound with R9644 and R9650 in targets/lopehurtado. The look-alike signs of the AI transcriptions count as holes until a person checks them on the images (rule of #917).",
     "gaps": [
       {
         "item": "R9653 cipher, second paragraph (f. 299v ll. 7-12: Adorno, the protonotary, Juan Manuel) and single groups of the first",
@@ -1648,7 +1795,7 @@
         "detail": "r2o (23 Oct 2026): read sign by sign with Tomokiyo's key (R9593_signs.txt, partial reading R9593_reading.md, 0.614 explicit holes, hole rate 0.13): xe, vub, lud, fug, la, lif, ni, fu, sag, nif, ram, tag, zom, fag, pil, dug, nad, mug, tem, nog, ca, ce absent from or not fitting the published key, mostly met once; no decipherment bound or imaged, not in CSP Spain 2; 20 Dec 2026: la = platica (from R9613) does not fit its two places here (cargo [la] vuestra magestad, [la] donde); none of the other open groups is among the dec2026 values"
       },
       {
-        "item": "the other Sánchez records of 9/23-9/26 (R9594, R9595, R9596, R9597, R9598, R9599, R9600, R9601, R9602, R9606, R9612, R9615, R9616, R9617, R9618, R9619, R9620, R9622, R9623, R9624, R9625, R9626, R9627, R9628, R9629, R9630, R9631, R9632; 28 records, some duplicates: R9616/R9617, R9624/R9626/R9627, R9628/R9629; R9625 mostly clear)",
+        "item": "the other Sánchez records of 9/23-9/26 (R9594, R9595, R9596, R9597, R9598, R9599, R9600, R9601, R9602, R9606, R9615, R9616, R9617, R9619, R9622, R9624, R9625, R9626, R9627, R9628, R9629, R9630, R9631, R9632; 24 records, some duplicates: R9616/R9617, R9624/R9626/R9627, R9628/R9629; R9625 mostly clear)",
         "blocker": "not-attempted",
         "detail": "20 Dec 2026: all 40 triaged on the full-size DECODE images (dec2026/TRIAGE_40.md): every one is a cipher letter in Sánchez's cipher and none carries a decipherment of the time on its images; none was transcribed or decoded (Tomokiyo 2025 decoded their opening lines up to R9632). R9621 (read from its decipherment) and R9637 (decoded, not read) left this list; R9657 is Lope Hurtado's. No blocker from outside: each is readable sign by sign with the key, 1-18 pages apiece; not done for lack of session time.  20 Dec 2026 (later): R9655 transcribed and read in part (it is R9651's postscript); R9651's postscript compared; the rest not reached in the session. On that date DECODE's filesrv returned its 17,947-byte forbidden placeholder to a script (it had served the images without a login earlier the same day), so only the records whose images are in the main checkout's img/ (R9633, R9636, R9638, R9639, R9643, R9651) can be worked without a fresh login or a browser. Later on 20 Dec 2026 the six with images at hand were worked (R9643, R9636, R9639, R9638, R9633 and R9651's 8 November letter) and leave this list; none of the 33 left has an image in the main checkout's img/, so each needs a fresh DECODE login or a browser session, and DECODE's filesrv answered a script only with its placeholder"
       },
@@ -1693,12 +1840,12 @@
         "detail": "20 Dec 2026: the clear postscripts give only 'a iiij del dicho' and 'cerrada a v del dicho'; not calendared in CSP Spain 2; content suggests early September 1522 (proposal, not checked)"
       },
       {
-        "item": "R9608, R9603, R9604, R9609, R9611: code groups absent from the key (29 and 110 words)",
+        "item": "R9608, R9603, R9604, R9609, R9611, R9612, R9618, R9620, R9623: code groups absent from the key (29, 110 and 89 words)",
         "blocker": "open-codes",
-        "detail": "marked <...> in dudout/R96*_reading.txt; met once to five times, no decipherment imaged; six other values look wrong by the sense (dudout/LOT-2412_notes.md), not applied"
+        "detail": "marked <...> in dudout/R96*_reading.txt; met once to five times, no decipherment imaged; six other values look wrong by the sense (dudout/LOT-2412_notes.md, dudout/LOT2-2412_notes.md), not applied"
       },
       {
-        "item": "R9608, R9603, R9604, R9609, R9611: words settled by sense between look-alike signs or corrected (209 and 938 words)",
+        "item": "R9608, R9603, R9604, R9609, R9611, R9612, R9618, R9620, R9623: words settled by sense between look-alike signs or corrected (209, 938 and 609 words)",
         "blocker": "not-attempted",
         "detail": "needs a person's sign check, or the maintainer's decision on the one-value-per-form table (dudout/R9608_notes.md, dudout/LOT-2412_notes.md), which would make most of them sure"
       }
@@ -2019,6 +2166,82 @@
         "read_share": 0.628,
         "cipher_words": 479,
         "holes": 178
+      },
+      {
+        "doc": "R9612",
+        "label": "R9612, Venice, 11 June 1522 (RAH Salazar 9/24 ff. 167r-169r)",
+        "transcription": [
+          "dudout/R9612_signs.txt"
+        ],
+        "decryption": [
+          "dudout/R9612_decode_A.txt"
+        ],
+        "summary": "Sánchez to Charles V: the Turks at Knin and Skradin and the castle of Ostreviz (in part in clear); Venice raises 200,000 ducats and leans to France; the King of France's army expected by three passes; the podestà of Crema's complaint; levies in Friuli; Xativa and Alzira still in revolt",
+        "language": "es",
+        "reading": "dudout/R9612_text_es.md",
+        "translation": "dudout/R9612_en.md",
+        "state": "read in part",
+        "note": "543 of 851 cipher words sure with the repository's key and sign table unchanged (dudout/R9612_reading.txt); one pre-registered measure on the whole letter, PASS, z 8.09. With one value per sign form, read off Tomokiyo's drawing, 758 (89.1 %): a proposal, not counted (dudout/LOT2-2412_notes.md). No decipherment imaged on the record. Not in CSP Spain 2.",
+        "read_share": 0.638,
+        "cipher_words": 851,
+        "holes": 308
+      },
+      {
+        "doc": "R9618",
+        "label": "R9618, Venice, 26-30 June 1522 (RAH Salazar 9/24 f. 246r-v)",
+        "transcription": [
+          "dudout/R9618_signs.txt"
+        ],
+        "decryption": [
+          "dudout/R9618_decode_A.txt"
+        ],
+        "summary": "Sánchez to the Grand Chancellor: the Venetians more French than the Parlement of Paris; England and the Cardinal should press their ambassadors; the old Doge doubts the word of the imperial captains and Sánchez answers him",
+        "language": "es",
+        "reading": "dudout/R9618_text_es.md",
+        "translation": "dudout/R9618_en.md",
+        "state": "read in part",
+        "note": "197 of 288 cipher words sure with the repository's key and sign table unchanged (dudout/R9618_reading.txt); one pre-registered measure on the whole letter, PASS, z 7.76. With one value per sign form, read off Tomokiyo's drawing, 267 (92.7 %): a proposal, not counted (dudout/LOT2-2412_notes.md). No decipherment imaged on the record. Not in CSP Spain 2.",
+        "read_share": 0.684,
+        "cipher_words": 288,
+        "holes": 91
+      },
+      {
+        "doc": "R9620",
+        "label": "R9620, Venice, 10 July 1522 (RAH Salazar 9/25 f. 24r-v)",
+        "transcription": [
+          "dudout/R9620_signs.txt"
+        ],
+        "decryption": [
+          "dudout/R9620_decode_A.txt"
+        ],
+        "summary": "Sánchez to the Grand Chancellor: talk with Francesco Cornaro; Venice wants peace rather than a truce and would pay something each year",
+        "language": "es",
+        "reading": "dudout/R9620_text_es.md",
+        "translation": "dudout/R9620_en.md",
+        "state": "read in part",
+        "note": "280 of 418 cipher words sure with the repository's key and sign table unchanged (dudout/R9620_reading.txt); one pre-registered measure on the whole letter, PASS, z 7.97. With one value per sign form, read off Tomokiyo's drawing, 353 (84.4 %): a proposal, not counted (dudout/LOT2-2412_notes.md). No decipherment imaged on the record. Not in CSP Spain 2.",
+        "read_share": 0.67,
+        "cipher_words": 418,
+        "holes": 138
+      },
+      {
+        "doc": "R9623",
+        "label": "R9623, Venice, 7-8 August 1522 (RAH Salazar 9/25 ff. 133r-134r)",
+        "transcription": [
+          "dudout/R9623_signs.txt"
+        ],
+        "decryption": [
+          "dudout/R9623_decode_A.txt"
+        ],
+        "summary": "Sánchez to Charles V: Montmorency's safe-conduct for two hundred horse; Geronimo Adorno and Don Juan; the Turk; an envoy of France expected; the 20,000 and 18,000 ducats due from Venice (repeated in clear)",
+        "language": "es",
+        "reading": "dudout/R9623_text_es.md",
+        "translation": "dudout/R9623_en.md",
+        "state": "read in part",
+        "note": "283 of 444 cipher words sure with the repository's key and sign table unchanged (dudout/R9623_reading.txt); one pre-registered measure on the whole letter, PASS, z 7.29. With one value per sign form, read off Tomokiyo's drawing, 384 (86.5 %): a proposal, not counted (dudout/LOT2-2412_notes.md). Its last cipher paragraph is repeated in clear in the letter; the two agree. Not in CSP Spain 2.",
+        "read_share": 0.637,
+        "cipher_words": 444,
+        "holes": 161
       },
       {
         "doc": "R9610",
