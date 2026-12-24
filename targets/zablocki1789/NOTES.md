@@ -7,8 +7,10 @@
 > Headings agree for all sixteen. The bodies were compared too: one AI copyist transcribed the first and last scan of each copy, and a script set them
 > against our decryptions (`verification/clear423/BODIES.txt`). Fifteen agree on at least one scan (best scan of each: 0.69 to 0.94 of the letters, against at most 0.28 with any other
 > despatch). The scans that do not agree are the beginning of No 48, which we never transcribed, the first scan of No 53, and both scans of No 57, whose cipher text begins after a
-> passage in ordinary script; for No 57 scans 298-299 were read by eye and follow our reading. The clear copies are **not** transcribed in full, and no
-> published reading or share was changed. They correct details: No 57 has "en uniformes" where the key gave "en Turcs".
+> passage in ordinary script; for No 57 scans 298-299 were read by eye and follow our reading. No published reading was changed.
+> **Full comparison, same day** (`verification/clear423/RESULTS_16.md`): the clear copies are now transcribed in full by two blind copyists. All sixteen despatches pass the 65 % line, with 80.1 to 87.2 % of the groups matched.
+> About 94 % of the words our readers left unmarked are right. The states stay as they are. The shares of Nos 59 and 63 below are slightly too high, because a line of notes was counted: 0.843 and 0.831 are right.
+> They correct details: No 57 has "en uniformes" where the key gave "en Turcs".
 
 **Status: decoded, not read (all sixteen).** The key is not ours: it is Malcolm McBratney's
 key v8 (`targets/zablocki1780/key/v8`), used unchanged. What is ours is the transcription of the cipher, its decryption
@@ -125,7 +127,7 @@ his brother-in-law Prince Jabłonowski. Zabłocki was the King's own corresponde
 ## Remaining gaps
 
 * Holes are mostly codes with no value in key v8 and guesses by the readers. The pairs of the King's letters were not used to add values.
-* Clear French passages inside Nos 53, 54, 56, 57 and 59 to 64 are marked, not transcribed.
+* Clear French passages inside Nos 53, 54, 56, 57 and 59 to 64 are marked, not transcribed from the original; the whole text is in the Warsaw clear copies (`verification/clear423/clear_No*.txt`).
 * Scan 376, the beginning of No 48, was not transcribed. The King's letters on scans 545-550, 552, 555 and 557 were seen as thumbnails
   only, 558-573 not opened.
 * No human check, no `reading_review`. The two raw readings of each piece were not merged.
