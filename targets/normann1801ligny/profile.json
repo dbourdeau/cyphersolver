@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "normann1801ligny",
- "title": "Normann to the Duke of Württemberg, Ligny, 28 October 1801 (HStA Stuttgart A 16 a Bü 710): key rebuilt from the clear copy of the time, already known in clear",
+ "title": "Normann to the Duke of Württemberg, Ligny and Paris, October-November 1801 (HStA Stuttgart A 16 a Bü 710): key rebuilt from the clear copies of the time, already known in clear",
  "documents": [
   {
    "id": "dispatch1",
@@ -36,6 +36,134 @@
     "image_quality": "good",
     "notes": "cipher: one AI copy from the screen, clear copy in view, not second-read; clear: two AI copies, the second blind, 6 differences in 346 words, settled on the image"
    }
+  },
+  {
+   "id": "dispatch3",
+   "read": "not read",
+   "shelfmark": "HStA Stuttgart, A 16 a Bü 710, views 7-9 (No 3)",
+   "date": "2 Nov 1801",
+   "year": 1801,
+   "country": "Germany",
+   "route": "Normann, envoy of Württemberg -> Duke of Württemberg",
+   "places": {
+    "from": "Paris",
+    "to": "Stuttgart"
+   },
+   "language": "German and French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "clear of the time, \"ad No 3\", views 9 right, 10 and 11 left (november1801/no3_test)"
+   },
+   "length": {
+    "tokens": 492,
+    "unit": "mixed",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Landesarchiv Baden-Württemberg viewer",
+    "image_quality": "good",
+    "notes": "one AI copy of the cipher, made without key or clear; the German in clear between the groups not copied"
+   }
+  },
+  {
+   "id": "dispatch4",
+   "read": "not read",
+   "shelfmark": "HStA Stuttgart, A 16 a Bü 710, views 11-12 (No 4)",
+   "date": "4 Nov 1801",
+   "year": 1801,
+   "country": "Germany",
+   "route": "Normann, envoy of Württemberg -> Duke of Württemberg",
+   "places": {
+    "from": "Paris",
+    "to": "Stuttgart"
+   },
+   "language": "German and French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "clear copy of the time, views 12 right"
+   },
+   "length": {
+    "tokens": 701,
+    "unit": "mixed",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Landesarchiv Baden-Württemberg viewer",
+    "image_quality": "good",
+    "notes": "one AI copy of the cipher, made without key or clear; the German in clear between the groups not copied; clear copied by another agent without the key"
+   }
+  },
+  {
+   "id": "dispatch5",
+   "read": "not read",
+   "shelfmark": "HStA Stuttgart, A 16 a Bü 710, views 14-16 (No 5)",
+   "date": "6 Nov 1801",
+   "year": 1801,
+   "country": "Germany",
+   "route": "Normann, envoy of Württemberg -> Duke of Württemberg",
+   "places": {
+    "from": "Paris",
+    "to": "Stuttgart"
+   },
+   "language": "German and French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "clear copy of the time, view 16 right, first page only"
+   },
+   "length": {
+    "tokens": 1401,
+    "unit": "mixed",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Landesarchiv Baden-Württemberg viewer",
+    "image_quality": "good",
+    "notes": "one AI copy of the cipher, made without key or clear; the German in clear between the groups not copied; clear copied by another agent without the key"
+   }
+  },
+  {
+   "id": "dispatch11",
+   "read": "not read",
+   "shelfmark": "HStA Stuttgart, A 16 a Bü 710, views 51-53 (No 11)",
+   "date": "16 Nov 1801",
+   "year": 1801,
+   "country": "Germany",
+   "route": "Normann, envoy of Württemberg -> Duke of Württemberg",
+   "places": {
+    "from": "Paris",
+    "to": "Stuttgart"
+   },
+   "language": "German and French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "clear copy of the time, views 53 right and 54"
+   },
+   "length": {
+    "tokens": 1009,
+    "unit": "mixed",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Landesarchiv Baden-Württemberg viewer",
+    "image_quality": "good",
+    "notes": "one AI copy of the cipher, made without key or clear; the German in clear between the groups not copied; clear copied by another agent without the key"
+   }
   }
  ],
  "system": {
@@ -58,7 +186,7 @@
   },
   "nomenclator": {
    "present": true,
-   "entries": 47,
+   "entries": 132,
    "kinds": [
     "common words",
     "names",
@@ -69,7 +197,7 @@
   },
   "nulls": {
    "present": true,
-   "count": 55
+   "count": 112
   },
   "key_order": "partly alphabetical",
   "word_division": "kept",
@@ -131,6 +259,45 @@
    "kind": "verification",
    "what": "Second, blind copy of the clear: 6 differences in 346 words, all settled for the second copy on the image. Tests replayed with the agreed text: A 7 of 103, B 181 of 189 (95.8 %); the announced 89.7 % stands.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Key of No 1, unchanged, on dispatches 3, 4, 5 and 11 copied without key or clear: letter score above 2000 shuffled keys in all four; announced threshold (z 4) met by No 3 and No 11, missed by No 4 (3.0) and No 5 (3.7).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Same key against the clears of No 4, 5 and 11 copied by another agent: 609 of 657 letters agree (92.7 %), best of 1000 shuffled keys 33.3 %. Segments cut after the decoded text was seen.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Key completed on the four dispatches with a clear: 191 numbers and 132 code words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Completed key, unchanged, on No 3, which gave it no value, against its clear copied by a new agent. Announced measure: numbers 246 of 289 (85.1 %, best of 1000 shuffled keys 52.6 %), pass; code words 280 of 422 (66.4 %, best 60.0 %), fail (70 % required), the copy of the clear lacking its last page. With the whole clear: 304 of 315 (96.5 %) and 347 of 436 (79.6 %).",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -155,11 +322,11 @@
   "fraction_read": 0.99,
   "fraction_read_method": "measured",
   "fraction_read_unit": "tokens",
-  "fraction_read_source": "decryption.txt: 630 of 633 groups have a value in key.tsv (77, ro and we are open). The values come from the clear copy.",
+  "fraction_read_source": "decryption.txt (No 1): 631 of 633 groups have a value in key.tsv. The four November dispatches are decoded, not read: 3123 of 3603 groups have a value.",
   "codes_open": {
-   "open": 3,
+   "open": 2,
    "total": 204,
-   "tokens_open": 3
+   "tokens_open": 2
   },
   "provenance": "mixed",
   "credits": [
@@ -182,15 +349,15 @@
     "blocker": "not-attempted"
    },
    {
-    "item": "61 numbers between 1 and 207 not attested, 41 seen once",
+    "item": "16 numbers between 1 and 207 without a value",
     "blocker": "no-key-material"
    },
    {
-    "item": "39, 46, 55, 59 and 147 open",
+    "item": "11 numbers open; 480 groups of the November dispatches without a value, mostly code words",
     "blocker": "open-codes"
    },
    {
-    "item": "other ciphered dispatches of Bü 710 not copied",
+    "item": "dispatches of Bü 710 after view 53 and between views 18 and 32 not copied; views 13 and 17 (ends of the clears of No 4 and No 5) not used yet",
     "blocker": "not-attempted"
    }
   ],
@@ -206,9 +373,49 @@
     "language": "de",
     "state": "read",
     "read_share": 0.99,
-    "holes": 3,
+    "holes": 2,
     "summary": "On the road to Paris Normann meets the Russian envoy Kalichev, who tells him in confidence that secret articles promise Württemberg a full indemnity, that the Emperor of Russia will support the electoral dignity, and that Bavaria's example will oblige Württemberg to make a separate treaty.",
     "note": "Already known in clear: copy of the time in the same bundle, used to rebuild the key."
+   },
+   {
+    "doc": "dispatch3",
+    "label": "Dispatch No 3, Paris, 2 Nov 1801",
+    "transcription": "november1801/frozen/Nr3-chiffre.txt",
+    "decryption": "november1801/decryption_nr3.txt",
+    "language": "de",
+    "state": "decoded, not read",
+    "note": "388 of 492 groups have a value. Already known in clear.",
+    "contemporary": "november1801/no3_test/Nr3-clair.txt"
+   },
+   {
+    "doc": "dispatch4",
+    "label": "Dispatch No 4, Paris, 4 Nov 1801",
+    "transcription": "november1801/frozen/Nr4-chiffre.txt",
+    "decryption": "november1801/decryption_nr4.txt",
+    "language": "de",
+    "state": "decoded, not read",
+    "note": "603 of 701 groups have a value. Already known in clear.",
+    "contemporary": "november1801/frozen/Nr4-clair.txt"
+   },
+   {
+    "doc": "dispatch5",
+    "label": "Dispatch No 5, Paris, 6 Nov 1801",
+    "transcription": "november1801/frozen/Nr5-chiffre.txt",
+    "decryption": "november1801/decryption_nr5.txt",
+    "language": "de",
+    "state": "decoded, not read",
+    "note": "1251 of 1401 groups have a value. Already known in clear.",
+    "contemporary": "november1801/frozen/Nr5-clair.txt"
+   },
+   {
+    "doc": "dispatch11",
+    "label": "Dispatch No 11, Paris, 16 Nov 1801",
+    "transcription": "november1801/frozen/Nr11-chiffre.txt",
+    "decryption": "november1801/decryption_nr11.txt",
+    "language": "de",
+    "state": "decoded, not read",
+    "note": "881 of 1009 groups have a value. Already known in clear.",
+    "contemporary": "november1801/frozen/Nr11-clair.txt"
    }
   ],
   "key_file": "key.tsv",
