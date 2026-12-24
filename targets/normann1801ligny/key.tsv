@@ -23,12 +23,12 @@ code	kind	value	grade	evidence
 32	letter	d	single	d:1
 33	null		single	null:1
 36	letter	l	single	l:1
-39	null		sure	null:2
+39	null		open	null:1 or m:1 (se-m-blans, with 46); s:1 if the sheet has mois as the clear copy does
 40	letter	i	sure	i:3
 41	letter	n	single	n:1
 43	letter	l	sure	l:2
 45	null		single	null:1
-46	letter	m	single	m:1
+46	letter	m	open	m:1 (se-m-blans; 46 or 39 is the m)
 47	letter	o	sure	o:2
 49	letter	s	sure	s:11
 50	letter	i	sure	i:3
@@ -68,7 +68,7 @@ code	kind	value	grade	evidence
 102	letter	h	sure	h:2 (geistlic-h-en; Churfürst-lic-h-e, a stretch not used in the alignment)
 103	null		single	null:1
 105	letter	i	sure	i:8
-106	letter	q	single	q:1 (set by hand: man-q-u-eront)
+106	letter	q	single	q:1 (manq-ueront)
 107	null		sure	null:2
 108	letter	o	sure	o:6
 109	letter	g	sure	g:5
@@ -130,7 +130,7 @@ code	kind	value	grade	evidence
 185	letter	t	sure	t:14
 187	letter	o	sure	o:3
 188	letter	r	sure	r:8
-189	letter	u	sure	u:3 (set by hand: manq-u-eront, R-u-ssland, po-u-rrez)
+189	letter	u	sure	u:3 (manq-u-eront, R-u-ssland, po-u-rrez)
 190	letter	n	sure	n:2
 191	null		single	null:1
 192	letter	f	sure	f:3
@@ -150,7 +150,7 @@ ch	word	antwort	sure	antwort-ete (ending spelled)
 cr	word	Artikel	probable	kein geheimer Artikel
 el	word	Bayern	probable	Tractat mit Bayern
 ga	word	Betref	sure	in Betref der
-io	word	Churfürst	sure	2 places: Churfürst-liche Würde; geistlichen Churfürsten
+io	word	Churfürst	sure	Churfürst-liche Würde; also after geistlichen, where the clear copy has Würde
 la	word	da	probable	da seye
 lr	word	der	sure	in Betref der
 lt	word	der	probable	wegen der Veränderungen

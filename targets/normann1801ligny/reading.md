@@ -1,6 +1,6 @@
 # Normann to the Duke of Württemberg, Ligny, 28 October 1801 (HStA Stuttgart, A 16 a Bü 710, views 1-3): the ciphered passages
 
-<!-- Convention. Outside brackets: ciphered on the sheet, read with key.tsv. [In square brackets]: in clear on the sheet. The table gives words in dictionary form; endings, accents and apostrophes are supplied. {+..}: supplied, neither in the cipher nor in clear on the sheet. (?) = the copy or the value is doubtful. The clear of the time ("ad No. 1") was used to rebuild the key: this is a control, not a new reading. -->
+<!-- Convention. Outside brackets: ciphered on the sheet, read with key.tsv. [In square brackets]: in clear on the sheet. The table gives words in dictionary form; endings, accents and apostrophes are supplied. {+..}: supplied, neither in the cipher nor in clear on the sheet. (?) = the copy or the value is doubtful. "geistlichen Churfürsten" follows the cipher; the clear copy has "geistlichen Würde". The clear of the time ("ad No. 1") was used to rebuild the key: this is a control, not a new reading. -->
 
 [... der Umstand, daß ich heute Nachmittag um drey Uhr unweit von hier den] Gesandten von Kalitscheff angetroffen. Derselbe [ließ] halten [und bat mich,] in seinen Wagen zu kommen. [Nachdem er sich um die Veranlassung] meiner(?) Reise [erkundiget, und ich ihm solche erklärt hatte, setzte ich hinzu:] ma négociation sera sans doute beaucoup facilitée par les articles secrets du traité de votre cour, et les mains du Gouvernement ne manqueront pas d'être déjà liées à cet égard.
 

@@ -34,7 +34,7 @@
     "by": "llm from images",
     "source": "Landesarchiv Baden-Württemberg viewer",
     "image_quality": "good",
-    "notes": "one AI copy from the screen, clear copy in view, not second-read"
+    "notes": "cipher: one AI copy from the screen, clear copy in view, not second-read; clear: two AI copies, the second blind, 6 differences in 346 words, settled on the image"
    }
   }
  ],
@@ -125,6 +125,12 @@
    ],
    "what": "Held-out part (view 2 right, view 3): 174 of 194 letters agree with the clear copy (89.7 %); best of 200 permuted tables 39.4 %. Rule, segments and script hashed beforehand; not blind for the copyist.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "what": "Second, blind copy of the clear: 6 differences in 346 words, all settled for the second copy on the image. Tests replayed with the agreed text: A 7 of 103, B 181 of 189 (95.8 %); the announced 89.7 % stands.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -172,15 +178,15 @@
   ],
   "gaps": [
    {
-    "item": "cipher and clear copied once, not second-read",
+    "item": "cipher copied once, not second-read",
     "blocker": "not-attempted"
    },
    {
-    "item": "62 numbers between 1 and 207 not attested, 41 seen once",
+    "item": "62 numbers between 1 and 207 not attested, 42 seen once",
     "blocker": "no-key-material"
    },
    {
-    "item": "55, 59 and 147 open",
+    "item": "39, 46, 55, 59 and 147 open",
     "blocker": "open-codes"
    },
    {
@@ -196,7 +202,7 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "contemporary": "frozen/clear.txt",
+    "contemporary": "second_copy/clear_agreed.txt",
     "language": "de",
     "state": "read",
     "read_share": 0.99,

@@ -8,7 +8,7 @@ Contributed by Brice Dudout, with Claude Opus 5.6 agents, 24 Dec 2026. No human 
 
 Hauptstaatsarchiv Stuttgart, A 16 a (Gesandtschaftsberichte) Bü 710, record 13119630, views 1-5. Geheimer Rat von Normann, on his way to Paris, Ligny, 28 Oct 1801, five in the evening. German with ciphered German and French. 633 cipher groups, 204 different. No image is reproduced here.
 
-The cipher and the clear were copied once, from the screen of the archive's viewer, by one AI agent who had both in view. There is no second copy yet. Doubtful signs are marked in `frozen/source_transcription.txt` (notes in French).
+The cipher was copied once, from the screen of the archive's viewer, by one AI agent who had the clear in view. The clear was copied twice, see below. Doubtful signs are marked in `frozen/source_transcription.txt` (notes in French).
 
 ## Is it the table of January 1801? No
 
@@ -22,8 +22,8 @@ So Normann changed tables between January and October 1801.
 
 | | sure | probable | one occurrence | open |
 |---|---|---|---|---|
-| numbers that are letters | 81 | | 16 | 2 |
-| numbers that are nulls | 20 | | 25 | 1 |
+| numbers that are letters | 81 | | 15 | 3 |
+| numbers that are nulls | 19 | | 25 | 2 |
 | code words | 22 | 25 | | |
 | three-letter nulls | 2 | 7 | | |
 
@@ -41,11 +41,24 @@ Rule written and hashed before any program was run (`frozen/PROTOCOL.md`). 21 gr
 - The table rebuilt from the training part knows 211 of the 244 and gives a letter for 194. 174 of these fall on the same letter of the clear copy: **89.7 %**. Best of 200 permuted tables: 39.4 % (mean 31.5 %). Required: 85 % and 30 points. **Pass.**
 - Limits: the held-out part was not blind for the copyist, who had the clear in view, nor for the cutting of the segments.
 
-After the test the table was completed with all segments (`complete.py`): each segment is aligned with the counts of the others. A first run with letter frequencies as prior turned rare letters into nulls; a uniform prior replaced it. Four values were then set by hand, with the reason in the evidence column (189, 106, 102, 55), and four nulls (7, 81, 83, 125) by position. None of this changes the measure.
+After the test the table was completed with all segments (`complete.py`): each segment is aligned with the counts of the others. A first run with letter frequencies as prior turned rare letters into nulls; a uniform prior replaced it. Four values were then set by hand (189, 106, 102, 55), and four nulls (7, 81, 83, 125) by position. With the agreed clear the program finds 189 = u and 106 = q by itself. None of this changes the measure.
 
-## What the cipher corrects in the clear copy
+## Second copy of the clear
 
-View 5 of the clear was copied as "[chur?]fürstlichen[?] Würde", marked doubtful. The cipher has 173 109 149 82 151 185 73 82 174 102 157 144 `io` = *geistlichen Churfürsten*: Kalichev asked about the ecclesiastical electors. All the numbers of that word are known from other places except 102, which returns as h in *Churfürst-liche*. Whether the clear copy itself has *geistlichen* must be seen on the image.
+A second agent copied the clear (views 4-5) from the images without seeing the first copy, the cipher or the key (`second_copy/clear_copy2.txt`). `compare_clear.py` finds 346 words in each copy, 6 differences of words or letters and 23 of case, accent or punctuation only. The first agent then looked at the six on the image: the second copy is right in all of them.
+
+| first copy | second copy, kept |
+|---|---|
+| liées | liés |
+| moi | mois |
+| Churfürstliche | Churfürstl.de (abbreviation, last letters doubtful) |
+| nachmahl | mehrmahl |
+| [chur?]fürstlichen[?] | geistlichen |
+| hinzu | hierzu |
+
+- *geistlichen* had been read from the cipher (173 109 149 82 151 185 73 82 174 102 157 144) before the second copy was made, which bears it out. The cipher then has `io`, *Churfürst*; the clear copy has *Würde*. Kalichev asked about the ecclesiastical electors or their dignity.
+- With the agreed text (`second_copy/clear_agreed.txt`, `segments_agreed.tsv`) both tests were replayed; the hashed files are unchanged. Test A: again 7 of 103. Test B: 181 of 189 (95.8 %), best control 39.9 %. This is a replay, not a new measure. The rise comes from one word of the training part, which moves the alignment to another optimum; correcting the held-out part alone leaves 89.7 %. **The figure to quote stays 89.7 %** (`second_copy/replay.txt`).
+- In the key, 39 and 46 are now open: one of them is the m of *semblans*, and 39 may be s if the sheet has *mois*.
 
 ## Prior art
 
@@ -53,9 +66,9 @@ Checked on 24 Dec 2026: targets, catalogue and leads of this repository, open an
 
 ## Remaining gaps
 
-- Cipher and clear copied once, not second-read; `rd` (Marcoff or geheim), `ro`, `we`, `vd`/`vf`, `vw`/`rw`, `wf`/`wh`/`wk` may be copying slips - blocker: not-attempted
-- 62 numbers between 1 and 207 do not occur here; 41 are seen once - blocker: no-key-material
-- 55 (a or ai), 59 (m, but unexplained in *Ungewißheit*), 147 (c or null) - blocker: open-codes
+- Cipher copied once, not second-read; `rd` (Marcoff or geheim), `ro`, `we`, `vd`/`vf`, `vw`/`rw`, `wf`/`wh`/`wk` may be copying slips - blocker: not-attempted
+- 62 numbers between 1 and 207 do not occur here; 42 are seen once - blocker: no-key-material
+- 39 and 46 (m, null or s), 55 (a or ai), 59 (m, but unexplained in *Ungewißheit*), 147 (c or null) - blocker: open-codes
 - Other ciphered dispatches of Bü 710 (views 7 to 150) not copied; some have a clear copy (ad No. 11, 14, 15, 16, 20, 26, 29) - blocker: not-attempted
 - E 70 a Bü 469 (cipher of the Paris legation, 1801-1811, named in `abel1797`) may hold the original table - blocker: not-attempted
 
@@ -66,4 +79,4 @@ Checked on 24 Dec 2026: targets, catalogue and leads of this repository, open an
 - [x] known-keys: the tables of `normann1801` and `abel1797` do not fit
 - [ ] print: Hölzle 1937 not seen
 - [x] key-rebuild: done here
-- [ ] retry: second copy of the doubtful groups not made
+- [ ] retry: second copy of the clear made and compared; second copy of the cipher not made
