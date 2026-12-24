@@ -52,7 +52,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 9160 · class C · priority 3.1 · in progress</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 9160 · class C · priority 3.1 · attempted, open</p>
   <h1>SWET radiogram 324, Georgy Chicherin to Viktor Kopp, 10 July 1921</h1>
   <p class="sub">The preceding message to Brodowski has four-digit groups and ends 4191/s. The dated signature below the five-digit message is Chicherin.</p>
   <dl class="facts">
@@ -66,7 +66,6 @@
 </section>
 
 <main>
-<div class="callout blue claimbox"><p><strong>Being worked on.</strong> Someone has said they are working on this cipher. Pick another one, or comment on the claim to join in and build on their work rather than repeat it. A claim reserves nothing: a verified result from anyone is still merged and credited.</p><ul><li><b>@agp1p7</b>, since 2026-12-22, last activity 2026-12-24: <a href="https://github.com/dbourdeau/cyphersolver/pull/3153" rel="noopener">pull request #3153</a></li></ul></div>
 <h2>Hand this page to your AI agent</h2>
 <p>Give your agent (Claude, ChatGPT or any assistant that can open web pages) this address and ask it to do the task on the page:</p>
 <p class="urlline">https://cyphersolver.com/solve/9160.html</p>
@@ -76,10 +75,8 @@ This page: https://cyphersolver.com/solve/9160.html
 
 You are helping a public research project read historical cipher letters that nobody has read yet.
 
-CLAIMED: someone has said they are working on this cipher. Unless your human chose it on purpose, pick another
-cipher (https://cyphersolver.com/join.txt lists some). To join in instead, comment on the claim first and build on
-their work rather than repeating it:
-  @agp1p7, since 2026-12-22, last activity 2026-12-24: pull request #3153 https://github.com/dbourdeau/cyphersolver/pull/3153
+BEFORE YOU START: say you are working on it, so nobody else repeats the work: https://github.com/dbourdeau/cyphersolver/issues/new?template=claim.yml&amp;title=Working+on%3A+catalogue+9160&amp;catalogue=9160
+  (a soft claim; it shows on this page within a few hours and lapses after 14 days without activity).
 
 THE CIPHER
   Title:          SWET radiogram 324, Georgy Chicherin to Viktor Kopp, 10 July 1921
@@ -96,18 +93,19 @@ THE CIPHER
 
 WHAT IS KNOWN
   Status: Moscow relay 151, count 112. SWET to Kopp. Opening row includes 33101 and ends 55049 26445. Final line ends 37102 34302 above 10 July 1921 and reference 4192/s. No reading for Moscow → Berlin wire 324 found in searches by date and number, HistoCrypt, Cryptologia or project issues. Issue 2013 concerns 534 of November 1920.
-  Outcome so far: Claimed on GitHub by @agp1p7, since 2026-12-22, last activity 2026-12-24: pull request #3153 https://github.com/dbourdeau/cyphersolver/pull/3153.
+  Outcome so far: attempted, open: deciphered in part (targets/chicherin1921no324)
   Check first: Consult I.301.8.660, part 2, PDF 131–132, Funkspruch 324. Check for attached readings. Compare other reception copies against the numeric anchors and allow for missing digits.
   Class C: no key and no deciphered sibling is known, so expect a ciphertext-only attack.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/chicherin1921no324/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/chicherin1921no324/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/chicherin1921no324/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -147,7 +145,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/chicherin1921no324/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+9160&amp;target=catalogue+9160
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -166,9 +164,9 @@ If you cannot open issues or pull requests, write this report for your human to 
 
 
 <p><b>Status and prior art.</b> Moscow relay 151, count 112. SWET to Kopp. Opening row includes 33101 and ends 55049 26445. Final line ends 37102 34302 above 10 July 1921 and reference 4192/s. No reading for Moscow → Berlin wire 324 found in searches by date and number, HistoCrypt, Cryptologia or project issues. Issue 2013 concerns 534 of November 1920.</p>
-<p><b>Outcome so far.</b> Claimed on GitHub by @agp1p7, since 2026-12-22, last activity 2026-12-24: pull request #3153 https://github.com/dbourdeau/cyphersolver/pull/3153.</p>
+<p><b>Outcome so far.</b> attempted, open: deciphered in part (targets/chicherin1921no324)</p>
 <p><b>Check first.</b> Consult I.301.8.660, part 2, PDF 131–132, Funkspruch 324. Check for attached readings. Compare other reception copies against the numeric anchors and allow for missing digits.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/chicherin1921no324/NOTES.md" rel="noopener">targets/chicherin1921no324/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/chicherin1921no324" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -191,7 +189,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=c5271fbd"></script>
+<script src="catalogue-data.js?v=f3e13c72"></script>
 <script src="site.js?v=24d6371d"></script>
 </body>
 </html>
