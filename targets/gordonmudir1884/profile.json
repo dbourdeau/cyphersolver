@@ -264,9 +264,10 @@
    ],
    "what": "SAD.250/1/81 re-read from a larger colour view by two blind model copyists (56 of 58 cells agree; sin, lam-alif and three extra letters added; table_key.tsv replaced). One comparison with the recovered key, rule hashed before the reading: N1 gives the letter of the key for 0 of 120 groups, N2 for 1 (kaf 54), against 20,000 shuffles of each column. Not this key.",
    "result": "ruled out"
-  }
+  },
+  {"date": "2026-12-23", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 114 tokens, 20 types, ar-mamluk order 4: reading -2.667 per letter; random keys -4.381 (z 4.8); key annealed onto shuffled ciphertext best -2.751 (mean -2.873, z 1.8); annealer on the real text -2.768. Verdict: weak.", "result": "partial"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-23", "model": "ar-mamluk", "file": "validation.tsv", "tokens": 114, "types": 20, "tokens_per_type": 5.7, "score": -2.667, "nulls": {"random keys": {"n": 200, "mean": -4.381, "sd": 0.354, "max": -3.405, "z": 4.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.873, "sd": 0.115, "max": -2.751, "z": 1.8, "p": 0.1429}}, "power": -2.768, "verdict": "weak", "notes": "claimed per-occurrence score -2.667; polyphony 0.0; 6 unread tokens left out; annealer on the real text from random keys reached -2.768"}, 
   "method": "key recovered based on plaintext from external sources",
   "method_basis": "The 20-value letter key was rebuilt from the note itself by setting Arabic words taken from the French translation of the dispatch printed on 20 Nov 1884 (Le Bosphore Égyptien no. 923, from the Moniteur Égyptien) against the groups beside the clear words; it gives 114 of 120 groups, and the reading agrees with that translation sentence by sentence.",
   "first_break": false,
@@ -282,10 +283,7 @@
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
   "fraction_read_source": "reading.md, strict word count: 18 of 24 cipher words whole (a word with a supplied letter is a hole). By groups (decryption.txt): 114 of 120 groups given a letter by the core values of key.tsv; the 6 groups that stand once are left as [nn]. Headline set to the word count at merge (review round 18, PR #2915).",
-  "verification": [
-   "contemporary decipherment",
-   "historical consistency"
-  ],
+  "verification": ["contemporary decipherment", "historical consistency"],
   "provenance": "mixed",
   "credits": [
    {

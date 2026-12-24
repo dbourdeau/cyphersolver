@@ -3,6 +3,10 @@
 Status: read in part, 20 Dec 2026 (the letter key recovered from the note with a French translation printed in 1884 as crib; the
 core key gives 114 of 120 groups and 18 of 24 cipher words; see the section of 20 Dec 2026 at the end)
 
+Statistical test, 24 Dec 2026 (`validation.tsv`, core values only, Mamluk Arabic letter model): **weak**. Reading -2.667 per letter, best
+of 200 random keys -3.405, best of 6 fits to shuffled text -2.751; the margin over those fits is 1.8 sd, and a pass needs 3. The note
+is short. The key rests on the French translation of 1884, not on this test.
+
 Earlier status, 14 Nov 2026: closed from the evidence (not read; the leads left were physical sources). Everything from here to
 the section of 20 Dec 2026 is kept as written on 14 Nov and 3 Dec 2026; where it says the note is not read, or is probably a code,
 the later section replaces it.
