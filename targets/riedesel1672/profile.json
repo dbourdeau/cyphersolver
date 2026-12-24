@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "riedesel1672",
- "title": "Number cipher sheet in the file on Riedesel's mission to Sweden, 1672-73 (HStAD D 4 Nr. 309/5), read in part with the key of the same file",
+ "title": "Number cipher in the file on Riedesel's mission to Sweden, 1672-73 (HStAD D 4 Nr. 309/5): a short sheet and a dispatch, read in part with the key of the same file",
  "documents": [
   {
    "id": "f5",
@@ -18,7 +18,7 @@
     "location": [
      "none"
     ],
-    "source": "No clear text found on the sheet or in views 000-011; the other views were not read here.",
+    "source": "No clear text found on the sheet or in views 000-011 and 081-086; the other views were not read here.",
     "partial": false
    },
    "length": {
@@ -34,6 +34,38 @@
     "image_quality": "good",
     "notes": "Images 3500 x 2713 px. The two copies agree on every group; four signs are marked doubtful in one or both."
    }
+  },
+  {
+   "id": "f96",
+   "read": "read in part",
+   "shelfmark": "Hessisches Staatsarchiv Darmstadt, D 4 Nr. 309/5, ff. 96r-97v (views 083-085)",
+   "date": "February 1673 (day not read surely)",
+   "year": 1673,
+   "country": "Sweden",
+   "route": "Johann Riedesel zu Eisenbach, Stockholm -> the Landgrave of Hesse-Darmstadt",
+   "language": "German",
+   "pages": 4,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "f. 8r of the same file, a contemporary note that deciphers the passages and names.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 133,
+    "distinct": 63,
+    "unit": "symbols",
+    "measured": true,
+    "file": "f96_ciphertext.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Claude (Opus 5.6) for Brice Dudout, 24 Dec 2026; a second agent copied the passages blind (second_copy/copyN.txt)",
+    "image_quality": "fair",
+    "notes": "Same images, smaller hand. The two copies agree on every first choice; a mark at the edge of f. 96r is not counted (the second copy takes it for the end of a word above)."
+   }
   }
  ],
  "system": {
@@ -47,7 +79,7 @@
    "width": "1-3",
    "separation": "dots"
   },
-  "distinct_symbols": 67,
+  "distinct_symbols": 99,
   "diacritics": {
    "used": false
   },
@@ -64,7 +96,7 @@
     "places",
     "titles"
    ],
-   "unread_groups": 0
+   "unread_groups": 3
   },
   "nulls": {
    "present": true,
@@ -73,12 +105,12 @@
   "key_order": "partly alphabetical",
   "word_division": "separator symbol",
   "doubled_letters": "ff and ss have their own numbers; tt and rr are written with two numbers",
-  "notes": "The three-digit numbers as word dividers are inferred from f. 5r (13 of 13 between words) and f. 8r (150), not stated in the key."
+  "notes": "The three-digit numbers as word dividers are inferred from f. 5r (13 of 13 between words) and the dispatch (10 of 10 at a word end), not stated in the key. Three Roman numerals in the dispatch are not in the key."
  },
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "The key is f. 4r of the same file; f. 3 is an inverse table of the same key in a later hand, so someone probably decoded the sheet before. No reading was found in the views seen, in the repository, in DECODE or by web search.",
+   "where": "Dispatch: f. 8r of the same file is its contemporary decipherment. f. 5r: no reading found in the views seen, the repository, DECODE or by web search, but f. 3 is an inverse table of the key in a later hand, so someone probably decoded it before. The key is f. 4r.",
    "found": "during attempt",
    "used": true
   },
@@ -94,7 +126,7 @@
   "models": [
    "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-12-24",
   "last_date": "2026-12-24"
  },
@@ -138,20 +170,45 @@
    "kind": "literature search",
    "what": "Repository, open pull requests, DECODE public search (Riedesel: no record), three web searches: no reading or edition found.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "Number passages of the dispatch N. 4 (ff. 96r-97v) copied twice, the second time blind; both copies hashed before decoding.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Second rule hashed, key unchanged; 5000 shuffled keys on 114 letter groups: true key -2.255 per letter, best shuffled -4.097, none as good. Not blind: f. 8r had been read before.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "All 18 decoded words of the dispatch stand in the contemporary note f. 8r, which both readers had copied before the dispatch was found.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
   "method": "read with known key",
-  "method_basis": "Key on f. 4r of the same file.",
+  "method_basis": "Key on f. 4r of the same file; for the dispatch also its contemporary decipherment on f. 8r.",
   "key": "recovered",
   "contribution": [
    "transcription"
   ],
-  "fraction_read": 0.875,
+  "fraction_read": 0.865,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading.md: 14 sure of 16 spelled words; 16 of 18 with the two names written by one sign",
+  "fraction_read_source": "reading.md and reading_f96.md: 32 sure of 37 (16 spelled words on f. 5r, 18 in the dispatch, 3 open Roman numerals); with the names 37 of 42",
   "verification": [
    "key confirms",
    "matched control",
@@ -181,7 +238,12 @@
    {
     "item": "other cipher passages in the file",
     "blocker": "not-attempted",
-    "detail": "only views 000-011 of 233 were looked at here; f. 8r decodes a letter that should be in the file"
+    "detail": "views 012-080 and 087-232 of 233 were not read here"
+   },
+   {
+    "item": "the Roman numerals XXX, XXI, XXIII on f. 96v",
+    "blocker": "no-key-material",
+    "detail": "clear on the leaf, not in the key, passed over by the note on f. 8r"
    }
   ],
   "texts": [
@@ -201,12 +263,30 @@
     "summary": "The writer wishes success with the King of Sweden, says the Chancellor of the Realm will help, and asks to be shown the way in a kind reply.",
     "state": "read in part",
     "read_share": 0.875
+   },
+   {
+    "doc": "f96",
+    "label": "Riedesel's dispatch N. 4 from Stockholm, February 1673 (HStAD D 4 Nr. 309/5, ff. 96r-97v), number passages",
+    "transcription": [
+     "f96_ciphertext.txt",
+     "second_copy/copyN.txt"
+    ],
+    "decryption": [
+     "decryption_f96.txt"
+    ],
+    "contemporary": "f8_note.txt",
+    "language": "de",
+    "reading": "decryption_f96.txt",
+    "translation": "reading_f96.md",
+    "summary": "Warning letters say Württemberg is not in earnest; a formal proposal is asked of Württemberg. Holland refuses Brandenburg the subsidy money.",
+    "state": "read in part",
+    "read_share": 0.857
    }
   ],
   "key_file": [
    "key_f4.tsv",
    "nomenclator_f4.tsv"
   ],
-  "notes": "The rule and copies were hashed locally before decoding; the hashes were not published beforehand."
+  "notes": "The rules and copies were hashed locally before decoding; the hashes were not published beforehand. The dispatch is already known in clear (f. 8r)."
  }
 }
