@@ -1,6 +1,6 @@
 # La Touche and Le Mercier de La Rivière to the minister, Martinique, 12 June 1761 (ANOM C8 A 64 f° 1)
 
-Status: read in part (strict word count 186 of 409 cipher words, 45.5%, recount of 24 Dec 2026; the earlier 92.2% was code tokens read as sense, 27 Oct 2026; key recovered from adjacent plaintext; write-up mercier1761.html, 27 Oct 2026)
+Status: read in part (strict word count 206 of 410 cipher words, 50.2%, 24 Dec 2026, after a second glossed letter in the same code, Beauharnais 2 Oct 1759, C8 A 62 image 0345, was found in the ANOM image sweep; before it 186 of 409, 45.5%; the earlier 92.2% was code tokens read as sense, 27 Oct 2026; key recovered from adjacent plaintext; write-up mercier1761.html, 27 Oct 2026)
 
 Unsolved Catalogue no. 542 (research/central_archives sweep, Oct 2026).
 
@@ -133,17 +133,19 @@ replay now finds every difference marked. `reading.txt` (the prose version) is n
 
 ## Remaining gaps
 
-Counted by the strict word count of 24 Dec 2026 (`strict_count.py`, 409 cipher words, 223 holes):
+Counted by the strict word count of 24 Dec 2026 after the 1759 sibling (`strict_count.py`, 410 cipher words, 204 holes;
+the reading "l'[100]ce[511]" is now two words, "l'ennemi ce[511]"):
 
-- 115 words resting on values taken from context in this letter (source `L` in key1761.tsv: 491 vo, 340 so, 667 tion, 234 i, 306 an, 357 é, 535 ant, 128 mo, 15 ge, 482 ar, 123 cha, 315 mille, 534 attaqué ...) - blocker: no-key-material; each value is consistent over the letter's repeats, but a context value is a hole under the 19 Nov 2026 rule; the only glossed sibling (C8 A 63 f° 208) is used in full (no `L` group occurs in it); the 1761 key and other glossed letters are not reachable (MAR/G/178 and COL B 113/114 offline; the ANOM image sweep is blocked here: francearchives.gouv.fr, recherche-anom.culture.gouv.fr, anom.archivesnationales.culture.gouv.fr refused by this environment's network, and the images sit behind a proof-of-work page that needs a browser)
-- About 40 single-use word codes (47 of 818 tokens, 42 words): 408/451 ("ni en [408] ni [451] dans la colonie"), 339 and 75 ("en [339] une révolution … qui nous arrive en [75]"), 100 and 511 ("l'[100]ce[511] est à notre porte"), 183, 403, 154, 110, 138, 413, 459, 638, 82, 173, 199, 245, 223, 600, 267, 670, 161, 462, 317, 404, 195, 516, 180, 685, 232, 336, 44, 449, 264, 327, 439, 523, 345, 480 - blocker: no-key-material; each occurs once, in a context that admits several words, and the 1761 key is not online (sibling and context exhausted; retried 24 Dec 2026, and a fill from context would stay a hole under the strict rule)
-- 37 words with a C-grade value or a [?] mark (441, 273, 145, 463, 303, 642, 525, 193, 657, 409, 394, 581, 11, 60, 664, 430, 30, 515, 509, 85, 330, 527, 20, 146, 675, 88, 540, 392, 122) - blocker: no-key-material; no second occurrence in the two letters to confirm them
-- 29 words with a letter supplied or corrected (single consonants the cipher writes once, endings, and two encipherer slips checked on the image: "à r-ro-i-s livres", 321 where t is meant, and "nous [16]frons", offrons) - blocker: no-key-material; the groups are clear but the cipher spells or writes otherwise; marked in decipherment.txt
+- 99 words resting on values taken from context in this letter (source `L` in key1761.tsv: 491 vo, 340 so, 667 tion, 306 an, 357 é, 535 ant, 128 mo, 54 g, 87 d, 634 ra, 315 mille, 534 attaqué ...) - blocker: no-key-material; each value is consistent over the letter's repeats, but a context value is a hole under the 19 Nov 2026 rule; both glossed letters in this code (C8 A 63 f° 208, 1761; C8 A 62 image 0345, 1759) are used in full; the script sweep of C8 A 61-64 found no third (anom_sweep_2026-12-24.txt), and about two thirds of those images, the verso of the 1759 letter (image 0346) among them, are not served to scripts (IIIF 404; the original-file route is behind ANOM's proof-of-work page and needs a browser); MAR/G/178 and COL B 113/114 offline
+- About 40 single-use word codes (41 words): 408/451 ("ni en [408] ni [451] dans la colonie"), 339 and 75 ("en [339] une révolution … qui nous arrive en [75]"), 511 ("l'ennemi ce[511] est à notre porte"), 183, 403, 154, 110, 138, 413, 459, 638, 82, 173, 199, 245, 223, 600, 267, 670, 161, 462, 317, 404, 195, 516, 180, 685, 232, 336, 44, 449, 264, 327, 439, 523, 345, 480 - blocker: no-key-material; none occurs in either glossed letter; each occurs once here, in a context that admits several words (retried 24 Dec 2026; a fill from context would stay a hole under the strict rule); the 1761 key is not online
+- 36 words with a C-grade value or a [?] mark (C values 441, 273, 145, 463, 525, 657, 394, 581, 588, 542, 664, 430, 30, 515, 509, 85, 330, 527, 20, 146, 675, 88, 540, 392, 122, 160) - blocker: no-key-material; no occurrence in the two glossed letters to confirm them (515 doi and 85 secours have other homophones there: 369 doi, 409 secours)
+- 28 words with a letter supplied or corrected (single consonants the cipher writes once, endings, "moin[s] qu'il" now that 642 is known to be qu'il, and two encipherer slips checked on the image: "à r-ro-i-s livres", 321 where t is meant, and "nous [16]frons", offrons) - blocker: no-key-material; the groups are clear but the cipher spells or writes otherwise; marked in decipherment.txt
+- 142 (er): the 1759 gloss "espérer" (466 17 142) would make it "rer", against "proposer à" and "milliers" here; left as a context value - blocker: no-key-material
 - The 1761 key itself, COL B 113/114, MAR/G/178 - blocker: needs-physical-access; not digitised
 
 ## Escalation
 
-- [x] siblings: the seven 1761 joint letters listed; C8 A 64 f° 4 opened (clear); inventory search of C8 A 62-65 found C8 A 63 f° 208 with interlinear decipherment, transcribed and aligned. Image-by-image sweep of C8 A 63 (831 images) and 64 (601) not done.
+- [x] siblings: the seven 1761 joint letters listed; C8 A 64 f° 4 opened (clear); inventory search of C8 A 62-65 found C8 A 63 f° 208 with interlinear decipherment, transcribed and aligned. Image sweep by script (24 Dec 2026, this project) of C8 A 61, 62, 63 and 64: every image the IIIF server serves (109, 140, 258 and 171) checked on contact sheets; found Beauharnais 2 Oct 1759 (C8 A 62 image 0345) glossed in the same code, transcribed and aligned (sibling1759_pairs.txt); the rest of the images need a browser.
 - [x] clear-pages: the clear passages of the letter (images 1-5, P.S.) checked: the letter's own clear text, not a decipherment; the margin note says the decipherment went to Accaron and is not filed here.
 - [x] known-keys (24 Dec 2026): every key table in the repository compared with the 97 sibling-attested values (champigny1744's 1744 Windward Islands code, kerlerec1759, tremais1759, vaudreuil1760, montcalm1757w/1758b/1758i, d'Ennery 1765 and all other targets): best 2 of 20, chance; none is this code.
 - [x] known-keys: 1765 Martinique key (C8 A 67 f° 178) tested and ruled out (614 = voisins, values to 800); no other colonial key of 1755-1765 online; MAR/G/178 (1758/1766/1771 keys) offline.
@@ -212,6 +214,40 @@ record is corrected downwards by the strict word rule instead.
   338/409 = 0.826 before the supplied letters and open codes; passing 0.95 needs the 1761 key or several more glossed
   letters of the same code. Next steps: browser sweep of C8 A 63-64 and C8 A 65 for "(chiffrée)" letters with
   interlinear decipherments; MAR/G/178 and COL B 113/114 in the reading room.
+
+## Escalation pass by this project, second run (24 Dec 2026): ANOM image sweep and the 1759 sibling
+
+- **Script route to the ANOM images.** The item manifest (`https://recherche-anom.culture.gouv.fr/ark:/61561/<id>/manifest`)
+  and the IIIF image server (`/iiif/MINISTERES/SEM/C8/C8_A/C8A_0NN//FRANOM23_C8A_0NN_NNNN.jpg/<region>/<size>/0/default.jpg`)
+  answer a script with no Anubis page; everything else on recherche-anom (search, viewer, `/archive/download`) and
+  francearchives.gouv.fr (cookie redirect) needs a browser. robots.txt asks a 5 s crawl delay, which was kept (one
+  request at a time). About two thirds of the images return 404 from the image server ("can't write cache"): those need
+  a browser. historiamexicana.colmex.mx is behind a Cloudflare bot check (needs a browser; not tried here).
+- **Sweep.** 221-px thumbnails of every served image of C8 A 61 (1756-1758; 109 served), C8 A 62 (1759; 140 of about
+  700), C8 A 63 (258 of about 716) and C8 A 64 (171 of about 606), checked on contact sheets for code lines; image lists
+  in `anom_sweep_2026-12-24.txt`. C8 A 61 has no cipher page among them; C8 A 63 and 64 hold no cipher page among the served images other than the known sibling (63, images 0374-0375) and the
+  target (64, images 0001-0005).
+- **Found: C8 A 62 image 0345 (f° 192), Beauharnais, governor general, to the minister, "Martinique 2 8bre 1759".** A
+  clear paragraph, then eight code lines with a contemporary decipherment written above each in a second hand.
+  Transcription and alignment in `sibling1759_pairs.txt`. It is the same code: 29 of the 31 groups it shares with the
+  sibling-attested values agree (614 de, 674 s, 458 la, 490 est, 286 je, 423 le, 218 que, 569 les, 591 vous, 602
+  partie, 272 na, 125 ti, 143 on ...), so the code was the governor's code of the Windward Islands from 1759 at the
+  latest, not a 1761 issue. The verso (image 0346) carries more code lines (they show through) but is not served:
+  needs a browser.
+- **What it changes.** Twelve context-only values are now attested by a gloss of the time (source `L+b` in
+  key1761.tsv): 389 si, 378 no, 234 i, 482 ar, 51 lo, 123 cha, 15 ge, 294 do, 437 mi, 409 secour, 159 cé, 642 qu'il.
+  Two corrections: 576 is *des*, not *nos* (the gloss reads "partie des habitans"; the three places in the reading
+  become "à des [459]s de Saint Eustache", "des spéculations", "à [327] des [264]s"), and 642 is *qu'il*, not
+  *s qu'il* (so "moin[s] qu'il" is now marked). New: 100 *ennemi* ("si l'ennemi"), which gives "l'ennemi ce[511] est
+  à notre porte"; its other occurrence ("pro[?]ennemis[?]") stays doubtful. 142 is left unconfirmed (see Remaining gaps).
+  Strict word count: **206 of 410 cipher words sure (0.502)**, from 186 of 409 (0.455); context 99, doubtful 36,
+  supplied 28, open 41. `docs/_replay.py mercier1761`: reproduces, every difference marked.
+- **Held-out test.** The 1759 letter is fresh material that the key was not built from: of the groups it shares with
+  the key's sibling-attested (`s`) values (31), 29 agree; the two that do not are the second 466 in "m'envoyez" (the gloss does not fit *es*: a slip or a misreading) and "280 52?" for "n'ont" (last digit unclear; 520 is *ment*); of the twelve context values it covers, one (576 nos) was
+  wrong. The key file has been extended after that comparison (576, 642, 100), so those three are not covered by it.
+- **Still short of the read bar.** Passing 0.95 needs the 1761 key or several more glossed letters; the next step is a
+  browser sweep of the unserved images of C8 A 61-64 (Beauharnais 1757-1761 and La Touche/La Rivière 1761), the verso
+  of the 1759 letter first.
 
 ## Maintainer decisions, 24 Dec 2026
 
