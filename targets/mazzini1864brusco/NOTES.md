@@ -1,6 +1,6 @@
 # Catalogue 11058, 11059, 11060, 11061, 11063 and six uncatalogued letters: Giuseppe Mazzini to Vincenzo Brusco Onnis, Maurizio Quadrio and Ergisto Bezzi, 1863-1868
 
-Status: read in part. 79 of 95 cipher words read with nothing supplied; 419 of 475 numbers give the reading's letter
+Status: read in part. 79 of 95 cipher words read with nothing supplied; 419 of 483 numbers give the reading's letter
 (docs/_replay.py). By letter: 11058 read (2/2), 11063 read (5/5), VMMDLXXVII read (3/3), 11060 read (15/16, one
 misprinted number), 11059 read in part (10/13), 11061 read in part (10/13).
 
