@@ -47,6 +47,23 @@ did not compare them with the scan (the library's site shows a bot check).
 The library gives ff. 174r to 217r of chem. 8 to Bülbeck and names no writer for ff. 360v and 370v to 371v. The other cipher of the
 issue, turned capitals on ff. 56r to 58r of chem. 8, is another system and has its own folder, `targets/kassel1606`.
 
+## The source of ff. 114r to 115v: Paracelsus (24 Dec 2026)
+
+Found by Tarruck Wheeler with Claude (comment on pull request #3317, 24 December 2026; text under CC BY 4.0). The maintainers did not
+open the printed texts. No count changes: the places below stay holes until the prints are compared with the scan.
+
+- f. 114r: Archidoxa, book 8, the sixth elixir ("Elixir of Propriety"); Bülbeck adds cinnamon. f. 114v: De renovatione et restauratione,
+  "Primum ens von Mineralibus" and "Primum ens von Gemmis". f. 115r: the same book, "Primum ens von Herbis". f. 115v: Archidoxa, book 5,
+  the arcanum of the first matter and the arcanum of the philosophers' stone.
+- Compared by the finder with the German print (Archidoxa, Strasbourg, Theodosius Rihel; Referenzkorpus Frühneuhochdeutsch F084, f. 37r)
+  for ff. 114v and 115r, and only with the English translation of 1660 for ff. 114r and 115v. The wording is not the same everywhere
+  (sigillo hermetis against luto hermetis), so Bülbeck may have used another edition or a copy.
+- f. 115r lines 9-10, [?dem] [?spissuni]: the print has "liquorem spissum", a thick liquid. The signs give l i q u o r d m, s p i s s u n i:
+  d for e, and ni for m.
+- f. 105r line 1, ρʃ: proposed as the sign for a day and a night, not cipher ("Laß ein [day and night] auf linder werm stehen"). The same pair
+  stands in clear text on f. 118v of 60[8,2.
+- Less sure: f. 115v line 1 flasco; f. 117r line 4, the sign after leimen as the sign for sulphur.
+
 ## What changed after the second review (24 Dec 2026)
 
 The maintainers' second review named the earlier work, three cipher places and clear text on seven pages. Each was checked at the

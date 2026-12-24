@@ -218,9 +218,9 @@
       "verdict": "too short",
       "file": "validation.tsv",
       "model": "es-modern",
-      "tokens": 28,
-      "types": 22,
-      "notes": "PDF p. 21 has 28 cipher tokens (23 confirmed), below docs/_validate.py MIN_TOKENS=40. Independent permutation control in decode.py on the corrected key: concordance 0.9783 for the 22 confirmed code numbers (null 0.4997, z=6.24, p=0.00010) and 0.9473 for all 74 (null 0.5003, z=11.17, p=0.00010)."
+      "tokens": 24,
+      "types": 18,
+      "notes": "PDF p. 21 has 28 cipher tokens, 24 with a value (23 confirmed), below docs/_validate.py MIN_TOKENS=40. Independent permutation control in decode.py on the corrected key: concordance 0.9783 for the 22 confirmed code numbers (null 0.4997, z=6.24, p=0.00010) and 0.9473 for all 74 (null 0.5003, z=11.17, p=0.00010)."
     },
     "provenance": "contributed",
     "credits": [
