@@ -35,7 +35,7 @@ Bayerisches Hauptstaatsarchiv (BayHStA), München, **Gesandtschaft Wien 129**, 3
 |---|---|---|
 | Minute "A S. A. S. E., ce 4 Janvier 1719" | 004-012 left | none between the lines; **its answer, in clear, is in the same volume** |
 | Reply of the Elector Max Emanuel, Munich, 11 January 1719 | 014-017 | in clear, not enciphered |
-| Minute "à S. A. S. E., ce 19 du mois de Janvier 1719, par une Estaphette" | 018 right-024 right (endorsed on 025 left) | none found on 018-025 |
+| Minute "à S. A. S. E., ce 19 du mois de Janvier 1719, par une Estaphette" | 018 right-024 right (endorsed on 025 left) | none between the lines on 018-025; **the clear letter of 11 January (images 014-017, row above) gives the orders that this minute carries out** |
 | Used for the tests only, no reading given | 154, 183; 054, 056, 077, 223, 243 | no gloss seen on these images |
 
 The envoy in Vienna is taken to be Count Törring: the volume is listed under that name in our survey, and the undated minute sends a letter to "Madame de Thering". The minutes are not signed. The rest of the volume was left aside (about 60 more images with glosses or numbers).
@@ -73,7 +73,17 @@ See `reading/minute-19jan1719_en.md`. The envoy is about to ask the Emperor for 
 
 **Second reader.** Another agent, given the numbers and the values of the key (grade C included), without our reading, has the same word, as sure, for every word we count as sure. For the 13 numbers without a value that we had filled in before seeing its answer, it gives the same 13 values, 10 as sure: 51 *ant*, 53 *apres*, 77 *aupres*, 99 *be*, 294 *h*, 365 *lo*, 500 *pouvoir*, 517 *publi*, 553 *ro*, 642 *va*. Each falls in its alphabetical place. These ten are now in `key.tsv` as grade C. The other three, 233 *Espagne*, 518 *pui* and 537 *rai*, and its own 502 *premier* and 112 *bu*, are proposed here only.
 
-**Doubtful places.** 561 (019 right) is perhaps 761, "lui, Prince Eugene". 260 *fau* closes *referendaire*, where 206 *e* is expected; 575 *sen* follows 336 *interet*, where 565 *s* is expected; "l'appui le fort" lacks *plus*: slips of the writer, we think. "Louant sa maison" can be "praising" or "renting" her house. 23 and 77? (018 right) end a passage only partly struck out. 72? "gives you hope of that" and "will not give a second benefice any more": the line first written there, struck out, has "le Pape 722", so 722 may be the Pope; not put in the key. 727 is the intended bride, so one of the two archduchesses. 742, 780, 784, 785, 787 and 789 are open. 780, a woman close to Prince Eugene, makes one think of Countess Batthyány; that is general knowledge, not in the text.
+**Doubtful places.** 561 (019 right) is probably a slip for 761, "lui, Prince Eugene": the image has a clear 5, unlike the 7 of 761 two lines below, but the letter of 11 January has the same sentence with his name (next section). 260 *fau* closes *referendaire*, where 206 *e* is expected; 575 *sen* follows 336 *interet*, where 565 *s* is expected; "l'appui le fort" lacks *plus*: slips of the writer, we think. "Louant sa maison" can be "praising" or "renting" her house. 23 and 77? (018 right) end a passage only partly struck out. 72? "gives you hope of that" and "will not give a second benefice any more": the line first written there, struck out, has "le Pape 722", so 722 may be the Pope; not put in the key. 727 is the intended bride, so one of the two archduchesses. 742 and 785 have a probable name (next section), 784 a proposed one ("Letters of 1719"); 780, 787 and 789 are open. 780, a woman close to Prince Eugene, makes one think of Countess Batthyány; that is general knowledge, not in the text.
+
+**Added on 24 December 2026, after the review of #3435** (suggestions of the maintainers' agent, checked by us against the image and the clear letter). The Elector's letter of 11 January, which the courier had brought, helps with this minute:
+
+| Number | Proposed | Ground |
+|---|---|---|
+| 742 | the Duke of Savoy, **probable** | the letter: "Vous Scauez les intrigues du Duc de Sauoye", then Cardinal Alberoni's proposal; the minute: the secret negotiations of 742 and {Alberoni}, the minister of 742, and "Mr de {St} {Thomas}" |
+| 785 | M. de Nesselrot, **probable, less firm** | the letter: "Mr. de Nesselrot?, par quj j'ay toujours fait faire mes instances aupres de cette Imperatrice"; the minute: 725 will be told "par le Canal de 785 comme auparavant". The name is itself doubtful in our copy of the letter |
+| 561 | 761, Prince Eugene, **probable** | the letter: "Si Mr. le Prince Eugene trouue convenir de faire auertir l'Imperatrice Amalie"; the minute: "si lui 561 trouve convenir de faire avertir aussi 725" |
+
+These come from the context, not from a gloss: they are not in `key.tsv`, and no count changes. The letter of 24 January, the answer to this minute, calls 784 "bien plus seur" than 785 but names neither. On 020 left, line 23, "1391" is **139 and a comma**: every 1 of the line has a dot, the last stroke has none. 139 is *ci* (grade A), so the text is "à celle-ci qu'à un autre"; 121 *celle* is still grade C with the glosses of 1719, so the word stays probable. Counted again with the corrected number and the key of 24 December: 159 of 201, 39 probable, 3 not read, as in the table at the head of this page. The transcription is corrected; the two blind copies are left as made.
 
 Image 025 right begins another draft, almost all in clear ("Je fus hier à l'audience de ..."): the audience itself. It has two numbers. It is copied in `verification/wien131-19jan1719/copies/`, not published as a reading; its continuation was not looked at.
 
@@ -154,7 +164,7 @@ On 24 Dec 2026, for the letters of 1718 and 1719 together, no key or edition fou
 
 ## Remaining gaps
 
-- Minute of 19 January 1719: 39 words that rest on a deduced value or on one copy, three not read, persons 727, 742, 780, 784, 785, 787, 789 - blocker: workable; the minutes that follow it in the volume may name them.
+- Minute of 19 January 1719: 39 words that rest on a deduced value or on one copy, three not read (561 among them: now probable, still counted as not read), persons 727, 780, 784, 787, 789; 742 and 785 have only a probable name - blocker: workable; the minutes that follow it in the volume may name them.
 - Minute of 4 January 1719: 34 words that rest on a deduced value, one not read, persons 757, 727, 728, 733, 736 and 756 - blocker: workable; volume 131 holds many more minutes in this code; the glossed letters of volumes 132 and 133 taken on 24 Dec 2026 do not name them; those of volumes 140 and 143 use another table.
 - Persons and places from 723 on - blocker: workable; only a few carry a gloss, mostly worn; other letters of the volume may name them.
 - 11 words of 1718 not read and 83 that rest on a deduced value - blocker: workable; about 60 more images of the volume carry glossed letters or minutes, not taken at full size.
