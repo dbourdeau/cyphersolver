@@ -40,7 +40,7 @@
    "homophonic",
    "nomenclator"
   ],
-  "summary": "Homophonic substitution with two to five signs for the common letters, word signs (che, como, non, per, et, quello) and a few nulls.",
+  "summary": "Homophonic substitution with two or three signs for most letters, word signs (che, como, non, per, et, quello) and a few nulls.",
   "symbol_kind": "letters and symbols",
   "distinct_symbols": 58,
   "diacritics": {
@@ -129,38 +129,12 @@
    "kind": "key from source",
    "what": "Alphabet rows of the key sheets of cart. 1597 (115) and cart. 1598 (93) looked at on contact sheets: no match seen. A quick look, not a sign-by-sign comparison; about a dozen sideways sheets of cart. 1598 were too small to read.",
    "result": "failed"
-  }
+  },
+  {"date": "2026-12-23", "kind": "transcription", "what": "Maintainers: five doubtful places looked at enlarged on the DECODE image. Row 4, sign 2 changed from CT (u) to Cb (b), so obligar needs no correction: 113 of 127 words, not 112. The other four stay open.", "result": "worked"},
+  {"date": "2026-12-23", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 401 tokens, 52 types, it-cinquecento order 4: reading -2.022 per letter; random keys -4.219 (z 10.1); key annealed onto shuffled ciphertext best -2.676 (mean -2.737, z 16.9); annealer on the real text -2.485. Verdict: pass.", "result": "worked"}
  ],
  "outcome": {
-  "validation": {
-   "date": "2026-12-23",
-   "model": "it-cinquecento",
-   "file": "validation.tsv",
-   "tokens": 401,
-   "types": 52,
-   "tokens_per_type": 7.71,
-   "score": -2.036,
-   "nulls": {
-    "random keys": {
-     "n": 200,
-     "mean": -4.218,
-     "sd": 0.218,
-     "max": -3.703,
-     "z": 10.0,
-     "p": 0.005
-    },
-    "shuffled refit": {
-     "n": 6,
-     "mean": -2.75,
-     "sd": 0.034,
-     "max": -2.701,
-     "z": 20.8,
-     "p": 0.1429
-    }
-   },
-   "power": -2.157,
-   "verdict": "pass"
-  },
+  "validation": {"date": "2026-12-23", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 401, "types": 52, "tokens_per_type": 7.71, "score": -2.022, "nulls": {"random keys": {"n": 200, "mean": -4.219, "sd": 0.218, "max": -3.691, "z": 10.1, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.737, "sd": 0.042, "max": -2.676, "z": 16.9, "p": 0.1429}}, "power": -2.485, "verdict": "pass", "notes": "claimed per-occurrence score -2.022; polyphony 0.0; 14 unread tokens left out; annealer on the real text from random keys reached -2.485"},
   "class": "read in part",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Solved from the signs with a language model; no key sheet or clear copy.",
@@ -168,10 +142,10 @@
   "key_evidence": "The clear words on the leaf (Io non so, me pare habiate a pensar qualche cosa, Questo dico, como per Magnifico domino fu la S.V. informata, sono intrato, saluo) join the deciphered runs into whole sentences; they were not used to find the key.",
   "key_file": "key.tsv",
   "first_break": true,
-  "fraction_read": 0.882,
+  "fraction_read": 0.89,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --check: 112 of 127 cipher words; probable values, supplied and corrected letters and unread signs are holes.",
+  "fraction_read_source": "decode.py --check: 113 of 127 cipher words; probable values, supplied and corrected letters and unread signs are holes.",
   "codes_open": {
    "open": 6,
    "total": 58,
@@ -181,10 +155,7 @@
    "transcription",
    "key recovered"
   ],
-  "verification": [
-   "matched control",
-   "statistical test"
-  ],
+  "verification": ["matched control", "statistical test"],
   "provenance": "contributed",
   "credits": [
    {
@@ -207,7 +178,7 @@
     "detail": "no matching sheet seen in cart. 1597 and 1598; compare Albertoni 97 (DECODE R2853) and the Tranchedino codex"
    },
    {
-    "item": "three letters supplied or corrected",
+    "item": "two letters supplied or corrected",
     "blocker": "illegible",
     "detail": "marked one by one in reading.md"
    },
@@ -228,9 +199,9 @@
     "language": "it",
     "cipher_markup": "**",
     "state": "read in part",
-    "read_share": 0.882,
+    "read_share": 0.89,
     "cipher_words": 127,
-    "holes": 15,
+    "holes": 14,
     "summary": "The writer refused to bind himself to a truce or peace, was told that there was no hope of it, and then saw it concluded all at once. He asks for advice and for secrecy.",
     "reading_review": {
      "grade": "B",

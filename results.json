@@ -14,6 +14,30 @@
    ],
    "rows": [
     {
+     "target": "**An unnamed writer → “la Signoria Vostra”, on a truce or peace**, ASMi Carteggio Visconteo-Sforzesco cart. 1597 no. 157 (DECODE R5457, catalogue 2413; contributed by Mikael Hammarlind, issue #3333)",
+     "date": "undated (15th century in the catalogue)",
+     "landed": "23 Dec 2026",
+     "extent": "read in part, open avenues (113 of 127 cipher words, 89.0 %)",
+     "result": "**Key recovered from ciphertext-only**: geometric signs, mostly two or three to a letter, six word signs and a few nulls. The writer would not bind themselves to a truce, was told that there was no hope of it, then saw it concluded “tuto in uno trato”, and asks for advice and secrecy. Statistical test: pass; the contributor’s held-out test gave 312 of 357 letter signs (not run again here). An AI agent compared samples of the signs with the DECODE image and corrected one; no person is recorded as having done so. Open: six signs in 12 places, three with a proposed value; the writer, the reader and the date. Catalogue 2413 removed.",
+     "where": "[`targets/r5457/`](targets/r5457/) · [write-up](https://cyphersolver.com/r5457.html)"
+    },
+    {
+     "target": "**Ambrosius Mirabalia and the officials of Savona → the dukes of Milan**, letter, postscript, and a slip by another writer in the same key, ASMi Carteggio Visconteo-Sforzesco cart. 1598 nos. 75, 70 and 73 slip (DECODE R5549, R5544, R5547; from catalogue 2645, which stays open; contributed by Mikael Hammarlind, issues #3370, #3408, #3344)",
+     "date": "1 Sept 1478; the postscript and the slip undated",
+     "landed": "23 Dec 2026",
+     "extent": "read in part, open avenues (401 of 442 cipher words, 90.7 %)",
+     "result": "**Key recovered from ciphertext-only**, in the letter alone (296 of 329 cipher words); without change it gives the postscript (67 of 70) and the slip (38 of 43). The enemy is camped round Savona, food may last two months, the soldiers are unpaid, a bombard has broken the castle of San Giorgio, and help is asked by way of Monferrato. Statistical test: pass. An AI agent compared samples of the signs with the DECODE images; no person is recorded as having done so. Open: six signs for persons and things in 18 places (three have a probable value, counted as holes), and letters supplied or corrected.",
+     "where": "[`targets/savona1478/`](targets/savona1478/) · [write-up](https://cyphersolver.com/savona1478.html)"
+    },
+    {
+     "target": "**An agent at Savona → the dukes of Milan, on Battista Fregoso and Genoa**, ASMi Carteggio Visconteo-Sforzesco cart. 1598 no. 73, main leaf (DECODE R5547; from catalogue 2645, which stays open; contributed by Mikael Hammarlind, issue #3344)",
+     "date": "24 Oct 1478 (23 possible)",
+     "landed": "23 Dec 2026",
+     "extent": "read (427 of 443 cipher words, 96.4 %)",
+     "result": "**Key recovered from ciphertext-only**: homophonic signs with signs for doubled letters and for *et*, *che* and *re*. Battista Fregoso has entered Luccoli; a prisoner tells of his pact with Milan; the great bombard Alfonsina is at Genoa; unpaid men flee the castle of San Zorzo; the Abbot of Casanova brings money to stir up Lombardy. Statistical test: pass. An AI agent compared samples of the signs with the DECODE image; no person is recorded as having done so. Open: four signs without a value, the number of Battista’s men, and the day, which a stroke crosses. The slip pasted under the leaf is in another cipher (`savona1478`).",
+     "where": "[`targets/fregoso1478/`](targets/fregoso1478/) · [write-up](https://cyphersolver.com/fregoso1478.html)"
+    },
+    {
      "target": "**La Garde (Walhain) → William of Orange**, six passages in numbers, Koninklijk Huisarchief, The Hague, A 11/XIV C/G-1, WVO 6179 (catalogue 11564; contributed by Jakub Frąckiewicz, PR #3434; no DECODE record in the stored list, live site not queried)",
      "date": "28 Nov 1577",
      "landed": "23 Dec 2026",
@@ -4736,7 +4760,7 @@
      "date": "1607",
      "landed": "13 Oct 2026",
      "extent": "partial",
-     "result": "**Deciphered by George Lasry (with ChatGPT Astra 6 and Anthropic Opus 5.5)**, BnF cipher research, 10 Oct 2026: 2/15 pages transcribed; 2 more in part; 2/15 pages deciphered; 2 more in part. Transcribed passages: 1,145 elements, 1,099 identified. Spot-checked here 13 Oct 2026: confirmed. The remaining eleven pages were transcribed 22 Dec 2026 (Brice Dudout, with Claude, PR #3255) from a text already deciphered at the time and in print; decoded, translation pending.",
+     "result": "**Deciphered by George Lasry (with ChatGPT Astra 6 and Anthropic Opus 5.5)**, BnF cipher research, 10 Oct 2026: 2/15 pages transcribed; 2 more in part; 2/15 pages deciphered; 2 more in part. Transcribed passages: 1,145 elements, 1,099 identified. Spot-checked here 13 Oct 2026: confirmed. The remaining eleven pages were transcribed 22 Dec 2026 (Brice Dudout, with Claude, PR #3255) from a text already deciphered at the time and in print. A second transcription of all 15 pages and English translations of both letters: fauxnatty, 23 Dec 2026 (PR #3411).",
      "where": "[`targets/jeannin1607/`](targets/jeannin1607/) · [write-up](https://cyphersolver.com/jeannin1607.html)"
     },
     {

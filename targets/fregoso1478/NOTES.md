@@ -20,8 +20,8 @@ Letter signs with a few homophones, separate signs for doubled letters (*ll, nn,
 
 ## Transcription doubts
 
-- number (row 4, men with Battista) - read: a clear roman number, perhaps *xv* with a bar; checked: image; left open
-- `xxiiij` (last line) - read: the day, crossed by a stroke; checked: image
+- number (row 4, men with Battista) - read: a clear roman number, perhaps *xv* with a bar; checked: image, decode; the cipher words round it (*cum qualque ... persone*) do not give the number; left open
+- `xxiiij` (last line) - read: the day, crossed by a stroke; checked: image, decode; the letter is later than the night of 22-23 October, when Battista moved on Luccoli, and both 23 and 24 fit
 
 ## Remaining gaps
 

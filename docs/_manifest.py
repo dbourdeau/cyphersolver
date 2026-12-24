@@ -205,6 +205,16 @@ PAGES = [
          blurb='A 63-line cipher letter from Ferdinand, King of Castile, to John II of Aragon (AHP Zaragoza, Colecci&oacute;n Zurita, C_CRAR/000001/0024). The syllabic key was rebuilt from a glossed sibling letter of 1477 in the same file and checked sign by sign against the published tables of Tomokiyo and Garc&iacute;a Larragan, who had published a decipherment of the letter in July 2026. Ferdinand answers Naples&rsquo; offer to hold Roussillon and Cerdagne and objects to the recall of the Count of Cardona from Sardinia. 726 of 764 cipher words are read; 38 holes, mostly the writer&rsquo;s slips.',
          quote='&ldquo;que los dos queden senyores de aquel reyno&rdquo;',
          rights='Archivo Hist&oacute;rico Provincial de Zaragoza, Colecci&oacute;n Zurita, via DARA Arag&oacute;n'),
+    dict(slug='fregoso1478', footer_date='December 2026', label='From Savona on Battista Fregoso 1478', year='24 October 1478', y=1478.81, place='Savona &rarr; the dukes of Milan', st='solved', stt='key from the ciphertext',
+         title='A letter from Savona on Battista Fregoso and Genoa, 1478',
+         blurb='An unnamed agent of Milan at Savona reports that Battista Fregoso has entered Genoa, that the great bombard Alfonsina is coming, and that unpaid men are fleeing the castle of San Zorzo (DECODE R5547). Key recovered from the ciphertext alone; 427 of 443 cipher words. Contributed by Mikael Hammarlind.',
+         quote='&ldquo;Ad Zenoa &egrave; gionta una bombarda grossa quale si chiama Alfonsina&rdquo;',
+         rights='Text only: the image is on DECODE and is linked, not reproduced; transcription, key, reading and translation by Mikael Hammarlind (issue #3344), CC BY 4.0'),
+    dict(slug='savona1478', footer_date='December 2026', label='The castellans of Savona 1478', year='1 September 1478 and later', y=1478.67, place='Savona &rarr; the dukes of Milan', st='partial', stt='key from the ciphertext, in part',
+         title='The castellans of Savona to the dukes of Milan, 1478: three texts in one cipher',
+         blurb='With the enemy camped around them, the officials of Savona tell Milan that food may last two months and that the soldiers are unpaid (DECODE R5549). A postscript (R5544) and a slip by another writer (R5547) are in the same cipher. Key recovered from the ciphertext alone; 401 of 442 cipher words. Contributed by Mikael Hammarlind.',
+         quote='&ldquo;li inimici no perdeno tempo de noi, et la victualia pocha&rdquo;',
+         rights='Text only: the image is on DECODE and is linked, not reproduced; transcription, key, reading and translation by Mikael Hammarlind (issues #3370, #3408 and #3344), CC BY 4.0'),
     dict(slug='mazzinghi1478', label='Mazzinghi to the Medici 1479', year='1478&ndash;79', y=1478.8, place='Rome &rarr; Florence', st='partial', stt='read in part',
          title='Giovanni Mazzinghi and an unsigned writer to the Medici, Rome, January 1478 (1479)',
          blurb='Two bare cipher letters from Rome to the Medici in the winter after the Pazzi conspiracy, the first of them warning of a bull annulling the Church&rsquo;s privileges and of a plot involving two Pistoiese. The key was fitted on the contemporary decipherment of a sibling letter and checked by an independent ciphertext-only break: 268 of 394 cipher words sure by the strict count (68%), the key partial.',
@@ -1909,6 +1919,11 @@ PAGES = [
          blurb='A whole page in cipher from Sienese envoys to the Priori and Capitano del Popolo (Concistoro 2308 fasc. 2 no. 14, DECODE R4802), written while Carlo Malatesta was alive, so before 1429. No filed key fits; the key was recovered from the ciphertext alone, and 58.6% of the 1,495 signs are in words read as sense, 29.2% more in doubtful words.',
          quote='&ldquo;ancora afferma l&rsquo;amico vostro che Carlo [M]alatesti e ogni altro sono in questa medesima gielosia&rdquo;',
          rights='Manuscript images: Archivio di Stato di Siena, Concistoro 2308, via DECODE R4802'),
+    dict(slug='r5457', footer_date='December 2026', label='On this truce or peace, undated', year='undated', y=1450.3, place='Sforza papers, Milan (writer not named)', st='partial', stt='key from the ciphertext, in part',
+         title='An undated letter on &ldquo;this truce or peace&rdquo;, Sforza papers, Milan',
+         blurb='Someone who refused to bind themselves to a truce, and was told that it had no hope, finds it concluded all at once, and asks what to do (DECODE R5457, catalogue 2413). Nobody is named. Key recovered from the ciphertext alone; 113 of 127 cipher words. Contributed by Mikael Hammarlind.',
+         quote='&ldquo;tuto in uno trato se l&rsquo;&egrave; conclusa&rdquo;',
+         rights='Text only: the image is on DECODE and is linked, not reproduced; transcription, key, reading and translation by Mikael Hammarlind (issue #3333), CC BY 4.0'),
     dict(slug='karlsruhe399', footer_date='December 2026', label='Karlsruhe 399, the Miserere', year='15th century (addition)', y=1450, place='Badische Landesbibliothek, Karlsruhe', st='solved', stt='key from the ciphertext',
          title='Karlsruhe 399, f. 229r: the Miserere in a letter swap (15th century)',
          blurb='Seven words added to a manuscript in the fifteenth century, printed by Bernhard Bischoff in 1954 as unread. Eight pairs of letters exchange places (a/h, c/q, d/t, e/i, f/s, g/r, m/n, o/u), and the line is the opening of Psalm 50 in the Vulgate: five words as the key gives them, two with the writer&rsquo;s slips. Contributed by William L. L. Williams V.',
@@ -6196,6 +6211,9 @@ IMAGES['roosevelt1903'] = None
 IMAGES['piccolomini1646'] = None
 IMAGES['claudiamedici1646'] = None
 IMAGES['mazzinghi1478'] = None
+IMAGES['r5457'] = None
+IMAGES['savona1478'] = None
+IMAGES['fregoso1478'] = None
 IMAGES['sarzana1477'] = None
 IMAGES['nicolobologna1472'] = ('nicolobologna1472_cipher.jpg', 'R5528, rows 1-4: Per lettere de miser Theofilo de 18 d[e] questo', 'Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 54, via DECODE R5528 (image I30602)')
 IMAGES['alessandrosforza1452'] = None

@@ -1,6 +1,153 @@
 {
  "_about": "Queue of pending DECODE edits. Add entries via the /writeup skill; build with decode_updates/build.py; set sent:true once edited on DECODE. Brice Dudout agreed on 23 Dec 2026 (issue #3450) that his own transcriptions, keys and readings may go (no images; not geheimschrift1932; breves1610 waits for George Lasry). In shared folders a HOLD that names other people stays until they agree too.",
  "targets": {
+  "r5457": {
+   "writeup": "https://cyphersolver.com/r5457.html",
+   "key": {
+    "file": "targets/r5457/key.tsv",
+    "lang": "IT",
+    "how": "recovered from the ciphertext alone by Mikael Hammarlind (issue #3333); the values quella (qa) and q (V.) are proposals of the maintainers and quale (q-a) of the contributor, not part of the key"
+   },
+   "cite": "Mikael Hammarlind, issue #3333 of dbourdeau/cyphersolver (23 Dec 2026), CC BY 4.0.",
+   "hold": "HOLD: contributed work (Mikael Hammarlind, issue #3333, CC BY 4.0). Do not send the transcription, key or reading until the contributor agrees to DECODE use; metadata corrections may go.",
+   "fields": {},
+   "records": {
+    "R5457": {
+     "decode_status": "N/A",
+     "proposed": "Partially decrypted",
+     "fields": {
+      "plaintext_lang": "Italian",
+      "cleartext_lang": "Italian"
+     },
+     "note": "Undated letter on a truce or peace; writer, reader and place not named. The year 1450 on the record is a placeholder. 113 of 127 cipher words. Six signs open; words in braces in the reading are proposed values, not read.",
+     "reading": [
+      {
+       "file": "targets/r5457/reading.md"
+      },
+      {
+       "file": "targets/r5457/translation.md"
+      }
+     ],
+     "sent": false,
+     "transcription": [
+      "targets/r5457/r5457_signs.txt"
+     ]
+    }
+   },
+   "note": "Written up 23 Dec 2026. Metadata may go; transcription, key and reading held."
+  },
+  "savona1478": {
+   "writeup": "https://cyphersolver.com/savona1478.html",
+   "key": {
+    "file": "targets/savona1478/key.tsv",
+    "lang": "IT",
+    "how": "recovered from R5549 alone by Mikael Hammarlind (issue #3370)"
+   },
+   "cite": "Mikael Hammarlind, issues #3370, #3408 and #3344 of dbourdeau/cyphersolver (23 Dec 2026), CC BY 4.0.",
+   "hold": "HOLD: contributed work (Mikael Hammarlind, issues #3370, #3408 and #3344, CC BY 4.0). Do not send the transcription, key or reading until the contributor agrees to DECODE use; metadata corrections may go.",
+   "fields": {},
+   "records": {
+    "R5549": {
+     "decode_status": "N/A",
+     "proposed": "Partially decrypted",
+     "fields": {
+      "start_year": "1478",
+      "start_month": "9",
+      "start_day": "1",
+      "end_year": "1478",
+      "origin_city": "Savona",
+      "sender": "Ambrosius Mirabalia, castellan, and the other officials of Savona",
+      "receiver": "The dukes of Milan (inferred)",
+      "plaintext_lang": "Italian"
+     },
+     "note": "Ambrosius Mirabalia, castellan, and the other officials of Savona to the dukes of Milan (inferred from the address), 1 September 1478. 296 of 329 cipher words. Same cipher as R5544 and the slip pasted under R5547.",
+     "reading": [
+      {
+       "file": "targets/savona1478/reading.md",
+       "section": "## R5549"
+      },
+      {
+       "file": "targets/savona1478/translation.md",
+       "section": "## R5549"
+      }
+     ],
+     "sent": false,
+     "transcription": [
+      "targets/savona1478/r5549_signs.txt"
+     ]
+    },
+    "R5544": {
+     "decode_status": "N/A",
+     "proposed": "Decrypted",
+     "fields": {
+      "sender": "Ambrosius (Mirabalia, by the signature of R5549)",
+      "receiver": "The dukes of Milan (inferred)",
+      "plaintext_lang": "Italian"
+     },
+     "note": "Undated postscript (Data ut in litteris) signed Ambrosius, in the cipher and the hand of R5549 (Savona, 1 September 1478). 67 of 70 cipher words with the key of R5549, no value changed.",
+     "reading": [
+      {
+       "file": "targets/savona1478/reading.md",
+       "section": "## R5544"
+      },
+      {
+       "file": "targets/savona1478/translation.md",
+       "section": "## R5544"
+      }
+     ],
+     "sent": false,
+     "transcription": [
+      "targets/savona1478/r5544_signs.txt"
+     ]
+    }
+   },
+   "note": "Written up 23 Dec 2026. Metadata may go; transcription, key and reading held. R5547 (the slip) is queued under fregoso1478."
+  },
+  "fregoso1478": {
+   "writeup": "https://cyphersolver.com/fregoso1478.html",
+   "key": {
+    "file": "targets/fregoso1478/key.tsv",
+    "lang": "IT",
+    "how": "recovered from the ciphertext alone by Mikael Hammarlind (issue #3344); the slip is in another key, targets/savona1478/key.tsv"
+   },
+   "cite": "Mikael Hammarlind, issue #3344 of dbourdeau/cyphersolver (23 Dec 2026), CC BY 4.0.",
+   "hold": "HOLD: contributed work (Mikael Hammarlind, issue #3344, CC BY 4.0). Do not send the transcription, key or reading until the contributor agrees to DECODE use; metadata corrections may go.",
+   "fields": {},
+   "records": {
+    "R5547": {
+     "decode_status": "N/A",
+     "proposed": "Partially decrypted",
+     "fields": {
+      "start_year": "1478",
+      "start_month": "10",
+      "start_day": "24",
+      "end_year": "1478",
+      "origin_city": "Savona",
+      "receiver": "The dukes of Milan (inferred)",
+      "plaintext_lang": "Italian"
+     },
+     "note": "Two texts in two ciphers. Main leaf: an unnamed agent at Savona to the dukes of Milan (inferred from the address), 24 October 1478 (a stroke crosses the day; 23 is possible), 427 of 443 cipher words. The slip pasted below it, by a writer named Andreas, undated, is in the cipher of R5549 and R5544: 38 of 43 cipher words (key: targets/savona1478/key.tsv).",
+     "reading": [
+      {
+       "file": "targets/fregoso1478/reading.md"
+      },
+      {
+       "file": "targets/fregoso1478/translation.md"
+      },
+      {
+       "file": "targets/savona1478/reading.md",
+       "section": "## SLIP"
+      }
+     ],
+     "sent": false,
+     "transcription": [
+      "targets/fregoso1478/r5547_signs.txt",
+      "targets/savona1478/slip_signs.txt"
+     ]
+    }
+   },
+   "note": "Written up 23 Dec 2026. Metadata may go; transcription, key and reading held."
+  },
   "limantour1898": {
    "writeup": "https://cyphersolver.com/limantour1898.html",
    "skip": "Not on DECODE (CEHM-Carso, Mexico): a public search found no record for Limantour, Reyes or CDLIV, so there is no record to edit.",

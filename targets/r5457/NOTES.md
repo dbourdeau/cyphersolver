@@ -1,14 +1,14 @@
 # Letter on a truce or peace, undated (ASMi cart. 1597 no. 157; DECODE R5457, catalogue 2413)
 
-Status: read in part, open avenues (112 of 127 cipher words, 88.2 %)
+Status: read in part, open avenues (113 of 127 cipher words, 89.0 %)
 
 ## Document
 
-One leaf, 414 signs in 127 cipher words, 15 holes, with clear Italian words between the runs. Writer, place and date are not known; the 1450 of DECODE is a placeholder. The writer speaks to *la S.V.*, was asked to bind himself to a truce, and says that it was concluded all at once.
+One leaf, 414 signs in 127 cipher words, 14 holes, with clear Italian words between the runs. Writer, place and date are not known; the 1450 of DECODE is a placeholder. The writer speaks to *la S.V.*, was asked to bind himself to a truce, and says that it was concluded all at once.
 
 ## Cipher
 
-Letter signs with two to five homophones for the common letters, signs for *che*, *como*, *non*, *per*, *et* and *quello*, and a few nulls. `key.tsv` has the values. The nulls are inferred from the sense.
+Letter signs with two or three signs for all but two of the letters, signs for *che*, *como*, *non*, *per*, *et* and *quello*, and a few nulls. `key.tsv` has the values. The nulls are inferred from the sense.
 
 Six signs are open, and three of them have a probable value, counted as holes:
 
@@ -18,14 +18,22 @@ Six signs are open, and three of them have a probable value, counted as holes:
 
 ## Test
 
-`python docs/_validate.py r5457` (401 read signs, 52 types, it-cinquecento: key -2.036 a letter, random keys -4.218, z 10.0; key fitted to shuffled text -2.701 at best): **pass**. `python targets/r5457/decode.py --check` reproduces the decryptions, checks that every departure of the reading from the key is marked, and prints the counts.
+`python docs/_validate.py r5457` (401 read signs, 52 types, it-cinquecento: key -2.022 a letter, random keys -4.219, z 10.1; key fitted to shuffled text -2.676 at best): **pass**. `python targets/r5457/decode.py --check` reproduces the decryptions, checks that every departure of the reading from the key is marked, and prints the counts.
 
 The contributor's held-out test gives 312 of 357 letter signs in agreement (87 %), and none of 8,000 shuffled keys reached the real score. It was not run again here.
+
+## Transcription doubts
+
+- `Cb` (row 4, *obligar*) - read: b; checked: image, decode; the contributor's list had CT (u). Enlarged, the sign is c with a plain tail, as in *debea* (row 7); the CT signs of rows 1 and 3 have a second stroke below the tail. Changed on 23 December 2026, so the word needs no correction (113 words read, not 112).
+- `?` (row 8, *desidero*) - read: open; checked: image, decode; a blot covers all but a stem, a short bar and a dot. The word needs r.
+- `+` (row 9, *stato*) - read: c by the key, t in the word; checked: image, decode; a cross with a very short left arm, so it may be the dotted t with its dot run into the stroke. Kept as a hole.
+- `V.` (row 12, *uela*) - read: open; checked: image, decode; v with a dot below, clear on the leaf. q is a proposal.
+- `q-a` (row 5) and `qa` (rows 7, 9, 11, 12) - read: open; checked: image, decode; only the sign of row 5 has a bar, so they are two signs.
 
 ## Remaining gaps
 
 - Six open signs, 12 places - blocker: workable; no key sheet with these signs has been found.
-- Three letters supplied or corrected (*obligar*, *desidero*, *stato*) - blocker: illegible; clerk's slips.
+- Two letters supplied or corrected (*desidero*, *stato*) - blocker: illegible; a blot, and a sign that may be a clerk's slip.
 - One AI-assisted reader - blocker: workable; a blind second transcription.
 
 ## Open avenues
