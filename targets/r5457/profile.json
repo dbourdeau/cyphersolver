@@ -1,0 +1,246 @@
+{
+ "schema_version": 1,
+ "target": "r5457",
+ "title": "Letter on a truce or peace, undated, Sforza chancery (ASMi cart. 1597 no. 157, DECODE R5457, catalogue 2413), key recovered from the ciphertext (contributed)",
+ "documents": [
+  {
+   "id": "r5457",
+   "read": "read in part",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, Potenze sovrane, Cancelleria segreta, Chiavi e cifrari, cart. 1597, no. 157 (DECODE R5457)",
+   "year": "unknown",
+   "date": "undated; DECODE's 1450 is a placeholder",
+   "country": "Italy",
+   "route": "an unnamed writer -> a person addressed as Vostra Signoria",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment found on or with the leaf."
+   },
+   "length": {
+    "tokens": 414,
+    "distinct": 58,
+    "unit": "symbols",
+    "measured": true,
+    "file": "r5457_signs.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DECODE R5457 image; sign list by Mikael Hammarlind with an AI assistant",
+    "image_quality": "good",
+    "notes": "The contributor looked at the image again after the solution; the maintainers compared zoomed samples, not every sign. No blind second transcription."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Homophonic substitution with two to five signs for the common letters, word signs (che, como, non, per, et, quello) and a few nulls.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 58,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "unknown",
+  "word_division": "none",
+  "notes": "Three signs with a barred or raised q are open; two have a probable value."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "where": "DECODE records without a decipherment (status N/A); no reading in this repository's targets and issues, the AI Decipherment Register (HCPortal, copy of 23 Dec 2026) or, by the contributor's report, Tomokiyo's Cryptiana and phrase searches. Cerioni (1970) edits keys and was not seen.",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Mikael Hammarlind directed the work and sent it (issue #3333). No person is recorded as having compared the signs with the image.",
+  "tools": [
+   "decode.py (this folder)",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "Claude (Anthropic), version not stated, for Mikael Hammarlind",
+   "Claude Opus 5.6 (claude-opus-5-6): the maintainers' review and filing"
+  ],
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Mikael Hammarlind: one leaf, corrected on the image after the solution.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "solver",
+   "what": "Letters solved from the ciphertext with an Italian letter model, no crib and no key.",
+   "result": "worked",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "what": "Contributor's held-out test: 312 of 357 letter signs (87 %) agree; none of 8,000 shuffled keys reached the real score (as reported, not run again).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Maintainers: zoomed samples compared with the DECODE image; decode.py --check reproduces the decryption. q with a raised a proposed as quella, the polite address; counted as a hole.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "docs/_validate.py: 401 read signs, 52 types; key -2.036 a letter, random keys -4.218 (z 10.0), shuffled refit -2.750 (best -2.701). Verdict: pass.",
+   "result": "worked",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "key from source",
+   "what": "Alphabet rows of the key sheets of cart. 1597 (115) and cart. 1598 (93) looked at on contact sheets: no match seen. A quick look, not a sign-by-sign comparison; about a dozen sideways sheets of cart. 1598 were too small to read.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-23",
+   "model": "it-cinquecento",
+   "file": "validation.tsv",
+   "tokens": 401,
+   "types": 52,
+   "tokens_per_type": 7.71,
+   "score": -2.036,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -4.218,
+     "sd": 0.218,
+     "max": -3.703,
+     "z": 10.0,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.75,
+     "sd": 0.034,
+     "max": -2.701,
+     "z": 20.8,
+     "p": 0.1429
+    }
+   },
+   "power": -2.157,
+   "verdict": "pass"
+  },
+  "class": "read in part",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Solved from the signs with a language model; no key sheet or clear copy.",
+  "key": "partial",
+  "key_evidence": "The clear words on the leaf (Io non so, me pare habiate a pensar qualche cosa, Questo dico, como per Magnifico domino fu la S.V. informata, sono intrato, saluo) join the deciphered runs into whole sentences; they were not used to find the key.",
+  "key_file": "key.tsv",
+  "first_break": true,
+  "fraction_read": 0.882,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 112 of 127 cipher words; probable values, supplied and corrected letters and unread signs are holes.",
+  "codes_open": {
+   "open": 6,
+   "total": 58,
+   "tokens_open": 12
+  },
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "matched control",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "hammarlind",
+    "role": "solution",
+    "date": "2026-12-23",
+    "note": "Sign list, key, reading and translation (issue #3333), with Claude"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-11-07",
+    "note": "Catalogue entry 2413."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "six open signs; q with a raised a (quella?), v with a dot (q?) and barred q with a raised a (quale?) have a probable value",
+    "blocker": "workable",
+    "detail": "no matching sheet seen in cart. 1597 and 1598; compare Albertoni 97 (DECODE R2853) and the Tranchedino codex"
+   },
+   {
+    "item": "three letters supplied or corrected",
+    "blocker": "illegible",
+    "detail": "marked one by one in reading.md"
+   },
+   {
+    "item": "one sign list for each text, made and corrected by one AI-assisted reader",
+    "blocker": "workable",
+    "detail": "a blind second transcription"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "r5457",
+    "label": "Letter on a truce or peace",
+    "transcription": "r5457_signs.txt",
+    "decryption": "r5457_decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "cipher_markup": "**",
+    "state": "read in part",
+    "read_share": 0.882,
+    "cipher_words": 127,
+    "holes": 15,
+    "summary": "The writer refused to bind himself to a truce or peace, was told that there was no hope of it, and then saw it concluded all at once. He asks for advice and for secrecy.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3333 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "The deciphered runs and the clear words make connected Italian sentences. The names of the persons and the end of the last sentence are open."
+    }
+   }
+  ],
+  "notes": "Writer, place and year are not known."
+ }
+}
