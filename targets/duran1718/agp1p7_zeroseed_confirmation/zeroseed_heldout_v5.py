@@ -1,11 +1,32 @@
-import os, re, json, math, random, time
-import numpy as np
-from collections import Counter
+"""Zero-seed 3-fold held-out solver (v5: linear codebook position + character LM) for targets/duran1718.
+
+Uses only relative repository paths:
+  - ../ciphertext.tsv and ../key_ciphertext_only.tsv (or ../key.tsv)
+  - ../../../lang/lexicons/es.json.gz for generic Spanish character n-grams
+Zero hardcoded local paths and zero domain-specific vocabulary.
+"""
+import gzip
+import json
+import math
+import os
+import random
+import re
+import time
+from collections import Counter, defaultdict
 from concurrent.futures import ProcessPoolExecutor
+from pathlib import Path
 
-SCRATCH = r"C:\Users\agp1p\.gemini\antigravity\brain\71da382a-6e97-411a-9c21-a5a36d18b095\scratch\decode_179\target_355"
+import numpy as np
 
-# Lean 100% generic Spanish 1-letter + 2-letter CV/VC syllabary + top 6 universal 3-4 letter Spanish syllables
+HERE = Path(__file__).resolve().parent
+TARGET_DIR = HERE.parent
+REPO_ROOT = TARGET_DIR.parent.parent
+ES_LEXICON = REPO_ROOT / "lang" / "lexicons" / "es.json.gz"
+
+ALPH = "abcdefghijklmnopqrstuvwxyz"
+C2I = {c: i for i, c in enumerate(ALPH)}
+
+# Lean 100% generic Spanish 1-letter + 2-letter CV/VC syllabary + common 3-4 letter Spanish syllables
 VOCAB = sorted(set([
     "a","b","c","d","e","f","g","h","i","l","m","n","o","p","q","r","s","t","u","y",
     "al","an","ar","as",
@@ -56,42 +77,90 @@ for u in range(V_SIZE):
         elif VOCAB_R1[u] == VOCAB_R1[v] and VOCAB[u] > VOCAB[v]:
             INV_MAT[u][v] = 0.20
 
-def get_es_unigram():
-    raw = open(os.path.join(SCRATCH, "don_quijote.txt"), encoding="utf-8", errors="ignore").read()
-    s = raw.find("En un lugar de la Mancha")
-    e = raw.find("End of the Project Gutenberg")
-    raw = raw[s:e if e != -1 else len(raw)]
+
+def normalize_es(text):
     trans = str.maketrans("áéíóúüñÁÉÍÓÚÜÑ", "aeiouunaeiouun")
-    clean = re.sub(r"[^a-z]", "", raw.translate(trans).lower())
-    cnt = Counter(clean)
-    tot = sum(cnt.values())
-    return [max(1e-5, cnt.get(chr(97 + i), 0) / tot) for i in range(26)]
+    return re.sub(r"[^a-z]", "", text.translate(trans).lower())
+
+
+def find_key_path(target_dir=TARGET_DIR):
+    for name in ("key_ciphertext_only.tsv", "key.tsv"):
+        p = target_dir / name
+        if p.exists():
+            return p
+    raise FileNotFoundError(f"Neither key_ciphertext_only.tsv nor key.tsv found in {target_dir}")
+
+
+def load_data(target_dir=TARGET_DIR):
+    pages = defaultdict(list)
+    with open(target_dir / "ciphertext.tsv", encoding="utf-8-sig") as f:
+        for line in f:
+            line = line.strip()
+            if not line or line.startswith("#") or line.startswith("folio\t"):
+                continue
+            parts = line.split("\t")
+            if len(parts) >= 4 and parts[3].isdigit():
+                pages[parts[0]].append(int(parts[3]))
+    orig_key = {}
+    with open(find_key_path(target_dir), encoding="utf-8-sig") as f:
+        for line in f:
+            line = line.strip()
+            if not line or line.startswith("#") or line.startswith("code\t"):
+                continue
+            c, v, _n, _fl = line.split("\t")
+            orig_key[int(c)] = "" if v == "(empty)" else normalize_es(v)
+    return {"pages": dict(pages), "orig_key": orig_key}
+
+
+def build_es_lm4(lexicon_path=ES_LEXICON):
+    with gzip.open(lexicon_path, "rt", encoding="utf-8") as fh:
+        lex = json.load(fh)
+    c4 = np.zeros(26**4, dtype=np.float64)
+    c3 = np.zeros(26**3, dtype=np.float64)
+    c2 = np.zeros(26**2, dtype=np.float64)
+    c1 = np.zeros(26, dtype=np.float64)
+    for w, cnt in lex.items():
+        wn = normalize_es(w)
+        if not wn:
+            continue
+        arr = [C2I[c] for c in wn]
+        for a in arr:
+            c1[a] += cnt
+        for i in range(len(arr) - 1):
+            c2[arr[i] * 26 + arr[i + 1]] += cnt
+        for i in range(len(arr) - 2):
+            c3[(arr[i] * 26 + arr[i + 1]) * 26 + arr[i + 2]] += cnt
+        for i in range(len(arr) - 3):
+            c4[((arr[i] * 26 + arr[i + 1]) * 26 + arr[i + 2]) * 26 + arr[i + 3]] += cnt
+    es_uni = [max(1e-5, float(c1[i]) / float(c1.sum())) for i in range(26)]
+    p1 = (c1 + 1.0) / (c1.sum() + 26.0)
+    p2 = (c2.reshape(26, 26) + 0.5 * p1[None, :]) / (c2.reshape(26, 26).sum(axis=1, keepdims=True) + 0.5)
+    p3 = (c3.reshape(26**2, 26) + 0.5 * np.tile(p2, (26, 1))) / (c3.reshape(26**2, 26).sum(axis=1, keepdims=True) + 0.5)
+    p4 = (c4.reshape(26**3, 26) + 0.5 * np.tile(p3, (26, 1))) / (c4.reshape(26**3, 26).sum(axis=1, keepdims=True) + 0.5)
+    lm4 = np.log(p4).reshape(26**4).astype(np.float32)
+    return es_uni, lm4
+
 
 _LM4 = None
-_LM5 = None
 _ES_UNI = None
 
-def _init_worker(es_uni):
-    global _LM4, _LM5, _ES_UNI
-    _LM4 = np.load(os.path.join(SCRATCH, "es_lm4_interp.npy"), mmap_mode="r")
-    _LM5 = np.load(os.path.join(SCRATCH, "es_lm5_interp.npy"), mmap_mode="r")
+
+def _init_worker(es_uni, lm4):
+    global _LM4, _ES_UNI
+    _LM4 = lm4
     _ES_UNI = es_uni
 
-def score_span_5g(chars, lm4, lm5):
+
+def score_span_4g(chars, lm4):
     L = len(chars)
-    if L >= 5:
+    if L >= 4:
         tot = 0.0
-        c0, c1, c2, c3 = chars[0], chars[1], chars[2], chars[3]
-        idx = ((c0 * 26 + c1) * 26 + c2) * 26 + c3
-        for k in range(4, L):
-            c4 = chars[k]
-            tot += float(lm5[idx * 26 + c4])
-            idx = ((idx % 17576) * 26) + c4
-        return tot, L - 4
-    elif L == 4:
-        idx = ((chars[0] * 26 + chars[1]) * 26 + chars[2]) * 26 + chars[3]
-        return float(lm4[idx]), 1
+        for i in range(L - 3):
+            idx = ((chars[i] * 26 + chars[i + 1]) * 26 + chars[i + 2]) * 26 + chars[i + 3]
+            tot += float(lm4[idx])
+        return tot, L - 3
     return 0.0, 0
+
 
 def kl_div(cc, tot_c, es_uni):
     if tot_c <= 0:
@@ -105,22 +174,21 @@ def kl_div(cc, tot_c, es_uni):
             kl += p * math.log(p / es_uni[i])
     return kl
 
+
 def run_chain(args):
     chain_id, seed, train_spans, active_codes, code_freqs, steps, lam_mono, lam_gap, lam_lin, lam_kl, max_nulls = args
-    lm4, lm5, es_uni = _LM4, _LM5, _ES_UNI
+    lm4, es_uni = _LM4, _ES_UNI
     rng = random.Random(seed)
     M = len(active_codes)
     max_code = max(active_codes)
     min_code = min(active_codes)
     span_code = max(1.0, float(max_code - min_code))
-    norm_pos = [(c - min_code) / span_code for c in active_codes]  # in [0, 1]
+    norm_pos = [(c - min_code) / span_code for c in active_codes]
 
-    # Precompute linear codebook position penalty: |norm_pos[i] - r1(v)/19.0|
-    # (100% generic for ANY 1-part alphabetical codebook; 'h' exempt since h can sit at 7 or end)
     LIN_PEN = [[0.0] * V_SIZE for _ in range(M)]
     for i in range(M):
         for v in range(V_SIZE):
-            if VOCAB[v][0] == 'h':
+            if VOCAB[v][0] == "h":
                 LIN_PEN[i][v] = 0.0
             else:
                 diff = abs(norm_pos[i] - (VOCAB_R1[v] / 19.0))
@@ -152,17 +220,17 @@ def run_chain(args):
             v = assign[cidx]
             if v >= 0:
                 chars.extend(VOCAB_CHARS[v])
-        return score_span_5g(chars, lm4, lm5)
+        return score_span_4g(chars, lm4)
 
     n_sp = len(train_spans)
-    sp_c5 = [0.0] * n_sp
-    sp_n5 = [0] * n_sp
-    tot_c5 = 0.0
-    tot_n5 = 0
+    sp_c4 = [0.0] * n_sp
+    sp_n4 = [0] * n_sp
+    tot_c4 = 0.0
+    tot_n4 = 0
     for si in range(n_sp):
-        c5, n5 = eval_span(si)
-        sp_c5[si], sp_n5[si] = c5, n5
-        tot_c5 += c5; tot_n5 += n5
+        c4, n4 = eval_span(si)
+        sp_c4[si], sp_n4[si] = c4, n4
+        tot_c4 += c4; tot_n4 += n4
 
     cc = [0] * 26
     tot_c = 0
@@ -181,7 +249,8 @@ def run_chain(args):
     inv_sum = 0.0
     for i in range(M):
         vi = assign[i]
-        if vi < 0: continue
+        if vi < 0:
+            continue
         row = INV_MAT[vi]
         for j in range(i + 1, M):
             vj = assign[j]
@@ -191,7 +260,8 @@ def run_chain(args):
     gap_pen = 0
     for i in range(M):
         vi = assign[i]
-        if vi < 0: continue
+        if vi < 0:
+            continue
         for j in close_pairs[i]:
             if j > i:
                 vj = assign[j]
@@ -201,11 +271,11 @@ def run_chain(args):
     norm_pairs = M * (M - 1) / 2.0
     norm_close = max(1, sum(len(x) for x in close_pairs) // 2)
 
-    def calc_obj(c5, n5, inv, gp, lsum, nn, kl):
-        return (c5 / max(1, n5)) - lam_mono * (inv / norm_pairs) - lam_gap * (gp / norm_close) - lam_lin * (lsum / M) - lam_kl * kl - 0.06 * (nn / M)
+    def calc_obj(c4, n4, inv, gp, lsum, nn, kl):
+        return (c4 / max(1, n4)) - lam_mono * (inv / norm_pairs) - lam_gap * (gp / norm_close) - lam_lin * (lsum / M) - lam_kl * kl - 0.06 * (nn / M)
 
     cur_kl = kl_div(cc, tot_c, es_uni)
-    cur_obj = calc_obj(tot_c5, tot_n5, inv_sum, gap_pen, lin_sum, n_nulls, cur_kl)
+    cur_obj = calc_obj(tot_c4, tot_n4, inv_sum, gap_pen, lin_sum, n_nulls, cur_kl)
     best_obj = cur_obj
     best_assign = assign[:]
 
@@ -214,24 +284,29 @@ def run_chain(args):
     log_ratio = math.log(T1 / T0)
 
     def inv_contrib(idx, val):
-        if val < 0: return 0.0
+        if val < 0:
+            return 0.0
         s = 0.0
         for k in range(idx):
             vk = assign[k]
-            if vk >= 0: s += INV_MAT[vk][val]
+            if vk >= 0:
+                s += INV_MAT[vk][val]
         row = INV_MAT[val]
         for k in range(idx + 1, M):
             vk = assign[k]
-            if vk >= 0: s += row[vk]
+            if vk >= 0:
+                s += row[vk]
         return s
 
     def gap_contrib(idx, val):
-        if val < 0: return 0
+        if val < 0:
+            return 0
         g = 0
         row = DIFF_R1[val]
         for nb in close_pairs[idx]:
             vnb = assign[nb]
-            if vnb >= 0 and row[vnb]: g += 1
+            if vnb >= 0 and row[vnb]:
+                g += 1
         return g
 
     def update_cc(v_old, v_new, freq, sign=1):
@@ -260,16 +335,21 @@ def run_chain(args):
                 j = i + d if i + d < M else i - d
             else:
                 j = rng.randrange(M)
-            if i == j: continue
-            if i > j: i, j = j, i
+            if i == j:
+                continue
+            if i > j:
+                i, j = j, i
             vi, vj = assign[i], assign[j]
-            if vi == vj: continue
+            if vi == vj:
+                continue
 
             old_inv = inv_contrib(i, vi) + inv_contrib(j, vj)
-            if vi >= 0 and vj >= 0: old_inv -= INV_MAT[vi][vj]
+            if vi >= 0 and vj >= 0:
+                old_inv -= INV_MAT[vi][vj]
             old_gap = gap_contrib(i, vi) + gap_contrib(j, vj)
             is_close = (j in close_pairs[i])
-            if is_close and vi >= 0 and vj >= 0 and DIFF_R1[vi][vj]: old_gap -= 1
+            if is_close and vi >= 0 and vj >= 0 and DIFF_R1[vi][vj]:
+                old_gap -= 1
             old_lin = (LIN_PEN[i][vi] if vi >= 0 else 0.0) + (LIN_PEN[j][vj] if vj >= 0 else 0.0)
 
             assign[i], assign[j] = vj, vi
@@ -278,29 +358,31 @@ def run_chain(args):
             new_kl = kl_div(cc, tot_c, es_uni)
 
             new_inv = inv_contrib(i, vj) + inv_contrib(j, vi)
-            if vi >= 0 and vj >= 0: new_inv -= INV_MAT[vj][vi]
+            if vi >= 0 and vj >= 0:
+                new_inv -= INV_MAT[vj][vi]
             new_gap = gap_contrib(i, vj) + gap_contrib(j, vi)
-            if is_close and vi >= 0 and vj >= 0 and DIFF_R1[vj][vi]: new_gap -= 1
+            if is_close and vi >= 0 and vj >= 0 and DIFF_R1[vj][vi]:
+                new_gap -= 1
             new_lin = (LIN_PEN[i][vj] if vj >= 0 else 0.0) + (LIN_PEN[j][vi] if vi >= 0 else 0.0)
 
             affected = set(code_spans[i]) | set(code_spans[j])
-            dc5 = 0.0; dn5 = 0
+            dc4 = 0.0; dn4 = 0
             new_vals = []
             for si in affected:
-                c5, n5 = eval_span(si)
-                dc5 += c5 - sp_c5[si]; dn5 += n5 - sp_n5[si]
-                new_vals.append((si, c5, n5))
+                c4, n4 = eval_span(si)
+                dc4 += c4 - sp_c4[si]; dn4 += n4 - sp_n4[si]
+                new_vals.append((si, c4, n4))
 
-            nc5 = tot_c5 + dc5; nn5 = tot_n5 + dn5
+            nc4 = tot_c4 + dc4; nn4 = tot_n4 + dn4
             ninv = inv_sum + (new_inv - old_inv)
             ngp = gap_pen + (new_gap - old_gap)
             nlin = lin_sum + (new_lin - old_lin)
-            new_obj = calc_obj(nc5, nn5, ninv, ngp, nlin, n_nulls, new_kl)
+            new_obj = calc_obj(nc4, nn4, ninv, ngp, nlin, n_nulls, new_kl)
             delta = new_obj - cur_obj
             if delta >= 0.0 or rng.random() < math.exp(delta / T):
-                tot_c5, tot_n5, inv_sum, gap_pen, lin_sum, cur_kl, cur_obj = nc5, nn5, ninv, ngp, nlin, new_kl, new_obj
-                for si, c5, n5 in new_vals:
-                    sp_c5[si], sp_n5[si] = c5, n5
+                tot_c4, tot_n4, inv_sum, gap_pen, lin_sum, cur_kl, cur_obj = nc4, nn4, ninv, ngp, nlin, new_kl, new_obj
+                for si, c4, n4 in new_vals:
+                    sp_c4[si], sp_n4[si] = c4, n4
                 if cur_obj > best_obj:
                     best_obj = cur_obj
                     best_assign = assign[:]
@@ -335,25 +417,27 @@ def run_chain(args):
             new_n_nulls = n_nulls + (1 if new_v < 0 else 0) - (1 if old_v < 0 else 0)
 
             affected = code_spans[i]
-            dc5 = 0.0; dn5 = 0
+            dc4 = 0.0; dn4 = 0
             new_vals = []
             for si in affected:
-                c5, n5 = eval_span(si)
-                dc5 += c5 - sp_c5[si]; dn5 += n5 - sp_n5[si]
-                new_vals.append((si, c5, n5))
+                c4, n4 = eval_span(si)
+                dc4 += c4 - sp_c4[si]; dn4 += n4 - sp_n4[si]
+                new_vals.append((si, c4, n4))
 
-            nc5 = tot_c5 + dc5; nn5 = tot_n5 + dn5
+            nc4 = tot_c4 + dc4; nn4 = tot_n4 + dn4
             ninv = inv_sum + (new_inv - old_inv)
             ngp = gap_pen + (new_gap - old_gap)
             nlin = lin_sum + (new_lin - old_lin)
-            new_obj = calc_obj(nc5, nn5, ninv, ngp, nlin, new_n_nulls, new_kl)
+            new_obj = calc_obj(nc4, nn4, ninv, ngp, nlin, new_n_nulls, new_kl)
             delta = new_obj - cur_obj
             if delta >= 0.0 or rng.random() < math.exp(delta / T):
-                if old_v >= 0: used[old_v] = False
-                if new_v >= 0: used[new_v] = True
-                tot_c5, tot_n5, inv_sum, gap_pen, lin_sum, cur_kl, cur_obj, n_nulls = nc5, nn5, ninv, ngp, nlin, new_kl, new_obj, new_n_nulls
-                for si, c5, n5 in new_vals:
-                    sp_c5[si], sp_n5[si] = c5, n5
+                if old_v >= 0:
+                    used[old_v] = False
+                if new_v >= 0:
+                    used[new_v] = True
+                tot_c4, tot_n4, inv_sum, gap_pen, lin_sum, cur_kl, cur_obj, n_nulls = nc4, nn4, ninv, ngp, nlin, new_kl, new_obj, new_n_nulls
+                for si, c4, n4 in new_vals:
+                    sp_c4[si], sp_n4[si] = c4, n4
                 if cur_obj > best_obj:
                     best_obj = cur_obj
                     best_assign = assign[:]
@@ -363,22 +447,27 @@ def run_chain(args):
 
     return best_obj, best_assign, chain_id
 
-def eval_heldout_5g(test_toks, kmap, lm4, lm5):
-    spans = []
-    cur = []
+
+def eval_heldout_4g(test_toks, kmap, lm4):
+    spans, cur = [], []
     for t in test_toks:
-        if t in kmap: cur.append(kmap[t])
+        if t in kmap:
+            cur.append(kmap[t])
         else:
-            if cur: spans.append("".join(cur)); cur = []
-    if cur: spans.append("".join(cur))
+            if cur:
+                spans.append("".join(cur))
+                cur = []
+    if cur:
+        spans.append("".join(cur))
     tot = 0.0; cnt = 0
     for sp in spans:
-        chars = [ord(c) - 97 for c in sp if 'a' <= c <= 'z']
-        c5, n5 = score_span_5g(chars, lm4, lm5)
-        tot += c5; cnt += n5
+        chars = [ord(c) - 97 for c in sp if "a" <= c <= "z"]
+        c4, n4 = score_span_4g(chars, lm4)
+        tot += c4; cnt += n4
     return (tot / cnt if cnt else -10.0), cnt
 
-def run_fold(holdout_name, data, es_uni, n_chains=16, steps=220000, lam_mono=6.5, lam_gap=1.6, lam_lin=8.0, lam_kl=2.2):
+
+def run_fold(holdout_name, data, es_uni, lm4, n_chains=16, steps=220000, lam_mono=6.5, lam_gap=1.6, lam_lin=8.0, lam_kl=2.2):
     t0 = time.time()
     pages = data["pages"]
     orig_key = {int(k): v for k, v in data["orig_key"].items()}
@@ -397,24 +486,25 @@ def run_fold(holdout_name, data, es_uni, n_chains=16, steps=220000, lam_mono=6.5
     for p in train_pages:
         cur = []
         for t in pages[p]:
-            if t in c2idx: cur.append(c2idx[t])
+            if t in c2idx:
+                cur.append(c2idx[t])
             else:
-                if len(cur) >= 2: train_spans.append(cur)
+                if len(cur) >= 2:
+                    train_spans.append(cur)
                 cur = []
-        if len(cur) >= 2: train_spans.append(cur)
+        if len(cur) >= 2:
+            train_spans.append(cur)
 
     print(f"\n=== FOLD holdout={holdout_name} (train={'+'.join(train_pages)}: {len(train_toks)} toks, M={M} active codes) ===", flush=True)
     jobs = [(cid, 19000 + cid * 157 + len(holdout_name) * 41, train_spans, active_codes, code_freqs, steps, lam_mono, lam_gap, lam_lin, lam_kl, 3) for cid in range(n_chains)]
-    with ProcessPoolExecutor(max_workers=min(n_chains, os.cpu_count() or 4), initializer=_init_worker, initargs=(es_uni,)) as ex:
+    with ProcessPoolExecutor(max_workers=min(n_chains, os.cpu_count() or 4), initializer=_init_worker, initargs=(es_uni, lm4)) as ex:
         results = list(ex.map(run_chain, jobs))
 
     results.sort(key=lambda x: x[0], reverse=True)
-    best_obj, best_assign, best_cid = results[0]
+    best_obj, best_assign, _best_cid = results[0]
     kmap = {active_codes[i]: (VOCAB[v] if v >= 0 else "") for i, v in enumerate(best_assign)}
 
-    lm4 = np.load(os.path.join(SCRATCH, "es_lm4_interp.npy"), mmap_mode="r")
-    lm5 = np.load(os.path.join(SCRATCH, "es_lm5_interp.npy"), mmap_mode="r")
-    real_sc, real_ng = eval_heldout_5g(test_toks, kmap, lm4, lm5)
+    real_sc, real_ng = eval_heldout_4g(test_toks, kmap, lm4)
 
     used_in_test = sorted(set(t for t in test_toks if t in kmap))
     vals_in_test = [kmap[c] for c in used_in_test]
@@ -425,9 +515,10 @@ def run_fold(holdout_name, data, es_uni, n_chains=16, steps=220000, lam_mono=6.5
         perm = vals_in_test[:]
         rng.shuffle(perm)
         pmap = dict(zip(used_in_test, perm))
-        sc, _ = eval_heldout_5g(test_toks, pmap, lm4, lm5)
+        sc, _ = eval_heldout_4g(test_toks, pmap, lm4)
         null_scores.append(sc)
-        if sc >= real_sc: beats += 1
+        if sc >= real_sc:
+            beats += 1
     mu, sd = float(np.mean(null_scores)), float(np.std(null_scores))
     z = (real_sc - mu) / sd if sd > 0 else 0.0
 
@@ -435,19 +526,16 @@ def run_fold(holdout_name, data, es_uni, n_chains=16, steps=220000, lam_mono=6.5
     tok_exact = sum(1 for t in test_toks if t in kmap and t in orig_key and kmap[t] == orig_key[t])
     tok_cov = sum(1 for t in test_toks if t in kmap)
 
-    print(f"Elapsed: {time.time()-t0:.1f}s | Best train obj: {best_obj:.4f} (top3: {[round(r[0],4) for r in results[:3]]})", flush=True)
-    print(f"HELDOUT {holdout_name}: real={real_sc:.4f} (n5={real_ng}, cov={tok_cov}/{len(test_toks)}={tok_cov/len(test_toks):.1%}) vs null={mu:.4f}+/-{sd:.4f} -> z={z:+.2f}, beats={beats}/5000", flush=True)
+    print(f"Elapsed: {time.time()-t0:.1f}s | Best train obj: {best_obj:.4f}", flush=True)
+    print(f"HELDOUT {holdout_name}: real={real_sc:.4f} (n4={real_ng}, cov={tok_cov}/{len(test_toks)}={tok_cov/len(test_toks):.1%}) vs null={mu:.4f}+/-{sd:.4f} -> z={z:+.2f}, beats={beats}/5000", flush=True)
     print(f"Post-hoc match vs orig_key: {exact}/{M} types exact, {tok_exact}/{tok_cov} held-out tokens exact ({tok_exact/max(1,tok_cov):.1%})", flush=True)
-    dec = " ".join(kmap[t] if t in kmap else f"[{t}]" for t in test_toks[:60])
-    print(f"Held-out preview: {dec}", flush=True)
     return {"holdout": holdout_name, "z": z, "beats": beats, "real_sc": real_sc, "null_mu": mu, "null_sd": sd, "exact_types": exact, "M": M, "tok_exact": tok_exact, "tok_cov": tok_cov, "kmap": kmap}
 
+
 if __name__ == "__main__":
-    with open(os.path.join(SCRATCH, "data_bundle.json")) as f:
-        data = json.load(f)
-    es_uni = get_es_unigram()
+    data = load_data()
+    es_uni, lm4 = build_es_lm4()
     out = []
     for h in ["f2v", "f2r", "P4"]:
-        out.append(run_fold(h, data, es_uni, n_chains=16, steps=220000, lam_mono=6.5, lam_gap=1.6, lam_lin=8.0, lam_kl=2.2))
-    with open(os.path.join(SCRATCH, "zeroseed_v5_results.json"), "w", encoding="utf-8") as f:
-        json.dump(out, f, indent=2, ensure_ascii=False)
+        out.append(run_fold(h, data, es_uni, lm4, n_chains=16, steps=220000, lam_mono=6.5, lam_gap=1.6, lam_lin=8.0, lam_kl=2.2))
+    (HERE / "zeroseed_v5_results.json").write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
