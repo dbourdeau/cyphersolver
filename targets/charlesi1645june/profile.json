@@ -1,0 +1,186 @@
+{
+ "schema_version": 1,
+ "target": "charlesi1645june",
+ "title": "Charles I to Sir Edward Nicholas, after Naseby, June 1645 (not in the catalogue): the numbers without a solution in the printed Evelyn correspondence",
+ "documents": [
+  {
+   "id": "charlesjun1645",
+   "read": "not read",
+   "shelfmark": "Probably British Library, Add MS 78264 (issue #3769, leaf not checked); Evelyn, Diary and Correspondence, ed. Bray (1857), vol. IV, pp. 152-153",
+   "date": "June 1645 O.S. (after the battle of Naseby, 14 June; received 8 July)",
+   "year": 1645,
+   "country": "United Kingdom",
+   "route": "Charles I to Sir Edward Nicholas",
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 25,
+    "unit": "mixed",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/diarycorresponde41evel/page/153/mode/1up",
+    "notes": "warrofua, with Anthropic Claude, from the page images (issue #3769); compared number by number with the page image in the review: no difference."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Numbers 1-87 for letters and two alphabetical runs of numbers for words and names up to 512.",
+  "symbol_kind": "digits",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "distinct_symbols": 24
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "found": "before attempt",
+   "used": true,
+   "where": "Nicholas's solutions of other letters in the same cipher, printed by Bray; none for these numbers."
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "warrofua directed Claude and submitted the solution. The review for the maintainers was done by an AI agent.",
+  "tools": [
+   "Python (replay.py)"
+  ],
+  "models": [
+   "Anthropic Claude (contributor; model version not stated)",
+   "Anthropic Claude Opus 5.6 (review, this folder)"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "plaintext matching"
+   ],
+   "what": "warrofua, with Claude: key values taken from the solutions printed over other numbers of this cipher in the same volume (issue #3769).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "contextual inference"
+   ],
+   "what": "More word codes placed by their alphabetical position and the sense. They are marked \"placed\" in key.tsv and are not counted.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: numbers compared with the page image and decoded again.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 25,
+   "verdict": "not applicable",
+   "notes": "Short text; see NOTES.md, Checks"
+  },
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The key values come from Nicholas's solutions printed over other numbers of this cipher. They do not give enough words to read the passage.",
+  "key_evidence": "semer uses only letters with a printed solution; Goring, his, no, of, Lord are solved elsewhere in the volume.",
+  "verification": [
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "new cipher",
+    "date": "2026-12-25",
+    "note": "warrofua, with Anthropic Claude: passage found, key table and partial decipherment (issue #3769).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3769"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1645",
+    "note": "Sir Edward Nicholas's solutions, printed by Bray over the numbers of other passages; they give the key values.",
+    "source": "Evelyn, Diary and Correspondence, ed. Bray (1857), vol. IV"
+   }
+  ],
+  "contribution": [
+   "key extended or corrected",
+   "transcription"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.444,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "8 of 18 cipher words given whole by the attested values of key.tsv; words with a placed, corrected or open sign are holes.",
+  "gaps": [
+   {
+    "item": "Seven open numbers: 288, 113, 487, 414, 104, 477, 295",
+    "blocker": "open-codes",
+    "detail": "No solution known."
+   },
+   {
+    "item": "Three placed values: 153, 385, 421",
+    "blocker": "open-codes",
+    "detail": "They fit the alphabet and the sense; no printed solution shows them."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "charlesjun1645",
+    "label": "Charles I to Sir Edward Nicholas, [after 14] June 1645 (p. 153)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "en",
+    "state": "decoded, not read",
+    "cipher_words": 18,
+    "holes": 10,
+    "read_share": 0.444,
+    "summary": "The King asks what Southampton, [Hertford] and Lord Seymour think of his affairs; a sentence about Goring stays open.",
+    "note": "10 holes in 18 cipher words: seven open numbers, three placed."
+   }
+  ]
+ }
+}

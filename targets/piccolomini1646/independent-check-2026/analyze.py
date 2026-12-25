@@ -5,13 +5,13 @@
 import re, json, random, itertools, sys
 from pathlib import Path
 
-BASE = Path('/home/hatch/workspace/research_notes/piccolomini1646')
+BASE = Path(__file__).resolve().parent
 KEY = {'1':'a','3':'e','5':'i','7':'o','9':'u'}
 
 # ---------- lexikon (generiskt italienskt, från andra targets i repot - ej Piccolomini) ----------
 lex = set()
-for p in ['/home/hatch/workspace/cyphersolver-4559/repo/targets/alderotti1431/verification/test/freeze/lex_italian.txt',
-          '/home/hatch/workspace/cyphersolver-4559/repo/targets/amherst1759/verification/wordlist.txt']:
+for p in [BASE.parents[1]/'alderotti1431/verification/test/freeze/lex_italian.txt',
+          BASE.parents[1]/'amherst1759/verification/wordlist.txt']:
     for line in open(p, encoding='utf-8', errors='replace'):
         w = line.strip().lower()
         if w: lex.add(w)

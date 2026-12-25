@@ -225,3 +225,37 @@ For the owner of the key: 1452 has the value "hvadtry". Its only gloss (train_17
 - 00246: 1802 in bi[spri]nga (246R L18) - blocker: open-codes; value from context only.
 - 00378: 1452 in [try]gghet (L11) - blocker: open-codes; the key has "hvadtry"; its only gloss (train_1742_E.tsv, 555R_08, "hvad trygghet") fits "try" alone.
 - 00378: 1565 "[serali]" (L13) - blocker: open-codes; one gloss only; "the best and surest seraglio" is odd Swedish and may hide another word.
+
+## Added 25 December 2026: 11 more bare images (agp1p7)
+
+Transcribed, read and translated by agp1p7 with AI agents, with the key of this folder unchanged. Each PR came as a folder of its own; they are filed here because the code is the same. A word counts as read only if the key gives all of it and it is a word. The headline count of this folder does not include them.
+
+| Image | Date (as given) | Cipher words read | State | Folder | PR |
+|---|---|---|---|---|---|
+| R0003637_00199 | 1742-04-19 | 116 of 132 (87.9%) | read in part | `addendum_2026-12-25_R0003637_00199/` | #3802 |
+| R0003637_00200 | 1742-04-19 | 132 of 140 (94.3%) | read in part | `addendum_2026-12-25_R0003637_00200/` | #3808 |
+| R0003637_00247 | 1742-05-21 | 83 of 93 (89.2%) | read in part | `addendum_2026-12-25_R0003637_00247/` | #3807 |
+| R0003637_00201 | 1742-04-19 | 98 of 105 (93.3%) | read in part | `addendum_2026-12-25_R0003637_00201-00249/` | #3896 |
+| R0003637_00202 | 1742-04-19 | 40 of 44 (90.9%) | read in part | `addendum_2026-12-25_R0003637_00201-00249/` | #3896 |
+| R0003637_00248 | 1742-05-21 | 95 of 104 (91.3%) | read in part | `addendum_2026-12-25_R0003637_00201-00249/` | #3896 |
+| R0003637_00249 | 1742-05-21 | 17 of 18 (94.4%) | read (short-text floor) | `addendum_2026-12-25_R0003637_00201-00249/` | #3896 |
+| R0003637_00188 | 1742-06-29 | 32 of 34 (94.1%) | read (short-text floor) | `addendum_2026-12-25_R0003637_00188-00373/` | #3911 |
+| R0003637_00371 | 1742-07-21 | 135 of 141 (95.7%) | read | `addendum_2026-12-25_R0003637_00188-00373/` | #3911 |
+| R0003637_00372 | 1742-07-21 | 111 of 120 (92.5%) | read in part | `addendum_2026-12-25_R0003637_00188-00373/` | #3911 |
+| R0003637_00373 | 1742-07-21 | 76 of 84 (90.5%) | read in part | `addendum_2026-12-25_R0003637_00188-00373/` | #3911 |
+
+The signs were not compared with the scans in the review: the Riksarkivet image server answered 503. The transcription doubts are in the NOTES of each addendum.
+
+### Remaining gaps on the images added on 25 December
+
+- R0003637_00199: 16 word(s) with an open code or not read as the key gives them - blocker: open-codes; See `addendum_2026-12-25_R0003637_00199/NOTES.md`.
+- R0003637_00200: 8 word(s) with an open code or not read as the key gives them - blocker: open-codes; 5 bracketed words and the three words of 'et dehl timat', which the contributor marks as conjecture and which give no sense. See `addendum_2026-12-25_R0003637_00200/NOTES.md`.
+- R0003637_00247: 10 word(s) with an open code or not read as the key gives them - blocker: open-codes; See `addendum_2026-12-25_R0003637_00247/NOTES.md`.
+- R0003637_00201: 7 word(s) with an open code or not read as the key gives them - blocker: open-codes; 3 bracketed words and bode, ngerska, ngern, dessengf, which are not words as the key gives them. See `addendum_2026-12-25_R0003637_00201-00249/NOTES.md`.
+- R0003637_00202: 4 word(s) with an open code or not read as the key gives them - blocker: open-codes; 1 bracketed word and apyiera, mier, obl, which are not words as the key gives them. See `addendum_2026-12-25_R0003637_00201-00249/NOTES.md`.
+- R0003637_00248: 9 word(s) with an open code or not read as the key gives them - blocker: open-codes; 5 bracketed words and audiencenrna, ngerska, ngerns and 'n' (in 'den sida n'), which are not words as the key gives them. Three digits of this page were changed with the key in view (contributor's NOTES). See `addendum_2026-12-25_R0003637_00201-00249/NOTES.md`.
+- R0003637_00249: 1 word(s) with an open code or not read as the key gives them - blocker: open-codes; igvisera is not a word as the key gives it. Short-text floor used. See `addendum_2026-12-25_R0003637_00201-00249/NOTES.md`.
+- R0003637_00188: 2 word(s) with an open code or not read as the key gives them - blocker: open-codes; Short-text floor used. See `addendum_2026-12-25_R0003637_00188-00373/NOTES.md`.
+- R0003637_00371: 6 word(s) with an open code or not read as the key gives them - blocker: open-codes; See `addendum_2026-12-25_R0003637_00188-00373/NOTES.md`.
+- R0003637_00372: 9 word(s) with an open code or not read as the key gives them - blocker: open-codes; See `addendum_2026-12-25_R0003637_00188-00373/NOTES.md`.
+- R0003637_00373: 8 word(s) with an open code or not read as the key gives them - blocker: open-codes; 5 bracketed words and sor, entretipareraden, redeclareratsig, which are not words as the key gives them. See `addendum_2026-12-25_R0003637_00188-00373/NOTES.md`.

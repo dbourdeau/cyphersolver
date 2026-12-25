@@ -1,4 +1,4 @@
-"""Twenty-one Mazzini letters 1861-1864 (not catalogued): verse-index cipher groups, key Petrarca, Triumphus Mortis I 166-172 (KEY_TEXTS.md).
+"""Twenty-eight Mazzini letters 1861-1866 (not catalogued): verse-index cipher groups, key Petrarca, Triumphus Mortis I 166-172 (KEY_TEXTS.md).
 A Roman numeral picks a line of the key text (KEY_TEXTS.md), each Arabic number a letter of that line; a group with no
 Roman numeral goes on with the line last named. key.tsv lists every (key, line, position) -> letter.
 Run: python replay.py [--write]   (prints the key output per letter; --write rewrites decryption.txt)"""

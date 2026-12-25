@@ -457,6 +457,42 @@
         "image_quality": "good",
         "notes": "Measured with docs/_check_profile.py --measure --digits --drop-first. 82 cipher numbers in four lines, frozen (md5 9d3fdb3b) before one decode with KEY_v10: 12 of 12 word units read (strict 100%; 8 of 12 = 66.67% if the doubtful figures are counted as holes). Shuffled keys 0 of 5,000 and shuffled ciphertext rank 1 of 5,001 at seeds 20261112 and 7. Blind second transcription (isolated agent, images only): 82 of 82 numbers identical. Short: one sentence. No person checked it by hand."
       }
+    },
+    {
+      "id": "despatch_1677-12-22_bare",
+      "read": "not read",
+      "shelfmark": "Stockholm, Riksarkivet, Diplomatica Gallica, SE/RA/2105/I/A/24/54 (Envoyén Carl Bonde, Brev till Kungl. Maj:t 1674-1678; image series R0003797), images 00504L (lines 12-25), 00504R, 00505L, and 00505R (lines 1-3); clear opening on 00503R and dated signature on 00506L; catalogue 2317",
+      "date": "1677-12-22",
+      "year": 1677,
+      "country": "Sweden",
+      "route": "Carl Bonde (Swedish envoy, Paris) -> Charles XI",
+      "places": {
+        "from": "Paris",
+        "to": "Stockholm"
+      },
+      "language": "Swedish",
+      "pages": 4,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "None on the four transcribed bare passages (00504L lines 12-25, full 00504R, full 00505L, 00505R lines 1-3). Lines 1-11 of 00504L carry a partial contemporary Stockholm chancery gloss and are excluded from this transcription.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 507,
+        "distinct": 122,
+        "unit": "code groups",
+        "measured": true,
+        "file": "despatch1677-12-22/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF 3200 px scans R0003797_00504 and R0003797_00505 (tight high-resolution crops)",
+        "image_quality": "good",
+        "notes": "507 numeric code groups (122 distinct) across 4 consecutive bare manuscript pages (120 total cipher words). All seven initial '67' readings were re-checked on 3200 px crops and corrected to 64 (six times) and 61 (once), plus 107->104 on 505L L15. Gutter-clipped verso line ends are marked as bracketed holes."
+      }
     }
   ],
   "system": {
@@ -730,6 +766,15 @@
         "key matching"
       ],
       "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "reading",
+      "what": "PR #3899 (agp1p7, with AI agents): the bare lines of the despatch of 22 Dec 1677 / 1 Jan 1678 decoded with KEY_v10 unchanged: 477 of 507 groups have a value, 71 of 120 words whole (59.2%). Decoded, not read. Replay reproduces; signs not compared with the scan (image server 503).",
+      "technique": [
+        "key matching"
+      ],
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -846,6 +891,12 @@
         "note": "an independent System 1 table (192 values), transcriptions of eight images and a decode of 327R-330R, agreeing with KEY_v10 on 126 of 156 shared numbers (most others spelling variants), with AI agents; not a first reading of 327R-330R",
         "date": "2026-12-05",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/1311"
+      },
+      {
+        "who": "agp1p7",
+        "role": "transcription",
+        "date": "2026-12-25",
+        "note": "Despatch of 22 Dec 1677 / 1 Jan 1678, bare lines of images 504-505, with KEY_v10, with AI agents (PR #3899)"
       }
     ],
     "gaps": [
@@ -918,6 +969,11 @@
         "item": "Höjer 1875, Trolle-Bonde D.1 (1910), Grauers 1926 and AAE Correspondance politique Suède 1676-78 not seen for the despatches",
         "blocker": "needs-physical-access",
         "detail": "despatches/PRIOR_ART.md; the 12/22 Aug 1676 despatch is NOT FIRST (Wimarson II)"
+      },
+      {
+        "item": "Despatch of 22 Dec 1677 / 1 Jan 1678 (despatch1677-12-22/): 30 groups with no value in KEY_v10, 49 of 120 words not whole",
+        "blocker": "workable",
+        "detail": "open word codes 303, 340, 393, 394, 399, 421, 451, 465, 467, 471 and others: compare them with the glossed despatches of the volume; and compare the eight changed digits with the scan"
       }
     ],
     "texts": [
@@ -1219,6 +1275,21 @@
         },
         "summary": "One ciphered sentence in a letter from the envoy in Paris to the Swedish ambassador at the Nijmegen congress: in such grave and dangerous conjunctures the fatherland can only thereby be saved. The clear text around it, transcribed in full with a blind second reading (vol31_a001/cleartext_v1/, PR #1797), makes 'thereby' most likely the peace work at Nijmegen entrusted to Oxenstierna.",
         "note": "Held-out test of KEY_v10 (in this repository since 13 Nov 2026): transcription frozen 10 Dec 2026 12:38:06 UTC (RFC 3161 Sectigo token, verified against its manifest) before one decode (token 12:39:48 UTC). 12 of 12 cipher words read; 30 of the 82 numbers use context-derived values (tiers F, P, Q), 11 of the 12 words use one. Blind second transcription 82 of 82 identical. Not pooled into fraction_read."
+      },
+      {
+        "doc": "despatch_1677-12-22_bare",
+        "label": "Carl Bonde to Charles XI, Paris 22 Dec 1677 / 1 Jan 1678: the bare lines of images 504 and 505",
+        "transcription": [
+          "despatch1677-12-22/transcription.txt"
+        ],
+        "reading": "despatch1677-12-22/reading.md",
+        "translation": "despatch1677-12-22/translation.md",
+        "language": "sv",
+        "state": "decoded, not read",
+        "cipher_words": 120,
+        "holes": 49,
+        "read_share": 0.5917,
+        "note": "PR #3899. 71 of 120 cipher words given whole by KEY_v10. Eight digits corrected with the key in view."
       }
     ],
     "key_file": [

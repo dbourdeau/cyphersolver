@@ -137,8 +137,8 @@ leaves of one opening) missed it, and so did the catalogue's "4 images" note, wh
 `transcription.txt`, `ciphertext.tsv` and `ciphertext.txt` (page order P4, P2, P3; `source` and `grade` per group),
 with these checks:
 
-- **P4** compared line by line with the DECODE image (3456 px): every group agrees. Doubtful, marked R: L02 822
-  (overwritten third digit) and 168, L11 216 (written `2+6`, the crossed stroke read as 1, as in 91 and 167 on P3),
+- **P4** compared line by line with the DECODE image (3456 px): every group agrees. Corrected on 25 Dec 2026 (PR #3831): L02 822 to
+  329 and 168 to 163, L04 526 to 596, L12 82 to 32 and 526 to 596. Doubtful, marked R: L11 82, L11 216 (written `2+6`, the crossed stroke read as 1, as in 91 and 167 on P3),
   L14 495 and L16 549 (9 or 7). The P4 sequence `381 426 157 224 163 248` occurs twice (L07 and L17).
 - **P2-P3** against NoAutopilot's transcription (309 + 8 groups): the two agree except at 22 groups and one split
   (P2 L4, Turner `23? 2?`, the contributor `232`: one group on the image; 316 groups on P2-P3, not 317). On the image
@@ -148,8 +148,8 @@ with these checks:
   Left open, contributor's reading kept and marked R: P2 L10 821 (Turner 321), P3 L2 596, 263, 597 (Turner 526, 268,
   577).
 - **Counts** (`python docs/_check_profile.py --measure ciphertext.txt`): **520 groups, 172 distinct**, values 10-877;
-  187 groups above 530 (the nine legation keys stop at 530 or below); new high values 774, 821, 822. 14 groups graded
-  R. The solver runs and counts of 28 Oct 2026 above cover P2-P3 only; they were not rerun, since a longer text does
+  191 groups above 530 (the nine legation keys stop at 530 or below); new high values 774, 821. 13 groups graded
+  R (counts of 25 Dec 2026, after eight corrections). The solver runs and counts of 28 Oct 2026 above cover P2-P3 only; they were not rerun, since a longer text does
   not supply the key.
 
 ## Remaining gaps

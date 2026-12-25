@@ -521,6 +521,13 @@ Key: Mike German (Steps Ventures), transcription of the original key, CC BY 4.0.
 - **Credit & Image Conditions:** Brice Dudout with Claude agents; key transcribed by Mike German. The Stockholm clerk's decipherment is on the page and both readers saw it. No person compared the transcription with the images. Public Riksarkivet IIIF views only (Public Domain Mark); no scans committed. Details in `p327/README.md`.
 
 
+## Images 276 right and 277 left, the despatch of 4 October 1682 (`p276/`, added 25 Dec 2026)
+
+- **Archive:** Riksarkivet, *Diplomatica Polonica*, `SE/RA/2115/I/19/100` (`R0003594`, catalogue 1772), 12 cipher lines, dated on image 278 left.
+- **Count:** 47 cipher words: 34 as the key gives them (72.3%), 13 holes, of which 8 are cut or lost at the binding of image 277 and 5 are number slips. Read in part. Not in the headline count.
+- **What it says:** the Imperial Resident reports that the King of Poland means to keep good relations because of the state of Hungary and to come closer to Moscow, and that neither the King nor the Emperor thinks of a union against Moscow.
+- **Credit:** agp1p7 with AI agents (PR #3796). Brice Dudout had transcribed and decoded image 277 left before (`research/dudout_dorffler1773/c05`, 14 Nov 2026) and corrected six places in the PR. The signs were not compared with the scan in the review.
+
 ## 19/101 image 277 right, the despatch of 9 March 1685 (`v101p277/`, added 18 Dec 2026)
 
 - **Archive:** Riksarkivet, *Diplomatica Polonica*, `SE/RA/2115/I/19/101` (`R0003595`, no catalogue entry for the volume), image `00277` right (31 cipher lines, 562 code groups). The despatch begins on `00276` right and ends on `00278` left with the place, the date and the signature. Cipher stands on four of its pages; this is the third. The other three are not read.

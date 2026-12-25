@@ -4,7 +4,7 @@ Background: Pass 1 (the stated system, no nulls) and Pass 2 (the full Vlnas key 
 
 Frozen class files:
 
-- `transcription_24874_CLASS_FROZEN.txt` — sha256 `0cf9b7526d99354d2afe3dd0a01e58a49257d7884b35e4b190d1e1bbdf747d`
+- `transcription_24874_CLASS_FROZEN.txt` — sha256 `0cf9b7526d99354d2afe3dd0a0a01e58a49257d7884b35e4b190d1e1bbdf747d`
 - `transcription_24876_CLASS_FROZEN.txt` — sha256 `7186871a4fa3e924db8c7f0a532f7088ed0534b41af086184eb30a75ac2d3e16`
 - The key `key_frozen.tsv` verified in-script: sha256 `25978815…` (unchanged).
 - The Pass 1 files are untouched.

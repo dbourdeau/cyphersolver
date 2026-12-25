@@ -1,6 +1,6 @@
 # SALAMBO Radiogram 722 (Cat. #6813) — Notes
 
-Status: `read in part`. Decoded via the frozen 24-column SALAMBO Key 93 (`targets/kopp1920no667/key.json`, 5 December 1920), applied unchanged to Cat. #6813 (11 December 1920, indicator `93617`, 617 cells).
+Status: in progress. Read in part: 22 of 63 words (34.9%) stand exactly as the key gives them; 30 words carry a bracketed correction and 11 spans are unread. Decoded via the frozen 24-column SALAMBO Key 93 (`targets/kopp1920no667/key.json`, 5 December 1920), applied unchanged to Cat. #6813 (11 December 1920, indicator `93617`, 617 cells).
 
 ## Key Findings & Archival Note
 
@@ -15,6 +15,7 @@ Status: `read in part`. Decoded via the frozen 24-column SALAMBO Key 93 (`target
 
 ## Remaining gaps
 
+- 30 words read only with a corrected letter; the letters have not been checked again on the scan - blocker: workable.
 - 11 short corrupted spans remain unread (`[…]`) due to radio/scribe letter corruption in the single Toruń witness.
 
 ## Escalation

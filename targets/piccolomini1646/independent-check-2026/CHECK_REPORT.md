@@ -1,5 +1,7 @@
 # Independent check — Piccolomini 1646, inv. 24874 and 24876 (Cyphersolver catalogue 2358)
 
+*Note of the maintainers, 25 December 2026: the figures 76/116 and 32/50 used below for comparison are those of the November 2026 edition of this target. The present edition is `../second-reading/` (143 of 159 words sure). The scripts were changed only in their paths.*
+
 An independent, blind check of the two Italian cipher letters to Ottavio Piccolomini (SOA Zámrsk, Rodinný archiv Piccolominiů, inv. 24874 and inv. 24876, ca 1646), carried out under the cipher system **exactly as stated for the check**:
 
 - Vowels are written as odd digits: **a=1, e=3, i=5, o=7, u=9**. Consonants are written in clear.

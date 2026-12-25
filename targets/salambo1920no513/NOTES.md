@@ -1,6 +1,6 @@
 # Viktor Kopp to Georgy Chicherin, SALAMBO radiogram 513, 18 November 1920 (Cat. 6900)
 
-Status: read in part (11 of 39 cipher words exact = 28.2%, 23 bracket-marked Morse/clerk repairs, 5 doubtful spans; 0.0% unmarked replay diffs; resolves Family 21 tail pair `(6, 19)`).
+Status: in progress. Read in part (11 of 39 cipher words exact = 28.2%, 23 bracket-marked Morse/clerk repairs, 5 doubtful spans; 0.0% unmarked replay diffs; resolves Family 21 tail pair `(6, 19)`).
 
 ## Summary
 

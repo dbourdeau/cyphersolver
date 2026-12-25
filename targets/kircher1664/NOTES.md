@@ -1,6 +1,6 @@
 # Notes — Athanasius Kircher to Duke Augustus (APUG 563 ff. 179v & 181r, 25 July 1664, Cat. #478)
 
-Status: read (144/144 syllable cells = 100.0%; Cat. `#478` catalogue correction and mechanical replay check; prior online publication by H.-J. Vollrath, University of Würzburg, identified during review).
+Status: no write-up (deciphered before by others: H.-J. Vollrath, University of Würzburg, page dated 14 Dec 2018; see Prior publication). The replay here gives all of it (144/144 syllable cells = 100.0%; Cat. `#478` catalogue correction and mechanical replay check; prior online publication by H.-J. Vollrath, University of Würzburg, identified during review).
 
 ## Prior publication & catalogue correction
 
@@ -24,7 +24,7 @@ Status: read (144/144 syllable cells = 100.0%; Cat. `#478` catalogue correction 
 ## Remaining gaps
 
 - All 144/144 cells of the 12×12 cryptogram on ff. 179v and 181r are verified by mechanical replay.
-- The separate squares on APUG 563 ff. 88–89 noted on Vollrath's Würzburg page are outside the scope of this ff. 179v/181r replay check.
+- None in catalogue 478. The other squares, on APUG 563 ff. 88v-89r (letter of 1 June 1664, Ferdinand Albrecht to Kircher), were not worked here: Vollrath's page prints their text too ("Reverendus pater Kircherus ...").
 
 ## Escalation
 

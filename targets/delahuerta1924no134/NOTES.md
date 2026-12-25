@@ -1,6 +1,6 @@
 # Adolfo de la Huerta to Gen. Nabor A. Ojeda (No. 134, 22 February 1924)
 
-**Status:** read (`15/19` sure cipher words = `78.9%`; `98/100` cipher tokens decoded mechanically by the exact 3×10 homophonic coordinate table; ciphertext-only first break, Catalogue `11463`).
+**Status:** read in part (`15/19` sure cipher words = `78.9%`; `98/100` cipher tokens decoded mechanically by the exact 3×10 homophonic coordinate table; ciphertext-only first break, Catalogue `11463`).
 
 ## Document
 

@@ -724,6 +724,41 @@
       }
     },
     {
+      "id": "1682-10-04-p276_277",
+      "read": "read in part",
+      "shelfmark": "Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/100 (R0003594), images 276 right (4 cipher lines) and 277 left (8 cipher lines), dated Kraków 4 October 1682 on image 278 left; catalogue 1772",
+      "date": "1682-10-04",
+      "year": 1682,
+      "country": "Sweden",
+      "route": "Resident Simon Dörffler (Kraków) -> King Charles XI (Stockholm)",
+      "places": {
+        "from": "Kraków",
+        "to": "Stockholm"
+      },
+      "language": "German",
+      "cleartext_in_document": "interspersed",
+      "pages": 2,
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "Faint contemporary Stockholm chancery interlinear decipherment is visible above the cipher lines on R0003594_00276R-00277L (as on p303, p304, v101p277 in targets/dorffler1682/)."
+      },
+      "length": {
+        "tokens": 122,
+        "distinct": 68,
+        "unit": "code groups",
+        "measured": true,
+        "file": "p276/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF images at 3200 px width (lbiiif.riksarkivet.se, R0003594_00276 and R0003594_00277, Public Domain Mark)",
+        "image_quality": "good",
+        "notes": "Transcribed verbatim from 3200 px scans (122 complete visible groups across 12 cipher lines, plus 4 bracketed gutter-clipped edge stubs on 277L); incorporates @bdudout's 6 blind-check corrections on 277L."
+      }
+    },
+    {
       "id": "1689-04-15-p483",
       "read": "read in part",
       "shelfmark": "Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/102 (R0003596), image 483 right (cipher, 30 lines): the second of three pages with cipher in the despatch of Warsaw, 15 April 1689, which begins on image 483 left and is dated on image 484 right; catalogue 1773",
@@ -1352,6 +1387,15 @@
       "result": "partial"
     },
     {
+      "date": "2026-12-25",
+      "kind": "reading",
+      "what": "PR #3796 (agp1p7, with AI agents): 4 October 1682, images 276 right and 277 left, with key.tsv unchanged: 34 of 47 cipher words (72.3%), 8 of the 13 holes at the binding. Image 277 left had been decoded by Brice Dudout on 14 Nov 2026. Replay reproduces; signs not compared with the scan (image server 503). Headline unchanged.",
+      "technique": [
+        "key matching"
+      ],
+      "result": "partial"
+    },
+    {
       "date": "2026-12-22",
       "kind": "reading",
       "what": "Images 326 left, 327 left and 327 right, the rest of the cipher of the despatch of 5 March 1683 (Brice Dudout, with Claude agents; files in p327/). Test hashed before transcription, key frozen: the raw decode against the clerk's line 0.930 on images 327 (held out) and 0.933 on 326 left, best of 200 shuffled keys 0.339 and 0.233. 193 of 224 cipher words as the key gives them (0.862). fraction_read (the seven passages of 10 Dec) unchanged.",
@@ -1549,6 +1593,12 @@
         "role": "transcription",
         "note": "transcription of images 301 right, 302, 303 left and 304 left (1119 groups, two blind AI passes and a third on disputed places), decipherment with the original key, German reading and English translation, read in part; worked with Claude (files in p301/)",
         "date": "2026-12-22"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-25",
+        "note": "4 October 1682, images 276 right and 277 left (p276/), with AI agents (PR #3796); image 277 left was transcribed and decoded before by Brice Dudout (research/dudout_dorffler1773/c05, 14 Nov 2026)"
       },
       {
         "who": "dudout",
@@ -2005,6 +2055,30 @@
         }
       },
       {
+        "doc": "1682-10-04-p276_277",
+        "label": "R0003594_00276R-00277L · 1682-10-04 · Simon Dörffler (Kraków) -> Charles XI (Stockholm)",
+        "transcription": [
+          "p276/transcription.txt"
+        ],
+        "reading": "p276/reading.md",
+        "translation": "p276/translation.md",
+        "language": "de",
+        "state": "read in part",
+        "cipher_words": 47,
+        "holes": 13,
+        "read_share": 0.7234,
+        "clear_markup": "⟨⟩",
+        "summary": "Dörffler relays the Imperial Resident's report from Wysocko (18 Sept 1682) that the King of Poland will maintain good impressions given the crisis in Hungary and draw closer to Moscow, concluding that neither does the King of Poland intend a conjunction against Moscow nor will the Emperor advise him to do so.",
+        "note": "PR #3796. Three words lost whole in the binding are counted as holes. Counted on the key alone; a faint decipherment of the time stands over the lines.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3796 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-25",
+          "note": "Continuous German of the time with its clear text; the slips and the words cut at the binding are holes. The scan was not opened in the review (image server 503)."
+        }
+      },
+      {
         "doc": "1689-04-15-p483",
         "label": "15 April 1689, cipher on image 483 right (30 lines)",
         "transcription": "p483/transcription_1689-04-15.txt",
@@ -2037,6 +2111,7 @@
         "cipher_words": 41,
         "holes": 3,
         "read_share": 0.9268,
+        "reading_review": {"grade": "B", "by": "PR review of #3080 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Read in full: connected German on the election parties; three words are holes and marked. Scans not compared today: the image server did not answer."},
         "summary": "Bavaria's claim, Queen Marie Casimire and the Crown Hetman, opposition of the three Voivodeships, and Brandenburg's stance toward the Polish election."
       },
       {
@@ -2051,6 +2126,7 @@
         "cipher_words": 21,
         "holes": 5,
         "read_share": 0.7619,
+        "reading_review": {"grade": "B", "by": "PR review of #3080 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Read in full: the sense of the council is clear; five of 21 words are holes and marked. Scans not compared today: the image server did not answer."},
         "summary": "Council at the Reformati monastery: the two Hetmans oppose a French king, propose the Prince of Neuburg, and Cardinal Primate Radziejowski objects."
       },
       {
@@ -2065,6 +2141,7 @@
         "cipher_words": 13,
         "holes": 2,
         "read_share": 0.8462,
+        "reading_review": {"grade": "B", "by": "PR review of #3080 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Read in full: one connected passage; two holes in 13 words, within the short-text floor. Scans not compared today: the image server did not answer."},
         "summary": "Storren notifies the Crown Marshal and others so the letter is not suppressed; notes the Crown Marshal is neither pro-Sobieski nor pro-French.",
         "floor_used": true
       },
@@ -2080,6 +2157,7 @@
         "cipher_words": 5,
         "holes": 0,
         "read_share": 1.0,
+        "reading_review": {"grade": "B", "by": "PR review of #3080 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Five words, a title in full: der Bischof zu Passau as Imperial ambassador. Scans not compared today: the image server did not answer."},
         "summary": "Bare passage identifying the Bishop of Passau, the Imperial Ambassador."
       },
       {
@@ -2094,6 +2172,7 @@
         "cipher_words": 37,
         "holes": 5,
         "read_share": 0.8649,
+        "reading_review": {"grade": "B", "by": "PR review of #3080 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Read in full: connected German on Brandenburg's attitude; five holes in 37 words, marked. Scans not compared today: the image server did not answer."},
         "summary": "Electoral Brandenburg Court's posture on a new election (Baden vs. Royal House, Jakub vs. Aleksander) and its backing of Elector Augustus of Saxony."
       },
       {
@@ -2108,6 +2187,7 @@
         "cipher_words": 8,
         "holes": 1,
         "read_share": 0.875,
+        "reading_review": {"grade": "B", "by": "PR review of #3080 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Read in full: one connected question; one hole in eight words, within the short-text floor. Scans not compared today: the image server did not answer."},
         "summary": "Storren asks how to conduct himself if the Prince de Conti should prevail.",
         "floor_used": true
       }
@@ -2256,6 +2336,16 @@
         "item": "[p327] 20 words at the binding of images 326 left and 327 left, whose numbers are cut or hidden",
         "blocker": "needs-physical-access",
         "detail": "the clerk's line has most of the words; the digits need a flatter scan or the volume itself"
+      },
+      {
+        "item": "[p276] eight words cut or lost at the binding of image 277 left",
+        "blocker": "needs-physical-access",
+        "detail": "be[ss]er, set[zen], i[n], Pohlen, Moscow, [j]etziger, habe, rathe[n]; the faint decipherment over the lines supports them"
+      },
+      {
+        "item": "[p276] five words where the number written is not the number wanted (im[p]ressiones, [ni]cht, son[de]rn, [we]der, [co]niunction)",
+        "blocker": "no-key-material",
+        "detail": "the writer's own slips, as far as the transcription shows"
       },
       {
         "item": "[p327] seven other words (six that the digits do not give, and zwischen on a doubtful digit in the fold), and four words with one digit changed (interesse, selbst, Umbgang, Wissenschafft)",

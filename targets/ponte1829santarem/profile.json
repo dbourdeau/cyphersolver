@@ -1,0 +1,172 @@
+{
+ "schema_version": 1,
+ "target": "ponte1829santarem",
+ "title": "The Conde da Ponte to the Visconde de Santarém, Paris, about April 1829 (not in the catalogue): three words in numbers",
+ "documents": [
+  {
+   "id": "ponte1829",
+   "read": "read",
+   "shelfmark": "Arquivo do Ministério dos Negócios Estrangeiros, Lisbon (as the edition says; original not seen); Correspondência do 2.º Visconde de Santarém, ed. Rocha Martins, vol. II, pp. 337-338",
+   "date": "no date; about 8-11 April 1829",
+   "year": 1829,
+   "country": "France",
+   "route": "Conde da Ponte to the Visconde de Santarém",
+   "language": "Portuguese",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 21,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/correspondenciac02sant/page/337/mode/1up",
+    "notes": "warrofua, with Anthropic Claude, from the page images (issue #3742); compared number by number with the page image in the review: no difference."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One number for one letter; one sign, printed as an empty box, for R.",
+  "symbol_kind": "digits and symbols",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "random",
+  "word_division": "kept",
+  "distinct_symbols": 8
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "None found in the edition, in this repository or in the HCPortal register."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "warrofua directed Claude and submitted the solution. The review for the maintainers was done by an AI agent.",
+  "tools": [
+   "Python (replay.py, control.py)"
+  ],
+  "models": [
+   "Anthropic Claude (contributor; model version not stated)",
+   "Anthropic Claude Opus 5.6 (review, this folder)"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "hypothesis",
+   "technique": [
+    "repeat/pattern analysis",
+    "exhaustive search"
+   ],
+   "what": "warrofua, with Claude: the repeats in the three runs matched against the words of the edition; one set of three words fits (issue #3742).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "exhaustive search"
+   ],
+   "what": "Review: the search repeated with 24,805 words of vols. II and III; the same single set.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Review: 2,000 shuffles of the signs among the three runs gave no set of three words.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 21,
+   "verdict": "not applicable",
+   "notes": "Short text; see NOTES.md, Checks"
+  },
+  "class": "read",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The key was found from the repeated numbers in the three runs.",
+  "key_evidence": "One set of three words of the edition's vocabulary fits all the repeats; the sentence is complete with them.",
+  "verification": [
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "warrofua, with Anthropic Claude: letter found, key and reading (issue #3742).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3742"
+   }
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "3 of 3 cipher words given whole by the attested values of key.tsv; words with a placed, corrected or open sign are holes.",
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "ponte1829",
+    "label": "The Conde da Ponte, Paris, to the Visconde de Santarém, about April 1829 (vol. II p. 337)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "pt",
+    "state": "read",
+    "cipher_words": 3,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "Ponte says that after what he has done, and no famous royalist could do, his loyalty cannot be in doubt.",
+    "note": "No hole in 3 cipher words.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3742 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Three whole words, each fits its place and the sentence is grammatical; the clear text itself has printing gaps."
+    }
+   }
+  ]
+ }
+}

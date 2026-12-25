@@ -376,10 +376,11 @@
     "decryption": "decryption_221_222.txt",
     "reading": "reading_1712-02-23.md",
     "translation": "translation_1712-02-23.md",
-    "cipher_words": 117,
-    "holes": 10,
-    "read_share": 0.915,
-    "note": "Closing + unglossed P.S. of the 23 Feb 1712 letter (direct mid-word continuation of 217-220: an-/gelegne). 289 of 293 cipher groups mapped (98.6%) by key_unified_1712.tsv (verify_unified.py); 107 of 117 cipher words read strictly (91.5%, 10 holes: 4 unmapped codes uu?, 613, 557, 1083; 2 corpus-D misglosses 573, 976; clerk slip 577 for 537 in Meyerfelt; 3 corpus-D/clerk digit slips resolved by duplicate 228)."
+    "cipher_words": 127,
+    "holes": 14,
+    "read_share": 0.89,
+    "reading_review": {"grade": "B", "by": "PR review of #3924 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Read in full: connected Swedish that follows on from the letter before it; the holes are single words and marked. Words counted again (count_221_222.tsv). Images not opened."},
+    "note": "Closing + unglossed P.S. of the 23 Feb 1712 letter (direct mid-word continuation of 217-220: an-/gelegne). 289 of 293 cipher groups mapped (98.6%) by key_unified_1712.tsv (verify_unified.py); 113 of 127 cipher words read strictly (89.0%, 14 holes, count_221_222.tsv; the contributor counted 107 of 117: 4 unmapped codes uu?, 613, 557, 1083; 2 corpus-D misglosses 573, 976; clerk slip 577 for 537 in Meyerfelt; 3 corpus-D/clerk digit slips resolved by duplicate 228)."
    },
    {
     "doc": "letter_1712-03",
@@ -391,7 +392,8 @@
     "cipher_words": 72,
     "holes": 2,
     "read_share": 0.972,
-    "note": "March 1712 letter citing 21 Feb 1712 (glossed duplicate on 234-235). 157 of 157 cipher groups mapped (100.0%) by key_unified_1712.tsv (verify_unified.py); 70 of 72 cipher words read strictly (97.2%, 2 holes: 780 öfter for öster in Östersjön, stray 66? ä after nihil nulls 12 17)."
+    "reading_review": {"grade": "B", "by": "PR review of #3924 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Read in full: connected Swedish with two small holes. The duplicate on 234-235 carries the decipherment of the time. Images not opened."},
+    "note": "March 1712 letter citing 21 Feb 1712 (glossed duplicate on 234-235). 157 of 157 cipher groups mapped (100.0%) by key_unified_1712.tsv (verify_unified.py); 70 of 72 cipher words read strictly (97.2%, 2 holes: 780 öfter for öster in Östersjön, stray 66? ä after nihil nulls 12 17). The glossed duplicate 234-235 is a decipherment of the time of this same letter, and some key values come from it (hos, ingen, sätt, sky, the nulls), so the share is no independent test of the key."
    }
   ],
   "gaps": [

@@ -1,0 +1,229 @@
+{
+ "schema_version": 1,
+ "target": "marischal1737hamilton",
+ "title": "The Earl Marischal and Ezekiel Hamilton, June 1737 (not in the catalogue): two short number passages in intercepted Jacobite letters",
+ "documents": [
+  {
+   "id": "marischal20jun1737",
+   "read": "read in part",
+   "shelfmark": "C. F. Weston Underwood papers (present place not checked); HMC, Eglinton etc. (1885), p. 498",
+   "date": "20 June 1737",
+   "year": 1737,
+   "country": "Spain",
+   "route": "George Keith, Earl Marischal, to Ezekiel Hamilton",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 10,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/reportsonmanuscr00grea/page/498/mode/1up",
+    "notes": "warrofua, with Anthropic Claude, from the page images (issue #3740); compared number by number with the page image in the review: no difference."
+   }
+  },
+  {
+   "id": "hamilton19jun1737",
+   "read": "read",
+   "shelfmark": "C. F. Weston Underwood papers (present place not checked); HMC, Eglinton etc. (1885), p. 501",
+   "date": "19 June 1737",
+   "year": 1737,
+   "country": "Netherlands",
+   "route": "Ezekiel Hamilton (signed G. B.) to George Keith, Earl Marischal",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 9,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/reportsonmanuscr00grea/page/501/mode/1up",
+    "notes": "warrofua, with Anthropic Claude, from the page images (issue #3740); compared number by number with the page image in the review: no difference."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Numbers of two and three digits for letters: the number without its last digit gives the letter, in reverse alphabetical order; the last digit is free.",
+  "symbol_kind": "digits",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "distinct_symbols": 17
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "None found for the two passages. The edition glosses one other word (Spa) and the cover name Hale."
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "crib"
+  ],
+  "attack": "crib",
+  "human_role": "warrofua directed Claude and submitted the solution. The review for the maintainers was done by an AI agent.",
+  "tools": [
+   "Python (replay.py, control.py)"
+  ],
+  "models": [
+   "Anthropic Claude (contributor; model version not stated)",
+   "Anthropic Claude Opus 5.6 (review, this folder)"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "crib",
+   "technique": [
+    "repeat/pattern analysis",
+    "crib testing"
+   ],
+   "what": "warrofua, with Claude: the gloss Spa, the repeats and the sentence give \"the rector\" (issue #3740).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis"
+   ],
+   "what": "The reverse alphabetical order and the free last digit give K, L and Y, and so \"kelly ... hale\".",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Review: numbers compared with the page images; \"Mr Hale [Kelly]\" seen on p. 499.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 19,
+   "verdict": "not applicable",
+   "notes": "Short text; see NOTES.md, Checks"
+  },
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Three letters come from the word Spa, glossed in the edition; the others from the repeats and the clear sentence around the passage.",
+  "key_evidence": "Alphabetical order of the letters; the sentence of 19 June; the cover name Hale for Kelly, explained by the edition on p. 499.",
+  "verification": [
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "warrofua, with Anthropic Claude: both passages found, key and reading (issue #3740).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3740"
+   }
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.8,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "4 of 5 cipher words given whole by the attested values of key.tsv; words with a placed, corrected or open sign are holes.",
+  "gaps": [
+   {
+    "item": "The sign 1122",
+    "blocker": "open-codes",
+    "detail": "Seen once; no list of word signs is known."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "marischal20jun1737",
+    "label": "The Earl Marischal, Madrid, to Ezekiel Hamilton, Leyden, 20 June 1737 (p. 498)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "en",
+    "state": "read in part",
+    "cipher_words": 3,
+    "holes": 1,
+    "read_share": 0.667,
+    "summary": "Not a signature: Kelly is given the cover name Hale.",
+    "note": "1 hole in 3 cipher words: the sign 1122.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3740 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "The next letter of the same writer (6 July 1737, p. 499) says 'Mr Hale [Kelly]' twice, with the edition's own explanation; 1122 is open."
+    }
+   },
+   {
+    "doc": "hamilton19jun1737",
+    "label": "Ezekiel Hamilton, Leyden, to the Earl Marischal, Madrid, 19 June 1737 (p. 501)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "en",
+    "state": "read",
+    "cipher_words": 2,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "Hamilton spoke to the rector of Leyden about the privileges of the university.",
+    "note": "No hole in 2 cipher words.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3740 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "'the rector' fits the sentence, which goes on 'when Dr. Boerhave was Rector'."
+    }
+   }
+  ]
+ }
+}

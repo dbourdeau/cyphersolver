@@ -1,6 +1,6 @@
 # Cryptanalytic Notes — Catalogue 11468 (`targets/delahuerta1924no244`)
 
-Status: read (10 of 13 cipher words exact, strict count; 76.9%; 3 single-letter telegraph/handwriting slips bracketed).
+Status: read in part (10 of 13 cipher words exact, strict count; 76.9%; 3 single-letter telegraph/handwriting slips bracketed).
 
 - **Document**: Adolfo de la Huerta (Frontera, Tabasco) to Sr. Villegas (New Orleans), cipher message no. 244 of 29 February 1924 (Catalogue 11468)
 - **Archive Source**: FAPECFT, Archivo Plutarco Elías Calles, El Colegio de México, `MX CM_CFCE_0020_0810`, PDF p. 56 ([scan](https://repositorio.colmex.mx/downloads/qv33s157g?locale=es#page=56))

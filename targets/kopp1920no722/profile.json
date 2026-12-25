@@ -145,9 +145,19 @@
         "doc": "6813",
         "label": "Kopp (relaying Lapinsky) to Chicherin, SALAMBO radiogram 722 (11 December 1920)",
         "state": "read in part",
-        "summary": "Lapinsky reports on the Polish Council of Ministers' push to conclude peace by 1 January 1921, Foreign Minister Eustachy Sapieha's upcoming trip to Paris, London, and Bucharest to present a draft reorganization of the Little Entente, and the collapse of American loan negotiations."
+        "summary": "Lapinsky reports on the Polish Council of Ministers' push to conclude peace by 1 January 1921, Foreign Minister Eustachy Sapieha's upcoming trip to Paris, London, and Bucharest to present a draft reorganization of the Little Entente, and the collapse of American loan negotiations.",
+        "cipher_words": 63,
+        "holes": 41,
+        "read_share": 0.349206,
+        "note": "Counted in the maintainer review from alignment.tsv: 22 words exact, 30 corrected, 11 unread spans, each span counted as one hole; x-markers excluded.",
+        "language": "ru",
+        "translation": "translation.md",
+        "reading_review": {"grade": "B", "by": "PR review of #3848 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "The sentences on peace by 1 January, Sapieha's journey, the Little Entente and the American loan build connected Russian. Almost half of the words need a corrected letter, and 11 spans between them are unread."}
       }
     ],
+    "fraction_read": 0.349206,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
     "credits": [
       {
         "who": "agp1p7",

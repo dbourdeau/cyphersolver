@@ -1,4 +1,4 @@
-# Prior art: Mazzini letters of 1861-1864 in the Petrarca Triumphus Mortis I key
+# Prior art: Mazzini letters of 1861-1866 in the Petrarca Triumphus Mortis I key
 
 AI work (Claude and the Gemini agent). Searches run 2026-12-17; Sinagra entry added the same evening.
 
@@ -27,3 +27,5 @@ Nazionale vols. LXV and LXVII); they are not part of this entry.
 | Cyphersolver catalogue | Quadrio; Guerzoni; Triumphus Mortis | 2026-12-17 | these letters not catalogued |
 | Cyphersolver targets, issues, PRs (repo clone, git grep on main) | Triumphus Mortis; Pallida no, ma; Guerzoni | 2026-12-17 | no target or PR |
 | The edition, vol. LXXVI, VMMCLXXXI and VMMCXLVI | index and notes (warrofua, issue #3625) | 2026-12-24 | printed bare; Greco, Cecovi and Gavirati not indexed for these pages |
+| The edition, vols. LXXIII, LXXIV, LXXVI and LXXXII, the seven letters added on 25 Dec 2026 | notes on the pages of the letters (issues #3733, #3736, and the review) | 2026-12-25 | verse groups printed bare; no reading |
+| G. Castellini, Pagine garibaldine (1909), pp. 352-354 | VMMMCLIII | 2026-12-25 | reported by warrofua (issue #3736): printed bare, the cipher not known to E. Nathan; not seen in the review |

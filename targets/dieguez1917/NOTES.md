@@ -2,11 +2,11 @@
 
 Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/34 and 78. Not catalogue entries. The scans are linked, not copied.
 
-**Read.** 318 of 331 cipher words are sure (96.1 %), in six telegrams with one key. Each telegram passes the bar by itself.
+**Read.** 318 of 332 cipher words are sure (95.8 %), in six telegrams with one key. t1, t4, t5 and t6 pass the 95 % bar by themselves; t2 and t3 pass by the short-text floor.
 
 | | Telegram | Groups | Cipher words | Sure | Restored or not read | Texts |
 |---|---|---|---|---|---|---|
-| t1 | 11 December 1917, The General commanding operations (Jefatura de Operaciones de Oriente; no name on the sheets), Saltillo, to Venustiano Carranza, President, Mexico City, very urgent, XI/481.5/34, part 1, PDF pp. 272, 274 and 273 | 856 | 175 | 168 | 7 | [reading](texts/t1_reading.md), [English](texts/t1_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_34_1.pdf#page=272) |
+| t1 | 11 December 1917, The General commanding operations (Jefatura de Operaciones de Oriente; no name on the sheets), Saltillo, to Venustiano Carranza, President, Mexico City, very urgent, XI/481.5/34, part 1, PDF pp. 272, 274 and 273 | 856 | 176 | 168 | 8 | [reading](texts/t1_reading.md), [English](texts/t1_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_34_1.pdf#page=272) |
 | t2 | 14 December 1917, Gen. M. M. Diéguez, Saltillo, to Venustiano Carranza, President, National Palace, Mexico City, XI/481.5/34, part 1, PDF p. 294 | 94 | 20 | 18 | 2 | [reading](texts/t2_reading.md), [English](texts/t2_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_34_1.pdf#page=294) |
 | t3 | 15 December 1917, Gen. M. M. Diéguez, commanding, Saltillo, to Venustiano Carranza, President, Mexico City, very urgent, XI/481.5/34, part 1, PDF p. 296 | 101 | 22 | 20 | 2 | [reading](texts/t3_reading.md), [English](texts/t3_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_34_1.pdf#page=296) |
 | t4 | 11 August 1919, Gen. M. M. Diéguez, commanding (Jefatura de Operaciones del Norte), Camargo, to Venustiano Carranza, President, Mexico City, urgent, XI/481.5/78, PDF p. 11 | 160 | 32 | 31 | 1 | [reading](texts/t4_reading.md), [English](texts/t4_translation.md), [scan](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_78.pdf#page=11) |

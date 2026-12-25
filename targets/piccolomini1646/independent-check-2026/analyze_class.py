@@ -12,8 +12,8 @@ import re, json, random, itertools, hashlib, unicodedata, sys
 from pathlib import Path
 from difflib import SequenceMatcher
 
-BASE = Path('/home/hatch/workspace/research_notes/piccolomini1646')
-REPO = Path('/home/hatch/workspace/cyphersolver-4559/repo/targets/piccolomini1646')
+BASE = Path(__file__).resolve().parent
+REPO = BASE.parent
 sys.path.insert(0, str(BASE))
 from attestation_v21 import attested   # belagdhet v2.1, oförändrad
 

@@ -36,8 +36,8 @@ import re, json, random, itertools, hashlib, unicodedata
 from pathlib import Path
 from difflib import SequenceMatcher
 
-BASE = Path('/home/hatch/workspace/research_notes/piccolomini1646')
-REPO = Path('/home/hatch/workspace/cyphersolver-4559/repo/targets/piccolomini1646')
+BASE = Path(__file__).resolve().parent
+REPO = BASE.parent
 
 # ---------- 0. frysverifiering ----------
 EXPECT = {'transcription_24874_FROZEN.txt': 'f830b341fbeeb44bb5c55a5b3af8cedc5c8e7d6150886110b2e414a990a1e347',
@@ -60,11 +60,11 @@ print('Frysta transkriptioner verifierade mot sha256.')
 # Vakter: ett belagt ord måste innehålla en vokal; enbokstavsord räknas bara om de är
 #   a, e, o, à, è (riktiga enbokstavsord på italienska).
 lex = set()
-for line in open('/home/hatch/workspace/cyphersolver-4559/repo/targets/alderotti1431/verification/test/freeze/lex_italian.txt', encoding='utf-8', errors='replace'):
+for line in open(REPO.parent/'alderotti1431/verification/test/freeze/lex_italian.txt', encoding='utf-8', errors='replace'):
     w = line.strip().lower()
     if w and not w.startswith('#'): lex.add(w)
 lexB = set()
-for line in open('/home/hatch/workspace/cyphersolver-4559/repo/targets/ruggieri1543/audit_lexicon_cinquecento.txt', encoding='utf-8', errors='replace'):
+for line in open(REPO.parent/'ruggieri1543/audit_lexicon_cinquecento.txt', encoding='utf-8', errors='replace'):
     w = line.strip().lower()
     if w and not w.startswith('#'): lexB.add(w)
 GAZ = {'michele','sala','sebastiano','roma','vienna','vienno','baviera','bauiera',
