@@ -18,4 +18,4 @@ Sam [… MM Pan] zdrowie swoje miej na pieczy i nie każdemu duchowi wierz. Kurf
 
 ## State of the reading
 
-First published decipherment, to our knowledge. 320 groups, 71 words. Published under Daniel Bourdeau’s rule: 95% of words read as sense, counted on the enciphered part only. Here: 71 of 71 words read as sense (100%): 68 certain (95.8%), 2 probable (2.8%), 1 restored from the sense (1.4%), 0 unresolved. Sure words only: 68 of 71 = 95.8% (kozdem became certain on 18 Dec 2026, one human reader, see NOTES). Reasons in the notes.
+First published decipherment, to our knowledge. 320 groups, 71 words. Published under Daniel Bourdeau’s rule: 95% of words read as sense, counted on the enciphered part only. Here: 71 of 71 words read as sense (100%): 68 certain (95.8%), 2 probable (2.8%), 1 restored from the sense (1.4%), 0 unresolved. Sure words only: 68 of 71 = 95.8% (kozdem became certain on 25 Dec 2026, one independent human reader, see NOTES). Reasons in the notes.

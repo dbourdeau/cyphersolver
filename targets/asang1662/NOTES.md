@@ -77,9 +77,9 @@ a `sign_check`.
 
 Fact observed. Rule written and hashed before the sheet was built (SHA-256 ac8861c8...99ea), answer key kept outside the sheet. Six questions, each a choice among clickable sign images, two witnesses of known answer (T1, T2). The reader, Brice Dudout, declared that he had not seen the expected reading. Both witnesses answered correctly. For the three target questions he chose the ordinary O (V4 group 2) for Q1 and Q3, and the V2 group 13 sign for Q2; he remarked that two of the options are the same sign. By the rule fixed beforehand, the sign of V2 group 11 (O2) is judged by one human reader (Brice Dudout), expected reading not seen, witnesses correct, to be a variant of the ordinary O; the 10x AI re-read of 18 Dec had disagreed. The DECODE images are not republished and stay in a private folder.
 
-Effect. kozdem{u} -> kozdem (certain). Read counts, sure words only: before 67 of 71 = 0.944, after 68 of 71 = 0.958; with probable and restored words counted as read the share was and stays 71 of 71. Remaining holes: {kogs}, Cur{f}irst (probable), zapowiedzie[i]li (restored).
+Effect. Not applied: same reader as #2560. On this answer alone the count stays 67 of 71 = 0.944 (it would have been 68 of 71 = 0.958; see the section of 25 December below); with probable and restored words counted as read the share was and stays 71 of 71. Remaining holes: {kogs}, Cur{f}irst (probable), zapowiedzie[i]li (restored).
 
-Limits (analysis, not fact). One human reader only, not an independent second reader; a rule checked on 6 questions (3 targets), fewer than 8, so this is not a `sign_check`. The class is not changed here: the share reaches the 95% bar, the other conditions (a gap not yet tried, a second reader, the reviewer's decision) are left to the maintainer; the audit (docs/_check_writeup.py, section F) will list the target as meeting the bar.
+Limits (analysis, not fact). One human reader only, not an independent second reader; a rule checked on 6 questions (3 targets), fewer than 8, so this is not a `sign_check`. The class is not changed here: the other conditions (a gap not yet tried, a second reader, the reviewer's decision) are left to the maintainer; the audit (docs/_check_writeup.py, section F) will list the target as meeting the bar.
 
 ## Sibling, key and print checks (17 Dec 2026)
 
@@ -136,7 +136,7 @@ other transcription is Brice Dudout's own atlas and his shape-sheet answers (iss
 - [x] print: no edition found (web search in Polish, GL.htm, Tomokiyo, DECODE records).
 - [x] key-rebuild: key recovered on the front and tested on the held-out reverse.
 - [x] retry: rare groups sought in the sibling slips (W = f found, O2 not); the blot has no better image; a shape sheet of 16 Dec 2026
-  (issue #2560, one reader who knows the reading) left kozdem{u} undecided; the planche of 18 Dec 2026 (below) settled it with one human reader who had not seen the expected reading; a second reader is still welcome.
+  (issue #2560, one reader who knows the reading) left kozdem{u} undecided; the same sheet of 18 Dec 2026 was answered on 25 Dec by an independent human reader, and the word is counted on that answer (below).
 
 ## The same sheet answered by an independent reader (25 December 2026)
 

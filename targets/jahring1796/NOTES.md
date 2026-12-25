@@ -1,6 +1,6 @@
 # jahring1796: an unsigned cipher note among the letters of Hofrat Jähring, Darmstadt, 1796
 
-Contributed by Brice Dudout (dudout), 25 Dec 2026, with Claude agents. Status: read in part (73 of 91 words sure).
+Contributed by Brice Dudout (dudout), 25 Dec 2026, with Claude agents. Status: in progress (73 of 91 words sure, 80.2%; the full-size scan has not been used).
 
 ## Document
 
@@ -72,8 +72,17 @@ two web searches gave only finding-aid entries for the Jähring letters. DECODE 
 
 ## Remaining gaps
 
-- L12: the abbreviation before "bezahlen".
-- L04: the blotted sign in "sein".
-- L13: which letters are cited, and whether 4 is n or m.
-- c or e in L01 and L06, and the slips listed in reading.md: the full-size scan could settle some of them.
-- The writer, the addressee and the date.
+- L12: the abbreviation before "bezahlen" - blocker: workable; seen only on screen captures, not on the full-size scan
+- L04: the blotted sign in "sein" - blocker: workable; the same
+- L13: which letters are cited, and whether 4 is n or m - blocker: too-short
+- c or e in L01 and L06, and the slips listed in reading.md - blocker: workable; the full-size scan could settle some of them
+- The writer, the addressee and the date - blocker: not-attempted; the other images of 487/5 are not described here
+
+## Escalation
+
+- [ ] siblings: 487/4 is `targets/jahring1792`, another cipher; the other images of 487/5 are not described here
+- [ ] clear-pages: only the left page of image 003 is described (the end of a clear letter signed Jähring)
+- [x] known-keys: the key of jahring1792 (constantinopolitanus) was tried and fails
+- [ ] print: two web searches only; DECODE not consulted, Cryptiana not read page by page
+- [x] key-rebuild: fitted by program on lines 1-7, tested on lines 8-15
+- [ ] retry: the doubtful signs on the full-size scan

@@ -91,7 +91,7 @@ What I have written about the shortage of money and the difficult, slow collecti
 entirely certain.
 
 **Counts.** 10 cipher words: 6 sure (*en, macht, gelt, rijxdagh, geconsenteert, geschreven*), 4 probable, none unread: 6 of 10 = 60%,
-with the 4 probable words counted as holes. No group of the six sure words has a proposed value.
+with the 4 probable words counted as holes. Under the read bar and with a gap that can still be worked, this letter counts as decoded, not read. No group of the six sure words has a proposed value.
 - *waertoe*: not a sure word, for two reasons. Its second group is 5 = a, a value the table marks as proposed (from *affaires*, 18 Oct); and
   the fourth group is under a blot, only its final 9 shows; 49 (r) is restored from the word.
 - *wil*: 60 is not in the table (59 is w); the value is not added to `key.tsv`.
@@ -111,6 +111,33 @@ No person checked the image. Images are not committed.
 Witt and the date): nothing on this letter found. Not consulted: Fruin and Japikse, *Brieven van/aan Johan de Witt*
 (1906-1922); DECODE.
 
+## Two letters of January 1654 (vol. V pp. 291 and 294): added 25 Dec 2026
+
+Found by warrofua, with Anthropic Claude (issue #3756, CC BY 4.0 by the statement in issues #3719 and #3726), in the edition of 1725, which prints the
+numbers bare. Read with `key.tsv` **unchanged**. The numbers were compared with the page images in the review: no difference.
+
+| Letter | Groups | Table gives | Reading |
+|---|---|---|---|
+| Uppsala, 9 January 1654, p. 291 | `7,33,34,28,7,37,52,27,15 {met} 144` | alliantie {met} Polen | the same |
+| Uppsala, 16 January 1654, p. 294 | `5,34,33,28,8,38,12,29,19,36,15,52,144` | alli?ncie met Polen | alli[a]ncie met Polen |
+
+> Ick kan niet naelaeten te seggen, dat ick met bekommernisse ben over 't handelen van **alliantie** met **Polen** in desen tydt, dat Ryck is tegenwoordig
+> soo gesteldt ende gelegen, dat ick niet weet, wat voordeel met het selve is te doen
+
+I cannot but say that I am uneasy about treating of an **alliance** with **Poland** at this time; that kingdom is now in such a state that I do not know what
+advantage there is in it.
+
+> Ick verneem gaerne, dat omtrent de **alli[a]ncie met Polen** langhsaem gegaen wordt
+
+I am glad to hear that they are going slowly about the **alliance with Poland**.
+
+**Counts.** 9 January: 2 of 2 cipher words, every value from a gloss. 16 January: 2 of 3; *alli[a]ncie* has 5 = a, a proposed value, and 8, which is not in the
+table (8 = a would fit beside 6 and 7). *alliantie* of 9 January is an independent support for *alliancie* of 2 December.
+
+**The same table in print.** Issue #3730 quotes a table which R. Fruin printed in 1906 (Brieven van Johan de Witt I, p. 72) for the letters between De Witt and Beverningk.
+It has the same value for every one of the 51 letter numbers of `key.tsv`, the proposed ones included, and gives 1-8 = a and 60 = w (targets/beverningk1653). We have not
+seen Fruin's page. If it is confirmed, the values marked "proposed" here have a source and the counts of all the letters can be raised.
+
 ## Prior art
 
 None found by the contributor in this repository's ledger, leads or the public issues and PRs; other Van Beuningen
@@ -120,8 +147,9 @@ not searched in the review. The letter is in no catalogue entry or lead of this 
 
 ## Remaining gaps
 
-- 10 May 1653: the proposed values 4 (*schaersheyt*) and 5 (*waertoe*), the blotted fourth group, the value of 60, and 33 against 31 in *onbreeckt* - blocker: illegible; a larger scan might settle the blot and the 33/31
+- 10 May 1653: the proposed values 4 (*schaersheyt*) and 5 (*waertoe*), the blotted fourth group, the value of 60, and 33 against 31 in *onbreeckt* - blocker: workable; the copies were made from a 2000 px view, and the archive serves this view at 5390 px
 - alliancie and ouverture: the proposed values 4, 55, 57, 58 (and 5, 20, 21 on 18 Oct) - blocker: no-key-material; each is fixed by the word it stands in, only a gloss of these groups in a sibling letter would anchor it
+- 16 January 1654, alli[a]ncie: 5 is a proposed value and 8 is not in the table - blocker: no-key-material; Fruin's table (1906, p. 72), if confirmed, gives both
 - 16 Dec qualijck: the last group 32 or 82 - blocker: illegible; 59/54 settled as 54 (issue #1907)
 - The rest of inv. 2011 and the fourth run of dots on p. 277 of the edition: any further cipher beyond the three lines was not transcribed - blocker: no-key-material; the contributor claims only the passages listed
 
