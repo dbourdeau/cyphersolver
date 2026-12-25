@@ -1,4 +1,6 @@
-# seggerde1540 - cipher passages of a Brunswick letter of July 1540 (HStAM 3 Nr. 774), decoded with the key on f. 4 (decoded, not read until a reading_review is recorded)
+# seggerde1540 - cipher passages of a Brunswick letter of July 1540 (HStAM 3 Nr. 774), deciphered with the archival key on f. 4: read in part, 54 of 60 cipher words
+
+Status: in progress (24 Dec 2026: read in part by the strict count, 54 of 60 cipher words; the sibling cipher of the same file, Schmidt's May 1540 letter, is still to be opened, and the three open points need the Arcinsys images, which this session could not reach; no write-up yet)
 
 **Document.** Joachim von Seggerde (court marshal) and Balthasar von Stechau (Großvogt of Wolfenbüttel) to Duke Heinrich the Younger of Brunswick-Wolfenbüttel, dated at the end "Montag nach Margarethe" (pencil date on f. 22: 15 July 1540). Hessisches Staatsarchiv Marburg, Best. 3 (Politisches Archiv Landgraf Philipps), Nr. 774, ff. 22-27, Arcinsys images 41-50 (https://arcinsys.hessen.de/arcinsys/detailAction.action?detailid=v3200165). The file is part of the papers of Duke Heinrich captured by Hesse in 1542/1545 ("Aktenbeute"). Images are not copied into this repository; links only.
 
@@ -27,15 +29,93 @@
 - The p sign: the key leaves p blank. A flat Z-shaped sign (noted Zp) occurs in "Rauens-p-urg" (three times) and "Plato"; the value p is inferred from these names (probable). It may be only a variant of r (2); the distinction is weak on the images.
 - Short text: no portion held out from the July letter itself; Test 1 on the sister letter plays that part.
 
-## Word ledger (cipher words of the July letter, our count)
+## Word ledger (cipher words of the July letter)
 
-60 cipher words: **49 sure, 10 probable, 1 unresolved** (81.7% sure, 98.3% sure + probable).
+**Strict recount, 24 Dec 2026** (README word rule of 19 Nov 2026: a word is read when the key gives every letter for the
+signs as transcribed, nothing supplied; `reading.txt`, clear words in angle brackets, not counted): **60 cipher words,
+54 read, 6 holes (0.900)**.
 
-- Probable (10): Rauens{p}urg x3 (p sign value inferred, see above; the person is not identified); {Plato} (same sign; Plato von Helversen is a known name of the period, not checked in a source here); {gegengarde}/{gegengard} x2 (decoded letter for letter; the sense "counter-band of soldiers" rests on context); {bür[g]er} (frozen transcription has r r, the sense requires g: our misreading or the writer's); {Amelongsen} (decoded as written; the margin gloss reads Amelunxen); Bulaw (Bülow, written so); Helverssen (decoded as written; family name Helversen).
-- Unresolved (1): <bost> in R19 (decoded b-o-s-t; sense not found).
-- The blind reader's stricter count (45 sure / 14 probable / 3 unresolved of 62) also marks dan, holen, vberfeld, abgreiffung and schencken on sense; the letters of these words are not in doubt.
+- Holes (6): Rauens[p?]urg x3 and [P?]lato (the p is a value from context for the flat Z sign, which is not on the key
+  sheet; section "Escalation pass" below); bur[g]er R11 (r r in the frozen transcription, the sense needs g); [J]ost R19
+  (transcribed b-o-s-t).
+- Read as written (5 tokens, marked probable on 22 Dec for identification only, no letter supplied): Bulaw (Bülow),
+  Heluerssen (Helversen), Amelongsen (the margin gloss reads Amelunxen), gegengarde and gegengard (Garde, a band of
+  masterless soldiers; "a counter-band", from context). Who Dietrich von Bulaw, Plato von Helversen and Georg von
+  Rauenspurg were is not checked in a source; that does not change what the key gives.
+- `research/reading_audit/v10_relabel.py` measures the file at 0.939 (6 holes of 93 "words"): it counts the line labels
+  (R01, f., 22r) as words. The figure that counts is 54 of 60.
+- Before (22 Dec 2026): 49 sure, 10 probable, 1 unresolved of 60 (0.817). The blind reader's stricter count (45 sure /
+  14 probable / 3 unresolved of 62) also marked dan, holen, vberfeld, abgreiffung and schencken on sense; the letters of
+  these words are not in doubt, and they read in the clear context.
 
-## Open
+## Work of 24 Dec 2026 (an escalation pass by this project)
+
+An escalation pass by this project, from the files in this folder; no image was opened (credits above unchanged).
+
+1. **Access.** `arcinsys.hessen.de` (the images of HStAM 3 Nr. 774) is refused by this session's network allowlist, so
+   neither the sibling cipher in the file nor the doubtful signs could be looked at. `www.deutsche-biographie.de` (NDB)
+   and `www.deutschestextarchiv.de` (the corpus of the `lang/` model `de-1500s`, not cached here) were refused too.
+2. **Recount** by the current word rule (ledger above): 0.817 -> 0.900. No new value was assumed; five tokens the key
+   spells in full lost a mark that had been put for identification.
+3. **Why p is blank on the key sheet (key-structure check).** The f. 3 reading of the whole April letter (24 passages,
+   `frozen/lecture-f3-complete.txt`) uses exactly the 21 letters the key gives (a-i, k-o, r-w, z); j, p, q, x and y never
+   occur in it. The key sheet was therefore most likely compiled from the April letter by the archivist, and the blank
+   p means "not seen there", not "no sign". The flat Z sign of July is the only sign outside the key. Of the letters the
+   key does not give (j, p, q, x, y) only p makes words in both places it stands (Rauens_urg, _lato); the writer uses
+   the key's b sign for -burg in Oldenburg (R03, R06) and the flat Z in Rauens-_-urg, as in the common Upper German
+   spelling -purg. So Zp = p by elimination. The value is taken from the very words it reads and after the held-out test
+   of 22 Dec, so it is **not covered by that test**: the four words stay holes until a fresh text with p in this key
+   (the May letter, if it has one) is read with p frozen beforehand.
+4. **R19 bost.** "Die drei gebrüder von Mönnichhausen ... Ir keiner aber, als bost, allain ist zu hause gewesen": the
+   word is a first name. A web search returned the NDB entry on Hilmar von Münchhausen (b. 1512), whose summary says his
+   elder brothers Jobst and Johann brought him up, served Heinrich the Younger and fell at Sievershausen (9 July 1553);
+   the entry itself could not be opened here (seen in a search summary only, not checked). With three brothers and one
+   at home, "bost" is most likely **Jost** (Jobst). The key has no j (none in April either); the writer would be
+   expected to use the i sign (looped l), and the transcription has the b sign (reversed c with hook): a writer's slip or
+   a misreading here, which only the image can tell. Read [J]ost, a hole.
+5. **Language-model scoring** of the candidates for the flat Z sign and for R19 was planned with `de-1500s` and not
+   run (corpus host refused, no cache). The f. 3 bigram model of `measure.py` has no p and cannot judge it.
+6. **Reading review** (profile `reading_review`): the 19 passages read in their clear context as coherent sentences
+   with scattered holes, grade A, by an AI agent of this pass (not the session that made the reading, not blind to it).
+
+## Remaining gaps
+
+- Flat Z sign in Rauens[p?]urg x3 (R01, R04, R07) and [P?]lato (R10): 4 words - blocker: workable; p by elimination
+  (section above), not covered by the held-out test; to settle, open Schmidt's letter to Stopler of May 1540 (near
+  Arcinsys images 35-38) for a p in this key, and look at the four signs beside the key's r (2) on the images.
+  `arcinsys.hessen.de` was refused in this session.
+- R11 bur[g]er: 1 word - blocker: workable; the frozen transcription has r r where the sense needs g; reread the sign on
+  image 46 (24v l. 7) to tell the writer's slip from a misreading here (same host).
+- R19 [J]ost: 1 word - blocker: workable; transcribed b-o-s-t, Jost (Jobst von Münchhausen) from the context and the NDB
+  summary; reread the first sign on image 47 (25r l. 30), and check the NDB entry and the Münchhausen family history
+  (1872) for the brothers' names in 1540.
+
+## Escalation
+
+- [ ] siblings: the April sister letter (f. 2) was opened on 22 Dec 2026 (passages 1-8, the held-out test); its f. 3
+  reading of all 24 passages has no p, j, q, x or y, so it cannot settle the flat Z sign. Schmidt's May 1540 letter to
+  Stopler in the same file (near images 35-38) and April passages 9-24 are not opened: arcinsys.hessen.de refused here.
+  DECODE not searched in this pass.
+- [x] clear-pages: f. 3 is the archivist's reading of the April letter (used for the held-out test); the margin glosses of
+  f. 25r (Gebhart Schenck, von Mönnichhausen / Amelunxen) agree with the decode; no clear copy of the July letter is known.
+- [x] known-keys: the key on f. 4 is the key of this correspondence and is the one applied; no other key of Seggerde,
+  Stechau or Heinrich's chancery of 1540 is known to this project.
+- [x] print: Küch, Politisches Archiv I (1904), pp. 485-486, no. 774 (summary only, no text); Lenz, Briefwechsel I-III
+  (nothing on this letter); 24 Dec 2026 web searches for Plato von Helversen, Georg von Rauenspurg and the Münchhausen
+  brothers in 1540: nothing printed on the letter.
+- [x] key-rebuild: the flat Z sign valued p by elimination from the key's letter set and its two contexts (section
+  above); not covered by the held-out test.
+- [x] retry: every hole retried against the key and the context on 24 Dec 2026 (bost -> [J]ost; Bulaw, Heluerssen,
+  Amelongsen, gegengarde, gegengard read as written); the image retries of R11, R19 and the flat Z wait for the images.
+
+## Transcription doubts
+
+- flat Z sign "Zp" (R01, R04, R07, R10) - read: p by elimination; checked: decode, transcription; not on the key sheet,
+  not yet compared with the r sign on the enlarged image (open).
+- "2 2" in R11 (24v l. 7) - read: bur[g]er, a hole; checked: decode, transcription; the image not reread (open).
+- first sign of R19 (25r l. 30) - read: [J]ost, a hole; checked: decode, transcription; the image not reread (open).
+
+## Open (22 Dec 2026, kept)
 
 - Check the literature on Heinrich the Younger for a print of this letter or of the margin decipherment.
 - Identify Georg von Rauenspurg and settle the p sign; reread R11 (bürger) and R19 (bost) on the image at higher magnification.
