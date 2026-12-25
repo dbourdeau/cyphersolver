@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "hstam3-774-f22",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "Hessisches Staatsarchiv Marburg, Best. 3 (Politisches Archiv Landgraf Philipps), Nr. 774, ff. 22-27 (Arcinsys images 41-50)",
    "date": "15 July 1540 (pencil date on f. 22; dated 'Montag nach Margarethe' at the end)",
    "year": 1540,
@@ -80,9 +80,9 @@
    "claude-opus-5.5",
    "one blind AI helper (claude-sonnet, word division of the decoded letters)"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-12-22",
-  "last_date": "2026-12-22"
+  "last_date": "2026-12-24"
  },
  "solution": [
   {
@@ -108,6 +108,58 @@
    ],
    "what": "Read as German: 60 cipher words, 49 sure, 10 probable, 1 unresolved; a blind helper's word division agrees, its stricter sense count is 45/14/3 of 62.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "access",
+   "what": "Escalation pass: the Arcinsys images of HStAM 3 Nr. 774 (siblings: Stephan Schmidt's May 1540 letter near images 35-38, April passages 9-24 on f. 2; and the R11, R19 and flat-Z signs at higher magnification) could not be opened: arcinsys.hessen.de is refused by this session's network allowlist. www.deutsche-biographie.de and www.deutschestextarchiv.de (corpus of the lang/ model de-1500s) were refused too.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "technique": [
+    "other"
+   ],
+   "what": "Strict recount by the README word rule (19 Nov 2026): a word is read when the key gives every letter for the signs as transcribed. Bulaw, Helverssen, Amelongsen, gegengarde and gegengard are spelt in full by the key, so their {} marks (put for identification, not for any supplied letter) were taken off; Rauens-p-urg x3 and Plato (the p is a value from context for a sign not on the key sheet), bür[g]er (r r as transcribed) and the R19 word stay holes. 60 cipher words, 54 read, 6 holes (0.900); before, 49 sure of 60 (0.817). reading.txt rewritten with the clear words in angle brackets and every hole marked [x] or [x?].",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "contextual inference"
+   ],
+   "what": "Why the key sheet leaves p and q blank: the letters of the f. 3 reading of the whole April letter (24 passages) are exactly the 21 letters the key gives (a-i, k-o, r-w, z); j, p, q, x, y never occur in it. The f. 4 key was therefore most likely compiled from the April letter, and its blank p means 'not seen there', not 'no sign'. The flat Z sign of July is the only sign outside the key; of the letters the key does not give (j, p, q, x, y), only p makes words in both places where it stands (Rauens_urg, _lato), and the writer uses the key's b sign in olden-b-urg R03 but the flat Z in Rauens-_-urg, as in the common spelling -purg. So Zp = p by elimination. The value comes from the same words it reads, after the held-out test of 22 Dec, so it is not covered by that test; the four words stay holes until a sibling with p (the May letter) is read.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "literature search",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "R18-R19 'the three brothers von Mönnichhausen ... none of them except bost was at home': a web search returned the NDB entry on Hilmar von Münchhausen (b. 1512), whose summary says his elder brothers Jobst and Johann, who brought him up, served Heinrich the Younger and fell at Sievershausen in 1553 (the entry itself could not be opened: www.deutsche-biographie.de refused). 'bost' is then most likely Jost (Jobst), with the first sign transcribed as the key's b; the key has no j, and the writer would be expected to use the i sign. Read [J]ost: still a hole (a letter the key does not give for the sign as transcribed) until the image settles writer's slip or misreading.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "statistics",
+   "technique": [
+    "language-model scoring"
+   ],
+   "what": "Planned: score every letter for the flat Z sign in Rauens_urg and _lato, and the alternatives for R19, with lang/ model de-1500s. Not run: the model is not cached and its corpus host (www.deutschestextarchiv.de) is refused here; the f. 3 bigram model has no p and cannot judge it.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Reading review of the 19 passages in their clear context by an AI agent of this escalation pass (not the session that made the reading, but the same kind of model and not blind to it): grade A, coherent sentences with scattered holes (the six holes are in names, one common noun and one first name).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -116,28 +168,28 @@
   "contribution": [
    "transcription"
   ],
-  "class": "not read",
-  "fraction_read": 0.817,
+  "class": "read in part",
+  "fraction_read": 0.9,
   "fraction_read_method": "measured",
-  "fraction_read_source": "NOTES.md word ledger: 60 cipher words, 49 sure, 10 probable, 1 unresolved (bost).",
+  "fraction_read_source": "reading.txt, cipher words only (clear words in angle brackets), strict count of 24 Dec 2026: 60 cipher words, 54 read, 6 holes (Rauens[p?]urg x3, [P?]lato, bur[g]er, [J]ost).",
   "key": "partial",
   "key_evidence": "key table in the same file",
   "verification": [
    "key confirms",
    "historical consistency"
   ],
-  "notes": "Short text, decoded, not read; checked with shuffled keys and a blind second reader. The freeze was time-stamped, not pushed, before the measure.",
+  "notes": "Short text (60 cipher words); key from the archive, checked on the April sister letter against the f. 3 reading and with shuffled keys; read in part at 54 of 60 words. The three open points all need the Arcinsys images (not reachable from the 24 Dec 2026 session) and are still workable; the target stays in progress until the May 1540 sibling letter is opened.",
   "gaps": [
    {
-    "item": "R19 'bost'",
+    "item": "flat Z sign (p by elimination) in Rauens[p?]urg x3 and [P?]lato: 4 words",
     "blocker": "workable"
    },
    {
-    "item": "value of the flat Z sign (p?) in Rauenspurg and Plato",
+    "item": "R11 bur[g]er: r r in the transcription, the image to be reread",
     "blocker": "workable"
    },
    {
-    "item": "R11 bür[g]er, r r in the transcription",
+    "item": "R19 [J]ost (transcribed b-o-s-t; Jobst von Münchhausen from the NDB summary): the first sign to be reread",
     "blocker": "workable"
    }
   ],
@@ -171,13 +223,23 @@
     "decryption": [
      "decryption.txt"
     ],
-    "summary": "Brunswick news of July 1540: reports of Georg von Rauenspurg and Dietrich von Bülow from Oldenburg; letters to Oldenburg and East Frisia held back; a counter-band not yet needed; nothing can be done without the captains knowing; Plato von Helversen's report; seizing burghers in reprisal; the enemy's men roam the country; spies on Gebhart Schenck; the brothers von Münchhausen and Amelunxen.",
+    "summary": "Brunswick news of July 1540: reports of Georg von Rauenspurg and Dietrich von Bülow from Oldenburg; letters to Oldenburg and East Frisia held back; a counter-band not yet needed; nothing can be done without the captains knowing; Plato von Helversen's report; seizing burghers in reprisal; the enemy's men roam the country; spies on Gebhart Schenck; the brothers von Münchhausen and Amelunxen, of whom only Jost (probably Jobst von Münchhausen) was at home.",
     "language": "de",
-    "state": "decoded, not read",
+    "state": "read in part",
     "cipher_words": 60,
-    "holes": 11,
+    "holes": 6,
     "reading": "reading.txt",
-    "translation": "translation.md"
+    "translation": "translation.md",
+    "read_share": 0.9,
+    "clear_markup": "⟨⟩",
+    "reading_review": {
+     "grade": "A",
+     "by": "AI agent of the escalation pass of 24 Dec 2026 (not the session that made the reading)",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2026-12-24",
+     "note": "Read in the clear context of ff. 22-27: every passage builds into its sentence; holes in four name tokens (one sign), one common noun (bürger) and one first name (Jost)."
+    }
    }
   ]
  }
