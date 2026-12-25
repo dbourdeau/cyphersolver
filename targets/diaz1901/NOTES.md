@@ -22,6 +22,9 @@ Simulated annealing on this table model, with twenty alphabets, was run on the f
 
 The plan and the key were hashed before the held-out part was decoded. Details in [verification/README.md](verification/README.md).
 
+## Independent check of the key
+Reyes describes this table in a letter to Governor Pedro Benítez Leal of Nuevo León, Mexico City, 3 March 1900 (CEHM-Carso, [DLI-1.33.16375](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI-1/33/16375/DLI-1.33.16375.0001.jpg)), found by Tarruck Wheeler (issue #3640). A letter is written with a figure from the left and the figure above it: "la *a* se designa con los números 17-37-57; la *m* con los números 20-40-60; y la *z* con los números 78-88 y 98." All nine numbers are those of `key.tsv`; 40, 78, 88 and 98 are not used in the telegram and were known from the order only. The review read the nine numbers on the scan. The last two figures of the year are under the archive's watermark; 1900 is the contributor's date, from the place in the copybooks. The key sheet itself is not with the letter. On the same day Reyes sent another table to the mayor of Monterrey ([reyes1901](../reyes1901/NOTES.md)).
+
 ## Transcription
 The first transcription is by agp1p7 (PR #2588, 182 numbers). A second agent of the same model as the solver then read the scans without key or first reading and found 183. The two differ in seven places; six of the second reader's versions mend a word (*indiscrecion*, *nuestros*, *ser diplomáticas*, *fiestas*, *mes*). The seventh is the 21 or 29 in *por*. The published transcription is the second one.
 
@@ -43,7 +46,7 @@ The first transcription is by agp1p7 (PR #2588, 182 numbers). A second agent of 
 - 30 of 33 cipher words need nothing supplied (91 %). That is under 95 %, so the class is `read in part`, although the whole text makes sense.
 - The test was run on agp1p7's transcription, before the second reading.
 - No person has checked the transcription or the reading.
-- Letters of the table that the text does not use (k, ch, rr, w, x and others) follow from the order only.
+- Letters of the table that the text does not use (k, ch, rr, w, x and others) follow from the order only; the letter of 3 March 1900 confirms the order for a, m and z.
 
 ## Prior work
 None found on 22 Dec 2026: catalogue 11346, whose check of 19 December names DECODE, Tomokiyo, Lasry, the CEHM description and the literature; targets/, open pull requests with their files, and issues. targets/escontria1902 tried its own key here on 21 December, without result. Not checked: DECODE, Cryptiana and HCPortal live, and Roberto Narváez's book of 2019. No claim of priority.

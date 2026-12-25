@@ -1,0 +1,40 @@
+# Bernardo Reyes to Colonel Luis Cerón, 28 December 1891
+
+Status: read in part. *no [1831]ará para campaña*: 2 of 4 cipher words. The verb is a code word (1831) and the ñ of *campaña* is supplied.
+Key state: letter table complete but for ñ; of the code list only 4059 (usted) is known.
+
+CEHM-Carso, Fondo DLI, [DLI-1.7.4541](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI-1/7/4541/DLI-1.7.4541.0001.jpg), Reyes's copybook, page 612, Monterrey to Nuevo Laredo, catalogue 11451.
+
+[Transcription](transcription.txt) · [key](key.tsv) · [key output](decryption.txt) · [Spanish](reading.md) · [English](translation.md) · [decode.py](decode.py)
+
+## What it says
+
+The lieutenant colonel of the 6th Regiment will not [verb] for the campaign; Reyes asks who the major is. On the same page Reyes orders Lt. Col. Alejo Ramos to put himself under Cerón's orders. By the contributor's account a clear letter of the same day (DLI-1.7.4528, not opened in the review) says that Ramos must never go out alone with a force. So the sentence most likely calls him unfit for the campaign; the verb itself is not known.
+
+## Key and evidence
+
+The key comes from another telegram, Cerón to Reyes, Laredo, 25 November 1892 (DLI.17.3297.1), which has a period translation on its fourth image. Three rows of letters; tens 2, 6, 7; 1, 5, 9; and 3, 4, 8. The review read the [first page](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/17/3297/1/DLI.17.3297.1.0001.jpg) and the [translation](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/17/3297/1/DLI.17.3297.1.0004.jpg) and applied the table: *oficina telegráfica, Saltillo, Alberto, Pro, en ésta, confianza, adicto, Inspector, Pablo González* come out, with a few slips of one figure. Pages 2 and 3 were not read in the review.
+
+The 13 numbers of this letter were compared with the scan: no difference. The contributor's shuffle test was not repeated; the text is too short for it to carry much.
+
+## Prior work
+
+None found. The catalogue entry had the same transcription and no reading.
+
+## Remaining gaps
+
+- 1831 (a verb of the code list, with the ending "ara" in clear) - blocker: no-key-material; the list was sent to Cerón in December 1891 and is not in the copybook
+- ñ in "campaña" - blocker: no-key-material; 55 is not in the translated telegram
+
+## Escalation
+
+- [x] siblings: DLI.17.3297.1; it has 4059 (usted) but not 1831
+- [x] clear-pages: the period translation of that telegram
+- [x] known-keys: the list of General García ([garcia1892](../garcia1892/NOTES.md)) has other numbers (his *usted* is 3557)
+- [x] print: none found
+- [x] key-rebuild: the letter table
+- [ ] retry: another telegram between Reyes and Cerón with a clear copy may have 1831
+
+## Provenance and licence
+
+Tarruck Wheeler with Claude, issue #3725, CC BY 4.0. Comparison with the scan and `decode.py`: the maintainers' AI agent. No person has checked the text. The scans belong to CEHM-Carso and are linked, not copied.
