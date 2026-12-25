@@ -38,6 +38,9 @@ targets/sfondrato1582/SIGNES-2.md -text
 targets/sfondrato1582/AMENDMENT-1.md -text
 targets/sfondrato1582/CALIBRATION.txt -text
 targets/sfondrato1582/MEASURE.txt -text
+# hua215 sign board: the hashed key has rows ending in a tab
+research/sweep_2026-12-24_hua215_portroyal/sign_board/key.tsv whitespace=-blank-at-eol
+
 # hashed:start (tools/frozen_attributes.py --write; do not edit by hand)
 lang/* -text
 lang/lexicons/* -text
@@ -93,6 +96,7 @@ research/fraustadt_1717_12_28/* -text
 research/laurens_bourdieu_1782/heldout/* -text
 research/sweep_2026-12-24_hua215_portroyal/* -text
 research/sweep_2026-12-24_hua215_portroyal/second_reading/* -text
+research/sweep_2026-12-24_hua215_portroyal/sign_board/* -text
 research/vetting_2026-11-16_ajbeling/1637/* -text
 research/vetting_2026-11-18_ajbeling/wicham/* -text
 research/vetting_2026-11-18_ajbeling/wicham/key/* -text
