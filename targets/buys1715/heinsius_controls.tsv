@@ -1,0 +1,11 @@
+# Blind test on the two letters to Heinsius, 25 Dec 2026. An AI agent that had not made the match drew up, for each of the 15 places, the entries that a book has under the printed number (all marks).
+# Two AI judges got the sets in random order, without being told what they were, and said which candidate fits each place; then they scored the two sentences 0-3.
+# Rule fixed before: probable = the real book fills at least 13 of 15 with a coherent sentence for both judges, and no control fills more than 9 or scores 2. The judges chose among the marks by the sense: the test does not show which mark stood in the letter.
+set	filled_judge1	filled_judge2	scores_judge1 (10 May, 19 Aug)	scores_judge2
+book 1211	15	15 (14 if the doubled "het" at 59 counts against it)	3, 3	3, 3
+book 1211 moved by +7	0	2	1, 1	1, 1
+book 1211 moved by -7	0	0	1, 1	1, 0
+book 1211 moved by +23	0	0	0, 1	0, 1
+book 1211 moved by -23	0	0	0, 1	1, 1
+book 1219 (1.10.29)	0	0	1, 1	1, 1
+book 1227 (1.10.29, 1730)	0	0	0, 0	0, 0
