@@ -1,0 +1,41 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+f21r.L02	Q1H1A1L2B1	{Q1}halb	# halb,	unread
+f21r.L02	G1E1B1F1L2E3G1E2N1	gebflegen	ge[p]flegen,	marked
+f21r.L03	S1O3L2G1	solg	sol[ch]	marked
+f21r.L03	A3F1G1	afg	[e].f.g.	marked
+f21r.L05	F1R1E1Q2Q3L2I2CH	fre{Q2}{Q3}lich	fre[unt]lich	marked
+f21r.L05	U3E1R3T1R1Q4U1L2I2CH	uertr{Q4}ulich	vertr[e]ulich	marked
+f21r.L06	LL	ll	[a]ll	marked
+f21r.L07	NAME_V	{NAME_V}		no-value
+f21r.L15	NAME_KNOB	{NAME_KNOB}		no-value
+f21r.L19	U1E1R1B1O4N1T1E2N1	uerbonten	verb[u]nten	marked
+f21r.L19	F1U1R3S1E2N2	fursen	furs[t]en	marked
+f21r.L20	UNK	{UNK}	#	no-value
+f21r.L22	NAME_V	{NAME_V}		no-value
+f21r.L24	U3E2R1W1O5N1T1E1N2	uerwonten	verw[a]nten	marked
+f21r.L25	F1U1R1S1E2N2	fursen	furs[t]en,	marked
+f21r.L28	Z1U1B1E1D1E2F1C1K2E2N1	zubedefcken	zubede[n]cken	marked
+f21v.L01	NAME_I	{NAME_I}		no-value
+f21v.L04	U1E2R2T1R1O3U1T1	uertrout	vertr[a]ut	marked
+f21v.L04	I3M1UNK	im{UNK}	im[e]	marked
+f21v.L08	KAYSER	Kayser	Kayser[s]	marked
+f21v.L08	A1B1Z1E2G1	abzeg	abz[u]g	marked
+f21v.L11	UNK	{UNK}	#	no-value
+f21v.L11	G1E2G1E5N1S1P2U1G1	gegenspug	[R]egenspu[r]g	marked
+f21v.L15	B1E2N1I2G1E2R1	beniger	weniger	polyphony
+f21v.L16	I3M1E2	ime	i[r]e	marked
+f21v.L24	A3L1S1D1	alsd	alsd[an]	marked
+f21v.L26	L1U1H1T1S1	luhts	lu[f]ts	marked
+f21v.L26	UNK	{UNK}	#	no-value
+f21v.L26	Z1U1B1E2D1I2E1N1UNK	zubedien{UNK}	zubedien #	unread
+f21v.L29	G1E2L1I2M1UNKF1E2N1S1	gelim{UNK}fens	gelim[p]fens,	marked
+f21v.L30	B1E2R1D1E1N1	berden	werden	polyphony
+f22r.L04	R1E2UNKM1I2N1I1S1G1E2R1UNK	re{UNK}minisger{UNK}	Re # minis[c]er[e].	unread
+f20r.L08	V1E4R1S1A1N2D1E2N1	uersanden	vers[t]anden	marked
+f20r.L18	U1N1T1E2R1F1I2N1G1E2N1	unterfingen	unterf[a]ngen,	marked
+f20r.L22	D1R1E5I3I3	dreii	drei[n]	marked
+f20r.L25	H1A3L1T1E2	halte	halte[n]	marked
+f20r.L26	I2U1N2G1S1	iungs	iungs[t]	marked
+f20v.L02	NAME_I	{NAME_I}		no-value
+f20v.L02	Z1U1G1E2SCHE2I2K1T1	zugescheikt	zugesch[i]kt.	marked
