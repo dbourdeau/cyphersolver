@@ -1,0 +1,259 @@
+{
+ "schema_version": 1,
+ "target": "moermann1726c",
+ "title": "Bavarian draft from Vienna, 24 April 1726 (BayHStA Gesandtschaft Wien 159, images 055-090 and 115): the key of torring1726 and moermann1726 tested and extended; ten articles on the alliance of Hanover, read in part",
+ "documents": [
+  {
+   "id": "wien159-24apr1726",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 159, images 055 left-090 right (sheets 2 to 19; incomplete)",
+   "date": "24 Apr 1726",
+   "year": 1726,
+   "country": "Bavaria",
+   "route": "Franz Hannibal von Mörmann, Vienna -> Elector Karl Albrecht, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 2303,
+    "distinct": 251,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien159-24apr1726.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 2000 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/settled-places.tsv."
+   }
+  },
+  {
+   "id": "wien159-115",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 159, image 115",
+   "date": "no date (1726)",
+   "year": 1726,
+   "country": "Bavaria",
+   "route": "Franz Hannibal von Mörmann, Vienna -> Elector Karl Albrecht, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 82,
+    "distinct": 57,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien159-115.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 2000 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other and to the key; settled places in verification/settled-places.tsv."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "nomenclator"
+  ],
+  "summary": "The code of mirandola1723, moermann1720b, moermann1725, moermann1725b, torring1726, moermann1726 and moermann1726b: a syllabary in alphabetical order, numbers of two to four figures for letters, syllables, common words and names.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "variable",
+   "separation": "dots"
+  },
+  "distinct_symbols": 256,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 395,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names"
+   ],
+   "unread_groups": 3
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "sibling_key": "torring1726 and moermann1726 (used)",
+  "notes": "entries counts key.tsv: 384 values of the sibling folders, 11 new. A lying knot in the numbers is an 8. Single capital letters among the numbers (A, J, M, N, V, U) seem to mean nothing and are left out of the reading."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No words above the numbers and no decipherment on images 055-090 and 115. The dispatch received in Munich was not seen.",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Brice Dudout chose the archive and set the rules. No person has checked the copies against the images.",
+  "tools": [
+   "verification/tools/lire.py",
+   "verification/tools/mesurer.py",
+   "verification/tools/mesures159.py",
+   "verification/tools/batir159.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Two blind copies of 74 page sides: 2335 numbers agree. 75 places settled on the image or by the sense, listed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Key of torring1726 and moermann1726, frozen before the images were opened: score -2.467 on the first 138 pairs of neighbours (best of 200 shuffled keys -3.308); -2.598 on 1619 pairs of the whole report (-3.457); -2.185 on 46 pairs of image 115 (-2.975).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Sheets 2 to 19 of the report and two loose pages: 1239 cipher words, 1131 sure, 81 probable, 23 supplied, 4 open. 11 values given from the context.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "literature search",
+   "what": "Repository, pull requests, issues, one web search: no earlier reading found. A book, Der Staatsmann, whose notes cite reports of Mörmann of 1726, was not consulted, nor DECODE and Cryptiana.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "read with known key",
+  "method_basis": "384 of 395 values from torring1726 and moermann1726; 11 new from the context.",
+  "first_break": false,
+  "key_evidence": "The frozen key, without its guessed values, scores -2.598 on 1619 pairs of numbers without decipherment (best of 200 shuffled keys -3.457). The 11 values from context have no such evidence.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "verification": [
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "codes_open": {
+   "open": 3,
+   "total": 256,
+   "tokens_open": 5
+  },
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "volume found and brought in; copies, tests and reading by Claude agents run by Brice Dudout"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "values given from the context (Rhein, Brandenburg, Braunschweig, Leopold, Trouppen, französisch ...)",
+    "blocker": "workable",
+    "detail": "letters with words above the numbers may confirm them"
+   },
+   {
+    "item": "9, 1175, 90",
+    "blocker": "open-codes"
+   },
+   {
+    "item": "the end of the report, after image 090",
+    "blocker": "workable",
+    "detail": "images 091-114 were not at hand"
+   },
+   {
+    "item": "dispatch as received in Munich",
+    "blocker": "needs-physical-access",
+    "detail": "not online; may carry a decipherment"
+   },
+   {
+    "item": "DECODE, Cryptiana, printed works",
+    "blocker": "not-attempted"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "wien159-24apr1726",
+    "label": "Mörmann to Karl Albrecht, 24 April 1726, sheets 2 to 19",
+    "transcription": "transcription/wien159-24apr1726.txt",
+    "decryption": "decryption/wien159-24apr1726.txt",
+    "language": "de",
+    "state": "read in part",
+    "reading": "reading/wien159-24apr1726.md",
+    "translation": "reading/wien159-24apr1726_en.md",
+    "summary": "Ten Bavarian articles for joining the alliance of Hanover, argued point by point with Saint-Saphorin and the {French} ambassador: the peace treaties, religion, no war against the Emperor, two millions and subsidies, a retreat to France, another land, Bavaria's Spanish claims. Words in braces rest on context.",
+    "cipher_markup": "**",
+    "cipher_words": 1184,
+    "holes": 104,
+    "read_share": 0.912,
+    "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. The translation summarises long passages without cipher. reading_review is left to the reviewer."
+   },
+   {
+    "doc": "wien159-115",
+    "label": "Two loose pages of a draft to Karl Albrecht",
+    "transcription": "transcription/wien159-115.txt",
+    "decryption": "decryption/wien159-115.txt",
+    "language": "de",
+    "state": "read in part",
+    "reading": "reading/wien159-115.md",
+    "translation": "reading/wien159-115_en.md",
+    "summary": "Mörmann warns Saint-Saphorin that Bavaria would risk everything while France and England do almost nothing for it. Words in braces rest on context.",
+    "cipher_markup": "**",
+    "cipher_words": 55,
+    "holes": 4,
+    "read_share": 0.927,
+    "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. The translation summarises long passages without cipher. reading_review is left to the reviewer."
+   }
+  ],
+  "key_file": "key.tsv"
+ }
+}
