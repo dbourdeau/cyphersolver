@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "target": "normann1801no74",
- "title": "Normann to the Duke of Württemberg, Paris, June 1801, No 74 with annex (HStA Stuttgart A 16 a Bü 707), and the Duke to Batz, 31 July 1802 (Bü 404): decoded with the Batz table, not read",
+ "title": "Normann to the Duke of Württemberg, Paris, June 1801, No 74 with annex (HStA Stuttgart A 16 a Bü 707), read, and the Duke to Batz, 31 July 1802 (Bü 404), read in part, with the Batz table",
  "documents": [
   {
    "id": "no74",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "HStA Stuttgart, A 16 a Bü 707, views 451 right to 456 (Nebenbericht No 74 and annex)",
    "date": "16 Jun 1801 (26 in ink on two of three datings)",
    "year": 1801,
@@ -25,20 +25,20 @@
     "source": "none seen in views 362-512 of the bundle, surveyed on the screen partly at small size"
    },
    "length": {
-    "tokens": 493,
+    "tokens": 495,
     "unit": "mixed",
     "measured": false
    },
    "transcription": {
     "by": "llm from images",
     "source": "Landesarchiv Baden-Württemberg viewer",
-    "image_quality": "poor",
-    "notes": "two blind AI copies from small captures: 493 and 486 groups, 402 agree in order"
+    "image_quality": "good",
+    "notes": "second pass on larger captures: two blind AI copies of 495 and 496 groups, 486 agree in order; a third blind copy of the 10 lines with a difference"
    }
   },
   {
    "id": "batz1802",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "HStA Stuttgart, A 16 a Bü 404, views 11 right and 12 left (No 5)",
    "date": "31 Jul 1802",
    "year": 1802,
@@ -58,15 +58,15 @@
     "source": "none seen; view 11 left is the preceding text of the letter"
    },
    "length": {
-    "tokens": 186,
+    "tokens": 185,
     "unit": "mixed",
     "measured": false
    },
    "transcription": {
     "by": "llm from images",
     "source": "Landesarchiv Baden-Württemberg viewer",
-    "image_quality": "poor",
-    "notes": "two blind AI copies from small captures: 186 and 187 groups, 148 agree in order"
+    "image_quality": "good",
+    "notes": "second pass on larger captures: two blind AI copies of 185 groups each, 183 agree in order; a third blind copy of the 2 lines with a difference"
    }
   }
  ],
@@ -97,7 +97,7 @@
     "places",
     "titles"
    ],
-   "unread_groups": 14
+   "unread_groups": 10
   },
   "nulls": {
    "present": true,
@@ -106,7 +106,7 @@
   "key_order": "partly alphabetical",
   "word_division": "kept",
   "doubled_letters": "written once or twice",
-  "sibling_key": "The table of normann1801 (Bü 402); not that of normann1801ligny nor that of abel1797."
+  "sibling_key": "The table of normann1801 (Bü 402); not that of normann1801ligny nor that of abel1797. Report No 68 of 4 June 1801 (same bundle) is in the same table and has its clear beside it."
  },
  "conditions": {
   "prior_solution": {
@@ -120,7 +120,7 @@
    "key from archive"
   ],
   "attack": "key from archive",
-  "human_role": "Brice Dudout set the task and the rules (tables frozen and rule hashed before the test, two blind copies). AI agents copied, tested, decoded and graded. No human palaeographer checked the copies.",
+  "human_role": "Brice Dudout set the task and the rules and made the captures (tables frozen and rules hashed before each test, blind copies). AI agents copied, tested, decoded and graded. No human palaeographer checked the copies.",
   "models": [
    "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout"
   ],
@@ -135,7 +135,7 @@
     "key matching",
     "statistical test"
    ],
-   "what": "No 74: three Württemberg tables tried on two blind copies by a rule hashed beforehand, 10000 shuffled tables each. The table of normann1801 passes on both copies, the two others fail on both.",
+   "what": "First pass, small captures. No 74: three Württemberg tables tried on two blind copies by a rule hashed beforehand, 10000 shuffled tables each. The table of normann1801 passes on both copies, the two others fail on both.",
    "result": "worked"
   },
   {
@@ -145,42 +145,71 @@
     "key matching",
     "statistical test"
    ],
-   "what": "No 5 to Batz: same test. The table of normann1801 passes on copy A and fails on copy B (6 of 10000 shuffled tables score as high), so the announced rule is not met; the two others fail on both.",
+   "what": "First pass, small captures. No 5 to Batz: same test. The table of normann1801 passes on copy A and fails on copy B (6 of 10000 shuffled tables score as high), so the announced rule is not met; the two others fail on both.",
    "result": "partial"
   },
   {
    "date": "2026-12-25",
    "kind": "verification",
-   "what": "Every cipher word graded from the two copies: sure where both give all its groups. 59 of 133 words of No 74 and 51 of 102 of the letter to Batz.",
+   "what": "First pass, small captures. Every cipher word graded from the two copies: sure where both give all its groups. 59 of 133 words of No 74 and 51 of 102 of the letter to Batz.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Second pass, larger captures, rule hashed before the new copies: the table of normann1801 passes on both copies of both pieces, 0 of 10000 shuffled tables as good; the two other tables fail on all four.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "key matching"
+   ],
+   "what": "Control of the table on report No 68 (views 404-411), whose clear lies beside it: 92.4 % of the letters decoded stand in common blocks of four or more with the clear copy, best of 200 shuffled tables 5.0 %.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Second pass graded word by word: No 74 125 of 129 cipher words (119 on two copies, 6 settled by the third), No 5 to Batz 89 of 97 (87 and 2).",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "not read",
+  "class": "read in part",
   "key": "recovered",
   "method": "read after matching with key from external sources",
-  "method_basis": "The table filed with the instruction of the envoy Batz (Bü 402) was applied unchanged. It gives connected text, but on small images less than half of the cipher words are sure.",
+  "method_basis": "The table filed with the instruction of the envoy Batz (Bü 402) was applied unchanged. No 74 reads as connected text; the letter to Batz reads but for eight words.",
   "contribution": [
    "transcription"
   ],
   "validation": {
    "date": "2026-12-25",
    "verdict": "pass",
-   "file": "score.txt",
-   "notes": "No 74 only: letter score -2.71 and -2.83 on the two copies against -3.89 for the best of 10000 shuffled tables. The letter to Batz does not meet the announced rule (copy A passes, copy B fails)."
+   "file": "second_pass/score2.txt",
+   "notes": "Second pass: No 74 -2.68 and -2.67 against -4.10 for the best of 10000 shuffled tables; letter to Batz -2.77 on both copies against -3.69. The first pass (score.txt) stands: there the letter to Batz passed on one copy only."
   },
   "verification": [
    "key confirms",
    "statistical test"
   ],
-  "fraction_read": 0.468,
+  "fraction_read": 0.947,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "words/graded_no74.tsv and words/graded_batz1802.tsv: 110 of 235 cipher words on which both blind copies agree and the table gives the word (59 of 133 and 51 of 102). Another 27 are spelled words with one slip or complete in one copy only; they are not counted.",
+  "fraction_read_source": "second_pass/graded2_no74.tsv and second_pass/graded2_batz1802.tsv: 214 of 226 cipher words (125 of 129 and 89 of 97) whose groups two of three blind copies give and whose table value fits the sentence. On two copies alone 206. First pass on small captures: 110 of 235, words cut differently.",
   "codes_open": {
-   "open": 14,
-   "total": 235,
-   "tokens_open": 14
+   "open": 10,
+   "total": 226,
+   "tokens_open": 10
   },
   "provenance": "mixed",
   "credits": [
@@ -199,15 +228,15 @@
   ],
   "gaps": [
    {
-    "item": "125 of 235 cipher words not sure on small captures (q/g, h/k, digits)",
+    "item": "No 74: four words, two with an open group (als.., l.vres), two whose value does not fit (axi, one digit of Ganze)",
     "blocker": "workable"
    },
    {
-    "item": "14 codes without a fitting value",
-    "blocker": "workable"
+    "item": "No 5 to Batz: eight words whose table value does not fit (wn twice, afn, avn, oi, avz, afa, and a stray letter in zur); the sheet has these groups, so they may be slips of the writer",
+    "blocker": "open-codes"
    },
    {
-    "item": "view 10 and the clear of view 11 left of Bü 404 not given; Normann's report of 4 June 1801 not looked for",
+    "item": "view 10 and the clear of view 11 left of Bü 404, and a full reading of report No 68, not given",
     "blocker": "not-attempted"
    }
   ],
@@ -215,34 +244,34 @@
    {
     "doc": "no74",
     "label": "No 74 and annex, Paris, June 1801",
-    "transcription": "frozen/copy_A_no74.tsv",
+    "transcription": "cipher_no74.tsv",
     "decryption": "decryption_no74.txt",
     "reading": "reading_no74.md",
     "translation": "translation_no74.md",
     "language": "de",
-    "state": "decoded, not read",
-    "read_share": 0.444,
-    "cipher_words": 133,
-    "holes": 74,
+    "state": "read",
+    "read_share": 0.969,
+    "cipher_words": 129,
+    "holes": 4,
     "clear_markup": "*",
-    "summary": "Normann reports how indemnity business is done in Paris by Talleyrand, Durand, Saint-Foix and a fourth person: a sum is set aside as a sacrifice, from five hundred thousand livres to two million, part of it paid beforehand. Hesse-Darmstadt is the example. He asks for orders.",
-    "note": "Provisional text on small captures; 59 of 133 cipher words sure. No clear seen; no first reading claimed."
+    "summary": "Normann reports how indemnity business is done in Paris by four persons, Talleyrand, Durand, Saint-Foix and Laforet: a sum is set aside as a sacrifice, from five hundred thousand livres to two million, a third or fourth part paid beforehand. Hesse-Darmstadt promised nine hundred thousand and paid a third. Normann asks for orders.",
+    "note": "Second pass on larger captures; 125 of 129 cipher words. No clear seen; no first reading claimed. Not checked by a human palaeographer."
    },
    {
     "doc": "batz1802",
     "label": "No 5 to Batz, 31 July 1802, ciphered part",
-    "transcription": "frozen/copy_A_batz1802.tsv",
+    "transcription": "cipher_batz1802.tsv",
     "decryption": "decryption_batz1802.txt",
     "reading": "reading_batz1802.md",
     "translation": "translation_batz1802.md",
     "language": "de",
-    "state": "decoded, not read",
-    "read_share": 0.5,
-    "cipher_words": 102,
-    "holes": 51,
+    "state": "read in part",
+    "read_share": 0.918,
+    "cipher_words": 97,
+    "holes": 8,
     "clear_markup": "*",
     "summary": "The Duke has Batz ask in Berlin about the ratification of what was concluded in Paris, about an Imperial commissioner, and about following the Prussian example of a provisional occupation.",
-    "note": "Provisional text on small captures; 51 of 102 cipher words sure. The announced test passed on one copy of two."
+    "note": "Second pass on larger captures; 89 of 97 cipher words. The announced test passes on both copies."
    }
   ],
   "key_file": "frozen/key_batz.tsv",
