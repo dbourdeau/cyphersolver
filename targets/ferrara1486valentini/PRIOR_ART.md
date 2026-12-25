@@ -79,6 +79,6 @@ Plain GET of RecordsView/1119 and /1121, 25 Dec 2026, HTTP 200. [sourced]
 3. Berzeviczy, *Beatrix királyné levelei* / *Aragoniai Beatrix* (1914) and Guerra, *Il carteggio tra Beatrice d'Aragona e gli Estensi* (2010), for a printed decipherment of R1121's passage (it reports the Queen's words).
 4. Kuffart, Quaderni Estensi 6 (2014), not opened.
 5. ASMo Cifrario B. 4 (needs the archive).
-6. Re-check on filing day: done 25 Dec 2026 on GitHub (issues, pull requests: "Valentini Ferrara cipher" 0, "\"Cesare Valentini\" cipher" 0, control "Ferrara cipher" in dbourdeau/cyphersolver 14; code: "ferrara1486valentini" 0, "Cesare Valentini" 7 files, none on this cipher; R1119 and R1121 absent from catalogue.json, results.json and decode_updates/) and Zenodo (see the Zenodo record).
+6. Re-check on filing day: done 25 Dec 2026 on GitHub (issues, pull requests: "Valentini Ferrara cipher" 0, "\"Cesare Valentini\" cipher" 0, control "Ferrara cipher" in dbourdeau/cyphersolver 14; code: "ferrara1486valentini" 0, "Cesare Valentini" 7 files, none on this cipher; R1119 and R1121 absent from catalogue.json, results.json and decode_updates/) and Zenodo (records API: "Valentini AND cipher" 0, "\"Cesare Valentini\"" 0, "Ferrara AND cipher AND 1486" 0, "R1119 AND DECODE" 0, "Valentini AND 1486" 2, both on marine biology; control "Voynich" 1,091). Nothing found that holds this key.
 
 AI-checked; no person has checked this by hand.
