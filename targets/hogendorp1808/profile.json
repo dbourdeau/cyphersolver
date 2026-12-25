@@ -1,0 +1,285 @@
+{
+ "schema_version": 1,
+ "target": "hogendorp1808",
+ "title": "G. J. van Hogendorp, No 38, 25 Aug 1808, and J. van Bylandt, No 5, 15 Oct 1807, Munich (NA 2.01.08 inv. 271)",
+ "documents": [
+  {
+   "id": "N38",
+   "shelfmark": "Nationaal Archief 2.01.08 BuZa 1796-1810, inv. nr. 271, scans 213-215",
+   "date": "25 Aug 1808",
+   "year": 1808,
+   "country": "Kingdom of Holland",
+   "route": "Munich -> Holland",
+   "language": "French",
+   "pages": 4,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None found; the translation on scans 216-218 is of No 39."
+   },
+   "length": {
+    "tokens": 1421,
+    "distinct": 553,
+    "unit": "code groups",
+    "measured": true,
+    "file": "N38_groups.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "scans 213-215",
+    "image_quality": "good",
+    "notes": "Two blind copies of the 5000-pixel scans; differences settled on the image."
+   },
+   "read": "read in part"
+  },
+  {
+   "id": "N05",
+   "shelfmark": "Nationaal Archief 2.01.08 BuZa 1796-1810, inv. nr. 271, scans 26-27",
+   "date": "15 Oct 1807",
+   "year": 1807,
+   "country": "Kingdom of Holland",
+   "route": "Munich -> Holland",
+   "language": "French",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "A margin note says the Chancery took over the decipherment; not found."
+   },
+   "length": {
+    "tokens": 201,
+    "distinct": 176,
+    "unit": "code groups",
+    "measured": true,
+    "file": "N05_groups.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "scans 26-27",
+    "image_quality": "good",
+    "notes": "Two blind copies of the 5000-pixel scans; differences settled on the image."
+   },
+   "read": "read in part"
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "A numerical code, 1 to 999, each number with or without a small stroke as two entries: words, syllables and endings in French, in short shuffled alphabetical blocks, with several numbers for the common ones; padding at both ends; 580 cancels the group before it.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 636,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "unknown",
+  "word_division": "unknown",
+  "doubled_letters": "unknown",
+  "sibling_key": "Eight letters of the same legation, 1807-1809, same volume, with the ministry's decipherment."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found for either letter.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout directed the work and set its rules. Claude agents copied, aligned and read; no person has checked the reading.",
+  "tools": [
+   "EM alignment with anchors, then cuts by hand (final.py)",
+   "mesure.py",
+   "decode.py"
+  ],
+  "models": [
+   "Claude Opus 5.6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "access",
+   "what": "Team CIARA found the two letters and eight deciphered letters in the same code (issue #3636).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "The Traduction on scans 216-218 compared with No 38 and No 39: it is No 39.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Two blind copies of all cipher and all clear texts; siblings 1,869 of 1,883 groups alike, targets 1,611 of 1,622.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "key from source",
+   "technique": [
+    "EM alignment"
+   ],
+   "what": "EM alignment of seven siblings without anchors did not converge.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "key from source",
+   "technique": [
+    "EM alignment",
+    "plaintext matching",
+    "manual reconstruction"
+   ],
+   "what": "With anchors and cuts corrected by hand: 291 values seen twice or more, 255 seen once.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Held-out letter No 9, one run after a time-stamped freeze: 464 of 517 letters (0.898); best of 2,000 shuffled tables 0.248.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "what": "Rebuilt codes of other Dutch legations compared on shared numbers: 0 or 1 equal value.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference",
+    "key-structure hypothesis"
+   ],
+   "what": "Values proposed from sense, repeated use and alphabetical place, kept apart as grade D; their words are only probable.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "what": "No 38: 463 of 778 words sure, 259 probable. No 5: 77 of 133 sure, 20 probable.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "literature search",
+   "what": "Two web searches for the text of the treaty of commerce between Italy and Bavaria: not found; a Munich archive file on its negotiation is listed.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "key_file": "key.tsv",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "Code rebuilt by lining up letters of the same legation in the same code with the ministry's decipherments (same volume).",
+  "key_evidence": "Held-out letter No 9: 0.898 of the letters agree, best of 2,000 shuffled tables 0.248 (verification/). Grade D values are not covered by that test.",
+  "validation": {
+   "date": "2026-12-25",
+   "verdict": "not applicable",
+   "notes": "code groups for words and syllables whose values come from decipherments of the time on other letters; tested on a held-out letter instead"
+  },
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "catalogue correction"
+  ],
+  "fraction_read": 0.593,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "words_N38.tsv and words_N05.tsv, counted by decode.py: 463 of 778 and 77 of 133 words sure; 279 more are probable and not counted.",
+  "verification": [
+   "matched control",
+   "contemporary decipherment"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "teamciara",
+    "role": "new cipher",
+    "date": "2026-12-24",
+    "note": "Found the two letters and their eight deciphered siblings; first two values.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3636"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "date": "2026-12-25",
+    "note": "Transcription, key and partial reading, with Claude agents."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1807-1809",
+    "note": "The ministry's decipherments of eight letters, NA 2.01.08 inv. 271."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "No 38: 56 open and 259 probable words",
+    "blocker": "workable",
+    "detail": "The text of the treaty, printed or in the Munich or Milan archives, would settle most of them."
+   },
+   {
+    "item": "No 5: 36 open and 20 probable words",
+    "blocker": "workable",
+    "detail": "More deciphered letters in this code, or the Chancery's decipherment."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "N38",
+    "label": "No 38, Munich, 25 August 1808",
+    "language": "fr",
+    "transcription": "N38_groups.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_N38.md",
+    "translation": "translation_N38.md",
+    "state": "read in part",
+    "cipher_words": 778,
+    "holes": 315,
+    "read_share": 0.595,
+    "summary": "Extract of the treaty of commerce between the Kingdom of Italy and Bavaria: transit, export and import duties, monopolies, English goods, roads, secret articles."
+   },
+   {
+    "doc": "N05",
+    "label": "No 5, Munich, 15 October 1807",
+    "language": "fr",
+    "transcription": "N05_groups.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_N05.md",
+    "translation": "translation_N05.md",
+    "state": "read in part",
+    "cipher_words": 133,
+    "holes": 56,
+    "read_share": 0.579,
+    "summary": "The envoy was spoken to about an exchange and told of favourable dispositions; no instructions yet. Large gaps."
+   }
+  ]
+ }
+}
