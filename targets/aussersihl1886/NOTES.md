@@ -1,6 +1,6 @@
 # Aussersihl to Hamburg commercial order postcard, 4 April 1886 (Catalogue #7182, HCPortal 1025): not a cipher
 
-Status: not a cipher. A plain German commercial order postcard from Aussersihl (Zürich) to M. Rosenberg, Große Bleichen 65, Hamburg, postmarked 4 April 1886.
+Status: not a cipher. A plain German commercial order postcard from Aussersihl (Zürich) to M. Rosenberg, Große Bleichen 65, Hamburg, postmarked 4 April 1886. Not a first finding: Tomáš Pavuk's hcsolve ([hcp-1025](https://github.com/JOPPA5/hcsolve/tree/main/ciphers/hcp-1025)) had it on 3-4 November 2026.
 
 ## What it is
 

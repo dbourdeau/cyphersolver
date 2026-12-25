@@ -269,9 +269,9 @@
    "key extended or corrected"
   ],
   "class": "read in part",
-  "fraction_read": 0.993,
+  "fraction_read": 0.907,
   "fraction_read_method": "measured",
-  "fraction_read_source": "texts/gramont1530_decode.md: 532 of the 536 transcribed cipher signs decode to a letter or word that reads in its sentence (4 signs without a value: ʃʃ, Z̄, #, ▣); 14 Nov 2026. The 18 Sept figure was an estimate of about 85 %.",
+  "fraction_read_source": "Three letters in words: 740 of 816 (fr. 3071 no. 7, 235 of 245; fr. 2980 no. 21, 122 of 132; no. 22, 383 of 439). In signs, fr. 3071 no. 7 alone, texts/gramont1530_decode.md: 532 of the 536 transcribed cipher signs decode to a letter or word that reads in its sentence (4 signs without a value: ʃʃ, Z̄, #, ▣); 14 Nov 2026. The 18 Sept figure was an estimate of about 85 %.",
   "key": "partial",
   "codes_open": {
    "open": 2
@@ -372,6 +372,7 @@
    },
    {
     "doc": "fr2980no21",
+    "reading_review": {"grade": "A", "by": "PR review of #3868 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Read the French as sentences: connected, five holes in 132 words (122 read). Page opened: the first cipher lines agree with the transcription."},
     "label": "BnF fr. 2980 no. 21, f. 29, to Villandry, 20 May 1530",
     "transcription": "texts/fr2980_no21_transcription.txt",
     "decryption": "texts/fr2980_no21_decode.md",
@@ -387,6 +388,7 @@
    },
    {
     "doc": "fr2980no22",
+    "reading_review": {"grade": "B", "by": "PR review of #3868 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "The French is connected in the main, but many of its long sentences keep a hole (383 of 439 words; 321 without the nine values fixed from context). Page not opened."},
     "label": "BnF fr. 2980 no. 22, ff. 30-30v, to the King, 20 May 1530",
     "transcription": "texts/fr2980_no22_transcription.txt",
     "decryption": "texts/fr2980_no22_decode.md",

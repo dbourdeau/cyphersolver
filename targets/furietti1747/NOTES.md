@@ -136,7 +136,7 @@ shuffled cipher at best -3.250. Verdict: pass.
 `COUNTS.json`. Words in clear are not counted. It gives two figures, which should not be mixed:
 - **strict**: only words that the key gives as they stand, with no doubtful sign;
 - **convention**, the count this folder has used from the start and the one in `profile.json`: strict, plus words with a
-  sign settled on the photograph (43), code words with a new ending as in *questa* (56), and words with a single wrong
+  sign settled on the photograph (42), code words with a new ending as in *questa* (56), and words with a single wrong
   digit under the README's rule of 14 Nov 2026 (27). Each such word is listed at the foot of its reading file.
 
 | letter | cipher words | strict | share | convention | share | holes |

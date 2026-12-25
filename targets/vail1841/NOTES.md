@@ -1,6 +1,6 @@
 # Aaron Vail to the Secretary of State, Madrid, 1841: Spain's secret promise to pay out of Cuba's treasury
 
-Status: read (859 of 884 cipher words from the State Department code sheet, 0.972). Not a first reading: a State Department
+Status: read in part (859 of 884 cipher words from the State Department code sheet, 0.972; only No. 34 is under 95%). Not a first reading: a State Department
 clerk deciphered the five despatches in 1841 and wrote the words above the numbers.
 
 **Result.** Five despatches of the American chargé d'affaires in Madrid carry 1,384 groups of the State Department code in
