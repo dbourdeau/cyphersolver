@@ -165,6 +165,10 @@ glossed 1801 passages give too few values to rebuild that list. Left unread.
    could be in KHA A31 (Willem V) or A35 (Willem I) cipher papers; the Hereditary Prince's Dutch code of 1797 is not
    in the KHA search results so far.
 3. Re-read low-agreement 1795-96 entries at full size where a group recurs.
+4. Not scanned, needs the archive: KHA A35-199, the Hereditary Prince's drafts "om in cijfer te zetten" to his mother (1795,
+   1797-1798, 1800-1801). Mark Prizmic (issue #3685) reports that the catalogue note names a key on the cover (alphabet, names of
+   persons and places) and a draft of 17 October 1797 in cipher and in clear. The item was in our own list
+   (`research/nationaal_archief/kha_hits.jsonl`) and was not followed up.
 
 ## Log
 

@@ -1,0 +1,320 @@
+{
+ "schema_version": 1,
+ "target": "eck1533",
+ "title": "Leonhard von Eck to Philip of Hesse, three cipher letters of August to October 1533 (Marburg, Best. 3 Nr. 1450 and 1452)",
+ "documents": [
+  {
+   "id": "nr1450-113",
+   "read": "read",
+   "shelfmark": "Hessisches Staatsarchiv Marburg, Best. 3 Nr. 1450, f. 113r-113v (scans 0120 right, 0121 left)",
+   "date": "1533-08-26",
+   "year": 1533,
+   "country": "Holy Roman Empire",
+   "route": "Leonhard von Eck (Bavarian chancellor) -> Landgrave Philip of Hesse",
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "pages": 2,
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Small letters of a clerk stand over the first eighteen signs; no clear copy found."
+   },
+   "length": {
+    "tokens": 980,
+    "distinct": 65,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Marburg scans, read twice by Claude Opus 5.6 for Jacob Houtrouw (issue #3694)",
+    "image_quality": "good",
+    "notes": "Both readings by the same model. Signs not compared with the scans in the review. No person has checked them."
+   }
+  },
+  {
+   "id": "nr1450-123",
+   "read": "read",
+   "shelfmark": "Hessisches Staatsarchiv Marburg, Best. 3 Nr. 1450, f. 123r (scan 0129 right)",
+   "date": "1533-09-08",
+   "year": 1533,
+   "country": "Holy Roman Empire",
+   "route": "Leonhard von Eck (Bavarian chancellor) -> Landgrave Philip of Hesse",
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "pages": 1,
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "The chancery's clear copy is 3 Nr. 1452 f. 74r (scan 0076); found by the contributor after the reading was finished."
+   },
+   "length": {
+    "tokens": 630,
+    "distinct": 66,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Marburg scans, read twice by Claude Opus 5.6 for Jacob Houtrouw (issue #3694)",
+    "image_quality": "good",
+    "notes": "Both readings by the same model. Signs not compared with the scans in the review. No person has checked them."
+   }
+  },
+  {
+   "id": "nr1452-101",
+   "read": "read",
+   "shelfmark": "Hessisches Staatsarchiv Marburg, Best. 3 Nr. 1452, f. 101r (scan 0104 right)",
+   "date": "1533-10-26",
+   "year": 1533,
+   "country": "Holy Roman Empire",
+   "route": "Leonhard von Eck (Bavarian chancellor) -> Landgrave Philip of Hesse",
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "pages": 1,
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy found in Nr. 1452."
+   },
+   "length": {
+    "tokens": 712,
+    "distinct": 61,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Marburg scans, read twice by Claude Opus 5.6 for Jacob Houtrouw (issue #3700)",
+    "image_quality": "good",
+    "notes": "Both readings by the same model. Signs not compared with the scans in the review. No person has checked them."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "One to four signs for each letter, signs for ch, ff, ll, nn, rr and ss, and one sign each for common words and names. The spaces between words are kept.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 75,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 16,
+   "kinds": [
+    "common words",
+    "names",
+    "titles"
+   ],
+   "unread_groups": 0
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "random",
+  "word_division": "kept",
+  "sibling_key": "Not the key of ../eck1532 (key sheet of 11 February 1532); four word signs are the same."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "3 Nr. 1452 f. 74r: the chancery's clear copy of the letter of 8 September. 3 Nr. 1452 ff. 52r and 53r: the key sheet, July 1533. A clerk's letters over the first eighteen signs of 3 Nr. 1450 f. 113r. For the letters of 26 August and 26 October no decipherment was found. Nothing found in print (contributor's search).",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Jacob Houtrouw directed the work and sent it (issues #3694 and #3700). No person has compared the signs with the scans.",
+  "tools": [
+   "simulated annealing (contributor's solver, not in the repository)",
+   "decode.py (this folder)"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6)"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Contributor: annealing on the letter of 26 August alone, with a model of early New High German; 43 of 48 starts ended on the same key. Six signs (ch, ff, ll, ss, z, w) were valued by reading that letter. A control on ten enciphered passages of the period gave 85 to 95% of letters (as reported).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "prediction",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Contributor: the key put unchanged on the letter of 8 September, transcribed and sealed before the run: 56 of 77 longer words in a period word list, best of 1,000 shuffled keys 9% (as reported).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Contributor: key sheet 3 Nr. 1452 ff. 52r-53r found afterwards; 49 of 50 values agree, psi corrected from b to p, the sign for ist added.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Contributor: the letter of 26 October (3 Nr. 1452 f. 101r) read with the same key; nn and the second w come from the key sheet.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review of issues #3694 and #3700 (AI agent, for the maintainers): key applied again by decode.py, the same text in all 104 lines. The scans, the key sheet and the clear copy were not opened.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The key was made from the letter of 26 August without any clear text; the letter of 26 October was read with it.",
+  "key_evidence": "The key made from one letter reads the second unchanged. The contributor reports that the original key sheet agrees in 49 of 50 values and that the chancery copy has every cipher word of the second letter.",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "key confirms",
+   "contemporary decipherment",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "fraction_read": 0.965,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "528 of 547 cipher words; seven words with lost letters and twelve with a slip of the writer count as not read.",
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "solution",
+    "date": "2026-12-24",
+    "note": "Key, transcription, reading and translation of the three letters, with Claude Opus 5.6; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3694"
+   }
+  ],
+  "parts": [
+   {
+    "label": "26 August and 8 September 1533",
+    "method": "key recovered from ciphertext-only",
+    "extent": "complete"
+   },
+   {
+    "label": "26 October 1533",
+    "method": "read with known key",
+    "extent": "complete"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Last letters of seven words of the letter of 26 August",
+    "blocker": "needs-physical-access",
+    "detail": "Lost in the fold or under a blot."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "nr1450-113",
+    "label": "Eck to Philip of Hesse, 1533-08-26",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_aug26.md",
+    "translation": "translation_aug26.md",
+    "language": "de",
+    "state": "read",
+    "clear_markup": "*",
+    "read_share": 0.956,
+    "cipher_words": 225,
+    "holes": 10,
+    "summary": "How the League diet was turned, the printing of Duke Christoph's writings for the Frankfurt fair, who should stand by him, and Hungary's answer about an alliance.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3694 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Continuous German in full sentences, cipher and clear words joined; seven words lost their last letters."
+    }
+   },
+   {
+    "doc": "nr1450-123",
+    "label": "Eck to Philip of Hesse, 1533-09-08",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_sep08.md",
+    "translation": "translation_sep08.md",
+    "language": "de",
+    "state": "read",
+    "clear_markup": "*",
+    "read_share": 0.961,
+    "cipher_words": 155,
+    "holes": 6,
+    "summary": "The English envoy at Munich, and two drafts of letters for Duke Ulrich of Württemberg to bishops and princes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3694 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Continuous German with sense throughout. The contributor reports a clear copy of the chancery with every cipher word."
+    }
+   },
+   {
+    "doc": "nr1452-101",
+    "label": "Eck to Philip of Hesse, 1533-10-26",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_oct26.md",
+    "translation": "translation_oct26.md",
+    "language": "de",
+    "state": "read",
+    "clear_markup": "*",
+    "read_share": 0.982,
+    "cipher_words": 167,
+    "holes": 3,
+    "summary": "Doctor Volland is to be engaged for the young Duke Christoph for life, Bavaria and Hesse paying 200 each; what Fuchs brought from Spain.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3700 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Continuous German with sense throughout; three odd forms of the writer."
+    }
+   }
+  ]
+ }
+}

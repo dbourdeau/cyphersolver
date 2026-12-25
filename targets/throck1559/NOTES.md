@@ -11,7 +11,7 @@ holes every few words, so the letter cannot be built into sentences. Class now n
 
 Split on 14 Oct 2026 from `wod1568` under the one-key rule (George Lasry, 14 Oct 2026): one entry per key. The old entry
 (catalogue 97) joined three systems on the leaves Add MS 4136 ff. 32–33. This folder keeps **Throckmorton's own letter
-in his Cipher 1**. The marginal word-sign code on the same leaf is a different cipher, with its own page
+in his Cipher 1**. The margin of the same leaf is this letter again in a consonant shorthand (issue #3646, 24 Dec 2026), a different system, with its own page
 ([`targets/throck1559margin/`](../throck1559margin/), docs/throck1559margin.html), and so is John Wood's 1568 line on
 f. 33 ([`targets/wod1568/`](../wod1568/), docs/wod1568.html). The images (`img/`, git-ignored) stay in the main
 checkout `targets/wod1568/img/` (`IMG_R2988_I20714_P.jpg`, Tomokiyo's key attachment `DOC_2988_*.png`).

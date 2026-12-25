@@ -1,0 +1,57 @@
+# eck1533: Leonhard von Eck to Philip of Hesse, three cipher letters of 1533 (catalogue 563)
+
+Status: read; key recovered from ciphertext-only (25 Dec 2026). 528 of 547 cipher words (0.965): 26 August 215 of 225 (0.956), 8 September 149 of 155 (0.961), 26 October 164 of 167 (0.982). Contributed by Jacob Houtrouw with Claude Opus 5.6 (issues #3694 and #3700, CC BY 4.0).
+
+## The letters
+
+Hessisches Staatsarchiv Marburg, Best. 3 (Politisches Archiv Landgraf Philipps), online at digitalisate-he.arcinsys.de:
+
+- 26 August 1533: Nr. 1450, f. 113r and f. 113v (scans 0120 right, 0121 left). Partly in clear.
+- 8 September 1533: Nr. 1450, f. 123r (scan 0129 right).
+- 26 October 1533: Nr. 1452, f. 101r (scan 0104 right), cover address on f. 101v.
+
+This is another key than the one of `../eck1532` (key sheet of 11 February 1532). No letter is signed. The contributor gives Eck as the writer because Philip's answer to the first begins "Lieber Doctor Egk", and because a later letter in the same cipher is signed "Egk" in the chancery's copy.
+
+## The year
+
+The leaves of Nr. 1450 carry only the day and month and are bound among papers of 1532. The contributor's evidence for 1533: Philip's draft answer of 4 September 1533 to the August letter (Nr. 1452, f. 67), King John of Hungary's offer of 18 July 1533 (Muffat 1857, no. 129), and the English envoy at Munich in September 1533 (*Letters and Papers, Henry VIII*, 6, no. 1115). The October letter has its year in clear.
+
+## The key
+
+`key.tsv`: 56 signs for letters and double letters, 16 for words and names, one null. It was made from the August letter alone by annealing (43 of 48 starts ended on the same key; six signs valued by reading). It then read the September letter unchanged. Afterwards the contributor found the original key sheet (Nr. 1452, ff. 52r and 53r, July 1533): 49 of 50 values agree, one sign was corrected (psi is p, not b), and it gave the signs for *ist*, nn and a second w. The solver is not in the repository; its figures are as reported.
+
+## Earlier decipherments
+
+- Nr. 1452, f. 74r is the chancery's clear copy of the September letter. The contributor found it after the reading and reports all 155 cipher words there, with other spelling.
+- A clerk wrote letters over the first eighteen signs of f. 113r; they agree with the key.
+- None found for the August and October letters. Heyd, *Ambrosius Volland* (1828), p. 105, prints the terms of the contract that the October letter proposes (200 and 200 gulden, for life).
+
+## Checks
+
+- `python decode.py --check`: the key applied again to all 104 lines gives the text of the issues.
+- Not checked in the review: the signs against the scans, the key sheet, the chancery copy, the printed books.
+
+## Transcription doubts
+
+Both readings of each page are by the same model: about 99% of some 1,600 signs agree in the two letters of Nr. 1450, 704 of 716 in the October letter.
+
+Letters of 26 August (A, B) and 8 September (C). **Letters lost, supplied here:** Tha[nn] (A07, blot); peista[nd] (B03), pos[t] (B04), her[czog] (B05), unbedach[t] (B07), daselb[s] (B20) and gened[iger] (B24), all at line ends that run into the fold.
+
+**Slips of the writer:** francforter (A10) and peistand (A20), where the t sign lacks its cross stroke and so looks like ll; wais (A15, a badly made s); alher (C02, written with o); auch (C08, written "aech"); gleicher (C08, the ch sign left out); allerlei (C12, one syllable twice); bedenken (C13, m at the end); wie (C17, written "wia").
+
+Letter of 26 October: *wue* (O05) for wie, *khadstadt* (O17) for Khandstadt (Cannstatt), *khmme* (O21) for khomme. Blotted or faded signs in *mochte* (O08), *khommen* (O13), *sein* (O15) and *gewest* (O18).
+
+Counting: words with lost letters and words with a slip or odd form are holes.
+
+## Remaining gaps
+
+- The last letters of seven words of the August letter - blocker: needs-physical-access; in the fold or under a blot.
+
+## Escalation
+
+- [x] siblings: three letters read with one key. The contributor reports chancery copies of Eck's letters of 14, 19 and 22 September, 14 October and 1 November 1533 in Nr. 1452.
+- [x] clear-pages: the clear copy of the September letter found (Nr. 1452, f. 74r).
+- [x] known-keys: the key of `../eck1532` does not fit; the key sheet of July 1533 found.
+- [x] print: Muffat 1857, Wille 1882, Heyd, Stumpf 1816 searched by the contributor; none prints the letters.
+- [x] key-rebuild: done from the August letter.
+- [x] retry: signs with a doubt looked at a third time (contributor).

@@ -1,0 +1,70 @@
+# Reading: the French-Transylvanian treaty, images 36 and 38-41 (Latin)
+
+From issue #3689 (Jacob Houtrouw with Claude Opus 5.6, CC BY 4.0); decryption in `decryption_036_038_041_treaty.txt`. {Braces} = in clear on the page; [square brackets] = code words and page numbers; ° = the word rests on a number that is wrong, damaged, missing or one too many (list below). Three words were put right from the clerk's clear copy: *nullasve*, *ex*, *succurreret*.
+
+[36L] {IIII.} Ut Princeps molem sumptusque belli eo commodius sustinere possit, Rex° ipsi centum millia Imperialium pro° impensis primi anni a die {prima} [Februarii] {1644. usque ad primum diem eiusdem mensis praesentis Anni 1645.} statim Constantinopoli° numerari iubebit; singulis autem sequentibus annis eidem vel eius successoribus bellum {iuxta huius foederis pacta} continuaturis pro sua parte {(:} nisi aliter inter Regem {et} Reginam [Suecia]e convenerit {:)} septuaginta quinque Imperialium millia, ubi Principi commodum {fuerit, Scilicet} mediam partem prima die [Augusti], alteram primo [Februarii] sequentis anni persolvi curabit.
+
+{V. Quoniam vero} Regi minus° commodum foret° a [Corona] Suecica promissorum trium millium peditum dimidium numerum praestare, {pro} mille quingentis peditibus Germanis conscribendis, supplendis {ac} armandis, ipsorumque stipendiis, quotannis Principi vel eius successoribus bellum {iuxta huius foederis} c[36R]onditiones continuaturis quadraginta octo° Imperialium millia exhibebit. {Cumque Princeps iam aliquot mensibus} aliquos conscripserit indiesque conscribat, primo proximi [Augusti] die integra summa; annis {vero} sequentibus in antecessum dimidium prima [Februarii], residuum {vero} dimidium prima [Augusti] in loco Principi commodo° numerabitur.
+
+{VI.} Rex nullam pacem nullasque inducias absque praescitu {et} consiliis celcissimi Principis {vel} post ipsius mortem successorum bellum iuxta hoc foedus continuantium° {et cum} ipsorum iniuria cum domo [Austria]ca ipsiusque in hoc bello confoederatis° {et} adhaerentibus concludet°; imo {Sua Maiestas} celsissimum° Principem, eius coniugem, huius foederis participes successores, liberos, omnesque {ab} his descendentes, {item} ordines [Hungaria]e ac Transylvaniae° Principi coniunctos vel adhaerentes in pace universali modo honesto° {et} securo omnino compraehende[37L]…
+
+[37R]… {tum} [Hungaria]m, tum haereditarias Caesaris, ut [Austria]m, ii[38L]sque vicinas provincias, quanto° fieri potest citius, invadant ac pro belli ratione intra domus [Austria]cae ditiones hybernent.
+
+{X. Promittimus quoque nos, Successores, Ordinesque nostros supradictos} nullam pacem nullasve° inducias cum [Austria]cis eorumque in hoc° bello confoederatis {et} adhaerentibus conclusuros, {nec quicquam de his} sine consensu et voluntate Regis Christianissimi acturos. Nihilominus suspensionem armorum ad summum per tres hebdomadas°, bello communique bono sic exigente, {Nobis} instituere licebit. {Si tamen} Turca ob belli°, preter spem nostram ab ipso prohibiti, continuationem aliamve causam {ob} nos° armis aggrederetur, vel certo aggredi vellet, sicque impediti sine evidenti statuum nostrorum periculo illud continuare non possemus, ac nec obligationibus nec legationibus aliisque honestis modis {et} rationibus a proposito revocaretur, {Regiaque Maiestas tempestive a Nobis requisita ac informata, vel per se, vel per Confoederatos} mature et sufficienter° ante imp[38R]endentis tanti periculi incursum nobis non succurreret°, in hoc urgentis necessitatis° casu nobis ordinibusque° liberum erit {(:} cum aliter bello resistere nequeamus {:)} pacem cum Imperatore Romanorum inire.
+
+{XI. Cumque polliceamur Nos, nostrosque Successores et Ordines supradictos} pacem illam etiam praenominato casu ita cum Imperatore Romanorum ipsiusque in hoc bello confoederatis {et} adhaerentibus conclusuros, ut nihil ex° illa hostile {Regiae Maiestati Christianissimae Eiusque in hoc Bello confoederatis} a nobis ac subiectis adhaerentibusque° ordinibus metuendum sit, utique salva manebit utriusque partis amicitia; porroque {et Nos et Dilectissima Nostra Consors huiusce Foederis participes successores, Liberi Haeredes, Statusque et Ordines Hungariae ac Transylvaniae} universali futurae paci sub aequis et honestis conditionibus includemur.
+
+{XII. Quoniam vero Sacra Christianissima et Regia Maiestas, Praesules omnes caeterosque tam clericos quam Laicos Hungariae religionem Catholicam Romanam profitentes pro sua pietate in speciale suum patrocinium ac protectionem recipit (: ijs tamen qui Domui Austriacae, alijsque hostibus [39L] Nostris clam vel aperte adhaerent, favent, huicque foederi adversantur, non compraehensis :) pollicemur in omnibus ijs quas vi armorum, vel deditione iam occupavimus aut occupaturi sumus ditionibus ac locis liberum Religionis Catholicae Romanae excercitium, libertates, iura, Privilegia, Ecclesias, bona omnia, proventusque ipsis conservatum iri. Declaramus tamen haec ita intelligenda esse, ut etiam status, Ordines ac Incolae Hungariae Helveticae seu Reformatae et Lutheranae Religionis omnibus suis iuribus, libertatibus, Privilegijs, Templis, Domibus, Parrochialibus ac proventibus, iuxta Regni Hungariae libertates, leges fundamentales ac a statibus Regnicolisque praescripta, a Regibus vero praestita iuramenta, uti, frui possint; ut denique haec specialis Regiae Mattis Christianissimae protectio, nihil praedictis legibus ac libertatibus deroget:}
+
+{XIII. Quandoquidem} articulo quinto° conventum° est, Regiam Maiestatem° Christianissimam pro media parte° trium millium peditum a Domino Campi Mareschallo° Torstensonio° Suae Maiestatis {ac} Reginae Coronaeque° Sueciae nomine promissorum certam pecuniae summam nobis exhibituram, iam non° nisi mille {et} quinginti° pedites a Regina [Corona]que [Suecia]e nobis praestandi erunt. Speramus {autem a nobis} omnes illos mille et quingintos milites intra bimestre aut trimestre° spatium° conscriptum iri, promittimusque° [39R] nos ipsis de bonis {ac} sufficientibus officialibus cum digna Regis observantia prospecturos, {ac tam ipsos quam} milites° gregarios Regi per aliquem a Sua Maiestate substitutum commissarium militari sacramento nobisque obstricturos, ita tamen ut sub nostro imperio sint, iusta honestaque° stipendia soluturos°, convenientia quartiria assignaturos, deficientium numerum suppleturos, ipsis disciplinae militaris° [Germania]{:ae} exercitium permissuros, {et} bello finito {tam} gregarios quam officiales a nostro sacraminto liberatos in loco commodo tantoque foederi digno modo {cum armis,} Regiis servitiis reddituros; nisi forsan singularis° {quaedam} necessitas suaderet, {ut} eos Regis sacramento solutos° {Nobis} nostrisque stipendiis retineremus, {quo tamen} casu nec contra {Regiam Maiestatem Christianissimam} nec contra ipsius confoederatos iis utemur.
+
+{XIV. Quamvis} ob debitum {Christianissimae Regiae Maiestatis} respectum aliasque graves {et} singulares causas etiam a R[40L]eginae [Suecia]e in [Germania] ministris {(: ut Illustrissimus Dnus de Croissy affirmavit :)} laudatas hoc foedus cum Sua Maiestate° iniverimus, nihil tamen foederi antehac cum Regina Coronaque° [Suecia]e concluso, quantum ad Suecos {et} nos attinet, {hoc ipso} derogatum voluimus, nisi quod expresse° quibusdam articulis communi utilitate suadente mutatum fuerit.
+
+{XV. Ut vero haec confoederatio firmior Stabiliorque sit,} si° durante hoc bello Deus nos ex hac vita ad se vocaret, {promittimus} etiam post obitum nostrum successores° nostros ordinesque [Hungaria] ac Transylvaniae supradictos foedus ac bellum modo paulo ante declarato {usque ad universalis pacis conclusionem continuaturos} et de eius semel obtenta securitate° iuxta° articulum septimum° conventuros.
+
+{XVI. Hos omnes et singulos articulos in omnibus punctis et clausulis, a Christianissima quidem Regia Maiestate promissos et praestandos Nos et pro Nobis, et pro successoribus Nostris, statibusque ac Ordinibus Hungariae et Transylvaniae Nobis subiectis ac coniunctis acceptavimus et acceptamus; ex Nostra vero parte promissos et praestandos, tum a Nobis, tum a paulo ante nominatis, syncere, sancte, et sine defectu observatum ac impletum iri verbo nostro Principali bonaque fide Christiana pollicemur. In quorum omnium fidem praesenti foederi propria manu subscripsimus, idque Principali nostro sigillo munitum exhibuimus. Actum in arce Nostra Munkacz 22. Aprilis Anno 1645.}
+
+[40R] {Nos Georgius Rakoczy Dei gratia, Princeps Transylvaniae Partium Regni Hungariae Dominus et Siculorum Comes &c. Recognoscimus per praesentes, Quod ad ampliorem synceri Nostri pro bono publico studij testificationem promiserimus, Nos etiam} ad consensum Turcici Imperatoris de bello contra Ferdinandum Tertium Imperatorem continuando conservandum in Porta Ottomanica, {si res ita postulaverit} quotannis honesta {et} aequa {nostraeque} conditioni convenientia munera impensuros°, ita° tamen ut {Christianissimus Rex} sua quoque amica officia ob idem, modo hoc foedere digno, interponat, sicque commune bonum faciliorem felicioremque successum sortiatur. {Datum in Arce nostra Munkacz die 22 Aprilis Ao 1645}
+
+[41L] {Nos Georgius Rakoczy Dei gratia Princeps Transylvaniae Partium Regni Hungariae Dominus et Siculorum Comes &c. His praesentibus testamur: Quod cum Illustrissimus Dnus Antonius de Croissy non semel nobis indicasset} se non posse tractatum inchoare°, concludere {et} subsignare, nisi revocatis omnibus nostris ordinumque legatis spes omnis pacis particularis a Romanorum Imperatore nobiscum faciendae abrumperetur°, {ut Sacrae Regiae Maiestati Christianissimae impensius Nostrum erga bonum publicum animum testaremur} quamprimum fieri potuit nostros° {et} ordinum° legatos Tirnavia, soluto cum Imperatore tractatu, reverti iusserimus. {Verum cum accederit ut} idem Imperator Romanorum suos etiam ad nos legatos miserit, forte ut mentem nostram {(: si nos} faciles ipsis aures praeberemus {)} de pace probent, munere suo defungens° {Illustrissimus Dnus de Croissy a Nobis requisivit, ut iam inter Regiam Christianissimam Mttem et Nos tractato foedere} nihil amplius° de particulari pace cum iis tractaremus, {cui postulationi assentientes promittimus Nos} nec contra publicum {et} confoederatorum bonum nec contra° praesens hoc foedus aliquid cum iis conclusuros, se[41R]d eos statim remissuros esse; quo nostro promisso {et} fide fretus, ne mora sua bono publico noceret, tandem se foederi suscripturum promisit hac expressa conditione, {Regiam Christianissimam Maiestatem} ad hos° universos et singulos articulos adimplendos prius non teneri, quam reipsa {modo supradicto} eos legatos dimittamus; cui expressae conditioni {quoque} assensi sumus. {Datum in Arce Nostra Munkacz die 19. Aprilis, Ao 1645.}
+
+## The 64 places
+
+Place; group; what is written, with its value in the key; the letter read; the word.
+
+```
+36L.04  19  107 b           x  rex                39L.20  25  10? (fold)      c  coronaeque
+36L.06   7  40 r            o  pro                39L.24   8  54 o            n  non
+36L.09   6  88 g            i  constantinopoli    39L.24  24  8? (fold)       i  quinginti
+36L.22   8  74 q            i  minus              39L.30   9  34 f            s  trimestre
+36L.23   2  196 (no value)  -  foret              39L.30  18  8 z             i  spatium
+36R.02  17  40 r            o  octo               39L.31  25  2? (fold)       e  promittimusque
+36R.11   4  58 m            -  commodo            39R.04  12  15 u            -  milites
+36R.18  24  8 z             i  continuantium      39R.11   4  40 r            o  honestaque
+36R.21  18  77 p            e  confoederatis      39R.11  10  14 e            q  honestaque
+36R.22  24  87 s            t  concludet          39R.12   3  96 e            t  soluturos
+36R.23   7  29 d            e  celsissimum        39R.16   4  74 q            i  militaris
+36R.28  19  102 j           y  transyluaniae      39R.24   3  87 s            r  singularis
+36R.31  23  23 s            o  honesto            39R.26   5  88 g            u  solutos
+38L.01  25  9? (fold)       u  quanto             40L.03  25  2? (fold)       e  maiestate
+38L.09  15  85 f            s  nullasue           40L.06   4  5.6. for 56     n  coronaque
+38L.10  23  267 (no value)  -  hoc                40L.09   9  107 b           x  expresse
+38L.17  22  4 c             a  hebdomadas         40L.13   2  81 f            i  si
+38L.20  21  81 f            i  belli              40L.16  25  2? (fold)       s  successores
+38L.23  20  62 o            -  nos                40L.17   6  89 r            s  successores
+38L.35  15  28 u            r  sufficienter       40L.23   6  113 a           t  securitate
+38R.03   5  108 c           e  succurreret        40L.23  10  107 b           x  iuxta
+38R.03  7+  nothing         t  succurreret        40L.23  25  7? (fold)       p  septimum
+38R.04  2+  nothing         e  necessitatis       40R.13  23  97 t            u  impensuros
+38R.05   3  101 b           d  ordinibusque       40R.14   6  110 c           a  ita
+38R.16  11  107 b           x  ex                 41L.06  13  107 b           c  inchoare
+38R.18  23  112 z           d  adhaerentibusque   41L.12  22  49 (no value)   r  abrumperetur
+39L.14  10  71 h            q  quinto             41L.15   9  89? r           s  nostros
+39L.14  19  6? (fold)       n  conuentum          41L.15  15  25 s            r  ordinum
+39L.15  23  2? (fold)       s  maiestatem         41L.24 13+  nothing         n  defungens
+39L.17   8  83 f            r  parte              41L.26  8+  nothing         l  amplius
+39L.18  24  6? (fold)       m  mareschallo        41L.31   3  101? b          a  contra
+39L.19  23  4? (fold)       o  torstensonio       41R.08   4  37 g            h  hos
+```
+
+So 687 words come straight off the key and 8 are the new codes. In 46 the writer put a wrong number or left one out, in 10 a digit is lost in the fold, and in 5 there is one number too many. The clerk's copy or the print has every one of these 61 words. 107 for 109 is a habit of the writer: *rex*, *ex*, *expresse*, *iuxta* here, *Rex* and *iuxta* on the filed pages.

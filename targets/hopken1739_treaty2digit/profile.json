@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "target": "hopken1739_treaty2digit",
- "title": "Höpken and Carlson, Constantinople, December 1739: a two-digit Latin cipher for the secret Swedish-Ottoman treaty (Riksarkivet R0003582, images 288L and 293LR; catalogue 1771, issue #2534)",
+ "title": "Höpken and Carlson, Constantinople, 1739: a two-digit cipher for the secret Swedish-Ottoman treaty and two Swedish despatches (Riksarkivet R0003582 and R0003590)",
  "documents": [
   {
-   "id": "R0003582-288L",
-   "shelfmark": "Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/21 (R0003582), image 288 (left page): Article 1 of the secret Swedish-Ottoman defensive alliance",
+   "id": "R0003582-treaty",
+   "shelfmark": "Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/21 (R0003582), images 286 (right page) to 293: the secret Swedish-Ottoman defensive alliance, whole",
    "date": "December 1739 (enclosure 2-4 to the dispatch of 2/13 Dec 1739)",
    "year": 1739,
    "country": "Sweden",
@@ -16,52 +16,21 @@
     "location": [
      "printed edition"
     ],
-    "source": "The treaty is printed: Sverges Traktater VIII:1, pp. 278-283 (Latin version), and F. A. W. Wenck, Codex iuris gentium recentissimi, vol. 1 (1781), pp. 504-518. No key or decipherment of this cipher is known; the print was not compared with the decode.",
+    "source": "Printed in Neueröffnetes Cabinet Grosser Herren, part 6 (Leipzig 1740), pp. 455-466, in Wenck, Codex iuris gentium recentissimi 1 (1781), pp. 504-515, and in Sverges Traktater VIII:1. The contributor compared the reading with the first two after it was frozen (issue #3655).",
     "partial": false
    },
    "length": {
-    "tokens": 318,
+    "tokens": 6342,
     "distinct": 22,
     "unit": "code groups",
     "measured": true,
-    "file": "transcription_288L.txt"
+    "file": "transcription_treaty.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "Issue #2534 (OrjanLax345, 16 Dec 2026): tokens listed in the issue (288L) and in his results_constantinople_1740.json (293LR); https://lbiiif.riksarkivet.se/arkis!R0003582_00288/full/max/0/default.jpg",
-    "image_quality": "unknown",
-    "notes": "Tokens equal in the issue and in his JSON; the project did not open the image. The line division is from his decoded lines."
-   },
-   "read": "read"
-  },
-  {
-   "id": "R0003582-293LR",
-   "shelfmark": "Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/21 (R0003582), image 293 (left and right pages): closing ratification and signature clause",
-   "date": "December 1739 (enclosure 2-4 to the dispatch of 2/13 Dec 1739)",
-   "year": 1739,
-   "country": "Sweden",
-   "route": "Carl Fredrik von Höpken and Edvard Carlson (Constantinople) -> King Frederick I of Sweden (enclosure: the secret treaty with the Porte)",
-   "language": "Latin",
-   "cleartext_in_document": "none",
-   "plaintext": {
-    "location": [
-     "printed edition"
-    ],
-    "source": "The treaty is printed: Sverges Traktater VIII:1, pp. 278-283 (Latin version), and F. A. W. Wenck, Codex iuris gentium recentissimi, vol. 1 (1781), pp. 504-518. No key or decipherment of this cipher is known; the print was not compared with the decode.",
-    "partial": false
-   },
-   "length": {
-    "tokens": 678,
-    "distinct": 22,
-    "unit": "code groups",
-    "measured": true,
-    "file": "transcription_293LR.txt"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "Issue #2534 (OrjanLax345, 16 Dec 2026): tokens listed in the issue (288L) and in his results_constantinople_1740.json (293LR); https://lbiiif.riksarkivet.se/arkis!R0003582_00288/full/max/0/default.jpg",
-    "image_quality": "unknown",
-    "notes": "Tokens from his JSON only (not in the issue body); the project did not open the image. The line division is from his decoded lines."
+    "source": "Riksarkivet images R0003582_00286 to _00293, read twice by Claude Opus 5.6 for Jacob Houtrouw (issue #3655)",
+    "image_quality": "good",
+    "notes": "Two readings by the same model. Against the earlier transcription of 288L and 293 (issue #2534) 994 of 996 groups agree. Not compared with the scans in the review: the image server was not available."
    },
    "read": "read"
   },
@@ -157,7 +126,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "in print",
-   "where": "The plaintext is printed (Sverges Traktater VIII:1, pp. 278-283; Wenck 1781, pp. 504-518) and targets/hopken1740_code3 had identified images 282-293 as this treaty; no key or decipherment of the cipher on the images is known. The contributor wrote 'Published before: none found'.",
+   "where": "The plaintext is printed (Sverges Traktater VIII:1, pp. 278-283; Wenck 1781, pp. 504-515; Neueröffnetes Cabinet Grosser Herren 6, 1740, pp. 455-466) and targets/hopken1740_code3 had identified images 282-293 as this treaty; no key or decipherment of the cipher on the images is known. The contributor wrote 'Published before: none found'.",
    "found": "after reading",
    "used": false
   },
@@ -166,18 +135,20 @@
    "transcription"
   ],
   "attack": "ciphertext-only",
-  "human_role": "Vincent Johansson directed the work with an AI assistant (Antigravity / Gemini) and posted it; the project checked that the key reproduces the decode on the transcriptions, not the transcriptions against the images.",
+  "human_role": "Vincent Johansson directed the work with an AI assistant (Antigravity / Gemini) and posted it; the project checked that the key reproduces the decode on the transcriptions, not the transcriptions against the images. Jacob Houtrouw directed the reading of the whole treaty (issue #3655). No person has compared its numbers with the scans.",
   "models": [
    "Antigravity / Gemini (Vincent Johansson, issue #2534), key recovery, transcription and readings",
    "PR review of #2534 by an AI agent for the maintainers (17 Dec 2026)",
-   "Anthropic Claude (21 Dec 2026), transcription of R0003590 images 289-294 from the viewer and the Swedish reading, for W. L. L. Williams V; Google Gemini (20 Dec 2026), a first partial transcription (531 groups)"
+   "Anthropic Claude (21 Dec 2026), transcription of R0003590 images 289-294 from the viewer and the Swedish reading, for W. L. L. Williams V; Google Gemini (20 Dec 2026), a first partial transcription (531 groups)",
+   "Claude Opus 5.6 (claude-opus-5-6), for Jacob Houtrouw: transcription, reading and translation of the whole treaty (issue #3655)"
   ],
   "tools": [
    "Python 3",
-   "decode.py"
+   "decode.py",
+   "decode_treaty.py"
   ],
   "first_date": "2026-12-16",
-  "last_date": "2026-12-21"
+  "last_date": "2026-12-25"
  },
  "solution": [
   {
@@ -208,28 +179,56 @@
    ],
    "what": "The two-digit key applied to the Swedish cipher runs of the despatch of 9/20 Nov 1739 (R0003590, images 289-294), transcribed from the images by Claude for W. L. L. Williams V. In Swedish the writer adds marks the Latin enclosure does not need: a bar over a group doubles the letter, a ring or two dots over 15 and 28 give å, ä, ö, a C-like sign stands for -lig, and 26 (Q in the Latin) stands for r in two words; these are recorded as recovered from context. Four-digit groups of another code (5432, 6543, 4132) stand in the runs and are left unread.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Jacob Houtrouw with Claude Opus 5.6 (issue #3655): the whole enclosure, images 286R-293R, read twice from the scans, the second time from 466 shuffled half-lines; key.tsv applied unchanged. 942 words, eight with a one-letter slip of the writer. Two groups of the earlier transcription corrected (288L hucusque, 293L immunitatibus).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "The contributor compared the frozen reading with the prints of 1740 and 1781: 22 differences of wording (variants_treaty.md, as reported).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review of issue #3655 (AI agent, for the maintainers): all 6,342 groups looked up again; the letters equal the printed decryption and the Latin reading. The scans and the prints were not opened.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "A 22-value substitution recovered from 996 two-digit groups of two passages by Vincent Johansson (issue #2534). The plaintext, the treaty of December 1739, is printed (Sverges Traktater VIII:1; Wenck 1781) and was available to the contributor's model and to the reviewer, so the reading is not blind; the key is new in the repository. The transcriptions are not checked against the images.",
+  "method_basis": "A 22-value substitution recovered from 996 two-digit groups by Vincent Johansson (issue #2534). The later texts were read with this key unchanged. The treaty itself is printed, so its content was known.",
   "contribution": [
    "transcription",
    "key recovered",
    "key extended or corrected"
   ],
   "verification": [
+   "independent clear copy",
    "historical consistency"
   ],
   "provenance": "contributed",
-  "fraction_read": 1.0,
+  "fraction_read": 0.944,
   "fraction_read_method": "measured",
-  "fraction_read_unit": "tokens",
-  "fraction_read_source": "decode.py, 17 Dec 2026: 996 of 996 transcribed groups decode (288L 318, 293LR 678); this is of the two passages, not of the enclosure (seven spreads, five not transcribed).",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "934 of 942 words of the treaty, 408 of 469 and 584 of 629 of the two Swedish despatches; words with a slip of the writer count as not read.",
   "key_file": "key.tsv",
-  "key_evidence": "None from outside the text: the key rests on the 996 letters of Latin it gives. The substitution is regular (reversed alphabetic blocks) and the output is the treaty of December 1739, printed elsewhere; the check against the print was not made.",
+  "key_evidence": "The key, made from two passages, gives the ten other pages of the treaty unchanged, and the contributor finds the printed text there word for word apart from 22 variants.",
   "credits": [
    {
     "who": "johansson",
@@ -244,48 +243,35 @@
     "date": "2026-12-21",
     "note": "Read the Swedish despatches of 9/20 Nov 1739 (R0003590 images 289-294, catalogue 2245) and 20/31 Dec 1739 (images 320-325) with this key: transcription of 5,300+ groups from the images, the marks (bar = doubled letter; ring and dots = å, ä, ö), the C-like sign = -lig and 26 = r from context; working with Anthropic Claude (transcription, reading) after a first partial pass by Google Gemini.",
     "source": "this PR"
+   },
+   {
+    "who": "houtrouw",
+    "role": "solution",
+    "date": "2026-12-24",
+    "note": "The whole treaty (images 286R-293R): transcription, reading, translation and comparison with the prints of 1740 and 1781, with the key of Vincent Johansson; with Claude Opus 5.6; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3655"
    }
   ],
   "texts": [
    {
-    "doc": "R0003582-288L",
-    "label": "Article 1 of the secret Swedish-Ottoman defensive alliance (288L)",
-    "transcription": "transcription_288L.txt",
-    "decryption": "decryption_288L.txt",
-    "reading": "reading_288L.md",
-    "translation": "translation.md",
+    "doc": "R0003582-treaty",
+    "label": "The secret Swedish-Ottoman defensive alliance of December 1739, whole (images 286R-293R)",
+    "transcription": "transcription_treaty.txt",
+    "decryption": "decryption_treaty.txt",
+    "reading": "reading_treaty.md",
+    "translation": "translation_treaty.md",
     "language": "la",
     "state": "read",
-    "read_share": 1.0,
-    "summary": "Article 1: the friendship between King Frederick of Sweden and Sultan Mahmud Khan and the Sublime Porte shall be truly, constantly and perpetually continued; the two allied parties promise to hold it at heart.",
+    "read_share": 0.992,
+    "cipher_words": 942,
+    "holes": 8,
+    "summary": "Nine articles: lasting friendship; mutual notice and help if Russia breaks the peace; no separate peace; other states may join; Algiers, Tunis and Tripoli to keep the peace; ratification within four months.",
     "reading_review": {
      "grade": "A",
-     "by": "PR review of #2534 (AI agent, for the maintainers); not a person",
+     "by": "PR review of #3655 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
-     "independent": true,
-     "date": "2026-12-17",
-     "note": "Sentence-level Latin, 318 of 318 groups; applied the table to the issue's tokens and reproduced the decode; the transcription is not checked against the image and the treaty is printed."
-    }
-   },
-   {
-    "doc": "R0003582-293LR",
-    "label": "Closing ratification and signature clause (293LR)",
-    "transcription": "transcription_293LR.txt",
-    "decryption": "decryption_293LR.txt",
-    "reading": "reading_293LR.md",
-    "translation": "translation.md",
-    "language": "la",
-    "state": "read",
-    "read_share": 1.0,
-    "summary": "Ratifications to be exchanged at Constantinople within four months or sooner; the Russian Empire to be told amicably of the defensive treaty; the envoys' seal and signature, the exchange against the Turkish copy signed by the Grand Vizier; Constantinople, December 1739.",
-    "note": "678 of 678 groups decode; the tokens are the contributor's from his JSON and were not checked against the image by anyone else.",
-    "reading_review": {
-     "grade": "B",
-     "by": "PR review of #2575 (AI agent, for the maintainers); not a person",
-     "reader_kind": "model",
-     "independent": true,
-     "date": "2026-12-17",
-     "note": "Read reading_293LR.md as Latin: a full ratification and signature clause in sentences (exchange of ratifications within four months, notice to Russia, the envoys' seal and signature, the exchange against the Turkish copy), matching translation.md; 678 of 678 groups decode with three named scribal slips. Graded B, not A: the tokens are the contributor's and were not checked against the image, and the formula is predictable."
+     "date": "2026-12-25",
+     "note": "Continuous Latin treaty text from title to date; every letter follows from the key and the transcription. The text is also in print. Not compared with the scans."
     }
    },
    {
@@ -333,19 +319,14 @@
   ],
   "gaps": [
    {
-    "item": "the transcriptions of 288L and 293LR against the Riksarkivet images",
+    "item": "The code names 5432, 6543, 4132 and 3210 in the Swedish despatches",
+    "blocker": "open-codes",
+    "detail": "No key sheet seen."
+   },
+   {
+    "item": "Groups lost at the cut outer edge of image 292 right of R0003590",
     "blocker": "needs-physical-access",
-    "detail": "the images were not opened here; the 293LR tokens are not in the issue body"
-   },
-   {
-    "item": "images 287, 289, 290, 291 and 292 of the enclosure (five spreads)",
-    "blocker": "workable",
-    "detail": "not transcribed; the same key applies"
-   },
-   {
-    "item": "the decode against the printed treaty (Sverges Traktater VIII:1, Wenck 1781)",
-    "blocker": "workable",
-    "detail": "neither was opened for this target"
+    "detail": "The scan stops at the edge."
    }
   ]
  }

@@ -13424,8 +13424,8 @@
     "verdict": "open"
    },
    "repository": "hstam",
-   "known": "Nr. 1450 is digitised (digitalisate-he.arcinsys.de/hstam/3/1450/), against the 'Not digitised' above. Its letter of Leonhard von Eck to Philip of Hesse, Augsburg, 8 December 1532 (ff. 140r-140v) is in targets/eck1532 (William L. L. Williams V, PRs #2804 and #3018; cross-check by Brice Dudout): read in part, open avenues, 274 of 290 words (94.5%), with the 1532 key sheet and the contemporary clear copy of the same file. Write-up: https://cyphersolver.com/eck1532.html.",
-   "open": "The other ciphered pieces of Nr. 1450 and the files Nr. 92, 1043 and 1170: not worked.",
+   "known": "Nr. 1450 is digitised (digitalisate-he.arcinsys.de/hstam/3/1450/), against the 'Not digitised' above. Its letter of Leonhard von Eck to Philip of Hesse, Augsburg, 8 December 1532 (ff. 140r-140v) is in targets/eck1532 (William L. L. Williams V, PRs #2804 and #3018; cross-check by Brice Dudout): read in part, open avenues, 274 of 290 words (94.5%), with the 1532 key sheet and the contemporary clear copy of the same file. Write-up: https://cyphersolver.com/eck1532.html. Two more letters of Eck to Philip in Nr. 1450, 26 August 1533 (f. 113r-113v) and 8 September 1533 (f. 123r), and one of 26 October 1533 in Nr. 1452 (f. 101r) are in another key: recovered from ciphertext-only and read by Jacob Houtrouw with Claude, issues #3694 and #3700, targets/eck1533 (528 of 547 words, 96.5%). The key sheet is Nr. 1452 ff. 52-53, and a clear copy of the September letter is Nr. 1452 f. 74r.",
+   "open": "Any other ciphered pieces of Nr. 1450, Eck's letters of September to November 1533 in Nr. 1452 (chancery copies in clear beside most of them), and the files Nr. 92, 1043 and 1170: not worked.",
    "as_of": "2026-12-21"
   },
   {
@@ -477911,6 +477911,9 @@
    "score_note": "The archive locates the material precisely. The length, key and presence of annotations require inspection.",
    "verify": "Check the docket and paper against both dates before assigning the letter to an envoy.",
    "source": "Hessisches Staatsarchiv Marburg, 3, 282, DDB MZOVONXZA3OLLNHZHJZ7DTGUFOWBAMSC",
+   "known": "Online (digitalisate-he.arcinsys.de/hstam/3/282/, scans 0034-0035): one leaf, f. 36r-36v, in German. Key recovered from ciphertext-only and read by Jacob Houtrouw with Claude, issue #3693: 258 of 271 words (95.2%), targets/saalfeld1531. A model letter of apology to Duke Wilhelm of Bavaria and notes on the French answer of 16 November 1531; written between that day and 7 April 1532, not in 1539.",
+   "open": "Two signs that stand for persons.",
+   "as_of": "2026-12-25",
    "links": [
     {
      "label": "Archive catalogue via DDB",
@@ -541190,8 +541193,8 @@
    "solvability": 3,
    "difficulty": 4,
    "status": "No decipherment in the notebook or found elsewhere in the folder.",
-   "known": "Images 24-28 deciphered in part by Jacob Houtrouw, issue #3611, targets/psrnotebook1907: a book cipher (line and letter) on a page of an unidentified book, 75 places rebuilt from the cipher alone; 96 of 112 enciphered words, a list of army officers by military district.",
-   "open": "Images 21-23 and 29-87, which use other key pages, and the book itself. Jacob Houtrouw is working on them (issue #3576).",
+   "known": "Images 24-32, 39-40, 44, 48-56 and 58-63 (27 images) deciphered in part by Jacob Houtrouw, issue #3611, targets/psrnotebook1907: a book cipher (line and letter) on six pages of an unidentified book, each rebuilt from the cipher alone; 440 of 597 enciphered words (73.7%), lists of army officers and addresses by town. The two books of 11853 do not fit.",
+   "open": "Images 21-23, 33-38, 41-43, 45-47, 57 and 64-87, which use other key pages, and the book itself. Jacob Houtrouw is working on them (issue #3576).",
    "why": "A whole notebook in fraction cipher from the party's clandestine work, by far the longest cipher text in the folder.",
    "score_note": "Large volume and a few clear words; the headings \"+1\" suggest a shifted key (untested).",
    "verify": "Transcribe in full; test one key text with a shift for the \"+1\" sections; read against the clear address lists.",
