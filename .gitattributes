@@ -20,6 +20,9 @@ targets/kasuga1904/test-2/** -text -whitespace
 targets/kasuga1904/test-3/** -text -whitespace
 targets/kasuga1904/verification/added/*.t* -whitespace
 
+# moermann1723: the measuring program was hashed before the test and keeps its trailing spaces
+targets/moermann1723/verification/tools/mesure_minutes.py whitespace=-trailing-space
+
 # deboli1786: the K4 tools of 23 December 2026 are hashed (k4/GEL-1-prereg-cle.sha256) and keep their trailing spaces
 targets/deboli1786/k4/tools/*.py whitespace=-trailing-space
 # deboli1786: hashed reading and measurement of 1783 (k4/GEL-6, GEL-8, GEL-9), rows ending in an empty field

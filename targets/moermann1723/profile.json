@@ -1,0 +1,206 @@
+{
+ "schema_version": 1,
+ "target": "moermann1723",
+ "title": "Drafts from Prague to the Elector of Bavaria, October-November 1723 (BayHStA Gesandtschaft Wien 145): the key of mirandola1723 fits and passes a test; decoded, not read",
+ "documents": [
+  {
+   "id": "minutes",
+   "read": "not read",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 145, images 031-032, 045, 050, 055-056, 058, 062, 068-069, 076, 080-081, 083, 086, 090, 093-095, 106",
+   "date": "2 Oct to Nov 1723",
+   "year": 1723,
+   "country": "Bavaria",
+   "route": "Bavarian envoy (von Moermann, inferred), Prague -> Elector of Bavaria",
+   "places": {
+    "from": "Prague",
+    "to": "Munich"
+   },
+   "language": "German",
+   "pages": 24,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear text of the enciphered passages found on the 107 images.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 309,
+    "distinct": 130,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/minutes.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 900 pixels wide for a double page; not in this repository",
+    "image_quality": "poor",
+    "notes": "Two Claude agents, blind to each other and to the key: 254 numbers agree of 299 and 302. 25 lines settled on the image afterwards. Only the numbers were copied, not the words in clear."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "nomenclator"
+  ],
+  "summary": "The code of mirandola1723: a syllabary in alphabetical order (letters, syllables, word parts, words and names), with further numbers above 1162 for persons and frequent words, used in short runs inside clear German sentences.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "variable",
+   "separation": "dots"
+  },
+  "distinct_symbols": 130,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": "unknown",
+   "kinds": [
+    "syllables",
+    "common words",
+    "names"
+   ],
+   "unread_groups": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "notes": "The zeros are tied into one knot, so numbers such as 200 and 2000 are hard to tell apart."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Brice Dudout chose the archive and set the rules. No person has checked the copies against the images.",
+  "tools": [
+   "verification/tools/mesure_minutes.py",
+   "verification/tools/ecrire.py"
+  ],
+  "models": [
+   "claude-opus-5-6",
+   "claude-sonnet"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "literature search",
+   "what": "Repository, pull requests and issues: nothing on this volume. DECODE for this shelfmark, Cryptiana and printed works not searched.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Numbers of 35 enlarged strips copied by two agents blind to each other and to the key: 254 numbers alike of 299 and 302.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "key matching",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Published key of mirandola1723, unchanged, measured once on the 101 neighbouring pairs: score -2.699, best of 5,000 shuffled keys -2.991, best of 5,000 shuffled among values of equal length -3.056. Protocol hashed before the copies were opened (local hashes).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference",
+    "key-structure hypothesis"
+   ],
+   "what": "Eight values added or corrected from the context and the alphabetical order, grade D, not tested: 37, 137 (corrects te), 272, 523, 656, 763, 2000, 5000.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "read with known key",
+  "method_basis": "Key of targets/mirandola1723 (PR #3366), applied unchanged.",
+  "first_break": false,
+  "key_evidence": "101 pairs of neighbouring numbers: mean log-probability -2.699 with the key, best of 5,000 shuffled keys -2.991. The additions in key-additions.tsv have no test.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "verification": [
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-25",
+    "note": "volume found and brought in; copies and test by Claude agents run by Brice Dudout"
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "date": "2026-12-23",
+    "note": "key of mirandola1723, PR #3366, rebuilt from glosses of 1723"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1723",
+    "note": "the syllables written above the numbers of the letter of 12 February 1723, from which that key was taken"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "images 900 pixels wide",
+    "blocker": "illegible",
+    "detail": "32 places where the copies differ stay open; full-size images were not fetched"
+   },
+   {
+    "item": "60 numbers without value",
+    "blocker": "open-codes",
+    "detail": "413, 1012, 1015, 460, 370 and others"
+   },
+   {
+    "item": "clear text of the drafts",
+    "blocker": "workable",
+    "detail": "not transcribed, so no sentence can be read whole"
+   },
+   {
+    "item": "DECODE, Cryptiana, printed works",
+    "blocker": "not-attempted"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "minutes",
+    "label": "Enciphered passages of the drafts from Prague, Oct-Nov 1723",
+    "transcription": "transcription/minutes.txt",
+    "decryption": "decryption/minutes.txt",
+    "language": "de",
+    "state": "decoded, not read",
+    "note": "Phrases that come out are listed in reading/phrases_en.md; the clear words around them were not transcribed."
+   }
+  ],
+  "key_file": "key-additions.tsv"
+ }
+}
