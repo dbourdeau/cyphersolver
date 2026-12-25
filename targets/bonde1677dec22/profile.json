@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "target": "bonde1677dec22",
+  "title": "Carl Bonde (Paris) to King Charles XI of Sweden, 22 December 1677 / 1 January 1678: four completely bare cipher pages (Riksarkivet R0003797_00504L-00505R, catalogue 2317)",
+  "documents": [
+    {
+      "id": "despatch_1677-12-22_bare",
+      "read": "read in part",
+      "shelfmark": "Stockholm, Riksarkivet, Diplomatica Gallica, SE/RA/2105/I/A/24/54 (Envoyén Carl Bonde, Brev till Kungl. Maj:t 1674-1678; image series R0003797), images 00504L (lines 12-25), 00504R, 00505L, and 00505R (lines 1-3); clear opening on 00503R and dated signature on 00506L; catalogue 2317",
+      "date": "1677-12-22",
+      "year": 1677,
+      "country": "Sweden",
+      "route": "Carl Bonde (Swedish envoy, Paris) -> Charles XI",
+      "places": {
+        "from": "Paris",
+        "to": "Stockholm"
+      },
+      "language": "Swedish",
+      "pages": 4,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "None on the four transcribed bare passages (00504L lines 12-25, full 00504R, full 00505L, 00505R lines 1-3). Lines 1-11 of 00504L carry a partial contemporary Stockholm chancery gloss and are excluded from this transcription.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 506,
+        "distinct": 120,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF 3200 px scans R0003797_00504 and R0003797_00505 (tight high-resolution crops)",
+        "image_quality": "good",
+        "notes": "506 numeric code groups (120 distinct) across 4 consecutive bare manuscript pages (120 cipher words). Gutter-clipped verso line ends are marked as bracketed holes."
+      }
+    }
+  ],
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "Absent from origin/main:targets/bonde1676/ (which covers 1 Dec 1677 on 491R-493R and 29 Dec 1677 on 506R-511R, skipping 22 Dec 1677 on 503R-506L) and all GitHub PRs."
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "sibling key",
+    "human_role": "Directed swarm search for unworked bare Swedish/Danish spreads; AI session (Gemini 4 Neon) identified the bare pages, transcribed from 3200 px crops, applied frozen KEY_v10.tsv, and ran replay and 5,000-trial non-circular Swedish trigram control.",
+    "models": [
+      "Gemini 4 Neon (Medium)"
+    ]
+  },
+  "system": {
+    "types": [
+      "homophonic",
+      "nomenclator"
+    ],
+    "summary": "Homophonic substitution on 2-digit/3-digit numbers (19-178) plus 3-digit nomenclator codes (252-496), using unchanged frozen KEY_v10.tsv from targets/bonde1676/despatches/keys/KEY_v10.tsv.",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "1-3",
+      "separation": "dots"
+    },
+    "distinct_symbols": 120,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true,
+      "max_per_vowel": 7,
+      "max_per_consonant": 7
+    },
+    "nomenclator": {
+      "present": true,
+      "entries": 20,
+      "kinds": [
+        "names",
+        "common words"
+      ],
+      "unread_groups": 20
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "none",
+    "sibling_key": "targets/bonde1676/despatches/keys/KEY_v10.tsv"
+  },
+  "solution": [
+    {
+      "date": "2026-12-25",
+      "kind": "access",
+      "what": "Surveyed unworked Riksarkivet volume R0003797 (catalogue 2317) between the worked 1 Dec 1677 (491R-493R) and 29 Dec 1677 (506R-511R) despatches; identified four consecutive completely bare (unglossed) cipher pages of Bonde's 22 Dec 1677 / 1 Jan 1678 despatch (00504L L12-L25, 00504R, 00505L, 00505R L01-L03).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "reading",
+      "what": "Applied byte-identical frozen KEY_v10.tsv (targets/bonde1676/despatches/keys/KEY_v10.tsv) mechanically to all 506 bare numeric groups (docs/_replay.py: 80/105 cipher words exact = 76.2%, 25 marked, 0.0% unmarked, 477/477 mapped units = 100.0%; 75/100 = 75.0% exact excluding the 5 exact words touching KEY_v10's 504L/Jan-1678 additions).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "verification",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Non-circular 5,000-trial shuffled-key Swedish character-trigram log-likelihood control (control.py, external lang/lexicons/sv.json.gz): primary z=+10.103 (0/5,000 ties, p=0.0002); strict pre-504L KEY_v9-only sensitivity check z=+9.662 (0/5,000 ties, p=0.0002).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "method": "read with known key",
+    "method_basis": "Applied byte-identical frozen KEY_v10.tsv from targets/bonde1676/despatches/keys/KEY_v10.tsv to four completely bare cipher pages of Carl Bonde's 22 Dec 1677 / 1 Jan 1678 despatch (R0003797_00504L L12-L25 through 00505R L03); no key entries were modified or added. Note: per bonde1676 LINEAGE.md, KEY_v10's 15 new word codes and 144 l->b update drew partly on the excluded glossed lines 1-11 of 00504L; 75/100 remaining words (75.0%) and strict pre-504L control survive without them.",
+    "first_break": false,
+    "fraction_read": 0.762,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "docs/_replay.py (replay.json): 80 of 105 cipher words exact (76.2%), 25 marked, 0 unmarked (0.0%), 477 of 477 mapped units exact (100.0%). Excluding the 5 exact words that touch KEY_v10's 504L/Jan-1678 additions (476, 496, 144) leaves 75/100 (75.0%) exact under pre-504L KEY_v9. Secondary strict units.tsv count including 15 open-code-only words: 66/120 (55.0%), 477/506 groups mapped (94.3%).",
+    "contribution": [
+      "transcription"
+    ],
+    "verification": [
+      "statistical test"
+    ],
+    "validation": {
+      "date": "2026-12-25",
+      "file": "control_results.json",
+      "verdict": "pass",
+      "notes": "Non-circular 5,000-trial shuffled-key Swedish character-trigram log-likelihood control (control.py, external lang/lexicons/sv.json.gz): primary (72 words, 92 letter codes) obs=-8.50205 vs null=-11.466912+/-0.293453, z=+10.103 (0/5,000 ties, p=0.0002); strict pre-504L sensitivity check excluding 144 and all 15 KEY_v10 word codes (67 words, 87 codes) obs=-8.423484 vs null=-11.313823+/-0.299139, z=+9.662 (0/5,000 ties, p=0.0002)."
+    },
+    "credits": [
+      {
+        "who": "mcbratney",
+        "role": "key or decipherment used",
+        "note": "KEY_v10.tsv from targets/bonde1676/despatches/keys/KEY_v10.tsv"
+      },
+      {
+        "who": "kvant",
+        "role": "key or decipherment used",
+        "note": "independent System 1 verification in targets/bonde1676"
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "1675-1678 Stockholm chancery glosses underlying KEY_v10.tsv"
+      },
+      {
+        "who": "agp1p7",
+        "role": "transcription",
+        "note": "transcribed 4 bare pages (R0003797_00504L-00505R), applied frozen KEY_v10.tsv, built replay & 5,000-trial Swedish trigram control (Gemini 4 Neon)"
+      }
+    ],
+    "fraction_read_unit": "words"
+  }
+}
