@@ -1,6 +1,6 @@
 # Sanguszko archive 1662: anonymous enciphered letter, 31 July 1662 (catalogue 443)
 
-Status: read in part (class unchanged; 18 Dec 2026: sure words only 68 of 71, 95.8%, after one human reader judged V2 group 11 a variant of the ordinary O; 18 Nov 2026: 67 of 71, 94.4%). Was read (Brice Dudout, 29 Oct 2026; 71 of 71 words read in their sense, 67 certain, 3 probable, 1 restored, 0 unresolved; Daniel Bourdeau's 95% rule).
+Status: read in part (class unchanged; 25 Dec 2026: sure words only 68 of 71, 95.8%, after one independent human reader judged V2 group 11 a variant of the ordinary O; 18 Nov 2026: 67 of 71, 94.4%). Was read (Brice Dudout, 29 Oct 2026; 71 of 71 words read in their sense, 67 certain, 3 probable, 1 restored, 0 unresolved; Daniel Bourdeau's 95% rule).
 
 Contributed by Brice Dudout (Europe chiffrée), 29 Oct 2026. Published write-up (local, to be pushed when the GitHub account is restored):
 https://bdudout.github.io/europe-chiffree/en/documents.html#asang-1662
@@ -28,7 +28,7 @@ Validation. One measurement on the reverse: 97% of groups have a value; 86% of l
 
 ## Reading
 
-First published decipherment, to our knowledge. 320 groups, 71 words. Published under Daniel Bourdeau’s rule: 95% of words read as sense, counted on the enciphered part only. Here: 71 of 71 words read as sense (100%): 68 certain (95.8%), 2 probable (2.8%), 1 restored from the sense (1.4%), 0 unresolved. Sure words only: 68 of 71 = 95.8% (kozdem became certain on 18 Dec 2026, one human reader, see NOTES). Reasons in the notes.
+First published decipherment, to our knowledge. 320 groups, 71 words. Published under Daniel Bourdeau’s rule: 95% of words read as sense, counted on the enciphered part only. Here: 71 of 71 words read as sense (100%): 68 certain (95.8%), 2 probable (2.8%), 1 restored from the sense (1.4%), 0 unresolved. Sure words only: 68 of 71 = 95.8% (kozdem became certain on 25 Dec 2026, one independent human reader, see NOTES). Reasons in the notes.
 
 Files: `transcription.txt`, `decryption.txt`, `reading.md`, `translation.md`, `key.tsv`, `signs.md`.
 
@@ -36,7 +36,7 @@ Files: `transcription.txt`, `decryption.txt`, `reading.md`, `translation.md`, `k
 
 - The moment. In 1662 Sweden held Riga and Livonia under the Peace of Oliva (1660). The writer reads the public prayers and fasts ordered in Sweden as the herald of a war. The Crown army was then in the south-east, around Lwów, where the confederation of unpaid soldiers (1661–1663) occupied the country: hence the advice not to strip “the side towards the sea” (Royal Prussia, Gdańsk). “Kurfirst” is the Elector of Brandenburg, Frederick William, duke in Prussia; he came to Königsberg in the autumn of 1662 to bring the Prussian estates to heel. Where the writer was is not stated: Prussia is a hypothesis.
 - “Do not believe every spirit.” First Epistle of John 4:1, “nie każdemu duchowi wierzcie” in the Wujek Bible (1599): a warning against false rumours.
-- Probable words and the restored word. {kogs}: letters certain; we take it as “kogoś” (someone), written short; a proper name is not excluded. kozdem and Cur{f}irst: on the reverse, two groups occur only once and were not in the key drawn from the front: Ꝑt33, a variant of ϕt33 (u) (judged so by one human reader on 18 Dec 2026, kozdem is now certain), and Mig4, f from the sense (Curfirst = Kurfürst). zapowiedzie[i]li: one group is partly covered by an ink blot; place and sense give i.
+- Probable words and the restored word. {kogs}: letters certain; we take it as “kogoś” (someone), written short; a proper name is not excluded. kozdem and Cur{f}irst: on the reverse, two groups occur only once and were not in the key drawn from the front: Ꝑt33, a variant of ϕt33 (u) (judged so by one independent human reader on 25 Dec 2026, kozdem is now certain), and Mig4, f from the sense (Curfirst = Kurfürst). zapowiedzie[i]li: one group is partly covered by an ink blot; place and sense give i.
 - Punctuation. Stops and commas are the cipher’s own; “Gd. anska” is written with a stop in the middle (“do Gdańska”). The filed count treats the two separated units individually. Counting the name as one word gives 66/70 (94.3%). Between “Sam” and “zdrowie” the writer left a few words in clear (“… MM Pan”), not transcribed in full here (uncertain reading) and not counted.
 
 ## Read share over cipher words only, sure words only (18 Nov 2026)
@@ -117,13 +117,13 @@ Checked 17 Dec 2026 by Claude (AI agent) on the full-size DECODE images (no over
 other transcription is Brice Dudout's own atlas and his shape-sheet answers (issue #2560), not independent of it.
 
 - the group under the ink blot (front l. 7, group 6, `?`, the i of zapowiedzie[i]li) - read: G (50lF, i); checked: image, decode; the start of the group is under the blot but its end "lF" is visible, and only the G group ends so; not applied to the count (one agent's look; applied, the word would be sure), stays restored [i].
-- O2, the large-loop u (reverse l. 2, group 11, kozdem) - read: u; checked: image, decode, transcription, and on 18 Dec 2026 a blind human comparison with the ordinary O (see the section below): judged a variant of the ordinary O by one human reader; now certain. The 10x AI re-read of 18 Dec had disagreed (readers A and B told g11 from g13).
+- O2, the large-loop u (reverse l. 2, group 11, kozdem) - read: u; checked: image, decode, transcription, and on 25 Dec 2026 a blind comparison with the ordinary O by an independent human reader (see the sections below): judged a variant of the ordinary O; now certain. The 10x AI re-read of 18 Dec had disagreed (readers A and B told g11 from g13).
 - W, Mig4 (reverse l. 4, group 4, Cur{f}irst) - read: f; checked: image, decode, transcription (sibling R7520, where the same shape stands in "grafa" and "a Franc-"); value attested outside the letter, not applied until a reader checks it.
 - crosses over D groups (front l. 5 group 2, l. 12 groups 6, 8, 11) - read: as transcribed; checked: image (Dudout's shape sheet), decode; no word depends on them.
 
 ## Remaining gaps
 
-- The value of the rare group in kozdem (O2, once, reverse l. 2) - blocker: open-codes; judged the ordinary O by one human reader on 18 Dec 2026 (word counted as sure); not yet confirmed by a second reader; no certain second instance in the sibling slips.
+- The value of the rare group in kozdem (O2, once, reverse l. 2) - blocker: open-codes; judged the ordinary O by one independent human reader on 25 Dec 2026 (word counted as sure); no certain second instance in the sibling slips.
 - Cur{f}irst - blocker: open-codes; group W = f now attested in the sibling R7520 ("grafa", "a Franc-"), not yet applied until a reader checks it.
 - The reading of {kogs} - blocker: open-codes; letters certain, sense taken as "kogoś".
 - The blot in zapowiedzie[i]li - blocker: illegible; only one image of the side on DECODE.
@@ -137,3 +137,11 @@ other transcription is Brice Dudout's own atlas and his shape-sheet answers (iss
 - [x] key-rebuild: key recovered on the front and tested on the held-out reverse.
 - [x] retry: rare groups sought in the sibling slips (W = f found, O2 not); the blot has no better image; a shape sheet of 16 Dec 2026
   (issue #2560, one reader who knows the reading) left kozdem{u} undecided; the planche of 18 Dec 2026 (below) settled it with one human reader who had not seen the expected reading; a second reader is still welcome.
+
+## The same sheet answered by an independent reader (25 December 2026)
+
+Fact observed. The six-question sheet of 18 December (same images, same order, same hashed rule, SHA-256 ac8861c8...99ea) was answered by a second person, recruited by Brice Dudout, who took no part in the reading and declared not having seen it. Both witnesses of known answer were correct. On the three target questions this reader chose the ordinary O (V4 group 2 twice, V2 group 13 once) and noted, on the question offering both, that the two ordinary forms are the same.
+
+Effect. This meets criterion 3 of the rule: kozdem{u} -> kozdem. Sure words 68 of 71 = 0.958. The 18 December answer by Brice Dudout, described above, is **not applied: same reader as #2560**; the change rests on the 25 December answer alone.
+
+Limits. One independent human reader. The rule was written naming Brice Dudout as the single reader; its criteria are unchanged. The AI readings of #2625 and of 18 December had chosen the large-loop sign. Images of DECODE R7513 are not republished. The class of the decipherment is for the maintainer.
