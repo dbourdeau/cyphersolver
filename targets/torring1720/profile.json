@@ -1,8 +1,44 @@
 {
  "schema_version": 1,
  "target": "torring1720",
- "title": "Three minutes of the Bavarian legation in Vienna, 1720 (BayHStA Gesandtschaft Wien 139): the code of 1718 tested and still in use, read in part",
+ "title": "Nine minutes and three incomplete ones of the Bavarian legation in Vienna, 1720 (BayHStA Gesandtschaft Wien 139): the code of 1718 tested and still in use, read in part",
  "documents": [
+  {
+   "id": "jan06",
+   "read": "read",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 139, views 051 right to 052 right",
+   "date": "6 Jan 1720",
+   "year": 1720,
+   "country": "Bavaria",
+   "route": "Bavarian envoy, Vienna -> de Wilhelm, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "French",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None on these pages.",
+    "partial": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images at 2,000 pixels; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other; disagreements settled on the image by an agent that knew the key."
+   },
+   "length": {
+    "tokens": 152,
+    "distinct": 90,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/minutes.txt"
+   }
+  },
   {
    "id": "jan17",
    "read": "read in part",
@@ -112,9 +148,9 @@
    }
   },
   {
-   "id": "v271",
+   "id": "jul21",
    "read": "read in part",
-   "shelfmark": "BayHStA, Gesandtschaft Wien 139, view 271",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 139, views 270 right to 278 right",
    "date": "21 Jul 1720",
    "year": 1720,
    "country": "Bavaria",
@@ -124,7 +160,7 @@
     "to": "Munich"
    },
    "language": "French",
-   "pages": 2,
+   "pages": 17,
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
@@ -140,8 +176,80 @@
     "notes": "Two Claude agents, blind to each other; disagreements settled on the image by an agent that knew the key."
    },
    "length": {
-    "tokens": 165,
-    "distinct": 90,
+    "tokens": 1110,
+    "distinct": 259,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/minutes.txt"
+   }
+  },
+  {
+   "id": "jul24",
+   "read": "read",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 139, views 279 right to 286 left",
+   "date": "24 Jul 1720",
+   "year": 1720,
+   "country": "Bavaria",
+   "route": "Bavarian envoy, Vienna -> the Elector Max Emanuel, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "French",
+   "pages": 14,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None on these pages.",
+    "partial": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images at 2,000 pixels; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other; disagreements settled on the image by an agent that knew the key."
+   },
+   "length": {
+    "tokens": 773,
+    "distinct": 208,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/minutes.txt"
+   }
+  },
+  {
+   "id": "aug03",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 139, views 346 right to 352 right",
+   "date": "3 Aug 1720",
+   "year": 1720,
+   "country": "Bavaria",
+   "route": "Bavarian envoy, Vienna -> de Wilhelm, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "French",
+   "pages": 12,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None on these pages.",
+    "partial": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images at 2,000 pixels; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other; disagreements settled on the image by an agent that knew the key."
+   },
+   "length": {
+    "tokens": 781,
+    "distinct": 256,
     "unit": "code groups",
     "measured": true,
     "file": "transcription/minutes.txt"
@@ -182,6 +290,150 @@
     "measured": true,
     "file": "transcription/minutes.txt"
    }
+  },
+  {
+   "id": "sep15",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 139, views 379 right to 383 right; the end is wanting",
+   "date": "15 Sep 1720",
+   "year": 1720,
+   "country": "Bavaria",
+   "route": "Bavarian envoy, Vienna -> de Wilhelm, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "French",
+   "pages": 9,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None on these pages.",
+    "partial": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images at 2,000 pixels; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other; disagreements settled on the image by an agent that knew the key."
+   },
+   "length": {
+    "tokens": 564,
+    "distinct": 194,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/minutes.txt"
+   }
+  },
+  {
+   "id": "sep26",
+   "read": "read",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 139, views 384 right to 387 right",
+   "date": "26 Sep 1720",
+   "year": 1720,
+   "country": "Bavaria",
+   "route": "Bavarian envoy, Vienna -> de Wilhelm, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "French",
+   "pages": 7,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None on these pages.",
+    "partial": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images at 2,000 pixels; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other; disagreements settled on the image by an agent that knew the key."
+   },
+   "length": {
+    "tokens": 489,
+    "distinct": 187,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/minutes.txt"
+   }
+  },
+  {
+   "id": "oct02",
+   "read": "read",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 139, views 388 right to 390",
+   "date": "2 Oct 1720",
+   "year": 1720,
+   "country": "Bavaria",
+   "route": "Bavarian envoy, Vienna -> de Wilhelm, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "French",
+   "pages": 4,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None on these pages.",
+    "partial": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images at 2,000 pixels; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other; disagreements settled on the image by an agent that knew the key."
+   },
+   "length": {
+    "tokens": 361,
+    "distinct": 172,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/minutes.txt"
+   }
+  },
+  {
+   "id": "frag339",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 139, views 339 left to 345 right; the beginning is wanting",
+   "date": "1720, undated",
+   "year": 1720,
+   "country": "Bavaria",
+   "route": "Bavarian envoy, Vienna -> not known (the beginning is wanting)",
+   "places": {
+    "from": "Vienna",
+    "to": "unknown"
+   },
+   "language": "French",
+   "pages": 13,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None on these pages.",
+    "partial": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images at 2,000 pixels; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other; disagreements settled on the image by an agent that knew the key."
+   },
+   "length": {
+    "tokens": 396,
+    "distinct": 115,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/minutes.txt"
+   }
   }
  ],
  "system": {
@@ -195,7 +447,7 @@
    "width": "variable",
    "separation": "dots"
   },
-  "distinct_symbols": 262,
+  "distinct_symbols": 484,
   "diacritics": {
    "used": true
   },
@@ -218,7 +470,7 @@
   "key_order": "alphabetical",
   "word_division": "none",
   "sibling_key": "torring1718 (same table).",
-  "notes": "A small stroke under a number: value without its ending. added_values.tsv lists values not glossed in torring1718."
+  "notes": "A small stroke under a number: value without its ending. added_values.tsv lists values not glossed in torring1718. corpus/new_values.tsv holds the values deduced in the July and autumn pieces, grade D."
  },
  "conditions": {
   "prior_solution": {
@@ -235,8 +487,9 @@
   "human_role": "Brice Dudout chose the archive and set the rules. No person has checked the readings against the images.",
   "tools": [
    "verification/tools/mesurer.py",
-   "verification/tools/minutes.py",
-   "verification/tools/confronter.py"
+   "verification/tools/minutes-2.py",
+   "verification/tools/confronter.py",
+   "verification/tools/compare-second-reading.py"
   ],
   "models": [
    "claude-opus-5-6"
@@ -285,8 +538,35 @@
   },
   {
    "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Same key on 21 July (15 pages): 648 of 817 covered, -2.477 against -2.691; on 24 July (14 pages): 532 of 690, -2.188 against -2.743.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Same key on 32 pages (3 August, 15 and 26 September, 2 October): 1575 of 1974 covered, -2.285 against -2.779.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Test 9, same key on 16 pages (undated fragment of views 339-345 and minute of 6 January): 388 of 506 covered, -2.802 against -2.558 for the best shuffled key, below the bar set before.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-25",
    "kind": "reading",
-   "what": "Three minutes and two fragments: 625 of 681 enciphered words sure or probable, persons named included.",
+   "what": "Nine complete minutes and three incomplete ones: 3344 of 3560 enciphered words sure or probable, with persons 750 and 728 left open; 3385 with them named from the context.",
    "result": "partial"
   },
   {
@@ -302,7 +582,7 @@
   "method": "read with known key",
   "method_basis": "The table of torring1718, plus values deduced from the context and values of the sheet of 1707.",
   "first_break": false,
-  "key_evidence": "verification/MESURES.txt, tests 1 and 6. Freeze local only.",
+  "key_evidence": "verification/MESURES.txt, tests 1 and 6; verification/july/MESURES.txt; verification/autumn/MESURES.txt, test 7 passed and test 9 failed. Freeze local only.",
   "contribution": [
    "transcription",
    "key extended or corrected"
@@ -327,17 +607,31 @@
   ],
   "gaps": [
    {
-    "item": "persons 728, 736, 749, 772, 777, 789, 791, 794, 796, 797",
+    "item": "persons 750 and 728 (context only), 726, 730, 734, 736, 749, 755, 756, 757, 770, 771, 772, 773, 777, 788, 789, 791, 794, 795, 796, 797, 800, 801",
     "blocker": "workable",
-    "detail": "other views of the volume not read yet"
+    "detail": "a gloss or clear text is needed; other views of the volume not read yet"
    },
    {
-    "item": "rest of the minute of 21 July and six other minutes",
+    "item": "beginning of the undated fragment, end of 15 September, rest of 11 September, minute of 13 January",
     "blocker": "workable",
-    "detail": "images at 2,000 pixels at hand, not copied yet"
+    "detail": "views 033-036 and 361-362 at hand, not read; the others have to be found"
    }
   ],
   "texts": [
+   {
+    "doc": "jan06",
+    "label": "To de Wilhelm, 6 January 1720",
+    "transcription": "transcription/minutes.txt",
+    "decryption": "decryption/reading_fr.md",
+    "translation": "decryption/reading_en.md",
+    "language": "fr",
+    "state": "read",
+    "read_share": 0.968,
+    "cipher_words": 94,
+    "holes": 3,
+    "summary": "A courier from England; Cadogan expected; Alberoni fallen and the Savoyards struck.",
+    "clear_markup": "*"
+   },
    {
     "doc": "jan17",
     "label": "To the Elector, 17 January 1720",
@@ -360,9 +654,9 @@
     "translation": "decryption/reading_en.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.947,
+    "read_share": 0.942,
     "cipher_words": 191,
-    "holes": 10,
+    "holes": 11,
     "summary": "Audiences, the Empress Amalia's foot, Countess Fux, Spain's accession.",
     "clear_markup": "*"
    },
@@ -381,17 +675,45 @@
     "clear_markup": "*"
    },
    {
-    "doc": "v271",
-    "label": "Fragment, view 271, 21 July 1720",
+    "doc": "jul21",
+    "label": "To the Elector, 21 July 1720",
     "transcription": "transcription/minutes.txt",
     "decryption": "decryption/reading_fr.md",
     "translation": "decryption/reading_en.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.961,
-    "cipher_words": 103,
-    "holes": 4,
-    "summary": "The Savoyards' three channels for the marriage.",
+    "read_share": 0.936,
+    "cipher_words": 690,
+    "holes": 44,
+    "summary": "The Savoyards' three channels for the marriage; the mistress of Count Althan; talk with Cadogan on the exclusion of the Savoyards.",
+    "clear_markup": "*"
+   },
+   {
+    "doc": "jul24",
+    "label": "To the Elector, 24 July 1720",
+    "transcription": "transcription/minutes.txt",
+    "decryption": "decryption/reading_fr.md",
+    "translation": "decryption/reading_en.md",
+    "language": "fr",
+    "state": "read",
+    "read_share": 0.958,
+    "cipher_words": 512,
+    "holes": 21,
+    "summary": "Talks with Count Althan and Count Stella; 795 on the Bavarian troops.",
+    "clear_markup": "*"
+   },
+   {
+    "doc": "aug03",
+    "label": "To de Wilhelm, 3 August 1720",
+    "transcription": "transcription/minutes.txt",
+    "decryption": "decryption/reading_fr.md",
+    "translation": "decryption/reading_en.md",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.935,
+    "cipher_words": 514,
+    "holes": 33,
+    "summary": "Money rather than reason of state; the letters of 800 opened; plans for Naples, Sicily and Aragon.",
     "clear_markup": "*"
    },
    {
@@ -406,6 +728,62 @@
     "cipher_words": 39,
     "holes": 3,
     "summary": "Waiting for the courier with instructions.",
+    "clear_markup": "*"
+   },
+   {
+    "doc": "sep15",
+    "label": "To de Wilhelm, 15 September 1720 (end wanting)",
+    "transcription": "transcription/minutes.txt",
+    "decryption": "decryption/reading_fr.md",
+    "translation": "decryption/reading_en.md",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.981,
+    "cipher_words": 378,
+    "holes": 7,
+    "summary": "Count Stella dying; a last attempt with Count Althan; money from England.",
+    "clear_markup": "*"
+   },
+   {
+    "doc": "sep26",
+    "label": "To de Wilhelm, 26 September 1720",
+    "transcription": "transcription/minutes.txt",
+    "decryption": "decryption/reading_fr.md",
+    "translation": "decryption/reading_en.md",
+    "language": "fr",
+    "state": "read",
+    "read_share": 0.974,
+    "cipher_words": 313,
+    "holes": 8,
+    "summary": "Departure put off over rumours of the Savoyards; Cadogan's assurances.",
+    "clear_markup": "*"
+   },
+   {
+    "doc": "oct02",
+    "label": "To de Wilhelm, 2 October 1720",
+    "transcription": "transcription/minutes.txt",
+    "decryption": "decryption/reading_fr.md",
+    "translation": "decryption/reading_en.md",
+    "language": "fr",
+    "state": "read",
+    "read_share": 0.96,
+    "cipher_words": 226,
+    "holes": 9,
+    "summary": "800 works on Count Althan through the abbé Valenti; the Emperor's birthday letter.",
+    "clear_markup": "*"
+   },
+   {
+    "doc": "frag339",
+    "label": "Fragment without its beginning, 1720",
+    "transcription": "transcription/minutes.txt",
+    "decryption": "decryption/reading_fr.md",
+    "translation": "decryption/reading_en.md",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.85,
+    "cipher_words": 255,
+    "holes": 38,
+    "summary": "Cadogan on the exclusion of Savoy; the double answer of 796 on religion.",
     "clear_markup": "*"
    }
   ]

@@ -1,0 +1,105 @@
+# minutes-2.py SHEET.tsv [-v] : the twelve pieces together (replaces minutes.py, kept as hashed). Run from anywhere ; SHEET is
+# targets/dalonne1712keys/tables/scan094.tsv of pull request 3983. Every number of verification/reading_source.txt is set against
+# the two blind copies ; classes, counts, reading, transcription and added_values.tsv are written from it.
+import re, csv, math, os, sys, difflib
+H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, H)
+from commun import norm
+from table import alt, eq
+V = os.path.dirname(H); R0 = os.path.dirname(V); K = {}
+def rows(f): return [r for r in csv.reader(open(f, encoding='utf-8'), delimiter='\t') if r and r[0].isdigit()]
+T = {int(r[0]): r[1] for r in rows(sys.argv[1])}
+for f, g in ((os.path.join(os.path.dirname(R0), 'torring1718', 'key.tsv'), None), (V+'/deduced_before_sheet.tsv', 'D'), (R0+'/corpus/new_values.tsv', 'D2')):
+    for r in rows(f):
+        if g != 'D2' or K.get(r[0], ('', ''))[1] not in ('A', 'B'): K[r[0]] = (re.sub(r' ?\(.*', '', r[1]), g or r[2])
+def copie(fs):
+    """numbers of each page, additions and margin notes included, struck numbers left out"""
+    p = {}
+    for f in fs:
+        for l in open(f'{V}/{f}', encoding='utf-8'):
+            if l[0] == '#' or ':' not in l: continue
+            r, t = l.split(':', 1); t = re.sub(r'\{[^}]*\}', ' ', t); t = re.sub(r'\[barre:[^\]]*\]', ' ', t)
+            p.setdefault((f, r.split('.')[0].strip()), []).extend(x.replace('w', '8') for x in re.findall(r'[0-9w_?]+', re.sub(r'=\S+', '', t)) if re.search(r'\d|w', x))
+    o = {}
+    for (f, k), v in p.items(): o[k] = v          # a page copied twice : the later file, as in minutes.py
+    return o
+FS = ['copies/c-%s.txt', 'copies/m1-%s.txt', 'copies/m2-%s.txt'] + ['july/copies/j21-%s.txt', 'july/copies/j24-%s.txt'] + [f'autumn/copies/{x}-%s.txt' for x in ('aout', 'sept15', 'fin', 'ete')]
+A, B = (copie([f % c for f in FS]) for c in 'ab')
+P = {'6 January': '051D 052G 052D', '17 January': '029D 030G 030D 031G 031D 032G', '21 February': '071D 072G 072D 073G 073D 074G', '24 February': '067D 068G 068D 069G 069D 070G 070D',
+     '21 July': '270D 271G 271D 272G 272D 273G 273D 274G 274D 275G 275D 276G 276D 277G 277D 278G 278D', '24 July': '279D 280G 280D 281G 281D 282G 282D 283G 283D 284G 284D 285G 285D 286G',
+     '3 August': '346D 347G 347D 348G 348D 349G 349D 350D 351G 351D 352G 352D', 'Fragment, view 361': '361D', '15 September': '379D 380G 380D 381G 381D 382G 382D 383G 383D',
+     '26 September': '384D 385G 385D 386G 386D 387G 387D', '2 October': '388D 389G 389D 390D', 'Fragment without': '339G 339D 340G 340D 341G 341D 342G 342D 343G 343D 344G 344D 345D'}
+src = open(V+'/reading_source.txt', encoding='utf-8').read(); S = re.split(r'(?m)^## ', src)[1:]
+o = ['# Reading, made by verification/tools/minutes-2.py from verification/reading_source.txt', '', '*clear in the minute* ; plain = sure (both blind copies agree and every value is glossed, or stands on the sheet in The Hague) ; {probable} ; [restored] ; ‹open›, with its numbers', '',
+     'Persons 750 and 728 and the sum 788 are left open everywhere: only the context names them (NOTES.md, Persons).', '']
+def compose(w, nums):
+    """is the word exactly the run of the values ? returns (exact, all glossed A/B, all glossed or on the sheet)"""
+    s = {norm(w)}; g = c = True
+    for x in nums:
+        n = x.strip(','); v = K.get(n); t = T.get(int(n)+27); vs = set()
+        if v: vs |= {norm(z) for z in v[0].split('|')}
+        ok = bool(v) and (v[1] in 'AB' or any(eq(z, t) for z in v[0].split('|')))
+        g &= bool(v) and v[1] in 'AB'
+        if not ok:
+            vt = alt(t) if t else set(); vs2 = {y[len(z):] for y in s for z in vt if z and y.startswith(z)}
+            c &= bool(vs2); vs |= vt
+        r = set()
+        for y in s:
+            for z in vs:
+                if z and y.startswith(z): r.add(y[len(z):])
+                elif ',' in x and z:
+                    for q in range(len(z)-1, 0, -1):
+                        if y.startswith(z[:q]): r.add(y[q:])
+                elif "'" in w and z[:-1] and y.startswith(z[:-1]): r.add(y[len(z)-1:])
+        s = r
+    return '' in s, g, c
+t3 = lambda a, b: f'{a}/{b} = {1000*a//b/1000:.3f}'
+ec = []; ap = []; TOT = [0]*6
+for bloc in S:
+    tit, txt = bloc.split('\n', 1); j = next(k for k in P if tit.startswith(k)); W = re.findall(r'<([\d.,]+)\|([^>]*)>', txt); N = [n.strip(',') for w in W for n in w[0].split('.')]
+    ok = []
+    for C in (A, B):
+        c = [x for p in P[j].split() for x in C.get(p, [])]; h = [None]*len(N); pris = [0]*len(c)
+        for a, b, n in difflib.SequenceMatcher(None, N, c, autojunk=False).get_matching_blocks(): h[a:a+n] = c[b:b+n]; pris[b:b+n] = [1]*n
+        while True:                                # margin notes copied elsewhere on the page : same runs of three numbers or more, longest first
+            best = (0, 0, 0)
+            for a in range(len(N)):
+                for b in range(len(c)):
+                    n = 0
+                    while a+n < len(N) and b+n < len(c) and h[a+n] is None and not pris[b+n] and N[a+n] == c[b+n]: n += 1
+                    if n > best[0]: best = (n, a, b)
+            n, a, b = best
+            if n < 3: break
+            h[a:a+n] = c[b:b+n]; pris[b:b+n] = [1]*n
+        ok.append([x is not None for x in h])
+    both = [x and y for x, y in zip(*ok)]; i = 0; cnt = {'a': {}, 'b': {}}; ctx = 0; sans = []
+    def mot(m):
+        global i, ctx
+        ns = m[1].split('.'); w = m[2]; f = all(both[i:i+len(ns)]); nul = [N[z] for z in range(i, i+len(ns)) if not ok[0][z] and not ok[1][z]]; i += len(ns); pers = int(ns[0].strip(',')) >= 723
+        if nul: sans.append(f"{m[1]}({w.lstrip('~')}): {' '.join(nul)}")
+        if w == '?': cl = ('open',)*2; r = f'‹{m[1]}›'; ctx += m[1] in ('750', '728')
+        elif pers: cl = ('named',)*2; r = '{'+w+'}'
+        elif '[' in w: cl = ('restored',)*2; r = w
+        else:
+            force = w[0] == '~'; w = w.lstrip('~'); e, g, c = compose(w, ns); f = f and not force
+            if not e: ec.append((j, w, m[1]))
+            cl = ('sure' if f and e and g and ',' not in m[1] else 'probable', 'sure' if f and e and c and ',' not in m[1] else 'probable'); r = w if cl[1] == 'sure' else '{'+w+'}'
+        for q, x in zip('ab', cl): cnt[q][('person ' if pers else '')+x] = cnt[q].get(('person ' if pers else '')+x, 0)+1
+        return r
+    o += ['## '+tit, '', re.sub(r'<([\d.,]+)\|([^>]*)>', mot, re.sub(r'\{([^}]*)\}', r'*\1*', txt)).strip(), '']; assert i == len(N)
+    n = len(W); a, b = cnt['a'], cnt['b']; pp = sum(v for k, v in b.items() if k[:6] == 'person'); sp = b.get('sure', 0)+b.get('probable', 0); nm = sp+b.get('person named', 0)
+    print(f'{j}\n  words {n}, persons {pp} ; without persons: sure, glossed only {t3(a.get("sure", 0), n-pp)} ; sure, with the sheet {t3(b.get("sure", 0), n-pp)} ; sure or probable {t3(sp, n-pp)}')
+    print(f'  all words, 750 and 728 open {t3(nm, n)} ; with 750 and 728 named from the context {t3(nm+ctx, n)} ({ctx} places) ; restored {b.get("restored", 0)}, open {b.get("open", 0)}, persons open {b.get("person open", 0)}')
+    print(f'  numbers {len(N)}, distinct {len(set(N))}, same in both copies {sum(both)}, copy A {sum(ok[0])}, copy B {sum(ok[1])}')
+    for q, x in enumerate((n, nm, nm+ctx, len(N), sum(both), n-pp)): TOT[q] += x
+    if sans: ap.append(j+'\n  '+' ; '.join(sans))
+print(f'All pieces: words {TOT[0]} ; 750 and 728 open {t3(TOT[1], TOT[0])} ; named {t3(TOT[2], TOT[0])} ; numbers {TOT[3]}, same in both copies {TOT[4]}')
+print('distinct numbers in all', len({n.strip(',') for w in re.findall(r'<([\d.,]+)\|', src) for n in w.split('.')}))
+U = {}
+for w in re.findall(r'<([\d.,]+)\|', src):
+    for n in w.split('.'):
+        n = n.strip(','); v = K.get(n); t = T.get(int(n)+27, '-')
+        if int(n) < 723 and not (v and v[1] in 'AB'): U[int(n)] = (v[0] if v else '-', {'C': 'torring1718, deduced there', 'D': 'deduced here before the sheet was opened', 'D2': 'deduced here, sheet already known (corpus/new_values.tsv)'}[v[1]] if v else 'sheet only' if t != '-' else 'no value', t, 'yes' if v and any(eq(z, t) for z in v[0].split('|')) else 'no' if v else '-')
+if '-v' in sys.argv: print('\nWORDS WITH A NUMBER THAT NEITHER COPY HAS (settled on the image, or a run moved in the margin)'); print('\n'.join(ap)); print('\nWORDS THAT THE VALUES DO NOT SPELL EXACTLY (probable)'); [print(' ', *e) for e in ec]
+open(R0+'/added_values.tsv', 'w', encoding='utf-8').write('number\tvalue\tbasis\tsheet in The Hague (number + 27)\tsame\n'+''.join(f'{k}\t'+'\t'.join(v)+'\n' for k, v in sorted(U.items())))
+open(R0+'/decryption/reading_fr.md', 'w', encoding='utf-8').write('\n'.join(o).rstrip('\n')+'\n')
+open(R0+'/transcription/minutes.txt', 'w', encoding='utf-8').write('# BayHStA, Gesandtschaft Wien 139. Numbers as settled after two blind copies, one word = numbers joined by dots; { } clear words; a comma after a number = small stroke under it; struck words left out; the lying knot is 8 (rule of torring1718)\n'+re.sub(r'<([\d.,]+)\|[^>]*>', r'\1', src))
