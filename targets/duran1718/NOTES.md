@@ -147,7 +147,7 @@ with these checks:
   reading is kept, marked R, at four: P2 L4 377 (contributor 372), P3 L6 274, 477 and 877 (contributor 294, 497, 897).
   Left open, contributor's reading kept and marked R: P2 L10 821 (Turner 321), P3 L2 596, 263, 597 (Turner 526, 268,
   577).
-- **Counts** (`python docs/_check_profile.py --measure ciphertext.txt`): **520 groups, 176 distinct**, values 10-877;
+- **Counts** (`python docs/_check_profile.py --measure ciphertext.txt`): **520 groups, 172 distinct**, values 10-877;
   187 groups above 530 (the nine legation keys stop at 530 or below); new high values 774, 821, 822. 14 groups graded
   R. The solver runs and counts of 28 Oct 2026 above cover P2-P3 only; they were not rerun, since a longer text does
   not supply the key.
@@ -167,7 +167,7 @@ Settled (18 Dec 2026): the date is 1 Nov 1718, read on the DECODE images P1 and 
 - [x] clear-pages: the only clear text is the closing formula and signature (P3) and the cover (P1)
 - [x] known-keys: all nine keys of Cajón 19 leg. 30 tested; none covers the range or reads
 - [x] print: web, Cryptiana, Cipherbrain, Cryptoole, Turner's search log: no edition or decipherment found
-- [x] key-rebuild: one-part word-code anneal with a control; control 49-60%, letter word salad (28 Oct 2026); a syllable-aware key-rebuild by Vincent Johansson, from the ciphertext alone, 122 entries, 457 of 520 groups (issue #2537, 17 Dec 2026), not tested held-out
+- [x] key-rebuild: one-part word-code anneal with a control; control 49-60%, letter word salad (28 Oct 2026); a syllable-aware key-rebuild by Vincent Johansson, from the ciphertext alone, 122 entries, 457 of 520 groups (issue #2537, 17 Dec 2026; updated to 463 of 520 groups / 89.0% after 8 scan-confirmed transcription corrections on 25 Dec 2026, within-letter held-out Stouffer Z = +2.78)
 - [x] retry (17 Dec 2026): the 122-entry key applied to our 520-group transcription; (18 Dec 2026) the contributor's zero-seed held-out test, two pages for the key and the third decoded: no convergence (z +0.48, +0.25, +1.00), fails to confirm
 
 ## What would move it

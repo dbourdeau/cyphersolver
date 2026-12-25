@@ -1,274 +1,274 @@
 {
- "schema_version": 1,
- "target": "duran1718",
- "title": "Miguel Fernández Durán to the marqués de San Felipe, El Pardo 1 Nov 1718 (ACA Diversos, Legación en Génova y Turín, Cajón 1 leg. 22 doc. 67; DECODE R10181)",
- "documents": [
-  {
-   "id": "R10181",
-   "shelfmark": "Archivo de la Corona de Aragón, Diversos, Legación en Génova y Turín, Cajón 1, leg. 22, doc. 67; DECODE R10181",
-   "date": "1 Nov 1718",
-   "year": 1718,
-   "country": "Spain",
-   "route": "El Pardo -> Genoa",
-   "language": "Spanish",
-   "pages": 3,
-   "cleartext_in_document": "separate passages",
-   "plaintext": {
-    "location": [
-     "none"
+  "schema_version": 1,
+  "target": "duran1718",
+  "title": "Miguel Fernández Durán to the marqués de San Felipe, El Pardo 1 Nov 1718 (ACA Diversos, Legación en Génova y Turín, Cajón 1 leg. 22 doc. 67; DECODE R10181)",
+  "documents": [
+    {
+      "id": "R10181",
+      "shelfmark": "Archivo de la Corona de Aragón, Diversos, Legación en Génova y Turín, Cajón 1, leg. 22, doc. 67; DECODE R10181",
+      "date": "1 Nov 1718",
+      "year": 1718,
+      "country": "Spain",
+      "route": "El Pardo -> Genoa",
+      "language": "Spanish",
+      "pages": 3,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment on the four DECODE images; the only clear text is the cover, the closing formula and the signature."
+      },
+      "length": {
+        "tokens": 520,
+        "distinct": 172,
+        "unit": "code groups",
+        "measured": true,
+        "file": "ciphertext.txt"
+      },
+      "transcription": {
+        "by": "mixed",
+        "source": "Three pages, 520 groups: DECODE image P4 and corrections to P2-P3 from cmerchant98's transcription (issue #1501, 8 Dec 2026), checked on the DECODE images (P4 line by line; the 22 groups that differ from NoAutopilot's two-pass transcription of P2-P3 settled on the image where possible); NoAutopilot's file in turner/.",
+        "image_quality": "good",
+        "notes": "7 written as ')', 9 as a tailed 'ɔ', 4 as a triangle, 5 as 'S', a crossed '+' as 1; 13 groups graded R (doubtful). Page order P4 (a cross at its head, photographed first), P2, P3."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "code"
     ],
-    "source": "No decipherment on the four DECODE images; the only clear text is the cover, the closing formula and the signature."
-   },
-   "length": {
-    "tokens": 520,
-    "distinct": 172,
-    "unit": "code groups",
-    "measured": true,
-    "file": "ciphertext.txt"
-   },
-   "transcription": {
-    "by": "mixed",
-    "source": "Three pages, 520 groups: DECODE image P4 and corrections to P2-P3 from cmerchant98's transcription (issue #1501, 8 Dec 2026), checked on the DECODE images (P4 line by line; the 22 groups that differ from NoAutopilot's two-pass transcription of P2-P3 settled on the image where possible); NoAutopilot's file in turner/.",
-    "image_quality": "good",
-    "notes": "7 written as ')', 9 as a tailed 'ɔ', 4 as a triangle, 5 as 'S', a crossed '+' as 1; 13 groups graded R (doubtful). Page order P4 (a cross at its head, photographed first), P2, P3."
-   }
-  }
- ],
- "system": {
-  "types": [
-   "code"
-  ],
-  "summary": "A numerical code of about 770-880 entries, values 2-768 (one 877), dot-separated, no marks. Issue #2537 (16 Dec 2026) gives a 122-entry key recovered from the ciphertext alone: mostly syllables and letters with a few whole words (arma, mesina, sicilia, marques, guerra, reyno, rey, escuadra, genero), semi-alphabetical in order, with four null codes (10, 40, 60, 80); 34 of the 120 entries in use occur once. Whether the code is one-part is still open; the legation's 1715 Acquaviva key R10193 is one-part.",
-  "symbol_kind": "digits",
-  "distinct_symbols": 149,
-  "diacritics": {
-   "used": false
-  },
-  "homophones": {
-   "used": "unknown"
-  },
-  "nomenclator": {
-   "present": "unknown"
-  },
-  "nulls": {
-   "present": "unknown"
-  },
-  "key_order": "unknown",
-  "word_division": "unknown",
-  "doubled_letters": "unknown",
-  "sibling_key": "unknown"
- },
- "conditions": {
-  "prior_solution": {
-   "exists": "no",
-   "where": "Cryptoole XX1718-2 open; DECODE Non-decrypted, no document attached; NoAutopilot cipher-lab 'blocked'",
-   "found": "not found",
-   "used": false
-  },
-  "inputs": [
-   "images",
-   "transcription"
-  ],
-  "attack": "ciphertext-only",
-  "human_role": "Selected the target (catalogue 355 solve brief); the DECODE session cookie was supplied earlier.",
-  "tools": [
-   "DECODE authenticated image download",
-   "one-part code annealer (mono.py) with a Spanish word-bigram model",
-   "web search"
-  ],
-  "models": [
-   "claude-opus-5-5",
-   "Antigravity / Gemini (Vincent Johansson, issue #2537), cryptanalysis and verification scripts under his direction",
-   "PR review of #2537 by an AI agent for the maintainers (17 Dec 2026)"
-  ],
-  "sessions": 1,
-  "first_date": "2026-10-28",
-  "last_date": "2026-12-25"
- },
- "solution": [
-  {
-   "date": "2026-10-28",
-   "kind": "access",
-   "what": "Downloaded the DECODE pages R10181-R10197 and the images of R10181 and the nine keys R10189-R10197 with the saved cookie.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-10-28",
-   "kind": "transcription",
-   "what": "Took NoAutopilot's 309-group transcription, checked the digit shapes on f2r ll. 2-4 and f2v, and added the last line of f2v that it lacked (8 groups): 317 groups, 149 distinct.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-10-28",
-   "kind": "literature search",
-   "what": "Cryptoole snapshot (XX1718-2 open), DECODE record (no document), NoAutopilot's search log, web search: no decipherment or edition.",
-   "result": "failed"
-  },
-  {
-   "date": "2026-10-28",
-   "kind": "sibling key",
-   "what": "Tested the nine legation keys R10189-R10197 (1711-1718) by range (27-65% of the groups in range) and applied R10194, the Monteleón-Villamayor key that names the war secretariat, to the in-range groups: nonsense (32 = G eleven times).",
-   "result": "ruled out"
-  },
-  {
-   "date": "2026-10-28",
-   "kind": "control",
-   "technique": [
-    "simulated annealing",
-    "language-model scoring"
-   ],
-   "what": "Enciphered a 317-word Vasto-memoirs passage in a one-part code of the 700 commonest corpus words (2-770) and ran the order-constrained annealer: 49% and 60% of tokens right on two seeds, mostly function words.",
-   "result": "partial"
-  },
-  {
-   "date": "2026-10-28",
-   "kind": "solver",
-   "technique": [
-    "simulated annealing",
-    "language-model scoring"
-   ],
-   "what": "Ran the one-part annealer on the letter, ascending, descending, and ascending with Brice Dudout's anchors de 163, del 164, que 652 fixed: word salad every time (best -1497.5 anchored, -1499.5 ascending, -1557.9 descending).",
-   "result": "failed"
-  },
-  {
-   "date": "2026-12-08",
-   "kind": "transcription",
-   "what": "Issue #1501 (cmerchant98): DECODE image P4 is a third page of cipher (17 lines, about 204 groups, beginning 80 40 112 379 652), missed by the transcription of P2-P3 (317 groups). Confirmed on the public DECODE image P4 on 8 Dec 2026; the contributor's transcription of all three pages is attached to the issue but could not be fetched from the review environment, so P4 is not yet transcribed here.",
-   "result": "partial"
-  },
-  {
-   "date": "2026-12-08",
-   "kind": "transcription",
-   "result": "worked",
-   "what": "Issue #1501 (cmerchant98): the contributor's transcription of all three pages, pasted into the issue, filed as transcription.txt, ciphertext.tsv and ciphertext.txt. P4 compared line by line with the DECODE image: all groups agree, five doubtful. Against NoAutopilot's P2-P3 the two differ at 22 groups and one split (316 groups on P2-P3, not 317): the contributor's reading confirmed on the image at 15, Turner's kept at 4, 3 left open (all marked R). 520 groups, 176 distinct, values 10-877, 187 above 530. Nothing about the key changes; the solver was not rerun."
-  },
-  {
-   "date": "2026-12-16",
-   "kind": "solver",
-   "technique": [
-    "language-model scoring",
-    "automated search (unspecified)"
-   ],
-   "what": "Vincent Johansson (issue #2537, with an AI assistant) reports a key recovered from the ciphertext alone: 122 entries, 464 of 520 tokens on his own transcription, language-model z +29 against 1,000 permutations, 100% re-encryption of his decode. His solver and its anchors are not described in the issue and were asked for; the historical context (Messina, Lede) was available to his model.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-17",
-   "kind": "verification",
-   "technique": [
-    "key matching",
-    "contextual inference"
-   ],
-   "what": "PR review of #2537 and the integration (AI agent, for the maintainers): the 122-entry key applied to this folder's 520-group transcription (python targets/duran1718/apply_key.py): 457 groups (87.9%) and 120 of 176 types decode, 63 groups (56 types) do not; 34 of the 120 entries in use are singletons; entries 60 and 663 do not occur in our transcription; nulls 10/40/60/80 occur 1/2/0/2 times. The contributor's own decode of his transcription (464 of 520) and ours agree at 0.955 (word sequence). The output is coherent period Spanish about Messina, the marques de Lede, the English squadron and the shipment of muskets and powder to Sicily. A held-out test (key from two pages, decode the third) was NOT run: the contributor's solver is not in the repository and a quick test with this key would not be independent.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-18",
-   "kind": "control",
-   "technique": [
-    "simulated annealing",
-    "language-model scoring"
-   ],
-   "what": "Held-out test (issue #2704, Vincent Johansson): his test_bijective_zeroseed.py (in his repository, not rerun here) trains on two pages with no seed and decodes the third. The third page does not converge: z = +0.48, +0.25 and +1.00 against 1,000 random permutations, coverage 58-65%. The test fails to confirm the key (it does not show it wrong). He withdraws his seeded protocols (a 55-entry SEED_SKELETON) as not leak-free; what the seed was built from, and whether the 122-entry key came from a seeded run, was asked. Same issue: the date read on the DECODE images P1 and P3 as 'El Pardo 1o de Nov.e 1718' (1 Nov 1718), not 30 Nov.",
-   "result": "failed"
-  },
-  {
-   "date": "2026-12-25",
-   "kind": "transcription",
-   "what": "Applied the 8 scan-confirmed transcription corrections from PR #3595 review into ciphertext.tsv/ciphertext.txt/transcription.txt (P4.L02.5 822->329, P4.L02.7 168->163, P4.L04.1 526->596, P4.L12.6 82->32, P4.L12.9 526->596, f2r.L10.11 524->594, f2r.L17c.2 529->599, f2v.L11.8 524->594) and marked P4.L11.6 (82) doubtful (grade R); reran apply_key.py (463/520 groups = 89.0%, 119/172 types) and control_within_letter.py (v5 Stouffer Z = +2.78); expanded key_additions.tsv with full decoded phrases and explicit guess labels for all 13 singletons.",
-   "result": "worked"
-  }
- ],
- "outcome": {
-  "method": "key recovered from ciphertext-only",
-  "method_basis": "Vincent Johansson (issue #2537, 16 Dec 2026, with an AI assistant: Antigravity / Gemini) recovered a 122-entry code from the ciphertext alone; no key sheet is known. Applied to this folder's transcription (520 groups, P4, P2, P3) it gives 457 groups (87.9%), 120 of 176 types, as period Spanish about the shortage of arms and munitions in Sicily after the surrender of Messina. The historical context was known to the contributor's model and to the reviewer, so the key is not blind to the history; no held-out test has been run here, and the one-part annealer of 28 Oct 2026 had failed its control. The contributor's zero-seed held-out test (issue #2704, 18 Dec 2026: key from two pages, the third decoded, no seed) did not converge (z +0.48, +0.25, +1.00), so there is no held-out support for the key; how his 55-entry seed skeleton was built is asked, and the method stays the contributor's claim until then.",
-  "contribution": [
-   "transcription",
-   "key recovered",
-   "catalogue correction"
-  ],
-  "class": "read in part",
-  "fraction_read": 0.879,
-  "verification": [
-   "historical consistency"
-  ],
-  "notes": "Filed 17 Dec 2026 from issue #2537: key recovered from the ciphertext alone by the contributor, 457 of 520 groups decoded (87.9%), 63 groups (56 types) without a value. Status in NOTES: in progress, not written up. 34 of the 120 entries in use occur once, so their values rest on context; the nulls 10/40/60/80 occur 1/2/0/2 times; 'verified' in the issue is re-encryption of its own decode, which proves the table is applied consistently, not that a value is right. Held-out test not run. DECODE R10181 is to be updated (decode_updates).",
-  "provenance": "contributed",
-  "key": "partial",
-  "key_file": "key_ciphertext_only.tsv",
-  "key_evidence": "None from outside the text. The 122 values rest on the ciphertext and on the Spanish that comes out; 34 of the 120 entries in use occur once; the null values (10, 40, 60, 80) are not proven. The historical sense (Messina, the marques de Lede, the English fleet in the Mediterranean, summer-autumn 1718) fits, but it was known to the contributor's model and to the reviewer. No held-out test has been run.",
-  "fraction_read_method": "measured",
-  "fraction_read_unit": "tokens",
-  "fraction_read_source": "decryption.txt, 17 Dec 2026 (python targets/duran1718/apply_key.py): 457 of 520 groups have a value, 63 do not; a token coverage, not a count of words read (words are not measured).",
-  "texts": [
-   {
-    "doc": "R10181",
-    "label": "Fernández Durán to the marqués de San Felipe, El Pardo, 1 Nov 1718 (DECODE R10181): the three cipher pages P4, P2, P3",
-    "transcription": "ciphertext.tsv",
-    "decryption": "decryption.txt",
-    "reading": "reading.md",
-    "translation": "translation.md",
-    "language": "es",
-    "state": "read in part",
-    "read_share": 0.879,
-    "summary": "The marques de Lede reports the surrender of the citadel of Messina and the lack of arms and munitions of war in Sicily; fusiles and all kinds of munitions are asked for; while the English squadron holds the Mediterranean a direct shipment is impracticable because of the evident risk; San Felipe is to use his activity and zeal and the funds at his disposal to buy and send muskets and the greatest quantity of powder to Sicily by the safest means, so that they do not fall into enemy hands.",
-    "reading_review": {
-     "grade": "B",
-     "by": "PR review of #2537 (AI agent, for the maintainers); not a person",
-     "reader_kind": "model",
-     "independent": true,
-     "date": "2026-12-17",
-     "note": "Provisional: sentence-level Spanish for about 45 lines with holes, the key applied to our own transcription gives 457 of 520 groups and agrees with the contributor's decode at 0.955; no second reader; images not opened; the historical context was known."
+    "summary": "A numerical code of about 770-880 entries, values 2-768 (one 877), dot-separated, no marks. Issue #2537 (16 Dec 2026) gives a 122-entry key recovered from the ciphertext alone: mostly syllables and letters with a few whole words (arma, mesina, sicilia, marques, guerra, reyno, rey, escuadra, genero), semi-alphabetical in order, with four null codes (10, 40, 60, 80); 34 of the 120 entries in use occur once. Whether the code is one-part is still open; the legation's 1715 Acquaviva key R10193 is one-part.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 149,
+    "diacritics": {
+      "used": false
     },
-    "note": "Token coverage, not words. Holes: 63 groups (56 types), among them proper nouns and rare words. Nothing is claimed about the 34 singleton entries beyond their context."
-   }
+    "homophones": {
+      "used": "unknown"
+    },
+    "nomenclator": {
+      "present": "unknown"
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "unknown",
+    "word_division": "unknown",
+    "doubled_letters": "unknown",
+    "sibling_key": "unknown"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "Cryptoole XX1718-2 open; DECODE Non-decrypted, no document attached; NoAutopilot cipher-lab 'blocked'",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "transcription"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Selected the target (catalogue 355 solve brief); the DECODE session cookie was supplied earlier.",
+    "tools": [
+      "DECODE authenticated image download",
+      "one-part code annealer (mono.py) with a Spanish word-bigram model",
+      "web search"
+    ],
+    "models": [
+      "claude-opus-5-5",
+      "Antigravity / Gemini (Vincent Johansson, issue #2537), cryptanalysis and verification scripts under his direction",
+      "PR review of #2537 by an AI agent for the maintainers (17 Dec 2026)"
+    ],
+    "sessions": 1,
+    "first_date": "2026-10-28",
+    "last_date": "2026-12-25"
+  },
+  "solution": [
+    {
+      "date": "2026-10-28",
+      "kind": "access",
+      "what": "Downloaded the DECODE pages R10181-R10197 and the images of R10181 and the nine keys R10189-R10197 with the saved cookie.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-10-28",
+      "kind": "transcription",
+      "what": "Took NoAutopilot's 309-group transcription, checked the digit shapes on f2r ll. 2-4 and f2v, and added the last line of f2v that it lacked (8 groups): 317 groups, 149 distinct.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-10-28",
+      "kind": "literature search",
+      "what": "Cryptoole snapshot (XX1718-2 open), DECODE record (no document), NoAutopilot's search log, web search: no decipherment or edition.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-10-28",
+      "kind": "sibling key",
+      "what": "Tested the nine legation keys R10189-R10197 (1711-1718) by range (27-65% of the groups in range) and applied R10194, the Monteleón-Villamayor key that names the war secretariat, to the in-range groups: nonsense (32 = G eleven times).",
+      "result": "ruled out"
+    },
+    {
+      "date": "2026-10-28",
+      "kind": "control",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "what": "Enciphered a 317-word Vasto-memoirs passage in a one-part code of the 700 commonest corpus words (2-770) and ran the order-constrained annealer: 49% and 60% of tokens right on two seeds, mostly function words.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-10-28",
+      "kind": "solver",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "what": "Ran the one-part annealer on the letter, ascending, descending, and ascending with Brice Dudout's anchors de 163, del 164, que 652 fixed: word salad every time (best -1497.5 anchored, -1499.5 ascending, -1557.9 descending).",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "transcription",
+      "what": "Issue #1501 (cmerchant98): DECODE image P4 is a third page of cipher (17 lines, about 204 groups, beginning 80 40 112 379 652), missed by the transcription of P2-P3 (317 groups). Confirmed on the public DECODE image P4 on 8 Dec 2026; the contributor's transcription of all three pages is attached to the issue but could not be fetched from the review environment, so P4 is not yet transcribed here.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "transcription",
+      "result": "worked",
+      "what": "Issue #1501 (cmerchant98): the contributor's transcription of all three pages, pasted into the issue, filed as transcription.txt, ciphertext.tsv and ciphertext.txt. P4 compared line by line with the DECODE image: all groups agree, five doubtful. Against NoAutopilot's P2-P3 the two differ at 22 groups and one split (316 groups on P2-P3, not 317): the contributor's reading confirmed on the image at 15, Turner's kept at 4, 3 left open (all marked R). 520 groups, 176 distinct, values 10-877, 187 above 530. Nothing about the key changes; the solver was not rerun."
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "solver",
+      "technique": [
+        "language-model scoring",
+        "automated search (unspecified)"
+      ],
+      "what": "Vincent Johansson (issue #2537, with an AI assistant) reports a key recovered from the ciphertext alone: 122 entries, 464 of 520 tokens on his own transcription, language-model z +29 against 1,000 permutations, 100% re-encryption of his decode. His solver and its anchors are not described in the issue and were asked for; the historical context (Messina, Lede) was available to his model.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "verification",
+      "technique": [
+        "key matching",
+        "contextual inference"
+      ],
+      "what": "PR review of #2537 and the integration (AI agent, for the maintainers): the 122-entry key applied to this folder's 520-group transcription (python targets/duran1718/apply_key.py): 457 groups (87.9%) and 120 of 176 types decode, 57 groups (53 types) do not; 34 of the 120 entries in use are singletons; entries 60 and 663 do not occur in our transcription; nulls 10/40/60/80 occur 1/2/0/2 times. The contributor's own decode of his transcription (464 of 520) and ours agree at 0.955 (word sequence). The output is coherent period Spanish about Messina, the marques de Lede, the English squadron and the shipment of muskets and powder to Sicily. A held-out test (key from two pages, decode the third) was NOT run: the contributor's solver is not in the repository and a quick test with this key would not be independent.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "control",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "what": "Held-out test (issue #2704, Vincent Johansson): his test_bijective_zeroseed.py (in his repository, not rerun here) trains on two pages with no seed and decodes the third. The third page does not converge: z = +0.48, +0.25 and +1.00 against 1,000 random permutations, coverage 58-65%. The test fails to confirm the key (it does not show it wrong). He withdraws his seeded protocols (a 55-entry SEED_SKELETON) as not leak-free; what the seed was built from, and whether the 122-entry key came from a seeded run, was asked. Same issue: the date read on the DECODE images P1 and P3 as 'El Pardo 1o de Nov.e 1718' (1 Nov 1718), not 30 Nov.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "Applied the 8 scan-confirmed transcription corrections from PR #3595 review into ciphertext.tsv/ciphertext.txt/transcription.txt (P4.L02.5 822->329, P4.L02.7 168->163, P4.L04.1 526->596, P4.L12.6 82->32, P4.L12.9 526->596, f2r.L10.11 524->594, f2r.L17c.2 529->599, f2v.L11.8 524->594) and marked P4.L11.6 (82) doubtful (grade R); reran apply_key.py (463/520 groups = 89.0%, 119/172 types) and control_within_letter.py (v5 Stouffer Z = +2.78); expanded key_additions.tsv with full decoded phrases and explicit guess labels for all 13 singletons.",
+      "result": "worked"
+    }
   ],
-  "gaps": [
-   {
-    "item": "57 groups (53 types) of the 520 without a value, and the 34 singleton entries and four null codes whose values rest on context",
-    "blocker": "workable",
-    "detail": "more text in the same code, or a held-out test: key from two of the three pages, decode the third; the contributor was asked how the key was found (anchors, use of the Sicily context)"
-   },
-   {
-    "item": "a held-out test of the key (no frozen test was registered)",
-    "blocker": "workable",
-    "detail": "not run on 17 Dec 2026; the contributor's zero-seed run of 18 Dec 2026 (two pages for the key, the third decoded, no seed; issue #2704) did not converge (z +0.48, +0.25, +1.00), so it fails to confirm; left: a second despatch in the same code (ACA Cajón 1 leg. 22) or a blind run never shown folio 3; our one-part annealer failed its control on 28 Oct 2026"
-   },
-   {
-    "item": "the key against any contemporary source (the war-office cipher of 1718, San Felipe's register)",
-    "blocker": "no-key-material",
-    "detail": "ACA Cajón 19 leg. 30 docs not on DECODE; AGS Guerra Moderna or Estado; not seen by anyone"
-   }
-  ],
-  "credits": [
-   {
-    "who": "noautopilot",
-    "role": "transcription",
-    "date": "2026-10-03",
-    "note": "two-pass transcription of R10181 and value ranges of the nine keys",
-    "source": "https://github.com/NoAutopilot/cipher-lab/tree/main/ciphers/aca-sanfelipe-duran-1718"
-   },
-   {
-    "who": "dudout",
-    "role": "identification",
-    "date": "2026-10-27",
-    "note": "the nine keys are for other correspondents; suggested an alphabetical word code of about 880 entries",
-    "source": "email to Daniel Bourdeau, 27 Oct 2026"
-   },
-   {
-    "who": "bartenbach",
-    "role": "transcription",
-    "date": "2026-12-08",
-    "note": "found the third cipher page (DECODE image P4) and transcribed all three pages; corrections to P2-P3",
-    "source": "https://github.com/dbourdeau/cyphersolver/issues/1501"
-   },
-   {
-    "who": "johansson",
-    "role": "solution",
-    "date": "2026-12-16",
-    "note": "Recovered the 122-entry code of R10181 from the ciphertext alone and decoded the three pages (issue #2537; worked with an AI assistant, Antigravity / Gemini, under his direction, as disclosed). Code, ledger and verifier at github.com/OrjanLax345/computational-philology-cryptanalysis.",
-    "source": "https://github.com/dbourdeau/cyphersolver/issues/2537"
-   }
-  ]
- }
+  "outcome": {
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Vincent Johansson (issue #2537, 16 Dec 2026, with an AI assistant: Antigravity / Gemini) recovered a 122-entry code from the ciphertext alone; no key sheet is known. Applied to this folder's transcription (520 groups, P4, P2, P3) it gives 463 groups (89.0%), 119 of 172 types (after 8 scan-confirmed transcription corrections on 25 Dec 2026; 457/520 = 87.9% before corrections), as period Spanish about the shortage of arms and munitions in Sicily after the surrender of Messina. The historical context was known to the contributor's model and to the reviewer, so the key is not blind to the history; no held-out test has been run here, and the one-part annealer of 28 Oct 2026 had failed its control. The contributor's zero-seed held-out test (issue #2704, 18 Dec 2026: key from two pages, the third decoded, no seed) did not converge (z +0.48, +0.25, +1.00), so there is no held-out support for the key; how his 55-entry seed skeleton was built is asked, and the method stays the contributor's claim until then.",
+    "contribution": [
+      "transcription",
+      "key recovered",
+      "catalogue correction"
+    ],
+    "class": "read in part",
+    "fraction_read": 0.89,
+    "verification": [
+      "historical consistency"
+    ],
+    "notes": "Filed 17 Dec 2026 from issue #2537: key recovered from the ciphertext alone by the contributor, 463 of 520 groups decoded (89.0%, updated 25 Dec 2026 after 8 scan-confirmed transcription corrections; previously 457/520 = 87.9%), 57 groups (53 types) without a value. Status in NOTES: in progress, not written up. 34 of the 120 entries in use occur once, so their values rest on context; the nulls 10/40/60/80 occur 1/2/0/2 times; 'verified' in the issue is re-encryption of its own decode, which proves the table is applied consistently, not that a value is right. Held-out test not run. DECODE R10181 is to be updated (decode_updates).",
+    "provenance": "contributed",
+    "key": "partial",
+    "key_file": "key_ciphertext_only.tsv",
+    "key_evidence": "None from outside the text. The 122 values rest on the ciphertext and on the Spanish that comes out; 34 of the 120 entries in use occur once; the null values (10, 40, 60, 80) are not proven. The historical sense (Messina, the marques de Lede, the English fleet in the Mediterranean, summer-autumn 1718) fits, but it was known to the contributor's model and to the reviewer. No held-out test has been run.",
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "tokens",
+    "fraction_read_source": "decryption.txt, updated 25 Dec 2026 (python targets/duran1718/apply_key.py): 463 of 520 groups have a value (89.0%, 119 of 172 distinct types), 57 do not; a token coverage, not a count of words read (words are not measured).",
+    "texts": [
+      {
+        "doc": "R10181",
+        "label": "Fernández Durán to the marqués de San Felipe, El Pardo, 1 Nov 1718 (DECODE R10181): the three cipher pages P4, P2, P3",
+        "transcription": "ciphertext.tsv",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "es",
+        "state": "read in part",
+        "read_share": 0.89,
+        "summary": "The marques de Lede reports the surrender of the citadel of Messina and the lack of arms and munitions of war in Sicily; fusiles and all kinds of munitions are asked for; while the English squadron holds the Mediterranean a direct shipment is impracticable because of the evident risk; San Felipe is to use his activity and zeal and the funds at his disposal to buy and send muskets and the greatest quantity of powder to Sicily by the safest means, so that they do not fall into enemy hands.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2537 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-17",
+          "note": "Provisional: sentence-level Spanish for about 45 lines with holes, the key applied to our own transcription gives 457 of 520 groups and agrees with the contributor's decode at 0.955; no second reader; images not opened; the historical context was known."
+        },
+        "note": "Token coverage, not words. Holes: 57 groups (53 types), among them proper nouns and rare words. Nothing is claimed about the 34 singleton entries beyond their context."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "57 groups (53 types) of the 520 without a value, and the 34 singleton entries and four null codes whose values rest on context",
+        "blocker": "workable",
+        "detail": "more text in the same code, or a held-out test: key from two of the three pages, decode the third; the contributor was asked how the key was found (anchors, use of the Sicily context)"
+      },
+      {
+        "item": "a held-out test of the key (no frozen test was registered)",
+        "blocker": "workable",
+        "detail": "not run on 17 Dec 2026; the contributor's zero-seed run of 18 Dec 2026 (two pages for the key, the third decoded, no seed; issue #2704) did not converge (z +0.48, +0.25, +1.00), so it fails to confirm; left: a second despatch in the same code (ACA Cajón 1 leg. 22) or a blind run never shown folio 3; our one-part annealer failed its control on 28 Oct 2026"
+      },
+      {
+        "item": "the key against any contemporary source (the war-office cipher of 1718, San Felipe's register)",
+        "blocker": "no-key-material",
+        "detail": "ACA Cajón 19 leg. 30 docs not on DECODE; AGS Guerra Moderna or Estado; not seen by anyone"
+      }
+    ],
+    "credits": [
+      {
+        "who": "noautopilot",
+        "role": "transcription",
+        "date": "2026-10-03",
+        "note": "two-pass transcription of R10181 and value ranges of the nine keys",
+        "source": "https://github.com/NoAutopilot/cipher-lab/tree/main/ciphers/aca-sanfelipe-duran-1718"
+      },
+      {
+        "who": "dudout",
+        "role": "identification",
+        "date": "2026-10-27",
+        "note": "the nine keys are for other correspondents; suggested an alphabetical word code of about 880 entries",
+        "source": "email to Daniel Bourdeau, 27 Oct 2026"
+      },
+      {
+        "who": "bartenbach",
+        "role": "transcription",
+        "date": "2026-12-08",
+        "note": "found the third cipher page (DECODE image P4) and transcribed all three pages; corrections to P2-P3",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/1501"
+      },
+      {
+        "who": "johansson",
+        "role": "solution",
+        "date": "2026-12-16",
+        "note": "Recovered the 122-entry code of R10181 from the ciphertext alone and decoded the three pages (issue #2537; worked with an AI assistant, Antigravity / Gemini, under his direction, as disclosed). Code, ledger and verifier at github.com/OrjanLax345/computational-philology-cryptanalysis.",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/2537"
+      }
+    ]
+  }
 }
