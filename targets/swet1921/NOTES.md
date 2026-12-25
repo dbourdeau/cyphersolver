@@ -4,7 +4,7 @@
 
 The same Russian table gives connected passages or fragments in **116 dispatches**. The order and length hidden in the transmitted digits predicted two of them without searching. [421](texts/421/en.txt) reports that Germany has no objection to the departure of Soviet ships. [680](texts/680/en.txt) asks for warehouse space in Petrograd for 20,000 tonnes of food a month. It refers to 670–673. [671](texts/671/en.txt) describes two companies and [672](texts/672/en.txt) lists supplies. In July [645](texts/645/en.txt), [646](texts/646/en.txt) and [647](texts/647/en.txt) carry successive parts of a report on Poland. In August [726](texts/726/en.txt), [727](texts/727/en.txt) and [728](texts/728/en.txt) discuss Upper Silesia.
 
-The internal review found continuous text with local damage in 75 of the first 109 messages and partial text in 34. Nos. 528 and 458 bring the continuous group to 77, Nos. 621, 676 and 322 to 80, and No. 590 to 81; No. 619 is partial. Those categories describe how far the sense can be followed. Four qualify as read, 105 as read in part and seven as decoded, not read (nos. 181, 269, 446, 0120, 240, 241 and 278 of 21 April). In the 109 counted messages **5,871 of 7,698 estimated cipher words** are literal under the stricter word count. All 1,827 doubtful or restored words and gaps in them count against it. [207](texts/207/ru.txt) has no holes. [411](texts/411/ru.txt) has one in 25. [327](texts/327/ru.txt) and [449](texts/449/ru.txt) use the short-text floor with two holes in ten and one in sixteen respectively. Order 094 recurs on 207 and 609, order 095 on 411, 449 and 180, and order 082 on 327, 147, 204 and 427. A separate image check supplies the two masked words in 327. In 207 the request to repeat numbers 365 and 257 is entirely literal. In 449 the departure of Peters for Moscow on 26 May is literal but the port is supplied. In 411 only the name at the end needs repair. These four readings use a fixed table. They were outside the blind test.
+The internal review found continuous text with local damage in 75 of the first 109 messages and partial text in 34. Nos. 528 and 458 bring the continuous group to 77, Nos. 621, 676 and 322 to 80, and No. 590 to 81; No. 619 is partial. Those categories describe how far the sense can be followed. Nine qualify as read, 100 as read in part and seven as decoded, not read (nos. 181, 269, 446, 0120, 240, 241 and 278 of 21 April). In the 109 counted messages **6,034 of 7,698 estimated cipher words** (78.4%) are literal under the stricter word count. All 1,664 doubtful or restored words and gaps in them count against it. [207](texts/207/ru.txt) has no holes. [411](texts/411/ru.txt) has one in 25. [327](texts/327/ru.txt) and [449](texts/449/ru.txt) use the short-text floor with two holes in ten and one in sixteen respectively. Order 094 recurs on 207 and 609, order 095 on 411, 449 and 180, and order 082 on 327, 147, 204 and 427. A separate image check supplies the two masked words in 327. In 207 the request to repeat numbers 365 and 257 is entirely literal. In 449 the departure of Peters for Moscow on 26 May is literal but the port is supplied. In 411 only the name at the end needs repair. Nos. 305, 346, 372, 554 and 726 reached the 95% line after scan and second-copy collation (24 December 2026). The four readings 207, 327, 411 and 449 use the same fixed table and were outside the blind test.
 
 ## Messages and witnesses
 
@@ -32,35 +32,35 @@ The table below links to each Russian text, English translation and transcriptio
 | [294](texts/294/ru.txt) · [EN](texts/294/en.txt) · [digits](texts/294/cipher.txt) | 25 April | 6462 | 018 · 30 | Conditions for three patients to enter Germany. | C | 58/70 |
 | [295](texts/295/ru.txt) · [EN](texts/295/en.txt) · [digits](texts/295/cipher.txt) | 25 April | 6463 | 080 · 21 | Missing funds and bulletins, a request to Tomsky. | C | 31/36 |
 | [0253 (sheet)](texts/0253/ru.txt) · [EN](texts/0253/en.txt) · [digits](texts/0253/cipher.txt) | 27 April (sheet) | 669 | 050 · 30 | Political consequences of new sanctions and prospects for a change of German government. No clear dispatch number. | P | 55/85 |
-| [305](texts/305/ru.txt) · [EN](texts/305/en.txt) · [digits](texts/305/cipher.txt) | 28 April | 669, 9077 | 051 · 23 | Two requests, one concerning visas and one concerning funds and accounts for the technical commission. | C | 94/101 |
-| [306](texts/306/ru.txt) · [EN](texts/306/en.txt) · [digits](texts/306/cipher.txt) | 28 April | 669, 9078 | 050 · 30 | Polish participation in sanctions, possible envoys to Moscow and French policy toward Russian émigrés. | C | 80/94 |
+| [305](texts/305/ru.txt) · [EN](texts/305/en.txt) · [digits](texts/305/cipher.txt) | 28 April | 669, 9077 | 051 · 23 | Two requests, one concerning visas and one concerning funds and accounts for the technical commission. | C | 98/101 |
+| [306](texts/306/ru.txt) · [EN](texts/306/en.txt) · [digits](texts/306/cipher.txt) | 28 April | 669, 9078 | 050 · 30 | Polish participation in sanctions, possible envoys to Moscow and French policy toward Russian émigrés. | C | 82/94 |
 | [307](texts/307/ru.txt) · [EN](texts/307/en.txt) · [digits](texts/307/cipher.txt) | 28 April | 669, 9228 | 086 · 19 | A report on French contacts with Savinkov and Chernov. | C | 67/77 |
-| [308](texts/308/ru.txt) · [EN](texts/308/en.txt) · [digits](texts/308/cipher.txt) | 28 April | 669, 9229 | 095 · 14 | Contacts with the Prague Socialist Revolutionaries and a reported dispute. | P | 19/50 |
+| [308](texts/308/ru.txt) · [EN](texts/308/en.txt) · [digits](texts/308/cipher.txt) | 28 April | 669, 9229 | 095 · 14 | Contacts with the Prague Socialist Revolutionaries and a reported dispute. | P | 39/50 |
 | [326](texts/326/ru.txt) · [EN](texts/326/en.txt) · [digits](texts/326/cipher.txt) | 2 May | 669, 6621 | 093 · 21 | Lutovinov to act as deputy from 2 May following Kopp’s recall. | C | 52/62 |
 | [327](texts/327/ru.txt) · [EN](texts/327/en.txt) · [digits](texts/327/cipher.txt) | 2 May | 6456 | 082 · 19 | Paulina’s travel date and a request to Alexandra. | C | 8/10 |
 | [322](texts/322/ru.txt) · [EN](texts/322/en.txt) · [digits](texts/322/cipher.txt) | 3 May | 11214 | 081 (searched) · 22 | Polish policy on anti-German sanctions, the Polish–Lithuanian conference, the Polish army and currency; numbers passed on to Berzin and Davydov. | C | 72/90 |
 | [329](texts/329/ru.txt) · [EN](texts/329/en.txt) · [digits](texts/329/cipher.txt) | 3 May | 6483 | 035 · 28 | German industrialists seek a meeting about Russian exports. | C | 58/76 |
-| [180](texts/180/ru.txt) · [EN](texts/180/en.txt) · [digits](texts/180/cipher.txt) | 7 May | 669, 9097 | 095 · 14 | Kobetsky’s directions for transferring funds. | C | 16/20 |
-| [346](texts/346/ru.txt) · [EN](texts/346/en.txt) · [digits](texts/346/cipher.txt) | 7 May | 669, 9099 | 018 · 30 | Upper Silesia, the Rhine and a French note on Czechoslovakia. | C | 71/91 |
+| [180](texts/180/ru.txt) · [EN](texts/180/en.txt) · [digits](texts/180/cipher.txt) | 7 May | 669, 9097 | 095 · 14 | Kobetsky’s directions for transferring funds. | C | 17/20 |
+| [346](texts/346/ru.txt) · [EN](texts/346/en.txt) · [digits](texts/346/cipher.txt) | 7 May | 669, 9099 | 018 · 30 | Upper Silesia, the Rhine and a French note on Czechoslovakia. | C | 88/91 |
 | [354](texts/354/ru.txt) · [EN](texts/354/en.txt) · [digits](texts/354/cipher.txt) | 7 May | 6485 | 089 · 22 | Dmowski’s initiative and a correction to a report about Briand. | P | 40/60 |
 | [352](texts/352/ru.txt) · [EN](texts/352/en.txt) · [digits](texts/352/cipher.txt) | 9 May | 6484 | 089 · 22 | Spelling of Bratman-Brodowski’s name and travellers to Moscow. | P | 29/66 |
 | [358](texts/358/ru.txt) · [EN](texts/358/en.txt) · [digits](texts/358/cipher.txt) | 10 May | 669 | 080 · 21 | Visa list and instructions for applying to Hilger. | C | 46/59 |
 | [360](texts/360/ru.txt) · [EN](texts/360/en.txt) · [digits](texts/360/cipher.txt) | 10 May | 669 | 011 · 26 | Lack of news from Rauscher and the Georgian representative in Berlin. | C | 34/54 |
 | [362](texts/362/ru.txt) · [EN](texts/362/en.txt) · [digits](texts/362/cipher.txt) | 10 May | 669 | 058 · 20 | A visit by Leipzig fur traders. | C | 30/37 |
-| [194](texts/194/ru.txt) · [EN](texts/194/en.txt) · [digits](texts/194/cipher.txt) | 11 May | 669, 6623 | 053 · 19 | Yakubovich asks about the Transbalt and German ports. | C | 61/86 |
+| [194](texts/194/ru.txt) · [EN](texts/194/en.txt) · [digits](texts/194/cipher.txt) | 11 May | 669, 6623 | 053 · 19 | Yakubovich asks about the Transbalt and German ports. | C | 64/86 |
 | [204](texts/204/ru.txt) · [EN](texts/204/en.txt) · [digits](texts/204/cipher.txt) | 13 May | 669 | 082 · 19 | A message from Tomsky to Maxim. | C | 17/21 |
 | [367](texts/367/ru.txt) · [EN](texts/367/en.txt) · [digits](texts/367/cipher.txt) | 13 May | 6540 | 067 · 17 | An investigation into the transmission of a message. | C | 21/30 |
 | [375](texts/375/ru.txt) · [EN](texts/375/en.txt) · [digits](texts/375/cipher.txt) | 13 May | 6538 | 010 · 29 | Visas for two Turkish travellers and a request to retain Fainshtein. | C | 24/42 |
-| [372](texts/372/ru.txt) · [EN](texts/372/en.txt) · [digits](texts/372/cipher.txt) | 14 May | 669, 6618 | 048 · 28 | A report on the Upper Silesian rising and the Allied contingent. | C | 91/102 |
+| [372](texts/372/ru.txt) · [EN](texts/372/en.txt) · [digits](texts/372/cipher.txt) | 14 May | 669, 6618 | 048 · 28 | A report on the Upper Silesian rising and the Allied contingent. | C | 98/102 |
 | [373](texts/373/ru.txt) · [EN](texts/373/en.txt) · [digits](texts/373/cipher.txt) | 14 May | 669 | 023 · 22 | A partition proposal for Upper Silesia and the disputed industrial districts. | C | 73/92 |
 | [374](texts/374/ru.txt) · [EN](texts/374/en.txt) · [digits](texts/374/cipher.txt) | 14 May | 669 | 051 · 23 | Two instalments about the Silesian rising, Allied policy and the Italian troops. | C | 85/108 |
-| [377](texts/377/ru.txt) · [EN](texts/377/en.txt) · [digits](texts/377/cipher.txt) | 14 May | 669, 6619 | 018 · 30 | A Polish bulletin alleging contacts with the Soviet delegation in Warsaw. | C | 57/70 |
+| [377](texts/377/ru.txt) · [EN](texts/377/en.txt) · [digits](texts/377/cipher.txt) | 14 May | 669, 6619 | 018 · 30 | A Polish bulletin alleging contacts with the Soviet delegation in Warsaw. | C | 59/70 |
 | [378](texts/378/ru.txt) · [EN](texts/378/en.txt) · [digits](texts/378/cipher.txt) | 14 May | 669, 6544 | 097 · 25 | A reported exchange over Upper Silesia and Vilna. | C | 80/101 |
 | [207](texts/207/ru.txt) · [EN](texts/207/en.txt) · [digits](texts/207/cipher.txt) | 16 May | 669 | 094 · 21 | A request to retransmit two unreadable messages. | C | 13/13 |
 | [0120?](texts/0120/ru.txt) · [EN](texts/0120/en.txt) · [digits](texts/0120/cipher.txt) | 17 May | 669 | 095 · 14 | A complaint about communication with Ankara. | P | 5/14 |
 | [209](texts/209/ru.txt) · [EN](texts/209/en.txt) · [digits](texts/209/cipher.txt) | 17 May | 669 | 065 · 21 | The Vienna congress of shoemakers and leather workers. | P | 22/35 |
-| [381](texts/381/ru.txt) · [EN](texts/381/en.txt) · [digits](texts/381/cipher.txt) | 17 May | 669, 6543 | 054 · 22 | A request for 24 million German marks for Hassan Izzet. | C | 71/88 |
-| [382](texts/382/ru.txt) · [EN](texts/382/en.txt) · [digits](texts/382/cipher.txt) | 17 May | 669, 6542 | 059 · 23 | Sheinman on signing agreements, reporting to Moscow and medical leave. | C | 61/76 |
+| [381](texts/381/ru.txt) · [EN](texts/381/en.txt) · [digits](texts/381/cipher.txt) | 17 May | 669, 6543 | 054 · 22 | A request for 24 million German marks for Hassan Izzet. | C | 72/88 |
+| [382](texts/382/ru.txt) · [EN](texts/382/en.txt) · [digits](texts/382/cipher.txt) | 17 May | 669, 6542 | 059 · 23 | Sheinman on signing agreements, reporting to Moscow and medical leave. | C | 66/75 |
 | [388](texts/388/ru.txt) · [EN](texts/388/en.txt) · [digits](texts/388/cipher.txt) | 18 May | 6546 | 055 · 23 | Competing arrangements for Soviet publishing in Germany. | C | 77/102 |
 | [402](texts/402/ru.txt) · [EN](texts/402/en.txt) · [digits](texts/402/cipher.txt) | 19 May | 6533 | 040 · 30 | Report of a Polish cabinet decision on the French trade agreement. | C | 46/87 |
 | [403](texts/403/ru.txt) · [EN](texts/403/en.txt) · [digits](texts/403/cipher.txt) | 19 May | 669 | 055 · 23 | The reported consequences of a French setback in Silesia. | P | 42/68 |
@@ -85,32 +85,32 @@ The table below links to each Russian text, English translation and transcriptio
 | [538](texts/538/ru.txt) · [EN](texts/538/en.txt) · [digits](texts/538/cipher.txt) | 17 June | 6669 | 047 · 28 | Brodowski reports a Greek approach and asks for a reply about an American visitor. | C | 37/44 |
 | [546](texts/546/ru.txt) · [EN](texts/546/en.txt) · [digits](texts/546/cipher.txt) | 18 June | 669 | 045 · 26 | A renewed order for paper despite lower Finnish prices. | P | 44/67 |
 | [278](texts/278M/ru.txt) · [EN](texts/278M/en.txt) · [digits](texts/278M/cipher.txt) | 19 June | 669 | 047 · 28 | A proposed American visitor and objections to intervention for prisoners. | P | 50/107 |
-| [554](texts/554/ru.txt) · [EN](texts/554/en.txt) · [digits](texts/554/cipher.txt) | 22 June | 669, 9153 | 054 · 22 | A request for reliable trade specialists and a further shipment of goods. | C | 90/96 |
-| [573](texts/573/ru.txt) · [EN](texts/573/en.txt) · [digits](texts/573/cipher.txt) | 27 June | 669, 9190 | 091 · 22 | A character sketch of Wiedenfeld and a warning about Stinnes. | C | 63/70 |
+| [554](texts/554/ru.txt) · [EN](texts/554/en.txt) · [digits](texts/554/cipher.txt) | 22 June | 669, 9153 | 054 · 22 | A request for reliable trade specialists and a further shipment of goods. | C | 94/96 |
+| [573](texts/573/ru.txt) · [EN](texts/573/en.txt) · [digits](texts/573/cipher.txt) | 27 June | 669, 9190 | 091 · 22 | A character sketch of Wiedenfeld and a warning about Stinnes. | C | 65/70 |
 | [588](texts/588/ru.txt) · [EN](texts/588/en.txt) · [digits](texts/588/cipher.txt) | 30 June | 6251 | 006 · 26 | Ukrainian visa requests and support for a Tatar school. | C | 36/45 |
 | [590](texts/590/ru.txt) · [EN](texts/590/en.txt) · [digits](texts/590/cipher.txt) | 30 June | 6254 | 090b · 22 | The Dashnaks ask when a Central Committee delegation reaches Riga; Wiedenfeld; visas for fur traders. | C | 43/67 |
 | [592](texts/592/ru.txt) · [EN](texts/592/en.txt) · [digits](texts/592/cipher.txt) | 1 July | 6253 | 047 · 28 | French policy towards Poland and a reported proposal on the Caucasus. | C | 66/92 |
 | [604](texts/604/ru.txt) · [EN](texts/604/en.txt) · [digits](texts/604/cipher.txt) | 5 July | 669 | 031 · 27 | A requested audience for Senator France and the forwarding of no. 605. | P | 88/104 |
-| [606](texts/606/ru.txt) · [EN](texts/606/en.txt) · [digits](texts/606/cipher.txt) | 5 July | 669, 9179 | 007 · 30 | A vessel under the Red Cross flag, followed by a personal message to Litvinov about Stinnes and France. | C | 90/102 |
+| [606](texts/606/ru.txt) · [EN](texts/606/en.txt) · [digits](texts/606/cipher.txt) | 5 July | 669, 9179 | 007 · 30 | A vessel under the Red Cross flag, followed by a personal message to Litvinov about Stinnes and France. | C | 93/102 |
 | [313](texts/313/ru.txt) · [EN](texts/313/en.txt) · [digits](texts/313/cipher.txt) | 6 July | 6342 | 064 · 19 | Prague’s apparently misdirected request for travel arrangements. | P | 27/41 |
 | [609](texts/609/ru.txt) · [EN](texts/609/en.txt) · [digits](texts/609/cipher.txt) | 6 July | 669, 6250 | 094 · 21 | Risk that the owners of three ships could obtain their seizure. | C | 46/56 |
 | [619](texts/619/ru.txt) · [EN](texts/619/en.txt) · [digits](texts/619/cipher.txt) | 8 July | 11213 | 091 · 22 | Peters’s absence holds matters up; a visa issued through Radek to a Vneshtorg employee, and a request for sanction. | P | 22/36 |
 | [621](texts/621/ru.txt) · [EN](texts/621/en.txt) · [digits](texts/621/cipher.txt) | 9 July | 11197 | 007 · 30 | For Peters from Neiman: everything depends on his early return to Germany. | C | 26/28 |
-| [628](texts/628/ru.txt) · [EN](texts/628/en.txt) · [digits](texts/628/cipher.txt) | 11 July | 669, 9027 | 030 · 28 | Skirmunt’s reported views on the Little Entente and a Baltic union. | C | 77/93 |
-| [630](texts/630/ru.txt) · [EN](texts/630/en.txt) · [digits](texts/630/cipher.txt) | 11 July | 669, 9011 | 005 · 30 | Proposed reciprocal undertakings by Poland and Czechoslovakia. | C | 81/107 |
-| [627](texts/627/ru.txt) · [EN](texts/627/en.txt) · [digits](texts/627/cipher.txt) | 12 July | 669, 9024, 6334 | 049a / 045 · 25 | Poland seeks French consent to reduce its army for financial reasons. | C | 53/69 |
+| [628](texts/628/ru.txt) · [EN](texts/628/en.txt) · [digits](texts/628/cipher.txt) | 11 July | 669, 9027 | 030 · 28 | Skirmunt’s reported views on the Little Entente and a Baltic union. | C | 81/93 |
+| [630](texts/630/ru.txt) · [EN](texts/630/en.txt) · [digits](texts/630/cipher.txt) | 11 July | 669, 9011 | 005 · 30 | Proposed reciprocal undertakings by Poland and Czechoslovakia. | C | 86/107 |
+| [627](texts/627/ru.txt) · [EN](texts/627/en.txt) · [digits](texts/627/cipher.txt) | 12 July | 669, 9024, 6334 | 049a / 045 · 25 | Poland seeks French consent to reduce its army for financial reasons. | C | 62/69 |
 | [632](texts/632/ru.txt) · [EN](texts/632/en.txt) · [digits](texts/632/cipher.txt) | 12 July | 669 | 032 · 28 | Piłsudski’s views on Skirmunt’s policy and elections. | C | 82/101 |
-| [638](texts/638/ru.txt) · [EN](texts/638/en.txt) · [digits](texts/638/cipher.txt) | 12 July | 669, 9005 | 051 · 23 | The risk of seizure of the Transbalt and a report from the German Admiralty. | C | 61/71 |
-| [645](texts/645/ru.txt) · [EN](texts/645/en.txt) · [digits](texts/645/cipher.txt) | 14 July | 669, 9035 | 005 · 30 | The Belweder’s reported assessment of a Soviet note, continued in 646 and 647. | C | 73/84 |
-| [646](texts/646/ru.txt) · [EN](texts/646/en.txt) · [digits](texts/646/cipher.txt) | 14 July | 669, 9036 | 084 · 24 | A foreign ministry assessment of support for Poland. Continues 645. | C | 82/93 |
-| [647](texts/647/ru.txt) · [EN](texts/647/en.txt) · [digits](texts/647/cipher.txt) | 14 July | 669, 9037 | 047 · 28 | Continuation of 646 on the Red Army and the Little Entente. | C | 90/98 |
-| [649a](texts/649a/ru.txt) · [EN](texts/649a/en.txt) · [digits](texts/649a/cipher.txt) | 14 July | 669, 6333 | 048b · 28 | Turkey, the French mission in Poland and the Little Entente. | C | 60/71 |
+| [638](texts/638/ru.txt) · [EN](texts/638/en.txt) · [digits](texts/638/cipher.txt) | 12 July | 669, 9005 | 051 · 23 | The risk of seizure of the Transbalt and a report from the German Admiralty. | C | 63/71 |
+| [645](texts/645/ru.txt) · [EN](texts/645/en.txt) · [digits](texts/645/cipher.txt) | 14 July | 669, 9035 | 005 · 30 | The Belweder’s reported assessment of a Soviet note, continued in 646 and 647. | C | 74/84 |
+| [646](texts/646/ru.txt) · [EN](texts/646/en.txt) · [digits](texts/646/cipher.txt) | 14 July | 669, 9036 | 084 · 24 | A foreign ministry assessment of support for Poland. Continues 645. | C | 87/93 |
+| [647](texts/647/ru.txt) · [EN](texts/647/en.txt) · [digits](texts/647/cipher.txt) | 14 July | 669, 9037 | 047 · 28 | Continuation of 646 on the Red Army and the Little Entente. | C | 92/98 |
+| [649a](texts/649a/ru.txt) · [EN](texts/649a/en.txt) · [digits](texts/649a/cipher.txt) | 14 July | 669, 6333 | 048b · 28 | Turkey, the French mission in Poland and the Little Entente. | C | 64/71 |
 | [650](texts/650/ru.txt) · [EN](texts/650/en.txt) · [digits](texts/650/cipher.txt) | 14 July | 669, 9028 | 031 · 27 | A request for the credit limit on coal and food orders. | C | 42/51 |
 | [653](texts/653/ru.txt) · [EN](texts/653/en.txt) · [digits](texts/653/cipher.txt) | 15 July | 6331 | 048 · 28 | A warning that the border might close to Polish goods. | C | 56/70 |
-| [654](texts/654/ru.txt) · [EN](texts/654/en.txt) · [digits](texts/654/cipher.txt) | 15 July | 669, 6332 | 054 · 22 | Instructions on a bank guarantee and the authority to settle binding terms. | C | 70/81 |
+| [654](texts/654/ru.txt) · [EN](texts/654/en.txt) · [digits](texts/654/cipher.txt) | 15 July | 669, 6332 | 054 · 22 | Instructions on a bank guarantee and the authority to settle binding terms. | C | 76/81 |
 | [661](texts/661/ru.txt) · [EN](texts/661/en.txt) · [digits](texts/661/cipher.txt) | 18 July | 6326 | 050 · 30 | Swing’s report of a group seeking talks with Lenin, continued in 662. | P | 39/100 |
 | [662](texts/662/ru.txt) · [EN](texts/662/en.txt) · [digits](texts/662/cipher.txt) | 18 July | 6329 | 050 · 30 | Proposed American visitors, a press representative and a request for an urgent answer. | C | 86/108 |
-| [667](texts/667/ru.txt) · [EN](texts/667/en.txt) · [digits](texts/667/cipher.txt) | 18 July | 6327 | 091 · 22 | A proposed visit, a Riga correspondent and a delay over visas. | P | 38/80 |
+| [667](texts/667/ru.txt) · [EN](texts/667/en.txt) · [digits](texts/667/cipher.txt) | 18 July | 6327 | 091 · 22 | A proposed visit, a Riga correspondent and a delay over visas. | P | 64/80 |
 | [668](texts/668/ru.txt) · [EN](texts/668/en.txt) · [digits](texts/668/cipher.txt) | 19 July | 6224 | 008 · 26 | Individual photo certificates for people travelling to Russia. | C | 41/54 |
 | [671](texts/671/ru.txt) · [EN](texts/671/en.txt) · [digits](texts/671/cipher.txt) | 19 July | 669 | 017 · 27 | Information on the companies involved in a supply proposal. | C | 94/101 |
 | [672](texts/672/ru.txt) · [EN](texts/672/en.txt) · [digits](texts/672/cipher.txt) | 19 July | 669 | 005 · 30 | A damaged list of proposed supplies following no. 671. | P | 44/106 |
@@ -120,12 +120,12 @@ The table below links to each Russian text, English translation and transcriptio
 | [680](texts/680/ru.txt) · [EN](texts/680/en.txt) · [digits](texts/680/cipher.txt) | 20 July | 669 | 055 · 23 | A request for Petrograd warehouses for 20,000 tonnes a month. | C | 69/77 |
 | [684](texts/684/ru.txt) · [EN](texts/684/en.txt) · [digits](texts/684/cipher.txt) | 21 July | 669 | 048 · 28 | German famine relief, the Red Cross and Gorky’s appeal. | P | 47/67 |
 | [686](texts/686/ru.txt) · [EN](texts/686/en.txt) · [digits](texts/686/cipher.txt) | 21 July | 669 | 005 · 30 | An attributed report about Vilna and the precedent of Żeligowski. | C | 75/95 |
-| [689](texts/689/ru.txt) · [EN](texts/689/en.txt) · [digits](texts/689/cipher.txt) | 21 July | 6336 | 068 · 25 | German coal prices and the Entente export levy. | C | 74/111 |
+| [689](texts/689/ru.txt) · [EN](texts/689/en.txt) · [digits](texts/689/cipher.txt) | 21 July | 6336 | 068 · 25 | German coal prices and the Entente export levy. | C | 100/112 |
 | [366](texts/366/ru.txt) · [EN](texts/366/en.txt) · [digits](texts/366/cipher.txt) | 22 July | 669 | 096 · 21 | Funds for the mission and a request to acknowledge three cipher keys. | P | 41/61 |
 | [369](texts/369/ru.txt) · [EN](texts/369/en.txt) · [digits](texts/369/cipher.txt) | 23 July | 669 | 090 · 22 | Conditions for a purchase and a complaint about undelivered letters. | C | 50/71 |
 | [387](texts/387/ru.txt) · [EN](texts/387/en.txt) · [digits](texts/387/cipher.txt) | 28 July | 669 | 051 · 23 | Negotiations with representatives of Petliura. Moscow asks for a repeat and warns against four numbered SWET passwords. | C | 62/72 |
 | [724](texts/724/ru.txt) · [EN](texts/724/en.txt) · [digits](texts/724/cipher.txt) | 2 August | 669, 9184 | 038 · 30 | Visa delays and problems when spouses have different surnames. | C | 109/115 |
-| [726](texts/726/ru.txt) · [EN](texts/726/en.txt) · [digits](texts/726/cipher.txt) | 2 August | 669, 9186 | 040 · 30 | A Polish bulletin on Briand and neutralization of Upper Silesia. | C | 92/98 |
+| [726](texts/726/ru.txt) · [EN](texts/726/en.txt) · [digits](texts/726/cipher.txt) | 2 August | 669, 9186 | 040 · 30 | A Polish bulletin on Briand and neutralization of Upper Silesia. | C | 94/98 |
 | [727](texts/727/ru.txt) · [EN](texts/727/en.txt) · [digits](texts/727/cipher.txt) | 2 August | 669 | 018 · 30 | A damaged continuation on French policy, followed by no. 728. | P | 29/60 |
 | [728](texts/728/ru.txt) · [EN](texts/728/en.txt) · [digits](texts/728/cipher.txt) | 2 August | 669, 9188 | 018 · 30 | Upper Silesian neutrality and the cost of the French mission. | C | 63/76 |
 | [744](texts/744/ru.txt) · [EN](texts/744/en.txt) · [digits](texts/744/cipher.txt) | 4 August | 669 | 060 · 24 | Visa requests for two German press specialists. | C | 58/64 |
@@ -135,7 +135,7 @@ Catalogue 9024 calls 627 “62 K”. Part 3 pp. 40 and 50 preserve the first tra
 * Catalogue 6669 says 536. The heading on part 5 p. 47 reads **538**, dated 17 June. The outer signature is Lutowinoff. The encrypted close reads Бродовский.
 * For 306 the catalogue’s shelfmark ends on p. 42. Its folio note locates the end on p. 44. For 554 the later copy on pp. 97–98 has a different count. For 654 the Polish date and heading settle the damaged American serial.
 * The heading for 645 is missing on M316-043-1203. CAW 660/3 p. 9 supplies the number and date. Both begin 80042 28106 75507. On 660/2 p. 73 the heading for catalogue 9184 gives 724 and the first twelve groups agree with the US copy. On p. 76 the heading for 9186 gives 726 with a possible correction to 722. Eleven of twelve groups agree, with 28469 against 28460. The earlier catalogue serials are doubtful. For 9188 the opening of 728 agrees on p. 78. The repeat of 130 on 663/2 p. 64 matches eleven of twelve groups for 9225.
-* The two 278s differ in date, direction and text. The June one has file label 278M. The 27 April sheet is dated by the sheet alone. The heavy ink on M316-041-0874 leaves 240 uncertain. Records 362 and 686 have Polish parallels without a separate individual catalogue attribution. The possible further copy of 308 on 660/4 p. 83 remains uncertain.
+* The two 278s differ in date, direction and text. The June one has file label 278M. The 27 April sheet is dated by the sheet alone. The heavy ink on M316-041-0874 leaves 240 uncertain. Records 362 and 686 have Polish parallels without a separate individual catalogue attribution. CAW I.301.8.660/4 pp. 82–83 carries an independent Polish reception of 308 (`nr 308 28 april 1921`, confirming `f66 = 86131`); CAW I.301.8.660/2 p. 16 (middle telegram, Poznań 20 July 09:50, Nr 209 w 151) carries a complete 135-group Polish reception of 667; CAW I.301.8.660/1 p. 117 carries a complete second Polish reception of 689; and CAW I.301.8.660/3 p. 54 carries a third reception of 630.
 * The material between ⟨ ⟩ abbreviates clear routing, dates and signatures where included. An arrow gives the recorded direction. Service matter is outside the cipher reading. Encrypted instructions may address someone else. In 606, France is a surname in the message for Litvinov. The Greek approach in 538 mentions Френс. Identifying either as Senator Joseph I. France is a historical inference.
 
 ## How to read the files
@@ -154,7 +154,7 @@ In the division, `source=word` gives [word], `source~word` gives [?word] and a b
 
 ## Recovery and checks
 
-**Key recovered from ciphertext-only.** Direct substitution trials failed. Two transmissions of 627 have different digits but nearly the same length. Aligning the columns without a language model gave widths 25 and 26. After inversion 620 of 647 comparable digits agree. There are 27 substitutions, 10 gaps and 17 comparisons involving an unknown digit. The minimum digit edit distance is 37. Keeping pairs intact during alignment costs 38. A separate refit with the same cut choices on ten random pairs and six unrelated pairs reached at most 44.1% agreement. The Polish copies on pp. 40 and 50 use the 25-column order.
+**Key recovered from ciphertext-only.** Direct substitution trials failed. Two transmissions of 627 have different digits but nearly the same length. Aligning the columns without a language model gave widths 25 and 26. After inversion 629 of 655 comparable digits agree (620 of 647 before filling the masks on A). There are 26 substitutions, 10 gaps and 9 comparisons involving an unknown digit. The minimum digit edit distance is 36 (37 before filling the masks). Keeping pairs intact during alignment costs 38. A separate refit with the same cut choices on ten random pairs and six unrelated pairs reached at most 44.1% agreement. The Polish copies on pp. 40 and 50 use the 25-column order.
 
 Repetitions and pair statistics on 374 and 638 gave a shared 23-column order. The disjoint pair 305 and 387 recovered the same order. In 387 a sequence of seventeen pairs recurs 200 digits later, crossing the columns differently. After testing alphabets and common digraphs, the internal guesses ПРОД СЛЕД, ЗПТ, ТРИ, ОДИН, ЧЕТЫРЕ and ТЫСЯЧ helped recover a mixed table. No matching plaintext supplied these guesses.
 
@@ -164,9 +164,11 @@ The key, split, parser, scoring rule and control code were fixed locally before 
 
 | Reserve | Known pairs | Four-letter windows | Mean log score | Windows after exclusions | Score after exclusions |
 |---|---:|---:|---:|---:|---:|
-| 627 A, 166–235 | 70/70 | 92 | -2.178685 | 24 | -1.917642 |
-| 638 | 274/276 | 378 | -2.364657 | 185 | -2.658225 |
-| 305 | 430/437 | 499 | -2.432637 | 198 | -2.241027 |
+| 627 A, 166–235 | 70/70 | 92 | -2.133042 | 24 | -1.742679 |
+| 638 | 276/276 | 386 | -2.384338 | 193 | -2.685418 |
+| 305 | 435/437 | 517 | -2.397621 | 210 | -2.177550 |
+
+The table above reflects the current transcripts after filling masked digits from the scans and parallel Polish copies on 24 December 2026 (the original sealed pre-collation figures were 70/70, −2.178685 / −1.917642 for 627 A; 274/276, −2.364657 / −2.658225 for 638; and 430/437, −2.432637 / −2.241027 for 305).
 
 For example, in 627 the unamended reserve includes количеством, кавалерии, сеичас, настаивает, том, франция, разрешила, польше and ввиду. These nine also pass a narrower [support check](texts/627/support.tsv) excluding short words, editorial labels, any group with a masked digit, words using a second copy and pairs seen fewer than twice in training. Its 35 words across 627 are a subset of the 53 literal words in the reading count.
 
@@ -226,40 +228,139 @@ The [local screen](texts/458/reserve.json) held back fields 115–172 on the ear
 
 ### Whole-body validation
 
-The whole-body check scores 32,467 alphabetic pairs out of 34,923 primary pairs. With 116 message boundaries, the validator sees 35,039 slots. Its 92.7% coverage is a pair count. The profile’s 76.3% is the smaller share of literal words in the 109 counted messages. The mean is -2.547 against a best of -4.593 across 200 random keys and -4.116 across six shuffled refits. This tests the shared substitution conditional on the supplied routes. The [Russian adapter](ru_validate.py) uses the Karmen approach with the Stomoniakov Wikipedia sample and raises the shared scorer’s 5,000-token limit. Unread signs, stops, quotes and boundaries break windows.
+The whole-body check scores 32,618 alphabetic pairs out of 34,923 primary pairs. With 116 message boundaries, the validator sees 35,039 slots (2,421 unread/punctuation/boundary). Its 93.1% coverage is a pair count. The profile’s 78.4% is the smaller share of literal words in the 109 counted messages (6,034 of 7,698). The mean is -2.541 against a best of -4.596 across 200 random keys (z = 20.4) and -4.120 across six shuffled refits (z = 378.1; annealer power -3.387). This tests the shared substitution conditional on the supplied routes. The [Russian adapter](ru_validate.py) uses the Karmen approach with the Stomoniakov Wikipedia sample and raises the shared scorer’s 5,000-token limit. Unread signs, stops, quotes and boundaries break windows.
 
 ## Transcription doubts
 
 - 458 (M316-042-1268, lower telegram) - read: 20532 at g17 despite a possible 20632, 23641 on line 4, 39457 at g117, 10514 at g143, 97455 at g156 and 23819 at g166. Checked: image, decode, transcription. Count the opener. The third digit at g143 is 5, misread as 6 in OCR. At g166 the I is over an 8. The raised 3 and 5 are taken with the line below. The alternatives and their effects are recorded above.
-Group numbers are one-based after the opener. All early masks remain in the scoring copies. Later observations below explain the brackets.
+Group numbers are one-based after the opener (except where edit numbers including the opener are noted). Masks resolved from the scans or independent parallel copies on 24 December 2026 are recorded in the table below; unresolved overstrikes and two-copy ties remain masked or unchanged.
 
-- 464?3, 569?0 and variants (638) - read: 46403 and 56960 in both copies; checked: image, decode, transcription. CAW p. 40 has 21126 and 08366 for American 91126 and 08266, supporting восем and совершенно. Pair 36 is damaged, but the name Ломан recurs. Neither copy resolves сзалое.
-- Overstrikes and 00 (305) - read: 12730, 39110, 62475 and 70825 probable at g103, 88, 81 and 99; checked: image, decode. The blobs in 03?87 and 8?809 remain. Literal 00 in но?р is visible. The punctuation between 39390 and 01010 separates two groups.
-- Caret and short groups (627) - read: insert 12265 after 34462 and keep the correction 81418; checked: image, decode, transcription. Mask 081??, short 6225 and ?9130. Both Polish copies support 06225. In B the short 0349 lines up with 30349. The B and A group losses are different.
-- 9?08?, ?7789 and ?8028 (646) - read: 96086, 37789 and 68028; checked: image, decode, transcription. CAW part 2 p. 9 also supports 45991 in place of 05991. The American 678111 at g145 is reduced to 67811. Several spelling and group errors remain.
-- 1?011 and 41216 (647) - read: 18011 and retain 41216; checked: image, decode. The first supports девять. Changing the second to 41260 would improve two words but is conjectural.
-- Short 5233 (606) - read: masked g130, probably 55233; checked: image, decode, transcription. Five separate pairs suggest 55, 35, 82, 93 and 23. Four printed digits survive in order. Gaps at g63, 66, 103, 131 and 170 remain marked. The Polish 36058 supports Литвинова.
+- 46403, 56960 and variants (638) - read: 46403 (g27, M316 interlinear 3 confirmed by CAW 660/3 p. 40) and 56960 (g109, CAW 660/3 p. 40) are now filled in the transcript; checked: image, decode, transcription. Two-copy ties at g1 (91126 vs 21126) and g78 (08266 vs 08366) remain on the American copy. Pair 36 is damaged, but the name Ломан recurs. Neither copy resolves сзалое.
+- Overstrikes and 00 (305) - read: 03987 (g45), 62475 (g81), 39110 (g88), 12730 (g103) and 81809 (g144) are filled from the independent Polish Toruń copy CAW I.301.8.660/4 pp. 39–40; checked: image, decode, transcription. Literal 00 in но?р and the remaining damaged groups (including 70825 at g99) remain unchanged. The punctuation between 39390 and 01010 separates two groups.
+- Caret and short groups (627) - read: insert 12265 after 34462 and keep the correction 81418; checked: image, decode, transcription. CAW I.301.8.660/3 pp. 40 and 50 fill 08104 (g14), 06225 (g20) and 39130 (g104), and agree with repeat B (660/2 p. 11) on 41480 (g19); for 72300 (g123), 660/3 p. 50 (72300) and repeat B (660/2 p. 11) outvote M316-043-1193 (72103; 660/3 p. 40 prints truncated 721  ). In B the short 0349 lines up with 30349. The B and A group losses are different.
+- 45991, 37789, 68028 and 96086 (646) - read: filled from M316-043-1201 interlinear corrections (37789 at g38, 68028 at g46) and both Polish copies CAW I.301.8.660/2 p. 9 and 660/3 p. 10 (45991 at g4, 96086 at g56); checked: image, decode, transcription. The American 678111 at g145 is reduced to 67811. Several spelling and group errors remain.
+- 18011, 15619 and 41216 (647) - read: 18011 (g39, M316 interlinear 1 confirmed by CAW 660/3 p. 12) and 15619 (g129, printed 15619 on M316-043-1200 and CAW 660/3 p. 12) are filled, and 41216 (g137, two-copy tie with CAW 41260) is retained; checked: image, decode, transcription.
+- Short 5233 (606) - read: masked g130, probably 55233; checked: image, decode, transcription. Five separate pairs suggest 55, 35, 82, 93 and 23. Four printed digits survive in order. CAW I.301.8.660/1 p. 31 (and 660/2 p. 18) fill 74070 (g66), 36058 (g103) and 46160 (g131); gaps at g63, g130 and g170 remain marked.
 - 356?4, ?0020 and ?3028 (678) - read: leave the uncertain figures open; checked: image, decode, transcription. The weak impression and interference with adjacent strokes prevent a secure single reading.
 - Eight doubtful figures (662) - read: retain masks at g10, 61, 98, 102, 112, 152, 156 and 181; checked: image, decode, transcription. The image supports 71061 where the catalogue says 71063. The last portion of the press report is corrupt.
 - Crossed group and ten figures (538) - read: omit the cancellation between 11333 and 16130 and split 1929035730; checked: image, decode, transcription. Counters support both changes. Gaps remain at g17, 21, 45, 82 and 90.
 - 82?79, 89?62, 9601? and 693?0 (387) - read: 82579, 89862, 96013 and 69380; checked: image, decode. Join the split 313 32. The reference at the start is uncertain.
 - 9?187, 3022?, 0?291 and 754?3 (374) - read: unresolved overstrikes; checked: image, decode. Context supports some of the Silesian passage but the river name needs repair.
-- 1001 and 34142 82613 (654) - read: mask the short field and drop the second occurrence of the doubled run; checked: image, decode, transcription. Both receptions have the echo. The leading serial, g16, 22 and 62 are overtyped in the American copy.
-- 2?202 and 7233? (306) - read: keep both masks; checked: image, decode. The first is darkly overtyped. The last digit of the other may be 4. The proposed envoy’s name is unreliable even outside these positions.
-- 9?902, 745?5, 158?? and ?9981 (554) - read: keep the masks, with 94 clearly typed above g150; checked: image, decode. This gives 90 and 46 at pairs 404 and 415, supporting the stop and один. The internal date remains doubtful.
+- 11001 and 34142 82613 (654) - read: drop the second occurrence of the doubled run and fill 11001 (g4), 29417 (g16), 21239 (g22, also interlinear 2 on M316) and 32250 (g62) from CAW I.301.8.660/2 p. 8; checked: image, decode, transcription. Both receptions have the echo; two-copy ties at g3, g71 and g133 remain on the American copy.
+- 21202 and 72334 (306) - read: filled from the independent Polish Toruń copy CAW I.301.8.660/4 p. 41 (21202 at g13) and p. 44 (72334 at g153); checked: image, decode, transcription. The proposed envoy’s name remains damaged outside these positions.
+- 94902, 74535, 15894 and 89981 (554) - read: filled from CAW I.301.8.660/2 pp. 92–93 (with 94 also typed above g150 on M316-043-0578); checked: image, decode, transcription. The two remaining damaged words (желательно, рискуем) remain bracketed.
 - Dots and 3500 (0253) - read: two provisional fields beginning with 21 and one masked short field; checked: image, decode. V and N separate adjacent groups. Overstrikes at g11, 67, 137 and 157 and discrepancies in the counters leave the reconstruction uncertain.
 
-The following checks use edit numbers including the opener. The raw files preserve masks even where an enlarged scan helps. Every masked pair is visible with both addresses in the corresponding pair ledger. These checks cover selected doubts. Many other masks from optical recognition remain unchecked at native size.
+The following checks use edit numbers including the opener. Remaining unresolved masks are preserved in the transcriptions and shown with both addresses in the pair ledgers. Many other masks from optical recognition remain unchecked at native size.
 
-- 285 and 689 (660/1 p. 51 and 660/2 p. 13) - read: one missing field before the 25 counter and a split 073 06 in 285, a cancellation and split 5652 0 and 2359 0 in 689; checked: image, decode.
-- 661 and 667 (660/2 pp. 5–6) - read: only twelve fields between the 75 and 100 counters in 661. The missing thirteen are placed after field 76 by a search over 74–87 with text in view. The exact position is conjectural. Joined 83700 98038, two cancellations and the 17327 27005 division in 667 were checked together; checked: image, decode.
-- 645 (660/3 p. 9) - read: 73107 and 55027 from the Polish copy. Its 31142 corresponds to ?1142 in the replay; checked: image, decode, transcription.
+- 285 and 689 (660/1 p. 51, 660/2 p. 13 and 660/1 p. 117) - read: one missing field before the 25 counter and a split 073 06 in 285; in 689 the joined pairs (73716 42799, 15561 05691, 19325 56513), split groups (56520, 23590) and six masked digits are filled from 660/2 p. 13 and the independent second Polish copy CAW I.301.8.660/1 p. 117, leaving two-copy ties untouched; checked: image, decode, transcription.
+- 661 and 667 (660/2 pp. 5–6 and 660/2 p. 16) - read: only twelve fields between the 75 and 100 counters in 661; the missing thirteen are placed after field 76 by a search over 74–87 with text in view and remain conjectural. For 667, CAW I.301.8.660/2 p. 16 (middle telegram, Poznań reception of 20 July 09:50, Nr 209 w 151) preserves a complete 135-group second copy: line 10 prints `55040 50109 08392` (supplying field 112 omitted on p. 6) and line 11 prints `21229 36472 00125 95160 39502 78383 64743` (supplying the four groups dropped on p. 6 after mistyped counter `00115`, plus `36472` where p. 6 has overstruck `364[7/8]2`, and six single-digit/masked fields); all 34 crisp two-copy disagreements between p. 6 and p. 16 stay on p. 6; checked: image, decode, transcription.
+- 645 (660/3 p. 9) - read: 73107, 31142 (R7, replacing ?1142) and 55027 from the Polish copy; checked: image, decode, transcription.
 - 327 and 534 (660/4 p. 66 and 660/5 p. 52) - read: 44390, 00529 and 43480 give Передайте and среду in 327. In 534 the opener reads 28604. The readings 07183, 46218 and 52224 give пытается, препятствовать and с. Field 32 appears as just 1443; checked: image, decode. See the [separate replay](alternatives.tsv).
 - 354 (660/4 p. 123) - read: repeated 57857, then 74260 00104 00040 91373 near the counter. The scored alignment drops fields 37 and 51, hence 00104. The alternative drops 37 and 52, hence 00040. The latter gives и, ет and б at pairs 159, 170 and 181 and improves the words следует and Бриан; checked: image, decode. At native width 2637, both fields appear at y ≈ 3200. No parallel resolves their role.
 - 181 and 269 (catalogue 6221 and 6461) - read: fragments only. Respectively 65/162 and 78/259 pairs are unresolved, including a fitted gap of 60 digits in each. The translations are tentative. In 661 (6326) the figure is 70/448; checked: image, decode. In 181 the mark between 82073 and 33319 is a parenthetical interruption (660/1 p. 59, y ≈ 810). On 660/4 p. 12 the end of 269 appears to give [65796], which repeats 086. Neither page supplies the missing text.
 - 264 (6460) - read: order 033 at width 29 is sensitive to the starting permutation. A fresh search beat all 19 matched controls but missed the best order. Simons and von Simson occur separately; checked: image, decode. CAW 660/4 p. 10 dates the telegram 19 April. Keep 47?55. On p. 11 at y ≈ 3180 the late group looks like [65403], yielding 033 even without a secure early reading. The preceding [54998] would give 788 instead of the early 738. These rereadings do not change the original prediction ledger.
 - 528 (M316-043-0437, y ≈ 3520) - read: after 00100 the sheet has 4740[overstrike] 47407. The first field, filed as 47405, is g100 or D101 with the opener counted. Retain the second. The joined 57018511 is split as 57018 ??511 to restore the count at 125. The split remains conjectural. The outer signature is LUTOVINOV. The inner one is unread. Checked: image, decode.
 - 684 (M316-044-0191) - read: 260?? and 70?44, three groups masked after 45562 and another gap fitted after field 22. The last 201 pairs are masked here. For 604 the switch follows pair 405; checked: image, decode.
+
+### Changed signs and archival sources (24 December 2026)
+
+Field numbers include the opener (field 1). Only masked, blotted, overstruck, split/joined, or omitted positions (and pre-decode 2-of-3 majority votes where three independent receptions exist) were changed; crisp two-copy ties remain on the primary witness. Checked: image, decode, transcription.
+
+| Wire | Field | Previous | Updated | Archival source |
+|---|---|---|---|---|
+| 180 | f15 | `53?45` | `53045` | CAW I.301.8.660/4 p. 108 (confirms M316-042-0611 line text 53045 against raised interlinear 4) |
+| 194 | f1 | `46?02` | `46802` | M316-042-0620 (resolves CAW I.301.8.660/5 p. 34 smudge) |
+| 194 | f30 | `84?83` | `84183` | M316-042-0620 (resolves CAW I.301.8.660/5 p. 34 blot) |
+| 194 | f45 | `2?349` | `25349` | M316-042-0620 (fills missing digit in CAW I.301.8.660/5 p. 34) |
+| 194 | f96 | `?0?00` | `50600` | M316-042-0620 (resolves CAW I.301.8.660/5 p. 34 edge damage) |
+| 305 | f104 | `1273?` | `12730` | CAW I.301.8.660/4 p. 40 (resolves M316-042-0263 blot) |
+| 305 | f145 | `8?809` | `81809` | CAW I.301.8.660/4 p. 40 (resolves M316-042-0263 blot) |
+| 305 | f46 | `03?87` | `03987` | CAW I.301.8.660/4 p. 39 (resolves M316-042-0263 blot) |
+| 305 | f82 | `6?475` | `62475` | CAW I.301.8.660/4 p. 40 (resolves M316-042-0263 blot) |
+| 305 | f89 | `391?0` | `39110` | CAW I.301.8.660/4 p. 40 (resolves M316-042-0263 overstrike) |
+| 306 | f14 | `2?202` | `21202` | CAW I.301.8.660/4 p. 41 (resolves M316-042-0262 blot) |
+| 306 | f154 | `7233?` | `72334` | CAW I.301.8.660/4 p. 44 (resolves M316-042-0262 overstrike) |
+| 308 | f6 (inserted) | (omitted; shifts 40/0 40/-5) | `87045` | M316-042-0261 (87[blot]45) clarified by Allied copy CAW I.301.8.663/2 p. 66 (87045); removes shifts |
+| 308 | f66 | 86??? | `86131` | M316-042-0261 ink-filled 3, confirmed by CAW I.301.8.660/4 p. 83 and CAW I.301.8.663/2 p. 66 |
+| 346 | I34 (wires.json) | I34 (?????) | `I34=76334` | CAW I.301.8.660/4 p. 115 (fills missing group on M316-042-0610) |
+| 346 | f101 | `?????` | `60821` | CAW I.301.8.660/4 p. 116 (splits run-together blotted span on M316-042-0610) |
+| 346 | f102 | `?????` | `14265` | CAW I.301.8.660/4 p. 116 (splits run-together blotted span on M316-042-0610) |
+| 346 | f85 | `28560` | `28160` | CAW I.301.8.660/4 p. 116 (resolves M316-042-0610 blot across d3-5) |
+| 372 | f106 | `168?1` | `16831` | M316-042-0866 interlinear 3, confirmed by CAW I.301.8.660/5 p. 21 |
+| 372 | f15 | `?1621` | `51621` | CAW I.301.8.660/5 p. 20 (resolves M316-042-0866 overstrike) |
+| 372 | f153 | `2??99` | `29999` | CAW I.301.8.660/5 p. 21 (resolves M316-042-0866 blot) |
+| 372 | f156 | `0253?` | `02538` | CAW I.301.8.660/5 p. 21 (resolves M316-042-0866 blot) |
+| 372 | f5 | `15240` | `16240` | M316-042-0866 ink-filled 6, confirmed by CAW I.301.8.660/5 p. 20 |
+| 372 | f66 | `2?282` | `29282` | CAW I.301.8.660/5 p. 21 (resolves M316-042-0866 blot) |
+| 377 | f74 | `06642` | `06641` | CAW I.301.8.660/5 p. 23 (resolves M316-042-0867 d5 overstrike) |
+| 381 | I38 (wires.json) | I38=?2210 | `I38=42210` | CAW I.301.8.660/5 p. 28 (resolves M316-042-0871 d1 blot) |
+| 382 | f100 | `?????` | `50700` | M316-042-0869 (507000 0100) and CAW I.301.8.660/5 p. 27 (50700 01000; 01000 is the garbled 00100 counter) |
+| 382 | f118 | `91590` | `91190` | CAW I.301.8.660/5 p. 27 (resolves M316-042-0869 d3 blot) |
+| 554 | f136 | `745?5` | `74535` | CAW I.301.8.660/2 p. 93 (resolves M316-043-0578 blot) |
+| 554 | f151 | `158??` | `15894` | M316-043-0578 interlinear 94, confirmed by CAW I.301.8.660/2 p. 93 |
+| 554 | f167 | `?9981` | `89981` | CAW I.301.8.660/2 p. 93 (resolves M316-043-0578 blot) |
+| 554 | f27 | `9?902` | `94902` | CAW I.301.8.660/2 pp. 92, 97 (resolves M316-043-0578 blot) |
+| 573 | f102 | `1607?` | `16073` | M316-043-1086 interlinear 3, confirmed by CAW I.301.8.660/2 p. 80 |
+| 573 | f113 | `4?944` | `45944` | M316-043-1086 interlinear 5, confirmed by CAW I.301.8.660/2 p. 80 |
+| 573 | f132 | `7286?` | `72862` | CAW I.301.8.660/2 p. 80 (resolves M316-043-1086 overstrike) |
+| 573 | f44 | `?1209` | `01209` | CAW I.301.8.660/2 p. 80 (resolves M316-043-1086 blot) |
+| 606 | f104 | `360?8` | `36058` | CAW I.301.8.660/1 p. 31 & 660/2 p. 18 (resolves M316-043-1093 blot) |
+| 606 | f132 | `461?0` | `46160` | CAW I.301.8.660/1 p. 31 (resolves M316-043-1093 smudge) |
+| 606 | f67 | `?4070` | `74070` | M316-043-1093 (74070 with interlinear 8) and 2-of-3 with CAW I.301.8.660/1 p. 31 & 660/2 p. 18 |
+| 627 | f105 | `?9130` | `39130` | CAW I.301.8.660/3 pp. 40, 50 (resolves M316-043-1193 blot) |
+| 627 | f124 | `72103` | `72300` | 2-of-3 majority: CAW I.301.8.660/3 p. 50 and re-enciphered repeat B (660/2 p. 11) against M316-043-1193 (72103; 660/3 p. 40 prints truncated 721  ) |
+| 627 | f15 | `081??` | `08104` | CAW I.301.8.660/3 pp. 40, 50 (confirms M316-043-1193 line text 08104 against raised interlinear 60) |
+| 627 | f20 | `40480` | `41480` | 3-way majority: CAW I.301.8.660/3 pp. 40, 50 and re-enciphered repeat B (660/2 p. 11) |
+| 627 | f21 | `?????` | `06225` | CAW I.301.8.660/3 pp. 40, 50 (fills 4-digit 6225 on M316-043-1193) |
+| 628 | f105→f109 | 21308 at f105, ????? at f110 (shifts 505/5) | `21308 at f109 (no shift)` | M316-043-1195 interlinear 21308 sits over crossed-out f109; confirmed by CAW I.301.8.660/3 p. 51 |
+| 630 | f135 | `45070` | `54070` | 2-of-3 majority: CAW I.301.8.660/3 p. 46 & 660/3 p. 54 (vs M316-043-1192 45070) |
+| 630 | f15 | `906?1` | `90691` | M316-043-1192 interlinear 9, confirmed by CAW I.301.8.660/3 p. 46 |
+| 630 | f165 | `99966` | `91966` | M316-043-1192 interlinear 1, confirmed by CAW I.301.8.660/3 pp. 46, 54 |
+| 630 | f41 | `91834` | `91844` | 2-of-3 majority: CAW I.301.8.660/3 p. 46 & 660/3 p. 54 (vs M316-043-1192 91834) |
+| 630 | f65 | `97420` | `87420` | 2-of-3 majority: CAW I.301.8.660/3 p. 46 (87420) & 660/3 p. 54 (87[blot]20) vs M316-043-1192 (97420) |
+| 638 | f110 | `569?0` | `56960` | CAW I.301.8.660/3 p. 40 (resolves M316-043-1193 smudge) |
+| 638 | f28 | `464?3` | `46403` | M316-043-1193 interlinear 3, confirmed by CAW I.301.8.660/3 p. 40 |
+| 645 | R7 (wires.json) | R7=?1142 | `R7=31142` | CAW I.301.8.660/3 p. 9 (resolves M316-043-1203 blot) |
+| 646 | f39 | `?7789` | `37789` | M316-043-1201 interlinear 3, confirmed by CAW I.301.8.660/3 p. 10 |
+| 646 | f47 | `?8028` | `68028` | M316-043-1201 interlinear 6, confirmed by CAW I.301.8.660/2 p. 9 & 660/3 p. 10 |
+| 646 | f5 | `05991` | `45991` | 2-of-3 majority: CAW I.301.8.660/2 p. 9 & 660/3 p. 10 (vs M316-043-1201 05991) |
+| 646 | f57 | `9?08?` | `96086` | CAW I.301.8.660/2 p. 9 & 660/3 p. 10 (resolves M316-043-1201 smudged 6s) |
+| 647 | f130 | `15819` | `15619` | M316-043-1200 prints 15619 (misread 15819), confirmed by CAW I.301.8.660/3 p. 12 |
+| 647 | f40 | `1?011` | `18011` | M316-043-1200 interlinear 1 over blotted d1, confirmed by CAW I.301.8.660/3 p. 12 |
+| 649a | f113 | `07?50` | `07450` | M316-043-1199 line reads 07450 (with interlinear 5 above d3), confirmed by CAW I.301.8.660/2 p. 9 & 660/3 p. 52 |
+| 649a | f115 | `?8114` | `68114` | CAW I.301.8.660/2 p. 9 & 660/3 p. 14 (resolves M316-043-1199 smudge) |
+| 649a | f27 | `19808` | `19809` | 3-of-4 majority: CAW I.301.8.660/2 p. 9, 660/3 p. 13 & 660/3 p. 52 (vs M316-043-1199 19808) |
+| 649a | f7 | `690?3` | `69023` | CAW I.301.8.660/2 p. 9, 660/3 p. 13 & 660/3 p. 52 (resolves M316-043-1199 overstrike) |
+| 654 | f17 | `2?417` | `29417` | CAW I.301.8.660/2 p. 8 (resolves M316-044-0203 blot) |
+| 654 | f23 | `21?39` | `21239` | M316-044-0203 interlinear 2, confirmed by CAW I.301.8.660/2 p. 8 |
+| 654 | f5 | `?????` | `11001` | CAW I.301.8.660/2 p. 8 (fills punch-hole/short 1001 on M316-044-0203) |
+| 654 | f63 | `3225?` | `32250` | CAW I.301.8.660/2 p. 8 (resolves M316-044-0203 overstrike) |
+| 667 | f112 (inserted) | (omitted; shift 540/-5) | `50109` | CAW I.301.8.660/2 p. 16 line 10 (55040 50109 08392; omitted on p. 6 between 55405 and 08392) |
+| 667 | f125 | ?6482 | `36472` | CAW I.301.8.660/2 p. 16 line 11 (p. 6 prints 364[7/8]2 with d4 overstruck) |
+| 667 | f126–129 (inserted) | 00115 (shift 600/-15) | `95160 39502 78383 64743` | CAW I.301.8.660/2 p. 16 line 11 (21229 36472 00125 95160 39502 78383 64743; p. 6 mistypes counter 00125 as 00115 and drops these 4 groups) |
+| 667 | f25 | ????? | `03245` | CAW I.301.8.660/2 p. 16 (middle telegram, Poznan 20/7 09:50; p. 6 prints 6-digit 032245) |
+| 667 | f26 | 2?013 | `22013` | CAW I.301.8.660/2 p. 16 (resolves faint d2 on p. 6) |
+| 667 | f31 | ?8520 | `28520` | CAW I.301.8.660/2 p. 16 (resolves smeared d1 on p. 6) |
+| 667 | f66 | 2303? | `23037` | CAW I.301.8.660/2 p. 16 (resolves overstruck d5 on p. 6) |
+| 667 | f7–8 | ????? ????? (edits R7=17327 R8=27005) | `17327 27005` | CAW I.301.8.660/2 p. 6 prints 17327b27005 (inlined from edits) |
+| 667 | f86 | 3?999 | `36999` | CAW I.301.8.660/2 p. 16 (resolves smudged d2 on p. 6) |
+| 667 | f95 | 343?5 | `34325` | CAW I.301.8.660/2 p. 16 (resolves faint d4 on p. 6) |
+| 689 | f102 | `10?20` | `10220` | CAW I.301.8.660/2 p. 13 and CAW I.301.8.660/1 p. 117 |
+| 689 | f107 | `2667?` | `26674` | CAW I.301.8.660/2 p. 13 and CAW I.301.8.660/1 p. 117 |
+| 689 | f111 | `?5210` | `65210` | CAW I.301.8.660/1 p. 117 (resolves overstruck 0/6 on CAW I.301.8.660/2 p. 13) |
+| 689 | f129 | `?6048` | `36048` | CAW I.301.8.660/2 p. 13 and CAW I.301.8.660/1 p. 117 |
+| 689 | f139 | `?????` | `56520` | Split 5652 0 on CAW I.301.8.660/2 p. 13, intact 56520 on CAW I.301.8.660/1 p. 117 |
+| 689 | f168 | `?????` | `19325` | Run-together 1932556513 on CAW I.301.8.660/2 p. 13, spaced on CAW I.301.8.660/1 p. 117 |
+| 689 | f169 | `?????` | `56513` | Run-together 1932556513 on CAW I.301.8.660/2 p. 13, spaced on CAW I.301.8.660/1 p. 117 |
+| 689 | f191 | `?????` | `23590` | Split 2359 0 on CAW I.301.8.660/2 p. 13, intact 23590 on CAW I.301.8.660/1 p. 117 |
+| 689 | f28 | `9437?` | `94371` | CAW I.301.8.660/2 p. 13 and CAW I.301.8.660/1 p. 117 |
+| 689 | f45 | `?????` | `73716` | Run-together 7371642799 on CAW I.301.8.660/2 p. 13, spaced on CAW I.301.8.660/1 p. 117 |
+| 689 | f46 | `?????` | `42799` | Run-together 7371642799 on CAW I.301.8.660/2 p. 13, spaced on CAW I.301.8.660/1 p. 117 |
+| 689 | f86 | `?????` | `15561` | Run-together 1556105691 on CAW I.301.8.660/2 p. 13, spaced on CAW I.301.8.660/1 p. 117 |
+| 689 | f87 | `?????` | `05691` | Run-together 1556105691 on CAW I.301.8.660/2 p. 13, spaced on CAW I.301.8.660/1 p. 117 |
+| 689 | f99 | `0?614` | `02614` | CAW I.301.8.660/2 p. 13 and CAW I.301.8.660/1 p. 117 |
+| 726 | f94 | `07201` | `17200` | M316-044-0498 interlinear 17200 above blotted 07200, confirmed by CAW I.301.8.660/2 p. 77 |
 
 ## Remaining gaps
 
@@ -313,4 +414,4 @@ Credit Craig Vander Galien for this reading. Daniel Bourdeau and the Cyphersolve
 
 AI disclosure. OpenAI Codex recovered the orders and table, transcribed and edited the messages and prepared the translations. Google Gemini independently re-decoded the material and reviewed the evidence. All model reviews were internal.
 
-Human review: Craig Vander Galien reviewed this reading. This statement applies to the earlier edition. The additional reading of 458 has had internal model review.
+Human review: Craig Vander Galien reviewed the earlier edition. The additional reading of 458 and the 24 December 2026 scan/second-copy updates (prepared with Google Gemini and Anthropic Claude) have had internal model review only; human review of the December 2026 updates is pending.
