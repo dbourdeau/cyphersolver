@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "dorffler1682oct04",
-  "title": "Simon Dörffler to King Charles XI of Sweden, Kraków, 4 October 1682 [23 Sept O.S.] (Catalogue #1772, R0003594_00276R-00277L)",
+  "title": "Simon Dörffler to King Charles XI of Sweden, Kraków, 4 October 1682 [24 Sept O.S.] (Catalogue #1772, R0003594_00276R-00277L)",
   "documents": [
     {
       "id": "1682-10-04-p276_277",
@@ -25,7 +25,7 @@
         "source": "Faint contemporary Stockholm chancery interlinear decipherment is visible above the cipher lines on R0003594_00276R-00277L (as on p303, p304, v101p277 in targets/dorffler1682/)."
       },
       "length": {
-        "tokens": 124,
+        "tokens": 122,
         "distinct": 68,
         "unit": "code groups",
         "measured": true,
@@ -35,7 +35,7 @@
         "by": "llm from images",
         "source": "Riksarkivet IIIF images at 3200 px width (lbiiif.riksarkivet.se, R0003594_00276 and R0003594_00277, Public Domain Mark)",
         "image_quality": "good",
-        "notes": "Transcribed verbatim from 3200 px scans (124 visible groups across 12 cipher lines); 4 encipherer digit slips and 6 gutter-clipped edge completions on 277L bracketed."
+        "notes": "Transcribed verbatim from 3200 px scans (122 complete visible groups across 12 cipher lines, plus 4 bracketed gutter-clipped edge stubs on 277L); incorporates @bdudout's 6 blind-check corrections on 277L."
       }
     }
   ],
@@ -64,10 +64,10 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
-      "found": "not found",
+      "exists": "partial",
+      "found": "after reading",
       "used": false,
-      "where": "Checked origin/main:targets/dorffler1682/ (v101p277 is R0003595_00277, not R0003594_00277) and all GitHub PRs for #1772."
+      "where": "research/dudout_dorffler1773/c05/ (T-C05.txt, D-C05.txt, 14 Nov 2026) already covers image 277L (66/72 groups agreed; 6 blind-check corrections applied in review); image 276R (52 groups) is new. Faint contemporary Stockholm chancery interlinear gloss on 276R-277L."
     },
     "inputs": [
       "images",
@@ -75,7 +75,7 @@
       "cleartext context"
     ],
     "attack": "key from archive",
-    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed archival decipherment; AI agent downloaded 3200 px Riksarkivet IIIF scans of R0003594_00276-00277, transcribed all 124 visible groups verbatim, applied Simon Dörffler's unchanged original key (targets/dorffler1682/key.tsv), verified mechanical replay, and ran the 5,000-trial non-circular control.",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed archival decipherment; AI agent transcribed R0003594_00276R-00277L, applied Simon Dörffler's unchanged original key (targets/dorffler1682/key.tsv), incorporated Brice Dudout's 6 blind-check corrections on 277L, verified mechanical replay, and ran the 5,000-trial non-circular German trigram control.",
     "models": [
       "Gemini"
     ],
@@ -99,7 +99,7 @@
     {
       "date": "2026-12-25",
       "kind": "transcription",
-      "what": "Transcribed all 124 visible numeric cipher groups across 12 lines (276R01-276R04, 277L02-277L09) verbatim from 3200 px crops.",
+      "what": "Transcribed 122 complete visible numeric cipher groups across 12 lines (276R01-276R04, 277L02-277L09) plus 4 gutter-clipped stubs on 277L, incorporating @bdudout's 6 blind-check corrections.",
       "result": "worked"
     },
     {
@@ -108,7 +108,7 @@
       "technique": [
         "key matching"
       ],
-      "what": "Applied Simon Dörffler's unchanged original key (targets/dorffler1682/key.tsv), mapping 124/124 groups (100.0%) into continuous German/Latin diplomatic prose.",
+      "what": "Applied Simon Dörffler's unchanged original key (targets/dorffler1682/key.tsv), mapping 122/122 complete visible groups (100.0%) into continuous German/Latin diplomatic prose.",
       "result": "worked"
     },
     {
@@ -117,32 +117,38 @@
       "technique": [
         "statistical test"
       ],
-      "what": "Verified mechanical replay (docs/_replay.py --check: 36/44 exact, 0.0% unmarked) and 5,000-trial non-circular German trigram permutation control (seed=16821004): z = +5.193, 0/5,000 exceedances, p = 0.0002.",
+      "what": "Verified mechanical replay (docs/_replay.py --check: 34/44 exact = 77.3%, 0.0% unmarked) and 5,000-trial non-circular German trigram permutation control using lang/lexicons/de.json.gz (seed=16821004): z = +4.882, 0/5,000 exceedances, p = 0.0002.",
       "result": "worked"
     }
   ],
   "outcome": {
     "class": "read in part",
     "key": "recovered",
-    "first_break": true,
+    "first_break": false,
     "method": "read with known key",
-    "method_basis": "Applied Simon Dörffler's unchanged original archival key (targets/dorffler1682/key.tsv) to unworked R0003594_00276R-00277L (124/124 groups mapped, 36/44 words exact in docs/_replay.py, 0.0% unmarked, 5,000-trial control z = +5.193, 0/5,000).",
+    "method_basis": "Applied Simon Dörffler's unchanged original archival key (targets/dorffler1682/key.tsv) to R0003594_00276R-00277L (122/122 complete visible groups mapped, 34/44 words exact in docs/_replay.py = 77.3%, 0.0% unmarked, 5,000-trial de.json.gz control z = +4.882, 0/5,000). Image 277L was previously transcribed/decoded by dudout in research/dudout_dorffler1773/c05/; 276R is new.",
     "key_file": "key.tsv",
     "contribution": [
       "transcription"
     ],
     "credits": [
       {
+        "who": "dudout",
+        "role": "prior solution",
+        "date": "2026-11-14",
+        "note": "Earlier transcription (T-C05.txt) and decode (D-C05.txt) of R0003594_00277L in research/dudout_dorffler1773/c05/ (66/72 groups agreed) plus 6 blind-check digit corrections on 277L in PR #3796 review"
+      },
+      {
         "who": "agp1p7",
         "role": "solution",
         "date": "2026-12-25",
-        "note": "Transcription of R0003594_00276R-00277L (124 groups), German reading, English translation, replay, and 5,000-trial control, with Gemini"
+        "note": "New transcription of R0003594_00276R (52 groups) and combined 276R-277L reading (122 complete visible groups), English translation, replay, and 5,000-trial de.json.gz control, with Gemini"
       }
     ],
-    "fraction_read": 0.818182,
+    "fraction_read": 0.772727,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "36 of 44 cipher words (81.8%) exact in docs/_replay.py (8 bracketed holes from 4 encipherer slips + 6 gutter-clipped edge words; 0.0% unmarked).",
+    "fraction_read_source": "34 of 44 cipher words (77.3%) exact in docs/_replay.py (10 marked holes from 5 encipherer slips + gutter-clipped edge words; 0.0% unmarked).",
     "verification": [
       "key confirms",
       "statistical test",
@@ -150,26 +156,26 @@
     ],
     "validation": {
       "date": "2026-12-25",
-      "model": "5,000-trial German trigram key-permutation control (control.py)",
+      "model": "5,000-trial German trigram key-permutation control (control.py, lang/lexicons/de.json.gz)",
       "file": "transcription.txt",
-      "tokens": 124,
+      "tokens": 122,
       "types": 68,
-      "tokens_per_type": 1.824,
-      "score": -8.051158,
+      "tokens_per_type": 1.794,
+      "score": -8.329875,
       "nulls": {
         "permutation": {
           "n": 5000,
-          "mean": -8.534312,
-          "sd": 0.093033,
-          "max": -8.196712,
-          "z": 5.193,
+          "mean": -9.406598,
+          "sd": 0.220553,
+          "max": -8.661845,
+          "z": 4.882,
           "p": 0.0002
         }
       },
       "verdict": "pass",
-      "notes": "5,000-trial non-circular shuffled-key German trigram control (seed=16821004, zero target-specific words): z = +5.193, 0/5,000 exceedances, p = 0.0002."
+      "notes": "5,000-trial non-circular shuffled-key German trigram control using repo lang/lexicons/de.json.gz (seed=16821004, zero hand-typed fallback): z = +4.882, 0/5,000 exceedances, p = 0.0002."
     },
-    "key_evidence": "Unchanged original Dörffler archival key decodes 124/124 groups (100.0%) of R0003594_00276R-00277L into continuous German/Latin prose reporting Polish-Muscovite-Imperial diplomacy during the 1682 Hungarian crisis (z = +5.193, 0/5,000).",
+    "key_evidence": "Unchanged original Dörffler archival key decodes 122/122 complete visible groups (100.0%) of R0003594_00276R-00277L into continuous German/Latin prose reporting Polish-Muscovite-Imperial diplomacy during the 1682 Hungarian crisis (z = +4.882, 0/5,000).",
     "provenance": "contributed",
     "texts": [
       {
@@ -183,8 +189,8 @@
         "language": "de",
         "state": "read in part",
         "cipher_words": 44,
-        "holes": 8,
-        "read_share": 0.818182,
+        "holes": 10,
+        "read_share": 0.772727,
         "clear_markup": "⟨⟩",
         "summary": "Dörffler relays the Imperial Resident's report from Wysocko (18 Sept 1682) that the King of Poland will maintain good impressions given the crisis in Hungary and draw closer to Moscow, concluding that neither does the King of Poland intend a conjunction against Moscow nor will the Emperor advise him to do so."
       }

@@ -31,6 +31,7 @@ def mechanical():
         if not line.strip() or line.startswith("#"):
             continue
         body = line.split(":", 1)[1] if ":" in line else line
+        body = re.sub(r"\[[^\]]*\]", " ", body)
         for g in re.findall(r"\b\d+\b", body):
             units.append((g, key.get(g)))
     return [("cipher", [units])]
