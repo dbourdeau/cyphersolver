@@ -1,5 +1,11 @@
 # keeremans1607: J. B. Keeremans to the Prince of Orange, The Hague, 15 December 1607 (and 23 January 1608)
 
+**Status: already solved.** A clerk of the time wrote a full French decipherment above every cipher line of both
+letters; that is the first reading. **New here:** the writer, addressee and date (15 Dec 1607, not 1605 as first
+registered), the key itself (rebuilt from the clerk's text, frozen and tested on lines not used to build it), a measured
+count (276/285 cipher words given by the key), and the places where the key corrects the clerk ("commande" is
+*commencé*, "bons" is *vous*, "baster" is *haster*).
+
 **Source.** Nationaal Archief, The Hague, Staten-Generaal 1.01.02, inv. 8307, scans 229-232 (open viewer,
 https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/8307/file/NL-HaNA_1.01.02_8307_0229). Images not
 reproduced here. The archive's catalogue title for inv. 8307 is the report of the 1598 embassy to France and England;
@@ -52,10 +58,11 @@ gift) is not known from these pages.
   That decipherment is the basis of the key. The clerk made a few slips that the key corrects: "commande" for
   *commencé* (229.10), "bons" for *vous* (230.04), "baster" for *haster* (230.06), and normalised spellings
   (traicter, mains, droicts, ceux, longueur).
-- No edition or modern reading of these letters was found (searched: the Dutch National Archives machine text of
-  1.01.02, which shows only the plain words; the DB repo; our own lists). Not searched: printed Nassau family
-  correspondence editions (for example the *Archives ou correspondance inédite de la maison d'Orange-Nassau*), which do
-  print letters to and from Philip William; a print of this letter there would not change the key or count.
+- No edition or modern reading of these letters was found. Searched: G. Groen van Prinsterer, *Archives ou
+  correspondance inédite de la maison d'Orange-Nassau*, 2e série, t. II (1600-1625; Utrecht 1858; archive.org item
+  archivesoucorres02unse, full text): no Keeremans, Hoenlo or Parafan, and the volume passes from letter CCCXLVII
+  (10 November 1607) to November 1608; the Dutch National Archives machine text of 1.01.02 (plain words only); the DB
+  repo; our own lists. Not searched: van Cappelle's biography of Philip William (Haarlem 1828).
 
 ## Method
 
@@ -79,6 +86,22 @@ gift) is not known from these pages.
    and compared: same text throughout; it graded three words as slips that the first count had as spellings
    (incloeses, longeur, espainnole); the count below takes its stricter grading. It confirmed on the image that the
    fifth sign of *madame* is d and the third sign of *d'obte-* is 6.
+
+## Transcription doubts
+
+Settled on full-resolution region crops of the archive's images (no overlay), before decoding, by comparing the two
+blind transcriptions; the blind checker looked again at the first two.
+- 229.11, fifth sign of the word for *madame*: d (curl back to the left, like the d sign), not 6 (stem to the right).
+  Read ma[m]e as a writer's slip.
+- 229.23, third sign of *d'obte-*: 6, not 7. Read d'ob[t]e- as a writer's slip.
+- 229.06 *bouge* and the other g's: the open-topped 4, distinct from q (straight tail); 230.03 *singulièrement* has a q
+  shape there (slip).
+- 229.07 *Baltazar*: the sign for z is q (transcription A had 3; B and the image give q).
+- 229.02 *incloses*: a small sign after the d, read s (e) in B, unclear in A: counted as a slip either way.
+- 229.17: one over-inked sign in *stipulera*, read r (u); a struck-out word before it is not counted.
+- 229.19 and 230.02 *genneral*, 230.01 *ambassadeurs*, 230.09 *espagnole*: doubled f and the r confirmed on the image
+  (B right, A had missed them).
+- Two blots (229.12, 229.23) are not signs and are not counted.
 
 ## Count
 
@@ -115,8 +138,11 @@ The 1607 letter alone: 264/273 by the key (96.7 %); the 1608 passages: 12/12.
   `transcription_B.txt` (the two blind transcriptions), `scripts/diff_AB.py` (their comparison).
 - `key.tsv`; `verification/key_train.tsv` and `TEST_PLAN.md` (frozen held-out test).
 - `reading.txt` (French), `15dec1607_en.md` (English), `reading_words.tsv` (word by word, with status and notes).
-- Rebuild: `python3 scripts/read.py` (counts), `python3 scripts/key_test.py transcription/transcription_A.tsv`,
-  `python3 scripts/null_test.py transcription/transcription_A.tsv`.
+- Rebuild, from this folder or any other (each script moves to the target folder itself; no arguments needed):
+  `python3 scripts/read.py` (word table and counts: 276/285), `python3 scripts/key_test.py` (rebuilds the training key
+  into `verification/key_train_rebuilt.tsv`, prints its sha256, which must equal that of `verification/key_train.tsv`,
+  and scores the held-out lines: 175/201), `python3 scripts/null_test.py` (shuffled control: mean 0.095),
+  `python3 scripts/diff_AB.py` (the two blind transcriptions compared).
 
 Andrew Beling (ajbeling), with AI agents (Claude Opus 5.5 for transcription A, the key and the reading; independent
 Claude Opus agents for transcription B and the blind check). No person has checked the images.

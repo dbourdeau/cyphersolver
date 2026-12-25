@@ -1,4 +1,4 @@
-"""key_test.py TRANSCRIPTION.tsv [train_prefixes]
+"""key_test.py [TRANSCRIPTION.tsv] [train_prefixes]   (default: transcription/transcription_A.tsv, lines 229.01-229.08)
 Step 1: derive a sign->letters key from the clerk's interlinear on the TRAIN lines only (equal-length word pairs),
         write it to key_train.tsv and print its sha256 (freeze).
 Step 2: decode every TEST line word by word with that frozen key and compare with the clerk's interlinear.
@@ -6,8 +6,9 @@ Sign normalisation fixed in advance: b->6, 9->g (judged one sign on the image); 
 """
 import os as _os; _os.chdir(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..'))
 import sys, re, hashlib, unicodedata, collections
-TR = sys.argv[1]
-TRAIN = tuple((sys.argv[2] if len(sys.argv) > 2 else '229.01,229.02,229.03,229.04,229.05,229.06,229.07,229.08').split(','))
+ARGS = [a for a in sys.argv[1:] if not a.startswith('--')]
+TR = ARGS[0] if ARGS else 'transcription/transcription_A.tsv'
+TRAIN = tuple((ARGS[1] if len(ARGS) > 1 else '229.01,229.02,229.03,229.04,229.05,229.06,229.07,229.08').split(','))
 ABBR = {'rd': 'vre', 'sq': 'exce'}          # cipher abbreviations: vo(stre) ex(cellence)
 
 def norm_c(w):

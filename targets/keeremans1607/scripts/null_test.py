@@ -1,4 +1,4 @@
-"""null_test.py TRANSCRIPTION.tsv: score the frozen key_train.tsv against random same-length clerk words (200 shuffles)."""
+"""null_test.py [TRANSCRIPTION.tsv] (default transcription/transcription_A.tsv): score the frozen key_train.tsv against random same-length clerk words (200 shuffles)."""
 import os as _os; _os.chdir(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..'))
 import random,re,sys,unicodedata
 def norm_c(w): return re.sub(r'\(\?\)','',w).replace('b','6').replace('9','g').strip(',.=')
@@ -8,7 +8,7 @@ K={}
 for l in open('verification/key_train.tsv'):
     s,v=l.rstrip('\n').split('\t'); K[s]={x.split(':')[0] for x in v.split()}
 rows=[]
-for ln in open(sys.argv[1],encoding='utf-8'):
+for ln in open(sys.argv[1] if len(sys.argv) > 1 else 'transcription/transcription_A.tsv',encoding='utf-8'):
     if ln.startswith('#') or not ln.strip(): continue
     lid,c,p=ln.rstrip('\n').split('\t'); c=re.sub(r'\[[^\]]*\]',' ',c); p=p.split('|')[0]
     rows.append((lid,[norm_c(x) for x in c.split() if norm_c(x)],[norm_p(x) for x in p.split() if norm_p(x)]))
