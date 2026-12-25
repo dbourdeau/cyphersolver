@@ -35,7 +35,7 @@ The glosses are French and the key is written in German where the code was first
 
 These folders are open pull requests and are not changed here.
 
-- **`moermann1725b` (Wien 154).** 55 of its 99 probable words rest on 413, 456, 523, 672, 673, 880 or 1152, which now have glosses: about 760 of 835 cipher words sure (0.910) instead of 705 (0.844). One open number gets a value: 1 August 1725, "dem kaiserlich ‹772› {ministerio} nichts zumelden".
+- **`moermann1725b` (Wien 154).** 59 of its 100 probable words rest on 180, 188, 413, 456, 523, 672, 673, 880 or 1152, which now have glosses. Re-run in #3970: 763 of 835 cipher words sure (0.913), was 704 (0.843); the first count of 705 was one word too high. One open number gets a value: 1 August 1725, "dem kaiserlich ‹772› {ministerio} nichts zumelden".
 - **`moermann1725` (Wien 153), 4 April 1725.** Four open places close: "all seine **Negotiation** sowohl wegen des Heurats als sonsten sich zerschlagen habe" (Ripperda); "keine **Negotiation** daraus mache", where the sense is less plain; and 673 twice, "**Ihro Drl.** der Kurprinz" and "auf **Ihro Drl.** des Herzogs Printzen", where the draft has a cancelled 556, *Ferdinand*. *Eugeni* is no longer a guess (5 places).
 - **`moermann1720` (Wien 137).** 587 437 167 72 265 20 77 60 is *General-com-mi-s-ar-i-u-s*; "das spannische [785]" suits *ministerium*.
 - **`moermann1720b` (Wien 151).** Nothing: 386, 1065 and 1083 do not occur on these pages.
