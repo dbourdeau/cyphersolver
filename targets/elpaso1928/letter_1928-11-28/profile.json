@@ -1,0 +1,197 @@
+{
+ "schema_version": 1,
+ "target": "elpaso1928/letter_1928-11-28",
+ "title": "A letter of 28 November 1928 in numbers, from the same kind of hand as elpaso1928 (CEHM-Carso DCXXI.17.1718.2) (addition to elpaso1928)",
+ "documents": [
+  {
+   "id": "DCXXI.17.1718.2",
+   "read": "read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.17.1718.2, page 1",
+   "date": "28 November 1928",
+   "year": 1928,
+   "country": "Mexico",
+   "route": "unnamed (page 1 only) -> unnamed friend",
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "partial": true,
+    "source": "Notes of the time on the page (glosses.tsv)."
+   },
+   "length": {
+    "tokens": 870,
+    "distinct": 26,
+    "unit": "symbols",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/17/1718/2/DCXXI.17.1718.2.0001.jpg",
+    "image_quality": "good",
+    "notes": "A second agent copied the page again, blind: the same signs, except eight pairs of numbers typed without a space, which one copy splits; the copy used here splits them."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One number for each letter, in a mixed order (key.tsv), from 1 to 26; 22 and 24 do not occur.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "during attempt",
+   "used": true,
+   "where": "Notes of the time on the pages give the clear of some or all cipher words. No published reading found in this repository, its pull requests or issues on 25 Dec 2026. HCPortal and Narváez's book of 2019 were not checked."
+  },
+  "inputs": [
+   "images",
+   "crib"
+  ],
+  "attack": "crib",
+  "human_role": "Brice Dudout asked for the work. No person has checked the transcription or the reading.",
+  "tools": [
+   "Python scripts in this folder"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6), agents run by Brice Dudout"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "The cipher runs of page 1 copied by agents without the key. A second agent copied the page again, blind: the same signs, except eight pairs of numbers typed without a space, which one copy splits; the copy used here splits them.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching",
+    "manual reconstruction"
+   ],
+   "what": "The key was worked out on the first paragraphs (p1.001 to p1.101), with BUSTOS and a few letters in red pencil under the first words as a start, then hashed. The key of [elpaso1928](../NOTES.md) does not fit.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "prediction",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Applied once to the last paragraph (p1.102 to p1.188, 361 signs), not decoded before: -3.12 per letter triple against -4.965 for the best of 200 shuffled keys, 80 of 85 words clean (0.941), 81 with `\"i` read as 21. Pass. The whole page: 181 of 189 (0.957).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The key was worked out on the first paragraphs (p1.001 to p1.101), with BUSTOS and a few letters in red pencil under the first words as a start, then hashed. The key of [elpaso1928](../NOTES.md) does not fit.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.957,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "181 clean cipher words of 189 (scripts/decrypt.py)",
+  "verification": [
+   "matched control",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-25",
+   "verdict": "pass",
+   "notes": "Applied once to the last paragraph (p1.102 to p1.188, 361 signs), not decoded before: -3.12 per letter triple against -4.965 for the best of 200 shuffled keys, 80 of 85 words clean (0.941), 81 with `\"i` read as 21. Pass. The whole page: 181 of 189 (0.957)."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "The unknown hands that wrote the clear of cipher words on the pages; a few letters in red pencil gave the start of the key.",
+    "date": "1928"
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "Catalogue entry 1445 and the sweep of 28 Oct 2026 point to the fonds.",
+    "date": "2026-10-28"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "The cipher runs, with Claude agents.",
+    "date": "2026-12-25"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "The key rebuilt and the letters decoded, with Claude agents.",
+    "date": "2026-12-25"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Later pages of DCXXI.17.1718.2",
+    "blocker": "workable",
+    "detail": "Only page 1 was seen; it ends in mid-sentence."
+   },
+   {
+    "item": "sartuntun",
+    "blocker": "workable",
+    "detail": "A name not recognised; it occurs in both letters."
+   }
+  ],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "DCXXI.17.1718.2",
+    "label": "DCXXI.17.1718.2, 28 November 1928",
+    "transcription": "transcription.txt",
+    "decryption": "texts/DCXXI.17.1718.2_decryption.txt",
+    "reading": "texts/DCXXI.17.1718.2_reading.md",
+    "translation": "texts/DCXXI.17.1718.2_translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.957,
+    "cipher_words": 189,
+    "holes": 8,
+    "cipher_markup": "⟦⟧",
+    "summary": "A committee is to be named under a person of strong moral standing; everything is to be spread along the border, near Columbus, El Paso, Ojinaga, Piedras Negras and Brownsville; people are ready in Chihuahua, Durango and Coahuila; General Sartuntun is there and General Galindo comes this week; a meeting is to settle something formal.",
+    "note": "181 of 189 cipher words clean; 180 with the key as it was before the test. Page 1 only. Clear of the time on the page."
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked. No reading_review: it is for the reviewer."
+ }
+}
