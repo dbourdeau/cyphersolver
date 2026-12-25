@@ -6,6 +6,7 @@ Counts are written right/left (right-hand branches, then left-hand branches) unl
 ## Words written in trees
 - **BnF Arabe 4609 f. 93** (btv1b525180387, view 184). Volume: Rasulid chronicle and almanac, dated 845 H (1441); the note stands on a page left empty and may be later.
   Heading: معرفة قلم المشجر من هذه البيتين من حروف ابجد. Verse 2: كل فرع بلفظة عن يمين / والذي بالشمال منها بحرف. One word of verse 1 (اثبتوا ال[...] للمشجر اصلا) uncertain: الناس ("people have set down a basis for the tree script") looks likeliest on the image, الساق ("the trunk") was the first idea.
+  Settled 25 Dec 2026 by Arabe 2675 f. 47v, where the same couplet is clear (it opens with the singular اثبت, 4609 with the plural اثبتوا): اثبت الناس للمشجر اصلا / واستمروا باصطلاح وعرف // كل فرع بلفظة عن يمين / والذي بالشمال منها بحرف. A web search for the couplet found no print.
   محمد 3/3 2/1 3/3 0/4; ابراهيم 0/1 0/2 5/2 0/1 1/1 2/3 3/3; قلم 5/1 3/2 3/3; المشجر 0/1 3/2 3/3 5/3 0/3 5/2. Left = place in the abjad word; right = number of the word less one. 20 of 20 fit.
 - **Gotha, Ms. orient. A 2758 f. 120v**: 16 trees, LJS 51 rule. See `research/gotha_a2758/README.md`. One count only: a second, blind count was tried on 25 Dec 2026 and stopped by the library's bot check.
 - **BnF Arabe 3048 ff. 63r, 64r** (btv1b108844973, views 66-67), 1 July 1785: 43 trees; left = units/tens/hundreds, right = digit; 14 read: ten = hasaluban dhakar, four = azraq. See `targets/arabe3048/`.
@@ -25,7 +26,9 @@ Counts are written right/left (right-hand branches, then left-hand branches) unl
 | Arabe 2682 f. 120v (btv1b108843750 v. 123) | copy of 862 H (1457-58); undated marginal note | Dioscorides | groups ayqagh...; branches = digit, foot bars = rank |
 | Arabe 2686 v. 187 (btv1b10884405g) | 16th c. | Dioscorides | same; "all these scripts are like the Indian (digits)" |
 | Arabe 2703 ff. 15r, 15v, 47v (btv1b10884388r v. 18, 19, 51) | 16th c. | Dioscorides; Plato ("al-Farabi wrote with it"); al-Sabti | see `targets/arabe2703/NOTES.md`: number tree; abjad words numbered, about 10 of 28 agree; LJS 51 rule, 26 of 28 in a blind count |
-| Arabe 2340 f. 194v (btv1b11002259f v. 198) | 16th c., parts later | none | "the tree script is of two kinds": abjad order; ayqagh order, upside down. Names a way of the Kufans and one of the Egyptians |
+| Arabe 2340 f. 194v (btv1b11002259f v. 198) | 16th c., parts later | none | "the tree script is of two kinds": abjad order (not counted in full; most fit the LJS 51 rule, slips such as h 2/2); ayqagh order, upside down, complete, digit/rank as in 6683 up to z-emphatic 9/3, slips at k and t, h a blot, w upright (one count). Names a way of the Kufans and one of the Egyptians |
+| Arabe 6683 v. 178 (btv1b525228785) | Rabi' II 1025 (Apr-May 1616) | as Arabe 2340 | same passage of al-Jildaki's Durrat al-ghawwas; abjad order (not counted in full; most trees fit the LJS 51 rule, some do not, e.g. q; some redrawn or mended in black); second alphabet, ayqagh order, upside down, cut short: 16 letters, trees under the first ten only: a 1/1 y 1/2 q 1/3 gh 1/4 b 2/1 k 2/2 r 2/3 j 3/1 l 3/2 sh 3/3 = digit/rank, the rule of Arabe 3048 (two counts agree). Author and date: BnF catalogue. Three trees in the margin |
+| Arabe 2675 f. 47v (btv1b11002464c v. 50) | colophon f. 58r (v. 60): 1 Muharram 1005 (Aug. 1596), copyist Muhammad b. al-Shaykh Muhammad al-Mu'min al-Bahnasi. It closes a separate one-page text, with ten leaves between it and the table; the hand looks alike, so the date probably covers the table, not certainly | none | the couplet of Arabe 4609 over 28 letters in abjad order. Right = abjad word counted from 0, left = place in it: a 0/1 ... d 0/4, h 1/1 ... gh 7/3. 28 of 28 fit; a second, blind count gave the same (d-emphatic has a blot at the lower left) |
 | Arabe 2676 v. 246, 247, 264 (btv1b52517570v) | 17th c.; alphabets added later | none; Plato ("ciphers are written with it"); Dioscorides | not counted |
 | Arabe 2714 f. 92v, f. 95r (two) (btv1b110016746 v. 96, 98) | 17th c. | none; probably "Greek" | irregular, no rule found |
 | Arabe 2726 f. 26v, f. 81 (btv1b11001900n v. 28, 82) | 17th c. | none; Dioscorides | a-b-t order, irregular; abjad order with foot bar, irregular counts |
@@ -37,7 +40,7 @@ Counts are written right/left (right-hand branches, then left-hand branches) unl
 | Leiden Or. 14.482 | 1896; not seen | - | catalogue mention |
 
 Also a catalogue mention only: Berlin, Sachau 163 ff. 58r-71v (1824, Syriac/Garshuni volume).
-Scope: a picture detector run on 398,072 stored page images of the BnF's Arabic manuscripts by 25 Dec 2026. It looks for rows of trees and missed at least one known page, so a miss is possible. No other library was searched this way.
+Scope: a picture detector run on 398,072 stored page images of the BnF's Arabic manuscripts by 25 Dec 2026. It looks for rows of trees and missed at least one known page; Arabe 2675 and 6683 were found on its finished second pass and added last, so a miss is possible. No other library was searched this way.
 
 ## Two corrections to earlier notes
 - Arabe 2340: the line at the foot of f. 194v, "this script is the origin of the language of the Rum, and with it the Christians recite the Gospel", runs on to f. 195r and introduces the next alphabet there. It is **not** about the trees.
