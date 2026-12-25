@@ -1,28 +1,156 @@
 {
+ "strict": "only words the key gives as they stand",
+ "read": "the folder convention: strict + signs settled on the photograph + code words with a new ending + one-digit slips (README rule)",
  "documents": {
-  "reading_R8374.md": {
+  "R8374": {
    "cipher_words": 60,
+   "strict_read": 53,
+   "strict_share": 0.883,
    "read": 58,
    "holes": 2,
-   "share": 0.967
+   "share": 0.967,
+   "by_class": {
+    "key": 53,
+    "image": 0,
+    "ending": 5,
+    "digit": 0,
+    "open": 2
+   }
   },
-  "reading_R8376.md": {
+  "R8375": {
+   "cipher_words": 241,
+   "strict_read": 215,
+   "strict_share": 0.892,
+   "read": 229,
+   "holes": 12,
+   "share": 0.95,
+   "by_class": {
+    "key": 215,
+    "image": 9,
+    "ending": 3,
+    "digit": 2,
+    "open": 12
+   }
+  },
+  "R8376": {
    "cipher_words": 58,
-   "read": 51,
-   "holes": 7,
-   "share": 0.879
+   "strict_read": 50,
+   "strict_share": 0.862,
+   "read": 52,
+   "holes": 6,
+   "share": 0.897,
+   "by_class": {
+    "key": 50,
+    "image": 0,
+    "ending": 0,
+    "digit": 2,
+    "open": 6
+   }
   },
-  "reading_R8380.md": {
-   "cipher_words": 100,
-   "read": 92,
-   "holes": 8,
-   "share": 0.92
+  "R8377": {
+   "cipher_words": 315,
+   "strict_read": 289,
+   "strict_share": 0.917,
+   "read": 308,
+   "holes": 7,
+   "share": 0.978,
+   "by_class": {
+    "key": 289,
+    "image": 9,
+    "ending": 7,
+    "digit": 3,
+    "open": 7
+   }
+  },
+  "R8378": {
+   "cipher_words": 436,
+   "strict_read": 386,
+   "strict_share": 0.885,
+   "read": 412,
+   "holes": 24,
+   "share": 0.945,
+   "by_class": {
+    "key": 386,
+    "image": 10,
+    "ending": 13,
+    "digit": 3,
+    "open": 24
+   }
+  },
+  "R8379": {
+   "cipher_words": 571,
+   "strict_read": 511,
+   "strict_share": 0.895,
+   "read": 541,
+   "holes": 30,
+   "share": 0.947,
+   "by_class": {
+    "key": 511,
+    "image": 5,
+    "ending": 21,
+    "digit": 4,
+    "open": 30
+   }
+  },
+  "R8380": {
+   "cipher_words": 101,
+   "strict_read": 88,
+   "strict_share": 0.871,
+   "read": 97,
+   "holes": 4,
+   "share": 0.96,
+   "by_class": {
+    "key": 88,
+    "image": 4,
+    "ending": 2,
+    "digit": 3,
+    "open": 4
+   }
+  },
+  "R8381": {
+   "cipher_words": 141,
+   "strict_read": 128,
+   "strict_share": 0.908,
+   "read": 137,
+   "holes": 4,
+   "share": 0.972,
+   "by_class": {
+    "key": 128,
+    "image": 0,
+    "ending": 2,
+    "digit": 7,
+    "open": 4
+   }
+  },
+  "R8382": {
+   "cipher_words": 185,
+   "strict_read": 161,
+   "strict_share": 0.87,
+   "read": 173,
+   "holes": 12,
+   "share": 0.935,
+   "by_class": {
+    "key": 161,
+    "image": 6,
+    "ending": 3,
+    "digit": 3,
+    "open": 12
+   }
   }
  },
  "all": {
-  "cipher_words": 218,
-  "read": 201,
-  "holes": 17,
-  "share": 0.922
+  "cipher_words": 2108,
+  "strict_read": 1881,
+  "read": 2007,
+  "holes": 101,
+  "strict_share": 0.892,
+  "share": 0.952,
+  "by_class": {
+   "key": 1881,
+   "image": 43,
+   "ending": 56,
+   "digit": 27,
+   "open": 101
+  }
  }
 }

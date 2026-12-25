@@ -1,17 +1,19 @@
-# R8374 (DECODE "Add-MS-20681_2", one page, undated): reading, one manuscript line per line with the transcription's line numbers (L02-L15). Plain words = the key sheet R8371 unchanged; [?word] = a word resting on a doubtful group, a value graded probable, or a reader's guess; [...] = one unread word; {+x} = a letter the reader supplied or changed; code words that the clerk gave a new ending (QUESTO + a = questa) are read. No clear text on this page.
+# R8374 (DECODE "Add-MS-20681_2", f. 3r, undated; the text runs on into R8375): reading, one manuscript line per line, with the line numbers of transcription_R8374.txt. Plain words = the key sheet R8371 (a code word that takes a new ending from the letter group after it is printed plain and listed below); {+x} inside a word = a one-digit slip of the clerk corrected by the repository's rule (listed); [?word] and [...] = holes ([... 3] = three words); { } = clear text of the letter, not counted. Capitals, accents, apostrophes and stops are editorial; à, ànno = ha, hanno; v is printed for the key's u.
 L02 Sicuramente il Principe di Galles
 L03 è aiutato validamente al Spagnuoli;
-L04 se lo sarà al Francesi: non ci
-L05 giurarei. Chi a mai capi-
-L06 -to la [?cond{+o}tta] di questa nazione.
+L04 se lo sarà al Francesi, non ci
+L05 giurarei. Chi à mai capi-
+L06 -to la [?cond{+o}tta] di questa nazione?
 L07 Questa notizia tenetela
-L08 in sommo segreto. Paolucci
-L09 e Stoppani fremono
-L10 di dovere partire;
+L08 in sommo segreto. Pao-
+L09 -lucci e Stoppani fre-
+L10 -mono di dovere partire;
 L11 dice il primo che doppo tanti
 L12 anni di [?Nunziatura],
 L13 non dovere rivedere la
 L14 Regina, partire alla sordina
-L15 pare così stravagante.
+L15 pare cosa stravagante.
 
-# Notes: L02 opens with the key's "principio di capitolo" group (404), so the page starts a new paragraph, not necessarily the letter. "al Spagnuoli", "al Francesi" as the cipher gives them (al + code word; "alli" would need another group). L05-L06: the groups "c a p i | to la con d t ta" are read "capito la cond{+o}tta" ("who has ever understood the conduct of this nation"), word division by the cold check of 11 Dec 2026 (the first package read "capitola con detta"); "condotta" lacks one o group (a slip of the clerk) and is a hole; the line has a group written over another (12, settled as written). "Nunziatura" = NUNZIO (5206, last digit in the fold of the key sheet, so probable) + a t u r a. "Primo" = PRIMA (5238) + o; "tanti" = TANTO (5063) + i.
+# Code words with a new ending: L06 questa; L07 Questa; L11 primo; L11 tanti; L15 cosa.
+# Holes: L06 [?cond{+o}tta]; L12 [?Nunziatura].
+# Notes: No clear text on this page. L02 opens with the key's new-paragraph group (404), so the page starts a paragraph, not necessarily the letter. "al Spagnuoli", "al Francesi" as the cipher gives them. The clerk writes condtta here and again in R8375 L31, so it may be an abbreviation rather than a slip. Nunziatura = NUNZIO (5206, last digit in the fold of the key sheet) + a t u r a. L15 was read "così stravagante" in the first version of this file; the cipher has COSÌ + a before "stravagante", the same groups that give "cosa farei" in R8375 L45: "pare cosa stravagante".
