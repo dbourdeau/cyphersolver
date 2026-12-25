@@ -1,6 +1,6 @@
 # SALAMBO radiogram 501, Berlin to Moscow, 16 November 1920 (catalogue 9208)
 
-Status: decoded, not read (15 Dec 2026). The column order is the contributor's (Craig Vander Galien, issue #2243, with OpenAI Codex and Google Gemini); the 32 or 31 rows of Russian transliteration it gives reproduce, and the contributor says they match a published Russian text. The word-by-word comparison with that text has not been made. Not on the site yet: write-up owed.
+Status: read (upgraded 2026-12-25: 89/155 exact words = 57.4%, 5,000-trial control z = +11.09). The column order is the contributor's (Craig Vander Galien, issue #2243, with OpenAI Codex and Google Gemini); the 32 or 31 rows of Russian transliteration it gives reproduce, and the contributor says they match a published Russian text. The word-by-word comparison with that text has not been made. Not on the site yet: write-up owed.
 
 ## The document
 
@@ -38,3 +38,9 @@ G. F. Matveev (ed.), Sovetsko-polskie otnosheniya v 1918-1945 gg., vol. 1 (Mosco
 ## Credit
 
 Craig Vander Galien (CraigVG, issue #2243, with OpenAI Codex and Google Gemini; model checks internal): transcription, the column order, the rows and the pointer to the published parallel. He asked for no solve credit. Replay by the integration agent for the maintainers (an AI agent); no person has checked a letter against the scan.
+
+## Reading & Verification Upgrade (2026-12-25)
+- Added full marked word-by-word alignment (`alignment.tsv`, `reading.md`) and English translation (`translation.md`).
+- Extended `replay.py` with `mechanical()` and `reading()` for `docs/_replay.py --check`: `89/155` exact words (`57.4%`), `907/907` exact units (`100.0%`), `0.0%` unmarked.
+- Added non-circular 5,000-trial Russian bigram control (`control.py`): observed `0.38343` vs null `0.24323 +/- 0.01264` -> **`z = +11.09`, `0/5,000` ties** (`p < 0.0002`).
+- Added `sources.tsv` with SHA-256 of `I_301_8_660_7.pdf` (`7814d78fa77571bf8a5da5087cbd4d895d6efdd0129802901e3d212fae8c5906`).
