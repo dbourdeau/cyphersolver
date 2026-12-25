@@ -1,5 +1,6 @@
 {
  "keys": [
+  {"id": "k-roncho1546-glosses", "label": "Five-letter exchange of de Roncho's Vellus aureum, from the glosses in SLUB Mscr.Dresd.App.1599", "kind": "archive key", "by": "An unnamed glossator of the volume (spelled out in red on f. 144v)", "year": null, "note": "a/p, e/q, i/r, o/s, u/t exchanged both ways, the other letters unchanged; the author calls the method 'regula Ziruph hebraica'. targets/roncho1546/key.tsv."},
   {"id": "k-ubermann1558", "label": "Barber surgeons’ sign alphabet, Heidelberg Cod. Pal. germ. 541, 556, 755", "kind": "rebuilt here", "by": "Tarruck Wheeler (with Claude Opus 5.6)", "year": 1558, "note": "23 signs, one for each letter, and a second alphabet from a 3 by 3 grid with dots. targets/ubermann1558/key.tsv."},
   {"id": "k-shiba1900", "label": "Kana table of the Japanese military attaché at Peking, 1900: the iroha in columns of ten", "kind": "rebuilt here", "by": "Andrew Sabo (with Claude)", "year": 1900, "note": "Two figures for one kana, 69 signs from 02 to 88, 60 ends the message; 48 signs occur, 21 come from the rule only. targets/shiba1900/key.tsv."},
   {"id": "k-wuerttemberg-batz1801", "label": "Württemberg diplomatic table filed with the Batz instruction, in use 1801", "kind": "archive key", "by": "Stuttgart chancery; copied in full by Brice Dudout", "year": 1801, "note": "HStA Stuttgart A 16 a Bü 402, images 12-25: code words of one and two letters, numbers 1-205 for letters and nulls, codes of three letters for names. targets/normann1801/key.tsv."},
@@ -10218,6 +10219,7 @@
   }
  ],
  "links": [
+  {"key": "k-roncho1546-glosses", "target": "roncho1546", "how": "read unchanged", "note": "The glosses decipher ff. 144v, 151r and 154r; the same key, unchanged, reads the unglossed f. 154v. 37 of 38 cipher words."},
   {"key": "k-ubermann1558", "target": "ubermann1558", "how": "rebuilt from", "note": "Key recovered from two words written in clear and three printed headings; 281 of 284 hidden words in three books."},
   {"key": "k-swet1921", "target": "swet1921no272", "how": "read unchanged", "note": "Table and column order 090b unchanged; 13 of 17 cipher words."},
   {"key": "k-shiba1900", "target": "shiba1900", "how": "rebuilt from", "note": "Key recovered from the ciphertext of the two telegrams alone; 58 of 60 cipher words."},
