@@ -10021,6 +10021,14 @@
    "note": "13 sign values (a c d e i l m n o s t u from the cipher words and the clear Latin of the four recipes on f. 101v; r from the front-flyleaf alphabet); one sign, SH, has no value (PRs #2594, #2631). targets/wellcome105/key.tsv."
   },
   {
+   "id": "k-wellcome563",
+   "label": "Wellcome MS.563 book list: vowels as signs with 1-5 cross-strokes (a e i o u)",
+   "kind": "rebuilt here",
+   "by": "cyphersolver (hunt of 24 Dec 2026, Claude)",
+   "year": null,
+   "note": "Five vowel signs, one to five cross-strokes for a e i o u; consonants clear. Recovered from the first entry, Arnaldo Villa noua. targets/wellcome563/key.tsv."
+  },
+  {
    "id": "k-wellcome105-flyleaf",
    "label": "Wellcome MS.105 front flyleaf: the scribe's sign alphabet a-u, x (flyleaf.tsv)",
    "kind": "contemporary key",
@@ -17042,6 +17050,12 @@
    "note": "46 of 67 cipher words exact; the reading changes 27 letters in 21 words, all marked"
   },
   {
+   "key": "k-wellcome563",
+   "target": "wellcome563",
+   "how": "rebuilt from",
+   "note": "9 of 14 cipher words with nothing supplied; five words illegible"
+  },
+  {
    "key": "k-wellcome105",
    "target": "wellcome105",
    "how": "rebuilt from",
@@ -20358,6 +20372,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-wellcome105"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-wellcome563"
   },
   {
    "source": "s-cyphersolver",
