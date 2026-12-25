@@ -69,7 +69,7 @@ controls (6 right, the threshold). Details and limits: [`sign_board/RESULT.md`](
 ## Search and prior work
 No earlier reading found in this repository (files, issues and pull requests searched on 24 Dec 2026), nor in three
 web searches by the first pass. **Not seen:** G. Delassault (ed.), *Choix de lettres inédites de Louis-Isaac Le Maistre de Sacy
-(1650-1683)* (Paris, Nizet, 1959), the first place to look; Sacy, *Lettres chrétiennes et spirituelles* (1690), the editions of the
+(1650-1683)* (Paris, Nizet, 1959), the first place to look. Andrew Beling reports (PR #3676, 25 Dec 2026) from the search extracts of the Internet Archive that it prints the letter with the key and names Passart, Perdreau and Chamillard in the notes; the pages themselves are not seen; Sacy, *Lettres chrétiennes et spirituelles* (1690), the editions of the
 letters of Angélique de Saint-Jean and of Arnauld, and the work of the Société des Amis de Port-Royal. Specialists
 may well know these letters and names.
 

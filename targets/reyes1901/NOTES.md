@@ -18,7 +18,7 @@ Reyes, Minister of War, has the political opposition of Nuevo León watched. He 
 
 ## Keys and evidence
 
-**1. Key of 16965 and 16967** (Brice Dudout, PR #3337, 22 December 2026). Tens 1, 2, 3: a to j; 4, 5, 6: k to r; 7, 8, 9: s to z; units in the order 3 4 9 8 7 5 1 6 2 0. It was first filed as "test failed", because it does not open 16992. That letter is in another key, and two pieces with clear text prove the table (found by Tarruck Wheeler, issue #3623; both read on the scan in the review):
+**1. Key of 16965 and 16967** (Brice Dudout, PR #3337, 22 December 2026). Tens 1, 2, 3: a to j; 4, 5, 6: k to r; 7, 8, 9: s to z; units in the order 3 4 9 8 7 5 1 6 2 0. It was first filed as "test failed", because it does not open 16992. That letter is in another key, and two pieces with clear text prove the table (found by Tarruck Wheeler, issue #3623; both read on the scan in the review; the letter with the third key, DLI-1.33.16373, had already been recorded by this project's sweep of 22 December, `research/hunt_2026-12-22/cehm/README.md`, which used it on DLI.33.6589.1):
 - [DLI.34.6602.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/34/6602/1/DLI.34.6602.1.0001.jpg), Terán to Reyes, 15 March 1901, with *Lampazos, Treviño, Garza Ayala* in pencil above the numbers: 25 of 25 numbers as in the table.
 - [DLI.34.6622.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/34/6622/1/DLI.34.6622.1.0001.jpg), Terán's telegram of 12 April 1901, with the text typed below: "Fueron declarados bien presos, Naranjo y cuatro de sus socios." *Naranjo* is 47 13 40 23 47 10 61. Some figures are faint.
 

@@ -27,7 +27,7 @@ Catalogue 4533 and 4534 look like the same book with other page numbers. For 453
 ## Transcription doubts
 
 - 5848 (or 5840, 6848), 1502 (or 1508), 23501 (or 25501), 2537 (or 2567) - read: the first figure group of each; checked: decode (image not seen by the project); the four entries fit the sentence.
-- 13658 (or 17658) - read: 13658; checked: decode (image not seen by the project); *Localisado* does not fit well, 13650 is *Local*.
+- 13658 (or 17658) - read: 13658; checked: decode (image not seen by the project); *Localisado* does not fit well, 13650 is *Local*. On 25 December 2026 the contributor read it again on an enhanced image as 13655, *Localidade*, after "aquela" (issue #3722: "sigo aquela localidade averiguar"); not yet compared with the book here, so the count is unchanged.
 
 ## Remaining gaps
 
