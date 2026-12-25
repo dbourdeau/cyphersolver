@@ -82,7 +82,7 @@
   ],
   "sessions": 2,
   "first_date": "2026-09-21",
-  "last_date": "2026-11-12"
+  "last_date": "2026-12-24"
  },
  "solution": [
   {
@@ -200,6 +200,17 @@
    "kind": "verification",
    "what": "Decrypt audit, repair: reading.md is Brackx's reading and was not marked; its header now says that it is not the unedited output of the key, names brackx/decode_tvd_r5.txt as that output and lists the departures (C3 viennent for decoded vuiennent, C5 ritailles for ritailes, C4 ny for ni). The page sentence quoting block C now gives the key's forms. v2_score hole rate 0.268, unchanged.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "crib",
+   "technique": [
+    "contextual inference",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Dudout, with Claude agents: f. 60v C2, C3 and C5 solved in part by correcting two firm values of key r5 (7 = c, not t; y = de, not v) and adding tentative ones (qx = b, + = a, Ob = c, ag = m, lp = est): prouffict, d'accumul-, deuiennent, charitables, este aux aultres (dudout/RESULTS.md, dudout/key_r6.tsv). Protocol hashed after the values were found and before scoring; not a held-out test. 5,000 random value sets: none reaches the proposal; 'charitables' is the only word of 5,057 that fits. Two proposed values (4o = g, tri = dit) failed the test and were dropped. Strict read share of dudout/reading_r6.md 0.576 (49 words, 36 holes) against 0.548. Block C not seen on an image.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -255,14 +266,14 @@
     "detail": "swallowed by the binding; needs the page opened flat"
    },
    {
-    "item": "f. 60v C2, C4, C5 unread groups: Beling's cribs from the outer gloss (11 Nov 2026) give tentative +o z, Ob r, lp ost, but C2 'u l', C4 'e r o' and C5 't h ?' do not meet the gloss as read",
+    "item": "f. 60v C4 'e r o +o a r d', the two zb signs before 'charitables', C6 'o u e r des'; C2 and C5 are read with tentative values (24 Dec 2026, dudout/RESULTS.md)",
     "blocker": "open-codes",
-    "detail": "open work, not only an image limit: the cribs exist and the decode does not yet meet them; next is a re-reading of gloss lines 4-8 (soft at Gallica's native resolution; a sharper image from the BnF would help) together with a re-look at the signs of those three stretches"
+    "detail": "open work: re-read lines 4-9 of the outer gloss on the image for d'accumuler, deviennent, charitables, este aux aultres; look again at three signs of f. 60r (A2 no. 4, B2 after Comme, end of A3)"
    },
    {
     "item": "16 sign tokens of 15 labels without a value, and 12 tokens on tentative values (11 labels)",
     "blocker": "too-short",
-    "detail": "each open label occurs once (zb twice) and each tentative value rests on one context; 272 signs give no second occurrence to test them"
+    "detail": "each open label occurs once (zb twice) and each tentative value rests on one context; 272 signs give no second occurrence to test them; with key r6 (24 Dec 2026): 13 open and 17 tentative of 258"
    }
   ],
   "notes": "Key recovered by Michael Brackx from the marginal decipherment of the time; text read in part (block A a full clause, block C a sentence with holes, block B fragments). No held-out test is possible: the key used all three glosses.",
@@ -286,6 +297,12 @@
     "note": "Brackx's transcription checked sign by sign on the images; Charrière II searched; f. 60v gaps retried against the gloss (with AI agents)",
     "date": "2026-11-11",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/423"
+   },
+   {
+    "who": "dudout",
+    "role": "key corrected",
+    "note": "key r6: 7 = c and y = de corrected, five tentative values added on f. 60v (with Claude agents)",
+    "date": "2026-12-24"
    }
   ],
   "provenance": "contributed",
