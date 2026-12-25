@@ -1,4 +1,4 @@
-# Values shown by letter A and its clear text alone (numbers that occur in A); used only to decode the other letter.
+# Values shown by letter A and its clear text alone (numbers that occur in A); the evidence for derive_letters.py. The words here are the clear text's; decode.py takes the words from key.tsv.
 section	number	value	basis	places_A	places_B
 switch	19	shift 4	switch	1	1
 switch	21	shift 6	switch	1	1
@@ -97,7 +97,7 @@ letter	105	m	letter	2	0
 letter	106	m	letter, from the test passage of A (after the frozen test)	2	0
 letter	107	p	letter	2	5
 letter	109	p	letter	5	0
-letter	111	o	letter, from the test passage of A (after the frozen test)	1	0
+letter	111	s	letter; all clear copies have tragten, the cipher traghten: 111 is g there, base s	1	0
 letter	112	s	letter, from the test passage of A (after the frozen test)	1	0
 letter	113	u	letter	5	3
 letter	114	u	letter	1	1
