@@ -10207,7 +10207,9 @@
    "by": "Claude (AI model) for Daniel Bourdeau",
    "year": null,
    "note": "31 signs, one letter each, a few letters with two shapes. targets/arabe1224/key.tsv."
-  }
+  },
+  {"id": "k-trevino1879", "label": "Treviño's two-figure telegraph cipher, Monterrey, 1879: three rows of letters", "kind": "rebuilt here", "by": "Brice Dudout, with Claude agents; extended in this project", "year": 1879, "note": "Units 2, 8, 3, 9, 1, 5, 7, 0, 6, 4 give the letters of a row; tens 1, 3, 8 a–j, 2, 4, 7 k–r, 5, 6, 9 s–z. Found by annealing on the telegram of 11 June 1879; 62, 63, 68 added from sibling telegrams with decipherments of the time. targets/trevino1879/key.tsv."},
+  {"id": "k-lozano1908", "label": "Lozano to the 2nd Military Zone, 1908: rows by tens figure (1–3 a–j, 4–6 r and l–q, 7–9 r–z), cells counted 0, 9 … 1", "kind": "rebuilt here", "by": "Brice Dudout (with Claude Opus 5.6 agents); compared with Noriega's table by this project", "year": 1908, "note": "Each letter has three numbers. Noriega's table renumbered gives 76 of its 79 values. targets/lozano1908/key.tsv."}
  ],
  "links": [
   {"key": "k-ubermann1558", "target": "ubermann1558", "how": "rebuilt from", "note": "Key recovered from two words written in clear and three printed headings; 281 of 284 hidden words in three books."},
@@ -17231,7 +17233,10 @@
    "target": "arabe1224",
    "how": "rebuilt from",
    "note": "rebuilt from the names of suras on ff. 240v-241v and the incense list of f. 215v"
-  }
+  },
+  {"key": "k-trevino1879", "target": "trevino1879", "how": "rebuilt from", "note": "Key recovered from the ciphertext of 11 June 1879 alone, then confirmed by four sibling telegrams with decipherments of the time; 96 of 101 cipher words."},
+  {"key": "k-lozano1908", "target": "lozano1908", "how": "rebuilt from", "note": "Key recovered from the ciphertext alone; its held-out test failed (3 of 6 words); 16 of 18 words in the three telegrams counted."},
+  {"key": "k-noriega1908", "target": "lozano1908", "how": "adapted", "note": "Noriega's table, renumbered (rows to other tens figures, cells counted backwards), gives 76 of the 79 values of Lozano's key and 70 = r; verification/sibling_table.py."}
  ],
  "sources": [
   {
@@ -20523,7 +20528,9 @@
   {
    "source": "s-cyphersolver",
    "key": "k-arabe1224"
-  }
+  },
+  {"source": "s-cyphersolver", "key": "k-trevino1879"},
+  {"source": "s-cyphersolver", "key": "k-lozano1908"}
  ],
  "unlinked": {
   "burtsev1900": "A number puzzle: the letters count as Church Slavonic numerals, and there is no key sheet (24 Dec 2026).",
@@ -23044,6 +23051,8 @@
    "key": "k-mazzini-ermengarda",
    "target": "mazzini1870giannelli",
    "note": "does not read the letters (NOTES, Escalation)"
-  }
+  },
+  {"key": "k-trevino1878", "target": "trevino1879", "note": "Treviño and Naranjo's numbers 1–89 of 1878 do not fit the two-figure groups of 1879."},
+  {"key": "k-ballesteros1908", "target": "lozano1908", "note": "Ballesteros's table runs 1-65; Lozano's numbers run 10-98 (67, 69, 70 ...): not the same key."}
  ]
 }
