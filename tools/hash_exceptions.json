@@ -2,6 +2,14 @@
  "note": "Files whose SHA-256 in a hash manifest no longer matches, checked 9 Dec 2026, each with the reason. A manifest is a record of what was frozen: it is not rewritten to fit a later file, and a later deliberate edit is not undone. tools/frozen_attributes.py --verify skips these and fails on any other mismatch.",
  "exceptions": [
   {
+   "manifest": "targets/boreel1672/SHA256SUMS.txt",
+   "file": "targets/boreel1672/profile.json",
+   "sha256": "ca9d027374cdce62ffedfe6acf6706c093311c1e7820481846e977d47b921baa",
+   "kind": "edited-after-hashing",
+   "matches_commit": null,
+   "reason": "reading_review blocks added by the maintainers after PR #3632 was hashed; the contributed version is in the PR head"
+  },
+  {
    "manifest": "targets/diaz1901/SHA256SUMS",
    "file": "targets/diaz1901/NOTES.md",
    "sha256": "5b69ac0c4deb7c71fe2449eeb4cdc589b0f8048535da71767f3f8b75521c8284",
