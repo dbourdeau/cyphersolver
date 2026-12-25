@@ -5,7 +5,7 @@ import re
 HERE = pathlib.Path(__file__).resolve().parent
 
 DIVIDED = False
-POLYPHONY = {}
+POLYPHONY = {"1159": ["gon", "gen"]}
 SOURCES = {
     "key": "key.tsv",
     "transcription": "transcription.txt",

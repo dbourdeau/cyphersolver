@@ -20,13 +20,13 @@
       "pages": 2,
       "plaintext": {
         "location": [
-          "none"
+          "separate folio"
         ],
-        "source": "Completely bare signed two-page spread (zero contemporary interlinear decipherment) with interspersed clear Swedish framing."
+        "source": "Contemporary 1740 Stockholm chancery interlinear Swedish gloss on duplicate spread R0003628_00051 (continuation of gloss50 on image 50); spread R0003628_00054 itself is bare."
       },
       "length": {
         "tokens": 234,
-        "distinct": 113,
+        "distinct": 111,
         "unit": "code groups",
         "measured": true,
         "file": "transcription.txt"
@@ -64,17 +64,17 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
-      "found": "not found",
-      "used": false,
-      "where": "Checked origin/main:targets/hopken1740/ (addendum_image53 covers image 53 only; R0003628_00054 absent) and all GitHub PRs for #2246."
+      "exists": "in archive",
+      "found": "during attempt",
+      "used": true,
+      "where": "Contemporary 1740 Stockholm chancery interlinear Swedish gloss on duplicate spread R0003628_00051 (Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/25), identified during review."
     },
     "inputs": [
       "images",
       "sibling key",
       "cleartext context"
     ],
-    "attack": "sibling key",
+    "attack": "archive decipherment",
     "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed archival decipherment; AI agent downloaded 3200 px Riksarkivet IIIF scan of R0003628_00054, transcribed all 234 groups blindly, applied frozen targets/hopken1740/key_1742.tsv unchanged, verified mechanical replay, and ran the 5,000-trial non-circular control.",
     "models": [
       "Gemini"
@@ -117,59 +117,65 @@
       "technique": [
         "statistical test"
       ],
-      "what": "Verified mechanical replay (docs/_replay.py --check: 87/101 exact, 0.0% unmarked) and 5,000-trial non-circular full-key Swedish bigram+trigram permutation control (seed=17400209): z = +8.502, 0/5,000 exceedances, p = 0.0002.",
+      "what": "Verified contemporary chancery gloss on R0003628_00051, corrected two scan readings (1778, 1432; 1068 confirmed on both scans), incorporated addendum_image53 values (1047=bre, 1383=i) and key_1742.tsv 1159=gen (recount: 95/101 = 94.1% exact, 0.0% unmarked in docs/_replay.py --check), and reran 5,000-trial non-circular control with repository lang/lexicons/sv.json.gz (z = +3.959, 0/5,000, p = 0.0002).",
       "result": "worked"
     }
   ],
   "outcome": {
     "class": "read in part",
     "key": "recovered",
-    "first_break": true,
-    "method": "read with known key",
-    "method_basis": "Applied frozen second-code key (targets/hopken1740/key_1742.tsv) unchanged to bare signed spread R0003628_00054 (225/234 groups = 96.15% mapped, 87/101 words exact in docs/_replay.py, 0.0% unmarked, 5,000-trial control z = +8.502, 0/5,000).",
+    "first_break": false,
+    "method": "read from existing decipherment",
+    "method_basis": "Contemporary 1740 Stockholm chancery Swedish gloss survives on duplicate spread R0003628_00051. Applying targets/hopken1740/key_1742.tsv + addendum_image53 values (1047=bre, 1383=i, 1159=gen) to R0003628_00054 maps 229/234 groups (97.86%) and yields 95/101 exact words (94.1%, 0.0% unmarked in docs/_replay.py --check; recount after review); 5,000-trial repository sv.json.gz control z = +3.959 (0/5,000).",
     "key_file": "key.tsv",
     "contribution": [
       "transcription"
     ],
     "credits": [
       {
+        "who": "contemporary",
+        "role": "prior solution",
+        "date": "1740",
+        "note": "Contemporary 1740 Stockholm chancery interlinear Swedish gloss on duplicate spread R0003628_00051 (continuation of gloss50 on image 50)."
+      },
+      {
         "who": "agp1p7",
         "role": "solution",
         "date": "2026-12-25",
-        "note": "Blind transcription of bare signed spread R0003628_00054 (234 groups), Swedish reading, English translation, replay, and 5,000-trial control, with Gemini"
+        "note": "Transcription of R0003628_00054 (234 groups), collation against contemporary gloss R0003628_00051, Swedish reading, English translation, replay, and 5,000-trial repository-lexicon control, with Gemini."
       }
     ],
-    "fraction_read": 0.861386,
+    "fraction_read": 0.940594,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "87 of 101 cipher words (86.1%) exact in docs/_replay.py (14 bracketed holes, 9 open unmapped groups out of 234; 0.0% unmarked).",
+    "fraction_read_source": "95 of 101 cipher words (94.1%) exact in docs/_replay.py --check (6 bracketed holes, 5 open unmapped groups out of 234; 0.0% unmarked; recount after incorporating addendum_image53, 1159=gen, and 2 scan fixes).",
     "verification": [
+      "contemporary decipherment",
       "key confirms",
-      "statistical test",
-      "historical consistency"
+      "statistical test"
     ],
     "validation": {
       "date": "2026-12-25",
-      "model": "5,000-trial full-key Swedish bigram+trigram key-permutation control (control.py)",
+      "model": "5,000-trial full-key Swedish bigram+trigram key-permutation control using repository lang/lexicons/sv.json.gz (control.py)",
       "file": "transcription.txt",
       "tokens": 234,
-      "types": 113,
-      "tokens_per_type": 2.071,
-      "score": -6.572893,
+      "types": 111,
+      "tokens_per_type": 2.108,
+      "score": -7.92968,
       "nulls": {
         "permutation": {
           "n": 5000,
-          "mean": -7.086439,
-          "sd": 0.060406,
-          "max": -6.870644,
-          "z": 8.502,
+          "mean": -9.17887,
+          "sd": 0.315527,
+          "max": -8.153305,
+          "z": 3.959,
           "p": 0.0002
         }
       },
       "verdict": "pass",
-      "notes": "5,000-trial non-circular shuffled-key Swedish bigram+trigram control (seed=17400209, zero target-specific words): z = +8.502, 0/5,000 exceedances, p = 0.0002."
+      "notes": "5,000-trial non-circular shuffled-key control using repository lang/lexicons/sv.json.gz (20156 entries, seed=17400209): z = +3.959, 0/5,000 exceedances, p = 0.0002."
     },
-    "key_evidence": "Frozen second-code key from targets/hopken1740/key_1742.tsv decodes 225/234 groups (96.15%) of bare signed spread R0003628_00054 into continuous Swedish diplomatic prose on the Reis Effendi, a proposed Crimean vice-consul under trade pretext, and delaying the Grand Vizier's letter via France (z = +8.502, 0/5,000).",
+    "key_evidence": "targets/hopken1740/key_1742.tsv + addendum_image53 values decode 229/234 groups (97.86%) of R0003628_00054 into Swedish diplomatic prose matching the contemporary 1740 Stockholm chancery gloss on duplicate spread R0003628_00051 (z = +3.959, 0/5,000 on lang/lexicons/sv.json.gz).",
     "provenance": "contributed",
     "texts": [
       {
@@ -183,10 +189,10 @@
         "language": "sv",
         "state": "read in part",
         "cipher_words": 101,
-        "holes": 14,
-        "read_share": 0.861386,
+        "holes": 6,
+        "read_share": 0.940594,
         "clear_markup": "⟨⟩",
-        "summary": "Höpken and Carlson report that the Reis Effendi holds all authority while the Grand Vizier is inactive, propose sending a reliable Swedish vice-consul to Crimea under trade pretext (as France does) to obtain reliable intelligence, and postpone transmitting the Grand Vizier's letter regarding the concluded Swedish-Ottoman alliance until a safe French route is available."
+        "summary": "Höpken and Carlson report that the Reis Effendi holds all authority while the Grand Vizier is inactive, propose sending a reliable Swedish consul to Crimea under pretext of commerce (as France does) to obtain reliable intelligence, and postpone transmitting the Grand Vizier's letter regarding the concluded Swedish-Ottoman alliance until a safe French route is available."
       }
     ]
   }

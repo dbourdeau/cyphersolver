@@ -1,11 +1,11 @@
 # English Translation — Höpken & Carlson (Pera/Constantinople), 29 January / 9 February 1740, image 00054 (Catalogue #2246)
 
-*Pera in Constantinople, 29 January / 9 February 1740 (`R0003628_00054`, signed by C. F. von Höpken and E. Carlson).*
+*(Clear Swedish framing text in italics; deciphered second-code passages in roman; open-code values confirmed by the contemporary Stockholm chancery gloss on duplicate spread `R0003628_00051` in brackets.)*
 
-> (54L) ... nothing noteworthy passes here. **The Reis Effendi continues to hold all authority, and the Grand Vizier occupies himself with nothing.** Named as Khan [of Crimea] is the former Galga Sultan (or second personage in Crimea), brother of the deceased, of whom much good is spoken. The Tatars are said to have recently made an incursion into the land of the Russian Cossacks, but were obliged to retire with loss.
+> *... nothing noteworthy is happening here.* The Reis Effendi continues to hold all [authority] and the Grand Vizier occupies himself with nothing. *Appointed as Khan is the former Galga Sultan, or second person in Crimea, brother of the deceased, of whom much good is spoken. The Tatars are said recently to have made an incursion into the land of the Russian Cossacks, but they had to retreat with losses.*
 >
-> **We would wish to be able to find some reliable, bold, and capable person to send as [vice-]consul in Cri[mea] under the pretext of [trade], as France does, through whom we might [al]ways obtain cer[tain] intelligence of all that passes there; and there is no doubt that it would repay the expense** (54R) **one might come to incur thereon.**
+> We would wish to be able to find some reliable, bold, and capable person to send as [Swedish] consul in Crimea under pretext of [commerce], as France does, through whom we could always receive [reliable] intelligence of everything that happens there; and there is no doubt that it would repay the expense one might incur for it.
 >
-> **We postpone sending the Grand Vizier's [let]ter to Your Excellency until we obtain an opportunity via France, since we do not hold it advisable to entrust it to this route, especially as it speaks of the concluded negotiation.**
+> We are postponing sending the Grand Vizier's letter to *Your Most Gracious Excellency until* we obtain an opportunity via France, *since we* do not consider it advisable to entrust it by this route, *especially as* it speaks of the concluded negotiation.
 >
-> With deepest reverence we have the honour ever to remain Your Excellency's most humble servants, C. F. v. Höpken, E. Carlson. Pera in Constantinople, 29 Jan / 9 Feb 1740.
+> *With deepest reverence we have the honour ever to remain Your Most Gracious Excellency's most humble servants, C. F. v. Höpken, E. Carlson. Pera in Constantinople, 29 January / 9 February 1740.*
