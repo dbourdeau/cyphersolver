@@ -583,6 +583,36 @@ document.querySelectorAll('.showmore').forEach(b=>b.dataset.label=b.textContent)
   addEventListener('beforeprint',()=>pagers.forEach(p=>p.open(1e9)));
 })();
 
+// the crypto-calypse card: the archivist bear asks whoever takes a cipher to send one back. It comes up in the corner of the
+// pages where ciphers are picked, takes no focus and covers no page; closed, it stays away two weeks, or for good if asked.
+// ?bear shows it at once, whatever was closed before.
+(function(){
+  const KEY='crypto-bear', q=new URLSearchParams(location.search), now=q.has('bear');
+  if(!now){
+    if(q.has('nonotice') || !/^\/(?:(?:index|catalogue|top25|solve\/\d+)(?:\.html)?)?$/.test(location.pathname)) return;
+    try{ const v=localStorage.getItem(KEY); if(v==='off' || Date.now()-Number(v)<14*864e5) return; }catch(e){ return; }   // no storage: it could not be sent away
+  }
+  const show=()=>{
+    // not over an open film, search, menu or filter sheet: it waits its turn
+    if(!now && (document.hidden || document.querySelector('dialog[open],.nav details[open],.fopen') || /^(INPUT|SELECT|TEXTAREA)$/.test(document.activeElement.tagName))){ setTimeout(show,5000); return; }
+    const card=document.createElement('aside'); card.className='bearcard'; card.setAttribute('aria-labelledby','bear-h');
+    card.innerHTML=`<img src="crypto-bear.svg" width="400" height="500" alt="An archivist bear in a green eyeshade holds up a ciphered letter and points at you; behind it an archive burns.">
+      <div class="bear-t"><h2 id="bear-h"><span>Only you</span> can prevent the crypto&#8209;calypse</h2>
+      <p>Every cipher solved leaves the unsolved catalogue. When the last one goes, that is the crypto&#8209;calypse.</p>
+      <p><b>Give as much as you take.</b> For each cipher you solve, help put a new one in: sweep an archive for ciphers nobody has read, or vet a lead that is waiting.</p>
+      <p class="bear-go"><a class="btn" href="contribute.html#sweep">Sweep an archive</a> <a href="contribute.html#vet">Vet a lead</a></p>
+      <label><input type="checkbox"> Don&rsquo;t show this again</label></div>
+      <button class="bear-x" type="button" aria-label="Close">&times;</button>`;
+    const keep=()=>{ try{ localStorage.setItem(KEY, card.querySelector('input').checked?'off':String(Date.now())); }catch(e){} };
+    const close=()=>{ keep(); card.remove(); };
+    card.querySelector('.bear-x').addEventListener('click',close);
+    card.querySelectorAll('a').forEach(a=>a.addEventListener('click',keep));
+    card.addEventListener('keydown',e=>{ if(e.key==='Escape') close(); });
+    document.body.append(card);
+  };
+  if(now) show(); else setTimeout(show,8000);
+})();
+
 // visitor counts: GoatCounter (cookieless; dashboard at https://cyphersolver.goatcounter.com), on the live site only
 (function(){
   if(!/(^|\.)cyphersolver\.com$/.test(location.hostname)) return;
