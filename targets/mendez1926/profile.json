@@ -1,0 +1,301 @@
+{
+ "schema_version": 1,
+ "target": "mendez1926",
+ "title": "Justo Méndez (El Paso) to Guillermo Rosas, July 1926: names in exchanged letters (CEHM-Carso DCXXI)",
+ "documents": [
+  {
+   "id": "DCXXI.13.1244.2",
+   "read": "read in part",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.13.1244.2",
+   "date": "9 July 1926",
+   "year": 1926,
+   "country": "Mexico",
+   "route": "Justo Méndez -> Guillermo Rosas Jr., Hotel Stowell, Los Angeles",
+   "places": {
+    "from": "El Paso, Texas",
+    "to": "Los Angeles"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "No gloss; the clear text of the letter names the people."
+   },
+   "length": {
+    "tokens": 15,
+    "distinct": 10,
+    "unit": "letters",
+    "measured": true,
+    "file": "texts/DCXXI.13.1244.2_cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/13/1244/2/DCXXI.13.1244.2.0001.jpg",
+    "image_quality": "good",
+    "notes": "One reader; the cipher words only, the rest of the letter is in clear."
+   }
+  },
+  {
+   "id": "DCXXI.13.1245.2",
+   "read": "read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.13.1245.2",
+   "date": "14 July 1926",
+   "year": 1926,
+   "country": "Mexico",
+   "route": "Justo Méndez -> Guillermo Rosas Jr., Hotel Stowell, Los Angeles",
+   "places": {
+    "from": "El Paso, Texas",
+    "to": "Los Angeles"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "No gloss; the clear text of the letter names the people."
+   },
+   "length": {
+    "tokens": 20,
+    "distinct": 8,
+    "unit": "letters",
+    "measured": true,
+    "file": "texts/DCXXI.13.1245.2_cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/13/1245/2/DCXXI.13.1245.2.0001.jpg",
+    "image_quality": "good",
+    "notes": "One reader; the cipher words only, the rest of the letter is in clear."
+   }
+  },
+  {
+   "id": "DCXXI.13.1249.2",
+   "read": "read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.13.1249.2",
+   "date": "23 July 1926",
+   "year": 1926,
+   "country": "Mexico",
+   "route": "Justo Méndez -> Guillermo Rosas Jr., Hotel Stowell, Los Angeles",
+   "places": {
+    "from": "El Paso, Texas",
+    "to": "Los Angeles"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "No gloss; the clear text of the letter names the people."
+   },
+   "length": {
+    "tokens": 14,
+    "distinct": 6,
+    "unit": "letters",
+    "measured": true,
+    "file": "texts/DCXXI.13.1249.2_cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/13/1249/2/DCXXI.13.1249.2.0001.jpg",
+    "image_quality": "good",
+    "notes": "One reader; the cipher words only, the rest of the letter is in clear."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "symbol_kind": "letters",
+  "summary": "Letters exchanged in pairs (A-M, E-R, I-L, O-N, D-K, S-U, T-X); every other letter stands for itself. Only names and a few words are enciphered, in letters otherwise in clear.",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "during attempt",
+   "used": false,
+   "where": "No gloss or clear copy of the cipher words. The clear text of the same letters names Caraveo and Estrada. No published reading found on 25 Dec 2026."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "crib",
+  "human_role": "No person has checked the transcription or the reading.",
+  "tools": [
+   "Python scripts in this folder"
+  ],
+  "models": [
+   "Claude Opus 5.5 (claude-opus-5-5)"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "access",
+   "technique": [
+    "other"
+   ],
+   "what": "Hunt lane mexico6 opened the Méndez letters of July 1926 (DCXXI.13.1244.2, 1245.2, 1249.2) in the Félix Díaz papers.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "contextual inference"
+   ],
+   "what": "Hunt: CMEMVRN taken as Caraveo (the man in Chihuahua the letters need; the 9 July letter reports the death of Eloísa Caraveo in clear) and Ruxemkm as Estrada (Enrique Estrada named in clear above it): seven pairs A-M, E-R, I-L, O-N, D-K, S-U, T-X.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Write-up: every page of the three letters looked at again on the scans; seven cipher words found, where the hunt had listed six (CMEMVRN on page 2 of 1249.2 was not in its list). 1249.2 is dated 23 July on the sheet (the hunt had 22 July).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "what": "Every word decodes: el Gral. Caraveo, Caraveo (three times), Gral. Díaz, Estrada; Grmi has R left as it is (GEAL for GRAL).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {"validation": {"date": "2026-12-25", "verdict": "not applicable", "notes": "Too few cipher letters for a test: 64 letters in 7 words, most of them one name repeated"}, 
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Seven pairs read from names the letters make probable: Caraveo, named in clear in the letter of 9 July and in a note at the foot of the letter of 23 July, and Estrada, named in clear on the same page as Ruxemkm. No gloss or key of the time.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Found in the hunt of 24 Dec 2026, lane mexico6 (research/hunt_2026-12-24/mexico6/held.json, in the hunt's checkout); not in the catalogue, research/leads.json, research/latam_mexico/cehm_hits.json or DECODE before.",
+    "date": "2026-12-24"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Grmi (DCXXI.13.1244.2), a slip of the writer",
+    "blocker": "no-key-material",
+    "detail": "The letters are clear on the sheet; R is left as it is, so the key gives GEAL; the word is Gral. from the sense (Gral. Díaz)."
+   },
+   {
+    "item": "a held-out test of the key",
+    "blocker": "too-short",
+    "detail": "Seven cipher words in three letters; every pair was needed to read them."
+   }
+  ],
+  "fraction_read": 0.857,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "6 of 7 cipher words exact under the key, counted in texts/*_reading.md (⟦⟧ marks the cipher words; [?word] and [?... 1] are holes)",
+  "key_file": "key.tsv",
+  "key_evidence": "Every cipher letter of the seven words decodes under the seven pairs; CMEMVRN recurs four times as the same name; one slip (Grmi, R left as it is).",
+  "notes": "No image in the repository. The CEHM-Carso scans are linked.",
+  "texts": [
+   {
+    "doc": "DCXXI.13.1244.2",
+    "label": "DCXXI.13.1244.2, 9 July 1926",
+    "transcription": "transcription.txt",
+    "decryption": "texts/DCXXI.13.1244.2_decryption.txt",
+    "reading": "texts/DCXXI.13.1244.2_reading.md",
+    "translation": "texts/DCXXI.13.1244.2_translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.667,
+    "cipher_words": 3,
+    "holes": 1,
+    "cipher_markup": "⟦⟧",
+    "summary": "Eloísa Caraveo, the General's sister, died in Chihuahua on the 7th, so the business in hand is put off to the middle of next week. Méndez asks whether Rosas would not do better to come, to catch the first chance when the man comes to Juárez. The supporters of General Enrique Estrada are making a noise and say that General Díaz and Estrada have joined; the Department of Justice seems to know what the Estrada side is doing.",
+    "reading_review": {
+     "grade": "B",
+     "by": "claims-review agent (Claude Opus 5.5), for the write-up; not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "2 of 3 cipher words exact; the others are slips with the word known from the sense, a gloss or the clear copy."
+    }
+   },
+   {
+    "doc": "DCXXI.13.1245.2",
+    "label": "DCXXI.13.1245.2, 14 July 1926",
+    "transcription": "transcription.txt",
+    "decryption": "texts/DCXXI.13.1245.2_decryption.txt",
+    "reading": "texts/DCXXI.13.1245.2_reading.md",
+    "translation": "texts/DCXXI.13.1245.2_translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 2,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "summary": "\"Our friend\" will be in Chihuahua by the 15th at the latest; they are trying to get in touch with him and learn whether he will come to Juárez as he promised. The cuttings sent show why General Caraveo was away. Don José Elías, well connected in Chihuahua and \"very much a friend of the man we need\" (Caraveo), will call on Rosas; Lozano is anxious for a result.",
+    "reading_review": {
+     "grade": "A",
+     "by": "claims-review agent (Claude Opus 5.5), for the write-up; not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Every cipher word exact."
+    }
+   },
+   {
+    "doc": "DCXXI.13.1249.2",
+    "label": "DCXXI.13.1249.2, 23 July 1926",
+    "transcription": "transcription.txt",
+    "decryption": "texts/DCXXI.13.1249.2_decryption.txt",
+    "reading": "texts/DCXXI.13.1249.2_reading.md",
+    "translation": "texts/DCXXI.13.1249.2_translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 2,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "summary": "Things in Mexico get worse each day, and Caraveo, even if he wanted to, will not be able to leave Chihuahua later on; Méndez begs Rosas to come, so that the man can come to Juárez on some pretext before 1 August. Aguilar brought a message from Juárez: the Governor and the municipal presidents of Chihuahua and Juárez are to be removed. Méndez adds that some chiefs seem ready to break with the Centre, so Rosas should come so as not to let Caraveo commit himself to them. A note at the foot names \"Samuel Caraveo\", the brother mentioned in the message.",
+    "reading_review": {
+     "grade": "A",
+     "by": "claims-review agent (Claude Opus 5.5), for the write-up; not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Every cipher word exact."
+    }
+   }
+  ]
+ }
+}
