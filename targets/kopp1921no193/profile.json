@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "target": "kopp1921no193",
+  "title": "Viktor Kopp to Georgy Chicherin, Berlin to Moscow, 7 April 1921: SWET Radiogram Nr 193 on Bekir Sami Bey's London Conference diplomacy, British guarantees to Ankara, Armenia, the Baghdad Railway, French efforts to detach Turkey from Soviet Russia, the Greek offensive, Berzin, and Fedorovsky (CAW-WBH I.301.8.660/3 pp. 101-102, catalogue 9062)",
+  "documents": [
+    {
+      "id": "caw-660-3-p101-102-cat9062",
+      "read": "read in part",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 101–102, Funkspruch Nr 193",
+      "date": "1921-04-07",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin -> Moscow",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "No contemporary decipherment accompanies Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 101–102, Funkspruch Nr 193."
+      },
+      "length": {
+        "tokens": 197,
+        "distinct": 197,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703190748id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_3.pdf#page=101",
+        "image_quality": "good",
+        "notes": "Transcribed and visually collated directly from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 101–102, Funkspruch Nr 193, preserving all 197 groups verbatim."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "transposition",
+      "superencipherment"
+    ],
+    "summary": "Soviet NKID SWET 2-digit substitution table (frozen SHA-256 7d0a1868a085... from targets/swet1921/key.tsv) superenciphered by novel 30-column SWET Order 039 permutation [1, 23, 4, 19, 13, 15, 6, 8, 27, 29, 11, 7, 26, 9, 12, 14, 16, 25, 17, 22, 5, 10, 20, 24, 3, 0, 2, 28, 21, 18] over 918 payload digits (459 pairs), framed with opener 08462, 25-group counters, 10 early indicator digits, 2 late indicator groups, and 2 terminal zero fill digit(s).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged (zero cells modified) together with novel 30-column SWET Order 039 permutation [1, 23, 4, 19, 13, 15, 6, 8, 27, 29, 11, 7, 26, 9, 12, 14, 16, 25, 17, 22, 5, 10, 20, 24, 3, 0, 2, 28, 21, 18]."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "where": "Checked targets/swet1921/, targets/swet1921_latin/, all CypherSolver PRs/Issues, David Oranchak's live SWET page (explicitly marked 'not read' on 25 Dec 2026), and DVP SSSR vol. IV.",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Sergio Madrigal Bermúdez (smadrigalb)",
+    "models": [
+      "Antigravity / Gemini (Google), 25 Dec 2026: transcribed and visually collated 197 groups from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 101–102, Funkspruch Nr 193, aligned 25-group counters and dual SWET indicators, Recovered brand-new 30-column SWET Order 039 permutation via 12-core even-pair simulated annealing jointly on #9062 and #9198 (both explicitly 'not read' on Oranchak's live table) and confirmed blindly on held-out #9006 and #9096, and executed three 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25"
+  },
+  "solution": [
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "Transcribed and visually collated all 197 5-digit groups and clear radio headers from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 101–102, Funkspruch Nr 193.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "hypothesis",
+      "technique": [
+        "key-structure hypothesis"
+      ],
+      "what": "Aligned SWET 25-group counters and dual decimal indicators identifying Order 039 (width 30, 918 payload digits, terminal zero fill 2).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "solver",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "what": "Recovered novel 30-column SWET Order 039 permutation [1, 23, 4, 19, 13, 15, 6, 8, 27, 29, 11, 7, 26, 9, 12, 14, 16, 25, 17, 22, 5, 10, 20, 24, 3, 0, 2, 28, 21, 18] via 12-core even-pair simulated annealing against unchanged targets/swet1921/key.tsv.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Three 5,000-trial random permutation controls (control.py): 96-cell table (z = 6.59), 30-column transposition (z = 11.08), and 918-digit stream (z = 11.22), all 0/5000 exceedances.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "reading",
+      "what": "Produced Russian reading (86/107 = 80.37% exact unbracketed words, 436/458 = 95.2% exact pairs, 0.0% unmarked differences in docs/_replay.py) and English translation.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with novel 30-column SWET Order 039 permutation [1, 23, 4, 19, 13, 15, 6, 8, 27, 29, 11, 7, 26, 9, 12, 14, 16, 25, 17, 22, 5, 10, 20, 24, 3, 0, 2, 28, 21, 18]; 86 of 107 cipher words are exact (80.37%, 436/458 scored pairs exact = 95.2%, 0.0% unmarked differences).",
+    "key_evidence": "Unchanged frozen targets/swet1921/key.tsv substitution table (SHA-256 7d0a1868a085...) and dual SWET decimal indicators matching Order 039 (918 payload digits); exact 30-column Order 039 independently confirmed across four dispatches: #9062 (kopp1921no193), #9198 (chicherin1921no115, 96.8% exact), blind held-out #9006 (kopp1921no639), and blind held-out #9096 (chicherin1921no181)",
+    "contribution": [
+      "transcription",
+      "key recovered",
+      "sender or date identified"
+    ],
+    "provenance": "contributed",
+    "first_break": true,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency",
+      "statistical test"
+    ],
+    "validation": {
+      "date": "2026-12-25",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py, docs/_replay.py --check (86/107 exact words = 80.4%, 436/458 exact pairs = 95.2%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 6.59 / 11.08 / 11.22, 0/5000 exceedances)."
+    },
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-14",
+        "note": "Frozen SWET substitution table (targets/swet1921/key.tsv, SHA-256 7d0a1868a085...) and SWET framing/indicator specification"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 101–102, Funkspruch Nr 193"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry catalogue 9062"
+      },
+      {
+        "who": "smadrigalb",
+        "role": "solution",
+        "date": "2026-12-25",
+        "note": "Sergio Madrigal Bermúdez (https://github.com/smadrigalb), with Antigravity / Gemini: Recovered brand-new 30-column SWET Order 039 permutation via 12-core even-pair simulated annealing jointly on #9062 and #9198 (both explicitly 'not read' on Oranchak's live table) and confirmed blindly on held-out #9006 and #9096, applied unchanged targets/swet1921/key.tsv, established the reading and historical context, and built replay and 5,000-trial controls (CC BY 4.0; scripts MIT)."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "21 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in 1921 intercept",
+        "blocker": "illegible",
+        "detail": "1921 Polish wireless intercept (Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 101–102, Funkspruch Nr 193) with no Moscow outgoing copy located."
+      }
+    ],
+    "fraction_read": 0.8037,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and novel 30-column Order 039: 86 of 107 cipher words exact (80.37%), 21 bracketed, 0 unread, 0.0% unmarked (436/458 scored pairs exact = 95.2%).",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "texts": [
+      {
+        "doc": "caw-660-3-p101-102-cat9062",
+        "label": "Viktor Kopp to Georgy Chicherin, Berlin to Moscow, 7 April 1921: SWET Radiogram Nr 193 on Bekir Sami Bey's London Conference diplomacy, British guarantees to Ankara, Armenia, the Baghdad Railway, French efforts to detach Turkey from Soviet Russia, the Greek offensive, Berzin, and Fedorovsky (CAW-WBH I.301.8.660/3 pp. 101-102, catalogue 9062)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian",
+        "state": "read in part",
+        "reading_review": {
+          "grade": "B",
+          "by": "Sergio Madrigal Bermúdez (smadrigalb), assisted by Antigravity / Gemini",
+          "reader_kind": "person assisted by model",
+          "independent": false,
+          "date": "2026-12-25",
+          "note": "Continuous, grammatically coherent 1921 Soviet NKID Russian prose throughout; 86 of 107 cipher words exact (80.4%), remaining 21 bracketed repairs explicitly marked with 0.0% unmarked differences."
+        },
+        "read_share": 0.803738,
+        "cipher_words": 107,
+        "holes": 21,
+        "summary": "Berlin-to-Moscow SWET Radiogram Nr 193 of 7 April 1921 from Viktor Kopp to Georgy Chicherin (CAW-WBH I.301.8.660/3 pp. 101–102, catalogue 9062 — jointly recovering novel 30-column Order 039 with #9198 and confirmed blindly on #9006 and #9096): reports an informant's meeting with Ankara Foreign Minister Bekir Sami Bey after the London Conference — British guarantees on six vilayets, Armenia, and the Baghdad Railway, French efforts to split Ankara from Moscow, Bekir Sami's resentment over unfulfilled Soviet arms promises, British financing of the Greek offensive from Egypt, routing of No. 191 to Jan Berzin (GRU), and a Gosizdat credit note from Fedorovsky."
+      }
+    ]
+  }
+}

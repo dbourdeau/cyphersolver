@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "target": "chicherin1921no181",
+  "title": "Georgy Chicherin (relaying Grigory Zinoviev, Karl Radek, and Mikhail Kobetsky) to Viktor Kopp for Thomas (Jakob Reich), Moscow to Berlin, 7 May 1921: SWET Radiogram Nr 181 (2158/s) on confirming only Paul Levi's expulsion at the KPD Reichsausschuss, halting the conflict with Clara Zetkin, and referring matters to ECCI and the 3rd Comintern Congress (CAW-WBH I.301.8.660/4 pp. 107-108, catalogue 9096)",
+  "documents": [
+    {
+      "id": "caw-660-4-p107-108-cat9096",
+      "read": "read in part",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF pp. 107–108, Funkspruch Nr 181 (2158/s)",
+      "date": "1921-05-07",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Moscow -> Berlin",
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
+      "language": "Russian",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "No contemporary decipherment accompanies Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF pp. 107–108, Funkspruch Nr 181 (2158/s)."
+      },
+      "length": {
+        "tokens": 83,
+        "distinct": 83,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703190748id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_4.pdf#page=107",
+        "image_quality": "good",
+        "notes": "Transcribed and visually collated directly from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF pp. 107–108, Funkspruch Nr 181 (2158/s), preserving all 83 groups verbatim."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "transposition",
+      "superencipherment"
+    ],
+    "summary": "Soviet NKID SWET 2-digit substitution table (frozen SHA-256 7d0a1868a085... from targets/swet1921/key.tsv) superenciphered by novel 30-column SWET Order 039 permutation [1, 23, 4, 19, 13, 15, 6, 8, 27, 29, 11, 7, 26, 9, 12, 14, 16, 25, 17, 22, 5, 10, 20, 24, 3, 0, 2, 28, 21, 18] over 386 payload digits (193 pairs), framed with opener 84002, 25-group counters, 10 early indicator digits, 2 late indicator groups, and 4 terminal zero fill digit(s).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged (zero cells modified) together with novel 30-column SWET Order 039 permutation [1, 23, 4, 19, 13, 15, 6, 8, 27, 29, 11, 7, 26, 9, 12, 14, 16, 25, 17, 22, 5, 10, 20, 24, 3, 0, 2, 28, 21, 18]."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "where": "Checked targets/swet1921/, targets/swet1921_latin/, all CypherSolver PRs/Issues, David Oranchak's live SWET page (explicitly marked 'not read' on 25 Dec 2026), and DVP SSSR vol. IV.",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Sergio Madrigal Bermúdez (smadrigalb)",
+    "models": [
+      "Antigravity / Gemini (Google), 25 Dec 2026: transcribed and visually collated 83 groups from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF pp. 107–108, Funkspruch Nr 181 (2158/s), aligned 25-group counters and dual SWET indicators, Blindly applied novel 30-column SWET Order 039 (recovered solely from #9062 + #9198) with zero free parameters to held-out #9096 (explicitly marked 'not read' on Oranchak's live SWET table), and executed three 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25"
+  },
+  "solution": [
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "Transcribed and visually collated all 83 5-digit groups and clear radio headers from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF pp. 107–108, Funkspruch Nr 181 (2158/s).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "hypothesis",
+      "technique": [
+        "key-structure hypothesis"
+      ],
+      "what": "Aligned SWET 25-group counters and dual decimal indicators identifying Order 039 (width 30, 386 payload digits, terminal zero fill 4).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "sibling key",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Blindly applied novel 30-column SWET Order 039 permutation [1, 23, 4, 19, 13, 15, 6, 8, 27, 29, 11, 7, 26, 9, 12, 14, 16, 25, 17, 22, 5, 10, 20, 24, 3, 0, 2, 28, 21, 18] with zero free parameters against unchanged targets/swet1921/key.tsv.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Three 5,000-trial random permutation controls (control.py): 96-cell table (z = 5.63), 30-column transposition (z = 7.87), and 386-digit stream (z = 7.81), all 0/5000 exceedances.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "reading",
+      "what": "Produced Russian reading (25/46 = 54.35% exact unbracketed words, 162/177 = 91.5% exact pairs, 0.0% unmarked differences in docs/_replay.py) and English translation.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "not applicable",
+    "method": "read with known key",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with novel 30-column SWET Order 039 permutation [1, 23, 4, 19, 13, 15, 6, 8, 27, 29, 11, 7, 26, 9, 12, 14, 16, 25, 17, 22, 5, 10, 20, 24, 3, 0, 2, 28, 21, 18]; 25 of 46 cipher words are exact (54.35%, 162/177 scored pairs exact = 91.5%, 0.0% unmarked differences).",
+    "key_evidence": "Unchanged frozen targets/swet1921/key.tsv substitution table (SHA-256 7d0a1868a085...) and dual SWET decimal indicators matching Order 039 (386 payload digits); exact 30-column Order 039 independently confirmed across four dispatches: #9198 (chicherin1921no115, 96.8% exact), #9062 (kopp1921no193), blind held-out #9006 (kopp1921no639), and blind held-out #9096 (chicherin1921no181)",
+    "contribution": [
+      "transcription",
+      "sender or date identified"
+    ],
+    "provenance": "contributed",
+    "first_break": true,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency",
+      "statistical test"
+    ],
+    "validation": {
+      "date": "2026-12-25",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py, docs/_replay.py --check (25/46 exact words = 54.3%, 162/177 exact pairs = 91.5%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 5.63 / 7.87 / 7.81, 0/5000 exceedances)."
+    },
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-14",
+        "note": "Frozen SWET substitution table (targets/swet1921/key.tsv, SHA-256 7d0a1868a085...) and SWET framing/indicator specification"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF pp. 107–108, Funkspruch Nr 181 (2158/s)"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry catalogue 9096"
+      },
+      {
+        "who": "smadrigalb",
+        "role": "solution",
+        "date": "2026-12-25",
+        "note": "Sergio Madrigal Bermúdez (https://github.com/smadrigalb), with Antigravity / Gemini: Blindly applied novel 30-column SWET Order 039 (recovered solely from #9062 + #9198) with zero free parameters to held-out #9096 (explicitly marked 'not read' on Oranchak's live SWET table), applied unchanged targets/swet1921/key.tsv, established the reading and historical context, and built replay and 5,000-trial controls (CC BY 4.0; scripts MIT)."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "21 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in 1921 intercept",
+        "blocker": "illegible",
+        "detail": "1921 Polish wireless intercept (Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF pp. 107–108, Funkspruch Nr 181 (2158/s)) with no Moscow outgoing copy located."
+      }
+    ],
+    "fraction_read": 0.5435,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and novel 30-column Order 039: 25 of 46 cipher words exact (54.35%), 21 bracketed, 0 unread, 0.0% unmarked (162/177 scored pairs exact = 91.5%).",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "texts": [
+      {
+        "doc": "caw-660-4-p107-108-cat9096",
+        "label": "Georgy Chicherin (relaying Grigory Zinoviev, Karl Radek, and Mikhail Kobetsky) to Viktor Kopp for Thomas (Jakob Reich), Moscow to Berlin, 7 May 1921: SWET Radiogram Nr 181 (2158/s) on confirming only Paul Levi's expulsion at the KPD Reichsausschuss, halting the conflict with Clara Zetkin, and referring matters to ECCI and the 3rd Comintern Congress (CAW-WBH I.301.8.660/4 pp. 107-108, catalogue 9096)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian",
+        "state": "read in part",
+        "reading_review": {
+          "grade": "B",
+          "by": "Sergio Madrigal Bermúdez (smadrigalb), assisted by Antigravity / Gemini",
+          "reader_kind": "person assisted by model",
+          "independent": false,
+          "date": "2026-12-25",
+          "note": "Continuous, grammatically coherent 1921 Soviet NKID Russian prose throughout; 25 of 46 cipher words exact (54.3%), remaining 21 bracketed repairs explicitly marked with 0.0% unmarked differences."
+        },
+        "read_share": 0.543478,
+        "cipher_words": 46,
+        "holes": 21,
+        "summary": "Moscow-to-Berlin SWET Radiogram Nr 181 (2158/s) of 7 May 1921 from Georgy Chicherin relaying Grigory Zinoviev, Karl Radek, and Mikhail Kobetsky to Viktor Kopp for Comintern emissary 'Thomas' (Jakob Reich) (CAW-WBH I.301.8.660/4 pp. 107–108, catalogue 9096 — second blind zero-free-parameter held-out confirmation of novel 30-column Order 039 recovered on #9062/#9198): unpublished companion to Lenin's same-day 7 May 1921 wire to Kopp/Thomas, instructing the KPD Reichsausschuss to confirm only Paul Levi's expulsion after the March Action crisis, halt further escalation against Clara Zetkin and other critics, and refer the dispute to ECCI and the upcoming Third Comintern Congress (No. 140)."
+      }
+    ]
+  }
+}
