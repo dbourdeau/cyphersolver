@@ -1,6 +1,6 @@
 # litvinov1921no273: SWET Radiogram Nr 273 (Moscow Nr 3598/s) from Maxim Litvinov to Polpred Yuri Lutovinov, Moscow to Berlin, 17 June 1921 (CAW-WBH I.301.8.660/5, pp. 58–59; catalogue #9031)
 
-Status: read in part (strict cipher-word share `48 / 61 = 78.69%` on `docs/_replay.py --check` with `0.0%` unmarked differences using the unchanged frozen `targets/swet1921/key.tsv` table and 22-column SWET Order `091`; `228 / 241 = 94.61%` exact digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `48 / 61 = 78.69%` on `docs/_replay.py --check` with `0.0%` unmarked differences using the unchanged frozen `targets/swet1921/key.tsv` table and 22-column SWET Order `091`; `228 / 241 = 94.61%` exact digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

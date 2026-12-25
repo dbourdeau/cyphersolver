@@ -1,13 +1,13 @@
 # Transcription of all unglossed cipher runs in Jakob De la Gardie to Gustav II Adolf, Stockholm, 26 March 1632
 # Archive: Riksarkivet (Stockholm), Skrivelser till konungen, SE/RA/1133/1133.07/8 (Jakob De la Gardie, 1627-1632)
 # Image series: R0000783, images 197R (fol. 195r), 198L (fol. 195v, clear), 198R (fol. 196r), 199L (fol. 196v, clear)
-# Non-comment lines contain ONLY space-separated cipher tokens (clear words and clear numerals "och", "1/2", "D.C.XXVI", "man, Elliest" excluded).
+# Non-comment lines contain ONLY space-separated cipher tokens (clear words and clear numerals "och", "D.C.XXVI", "man, Elliest" excluded). 3930½ is one code number (issue #3821).
 # On 198R lines 16-17, the 4-digit nomenclator code 2473 is broken across the line margin as "24." / "73."; confirmed unbroken as "2473" on sibling 197L.
 
-# RUN: R1a | 197R_L10-11 | "... Capiteiner och Ryttmästare [R1a] 1/2. och [R1b] D.C.XXVI. [R1c]"
-1103 3328 164 rr 3959 3930
+# RUN: R1a | 197R_L10-11 | "... Capiteiner och Ryttmästare [R1a] och [R1b] D.C.XXVI. [R1c]"
+1103 3328 164 rr 3959 3930½
 
-# RUN: R1b | 197R_L11a | after clear "1/2. och", before clear Roman numeral "D.C.XXVI."
+# RUN: R1b | 197R_L11a | after clear "och", before clear Roman numeral "D.C.XXVI."
 3388 3328
 
 # RUN: R1c | 197R_L11b | after clear Roman numeral "D.C.XXVI."

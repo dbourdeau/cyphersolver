@@ -19,7 +19,7 @@ Method and four-row model from the zertuche1920 / villarreal1920 / pesqueira1916
 - E-C-P table, row 4 (signs 79 onward): its start letter is not established, only one sign (92) falls in it - blocker: no-key-material; the one wire gives a single sign
 - Held-out gate on other May 1920 Sonora wires (key frozen and pushed before the wire is opened) - blocker: not-attempted; the 86/86 check on 5830 pp. 2-3 was not hashed or pushed beforehand
 - English translations, replay.py and controls - blocker: not-attempted
-- the April 1920 wires 5521/5522 (UNM 5845): another system, T-G-U-Z gives noise - blocker: no-key-material. (UNM 5520, García Vigil, is no longer a gap here: it is the sibling table F-G-U-P, read in part in issue #2951; its own target, `garciavigil1920`, waits for the maintainers' go-ahead.)
+- the April 1920 wires 5521/5522 (UNM 5845): another system, T-G-U-Z gives noise - blocker: no-key-material. (UNM 5520, García Vigil, is no longer a gap here: it is the sibling table F-G-U-P, read in part in issue #2951; its own target is [`garciavigil1920`](../garciavigil1920/NOTES.md).)
 
 ## Escalation
 - [ ] siblings: 5830 pp. 2-3 and p. 7 used; 5507, 5520 and 5521/5522 checked against the tables (see What this adds, 3); the other May 1920 Sonora wires of the Obregón papers not opened

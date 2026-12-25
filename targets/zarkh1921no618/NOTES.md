@@ -1,6 +1,6 @@
 # zarkh1921no618: Zarkh and Jacob Reich ('Thomas') via Viktor Kopp to Moscow NKID and Mikhail Kobetsky, Berlin to Moscow, 8 July 1921: Bilingual SWET Radiogram Nr 618 on Sonnenbrenner airfield searchlight samples and Comintern delegation notices (CAW-WBH I.301.8.660/2 p. 65, catalogue 6343)
 
-Status: read in part (strict cipher-word share `41 / 64 = 64.1%` on `docs/_replay.py --check` with `0.0%` unmarked differences across both halves — Russian `L01`: `25 / 33 = 75.8%` using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv`, German `L02`: `16 / 31 = 51.6%` using frozen `targets/swet1921_latin/key.tsv`, both under `22`-column SWET Order `098` permutation `[8, 20, 17, 10, 13, 3, 4, 18, 15, 7, 5, 2, 6, 14, 0, 19, 16, 1, 11, 12, 9, 21]`; `236 / 253 = 93.3%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `41 / 64 = 64.1%` on `docs/_replay.py --check` with `0.0%` unmarked differences across both halves — Russian `L01`: `25 / 33 = 75.8%` using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv`, German `L02`: `16 / 31 = 51.6%` using frozen `targets/swet1921_latin/key.tsv`, both under `22`-column SWET Order `098` permutation `[8, 20, 17, 10, 13, 3, 4, 18, 15, 7, 5, 2, 6, 14, 0, 19, 16, 1, 11, 12, 9, 21]`; `236 / 253 = 93.3%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

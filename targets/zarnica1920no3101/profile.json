@@ -1,0 +1,211 @@
+{
+ "schema_version": 1,
+ "target": "zarnica1920no3101",
+ "title": "Odesa Cheka to Stalin, Rakovsky, Mantsev, Dzerzhinsky and Chicherin, ZARNICA telegram no. 3101, 3 May 1920 (catalogue 9582)",
+ "documents": [
+  {
+   "id": "9582",
+   "read": "read in part",
+   "shelfmark": "Central Military Archive, Warsaw (CAW-WBH), Polish High Command Division II, I.301.8.653, part 4, PDF pp. 37-39",
+   "date": "3 May 1920",
+   "year": 1920,
+   "country": "Soviet Ukraine",
+   "route": "Odesa → Kharkiv and Moscow",
+   "places": {
+    "from": "Odesa",
+    "to": "Kharkiv and Moscow"
+   },
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ]
+   },
+   "length": {
+    "tokens": 394,
+    "distinct": 73,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703192750id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_4.pdf#page=37",
+    "image_quality": "fair",
+    "notes": "By Andrew Sabo with Claude (issue #3844). Tokens are two-digit pairs after the repeated group 23098 is dropped once."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic"
+  ],
+  "summary": "ZARNICA: two digits for a letter or syllable, 85 for a space, sent in groups of five digits.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 73,
+  "digit_groups": {
+   "separation": "spaces"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "random",
+  "word_division": "separator symbol"
+ },
+ "conditions": {
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-25",
+  "human_role": "Andrew Sabo directed the work with Claude. The review (AI agent) compared the groups of PDF p. 38 with the scan.",
+  "models": [
+   "Claude (Anthropic), version not stated by the contributor"
+  ],
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "before attempt",
+   "used": true,
+   "where": "Polish Cipher Bureau, typed text of 9 August 1920, CAW-WBH I.301.8.649 part 6, PDF p. 63."
+  },
+  "attack": "archive decipherment",
+  "inputs": [
+   "images",
+   "key from archive",
+   "known plaintext"
+  ],
+  "tools": [
+   "decode.py",
+   "reproduce.py of issue #3844"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "The project matched the cipher, the interlinear on ZARNICA no. 9 and the typed text (research/hunt_2026-12-23/wbh_z1).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Contributor: 158 groups transcribed from the three sheets.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "what": "Contributor: decode with the Bureau's values, ten repaired groups, reading and translation.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Review: the contributor's script run again with the same figures (55, 62 and 76 of 76 words); own count on all words, 52 of 79 with the interlinear values and the groups as received. PDF p. 38 compared with the scan: every group agrees.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "first_break": false,
+  "method": "read from existing decipherment",
+  "method_basis": "The Polish Cipher Bureau deciphered the telegram in 1920. Its table and typed text are in the archive.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "key_evidence": "67 values and the space come from the Bureau's interlinear on another telegram. Five more values were set from the typed text of this one.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.658228,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading.tsv: 52 of 79 words whole with the interlinear values and the groups as received.",
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "validation": {
+   "date": "2026-12-25",
+   "verdict": "not applicable",
+   "notes": "The key and the text are the Bureau's; no fitted key to test."
+  },
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1920",
+    "note": "Polish Cipher Bureau: table (interlinear on ZARNICA no. 9) and typed text of 9 August 1920.",
+    "source": "https://web.archive.org/web/20200703172739id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_649_6.pdf#page=63"
+   },
+   {
+    "who": "sabo",
+    "role": "transcription",
+    "date": "2026-12-25",
+    "note": "With Claude. Transcription, decode, word comparison, reading and translation (issue #3844, CC BY 4.0).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3844"
+   },
+   {
+    "who": "bourdeau",
+    "role": "identification",
+    "date": "2026-12-23",
+    "note": "Catalogue 9582, and the match of cipher, key and typed text.",
+    "source": "research/hunt_2026-12-23/wbh_z1"
+   }
+  ],
+  "provenance": "mixed",
+  "gaps": [
+   {
+    "item": "Five key values rest on the typed text of this telegram",
+    "blocker": "workable",
+    "detail": "03, 07, 36, 71, 95; look for them in the other ZARNICA telegrams."
+   },
+   {
+    "item": "Repaired groups and broken digits",
+    "blocker": "workable",
+    "detail": "PDF p. 38 agrees with the transcription; compare pp. 37 and 39 of I.301.8.653 part 4."
+   },
+   {
+    "item": "Groups lost to interference and two broken pairs",
+    "blocker": "illegible",
+    "detail": "No second reception known."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "9582",
+    "label": "catalogue 9582",
+    "transcription": [
+     "transcription.txt"
+    ],
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "ru",
+    "summary": "The writer reports that the head of the garrison ordered an apology to the French for a shot at the warship La Scarpe, that the ship was received in port on 3 May with a guard and the anthem, and asks whether a head of garrison may give such orders.",
+    "cipher_words": 79,
+    "holes": 27,
+    "read_share": 0.658228,
+    "note": "A word with a damaged group, a damaged word space, lost letters or a value set from the typed text is a hole.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Issue review of #3844 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Connected Russian from start to end, and it agrees in substance with the Bureau's typed text of 1920. 52 of 79 words stand as received."
+    }
+   }
+  ]
+ }
+}

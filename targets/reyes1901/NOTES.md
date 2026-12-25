@@ -1,6 +1,6 @@
-# Bernardo Reyes to Mendoza, Terán and Martínez, March and April 1901
+# Bernardo Reyes with Mendoza, Terán and Martínez, February to April 1901
 
-Status: read in part. Four typed letters with names in numbers, in three keys: 4 of 8 names are sure (Naranjo, once in each letter); Zuazua (twice), Treviño and Garza Ayala follow from the keys but need worn figures read with the name in view.
+Status: read in part. 14 of 23 cipher words (60.9%). Four typed letters with names in numbers, in three keys: 4 of 8 names in them are sure (Naranjo, once in each letter); Zuazua (twice), Treviño and Garza Ayala follow from the keys but need worn figures read with the name in view. A telegram of Martínez to Reyes in the third key: 10 of 15 words are sure.
 Key state: the three tables are known from outside these letters. What is open is the state of the copies.
 
 CEHM-Carso, letterbook DLI-1.35 (catalogue 10746, 10754, 10755, 11375). The scans are linked, not copied.
@@ -11,8 +11,13 @@ CEHM-Carso, letterbook DLI-1.35 (catalogue 10746, 10754, 10755, 11375). The scan
 | 16967 | 10746 | General Ramón Terán | 27 March 1901 | [key.tsv](key.tsv) | {Zuazua}, Naranjo | [scan](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI-1/35/16967/DLI-1.35.16967.0001.jpg), [Spanish](texts/t2_reading.md), [English](texts/t2_translation.md), [key output](texts/t2_decryption.txt) |
 | 16992 | 10755 | General Ramón Terán | 2 April 1901 | [key_1896.tsv](key_1896.tsv) | Naranjo | [scan](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI-1/35/16992/DLI-1.35.16992.0001.jpg), [Spanish](texts/t3_reading.md), [English](texts/t3_translation.md), [key output](texts/t3_decryption.txt) |
 | 16968 | 11375 | Mayor Pedro C. Martínez, Monterrey | late March 1901, date not legible | [key_martinez1900.tsv](key_martinez1900.tsv) | Naranjo, {Garza Ayala} | [scan](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI-1/35/16968/DLI-1.35.16968.0001.jpg), [Spanish](texts/t4_reading.md), [English](texts/t4_translation.md), [key output](texts/t4_decryption.txt) |
+| 6589 | none | From Martínez, Monterrey, telegram | 23 February 1901 (year from the archive's card) | [key_martinez1900.tsv](key_martinez1900.tsv) | {Garza Ayalitos} | [scan](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/33/6589/1/DLI.33.6589.1.0001.jpg), [page 2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/33/6589/1/DLI.33.6589.1.0002.jpg), [Spanish](texts/t5_reading.md), [English](texts/t5_translation.md), [key output](texts/t5_decryption.txt) |
+
+The last one is a telegram, DLI.33.6589.1, added from issue #3934.
 
 ## What they say
+
+A month before the letters, the mayor of Monterrey tells Reyes that with President Díaz ill, some of the {Garza Ayalitos} and others are beginning to {stir}, and that he is watching them and their chief. The chief is not named; Lázaro Garza Ayala is a guess from the name.
 
 Reyes, Minister of War, has the political opposition of Nuevo León watched. He warns Terán that Zuazua is false and would be won back by Naranjo; he takes note of Naranjo's political work; he asks the mayor of Monterrey to sound out the lawyer Canuto Martínez and to keep an eye on Garza Ayala. The archive's card for 16967 says that Reyes agrees with Terán's plan; the text says the opposite. Which Naranjo is meant (General Francisco Naranjo or his son) is not settled.
 
@@ -28,7 +33,11 @@ Reyes, Minister of War, has the political opposition of Nuevo León watched. He 
 
 The contributor also reports a program that compared the worn figures of 16968 with figures of other letters and ranked a list of Spanish words: *Naranjo* came first of 48,221 words of its length. Not repeated in the review.
 
+**The telegram 6589.** This project's sweep of 22 December (`research/hunt_2026-12-22/cehm/held.json`) named the key and read *Gral. Días* with it; Tarruck Wheeler read the rest (issue #3934). The telegram shows that f is 51. Page 2 has a decipherment of the time in pencil, very faint. On a contrast copy the review can follow "... y otros com[ien]zan a moverse Estoy pen[diente] de ellos y de su je[fe]". That supports the words marked as holes, but the figures of those words are not read.
+
 ## Limits
+
+- 6589: 5 of the 140 figures are not read and 35 were chosen with the key in hand. The review looked at a contrast copy: most groups that it could make out agree. It did not copy all 70 numbers again.
 
 - 16965: 79 and 98 are chosen among worn figures. 16967: the last two numbers of the first run are nearly gone.
 - 16968: the y of *Ayala* is lost at the edge of the page and the two numbers before it are nearly gone.
@@ -46,9 +55,11 @@ None found on 22 December 2026 (catalogue, targets/, pull requests, the public l
 - 16967: 79, 13, 99 and 13 in *Zuazua* - read: as given in texts/t2_decryption.txt; checked: image, decode, independent transcription; the last two are nearly gone, so the name is a hole.
 - 16992: 48 and 44 in *Naranjo* - read: 48, 44; checked: image, decode; worn, the five numbers between are clear.
 - 16968: all figures of *Naranjo* and *Garza Ayala* - read: as given in texts/t4_decryption.txt; checked: image (evened copy), decode; *Naranjo* reads, *Garza Ayala* is damaged and is a hole.
+- 6589: 5? 29 86 in *algunos*, ?8 58 77 6? in *Ayalitos*, ?8 in *otros*, ?6 in *moverse*, the last 58 of *garza* (four blind AI copies have 88, r) - read: as given in texts/t5_decryption.txt; checked: image (contrast copy), decode, independent transcription; the five words are holes.
 
 ## Remaining gaps
 
+- algunos, garza, Ayalitos, otros and moverse in 6589 - blocker: illegible (very pale form)
 - Zuazua and Treviño in 16965, Zuazua in 16967 - blocker: illegible (worn figures)
 - Garza Ayala in 16968 - blocker: illegible (page edge)
 
@@ -63,4 +74,4 @@ None found on 22 December 2026 (catalogue, targets/, pull requests, the public l
 
 ## Provenance and licence
 
-Digits, first key and first names: Brice Dudout with a Claude agent (PR #3337). Keys and readings of 16992 and 16968, proof of the first key, full text of 16967 and 16992: Tarruck Wheeler with Claude Opus 5.6 (issue #3623, CC BY 4.0). [transcription.txt](transcription.txt) is the first transcription, unchanged; the contributor's figures are in the key outputs. Reproduction: `key*.tsv` applied to the figures named in each key output.
+Digits, first key and first names: Brice Dudout with a Claude agent (PR #3337). Keys and readings of 16992 and 16968, proof of the first key, full text of 16967 and 16992: Tarruck Wheeler with Claude Opus 5.6 (issue #3623, CC BY 4.0). [transcription.txt](transcription.txt) is the first transcription, unchanged; the contributor's figures are in the key outputs. Telegram 6589: Tarruck Wheeler with Claude (issue #3934, CC BY 4.0), after the note of the sweep. Reproduction: `key*.tsv` applied to the figures named in each key output.

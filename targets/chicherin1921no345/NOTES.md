@@ -1,6 +1,6 @@
 # chicherin1921no345: Moscow NKID (Nr 4348/s) to Viktor Kopp, Moscow to Berlin, 16 July 1921: SWET Radiogram Nr 345 on Central Committee urgency for a plenipotentiary commission and immediate coal and food shipments to Petrograd (CAW-WBH I.301.8.660/3 p. 55, catalogue 9046)
 
-Status: read in part (strict cipher-word share `42 / 53 = 79.25%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 25-column SWET Order `097`; `207 / 210 = 98.6%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `42 / 53 = 79.25%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 25-column SWET Order `097`; `207 / 210 = 98.6%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

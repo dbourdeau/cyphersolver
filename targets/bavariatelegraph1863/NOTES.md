@@ -1,6 +1,19 @@
 # Bavarian telegraph code, Vienna legation, 1863-67 (BayHStA, Gesandtschaft Wien 1704, 1705, 1706 and 1708): partial keys from clear texts of the time
 
-Status: **mostly already known from clear texts of the time; of four telegrams of 1866-67 without one, two are read in part (1866_373, 1866_341) and two are decoded, not read (1866_379, 1867_275); the telegram of 28 April 1863 is not read; partial keys recovered here**; no write-up. The target keeps its first name. Two sets of pieces in one four-figure code:
+Status: **mostly already known from clear texts of the time; the legation's own code book of 1827 is known since 25 Dec 2026 and gives every open piece**, the telegram of 28 April 1863 and the four telegrams of 1866-67 without a clear text among them; 1866_332 stays read in part (83 of 88 words, 94.3%, strict count); no write-up (whether to make a page is for the maintainers to decide).
+
+## 25 Dec 2026: the code book of 1827 (Jacob Houtrouw, issues #3814 and #3820)
+
+This section wins over everything older below. Jacob Houtrouw (TheLightningCount), with Claude, CC BY 4.0. Files in `codebook1827/`.
+
+- **The key:** two folding tables "pour Vienne, mai 1827, Lett: a.", BayHStA, Gesandtschaft Wien 1554, images 44-53 (CC0). Numbers 1001 to 3800: 2,570 values in the first hand, 63 names put in later, 167 blanks used as full stops. `key_book.tsv` has all 2,800.
+- **The rebuilt keys** (`key.tsv`, `key_1866_*.tsv`, Brice Dudout) stay as they were: 445 of 502 values agree with the book, 43 get another word or another cut (1354 pousser, 2450 voit, 2754 ennemi, 1917 trouver, 1653 ee, 1600, 1660 and 1900 blank ...), 14 were slips of the clerks. The list is in issue #3814.
+- **The fourteen open pieces** are decoded again: 672 of 689 words by the strict count (a word with a doubtful sign, a slip or a hole does not count). v172 has one group without sense, 3056.
+- **Thirty-five more pieces** of 1859 to 1870 (Gesandtschaft Wien 1698, 1699, 1700, 1702, 1709, 1712): 1,034 of 1,048 words. 34 of them have a clear text of the time.
+- `python codebook1827/replay.py` looks up every group.
+- Corrected groups: 1866_341 2663 -> 2668 and 233? -> 2336; 1866_342 1436 -> 1486, 1935 -> 1635, 1501 added; 1866_332 2957 -> 1957; 1866_314 1672 3117 -> 1678 2117; 1867_275 204?, 272?, 249? -> 2040, 2720, 2498 (from the working slip, Wien 1709, image 456). `transcription/` keeps the first readings.
+- Image 268 of Wien 1708 (Malaisé) is read in `../malaise1866`. Two telegrams of 1870 in volume 1712 are in the two-figure disk of `../bavariaparis1870`.
+- No person has checked the copy of the book or the transcriptions.
 
 - **1863-64**, nine pieces (volumes 1704 and 1705): the sections from "Documents" on.
 - **1865-67**, twenty-five pieces (volumes 1706 and 1708): the next section.
@@ -245,9 +258,18 @@ For 1865-67 see the DOUBTS lines in `verification/1866/`. For 1863-64:
 
 ## Remaining gaps
 
-- v172: no clear text. The place to look is the Foreign Ministry's own file (MA) on the Greek succession or its correspondence with Vienna, April 1863; shelfmark not found.
-- The other Bavarian legations may hold telegrams in the same code with a clear text. Seen in catalogue extracts, not opened: Gesandtschaft London 349 (political correspondence, 1863), Gesandtschaft Athen 746 (1860-1862). No shelfmark found for the political files of 1863 of Paris and Berlin.
-- 96 values seen only once, and the groups left out for want of a sure cut.
+- 1866_332: [?Le] [?Comte], [?militaires] and two words with a slip of one figure - blocker: open-codes (the clerk wrote other words of the book).
+- v172: 3056 "autant que" where a capital is wanted - blocker: open-codes.
+- Single slips of the clerks in seven of the older and thirteen of the new pieces, marked in the readings - blocker: open-codes.
+
+## Escalation
+
+- [x] siblings: volumes 1697-1702, 1704 and 1707-1712 looked through by Jacob Houtrouw, 1704-1708 by Brice Dudout.
+- [x] clear-pages: drafts and glosses of the time used throughout.
+- [x] known-keys: the legation's own code book found.
+- [x] print: no edition found; Srbik's Quellen and Die auswärtige Politik Preußens not opened.
+- [x] key-rebuild: done before the book was found, replaced by it.
+- [x] retry: every open piece decoded again with the book.
 
 ## Files in `verification/`
 

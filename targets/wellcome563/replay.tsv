@@ -1,0 +1,7 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+330	clear:Csign:S1clear:uclear:?sign:S1clear:?clear:nsign:S4	cau{clear:?}a{clear:?}no	Cau#a#no	unread
+330	clear:Csign:S4clear:nclear:ssign:S?clear:?clear:ssign:S2	cons{sign:S?}{clear:?}se	Cons##se	unread
+330	clear:dsign:S?clear:rsign:S?clear:?sign:S2clear:nsign:S1	d{sign:S?}r{sign:S?}{clear:?}ena	d#r##ena	unread
+330	clear:?sign:S1	{clear:?}a	#a	unread
+330	clear:Tsign:S?sign:S?clear:lclear:lsign:S1	t{sign:S?}{sign:S?}lla	T##lla	unread

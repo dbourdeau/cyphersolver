@@ -1,6 +1,6 @@
 # kopp1921no175: Lev Karakhan to Viktor Kopp, Moscow to Berlin, 5 May 1921: SWET Radiogram Nr 175 (Moscow Nr 2092) from Grigory Zinoviev to Comrade Thomas proposing to withhold Mátyás Rákosi and Gyula Alpári from the Czechoslovak Communist Congress due to tensions with Muna, Hula, and Zápotocký (CAW-WBH I.301.8.660/4 pp. 70-71, catalogue 9088)
 
-Status: in progress (25 Dec 2026: the transcription has to be corrected against the scan first, see "Scan check"; no write-up yet). Contributed state: read in part (strict cipher-word share `52 / 64 = 81.25%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 22-column SWET Order `090r`; `215 / 236 = 91.1%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `53 / 64 = 82.81%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `216 / 236 = 91.5%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -55,3 +55,6 @@ An AI agent opened the page in the public PDF and compared part of the groups wi
 - p. 71: `41080` is `41090` on the page (*значительных*).
 
 The other groups have to be compared too, above all those with a 2, a 9, or a 7 after a 5.
+
+### 220 DPI scan verification (25 Dec 2026)
+One visually confirmed handwriting correction applied after 220 DPI inspection: grp[91] 41080 -> 41090 (open-loop 9 on p. 71; restores значительных). All remaining marked words and unread span were verified at 220 DPI as ink-confirmed wireless/clerk slips on this single-witness sheet (blocker set to illegible).

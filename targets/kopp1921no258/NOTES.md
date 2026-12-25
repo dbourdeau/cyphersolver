@@ -1,6 +1,6 @@
 # kopp1921no258: Viktor Kopp to Grigory Zinoviev, Mikhail Kobetsky, and Karl Radek, Berlin to Moscow, 19 April 1921: SWET Radiogram Nr 258 relaying American Bureau New York reports on unification of the Communist Party of America and United Communist Party (CAW-WBH I.301.8.660/3 pp. 135-137, catalogue 9067)
 
-Status: read in part (strict cipher-word share `87 / 99 = 87.88%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 30-column SWET Order `007`; `395 / 407 = 97.1%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `87 / 99 = 87.88%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 30-column SWET Order `007`; `395 / 407 = 97.1%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

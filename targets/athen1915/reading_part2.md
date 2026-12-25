@@ -109,32 +109,32 @@ This file pairs the **unedited deterministic decode** of each of the seven remai
 ## 11. `athen1915-11` — 14 January 1916 (Roll 854, f. 521, File B 1123)
 
 **Header:** `+ berlin dreibe , 14.1.1916 = an admiralstab der marine dezernat b 3 mit der bitte um weitergabe an " militaerattachee deutsche gesandtschaft athen "-`
-**Status:** *decoded, not read* (both sentences rely on unpublished Mackensen lines). **Coverage:** `8/14` (57.1%) exact 5-digit Mackensen (`0` clerk slips, `6` unpublished lines all tightly bracketed alphabetically, `0` involution tokens).
+**Status:** *decoded, not read* (both sentences still rely on unpublished Mackensen lines). **Coverage:** `9/14` (64.3%) exact 5-digit Mackensen (`0` clerk slips, `5` unpublished lines all tightly bracketed alphabetically, `0` involution tokens; `62714 = b140-27 Bauer` now published on `ww1ciphers.com/chapter/satzbuch-mackensen`).
 
 **Raw unedited decode:**
-> bitte Auto in `[Servis/Servie?]` drop the last letter (sign) `[ce?]` für `[Bauer?]` `[bereitstellen/bereithalten?]` Nachrichtenoffizier / Nachrichten- Berlin der `[obersten?]` `[Heeresleitung?]`
+> bitte Auto in `[Servis/Servie?]` drop the last letter (sign) `[ce?]` für Bauer `[bereitstellen/bereithalten?]` Nachrichtenoffizier / Nachrichten- Berlin der `[obersten?]` `[Heeresleitung?]`
 
 **Cleaned German reading:**
-> Bitte Auto in `[Service (= Serfice/Servia)]` für `[Bauer?]` `[bereitstellen/bereithalten]`. Nachrichtenoffizier Berlin der `[obersten]` `[Heeresleitung]`.
+> Bitte Auto in `[Service (= Serfice/Servia)]` für Bauer `[bereitstellen/bereithalten]`. Nachrichtenoffizier Berlin der `[obersten]` `[Heeresleitung]`.
 
 **English translation:**
-> Please `[have]` a car `[ready]` in `[Service (Serfice/Servia)]` for `[Bauer?]`. Intelligence Officer Berlin of the `[Supreme]` `[Army Command]`.
+> Please `[have]` a car `[ready]` in `[Service (Serfice/Servia)]` for Bauer. Intelligence Officer Berlin of the `[Supreme]` `[Army Command]`.
 
 ---
 
 ## 12. `athen1915-12` — 18 January 1916 (Roll 854, f. 539, File B 1412)
 
 **Header:** `+ berlin dreibe , 18.1.1916 = an admiralstab dezernat b 3 mit der bitte um weiterbefoerderung folgenden telegramms - militaerattachee deutsche gesandtschaft athen =`
-**Coverage:** `34/39` (87.2%) exact 5-digit Mackensen + `1/1` `qe-` letter involution (`0` clerk slips, `5` unpublished lines — `3` distinct: `62714` ×3, `01019`, `27526`).
+**Coverage:** `37/39` (94.9%) exact 5-digit Mackensen + `1/1` `qe-` letter involution (`0` clerk slips, `2` unpublished lines: `01019`, `27526`; `62714 = b140-27 Bauer` ×3 now published on `ww1ciphers.com/chapter/satzbuch-mackensen`).
 
 **Raw unedited decode:**
-> ob Telegramm Nr. 17 `[Bauer?]` in `<monastir>` noch getroffen Komma (,) ist zweifelhaft Punkt (.) `[Bauer?]` hat wichtigst(e) e `[Depeschen?]` für Gesandtschaft bei sich Punkt (.) Schutz Massnahmen von dort für `[Bauer?]` erscheinen `[gebot?]` en Schluss Nachrichtenoffizier / Nachrichten- Berlin Nr. ro / rö m Punkt (.) 6 Strich (–) 639
+> ob Telegramm Nr. 17 Bauer in `<monastir>` noch getroffen Komma (,) ist zweifelhaft Punkt (.) Bauer hat wichtigst(e) e `[Depeschen?]` für Gesandtschaft bei sich Punkt (.) Schutz Massnahmen von dort für Bauer erscheinen `[gebot?]` en Schluss Nachrichtenoffizier / Nachrichten- Berlin Nr. ro / rö m Punkt (.) 6 Strich (–) 639
 
 **Cleaned German reading:**
-> Ob Telegramm Nr. 17 `[Bauer?]` in Monastir noch getroffen [hat], ist zweifelhaft. `[Bauer?]` hat wichtigste `[Depeschen]` für Gesandtschaft bei sich. Schutzmaßnahmen von dort für `[Bauer?]` erscheinen `[gebot]`en. Schluss Nachrichtenoffizier Berlin Nr. röm. 6 – 639.
+> Ob Telegramm Nr. 17 Bauer in Monastir noch getroffen [hat], ist zweifelhaft. Bauer hat wichtigste `[Depeschen]` für Gesandtschaft bei sich. Schutzmaßnahmen von dort für Bauer erscheinen `[gebot]`en. Schluss Nachrichtenoffizier Berlin Nr. röm. 6 – 639.
 
 **English translation:**
-> It is doubtful whether telegram No. 17 still reached `[Bauer?]` in Monastir. `[Bauer?]` has very important `[dispatches]` for the Legation with him. Protective measures from your end for `[Bauer?]` appear `[advisable]`. End. Intelligence Officer Berlin No. Roman VI – 639.
+> It is doubtful whether telegram No. 17 still reached Bauer in Monastir. Bauer has very important `[dispatches]` for the Legation with him. Protective measures from your end for Bauer appear `[advisable]`. End. Intelligence Officer Berlin No. Roman VI – 639.
 
 ---
 

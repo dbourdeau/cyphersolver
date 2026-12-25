@@ -50,6 +50,10 @@ So that milk can't curdle, put a little ... in it.
 
 So that the stars in the sky are seen at midday: take a basin(?), put a mirror in it(?) ...
 
-## Lines 44 to 48
+## Lines 44 to 53
 
-A lamp that burns under water and doesn't go out: ... in oil ... quicklime and live sulphur and ... and a little petroleum, and mix ...
+A lamp ... of an image that burns under water and doesn't go out: ... placed in oil ... quicklime and live sulphur and ... and a little petroleum, and mix in some(?) mould ... an image ... put together(?) ... of the image ... [when] you put it in the fire ... from(?) the fire ... with cloths ... quicksilver ... put(?) it in very [strong?] vinegar ...
+
+## Lines 55 and 56
+
+... for three days, and put ... So that the hands do not ... (the rest cannot be read)

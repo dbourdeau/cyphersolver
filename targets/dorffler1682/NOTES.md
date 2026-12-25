@@ -521,6 +521,13 @@ Key: Mike German (Steps Ventures), transcription of the original key, CC BY 4.0.
 - **Credit & Image Conditions:** Brice Dudout with Claude agents; key transcribed by Mike German. The Stockholm clerk's decipherment is on the page and both readers saw it. No person compared the transcription with the images. Public Riksarkivet IIIF views only (Public Domain Mark); no scans committed. Details in `p327/README.md`.
 
 
+## Images 276 right and 277 left, the despatch of 4 October 1682 (`p276/`, added 25 Dec 2026)
+
+- **Archive:** Riksarkivet, *Diplomatica Polonica*, `SE/RA/2115/I/19/100` (`R0003594`, catalogue 1772), 12 cipher lines, dated on image 278 left.
+- **Count:** 47 cipher words: 34 as the key gives them (72.3%), 13 holes, of which 8 are cut or lost at the binding of image 277 and 5 are number slips. Read in part. Not in the headline count.
+- **What it says:** the Imperial Resident reports that the King of Poland means to keep good relations because of the state of Hungary and to come closer to Moscow, and that neither the King nor the Emperor thinks of a union against Moscow.
+- **Credit:** agp1p7 with AI agents (PR #3796). Brice Dudout had transcribed and decoded image 277 left before (`research/dudout_dorffler1773/c05`, 14 Nov 2026) and corrected six places in the PR. The signs were not compared with the scan in the review.
+
 ## 19/101 image 277 right, the despatch of 9 March 1685 (`v101p277/`, added 18 Dec 2026)
 
 - **Archive:** Riksarkivet, *Diplomatica Polonica*, `SE/RA/2115/I/19/101` (`R0003595`, no catalogue entry for the volume), image `00277` right (31 cipher lines, 562 code groups). The despatch begins on `00276` right and ends on `00278` left with the place, the date and the signature. Cipher stands on four of its pages; this is the third. The other three are not read.
@@ -546,3 +553,16 @@ Key: Mike German (Steps Ventures), transcription of the original key, CC BY 4.0.
 - **Count:** 212 cipher words (clear bridges excluded, *E. K. Mt.* as three): 176 as the key gives them, 13 one-digit slips inside multi-group words, 23 holes, of which 15 do not read as written and 8 rest on a reader's second reading of a doubtful digit (probable, counted as holes). **189 of 212 (0.892): read in part.** With second readings counted as read 197 of 212 (0.929). No way of counting reaches the bar (`p483/work/variants.py`).  **Round-18 review (PR #2730, 20 Dec 2026), the maintainers' conservative rule (second readings and one-digit clerk slips count as holes): 176 of 212 (0.830), 36 holes: read in part.**
 - **What it says:** the King's moves against the Lithuanian Hetman at the dietines, the court's talk of a Diet in the field and the enthronement of the prince, and the Imperial and Electoral ministers' view that the Hetman should be supported with a subsidy in money.
 - **Credit & Image Conditions:** Transcribed, decoded, read and translated by Andrew Aymeloglu (<https://github.com/aaymeloglu>) with Claude; one independent read-only AI review against the image (Gemini 4 Neon through Antigravity). No person compared the transcription with the image. The Stockholm clerk's decipherment is on the page and the readers saw it. Public Riksarkivet IIIF views only (`R0003596_00483`-`00484`, Public Domain Mark); no scans committed.
+
+## Resident Johan Henrik von Storren, Warsaw, May–October 1697 (`storren1697/`, added 22 Dec 2026, updated 25 Dec 2026)
+
+- **Archive:** Riksarkivet (Stockholm), *Diplomatica Polonica*, `SE/RA/2115/I/21/107` (`R0003658`, Public Domain Mark 1.0), previously marked *"no cipher seen"* in `research/sweep_2026-11_riksarkivet_turcica/findings.md` (line 44).
+- **Six dispatches (double dates OS/NS at the end of each letter, verified on the scans):**
+  1. **D1** — `25 May / 4 June 1697` (`00030R–00031L`, dated `31L`): 159 groups, 41 cipher words, 38 read (92.7%, 3 holes), `read in part`. Over `233`, the Stockholm clerk wrote *"gemelte drey"* (the said three). On `30R` clear text reads *"mit Ew. Königl. Maytt. ... hetten, hatt Er doch dabey zu verstehen gegeben, daß sich dabey so viel schwierigkeit [...] indem"*.
+  2. **D2** — `8 / 18 June 1697` (`00037R`, dated `38L`): 93 groups, 21 cipher words, 16 read (76.2%, 5 holes), `read in part`.
+  3. **D3** — `15 / 25 June 1697` (writer put `"1679"` on `51L`): 89 groups, 13 cipher words, 11 read (84.6%, 2 holes), `read` under the short-text floor rule (`floor_used: true`).
+  4. **D4** — `3 / 13 August 1697` (`00083L`, dated `84L`, **completely bare**, zero glosses): 13 groups, 5 cipher words, 5 read (100.0%, 0 holes), `read`.
+  5. **D5** — `24 August / 3 September 1697` (`00101R–00102L`): 178 groups, 37 cipher words, 32 read (86.5%, 5 holes), `read in part`. On `102L`, line 3 has null `351`, line 10 has clear *"deß"* + null `8` after `94.20`, and the clerk gloss over `165.112.35.44.28` reads *"zur neuen"*.
+  6. **D6** — `8 / 18 October 1697` (`00132L`): 24 groups, 8 cipher words, 7 read (87.5%, 1 hole), `read` under the short-text floor rule (`floor_used: true`).
+- **Files:** `storren1697/transcription_1697.txt`, `storren1697/decryption_1697.txt`, `storren1697/reading_1697.md`, `storren1697/translation_1697.md`, `storren1697/README.md`, `storren1697/verify_storren1697.py` (556 groups, 0 unmapped against `key.tsv` + `key_corrections.tsv`; 109 of 125 cipher words = 87.2% overall).
+- **Credit & Image Conditions:** Located, transcribed, decoded, read, and translated by Viktor Kvant (`kvant`, AI-assisted via Gemini/Antigravity, with dates, clear bridges, glosses, and `102L` verified on the scans during review; no human palaeographer checked all individual digits). Public Riksarkivet IIIF views only (`R0003658`, Public Domain Mark 1.0); no scans committed.

@@ -1,4 +1,4 @@
-# Reading, twenty-one Mazzini letters 1861-1864, key Petrarca Triumphus Mortis I 166-172
+# Reading, twenty-eight Mazzini letters 1861-1866, key Petrarca Triumphus Mortis I 166-172
 #
 # Each letter: the clear text around the cipher as printed, cipher words in bold, then the cipher words in order (the line
 # replay.py checks). A cipher word is given as the key spells it; a final '.' marks Mazzini's own abbreviation; [x] is a
@@ -130,3 +130,45 @@ Ho bisogno che 2000 siano dati quanto piú presto è possibile a **greco** Digli
 La missione per **l.** **[magior].** può essere assunta da **ga[v].** e da **cecovi** Ma bisognerebbe che tu o Fiorini o qualcuno andasse a spiegarla loro.
 
 ⟦l. [magior]. ga[v]. cecovi⟧
+
+## vmdccl: VMDCCL, to Maurizio Quadrio, a Lugano, [Londra], 20 novembre [1862] (vol. LXXIII p. 204)
+
+Non chiedere mai danaro a 200 [Greci]: [..] Ne chiederò probabilmente ad essi per **serbia** [..] Non mi dici nulla della mia lettera al **bezi** - 154 [Tirolo Italiano] - e mi preme assai sia rimessa.
+
+⟦serbia bezi⟧
+
+## vmdcclxxiv: VMDCCLXXIV, to Maurizio Quadrio, a Lugano, [Londra], 16 dicembre [1862] (vol. LXXIII pp. 255-256)
+
+Se, come or si dice, la coscrizione in Pol[onia] non ha luogo, anche il moto sarà differito. [..] Bada: a ogni modo 224 [Polonia] moverà **m[ar]zo**.
+
+⟦m[ar]zo⟧
+
+## vmdcccxiv: VMDCCCXIV, to Maurizio Quadrio, a Lugano, [Londra], 15 gennaio [1863] (vol. LXXIII p. 335)
+
+Compro [carabine] che ho bisogno di avviare in [Svizzera]. Avrei bisogno da Fiorini d'un **armaiolo** - o simile che volesse ricevere a **de[p]osito**. - Il **foliardi**, potrebbe aiutarlo. [..] Se ciò che chiedo può trovarsi presso **frontier.** di [Tirolo Italiano], per esempio, **coira**, o altro simile, meglio.
+
+⟦armaiolo de[p]osito foliardi frontier. coira⟧
+
+## vmdccccvi: VMDCCCCVI, to Maurizio Quadrio, a Lugano, [Londra], 24 marzo [1863] (vol. LXXIV pp. 115-116)
+
+Bisogna sostituire. Ma non sarebbe meglio impiantare **fab.** in **[bagolino]** - dove **fior.** e **guarn.** potrebbero occuparsene? Da [Svizzera] in [Tirolo Italiano] mi par difficile **cont.** Pensaci tu e [Bezzi]. A lui e a uno o due altri darò **convegno**.
+
+⟦fab. [bagolino] fior. guarn. cont. convegno⟧
+
+## vmmmcliii: VMMMCLIII, to Maurizio Quadrio, a Lugano, [Londra], 11 giugno [1866] (vol. LXXXII pp. 186-188)
+
+[..] viaggiatore che sta per partire alla volta di **sic.** [..] La via attraverso il **tir.** è lunga [..] Tu non parli una parola di **valt.** Intanto qui e dappertutto si dichiara ch'è in mano dei nostri. Perché allora parlare di mania per **sond.**? È o non è libero? [..] partirà di qui **piaz.** a quella volta. [..] sia per sorpresa in **tir.** [..] In **tir.** ci daranno probabilmente tempo, per non offendere **con[f].** - **ge[r].** Bada: **ro[c]ch.** ha il nostro 50 **fuc.**, disponibile [..] **mosto** dev'essere a momenti tra voi: è buono, voglioso d'azione.
+
+⟦sic. tir. valt. sond. piaz. tir. tir. con[f]. ge[r]. ro[c]ch. fuc. mosto⟧
+
+## vmmmccxiii: VMMMCCXIII, to Sara Nathan, a Lugano, [Londra], 1º agosto [1866] (vol. LXXXII p. 280)
+
+Penso che invece di M. la vecchia **belinz.** sarebbe meglio al caso. La persona inviata dovrebbe tenersi in riserva, verso la **chie[s]a** Vi serva di norma.
+
+⟦belinz. chie[s]a⟧
+
+## vmmmccxvii: VMMMCCXVII, to Sara Nathan, a Lugano, [Londra], 3 agosto [1866] (vol. LXXXII pp. 284-285)
+
+Se potete far giungere l'unita, benché arretrata e probabilmente inutile oggi, fatelo **doman** Odo del matrimonio pel 12.
+
+⟦doman⟧

@@ -1,7 +1,9 @@
-"""Apply the frozen key to Houtrouw's p_first column. No lookup uses the readings."""
+"""Apply the frozen key to Houtrouw's p_first column. No lookup uses the readings.
+
+This replays the state of 14 December 2026. The profile now follows second_pass_2026-12-25/count.py.
+"""
 import csv
 import hashlib
-import json
 import re
 import sys
 import unicodedata
@@ -123,7 +125,6 @@ def reading():
 def check(write=False):
     """Check every position, strict word, clear span, profile count and hole."""
     counts = {r['doc']: r for r in rows('open_counts.tsv')}
-    entries = {t['doc']: t for t in json.loads(text('profile.json'))['outcome'].get('texts', [])}
     pairs = ['# model: es-modern', '# source: numerals_v4.tsv p_first + KEY_FROZEN.tsv',
              '# note: All nine bodies. Lexical values before inflection. Operators emit no separate letters.']
     totals = [0] * 6
@@ -159,9 +160,6 @@ def check(write=False):
         fields = ['numeric', 'mapped', 'cs', 'plural', 'words', 'holes']
         assert values == [int(counts[doc][f]) for f in fields]
         totals = [a+b for a,b in zip(totals, values)]
-        if not write:
-            t = entries[doc]
-            assert (t['cipher_words'], t['holes'], t['read_share']) == (n, h, round((n-h)/n, 3))
         print(doc, f'{n-h}/{n} cipher words, {h} holes')
     assert totals == [int(counts['ALL'][f]) for f in fields] == [316, 270, 24, 24, 212, 56]
     output('validation.tsv', '\n'.join(pairs) + '\n')

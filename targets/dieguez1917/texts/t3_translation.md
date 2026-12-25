@@ -1,0 +1,3 @@
+# 15 December 1917, XI/481.5/34, part 1, PDF p. 296
+
+It is with satisfaction that I have the honour to inform you that the rebellion of Gutiérrez and Coss was not supported in this State, and although they have not been overtaken, the number of their companions grows less every day. Tonight 100 more cavalrymen set out to pursue them, and I have hopes that these individuals, convinced of their failure, will give themselves up. Today the licenciado Gustavo Espinoza Mireles took office as Constitutional Governor of the State, with the approval of the people. As my presence here is not needed, I shall leave today at midnight for Monclova, in obedience to your orders and accompanied by Generals Breceda and Zuazua. Respectfully, the General commanding, M. M. Diéguez.

@@ -1,0 +1,213 @@
+{
+ "schema_version": 1,
+ "target": "kopp1921no948",
+ "title": "Berlin to Moscow, VIOLET radiogram 948, 7 January 1921: Łapiński on Piłsudski’s journey, the White generals and Wilno (catalogue 12136)",
+ "documents": [
+  {
+   "id": "12136",
+   "read": "read in part",
+   "shelfmark": "Central Military Archive, Warsaw (CAW-WBH), Polish High Command Division II, I.301.8.660, part 7, PDF p. 18; part 7, PDF p. 19; part 7, PDF p. 20",
+   "date": "7 January 1921",
+   "year": 1921,
+   "country": "Soviet Russia",
+   "route": "Viktor Kopp, Berlin → Georgy Chicherin, Moscow",
+   "places": {
+    "from": "Berlin",
+    "to": "Moscow"
+   },
+   "language": "Russian in Latin transliteration",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 797,
+    "distinct": 26,
+    "unit": "letters",
+    "measured": true,
+    "file": "ciphertext.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703130939id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_7.pdf#page=18",
+    "image_quality": "fair",
+    "notes": "Two independent transcriptions by the project (22 Dec 2026), merged in transcription.tsv. Letters lost in reception stand as ?."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "transposition"
+  ],
+  "summary": "Single columnar transposition of Latin-transliterated Russian (VIOLET), width 27, 797 letters.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-25",
+  "human_role": "Jacob Houtrouw directed the work with AI models. No person has compared the letters with the scan.",
+  "models": [
+   "Claude Opus 5.6 (key)",
+   "Claude Opus 5.5 (reading, translation)"
+  ],
+  "prior_solution": {
+   "exists": "unknown",
+   "found": "not found",
+   "used": false,
+   "where": "Contributor: this repository, its issues and the web, 24 Dec 2026. Review: repository and HCPortal AI register. Printed Soviet collections not searched."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "transcription"
+  ],
+  "tools": [
+   "Contributor’s annealer over column orders (not seen by the review)",
+   "Review’s own annealer"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "Two independent transcriptions of the sheets by the project’s second reader.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Contributor: widths 10-36 annealed; width 27 stood out.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "what": "Contributor: full Russian text with every corrected letter marked, and translation.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Review: own annealer; 8 of 8 random starts gave the issue order exactly (1.053 a letter; letters shuffled at most -0.270). With corrected cells blank: issue order 1.021; best random -0.602 (5,000 random orders).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Review: order applied to the project’s transcriptions gives the contributor’s rows; recount 63 of 121 words as received.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Annealing over column orders, scored with a four-gram model; no plaintext or crib. The review found the same order again with its own annealer.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered"
+  ],
+  "fraction_read": 0.520661,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading.tsv: 63 of 121 words as received, transmitted stops counted as words; 56 corrected and 2 unread words are holes.",
+  "verification": [
+   "matched control",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-25",
+   "verdict": "not applicable",
+   "notes": "A transposition only moves letters, so the substitution-pairs test does not apply. See the control step."
+  },
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "solution",
+    "date": "2026-12-25",
+    "note": "With Claude. Column order, reading and translation (issue #3768, CC BY 4.0).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3768"
+   },
+   {
+    "who": "bourdeau",
+    "role": "transcription",
+    "date": "2026-12-22",
+    "note": "Two independent AI transcriptions of the sheets.",
+    "source": "research/hunt_2026-12-22/wbh_a/transcripts"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-22",
+    "note": "Catalogue 12136."
+   }
+  ],
+  "provenance": "contributed",
+  "gaps": [
+   {
+    "item": "56 corrected words",
+    "blocker": "workable",
+    "detail": "76 letters to be compared with the scan."
+   },
+   {
+    "item": "2 unread words",
+    "blocker": "workable",
+    "detail": "Compare with the scan; look for a second reception."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "12136",
+    "label": "catalogue 12136",
+    "transcription": [
+     "transcription.tsv",
+     "ciphertext.txt"
+    ],
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "ru",
+    "summary": "Continuation of no. 947 from Łapiński: a Sejm delegation will probably go to Paris with Piłsudski; France has given up the Russian reactionary generals and will treat Poland as a factor of balance in the east; Warsaw would give up Central Lithuania and Wilno if Kovno Lithuania joined the Little Entente.",
+    "cipher_words": 121,
+    "holes": 58,
+    "read_share": 0.520661,
+    "note": "Transmitted stops count as words; every word with a corrected letter is a hole.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Issue review of #3768 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Connected Russian; two neighbouring words in the sentence on Wilno are open, so what is known about Kovno’s terms is not certain. The rest is clear and the translation follows it."
+    }
+   }
+  ]
+ }
+}

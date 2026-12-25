@@ -23,6 +23,8 @@ for ln in open(os.path.join(H, 'transcription.txt'), encoding='utf-8').read().sp
         out = ''
         for g in w.replace(' ', ',').split(','):
             if not g.isdigit():
+                if '?' in g:  # a figure under a blot: left unread
+                    out += '?'
                 continue
             v, tier = key.get(int(g), ('?', 'none'))
             out += v if len(v) <= 2 else ' ' + v + ' '

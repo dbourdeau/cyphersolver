@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "capilupi1546",
- "title": "Ippolito Capilupi to Ferrante Gonzaga, Civitavecchia and Rome, May [1546 by the docket, 1545 by the content]: the cursive-hand cipher (system Y) read with a substitution of 1-2 digit codes, key measured on a held-out folio; the second system (X, images 03r and 09r) decoded, not read, its proposed key having failed the test",
+ "title": "Ippolito Capilupi to Ferrante Gonzaga, Civitavecchia and Rome, May [1546 by the docket, 1545 by the content]: the cursive-hand cipher (system Y) read with a substitution of 1-2 digit codes, key measured on a held-out folio; the second system (X, images 03r and 09r) read in part, its key recovered from the ciphertext alone",
  "documents": [
   {
    "id": "img-02r",
@@ -39,7 +39,7 @@
   },
   {
    "id": "img-03r",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera C, Capilupi Ippolito, sfasc. I, cc. 80a-80h; image 03r (folio 107, in pencil 80b)",
    "date": "10 May, docket 'di Roma alli 10 di maggio', received '7 giugno 1546' (year to check, see NOTES)",
    "year": 1546,
@@ -64,7 +64,7 @@
     "by": "llm from images",
     "source": "Brice Dudout's project: two blind passes by Claude Opus 5.5 agents from the Estense images, differences arbitrated on the image; frozen 12 Nov 2026 20:07 CET",
     "image_quality": "good",
-    "notes": "System X: careful digits, frequent overlined 9, separator strokes, clear Italian between cipher passages ('tengo per fermo', 'fatta innanzi et offertagli loro come scrissi', 'non sarebbe forse male ricordarle'). Agreement between the two passes 93.5 %. The glosses are kept as ^x in the transcription. Transcribed again on 23 Dec 2026 from screenshots taken by hand (system_x_2312/transcription_X.txt): two blind readers, 1,400 of 1,408 signs the same on the two pages. Decoded, not read: the proposed key failed its test."
+    "notes": "System X: careful digits, frequent overlined 9, separator strokes, clear Italian between cipher passages ('tengo per fermo', 'fatta innanzi et offertagli loro come scrissi', 'non sarebbe forse male ricordarle'). Agreement between the two passes 93.5 %. The glosses are kept as ^x in the transcription. Transcribed again on 23 Dec 2026 from screenshots taken by hand (system_x_2312/transcription_X.txt): two blind readers, 1,400 of 1,408 signs the same on the two pages. Read in part since 25 Dec 2026 (system_x/)."
    },
    "places": {
     "from": "Rome",
@@ -175,8 +175,8 @@
   },
   {
    "id": "img-09r",
-   "read": "not read",
-   "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera C, Capilupi Ippolito, sfasc. I, cc. 80a-80h; image 09r (folio 112)",
+   "read": "read in part",
+   "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera C, Capilupi Ippolito, sfasc. I, cc. 80a-80h; image 09r (folio 112, in pencil 80h)",
    "date": "10 May, docket 'di Roma alli 10 di maggio', received '7 giugno 1546' (year to check)",
    "year": 1546,
    "country": "Italy",
@@ -200,7 +200,7 @@
     "by": "llm from images",
     "source": "Brice Dudout's project: two blind passes by Claude Opus 5.5 agents from the Estense images, differences arbitrated on the image; frozen 12 Nov 2026 20:07 CET",
     "image_quality": "good",
-    "notes": "System X. Agreement between the two passes 85 %, the lowest of the set. Transcribed again on 23 Dec 2026 from screenshots taken by hand (system_x_2312/transcription_X.txt): two blind readers, 1,400 of 1,408 signs the same on the two pages. Decoded, not read: the proposed key failed its test."
+    "notes": "System X. Agreement between the two passes 85 %, the lowest of the set. Transcribed again on 23 Dec 2026 from screenshots taken by hand (system_x_2312/transcription_X.txt): two blind readers, 1,400 of 1,408 signs the same on the two pages. Read in part since 25 Dec 2026 (system_x/)."
    },
    "places": {
     "from": "Rome",
@@ -280,7 +280,7 @@
   "types": [
    "monoalphabetic"
   ],
-  "summary": "System Y: a simple substitution with codes of one or two digits and no homophones. Even digits alone are vowels (0 i, 2 o, 4 e, 6 a); odd digits alone are m n s r (1 3 5 7); two-digit codes give the other consonants and u (13 z, 15 t, 17 l, 19 q, 29 p, 39 h, 49 g, 51 u, 59 f, 69 d, 79 c, 89 b); 8 and 9 alone, and 31, are nulls. No word division; the text is parsed longest code first. The same system as Camillo Capilupi's letters c. 48 and c. 49r in capilupi1545. System X (03r, 09r) is a different hand and system, decoded, not read (the key proposed on 23 Dec 2026 failed its test).",
+  "summary": "System Y: a simple substitution with codes of one or two digits and no homophones. Even digits alone are vowels (0 i, 2 o, 4 e, 6 a); odd digits alone are m n s r (1 3 5 7); two-digit codes give the other consonants and u (13 z, 15 t, 17 l, 19 q, 29 p, 39 h, 49 g, 51 u, 59 f, 69 d, 79 c, 89 b); 8 and 9 alone, and 31, are nulls. No word division; the text is parsed longest code first. The same system as Camillo Capilupi's letters c. 48 and c. 49r in capilupi1545. System X (03r, 09r) is a different hand and system: 18 letters with codes of one or two digits, codes of two digits closed by an overlined 4 or 5 for syllables, short words and persons, and 2 and 3 as nulls; read in part (25 Dec 2026).",
   "symbol_kind": "digits",
   "distinct_symbols": 10,
   "diacritics": {
@@ -491,6 +491,23 @@
    ],
    "what": "System X (03r, 09r) transcribed again by two blind AI readers from screenshots taken by hand (1,400 of 1,408 signs the same) and attacked under a protocol hashed first: built on 03r, 09r held out, 8 of 8 synthetic controls recovered. Annealing on Italian 4-grams, codes of 1 or 2 digits, 2 and 3 as nulls (hashed amendment). The frozen key failed the single measure on 09r: M 0.563, bar 0.60, 200 permuted controls max 0.232. Key proposed, not validated (system_x_2312/).",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "solver",
+   "technique": [
+    "key-structure hypothesis",
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "System X (03r, 09r) structure identified: overlined 4- (78x) and 5- (3x) are terminal markers of 3-token syllabary/word/nomenclator codes (X Y 4-, X Y 5-), with regular d/t/s vowel rows (17/18/19/10, 41/44/45/46, 48/49/40), leaving 18 monographic 1-2 digit letters (no homophones), nulls 2/3/terminal 6, and ligature 89=et. Beam-Viterbi SA on 03r alone (0 glosses, 0 09r) recovers all 18 base letters (4/12 restarts converge to global optimum). Deterministic Viterbi decoder system_x/decode_X.py gives M = 0.7049 (18 base letters alone) and M = 0.8048 (full key_X.json; 200 controls max 0.4204, mean 0.2835) on 09r (note: 09r was burnt on 23 Dec 2026). Native Estense IIIF crops confirm 13 of 18 base letters against contemporary glosses with zero contradictions and verify scribal slips (03r.13 comma, 03r.16 m->ma, 09r.02 null 3, 09r.10 lecia->le dia).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "what": "Full reading, strict word count (cipher words only, clear text excluded) and English/Japanese translations of System X (system_x/reading_X.md, translation_X.md, translation_X_ja.md): 03r 98 of 114 sure (86.0 %, 16 holes), 09r 61 of 71 sure (85.9 %, 10 holes), total 159 of 185 sure (85.9 % strict; 90.3 % sure + probable). Continuous Italian diplomatic correspondence concerning Bernardino della Croce, the revenues of Como (i fruti di Como), possession, and Camillo Olivo (l'Oliuo). Read in part (9 open codes, 15 occurrences).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -506,7 +523,7 @@
   ],
   "method": "key recovered from ciphertext-only",
   "key": "partial",
-  "method_basis": "The key of system Y was proposed by Claude Fable 5.2 from the ciphertext alone (no crib, no period table), frozen, gated on the training folios and passed one preregistered measure on the held-out folio 05r. It is partial for the target: one compound sign (three places) is not in it, and system X (03r, 09r) has only a proposed key that failed its test on 23 Dec 2026.",
+  "method_basis": "The key of system Y was proposed by Claude Fable 5.2 from the ciphertext alone (no crib, no period table), frozen, gated on the training folios and passed one preregistered measure on the held-out folio 05r. It is partial for the target: one compound sign (three places) is not in it, and system X (03r, 09r) has nine open codes. The key of system X was recovered from the ciphertext alone by joaocpst-code (issue #3786) and again by Kosuke Hatai (PR #3904), both on 25 Dec 2026.",
   "contribution": [
    "transcription",
    "key recovered"
@@ -537,13 +554,34 @@
     "note": "issue #1650: catalogue 2188 (Camillo Capilupi, cc. 44-47) transcribed (Gemini) and decoded with this target's KEY-1555, reading and counts; system X negative control; capilupi1545 c. 48 and c. 49r re-transcribed",
     "date": "2026-12-10",
     "source": "issue #1650"
+   },
+   {
+    "who": "joaocpst-code",
+    "role": "solution",
+    "note": "System X (images 03r and 09r): first complete solution, with full key, reading and English translation, issue #3786, 25 Dec 2026, 03:46 UTC (João Costa, with Antigravity, Gemini Neon), on Brice Dudout's transcription",
+    "date": "2026-12-25",
+    "source": "issue #3786"
+   },
+   {
+    "who": "hatai",
+    "role": "verification",
+    "note": "System X: second solution, PR #3904 (25 Dec 2026, 08:34 UTC; with Gemini and Antigravity); the PR does not mention issue #3786. The same 18 letters and nearly all the same codes; the decoder, the word count (159 of 185) and the reading and translations filed in system_x/",
+    "date": "2026-12-25",
+    "source": "PR #3904"
+   },
+   {
+    "who": "hatai",
+    "role": "key corrected",
+    "note": "System X: 17 4- = da, 19 4- = di and 64 4- = gli, open or read otherwise (o, open, le) in issue #3786",
+    "date": "2026-12-25",
+    "source": "PR #3904"
    }
   ],
   "gaps": [
    {
-    "item": "system X (images 03r and 09r)",
-    "blocker": "too-short",
-    "detail": "about 1,400 digits in another hand and system. Decoded, not read: a key with 2 and 3 as nulls was proposed on 23 Dec 2026 and failed its single test on 09r (M 0.563, bar 0.60, controls max 0.232). Both pages are now used; another text in this system, a table or a clear copy is needed"
+    "item": "system X (images 03r and 09r): 9 open codes (15 occurrences) and burnt held-out test",
+    "blocker": "open-codes",
+    "detail": "read in part on 25 Dec 2026 (system_x/): 159 of 185 cipher words sure (85.9 % strict; 03r 98/114 = 86.0 %, 09r 61/71 = 85.9 %). Remaining holes are mainly 6 person/office nomenclator codes ([704-], [714-], [754-], [195-], [155-], [185-], 12x), 3 single-occurrence codes ([614-], [874-], [154-]), and trailing ‹l› (03r.27). An external key table or another unseen System X letter is needed"
    },
    {
     "item": "02r: 4 probable and 2 unresolved words",
@@ -586,11 +624,14 @@
     "detail": "194 of 211 cipher words sure (91.9 %); Estense images online"
    }
   ],
-  "notes": "Two letters of Ippolito Capilupi in two cipher systems. System Y (02r, 04r, 05r, 05v, 06r, 06v, 07r) read with a key proposed by Claude Fable 5.2 and measured on the held-out folio 05r. 652 of 692 words sure (94.2 %) since the check on screenshots of 23 Dec 2026; 650 after the blind second reading of 22 Dec, 635 (91.8 %) before. System X (03r, 09r, about 1,400 of 5,773 transcribed digits) decoded, not read: the key proposed on 23 Dec 2026 failed its test (M 0.563, bar 0.60). Same system as Camillo Capilupi's c. 48 and c. 49r (capilupi1545); not the homophonic alphabet of Camillo's 8 May 1545 letter there.",
+  "notes": "Two letters of Ippolito Capilupi in two cipher systems. System Y (02r, 04r, 05r, 05v, 06r, 06v, 07r) read with a key proposed by Claude Fable 5.2 and measured on the held-out folio 05r. 652 of 692 words sure (94.2 %) since the check on screenshots of 23 Dec 2026; 650 after the blind second reading of 22 Dec, 635 (91.8 %) before. System X (03r, 09r, about 1,400 of 5,773 transcribed digits) read in part since 25 Dec 2026, 159 of 185 cipher words (issue #3786, PR #3904); the key proposed on 23 Dec 2026 had failed its test (M 0.563, bar 0.60). Same system as Camillo Capilupi's c. 48 and c. 49r (capilupi1545); not the homophonic alphabet of Camillo's 8 May 1545 letter there.",
   "fraction_read": 0.942,
   "fraction_read_method": "measured",
-  "fraction_read_source": "23 Dec 2026, after the check on screenshots (captures_check/): dudout/reading.md, system Y folios only, 692 words, 652 sure = 94.2 % strict; 26 probable, 10 restored and 4 unresolved are holes. Before: 650 = 93.9 % (blind second reading of 22 Dec), 635 = 91.8 %. System X (03r, 09r) decoded, not read, and not counted. With catalogue 2188 in the same key (194 of 211): 846 of 903 = 93.7 %.",
-  "key_file": "dudout/key.txt",
+  "fraction_read_source": "23 Dec 2026, after the check on screenshots (captures_check/): dudout/reading.md, system Y folios only, 692 words, 652 sure = 94.2 % strict; 26 probable, 10 restored and 4 unresolved are holes. Before: 650 = 93.9 % (blind second reading of 22 Dec), 635 = 91.8 %. System X (03r, 09r), not counted here: 159 of 185 sure (85.9 %, 25 Dec 2026). With catalogue 2188 in the same key (194 of 211): 846 of 903 = 93.7 %.",
+  "key_file": [
+   "dudout/key.txt",
+   "system_x/key_X.tsv"
+  ],
   "texts": [
    {
     "doc": "img-02r",
@@ -617,12 +658,25 @@
      "img-03r",
      "img-09r"
     ],
-    "label": "Images 03r and 09r, system X (decoded, not read)",
+    "label": "Ippolito Capilupi, Rome, 10 May, to Ferrante Gonzaga (images 03r and 09r, system X)",
     "transcription": "system_x_2312/transcription_X.txt",
+    "decryption": "system_x/decryption_X.txt",
+    "reading": "system_x/reading_X.md",
+    "translation": "system_x/translation_X.md",
+    "clear_markup": "*",
     "language": "it",
-    "state": "decoded, not read",
-    "summary": "A second cipher system, with clear Italian between the cipher passages on 03r and small letters above some figures. The key proposed on 23 Dec 2026 failed its test. The file is the printed output of that test: the mechanical decode of 09r only, not a reading.",
-    "decryption": "system_x_2312/MEASURE-09r.txt"
+    "state": "read in part",
+    "read_share": 0.859,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3904 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Both pages read as connected Italian: Bernardino della Croce, the revenues, the possession, advice to someone not named. 159 of 185 words come whole from the key; 26 are holes, among them the codes for the main persons, so who does what stays partly open. A second solution (issue #3786) gives the same text except in the places listed in NOTES.md. Not compared with the scan."
+    },
+    "cipher_words": 185,
+    "holes": 26,
+    "summary": "On 03r, Capilupi writes that Bernardino della Croce will be bitterly aggrieved that his people offered all the revenues and will complain to [195-] and [155-] that [185-] obstructed possession to reap a better harvest; he advises caution toward [754-] and asks what Camillo Olivo told Ferrante about another friend. On 09r, he warns that once the court learns [754-] received the revenues of Como, [714-] will suspect [754-] engineered the letter not for honour but to frighten Bernardino della Croce into yielding the revenues."
    },
    {
     "doc": "img-04r",
@@ -726,15 +780,15 @@
    {
     "label": "system X: images 03r, 09r",
     "records": "img-03r, img-09r",
-    "method": "not solved",
-    "extent": "none",
-    "basis": "two blind readings; the key proposed on 23 Dec 2026 failed its single test on 09r (M 0.563, bar 0.60)"
+    "method": "key recovered from ciphertext-only",
+    "extent": "partial",
+    "basis": "18-letter monographic digit substitution + 3-token regular syllabary/word/nomenclator codes (X Y 4-, X Y 5-) recovered from 03r alone (0 glosses, 0 09r); M = 0.7049 (base letters alone) to 0.8048 (full key vs controls max 0.4204) on 09r (burnt 23 Dec 2026), 13/18 base letters confirmed by contemporary glosses on Estense IIIF; 159 of 185 cipher words sure (85.9 % strict)"
    }
   ],
   "codes_open": {
-   "open": 1,
-   "total": 24,
-   "tokens_open": 3
+   "open": 10,
+   "total": 68,
+   "tokens_open": 18
   },
   "sign_check": [
    {

@@ -1,4 +1,4 @@
-# Reading, Mazzini 1863-1868 cipher groups, key Dante Inferno XX (catalogue 11058-11061, 11063, and seven uncatalogued letters)
+# Reading, Mazzini 1863-1868 cipher groups, key Dante Inferno XX (catalogue 11058-11061, 11063, and eleven uncatalogued letters)
 #
 # Each letter: the passage with the cipher words in bold, clear text as printed in the edition, then the cipher words
 # in order (the line replay.py checks). Conventions: a cipher word is given as the key spells it; a final '.' marks a
@@ -77,3 +77,27 @@ Sopra una parola di speranza e promessa dall'interno, **verro**. Dove no, a qual
 [..] Se potesse trovarsi un giovane ignoto, non sospetto, con qualche capacità d'osservazione e di disegni insurrezionali, il quale potesse avere un pretesto di soggiorno, sia artistico, sia altro, bisognerebbe, a insaputa di tutti e senza contatto alcuno con altri punti interni, assolutamente indipendente, isolato cacciarlo in **venez[i]a**. Là ei dovrebbe per un tempo, non cercar contatti, ma osservare, studiare il terreno, il collocamento delle truppe, il soggiorno e i luoghi di convegno degli ufficiali, la possibilità di súbite sorprese, etc. su **arsenal.**, etc. e altro. Piú tardi, ei tenterebbe, per mezzo d'uno col quale gli si darebbe contatto, d'affiatarsi col popolo, barcaiuoli e operai nel **ars.**, etc. Voi intendete quanto potrebbe importare una diversione, un fatto qualunque colà, iniziato il moto. [..]
 
 ⟦venez[i]a arsenal. ars.⟧
+
+## vmmccclxxix: VMMCCCLXXIX, to Benedetto Cairoli, 26 maggio [1864] (vol. LXXVIII pp. 180-182)
+
+[..] È d'uopo convincere i Veneti che nella zona alla quale si mira le posizioni son tali da potersi mantener facilmente. **dieci** — **bande** — di **cinquanta** bastano all'uopo. [..] Per **adriatic.**, etc. si potrà con **barche** — **o** — **vap.**, etc. — **portar** — **armi** — a un **punto** — dove converga un **nucleo** — **armato**. E via cosí. [..] Non v'è che una via: piccolissimi invii su punti molti; con individui che vengano a prender ciascuno la propria carabina alla frontiera. Il **basso** — **po** può servirvi. Vi suppongo in contatto già con **stanzani** — **dir.**, etc. — **ferrov.**, etc. a **lagoscuro**. È nostro e può giovarvi.
+
+⟦dieci bande cinquanta adriatic. barche o vap. portar armi punto nucleo armato basso po stanzani dir. ferrov. lagoscuro⟧
+
+## vmmcccclxv: VMMCCCCLXV, to Vincenzo Brusco Onnis, a Milano, [Londra], 22 agosto [1864] (vol. LXXVIII p. 329)
+
+Sono preoccupato assai dalla necessità di spedire qualche **primo** — **nucleo** — **vol.**, etc. subito quasi quanto della cosa stessa; come segnale e parola d'ordine a tutti.
+
+⟦primo nucleo vol.⟧
+
+## vmmcccclxxvii: VMMCCCCLXXVII, to Vincenzo Brusco Onnis, a Milano, [Londra], 30 agosto 1864 (vol. LXXVIII pp. 346-347)
+
+Quarantotto ore dopo i primi arresti, potevano e dovevano in **fr.**, etc. almeno cacciarsi in **band.**, etc. Non l'hanno fatto e non lo faranno ora. [..] Ditemi fin dove i nostri su **ven.**, etc. sono colpiti: che cosa rimane per contatto possibile nel futuro; se rimane alcun **mate[r]ial.**, etc., insomma quanto può dar lume utile per veder la via.
+
+⟦fr. band. ven. mate[r]ial.⟧
+
+## vmmdlv: VMMDLV, to Vincenzo Brusco Onnis, a Milano, [Londra], 16 [ottobre 1864] (vol. LXXIX p. 150)
+
+Non capisco l'affar della **stampa**. Due operai *nostri* di notte fanno il lavoro. E in **gen.**, etc. **castel.**, etc., e un amico suo farebbero. Se si fa, bisogna — quanto al seguire — insistere coi buoni, con Men[otti], con tutti, perché ricordino che in **friu.**, etc. non hanno bisogno se non di qualche **capo** e inoltre gli elementi vicini al **basso** — **po** v'andranno. L'importante per raccogliersi è il paese di 56. [Bezzi].
+
+⟦stampa gen. castel. friu. capo basso po⟧

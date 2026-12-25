@@ -1,6 +1,6 @@
 # lutovinov1921no553: Yuri Lutovinov (relaying Karl Schroeder and Jacob Reich 'Thomas') to Mikhail Kobetsky, Grigory Zinoviev, Karl Radek, and Maxim Litvinov, Berlin to Moscow, 21 June 1921: SWET-Latin Radiogram Nr 553 on KAPD and Italian PSI delegates to the Third Comintern Congress (CAW-WBH I.301.8.660/3 pp. 21-22, catalogue 9043)
 
-Status: read in part (strict cipher-word share `59 / 72 = 81.94%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921_latin/key.tsv` table and 25-column SWET Order `049a`; `317 / 320 = 99.1%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `59 / 72 = 81.94%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921_latin/key.tsv` table and 25-column SWET Order `049a`; `317 / 320 = 99.1%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

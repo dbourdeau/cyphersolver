@@ -1,0 +1,352 @@
+{
+ "schema_version": 1,
+ "target": "ferrara1486valentini",
+ "title": "Cesare Valentini, Ferrarese envoy, to Ercole I d'Este, Pozsony 1486 (ASMo Ambasciatori Ungheria b. 1/13; DECODE R1119, R1121): key rebuilt from a contemporary decipherment and tested on a held-out letter",
+ "documents": [
+  {
+   "id": "R1121",
+   "read": "not read",
+   "shelfmark": "ASMo, Cancelleria, Carteggio Ambasciatori, Ungheria b. 1/13 no. 22 (DECODE R1121; Vestigia 1512; MNL OL DF 294584)",
+   "date": "7 Oct 1486",
+   "year": 1486,
+   "country": "Ferrara",
+   "route": "Pozsony -> Ferrara",
+   "places": {
+    "from": "Pozsony",
+    "to": "Ferrara"
+   },
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Contemporary decipherment on slip 46, pasted on the verso of the same leaf (no. 22c, Vestigia 4011, DF 294584-c)",
+    "partial": false
+   },
+   "length": {
+    "tokens": 468,
+    "distinct": 68,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription/R1121_cipher_tokens.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Vestigia web copies of recto and verso (3072x4096)",
+    "image_quality": "fair",
+    "notes": "Single reader; cipher lines 1-11 aligned word by word with slip 46 (transcription/R1121_alignment_v1.0.txt). Word and name signs count as one token each; clear runs and the clear code word 'ambigo' excluded. Training text of the key."
+   }
+  },
+  {
+   "id": "R1119",
+   "read": "not read",
+   "shelfmark": "ASMo, Cancelleria, Carteggio Ambasciatori, Ungheria b. 1/13 no. 9 (DECODE R1119; Vestigia 1425; MNL OL DF 294499)",
+   "date": "4 Aug 1486",
+   "year": 1486,
+   "country": "Ferrara",
+   "route": "Pozsony -> Ferrara",
+   "places": {
+    "from": "Pozsony",
+    "to": "Ferrara"
+   },
+   "language": "Italian",
+   "pages": 3,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Slip no. 9a (Vestigia 1426, DF 294499-a), catalogued as a simple copy: a contemporary clear text of the cipher passages; hand attributed to Giovanni Maria Parenti (Valentini's chancellor) by Kuffart, Verbum 23/2 (2022), App. II p. 325; a Ferrarese origin is not excluded (the hand resembles 20a, DF 294575-a); originals at ASMo not seen",
+    "partial": false
+   },
+   "length": {
+    "tokens": 138,
+    "distinct": 41,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription/R1119_cipher_tokens.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Vestigia 1425 p. 3 web copy (3072x4096); blind second transcription from the DECODE images",
+    "image_quality": "fair",
+    "corrections": 0,
+    "notes": "Frozen before decoding. A blind second reader (blind/) agrees on 114 of 132 two-sided positions (86.4%). Held-out text of the key."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Homophonic letter substitution in graphic signs (up to 4 signs for i), a sign for ss, word signs for et, con, che and perche, and name signs for the Queen and the Kings of France and Hungary; word gaps kept, clear words mixed in.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 52,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true,
+   "max_per_vowel": 4,
+   "max_per_consonant": 3,
+   "per_letter": {
+    "a": 2,
+    "c": 2,
+    "d": 2,
+    "e": 3,
+    "i": 4,
+    "l": 2,
+    "m": 2,
+    "n": 2,
+    "o": 2,
+    "p": 3,
+    "q": 2,
+    "r": 2,
+    "t": 2,
+    "u": 3
+   }
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 9,
+   "kinds": [
+    "common words",
+    "names",
+    "titles"
+   ],
+   "unread_groups": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "random",
+  "word_division": "kept",
+  "doubled_letters": "special sign for ss; other doubles written twice",
+  "sibling_key": "Ferrarese keys of 1482 (sadoleto1482) and 1491 (costabili1491) compared by sign value: different alphabets. Not used.",
+  "notes": "distinct_symbols counts the rows of key.tsv (41 letter signs with 2+ witnesses, 2 with one, 9 word and name signs or groups). The clear word 'ambigo' stands for Oratore/Ambasciatore. Whether the unexplained signs are nulls is not established."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Contemporary clear texts of 1486: slip 46, the decipherment on the verso of R1121 (Vestigia 4011), and slip 9a with R1119 (Vestigia 1426; hand attributed to Valentini's chancellor G. M. Parenti by Kuffart 2022, a Ferrarese origin not excluded). Not printed in MDE III or IV; no key found anywhere (PRIOR_ART.md).",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Malcolm McBratney set the task and the rules (freeze before decode, held-out letter, blind second reader, 5,000-shuffle controls at two seeds). AI agents transcribed, aligned, built the key, decoded and scored; no person checked a sign against the image.",
+  "tools": [
+   "scripts/decode.py",
+   "scripts/controls.py (key-shuffle and ciphertext-shuffle controls)",
+   "scripts/align_blind.py (Needleman-Wunsch)",
+   "stamps/stamp.sh (RFC 3161 x4 + OpenTimestamps)"
+  ],
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "literature search",
+   "what": "BRK-R1121: DECODE R1121, Vestigia and Cyphersolver checked; the verso slip 46 (Vestigia 4011) is the decipherment of the foot cipher. Work on R1121 as a first break stopped.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "access",
+   "what": "Vestigia web copies of R1121 recto and verso and R1119 p. 3 fetched and hashed (sha256 in KEY_R1121_v1.0.md and the CMP notes).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching",
+    "manual reconstruction"
+   ],
+   "what": "R1121 cipher lines 1-11 aligned word by word with slip 46; 41 letter signs with 2+ witnesses, 2 with one, 9 word and name signs. Key and alignment frozen and stamped 2026-12-25T02:46:31Z.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "R1119 p. 3 cipher paragraph transcribed in the key's labels before any decode (138 tokens); frozen and stamped 2026-12-25T02:47:44Z.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "prediction",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Frozen key applied once to R1119; slip 9a opened only afterwards and used as reference: 111 of 138 tokens right (80.4%; 86.7% of in-key tokens).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "5,000 key shuffles at seeds 20261112 and 7: 0 reach 111 (max 37 and 31). 5,000 ciphertext shuffles with the real key at both seeds: 0 (max 21 and 19).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "what": "Second pass, labelled as such: EQ = a, PHI = con, f4x = per from slip 9a give 118 of 138 (85.5%). Not tested on a new passage; not in the key file.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Blind second transcription of R1119 from the DECODE images by an isolated agent (stamped 03:14:05Z); label map frozen 03:15:42Z; agreement 114 of 132 two-sided positions (86.4%); frozen key on the blind text 97 of 138 (70.3%).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "what": "R1119 decryption made into a reading with holes: 25 cipher words, 13 holes, 12 read (48.0%): decoded, not read. Text known from slip 9a.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Key values compared with the Ferrarese keys of sadoleto1482 and costabili1491 by shape label: different alphabets.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "literature search",
+   "what": "FILE-FER-01: MDE III pp. 110-208 and MDE IV pp. 361-396 read in HathiTrust full text; Cryptiana (24 pages), Lasry's GL.htm and HistoCrypt 2020/2023, Cyphersolver issues, PRs and code, Zenodo, arXiv, GitHub: no key and no printed decipherment of either passage.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "literature search",
+   "technique": [
+    "other"
+   ],
+   "what": "Correction: who wrote slip 9a. Kuffart 2022 (Verbum 23/2, App. II p. 325) puts it in the hand of Valentini's chancellor G. M. Parenti; a web-image hand comparison (one reader) was inconclusive and found it close to 20a (DF 294575-a), called Ferrarese by Kuffart 2023. The filed wording 'chancery decipherment made in Ferrara' was an assumption stated as fact (our error) and is withdrawn. Held-out figures unchanged. Kuffart newness check: no work prints slip 9a or uses the cipher content of DF 294499.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key rebuilt from the decipherment of the time pasted on the verso of R1121 (Vestigia 4011) and tested once on the held-out R1119 against its own slip.",
+  "key_evidence": "Held-out R1119: 111 of 138 tokens (80.4%) with the frozen key, 0 of 5,000 key shuffles and 0 of 5,000 ciphertext shuffles at seeds 20261112 and 7; blind transcription 97 of 138 (70.3%).",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "catalogue correction"
+  ],
+  "fraction_read": "unknown",
+  "validation": {
+   "date": "2026-12-25",
+   "verdict": "pass",
+   "tokens": 138,
+   "notes": "Contributor's own protocol (scripts/controls.py), not docs/_validate.py, which was not run. Frozen key on held-out R1119 against slip 9a: 111/138; key-shuffle max 37 (seed 20261112) and 31 (seed 7) of 5,000; ciphertext-shuffle max 21 and 19. The reference alignment to the slip is single-reader and was made after the decode."
+  },
+  "verification": [
+   "contemporary decipherment",
+   "matched control",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Contemporary clear texts of 1486: slip 46 on R1121 (Vestigia 4011) and slip 9a with R1119 (Vestigia 1426; hand attributed to G. M. Parenti by Kuffart 2022, a Ferrarese origin not excluded)",
+    "date": "1486"
+   },
+   {
+    "who": "mcbratney",
+    "role": "solution",
+    "note": "key rebuilt from R1121 and its slip, held-out test on R1119, blind second transcription; work by Claude agents",
+    "date": "2026-12-25"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "R1119 row F, nine signs read differently by the two readers",
+    "blocker": "workable",
+    "detail": "better image or full-size re-check"
+   },
+   {
+    "item": "signs EQ, PHI, f4x (values from slip 9a only)",
+    "blocker": "workable",
+    "detail": "test on a new held-out passage"
+   },
+   {
+    "item": "b / d6 / bv family and the 8 / S5 pair",
+    "blocker": "workable"
+   },
+   {
+    "item": "R1121 unexplained signs: l. 1 opening three, l. 7 flourish, l. 10 four signs",
+    "blocker": "workable"
+   },
+   {
+    "item": "R1121 l. 3, seven signs of a place-name",
+    "blocker": "workable",
+    "detail": "slip word not read"
+   },
+   {
+    "item": "four-sign King of Hungary group; name signs BOX, YCROSS",
+    "blocker": "open-codes"
+   },
+   {
+    "item": "other Valentini cipher passages",
+    "blocker": "workable",
+    "detail": "not searched; about eighty reports"
+   },
+   {
+    "item": "period key sheet, ASMo Cifrario B. 4",
+    "blocker": "needs-physical-access"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "R1119",
+    "label": "Valentini to Ercole I d'Este, Pozsony, 4 Aug 1486 (held-out test)",
+    "transcription": "transcription/R1119_transcription_v1.0.txt",
+    "decryption": "R1119_decryption.txt",
+    "reading": "R1119_reading.txt",
+    "translation": "R1119_en.md",
+    "language": "it",
+    "state": "decoded, not read",
+    "cipher_words": 25,
+    "holes": 13,
+    "summary": "The papal confirmation of Ippolito d'Este as archbishop of Esztergom is said to cost 5,000 ducats; Count Bernardino says the see's revenue does not exceed 20,000 ducats and that Ferrara should put its own man over it. Known from the contemporary clear text, slip 9a."
+   },
+   {
+    "doc": "R1121",
+    "label": "Valentini to Ercole I d'Este, Pozsony, 7 Oct 1486 (training text)",
+    "transcription": "transcription/R1121_alignment_v1.0.txt",
+    "decryption": "R1121_decryption.txt",
+    "contemporary": "R1121_slip46_contemporary.txt",
+    "translation": "R1121_en.md",
+    "language": "it",
+    "state": "decoded, not read",
+    "summary": "Queen Beatrice tells Valentini that a French envoy is coming about 'the friend' held by the King of France, who offers to be held by the King of Hungary and says he would turn Christian; the envoy also seeks a league against Duke Maximilian. Known from the decipherment of the time (slip 46); 'the friend' fits Prince Cem (our identification)."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "Filing package FILE-FER-01 v1.0, prepared 25 Dec 2026; submitted as PR #3806."
+ }
+}
