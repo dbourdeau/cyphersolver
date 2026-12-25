@@ -170,8 +170,7 @@ were allowed for this pass; all 62 images were fetched (git-ignored, `images/`).
   a distinct angular sign, not the r).
 - "2 2" in R11 (24v l. 7) - read: bur[g]er, a hole; checked: decode, transcription, image 46 (after the decode: the g compound).
 - first sign of R19 (25r l. 30) - read: [J]ost, a hole; checked: decode, transcription, image 47 (after the decode: like the i sign).
-- May M1 sign 9 (7 for n) and M2 signs 2-4 (7, Hz for n, g) and M2 "En 9" (for e n) - read: holes; checked: decode,
-  transcription, image 35 (after the decode), margin decipherment.
+- May M1 sign 9 and M2 signs 2-4 and 8-9 - read: holes; checked: image 35 (after the decode), decode, transcription, margin decipherment.
 
 ## Open (22 Dec 2026, kept)
 
