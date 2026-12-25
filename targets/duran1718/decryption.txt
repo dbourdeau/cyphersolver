@@ -1,13 +1,13 @@
-# Decryption of ciphertext.tsv (520 groups, P4, P2, P3) with key_ciphertext_only.tsv, 17 Dec 2026 (script: apply_key.py). A group without a key value is shown as [nnn]; a null (10, 40, 60, 80, empty in the key) as (null).
+# Decryption of ciphertext.tsv (520 groups, P4, P2, P3) with key_ciphertext_only.tsv, updated 25 Dec 2026 after 8 scan-confirmed transcription corrections (script: apply_key.py). A group without a key value is shown as [nnn]; a null (10, 40, 60, 80, empty in the key) as (null).
 # One manuscript line per pair of rows: the groups, then the decoded syllable stream. Word division is not the manuscript's: see reading.md.
 P4.L01	80 40 112 379 652 92 163 162 549 544 422 649 36
 	(null) (null) con mo ti bo de da r que n ta al
-P4.L02	576 219 399 163 822 163 168 328 265 331 102 162
-	rey el marques de le de [168] la fe li ci da
+P4.L02	576 219 399 163 329 163 163 328 265 331 102 162
+	rey el marques de le de de la fe li ci da
 P4.L03	161 103 422 544 607 616 224 65 39 766 91 37 152
 	d co n que [607] [616] es arma ar ha bi an con
-P4.L04	526 311 751 165 328 583 164 102 477 169 32 102
-	[526] [311] i do la ren di ci on [169] a ci
+P4.L04	596 311 751 165 328 583 164 102 477 169 32 102
+	se [311] i do la ren di ci on [169] a ci
 P4.L05	699 162 163 328 163 412 766 101 216 536 601 651
 	u da de la de mesina ha c e pre sen te
 P4.L06	32 599 307 224 668 328 272 649 163 65 594 749
@@ -22,8 +22,8 @@ P4.L10	481 551 375 493 328 774 549 327 39 65 594 544
 	os re m [493] la [774] r l ar arma s que
 P4.L11	275 216 544 422 102 82 596 551 91 222 649 422
 	fr e que n ci [82] se re bi en ta n
-P4.L12	749 206 65 383 653 82 332 594 526 751 594 84
-	y [206] arma men to [82] lo s [526] i s [84]
+P4.L12	749 206 65 383 653 32 332 594 596 751 594 84
+	y [206] arma men to a lo s se i s [84]
 P4.L13	224 544 596 236 422 222 32 544 327 574 224
 	es que se [236] n en a que l reyno es
 P4.L14	495 552 89 544 152 328 98 51 204 544 103 375
@@ -50,8 +50,8 @@ f2r.L08	208 652 428 583 32 224 651 268 10 749 75 164
 	[208] ti [428] ren a es te [268] (null) y [75] di
 f2r.L09	222 165 622 32 328 352 37 102 32 163 544 538
 	en do [622] a la [352] an ci a de que por
-f2r.L10	272 649 473 224 105 111 163 224 666 256 524
-	fal ta o es ca sez de es tos genero [524]
+f2r.L10	272 649 473 224 105 111 163 224 666 256 594
+	fal ta o es ca sez de es tos genero s
 f2r.L11	432 334 821 219 105 598 163 32 659 639 596 218
 	[432] [334] [821] el ca so de a tra [639] se [218]
 f2r.L12	597 652 473 163 62 39 163 366 661 594 554 594
@@ -68,8 +68,8 @@ f2r.L17a	265 579 165 494 552 544 222 599 345 535 104
 	fe ri do pa ra que en su [345] [535] cu
 f2r.L17b	551 538 746 481 377 164 481 329 164 101 649
 	re por [746] os me di os le di c ta
-f2r.L17c	551 529 42 652 91 204 749 101 216 332 81 477
-	re par ac ti bi dad y c e lo [81] on
+f2r.L17c	551 599 42 652 91 204 749 101 216 332 81 477
+	re su ac ti bi dad y c e lo [81] on
 f2v.L02	656 32 768 749 551 378 652 549 32 618 39 649
 	tar a [768] y re mi ti r a sicilia ar ta
 f2v.L03	596 751 594 382 263 597 367 749 328 376 751
@@ -88,6 +88,6 @@ f2v.L09	538 385 152 51 426 222 658 494 552 216 91
 	por mas con be ni en te pa ra e bi
 f2v.L10	656 219 544 498 216 167 105 223 222 376
 	tar el que pu e [167] ca er en ma
-f2v.L11	433 163 369 216 424 378 309 524
-	nos de los e ne mi go [524]
-# 457 of 520 groups have a value (87.9%); 63 groups (56 types) have none.
+f2v.L11	433 163 369 216 424 378 309 594
+	nos de los e ne mi go s
+# 463 of 520 groups have a value (89.0%); 57 groups (53 types) have none.

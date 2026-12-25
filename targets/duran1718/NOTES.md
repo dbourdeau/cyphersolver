@@ -1,6 +1,6 @@
 # Fernández Durán to the marqués de San Felipe, El Pardo 1 Nov 1718 (ACA, DECODE R10181; catalogue 355)
 
-Status: in progress (17 Dec 2026). A key recovered from the ciphertext alone (122 entries as sent; 120 after the contributor dropped 60 and 663 on 17 Dec 2026) was sent in issue #2537 (Vincent Johansson, OrjanLax345, 16 Dec 2026) and filed here: applied to our transcription it decodes 457 of 520 groups (87.9%) into coherent Spanish about the arms and munitions shortage in Sicily (section "A key from the ciphertext alone" below). It is **not** confirmed: the contributor's zero-seed held-out test (issue #2704, 18 Dec 2026) did not converge on the third page, 34 of the 120 entries in use are singletons, and the historical context was known. On 25 Dec 2026 a new held-out test gave a partial signal (Stouffer +2.69 against the order-preserving null; Feng-Yi (Hamilton) Wang, PR #3595); the key is still not confirmed. Not written up; no page.
+Status: in progress (17 Dec 2026). A key recovered from the ciphertext alone (122 entries as sent; 120 after the contributor dropped 60 and 663 on 17 Dec 2026) was sent in issue #2537 (Vincent Johansson, OrjanLax345, 16 Dec 2026) and filed here: applied to our transcription it decodes 463 of 520 groups (89.0%) into coherent Spanish about the arms and munitions shortage in Sicily (section "A key from the ciphertext alone" below). It is **not** confirmed: the contributor's zero-seed held-out test (issue #2704, 18 Dec 2026) did not converge on the third page, 34 of the 120 entries in use are singletons, and the historical context was known. On 25 Dec 2026 a new held-out test gave a partial signal (Stouffer +2.78 against the order-preserving null after applying 8 scan-confirmed corrections to `ciphertext.tsv`; Feng-Yi (Hamilton) Wang, PR #3595); the key is still not confirmed. Not written up; no page.
 
 The despatch was unread until this key; the catalogue entry (355) still reads "attempted, open" and is to be corrected.
 
@@ -48,7 +48,7 @@ The table is in `key_ciphertext_only.tsv` (his values; our counts and flags adde
 
 **Reproduced here (17 Dec 2026, `python targets/duran1718/apply_key.py`):**
 
-- applied to this folder's `ciphertext.tsv` (520 groups, 176 types): **457 groups (87.9%) and 120 types decode**; 63 groups (56 types) have no value. His own transcription decodes 464 of 520 (the contributor's 89.2%); his 45 decoded
+- applied to this folder's `ciphertext.tsv` (520 groups, 172 types after 8 scan-confirmed corrections of 25 Dec 2026): **463 groups (89.0%) and 119 types decode**; 57 groups (53 types) have no value. His own transcription decodes 464 of 520 (the contributor's 89.2%); his 45 decoded
   lines and the output on our groups agree at 0.955 (word sequence), so the two transcriptions of the same groups agree closely. Two key entries (60 and 663) never occur in our transcription;
 - the output is coherent period Spanish: "con motivo de dar cuenta al Rey el marqués de Lede de la ... rendición de la ciudad de Mesina ha hecho presente a su Magestad la falta de armas y municiones de guerra que se experimentaba en Sicilia ...
   la mayor porción de fusiles y todo género de municiones de guerra ... mientras se mantubiere en el Mediterráneo la escuadra de [...] es [im]practicable la remesa ... por el ebidente riesgo ... caudales ... pólvora ... para evitar el que pueda caer en manos de los enemigos".
@@ -147,14 +147,14 @@ with these checks:
   reading is kept, marked R, at four: P2 L4 377 (contributor 372), P3 L6 274, 477 and 877 (contributor 294, 497, 897).
   Left open, contributor's reading kept and marked R: P2 L10 821 (Turner 321), P3 L2 596, 263, 597 (Turner 526, 268,
   577).
-- **Counts** (`python docs/_check_profile.py --measure ciphertext.txt`): **520 groups, 176 distinct**, values 10-877;
+- **Counts** (`python docs/_check_profile.py --measure ciphertext.txt`): **520 groups, 172 distinct**, values 10-877;
   187 groups above 530 (the nine legation keys stop at 530 or below); new high values 774, 821, 822. 14 groups graded
   R. The solver runs and counts of 28 Oct 2026 above cover P2-P3 only; they were not rerun, since a longer text does
   not supply the key.
 
 ## Remaining gaps
 
-- 63 groups (56 types) without a value; the 34 singleton entries and the four null codes whose values rest on context - blocker: workable; more text in the same code, or a held-out test with key from two pages and the third decoded (the contributor's zero-seed run of 18 Dec 2026 did not converge; not run on 17 Dec 2026)
+- 57 groups (53 types) without a value; the 34 singleton entries and the four null codes whose values rest on context - blocker: workable; more text in the same code, or a held-out test with key from two pages and the third decoded (the contributor's zero-seed run of 18 Dec 2026 did not converge; not run on 17 Dec 2026)
 - A held-out test of the key (none was registered before it was found) - blocker: workable; the contributor's zero-seed test of 18 Dec 2026 (key from two pages, third decoded, no seed) did not converge (z +0.48, +0.25, +1.00; issue #2704), so it fails to confirm; routes left: a second despatch in the same code (ACA Cajón 1 leg. 22), or a blind run never shown folio 3; the one-part annealer of 28 Oct 2026 failed its control
 - The key against a contemporary source (the war-office code of 1718, San Felipe's deciphered register) - blocker: no-key-material; ACA Cajón 19 leg. 30 docs not on DECODE, AGS Guerra Moderna or Estado: not seen by anyone
 - How the key was found: answered on 17 Dec 2026 (issue #2537). Stage 1 used a one-part syllable skeleton with frequency anchors (163 de, 32 a, 544 que, 216 en, 222 es ...) and no topic words; stages 2-3 used a list of Sicily and Messina vocabulary and fixed nine entries by context (56, 189, 205, 231, 275, 387, 529, 533, 659), so those nine are not ciphertext-only evidence. 60 and 663 were leftovers and are dropped: 120 entries, 86 attested twice or more, 34 once. His three solver scripts are public in his repository (commit b8214bf) - blocker: workable; run the held-out test with them
@@ -167,7 +167,7 @@ Settled (18 Dec 2026): the date is 1 Nov 1718, read on the DECODE images P1 and 
 - [x] clear-pages: the only clear text is the closing formula and signature (P3) and the cover (P1)
 - [x] known-keys: all nine keys of Cajón 19 leg. 30 tested; none covers the range or reads
 - [x] print: web, Cryptiana, Cipherbrain, Cryptoole, Turner's search log: no edition or decipherment found
-- [x] key-rebuild: one-part word-code anneal with a control; control 49-60%, letter word salad (28 Oct 2026); a syllable-aware key-rebuild by Vincent Johansson, from the ciphertext alone, 122 entries, 457 of 520 groups (issue #2537, 17 Dec 2026), not tested held-out
+- [x] key-rebuild: one-part word-code anneal with a control; control 49-60%, letter word salad (28 Oct 2026); a syllable-aware key-rebuild by Vincent Johansson, from the ciphertext alone, 122 entries, 457 of 520 groups (issue #2537, 17 Dec 2026; updated to 463 of 520 groups / 89.0% after 8 scan-confirmed transcription corrections on 25 Dec 2026, within-letter held-out Stouffer Z = +2.78)
 - [x] retry (17 Dec 2026): the 122-entry key applied to our 520-group transcription; (18 Dec 2026) the contributor's zero-seed held-out test, two pages for the key and the third decoded: no convergence (z +0.48, +0.25, +1.00), fails to confirm
 
 ## What would move it
