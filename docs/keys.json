@@ -908,6 +908,14 @@
    "note": "Drawn signs for letters with homophones, double letters, short words and names, and 14 nulls; images 0006 and 0008-0010 of the same file as the letter. The project table (targets/eck1532/key.tsv) has 85 entries, compared with the sheet independently by Brice Dudout (PR #2804)."
   },
   {
+   "id": "k-eck1532mar",
+   "label": "Eck's second key, March 1532 (HStAM Best. 3 Nr. 1450), rebuilt",
+   "kind": "rebuilt here",
+   "by": "Claude Opus 5.5 (for the project)",
+   "year": 1532,
+   "note": "A new letter alphabet on the name signs of the sheet of 11 February 1532: homophones with word division, signs for ch, ff, ll, rr, ss, sch, und and ich. Rebuilt from Eck's letter of 10 March 1532 (f.14r) set word by word against its contemporary clear copy (f.16r ff.), extended in context; 89 entries, targets/eck1532mar/key.tsv. A period sheet of the key, HStAM Best. 3 Nr. 294 image 2, was found in Brice Dudout's review of PR #3872 (not copied here)."
+  },
+  {
    "id": "k-tomokiyo-delahaye1667",
    "label": "Tomokiyo's chart of the Colbert-De la Haye cipher, 1665-1667 (Cryptiana, louisxiv0)",
    "kind": "scholar's key",
@@ -11010,6 +11018,18 @@
    "note": "K1 (targets/albornoz1648/key_K1.tsv and targets/albornoz1646/key.tsv, the family also used in targets/fuente1645) extended from contemporary decipherments in FRIAS,C.28,D.1: 160 entries, 42 of them new; 115 of 123 cipher words. The folder is kept separate from albornoz1646 and fuente1645"
   },
   {
+   "key": "k-eck1532mar",
+   "target": "eck1532mar",
+   "how": "rebuilt from",
+   "note": "rebuilt from the 10 March 1532 letter and its clear copy in the same file and applied to the letters of 28 February and 19 March 1532; 661 of 711 cipher words read"
+  },
+  {
+   "key": "k-eck1532",
+   "target": "eck1532mar",
+   "how": "partial",
+   "note": "only the name signs (31 Sachsen, 13 Ferdinand, theta Wirtenberg, barred lambda Kayser, Bayern) carried over to the second key; the letter signs differ"
+  },
+  {
    "key": "k-eck1532",
    "target": "eck1532",
    "how": "read unchanged",
@@ -17303,6 +17323,7 @@
  ],
  "source_links": [
   {"source": "s-cyphersolver", "key": "k-schlesien1530"},
+  {"source": "s-cyphersolver", "key": "k-eck1532mar"},
   {"source": "s-cyphersolver", "key": "k-ubermann1558"},
   {"source": "s-cyphersolver", "key": "k-shiba1900"},
   {"source": "s-cyphersolver", "key": "k-mazzini-cinquemaggio"},
