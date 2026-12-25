@@ -4,7 +4,7 @@ python decode.py            write decryption.txt and print the counts
 python verification/mesure.py verification/table_mesuree.tsv verification/n09_N09.txt verification/n09_N09_clair.txt out.tsv
                             repeat the held-out test on letter No 9 (seed fixed, about two minutes)
 """
-import collections, csv, pathlib, re
+import collections, csv, math, pathlib, re
 H = pathlib.Path(__file__).resolve().parent
 K = {r['number']: (r['value'], r['grade']) for r in csv.DictReader(open(H / 'key.tsv', encoding='utf-8'), delimiter='\t', quoting=3)}
 out = ['# key.tsv applied group by group, nothing corrected. {x} = proposed value (grade D); <n> = no value; . = empty;',
@@ -24,9 +24,10 @@ for p in ('N38', 'N05'):
         out.append(label + ': ' + ' '.join(o))
 (H / 'decryption.txt').write_text('\n'.join(out) + '\n', encoding='utf-8')
 tot = collections.Counter()
+pct = lambda a, b: f'{math.floor(1000 * a / b) / 10:.1f}%'   # cut, never rounded up
 for p in ('N38', 'N05'):
     c = collections.Counter(r['state'] for r in csv.DictReader(open(H / f'words_{p}.tsv', encoding='utf-8'), delimiter='\t', quoting=3))
     n = c['sure'] + c['probable'] + c['open']; tot += c
-    print(f"{p}: {n} words, sure {c['sure']} ({c['sure']/n:.1%}), probable {c['probable']}, open {c['open']}; {c['empty']} groups set aside as empty")
+    print(f"{p}: {n} words, sure {c['sure']} ({pct(c['sure'], n)}), probable {c['probable']}, open {c['open']}; {c['empty']} groups set aside as empty")
 n = tot['sure'] + tot['probable'] + tot['open']
-print(f"both: {n} words, sure {tot['sure']} ({tot['sure']/n:.1%}), probable {tot['probable']}, open {tot['open']}")
+print(f"both: {n} words, sure {tot['sure']} ({pct(tot['sure'], n)}), probable {tot['probable']}, open {tot['open']}")

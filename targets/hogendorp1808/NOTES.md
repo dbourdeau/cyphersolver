@@ -1,7 +1,9 @@
 # Dutch legation at Munich: Hogendorp No 38 (25 Aug 1808) and Van Bylandt No 5 (15 Oct 1807) (NA 2.01.08 inv. 271; catalogue 12248 and 12247)
 
-Status: read in part, open avenues (25 Dec 2026). No 38: 463 of 778 words sure (59.5%), 259 probable, 56 open. No 5: 77 of 133 sure (57.9%), 20
-probable, 36 open. Together 540 of 911 (59.3%).
+Status: decoded, not read (25 Dec 2026). No 38: 463 of 778 words sure (59.5%), 259 probable, 56 open. No 5: 77 of 133 sure (57.8%), 20
+probable, 36 open. Together 540 of 911 (59.2%). The repository asks for 80% of sure words overall, and 60% in each letter, before a text with
+gaps that can still be worked on is called "read in part"; both letters are under both limits. Most sentences of No 38 make sense only with proposed
+values. Percentages are cut, not rounded up.
 
 Team CIARA found both letters and the eight deciphered letters in the same code, and gave the first two values, 59 = *votre* and
 59' = *Munich* (issue #3636, PR #3810). The code was rebuilt here with Claude agents run by Brice Dudout from those eight decipherments

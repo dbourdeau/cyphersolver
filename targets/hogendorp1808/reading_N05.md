@@ -1,4 +1,4 @@
-# Van Bylandt, Munich, No 5, 15 October 1807: reading (read in part, with large gaps)
+# Van Bylandt, Munich, No 5, 15 October 1807: reading (decoded, not read; large gaps)
 
 Same marks as in `reading_N38.md`.
 

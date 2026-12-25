@@ -32,7 +32,7 @@
     "image_quality": "good",
     "notes": "Two blind copies of the 5000-pixel scans; differences settled on the image."
    },
-   "read": "read in part"
+   "read": "not read"
   },
   {
    "id": "N05",
@@ -63,7 +63,7 @@
     "image_quality": "good",
     "notes": "Two blind copies of the 5000-pixel scans; differences settled on the image."
    },
-   "read": "read in part"
+   "read": "not read"
   }
  ],
  "system": {
@@ -193,11 +193,11 @@
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "not read",
   "key": "partial",
   "key_file": "key.tsv",
   "method": "key recovered based on plaintext from external sources",
-  "method_basis": "Code rebuilt by lining up letters of the same legation in the same code with the ministry's decipherments (same volume).",
+  "method_basis": "Code rebuilt by lining up letters of the same legation in the same code with the ministry's decipherments (same volume). Under the 80% bar, so the text is given as decoded, not read.",
   "key_evidence": "Held-out letter No 9: 0.898 of the letters agree, best of 2,000 shuffled tables 0.248 (verification/). Grade D values are not covered by that test.",
   "validation": {
    "date": "2026-12-25",
@@ -209,7 +209,7 @@
    "key recovered",
    "catalogue correction"
   ],
-  "fraction_read": 0.593,
+  "fraction_read": 0.592,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
   "fraction_read_source": "words_N38.tsv and words_N05.tsv, counted by decode.py: 463 of 778 and 77 of 133 words sure; 279 more are probable and not counted.",
@@ -230,7 +230,7 @@
     "who": "dudout",
     "role": "solution",
     "date": "2026-12-25",
-    "note": "Transcription, key and partial reading, with Claude agents."
+    "note": "Transcription, key and partial decode, with Claude agents."
    },
    {
     "who": "contemporary",
@@ -260,7 +260,7 @@
     "decryption": "decryption.txt",
     "reading": "reading_N38.md",
     "translation": "translation_N38.md",
-    "state": "read in part",
+    "state": "decoded, not read",
     "cipher_words": 778,
     "holes": 315,
     "read_share": 0.595,
@@ -274,10 +274,10 @@
     "decryption": "decryption.txt",
     "reading": "reading_N05.md",
     "translation": "translation_N05.md",
-    "state": "read in part",
+    "state": "decoded, not read",
     "cipher_words": 133,
     "holes": 56,
-    "read_share": 0.579,
+    "read_share": 0.578,
     "summary": "The envoy was spoken to about an exchange and told of favourable dispositions; no instructions yet. Large gaps."
    }
   ]

@@ -1,4 +1,4 @@
-# Hogendorp, Munich, No 38, 25 August 1808: reading (read in part)
+# Hogendorp, Munich, No 38, 25 August 1808: reading (decoded, not read)
 
 Spelling, word division, accents and punctuation are ours. Unmarked words: every number has a value fixed by a decipherment of
 the time on another letter. `{word}` = at least one number has only a proposed value. `[...]` = open. `[x]` = letters supplied.

@@ -1,4 +1,4 @@
-# Hogendorp, Munich, No 38, 25 August 1808: English translation (read in part)
+# Hogendorp, Munich, No 38, 25 August 1808: English translation of what comes out (decoded, not read)
 
 `{ }` marks passages that rest on proposed values; `[...]` is open. See `reading_N38.md` for the word-by-word marks.
 
