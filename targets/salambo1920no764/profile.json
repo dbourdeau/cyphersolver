@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "target": "salambo1920no764",
+  "title": "Viktor Kopp (relaying Paweł Łapiński) to Georgy Chicherin, Berlin to Moscow, 16 December 1920: SALAMBO Radiogram No. 764 on Upper Silesian plebiscite tactics, Polish interpretation of the preliminary treaty, Sejm elections, Latvian recognition, and monitoring German-Russian-Lithuanian intrigue (CAW-WBH I.301.8.660/6 pp. 67–69, catalogue 12128)",
+  "documents": [
+    {
+      "id": "caw-660-6-p67-69-cat12128",
+      "read": "read in part",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.660 part 6, fols. 646–648 (pencil 767–769), Toruń docket 5225, PDF pp. 67–69",
+      "date": "1920-12-16",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Berlin -> Moscow",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian in Latin transliteration",
+      "pages": 3,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "Clear routing header, spoken SALAMBO indicator (35700 for 35770), and signed close survive on the Toruń intercept sheets; no contemporary Polish decipherment accompanies the cipher body."
+      },
+      "length": {
+        "tokens": 154,
+        "distinct": 154,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=67",
+        "image_quality": "good",
+        "notes": "Transcribed directly from 180-DPI archival PDF renders of CAW-WBH I.301.8.660/6 pp. 67–69 (154 five-letter groups = 770 cells)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Soviet NKID SALAMBO single ragged 26-column transposition over Latin-transliterated Russian (SALAMBO Key 35, indicator 35770 / header 35700, 770 grid cells).",
+    "symbol_kind": "letters",
+    "distinct_symbols": 26,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "partial",
+    "sibling_key": "Applies targets/chicherin1920no7950/key.json (SALAMBO Key 35, indicator 35526, width 26) unchanged."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "where": "Checked catalogue.json, all origin/main:targets/*/profile.json, SALAMBO folders, and repository PRs; catalogue #12128 has no prior reading.",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 25 Dec 2026: transcribed 154 groups (770 cells) from CAW-WBH I.301.8.660/6 pp. 67–69, matched SALAMBO Key 35 to targets/chicherin1920no7950/key.json unchanged, established full reading and translation, and ran two 5,000-trial non-circular controls."
+    ],
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25"
+  },
+  "solution": [
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "Transcribed all 154 five-letter groups (770 cells) across CAW-WBH I.301.8.660/6 pp. 67–69.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "sibling key",
+      "what": "Applied targets/chicherin1920no7950/key.json (SALAMBO Key 35, width 26) unchanged to all 770 cells, recovering 40/113 exact words (35.4%) and 530/761 exact cells (69.6%).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "control",
+      "what": "Two 5,000-trial non-circular Russian bigram controls: 26-column order shuffle (z = +9.77, 0/5000) and stream letter shuffle (z = +10.03, 0/5000).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "not applicable",
+    "method": "read with known key",
+    "method_basis": "Applies targets/chicherin1920no7950/key.json (SALAMBO Key 35, width 26) unchanged to all 770 grid cells; 40 of 113 cipher words stand exact (35.4%, 530/761 exact cells = 69.6%, 0.0% unmarked).",
+    "contribution": [
+      "transcription",
+      "sender or date identified"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-25",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (0 schema errors), docs/_replay.py --check (40/113 exact words = 35.4%, 530/761 exact cells = 69.6%, 0.0% unmarked, reproduces), and two 5,000-trial controls (z = +9.77 / +10.03, 0/5000)."
+    },
+    "credits": [
+      {
+        "who": "ajbeling",
+        "role": "key or decipherment used",
+        "date": "2026-12-12",
+        "note": "26-column SALAMBO Key 35 permutation recovered in targets/chicherin1920no7950/key.json (indicator 35526); applied here unchanged."
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.660 part 6, fols. 646–648 (pencil 767–769), Toruń docket 5225, PDF pp. 67–69"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #12128"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-25",
+        "note": "Transcribed 154 groups (770 cells) from CAW-WBH I.301.8.660/6 pp. 67–69, matched SALAMBO Key 35, established full reading and translation, and built replay and 5,000-trial controls (with AI assistance (Gemini))."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "73 bracketed or unread words affected by single-letter wireless reception slips and 8 damaged 4-letter groups",
+        "blocker": "illegible",
+        "detail": "Single-witness Toruń cursive radio-intercept copy in CAW-WBH I.301.8.660/6 pp. 67–69 without an incoming NKID file witness."
+      }
+    ],
+    "fraction_read": 0.353982,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged SALAMBO Key 35 (26 columns, 770 cells): 40 of 113 cipher words exact (35.4%), 0 unmarked (530/761 exact cells = 69.6%).",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "texts": [
+      {
+        "doc": "caw-660-6-p67-69-cat12128",
+        "label": "Viktor Kopp (relaying Paweł Łapiński) to Georgy Chicherin, SALAMBO Radiogram No. 764 (16 December 1920, indicator 35770)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian",
+        "state": "read in part",
+        "read_share": 0.353982,
+        "cipher_words": 113,
+        "holes": 73,
+        "summary": "770-cell Berlin-to-Moscow SALAMBO intelligence dispatch from Paweł Łapiński via Viktor Kopp on Polish Upper Silesian plebiscite delay tactics, Riga preliminary treaty interpretation regarding Lithuania, March Sejm elections, Allied recognition of Latvia, and monitoring German-Russian-Lithuanian intrigue."
+      }
+    ]
+  }
+}
