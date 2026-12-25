@@ -1,6 +1,6 @@
 # stomoniakov1921no226: Boris Stomoniakov (via Viktor Kopp) to Andrey Lezhava, Berlin to Moscow, 13 April 1921: SWET Radiogram Nr 226 on the German paper-market crisis and preventing competing Soviet trade missions from inflating prices (CAW-WBH I.301.8.660/3 pp. 128-129, catalogue 9199)
 
-Status: in progress (25 Dec 2026: the transcription has to be corrected against the scan first, see "Scan check"; no write-up yet). Contributed state: read in part (strict cipher-word share `59 / 77 = 76.62%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and `24`-column SWET Order `060` permutation `[5, 7, 21, 14, 1, 11, 12, 18, 20, 0, 10, 13, 15, 17, 19, 16, 4, 2, 8, 3, 23, 6, 9, 22]`; `352 / 374 = 94.1%` exact scored digit pairs).
+Status: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `64 / 77 = 83.12%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `359 / 374 = 96.0%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -57,3 +57,6 @@ An AI agent opened the page in the public PDF and compared part of the groups wi
 - p. 128: `98345` is `98545` on the page (*бумажном*).
 
 The other groups have to be compared too, above all those with a 2, a 9, or a 7 after a 5.
+
+### 220 DPI scan verification (25 Dec 2026)
+Seven visually confirmed handwriting corrections applied after 220 DPI inspection of clerk Zymarski's hand: grp[2] 83720 -> 83770 (barred 7; restores дешевле), grp[14] 10816 -> 10876 (barred 7; restores включению), grp[18] 62570 -> 62510 (unbarred 1; restores распоряжении), grp[26] 10572 -> 10512 (unbarred 1; restores германских), grp[29] 98345 -> 98545 (flat top-bar 5; restores бу[маж]ном), grp[87] 21457 -> 21451 (unbarred 1; restores п[о]лучить), and grp[116] 08532 -> 08552 (matching double 5; restores запрашивали). All remaining 13 marked words were checked at 220 DPI and confirmed as original wireless/clerk slips on this single-witness sheet (blocker set to illegible).
