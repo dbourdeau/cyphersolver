@@ -1,0 +1,200 @@
+{
+ "schema_version": 1,
+ "target": "psrarmylist1907",
+ "title": "Numbered list of army addresses of the Socialist Revolutionary Party, c. 1907, page 1",
+ "documents": [
+  {
+   "id": "image6",
+   "read": "read in part",
+   "shelfmark": "IISG Amsterdam, ARCH01038, inv. 743, image 6",
+   "date": "undated, c. 1907",
+   "year": 1907,
+   "country": "Russia",
+   "route": "not known",
+   "language": "Russian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment known."
+   },
+   "length": {
+    "tokens": 204,
+    "distinct": 94,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://hdl.handle.net/10622/ARCH01038.743",
+    "image_quality": "unknown",
+    "notes": "Copied twice by the contributor's model (95.9% agreement); not compared with the scan here."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "other"
+  ],
+  "summary": "Line and letter on one printed page; the hard sign is not counted; some numbers in clear.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "fractions",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 94,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true
+  },
+  "word_division": "none",
+  "key_order": "not applicable",
+  "sibling_key": "psrnotebook1907: other pages of the same book."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found by the contributor or in the catalogue's vetting.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Jacob Houtrouw directed the work. No person has compared the numbers with the scans.",
+  "tools": [
+   "simulated-annealing solver of the contributor (C++)",
+   "verify.py"
+  ],
+  "models": [
+   "claude-opus-5-5",
+   "Claude Opus 5.6 (claude-opus-5-6), review"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "transcription",
+   "what": "Contributor: images 6-9 copied twice, 95.9 to 98.8% agreement.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing"
+   ],
+   "what": "Contributor: sealed run on images 6-8; two of three seeds gave the same key.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Contributor: the unchanged key on image 9, held back, gives Ekaterinodar, Khasavyurt, Nikolaev and two regiments.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: the key page found in the 1906 Znanie miscellany named in issue #3871 (Gorky, Мои интервью): 100 of 144 places agree with the text, score 90 against 44 elsewhere and 44 for shuffled letters.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The letters of 144 places were found from the numbers alone; the printed page was identified afterwards.",
+  "key_evidence": "The rebuilt page agrees with a passage of Gorky's Мои интервью, in the book that also holds the key pages of psrnotebook1907.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "fraction_read": 0.897,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "26 of 29 enciphered words of image 6; the other pages are not counted",
+  "gaps": [
+   {
+    "item": "Images 7-20 (pages 2-15)",
+    "blocker": "not-attempted",
+    "detail": "The contributor posts further pages when they read as well; the claim (issue #3576) runs to 7 January 2027."
+   },
+   {
+    "item": "юнк. (17/2), Гарпагри, Орудаобку",
+    "blocker": "workable",
+    "detail": "the printed key page, now identified, can settle every letter"
+   }
+  ],
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "solution",
+    "date": "2026-12-25",
+    "note": "Issue #3745, with Claude Opus 5.5: transcription, key page, reading and translation; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3745"
+   },
+   {
+    "who": "joaocpst-code",
+    "role": "key or decipherment used",
+    "date": "2026-12-25",
+    "note": "Identified the printed key book (issue #3871)."
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-21",
+    "note": "Catalogue entry 11846."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "image6",
+    "label": "Page 1 of the list (image 6)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "ru",
+    "state": "read in part",
+    "read_share": 0.897,
+    "cipher_words": 29,
+    "holes": 3,
+    "summary": "Party contacts in the junker school of Tiflis, a battalion in Baku and four regiments in Kutais.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3745 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Towns, units and four regiment names read in full; nine surnames have no control. The scan was not opened."
+    }
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked and the rights remain with the institute."
+ }
+}

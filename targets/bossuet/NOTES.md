@@ -95,3 +95,17 @@ The full-texts check (`docs/_texts.py`) reported "no decryption file" for George
 only as the reading. It is now also listed as the entry's decryption. No text was changed and nothing was re-deciphered here.
 His report status: 3/32 pages transcribed; 28 more in part; 12/28 cipher pages deciphered; 16 more in part. Still open: the transcription of the cipher itself, which is not in the
 PDF or in this folder; it has been requested from George Lasry (`research/reading_audit/TRANSCRIPTIONS_WANTED.md`).
+
+## 25 Dec 2026: the name "Sans tête" (issue #3841, warrofua)
+
+The key sheet in George Lasry's report ends with the entry "600 ou Sans tête", with no name beside it. The printed
+edition (Urbain and Levesque, Correspondance de Bossuet, vol. IX p. 70 note 14; vol. XII p. 420) says that it does not know who
+"Sans tête" and "600" are. warrofua noticed that in the letter printed there (no. 1604, December 1697) the two stand side
+by side: "Le P. Massoulié, qui a examiné cet ouvrage, aussi bien que Sans tête et 600, m'ont dit que ces notes rendaient la
+condamnation plus sûre". The same paragraph then gives the judgement of "le P. Massoulié et le Maître du sacré Palais et 600".
+Massoulié and 600 come back, and the Master of the Sacred Palace stands where "Sans tête" stood. The Master was then Father
+Bernardini. So "Sans tête" is **probably** the Master of the Sacred Palace, and 600 is another examiner.
+
+Checked in the review: both pages of the edition and the key sheet. Against it: the sheet has "600 ou Sans tête" as one entry
+("ou" means "or"), so one person may be meant, and the sheet has another sign for the Master. This rests on one paragraph.
+Nothing in George Lasry's report, the key or the share of the text read was changed.

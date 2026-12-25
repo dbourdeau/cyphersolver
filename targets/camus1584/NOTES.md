@@ -10,15 +10,19 @@ BnF, Français 15567, [Gallica btv1b90639282, view 106](https://gallica.bnf.fr/a
 
 The note in the left margin **is the decipherment**. It matches the cipher lines word for word:
 
-> Mais ie croy que ce ne soit leur intention, ains ay peur que ce ne soit pire que ne la pensons.
+> Mais ie croy que ce ne soit leur intention, ains ay peur qu'elle ne soit pire que ne la pensons.
+
+The margin has "q[ue]lle", not "que ce" (issue #3824; seen on the image in the review of 25 December 2026).
 
 The vetting of 20 December in leads.json calls it "a clear annotation, not a decipherment", while the status line of the same record says it looks like one. The status line is right.
 
 ## Key
 
-17 forms, 68 signs ([key.tsv](key.tsv)): 14 letters, two of them (*n*, *c*) with two signs, and one sign for *que*. `python3 targets/camus1584/replay.py` decodes the lines. 20 of 21 words agree with the margin. That is agreement of the pair with itself, not a test.
+17 forms, 68 signs ([key.tsv](key.tsv)): 14 letters, one of them (*n*) with two signs, one sign for *ll* and one for *que*. `python3 targets/camus1584/replay.py` decodes the lines. 19 of 20 words agree with the margin (*qu'elle* counted as one). That is agreement of the pair with itself, not a test.
 
 **Another table tried.** Tomokiyo's table for Matignon's Cipher-1 (Cryptiana, henryiii page), applied by shape, scores 0.740 against the margin; the best of 5,000 shuffles scores 0.411. The preset bar was 0.85, so the table is **not validated** here, though some signs do agree. The margin had been read before this test, and the hashes stayed on this machine ([work/PREREG.md](work/PREREG.md), in French). The charts for Aubeterre and for Camus 1586 were compared by eye only.
+
+**It is Matignon's Cipher-1 after all, by issue #3824.** Jacob Houtrouw set the 17 signs beside Matignon's memoir of 10 January 1584 on f. 24 of the same volume (view 29), which has the values written over the signs, and found every value of this letter there; *n* and *p* are drawn a little differently. In the review of 25 December 2026 one word of f. 24, "voleries", was looked at: the crossed p has "ll" over it, as here. The other signs were not looked at. The key is then that of [matignon1584c1](../matignon1584c1/NOTES.md).
 
 ## Prior work
 

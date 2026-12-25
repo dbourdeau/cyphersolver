@@ -40,7 +40,7 @@ Before the 19 Nov 2026 rule, counting probable words as read ("by sense"), no. 8
 - **Lead 2724** (`research/leads.json`, closed as key_lookup on 16 Nov 2026: the Birago letters of fr. 3251 and fr. 3252) is the lead
   this target answers for the 1572 letters.
 - **Siblings in the repository:**
-  - `targets/birago`: f. 119, 13 Nov 1571, numeric, unsolved; a different system.
+  - `targets/birago`: f. 119, 13 Nov 1571, numeric, a different system; read in part in December 2026 (issue #3692).
   - `targets/birago1571`: G. Lasry's reading of 5 Apr 1571, fr. 3252, with the Ceppo-Nevers key.
 - The Ceppo-Nevers letters of 1570-71 in this volume (nos. 6, 11, 18, 45) were also worked and are **not** in this pull request: they are read in part, 40-81%, and need another pass. Tomokiyo's and Lasry's Ceppo keys agree on about 110 signs checked.
 

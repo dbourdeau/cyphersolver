@@ -1,6 +1,6 @@
 # kopp1921no634: Viktor Kopp (relaying Zarkh Nos 200/a and 202/a) to Georgy Chicherin, Andrei Lezhava, and Leonid Krasin, Berlin to Moscow, 12 July 1921: SWET Radiogram Nr 634 on Daimler 260-hp engines and Soviet flax sales in Reval and Riga (CAW-WBH I.301.8.660/3 p. 49, catalogue 9022)
 
-Status: read in part (strict cipher-word share `109 / 121 = 90.08%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 27-column SWET Order `034`; `480 / 499 = 96.2%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `109 / 121 = 90.08%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 27-column SWET Order `034`; `480 / 499 = 96.2%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

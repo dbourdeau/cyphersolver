@@ -1,6 +1,6 @@
 # kopp1921no693: Viktor Kopp to Georgy Chicherin, Berlin to Moscow, 23 July 1921: SWET Radiogram Nr 693 on Oberleutnant Guenther Voigt's recruitment for service in Afghanistan and salary terms (CAW-WBH I.301.8.660/2 pp. 11-12, catalogue 6335)
 
-Status: read in part (strict cipher-word share `51 / 74 = 68.92%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and independently recovered (matching David Oranchak's 21 Dec 2026 order) `21`-column SWET Order `078` permutation `[6, 20, 4, 2, 18, 11, 5, 10, 1, 3, 9, 12, 0, 13, 16, 8, 14, 17, 19, 15, 7]` (broken from ciphertext alone); `260 / 277 = 93.9%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `51 / 74 = 68.92%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and independently recovered (matching David Oranchak's 21 Dec 2026 order) `21`-column SWET Order `078` permutation `[6, 20, 4, 2, 18, 11, 5, 10, 1, 3, 9, 12, 0, 13, 16, 8, 14, 17, 19, 15, 7]` (broken from ciphertext alone); `260 / 277 = 93.9%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

@@ -1,0 +1,236 @@
+{
+ "schema_version": 1,
+ "target": "arran1680ormond",
+ "title": "The Earl of Arran to the Duke of Ormond, London, 30 October and 20 November 1680 (not in the catalogue): what Charles II said of Essex",
+ "documents": [
+  {
+   "id": "arran30oct1680",
+   "read": "read in part",
+   "shelfmark": "National Library of Ireland, Ormonde Papers (leaf not checked); HMC, Ormonde, new series, vol. V (1908), p. 469",
+   "date": "30 October 1680",
+   "year": 1680,
+   "country": "England",
+   "route": "Richard Butler, Earl of Arran, to James Butler, Duke of Ormond",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear",
+     "printed edition"
+    ],
+    "source": "Ormond's own attempt is printed above the numbers; it gives no sense in places",
+    "partial": true
+   },
+   "length": {
+    "tokens": 57,
+    "unit": "code groups",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "published",
+    "source": "https://archive.org/details/calendarofmanusc04greauoft/page/n1250/mode/1up",
+    "notes": "warrofua, with Anthropic Claude, from the page images (issue #3792); compared number by number with the page image in the review: no difference."
+   }
+  },
+  {
+   "id": "arran20nov1680",
+   "read": "read",
+   "shelfmark": "National Library of Ireland, Ormonde Papers (leaf not checked); HMC, Ormonde, new series, vol. V (1908), p. 494",
+   "date": "20 November 1680",
+   "year": 1680,
+   "country": "England",
+   "route": "Richard Butler, Earl of Arran, to James Butler, Duke of Ormond",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 6,
+    "unit": "code groups",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "published",
+    "source": "https://archive.org/details/calendarofmanusc04greauoft/page/n1275/mode/1up",
+    "notes": "warrofua, with Anthropic Claude, from the page images (issue #3792); compared number by number with the page image in the review: no difference."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Two number alphabets, syllables in alphabetical order, words and names.",
+  "symbol_kind": "digits",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "distinct_symbols": 47
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "found": "before attempt",
+   "used": true,
+   "where": "Ormond's own attempt, printed above the numbers of 30 October."
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "warrofua directed Claude and submitted the solution. The review for the maintainers was done by an AI agent.",
+  "tools": [
+   "Python (replay.py)"
+  ],
+  "models": [
+   "Anthropic Claude (contributor; model version not stated)",
+   "Anthropic Claude Opus 5.6 (review, this folder)"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "warrofua, with Claude: both passages read, key extended by the order of the table (issue #3792).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: signs compared with the page images and decoded again by script.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 63,
+   "verdict": "not applicable",
+   "notes": "Short text; see NOTES.md, Checks"
+  },
+  "class": "read in part",
+  "key": "partial",
+  "method": "read with known key",
+  "method_basis": "Tomokiyo's table of the Ormond-Longford cipher, already in targets/ormond1678, gives most values.",
+  "key_evidence": "Whole sentences; the answer of 20 November names Essex in the same cipher after Ormond had asked who was meant.",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "warrofua, with Anthropic Claude: both passages read, key extended by the order of the table (issue #3792).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3792"
+   },
+   {
+    "who": "tomokiyo",
+    "role": "key or decipherment used",
+    "date": "2026",
+    "note": "Table of the Ormond-Longford cipher 1.",
+    "source": "targets/ormond1678/identification/keys/K1_tomokiyo_longford1.tsv"
+   }
+  ],
+  "contribution": [
+   "key extended or corrected"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.774,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "24 of 31 cipher words given whole by the attested values of key.tsv; words with a placed, corrected or open sign are holes.",
+  "gaps": [
+   {
+    "item": "279 and 796",
+    "blocker": "open-codes",
+    "detail": "Not settled by the known tables."
+   },
+   {
+    "item": "207, 718, 735 and the first villan",
+    "blocker": "needs-physical-access",
+    "detail": "The manuscript would show whether the slips are in the print or in the letter."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "arran30oct1680",
+    "label": "The Earl of Arran, London, to the Duke of Ormond, 30 October 1680",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "en",
+    "state": "read in part",
+    "cipher_words": 27,
+    "holes": 7,
+    "read_share": 0.741,
+    "summary": "Charles II calls Essex the greatest knave in the world and says that nobody shall remove Ormond.",
+    "note": "7 holes in 27 cipher words: two open numbers, five words with a corrected or placed number.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3792 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "A long sentence with good sense; the name Essex needs one figure changed, but the next letter gives it."
+    }
+   },
+   {
+    "doc": "arran20nov1680",
+    "label": "The Earl of Arran to the Duke of Ormond, 20 November 1680",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "en",
+    "state": "read",
+    "cipher_words": 4,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "Essex is the man the King spoke of.",
+    "note": "No hole in 4 cipher words.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3792 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "A complete sentence that answers the question in Ormond's letter of 6 November (p. 478)."
+    }
+   }
+  ]
+ }
+}

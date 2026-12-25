@@ -41,7 +41,30 @@ Status: decoded, not read (`13 / 34 = 38.24%` exact cipher words on `docs/_repla
 - [ ] physical — Not inspected in person at CAW-WBH Warsaw; only the digitized PDF scan (CAW-WBH I.301.8.665/2 p. 125 (second reception: I.301.8.665/3 pp. 135-136)) was consulted.
 
 ## Period decipherment comparison
-A partial contemporary Polish Cipher Bureau Russian pencil gloss covers only the opening seven groups on the second reception in CAW-WBH I.301.8.665/3 p. 135 (groups 8–107 were undeciphered). We did not transcribe those Bureau pencil glosses word-for-word from the archive scan, so we do not claim a word-for-word comparison.
+
+A partial contemporary Polish Cipher Bureau Russian pencil gloss appears above only the **first seven groups** of a second reception on **CAW-WBH I.301.8.665/3, PDF p. 135** (folio `414`, `frdov 3.- ej armyi 1290 17-12-18-40-`, header `aza iz aza: - kaspji z`). Groups 8–107 on pp. 135–136 carry no pencil decipherment.
+
+### Verbatim Pencil Transcription of First Seven Groups (`I.301.8.665/3`, p. 135)
+
+```text
+Cipher groups 1-7:  77197  18574  47336  57699  85131  59374  91993
+Pair breakdown:     77 19 71 (85) 74 47 33 65 (76) 99 85 13 15 93 74 (91) 99 [3...]
+Pencil above tape:   у  п  р   с   в  я  з  о  —    а  с  —  —  о  в   —   а
+```
+
+*(Circled pairs `(85)`, `(76)`, and `(91)` are marked on the tape; `(76)`, `13`, `15`, and `(91)` are left blank above the line. Groups 8–107 are completely unglossed.)*
+
+### Word-by-Word Comparison with `reading.md`
+
+This target remains **`decoded, not read`** by key alone (**13 / 34 = 38.24%** exact cipher words). No word supplied or confirmed by the period text is counted as read by our key alone.
+
+| Position | `reading.md` (key-alone status) | `decryption.txt` (`665/2 p. 125`) | Period pencil (`665/3 p. 135`, groups 1–7) | Comparison |
+|---|---|---|---|---|
+| Word 1 | `[Упрсвязи]` (bracketed) | `упдсвяжь` | `упрсвязо` (`упрсвяз` + `65=о`) | **Partially confirmed by period text** (p. 135 preserves `71=р` where `665/2 p. 125` slipped to `31=д`, while both copies carry `33` which the Bureau glossed as `з`; not counted as read by key alone) |
+| Word 2 | `Каспмор` (exact) | `каспмор` | `[76]ас[13][15]ов[91]а` (corrupted reception on p. 135) | **Primary copy `665/2 p. 125` is far cleaner** — reception corruption after group 3 on `665/3 p. 135` turned `каспмор` into unreadable fragments, explaining why the Bureau stopped after group 7 |
+| Words 3–34 | `[радиосвязь]` through `[Яблонски]` (12 exact + 20 bracketed) | *(see `decryption.txt`)* | *(no pencil decipherment on groups 8–107)* | **Not covered by period text** |
+
+**Summary:** The partial 7-group pencil gloss on `I.301.8.665/3 p. 135` confirms only the opening word `[Упрсвязи]` (not counted as read by the key alone) and breaks down immediately in group 4 due to wireless corruption on that reception; it supplies zero words in the remaining 33 words (`Каспмор` through `[Яблонски]`). The key-alone count remains **13 / 34 (38.24%, `decoded, not read`)**.
 
 ## Key table (30 pairs: 25 published + 5 added here)
 - `key.tsv` uses the **published 25-pair KASPIJ table (`targets/kaspij1920/key.tsv`) plus 5 values added here** (`08=ч`, `14=ф`, `48=ш`, `65=ь`, `86=щ`, marked `added here` in `key.tsv`), for 30 pairs total. `05=ь` is omitted because it does not occur in any of the 8 batch dispatches.

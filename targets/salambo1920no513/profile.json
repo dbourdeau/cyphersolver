@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "target": "salambo1920no513",
+  "title": "Viktor Kopp to Georgy Chicherin, SALAMBO radiogram 513 of 18 November 1920 (Catalogue 6900)",
+  "documents": [
+    {
+      "id": "6900",
+      "read": "read in part",
+      "date": "1920-11-18",
+      "year": 1920,
+      "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 7, PDF pp. 29-30 (Toruń reception 2814)",
+      "country": "Soviet Russia",
+      "route": "Viktor Kopp (Berlin) -> Georgy Chicherin (Moscow)",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian in Latin transliteration",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear routing preamble and signature survive; no printed plaintext found."
+      },
+      "length": {
+        "tokens": 356,
+        "distinct": 25,
+        "unit": "letters",
+        "measured": true,
+        "file": "ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703130939id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_7.pdf#page=29",
+        "image_quality": "good",
+        "notes": "Transcribed directly from WBH I.301.8.660/7 pp. 29-30 (341 visible letters + 15 missing-cell masks '?' = 356 cells exact matching indicator 21356)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Single 26-column ragged columnar transposition of Latin-transliterated Russian (SALAMBO Family 21, indicator 21356, 356 cells = 18 cols of 14 + 8 cols of 13).",
+    "symbol_kind": "letters",
+    "distinct_symbols": 25,
+    "key_order": "not applicable",
+    "word_division": "none",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "Absent from origin/main and GitHub PRs; uses frozen Family 21 sibling key from targets/salambo1920no546/key.json."
+    },
+    "inputs": [
+      "images",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed triage and verification; AI agent transcribed WBH I.301.8.660/7 pp. 29-30, applied frozen SALAMBO Family 21 key unchanged (resolving the (6, 19) tail pair), produced the Russian reading and English translation, and ran the 5,000-trial random-permutation control.",
+    "models": [
+      "Gemini"
+    ],
+    "tools": [
+      "Python 3",
+      "replay.py",
+      "control.py",
+      "docs/_replay.py",
+      "docs/_check_profile.py"
+    ],
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25"
+  },
+  "solution": [
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "Transcribed CAW-WBH I.301.8.660 part 7, PDF pp. 29-30 (341 visible letters after dropping 'terd tok' stutter + 15 missing-cell masks '?' = 356 cells matching indicator 21356).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "sibling key",
+      "technique": [
+        "key matching",
+        "statistical test"
+      ],
+      "what": "Applied frozen 26-column SALAMBO Family 21 order from targets/salambo1920no546/key.json unchanged, resolving the previously interchangeable tail pair (6, 19) and passing 5,000-trial non-circular Russian bigram control.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "first_break": false,
+    "method": "read with known key",
+    "method_basis": "Applied frozen 26-column SALAMBO Family 21 order from targets/salambo1920no546/key.json unchanged to Cat. 6900 (21356), independently resolving the (6, 19) tail pair; verified by bidirectional replay and 5,000-trial non-circular Russian bigram control.",
+    "key_file": "key.json",
+    "contribution": [
+      "transcription",
+      "key extended or corrected"
+    ],
+    "fraction_read": 0.282051,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "verification": [
+      "key confirms",
+      "statistical test",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-25",
+      "model": "General Russian Latin-transliteration bigram control (control.py)",
+      "file": "decryption.txt",
+      "tokens": 356,
+      "types": 25,
+      "tokens_per_type": 14.24,
+      "score": 0.54308,
+      "nulls": {
+        "random_key": {
+          "n": 5000,
+          "mean": 0.34724,
+          "sd": 0.0269,
+          "z": 7.28,
+          "p": 0.0
+        }
+      },
+      "verdict": "pass",
+      "notes": "5,000-trial non-circular random 26-column permutation control using general Russian Latin-transliteration bigrams (control.py): obs=0.54308 vs null=0.34724+/-0.02690, z=+7.28, 0/5000 ties."
+    },
+    "texts": [
+      {
+        "doc": "6900",
+        "label": "Kopp to Chicherin, SALAMBO radiogram 513 (18 November 1920)",
+        "state": "read in part",
+        "summary": "Representatives of the Central Committee of the Printing Industry request the immediate purchase of monotype paper for a 1-2 month supply (100,000 to 250,000 marks); Kopp asks Chicherin to telegraph.",
+        "cipher_words": 39,
+        "holes": 28,
+        "read_share": 0.282051,
+        "note": "11 of 39 cipher words exact with zero repairs; 23 bracket-marked single/two-letter Morse or clerk repairs; 5 doubtful spans; 2 x-markers excluded.",
+        "language": "ru",
+        "translation": "translation.md",
+        "reading_review": {"grade": "B", "by": "PR review of #3828 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "The request to buy monotype paper for one or two months, with a sum of one hundred to two hundred and fifty thousand marks, builds connected Russian. The names of the representatives and the last sentence do not. 23 of 39 words need a repaired letter."}
+      }
+    ],
+    "credits": [
+      {"who": "vandergalien", "role": "key or decipherment used", "date": "2026-12-13", "note": "Recovered the 26-column order used here, for targets/salambo1920no546; two columns were left open there."},
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-25",
+        "note": "Transcribed Cat. 6900, applied frozen SALAMBO Family 21 key (resolving tail pair 6/19), and verified with AI assistance (Gemini)."
+      }
+    ]
+  }
+}

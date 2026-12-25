@@ -1,0 +1,210 @@
+{
+ "schema_version": 1,
+ "target": "bafata1934",
+ "title": "Jorge Caroço to the administration of Bafatá, Portuguese Guinea, 5 September 1934",
+ "documents": [
+  {
+   "id": "10428-198",
+   "read": "read",
+   "shelfmark": "Casa Comum, INEP Guinea-Bissau, 10428.198",
+   "date": "5 September 1934",
+   "year": 1934,
+   "country": "Guinea-Bissau",
+   "route": "Bolama -> Bafatá",
+   "places": {
+    "from": "Bolama",
+    "to": "Bafatá"
+   },
+   "language": "Portuguese",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No reading on the page (catalogue). A reply from Bafatá with pencil decodes (10428.200) gave the rule."
+   },
+   "length": {
+    "tokens": 23,
+    "distinct": 19,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/10428-198.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://casacomum.org/visualizador?cota=10428.198",
+    "image_quality": "unknown",
+    "notes": "Copy from issue #3741; the image was not seen by the maintainers."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Printed Diccionario Cryptographico (Lisbon, 1890): line turned round, then the printed page turned round plus 11.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "4-5",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 19,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 18,
+   "kinds": [
+    "common words",
+    "syllables",
+    "names"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "sibling_key": "The same book with other page rules: evora1913, hintze1903, sabugosa1910, palma1916, rocha1916, interior1911, guine1917, fazenda1917, suzana1935.",
+  "notes": "Rule: the first two figures are the line, turned round. Take 11 from the rest and turn it round: that is the printed page. 28482: 28 → line 82; 482 - 11 = 471 → page 174, *Queixar*."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None recorded in the catalogue; none found by the contributor.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Vincent Johansson directed the work of issue #3741.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Google Gemini via Antigravity (issue #3741)",
+   "Claude Opus 5.6 (claude-opus-5-6), review"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "By the contributor, from the images of the archive.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "key from source",
+   "technique": [
+    "key matching",
+    "key-structure hypothesis"
+   ],
+   "what": "The contributor found the reply of Bafatá of 6 September 1934 in the same archive (10428.200, no. 616, \"Ref 396\"), with the meanings of sixteen groups written above them in pencil at the time (Indigena, Queixar, Razão, Mesmo, Propriedade, Expulsar ...). Set beside the book of 1890, they give the rule.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "what": "22 of 23 code groups read as sent; corrected groups are holes.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainers' review: the rule in a separate script gives the stated page and line for every group; 1 of the 18 different entries were already in this repository from other telegrams, and all agree; the others stand in alphabetical order between known entries. The images and these pages of the book were not opened.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "verdict": "not applicable",
+   "notes": "the words come from a printed code book, not from a fitted key"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "Printed code book of 1890, already known in the repository; the page rule was found by Vincent Johansson from pencil decodes of the time on the reply (10428.200).",
+  "key_evidence": "All 18 entries fit; ten syllable groups spell place and tribe names; 1 entry was known here from another telegram and agrees.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "first_break": true,
+  "fraction_read": 0.957,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "22 of 23 code groups as sent in 1 document (strict count)",
+  "gaps": [
+   {
+    "item": "10428-198: 80718",
+    "blocker": "illegible",
+    "detail": "no such page as sent; 80712 is Francisco; one figure"
+   }
+  ],
+  "credits": [
+   {
+    "who": "johansson",
+    "role": "solution",
+    "date": "2026-12-25",
+    "note": "Issue #3741: book, page rule, copy, readings and translations, made with Google Gemini; MIT licence.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3741"
+   },
+   {
+    "who": "joaocpst-code",
+    "role": "key or decipherment used",
+    "note": "Identified the printed code book of 1890 for other telegrams (issues #3314, #3315, #3318).",
+    "date": "2026-12-23"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue 4532: record and description.",
+    "date": "2026-12-07"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "10428-198",
+    "label": "Jorge Caroço to Bafatá, no. 396, 5 September 1934",
+    "transcription": "transcriptions/10428-198.txt",
+    "decryption": "decryptions/10428-198.txt",
+    "reading": "readings/10428-198.md",
+    "translation": "translations/10428-198.md",
+    "language": "pt",
+    "state": "read",
+    "read_share": 0.957,
+    "cipher_words": 23,
+    "holes": 1,
+    "summary": "Balantas who fled from Bambadinca complain that Francisco Quadros took a cultivated rice field and had others attacked.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3741 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "A clear Portuguese report. The syllable groups spell Balantas, Bambadinca, bolanha, Indjal and Nha Bijon. Francisco needs one figure corrected. The clear words come from the reading in the issue; nothing was compared with the image."
+    }
+   }
+  ],
+  "notes": "The images are linked, not copied."
+ }
+}

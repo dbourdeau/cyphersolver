@@ -1,6 +1,6 @@
 # kopp1921no176: Georgy Chicherin to Viktor Kopp, Moscow to Berlin, 5 May 1921: SWET Radiogram Nr 176 (Moscow Nr 2098/s) from Mikhail Kobetsky to Comrade Thomas conveying the Comintern Small Bureau's decision to convene the Communist Youth International Congress alongside the Third Comintern Congress (CAW-WBH I.301.8.660/4 pp. 71-72, catalogue 9089)
 
-Status: in progress (25 Dec 2026: the transcription has to be corrected against the scan first, see "Scan check"; no write-up yet). Contributed state: read in part (strict cipher-word share `39 / 53 = 73.58%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 26-column SWET Order `011`; `218 / 238 = 91.6%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `40 / 52 = 76.92%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `220 / 238 = 92.4%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -58,3 +58,6 @@ An AI agent opened the page in the public PDF and compared part of the groups wi
 Also look at `92011` on the same page; it may be `99011`.
 
 The other groups have to be compared too, above all those with a 2, a 9, or a 7 after a 5.
+
+### 220 DPI scan verification (25 Dec 2026)
+Four visually confirmed handwriting corrections applied after 220 DPI inspection: grp[23] 16572 -> 16512 (dotted unbarred 1 on p. 71; restores Третьим), grp[54] 34232 -> 34732 (barred 7 on p. 72), grp[57] 16429 -> 16479 (barred 7 on p. 72; restores же[л]ал replacing prior и[ск]ал), and grp[96] 03200 -> 03700 (barred 7 on p. 72). All remaining 12 marked words were verified at 220 DPI as ink-confirmed slips on this single-witness sheet (blocker set to illegible).

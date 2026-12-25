@@ -8,7 +8,7 @@ The same lady's name written again and again in a copy of Justinian's Codex. Whe
 
 ## The key
 
-Each vowel is replaced by the next letter: a > b, e > f, i > k, o > p, u > x. The table is `key.tsv`. One rule fits every copy; a hand on f. 229v of the book itself writes "Jacomina" as its solution.
+Each vowel is replaced by the next letter: a > b, e > f, i > k, o > p, u > x. b also stands once for itself, in *bflb* (bela); the table gives a for b, so `decryption.txt` prints "aela". The table is `key.tsv`. One rule fits every copy; a hand on f. 229v of the book itself writes "Jacomina" as its solution.
 
 ## How it was found
 
@@ -37,8 +37,8 @@ The name Jacomina was already known: a hand on f. 229v partly solves the words, 
 
 ## Images checked
 
-The copy on f. 51r was compared with the scan and agrees; the other four copies were not opened.
+The copy on f. 51r was compared with the scan and agrees. The other four were copied again from the scans by an AI model for issue #3777: 69 of 70 letters agree over the five copies, and the last, the r of *lxfr*, is there on a second look.
 
 ## Provenance and licence
 
-Transcription, key, reading, notes and translation by Luca Di Santo (GitHub: Zelozzzz), with Claude (Claude Code), CC BY 4.0, stated in issue #3486. Filed by the maintainers. No person is recorded as having compared the text with the image.
+Transcription, key, reading, notes and translation by Luca Di Santo (GitHub: Zelozzzz), with Claude (Claude Code), CC BY 4.0, stated in issue #3486. Second copy: Jacob Houtrouw, with Claude (issue #3777). Filed by the maintainers. No person is recorded as having compared the text with the image.

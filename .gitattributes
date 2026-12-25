@@ -23,6 +23,9 @@ targets/kasuga1904/test-2/** -text -whitespace
 targets/kasuga1904/test-3/** -text -whitespace
 targets/kasuga1904/verification/added/*.t* -whitespace
 
+# moermann1723: the measuring program was hashed before the test and keeps its trailing spaces
+targets/moermann1723/verification/tools/mesure_minutes.py whitespace=-trailing-space
+
 # deboli1786: the K4 tools of 23 December 2026 are hashed (k4/GEL-1-prereg-cle.sha256) and keep their trailing spaces
 targets/deboli1786/k4/tools/*.py whitespace=-trailing-space
 # deboli1786: hashed reading and measurement of 1783 (k4/GEL-6, GEL-8, GEL-9), rows ending in an empty field
@@ -150,6 +153,7 @@ targets/aubeterre1584/verification/* -text
 targets/auschwitz1944/blind/sheet-2711/* -text
 targets/auschwitz1944/prereg/* -text
 targets/baldovino1555/verification/* -text
+targets/ballesteros1908/contributor_dudout/verification/* -text
 targets/ballesteros1908/verification/* -text
 targets/barlow1812/verification/* -text
 targets/barocci122/* -text
@@ -629,6 +633,8 @@ targets/jablonowski1791/training/* -text
 targets/jaff1883/* -text
 targets/jaff1883/evidence/* -text
 targets/jaff1883/wires/* -text
+targets/jahring1796/verification/* -text
+targets/jahring1796/verification/scripts/* -text
 targets/jones1802/test_plans/1_word_test/* -text
 targets/jones1802/test_plans/2_page_and_position_tests/* -text
 targets/jones1802/test_plans/3_blind_digit_test/* -text
@@ -728,6 +734,17 @@ targets/kopp1920no627/recovery/* -text
 targets/krag1660/verification/* -text
 targets/kun1919/* -text
 targets/lacroix1607/verification_kubafracek/* -text
+targets/lapalma1703/verification/lecteurs/n1/* -text
+targets/lapalma1703/verification/lecteurs/r4/A/* -text
+targets/lapalma1703/verification/lecteurs/r4/B/* -text
+targets/lapalma1703/verification/lecteurs/r4/C/* -text
+targets/lapalma1703/verification/passe2/* -text
+targets/lapalma1703/verification/passe2/lecteurs/y1/* -text
+targets/lapalma1703/verification/passe2/lecteurs/y2/* -text
+targets/lapalma1703/verification/passe2/lecteurs/y3/* -text
+targets/lapalma1703/verification/passe2/outils/* -text
+targets/lapalma1703/verification/travail/* -text
+targets/lapalma1703/verification/travail/outils/* -text
 targets/law-lauriston-c2-099-1767/* -text
 targets/law-lauriston-c2-099-1767/hand_alignment/* -text
 targets/law-lauriston-c2-099-1767/verification/* -text
@@ -924,6 +941,11 @@ targets/normann1801ligny/november1801/no3_test/* -text
 targets/normann1801ligny/november1801/no6_no7/bu707/* -text
 targets/normann1801ligny/november1801/no6_no7/second_copy/* -text
 targets/normann1801ligny/second_copy/* -text
+targets/normann1801no3/* -text
+targets/normann1801no3/verification/* -text
+targets/normann1801no3/verification/clears/* -text
+targets/normann1801no3/verification/copies/* -text
+targets/normann1801no74/second_pass/* -text
 targets/normann1802/* -text
 targets/normann1802/verification/* -text
 targets/nunez1899/zamacona1910/verification/* -text
@@ -950,6 +972,9 @@ targets/osnabruck1633/verification/* -text
 targets/osuna1617/* -text
 targets/oxfords1921/verification/* -text
 targets/oxfords1921/work/* -text
+targets/pacheco1879/verification/* -text
+targets/pacheco1879/verification/scripts/* -text
+targets/pacheco1879/verification/transcriptions/* -text
 targets/pacheco1926/* -text
 targets/pacheco1926/scripts/* -text
 targets/pacheco1926/texts/* -text
@@ -1345,5 +1370,17 @@ targets/madrid1698/verification/** -text -whitespace
 
 # rossia1920no367: protocol, ciphertext, program and outputs of the test of 24 December 2026 are hashed; they stay byte for byte
 targets/rossia1920no367/verification/** -text -whitespace
+
+# normann1801no74: protocol, tables, copies and scripts kept as hashed
+targets/normann1801no74/frozen/** -text -whitespace
+# normann1801no74: second pass kept as hashed
+targets/normann1801no74/second_pass/** -text -whitespace
+
+
+# moermann1720: protocol, copies, programs and results of the test of 25 December 2026 are hashed; they stay byte for byte
+targets/moermann1720/verification/** -text -whitespace
 # moermann1698: hashed protocols, copies and programs stay as hashed
 targets/moermann1698/verification/** -text -whitespace
+
+# normann1801no3: protocol, copies, clears, tables and program kept as hashed
+targets/normann1801no3/verification/** -text -whitespace

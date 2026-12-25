@@ -29797,7 +29797,7 @@
    "shelfmark": "portal repository NL-GnGRA (Groninger Archieven), 2100, no. 1462.491",
    "folio_note": "3 documents, scans online; one of them is a transcription of van den Berg's letter",
    "cls": "B",
-   "status": "11 Nov 2026 (Brice Dudout, L'Europe chiffrée, issue #387, not checked by the project): the item is three pieces (scans 1, 3, 5 rectos). Scan 5 is the contemporary decipherment of Van den Berg's cipher letter (scan 3): word-separated simple substitution with letter-like signs and digits, Low German. His key rebuilt from the pairs failed its held-out measure (0.753 vs best shuffled 0.302; threshold 0.85), mostly from sign-labelling slips. Verdugo's own cipher passage on scan 1 (164 signs, Dutch) has no decipherment in the item; Van den Berg's key reads only about 20% of it ('secours over den ... gecomen ... sal wesen'): Verdugo uses extra signs. No other cipher in fonds 2100 for 1593-94 (1462.450, .466, .471, .480, .483, .488 checked); Register Feith 1594.58 not online. What stays open: Verdugo's passage on scan 1. Earlier: Description: \"Gedeeltelijk in cijferschrift. Een van de stukken is een transcriptie van de brief van Herman van den Berg.\" Scans online. targets/casimir1618 lists Verdugo for another document, not this one.",
+   "status": "SOLVED 25 Dec 2026, targets/verdugo1594 (Jacob Houtrouw, issues #3771 and #3800): 637 of 642 cipher words, the passage on scan 1 included. Earlier, 11 Nov 2026 (Brice Dudout, L'Europe chiffrée, issue #387, not checked by the project): the item is three pieces (scans 1, 3, 5 rectos). Scan 5 is the contemporary decipherment of Van den Berg's cipher letter (scan 3): word-separated simple substitution with letter-like signs and digits, Low German. His key rebuilt from the pairs failed its held-out measure (0.753 vs best shuffled 0.302; threshold 0.85), mostly from sign-labelling slips. Verdugo's own cipher passage on scan 1 (164 signs, Dutch) has no decipherment in the item; Van den Berg's key reads only about 20% of it ('secours over den ... gecomen ... sal wesen'): Verdugo uses extra signs. No other cipher in fonds 2100 for 1593-94 (1462.450, .466, .471, .480, .483, .488 checked); Register Feith 1594.58 not online. What stays open: Verdugo's passage on scan 1. Earlier: Description: \"Gedeeltelijk in cijferschrift. Een van de stukken is een transcriptie van de brief van Herman van den Berg.\" Scans online. targets/casimir1618 lists Verdugo for another document, not this one.",
    "why": "Spanish commander of the Frisian front in 1594; the transcription gives a crib for the ciphered letter.",
    "importance": 3,
    "solvability": 4,
@@ -32354,7 +32354,7 @@
    "shelfmark": "Massachusetts Historical Society, Anonymous cipher diary 1776-1845",
    "folio_note": "small bound volume",
    "cls": "C",
-   "status": "Catalogue: \"notes kept in cipher or shorthand, 1776-1795\". May be shorthand.",
+   "status": "Not a cipher: James Weston's printed shorthand (Stenography Compleated), identified by Jeremy Dibbell of the MHS on the Beehive blog in May 2009. Three published pages read in part by Andrew Sabo (issue #3884, 25 Dec 2026): a minister's record of dinners in 1776 and of Sunday pulpit exchanges in 1776-77 and 1789.",
    "why": "A Revolution-era diary in an unidentified script.",
    "importance": 2,
    "solvability": 3,
@@ -32391,12 +32391,12 @@
      "tomokiyo": "Tomokiyo's unsolved.htm (fetched 15 Nov 2026) grepped for Sbd-133, cipher diary, Massachusetts Historical: no hit.",
      "lasry": "Lasry's GL.htm (fetched 15 Nov 2026) grepped for the same terms: no hit.",
      "edition": "No edition or transcription; the MHS blog post (2009) says the contents are 'almost a complete mystery'.",
-     "literature": "Web search (16 Nov 2026): MHS blog 2009, Boston 1775 blog (2009), Klaus Schmeh's 'Who can decipher this encrypted diary?' and Futility Closet (27 Apr 2026) all treat it as unsolved; Dibbell reports month names in shorthand; no decipherment anywhere."
+     "literature": "Web search (16 Nov 2026): MHS blog 2009, Boston 1775 blog (2009), Klaus Schmeh's 'Who can decipher this encrypted diary?' and Futility Closet (27 Apr 2026) all treat it as unsolved; Dibbell reports month names in shorthand and matches them to Weston's Stenography Compleated. Partial reading of three pages: Andrew Sabo, issue #3884 (25 Dec 2026)."
     },
-    "key_check": "No key; the system was thought in 1842 to be in a shorthand treatise owned by Judge Davis (not identified). Not tested.",
+    "key_check": "Published system: James Weston, Stenography Compleated (London, 1738 edition on the Internet Archive). Applied to three pages in issue #3884.",
     "duplicates": "known.py: no catalogue entry for Ms. Sbd-133.",
     "verdict": "not_cipher",
-    "closed": "Closed as not_cipher: the diary is written in an unidentified stroke shorthand (the sign forms, the 1840s owners' view and the shorthand month names), not in a cipher."
+    "closed": "Closed as not_cipher: the diary is written in James Weston's printed shorthand (identified by the MHS in 2009), not in a cipher."
    }
   },
   {
@@ -81050,6 +81050,115 @@
    "prior_art": "nothing found, incomplete (checked 23-24 Dec 2026: this repository, Penn's record, Digital Scriptorium, Christie's 2003, web searches, DECODE for 'Pennsylvania' only). Not seen: Transformation of Knowledge (2006) p. 110, the OPenn page, HCPortal, Cryptiana online.",
    "needs_archive_scan": "no",
    "access_note": "Images online at the Internet Archive, Public Domain Mark, 1378 x 1800 px",
+   "ark": "",
+   "scored": "sweep"
+  },
+  {
+   "id": 12251,
+   "counted": true,
+   "year": 1844,
+   "date": "10 Jul 1844 - 9 Jan 1847",
+   "title": "Ship Moctezuma of New Bedford, journal kept by first mate Moses G. Tucker, with entries in his personal code",
+   "correspondents": "Moses G. Tucker (keeper) (\"unknown\" recipient: private journal)",
+   "place": "at sea (North and South Pacific, Arctic, New Zealand)",
+   "language": "English",
+   "region": "Americas",
+   "period": "1801-1900",
+   "shelfmark": "New Bedford Free Public Library, maritime logbooks and journals (archive.org journalofmoctezu1844moct)",
+   "folio_note": "188 images. PDF p. 8: a later yellow slip, 'Translation key to code (personal) used in journal of ship Moctezuma, Moses G. Tucker 1844-47', giving 1..9 = a e i o u l m n r. Coded phrases stand inside the log lines, e.g. leaf 0014, 8 Aug 1844 (located after the sweep, issue #3727).",
+   "cls": "A",
+   "status": "Catalogue: 'on yellow slip, translation key to the personal code used in log by 1st mate, Moses G. Tucker'. Image seen of the slip only. No transcription of the coded entries found.",
+   "why": "The coded passages are the parts of a round-the-world whaling voyage the mate wanted kept private (the log records kidnapped Brava crewmen and a burial at sea).",
+   "importance": 2,
+   "solvability": 5,
+   "difficulty": 1,
+   "score_note": "Scored from the catalogue and the key slip image during the 24 Dec 2026 whaling logbooks sweep; coded entries not yet seen",
+   "verify": "Page through pp. 9-156 at 100 dpi for digit-studded words, transcribe them and apply the slip key",
+   "links": [
+    {
+     "label": "archive.org item",
+     "href": "https://archive.org/details/journalofmoctezu1844moct"
+    }
+   ],
+   "seen": "image",
+   "source": "Whaling logbooks on archive.org sweep",
+   "prior_art": "open (checked 24 Dec 2026: repo catalogue, leads, targets and research/ grep on the identifiers, ship and keeper names; DECODE dump 'whaling' 0 rows; web search found no transcription or decipherment)",
+   "needs_archive_scan": "no",
+   "access_note": "free online, archive.org",
+   "ark": "",
+   "scored": "sweep"
+  },
+  {
+   "id": 12252,
+   "counted": true,
+   "year": 1822,
+   "date": "8 May 1822 - 9 Jul 1824 (Phoenix voyage)",
+   "title": "Ships George and Martha / Phoenix of New Bedford, journal kept by Samuel T. Sanford, 'contains entries in code'",
+   "correspondents": "Samuel T. Sanford (keeper)",
+   "place": "at sea (Pacific)",
+   "language": "English",
+   "region": "Americas",
+   "period": "1801-1900",
+   "shelfmark": "Providence Public Library, Nicholson Whaling Collection (archive.org journalofgeorgem00geor)",
+   "folio_note": "146 images; log pp. 9-78 (1821-24), later reused for 1839-41 store accounts (pp. 79-142). Code entries not found on a 30 dpi screen; need a page-by-page look at pp. 33-78.",
+   "cls": "C",
+   "status": "Catalogue: 'Also, on the ship PHOENIX, New Bedford, May 8, 1822-July 9, 1824. Contains entries in code.' Not seen yet; no key known.",
+   "why": "Private coded remarks from a New Bedford whaleman of the early 1820s Pacific grounds.",
+   "importance": 2,
+   "solvability": 3,
+   "difficulty": 2,
+   "score_note": "Scored from the archive description during the 24 Dec 2026 whaling logbooks sweep; code not yet seen",
+   "verify": "Read pp. 33-78 at 100 dpi to find the coded entries",
+   "links": [
+    {
+     "label": "archive.org item",
+     "href": "https://archive.org/details/journalofgeorgem00geor"
+    },
+    {
+     "label": "Providence Public Library finding aid",
+     "href": "https://ppl.libraryhost.com/subjects/775"
+    }
+   ],
+   "seen": "catalogue",
+   "source": "Whaling logbooks on archive.org sweep",
+   "prior_art": "open (checked 24 Dec 2026: repo catalogue, leads, targets and research/ grep on the identifiers, ship and keeper names; DECODE dump 'whaling' 0 rows; web search found no transcription or decipherment)",
+   "needs_archive_scan": "no",
+   "access_note": "free online, archive.org",
+   "ark": "",
+   "scored": "sweep"
+  },
+  {
+   "id": 12253,
+   "counted": true,
+   "year": 1833,
+   "date": "Apr 1833 - 21 Feb 1835",
+   "title": "Ship Georgia of New London, Conn., mastered by Charles O. Brewster, logbook kept by Thomas N. Dale, 'occasionally kept in a form of shorthand'",
+   "correspondents": "Thomas N. Dale (keeper)",
+   "place": "at sea (Western Islands, Indian Ocean)",
+   "language": "English",
+   "region": "Americas",
+   "period": "1801-1900",
+   "shelfmark": "New Bedford Whaling Museum, KWM 721 (archive.org KWM-721)",
+   "folio_note": "160 images; sample p. 20 is plain longhand. Shorthand passages not located.",
+   "cls": "C",
+   "status": "Catalogue: 'Partial journal, occasionally kept in a form of shorthand'. Probably personal abbreviation or a stenography system rather than a cipher; low priority.",
+   "why": "If a private system, a whaleman's hidden remarks; if a known stenography, a quick reading.",
+   "importance": 1,
+   "solvability": 3,
+   "difficulty": 2,
+   "score_note": "Scored from the archive description during the 24 Dec 2026 whaling logbooks sweep",
+   "verify": "Screen the 160 images for non-longhand passages",
+   "links": [
+    {
+     "label": "archive.org item",
+     "href": "https://archive.org/details/KWM-721"
+    }
+   ],
+   "seen": "catalogue",
+   "source": "Whaling logbooks on archive.org sweep",
+   "prior_art": "open (checked 24 Dec 2026: repo catalogue, leads, targets and research/ grep on the identifiers, ship and keeper names; DECODE dump 'whaling' 0 rows; web search found no transcription or decipherment)",
+   "needs_archive_scan": "no",
+   "access_note": "free online, archive.org",
    "ark": "",
    "scored": "sweep"
   }

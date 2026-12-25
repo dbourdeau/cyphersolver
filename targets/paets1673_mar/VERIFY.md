@@ -1,5 +1,7 @@
 # Second Transcription Pass: paets1673_mar (1 March 1673, scans 0034R–0038L)
 
+> Superseded in part on 25 Dec 2026: the second copy in issue #3782 shows that `ligatione` and `gedeputeert` below were misreadings, not slips, and gives values for 147 and 374 (NOTES.md, Reading notes).
+
 - **Pass 1 (`0035R`):** Previously checked by a second AI transcription pass on 2000 px crops of scan `0035R` (32 runs, 317 tokens, 100% token agreement).
 - **Pass 2 (`0034R`, `0035L`, `0036L`, `0036R`, `0037L`, `0037R`, `0038L`):** All 170 newly transcribed runs (1,087 tokens) were verified against 2000 px Nationaal Archief IIIF page crops, with 3x zoomed re-checks on every doubtful or slipped group (`34R-07`, `34R-11`, `34R-12`, `34R-30`, `35L-07`, `37L-30`, `37R-02`, `37R-13`, `37R-15`, `37R-16`).
 - **Scope note:** This is a second transcription pass given the key (not independent outside verification). No human paleographer has yet checked the 1,404 tokens on the scans.

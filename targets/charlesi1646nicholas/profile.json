@@ -1,0 +1,186 @@
+{
+ "schema_version": 1,
+ "target": "charlesi1646nicholas",
+ "title": "Charles I to Sir Edward Nicholas, Newcastle, 16 August 1646 (not in the catalogue): the erased passage on Hertford and Southampton",
+ "documents": [
+  {
+   "id": "charles16aug1646",
+   "read": "not read",
+   "shelfmark": "Probably British Library, Add MS 78264 (issue #3761, leaf not checked); Evelyn, Diary and Correspondence, ed. Bray (1857), vol. IV, pp. 178-179",
+   "date": "16 August 1646 O.S.",
+   "year": 1646,
+   "country": "United Kingdom",
+   "route": "Charles I to Sir Edward Nicholas",
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 39,
+    "unit": "mixed",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/diarycorresponde41evel/page/179/mode/1up",
+    "notes": "warrofua, with Anthropic Claude, from the page images (issue #3761); compared number by number with the page image in the review: no difference."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Numbers below 100 for letters and one alphabetical run of numbers for words and syllables from about 107 to 431; names above 500; some plain letters and short words also serve as signs.",
+  "symbol_kind": "digits",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "distinct_symbols": 36
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "found": "before attempt",
+   "used": true,
+   "where": "Nicholas's solutions of a postscript of 24 June 1646 and of the first part of this passage, printed by Bray; none for the 33 numbers."
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "warrofua directed Claude and submitted the solution. The review for the maintainers was done by an AI agent.",
+  "tools": [
+   "Python (replay.py)"
+  ],
+  "models": [
+   "Anthropic Claude (contributor; model version not stated)",
+   "Anthropic Claude Opus 5.6 (review, this folder)"
+  ],
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "plaintext matching"
+   ],
+   "what": "warrofua, with Claude: key values taken from the solutions printed over other numbers of this cipher in the same volume (issue #3761).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "contextual inference"
+   ],
+   "what": "More word codes placed by their alphabetical position and the sense. They are marked \"placed\" in key.tsv and are not counted.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: numbers compared with the page image and decoded again.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 39,
+   "verdict": "not applicable",
+   "notes": "Short text; see NOTES.md, Checks"
+  },
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The proved values come from Nicholas's solutions printed over other numbers of this cipher. They give 7 of 19 words; the others are proposed.",
+  "key_evidence": "Honnor, my, of, and, to come from proved values; the rest fits the alphabetical order.",
+  "verification": [
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "warrofua",
+    "role": "new cipher",
+    "date": "2026-12-25",
+    "note": "warrofua, with Anthropic Claude: passage found, key table and proposed sentence (issue #3761).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3761"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1646",
+    "note": "Sir Edward Nicholas's solutions, printed by Bray over the numbers of other passages; they give the key values.",
+    "source": "Evelyn, Diary and Correspondence, ed. Bray (1857), vol. IV"
+   }
+  ],
+  "contribution": [
+   "key extended or corrected",
+   "transcription"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.368,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "7 of 19 cipher words given whole by the attested values of key.tsv; words with a placed, corrected or open sign are holes.",
+  "gaps": [
+   {
+    "item": "Eleven words with a placed value",
+    "blocker": "open-codes",
+    "detail": "They fit the alphabet and the events; no printed solution shows them."
+   },
+   {
+    "item": "The name at the foot (14 47 he 68 21 35 6)",
+    "blocker": "open-codes",
+    "detail": "Its letter values are not known."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "charles16aug1646",
+    "label": "Charles I, Newcastle, to Sir Edward Nicholas, 16 August 1646 (p. 179)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "en",
+    "state": "decoded, not read",
+    "cipher_words": 19,
+    "holes": 12,
+    "read_share": 0.368,
+    "summary": "Proposed: the King will not write to Hertford and Southampton because they cared more for themselves than for his honour when they gave up his seals and sword.",
+    "note": "12 holes in 19 cipher words: 11 words with a placed value, and the name at the foot."
+   }
+  ]
+ }
+}

@@ -8,6 +8,18 @@ The Central Military Archive of the Polish Military Historical Bureau holds the 
 
 The two readers agree on all 145 received group boundaries and 723 of 724 letters across both pages. The blind image reader distinguished the round third glyph in `KEOAI` from the P in `ODPVU` on the same strip. The original first pass preserves `KEPAI`. The tape's interruption `/ war przeskadza /` comes between groups 73 and 74 after 365 letters. Pencil writes 6840 at both ends. The first interposed word may abbreviate Warsaw. Three four-letter and two six-letter groups are visible after the note. Gaps between the strips do not identify a lost group or a missing letter position. [Image collation](evidence/image/collation.tsv) · [Group ledger](transcription.tsv)
 
+## Second reception (added 25 December 2026)
+
+Jozef Krajčovič found a second reception of this dispatch (issue #3551): I.301.8.653, part 2, PDF p. 122 (pencil leaf 251), field station no. 7, radio no. 177, received on 15 February at 08:30. It repeats the second half, from PEAES (PEAEU in the first reception) to AALAO. The transcription is in [witness_b.txt](witness_b.txt) (CC BY 4.0). An AI agent compared it with the scan for the maintainers: it agrees, except that the sheet has VINVA and IAVXA, with V, where the transcription has VINUA and IAUXA. The V of IAVXA gives DOGOVORE in row 3. The second letter of the group read U?NDU is a Z with an S written above it.
+
+It has 18 groups that the first reception lost, OLANO to CIVKL, 90 letters. They stand after PEAEU and before SRPEB. In the revised grid these are cells 406–495, all empty until now, so the 90 letters fit with no shift. This confirms where the revision put GTICY, from outside the fit. It also places groups 75 and 76, LZRRI and PEAEU, which had no place before: they stand directly before OLANO, in cells 396–405.
+
+The letters fall in grid columns 18, 21 and 8 (rows 1–15 only). As the fit orders them, they agree with 10 of the 49 letters that the two readers had proposed for these cells. With columns 18 and 21 exchanged, which the fit allows, they agree with 27 of 49; the best of 2,000 shuffles of the 90 letters gives 10. The two columns therefore have to be exchanged. The new letters complete words such as NEZAVISIM, POPULIARNOSTI and SOVETSKAIA.
+
+LZRRI falls in column 12, rows 36–40. It gives LANSBIUKI, then POSETIL EHREZVYEHAINU, then DZERSINSKIV. This supports the guesses Lansbury and Dzerzhinsky below, and speaks against GANS, BIRKIN and EHREN in the older alignment. These names are still tentative.
+
+The words have not been counted again with these letters, so the count above (27 of an estimated 144) and the class stay as they were. A recount is the next step. The other groups where the two receptions differ (for example VEIGT and OEIOD, TOOCC and TIOCY) have not been used.
+
 ## Boundary revision
 
 The original fit is preserved with its scores. The revised reading places the first five-letter group after the interference note, GTICY, at one-based wire cells 391–395. These are column 12, rows 31–35 in reading order. The revised grid restores the original fifteen positions at column 8, rows 1–15 to unknown. Its five newly placed letters leave 712 letters in the grid and 128 unassigned cells, including three short-group placeholders. All 724 received letters are traceable. Ten letters in LZRRI and PEAEU remain unlocated and the two earlier fit exclusions remain documented. The 115-cell loss estimate still belongs to the fixed 840-cell model. The precise pattern of loss within the boundary window remains inferred. [Revised grid](revision-grid.txt) · [All received letters](ink-ledger.tsv) · [Changed cells](revision-deltas.tsv) · [Alternative layouts](variant-grids.tsv)
@@ -46,13 +58,13 @@ A later historical check offers context for the closing fragments. George Lansbu
 
 ## Remaining gaps
 
-- Interference allocation and malformed groups - blocker: needs-physical-access; The revised fit places GTICY in one supported location, with groups 75–76 unlocated. A second reception could establish the actual loss, locate the islands, and check the five fitted group edits.
+- Interference allocation and malformed groups - blocker: needs-physical-access; The revised fit places GTICY in one supported location, with groups 75–76 unlocated. The second reception (above) shows 90 of the lost letters; 25 are still missing under the 840-cell layout. Groups 75–76 now have a place (cells 396–405), but the tables in this folder do not show it yet.
 - Uncertain words, names and tail - blocker: needs-physical-access; The residual fragments and proposed STOPX boundary need an independent copy or decipherment.
 - Prior full reading - blocker: needs-physical-access; The Soviet 1958 same-day item differs in content and length. No serial-bearing contemporary witness has been collated.
 
 ## Escalation
 
-- [x] siblings: Reviewed adjacent pages and the published ROSSIA roster. The two sheets are one reception and the checked dossier supplies no duplicate full copy.
+- [x] siblings: Reviewed adjacent pages and the published ROSSIA roster. The two sheets are one reception. A second reception of the second half was found on 24 December 2026 in part 2, p. 122 (issue #3551).
 - [x] clear-pages: Checked the complete reception header and trailer and the same-date printed comparison. The body has no clear gloss on either sheet.
 - [x] known-keys: Used standard column transposition hypotheses from related traffic and verified that the order remains tied to this packet. A portable exact key remains open.
 - [x] print: Read the DVP SSSR item 239 page images and tested its content and length against both fits. A serial-bearing clear witness remains open.

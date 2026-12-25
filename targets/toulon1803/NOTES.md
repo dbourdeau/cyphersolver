@@ -285,6 +285,14 @@ Not done: W. Buys's dispatch of April 1803 (clear text in French) was not read; 
 
 Prior art checked 23 Dec 2026: DECODE's public list (search "Hogendorp") shows R2034 and R1942 as non-decrypted; no open pull request touches this folder; `na_hits.jsonl` has no line for 2.01.08 inv. 318 or 1.02.13 inv. 208 (line 4108 is 1.02.13 inv. 226).
 
+## Columns of 77 rows (25 Dec 2026)
+
+Team CIARA (issue #3907) noticed that the numbers of words that belong together often lie a multiple of 77 apart under the same mark. Counted again
+here from `key_item34313_stpetersburg.tsv` (457 values of class HIGH): of 168 pairs of related values under one mark, 22 lie at a multiple of 77.
+The next best spacing gives 11, and 2,000 shuffles of the numbers give 2.8 on average and 10 at most. Between different marks there is nothing to see
+(47 of 693). So the code book was very probably written in columns of 77 rows. The series are still not alphabetical (see the session of 21 Sept), so
+this gives no new values by itself; it can test a proposed value. It changes nothing in the reading or the count of R2034.
+
 ## Transcription doubts
 - `120^` (`ciphertext.txt` line 1, group 7) - read: `120^`; checked: image, decode; enlarged inspection of `R2034` shows a pointed caret `^` distinct from the rounded wave of `120~` (`dus` on `318_0369_L` line 11 group 1), so `120^` is kept open rather than decoded as `dus`
 - `528-` (`ciphertext.txt` line 3, group 6) - read: `528-`; checked: image, decode; horizontal overbar confirmed at zoom against `22 Sept 2026` correction (`320-` -> `528-`), matching `528=` = `er` (`318_R1942@264`) in `wanneer er [...] is`

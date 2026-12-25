@@ -1,6 +1,6 @@
-# psrtransport1911: nine letters of the Socialist Revolutionary Party's transport network, September 1910 to May 1911
+# psrtransport1911: fifteen letters of the Socialist Revolutionary Party's transport network, November 1909 to May 1911
 
-Status: in progress. Nine letters of catalogue 11853 are deciphered: 492 of 517 enciphered words (95.2%). Eight are read, the letter of 16/IX 1910 in part (121 of 131 words). Draft "№ 8" of 9/XII 1910 (images 196-198) fits neither key book.
+Status: in progress. Nine letters of catalogue 11853 are deciphered: 492 of 517 enciphered words (95.2%). Eight are read, the letter of 16/IX 1910 in part (121 of 131 words). Draft "№ 8" of 9/XII 1910 (images 196-198) fits neither key book. Six short letters of inv. 179 (1909-1910), written with the second key book, are read as well: 22 of 22 enciphered words (`inv179/`).
 Method: key recovered based on adjacent plaintext.
 Catalogue: 11853 (stays open for images 196-198).
 
@@ -33,6 +33,21 @@ A book cipher: line/letter on one page of Andrzej Niemojewski, *Письма н�
 The contributor put the letters of three glossed letters of the same folder (images 64-65, 73-75, 99-100) back in their places on the page, and the pieces of printed lines led to the book.
 
 The three letters of 1910 use another book, again with the day as the page: Н. Максимовъ, *Къ критикѣ марксизма* (Moscow, "Молодая Россія", 1906, 40 pages), [Google Books](https://books.google.com/books?id=1Gd3w3Uh6rsC). Its pages are M10, M16 and M21 in the files; the draft dated 22/IX was finished on 21/IX. The contributor rebuilt page 16 from letter № 37 of 16/VIII 1910 (images 172-173), which its recipient deciphered on the sheet, together with the letter of 16/IX, and then found the booklet: 358 of 370 rebuilt letters agree with the printed page (the contributor's count).
+
+## Six letters of inv. 179, November 1909 to June 1910 (issue #3827)
+
+[Inv. 179](https://hdl.handle.net/10622/ARCH01038.179), "Correspondence, partly in code, of CK and TK". The key is the second book, Maksimov, with the same rule; the page is the day of the short dated note that went with each letter. The recipient wrote the letters over or under nearly every fraction (all but the last three of № 5), so the words were known in 1909-1910. Method for these six: read from existing decipherment.
+
+| letter | image (note) | page | words | fractions |
+|---|---|---|---|---|
+| № 2, 23/XI 1909 | 125 (124) | 23 | 5 of 5 | 7 |
+| № 5, 20/XII 1909 | 129 (128) | 20 | 2 of 2 | 10 |
+| № 15, second page, 12/III 1910 | 46 (46) | 12 | 2 of 2 | 7 |
+| № 18, second page, 4/IV 1910 | 38 (36) | 4 | 6 of 6 | 19 |
+| № 21, 16/IV 1910 | 29 (28) | 16 | 4 of 4 | 23 |
+| № 28, 4/VI 1910 | 102 (103) | 4 | 3 of 3 | 12 |
+
+The letters report that a comrade is in Rouen, that 36 people were arrested in Berdyansk, and the account for March 1910. The review (25 December 2026, an AI agent) looked up the 78 fractions by script in the printed lines the contributor gives (`inv179/verify.py`): 78 of 78 give the words. The lines of page 16 are those of `key.tsv` here. Not checked: the scans and the booklet itself. By the contributor's account eight of the 22 words hold a figure that a copy marks as doubtful; all copies read those figures alike. About twenty more letters of the folder are not copied yet; № 4, 6, 24, 25 and 31 have holes and are left out.
 
 ## Checked in the review of issue #3481 (24 Dec 2026, an AI agent)
 
@@ -71,6 +86,7 @@ None found: web searches by the contributor and in the review; the catalogue's v
 - ten words of 16/IX with figures that cannot be read or letters left out - blocker: illegible; most lie under crayon strokes
 - a few clear words on images 192, 199, 208 and 209 - blocker: illegible
 - one struck word in clear on image 66 - blocker: illegible
+- about twenty more letters of inv. 179 in the same key - blocker: workable; not copied twice yet
 
 ## Escalation
 
@@ -84,4 +100,4 @@ None found: web searches by the contributor and in the review; the catalogue's v
 
 ## Credit
 
-Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.6 and Opus 5.5: key books, transcription, reading and translation, issue #3481, CC BY 4.0. No person has compared the numbers with the scans. Catalogue entry: the maintainers' sweep of December 2026.
+Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.6 and Opus 5.5: key books, transcription, reading and translation, issues #3481 and #3827 (the second with Claude Fable 5.2 and Opus 5.5), CC BY 4.0. No person has compared the numbers with the scans. Catalogue entry: the maintainers' sweep of December 2026.

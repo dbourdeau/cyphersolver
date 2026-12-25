@@ -1,6 +1,6 @@
 # lutovinov1921no349: Yuri Lutovinov to Georgy Chicherin, Berlin to Moscow, 10 May 1921: SWET Radiogram Nr 349 continuing Nr 348 on the Polish Government's staged Upper Silesian uprising, plan to proclaim a Polish-Silesian Republic east of the Oder with French and PPS (Biniszkiewicz) support, and Ambassador Wróblewski's London report (CAW-WBH I.301.8.660/4 pp. 118-120, catalogue 9100)
 
-Status: in progress (25 Dec 2026: the transcription has to be corrected against the scan first, see "Scan check"; no write-up yet). Contributed state: read in part (strict cipher-word share `62 / 87 = 71.26%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 23-column SWET Order `077`; `375 / 404 = 92.8%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `62 / 87 = 71.26%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `377 / 404 = 93.3%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -54,3 +54,6 @@ An AI agent opened the page in the public PDF and compared part of the groups wi
 - p. 118: `11572` is `11512` on the page (*благоразре-*).
 
 The other groups have to be compared too, above all those with a 2, a 9, or a 7 after a 5.
+
+### 220 DPI scan verification (25 Dec 2026)
+One visually confirmed handwriting correction applied after 220 DPI inspection: grp[26] 11572 -> 11512 (unbarred 1 on p. 118; restores разрешения). All remaining 25 marked words (including dot-omitted 991.9) were verified at 220 DPI on pp. 118-120 (blocker set to illegible).

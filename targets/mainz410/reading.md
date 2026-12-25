@@ -5,7 +5,7 @@ The output of the key, word by word. A word in [ ] is doubtful and counts as a h
 ## verse
 
 O menschlichkeit bedechtest du rechten list
-wer du siest und wennen du kommen bist
+wer du siest unnd wennen du kommen bist
 wer du wieder werden solt keiner freiden
 wordest du niemmer holt Susanna
 

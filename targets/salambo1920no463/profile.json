@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "target": "salambo1920no463",
+  "title": "Moscow (NKID) to Viktor Kopp in Berlin, 13 December 1920: SALAMBO Radiogram No. 463 (indicator 70588, truncated 294/588 cells, CAW-WBH I.301.8.660/5 p. 94, catalogue 12118)",
+  "documents": [
+    {
+      "id": "caw-660-5-p94-cat12118",
+      "read": "not read",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.660 part 5, fol. 532 (pencil 654), Toruń docket 5711, PDF p. 94 (bottom dispatch)",
+      "date": "1920-12-13",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Moscow -> Berlin",
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
+      "language": "Russian in Latin transliteration",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "Clear routing header and spoken 5-digit SALAMBO indicator (70588) survive on the Toruń intercept; no contemporary Polish decipherment accompanies the cipher body."
+      },
+      "length": {
+        "tokens": 59,
+        "distinct": 59,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=94",
+        "image_quality": "good",
+        "notes": "Transcribed directly from 180-DPI archival PDF render of CAW-WBH I.301.8.660/5 p. 94 (59 visible groups = 294 visible cells of 588 declared under indicator 70588)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Soviet NKID SALAMBO single ragged 13-column transposition over Latin-transliterated Russian (SALAMBO Key 70, indicator 70588, 588 declared cells, 294 visible).",
+    "symbol_kind": "letters",
+    "distinct_symbols": 26,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "partial",
+    "sibling_key": "Applies targets/kopp1920no642/key.json (SALAMBO Key 70, indicator 70109, width 13) unchanged."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "where": "Checked catalogue.json, all origin/main:targets/*/profile.json, SALAMBO folders, and repository PRs; catalogue #12118 has no prior reading.",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 25 Dec 2026: transcribed 59 groups (294/588 cells) from CAW-WBH I.301.8.660/5 p. 94, matched SALAMBO Key 70 in indicator 70588 to targets/kopp1920no642/key.json unchanged, verified replay, and ran 5,000-trial Russian bigram control."
+    ],
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25"
+  },
+  "solution": [
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "Transcribed all 59 surviving groups (294 of 588 declared cells) from CAW-WBH I.301.8.660/5 p. 94.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "sibling key",
+      "what": "Applied targets/kopp1920no642/key.json (SALAMBO Key 70, width 13) unchanged to the 294 surviving cells.",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "control",
+      "what": "5,000-trial non-circular Russian bigram column-order permutation control over surviving adjacent cells (z = +3.54, 11/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "not applicable",
+    "method": "read with known key",
+    "method_basis": "Applies targets/kopp1920no642/key.json (SALAMBO Key 70, width 13) unchanged to the 294 surviving cells (half of the 588-cell grid; remaining 294 cells lost to truncation).",
+    "contribution": [
+      "transcription",
+      "sender or date identified"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms"
+    ],
+    "validation": {
+      "date": "2026-12-25",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (0 schema errors), docs/_replay.py --check (0.0% unmarked, reproduces), and 5,000-trial control.py (z = +3.54, 11/5000)."
+    },
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "key or decipherment used",
+        "date": "2026-12-19",
+        "note": "13-column SALAMBO Key 70 permutation recovered in targets/kopp1920no642/key.json (indicator 70109); applied here unchanged."
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.660 part 5, fol. 532 (pencil 654), Toruń docket 5711, PDF p. 94"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #12118"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-25",
+        "note": "Transcribed 59 groups from CAW-WBH I.301.8.660/5 p. 94, matched SALAMBO Key 70 in indicator 70588, verified replay and 5,000-trial control (with AI assistance (Gemini))."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "294 of 588 declared cells missing due to truncated radio intercept",
+        "blocker": "needs-physical-access",
+        "detail": "Single-witness Toruń intercept in CAW-WBH I.301.8.660/5 p. 94 ends after 294 cells (19.57 ms a. tch ar sss.)."
+      }
+    ],
+    "fraction_read": 0.0,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over 46 row spans (588 cells: 294 visible, 294 masked; decoded, not read).",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "texts": [
+      {
+        "doc": "caw-660-5-p94-cat12118",
+        "label": "Moscow (NKID) to Viktor Kopp in Berlin, SALAMBO Radiogram No. 463 (13 December 1920, indicator 70588)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian",
+        "state": "decoded, not read",
+        "read_share": 0.0,
+        "cipher_words": 46,
+        "holes": 46,
+        "summary": "Truncated Moscow-to-Berlin SALAMBO wire (indicator 70588, 294/588 cells) confirmed unchanged under frozen 13-column SALAMBO Key 70 (z = +3.54, 11/5,000)."
+      }
+    ]
+  }
+}

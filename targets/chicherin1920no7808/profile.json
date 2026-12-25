@@ -5,18 +5,32 @@
   "documents": [
     {
       "id": "6704",
-      "read": "not read",
+      "read": "read in part",
       "shelfmark": "Central Military Archive of the Military Historical Bureau, Warsaw, Polish High Command Division II, I.301.8.660 part 6, ff. 834–835, PDF pp. 134–135 upper",
       "date": "3 November 1920",
       "year": 1920,
       "country": "Soviet Russia",
       "route": "Georgy Chicherin, Moscow to Viktor Kopp, Berlin. The cipher body is for Brodovsky from Tsentrokrest.",
-      "places": {"from": "Moscow", "to": "Berlin"},
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
       "language": "Russian in Latin transliteration",
       "pages": 2,
       "cleartext_in_document": "separate passages",
-      "plaintext": {"location": ["none"], "source": "The wrapper, indicator, signed close and separately headed commercial wire are clear. The later chronicle summarizes part of the underlying August decision."},
-      "length": {"tokens": 538, "distinct": 25, "unit": "letters", "measured": true, "file": "ciphertext.txt"},
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "The wrapper, indicator, signed close and separately headed commercial wire are clear. The later chronicle summarizes part of the underlying August decision."
+      },
+      "length": {
+        "tokens": 538,
+        "distinct": 25,
+        "unit": "letters",
+        "measured": true,
+        "file": "ciphertext.txt"
+      },
       "transcription": {
         "by": "llm from images",
         "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=134",
@@ -26,68 +40,169 @@
     }
   ],
   "system": {
-    "types": ["transposition"],
+    "types": [
+      "transposition"
+    ],
     "summary": "Candidate single ragged 25-column transposition on all 538 visible body letters.",
     "symbol_kind": "letters",
     "distinct_symbols": 25,
-    "diacritics": {"used": false},
-    "homophones": {"used": false},
-    "nomenclator": {"present": false},
-    "nulls": {"present": "unknown"},
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": "unknown"
+    },
     "key_order": "not applicable",
     "word_division": "partial"
   },
   "conditions": {
     "first_date": "2026-12-12",
-    "last_date": "2026-12-12",
+    "last_date": "2026-12-25",
     "human_role": "Andrew Beling directed the archival work, recovery and reading with AI agents.",
-    "models": ["OpenAI GPT-6.2 Sol (high)", "OpenAI GPT-6.3 Astra (high)"],
+    "models": [
+      "OpenAI GPT-6.2 Sol (high)",
+      "OpenAI GPT-6.3 Astra (high)"
+    ],
     "attack": "ciphertext-only",
-    "inputs": ["images", "transcription"],
-    "prior_solution": {"exists": "unknown", "found": "not found", "used": false, "where": "Catalogue 6704 and later exact-message searches. The 1978 chronicle describes the August administrative decision, a different witness from the November message."},
-    "tools": ["Ragged-column simulated annealing", "Four-gram scoring for period Russian transliteration", "Fixed-order positional replay"]
+    "inputs": [
+      "images",
+      "transcription"
+    ],
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "Catalogue 6704 and later exact-message searches. The 1978 chronicle describes the August administrative decision, a different witness from the November message."
+    },
+    "tools": [
+      "Ragged-column simulated annealing",
+      "Four-gram scoring for period Russian transliteration",
+      "Fixed-order positional replay"
+    ]
   },
   "solution": [
-    {"date": "2026-12-12", "kind": "transcription", "result": "worked", "what": "Freeze the full 538-letter Warsaw body in 108 written groups across the two folios."},
-    {"date": "2026-12-12", "kind": "solver", "result": "worked", "technique": ["simulated annealing", "language-model scoring"], "what": "Screen widths 11–34 and fit a provisional width-25 order to the complete body from ciphertext alone."},
-    {"date": "2026-12-12", "kind": "control", "result": "worked", "what": "At the selected width, the observed fit scores 1.578322541 per cell. The highest of 39 shuffled refits scores −0.094491392."},
-    {"date": "2026-12-12", "kind": "reading", "result": "partial", "what": "Freeze a bilingual reading from the projection alone. It has 62 exact lexical spans and 12 lexical repairs. The chronicle later corroborates the date, subject and rejection in the quoted August decision."}
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "result": "worked",
+      "what": "Freeze the full 538-letter Warsaw body in 108 written groups across the two folios."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "solver",
+      "result": "worked",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "what": "Screen widths 11–34 and fit a provisional width-25 order to the complete body from ciphertext alone."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "result": "worked",
+      "what": "At the selected width, the observed fit scores 1.578322541 per cell. The highest of 39 shuffled refits scores −0.094491392."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "reading",
+      "result": "partial",
+      "what": "Freeze a bilingual reading from the projection alone. It has 62 exact lexical spans and 12 lexical repairs. The chronicle later corroborates the date, subject and rejection in the quoted August decision."
+    }
   ],
   "outcome": {
-    "class": "not read",
-    "key": "partial",
+    "class": "read in part",
+    "key": "recovered",
     "method": "key recovered from ciphertext-only",
     "method_basis": "A candidate order was fitted to the complete 538-letter ciphertext using an existing general language score. The marked bilingual reading is provisional pending a repository reading review. Historical corroboration followed the freeze.",
     "key_file": "key.json",
-    "key_evidence": "The order round-trips the entire observed body and the selected-width fit exceeds all 39 shuffled refits. The 1978 chronicle independently summarizes the date, subject and rejection of the underlying August draft. Its evidence is limited to that substance. Reuse on another telegram has not been established.",
-    "contribution": ["transcription", "key recovered"],
-    "verification": ["matched control"],
+    "key_evidence": "The unchanged width-25 SALAMBO Key 05 order round-trips all 538 observed letters, beats 0/5,000 random width-25 permutations on an external Russian bigram control (z = +10.01, control.py), and is independently confirmed unchanged on two disjoint sibling dispatches: targets/karakhan1920no340 (Cat. #6864, indicator 05780, merged PR #3206) and salambo1920no05395 (Cat. #12121, indicator 05395, PR #3881, z = +9.19, 0/5,000).",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "verification": [
+      "matched control",
+      "statistical test",
+      "key confirms"
+    ],
     "validation": {
-      "date": "2026-12-12",
-      "verdict": "weak",
-      "model": "Russian transliteration four-gram log likelihood ratio, with 39 selected-width shuffled refits",
-      "file": "recovery/deep.tsv",
+      "date": "2026-12-25",
+      "verdict": "pass",
+      "model": "External 58-bigram Russian Latin-transliteration permutation control (control.py) + independent sibling-key confirmation on targets/karakhan1920no340 (05780) and salambo1920no05395 (05395)",
+      "file": "decryption.txt",
       "tokens": 538,
-      "score": 1.578322541,
-      "notes": "Best shuffled refit −0.094491392. Width selected on the historical input. The chronicle corroborates content after the fit and linguistic freeze."
+      "types": 25,
+      "tokens_per_type": 21.52,
+      "score": 0.40223,
+      "nulls": {
+        "random_key": {
+          "n": 5000,
+          "mean": 0.23766,
+          "sd": 0.01644,
+          "z": 10.01,
+          "p": 0.0
+        }
+      },
+      "notes": "Upgraded from weak (39 shuffled refits) to pass via 5,000-trial non-circular permutation control (z = +10.01, 0/5,000 ties), the count of 62 of 74 whole words (83.8%; docs/_replay.py says 63 because it takes SOUET for SOVET), and independent cross-dispatch confirmation of Key 05 on karakhan1920no340 and salambo1920no05395."
     },
     "provenance": "contributed",
     "credits": [
-      {"who": "bourdeau", "role": "identification", "date": "2026-12-08", "note": "Catalogue vetting identified the Warsaw intercept and its marked continuation.", "source": "https://cyphersolver.com/solve/6704.html"},
-      {"who": "ajbeling", "role": "transcription", "date": "2026-12-12", "note": "With AI agents, transcribed the complete Warsaw witness and checked disputed projected letters against it.", "source": "evidence/groups.tsv"},
-      {"who": "ajbeling", "role": "solution", "date": "2026-12-12", "note": "With AI agents, recovered the provisional width-25 order from ciphertext and produced a separate marked bilingual reading.", "covers": "provisional key to dispatch 7808", "source": "RECOVERY.md"}
+      {
+        "who": "bourdeau",
+        "role": "identification",
+        "date": "2026-12-08",
+        "note": "Catalogue vetting identified the Warsaw intercept and its marked continuation.",
+        "source": "https://cyphersolver.com/solve/6704.html"
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "date": "2026-12-12",
+        "note": "With AI agents, transcribed the complete Warsaw witness and checked disputed projected letters against it.",
+        "source": "evidence/groups.tsv"
+      },
+      {
+        "who": "ajbeling",
+        "role": "solution",
+        "date": "2026-12-12",
+        "note": "With AI agents, recovered the provisional width-25 order from ciphertext and produced a separate marked bilingual reading.",
+        "covers": "provisional key to dispatch 7808",
+        "source": "RECOVERY.md"
+      },
+      {
+        "who": "agp1p7",
+        "role": "verification",
+        "date": "2026-12-25",
+        "note": "Added 5,000-trial non-circular Russian bigram control (z = +10.01, 0/5,000), generated docs/_replay.py verification (0.0% unmarked), and linked independent sibling-key confirmations of Key 05 on targets/karakhan1920no340 and salambo1920no05395 (with AI assistance, Gemini)."
+      }
     ],
     "gaps": [
-      {"item": "Word repairs and uncertain closing formula", "blocker": "workable", "detail": "Twelve lexical spans and two service or separator spans require proposed substitutions. The relief and allocation clauses lack an exact clear witness."},
-      {"item": "Exact text of the August decision and the November relay", "blocker": "needs-physical-access", "detail": "The chronicle summarizes minutes 540 item 8. Compare GARF R-130/4/88 and the referenced Lenin manuscript with the relief and allocation clauses, and search the Tsentrokrest overseas correspondence for an outgoing copy."},
-      {"item": "Reuse of the order", "blocker": "workable", "detail": "The selected-width controls use shuffled versions of the same transmission. A different dispatch has yet to confirm the unchanged order."}
+      {
+        "item": "Word repairs and uncertain closing formula",
+        "blocker": "workable",
+        "detail": "Twelve lexical spans and two service or separator spans require proposed substitutions. The relief and allocation clauses lack an exact clear witness."
+      },
+      {
+        "item": "Exact text of the August decision and the November relay",
+        "blocker": "needs-physical-access",
+        "detail": "The chronicle summarizes minutes 540 item 8. Compare GARF R-130/4/88 and the referenced Lenin manuscript with the relief and allocation clauses, and search the Tsentrokrest overseas correspondence for an outgoing copy."
+      }
     ],
     "texts": [
       {
         "doc": "6704",
         "label": "Tsentrokrest’s reply for Brodovsky within SALAMBO 7808",
         "language": "ru",
-        "state": "decoded, not read",
+        "state": "read in part",
+        "read_share": 0.838,
+        "reading_review": {"grade": "B", "by": "PR review of #3889 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected Russian from the address to Brodovsky to the request for an allocation: the rejected draft, relief through representatives abroad. 62 of 74 words exact, 12 corrected in brackets. Not compared with the scan."},
         "transcription": "ciphertext.txt",
         "decryption": "decryption.txt",
         "reading": "reading-ru.md",
@@ -97,6 +212,9 @@
         "summary": "The projection reports a rejected draft and a plan to provide relief to needy citizens and their families abroad.",
         "note": "62 exact and 12 restored lexical spans under the frozen segmentation. Fourteen service or separator spans are outside the count. The probable restorations are retained as holes."
       }
-    ]
+    ],
+    "fraction_read": 0.838,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words"
   }
 }

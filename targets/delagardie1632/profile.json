@@ -152,6 +152,15 @@
       ],
       "what": "Maintainer review (round 23): Riksarkivet IIIF images 195-199 looked at; fol. 196r (198R) repeats fol. 194r (196R) clear text and cipher group for group, and fol. 195r (197R) repeats the troop figures of fol. 193r (195R), so the 26 March letter is a duplicate of the glossed 14 March despatch. Method changed to read from existing decipherment; reading's 'Naboor' (from the gloss) replaced by the key's 'Naboen'; holes recounted 2 of 32 (floor).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "verification",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Issue #3821 (Jacob Houtrouw): blind copy, 62 of 62 numbers the same; 3930½ is one code number (till häst), so 1,028 horse. Review: accepted from the files (gloss without a half; code numbers with 1/2 in oxenstierna1633); the image server was down.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -186,6 +195,13 @@
         "date": "2026-12-07",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/1420",
         "published": false
+      },
+      {
+        "who": "houtrouw",
+        "role": "verification",
+        "date": "2026-12-25",
+        "note": "blind copy; 3930½ read as one code number (issue #3821, with Claude Opus 5.6)",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/3821"
       }
     ],
     "texts": [
@@ -198,7 +214,7 @@
         "translation": "translation_1632-03-26.md",
         "language": "sv",
         "state": "read",
-        "summary": "Field Marshal Jakob De la Gardie reports the home-defence strength in Sweden (1,028 1/2 horse and 1,626 foot) to Gustav II Adolf, passes on news from Germany that Christian IV of Denmark has taken Stade under his protection and cannot be relied on, and reports Älvsborg and Gothenburg supplied with men and ammunition. The letter repeats his despatch of 14 March 1632, whose cipher is glossed.",
+        "summary": "Field Marshal Jakob De la Gardie reports the home-defence strength in Sweden (1,028 horse and 1,626 foot) to Gustav II Adolf, passes on news from Germany that Christian IV of Denmark has taken Stade under his protection and cannot be relied on, and reports Älvsborg and Gothenburg supplied with men and ammunition. The letter repeats his despatch of 14 March 1632, whose cipher is glossed.",
         "read_share": 0.9375,
         "floor_used": true,
         "cipher_words": 32,

@@ -1,6 +1,6 @@
 # litvinov1921no172: Georgy Chicherin to Maxim Litvinov, Moscow to Berlin, 4 May 1921: SWET Radiogram Nr 172 (Moscow Nr 20/53/s) enquiring after Sheinman and Kopp and relaying an INO-Cheka report barring Engineer Anchits from Soviet missions after criticizing the refusal to greet the Kronstadt rebels (CAW-WBH I.301.8.660/4 p. 73, catalogue 9090)
 
-Status: read in part (strict cipher-word share `32 / 41 = 78.05%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 21-column SWET Order `080`; `169 / 179 = 94.4%` exact scored digit pairs).
+Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (strict cipher-word share `32 / 41 = 78.05%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 21-column SWET Order `080`; `169 / 179 = 94.4%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 

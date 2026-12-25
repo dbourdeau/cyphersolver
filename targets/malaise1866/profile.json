@@ -1,0 +1,203 @@
+{
+ "schema_version": 1,
+ "target": "malaise1866",
+ "title": "General von Malaisé, Königgrätz, to Prince Karl of Bavaria and General von der Tann, 2 July 1866 (BayHStA, Gesandtschaft Wien 1708, image 268)",
+ "documents": [
+  {
+   "id": "w1708_268",
+   "read": "read",
+   "shelfmark": "Bayerisches Hauptstaatsarchiv (BayHStA), Gesandtschaft Wien 1708, image 268 (address leaf 269)",
+   "date": "2 Jul 1866 (postmark)",
+   "year": 1866,
+   "country": "Bavaria",
+   "route": "General von Malaisé (Königgrätz) -> Bavarian legation (Vienna), for Prince Karl of Bavaria and General von der Tann",
+   "places": {
+    "from": "Königgrätz",
+    "to": "Vienna"
+   },
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None in the volume."
+   },
+   "length": {
+    "tokens": 58,
+    "distinct": 20,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA scan (gda.bayern.de, CC0); not in this repository",
+    "image_quality": "good",
+    "notes": "Read twice by one model; compared by the review with a crop of the scan, 58 of 58 letters the same."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "summary": "Vigenère over a 25-letter alphabet without j, key word HOLZ, running on from word to word.",
+  "symbol_kind": "letters",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "keyword-derived",
+  "word_division": "kept",
+  "distinct_symbols": 20
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No decipherment in the volume (384 images, contributor). Not found in Österreichs Kämpfe im Jahre 1866, vol. 3, nor in the Bavarian staff history of 1868, nor on the web (contributor, 24 Dec 2026). Brice Dudout had seen the letter and left it out of bavariatelegraph1863 as another system."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "TheLightningCount directed Claude and submitted the work. The review for the maintainers was done by an AI agent.",
+  "tools": [
+   "Python (replay.py)"
+  ],
+  "models": [
+   "Anthropic Claude Opus 5.6 (contributor, as stated in issue #3847)",
+   "Anthropic Claude Opus 5.6 (review, this folder)"
+  ],
+  "first_date": "2026-12-24",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-24",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ],
+   "what": "Simple substitution, and Vigenère and Beaufort with keys of 1 to 9 letters over 26 letters.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ],
+   "what": "Every word of a German list tried as key over 26 and 25 letters: HOLZ with 25 letters reads; after the cut edge the key moves on by one place.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "All keys of one to four letters, each line by itself: HOLZ over 25 letters is first on line 1 (-1.51 per letter, next other key -3.91) and on line 2 (-1.15, next -3.57); 100 shuffled versions of each line never pass -3.85 and -4.07. Contributor's figures, not run again.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: the 58 letters compared with the scan; replay.py gives the text.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 58,
+   "verdict": "not applicable",
+   "notes": "Short text; see NOTES.md, Checks"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Key word found by trying a word list on the cipher text; the clear words of the letter gave only language and subject.",
+  "key_evidence": "One four-letter key word reads 58 letters in two lines; each line alone puts HOLZ first among all keys of up to four letters.",
+  "verification": [
+   "statistical test",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "with Claude: transcription, key and reading (issue #3847)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3847"
+   },
+   {
+    "who": "dudout",
+    "role": "pointer",
+    "date": "2026-12-22",
+    "note": "named the letter in the notes to bavariatelegraph1863 as nine groups of letters in another system"
+   }
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.889,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "8 of 9 cipher words; the last letter of the fourth word is lost at the edge of the sheet.",
+  "gaps": [
+   {
+    "item": "last letter of the fourth word, gedrunge[n]",
+    "blocker": "illegible",
+    "detail": "cut off at the edge of the sheet; the word is not in doubt"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "w1708_268",
+    "label": "Malaisé, Königgrätz, 2 July 1866",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "de",
+    "state": "read",
+    "cipher_words": 9,
+    "holes": 1,
+    "read_share": 0.889,
+    "floor_used": true,
+    "summary": "The day before the battle of Königgrätz, the Bavarian general with the Austrian army reports that Austria has not broken through and is moving south with the Prussians behind it.",
+    "note": "One hole in nine words, a letter lost at the edge.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3847 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "One complete sentence; it fits the retreat to Königgrätz of 30 June to 1 July 1866."
+    }
+   }
+  ]
+ }
+}

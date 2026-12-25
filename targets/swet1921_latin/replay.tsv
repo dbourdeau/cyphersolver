@@ -1,9 +1,6 @@
 # key replay (docs/_replay.py): every word where the reading is not the key output
 line	cipher	key_output	reading	class
-649b	21 11 50 63 06 54 58	kominterch	[##########]	unread
-649b	81 92	zen	[########]	unread
-649b	12 32 79 32 29 12	raletelegra	[############]	unread
-649b	66 24 06 96 78	iertdeu	[#########]	unread
+649b	79 32 29 12	telegra	[############]	unread
 649b	96 18	dest	[####]	unread
 649b	81 78 24 88	zurue	[#######]	unread
 731	82 24 11 69	eirod	[#####]	unread
@@ -43,35 +40,23 @@ line	cipher	key_output	reading	class
 289	12 96 22 21 11 67 23 52	raderukobecki	[#######]	unread
 289	42 07 29 61 71 54	miesglieder	[###########]	unread
 289	83 43 24 01 08 69 07 19 26 12 21 06 52 48	parlamedessfraktion	[###################]	unread
-289	85	ew	[##]	unread
 289	20 12 19 29	brasg	[#####]	unread
 289	33 23 54 06	eckert	[######]	unread
-289	35	{35}	[#####]	no-value
-289	76 24 06 65	nirtge	[#####]	unread
+289	35	{35}	[####]	no-value
+289	78 24 06 65	urtge	[#####]	unread
 289	34 47 53 81 43 47 68	mahlzahn	[########]	unread
-289	80 83	sip	[###]	unread
 289	59 52 58 18 43 29 19	reichstags	[##################]	unread
-289	12 21 06 52 48 67 11 24 47 54	raktionbeorher	[#######]	unread
 289	83 43 24	par	[###################]	unread
 289	05 19 88 10 94 29	ausuebiung	[##########]	unread
-289	82 92 06 12 01 78 19 77 78 19 55 19 82 68 81 78 18 33 53 52 68	eientralausschusseseinzustelin	[###################]	unread
-289	82 92 06 12 01 78 19 77 78 19 55 19 82 68 81 78 18 33 53 52 68	eientralausschusseseinzustelin	[###########]	unread
-289	85 43 24 01 06 68 06 19	ewarlatnts	[##########]	unread
-289	55 63	sein	[#####]	unread
-289	94 50 03 29 61	unmoegli	[#########]	unread
+289	82 92 06 12 01 78 19 77 78 19 55 19	eientralausschusses	[###################]	unread
 289	55 53 20 19 15 24 18 31 68 69 61 58 33	selbsverstaendliche	[###################]	unread
 289	39 52 24 21	wirk	[#####]	unread
-290	76 24 19 43 58 33 25 18	nirsacheisst	[########]	unread
-290	76 24 19 43 58 33 25 18	nirsacheisst	[####]	unread
-290	65 37 19	genos	[#######]	unread
-290	41 33 29 22 60	euegruem	[###]	unread
-290	41 33 29 22 60	euegruem	[################]	unread
-290	19 31 06 81 61 58 33 83 11 61 06 25	saetzlichepolitis	[#########]	unread
-290	33 05 26	eauf	[########]	unread
+290	25 18	isst	[####]	unread
+290	41 33 29 22 60 69 19 31 06 81 61 58 33	euegruemdsaetzliche	[###]	unread
+290	41 33 29 22 60 69 19 31 06 81 61 58 33	euegruemdsaetzliche	[################]	unread
+290	05 26 44 19	auffes	[#########]	unread
 290	00	{00}	[#######]	no-value
-290	65 37 19	genos	[######]	unread
 290	61	li	[##]	unread
-290	?5	{?5}	[#####]	no-value
 290	39 52 54	wier	[####]	unread
 290	61 86 25	liweis	[######]	unread
 290	11 26 44 68	offen	[#######]	unread
@@ -81,16 +66,10 @@ line	cipher	key_output	reading	class
 290	33 95 21 06 32 21	etaktlek	[#######]	unread
 290	?3	{?3}	[#]	no-value
 290	41 19 19 10	eussbi	[############]	unread
-290	65	ge	[##]	unread
 290	81 78 21 94 26 01	zukunfla	[########]	unread
-290	8?	{8?}	[########]	no-value
-290	83 11 61 06	polit	[##########]	unread
-290	4?	{4?}	[####]	no-value
 290	81 39 65 06 12 58 06	zwgetracht	[##########]	unread
 290	81	z	[###]	unread
-290	86 19 43 24 83 11 19	wesarpos	[###############]	unread
-290	92 63 08 63	eninmein	[#########]	unread
-290	67 59 68 68	berenn	[#######]	unread
+290	86 19 43 24 83 11 19	wesarpos	[################]	unread
 353	99 12 34 19	thramas	[#######]	unread
 353	65 21 26 66 29 06 25 88 24	gekfiegtisuer	[########]	unread
 353	65 21 26 66 29 06 25 88 24	gekfiegtisuer	[#########]	unread
@@ -120,27 +99,19 @@ line	cipher	key_output	reading	class
 604	37	no	[###]	unread
 605	55 58 19 47 99 96 24 06	sechshthdert	[############]	unread
 605	81 77	zsch	[####]	unread
-605	8?	{8?}	[####]	no-value
 605	87 21 83 68 14 29 58	vkpndugch	[####]	unread
 605	87 21 83 68 14 29 58	vkpndugch	[#####]	unread
-605	?5	{?5}	[########]	no-value
-605	82 65	eige	[######]	unread
-605	?3	{?3}	[#]	no-value
-605	21 43 50	kam	[###########]	unread
+605	21 43 50 83 26 22 12 26 06	kampfruraft	[###########]	unread
 605	6?	{6?}	[##########]	no-value
 605	45 78 65 68 69 96 33 29 43 06 52 48	jugenddeegation	[###############]	unread
 605	29 11 26 11 24 06	gofort	[######]	unread
 605	87 11 24 67 59 52 06 94	vorbereitun	[############]	unread
 605	45 78 65 58 69 22 48 19 99 19 19	jugechdruonsthss	[################]	unread
 605	82 68 77 59 52 67 20 24 65 26	einschreibebrgef	[################]	unread
-605	26 24 25 06	frist	[#######]	unread
-605	10 68 20 12 78 68 18	binbraunst	[###]	unread
-605	10 68 20 12 78 68 18	binbraunst	[#######]	unread
+605	10 68	bin	[###]	unread
 605	33 53 26 79	elfte	[######]	unread
-605	76	ni	[####]	unread
 605	73 53	hal	[#####]	unread
 605	67 52 39 11 53 32 68	beiwollen	[#########]	unread
-605	08	me	[##########]	unread
 605	10 64 58 52 43 81	bianchiaz	[#######]	unread
 605	10 64 58 52 43 81	bianchiaz	[#######]	unread
 605	64 65 21 11 50	angekom	[#########]	unread
@@ -174,31 +145,17 @@ line	cipher	key_output	reading	class
 723	19 11 21 21 53 19 21 52	sokklski	[########]	unread
 723	88 11 50 81 15 52	ueomzvei	[####]	unread
 723	88 11 50 81 15 52	ueomzvei	[####]	unread
-723	?4	{?4}	[##]	no-value
-723	69 83 24 11 06 11 31 11 53 53 94	dprotoaeollun	[##########]	unread
-723	69 83 24 11 06 11 31 11 53 53 94	dprotoaeollun	[###]	unread
-723	43	a	[#####]	unread
-723	?7	{?7}	[##################]	no-value
-723	?1	{?1}	[#######]	no-value
+723	83 24 11 06 11 31 11 53 53 94 69	protoaeollund	[##########]	unread
+723	83 24 11 06 11 31 11 53 53 94 69	protoaeollund	[###]	unread
+723	54 52 58 19 61 33 44 22 16 92	erichslieferungen	[#################]	unread
 723	67	be	[##########]	unread
-723	06 12 49 68 54	tradoner	[#########]	unread
-723	33	e	[########]	unread
-723	60 83 01 59 58 24 84 33 20	emplarechrtueb	[############]	unread
+723	06 12 49 68 54 18 33	tradonerste	[##########]	unread
+723	06 12 49 68 54 18 33	tradonerste	[########]	unread
+723	60 83 01 59 58 24 84 33 20 81 33 47 68	emplarechrtuebzehn	[############]	unread
 723	19 63 11	sino	[########]	unread
-723	?7	{?7}	[######]	no-value
-723	39 43 53 96	walde	[#######]	unread
-723	?4	{?4}	[###]	no-value
-723	21 63 11 64 65 32	kinoangele	[##################]	unread
-723	22 33 23 59	rueckre	[#########]	unread
-723	?0	{?0}	[####]	no-value
-723	05 19 69 22 33 23 61	ausdrueckli	[#############]	unread
-723	39 66	wie	[#####]	unread
-723	24 39 58	rwch	[###]	unread
-723	26 43 47	fah	[#####]	unread
-723	67 52 96	beide	[######]	unread
-723	21 63 11 32 78 89 59	kinoleudare	[#########]	unread
-723	21 63 11 32 78 89 59	kinoleudare	[#####]	unread
-723	54	er	[#######]	unread
+723	34 92	maen	[####]	unread
+723	39 58	wch	[###]	unread
+723	21 63 11 32 78 89	kinoleuda	[#########]	unread
 723	67 21 64 79 24	bekanter	[########]	unread
 723	64 08 39 11 24 06	anmewort	[########]	unread
 723	62	{62}	[###########]	no-value
@@ -206,19 +163,17 @@ line	cipher	key_output	reading	class
 723	55 47 81 52 29	sehzig	[######]	unread
 723	54	er	[#######]	unread
 202	46 04	kopi	[####]	unread
-202	20	b	[########]	unread
-202	58 43 24 52 68 21 11	charinko	[######]	unread
+202	21 11	ko	[######]	unread
 202	43 50 65 59 52 18 29 24	amgereistgr	[#########]	unread
 202	43 50 65 59 52 18 29 24	amgereistgr	[##]	unread
 202	20 24 52 16 26	bringf	[######]	unread
-202	62	{62}	[######]	no-value
+202	67 24 52 58 29	berichg	[#######]	unread
 202	52	i	[###########]	unread
 202	81 92 06 12 01 78 19 22 78 19 19	zentralausruuss	[###############]	unread
 202	47 41 29 67 92 96 06 92	heugbeendeten	[####]	unread
 202	47 41 29 67 92 96 06 92	heugbeendeten	[#########]	unread
 202	27	{27}	[#####]	no-value
 202	43 24 44 96	arfede	[######]	unread
-202	06 79 88	tteue	[####]	unread
 202	43 21 06 52 11 68	aktion	[######]	unread
 202	21 11 24 59 44 12 06	korreferat	[##########]	unread
 202	3?	{3?}	[#####]	no-value
@@ -226,7 +181,6 @@ line	cipher	key_output	reading	class
 202	43 53 99	alth	[####]	unread
 202	28	{28}	[############]	no-value
 202	21 78 26 18 25 58 92 83 78 06	kufstischenput	[#########]	unread
-202	67 73	beha	[##########]	unread
 202	43 21 06 52	akti	[######]	unread
 202	68 54 26 11 53 29 79	nerfolgte	[########]	unread
 202	50 71 19 21 05 92	medskauen	[#######]	unread
