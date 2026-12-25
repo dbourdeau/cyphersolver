@@ -37,6 +37,76 @@
     "image_quality": "good",
     "notes": "Measured with --digits --drop-first: 477 tokens = 475 number groups + 2 figures of the clear date; the 3 letter codes GG are not counted by the measure (478 groups in all). 237, 238, 239, 241, and Copy 2 images 242, 243-244, 246 opened and checked on Riksarkivet IIIF scans (11 Dec and 22 Dec 2026). Copy 2 image 246 supplies code 99 (bä) omitted by the clerk on 241 line 9 in bäst."
    }
+  },
+  {
+   "id": "letter_1712-02-23",
+   "read": "read in part",
+   "shelfmark": "Stockholm, Riksarkivet, Ericsbergsarkivet, Svenska kungliga autografer, kronologiskt, SE/RA/720266/01/Vol. 282-302/292 (IIIF A0040373), images 221 (left page V) and 222 (right page H); direct continuation of 217-220; second copy on 228",
+   "date": "23 February 1712",
+   "year": 1712,
+   "country": "Ottoman Empire",
+   "route": "Charles XII of Sweden (Bender) -> Field Marshal Magnus Stenbock",
+   "places": {
+    "from": "Bender",
+    "to": "Magnus Stenbock (Sweden / Pomerania)"
+   },
+   "language": "Swedish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate collection"
+    ],
+    "source": "Closing + P.S. of the 23 February 1712 letter (continuation of 217-220; register copy in Riksregistraturet SE/RA/1112.1/B/657, A0039152 images 127-130, letter no. 23; second copy on A0040373 image 228 glossed in lines 1-6, unglossed in P.S.)",
+    "partial": true
+   },
+   "length": {
+    "tokens": 290,
+    "distinct": 129,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_221_222.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Viktor Kvant, corpus D (two AI readers, adjudicated), Zenodo 10.5281/zenodo.24869577",
+    "image_quality": "good",
+    "notes": "Measured with --digits --drop-first: 290 numeric tokens (293 cipher groups total including uu?, GG, GGG, plus clear date figures 23 and 1712). Images A0040373_00220 and 00221 checked directly (25 Dec 2026), confirming the mid-word junction 220 L20 (an-) -> 221V1 (-gelegne ärendet warder bewijsande)."
+   }
+  },
+  {
+   "id": "letter_1712-03",
+   "read": "read",
+   "shelfmark": "Stockholm, Riksarkivet, Ericsbergsarkivet, Svenska kungliga autografer, kronologiskt, SE/RA/720266/01/Vol. 282-302/292 (IIIF A0040373), images 230 (left page V) and 231 (right page H); glossed duplicate on 234-235",
+   "date": "March 1712 (citing 21 February 1712)",
+   "year": 1712,
+   "country": "Ottoman Empire",
+   "route": "Charles XII of Sweden (Bender) -> Field Marshal Magnus Stenbock",
+   "places": {
+    "from": "Bender",
+    "to": "Magnus Stenbock (Sweden / Pomerania)"
+   },
+   "language": "Swedish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Unglossed sheet 230-231; duplicate copy on images 234-235 carries contemporary interlinear glosses",
+    "partial": false
+   },
+   "length": {
+    "tokens": 158,
+    "distinct": 104,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_230_231.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Viktor Kvant, corpus D (two AI readers, adjudicated), Zenodo 10.5281/zenodo.24869577",
+    "image_quality": "good",
+    "notes": "Measured with --digits --drop-first: 158 numeric tokens (157 cipher groups + clear date figure 21). Duplicate glossed sheet A0040373_00235 checked directly (25 Dec 2026), confirming 605=hos, 639=ingen, 892=sät, and 12/17=nihil."
+   }
   }
  ],
  "system": {
@@ -92,13 +162,14 @@
   "tools": [
    "contributor's nyckel.py and las.py (read, not run)",
    "replay/replay_bender.py",
-   "verify_replay.py"
+   "verify_replay.py",
+   "verify_unified.py"
   ],
   "models": [
-   "AI agents named by the contributor in his deposit; maintainer replay by Claude (11 Dec 2026); scan-verification pass by Antigravity AI agent (22 Dec 2026)"
+   "AI agents named by the contributor in his deposit; maintainer replay by Claude (11 Dec 2026); scan-verification pass and unified-key split by Antigravity AI agent (22-25 Dec 2026)"
   ],
   "first_date": "2026-12-01",
-  "last_date": "2026-12-23"
+  "last_date": "2026-12-25"
  },
  "solution": [
   {
@@ -221,6 +292,16 @@
     "key matching"
    ],
    "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "what": "Split from PR #2619 on top of main (#3126), leaving all 18 June 1712 files untouched. Audited key_unified_1712.tsv (496 entries) against Brice Dudout's 21 Dec register-copy comparison on 217-220 (94.6% character agreement), stade1710 #2510, and A0040373_00235.jpg: corrected 10 flagged values (217=ande, 280=nad, 391=berg, 455=conserv, 646=Carl, 892=sätt, 968=stund, 979=synnerhet, 1015=twifwel, 1049=wil), kept 135=ki, 136=ko, 589=hand with evidence, and aligned 12/14/17/27=<null>, 456=conserv, 545=flotta, 605=hos, 639=ingen, 922=sky. Confirmed on A0040373_00220-221 that 221-222 is the direct mid-word continuation (an-/gelegne) and closing + P.S. of 217-220 (23 Feb 1712). Deterministic replay (verify_unified.py) reads 221-222 (289/293 groups, 107/117 cipher words = 91.5%, 10 holes, read in part) and 230-231 (157/157 groups, 70/72 cipher words = 97.2%, 2 holes, read).",
+   "technique": [
+    "key matching",
+    "plaintext matching"
+   ],
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -255,9 +336,9 @@
    {
     "who": "dudout",
     "role": "key or decipherment used",
-    "note": "sibling keys K1710 (targets/stade1710/key.tsv) and stenbock1713 (KEY-PROPOSAL.tsv values 221=are, 456=conserv, 493=drag)",
-    "date": "2026-12-11",
-    "source": "targets/stenbock1713/dudout/evidence/fable_lot5/KEY-PROPOSAL.tsv"
+    "note": "sibling keys K1710 (targets/stade1710/key.tsv) and stenbock1713 (KEY-PROPOSAL.tsv values 221=are, 456=conserv, 493=drag); blind register-copy comparison of key_unified_1712.tsv on 217-220 against A0039152 127-130 (94.6% agreement, 21 Dec 2026) and key audit list",
+    "date": "2026-12-21",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2619#issuecomment-7908819273"
    },
    {
     "who": "contemporary",
@@ -287,6 +368,30 @@
      "note": "Connected Swedish throughout and close to the period register copy; the holes are single words and are marked, except the three words with code 493."
     },
     "note": "206 of 218 cipher words/units read strictly on Copy 1 (94.5%; 203/218 = 93.1% excluding the 3 words using 493=drag), 207 of 218 (95.0%) with Copy 2 image 246 supplying omitted 99=bä in bäst; 471 of 478 cipher groups mapped (98.5%) by key_bender1712.tsv; checked against register A0039152 images 341-342."
+   },
+   {
+    "doc": "letter_1712-02-23",
+    "state": "read in part",
+    "transcription": "transcription_221_222.txt",
+    "decryption": "decryption_221_222.txt",
+    "reading": "reading_1712-02-23.md",
+    "translation": "translation_1712-02-23.md",
+    "cipher_words": 117,
+    "holes": 10,
+    "read_share": 0.915,
+    "note": "Closing + unglossed P.S. of the 23 Feb 1712 letter (direct mid-word continuation of 217-220: an-/gelegne). 289 of 293 cipher groups mapped (98.6%) by key_unified_1712.tsv (verify_unified.py); 107 of 117 cipher words read strictly (91.5%, 10 holes: 4 unmapped codes uu?, 613, 557, 1083; 2 corpus-D misglosses 573, 976; clerk slip 577 for 537 in Meyerfelt; 3 corpus-D/clerk digit slips resolved by duplicate 228)."
+   },
+   {
+    "doc": "letter_1712-03",
+    "state": "read",
+    "transcription": "transcription_230_231.txt",
+    "decryption": "decryption_230_231.txt",
+    "reading": "reading_1712-03.md",
+    "translation": "translation_1712-03.md",
+    "cipher_words": 72,
+    "holes": 2,
+    "read_share": 0.972,
+    "note": "March 1712 letter citing 21 Feb 1712 (glossed duplicate on 234-235). 157 of 157 cipher groups mapped (100.0%) by key_unified_1712.tsv (verify_unified.py); 70 of 72 cipher words read strictly (97.2%, 2 holes: 780 öfter for öster in Östersjön, stray 66? ä after nihil nulls 12 17)."
    }
   ],
   "gaps": [
