@@ -1,6 +1,6 @@
 # homophonic SA: each unit -> one letter ; segments scored separately
 import sys,random,math
-sys.path.insert(0,'/Users/bdudout/Documents/Veille cyber/dechiffrements-europe/courtin-1657/tools')
+sys.path.insert(0,'$WORK/courtin-1657/tools')
 from common import *
 segs=load_segments(sys.argv[1]); seed=int(sys.argv[2]); iters=int(sys.argv[3])
 Q,F=quad_model()

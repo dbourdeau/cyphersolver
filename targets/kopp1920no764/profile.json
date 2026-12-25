@@ -1,0 +1,221 @@
+{
+ "schema_version": 1,
+ "target": "kopp1920no764",
+ "title": "Berlin to Moscow, SALAMBO radiogram 764, 16 December 1920: Łapiński on Polish policy (catalogue 12128)",
+ "documents": [
+  {
+   "id": "12128",
+   "read": "read in part",
+   "shelfmark": "Central Military Archive, Warsaw (CAW-WBH), Polish High Command Division II, I.301.8.660, part 6, PDF p. 67; part 6, PDF p. 68; part 6, PDF p. 69",
+   "date": "16 December 1920",
+   "year": 1920,
+   "country": "Soviet Russia",
+   "route": "Viktor Kopp, Berlin → Georgy Chicherin, Moscow",
+   "places": {
+    "from": "Berlin",
+    "to": "Moscow"
+   },
+   "language": "Russian in Latin transliteration",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 770,
+    "distinct": 26,
+    "unit": "letters",
+    "measured": true,
+    "file": "ciphertext.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=67",
+    "image_quality": "fair",
+    "notes": "Two independent transcriptions by the project (22 Dec 2026), merged in transcription.tsv. Letters lost in reception stand as ?."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "transposition"
+  ],
+  "summary": "Single columnar transposition of Latin-transliterated Russian (SALAMBO), width 26, 770 letters.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-25",
+  "human_role": "Jacob Houtrouw directed the work with AI models. No person has compared the letters with the scan.",
+  "models": [
+   "Claude Opus 5.6 (key)",
+   "Claude Opus 5.5 (reading, translation)"
+  ],
+  "prior_solution": {
+   "exists": "unknown",
+   "found": "not found",
+   "used": false,
+   "where": "Contributor: this repository, its issues and the web, 24 Dec 2026. Review: repository and HCPortal AI register. Printed Soviet collections not searched."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "transcription"
+  ],
+  "tools": [
+   "Contributor’s annealer over column orders (not seen by the review)",
+   "Review’s own annealer"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "Two independent transcriptions of the sheets by the project’s second reader.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Contributor: widths 10-36 annealed; width 26 stood out.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "what": "Contributor: full Russian text with every corrected letter marked, and translation.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Review: own annealer; best run equals the issue order in 2 of the first 10 further restarts (0.833 a letter, next best 0.408; letters shuffled -0.26); the first 8 restarts missed it. Issue order 0.833; best random -0.501 (5,000 random orders).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Review: order applied to the project’s transcriptions gives the contributor’s rows; recount 52 of 111 words as received.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Annealing over column orders, scored with a four-gram model; no plaintext or crib. The review found the same order again with its own annealer. The order equals the one published on 20 Dec 2026 for chicherin1920no7950; the contributor states that it was not in the solver’s input and that the match was seen afterwards.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered"
+  ],
+  "fraction_read": 0.468468,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading.tsv: 52 of 111 words as received, transmitted stops counted as words; 54 corrected and 5 unread words are holes.",
+  "verification": [
+   "matched control",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-25",
+   "verdict": "not applicable",
+   "notes": "A transposition only moves letters, so the substitution-pairs test does not apply. See the control step."
+  },
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "solution",
+    "date": "2026-12-24",
+    "note": "With Claude. Column order, reading and translation (issue #3670, CC BY 4.0).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3670"
+   },
+   {
+    "who": "bourdeau",
+    "role": "transcription",
+    "date": "2026-12-22",
+    "note": "Two independent AI transcriptions of the sheets.",
+    "source": "research/hunt_2026-12-22/wbh_a/transcripts"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-22",
+    "note": "Catalogue 12128."
+   },
+   {
+    "who": "ajbeling",
+    "role": "pointer",
+    "date": "2026-12-20",
+    "note": "Published the same column order first, for chicherin1920no7950.",
+    "source": "targets/chicherin1920no7950/key.json"
+   }
+  ],
+  "provenance": "contributed",
+  "gaps": [
+   {
+    "item": "54 corrected words",
+    "blocker": "workable",
+    "detail": "90 letters to be compared with the scan."
+   },
+   {
+    "item": "5 unread words",
+    "blocker": "workable",
+    "detail": "Compare with the scan; look for a second reception."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "12128",
+    "label": "catalogue 12128",
+    "transcription": [
+     "transcription.tsv",
+     "ciphertext.txt"
+    ],
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "ru",
+    "summary": "Continuation of no. 763 from Łapiński: the Poles want to delay the final peace until after the Silesian plebiscite; elections to a new Sejm are expected in March; Paderewski is to press for the recognition of Latvia.",
+    "cipher_words": 111,
+    "holes": 59,
+    "read_share": 0.468468,
+    "note": "Transmitted stops count as words; every word with a corrected letter is a hole.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Issue review of #3670 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "The Russian builds connected sentences on Polish policy, but more than half of the words need a corrected letter and five are unread; the subject of two clauses depends on them."
+    }
+   }
+  ],
+  "key_evidence": "The order is identical to the one recovered separately for chicherin1920no7950 from another message."
+ }
+}

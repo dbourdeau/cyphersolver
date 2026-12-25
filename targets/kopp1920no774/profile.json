@@ -1,0 +1,213 @@
+{
+ "schema_version": 1,
+ "target": "kopp1920no774",
+ "title": "Berlin to Moscow, SALAMBO radiogram 774, 17 December 1920: money for Upper Silesia and a new cipher (catalogue 12131)",
+ "documents": [
+  {
+   "id": "12131",
+   "read": "read in part",
+   "shelfmark": "Central Military Archive, Warsaw (CAW-WBH), Polish High Command Division II, I.301.8.660, part 6, PDF p. 90; part 6, PDF p. 91; part 6, PDF p. 92",
+   "date": "17 December 1920",
+   "year": 1920,
+   "country": "Soviet Russia",
+   "route": "Berlin (signed Cherniak) → Moscow (Comintern, Registrupr, cipher department)",
+   "places": {
+    "from": "Berlin",
+    "to": "Moscow"
+   },
+   "language": "Russian in Latin transliteration",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 732,
+    "distinct": 26,
+    "unit": "letters",
+    "measured": true,
+    "file": "ciphertext.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=90",
+    "image_quality": "fair",
+    "notes": "Two independent transcriptions by the project (22 Dec 2026), merged in transcription.tsv. Letters lost in reception stand as ?."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "transposition"
+  ],
+  "summary": "Single columnar transposition of Latin-transliterated Russian (SALAMBO), width 27, 732 letters.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-25",
+  "human_role": "Jacob Houtrouw directed the work with AI models. No person has compared the letters with the scan.",
+  "models": [
+   "Claude Opus 5.6 (key)",
+   "Claude Opus 5.5 (reading, translation)"
+  ],
+  "prior_solution": {
+   "exists": "unknown",
+   "found": "not found",
+   "used": false,
+   "where": "Contributor: this repository, its issues and the web, 24 Dec 2026. Review: repository and HCPortal AI register. Printed Soviet collections not searched."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "transcription"
+  ],
+  "tools": [
+   "Contributor’s annealer over column orders (not seen by the review)",
+   "Review’s own annealer"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "Two independent transcriptions of the sheets by the project’s second reader.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Contributor: widths 10-36 annealed; width 27 stood out.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "reading",
+   "what": "Contributor: full Russian text with every corrected letter marked, and translation.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Review: own annealer; 5 of 8 restarts gave the issue order exactly (0.582 a letter; letters shuffled -0.358). Issue order 0.582; best random -0.687 (5,000 random orders).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Review: order applied to the project’s transcriptions gives the contributor’s rows; recount 71 of 109 words as received.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Annealing over column orders, scored with a four-gram model; no plaintext or crib. The review found the same order again with its own annealer.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered"
+  ],
+  "fraction_read": 0.651376,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading.tsv: 71 of 109 words as received, transmitted stops counted as words; 37 corrected and 1 unread words are holes.",
+  "verification": [
+   "matched control",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-25",
+   "verdict": "not applicable",
+   "notes": "A transposition only moves letters, so the substitution-pairs test does not apply. See the control step."
+  },
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "solution",
+    "date": "2026-12-24",
+    "note": "With Claude. Column order, reading and translation (issue #3674, CC BY 4.0).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3674"
+   },
+   {
+    "who": "bourdeau",
+    "role": "transcription",
+    "date": "2026-12-22",
+    "note": "Two independent AI transcriptions of the sheets.",
+    "source": "research/hunt_2026-12-22/wbh_a/transcripts"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-22",
+    "note": "Catalogue 12131."
+   }
+  ],
+  "provenance": "contributed",
+  "gaps": [
+   {
+    "item": "37 corrected words",
+    "blocker": "workable",
+    "detail": "47 letters to be compared with the scan."
+   },
+   {
+    "item": "1 unread words",
+    "blocker": "workable",
+    "detail": "Compare with the scan; look for a second reception."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "12131",
+    "label": "catalogue 12131",
+    "transcription": [
+     "transcription.tsv",
+     "ciphertext.txt"
+    ],
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "ru",
+    "summary": "To the Comintern: a printing press and one and a half million German marks are needed for the work in Upper Silesia (Paul Levi, Strunsky). To the Registrupr and the cipher department: telegrams for Vasiliev cannot be deciphered, and a new common cipher is wanted. Signed Cherniak.",
+    "cipher_words": 109,
+    "holes": 38,
+    "read_share": 0.651376,
+    "note": "Transmitted stops count as words; every word with a corrected letter is a hole.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Issue review of #3674 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Three connected messages in good Russian; one short word after the name Strunsky is unread. The translation follows the Russian."
+    }
+   }
+  ]
+ }
+}

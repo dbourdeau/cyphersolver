@@ -1,4 +1,4 @@
-# Reading, Mazzini 1863-1868 cipher groups, key Dante Inferno XX (catalogue 11058-11061, 11063, and six uncatalogued letters)
+# Reading, Mazzini 1863-1868 cipher groups, key Dante Inferno XX (catalogue 11058-11061, 11063, and seven uncatalogued letters)
 #
 # Each letter: the passage with the cipher words in bold, clear text as printed in the edition, then the cipher words
 # in order (the line replay.py checks). Conventions: a cipher word is given as the key spells it; a final '.' marks a
@@ -14,9 +14,9 @@
 
 ## 11059: VMMCCCCXII, to Vincenzo Brusco Onnis, [London], 28 [June 1864] (pp. 239-240)
 
-Vi mandai su vostra richiesta, la formola: **il** — **settimo** — **###.**, etc. — **######** — **###.**, etc. — Poi, il giovine amico vi recò, se non lo obbliava, la conferma ch'io aspettava l'invio, da farsi subito dopo il **convegnodi** — **luned.**, etc. Nulla. [..] e inoltre i **pericoli** — anche **in** — **sviz.**, etc. aumentati. [..] Aspetto dunque **tel.**, etc. E se per caso non aveste ricevuto la formola, mutate in: **pagato**. E sia a **tivoli** di cui sapete.
+Vi mandai su vostra richiesta, la formola: **il** — **settimo** — **[vol].**, etc. — **giunse** — **###.**, etc. — Poi, il giovine amico vi recò, se non lo obbliava, la conferma ch'io aspettava l'invio, da farsi subito dopo il **convegnodi** — **luned.**, etc. Nulla. [..] e inoltre i **pericoli** — anche **in** — **sviz.**, etc. aumentati. [..] Aspetto dunque **tel.**, etc. E se per caso non aveste ricevuto la formola, mutate in: **pagato**. E sia a **tivoli** di cui sapete.
 
-⟦il settimo ###. ###### ###. convegnodi luned. pericoli in sviz. tel. pagato tivoli⟧
+⟦il settimo [vol]. giunse ###. convegnodi luned. pericoli in sviz. tel. pagato tivoli⟧
 
 ## 11060: VMMDLXXI, to Vincenzo Brusco Onnis, [London], 31 October [1864] (pp. 173-174)
 
@@ -32,9 +32,9 @@ Fate avere il biglietto che porta 32. a **zugni** — e quello che porta 2. a **
 
 ## 11061: VMMDCII, to Maurizio Quadrio, [London], 28 November [1864] (pp. 228-230)
 
-[..] Se **most.**, etc. (chiave Br[usco]) si decidesse, bisognerebbe ch'ei potesse almeno comparire a capo d'un *nuovo* nucleo di quei dell'interno [..] Ma non vedo, ripeto — dacché il mio disegno, tendente unicamente a trascinar piati fra i due, su **distr.**, etc. non pare possibile — altra cosa possibile che **sorp.**, etc. — **vap.**, etc. in **av.**, etc. o **brindisi**. In **rav.**, etc. da quanto mi scrive **####.**, etc, pare abbiano inteso **###.**, etc. non per **sorpr.**, etc. e dicono averne uno a cui manca **#######**. Hanno 150. [Garibaldi] **vol.**, etc. Forse, se **mot.**, etc. vi si recasse egli stesso, potrebbe trarne partito.
+[..] Se **most.**, etc. (chiave Br[usco]) si decidesse, bisognerebbe ch'ei potesse almeno comparire a capo d'un *nuovo* nucleo di quei dell'interno [..] Ma non vedo, ripeto — dacché il mio disegno, tendente unicamente a trascinar piati fra i due, su **distr.**, etc. non pare possibile — altra cosa possibile che **sorp.**, etc. — **vap.**, etc. in **av.**, etc. o **brindisi**. In **rav.**, etc. da quanto mi scrive **[b]on.**, etc, pare abbiano inteso **v[a]p.**, etc. non per **sorpr.**, etc. e dicono averne uno a cui manca **ci[urma]**. Hanno 150. [Garibaldi] **vol.**, etc. Forse, se **mot.**, etc. vi si recasse egli stesso, potrebbe trarne partito.
 
-⟦most. distr. sorp. vap. av. brindisi rav. ####. ###. sorpr. ####### vol. mot.⟧
+⟦most. distr. sorp. vap. av. brindisi rav. [b]on. v[a]p. sorpr. ci[urma] vol. mot.⟧
 
 ## 11063: VMMMDCCCI, to Vincenzo Brusco Onnis, [Lugano], 3 November [1868] (pp. 201)
 
@@ -44,15 +44,15 @@ Tant'è, l'operazione da me suggerita sui **distr.**, etc., mi pare importante [
 
 ## vmmcccxcv: VMMCCCXCV, to Ergisto Bezzi, [London], 10 June [1864] (vol. LXXVIII p. 212)
 
-[..] Ricordate a Ben[edetto] per questo oggetto (chiave Br[usco]), **bonnet** — e **###** e **#######**. Se udrò da voi che parte almeno 18. è **int[r]od.**, etc., — **verro** subito. Finché non è, a che pro'? Le cose **galiz.**, etc. progrediscono assai bene. Ed è probabile che in **######** possa aver luogo 30.
+[..] Ricordate a Ben[edetto] per questo oggetto (chiave Br[usco]), **bonnet** — e **z[ugni]** e **#######**. Se udrò da voi che parte almeno 18. è **int[r]od.**, etc., — **verro** subito. Finché non è, a che pro'? Le cose **galiz.**, etc. progrediscono assai bene. Ed è probabile che in **luglio** possa aver luogo 30.
 
-⟦bonnet ### ####### int[r]od. verro galiz. ######⟧
+⟦bonnet z[ugni] ####### int[r]od. verro galiz. luglio⟧
 
 ## vmmdccxcix: VMMDCCXCIX, to Vincenzo Brusco Onnis, [London], 10 May [1865] (vol. LXXX pp. 235-236)
 
-Avete o potete avere un operaio nella **fabrica** — **armi** — ch'è in **val** — **trompia** o in altra qualunque nella zona voluta? Bisognerebbe sapere se v'è sempre un certo numero di **ca[r]abin.**, etc. — dove? — quale **calibr.**, etc. — e a ogni dato possibile. Lo stesso bisognerebbe fare intorno ad altri depositi: poi, preparare **muniz.**, etc., adatta; e in un momento dato, sorprendere **######** — **######**. Vi sono, intorno alla frontiera, capi di **[g]uard[i]a.**, etc. — **naz.**, etc. buoni, che darebbero o lascerebbero prendere. Uno non sospetto dovrebbe farne il giro.
+Avete o potete avere un operaio nella **fabrica** — **armi** — ch'è in **val** — **trompia** o in altra qualunque nella zona voluta? Bisognerebbe sapere se v'è sempre un certo numero di **ca[r]abin.**, etc. — dove? — quale **calibr.**, etc. — e a ogni dato possibile. Lo stesso bisognerebbe fare intorno ad altri depositi: poi, preparare **muniz.**, etc., adatta; e in un momento dato, sorprendere **arma[r]si** — **[entrare]**. Vi sono, intorno alla frontiera, capi di **guard.**, etc. — **naz.**, etc. buoni, che darebbero o lascerebbero prendere. Uno non sospetto dovrebbe farne il giro.
 
-⟦fabrica armi val trompia ca[r]abin. calibr. muniz. ###### ###### [g]uard[i]a. naz.⟧
+⟦fabrica armi val trompia ca[r]abin. calibr. muniz. arma[r]si [entrare] guard. naz.⟧
 
 ## vmmmdcclxxx: VMMMDCCLXXX, to Vincenzo Brusco Onnis, [London], 24 August [1868] (vol. LXXXVII pp. 161-162)
 
@@ -71,3 +71,9 @@ Sopra una parola di speranza e promessa dall'interno, **verro**. Dove no, a qual
 [..] bisogna che il Comitato Centrale, giovandosi dell'autorità del capo, indirizzi a 39. [Cadore], 38. [Friuli] e 6. [Trentino] uno scritto ben fatto che spiegando loro le difficoltà accenni il modo di superarle in parte. [..] Bisogna che le 41. (Cifra Comitato Centrale) escano da una serie di **[sorpre]s** (cifra Br[usco]) che ne somministrino. In parecchie località sono 42. (cifra vostra) 18. [revolvers] di **dogan.**, etc. — **miliz.**, etc. e altro. E quando si hanno 16. (cifra vostra) e **pugn.**, etc. si possono operare. Poi si fugge e si costituisce 41. (cifra Comitato Centrale). Noto il **calibro** si preparano **cartuc.**, etc. Bisogna insistere su queste cose. [..] Ricordate ciò ch'io vi dissi una volta sopra 28. (cifra Br[usco]) [Verona] e un De **paoli**. Interrogate in proposito **angiolini**. È informato.
 
 ⟦[sorpre]s dogan. miliz. pugn. calibro cartuc. paoli angiolini⟧
+
+## vmmdcccxxiii: VMMDCCCXXIII, to Ergisto Bezzi, [London], 6 June [1865] (vol. LXXX pp. 284-285)
+
+[..] Se potesse trovarsi un giovane ignoto, non sospetto, con qualche capacità d'osservazione e di disegni insurrezionali, il quale potesse avere un pretesto di soggiorno, sia artistico, sia altro, bisognerebbe, a insaputa di tutti e senza contatto alcuno con altri punti interni, assolutamente indipendente, isolato cacciarlo in **venez[i]a**. Là ei dovrebbe per un tempo, non cercar contatti, ma osservare, studiare il terreno, il collocamento delle truppe, il soggiorno e i luoghi di convegno degli ufficiali, la possibilità di súbite sorprese, etc. su **arsenal.**, etc. e altro. Piú tardi, ei tenterebbe, per mezzo d'uno col quale gli si darebbe contatto, d'affiatarsi col popolo, barcaiuoli e operai nel **ars.**, etc. Voi intendete quanto potrebbe importare una diversione, un fatto qualunque colà, iniziato il moto. [..]
+
+⟦venez[i]a arsenal. ars.⟧

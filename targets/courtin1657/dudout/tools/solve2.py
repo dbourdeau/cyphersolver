@@ -1,6 +1,6 @@
 # homophonic SA with unigram chi2 penalty; units -> letters; segments separate
 import sys,random,math,collections
-sys.path.insert(0,'/Users/bdudout/Documents/Veille cyber/dechiffrements-europe/courtin-1657/tools')
+sys.path.insert(0,'$WORK/courtin-1657/tools')
 from common import *
 def run(segs,seed,iters,W=0.3,restarts=2,fixed=None,Q=None,F=None,uni=None):
     units=sorted({t for s in segs for t in s}); idx={u:i for i,u in enumerate(units)}

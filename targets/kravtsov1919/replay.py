@@ -92,8 +92,7 @@ def segments(doc):
     pos = 0
     chunks = re.findall(r'⟦(.*?)⟧', text(doc+'-ru.md'))
     # Follow the count sheet. Initial and surname are a single name.
-    # The certain и after the broken right margin is a separate unit there.
-    body = ' '.join(chunks).replace('Ф. Латышов', 'Ф.Латышов').replace('[охранк?]и', '[охранк?] и')
+    body = ' '.join(chunks).replace('Ф. Латышов', 'Ф.Латышов')
     words = [w.strip('.,!?:') for w in body.split() if w != '—']
     for i, ((raw_word, grade), word) in enumerate(zip(rows(doc+'-words.tsv'), words, strict=True), 1):
         start = pos
@@ -117,7 +116,14 @@ def mechanical():
 
 
 def reading():
-    return {label: encode(word) for doc in DOCS for label, _, word, _ in segments(doc)}
+    # Exact output under a disputed alternative is still uncertain.
+    # Brackets alone around the same letters do not tell the shared checker.
+    def shown(span, word, grade):
+        if grade == 'R' and literal(span) == word.lower().strip('[?]'):
+            return '#' * len(encode(literal(span)))
+        return encode(word)
+    return {label: shown(span, word, grade) for doc in DOCS
+            for label, span, word, grade in segments(doc)}
 
 
 def measure(doc):
