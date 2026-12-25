@@ -1,0 +1,202 @@
+{
+ "schema_version": 1,
+ "target": "ceron1891",
+ "title": "Bernardo Reyes to Colonel Luis Cerón, 28 December 1891: the lieutenant colonel of the 6th Regiment",
+ "documents": [
+  {
+   "id": "dli-1-7-4541",
+   "read": "read in part",
+   "shelfmark": "CEHM-Carso, Fondo DLI, DLI-1.7.4541",
+   "date": "28 December 1891",
+   "year": 1891,
+   "country": "Mexico",
+   "route": "Monterrey -> Nuevo Laredo",
+   "places": {
+    "from": "Monterrey",
+    "to": "Nuevo Laredo"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of this letter. The key comes from the period translation of another telegram, DLI.17.3297.1."
+   },
+   "length": {
+    "tokens": 14,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt",
+    "distinct": 11
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI-1/7/4541/DLI-1.7.4541.0001.jpg",
+    "image_quality": "good",
+    "notes": "Compared with the scan in the review: no difference."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Two-figure numbers from a table of three rows, three tens figures for each row; numbers of four figures for the words of a list, with endings in clear.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2-4",
+   "separation": "dots"
+  },
+  "distinct_symbols": 11,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words"
+   ],
+   "unread_groups": 1
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "random"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found by the contributor, 25 December 2026.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Tarruck Wheeler directed the work. No person has checked the text.",
+  "tools": [
+   "Python"
+  ],
+  "models": [
+   "Claude (Anthropic), run by Tarruck Wheeler; exact model not recorded"
+  ],
+  "first_date": "unknown",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "By the contributor: the letter table read from Cerón's telegram of 25 November 1892 against its period translation (DLI.17.3297.1).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "By the contributor: applied to this letter; 1831 is a word of a list that is not known, 55 = ñ from the sense.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainers' review: numbers compared with the scan; page 1 of the other telegram and its translation read, the table agrees.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-25",
+   "verdict": "too short",
+   "notes": "13 letter numbers. The key was not fitted to this text."
+  },
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "Letter table from the period translation of another telegram of the same correspondent.",
+  "key_evidence": "Cerón's telegram of 25 November 1892 with its period translation, DLI.17.3297.1.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "first_break": true,
+  "fraction_read": 0.5,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "2 of 4 cipher words; the code word 1831 and campa{ñ}a are holes",
+  "gaps": [
+   {
+    "item": "code word 1831",
+    "blocker": "no-key-material",
+    "detail": "The word list sent to Cerón is not in the copybook."
+   },
+   {
+    "item": "55 = ñ in campaña",
+    "blocker": "no-key-material",
+    "detail": "Not in the translated telegram."
+   }
+  ],
+  "credits": [
+   {
+    "who": "tarruckwheeler",
+    "role": "solution",
+    "note": "Issue #3725: key, reading and translation, made with Claude; CC BY 4.0.",
+    "date": "2026-12-25",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3725"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue 11451: record, description and first transcription.",
+    "date": "2026-12-21"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "dli-1-7-4541",
+    "label": "Reyes to Cerón, 28 December 1891",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.5,
+    "cipher_words": 4,
+    "holes": 2,
+    "summary": "The lieutenant colonel of the 6th Regiment will not [verb] for the campaign.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3725 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "One Spanish sentence with its main verb open. The rest follows from the key; the numbers were compared with the scan."
+    }
+   }
+  ],
+  "notes": "The scans are linked, not copied; they belong to CEHM-Carso."
+ }
+}

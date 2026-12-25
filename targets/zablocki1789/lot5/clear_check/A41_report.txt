@@ -1,0 +1,30 @@
+scorer A report: A41   (key ../../zablocki1780/key/v8/key_v8.tsv; cipher scorer_A41_cipher.txt; clear scorer_A41_clear.txt)
+groups: 809 scored, 45 stops/marks counted only {'3371': 4, '3377': 3, '3378': 23, '3381': 8, '3380': 3, '3374': 2, '3382': 1, '3383': 1}; unsure 13; wavy 0; A11 cut leaves out 9 at the end
+
+R (A5c hit rate, S+P, strict, per despatch, never pooled): 635 / 809 = 78.5%   65% line: MET
+K (A7): S+P precision, short values out = 0.9213; A7 shuffle max = 0.0953 -> KEY CARRIES OVER
+
+stream      class line                fb  wavy  short   |   all   val  hits mchars |    prec    gcov hitrate    ccov
+full        SP    strict              no  in    with    |   809   684   635   1969 |   92.8%   84.5%   78.5%   79.6%
+full        SP    strict              no  in    without |   481   356   328   1458 |   92.1%   74.0%   68.2%   58.9%
+full        SP    strict              yes in    with    |   809   723   636   1981 |   88.0%   89.4%   78.6%   80.1%
+full        SP    strict              yes in    without |   474   388   331   1474 |   85.3%   81.9%   69.8%   59.6%
+full        SP    A9+A11 second line  no  in    with    |   795   680   635   1969 |   93.4%   85.5%   79.9%   79.6%
+full        SP    A9+A11 second line  no  in    without |   469   355   328   1458 |   92.4%   75.7%   69.9%   58.9%
+full        SP    A9+A11 second line  yes in    with    |   795   719   636   1981 |   88.5%   90.4%   80.0%   80.1%
+full        SP    A9+A11 second line  yes in    without |   462   386   331   1474 |   85.8%   83.5%   71.7%   59.6%
+full        SPT   strict              no  in    with    |   809   712   654   2027 |   91.8%   88.0%   80.8%   81.9%
+full        SPT   strict              no  in    without |   476   379   342   1508 |   90.2%   79.6%   71.9%   61.0%
+full        SPT   A9+A11 second line  no  in    with    |   795   708   654   2027 |   92.4%   89.1%   82.3%   81.9%
+full        SPT   A9+A11 second line  no  in    without |   464   378   342   1508 |   90.5%   81.5%   73.7%   61.0%
+
+per-status precision, headline line (S+P strict, short in): {"S": {"valued": 522, "hits": 492, "precision": 0.9425}, "P": {"valued": 162, "hits": 143, "precision": 0.8827}}
+per-status precision, S+P+T strict, short in: {"S": {"valued": 522, "hits": 492, "precision": 0.9425}, "P": {"valued": 162, "hits": 143, "precision": 0.8827}, "T": {"valued": 28, "hits": 19, "precision": 0.6786}}
+
+controls (K = S+P precision short out; R = S+P hit rate strict): mean / max / p95 / rank of real
+  A7_key_shuffle_seed20261203        K 0.0771 / 0.0953 / 0.0917 / 1 of 101   R 0.1074 / 0.1335 / 0.1261 / 1 of 101
+  A14a_key_shuffle_seed20261112      K 0.0766 / 0.1113 / 0.0912 / 1 of 5001   R 0.1068 / 0.1595 / 0.1286 / 1 of 5001
+  A14a_cipher_shuffle_seed20261112   K 0.1864 / 0.2191 / 0.2022 / 1 of 5001   R 0.2341 / 0.2695 / 0.2460 / 1 of 5001
+  A14a_key_shuffle_seed7             K 0.0768 / 0.1102 / 0.0919 / 1 of 5001   R 0.1066 / 0.1644 / 0.1286 / 1 of 5001
+  A14a_cipher_shuffle_seed7          K 0.1864 / 0.2191 / 0.1994 / 1 of 5001   R 0.2341 / 0.2608 / 0.2460 / 1 of 5001
+class I: no I values in this key, line not produced (never part of R).

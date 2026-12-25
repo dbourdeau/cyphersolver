@@ -131,8 +131,8 @@ Goslinga: another document, not this folder.
 - The word and name groups of the July letter - blocker: too-short; their values rest on the slip only, and none is
   confirmed by a second occurrence outside this letter.
 - The May 1730 letters from Fontainebleau (scans 5/7, 8, 9, 11-13) - blocker: no-key-material; another letter
-  table, not solved. A ciphertext-only attack on the low groups, helped by the shared word list, might work; not
-  tried.
+  table, not solved. A ciphertext-only attack on the 81 low groups of scan 8 failed its feasibility test (24 Dec 2026,
+  `may1730_attack/RESULTS.md`): the solver used there needs about 800 low groups; a stronger one may need fewer. Scans 5, 7, 9 and 11-13 must be transcribed first.
 - Scans 30 and 40 - blocker: not-attempted; a number code in French in another style, not examined.
 - The second decipherment slip on scan 69 (dateline read as 1 June 1733, uncertain) - blocker: not-attempted; its
   cipher letter was not found among the scans fetched, and it was not paired.
@@ -152,7 +152,8 @@ Goslinga: another document, not this folder.
 - [x] print: web searches (12 Nov 2026) and the catalogue vetting (DECODE, Tomokiyo, Lasry; 11 Nov 2026) found no
   edition or decipherment; the printed Slingelandt-Goslinga correspondence (Van Rappard 1978) is another series and
   was not seen
-- [ ] key-rebuild: the May 1730 letter table not rebuilt (no ciphertext-only attack tried)
+- [ ] key-rebuild: the May 1730 letter table not rebuilt; too little text on scan 8 for a ciphertext-only attack
+  (`may1730_attack/`, 24 Dec 2026)
 - [ ] retry: groups 158 and 478 not retried beyond the slip
 
 ## Image route

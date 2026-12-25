@@ -1,0 +1,5 @@
+# Undated, February 1917, XI/481.5/76, part 1, PDF pp. 160 and 161
+
+⟦ ⟧ cipher, { } word restored by sense, [...] not read. Accents, capitals and punctuation added; spelling as sent.
+
+Clave Primer Jefe. Transmita Ud. a General Eduardo Hernández en su campamento en Guadalupe lo siguiente: Acúsole recibo su mensaje cifrado de ayer en el que participame batida contra enemigo ⟦en Pilar de Conchos y⟧ elementos que le fueron capturados a los bandoleros. Dígame si envió fuerza a batir partida que según Ud. ⟦se encontraba en Cusihuiriachic⟧ como se lo ordené en mensaje anterior. ⟦Si de⟧ las fuerzas ⟦de que dispone tiene⟧ efectivo bastante, salga personalmente a batir las partidas que merodeen ⟦por Pilar de Conchos y lugares inmediatos⟧. Enemigo que ocupaba Parral salió en su mayor número ⟦rumbo a Rosario, Dgo.,⟧ y otras partidas ⟦por Minas Nuevas, Chih., y Baeza⟧ serán batidas ⟦por Grales. Heleodoro T. Pérez y Ernesto García⟧, que con un[a] columna ⟦de mil doscientos hombres harán esa⟧ ⟦campaña⟧. Acúseme recibo. Recomendándole actividad en el cumplimiento de estas instrucciones, lo saludo muy afectuosamente. El Gral. Jefe de las O. M., F. Murguía.

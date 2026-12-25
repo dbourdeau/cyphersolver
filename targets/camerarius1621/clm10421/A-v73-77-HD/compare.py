@@ -1,5 +1,5 @@
 import re,difflib
-P="/Users/bdudout/Documents/cypher/dechiffrements-europe/rusdorf-clm10421/"
+P="$WORK/rusdorf-clm10421/"
 def tok(s): return [(t,re.sub(r'[?~]','',t)) for t in re.findall(r'(?:\d|\?(?=\d))+[?~]*(?:\|\d+[?~]*)*',s)]
 A={};B={}
 pg=None

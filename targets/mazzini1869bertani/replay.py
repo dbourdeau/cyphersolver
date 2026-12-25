@@ -1,4 +1,5 @@
-"""Giuseppe Mazzini to Agostino Bertani, 26 August 1869 (not catalogued): Manzoni's Carmagnola chorus as key; the initiative of the South: number cipher, key Manzoni, Il Conte di Carmagnola, chorus, lines 1-6 (KEY_TEXTS.md).
+"""Three letters of Giuseppe Mazzini in one key: to an unnamed correspondent, 20 July 1866; to Agostino Bertani, 26 August 1869;
+to an unnamed "Fratello", 18 September 1869 (catalogue 11066): number cipher, key Manzoni, Il Conte di Carmagnola, chorus, lines 1-19 (KEY_TEXTS.md).
 A Roman numeral picks a line of the key text, each Arabic number a letter of that line; a group with no
 Roman numeral goes on with the line last named. key.tsv lists every (key, line, position) -> letter.
 Run: python replay.py [--write]   (prints the key output per letter; --write rewrites decryption_by_letter.txt)"""
@@ -11,7 +12,7 @@ HERE = Path(__file__).resolve().parent
 SOURCES = {"key": "key.tsv", "transcription": "transcription.txt", "reading": "reading.md"}
 DIVIDED = True
 POLYPHONY = {}
-ROM = {'I': 1, 'II': 2, 'III': 3, 'IV': 4, 'V': 5, 'VI': 6, 'VII': 7, 'VIII': 8, 'IX': 9, 'X': 10, 'XI': 11, 'XII': 12, 'XIII': 13, 'XIV': 14}
+ROM = {'I': 1, 'II': 2, 'III': 3, 'IV': 4, 'V': 5, 'VI': 6, 'VII': 7, 'VIII': 8, 'IX': 9, 'X': 10, 'XI': 11, 'XII': 12, 'XIII': 13, 'XIV': 14, 'XV': 15, 'XVI': 16, 'XVII': 17, 'XVIII': 18, 'XIX': 19}
 TOKEN = re.compile(r'[IVXL]+|\d+')
 
 def read(name):

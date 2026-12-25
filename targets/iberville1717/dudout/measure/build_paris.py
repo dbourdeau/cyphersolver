@@ -1,7 +1,7 @@
 # build_paris.py — table nombre -> mot, lignes d'entraînement seulement (règles de PROTOCOLE-PARIS.md § 4)
 import json,math
 from collections import defaultdict
-B='/Users/bdudout/Documents/cypher/dechiffrements-europe/bl-add61574-1717/paris/'
+B='$WORK/bl-add61574-1717/paris/'
 D=json.load(open(B+'data-paris.json')); held=set(D['held']); L=D['L']
 def key(i):
     f,p,l=i.split('-');return f,int(p[1:]),int(l[1:])

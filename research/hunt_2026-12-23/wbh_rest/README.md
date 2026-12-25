@@ -25,7 +25,7 @@ Tomokiyo, Lasry and the literature were not checked (no network). The 1919 recor
 | 628/1 | 1-100 | Records: p. 59 (Budapest to Moscow, reference 20240) and pp. 55 + 64 (two Moscow five-digit fragments). Others are entered (7063, 7065, 7069, 7070, rakovsky1919) or in clear. |
 | 631/1, 631/2 | 1-101, 1-100 | The bureau's notebooks of recovered key tables; no open message. |
 | 632/2 | 1-130 | Typed Polish translations of read telegrams; no ciphertext. |
-| 648/1, 648/2 | 1-130, 1-130 | NATISK, July 1920, glossed or with the key held; the April 1920 system, glossed; p. 85 = 7081. Nothing new. |
+| 648/1, 648/2 | 1-130, 1-130 | NATISK, July 1920, glossed or with the key held; the April 1920 system, glossed; pp. 82-84 and 86-87 are in the bureau’s key no. 34, "Fortuna" (`fortuna_key34.md`, issue #3708); p. 85 = 7081. Nothing new. |
 | 650/1 | 1-117 | Typed and handwritten Polish translations ("Tłumaczenie szyfrogramu"), 1920-1922; no ciphertext. |
 | 651/2 | 1-60 | p. 58 attached to 12177; p. 59, two NATISK messages read (held). |
 | 652/2 | 1-164 | Polish General Staff telegrams (Kod St I); nothing new. Pp. 161 and 164 were seen only on the contact sheet. |

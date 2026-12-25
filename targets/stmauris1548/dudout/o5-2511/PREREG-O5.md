@@ -50,9 +50,9 @@ sans affichage). **Ce fichier ne transcrit, ne décode, ne lit et ne mesure rien
   c07v.jpg 5007×7144 5a58769a159ef0b6ade1f5c492abae963c97d62a032dac71e75a9025a3f17f76 (canevas 5)
   c08r.jpg 4971×7116 0e44580a8652908eab6be08c73ca767b1a34fcbb5391eaa05162ca39fdb31eff (canevas 6)
   c08v.jpg 5011×7152 9a5ec5641b57b804841a1c454fa980136a8a08cbf89e9a59224829619f6dd5ee (canevas 7)
-  Sur SPOF_2 seulement (`scans` → `../o2-2311/scans` → /Volumes/SPOF_2/…/o2-2311/scans), Estense CC BY-NC-SA, jamais republiées.
+  Sur SPOF_2 seulement (`scans` → `../o2-2311/scans` → $WORK/o2-2311/scans), Estense CC BY-NC-SA, jamais republiées.
   Recadrages, vues d'ensemble, cases d'arbitrage : sur SPOF_2 seulement (liens symboliques `crops`, `preview`,
-  `ARBITRAGE/boxes` vers /Volumes/SPOF_2/Archives-Veille-cyber/dechiffrements-europe/stmauris-granvelle-1548/o5-2511/).
+  `ARBITRAGE/boxes` vers $WORK/stmauris-granvelle-1548/o5-2511/).
 
 ## 3. Entrées gelées
 - Clé : `../o2-2311/wainut-key.tsv` **b9e69238cd30569c01b1566bc6548fb1d16a030c652ecca053c6a98b89d5e034** (= cyphersolver

@@ -425,7 +425,7 @@
   },
   {
    "id": "14710-B68",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/14710, PDF p. 68-69",
    "date": "8 Jul 1908, no. 7",
    "year": 1908,
@@ -455,7 +455,7 @@
     "by": "llm from images",
     "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_14710.pdf#page=68",
     "image_quality": "good",
-    "notes": "One pass by a Claude agent (Opus 5.5) from the Memórica PDF (150 dpi scans; doubtful figures checked at 300 dpi); no second blind pass, no human check."
+    "notes": "One pass by a Claude agent (Opus 5.5) from the Memórica PDF (150 dpi scans; doubtful figures checked at 300 dpi); no second blind pass, no human check except single doubtful figures (review_sheet.tsv)."
    }
   },
   {
@@ -490,7 +490,7 @@
     "by": "llm from images",
     "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_14710.pdf#page=70",
     "image_quality": "good",
-    "notes": "One pass by a Claude agent (Opus 5.5) from the Memórica PDF (150 dpi scans; doubtful figures checked at 300 dpi); no second blind pass, no human check."
+    "notes": "One pass by a Claude agent (Opus 5.5) from the Memórica PDF (150 dpi scans; doubtful figures checked at 300 dpi); no second blind pass, no human check except single doubtful figures (review_sheet.tsv)."
    }
   },
   {
@@ -703,7 +703,7 @@
    "known plaintext"
   ],
   "attack": "known plaintext",
-  "human_role": "Brice Dudout directed the work; a Claude agent (Opus 5.5) transcribed, recovered the key, ran the test and wrote the readings. He compared nine doubtful figures with samples on a review sheet (review_sheet.tsv); no person has read the full images or the readings.",
+  "human_role": "Brice Dudout directed the work; a Claude agent (Opus 5.5) transcribed, recovered the key, ran the test and wrote the readings. He compared sixteen doubtful figures with samples on two review sheets (review_sheet.tsv); no person has read the full images or the readings.",
   "tools": [
    "scripts/dec.py",
    "scripts/decode.py",
@@ -712,10 +712,12 @@
    "docs/_check_reading.py"
   ],
   "models": [
-   "claude-opus-5-5"
+   "claude-opus-5-5",
+   "claude-opus-5-6",
+   "claude-sonnet-5-6"
   ],
   "first_date": "2026-12-22",
-  "last_date": "2026-12-24"
+  "last_date": "2026-12-25"
  },
  "solution": [
   {
@@ -788,6 +790,12 @@
    "kind": "reading",
    "what": "Count after the pass: 280 of 298 cipher words read (0.940); 17 of 19 telegrams at the read bar (six of them by the short-text floor), B32 and B68 read in part with three holes each. The 95% bar is not reached: 8 holes rest on doubtful figures that need a blind second transcription by a person, 8 on slips or supplied words, 1 on group 74, 1 on value 37. Doubtful figures not re-read here: an AI re-reading is not blind.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Review sheet 225: a person (Brice Dudout) picked the matching sample figure for seven framed doubtful figures, with 10 controls (10 of 10 right), one pass, rule hashed before the page was built (verification/sheet225-*). distrito, gente and encuéntranse accepted; the figures of movimiento, promueve and herido confirmed as transcribed (holes kept). Read count 280 of 298 before, 283 of 298 after (94.97%), under the 95% bar.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -832,14 +840,14 @@
   ],
   "gaps": [
    {
-    "item": "Doubtful figures in the training telegrams: movimiento (B02, 29?), promueve (B09, 38?), herido (B32, 43?), cincuenta, individuos, distrito (B68, 72?, 6, 28?), gente and encuéntranse (B70, 27?, one struck group illegible): 8 holes",
+    "item": "Doubtful figures: cincuenta, individuos (B68, 72?, 6): 2 holes",
     "blocker": "workable",
-    "detail": "A blind second transcription by a person at these points (listed in NOTES.md). A re-reading by an AI model is not blind: it knows the expected word and would give probable words only. A person settling herido and one word of B68 would bring B32 and B68 under the short-text floor."
+    "detail": "They need a separation of figures that sheet 225 did not ask about; a person reading the form may settle it. B68 already meets the read bar by the short-text floor."
    },
    {
-    "item": "Slips of the cipher and omissions: cincuenta, sección (B32), conocimiento (B34), bandoleros (B44, ba missing), plaza (B97, final a missing); words supplied for sense: [y] (B28), [a] (B46, B61): 8 holes",
+    "item": "Slips of the cipher and omissions: movimiento (B02), promueve (B09), cincuenta, sección, herido (B32), conocimiento (B34), bandoleros (B44), plaza (B97); words supplied for sense: [y] (B28), [a] (B46, B61): 11 holes",
     "blocker": "no-key-material",
-    "detail": "The figures are on the form as read (three confirmed by a person); the sender's drafts are not in the file, so nothing gives the intended groups."
+    "detail": "The figures are on the form as read (six confirmed by a person on the two review sheets); the sender's drafts are not in the file, so nothing gives the intended groups."
    },
    {
     "item": "Group 74 before Pavía (B54), outside the table",
@@ -852,11 +860,11 @@
     "detail": "Every other cipher telegram in exp. 14710 was checked on 24 Dec 2026 and uses another key (Mexico City, Durango, Parral, Ocampo, Palomas, La Ascensión); a Memórica search found no other SEDENA cipher expediente of 1908 with Ballesteros material."
    }
   ],
-  "notes": "Read in part, open avenues: 280 of 298 cipher words read (strict count, 24 Dec 2026). Two telegrams (B32, B68) stay under the read bar with three holes each; the pre-registered held-out test missed its absolute bar (0.840 < 0.85) and is reported as a failure.",
-  "fraction_read": 0.94,
+  "notes": "Read in part, open avenues: 283 of 298 cipher words read (94.97%, strict count, 25 Dec 2026), under the 95% bar. One telegram (B32) stays under the read bar with three holes; the pre-registered held-out test missed its absolute bar (0.840 < 0.85) and is reported as a failure.",
+  "fraction_read": 0.9497,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "Strict count of the read bar over the cipher words of the nineteen readings (texts/reading_*.md, cipher words in ⟦⟧, measured with research/reading_audit/v10_relabel.measure_text): 280 of 298 cipher words read, 18 holes (probable [?word], supplied [word], unread [...]). Before the escalation pass of 24 Dec 2026 the same strict count gave 273 of 298 (0.916); the earlier figure 274 of 296 (0.926) left out the three supplied words and counted seven clear words of B61 as cipher.",
+  "fraction_read_source": "Strict count of the read bar over the cipher words of the nineteen readings (texts/reading_*.md, cipher words in ⟦⟧, measured with research/reading_audit/v10_relabel.measure_text): 283 of 298 cipher words read, 15 holes (probable [?word], supplied [word], unread [...]). 280 of 298 before review sheet 225 of 25 Dec 2026; 273 of 298 before the pass of 24 Dec 2026.",
   "key_file": "key.tsv",
   "texts": [
    {
@@ -939,7 +947,7 @@
     "cipher_words": 19,
     "holes": 3,
     "read_share": 0.842,
-    "note": "Three holes: cincuenta and sección are slips of the cipher (figures confirmed by a person on the review sheet), herido rests on a doubtful 43.",
+    "note": "Three holes: cincuenta, sección and herido are slips of the cipher (figures confirmed by a person on the two review sheets).",
     "reading_review": {
      "grade": "A",
      "by": "escalation pass of 24 Dec 2026 (AI agent, for the maintainers); not a person, and not independent of the reading",
@@ -990,10 +998,10 @@
     "note": "Read under the short-text floor: 1 hole(s) in 8 cipher words.",
     "reading_review": {
      "grade": "A",
-     "by": "escalation pass of 24 Dec 2026 (AI agent, for the maintainers); not a person, and not independent of the reading",
+     "by": "PR review of #3717 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
-     "date": "2026-12-24",
-     "note": "Plain Spanish military telegram in telegraphic style; 7 of 8 cipher words given by the key as written."
+     "date": "2026-12-25",
+     "note": "Plain Spanish military telegram; all 13 cipher words given by the key after review sheet 225 (gente, encuéntranse)."
     }
    },
    {
@@ -1139,21 +1147,22 @@
     "decryption": "texts/decryption_B68.txt",
     "reading": "texts/reading_B68.md",
     "language": "es",
-    "summary": "In compliance with your telegraphed order of yesterday, fifty men of the troops left today for Casas Grandes with Lieutenant Reyes to help escort prisoners. 11 of 14 cipher words read.",
+    "summary": "In compliance with your telegraphed order of yesterday, fifty men of the troops left today for Casas Grandes with Lieutenant Reyes to help escort prisoners. 12 of 14 cipher words read (short-text floor: 2 holes).",
     "translation": "texts/translation_B68.md",
-    "state": "read in part",
+    "state": "read",
     "cipher_markup": "⟦⟧",
     "cipher_words": 14,
-    "holes": 3,
-    "read_share": 0.786,
-    "note": "Three holes, all doubtful figures (72?, 6 for i, 28?) awaiting a blind second transcription.",
+    "holes": 2,
+    "read_share": 0.857,
+    "note": "Read under the short-text floor: 2 hole(s) in 14 cipher words (cincuenta, individuos). distrito settled by a person on review sheet 225.",
     "reading_review": {
      "grade": "A",
-     "by": "escalation pass of 24 Dec 2026 (AI agent, for the maintainers); not a person, and not independent of the reading",
+     "by": "PR review of #3717 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
-     "date": "2026-12-24",
-     "note": "Plain Spanish military telegram in telegraphic style; 11 of 14 cipher words given by the key as written."
-    }
+     "date": "2026-12-25",
+     "note": "Plain Spanish military telegram; 12 of 14 cipher words given by the key as written, distrito settled on review sheet 225. cincuenta and individuos stay holes."
+    },
+    "floor_used": true
    },
    {
     "doc": "14710-B70",
@@ -1162,15 +1171,13 @@
     "decryption": "texts/decryption_B70.txt",
     "reading": "texts/reading_B70.md",
     "language": "es",
-    "summary": "Commander González Fernández tells me: 'Yesterday afternoon the head at Palomas told me: I have just been given sure news that at Terrero, between Boca Grande and Espía, fresh tracks of a good number of people on foot are found.' I have the honour to report it to you. 11 of 13 cipher words read (short-text floor: 2 holes).",
+    "summary": "Commander González Fernández tells me: 'Yesterday afternoon the head at Palomas told me: I have just been given sure news that at Terrero, between Boca Grande and Espía, fresh tracks of a good number of people on foot are found.' I have the honour to report it to you. 13 of 13 cipher words read.",
     "translation": "texts/translation_B70.md",
     "state": "read",
     "cipher_markup": "⟦⟧",
     "cipher_words": 13,
-    "holes": 2,
-    "read_share": 0.846,
-    "floor_used": true,
-    "note": "Read under the short-text floor: 2 hole(s) in 13 cipher words.",
+    "holes": 0,
+    "read_share": 1.0,
     "reading_review": {
      "grade": "A",
      "by": "escalation pass of 24 Dec 2026 (AI agent, for the maintainers); not a person, and not independent of the reading",

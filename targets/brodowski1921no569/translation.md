@@ -1,0 +1,3 @@
+# Translation: Stefan Brodowski (and Boris Stomonyakov) to Andrei Lezhava and Vyacheslav Molotov, Berlin to Moscow, 24 June 1921: SWET Radiogram Nr 569 on Reval trade shipments and inability to leave Berlin upon Lutovinov's departure (CAW-WBH I.301.8.660/3 pp. 88-89, catalogue 9059)
+
+For Lezhava. Your No. 2145-3476 of 14 June: we dispatched Comrade Krolik to Reval to clarify the arrival of goods and telegraphed him to send you copies of the contracts and invoices. No. 168-a, Stomonyakov. Paragraph. For Molotov. On your No. 3328: the addressee's surname is illegible; I surmise that the telegram is intended for Dauge [or meant for me]; I cannot depart in view of Lutovinov's departure. Brodowski.

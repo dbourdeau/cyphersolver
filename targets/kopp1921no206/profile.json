@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "target": "kopp1921no206",
+  "title": "Viktor Kopp (relaying Mikhalsky Nr 92 continuation) to Georgy Chicherin, Berlin to Moscow, 9 April 1921: SWET Radiogram Nr 206 on Polish Centrolew strength, Jan Dabski's bid to replace Sapieha, and failed Polish loan talks in Washington (CAW-WBH I.301.8.660/3 pp. 113-114, catalogue 11260)",
+  "documents": [
+    {
+      "id": "caw-660-3-p113-114-cat11260",
+      "read": "read in part",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 113-114",
+      "date": "1921-04-09",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin -> Moscow",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "No contemporary decipherment or Polish Cipher Bureau worksheet accompanies PDF pp. 113-114 in I_301_8_660_3.pdf."
+      },
+      "length": {
+        "tokens": 86,
+        "distinct": 86,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703190748id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_3.pdf#page=113",
+        "image_quality": "good",
+        "notes": "Transcribed directly from archival renders of Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 113-114, preserving all 86 groups verbatim including opener 24608 and periodic 25-group counters."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "transposition",
+      "superencipherment"
+    ],
+    "summary": "Soviet NKID SWET 2-digit substitution table (frozen SHA-256 7d0a1868a085... from targets/swet1921/key.tsv) superenciphered by 21-column SWET Order 094 permutation [4, 2, 7, 9, 17, 1, 19, 16, 14, 6, 18, 15, 10, 13, 0, 3, 12, 11, 8, 5, 20] over 386 payload digits (193 pairs), framed with opener 24608, 25-group counters, 10 early indicator digits (digit 3 of body groups 1-10), 2 late indicator groups, and 4 terminal zero fill digit(s).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged (zero cells modified) together with 21-column SWET Order 094 permutation [4, 2, 7, 9, 17, 1, 19, 16, 14, 6, 18, 15, 10, 13, 0, 3, 12, 11, 8, 5, 20]."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "not found",
+      "where": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (David Oranchak, 21 December 2026, linked from issue #3005)",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 22 Dec 2026: transcribed 86 groups from I_301_8_660_3.pdf pp. 113-114, aligned 25-group counters and dual SWET decimal indicators, applied 21-column SWET Order 094 permutation [4, 2, 7, 9, 17, 1, 19, 16, 14, 6, 18, 15, 10, 13, 0, 3, 12, 11, 8, 5, 20] with unchanged targets/swet1921/key.tsv, and executed three 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-22",
+    "last_date": "2026-12-22"
+  },
+  "solution": [
+    {
+      "date": "2026-12-22",
+      "kind": "transcription",
+      "what": "Transcribed all 86 5-digit groups and clear radio dockets from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 113-114.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "hypothesis",
+      "what": "Verified SWET 25-group counter intervals and dual decimal indicators identifying Order 094 (width 21) and 386 payload digits (193 pairs, terminal zero fill = 4).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "sibling key",
+      "what": "Deciphered 386 payload digits via 21-column SWET Order 094 permutation [4, 2, 7, 9, 17, 1, 19, 16, 14, 6, 18, 15, 10, 13, 0, 3, 12, 11, 8, 5, 20] and Craig Vander Galien's unchanged targets/swet1921/key.tsv table, recovering 32/45 exact words (71.11%) and 177/193 exact scored pairs (91.7%).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "control",
+      "what": "Three 5,000-trial random permutation controls: table permutation/redeal (z = 4.89, 0/5000 exceedances), 21-column transposition permutation (z = 6.64, 0/5000 exceedances), and 386-digit stream permutation (z = 6.61, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "not applicable",
+    "method": "read with known key",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 21-column SWET Order 094 permutation [4, 2, 7, 9, 17, 1, 19, 16, 14, 6, 18, 15, 10, 13, 0, 3, 12, 11, 8, 5, 20]; 32 of 45 cipher words are exact (71.11%, 177/193 scored pairs exact = 91.7%, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "sender or date identified"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-22",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (32/45 exact words = 71.1%, 177/193 exact pairs = 91.7%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 4.89 / 6.64 / 6.61, 0/5000 exceedances)."
+    },
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-14",
+        "note": "Frozen SWET substitution table (targets/swet1921/key.tsv, SHA-256 7d0a1868a085...) and SWET framing/indicator specification plus SWET Order 094 permutation"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 113-114"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #11260"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-22",
+        "note": "Transcribed 86 groups from I_301_8_660_3.pdf pp. 113-114, aligned SWET counters and dual indicators, applied 21-column SWET Order 094 permutation [4, 2, 7, 9, 17, 1, 19, 16, 14, 6, 18, 15, 10, 13, 0, 3, 12, 11, 8, 5, 20] with frozen targets/swet1921/key.tsv, established the reading and historical context, and built replay and 5,000-trial controls (with AI assistance (Gemini))"
+      },
+      {
+        "who": "oranchak",
+        "role": "prior solution",
+        "date": "2026-12-21",
+        "note": "David Oranchak published readings, transcripts, and column orders on 21 December 2026 (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen, issue #3005); our independent transcription and solve did not use that page; some groups were corrected on 24-25 December 2026 after the maintainers compared the transcription with the one on that page."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "13 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness Polish intercept sheet",
+        "blocker": "illegible",
+        "detail": "Single-witness Polish radio-intercept copy in I_301_8_660_3.pdf pp. 113-114 with no parallel NARA M316 or Moscow outgoing copy staged"
+      }
+    ],
+    "fraction_read": 0.7111,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 21-column Order 094: 32 of 45 cipher words exact (71.11%), 13 marked, 0 unread, 0 unmarked (177/193 scored pairs exact = 91.7%).",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "texts": [
+      {
+        "doc": "caw-660-3-p113-114-cat11260",
+        "label": "Viktor Kopp (relaying Mikhalsky Nr 92 continuation) to Georgy Chicherin, Berlin to Moscow, 9 April 1921: SWET Radiogram Nr 206 on Polish Centrolew strength, Jan Dabski's bid to replace Sapieha, and failed Polish loan talks in Washington (CAW-WBH I.301.8.660/3 pp. 113-114, catalogue 11260)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian",
+        "state": "read in part",
+    "reading_review": {"grade": "B", "by": "PR review of #3143 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected text on the Witos party and the loan for Poland. 32 of 45 words exact, the rest repaired in brackets."},
+        "read_share": 0.711111,
+        "cipher_words": 45,
+        "holes": 13,
+        "summary": "Relayed by Viktor Kopp in Berlin (SWET Radiogram Nr 206 of 9 April 1921; concluding Mikhalsky's Warsaw intelligence report Nr 92 begun in Batch 59 catalogue #6274 / Radiogram Nr 203): reports growing center-left momentum in the Polish Sejm as Prime Minister Wincenty Witos's Piast party shifts leftward and Riga peace negotiator Jan Dabski maneuvers to replace Foreign Minister Eustachy Sapieha, while noting Washington's refusal of a US loan despite welcoming the March 1921 Treaty of Riga and Polish Constitution."
+      }
+    ]
+  }
+}

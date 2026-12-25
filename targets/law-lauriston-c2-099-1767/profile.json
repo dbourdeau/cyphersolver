@@ -87,7 +87,7 @@
    "claude-fable-5-2"
   ],
   "first_date": "2026-12-21",
-  "last_date": "2026-12-21"
+  "last_date": "2026-12-24"
  },
  "solution": [
   {
@@ -119,13 +119,23 @@
    "kind": "verification",
    "what": "Blind second reading of view 088 by Fable: 166 of 172 paired numbers identical (96.5 %); two numbers differ outright; six real disagreements on the gloss, four settled and two open after looking at enlargements.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "key from source",
+   "technique": [
+    "manual reconstruction",
+    "plaintext matching"
+   ],
+   "what": "Portion A (37 rows) aligned by hand with its gloss: 148 codes, 55 with the same value at two places or more. Frozen key tested on the glossed pieces of ANOM COL F5A 45 (A and B1), codes not seen before, values of 3+ letters: 72 of 106 occurrences found in the row's gloss (0.679), best of 2,000 shuffled controls 0.311; bar 0.60 and control + 0.20.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "validation": {
-   "date": "2026-12-21",
+   "date": "2026-12-24",
    "verdict": "not applicable",
-   "notes": "No measure of the consolidated key. The three keys measured on view 088 failed the pre-registered criterion (see solution); view 088 is spent as a held-out piece."
+   "notes": "Hand key of portion A: window test on F5A 45 passed (0.679, best control 0.311, bar fixed beforehand); it validates the values as a set, not a word-by-word reading. The three keys measured on view 088 on 21 Dec failed; view 088 is spent."
   },
   "class": "not read",
   "verification": [
@@ -150,7 +160,7 @@
    {
     "who": "dudout",
     "role": "transcription",
-    "note": "Transcription of views 086-089 and partial key table (Claude agents)",
+    "note": "Transcription of views 086-089 and partial key table (Claude agents); hand alignment of portion A, 24 Dec 2026",
     "date": "2026-12-21"
    },
    {
@@ -162,14 +172,14 @@
   ],
   "gaps": [
    {
-    "item": "held-out measurement of the consolidated key",
+    "item": "word-by-word held-out measurement of the key",
     "blocker": "workable",
-    "detail": "Needs another glossed letter of the same code that no one has read; none identified."
+    "detail": "The hand key passed a window test on F5A 45; a full measurement needs another glossed letter of the same code that no one has read; none identified."
    },
    {
-    "item": "116 of 219 codes of the letter have no value in the table",
+    "item": "73 of 219 codes of the letter have no value",
     "blocker": "workable",
-    "detail": "A hand alignment of the 37 rows of portion A was not done."
+    "detail": "Portion A is aligned by hand (24 Dec 2026); view 088 and F5A 45 are not."
    },
    {
     "item": "start of each gloss row of view 088 (fold) and two stained rows",
@@ -182,11 +192,11 @@
     "detail": "Not online."
    }
   ],
-  "notes": "Key table only, partial, reserved and not validated; the plaintext is the decipherment of the time written between the lines.",
+  "notes": "Key table only, partial; the hand-aligned values passed a test on another piece of the same code (24 Dec 2026). The plaintext is the decipherment of the time written between the lines.",
   "fraction_read": 0,
   "fraction_read_method": "estimated",
   "fraction_read_source": "no new reading claimed",
-  "key_file": "K_inde1766_partial.tsv",
+  "key_file": "hand_alignment/K_inde1766_hand.tsv",
   "texts": [
    {
     "doc": [
@@ -199,6 +209,6 @@
     "summary": "Law de Lauriston to the duc de Praslin, 30 Oct 1767: the English in Bengal, the Dutch, M. Chevalier, French deserters and M. Aumont of the Bataillon de l'Inde (glossed words and the clear text only)."
    }
   ],
-  "key_evidence": "Contemporary interlinear gloss and the 1766 key of ANOM COL F5A 45; window tests of each value against its row gloss (8 sure, 19 probable, indicative p-values). Measured on view 088 with the F5A 45 draft key: failed. The consolidated key was not measured."
+  "key_evidence": "Contemporary interlinear gloss and the 1766 key of ANOM COL F5A 45; window tests of each value against its row gloss (8 sure, 19 probable, indicative p-values). Measured on view 088 with the F5A 45 draft key: failed. The consolidated key was not measured. The hand key of portion A passed a window test on F5A 45, which it did not use (0.679, best control 0.311)."
  }
 }

@@ -1,7 +1,5 @@
 # key replay (docs/_replay.py): every word where the reading is not the key output
 line	cipher	key_output	reading	class
-address	24 15 34 01 21 14 10 02 24 20	cebfdeabcbbebaacceca	cebf[db]abcbbebaacceca,	marked
-address	04 10 25 24 31 12 35 01 25 01 19 79 71	aebacfcedbbcdfabcfab{19}{79}{71}	aebacfcedbbcdfabcfab###.	unread
-message	03 31 20 05 20 25 15	addbcaafcacfbf	addbcaafca[ce]bf	marked
-message	31 12 05 01 25 01 35 02 24 25 12 22 02 42	dbbcafabcfabdfaccecfbcccacec	dbbc[ae]abcfabdfaccecfbcccacec	marked
-message	70	{70}	#.	no-value
+address	24 15 34 01 21 14 10 02 24 20	cebfdeabcbbebaacceca	####################	unread
+message	03 31 20 05 20 25 15	addbcaafcacfbf	##############	unread
+message	31 12 05 01 25 01 35 02 24 25 12 22 02 42	dbbcafabcfabdfaccecfbcccacec	############################	unread
