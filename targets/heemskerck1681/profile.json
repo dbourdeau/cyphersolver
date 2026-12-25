@@ -1,0 +1,307 @@
+{
+ "schema_version": 1,
+ "target": "heemskerck1681",
+ "title": "Coenraad van Heemskerck to the burgomasters of Amsterdam, Madrid, 27 June, 24 July and 7 August 1681 (Stadsarchief Amsterdam 5027 inv. 225): second copies of letters deciphered at the time for Fagel, read in part with the key of the Fagel copies",
+ "documents": [
+  {
+   "id": "1681-06-27",
+   "read": "read in part",
+   "shelfmark": "Stadsarchief Amsterdam, 5027 inv. 225, image 115 left",
+   "date": "1681-06-27",
+   "year": 1681,
+   "country": "Netherlands",
+   "places": {
+    "from": "Madrid",
+    "to": "Amsterdam"
+   },
+   "language": "Dutch",
+   "route": "Coenraad van Heemskerck (Dutch envoy, Madrid) -> burgomasters of Amsterdam",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate collection"
+    ],
+    "source": "Probably known in clear, not checked: glossed passages of the Fagel copies, NL-HaNA 3.01.18 inv. 397, scans 82 and 85. No decipherment on the Amsterdam page.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 146,
+    "distinct": 88,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "screen captures of the archive's viewer, crops enlarged",
+    "image_quality": "fair",
+    "notes": "Two blind copies by two Claude Opus agents, 532 of 546 groups the same over the three letters; differences settled by the coordinating agent, who knew the key. No person has checked the numbers."
+   }
+  },
+  {
+   "id": "1681-07-24",
+   "read": "read in part",
+   "shelfmark": "Stadsarchief Amsterdam, 5027 inv. 225, images 124 right and 125 left",
+   "date": "1681-07-24",
+   "year": 1681,
+   "country": "Netherlands",
+   "places": {
+    "from": "Madrid",
+    "to": "Amsterdam"
+   },
+   "language": "Dutch",
+   "route": "Coenraad van Heemskerck (Dutch envoy, Madrid) -> burgomasters of Amsterdam",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate collection"
+    ],
+    "source": "Already known in clear: decipherment of the time of the Fagel copy, NL-HaNA 3.01.18 inv. 397, scan 88 right (letter on scans 87-88). 101 of 101 spelled numbers at hand are the same.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 204,
+    "distinct": 111,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "screen captures of the archive's viewer, crops enlarged",
+    "image_quality": "fair",
+    "notes": "Two blind copies by two Claude Opus agents, 532 of 546 groups the same over the three letters; differences settled by the coordinating agent, who knew the key. No person has checked the numbers."
+   }
+  },
+  {
+   "id": "1681-08-07",
+   "read": "read in part",
+   "shelfmark": "Stadsarchief Amsterdam, 5027 inv. 225, images 127 right and 128 left",
+   "date": "1681-08-07",
+   "year": 1681,
+   "country": "Netherlands",
+   "places": {
+    "from": "Madrid",
+    "to": "Amsterdam"
+   },
+   "language": "Dutch",
+   "route": "Coenraad van Heemskerck (Dutch envoy, Madrid) -> burgomasters of Amsterdam",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate collection"
+    ],
+    "source": "Probably known in clear, not checked: marginal decipherment of the Fagel letter of 7 August 1681, NL-HaNA 3.01.18 inv. 397, scans 91-92.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 195,
+    "distinct": 102,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "screen captures of the archive's viewer, crops enlarged",
+    "image_quality": "fair",
+    "notes": "Two blind copies by two Claude Opus agents, 532 of 546 groups the same over the three letters; differences settled by the coordinating agent, who knew the key. No person has checked the numbers."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Numbers 6-99 are letters in blocks of consecutive numbers; common words from 100 in alphabetical order; further words are a letter a, b, c, d or f with a number.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "mixed"
+  },
+  "distinct_symbols": 192,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 103,
+   "kinds": [
+    "common words",
+    "names",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Nationaal Archief 3.01.18 inv. 397, scans 82, 85, 87-88, 91-92: Heemskerck's letters to Fagel with decipherments of the time. The key was rebuilt from them in research/hunt_2026-12-23/nordic2.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "sibling key",
+   "cleartext context"
+  ],
+  "attack": "sibling key",
+  "human_role": "Brice Dudout directed the work. Claude agents found the pages, copied the numbers, applied the key and wrote the files. No person has checked the numbers or the reading.",
+  "tools": [
+   "Python scripts in this folder",
+   "ffmpeg"
+  ],
+  "models": [
+   "Claude Opus 5.6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Key of research/hunt_2026-12-23/nordic2/heemskerck1681_key.py taken unchanged and hashed with the protocol before any copy.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Two blind copies: 532 of 546 groups the same.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "what": "Dutch letter trigrams: frozen key -2.584 per letter, best of 200 shuffled keys -4.723.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "24 July collated with the numbers of the Fagel copy printed in the key script: 101 of 101 spelled numbers and 27 of 28 code words the same.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "what": "Cipher words straight from the key: 57 of 67, 82 of 99, 60 of 97.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "method": "read with known key",
+  "method_basis": "Key built by Daniel Bourdeau's hunt of 23 December 2026 from the glossed letters to Fagel (research/hunt_2026-12-23/nordic2/heemskerck1681_key.py), applied unchanged.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "matched control",
+   "contemporary decipherment"
+  ],
+  "provenance": "contributed",
+  "first_break": false,
+  "gaps": [
+   {
+    "item": "27 June and 7 August not collated with NL-HaNA 3.01.18 inv. 397, scans 82, 85, 91-92",
+    "blocker": "not-attempted",
+    "detail": "The images were not at hand. The marginal decipherment of 7 August should fill most open words."
+   },
+   {
+    "item": "Line ends in the gutter, images 115, 125 and 128",
+    "blocker": "illegible",
+    "detail": "Only screen captures were used."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1681-06-27",
+    "label": "Heemskerck to the burgomasters of Amsterdam, 1681-06-27",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_nl.md",
+    "translation": "translation_en.md",
+    "language": "nl",
+    "state": "read in part",
+    "read_share": 0.85,
+    "cipher_words": 67,
+    "holes": 5,
+    "note": "57 words sure, 5 probable, 5 open or lost.",
+    "summary": "Madrid seems resolved to meet force with force if the French press their claim to the land of Aalst."
+   },
+   {
+    "doc": "1681-07-24",
+    "label": "Heemskerck to the burgomasters of Amsterdam, 1681-07-24",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_nl.md",
+    "translation": "translation_en.md",
+    "language": "nl",
+    "state": "read in part",
+    "read_share": 0.828,
+    "cipher_words": 99,
+    "holes": 15,
+    "note": "82 words sure, 2 probable, 15 open or lost.",
+    "summary": "Succours of eight thousand men may be claimed from the allies; England and the States must first settle with the Spanish court what each can do against the common enemy."
+   },
+   {
+    "doc": "1681-08-07",
+    "label": "Heemskerck to the burgomasters of Amsterdam, 1681-08-07",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_nl.md",
+    "translation": "translation_en.md",
+    "language": "nl",
+    "state": "read in part",
+    "read_share": 0.618,
+    "cipher_words": 97,
+    "holes": 33,
+    "note": "60 words sure, 4 probable, 33 open or lost.",
+    "summary": "What the States would do for their part in a war, and what effort may be expected from Spain and England; a third of the words are open."
+   }
+  ],
+  "key_file": [
+   "key.tsv"
+  ],
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-25",
+    "note": "Stadsarchief Amsterdam 5027 inv. 225, images 115, 124-125, 127-128, found by going through the volume. Not 'with solution': the 24 July text was deciphered at the time in the Fagel copy, and the other two probably were."
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1681",
+    "note": "Decipherments of the Fagel copies, NL-HaNA 3.01.18 inv. 397.",
+    "published": false
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-25",
+    "note": "Brice Dudout, with Claude Opus agents."
+   }
+  ],
+  "notes": "No first reading is claimed. DECODE and Japikse's edition were not consulted."
+ }
+}
