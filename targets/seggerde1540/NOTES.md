@@ -1,6 +1,6 @@
-# seggerde1540 - cipher passages of two letters of May and July 1540 (HStAM 3 Nr. 774), deciphered with the archival key on f. 4: read in part, 61 of 70 cipher words
+# seggerde1540 - cipher passages of two letters of May and July 1540 (HStAM 3 Nr. 774), deciphered with the archival key on f. 4: read in part, 48 of 70 cipher words
 
-Status: read in part, open avenues (25 Dec 2026: 61 of 70 cipher words by the strict count, the July letter 54 of 60 and Schmidt's May letter 7 of 10; the remaining gaps are workable: a blind re-transcription of seven signs and a fresh text with p)
+Status: in progress (25 Dec 2026, after the collation with a blind second copy: 48 of 70 cipher words by the strict count, the July letter 42 of 60 and Schmidt's May letter 6 of 10; before it 61 of 70, written up in the "read in part, open avenues" tier. The overall figure is now under that tier's 80%, and gaps are still workable: a fresh text with p, and the w/k signs that the blind copy does not separate. The page stays up and states the new figures.)
 
 **Document.** Joachim von Seggerde (court marshal) and Balthasar von Stechau (Großvogt of Wolfenbüttel) to Duke Heinrich the Younger of Brunswick-Wolfenbüttel, dated at the end "Montag nach Margarethe" (pencil date on f. 22: 15 July 1540). Hessisches Staatsarchiv Marburg, Best. 3 (Politisches Archiv Landgraf Philipps), Nr. 774, ff. 22-27, Arcinsys images 41-50 (https://arcinsys.hessen.de/arcinsys/detailAction.action?detailid=v3200165). The file is part of the papers of Duke Heinrich captured by Hesse in 1542/1545 ("Aktenbeute"). Images are not copied into this repository; links only.
 
@@ -28,8 +28,14 @@ Status: read in part, open avenues (25 Dec 2026: 61 of 70 cipher words by the st
 - The key is a simple substitution and the July passages are mostly names and short phrases: while matching the letter signs to the key signs (needed to transcribe at all) the decoder could read words in his head before the transcription was frozen. The transcription was nevertheless frozen before any machine decoding, and the frozen file was not changed afterwards (the misreading "2 2" for "bürger" stays in it).
 - The p sign: the key leaves p blank. A flat Z-shaped sign (noted Zp) occurs in "Rauens-p-urg" (three times) and "Plato"; the value p is inferred from these names (probable). It may be only a variant of r (2); the distinction is weak on the images.
 - Short text: no portion held out from the July letter itself; Test 1 on the sister letter plays that part.
+- Copies (25 Dec 2026): R11-R19 and the May passage have two copies, the first key-aware and a blind one, both by AI
+  agents; no person has compared them with the images. R01-R10 have the key-aware copy only (see "Blind second copy
+  and collation", item 6).
 
 ## Word ledger (cipher words of the July letter)
+
+**After the collation of 25 Dec 2026: 60 cipher words, 42 read, 18 holes (0.700)**; the 12 words that became holes are
+marked `[?word]` in `reading.txt` (section "Blind second copy and collation" below). The ledger of 24 Dec follows.
 
 **Strict recount, 24 Dec 2026** (README word rule of 19 Nov 2026: a word is read when the key gives every letter for the
 signs as transcribed, nothing supplied; `reading.txt`, clear words in angle brackets, not counted): **60 cipher words,
@@ -131,18 +137,59 @@ were allowed for this pass; all 62 images were fetched (git-ignored, `images/`).
 7. **Language model** `de-1500s`: Rauens_urg prefers p (-1.692 per character) over b (-1.977), i, y, q, r and x; _lato
    gives i -1.974 and p -2.007 (no decision); "burger" over "burrer"; "jost" over "bost". No value changed.
 
+## Blind second copy and collation, 25 Dec 2026
+
+By an AI agent of this project; credits above unchanged.
+
+1. **The copy.** An AI agent with no access to the repository, the key, the readings or the decodes copied the cipher
+   stretches of images 35 (May passage), 46 and 47 (R11-R19) in sign labels of its own, S1-S25, with a description of
+   each label and its doubts (`verification/blind_copy_2026-12-25/`, not edited; its image-47 lines 26-28 are our
+   28-30). It found S8/S19 (looped vs plain C) and S11/S12 (dot before 7) hard to tell apart, and was unsure whether
+   the free dots (S23) are signs. R01-R10 (images 41-44) were not copied again.
+2. **Collation** (`collate.py`, `COLLATION.md`, `result_collation.txt`). The stretches were aligned with our runs and a
+   label mapping built only from places that neither copy doubts and that are not next to a sign one copy lacks. It
+   is one to one for 15 labels; our g is split into two labels (S10 + S17); S10+S22 and S25 are counted as S10+S17 and
+   S24 where SIGNS.md says "maybe same". One label, **S5, covers our w and k** (and once our h): the copy never gives
+   w a label of its own, so S5 confirms neither. 236 signs compared: 213 agree undoubted, 10 differ, 6 doubted in the
+   blind copy, 7 under S5, 2 next to an extra S19 in *widerabgreiffung*.
+3. **Rule** (as servin1923 and trevino1878): a cipher word is sure only if it was read in the first count, every sign
+   agrees in both copies under the mapping, and neither copy doubts it. A word that was a hole because its letter came
+   from a look at the image after the decode becomes sure only if the blind copy shows the same sign, confirmed and
+   undoubted, and the copy's own "maybe same" note does not cover the pair at issue. No difference was settled by a
+   look at the image.
+4. **Result.** 13 words became holes: July *widerabgreiffung*, *holen*, *gar*, *wenig*, *furstentumb*, *betretten*,
+   *knecht*, *vberfeld*, *stetten*, *kuntschafft*, *zerung*, *schencken*; May *kaiser*. None of the five earlier holes
+   became sure. Where the blind copy gives sense the first does not, it is recorded and the word stays a hole: in
+   *bur[g]er* it shows the g compound (but doubts it), in *[J]ost* the i sign (but S8 is "maybe same" as the b sign
+   S19), in *[n]icht* and *a[n][g]elegen* the n sign (S11, "maybe same" as the c sign S12) and in *a[n][g]elegen* the
+   g; in *aig[en]* it reads *aigne* (e for the first copy's t). In *holen* its signs give *(k/w)omen*.
+5. **Counts.** July 54 -> 42 of 60 (R11-R19 26 -> 14 of 28; R01-R10 28 of 32, unchanged); May 7 -> 6 of 10; overall
+   61 -> 48 of 70 (0.871 -> 0.686). A milder reading of the mapping (S5 taken as k, only its w places differences)
+   would give 52 of 70 (0.743); it is not used. Either way the target is under the 80% of the "read in part, open
+   avenues" tier (README Conventions, 9 Dec 2026: "under 80% with workable gaps, a target stays in progress (or
+   *decoded, not read*)"); no counted document is under 60% (May 0.600). Status set to in progress.
+6. **One copy for R01-R10.** README Conventions carry no rule that a word needs two copies; the two-copy rule is
+   applied, as on trevino1878, only where a second copy exists. R01-R10 (28 read words, images 41-44) rest on the
+   one key-aware copy. That is a disclosed limitation, not a hole.
+
 ## Remaining gaps
 
 - Flat Z sign in Rauens[p?]urg x3 (R01, R04, R07) and [P?]lato (R10): 4 words - blocker: workable; p by elimination and
   by the `de-1500s` model, not covered by a held-out test; the May passage has no flat Z sign. To settle: a fresh text
   in this key with p (Samtarchiv III 116, 63, where Küch puts part of the May papers, and III 114, 62, are not located:
   the Arcinsys search needs a browser session).
-- R11 bur[g]er: 1 word - blocker: workable; the image (25 Dec 2026) shows the g compound, seen after the decode; a blind
-  re-transcription of image 46, 24v l. 7 settles it.
-- R19 [J]ost: 1 word - blocker: workable; the image shows a sign like the key's i, seen after the decode; a blind
-  re-transcription of image 47, 25r l. 30 settles it.
-- May [n]icht, a[n][g]elegen, aig[en]: 3 words - blocker: workable; the margin decipherment of the time gives the words;
-  a blind re-transcription of image 35, f. 18r ll. 13-14, settles the signs.
+- Six words under the blind copy's label S5, which does not separate w and k - blocker: workable; wenig, knecht,
+  kuntschafft, schencken (July), kaiser (May) and widerabgreiffung (also an extra sign in the blind copy); a person,
+  or a further blind copy asked to keep the S-shaped signs apart, could settle them.
+- Seven July words where the two copies differ or either doubts a sign - blocker: illegible; holen, gar, furstentumb,
+  betretten, vberfeld, stetten, zerung (`verification/blind_copy_2026-12-25/COLLATION.md`): doubtful or read
+  differently at the resolution of the Arcinsys image, left for a person to settle on the image or the original, not
+  settled by an AI look after the decode.
+- R11 bur[g]er and R19 [J]ost: 2 words - blocker: illegible; the blind copy shows the g compound (doubted) and the i
+  sign (a pair it calls "maybe same" with the b), as the look after the decode; left for a person.
+- May [n]icht, a[n][g]elegen, aig[en]: 3 words - blocker: illegible; the margin decipherment of the time gives the
+  words; the blind copy reads nicht, angelegen and aigne, but differs from the first copy and calls the n/c pair
+  "maybe same"; left for a person.
 
 ## Escalation
 
@@ -163,14 +210,17 @@ were allowed for this pass; all 62 images were fetched (git-ignored, `images/`).
   prefers p in Rauens_urg (25 Dec 2026); not covered by a held-out test.
 - [x] retry: every hole retried against the key, the context and (25 Dec 2026) the images; the image looks came after the
   decode and are recorded, not counted.
+- [x] second copy, 25 Dec 2026: a blind copy of images 35, 46 and 47 by an AI agent without the key, collated sign by
+  sign (61 -> 48 of 70; see "Blind second copy and collation"); images 41-44 not copied again.
 
 ## Transcription doubts
 
 - flat Z sign "Zp" (R01, R04, R07, R10) - read: p by elimination; checked: decode, transcription, image 41 (25 Dec 2026:
   a distinct angular sign, not the r).
-- "2 2" in R11 (24v l. 7) - read: bur[g]er, a hole; checked: decode, transcription, image 46 (after the decode: the g compound).
-- first sign of R19 (25r l. 30) - read: [J]ost, a hole; checked: decode, transcription, image 47 (after the decode: like the i sign).
-- May M1 sign 9 and M2 signs 2-4 and 8-9 - read: holes; checked: image 35 (after the decode), decode, transcription, margin decipherment.
+- "2 2" in R11 (24v l. 7) - read: bur[g]er, a hole; checked: decode, transcription, image 46 (after the decode: the g compound); blind copy: the g compound S10+S22, doubted.
+- first sign of R19 (25r l. 30) - read: [J]ost, a hole; checked: decode, transcription, image 47 (after the decode: like the i sign); blind copy: S8 (the i sign), which it calls "maybe same" as S19 (the b sign).
+- May M1 sign 9 and M2 signs 2-4 and 8-9 - read: holes; checked: image 35 (after the decode), decode, transcription, margin decipherment; blind copy of 25 Dec 2026: n, the g compound and e (nicht, angelegen, aigne), with the n/c pair called "maybe same": holes.
+- the 10 signs that the blind copy of 25 Dec 2026 reads differently, the 6 it doubts and the 7 under its label S5 (R11-R19, May; `verification/blind_copy_2026-12-25/COLLATION.md`) - read: as the first copy, with the blind reading recorded; checked: image (both copies were made from it, no look after the decode settled them), decode, independent transcription (blind copy); their words are holes, not settled by a look at the image.
 
 ## Open (22 Dec 2026, kept)
 

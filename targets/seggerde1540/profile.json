@@ -272,6 +272,15 @@
    ],
    "what": "de-1500s (lang/, corpus now reachable) on the candidates: Rauens_urg p -1.692 per char, b -1.977, i -2.306, y -2.900, q -2.863, r -3.090, x -3.608 (p best); _lato i -1.974, p -2.007, q -2.120, x -2.178, b -2.202 (no decision); etlicher burger -0.813, burrer -1.109; als jost -1.891, bost -2.018, iost -2.108. p is the model's choice for -purg; no value changed (p stays untested).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Blind second copy and collation. An AI agent with no access to the repository, the key, the readings or the decodes copied the cipher stretches of images 35 (May), 46 and 47 (R11-R19) in sign labels of its own, S1-S25, with descriptions and doubts (verification/blind_copy_2026-12-25/). collate.py aligned them with the first copy and built the label mapping from places doubted in neither copy: one to one for 15 labels, our g split into S10+S17, S10+S22 and S25 taken as S10+S17 and S24 where the copy says 'maybe same', and one label (S5) covering our w and k, which therefore confirms neither. 236 signs compared: 213 agree undoubted, 10 differ, 6 doubted in the blind copy, 7 under S5, 2 next to an extra S19. Rule as servin1923 and trevino1878: a word is sure only if every sign agrees in both copies and neither doubts it; a hole from a look after the decode becomes sure only if the blind copy shows that sign undoubted and its 'maybe same' notes do not cover the pair at issue. 13 words became holes (July widerabgreiffung, holen, gar, wenig, furstentumb, betretten, knecht, vberfeld, stetten, kuntschafft, zerung, schencken; May kaiser); none of the five earlier holes became sure (the blind copy shows the g of burger doubted, the i of Jost and the n of nicht and angelegen in pairs it calls 'maybe same', and reads aigne). July 54 -> 42 of 60, May 7 -> 6 of 10, overall 61 -> 48 of 70 (0.871 -> 0.686), under the 80% of the 'read in part, open avenues' tier: status set to in progress. R01-R10 (images 41-44) have the key-aware copy only; their count is unchanged.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -281,32 +290,36 @@
    "transcription"
   ],
   "class": "read in part",
-  "fraction_read": 0.871,
+  "fraction_read": 0.686,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Strict count of 25 Dec 2026, each document separately: July letter (reading.txt) 60 cipher words, 54 read, 6 holes (Rauens[p?]urg x3, [P?]lato, bur[g]er, [J]ost); May letter (reading-mai.txt) 10 cipher words, 7 read, 3 holes ([n]icht, a[n][g]elegen, aig[en]). Overall 61 of 70 (0.871).",
+  "fraction_read_source": "Strict count of 25 Dec 2026 after the collation with a blind second copy (verification/blind_copy_2026-12-25/COLLATION.md), each document separately: July letter (reading.txt) 60 cipher words, 42 read, 18 holes (Rauens[p?]urg x3, [P?]lato, bur[g]er, [J]ost and 12 words where the copies differ, either doubts a sign, or the blind copy's label S5 does not separate w and k); May letter (reading-mai.txt) 10 cipher words, 6 read, 4 holes ([?kaiser], [n]icht, a[n][g]elegen, aig[en]). Overall 48 of 70 (0.686); before the collation 61 of 70 (0.871).",
   "key": "partial",
   "key_evidence": "key table in the same file; held-out test on the April sister letter against the f. 3 reading (22 Dec 2026); the May 1540 passage, transcribed and frozen before decoding, decodes with the frozen key into the words of the margin decipherment of the time (25 Dec 2026).",
   "verification": [
    "key confirms",
    "historical consistency"
   ],
-  "notes": "Short texts (60 + 10 cipher words); key from the archive, checked on the April sister letter against the f. 3 reading and with shuffled keys, and on the May 1540 passage against its margin decipherment of the time; read in part at 61 of 70 words. The images (digitalisate-he.arcinsys.de) were opened on 25 Dec 2026: R11 and R19 show signs that would give bürger and Jost, but these looks came after the decode and are not counted; the flat Z sign is a distinct sign, unlike the key's r. The May passage has no flat Z sign, so p is still untested.",
+  "notes": "Short texts (60 + 10 cipher words); key from the archive, checked on the April sister letter against the f. 3 reading and with shuffled keys, and on the May 1540 passage against its margin decipherment of the time. A blind second copy of images 35, 46 and 47 by an AI agent without the key, collated on 25 Dec 2026, brought the count from 61 to 48 of 70: 13 words became holes where the copies differ, either doubts a sign, or the blind copy's one label for w and k cannot confirm either; none of the earlier holes became sure. R01-R10 (images 41-44) have the key-aware copy only. Under the 80% of the 'read in part, open avenues' tier: in progress. The May passage has no flat Z sign, so p is still untested.",
   "gaps": [
    {
     "item": "flat Z sign (p by elimination) in Rauens[p?]urg x3 and [P?]lato: 4 words of the July letter; not covered by a held-out test (the May passage has no flat Z sign)",
     "blocker": "workable"
    },
    {
-    "item": "R11 bur[g]er: r r in the frozen transcription; the image (25 Dec 2026) shows the 2-with-loop g sign, seen after the decode, so a hole until a blind copy",
+    "item": "6 words under the blind copy's label S5, which does not separate w and k: wenig, knecht, kuntschafft, schencken (July), kaiser (May), widerabgreiffung (also an extra sign in the blind copy); a person or a further blind copy could settle them",
     "blocker": "workable"
    },
    {
-    "item": "R19 [J]ost: b-o-s-t in the frozen transcription; the image (25 Dec 2026) shows a sign like the key's i (looped l), seen after the decode, so a hole until a blind copy",
-    "blocker": "workable"
+    "item": "7 July words where the two copies differ or either doubts a sign (holen, gar, furstentumb, betretten, vberfeld, stetten, zerung); left for a person on the image, not settled by an AI look after the decode",
+    "blocker": "illegible"
    },
    {
-    "item": "May passage: [n]icht, a[n][g]elegen, aig[en] (3 words): the key does not give these letters for the signs as frozen; the margin decipherment of the time gives all three words; a blind re-transcription of image 35 could settle the signs",
-    "blocker": "workable"
+    "item": "R11 bur[g]er and R19 [J]ost: the blind copy shows the g compound (doubted) and the i sign (a pair it calls 'maybe same' with the b), as the look after the decode; left for a person",
+    "blocker": "illegible"
+   },
+   {
+    "item": "May [n]icht, a[n][g]elegen, aig[en] (3 words): the margin decipherment of the time gives the words; the blind copy reads nicht, angelegen and aigne but differs from the first copy and calls the n/c pair 'maybe same'; left for a person",
+    "blocker": "illegible"
    }
   ],
   "provenance": "contributed",
@@ -343,10 +356,10 @@
     "language": "de",
     "state": "read in part",
     "cipher_words": 60,
-    "holes": 6,
+    "holes": 18,
     "reading": "reading.txt",
     "translation": "translation.md",
-    "read_share": 0.9,
+    "read_share": 0.7,
     "clear_markup": "⟨⟩",
     "reading_review": {
      "grade": "A",
@@ -354,7 +367,7 @@
      "reader_kind": "model",
      "independent": false,
      "date": "2026-12-24",
-     "note": "Read in the clear context of ff. 22-27: every passage builds into its sentence; holes in four name tokens (one sign), one common noun (bürger) and one first name (Jost)."
+     "note": "Read in the clear context of ff. 22-27: every passage builds into its sentence; holes in four name tokens (one sign), one common noun (bürger) and one first name (Jost). After the collation of 25 Dec 2026 the reading has 18 holes of 60 (12 more, marked [?word]); the sentences still build in their clear context."
     }
    },
    {
@@ -368,10 +381,10 @@
     "language": "de",
     "state": "read in part",
     "cipher_words": 10,
-    "holes": 3,
+    "holes": 4,
     "reading": "reading-mai.txt",
     "translation": "translation.md",
-    "read_share": 0.7,
+    "read_share": 0.6,
     "clear_markup": "⟨⟩",
     "reading_review": {
      "grade": "A",
@@ -379,7 +392,7 @@
      "reader_kind": "model",
      "independent": false,
      "date": "2026-12-25",
-     "note": "One sentence, coherent in its clear context and identical in sense to the margin decipherment of the time; three words with letters the key does not give for the frozen signs."
+     "note": "One sentence, coherent in its clear context and identical in sense to the margin decipherment of the time; three words with letters the key does not give for the frozen signs. After the collation of 25 Dec 2026, kaiser is a hole too (4 of 10)."
     }
    }
   ]
