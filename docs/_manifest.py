@@ -7,6 +7,11 @@ lasry-bnf markers. It was part of _build_site.py until 10 Nov 2026.
 """
 # slug, nav label, year label, sort year, place, status class, status text, title, blurb, quote, rights
 PAGES = [
+    dict(slug='ors1964', footer_date='December 2026', label='Persian scroll in secret signs', year='undated', y=1760, place='Istanbul, Topkap&#305; Palace', st='partial', stt='known key applied, in part',
+         title='A Persian scroll in secret signs, Topkap&#305; Palace, undated',
+         blurb='A paper scroll from the Topkap&#305; Palace in 27 secret signs. Hayrullah &Ouml;rs broke the cipher and printed the key in 1964, but left the Persian text for his readers to work out. It is a petition of praise and prayer to a sultan who is not named in what is left. It quotes a couplet by the 12th-century poet Mujir al-Din Baylaqani, which is in print: from its fifth word on, all 43 signs match. No reader of Persian has checked the reading.',
+         quote='for the angel to kiss the threshold, for heaven to obey as a slave',
+         rights='H. &Ouml;rs, Belleten 28/109 (1964), plates 2 and 3, via DergiPark (CC BY-NC 4.0)'),
     dict(slug='carleton1782', footer_date='December 2026', label='Clinton and Carleton to Haldimand 1779-82', year='1779&ndash;82', y=1782.1, place='New York &harr; Quebec', st='partial', stt='key from the clear copies',
          title='Clinton and Carleton to Haldimand, New York 1779&ndash;1782',
          blurb='Five letters between the British headquarters at New York and Frederick Haldimand, governor of Quebec, 1779&ndash;1782, in words spelled on the title page of the Army List and, in 1782, word codes from a code sheet whose columns are the first letters of the words. The code table was rebuilt from the clear copies kept at Quebec; frozen on Clinton&rsquo;s February letter, it predicted 55 of 58 codes of Carleton&rsquo;s 25 September letter. Read in part: 816 of 857 cipher words are deciphered (95.2%), with Clinton&rsquo;s February letter and the 1779 letter under 95%; the code sheet itself is not found.',
@@ -7242,3 +7247,4 @@ IMAGES['sudan1914'] = ('sudan1914_groups.jpg', 'The top of telegram 672: the dic
 IMAGES['arabe1224'] = ('arabe1224_lead.jpg', 'F. 215v: the incense list in signs between clear words', 'Bibliothèque nationale de France, Arabe 1224 f. 215v, via Gallica (btv1b110011247, view 223)')
 IMAGES['arabe3048'] = ('arabe3048_lead.jpg', 'F. 63r: the incense written as trees', 'Bibliothèque nationale de France, Arabe 3048 f. 63r, via Gallica (btv1b108844973, view 66)')
 IMAGES['arabe2698'] = ('arabe2698_lead.jpg', 'F. 75v: the message in invented signs', 'Bibliothèque nationale de France, Arabe 2698 f. 75v, via Gallica (btv1b11001880k, view 78)')
+IMAGES['ors1964'] = ('ors1964_lead.jpg', 'Lines 7 to 10 of the scroll, with the couplet', 'H. Örs, Belleten 28/109 (1964), plate 2, via DergiPark (CC BY-NC 4.0)')
