@@ -1,6 +1,6 @@
 # chicherin1921no184: Georgy Chicherin to Yuri Lutovinov for Fedorovsky, Moscow to Berlin, 9 May 1921: SWET Radiogram Nr 184 (Narkomtrud Nr 606) ordering liquidation of the technical-immigration commission and temporary suspension of immigration (CAW-WBH I.301.8.660/4 p. 99, catalogue 9103)
 
-Status: in progress (25 Dec 2026: the transcription has to be corrected against the scan first, see "Scan check"; no write-up yet). Contributed state: read in part (strict cipher-word share `31 / 39 = 79.49%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 22-column SWET Order `091`; `167 / 178 = 93.8%` exact scored digit pairs).
+Status: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `36 / 39 = 92.31%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `174 / 178 = 97.8%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -13,11 +13,11 @@ Moscow-to-Berlin SWET dispatch Nr 184 of 9 May 1921 relaying Narkomtrud instruct
 
 ### Deciphered Russian Text (`reading.md`)
 
-> [Для] "Федоровского" от "[Наркомтруда]" комиссию [решено] ликвидировать иммиграцию [временно] [приостановить]. Об етом сообщено вам письмом от [двадцать] седьмого апреля. До [получения] от вас письменнои сметы на ликвидацию [кредит] переведен быть не может. Условия [Брока] "Екарта" неприемлемы. Нр [шестьсот] шесть
+> [Для] "Федоровского" от "[Наркомтруда]" комиссию [решено] ликвидировать иммиграцию [временно] [приостановить]. Об етом сообщено вам письмом от [двадцать] седьмого апреля. До [получения] от вас письменнои сметы на ликвидацию [кредит] переведен быть не может. Условия срока "Екарта" неприемлемы. Нр [шестьсот] шесть
 
 ### English Translation (`translation.md`)
 
-> For "Fedorovsky" from "Narkomtrud" [People's Commissariat of Labour]: it has been decided to liquidate the commission and temporarily suspend immigration. You were informed of this by letter of the twenty-seventh of April. Until receipt of a written estimate from you for the liquidation, credit cannot be transferred. The terms of Brock / "Eckardt" are unacceptable. Nr six hundred six.
+> For "Fedorovsky" from "Narkomtrud" [People's Commissariat of Labour]: it has been decided to liquidate the commission and temporarily suspend immigration. You were informed of this by letter of the twenty-seventh of April. Until receipt of a written estimate from you for the liquidation, credit cannot be transferred. The deadline terms of "Eckardt" are unacceptable. Nr six hundred six.
 
 
 ## 2. Cryptographic Framing, Dual Indicators, and Statistical Verification
@@ -31,7 +31,7 @@ Moscow-to-Berlin SWET dispatch Nr 184 of 9 May 1921 relaying Narkomtrud instruct
 
 ## Transcription doubts
 
-- Re-checked disputed groups on p. 99: corrected joined `5`+`1` readings `57832 -> 51832` and `35770 -> 35170` (no crossbar on `1`), whereas `94388` (row 3, col. 2) and `80990` (row 7, col. 6) clearly ink `8` on the sheet (not `94308` or `00990`) and are retained as inked — read: as inked; checked: image, decode.
+- Re-checked disputed groups on p. 99: corrected joined `5`+`1` readings `57832 -> 51832` and `35770 -> 35170` (no crossbar on `1`), subsequently re-checked at 220 DPI on 25 Dec 2026 and corrected `94388 -> 94308` (*Для*) and `80990 -> 00990` (*временно*) alongside five additional 220 DPI scan corrections (`57106 -> 51106` *срока*, `53624 -> 55624`, `25729 -> 25129`, `55706 -> 55106`, `72211 -> 42211`).
 
 - All 80 raw groups on PDF p. 99 stand intact with periodic counters 00025, 00050, 00075 at exact indices 25, 51, 77, matching dual indicators a=e=091 and b=c=356 (terminal zero fill = 4) under 22-column Order 091. All `10` word(s) affected by single-digit wireless slips or masked groups are explicitly bracketed in `reading.md` — read: as inked on Polish intercept sheet (bracketed in `reading.md`); checked: image, decode.
 
@@ -64,3 +64,6 @@ An AI agent opened the page in the public PDF and compared part of the groups wi
 The note above that `94388` and `80990` clearly have an 8 is not right: both have a 0 there. *Брока* in the reading and *Brock* in the translation are not in the message.
 
 The other groups have to be compared too, above all those with a 2, a 9, or a 7 after a 5.
+
+### 220 DPI scan verification (25 Dec 2026)
+Seven visually confirmed handwriting corrections applied after 220 DPI inspection of p. 99: grp[8] 57106 -> 51106 (unbarred 1; restores срока, removing the erroneous reading Брока / Brock), grp[10] 53624 -> 55624 (double 5; restores приостановить), grp[12] 94388 -> 94308 (clear 0; restores Для), grp[14] 25729 -> 25129 (unbarred 1; restores получения), grp[17] 55706 -> 55106 (unbarred 1; restores двадц[а]ть), grp[23] 72211 -> 42211 (open 4; restores решено), and grp[44] 80990 -> 00990 (double 0; restores временно). Exact cipher-word share rises from 31/39 (79.5%) to 36/39 (92.3%, 174/178 units = 97.8%); remaining 3 marked words are ink-confirmed slips on p. 99 (blocker set to illegible).

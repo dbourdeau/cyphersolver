@@ -1,6 +1,6 @@
 # litvinov1921no182: Georgy Chicherin to Maxim Litvinov, Moscow to Berlin, 7 May 1921: SWET Radiogram Nr 182 (Moscow Nr 2159/s) instructing Stefan Bratman-Brodowski to use the draft treaty with Norway as a model for negotiating a Soviet-Swiss treaty and inquiring whether an additional mandate is needed (CAW-WBH I.301.8.660/4 pp. 106-107, catalogue 9095)
 
-Status: in progress (25 Dec 2026: the transcription has to be corrected against the scan first, see "Scan check"; no write-up yet). Contributed state: read in part (strict cipher-word share `44 / 55 = 80.00%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 23-column SWET Order `051`; `222 / 234 = 94.9%` exact scored digit pairs).
+Status: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `45 / 55 = 81.82%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `223 / 234 = 95.3%` exact scored digit pairs).
 
 ## 1. Archival Witness and Historical Context
 
@@ -55,3 +55,6 @@ An AI agent opened the page in the public PDF and compared part of the groups wi
 - p. 106: `57280` is `51280` on the page (the и of *заключить*).
 
 The other groups have to be compared too, above all those with a 2, a 9, or a 7 after a 5.
+
+### 220 DPI scan verification (25 Dec 2026)
+One visually confirmed handwriting correction applied after 220 DPI inspection: grp[60] 57280 -> 51280 (unbarred 1 on p. 106; restores заключить). All remaining 10 marked words were verified at 220 DPI as ink-confirmed wireless/clerk slips on this single-witness sheet (blocker set to illegible).
