@@ -10,28 +10,29 @@
       "year": 1808,
       "country": "Kingdom of Holland",
       "route": "Düsseldorf -> The Hague",
-      "language": "unknown",
+      "language": "French",
       "pages": 2,
       "cleartext_in_document": "separate passages",
       "plaintext": {
         "location": [
           "none"
         ],
-        "source": "No decipherment on the images; DECODE says the annex is solved but attaches no reading."
+        "source": "No decipherment with the letter."
       },
       "length": {
-        "tokens": 228,
-        "distinct": 181,
+        "tokens": 229,
+        "distinct": 177,
         "unit": "code groups",
         "measured": true,
         "file": "letter_groups.txt"
       },
       "transcription": {
         "by": "llm from images",
-        "source": "Authenticated DECODE images IMG_R1941_I13398-I13401 (photos of photocopies)",
-        "image_quality": "fair",
-        "notes": "19 lines of plain numerical groups; 5/3 hard to tell apart; a few groups followed by dashes."
-      }
+        "source": "Nationaal Archief 2.01.08 inv. 281, scan 81 right and 82 left",
+        "image_quality": "good",
+        "notes": "Team CIARA (issue #3666), correcting the transcription of 21 Sept 2026 made from DECODE photocopies."
+      },
+      "read": "read in part"
     },
     {
       "id": "R1941-annex",
@@ -40,14 +41,14 @@
       "year": 1808,
       "country": "Kingdom of Holland",
       "route": "Düsseldorf -> The Hague",
-      "language": "unknown",
+      "language": "French",
       "pages": 1,
       "cleartext_in_document": "separate passages",
       "plaintext": {
         "location": [
-          "none"
+          "separate folio"
         ],
-        "source": "No decipherment on the images; DECODE says the annex is solved but attaches no reading."
+        "source": "The ministry's decipherment of 1808, same volume, scan 87 right."
       },
       "length": {
         "tokens": 75,
@@ -58,59 +59,64 @@
       },
       "transcription": {
         "by": "llm from images",
-        "source": "Authenticated DECODE images IMG_R1941_I13398-I13401 (photos of photocopies)",
-        "image_quality": "fair",
-        "notes": "DECODE P1 and P2 are two photos of the same annex page."
-      }
+        "source": "Nationaal Archief 2.01.08 inv. 281, scan 85 right",
+        "image_quality": "good",
+        "notes": "Team CIARA (issue #3666), correcting the transcription of 21 Sept 2026 made from DECODE photocopies."
+      },
+      "read": "read"
     }
   ],
   "system": {
     "types": [
       "code"
     ],
-    "summary": "A plain numerical code of at least 1,339 groups, unmarked, with clear Dutch openings and closings; not a Croiset book.",
+    "summary": "A numerical code to at least 1339, in about fifteen alphabetical blocks: words, syllables and endings in French, with several numbers for the common ones; twelve numbers are stops.",
     "symbol_kind": "digits",
-    "distinct_symbols": "unknown",
+    "distinct_symbols": 216,
     "diacritics": {
       "used": false
     },
     "homophones": {
-      "used": "unknown"
+      "used": true
     },
     "nomenclator": {
-      "present": "unknown"
+      "present": true
     },
     "nulls": {
-      "present": "unknown"
+      "present": false
     },
     "key_order": "unknown",
     "word_division": "unknown",
     "doubled_letters": "unknown",
-    "sibling_key": "unknown"
+    "sibling_key": "The code of the Dutch legation at Kassel, 1808-09 (thirteen deciphered letters, NA 2.01.08 inv. 273 and 274)."
   },
   "conditions": {
     "prior_solution": {
-      "exists": "unknown",
-      "where": "DECODE note says the 15 Jan annex was solved; no reading is published on the record",
-      "found": "not found",
-      "used": false
+      "exists": "partial",
+      "where": "Annex only: the ministry's decipherment of 1808, NA 2.01.08 inv. 281 scan 87 right. The letter: none found.",
+      "found": "during attempt",
+      "used": true
     },
     "inputs": [
       "images"
     ],
-    "attack": "none",
-    "human_role": "Selected the target; the DECODE session cookie was supplied earlier.",
+    "attack": "known plaintext",
+    "human_role": "Selected the target; the DECODE session cookie was supplied earlier. Team CIARA solved it with Claude agents; no person has checked the reading.",
     "tools": [
       "DECODE authenticated image download",
       "DECODE metadata search",
-      "Huygens Gedenkstukken full-text search"
+      "Huygens Gedenkstukken full-text search",
+      "Nationaal Archief viewer",
+      "decode.py"
     ],
     "models": [
-      "claude-opus-5"
+      "claude-opus-5",
+      "Claude Opus 5.5",
+      "Claude Opus 5.6"
     ],
     "sessions": 1,
     "first_date": "2026-09-21",
-    "last_date": "2026-10-27"
+    "last_date": "2026-12-25"
   },
   "solution": [
     {
@@ -160,26 +166,153 @@
       ],
       "what": "Brice Dudout reports the letter is dated Düsseldorf 12 Jan 1808 (No. 4); 14 Jan is the date of receipt ('Exh'); he too reads the system as a two-part code, not breakable without a crib.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "key from source",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "Team CIARA found the ministry's decipherment of the annex and thirteen deciphered Kassel letters in the same code, and rebuilt the code from them (issue #3666).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "hypothesis",
+      "technique": [
+        "key-structure hypothesis"
+      ],
+      "what": "About fifteen alphabetical blocks; 22 values proposed from the place in the order and the sense. Words that need one are holes.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "reading",
+      "what": "Letter 105 of 138 words; annex 46 of 46 with its own decipherment.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "verification",
+      "what": "Review: annex decipherment and lines L1-L13 of the letter compared with scans 87 and 81; word count made again from key.tsv, same figures.",
+      "result": "worked"
     }
   ],
   "outcome": {
-    "method": "not solved",
-    "method_basis": "A plain numerical code of 1,300+ entries, 303 groups; no DECODE key fits (R1035 ruled out) and nothing is in print.",
+    "class": "read in part",
+    "key": "partial",
+    "key_file": "key.tsv",
+    "method": "key recovered based on plaintext from external sources",
+    "method_basis": "Code rebuilt by lining up thirteen other letters in the same code with the ministry's decipherments (NA 2.01.08 inv. 273-274) and the annex with its own (inv. 281 scan 87).",
+    "key_evidence": "The values come from decipherments of the time on other letters; the annex's own decipherment agrees with them.",
+    "parts": [
+      {
+        "label": "letter of 12 January 1808",
+        "method": "key recovered based on plaintext from external sources",
+        "extent": "partial"
+      },
+      {
+        "label": "annex of 15 January 1808",
+        "method": "read from existing decipherment",
+        "extent": "complete"
+      }
+    ],
     "contribution": [
       "transcription",
+      "key recovered",
       "catalogue correction"
     ],
-    "class": "not read",
-    "fraction_read": 0,
-    "verification": [],
-    "notes": "Blocked on the key: needs the Kingdom of Holland legation code or the DECODE owner's annex reading.",
+    "fraction_read": 0.821,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "words.tsv, counted by decode.py: letter of 12 January, 105 of 138 words; annex, 46 of 46, which has its own decipherment of 1808. Together 151 of 184.",
+    "verification": [
+      "contemporary decipherment",
+      "key confirms"
+    ],
+    "provenance": "contributed",
     "credits": [
+      {
+        "who": "teamciara",
+        "role": "solution",
+        "date": "2026-12-24",
+        "note": "Decipherments found, key, transcription, reading and translation, with Claude (CC BY 4.0).",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/3666"
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "date": "1808-1809",
+        "note": "The ministry's decipherments, NA 2.01.08 inv. 273, 274 and 281."
+      },
       {
         "who": "dudout",
         "role": "identification",
         "date": "2026-10-27",
         "note": "date of writing 12 Jan 1808; two-part code",
         "source": "email to Daniel Bourdeau, 27 Oct 2026"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "26 words with a proposed value or a proposed one-digit slip",
+        "blocker": "workable",
+        "detail": "Further deciphered letters in this code may be in other volumes of 2.01.08."
+      },
+      {
+        "item": "recours, discours, biens, rapport, Seulement",
+        "blocker": "no-key-material",
+        "detail": "Ending supplied after the dash, or one letter too many in the key spelling."
+      },
+      {
+        "item": "laissera (621) and group 262",
+        "blocker": "workable",
+        "detail": "A second deciphered use would settle them."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "R1941-letter",
+        "label": "Letter, Düsseldorf, 12 January 1808",
+        "language": "fr",
+        "transcription": "letter_groups.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading_letter.md",
+        "translation": "translation_letter.md",
+        "state": "read in part",
+        "cipher_words": 138,
+        "holes": 33,
+        "read_share": 0.761,
+        "summary": "People say nothing can be got from the new Government of Berg or its minister Agar without going to the Emperor; an earlier mission for the Prince Primate about the Rhine; Agar has begun a dispute over Prussian church property on Dutch ground.",
+        "reading_review": {
+          "grade": "B",
+          "by": "Issue review of #3666 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-25",
+          "note": "Read in full: connected French. The marked words fit the sense but are proposals. The word count was repeated and scan 81 compared; scan 82 not opened."
+        }
+      },
+      {
+        "doc": "R1941-annex",
+        "label": "Annex, Düsseldorf, 15 January 1808",
+        "language": "fr",
+        "transcription": "annex_groups.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading_annex.md",
+        "translation": "translation_annex.md",
+        "state": "read",
+        "cipher_words": 46,
+        "holes": 0,
+        "read_share": 1.0,
+        "note": "The ministry's decipherment of 1808 gives the text.",
+        "summary": "The Government means to use the suspension of the treaty against the King; the informant has it from Rappart.",
+        "reading_review": {
+          "grade": "A",
+          "by": "Issue review of #3666 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-25",
+          "note": "Compared word for word with the decipherment of 1808 on scan 87 right: the same."
+        }
       }
     ]
   }
