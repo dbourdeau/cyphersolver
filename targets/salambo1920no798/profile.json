@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "target": "salambo1920no798",
+  "title": "Viktor Kopp to Georgy Chicherin, SALAMBO radiogram 798 of 20 December 1920 (indicator 93809, Catalogue 6721)",
+  "documents": [
+    {
+      "id": "6721",
+      "read": "not read",
+      "date": "1920-12-20",
+      "year": 1920,
+      "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 6, PDF pp. 27-28 (fols. 628-629), Torun 5367",
+      "country": "Soviet Russia",
+      "route": "Viktor Kopp (Berlin) -> Georgy Chicherin (Moscow)",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian in Latin transliteration",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear routing preamble survives; Sheet III missing."
+      },
+      "length": {
+        "tokens": 729,
+        "distinct": 26,
+        "unit": "letters",
+        "measured": true,
+        "file": "ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=27",
+        "image_quality": "good",
+        "notes": "Transcribed Sheets I-II (726 received letters + 3 masked '?' slots in short groups qdt/iohi = 729/809 cells; Sheet III absent)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Single 24-column irregular columnar transposition of Latin-transliterated Russian (SALAMBO Key 93, indicator 93809, 809 declared cells, 729 surviving).",
+    "symbol_kind": "letters",
+    "distinct_symbols": 26,
+    "key_order": "not applicable",
+    "word_division": "none",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "Checked Catalogue #6721, origin/main targets/, and open/closed GitHub PRs on 25 December 2026 (PRIOR_ART.md)."
+    },
+    "inputs": [
+      "images",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed cryptanalysis; AI agent transcribed Sheets I-II from WBH PDF part 6, applied unchanged frozen SALAMBO Key 93 (targets/kopp1920no667/key.json), and ran the 5,000-trial non-circular Russian bigram control.",
+    "models": [
+      "Gemini"
+    ],
+    "tools": [
+      "docs/_replay.py",
+      "targets/salambo1920no798/control.py"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25"
+  },
+  "solution": [
+    {
+      "date": "2026-12-25",
+      "kind": "transcription",
+      "what": "Transcribed Sheets I-II of Torun 5367 (CAW-WBH I.301.8.660 part 6, PDF pp. 27-28; 729/809 cells surviving).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "sibling key",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Applied unchanged frozen 24-column SALAMBO Key 93 (targets/kopp1920no667/key.json) to the 809-cell grid.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Verified non-circular 5,000-trial random 24-column permutation control (observed 0.46242 vs null 0.35488 +/- 0.01943, z = +5.54, 0/5000 ties) and _replay.py --check.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "recovered",
+    "first_break": false,
+    "method": "read with known key",
+    "method_basis": "Applied unchanged frozen SALAMBO Key 93 (targets/kopp1920no667/key.json) to the truncated 729/809-cell intercept.",
+    "key_file": "key.json",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 0.0,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "verification": [
+      "statistical test"
+    ],
+    "validation": {
+      "date": "2026-12-25",
+      "model": "General Russian Latin-transliteration bigram control (control.py)",
+      "file": "decryption.txt",
+      "tokens": 726,
+      "types": 26,
+      "tokens_per_type": 27.923,
+      "score": 0.46242,
+      "nulls": {
+        "random_key": {
+          "n": 5000,
+          "mean": 0.35488,
+          "sd": 0.01943,
+          "z": 5.54,
+          "p": 0.0
+        }
+      },
+      "verdict": "pass",
+      "notes": "5,000-trial non-circular random 24-column permutation control on unchanged frozen Key 93: z = +5.54, 0/5000 ties."
+    },
+    "texts": [
+      {
+        "doc": "6721",
+        "label": "Kopp to Chicherin, SALAMBO radiogram 798 (20 December 1920)",
+        "state": "decoded, not read",
+        "summary": "Truncated 729/809-cell witness (Sheet III absent) confirms unchanged frozen 24-column SALAMBO Key 93 at z=+5.54 (0/5000 ties) with isolated Russian fragments (amerik, penskix, zakon, zssedan, stop)."
+      }
+    ],
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-25",
+        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini)."
+      }
+    ]
+  }
+}
