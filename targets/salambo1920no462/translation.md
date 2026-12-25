@@ -1,0 +1,3 @@
+# Partial Translation — SALAMBO radiogram 462, 10 November 1920 (Cat. 6896)
+
+Because only 335 of the 593 declared cells (67 five-letter groups, filling 14 of 25 columns) survive on the truncated Toruń/Nauen intercept (`I.301.8.660/7` p. 21), a continuous sentence-level translation cannot be given. Surviving column blocks across the 25-column SALAMBO Key 79 grid clearly preserve Russian diplomatic/purchasing vocabulary: *telegram* (`xteleg[r]a`, `tel[e]gr[a]m`), *received* (`poluch[e]n`), *if* (`esli`), *stop* (`stop`), *to purchase* (`zakupi[t]q`), *thousand* (`tysiac[h]`), *to buy* (`kupitq`), and *awaiting* (`ojid[a]`).
