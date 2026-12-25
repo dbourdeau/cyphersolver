@@ -1,17 +1,18 @@
-"""Replay adapter for hopken1742_code3_bundle3 (Catalogue #2244, R0003637: 00231, 00236, 00240, 00244).
+"""Replay adapter for hopken1740_code3/addendum_2026-12-25_R0003637_00231-00244.
 
-Reads key.tsv (byte-identical to targets/hopken1740_code3/key.tsv), transcription_*.txt,
-and parses reading.md directly (no hardcoded readings table).
+Reads ../key.tsv (targets/hopken1740_code3/key.tsv, unchanged), transcription_*.txt,
+and parses reading.md directly.
 """
 import pathlib
 import re
 
 HERE = pathlib.Path(__file__).resolve().parent
+KEY_FILE = HERE.parent / "key.tsv"
 SPREADS = ["00231", "00236", "00240", "00244"]
 DIVIDED = False
 POLYPHONY = {}
 SOURCES = {
-    "key": "key.tsv",
+    "key": "../key.tsv",
     "transcription": "transcription_00231.txt, transcription_00236.txt, transcription_00240.txt, transcription_00244.txt",
     "reading": "reading.md",
 }
@@ -19,7 +20,7 @@ SOURCES = {
 
 def _load_key():
     key = {}
-    for line in (HERE / "key.tsv").read_text(encoding="utf-8").splitlines():
+    for line in KEY_FILE.read_text(encoding="utf-8").splitlines():
         if not line.strip() or line.startswith("#") or line.startswith("code\t"):
             continue
         parts = line.split("\t")
@@ -52,6 +53,7 @@ def reading():
         assert m, f"Missing section ## Spread {sec_id} in reading.md"
         body = m.group(1).strip()
         body = re.sub(r"⟨[^⟩]*⟩", " ", body)
+        body = re.sub(r"\[\d{4}:\s*\?\]", "[..]", body)
         body = re.sub(r"\[\d{4}:\s*([^\]]+)\]", r"[\1]", body)
         out[sec_id] = re.sub(r"\s+", " ", body).strip()
     return out

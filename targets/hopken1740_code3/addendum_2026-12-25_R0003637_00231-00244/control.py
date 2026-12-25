@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Non-circular 5,000-trial Swedish character-ngram control for hopken1742_code3_bundle3.
+"""Non-circular 5,000-trial Swedish character-ngram control for hopken1740_code3/addendum_2026-12-25_R0003637_00231-00244.
 
 Loads the repository Swedish lexicon (lang/lexicons/sv.json.gz) deterministically
 via CYPHERSOLVER_REPO, relative repo root, or `git show origin/main:lang/lexicons/sv.json.gz`.
@@ -88,7 +88,7 @@ def main():
     bi_log, tri_log, bi_def, tri_def = _build_ngram_model(lex)
 
     key = {}
-    for line in (HERE / "key.tsv").read_text(encoding="utf-8").splitlines()[1:]:
+    for line in (HERE.parent / "key.tsv").read_text(encoding="utf-8").splitlines()[1:]:
         parts = line.split("\t")
         if len(parts) >= 2 and parts[0].strip().isdigit():
             key[parts[0].strip()] = _norm_sv(parts[1].strip())
