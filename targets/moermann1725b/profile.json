@@ -160,13 +160,13 @@
   },
   "nomenclator": {
    "present": true,
-   "entries": 335,
+   "entries": 336,
    "kinds": [
     "syllables",
     "common words",
     "names"
    ],
-   "unread_groups": 17
+   "unread_groups": 16
   },
   "nulls": {
    "present": "unknown"
@@ -174,12 +174,12 @@
   "key_order": "alphabetical",
   "word_division": "none",
   "sibling_key": "moermann1725 (used), moermann1720b, mirandola1723, moermann1720 and moermann1723 (same code)",
-  "notes": "entries counts key.tsv: 300 values of moermann1725, 35 new. A lying knot in the numbers is an 8. distinct_symbols counts the four drafts."
+  "notes": "entries counts key.tsv: 300 values of moermann1725, 36 new. A lying knot in the numbers is an 8. distinct_symbols counts the four drafts."
  },
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "Words written above the numbers in two other letters of the same volume (images 048-050 and 129-131); none seen on the four drafts.",
+   "where": "Words written above the numbers in two other letters of the same volume (images 048-050 and 129-131); none seen on the four drafts. For the update after the tests: words written above the numbers in Wien 156 (torring1726).",
    "found": "before attempt",
    "used": true
   },
@@ -194,7 +194,8 @@
    "verification/tools/lire.py",
    "verification/tools/mesurer.py",
    "verification/tools/mesure3.py",
-   "verification/tools/batir.py"
+   "verification/tools/batir.py",
+   "verification/tools/relire156.py"
   ],
   "models": [
    "claude-opus-5-6"
@@ -248,8 +249,17 @@
    "technique": [
     "contextual inference"
    ],
-   "what": "Four whole drafts: 835 cipher words, 705 sure, 99 probable, 6 supplied, 25 open.",
+   "what": "Four whole drafts, first reading: 835 cipher words, 704 sure, 100 probable, 6 supplied, 25 open.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "After the tests: values guessed from the context found written above the numbers in Wien 156 (torring1726): 180, 188, 413, 456, 523, 672, 673, 880, 1152. 785 {ministerio} from a blurred word, kept as probable. Now 763 sure, 42 probable, 6 supplied, 24 open. Frozen key and scores unchanged.",
+   "result": "worked"
   },
   {
    "date": "2026-12-25",
@@ -262,7 +272,7 @@
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "300 of 335 values from moermann1725 and its sources; 22 new from words written above the numbers; 13 new from the context.",
+  "method_basis": "300 of 336 values from moermann1725 and its sources; 22 new from words written above the numbers here; 6 guessed from the context, then found written above the numbers in Wien 156 (torring1726); 8 still from the context, two of them (485, 785) with a blurred word above in Wien 156.",
   "first_break": false,
   "key_evidence": "The frozen key agrees with 554 of 580 and 400 of 403 words and syllables written above the numbers (best shuffled keys 0.093 and 0.042). It scores -2.711 on 123 pairs of numbers without decipherment in German (best of 200 shuffled keys -3.023) and -2.692 on 74 pairs in French (-3.184). The values from context have no such evidence.",
   "contribution": [
@@ -275,9 +285,9 @@
   ],
   "provenance": "contributed",
   "codes_open": {
-   "open": 17,
+   "open": 16,
    "total": 352,
-   "tokens_open": 25
+   "tokens_open": 24
   },
   "credits": [
    {
@@ -289,18 +299,23 @@
    {
     "who": "contemporary",
     "role": "key or decipherment used",
-    "date": "1725",
-    "note": "words above the numbers in the letters of August and October 1725"
+    "date": "1725-1726",
+    "note": "words above the numbers in the letters of August and October 1725 and in the letters of Wien 156"
    }
   ],
   "gaps": [
    {
-    "item": "values given from the context (Engelland, Pottschafter, Ihro Churf. Drl., Churfürst, Befelch ...)",
+    "item": "values still given from the context (Befelch, Churfürst, durchleichtig, französisch, General, gnedigst, freind ...)",
     "blocker": "workable",
     "detail": "letters with words above the numbers may confirm them"
    },
    {
-    "item": "381, 386, 405, 462, 563, 608, 653, 678, 680, 772, 785, 787, 827, 828, 1065, and 4 and 9",
+    "item": "785 and 857: a blurred word and two readings that conflict",
+    "blocker": "workable",
+    "detail": "larger images of Wien 156 and other letters with words above the numbers may settle them"
+   },
+   {
+    "item": "381, 386, 405, 462, 563, 608, 653, 678, 680, 772, 787, 827, 828, 1065, and 4 and 9",
     "blocker": "open-codes"
    },
    {
@@ -331,8 +346,8 @@
     "summary": "The English minister Saint-Saphorin on the succession of the Emperor, on the renunciation of the archduchesses and on whether the Electoral Prince would accept Don Carlos as King of the Roman Empire. Words in braces rest on context.",
     "cipher_markup": "**",
     "cipher_words": 130,
-    "holes": 13,
-    "read_share": 0.9,
+    "holes": 8,
+    "read_share": 0.938,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. reading_review is left to the reviewer."
    },
    {
@@ -344,11 +359,11 @@
     "state": "read in part",
     "reading": "reading/wien154-1aug1725.md",
     "translation": "reading/wien154-1aug1725_en.md",
-    "summary": "The English minister on the peace with Spain: Don Carlos and the eldest archduchess, the Spanish {ambassador} and Sinzendorff, secret articles, two million thalers, Gibraltar and Mahon. Words in braces rest on context.",
+    "summary": "The English minister on the peace with Spain: Don Carlos and the eldest archduchess, the Spanish ambassador and Sinzendorff, secret articles, two million thalers, Gibraltar and Mahon. Words in braces rest on context.",
     "cipher_markup": "**",
     "cipher_words": 332,
-    "holes": 57,
-    "read_share": 0.828,
+    "holes": 28,
+    "read_share": 0.915,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. reading_review is left to the reviewer."
    },
    {
@@ -360,11 +375,11 @@
     "state": "read in part",
     "reading": "reading/wien154-aug1725-malknecht.md",
     "translation": "reading/wien154-aug1725-malknecht_en.md",
-    "summary": "What if the Emperor dies: whether Austria is a fief for women, a dismembering of the Austrian lands, the four votes of Bavaria and the Palatinate for a King of the Romans, Prussia as the {pivot} of the Empire. Words in braces rest on context.",
+    "summary": "What if the Emperor dies: whether Austria is a fief for women, a dismembering of the Austrian lands, the four votes of Bavaria and the Palatinate for a King of the Romans, Prussia as the pivot of the Empire. Words in braces rest on context.",
     "cipher_markup": "**",
     "cipher_words": 207,
-    "holes": 38,
-    "read_share": 0.816,
+    "holes": 24,
+    "read_share": 0.884,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. reading_review is left to the reviewer."
    },
    {
@@ -376,11 +391,11 @@
     "state": "read in part",
     "reading": "reading/wien154-3nov1725.md",
     "translation": "reading/wien154-3nov1725_en.md",
-    "summary": "Has the Elector Palatine agreed to join the peace with Spain? Talks with his envoy in Vienna, letters of {Baron} Kageneck and of the Emperor to Saxony. Words in braces rest on context.",
+    "summary": "Has the Elector Palatine agreed to join the peace with Spain? Talks with his envoy in Vienna, letters of Baron Kageneck and of the Emperor to Saxony. Words in braces rest on context.",
     "cipher_markup": "**",
     "cipher_words": 166,
-    "holes": 22,
-    "read_share": 0.867,
+    "holes": 12,
+    "read_share": 0.927,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. reading_review is left to the reviewer."
    }
   ],

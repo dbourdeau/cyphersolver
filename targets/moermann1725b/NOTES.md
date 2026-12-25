@@ -1,10 +1,10 @@
 # Vienna, June-November 1725 (BayHStA, Gesandtschaft Wien 154): four Bavarian drafts read in part with the key of `moermann1725`
 
-Status: **read in part**. The key frozen in `targets/moermann1725` was tested on this volume before anything was read. It passes on German pages without decipherment (-2.711 on 123 pairs, best of 200 shuffled keys -3.023) and on a French draft without decipherment (-2.692 on 74 pairs, best shuffled key -3.184). It agrees with **554 of 580** words and syllables written above the numbers in a German rescript and with **400 of 403** in a French letter. The four drafts give 835 cipher words: 705 sure, 99 resting on a value given from the context, 6 supplied, 25 open.
+Status: **read in part**. The key frozen in `targets/moermann1725` was tested on this volume before anything was read. It passes on German pages without decipherment (-2.711 on 123 pairs, best of 200 shuffled keys -3.023) and on a French draft without decipherment (-2.692 on 74 pairs, best shuffled key -3.184). It agrees with **554 of 580** words and syllables written above the numbers in a German rescript and with **400 of 403** in a French letter. The four drafts give 835 cipher words: 763 sure, 42 probable, 6 supplied, 24 open. Before the update of 25 December 2026, which came after the tests, the sure words were 704.
 
 **The French is in the same code.** With a French model the frozen key passes; with a German one it fails. The French letter with words above its numbers settles it: the same numbers stand for the same syllables in both languages.
 
-Contributed by Brice Dudout, with Claude agents. No person has checked the copies against the images. This folder depends on `moermann1725` (PR #3965), and through it on `moermann1720b` (PR #3960) and `mirandola1723` (PR #3366).
+Contributed by Brice Dudout, with Claude agents. No person has checked the copies against the images. This folder depends on `moermann1725` (PR #3965), and through it on `moermann1720b` (PR #3960) and `mirandola1723` (PR #3366). The update rests on words written above the numbers in Wien 156, in `torring1726` (PR #3991).
 
 ## Document
 
@@ -26,9 +26,23 @@ Bayerisches Hauptstaatsarchiv (BayHStA), München, Gesandtschaft Wien 154 (1725,
 These are reports and rumours passed on by Mörmann, not established facts.
 
 - **16 June.** The English minister Saint-Saphorin (named in cipher) sounds out the Bavarian envoy. If Bavaria and Prussia recognise the succession in the Emperor's hereditary lands, others will. The late Prince of Salm had told him of the renunciation made in Joseph I's family; is it valid, if nothing was known of it? Would the Electoral Prince one day accept Don Carlos as King of the Roman Empire? Mörmann gives an "indifferent answer".
-- **1 August.** The same minister on the peace made with Spain. The marriage of the eldest archduchess to Don Carlos had been promised by word of mouth only. When Spain asked for it in writing, the Spanish {ambassador} threatened to leave the next day; a long conference with Sinzendorff followed. Mörmann suspects an "equivocation" in the paper. The secret articles are said to concern a defensive {alliance} and the guardianship of Don Carlos, and two million thalers from Spain. {England} was never asked for Gibraltar and Mahon at Cambrai, he says. Craon was made a prince "because of his wife".
-- **To Malknecht, in French.** What if the Emperor dies? The King of {England} is said to hold that Austria is not a fief for women. The {Lutherans} and {Reformed} may want its lands dismembered. Bavaria and the Palatinate have {four} votes for electing a King of the Romans. Mörmann advises putting off an answer to Sinzendorff.
-- **3 November.** Has the Elector Palatine already agreed to join the peace? Mörmann questions his envoy, who opens a letter of {Baron} Kageneck before him, and wonders whether all this is "grimaces". The courier with the Spanish ratification arrived after the envoy had left.
+- **1 August.** The same minister on the peace made with Spain. The marriage of the eldest archduchess to Don Carlos had been promised by word of mouth only. When Spain asked for it in writing, the Spanish ambassador threatened to leave the next day; a long conference with Sinzendorff followed. Mörmann suspects an "equivocation" in the paper. The secret articles are said to concern a defensive {alliance} and the guardianship of Don Carlos, and two million thalers from Spain. England was never asked for Gibraltar and Mahon at Cambrai, he says. Craon was made a prince "because of his wife".
+- **To Malknecht, in French.** What if the Emperor dies? The King of England is said to hold that Austria is not a fief for women. The {Lutherans} and {Reformed} may want its lands dismembered. Bavaria and the Palatinate have {four} votes for electing a King of the Romans. Mörmann advises putting off an answer to Sinzendorff.
+- **3 November.** Has the Elector Palatine already agreed to join the peace? Mörmann questions his envoy, who opens a letter of Baron Kageneck before him, and wonders whether all this is "grimaces". The courier with the Spanish ratification arrived after the envoy had left.
+
+## Update after the tests: the glosses of Wien 156
+
+Letters from Munich to Mörmann in Gesandtschaft Wien 156 (`torring1726`, PR #3991) carry the decipherment of the time above the same numbers. Values guessed here from the context were found written there. **This came after the tests below: frozen key, copies, scores and hashes are unchanged, and no test was run again.** The key as it was is in `verification/key-before-wien156.tsv`. `GEL-3.txt` gives the hashes of the first key, decryptions and readings, not of the updated ones.
+
+- **From the context (D) to written at the time, and used in the drafts:** 180 *pi*, 188 *qu*, 413 *Baron*, 456 *Cölln*, 523 *Engelland*, 672 *Ihro Churf. Drl.*, 673 *Ihro Drl.*, 880 *Pottschafter*, 1152 *Unertl*. That makes 59 cipher words sure instead of probable. 180, 413 and 673 have one place each. Most glosses there are French: they confirm the sense (*Angleterre*, *S.A.E.*, *Ambassad.*), and the German form is ours.
+- **Better attested, no word changes class:** 561, 632 (used here), 170, 521 (not used).
+- **785, open before, is now {ministerio}, probable:** "dem kaiserlich ‹772› {ministerio} nichts zumelden". The word above it in Wien 156 and its figures are blurred, and the two copies do not agree. `torring1726` grades it C; it is D here, so that it does not count as sure.
+- **485 stays probable** for the same reason: "Serenissime" above it, blurred, copies differ.
+- **261 is changed from *an* to *am***, five places. It does not occur in the transcribed pages of Wien 154.
+- **857 is contested:** *obristlieutenant* (`moermann1725`, abbreviated gloss, copies differ) or *grand chambellan* ("Gra: Chamb.", one place). It does not occur here either.
+- Eight more numbers new in `torring1726` (263, 307, 323, 350, 437, 556, 830, 1030) do not occur here and were not added.
+
+**A count corrected.** {Ihro Drl.} in the draft of 16 June is two cipher words; one had been counted as sure. The first count, 705 sure and 99 probable, should have been 704 and 100. `verification/COMPTES.txt` is the first count, left as it was; `verification/COMPTES-WIEN156.txt` is the new one, written by `verification/tools/relire156.py`. With the old key that program gives back the published decryption line for line.
 
 ## Test
 
@@ -55,36 +69,36 @@ Agreement of the two blind copies: 1405 numbers of 1413 and 1414 on the drafts, 
 
 ## Key (`key.tsv`)
 
-335 numbers: the 300 of `moermann1725` and 35 new ones.
+336 numbers: the 300 of `moermann1725` and 36 new ones. The list below is the state at the time of the tests; the update above says what has changed since.
 
 - **Confirmed here by a word written at the time, eight guesses of `moermann1725`:** 37 *l*, 100 *y*, 150 *ho*, 225 *ua*, 265 *ar*, 275 *el*, 752 *leben*, **1082 *Sinzendorff***.
 - **New, from words above the numbers (22):** 68, 76, 80, 85, 88, 116, 155, 177, 185, 187, 268, 333, 351, 623, 661, 712, 754, 800, 1111 in this volume. Three more, 576 *geheim*, 756 *Lehen* and 781 *mein*, were first guessed from the drafts and then found above the numbers in other letters: Wien 136, image 28, and the letter of 30 December 1725 in Wien 153. 756 and 781 are pale and graded C.
-- **New, from the context (13, grade D, no test):** 157, 415, 423, 456, 485, 523, 562, 587, 672, 673, 880, 1021, 1152. `moermann1720` and `moermann1723` had already reached the same sense for 523 *Engelland*, 587 *General* and 673 *Ihro Drl.* on other drafts; that is agreement, not proof.
-- **Changed:** 188 is *qu* (grade D), not *que*: "[188]-at-re voix".
+- **New, from the context (13, grade D, no test):** 157, 415, 423, 456, 485, 523, 562, 587, 672, 673, 880, 1021, 1152. Since then 456, 523, 672, 673, 880 and 1152 have been found written above the numbers in Wien 156. `moermann1720` and `moermann1723` had already reached the same sense for 523 *Engelland*, 587 *General* and 673 *Ihro Drl.* on other drafts; that is agreement, not proof.
+- **Changed:** 188 is *qu*, not *que*: "[188]-at-re voix"; grade D then, since found written in Wien 156.
 
 423 is written *Churfürst* in the key; in the French draft it is given as {S.A.E.}, *Son Altesse Electorale*.
 
-**Open:** 381, 386, 405, 462 (something "of Trier" that Bavaria seeks), 563, 608, 653, 678, 680, 772, 785, 787, 827 (the person of Lorraine whom Louis XV was to marry), 828, and 1065 (a power with an envoy in Vienna; Savoy, Sweden and others are possible). 4 and 9 stand alone in the French draft and are not explained.
+**Open:** 381, 386, 405, 462 (something "of Trier" that Bavaria seeks), 563, 608, 653, 678, 680, 772, 787, 827 (the person of Lorraine whom Louis XV was to marry), 828, and 1065 (a power with an envoy in Vienna; Savoy, Sweden and others are possible). 4 and 9 stand alone in the French draft and are not explained.
 
 518 is *Erzherzog* in the key; "518 und 520 (*Josephine*)" renounced, so the translation has "the Archduchess".
 
 ## Readings
 
-In `reading/`, words in bold are in cipher. Every probable or supplied word is counted as a hole (`verification/COMPTES.txt`):
+In `reading/`, words in bold are in cipher. Every probable or supplied word is counted as a hole (`verification/COMPTES-WIEN156.txt`):
 
 | Draft | Cipher words | Sure | Probable | Supplied | Open | Share sure | With the probable ones |
 |---|---|---|---|---|---|---|---|
-| 16 June | 130 | 117 | 10 | 2 | 1 | 0.900 | 0.976 |
-| 1 August | 332 | 275 | 37 | 2 | 18 | 0.828 | 0.939 |
-| to Malknecht | 207 | 169 | 30 | 2 | 6 | 0.816 | 0.961 |
-| 3 November | 166 | 144 | 22 | 0 | 0 | 0.867 | 1.000 |
-| together | 835 | 705 | 99 | 6 | 25 | 0.844 | 0.962 |
+| 16 June | 130 | 122 | 5 | 2 | 1 | 0.938 | 0.976 |
+| 1 August | 332 | 304 | 9 | 2 | 17 | 0.915 | 0.942 |
+| to Malknecht | 207 | 183 | 16 | 2 | 6 | 0.884 | 0.961 |
+| 3 November | 166 | 154 | 12 | 0 | 0 | 0.927 | 1.000 |
+| together | 835 | 763 | 42 | 6 | 24 | 0.913 | 0.964 |
 
-"Sure" means that every number of the word has a value published or written above it at the time; it does not mean that a person has checked it. German words stand inside the French draft where the code has a word number (*Minister*, *Kaiser*, *Frid*).
+"Sure" means that every number of the word has a value published or written above it at the time, in this volume or another of the same code; it does not mean that a person has checked it. German words stand inside the French draft where the code has a word number (*Minister*, *Kaiser*, *Frid*).
 
 ## Prior work
 
-- In this repository: `mirandola1723`, `moermann1720b`, `moermann1725`, and the pull requests #3366, #3779, #3790, #3960, #3965. Nothing on Wien 154 was found in the files, pull requests or issues.
+- In this repository: `mirandola1723`, `moermann1720b`, `moermann1725`, and the pull requests #3366, #3779, #3790, #3960, #3965, #3991. Nothing on Wien 154 was found in the files, pull requests or issues.
 - Web: two searches (Mörmann with Saint-Saphorin, Don Carlos, Sinzendorff; Mörmann with Malknecht, Törring, the Palatinate) gave only archive finding aids and a list of envoys.
 - **Not consulted:** DECODE, Cryptiana, printed works on the Bavarian legation or on the peace of Vienna.
 
