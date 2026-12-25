@@ -1,10 +1,10 @@
-"""Decode both texts with key.tsv, nothing edited.
+"""Decode the four texts with key.tsv, nothing edited.
 
 A number with a sign, and every number from 180 on, is a word (from the period code book, see key.tsv). Numbers 1-150 without a sign are letters, except
-25 switch numbers. A switch number is written small above the first letter number of a run and sets the shift that is added to the base letter of every
+25 switch numbers. A switch number is written small above the first letter number of a run (1729, 1734: [n] in the transcription) or in the row before it (1725, 1726) and sets the shift that is added to the base letter of every
 following letter number (25-letter alphabet, i = j). Output: number=value; [?] = no value; {+n} = switch, shift n; words in clear are left out.
 
-  python targets/vandermeer1729/decode.py            writes A_ and B_decryption.txt
+  python targets/vandermeer1729/decode.py            writes A_ to D_decryption.txt
   python targets/vandermeer1729/decode.py --check    exits 1 if one of them is not this output
 """
 import csv, pathlib, re, sys
@@ -42,6 +42,9 @@ def decode_groups(text):
             if t[0] == '[':
                 shift = sw[t[1:-1]]
                 yield label, t, 'switch', shift
+            elif t in sw:
+                shift = sw[t]
+                yield label, t, 'switch', shift
             elif t.isdigit() and int(t) < 180:
                 b = let.get(t)
                 yield label, t, 'letter', AL[(AL.index(b) + shift) % 25] if b and shift is not None else None
@@ -64,7 +67,7 @@ def decode(text):
 
 if __name__ == '__main__':
     bad = 0
-    for x in 'AB':
+    for x in 'ABCD':
         f, text = HERE / (x + '_decryption.txt'), decode(x)
         if '--check' in sys.argv:
             ok = f.exists() and f.read_text(encoding='utf-8') == text

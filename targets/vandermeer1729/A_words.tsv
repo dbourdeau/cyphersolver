@@ -1,17 +1,17 @@
 # One line = one cipher word. groups = its numbers (switch numbers left out); key_gives = output of key.tsv, unedited; word = the word as read; read = yes if the key gives all of it.
-# letters_from: 1734 = every letter value comes from the resolution of 1734; 1729 = at least one letter value was settled in the letter of 1729 itself.
+# letters_from: the texts (by year) in which the letter values of the word were settled, as in key.tsv. count.py works out which of them another text bears out.
 n	groups	key_gives	word	read	letters_from	note
 1	:343	het	het	yes		
-2	4 107 102 84 81 144 118	separat	separat	yes	1729	
+2	4 107 102 84 81 144 118	separat	separat	yes	1729 1734	
 3	734	articul	articul	yes		
-4	^662 140 131	concernerende	concernerende	yes	1729	
+4	^662 140 131	concernerende	concernerende	yes	1729 1734	
 5	^926	de	de	yes		
-6	20 130 2 100 99 118 99 68	abolitie	abolitie	yes	1729	
+6	20 130 2 100 99 118 99 68	abolitie	abolitie	yes	1729 1734	
 7	|12	van de	van de	yes		
 8	~182	geoctroyeerde Compagnie in de Oostenrijxe Nederlanden	geoctroyeerde Compagnie in de Oostenrijxe Nederlanden	yes		
 9	|607	versorgen	[welck]	no		the figures are clear on the image, but with the stroke through the second figure the book gives "versorgen", which does not fit; with the stroke through the last figure (607 there is on scan 39) it is "welck". Probably the wrong figure was struck.
 10	70 51	is	is	yes	1734	
-11	26 90	in	in	yes	1729	
+11	26 90	in	in	yes	1729 1734	
 12	\940	Vranckrijck	Vranckrijck	yes		
 13	v476	en	en	yes		
 14	d557	oock	oock	yes		
@@ -27,11 +27,11 @@ n	groups	key_gives	word	read	letters_from	note
 24	:2	geven	geven	yes		
 25	291	aen den	aen den	yes		
 26	:920	Keijser	Keijser	yes		
-27	77 110 112	als	als	yes	1729	
-28	117 2 146 45	niet	niet	yes	1729	
+27	77 110 112	als	als	yes	1729 1734	
+28	117 2 146 45	niet	niet	yes	1729 1734	
 29	d795 ^927	over een komende	overeenkomende	yes		
 30	-481	met de	met de	yes		
-31	44 60 22 3 80 81 42 4 21 71 19 49	preliminagre	preliminaire	no	1729	the word is certain, but 71 gives g where i is needed; 71 is clear on the image and its value is fixed by three places of 1734. Slip of the writer.
+31	44 60 22 3 80 81 42 4 21 71 19 49	preliminagre	preliminaire	no	1729 1734	the word is certain, but 71 gives g where i is needed; 71 is clear on the image and its value is fixed by three places of 1734. Slip of the writer.
 32	735	articulen	articulen	yes		
 33	\427	waerom	waerom	yes		
 34	^144	best	best	yes		

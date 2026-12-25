@@ -1,5 +1,5 @@
 # One line = one cipher word. groups = its numbers (switch numbers left out); key_gives = output of key.tsv, unedited; word = the word as read; read = yes if the key gives all of it.
-# letters_from: 1734 = every letter value comes from the resolution of 1734; 1729 = at least one letter value was settled in the letter of 1729 itself.
+# letters_from: the texts (by year) in which the letter values of the word were settled, as in key.tsv. count.py works out which of them another text bears out.
 n	groups	key_gives	word	read	letters_from	note
 1	285	aen	aen	yes		
 2	:307	hem	hem	yes		
@@ -36,7 +36,7 @@ n	groups	key_gives	word	read	letters_from	note
 33	d794	over een	over een	yes		
 34	214	accommodement	accommodement	yes		
 35	-478	met	met	yes		
-36	2 80 46 44 51 84 116 73 36 52 117 55 53	aangenaemheyd	aangenaemheyd	yes	1734	
+36	2 80 46 44 51 84 116 73 36 52 117 55 53	aangenaemheyt	aangenaemheyt	yes	1726 1734	
 37	/35	gesien	gesien	yes		
 38	:245	hebben	hebben	yes		
 39	\204	uijt	uijt	yes		
@@ -75,7 +75,7 @@ n	groups	key_gives	word	read	letters_from	note
 72	/349	staet	staet	yes		
 73	v478	en	en	yes		
 74	^917	dat	dat	yes		
-75	:182	haer Ho:Mo:	haer Ho:Mo:	yes		
+75	:182	haer Ho: Mo:	haer Ho: Mo:	yes		
 76	/637	te	te	yes		
 77	-418	meerder	meerder	yes		
 78	/262	souden	souden	yes		
