@@ -1,6 +1,8 @@
 # Wellcome MS.563 (Giuseppe de Mogliettis), last leaf: a book list with its vowels in cipher
 
-Status: read in part (9 of 14 cipher words read with nothing supplied, 64%). The key is complete (five vowel signs);
+Status: read in part (9 of 14 cipher words read with no letter supplied, 64%; four of the nine, Macrobius, de, occulta and
+Philosophia, rest on stroke counts marked "?" and chosen by the sense, see Transcription doubts, so only five read from
+clear counts). The key is complete (five vowel signs; u = five strokes rests on one "?" sign, occulta, and on the order a e i o u);
 the five holes are words whose clear consonants or crowded strokes cannot be made out on the online image at full
 size (5649 x 7149 px), so every gap is blocked as illegible.
 
