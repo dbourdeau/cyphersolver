@@ -1,0 +1,187 @@
+{
+ "schema_version": 1,
+ "target": "jahring1796",
+ "title": "Unsigned cipher note among the letters of Hofrat Jähring, Darmstadt, 1796 (HStAD D 4 Nr. 487/5)",
+ "documents": [
+  {
+   "id": "img003r",
+   "shelfmark": "HStAD D 4 Nr. 487/5, image 003, right page",
+   "date": "July 1796 (date of the bundle as given; not on the sheet)",
+   "year": 1796,
+   "country": "Germany",
+   "route": "unknown",
+   "language": "German",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None seen on the image",
+    "partial": false
+   },
+   "length": {
+    "tokens": 420,
+    "distinct": 28,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "fair",
+    "notes": "Two separate copies by two model agents without the hypothesis (422 of 431 signs agree, 0.979), settled on the image by a third agent that knew it. Screen captures of the archive viewer, not the full scan."
+   },
+   "read": "read in part"
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "homophonic"
+  ],
+  "summary": "Each letter moved one place forward in an alphabet without j; the vowels also have figures (3 a, 5 u, 6 e, 7 o, 9 i); a stroke doubles the letter; a large 0 and a cross stand after words.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 28,
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "alphabetical",
+  "word_division": "partial",
+  "notes": "The note itself proposes the sign 4 as a further variation.",
+  "diacritics": {
+   "used": true,
+   "note": "A stroke over a sign doubles the letter."
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found (repository, pull requests, issues, two web searches); DECODE not consulted",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "tools": [
+   "Python scripts in verification/scripts"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-25",
+  "human_role": "Brice Dudout supplied the captures and set the rules; a one-letter shift was given as a hypothesis with the task. AI agents transcribed, fitted, measured and read.",
+  "models": [
+   "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "literature search",
+   "what": "Shelfmark and its core in the repository, pull requests and issues; two web searches: nothing on this note.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Two separate copies, 0.979 agreement, settled on the image and frozen.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "hypothesis",
+   "what": "Key of jahring1792 (constantinopolitanus; Porta, Vigenère, Beaufort, variant) on lines 1-7: no German.",
+   "result": "failed",
+   "technique": [
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "solver",
+   "what": "Shift of one letter with free figures, and a free one-to-one substitution from 300 random starts, both on lines 1-7: the same key. A first protocol with a many-to-one search collapsed and was replaced before the measurement.",
+   "result": "worked",
+   "technique": [
+    "hill climbing",
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "what": "Frozen key on lines 8-15 (213 signs), once: 0.910 of letters against 0.305 for the best of 200 shuffled keys; word-list cover 0.662 against 0.272. Frozen locally only.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "what": "91 words: 73 sure, 16 probable, 1 restored, 1 not resolved.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Shift of one letter fitted on lines 1-7 by program, frozen, measured on lines 8-15; 3 and 5 set afterwards by sense.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.802,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md: 73 sure of 91 words",
+  "verification": [
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-25",
+   "verdict": "pass",
+   "file": "verification/MESURE_v2.txt",
+   "notes": "Frozen locally, not registered; the reference was written by an agent that knew the hypothesis. See NOTES.md."
+  },
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "L12 abbreviation, L04 blotted sign, c or e in L01 and L06",
+    "blocker": "illegible",
+    "detail": "Seen only on screen captures; the full-size scan was not used."
+   },
+   {
+    "item": "L13: which letters are cited, and whether 4 stands for n or m",
+    "blocker": "too-short"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "img003r",
+    "label": "Cipher note, image 003, right page",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "de",
+    "state": "read in part",
+    "read_share": 0.802,
+    "summary": "The writer is not afraid that the mother will give the matter up, weighs a journey, its costs and the danger for the succession, asks for help for a short time so as to be able to pay, and proposes the sign 4 as a variation in the cipher."
+   }
+  ],
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher with solution",
+    "note": "Brice Dudout, with Claude Opus 5.6 agents: transcription, key, test, reading",
+    "date": "2026-12-25"
+   }
+  ],
+  "provenance": "contributed"
+ }
+}
