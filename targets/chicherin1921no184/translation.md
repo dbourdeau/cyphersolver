@@ -1,0 +1,3 @@
+# English Translation: Georgy Chicherin to Yuri Lutovinov for Fedorovsky, Moscow to Berlin, 9 May 1921: SWET Radiogram Nr 184 (Narkomtrud Nr 606) ordering liquidation of the technical-immigration commission and temporary suspension of immigration (CAW-WBH I.301.8.660/4 p. 99, catalogue 9103)
+
+For "Fedorovsky" from "Narkomtrud" [People's Commissariat of Labour]: it has been decided to liquidate the commission and temporarily suspend immigration. You were informed of this by letter of the twenty-seventh of April. Until receipt of a written estimate from you for the liquidation, credit cannot be transferred. The terms of Brock / "Eckardt" are unacceptable. Nr six hundred six.

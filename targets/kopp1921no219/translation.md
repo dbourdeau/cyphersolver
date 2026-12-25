@@ -1,0 +1,3 @@
+# English Translation: Viktor Kopp (Fedorovsky) to Georgy Chicherin for Narkomtrud Anikst, Berlin to Moscow, 12 April 1921: SWET Radiogram Nr 219 (internal Nr 189) announcing departure of 135 workers and families from Stettin to Reval with engineer Lozeelich and interpreter Dyskin (CAW-WBH I.301.8.660/4 p. 50, catalogue 9087)
+
+Narkomtrud [People's Commissariat of Labour], to Anikst. Tomorrow a transport of workers with families of engineer Lozeelich departs from Stettin for Reval accompanied by interpreter [Dolmetscher] Dyskin, one hundred thirty-five persons in total. I request that measures be taken to meet them. Number one hundred eighty-nine, April twelfth. Fedorovsky.

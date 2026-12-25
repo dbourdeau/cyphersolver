@@ -8,7 +8,7 @@ Only, 56 [Bezzi] and you look around so as to have, as soon as it is needed, som
 
 ## 11059: to Vincenzo Brusco Onnis, [London], 28 [June 1864]
 
-At your request I sent you the formula: **the seventh** [vol...] — [...] — [...]. Then the young friend brought you, unless he forgot, the confirmation that I was waiting for the dispatch, to be made right after the **meeting of Monday**. Nothing. [..] and besides, the **dangers**, **in Switz[erland]** too, have grown. [..] So I wait for a **tel[egram]**. And if by chance you have not received the formula, change it to: **paid**. And let it be to **Tivoli**, which you know about.
+At your request I sent you the formula: **the seventh vol[ume] arrived** — [...]. Then the young friend brought you, unless he forgot, the confirmation that I was waiting for the dispatch, to be made right after the **meeting of Monday**. Nothing. [..] and besides, the **dangers**, **in Switz[erland]** too, have grown. [..] So I wait for a **tel[egram]**. And if by chance you have not received the formula, change it to: **paid**. And let it be to **Tivoli**, which you know about.
 
 ## 11060: to Vincenzo Brusco Onnis, [London], 31 October [1864]
 
@@ -20,7 +20,7 @@ Have the note marked 32. delivered to **Zugni**, and the one marked 2. to **Bone
 
 ## 11061: to Maurizio Quadrio, [London], 28 November [1864]
 
-[..] If **Mosto** (Brusco's key) made up his mind, he would at least need to appear at the head of a *new* group of those inside [..] But I see, I repeat (since my plan, aimed only at dragging the two into quarrels over the **distr[icts]**, does not seem possible), no other possible thing than a **surpr[ise]**: a **steam[er]** in **Av[...]** or **Brindisi**. In **Rav[enna]**, from what [#] writes to me, they seem to have understood [#] not as a **surpr[ise]**, and they say they have one that lacks [#]. They have 150 [Garibaldi] **vol[unteers]**. Perhaps, if **Mot[...]** (a person, not identified) went there himself, he could make use of it.
+[..] If **Mosto** (Brusco's key) made up his mind, he would at least need to appear at the head of a *new* group of those inside [..] But I see, I repeat (since my plan, aimed only at dragging the two into quarrels over the **distr[icts]**, does not seem possible), no other possible thing than a **surpr[ise]**: a **steam[er]** in **Av[...]** or **Brindisi**. In **Rav[enna]**, from what **Bon[net]** writes to me, they seem to have understood a **st[eamer]**, not for a **surpr[ise]**, and they say they have one that lacks a **crew**. They have 150 [Garibaldi] **vol[unteers]**. Perhaps, if **Mot[...]** (a person, not identified) went there himself, he could make use of it.
 
 ## 11063: to Vincenzo Brusco Onnis, [Lugano], 3 November [1868]
 
@@ -28,11 +28,11 @@ Anyway, the operation I suggested on the **distr[icts]** seems important to me [
 
 ## vmmcccxcv: to Ergisto Bezzi, [London], 10 June [1864] (decoded, not read)
 
-[..] For this purpose remind Ben[edetto] (Brusco's key) of **Bonnet**, and [#] and [#]. If I hear from you that at least part of 18 has been **brought in** (introd[otto]), **I will come** at once. Until then, what is the use? **Galic[ian]** affairs are going on very well. And it is likely that in [#] 30 can take place.
+[..] For this purpose remind Ben[edetto] (Brusco's key) of **Bonnet**, and **Zugni** and [#]. If I hear from you that at least part of 18 has been **brought in** (introd[otto]), **I will come** at once. Until then, what is the use? **Galic[ian]** affairs are going on very well. And it is likely that in **July** 30 can take place.
 
 ## vmmdccxcix: to Vincenzo Brusco Onnis, [London], 10 May [1865]
 
-Have you, or can you get, a workman in the **arms factory** that is in **Val Trompia**, or in any other in the zone we want? We should need to know whether there is still a certain number of **carbin[es]**, where, of what **calibr[e]**, and every other possible detail. The same should be done about other depots; then prepare suitable **ammun[ition]**, and at a given moment surprise [#] [#]. There are, along the frontier, good heads of the **Nat[ional] Guard** who would give, or would let us take. Someone not under suspicion should make the round of them.
+Have you, or can you get, a workman in the **arms factory** that is in **Val Trompia**, or in any other in the zone we want? We should need to know whether there is still a certain number of **carbin[es]**, where, of what **calibr[e]**, and every other possible detail. The same should be done about other depots; then prepare suitable **ammun[ition]**, and at a given moment surprise, **arm**, **enter**. There are, along the frontier, good heads of the **Nat[ional] Guard** who would give, or would let us take. Someone not under suspicion should make the round of them.
 
 ## vmmmdcclxxx: to Vincenzo Brusco Onnis, [London], 24 August [1868]
 
@@ -47,3 +47,7 @@ On a word of hope and promise from inside, **I will come**. If not, what for? Te
 [..] the Central Committee, drawing on the chief's authority, must send 39 [Cadore], 38 [Friuli] and 6 [Trentino] a well-written letter that explains the difficulties to them and points out how to overcome them in part. [..] The 41 [bands?] must come out of a series of **surprises** that supply them with arms. In several places there are 42 [...] 18 [revolvers] of **customs [men]**, **militia** and others. And once there are 16 [bombs] and **dagg[ers]**, they can be carried out. Then you flee and form a 41 [band?]. Once the **calibre** is known, **cartr[idges]** are prepared. These things must be insisted on. [..] Remember what I once told you about 28 [Verona] and a De **Paoli**. Ask **Angiolini** about it. He is informed.
 
 The meaning of 41 is taken from Mazzini's next printed letter to Bezzi (16 February 1864, VMMCCXCII, vol. LXXVIII pp. 11-12), where he repeats the sentence in clear ("onde ogni banda esca dalla sorpresa d'un piccolo distaccamento, d'un posto di doganieri"); no printed key gives it. The meaning of 16 is the edition's gloss in another letter (VMMLXXII, vol. LXXVI p. 46). 42 is open.
+
+## vmmdcccxxiii: to Ergisto Bezzi, [London], 6 June [1865]
+
+[..] If an unknown young man could be found, not under suspicion, with some gift for observation and for insurrectionary plans, who could have a pretext for staying there, artistic or other, he should be put into **Venice**, without anyone knowing and with no contact with other points inside, wholly independent and isolated. There he should for a time not look for contacts, but observe, study the ground, the placing of the troops, where the officers stay and meet, the possibility of sudden surprises, etc., on the **Arsenal** and other things. Later he would try, through one man with whom he would be put in touch, to get close to the people, boatmen and workers in the **Ars[enal]**. You understand how much a diversion could matter, any action at all there, once the movement has begun. [..]

@@ -1,5 +1,5 @@
 import re,collections,sys,json
-S='/private/tmp/claude-502/s/484349471752/scratchpad/'
+S='$TMP/'
 def firstalt(s): return re.sub(r'\{([^|}]*)\|[^}]*\}',r'\1',s)
 def normw(w):
   w=w.lower().replace('ÿ','y').replace('ä','a').replace('ö','o').replace('ü','u').replace('ß','ss')

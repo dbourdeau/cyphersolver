@@ -3,7 +3,7 @@
 Cible : `rossi1537` chez Daniel (Rossi di San Secondo → Ferrante Gonzaga, 8 nov. 1537 ; BEU Modena, Campori R, Rossi c. 33r).
 Données gelées : `origin/main:targets/rossi1537/` (units.tsv, dt_ledger.tsv, holes.md, transcription_B.txt), lues le 25/11.
 Images : IIIF Estense (édl-jarvis), régions 1709×600 à pleine résolution, **étude privée** : blocs, recadrages, vignettes et
-`cle-PRIVEE.json` sous `/Volumes/SPOF_2/Archives-Veille-cyber/planches-pistes-2511/rossi1537/` ; jamais dans un dépôt ni publiés.
+`cle-PRIVEE.json` sous `$WORK/planches-pistes-2511/rossi1537/` ; jamais dans un dépôt ni publiés.
 
 ## Pourquoi la lettre B
 Portion = lettre B entière (755 unités, ≥ 300 car.). Mesures actuelles : unités, d/t par le test aveugle 717/755 = 94,97 %

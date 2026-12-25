@@ -1,0 +1,3 @@
+# 22 February 1917, XI/481.5/76, part 2, PDF pp. 201 and 202
+
+I have the honour to inform you that this morning Lieutenant Luis Paz came to this headquarters. He was posted at Aldama with twenty-five men of the Transport Section, and he told me that yesterday at two in the morning he was surprised by a party of a hundred bandits, led by the chieftain Mercado; that his horses and arms were captured, and that he was able to get away on foot with four soldiers. He adds that the bandits afterwards left Aldama in the direction of Carrizal, taking fourteen prisoners with them. Respectfully, the General commanding the garrison, Francisco González.

@@ -25,7 +25,7 @@ Format de sortie, un fichier OUTDIR/vNNN.txt par vue :
 Ne saute aucune ligne. Rends compte en ≤ 120 mots (nombre de lignes et de groupes par vue, doutes principaux).
 
 ## Spécifique haye-1705
-- Images : unité 262119 → /Volumes/SPOF_2/Archives-Veille-cyber/dechiffrements-europe/balayage-visuel/tamis-tests/rigsdk-262119/vNNN.jpg,
+- Images : unité 262119 → $WORK/rigsdk-262119/vNNN.jpg,
   fichier de sortie vNNN.txt, identifiants vNNNg.L01 ; unité 262118 → …/rigsdk-262118/vNNN.jpg, fichier hNNN.txt, identifiants hNNNg.L01.
 - g = page de gauche de la double page, d = page de droite. Cette main : virgules entre groupes ; « λ » noté L ; « 7 » barré possible.
 - Dans l'en-tête, note si tu vois une date, un lieu ou une SIGNATURE dans le clair ordinaire (utile pour identifier l'envoyé).

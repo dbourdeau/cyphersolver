@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "target": "brodowski1921no578",
+  "title": "Stefan Brodowski (relaying VKPD Zentrale) to Wilhelm Koenen at Comintern Moscow, Berlin to Moscow, 29 June 1921: SWET-Latin Radiogram Nr 578 protesting Curt Stroemer's reports on Comintern disavowal of the March Action (CAW-WBH I.301.8.660/3 pp. 76, 73, catalogue 9050)",
+  "documents": [
+    {
+      "id": "caw-660-3-p76-73-cat9050",
+      "read": "read in part",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 76,73",
+      "date": "1921-06-29",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin -> Moscow",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "German",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "No contemporary decipherment or Polish Cipher Bureau worksheet accompanies PDF pp. 76,73 in I_301_8_660_3.pdf."
+      },
+      "length": {
+        "tokens": 194,
+        "distinct": 194,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703190748id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_3.pdf#page=76",
+        "image_quality": "good",
+        "notes": "Transcribed directly from archival renders of Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 76,73, preserving all 194 groups verbatim including opener 99751 and periodic 25-group counters."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "transposition",
+      "superencipherment"
+    ],
+    "summary": "Soviet NKID SWET 2-digit substitution table (frozen SHA-256 f7c5266d59e6... from targets/swet1921_latin/key.tsv) superenciphered by 26-column SWET Order 045 permutation [18, 25, 3, 2, 15, 12, 19, 24, 8, 6, 9, 14, 16, 21, 23, 5, 13, 20, 1, 17, 22, 0, 10, 11, 7, 4] over 910 payload digits (455 pairs), framed with opener 99751, 25-group counters, 10 early indicator digits (digit 3 of body groups 1-10), 2 late indicator groups, and 0 terminal zero fill digit(s).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Uses Craig Vander Galien's frozen targets/swet1921_latin/key.tsv substitution table unchanged (zero cells modified) together with 26-column SWET Order 045 permutation [18, 25, 3, 2, 15, 12, 19, 24, 8, 6, 9, 14, 16, 21, 23, 5, 13, 20, 1, 17, 22, 0, 10, 11, 7, 4]."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "not found",
+      "where": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (David Oranchak, 21 December 2026, linked from issue #3005)",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 22 Dec 2026: transcribed 194 groups from I_301_8_660_3.pdf pp. 76,73, aligned 25-group counters and dual SWET decimal indicators, applied 26-column SWET Order 045 permutation [18, 25, 3, 2, 15, 12, 19, 24, 8, 6, 9, 14, 16, 21, 23, 5, 13, 20, 1, 17, 22, 0, 10, 11, 7, 4] with unchanged targets/swet1921_latin/key.tsv, and executed three 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-22",
+    "last_date": "2026-12-22"
+  },
+  "solution": [
+    {
+      "date": "2026-12-22",
+      "kind": "transcription",
+      "what": "Transcribed all 194 5-digit groups and clear radio dockets from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 76,73.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "hypothesis",
+      "what": "Verified SWET 25-group counter intervals and dual decimal indicators identifying Order 045 (width 26) and 910 payload digits (455 pairs, terminal zero fill = 0).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "sibling key",
+      "what": "Deciphered 910 payload digits via 26-column SWET Order 045 permutation [18, 25, 3, 2, 15, 12, 19, 24, 8, 6, 9, 14, 16, 21, 23, 5, 13, 20, 1, 17, 22, 0, 10, 11, 7, 4] and Craig Vander Galien's unchanged targets/swet1921_latin/key.tsv table, recovering 61/81 exact words (75.31%) and 426/445 exact scored pairs (95.7%).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "control",
+      "what": "Three 5,000-trial random permutation controls: table permutation/redeal (z = 10.10, 0/5000 exceedances), 26-column transposition permutation (z = 9.44, 0/5000 exceedances), and 910-digit stream permutation (z = 10.01, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "not applicable",
+    "method": "read with known key",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921_latin/key.tsv substitution table unchanged together with 26-column SWET Order 045 permutation [18, 25, 3, 2, 15, 12, 19, 24, 8, 6, 9, 14, 16, 21, 23, 5, 13, 20, 1, 17, 22, 0, 10, 11, 7, 4]; 61 of 81 cipher words are exact (75.31%, 426/445 scored pairs exact = 95.7%, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "sender or date identified"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-22",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (61/81 exact words = 75.3%, 426/445 exact pairs = 95.7%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 10.10 / 9.44 / 10.01, 0/5000 exceedances)."
+    },
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-14",
+        "note": "Frozen SWET substitution table (targets/swet1921_latin/key.tsv, SHA-256 f7c5266d59e6...) and SWET framing/indicator specification plus SWET Order 045 permutation"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 76,73"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #9050"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-22",
+        "note": "Transcribed 194 groups from I_301_8_660_3.pdf pp. 76,73, aligned SWET counters and dual indicators, applied 26-column SWET Order 045 permutation [18, 25, 3, 2, 15, 12, 19, 24, 8, 6, 9, 14, 16, 21, 23, 5, 13, 20, 1, 17, 22, 0, 10, 11, 7, 4] with frozen targets/swet1921_latin/key.tsv, established the reading and historical context, and built replay and 5,000-trial controls (with AI assistance (Gemini))"
+      },
+      {
+        "who": "oranchak",
+        "role": "prior solution",
+        "date": "2026-12-21",
+        "note": "David Oranchak published readings, transcripts, and column orders on 21 December 2026 (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen, issue #3005); our independent transcription and solve did not use that page; some groups were corrected on 24-25 December 2026 after the maintainers compared the transcription with the one on that page."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "20 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness Polish intercept sheet",
+        "blocker": "illegible",
+        "detail": "Single-witness Polish radio-intercept copy in I_301_8_660_3.pdf pp. 76,73 with no parallel NARA M316 or Moscow outgoing copy staged"
+      }
+    ],
+    "fraction_read": 0.7531,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921_latin/key.tsv and 26-column Order 045: 61 of 81 cipher words exact (75.31%), 20 marked, 0 unread, 0 unmarked (426/445 scored pairs exact = 95.7%).",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "texts": [
+      {
+        "doc": "caw-660-3-p76-73-cat9050",
+        "label": "Stefan Brodowski (relaying VKPD Zentrale) to Wilhelm Koenen at Comintern Moscow, Berlin to Moscow, 29 June 1921: SWET-Latin Radiogram Nr 578 protesting Curt Stroemer's reports on Comintern disavowal of the March Action (CAW-WBH I.301.8.660/3 pp. 76, 73, catalogue 9050)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "German",
+        "state": "read in part",
+    "reading_review": {"grade": "B", "by": "PR review of #3143 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected text on the March Action, with a last line in Russian. 61 of 81 words exact, the rest repaired in brackets."},
+        "read_share": 0.753086,
+        "cipher_words": 81,
+        "holes": 20,
+        "summary": "Relayed by Stefan Brodowski in Berlin (SWET-Latin Radiogram Nr 578 of 29 June 1921, misbound across PDF p. 76 followed by p. 73): urgent protest from the VKPD Zentrale in Berlin to Wilhelm Koenen at the Third Comintern Congress in Moscow warning against Curt Stroemer's reports that the ECCI and Congress are disavowing the March Action (Maerzaktion) while Paul Levi's opposition organizes, concluding with a Russian service note that companion dispatch Nr 579 (catalogue #9048, in 4-digit Soluze code) is routed to Cheka foreign-intelligence representative Stanislav Mogilevsky."
+      }
+    ]
+  }
+}

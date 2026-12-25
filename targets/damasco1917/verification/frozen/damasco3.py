@@ -1,6 +1,6 @@
 # Clave "Damasco" — tentative 3 : polyalphabétique additif (Vigenère/Beaufort numérique mod 27), période choisie par IC. Python pur. Usage : python3 -I damasco3.py run
 import sys,json,random
-sys.path.insert(0,'/Users/bdudout/Documents/cypher/dechiffrements-europe/clave-damasco-10815')
+sys.path.insert(0,'$WORK/clave-damasco-10815')
 import damasco as d
 from collections import Counter
 SP27=[ord(c)-97 for c in 'abcdefghijklmnnopqrstuvwxyz']  # 27 positions a..n, ñ(=n), o..z

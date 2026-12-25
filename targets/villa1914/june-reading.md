@@ -1,1 +1,1 @@
-Juzgo de alta conveniencia que **C[h]ao acompañe a Ud.** durante **campañ[a]. Te[rr]a[z]as** no se da cuenta [del] **peligro** [que] entraña que **venga dicho general**. Salúdolo afectuosamente. El Gob. Militar, F. Ávila.
+Juzgo de alta conveniencia que **Chao acom[p]añe a Ud.** durante **campañ[a]. Terrazas** no se da cuenta [del] **peligro** [que] entraña que **venga dic[h]o general**. Salúdolo afectuosamente. El Gob. Militar, F. Ávila.

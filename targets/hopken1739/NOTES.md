@@ -103,6 +103,10 @@ one key, one folder: merge only if they share a key. They do not, on present evi
 both key tables, 58 agree (hopken1735 1000 = k, here c; 1021 = f, here fensive; `targets/hopken1735/NOTES.md`). Same code family, different key state, so the
 two folders stay separate. Revisit if a revised key shows the disagreements are fitting errors.
 
+**24 Dec 2026 (Brice Dudout, with Claude agents):** revisited with the values of PR #3553. A table made only from glosses of R0003582 reads
+358 of 505 glossed words (70.9%) of the 1736 and 1738 letters of R0003581 exactly (best of 1,000 permutations: 16), and 178 of 218 common
+codes agree. The evidence is now for one code; the folders are left as they are for the maintainer. See `../hopken1735/one_code_test_dudout/`.
+
 ## Remaining gaps
 
 - The French-glossed leaves 258, 259 and 261 are now transcribed (10 Nov 2026, see Escalation) but the key built from them

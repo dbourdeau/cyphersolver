@@ -12,6 +12,6 @@ He has [twenty]-three years of practice behind him, was at one time [medical] [i
 
 [?As for] permission to leave for Russia, Frid can obtain it, since [comrades] [vouch] for him as a politically [honest] man [sympathetic] to [Soviet power]. Stop.
 
-[Report] whether you [agree] to take [him] into service in the [People's Commissariat of Health], since in case of departure Frid must be paid a relocation allowance at the expense of the [People's Commissariat of Health], [for] which [your] consent is needed.
+[Report] whether you [agree] to take [him] into service in the [People's Commissariat of Health], since in case of departure Frid must be paid a relocation allowance at the expense of the People's Commissariat of Health, for which [your] consent is needed.
 
 50558 Joffe. 4/II 1921, no. 761.

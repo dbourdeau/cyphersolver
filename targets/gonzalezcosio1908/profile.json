@@ -150,7 +150,7 @@
   {
    "id": "jl03",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional, Operaciones Militares, exp. XI/481.4/14710, PDF p. 51-52",
-   "date": "3 July 1908, no. 11",
+   "date": "5 July 1908, no. 11",
    "year": 1908,
    "country": "Mexico",
    "route": "Mexico City -> Chihuahua",
@@ -443,9 +443,10 @@
    "what": "The pencil decipherment of jl10 (PDF 83, 85), read after the key was fixed: all 47 numbers agree, and it gives Regimiento for 79.",
    "result": "worked"
   },
-  {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 846 tokens, 55 types, es-modern order 4: reading -2.243 per letter; random keys -6.724 (z 9.7); key annealed onto shuffled ciphertext best -3.411 (mean -3.544, z 17.9); annealer on the real text -3.205. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 846 tokens, 55 types, es-modern order 4: reading -2.243 per letter; random keys -6.724 (z 9.7); key annealed onto shuffled ciphertext best -3.411 (mean -3.544, z 17.9); annealer on the real text -3.205. Verdict: pass.", "result": "worked"},
+  {"date": "2026-12-25", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation rerun after the corrections of PR #3649 (docs/_validate.py): 847 tokens, reading -2.242 per letter; random keys -6.724 (z 9.7); shuffled refit best -3.416 (z 13.2). Verdict: pass.", "result": "worked"}
  ],
- "outcome": {"validation": {"date": "2026-12-22", "model": "es-modern", "file": "validation.tsv", "tokens": 846, "types": 55, "tokens_per_type": 15.38, "score": -2.243, "nulls": {"random keys": {"n": 200, "mean": -6.724, "sd": 0.462, "max": -5.5, "z": 9.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.544, "sd": 0.073, "max": -3.411, "z": 17.9, "p": 0.1429}}, "power": -3.205, "verdict": "pass", "notes": "claimed per-occurrence score -2.243; polyphony 0.0; 153 unread tokens left out; annealer on the real text from random keys reached -3.205"}, 
+ "outcome": {"validation": {"date": "2026-12-25", "model": "es-modern", "file": "validation.tsv", "tokens": 847, "types": 55, "tokens_per_type": 15.4, "score": -2.242, "nulls": {"random keys": {"n": 200, "mean": -6.724, "sd": 0.461, "max": -5.498, "z": 9.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.552, "sd": 0.099, "max": -3.416, "z": 13.2, "p": 0.1429}}, "power": -3.248, "verdict": "pass", "notes": "claimed per-occurrence score -2.242; polyphony 0.0; 153 unread tokens left out; annealer on the real text from random keys reached -3.248"}, 
   "method": "key recovered from ciphertext-only",
   "class": "read in part",
   "key": "recovered",
@@ -455,10 +456,10 @@
    "key recovered"
   ],
   "key_evidence": "Cribs in the clear context; checked on the pencil decipherment of jl10 (PDF 83): 47 of 47 numbers.",
-  "fraction_read": 0.828,
+  "fraction_read": 0.834,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "Strict count: a corrected letter, an extra number or an open code is a hole. 149 of 180 word places. docs/_replay.py: 150 of 171 words exact, 21 corrected, 9 open code places; jl02b *por* has one number too many.",
+  "fraction_read_source": "Strict count: a corrected letter, an extra number or an open code is a hole. 151 of 181 word places. docs/_replay.py: 152 of 173 words exact, 21 corrected, 9 open code places.",
   "verification": ["matched control", "key confirms", "historical consistency", "statistical test"],
   "provenance": "contributed",
   "credits": [
@@ -586,20 +587,20 @@
     "language": "es",
     "cipher_markup": "**",
     "cipher_words": 16,
-    "holes": 1,
-    "read_share": 0.938,
+    "holes": 0,
+    "read_share": 1.0,
     "summary": "Asks the source of the report of an attack on Ciudad Juárez by a thousand men, which the ministry thinks unbelievable.",
     "reading_review": {
      "grade": "A",
      "by": "PR review of #3158 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-22",
-     "note": "Two plain sentences; one word has a doubled number."
+     "note": "Two plain sentences; every word follows from the key. The groups were compared with the scan."
     }
    },
    {
     "doc": "jl03",
-    "label": "3 July 1908, no. 11",
+    "label": "5 July 1908, no. 11",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "reading": "reading.md",
@@ -670,9 +671,9 @@
     "state": "read in part",
     "language": "es",
     "cipher_markup": "**",
-    "cipher_words": 17,
+    "cipher_words": 18,
     "holes": 1,
-    "read_share": 0.941,
+    "read_share": 0.944,
     "summary": "Asks the commander's opinion of the record of Santana Pérez of Yepómera, district of Guerrero.",
     "reading_review": {
      "grade": "A",
