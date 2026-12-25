@@ -29,7 +29,7 @@
       "transcription": {
         "by": "llm from images",
         "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10846.pdf#page=3",
-        "notes": "Transcribed from 180 DPI scan and high-resolution zoom crop of PDF p. 3 (AI vision only)."
+        "notes": "Transcribed from 180 DPI scan and high-resolution zoom crop of PDF p. 3 (AI vision, with looped b and 9 pencil glosses verified in review)."
       },
       "places": {
         "from": "San Luis Potosí",
@@ -41,7 +41,7 @@
     "types": [
       "monoalphabetic"
     ],
-    "summary": "5x5 column-major Polybius square over the 25-letter Spanish alphabet (a..z including ñ, without k and w), encoding each letter as a row-column pair from {x, y, k, t, z} (rows x,y,k,t,z; cols x,t,y,z,k).",
+    "summary": "5x5 column-major Polybius square over the 25-letter Spanish alphabet (a..z including ñ, without k and w), encoding each letter as a row-column pair from {x, y, k, b, z} (rows x,y,k,b,z; cols x,b,y,z,k). Key table previously published by Roberto Narváez (Historia Mexicana 65:2, 2015, pp. 866-869) for Escobedo's telegram of 17 March 1876.",
     "symbol_kind": "letters",
     "diacritics": {
       "used": false
@@ -64,7 +64,7 @@
       "exists": "no",
       "found": "not found",
       "used": false,
-      "where": "Minister Ignacio Mejía endorsed the sheet 'El parte de la cifra esta ininteligible. Repitalo rectificando.' after a clerk glossed only the first 10 shifted pairs ('r a e u e u e s v t') and stopped."
+      "where": "The substitution table itself was published by Roberto Narváez, 'Algunos ejemplos de criptografía militar mexicana (1860-1879)', Historia Mexicana 65:2 (2015), pp. 866-869 (https://www.scielo.org.mx/pdf/hm/v65n2/2448-6531-hm-65-02-00841.pdf), solving another Escobedo telegram of 17 March 1876. This 15 April 1876 telegram was not read in 1876: Minister Ignacio Mejía endorsed it 'El parte de la cifra esta ininteligible. Repitalo rectificando.' after a clerk penciled only 9 shifted letters ('r a e u e u e s', then 't') and stopped."
     },
     "inputs": [
       "images"
@@ -78,13 +78,13 @@
       "Google Gemini (visual transcription, crib identification, telegraph-slip diagnosis)"
     ],
     "first_date": "2026-12-22",
-    "last_date": "2026-12-22"
+    "last_date": "2026-12-25"
   },
   "solution": [
     {
       "date": "2026-12-22",
       "kind": "transcription",
-      "what": "Transcribed all 37 two-letter cipher pairs of exp. 10846 p. 3 (28 in Run 1, 9 in Run 2) plus the 1876 clerk's 10 interlinear pencil glosses ('r a e u e u e s v t').",
+      "what": "Transcribed all 37 two-letter cipher pairs of exp. 10846 p. 3 (28 in Run 1, 9 in Run 2) plus the 1876 clerk's 9 interlinear pencil glosses ('r a e u e u e s' over pairs 1-8, none over 'yk', 't' over pair 10; looped 'b' corrected from initial 't' on 25 Dec 2026).",
       "result": "worked"
     },
     {
@@ -95,52 +95,63 @@
         "exhaustive search",
         "key-structure hypothesis"
       ],
-      "what": "Matched unshifted Run 2 ('y por creerlo [9 pairs]') to 'necesario' together with the clerk's pencil glosses, uniquely determining the 5x5 column-major Spanish Polybius square (rows x,y,k,t,z; cols x,t,y,z,k; 25-letter alphabet with ñ). Diagnosed the 1-character telegraph drop of 'z' at position 2 of Run 1 (and merged trailing 'y'), recovering all 29 letters of Run 1 ('reparar fortificacion de Tampico'), independently confirmed by the clear closing line ('Teniente coronel Aldana esta en Tampico y podria ayudar').",
+      "what": "Matched unshifted Run 2 ('y por creerlo [9 pairs]') to 'necesario' together with the clerk's 9 pencil glosses, establishing the 5x5 column-major Spanish Polybius square (rows x,y,k,b,z; cols x,b,y,z,k; 25-letter alphabet with ñ; table previously published by Roberto Narváez, Historia Mexicana 65:2, 2015, pp. 866-869, for Escobedo's 17 March 1876 telegram). Diagnosed the 1-character telegraph drop of 'z' at position 2 of Run 1 (and merged trailing 'y'), recovering all 5 cipher words ('reparar fortificacion de Tampico' and 'necesario', with 2 words — reparar and Tampico — containing a restored letter), confirmed by the clear closing line ('Teniente coronel Aldana esta en Tampico y podria ayudar').",
       "result": "worked"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-25",
       "kind": "verification",
-      "what": "Verified all 56 ink letters of Run 1 and 18 ink letters of Run 2 against a zoomed crop of PDF p. 3 (AI vision only) and confirmed deterministic replay via decode.py (10/10 clerk gloss match, 29/29 Run 1 letters, 9/9 Run 2 letters).",
+      "what": "Updated cipher pairs from 't' to looped 'b' (matching the scan and Narváez 2015 facsimile), corrected the clerk pencil gloss count to 9 of 9 (removing gloss evidence for 'yk=v'), cited Narváez (2015), recorded 5 cipher words with 2 restored-letter holes (floor_used: true), and confirmed deterministic replay via decode.py.",
       "result": "worked"
     }
   ],
   "outcome": {
     "class": "read",
     "key": "recovered",
-    "method": "key recovered based on adjacent plaintext",
-    "method_basis": "5x5 column-major Spanish Polybius square uniquely determined from unshifted Run 2 ('necesario') and 10/10 agreement with the 1876 Ministry clerk's pencil glosses ('r a e u e u e s v t'), explaining the 1-character telegraph slip that made Run 1 unreadable in 1876 and recovering 'reparar fortificacion de Tampico' (confirmed by clear-text mention of Tampico).",
+    "method": "read after matching with key from external sources",
+    "method_basis": "The substitution table was published by Roberto Narváez, 'Algunos ejemplos de criptografía militar mexicana (1860-1879)', Historia Mexicana 65:2 (2015), pp. 866-869 (solving Escobedo's 17 March 1876 telegram). New here: the 5x5 column-major Polybius layout over {x,y,k,b,z}, the diagnosis of the single dropped 'z' (and merged trailing 'y') that made Run 1 unreadable in 1876, and the reading of all 5 cipher words of this 15 April 1876 telegram (3 read directly, 2 — reparar and Tampico — containing a restored letter; 9/9 match with the clerk's pencil glosses).",
     "contribution": [
       "transcription",
-      "key recovered"
+      "key extended or corrected"
     ],
     "verification": [
-      "historical consistency"
+      "historical consistency",
+      "key confirms"
     ],
     "provenance": "contributed",
-    "first_break": true,
-    "fraction_read": 1.0,
+    "first_break": false,
+    "fraction_read": 0.6,
     "fraction_read_method": "measured",
-    "fraction_read_unit": "tokens",
-    "fraction_read_source": "decode.py on ciphertext.txt: all 37 transmitted pairs (38 plaintext letters across Run 1 and Run 2 after restoring the single dropped 'z' and merged trailing 'y') recovered and verified.",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "5 cipher words in all (reparar, fortificacion, de, Tampico, necesario): 3 decode directly from the transmitted stream and 2 (reparar, Tampico) each contain a letter restored from the telegraph slip (dropped 'z' and merged trailing 'y'); read under the short-text floor rule (floor_used: true, cipher_words: 5, holes: 2).",
     "key_file": "key.tsv",
     "texts": [
       {
         "doc": "T1",
         "state": "read",
+        "cipher_words": 5,
+        "holes": 2,
+        "floor_used": true,
         "transcription": "texts/T1_transcription.txt",
         "decryption": "texts/T1_decryption.txt",
         "reading": "texts/T1_reading.md",
         "translation": "texts/T1_translation.md",
-        "note": "Both cipher runs read 100% ('reparar fortificacion de Tampico' and 'necesario'); reproduces all 10 of the 1876 clerk's pencil glosses on raw Run 1."
+        "note": "5 words in cipher ('reparar fortificacion de Tampico' and 'necesario'); 2 of them (reparar, Tampico) contain a restored letter (dropped 'z' and merged trailing 'y'). Reproduces all 9 of the 1876 clerk's pencil glosses on raw Run 1."
       }
     ],
     "credits": [
       {
+        "who": "narvaez",
+        "role": "key or decipherment used",
+        "date": "2015",
+        "source": "https://www.scielo.org.mx/pdf/hm/v65n2/2448-6531-hm-65-02-00841.pdf",
+        "note": "Roberto Narváez, 'Algunos ejemplos de criptografía militar mexicana (1860-1879)', Historia Mexicana 65:2 (2015), pp. 866-869: published the substitution table for Escobedo's 17 March 1876 telegram."
+      },
+      {
         "who": "kvant",
         "role": "solution",
         "date": "2026-12-22",
-        "note": "Viktor Kvant (kvant) with AI assistance: transcription, 5x5 Polybius square recovery, diagnosis of the 1-character telegraph slip in Run 1, and full reading."
+        "note": "Viktor Kvant (kvant) with AI assistance: transcription, 5x5 column-major Polybius layout, diagnosis of the dropped 'z' and merged trailing 'y' in Run 1, and reading of the 15 April 1876 telegram."
       },
       {
         "who": "bourdeau",
@@ -148,6 +159,12 @@
         "note": "Catalogued entry 11474 from AHSEDENA exp. XI/481.4/10846."
       }
     ],
-    "gaps": []
+    "gaps": [
+      {
+        "item": "Two cipher words (reparar, Tampico) each contain one letter restored from the 1-character telegraph slip",
+        "blocker": "illegible",
+        "detail": "Dropped 'z' at character 2 of Run 1 and trailing 'y' of 'zy' (o) absorbed into clear Spanish conjunction 'y'; all 5 cipher words read cleanly once restored."
+      }
+    ]
   }
 }
