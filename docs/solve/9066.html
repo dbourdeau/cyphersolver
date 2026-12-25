@@ -52,7 +52,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 9066 · class C · priority 3.1 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 9066 · class C · priority 3.1 · in progress</p>
   <h1>Soviet diplomatic cipher radiogram 130, Kopp to Chicherin, 22 March 1921</h1>
   <p class="sub">Count the repeat once. The lower block on 120 begins a repeat of catalogue 9062 and is excluded.</p>
   <dl class="facts">
@@ -66,6 +66,7 @@
 </section>
 
 <main>
+<div class="callout blue"><p><strong>In progress here.</strong> <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/kopp1921no130/NOTES.md" rel="noopener">targets/kopp1921no130</a> is working on this cipher (status: in progress (25 Dec 2026: the transcription has to be corrected against the scan first, see "Scan check"; no write-up yet). Contributed state: read in part (strict cipher-word share `60 / 81 = 74.07%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 25-column SWET Order `049a`; `348 / 371 = 93.8%` exact scored digit pairs).). Read its NOTES.md before you start, and hand it to your agent with this page: it records what was transcribed, tried and ruled out, and the next step.</p></div>
 <h2>Hand this page to your AI agent</h2>
 <p>Give your agent (Claude, ChatGPT or any assistant that can open web pages) this address and ask it to do the task on the page:</p>
 <p class="urlline">https://cyphersolver.com/solve/9066.html</p>
@@ -74,6 +75,10 @@
 This page: https://cyphersolver.com/solve/9066.html
 
 You are helping a public research project read historical cipher letters that nobody has read yet.
+
+START HERE: the project is already working on this cipher. Read these notes before anything else and
+build on them; they record what was transcribed, tried and ruled out, and the next step:
+  https://github.com/dbourdeau/cyphersolver/blob/main/targets/kopp1921no130/NOTES.md  (status: in progress (25 Dec 2026: the transcription has to be corrected against the scan first, see "Scan check"; no write-up yet). Contributed state: read in part (strict cipher-word share `60 / 81 = 74.07%` on `docs/_replay.py --check` with `0.0%` unmarked differences using Craig Vander Galien's unchanged frozen `targets/swet1921/key.tsv` table and 25-column SWET Order `049a`; `348 / 371 = 93.8%` exact scored digit pairs).)
 
 BEFORE YOU START: say you are working on it, so nobody else repeats the work: https://github.com/dbourdeau/cyphersolver/issues/new?template=claim.yml&amp;title=Working+on%3A+catalogue+9066&amp;catalogue=9066
   (a soft claim; it shows on this page within a few hours and lapses after 14 days without activity).
@@ -92,19 +97,20 @@ THE CIPHER
     - Soviet–German Relations II, docs. 179–180: https://djvu.online/file/pnoXnV8OgRe8D
 
 WHAT IS KNOWN
-  Status: Toruń 2992, received 10 April. Berlin relay 99 explicitly marks a repeat dated 22 March. The number appears to read 130. SWET 24860 precedes 74221. Later in that row are 19910 04560 59443 45753. Ends 79629 23250 before Kopp. No reading for Berlin wire 130 found in searches by date and number, HistoCrypt, Cryptologia or project issues. Issue 2013 concerns 534 of November 1920.
-  Outcome so far: not yet attempted by the project
+  Status: Toruń 2992, received 10 April. Berlin relay 99 explicitly marks a repeat dated 22 March. The number appears to read 130. SWET 24860 precedes 74221. Later in that row are 19910 04560 59443 45753. Ends 79629 23250 before Kopp. No reading for Berlin wire 130 found in searches by date and number, HistoCrypt, Cryptologia or project issues. Issue 2013 concerns 534 of November 1920. 25 Dec 2026 (Feng-Yi (Hamilton) Wang, PR #3143): deciphered in part, 60 of 81 cipher words, 74.1% stand exactly as received (targets/kopp1921no130).
+  Outcome so far: In progress here, in targets/kopp1921no130/ (earlier: attempted, open: deciphered in part (targets/kopp1921no130)).
   Check first: Consult I.301.8.660, part 3, PDF 119–120, Funkspruch 130. Check for attached readings. Compare other reception copies against the numeric anchors and allow for missing digits.
   Class C: no key and no deciphered sibling is known, so expect a ciphertext-only attack.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/kopp1921no130/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/kopp1921no130/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/kopp1921no130/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -144,7 +150,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/kopp1921no130/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+9066&amp;target=catalogue+9066
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -162,10 +168,10 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>What is known</h2>
 
 
-<p><b>Status and prior art.</b> Toruń 2992, received 10 April. Berlin relay 99 explicitly marks a repeat dated 22 March. The number appears to read 130. SWET 24860 precedes 74221. Later in that row are 19910 04560 59443 45753. Ends 79629 23250 before Kopp. No reading for Berlin wire 130 found in searches by date and number, HistoCrypt, Cryptologia or project issues. Issue 2013 concerns 534 of November 1920.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project.</p>
+<p><b>Status and prior art.</b> Toruń 2992, received 10 April. Berlin relay 99 explicitly marks a repeat dated 22 March. The number appears to read 130. SWET 24860 precedes 74221. Later in that row are 19910 04560 59443 45753. Ends 79629 23250 before Kopp. No reading for Berlin wire 130 found in searches by date and number, HistoCrypt, Cryptologia or project issues. Issue 2013 concerns 534 of November 1920. 25 Dec 2026 (Feng-Yi (Hamilton) Wang, PR #3143): deciphered in part, 60 of 81 cipher words, 74.1% stand exactly as received (targets/kopp1921no130).</p>
+<p><b>Outcome so far.</b> In progress here, in targets/kopp1921no130/ (earlier: attempted, open: deciphered in part (targets/kopp1921no130)).</p>
 <p><b>Check first.</b> Consult I.301.8.660, part 3, PDF 119–120, Funkspruch 130. Check for attached readings. Compare other reception copies against the numeric anchors and allow for missing digits.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/kopp1921no130/NOTES.md" rel="noopener">targets/kopp1921no130/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/kopp1921no130" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -188,7 +194,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=c21d8757"></script>
+<script src="catalogue-data.js?v=db21d749"></script>
 <script src="site.js?v=24d6371d"></script>
 </body>
 </html>
