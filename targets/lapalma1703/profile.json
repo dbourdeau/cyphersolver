@@ -27,17 +27,17 @@
     "partial": false
    },
    "length": {
-    "tokens": 1979,
-    "distinct": 25,
+    "tokens": 1952,
+    "distinct": 26,
     "unit": "symbols",
     "measured": false,
     "file": "transcription.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "Nationaal Archief images, 1,100 pixels wide for a double page",
-    "image_quality": "fair",
-    "notes": "Blind copies by Claude Opus agents, corrected twice by others. No person has checked them. The count comes from the blind copy; the opening and closing formulas are not in it."
+    "source": "Nationaal Archief images, 5,000 pixels wide for a double page",
+    "image_quality": "good",
+    "notes": "Third blind copy of the second pass by Claude Opus agents, with changes made after the test and listed in verification/passe2/corrections.tsv. No person has checked it. The opening formulas are not in it."
    }
   },
   {
@@ -63,17 +63,17 @@
     "partial": false
    },
    "length": {
-    "tokens": 2042,
-    "distinct": 25,
+    "tokens": 2004,
+    "distinct": 26,
     "unit": "symbols",
     "measured": false,
     "file": "transcription.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "Nationaal Archief images, 1,100 pixels wide for a double page",
-    "image_quality": "fair",
-    "notes": "Blind copies by Claude Opus agents, corrected twice by others. No person has checked them. The count comes from the blind copy; the opening and closing formulas are not in it."
+    "source": "Nationaal Archief images, 5,000 pixels wide for a double page",
+    "image_quality": "good",
+    "notes": "Third blind copy of the second pass by Claude Opus agents, with changes made after the test and listed in verification/passe2/corrections.tsv. No person has checked it. The opening formulas are not in it."
    }
   },
   {
@@ -100,17 +100,17 @@
     "partial": false
    },
    "length": {
-    "tokens": 1049,
-    "distinct": 25,
+    "tokens": 1046,
+    "distinct": 26,
     "unit": "symbols",
     "measured": false,
     "file": "transcription.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "Nationaal Archief images, 1,100 pixels wide for a double page",
-    "image_quality": "fair",
-    "notes": "Blind copies by Claude Opus agents, corrected twice by others. No person has checked them. The count comes from the blind copy; the opening and closing formulas are not in it."
+    "source": "Nationaal Archief images, 5,000 pixels wide for a double page",
+    "image_quality": "good",
+    "notes": "Third blind copy of the second pass by Claude Opus agents, with changes made after the test and listed in verification/passe2/corrections.tsv. No person has checked it. The opening formulas are not in it."
    }
   }
  ],
@@ -120,7 +120,7 @@
   ],
   "summary": "Letter-for-letter substitution into ordinary letters and figures, two signs each for e, a, n and i/y, one sign for u, v and q; no code words seen.",
   "symbol_kind": "letters and symbols",
-  "distinct_symbols": 25,
+  "distinct_symbols": 26,
   "diacritics": {
    "used": false,
    "note": "An accent often stands above u; it changes nothing."
@@ -214,6 +214,30 @@
    ],
    "what": "After the test: c = w, from the first letters of words (43 of 64) in the three letters.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "transcription",
+   "what": "Second pass: two new blind copies from the full-size scans, interlinear text cut off; 94.9% of signs agree. A third blind agent settled the differences.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Second pass, protocol hashed locally before the copies. Key from letter 1 only, one run on letter 3 (already used once) against the Zeeland copy: 0.8466, best of 2,000 shuffled keys 0.332. The criterion of 0.85 was not met; the margin of 0.30 was. Letter 2, no criterion: 0.893.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Key checked sign by sign on the new copies: c = w now comes from the frozen rule (33 of 37 in letter 1); one value added, i = x, from three words.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -233,9 +257,9 @@
   "first_break": false,
   "gaps": [
    {
-    "item": "Neighbouring shapes in the transcription (c/e, l/t, 6/b, s/5, q/g, 3/8)",
+    "item": "6/b and 5/s in the transcription",
     "blocker": "workable",
-    "detail": "Copied from images of 1,100 pixels for a double page; a new copy from the full-size scans should settle them."
+    "detail": "The three blind copies from the full-size scans still differ on some of these signs; a person who reads the hand could settle them."
    }
   ],
   "texts": [
@@ -305,6 +329,6 @@
     "note": "Brice Dudout, with Claude Opus agents: transcription, and key rebuilt from the decipherment."
    }
   ],
-  "notes": "No first reading is claimed. The held-out test missed its criterion."
+  "notes": "No first reading is claimed. The held-out test missed its criterion in both passes (0.808, then 0.8466, for 0.85)."
  }
 }

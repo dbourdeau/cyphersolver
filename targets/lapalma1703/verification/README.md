@@ -7,3 +7,14 @@
 - `lecteurs/x1`, `x2`: two blind copies of the cipher; `r3`: differences settled; `r4`: last blind copies, the ones tested.
 
 Run from `travail/`: `python outils/mesure_B.py` (a few minutes).
+
+# `passe2/`: second pass, from the full-size scans
+
+The first pass above stands as it was reported. The second uses new copies and does not replace it.
+
+- `PROTOCOLE-2.md` (in French) and `PROTOCOLE-2.sha256`: protocol, copyists' sheet, scripts and strips, hashed locally before any new copy. The strips and the script that cuts them come from the archive's images and are not included.
+- `CONSIGNE-COPIE.md`, `lecteurs/y3/CONSIGNE-ARBITRE.md`: instructions to the copyists. `lecteurs/y1`, `y2`: the two blind copies; `y3`: the third, the one tested. `GEL-2.sha256`: their freeze.
+- `MESURE-2.txt`: the single test, 0.8466. `ANNEXES-2.txt`: figures reported without a criterion. `COMPARE.txt`: agreement of the two copies.
+- `POSTHOC-2.txt`, `outils/final2.py`, `corrections.tsv`: work done after the test.
+
+Run from `passe2/`: `python outils/mesure2.py lecteurs/y3/copie_y3.tsv` (a few minutes).

@@ -11,49 +11,58 @@ Simple substitution, letter by letter, into letters and figures of an ordinary h
 - Two signs each for *e* (q, v), *a* (%, u) and *n* (x, long s); two for *i/j/y* (w, b), where w is mostly *i* and *j*, and b mostly *y* and *i*.
 - One sign, g, for *u*, *v* and *q*.
 - Some signs are swapped letters: p = g and 8 = p; k = s, s = d and d = h; e = t, t = o, o = m; l = r and 6 = l.
-- No sign was isolated for *x*.
+- *x* is a short stroke with one dot (i), seen three times: *expeditie*, and *protexie* twice.
 
 `key.tsv` has each value with its counts.
 
-## Test
+## Tests: two passes, both below the criterion
 
-The protocol was hashed locally before any transcription; nothing was registered outside the machine. The key was taken by a script from letter 1 alone, frozen, then run once on letter 3 and compared with the Zeeland copy, which is separate from the interlinear text.
+Key taken by a script from letter 1 alone, frozen, then run once on letter 3 and compared with the Zeeland copy, which is separate from the interlinear text. Criteria fixed before each pass: 0.85, and 0.30 above the best of 2,000 keys with shuffled values.
 
-| | share of letters that agree |
-|---|---|
-| letter 3, frozen key | **0.808** |
-| best of 2,000 keys with shuffled values | 0.344 |
-| mean of the 2,000 | 0.177 |
+| | images | letter 3 | best control | result |
+|---|---|---|---|---|
+| first pass | 1,100 pixels a double page | **0.808** | 0.344 | **not passed** |
+| second pass | 5,000 pixels a double page | **0.847** (0.8466) | 0.332 | **not passed** |
 
-The criteria were 0.85, and 0.30 above the best control. The second is met; **the first is not. The test is not passed.** Then letter 2 against its interlinear text, reported without a criterion: 0.740 (best of 200 controls 0.366).
+Both passes meet the margin over the controls and miss 0.85. The second pass is not a fresh test: letter 3 had been used once, and the main agent knew the key and the text. Its copyists were new and had seen neither. Its protocol was hashed before the new copies were made (locally; nothing was registered outside the machine).
 
-What costs the points, after the fact:
+Reported without a criterion, second pass: the first blind copy alone 0.839, the second alone 0.859; key of letter 1 on letter 2 against its interlinear text 0.893 (best of 200 controls 0.316; first pass 0.740).
 
-- The copies confuse neighbouring shapes: e/c, t/l, b/6, s/5, q/g, 3/8. Two first copies agreed on only 68% of signs (many of the differences are stray dots).
-- For that reason the frozen rule (most frequent value) gave c = *t*, 42 to 33. We now give c = **w**: at the start of words it stands for *w* in 43 of 64 cases (*wy, welke, willen, want*). With this one change letter 3 gives 0.817; this is not a test result.
-- The line ends of scan 230 run into the binding, and the Zeeland copy spells some words differently.
+Where the points go in the second pass, seen after the fact:
+
+- The third copyist wrote gv5 for gvs in the short title. The frozen script takes the title out only when it is spelt gvs, so it stayed in. Taking it out would give 0.864. This is not a test result.
+- Many lines of scan 230 lose their last letters or words in the worn edge, and the Zeeland copy spells and words some passages differently (*verwagte* for *verwachten*, *zon* for *son*).
+
+## Check of the key
+
+- **c = w.** The first pass gave c = *t* by its frozen rule and we corrected it by hand. In the second pass the same rule gives *w* without help: 33 of 37 signs in letter 1, 81 of 89 in the three letters.
+- The other values of the first table are all confirmed by the new copies.
+- **i = x** is new. In the second pass the frozen rule gave it *s*, from four signs of which three are not this sign (a double k written close, twice, and a capital). It rests on three words.
+- b and 6 are the weak pair: b stands for *y* or *i* in 101 of 130, and nearly all the rest are 6 (*l*) copied as b.
+- In line A4.01 the cipher has c where z is expected, in *Abraham* and *November*. We take it for a slip of the cipher clerk.
+- The decipherment sometimes departs from the cipher: line C2.19 has *hebben* where the clerk wrote *hadden*.
 
 ## Copies
 
 - All copies were made by Claude Opus agents. No person has checked them.
-- The images are 1,100 pixels wide for a double page. All copies come from the same small images, so they do not count as separate witnesses. **A new copy from the full-size scans is the first thing to do.**
-- Cipher: two agents saw only strips with the interlinear text masked; a third set settled the differences; a fourth set corrected the result with a sheet of shapes cut from letter 1. None had the key or the clear text. The sheet was labelled by the main agent, who knew them, so the last copy of letter 1 is not independent of the key.
-- The main agent had seen all pages, clear text included, before writing the protocol, and had guessed about ten values by eye.
-- Interlinear text of letters 1 and 2: two copies, the main agent's and a second agent's who did not have the cipher: 49 words of about 835 differ, most of them left open by the second agent. They were looked at again on the image; those still doubtful are marked `[?word]`.
-- The Zeeland copy was transcribed by one agent and compared with the image by the main agent.
-- The opening and closing formulas and the marginal summaries were not copied from the cipher.
+- Second pass: two agents copied the cipher from strips of the full-size scans with the interlinear text cut off or painted out, and a sheet of single signs from letter 1 labelled by shape. They agree on 94.9% of signs (68% in the first pass); 6/b makes most of the difference. A third agent settled the differences from the same strips. None had the key, the clear text or the first copies. Scraps of ordinary writing remained at the edges of some strips; the copyists report that they left them out.
+- The main agent cut the strips and made the sheet, and knew the key.
+- `transcription.txt` is the third copy with changes made after the test, all listed in `verification/passe2/corrections.tsv`: the short title spelt one way, 27 signs taken from one of the two other blind copies where the clear text supports it, and 6 places set from the image.
+- Interlinear text of letters 1 and 2: two copies in the first pass (49 words of about 835 differed, most of them left open by one agent), then read again by the main agent on the full-size scans.
+- The Zeeland copy was transcribed by one agent and compared with the image by the main agent, at 1,100 pixels; it was not redone.
+- The opening formulas, the closings of letters 2 and 3 and the marginal summaries were not copied from the cipher.
 
-The files as they were frozen are in `verification/` (protocol in French). To run the test again: `cd verification/travail`, then `python outils/mesure_B.py`.
+The files as they were frozen are in `verification/` (protocols in French): the first pass in `travail/` and `lecteurs/`, the second in `passe2/`.
 
 ## Transcription doubts
 
-- c or e, l or t, 6 or b, 5 or s, q or g (throughout) - read: as in transcription.txt, `?` where the copyist marked it; checked: image, decode; not settled sign by sign at this image size.
-- Letter 1, line A1.04, last word - read: Peck; checked: image, decode; the cipher begins 8q3 (*pec*), the clerk's word looks like *Peek* or *Peed*.
-- Letter 1, line A1.15 - read: Amsone; checked: image, decode; name of an interloper, not identified.
-- Letter 2, line C2.09 - read: "on"; checked: image, decode; the cipher has *on ontfangen*, perhaps a repeated syllable; the clerk seems to write *in*.
-- Letter 2, line C2.02 - read: alleen; checked: image, decode; the clerk's word is blotted.
-- Letter 2, line C3.07 - read: Weeteringe; checked: image, decode; the clerk's word looks like *Wetsringe*.
-- Letter 2, line C3.15 - read: [... 2]; checked: image; words added in the margin run into the edge.
+- 6 or b, 5 or s (throughout) - read: as in transcription.txt, `?` where a copyist marked it; checked: image, decode; not settled sign by sign.
+- Letter 1, line A1.04 - read: Peck; checked: image, decode; the cipher has 8q35 (*peck*), the clerk's word looks like *Peek*.
+- Letter 1, line A1.15 - read: Klyne Amasone; checked: image, decode; name of an interloper, not identified.
+- Letter 2, line C1.18 - read: [?oliphants]; checked: image; both cipher and clerk have only a barred O before *tanden*.
+- Letter 2, line C2.09 - read: [?on]; checked: image, decode; the cipher has *on ontfangen*, perhaps a repeated syllable.
+- Letter 2, line C3.07 - read: Weeteringe; checked: image, decode; the cipher spells it out, the clerk's word looks like *Wetsringe*.
+- Letter 2, lines C3.14-C3.15 - read: [?segen] en gelukken [... 2]; checked: image; words added in the margin run into the edge.
 
 ## Prior art, 25 December 2026
 
@@ -64,7 +73,6 @@ The files as they were frozen are in `verification/` (protocol in French). To ru
 
 ## Remaining gaps
 
-- The full-size scans were not used (see Copies).
-- The secret letters of 21 February 1705 and 21 February 1710 to the same Company, "mostly in Caracters", are mentioned in the resolutions; the originals were not located. If they use this alphabet, this key reads them. We have not seen them.
+- A letter of director-general Adriaan Schoonheit of 21 February 1710, "mostly in Caracters", could not be read by the Company (resolutions, inv. 55, scans 124-128). Neither the original nor its duplicate has been located. If it uses this alphabet, this key should read it. We have not seen it. An earlier version of this file also named a letter of 21 February 1705: that was a misreading of the same date.
 
 Photographs: Nationaal Archief. No image is copied here.
