@@ -936,6 +936,7 @@ targets/normann1801ligny/november1801/no3_test/* -text
 targets/normann1801ligny/november1801/no6_no7/bu707/* -text
 targets/normann1801ligny/november1801/no6_no7/second_copy/* -text
 targets/normann1801ligny/second_copy/* -text
+targets/normann1801no74/second_pass/* -text
 targets/normann1802/* -text
 targets/normann1802/verification/* -text
 targets/nunez1899/zamacona1910/verification/* -text
@@ -1357,5 +1358,11 @@ targets/madrid1698/verification/** -text -whitespace
 
 # rossia1920no367: protocol, ciphertext, program and outputs of the test of 24 December 2026 are hashed; they stay byte for byte
 targets/rossia1920no367/verification/** -text -whitespace
+
+# normann1801no74: protocol, tables, copies and scripts kept as hashed
+targets/normann1801no74/frozen/** -text -whitespace
+# normann1801no74: second pass kept as hashed
+targets/normann1801no74/second_pass/** -text -whitespace
+
 # moermann1698: hashed protocols, copies and programs stay as hashed
 targets/moermann1698/verification/** -text -whitespace

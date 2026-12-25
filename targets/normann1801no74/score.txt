@@ -1,0 +1,18 @@
+# Announced test (frozen/PROTOCOL.md, test_short.py): "?" marks removed and the line numbers replaced by a dot, which the program ignores.
+# A first run left the line numbers in. The program counted them as cipher groups outside the table (616 groups instead of 493),
+# so every table failed on coverage; letter scores were the same to the last digit. Program and thresholds were not touched.
+copy_A_no74 key_batz.tsv: groups 493, in table 100% (codes 89 of 90); triples 212, score -2.707, best control -3.893, controls at or above 0 of 10000: PASS
+copy_A_no74 key_ligny_517.tsv: groups 493, in table 83% (codes 19 of 90); triples 73, score -6.701, best control -3.285, controls at or above 9765 of 10000: FAIL
+copy_A_no74 key_abel.tsv: groups 493, in table 61% (codes 2 of 90); triples 3, score -4.917, best control -0.697, controls at or above 5815 of 10000: FAIL
+copy_B_no74 key_batz.tsv: groups 483, in table 98% (codes 81 of 87); triples 175, score -2.829, best control -3.887, controls at or above 0 of 10000: PASS
+copy_B_no74 key_ligny_517.tsv: groups 483, in table 84% (codes 22 of 87); triples 56, score -5.811, best control -3.123, controls at or above 8312 of 10000: FAIL
+copy_B_no74 key_abel.tsv: groups 483, in table 60% (codes 1 of 87); triples 2, score -5.710, best control -0.491, controls at or above 7422 of 10000: FAIL
+copy_A_batz1802 key_batz.tsv: groups 186, in table 100% (codes 95 of 95); triples 37, score -2.838, best control -3.189, controls at or above 0 of 10000: PASS
+copy_A_batz1802 key_ligny_517.tsv: groups 186, in table 58% (codes 19 of 95); triples 19, score -3.447, best control -2.479, controls at or above 321 of 10000: FAIL
+copy_A_batz1802 key_abel.tsv: groups 186, in table 36% (codes 3 of 95); triples 1, score -2.676, best control -0.172, controls at or above 3021 of 10000: FAIL
+copy_B_batz1802 key_batz.tsv: groups 187, in table 98% (codes 92 of 95); triples 30, score -3.196, best control -2.910, controls at or above 6 of 10000: FAIL
+copy_B_batz1802 key_ligny_517.tsv: groups 187, in table 60% (codes 24 of 95); triples 22, score -3.518, best control -2.563, controls at or above 232 of 10000: FAIL
+copy_B_batz1802 key_abel.tsv: groups 187, in table 34% (codes 3 of 95); triples 0, score 0.000, best control 0.000, controls at or above 10000 of 10000: FAIL
+# Agreement of the two blind copies, groups in the same order, and letter codes on which they agree
+No 74: copy A 493 B 486 agree 402 codes agreed 54 in table 54 []
+No 5 to Batz: copy A 186 B 187 agree 148 codes agreed 66 in table 66 []
