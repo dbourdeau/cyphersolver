@@ -1,0 +1,239 @@
+{
+ "schema_version": 1,
+ "target": "torring1722",
+ "title": "Two passages without decipherment, Munich and Vienna, January and April 1722 (BayHStA Gesandtschaft Wien 143): read with the known key of 1721, read in part",
+ "documents": [
+  {
+   "id": "jan11",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 143, view 091 left",
+   "date": "11 Jan 1722",
+   "year": 1722,
+   "country": "Bavaria",
+   "route": "de Wilhelm, Munich -> Count Törring, Bavarian envoy, Vienna",
+   "places": {
+    "from": "Munich",
+    "to": "Vienna"
+   },
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None on these pages.",
+    "partial": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images at 2,000 pixels; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other; disagreements settled on the image by an agent that knew the key."
+   },
+   "length": {
+    "tokens": 50,
+    "distinct": 38,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien143.txt"
+   }
+  },
+  {
+   "id": "apr15",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 143, view 247 right",
+   "date": "15 Apr 1722",
+   "year": 1722,
+   "country": "Bavaria",
+   "route": "Bavarian envoy, Vienna -> de Wilhelm, Munich",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None on these pages.",
+    "partial": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images at 2,000 pixels; not in this repository",
+    "image_quality": "good",
+    "notes": "Two Claude agents, blind to each other; disagreements settled on the image by an agent that knew the key."
+   },
+   "length": {
+    "tokens": 114,
+    "distinct": 76,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/wien143.txt"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "nomenclator"
+  ],
+  "summary": "The one-part French code of torring1721: 50 a to 719 un for letters, syllables and words in alphabetical order; persons from about 750 on.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "variable",
+   "separation": "dots"
+  },
+  "distinct_symbols": 95,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": "unknown",
+   "kinds": [
+    "syllables",
+    "common words",
+    "names"
+   ],
+   "unread_groups": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "sibling_key": "torring1721 (same table).",
+  "notes": "The writer of the letter once falls back on the numbering of 1718 (205 du for 232)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No decipherment of these two passages found; the code is known from torring1721 and from a sheet of 1707 in The Hague (pull request 3983).",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Brice Dudout chose the archive and set the rules. No person has checked the readings against the images.",
+  "tools": [
+   "verification/tools/mesurer.py",
+   "verification/tools/compter.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-25",
+  "last_date": "2026-12-26"
+ },
+ "solution": [
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Key of torring1721, frozen, on the two pages: 114 of 143 numbers covered, 79 joints, score -2.197, best of 400 shuffled keys -2.579.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "reading",
+   "what": "End of the letter and first page of the minute: 106 enciphered words, 79 sure, 27 probable, persons included.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "control",
+   "what": "A second agent read the frozen text without seeing the first reading: 105 of 106 words the same; the last, left open by us, settled by the second reader as an older number.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "literature search",
+   "what": "Repository, leads, catalogue, pull requests and issues: nothing on views 091 and 247 of Wien 143. DECODE and printed studies not searched on this date.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "read with known key",
+  "method_basis": "The table of torring1721, values of the sheet of 1707, persons by the offset of 27 from 1718.",
+  "first_break": false,
+  "key_evidence": "verification/MESURES.txt. Freeze local only.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher with solution",
+    "date": "2026-12-25",
+    "note": "volume brought in; copies, tests and reading by Claude agents run by Brice Dudout"
+   },
+   {
+    "who": "ajbeling",
+    "role": "key or decipherment used",
+    "date": "2026-12-25",
+    "note": "sheet of 1707 copied and matched to the code (number + 27); list of persons"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "the minute after its first page, the letter before view 091",
+    "blocker": "workable",
+    "detail": "images not at hand at 2,000 pixels"
+   },
+   {
+    "item": "numbers on views 043 and 319",
+    "blocker": "workable",
+    "detail": "seen at 900 pixels only"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "jan11",
+    "label": "De Wilhelm, end of a letter, 11 January 1722",
+    "cipher_words": 33,
+    "summary": "The declaration delayed; Althan's inaction.",
+    "transcription": "transcription/wien143.txt",
+    "decryption": "decryption/reading_fr.md",
+    "translation": "decryption/reading_en.md",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 1.0,
+    "holes": 0,
+    "clear_markup": "*"
+   },
+   {
+    "doc": "apr15",
+    "label": "Minute to de Wilhelm, 15 April 1722, first page",
+    "cipher_words": 73,
+    "summary": "Conference at Prince Eugene's; the declaration expected before the Empress Amalia's birthday.",
+    "transcription": "transcription/wien143.txt",
+    "decryption": "decryption/reading_fr.md",
+    "translation": "decryption/reading_en.md",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 1.0,
+    "holes": 0,
+    "clear_markup": "*"
+   }
+  ]
+ }
+}
