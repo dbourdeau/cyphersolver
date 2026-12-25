@@ -131,7 +131,7 @@
    "AI language-model agents (WAINUT), viewing the images"
   ],
   "first_date": "2026-11-12",
-  "last_date": "2026-11-13"
+  "last_date": "2026-12-24"
  },
  "solution": [
   {
@@ -184,6 +184,17 @@
    "kind": "control",
    "what": "Integration check (round 7, 13 Nov 2026): check_marks.py reproduced (253 pairs, 107 keys, 0 conflicts; split test 38 of 38, 0 wrong); own second decoder from key_frozen.tsv matches the decryption; scans 23 and 27 fetched from the archive viewer's Zoomify tiles and about 70 code groups (lines 23.1, 23.2, 27.3, 27.4, 27.10-27.12) compared by eye: all agree except three glyph doubts the transcriber had settled (41/21, 81/61, 888/088). The key is the slip aligned with the groups: 29 of 78 cipher words come from letter groups alone and 46 word or name groups rest on the slip only, so 75 of 78 = 96.2% is a reading from the slip. No shared key with the Berlin Grand Chiffre targets (other writer, years, archive). The May 1730 letters are workable, so the target stays in progress.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "key-structure hypothesis"
+   ],
+   "what": "Dudout, with Claude agents: feasibility of a ciphertext-only attack on the May 1730 page (may1730_attack/). 81 low groups, 49 distinct: on 40 simulated Dutch passages of the same shape the solver gets a median 12% of the letters, on the July letter 7%, so no value is proposed. The May table is not a shift or reversal of the July table (394 of 500 shuffled tables do as well). The solver reads simulated passages from about 800 letters. First solver version discarded after it failed a positive control.",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -276,7 +287,7 @@
    {
     "item": "The letter table of the May 1730 letters from Fontainebleau (scans 5/7, 8, 9, 11-13)",
     "blocker": "no-key-material",
-    "detail": "The July key's letter groups give no Dutch on scan 8 (first 16 lines tested); a ciphertext-only attack helped by the shared word list was not tried."
+    "detail": "The July key's letter groups give no Dutch on scan 8 (first 16 lines tested). A ciphertext-only attack on its 81 low groups failed its feasibility test (24 Dec 2026, may1730_attack/RESULTS.md); the solver used needs about 800, a stronger one may need fewer. The other May scans must be transcribed first."
    },
    {
     "item": "The French-language number code of scans 30 and 40",
