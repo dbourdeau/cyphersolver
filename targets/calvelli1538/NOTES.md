@@ -1,6 +1,6 @@
 # calvelli1538: Luzio Calvelli to Gaspare Masolini, 24 December 1538 (Catalogue 2336)
 
-Status: attempted, open (decoded, not read: a provisional key is on file, but the lines do not yet read as sentences; 178 figures, 30 different symbols. The real order scores well above shuffled streams, z 7.17, so the figures carry language; that does not show that this key is right).
+Status: read in part (25 Dec 2026). With two key values corrected (`11` = g, `3^5` = a), L1–L4 read in part ("a vedere … malat[a] gravemente … nove di nocte … poste col capitano Sornelio da Camerino … spagnole … in sua compagnia"); L5–L7 give isolated words. 178 figures, 30 different symbols. See "Key correction with placed cribs" below.
 
 ## The document
 
@@ -50,3 +50,33 @@ Proposed from the ciphertext alone via boundary-aware 16th-century Italian 4-gra
 - **Result**: `tokens=178 distinct=30 seed=42 real=315.50 null_mean=249.48 sd=9.21 z=7.17` (rerun by the maintainers' review, 21 Dec 2026).
 - **Conclusion**: the real order scores well above the shuffled streams (z 7.17), so the figures carry language-like order. The test does not show that the key in `key.tsv` is right: the annealer fits a new key each time, and its key was not compared with `key.tsv`. The key is provisional because the lines do not yet read as sentences. The target stays `attempted, open` (`outcome.method: "not solved"`).
 - An earlier version of these notes reported z = 3.06 and called the shuffled output "comparable" to the real one. The script for that run is not in the folder, so the result is not used.
+
+## Key correction with placed cribs (25 Dec 2026)
+
+Brice Dudout's Claude agents ran a crib attack on four unread targets with a protocol hashed before any run on a real
+cipher (one amendment, also hashed before the real runs). The tools are outside this repository; the numbers are below.
+
+- **Solver**: homophonic simulated annealing with a 5-gram letter model of period Italian (Guicciardini, nunciature
+  letters 1560–1600, Florentine agents' letters, Desjardins' *Négociations*; 23 letters, j = i, v = u), a letter-frequency
+  term, and crib letters fixed per run.
+- **Positive control first**: three simulated ciphers of the same shape (178 signs in the same seven line lengths, 30
+  symbols, homophones by frequency), each with a true crib, its anagrams and three shuffled streams; again with 5% wrong
+  signs. The rule found the true crib position, and no other, in 3 of 3 clean and 3 of 3 noisy simulations.
+- **Target**: cribs from the clear part of this letter and its setting (uostrasignoria, illustrissimo, excellentia, ilduca,
+  prato, fiorenza, firenze, capitano, fanti, spagnuoli, natale, the weekdays, masolino, cancelliere), tried at every
+  consistent position; witnesses: three anagrams of each crib and the true cribs on three shuffled streams (6,152 witness
+  runs). `capitano` (L3) and `uenerdi` (L2) pass all three conditions: they beat every witness, the restarts agree (1.00),
+  and the key scores above 200 shuffled keys.
+- **The run without any crib already finds the same key** (24 restarts). It agrees with `key.tsv` on 16 of the 19 frequent
+  signs and differs on three: `11` = g (not a), `3^5` = a (not i), `2` = i (not r). Score per 5-gram window: this key
+  −2.01; the `key.tsv` of 19 Dec −2.93; best of 2,000 shuffled keys −3.56 (none reaches the key).
+- **Second reader**: a separate model, given only the letter stream (no reading, no key), read L1–L4 in part ("a vedere,
+  malata gravemente, partì venerdì a hore nove di nocte, poste col capitano, da Camerino, spagnol-, in sua compagnia")
+  and L5–L7 as isolated words; its verdict: "read in part".
+- **What this changes**: only `11` and `3^5`, each supported by three or more words read (compagnia, spagnole, grauemente,
+  malata, da camerino). `2` stays r: the solver's i is not supported by any word, and r gives "intrate-|nerli"
+  (intrattenerli) across L6–L7. The eleven rare signs stay unmapped; likely values from context: `26` = u (uenerdi),
+  `30` = h and an o for the following `9` (a hore), `23` = a (malata). Sign `9` would then be o in "hore" and perhaps in
+  "Roma" (`da rima`), which may point to two shapes read as one 9; this needs the image.
+- **Prior exposure**: the agent had looked at the key output by eye before the protocol, and saw that `3^5` = a and `11` = g
+  gave "malato gravemente", "spagnole" and "compagnia". This was not written into the hashed protocol; it is stated here. The run without cribs, which found the key, does not use it, and no part of the text was held out.

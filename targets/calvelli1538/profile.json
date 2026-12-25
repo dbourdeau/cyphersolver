@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "MdP 335 c. 570r",
-      "read": "not read",
+      "read": "read in part",
       "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 335, c. 570r",
       "date": "24 Dec 1538",
       "year": 1538,
@@ -31,7 +31,7 @@
     "types": [
       "homophonic"
     ],
-    "summary": "16th-century Italian homophonic figure cipher (1-2 digit numbers plus slashed 35/ and superscripted 3^5, 2^3, 8^2), no word breaks; 19 provisional mappings (164/178 tokens = 92.1%), 11 rare/hapax tokens unmapped.",
+    "summary": "16th-century Italian homophonic figure cipher (1-2 digit numbers plus slashed 35/ and superscripted 3^5, 2^3, 8^2), no word breaks; 19 mappings (164/178 tokens = 92.1%; 11 and 3^5 corrected 25 Dec 2026), 11 rare/hapax tokens unmapped.",
     "symbol_kind": "digits and symbols",
     "distinct_symbols": 30,
     "diacritics": {
@@ -66,13 +66,15 @@
     "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
     "tools": [
       "C++17 simulated annealing solver (boundary-aware Italian 4-gram model from lang/lexicons/it.json.gz)",
-      "Python (replay.py, control.py)"
+      "Python (replay.py, control.py)",
+      "C homophonic annealer with fixed crib letters and 5-gram period Italian model (Brice Dudout's agents, outside the repository)"
     ],
     "models": [
-      "Gemini (AI assistance for visual transcription, cryptanalysis, and packaging)"
+      "Gemini (AI assistance for visual transcription, cryptanalysis, and packaging)",
+      "Claude (crib protocol, controls and second reading, for Brice Dudout)"
     ],
     "first_date": "2026-12-19",
-    "last_date": "2026-12-19"
+    "last_date": "2026-12-25"
   },
   "solution": [
     {
@@ -129,16 +131,54 @@
       ],
       "what": "Review round 21 (PR #2797, AI agent review): reran overfit_test.py (178 figures, 30 symbols, 20 shuffles, z 7.17) and the replay (178/178); corrected the counts and the conclusion drawn from the test. The ASF scan could not be opened, so the transcription was not checked against the image.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "control",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "what": "Positive control before the real run: 3 simulated ciphers of the same shape (178 signs, 7 line lengths, 30 symbols), true crib vs its anagrams and 3 shuffled streams, clean and with 5% wrong signs; the rule found the true crib position and no other in 6 of 6.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "crib",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "what": "Placed cribs from the clear part and the setting (capitano, uenerdi, prato, fiorenza, weekdays, masolino ...) at every consistent position, against 6,152 witness runs; capitano (L3) and uenerdi (L2) pass. The run without cribs finds the same key: it differs from key.tsv on 11 (g), 3^5 (a) and 2 (i).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "verification",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Corrected key scores -2.01 per 5-gram window vs -2.93 for the key of 19 Dec and -3.56 for the best of 2,000 shuffled keys; a second model, given only the letter stream, reads L1-L4 in part.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "reading",
+      "technique": [
+        "other"
+      ],
+      "what": "Corrected 11 = g and 3^5 = a (each supported by 3 or more words read); kept 2 = r (intrate-nerli); 19 of about 39 words read, L1-L4.",
+      "result": "partial"
     }
   ],
   "outcome": {
-    "class": "not read",
-    "key": "none",
-    "method": "not solved",
-    "fraction_read": 0.0,
+    "class": "read in part",
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "fraction_read": 0.49,
     "fraction_read_unit": "words",
-    "fraction_read_method": "measured",
-    "fraction_read_source": "0 words established; the key output is provisional and does not yet read as sentences.",
+    "fraction_read_method": "estimated",
+    "fraction_read_source": "19 of about 39 words read with the frequent signs (reading.md); L1-L4 read in part, L5-L7 isolated words.",
     "verification": [
       "matched control",
       "historical consistency"
@@ -161,35 +201,42 @@
         "who": "bourdeau",
         "role": "new cipher",
         "note": "Catalogued entry 2336."
+      },
+      {
+        "who": "dudout",
+        "role": "key corrected",
+        "date": "2026-12-25",
+        "note": "Brice Dudout, with Claude agents: crib protocol and controls corrected 11 and 3^5 in agp1p7's key."
       }
     ],
     "texts": [
       {
         "doc": "MdP 335 c. 570r",
         "label": "cipher lines L1-L7",
-        "state": "decoded, not read",
+        "state": "read in part",
         "language": "it",
         "transcription": "transcription.txt",
         "decryption": "decryption.txt",
         "reading": "reading.md",
         "translation": "translation.md",
-        "summary": "Provisional key output, not a reading: 19 homophonic mappings give fragments such as 'noue di nocte', 'col capitano sornelio di camerino', 'in sua compiania da rima' and 'murano doue concoron'. Eleven rare/hapax tokens (14/178 tokens) remain unmapped.",
-        "cipher_words": 32,
-        "holes": 32,
-        "read_share": 0.0
+        "summary": "Read in part: with 11 = g and 3^5 = a corrected, L1-L4 give 'a uedere ... malat[a] grauemente ... noue di nocte ... poste col capitano sornelio da camerino ... spagnole ... in sua compagnia'; L5-L7 give isolated words (doue, intratenerli). Eleven rare tokens (14/178) remain unmapped.",
+        "cipher_words": 39,
+        "holes": 20,
+        "read_share": 0.49
       }
     ],
     "gaps": [
       {
         "item": "178-figure cipher passage (30 distinct symbols)",
         "blocker": "no-key-material",
-        "detail": "The real order scores well above shuffled streams (z 7.17), so the figures carry language; the key is provisional because the lines do not yet read as sentences. Needs a second letter in the same key or the archival key."
+        "detail": "L1-L4 read in part with the corrected key; L5-L7 and the eleven rare tokens (14/178) do not read. Needs the image re-checked (sign 9 in 'hore'/'rima', 19 in 'sornelio'), a second letter in the same key or the archival key."
       }
     ],
     "first_break": false,
-    "method_basis": "A provisional key was fitted to the ciphertext alone. The real order scores well above shuffled streams (overfit_test.py: 178 figures, 30 symbols, 20 shuffles, z 7.17), so the figures carry language; the key is provisional because the lines do not yet read as sentences. Attempted, open / not solved.",
+    "method_basis": "Key recovered from the ciphertext alone (agp1p7, 19 Dec 2026) and corrected on two values (11 = g, 3^5 = a) by an independent annealing run with placed cribs, after a matched positive control; corrected key -2.01 per 5-gram window vs -3.56 for the best of 2,000 shuffled keys; a second reader read L1-L4 in part.",
     "contribution": [
-      "transcription"
+      "transcription",
+      "key extended or corrected"
     ]
   }
 }
